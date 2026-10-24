@@ -1,0 +1,508 @@
+\documentclass[10pt,a4paper]{ltjsarticle}
+\newcommand{\DocShort}{公表用原稿 v1}
+\input{common}
+\title{中山自己同型と二次の積による\\四次元AS正則代数の同型判定}
+\author{}
+\date{2026年10月24日\quad 公表準備用第1稿}
+\begin{document}
+\maketitle
+\begin{abstract}
+Hilbert級数$(1-t)^{-4}$を持つ四次元AS正則代数の分類を、中山自己同型と次数二の積から研究する。
+第一に、Zhang--Zhangのdouble extensionの二族$\AQ_h,\AV_s$が、任意の非零パラメータ$h,s$について同型でないことを証明する。
+これはBhatoy--IngallsのQuestion 6.2に否定的な解答を与える。
+用いる不変量は、反対の中山固有値を持つ次数一の元の反交換子であり、固有値が重なる特殊パラメータも扱う。
+第二に、中山固有値に四次の非共鳴条件を課すと、代数が量子アフィン四次元空間になることを証明する。
+この領域の同型類は六次元トーラスの明示的開集合の$S_4$商で記述され、次数付き自己同型群は$(\Gm)^4$である。
+後者の認識定理の証明に整域性やnoetherian性は用いない。
+一般の四次元AS正則代数の完全分類は、本稿の主張に含まれない。
+\end{abstract}
+\tableofcontents
+\clearpage
+
+\section{序論}
+Artin--Schelter正則代数は、多項式環のホモロジー的性質を持つ非可換次数付き代数である\cite{AS,Rogalski}。
+三次元における分類と比較して、四次元、特にHilbert級数$(1-t)^{-4}$の場合には多数の族と異なる幾何学的挙動が現れる。
+double Ore extension、Sklyanin代数、graded Clifford代数、正規元による拡大などの部分分類は存在するが、それらの網羅性と族の間の同型を同時に決定する分類は得られていない。
+
+最近、Bhatoy--Ingalls--LaRoche--Nookala\cite{BILN}は、Koszul双対を動機とする有限次元Frobenius代数のモジュライを用い、既知の族のHochschildコホモロジーとKodaira--Spencer写像を計算した。
+そこで用いられる補助的なFrobenius代数のスタックには、Koszul性そのものは条件として課されていない。
+Bhatoy--Ingalls\cite{BI}は四次のtwisted superpotentialのSchur--Weyl分解から幾何学的不変量を構成し、77の既知の族を比較している。
+その過程で、Zhang--Zhang\cite{ZZ}の二族$Q,V$について、表示された離散不変量では区別できないことから、両者が同型かをQuestion 6.2として問うている。
+
+本稿では、中山自己同型の共役類だけでなく、その固有空間上の積を保持することにより、この問題を解く。
+特に、固有値の重複する点で一般の固有ベクトルの線形結合を調べる必要があり、一般点での計算だけでは足りない。
+この特殊点の問題は、二次の反交換子写像の四次小行列式で処理できる。
+
+もう一つの結果は、中山スペクトルから量子多項式環を認識する定理である。
+Mori--Smith\cite{MS,MScorr}のtwisted superpotentialの理論によれば、中山自己同型は標準的な四次テンソルを固定する。
+非共鳴条件はこのテンソルの支持を、各生成元が一度ずつ現れる24の語に限定する。
+そこから六つの二項関係を導き、Frobenius双対性によって単項式関係を排除する。
+\cite{BILN}の一般のskew polynomial代数の局所変形に関する結果とは異なり、この議論はスペクトル条件を満たす任意の代数を認識する。
+
+以下、$k$は標数零の代数閉体とする。
+同型は、特記しない限り$k$上の次数付き代数同型を意味する。
+Bell--Zhang\cite[Theorem 0.1]{BZ}により、次数一で有限生成されたconnected graded代数の間では、非次数付き同型の存在から次数付き同型の存在が従う。
+したがって、以下で得る非同型の結論は通常の$k$代数同型にも適用される。
+これはZhang twist同値や導来同値についての結論ではない。
+
+\section{基本設定と中山規約}
+\subsection{解消とKoszul双対}
+$A=\bigoplus_{n\geq0}A_n$, $A_0=k$を、次数一で有限生成された局所有限なAS正則代数とし、$\gldim A=4$, $H_A(t)=(1-t)^{-4}$とする。
+有限型のAS正則代数の通常の枠組み、すなわち自明加群が有限階数の最小自由解消を持つ枠内で議論する。
+AS-Gorenstein条件は、ある整数$\ell$について左右とも
+\[
+\Ext_A^i(k,A)=0\quad(i\ne4),\qquad \Ext_A^4(k,A)\simeq k(\ell)
+\]
+となることである。成長条件は指定されたHilbert級数から従う。
+
+\begin{lemma}\label{lem:resolution}
+$A$の自明加群の最小解消は
+\begin{equation}\label{eq:14641}
+0\longrightarrow A(-4)\longrightarrow A(-3)^4
+\longrightarrow A(-2)^6\longrightarrow A(-1)^4
+\longrightarrow A\longrightarrow k\longrightarrow0
+\end{equation}
+である。特に$A$は二次的かつKoszulである。
+\end{lemma}
+\begin{proof}
+次数一の生成元は四つである。
+左右の最小解消にAS-Gorenstein双対性を適用すると、Euler多項式$p(t)=H_A(t)^{-1}$は
+$p(t)=t^\ell p(t^{-1})$を満たす。
+$p(t)=(1-t)^4$より$\ell=4$である。
+第二自由加群のシフトは最小性により少なくとも2であり、双対解消の最小性により高々$\ell-2=2$である。
+したがって第二項は$A(-2)^r$である。
+双対性から第三・第四項が決まり、$p(t)$の$t^2$係数から$r=6$を得る。
+すべての微分が線型なのでKoszul性が従う。
+\end{proof}
+
+$V=A_1$と書く。すると$A=T(V)/(R)$であり、$\dim V=4$, $\dim R=6$である。
+二次双対を$E=A^!=T(V^*)/(R^\perp)$とする。
+Koszul双対性とAS-Gorenstein性から、$E$はHilbert級数$(1+t)^4$のFrobenius代数である\cite{LPWZ,MS}。
+\[
+W_0=k,\quad W_1=V,\quad
+W_n=\bigcap_{a+b=n-2}V^{\otimes a}\otimes R\otimes V^{\otimes b}
+\]
+とおくと、$W_n=E_n^*$であり、$W_4$は一次元である。
+$0\ne w\in W_4$を選ぶ。
+
+\subsection{巡回作用の符号}
+右巡回を
+\[
+\tau(v_1v_2v_3v_4)=v_4v_1v_2v_3
+\]
+と定める。テンソル積記号は適宜省略する。
+本稿の中山自己同型$\nu$はMori--Smithの規約に従い、
+\begin{equation}\label{eq:cyclic}
+(\nu\otimes\id^{\otimes3})\tau(w)=-w
+\end{equation}
+を満たす唯一の線型自己同型である\cite[Theorem 4.4]{MS}。
+さらに
+\begin{equation}\label{eq:fixed}
+\nu^{\otimes4}(w)=w,\qquad R=\partial^2w
+\end{equation}
+である。
+第二式の右辺は、最初の二つの因子に線型汎関数を作用させて得る全テンソルの線型包である。
+第一式は\eqref{eq:cyclic}を四回適用しても得られる。
+
+\begin{remark}
+四次元Calabi--Yauの場合は$\nu=\id$なので、$\tau(w)=-w$となる。
+通常の符号なし巡回不変性とは異なる。
+また、$\nu$とその逆を中山自己同型と呼ぶ二つの規約が使われることがある。
+本稿の行列はすべて\eqref{eq:cyclic}で固定し、行列の第$j$列を$x_j$の像の係数とする。
+\end{remark}
+
+\begin{lemma}\label{lem:naturality}
+次数付き同型$f:A\to B$は$f_1\nu_A=\nu_Bf_1$を満たす。
+\end{lemma}
+\begin{proof}
+$f_1^{\otimes2}$は関係空間を、$f_1^{\otimes4}$は標準的な直線$W_4(A)$を$W_4(B)$に移す。
+したがって\eqref{eq:cyclic}を輸送し、その一意性を用いればよい。
+一意性は$w$の$1|3$ flatteningの階数が4であることからも直接従う。
+\end{proof}
+
+\section{double extensionの二族の分離}
+\subsection{正確な表示}
+以下の表示は\cite[\S4.3.3, Algebra Q; \S4.3.4, Algebra V]{ZZ}のものを、$y_1=x_3$, $y_2=x_4$と書き直したものである。
+$h\in k^\times$に対し$\AQ_h$を
+\begin{align}
+x_2x_1&=-x_1x_2,&x_4x_3&=-x_3x_4,\notag\\
+x_3x_1&=h x_1x_4,&x_3x_2&=h(x_1x_3+x_2x_3+x_1x_4),\label{eq:Q}\\
+x_4x_1&=-h x_1x_3,&x_4x_2&=h(x_1x_3-x_1x_4+x_2x_4)\notag
+\end{align}
+で定める。
+$s\in k^\times$に対し$\AV_s$を
+\begin{align}
+x_2x_1&=x_1x_2,&x_4x_3&=-x_3x_4,\notag\\
+x_3x_1&=s(x_2x_3+x_1x_4),&x_3x_2&=s x_2x_3,\label{eq:V}\\
+x_4x_1&=s(-x_1x_3+x_2x_3),&x_4x_2&=s x_2x_4\notag
+\end{align}
+で定める。
+これらはすべて四次元AS正則代数であり、順序付き単項式
+\begin{equation}\label{eq:PBW}
+x_1^{a_1}x_2^{a_2}x_3^{a_3}x_4^{a_4}\qquad(a_i\geq0)
+\end{equation}
+が基底になる\cite{ZZ}。
+\eqref{eq:Q},\eqref{eq:V}を左辺から右辺への規則とすると、$x_4>x_3>x_2>x_1$とする次数辞書式順序に関して減少する。
+重なりは$321,421,431,432$の四つだけで、それぞれの二つの還元が一致することから、Diamond lemma\cite{Bergman}によって基底\eqref{eq:PBW}を直接確認することもできる。
+
+\begin{proposition}\label{prop:muQV}
+規約\eqref{eq:cyclic}における中山自己同型は
+\begin{equation}\label{eq:muQ}
+[\nu_{\AQ_h}]=
+\begin{pmatrix}
+h^2&0&0&0\\0&-h^2&0&0\\0&0&0&-h^{-2}\\0&0&h^{-2}&0
+\end{pmatrix},
+\end{equation}
+\begin{equation}\label{eq:muV}
+[\nu_{\AV_s}]=
+\begin{pmatrix}
+-s^2&0&0&0\\s^2&s^2&0&0\\0&0&0&-s^{-2}\\0&0&s^{-2}&0
+\end{pmatrix}
+\end{equation}
+である。
+\end{proposition}
+\begin{proof}
+付録\ref{sec:certificate}に、両族の$w$を六つの関係式のテンソル積として与える行列を記す。
+その$w$を\eqref{eq:cyclic}に代入すると上の行列を得る。
+関係式への所属と巡回恒等式はいずれも$k[h,h^{-1}]$または$k[s,s^{-1}]$上の恒等式であり、特殊パラメータへの代入も許される。
+中山自己同型の一意性から結論が従う。
+\end{proof}
+
+\subsection{積を含むスペクトル不変量}
+\begin{definition}
+$A$が性質$\mathcal P$を持つとは、ある$\lambda\in k^\times$と$0\ne u,v\in A_1$が存在して
+\begin{equation}\label{eq:propertyP}
+\nu(u)=\lambda u,\qquad \nu(v)=-\lambda v,\qquad uv+vu=0
+\end{equation}
+となることをいう。
+\end{definition}
+補題\ref{lem:naturality}により$\mathcal P$は次数付き同型不変量である。
+固有値の組だけでなく、固有空間に制限した乗法を記憶している点が重要である。
+
+\begin{theorem}\label{thm:QV}
+任意の$h,s\in k^\times$に対して
+\[
+\AQ_h\not\simeq\AV_s
+\]
+である。この結論は次数を忘れた$k$代数の同型についても成立する。
+\end{theorem}
+\begin{proof}
+$\AQ_h$では$u=x_1$, $v=x_2$, $\lambda=h^2$が\eqref{eq:propertyP}を満たす。
+以下、すべての$s\ne0$で$\AV_s$が$\mathcal P$を持たないことを示す。
+$i^2=-1$を満たす$i\in k$を固定する。
+
+まず$s^8\ne-1$とする。このとき固有値
+\[
+s^2,\ -s^2,\ -i s^{-2},\ i s^{-2}
+\]
+は相異なり、反対固有値を持つ固有直線の組は
+\[
+(k x_2,\ k(2x_1-x_2)),\qquad
+(k(x_3+i x_4),\ k(x_3-i x_4))
+\]
+の二つだけである。それぞれの反交換子は
+\begin{align*}
+\anti{x_2}{2x_1-x_2}&=4x_1x_2-2x_2^2,\\
+\anti{x_3+i x_4}{x_3-i x_4}&=2(x_3^2+x_4^2).
+\end{align*}
+ここで$\anti{a}{b}=ab+ba$である。
+どちらも\eqref{eq:PBW}により非零なので、この場合は$\mathcal P$が成立しない。
+
+次に$s^8=-1$とする。$\varepsilon\in\{1,-1\}$を$s^4=-\varepsilon i$となるように選び、
+\[
+U=2x_1-x_2,\quad y_+=x_3+\varepsilon i x_4,\quad
+y_-=x_3-\varepsilon i x_4
+\]
+とおく。
+固有値$a=s^2$と$-a$に対する固有空間は
+\[
+E_a=\Span\{x_2,y_+\},\qquad E_{-a}=\Span\{U,y_-\}
+\]
+である。
+反交換子写像
+\[
+F:E_a\otimes E_{-a}\longrightarrow(\AV_s)_2,\qquad
+u\otimes v\longmapsto uv+vu
+\]
+を考える。定義関係から
+\begin{align*}
+F(x_2\otimes U)&=4x_1x_2-2x_2^2,\\
+F(x_2\otimes y_-)&=(1+s)(x_2x_3-\varepsilon i x_2x_4),\\
+F(y_+\otimes U)&=2(1-\varepsilon i s)x_1x_3
++2(s+\varepsilon i)x_1x_4\\
+&\quad +(s+2\varepsilon i s-1)x_2x_3
+-\varepsilon i(s+1)x_2x_4,\\
+F(y_+\otimes y_-)&=2(x_3^2+x_4^2)
+\end{align*}
+となる。
+行を$x_1x_2,x_2x_4,x_1x_3,x_3^2$の順に選ぶと、四次小行列は
+\[
+\begin{pmatrix}
+4&0&0&0\\
+0&-\varepsilon i(s+1)&-\varepsilon i(s+1)&0\\
+0&0&2(1-\varepsilon i s)&0\\
+0&0&0&2
+\end{pmatrix}
+\]
+であり、その行列式は
+\begin{equation}\label{eq:exceptiondet}
+-16(s+1)(s+\varepsilon i)
+\end{equation}
+である。
+$s=-1$または$s=-\varepsilon i$なら$s^4=1$となり、$s^4=-\varepsilon i$に反する。
+したがって\eqref{eq:exceptiondet}は非零であり、$F$は単射である。
+特に非零$u,v$の反交換子は零にならない。
+これですべてのパラメータを覆った。
+
+次数付き非同型が証明されたので、非次数付き非同型はBell--Zhangの定理\cite{BZ}から従う。
+\end{proof}
+
+\begin{remark}
+この定理は、二族の一般点だけでなく、パラメータを任意に対応させたときにも同型が存在しないことを述べる。
+既知の離散不変量が一致することは、積を含むスペクトル不変量の一致を意味しない。
+一方、二族がモジュライの同じ既約成分に属するか、Zhang twistや導来同値で関係するかは別問題であり、この定理だけからは決まらない。
+\end{remark}
+
+\section{非共鳴スペクトルによる認識}
+\begin{definition}
+$\nu|_V$の固有値を重複度を込めて$\lambda_1,\ldots,\lambda_4$とする。
+四次非共鳴条件$\NR$とは
+\begin{equation}\label{eq:NR}
+\lambda_1^{\alpha_1}\cdots\lambda_4^{\alpha_4}\ne1
+\quad\left(\alpha\in\N^4,\ |\alpha|=4,
+\ \alpha\ne(1,1,1,1)\right)
+\end{equation}
+をいう。条件は固有値の順序に依存しない。
+\end{definition}
+この条件には34個の不等式がある。あらかじめ半単純性や$\det\nu=1$を仮定する必要はない。
+
+\begin{theorem}\label{thm:NR}
+第2節の$A$が$\NR$を満たすならば、中山固有ベクトルからなる基底$x_1,\ldots,x_4$と$q_{ij}\in k^\times$が存在して
+\begin{equation}\label{eq:quantum}
+A\simeq A_q:=
+k\langle x_1,x_2,x_3,x_4\rangle/
+(x_ix_j-q_{ij}x_jx_i\mid i<j)
+\end{equation}
+となる。整域性およびnoetherian性は仮定しない。
+\end{theorem}
+\begin{proof}
+\textbf{固有値と支持。}
+\eqref{eq:fixed}より$1$は$\nu^{\otimes4}$の固有値である。
+したがって、ある$|\alpha|=4$について$\lambda^\alpha=1$であり、\eqref{eq:NR}から
+\[
+\lambda_1\lambda_2\lambda_3\lambda_4=1
+\]
+を得る。
+もし$\lambda_i=\lambda_j$、$i\ne j$なら、
+$\alpha=\one+e_i-e_j$は\eqref{eq:NR}に反する。
+よって固有値はすべて相異なり、$\nu$は対角化できる。
+固有ベクトル基底において、\eqref{eq:fixed}と\eqref{eq:NR}は$w$の支持を各文字が一度ずつ現れる語に限定する。
+
+\textbf{関係空間。}
+$R=\partial^2w$から
+\begin{equation}\label{eq:pairrelations}
+R=\bigoplus_{i<j}R_{ij},\qquad
+R_{ij}\subset kx_ix_j\oplus kx_jx_i
+\end{equation}
+となる。
+ある$R_{ij}$が零なら、他の二生成元を零にする商は自由代数$k\langle x_i,x_j\rangle$である。
+これは指数増大し、$A$の多項式増大に反する。
+したがって六つの$R_{ij}$はすべて非零であり、$\dim R=6$から各々一次元である。
+
+\textbf{単項式関係の排除。}
+双対生成元を$u_i$とする。
+\eqref{eq:pairrelations}により$E=A^!$は$\deg u_i=e_i$とする$\N^4$次数を持つ。
+最高成分$E_4$は、多重次数$\one=(1,1,1,1)$に集中して一次元である。
+最高成分以外で零となるFrobenius汎関数$\epsilon:E\to k$を選ぶ。
+その中山自己同型$\eta$は多重次数を保存する。
+実際、完全対合$\epsilon(ab)$は次数$\beta$と$\one-\beta$の間だけ非零であり、
+$\epsilon(ab)=\epsilon(b\eta(a))$の一意性から、斉次$a$の像も同じ次数を持つ。
+従って$\eta(u_i)=c_i u_i$、$c_i\ne0$である。
+
+ある$R_{ij}$が一つの単語だけで生成されると仮定する。
+このとき$E$の$u_iu_j,u_ju_i$に関する関係も単項式である。
+自由テンソル代数の多重次数$\one$の成分を、語の中で$i$が$j$より前に現れる部分$P_+$と、その逆の部分$P_-$に分ける。
+この次数の関係イデアルは分解$P_+\oplus P_-$を保存する。
+実際、別の文字対の二項関係は隣り合う二文字を交換するだけなので$i,j$の相対順序を変えず、単項式関係は一方の部分の語を零にするだけである。
+二乗関係はこのsquarefreeな次数には寄与しない。
+従って$E_{\one}$自体も二つの相対順序成分の直和になる。
+
+ところが$E_{\one}$の非零語$u_{i_1}u_{i_2}u_{i_3}u_{i_4}$を一つ選ぶと、
+\[
+\epsilon(u_i b)=c_i\epsilon(bu_i)
+\]
+により、そのすべての巡回回転も非零である。
+四つの巡回回転の中には$i,j$の両方の相対順序が現れるので、直和の両成分が非零となる。
+これは$\dim E_{\one}=1$に反する。
+したがって各$R_{ij}$は両方の係数が非零の二項式で生成され、\eqref{eq:quantum}を得る。
+\end{proof}
+
+\subsection{基底を選ばない判定}
+\begin{corollary}\label{cor:intrinsic}
+対象の代数$A$について、$\NR$は
+\[
+1\text{ が }\Sym^4(\nu|_V)\text{ の単純固有値である}
+\]
+ことと同値である。35次元の線型写像の特性多項式を$\chi(z)$とすれば、式\eqref{eq:fixed}により、対象の代数では$\chi(1)=0$が常に成り立つ。
+したがって$\chi'(1)\ne0$で判定できる。
+\end{corollary}
+\begin{proof}
+$\Sym^4\nu$の固有値は、重複度を込めて35個の$\lambda^\alpha$、$|\alpha|=4$である。
+$\NR$なら定理の証明から$\lambda^{\one}=1$だけが1である。
+逆に1が単純なら、そのような$\alpha$は一つしかない。
+$\nu$の半単純部分によりテンソルを重み分解すると、$w$はその唯一の多重次数$\alpha$に属する。
+$1|3$ flatteningが階数4なので各変数が$w$に現れ、$\alpha_i\geq1$である。
+$|\alpha|=4$より$\alpha=\one$となる。
+この議論は固有値の重複があるときにも成り立つ。実際、現れる変数と同じ固有値を持つ別の変数があれば、その指数を移すことで別の$\alpha$が生じ、単純性に反する。
+\end{proof}
+
+\section{非共鳴領域の同型類と自己同型群}
+$q_{ii}=1$, $q_{ji}=q_{ij}^{-1}$と拡張する。
+規約\eqref{eq:cyclic}では
+\begin{equation}\label{eq:nuskew}
+\nu(x_i)=\left(\prod_jq_{ji}\right)x_i
+\end{equation}
+である。
+$T=(\Gm)^6$を六つの$q_{ij}$、$i<j$のパラメータ空間とし、
+\[
+U=\left\{q\in T:\left(\prod_jq_{j1},\ldots,\prod_jq_{j4}\right)
+\text{ が }\NR\text{ を満たす}\right\}
+\]
+とおく。
+
+\begin{theorem}\label{thm:moduli}
+非共鳴領域の次数付き同型類の集合は$U(k)/S_4$である。
+具体的には$A_q\simeq A_{q'}$であるための必要十分条件は、ある$\sigma\in S_4$について
+\[
+q_{ij}=q'_{\sigma(i),\sigma(j)}\qquad(i,j=1,\ldots,4)
+\]
+となることである。
+任意の同型は$x_i\mapsto a_i x'_{\sigma(i)}$、$a_i\in k^\times$の形である。
+特に$\Aut_{\gr}(A_q)=(\Gm)^4$である。
+\end{theorem}
+\begin{proof}
+同型は補題\ref{lem:naturality}によって中山自己同型を絡める。
+固有値が相異なるので、固有直線を置換して各々をスカラー倍する形に限られる。
+その式を六つの関係式に代入すると、主張されたパラメータ条件が必要であり、同時に十分である。
+自己同型の場合には、異なる固有値の固有直線を交換できないため、置換は恒等置換である。
+\end{proof}
+
+\begin{proposition}
+$U$は非空の開集合であり、$S_4$は$U$に自由に作用する。
+従って有限商$U/S_4$は滑らかな六次元多様体である。
+\end{proposition}
+\begin{proof}
+開性は定義から従う。
+例えば
+\[
+q_{12}=q_{13}=q_{23}=1,\qquad
+q_{14}=\tfrac12,\quad q_{24}=\tfrac13,\quad q_{34}=\tfrac15
+\]
+とすれば、中山固有値は$(2,3,5,1/30)$である。
+素因数分解から$\lambda^\alpha=1$は$\alpha_1=\alpha_2=\alpha_3=\alpha_4$を意味し、全次数4では$\alpha=\one$しかない。
+また$q$を固定する置換は\eqref{eq:nuskew}の四つの相異なる固有値を固定しなければならず、恒等置換である。
+標数零における有限自由作用の商はエタール局所的に$U$と同型なので滑らかである。
+\end{proof}
+
+\begin{remark}
+ここでの六次元商は同型類をパラメータ化する。
+自己同型を保持する$k$点のgroupoidは、トーラスが$U$に自明に作用する
+$[U/((\Gm)^4\rtimes S_4)]$の$k$点として記述できる。
+任意の基底上の代数族とのモジュライスタック同値を主張するには、相対中山自己同型の構成、固有直線束、基底変換および降下を確認する必要がある。
+本稿の同型類定理はその追加主張を用いない。
+また、この開集合が四次元AS正則代数の全モジュライで稠密であるとは主張しない。
+\end{remark}
+
+\section{完全分類に向けた意味}
+定理\ref{thm:QV}は、既知の族の間の同型判定において、離散的な幾何学的不変量の値が一致した後にも、積を伴う中山固有空間が有効であることを示す。
+固有空間$E_\lambda,E_\mu$に対して
+\[
+E_\lambda\otimes E_\mu\longrightarrow A_2,\qquad
+u\otimes v\longmapsto uv-cvu
+\]
+の階数、核、核に含まれる分解可能テンソルを調べることは、他の同型問題にも適用できる。
+固有値重複時には、固有ベクトルを一つずつ選ぶだけでなく、この写像全体を調べる必要がある。
+
+定理\ref{thm:NR}は、量子アフィン空間以外の代数を探す場合に、中山スペクトルが34個の共鳴条件の少なくとも一つに属することを保証する。
+しかし、共鳴条件は関係式の整合性やKoszul解消の完全性を保証しない。
+共鳴層上のtwisted tensorを列挙し、正則性と同型を別々に検証することが次の課題となる。
+Calabi--Yau層$\nu=\id$や非半単純な中山自己同型を持つ層も含めなければ、完全分類には到達しない。
+
+\appendix
+\section{QとVの有限テンソル証明書}\label{sec:certificate}
+各族で、左辺から右辺を引いた関係式を
+\[
+(r_1,r_2,r_3,r_4,r_5,r_6)
+=(r_{21},r_{43},r_{31},r_{32},r_{41},r_{42})
+\]
+の順に並べる。パラメータをこの付録では共通に$h$と書く。
+次の行列によって$w=\sum_{a,b}C_{ab}r_a\otimes r_b$を定める。
+\[
+C_Q=
+\begin{pmatrix}
+0&-h^4&0&0&0&0\\
+1&0&0&0&0&0\\
+0&0&-h&h&h&0\\
+0&0&0&0&-h&0\\
+0&0&-h&0&-h&-h\\
+0&0&-h&0&0&0
+\end{pmatrix},\qquad
+C_V=
+\begin{pmatrix}
+0&-h^4&0&0&0&0\\
+1&0&0&0&0&0\\
+0&0&0&-h&0&0\\
+0&0&0&h&-h&0\\
+0&0&0&0&0&h\\
+0&0&-h&h&0&0
+\end{pmatrix}.
+\]
+いずれも$\det C=h^8$である。
+この表示から$w\in(R\otimes V^{\otimes2})\cap(V^{\otimes2}\otimes R)$は明らかであり、中央の二因子に関係式を適用すれば$w\in V\otimes R\otimes V$も確認できる。
+さらに\eqref{eq:muQ},\eqref{eq:muV}を代入して\eqref{eq:cyclic}を得る。
+巡回恒等式は、64個の固定した三文字の語ごとに第一因子の四つの係数を比較する線型計算である。
+
+外側のflatteningにも、全パラメータで階数を保証する小行列式がある。
+$1|3$ flatteningの行を$1,2,3,4$、列を$123,124,134,234$とすると、それぞれ
+\[
+M_Q=\begin{pmatrix}
+0&0&0&-h^4\\0&0&-h^4&0\\-h^2&0&0&0\\0&h^2&0&0
+\end{pmatrix},\qquad
+M_V=\begin{pmatrix}
+0&0&0&h^4\\0&0&-h^4&0\\h^2&0&0&0\\0&-h^2&0&0
+\end{pmatrix}
+\]
+を得る。行列式は$h^{12}$と$-h^{12}$である。
+$3|1$ flatteningの行を$123,124,134,234$、列を$1,2,3,4$とすると、
+\[
+N_Q=\begin{pmatrix}
+0&0&0&-h^4\\0&0&-h^4&0\\0&-h^2&0&0\\h^2&0&0&0
+\end{pmatrix},\qquad
+N_V=\begin{pmatrix}
+0&0&0&h^4\\0&0&h^4&0\\0&h^2&0&0\\h^2&-h^2&0&0
+\end{pmatrix}
+\]
+となり、行列式は$-h^{12}$と$h^{12}$である。
+よって$h\ne0$の全域で、三つのflatteningの階数は$(4,6,4)$となる。
+
+PBW重なりの両側から得る共通の正規形も記しておく。
+ここでは$abc$を$x_ax_bx_c$の略記とし、Vのパラメータも$h$と書く。
+\begin{center}
+\begin{tabular}{cll}
+\toprule
+重なり & Qの正規形 & Vの正規形\\
+\midrule
+$321$ & $h^2(114-124-113)$ & $h^2(223+124)$\\
+$421$ & $h^2(114+113+123)$ & $h^2(-123+223)$\\
+$431$ & $-h^2\,134$ & $-h^2\,134$\\
+$432$ & $-h^2\,234$ & $-h^2\,234$\\
+\bottomrule
+\end{tabular}
+\end{center}
+添付の\texttt{verify\_qv.py}は、四つのDiamond重なり、三つの関係空間への所属、三つのflatteningの階数を保証する上記の小行列式、巡回恒等式、および\eqref{eq:exceptiondet}を厳密な有理式演算で検証する。
+$W_4$の一次元性はPBW性とKoszul双対のHilbert級数から全パラメータで従い、基準点$h=1$では関係空間の交わりの零空間計算によっても確認する。
+恒等式と非零小行列式が全域で成立するため、標本点での数値計算による推測ではない。
+本文の分離の証明は、この付録の有限行列と次数二の積の計算から読み取れる。
+
+\input{references}
+\end{document}

@@ -1,0 +1,557 @@
+\documentclass[10pt,a4paper]{ltjsarticle}
+\newcommand{\DocShort}{研究ノート v1}
+\input{common}
+\usepackage{needspace}
+\title{四次元AS正則代数の完全分類\\構造・判定・共鳴層に関する研究ノート}
+\author{}
+\date{2026年10月24日\quad 第1版}
+\begin{document}
+\maketitle
+\begin{abstract}
+Hilbert級数$(1-t)^{-4}$を持つ四次元AS正則代数の完全分類を目標とする研究のため、今後再利用できる補題、判定法、境界例、計算証明書、未解決の障害をまとめる。
+公表用原稿に記したQ/V分離定理と中山非共鳴認識定理に加え、PBW chart上の有限正則性証明書、零係数を許すskew多項式族のFrobenius対合、対角中山自己同型に対するtwisted tensorの次元公式を詳述する。
+Frobeniusモジュライとquadratic Koszul locusの違いを示す具体例を含む。
+本ノートは作業履歴ではなく、次の研究で参照する数学的資料である。
+\end{abstract}
+\tableofcontents
+\clearpage
+
+\section{範囲と結果の状態}
+基礎体は、特記しない限り標数零の代数閉体$k$とする。
+主要な対象は、次数一で生成されたconnected gradedな四次元AS正則代数で、Hilbert級数が$(1-t)^{-4}$であるものとする。
+このHilbert級数は多項式増大を自動的に含む。
+従って、成長条件を取り除いた正則代数の分類とは異なる問題である。
+
+\begin{longtable}{p{0.14\linewidth}p{0.49\linewidth}p{0.27\linewidth}}
+\toprule
+分類 & 内容 & 本版の位置づけ\\\midrule
+\endhead
+既知基盤 & 14641解消、Koszul--Frobenius双対性、twisted superpotential & 原典を引用して使用する。\\
+証明済み & $\AQ_h\not\simeq\AV_s$、すべての$h,s\ne0$ & 公表用原稿の中心定理。\\
+証明済み & 中山四次非共鳴条件からskew polynomial表示、$U/S_4$分類 & 新規性の最終確認は別に残る。\\
+既知理論の整理 & PBWの四重なりとflatteningによる有限判定 & 再利用可能な証明書として定式化。\\
+直接証明 & 零係数境界の対合階数と順序集合の上集合 & 検証基準例。独創性は主張しない。\\
+直接証明 & 対角中山自己同型に対する候補テンソル空間の次元 & 共鳴層探索の入力。\\
+反例・区別 & FrobeniusでHilbert級数が正しくても非二次・非Koszulとなる例 & 大きい補助モジュライを使う際に必要。\\
+未解決 & 全共鳴層、非半単純層、全体の網羅性、一般の有限Koszul判定 & 研究計画に継続課題を定める。\\
+\bottomrule
+\end{longtable}
+
+\section{基礎となる有限データ}
+\subsection{14641解消と仮定の確認}
+通常の有限型AS正則性の枠組みで、自明加群が有限階数の最小自由解消を持つとする。
+$p(t)=H_A(t)^{-1}=(1-t)^4$とAS-Gorenstein双対性から
+$p(t)=t^\ell p(t^{-1})$となり、AS indexは$\ell=4$である。
+最小性と双対最小性を合わせると、第二自由加群の全シフトは2でなければならない。
+従って
+\[
+0\to A(-4)\to A(-3)^4\to A(-2)^6\to A(-1)^4\to A\to k\to0
+\]
+が得られる。
+この議論では、Hilbert分母の係数だけを見てBetti数を読み取るのではなく、シフトが確定した後に係数比較を使っている。
+一般の解消では異なるホモロジー次数の項がEuler多項式で打ち消し合うため、この順序が必要である。
+
+\subsection{Koszul複体}
+$V=A_1$、$R\subset V^{\otimes2}$を関係空間とし、
+\[
+W_0=k,\quad W_1=V,\quad W_n=
+\bigcap_{a+b=n-2}V^{\otimes a}\otimes R\otimes V^{\otimes b}
+\]
+とおく。
+二次双対$E=T(V^*)/(R^\perp)$に対して$W_n=E_n^*$である。
+左Koszul複体は$K_n=A\otimes W_n$であり、$W_n\subset V\otimes W_{n-1}$を用いた左端の乗法で微分を定める。
+Koszul性は、この複体が$k$の解消になることに相当する。
+
+有限次元Frobenius双対性を用いる際には、次の論理を区別する。
+\[
+\begin{gathered}
+A\text{ がKoszul},\quad E=A^!\text{ が有限次元Frobenius}\\
+\Longrightarrow\quad
+A\text{ が有限大域次元かつAS-Gorenstein}.
+\end{gathered}
+\]
+さらに$H_E(t)=(1+t)^4$ならKoszul恒等式により$H_A(t)=(1-t)^{-4}$となり、成長条件も満たす。
+Koszul性を抜いたまま、この矢印を適用してはならない\cite{LPWZ,BSW}。
+
+\subsection{四次テンソルと同型}
+対象の代数では$W_4=kw$が一次元で、$R=\partial^2w$である\cite{MS,MScorr}。
+従って、実際の正則点同士については
+\[
+A(w)\simeq A(w')\quad\Longleftrightarrow\quad
+g^{\otimes4}(kw)=kw'\text{ for some }g\in\GL(V)
+\]
+となる。
+ただし、任意の四次テンソルが正則代数を定めるわけではない。
+また、四次元では関係式は二階偏微分であり、三次元3-Calabi--Yau代数の通常のpotentialの一次偏微分と同じ操作ではない。
+通常のGinzburg dgaの次数零集中条件を、そのまま四次元の判定に読み替えない。
+
+\section{ordered PBW chartの有限正則性証明書}
+\begin{theorem}\label{thm:pbwcertificate}
+四つの生成元$x_1,\ldots,x_4$に対し、ある許容単項式順序で先頭語が$x_jx_i$、$i<j$となる六つのmonicな二次関係式を取る。
+各関係式の右辺の語は先頭語より小さいと仮定する。
+四つの重なり$x_kx_jx_i$、$i<j<k$がすべて解消するとき、$A$はPBW基底を持ち、$H_A(t)=(1-t)^{-4}$、Koszul、大域次元4である。
+さらに$0\ne w\in W_4$の$1|3,2|2,3|1$ flatteningの階数がそれぞれ$4,6,4$であることと、$A$がAS正則であることは同値である。
+\end{theorem}
+\begin{proof}
+長さ二の異なる先頭語の間には包含曖昧さがない。
+重なり曖昧さは、厳密に下降する三文字$kji$の四つに限られる。
+Diamond lemma\cite{Bergman}から順序付き単項式$x_1^{a_1}\cdots x_4^{a_4}$が基底となり、所定のHilbert級数を得る。
+二次Gr\"obner基底を持つのでKoszulである。
+Koszul恒等式より
+$H_E(t)=(1+t)^4$、従って$\dim W_i=(1,4,6,4,1)$、$W_i=0$、$i\geq5$である。
+Koszul解消から大域次元4が従う。
+
+最高成分$E_4$の双対を$w$で同定すると、三つのflatteningは
+$E_p\otimes E_{4-p}\to E_4$、$p=1,2,3$の双対である。
+その許される最大階数は$4,6,4$であり、全て最大であることは最高積対合の非退化性、すなわち$E$のFrobenius性と同値である。
+Koszul--Frobenius双対性から結論を得る。
+\end{proof}
+
+\subsection{係数空間の大きさ}
+例えば次数辞書式順序$x_4>x_3>x_2>x_1$を用い、右辺を既に順序付けた二次単項式に限る。
+先頭語$21,31,32,41,42,43$ごとに許される右辺の語数は
+\[
+4,\ 7,\ 7,\ 9,\ 9,\ 9
+\]
+であり、合計45係数である。
+全10個の順序付き二次語を六つの関係式に無条件で入れた60係数の表示では、指定した単項式順序で必ず減少するとは限らない。
+停止する還元を先に保証し、四つの重なりの還元から係数方程式を作ることが必要である。
+
+\subsection{この判定が証明しないもの}
+任意の正則代数が基底変更後にこのPBW chartに入ることは証明していない。
+従って、このchartの全係数を解いても全体の完全分類にはならない。
+PBW性がない場合に、$\dim W_2=6$, $\dim W_3=4$, $\dim W_4=1$, $W_5=0$と完全対合だけでKoszul性が従うかは、別に検討しなければならない。
+有限次数でのHilbert一致や有限次元双対の候補検査を、全解消の完全性と同一視しない。
+
+\section{零係数を許したskew族の境界}
+本節では、公表用原稿の$q_{ij}$とは関係式の向きが逆なので、パラメータを$p_{ij}$と書く。
+\[
+B_p=k\langle x_1,x_2,x_3,x_4\rangle/
+(x_jx_i-p_{ij}x_ix_j\mid i<j),\qquad p_{ij}\in k.
+\]
+非零の場合は、公表用原稿の$q_{ij}=p_{ij}^{-1}$に対応する。
+
+\begin{proposition}\label{prop:boundary}
+すべての$p$について$B_p$はKoszulであり、$H_{B_p}(t)=(1-t)^{-4}$、$\gldim B_p=4$である。
+しかしAS正則であるための必要十分条件は、六つの$p_{ij}$がすべて非零であることである。
+\end{proposition}
+\begin{proof}
+$x_kx_jx_i$のどちらの還元も
+$p_{ij}p_{ik}p_{jk}x_ix_jx_k$となるので、前節のPBW部分がすべての$p$に適用される。
+双対$E_p$の関係式は
+\[
+y_i^2=0,\qquad y_iy_j=-p_{ij}y_jy_i\quad(i<j)
+\]
+であり、下降するsquarefree語$y_I$が基底である。
+$I\sqcup J=\{1,2,3,4\}$のとき
+\begin{equation}\label{eq:paircoefficient}
+y_Iy_J=(-1)^{N(I,J)}
+\prod_{\substack{i\in I,\ j\in J\\i<j}}p_{ij}\ \omega,
+\qquad \omega=y_4y_3y_2y_1,
+\end{equation}
+ただし$N(I,J)=\#\{(i,j)\in I\times J:i<j\}$である。
+交わりがあれば積は零である。
+次数$p$と$4-p$の積対合行列$F_p$は、補集合の位置にだけ非零になりうる成分を持つ。
+各$p_{ij}$が行列式に現れる回数は、$i\in I$, $j\notin I$, $|I|=p$である$I$の個数$\binom2{p-1}$だから、
+\begin{equation}\label{eq:detFp}
+\det F_p=\pm\prod_{i<j}p_{ij}^{\binom2{p-1}}
+\qquad(p=1,2,3)
+\end{equation}
+となる。従ってFrobenius性は全係数の非零性と同値である。
+\end{proof}
+
+この例は、Hilbert級数、Koszul性、大域次元が完全に一定でも、AS-Gorenstein性が失われうることを示す。
+正則性判定から最高積対合を省略することはできない。
+
+\subsection{階数を支配する順序集合}
+$p_{ij}=0$である組ごとに$i\prec j$と置き、推移閉包を取った順序集合を$P_p$とする。
+元の添字順序と矛盾しないので、これは半順序である。
+
+\begin{proposition}\label{prop:poset}
+\[
+\rank F_p=\#\{I\subset\{1,2,3,4\}: |I|=p,
+\ I\text{ は }P_p\text{ の上集合}\}.
+\]
+\end{proposition}
+\begin{proof}
+\eqref{eq:paircoefficient}の行$I$が非零であるための必要十分条件は、$I$から補集合へ向かう零係数の辺が存在しないことである。
+これは$i\in I$かつ$i\prec j$なら$j\in I$であることに等しい。
+その条件は推移閉包を取っても変わらない。
+各非零行の非零列は相異なる補集合なので、非零行数が階数に一致する。
+\end{proof}
+
+六つの係数の零・非零パターンは$2^6=64$個である。
+得られる階数三つ組とパターン数は次の通りである。
+\begin{center}
+\begin{tabular}{cc|cc|cc}
+\toprule
+$(\rank F_1,\rank F_2,\rank F_3)$&個数&三つ組&個数&三つ組&個数\\\midrule
+$(1,1,1)$&8&$(1,1,2)$&4&$(1,2,1)$&2\\
+$(1,2,2)$&6&$(1,3,3)$&1&$(2,1,1)$&4\\
+$(2,1,2)$&1&$(2,2,1)$&6&$(2,2,2)$&13\\
+$(2,3,2)$&3&$(2,3,3)$&4&$(3,3,1)$&1\\
+$(3,3,2)$&4&$(3,4,3)$&6&$(4,6,4)$&1\\\bottomrule
+\end{tabular}
+\end{center}
+例えば$p_{12}=0$だけなら$(3,4,3)$となり、すべて零なら全順序の上集合を数えるので$(1,1,1)$となる。
+この表は同型類や順序集合の同型類の分類表ではなく、固定した座標での零パターンの表である。
+\texttt{verify\_boundary.py}は、実際の有理数行列の消去による階数と上集合の数を独立に比較する。
+
+\section{FrobeniusモジュライとKoszul条件の隔たり}
+\cite{BILN}の補助モジュライは、次数ベクトル$(1,4,6,4,1)$を持つFrobenius代数を扱う。
+Koszul条件はその定義に含めていない。
+この区別は形式的な注意にとどまらず、具体的な例によって見える。
+
+\begin{example}\label{ex:connected_sum}
+可換次数付き代数
+\begin{equation}\label{eq:connectedsum}
+E=\frac{k[x,y,z,w]}{(xz,xw,yz,yw,x^3,y^3,z^3,w^3,
+x^2y^2-z^2w^2)}
+\end{equation}
+は次数一で生成され、Hilbert級数$(1+t)^4$を持つFrobenius代数だが、二次的でなくKoszulでもない。
+\end{example}
+\begin{proof}
+次数ごとの基底は次の通りである。
+\[
+\begin{array}{c|l}
+0&1\\
+1&x,y,z,w\\
+2&x^2,xy,y^2,z^2,zw,w^2\\
+3&x^2y,xy^2,z^2w,zw^2\\
+4&\omega=x^2y^2=z^2w^2.
+\end{array}
+\]
+これより高い次数は消える。
+最高成分への積において、次数1と3の対合は置換行列であり、次数2の対合は二つの$3\times3$反転行列の直和である。
+従ってすべて非退化であり、$E$はFrobeniusである。
+一方、可換多項式環における定義イデアルの二次部分は$xz,xw,yz,yw$だけであり、これらから$x^3=0$は従わない。
+実際、$y=z=w=0$とすると、その二次関係の商から$k[x]$への全射が残る。
+従って定義イデアルは二次式では生成されず、次数一生成のKoszul代数は二次的であることから非Koszulである。
+\end{proof}
+
+この例は二つのbinary complete intersection
+$k[x,y]/(x^3,y^3)$と$k[z,w]/(z^3,w^3)$のconnected sumである。
+新しい構成としての独創性は主張しない。
+\cite[Question 2.12]{BILN}を二次性の仮定なしに文字どおり読むと、この例が肯定的な解答になる。
+ただし、研究上重要な次の問いは残る。
+
+\begin{problem}
+二次的なFrobenius代数$E$で$H_E(t)=(1+t)^4$なら、$E$は必ずKoszulか。
+そうでないなら、この固定したHilbert級数の中でKoszul性を有限の代数条件で判定できるか。
+\end{problem}
+一般の大きい次元での反例や、任意に長く線型な初期解消を持つ例を、この特定のHilbert級数への解答として使うことはできない。
+
+\section{対角中山自己同型と巡回語の有限計算}
+\subsection{候補空間}
+$\nu(x_i)=\lambda_i x_i$とし、右巡回$\tau(abcd)=dabc$を用いる。
+\[
+\mathcal W_\nu=\ker\bigl((\nu\otimes\id^{\otimes3})\tau+\id\bigr)
+\]
+を候補テンソル空間とする。
+これは正則性を課す前の線型空間である。
+巡回軌道のprimitive lengthは$r=1,2,4$のいずれかである。
+
+\begin{lemma}\label{lem:orbit}
+primitive blockが$(i_1,\ldots,i_r)$である巡回軌道が$\mathcal W_\nu$に寄与する次元は
+\[
+\begin{cases}
+1&\lambda_{i_1}\cdots\lambda_{i_r}=(-1)^r,\\
+0&\text{それ以外}
+\end{cases}
+\]
+である。
+\end{lemma}
+\begin{proof}
+軌道上の係数は、巡回恒等式により一つを指定すれば他が逐次決まる。
+一巡した後の係数の比は$(-1)^r\lambda_{i_1}\cdots\lambda_{i_r}$である。
+これが1であるときだけ非零の解があり、その解空間は一次元となる。
+\end{proof}
+
+\subsection{全ての指数型}
+\begin{center}
+\begin{tabular}{cclp{0.43\linewidth}}
+\toprule
+指数型&型の個数&巡回軌道&寄与条件\\\midrule
+$(4)$&4&長さ1が1個&$\lambda_i=-1$\\
+$(3,1)$&12&長さ4が1個&$\lambda_i^3\lambda_j=1$\\
+$(2,2)$&6&長さ4と長さ2&$(\lambda_i\lambda_j)^2=1$と$\lambda_i\lambda_j=1$\\
+$(2,1,1)$&12&長さ4が3個&$\lambda_i^2\lambda_j\lambda_k=1$\\
+$(1,1,1,1)$&1&長さ4が6個&$\prod_i\lambda_i=1$\\\bottomrule
+\end{tabular}
+\end{center}
+指示関数を$[P]\in\{0,1\}$と書けば、
+\begin{align}\label{eq:candidatedim}
+\dim\mathcal W_\nu={}&\sum_i[\lambda_i=-1]
++\sum_{i\ne j}[\lambda_i^3\lambda_j=1]\notag\\
+&+\sum_{i<j}\bigl([(\lambda_i\lambda_j)^2=1]+[\lambda_i\lambda_j=1]\bigr)\notag\\
+&+3\sum_{\substack{i;\ j<k\\j,k\ne i}}[\lambda_i^2\lambda_j\lambda_k=1]
++6[\lambda_1\lambda_2\lambda_3\lambda_4=1].
+\end{align}
+特に$\nu=\id$では
+\[
+\dim\mathcal W_{\id}=0+12+12+36+6=66.
+\]
+独立な検算として、巡回群の指標による射影からも
+\[
+\frac14(4^4-4+4^2-4)=66
+\]
+を得る。
+非共鳴条件$\NR$の下ではsquarefreeな6軌道だけが残り、次元は6である。
+この6は、正則代数のモジュライの次元を直接計算したものではない。
+固定した$\nu$についてさらに階数・完全性の条件と中心化群による同型を課す必要がある。
+
+\subsection{共鳴条件の改善に関するメモ}
+$\nu^{\otimes4}w=w$だけからは純粋な$x_i^4$に$\lambda_i^4=1$が必要である。
+しかしsigned cyclicityを使えば、実際の必要条件は$\lambda_i=-1$である。
+従って、対角化した後の候補の列挙では、$\lambda_i=1,i,-i$における純粋四乗は除外できる。
+公表用原稿の単純な非共鳴定理は34個の条件で統一して記述した。
+より弱い条件の下で認識定理を主張する際には、対角化する前の非半単純の場合まで改めて確認する必要がある。
+本版ではこの改善を、対角自己同型の候補空間の計算として用いる。
+
+\section{非共鳴領域の構造と次の問い}
+公表用原稿の証明で重要なのは、$w$がsquarefreeになるだけではなく、各文字対に一つずつ二項関係が生じ、その両係数が非零になることである。
+前半には多項式増大を用い、後半にはFrobenius双対性を用いる。
+従って、成長条件を除いた一般化で同じ結論を主張するには、自由二生成商を排除する別の仮定が必要となる。
+
+\subsection{固有値固定の問題}
+$q_{ji}=q_{ij}^{-1}$とすると、中山スペクトル写像は
+\[
+(\Gm)^6\longrightarrow
+D:=\{(\lambda_1,\ldots,\lambda_4):\lambda_1\lambda_2\lambda_3\lambda_4=1\},
+\qquad\lambda_i=\prod_jq_{ji}
+\]
+である。これは全射なトーラス準同型で、核は$(\Gm)^3$である。
+実際、$q_{12},q_{13},q_{23}$を自由に選び、最初の三つの$\lambda_i$から$q_{14},q_{24},q_{34}$を順に解ける。
+
+したがって、非共鳴な固有値を固定しても三次元の代数族が残る。
+一方、候補テンソル空間は六次元、射影化すると$\mathbb P^5$である。
+ここで正則点がどのような二項式方程式を満たすかを明示することは、次の共鳴層に進む前の良い小問題である。
+既に同型類自体は量子パラメータで分かっているので、目的は新しい例の発見ではなく、テンソル側の有限方程式と代数側の正則性の対応を理解することである。
+
+\subsection{相対モジュライの課題}
+$k$点の分類は$U/S_4$で得られている。
+任意の基底$S$上の族に拡張するには、少なくとも次を示す必要がある。
+\begin{enumerate}
+\item 相対$W_4$が直線束になり、巡回恒等式から中山自己同型が基底変換と可換に定まる。
+\item 非共鳴条件が基底上の開条件として表される。
+\item 有限エタール被覆の後に固有値を順序付け、固有直線束に分解できる。
+\item 各直線束を局所自明化して得る$q_{ij}$の張り合わせが、トーラスと$S_4$の半直積作用に一致する。
+\end{enumerate}
+これを実施するまでは、$k$点のgroupoidの記述を相対モジュライスタックの同値と同一視しない。
+
+\Needspace{16\baselineskip}
+\section{最初の\texorpdfstring{$(3,1)$}{(3,1)}共鳴層の試験族}
+\subsection{表示と必要十分なDiamond条件}
+すべての$q_{ij}$を非零とし、通常のskew関係のうち一つだけを
+\begin{equation}\label{eq:firstwall}
+x_3x_4=q_{34}x_4x_3+\rho x_1^2
+\end{equation}
+に変更する。他の五つは$x_ix_j=q_{ij}x_jx_i$である。
+$\rho=0$なら量子アフィン空間である。
+$\rho\ne0$の場合、PBW性の条件は
+\begin{equation}\label{eq:wallconditions}
+q_{13}q_{14}=1,\qquad q_{12}^2q_{23}q_{24}=1
+\end{equation}
+となる。
+
+これをOre拡大で確認できる。
+$B=k\langle x_1,x_2,x_3\rangle/(x_ix_j-q_{ij}x_jx_i)$とし、
+\[
+\sigma(x_i)=q_{i4}^{-1}x_i,\qquad
+\delta(x_1)=\delta(x_2)=0,\qquad
+\delta(x_3)=-q_{34}^{-1}\rho x_1^2
+\]
+と置く。
+$\delta$が$\sigma$-derivationとして$B$上で定まる条件は、$x_1x_3-q_{13}x_3x_1$と$x_2x_3-q_{23}x_3x_2$の像が零になることである。
+それぞれ
+\[
+\rho q_{34}^{-1}(q_{13}-q_{14}^{-1})x_1^3,
+\qquad
+-\rho q_{34}^{-1}(q_{24}^{-1}q_{12}^{-2}-q_{23})x_1^2x_2
+\]
+となるので、ちょうど\eqref{eq:wallconditions}を得る。
+この条件下で$B[x_4;\sigma,\delta]$が\eqref{eq:firstwall}の代数であり、graded Ore拡大の正則性から四次元AS正則となる。
+これは既知型の構成であり、新しい族としては主張しない。
+
+\subsection{中山自己同型と共鳴の確認}
+以下、\eqref{eq:wallconditions}を仮定する。
+この代数の中山自己同型は対角であり、本文のMori--Smith規約では
+\begin{equation}\label{eq:wallnakayama}
+\begin{aligned}
+\nu(x_1)&=q_{12}^{-1}x_1,&
+\nu(x_2)&=q_{12}^{3}x_2,\\
+\nu(x_3)&=\frac{q_{13}q_{23}}{q_{34}}x_3,&
+\nu(x_4)&=q_{14}q_{24}q_{34}x_4.
+\end{aligned}
+\end{equation}
+特に、固有値を$\lambda_i$と書けば
+\[
+\lambda_1^3\lambda_2=1,\qquad
+\lambda_3\lambda_4=\lambda_1^2
+\]
+であり、$(3,1)$型の追加共鳴が実際に生じる。
+
+\begin{proof}
+Shen--GuoのOre拡大公式\cite[Theorem~0.1 (=~3.9)]{SG}は、双加群の右側をねじる規約の中山自己同型$\mu$について
+\[
+\mu_A|_B=\sigma^{-1}\mu_B,\qquad
+\mu_A(x_4)=\operatorname{hdet}(\sigma)x_4+b,
+\quad b\in B_1
+\]
+を与える。この$\mu$は、本文で用いるMori--Smith規約の$\nu$の逆である。
+$B$の最高次テンソルは三変数に関して多重線形なので、
+\[
+\operatorname{hdet}(\sigma)=(q_{14}q_{24}q_{34})^{-1}.
+\]
+補正項$b$は次のトーラス作用から消える。
+任意の$s_1,s_2,s_3\in k^\times$について
+\[
+(x_1,x_2,x_3,x_4)\longmapsto
+(s_1x_1,s_2x_2,s_3x_3,s_1^2s_3^{-1}x_4)
+\]
+は、$\rho x_1^2$の項も含めて関係式を保つ。
+graded中山自己同型の一意性から$\mu_A$はこの作用と可換である。
+四つの生成元の指標$e_1,e_2,e_3,2e_1-e_3$は相異なるため、
+$\mu_A$は各生成元の直線を保ち、従って$b=0$である。
+
+公式を逆にして$\nu_A|_B=\nu_B\sigma$を得る。
+三変数skew多項式環の公式と合わせると、簡約前の固有値は
+\[
+\left((q_{12}q_{13}q_{14})^{-1},\quad
+\frac{q_{12}}{q_{23}q_{24}},\quad
+\frac{q_{13}q_{23}}{q_{34}},\quad
+q_{14}q_{24}q_{34}\right)
+\]
+である。\eqref{eq:wallconditions}を代入すれば\eqref{eq:wallnakayama}となる。
+\end{proof}
+
+\subsection{追加共鳴が一つだけの非skewな具体点}
+\[
+q_{12}=2,\quad q_{13}=3,\quad q_{23}=5,\quad q_{34}=7,
+\qquad q_{14}=\frac13,\quad q_{24}=\frac1{20},\quad\rho=1
+\]
+と取ると、\eqref{eq:wallconditions}が成立し、中山固有値は
+\begin{equation}\label{eq:wallpoint}
+(\lambda_1,\lambda_2,\lambda_3,\lambda_4)
+=\left(\frac12,8,\frac{15}{7},\frac7{60}\right)
+\end{equation}
+となる。これらは互いに異なる。
+$|\alpha|=4$かつ$\lambda^\alpha=1$を仮定すると、素数$3,5,7$の指数の比較から
+$\alpha_3=\alpha_4$、素数$2$の指数から
+$-\alpha_1+3\alpha_2-2\alpha_4=0$を得る。
+総次数の条件と合わせて
+\[
+\alpha_2=1,\qquad \alpha_1=3-2\alpha_4
+\]
+である。非負性により$\alpha_4=0,1$だけが可能なので、四次の共鳴は
+\[
+\alpha=(1,1,1,1),\qquad \alpha=(3,1,0,0)
+\]
+に限られる。従って、これは追加共鳴が$(3,1)$型の一つだけである点である。
+
+この具体点の代数は、いかなるskew多項式環ともgraded同型ではない。
+実際、同型は中山自己同型を共役する。
+\eqref{eq:wallpoint}が単純スペクトルであるため、skew多項式環への同型があれば、
+各$x_i$は相手の座標生成元の非零スカラー倍に送られる。
+しかし\eqref{eq:firstwall}の左辺と第一項の像は、二つの相異なる座標の積の多重次数を持ち、
+非零の$x_1^2$の像は第三の座標の平方の多重次数を持つ。
+skew多項式環の多重次数分解とPBW基底から、これらが相殺することはない。
+これは矛盾であり、非共鳴条件を外した境界で非skewなAS正則代数が現れることを示す。
+
+\subsection{何が研究上の次の問題か}
+この族が示すのは、一つの追加単項式を許しても結合的なPBW表示には二つの条件が必要になるということである。
+スペクトルの共鳴を発見することと、実際に関係式が整合することを区別できる。
+次に調べるべきなのは、この型の共鳴で他のtwisted tensorが正則になるか、なる場合にはこのOre表示に変換できるか、である。
+この族が$(3,1)$共鳴層を網羅するかは未解決であり、本節はその全体の分類を主張しない。
+
+\section{中山固有空間上の積を使う一般的手順}
+\subsection{Q/Vから抽出される方法}
+Q/Vについては中山自己同型の特性多項式は同じであり、同じパラメータならJordan型も同じである。
+しかし、$E_\lambda\otimes E_{-\lambda}$上の反交換子写像は異なる。
+一般には固有値の組と$c\in k$について
+\[
+F_{\lambda,\mu,c}:E_\lambda\otimes E_\mu\longrightarrow A_2,
+\quad u\otimes v\longmapsto uv-cvu
+\]
+を調べる。
+\begin{enumerate}
+\item 単純スペクトルでは各固有空間が直線なので、積の零・非零や二つの積の比が使える。
+\item 重複スペクトルでは$\rank F$と$\ker F$を調べる。
+\item $\ker F$が非零でも、それが分解可能テンソルを含むとは限らない。
+\item 従って、生成元の対の存在を判定するには$\mathbb P(\ker F)$とSegre多様体の交わりを見る。
+\end{enumerate}
+Q/Vの特殊点では$F$そのものが単射なので、最後の交差問題を計算する必要がなかった。
+
+\subsection{非半単純な場合}
+中山自己同型が対角化できない場合は、固有空間だけでなく一般化固有空間とそのJordan filtrationを使う。
+乗法の自然性から、半単純部分の固有値は積に対して乗法的に振る舞う。
+unipotent部分の対数が導分として作用する状況では、関係空間がその導分に不変になる条件も利用できる。
+この対数と導分の議論を使う際には、標数零、局所有限性、各次数における冪零性を明記し、形式的な級数を無条件に代数全体へ適用しない。
+本版ではその層の分類はまだ行っていない。
+
+\section{幾何学的分類へ進む際の注意}
+\subsection{point schemeとline scheme}
+三次元の経験から、point schemeだけで全てが復元できると予想するのは早い。
+四次元では、点スキームの次元、長さ、退化の様子が多様であり、line schemeなどの追加データが必要な例がある\cite{Rogalski}。
+逆に、長さ20の点スキームや最小次元のline schemeから関係式を復元する既知結果もあるため、その特殊な再構成を新規の目標として再提出しない。
+先行研究の正確な適用仮定を確認し、まだ覆われていない層を選ぶ。
+
+\subsection{Poisson構造と変形}
+Pym\cite{Pym}の六族は、可換多項式環のCalabi--Yau変形とPoisson構造の分類を結び付ける強い基盤である。
+しかし、形式的または解析的な量子化の分類、代数的な族の一般点の分類、全特殊値を含む代数同型の分類は同じではない。
+新しいプロジェクトでは、Poisson構造から得られる対象の範囲と、その範囲の外の代数を分ける必要がある。
+Matviichuk--Pym--Schedler\cite{MPS}の$q$-symmetric algebraの変形は、共鳴層の具体的構成と比較する上で特に重要である。
+
+\subsection{K3型の不変量}
+四次テンソルのSchur--Weyl成分から得るflag variety上の零点集合は、既知族を区別する有力な候補である\cite{BI}。
+その一部がK3曲面になるという事実は、四次元の幾何学的avatarを探す動機になる。
+ただし、同じK3曲面を持つ二つの代数が同型か、必要なline bundleや自己同型などの付加データは何か、構成が退化へ延長するか、を別に調べなければならない。
+現在はその完全な再構成定理を主張していない。
+
+\section{変形計算の基準検査}
+\subsection{内部次数の規約}
+次数一の生成元を持つ可換多項式環$S=k[x_1,\ldots,x_4]$について、内部次数零のHKR表示は
+\[
+\HH^n(S)_0\simeq \Sym^n(V)\otimes\bigwedge^n(V^*)
+\]
+である。従って次元は
+\[
+(\dim\HH^0_0,\ldots,\dim\HH^4_0)=(1,16,60,80,35).
+\]
+導分の内部次数が$-1$であることを数え忘れると、$\binom4n$だけを答えてしまう。
+これは実装および文献の規約を比較する際の必須の検査例である。
+対象が代数$A$なのか$\operatorname{qgr}A$なのかでも値が変わるため、表の見出しに対象と次数規約を残す。
+
+\subsection{接空間の全射性と成分の主張}
+接写像の全射性だけから、像の閉包が既約成分であると推論することは一般にはできない。
+例えば尖点曲線$C=\Spec k[u,v]/(v^2-u^3)$の平面への閉埋め込みは、原点で
+\[
+T_0C\longrightarrow T_0\mathbb A^2
+\]
+が同型だが、像の閉包は平面の既約成分ではない。
+従ってKodaira--Spencerの計算から成分を主張する際には、源の滑らかさ、障害理論、形式的滑らかさ、局所次元など、用いる判定法の正確な仮定を確認する。
+本版の二つの主定理は、こうした成分判定には依存しない。
+
+\section{再現可能性と次回の開始点}
+\subsection{収録コード}
+\begin{description}
+\item[\texttt{verify\_qv.py}] 二族の定義関係、四つのPBW重なり、最高Koszulテンソル、$6\times6$表示行列、外側flatteningの非零小行列式、中山の巡回恒等式、特殊点の反交換子小行列式を検証する。SymPyを用いた厳密計算である。
+\item[\texttt{verify\_boundary.py}] 64の零パターンについて256の重なりと192の積対合を検査し、行列階数・行列式・上集合公式を照合する。Python標準ライブラリのみで動く。
+\item[\texttt{verify\_spectral.py}] 巡回語の全軌道を列挙し、式\eqref{eq:candidatedim}と独立に次元を数える。非共鳴な有理数例、CY例、繰り返し固有値の例を検査する。
+\end{description}
+計算出力は\texttt{certificates/}に収録する。
+各コードのPASSはそのコードが検証する有限恒等式についてのものであり、一般の完全分類を機械的に証明したことを意味しない。
+
+\subsection{次に行うべき具体的作業}
+\begin{enumerate}
+\item 公表用原稿の独立精査と、非共鳴認識定理の先行研究調査を完了する。
+\item Q族内・V族内のパラメータ同型関係を、中山自己同型の中心化群から計算する。
+\item 一つの$(3,1)$共鳴を持つ対角スペクトルについて、全候補テンソルの正則部分を分類する。
+\item PBW chartの被覆が足りない具体的な層を一つ選び、有限完全性証明書を構成する。
+\end{enumerate}
+Q/Vの$s^8=-1$は処理済みであり、未解決の例外として扱わない。
+既知の77族の一覧は網羅性の証明ではなく、ベンチマークとして使う。
+研究の方向を変えるときも、証明済みの定理、適用範囲、未解決の障害を同時に更新する。
+
+\input{references}
+\end{document}

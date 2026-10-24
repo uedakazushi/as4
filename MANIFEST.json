@@ -1,0 +1,134 @@
+{
+  "project": "Four-dimensional AS-regular classification research",
+  "version": "20261024_v1",
+  "language": "Japanese",
+  "document_engine": "LuaLaTeX",
+  "status": "Research first version; public-facing manuscript draft, not published or peer reviewed",
+  "complete_classification": "not obtained",
+  "main_results_with_proofs": [
+    "Q_h is not isomorphic to V_s for any nonzero h,s",
+    "Recognition and isomorphism classification on the NR_4 Nakayama locus"
+  ],
+  "novelty_status": "Final literature-priority review remains open",
+  "exact_verifiers_passed": [
+    "verify_qv.py",
+    "verify_boundary.py",
+    "verify_spectral.py"
+  ],
+  "pdf_checks": {
+    "cross_references_resolved": true,
+    "tex_warnings": 0,
+    "visual_review": "All pages reviewed in rendered form, with detailed checks and corrections"
+  },
+  "documents": [
+    {
+      "file": "as4_notes_ja_20261024_v1.pdf",
+      "pages": 13
+    },
+    {
+      "file": "as4_paper_ja_20261024_v1.pdf",
+      "pages": 9
+    },
+    {
+      "file": "as4_plan_ja_20261024_v1.pdf",
+      "pages": 7
+    }
+  ],
+  "files": [
+    {
+      "file": "NEXT_THREAD_PROMPT_ja.txt",
+      "bytes": 3773,
+      "sha256": "c7a24e73de54e04ed1f9f374ffab4f6b47576d8510ce88bf0c62896042ce6111"
+    },
+    {
+      "file": "README_ja.txt",
+      "bytes": 5834,
+      "sha256": "41710539cc5f685fee93fc4af68c4b9c85477654b51f71c6068d159c408b7bbb"
+    },
+    {
+      "file": "as4_notes_ja_20261024_v1.pdf",
+      "bytes": 998021,
+      "sha256": "e1bd664c9b557fb6cfa69303dfce5d4d1d61a5e577ffe3d393c366c6aa875c33"
+    },
+    {
+      "file": "as4_notes_ja_20261024_v1.tex",
+      "bytes": 31375,
+      "sha256": "01707a61e43effa1afc6b66d49ce25edfcb78ab006435b49893ca1567e5d8569"
+    },
+    {
+      "file": "as4_paper_ja_20261024_v1.pdf",
+      "bytes": 946336,
+      "sha256": "a176fc7cd3d3760abf7f2ca92196fc790a4834ce0ec08ece9159ddb9d6d232fb"
+    },
+    {
+      "file": "as4_paper_ja_20261024_v1.tex",
+      "bytes": 25342,
+      "sha256": "b40170ff25fc43928cce1cde7863de0b4c7639f8a2c1fba73b024f48149afda9"
+    },
+    {
+      "file": "as4_plan_ja_20261024_v1.pdf",
+      "bytes": 842742,
+      "sha256": "89ffb4bf98eaea92a9a0017dd11ca6d332989c867759ef6f840973d8bc19905d"
+    },
+    {
+      "file": "as4_plan_ja_20261024_v1.tex",
+      "bytes": 16876,
+      "sha256": "4f1b63f8d872d9791968fcaf75e3c90e13e51dbee3b3fc8793b917b37b31596f"
+    },
+    {
+      "file": "certificates/boundary_certificate.json",
+      "bytes": 167863,
+      "sha256": "983a634a4a035169a08368693c5b0c9ac14ba6f08eb44a5aefca859dd2d67b09"
+    },
+    {
+      "file": "certificates/qv_certificate.json",
+      "bytes": 7864,
+      "sha256": "1ebfbf1d104e513bd8c3f9111a00df60b94ba4522ee663ffb485755873b7bb3e"
+    },
+    {
+      "file": "certificates/spectral_certificate.json",
+      "bytes": 500565,
+      "sha256": "63ba781fc72915e8689f9d0eff8755bac6a0e352258b2e458d76453a33a6655a"
+    },
+    {
+      "file": "code/build_pdfs.py",
+      "bytes": 2255,
+      "sha256": "1f5eeac1dfa757d3572826260a5449c105a9ab2c0e77962c29f8a7f2f4fc7943"
+    },
+    {
+      "file": "code/run_all.py",
+      "bytes": 1106,
+      "sha256": "ebc16805b1a655bac171e06650804ef7a8fdd22dcc4f372c5194e0ea96ae0f5a"
+    },
+    {
+      "file": "code/verify_boundary.py",
+      "bytes": 8986,
+      "sha256": "a47b01a0f49dbfbb9dedfb90c6e6a0336320a5f7cb2041aa1103c78e4bfefbde"
+    },
+    {
+      "file": "code/verify_qv.py",
+      "bytes": 7916,
+      "sha256": "11067d1dd71b4bcbddcff7c5a06b2f0299c3f985b47ab643009465731dceb798"
+    },
+    {
+      "file": "code/verify_spectral.py",
+      "bytes": 9957,
+      "sha256": "ae29f912e2226c1ad150a8bb06e1400bd734135e117783c8052062ec8be193e2"
+    },
+    {
+      "file": "common.tex",
+      "bytes": 1932,
+      "sha256": "3abdb2e514317fac7fcfc125735746c00a4cd4c3d6281a9f773373829b15e3c8"
+    },
+    {
+      "file": "references.tex",
+      "bytes": 2965,
+      "sha256": "600801172919249302d75c043b612e4d8b86ba092c1ed2f6ce20aeb7bd70d745"
+    },
+    {
+      "file": "requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+    }
+  ]
+}
