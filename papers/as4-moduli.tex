@@ -10,7 +10,7 @@
 \newcommand{\VV}{\mathsf V}
 \title{四次元AS正則代数の関係空間と既約成分\\通常の次数付き同型に関する全二百七十七成分}
 \author{}
-\date{2026年12月9日\quad モジュライ稿第31版・研究第509版（文献比較第3版）}
+\date{2026年12月9日\quad モジュライ稿第31版・研究第509版（文献比較第4版）}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -727,6 +727,10 @@ $p_3=1$、$p_4=-B/s^3$、$p_2=-hs^7$、$p_1=-k_0s^7p_4$ とすればよい。
 その通常twistと基底変換の像閉包を$\mathcal Z_{\mathrm{qt}}$と書く。
 この部分像の成分と、全AS関係閉包$\overline\UU$の成分を区別する。
 
+量子多項式環が可換多項式環の自己同型 twist となる条件
+$q_{ij}q_{jk}q_{ki}=1$ は Nafari--Vancliff\cite[Lemma~2.2]{NV15}による。
+次の命題は、二次曲面とその自己同型を指定したときに、どの twist が対応する切断環へ全射するかを与える。
+
 \begin{proposition}[整二次曲面を商に持つ量子多項式環]
 \label{prop:moduli-quantum-integral-quadric}
 $Q\subset\mathbb P(V^*)$ を階数3または4の二次曲面、$\sigma$ を $Q$ の自己同型とする。
@@ -752,6 +756,21 @@ $Q$ 上で所要の自己同型を得る。
 線型変換 $g$ が誘導する $\sigma^*\mathcal O_Q(1)\cong\mathcal O_Q(1)$ で各次数を同定する。
 この全射を $g$ で twist すると、右辺の積は上に記した $B$ の積に一致する。
 \end{proof}
+
+同じ二次曲面商を持っても、その全射の始域は一意ではない。
+例えば Vancliff--Van Rompay\cite[Lemmas~1.1, 1.2(c)]{VVR00}の $R_\lambda$
+（$\lambda(\lambda^2-1)\ne0$）では、全ての $\lambda$ について
+$Q=V(v^2-u^2+2xy)$、$\sigma[u:v:x:y]=[u:-v:x:y]$ であり、
+$xy-yx$ による商は $B(Q,\mathcal O_Q(1),\sigma)$ に同型である。
+同じ座標 $(u,v,x,y)$ で $(d_1,d_2,d_3,d_4)=(1,-1,1,1)$,
+$q_{ij}=d_j/d_i$ と置いた $A_q$ も、命題\ref{prop:moduli-quantum-integral-quadric}により
+この商へ全射する。一方、$R_\lambda$ の関係の双線型零点の第1射影は $Q$ である。
+Vancliff\cite[Example~1.5, Proposition~2.1 and Corollary~3.4]{VC94}の量子行列環の例（変形係数の平方が $1$ と異なる場合）では、
+その第1射影は滑らかな二次曲面とその割線の和である（\cite[v2, \S3.1]{Nafari23}も参照）。
+いずれも複素数上で、任意の量子多項式環の通常の自己同型 twist と次数付き非同型である。
+実際、量子多項式環の第1射影の被約成分は全て線型であり\cite[Theorem~1]{BDLB16}、
+右 twist は関係空間に $1\otimes h^{-1}$ を作用させるので第1射影を保つ。
+いずれの例でも、滑らかな二次曲面が非線型な既約成分となっている。
 
 \subsection{全自己同型から単項自己同型への帰着}
 
@@ -1494,6 +1513,16 @@ $\beta=-\alpha$、$\alpha^2=1$ となるから、この表示は本節の $S$ �
 二つの特殊表示はいずれも定理\ref{thm:moduli-quantum}の量子多項式族に属するので、
 $G$ 不変性から結論を得る。
 \end{proof}
+
+系\ref{cor:moduli-elliptic-quantum}の二つの軌道を非可換射影スキームに移すと、
+いずれも構造層を備えた $\mathbb P^3$ を与える。
+実際、$P=\operatorname{Sym}\langle u_1,u_2,v_1,v_2\rangle$ とし、$g$ を
+この順の基底で $\operatorname{diag}(1,1,-1,-1)$ とおく。
+右 twist $P^g$ では $x_i*x_j=(d_j/d_i)x_j*x_i$（$g x_i=d_ix_i$）だから、
+上の非可換な表示に一致する。Higashitani--Ueyama\cite[Theorem~4.2, Example~4.4]{HUS23}の
+符号グラフでは、$u_1,u_2$ と $v_1,v_2$ の間の4辺を反転する switching が
+完全グラフを2本の互いに交わらない辺に移す。これは同定理の3つの射影同型類のうち、
+点多様体が $\mathbb P^3$ となる類である。
 
 \section{Sklyaninの相対自己同型空間と像の重複除去}
 \label{sec:moduli-sklyanin-twists}
@@ -2426,6 +2455,11 @@ $Z_{\mathrm{Cl}}$は$G$不変なので、$G\times S$の像閉包も同じであ�
 Hu--Mori\cite[Theorem~3.21]{HuMori24}の二次双対による対応では、この成分の AS 開部の
 通常同型類は4変数の多項式環を4個の二次式の正則列で割った可換次数付き代数の次数付き同型類に一致する。
 定理\ref{thm:moduli-clifford}はその関係像の閉包が全 AS 関係空間の一成分をなすことを与える。
+
+正則 graded skew Clifford 代数については、Cassidy--Vancliff\cite[Proposition~4.5]{CV}が、
+二次形式系を載せる補助環として多項式環の自己同型 twist を選べることを
+通常 Clifford 代数の自己同型 twist になるための必要十分条件としている。
+逆向きの主張では補助環の選択が許される。次の判定は $A_q$ の表示された係数だけを用いる。
 
 \begin{proposition}[量子多項式族と通常 Clifford 代数の twist]
 \label{prop:moduli-quantum-clifford-twist}
@@ -11698,5 +11732,18 @@ S.~P.~Smith, \emph{The four-dimensional Sklyanin algebras revisited},
 Math. Z. \textbf{308} (2024), article 30.
 \href{https://doi.org/10.1007/s00209-024-03575-9}{doi:10.1007/s00209-024-03575-9}.
 \href{https://arxiv.org/abs/2302.04446v3}{arXiv:2302.04446v3}.
+\bibitem{NV15} M. Nafari and M. Vancliff, \emph{Graded skew Clifford algebras that are twists of graded Clifford algebras},
+Comm. Algebra \textbf{43} (2015), 719--725. \href{https://doi.org/10.1080/00927872.2013.847949}{doi:10.1080/00927872.2013.847949}.
+\bibitem{VVR00} M. Vancliff and K. Van Rompay, \emph{Four-dimensional regular algebras with point scheme, a nonsingular quadric in $\mathbb P^3$},
+Comm. Algebra \textbf{28} (2000), 2211--2242. \href{https://doi.org/10.1080/00927870008826955}{doi:10.1080/00927870008826955}.
+\bibitem{VC94} M. Vancliff, \emph{Quadratic algebras associated with the union of a quadric and a line in $\mathbb P^3$},
+J. Algebra \textbf{165} (1994), 63--90. \href{https://doi.org/10.1006/jabr.1994.1098}{doi:10.1006/jabr.1994.1098}.
+\bibitem{Nafari23} M. Nafari, \emph{Geometry of regular algebras of global dimension 4 related to graded skew Clifford algebras of global dimension 3},
+\href{https://arxiv.org/abs/2209.02818v2}{arXiv:2209.02818v2} (2023).
+\bibitem{BDLB16} P. Belmans, K. De Laet and L. Le Bruyn, \emph{The point variety of quantum polynomial rings},
+J. Algebra \textbf{463} (2016), 10--22. \href{https://doi.org/10.1016/j.jalgebra.2016.06.013}{doi:10.1016/j.jalgebra.2016.06.013}.
+\bibitem{HUS23} A. Higashitani and K. Ueyama, \emph{Combinatorial classification of $(\pm1)$-skew projective spaces},
+Quart. J. Math. \textbf{74} (2023), 939--956. \href{https://doi.org/10.1093/qmath/haad012}{doi:10.1093/qmath/haad012}.
+
 \end{thebibliography}
 \end{document}

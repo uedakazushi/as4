@@ -2,6 +2,33 @@
 
 資料確認日：Ingallsと関連する近年の文献は2026-12-09、既存の主要比較は2026-12-01〜03。研究第509版（分類本体477・モジュライ稿31）。一次資料の仮定・参照箇所と、現行原稿がそこから追加する内容を整理する。文献本文の確認、原稿内の証明、計算による確認、新規性の確認は別の状態であり、未確認の優先権を確定したとは扱わない。対象は標数零の代数閉体上の、連結局所有限・次数一生成・大域次元四・Hilbert 級数 $(1-t)^{-4}$ の AS 正則代数である。生成元数や Hilbert 級数の異なる四次元分類、指定された拡大構造の分類、可換点での変形分類とは範囲を区別する。
 
+## MathSciNet・zbMATH Open と原典の照合（2026-12-09、文献比較第4版）
+
+AMS の公開 [MR Lookup](https://mathscinet.ams.org/mrlookup) で著者・題名から書誌を検索し、[zbMATH Open API](https://api.zbmath.org/v1/) の著者・題名・arXiv 識別子の検索、収録文献の参照情報から関連論文を調べた。例えば [Nafari–Vancliff の AMS 照会](https://mathscinet.ams.org/mrlookup?au=Nafari&ti=graded+skew+Clifford+algebras+that+are+twists&format=bibtex&Search=Search)、[符号型に関する zbMATH 照会](https://api.zbmath.org/v1/document/_search?search_string=ti%3A%22Combinatorial+classification%22+%26+au%3AHigashitani&results_per_page=20)、[Ingalls の zbMATH 照会](https://api.zbmath.org/v1/document/_search?search_string=arxiv%3A2612.06596&results_per_page=3) を用いた。「four dimensional regular algebras」「quantum projective」「line scheme」「generalized Laurent polynomial rings」「double extension」と著者名も検索した。個別の MathSciNet review 本文の閲覧は認証画面までで、公開書誌・対応検索を利用した。zbMATH の API でも一部の書誌項目・引用情報には配信制限がある。定理番号と適用範囲は下記の原典で照合した。
+
+| 原論文 | MathSciNet 書誌 | zbMATH Open | 比較箇所 |
+|---|---|---|---|
+| Vancliff, *Quadratic algebras associated with the union of a quadric and a line* (1994) | [MR1272579](https://mathscinet.ams.org/mathscinet-getitem?mr=1272579) | [Zbl 0837.16023](https://zbmath.org/589927) | [著者版](https://vancliff.utasites.cloud/R/QL.pdf) Example 1.5, Proposition 2.1, Corollary 3.4 |
+| Vancliff–Van Rompay, *Four-dimensional regular algebras with point scheme, a nonsingular quadric* (2000) | [MR1757458](https://mathscinet.ams.org/mathscinet-getitem?mr=1757458) | [Zbl 0961.16019](https://zbmath.org/1488226) | [著者版](https://vancliff.utasites.cloud/R/k.pdf) Lemmas 1.1, 1.2(c) |
+| Cassidy–Goetz–Shelton, *Generalized Laurent polynomial rings as quantum projective 3-spaces* (2006) | [MR2253666](https://mathscinet.ams.org/mathscinet-getitem?mr=2253666) | [Zbl 1104.16023](https://zbmath.org/5065130) | [著者版](https://web.archive.org/web/20140720130719id_/http://www.facstaff.bucknell.edu/tcassidy/GLPR.pdf) Theorems 1.1, 1.2, Proposition 4.4, Corollary 4.8 |
+| Zhang–Zhang, *Double extension regular algebras of type (14641)* (2009) | [MR2529094](https://mathscinet.ams.org/mathscinet-getitem?mr=2529094) | [Zbl 1181.16026](https://zbmath.org/5610483) | 既出の Theorems 0.1–0.2；26族に課した拡大構造と bigrading |
+| Cassidy–Vancliff, *Generalizations of graded Clifford algebras and of complete intersections* (2010) | [MR2580455](https://mathscinet.ams.org/mathscinet-getitem?mr=2580455) | [Zbl 1236.16026](https://zbmath.org/5665682) | [著者版](https://bpb-us-e1.wpmucdn.com/websites.uta.edu/dist/0/5123/files/2022/10/scliff.pdf) Proposition 4.5 |
+| Cassidy–Vancliff, 同論文の訂正 (2014) | [MR3263968](https://mathscinet.ams.org/mathscinet-getitem?mr=3263968) | [Zbl 1303.16029](https://zbmath.org/6355588) | [訂正](https://doi.org/10.1112/jlms/jdu030)；base-point-free の意味 |
+| Nafari–Vancliff, *Graded skew Clifford algebras that are twists of graded Clifford algebras* (2015) | [MR3274033](https://mathscinet.ams.org/mathscinet-getitem?mr=3274033) | [Zbl 1314.16015](https://zbmath.org/6422509) | [本文](https://arxiv.org/pdf/1204.0044) Lemma 2.2, Theorem 2.4 |
+| Pym, *Quantum deformations of projective three-space* (2015) | [MR3366864](https://mathscinet.ams.org/mathscinet-getitem?mr=3366864) | [Zbl 1338.14007](https://zbmath.org/6458150) | [本文](https://arxiv.org/pdf/1403.6444) §3.2 (5) |
+| Belmans–De Laet–Le Bruyn, *The point variety of quantum polynomial rings* (2016) | [MR3527537](https://mathscinet.ams.org/mathscinet-getitem?mr=3527537) | [Zbl 1378.16035](https://zbmath.org/6605730) | [本文](https://arxiv.org/pdf/1509.07312) Theorem 1 |
+| Mori–Ueyama, *Noncommutative Knörrer’s periodicity theorem and noncommutative quadric hypersurfaces* (2022) | [MR4412580](https://mathscinet.ams.org/mathscinet-getitem?mr=4412580) | [Zbl 1528.16028](https://zbmath.org/7516276) | [本文](https://arxiv.org/pdf/1905.12266) Theorem 6.20, §6.4 |
+| Higashitani–Ueyama, *Combinatorial classification of (±1)-skew projective spaces* (2023) | [MR4642244](https://mathscinet.ams.org/mathscinet-getitem?mr=4642244) | [Zbl 1537.14003](https://zbmath.org/7795672) | [本文](https://arxiv.org/pdf/2107.12927) Theorem 4.2, Examples 4.4, 5.5 |
+| Hu–Mori, *Clifford quadratic complete intersections* (2024) | [MR4794245](https://mathscinet.ams.org/mathscinet-getitem?mr=4794245) | [Zbl 1577.16015](https://zbmath.org/7922693) | [本文](https://arxiv.org/pdf/2302.04446) Theorem 3.21；通常 Clifford 同型類と可換な二次完全交差 |
+
+今回の2つの出発点である [Ingalls, arXiv:2612.06596](https://zbmath.org/903283191) と [Smith, arXiv:2610.25541](https://zbmath.org/903218088) は zbMATH の arXiv レコードに表題・著者・識別子がある。照会時に両稿に一致する MR 番号は得られなかった。Nafari の[幾何計算](https://zbmath.org/900570736)も arXiv レコードであり、[v2 の §3.1](https://arxiv.org/pdf/2209.02818)を確認した。MathSciNet の照会で Davies の掲載情報（[MR3490085](https://mathscinet.ams.org/mathscinet-getitem?mr=3490085), J. Algebra 457 (2016), 323–360）を補い、Mori–Smith の原著 [MR3421098](https://mathscinet.ams.org/mathscinet-getitem?mr=3421098) と訂正 [MR3715223](https://mathscinet.ams.org/mathscinet-getitem?mr=3715223) の対応も確認した。後者について今回増えた確認は書誌上の対応であり、訂正全文の確認状況は下記のとおりである。
+
+**原稿への帰結。** Higashitani–Ueyama の3つの非可換射影スキームの同型類に属する、4変数符号型の通常の代数同型類は、三角積が負となる個数 $0,2,4$ の順に $3,5,3$ 個である。楕円族で現れた2つの異なる代数はその最初の類に入る。整二次曲面商の命題5.1は「全三角積が $+1$」という既存の多項式 twist 判定と、固定した $Q,\sigma$ への全射条件を結び付ける。Vancliff–Van Rompay の $R_\lambda$ と対角多項式 twist は同じ $(Q,\sigma)$ の商を持つが、第1射影の滑らかな二次曲面成分が $R_\lambda$ を量子多項式族の通常 twist の像から区別する。この議論は像閉包全体からの排除を与えない。Clifford twist の命題11.4では、Cassidy–Vancliff の一般定理の逆方向が**ある補助環を選べる**という主張であることを明記した。
+
+**Pym と Cassidy–Goetz–Shelton。** Pym §3.2 は (5) の後で CGS の定理1.1を参照する。両著者版の表示を比較すると、$p_0,p_1\ne1$ かつ $p_1/p_0\notin\{1,-1\}$ では次数付き同型にならない。関係空間 $R$ の交わり $R\cap\bigwedge^2 V$ が決める平面を零にした商において、1本の二次関係が対称かどうかが異なる。比較相手は CGS の著者版定理1.1に明示された6関係であり、全ての generalized Laurent polynomial rings を対象とする主張ではない。Pym の (5) 自体には反復 Ore 表示があり、任意の $F$ でその軌道閉包内の量子多項式環を明示できる。CGS の別族 $C(r,\alpha)$ については §4 の仮定と、点スキーム上の自己同型の位数・中心上有限性を分けて記載した。
+
+**周辺の検索結果。** Lu–Palmieri–Wu–Zhang（[Zbl 1193.16014](https://zbmath.org/5154884)）の二生成元の分類と Rogalski–Zhang（[Zbl 1254.16020](https://zbmath.org/6052240)）の三生成元の分類では、次数1の生成空間が本稿の4次元の場合と異なる。一般化 Laurent 多項式環に対する [Goetz の fat point の論文](https://zbmath.org/5166803)、具体例の直線スキームに関する [Chandler–Vancliff](https://zbmath.org/6470614) と [Tomlin–Vancliff](https://zbmath.org/6851789)、[Bhatoy の arXiv レコード](https://zbmath.org/903238650)も確認した。個別の幾何計算や索引の候補件数から as4 の277成分との全対応を推定しない。
+
 ## 楕円族、Clifford 型、中心拡大と二次曲面商（2026-12-09、文献比較第3版）
 
 | 一次資料と位置 | 原典の対象と本稿で得る比較 |
