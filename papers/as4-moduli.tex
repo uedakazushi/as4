@@ -10,7 +10,7 @@
 \newcommand{\VV}{\mathsf V}
 \title{四次元AS正則代数の関係空間と既約成分\\通常の次数付き同型に関する全二百七十七成分}
 \author{}
-\date{2026年12月9日\quad モジュライ稿第31版・研究第509版（文献比較改訂）}
+\date{2026年12月9日\quad モジュライ稿第31版・研究第509版（文献比較第2版）}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -53,6 +53,9 @@ $\dim A_{R,3}\geq20$ は $\rank\mu_R\leq44$ と同値である。
 これは全 AS 関係閉包の成分総数ではない。
 本稿の二百七十七との差を、そのまま新成分の個数として扱わず、
 六関係の変換と通常 $G$ 飽和像の閉包を個別に照合する。
+
+命題\ref{prop:ingalls-component-comparison}では $F_1,F_2,F_3,F_4,F_5,F_{10}$ をこの方法で同定する。
+対応する通常飽和閉包の次元は順に $18,16,17,15,15,16$ である。
 
 また、一般点の正則性、開集合の全点での正則性、very general な閉点の正則性を区別する。
 同論文で後者の稠密性を述べる箇所には基礎体の非可算性があり、
@@ -628,9 +631,94 @@ $zx_j=u_jz$を満たす一次式$u_j$がある。
 従って一次正規元の直線は四座標軸に限られ、次数付き同型は単項行列である。
 同型条件は$q$の有限個の$S_4$置換だけである。
 各非自明な置換が$q$を固定する条件は真閉集合をなすので、一般自己同型群は$(\Gm)^4$となる。
-これは既知の自己同型群記述\cite[Theorem~4.5]{Jin}と整合する。
+係数が衝突する場合を含めた次数付き自己同型群は
+Jin\cite[Theorem~4.5]{Jin}により記述され、
+四変数の場合の群は Jensen--Shepler\cite[\S6, Table~3]{JensenShepler}にまとめられている。
 軌道次元12、パラメータの有限同定、命題\ref{prop:moduli-dimensions}から三つの次元を得る。
 \end{proof}
+
+\subsection{Ingalls の六族に対応する成分}
+\begin{proposition}\label{prop:ingalls-component-comparison}
+Ingalls\cite[Appendix~B]{Ingalls26}の次の六族 $F$ の $G$ 飽和閉包は表の通りである。
+\[
+\begin{array}{c|cccccc}
+ F & F_1 & F_2 & F_3 & F_4 & F_5 & F_{10}\\ \hline
+ \overline{G\cdot F} & Z_{\mathrm q} & Z_{0013} & Y_{953} &
+ E_{1,-1} & E_{-1,1} & Y_{1017}
+\end{array}
+\]
+各成分の表示はそれぞれ定理\ref{thm:moduli-quantum}、
+\ref{thm:moduli-torus-0013}、\ref{thm:moduli-mixed-five-xp-single-tail}、
+\ref{thm:moduli-torus-0012}（二つの符号）、\ref{thm:moduli-torus-0124}に従う。
+\end{proposition}
+\begin{proof}
+Appendix~B の生成元を $x_1,\ldots,x_4$、係数を $s_i,p_j$ とし、
+各表示のトーラス上で計算する。以下の逆代入は各 $s_i$ を独立に動かすので、
+指定された中山層の開条件を課しても対応する係数トーラスの稠密開部を覆う。
+
+$F_1$ の六関係は既に $x_ix_j=q_{ij}x_jx_i$ の形である。逆に $m_{ij}=-q_{ij}$ と置き、
+\[
+\begin{aligned}
+(p_1,p_2,p_3,p_4)&=(1,m_{34},m_{23},m_{23}m_{24}),\\
+(s_1,s_2,s_3)&=\left(\frac{m_{12}}{m_{23}m_{24}},
+                         \frac{m_{13}m_{23}}{m_{34}},m_{14}m_{34}m_{24}\right)
+\end{aligned}
+\]
+とすれば、Appendix~B の各関係の第二項の係数が順に
+$m_{12},m_{13},m_{14},m_{23},m_{24},m_{34}$ となる。
+
+$F_2$ では $h^2=-s_2^2p_1/p_3$ を満たす $h\in k^\times$ を選び、
+$(u,v,y,t)=(x_1,hx_4,x_3,x_2)$ とする。六関係は
+\[
+ u^2=v^2,\quad yu=a uy,\quad yv=-a vy,\quad
+ tu=b ut,\quad tv=b vt,\quad ty=c yt,
+\]
+ただし $a=p_2/p_1,\ b=-s_2/a,\ c=-s_1a^2$ である。
+これは $Z_{0013}$ の表示であり、逆に
+$(s_1,s_2)=(-c/a^2,-ab)$、$(p_1,p_2,p_3)=(1,a,-s_2^2)$ とすれば $h=1$ が使える。
+
+$F_3$ では、第一関係を $x_1x_2=d x_2x_1+e x_4^2$ と解くと
+$d=-s_2^2p_4/(s_1p_2)$、$e=-s_2^2p_1/p_2$ である。
+$(x,w,q,p_0)=(x_4,x_2,x_3,x_1/e)$、
+$(\ell,v,u)=(-p_4/p_3,-p_2/p_3,-s_2)$ と置くと、六関係は
+\[
+\begin{gathered}
+ wx=\ell xw,\qquad qx=u xq,\qquad qw=v wq,\\
+ p_0x=\ell^{-1}xp_0,\qquad p_0q=(v/u^2)qp_0,\qquad p_0w=dwp_0+x^2.
+\end{gathered}
+\]
+逆に $(\ell,v,d,u)$ に対し、$(p_1,p_2,p_3,p_4)=(v/u^2,-v,1,-\ell)$、
+$(s_1,s_2)=(-u^2\ell/(dv),-u)$ とすれば $e=1$ となる。
+
+$F_4,F_5$ では $s=s_1$ と書く。$\lambda^2=-s^4p_3/p_2$、$\gamma=-p_2/(s^2p_1)$ とし、
+$(x,z,y,t)=(x_3,\lambda x_1,x_4,\gamma x_2)$、$a=-1/s$ と置く。六関係は
+\[
+\begin{gathered}
+ x^2=z^2,\qquad yx=a xy,\qquad yz=\epsilon a zy,\\
+ tx=-a^2xt+y^2,\qquad tz=-\delta a^2zt,\qquad ty=a yt .
+\end{gathered}
+\]
+第二・第三の原関係の符号から、$(\epsilon,\delta)$ は $F_4$ では $(1,-1)$、
+$F_5$ では $(-1,1)$ となる。どちらも逆に $s=-1/a$、
+$(p_1,p_2,p_3)=(-s^{-2},1,-s^{-4})$ とすれば $\lambda=\gamma=1$ が選べる。
+
+$F_{10}$ では $s=s_1$、$(a,b,c,d)=(x_1,x_3,x_4,x_2)$ と書く。
+$A=-1/s$、$B=-s^3p_4/p_3$、$h=-s^{-7}p_2/p_3$、$k_0=-s^{-7}p_1/p_4$ と置いて
+六関係を解けば
+\[
+\begin{gathered}
+ ba=Aab,\qquad ca=Bac+h b^2,\qquad da=(A^6/B)ad+k_0 c^2,\\
+ cb=Abc,\qquad db=A^3bd,\qquad dc=Bcd .
+\end{gathered}
+\]
+これは $Y_{1017}$ の $h k_0\ne0$ の表示である。逆に $s=-1/A$、
+$p_3=1$、$p_4=-B/s^3$、$p_2=-hs^7$、$p_1=-k_0s^7p_4$ とすればよい。
+
+以上の対応はいずれも生成空間の可逆変換による。
+従って各組の稠密な通常同型像が一致し、$G$ 飽和閉包を取れば結論を得る。
+\end{proof}
+六組の生成元変換と逆代入による関係六平面の一致は、
+\path{code/verify_ingalls_component_charts.py} でも Laurent 係数上で検算できる。
 
 \section{量子多項式環の全通常twist}
 \label{sec:moduli-quantum-twists}
@@ -11466,6 +11554,10 @@ J. London Math. Soc. (2) \textbf{90} (2014), 631--636,
 \url{https://doi.org/10.1112/jlms/jdu030}.
 著者版全文
 \url{https://bpb-us-e1.wpmucdn.com/websites.uta.edu/dist/0/5123/files/2022/10/scliff-cor.pdf}。
+\bibitem{JensenShepler} E. Jensen and A. V. Shepler,
+\emph{Stabilizing automorphisms of quantum affine space},
+J. Algebraic Combin. \textbf{64} (2026), article 14.
+\href{https://doi.org/10.1007/s10801-026-01550-7}{doi:10.1007/s10801-026-01550-7}.
 \bibitem{Jin} H. Jin, \emph{Graded automorphisms of quantum affine spaces},
 arXiv:2502.09946v1 (2025), Theorem~4.5,
 \url{https://arxiv.org/html/2502.09946v1}.

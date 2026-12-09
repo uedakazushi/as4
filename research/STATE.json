@@ -116,10 +116,11 @@
           "completion_criterion": "RRZ・Ingallsとの有限位数化と被覆範囲、使用訂正、Hopf cocycle同値、Pym/BILN/BIとの対象差、主要成果の個別対応を確定する。",
           "validation_commands": [
             "python3 code/verify_ingalls_f71_f72.py",
+            "python3 code/verify_ingalls_component_charts.py",
             "python3 code/verify_ore_literature_branch.py",
             "python3 code/verify_paper_series.py"
           ],
-          "progress_note": "Ingalls v1の本文・付随データの範囲、関連一次文献を照合。F71/F72の明示同型と正則性、Q/V一般値の先行性、三周期Oreの枝を本文へ統合。残る全族の全係数対応、未取得訂正本文、個別の優先権を一括完了とはしない。",
+          "progress_note": "Ingalls v1の本文・付随データの範囲、関連一次文献を照合。F71/F72の明示同型と正則性、Q/V一般値の先行性、三周期Oreの枝を本文へ統合。F1–F5・F10の六通常成分を係数変換で同定し、36関係を双方向に検算。Cainesの対角スペクトルと有限点スキーム等を比較した。残る全族の全係数対応、未取得訂正本文、個別の優先権を一括完了とはしない。",
           "evidence": [
             "papers/sections/as4-introduction.tex",
             "papers/as4-moduli.tex",

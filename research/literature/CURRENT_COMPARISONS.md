@@ -32,6 +32,23 @@ Appendix B、掲載p.62の十二関係を本研究の位数八孤立表示へ厳
 
 本文の同型による証明・AIの独立照合・厳密計算はいずれも確認した。形式証明・人間の確認・外部査読は未実施である。結論は二正規形とその同型・自己同型twist像の正則性であり、Ingallsの一般正規形の記述と合わせてConjecture Bの二族の一般正則性部分に答える。Noether整域性、族閉包の全特殊点、$\mathcal U$の網羅性、$\mathcal E$全体、`st120_222_6`の極大性は解決していない。v1が未認証とする箇所への解答であることと、文献上の優先権が確定したことは区別する。
 
+### Appendix B の六族と通常成分の対応
+
+[モジュライ稿の命題 `prop:ingalls-component-comparison`](../../papers/as4-moduli.tex) は、Ingalls v1 Appendix B の六関係から、次の各行で通常の $\mathrm{GL}_4$ 飽和閉包の等号を示す。証明は各係数トーラス上の可逆な生成元変換と逆代入を与える。$F_2,F_4,F_5$ では平方根を選ぶ有限被覆を使う。閉包の等号から、族の境界で中山層や正則性が一定であるとはいえない。
+
+| Ingalls | 本稿の通常成分 | 関係空間の次元 |
+|---|---|---:|
+| $F_1$ | 量子多項式 $Z_{\rm q}$ | 18 |
+| $F_2$ | $Z_{0013}$ | 16 |
+| $F_3$ | 単一平方項 $Y_{953}$ | 17 |
+| $F_4$ | $E_{1,-1}$ | 15 |
+| $F_5$ | $E_{-1,1}$ | 15 |
+| $F_{10}$ | 二平方項 $Y_{1017}$ | 16 |
+
+[厳密検算](../../code/verify_ingalls_component_charts.py)は原文の計36関係と本稿の表示を入力し、有理数体上の Laurent 係数で行列の各成分と行変換の可逆性を検証する。Ingalls Table 6 は、たとえば $F_2$ に AlgebraK・CentExtTypeS2、$F_3$ に AlgebraF1・OreExtTypeS1dash、$F_{10}$ に AlgebraF5 を置く。この帰属と上の等号は両立し、既知の部分族自体が成分全体を稠密に覆うかは別の主張である。原表の固有名 AlgebraF1 と Ingalls の番号 $F_1$ も異なる。[原表・六関係](https://arxiv.org/html/2612.06596v1)
+
+$F_{71},F_{72}$ については、主稿の同定命題に続き、元の六関係から両者の射影自己同型群が $\mu_4$ であることを直接示した。従って一自己同型 twist で射影中山は変わらない。この結論は通常同型と一自己同型 twist に関するもので、一般の twisting system や Hopf cocycle による同値には及ばない。
+
 ### 既知族、開性、再現資産
 
 §12・Table 6では $Q=F_{32}$、$V=F_{31}$ として一般点での非同型性が既に示されている。本稿のQ/V分離定理が追加する範囲は、全非零係数、特に中山固有値が衝突する $h^8=s^8=-1$ を含む点である。通常同型の分離を全twist非同値へ読み替えない。
@@ -91,6 +108,14 @@ Artin–Tate–Van den Bergh の *Some algebras associated to automorphisms of e
 | Ian C. Lim, José E. Lozano, Anthony Mastriania IV, Michaela Vancliff, *The one-dimensional nonreduced line scheme of two families of quadratic quantum $\mathbb P^3$s*, Int. Electron. J. Algebra **39** (2026), 1–20, [DOI 10.24330/ieja.1643942](https://doi.org/10.24330/ieja.1643942), [本文](https://ieja.net/files/papers/accepted-papers/4524-doi.pdf), Proposition 1.3, Theorems 1.4, 3.1, 3.5 | 二つの既知Ore族の非被約line schemeを計算する。三次元部分代数のpoint schemeからの埋込みには、四次元側のquadratic Auslander-regular・Cohen–Macaulay等の仮定を置く。本稿の全対象へその追加条件を黙って適用しない。 |
 | José E. Lozano, Michaela Vancliff, *The point scheme of quadratic algebras that are Ore extensions of a twist of the polynomial ring*, Beitr. Algebra Geom., online 2026-09-23, [DOI・本文 10.1007/s13366-026-00867-5](https://link.springer.com/article/10.1007/s13366-026-00867-5), Theorems 3.10, 4.1 | 多項式環の一自己同型twistを基底とし、次数付き自己同型と次数一斜導分によるOre拡大のpoint schemeを扱う。四変数の場合は高々三つの三次式で記述する。任意のAS4にそのOre構造があるとは結論しない。確定巻頁は未確認なので補わない。 |
 | Andrés Rubiano, *Ozone groups and fixed rings of double Ore extensions*, [arXiv:2611.17476v1](https://arxiv.org/html/2611.17476v1), 2026-11-12, Theorems 3.2, 3.6, 4.2–4.5 | 既知K族の全非零係数の中心、O族の $h_0\ne0,f\ne0,1$ の中心と、指定PI領域の中心を各点で固定する自己同型群・固定環を計算する。Oの群計算には奇数位数等の範囲がある。本稿の既知O切片の後続比較であり、一般Zhang twistによる中心やPI次数の保存を主張しない。 |
+
+### 対角中山、量子多項式、二項関係、関係の幾何
+
+- Ian Caines, *New examples of four dimensional AS-regular algebras*, MIT PhD thesis (2005), Chapter 4, pp. 43–47. Lemma 4.0.7 と Corollary 4.0.8 は単項式関係・指数増大を除き、Lemma 4.0.9 は三次元の拡大によって可変スペクトルを実現する。Proposition 4.0.10 は $Q$ の候補を与える。ここでの $Q=\eta^{-1}=-\nu^{-1}$ について十個の孤立候補と五つの可変族が残る。同じ $Q$ の上の許容ポテンシャルは別途決定する必要がある。なお Chapter 3 の特殊代数 $A'$ の次数付き自己同型はスカラーに限られる（Proposition 3.4.3 の証明）。射影中山が非自明な $F_{71},F_{72}$ の正則性をこの例からは導けない。[MIT 学位論文](https://hdl.handle.net/1721.1/31161)・[Ingalls §1.4](https://arxiv.org/html/2612.06596v1)
+- Vitória v3, Lemma 2.3, Theorem 2.5, Remark 2.6 と Gaddis v2, Theorem 2.4 は、量子多項式環の全係数で通常同型を係数行列の置換で判定する。Vitória の $\omega_{ij}$ は本稿の $q_{ij}^{-1}$ なので、右対角 twist の倍率は本稿では $d_j/d_i$ となる。三角形の積は次数付き加群圏の比較に用いられる。Belmans–De Laet–Le Bruyn, Theorem 1 は $\mathbb C$ 上の**被約**点多様体を定める方程式を与える。Jensen–Shepler, §6 Table 3 は同型類の個数ではなく四変数で生じる次数付き自己同型群を記載する。[Vitória](https://arxiv.org/pdf/1001.4400)・[Gaddis](https://arxiv.org/pdf/1605.08711)・[Belmans–De Laet–Le Bruyn](https://arxiv.org/pdf/1509.07312)・[Jensen–Shepler v2](https://arxiv.org/html/2511.17802v2)
+- Gateva-Ivanova, Definition 2.7, Theorem 1.2 により、四文字の非退化な square-free quantum binomial algebra では $\dim A_3=20$ と PBW AS 正則性が同値になる。Bhatoy v1 Examples 13–15 はすべてこれに該当する。条件は六つの二項関係の係数だけでなく、単項式の支持と左右の置換に課される。[原論文](https://arxiv.org/pdf/1011.6520)・[Bhatoy の表示](https://arxiv.org/html/2611.03989v1)
+- Shelton–Vancliff, Theorem 4.1 は零次元の埋込スキーム $\Gamma_R$ から $R$ を復元する。Vancliff–Van Rompay–Willaert, Definition 3.1, Lemmas 3.2–3.3 の $A(q,\lambda)$ は $q^4=1$, $q\ne1$, $\lambda\ne0$ で一つの閉点しか持たない具体例である。他方、Tran–Vancliff, Theorems 3.3, 3.5, Corollary 3.6 の階数二の二次曲面の例では、二因子への埋め込みを残しても復元できない。Chirvasitu–Smith–Vancliff, Theorem 2.1 の $X_R\subset\mathrm{Gr}(2,V)$ は別の不変量である。$\dim X_R=1$ の領域で平坦、標数 $\ne2$ でその Plücker 次数は20であり、AS 関係閉包の成分数とは異なる量を測る。[Shelton–Vancliff](https://doi.org/10.1112/S0024610702003186)・[Vancliff–Van Rompay–Willaert 著者版](https://bpb-us-e1.wpmucdn.com/websites.uta.edu/dist/0/5123/files/2022/10/finpts.pdf)・[Tran–Vancliff](https://doi.org/10.1090/conm/801/16040)・[Chirvasitu–Smith–Vancliff](https://arxiv.org/pdf/1512.03954)
+- Shelton–Tingey, Theorem 1.2 は Koszul 代数を正規正則な次数二の元で割ると Koszul 性が保たれることを証明している。本稿の補題 `lem:koszul-regular-quadric-descent` と同じ向きであり、個々の族で正規性・正則性を確認する仕事は残る。また Chirvasitu–Kanda–Smith, Lemma 3.16 は $m$-Koszul AS 正則代数の twisted superpotential 直線上の作用倍率を homological determinant と同定する。本稿が Mori–Smith の公式で用いる正規化をこちらからも確認できる。[Shelton–Tingey](https://doi.org/10.1006/jabr.2001.8781)・[Chirvasitu–Kanda–Smith](https://doi.org/10.1090/tran7672)
 
 ## CY 層の正則性を用いる箇所
 
