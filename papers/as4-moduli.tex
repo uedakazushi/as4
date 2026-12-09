@@ -10,7 +10,7 @@
 \newcommand{\VV}{\mathsf V}
 \title{四次元AS正則代数の関係空間と既約成分\\通常の次数付き同型に関する全二百七十七成分}
 \author{}
-\date{2026年12月9日\quad モジュライ稿第31版・研究第509版（文献比較第2版）}
+\date{2026年12月9日\quad モジュライ稿第31版・研究第509版（文献比較第3版）}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -727,6 +727,32 @@ $p_3=1$、$p_4=-B/s^3$、$p_2=-hs^7$、$p_1=-k_0s^7p_4$ とすればよい。
 その通常twistと基底変換の像閉包を$\mathcal Z_{\mathrm{qt}}$と書く。
 この部分像の成分と、全AS関係閉包$\overline\UU$の成分を区別する。
 
+\begin{proposition}[整二次曲面を商に持つ量子多項式環]
+\label{prop:moduli-quantum-integral-quadric}
+$Q\subset\mathbb P(V^*)$ を階数3または4の二次曲面、$\sigma$ を $Q$ の自己同型とする。
+その埋込みにより $V=H^0(Q,\mathcal O_Q(1))$ と同定する。
+$A_q$ から $B(Q,\mathcal O_Q(1),\sigma)$ へ、次数1でこの同定を誘導する全射が
+あるための必要十分条件は次の通りである。全ての相異なる添字で $q_{ij}q_{jk}q_{ki}=1$ であり、
+$d_1=1$, $d_j=q_{1j}$ $(j>1)$ として $g(x_j)=d_j x_j$ と定めると、
+$[p]\mapsto[p\circ g]$ が $Q$ を保ち、その $Q$ 上の制限が $\sigma$ に一致する。
+$B$ は twisted homogeneous coordinate ring であり、一般にその次数 $m$ の切断は
+$\mathcal L\otimes\sigma^*\mathcal L\otimes\cdots\otimes(\sigma^{m-1})^*\mathcal L$ の切断である
+（$\mathcal L=\mathcal O_Q(1)$）。その積は次数 $m$ の切断 $u$ に対し $u*v=u(\sigma^m)^*v$ とする。
+\end{proposition}
+\begin{proof}
+$Q$ は既約かつどの座標平面にも含まれないので、全座標が非零の点 $[p]\in Q$ を取れる。
+全射があれば $[r]=\sigma([p])$ に対し $p_i r_j=q_{ij}p_jr_i$ が全対で成り立つ。
+一つの $r_i$ が零なら全てが零になるため、三つの式を掛け合わせて三角形の積が $1$ と分かる。
+従って $q_{ij}=d_j/d_i$ であり、$A_q$ は $P=\operatorname{Sym}(V)$ の右 twist $P^g$ である。
+その関係空間 $(1\otimes g^{-1})\bigwedge^2V$ の双線型零点は $[r]=[p\circ g]$ のグラフだから、
+$Q$ 上で所要の自己同型を得る。
+逆にその自己同型が $Q$ を保てば、$Q$ を定める二次式 $F$ は $g$ の固有ベクトルである。
+各 $n\geq0$ で $H^1(\mathbb P^3,\mathcal O(n-2))=0$ なので、
+制限により $P/(F)=\bigoplus_{n\geq0}H^0(Q,\mathcal O_Q(n))$ となる。
+線型変換 $g$ が誘導する $\sigma^*\mathcal O_Q(1)\cong\mathcal O_Q(1)$ で各次数を同定する。
+この全射を $g$ で twist すると、右辺の積は上に記した $B$ の積に一致する。
+\end{proof}
+
 \subsection{全自己同型から単項自己同型への帰着}
 
 $q_{ii}=1$, $q_{ji}=q_{ij}^{-1}$とし、添字の同値関係を
@@ -1431,10 +1457,43 @@ $\XX$の接空間次元はともに17である。
 他の三成分の次元は18または15なので、この17次元成分と一致しない。
 \end{proof}
 
-この証明は既知の通常Sklyanin族を関係Grassmann多様体の中で認定するもので、
-新しい族の発見や新規性の優先権を主張しない。
-全点での正則性の既知定理、今回の有理点の厳密計算、原稿の証明記載、
-人間による確認、形式証明器の実行、外部査読は別の状態として扱う。
+\begin{corollary}[楕円族の $4$ 等分点と二つの成分の交わり]
+\label{cor:moduli-elliptic-quantum}
+$k=\mathbb C$ とし、$E$ を楕円曲線、$E[m]=\ker([m]\colon E\to E)$ とする。
+Feigin--Odesskii の楕円代数 $Q_{4,1}(E,s)$ の $s\in E[4]$ における
+通常の次数付き同型類は次の二つである。
+$s\in E[2]$ では多項式環、$s\in E[4]\setminus E[2]$ では
+生成元 $u_1,u_2,v_1,v_2$ と六関係
+\[
+ [u_1,u_2]=[v_1,v_2]=0,\qquad
+ \{u_i,v_j\}=0\quad(1\le i,j\le2)
+\]
+で定まる量子多項式環になる。これら二つの関係空間の $G$ 軌道は、いずれも
+$Z_{\mathrm{Sk}}\cap Z_{\mathrm q}$ に含まれる。
+\end{corollary}
+\begin{proof}
+Smith\cite[Theorems~3.6, 3.23 and Corollary~3.9]{SmithSk26}の幾何的表示 $A_E(t)$
+の関係は、楕円四次曲線 $E$ 上の平行移動 $p\mapsto p+t$ のグラフと、
+$E$ を含む二次曲面束の四つの特異二次曲面の頂点 $e_i$ に対応する
+対 $(e_i,e_i)$ 上で消える双線型形式である。
+その規約で $Q_{4,1}(E,s)\cong A_E(-2s)$ である。
+$t=0$ なら六関係は交換子であり、$0\ne t\in E[2]$ なら
+平行移動 $p\mapsto p-t$ の持ち上げの2個の2次元固有空間の基底で、同定理3.6(2)は
+上記の二つの交換子と四つの反交換子を与える。
+$[2]\colon E[4]\to E[2]$ の核は $E[2]$ なので、この二通りがそれぞれ4点と12点を尽くす。
+後者では $u_1v_1\ne0$ が量子多項式環の順序単項式基底から従い、両者は非同型である。
+
+$V$ を $Q_{4,1}$ の四つの生成元で固定し、$R_s\subset V^{\otimes2}$ をその関係空間とする。
+Chirvasitu--Kanda--Smith\cite[Proposition~3.4, Corollaries~3.20 and~5.3]{CKSEll21}
+より、$\dim R_s=6$ は $E$ 上で一定で、$s\mapsto R_s$ は $E\to\mathcal G$ の射である。
+$s\notin E[8]$ では $-2s\notin E[4]$ なので、Smith の定理3.6(1)と系3.9により
+$A_E(-2s)$ は $\alpha,\beta,\gamma\notin\{0,1,-1\}$ の通常 Sklyanin 表示を持つ。
+$\alpha+\beta+\gamma+\alpha\beta\gamma=0$ の下では $1+\alpha\beta=0$ なら
+$\beta=-\alpha$、$\alpha^2=1$ となるから、この表示は本節の $S$ に属する。
+従って閉集合 $Z_{\mathrm{Sk}}$ の逆像は稠密開集合 $E\setminus E[8]$ を含み、$E$ に等しい。
+二つの特殊表示はいずれも定理\ref{thm:moduli-quantum}の量子多項式族に属するので、
+$G$ 不変性から結論を得る。
+\end{proof}
 
 \section{Sklyaninの相対自己同型空間と像の重複除去}
 \label{sec:moduli-sklyanin-twists}
@@ -2364,11 +2423,31 @@ $Z_{\mathrm{Cl}}$は$G$不変なので、$G\times S$の像閉包も同じであ�
 従って軌道次元は15、有理同型商は$24-15=9$次元、$G$商スタックは$24-16=8$次元となる。
 \end{proof}
 
-この成分は次元により量子多項式成分、通常Sklyanin成分、Q、Vの成分と異なる。
-ただし成分の相違は交わりの不存在を意味しない。
-例えば全$q_{ij}=-1$の量子多項式代数は$a=0$の通常Clifford代数でもあり、
-両成分に属するAS正則点を与える。
+Hu--Mori\cite[Theorem~3.21]{HuMori24}の二次双対による対応では、この成分の AS 開部の
+通常同型類は4変数の多項式環を4個の二次式の正則列で割った可換次数付き代数の次数付き同型類に一致する。
+定理\ref{thm:moduli-clifford}はその関係像の閉包が全 AS 関係空間の一成分をなすことを与える。
 
+\begin{proposition}[量子多項式族と通常 Clifford 代数の twist]
+\label{prop:moduli-quantum-clifford-twist}
+$A_q$ が通常 Clifford 代数の自己同型による右 twist と次数付き同型であるための必要十分条件は、
+全ての相異なる $i,j,k$ について $q_{ij}q_{jk}q_{ki}=-1$ となることである。
+また、$R_q\in Z_{\mathrm{Cl}}$ となる必要十分条件は、全ての $i<j$ について $q_{ij}=-1$ となることである。
+\end{proposition}
+\begin{proof}
+$q_{ji}=q_{ij}^{-1}$ とし、$R_q$ を $e_i\otimes e_j-q_{ij}e_j\otimes e_i$ $(i<j)$ が張る六平面とする。
+$A_q$ が通常 Clifford 代数の右 twist と次数付き同型なら、共通の基底変換を吸収すると、
+ある $h\in\GL(V)$ に対し $(1\otimes h)R_q\subset\operatorname{Sym}^2V$ となる。
+したがって $i\ne j$ について
+\[
+ e_i\wedge h(e_j)-q_{ij}e_j\wedge h(e_i)=0.
+\]
+$k\ne j$ に対し $i\notin\{j,k\}$ を選び、$e_i\wedge e_k$ の係数を取ると $h_{kj}=0$。
+ゆえに $h=\operatorname{diag}(d_1,d_2,d_3,d_4)$ であり、残る係数条件は
+$q_{ij}=-d_j/d_i$ である。これは全ての相異なる $i,j,k$ に対する
+$q_{ij}q_{jk}q_{ki}=-1$ と同値である。実際、後者から $d_1=1$, $d_j=-q_{1j}$ $(j>1)$ と取れる。
+逆にこの対角行列は全係数が $-1$ の量子多項式代数の自己同型であり、その右 twist は $A_q$ である。
+twist を施さずに $R_q$ 自身が $Z_{\mathrm{Cl}}$ に属する条件は、全ての $i<j$ で $q_{ij}=-1$ となることである。実際、各標準関係が対称になる条件がちょうどこれである。
+\end{proof}
 
 \section{負恒等中山の反転偶成分}
 \label{sec:moduli-scalar-minus-components}
@@ -11605,5 +11684,19 @@ Ph.D. thesis, University of Manchester (2014); arXiv:1502.06101v1,
 arXiv:math/0212306v1 (2002),
 \url{https://arxiv.org/pdf/math/0212306v1}.
 本稿ではv1のProposition~2.3とTheorem~2.4(a),(c)を用いる。
+\bibitem{CKSEll21}
+A.~Chirvasitu, R.~Kanda and S.~P.~Smith,
+\emph{Feigin and Odesskii's elliptic algebras},
+J. Algebra \textbf{581} (2021), 173--225.
+\href{https://doi.org/10.1016/j.jalgebra.2021.04.009}{doi:10.1016/j.jalgebra.2021.04.009}.
+\href{https://arxiv.org/abs/1812.09550v3}{arXiv:1812.09550v3}.
+\bibitem{SmithSk26}
+S.~P.~Smith, \emph{The four-dimensional Sklyanin algebras revisited},
+\href{https://arxiv.org/abs/2610.25541v1}{arXiv:2610.25541v1}, 2026.
+\bibitem{HuMori24} H. Hu and I. Mori,
+\emph{Clifford quadratic complete intersections},
+Math. Z. \textbf{308} (2024), article 30.
+\href{https://doi.org/10.1007/s00209-024-03575-9}{doi:10.1007/s00209-024-03575-9}.
+\href{https://arxiv.org/abs/2302.04446v3}{arXiv:2302.04446v3}.
 \end{thebibliography}
 \end{document}

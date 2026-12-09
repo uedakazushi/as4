@@ -521,3 +521,83 @@ $([d^*],[d^*])$ と $([b^*],[b^*])$ に退化し、独立性を失う。
 通常融合積と正則因子による構成を区別するための結果であり、
 ここで扱った認識命題と全域障害の先行研究上の新規性は未確認である。
 
+\subsection{三変数多項式環の中心拡大と Lie 代数}
+\label{sec:as4-sridharan}
+三次元 Lie 代数 $\mathfrak g$ と自明係数の $2$-cocycle
+$f\in Z^2(\mathfrak g,k)$ に対し、Sridharan の包絡代数 $U_f(\mathfrak g)$ は
+$uv-vu=[u,v]_{\mathfrak g}+f(u,v)$ で定まる\cite{Sridharan61,HVZ10}。
+その斉次化 $H_f=H_f(\mathfrak g)$ の次数1の生成空間は $\mathfrak g\oplus kt$、関係は
+\[
+ tu=ut,\qquad uv-vu=t[u,v]_{\mathfrak g}+f(u,v)t^2
+ \qquad(u,v\in\mathfrak g)
+\]
+である。中心拡大 $\widehat{\mathfrak g}=\mathfrak g\oplus ke$ の括弧を
+$[u,v]_{\widehat{\mathfrak g}}=[u,v]_{\mathfrak g}+f(u,v)e$ とすると、
+$U_f(\mathfrak g)=U(\widehat{\mathfrak g})/(e-1)$ である。
+$e$ を末尾に取った PBW 基底により $U(\widehat{\mathfrak g})$ は $\mathfrak g$ の順序単項式を
+基底とする自由 $k[e]$ 加群となる。この基底を $e=1$ に特殊化すれば
+$\operatorname{gr}U_f(\mathfrak g)=\operatorname{Sym}(\mathfrak g)$ を得る。
+
+$H_f$ は次数フィルトレーションによる $U_f(\mathfrak g)$ の Rees 代数である。実際、$u\mapsto ut$, $t\mapsto t$ により $U_f(\mathfrak g)[t]$ の Rees 部分代数への全射を得る。上の関係で生成元を整列でき、
+得られる単項式は $U_f(\mathfrak g)[t]$ において PBW 基底の元に $t$ の冪を掛けたものに写るので独立である。
+従って $t$ は中心正則元、Hilbert 級数は $(1-s)^{-4}$ であり、
+Shen--Lu\cite[v1, Theorem~2.3]{ShenLu16}により $H_f$ は四次元 AS 正則である。
+
+逆に、連結次数付き代数 $D$ が次数一の中心正則元 $t$ と
+$D/(t)\cong\operatorname{Sym}(W)$（$\dim W=3$）を持つとする。
+線型切断 $W\hookrightarrow D_1$ を選ぶと、
+$D_1=W\oplus kt$ であり、$D$ はこの空間で生成される。実際、各次数で商の単項式を持ち上げた後の差は $tD$ に入り、次数に関する帰納法が使える。
+$D$ の交換子は一意に $uv-vu=t b(u,v)+t^2 f(u,v)$ と書ける。
+交換子の Jacobi 恒等式に代入し $t^2$ を消去すると、
+$\sum_{\mathrm{cyc}}b(u,b(v,w))=0$ と
+$\sum_{\mathrm{cyc}}f(u,b(v,w))=0$ が $D_1=W\oplus kt$ の各成分から従う。
+従って $b$ は Lie 括弧、$f$ はその $2$-cocycle である。
+切断を $u\mapsto u+\ell(u)t$ に替えると $f$ は $f-\ell\circ b$ に替わる。
+対応する $H_f\twoheadrightarrow D$ は、$t$ の正則性から両辺の Hilbert 級数が一致するので同型である。
+
+$\chi(u)=\operatorname{tr}(\operatorname{ad}_{\mathfrak g}u)$ とおく。
+He--Van Oystaeyen--Zhang\cite[v2, Theorem~5.3 and Corollary~5.4]{HVZ10}は、
+$U_f(\mathfrak g)$ が Calabi--Yau である条件を $\chi=0$ と求め、
+その双対化複体の右作用を $u\mapsto u-\chi(u)$ で記述した。
+Shen--Lu\cite[v1, Definition~1.2, Theorem~2.3 and Lemma~2.5]{ShenLu16}の
+$\operatorname{Ext}_{H_f^e}^4$ の右作用の規約では、自己同型は $t$ を固定し、
+$t=1$ で $u\mapsto u+\chi(u)$ を誘導する。
+$\operatorname{gr}U_f(\mathfrak g)$ が整域なので単元はスカラーに限られ、この誘導自己同型は一意である。
+従って左作用で定める本稿の規約\cite[\S2.1]{MS}では、その逆
+\[
+ \nu(t)=t,\qquad \nu(u)=u-\chi(u)t
+\]
+を得る。$\chi=0$ なら $H_f$ は Calabi--Yau、$\chi\ne0$ なら
+$H_f$ の次数一部分で $\nu-\id$ の像は $kt$ であり、$t$ は核に入る。従って $\nu|_{(H_f)_1}$ の Jordan 型は $(2,1,1)$ である。
+He--Van Oystaeyen--Zhang\cite[v2, Theorem~5.5]{HVZ10}は $t=1$ で得る
+3次元 Calabi--Yau 代数を7個の表示に分類している。
+
+この表の第1行と第5行は、定理\ref{thm:cy-alpha-zero-leading}の2つの正規形を与える。
+実際、式\eqref{eq:cy-three-alpha-relations}で $a=t$, $\gamma=1$ とすると
+$[b,c]=H_d$, $[c,d]=H_b$, $[d,b]=H_c$ である。
+ここでの $H$ は正規形を記述する可換3次式である。第1の正規形 $H=t(b^2+c^2+d^2)$ では
+$i^2=-1$, $x=(b+ic)/2$, $y=-(b-ic)/2$, $z=id$ と置くと
+\[
+ [x,y]=tz,\qquad [x,z]=-2tx,\qquad [y,z]=2ty.
+\]
+これは同表第1行の斉次化 $H_0(\mathfrak{sl}_2)$ であり、
+複素数上で Le Bruyn--Smith\cite{LBSmith93}が点加群・直線加群を記述した代数でもある。
+第2の正規形 $H=tbc+t^2d$ では $(x,y,z)=(d,b,c)$ により
+\[
+ [x,y]=ty,\qquad [x,z]=-tz,\qquad [y,z]=t^2
+\]
+となり、同表第5行と一致する。いずれも生成元の変換は可逆で、$t$ は中心にある。
+
+例えば $f=0$ とし、$\mathfrak g_\lambda$ の基底 $x,y,z$ の括弧を
+$[x,y]=y$, $[x,z]=\lambda z$, $[y,z]=0$（$\lambda\in k^\times$）とする。
+$H_\lambda=H_0(\mathfrak g_\lambda)$ が Calabi--Yau となるのは $\lambda=-1$ のときである。
+また次数付き同型 $H_\lambda\cong H_{\lambda'}$ の必要十分条件は
+$\lambda'\in\{\lambda,\lambda^{-1}\}$ である。
+実際、$\mathfrak g_\lambda$ の中心は零なので $H_\lambda$ の次数一の中心は $kt$ である。
+同型を $t\mapsto a t'$, $u\mapsto Pu+\ell(u)t'$ と書くと、交換子の $t'\mathfrak g_{\lambda'}$ 成分は
+$[Pu,Pv]'=aP[u,v]$ を与える。従って $P/a$ は Lie 代数の同型である。
+派生代数 $ky+kz$ 上の $\operatorname{ad}(x)$ の固有値は $1,\lambda$ であり、
+$x$ の像は $x'$ の非零倍と派生代数の元の和だから、
+固有値の組は共通の倍率と置換を除いて一致する。
+逆に $\lambda'=\lambda^{-1}$ のときは
+$(t,x,y,z)\mapsto(t',\lambda x',z',y')$ が求める同型を与える。

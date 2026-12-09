@@ -28,6 +28,8 @@ make context PYTHON=python3
 
 先行研究との比較は、[主稿序論](papers/sections/as4-introduction.tex)と[一次資料比較](research/literature/CURRENT_COMPARISONS.md)に集約しています。Ingalls [arXiv:2612.06596v1](https://arxiv.org/abs/2612.06596v1)の部分分類、有限位数化、一般点の正則性と、本稿の全許容係数・全同型を区別しました。一般Hopf cocycleと一自己同型のZhang twist、同じ必要条件スキームにおける91族と277成分の違いも明記しています。
 
+文献比較第3版では、Smith の楕円族の4等分点を Sklyanin・量子両成分の2軌道に対応させ、量子多項式族での Clifford twist と整二次曲面商を判定しました。Lie 代数の中心拡大から導いた [Sridharan の比較](papers/sections/as4-consequences.tex) には He–Van Oystaeyen–Zhang の2つの正規形との生成元変換があります。
+
 **Ingalls v1で未認証の二正規形 $F_{71},F_{72}$ は、既存の位数八表示に明示同型であり、Koszul AS正則です。** [同定命題と証明](research/proofs/INGALLS_F71_F72.tex)は全分類・277成分を入力にせず、Sの九コロンのKoszul filtrationを用います。[元の表示からの厳密再計算](code/verify_ingalls_f71_f72.py)も通過しました。これは二正規形とその同型・twist像の結果で、閉包の全特殊点、Noether整域性、Ingallsの残る網羅性予想を解決する主張ではありません。文献比較のためのIngalls の $F_1,F_2,F_3,F_4,F_5,F_{10}$ と本研究の六成分との一致は[モジュライ稿](papers/as4-moduli.tex)の係数変換と[全36関係の検算](code/verify_ingalls_component_charts.py)にまとめています。三周期Ore枝の検算も[再現できます](code/verify_ore_literature_branch.py)。今回の論理点検と計算の範囲は[検証記録](research/VALIDATION.md)に分けています。
 
 対象は標数零の代数閉体上、連結局所有限・次数一生成で、大域次元四、Hilbert級数 $(1-t)^{-4}$ の AS 正則代数です。有限階数の自由解消と二次性・Koszul性は既知の構造定理から従い、独立の追加仮定にはしません。

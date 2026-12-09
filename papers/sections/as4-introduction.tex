@@ -305,6 +305,14 @@ $\pi$ について $q'_{\pi(i)\pi(j)}=(d_j/d_i)q_{ij}$ となることである
 各 $i<j<k$ に対する $(q_{ij}q_{jk}q_{ki}-1)X_iX_jX_k=0$ で定まる。
 従って一般係数では点多様体は常に六本の座標直線であり、三角形の積の値そのものは復元できない。
 
+可換多項式環 $P=\operatorname{Sym}(V)$ については、一般の twisting system で得られる
+代数も、1つの $g\in\GL(V)$ による $P^g$ で尽くされる。
+$P^g\cong P^h$ の必要十分条件は $[g],[h]$ が $\operatorname{PGL}(V)$ で共役になることである
+\cite[Proposition~5.13]{ZhangTwist96}。右 twist の関係空間は
+$(1\otimes g^{-1})\bigwedge^2V$ なので、その双線型零点は
+$[p]\mapsto[p\circ g]$ のグラフである。実際、対 $([p],[q])$ での消滅条件は
+$p$ と $q\circ g^{-1}$ が比例することに等しい。
+
 \subsection{構成と部分分類との関係}
 
 \paragraph{Sklyanin 代数と楕円曲線の幾何}
@@ -319,12 +327,32 @@ Hilbert 級数 \((1-t)^{-4}\)、Noether 整域性を証明した
 Levasseur--Smith は楕円曲線から得られる場合に、
 点加群・直線加群と楕円曲線・その割線との対応を詳しく調べた
 \cite[\S\S1--4]{LS93}。
-本稿でも個々の既知族の正則性を新しい成果とはしない。
-異なる構成から得られる代数を同一の対象類に置き、
-その全体を有限個の明示的な係数族と通常の自己同型 twist によって
-尽くすことが、個別の構成定理に加わる点である。
-点スキームや直線スキームの全体の幾何は、本稿の分類だけから
-自動的に決定されるものではない。
+複素楕円曲線 $E$ 上の Feigin--Odesskii 代数 $Q_{4,\ell}(E,s)$ では
+$1\le \ell<4$, $\gcd(\ell,4)=1$ の選択は $\ell=1,3$ である。
+$Q_{4,3}$ は全ての $s$ で可換多項式環である\cite[Proposition~5.5]{CKSEll21}。
+$Q_{4,1}$ と Sklyanin 表示の明示同型は Mizomov\cite{Mizomov25}が与えた。
+Smith\cite[Theorems~3.6, 3.23 and Remark~3.26]{SmithSk26}は、楕円曲線上の
+平行移動 $p\mapsto p+t$ から定める表示を $A_E(t)$ とすると
+$Q_{4,1}(E,s)\cong A_E(-2s)$ が全ての $s$ で成り立つことを示した。
+特に $s\in E[2]$ では可換多項式環となり、位数がちょうど4なら
+2組の生成元が各組内で可換、異なる組の間で反可換な量子多項式環となる。
+モジュライ稿ではこの2種の関係空間の軌道が
+通常 Sklyanin 成分と量子多項式成分の交わりに含まれることを示す。
+楕円的 Sklyanin 代数が中心上有限となる条件は、点スキームの楕円曲線上の
+平行移動が有限位数を持つことで、その位数が PI 次数に等しい
+\cite[Proposition~2.12]{WWY21}。
+
+単一自己同型による右 twist では、次数付き右加群の作用を
+$m*a=m g^{\deg m}(a)$ とすれば、その逆は $g^{-1}$ で与えられる。
+この操作は次数零生成性と Hilbert 級数を保つので、点加群の同型類に全単射を与える。
+これに対して、上記の平行移動が無限位数のとき、
+$S$ の点加群をパラメータ付けるのは $E$ と4点であるが、
+Klein の四元群による Davies の cocycle twist ではちょうど20点となる
+\cite[Theorem~4.25]{DaviesSk16}。従ってこの二つの代数は、
+単一自己同型による通常 twist では互いに移らない。
+同じ cocycle twist の直線スキームは、4本の平面二次曲線と、
+$0\ne\xi\in E[2]$ に対応する3本の楕円四次曲線 $E/\langle\xi\rangle$ を成分に持つ
+\cite[Theorem~7.1]{CSEx17}。
 
 \paragraph{中心拡大と低次数の正則性判定}
 Le Bruyn--Smith--Van den Bergh は、一次の正規元 \(z\) をもつ二次代数
@@ -351,10 +379,34 @@ twisted potential 代数の分類が直接の入力となる
 任意の二次代数について、有限個の次数の検査だけから
 Koszul 性や AS 正則性を結論する主張ではない。
 
+商が可換三変数多項式環で、拡大元が中心的な場合は、
+3次元 Lie 代数の Sridharan 包絡代数の斉次化で尽くされる。
+\S\ref{sec:as4-sridharan}では、この対応を生成元の交換子から導き、
+He--Van Oystaeyen--Zhang の表の2行を本稿の Calabi--Yau 正規形に同定する。
+同じ構成は中山自己同型が非自明な単冪となる例も与える。
+
 \paragraph{Clifford 型の構成}
 通常の次数付き Clifford 代数の正則性は、対応する可換二次形式系が
 基点をもたないことによって判定できる
 \cite[Theorem~1.1]{CV10}。
+対称テンソルからなる関係六平面 $R\subset\operatorname{Sym}^2V$ に対し、
+$W=R^\perp\cap\operatorname{Sym}^2(V^*)$ と置くと、
+$\bigwedge^2V^*\subset R^\perp$ なので $A_R^!=\operatorname{Sym}(V^*)/(W)$ となる。
+Hu--Mori\cite[Proposition~3.12, Corollary~3.13, Theorem~3.21]{HuMori24}によると、
+四次元の通常の Clifford quantum polynomial algebra は完全対称な四次テンソルを持つものに一致し、
+二次双対は四変数の可換多項式環を四個の二次式の正則列で割った代数を尽くす。
+したがってこの部分の次数付き同型類は、基点を持たない四次元二次式系 $W$ の線型同値類に対応する。
+完全対称なトップテンソル $w$ には $\tau(w)=w$ が成り立つので、
+本稿の符号規約と第一因子の非退化性から $\nu=-I$ である。
+
+$\mathbb P(W)$ 内の階数 $j$ の二次式の個数を $r_j$ とすると、
+右点加群の同型類の個数は $2r_2+r_1$ である。
+一般の $\mathbb P(W)\subset\mathbb P^9$ は次数 $10$ の階数 $\leq2$ の対称行列の多様体と
+階数 $2$ の相異なる $10$ 点で交わるので、この個数は $20$ となる
+\cite[Theorems~1.7, 2.1]{VVRW98}。
+個数が有限のとき、それが奇数であることは、三次元の正則次数付き Clifford 部分代数の
+Ore 拡大となることと同値である\cite[Theorem~4.6]{SVCl07}。
+
 Cassidy--Vancliff はこれを次数付き skew Clifford 代数へ拡張し、
 対応する二次形式系が normalizing かつ base-point-free であるという
 条件を与えた \cite[Theorem~4.2]{CV10}。
@@ -502,6 +554,13 @@ Rogalski--Zhang は、三生成元の AS 正則整域で適切な
 四次元正則代数については、Vancliff--Van Rompay が滑らかな
 二次曲面、Shelton--Vancliff が階数三の二次曲面の場合を研究した
 \cite{VVR97,SV99}。
+前二論文の定理によれば、点スキーム $P$ が二次曲面 $Q$ を
+スキームとして真に含むとき、代数は3次元正則代数の正則中心拡大から
+1つの自己同型による twist で得られる\cite[Theorem~2.9]{VVR97}, \cite[Theorem~2.5]{SV99}。
+階数3では、$P_{\mathrm{red}}=Q$ で直線に沿って重複構造を持つ場合もこの仮定に含まれる
+\cite[Proposition~2.4]{SV99}。量子多項式族の中でこの型の全射を持つ条件は、
+三角形の積と二次形式の不変性で書ける（モジュライ稿、命題「整二次曲面を商に持つ量子多項式環」）。
+
 Chandler--Tran--Veerapen--Wang はこの方向を階数二の場合へ進め、
 点スキームが二次曲面を真に含む場合を
 Theorems~3.8, 3.10 で記述し、
@@ -537,6 +596,18 @@ Lim--Lozano--Mastriania--Vancliff\cite[Theorems~3.1, 3.5]{LLMV26}は、
 Lozano--Vancliff\cite[Theorems~3.10, 4.1]{LV26}は、
 多項式環の通常 twist を基底とする Ore 拡大の点スキームを記述する。
 どちらも指定された族・拡大構造の幾何を扱い、本稿の全対象被覆とは別の情報を与える。
+
+二次の正則正規元による商を指定する別の構成がある。
+Bauwens--Van den Bergh\cite[Propositions~3.1, 3.2]{BauVdB98}は
+2生成元の3次元正則代数 $B$ の第2 Veronese を商に持つ正規拡大を調べ、
+正規化自己同型が $B$ の自己同型から来る場合に、指定された自己同型を実現する拡大の存在条件と一意性を与えた。
+Van den Bergh\cite[Proposition~6.6]{VdBQuadrics}は、代数閉体で標数が $2$ と異なれば、
+任意の cubic 3次元正則 $\mathbb Z$-algebra $B$ に対し、
+$H_D(t)=(1-t)^{-4}$ の4次元 AS 正則代数 $D$ と正則正規元 $c\in D_2$ が存在し、
+$(D/(c))_{j-i}\cong B_{2i,2j}$ が積と整合することを示した。
+従って本稿の対象にはこれらの被覆代数 $D$ が含まれる。
+正規元 $c$ を選んだ対 $(D,kc)$ の同型分類には、$D$ の次数付き自己同型群の
+$\mathbb P(D_2)$ 上の作用をさらに調べる必要がある。
 
 既知族を横断する比較として、
 Bhatoy--Ingalls--LaRoche--Nookala は
