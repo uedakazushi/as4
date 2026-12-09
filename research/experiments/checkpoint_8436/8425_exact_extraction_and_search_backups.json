@@ -1,0 +1,61 @@
+{
+  "status": "PASS_ALL_RAW_BYTES_EXACT_GZIP_BACKUPS_AND_RESTORE_COMMANDS",
+  "files": [
+    {
+      "original": "work/8425_three_actual_source_columns.json",
+      "bytes": 11838743,
+      "sha256": "ce9f25eec8c0895eb12319802806ce36240e9dd2afb1178c7fadced515384d47",
+      "backup": "work/8425_three_actual_source_columns.json.gz",
+      "backup_sha256": "9f56f6291fb52dae198c83a4c69926771e10b34c47d1d7c634de2ec0cc0cba6f",
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/8425_three_actual_source_columns.json.gz',\"rb\"),open('work/8425_three_actual_source_columns.json',\"wb\"))"
+    },
+    {
+      "original": "work/8425_transposed_source178.json",
+      "bytes": 5212412,
+      "sha256": "d7c94d4002c120813f9b998867e9ac19ffb551b5af191ecb8e4c02e4bfbee8e6",
+      "backup": "work/8425_transposed_source178.json.gz",
+      "backup_sha256": "f088f17be0b65a86f9136a7fa7e25442bd8c575e78dc5cd99eda496e45390653",
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/8425_transposed_source178.json.gz',\"rb\"),open('work/8425_transposed_source178.json',\"wb\"))"
+    },
+    {
+      "original": "work/8425_source178_unit_search.json",
+      "bytes": 745,
+      "sha256": "c4dde17d1f03742e62ac6fefa82b638fcf299a1a8472f500ce388c60c9c8c769",
+      "backup": "work/8425_source178_unit_search.json.gz",
+      "backup_sha256": "92770c6e3cdc49d39a9001078a13f78137326d5f6135148b184aafbcef203d67",
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/8425_source178_unit_search.json.gz',\"rb\"),open('work/8425_source178_unit_search.json',\"wb\"))"
+    },
+    {
+      "original": "work/8425_transposed_source216.json",
+      "bytes": 7073025,
+      "sha256": "5c03df5f1993aa0b56bef0580be315e00c31ec87251d1110e328f5618d43eb0f",
+      "backup": "work/8425_transposed_source216.json.gz",
+      "backup_sha256": "8d244cd77fb0427284d6d76fa23061ec7d061cde10cb439c288d122ee41677ec",
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/8425_transposed_source216.json.gz',\"rb\"),open('work/8425_transposed_source216.json',\"wb\"))"
+    },
+    {
+      "original": "work/8425_source216_unit_search.json",
+      "bytes": 745,
+      "sha256": "16e07249ab45ce211be1a2978c7cdb655a376c4400678621dd72e76f34c9d5c1",
+      "backup": "work/8425_source216_unit_search.json.gz",
+      "backup_sha256": "fed864fc90ac98ec5a3209a5d6475a771f125f7a4a8b2a3def29d2c257dc6bea",
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/8425_source216_unit_search.json.gz',\"rb\"),open('work/8425_source216_unit_search.json',\"wb\"))"
+    },
+    {
+      "original": "work/8425_transposed_source1419.json",
+      "bytes": 5688085,
+      "sha256": "25db095f2e1561cbdad6b574e522842222e4388e1726acff0e7f0ddd9240034c",
+      "backup": "work/8425_transposed_source1419.json.gz",
+      "backup_sha256": "1f32c39bfb28d5f380ddc0d9c8cfc43195c8a1c5a41967e720a7a062079383a2",
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/8425_transposed_source1419.json.gz',\"rb\"),open('work/8425_transposed_source1419.json',\"wb\"))"
+    },
+    {
+      "original": "work/8425_source1419_unit_search.json",
+      "bytes": 745,
+      "sha256": "bcbba6025d7544bad43df8bc7ed35af0e045cda25b97cc30ff2b3c2ca5f6951e",
+      "backup": "work/8425_source1419_unit_search.json.gz",
+      "backup_sha256": "d3c37a929289e1022ad850c95619dfc21d0d37da9f3ae924048f19cdbd79540d",
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/8425_source1419_unit_search.json.gz',\"rb\"),open('work/8425_source1419_unit_search.json',\"wb\"))"
+    }
+  ]
+}

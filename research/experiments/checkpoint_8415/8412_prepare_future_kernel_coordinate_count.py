@@ -1,0 +1,11 @@
+from pathlib import Path
+import json,struct,gzip,hashlib,subprocess,os
+m=json.load(open('work/8410_dual_kernel_coordinate_compression_lemma.json'));h=m['actual_h_scalar']
+def txt(s):
+ b=str(s).encode();return struct.pack('<I',len(b))+b
+raw=struct.pack('<IIIIII',0x41533456,21,0,1,0,1)+struct.pack('<Q',0)+txt(h['q'])+struct.pack('<21q',*h['e'])+struct.pack('<I',1)+struct.pack('<I',0)+txt('1');path='work/8412_actual_kernel_compression_h.bin.gz';Path(path).write_bytes(gzip.compress(raw,mtime=0));sha=hashlib.sha256(raw).hexdigest()
+# A fresh functional/known-unit anchor guard rejects a wrong compression coefficient.
+wrong=struct.pack('<IIIIII',0x41533456,21,0,1,0,1)+struct.pack('<Q',0)+txt('1')+struct.pack('<21q',*([0]*21))+struct.pack('<I',1)+struct.pack('<I',0)+txt('1');p='work/8412_wrong_control_h.gz';Path(p).write_bytes(gzip.compress(wrong,mtime=0));sh=hashlib.sha256(wrong).hexdigest();ih=hashlib.sha256(gzip.open('work/8411_kernel_control_input.bin.gz','rb').read()).hexdigest();fh=hashlib.sha256(gzip.open('work/8396_functional.gz','rb').read()).hexdigest();fd=os.memfd_create('as4_bad_transformed_anchor_control',os.MFD_CLOEXEC|os.MFD_ALLOW_SEALING)
+r=subprocess.run(['work/8411_native','work/8411_kernel_control_input.bin.gz','work/8396_functional.gz',p,'work/8412_bad_transformed_anchor',ih,fh,sh,'16','64',f'/proc/self/fd/{fd}'],pass_fds=[fd],capture_output=True,text=True);assert r.returncode!=0 and 'anchor'in r.stderr;assert os.fstat(fd).st_size==0;os.close(fd)
+f=json.load(open('work/8386_split_column_functional_certificate.json'));out=dict(status='PASS_EXACT_CONDITIONAL_KNOWN_UNIT_ANCHOR_SCALAR_AND_WRONG_ANCHOR_REJECTION_FUTURE_INPUT_PENDING',functional_file=f['functional_file'],functional_raw_sha256=f['functional_raw_sha256'],h_file=path,h_raw_sha256=sha,row_B=m['linear_functional_row_B'],row_C=m['linear_functional_row_C'],conditional_lemma='work/8410_dual_kernel_coordinate_compression_lemma.json',future_required_input_raw_sha256='f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b',actual_module_operation_applied=False)
+Path('work/8412_future_kernel_coordinate_count_spec.json').write_text(json.dumps(out,indent=2)+'\n');print('FUTURE_KERNEL_COORDINATE_COUNT_SPEC_AND_ANCHOR_GUARD_PASS')

@@ -1,0 +1,43 @@
+CANONICAL_NONZERO_U 0 -(20*eta**3 + 7*eta**2*rho*xi + 12*eta**2*rho - 9*eta**2*xi**2 + 16*eta**2 - eta*rho*xi**3 - 6*eta*rho*xi - 4*eta*rho + eta*xi**4 - 2*eta*xi**2 - 8*eta*xi + 4*eta + 2*rho*xi**2 - rho*xi + 2*xi**3 - xi**2)/(8*eta) 0.2762329749966739
+CANONICAL_NONZERO_U 1 -(10*eta + rho*xi + 4*rho - xi**2 + 2)/4 0.32604918699507834
+CANONICAL_NONZERO_U 2 (5*eta*rho - 7*eta*xi - rho*xi**2 - 3*rho + xi**3 - xi)/4 0.37983590299700154
+CANONICAL_NONZERO_U 3 (3*eta*rho - 3*eta*xi + 4*eta - rho - xi)/4 0.4766655069979606
+CANONICAL_NONZERO_U 4 -(2*eta + rho*xi - xi**2 - 4*xi + 2)/8 0.5203029549957137
+CANONICAL_NONZERO_U 5 -(eta*rho - eta*xi - 2*eta - rho*xi**2 - rho*xi - rho + xi**3 - xi**2 + xi)/2 0.5655595989956055
+CANONICAL_NONZERO_U 6 (3*eta*rho - 3*eta*xi - 4*eta + 2*rho*xi - rho + 2*xi**2 - xi)/4 0.6182864969960065
+CANONICAL_NONZERO_U 7 -(2*eta - rho*xi - 6*rho + xi**2 - 2*xi + 2)/4 0.6673739529942395
+CANONICAL_NONZERO_U 8 (6*eta + 3*rho*xi - 3*xi**2 + 4*xi - 2)/4 0.7034223119990202
+CANONICAL_NONZERO_U 9 -(4*eta + rho*xi - 5*rho - xi**2 - xi)/4 0.7331766360002803
+CANONICAL_NONZERO_U 10 eta + rho 0.7568228979944251
+CANONICAL_NONZERO_U 11 1 0.7594078709953465
+ValueError: Error from parse_expr with transformed code: "Symbol ('r²' )*((x +Integer (3 )r )*(Symbol ('x²' )-Symbol ('r²' ))-Integer (8 ))*((x +r )*(x -r )Symbol ('²' )-Integer (8 ))**Integer (4 )/[Integer (32 )*(x +r )**Integer (5 )*(x -r )**Integer (6 )]"
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/sympify.py", line 507, in sympify
+    expr = parse_expr(a, local_dict=locals, transformations=transformations, evaluate=evaluate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/parsing/sympy_parser.py", line 1090, in parse_expr
+    raise e from ValueError(f"Error from parse_expr with transformed code: {code!r}")
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/parsing/sympy_parser.py", line 1081, in parse_expr
+    rv = eval_expr(code, local_dict, global_dict)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/parsing/sympy_parser.py", line 905, in eval_expr
+    expr = eval(
+           ^^^^^
+  File "<string>", line 1
+    Symbol ('r²' )*((x +Integer (3 )r )*(Symbol ('x²' )-Symbol ('r²' ))-Integer (8 ))*((x +r )*(x -r )Symbol ('²' )-Integer (8 ))**Integer (4 )/[Integer (32 )*(x +r )**Integer (5 )*(x -r )**Integer (6 )]
+                     ^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/2886_canonical_B_candidate_model.py", line 14, in <module>
+    originalP=s.sympify(data['original_P'],locals={'x':x,'r':r});PP=descend(originalP.subs({x:xi/Y,r:rho/Y})*Y**6);expected=rho*rho*(xi+3*rho-2)*(xi-rho-2)**4/(32*(xi-rho));n,d=s.fraction(s.cancel(expected));assert(s.Poly(n,rho,domain=K)-PP*s.Poly(d,rho,domain=K)).rem(Q).is_zero
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/sympify.py", line 509, in sympify
+    raise SympifyError('could not parse %r' % a, exc)
+sympy.core.sympify.SympifyError: Sympify of expression 'could not parse 'r²*((x+3r)*(x²-r²)-8)*((x+r)*(x-r)²-8)^4/[32*(x+r)^5*(x-r)^6]'' failed, because of exception being raised:
+SyntaxError: invalid syntax. Perhaps you forgot a comma? (<string>, line 1)

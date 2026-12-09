@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7455_run_actual_delta_squared_redundant_source_projection.py", line 5, in <module>
+    with open(str(prefix)+'.txt','w')as f:subprocess.run(['work/7449_stream_redundant_known_unit_source_projection',parent['child'],Bfile,'8858374144',str(prefix),parent['child_raw_sha256'],B['output_raw_sha256']],stdout=f,stderr=subprocess.STDOUT,check=True,timeout=1600)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['work/7449_stream_redundant_known_unit_source_projection', 'work/7437_actual_nonunit_domain_row_projection_factorized.bin.gz', 'work/7447_actual_delta_squared_virtual_source_virtual_source.bin.gz', '8858374144', 'work/7455_actual_delta_squared_redundant_projection', '68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1', 'e5cfc4a0e5d93f30aa88e19fafc385e003058d46e013249ff353696d0aadc7d6']' returned non-zero exit status 1.

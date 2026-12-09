@@ -1,0 +1,458 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE closed binary L=T\u00b2\u22128T+25=0 fibers: exactly6 normalized P-unit rank6 scalar-cyclic tops per fixedt, ALL AS4/HS4, ONE full isomorphism class per Nakayama sign, full gradedAutGm. Other eta has r0 and its entire P-unit fiber is empty. Not global classification.",
+  "parameters": "T=4\u00b13i,t=sqrt2(3\u00b1i)/2 and negatives by fulltflip",
+  "normalized_closed_candidates_per_fixed_t": 6,
+  "AS_classes_per_fixed_t_and_sign": 1,
+  "full_graded_Aut": "Gm",
+  "full_elliptic_invariants": [
+    "(T,Y)=(4+3i,15i)",
+    "(T,Y)=(4\u22123i,\u221215i)"
+  ],
+  "empty_r_zero_branches": [
+    {
+      "T_imag_sign": 1,
+      "status": "PASS",
+      "r": 0,
+      "A_necessary_identities": 3,
+      "D_by_J": true,
+      "residual_monomials": 10,
+      "residual_original_Pf_span_rank": 9,
+      "P2_functional_value": 0,
+      "conclusion": "P2 belongs to original reduced Pf ideal, hence Punit fiber empty"
+    },
+    {
+      "T_imag_sign": -1,
+      "status": "PASS",
+      "r": 0,
+      "A_necessary_identities": 3,
+      "D_by_J": true,
+      "residual_monomials": 10,
+      "residual_original_Pf_span_rank": 9,
+      "P2_functional_value": 0,
+      "conclusion": "P2 belongs to original reduced Pf ideal, hence Punit fiber empty"
+    }
+  ],
+  "good_cases": [
+    {
+      "case": "T_imag_plus",
+      "status": "PASS",
+      "T_imag_sign": 1,
+      "normalized_closed_candidates": 6,
+      "finite_filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "36": [
+            22,
+            3,
+            36
+          ],
+          "22": [
+            8,
+            1,
+            31
+          ],
+          "31": [
+            15,
+            4,
+            23
+          ],
+          "23": [
+            13,
+            0,
+            25
+          ],
+          "25": [
+            8,
+            5,
+            22
+          ],
+          "8": [
+            1,
+            2,
+            13
+          ],
+          "13": [
+            2,
+            3,
+            10
+          ],
+          "10": [
+            1,
+            4,
+            15
+          ],
+          "15": [
+            2,
+            5,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            0,
+            0,
+            1
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "36": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ],
+          "22": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "31": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "23": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "25": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "13": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "1": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            1
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "verified_nonzero_numberfield_pivot_norms": 197,
+      "original_A_necessary_identities": 3,
+      "D_by_full_J": true,
+      "residual_rank": 9,
+      "original_cubic_seed_border_Pfaffians": 15,
+      "original_cubic_seed_GL_coefficients": 256,
+      "cubic_P_unit_all_roots": true,
+      "embedding_for_pivots_only": [
+        1080841,
+        425273,
+        93440,
+        46097,
+        187469,
+        752279,
+        425829
+      ]
+    },
+    {
+      "case": "T_imag_minus",
+      "status": "PASS",
+      "T_imag_sign": -1,
+      "normalized_closed_candidates": 6,
+      "finite_filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "36": [
+            22,
+            3,
+            36
+          ],
+          "22": [
+            8,
+            1,
+            31
+          ],
+          "31": [
+            15,
+            4,
+            23
+          ],
+          "23": [
+            13,
+            0,
+            25
+          ],
+          "25": [
+            8,
+            5,
+            22
+          ],
+          "8": [
+            1,
+            2,
+            13
+          ],
+          "13": [
+            2,
+            3,
+            10
+          ],
+          "10": [
+            1,
+            4,
+            15
+          ],
+          "15": [
+            2,
+            5,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            0,
+            0,
+            1
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "36": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ],
+          "22": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "31": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "23": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "25": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "13": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "1": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            1
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "verified_nonzero_numberfield_pivot_norms": 197,
+      "original_A_necessary_identities": 3,
+      "D_by_full_J": true,
+      "residual_rank": 9,
+      "original_cubic_seed_border_Pfaffians": 15,
+      "original_cubic_seed_GL_coefficients": 256,
+      "cubic_P_unit_all_roots": true,
+      "embedding_for_pivots_only": [
+        1080841,
+        425273,
+        93440,
+        46097,
+        187469,
+        752279,
+        332661
+      ]
+    }
+  ],
+  "AS_recognition": "Actual finite scalar-cyclic apolar Koszul filtration => E quadratic=A! => original A AS4/HS4.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "input_dependencies": {
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_family.json": "b1be4f1f4193fd2c5557d54c655eeda0df9b65e496d257ce152cd04327e2954e",
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_complete.json.gz": "6789f8da2e586995418366c02ed85de8f52511680f2a97fec523b3c265517f88",
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_koszul_open.json.gz": "41851ed5468b14ab3f4005af1fc95fd9356ed394c7636ffce4dae78f4eabb490"
+  },
+  "limitations": [
+    "Other exceptional closed binary parameters, general xa\u00b2+yac corrections and global coverage/audits remain open.",
+    "Only graded automorphism groups."
+  ],
+  "elapsed_seconds": 92.41724747800617
+}

@@ -1,0 +1,9 @@
+LIB "primdec.lib";
+< "work/286_edge_data.sing";
+option(redSB);option(redTail);
+ideal J=I,H[1];ideal G=std(J);int e;int a;string ss;
+for(e=1;e<=5;e++){if(reduce(H[6]^e,G)==0){break;}}
+print(e);write("work/290_h5_boundary_power.txt",string(e));
+ideal T=H[6]^e;matrix W=lift(J,T);print(matrix(J)*W-matrix(T));
+for(a=1;a<=nrows(W);a++){ss=string(a)+"|"+string(W[a,1]);write("work/290_h5_boundary_witness.txt",ss);}
+quit;

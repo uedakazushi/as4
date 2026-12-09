@@ -1,0 +1,140 @@
+\section{階数一釣り合い配置の全トレース零二点射影}
+\label{sec:quarter-rankone-tracezero}
+前節の五次元部分空間
+\[
+ U_0=\langle ab,ad,b^2-a^2,bc,bd-ac\rangle
+ \tag{QRT1}
+\]
+を固定し、これに任意の二次式を加える。
+本節では固定した追加式だけでなく、不変なトレース零部分全体を分類する。
+\begin{lemma}[全正規化群と商の作用]
+$U_0$ の基点スキームは被約直線 $a=b=0$ であり、
+$\operatorname{Sym}^2V/U_0$ は $a^2,ac,c^2,cd,d^2$ を基底に持つ。
+全 $\mathrm{GL}_4$ 正規化群は、生成元の像を行ベクトルで書いて
+\[
+ (a'\ b')=(a\ b)T,\qquad
+ (c'\ d')=\mu(c\ d)T+\eta(a\ b)T,
+ \quad T^{\mathsf t}T=\rho I_2,\quad\rho\mu\ne0
+ \tag{QRT2}
+\]
+となる写像に尽くされる。
+$Q=x a^2+yac+uc^2+vcd+wd^2$、$\tau=u+w$ に対して、
+\[
+ \begin{gathered}
+ x'=\rho(x+\eta y+\eta^2\tau),\qquad
+ y'=\rho\mu(y+2\eta\tau),\\
+ \tau'=\rho\mu^2\tau,\qquad
+ (v')^2-4u'w'=\rho^2\mu^4(v^2-4uw).
+ \end{gathered}\tag{QRT3}
+\]
+従って $\tau=0$ はこの配置の内在的な条件である。
+\end{lemma}
+\begin{proof}
+$a,b$ を一にする両アフィンチャートでは $U_0$ のイデアルは単位であり、
+$c,d$ を一にする両チャートでは $\langle a,b\rangle$ になる。
+従って直線はスキームとして被約であり、追加式が二被約点を切り出す条件は
+正確に $v^2-4uw\ne0$ である。
+二基点を結ぶ直線の消滅一次式を $S$ とすれば、
+$U_0=(U_0+\langle Q\rangle)\cap SV$ である。
+従って追加式を含む射影の同型もこの $U_0$ を保存する。
+
+任意の正規化写像は直線を保存するので、行ベクトルの記法で
+$(a'\ b')=(a\ b)T$、$(c'\ d')=(a\ b)L+(c\ d)V$ と書ける。
+$U_0\cap\operatorname{Sym}^2\langle a,b\rangle
+=\langle ab,b^2-a^2\rangle$ から $T^{\mathsf t}T=\rho I_2$、$\rho\ne0$。
+$ad,bc,bd-ac$ の像の $ac$ 方向への商係数を取ると、
+$T^{\mathsf t}V$ の両非対角成分が零で、両対角成分が等しい。
+同じ三式の $a^2$ 係数から $T^{\mathsf t}L$ もスカラー行列になる。
+従って $V=\mu T,L=\eta T$、可逆性から $\mu\ne0$ を得る。
+逆にこれらの全写像は元の五式を保存し、その四行四列行列式は
+$\mu^2\rho^2\ne0$ である。
+$T$ は
+\[
+ T=\begin{pmatrix}A&B\\-\varepsilon B&\varepsilon A\end{pmatrix},
+ \qquad\varepsilon=\pm1,\quad\rho=A^2+B^2\ne0
+\]
+と書けるので、両成分について全五商係数を展開すれば(QRT3)となる。
+正規化群の必要性・十分性をともに用いており、一方向の作用だけではない。
+\end{proof}
+\begin{lemma}[全トレース零の三場合被覆]
+$\tau=0$、$v^2-4uw\ne0$ の全追加式は、(QRT2)と追加式の非零倍を用いて
+\[
+ Q=cd,\qquad cd+a^2,\qquad cd+ac
+ \tag{QRT4}
+\]
+のいずれかに移る。
+\end{lemma}
+\begin{proof}
+二行二列対称行列
+$M=\left(\begin{smallmatrix}u&v/2\\v/2&-u\end{smallmatrix}\right)$ は
+$M^2=(u^2+v^2/4)I_2$ を満たす。
+トレース零で非退化な二次式の条件は $-4u^2-v^2\ne0$ だから、
+固有値は相異なる $s,-s$、$s\ne0$ である。
+両固有ベクトルは直交し、いずれも等方的でない。
+実際、二次元非退化空間で等方直線の直交補はその直線自身であり、
+相異なる固有直線がともに直交することと矛盾する。
+従って正規直交化して $uc^2+vcd+wd^2$ を $s(c^2-d^2)$ にできる。
+さらに直交する四十五度の変換と非零倍によって $cd$ にする。
+このとき商の残りは依然 $xa^2+yac$ なので、$Q=cd+xa^2+yac$ と書ける。
+
+$y\ne0$ なら $\eta=-x/y$ で $x$ を消し、
+$(c,d)$ の共通スカラー $\mu=y$ と追加式の非零倍で $cd+ac$ にする。
+$y=0,x\ne0$ なら $\mu^2=x$ を選んで $cd+a^2$ にし、
+$x=y=0$ なら既に $cd$ である。
+全ての平方根の存在は基礎体の代数閉性による。
+\end{proof}
+\begin{lemma}[二つの残余射影の全排除]
+スカラー中山 $\pm i$、零交換子層では、
+$U_0+\langle cd+a^2\rangle$ と $U_0+\langle cd+ac\rangle$ の
+いずれの全射影軌道にもAS四次元対象は存在しない。
+\end{lemma}
+\begin{proof}
+$cd+ac$ の場合は完全巡回核から得た全原始四次Pfaffianと
+$hP-1$ の厳密有理係数イデアルが単位である。
+従って階数六候補自体がない。
+
+$cd+a^2$ の場合は全十二次元核で、必要条件
+\[
+ \begin{gathered}
+ v_{10}=v_5=0,\quad v_7=v_9,\quad v_6=-v_9,\quad v_3=-2v_9,\\
+ 2v_1=v_4+2v_8,\quad v_4^2+4v_8^2=0,\quad
+ (v_0-2v_{11})^2+4v_9^2=0
+ \end{gathered}\tag{QRT5}
+\]
+を、元の全Pfaffianを用いた有理係数計算で確認した。
+この必要平面上で対称Pfaffianは
+$P=(v_0-2v_{11})v_4v_8$ なので $v_8,v_9\ne0$ である。
+トップのスカラーを除いて、全候補はちょうど四つの枝
+\[
+ \begin{gathered}
+ v_8=1,\quad v_4=2\alpha i,\quad v_1=1+\alpha i,\\
+ v_9=v_7=z,\quad v_6=-z,\quad v_3=-2z,\\
+ v_{11}=t,\quad v_0=2t+2\beta iz,
+ \qquad \alpha,\beta\in\{1,-1\},\quad z\ne0,
+ \end{gathered}\tag{QRT6}
+\]
+に入り、$P=-4\alpha\beta z$ となる。
+全四枝の全 $z\ne0,t$ に対して、関係空間に実際の平方
+$(a+\beta ib)^2$ が入る。
+中間行列の対称ブロックの逆を用い、
+対称座標 $u=(2\beta i,0,-1,0,0,0)^{\mathsf t}$ について
+$C_{AS}C_{SS}^{-1}u=0$ を元の全六係数で恒等的に確認した。
+分母は既知の非零量 $P^2$ で払えるため、特殊値を取り落としていない。
+実際の平方関係によるKoszul AS四次元の障害が適用され、全四枝を排除する。
+\end{proof}
+\begin{theorem}[全トレース零射影の完全分類]
+(QRT1)に任意の二次式を加えた二被約点射影のうち、
+$\tau=0$ の全正則対象は前節の $B_{[p:q:k]}$ 族に尽くされる。
+全許容値、全通常同型、全自己同型群とその例外集合も前節の記述をそのまま継承する。
+\end{theorem}
+\begin{proof}
+三場合被覆のうち二つは全排除され、残る $Q=cd$ は前節で全分類済みである。
+前節の同型計算は固定した射影全体の正規化群を尽くしているので、
+ここで別の追加同型を仮定する必要はない。
+\end{proof}
+\noindent
+再現コード（\texttt{code/} 内）：\\
+\texttt{verify\_scalar\_quarter\_two\_point\_rankone\_projection\_atlas.py}\\
+\texttt{verify\_scalar\_quarter\_two\_point\_rankone\_tracezero\_residual\_excluded.py}。
+全元係数・全枝・元の有理係数単位イデアルを証明書に保存している。
+トレース非零の連続二次式、他のKronecker配置、階数低下束と全体分類・独立監査は残る。

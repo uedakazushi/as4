@@ -1,0 +1,5 @@
+import sys,json,re
+sys.path.insert(0,'code')
+from pathlib import Path
+from scalar_quarter_nonreduced_211_cas import replay
+script=Path('work/2271_point_split_fibers.sing').read_text();script=script.replace('list F2=factorize(V);','print("QUADRATIC_FIBER_BEGIN");print(rr);print(reduce(p1,J));print(V);print("QUADRATIC_FIBER_END");list F2=factorize(V);').replace('QZERO_POINT_SPLIT_FIBERS_PASS','QZERO_POINT_QUADRATIC_DATA_PASS');Path('work/2272_point_quadratic_data.sing').write_text(script);rr=replay(script,'balanced_qzero_point_quadratic_data','scalar_quarter_Kronecker_samples_discovery','QZERO_POINT_QUADRATIC_DATA_PASS',timeout=60,return_stdout=True);txt=rr.pop('stdout');rr['output']=txt;blocks=re.findall(r'^QUADRATIC_FIBER_BEGIN\n(.*?)\nQUADRATIC_FIBER_END$',txt,re.M|re.S);assert len(blocks)==2;rr['fibers']=[b.splitlines()for b in blocks];Path('work/2272_balanced_nondeg_point_quadratic_data.json').write_text(json.dumps(rr,indent=2)+'\n');print('EXACT_QUADRATIC_POINT_FIBERS_CAPTURED',len(blocks),flush=True)

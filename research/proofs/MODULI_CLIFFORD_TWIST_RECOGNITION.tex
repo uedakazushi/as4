@@ -1,0 +1,122 @@
+\subsection{通常 Clifford 代数の全 twist の復元}
+
+\begin{lemma}\label{lem:moduli-clifford-symmetrizer}
+$R\subset\operatorname{Sym}^2V$ は通常 Clifford の AS 関係六平面とする。
+行列 $H\in\operatorname{End}(V)$ が全ての $M\in R$ について
+$HM=MH^{\mathsf T}$ を満たせば、$H$ はスカラーである。
+\end{lemma}
+\begin{proof}
+$W=R^\perp\cap\operatorname{Sym}^2V^*$ の四式は正則列なので、
+Koszul 解消より最初の関係式は次数四にあり、
+$V^*\otimes W\to\operatorname{Sym}^3V^*$ の積は単射である。
+基底 $x_i$ を用い、$D_{ij}=x_i(H^*x_j)-x_j(H^*x_i)$ と置く。
+仮定より $D_{ij}$ は $R$ を零化するので $W$ に属する。
+相異なる $i,j,k$ について
+$x_iD_{jk}-x_jD_{ik}+x_kD_{ij}=0$ はしたがって $V^*\otimes W$ で既に零である。
+三つの一次式が独立なので $D_{ij}=0$。どの対にも第三の添字を選べるから
+$Hv$ は全ての $v\in V$ で $v$ と比例し、$H$ はスカラーである。
+\end{proof}
+
+\begin{theorem}\label{thm:moduli-clifford-twist-recognition}
+通常 Clifford の AS 開部の全ての $R$ と $g\in\Aut_{\rm gr}(C_R)$ に対し、
+右 twist の関係空間 $T=Rg^{-\mathsf T}$ は $R$ と $[g]\in\mathrm{PGL}(V)$ を一意に定める。
+この像は局所閉で、元の二次式系と射影自己同型の対を正則に復元できる。
+二つの twist $(C_R)^g,(C_{R'})^{g'}$ の全ての通常の次数付き同型は、ちょうど
+\[
+       P R P^{\mathsf T}=R',\qquad [PgP^{-1}]=[g']
+       \qquad(P\in\mathrm{GL}(V))
+\]
+を満たすものからなる。従って $(C_R)^g$ の自己同型群は
+$\Aut_{\rm gr}(C_R)$ の中で $[g]$ と射影的に可換する元の全体である。
+\end{theorem}
+\begin{proof}
+任意の関係六平面 $T$ に対して線形空間
+\[
+       L(T)=\{X\in\operatorname{End}(V): BX^{\mathsf T}=XB^{\mathsf T}
+                   \text{ for all } B\in T\}
+\]
+を取る。六つの基底行列 $B$ の各々から交代成分六つを読めば、
+未知数十六に関する三十六式である。$T=Rg^{-\mathsf T}$ のとき、この条件は
+$Xg^{-1}\in S$、ただし $S=\{H: HM=MH^{\mathsf T}\ (M\in R)\}$ と同値である。
+前補題より $L(T)=kg$。生成元 $X$ の可逆性を確認すれば $R=TX^{\mathsf T}$ が得られる。
+
+具体的な像の条件は、線形系の階数が十五、核直線の生成元 $X$ が可逆、
+$R=TX^{\mathsf T}$ に対して $XRX^{\mathsf T}=R$、
+および $R^\perp\cap\operatorname{Sym}^2V^*$ の二次式に共通射影零点がないことである。
+$R$ の対称性は核の式自体が与える。逆にこれらを満たせば $R$ は通常 Clifford の
+AS 点であり、実際に $T=RX^{-\mathsf T}$ を得る。
+階数十五の小行列開部で核直線は正則に定まり、可逆性と基点なし性は開条件、
+$X$ による保存は閉条件である。
+ゆえに被約構造を取れば、写像 $(R,[g])\mapsto T$ とこの復元は互いに逆な射となる。
+$T\mapsto PTP^{\mathsf T}$ に対して $L(T)\mapsto PL(T)P^{-1}$ であり、
+$R$ も $PRP^{\mathsf T}$ に移るので同型条件が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:moduli-clifford-all-iterated}
+通常 Clifford の AS 点からの任意有限回の右 twist は、その点の自己同型一つによる
+右 twist と同じ関係空間を持つ。全ての反復 twist の次数付き自己同型群には
+非自明な単冪元がなく、全通常 twist 像の閉包の次元はちょうど $24$ である。
+\end{corollary}
+\begin{proof}
+$(C_R)^g$ の自己同型 $h$ は前定理より $C_R$ の自己同型である。
+再 twist の関係は $Rg^{-\mathsf T}h^{-\mathsf T}=R(gh)^{-\mathsf T}$ であるから帰納できる。
+系\ref{cor:moduli-clifford-no-unipotent}を同じ自己同型群の包含に適用すると単冪元も排除される。
+射影自己同型群が有限の開部上では、全対 $(R,[g])$ の $R$ への射影は準有限である。
+正次元群を持つ基底の次元は系\ref{cor:moduli-clifford-positive-dimension}より十五であり、
+各射影群の次元は $\mathrm{PGL}_4$ のトーラス階数三以下である。
+恒等 twist は二十四次元の通常 Clifford 開部全体を与える。
+従って全像の次元は二十四となる。
+\end{proof}
+
+\begin{theorem}\label{thm:moduli-clifford-nonidentity-twists}
+全通常 Clifford twist 像の閉包の唯一の二十四次元成分は $Z_{\rm Cl}$ である。
+非恒等な射影自己同型による twist の像閉包は次元二十で、
+その二十次元成分は次の三つで尽くされる。いずれも全 Clifford twist 像閉包の成分である。
+\[
+\begin{array}{c|c|c}
+[g]&\text{入力の固有重複度}&\dim W_+\\\hline
+\text{対合}&3+1&3\\
+\text{対合}&2+2&2\text{ または }3
+\end{array}
+\]
+$W_+$ は固有値が $\pm1$ の持上げによる、双対四式空間の偶部分である。
+\end{theorem}
+\begin{proof}
+前系により正次元射影安定化群を持つ基底からの像は十八次元以下である。
+有限群の開部では、有限型の相対射影安定化群が準有限なので群位数は一様に有界である。
+従って非恒等元の射影共役類は有限個で、行列代表は全て半単純である。
+一共役類を固定し、$\operatorname{Sym}^2V^*$ の固有空間次元を $q_j$ と書く。
+安定な四式空間の次元上界は
+\[
+      d(q)=\max_{\sum m_j=4,\ 0\le m_j\le q_j}\sum_j m_j(q_j-m_j)
+\]
+であり、共役類の次元は入力重複度 $(n_i)$ から $16-\sum n_i^2$ となる。
+
+入力が $3+1$ または $2+2$ のとき、固有値比が $-1$ でなければ
+$q=(6,3,1)$ または $(3,4,3)$、$d(q)=11,8$ である。
+固有値比が $-1$ なら、偶・奇の順に $q=(7,3),(6,4)$。
+前者では $m_+=3$ のみで最大値十四、後者では $m_+=2,3$ で最大値十二となる。
+共役類の次元は順に六と八である。
+入力が $2+1+1$ では $q_j\le4$、四単純では $q_j\le3$。
+実際、積が固定値 $s$ となる固有値は $x\leftrightarrow s/x$ で対になり、
+自己対は高々二つである。重複二の平方空間は三次元で、同一の積に
+単純二値の積が加わっても四次元である。この固有値が別の値と対になる場合の寄与は二次元以下である。
+全 $q_j$ の和は十なので、上限を四または三とした整数分割で上式を最大化すると
+$d(q)\le8,6$。共役類の次元十、十二を足しても十八以下である。
+
+表の三源はそれぞれ共役類上の Grassmann 積の基点なし開部で既約である。
+$3+1$ で奇文字を $d$ とすると $W=\langle a^2+d^2,b^2,c^2,ad\rangle$ がこの開部にある。
+$2+2$ で奇文字を $c,d$ とした二例は順に
+\[
+ \langle a^2+c^2,b^2+d^2,ac,bd\rangle,\qquad
+ \langle a^2+c^2,b^2,d^2,ac\rangle .
+\]
+いずれも四式の共通零点は原点だけである。
+定理\ref{thm:moduli-clifford-twist-recognition}によって対は像から復元できるので、
+三つの各像は二十次元であり、互いに素な稠密可構成像を持つため閉包も相異なる。
+さらに $T$ が対称なら $I\in L(T)$ であるから、これらの像は閉集合
+$Z_{\rm Cl}=\Gr(6,\operatorname{Sym}^2V)$ にも入らない。これで両閉包での成分性と最大次元を得る。
+
+補題の三次恒等式、元の六行からの共役 twist の復元、上記の整数最大化は
+\path{code/verify_moduli_clifford_twist_recognition.py} で再計算できる。
+\end{proof}

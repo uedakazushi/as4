@@ -1,0 +1,93 @@
+{
+  "native_components_status": "PASS_ALL_SOURCE_BOUND_QUARTIC_GENERIC_AND_BOUNDARY_COMPONENTS",
+  "quadric_model": {
+    "status": "PASS_ORIGINAL_SUNIT_PUNIT_LAURENT_R_NECESSITY_AND_PRIMITIVE_QUARTIC_FLAT_MODEL",
+    "fresh_Q1_and_Phi17_factor_identity": true,
+    "fzero_19_source_QQ_vector_identity_source_bound_to_original_all15Phi": true,
+    "fzero_coefficient_monomial_count": 1095,
+    "Punit_implies_R_zero_also_at_fzero": true,
+    "Gamma_H_exact_factorization": true,
+    "eliminant_D2Q_equals_4H4B0square_J": true,
+    "a_zero_implies_b_minus4_H3_minus1_square": true,
+    "quartic_J_primitive_at_all_Hunit_H3not1_geometric_base_points": true,
+    "geometric_exhaustion_requires_written_flatness_generic_identification_and_proper_closure": true,
+    "seconds": 0.04547017799995956
+  },
+  "generic_identification": {
+    "status": "PASS_ALL_THREE_GENERIC_PRIMITIVE_QUARTICS_EQUAL_ORIGINAL_RANK4_MODELS",
+    "records": [
+      {
+        "marked_root": 0,
+        "all_normalized_parent_coordinates_match_Laurent_model": true,
+        "R_and_J_zero_in_full_rank4_including_dual_nilpotents": true,
+        "power_basis_1_f_f2_f3_exact_K_determinant_norm_nonzero": true
+      },
+      {
+        "marked_root": 1,
+        "all_normalized_parent_coordinates_match_Laurent_model": true,
+        "R_and_J_zero_in_full_rank4_including_dual_nilpotents": true,
+        "power_basis_1_f_f2_f3_exact_K_determinant_norm_nonzero": true
+      },
+      {
+        "marked_root": 2,
+        "all_normalized_parent_coordinates_match_Laurent_model": true,
+        "R_and_J_zero_in_full_rank4_including_dual_nilpotents": true,
+        "power_basis_1_f_f2_f3_exact_K_determinant_norm_nonzero": true
+      }
+    ],
+    "seconds": 0.28619407299993327
+  },
+  "exceptional_coverage": {
+    "status": "PASS_DIAGONAL_AND_XY1_RESONANT_ORIGINAL_PUNIT_BOUNDARY_FIBERS_COVERED_BY_GENERIC_MODEL_CLOSURES",
+    "cases": [
+      {
+        "case": "n7",
+        "constant_etale_base_modulus": "x^2 + (-2)",
+        "r_graph": "u",
+        "h_graph": "1",
+        "all_full_rank4_source_models_regular": true,
+        "s_f_generate_full_rank4_source_algebras": true,
+        "three_marked_roots_pairwise_distinct": true,
+        "Punit_lengths_via_rank_P_fourth_power": [
+          4,
+          4,
+          4
+        ],
+        "total_Punit_length_matches_parent_complete_original_fiber": 12
+      },
+      {
+        "case": "n2minus2nminus7",
+        "constant_etale_base_modulus": "x^2 + (-2)",
+        "r_graph": "u",
+        "h_graph": "u-1",
+        "all_full_rank4_source_models_regular": true,
+        "s_f_generate_full_rank4_source_algebras": true,
+        "three_marked_roots_pairwise_distinct": true,
+        "Punit_lengths_via_rank_P_fourth_power": [
+          4,
+          4,
+          4
+        ],
+        "total_Punit_length_matches_parent_complete_original_fiber": 12
+      },
+      {
+        "case": "Gamma_xy1",
+        "constant_etale_base_modulus": "x^6 + 6*x^3 + 1",
+        "r_graph": "(u^3+3)/2",
+        "h_graph": "u",
+        "all_full_rank4_source_models_regular": true,
+        "s_f_generate_full_rank4_source_algebras": true,
+        "three_marked_roots_pairwise_distinct": true,
+        "Punit_lengths_via_rank_P_fourth_power": [
+          2,
+          4,
+          2
+        ],
+        "total_Punit_length_matches_parent_complete_original_fiber": 8
+      }
+    ],
+    "uses_written_parent_lengths_12_12_8_and_closed_embedding_argument": true,
+    "seconds": 0.5751005700003589
+  },
+  "seconds": 8.733456557001773
+}

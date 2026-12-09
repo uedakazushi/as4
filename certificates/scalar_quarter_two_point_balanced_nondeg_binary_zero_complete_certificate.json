@@ -1,0 +1,319 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE fixedprojection U=<ab,ad,bd-a\u00b2,cd,d\u00b2-ac,b\u00b2+c\u00b2>, scalarcyclic+/-i,c0. ExactlyONEAS4classper sign;fullgradedAutGm.",
+  "classification": "TheuniquequadraticcandidatefromthecompanionfullcandidatecoverisKoszul/AS4withHS(1-t)^-4. Alltwelvenormalizedtopsareonefullnormalizerorbit. FullgradedAutGm.",
+  "candidate_dependency": "certificates/scalar_quarter_two_point_balanced_nondeg_binary_zero_candidates_certificate.json",
+  "original_dual_H": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0
+  ],
+  "auxiliary_base_field": "QQ(i,sqrt5,sqrt7);theta=i+sqrt5+sqrt7,minpolytheta8-44theta6+542theta4+964theta2+841",
+  "auxiliary_square": "D=(7-4sqrt7)*(5+2i sqrt5)/3",
+  "original_four_point_kernel_minors": [
+    {
+      "point": 0,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "point": 1,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "point": 2,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "point": 3,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "36": [
+        22,
+        3,
+        36
+      ],
+      "22": [
+        8,
+        1,
+        31
+      ],
+      "31": [
+        15,
+        4,
+        23
+      ],
+      "23": [
+        13,
+        0,
+        25
+      ],
+      "25": [
+        8,
+        5,
+        22
+      ],
+      "8": [
+        1,
+        2,
+        13
+      ],
+      "13": [
+        2,
+        3,
+        10
+      ],
+      "10": [
+        1,
+        4,
+        15
+      ],
+      "15": [
+        2,
+        5,
+        8
+      ],
+      "2": [
+        0,
+        1,
+        2
+      ],
+      "1": [
+        0,
+        0,
+        1
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "36": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ],
+      "22": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "31": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "23": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "25": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "8": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "13": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "10": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "15": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "4": [
+        1
+      ]
+    },
+    "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion",
+    "verified_nonzero_base_field_norm_count": 197
+  },
+  "ideal_point_subsets": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      1
+    ],
+    "8": [
+      0,
+      2
+    ],
+    "10": [
+      0,
+      4
+    ],
+    "13": [
+      1,
+      3
+    ],
+    "15": [
+      1,
+      5
+    ],
+    "22": [
+      0,
+      1,
+      2
+    ],
+    "23": [
+      0,
+      1,
+      3
+    ],
+    "25": [
+      0,
+      2,
+      5
+    ],
+    "31": [
+      1,
+      4,
+      5
+    ],
+    "36": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "filtration_witness": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json",
+  "filtration_witness_sha256": "a38fcdc4edb161b9683bcc63119ed7b5d4d0822134f6debe3ff6d41968ed2b18",
+  "finite_field_embedding_for_pivot_choices_only": [
+    1000000901,
+    64171005,
+    295805078
+  ],
+  "regularity_argument": "OriginalE=A! isfinite14641/zero5,withperfectFrobeniuspairingsfromoriginalW. AuxiliaryquadraticetalealgebraDnonzero;all197matrixdeterminantnormsarenonzeroinbasealgebraicfield,sounitsunderbothrootembeddings. All11idealcolonidentitiesandoriginalflatteningmapsreplayedexactly. Koszulfiltration=>E/A Koszul;finiteFrobeniusduality=>AS4andHS4. No inferencefromfiniteprimalgrowth.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "AlladditionalQofthisconfigurationexceptthethreefixedprojectionsremainopen.",
+    "Otheruniformtypes/rankdrops/generalbase/globalAS4classificationandauditsremainopen.",
+    "Onlygradedautomorphismsareclaimed,notallnongradedmapsbeinggraded."
+  ]
+}

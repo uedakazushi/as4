@@ -1,0 +1,84 @@
+\begin{theorem}\label{thm:moduli-single-jordan-two-planes}
+真の中山の半単純部が相異なる二つの二重固有値を持ち、単冪部が片方だけに
+長さ二の鎖を持つ全 AS 通常像は、重み $0011,0112,0001$ の既認定成分の和に入る。
+とくに符号二平面の両純表 (OC1) の全非自明単冪標識の像は
+十七次元成分 $Z_{5,\mathrm{Weyl}}$ に入る。
+\end{theorem}
+\begin{proof}
+標準解除後の半単純基底を $B$、復元標識を $h$ とする。
+固有値 $a,b$ が反対でなければ $a^2,ab,b^2$ が関係空間を三つの二重次数に分ける。
+両平面の独立倍率は $h$ と可換なので、twist 後も $0011$ を持つ。
+$b=-a$ のときトップの重み条件から $a^4=\pm1$ である。
+$a^4=-1$ は分類稿 \texttt{thm:repeated22-semisimplicity} により空である。
+$a^4=1$ でも両純四次部分が零なら $0011$ を使える。
+
+$\{a,b\}=\{i,-i\}$ の非均衡部分は分類稿
+\texttt{thm:semisimple-fourth-root-two-planes-complete} による。
+混合二関係と両純項の旗では単冪がない。片純表のうち単冪があるのは交代形の
+$P=Z=0,\ \delta^2=-1$ と Jordan 形だけである。同稿
+\path{SEMISIMPLE_FOURTH_ROOT_TWO_PLANES_SINGLE_PURE_COMPLETE} の残存作用で、
+単冪は純項と反対の平面で働き、純項側の第二文字の独立倍率（同表の $B$）と可換である。
+従って実 twist に $0001$ が作用する。
+
+残る $\{a,b\}=\{1,-1\}$ の二平面を $U,V$ と書く。
+奇関係二本の全表には非自明な単冪がない（補題\ref{lem:moduli-short-two-plane-balance}で
+用いた可逆鉛筆・割線・接線の全群）。
+奇関係四本で片純なら、分類稿 \texttt{thm:direct330-balanced-involution22},
+\texttt{thm:direct331-one-pure-involution22} の (BI1),(OP1) を用いる。
+剪断面の基底を $x,y$、$h(y)=y+h_0x$ とする。
+剪断はトップの各部分を固定する。可逆内部関係は規格化して $Q=J+c x^2$、
+この面の対称行列は $X=d x^2$ と書ける。ここで $J=xy-yx$ であり、(BI1) の
+符号が負なら $d=0$ である。実際 $JQ^{\mathsf T}$ または $JQ$ の二固有値が等しく、
+対称二次作用に負の行列式の固有値はない。$\det X=0$ から反対面の対称行列は可逆である。
+純追加が剪断面にあるとき、(OP1) で許されるのは正符号面の $Q=J$ に対する
+追加対称形式 $e x^2$ だけである。
+
+$H_s=x^2+s(xy+yx)/2$ とする。$Q,X$ を $J+cH_s,dH_s$ に、同面の純追加が
+あれば $eH_s$ に替える。$H_s$ は $x,x+sy$ の対称積なので両固有線の逆倍率を保つ。
+(BI1) の線形条件は、正符号なら $M=JQ_s^{\mathsf T},JQ_s$ のいずれでも
+$M^{\mathsf T} H_s M=\det(M)H_s$、負符号なら $X_s=0$ により成り立つ。
+反対面の対称行列だけを、定数項一の単元平方根倍で調整すれば (BI1) の行列式等式も保てる。
+その行列式が非零なのでこの調整は $k[[s]]$ 上で定まる。反対面の純追加は固定する。
+以上は (OP1) の全域 AS 表示であり、$r=1-h_0s/2$ として $x,x+sy$ を
+$r,r^{-1}$ 倍する標識で twist する。この行列は
+$y\mapsto r^{-1}y+(r^{-1}-r)x/s$ で、特殊値が元の $h$ である。
+一般点では $x,x+sy$ の逆倍率が残り、反対面を固定するので $0112$ である。
+階数六の実関係への twist は特殊点でも正則で、全係数の包含を得る。
+
+両純四次が非零なら、分類稿 \texttt{thm:direct343-pure-square-pencil},
+\texttt{thm:direct344-both-pure-nondegenerate-factor} により非自明な単冪は
+\texttt{thm:direct341-one-complement-two-planes} の (OC1), $\alpha=0$ に限る。
+剪断は $U$ の $y\mapsto y+h_0x$ である。非対称 $K$ では同表の $Y=0$ と $M$ の
+可逆性により $\alpha\ne0$ なので、$K=I$ とする。$W\in\mathrm O_2$ は
+$\alpha=0$ より対称、従って $W^2=I$ である。$L$ は非零の跡零対称行列である。
+$J$ を数値行列 $\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$
+とも書き、
+\[
+ R=-W,\qquad C=LW-W\beta JW+h_0W
+\]
+とおく。$I,L$ を $V$ の二次テンソルとして、(OC2) の列を
+$1\otimes h^{-1}$ で変換した六関係は
+\[
+ x^2=-I,\quad [x,y]=-L-h_0I,\qquad
+ xw=R(w)x,\quad yw=R(w)y+C(w)x\quad(w\in V).
+\]
+直交基底では $W=\pm I$ または $W=\operatorname{diag}(1,-1)$ に取れる。
+前者で $\beta$ は自由、後者で $L=\left(\begin{smallmatrix}a&b\\b&-a\end{smallmatrix}\right)$,
+$\beta=b$ であり、いずれも $RC=CR$ である。
+
+$X=x,Y=x+sy$ とし、
+\[
+ T=R-sC/2,\quad S=T^{-1},\quad F=-I-s(L-WLW)/4,\quad G=SFS^{\mathsf T}
+\]
+とおく。$Xw=T(w)X$, $Yw=S(w)Y$, $XY=F$, $YX=G$ は
+定理\ref{thm:moduli-mixed-five-even-weyl}の七変数関係射そのものである。
+$S(0)=R$, $(S-T)'(0)=C$, $(F-G)'(0)=-L-h_0I$ なので、
+二端の四混合式と二積の差をそれぞれ $s$ で割ることで所要の六式を得る。
+この関係射の像閉包が $Z_{5,\mathrm{Weyl}}$ であり、六関係は特殊点でも独立だから、
+特異な $L$ と全剪断係数まで包含が従う。
+検証器 \path{code/verify_moduli_single_jordan_two_planes.py} は (OP1) の剪断極限、
+(OC2) の全係数の関係空間の一致を検算する。さらに $h_0=1$ とし、
+$W=\pm I$ は $L=\operatorname{diag}(2,-2),\beta=3$、反射では $(a,b)=(2,3)$ で
+五階数 $(44,43,14,2,16)$ を有理数体上で得る。ゆえに三つの源の一般点では
+接次元十七に達する $Z_{5,\mathrm{Weyl}}$ が唯一の包含成分である。
+\end{proof}

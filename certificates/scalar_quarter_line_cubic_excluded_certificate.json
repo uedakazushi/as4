@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "All three cubic transverse-line projections for scalar +/-i c=2 excluded; the entire U intersection Sym²L=0 projection part reduces to Segre.",
+  "all_three_projections": [
+    {
+      "case": "cubic_triple",
+      "all8pfaffians_count": 45,
+      "all_symmetric4minors_count": 210,
+      "rank_cone": "t0*t4 + t1*t2",
+      "pf8_groebner": [
+        "t0**2*t1*t4 + t0**2*t2*t4 + t0*t1**2*t2 + t0*t1*t2**2",
+        "t0**2*t4**2 - 2*t0*t2**2*t4 - t1**2*t2**2 - 2*t1*t2**3",
+        "t0*t1**2*t4 - t0*t2**2*t4 + t1**3*t2 - t1*t2**3",
+        "t0*t1*t2*t4 + t0*t2**2*t4 + t1**2*t2**2 + t1*t2**3",
+        "t0*t1*t3*t4 + t0*t2*t3*t4 + t1**2*t2*t3 + t1*t2**2*t3",
+        "t0*t1*t4**2 + t1**2*t2*t4",
+        "t0*t2**3*t4 + t1*t2**4",
+        "t0*t2*t4**2 + t1*t2**2*t4",
+        "t0*t4**3 + t1*t2*t4**2"
+      ],
+      "E_squared_in_pf8_ideal": true,
+      "all_pf8_divisible_by_E": true,
+      "all_symmetric4minors_divisible_by_E": true
+    },
+    {
+      "case": "cubic_double",
+      "all8pfaffians_count": 45,
+      "all_symmetric4minors_count": 210,
+      "rank_cone": "t0*t4 + t1*t2",
+      "pf8_groebner": [
+        "t0**2*t1*t4 + t0**2*t2*t4 + t0*t1**2*t2 + t0*t1*t2**2",
+        "t0**2*t4**2 - t1**2*t2**2",
+        "t0*t1**2*t4 + t1**3*t2",
+        "t0*t1*t2*t4 + t1**2*t2**2",
+        "t0*t1*t3*t4 + t0*t2*t3*t4 + t1**2*t2*t3 + t1*t2**2*t3",
+        "t0*t1*t4**2 + t1**2*t2*t4",
+        "t0*t2**2*t4 + t1*t2**3",
+        "t0*t2*t4**2 + t1*t2**2*t4"
+      ],
+      "E_squared_in_pf8_ideal": true,
+      "all_pf8_divisible_by_E": true,
+      "all_symmetric4minors_divisible_by_E": true
+    },
+    {
+      "case": "cubic_distinct",
+      "all8pfaffians_count": 45,
+      "all_symmetric4minors_count": 210,
+      "rank_cone": "t0*t4 + t1*t2",
+      "pf8_groebner": [
+        "t0**2*t1*t4 + t0*t1**2*t2 + t0*t2*t4**2 + t1*t2**2*t4",
+        "t0**2*t2*t4 + t0*t1*t2**2 - t0*t2*t4**2 - t1*t2**2*t4",
+        "t0**2*t4**2 - 2*t0*t2*t4**2 - t1**2*t2**2 - 2*t1*t2**2*t4",
+        "t0*t1**2*t4 - t0*t2*t4**2 + t1**3*t2 - t1*t2**2*t4",
+        "t0*t1*t2*t4 + t0*t2*t4**2 + t1**2*t2**2 + t1*t2**2*t4",
+        "t0*t1*t3*t4 + t0*t2*t3*t4 + t1**2*t2*t3 + t1*t2**2*t3",
+        "t0*t1*t4**2 + t0*t2*t4**2 + t1**2*t2*t4 + t1*t2**2*t4",
+        "t0*t2**2*t4 - t0*t2*t4**2 + t1*t2**3 - t1*t2**2*t4"
+      ],
+      "E_squared_in_pf8_ideal": true,
+      "all_pf8_divisible_by_E": true,
+      "all_symmetric4minors_divisible_by_E": true
+    }
+  ],
+  "limitations": [
+    "The Segre coefficient classification and line intersections of dimensions1/2, c<=1, other global strata, independent audit and novelty remain open."
+  ]
+}

@@ -1,0 +1,139 @@
+\section{二つの元minorの共通支持と五十五値への縮小}
+\label{sec:first-I-tau-line-two-minor-common-support}
+源列を変えず、行の選択を変えることで、三一次必要条件の例外をさらに絞る。
+有限体の因子を標数零へ移す推測は行わず、次数保存を伴う整数gcdの補題を用いる。
+
+\begin{lemma}\label{lem:first-I-degree-preserved-modular-gcd}
+$F_1,F_2\in\mathbb Z[\tau]$、$p$を素数とし、
+$\deg\overline F_1=\deg F_1$とする。
+このとき
+\[
+ \deg\gcd_{\mathbb Q[\tau]}(F_1,F_2)
+ \le\deg\gcd_{\mathbb F_p[\tau]}(\overline F_1,\overline F_2).
+                                                               \tag{TG1}
+\]
+\end{lemma}
+\begin{proof}
+有理数上のgcdの原始整数代表を$G$とする。
+Gaussの補題から$F_i=G H_i$、$H_i\in\mathbb Z[\tau]$と書ける。
+$F_1$の最高次係数は$p$で割れないので、$G$の最高次係数も$p$で割れない。
+従って$\deg\overline G=\deg G$であり、$\overline G$は二つの還元多項式の公約因子である。
+これで(TG1)を得る。次数保存を落とした一般の還元から、この上界を推論することはできない。
+\end{proof}
+
+\begin{theorem}\label{thm:first-I-tau-line-two-minor-55}
+先の$1132$源列$C$を固定したまま、第二の$1132$行$\Gamma_2$を明示的に選び、
+\[
+ \Delta_1=\Delta=\det S_{\Gamma,C},\qquad
+ \Delta_2=\det S_{\Gamma_2,C}
+                                                               \tag{TG2}
+\]
+と置く。
+両者の有理数上のgcdの原始整数代表$G$は
+\[
+ \deg G\le505,\qquad
+ \tau^{392}(\tau-2)^{13}(\tau-4)^{45}\mid G.             \tag{TG3}
+\]
+従って
+\[
+ K(\tau)=G(\tau)/[\tau^{392}(\tau-2)^{13}(\tau-4)^{45}]
+ \in\mathbb Z[\tau],\qquad \deg K\le55                  \tag{TG4}
+\]
+と定義できる。
+単根直線$x=y=1$、$\tau=t^2\ne0,4$における三一次AS必要条件の未処理係数値は、
+既処理の$\tau=2$を除き$V(K)$に含まれ、高々$55$個である。
+第二の行添字は\path{research_inputs/first_I_tau_line_alternate_rows_selection.txt}に固定する。
+全AS十分性と全AS4の完了は含まない。
+\end{theorem}
+\begin{proof}
+第二の行集合は、同じ$828$ピボット行の後へ、上記入力の新しい$304$行を並べる。
+二つの行集合は全て相異なる$1132$行からなり、元列集合は全く同じである。
+従って既証の増大行列上界(TL4)をそのまま使える。
+$\Delta_1$または$\Delta_2$が非零なら、元源の選択列は階数$1132$を持ち、
+二標的$PL_1,PL_2$がその張る空間に入る。
+元候補の$P$可逆性と実反射から三一次式が全て必要となる。
+従って未処理係数は二つの行列式の共通零点に限られる。
+
+\paragraph{元行列式と整数残余行列式の比較。}
+元全$1665$源を新しく生成し、選択した$1132$列に対してのみ、
+既完走の同じ$828$ピボットを整数多項式演算で再生する。
+残った$304$列の二つの指定行小行列を$R_1,R_2$とする。
+ピボットを$p$、消す成分を$a$、$g=\gcd(p,a)$とすると、
+対象列の操作は
+\[
+ c\longmapsto[(p/g)c-(a/g)c_{\rm pivot}]/h,
+                                                               \tag{TG5}
+\]
+ただし$h$はその列の全成分の多項式内容であり、除算は全て厳密である。
+初期内容を$h_{0j}$とすると、行列式の倍率を逆に追って
+\[
+ \Delta_i=
+ \left(\prod_j h_{0j}\right)
+ \left(\prod_{\text{pivots}}p\right)
+ \left(\prod_{\text{updates}}h/(p/g)\right)\det R_i.
+                                                               \tag{TG6}
+\]
+零でない有理定数を除いた全因子の記録は、$\tau$の指数$-153$と
+$\tau^2$の指数$16$であり、積は$\tau^{-121}$である。
+従って非零有理数$c_i$により
+\[
+ \Delta_i=c_i\tau^{-121}\det R_i,
+ \qquad F_i:=\tau^{-121}\det R_i\in\mathbb Z[\tau].      \tag{TG7}
+\]
+最後の整数性は、元行列式が多項式であることと、$\tau^{121}$がmonicであることによる。
+$F_i$と$\Delta_i$の有理数上の公約因子は同じである。
+ここでは多項式内容を閉値で単元とみなさず、行列式の恒等式として全て追跡した。
+
+\paragraph{次数保存と全有限体gcd。}
+$p=998244353$において、二つの$304$行列の多項式行列式を厳密に計算する。
+その次数は$693,769$、$\tau^{121}$を除いた$\overline F_i$の次数は$572,648$である。
+前節で$\deg\Delta_1=572$を標数零で証明済みなので、(TG7)から
+$\deg F_1=\deg\overline F_1=572$となる。
+有限体のgcdを$g_p$と書く。その次数は$505$であり、保存した二つの多項式係数$U,V$で
+\[
+ U\overline F_1+V\overline F_2=g_p,\qquad
+ g_p\mid\overline F_1,g_p\mid\overline F_2
+                                                               \tag{TG8}
+\]
+を全係数で検証する。
+補題\ref{lem:first-I-degree-preserved-modular-gcd}により、標数零のgcdの次数は高々$505$である。
+還元の根や既約因子を標数零の根や因子と同一視していない。
+
+\paragraph{三つの既知位置の正の共通可除性。}
+第一minorには前節から位数下界$392,16,52$がある。
+第二minorでは、新しい行集合の全非零成分を使った整数割当の双対和が$370$である。
+対応する零の重み付き定数核と、四での定数核について、
+保存済みの短い列jetを元係数から独立に掛け戻すと
+\[
+ \begin{array}{c|c|c}
+ \text{第二minorの位置}&\text{順次の核次元}&\text{位数下界}\\\hline
+ 0&11,9,2&370+22=392\\
+ 4&34,7,2,2&45
+ \end{array}                                                    \tag{TG9}
+\]
+となる。
+四では三段上限で計算を止め、最後の核からは補題\ref{lem:first-I-finite-column-jet}の可除性だけを使う。
+追加shiftも探索も行わない。
+
+二では、完全な左右定数核の次元が$12$、
+一次係数を挟んだ行列$L M_1 R$の階数が$11$である。
+一般に独立な$k$本の左右核を持ち$\operatorname{rank}L M_1R=q$なら、
+一度列をshiftした定数行列の階数は高々$n-k+q$である。
+実際、独立な$L$を掛けた像は$L M_1R$の張る空間に入る。
+従って同じ補題から位数は$k+(k-q)$以上となる。
+ここでは$12+(12-11)=13$を得る。
+全左右核積、核の独立性、全係数積を有理数で確認する。
+二つのminorに共通する三位数下界を取れば、(TG3)の可除性となる。
+互いに素な三因子の次数は$392+13+45=450$なので、
+残る多項式$K$の次数は高々$505-450=55$である。
+零と四は対象外、二のAS必要条件は既処理であることから結論を得る。
+\end{proof}
+
+\paragraph{再検証と未処理部分。}
+\path{code/verify_first_I_tau_line_two_minor_gcd.py}が全元源、二つの完全多項式prefix、
+全行列式倍率、二つの有限体行列式、全Bézout係数、次数保存を再生する。
+\path{code/verify_first_I_tau_line_two_minor_saved_prefix.py}が第二minorの全三位置の
+一次係数検証を含めて再生し、保存した短い核だけを独立に掛け戻す。
+新たな核探索も停止済み入力の追加shiftも行わない。
+証明書はそれぞれ同名の\path{certificates/}内にある。
+$K$の明示展開、残る根での三一次必要性、全閉値のAS十分性・全同型は次の証明義務である。

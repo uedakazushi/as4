@@ -1,0 +1,22 @@
+{
+  "status": "PAUSED_TIMEGUARD_ORIGINAL_PF_RESIDUAL_MEMBERSHIP_UNPROVED",
+  "source_sha256": "efa7d618d91d2ea882b2e667a2d6f31c8f20f8a219712aa11960ec171345e99e",
+  "generator_source": "work/6051_compact_GB_candidate_degree4.json",
+  "target_sha256": "04b23987b32b851e1660b6d0fe8c1de47399297cb1bed40dca4702981b3d7198",
+  "target_source": "work/6058_original_Pf_residual.json",
+  "original_Pf_source_sha256": "3881e13c619cae4186dcb86d8aab082e1983289668050da83959e22348325232",
+  "reductions": 312,
+  "current_w_terms": 181,
+  "current_fraction_parameter_terms": 1604198,
+  "GB4_all_gates_passed_at_checkpoint": false,
+  "arithmetic_stats": {
+    "add": 9697,
+    "mul": 9697,
+    "gcd": 39786
+  },
+  "seconds_this_run": 189.37151098399772,
+  "scope": "NF0provesmembershipincompactcandidateideal ONLY. NeedindependentallGB4gates+positiveQ4rank433 toidentifywithoriginalQ4. ThenRdefinition/nonzeroD/content impliesPA0actualQ+Pfmembership andPunitA0necessary. Noallclosed/finalAS4 claim.",
+  "local_full_file_sha256": "65993e89625e6bbbf2be97cf1e0c12a131cdbb2cb757f539f1879677694608f4",
+  "local_full_file_bytes": 126447464,
+  "omission_reason": "Largeintermediate preservedlocally; source/maker reproduces; metadataONLY notresume/proof."
+}

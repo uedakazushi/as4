@@ -1,0 +1,85 @@
+\clearpage
+\section{二重固有値の双対鉛筆のKoszul性と有限正則性判定}\label{sec:cy-rankthree-double-conic-koszul}
+定数階数の二曲線表示で、$T$が半単純で二重固有値を持つ場合、
+および$T$がスカラーの場合を扱う。これら二型では、残っていた全Koszul性を直接証明できる。
+
+\begin{theorem}\label{thm:cy-rankthree-double-conic-koszul}
+$T$が$\operatorname{diag}(1,1,r)$、$r\ne0$と射影的に同型な場合、$D$はKoszulである。
+$r=1$も含める。
+さらに、列係数階数三・$\operatorname{rank}\mathcal T=4$の元の候補$A$で
+双対中心商がこの型になるものについて、次は同値である。
+\begin{enumerate}
+\item $A$は本研究のAS正則対象である。
+\item $E=A^!$はHilbert級数$(1+t)^4$のFrobenius代数である。
+\end{enumerate}
+条件2は、$E$の零次から五次までの次元と相補次数の積対合による有限判定である。
+\end{theorem}
+\begin{proof}
+$r=\rho^2$となる$\rho\ne0$を選ぶ。
+二曲線の代表として、列Veronese曲線$q_0q_2-q_1^2=0$と
+$q_0q_2-\rho^2q_1^2=0$を選べる。
+従って鉛筆は
+\[
+ L(u,v)=\begin{pmatrix}0&\rho v&u\\-v&-\rho u&0\end{pmatrix}
+\]
+で与えられる。この符号付き小行列式は$(\rho u^2,-uv,\rho v^2)$であり、
+二曲線の相対作用素の固有値は$1,1,\rho^2$となる。
+列変換$t\mapsto-t$は$\rho\mapsto-\rho$を誘導するので、必要なら符号を変えて
+$\rho+1\ne0$とできる。これにより$\rho=-1$も落とさず処理する。
+
+$D$の生成元を
+\[
+ x=a+d,\quad y=a-d,\quad z=b+c,\quad w=b-c
+\]
+へ変える。次数辞書式順序$x>y>z>w$について、八つの二次関係は次の書換えになる。
+\begin{align*}
+ x^2&\longmapsto y^2-\frac{2}{\rho+1}w^2,
+ &xy&\longmapsto yx+2wz,\\
+ xz&\longmapsto-\frac1\rho zx-\frac{\rho-1}{\rho}wy,
+ &xw&\longmapsto-\frac{\rho+1}{\rho}zy+\frac1\rho wx,\\
+ yz&\longmapsto-\frac1\rho zy-\frac{\rho-1}{\rho}wx,
+ &yw&\longmapsto-\frac{\rho+1}{\rho}zx+\frac1\rho wy,\\
+ z^2&\longmapsto\frac{\rho-1}{\rho+1}w^2,
+ &zw&\longmapsto-wz.
+\end{align*}
+各項は順序を狭義に下げる。
+重なりは
+\[
+ xxx,xxy,xxz,xxw,xyz,xyw,xzz,xzw,yzz,yzw,zzz,zzw
+\]
+の十二個だけであり、それぞれの左右の簡約は$k[\rho,\rho^{-1},(\rho+1)^{-1}]$上で一致する。
+検証器103はこの恒等式を分数体上で計算し、全分母が上の二因子だけからなることを確認する。
+従って全ての許された特殊値で二次Gr\"obner基底となる。
+正規語は
+\[
+ w^i z^{\epsilon}y^j x^{\delta},\qquad
+ i,j\ge0,\quad\epsilon,\delta\in\{0,1\}
+\]
+であり、$H_D=(1+t)^2/(1-t)^2$を再び得る。
+二次Gr\"obner基底のKoszul性から$D$はKoszulである。
+
+元の$A$について、条件1から2は既述の14641帰着とKoszul双対性による。
+逆に条件2を仮定する。
+$D\twoheadrightarrow E$の追加二次関係空間$J$は二次元であり、
+関係空間の交代部分は変わらないため、全て対称二次積で表せる。
+定理\ref{thm:cy-rankthree-dual-clifford}により、それらは$D$の中心に入る。
+\[
+ H_E=(1-t^2)^2H_D
+\]
+なので、命題\ref{prop:cy-rankthree-pencil-sufficiency}の最小非零係数の議論により、
+任意の基底$j_1,j_2$は中心正則列になる。
+従って中心二次正則元によるKoszul下降を二回適用でき、$E$はKoszulとなる。
+Frobenius性とKoszul双対性から$A$が所要のAS正則代数となる。
+元の中心の三次積の単射性を追加で仮定する必要はない。
+実際、それも補題\ref{lem:central-quotient-dual-parameters}から自動的に従う。
+
+最後に条件2の有限性を明記する。
+次数$0,\ldots,5$の次元を$1,4,6,4,1,0$と確認すれば、次数一生成性により以後は全て零である。
+さらに$E_i\otimes E_{4-i}\to E_4$の$i=1,2,3$での非退化性を確認すればFrobenius性を得る。
+全て有限の関係行列と積行列による条件である。
+\end{proof}
+
+\paragraph{範囲.}
+三固有値が異なる型、非半単純な三型、行点で階数が下がる鉛筆は本定理の対象外である。
+また、この正則性判定だけで元の$A$の全係数軌道を分類したとはしない。
+検証器103と本文の証明は独立監査待ちであり、新規性調査も未了である。

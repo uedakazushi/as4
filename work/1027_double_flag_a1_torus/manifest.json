@@ -1,0 +1,109 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 5,
+  "completed": 5,
+  "reports": [
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v7zero_nzero",
+      "source": "/workspace/as4/work/1027_double_flag_a1_torus/double3_flag_a_eps1_v7zero_nzero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "6": "0",
+        "3": "0",
+        "12": "0",
+        "7": "0",
+        "13": "0"
+      },
+      "script_sha256": "0e41efdb5646b8a8514763ea8d80182e31545056ff480ab416d868e1c33b6353",
+      "status": "PROPER",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "Fzero_v7zero_v11one",
+      "source": "/workspace/as4/work/1027_double_flag_a1_torus/double3_flag_a_eps1_Fzero_v7zero_v11one.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "6": "0",
+        "3": "0",
+        "12": "0",
+        "13": "0",
+        "7": "0",
+        "11": "1"
+      },
+      "script_sha256": "f7e6ce2bd1ae638596eef1a7d8362f5809aba287277230ee2952cf56f377399b",
+      "status": "UNIT",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v7zero_none",
+      "source": "/workspace/as4/work/1027_double_flag_a1_torus/double3_flag_a_eps1_v7zero_none.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "6": "0",
+        "3": "0",
+        "12": "0",
+        "7": "0",
+        "13": "1"
+      },
+      "script_sha256": "fa2e4cb0ccbd98aa3a55ca04c5ce28ce9c2de9d81cf3ea1afa77d57a5d497f5c",
+      "status": "PROPER",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "Fzero_v7one",
+      "source": "/workspace/as4/work/1027_double_flag_a1_torus/double3_flag_a_eps1_Fzero_v7one.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "6": "0",
+        "3": "0",
+        "12": "0",
+        "13": "0",
+        "7": "1"
+      },
+      "script_sha256": "577bbca5216e9a61c655576ffc4024b11a42c05bd769b03d47de17fbaf2a4c80",
+      "status": "PROPER",
+      "seconds": 0.04,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "Fzero_v7v11zero",
+      "source": "/workspace/as4/work/1027_double_flag_a1_torus/double3_flag_a_eps1_Fzero_v7v11zero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "6": "0",
+        "3": "0",
+        "12": "0",
+        "13": "0",
+        "7": "0",
+        "11": "0"
+      },
+      "script_sha256": "28fef422cfe33efae8ae76890d1b77b7017e2f3015177e33287ae72b054aec1b",
+      "status": "PROPER",
+      "seconds": 0.02,
+      "returncode": 0
+    }
+  ]
+}

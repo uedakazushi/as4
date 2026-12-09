@@ -1,0 +1,23 @@
+{
+  "status": "EXACT_CONSTRUCTED_BRANCH_PARAMETERIZATIONS_ONLY",
+  "records": [
+    {
+      "branch": "rational",
+      "h": "-n**2",
+      "s": "-1/((n + 1)*(n**3 + 3)*(n**2 - n + 1))",
+      "f_square": "n**4*(n**6 + 6*n**3 + 1)/((n - 1)**2*(n + 1)**2*(n**3 + 3)**2*(n**2 - n + 1)**2*(n**2 + n + 1)**2)"
+    },
+    {
+      "branch": "quadratic",
+      "h": "hh",
+      "s": "-hh**3/((hh + 1)*(2*hh**3 + 1)*(hh**2 - hh + 1))",
+      "f_square": "-hh**8/((hh + 1)**2*(2*hh**3 + 1)**2*(hh**2 - hh + 1)**2)"
+    },
+    {
+      "branch": "quadratic",
+      "h": "hh",
+      "s": "-1/(hh**3 + 5)",
+      "f_square": "-hh**2*(hh**6 + 6*hh**3 + 1)/(2*(hh + 1)**2*(hh**3 + 5)**2*(hh**2 - hh + 1)**2)"
+    }
+  ]
+}

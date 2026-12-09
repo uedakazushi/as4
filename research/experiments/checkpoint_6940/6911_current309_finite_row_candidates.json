@@ -1,0 +1,36 @@
+{
+  "status": "FINITE_PROJECTIVE_ROW_GROUP_CANDIDATES_ONLY_NOT_CHAR0_IDENTITIES",
+  "input": "work/6902_after_row_replay_unit_prefix_factorized.bin.gz",
+  "input_sha256": "0d5c95065313b53048339099abf79b094dd8382ce0235ac6758d7bd2fe0444c1",
+  "input_uncompressed_sha256": "8870b6d35bbe2b9b5ff317c49d987ee899bf740010600893e277fd08f62aa670",
+  "prime": 1000000007,
+  "kappa": 5,
+  "tau": 7,
+  "source_columns": 646,
+  "target_columns": 3,
+  "word_rows": 309,
+  "finite_source_rank_diagnostic_only": 155,
+  "finite_augmented_rank_diagnostic_only": 155,
+  "proportional_row_groups": [
+    [
+      4311744514,
+      4563406849
+    ],
+    [
+      4580179969,
+      4831842304
+    ],
+    [
+      8589934594,
+      12884905984
+    ],
+    [
+      73031221249,
+      73282883584
+    ]
+  ],
+  "total_candidate_rows": 8,
+  "all_zero_evaluated_rows": [],
+  "seconds": 33.563961814012146,
+  "scope": "Candidate discovery only. Each actual row identity must be checked in QQ[k,tau,SF^-1], and a unit coefficient on a deleted row must be proved. Finite ranks are not char0 upper bounds."
+}

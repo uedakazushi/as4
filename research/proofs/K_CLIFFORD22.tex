@@ -1,0 +1,100 @@
+\section{従属$L_1$型の完全交差双対と八つの対象}\label{sec:k-clifford22}
+次の$\mathcal K$という記号は本稿内の構成名であり、既存文献での同定や新規性は未確認である。
+
+\begin{theorem}\label{thm:k-clifford22}
+$a^4=-1$、$\epsilon=\pm1$とする。$\mathcal K_a^\epsilon$を生成元$X,Y,S,Z$と六関係
+\begin{align*}
+ X^2+a^3Z^2&=0,&XY+YX+a^3Z^2&=0,&SZ+\epsilon aZS&=0,\\
+ SX-aXS&=0,&SY-aYS&=0,&(X+Y)Z+\epsilon Z(X+Y)&=0
+\end{align*}
+で定義する。これらは全て目標のAS正則代数であり、中山行列は
+$\operatorname{diag}(a,a,-a,-a)$である。
+\[
+ \mathcal K_a^\epsilon\simeq\mathcal K_{a'}^{\epsilon'}
+ \quad\Longleftrightarrow\quad a=a',\ \epsilon=\epsilon',
+ \qquad \Aut_{\rm gr}(\mathcal K_a^\epsilon)\simeq(\Gm)^2\times C_2.
+\]
+従って八つの相異なる同型類を得る。
+これらは既に扱った$\mathcal F,\mathcal E,\mathcal G,\mathcal H,\mathcal J,Q,V$と同型でない。
+\end{theorem}
+\begin{proof}
+\textbf{正符号の存在。}
+$B$を$X,Y,Z$と三関係
+\[
+ X^2+a^3Z^2,\quad XY+YX+a^3Z^2,\quad (X+Y)Z+Z(X+Y)
+\]
+で定義する。その二次双対は可換代数
+\[
+ E=\Bbbk[x,y,z]/\bigl(y^2,\ z(y-x),\ z^2-a^3x^2-a^3xy\bigr)
+\]
+である。実際、三つの交換関係と表示した三二次式が、$B$の関係空間の直交補空間を張る。
+三つの可換二次式の共通零点は原点だけである。
+$y^2=0$より$y=0$、次に$xz=0$、最後に$z^2-a^3x^2=0$より$x=z=0$だからである。
+従って三二次式は正則列をなし、\S\ref{sec:clifford-ore-repeated}で記した線型Tate解消により$E$はKoszulである。
+
+厳密Groebner基底により、$E$の基底と次数1--2の積の行列は
+\[
+ 1;\quad x,y,z;\quad x^2,xy,xz;\quad x^2y,
+ \qquad
+ \begin{pmatrix}0&1&0\\1&0&0\\0&0&a^3\end{pmatrix}
+\]
+となる。行列式は$-a^3\ne0$なので、$E$はHilbert級数$(1+t_0)^3$のFrobenius代数である。
+Koszul双対性により$B$は三次元AS正則代数であり、Hilbert級数は$(1-t_0)^{-3}$である。
+自己同型$\sigma(X,Y,Z)=(aX,aY,-aZ)$によるOre拡大$B[S;\sigma]$は、
+ちょうど$\mathcal K_a^+$の表示となる。
+前掲のmapping coneと双対の外積拡大の議論により、これはKoszul、AS正則、大域次元4で、
+Hilbert級数$(1-t_0)^{-4}$を持つ。
+
+\textbf{負符号とトップテンソル。}
+$\Phi=\operatorname{diag}(1,1,1,-1)$は$\mathcal K_a^+$の自己同型である。
+この自己同型によるZhang twistの六関係を、さらに$Z\mapsto a^2Z$で変換すると
+$\mathcal K_a^-$の六関係になる。従って負符号も同じ正則性を持つ。
+
+実際のトップテンソルは
+\[
+ (A_1,A_2)=(X^2Y+XYX+YX^2,0),\qquad
+ B_1=B_2=(0,0,0,1,0,\epsilon a,a^2,0)
+\]
+を持つ巡回候補である。証明書では、三つの関係包含、flattening階数$4,6,4$の単元小行列式、
+規約に従う巡回式を確認する。
+既に正則性が確立したため、これは実際の一次元トップ空間を張り、表示した中山行列を与える。
+
+\textbf{同型と自己同型。}
+偶関係の射影は
+\[
+ K_U=\Span(X^2,XY+YX),\qquad
+ K_V=\Span(Z^2,SZ+\epsilon aZS).
+\]
+それぞれの唯一の階数1点は$X^2,Z^2$である。
+唯一の平方方向を第一基底ベクトルに取ったとき、$L_t$型の交差係数比$t$は基底変換で変わらない。
+従って二つの射影の比は$1$と$(\epsilon a)^{-1}$であり、後者は1でない。
+これにより固有空間の交換は不可能で、$a'=a$となり、第二の比から$\epsilon'=\epsilon$も従う。
+
+$U$上の変換は$X\mapsto\alpha X$, $Y\mapsto\beta X+\eta Y$という形である。
+内在的な三次テンソル直線$\Span(f_1)$を保つ条件は
+\[
+ f_1\mapsto\alpha^2\eta f_1+3\alpha^2\beta X^3
+\]
+なので$\beta=0$である。
+$V$上では平方方向$Z$を保ち、純粋関係$SZ+\epsilon aZS$と$\epsilon a\ne-1$からshearが消える。
+残る対角像を$(\alpha X,\eta Y,\gamma S,\delta Z)$とすると、最初の二関係から
+$\delta^2=\alpha^2=\alpha\eta$、従って$\eta=\alpha$を得る。
+逆にこの条件は全六関係を保つ。よって自己同型群は表示した$(\Gm)^2\times C_2$である。
+
+最後に他族との区別を示す。
+射影階数$(2,2)$により$\mathcal E,Q,V$と異なり、階数1点の種類により
+$\mathcal G$の$D$射影、$\mathcal H,\mathcal J$の$X$射影とも異なる。
+$\mathcal F$と比べるには、比1の射影と、その内在的な三次テンソル直線を見る。
+$f_1$を正規化した座標で、$\mathcal K$の純粋な$U$関係は
+\[
+ XY+YX-X^2
+\]
+であるが、$\mathcal F$の同じ比の射影では$XY+YX$である。
+$f_1$直線を保つ変換では上で示した通りshearがなく、$X^2$係数の零・非零は変わらない。
+従って両族間に同型はない。
+\end{proof}
+
+\begin{remark}
+この構成は従属$L_1$型の二振幅が共に非零となる分岐から得た。
+この節だけで全ての従属$L_t$型を覆ったとは主張しない。
+\end{remark}

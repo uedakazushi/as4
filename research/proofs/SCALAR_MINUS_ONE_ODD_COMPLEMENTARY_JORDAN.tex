@@ -1,0 +1,83 @@
+\subsection{スカラー中山 $-I$、一交換子、補空間が Jordan 面の完全分類}
+\label{subsec:scalar-minus-one-odd-complementary-jordan}
+
+零固有面 $U=\langle x,y\rangle$ と、$Tp=p$, $Tq=q+p$ となる
+$P=\langle p,q\rangle$ を考える。固有値の平行移動とトップの正規化により、
+一方が半単純で他方が非半単純な二重固有値二つの場合を尽くす。
+$E=E_{12}$, $D_h=\operatorname{diag}(h,-h)$ と書く。
+同型類は $h=i,-i$ の各々について次の形である。
+\[
+ (X,Y,Z)=(E,0,D_h),\qquad (0,E,D_h),\qquad
+ (0,0,Z)\quad (Z\in\mathfrak{sl}_2/\operatorname{GL}_2\text{ 共役}).
+\]
+最後の $Z$ は $0$, $E$ および
+$\operatorname{diag}(z,-z)$ ($z\ne0$, $z\sim-z$) である。
+全ての表示が実際に Koszul AS 正則で、互いの同型は記載したものに限る。
+
+前節の $J,Q,F,M$ の記法で、$K=I\otimes(I+E)$ とする。
+二平面内の関係は $F_{xy}=0$, $p^2+h F_{pq}=0$ である。
+残りの四関係は $Q_{UP},F_{UP}$ に関する係数行列
+$\binom{KJ}{J(M-hI)}$ の列が与える。
+
+\paragraph{全条件.}
+対称射影は混合像の階数五により $U\mathbin{\odot}P+kp^2$ に一致する。
+対称ブロックの五番目を今回は $p^2$ とし、その混合列を $e$、
+対角を $t$ とする。全形は前節の行列において、内部行を
+$(-2,-2h)$、混合ブロックの交代から対称への転置対を $KJ,JK^{\mathsf T}$、
+最後の二次対角を $\operatorname{diag}(t,0)$ に変更したものである。
+$(Q_{UP},p^2)$ の係数は $e$、$(F_{UP},F_{pq})$ の係数は $(K-I)e$ となる。
+ここから同じ二方向の消去を行うと、混合八次ブロックの階数四は
+\[
+ (M-hI)K^{\mathsf T}(M+hI)=K^{\mathsf T}
+\]
+に等しい。実際 $J^{-1}KJ=K^{-\mathsf T}$ である。
+$P$ ブロックでの順に $(1,2),(2,1),(1,1),(2,2)$ の四式は
+\begin{align*}
+ &[X,Y]+Y^2=0,\qquad [Z,X]-X^2-2hX-h^2I=I,\\
+ &X^2-h^2I+YX+hY+YZ=I,\qquad X^2-h^2I+ZY-XY-hY=I .
+\end{align*}
+初めの二式のスカラー部分と無跡部分により
+$Y^2=0$, $[X,Y]=0$, $X^2=-(1+h^2)I$, $[Z,X]=2hX$ を得る。
+$h=0$ なら $X^2=-I$ より $X$ は相異なる固有値を持ち、$Y=0$。
+第三式から $X^2=I$ となり矛盾する。
+$h\ne0$ では $X[Z,X]$ のトレースが零なので $X^2=0$、$h^2=-1$ である。
+$X,Y$ はともに零か、同一の冪零線に入る。
+後者なら非零な方を標準冪零 $E$ の倍数にすると、
+$[Z,X]=2hX$ または $YZ=-hY$, $ZY=hY$ により
+$Z=D_h+bE$ である。$E$ の中央化群により $b$ を消せる。
+逆に以上は四式を満たす。
+
+$X,Y,Z$ はいずれの場合も同時上三角化でき、その対角係数は順に
+$0,0,z_j$ である。混合グラフ $G=J(M-hI)(KJ)^{-1}$ の旗の
+各二次対角ブロックは $-hI+(h-z_j)E$ である。
+最後の内部方向 $(-h,1)$ に沿う条件は
+$(hG+K-I)e=0$、この係数は全対角が $-h^2=1$ なので $e=0$。
+残る $h^2t=0$ から $t=0$ である。
+また全対角 $-h$ より $I\pm G$ は可逆で、二平面内の第二式は Jordan 面の
+$qp\longmapsto pq+h^{-1}p^2$ の規則である。
+前節の混合整列で最後に各純語を辞書式順序 $q>p$, $y>x$ で比較すれば全規則が降下する。
+四つの三次縮約と六次元の二対二平坦化から、同じ PBW と双対 Frobenius の証明が適用できる。
+\path{code/verify_scalar_minus_one_odd_complementary_jordan.py} は
+全テンソル成分、上の非可換四式、旗の二次対角係数を再現する。
+
+\paragraph{同型と全群.}
+$U,P$ は奇作用素の Jordan 型で区別され、許されるアフィン固有値変換は恒等である。
+従って $U$ 上は $G_0\in\operatorname{GL}_2$、$P$ 上は $c(I+dE)$、$c\ne0$ と書ける。
+$h$ は不変で、$S=G_0^{-\mathsf T}$ による同時共役の前に
+\[
+ (X,Y,Z)\longmapsto(X+dY,Y,Z-2dX-d^2Y)
+\]
+が作用する。$Y\ne0$ ならまず $d$ で $X$ を消し $Y=E$ とし、
+$Z$ の冪零方向を同時共役で消せる。
+$Y=0$, $X\ne0$ のときは $X=E$ として同様である。
+これにより冒頭の異なる全同型類を得る。
+\begin{itemize}
+\item $(E,0,D_h)$ の全群は $S=s(I-dE/h)$、$c(I+dE)$、
+すなわち $(k^*)^2\times\mathbb G_a$ である。
+各 $d$ に対し $s=c=1$ が一つの単冪共役類で、中央化群は全群である。
+\item $(0,E,D_h)$ では $d=0$、$S=sI$ なので全群は $(k^*)^2$ である。
+\item $(0,0,Z)$ の全群は $S\in C_{\operatorname{GL}_2}(Z)$ と
+$c(I+dE)$ の直積である。$Z\ne0$ なら可換群で、各単冪元自身が一共役類である。
+$Z=0$ なら $d$ と $S-I$ の階数 $0,1$ で単冪共役が決まり、
+その中央化群は $C_{\operatorname{GL}_2}(S)\times(k^*\times\mathbb G_a)$ となる。
+\end{itemize}

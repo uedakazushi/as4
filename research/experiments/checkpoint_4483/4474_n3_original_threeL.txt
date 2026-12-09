@@ -1,0 +1,20 @@
+   ? `poly` ^ `number` failed
+   ? expected `poly` ^ `int`
+   ? error occurred in or before work/4474_n3_original_threeL.sing line 352: `v2/3 + 8*v5 - 16*v7 + 8*v9,-6*v0 + v10 + 6*v5 - 12*v7 + 6*v9,z*p0_1_2_3_4_5-1;`
+   ? expected ideal-expression. type 'help ideal;'
+N3_ORIGINAL_threeL_READY
+   ? `I` is not defined
+   ? error occurred in or before work/4474_n3_original_threeL.sing line 354: `ideal G=std(I);`
+   ? expected ideal-expression. type 'help ideal;'
+N3_G_BEGIN
+   ? `G` is not defined
+   ? error occurred in or before work/4474_n3_original_threeL.sing line 355: `forif (!(jj<=size(G))) break;`
+N3_G_END
+   ? `G` is not defined
+   ? error occurred in or before work/4474_n3_original_threeL.sing line 358: `print("N3_DIM="+string(dim(G)));`
+   ? wrong type declaration. type 'help string;'
+   ? `G` is not defined
+   ? error occurred in or before work/4474_n3_original_threeL.sing line 359: `print("N3_VDIM="+string(vdim(G)));`
+   ? wrong type declaration. type 'help string;'
+   ? `I` is not defined
+   ? error occurred in or before work/4474_n3_original_threeL.sing line 361: `print("N3_ORIGINAL_threeL_DONE");`

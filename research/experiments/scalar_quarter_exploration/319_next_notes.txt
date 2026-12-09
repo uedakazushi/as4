@@ -1,0 +1,13 @@
+319正式PASS。scalar±i,c1,二点支持N1でU∩aV=<ac,ad>を全排除。全6graph係数を七多項式族＋六定数型に完全被覆し、全核と22元Pf恒等式を検証。証明原稿SCALAR_QUARTER_TWO_POINT_FIRST_NET_TRANSVERSE_COORDINATE_FLAG_EXCLUDED.tex。独立監査pending。全正規化・各minimal核・人工例外修正は318_next_notes.txt参照。今回は全22liftsも完成、formal PASS。
+七族は(t,u,v,w,x,y)でA=(t,u,0,1,1,y),B=(1,u,0,1,0,y),C=(t,u,1,0,0,1),D=(1,u,0,0,0,1),E=(0,1,1,0,x,0),F=(0,1,0,0,x,0)x!=0,G=(1,0,v,0,1,0)v!=0。全kernel3,3,4,5,4,5,5。C/EだけH非零、H0=0と他5H²∈I。定数u=w=y0,(t,v,x)=011,001,100,010,110,101は核5,7,7,5,5,7、100/101のみH非零で各6H²∈I。全他Hall0。
+次320探索: N1平方非包含旗の消滅方向p=(1,0,1)、W2=<c,d-b>。全6graphはbd+αa²+βab,cd+γa²+δab,bc+d²+εa²+ζab。b,dへ同時za加算で(α,β)→(α+βz+z²,β+2z)、(γ,δ)→(γ+δz,δ)、(ε,ζ)→(ε+ζz+z²,ζ+2z)。β0にしてU=(ac,a(d-b),bd+t a²,cd+v a²+wab,bc+d²+x a²+yab)、全5係数。残余N1normalizerはplane共通倍率B=C=Dのみ、a倍率alpha=A/Dでt,v,xはalpha²、w,yはalpha。
+a1の追加基点はc0,d=b=s、s²+t=v+w s=s²+x+y s0。K=t w²+v²、Delta=w(x-t)-v y。
+full5generic: kernel1,Nminor1,Mminor256K Delta²,Hall0。K0Delta!=0は真にkernel2、Delta0K!=0は真にkernel3（numeric rankで確認）。有限2point条件を以下六範囲で覆える見込み:
+1 K Delta!=0: full5genericで処理済。
+2 K0 Delta!=0: 必ずw!=0、alphaでw1、t=-v²。3params(v,x,y)、Delta=x+v²-v y!=0。work/320_trans_bd_K0_full.jsonはfullkernel2,Nminor1,Mminor(32-32i)Delta³、Hall0、完成。
+3 Delta0 K!=0,w!=0: w1,x=t+v y、3params(t,v,y),K=t+v²!=0。work/cy0_320_boundaries.pyでkernel3,Nminor8まで計算。sample(t2,v3,y5)のconstraintminorは24blockで計算中、110sec timeout設定。遅い場合sample(t1,v0,y0)へ変更して小ブロックを選び直す（Nraw保存あり）。同じ24blockを無制限再試行しない。
+4 Delta0 K!=0,w0: v!=0,y0、alpha²でv1。2params(t,x)、全有限。U0(t,1,0,x,0)。
+5 K=Delta0の有限対象はw=v0に限る。y!=0はy1、2params(t,x)、L=t+(x-t)²!=0。U0(t,0,0,x,1)。
+6 w=v=y0: finite iff x!=t、alpha²でx=t+1、tparam。U0(t,0,0,t+1,0)。
+ここでU0(tt,vv,ww,xx,yy)=(ac,a(d-b),bd+tt a²,cd+vv a²+ww ab,bc+d²+xx a²+yy ab)。work/cy0_320_boundaries.pyは2～6を順に計算、現在3のminor中。各H/境界完全性を未確認、320は未証明。
+この旗の次、N1の最後の平方非包含方向p=(1,1,r)全rが残る。N2,N3全旗、平面交差次元1、一点支持も未完。全分類ではない。

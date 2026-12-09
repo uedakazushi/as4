@@ -1,0 +1,103 @@
+\clearpage
+\section{三点基点の座標一次式旗型の排除}
+\label{sec:scalar-quarter-three-point-coordinate-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-three-point-coordinate-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一で、有限基点の被約支持が平面 $a=0$ の
+$b,c,d$ の三座標点である対象を考える。
+このとき $U\cap aV=\langle a^2,ab\rangle$ となる対象は存在しない。
+\end{theorem}
+\begin{proof}[全グラフの正規化]
+前節より $\dim(U\cap aV)=2$ である。
+仮定の交差空間を固定すると、平面への射影は全 $\langle bc,bd,cd\rangle$ なので、
+$a^2,ab$ の成分を基底から引いて
+\[
+\begin{aligned}
+ U=\langle a^2,ab,&\ bc+\alpha ac+\beta ad,\
+ bd+\gamma ac+\delta ad,\ cd+\epsilon ac+\zeta ad\rangle.
+\end{aligned}\tag{QCF1}
+\]
+$b\mapsto b+ta,c\mapsto c+va,d\mapsto d+wa$ は
+\[
+ (\alpha,\delta,\epsilon,\zeta)\mapsto
+ (\alpha+t,\delta+t,\epsilon+w,\zeta+v)
+ \tag{QCF2}
+\]
+と作用し、$\beta,\gamma$ を固定する。
+$t=-\alpha,w=-\epsilon,v=-\zeta$ として、全候補を
+\[
+ U_{\beta,\gamma,\delta}=
+ \langle a^2,ab,bc+\beta ad,bd+\gamma ac+\delta ad,cd\rangle
+ \tag{QCF3}
+\]
+に正規化できる。ここで $\delta$ は変換後の値を表す。
+全五列の等式として(QCF2)を直接検証する。
+
+対角変換 $\operatorname{diag}(A,B,C,D)$ は
+\[
+ (\beta,\gamma,\delta)\mapsto
+ \left(\frac{AD}{BC}\beta,\frac{AC}{BD}\gamma,\frac AB\delta\right).
+ \tag{QCF4}
+\]
+従って $\beta\gamma\ne0$ は代数閉体上で $\beta=\gamma=1$ にでき、残る $\delta=r$ は任意である。
+$c,d$ を交換して再び(QCF2)で正規化すると
+$(\beta,\gamma,\delta)\mapsto(\gamma,\beta,-\delta)$ となる。
+よって $\beta\gamma=0$ の全場合は
+\[
+ (0,0,0),\quad(0,0,1),\quad(1,0,0),\quad(1,0,1)
+ \tag{QCF5}
+\]
+で被覆される。各非零係数を一にする対角倍率は(QCF4)で選べる。
+ここでは一般値の標準形だけでなく、全ての零係数を含めている。
+\end{proof}
+
+\begin{proof}[一変数部分の全値排除]
+$U_{1,1,r}$ に対し、対称五列と交換子六列の全十一方向から巡回制約を構成する。
+全五十五交代係数に対する制約行列のある五十次小行列式は定数 $-2-2i$ であり、
+構成した五つの核ベクトルのある五次小行列式は定数 $128i$ である。
+従って全 $r\in\Bbbk$ で核は正確に五次元である。
+この全核上で六三次式 $H_j$ は恒等零なので、実対称次元五に反する。
+両小行列式が定数非零であるため、別扱いを必要とするパラメータ値はない。
+\end{proof}
+
+\begin{proof}[四境界の普遍排除]
+(QCF5)の四代表の全巡回核次元は順に十、十、七、七である。
+後二つの全 Pfaffian イデアル $J$ では、各六本の $H_j^2\in J$ が成立し、直ちに排除できる。
+前二つについては、入力証明書で選んだ全十係数を $u_0,\ldots,u_9$ とする。
+
+$U_{0,0,0}$ では
+\[
+\begin{gathered}
+ H_0^2,H_1^2,H_2^2\in J,\qquad L=(u_1,u_5,u_6),\\
+ L_jH_3^2,L_jH_4^2,L_jH_5\in J\qquad(0\le j\le2)
+\end{gathered}\tag{QCF6}
+\]
+という十二本の所属を得る。
+実対称次元五では $H_3,H_4,H_5$ の一つが非零なので、$u_1=u_5=u_6=0$ である。
+
+$U_{0,0,1}$ では
+\[
+\begin{gathered}
+ H_0^2,H_1^2\in J,\qquad L=(u_1,u_3,u_6+u_7),\\
+ L_jH_k^2\in J\qquad(0\le j\le2,\quad k=2,3,4,5)
+\end{gathered}\tag{QCF7}
+\]
+という十四本の所属を得る。
+従って全候補で $u_1=u_3=u_6+u_7=0$ となる。
+これらは後二境界の十二本と合わせ、合計三十八本の明示的な全 Pfaffian 所属恒等式である。
+
+(QCF6)または(QCF7)の必要条件を元の全十一関係列に代入すると、
+$b,d$ を零に送る射影の像は $\Bbbk a^2$ に含まれる。
+実際、$ac-ca$ に対応する行が全零となり、
+対称五方向のうちこの射影で残るものは $a^2$ だけである。
+従っていずれも
+\[
+ A\longrightarrow\Bbbk\langle a,c\rangle/(a^2)
+ \tag{QCF8}
+\]
+へ全射する。右辺の十三次成分の次元は六百十で、目標値五百六十を超える。
+前節と同じ成長障害で両境界を排除できる。
+以上で一変数部分と全境界が排除され、定理が従う。
+\end{proof}
+
+検証器は \texttt{verify\_scalar\_quarter\_three\_point\_coordinate\_flag\_excluded.py} である。
+三点支持の他の交差型、二点・一点支持、他の大域的な層、独立監査・新規性調査は未完である。

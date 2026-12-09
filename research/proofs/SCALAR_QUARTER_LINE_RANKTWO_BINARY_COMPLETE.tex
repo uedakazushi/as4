@@ -1,0 +1,203 @@
+\clearpage
+\section{非退化一二次式を持つ直線基点の完全分類}
+\label{sec:scalar-quarter-line-ranktwo-binary-complete}
+\begin{theorem}\label{thm:scalar-quarter-line-ranktwo-binary-complete}
+中山自己同型 $iI$、実交換子次元一で、ある $L=\langle a,b\rangle$ に対し
+$U\subset LV$、$U\cap\operatorname{Sym}^2L=\Bbbk ab$ となる対象を考える。
+その全通常同型類は、既分類の edge 型と、以下の一変数族、一追加類、固定一類に尽くされる。
+\[
+ \Lambda=\Bbbk\setminus\{0,(-1+i)/2,(-1-i)/2\},\qquad
+ M=(1+i)\lambda+1,\quad N=(1+i)\lambda+i,\quad k=M/N.
+ \tag{QLN1}
+\]
+$B_{\lambda,h}$ を関係
+\[
+\begin{gathered}
+ ba=kab,\qquad da=-ad,\qquad db=ibd,\\
+ ca=-\frac{i}{k}ac-\frac{2i\lambda}{M}b^2+\frac{2h}{M}ad,\qquad
+ cb=kbc+\frac{2h}{N}bd,\qquad cd=dc
+\end{gathered}\tag{QLN2}
+\]
+で定める。全 $\lambda\in\Lambda,h\in\Bbbk$ で AS 正則である。
+この族の全通常同型類の代表は
+\[
+ B_{\lambda,0}\ (\lambda\in\Lambda),\qquad B_{-1,1}
+ \tag{QLN3}
+\]
+で、異なる表示間に同型はない。
+さらに一つの AS 正則代数 $T$ があり、その関係は
+\[
+\begin{gathered}
+ ba=-ab,\qquad da=-ad,\qquad db=ibd+(i-1)a^2,\\
+ ca=iac+(i-1)b^2,\qquad cb=-bc,\qquad cd=dc+2ab.
+\end{gathered}\tag{QLN4}
+\]
+$B$ の全次数付き自己同型は
+\[
+ a\mapsto Aa,\quad b\mapsto Bb,\quad
+ c\mapsto (B^2/A)c+Ed,\quad d\mapsto Dd,\qquad ABD\ne0
+ \tag{QLN5}
+\]
+のうち、$B_{\lambda,0}$、$\lambda\ne-1$ では $E=0$、
+$B_{-1,0}$ では追加条件なし、$B_{-1,1}$ では $D=B^2/A$ を満たすもの全てである。
+$T$ の全次数付き自己同型群は
+\[
+ \{\operatorname{diag}(A,B,B^2/A,A^2/B):AB\ne0\}
+ \rtimes\langle(a\ b)(c\ d)\rangle
+ \cong\mathbb G_m^2\rtimes C_2.
+ \tag{QLN6}
+\]
+中山 $-iI$ の結果は係数共役で得る。
+\end{theorem}
+
+\begin{proof}[射影の全被覆]
+$W=\langle c,d\rangle$ とする。$U$ の $L\otimes W$ への射影は四次元全体である。
+$c,d$ への $a,b$ の加算によりグラフの四つの係数を消すと、
+\[
+ U=\langle ab,\ ac+Pb^2,\ ad+Qb^2,\ bc+Ra^2,\ bd+Sa^2\rangle.
+ \tag{QLN7}
+\]
+残る $L$ の作用は対角変換と $a,b$ の交換で、$W$ には全 $GL_2$ が作用する。
+従って行列 $\left(\begin{smallmatrix}P&Q\\R&S\end{smallmatrix}\right)$ の型は、
+階数零、階数一で一行のみ非零、階数一で両行非零、階数二の四つである。
+階数一で両行非零の場合、二行の比は $L$ の倍率比の三乗で変えられるので、
+代数閉体上で一に正規化できる。代表は
+\[
+\begin{array}{c|l|r}
+ N_0&\langle ab,ac,ad,bc,bd\rangle&12\\
+ N_1&\langle ab,ac+b^2,ad,bc,bd\rangle&9\\
+ N_b&\langle ab,ac+b^2,ad,bc+a^2,bd\rangle&7\\
+ N_2&\langle ab,ac+b^2,ad,bc,bd+a^2\rangle&6
+\end{array}\tag{QLN8}
+\]
+である。右列は全巡回核の次元を表す。
+$N_0$ は $(a\ c)(b\ d)$ によって既分類の edge 射影に移る。
+$N_b$ では全巡回核上で六三次式 $H_j$ が全て恒等零であり、実対称次元五を持たない。
+以下は $N_1,N_2$ だけを扱えばよい。
+\end{proof}
+
+\begin{proof}[全係数の階数条件]
+前節と同じ規約で、全十一列、全八次 Pfaffian イデアル $J$、六三次式 $H_j$ を使う。
+独立巡回係数 $u_j$ の正確な選択は入力証明書に保存する。
+$N_1$ で
+\[
+\begin{split}
+ (L_0,\ldots,L_6)=\big(&u_8,u_4,2u_3-u_6,u_0,
+ u_2(u_5+u_6)-u_1u_7,\\
+ &u_2u_6^2+2u_1u_5u_7,
+ u_1(2u_5^2+2u_5u_6+u_6^2)\big)
+\end{split}\tag{QLN9}
+\]
+とおく。次の全所属を、元の全 Pfaffian の明示的係数積で確認する。
+\[
+\begin{gathered}
+ L_jH_k^{e_{kj}}\in J\quad(0\le j\le6,\ k=3,4,5),\qquad
+ H_0^3,H_1^2,H_2^3\in J,\\
+ (e_{3j})=(2,1,1,2,1,1,1),\quad
+ (e_{4j})=(2,2,2,2,2,2,1),\quad
+ (e_{5j})=(1,1,1,2,1,1,1).
+\end{gathered}\tag{QLN10}
+\]
+実対称次元五にはいずれかの $H_k$ が非零なので、全 $L_j=0$ となる。
+ここで $u_6=0$ なら $u_3=0$、$u_1u_5^2=0$ となり全 $H_j$ が消える。
+$u_5=0$ でも全 $H_j$ が消える。従って $u_6=1$ と正規化し、
+$u_3=1/2,u_5=\lambda\ne0,u_7=h$ と書ける。
+残る条件は
+\[
+ u_1(2\lambda^2+2\lambda+1)=0,\qquad u_2=-2\lambda u_1h.
+ \tag{QLN11}
+\]
+$u_1=0$ の場合は $u_2=0$ である。
+例外根 $\lambda=(-1\pm i)/2$ では $u_1,h$ の全二係数族が残るが、
+元の全十一関係列から作る三次関係行列の階数は $\Bbbk(u_1,h)$ 上で四十三である。
+その全四十四次小行列式は恒等零なので、全特殊値でも $\dim A_3\ge21$ となる。
+従って $u_1=0$ の境界も含め、両例外根は排除される。
+残る全候補は
+\[
+ u_3=1/2,\quad u_5=\lambda,\quad u_6=1,\quad u_7=h,
+ \quad\text{その他は零},\qquad \lambda\in\Lambda.
+ \tag{QLN12}
+\]
+ここでは $H_5=\lambda/2$、他の $H_j$ は零である。
+
+$N_2$ では $L=(u_4+u_5,u_0,u_1,u_2,u_3)$ とおくと
+\[
+ L_jH_0^{e_j},\ L_jH_5\in J,quad
+ (e_j)=(1,1,2,2,1),\qquad H_2^2,H_3^2\in J
+ \tag{QLN13}
+\]
+が成立し、$H_1,H_4$ は恒等零である。
+従って $L=0$、$u_5\ne0$ であり、トップ倍率を除いて唯一の候補
+$u_4=-1,u_5=1$、その他零を得る。
+全被覆に用いた所属は三十六本である。
+\end{proof}
+
+\begin{proof}[存在と正則性]
+(QLN12)の全 Pfaffian は零で、元の関係空間は(QLN2)に一致する。
+$\lambda,M,N$ は非零なので、$a,b,d$ は三次元量子多項式環を生成する。
+これに $c$ を加える Ore 拡大のデータは
+\[
+\begin{gathered}
+ \sigma(a)=-i a/k,\quad\sigma(b)=kb,\quad\sigma(d)=d,\\
+ \delta(a)=-2i\lambda b^2/M+2h ad/M,\qquad
+ \delta(b)=2hbd/N,\qquad\delta(d)=0.
+\end{gathered}\tag{QLN14}
+\]
+$\sigma$ は可逆で、$\delta$ は既存の三関係を零に送る $\sigma$ 微分である。
+従って全許容値で AS 正則である。
+
+$N_2$ の唯一の候補の関係は(QLN4)である。
+量子平面 $ba=-ab$ に $d$ を加えるデータを
+\[
+ \sigma_d(a)=-a,\quad\sigma_d(b)=ib,\quad
+ \delta_d(a)=0,\quad\delta_d(b)=(i-1)a^2
+ \tag{QLN15}
+\]
+とし、続いて $c$ を加えるデータを
+\[
+\begin{gathered}
+ \sigma_c(a)=ia,\quad\sigma_c(b)=-b,\quad\sigma_c(d)=d,\\
+ \delta_c(a)=(i-1)b^2,\quad\delta_c(b)=0,\quad\delta_c(d)=2ab
+\end{gathered}\tag{QLN16}
+\]
+とする。これも各段で可逆自己同型と適切な微分を与えるので AS 正則である。
+両場合について、検証器は全十一関係列と表示した六関係の一致、および
+順序 $a<b<d<c$ の全四三次重なりを確認する。
+従って Hilbert 級数は $(1-t)^{-4}$ で、元の巡回トップから中山は $iI$ である。
+\end{proof}
+
+\begin{proof}[全同型と全自己同型]
+$N_1$ の基点集合は直線 $a=b=0$ と孤立点 $[1:0:0:0]$ である。
+直線は唯一で、$U\cap\operatorname{Sym}^2L=\Bbbk ab$ の二因子のうち
+孤立点で零になる方も区別される。従って $a,b$ の各直線が保存される。
+$ad\in U$、$ac+b^2\in U$ から $d$ の像に $c$ 成分はなく、
+$c$ の倍率を $C$ とすると $AC=B^2$ が必要である。
+$c,d$ への $a$ の加算は $a^2$ 項を、$b$ の加算は $bc,bd$ の像に
+単独の $b^2$ 項を生むので、いずれも許されない。
+従って全射影安定化群は正確に(QLN5)である。
+トップを $ABCD$ で割ると、その全作用は
+\[
+ \lambda'=\lambda,\qquad h'=\{Dh+E(\lambda+1)\}/C,
+ \qquad C=B^2/A.
+ \tag{QLN17}
+\]
+検証器は全トップ行列でこの合同式を確認する。
+$\lambda\ne-1$ では $E$ により $h$ を零にできる。
+$\lambda=-1$ では $h=0$ と $h\ne0$ の二軌道で、後者は一にできる。
+これで(QLN3)の必要十分性を得る。固定条件も正確に(QLN5)の三場合となる。
+
+$N_2$ の基点集合は直線 $a=b=0$ のみである。
+同じ二因子から $L$ の作用は対角変換またはその交換である。
+対角の場合、$ad,bc$ の像から $c,d$ の混合は許されず、
+$ac+b^2,bd+a^2$ から $C=B^2/A,D=A^2/B$ を得る。
+加算成分も単独の平方項の比較で消える。
+交換の場合は $(a\ b)(c\ d)$ との積に帰着する。
+従って(QLN6)が射影の全安定化群であり、その全てが唯一のトップを倍率まで保存する。
+これが全自己同型である。
+$N_0,N_1,N_2$ の基点集合はそれぞれ直線と二点、直線と一点、直線のみで相異なる。
+よって型をまたぐ同型はない。通常同型の存在から次数付き同型の存在への帰着により、
+以上は通常同型の完全判定でもある。
+\end{proof}
+
+検証器は \texttt{verify\_scalar\_quarter\_line\_ranktwo\_binary\_complete.py} である。
+階数一の一二次式、四独立点を持たない有限基点、他の大域的な層、独立監査・新規性調査は未完である。

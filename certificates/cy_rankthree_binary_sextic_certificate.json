@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "scope": "Full original-A classification for scalar conic pencils by binary sextics with nonzero middle catalecticant.",
+  "sextic": "Psi=sum_i binomial(6,i)*b_i*s^(6-i)*t^i",
+  "quartic_rows": [
+    "b0..b4",
+    "b1..b5",
+    "b2..b6"
+  ],
+  "regularity": "det(b_(i+j))_(0<=i,j<=3)!=0",
+  "dual_square_zero_element": "epsilon=b-c; epsilon²=0 and{epsilon,D1}=0.",
+  "quotient": "D/(epsilon)=k[a,h,d]/(ad-h²); 0->Q(-1)twist->D->Q->0.",
+  "apolar_quartic_parameters": "ker(b_(i+j))_(0<=i<=2,0<=j<=4), projected isomorphically from symmetricD2 toQ2.",
+  "basepoint_obstruction_identity": "If H3^T*y=(1,0,0,0,0), then H4*(0,y0,y1,y2)^T=0.",
+  "full_isomorphisms": "Projective binary-sextic PGL2 orbits; no genericity or squarefree assumption.",
+  "full_automorphisms": "Gm x Stab_PGL2(divisor(Psi)).",
+  "finite_comparison_bound": 120,
+  "two_root_cases": [
+    {
+      "exponent": 0,
+      "rank": 1
+    },
+    {
+      "exponent": 1,
+      "rank": 2
+    },
+    {
+      "exponent": 2,
+      "rank": 3
+    },
+    {
+      "exponent": 3,
+      "rank": 4
+    }
+  ],
+  "unique_two_root_regular_class": "s³*t³; Aut=Gm x (Gm semidirect C2).",
+  "generic_aut_witness": {
+    "roots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "projective_symmetry_count": 1
+  },
+  "octahedral_symmetry_count": 24,
+  "examples": [
+    {
+      "name": "two_triple_roots",
+      "coefficients": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "Hankel_determinant": "1",
+      "dimensions": [
+        1,
+        4,
+        6,
+        4,
+        1,
+        0
+      ],
+      "Frobenius_pairing_determinants": [
+        "-1",
+        "-1",
+        "-1"
+      ]
+    },
+    {
+      "name": "octahedral",
+      "coefficients": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0"
+      ],
+      "Hankel_determinant": "1",
+      "dimensions": [
+        1,
+        4,
+        6,
+        4,
+        1,
+        0
+      ],
+      "Frobenius_pairing_determinants": [
+        "1",
+        "-1",
+        "1"
+      ]
+    },
+    {
+      "name": "generic_roots",
+      "coefficients": [
+        "0",
+        "-24",
+        "108/5",
+        "-13",
+        "19/3",
+        "-8/3",
+        "1"
+      ],
+      "Hankel_determinant": "539/375",
+      "dimensions": [
+        1,
+        4,
+        6,
+        4,
+        1,
+        0
+      ],
+      "Frobenius_pairing_determinants": [
+        "49/81",
+        "-9604/18225",
+        "49/81"
+      ]
+    }
+  ],
+  "limitations": [
+    "Only the scalar-conic pencil subclass is classified here.",
+    "The six-root divisor need not be reduced, and reducedness alone does not imply the determinant condition.",
+    "Independent audit and novelty search pending."
+  ]
+}

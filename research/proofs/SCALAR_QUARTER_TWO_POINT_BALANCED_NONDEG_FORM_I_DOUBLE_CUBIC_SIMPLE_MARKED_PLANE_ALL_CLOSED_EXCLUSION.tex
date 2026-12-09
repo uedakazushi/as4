@@ -1,0 +1,127 @@
+\section{単純根標識射影平面族の全閉候補を排除する}
+\label{sec:double-simple-plane-all-closed}
+
+\begin{theorem}
+第一形式の二重根係数を
+\begin{equation}
+ x=r^2+2/r,\qquad y=2r+r^{-2},\qquad r\ne0,\quad t^2\ne4
+ \tag{QBDSP1}\label{eq:QBDSP1}
+\end{equation}
+とし、単純根 $h=r^{-2}$ を標識する既存の線形補助表示を使う。
+二補助二次式を課す前の三同次座標全体が与える射影平面族を考え、
+その像の閉包を係数空間と元の射影トップ空間の積の中で取る。
+この閉包内の全ての閉 $P$ 可逆・階数六の元候補は、対象 AS 代数ではない。
+両中山符号で成立する。全二重根係数の元候補がこの平面族に属する、という
+網羅性は仮定も結論もしていない。
+\end{theorem}
+
+\begin{proof}
+まず $T=t\ne0$、$\kappa=r^3\ne\pm1$、$\tau=T^2\ne4$ とする。
+単純根標識表示の十二座標は $s,f,w$ に関して同次一次であり、
+分母は $r$ と $r^3+1$ の冪だけである。
+既存表示から全十二座標を改めて作り、
+\begin{equation}
+ s=T\sigma,\qquad f=r^{-2}\varphi,\qquad w=T\omega,
+ \qquad V_j=r^{-a_j}T^{b_j}Z_j
+ \tag{QBDSP2}\label{eq:QBDSP2}
+\end{equation}
+を使う。ただし $a=(0,1,1,2,0,2,2,0,1,1,2,0)$、
+$b=(0,1,0,1,1,0,1,0,1,0,0,1)$ である。
+$r,T$ の冪を全係数で確認すると、平面の行列は
+$\mathbb Q[\kappa,\tau]$ の分数を係数とし、分母は
+$\kappa$ と $\kappa+1$ の冪だけとなる。
+特に $Z_4=\sigma,Z_5=\varphi,Z_{11}=\omega$ であるため、全係数で階数三の閉埋込みとなる。
+以下の基底環を用いる：
+\[
+ R=\mathbb Q[\kappa,\tau,
+ (\kappa\tau(\kappa^2-1)(\tau-4))^{-1}].
+\]
+
+元の大域 $N$ から交代行列 $C$ を再構成する。
+$Q_0$ を既存の最初の二次必要式、$P$ を主 Pfaffian とし、
+$\Phi_0,\Phi_2,\Phi_6$ を、最初の六添字にそれぞれ
+$(6,7),(6,9),(7,9)$ を加えた八添字 Pfaffian とする。
+これらの式を平面上に制限し、入力の五つの簡約多項式
+$\widehat Q_0,\widehat\Phi_0,\widehat\Phi_2,\widehat\Phi_6,\widehat P$ と比較する。
+途中の未証明の候補絞り込みは使わず、元の $N,C$ と全多項式係数から比較する。
+共通の平面分母を払った原式と簡約式の比は、非零有理数倍を除いて
+\begin{equation}
+ \begin{array}{c|ccccc}
+  &Q_0&\Phi_0&\Phi_2&\Phi_6&P\\\hline
+  \text{比}&\kappa^2&\kappa^2(\kappa+1)&
+  \kappa^3(\kappa+1)^2&\kappa^3(\kappa+1)^2&\kappa(\kappa+1)
+ \end{array}
+ \tag{QBDSP3}\label{eq:QBDSP3}
+\end{equation}
+である。各比の分子・分母を約分し、全係数の交差乗算と因数分解で確認する。
+重みに由来する残りの因子も $r,T,\kappa$ の冪であり、全て $R$ 上で単元である。
+従って閉値でも五つの簡約式を使える。
+$P$ 可逆候補では $\widehat P$ が可逆であり、$\widehat Q_0$ と三つの
+$\widehat\Phi$ は零である。
+
+補助二次式も、元の二式へ $h=r^{-2}$ と式 \eqref{eq:QBDSP2} を入れて作り直す。
+全体の $r,T$ の冪とパラメータ内容を除いた二同次式を $q_0,q_1$ とする。
+十七個の次数五源 $F_a$ を使う。
+その十個は $\widehat Q_0$ の全三次単項式倍、残る七個は
+$\widehat\Phi_0,\widehat\Phi_2,\widehat\Phi_6$ の一次単項式倍である。
+係数 $n_{aj}\in\mathbb Q[\kappa,\tau]$ は非零有理数内容も含める。
+次の二恒等式を全二十一単項式行で再乗算する：
+\begin{equation}
+ \begin{aligned}
+  \widehat Pq_0&=\sum_{a=1}^{17}n_{a0}F_a,\\
+  6\tau(\kappa-1)\widehat Pq_1&=\sum_{a=1}^{17}n_{a1}F_a.
+ \end{aligned}
+ \tag{QBDSP4}\label{eq:QBDSP4}
+\end{equation}
+全ての分母は $R$ の単元である。従って全閉 $P$ 可逆候補で両 $q_j$ が零となる。
+ここでは一般点での所属だけから閉値へ結論を移していない。
+
+二次曲線 pencil の行列式は、全係数で厳密に
+\begin{equation}
+ \begin{aligned}
+ -\tfrac12\kappa^4\tau^2(\kappa-1)(\kappa+1)(\tau-4)
+ &\bigl((\kappa^2-1)\lambda-\tau+4\bigr)\\[-2pt]
+ {}\cdot&\bigl(2\kappa(\kappa^2-1)\lambda-\kappa^2-\kappa\tau+6\kappa-1\bigr)\\[-2pt]
+ {}\cdot&\bigl(2\kappa(\kappa^2-1)\lambda+\kappa^2-\kappa\tau+2\kappa+1\bigr)
+ \end{aligned}
+ \tag{QBDSP5}\label{eq:QBDSP5}
+\end{equation}
+である。最後の二つの $\lambda$ 根の差は
+\begin{equation}
+ \lambda_2-\lambda_3=\frac{\kappa-1}{\kappa(\kappa+1)}\ne0
+ \tag{QBDSP6}\label{eq:QBDSP6}
+\end{equation}
+となる。従って全閉 $R$ 上で二式は比例せず、pencil に非特異な曲線がある。
+共通成分を持たないので、二式の交点は相対射影平面内の長さ四の有限平坦な完全交差である。
+三つの pencil 根のうち二つが別の係数で合流しても、この結論は保たれる。
+
+幾何学的一般点での四点は、第\ref{sec:double-simple-marked-closure}節で構成した
+単純根標識の四候補である。二式は元の補助二次式から作ったものであり、
+同節の同時対角化と四点被覆が適用できる。
+有限平坦性により、全閉交点は一般四点の閉包に属する。
+従って平面内の全閉 $P$ 可逆候補は同節の $\mathcal Z$ に入り、
+\begin{equation}
+ \dim A_4\ge37>35
+ \tag{QBDSP7}\label{eq:QBDSP7}
+\end{equation}
+となるため対象ではない。
+
+除いた閉係数も既存の全候補の定理で覆う。
+\begin{equation}
+ \begin{array}{c|c}
+ \kappa=1&xy=9,\quad x^3=y^3=27\\
+ \kappa=-1&xy=1,\quad x^3=y^3=-1
+ \end{array}
+ \tag{QBDSP8}\label{eq:QBDSP8}
+\end{equation}
+の係数曲線全体は、それぞれ三重根曲線と対称二重根曲線の既証結果で排除済みである。
+$T=0$ は第一形式全体の $t=0$ 分類を使い、この係数曲線上では三次判別式が零なので排除できる。
+また $r$ は $r^3-yr^2+xr-1=0$ を満たし、$r^{-1}=r^2-yr+x$ である。
+従って係数空間の有限な閉値へ移るときに、$r=0$ や $r=\infty$ という新しい境界は生じない。
+通常域では射影平面の像が閉であり、追加の平面極限は上記の既証係数曲線で覆われる。
+実際の正規化作用と Gaussian 共役により両中山符号を覆う。
+\end{proof}
+
+これは単純根標識の射影平面族の全閉候補を排除する結果である。
+元の二重根係数曲面全体の候補がこの平面へ入ること、残る第一形式、他の射影形式、
+独立監査・新規性確認と全 AS 四次元分類は未完了である。

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/as4-checkpoint-recovery/code/verify_scalar_quarter_two_point_balanced_nondeg_binary_one_complete.py", line 29, in <module>
+    P=conv(native['SS']);span_path=ROOT/'research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_one_span_witness.json.gz';compressed=span_path.read_bytes();span=json.loads(gzip.decompress(compressed));assert len(span['records'])==1;record=span['records'][0];assert record['character']==0
+      ^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/code/verify_scalar_quarter_two_point_balanced_nondeg_binary_one_complete.py", line 28, in conv
+    return PR.from_dict({tuple(int(e)for e in mon[:12]):s.QQ.convert(co)for mon,co in poly.items()})
+                                                                                      ^^^^^^^^^^
+AttributeError: 'flint.types.fmpq_mpoly.fmpq_mpoly' object has no attribute 'items'. Did you mean: 'terms'?

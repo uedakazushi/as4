@@ -1,0 +1,65 @@
+\subsection{四つの孤立三生成元基底上の全 Ore 拡大}
+\begin{theorem}\label{thm:moduli-ore-exceptional-four}
+Iyudu--Shkarin の T12--T15 を基底 $B$ とする $B[t;\sigma]$ の
+全通常像の被約閉包は、相異なる十四個の十五次元全 AS 成分の和である。
+基底の変数順序を $(x,y,z)$ とし $s\in k^\times$ を動かすと、一般表示は次表に尽きる。
+\[
+\begin{array}{c|c|c|c}
+ B& \sigma/s &\text{本数}& \text{一般全群}\\\hline
+ B_\rho,\quad \rho=\pm i
+ &\operatorname{diag}(1,k^2,k),\quad k\in\mu_4&2\cdot4&
+ \mathbb G_m^2\times\mu_4\\
+ D_\theta,\quad\theta^2+\theta+1=0
+ &\Theta_\theta^j,\quad j=0,1,2&2\cdot3&
+ \mathbb G_m^2\times\mu_3
+\end{array}
+\]
+有理同型商は全行で一次元、$\GL_4$ 商スタック次元は $-1$。
+第一行の $k=\pm1$ の四本は既認定の (CO) である。
+\end{theorem}
+\begin{proof}
+出版版の表 \cite[Theorem~1.7, T12--T15]{IS2020} に従い、三関係を
+\[
+\begin{aligned}
+ B_\rho:\;&x^2+y^2,\quad xy-yx+z^2,\quad zy+\rho yz,\\
+ D_\theta:\;&yx+\theta zy+\theta^2zx,\quad xy+zy+\theta^2xz,\quad yx+yz+\theta xz
+\end{aligned}
+\]
+とする。これら四基底は同表の全次数のポテンシャル複体によって三次元 AS 正則である。
+$B_\rho$ の三次トップのねじりは $\operatorname{diag}(1,-1,-\rho)$
+（分類稿 \texttt{TRIPLE31\_EIGHTH\_ORBITS} の $X_a$）である。
+三固有値が異なるので全自己同型は対角であり、倍率を $(r,v,w)$ とすると
+$r^2=v^2,\ rv=w^2$ が必要十分である。これが表の $s=r,k=w/r$ を与える。
+
+$D_\theta$ の三次トップのねじりを
+$\Theta_\theta=\left(\begin{smallmatrix}0&0&\theta\\1&0&0\\0&1&0\end{smallmatrix}\right)$
+とする。全射影自己同型は $[\Theta_\theta]$ が生成する位数三の群である。
+実際、分類稿 \texttt{SCALAR\_QUARTER\_ZERO\_COMMUTATOR\_EXCEPTIONAL\_TYPE\_E}
+の基底群の計算では、対称射影の三基点から単項性を得て、六置換と二つの倍率比を
+三次トップに比較し、この三元を得る。$\Theta_\theta^3=\theta I$ なので定数倍を選べば
+射影生成元は位数三に持ち上がる。以上が全自己同型を与え、全 $s$ で斜多項式拡大は AS 正則である。
+
+基底の三次ねじりを $\theta_B$、$\sigma=sH$ と書く。
+一文字定理の (SL1) により、四次中山の三平面上の固有値は $s$ 倍の固定定数、
+$kt$ 上では $s^{-3}$ 倍の固定定数である。従って有限個の $s$ を除き、
+全次数付き自己同型がこの二空間を保つ。基底の全群は可換だから、
+全群はそのまま $\operatorname{Aut}(B)\times\mathbb G_m$ であり、軌道次元は十四である。
+その単位連結成分の二つの重み空間は次元が三と一で、一般点の通常同型からも
+$B,kt$ を回収できる。基底上の同型は $sH$ を共役で移すが、同じ基底の群は可換である。
+異なる基底は元の分類表で非同型なので、十四源は互いに一般同型を持たず、
+それぞれ $s$ が一つのモジュライを与える。
+
+$s=2$ で十四表示すべてについて
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta)=(44,45)$ を得る。
+法 $97$ では $i\mapsto22,75$、$\theta\mapsto35,61$ の両向きで符号を照合した。
+AS 性で標数零の $\mu$ 階数は四十四に固定されるため、これらのピボットを局所化すれば
+$\Theta$ の非零小行列式も持ち上がる。よって接次元十五は先の飽和像次元と一致する。
+検証器は標数零でも体共役を除く七代表を検算できる。
+
+$(a,b,c,d)=(t,x,z,y)$ とすれば、$k=\pm1$ は (CO) の
+$\rho=\pm i,\ \kappa=k/\rho$ に文字通り一致する。
+残る $k=\pm i$ は同じ基底で異なる射影標識を持つ。(CO) の $\rho=\pm1$ は
+三次ねじりに重根を持つ別の基底であり、一般同型とならない。
+十五次元の既認定成分で同じ二次元一般群と位数四の成分群を持つものは (CO) の八本、
+位数三の成分群を持つものは従前の一覧になく、従って追加は十本である。
+\end{proof}

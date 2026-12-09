@@ -1,0 +1,8 @@
+from pathlib import Path
+import json,itertools,time
+from flint import fmpq_mpoly_ctx,fmpq_mpoly,fmpq_mat,fmpq
+st=time.monotonic();D=json.load(open('work/3576_necessary_quadric_pool.json'));J=json.load(open('research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_reflected_necessary_quadrics.json'));ctx=fmpq_mpoly_ctx.get(tuple('v'+str(j)for j in range(12))+('x','y','t'),ordering='lex');g=ctx.gens();z=ctx.constant(0);T=[[fmpq_mpoly(c,ctx)for c in row]for row in J['reflection_T']];Tv=[sum((c*g[k]for k,c in enumerate(row)if c),z)for row in T];orig=[fmpq_mpoly(s,ctx)for s in D['selected_quadrics']];ref=[q.compose(*Tv,g[13],g[12],g[14])for q in orig];assert all(q.compose(*Tv,g[13],g[12],g[14])==r for q,r in zip(ref,orig));mons=list(itertools.combinations_with_replacement(range(12),2));rows=[];ids=[]
+for i,q in enumerate(orig+ref):
+ dic=q.compose(*g[:12],ctx.constant(2),ctx.constant(3),ctx.constant(7)).to_dict();row=[dic.get(tuple(int(k==a)+int(k==b)for k in range(12))+(0,0,0),fmpq(0))for a,b in mons]
+ if fmpq_mat(rows+[row]).rank()>len(rows):rows.append(row);ids.append(i)
+R={'status':'EXACT_QQ_REFLECTION_CLOSURE_OF_FOURTEEN_NECESSARY_QUADRICS','original':D['selected_quadrics'],'reflected':[str(q)for q in ref],'selected_indices':ids,'combined_point_rank':len(ids),'selected_quadrics':[str((orig+ref)[i])for i in ids],'new_reflected_indices':[i-14 for i in ids if i>=14],'seconds':time.monotonic()-st};Path('work/3583_reflected_fourteen_pool.json').write_text(json.dumps(R,indent=2)+'\n');print({k:v for k,v in R.items()if k not in ['original','reflected','selected_quadrics']},flush=True)

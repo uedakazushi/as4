@@ -1,0 +1,43 @@
+{
+  "status": "PASS_GLOBAL_STRICT_SECOND_S_COLON_AND_SEVENTEEN_CUBICS",
+  "scope": "R=QQ[xi^+-1,eta^+-1]. Original quartic Pf ideal I. A global cubic B17 has S^2*B17 in I5 but S*B17 not in I4, uniformly at all characteristic-zero closed base points. No P inverse. No full saturation or candidate completeness claim.",
+  "input_sha256": "488aefe4891d820ac2a0d88c37029b3e46605b71ff87290837d7899b93095a57",
+  "original_kernel_descent_identities": 792,
+  "original_Pfaffians_rebuilt": 495,
+  "fresh_full_basis_ancestors": 332,
+  "fresh_zero_restriction_ancestors": 22,
+  "old_cubic_module_rank": 16,
+  "uniformly_independent_necessary_cubics": 17,
+  "new_unit_pivot_monomial": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "S_times_new_cubic_in_M4_plus_degree1_times_U3": true,
+  "S_squared_times_new_cubic_in_original_I5": true,
+  "S_times_new_cubic_not_in_original_I4": true,
+  "only_inverted_parameters": [
+    "xi",
+    "eta"
+  ],
+  "P_inverted": false,
+  "specialization": "Strictness of (I:S)_3 subset (I:S^2)_3 holds at every characteristic-zero closed point xi*eta nonzero.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Seventeen is a verified independent submodule, not the full rank of the second colon.",
+    "The original S-nonzero candidates must satisfy the new cubic, but candidate completeness and global AS4 classification remain open.",
+    "Independent audit and novelty research remain open."
+  ],
+  "seconds": 56.88174436800182
+}

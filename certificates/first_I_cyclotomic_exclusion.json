@@ -1,0 +1,33 @@
+{
+  "status": "EXACT_CYCLOTOMIC_GENERIC_ORIGINAL_AS_EXCLUSION_VIA_FIXED_G6",
+  "scope": "kappa^2+kappa+1=0, geometric generic tau, original global-kernel Punit rank6 candidates, all roots and both scalar signs",
+  "pinned_inputs": {
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_generic_original_exclusion.json": "37167631829050e5326aaa7b26cc0a8d01ab317a1000fe477486daf4714b8108",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_fifteen_necessary_quadrics.json": "5f49b4214c114ee0818528d42414e42b91f886318cc34151ea223ce5c424f55b",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_unconditional_generic_exhaustion_descent_literal.json.gz": "1a4090d012b9051d78bf493985cb0ab75761f0725b53e869a4d2281ed74f8a92",
+    "research/experiments/checkpoint_5950/5889_build_double_surface_global_split_model.py": "1797d6ba3dfd890d921c554ad755c0619cdc57fd8c136e6f430a1460b6ee77a8",
+    "research/experiments/checkpoint_5950/5894_double_surface_global_33Pf_export.py": "7c30919eb32feb7720f718f2d3aed9a242b871293cddc0268c4aad248ba23601",
+    "research/experiments/checkpoint_5950/5875_double_surface_extra_Pf_selection.json": "375c1eb10619c5998c2d6e0480bbe682f5ed6d378778c1464d170f2c43abb899",
+    "research/experiments/checkpoint_5950/5900_conditional_parameter_module.json": "6fb0aa65b8afd68e52b84f5e4c84b714ac245e9b9c58f7a48c6b3b685ed991ba",
+    "research/experiments/checkpoint_6055/6051_compact_GB_candidate_degree4.json.gz": "753e290e256f262e00e9c9bba71c7ff09206a3fde2b482483a2dacd679ae8946",
+    "research/experiments/checkpoint_6064/6063_four_quartic_membership_state.json.gz": "d21e8ef11373c9014e706fef5f7b1cb13036135064f0d0035cfad38de80670ad",
+    "certificates/first_I_cyclotomic_A0.json": "fe97ec834716d10d0bdfbc103de7f1e4464c27bea92dab466e5a56f3e47a7ed6",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_conditional_marker_exclusion.json": "36e1904630cd21661e65baf52ad83e607ef2efd067660b50dd24fe24b7110f7a",
+    "research/experiments/checkpoint_5950/5906_conditional_six_free_model.json.gz": "b0a5fbf1e5eb98a04c449116be9cce276774f2df082b3c7c58e9db35e90cb487",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_closed_flat_six_exclusion.json": "6814a41518a70de46127e60ac09e74f79fe44553681a9f07252b5da21c941365"
+  },
+  "fixed_G6_archive": "research/experiments/checkpoint_5950/5906_conditional_six_free_model.json.gz",
+  "fixed_G6_uncompressed_sha256": "57c05b4cabdf393e6b2fe4d63391d2f17e67c034d692265f7625466ee5087d65",
+  "positive_pullback_reducers_by_degree": [
+    15,
+    19,
+    1
+  ],
+  "additional_condition": "No additional A0/A1/A2 assumption; A0 is the proved cyclotomic necessity and PA1/PA2 are exact positive quadratic-ideal memberships on its kernel.",
+  "limits": [
+    "Generic tau only, no all-closed theorem.",
+    "No four-point count, reducedness, other strata or complete AS4 classification.",
+    "G41 membership is a proved dependency audited by the separate cyclotomic A0 verifier."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "status": "PASS_EXACT_QQ_ORIGINAL_PL_TAU_TARGET_COORDINATE_SLICE_DIRECT_GF_RAW_BINDING",
+  "exact_parent_QQ_export": "work/7726_actual_exact_original_PL_QQ_export_report.json",
+  "QQ_slice": {
+    "status": "PASS_LITERAL_EXACT_QQ_COORDINATE_RESTRICTION_AND_KNOWN_TAU_TARGET_MULTIPLICATION",
+    "parent_rows": 516,
+    "rows": 311,
+    "sources": 848,
+    "targets": 3,
+    "selected_polynomial_cells": 264661,
+    "target_polynomials_shifted_by_tau": 622,
+    "input_raw_sha256": "569d71c4165dd29144006988a14f83afad952e3266286c8664a71696b9764747",
+    "input_raw_bytes": 45328915,
+    "output_raw_sha256": "d60f9aad818dbcc051d3bc31e8863bd32feaf2ec3398335c8f8ed337b65d67c5",
+    "output_raw_bytes": 31727923,
+    "seconds": 0.904437,
+    "scope": "Literal selected QQ coefficients with a prefixed zero coefficient for target6000/6001 and column tau scales incremented. No factor division or module row equivalence claimed. Full original source identities are still required."
+  },
+  "GF_reduction": {
+    "status": "PASS_EXACT_QQ_TO_GF_REDUCTION_STRICT_RAW_AND_RATIONAL_DENOMINATORS",
+    "prime": 1000000007,
+    "rows": 311,
+    "sources": 848,
+    "targets": 3,
+    "input_raw_sha256": "d60f9aad818dbcc051d3bc31e8863bd32feaf2ec3398335c8f8ed337b65d67c5",
+    "input_raw_bytes": 31727923,
+    "output_raw_sha256": "96d010a68b04ba379d8d3d29c411212b894425af59f9c4f2b327e2fb23489240",
+    "output_raw_bytes": 14562012,
+    "QQ_polynomial_coefficients_reduced": 1682062,
+    "seconds": 0.648901,
+    "scope": "Literal modular reduction of exact fixed-kappa QQ polynomial matrix only. No characteristic-zero source membership."
+  },
+  "scope": "Candidate coordinate presentation only. Full original516-coordinate QQ or integer identities are required before any original L necessity."
+}

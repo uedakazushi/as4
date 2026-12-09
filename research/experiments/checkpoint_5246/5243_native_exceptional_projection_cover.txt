@@ -1,0 +1,9 @@
+PASS_FULL_NIL_RANK4_ORIGINAL_CANDIDATE_MODEL 0 geom 3 double 1 2.145883295001113
+PASS_FULL_NIL_RANK4_ORIGINAL_CANDIDATE_MODEL 1 geom 3 double 1 4.541368292000698
+PASS_FULL_NIL_RANK4_ORIGINAL_CANDIDATE_MODEL 2 geom 4 double 0 7.795063943998684
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+  File "/workspace/as4/code/first_I_resonant_Sunit_quartic_flat_model.py", line 152, in verify_exceptional_projection_coverage
+    assert (F(yy)+2*vv[6]-vv[3])/2==H
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

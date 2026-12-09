@@ -1,0 +1,41 @@
+\clearpage
+\section{一点二重軸平面ネット $D_0$ の全排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-double-axis-net-complete}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$ の目標 AS 正則代数で、
+対称射影の基点集合が有限一点、かつある支持平面での制限が
+$D_0=\langle c^2,d^2,bc\rangle$ となるものは存在しない。
+非被約基点も含めて、全旗・全グラフ係数・全特殊値についての結論である。
+\end{theorem}
+\begin{proof}
+平面を $a=0$ とすると $\dim(U\cap aV)=2$ である。
+$a^2\in U$ の場合、五つの平方旗の全持ち上げは
+定理~\ref{thm:scalar-quarter-one-point-double-axis-net-square-flags-excluded} で排除済みである。
+$a^2\notin U$ の場合、$U\cap aV=aW$ とおき、$a\notin W$ とする。
+$b,c,d$ に $a$ の倍数を加えて $W\subset\langle b,c,d\rangle$ とできる。
+これは $W$ から $V/ka$ への射影が単射なので、その二つの一次係数を消す線形写像を選べばよい。
+この変換は平面制限を変えず、残る持ち上げ係数は全グラフに含まれる。
+
+$D_0$ の安定化群は $b\mapsto Bb+Xc,c\mapsto Cc,d\mapsto Dd$、$BCD\ne0$ である。
+$c\in W$ なら $W=\langle c,rb+sd\rangle$ と書け、対角作用で
+\[
+ \langle b,c\rangle,\quad\langle c,d\rangle,\quad\langle c,b+d\rangle
+\]
+の三つに尽くされる。
+$c\notin W$ なら $W\cap\langle b,c\rangle$ は $b+kc$ の形の直線である。
+$b$ の shear でこの直線を $b$ にし、第二の基底から $b$ を引くと
+$W=\langle b,d+\lambda c\rangle$ となる。
+$c,d$ の非零倍で $\lambda=0,1$ とできるので、残る二つは
+\[
+ \langle b,d\rangle,\quad\langle b,c+d\rangle
+\]
+である。従って平方なし旗はこれら五つで網羅される。
+各場合の全グラフはそれぞれ
+定理~\ref{thm:scalar-quarter-one-point-double-axis-net-transverse-bc-excluded}、
+\ref{thm:scalar-quarter-one-point-double-axis-net-transverse-cd-excluded}、
+\ref{thm:scalar-quarter-one-point-double-axis-net-mixed-cbd-excluded}、
+\ref{thm:scalar-quarter-one-point-double-axis-net-transverse-bd-excluded}、
+\ref{thm:scalar-quarter-one-point-double-axis-net-mixed-bcd-excluded}
+で排除した。全ての可能性が尽くされたので結論を得る。
+\end{proof}
+この定理は六種類の一点平面ネットのうち第三の型 $D_0$ の排除である。
+残る $D_1,R_0,R_1$、全支持平面で制限次元四以上の場合、独立監査と全体分類は未完了である。

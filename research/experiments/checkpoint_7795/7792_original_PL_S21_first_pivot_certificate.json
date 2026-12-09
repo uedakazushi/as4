@@ -1,0 +1,37 @@
+{
+  "status": "PASS_ONE_S21_UNIT_GAUSSIAN_PIVOT_ALL_CELL_INTEGER_IDENTITIES_AND_EXPLICIT_INVERSE",
+  "input_format_version": 0,
+  "source_count_before": 848,
+  "stored_source_count_after": 847,
+  "nonzero_source_count_after": 847,
+  "targets": 3,
+  "pivot_source_key": 156,
+  "pivot_word": 2097154,
+  "known_factor_count": 21,
+  "input_raw_sha256": "c9c9873e392edc0e4b7f754383d4db4bf966fa13582ad702514aefb2e660db53",
+  "input_raw_bytes": 248352175,
+  "all_actual_input_entries": 379205,
+  "all_original_integer_cells_independently_normalized": 379205,
+  "all_actual_Gaussian_integer_cell_identities": 379761,
+  "changed_columns": 766,
+  "remaining_word_rows": 515,
+  "actual_target_coefficient_plusone_rejections": 3,
+  "target_rows": [
+    505,
+    505,
+    510
+  ],
+  "target_unknown_numerator_terms": [
+    20967,
+    24035,
+    37760
+  ],
+  "output_raw_sha256": "29d77e86d24c8dd891a58e04975467d8d7fdc764dc228cd769e5e031d9c66187",
+  "output_raw_bytes": 291818661,
+  "literal_pivot_raw_sha256": "53a61ed851b8dcc655c0d279a5666905ad31d58df9b6d8a2c417004544a066a8",
+  "literal_multipliers_raw_sha256": "aabd1455310bb613896e27f4e49654b4bcfe64eaa6db2bf06c72c2caeb136d03",
+  "inverse_formula": "old_column = residual_column + literal_multiplier * literal_pivot_column; old_pivot_column retained literally",
+  "seconds": 17.3873,
+  "scope": "Exact S21 coefficient-module equivalence for one actual source-unit pivot only. Targets are not proved zero or source members. Original AS coefficient restrictions and full classification remain separate.",
+  "independent_control_certificate": "work/7792_S21_Gaussian_independent_control_certificate.json"
+}

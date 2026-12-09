@@ -1,0 +1,9 @@
+{
+  "status": "PLANNED_NOT_IMPLEMENTED_OR_VERIFIED",
+  "motivation": "141 verified pivots; batch17 29,714,081 unknown numerator terms and peak RSS 968 MiB, near the 30M term guard. Greedy score is increasing polynomial mass.",
+  "frozen_producer": "work/7808_candidate_only_S21_batch_Gaussian.cpp",
+  "proposal": "Clone producer with the same AS4V21 output and literal operator trace. Keep known-unit source pivots only. Shortlist 12 old Markowitz candidates, at most two per source column. Select roughly 16 uniformly sampled source columns by deterministic key hash, plus all three actual targets. Simulate each shortlisted pivot on sampled columns, exactly normalize all changed cells, and compute exact unknown-numerator term deltas. Estimate whole source term delta using active source count/sample size, add actual target deltas, subtract dropped pivot terms. Compare via integer arithmetic and break ties by old score/key/word. Select the smallest predicted term growth. No matrix mutation during lookahead.",
+  "verification": "Run small independent toy and separate existing 7798 full literal replay. Any actual new batch remains CANDIDATE until every changed ZZ identity and actual output cell match. Clone 7809 driver to record the new source hash, never edit frozen permanent proof code.",
+  "resource_policy": "Do not silently raise term or memory guards. First measure actual term growth under the new selector in one short batch. Preserve current parent until full replay passes.",
+  "secondary_fallback": "Known-unit elementary source-column combinations or Bezout may reduce polynomial swell if no source unit is available. Old 208 cache is target-only and cannot be directly imported as a full source matrix."
+}

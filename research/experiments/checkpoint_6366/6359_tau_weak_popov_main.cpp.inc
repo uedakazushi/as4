@@ -1,0 +1,75 @@
+#include <map>
+#include <sstream>
+struct Entry{uint32_t key;Col col;};
+struct Lead{uint64_t row=0;slong degree=-1;Pol coefficient;};
+Lead leading(const Col&col){
+ Lead out;const Pol*chosen=nullptr;
+ for(const auto&[r,p]:col){slong d=fmpz_mpoly_degree_si(p.p,1,CTX);if(d>out.degree||(d==out.degree&&r>out.row)){out.degree=d;out.row=r;chosen=&p;}}
+ if(!chosen)return out;fmpz_t c;fmpz_init(c);
+ for(slong i=0;i<fmpz_mpoly_length(chosen->p,CTX);i++){ulong e[3];fmpz_mpoly_get_term_exp_ui(e,chosen->p,i,CTX);if(e[2])throw std::runtime_error("unused module variable");if(e[1]!=(ulong)out.degree)continue;e[1]=0;fmpz_mpoly_get_term_coeff_fmpz(c,chosen->p,i,CTX);fmpz_mpoly_set_coeff_fmpz_ui(out.coefficient.p,c,e,CTX);}
+ fmpz_clear(c);if(!nz(out.coefficient))throw std::runtime_error("zero leading coefficient");return out;
+}
+void column_reduce(Col&cur,const Col&base,const Lead&lc,const Lead&lb,Unit*u){
+ if(lc.row!=lb.row||lc.degree<lb.degree)throw std::runtime_error("invalid module reduction");
+ Pol g=gcdp(lc.coefficient,lb.coefficient),a=divexact(lc.coefficient,g),b=divexact(lb.coefficient,g);
+ if(!one(b)){if(u)u->apply(b,false);for(auto&[r,p]:cur)p=mul(p,b);}
+ Pol shift;ulong e[3]={0,(ulong)(lc.degree-lb.degree),0};fmpz_t c;fmpz_init_set_ui(c,1);fmpz_mpoly_set_coeff_fmpz_ui(shift.p,c,e,CTX);fmpz_clear(c);Pol multiplier=mul(a,shift);
+ for(const auto&[r,p]:base){Pol v=mul(multiplier,p);auto it=cur.find(r);if(it==cur.end()){fmpz_mpoly_neg(v.p,v.p,CTX);if(nz(v))cur.emplace(r,std::move(v));}else{fmpz_mpoly_sub(it->second.p,it->second.p,v.p,CTX);if(!nz(it->second))cur.erase(it);}}
+ primitive(cur,u);
+ if(!cur.empty()){Lead n=leading(cur);if(std::make_pair(n.degree,n.row)>=std::make_pair(lc.degree,lc.row))throw std::runtime_error("leading term did not decrease");}
+}
+std::string pt(const Pol&p){char*s=fmpz_mpoly_get_str_pretty(p.p,KN,CTX);std::string t(s);flint_free(s);return t;}
+std::string uj(const Unit&u){std::ostringstream f;f<<"{\"coefficient_k_numerator\":\""<<pt(u.kn)<<"\",\"coefficient_k_denominator\":\""<<pt(u.kd)<<"\",\"factor_powers\":[";for(size_t i=0;i<u.powers.size();i++)f<<(i?",":"")<<u.powers[i];f<<"]}";return f.str();}
+void snapshot(const std::string&path,const std::vector<const Entry*>&src,const std::vector<Entry>&targets){
+ std::ofstream f(path,std::ios::binary);auto w32=[&](uint32_t x){f.write((char*)&x,4);};auto w64=[&](uint64_t x){f.write((char*)&x,8);};w32(0x4153344D);w32(0);w32(src.size());w32(targets.size());
+ auto column=[&](const Entry&item){w32(item.key);w32(item.col.size());std::vector<uint64_t>rows;for(auto&[r,p]:item.col)rows.push_back(r);std::sort(rows.begin(),rows.end());fmpz_t c;fmpz_init(c);for(uint64_t r:rows){const Pol&p=item.col.at(r);w64(r);w32(fmpz_mpoly_length(p.p,CTX));for(slong i=0;i<fmpz_mpoly_length(p.p,CTX);i++){ulong e[3];fmpz_mpoly_get_term_exp_ui(e,p.p,i,CTX);if(e[2]||e[0]>UINT32_MAX||e[1]>UINT32_MAX)throw std::runtime_error("snapshot exponent overflow");fmpz_mpoly_get_term_coeff_fmpz(c,p.p,i,CTX);char*s=fmpz_get_str(nullptr,10,c);std::string text(s);flint_free(s);w32(e[0]);w32(e[1]);w32(text.size());f.write(text.data(),text.size());}}fmpz_clear(c);};
+ for(const Entry*p:src)column(*p);for(const Entry&p:targets)column(p);if(!f)throw std::runtime_error("snapshot write failed");
+}
+int main(int argc,char**argv){try{
+ if(argc<5){std::cerr<<"raw outprefix seconds surface|k2 [max_cover_power]\n";return 2;}
+ auto start=std::chrono::steady_clock::now();auto sec=[&](){return std::chrono::duration<double>(std::chrono::steady_clock::now()-start).count();};double budget=std::stod(argv[3]);std::string mode=argv[4],prefix=argv[2];bool fixed=mode=="k2";if(!fixed&&mode!="surface")throw std::runtime_error("bad coefficient mode");int maxpower=argc>5?std::stoi(argv[5]):3;if(maxpower<0||maxpower>8)throw std::runtime_error("bad cover power bound");
+ fmpz_mpoly_ctx_init(CTX,3,ORD_LEX);if(fixed)SN={"k","tau","tau-2","tau-4","2*tau-9"};for(const auto&text:SN){Pol p;if(fmpz_mpoly_set_str_pretty(p.p,text.c_str(),KN,CTX))throw std::runtime_error("factor parse failed");SF.push_back(std::move(p));}
+ std::ifstream input(argv[1],std::ios::binary);uint32_t magic=r32(input);if(magic!=0x4153344B&&magic!=0x4153344D)throw std::runtime_error("bad module magic");r32(input);uint32_t ns=r32(input),nt=r32(input);if(!ns||!nt)throw std::runtime_error("empty dimensions");std::vector<Entry>columns;std::set<uint32_t>keys;fmpz_t c;fmpz_init(c);
+ for(uint32_t j=0;j<ns+nt;j++){Entry item;item.key=r32(input);if(!keys.insert(item.key).second)throw std::runtime_error("duplicate key");uint32_t nr=r32(input);for(uint32_t q=0;q<nr;q++){uint64_t row=r64(input);uint32_t nn=r32(input);Pol p;for(uint32_t a=0;a<nn;a++){uint32_t ex=r32(input),et;if(magic==0x4153344B){if(ex>>16)throw std::runtime_error("bad packed exponent");et=ex>>8;ex&=255;}else et=r32(input);uint32_t nc=r32(input);std::string text(nc,0);input.read(text.data(),nc);if(!input||fmpz_set_str(c,text.c_str(),10))throw std::runtime_error("bad coefficient");ulong e[3]={ex,et,0};fmpz_mpoly_set_coeff_fmpz_ui(p.p,c,e,CTX);}if((uint32_t)fmpz_mpoly_length(p.p,CTX)!=nn||!nz(p)||!item.col.emplace(row,std::move(p)).second)throw std::runtime_error("duplicate or zero term/row");}columns.push_back(std::move(item));}
+ if(input.peek()!=std::char_traits<char>::eof())throw std::runtime_error("extra input");fmpz_clear(c);std::vector<Entry>targets;for(uint32_t j=ns;j<ns+nt;j++)targets.push_back(std::move(columns[j]));columns.resize(ns);
+ std::cout<<"EXACT_TAU_MODULE_LOADED "<<ns<<" sources "<<nt<<" targets seconds "<<sec()<<std::endl;
+ uint64_t reduction_limit=argc>6?std::stoull(argv[6]):UINT64_MAX;std::map<uint64_t,std::unique_ptr<Entry>>basis;std::unique_ptr<Entry>current;uint32_t next=0;uint64_t reductions=0;bool partial=false;std::string stop="ALL_SOURCE_COLUMNS_PROCESSED";
+ while(next<ns){
+  current=std::make_unique<Entry>(std::move(columns[next++]));primitive(current->col,nullptr);
+  while(!current->col.empty()){
+   if(sec()>=budget){partial=true;stop="TIME_LIMIT_SOURCE_WEAK_POPOV_PARTIAL";break;}
+   Lead lc=leading(current->col);auto it=basis.find(lc.row);if(it==basis.end()){basis[lc.row]=std::move(current);break;}
+   Lead lb=leading(it->second->col);if(lc.degree<lb.degree){std::swap(current,it->second);lc=leading(current->col);lb=leading(it->second->col);}
+   column_reduce(current->col,it->second->col,lc,lb,nullptr);reductions++;if(reductions>=reduction_limit){partial=true;stop="REDUCTION_LIMIT_SOURCE_WEAK_POPOV_PARTIAL";break;}
+   if(reductions%100==0)std::cout<<"EXACT_TAU_COLUMN_REDUCTIONS "<<reductions<<" processed "<<next<<" basis "<<basis.size()<<" seconds "<<sec()<<std::endl;
+  }
+  if(partial)break;current.reset();
+  if(next%25==0){uint64_t terms=0;slong d=0;for(auto&[r,p]:basis)for(auto&[s,q]:p->col){terms+=fmpz_mpoly_length(q.p,CTX);d=std::max(d,fmpz_mpoly_degree_si(q.p,1,CTX));}std::cout<<"EXACT_TAU_SOURCE_PROGRESS "<<next<<"/"<<ns<<" basis "<<basis.size()<<" tau_degree "<<d<<" terms "<<terms<<" seconds "<<sec()<<std::endl;if(terms>6000000){partial=true;stop="TERM_LIMIT_SOURCE_WEAK_POPOV_PARTIAL";break;}}
+ }
+ bool complete=!partial&&next==ns;for(const auto&[r,p]:basis)if(leading(p->col).row!=r)throw std::runtime_error("basis leading position mismatch");
+ auto source_denominators=INVERTED_K;std::vector<std::string>records;bool allzero=complete;
+ if(complete){
+  std::cout<<"EXACT_TAU_WEAK_POPOV_COMPLETE basis "<<basis.size()<<" reductions "<<reductions<<" seconds "<<sec()<<std::endl;
+  Pol cover;fmpz_mpoly_one(cover.p,CTX);for(size_t i=fixed?1:0;i<SF.size();i++)cover=mul(cover,SF[i]);
+  for(const Entry&target:targets){
+   bool zero=false;int selected=-1;std::string accepted;uint64_t steps=0;
+   for(int power=0;power<=maxpower;power++){
+    if(sec()>=budget){partial=true;stop="TIME_LIMIT_TARGET_REDUCTION_PARTIAL";break;}
+    Col value=target.col;Unit unit;for(int j=0;j<power;j++){for(auto&[r,p]:value)p=mul(p,cover);unit.apply(cover,false);}primitive(value,&unit);
+    while(!value.empty()){
+     if(sec()>=budget){partial=true;stop="TIME_LIMIT_TARGET_REDUCTION_PARTIAL";break;}
+     Lead lt=leading(value);auto it=basis.find(lt.row);if(it==basis.end())break;Lead lb=leading(it->second->col);if(lt.degree<lb.degree)break;
+     column_reduce(value,it->second->col,lt,lb,&unit);steps++;
+    }
+    std::cout<<"EXACT_TAU_TARGET_POWER key "<<target.key<<" power "<<power<<" zero "<<value.empty()<<" remainder_rows "<<value.size()<<" reductions "<<steps<<" seconds "<<sec()<<std::endl;
+    if(partial)break;if(value.empty()){zero=true;selected=power;accepted=uj(unit);break;}
+   }
+   allzero=allzero&&zero;std::ostringstream record;record<<"{\"target_key\":"<<target.key<<",\"zero_remainder\":"<<(zero?"true":"false")<<",\"cover_power\":"<<selected<<",\"reductions\":"<<steps<<",\"exact_unit\":"<<(zero?accepted:"null")<<"}";records.push_back(record.str());if(partial)break;
+  }
+ }
+ std::vector<const Entry*>saved;for(auto&[r,p]:basis)saved.push_back(p.get());if(current&&!current->col.empty())saved.push_back(current.get());for(uint32_t j=next;j<ns;j++)saved.push_back(&columns[j]);snapshot(prefix+"_module.bin",saved,targets);
+ std::string status=partial?"PARTIAL_EXACT_TAU_COLUMN_REDUCTION_NO_TARGET_PROOF":allzero?"PASS_EXACT_TAU_WEAK_POPOV_ALL_TARGETS_ZERO_WITH_EXPLICIT_COEFFICIENT_UNITS":"INCONCLUSIVE_EXACT_TAU_WEAK_POPOV_NONZERO_TARGETS_WITH_BOUNDED_COVER_POWERS";
+ std::ofstream report(prefix+"_report.json");report<<"{\"status\":\""<<status<<"\",\"mode\":\""<<mode<<"\",\"input_sources\":"<<ns<<",\"targets\":"<<nt<<",\"source_columns_processed\":"<<next<<",\"source_basis_count\":"<<basis.size()<<",\"all_sources_processed\":"<<(complete?"true":"false")<<",\"snapshot_sources\":"<<saved.size()<<",\"source_reductions\":"<<reductions<<",\"stop\":\""<<stop<<"\",\"all_targets_zero\":"<<(!partial&&allzero?"true":"false")<<",\"all_closed_k_coverage\":false,\"unit_factors\":[";
+ for(size_t i=0;i<SN.size();i++)report<<(i?",":"")<<"\""<<SN[i]<<"\"";report<<"],\"source_inverted_coefficient_k_polynomials\":[";size_t kk=0;for(const auto&t:source_denominators)report<<(kk++?",":"")<<"\""<<t<<"\"";report<<"],\"all_inverted_coefficient_k_polynomials\":[";kk=0;for(const auto&t:INVERTED_K)report<<(kk++?",":"")<<"\""<<t<<"\"";report<<"],\"target_reports\":[";for(size_t i=0;i<records.size();i++)report<<(i?",":"")<<records[i];report<<"],\"seconds\":"<<sec()<<"}\n";
+ std::cout<<status<<" basis "<<basis.size()<<" source_reductions "<<reductions<<" seconds "<<sec()<<std::endl;return 0;
+ }catch(const std::exception&e){std::cerr<<"ERROR "<<e.what()<<std::endl;return 1;}}

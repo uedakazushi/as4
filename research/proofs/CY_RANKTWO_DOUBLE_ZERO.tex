@@ -1,0 +1,169 @@
+\clearpage
+\section{外積階数二の二重零係数層：全正則性と全軌道}\label{sec:cy-ranktwo-double-zero}
+前節の十五係数表示のうち、$h_8=h_{14}=0$となる層を全て扱う。
+この条件は、以下で示す内在的な二つの旗の交換も含め、同型で保たれる。
+$h_8$または$h_{14}$が非零の部分への結論は含めない。
+
+\begin{theorem}\label{thm:cy-ranktwo-double-zero-regularity}
+この層が対象を与える必要十分条件は$h_7h_{11}\ne0$である。
+全対象は、七つの任意の係数
+\[
+ p=(H_0,H_1,H_2,A,B,C,D)\in k^7
+\]
+を用いて、次の正規表示を持つ。
+\begin{align*}
+ [a,b]&=[a,c]=[b,d]=0,\\
+ c^2-d^2+H_0a^2+2H_1ab+H_2b^2&=0,\\
+ bc+cb+2Bac+Aa^2&=0,\\
+ ad+da+2Dbd+Cb^2&=0.
+\end{align*}
+ここで全係数値を許す。この代数はCalabi--Yauな四次元AS正則代数であり、
+$e=c+d,f=c-d$と置けば$a^ib^je^kf^\ell$がPBW基底である。
+\end{theorem}
+\begin{proof}
+必要性は前節の$\Delta_L=-h_7^2,\Delta_R=-h_{11}^2$から従う。
+十分性のため、まず$c\mapsto c+ua+vb,d\mapsto d+xa+yb$を施す。
+混合トップの三係数は
+\[
+ (q_1,q_2,q_3)\longmapsto
+ (Pq_1+vPq_2-xPq_3,Pq_2,Pq_3)
+\]
+となり、対応する四係数は
+\[
+ h_4'=h_4+h_5v+h_7u,\quad h_6'=h_6+2h_7v,\quad
+ h_9'=h_9+2h_{11}x,\quad h_{10}'=h_{10}+h_{11}y+h_{13}x.
+\]
+従って四つを零にする$(u,v,x,y)$は一意に存在する。
+その線型部分の行列式は$4h_7^2h_{11}^2$である。
+次に$c,d$の倍率とトップの共通倍率により$h_7=h_{11}=1$とでき、
+残る七係数を上のように名付ける。
+
+$H=H_0a^2+2H_1ab+H_2b^2$と置く。
+変数順序$f>e>b>a$の次数付き辞書式順序に対し、六つの書換えは
+\begin{align*}
+ ba&\longmapsto ab,\\
+ ea&\longmapsto (a+Db)f-Db\,e-Cb^2,\\
+ fa&\longmapsto (a+Db)e-Db\,f+Cb^2,\\
+ eb&\longmapsto -Ba\,e-(b+Ba)f-Aa^2,\\
+ fb&\longmapsto -(b+Ba)e-Ba\,f-Aa^2,\\
+ fe&\longmapsto -ef-2H
+\end{align*}
+となる。全右辺は先頭語より小さい。
+重なりは$eba,fba,fea,feb$の四つだけであり、
+厳密検証は七係数の多項式環上で四つの差が全て零へ還元されることを確認する。
+従って全係数でPBW性、Hilbert級数$(1-t)^{-4}$、Koszul性を得る。
+
+巡回トップは前節の混合表示をそのまま用いる。
+六関係は独立で、中央flatteningは階数6を持つ。
+左外側flatteningには列$6,7,10,26$に行列式$-1$の小行列がある
+（列は辞書式の零始まり添字）。右側も巡回性から階数4である。
+Koszul双対のHilbert級数は$(1+t)^4$で、これらの非退化対合によりFrobeniusとなる。
+従ってAS正則性と、固定した規約で$\nu=I$を得る。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-ranktwo-double-zero-orbits}
+上の七係数表示の全同型は、次の変換が生成する軌道と一致する。
+$\alpha,\beta\in k^\times,\epsilon\in\{1,-1\}$に対して
+\begin{align*}
+ T_{\alpha,\beta,\epsilon}(p)=
+ (&\alpha^2H_0,\alpha\beta H_1,\beta^2H_2,
+   \alpha^2\beta^{-1}A,\alpha\beta^{-1}B,\\
+  &\epsilon\beta^2\alpha^{-1}C,\beta\alpha^{-1}D),\\
+ S(p)=(&-H_2,-H_1,-H_0,C,D,A,B).
+\end{align*}
+$S^2=1$であり、係数上では
+\[
+ S T_{\alpha,\beta,\epsilon} S
+   =T_{\epsilon\beta,\epsilon\alpha,\epsilon}
+\]
+となる。従って全同型判定では$T_{\alpha,\beta,\epsilon}S^j$、$j=0,1$だけを調べればよい。
+全次数付き自己同型は、これらの係数固定条件を満たす実際の行列
+\[
+ \kappa\operatorname{diag}(\alpha,\beta,1,\epsilon)\,P_S^j,
+ \qquad\kappa\in k^\times,
+\]
+で尽くされる。$P_S$は$a\leftrightarrow b,c\leftrightarrow d$の交換行列である。
+全層でスカラー拡大が直積へ分裂するとは主張しない。
+\end{theorem}
+\begin{proof}
+$W=\Span(a\wedge b,a\wedge c,b\wedge d)$の元を
+$z_0a\wedge b+z_1a\wedge c+z_2b\wedge d$と書くと、
+分解可能条件は$z_1z_2=0$である。
+従って$W$内の二つの内在的な直線族から、順序を除いて二つの旗
+\[
+ ka\subset\Span(a,b,c),\qquad kb\subset\Span(a,b,d)
+\]
+が復元される。
+二つを保つ全行列は
+\[
+ \begin{pmatrix}
+ r&0&u&x\\0&s&v&y\\0&0&t&0\\0&0&0&z
+ \end{pmatrix},\qquad rstz\ne0,
+\]
+であり、交換する場合はこれに$P_S$を合成する。
+
+正則部分では$U=\pi_S(R)$のうち
+$\operatorname{Sym}^2\Span(a,b,c)$に入るものは$q_2$の直線だけであり、
+$\operatorname{Sym}^2\Span(a,b,d)$に入るものは$q_3$の直線だけである。
+$q_1$の$c^2,d^2$係数と$q_3$の$ad$、$q_2$の$bc$係数が非零であることから直接従う。
+従ってこの二つの直線における$c^2,d^2$係数の消滅、すなわち$h_8=h_{14}=0$は同型不変である。
+
+二つの正規表示間では、前証明の一意な四係数ゲージにより$u=v=x=y=0$となる。
+$q_1$の$c^2,d^2$係数を比較すると$z^2=t^2$、従って$z=\epsilon t$である。
+全体倍率$t$を除いて$\alpha=r/t,\beta=s/t$と置くと、残る係数作用が表示した$T$となる。
+交換行列から$S$の式を得る。逆に、全ての表示行列は関係空間を一致させるので十分でもある。
+係数上の共役式は直接計算で成立する。
+実際の行列の共役では追加の共通スカラー$\epsilon$が現れるため、
+自己同型群を無条件に直積と呼ぶことは避け、全行列をそのまま記述する。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-ranktwo-double-zero-finite-charts}
+七座標の支持を$S$による交換で割ると72型である。
+空支持は一点、一座標支持は四点、支持$\{B,D\}$は
+$(B,D)=(1,t)$、$t\in k^\times$で一意に表される。
+残る66支持型では、二つの重みが独立な非零座標を1に正規化でき、
+全同型判定は高々16候補の比較で終わる。
+全自己同型群の次元は、支持重みの階数$r$に対して$3-r$である。
+\end{proposition}
+\begin{proof}
+二次元トーラスの重みは、座標の順に
+\[
+ (2,0),(1,1),(0,2),(2,-1),(1,-1),(-1,2),(-1,1)
+\]
+である。相異なる二つが従属するのは$B,D$だけであり、
+他の二つの行列式の絶対値は高々4である。
+独立な二係数を1にする単項式方程式は解を持ち、残る有限核の位数はその行列式の絶対値である。
+さらに$\epsilon$と$S^j$の四候補を含めれば、高々16候補となる。
+$\{B,D\}$では積$BD$が全作用で不変である。
+全支持の列挙と各有限核の位数は厳密証明書に記録する。
+トーラス安定化群の次元$2-r$に全体スカラーの一次元を加えれば最後の式を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-ranktwo-double-zero-full-support}
+全七係数が非零の部分は$A=B=1$と一意に正規化できる。
+$(u,v,w,z,t)=(H_0,H_1,H_2,C,D)\in(k^\times)^5$に残る同型は、
+次の二つの可換な対合が生成する四元群によるものである。
+\[
+ (u,v,w,z,t)\longmapsto(u,v,w,-z,t),
+\]
+\[
+ (u,v,w,z,t)\longmapsto
+ \left(-\frac{wt^2}{z^2},-\frac{vt^3}{z^2},
+       -\frac{ut^4}{z^2},\frac{t^3}{z},t\right).
+\]
+全次数付き自己同型群は一般に$\Gm$であり、ちょうど
+\[
+ z^2=-t^3,\qquad w=ut
+\]
+のとき$\Gm\times C_2$となる。
+\end{corollary}
+\begin{proof}
+$A,B$の重みの行列式は$-1$であるから正規化後のトーラス核は自明である。
+$S$を施した後に$\alpha=t/z,\beta=t^2/z$で再正規化すると第二式を得る。
+第一対合は固定点を持たない。第二対合が固定するには、非零の$v$から$z^2=-t^3$、
+非零の$z$から$z^2=t^3$が必要となるので、やはり固定点を持たない。
+二つの積の固定条件は表示した二式にちょうど一致する。
+その場合、対応する生成元行列の二乗は共通の非零スカラー行列である。
+代数閉体上でその平方根により行列を再スケールすれば位数2の持ち上げを得るので、
+この部分の自己同型群は表示した直積である。
+\end{proof}

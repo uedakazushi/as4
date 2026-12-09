@@ -1,0 +1,39 @@
+{
+  "status": "PASS_FIRST_FORM_GEOMETRICALLY_INTEGRAL_CONSTRUCTED_DEGREE12_COMPONENT",
+  "input_sha256": "b039e51b2acfae6a4f3170c5fd8c6625a96573c9d21cae819dc6187dc589e5b1",
+  "computation_status": "passed",
+  "audit_status": "pending",
+  "novelty_status": "search_performed_priority_unconfirmed",
+  "specialization_original_two_quadrics_exact": true,
+  "triangular_ideal_equivalence_over_K_y": true,
+  "discriminant_identity_exact": true,
+  "valuations": [
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "valuation_parities": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "line_function_field_degree": 4,
+  "line_field_description": "K(y)(sqrt((y+1)*(3*y-5)),sqrt((7-y)/(3*y-5)))",
+  "geometric_integrality_argument": "Finite etale rank4 model over a nonempty open of regular (h,y,t)-base containing (1,0,0); every connected component surjects onto base. Restriction to h1,t0 has integral generic fiber, so one component, hence integral. Applies after any algebraically closed char0 base change. Cubic base field degree3 and h-recovery give degree12 irreducible constructed component.",
+  "limitations": [
+    "No exclusion of other candidate components.",
+    "No claim of AS regularity at all closed parameters.",
+    "Independent audit and novelty remain open."
+  ],
+  "seconds": 0.004583968984661624
+}

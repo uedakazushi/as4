@@ -1,0 +1,148 @@
+\clearpage
+\section{平方・分裂追加型の上行交差交換子}
+\label{sec:cy-one-commutator-square-split-cross-top}
+引き続き$U=U_0+k(a^2+cd)$を扱う。
+本節の範囲は、唯一の実交換子が
+\[
+ b=s[a,b]+u[a,c]+v[a,d]+t[c,d],\qquad
+ s\ne0,\quad(u,v)\ne(0,0)
+\tag{CT1}
+\]
+である場合、すなわち交差係数行列の下行が零で、$ab$成分が非零の場合である。
+
+\begin{theorem}\label{thm:cy-square-split-cross-top-complete}
+本節の全AS正則代数は、一つの族$C_\theta$, $\theta\ne0$に分類される。
+全同型条件は$\theta\sim-\theta$であり、全次数付き自己同型群はスカラー群$\mathbb G_m$である。
+標準表示は、全混合係数行列$B$に
+\[
+ x_9=x_5=\frac14,\quad x_{10}=x_{11}=1,\quad
+ x_4=x_8=\theta,\quad x_7=-\theta,\quad\gamma=\frac18
+\tag{CT2}
+\]
+を代入し、他の$x_i$を零とすることで与えられる。
+六関係は
+\[
+ \frac14[a,b]+[a,c]+[a,d]=0,\qquad
+ a^2+cd+\frac12[c,d]=0,\qquad
+ U_0+KB_0^{\mathsf T}A_0^{-1}=0.
+\tag{CT3}
+\]
+全ての$\theta\ne0$でKoszul、AS正則かつCYである。
+$\theta=0$では$\dim A_3=21$となり、正則性から除外される。
+\end{theorem}
+
+\paragraph{Schur条件による全帰着}
+全$B$で$x_9=s,x_{10}=u,x_{11}=v,x_{12}=x_{13}=0,x_{14}=t$とする。
+$B_0$の$ab$列は零で、$cd$列は$(-u,v,0,0)^{\mathsf T}$である。
+従ってSchur補行列は
+\[
+ D_{ab,*}=\gamma e_{cd}^{\mathsf T},\qquad D_{cd,cd}=0.
+\]
+$s\ne0$より、条件$D=b^{\mathsf T}\ell+\ell^{\mathsf T}b$の$ab$行は
+$\ell=(\gamma/s)e_{cd}^{\mathsf T}$を強制する。
+特に$\gamma t=0$であり、交差部分では
+$H^{\mathsf T}J_4H=(1/16-\gamma/2)J_4$となる。
+
+$\gamma=0$は不可能である。
+もし$t\ne0$なら$t=1$へ規格化したこの交差方程式は、
+定理\ref{thm:cy-square-split-transverse-complete}で計算した単位イデアルとなる。
+$t=0$なら前節の非等方線形化が適用でき、
+$H$は(SN2)の三係数形である。このとき
+\[
+ D_{cd,\mathrm{cross}}=(2uq,2vq,2ur,2vr).
+\]
+これが零なので$q=r=0$となり、(SN3)の$\delta=1/16$と矛盾する。
+よって$\gamma\ne0$、$t=0$である。
+
+$\delta\ne0$の場合、同じ線形化を用いる。
+$D_{cd,\mathrm{cross}}=(\gamma/s)(u,v,0,0)$より
+\[
+ q=\frac\gamma{2s},\qquad r=0.
+\]
+(SN3)へ代入すると$\gamma^2=s^2/4$となる。
+従って$\gamma=\varepsilon s/2$, $q=\varepsilon/4$, $\varepsilon=\pm1$で、$p$は任意である。
+対角群と第二ブロックの交換により$(u,v)=(1,0)$または$(1,1)$へ移せる。
+二位置・二符号の全四枝について、三次全関係行列の$\mathbb Q(s,p)$上の階数は43となる。
+全行列は$s,p$の多項式なので、全特殊値で$\dim A_3\ge21$となり、全排除される。
+
+残る$\delta=0$では$\gamma=1/8$である。
+定理\ref{thm:cy-square-split-isotropic-complete}の像の議論より、$H_a$または$H_b$へ移せる。
+この変換は交差係数の下行が零である条件を保つ。
+$H_a$では$D_{cd,\mathrm{cross}}=0$となり、$(u,v)\ne(0,0)$に反する。
+$H_b(A,B,C)$では
+\[
+ D_{cd,\mathrm{cross}}=(2su,2sv,2Av+2Bu,2Bv+2Cu).
+\]
+従って$s=\pm1/4$、$Av+Bu=Bv+Cu=0$となる。
+ここでも$(u,v)=(1,0),(1,1)$の二位置へ移せる。
+前者では$(A,B,C)=(\theta,0,0)$となり、両符号で全四次行列の
+$\mathbb Q(\theta)$上の階数は219、従って全値で$\dim A_4\ge37$となる。
+後者では$(A,B,C)=(\theta,-\theta,\theta)$となる。
+これが(CT2)とその$s=-1/4$版であり、残る全候補である。
+
+\paragraph{全同型と自己同型}
+$s=1/4$, $u=v=1$、像$E=bL_2$を保つ全変換を解く。
+第一ブロックは対角でなければならず、第二ブロックは$s$を保つため対角である。
+交差係数の規格化より
+\[
+ P=\operatorname{diag}(r,\varepsilon r),\qquad Q=\varepsilon rI,
+ \qquad\varepsilon=\pm1.
+\]
+この作用は$\theta\mapsto\varepsilon\theta$となる。
+$\theta\ne0$の自己同型では$\varepsilon=1$なので、スカラーだけが残る。
+符号同一視を与える行列は
+\[
+ G_1=\operatorname{diag}(1,-1,-1,-1).
+\]
+また
+\[
+ G_2=\operatorname{diag}\left(
+ \begin{pmatrix}1&0\\0&-1\end{pmatrix},
+ \begin{pmatrix}0&1\\1&0\end{pmatrix}\right)
+\]
+は$s=1/4$と$s=-1/4$の候補を、$\theta$を変えずに結ぶ。
+両行列の全トップ上の保存性を検証した。
+全$U_0,U$安定化群から導いた条件なので、これ以外の同型はない。
+
+\paragraph{十三イデアルによる全次数の正則性}
+双対代数$E=A^!$の一次元生成元を$a,b,c,d$と書き、
+\[
+ u=b-d/4,\qquad v=c+d,\qquad w=b-c/4
+\]
+とする。ここでこの段落の$u,v$は、既に規格化した交換子係数とは別の双対一次形式である。
+$\mathbb Q[\theta,\theta^{-1}]$上で双対の次元は$(1,4,6,4,1,0)$となり、
+三つの相補次数の積対の行列式は
+\[
+ -1/4,\qquad-1/16,\qquad-1/4
+\]
+となる。全行簡約のpivotは非零有理定数と$\theta$の積・商だけであり、
+この計算は全ての$\theta\ne0$に一様である。
+
+一次形式の集合$S$から生成される右イデアルを$I_S$と書く。
+次の十三イデアルを取る。
+\[
+ 0,\ I_a,I_u,I_v,I_w,I_b,\ I_{ab},I_{ac},I_{bc},
+ I_{abc},I_{acd},I_{bcd},E_+.
+\]
+各非零イデアル$I=J+xE$について、右colon$(J:x)$は次の通りである。
+\[
+\begin{array}{c|c|c|c}
+ I&J&x&(J:x)\\\hline
+ I_a&0&a&I_u\\ I_u&0&u&I_v\\ I_v&0&v&I_w\\ I_w&0&w&I_a\\ I_b&0&b&I_b\\
+ I_{ab}&I_a&b&I_{ab}\\ I_{ac}&I_a&c&I_{ac}\\ I_{bc}&I_b&c&I_{ac}\\
+ I_{abc}&I_{ab}&c&I_{acd}\\ I_{acd}&I_{ac}&d&I_{bcd}\\
+ I_{bcd}&I_{bc}&d&I_{bcd}\\ E_+&I_{abc}&d&E_+
+\end{array}
+\]
+検証器は全次数の各イデアル次元と$x(J:x)_1\subset J_2$を確認する。
+次元恒等式により包含が全colonの等式となる。
+従って補題\ref{lem:finite-right-koszul-filtration}により$E$はKoszulである。
+双対性と上記のFrobenius積対から$A$はAS正則で、Hilbert級数は$(1-t)^{-4}$となる。
+全トップの巡回性によりCY性も従う。
+一方、$\theta=0$では三次行列の階数が43で、$\dim A_3=21$となる。
+これで唯一の除外値も含め正則性の必要十分条件を得た。
+
+\texttt{verify\_cy\_one\_commutator\_square\_split\_cross\_top.py}は、
+全Schur帰着、六排除枝、零パラメータ、二つの同型行列、
+全域の双対商と十三イデアルのcolonを検証する。
+交差下行が零の全範囲は系\ref{cor:cy-square-split-cross-top-full-complete}にまとめる。

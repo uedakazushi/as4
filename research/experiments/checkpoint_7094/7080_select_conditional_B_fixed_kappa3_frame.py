@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('work/7070_select_direct_root_fixed_kappa3_frame.py').read_text().replace('7067_direct_root_fixed_kappa3_unit_prefix_residual.bin.gz','7079_conditional_B_fixed_kappa3_unit_prefix_residual.bin.gz').replace('7070_direct_root_fixed_kappa3_actual_frame','7080_conditional_B_fixed_kappa3_actual_frame').replace('Actual original PL root after817 verified k/tau unit operations, then172 six-factor pivots. NO original L3 or flat6 assumed. No later bivariate row/source completion stages used.','Actual original conditional nine-dimensional PB source after310 six-factor pivots. ORIGINAL L3 ASSUMED, no flat6 assumed. Targets are actual P*Bj, not extra vanishing sources.')
+exec(compile(s,__file__,'exec'))

@@ -1,0 +1,39 @@
+IMPROVED 378_R0_cd_universal 3 4*(-v*y + w*x)
+IMPROVED 379_R0_free_bc 1 1
+IMPROVED 379_R0_free_bcd 1 1
+IMPROVED 379_R0_free_bd 1 1
+IMPROVED 379_R0_free_cdb 1 4
+IMPROVED 379_R0_free_generic 1 2
+IMPROVED 382_R0_cd_boundary_B0 5 2*v*x
+IMPROVED 382_R0_cd_boundary_uv 3 4
+IMPROVED 382_R0_cd_boundary_ux 3 2
+IMPROVED 382_R0_cd_boundary_w 3 4
+IMPROVED 382_R0_cd_boundary_y0 3 2
+IMPROVED 382_R0_cd_boundary_y1 3 2
+IMPROVED 384_R0_cd_B0_v0 5 4
+IMPROVED 384_R0_cd_B0_vx0 5 4
+IMPROVED 384_R0_cd_B0_x0 5 2
+IMPROVED 386_R0_free_bc_A 3 4*p
+IMPROVED 386_R0_free_bc_B 3 4*q
+IMPROVED 386_R0_free_bcd_A 3 4*(p - r)
+IMPROVED 386_R0_free_bcd_B 3 4*q*(p - r)
+IMPROVED 386_R0_free_bd_A 3 4*q*r
+IMPROVED 386_R0_free_bd_B 3 4*q
+IMPROVED 386_R0_free_cdb_A 3 4*(q - r)
+IMPROVED 386_R0_free_cdb_B 3 4*p*(q - r)
+IMPROVED 386_R0_free_generic_A 3 2*(k**2*p + p - r)
+IMPROVED 386_R0_free_generic_B 3 4*(k*p - q)*(k**2*p + p - r)
+IMPROVED 387_R0_free_bc_A_p0 3 2
+IMPROVED 387_R0_free_bc_B_q0 3 4
+IMPROVED 387_R0_free_bcd_A_pr 3 4
+IMPROVED 387_R0_free_bcd_B_pr 3 4
+IMPROVED 387_R0_free_bcd_B_q0 3 4
+IMPROVED 387_R0_free_bd_A_q0 3 4
+IMPROVED 387_R0_free_bd_A_r0 3 2
+IMPROVED 387_R0_free_bd_B_q0 3 4
+IMPROVED 387_R0_free_cdb_A_qr 3 2
+IMPROVED 387_R0_free_cdb_B_p0 3 4
+IMPROVED 387_R0_free_cdb_B_qr 3 4
+IMPROVED 387_R0_free_generic_A_L2 3 4
+IMPROVED 387_R0_free_generic_B_L1 3 4
+IMPROVED 387_R0_free_generic_B_L2 3 4

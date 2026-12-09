@@ -1,0 +1,144 @@
+\section{Jordan22の三最高重み型の全同型分類}\label{sec:quadruple22-three-orbits}
+前節の四型のうち、$\lambda=1$のJordan型・対称型、および$\lambda=-1$の四乗根型を分類する。
+$c_j$は前節の26語の係数であり、以下で記さない係数は零とする。
+
+\begin{theorem}\label{thm:quadruple22-three-orbits}
+\textup{(J)} $\lambda=1$で最高重みの関係が$x_0^2+x_0x_2-x_2x_0$となる部分の全同型類は$k^2$である。
+$(A,B)\in k^2$に対する一意な代表は
+\[
+ c_1=-AB/2,\quad c_2=B,\quad c_3=c_5=c_{16}=1,\quad
+ c_6=c_{12}=A,\quad c_9=c_{13}=-1,\quad c_{14}=-AB.
+\]
+全自己同型群は$\mathbb G_m\times\mathbb G_a^2$である。
+
+\textup{(Q)} $\lambda=-1$の全同型類は$k^3\sqcup(k\times k^*)$である。
+共通の係数表示を
+\[
+ c_7=iab,\quad c_8=b,\quad c_{10}=-b,\quad c_{12}=a,\quad
+ c_{13}=-i,\quad c_{14}=d,\quad c_{15}=t,\quad c_{16}=1
+\]
+とすると、一意な正規形は
+\[
+ \begin{array}{c|c|c}
+ &\text{パラメータ}&\operatorname{Aut}_{\mathrm{gr}}\\\hline
+ Q_0&t=0,\ (a,b,d)\in k^3&\mathbb G_m^2\times\mathbb G_a^2\\
+ Q_1&t\ne0,\ b=-a-it,\ d=0&\mathbb G_m^2\times\mathbb G_a
+ \end{array}
+\]
+である。表示パラメータの異なる代表は同型でない。
+
+\textup{(S)} $\lambda=1$で最高重みが$x_0x_2+x_2x_0$となる部分では
+\[
+ c_0=X,\quad c_7=XY+ab,\quad c_8=b,\quad c_{10}=-b,\quad
+ c_{12}=a,\quad c_{13}=c_{16}=1,\quad c_{14}=d,\quad c_{15}=t,\quad c_{24}=Y
+\]
+とする。全同型類は次の五つの互いに素な場合で尽くされる。
+\[
+\begin{array}{c|c|c}
+ &\text{条件と自由パラメータ}&\text{残る同一視}\\\hline
+ S_1&t\ne0,\ X=1,\ Y=t^2,\ a=b=d=0&\text{なし}\\
+ S_2&t\ne0,\ X=1,\ Y=0,\ a=t,\ b=d=0&\text{なし}\\
+ S_3&t\ne0,\ X=Y=d=0,\ b=t-a&a\sim t-a\\
+ S_4&t=0,\ X=1,\ Y=b=0,\ (a,d)\in k^2&\text{なし}\\
+ S_5&t=X=Y=0,\ (a,b,d)\in k^3&(a,b,d)\sim(b,a,-d)
+\end{array}
+\]
+従って同型類の集合は
+$2k^*\sqcup(k^*\times k)\sqcup k^2\sqcup(k^3/C_2)$である。
+$S_3$の二番目の座標は$a(t-a)$を取れる。
+
+$U,W$の順に基底を並べ、
+\[
+ C(P,Q)=\begin{pmatrix}P&Q\\0&P\end{pmatrix},\qquad
+ S=C\left(\begin{pmatrix}0&1\\1&0\end{pmatrix},0\right)
+\]
+と書く。対称型の全自己同型は、$\rho,r\in k^*$、$p,h\in k$について次の行列を全て取ったものである。
+\begin{align*}
+ &\rho C\bigl(\operatorname{diag}(1,r),\operatorname{diag}(p,h)\bigr),
+ &&X/r^2=X,\quad Yr^2=Y,\quad t(h/r-p)=0;\\
+ &\rho C\bigl(\operatorname{diag}(1,r),\operatorname{diag}(p,h)\bigr)S,
+ &&a=b,\quad Y/r^2=X,\quad Xr^2=Y,\quad t(h/r-p)=d.
+\end{align*}
+これは全特殊値を含む具体的な行列群の表示であり、群演算は行列積である。
+\end{theorem}
+
+\begin{proof}
+$N$の全中心化群は$C(P,Q)$、$P\in\operatorname{GL}_2,Q\in\operatorname{Mat}_2$である。
+最高重みを固定すると、$P$は$U$の二次関係の合同安定化群に属する。
+Jordan型では$P=\rho\left(\begin{smallmatrix}1&r\\0&1\end{smallmatrix}\right)$、
+四乗根型では対角行列のみ、対称型では対角行列または反対角行列となる。
+四乗根型で基底交換は$i$を$-i$へ移すが、固定した代表の安定化群には入らない。
+全体のスカラー$\rho$を分離して以下の計算を行う。
+
+Jordan型の固定六次minorは$-9$である。
+Schur補行列を定数pivotで消去すると、残る条件に$-8c_{22}^2=0$が現れる。
+$c_{22}=0$を入れると、残りの自由係数は$c_0,c_2,c_4,c_6,c_8$だけとなる。
+$P=\left(\begin{smallmatrix}1&r\\0&1\end{smallmatrix}\right)$、
+$Q=\left(\begin{smallmatrix}p&q\\z&h\end{smallmatrix}\right)$の作用は
+\begin{align*}
+ c_0'&=c_0+2c_4r^2-2c_4r+2c_6r^2+2c_6r+4pr-4q,\\
+ c_2'&=c_2,\\
+ c_4'&=-c_4r+c_4-c_6r+h-p-rz+z,\\
+ c_6'&=c_4r+c_6r+c_6-h+p+rz+z,\\
+ c_8'&=c_8+z.
+\end{align*}
+従って$B=c_2$と$A=c_4+c_6-2c_8$は不変である。
+$r=0,z=-c_8,h=p-c_4+c_8,q=c_0/4$で$c_0=c_4=c_8=0$とでき、定理の代表を得る。
+その安定化群は、$r,p\in k$について
+\[
+ P=\begin{pmatrix}1&r\\0&1\end{pmatrix},\qquad
+ Q=\begin{pmatrix}p&pr+A(r^2+r)/2\\0&p+Ar\end{pmatrix}
+\]
+である。行列積は$(r,p)+(r',p')$に一致するので、スカラーを戻して表示した群となる。
+
+四乗根型のSchur条件は六自由係数$c_6,c_8,c_{12},c_{14},c_{15},c_{22}$と
+\[
+ c_{15}(c_{12}+ic_{15}+c_8)=0
+\]
+へ同値に帰着する。
+$P=\operatorname{diag}(1,r)$、$Q=\left(\begin{smallmatrix}p&q\\z&h\end{smallmatrix}\right)$で、
+トップを$r^2$で割って正規化すると$c_{12},c_8,c_{15}$は不変で、
+\[
+ c_6'=\frac{c_6+(1-i)q}{r},\qquad c_{22}'=rc_{22}-(1+i)z
+\]
+となる。$q=-(1+i)c_6/2,z=(1-i)rc_{22}/2$で両係数を零にした後は
+\[
+ c_{14}'=c_{14}+2ic_6c_{22}+2c_{15}(h/r-p).
+\]
+これにより$t=0$なら$d$が残り、$t\ne0$なら$d=0$へ移せる。
+正規形間では$q=z=0$が必要で、$t\ne0$ならさらに$h=pr$が必要である。
+残る対角スカラーと対応する二つまたは一つの単冪移動は可換なので、表の群となる。
+
+対称型も固定六次minorは$-1$で、全Schur条件は
+\[
+ c_{12}c_{24}=0,\qquad c_0c_8=0,\qquad
+ c_0c_{24}+c_{15}(c_{12}+c_8-c_{15})=0
+\]
+および八自由係数$c_0,c_{12},c_{14},c_{15},c_{22},c_{24},c_6,c_8$へ同値に帰着する。
+同じ$P,Q$の作用では
+\[
+ c_6'=\frac{c_6-2q}{r},\qquad c_{22}'=rc_{22}-2z,
+ \qquad c_{14}'=c_{14}+2c_{15}(h/r-p).
+\]
+よって$c_6=c_{22}=0$とできる。その後の作用は
+\[
+ (a,b,t,X,Y,d)\longmapsto
+ (a,b,t,X/r^2,Yr^2,d+2t(h/r-p)),
+\]
+および基底交換
+\[
+ (a,b,t,X,Y,d)\longmapsto(b,a,t,Y,X,-d)
+\]
+だけである。正則性の全条件は$aY=Xb=0$、$XY+t(a+b-t)=0$となる。
+
+$t\ne0$なら$d=0$とする。$X,Y$が共に非零なら$a=b=0,XY=t^2$で$S_1$となる。
+一方だけが非零なら交換を使って$X=1,Y=0$とでき、$a=t,b=0$で$S_2$となる。
+共に零なら$a+b=t$で、残る交換が$S_3$の同一視を与える。
+$t=0$なら$XY=0$であり、一方だけが非零なら同様に$S_4$、共に零なら$S_5$である。
+上記作用を使い尽くしているので、表の条件は同型の必要十分条件である。
+同じ作用で各代表を固定する条件をそのまま行列に戻すと、記した全自己同型群を得る。
+
+全Schur消去、正規形、中心化群の作用は全256係数で厳密に検証した。
+定理\ref{thm:quadruple22-regularity}により各表示は実際に正則であり、
+標準的なねじり解除と復元は組の同型を保つので、元のJordan22対象にもこの全分類が適用される。
+\end{proof}

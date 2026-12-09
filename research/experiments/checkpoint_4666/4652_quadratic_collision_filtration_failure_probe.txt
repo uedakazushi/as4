@@ -1,0 +1,20 @@
+CRITICAL_QUADRATIC_ALL_ORIGINAL_BORDER_PF_PUNIT_PASS 3.102263070002664
+NIL_POINT_CONTRACTION_RANK 3 LEFTANN 3
+Traceback (most recent call last):
+  File "/workspace/as4/work/4652_quadratic_collision_filtration_failure_probe.py", line 7, in <module>
+    try:point_quadratic(F,R,chart);print('POINT_QUADRATIC_OK',chart,flush=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "probe_point_quadratic", line 43, in point_quadratic
+  File "/workspace/as4/code/exact_gaussian_multivariate_function.py", line 133, in __call__
+    assert value.F is self
+           ^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "/workspace/as4/work/4652_quadratic_collision_filtration_failure_probe.py", line 7, in <module>
+    try:point_quadratic(F,R,chart);print('POINT_QUADRATIC_OK',chart,flush=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "probe_point_quadratic", line 43, in point_quadratic
+  File "/workspace/as4/code/exact_gaussian_multivariate_function.py", line 133, in __call__
+    assert value.F is self
+           ^^^^^^^^^^^^^^^
+AssertionError

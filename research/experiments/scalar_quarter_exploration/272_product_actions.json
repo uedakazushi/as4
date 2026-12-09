@@ -1,0 +1,43 @@
+[
+  {
+    "case": "P2",
+    "action": [
+      "A**2*C*(B*t0 - t2*u)",
+      "A*B*C*(B*t1 - t4*u)",
+      "A*B**2*C*t2",
+      "A*B*C*(C*t3 + g*t4)",
+      "B**3*C*t4"
+    ],
+    "E": "t0*t4 - t1*t2 - 2*t2**2",
+    "SSminors_divisibleE": true,
+    "saturation": [
+      "t2**2*z + 1/2",
+      "t1",
+      "t4"
+    ]
+  },
+  {
+    "case": "P3",
+    "action": [
+      "A**3*C*t0",
+      "A**3*C*t1",
+      "A**2*C*(C*t2 + g*t3 + g*t4)",
+      "A**2*C*D*t3",
+      "A**2*C*D*t4"
+    ],
+    "E": "t0*t4 + t1*t3",
+    "SSminors_divisibleE": true,
+    "saturation": [
+      "t1*t4*z + 1/2",
+      "t0 + t1",
+      "t3 + t4"
+    ],
+    "swap": [
+      "-t1",
+      "-t0",
+      "-t2",
+      "-t4",
+      "-t3"
+    ]
+  }
+]

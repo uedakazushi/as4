@@ -1,0 +1,17 @@
+{
+  "status": "FAILED_FULL_MATRIX_EXPORT_OOM_EXIT137_PARTIAL_NOT_ADOPTED",
+  "time_utc": "2026-11-06T02:49:35.650757+00:00",
+  "partial_path": "/tmp/as4-research/7302_actual_polynomial_division_batch_factorized.bin.gz",
+  "partial_bytes": 1903427584,
+  "partial_sha256": "c56e394eb9628459f0e0b9ecd8bd6968b7a0dc72d8875e44087c63d3262a9518",
+  "gzip_integrity_exit": 1,
+  "gzip_integrity_message": "\ngzip: /tmp/as4-research/7302_actual_polynomial_division_batch_factorized.bin.gz: unexpected end of file\n",
+  "cgroup_memory_events": "low 0\nhigh 0\nmax 472157\noom 1\noom_kill 1\noom_group_kill 0\n",
+  "memory_limit": "17179869184",
+  "tmp_is_memory_backed": true,
+  "primary_unchanged": "work/7276_sampled_source_actual_batch_factorized.bin.gz",
+  "all_literal_operators_retained": true,
+  "independent_source_completion_certificate": "work/7306_actual_two_source_polynomial_completion_independent.json",
+  "recovery": "Stream original parent a few columns at a time, replay saved Cp/lambda, verify every actual integer update and entire input RAW SHA, then independently invert the completed child. New stream implementation not yet tested. Partial is reproducible from kept parent and operators and is not a valid matrix.",
+  "partial_removed": true
+}

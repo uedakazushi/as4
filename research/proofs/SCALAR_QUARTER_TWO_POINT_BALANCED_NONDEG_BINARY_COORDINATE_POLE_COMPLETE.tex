@@ -1,0 +1,104 @@
+\section{点座標の極を持つ閉値 $T^2-4T+9=0$ の完全分類}
+\label{sec:quarter-balanced-binary-coordinate-pole-complete}
+一般値の消滅点の表示に現れる分母は、必ずしもAS正則性の例外を表さない。
+次の閉値では点の表示を取り直し、元の有限旗を直接検証する。
+\begin{theorem}
+$Q=b^2+c^2+tbc$、$T=t^2$、$T^2-4T+9=0$ とする。
+各固定 $t$ と各スカラー中山符号について、規格化した非退化巡回候補は十二点あり、
+全て四次元AS正則かつHilbert級数 $(1-u)^{-4}$ である。
+全同型類は二つで、各々の全次数付き自己同型群は $\mathbf G_m$ である。
+対応する全同型不変量は
+\[
+ T=2\pm i\sqrt5,\qquad Y=\pm(6\mp3i\sqrt5)
+ \tag{QBGp1}
+\]
+である。二つの $T$ の間でも、不変量の異なる代数は同型ではない。
+\end{theorem}
+\begin{proof}
+$K=\mathbf Q(i,\sqrt2,\sqrt5)$ の中で
+\[
+ t=\frac{\sqrt{10}+i\sqrt2}{2},\quad T=2+i\sqrt5,\quad
+ \delta=\frac{\sqrt2+i\sqrt{10}}2,\quad
+ \eta_0=\frac{\sqrt{10}(5-7i\sqrt5)}{10}
+ \tag{QBGp2}
+\]
+と置く。$\delta^2=T-4$、$\eta_0^2=(T-4)(4T-7)$ であり、
+各 $\eta$ について次の一つの $r$ を選べる。
+\[
+\begin{array}{c|c}
+ \eta&r\\\hline
+ \eta_0&(1+4i\sqrt5)/27\\[2pt]
+ -\eta_0&2\sqrt{10}/15-i\sqrt2/3
+\end{array}
+ \tag{QBGp3}
+\]
+いずれも元の式 $r^2=S$ を満たす。
+
+\subsection*{全候補の被覆}
+ここでは
+\[
+ A=-15-21i\sqrt5,\quad
+ K_0=574(4-T),\quad L=8-4i\sqrt5,\quad
+ (T-4)K_0=574+2296i\sqrt5
+ \tag{QBGp4}
+\]
+であり、全て非零である。
+さらに $T-2$、$T-4$、$\Delta$ と $(T-1)(T^2-20T+28)$ も非零なので、
+既証の必要 $B$ 二次式と $B$ 零境界排除をこの閉値に適用できる。
+従って $D=1$ とし、二つの相異なる $\eta=\pm\eta_0$ に対して
+\[
+ \mu=\frac{-t(T^2-23T+40)+6\eta}{4(T^2-25T+36)},\quad
+ \lambda=-(T-6)(\mu+t/4),\quad r^2=S\ne0
+ \tag{QBGp5}
+\]
+を得る。
+元の七十二Pfaffian組合せと三つの必要 $\mathcal A$ 恒等式は、
+分母を払った恒等式として (QBGp4) の非零乗数の下で特殊化する。
+$1,\eta,r,\eta r$ の全四成分を用いる数体計算もこの恒等式を直接再検証する。
+全 $J$ 作用は $r$ の両符号と $\mathcal A,\mathcal D$ を交換するので、
+対応する $\mathcal D$ 線形式も従う。
+二変数への還元では、元の全Pfaffianに対する厳密な汎関数と
+固定行列の階数九により $ZW=1$、$Z^3=f\ne0$ を得る。
+各 $\eta$ に二つの $r$ と三つの $Z$、合計十二点で尽くされる。
+
+\subsection*{極を持たない閉点の有限旗}
+一般の消滅点の式の分母には $M=T^2-4T+9$ が含まれる。
+その式への形式的な直接代入は使えない。
+(QBGp3) の代表を選び、数体 $K$ 上の補助二次代数
+$K[\theta]/(\theta^2-d)$ に六つの点を明示する。
+全座標と $d\ne0$ は、有理係数による $K$ の原始元表示で付属入力に保存する。
+有限Laurent展開による点の探索は、この閉値の座標を得るためにのみ使う。
+以下の検証は保存した数体の元に対する厳密等式であり、展開の切断を証明の前提にしない。
+
+各代表の元の $\widetilde W$ を再構成し、
+六点のうち最初の二点が
+$(0,1,f(-t\pm\delta)/2,0)$ であること、
+残る四点の消滅関係と点行列の階数三を直接確認する。
+その上で収縮階数 $(1,4,6,4,1)$、
+十一行の全線形イデアルと全colon写像を厳密に検証し、
+各場合で百九十七個のピボットノルムが $K$ の非零元であることを確認する。
+補助二次式の既約性は仮定せず、ノルムによって各共役成分での可逆性を保証する。
+これにより実際の閉点のapolar代数がKoszulとなる。
+
+さらに $K[Z]/(Z^3-f)$ で元の十二座標を構成し、
+元の十五境界Pfaffianの消滅と主Pfaffianの可逆性を検証する。
+後者には $P$ による乗法の三次行列式が非零であることを使い、全三根を同時に覆う。
+$\widetilde W=Z^2G(1/Z)^{\otimes4}W(v)$ の全二百五十六係数もこの代数の中で確認する。
+補題\ref{lem:scalar-cyclic-apolar-koszul-recognition}により各代表はAS正則となり、
+$J$ と三乗根の作用により全十二点がAS正則となる。
+
+$K$ の $\mathbf Q(i)$ 上の共役で $\sqrt5$ の符号を変えれば他方の $T$ を得る。
+$t$ の符号も既証の全フレーム変換で覆われる。
+固定した非零 $t$ の全正規化群をスカラーで割った $S_3$ は、
+各 $\mu$ の六点に自由かつ推移的に作用する。
+相異なる二つの $\mu$ は不変なので二同型類を与え、
+四次トップ直線の復元から全次数付き自己同型群は $\mathbf G_m$ である。
+$Y=t\eta$ を計算すると (QBGp1) となり、一般値で得た全同型不変量によって
+異なる $T$ 間の非同型も従う。自己同型群の主張は次数付き群に限る。
+\end{proof}
+
+再現コードは \texttt{code/} 内の\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_coordinate\_pole\_complete.py}}、\par\noindent
+閉点の全座標は \texttt{research\_inputs/} 内の\par\noindent
+{\small\texttt{scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_coordinate\_pole\_points.json.gz}} に収録する。
+他の閉例外値、一般補正と全体の網羅性、独立監査は引き続き未完了である。

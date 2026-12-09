@@ -1,0 +1,5 @@
+import sys,json
+from pathlib import Path
+sys.path.insert(0,'code')
+from scalar_quarter_nonreduced_211_cas import replay
+lines=Path('work/1287_lambda3_lowzero_reduced/twozero.in').read_text().splitlines();polys=''.join(lines[2:]).split(',');P=polys.pop();variables=lines[0]+',h';targets=['v2','v3','v7','v4+2*v13','v5-v13','v8-2*v10','v9-v10-v13','2*v13^2-1','2*v10^2+1'];script='ring r=0,('+variables+'),dp;option(redSB);option(redTail);ideal J='+','.join(polys+['h*('+P+')-1'])+';ideal G=slimgb(J);ideal T='+','.join(targets)+';ideal RED=reduce(T,G);for(int j=1;j<=ncols(RED);j++){if(RED[j]!=0){ERROR("Target failed");}}ideal ORIGINAL=reduce(J,G);for(int j=1;j<=ncols(ORIGINAL);j++){if(ORIGINAL[j]!=0){ERROR("Original failed");}}print("SIZE");ncols(G);print("TWOZERO_QQ_COVERAGE_PASS");quit;';result=replay(script,'twozero_targets_slimgb',subdir='finite_three_simple_lambda3_twozero_WIP',marker='TWOZERO_QQ_COVERAGE_PASS',timeout=60);Path('work/1293_lambda3_twozero_QQ_replay_report.json').write_text(json.dumps({'scope':'WIPreducedQQcoverageonly;mustintegrateexactfullkernel/highsolutions/S3normalizationandregularity.','targets':targets,'replay':result},indent=2)+'\n')

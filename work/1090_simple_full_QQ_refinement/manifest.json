@@ -1,0 +1,36 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 2,
+  "completed": 2,
+  "reports": [
+    {
+      "model": "simple3_flag_full",
+      "case": "lowzero_v2one",
+      "source": "/workspace/as4/work/1090_simple_full_QQ_refinement/simple3_flag_full_lowzero_v2one.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "6": "0",
+        "2": "1"
+      },
+      "script_sha256": "90d0e0f2f5ad35e2808cea5b6b0ca640a4780edc254116c95b3f5b9cade96d56",
+      "status": "UNIT",
+      "seconds": 0.2,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off3",
+      "source": "/workspace/as4/work/1090_simple_full_QQ_refinement/simple3_flag_full_off3.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "1"
+      },
+      "script_sha256": "659c03cd167fa99cd4a8f29a8357ea8b64cee6fb86d0004a7c20549f0b9bc608",
+      "status": "TIMEOUT",
+      "seconds": 45.07,
+      "returncode": 124
+    }
+  ]
+}

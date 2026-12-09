@@ -1,0 +1,43 @@
+{
+  "status": "PASS_POSITIVE_ORIGINAL_N7_DEGREE4_471_AND_BOUNDARY330_MINORS_FOR_GENERIC_RESONANT_CURVE_BOUNDS",
+  "prime": 1009,
+  "coefficient_point": [
+    7,
+    7,
+    0
+  ],
+  "point_on_G": true,
+  "full_three_linear_projection_verified": true,
+  "global_QQ_polynomial_LG_identity_and_complement_split_verified": true,
+  "constant_complement_determinant": "-3/8",
+  "free_indices": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11
+  ],
+  "full_degree4": {
+    "variables": 9,
+    "all_degree4_rows": 495,
+    "all_source_columns": 1170,
+    "positive_minor_order": 471,
+    "determinant": 333,
+    "only_nonzero_finite_field_minors_used": true
+  },
+  "boundary_degree4": {
+    "variables": 8,
+    "all_degree4_rows": 330,
+    "all_source_columns": 1035,
+    "positive_minor_order": 330,
+    "determinant": 919,
+    "only_nonzero_finite_field_minors_used": true
+  },
+  "generic_resonant_curve_affine_candidate_upper24_from_written_argument": true,
+  "arbitrary_closed_coefficient_upper24_proved_by_this_component": false,
+  "seconds": 1.130479805986397
+}

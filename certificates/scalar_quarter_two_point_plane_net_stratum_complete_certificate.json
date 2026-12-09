@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,finite base with two support points,with at least one containing plane having restriction dimension three.",
+  "conclusion": "Exactly O2(P,Q),PQ!=1 modulo exchange;O1(h),h!=0;O0,plus conjugates. Full ordinary isomorphism criteria and graded automorphisms are inherited from the Ore classification.",
+  "prior_dependencies_with_recorded_pass": [
+    "scalar_quarter_two_point_plane_pencil_excluded",
+    "scalar_quarter_two_point_nets_reduced_square_flag_excluded",
+    "scalar_quarter_two_point_first_net_complete",
+    "scalar_quarter_two_point_second_net_complete",
+    "scalar_quarter_two_point_third_net_ore_model_complete",
+    "scalar_quarter_two_point_third_net_square_flags_complete",
+    "scalar_quarter_two_point_third_net_transverse_coordinate_flag_complete",
+    "scalar_quarter_two_point_third_net_transverse_bd_flag_excluded",
+    "scalar_quarter_two_point_third_net_transverse_bc_flag_excluded",
+    "scalar_quarter_two_point_third_net_mixed_bcd_flag_excluded",
+    "scalar_quarter_two_point_third_net_mixed_bcdiff_flag_excluded"
+  ],
+  "new_exact_checks": [
+    "All planes through the support line have restriction dimension three and intersection dimension two for the Ore model.",
+    "The complete base scheme has local rings k[a,d]/(a²,d²) and k, hence length five.",
+    "Ten third-net flags map exhaustively to two occurrences of the same Ore model or exclusion."
+  ],
+  "residual_alternative": "Every unclassified regular two-support object must have restriction dimension four for every plane through its support line.",
+  "limitations": [
+    "Dependency proofs are invoked and their recorded certificates checked; they were not all rerun in this verifier.",
+    "The all-plane-four residual case remains unclassified.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

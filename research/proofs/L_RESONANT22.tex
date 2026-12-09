@@ -1,0 +1,86 @@
+\section{追加共鳴立方の排除と階数2射影部分の全分類}\label{sec:l-resonant22}
+\begin{proposition}\label{prop:l-resonant22-empty}
+$t^2+t+1=0$における追加従属型$(A_1,A_2)=(f_t+X^3,0)$を持つ対象は存在しない。
+\end{proposition}
+\begin{proof}
+$a^2=i$を固定する。全16係数から残差への写像$N$は、両方の$t$で階数16を持つ。
+証明書には八つの独立余核式$C(Q)\mathbf z=0$を記録し、$CN=0$に相当する係数恒等式を
+$\mathbb Q(i)[t]/(t^2+t+1)$上で全成分確認する。
+係数階数16と余核階数8は$\mathbb Q(\zeta_{12})$上の厳密行消去で確認され、
+Galois共役により両根と$i$の両符号を覆う。
+
+$q_3\ne0$を$q_3=1$へ正規化する。
+$C$の全六次小行列式と$t^2+t+1$のイデアルは
+\[
+ (q_1-q_2)^2,\qquad(q_0-q_2^2)^2
+\]
+を含む。従って$Q=(q_2S+Z)^2$となり、平方関係の障害により排除される。
+$q_3=0$で$q_1=q_2=0$も平方である。
+$q_1=0,q_2\ne0$では$Z$への$S$の加算で$q_0$を消し、$Q=ZS$へ移せるが、
+このパッチの小行列式イデアルは単位イデアルである。
+$q_1\ne0$では$Q=cS^2+SZ+qZS$とする。
+$q\ne-1$なら同じ変換で$c=0$にできる。
+$q=-1,c\ne0$は$c=1$へ正規化でき、このJordanパッチも単位イデアルなので不可能である。
+
+残る量子パッチ$Q=SZ+qZS$では、小行列式イデアルは
+\[
+ \bigl((q+it^2)(q^2-it^2)\bigr)^2
+\]
+を含む。従って$q=-it^2$または$q^2=it^2$である。
+全$B$を復元する24行22列の拡大行列の核は、それぞれ
+\[
+ (B_1,B_2)=(rSZS,0),\qquad
+ (B_1,B_2)=\bigl(r(SZZ+qZSZ+q^2ZZS),0\bigr)
+\]
+の一次元だけである。
+前者は$\mathbb Q(\zeta_{12})$、後者は$\mathbb Q(\zeta_{24})$上で全核を記録し、
+Galois共役が全ての組を覆う。最初に$N$が単射であることを確認したため、見えない追加係数もない。
+両場合とも実際の$M$の$YS$列が$-a^3X^2$であり、$X^2\in R$となる。
+従って全て排除される。
+\end{proof}
+
+\begin{theorem}\label{thm:rank-two22-complete}
+中山固有値が$(a,a,-a,-a)$、$a^4=-1$である対象のうち、偶二次関係の少なくとも一方の射影が階数2である部分は、
+次の族で全て尽くされる。表の各行間には同型はない。
+\[
+\begin{array}{c|c|c}
+\text{族}&\text{パラメータと同型条件}&\text{同型類集合}\\\hline
+\mathcal F_{a,d}&a^4=-1,\ d\ne0;\ (a,d)\text{一致}&4\text{個の}\Bbbk^\times\\
+\mathcal G_{a,s}^{\epsilon}&a^4=-1,\ \epsilon=\pm1;\ s^3+a^2/s^3\text{で分類}&8\text{個の}\Bbbk\\
+\mathcal H_a&a^4=-1;\ a\text{一致}&4\text{点}\\
+\mathcal J_{a,q}&a^4=q^4=-1;\ (a,q)\text{一致}&16\text{点}\\
+\mathcal K_a^\epsilon&a^4=-1,\ \epsilon=\pm1;\ (a,\epsilon)\text{一致}&8\text{点}\\
+\mathcal M_a^\epsilon&a^4=-1,\ \epsilon=\pm1;\ (a,\epsilon)\text{一致}&8\text{点}\\
+Q_h&h^8=-1;\ h\text{一致}&8\text{点}\\
+V_s&s^8=-1;\ s\text{一致}&8\text{点}
+\end{array}
+\]
+従って同型類の集合は、四つの$\Bbbk^\times$、八つの$\Bbbk$、52点の非交和である。
+これは集合としての分類であり、全モジュライ空間の開閉成分やスキーム構造の主張ではない。
+同じ中山境界の射影階数$(3,3)$はこの定理に含まない。
+\end{theorem}
+\begin{proof}
+このスペクトルの非半単純中山は既に全て排除されている。
+命題\ref{prop:semisimple22-projection-ranks}により各射影の階数は2または3であり、
+階数2の側には命題\ref{prop:rank-two-cubic-normalization}の全標準形を適用できる。
+$D$型は$\mathcal G$、$X$型は$\mathcal H,\mathcal J$で尽くされ、共通因子型と$P$型は全排除された。
+$L_t$型では独立型を全て排除し、通常の従属型は全パラメータで
+$\mathcal F,\mathcal G,\mathcal J,\mathcal K,\mathcal M,Q,V$へ帰着した。
+残っていた追加共鳴型も直前の命題で排除した。従って表は網羅的である。
+各族の存在と族内の全同型条件は、対応する構成・分類定理で証明済みである。
+
+族間の分離も確認する。
+$\mathcal F,\mathcal G,\mathcal J,\mathcal K$は射影階数$(2,2)$で、
+$\mathcal H,\mathcal M,Q,V$は$(2,3)$である。
+前者のうち$\mathcal G$は$D$平面、$\mathcal J$は$X$平面を持つ。
+$\mathcal F$と$\mathcal K$の分離は、$f_1$直線を固定した純粋関係の平方係数により証明済みである。
+後者では$\mathcal H$の階数2側は$X$平面であり、他の三族は$L_t$平面である。
+$\mathcal M$では$t=i$、$Q,V$では$t^8=-1$なので、内在的な比$t$で分離される。
+$Q,V$間の全非同型は既出の反交換子不変量で証明されている。
+これらは固有空間の交換を含む全同型についての不変量である。
+
+$\mathcal F$の四つの$a$ごとの非零$d$は互いに同型でない。
+$\mathcal G$は固定$(a,\epsilon)$で$s^3\leftrightarrow a^2/s^3$の商が
+$s^3+a^2/s^3\in\Bbbk$により一意に表されるので、八つの$\Bbbk$となる。
+残る点数は$4+16+8+8+8+8=52$である。
+\end{proof}

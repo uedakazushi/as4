@@ -1,0 +1,49 @@
+\subsection{被約一点の位相と一次シジジーを一本持つ四平面ネット}
+\label{subsec:scalar-quarter-onepoint-ex328-single-syzygy}
+被約一点、純交換子零、$K=0$ とする。$W$ が下表のいずれかなら、三次 $G$ は必ず巡回である。
+\[
+\begin{array}{c|l|l}
+ &W&\text{元AS対象}\\\hline
+N_1&bd,cd,bc+d^2&\text{節\ref{subsec:scalar-quarter-onepoint-ex324-cyclic-basepointed}の割線型}\\
+N_2&bc,d(b-c),d^2&\varnothing\\
+D_0&c^2,d^2,bc&\varnothing\\
+D_1&c^2,d^2,b(c+d)&\varnothing
+\end{array}
+\]
+\begin{proof}
+節\ref{subsec:scalar-quarter-onepoint-ex326-triangular-complete}の $J_p$ の階数上界は
+平面基点スキーム $Z(W)$ 上でスキームとして成立する。
+実際、同スキーム上の普遍点 $p$ で $L_p,R_p$ の二次評価は零になり、
+$p\otimes p\in E^\perp$ と $S_p\in E$ も成立する。
+$J_p(C_p)=J_p(S_p)=0$ は巡回性からの恒等式である。
+各閉点で二元のある二次小行列式が非零なので、局所 Artin 環上でもこの小行列式は単元となる。
+従って $J_p$ の全二次小行列式が零である。
+
+各 $W$ を表の順序の基底で表し、$L_j,R_j$ の可換化を三行三列の行列 $A,B$ で表す。
+$E\to W$ は単射なので $A=B$ なら直ちに $L=R$ となる。
+それ以外を仮定する。二十七個の $G_{xyz}$ のうち、全 $L,R$ の可換化が $W$ に入る線形核を取る。
+四つの核は各々十一次元で、$A-B$ はいずれも一つの固定した階数二行列のスカラー倍である。
+このスカラーを $G$ の尺度で一とする。$\Delta=A-B$ に生じる行従属は、$E\to W$ の同型により
+$L-R$ でも成立する。これらの線形条件を課す。$A-iB$ は被約な $a^*$ の接空間条件から可逆である。
+
+$L,R$ の六行を積み重ねた行列を用い、各行に $J_p$ を作用させ、その全二次小行列式を必要式にする。
+$N_1,N_2$ では $b^*,c^*$ を用いる。$D_0$ では $p=(1,0,\epsilon)$、
+$D_1$ では $p=(1,\epsilon,-\epsilon)$ を用い、いずれも $\epsilon^2=0$ の定数および一次係数を取る。
+さらに $\Delta$ の独立な二行と対応する二列を用いて $L-R$ から $E$ の二つの持上げを復元する。
+各 $L,R$ 行からその可換像の該当二成分でこれらの持上げを引くと、残る第三の基底の
+未知の持上げに比例しなければならない。その順序付き交差三係数を三つの未知数として加える。
+これらの式を $f_i$ とすると各場合に
+\[
+                  \det(A-iB)=\sum_i g_i f_i
+\]
+を有理ガウス数上の正確な恒等式で検査する。係数は
+\path{certificates/scalar_quarter_onepoint_ex328_single_syzygy.json}、
+元のテンソルからの検算は \path{code/verify_scalar_quarter_onepoint_ex328_single_syzygy.py}
+にある。可逆性に矛盾し、$G$ は巡回である。
+
+節\ref{subsec:scalar-quarter-onepoint-ex324-cyclic-basepointed}の三型を比較すれば表を得る。
+節点型の $W$ は単純な一点、割線型は二単点、三角形型は三単点を持つ。
+$D_0,D_1$ は非被約な二重点である。
+$N_1$ は割線型 $bc d + Cd^3$ の勾配になり、$N_2$ は平方 $d^2$ を含む。
+$N_1$ は平方を含まないので $N_2$ と同値ではない。
+\end{proof}

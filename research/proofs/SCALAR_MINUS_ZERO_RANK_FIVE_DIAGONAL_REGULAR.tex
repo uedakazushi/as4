@@ -1,0 +1,86 @@
+\subsection{二つの非零混合対合を持つ全対象}
+\label{subsec:minus-zero-rank-five-diagonal-regular}
+\begin{theorem}\label{thm:minus-zero-rank-five-diagonal-regular}
+半単純補面の階数二混合支持で四つの混合対合のうち二つだけが非零とする。
+同じ行または列にある場合は空である。異なる行・列の場合、原始四乗根 $I$ を一つ固定すれば、
+全正則代数を $R=I$, $f=r=0$, $k=o=1$, $\beta=1$, $t=1/u$ として表せる。
+係数 $u\ne0$ について $u^2=I/2$ なら正則点はない。
+それ以外では
+\[
+ \eta^2=-1-2Iu^2,\qquad s=\eta+(1-I)u,\qquad [V:W]\in\mathbb P^1
+\]
+と置き、$M=V^2-\eta^2W^2\ne0$ を課す。
+命題\ref{prop:minus-zero-rank-five-complement-diagonal}の二次曲線の座標は
+\[
+ a=-\frac{u^3W(W+IV)}M,\qquad
+ c=\frac{(1+I)u}{2}-\frac{uV(W+IV)}M .
+\]
+AS 正則性の必要十分条件は
+\begin{gather*}
+ V\ne0,\qquad V-IW\ne0,\\
+ [s^2\pm(1+I)s-1]V+(1-I)(s^2-1)W/2\ne0\qquad(\text{両符号})
+\end{gather*}
+である。全ての許容 $u$ に実在点がある。固定した $I$ で $(u,[V:W])$ の一致が
+次数付き同型の必要十分条件である。自己同型群は次数倍率 $k^\times$、単冪元は恒等元のみ、
+中央化群は全群である。
+\end{theorem}
+\begin{proof}
+同じ列と同じ行はそれぞれ命題\ref{prop:minus-zero-rank-five-complement-same-column}、
+\ref{prop:minus-zero-rank-five-complement-same-row}で全排除済みである。
+残る場合の必要な平坦化と逆向きの全係数は
+命題\ref{prop:minus-zero-rank-five-complement-diagonal}による。
+そこで任意の $R=I$, $I^2=-1$ について判定する。
+$\gamma=-(1+2Iu^2)/u^4$ となる。
+$s^{-1}=(1-I)u-\eta$ なので
+$u=(s+s^{-1})/[2(1-I)]$, $\eta=(s-s^{-1})/2$。
+$\eta$ の符号の変更は $s\mapsto s^{-1}$ であり末尾の二つの除外点を交換する。
+$W\ne0$ として $v=V/W$ と置けば、$a\ne0$ で $v=u^2(c-(1+I)u/2)/a$。
+これを二次曲線に代入して表示式を得る。
+$a=0$ の二点は $[I:1],[1:0]$ に対応し、$M=0$ かつ $W+IV=0$ なら $u=0$ となるので
+このパラメータ表示に欠落はない。
+$s=\pm1$（$u^2=I/2$）の各曲線では $\mathbb Q(I)(v)$ 上で
+元の二次関係から次数二・三・四の商次元は $10,20,37$。
+全閉点で四次元数が少なくとも $37$ となり、必要な $35$ を超える。
+
+以下 $s^2\ne1$ とする。零切断四つの $[V:W]$ はそれぞれ $[0:1],[I:1]$ および
+末尾の二一次式の零点である。それらの定数項 $(1-I)(s^2-1)/2$ は非零であり、
+無限遠を含めて各零点が一意に定まる。
+$d=\eta/u^2$, $z=q+dp$, $z'=q-dp$ とし、定理\ref{thm:minus-zero-rank-five-three-generic-regular}
+の $O_a,I_a,T_a$ を使う。
+切断 $[I:1],[0:1]$ はそれぞれ $a_0=x,y$ に対し $\dim O_{a_0}=\dim I_{a_0}=2$,
+$\dim T_{a_0}\ge2$ となる。
+末尾の正符号と負符号は $a_0=z,z'$ に対しそれぞれ両側の一次核が二次元で、
+$T_{a_0}$ は階数二のテンソルが張る直線、$zz'=z'z=0$ である。
+いずれも元の六対称評価列から $\mathbb Q(I)(s)$ 上の小行列の核を計算する。
+同定理の連結構成と特殊化により、関係に直交する空間の指数的下界は各切断の全点で成立する。
+
+余集合では $E=\langle x,y\rangle,F=\langle p,q\rangle$ に対して
+$E'=\langle y,w_1\rangle,F'=\langle z,w_2\rangle$ を取り、
+\begin{align*}
+ w_1&=-\frac{8(1+I)s^2(s+1)^2}{(s^2+1)^3}x
+       +\frac{4Is(s+1)^2}{(s^2+1)^2}p+q,\\
+ w_2&=\frac{(1-I)s(s-1)^2}{s^2+1}x+
+         \frac{(1+I)(s^2+1)}{4s}y+(s-1)p
+\end{align*}
+とする。$s\ne0$, $s^2+1\ne0$ なので両平面は全点で定まる。
+$x^2=y^2=zz'=z'z=0$ と、四平面のコロン包含は前二定理と同じく二次積で確認する。
+ここで $F$ に $z$ とともに付加するのは $p$ である。
+点の左右八乗法の階数三、四平面の階数五、$ED_1,FD_1$ の直交線の純混合関係の階数二を、
+$v$ 有限の表示と $[1:0]$ で別々に確認する。係数は $\mathbb Q(I)[s,v]$ または $\mathbb Q(I)[s]$。
+局所化では $s,s\pm1,s\pm I$ のほか、各表示での $M$ の非定数因子と四つの除外式を反転する。
+検証器は指定小行列式の分母を確認し、分子のイデアルが局所化で単位イデアルになることを計算する。
+純混合関係の多項式生成元は関数体で核を取り、分母と共通因子を除いて得る。
+二行二列の行列式が単元であることも両表示で確認する。
+従って定理\ref{thm:minus-zero-rank-five-complement-three-koszul}の
+Koszul filtration が適用され、全ての許容係数で AS 正則である。
+許容 $u$ を固定した射影直線から有限個の点しか除かないので実在も従う。
+
+正則点では固有面上の二因子と二本の補固有線は内在的であり、
+指定支持を保つ置換は無交換か両対の同時交換に限られる。
+後者は比を $I^{-1}=-I$ にする。許容点では $\gamma\ne0$ なので、
+交換後も第一補面平方係数を一に正規化できる。これで全ての同型類に最初に固定した $I$ の代表がある。
+同じ比の代表間では無交換となる。四倍率を $(\alpha,\lambda,\mu,\nu)$ とすると
+二成分を一に保つ条件は $\alpha=\mu,\lambda=\nu$。
+$Q_{xy}+p^2+\gamma q^2$ の第一平方係数を保つ条件 $\mu^2=\alpha\lambda$ と合わせて
+全て共通倍率になる。正規化されたトップから $u,a,c$ が復元できるため、表示の一意性と全群を得る。
+\end{proof}

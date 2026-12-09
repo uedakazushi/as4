@@ -1,0 +1,21 @@
+{
+  "status": "PASS_ALL_ORIGINAL_BYTES_PRESERVED_IN_EXISTING_GZIP_FULL_RAW_SHA_EQUAL",
+  "records": [
+    {
+      "raw_path": "/tmp/as4-research/7570_lazy230_rawdegree6_p1000000007.json",
+      "packed_path": "/tmp/as4-research/7570_lazy230_rawdegree6_p1000000007.json.gz",
+      "raw_bytes": 89360479,
+      "packed_bytes": 17813768,
+      "raw_sha256": "99e3bfdc6b579c70811b92c197776d032a36b04fb0de7adb9ad51aba37761ced",
+      "restore_command": "gzip -dc /tmp/as4-research/7570_lazy230_rawdegree6_p1000000007.json.gz > /tmp/as4-research/7570_lazy230_rawdegree6_p1000000007.json"
+    },
+    {
+      "raw_path": "/tmp/as4-research/7570_lazy230_rawdegree6_p1000000009.json",
+      "packed_path": "/tmp/as4-research/7570_lazy230_rawdegree6_p1000000009.json.gz",
+      "raw_bytes": 89361158,
+      "packed_bytes": 17813486,
+      "raw_sha256": "543368a059b1bb1cb9e27a5418204e2bcc7822d24a61e7459bd7e89e54c63be9",
+      "restore_command": "gzip -dc /tmp/as4-research/7570_lazy230_rawdegree6_p1000000009.json.gz > /tmp/as4-research/7570_lazy230_rawdegree6_p1000000009.json"
+    }
+  ]
+}

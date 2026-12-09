@@ -1,0 +1,291 @@
+{
+  "status": "PASS",
+  "scope": "All simple3_flag_full rank-six tops with PfSS!=0 normalize to v0=v2=1,v1=v6+1;lowproduct-zero tops can choose v6=0. No regularity or full classification claim.",
+  "exact_saturation": "P*Q_j in primitivePfideal forfiveQ;F\u00b2*P in(Pf,Q);henceF\u00b2*P\u00b2 inprimitiveideal andF0 at every allowedpoint.",
+  "identities": [
+    {
+      "certificate": "first_d2",
+      "exact_identities": 3
+    },
+    {
+      "certificate": "first_d3",
+      "exact_identities": 2
+    },
+    {
+      "certificate": "second",
+      "exact_identities": 1
+    }
+  ],
+  "S3_actions": [
+    {
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "low": [
+        "v0",
+        "v1",
+        "v6"
+      ],
+      "v2": "v2"
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "low": [
+        "-v0",
+        "v6",
+        "v1"
+      ],
+      "v2": "v8"
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "low": [
+        "v1",
+        "v0",
+        "-v6"
+      ],
+      "v2": "-v2 - v3"
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "low": [
+        "v6",
+        "-v0",
+        "-v1"
+      ],
+      "v2": "-v7 - v8"
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "low": [
+        "-v1",
+        "-v6",
+        "v0"
+      ],
+      "v2": "-v3/2 + v5 - v8"
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "low": [
+        "-v6",
+        "-v1",
+        "-v0"
+      ],
+      "v2": "v10 - v2 - v7/2"
+    }
+  ],
+  "unit_charts": [
+    {
+      "case": "lowzero_v2one",
+      "singular_version": "4.4.1",
+      "script_sha256": "c9c35b527a07cdb78b9726cdee512d33091fb48e2278b71d7354f5763f858fc4",
+      "script": "certificates/finite_three_simple_full_flag_atlas/lowzero_v2one.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "6": "0",
+        "2": "1"
+      }
+    },
+    {
+      "case": "off5",
+      "singular_version": "4.4.1",
+      "script_sha256": "aca34f224909f6b4520aab829632510b4db291aee5c87f75c038cd344a87fe88",
+      "script": "certificates/finite_three_simple_full_flag_atlas/off5.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "1"
+      }
+    },
+    {
+      "case": "off7",
+      "singular_version": "4.4.1",
+      "script_sha256": "b32713d2ca734077c69626b89b40b535646041895759c6861678701515fecc63",
+      "script": "certificates/finite_three_simple_full_flag_atlas/off7.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "1"
+      }
+    },
+    {
+      "case": "off8",
+      "singular_version": "4.4.1",
+      "script_sha256": "7ea22c6478718ae34767fc0338d72c89dacdaf7ad7f7507d844dd803813b4d54",
+      "script": "certificates/finite_three_simple_full_flag_atlas/off8.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "0",
+        "8": "1"
+      }
+    },
+    {
+      "case": "off10",
+      "singular_version": "4.4.1",
+      "script_sha256": "34a854dd125c4c0a29ddf58eb57deb3bf6c1ce3bf51ed7db235434ecb1611af9",
+      "script": "certificates/finite_three_simple_full_flag_atlas/off10.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "0",
+        "8": "0",
+        "10": "1"
+      }
+    },
+    {
+      "case": "off4",
+      "singular_version": "4.4.1",
+      "script_sha256": "2b3ef5104c0cf1e937b6f61b87e03085a5536aa849c93bbefdd3e4e96c605d14",
+      "script": "certificates/finite_three_simple_full_flag_atlas/off4.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "0",
+        "8": "0",
+        "10": "0",
+        "4": "1"
+      }
+    },
+    {
+      "case": "off9",
+      "singular_version": "4.4.1",
+      "script_sha256": "8c2f8e363fb7736861ff48ac62133c2e3c3df23cf2b79195adc07d1538018b52",
+      "script": "certificates/finite_three_simple_full_flag_atlas/off9.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "0",
+        "8": "0",
+        "10": "0",
+        "4": "0",
+        "9": "1"
+      }
+    },
+    {
+      "case": "off11",
+      "singular_version": "4.4.1",
+      "script_sha256": "62ae05b545eb302b4ceac67d96022402cd88b57d049a85164b55d2a2b7c61710",
+      "script": "certificates/finite_three_simple_full_flag_atlas/off11.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "0",
+        "8": "0",
+        "10": "0",
+        "4": "0",
+        "9": "0",
+        "11": "1"
+      }
+    },
+    {
+      "case": "off13",
+      "singular_version": "4.4.1",
+      "script_sha256": "4e17857ffd6a2ac361fc1803593d54df4cd33c41e42f79bfd4b9f0306147fc61",
+      "script": "certificates/finite_three_simple_full_flag_atlas/off13.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "0",
+        "8": "0",
+        "10": "0",
+        "4": "0",
+        "9": "0",
+        "11": "0",
+        "13": "1"
+      }
+    },
+    {
+      "case": "off12",
+      "singular_version": "4.4.1",
+      "script_sha256": "de400df556766f275feedfc61c39b31da8a8830b6f143cbc982998f17cf67949",
+      "script": "certificates/finite_three_simple_full_flag_atlas/off12.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "0",
+        "8": "0",
+        "10": "0",
+        "4": "0",
+        "9": "0",
+        "11": "0",
+        "13": "0",
+        "12": "1"
+      }
+    },
+    {
+      "case": "off14",
+      "singular_version": "4.4.1",
+      "script_sha256": "490992d7629d4180371f3bbb896eb449aa4c78c0de38f3ac60b0a021fd485956",
+      "script": "certificates/finite_three_simple_full_flag_atlas/off14.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "0",
+        "8": "0",
+        "10": "0",
+        "4": "0",
+        "9": "0",
+        "11": "0",
+        "13": "0",
+        "12": "0",
+        "14": "1"
+      }
+    }
+  ],
+  "low_block_determinant": "v0\u00b2*v1\u00b2*v6\u00b2/4",
+  "middle_high_linear_ranks": [
+    4,
+    2
+  ],
+  "remaining_cases": [
+    "v6*(v6+1)!=0:filtered Schur eliminates six coordinates",
+    "v6=0:separate boundary"
+  ],
+  "limitations": [
+    "Both remaining charts/candidates need regularity or exclusion.",
+    "Global classification,independentaudit,andnovelty remain open."
+  ]
+}

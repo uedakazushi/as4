@@ -1,0 +1,35 @@
+% Abstract lemma is proved. Application still needs exact rank-four kernel and P tangent verification.
+Let K be a characteristic-zero field (or finite etale algebra) and
+B=K[epsilon]/(epsilon^2). For alternating matrices C0,C1 of size12,
+if C0 has rank at most4 on every component, every size8 Pfaffian of
+C0+epsilon C1 is zero: its constant term is a size8 Pfaffian of C0,
+and each first derivative is an entry of C1 times a size6 Pfaffian of C0.
+These all vanish. Equivalently put C0 in an alternating4x4 block with
+zero complementary block; any matching on eight indices then uses
+at least two epsilon entries.
+
+For the reconstructed Pzero proposal, K=QQ(x,y,t)[h]/F6(h), F6 monic.
+The six coefficients F6 and48 coordinate coefficients Ai, plus48 tangent
+coefficients Ti, have been reconstructed, but probabilistic interpolation
+is not a proof. Exact fractionfree checks establish all Q15(A)=0 and
+sum_i partial_i Q15(A)*Ti=0 modulo F6. AtGF1009/237 F6 is squarefree,
+T0=1, all49 sources vanish in the proposed dualnumber quotient, and the
+12 fixed source-monomial images have nonzero determinant405.
+
+Next sufficient exact checks: construct an eight-column kernel Z of C0,
+with identity rows [3,4,5,7,8,9,10,11], complement R=[0,1,2,6]; verify
+C0*Z=0 modulo F6 and that C0_RR is invertible (a positive norm minor
+atGF237 suffices once the literal matrix is fixed). This proves rankC0=4
+and hence all original size8 Pfaffians vanish in B for arbitrary C1.
+It remains to verify the first derivative of P=Pf(C_SS) is zero;
+its constant term already vanishes by rank4. Together with the Q checks
+this constructs the original compact Pzero quotient B, dimension12.
+The determinant405 then certifies that the original coordinate algebra
+surjects onto B, after its rational coefficient denominators are checked
+nonzero at the control point. The compact upper24+known12PunitAS points
+and CRT criterion would prove conditional generic exhaustion by12 points.
+None of this establishes offaxis threeL necessity or allclosed classification.
+
+Important correction to attempted reconstruction: no invertible6x6 block
+exists in reduced C0 (rank4). Earlier rawscheme GF6-Pfaffians can be nonzero
+nilpotents on the length12 scheme; that does not contradict reduced rank4.

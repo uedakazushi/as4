@@ -1,0 +1,28 @@
+BOUNDARY_FULL_RANK6_FACTOR_PASS
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+NATIVE_APOLAR_IDEAL_PASS 4
+NATIVE_APOLAR_IDEAL_PASS 5
+NATIVE_APOLAR_IDEAL_PASS 6
+NATIVE_APOLAR_IDEAL_PASS 7
+NATIVE_APOLAR_IDEAL_PASS 8
+NATIVE_APOLAR_IDEAL_PASS 9
+NATIVE_APOLAR_IDEAL_PASS 10
+NATIVE_APOLAR_IDEAL_PASS 14
+NATIVE_APOLAR_IDEAL_PASS 15
+NATIVE_APOLAR_COLON_PASS 4
+NATIVE_APOLAR_COLON_PASS 5
+NATIVE_APOLAR_COLON_PASS 6
+NATIVE_APOLAR_COLON_PASS 7
+NATIVE_APOLAR_COLON_PASS 8
+NATIVE_APOLAR_COLON_PASS 9
+NATIVE_APOLAR_COLON_PASS 10
+NATIVE_APOLAR_COLON_PASS 14
+NATIVE_APOLAR_COLON_PASS 15
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_rankone_diagonal_boundary_family.py", line 76, in <module>
+    subC=C.subs(r,eps/tau**2);image=s.kronecker_product(M,M)*frame;HM=(left*image[fr,:]).applyfunc(s.cancel);diff=(HM*subC*HM.T-(-eps*yy*tau**2)*subC).applyfunc(s.cancel);assert diff==s.zeros(12),(eps,[(divmod(j,12),str(co)) for j,co in enumerate(diff) if co][:8])
+                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^
+AssertionError: (1, [((0, 8), '-1/2 + 1/2'), ((8, 0), '-1/2 + 1/2')])

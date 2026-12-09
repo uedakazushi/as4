@@ -1,0 +1,33 @@
+{
+  "status": "CANDIDATE_SPARSE_SOURCE_POOL_TO_FULL_ORIGINAL_R_CIRCUIT_FULL_TARGET_CHECK_REQUIRED",
+  "full_original_input_raw_sha256": "fe7b58ba4794129a544699601faf9455c68abad6d80193adbb0ffdcb1abacd64",
+  "verified_complete_source_parent_raw_sha256": "fe7b58ba4794129a544699601faf9455c68abad6d80193adbb0ffdcb1abacd64",
+  "pool_root_sources": 2,
+  "pool_retired_pivots_retained_as_global_sources": [
+    10
+  ],
+  "pool_source_update_coefficients_deferred": 1,
+  "pooled_multi_pivot_source_flushes": 0,
+  "pool_source_and_target_R_operations": 4,
+  "full_prefix_R_operations": 0,
+  "final_pruned_R_operations": 4,
+  "final_needed_original_source_keys": [
+    10,
+    20
+  ],
+  "circuit_raw_sha256": "feac27ada105b0a255fb25b63d83ecf9570fbc50fe570c18a6e45f38a5a34caf",
+  "circuit_file": "work/8186_S21_anchor_R.gz",
+  "all_full_actual_targets_zero_not_yet_checked": true,
+  "full_prefix_trace_bindings": [],
+  "pool_trace_bindings": [
+    {
+      "trace": "work/8186_S21_anchor_actual_trace.bin.gz",
+      "raw_sha256": "54221faf3f0a8997076436560f09b2be9f16925bb967768b67f00090f42ccd22",
+      "version": 27,
+      "steps": 1,
+      "stop": "multi_source_axpy_plus_one_known_unit_Gauss"
+    }
+  ],
+  "source_subset_not_claimed_to_equal_full_source_module": true,
+  "intermediate_source_subsets": 0
+}

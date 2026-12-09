@@ -1,0 +1,116 @@
+[
+  {
+    "index": 0,
+    "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+    "source_a": 282,
+    "pivot_word": 4144,
+    "file": "work/8431_composite_unit_candidate0_scalars.bin.gz",
+    "raw_sha256": "3d3ef6344c81a6d14cab21350bc03921950043c670c5b5379776073dec469035",
+    "source_AXPY_summands": 4,
+    "source_support": 4,
+    "donors": [
+      1409,
+      404,
+      1382,
+      1441
+    ],
+    "original_candidate_index": 0,
+    "mode": "zero_auxiliary",
+    "actual_source_A_zero": true,
+    "unknown_polynomial_inverse_used": false
+  },
+  {
+    "index": 1,
+    "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+    "source_a": 282,
+    "pivot_word": 4144,
+    "file": "work/8431_composite_unit_candidate1_scalars.bin.gz",
+    "raw_sha256": "af58e589a98d48f8e24b1f2b6d20621eb31070ee956de5bbf09388ee2c3d9695",
+    "source_AXPY_summands": 8,
+    "source_support": 8,
+    "donors": [
+      1612,
+      1420,
+      1250,
+      1409,
+      404,
+      1380,
+      1382,
+      1441
+    ],
+    "original_candidate_index": 1,
+    "mode": "zero_auxiliary",
+    "actual_source_A_zero": true,
+    "unknown_polynomial_inverse_used": false
+  },
+  {
+    "index": 2,
+    "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+    "source_a": 1409,
+    "pivot_word": 4144,
+    "file": "work/8431_composite_unit_candidate2_scalars.bin.gz",
+    "raw_sha256": "55febde589d9555d1c1cc7a632c2bd04df2e1dc33c8f3e80743273381fa10f2d",
+    "source_AXPY_summands": 7,
+    "source_support": 8,
+    "donors": [
+      1612,
+      1420,
+      1250,
+      404,
+      1380,
+      1382,
+      1441
+    ],
+    "original_candidate_index": 1,
+    "mode": "unit_anchor",
+    "actual_source_A_zero": false,
+    "unknown_polynomial_inverse_used": false
+  },
+  {
+    "index": 3,
+    "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+    "source_a": 282,
+    "pivot_word": 4144,
+    "file": "work/8431_composite_unit_candidate3_scalars.bin.gz",
+    "raw_sha256": "4564f6188d2f363ab538319bc4ac30771f69fae88ecac63bc3c5c7279c556486",
+    "source_AXPY_summands": 8,
+    "source_support": 8,
+    "donors": [
+      1250,
+      1420,
+      1422,
+      1409,
+      404,
+      1440,
+      1382,
+      1441
+    ],
+    "original_candidate_index": 3,
+    "mode": "zero_auxiliary",
+    "actual_source_A_zero": true,
+    "unknown_polynomial_inverse_used": false
+  },
+  {
+    "index": 4,
+    "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+    "source_a": 1409,
+    "pivot_word": 4144,
+    "file": "work/8431_composite_unit_candidate4_scalars.bin.gz",
+    "raw_sha256": "9111738df931c6f573b6b3db74d4358fd83d1b88dac08a69d71fbd4b4a0e0878",
+    "source_AXPY_summands": 7,
+    "source_support": 8,
+    "donors": [
+      1250,
+      1420,
+      1422,
+      404,
+      1440,
+      1382,
+      1441
+    ],
+    "original_candidate_index": 3,
+    "mode": "unit_anchor",
+    "actual_source_A_zero": false,
+    "unknown_polynomial_inverse_used": false
+  }
+]

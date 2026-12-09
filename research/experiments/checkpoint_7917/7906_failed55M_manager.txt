@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7900_run_verified_multi_source_S21_cycle.py", line 10, in <module>
+    with open('work/'+name+'_produce.txt','w') as f:subprocess.run([producer,parent+'_matrix.bin.gz',scalarfile,prefix,P['output_raw_sha256'],scalarsha,ka,row],check=True,stdout=f,stderr=subprocess.STDOUT)
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['work/7897_stream_S21_multi_source_AXPY_unit_Gauss', '/tmp/as4-research/7800_S21_original_L_batch30_matrix.bin.gz', '/tmp/as4-research/7901_actual_three_source_donor_scalars.bin.gz', '/tmp/as4-research/7800_S21_original_L_batch31', '05113525ef3c14024958a31aded028af4c448fbae10e0aa9cdb89bcd816db09e', '2eab5618d5681487964303a59659216e9f7aa4d7df3b84ec0e6f8ea11e284b0a', '439', '17596481081344']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['.venv/bin/python', '-u', 'work/7900_run_verified_multi_source_S21_cycle.py', '31', '/tmp/as4-research/7800_S21_original_L_batch30', 'work/7800_S21_original_L_batch30_literal_replay.json', '/tmp/as4-research/7901_actual_three_source_donor_scalars.bin.gz', '2eab5618d5681487964303a59659216e9f7aa4d7df3b84ec0e6f8ea11e284b0a', '439', '17596481081344']' returned non-zero exit status 1.

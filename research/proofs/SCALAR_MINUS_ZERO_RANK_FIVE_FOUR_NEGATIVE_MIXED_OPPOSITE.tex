@@ -1,0 +1,64 @@
+\subsection{四成分の自己対合非零・交差対合零・固有値比負一の全点}
+\label{subsec:minus-zero-rank-five-four-negative-mixed-opposite}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-negative-mixed-opposite}
+半単純補面の四成分で $u\ne0$, $t=0$, $R=-1$ とする。正則候補は $k=-1$ に限られ、
+$\lambda=\pm1$, $\beta=\gamma=2\lambda/u$, $m\in k_0$（基礎体を $k_0$ と書く）の二面となる。
+両面上で AS 正則性は $(u^2-1)(um-1)\ne0$ と同値である。
+正則点の次数付き同型の完全不変量は
+\[
+ (\lambda,u^2,(um-1)^2)\in\{1,-1\}\times
+ (k_0^\times\setminus\{1\})\times k_0^\times
+\]
+で、全ての値が実現する。自己同型群は共通倍率 $k_0^\times$、
+単冪元は恒等元のみで、その中央化群は全群である。
+\end{theorem}
+\begin{proof}
+二つの先行命題より残る混合比と二平方は表示の通りである。以下、各符号で元の旗の定理の
+残差 $(A_0-C)E^{-1}A_0-E^{\mathsf T}$ を用いる。$u$ が非零の下でその全解は
+\[
+ \begin{gathered}
+ p=-\lambda+(1+\lambda u)m,\quad l=\lambda+(1-\lambda u)m,
+ \quad g=2/u-p,\quad d=\lambda(1-mu),\\
+ b=d-g,\qquad a=g-2d,\qquad c=i=\lambda .
+ \end{gathered}
+\]
+実際、この解の代入で全残差は零になる。逆は残差の分子イデアルを $u$ で飽和し、
+変数順 $(a,b,c,d,g,i,l,p,m,u)$ の辞書式基底で表示した八つの差の分子が零に簡約されることによる。
+$u\pm1$ では割っていない。全点で平坦化階数六の条件を満たす。
+$u=\pm1$ の元の六関係を $\mathbb Q(m)$ 上で、$um=1$ のものを $\mathbb Q(u)$ 上で
+計算すると、次数四の商次元はそれぞれ $37,40$ である。
+特殊化で商次元は減らないので境界全体が正則性に必要な $35$ を超える。
+
+残りの点では $z=Q+P$, $z'=Q-P$ と置き、四平面をこれまで通り
+$E,F,\langle y,w_1\rangle,\langle z,w_2\rangle$ とする。追加生成元は
+\[
+\begin{array}{c|cc}
+ \lambda&w_1&w_2\\\hline
+ 1&-P+Q&-x-y/u+P\\
+ -1&-2x+(u-1)P+(u+1)Q&y
+\end{array}
+\]
+となる。元の六対称評価列から得る $ED_1,FD_1$ を消す純混合関係の
+非零ブロックは順に、正符号で
+\[
+ \tfrac12\begin{pmatrix}1-u&1-u\\-u-1&u+1\end{pmatrix},
+ \quad\begin{pmatrix}-2&2\\2&2\end{pmatrix},
+\]
+負符号で
+\[
+ \begin{pmatrix}2&-2\\-2&-2\end{pmatrix},
+ \quad\tfrac12\begin{pmatrix}u+1&u-1\\u+1&1-u\end{pmatrix}.
+\]
+行列式は $-(u^2-1)/2$ または $-8$ で単元である。
+これまでと同じ四つの零積、点の左右八階数と平面の四階数、四コロン包含を
+$u(u^2-1)(mu-1)$ を反転した $\mathbb Q[u,m]$ 上で確認する。
+検証器の指定小行列式の分子はそれぞれこの局所化で単位イデアルを生成する。
+定理\ref{thm:minus-zero-rank-five-complement-three-koszul}から全許容点で AS 正則となる。
+
+行交換と列交換の後の四倍率をそれぞれ $(-1,-1,-1,1)$ と $(-1,1,1,1)$ に取ると、
+元の十六行十六列の変換は $(\lambda,u,m)\mapsto(\lambda,u,2/u-m)$ と
+$(\lambda,u,m)\mapsto(\lambda,-u,-m)$ になる。二対の線は内在的で、順序を保つ
+倍率は全て等しい。従って $u$ と $um-1$ の独立な符号変更が全同一視を尽くす。
+両者とも非零で各二乗に平方根があるため、同型不変量の完全性と全射性、
+および安定化群の主張が従う。
+\end{proof}

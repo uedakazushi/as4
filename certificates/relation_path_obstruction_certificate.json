@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "scope": "D_full chart has a nonzero square relation for every rank-three candidate.",
+  "field": "Q(i) with i=a^2; conjugate coefficients for the other a^2 value",
+  "residual": "Matrix([[r4, s0, r0*(1 + I), s0, r1, I*s1 + s4], [r5, s1, r1 + I*r2, s2, r3, I*s3 + s5], [r6, s2, r2 + I*r4, s4, r5, I*s5 + s6], [r7, s3, r3 + I*r6, s6, r7, s7*(1 + I)]])",
+  "image_rank": 16,
+  "constraint_rank": 8,
+  "C_X": "Matrix([[-I*q0, I*q1 + q2, -I*q0], [-q1, 0, q2], [-I*q2, q3, -q1], [-q3, 0, q3]])",
+  "C_Y": "Matrix([[-q0, q0, 0], [q2, -q1, 0], [I*q1, q2, -q0], [q3, q3, I*q1 - q2]])",
+  "all_three_by_three_minors": [
+    "I*(q0*q1*q3 + q0*q2*q3 - q1**3 + I*q1**2*q2 - I*q1*q2**2 - q2**3)",
+    "I*q3*(q1 - q2)*(q1 - I*q2)",
+    "-I*q3*(2*q0*q3 - q1**2 - q2**2)",
+    "-q3**2*(q1 - q2)",
+    "-q0**2*(q1 - q2)",
+    "I*q0*(q1 - q2)*(q1 + I*q2)",
+    "-q0*(2*q0*q3 - q1**2 - q2**2)",
+    "q0*q1*q3 + q0*q2*q3 - q1**3 - I*q1**2*q2 + I*q1*q2**2 - q2**3"
+  ],
+  "combined_rank_projective_patches": [
+    {
+      "first_nonzero_Q": 0,
+      "Groebner_basis": [
+        "q1 - q2",
+        "q2**2 - q3"
+      ]
+    },
+    {
+      "first_nonzero_Q": 1,
+      "Groebner_basis": [
+        "1"
+      ]
+    },
+    {
+      "first_nonzero_Q": 2,
+      "Groebner_basis": [
+        "1"
+      ]
+    },
+    {
+      "first_nonzero_Q": 3,
+      "point": "[0,0,0,1], a square"
+    }
+  ],
+  "B1_zero_square": "-a^3*x1^2 in R",
+  "B2_zero_square": "-a^3*x2^2 in R",
+  "general_obstruction": "A nonzero five-letter pure tensor with every adjacent pair in R contradicts (A!_5)*=0.",
+  "remaining": "D_line and all other cubic charts; rank (3,3), regularity, orbits and separate-reader audit."
+}

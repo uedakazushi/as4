@@ -1,0 +1,115 @@
+\subsection{負恒等・混合階数五で二つの純積空間が一致する非等方中心型}
+\label{subsec:scalar-minus-ex345-rank-five-weyl}
+重複固有面 $U$ と二つの単純固有線の張る $P$ を持つ半単純型を続ける。
+$U$ 上の追加二元式が非退化であるとし、二次双対で $x^2=y^2=0$,
+$c=xy+yx$, $F=xy-yx$, $p=(z,w)^{\mathsf T}$ と置く。次の範囲の全対象を与える。
+\[
+ \dim(U^2+P^2)=2,\qquad \operatorname{tr}(c^2)\operatorname{tr}(czw)\ne0 .
+\]
+$\operatorname{tr}(c^2)=2$ と規格化する。$a,b,h,k$ および二行二列行列 $D$ を
+\[
+ \begin{gathered}
+ a^2\ne b^2,\quad 2hk=a^2+b^2,\quad
+ K_a=\begin{pmatrix}h&a\\a&k\end{pmatrix},\quad K_b=\begin{pmatrix}h&b\\b&k\end{pmatrix},\\
+ D^{\mathsf T}K_bD=K_a,\qquad Z=-K_bD,\qquad (Z_{12}-Z_{21})^2\ne(a-b)^2
+ \end{gathered}
+\]
+と選ぶ。可逆二元式の間のこの等長写像は、両式を同じ双曲形に移す基底変換の間に
+$\operatorname{diag}(s,s^{-1})$ またはその座標交換を挟むことで全て得られる。
+元代数の六関係は、同じ文字を双対基底に用いて
+\[
+         xy=-p^{\mathsf T}K_a p,\quad yx=-p^{\mathsf T}K_b p,\qquad
+                 p x=x D^{-1}p,\quad p y=y Dp .
+\]
+これらは全て次元四の Koszul AS 正則環である。
+例えば $(a,b,h,k)=(1,2,1,5/2)$ および
+$D=\left(\begin{smallmatrix}1&0\\-8/5&-1\end{smallmatrix}\right)
+\left(\begin{smallmatrix}1&1-2i\\0&i\end{smallmatrix}\right)$ はこの域に属する。
+
+\begin{proof}
+$c$ は中心で $[z,w]=0$, $z^2=hc$, $w^2=kc$ である。
+$\operatorname{tr}(cF)=0$ と $F^2=c^2$ は $x^2=y^2=0$ による。
+$a=\operatorname{tr}(xyzw)$, $b=\operatorname{tr}(yxzw)$ とすると、
+$a-b\ne0$ は二単純固有値の差から、$a+b\ne0$ は仮定から従う。
+$c,zw$ は $F$ との対合により独立である。$F$ は純二次空間の仮定により $c,zw$ の線形結合で、
+$P$ の全元と可換である。$F$ は $x,y$ と反可換で、$Fx=cx$, $Fy=-cy$ であるから
+巡回性より $\operatorname{tr}(cUP)=0$ である。従って奇数個の $P$ を含む四次評価は全て零となる。
+純方向では $(xy,yx)$ の対合は単位行列なので $zw=a xy+b yx$ である。
+$\operatorname{tr}((zw)^2)=\operatorname{tr}(z^2w^2)$ が $a^2+b^2=2hk$ を与える。
+従って $\det K_a=(b^2-a^2)/2=-\det K_b$ は非零である。
+
+\paragraph{二つの混合固有ブロックの強制.}
+混合交互語 $S$, $J=\epsilon\otimes\epsilon$, $S-S^\iota=2\gamma J$ は前節と同じとする。
+二順序の間の行列は $H=\left(\begin{smallmatrix}0&K_b\\K_a&0\end{smallmatrix}\right)$ で可逆である。
+$B=J^{-1}H$, $C=J^{-1}H^{\mathsf T}$, $N=J^{-1}S-\gamma I$ とすると、
+混合階数四は $(N-\gamma I) B^{-1}(N+\gamma I)=C$ と同値である。
+$N$ のグラフを保つ作用素は
+\[
+     (v,w)\longmapsto\bigl(B^{-1}(\gamma v+w),\,Cv+\gamma B^{-1}(\gamma v+w)\bigr).
+\]
+$B,C$ が対角 $U$ ブロックを持つため、この作用素は $xP$ と $yP$ を分ける。
+各部分の特性式は非零定数倍まで $\det(t^2 B-2\gamma t I-C)$ の対応する二次ブロックである。
+それらは $\det K_a(t^4-1)+(4\gamma^2-(a-b)^2)t^2$ および第一項の符号を逆にした式である。
+混合の対称・交代間の行列式が $((a-b)^2-4\gamma^2)^2\ne0$ なので二式は互いに素である。
+従ってグラフは各 $U$ ブロックと交わる不変部分空間の直和であり、
+$N$ はブロック対角、$S$ は非対角のみとなる。$Z$ をその右上部分とすれば、残る二順序の
+$4\times4$ 部分 $\left(\begin{smallmatrix}Z&K_b\\K_a&Z^{\mathsf T}\end{smallmatrix}\right)$ の階数が二である。
+これはまさに $Z^{\mathsf T}K_b^{-1}Z=K_a$ を与える。元の六行を取れば記載の表示となる。
+逆にそのデータでは巡回トップは以上の値とその巡回で復元される。純 $P$ の値は
+$\operatorname{tr}(z^4)=2h^2,\operatorname{tr}(z^3w)=h(a+b),\operatorname{tr}(z^2w^2)=2hk,
+\operatorname{tr}(zw^3)=k(a+b),\operatorname{tr}(w^4)=2k^2$ である。
+純階数二・混合階数四で、奇階数五は指定の非零行列式と $a-b\ne0$ による。
+対称六方向は混合四語および $c,zw$ により得る。一次縮約は $c$ の一次対合が完全であることから独立である。
+実際 $U$ 上は双曲形、$P$ 上は行列 $\left(\begin{smallmatrix}2h&a+b\\a+b&2k\end{smallmatrix}\right)$ で、
+その行列式は $(a-b)^2$ である。
+
+\paragraph{一般化 Weyl 代数と Hilbert 級数.}
+$C_0=k\langle z,w\rangle/([z^2,w],[w^2,z])$ とする。元表示では
+$xy,yx$ が $p$ と可換なので、$p^{\mathsf T}K_a p$ は $P$ と可換である。
+その二交換子は $[z^2,w],[w^2,z]$ の可逆線形結合である（係数行列式は $\det K_a$ の符号違い）。
+逆に $C_0$ では三つの二次式 $z^2,w^2,zw+wz$ が全て中心に入り、
+$\sigma(p)=Dp$ は $C_0$ の自己同型となる。
+$C_0$ はこの三元の中心多項式環上で $1,z,w,zw$ を基底とする自由加群である。
+実際三中心不定元を先に付加し、二平方と $wz$ を整列する書換えでは
+重なりは中心性により一致する。その後に三中心生成元を元の二次式で消去すればよい。
+$f=-p^{\mathsf T}K_b p$ はこの中心多項式環の零でない一次式なので正則である。
+元代数は $C_0$ 上で $x d=\sigma(d)x$, $y d=\sigma^{-1}(d)y$, $yx=f,xy=\sigma(f)$ を課す
+一般化 Weyl 代数である。左 $C_0$ 基底は $1,x^n,y^n$ ($n\ge1$) である。
+実際これらで張ることは表示から分かり、独立性は $x$ を可逆にした歪 Laurent 環で
+$y=f x^{-1}$ と置き、$f$ の全移像が正則であることから従う。従って元代数の Hilbert 級数は $(1-t)^{-4}$ である。
+
+\paragraph{二次双対と Koszul 性.}
+二次双対では $p x=-xD^{\mathsf T}p$, $p y=-y(D^{-1})^{\mathsf T}p$ である。
+純関係 $x^2=y^2=0$, $z^2=hc,w^2=kc,zw=wz=a xy+b yx$ と合わせ、全語は交代する $U$ の語と
+右端高々一文字の $P$ で張られる。$z^2w=z(zw)$ と $(zw)w=zw^2$ が与える $U^2P$ の二関係は
+\[
+ h(xy+yx)w=(a xy+b yx)z,\qquad (a xy+b yx)w=k(xy+yx)z .
+\]
+独立性は $\det K_a\ne0$ より従い、左右どちらからも $P$ と可換な $xy,yx$ を使った。
+左から $x$ と $y$ を掛けると $\det K_b,\det K_a\ne0$ より $U^3P=0$ である。
+さらに $(zw)^2=z^2 w^2$ と $a^2-b^2\ne0$ は $(xy)^2=(yx)^2$ を与え、従って五次以上が零である。
+巡回完全対合からの下界と合わせて二次双対の Hilbert 級数は $(1+t)^4$ となる。
+
+$D$ の双対一次作用について $P$ の基底を選ぶ。対角化可能なら固有基底 $p_1,p_2$ で
+$g_1=p_1^2,g_2=p_2^2$ とし、単一 Jordan なら固有ベクトル $p_1$ と補ベクトル $p_2$ で
+$g_1=p_1^2,g_2=p_1p_2+p_2p_1$ とする。各段階でこの二元は $\sigma$ 固有の中心二次式で、
+上の自由基底により元代数の正規正則列となる。
+二元で割った商では $f$ と $\sigma(f)$ の像は共に零か、最後に残る中心二次式の非零倍である。
+共に零なら $xy=yx=0$ と $P$ 上の二つの平方消去（Jordan なら $p_1^2=0$, $p_2p_1=-p_1p_2$）を取る。
+非零なら $yx$ を $xy$ の倍に直し、対角型では $p_2p_1$ を $-p_1p_2$ と $xy$ の和に、
+Jordan 型では $p_2^2$ を $xy$ の倍に直す。
+いずれも混合語を $U$ が先、$P$ が後に整列すれば、通常次数、$P$ の個数、辞書順で降下する。
+整列語の級数は $(1+t)^2/(1-t)^2$ となり、正則列から得た商の級数と一致する。従ってこの商は二次 PBW である。
+補題\ref{lem:dual-normal-quadric}で双対に逆順に二つの正規二次商を取る。
+始点の級数は PBW の双対性により $(1+t)^2/(1-t)^2$ で、終点は既証の $(1+t)^4$ である。
+二商とも正則の場合の級数に一致するため、各核の消滅子は零である
+（最初に差の生じる次数で非負係数を比較する）。正規正則二次商への Koszul 下降により
+二次双対と元代数は Koszul であり、巡回 Frobenius 性より所定の AS 正則性が従う。
+
+単純固有線と重複面の二平方零方向を使い、同型・全群は
+節\ref{subsec:scalar-minus-ex341-four-point-graph}のトーラスと二交換の判定で求められる。
+ただし規格化係数は常に非零の $xyxy$ であり、その文字数 $(2,2,0,0)$ を各語の文字数から引く。
+単冪は恒等のみである。
+\path{code/verify_scalar_minus_ex345_rank_five_weyl.py} は元四次形式、両特性式、純関係と
+具体的非退化パラメータを再計算する。
+\end{proof}

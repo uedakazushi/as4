@@ -1,0 +1,9 @@
+ring R=(469762049,k),(tau),dp;
+short=0;
+number cc=(k^2+3)/(2*k+1);
+print("NUM="+string(numerator(cc)));
+print("DEN="+string(denominator(cc)));
+poly pp=cc*tau^2+(k-1)/(k+3);
+int dd;
+while(pp!=0){dd=deg(leadmonom(pp));cc=leadcoef(pp);print("C|1|"+string(dd)+"|"+string(numerator(cc))+"|"+string(denominator(cc)));pp=pp-lead(pp);}
+quit;

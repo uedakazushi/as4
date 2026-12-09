@@ -1,0 +1,83 @@
+\clearpage
+\section{低成分一零境界の具体的な正則代数}
+\begin{proposition}\label{prop:scalar-quarter-finite-three-simple-lambda3-onezero-special-regular}
+三支持三単純点補空間型の完全巡回核において
+\[
+\begin{gathered}
+(v_0,v_1,v_6)=(0,1,1),\quad
+v_2=-v_7=25/16,\quad v_3=v_9=2,\\
+v_4=v_8=-1/2,\quad v_5=9/4,\quad
+v_{10}=-1/4,\quad v_{13}=5/4,\\
+v_{11}=9/8,\quad v_{12}=-89/32,\quad v_{14}=5
+\end{gathered}
+\]
+とする。このテンソルの六つの二次関係が定める代数はKoszulかつAS正則であり、
+大域次元四、Hilbert級数 $(1-t)^{-4}$、中山自己同型 $iI$ を持つ。
+特に、低成分の積が零になる境界全体を排除することはできない。
+\end{proposition}
+\begin{proof}[テンソルと有限双対]
+完全巡回核を全係数で再構成してから上の値を代入する。
+全交代行列のrankは六、対称小行列のPfaffianは $625/32$ である。
+全256係数で固定した巡回制約が成立し、収縮のrankは $4,6,4,1$ である。
+六つの関係の直交補が定める二次双対 $E$ は、各元関係を消す商写像を伴う厳密な逐次線形計算により
+\[
+ (\dim E_0,\ldots,\dim E_5)=(1,4,6,4,1,0)
+\]
+を持つ。従って $E$ は元のテンソルの有限apolar代数と一致し、次数四Frobenius代数である。
+以下で有限apolar代数のKoszul性を別途証明する。低次数のHilbert一致のみからは正則性を推論しない。
+\end{proof}
+\begin{proof}[十三行のKoszul濾過]
+$T^2=6$ の定数二次拡大上で、$\epsilon,\delta\in\{1,-1\}$ に対して
+\[
+\begin{aligned}
+ p_{\epsilon,\delta}={}&\bigl(1,
+ \tfrac{101-93\epsilon i}{200}-\tfrac{\delta(7-\epsilon i)T}{100},\\
+ &\hspace{12mm}\tfrac{29+3\epsilon i}{50}+\tfrac{\delta(13+16\epsilon i)T}{100},
+ -\tfrac{6-8\epsilon i}{25}-\tfrac{\delta(7-\epsilon i)T}{50}\bigr),\\
+ q={}&\bigl(1,-\tfrac{91+39i}{232}+\tfrac{(36+3i)T}{116},
+ \tfrac{21+9i}{58}+\tfrac{(23+14i)T}{348},
+ -\tfrac{14+6i}{29}+\tfrac{(11+13i)T}{58}\bigr).
+\end{aligned}
+\]
+$p_1=p_{1,1},p_2=p_{-1,1},p_3=p_{1,-1},p_4=p_{-1,-1}$ と略記する。
+$a,b,c,d$ は $E_1$ の基底である。次の部分空間を置く。
+\[
+\begin{aligned}
+ L_a&=\langle a\rangle,&L_j&=\langle p_j\rangle\quad(1\le j\le4),\\
+ M_1&=\langle p_1,b\rangle,&M_2&=\langle a,p_2\rangle,
+ &M_3&=\langle p_3,b\rangle,\\
+ N_1&=\langle a,p_1,p_3\rangle,&N_2&=\langle a,p_2,p_3\rangle,\\
+ N_3&=\langle a,p_2,p_4\rangle,&N_4&=\langle p_3,p_4,b\rangle.
+\end{aligned}
+\]
+各 $L,M,N$ の次元はそれぞれ一、二、三である。
+$V=E_1$、$I(S)=ES$ とし、次表の各行を
+$I(S)=I(U)+E\ell$ および $(I(U):\ell)=I(Z)$ と読む。
+\[
+\begin{array}{c|c|c|c}
+ S&U&\ell&Z\\\hline
+ V&N_1&q&V\\
+ N_1&M_1&a&N_2\\
+ N_2&M_2&p_3&N_3\\
+ N_3&M_2&p_4&N_4\\
+ N_4&M_3&p_4&N_1\\
+ M_3&L_3&b&M_3\\
+ L_3&0&p_3&L_2\\
+ L_2&0&p_2&L_1\\
+ L_1&0&p_1&L_4\\
+ L_4&0&p_4&L_3\\
+ M_2&L_a&p_2&M_1\\
+ M_1&L_1&b&M_1\\
+ L_a&0&a&L_a
+\end{array}
+\]
+全十三行について、次数零から三の積写像の核と右辺イデアルの成分の次元・包含を比較する。
+次数四では $I(Z)_4=E_4$ であり、以後は零である。
+比較はすべて $\mathbb Q(i)[T]/(T^2-6)$ 上の厳密な恒等式で、
+全pivotの体ノルムは非零定数である。
+有限体は部分空間とpivotを探すためだけに使い、表の正しさは標数零で独立に再生する。
+零イデアルと表の十三イデアルはKoszul濾過を与えるので $E$ はKoszulである。
+Frobenius性とKoszul双対性から元の代数は所要のAS正則性を持ち、巡回規約から中山は $iI$ となる。
+\end{proof}
+この具体例の正則性と、低成分一零境界の全特殊値・全同型の分類は別の問題である。
+後者と全体完全分類、独立監査は未完了である。

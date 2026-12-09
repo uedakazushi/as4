@@ -1,0 +1,34 @@
+LINEAR_QUOTIENT_STEP 65584 1419 10 27 27 27
+LINEAR_QUOTIENT_STEP 65584 1464 26 69 0 0
+LINEAR_QUOTIENT_STEP 16846849 1419 9 23 23 23
+LINEAR_QUOTIENT_STEP 16846849 1464 25 65 0 0
+LINEAR_QUOTIENT_STEP 285282304 1419 10 25 25 25
+LINEAR_QUOTIENT_STEP 285282304 1464 26 67 0 0
+Traceback (most recent call last):
+  File "/workspace/as4/work/8286_general_linear_quotient_diagnostic.py", line 44, in <module>
+    Path('work/8286_general_linear_quotient_diagnostic.json').write_text(json.dumps(dict(status='DIAGNOSTIC_EXACT_UNIVARIATE_QUOTIENT_GCD_EXPLICIT_R_LIFTS_PENDING',input_raw_sha256=data['input_raw_sha256'],rows=out,seconds=time.monotonic()-start,matrix_operation_applied=False),indent=2)+'\n')
+                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

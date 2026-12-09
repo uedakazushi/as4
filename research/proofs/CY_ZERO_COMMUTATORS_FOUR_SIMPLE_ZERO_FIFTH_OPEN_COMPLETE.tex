@@ -1,0 +1,166 @@
+\clearpage
+\section{四単純基点型の第五係数零chartの開部分}
+\label{sec:cy-zero-commutators-four-simple-zero-fifth-open-complete}
+(FS1)--(FS2)において、今回は
+\[
+ x_0=x_1=1,\qquad x_3=x_4=x_5=0,\qquad p=x_2\ne1
+ \tag{FZ1}
+\]
+と、その全monomial軌道を扱う。$p=0$は含める。
+$p=1$の境界は本節では扱わない。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-zero-fifth-open-complete}
+(FZ1)の全AS正則対象は、以下の二つの一パラメータ族$M^\epsilon_p$と一つの対象$N$で尽くされる。
+$M^\epsilon_p$は、$p\ne1$, $\epsilon\in\{0,1\}$について
+\[
+ \begin{gathered}
+ \lambda=1,\quad g=1/8,\quad x_0=x_1=1,\quad x_2=p,\quad x_9=\epsilon,\\
+ x_{14}=\frac1{16(p-1)},\quad
+ x_{19}=-\frac1{16(p-1)},\quad x_{20}=\frac p{16(p-1)}
+ \end{gathered}
+ \tag{FZ2}
+\]
+で定義し、他の$x_j$は零とする。
+$N$は$\zeta^2=-3$を一つ選んで
+\[
+\begin{gathered}
+ \lambda=2,\quad g=3/8,\quad x_0=x_1=1,\quad x_2=-2,\\
+ x_8=\zeta/4,\quad x_{10}=x_{11}=x_{16}=\zeta/6,
+ \quad x_{15}=-\zeta/12,\quad x_{14}=x_{19}=x_{20}=1/12
+\end{gathered}
+\tag{FZ3}
+\]
+とし、他の$x_j$は零とする。
+全対象はKoszulな四次元CY型AS正則代数であり、Hilbert級数は$(1-z)^{-4}$である。
+$N$の同型類は$\zeta$の符号に依存しない。
+全同型条件は
+\[
+ M^\epsilon_p\simeq M^{\epsilon'}_{p'}
+ \quad\Longleftrightarrow\quad p'=p,\ \epsilon'=\epsilon
+ \tag{FZ4}
+\]
+であり、$N$は両族と同型でない。
+全次数付き自己同型群について、単位連結成分と成分数は
+\[
+\begin{array}{c|c|cc}
+ &\text{単位連結成分}&p\ne0&p=0\\ \hline
+ M^0_p&\mathbb G_m^2&4&2\\
+ M^1_p&\mathbb G_m&8&4
+\end{array}
+\qquad \Aut_{\rm gr}(N)\cong\mathbb G_m^2
+\tag{FZ5}
+\]
+となる。
+以前の一覧との重複は$M^0_0\simeq K$, $M^1_0\simeq G^1$
+（最初の共有係数chartの記号）だけである。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全候補の帰着}
+$q=x_{10}$と置く。全$D=0$から$\lambda,\lambda+1,p-1$だけを割って線型消去する。
+残る変数は$q,p,x_6,x_7,x_8,x_9$であり、特に$x_{11}=q$を得る。
+$q=0$側では$\lambda=1$, $x_6=x_7=x_8=0$となり、
+全係数は(FZ2)の$x_9$を任意の$r$へ置き換えた表示となる。
+対角変換$\operatorname{diag}(1,z,z,1)$が$r$を$z^2r$へ移すので、
+代数閉体上で$r=0,1$に規格化できる。
+
+$p=0$の場合、$\operatorname{diag}(1,1/\lambda,1/\lambda,1/\lambda)P_{(bc)}$を施すと、
+最初の共有係数chartの$x'_0=x'_3=x'_4=0$, $x'_1=x'_2=1$, $x'_5=0$へ移る。
+その全正則表示では$x'_{15}=0$でなければならない。
+一方、直接計算で$x'_{15}=q/\lambda$であるため、$p=0$の正則対象は既に処理した$q=0$側に限られる。
+
+以下$pq\ne0$とする。残余式の一つは、単元倍を除いて
+\[
+ p(-\lambda^2+16qx_8)(-\lambda q+\lambda x_8-q)=0
+\]
+である。従って二枝に分かれる。
+\[
+\begin{array}{c|c|c|c}
+ &x_8& (\lambda,p)&q^2\\ \hline
+ A&\lambda^2/(16q)&(1/2,-2)&-1/192\\
+ B&(\lambda+1)q/\lambda&(2,-2)&-1/12
+\end{array}
+\tag{FZ6}
+\]
+表の必要性は、$x_6,x_7,x_9$を含まない残余式を
+$\lambda(\lambda+1)p(p-1)q$で飽和し、辞書式Groebner基底を計算して得る。
+各枝のイデアルは、表の三条件と飽和式が生成するイデアルに完全に一致する。
+残る二つの線型式が$x_6=x_7=0$を強制し、さらに$x_9=0$となる。
+各枝の$q$の二符号を含む四候補は、元の全$D=0$を満たす。
+$B$の一符号が(FZ3)である。
+後述する全置換計算で四候補は全て$N$と同型になる。
+
+\paragraph{全パラメータの正則性}
+まず$x_9=r$を任意とした(FZ2)の双対$E$を取る。
+$\mathbb Q[p,r,(p-1)^{-1}]$上の全語商計算で、次数別次元は$1,4,6,4,1,0$である。
+次の右イデアル族がKoszul filtrationを与える。
+\[
+ 0,(a),(d),(a,b),(b,d),(a,b,c),(b,c,d),E_+.
+ \tag{FZ7}
+\]
+具体的には
+\[
+\begin{gathered}
+ (0:a)=(a),\quad(0:d)=(d),\quad
+ ((a):b)=(b,d),\quad((d):b)=(a,b),\\
+ ((a,b):c)=(b,c,d),\quad((b,d):c)=(a,b,c),\quad
+ ((a,b,c):d)=E_+
+\end{gathered}
+\]
+である。各colonの包含と全次数の次元を、$p-1$のみを非定数単元として検算した。
+Frobenius対合の三行列式は
+\[
+ -16(p-1)^3,\qquad-4096(p-1)^6,\qquad-16(p-1)^3
+\]
+であり、$p=0$や$r=0$も除外されない。
+従って全許容値で双対はKoszulかつFrobeniusである。
+
+$N$の双対では、$\mathbb Q(\zeta)$上で
+\[
+ 0,(b),(b,c),(a,b,c),E_+
+\]
+がKoszul flagになる。四つのcolonは順に新しいイデアル自身である。
+次数別次元は同じく$1,4,6,4,1,0$で、三つのFrobenius対合も非退化である。
+これらは全て厳密な代数体演算で確認した。
+有限双対判定から両族と$N$の正則性、所要Hilbert級数が従い、
+元の反巡回トップテンソルからCY性を得る。
+
+\paragraph{全同型と自己同型}
+$M$の非零共有係数はちょうど$x_1,x_{19}$なので、
+全monomial同型の置換部分は$1,(bc),(ad),(ad)(bc)$に限られる。
+$x_j^\sigma$を置換後の係数とし、$\beta=x_1^\sigma,b_0=x_0^\sigma$と置く。
+$b_0\ne0$なら全規格化は
+\[
+ u\operatorname{diag}(1,z\beta/b_0,z,\beta)P_\sigma,
+ \qquad u,z\ne0
+ \tag{FZ8}
+\]
+で与えられる。全四置換が$p$を固定し、$r$は順に
+\[
+ rz^2,\quad -rz^2/p,\quad -16rz^2(p-1),\quad16rz^2(p-1)/p
+ \tag{FZ9}
+\]
+へ移る。この四式は、対応する$b_0$が非零の範囲で用いる。
+$p=0$では$(bc),(ad)(bc)$の二つが$b_0=0$となり、他の二つは許される。
+従って$p$と$r$の零・非零は完全な同型不変量であり、(FZ4)を得る。
+$r=0$の自己同型では$z$は自由で、$r=1$では各許容置換に二つの$z$がある。
+これが(FZ5)の単位成分と成分数を与える。
+$p=0$の上の変換は、$r=0$で$K$、$r\ne0$で$G^1$を与える。
+$p\ne0$では全四置換で$x_0$が非零なので、最初の共有係数chartとの重複はない。
+また全四置換で$x_5=0$なので、第二開chartの$x_5\ne0$表示とも重複しない。
+
+$N$では全24置換を調べ、$x_0,x_1$を共に非零にできるのは八つである。
+$(bc)$と列像$(b,d,a,c)$の置換が、(FZ6)の$A$の両符号を与える。
+列像$(c,d,a,b)$の置換が$B$の符号を反転する。
+よって四候補は一つの通常同型類となる。
+変換後の全係数が(FZ3)そのものになる置換は恒等置換のみで、
+その対角部分は$u\operatorname{diag}(1,z,z,1)$の全てである。
+従って$\Aut_{\rm gr}(N)\cong\mathbb G_m^2$である。
+$N$の共有非零支持数は四なので、支持数零または二の既出族とは異なる。
+前節の$R$族と比べると、全24置換で$g'-1/8$は零にならない。
+また$\lambda=2$の六通りの射影パラメータ軌道は$\pm i$を含まないので、$J$族とも重複しない。
+これで全ての同型と既出族との重複を判定した。
+\end{proof}
+
+消去、飽和イデアルの一致、全許容値の colon と Frobenius 対合、全24置換は計算証明書に保存した。
+$p=1$ で消去の単元が失われる場合は定理\ref{thm:cy-zero-commutators-four-simple-zero-fifth-boundary-complete}で扱う。

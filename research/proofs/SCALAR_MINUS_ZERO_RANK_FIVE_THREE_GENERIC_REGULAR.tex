@@ -1,0 +1,120 @@
+\subsection{三成分の非例外比における全正則点}
+\label{subsec:minus-zero-rank-five-three-generic-regular}
+\begin{theorem}\label{thm:minus-zero-rank-five-three-generic-regular}
+三成分を $(f,k,o,r)=(1,0,1,1)$ に正規化し、$R\ne0,1,-1$, $H=R^2+1\ne0$ とする。
+$u\ne0$, $U=(R-1)u$ と置く。$U^2=1$ なら正則点はない。
+$U^2\ne1$ では $h-h^{-1}=2U/R$ のいずれかの根を取り、
+射影座標 $[V:W]$ に対して
+\[
+ N=2VW-U(V^2+W^2),\qquad B=(UV-W)V/N,\qquad G=VW/N
+\]
+とする。$N\ne0$ の点が全平坦化候補であり、
+元の二つの係数は $b=HB/[u(R^2-1)]$, $g=H^2G/[2u(R^2-1)]$。
+AS 正則性の必要十分条件は、次の四つの一次式が全て非零であることである。
+\begin{align*}
+ X &= V,\qquad
+ Y = R^2(h^2-1)V-h(R+1)^2 W,\\
+ P_+ &= [R(h^3+1)+h(h+1)]V-h(R+1)(h-1)W,\\
+ P_- &= [R(h^3-1)-h(h-1)]V-h(R+1)(h+1)W .
+\end{align*}
+各許容 $(R,u)$ で正則点は存在する。二つの正則点の次数付き同型の必要十分条件は
+$(R,u,[V:W])$ の一致であり、補助根 $h$ の選択は同型類に影響しない。
+群は次数倍率のみ、単冪元は恒等元のみである。
+定理\ref{thm:minus-zero-rank-five-complement-three-koszul}、
+\ref{thm:minus-zero-rank-five-complement-three-fourth-regular}と合わせて、
+三つの非零混合対合を持つこの半単純補面の分岐は全固有値比で分類された。
+\end{theorem}
+\begin{proof}
+命題\ref{prop:minus-zero-rank-five-complement-three-entry}の二次式に上の $b,g$ の尺度を入れると
+$(B+G)(B-G+1)=-U^2G^2$ となる。
+$G\ne0$ では $V/W=(B+G)/(UG)$ で逆写像が定まる。$G=0$ の二点は
+$B=0,-1$ に応じ $[0:1],[1:0]$ である。$U^2=1$ は
+命題\ref{prop:minus-zero-rank-five-complement-three-conic-boundary}で排除済み。
+$h\ne0$, $h^2\ne1$ で、$d=R(h+h^{-1})/H$ は $d^2=\beta/\gamma$ を満たす。
+もう一つの選択 $h\mapsto-1/h$ は $d$ の符号を反転し、$P_+,P_-$ の零点を交換する。
+$X,Y$ の零点は保つ。
+
+\paragraph{四点の除外と指数成長}
+関係空間を $\mathcal R\subset V_0^{\otimes2}$ とし、ここでは $V_0$ は元の生成空間である。
+$a\in V_0^*$ に対し
+\[
+ O_a=\{b:a\otimes b\in\mathcal R^\perp\},\quad
+ I_a=\{b:b\otimes a\in\mathcal R^\perp\},\quad
+ T_a=(O_a\otimes I_a)\cap\mathcal R^\perp
+\]
+と置く。$\theta\in T_a$ に対する $a\otimes\theta$ の任意の連結は、
+隣り合うどの二位置でも $\mathcal R$ に直交する。
+従って $n$ 個連結した空間は $A_{3n}^*$ に入る。$\dim T_a\ge2$ なら
+$\dim A_{3n}\ge2^n$ である。
+また $T_a$ にテンソル階数二の $\theta$ があり、$a\otimes a',a'\otimes a\in\mathcal R^\perp$
+なら $\dim A_{6n}\ge2^n$ である。
+実際、長さ六の二語 $(a\otimes a')^{\otimes3}$ と $(a\otimes\theta)^{\otimes2}$ は
+第二位置に対する平坦化階数が一と二なので独立であり、これらの混合連結も同じ直交条件を保つ。
+
+双対の四つのベクトルを $x,y,z=p+dq,z'=p-dq$ とする。
+各一次式の零点において $\mathbb Q(R,h)$ 上で得る計算は次の通りである。
+\[
+\begin{array}{c|c|c|c}
+ \text{零点}&a&(\dim O_a,\dim I_a)&T_a\\ \hline
+ X&x&(2,2)&\dim T_a\ge2\\
+ Y&y&(2,2)&\dim T_a\ge2\\
+ P_+&z&(2,2)&\text{階数二の生成元を持つ直線}\\
+ P_-&z'&(2,2)&\text{階数二の生成元を持つ直線}
+\end{array}
+\]
+後二行では $a'$ にもう一方の $z',z$ を取れる。
+計算の入力は元の平坦化行列の、$xp,xq,yp,yq,pq,xy$ の六つの対称対に
+対応する二列の平均である。対称射影は対応する六形式の空間に全射し、
+二文字回転で平坦化は対称なので、この六評価列 $C$ は各閉点で関係空間を張る。
+$O_a,I_a$ は $L(a)=(a^{\mathsf T}\otimes I_4)C$,
+$P(a)=(I_4\otimes a^{\mathsf T})C$ の左核である。
+両核の基底を二本ずつ取れば、その四つの積ベクトルの六列への評価の核が $T_a$、
+二行二列の係数行列式でテンソル階数を調べられる。
+各一次式は許容基底上で恒等的には零にならず、零点は射影直線上の切断である。
+$P_+,P_-,Y$ の $W$ の係数も非零である。
+$N\ne0$ 上の各切断で元の十六列は正則に変化する。各固定次数の全関係行列の
+階数は特殊化で上がらないため、得た指数的下界は切断上の全閉点（交点も含む）に及ぶ。
+
+\paragraph{余集合の全点における Koszul 性}
+定理\ref{thm:minus-zero-rank-five-complement-three-koszul}の
+$E=\langle x,y\rangle,F=\langle p,q\rangle$ と同じ四平面の構成を用いる。
+今度の追加ベクトルは
+\begin{align*}
+ w_1&=-\frac{(R-1)(R^2-1+2U)}{2U(U-1)}x+\frac{H}{2(U-1)}p+q,\\
+ w_2&=\frac{(R-1)(R-h)^2}{R(h^2-1)}x
+       +\frac{(R-1)Hh^2}{R(h^2-1)}y+(R-h)q .
+\end{align*}
+ともに全対象で定義される。$w_1$ の $q$ 成分、$w_2$ の $y$ 成分は非零なので、
+$E'=\langle y,w_1\rangle$, $F'=\langle z,w_2\rangle$ は平面である。
+全点での計算を記す。有限表示 $v=V/W$ と $[1:0]$ の二通りに対し、
+各点の左・右乗法を前記の $L,P$ で、各平面の積を二つの $L$ を縦に並べて表す。
+零積 $x^2=y^2=zz'=z'z=0$ と四つの包含
+$yE'\subset xD_1, w_1F\subset yD_1, qF'\subset zD_1, w_2E\subset zD_1$ を
+関数体上で行を付加して確認する。$D$ は前定理の巡回形式の有限双対代数である。
+$ED_1,FD_1$ の核から取る関係テンソルは、それぞれ $F^*\otimes E^*, E^*\otimes F^*$ に入る。
+分母を払い共通因子を除いた各二行二列の行列式が局所化で単元になることを検査する。
+
+下界は点の左右の三次小行列式と平面の五次小行列式で確かめる。
+有限表示では $K=R(h^2-1)$ として
+\[
+ R,h,R-1,R+1,h-1,h+1,H,K-2h,K+2h,
+ \quad K(v^2+1)-4hv,\ X,Y,P_+,P_-
+\]
+を単元とする（後四式は $[v:1]$ で評価）。
+無限遠では $v$ を使わず $[1:0]$ の各式を評価する。
+検証器に十二行列ごとに小行列式の行・列番号を固定した。
+各分母が単元であることを確認し、分子を生成元とするイデアルがこの局所化で全環であることを
+有理数上の多項式演算で検証する。具体的には単元因子を除き、直前の基底で剰余を取り、
+次数逆辞書式 Gröbner 基底を計算して再び単元因子を除く。
+最後に非零定数が得られるか、表示した単元の積が残る基底で零に簡約される。
+この計算は $d$ を可逆にすることを要しない。
+よって前定理の全ての階数が各許容閉点で保たれる。
+関数体上の上界と包含も階数六の関係空間の小行列式の恒等式として特殊化する。
+同定理のコロン等式と Koszul filtration により十分性を得る。
+各基底の射影直線から高々二個の $N$ の根と四個の指定点を除いても点は存在する。
+
+三成分の零位置は固定され、行・列の交換は許されない。
+正則点の正規化表示で残る倍率が共通スカラーのみであること、正規化されたトップから
+全係数が復元されることは定理\ref{thm:minus-zero-rank-five-complement-flags}による。
+従って主張した同型判定と群を得る。
+\end{proof}

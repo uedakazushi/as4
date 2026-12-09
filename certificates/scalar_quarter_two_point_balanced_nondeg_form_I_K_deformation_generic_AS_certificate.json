@@ -1,0 +1,25 @@
+{
+  "status": "PASS_K_DEFORMATION_ALL_CLOSED_CANDIDATES_GENERIC_AS_AND_CONDITIONAL_FULL_ISOMORPHISMS",
+  "all15_original_border_Pfaffians_zero": true,
+  "all3_original_linear_conditions_zero": true,
+  "exact_P_factorization": true,
+  "all12_K_seed_coordinates_equal": true,
+  "all12_actual_D_J_parameter_actions": true,
+  "all256_original_general_parameter_tensor_actions": true,
+  "rational_zeta_recovery": true,
+  "exact_cubic_discriminant_identity": true,
+  "generic_AS_proof": "DVR lifting from the pinned all-closed K theorem; each internal bar degree separately",
+  "AS_members_full_isomorphism_iff": "same zeta, u prime equals u or 1/u, for a fixed epsilon choice",
+  "AS_members_automorphisms": "Gm",
+  "all_closed_AS_sufficiency_proved": false,
+  "full_AS4_complete": false,
+  "seconds": 0.9110558460015454,
+  "scope": "FirstI explicit K deformation over epsilon²2: allclosed original Punitrank6 candidates, geometric generic KoszulAS via DVR lifting, complete full isomorphisms among AS members; allclosedAS sufficiency and fullAS4 OPEN.",
+  "input_sha256": "09f1c3b0dd874c4a9932cf25d93ebd7f86f8b0be876c415114cc8b68559e7cd5",
+  "pinned_files": 288,
+  "limitations": [
+    "Generic AS uses written per-internal-degree DVR bar-complex argument, not a finite allclosed Koszul test.",
+    "Allclosed AS condition and full firstI t nonzero exhaustion remain OPEN.",
+    "Independent audit, novelty and formalization remain pending."
+  ]
+}

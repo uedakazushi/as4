@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "scope": "Full constant-rank pencil orbits through ordered nonsingular conic pairs and invertible self-adjoint3x3 endomorphisms, including all boundaries in this stratum.",
+  "universal_kernel": "cofactors(L0*S)=adj(S)*(u²,uv,v²)^T, det(adj(S))=det(S)^2.",
+  "classification": "Jordan data of T=J^(-1)Q up to common nonzero scalar; no inversion or interchange of the two conics.",
+  "normal_forms": [
+    {
+      "type": "distinct",
+      "J": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "T": "Matrix([[1, 0, 0], [0, 2, 0], [0, 0, 3]])",
+      "Q": "Matrix([[1, 0, 0], [0, 2, 0], [0, 0, 3]])",
+      "Lie_centralizer_dimension": 0,
+      "projective_stabilizer": "V4"
+    },
+    {
+      "type": "semisimple_double",
+      "J": "Matrix([[0, 1, 0], [1, 0, 0], [0, 0, 1]])",
+      "T": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 2]])",
+      "Q": "Matrix([[0, 1, 0], [1, 0, 0], [0, 0, 2]])",
+      "Lie_centralizer_dimension": 1,
+      "projective_stabilizer": "Gm semidirect C2"
+    },
+    {
+      "type": "scalar",
+      "J": "Matrix([[0, 1, 0], [1, 0, 0], [0, 0, 1]])",
+      "T": "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "Q": "Matrix([[0, 1, 0], [1, 0, 0], [0, 0, 1]])",
+      "Lie_centralizer_dimension": 3,
+      "projective_stabilizer": "PGL2"
+    },
+    {
+      "type": "Jordan21_distinct",
+      "J": "Matrix([[0, 1, 0], [1, 0, 0], [0, 0, 1]])",
+      "T": "Matrix([[1, 1, 0], [0, 1, 0], [0, 0, 2]])",
+      "Q": "Matrix([[0, 1, 0], [1, 1, 0], [0, 0, 2]])",
+      "Lie_centralizer_dimension": 0,
+      "projective_stabilizer": "C2"
+    },
+    {
+      "type": "Jordan21_equal",
+      "J": "Matrix([[0, 1, 0], [1, 0, 0], [0, 0, 1]])",
+      "T": "Matrix([[1, 1, 0], [0, 1, 0], [0, 0, 1]])",
+      "Q": "Matrix([[0, 1, 0], [1, 1, 0], [0, 0, 1]])",
+      "Lie_centralizer_dimension": 1,
+      "projective_stabilizer": "Ga semidirect C2"
+    },
+    {
+      "type": "Jordan3",
+      "J": "Matrix([[0, 0, 1], [0, 1, 0], [1, 0, 0]])",
+      "T": "Matrix([[1, 1, 0], [0, 1, 1], [0, 0, 1]])",
+      "Q": "Matrix([[0, 0, 1], [0, 1, 1], [1, 1, 0]])",
+      "Lie_centralizer_dimension": 0,
+      "projective_stabilizer": "trivial"
+    }
+  ],
+  "exceptional_distinct_eigenvalues": "A scalar multiple of{1,omega,omega²}, omega³=1, omega!=1; projective stabilizerA4.",
+  "full_linear_automorphisms": "Gm times the listed projective stabilizer; splitting via a polynomial square root ofT, with the exceptionalA4 lifts in verifier101.",
+  "boundary_unipotent": "Matrix([[1, -z**2/2, -z], [0, 1, 0], [0, z, 1]])",
+  "boundary_involution": "Matrix([[-1, 0, 0], [0, -1, 0], [0, 0, 1]])",
+  "double_eigenvalue_torus": "Matrix([[r, 0, 0], [0, 1/r, 0], [0, 0, 1]])",
+  "double_eigenvalue_reflection": "Matrix([[0, 1, 0], [1, 0, 0], [0, 0, -1]])",
+  "cross_ratio_checks": {
+    "sample_2_3_distinct_eigenvalues": true,
+    "diagonal_2_2_coincident_conics": true,
+    "equianharmonic_pair_cube_root_spectrum": true
+  },
+  "limitations": [
+    "Only pencils with rank2 at every projective row point are classified.",
+    "Koszulity remains separate.",
+    "Realization of every pencil by an original AS-regular A is not asserted.",
+    "Independent audit and novelty search pending."
+  ]
+}

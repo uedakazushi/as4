@@ -1,0 +1,25 @@
+ONE_CUBIC_TARGET_FIXERS_BY_COMPLEXITY [{'C49_index': 21, 'terms': 3356, 'parameter_total_degree': 9, 'coefficient_height_bits': 33}, {'C49_index': 22, 'terms': 3355, 'parameter_total_degree': 9, 'coefficient_height_bits': 34}, {'C49_index': 20, 'terms': 3357, 'parameter_total_degree': 9, 'coefficient_height_bits': 35}, {'C49_index': 19, 'terms': 3359, 'parameter_total_degree': 9, 'coefficient_height_bits': 37}, {'C49_index': 18, 'terms': 3360, 'parameter_total_degree': 9, 'coefficient_height_bits': 37}, {'C49_index': 25, 'terms': 3352, 'parameter_total_degree': 9, 'coefficient_height_bits': 38}, {'C49_index': 24, 'terms': 3353, 'parameter_total_degree': 9, 'coefficient_height_bits': 38}, {'C49_index': 23, 'terms': 3354, 'parameter_total_degree': 9, 'coefficient_height_bits': 38}, {'C49_index': 17, 'terms': 3364, 'parameter_total_degree': 9, 'coefficient_height_bits': 38}, {'C49_index': 26, 'terms': 3337, 'parameter_total_degree': 9, 'coefficient_height_bits': 43}, {'C49_index': 41, 'terms': 3309, 'parameter_total_degree': 9, 'coefficient_height_bits': 48}, {'C49_index': 40, 'terms': 3310, 'parameter_total_degree': 9, 'coefficient_height_bits': 49}, {'C49_index': 38, 'terms': 3312, 'parameter_total_degree': 9, 'coefficient_height_bits': 56}, {'C49_index': 37, 'terms': 3336, 'parameter_total_degree': 9, 'coefficient_height_bits': 117}]
+Traceback (most recent call last):
+  File "/workspace/as4/work/3268_C49_single_block_size_diagnostics.py", line 13, in <module>
+    reports.sort(key=lambda r:(r['terms']*(1+r['coefficient_height_bits']),r['parameter_total_degree']));print('ONE_CUBIC_TARGET_FIXERS_BY_COMPLEXITY',reports,flush=True);Path('work/3268_C49_single_block_size_diagnostics.json').write_text(json.dumps({'status':'GF_SOURCE_SELECTION_NATIVE_SIZE_AUDIT','candidates':reports,'seconds':time.monotonic()-s},indent=2)+'\n')
+                                                                                                                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

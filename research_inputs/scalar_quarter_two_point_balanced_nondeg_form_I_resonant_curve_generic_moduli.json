@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "scope": "Birational full-normalizer quotient of the complete generic resonant candidate class cover, separately for each scalar Nakayama sign: two rational components and one elliptic component Y^2=X^3-10X^2+17X. All geometric generic points are AS by pinned parent; no uniform all-closed-AS open set or allclosed classification asserted.",
+  "limitations": [
+    "Generic class-cover function fields only; no full closed-parameter AS classification.",
+    "The elliptic normalization includes closed points not asserted to represent AS algebras.",
+    "Full AS4 classification, independent audit and novelty remain open."
+  ],
+  "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_CURVE_GENERIC_MODULI.tex",
+  "isomorphism_parent_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_generic_isomorphism_and_Aut_certificate.json",
+  "pinned_sha256": {
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_generic_family_isomorphism_certificate.json": "9d99e3746197763fda88555bb58af90d783225885996d1b07baaa282a1225e39",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_reflected_necessary_quadrics_certificate.json": "386a9ce7eab436218cb3bd1c746350df0caf66b4ad416fc7557fb098a1add703",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_generic_complete_certificate.json": "9fc3a2d1e2296889e5006fd05cb880823e16dc23c1cb8370f1230a0f8ed38bde",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_generic_isomorphism_and_Aut_certificate.json": "491c1e3256679cf6e054f6ef6afaea131566b7d29edb77f7ea3297970f8e8e56",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_q_atlas_certificate.json": "361527a5882133a3ae94b91ef601f3a6904864e57eab01840dc16f9a49834629",
+    "code/exact_gaussian_multivariate_function.py": "cf47e1fb2847255a346b516c5070a60f3a67e3c32ce5ccde053172898fadb33b",
+    "code/exact_iterated_quadratic_algebra.py": "7c3f43a15b3d1213e7c752c7b06d8fc6e40a98baa6b12c8f8c1979c609ca479f",
+    "code/first_I_resonant_full_candidates.py": "2d8180ba7e945d0940721fb43793985e6f39200fb6b432703e2737ee7ce22889",
+    "code/first_I_resonant_isomorphism_action.py": "f86d6f6b1ba6d00a71740ad2c6fd46683cf1bc4dadbddc10c3f23467e8d97dbc",
+    "code/first_I_resonant_moduli_quotient.py": "e31f5c773a470cfccbfb7ba50d6a5c371857c5c558b9ed2d7254178e96e5ba47",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_generic_family_isomorphism.py": "ca05ca784b0d3f3a332e4252f41abe0557bffec6bdd7ef6e95784974ccff07de",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_reflected_necessary_quadrics.py": "4d75ac891c3103f11d19d9a49e35dcbc3d756d2a547165ec415fc4aed0e0843a",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_generic_isomorphism_and_Aut.py": "fdf92b86020879e19c3aa70e69546fa7366b15322ed3fef379534adf3412f891",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_generic_moduli.py": "4110f02c133d422d6f2d9c8fcea06b2e5e8c34f6e129d53915f92ac07fd1b7d7",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_q_atlas.py": "563349d1014893be7c850dd1cbb21f6891f96e1ee540868ccdc92a30d717d394",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_FAMILY_ISOMORPHISM.tex": "9d47c7a74d456e59b8d6d463cc1ef3394594efd4e00b36d81ae472ccc2442c4a",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_REFLECTED_NECESSARY_QUADRICS.tex": "ca139b83ae7dea54834774b9a2aa2254923fde67683869cc84f3db8c3391ab0f",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_CURVE_GENERIC_COMPLETE.tex": "9fbde54d6ebc3d0ad63ea6761a7547c1753caaa6fda3a0ecb8f1841ea88e2dbb",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_CURVE_GENERIC_ISOMORPHISM_AND_AUT.tex": "90d6fe1a0f7eb5fe9a6ecc55e1e42365143ccbdafee1f5bce84a81dbd7168765",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_CURVE_GENERIC_MODULI.tex": "96eee784d11a5fd6d4023c1b3ca5bc98bee21d1e6e1d657072b35ffdf065de05",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_Q_ATLAS.tex": "22c21272b44afc76d6fdc1d707ad0c76e51571aa917e74a53b4c01357e54db46",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_family_isomorphism.json": "05c00809f2ec60a235dfc6830332f909f5fd3ea2be79688e50895f269a422b18",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_reflected_necessary_quadrics.json": "4051b5db8ac70438b70302352a6606ebd914a0efd3d60008449c58a91f0ab165",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_generic_complete.json": "bb364294a2ce948f1fc846bc5df60fc588b1bac522235dbc19f0a5ba3e55a1bb",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_generic_isomorphism_and_Aut.json": "83d6fac0e149c828454e27b0e9689d46aa710354bd4974da91bb4d9655dcc740"
+  }
+}

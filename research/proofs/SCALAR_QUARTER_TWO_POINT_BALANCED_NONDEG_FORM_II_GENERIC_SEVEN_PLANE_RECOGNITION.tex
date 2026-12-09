@@ -1,0 +1,192 @@
+\section{一般領域における七平面条件付きの全閉値認識}
+\label{sec:quarter-balanced-form-II-generic-seven-plane-recognition}
+以下の七平面条件の必要性は、元の全候補については未証明である。
+本節ではこの条件を明示的に仮定し、パラメータの特殊値を残さず認識を行う。
+
+\begin{theorem}
+元の固定射影 $Q=b^2+bc+xa^2+yac$ に対し、既出の可逆な核の降下座標を
+$\xi=xy,\eta=y^3,\mathbf Z=(Z_0,\ldots,Z_{11}),S=Z_{11}$ とする。
+\[
+ D=\xi^2-4\eta,\quad L=\eta-\xi+1,\quad C=9\eta-2\xi^2-\xi+1,
+ \qquad \xi\eta DLC\ne0.
+ \tag{QBGd182}
+\]
+元の $PS\ne0$ 候補のうち、次の七式を満たすものを考える。
+\begin{align*}
+ Z_3-Z_5&=0,\\
+ Z_1-Z_{10}+(3-\xi)Z_9+2(\eta+\xi)S&=0,\\
+ Z_4-Z_{10}+2Z_9+(\xi+\eta)S&=0,\\
+ Z_7-Z_{10}-2Z_9-3\xi S&=0,\\
+ Z_8-(\xi-3)Z_9-(2\eta-3\xi)S&=0,\\
+ 2Z_6-(3\eta+2\xi-1)Z_9-(2\xi^2-\xi-2\eta)S&=0,\\
+ 2Z_{10}-(\xi+2)Z_9-(2\xi-\eta-1)S&=0.
+ \tag{QBGd183}
+\end{align*}
+これらの候補は、$S=1$ と正規化すると
+\[
+ \mathbf Z=E(t),\qquad t^2+\xi t+\eta=0
+ \tag{QBGd184}
+\]
+の二点だけである。各点は既証のKoszul AS正則族
+\[
+ \mathcal B_{x,r},\qquad x=\xi/y,\quad r=(\xi+2t)/y,\quad y^3=\eta
+ \tag{QBGd185}
+\]
+に一致する。固定射影と固定スカラー符号ごとに二つの非同型類があり、
+全自己同型群は $\mathbf G_m$ である。
+この条件付き部分の全体で、同型条件は既証の
+$(x',r')=(\zeta^2x,\zeta^2r)$、$\zeta^3=1$ で与えられる。
+\end{theorem}
+
+\begin{proof}
+\paragraph{四変数への帰着と必要式。}
+$R=\mathbf Q[\xi^{\pm1},\eta^{\pm1},D^{-1},L^{-1},C^{-1}]$ と置く。
+模型の座標は次で明示される。
+\begin{align*}
+ E_{11}&=1,& E_9&=t,\\
+ E_{10}&=\tfrac{\xi+2}{2}t+\xi-\tfrac\eta2-\tfrac12,&
+ E_6&=\tfrac{3\eta+2\xi-1}{2}t+\xi^2-\tfrac\xi2-\eta,\\
+ E_5=E_3&=\tfrac{3\eta-1}{2}t+\eta-\tfrac\xi2,&
+ E_2&=\tfrac{5\eta-2\xi^2-2\xi-3}{2}t-\xi^2-\tfrac\xi2,\\
+ E_1&=\tfrac{3\xi-4}{2}t-\tfrac{5\eta}{2}-\xi-\tfrac12,&
+ E_4&=\tfrac{\xi-2}{2}t-\tfrac{3\eta}{2}-\tfrac12,\\
+ E_7&=\tfrac{\xi+6}{2}t-\tfrac\eta2+4\xi-\tfrac12,&
+ E_8&=(\xi-3)t+2\eta-3\xi.
+ \tag{QBGd186}
+\end{align*}
+最後の座標は $4\eta E_0=A_0+tA_1$ として
+\begin{align*}
+ A_0={}&-10\eta^3+\eta^2\xi^2-6\eta^2\xi-8\eta^2
+       +4\eta\xi^2+6\eta\xi-2\eta-2\xi^3+\xi^2,\\
+ A_1={}&-7\eta^2\xi-12\eta^2+\eta\xi^3+6\eta\xi+4\eta-2\xi^2+\xi.
+ \tag{QBGd187}
+\end{align*}
+七条件を代入した後の独立な残余座標を
+\[
+ \delta_0=\eta(Z_0-E_0),\qquad
+ \delta_2=Z_2-E_2,\qquad \delta_5=Z_5-E_5,\qquad t=Z_9
+ \tag{QBGd188}
+\]
+とする。$\eta$ は単位なので、これは可逆なアフィン座標変換である。
+分母を消す際は、元の多項式 $p$ の各単項式の $Z_0$ 次数を $a$、
+$\eta$ 次数を $b$ として $K=\max(0,\max(a-b))$ を取り、
+$\eta^Kp(q_0/\eta,\ldots)$ を多項式として作ってから
+$q_0=\delta_0+\eta E_0$ と代入する。この操作で除く量は $\eta$ の冪だけである。
+
+元の完全巡回核の七百九十二係数恒等式から全四百九十五Pfaffianを再生成する。
+既証の大域十六三次式と追加の第十七三次式、および十三四次式の導出DAGを再生する。
+$P$ が単位なので、Schur補元に対応する十五Pfaffianとこれら三十必要式を用いてよい。
+上記の代入と $\xi,\eta$ の冪・有理定数だけによる正規化で、四十五式 $J_i$ を得る。
+さらに、同様に正規化した主Pfaffianを $\widetilde P$ とし、
+補助変数 $h$ による $h\widetilde P-1$ を加える。
+この正規化は主Pfaffianの零点集合と非零条件を保つ。
+以下の所属恒等式の源は、この四十六式だけである。
+
+\paragraph{二変数の開集合上の恒等式。}
+$q=t^2+\xi t+\eta$、$T=(\delta_0,\delta_2,\delta_5,q)$ とする。
+有限証明書は、全係数を $R$ に保った四つの恒等式
+\[
+ H_jT_j=\sum_i W_{ji}J_i\qquad(0\le j\le3)
+ \tag{QBGd189}
+\]
+を持つ。$H_0,H_2$ は以下の五因子の積、$H_1,H_3$ は第三因子を除いた積に、
+それぞれ非零有理定数を掛けたものである。
+\begin{align*}
+ h_1&=2\xi-1,&h_2&=2\xi-3\eta-1,\\
+ h_3&=\xi\eta+2\xi-5\eta-1,&h_4&=2\xi^2-\xi\eta-\xi-4\eta,\\
+ h_5&=9\xi^2-5\xi\eta-21\xi+4\eta+12.
+ \tag{QBGd190}
+\end{align*}
+検証器は (QBGd189) を全多項式として確認する。
+従って五曲線の外では四つの $T_j$ は全て零である。
+ここでは $H_j$ が $R$ の単位とは主張しない。
+
+\paragraph{五曲線の全被覆。}
+五曲線は次の有理パラメータ表示を持つ。
+\[
+\begin{array}{c|c|c}
+ &\text{固定または従属座標}&\text{自由パラメータ}\\\hline
+ h_1=0&\xi=1/2&\eta\\
+ h_2=0&\eta=(2\xi-1)/3&\xi\\
+ h_3=0&\eta=-(2\xi-1)/(\xi-5)&\xi\\
+ h_4=0&\eta=\xi(2\xi-1)/(\xi+4)&\xi\\
+ h_5=0&\eta=3(3\xi-4)(\xi-1)/(5\xi-4)&\xi
+\end{array}
+ \tag{QBGd191}
+\]
+各分子 $n$ と分母 $d$ は互いに素であり、$d=0$ となる曲線上の点はない。
+従ってこれらの表示は曲線の全閉値を覆う。
+多項式の制限には $d^{\deg_\eta p}p(\xi,n/d)$ を用いる。
+この再尺度も曲線上の単位であり、飽和式は制限後の主Pfaffianに対して作り直す。
+$F=\xi\eta DLC$ の制限に $d$ を掛けた一変数多項式を $B$ とする。
+$B\ne0$ の閉値がちょうど許容されるパラメータである。
+
+各曲線で四つずつ、計二十の恒等式
+\[
+ H_{cj}T_{cj}=\sum_i W_{cji}J_{ci},\qquad
+ W_{cji}\in\mathbf Q[z,B^{-1},h,\delta_0,\delta_2,\delta_5,t]
+ \tag{QBGd192}
+\]
+を検証する。各係数の分母は $B$ に支持されることも確認する。
+$H_{cj}$ の非定数既約因子の和集合は次表で尽くされる。
+\[
+\begin{array}{c|l}
+ h_1&154\eta+23\\
+ h_2&9\xi-26,\quad279\xi^3-1632\xi^2+3004\xi-784\\
+ h_3&9\xi^2-38\xi+28\\
+ h_4&\xi^2+8\xi+4,\quad17\xi^4-36\xi^3-160\xi^2+296\xi-128\\
+ h_5&17\xi-16,\quad2\xi-1,\quad9\xi^2-38\xi+28,\quad\xi^2-26\xi+24
+\end{array}
+ \tag{QBGd193}
+\]
+第五曲線にはさらに一つ、
+\[
+ 180\xi^5-1413\xi^4+4844\xi^3-7842\xi^2+5928\xi-1696
+ \tag{QBGd194}
+\]
+がある。表の各因子 $f$ は $B$ と互いに素である。
+十一件の体 $\mathbf Q[z]/(f)$ の各々で、四つの $T_j$ 自身について
+\[
+ T_j=\sum_i U_{ji}J_i\pmod f
+ \tag{QBGd195}
+\]
+を全多項式剰余で確認する。既約性も厳密因数分解で確認するため、
+これは一つの数値近似を調べる操作ではなく、各根と全共役を同時に処理する。
+恒等式は四十四件であり、冪の零性だけでなく $T_j$ 自身の所属を与える。
+これで五曲線の全閉値、従って (QBGd182) の全閉値で
+$\delta_0=\delta_2=\delta_5=q=0$ が従う。交点は同じ被覆に既に含まれる。
+
+\paragraph{十分性と元のAS族への同定。}
+逆に $E(t)$ を代入すると、元の全四百九十五Pfaffianは $q$ を法として零になる。
+$\rho=\xi+2t$ と書くと、分母消去済みの主Pfaffianと既証族の正則性因子は
+\begin{align*}
+ P_{\mathrm{nat}}&=\frac{\eta^2}{2}\rho^2(2\xi+3t-1)(t+1)^4(t+\xi)\pmod q,\\
+ \Delta&=-256\rho(2\xi+3t-1)(t+1),\\
+ \operatorname{Norm}_q(P_{\mathrm{nat}})&=\eta^5D^2CL^4/4,\\
+ \operatorname{Norm}_q(\Delta)&=-65536DCL.
+ \tag{QBGd196}
+\end{align*}
+両ノルムは $R$ の単位なので、両根の全閉値で $P\Delta\ne0$ である。
+元の座標への復元は $u_j=y^{\ell_j-2}(T(\xi)E(t))_j$ である。
+十二係数を (QBGd185) の既証族と比較し、差の分子を主係数一の
+$y^3-\eta$、$q$ の順に割った剰余が全て零であることを検証する。
+約分前に両表示の分母をそれぞれ確認し、差の分母も確認する。
+ノルムは
+\[
+ \operatorname{Norm}_{y^3-\eta}(a+by+cy^2)
+ =a^3+\eta b^3+\eta^2c^3-3\eta abc,\qquad
+ \operatorname{Norm}_{q}(u+vt)=u^2-\xi uv+\eta v^2
+ \tag{QBGd197}
+\]
+で計算する。得た二十一種類の分母ノルムは全て $R$ の単位である。
+よって全三乗根と全二次根に対して元の十二座標が一致する。
+また $(x^2-r^2)/4=y$ も同じ剰余計算で成立する。
+既証の $\Delta$ 非零全域AS定理から、両候補はKoszul AS正則である。
+
+$D\ne0$ により二次式の二根は異なる。$x\ne0$ なので固定した $x$ を保つ
+既証の同型作用では $\zeta=1$ であり、異なる $r$ の二対象は非同型である。
+族全体の同型条件と自己同型群も既証の定理を適用する。
+\end{proof}
+
+この定理は (QBGd183) を満たす部分の完全な認識である。
+元の全候補に七条件を強制する議論、および全AS4分類は引き続き未完了である。

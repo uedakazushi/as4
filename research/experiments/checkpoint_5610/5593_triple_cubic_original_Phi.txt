@@ -1,0 +1,20 @@
+TRIPLE_MARKED_QS
+(2*s - 1)**2/2
+0
+P -(2*s - 1)**2*(t - 2)*(t + 2)*(f*t + 2*s)/8
+ORIGINAL_PHI 0 -(2*s - 1)**2*(t - 2)*(t + 2)*(4*f**2*t**2 - 16*f**2 + 2*f*s*t - f*t + 4*s**2 - 2*s)/64
+ORIGINAL_PHI 1 -(2*s - 1)**2*(t - 2)*(t + 2)*(2*f**2*t**3 - 8*f**2*t + 4*f*s*t**2 - 12*f*s - f*t**2 + 2*f + 2*s**2*t - s*t)/32
+ORIGINAL_PHI 2 f*s*(2*s - 1)**2*(t - 2)**2*(t + 2)**2/16
+ORIGINAL_PHI 3 -(2*s - 1)**2*(t - 2)*(t + 2)*(4*f**2*t**2 - 16*f**2 + 2*f*s*t - f*t + 4*s**2 - 2*s)/64
+ORIGINAL_PHI 4 -(2*s - 1)**2*(t - 2)*(t + 2)*(f*t + 2*s)*(4*f*t**2 - 16*f + 2*s*t - t)/64
+ORIGINAL_PHI 5 f**2*(2*s - 1)**2*(t - 2)**2*(t + 2)**2/16
+ORIGINAL_PHI 6 -f**2*(2*s - 1)**2*(t - 2)**2*(t + 2)**2/16
+ORIGINAL_PHI 7 0
+ORIGINAL_PHI 8 -(2*s - 1)**2*(t - 2)*(t + 2)*(-4*f**2*t**2 + 16*f**2 + 2*f*s*t - f*t + 4*s**2 - 2*s)/64
+ORIGINAL_PHI 9 -f*(2*s - 1)**2*(t - 2)**2*(t + 2)**2*(4*f*t + 2*s - 1)/64
+ORIGINAL_PHI 10 -f**2*(2*s - 1)**2*(t - 2)**2*(t + 2)**2/16
+ORIGINAL_PHI 11 -(2*s - 1)**2*(t - 2)*(t + 2)*(2*f*s*t**2 - 4*f*s - 2*f + 2*s**2*t - s*t)/32
+ORIGINAL_PHI 12 f**2*(2*s - 1)**2*(t - 2)**2*(t + 2)**2/16
+ORIGINAL_PHI 13 f*(2*s - 1)**2*(t - 2)**2*(t + 2)**2*(f*t + s)/16
+ORIGINAL_PHI 14 -(2*s - 1)**2*(t - 2)*(t + 2)*(-4*f**2*t**2 + 16*f**2 + 2*f*s*t - f*t + 4*s**2 - 2*s)/64
+PASS_FRESH_ORIGINAL_PHI 0.4287290640058927

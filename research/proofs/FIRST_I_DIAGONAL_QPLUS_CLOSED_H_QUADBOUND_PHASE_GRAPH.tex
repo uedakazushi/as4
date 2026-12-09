@@ -1,0 +1,103 @@
+\subsection{位相 $p=-k-2$ の全閉排除と元の $n$ の大域有理表示}
+\label{subsec:firstI-closed-H-quadbound-phase-graph}
+対象は前節と同じ第一形式対角・主 $P$ 可逆・一般 $q_+$、位相 $h=1$、
+閉親 $H=0$ の元AS域である。第263版の真正な親 $\theta,y$、位相 $p$、
+$w=\theta z$、$k^2+2k-1=0$ の両共役を保つ。
+\begin{proposition}
+$D=(11k-5)y+3-5k$ および
+$C=D\theta+(2-2k)(y^2-1)$ とおくと、全域で
+\[
+ (8-20k)(p+k+2)w+C=0,\qquad p+k+2\ne0.
+\]
+従って全ての固定閉親 $(\theta,y,p,k)$ の必要ファイバーは空または被約な一点である。
+その一点が存在するとき、
+\[
+ w=-\frac{C}{(8-20k)(p+k+2)},\qquad
+ n=\frac{3y^2+1-\theta}{y^2-1+\theta}
+   +\frac{4(1-\theta)w}{\theta(y^2-1+\theta)}.
+\]
+逆に $w$ を固定すれば $p=-k-2-C/((8-20k)w)$ である。
+特に $C$ も全域でAS単元となる。
+\end{proposition}
+
+\begin{proof}
+前節の64項の二次式を $Q$、$S_i=\operatorname{prim}(F_i)$、
+$b=w-y^2+1$ とする。原始化では正の有理数の内容を除く。
+次の二式は実際の $k$ を用いた有理係数多項式環における厳密な整除である。
+\[
+ T=\frac{2yS_0-2y(y+1)S_1-S_2}{b(y+1)},\qquad
+ E=\frac{(y^2+1-\theta)Q-T}{4(1-\theta)ypb}.
+\]
+全ての分母因子が既証単元であり、$E=0$ が全域で必要である。
+$E$ は12項で、$k^2+2k-1$ を法として
+$E=(8-20k)(p+k+2)w+C$ と一致する。$8-20k$ の体ノルムは $-16$ である。
+元の $w$ は既知単元であるから、これだけで命題の逆向きの $p$ 表示も従う。
+
+$p=-k-2$ と仮定すると $D\theta=N$、$N=(2k-2)(y^2-1)$ である。
+$y\pm1,\theta$ は既知単元、$2k-2$ のノルムは $8$ である。
+従ってこの閉部分全域で $D$ は単元であり、$\theta=N/D$ と消去できる。
+$Q,S_0,S_1$ をそれぞれ $G$ とし、
+$d=\deg_\theta G$ に対し $D^dG(N/D,y,w,-k-2,k)$ を各単項式から再生成する。
+$S_0$ の像から既知単元 $y+1$ を一度だけ除き、各行を原始化して
+$B_0,B_1,B_2$ を得る。これらは順に $42,72,72$ 項、$w$ 次数 $2,3,3$ の必要式である。
+
+$B_0$ と $B_1$、$B_0$ と $B_2$ の $w$ 結果式をとる。
+三式の最高重み部分は $w/y^2=1$ の方向で消えるので、
+まず $w=W+y^2$ と平行移動し、逆代入まで検算した。
+この変換は共通根の有無を保ち、二つの $5\times5$ Sylvester 行列式の
+各積を元の物理次数上限内に収める。
+得られた二つの結果式はともに $y$ 次数33で、$K[y]$ 上のモニック最大公約数は
+\[
+ P(y)=\left(y-\frac{4k+13}{7}\right)^5 (y^2-1)^6
+\]
+である。固定器は全行列式の符号付き部分小行列式を元から計算し、
+各結果式を $P$ で正確に割り、二つの十六次商のモニック Euclid 除算を
+全て掛け戻して最大公約数 $1$ を確認する。
+各特殊化で共通 $w$ 根があれば、次数が下がる値も含め両結果式が零になり、
+従って $P(y)=0$ が必要となる。
+一方 $D=(11k-5)(y-(4k+13)/7)$、$11k-5$ のノルムは $14$ であり、
+$D$ と $y^2-1$ はこの閉部分でともに単元である。これで矛盾を得た。
+
+全閉排除を得た後で $p+k+2$ を実際のAS単元として用いると、
+$E$ は全固定親で単元最高次係数を持つ $w$ 一次式となる。
+従って各閉必要ファイバーの座標環は体の商と局所化であり、主張が従う。
+第264版で残った $A=V=0$ の親もこの表示に含まれる。
+元の $r$ の両根および元の $k$ の両共役のうち特定の根を選ぶ操作はない。
+\end{proof}
+
+固定検算は
+\path{code/verify_first_I_diagonal_qplus_closed_H_quadbound_phase_graph.py} および
+\path{code/verify_first_I_diagonal_qplus_closed_H_quadbound_phase_unit.py} にあり、
+それぞれ同名の \path{certificates/first_I_diagonal_qplus_closed_H_quadbound_phase_graph.json.gz}、
+\path{certificates/first_I_diagonal_qplus_closed_H_quadbound_phase_unit.json.gz}
+に照合する。位相 $p$ 未固定の元の候補数と親全体の有限性は別の問題であり、
+ここでは全 $H=0$ の空性、元AS十分性、同型分類は確定していない。
+
+\paragraph{親 $\theta$ 側の大域グラフ.}
+同じ全対象域で $D=(11k-5)y+3-5k$ も単元であり、
+\[
+ \theta=\frac{(2k-2)(y^2-1)-(8-20k)(p+k+2)w}{D}.
+\]
+実際、$D=0$ とすると $y=y_0=(4k+13)/7$ である。
+$w$ が単元であることと上の $p$ の恒等式から
+\[
+ pw=P(w)=(-k-2)w+(240k+584)/49
+\]
+を得る。$G=Q,S_0,S_1$ について
+$w^2 G(\theta,y_0,w,P(w)/w,k)$ を全係数で計算し、
+三式とも全体を既知単元 $w$ で割って原始化する。
+得た三つの必要式 $U_0,U_1,U_2$ の $w$ 次数は $3,4,4$ である。
+$\operatorname{Res}_w(U_0,U_1)$ と $\operatorname{Res}_w(U_0,U_2)$ の
+$7\times7$ Sylvester 行列式を展開すると、$\theta$ 次数は順に $18,16$、
+モニック最大公約数は
+\[
+ \theta^2\bigl(\theta+(88k+188)/49\bigr)
+\]
+となる。$\theta$ は単元なので唯一残る $\theta=-(88k+188)/49$
+を $U_0,U_1$ へ正確に代入する。この二式の $w$ に関するモニック最大公約数は
+$w-(104k+240)/49$ である。しかしこの値で $P(w)=0$ となり、$p,w$
+の単元性と矛盾する。従って $D=0$ の閉部分は空であり、
+上の $E=0$ を $\theta$ について解くことが全対象域で正当化された。
+全係数検算は \path{code/verify_first_I_diagonal_qplus_closed_H_quadbound_theta_graph.py}、
+固定証明書は \path{certificates/first_I_diagonal_qplus_closed_H_quadbound_theta_graph.json.gz}
+にある。

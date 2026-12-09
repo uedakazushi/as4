@@ -1,0 +1,129 @@
+\section{$D=0$ の表示が必要な閉値 $T^2-25T+36=0$ の完全分類}
+\label{sec:quarter-balanced-binary-denominator-pole-complete}
+最後の低次数分母 $A=T^2-25T+36$ の零点では、$D=1$ の表示だけでは候補を尽くさない。
+元のPfaffianから追加の必要二次式を証明し、二つの表示を直接検証する。
+\begin{theorem}
+$Q=b^2+c^2+tbc$、$T=t^2$、$A=0$ とする。
+各固定 $t$ と各スカラー中山符号について、非退化巡回候補は十二点あり、
+六点は $D=1$、残る六点は $D=0,\ v_9=1$ と規格化できる。
+全て四次元AS正則かつHilbert級数 $(1-u)^{-4}$ である。
+全同型類は二つで、各々の全次数付き自己同型群は $\mathbf G_m$ である。
+全同型不変量は
+\[
+ T=\frac{25\pm\sqrt{481}}2,\qquad Y=\pm(9T-12)
+ \tag{QBGd1}
+\]
+である。
+\end{theorem}
+\begin{proof}
+$D=3v_1+2v_8$、$e=-v_1+2v_8$、$\lambda=v_2$、$\mu=v_9$ と書く。
+$B=T^2-23T+40$、$C=(T-1)(T^2-20T+28)$ とし、まず
+\[
+ Q_*=Be^2+4(T-4)(T-8)\mu^2-\frac{(T-4)^3}{4}D^2
+ \tag{QBGd2}
+\]
+という新しい必要二次式を得る。
+一般値の二つの二次式を $Q_\mu,Q_r$ とすると
+\[
+ A Q_*=(T-4)(T-8)Q_\mu/4+BQ_r/2
+\]
+であるが、これだけでは $A=0$ での必要性は従わない。
+従って環 $\mathbf Q[t,v_0,\ldots,v_{11}]/(t^4-25t^2+36)$ で
+\[
+ P Q_*=\sum_I h_I\operatorname{Pf}_I
+ \tag{QBGd3}
+\]
+を元のPfaffianから直接検証する。
+ここで $h_I$ は $t^jv_k$ の有理係数線形結合であり、$A$ を乗数としていない。
+保存した全係数を元の多項式へ戻し、全単項式の一致を確認する。
+これにより主Pfaffian非零の全候補で $Q_*=0$ が従う。
+
+\subsection*{全ての $B$ 点を二つの表示で覆う}
+$A=0$ では $B=2T+4$ であり、$t$、$T-2$、$T-4$、$B$、$C$ は非零である。
+従って従来の四本の必要二次式も使える。
+$D\ne0$ なら $D=1$ とし、$Q_\mu=0$ から
+\[
+ \mu=\frac{t(29-17T)}{1440}\ne0,\quad
+ \lambda=-(T-6)(\mu+t/4),\quad
+ e^2=\frac{T-97}{180}
+ \tag{QBGd4}
+\]
+を得る。最後の式は (QBGd2) を使ったものであり、相異なる二つの $B$ 点を与える。
+
+$D=0$ の場合、もし $\mu=0$ なら、必要な $L_B\lambda=0$ から $\lambda=0$ となり、
+(QBGd2) から $e=0$ となる。これは既証の $B$ 零境界排除に反する。
+従って $\mu=1$ と規格化でき、
+\[
+ D=0,\quad\mu=1,\quad\lambda=-(T-6),\quad
+ e^2=-\frac{2(T+12)}3
+ \tag{QBGd5}
+\]
+となる。これも相異なる二つの $B$ 点を与える。
+両表示の平方の右辺は非零であり、合計四点で全ての $B$ 座標を覆う。
+
+\subsection*{元の必要条件と全十二候補}
+数体
+\[
+ K_b=\mathbf Q(\sqrt{13},\sqrt{37}),\qquad
+ t=(\sqrt{37}+\sqrt{13})/2
+ \tag{QBGd6}
+\]
+を取り、各表示で $r=e$ をその所定の二次式の根とする。
+$\mathcal A=U(F_0,F_4,F_7,1)$、
+$\mathcal D=V(G_3,G_5,G_6,G_{10})$ の有限な係数を両表示で明示する。
+元の百六十五Pfaffianの定数線形結合として
+\[
+ P(v_j-F_jv_{11})=0\quad(j=0,4,7),\qquad
+ P\left(v_j-\frac{G_j}{G_{10}}v_{10}\right)=0\quad(j=3,5,6)
+ \tag{QBGd7}
+\]
+の各左辺の所属恒等式を直接検証する。$G_{10}$ の非零ノルムも確認する。
+各表示の六本、合計十二本の全単項式係数が一致するので、
+主Pfaffian非零の任意の持ち上げが上の二変数の形に制限される。
+
+元の全Pfaffianを二変数へ代入した厳密な汎関数と固定行列の階数九から
+$UV=1$、$U^3=f\ne0$ を得る。
+逆に三次代数の中で元の十五境界Pfaffianの消滅と主Pfaffianの可逆性を検証する。
+各表示に二つの $r$ と三つの $U$、計六点あり、全体は十二点で尽くされる。
+
+\subsection*{規格化の遷移と有限Koszul旗}
+一般の $D=1$ の表示から $\mu=1$ の表示へ移る際には $d=1/\mu_{\rm old}$ とすると
+\[
+ U=dZ_{\rm old},\qquad G_{\rm new}=d^2G_{\rm old},\qquad
+ f_{\rm new}=d^3f_{\rm old}.
+ \tag{QBGd8}
+\]
+元のテンソルとその三次拡大を用いて、新しい十二座標から直接
+$\widetilde W=U^2G(1/U)^{\otimes4}W(v)$ を全二百五十六係数で計算する。
+三次生成元の非定数成分が零であることも確認する。
+規格化変更に対する点の変換は、各座標に $d^{(0,-1,2,1)}$ を掛けるものである。
+ただし、これらの極限計算は閉点の候補座標を探すためにのみ使う。
+
+実際の検証では $K_a=\mathbf Q(i,\sqrt{13},\sqrt{37})$ と、
+$r^2$、$\delta^2=T-4$ および補助二次式の三つの二次代数上で、
+保存した閉点の部分空間を直接使う。
+必要なら各 $I/J$ の非零増分ベクトルを取り直し、十一行の表にそのベクトルを明示する。
+両表示の元の収縮階数は $(1,4,6,4,1)$ であり、
+全てのイデアルと全colon写像、$I=J+Ex$ および一次元の増分を厳密に検証する。
+各場合で百九十七個のピボットノルムを補助二次代数、$\delta$、$r$ の順に取り、
+最後に数体の非零元であることを確認する。
+従って各共役成分で実際のapolar代数にKoszul filtrationが成立する。
+有限級数の一致だけに頼る手順や、切断した級数を証明の前提とする手順は使わない。
+補題\ref{lem:scalar-cyclic-apolar-koszul-recognition}から全十二点がAS正則となる。
+
+$K_a$ の $\mathbf Q(i)$ 上の共役が他方の $T$ と $t$ の符号を覆う。
+全正規化群をスカラーで割った $S_3$ は、各表示の六点に自由かつ推移的に作用する。
+射影的な比 $\mu/D$ は不変であり、一方は有限、他方は無限なので、二つの軌道は異なる。
+四次トップ直線の復元により全次数付き自己同型群は $\mathbf G_m$ である。
+有限の表示では $\eta=t(T+2)/3$、他方ではその反対符号となるため、
+$Y=t\eta=\pm(9T-12)$ を得る。自己同型群の主張は次数付き群に限る。
+\end{proof}
+
+再現コードは \texttt{code/} 内の\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_denominator\_pole\_complete.py}}、\par\noindent
+元の必要恒等式の照合は同じディレクトリの
+\texttt{scalar\_quarter\_binary\_A0\_exact\_necessities.py} にある。
+全係数は \texttt{research\_inputs/} 内の\par\noindent
+{\small\texttt{scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_denominator\_pole\_data.json.gz}} に収録する。
+高次数のピボットノルム因子の閉点、一般補正と全体の網羅性、独立監査は未完了であり、
+この結果だけでは二進射影の全閉点分類を主張しない。

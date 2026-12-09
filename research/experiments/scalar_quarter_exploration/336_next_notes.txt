@@ -1,0 +1,5 @@
+336正式検証完了: N3で有限二点支持、U∩aV=<ab,ad>旗全体を全排除。13完全核、98所属恒等式、7成長障害（2つの既約二次錐を含む）、全トーラス/shearと全例外平面変更を検証。formal336 PASS。証明書はresearch_inputs/...transverse_bd_flag_excluded_witness.json.gz（元JSON約11MBを圧縮）で、verifierが解凍後の全係数を厳密照合する。work/cy0_336_pack.py、write_verifier.pyはgzip形式にも対応済み。raw witnessの重複アーカイブは作らず、正式入力に統合。
+具体的な場合分けは336_progress.txtのとおりで、forcingも全て成功。多項式factorDはB_x=x-1、D_x=x(x-1)。gDH_jの1乗または2乗所属と他H_j²nilで全good成分を被覆。zero101の2錐はHessian rank4で既約、係数全体の同時倍率不変性とdense chartから全関係行列の閉rank条件でA4>=42を延長。全原稿/TEXに証明済み。
+次337はN3のW=<b,c>（U∩aV=<ab,ac>）旗。全graph Vbc=(ab,ac,bc+ta²+uad,cd+va²+wad,d²+xa²+yad)。d→d+Laにより(t,u,v,w,x,y)→(t+uL,u,v+wL,w,x+yL+L²,y+2L)なのでy0へ。torusは(t,u,v,w,x,y)→(α²t/(βγ),αu/(βγ),α²v/γ,αw/γ,α²x,αy)。平面外a1,b=c0ではt+ud=v+wd=d²+x=0、解があれば二点支持外。
+正規化案（まだformal未検証）：u=w!=0はu=w1。残る(t,v,x)重み(1,1,2)。t!=vならt=v+1へ、kernel一般領域J=x+v(v+1)!=0の2変数族とJ0の1変数族に分ける。t=v!=0ならt=v1,x!=-1の1変数族、t=v0ならx1定数。u0w1は(t,v)=(1,1)でx任意、(1,0)でx0/1、(0,1)でx!=-1、(0,0)でx1。w0u1は同じく(v,t)=(1,1)でx任意、(1,0)でx0/1、(0,1)でx!=-1、(0,0)でx1。u=w0はt,v,xを各0/1にし(t,v)!=(0,0)の6定数。計20族。
+335で6係数一般Vbc核4/Pf146を保存済み、一般係数体では全H²nil。ただし旧因数分解探索は大きく遅く中断したため、上記小パラメータ族で再計算する。残り二旗W=<b,c-d>,<b-c,d>も未処理。全体分類/独立監査/新規性調査は未了。

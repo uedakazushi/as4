@@ -1,0 +1,24 @@
+{
+  "status": "PASS_EXACT_CANONICAL_TWO_INVARIANT_MODULI_PRESENTATION",
+  "scope": "Explicit canonical presentation over the two isomorphism invariants alpha=x/r,beta=r^3, all candidate closed parameters Koszul AS4; not a classification of all original candidates.",
+  "input_sha256": "36b1da942f7779e75bcbb85471959997f48cc5b312a8d7c4a323bb301bc49a79",
+  "relations_descended": 96,
+  "highest_coefficients_descended": 256,
+  "original_Pfaffians": 15,
+  "original_cyclic_coefficients": 256,
+  "generator_rescaling": "diag(1,r^-1,r^-1,r^-2)",
+  "relation_column_rescaling": "diag(r,r\u00b2,r\u00b3,r\u00b3,r4,r\u00b2)",
+  "highest_scalar_power": 2,
+  "audited_canonical_denominators": 21,
+  "candidate_open": "beta*(alpha**2 - 1)*(beta*(alpha - 1)**2*(alpha + 1) - 8)*(beta*(alpha + 3)*(alpha**2 - 1) - 8)",
+  "full_isomorphisms": "Canonical(alpha,beta)~Canonical(alpha_prime,beta_prime) iff alpha_prime=alpha and beta_prime=beta",
+  "Aut_gr": "Gm",
+  "AS_reason": "Every allowed closed pair becomes the proved original surface after adjoining r with r\u00b3=beta. Both generator and relation-column changes are invertible; Koszul AS4 and the Hilbert series descend faithfully. No cube root occurs in the final defining coefficients.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Explicit family only; full original candidate coverage, global classification and independent audit remain open."
+  ],
+  "elapsed_seconds": 49.694321573995694
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c0,four independent base points,at most four repeated-letter multidegrees.",
+  "four_supports": 495,
+  "orbits": 27,
+  "rank4_constant_orbits": 20,
+  "rank3_parameter_orbits": 7,
+  "global_ideal_witnesses": 29,
+  "all_parameter_method": "For every rank3 support, polynomial ring includes g*l-1 and h*p-1;no exceptional nonzero l values are omitted.",
+  "case0_growth": "Six independent cubic intersection vectors over Q(i)(t,w,l),via two exact nonzero minors. All43-minors of the cubic relation matrix vanish generically,therefore identically on the irreducible p-open parameter space;dim A3>=22 on every boundary.",
+  "matching_case": "Only z4=z8=z14=0,z5=z10=u/4,u^2=8(l+1),p=u(l-1)!=0 remain;exactly the H_alpha family with alpha^2!=i.",
+  "classification": "Scalar quantum family;B_m;H_alpha (D is its x=0 specialization).",
+  "limitations": [
+    "The boundary rank-extension step is a structural determinantal argument written in the manuscript;the exact minors and membership identities above supply its hypotheses.",
+    "Five or more repeated weights,other c0 base geometries,independent audit and global classification remain open."
+  ]
+}

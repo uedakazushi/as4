@@ -1,0 +1,228 @@
+{
+  "status": "PASS_ENTIRE_SIMPLE_MARKED_PROJECTIVE_PLANE_FAMILY_ALL_CLOSED_ORIGINAL_CANDIDATES_NON_AS",
+  "domain_direct_identity": "k*tau*(k\u00b2-1)*(tau-4) invertible",
+  "original_selected_sources_rebuilt_from_full_N_C": true,
+  "all_original_parameter_descent_phases_checked": [
+    {
+      "removed_r_T_phases": [
+        0,
+        1
+      ],
+      "removed_tau_power": 0,
+      "cleared_k_power": 2,
+      "generator_r_weights": [
+        0,
+        -1,
+        -1,
+        -2,
+        0,
+        -2,
+        -2,
+        0,
+        -1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "removed_r_T_phases": [
+        -2,
+        0
+      ],
+      "removed_tau_power": 0,
+      "cleared_k_power": 2,
+      "generator_r_weights": [
+        0,
+        -1,
+        -1,
+        -2,
+        0,
+        -2,
+        -2,
+        0,
+        -1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "removed_r_T_phases": [
+        0,
+        1
+      ],
+      "removed_tau_power": 0,
+      "cleared_k_power": 3,
+      "generator_r_weights": [
+        0,
+        -1,
+        -1,
+        -2,
+        0,
+        -2,
+        -2,
+        0,
+        -1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "removed_r_T_phases": [
+        0,
+        0
+      ],
+      "removed_tau_power": 0,
+      "cleared_k_power": 3,
+      "generator_r_weights": [
+        0,
+        -1,
+        -1,
+        -2,
+        0,
+        -2,
+        -2,
+        0,
+        -1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "removed_r_T_phases": [
+        0,
+        1
+      ],
+      "removed_tau_power": 0,
+      "cleared_k_power": 2,
+      "generator_r_weights": [
+        0,
+        -1,
+        -1,
+        -2,
+        0,
+        -2,
+        -2,
+        0,
+        -1,
+        -1,
+        -2,
+        0
+      ]
+    }
+  ],
+  "original_plane_rank3_by_Z4_Z5_Z11": true,
+  "fresh_original_to_literal_ratios": [
+    {
+      "source": "Q0",
+      "numerator": "3*k^2",
+      "denominator": "864",
+      "numerator_unit_factors": [
+        {
+          "factor": "k",
+          "multiplicity": 2
+        }
+      ],
+      "denominator_unit_factors": []
+    },
+    {
+      "source": "Phi0",
+      "numerator": "-9/4*k^3 - 9/4*k^2",
+      "denominator": "-93312",
+      "numerator_unit_factors": [
+        {
+          "factor": "k + 1",
+          "multiplicity": 1
+        },
+        {
+          "factor": "k",
+          "multiplicity": 2
+        }
+      ],
+      "denominator_unit_factors": []
+    },
+    {
+      "source": "Phi2",
+      "numerator": "-1/2*k^5 - k^4 - 1/2*k^3",
+      "denominator": "-10368",
+      "numerator_unit_factors": [
+        {
+          "factor": "k + 1",
+          "multiplicity": 2
+        },
+        {
+          "factor": "k",
+          "multiplicity": 3
+        }
+      ],
+      "denominator_unit_factors": []
+    },
+    {
+      "source": "Phi6",
+      "numerator": "1/2*k^5 + k^4 + 1/2*k^3",
+      "denominator": "10368",
+      "numerator_unit_factors": [
+        {
+          "factor": "k + 1",
+          "multiplicity": 2
+        },
+        {
+          "factor": "k",
+          "multiplicity": 3
+        }
+      ],
+      "denominator_unit_factors": []
+    },
+    {
+      "source": "P",
+      "numerator": "-k^2 - k",
+      "denominator": "-1728",
+      "numerator_unit_factors": [
+        {
+          "factor": "k",
+          "multiplicity": 1
+        },
+        {
+          "factor": "k + 1",
+          "multiplicity": 1
+        }
+      ],
+      "denominator_unit_factors": []
+    }
+  ],
+  "all_ratios_units_on_entire_base": true,
+  "both_P_times_auxiliary_conic_identities": [
+    {
+      "target": 0,
+      "common_denominator": "1",
+      "all21_degree5_rows_checked": true,
+      "all_parameter_coefficients_checked": true
+    },
+    {
+      "target": 1,
+      "common_denominator": "6*k*tau - 6*tau",
+      "all21_degree5_rows_checked": true,
+      "all_parameter_coefficients_checked": true
+    }
+  ],
+  "conic_pencil_determinant": "-k**4*tau**2*(k - 1)*(k + 1)*(tau - 4)*(k**2*lam - lam - tau + 4)*(2*k**3*lam - k**2 - 2*k*lam - k*tau + 6*k - 1)*(2*k**3*lam + k**2 - 2*k*lam - k*tau + 2*k + 1)/2",
+  "last_two_roots_difference": "(k-1)/(k*(k+1))",
+  "all_closed_auxiliary_CI_finite_flat_length4_on_unit_base": true,
+  "all_closed_plane_candidates_in_parent764_image_closure": true,
+  "all_plane_candidate_H4_at_least37_on_unit_base": true,
+  "kappa1_handled_by_triple_curve_parent": true,
+  "kappa_minus1_all_plane_limits_handled_by_symmetric_curve_parent": true,
+  "tzero_handled_by_entire_tzero_discriminant_parent": true,
+  "all_closed_entire_simple_marker_plane_family_and_closure_AS_absence": true,
+  "both_Nakayama_signs": true,
+  "candidate_emptiness_claimed": false,
+  "full_original_double_surface_exhaustion": false,
+  "all_original_double_surface_AS_absence": false,
+  "independent_audit": "pending",
+  "novelty": "unsearched",
+  "full_AS4_complete": false,
+  "seconds": 1.1059444619895658
+}

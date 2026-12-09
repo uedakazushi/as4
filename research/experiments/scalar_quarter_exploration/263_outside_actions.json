@@ -1,0 +1,59 @@
+[
+  {
+    "name": "noniso_diagonal",
+    "images": [
+      "A*a",
+      "B*b",
+      "C*c",
+      "B**2*d/C"
+    ],
+    "scale": "A*B**3",
+    "parameters": [
+      "0",
+      "0",
+      "0",
+      "e",
+      "0",
+      "-(2*e + 1)/2",
+      "0"
+    ]
+  },
+  {
+    "name": "noniso_reverse",
+    "images": [
+      "a",
+      "b",
+      "d",
+      "c"
+    ],
+    "scale": "1",
+    "parameters": [
+      "0",
+      "0",
+      "0",
+      "-(2*e + 1)/2",
+      "0",
+      "e",
+      "0"
+    ]
+  },
+  {
+    "name": "iso_stabilizer",
+    "images": [
+      "A*a",
+      "B*b + T*c",
+      "C*c",
+      "B**2*d/C - 2*B*T*b/C - T**2*c/C"
+    ],
+    "scale": "A*B**2*C",
+    "parameters": [
+      "0",
+      "0",
+      "0",
+      "B*e/C",
+      "-1/4",
+      "-B*e/C",
+      "0"
+    ]
+  }
+]

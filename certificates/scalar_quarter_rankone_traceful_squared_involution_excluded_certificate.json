@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE q=c\u00b2+t*d\u00b2+a\u00b2 curve overU0minus, t!=0,whoseF0=diag(1,1,-1,-1) lifts to a graded automorphism;includesD1anddiagonalscalar/tracelessendpointvalues.",
+  "conclusion": "No rank-six cyclic candidate in the F0-odd eigenspace at anyt!=0. F0-evenSSPfidenticallyzero. Hence no AS4 objects with the natural F0 lift anywhere on this curve.",
+  "full_uniform_kernel_dimension": 12,
+  "compact_free_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    13,
+    15
+  ],
+  "compact_minor": "16384/t\u00b3",
+  "kernel_polynomial": true,
+  "full_eigencharacters": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "odd_coordinates": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    9,
+    11
+  ],
+  "even_coordinates": [
+    1,
+    4,
+    5,
+    8,
+    10
+  ],
+  "strict_QQ_unit": {
+    "case": "all_t_nonzero_Fodd_QQ_unit",
+    "singular_version": "4.4.1",
+    "script_sha256": "124334296bdd80789a5bf07196adc665aa1f4ab1fb199b1ef96c36bc7ad1c762",
+    "script": "certificates/scalar_quarter_rankone_traceful_squared_involution_excluded/all_t_nonzero_Fodd_QQ_unit.sing"
+  },
+  "original_Pf_generator_count": 175,
+  "saturation": "h*t*P-1,onlytandP inverted;no t+/-1 or anyotherparameterfactor excluded.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "F0-liftinghypothesisnotremoved;generalD1stillopen.",
+    "Otherprojectionpencils/rankdrops/onepoint/fatdouble/empty/globalclassification/auditsremainopen."
+  ]
+}

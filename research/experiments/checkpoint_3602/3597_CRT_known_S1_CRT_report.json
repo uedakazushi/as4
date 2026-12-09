@@ -1,0 +1,22 @@
+{
+  "status": "CRT_COMPOSITE_MODULUS_WITNESSES_NOT_QQ_PROOF",
+  "modulus": "1048573007340011",
+  "modulus_bits": 50,
+  "primes": [
+    1000000007,
+    1048573
+  ],
+  "candidate_count": 3,
+  "inputs": [
+    {
+      "prefix": "work/3573_raw_D1_allQ_T4_weight0",
+      "witness_sha256": "c6a3f1e9e52be4305e9419492c2d1c18c67893dac5fcf7157a016eff7365b1ab"
+    },
+    {
+      "prefix": "work/3593_fflas_S1_T4_weight0",
+      "witness_sha256": "ef2702db88e79521d36df69009dab614607f9c629deeebebe62d396195c8b55f"
+    }
+  ],
+  "scope": "Canonical field relations aligned by target free-column/source keys. Actual QQ polynomial identity is required after reconstruction.",
+  "seconds": 0.00757242098916322
+}

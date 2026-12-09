@@ -1,0 +1,21 @@
+{
+  "status": "PASS_PARALLEL_COLUMN_CERTIFICATE_REPLAYER_REAL_PREFIX5_ALL1407348_INTEGER_TERMS_EQUAL",
+  "all_integer_coefficients_equal": true,
+  "matrix": {
+    "canonical_matrix_sha256": "1fd48e78e0af27a757c01095c3f81b483e980af8ccf7da4c71a6d3c3b0c72e2b",
+    "columns": 257,
+    "integer_terms": 1407348,
+    "raw_bytes": 35423799
+  },
+  "parallel_report": {
+    "status": "PASS_EXACT_PARTIAL_OPERATION_REPLAY_ONLY_NO_FULL_RANK_UPPER",
+    "initial_sources": 344,
+    "exact_generic_pivots": 5,
+    "exact_row_divisions": 325,
+    "exact_column_divisions": 99,
+    "exact_duplicate_relations": 0,
+    "nonzero_residual_source_columns": 257,
+    "remaining_integer_terms": 1407348,
+    "seconds": 8.51658
+  }
+}

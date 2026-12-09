@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "scope": "Every irreducible cuspidal leading cubic; independent audit pending.",
+  "canonical_leading_pair": "gamma=1, F=x^3+y^2*z",
+  "gamma0_excluded": {
+    "gamma": 0,
+    "rank": 57,
+    "degree4_dimension": 24
+  },
+  "PBW_overlap": {
+    "(1, 0, 2)": 1,
+    "(1, 1, 2)": 3,
+    "(0, 0, 0)": -3,
+    "(1, 0, 0)": -9,
+    "(1, 1, 0)": -6,
+    "(1, 1, 1)": -6
+  },
+  "rank_examples": [
+    {
+      "gamma": 0,
+      "rank": 57,
+      "degree4_dimension": 24
+    },
+    {
+      "gamma": 1,
+      "rank": 66,
+      "degree4_dimension": 15
+    }
+  ],
+  "full_normalized_leading_stabilizer": [
+    "iv - 1",
+    "kap - 1",
+    "u",
+    "v",
+    "s",
+    "t - 1",
+    "r - 1"
+  ],
+  "amplitude_normalization": "diag(eta^2,eta^3,1), eta=1/rho; det=eta^5, cubic multiplier=eta^6",
+  "unique_translation": true,
+  "quadratic_complement": [
+    "x*y",
+    "x*z",
+    "z^2"
+  ],
+  "weights": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+  ],
+  "full_isomorphisms": "c diag(t,1,1,1), Qprime=tQ, Rprime=t^2R",
+  "automorphisms": {
+    "Q_nonzero": "Gm",
+    "Q_zero_R_nonzero": "Gm x C2",
+    "Q_R_zero": "Gm^2"
+  }
+}

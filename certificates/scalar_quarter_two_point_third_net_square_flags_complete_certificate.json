@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,N3 plane restriction and dim(U intersect aV)=2;classification complete when a² belongs to U.",
+  "plane_stabilizer": "b -> B b+X d,c -> C c,d -> D d;BCD!=0",
+  "square_flag_orbits": [
+    "b",
+    "b+c",
+    "c",
+    "c+d",
+    "d"
+  ],
+  "square_free_flag_orbits": [
+    "<b,c>",
+    "<b,c-d>",
+    "<c,d>",
+    "<b,d>",
+    "<b-c,d>"
+  ],
+  "conclusion": "Every square-containing flag is exactly the Ore families O2(P,Q),O1(h),O0 and coefficient conjugates, with ordinary isomorphism conditions and full graded automorphism groups from329.",
+  "constituent_certificates": [
+    "scalar_quarter_two_point_third_net_mixed_square_flag_excluded_certificate.json",
+    "scalar_quarter_two_point_third_net_ac_square_flag_complete_certificate.json",
+    "scalar_quarter_two_point_third_net_mixed_cd_square_flag_excluded_certificate.json",
+    "scalar_quarter_two_point_third_net_ab_square_flag_excluded_certificate.json",
+    "scalar_quarter_two_point_third_net_ad_square_flag_excluded_certificate.json"
+  ],
+  "limitations": [
+    "Independent audit and novelty search remain pending.",
+    "The five square-free flags,restriction dimension four,and other global strata remain incomplete."
+  ]
+}

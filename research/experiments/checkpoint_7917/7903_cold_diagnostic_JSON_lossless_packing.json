@@ -1,0 +1,38 @@
+{
+  "status": "PASS_ALL_ORIGINAL_COLD_DIAGNOSTIC_BYTES_PRESERVED_FULL_RAW_SHA_EQUAL_BEFORE_RAW_RECLAIM",
+  "records": [
+    {
+      "raw_path": "/tmp/as4-research/7481_virtual260_degree4_anchor_constraints.json",
+      "packed_path": "/tmp/as4-research/7481_virtual260_degree4_anchor_constraints.json.gz",
+      "raw_bytes": 96159429,
+      "packed_bytes": 17300706,
+      "raw_sha256": "a7f45a2d709f6776874a94d7860d139d2aee90be54817c9809bda0d89bbe8918",
+      "restore_command": "gzip -dc /tmp/as4-research/7481_virtual260_degree4_anchor_constraints.json.gz > /tmp/as4-research/7481_virtual260_degree4_anchor_constraints.json"
+    },
+    {
+      "raw_path": "/tmp/as4-research/7490_virtual260_degree4_eleven_anchor_constraints.json",
+      "packed_path": "/tmp/as4-research/7490_virtual260_degree4_eleven_anchor_constraints.json.gz",
+      "raw_bytes": 57627571,
+      "packed_bytes": 10365352,
+      "raw_sha256": "34e3c5b765c8d723ef302f541e0ae43d0b0a22e710a2865a181b1730f38ee365",
+      "restore_command": "gzip -dc /tmp/as4-research/7490_virtual260_degree4_eleven_anchor_constraints.json.gz > /tmp/as4-research/7490_virtual260_degree4_eleven_anchor_constraints.json"
+    },
+    {
+      "raw_path": "/tmp/as4-research/7506_lazy259_degree3_point_constraints.json",
+      "packed_path": "/tmp/as4-research/7506_lazy259_degree3_point_constraints.json.gz",
+      "raw_bytes": 47420264,
+      "packed_bytes": 8536512,
+      "raw_sha256": "62713b6d91eb32f9ef5354eb61cb45b04529d4c1cf9f342a40f1a2e5b93df81c",
+      "restore_command": "gzip -dc /tmp/as4-research/7506_lazy259_degree3_point_constraints.json.gz > /tmp/as4-research/7506_lazy259_degree3_point_constraints.json"
+    },
+    {
+      "raw_path": "/tmp/as4-research/7502_virtual260_degree4_fifteen_anchor_constraints.json",
+      "packed_path": "/tmp/as4-research/7502_virtual260_degree4_fifteen_anchor_constraints.json.gz",
+      "raw_bytes": 42267272,
+      "packed_bytes": 7602661,
+      "raw_sha256": "ca1c968949f3a89f93789411bfb04013cd8ed587342bd0c7202da7925db60dbe",
+      "restore_command": "gzip -dc /tmp/as4-research/7502_virtual260_degree4_fifteen_anchor_constraints.json.gz > /tmp/as4-research/7502_virtual260_degree4_fifteen_anchor_constraints.json"
+    }
+  ],
+  "active_exact_source_pools_physical_bases_root_and_operators_unchanged": true
+}

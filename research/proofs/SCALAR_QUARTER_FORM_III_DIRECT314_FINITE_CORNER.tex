@@ -1,0 +1,46 @@
+\section{第三形式の同時角 $t=\lambda$, $p=1$ の全比率排除}
+\label{sec:scalar-quarter-form-iii-direct314-finite-corner}
+節\ref{sec:scalar-quarter-form-iii-transverse-parents} の親座標が $t=\lambda,p=1$ となる
+元 AS 代数は、いずれの中山符号にも存在しない。
+
+\begin{proof}
+$\lambda\ne0$ かつ $t\ne p$ から $\lambda\ne1$ である。
+親の二十四行 $R$ の核は全ての $(k,j)$ で次の平面を含む。
+\[
+   (\lambda q,0,0,q,0,-z,-\lambda z,-\lambda z,-\lambda^2q-z,\lambda^3q/2,0,z),
+     \qquad (q,z)\in\Bbbk^2 .
+\]
+この平面で元の主 Pfaffian $P$ は恒等的に零となる。
+列 $(0,1,2,3,4,5,6,7,8,10)$ を使う十次小行列式のうち、
+下表の行を取った値を示す。最右列では $\lambda$, $\lambda-1$ と非零有理数の因子を省いた。
+\[
+\begin{array}{c|l|l}
+ (k,j)&\text{行の番号}&\text{小行列式の残りの因子}\\ \hline
+ (k,j)&1,2,3,4,7,8,11,12,13,14&(j-1)^2(j+1)(k-1)^2(k+1)^2\\
+ (1,j)&1,2,7,8,11,12,13,14,17,18&j(j-1)^2(j+1)\\
+ (-1,j)&1,3,4,7,8,9,12,13,14,17&(j-1)^2(j+1)\\
+ (1,0)&1,2,7,8,11,12,13,14,17,20&1\\
+ (1,-1)&1,2,7,8,11,12,13,14,18,19&1\\
+ (-1,-1)&1,3,4,7,8,9,12,13,14,18&1
+\end{array}
+\]
+この角を保つ生成元反射は $k,j$ を交換する。従って $(1,1)$ 以外の全ての比率で核は先の平面に
+一致し、$P=0$ である。
+
+$(k,j)=(1,1)$ では、行 $(1,2,7,8,11,12,13,18,20)$ と列 $0,\ldots,8$ の小行列式が
+$-8\lambda^4$ である。$a=v_9$, $b=v_{10}$, $c=v_{11}$,
+$N=(\lambda^2-2\lambda)b+2a$ と置く。核の全てのベクトルは
+\[
+ \big((N+\lambda b)/\lambda^2,-\lambda b,-b,N/\lambda^3,-\lambda b/2,
+ (2-\lambda)b-c,\lambda(b-c),-\lambda((\lambda-2)b+c),-(N+\lambda c)/\lambda,a,b,c\big)
+\]
+で尽くされる。元の行列に戻すと
+\[
+        P=b^2(\lambda-1)^3(N+\lambda c)/\lambda^2,
+        \qquad
+        2\operatorname{Pf} C_{(0,1,2,3,4,5,6,11)}=-bP.
+\]
+階数六と $P\ne0$ から $b=0$ となり、第一式に矛盾する。Gaussian 共役で両符号に従う。
+\end{proof}
+\path{code/verify_scalar_quarter_form_III_direct314_finite_corner.py} は元の共通核、
+小行列式、例外比率の核と二つの Pfaffian を有理係数で検証する。

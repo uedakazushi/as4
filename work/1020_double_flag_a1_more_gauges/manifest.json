@@ -1,0 +1,152 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 8,
+  "completed": 8,
+  "reports": [
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v1plusv5zero_v9zero",
+      "source": "/workspace/as4/work/1020_double_flag_a1_more_gauges/double3_flag_a_eps1_v1plusv5zero_v9zero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "4": "1 - v2/2",
+        "5": "-v1",
+        "9": "0",
+        "3": "0",
+        "7": "0",
+        "14": "0"
+      },
+      "script_sha256": "0477740de63ad90c1e9cefc409c846e839f7d856f99699435009e638be1ce38c",
+      "status": "PROPER",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v1plusv5zero_Gzero",
+      "source": "/workspace/as4/work/1020_double_flag_a1_more_gauges/double3_flag_a_eps1_v1plusv5zero_Gzero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "4": "1 - v2/2",
+        "5": "-v1",
+        "9": "0",
+        "3": "0",
+        "7": "0",
+        "10": "-v2 - v6"
+      },
+      "script_sha256": "a5bed3c071fe02b9714132d55ca8b2724c538ed9ba053fa68b5b4cc2f09ad5c8",
+      "status": "UNIT",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v1plusv5zero_v9one_Gzero",
+      "source": "/workspace/as4/work/1020_double_flag_a1_more_gauges/double3_flag_a_eps1_v1plusv5zero_v9one_Gzero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "4": "1 - v2/2",
+        "5": "-v1",
+        "9": "1",
+        "6": "0",
+        "3": "0",
+        "10": "-v2"
+      },
+      "script_sha256": "9444420f7fe1657d8ef226392a50791fc4ae3a375cfb49dee3c1cbdda068f7b4",
+      "status": "UNIT",
+      "seconds": 0.02,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v1zero_v2zero",
+      "source": "/workspace/as4/work/1020_double_flag_a1_more_gauges/double3_flag_a_eps1_v1zero_v2zero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "0",
+        "2": "0",
+        "4": "1 - v5",
+        "7": "0",
+        "12": "0"
+      },
+      "script_sha256": "5556e53b276163cb8354682f88bb906df0e4c2aeb48a9edcb4251849407fa9c5",
+      "status": "UNIT",
+      "seconds": 0.02,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v9zero_v7zero",
+      "source": "/workspace/as4/work/1020_double_flag_a1_more_gauges/double3_flag_a_eps1_v9zero_v7zero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "3": "0",
+        "7": "0",
+        "12": "0"
+      },
+      "script_sha256": "46be7c85d4d7cfaa288917418b41ae65e81275535909b9fc280292a169e07f4c",
+      "status": "PROPER",
+      "seconds": 0.06,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v1zero_v5zero",
+      "source": "/workspace/as4/work/1020_double_flag_a1_more_gauges/double3_flag_a_eps1_v1zero_v5zero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "0",
+        "5": "0",
+        "4": "1 - v2/2",
+        "3": "0",
+        "13": "0"
+      },
+      "script_sha256": "6121bc94dac8cf07f765b63eeef833694993017b47f1a9806b245ab070f64cbb",
+      "status": "UNIT",
+      "seconds": 0.01,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v1v2v5zero",
+      "source": "/workspace/as4/work/1020_double_flag_a1_more_gauges/double3_flag_a_eps1_v1v2v5zero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "0",
+        "2": "0",
+        "5": "0",
+        "4": "1"
+      },
+      "script_sha256": "9479ab32c04730339f11043b2650703b7a6ea9b338e4828692510d76e395dcc0",
+      "status": "UNIT",
+      "seconds": 0.02,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v9zero_Fzero",
+      "source": "/workspace/as4/work/1020_double_flag_a1_more_gauges/double3_flag_a_eps1_v9zero_Fzero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "3": "0",
+        "12": "0"
+      },
+      "script_sha256": "be7fc00795ebe6a56312258674e8f704f80744a2db2b447a2c9b6c699e433d4f",
+      "status": "PROPER",
+      "seconds": 0.1,
+      "returncode": 0
+    }
+  ]
+}

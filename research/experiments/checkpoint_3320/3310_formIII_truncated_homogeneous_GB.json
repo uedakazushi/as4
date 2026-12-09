@@ -1,0 +1,37 @@
+{
+  "status": "HOMOGENEOUS_DEGREE5_GENERIC_FIELD_MEMBERSHIP_DISCOVERY",
+  "plane_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+  ],
+  "cleared_plane_forms": [
+    "v1*ell^2 + 1/2*v10*ell^3 + v10*ell^2 - 1/2*v10*ell",
+    "v2*ell^2 + v10*ell^2 - 1/2*v11*ell^2 + v11*ell - 1/2*v11",
+    "v3*ell^2 - v10*ell - v11",
+    "v4*ell^2 + 3/4*v10*ell^3 - 1/2*v10*ell^2 + 1/4*v10*ell + 1/2*v11*ell^2 - v11*ell + 1/2*v11",
+    "v5*ell^2 + v10*ell^3 - 2*v10*ell^2 + 2*v11*ell^2 - 2*v11*ell + v11",
+    "v7*ell^2 + 1/2*v10*ell^4 - v10*ell^3 - 1/2*v10*ell^2 + v11*ell^3",
+    "v8*ell^2 + 3/2*v10*ell^3 - v10*ell^2 + 1/2*v10*ell + 3*v11*ell^2 - 2*v11*ell + v11",
+    "v9*ell^2 - 1/2*v10*ell^4 - 1/2*v10*ell^2 - v11*ell^3 + v11*ell^2 - 1/2*v11*ell"
+  ],
+  "results": [
+    {
+      "characteristic": 32003,
+      "status": "TIMEOUT_NO_CONCLUSION",
+      "limit": 40
+    },
+    {
+      "characteristic": 0,
+      "status": "TIMEOUT_NO_CONCLUSION",
+      "limit": 90
+    }
+  ],
+  "all_closed_or_native_QQ_identity_proof": false,
+  "seconds": 138.57857299498573
+}

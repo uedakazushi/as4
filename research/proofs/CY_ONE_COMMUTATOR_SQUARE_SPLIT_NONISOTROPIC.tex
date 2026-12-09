@@ -1,0 +1,161 @@
+\clearpage
+\section{平方・分裂二次式追加型の非等方外側枝}
+\label{sec:cy-one-commutator-square-split-nonisotropic}
+同じ射影$U=\langle ac,ad,bc,bd,a^2+cd\rangle$で、
+実交換子が$s[a,b]$, $s\ne0$の場合へ移る。
+本節では$\delta=1/16-\gamma/2\ne0$を仮定し、$\delta=0$は次の課題に残す。
+
+\begin{theorem}\label{thm:cy-square-split-nonisotropic-complete}
+本節の全AS正則代数は次の四族に分類される。
+\[
+\begin{array}{c|c|c|c|c|l}
+ \text{型}&p&q&r&D&\text{同型条件}\\\hline
+ C(s,z)&z&s/2&1&z&(s,z)\sim(-s,z)\\
+ L(s,h)&0&h+s/2&0&-h^2&(s,h)\sim(-s,-h),\ h\ne0\\
+ N(s)&1&s/2&0&0&s\sim-s\\
+ Z(s)&0&s/2&0&0&s\sim-s
+\end{array}
+\]
+共通のパラメータ範囲は
+\[
+ s\ne0,\qquad D\ne-s^2/4,\qquad
+ \kappa:=s^2+4D+1/4,\qquad \kappa^2\ne s^2.
+\tag{SN1}
+\]
+各行の関係空間は
+\[
+ [a,b]=0,\qquad a^2+cd+\frac\gamma s[c,d]=0,\qquad
+ U_0+KB_0^{\mathsf T}A_0^{-1}=0,
+\tag{SN2}
+\]
+\[
+ B_0=(0,H,0),\qquad
+ H=\begin{pmatrix}
+ 0&p&0&q-s\\p&0&q-s&0\\0&q&0&r\\q&0&r&0
+ \end{pmatrix},\qquad
+ \gamma=\frac18-2q(q-s)+2pr=\frac\kappa2
+\]
+で与えられる。全許容値でPBW、AS正則かつCYである。
+異なる行間に同型はなく、各行の全同型条件は表の通りである。
+条件$\kappa^2=s^2$を満たす候補は全て$\dim A_3\ge21$となるため正則性から除外される。
+\end{theorem}
+
+\paragraph{全非等方解の線形化}
+前節の全$B$で$x_9=s$, $x_{10}=\cdots=x_{14}=0$と置く。
+交差階数条件は$H^{\mathsf T}J_4H=\delta J_4$である。
+$T=HJ_4$、$J_4$についての随伴を$*$とすると、
+\[
+ T^*T=\delta I,\qquad
+ K:=T-T^*=\operatorname{diag}(-s,s,-s,s).
+\]
+$\delta\ne0$より$T$は可逆で、$T^*=\delta T^{-1}$なので$[T,K]=0$となる。
+この線形方程式は$s\ne0$の下で
+\[
+ x_0=x_2=x_3=x_4=x_6=x_8=0
+\]
+を与える。残る係数を$p=x_1,q=x_5,r=x_7$と書くと、
+Schur条件はただ一つ
+\[
+ pr=q(q-s)-\delta
+\tag{SN3}
+\]
+となる。外側二座標のSchur条件は自動的に満たされ、関係空間は(SN2)となる。
+従ってここまでに候補の取り落としはない。
+
+\paragraph{四つの係数軌道}
+全生成元変換は$\operatorname{diag}(P,Q)$で、
+\[
+ P=\begin{pmatrix}u&v\\0&w\end{pmatrix},\qquad
+ Q=\begin{pmatrix}z_0&0\\0&u^2/z_0\end{pmatrix}
+ \quad\text{または}\quad
+ Q=\begin{pmatrix}0&z_0\\u^2/z_0&0\end{pmatrix},
+ \qquad uwz_0\ne0.
+\tag{SN4}
+\]
+ここでは$s$を1へ規格化できない。対角成分は$s$を保ち、反対角成分だけが$s$を$-s$へ移す。
+\[
+ S=\begin{pmatrix}p&q-s/2\\q-s/2&r\end{pmatrix},
+ \qquad D=\det S=-\delta-s^2/4
+\]
+への作用は、それぞれ$S\mapsto PSP^{\mathsf T}/\det P$と、その符号反転である。
+この作用と$s$の符号作用を、全トップ上の恒等式として検証する。
+
+$r\ne0$では上三角の非対角成分で交差項を消し、相対拡大で$r=1$にできる。
+その結果$S=\operatorname{diag}(D,1)$となり、$C(s,z)$を得る。
+$r=0$、$q-s/2\ne0$では$p=0$とでき、非零の交差係数$h=q-s/2$が残り、$L(s,h)$を得る。
+$r=q-s/2=0$では$p\ne0$を$p=1$とした$N(s)$と、$p=0$の$Z(s)$に分かれる。
+反対角成分は$C,N,Z$で$s$の符号を反転し、$L$では$(s,h)$を同時反転する。
+以上の零・非零条件と不変係数から、表の全同型条件と行間の非重複が従う。
+
+全自己同型は次の$\operatorname{diag}(P,Q)$で尽くされる。
+$u,w,z_0\ne0$、$v$は任意とする。
+\[
+\begin{array}{c|c|c}
+ \text{型}&P&Q\\\hline
+ C&uI&\operatorname{diag}(z_0,u^2/z_0)\\
+ L&\operatorname{diag}(u,w)&\operatorname{diag}(z_0,u^2/z_0)\\
+ N&\begin{pmatrix}u&v\\0&u\end{pmatrix}&\operatorname{diag}(z_0,u^2/z_0)\\
+ Z&\begin{pmatrix}u&v\\0&w\end{pmatrix}&\operatorname{diag}(z_0,u^2/z_0)
+\end{array}
+\]
+$s\ne0$なので反対角成分はどの行でも自己同型を追加しない。
+これらは(SN4)における$S$の全安定化群であり、保存性も全トップ上で確認した。
+
+\paragraph{Ore表示と一様な正則性}
+$X=(a,b)^{\mathsf T}$、$\kappa=2\gamma$とする。
+$\kappa\ne\pm s$なら(SN2)を
+\[
+ [a,b]=0,\quad cX=MXc,\quad dX=M^{-1}Xd,
+ \qquad dc=\frac{\kappa+s}{\kappa-s}cd+\frac{2s}{\kappa-s}a^2
+\tag{SN5}
+\]
+と解ける。ここで
+\[
+ M=\frac1{\kappa-s}
+ \begin{pmatrix}
+ \kappa-2q+s-1/2&-2r\\2p&\kappa+2q-s-1/2
+ \end{pmatrix},\qquad
+ \det M=\frac{\kappa+s}{\kappa-s}.
+\]
+実際の逆行列は
+\[
+ M^{-1}=\frac1{\kappa+s}
+ \begin{pmatrix}
+ \kappa+2q-s-1/2&2r\\-2p&\kappa-2q+s-1/2
+ \end{pmatrix}
+\]
+であり、(SN3)を使って積が恒等行列となる。
+これは$k[a,b]$に$c$、次に$d$を加える次数付きOre拡大である。
+二段目の自己同型は$X\mapsto M^{-1}X$, $c\mapsto\det(M)c$であり、
+歪微分は$X\mapsto0$, $c\mapsto2s a^2/(\kappa-s)$である。
+適合条件は、二つの線形作用が逆であることと、$k[a,b]$が可換であることから従う。
+さらに検証器は$a<b<c<d$で四つの三次重なりを直接解消する。
+従って全許容値でPBW、Hilbert級数$(1-t)^{-4}$、Koszulである。
+
+六つの逆順積を解く係数行列式と、最初の平坦化の列$0,1,6,7$の小行列式は、それぞれ
+\[
+ \frac{(\kappa-s)^2(\kappa+s)}{2s},\qquad
+ \frac{s^2(\kappa^2-s^2)}4
+\]
+である。中間階数6と巡回性と合わせ、全許容値で双対のFrobenius性、AS正則性、CY性が従う。
+この議論は$\gamma\ne0$を仮定せず、$\gamma=0$の点にも適用される。
+
+\paragraph{全共鳴値の排除}
+反対角成分により$\kappa=-s$を$\kappa=s$へ移せる。
+四族における後者の全候補は
+\[
+ C:\ z=-(s-1/2)^2/4,\qquad
+ L:\ h=\pm(s-1/2)/2,\qquad
+ N,Z:\ s=1/2
+\]
+である。$C,L$の各枝で全関係行列は$s$の多項式となる。
+三次の全$VR+RV$行列は$48\times64$であり、その$\mathbb Q(s)$上の階数は
+三枝とも43である。従って全44次小行列式が多項式恒等的に零で、
+特殊値を含めて$\dim A_3\ge64-43=21$となる。
+$N$では有理数上の階数43、$Z$では42であり、それぞれ三次元数21、22となる。
+どの場合も所要の三次元数20に反する。これで共鳴値を全て排除した。
+
+\texttt{verify\_cy\_one\_commutator\_square\_split\_nonisotropic.py}は、
+線形化、全Schur条件、全群作用、一般係数のPBW、二つの小行列式、
+五つの共鳴枝の一様階数と全自己同型を検証する。
+$\delta=0$ の外側枝を含む分類は系\ref{cor:cy-square-split-external-complete}に従う。

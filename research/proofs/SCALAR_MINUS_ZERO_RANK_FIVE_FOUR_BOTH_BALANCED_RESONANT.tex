@@ -1,0 +1,73 @@
+\subsection{両対合非零で釣り合う場合の全固有値比の平方係数と二共鳴}
+\label{subsec:minus-zero-rank-five-four-both-balanced-resonant}
+\begin{proposition}\label{prop:minus-zero-rank-five-four-both-balanced-resonant}
+四混合係数を $(1,k,1,1)$ とし、$ut\ne0$, $K=k+1=tu$ とする。
+全固有値比 $R\ne0,1$ で、候補は次の平方係数を持つ。
+\begin{align*}
+ q&=\beta u/t,& \eta&=(R^2+1)K/2-R^2kq,\\
+ D&=q\eta+2(R-1)(kq-\eta/R)/K-1-(R-1)^2/R,\\
+ t^2&=(R-1)^2/D,&u&=K/t,&
+ \beta&=t^2q/K,\quad\gamma=t^2\eta/K .
+\end{align*}
+$D\ne0$, $kK\ne0$, $(q,\eta)\ne(0,0)$ とする。
+さらに $R^2\ne-1$ で
+\[
+       \beta u^2=2\qquad\text{または}\qquad\gamma u^2=2k
+\]
+ならば、指定された四次元 AS 正則代数は存在しない。
+\end{proposition}
+\begin{proof}
+旗の第一条件の左辺から右辺を引いたものを $F$ とする。
+第三モーメントは全係数で
+\[
+ M_3\equiv
+ \frac{[2\gamma+2R^2 k\beta-(R^2+1)t^2]^2}{R^3(R-1)}
+ \pmod F
+\]
+である。実際、$k=tu-1$ を代入し、旗の漸化式から求めた左辺と右辺の差を $F$ で割ると、
+分母の因子は $R,u,R-1$ のみである。等方性は分子を零にし、$\eta=\gamma u/t$ の表示が従う。
+残った第一条件は $t^2D=(R-1)^2$ なので、入力条件の整理で特殊値を失わない。
+
+全体の平坦化条件もこの三つの入力 $(R,k,q)$ と $t$ の符号で書ける。
+$S$ を元の四混合方向の対称係数行列を $t$ で割ったものとする。
+$v=(1,k,1,1)^{\mathsf T}$, $j=(1,k,-1,-1)^{\mathsf T}$, $\delta=1-R$,
+$H=((kq,\eta,q,\eta)^{\mathsf T}-v)/K$, $h=(q\eta-1)/K$ と置く。
+$Z_2$ を対角零、反対角一の二行二列行列とし、
+$M=S-Z_2\otimes(Z_2+\operatorname{diag}(q,\eta))$, $N=S-vv^{\mathsf T}/K$ とする。
+旗の定理の可逆行列 $O$ に対して、元の残差の四ブロックは次の四式が零となることに同値である。
+\[
+ \begin{aligned}
+ &t^2(MO^{-1}N+jH^{\mathsf T}/\delta)-O^{\mathsf T}, &&MO^{-1}H+jh/\delta,\\
+ &j^{\mathsf T}O^{-1}N+KH^{\mathsf T}/\delta, &&t^2(j^{\mathsf T}O^{-1}H+Kh/\delta)-\delta .
+ \end{aligned}
+\]
+右上と左下はそれぞれ元の式を $t^3,t$ で割った。最後の式は上の平方条件で恒等的に零である。
+
+列交換を倍率 $(-R/k,-R,1,1)$ と奇部分の係数 $-R$ で正規化すると
+係数の変換は
+\[
+ (R,k,t,u,\beta,\gamma)\longmapsto
+ (1/R,1/k,-t/R,-Ru/k,k\gamma/R^2,k\beta/R^2)
+\]
+となる。
+よって二共鳴は交換され、$q=2/K$ の場合だけでよい。
+$D=(k-1)^2/K^2$ となり $k=1$ は不可能で、
+$t=\pm (R-1)K/(k-1)$, $\gamma u^2=[R^2(k-1)^2+K^2]/2$。
+以下の文字は $S$ の係数、すなわち元の係数を $t$ で割ったものである。
+$n=d-1/2$, $h_0=k-1$, $V=(R^2-1)h_0^2/(8K)$, $B=(R^2-1)K/2$,
+$J=(R+1)h_0/[2(R-1)K]$ とすれば全候補は
+\begin{align*}
+ a=c=l&=1/K,& b&=k/K+J-n,& m&=1/K-J-n,\\
+ g&=k^2/K+V+Rh_0n-Bn^2,& p&=1/K+V-Rh_0n-Bn^2,\\
+ i&=k/K+(3R^2+1)h_0^2/(8K)+Bn^2
+\end{align*}
+の全 $n\in k_0$ である。代入すれば四ブロックが零になる。逆は残差の分子から
+八式の分子へのイデアル所属を、$\mathbb Q(R,k)$ 上の多項式行列の持ち上げと
+再乗算で証明する。各係数の分母の因子は $R,R-1,R^2+1,k,k-1,k+1$ に限られる。
+従って $R^2\ne-1$ の全点に及ぶ。$R=-1$ では二次項が消える。
+
+各符号について元の六対称列から得る商の次元は $\mathbb Q(R,k,d)$ 上で次数二、三、四の順に
+$10,20,37$ となる。自由語の全関係行列の階数は特殊化で増えない。
+各許容点で全列階数が六であり、従って全点で次数四の次元は $37$ 以上となり、必要な $35$ を超える。
+$R^2=-1$ では上記二共鳴が一致し、持ち上げで反転した因子が消えるため、この排除の範囲から外れる。
+\end{proof}

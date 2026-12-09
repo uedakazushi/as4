@@ -1,0 +1,7 @@
+from pathlib import Path
+import subprocess,os,json,time
+start=time.monotonic();p=Path('work/3012_eta1_49_cubic_candidate_open.sing').read_text();old='ring R=0,(hh,ee,'+','.join(['v'+str(i)for i in range(11)]+['xi'])+'),dp;';new='ring R=(0,xi),(hh,'+','.join('v'+str(i)for i in range(11))+'),dp;';assert old in p;p=p.replace(old,new).replace(',ee*xi*(xi-2)*(xi+2)*(2*xi+5)-1','');assert 'ee'not in p.split('print("ETA1_49_INPUT_READY")')[0];path=Path('work/3015_eta1_generic_parameter_field.sing');path.write_text(p);env=os.environ.copy();env['LD_LIBRARY_PATH']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu';env['SINGULAR_PROCS_DIR']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD'
+try:
+ rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',str(path)],env=env,text=True,capture_output=True,timeout=90);valid=rr.returncode==0 and not any(l.lstrip().startswith('?')for l in rr.stdout.splitlines());complete=valid and'ETA1_49_GB_COMPLETE'in rr.stdout.splitlines();out={'status':'EXACT_GENERIC_ETA1_49_GB_COMPLETE'if complete else'CAS_FAILURE_OR_INCOMPLETE','stdout':rr.stdout,'stderr':rr.stderr,'returncode':rr.returncode,'seconds':time.monotonic()-start};print(out,flush=True)
+except subprocess.TimeoutExpired as e:out={'status':'TIMEOUT_NO_GENERIC_ETA1_COVERAGE_RESULT','partial_stdout':str(e.stdout),'seconds':time.monotonic()-start};print(out,flush=True)
+Path('work/3015_eta1_generic_parameter_field.json').write_text(json.dumps(out,indent=2)+'\n')

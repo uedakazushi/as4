@@ -1,0 +1,217 @@
+{
+  "status": "PASS_EXACT_S21_BATCH_SOURCE_UNIT_GAUSSIAN_ALL_CHANGED_CELL_INTEGER_IDENTITIES",
+  "input_raw_sha256": "cd61e14611b3f32a9d39407dc88a9a1e59c2dcbc0f3f9f8c5c61f4943243b2d8",
+  "input_raw_bytes": 280771899,
+  "input_source_count": 794,
+  "output_source_count": 784,
+  "nonzero_output_sources": 777,
+  "targets": 3,
+  "completed_steps": 10,
+  "stop": "time_guard_between_complete_steps",
+  "all_changed_actual_cell_ZZ_identities": 1491928,
+  "actual_target_numerator_plusone_rejections": 26,
+  "output_rows": 436,
+  "output_cells": 320314,
+  "output_unknown_numerator_terms": 12534054,
+  "all_targets_zero": false,
+  "target_rows": [
+    436,
+    436,
+    436
+  ],
+  "target_unknown_numerator_terms": [
+    20013,
+    24645,
+    24299
+  ],
+  "output_raw_sha256": "d983441688b2088ac5bc23e55e3be350264f30de485e7d4ca45e96d8a4b87013",
+  "output_raw_bytes": 286527432,
+  "trace_raw_sha256": "91d2321a519c62fea49acb421339fbae78d6756ec45356491daa84d78409b58e",
+  "trace_raw_bytes": 3211747,
+  "peak_RSS_MB": 366.652,
+  "seconds": 51.9161,
+  "literal_steps": [
+    {
+      "step": 0,
+      "pivot_source_key": 294,
+      "pivot_word": 1168248930304,
+      "pivot_cells": 428,
+      "selection_score": 19732462,
+      "changed_columns": 417,
+      "all_changed_cell_ZZ_identities": 178476,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 793,
+      "RSS_MB": 366.152,
+      "elapsed_seconds": 11.0153,
+      "target_rows": [
+        448,
+        448,
+        449
+      ]
+    },
+    {
+      "step": 1,
+      "pivot_source_key": 223,
+      "pivot_word": 1099512676609,
+      "pivot_cells": 420,
+      "selection_score": 20106834,
+      "changed_columns": 479,
+      "all_changed_cell_ZZ_identities": 201180,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 792,
+      "RSS_MB": 366.277,
+      "elapsed_seconds": 15.6276,
+      "target_rows": [
+        447,
+        447,
+        448
+      ]
+    },
+    {
+      "step": 2,
+      "pivot_source_key": 1031,
+      "pivot_word": 16785424,
+      "pivot_cells": 319,
+      "selection_score": 20123002,
+      "changed_columns": 670,
+      "all_changed_cell_ZZ_identities": 213730,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 791,
+      "RSS_MB": 366.277,
+      "elapsed_seconds": 21.2369,
+      "target_rows": [
+        446,
+        446,
+        447
+      ]
+    },
+    {
+      "step": 3,
+      "pivot_source_key": 251,
+      "pivot_word": 68737306624,
+      "pivot_cells": 317,
+      "selection_score": 20185942,
+      "changed_columns": 675,
+      "all_changed_cell_ZZ_identities": 213975,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 790,
+      "RSS_MB": 366.277,
+      "elapsed_seconds": 26.8738,
+      "target_rows": [
+        445,
+        445,
+        446
+      ]
+    },
+    {
+      "step": 4,
+      "pivot_source_key": 1623,
+      "pivot_word": 536870929,
+      "pivot_cells": 421,
+      "selection_score": 20863760,
+      "changed_columns": 447,
+      "all_changed_cell_ZZ_identities": 188187,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 789,
+      "RSS_MB": 366.402,
+      "elapsed_seconds": 31.3783,
+      "target_rows": [
+        440,
+        440,
+        442
+      ]
+    },
+    {
+      "step": 5,
+      "pivot_source_key": 1232,
+      "pivot_word": 268435729,
+      "pivot_cells": 442,
+      "selection_score": 202296,
+      "changed_columns": 6,
+      "all_changed_cell_ZZ_identities": 2652,
+      "actual_target_numerator_plusone_rejections": 1,
+      "source_count_after": 788,
+      "RSS_MB": 366.402,
+      "elapsed_seconds": 31.5472,
+      "target_rows": [
+        440,
+        440,
+        441
+      ]
+    },
+    {
+      "step": 6,
+      "pivot_source_key": 1245,
+      "pivot_word": 8858370304,
+      "pivot_cells": 391,
+      "selection_score": 12135078,
+      "changed_columns": 232,
+      "all_changed_cell_ZZ_identities": 90712,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 787,
+      "RSS_MB": 366.402,
+      "elapsed_seconds": 34.4454,
+      "target_rows": [
+        439,
+        439,
+        440
+      ]
+    },
+    {
+      "step": 7,
+      "pivot_source_key": 1340,
+      "pivot_word": 301990144,
+      "pivot_cells": 425,
+      "selection_score": 17634644,
+      "changed_columns": 270,
+      "all_changed_cell_ZZ_identities": 114750,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 786,
+      "RSS_MB": 366.402,
+      "elapsed_seconds": 38.1787,
+      "target_rows": [
+        438,
+        438,
+        439
+      ]
+    },
+    {
+      "step": 8,
+      "pivot_source_key": 350,
+      "pivot_word": 81604378624,
+      "pivot_cells": 400,
+      "selection_score": 21553376,
+      "changed_columns": 401,
+      "all_changed_cell_ZZ_identities": 160400,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 785,
+      "RSS_MB": 366.402,
+      "elapsed_seconds": 43.014,
+      "target_rows": [
+        436,
+        436,
+        437
+      ]
+    },
+    {
+      "step": 9,
+      "pivot_source_key": 635,
+      "pivot_word": 141733924864,
+      "pivot_cells": 422,
+      "selection_score": 21565104,
+      "changed_columns": 303,
+      "all_changed_cell_ZZ_identities": 127866,
+      "actual_target_numerator_plusone_rejections": 1,
+      "source_count_after": 784,
+      "RSS_MB": 366.402,
+      "elapsed_seconds": 46.5921,
+      "target_rows": [
+        436,
+        436,
+        436
+      ]
+    }
+  ],
+  "inverse_formula": "Every changed old column is the new residual plus its literal multiplier times the literal pivot; all untouched cells are copied literally.",
+  "scope": "Exact coefficient-module equivalence on the declared S21 ring only. Original AS interpretation requires the original prefix and frozen AS coefficient-domain bindings; full AS4 classification remains separate."
+}

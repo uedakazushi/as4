@@ -1,0 +1,13 @@
+MARKOWITZ_EXACT_PIVOT cubic 5 column 39 terms 59308 seconds 0.3676380530014285
+MARKOWITZ_EXACT_PIVOT cubic 10 column 30 terms 297802 seconds 2.98879747200408
+MARKOWITZ_EXACT_PIVOT cubic 15 column 52 terms 518353 seconds 10.20065971800068
+MARKOWITZ_EXACT_PIVOT cubic 20 column 41 terms 474059 seconds 18.25583256399841
+MARKOWITZ_EXACT_PIVOT cubic 25 column 35 terms 789641 seconds 28.82131414700416
+Traceback (most recent call last):
+  File "/workspace/as4/work/5711_generic_markowitz_quotient.py", line 74, in <module>
+    assert nmod_mat([[sample(v)for v in row]for row in src3],prime).rank()==44;R3,piv3=echelon(src3,44,'cubic');nf3,free3=normal_forms(R3,piv3,64);verify_projection(src3,nf3,20);print('GENERIC_A3_NORMAL_FORMS_ALL48_SOURCE_IDENTITIES',time.monotonic()-st,flush=True);save('normal_forms3',nf3,[{}for _ in nf3],piv3,{'free_words':free3,'quadratic_free_words':free2})
+                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/5711_generic_markowitz_quotient.py", line 45, in echelon
+    terms=sum(rowsize(row)for row in rows);print('MARKOWITZ_EXACT_PIVOT',stage,rank,'column',col,'terms',terms,'seconds',time.monotonic()-st,flush=True);save(stage,rows,gr,piv);assert terms<600000,('COEFFICIENT_GROWTH_LIMIT',stage,rank,terms)
+                                                                                                                                                                                        ^^^^^^^^^^^^
+AssertionError: ('COEFFICIENT_GROWTH_LIMIT', 'cubic', 25, 789641)

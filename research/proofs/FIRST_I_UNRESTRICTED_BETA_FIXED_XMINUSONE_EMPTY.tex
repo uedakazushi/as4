@@ -1,0 +1,27 @@
+\subsection{固定境界因子上の反転不変位相 $X=-1$ の全排除}
+\label{subsec:first-i-unrestricted-beta-fixed-xminusone-empty}
+
+元の固定境界因子 $\ell=u(A+C)+1=0$ では、第\ref{subsec:first-i-diagonal-direct290-global-phase-graph}節の
+反転不変位相 $X$ は $-1$ を取らない。実際、同節の
+$B=tX(X+1)$, $d=sB-X$, $Z=r(B-X)$ によれば、$X=-1$ なら $d=1,Z=r$ である。
+逆に $d=1,Z=r$ なら $X=(rd-sZ)/(r(s-1))=-1$ である。
+
+$D=d+r-1$ とおき、元アフィン位相を
+\[
+ x_0=-\frac{D+sZ+s+1}{2(s^2-1)},\qquad x_1=\frac{Z-1}{2},
+ \qquad x_2=w
+\]
+と書き直す。$\ell=0$ で元主 Pfaffian の単元一次因子 $\gamma$ をこの座標に移すと、
+既知親単元で原始化した $\gamma$ の $w$ 係数も既知親単元となる。
+そこで $w$ を正規化した $\gamma$ で置き換えたのち、$D=Z=r$ とする。
+この変換後も元十五式は必要式であり、新しい $w$ は単元である。
+$\mathbb Q$ 上の1093段の演算によって十五式から $-1$ が得られる。
+演算は整数線形結合、変数による乗算、既知親単元および $w$ による整除である。
+従ってこの位相は全ての親で排除される。
+証明書は \path{certificates/first_I_unrestricted_beta_fixed_xminusone_empty.json.gz}、
+元係数からの固定再生は \path{code/verify_first_I_unrestricted_beta_fixed_xminusone_empty.py} である。
+
+特に同節の $\alpha=(k^2-2k-1)/(k^2-1)$ に対し、
+$\ell=0$ での復元式は $(y-1)T(X+\alpha)=-2$ を与える。
+従って $V=(X+1)/(X+\alpha)$ はこの固定境界の全域で単元であり、
+$V-1=(1-\alpha)/(X+\alpha)$ も単元である。

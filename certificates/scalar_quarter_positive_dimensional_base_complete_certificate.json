@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "All scalar Nakayama +/-i c1 algebras whose symmetric projection has positive-dimensional base locus, equivalently height2.",
+  "dependencies": [
+    "four_independent_points_complete",
+    "one_commutator_height",
+    "smooth_conic_complete",
+    "reducible_conic_complete",
+    "edge_complete",
+    "line_full_binary_excluded",
+    "line_nondegenerate_pencil_excluded",
+    "line_degenerate_pencil_complete",
+    "line_ranktwo_binary_complete",
+    "line_rankone_binary_complete"
+  ],
+  "line_projection_signatures": {
+    "edge": {
+      "intersection_dimension": 1,
+      "binary_rank_if_dimension_one": 2,
+      "outside_line_charts": [
+        [
+          "b",
+          "c",
+          "d"
+        ],
+        [
+          "a",
+          "c",
+          "d"
+        ]
+      ]
+    },
+    "degenerate_pencil": {
+      "intersection_dimension": 2,
+      "binary_rank_if_dimension_one": null,
+      "outside_line_charts": [
+        [
+          "1"
+        ],
+        [
+          "a",
+          "c",
+          "d"
+        ]
+      ]
+    },
+    "ranktwo_one_row": {
+      "intersection_dimension": 1,
+      "binary_rank_if_dimension_one": 2,
+      "outside_line_charts": [
+        [
+          "b",
+          "c",
+          "d"
+        ],
+        [
+          "1"
+        ]
+      ]
+    },
+    "ranktwo_full": {
+      "intersection_dimension": 1,
+      "binary_rank_if_dimension_one": 2,
+      "outside_line_charts": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ]
+      ]
+    },
+    "rankone_zero": {
+      "intersection_dimension": 1,
+      "binary_rank_if_dimension_one": 1,
+      "outside_line_charts": [
+        [
+          "1"
+        ],
+        [
+          "a**2",
+          "c",
+          "d"
+        ]
+      ]
+    }
+  },
+  "classification": [
+    "smooth conic: Qcon_0,Qcon_1",
+    "reducible conic: Qred_0,Qred_1",
+    "edge: A_M modulo conjugacy and M->iM^-1, plus S",
+    "degenerate pencil: I_lambda modulo sign, D_rho for rho!=0, plus J",
+    "rank-two binary one-row: B_lambda,0 on Lambda, plus B_-1,1",
+    "rank-two binary full graph: T",
+    "rank-one binary zero graph: D_eta for every eta"
+  ],
+  "coverage": "If the reduced base spans P3, use the complete four-independent-point theorem, whose only positive-dimensional case is edge. Otherwise a curve lies in a plane: a line invokes the line classification; an irreducible curve of degree>=3 forces U into a4-dimensional common-linear-factor space; degree2 invokes smooth conic.",
+  "cross_type_isomorphisms": "None. Reduced curve type, number of isolated reduced points, unique-line intersection dimension and rank of its binary quadratic distinguish all seven rows.",
+  "limitations": [
+    "Finite base without four independent reduced points remains open, as do c0 and other global strata.",
+    "All dependencies are proof_written with independent audits and novelty searches pending."
+  ]
+}

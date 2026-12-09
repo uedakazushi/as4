@@ -1,0 +1,15 @@
+SMITH_CONTROL
+1
+1,0,  
+0,u2+u
+   ? wrong range[2] in list _(1)
+   ? error occurred in or before work/562_smith_control.sing line 8: `print(S[1]);print(S[2]);print(S[3]);`
+   ? wrong range[3] in list _(1)
+   ? error occurred in or before work/562_smith_control.sing line 8: `print(S[1]);print(S[2]);print(S[3]);`
+   ? `matrix` * `def` failed
+   ? expected `matrix` * `poly`
+   ? expected `matrix` * `number`
+   ? expected `matrix` * `int`
+   ? expected `matrix` * `matrix`
+   ? expected `matrix` * `bigint`
+   ? error occurred in or before work/562_smith_control.sing line 9: `print(S[1]*M*S[3]-S[2]);`

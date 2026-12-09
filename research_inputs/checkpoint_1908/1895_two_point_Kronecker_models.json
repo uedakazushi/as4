@@ -1,0 +1,562 @@
+[
+  {
+    "name": "balanced_rank1",
+    "S": [
+      "a",
+      "b"
+    ],
+    "Mb": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "Mc": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "U0": [
+      "a*b",
+      "a*d",
+      "-a**2 + b**2",
+      "b*c",
+      "-a*c + b*d"
+    ],
+    "quotient_basis": [
+      "a**2",
+      "a*c",
+      "c**2",
+      "c*d",
+      "d**2"
+    ],
+    "complement": [
+      "c",
+      "d"
+    ],
+    "sample_extra_quadric": "c*d",
+    "sample_projection": [
+      "a*b",
+      "a*d",
+      "-a**2 + b**2",
+      "b*c",
+      "-a*c + b*d",
+      "c*d"
+    ],
+    "sample_affine_base_charts": [
+      {
+        "axis": "a",
+        "ideal": [
+          "1"
+        ]
+      },
+      {
+        "axis": "b",
+        "ideal": [
+          "1"
+        ]
+      },
+      {
+        "axis": "c",
+        "ideal": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      {
+        "axis": "d",
+        "ideal": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    ],
+    "scope": "Six explicit compatible uniform-rank pencil configurations;orbitcoverage and ASregularity NOTasserted."
+  },
+  {
+    "name": "balanced_rank2_nondeg",
+    "S": [
+      "a",
+      "d"
+    ],
+    "Mb": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "Mc": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "U0": [
+      "a*b",
+      "a*d",
+      "-a**2 + b*d",
+      "c*d",
+      "-a*c + d**2"
+    ],
+    "quotient_basis": [
+      "a**2",
+      "a*c",
+      "b**2",
+      "b*c",
+      "c**2"
+    ],
+    "complement": [
+      "b",
+      "c"
+    ],
+    "sample_extra_quadric": "b*c",
+    "sample_projection": [
+      "a*b",
+      "a*d",
+      "-a**2 + b*d",
+      "c*d",
+      "-a*c + d**2",
+      "b*c"
+    ],
+    "sample_affine_base_charts": [
+      {
+        "axis": "a",
+        "ideal": [
+          "1"
+        ]
+      },
+      {
+        "axis": "b",
+        "ideal": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      {
+        "axis": "c",
+        "ideal": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      {
+        "axis": "d",
+        "ideal": [
+          "1"
+        ]
+      }
+    ],
+    "scope": "Six explicit compatible uniform-rank pencil configurations;orbitcoverage and ASregularity NOTasserted."
+  },
+  {
+    "name": "balanced_rank2_square",
+    "S": [
+      "b",
+      "a + d"
+    ],
+    "Mb": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "Mc": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "U0": [
+      "b**2",
+      "b*d",
+      "a**2 + a*d",
+      "a*c + c*d",
+      "a*d - b*c + d**2"
+    ],
+    "quotient_basis": [
+      "a**2",
+      "a*b",
+      "a*c",
+      "b*c",
+      "c**2"
+    ],
+    "complement": [
+      "a",
+      "c"
+    ],
+    "sample_extra_quadric": "a*c",
+    "sample_projection": [
+      "b**2",
+      "b*d",
+      "a**2 + a*d",
+      "a*c + c*d",
+      "a*d - b*c + d**2",
+      "a*c"
+    ],
+    "sample_affine_base_charts": [
+      {
+        "axis": "a",
+        "ideal": [
+          "b",
+          "c",
+          "d + 1"
+        ]
+      },
+      {
+        "axis": "b",
+        "ideal": [
+          "1"
+        ]
+      },
+      {
+        "axis": "c",
+        "ideal": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      {
+        "axis": "d",
+        "ideal": [
+          "a + 1",
+          "b",
+          "c"
+        ]
+      }
+    ],
+    "scope": "Six explicit compatible uniform-rank pencil configurations;orbitcoverage and ASregularity NOTasserted."
+  },
+  {
+    "name": "unbalanced_distinct",
+    "S": [
+      "a",
+      "c"
+    ],
+    "Mb": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "Mc": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "U0": [
+      "a*c",
+      "a*d",
+      "-a**2 + b*c",
+      "-a*b + c**2",
+      "c*d"
+    ],
+    "quotient_basis": [
+      "a**2",
+      "a*b",
+      "b**2",
+      "b*d",
+      "d**2"
+    ],
+    "complement": [
+      "b",
+      "d"
+    ],
+    "sample_extra_quadric": "b*d",
+    "sample_projection": [
+      "a*c",
+      "a*d",
+      "-a**2 + b*c",
+      "-a*b + c**2",
+      "c*d",
+      "b*d"
+    ],
+    "sample_affine_base_charts": [
+      {
+        "axis": "a",
+        "ideal": [
+          "1"
+        ]
+      },
+      {
+        "axis": "b",
+        "ideal": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      {
+        "axis": "c",
+        "ideal": [
+          "1"
+        ]
+      },
+      {
+        "axis": "d",
+        "ideal": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    ],
+    "scope": "Six explicit compatible uniform-rank pencil configurations;orbitcoverage and ASregularity NOTasserted."
+  },
+  {
+    "name": "unbalanced_double",
+    "S": [
+      "b",
+      "a"
+    ],
+    "Mb": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "Mc": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "U0": [
+      "b*c",
+      "b*d",
+      "a**2",
+      "a*c - b**2",
+      "a*d"
+    ],
+    "quotient_basis": [
+      "a*b",
+      "a*c",
+      "c**2",
+      "c*d",
+      "d**2"
+    ],
+    "complement": [
+      "c",
+      "d"
+    ],
+    "sample_extra_quadric": "c*d",
+    "sample_projection": [
+      "b*c",
+      "b*d",
+      "a**2",
+      "a*c - b**2",
+      "a*d",
+      "c*d"
+    ],
+    "sample_affine_base_charts": [
+      {
+        "axis": "a",
+        "ideal": [
+          "1"
+        ]
+      },
+      {
+        "axis": "b",
+        "ideal": [
+          "1"
+        ]
+      },
+      {
+        "axis": "c",
+        "ideal": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      {
+        "axis": "d",
+        "ideal": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    ],
+    "scope": "Six explicit compatible uniform-rank pencil configurations;orbitcoverage and ASregularity NOTasserted."
+  },
+  {
+    "name": "unbalanced_triple",
+    "S": [
+      "a",
+      "d"
+    ],
+    "Mb": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "Mc": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "U0": [
+      "a*c",
+      "a*d",
+      "-a**2 + b*d",
+      "-a*b + c*d",
+      "d**2"
+    ],
+    "quotient_basis": [
+      "a**2",
+      "a*b",
+      "b**2",
+      "b*c",
+      "c**2"
+    ],
+    "complement": [
+      "b",
+      "c"
+    ],
+    "sample_extra_quadric": "b*c",
+    "sample_projection": [
+      "a*c",
+      "a*d",
+      "-a**2 + b*d",
+      "-a*b + c*d",
+      "d**2",
+      "b*c"
+    ],
+    "sample_affine_base_charts": [
+      {
+        "axis": "a",
+        "ideal": [
+          "1"
+        ]
+      },
+      {
+        "axis": "b",
+        "ideal": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      {
+        "axis": "c",
+        "ideal": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      {
+        "axis": "d",
+        "ideal": [
+          "1"
+        ]
+      }
+    ],
+    "scope": "Six explicit compatible uniform-rank pencil configurations;orbitcoverage and ASregularity NOTasserted."
+  }
+]

@@ -1,0 +1,6 @@
+.venv/bin/python: can't open file '/workspace/as4/work/7900_run_verified_multi_source_S21_cycle.py': [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['.venv/bin/python', '-u', 'work/7900_run_verified_multi_source_S21_cycle.py', '31', '/tmp/as4-research/7800_S21_original_L_batch30', 'work/7800_S21_original_L_batch30_literal_replay.json', '/tmp/as4-research/7901_actual_three_source_donor_scalars.bin.gz', '2eab5618d5681487964303a59659216e9f7aa4d7df3b84ec0e6f8ea11e284b0a', '439', '17596481081344']' returned non-zero exit status 2.

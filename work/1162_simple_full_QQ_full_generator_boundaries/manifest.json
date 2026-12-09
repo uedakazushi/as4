@@ -1,0 +1,85 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 4,
+  "completed": 4,
+  "reports": [
+    {
+      "model": "simple3_flag_full",
+      "case": "off12",
+      "source": "/workspace/as4/work/1162_simple_full_QQ_full_generator_boundaries/simple3_flag_full_off12.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "0",
+        "8": "0",
+        "10": "0",
+        "4": "0",
+        "9": "0",
+        "11": "0",
+        "13": "0",
+        "12": "1"
+      },
+      "script_sha256": "b60940203efd7cb5373b866f73973371a9afe5943c24ec261a1c55922e2c47e9",
+      "status": "UNIT",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off14",
+      "source": "/workspace/as4/work/1162_simple_full_QQ_full_generator_boundaries/simple3_flag_full_off14.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "0",
+        "8": "0",
+        "10": "0",
+        "4": "0",
+        "9": "0",
+        "11": "0",
+        "13": "0",
+        "12": "0",
+        "14": "1"
+      },
+      "script_sha256": "b890287846a5788f10064103473520b046445c592aeb2ea8fcc7312e9fed2a55",
+      "status": "UNIT",
+      "seconds": 0.02,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off7",
+      "source": "/workspace/as4/work/1162_simple_full_QQ_full_generator_boundaries/simple3_flag_full_off7.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "0",
+        "7": "1"
+      },
+      "script_sha256": "eec0071f670d857f5d7990e5fe07647402e219906907a6fd459cbcadcca25031",
+      "status": "UNIT",
+      "seconds": 0.11,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off5",
+      "source": "/workspace/as4/work/1162_simple_full_QQ_full_generator_boundaries/simple3_flag_full_off5.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "0",
+        "5": "1"
+      },
+      "script_sha256": "f4c51a059e55ebd7179f448df1be596c7026055aa64b33c4bab231d9347ec219",
+      "status": "UNIT",
+      "seconds": 10.09,
+      "returncode": 0
+    }
+  ]
+}

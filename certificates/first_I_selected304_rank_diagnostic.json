@@ -1,0 +1,32 @@
+{
+  "status": "EXACT_FINITE_FIELD_DIAGNOSTIC_NOT_CHAR0_PROOF",
+  "matrix_regeneration": "code/verify_first_I_parent_replay.py --run; native/fresh_selected304.bin",
+  "matrix_sha256": "71a40b443a7c72b920fcc21d500ed70e77484e29b5f6b412e01bb9c12f8d8b8f",
+  "code": "code/diagnose_first_I_selected304_rank.cpp",
+  "code_sha256": "df7de18b126c0496b567022c7dd700c729c712f468d6629abb775bcfd78f6e56",
+  "field": {
+    "p": 1009,
+    "kappa_polynomial": [
+      1,
+      138,
+      1
+    ],
+    "kappa": "alpha",
+    "tau": 43
+  },
+  "source_columns": 304,
+  "rows": 494,
+  "target_columns": 2,
+  "source_rank": 300,
+  "joint_augmented_rank": 300,
+  "doubled_ranks": [
+    600,
+    600
+  ],
+  "kernel_dimension_over_Fp2": 4,
+  "limits": [
+    "A single finite-field point supplies no generic characteristic-zero rank upper bound.",
+    "It does not prove L2 at any closed characteristic-zero coefficient.",
+    "The selected 304 columns may permit a different basis on D=0, but rational dependency identities and the new minor remain unproved."
+  ]
+}

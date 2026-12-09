@@ -1,0 +1,121 @@
+\subsection{原始四乗根の平面四点成分と三基点の旗の合流}
+\begin{theorem}\label{thm:moduli-quarter-planar-four}
+真の中山 $\eta I$（$\eta=\pm i$）、$c(R)=0$ で、対称射影の基点が
+平面内に張る長さ四のスキームとなる全通常像の閉包は、各符号につき一つの
+十六次元全 AS 成分 $Z_{\eta,\mathrm P}$ である。一般族は
+\[
+ a^2=b^2=c^2,\quad [c,a+sb]=\eta d^2,\quad
+ da=\eta ad,\quad db=\eta bd,\quad dc=-\eta cd
+ \qquad(s\ne0).
+\]
+一般の全群は $\mathbb G_m\times C_4$、通常有理商と商スタックの次元は
+それぞれ一と零である。平面二重点・二単純点型の有限射影群軌道
+$\mathcal P^{211}_1$ を通る全 AS 成分はこれに限る。
+\end{theorem}
+\begin{proof}
+以下 $\eta=i$ とし、他方は係数共役する。原始四乗根稿の平面長さ四の分類によると、
+有限射影群を持つ全対象はこの $\mathcal P_s^4$ と $\mathcal P^{211}_1$ である。
+$\mathcal P_s^4$ の通常同型の同一視は $s\sim\pm s^{\pm1}$ で尽き、一般軌道次元は十五なので、
+その飽和は既約で次元十六である。$\mathcal P^{211}_1$ の元の生成子を
+$X=a,Y=b-c,Z=b+c,D=d$ に替えると
+\[
+ XY+YX=0,\quad Y^2=Z^2,\quad [Z,Y-X]=4iD^2,\quad
+ DX=iXD,\quad DY=iYD,\quad DZ=-iZD
+\]
+を得る。$\mathcal P^4_{-1+t^2}$ に
+$(a,b,c,d)=(Y,Y+t^2X,Z,2tD)$ を代入し、各行で $t$ の共通因子を取り除くと
+この六関係へ特殊化する。六本は独立なので関係 Grassmann 多様体内での包含となる。
+残る正次元射影群の $\mathcal P^{211}_0$ も、二つの関係の共通項 $2\beta bc$ を持つ
+分類稿の正則な六列表示で $\beta\to0$ とすれば得られる。全 $\beta\ne0$ が $\mathcal P^{211}_1$ と同型である。
+$s=2$ と $\mathcal P^{211}_1$ の両方で三次積行列とその核・余核間微分の階数は
+$\mathbb Q(i)$ 上 $(44,44)$ である
+（\texttt{verify\_moduli\_quarter\_large\_bases.py}）。
+従って必要条件スキームの接次元は $60-44=16$、局所次元は既約族から十六以上なので、
+両点とも正則点であり、この閉包が一意な全 AS 成分である。両符号は一般中山で区別される。
+\end{proof}
+
+\begin{proposition}\label{prop:moduli-quarter-three-flags-coalesce}
+長さ三で、三単純点の辺方向旗、または二重点と単純点の
+$\mathcal B_0,\mathcal B_{1,u}$ 型を持つ有限射影群像の閉包は、
+各 $\eta$ につき一つの十七次元既約閉集合である。
+その一般族は $\mathcal H_{n,p}$、一般の全群は $\mathbb G_m\times C_2$ である。
+\end{proposition}
+\begin{proof}
+原始四乗根稿の三単純点辺方向旗・二重点旗の定理における六関係の表示を使う。
+$\mathcal H_{n,p}$ の基底は $DE\ne0$ の既約平面開集合で、
+$D=(1-4n)^2-8np$, $E=1-6n+8n^2-4np$ である。
+同型類の各ファイバーは高々二点、一般軌道は十五次元なので、飽和閉包は十七次元。
+$\eta=i$ に対し、次表は左の一般ファイバーの旧生成子を中央の順序で
+置き換えたときの $t=0$ における関係六平面である。
+\[
+\begin{array}{c|c|c}
+ \text{一般ファイバー・係数}&(a_0,b_0,c_0,d_0)&\text{特殊ファイバー}\\\hline
+ \mathcal H_{t/2,(1-u)/(4t)}&(a,b,c/(tr),rd),\ r^2=-2/u&\mathcal F_u^{\rm edge}\\
+ \mathcal F_{1+t}^{\rm edge}&(a,b,itc,id)&\mathcal F_N^{\rm edge}\\
+ \mathcal H_{-t/2,p},\quad p=((1+2t)^2+1-2ut)/(-4t)
+       &(b+ta,b,c/t,-d)&\mathcal B_{1,u}\\
+ \mathcal B_{1,1/(2t)}&(a/t,b,c,d)&\mathcal B_0
+\end{array}
+\]
+第一行では $D(0)=u,E(0)=(1+u)/2$、第三行では $D=-1+2ut,E=t(1+u)$
+であり、各目標の全許容係数で一般ファイバーが定義される。
+第三行の極を消すには、変換後の六関係を順に $L_j$ として
+\[
+ L_1,\ t L_2,\ L_2-L_3+L_4,\ L_4/t,\ -tL_5,\ L_6
+\]
+を取る。その対称部の極限は $b^2,bc,ac-bd,ad,cd,d^2$ で、
+交代部は $\mathcal B_{1,u}$ の各列に一致する。他の三行と併せ、
+各特殊六平面の非零小行列を単位にして六列を正規化すれば
+表示の代入だけで確かめられる。一般係数での等式は許容係数源の既約性と
+関係射の正則性によって全係数に延びる。
+\end{proof}
+
+\begin{corollary}\label{cor:moduli-quarter-large-base-carriers}
+真の中山 $\eta I$, $c(R)=0$、有限射影自己同型群とする。
+正次元基点の対象は存在しない。長さ四の対象は平面型なら $Z_{\eta,\mathrm P}$ に、
+四独立点型なら $Z_{\eta,\mathrm I}$ に含まれ、他の型は生じない。
+長さ三の命題~\ref{prop:moduli-quarter-three-flags-coalesce}の五型は全て
+$Z_{\eta,\mathrm C}$ に入り、全面旗 $J_z$ および二支持補空間型 $M_n$ は
+全て $Z_{\eta,\mathrm I}$ に入る。各表示の一般点を通る全 AS 成分は一意である。
+長さ三の有限射影群像全体は $Z_{\eta,\mathrm C}\cup Z_{\eta,\mathrm I}$ に含まれ、両成分が必要である。
+\end{corollary}
+\begin{proof}
+原始四乗根稿の正次元基点の分類で、生じる型は
+$Q_r,J,K$ と直線上の $B_0,B_1$ のみで、全群表がそれぞれ
+非スカラートーラスまたは加法群を与える。長さ四が非退化なら同稿の九射影の分類で、
+二重点・二単純点の Jordan--Ore 型、三重点・単純点型の
+$\mathcal C^{31}_{u,\beta},\Gamma$ は非スカラーの連結群を持つ。
+四独立点の量子型、$B_m,H_\alpha$, Type E も同じで、有限な行は
+反復多重次数の個数が九または十の曲線だけである。平面型は定理~\ref{thm:moduli-quarter-planar-four}による。
+
+$\eta=i$ とする。$\mathcal H_{2,1}$ の二次双対で $U^*=\langle a^*,b^*\rangle$ の
+二座標点は平方零であり、$U$ と $T=\langle c,d\rangle$ の符号対合に関してトップは奇である。
+二つの交互三文字 $010,101$ の末尾 $c,d$ の係数列は、共通倍率を除いて
+$(1,0)^t,(33,-33)^t$ で独立である。
+系~\ref{cor:moduli-primitive-b1}からこの点は $Z_{i,\mathrm C}$ に属する。
+
+残る三曲線では、次の四本を双対基底とする。表中 $a,b,c,d$ は元の双対座標ベクトルを表す。
+\[
+\begin{array}{c|cccc}
+ &u&v&s&t\\\hline
+ \text{九・十反復曲線の係数 }1 &a&b-4c+9d/2&b&a-c/2-2d\\
+ M_2 &a&b+c-d&b&a-2d/5\\
+ J_1 &b&a+c+d&c&a+b-3d/2
+\end{array}
+\]
+各点で $u^2=s^2=0$, $uv=i vu$, $st=i ts$ を満たし、
+$(us,ut,su,sv,uv,st)$ は六次元の双対次数二空間を張る。
+実際、巡回核を元の対称六形式と交代六形式の枠から取り、分類稿の係数表示を代入して得る
+関係六列行列を $R$ とすると、六語を列に束ねた $S$ に対し $R^{\mathsf T}S$ の階数は六である。
+次数二の Frobenius 対は完全なので命題~\ref{prop:moduli-quarter-transverse-parents}が適用できる。
+これら三点と $\mathcal H_{2,1}$ の全てで $(\operatorname{rank}\mu,\operatorname{rank}\Theta)=(44,42)$
+である。従って各点の接次元上界は十八で、十八次元成分上の正則点となる。
+各係数源は既約、関係射は全許容係数で正則なので、唯一の成分が源の全像を含む。
+同符号の平面四点とは一般基点と次元で分離される。
+長さ三の三十一射影のうち、分類稿の集計では二十が空である。
+点支持の二型は全排除、二重点と単純点の場合は補空間三型と $\mathcal B_2$ に
+非スカラーの連結群がある。三単純点の場合は一支持補空間型、$W^{(2)}_p$、
+$\mathcal F^{\rm edge}_Z$ にも同様の連結群がある。以上で有限射影群を持つ残りは
+三支持補空間の $B_{r,s,T},A_u$ の二区分のみとなり、系~\ref{cor:moduli-quarter-three-lambda}から
+両者とも $Z_{\eta,\mathrm I}$ に入る。$\mathcal H_{2,1},J_1$ の局所一意性により両成分が必要となる。
+\end{proof}

@@ -1,0 +1,202 @@
+{
+  "status": "PASS",
+  "scope": "Complete scalar +/-iI,c0 classification with four simple planar basepoints.",
+  "exact_cas_replays": [
+    {
+      "case": "global_front_planes",
+      "singular_version": "4.4.1",
+      "script_sha256": "43e9f6424aee5757676046659b83b96b0adbb5fb02ee2f68145ee6dda421cf31",
+      "script": "certificates/planar_simple4_elimination/global_front_planes.sing",
+      "substitutions": {},
+      "unit": false,
+      "targets": [
+        "v11",
+        "v12",
+        "v13",
+        "v16",
+        "v4*v6",
+        "v5*v6",
+        "v1*v4",
+        "v2*v4",
+        "v1*v5",
+        "v2*v5",
+        "v0*v1",
+        "v0*v2",
+        "v0*v4 - v4**2",
+        "v0*v5 - v4*v5",
+        "v2**2 - v2*v6",
+        "v1*v2 - v1*v6",
+        "v4*v8"
+      ]
+    },
+    {
+      "case": "generic",
+      "singular_version": "4.4.1",
+      "script_sha256": "4b774077418169604b3d9ab1fbd93ab191d5469693a80061104b01146ac3fc76",
+      "script": "certificates/planar_simple4_elimination/generic.sing",
+      "substitutions": {
+        "0": "1",
+        "4": "1",
+        "1": "0",
+        "2": "0",
+        "6": "0",
+        "11": "0",
+        "12": "0",
+        "13": "0",
+        "16": "0",
+        "8": "0",
+        "3": "0",
+        "9": "0",
+        "7": "0",
+        "17": "1"
+      },
+      "unit": false,
+      "targets": [
+        "v10",
+        "v14",
+        "v15",
+        "h*v5 + 1"
+      ]
+    },
+    {
+      "case": "boundary",
+      "singular_version": "4.4.1",
+      "script_sha256": "d73b60955766143da011cc347181b019abaaed0a2054d57f4dd9e19a233b84fd",
+      "script": "certificates/planar_simple4_elimination/boundary.sing",
+      "substitutions": {
+        "0": "1",
+        "4": "1",
+        "1": "0",
+        "2": "0",
+        "6": "0",
+        "11": "0",
+        "12": "0",
+        "13": "0",
+        "16": "0",
+        "8": "0",
+        "3": "0",
+        "9": "0",
+        "5": "0",
+        "15": "0",
+        "7": "1"
+      },
+      "unit": true,
+      "targets": []
+    }
+  ],
+  "front_permutation_images": [
+    {
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "image": [
+        "la",
+        "0",
+        "0",
+        "la",
+        "mu",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "image": [
+        "la",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-mu",
+        "0"
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "image": [
+        "mu",
+        "0",
+        "0",
+        "mu",
+        "la",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "image": [
+        "0",
+        "-la",
+        "-mu",
+        "0",
+        "0",
+        "-mu",
+        "0"
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "image": [
+        "mu",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-la",
+        "0"
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "image": [
+        "0",
+        "-mu",
+        "-la",
+        "0",
+        "0",
+        "-la",
+        "0"
+      ]
+    }
+  ],
+  "canonical_family": "a\u00b2=b\u00b2=c\u00b2,[c,a+t b]=i d\u00b2,da=i ad,db=i bd,dc=-i cd;t!=0.",
+  "regularity": "The explicit Zhang-twist dual is a central monic quadratic quotient of a skew-polynomial extension of a commutative quadratic complete intersection.",
+  "relation_change_determinant": "(1+i)/(64t\u00b3)",
+  "complete_intersection_units": [
+    "nu+mu=4",
+    "nu-mu=4t\u00b2"
+  ],
+  "parameter_isomorphisms": "t_prime=+/-t or +/-1/t;class set parametrized byu=t\u00b2+t^-2 in k.",
+  "graded_automorphism_groups": {
+    "t^4!=1": "Gm x C4",
+    "t\u00b2=1": "Gm x C4 x C2",
+    "t\u00b2=-1": "Gm x C8"
+  },
+  "limitations": [
+    "Exact elimination depends on Singular4.4.1 replay,not expanded multipliers.",
+    "Independent audit,novelty search,and global classification remain open."
+  ]
+}

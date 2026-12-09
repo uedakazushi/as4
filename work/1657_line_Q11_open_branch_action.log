@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/1657_line_Q11_open_branch_action.py", line 10, in <module>
+    assert all(s.expand(p.subs({v[j]:co for j,co in sub.items()},simultaneous=True))==0 for p in D['bordered_constraints']);print('SUFFICIENT_ALL6PARAM',PSS,flush=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

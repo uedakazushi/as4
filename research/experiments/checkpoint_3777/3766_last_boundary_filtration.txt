@@ -1,0 +1,9 @@
+LAST_TWO_BOUNDARY_SCAN {'h_cube': '-1/4', 's': '-10/17', 'gamma_over_h2': '-4/17', 'P_nonzero': False, 'P_unit': False, 'all15borderPf_zero': True}
+A9_CLOSED_NIL_COLON_PLANE -10/17 a1 0.426329417998204
+A9_POINT_MINOR_ROWSPACE -10/17 8 0.6368452510214411
+Traceback (most recent call last):
+  File "/workspace/as4/work/3766_last_boundary_filtration.py", line 10, in <module>
+    exec(compile(s,'last_boundary_direct_models','exec'))
+  File "last_boundary_direct_models", line 36, in <module>
+  File "closed_boundary_filtration_functions", line 86, in analyze_model
+StopIteration

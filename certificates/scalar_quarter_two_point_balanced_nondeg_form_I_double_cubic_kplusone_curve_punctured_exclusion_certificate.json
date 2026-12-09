@@ -1,0 +1,276 @@
+{
+  "status": "PASS_ALL_CLOSED_KPLUSONE_CURVE_EXCEPT_K_SQUARED_PLUS_ONE_ORIGINAL_PUNIT_RANK6_NON_AS",
+  "scope": "ALL CLOSED double-root first-I coefficients x=r²+2/r,y=2r+r^-2,k=r³ UNIT,tau=t²=(k+1)²/k, with k²+1 nonzero: every ORIGINAL Punit rank6 candidate in the specified globalN chart is NON-AS, both Nakayama signs. Two exceptional k values k²+1=0,tau=2 remain unclassified. No otherchart coverage/exactpointcount/reducedscheme/fullAS4 claim.",
+  "fresh_axis_fibre_results": [
+    {
+      "k": "-2",
+      "tau": "-1/2",
+      "original_N_term_congruence_checks": 228,
+      "original_all495_Pf8_fresh": true,
+      "all1360_integer_rows": {
+        "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+        "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+        "source_functions_per_target": 1126,
+        "targets": 7,
+        "all_rows_checked": 1360,
+        "records": [
+          {
+            "target_key": 3005,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/xzero_positive.target0.literal.json.gz"
+          },
+          {
+            "target_key": 3006,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/xzero_positive.target1.literal.json.gz"
+          },
+          {
+            "target_key": 3007,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/xzero_positive.target2.literal.json.gz"
+          },
+          {
+            "target_key": 3008,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/xzero_positive.target3.literal.json.gz"
+          },
+          {
+            "target_key": 3009,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/xzero_positive.target4.literal.json.gz"
+          },
+          {
+            "target_key": 3010,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/xzero_positive.target5.literal.json.gz"
+          },
+          {
+            "target_key": 3011,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/xzero_positive.target6.literal.json.gz"
+          }
+        ],
+        "seconds": 0.258981
+      },
+      "same_proposal_actual_unselected_row_corruption_rejected": true,
+      "combined_free_Pw_not_assumed_vanishing": true,
+      "seven_necessary_linears_full_five_kernel": true,
+      "three_more_linears_native_all70_integer_identities": true,
+      "all12_original_plane_identities_over_QQ": true,
+      "all_parameter_root_choices_covered_by_unit_congruence": true,
+      "NON_AS_by_parent768": true
+    },
+    {
+      "k": "-1/2",
+      "tau": "-1/2",
+      "original_N_term_congruence_checks": 228,
+      "original_all495_Pf8_fresh": true,
+      "all1360_integer_rows": {
+        "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+        "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+        "source_functions_per_target": 1126,
+        "targets": 7,
+        "all_rows_checked": 1360,
+        "records": [
+          {
+            "target_key": 3005,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/yzero_positive.target0.literal.json.gz"
+          },
+          {
+            "target_key": 3006,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/yzero_positive.target1.literal.json.gz"
+          },
+          {
+            "target_key": 3007,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/yzero_positive.target2.literal.json.gz"
+          },
+          {
+            "target_key": 3008,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/yzero_positive.target3.literal.json.gz"
+          },
+          {
+            "target_key": 3009,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/yzero_positive.target4.literal.json.gz"
+          },
+          {
+            "target_key": 3010,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/yzero_positive.target5.literal.json.gz"
+          },
+          {
+            "target_key": 3011,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              0,
+              0,
+              0
+            ],
+            "literal_path": "work/yzero_positive.target6.literal.json.gz"
+          }
+        ],
+        "seconds": 0.199149
+      },
+      "same_proposal_actual_unselected_row_corruption_rejected": true,
+      "combined_free_Pw_not_assumed_vanishing": true,
+      "seven_necessary_linears_full_five_kernel": true,
+      "three_more_linears_native_all70_integer_identities": true,
+      "all12_original_plane_identities_over_QQ": true,
+      "all_parameter_root_choices_covered_by_unit_congruence": true,
+      "NON_AS_by_parent768": true
+    }
+  ],
+  "coefficient_curve_coverage": {
+    "S_unit": "parent774",
+    "k_equals_1": "all_closed_triple_cubic_parent",
+    "k_equals_minus1": "all_closed_double_minusone_parent",
+    "k_equals_minus2_or_minus_half": "both fresh native axis proofs",
+    "k_equals_0": "excluded by r unit",
+    "remaining_unclassified": "k²+1=0, tau=2"
+  },
+  "both_Nakayama_signs": true,
+  "three_construction_linears_assumed_on_axes": false,
+  "original495_Pf8_used_on_axes": true,
+  "CAS_or_FireFly_invoked": false,
+  "exact_candidate_count_or_reduced_scheme_asserted": false,
+  "remaining_two_coefficients_classified": false,
+  "stages": [
+    {
+      "stage": "integer_backend_compile",
+      "elapsed": 2.356052857998293
+    },
+    {
+      "stage": "6141_prepare_axis_curve_fibres.py",
+      "elapsed": 6.716875326994341
+    },
+    {
+      "stage": "xzero_rational_source",
+      "elapsed": 8.826762388998759
+    },
+    {
+      "stage": "xzero_source_matrix",
+      "elapsed": 16.635770287000923
+    },
+    {
+      "stage": "xzero_all1360_positive",
+      "elapsed": 16.9348193170008
+    },
+    {
+      "stage": "xzero_actual_unselected_negative",
+      "elapsed": 17.226397263002582
+    },
+    {
+      "stage": "xzero_seven_linears_and_full_kernel",
+      "elapsed": 18.540618097991683
+    },
+    {
+      "stage": "xzero_three_more_linears_and_plane",
+      "elapsed": 18.832086538997828
+    },
+    {
+      "stage": "yzero_rational_source",
+      "elapsed": 20.878713294005138
+    },
+    {
+      "stage": "yzero_source_matrix",
+      "elapsed": 28.73368318300345
+    },
+    {
+      "stage": "yzero_all1360_positive",
+      "elapsed": 28.96547985599318
+    },
+    {
+      "stage": "yzero_actual_unselected_negative",
+      "elapsed": 29.237710576999234
+    },
+    {
+      "stage": "yzero_seven_linears_and_full_kernel",
+      "elapsed": 31.18294433200208
+    },
+    {
+      "stage": "yzero_three_more_linears_and_plane",
+      "elapsed": 31.663557517997106
+    }
+  ],
+  "independent_audit": "pending",
+  "novelty": "unsearched",
+  "full_AS4_complete": false,
+  "seconds": 32.05181104900839,
+  "input_sha256": "2b0a64c3843f67a9266d432735ac602cb04263d5b52034e86810d8b84da46ec8",
+  "pinned_files": 587,
+  "limitations": [
+    "Only the displayed original globalN/Punit rank6 chart; independent full chart coverage is not claimed.",
+    "The two invariant parameter values k²+1=0,tau=2 remain open.",
+    "No exact candidate point count or reduced scheme conclusion.",
+    "Full AS4 classification, independent audit and novelty remain open."
+  ]
+}

@@ -1,0 +1,72 @@
+\begin{theorem}\label{thm:moduli-subregular-triple}
+真の中山の半単純部の固有値重複度が $(3,1)$、単冪部 $v$ が
+$\operatorname{rank}(v-I)=1$ を満たす全 AS 通常像は
+$Z_{\rm q}\cup Y_{953}$ に含まれる。像閉包は十七次元で、この二成分は
+ともに被覆に必要である。
+\end{theorem}
+\begin{proof}
+単冪四乗根で解除した基底において、重複度三と一の固有空間に関する
+トップの多重次数が一定なら、一文字トーラスが作用し、$v$ とも可換である。
+このときトップは単純文字 $t$ を一つ含む（系\ref{cor:moduli-torus-0001-ore}）から、
+半単純スペクトルは $(a,a,a,a^{-3})$ である。多重次数が一つでなければ、
+定理\ref{thm:moduli-jordan31-torus}の「非スカラー半単純部」と同じ格子論法で、
+半単純スペクトルは同所の八個に限られる。そのうち符号三重および四乗根符号三重の四個は
+全群に非自明単冪を持たず、残る四個は $a^4=-1$ の上記スペクトルである。
+従って分類稿 \texttt{thm:triple31-subregular}, \texttt{thm:triple31-eighth-jordan}
+の九行と八乗根追加三行が全対象である。
+
+追加項 $g=0$ の表示は $B[t;aG\theta^{-1}]$ で、$N=G-I$ は $y\mapsto x$ とする。
+可換平面の六行は任意の二次導分 $\delta$ による $B=k[x,z][y;\delta]$ であり、
+$G\theta^{-1}$ は $x,z$ を固定し $y$ にその一次結合を加える。
+補題\ref{lem:moduli-binary-derivation-smoothing}により全六行が $Z_{\rm q}$ に入る。
+逆に同補題の九係数源では $t$ の交換作用の剪断を自由に取れるので、
+一般点で $G$ の剪断は非零、$a^4\ne1$ となる。従って十七次元の同閉包の一般点は
+今回の層に属し、その唯一の包含成分は $Z_{\rm q}$ である。
+
+量子面の通常行 $\eta=0$ では $x,y$ の張る面は $[y,x]=Ax^2$ の
+Jordan 面または可換面である。$z,t$ はそれぞれ同面上で一様倍率と
+$y\mapsto y+jx$ の積で作用し、両者間は斜交換する。
+定理\ref{thm:moduli-torus-0013}の可換な剪断の変形で全像は $Z_{\rm q}$ に入る。
+
+Jordan 基底行のパラメータを $\beta,\delta$ とする。$D(z)=x$,
+$D(y)=\beta z$, $D(x)=0$ とおく。$\exp(uD)$ は分類稿の同型表の
+$z\mapsto z+ux$, $y\mapsto y+\beta uz+\beta u^2 x/2$ なので
+$B$ を保つ。$D^2=\beta N$, $DN=ND=0$ であり、
+$\log\theta=-3D+3\beta N/2$ である。$G_s=\exp(N+sD)$ に置換すると
+$\beta\ne0$ では一般点で三段鎖となり、$\log\theta$ は $\log G_s$ の定数倍でない。
+よって定理\ref{thm:moduli-jordan31-torus}の二行のうち
+$\theta=\exp(b\log G_s)$ を必要とする第二行には入らず、第一行の $Z_{\rm q}$ に入る。
+$B[t;aG_s\theta^{-1}]$ は全域で正則な関係射を与える。
+$\beta=0$ および八乗根の $g=0$ も全係数表示の特殊化で含まれる。
+
+量子面の例外行 $\eta=1$ および八乗根追加三行のうち $g=z$ の二行には、
+共通して次の表示がある。
+\[
+ [y,x]=Ax^2+\kappa m^2,\quad mx=hxm,\quad my=h(y+u x)m,\quad
+ nx=kxn,\quad ny=k(y+v x)n,\quad nm=\ell mn .
+\]
+前者は $(m,n)=(z,t)$、後二行は $(m,n)=(t,z)$ である。
+いずれも $\kappa\ne0$, $h^2=1$, $k^2=\ell^2$ である。
+$X=x,Y=x+sy$ とおき、$YX=(1+sA)XY+s\kappa m^2$ とする。
+$m$ が $X,Y$ に作用する二倍率を $h(1-su/2),h/(1-su/2)$、
+$n$ の二倍率を $k(1-sv/2),k/(1-sv/2)$ とし、$nm=\ell mn$ を保つ。
+二倍率の積が $1,\ell^2$ なので、一般点は一つの平方項を持つ
+$Y_{953}$ の Ore 表示である（定理\ref{thm:moduli-torus-0012}の一支持行）。
+$X,Y$ を元の $x,y$ へ戻し、対応する関係の差を $s$ で割ると上記六式に戻る。
+特殊点で六式は独立なので全係数の包含が従う。
+最後の八乗根追加行 $g=x$ では、$x,y$ の面に $t,z$ をこの順で加えると、
+$z$ の斜導分の値は $x$ で零、$y$ で $q^2a^{-1}t^2$ である。
+同定理 (WD) の $L=0,H_0\ne0$ の Jordan 面と可換面の変形はいずれも一支持行であり、
+$A=0$ の境界を含めこの行も $Y_{953}$ に入る。
+
+$\eta=1$ 行の $(a,A,E)=(2,3,5)$ で
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta,\operatorname{rank}O,
+\operatorname{rank}P,\operatorname{rank}(O\mid P))=(44,43,13,3,16)$ である。
+接次元十七は $Y_{953}$ の次元に等しく、この点の包含成分は一意である。
+\path{code/verify_moduli_subregular_triple.py} はこの五階数、三段化、平方補正三行の極限を厳密に検算する。
+$Z_{\rm q}$ 内の像は一文字トーラスの分類で非量子の三元係数行ごとに十七次元以下であり
+（命題\ref{prop:moduli-torus-0001-maximum}）、あるいは九行の同型表から直接分かる。
+実際、可換六行の上界は上記補題、通常量子行は四パラメータ・群次元四、
+Jordan 基底行は三パラメータ・群次元四で、それぞれ十六、十五次元以下である。
+残りの像は十七次元の $Y_{953}$ に入る。
+\end{proof}

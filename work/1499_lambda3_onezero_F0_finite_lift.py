@@ -1,0 +1,9 @@
+import sys,re,os,subprocess,time
+from pathlib import Path
+order=sys.argv[1];base='work/1499_lambda3_onezero_F0_finite_'+order;src=Path('work/1473_lambda3_onezero_F0_finite_generic.sing').read_text();head=src.split(';ideal G=slimgb(J);')[0];text=Path('work/1477_lambda3_onezero_F0_finite_fglm.out').read_text();targets=[line.split('=',1)[1]for line in text.splitlines()if re.match(r'H\[\d+\]=',line)];reorder=''
+if order=='reverse':reorder='ideal JR;int kk;for(kk=1;kk<=ncols(J);kk++){JR[kk]=J[ncols(J)+1-kk];}J=JR;'
+script=head+';'+reorder+'ideal TARGET='+','.join(targets)+''';matrix LL=lift(J,TARGET);matrix ER=matrix(J)*LL-matrix(TARGET);int a,b;for(a=1;a<=nrows(ER);a++){for(b=1;b<=ncols(ER);b++){if(ER[a,b]!=0){ERROR("Scalaridentity");}}}short=0;print("F0_FINITE_LIFT_PASS");print("DENOMS_BEGIN");int i,j;poly pp;for(j=1;j<=ncols(LL);j++){for(i=1;i<=nrows(LL);i++){pp=LL[i,j];while(pp!=0){print(string(denominator(leadcoef(pp))));pp=pp-lead(pp);}}}print("DENOMS_END");print("LIFT_BEGIN");LL;print("LIFT_END");quit;''';Path(base+'.sing').write_text(script);env=dict(os.environ,LD_LIBRARY_PATH='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu',SINGULAR_PROCS_DIR='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD');start=time.monotonic()
+try:
+ rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',base+'.sing'],capture_output=True,text=True,env=env,timeout=180);Path(base+'.out').write_text(rr.stdout);Path(base+'.err').write_text(rr.stderr);assert rr.returncode==0 and not rr.stderr and not any(line.lstrip().startswith('?')for line in rr.stdout.splitlines())and'F0_FINITE_LIFT_PASS'in rr.stdout;print('F0_FINITE_LIFT_PASS',order,'BYTES',len(rr.stdout),'SECONDS',time.monotonic()-start,flush=True)
+except subprocess.TimeoutExpired as ex:
+ Path(base+'.out').write_bytes(ex.stdout or b'');Path(base+'.err').write_bytes(ex.stderr or b'');print('F0_FINITE_LIFT_TIMEOUT',order,flush=True)

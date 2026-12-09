@@ -1,0 +1,13 @@
+from pathlib import Path
+s=Path('code/univariate_commutative_quotient_certificate.py').read_text();s=s[:s.index(' qq,*w=src.gens();')]+" return {'status':'PASS_GENERIC_RAW_SMALL_MODEL_QUOTIENT','dimensions':dims,'degrees':records,'positive_constant_minors':positive_minors,'seconds':time.monotonic()-start}\n";s=s.replace('def verify_quotients(','def verify_small_generic_quotient(').replace('range(9)','range(3)').replace('9*','3*').replace('divmod(col,9)','divmod(col,3)').replace('dims=[1,9]','dims=[1,3]').replace('range(2,8)','range(2,6)');Path('code/discriminant_closed_small_quotient.py').write_text(s)
+s=Path('work/4546_probe_closed_flatness.py').read_text();a=s.index('def specialize(');b=s.index('records=[];factors=');body=s[a:b];body=body.replace('def profile(','def verify_point_profile(');body=body.replace('ncols=NV*dims[-1];rows=[]','ncols=NV*dims[-1];rows=[];labels=[]');body=body.replace('if row:rows.append(row)','if row:rows.append(row);labels.append(["comm",b,i,j])',1);body=body.replace('for poly in Q if degree==2 else F if degree==4 else []:','for gi,poly in enumerate(Q if degree==2 else F if degree==4 else []):');body=body.replace('if row:rows.append(row)','if row:rows.append(row);labels.append(["generator",degree,gi])',1) if False else body
+# Replace the second occurrence only; the first already carries the commutator label.
+needle='if row:rows.append(row)';pos=body.index(needle,body.index('for gi,poly'));body=body[:pos]+body[pos:].replace(needle,needle+';labels.append(["generator",degree,gi])',1)
+body=body.replace("'minor_determinant':det}","'minor_determinant':det,'formal_minor_row_labels':[labels[j]for j in basisrows]}")
+prefix='''"""Positive finite-field minors for formal local Cramer lifts; not zero membership tests."""\nfrom pathlib import Path\nimport functools,itertools\nfrom flint import fmpq_mpoly_ctx,nmod_mat\n\ndef raw_small_sources(data):\n ctx=fmpq_mpoly_ctx.get(('qq','ss','ff','zz'));q,s,f,z=ctx.gens();delta=4*q*(q+1);W=[2*delta*f,2*((7*q*q-1)*s+q*q*z),2*q*((5*q*q+6*q-5)*s-q*q*z),delta*s,delta*f,q*((q*q+4*q-3)*s-q*q*z),-(q*q+4*q-3)*s+q*q*z,q*delta*f,delta*z]\n return {'context':ctx,'Q':[p.compose(q,*W)for p in data['Q']],'Pf':[p.compose(q,*W)for p in data['Pf']],'P':data['P'].compose(q,*W)}\n\n'''
+Path('code/discriminant_closed_fiber_minors.py').write_text(prefix+body)
+import json
+metadata=[]
+for degree in range(2,6):
+ pairs=[list(map(int,line.split()))for line in Path('work/4547_small_comm_vectors/d'+str(degree)+'_run0_pivots.txt').read_text().splitlines()[1:]];metadata.append({'degree':degree,'rows':[a for a,b in pairs],'columns':[b for a,b in pairs]})
+Path('work/4554_small_generic_positive_minor_proposals.json').write_text(json.dumps(metadata,indent=2)+'\n')

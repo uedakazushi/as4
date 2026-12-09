@@ -1,0 +1,286 @@
+\section{有限平坦三次被覆上の交代形式と第一形式の全係数表示}
+\label{sec:finite-cubic-alternating-descent}
+本節では第一形式の十五必要二次式の可換イデアルを、
+判別式を反転せずに五次交代行列のPfaffianで表示する。
+係数環は
+\[
+ A=\mathbb Q[x,y,t,(xy)^{-1}],\qquad
+ B=A[h]/(f),\qquad f=h^3-yh^2+xh-1
+ \tag{FD1}\label{eq:fcd-ring}
+\]
+である。特に $t$、判別式、$f'(h)$ の逆元を仮定しない。
+非可換AS代数の存在や、全Pfaffian条件の十分性を述べる結果ではない。
+
+\subsection{係数対合による一般の降下}
+\begin{lemma}[単生成三次代数の係数対合]
+\label{lem:fcd-general-Frobenius}
+可換環 $A_0$ 上のモニック三次式
+$g=h^3+c_2h^2+c_1h+c_0$ と
+$B_0=A_0[h]/(g)$ を取る。
+$\lambda:B_0\to A_0$ を基底 $1,h,h^2$ における $h^2$ の係数とする。
+$\lambda(ab)$ の行列式は $-1$ であり、双対基底は
+\[
+ h^2+c_2h+c_1,\qquad h+c_2,\qquad1
+\]
+である。従って任意の $A_0$ への基底変更後も対合は完全である。
+\end{lemma}
+\begin{proof}
+$h^3=-c_2h^2-c_1h-c_0$ を用いると対合の行列は
+\[
+ \begin{pmatrix}0&0&1\\0&1&-c_2\\1&-c_2&c_2^2-c_1\end{pmatrix}
+\]
+であり、表示した三元との積の $h^2$ 係数はKroneckerのデルタになる。
+これらは $\mathbb Z[c_0,c_1,c_2]$ 上の恒等式である。
+\end{proof}
+
+\begin{theorem}[自己随伴作用素からの交代形式の降下]
+\label{thm:fcd-abstract-descent}
+$2\in A_0^\times$ とし、$V$ を $A_0$ 加群、
+$T\in\operatorname{End}_{A_0}(V)$ を $g(T)=0$ を満たす作用素とする。
+$A_0$ 値交代双線形形式 $\beta$ が
+\[
+ \beta(Tu,v)=\beta(u,Tv)
+ \tag{FD2}\label{eq:fcd-balanced}
+\]
+を満たすとき、$h$ が $T$ として作用する $B_0$ 加群 $V$ 上には、
+$\beta=\lambda\circ b$ を満たす $B_0$ 値交代双線形形式 $b$ が一意に存在する。
+明示的には
+\[
+ b(u,v)=(h^2+c_2h+c_1)\beta(u,v)
+       +(h+c_2)\beta(Tu,v)+\beta(T^2u,v).
+ \tag{FD3}\label{eq:fcd-formula}
+\]
+さらに $V=A_0^{15}$ とし、五本のベクトル $w_0,\ldots,w_4$ に対して
+\[
+ K=[w_0,Tw_0,T^2w_0,\ldots,w_4,Tw_4,T^2w_4]
+ \tag{FD4}\label{eq:fcd-K}
+\]
+が可逆なら、$V\simeq B_0^5$ であり、$b$ は五次交代行列で表される。
+全ての構成は任意の基底変更と可換する。
+\end{theorem}
+\begin{proof}
+補題の完全対合により、$a\in B_0$ に対する線形汎関数
+$a\mapsto\beta(a(T)u,v)$ は一意に
+$a\mapsto\lambda(a b(u,v))$ と書ける。
+双対基底を用いてその元を復元すると式\eqref{eq:fcd-formula}になる。
+$h$ に関する線形性は、任意の $a$ との対合を取り
+\[
+ \lambda(a b(Tu,v))=\beta(a(T)Tu,v)
+                   =\lambda(ah b(u,v))
+\]
+とすることで分かる。第二引数についても自己随伴性で同様である。
+交代性から $\beta(a(T)v,u)=-\beta(u,a(T)v)=-\beta(a(T)u,v)$ となるので、
+完全対合により $b(v,u)=-b(u,v)$ である。
+$2$ が単元だから $b(u,u)=0$ となる。
+
+写像 $B_0^5\to V$, $(a_i)\mapsto\sum_i a_i(T)w_i$ の
+$A_0$ 基底での行列は $K$ である。したがって $K$ が可逆ならこの写像は
+$B_0$ 加群同型である。全ての式と逆行列は係数環上の恒等式なので、
+平坦性を課さない基底変更後にも成立する。
+\end{proof}
+
+\begin{remark}[特性多項式だけでは自由性は従わない]
+$k$ 上で $r\ne s$ とし、$T=rI_{10}\oplus sI_5$ と置く。
+$g=(h-r)^2(h-s)$ に対して $g(T)=0$ かつ $\det(zI-T)=g(z)^5$ だが、
+この加群は $k[h]/(g)$ 上自由五次元ではない。
+実際、$\rank(T-rI)=5$ であり、自由五次元の場合の階数 $10$ と異なる。
+式\eqref{eq:fcd-K}の可逆性は重根で失ってはならない仮定である。
+\end{remark}
+
+\subsection{元の十五次元表示の大域的な自由基底}
+元の三次シジジーの固定リテラルに従い、
+十五本の一次シジジーを列に持つ行列を $S(\mathbf v)$、
+その三つの係数対合行列を $H_0,H_1,H_2$ とする。
+添字は $0$ 始まりとし、シジジーの係数順は
+$Q_0v_0,\ldots,Q_{14}v_{11}$ である。
+同リテラルの $J,D$ を用いて
+\[
+ D=-\frac{1679616}{244140625}xy,\qquad
+ H_1J=JH_1=DI,\qquad
+ T=(2H_0H_1^{-1})^{\mathsf T},\qquad
+ E(\mathbf v)=H_1S(\mathbf v)
+ \tag{FD5}\label{eq:fcd-original-matrices}
+\]
+と置く。$D$ は式\eqref{eq:fcd-ring}の係数環の単元である。
+
+\begin{proposition}[判別式に依存しない巡回基底]
+\label{prop:fcd-global-basis}
+元の行列について、$A$ 上で
+\[
+ f(T)=0,\qquad E^{\mathsf T}=-E,\qquad T^{\mathsf T}E=ET
+ \tag{FD6}\label{eq:fcd-original-identities}
+\]
+が成立する。
+$w_0=e_0,w_1=e_1,w_2=e_3,w_3=e_5,w_4=e_7$ を選ぶと、
+式\eqref{eq:fcd-K}の行列は
+\[
+ \boxed{\det K=-\frac{2500}{81}x^2y^2}
+ \tag{FD7}\label{eq:fcd-unit-determinant}
+\]
+を満たす。従って $V=A^{15}$ は $B$ 上自由五次元であり、
+二重根・三重根および $t=0$ への特殊化後も同じ基底が使える。
+\end{proposition}
+\begin{proof}
+全ての式は $15\times15$ 行列の有理数Laurent多項式恒等式として直接確認できる。
+独立検算では $H_1J=JH_1=DI$ の $450$ 成分、$f(T)=0$ の $225$ 成分、
+十二本の係数行列について交代性の $2700$ 成分と自己随伴性の $2700$ 成分を確認する。
+巡回基底行列は、指定した五本について $1,T,T^2$ を作用させるだけで構成される。
+その単項式を支点とする完全消去の十五支点を証明書に保持し、
+行列式\eqref{eq:fcd-unit-determinant}を正確に計算する。
+さらに得た $K^{-1}$ に対して $KK^{-1}=K^{-1}K=I$ を展開検査する。
+
+消去の途中には $t^{-1}$ が現れるが、最終的な $K^{-1}$ の全成分は
+$\mathbb Q[x,y,t,(xy)^{-1}]$ に属することを別途検査している。
+従って $t$ が単元であるという仮定は結論に残らない。
+これは特殊化点の比較による確認ではなく、元の係数環内の恒等式である。
+最後に $A_0=A[\mathbf v]$ として定理\ref{thm:fcd-abstract-descent}を適用する。
+\end{proof}
+
+$W=[e_0,e_1,e_3,e_5,e_7]$ とし、$5\times5$ 行列
+\[
+ C_a(\mathbf v)=W^{\mathsf T}E(\mathbf v)T^aW\quad(a=0,1,2)
+\]
+を用いて、次の $B[\mathbf v]$ 上の五次交代行列を定義する。
+\[
+ \mathcal A(h,\mathbf v)
+ =(h^2-yh+x)C_0(\mathbf v)+(h-y)C_1(\mathbf v)+C_2(\mathbf v).
+ \tag{FD8}\label{eq:fcd-five-matrix}
+\]
+この行列は重根で退化する固有基底の合同変換から作るものではない。
+その十二本の係数行列には、反対称な重複分も数えて $286$ 項しかない。
+全成分は証明書に収録する。
+
+\subsection{十五必要式との可逆な係数変換}
+\begin{theorem}[元の必要式の非エタールPfaffian表示]
+\label{thm:fcd-exact-Q15}
+$\mathbf Q=(Q_0,\ldots,Q_{14})^{\mathsf T}$ とし、
+\[
+ \boldsymbol\xi=K^{-1}H_1^{-\mathsf T}\mathbf Q,\qquad
+ \alpha_i=\xi_{3i}+h\xi_{3i+1}+h^2\xi_{3i+2}\quad(0\le i<5)
+\]
+と置く。$p_i=(-1)^i\operatorname{Pf}(\mathcal A_{\widehat i})$ とすれば
+\[
+ \boxed{p_i=-\frac8{25}xyh^2\alpha_i\quad(0\le i<5).}
+ \tag{FD9}\label{eq:fcd-unit-Pfaffian}
+\]
+従って $A[\mathbf v]$ では、五つの $p_i$ を基底 $1,h,h^2$ に展開した
+十五係数が生成するイデアルは、元の $(Q_0,\ldots,Q_{14})$ と一致する。
+この一致は $A$ の任意の代数への基底変更後も成立する。
+\end{theorem}
+\begin{proof}
+$\mathcal A$ の五つの主四次Pfaffianを、定義
+$a_{ab}a_{cd}-a_{ac}a_{bd}+a_{ad}a_{bc}$ により展開する。
+$h^3=yh^2-xh+1$ で次数二以下へ還元し、各 $v_kv_\ell$ ($k\le\ell$) の係数を比較すると
+式\eqref{eq:fcd-unit-Pfaffian}を得る。
+比較は五式、七十八単項式、三つの $h$ 係数、計 $1170$ 個の
+$\mathbb Q[x^{\pm1},y^{\pm1},t]$ 内の恒等式であり、全てを独立な正確演算で検査する。
+
+行列 $K^{-1}H_1^{-\mathsf T}$ は $A$ 上可逆であり、逆は $H_1^{\mathsf T}K$ である。
+また $h^{-1}=h^2-yh+x$ だから
+\[
+ \chi=-\frac8{25}xyh^2\in B^\times,\qquad
+ \chi^{-1}=-\frac{25}{8xy}\{(x^2-y)+(1-xy)h+xh^2\}.
+ \tag{FD10}\label{eq:fcd-chi-inverse}
+\]
+$\chi$ の乗法は自由 $A$ 加群 $B$ の自己同型である。
+従って $p_i$ の全係数と $\alpha_i$ の全係数は同じイデアルを生成し、
+後者は可逆な十五次係数変換により $Q_i$ と同じイデアルを生成する。
+全ての逆行列と $\chi^{-1}$ は $A$ または $B$ に属するので、基底変更後も議論は保たれる。
+\end{proof}
+
+\begin{remark}[既存の係数降下との関係]
+既存の正規化Pfaffian $P_j$ の所属式からは、$t^3\lambda(h^aP_j)\in(Q_i)$ が得られていた。
+本節では巡回基底と係数対合から別の五次行列 $\mathcal A$ を構成し、
+式\eqref{eq:fcd-unit-Pfaffian}で十五式全体の可逆変換を与える。
+従って $xy\ne0$ におけるイデアルの一致には $t\ne0$ が不要となる。
+これは以前の $P_j$ と $Q_i$ の全閉値での一致を主張するものではない。
+本節の結果を $xy=0$ へ延長することもしていない。
+\end{remark}
+
+\subsection{二重根でのPfaffianの値と一次微分}
+\begin{theorem}[二重根の有限な三組の条件]
+\label{thm:fcd-double-root-jets}
+$A_1$ を $A$ の代数とし、$r,s\in A_1$、$r-s\in A_1^\times$ に対して
+$f=(h-r)^2(h-s)$ と仮定する。
+$\mathcal A$ の $h$ 次数二以下の表示を用いて
+\[
+ A_0=\mathcal A(r,\mathbf v),\qquad
+ A_1'=\partial_h\mathcal A(r,\mathbf v),\qquad
+ A_s=\mathcal A(s,\mathbf v)
+\]
+と置く。$q_i(Z)=(-1)^i\operatorname{Pf}(Z_{\widehat i})$ とすれば、
+元の十五必要式のイデアルは
+\[
+ \bigl(q_i(A_0),\;
+       d q_i|_{A_0}(A_1'),\;
+       q_i(A_s):0\le i<5\bigr)
+ \tag{FD11}\label{eq:fcd-jet-ideal}
+\]
+と一致する。
+\end{theorem}
+\begin{proof}
+中国剰余定理により
+\[
+ B\otimes_A A_1\simeq A_1[\epsilon]/(\epsilon^2)\times A_1,
+ \qquad h\longmapsto(r+\epsilon,s).
+\]
+多項式 $p=a+bh+ch^2$ の像は $(p(r)+\epsilon p'(r),p(s))$ であり、
+係数変換行列の行列式は
+\[
+ \det\begin{pmatrix}1&r&r^2\\0&1&2r\\1&s&s^2\end{pmatrix}=(s-r)^2\in A_1^\times.
+\]
+従って全係数のイデアルと $(p(r),p'(r),p(s))$ のイデアルは一致する。
+Pfaffianが行列成分の二次式であることから
+$q_i(A_0+\epsilon A_1')=q_i(A_0)+\epsilon d q_i|_{A_0}(A_1')$ となる。
+これを定理\ref{thm:fcd-exact-Q15}の五式に適用する。
+$f(r)=f'(r)=0$ なので、値と一次微分は $f$ を法とする表示の取り方に依存しない。
+\end{proof}
+
+第一形式の二重根パラメータでは
+\[
+ s=r^{-2},\quad x=r^2+2r^{-1},\quad y=2r+r^{-2},\quad \kappa=r^3.
+\]
+従って上の定理は $r\ne0$ および
+$(\kappa+2)(2\kappa+1)(\kappa-1)\ne0$ の係数域で有効であり、
+新たに無限個の $\kappa$ 切片を選ぶ必要はない。
+式\eqref{eq:fcd-jet-ideal}の二重根側は、五次交代行列の階数二以下のPfaffian錐の一次jet条件である。
+幾何学的ファイバーの点では、値の行列 $A_0$ の階数は $2$ または $0$ に分かれる。
+階数二の部分は十個の成分の非零チャートで覆われ、
+階数零の部分は $A_0=0$ という十本の一次式で定義される。
+従って、以後の元Pfaffian条件との比較を有限な幾何学的層へ戻せる。
+この表示だけで、それらの層のAS排除が済むわけではない。
+
+\begin{corollary}[三重根での二次jet]
+\label{cor:fcd-triple-root-jets}
+$A_1$ を $A$ の代数とし、$f=(h-r)^3$ のとき、$B\otimes_A A_1\simeq A_1[\epsilon]/(\epsilon^3)$ とする。
+$\mathcal A(r+\epsilon)=A_0+\epsilon A_1'+\epsilon^2A_2'$ なら、
+十五係数の条件は各 $i$ について
+\[
+ q_i(A_0)=0,\qquad d q_i|_{A_0}(A_1')=0,\qquad
+ d q_i|_{A_0}(A_2')+q_i(A_1')=0
+\]
+である。ここで $A_2'=\tfrac12\partial_h^2\mathcal A(r)$ である。
+\end{corollary}
+\begin{proof}
+$h$ を $r+\epsilon$ に置き換える係数変換は上三角で対角成分が一である。
+Pfaffianの二次性から $\epsilon^2$ まで展開すればよい。
+\end{proof}
+
+\paragraph{証明書・再現性・適用限界。}
+有限恒等式の入力は、元の
+\texttt{cubic\_syzygy\_structure\_literal.json} と
+\texttt{fifteen\_necessary\_quadrics.json} である。
+完全なパス、SHA--256、五次行列の全成分、係数変換、消去支点は
+\texttt{certificates/finite\_cubic\_descent.json} に保存する。
+\texttt{code/verify\_finite\_cubic\_descent.py} はPython標準ライブラリの
+有理数・疎多項式演算だけで再現し、元の数学ヘルパーを呼ばない。
+$Q_0$ の $v_0^2$ 係数および作用素の一成分を故意に変更した負例が拒否されることも確認する。
+
+この検査は元の巡回核や全 $495$ 主Pfaffianから $Q_i$ を得る証明を再検査したものではない。
+$xy=0$、特殊ファイバーの高さ・平坦性、Gorenstein解消の特殊化、
+L/B全域必要性、非可換AS正則性、完全分類は未解決のままである。
+一般係数のGorenstein解消は、別途証明された一般点の高さと正則列に依存する。
+本節の非エタール表示から、その解消の全閉値での完全性を結論してはならない。
+標準的なFrobenius降下・Pfaffianのjet展開と、
+ここで確認した特定の元表示の自由基底・単元恒等式を区別する。
+文献上の新規性および外部による独立監査は未確認である。

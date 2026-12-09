@@ -1,0 +1,102 @@
+{
+  "status": "EXACT_CONIC_PENCIL_FACTORIZATION_DISCOVERY_NOT_GROWTH_PROOF",
+  "factors": [
+    {
+      "factor": "t - 2",
+      "multiplicity": 1,
+      "lambda_degree": 0,
+      "terms": 2
+    },
+    {
+      "factor": "t + 2",
+      "multiplicity": 1,
+      "lambda_degree": 0,
+      "terms": 2
+    },
+    {
+      "factor": "r + 1",
+      "multiplicity": 1,
+      "lambda_degree": 0,
+      "terms": 2
+    },
+    {
+      "factor": "r^2 - r + 1",
+      "multiplicity": 1,
+      "lambda_degree": 0,
+      "terms": 3
+    },
+    {
+      "factor": "2*r^3*l - t^2 + 2*l + 4",
+      "multiplicity": 1,
+      "lambda_degree": 1,
+      "terms": 4
+    },
+    {
+      "factor": "4*r^6*l - r^6 - r^3*t^2 + 4*r^3*l + 6*r^3 - 1",
+      "multiplicity": 1,
+      "lambda_degree": 1,
+      "terms": 6
+    },
+    {
+      "factor": "4*r^6*l + r^6 - r^3*t^2 + 4*r^3*l + 2*r^3 + 1",
+      "multiplicity": 1,
+      "lambda_degree": 1,
+      "terms": 6
+    },
+    {
+      "factor": "r - 1",
+      "multiplicity": 4,
+      "lambda_degree": 0,
+      "terms": 2
+    },
+    {
+      "factor": "r^2 + r + 1",
+      "multiplicity": 4,
+      "lambda_degree": 0,
+      "terms": 3
+    },
+    {
+      "factor": "r",
+      "multiplicity": 16,
+      "lambda_degree": 0,
+      "terms": 1
+    }
+  ],
+  "source_conic_matrices": [
+    [
+      [
+        "-8*r^15 + 9*r^12 - 8*r^9 + 10*r^6 + 1",
+        "-4*r^17*t + 9*r^14*t - 10*r^11*t + 2*r^8*t + 2*r^5*t + r^2*t",
+        "3*r^12 - 4*r^9 - r^6"
+      ],
+      [
+        "-4*r^17*t + 9*r^14*t - 10*r^11*t + 2*r^8*t + 2*r^5*t + r^2*t",
+        "-8*r^19 + 9*r^16*t^2 - 12*r^13*t^2 + 16*r^13 - 2*r^10*t^2 + 4*r^7*t^2 - 8*r^7 + r^4*t^2",
+        "3*r^14*t - 2*r^11*t - r^8*t"
+      ],
+      [
+        "3*r^12 - 4*r^9 - r^6",
+        "3*r^14*t - 2*r^11*t - r^8*t",
+        "r^12"
+      ]
+    ],
+    [
+      [
+        "r^15*t^2 - 2*r^15 - 6*r^12 + 4*r^9 + 4*r^6 - r^3*t^2 - 2*r^3 + 2",
+        "r^17*t + 1/2*r^14*t^3 - 5*r^14*t - 3/2*r^11*t^3 + 8*r^11*t + 5/2*r^8*t^3 - 8*r^8*t - 3/2*r^5*t^3 + 3*r^5*t + r^2*t",
+        "-1/2*r^12*t^2 + 2*r^12 + 1/2*r^6*t^2 - 2*r^6"
+      ],
+      [
+        "r^17*t + 1/2*r^14*t^3 - 5*r^14*t - 3/2*r^11*t^3 + 8*r^11*t + 5/2*r^8*t^3 - 8*r^8*t - 3/2*r^5*t^3 + 3*r^5*t + r^2*t",
+        "2*r^19 + 2*r^16*t^2 - 14*r^16 - 2*r^13*t^4 + 6*r^13*t^2 + 12*r^13 + 4*r^10*t^4 - 18*r^10*t^2 + 12*r^10 - 2*r^7*t^4 + 10*r^7*t^2 - 14*r^7 + 2*r^4",
+        "-1/2*r^11*t^3 + 2*r^11*t + 1/2*r^8*t^3 - 2*r^8*t"
+      ],
+      [
+        "-1/2*r^12*t^2 + 2*r^12 + 1/2*r^6*t^2 - 2*r^6",
+        "-1/2*r^11*t^3 + 2*r^11*t + 1/2*r^8*t^3 - 2*r^8*t",
+        "0"
+      ]
+    ]
+  ],
+  "seconds": 0.004132283997023478
+}

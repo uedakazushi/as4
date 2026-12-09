@@ -1,0 +1,258 @@
+\section{四重固有値$-1$・Jordan211の全同型分類}\label{sec:quadruple211-minus-orbits}
+前節の$\lambda=-1$の場合を、全特殊値・全自己同型まで分類する。
+全34座標の独立語は辞書式順に
+\[
+\begin{gathered}
+0000,0002,0003,0011,0012,0013,0021,0022,0023,0031,0032,0033,\\
+0122,0123,0132,0133,0202,0203,0213,0222,0223,0232,0233,0303,\\
+0322,0323,0332,0333,2222,2223,2233,2323,2333,3333
+\end{gathered}
+\]
+であり、添字は0から始める。以下で指定しない座標は零である。
+最高重み型を
+\[
+\begin{array}{c|l}
+Q(m),\ m\ne0&c_{13}=m,\ c_{14}=1/m,\ c_{18}=1\\
+H&c_4=c_6=c_{13}=c_{14}=c_{18}=1\\
+J_\zeta,\ \zeta=\pm i&c_{12}=c_{18}=1,\ c_{13}=\zeta,\ c_{14}=-\zeta
+\end{array}
+\]
+と定める。各行に、以下の重み0座標を加える。
+
+\begin{theorem}\label{thm:quadruple211-minus-orbits}
+四重固有値$-1$、Jordan型$(2,1,1)$の全同型類は、次の互いに素な部分で尽くされる。
+
+\textup{(G)} $Q(m)$、$m^8\ne1$では
+\[
+ c_8=m^2A,\qquad c_{10}=A,\qquad c_{17}=B
+\]
+とする。全同一視は恒等変換と
+\[
+ (m,A,B)\longmapsto(-1/m,-m^2A,-B)
+\]
+だけである。
+
+\textup{(R)} $m^4=-1$では、同じ三座標に$c_{31}=\varepsilon\in\{0,1\}$を加える。
+全同一視はGの対合であり、$\varepsilon$は不変である。
+
+\textup{(I)} $m=\pm i$は、それぞれ別の部分を与える。座標を
+\[
+ c_8=-A,\quad c_{10}=A,\quad c_{16}=U,\quad c_{17}=B,\quad c_{23}=V
+\]
+とする。全正規形は
+\[
+\begin{array}{c|c|c}
+ &\text{条件}&\text{全同一視}\\\hline
+ I_2&U=V=0,\ B\ne0,\ A\in k&B\sim-B\\
+ I_1&U=1,\ B=V=0,\ A\in k&\text{なし}\\
+ I_0&U=B=V=0,\ A\in k&\text{なし}
+\end{array}
+\]
+である。
+
+\textup{(O)} $m=\pm1$は$Q(1)$を代表に選ぶ。下位座標は
+\[
+\begin{gathered}
+ c_1=D,\quad c_8=c_{10}=A,\quad c_{17}=B,\quad c_{19}=U,\\
+ c_{22}=c_{26}=E,\quad c_{25}=K,\quad c_{29}=V,\quad c_{32}=F
+\end{gathered}
+\]
+とする。
+$\Omega=\{(u,1):u\in k\}\sqcup\{(1,0),(0,0)\}$と置くと、全正規形は次の表である。
+表中の自由な文字は、明記した条件以外に制限を持たない。
+\[
+\begin{array}{c|l|l}
+ &\text{条件}&\text{全同一視}\\\hline
+ O_1&F=1,E=0,V=1&(K,D,U)\sim(-K,-D,-U)\\
+ O_2&F=1,E=0,V=0,U=\varepsilon&(K,D)\sim(-K,-D)\\
+ O_3&F=0,E=1,B=0,\ (U,V)\in\Omega&\text{なし}\\
+ O_4&F=E=0,K=1,A=0,\ (U,V)\in\Omega&\text{なし}\\
+ O_5&F=E=K=D=0,\ 2A+B\ne0,\ U=\delta,V=\varepsilon&\text{なし}\\
+ O_6&F=E=K=0,B=-2A,\ V=1,U=0,D=\varepsilon&\text{なし}\\
+ O_7&F=E=K=V=0,B=-2A,\ D=\varepsilon,U=\delta&\text{なし}
+\end{array}
+\]
+ここで$\varepsilon,\delta\in\{0,1\}$である。
+
+\textup{(H)} 最高重み$H$では
+\[
+\begin{gathered}
+ c_1=D,\quad c_8=3A/2,\quad c_{10}=-3A/2,\quad c_{19}=\varepsilon,\\
+ c_{22}=c_{26}=A,\quad c_{25}=-2A,\qquad \varepsilon\in\{0,1\}
+\end{gathered}
+\]
+が一意な正規形である。従って二つの$k^2$を得る。
+
+\textup{(J)} 各$\zeta=\pm i$について
+\[
+ c_7=\zeta A,\quad c_8=-A,\quad c_{10}=A,\quad c_{16}=B
+\]
+が一意な正規形である。各符号について$k^2$を得る。
+以上の全代表は存在する。
+\end{theorem}
+
+全自己同型を、元の順序$(a,u,b,c)$の行列で与える。
+以下で$\rho,r,t$は非零とする。
+
+\begin{proposition}\label{prop:quadruple211-minus-aut}
+Gの全自己同型は$\rho\operatorname{diag}(1,1,r,t)(I+pN)$である。
+Rでは同じ行列に$\varepsilon rt=\varepsilon$を課す。
+従って群は順に$\mathbb G_m^3\times\mathbb G_a$、および
+$\varepsilon=0$で同じ群、$\varepsilon=1$で$\mathbb G_m^2\times\mathbb G_a$である。
+
+Iの全自己同型は
+\[
+ \rho\operatorname{diag}(I_2,L)(I+pN),\qquad
+ \frac{L\begin{pmatrix}U&B\\B&V\end{pmatrix}L^{\mathsf T}}{\det L}
+ =\begin{pmatrix}U&B\\B&V\end{pmatrix}
+\]
+である。$I_2,I_1,I_0$ではそれぞれ
+$L=\operatorname{diag}(r,t)$、
+$L=\left(\begin{smallmatrix}r&h\\0&r\end{smallmatrix}\right)$、
+$L\in\mathrm{GL}_2$となる。
+
+Oの全自己同型は
+\[
+ \rho P,\qquad P=\begin{pmatrix}1&p&0&h\\0&1&0&0\\0&0&r&0\\0&z&0&t\end{pmatrix}
+\]
+のうち、次の八座標を固定するもの全てである。
+\begin{align*}
+ A'&=A+(K+E)h+Fh^2,&B'&=B+2Eh+Fh^2,\\
+ D'&=\frac{D+(2A+B)h+(K+2E)h^2+Fh^3}{t},&F'&=t^2F,\\
+ K'&=t(K+Fh),&E'&=t(E+Fh),\\
+ U'&=\frac{r^2}{t}(U+Vh),&V'&=r^2V.
+\end{align*}
+この条件は全境界と全離散成分を含む。
+
+Hの全自己同型は
+\[
+ \rho\begin{pmatrix}1&p&0&h\\0&1&0&0\\0&0&r&0\\0&Ah&0&1\end{pmatrix},
+ \qquad r^2\varepsilon=\varepsilon
+\]
+である。$\varepsilon=0$では$\mathbb G_m^2\times\mathbb G_a^2$、
+$\varepsilon=1$では$\mathbb G_m\times\mathbb G_a^2\times C_2$となる。
+
+Jの全自己同型は
+\[
+ \rho\begin{pmatrix}1&p&0&0\\0&1&0&0\\0&0&r&h\\0&0&0&r\end{pmatrix}
+\]
+であり、$\mathbb G_m^2\times\mathbb G_a^2$に同型である。
+\end{proposition}
+
+\begin{proof}[定理と命題の証明]
+単冪ねじり解除により、全同型は$N$中心化群に限られる。
+全体スカラーを分離した中心化行列は
+\[
+ P=\begin{pmatrix}1&p&\alpha&\beta\\0&1&0&0\\0&q&L_{11}&L_{12}\\0&z&L_{21}&L_{22}\end{pmatrix},
+ \qquad \det L\ne0
+\]
+である。最高重みの非退化交代形式$S$に対して$S^{-1}M$を見ると、
+$Q(m)$の固有値は$m,-1/m$、$J_\zeta$は固有値$\zeta$の非自明Jordanブロックである。
+従って$Q(m)$の全同一視は$m\leftrightarrow-1/m$であり、
+$m\ne\pm i$で$L$は対角または反対角、$m=\pm i$で$L$は任意の可逆行列となる。
+$J_\zeta$では$L=\left(\begin{smallmatrix}r&h\\0&r\end{smallmatrix}\right)$である。
+
+$Q(m)$で$c_4=mc_6,c_5=-c_9/m$であり、
+$b\mapsto b+\alpha a,c\mapsto c+\beta a$の作用は
+\[
+ c_6'=c_6+\beta(m-1)/m,\qquad c_9'=c_9-\alpha(m+1)
+\]
+となる。$m\ne\pm1$なら両係数を除去できる。
+$m=\pm1$は交換で$m=1$へ移し、$c_9=0$として$c_6=0$または1へ正規化する。
+これが$Q(1)$と$H$である。$H$では$c$の対角係数は1に限られる。
+$J_\zeta$では二つの平行移動の行列式が非零なので$c_6=c_9=0$へ移せる。
+これで全最高重み型とその全安定化群を得る。
+
+固定六次principal minorは$Q(m)$で$-m^2$、$H$で$-1$、$J_\zeta$で1である。
+残る24下位係数のSchur条件は全て線形となる。
+通常値では係数行列の二十次minor
+\[
+ \frac{(m-1)^5(m+1)^5(m^2+1)^2(m^4+1)}{m^{18}}
+\]
+があり、解空間は四自由係数$c_{10},c_{17},c_{24},c_{26}$と
+\[
+ c_8=m^2c_{10},\quad c_{20}=-mc_{24},\quad c_{21}=(m-1)c_{24},\quad
+ c_{22}=mc_{26},\quad c_{25}=-(m+1)c_{26}
+\]
+である。他の下位係数は零となる。
+$m^4=-1$では$c_{31}$が追加の自由係数となる。十九次minorは
+\[
+ \frac{2(m-1)^5(m+1)^5(m^2+1)^2}{m^{16}}
+\]
+で、$m^4+1$と分子が互いに素である。全Schur残差が$m^4+1$で割り切れることと合わせ、四根全てを処理する。
+$m=1,\pm i$を元の行列へ代入するとrankは順に15,18,18であり、
+$H,J_i,J_{-i}$では19,20,20である。各場合に定数非零minorと全解を検証した。
+従って特殊値を取り落としていない。
+
+通常の対角$L=\operatorname{diag}(r,t)$と$u$の平行移動は
+\[
+ c_{10}'=c_{10},\quad c_{17}'=c_{17},\quad
+ c_{24}'=rc_{24}-q(m+1)/m,\quad
+ c_{26}'=tc_{26}-z(m-1)/m
+\]
+を与える。$m\ne\pm1$では後二つを零にできる。
+$b,c$交換の全256係数作用は、Gの対合と$c_{31}\mapsto-c_{31}$である。
+原始八乗根ではさらに$c_{31}'=rt c_{31}$なので、非零値を1へ移せる。
+交換後の符号も$rt=-1$で戻せるため、Rでは$\varepsilon$は不変となる。
+この領域に$m=-1/m$の解はないので、追加の自己同型成分はない。
+
+$m=\pm i$では$c_{16},c_{23}$がさらに自由である。
+$c_{24}=c_{26}=0$の切断を全$L\in\mathrm{GL}_2$が保ち、
+$A=c_{10}$は不変、$Q=\left(\begin{smallmatrix}U&B\\B&V\end{smallmatrix}\right)$は
+$Q\mapsto LQL^{\mathsf T}/\det L$で動く。
+二変数二次形式の階数0,1,2の合同分類からIの三行を得る。
+階数2では$\det Q=-B^2$が不変であり、交換が$B\mapsto-B$を実現する。
+固定した非零$B$の安定化群は対角群であり、交換はその自己同型に含まれない。
+これでIの全群も得る。
+
+$m=1$では自由係数は$c_1,c_{10},c_{17},c_{19},c_{24},c_{25},c_{26},c_{29},c_{32}$である。
+$q$で$c_{24}=0$とした後、残る八座標の全作用は命題の八式となる。
+$F\ne0$なら$h=-E/F$と$t^2F=1$により$F=1,E=0$へ移せる。
+$V\ne0$なら$r^2V=1$とし、残る$h=0,t=\pm1,r^2=1$が
+$(K,D,U)$の同時符号反転を与える。
+$V=0$なら$U=0$または1へ移し、残る同一視は$(K,D)$の同時符号反転だけとなる。
+これが$O_1,O_2$である。
+
+$F=0,E\ne0$なら$t=1/E,h=-B/(2E)$により$E=1,B=0$となる。
+残る$t=1,h=0$では$(U,V)$は$r^2$による共通スカラー倍だけで動くので、$\Omega$を得る。
+$F=E=0,K\ne0$なら$t=1/K,h=-A/K$により$K=1,A=0$となり、同様に$\Omega$を得る。
+これが$O_3,O_4$である。
+
+$F=E=K=0$では$A,B$は不変となる。
+$2A+B\ne0$なら$h=-D/(2A+B)$で$D=0$へ移せる。
+残る$r,t$により$U,V$の各非零値を独立に1へ移せるので$O_5$となる。
+$2A+B=0,V\ne0$なら$h=-U/V$で$U=0$とし、$V=1,D=0$または1へ移して$O_6$となる。
+最後に$V=0$なら$D,U$の各非零値を独立に1へ移して$O_7$となる。
+各切断の残余作用を上の八式に戻すと、表以外の同一視がないことが分かる。
+同じ八式の固定条件が全自己同型群である。
+
+$H$のSchur解は$c_1,c_{17},c_{19},c_{24},c_{26}$を自由係数とし、
+\[
+\begin{gathered}
+ c_7=-c_{24},\quad c_{16}=2c_{24},\quad c_{20}=-c_{24},\\
+ c_8=(-c_{17}+3c_{26})/2,\quad c_{10}=(-c_{17}-3c_{26})/2,\quad
+ c_{22}=c_{26},\quad c_{25}=-2c_{26}
+\end{gathered}
+\]
+である。作用は
+\[
+ c_1'=c_1,\quad c_{26}'=c_{26},\quad c_{19}'=r^2c_{19},\quad
+ c_{17}'=c_{17}+2c_{26}h-2z,\quad c_{24}'=rc_{24}-2q
+\]
+となる。従って$c_{17}=c_{24}=0,c_{19}=\varepsilon$へ移せる。
+固定条件は$q=0,z=Ah,r^2\varepsilon=\varepsilon$である。
+$p-Ah^2/2$を加法座標に取ると、命題の群表示を得る。
+
+$J_\zeta$の自由係数は$c_{10},c_{16},c_{24},c_{26}$であり、前二つは不変である。
+後二つの作用は
+\[
+ c_{24}'=rc_{24}-\zeta c_{26}h+(-1+\zeta)q+z,\qquad
+ c_{26}'=rc_{26}-(1+\zeta)z
+\]
+となる。$q,z$により両者を一意に零へ移せる。
+残る全安定化群は命題の行列である。
+
+以上の作用は全256係数で確認し、異なる最高重み型は$S^{-1}M$と平行移動の軌道で区別した。
+各型の全中心化群を使い尽くしているため、同型条件は必要十分である。
+前節の正則性定理と標準的ねじりの復元が全代表の存在を保証する。
+\end{proof}

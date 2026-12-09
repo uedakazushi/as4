@@ -1,0 +1,10 @@
+DIM 0
+VDIM 8
+GB (rho+8)*u*w+(-8*rho+2)*v*w+(-8*rho+4)*w^2+(-2*rho-8)*u+(8*rho)*v+(-rho)
+GB (rho+8)*u*v+(rho^2+8*rho)*v^2+(rho^2-rho-2)*v*w+(2*rho^2-2*rho-8)*w^2+(4*rho^2+8)*u+(2*rho^2+4)*v+(rho+8)*w+(8*rho^3-4*rho^2+rho)
+GB (rho+8)*u^2+(-2*rho)*v^2+(8*rho^2-8*rho+1)*w^2+(2*rho+8)*u+(-8*rho)*v+(rho^2+rho+2)
+GB (rho+8)*v*w^2+(-4*rho^2+4*rho-1)*w^3+(4*rho^2-2*rho)*v^2+(4*rho^2-2*rho-8)*v*w+(-rho^2+5*rho+2)*w^2+(-rho^2+rho+2)*u+(8*rho^2-6*rho)*v+(rho^2-5*rho-2)*w+(-2*rho^3+rho+2)
+GB (rho+8)*v^2*w+(4*rho^2-4*rho+1)*w^3+(-4*rho^2+2*rho)*v^2+(-4*rho^2+2*rho+8)*v*w+(rho^2-3*rho-3)*w^2+(rho^2+7*rho-6)*u+(-8*rho^2+8*rho-1)*v+(7*rho^2-3*rho+4)*w+(2*rho^3+7*rho-6)
+GB (rho)*v^3+(4*rho^2-2*rho-8)*w^3+(-8*rho^2+4*rho)*v^2+(-8*rho^2+4*rho)*v*w+(-7*rho^2+8*rho-1)*w^2+(2*rho^2-8*rho)*u+(-8*rho^2)*v+(8*rho^2-4*rho+1)*w+(4*rho^3-8*rho)
+GB (rho^2-5*rho-2)*w^4+(-6*rho^2-5*rho+4)*w^3+(2*rho^2+8*rho)*v^2+(2*rho^2-8*rho)*v*w+(-rho^2-8*rho-4)*w^2+(8*rho^2-6*rho)*u+(4*rho^2-3*rho)*v+(rho^2+8*rho)*w+(-rho^3+8*rho^2+8*rho)
+

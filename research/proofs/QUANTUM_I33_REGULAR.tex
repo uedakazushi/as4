@@ -1,0 +1,131 @@
+\clearpage
+\section{双対正規列による通常域の正則性}\label{sec:quantum-i33-regular}
+\begin{lemma}\label{lem:dual-normal-quadric}
+$C=T(V)/(R)$を二次代数、$q\in C_2$を両側正規正則元とし、
+$qv=\sigma(v)q$と書く。$\bar C=C/(q)$とすると、
+自然な全射$\bar C^!\to C^!$の核は一つの正規二次元$h$で生成される。
+その正規化写像は$(\sigma^{-1})^*$である。
+\end{lemma}
+\begin{proof}
+$Q\in V^{\otimes2}$を$q$の持ち上げとし、$\bar R=R\oplus kQ$と置く。
+$H\in R^\perp$で$H(Q)=1$を満たすものを取り、その$\bar C^!$での類を$h$とする。
+$R^\perp=\bar R^\perp\oplus kH$だから核の主張は従う。
+$r\in(\bar R\otimes V)\cap(V\otimes\bar R)$を
+\[
+ r=r_1+Q\otimes u=r_2+v\otimes Q,
+ \qquad r_1\in R\otimes V,\quad r_2\in V\otimes R
+\]
+と書くと、$C$で$qu=vq=q\sigma^{-1}(v)$である。
+$q$の正則性から$u=\sigma^{-1}(v)$を得る。
+従って全ての$\xi\in V^*$について
+\[
+ r\bigl(H\otimes\xi-(\sigma^{-1})^*(\xi)\otimes H\bigr)=0.
+\]
+三次関係空間の直交補を取れば$h\xi=(\sigma^{-1})^*(\xi)h$となる。
+また正則性より$\sigma(q)=q$であり、$\sigma$は$\bar R$を保つので、双対写像は$\bar C^!$の自己同型を与える。
+この線型代数の議論は\cite[Proposition 3.5]{Goetz26}の証明と同じである。
+\end{proof}
+
+\begin{lemma}\label{lem:koszul-regular-quadric-descent}
+$S$がKoszul代数で$h\in S_2$が正規正則元なら、$S/(h)$もKoszulである。
+\end{lemma}
+\begin{proof}
+$D=S/(h)$の長さ一の$S$自由解消から、変換環スペクトル系列は二行に集中する。
+その完全列は、$E^p(C)=\operatorname{Ext}^p_C(k,k)$として
+\[
+ \cdots\longrightarrow E^{p-2}(D)(2)\longrightarrow E^p(D)
+ \longrightarrow E^p(S)\longrightarrow E^{p-1}(D)(2)\longrightarrow\cdots
+\]
+である（\cite[Section 6, equation (6.1)]{CS08}）。
+正の内部次数で書けば、左端のシフトは次数を2増やす。
+$p=0,1$から帰納すると、$E^{p-2}(D)(2)$と$E^p(S)$は共に内部次数$p$にのみ存在する。
+完全性により$E^p(D)$も同じであり、全ての$p$についてKoszul性を得る。
+商のKoszul性から元の代数への逆向きの命題を用いているのではない。
+\end{proof}
+
+\begin{proposition}\label{prop:quantum-i33-quadratic-apolar}
+有限$\lambda\ne1,-1$について、$A_{a,\lambda}^!$はトップテンソルから作る有限apolar代数そのものであり、
+Hilbert級数$(1+t)^4$のFrobenius代数である。
+\end{proposition}
+\begin{proof}
+$K=\mathbb Q[a]/(a^4+1)$、$D=K[\lambda,(\lambda^2-1)^{-1}]$上で計算する。
+各flatteningの行・列の順を辞書式の語順（0から番号を付ける）とすると、
+次数1,2,3,4の独立な行と列はそれぞれ
+\[
+ (0123;0123),\quad(012357;012357),\quad(0123;0123),\quad(2;0)
+\]
+で選べ、その小行列式は$a^2,-(\lambda+1)^2,-a^2,-a^3$である。
+全行列の厳密な階数分解と巡回恒等式を確認することで、apolar代数$E$は各次数で自由な階数$1,4,6,4,1$を持つ。
+巡回恒等式と縮約の完全対により、両側イデアルとして定義されFrobeniusである。
+
+二次核から作る商が$E$に一致することを、以下の有限計算で証明する。
+既に次数$n-1$で一致したとし、まず最初の$n-1$文字の関係で割ると$E_{n-1}\otimes V$を得る。
+最後の二文字の関係の像を全て入れ、その商の次元を求める。
+三次では24列から17単元pivotを取り、残差の階数は3である。
+選んだ二つの3次小行列式は
+\[
+ -\frac{a^2}{2}(\lambda-1)(\lambda+1)^2(3\lambda-1),\qquad -2\lambda^3
+\]
+で、最大公約数は1となる。従って三次の次元は4である。
+四次は16列から14単元pivot、残差の非零小行列式$1-\lambda$により次元1である。
+五次は4列の全てが単元pivotとなり、次元0である。
+全ての分母は$D$の単元であり、補題\ref{lem:saturated-polynomial-relations}によって各特殊値でも同じ計算が有効である。
+次数五の消滅と次数一生成から高次は全て消滅する。
+商は$E$に全射し、全次数の次元が一致するので同型である。
+検証器\texttt{verify\_quantum\_i33\_apolar.py}は全関係、階数分解、分母および小行列式を厳密に確認する。
+\end{proof}
+
+\begin{theorem}\label{thm:quantum-i33-open-regular}
+$a^4=-1$とし、有限パラメータが
+\[
+ \lambda\notin\{1,-1,3+2\sqrt2,3-2\sqrt2\}
+\]
+を満たすとする。このとき$A_{a,\lambda}$はKoszulなAS正則代数で、
+大域次元4、Hilbert級数$(1-t)^{-4}$を持つ。
+この範囲の二対象が同型であるための必要十分条件は$a$と$\lambda$がそれぞれ一致することである。
+\end{theorem}
+\begin{proof}
+$\lambda=0$は既に$T_a$として証明した。以下では$f(\lambda)\ne0$とする。
+$A_j=A/(q_1,\ldots,q_j)$と置くと、定理\ref{thm:quantum-i33-normal}により各$q_j$は$A_{j-1}$の正規正則二次元である。
+補題\ref{lem:dual-normal-quadric}を逆順に適用して
+\[
+ S=A_4^!\twoheadrightarrow A_3^!\twoheadrightarrow A_2^!
+ \twoheadrightarrow A_1^!\twoheadrightarrow A_0^!=E
+\]
+を得る。各核は正規二次元で生成される。
+$S$は前述のSklyanin代数であり、Koszulかつ$H_S=(1-t)^{-4}$である。
+命題\ref{prop:quantum-i33-quadratic-apolar}は$H_E=(1+t)^4$を与える。
+
+この双対側の四元が正則であることも省略しない。
+四つの段階の右零化加群を$Z'_j$（$S$からの順で$j=1,\ldots,4$）とすると、正規性から
+\[
+ H_S(t)=\frac{H_E(t)}{(1-t^2)^4}
+       -\sum_{j=1}^4\frac{t^2H_{Z'_j}(t)}{(1-t^2)^j}.
+\]
+左辺と第一項は等しく、残る各項の係数は非負だから、全ての$Z'_j$が零である。
+正規化自己同型が可逆なので両側正則性が従う。
+そこで補題\ref{lem:koszul-regular-quadric-descent}を四回適用すると$E$はKoszulである。
+従ってその二次双対$A$はKoszulであり、$E$のFrobenius性と次数列$1,4,6,4,1$から大域次元4のAS正則性を得る。
+全Hilbert級数は前節で得たものと一致する。
+同型条件は全候補の帰着定理\ref{thm:quantum-i33}を適用する。
+\end{proof}
+
+\begin{proposition}\label{prop:quantum-i33-two-exceptions}
+$\lambda=3\pm2\sqrt2$の二特殊値は目標のAS正則代数を与えない。
+より具体的には、各$a^4=-1$について$\dim A_{a,\lambda,4}=36$である。
+それでも二次双対はHilbert級数$(1+t)^4$のFrobenius代数であり、Koszulではない。
+\end{proposition}
+\begin{proof}
+$\delta=a-a^3$と置けば$\delta^2=2$であり、$K=\mathbb Q[a]/(a^4+1)$上で
+$\lambda=3+2\delta,3-2\delta$の両方を処理できる。
+各場合に全16列の二次関係を保持して次数ごとの正確な商を計算すると
+\[
+ (\dim A_0,\ldots,\dim A_4)=(1,4,10,20,36)
+\]
+となる。検証器\texttt{verify\_quantum\_i33\_exceptions.py}は、
+各段階の行簡約と元の全関係に対する商写像の零積を厳密に確認する。
+次数4の所要値は$\binom{7}{3}=35$なので、両対象を排除する。
+$K$の全埋め込みと二つの符号によって、全四根$a$を網羅する。
+一方、両値は$\pm1$でないため命題\ref{prop:quantum-i33-quadratic-apolar}が適用できる。
+Koszulなら$H_A(t)H_{A^!}(-t)=1$でなければならず、上の四次不一致に反する。
+\end{proof}

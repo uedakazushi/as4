@@ -1,0 +1,21 @@
+{
+  "status": "INCOMPLETE_ATTEMPTS_NO_PROOF",
+  "at_utc": "2026-11-04T09:52:52.466744+00:00",
+  "attempts": [
+    {
+      "source": "5727_double_tau_restricted_GB_proposal.py",
+      "engine": "Singular4.4.1 QQ(tau) slimgb seven free coordinates plus P inverse",
+      "wall_limit_seconds": 95,
+      "exit_code": 124,
+      "result": "No basis returned; conditional on proposed generic fiveL, not a proof"
+    },
+    {
+      "source": "5734_exact_polynomial_matrix_solve.cpp",
+      "engine": "FLINT fmpz_poly_mat_solve_fflu 194x194 four RHS",
+      "wall_limit_seconds": 65,
+      "exit_code": 124,
+      "result": "Read completed, no solution returned; no membership claim"
+    }
+  ],
+  "next": "Exact point membership reconstruction and full original polynomial coefficient multiplication; preserve truncation and generic/proposal scope."
+}

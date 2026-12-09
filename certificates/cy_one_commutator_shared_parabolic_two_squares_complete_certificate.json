@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "scope": "Complete S3_ad_b2_c2: three continuous families.",
+  "projection": [
+    "a^2",
+    "a*b",
+    "a*c",
+    "b*c",
+    "a*d+b^2+c^2"
+  ],
+  "mixed_matrix": "Matrix([[x0, x1, x2, x4/2 - x6/2, -x13/2 + x5/2, -x14/2 + x8/2], [x3, x4, x5, 2*x14 - x9, 2*x15, x11], [x6, x7, x8, x10 - 2*x13, x11, 2*x15], [x9, x10, x11, x12, 0, 0], [x13, x14, x15, 0, 0, 0]])",
+  "ratio_reduction": {
+    "fixed_pivot": 1,
+    "Schur_after_x11_zero": "Matrix([[-4*kappa**2*x1*x10 + 4*kappa**2*x4*x7 + 4*kappa*x0*x10 + 4*kappa*x1*x9 - 4*kappa*x3*x7 - 4*kappa*x4*x6 - kappa/4 - 4*x0*x9 + 4*x3*x6, 2*kappa*x10*x2 - 2*kappa*x4*x8 - 2*kappa*x5*x7 - 2*x2*x9 + 2*x3*x8 + 2*x5*x6, 4*kappa**2*x4 + 2*kappa*x1*x12 - kappa*x10*x4 - kappa*x10*x6 - 4*kappa*x3 + 2*kappa*x7*x9 - 4*kappa*x7 - 2*x0*x12 + 2*x10*x3 - x4*x9 - x6*x9 + 4*x6, g*kappa - kappa**2*x10 + kappa*x10*x5 + kappa*x9 - x5*x9, g + kappa*x10*x8 - kappa*x10 - x8*x9 + x9], [2*kappa*x10*x2 - 2*kappa*x4*x8 - 2*kappa*x5*x7 - 2*x2*x9 + 2*x3*x8 + 2*x5*x6, 4*x5*x8, g - 4*kappa*x5 + 2*x10*x5 - 2*x12*x2 - 2*x8*x9 + 4*x8, 0, 0], [4*kappa**2*x4 + 2*kappa*x1*x12 - kappa*x10*x4 - kappa*x10*x6 - 4*kappa*x3 + 2*kappa*x7*x9 - 4*kappa*x7 - 2*x0*x12 + 2*x10*x3 - x4*x9 - x6*x9 + 4*x6, g - 4*kappa*x5 + 2*x10*x5 - 2*x12*x2 - 2*x8*x9 + 4*x8, 8*kappa*x9 - 16*kappa - 4*x10*x9 + 8*x10 - 2*x12*x4 + 2*x12*x6, kappa*x12 - x12*x5, -x12*x8 + x12], [g*kappa - kappa**2*x10 + kappa*x10*x5 + kappa*x9 - x5*x9, 0, kappa*x12 - x12*x5, 0, 0], [g + kappa*x10*x8 - kappa*x10 - x8*x9 + x9, 0, -x12*x8 + x12, 0, 0]])",
+    "nonzero_ratio": "x12=0; Z=kappa*x10-x9=gamma=0. Set A=x3-kappa*x4,B=x6-kappa*x7: AB=kappa/16, (x10-2kappa)A+(2-kappa*x10)B=0, (x10-2kappa)(kappa*x10-2)=0 force kappa^2=1. Both signs give an actual a^2 relation.",
+    "zero_ratio": "Exactly the ac Schur equations of210; gamma0 gives actual a^2 or quotient k<c,d>/(c^2); gamma!=0 gives the complete previously audited rational atlas."
+  },
+  "unipotent_action": {
+    "x0": "(Q*(3*t - 1)/2 + u)*(4*P/(t + 1) + S + p)",
+    "x1": "(-2*P**2*t + 6*P**2 - P*p*t**2 + 2*P*p*t + 3*P*p + 2*Q**2*t + 2*Q**2 + 3*Q*T*t**2 + 2*Q*T*t - Q*T + 2*Q*t*z + 2*Q*z - R*t**2 + 2*R*t + 3*R + 2*T*t*u + 2*T*u + 2*t*v + 2*v)/(2*t + 2)",
+    "x2": "Q*(3*t - 1)/2 + u",
+    "x3": "(2*Q*(3*t - 1) + 4*u)/(t + 1)",
+    "x4": "4*P/(t + 1) + S + p",
+    "x5": "0",
+    "x6": "t*(4*P/(t + 1) + S + p)",
+    "x7": "2*Q + T*(t + 1) + z",
+    "x8": "t",
+    "x9": "4*t/(t + 1)",
+    "x10": "0",
+    "x11": "0",
+    "x12": "0",
+    "x13": "0",
+    "x14": "1",
+    "x15": "0",
+    "g": "4*t*(t - 1)/(t + 1)"
+  },
+  "residual_matrix": "Matrix([[1, P, Q, R], [0, 1, 0, -4*P/(t + 1)], [0, 0, 1, -2*Q/(t + 1)], [0, 0, 0, 1]])",
+  "residual_action": {
+    "u": "Q*(3*t - 1)/2 + u",
+    "v": "Q**2*(2 - 2*t)/(t + 1) - 2*Q*u/(t + 1) + v + (3 - t)*(P**2/(t + 1) + R/2)",
+    "diagonal": "diag(1,1,epsilon,1),epsilon=+/-1; u->epsilon*u,v->v,t->t"
+  },
+  "regularity": {
+    "name": "ac",
+    "values": {
+      "x0": "0",
+      "x1": "v",
+      "x2": "u",
+      "x3": "4*u/(t + 1)",
+      "x4": "0",
+      "x5": "0",
+      "x6": "0",
+      "x7": "0",
+      "x8": "t",
+      "x9": "4*t/(t + 1)",
+      "x10": "0",
+      "x11": "0",
+      "x12": "0",
+      "x13": "0",
+      "x14": "1",
+      "x15": "0",
+      "g": "4*t*(t - 1)/(t + 1)"
+    },
+    "PBW": {
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rules": {
+        "(1, 0)": {
+          "(0, 0)": "-(-t - 1)/(8*t)",
+          "(0, 1)": "1"
+        },
+        "(2, 0)": {
+          "(0, 2)": "1"
+        },
+        "(3, 0)": {
+          "(0, 0)": "-(t + 1)/(32*t**2)",
+          "(0, 1)": "-1/(2*t)",
+          "(0, 3)": "1"
+        },
+        "(2, 1)": {
+          "(0, 0)": "-(-t*u - u)/(4*t**2 - 4*t)",
+          "(0, 2)": "-(-t - 1)/(4*t - 4)",
+          "(1, 2)": "1"
+        },
+        "(3, 1)": {
+          "(0, 0)": "-(64*t**3*v - t**3 + 64*t**2*v - 3*t**2 - 3*t - 1)/(256*t**4 - 256*t**3)",
+          "(0, 1)": "-(-t - 1)/(16*t**3 - 16*t**2)",
+          "(0, 3)": "-(t + 1)/(4*t**2 - 4*t)",
+          "(1, 1)": "-(t + 1)/(4*t**2 - 4*t)",
+          "(1, 3)": "1",
+          "(2, 2)": "-(t + 1)/(4*t**2 - 4*t)"
+        },
+        "(3, 2)": {
+          "(0, 0)": "-(-3*t**2*u - 2*t*u + u)/(16*t**4 - 32*t**3 + 16*t**2)",
+          "(0, 1)": "u/(t**2 - t)",
+          "(0, 2)": "-(-t - 1)/(8*t**2 - 16*t + 8)",
+          "(1, 2)": "1/(t - 1)",
+          "(2, 3)": "1"
+        }
+      },
+      "resolved_ambiguities": [
+        "(2, 1, 0)",
+        "(3, 1, 0)",
+        "(3, 2, 0)",
+        "(3, 2, 1)"
+      ]
+    },
+    "lead_minor": "256*t**3*(t - 1)**3/(t + 1)**3",
+    "denominators": [
+      "1",
+      "16*t**2*(t - 1)",
+      "16*t**2*(t - 1)**2",
+      "2*t",
+      "256*t**3*(t - 1)",
+      "32*t**2",
+      "4*(t - 1)",
+      "4*t*(t - 1)",
+      "8*(t - 1)**2",
+      "8*t",
+      "t - 1",
+      "t*(t - 1)"
+    ],
+    "middle_pairing_determinant": "-1/16",
+    "first_flattening": "triple alternation is 6*gamma times contraction with the volume form; gamma!=0."
+  },
+  "families": [
+    {
+      "name": "T_t",
+      "normal": "C(t,0,0) with the additional2c^2 in the sixth relation",
+      "parameters": "t not in {0,1,-1,1/3,3}; no identifications",
+      "Aut": "Gm x Ga x C2"
+    },
+    {
+      "name": "U_u",
+      "normal": "C(1/3,u,0) with additional2c^2",
+      "parameters": "u in k modulo u->-u",
+      "Aut": "Gm x Ga^2 for u!=0; Gm x (Ga^2 semidirect C2) for u=0; C2 fixes P and negates Q"
+    },
+    {
+      "name": "V_v",
+      "normal": "C(3,0,v) with additional2c^2",
+      "parameters": "v arbitrary; no identifications",
+      "Aut": "Gm x Ga^2 x C2"
+    }
+  ],
+  "stabilizer_matrices": "Common scalar times diag(1,1,epsilon,1)N(P,Q,R,-4P/(t+1),-2Q/(t+1)). Generic: Q=0,R=-2P^2/(t+1),epsilon free. t3:Q=0,R free,epsilon free. t1/3:R=-3P^2/2-3Q^2/4+9uQ/8,epsilon*u=u.",
+  "completed_marked_rankfour_projections": "11 of16",
+  "elapsed_seconds": 4.23811761799152,
+  "limitations": [
+    "Five remaining shared-Segre rank-four projections and other global strata are open.",
+    "Independent audit and novelty search remain incomplete."
+  ]
+}

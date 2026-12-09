@@ -1,0 +1,18 @@
+ACTUAL_P -(r - 2)**4*(3*r**3 + 8)*(r**2 + 2*r + 4)**4/(32*r**9)
+ACTUAL_ORIGINAL_FAMILY_ALL15PF_RANK6_256CYCLIC_PASS 4.996326009000768
+EXACT_QUADRATIC_FOUR_CYCLE_EDGE 0 [1, 627, 989, 549] 0.07732729100098368
+EXACT_QUADRATIC_FOUR_CYCLE_EDGE 1 [1, 261, 552, 961] 0.09798078300082125
+EXACT_QUADRATIC_FOUR_CYCLE_EDGE 2 [1, 302, 653, 549] 0.10958179300359916
+EXACT_QUADRATIC_POINTS_AND_SPACES_PASS 12 0.12700901700009126
+CANONICAL_COORDINATES_READY degree3minor_extra (r - 2)**4*(r**2 + 2*r + 4)**4*(17*r**6 - 16*r**3 + 64)**2 seconds 0.08382212799915578
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+Traceback (most recent call last):
+  File "/workspace/as4/work/2667_uniform_four_cycle_filtration_attempt.py", line 36, in <module>
+    fil=certify(wd,F,sample,prime,spaces,quotient_points,table,int(gf['filtration']['full']),unit_callback=uniform_unit,coordinate_data=coordinate_data,unit_pivot_search=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 132, in certify
+    reps=[{int(word):F(co)for word,co in row.items()}for row in coordinate_data['representatives'][degree]]
+                                         ^^^^^^^^^
+AttributeError: 'int' object has no attribute 'items'

@@ -1,0 +1,126 @@
+\clearpage
+\section{外側両非零・分解可能な四交差支持の体積帰着と候補表示}
+\label{sec:cy-double-split-full-decomposable-reduction}
+外側両非零の四交差を
+$b=(s,1,1,h,k,t)$, $sthk\ne0$と規格化する。
+従前のSchur行列を、添字を$0,\ldots,5$として
+\[
+ Q=D-b^TD_{1,*}-D_{*,1}b+D_{11}b^Tb
+ \tag{FD1}
+\]
+と書く。候補条件は$Q=0$である。本節では交換子が分解可能、すなわち
+$st+h-k=0$の場合を扱う。
+
+\begin{proposition}\label{prop:cy-double-split-full-decomposable-reduction}
+この成分の全候補で$\gamma=1/8$である。
+実際の生成元変換の後、$p=s+t\ne0$としてよい。
+$m=s-t$と置くと
+\[
+ s=(p+m)/2,\quad t=(p-m)/2,\quad
+ h=\frac1{64}-\frac{p^2}{4},\quad
+ k=\frac1{64}-\frac{m^2}{4},\quad L=\frac{m}{kp},
+ \qquad sthkp\ne0 .\tag{FD2}
+\]
+五座標$x_2,x_4,x_6,x_7,x_8$を残し、他の四座標を順に
+\[
+ \begin{aligned}
+ x_5&=L(x_7-hx_6)+x_8/k,\\
+ x_1&=L(x_5-hx_2-s)+x_6/k,\\
+ x_3&=L(x_4-hx_5-ht)+x_7/k,\\
+ x_0&=L(x_3-hx_1)+(x_5-m)/k
+ \end{aligned}\tag{FD3}
+\]
+で定める。この代入後の(FD1)の十五式が零となる五座標は、全候補を過不足なく与える。
+
+さらに$z=x_6$, $v=x_8$とし、
+\[
+ \begin{aligned}
+ e&=v+k^2/s,& f&=v-k^2/t,& d&=kpz-mv-2k^2,\\
+ N&=mhzv+2k^2hz+kmpv-pv^2+k^3p
+ \end{aligned}\tag{FD4}
+\]
+と置く。$efd\ne0$の候補は、自由な$z,v$から
+\[
+ x_2=\frac{z^2+v/s}{e},\qquad
+ x_7=-\frac{N}{d},\qquad
+ x_4=\frac{x_7^2-h^2v/t}{f}
+ \tag{FD5}
+\]
+および(FD3)によって一意に与えられる。
+$efd=0$の候補も、先の五座標表示にはすべて残っている。
+\end{proposition}
+
+\begin{proof}
+全支持で成り立つ恒等式は
+\[
+ t^2Q_{00}+s^2Q_{55}-2stQ_{05}
+ =-2\{\gamma st+2h(s-t)^2-2k(s+t)^2\}.
+ \tag{FD6}
+\]
+$h=k-st$と$st\ne0$から、まず$\gamma=8k+2m^2$を得る。
+
+$p=0$を扱うため、$a,b$を交換する行列を$P_0$として
+\[
+ N_P=\operatorname{diag}(1,hk,-k,-h)P_0,
+ \qquad \eta=\det N_P=-h^2k^2
+ \tag{FD7}
+\]
+を用いる。トップテンソルの全恒等式を確認すると、作用は
+\[
+ (s,t,h,k,\gamma)\longmapsto(s,-t,k,h,\gamma),
+ \qquad
+ \begin{aligned}
+ (x'_0,x'_1,x'_2)&=(-x_4/h^2,-x_7/(hk),-x_8/k^2),\\
+ (x'_3,x'_4,x'_5)&=(-kx_3/h,-k^2x_0,s-x_5),\\
+ (x'_6,x'_7,x'_8)&=(-hx_6/k,-hkx_1,-h^2x_2)
+ \end{aligned}
+ \tag{FD8}
+\]
+となる。変換は可逆で、分解可能条件を保つ。
+$p=0$なら変換後の和は$s-t=2s\ne0$なので、以後$p\ne0$としてよい。
+
+(FD3)の左辺から右辺を引いた式を、表示順に$T_5,T_1,T_3,T_0$とする。
+$h=k-st$, $\gamma=8k+2m^2$上では
+\[
+ \begin{aligned}
+ 2kpT_5&=tQ_{04}-(kt/s)Q_{00}-sQ_{45}+kQ_{05},\\
+ 2kpT_1&=-(t/s)Q_{00}+tQ_{02}+Q_{05}-sQ_{25},\\
+ 2kpT_3&=tQ_{03}-(ht/s)Q_{00}-sQ_{35}+hQ_{05},\\
+ 2kpT_0&=-(t/s)Q_{00}+Q_{05}
+ \end{aligned}\tag{FD9}
+\]
+が恒等的に成立する。従って(FD3)は全候補で必要であり、
+ここまでの分母は非零とした$s,k,p$だけである。
+これを代入したSchur行列を$\overline Q$と書くと、さらに
+\[
+ \overline Q_{34}+\frac m p\overline Q_{33}
+ -\frac{mh}{p}\overline Q_{23}
+ =\frac{th}{4p}(8\gamma-1).
+ \tag{FD10}
+\]
+$thp\ne0$より$\gamma=1/8$が強制され、(FD2)が従う。
+これらは元の方程式の明示的な線型結合であり、標本や一般点だけの消去ではない。
+(FD3)後の十五式をすべて残せば、必要性と十分性、および五座標の一意性は直ちに従う。
+
+開いた部分の表示には、代入後の十五式から従う三式
+\[
+ \begin{aligned}
+ (x_8+k^2/s)x_2-x_6^2-x_8/s&=0,\\
+ (x_8-k^2/t)x_4-x_7^2+h^2x_8/t&=0,\\
+ (kpx_6-mx_8-2k^2)x_7
+ +mhx_6x_8+2k^2hx_6+kmpx_8-px_8^2+k^3p&=0
+ \end{aligned}\tag{FD11}
+\]
+を用いる。検証器では、これらを十五式の線型結合として直接確認する。
+$m\ne0$では係数の分母が
+$p,m,p-m,p+m,4p-1,4p+1,4m-1,4m+1$の積に限られ、
+$m=0$では別の係数計算により分母が$p,4p-1,4p+1$の積に限られることを確認する。
+従って、$m=0$を落とさず(FD2)の全域に適用できる。
+$efd\ne0$なら(FD11)を順に解いて(FD5)を得る。
+逆に(FD5), (FD3)を元の全Schur式へ代入すると、
+$\mathbb Q(p,m,z,v)$上ですべて零となる。
+この検証は多変数有理関数の厳密演算で行い、分母は(FD2)および$efd$の因子だけである。
+従って表示した領域の全点で十分性も成り立つ。
+\end{proof}
+
+主チャートと候補境界の被覆は命題\ref{prop:cy-double-split-full-decomposable-ed-atlas}、\ref{prop:cy-double-split-full-decomposable-boundary-atlas}に従う。

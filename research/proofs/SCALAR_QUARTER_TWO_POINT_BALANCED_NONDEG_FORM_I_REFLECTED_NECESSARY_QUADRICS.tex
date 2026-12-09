@@ -1,0 +1,74 @@
+\section{大域反射による六二次必要式への拡張}
+\label{sec:quarter-balanced-formI-reflected-necessary-quadrics}
+前節の四式は、第一形式全体の座標反射によってさらに拡張できる。
+ここでは構成族への制限を使わず、元の多項式巡回核全体で反射を扱う。
+\begin{theorem}
+前節の記号を用いる。明示的な二次式 $F_4,F_5\in
+\mathbb Q[x,y,t][v_0,\ldots,v_{11}]$ が存在し、全閉パラメータで
+\[
+ \operatorname{rank}C(Nv)\le6,\qquad P(Nv)\ne0
+ \quad\Longrightarrow\quad F_0=\cdots=F_5=0.
+ \tag{QBGIjn1}
+\]
+六式は一般パラメータで線形独立である。
+パラメータに関する次数は、新二式についてそれぞれ三、四以下であり、
+パラメータ分母や追加の閉例外を導入しない。
+六式の線形包は第一形式の反射で保たれる。
+\end{theorem}
+\begin{proof}
+生成元の置換 $J=(a\ d)(b\ c)$ は第一形式のパラメータを
+$(x,y,t)\mapsto(y,x,t)$ に移す。
+(QBGIiso1--8) で用いた実テンソル枠変換を $B(x,y,t)$ とし、
+元の自由核座標への誘導行列を $T(x,y,t)$ と書く。
+全係数を入力表に固定したこれらの多項式行列について
+\[
+ C\bigl(N(y,x,t)T(x,y,t)v\bigr)
+   =B(x,y,t)C\bigl(N(x,y,t)v\bigr)B(x,y,t)^{\mathsf t},
+ \qquad T(y,x,t)T(x,y,t)=I_{12}
+ \tag{QBGIjn2}
+\]
+が恒等的に成り立つ。これは潜在変数 $h,s,f$ を用いる構成族の式ではなく、
+独立な十二変数 $v$ を持つ元の $66\times12$ 核の恒等式である。
+実際の十六テンソル成分上の枠変換を確認した後、核合同式の全七百九十二成分と
+反射二乗の全百四十四成分を有理係数で確認する。
+
+$B$ は対称・交代二つの六次元部分を保ち、対称枠では
+\[
+ S_0\mapsto S_3,\ S_1\mapsto S_1,\ S_2\mapsto-S_4,\
+ S_3\mapsto S_0,\ S_4\mapsto-S_2,\
+ S_5\mapsto S'_5+xS'_4+yS'_2.
+ \tag{QBGIjn3}
+\]
+従って対称ブロックの行列式は一である。
+Pfaffian の合同変換則から、主六次Pfaffianは
+\[
+ P\bigl(y,x,t;T(x,y,t)v\bigr)=P(x,y,t;v)
+ \tag{QBGIjn4}
+\]
+と不変になる。この九十項の多項式恒等式も元の $N$ から独立に計算する。
+特に反射は階数条件と $P\ne0$ をともに保つ。
+
+多項式への作用を
+\[
+ (J^*F)(x,y,t;v)=F\bigl(y,x,t;T(x,y,t)v\bigr)
+\]
+と定義し、$F_4=J^*F_0$、$F_5=J^*F_2$ と置く。
+反射した点に前節の必要条件を適用すれば新二式の消滅が従う。
+全係数で
+\[
+ J^*F_1=F_3,\quad J^*F_3=F_1,\quad
+ (J^*)^2F_j=F_j\quad(0\le j\le3)
+ \tag{QBGIjn5}
+\]
+も成り立つため、六式の線形包は反射で保たれる。
+新二式の項数は六十五、五十八であり、次数の評価はその明示係数から従う。
+最後に $(x,y,t)=(2,3,7)$ で六つの二次係数ベクトルの階数を
+有理数上で計算すると正確に六である。
+対応する小行列式が恒等的には零でないので、一般パラメータでも六式は独立となる。
+\end{proof}
+
+入力表の全変換係数と二式を固定した再現コードは \texttt{code/} 内の\par\noindent
+\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\\
+\texttt{form\_I\_reflected\_necessary\_quadrics.py} である。
+以上は元候補への必要条件である。六式による候補の網羅性、AS十分性、
+全閉特殊値の分類、全AS四次元分類、独立監査と新規性は未完了である。

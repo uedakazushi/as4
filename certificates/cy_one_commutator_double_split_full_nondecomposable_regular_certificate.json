@@ -1,0 +1,471 @@
+{
+  "status": "PASS",
+  "scope": "The entire nondecomposable two-parameter family203 is AS regular and CY. Together with205 this completes S4_22.",
+  "domain": "r!=0,1; W arbitrary",
+  "basis_change": "Matrix([[1, 0, 0, 0], [0, 64/r, 0, 0], [0, 0, 8/r, 0], [0, 0, 0, 8]])",
+  "coefficient_ring": "QQ(i)[r,W,r^-1,(r-1)^-1]",
+  "apolar": {
+    "Hilbert_vector": [
+      1,
+      4,
+      6,
+      4,
+      1,
+      0
+    ],
+    "middle_pairing_determinant": "-1/16",
+    "relation_presentation_minor": "-17179869184/r**6",
+    "top_factorization_verified": true,
+    "anti_cyclicity_verified": true,
+    "alternating_triple_pairing": "-(-1)^j/4"
+  },
+  "linear_generators": [
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "1",
+      "1",
+      "-I",
+      "I"
+    ],
+    [
+      "1",
+      "-1",
+      "-1",
+      "1"
+    ],
+    [
+      "1",
+      "-1",
+      "-I",
+      "-I"
+    ],
+    [
+      "1",
+      "-1",
+      "1",
+      "-1"
+    ]
+  ],
+  "right_annihilator_permutation": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    2
+  ],
+  "line_rank_certificates": [
+    {
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        4
+      ],
+      "unit_determinant": "(-128 - 128*I)*(r - 1)/r**2",
+      "side": "right",
+      "line": 0,
+      "annihilator_line": 0
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        1,
+        3,
+        4
+      ],
+      "unit_determinant": "(-8192 + 8192*I)*(r - 1)/r**2",
+      "side": "right",
+      "line": 1,
+      "annihilator_line": 1
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "unit_determinant": "8192/r**3",
+      "side": "right",
+      "line": 2,
+      "annihilator_line": 3
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "unit_determinant": "8192*I*(r - 1)/r**3",
+      "side": "right",
+      "line": 3,
+      "annihilator_line": 4
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "unit_determinant": "-8192*I/r**3",
+      "side": "right",
+      "line": 4,
+      "annihilator_line": 5
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "unit_determinant": "8192*(r - 1)/r**3",
+      "side": "right",
+      "line": 5,
+      "annihilator_line": 2
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        4
+      ],
+      "unit_determinant": "(-128 + 128*I)*(r - 1)/r**2",
+      "side": "left",
+      "line": 0,
+      "annihilator_line": 0
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        1,
+        3,
+        4
+      ],
+      "unit_determinant": "(-8192 - 8192*I)*(r - 1)/r**2",
+      "side": "left",
+      "line": 1,
+      "annihilator_line": 1
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "unit_determinant": "8192/r**3",
+      "side": "left",
+      "line": 2,
+      "annihilator_line": 5
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "unit_determinant": "8192*(r - 1)/r**3",
+      "side": "left",
+      "line": 3,
+      "annihilator_line": 2
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "unit_determinant": "8192*I/r**3",
+      "side": "left",
+      "line": 4,
+      "annihilator_line": 3
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "unit_determinant": "-8192*I*(r - 1)/r**3",
+      "side": "left",
+      "line": 5,
+      "annihilator_line": 4
+    }
+  ],
+  "plane_generators": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "plane_rank_certificates": [
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unit_determinant": "(-16777216 + 16777216*I)*(r - 1)/r**5",
+      "generators": [
+        0,
+        2
+      ],
+      "common_left_annihilator_zero": true
+    },
+    {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "unit_determinant": "(67108864 + 67108864*I)*(r - 1)/r**5",
+      "generators": [
+        0,
+        3
+      ],
+      "common_left_annihilator_zero": true
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unit_determinant": "(16777216 + 16777216*I)*(r - 1)/r**5",
+      "generators": [
+        1,
+        4
+      ],
+      "common_left_annihilator_zero": true
+    },
+    {
+      "rows": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "unit_determinant": "(-67108864 - 67108864*I)*(r - 1)/r**5",
+      "generators": [
+        1,
+        5
+      ],
+      "common_left_annihilator_zero": true
+    }
+  ],
+  "colon_cycle": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      1,
+      4,
+      3
+    ],
+    [
+      1,
+      5,
+      0
+    ]
+  ],
+  "missing_relations": [
+    {
+      "plane": 0,
+      "opposite_plane": 2,
+      "relation_coordinates": [
+        "64",
+        "64",
+        "r*(2 - r)",
+        "1",
+        "-32",
+        "-8*I*(r - 1)"
+      ],
+      "matrix": "Matrix([[0, 0, 0, 0], [-I*(r - 1), 0, 1 - r, 0], [1, 1, 0, 0], [r, 1, -I*(r - 1), 0]])",
+      "scale": "512/r",
+      "unit_rank2_minor": "-I*(r - 1)"
+    },
+    {
+      "plane": 2,
+      "opposite_plane": 0,
+      "relation_coordinates": [
+        "64",
+        "64",
+        "r*(2 - r)",
+        "1",
+        "32",
+        "-8*I*(r - 1)"
+      ],
+      "matrix": "Matrix([[0, -I*(r - 1), 1, r], [0, 0, 1, 1], [0, 1 - r, 0, -I*(r - 1)], [0, 0, 0, 0]])",
+      "scale": "512/r",
+      "unit_rank2_minor": "-I*(r - 1)"
+    }
+  ],
+  "ideal_Hilbert_vectors": {
+    "principal": [
+      0,
+      1,
+      3,
+      3,
+      1,
+      0
+    ],
+    "plane": [
+      0,
+      2,
+      5,
+      4,
+      1,
+      0
+    ],
+    "hyperplane": [
+      0,
+      3,
+      6,
+      4,
+      1,
+      0
+    ],
+    "augmentation": [
+      0,
+      4,
+      6,
+      4,
+      1,
+      0
+    ]
+  },
+  "filtration": "0, the six principal ideals, the four planes, every hyperplane containing J0 or J2, and E+. The missing matrices have left and right radicals J0,J2 in opposite orders.",
+  "higher_degree_logic": "Frobenius duality gives the displayed ideal dimensions. Each degree-one colon inclusion generates a right ideal with exactly the full colon Hilbert vector. This verifies equality in every degree before any quadraticity assumption.",
+  "conclusion": "The finite apolar algebra is Koszul, hence quadratic; Koszul-Frobenius duality proves AS regularity with Hilbert series(1-t)^-4 and dimension4.",
+  "full_isomorphism": "By196 and203: r_prime=r and W_prime in{W,2-W}.",
+  "full_graded_automorphisms": "Gm for W!=1; Gm x C2 for W=1.",
+  "S4_22_completed_count": {
+    "regular_families": 22,
+    "isolated_classes": 5
+  },
+  "elapsed_seconds": 7.122226465988206,
+  "limitations": [
+    "Independent audit, novelty search and classification outside the S4_22 projection stratum remain incomplete."
+  ]
+}

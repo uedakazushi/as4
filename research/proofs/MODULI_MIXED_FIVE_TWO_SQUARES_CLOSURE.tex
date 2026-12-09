@@ -1,0 +1,281 @@
+\subsection{混合階数五の二次二表の共通閉包}
+\begin{proposition}\label{prop:moduli-mixed-five-two-squares-closure}
+負恒等中山・零交換子で奇作用素の型が $(2,1)$ と別の単根であるとする。
+第六形式 $Q=p^2+y^2+\epsilon q^2$（$\epsilon=0,1$）の二表に属する
+全 AS 通常関係像の閉包は一つの既約十八次元集合である。
+一般点は $\epsilon=1$ の三変数族 $(z,v,w)$ で与えられ、
+自己同型群は次数倍率、有理同型商次元は三、$\GL_4$ 商スタック次元は二である。
+この閉包を含む全 AS 閉包の既約成分の次元は十八または十九である。
+\end{proposition}
+\begin{proof}
+分類稿の混合階数五の二次二表の記号を用いる
+（\path{research/proofs/SCALAR_MINUS_ZERO_RANK_FIVE_MIXED_QUADRATIC_OPEN.tex}
+および同系列の各境界定理）。
+$\epsilon=1$, $utj\ne0$, $j^2\ne1$ の主チャートは
+$z=j$, $R=t/u$, $H=R^2-1$, $v=(R+Hu)/z$ と二次曲線の座標
+$w\in\mathbb P^1$ により $(\mathbb A^2\times\mathbb P^1)$ の開集合である。
+正則点はそこから四断面を除いた稠密開集合である。関係射は階数六の平坦化上で
+正則なので、主チャート全体の $\GL_4$ 飽和像は正則点の飽和像閉包 $W$ に入る。
+同型を与える係数変換は $z$ を保ち $(v,w)\mapsto(-v,w),(1/v,1/w)$ が生成する有限群で、
+自己同型は次数倍率だけである。従って像閉包は既約で、次元は $15+3=18$ となる。
+
+以下、各特殊点が $W$ に入ることを示す。基礎体は代数閉で標数零とする。
+一径数族の一般点で基底変換を用いてよい。特殊点で平坦化の係数が正則で階数六なら、
+非零小行列式の近傍で列空間が Grassmannian への射を定めるからである。
+$u\ne0$ では剪断で $k=0$ とする。$H=R^2-\epsilon$ とし、
+分類稿の主チャートの三式を次のように解く。
+\[
+ (Hu)^2+\epsilon j^2=R^2,\qquad
+ f=-\frac{u((j/u)^2-H)}{R^2},\qquad
+ g=\frac{1-j^2+fP}{Hu},\qquad
+ i^2=1+\frac{2P+fP^2}{Hu}.
+\]
+$e=-Rf$, $b=2(eg-fi)/j$, $d=2(ei-fP-1)/j$,
+$a=f^2/u+2(be-df)/j$ で、残りは分類稿の三角式で決まる。
+$\epsilon=1$ では第一式により $f=Hu-1/u$ とも書ける。
+
+\emph{$\epsilon=1$ の $j=0$ と $t=0$。}
+$ut\ne0,j=0$ では $(t^2-u^2)/t=1$ に正規化し、特殊値を
+$R,g_0$ と書く。$Rg_0H\ne0$ である。$R$ と $P=R^2g_0-R$ を固定し、
+$j=\tau$, $Hu=\sqrt{R^2-\tau^2}$（特殊値 $R$）, $t=Ru$ と置く。
+$i(0)=-Rg_0\ne0$ の枝を取ると $e,f,g,i$ は偶級数で、
+$(e,f,g)(0)=(-1,1/R,g_0)$。$b,d$ の分子の定数項は零なので
+$b,d\in\tau k[[\tau]]$ となり $a$ も正則である。
+極限の階数はちょうど六である。実際、分類稿の五ピボットと $u$ は単元である。
+$j=0$ の平坦化の一意復元式より、これは指定点を与える。
+$t=0,u\ne0$ では $u,P$ を固定し $R=\tau$, $j^2=R^2-H^2u^2$,
+$j(0)=\sqrt{-1}\,u$ とする。$f=Hu-1/u$ を用いると全式が正則で、
+$i^2(0)=P^2+(P/u-1)^2$ である。必要なら有限分岐して指定した $i(0)$ を選ぶ。
+$t=0$ の表はこれらの値で一意であり、正則な特殊点では $u^2+1\ne0$ なので
+一般点は $j^2\ne1$ を満たす。
+
+\emph{$\epsilon=1$ の $u=0$。}
+境界の正規化した係数を $k=K,t=T,h=h_0,i=i_0$ とする。
+$KT\ne0$, $K^2+T^2=h_0^2+i_0^2=1$ である。一般点を
+\[
+ R=1/\tau,\quad t=T/(1-\tau^2),\quad u=\tau t,\quad
+ j=-K/\tau,\quad P=-h_0T/K
+\]
+と置くと $Hu=T/\tau$ であり、二次式で $i^2(0)=1-h_0^2$ となる。
+$i(0)=i_0$ の枝を選ぶ。剪断 $y\mapsto y+(K/u)x$ の後で特殊化する。
+実際、上記の順序の対称六形式の Gram 行列を $G$ とすれば、剪断後は
+$CGC^{\mathsf T}$, $C=1+2L E_{12}+L^2E_{16}+L E_{26}+L E_{34}$,
+$L=K/u$ であり、奇トップは不変である。
+$K^2=1-T^2$ で整理すると全成分は $\tau=0$ で正則で、
+その上三角成分は行順に
+\[
+\begin{gathered}
+ (-4h_0K/T,-K-2i_0K/T,-2i_0,2h_0,-T,0),\quad
+ (h_0K/T,h_0,i_0,0,K),\\
+ (h_0T/K,(1+i_0T)/K,0,0),\quad(P,0,0),\quad(0,T),\quad(0).
+\end{gathered}
+\]
+これは境界の全係数である。この恒等式は付属検証器で $K,T,h_0,i_0$ を特殊化せず確認する。
+
+\emph{$\epsilon=0$。}
+$\epsilon$ を動かす。$\epsilon=L^2\ne0$ での式は、$\epsilon=1$ の
+正規形に $q\mapsto Lq$ を施し奇トップの倍率 $L$ で割ったものに等しい。
+すなわち $G\mapsto D G D/L$, $D=\operatorname{diag}(1,1,L,L,L,1)$ であり、
+上の式は任意の非零 $\epsilon$ に適用できる。
+$utj\ne0$ の正則点では $j^2\ne1$ であり $R=u=t=1$ と正規化できる。
+$j,P,R=1$ を固定し $\epsilon=\tau$, $H=1-\tau$,
+$u=\sqrt{1-\tau j^2}/H$, $t=u$ とする。全式に極はなく、
+$i(0)$ は $i^2(0)=(P+1)^2-j^2P^2$ の指定した根に取れる。
+$ut\ne0,j=0$ では $R,g$ を固定し $u=R/(R^2-\epsilon)$, $t=Ru$,
+$f=1/R$, $i=-Rg$, $P=R^2g-R$ とすれば、$j=0$ の既出の正規形が
+$\epsilon$ の正則な族を与える。一般点での条件
+$g(R\pm\sqrt\epsilon)\ne1$ は特殊点での $gR\ne1$ から従う。
+$u=0$ では $K,h_0,i_0$ を固定して $T^2=1-\epsilon K^2$ の指定された枝を
+境界の上三角式に代入する。$KT(i_0+T)\ne0$ は一般点でも保たれる。
+$u\ne0,t=0$ の表は空である。これで二表の全 AS 点を尽くす。
+
+主チャートの $(z,v,w)=(2,3,5)$ は四つの除外断面の外にある。
+六関係とその三係数による偏微分を用いると
+\[
+ (\operatorname{rank}\mu,\operatorname{rank}\Theta,\operatorname{rank}O,
+ \operatorname{rank}P_{\rm par},\operatorname{rank}(O\mid P_{\rm par}))
+ =(44,41,15,3,18)
+\]
+となる（\path{code/verify_moduli_mixed_five_two_squares_closure.py} が
+$\mathbb Q$ 上で再計算する）。従って三次必要条件の接空間次元 $60-41=19$ が
+この点での局所次元上界を与える。
+\end{proof}
+
+\subsection{三固有値・混合階数五の十九次元成分}
+\begin{theorem}\label{thm:moduli-mixed-five-balanced-component}
+負恒等中山・零交換子で奇作用素が重複固有面と二つの単根を持つとする。
+二つの平方が非零の釣り合う四成分の通常射影から、$\XX$ と $\overline\UU$ の
+十九次元既約成分 $Z_{5,\mathrm{bal}}$ を得る。その一般自己同型群は次数倍率、
+有理同型商次元は四、$\GL_4$ 商スタック次元は三である。
+\end{theorem}
+\begin{proof}
+固有値を $0,0,1,R$ とする。具体的な六関係には分類稿の
+\path{research/proofs/SCALAR_MINUS_ZERO_RANK_FIVE_FOUR_BOTH_BALANCED_RATIONAL_BASE.tex}
+の有理座標 $(R,V,H,U)$ とそこに記した Gram 係数の復元式を用いる。
+同系列の全係数定理
+\texttt{thm:minus-zero-rank-five-four-both-balanced-all-ordinary}
+により、定義開集合のうち $F_xF_y\Psi\ne0$ の点が正確に四次元 Koszul AS 正則である。
+同型は二本ずつの線の交換と補助平方根の選び直しに尽きるため、各通常同型類の
+係数表示は有限である。自己同型は次数倍率だけなので、飽和関係像閉包は
+既約四次元の係数源と十五次元の軌道から次元十九を持つ。
+
+$(R,V,H,U)=(2,4,3,5)$ では
+\[
+ (F_x,F_y,\Psi)=(126/5,198/5,3494324196/15625).
+\]
+付属検証器は分類稿の巡回テンソルの六列をそのまま使い、
+$\mathbb Q$ 上で $(\operatorname{rank}\mu,\operatorname{rank}\Theta,
+\operatorname{rank}O)=(44,41,15)$ を得る。
+従って $\XX$ のこの点での接次元十九は像次元に等しく、
+局所環は正則である。よってこの像閉包は成分であり、この点を通る成分も一意である。
+
+同次元の既認定成分とは一般点の内在量で区別できる。
+$Z_{\mathsf Q_1}$ の真の中山は $-I_3\oplus1$、$Z_{\mathrm{nf}}$ は純交代関係を持つ。
+$Z_{\mathrm{zb}}$, $Z_{\mathrm{ax}}$ はそれぞれ一般点で奇混合階数三、四である。
+本族は真の中山 $-I$、純交代関係零、奇混合階数五である。
+\end{proof}
+
+\begin{corollary}\label{cor:moduli-mixed-five-balanced-all}
+混合四係数を $(1,k,1,1)$ と正規化し $ut\ne0$, $K=k+1=tu$ とする。
+この釣り合う表の全 AS 通常関係像の閉包は $Z_{5,\mathrm{bal}}$ に等しい。
+\end{corollary}
+\begin{proof}
+分類稿の同系列の \texttt{CONICS}, \texttt{OPPOSITE}, \texttt{SURFACE} の
+全係数表示を用いる。$R\ne0,1$, $kK\ne0$ とし、
+$q=\beta u/t$, $\eta=(R^2+1)K/2-R^2kq$, $h=k-1$,
+$B=Kq-2$, $C=(R^2+1)h$, $A=2R^2kB-Ch$,
+$J=2R^2kB+C$, $J'=2R^2B-C$ と置く。
+基底 $(R,k,q)$ 上で $t^2$ は分類稿の非零有理関数であり、
+以下の全点で可逆である。$n=d/t-1/2$, $s=i/t-\eta/2$,
+$H_0=(R-1)^2/(4t^2)$ と書く（$d,i$ は元の Gram 成分）。
+$R\ne-1$, $ABJJ'\ne0$ の通常射影では $t$ と $W^2=A/(2B)$ の根 $W$ の選択は
+基底の開集合の有限エタール被覆で、その上に自由な乗法群座標が一つある。
+従って各既約成分は基底を支配し、
+$R(R^4-1)k(k^2-1)\beta\gamma\ne0$ の逆像は稠密である。
+この逆像は前定理の有理チャートで覆われるから、
+主チャートで AS 条件を外した場合も含め、通常射影の全点が $Z_{5,\mathrm{bal}}$ に入る。
+
+\emph{射影の極。}
+$R\ne-1$, $AB\ne0$, $JJ'=0$ では行交換で $J=0$ とでき、$J'Ch\ne0$ である。
+通常射影の二次式と、元の Gram 成分 $p$ を $t$ で割った $p_1$ の復元式を
+\[
+ F=A(n^2+H_0)-2Bs^2+8K(R^2+1)H_0s/(R^2-1),\qquad
+ n=\{J(p_1-1/K)+Ah(R^2-1)/(4K)+Cs\}/(RA)
+\]
+と書く。後式を代入した $F$ は $J=0$ で恒等的に消えるので $F/J$ は正則である。
+極の全点は $z\ne0$ で表され、$n=z/(RK)$,
+$p_1=(R^2k^2-1)/((R^2-1)K)+(z-R^2h^2/(4z))/2$,
+$s=k(R^2h+2)/(2K)-kz/K-\eta/2$ である。
+検証器はこれらを代入し、$F/J$ の特殊値が零であることを確認する。
+しかも $\partial(F/J)/\partial p_1=2n/R$ は単元である。
+従って $R,k,s$ を固定し $q$ を動かすと指定点から通常射影へ変形できる。
+残る係数の復元式では $J$ を割る式が $p_1$ の一つだけで、
+$p_1,i/t$ が極の表の係数を一意に定める。
+
+\emph{対向する固有値。}
+$R=-1$ の表の基底は $t(Y+Z)=2(1-YZ)$ の開部であり、
+この $t$ の一次式は原始的なので既約である。元の $d$ は自由で、六列の階数は一定である。
+従って稠密な $ABJJ'\ne0$ の部分を扱えばよい
+（$Y=2,Z=3,t=-2$ で $A,B,J,J'=-8,-3/2,-1/2,2$）。
+$s=(R^2-1)\sigma$ と置くと、$F$ は $R=-1$ で
+$A(n^2+H_0)+16KH_0\sigma$ になる。$k,q,n$ を固定して
+指定点の $t$ の枝を取り、$R$ を動かせば $\sigma$ を正則に選べる。
+復元式の分母 $ABJJ'$ は単元である。特殊点では
+$Y=t(q-1)/2$, $Z=t(\eta-1)/2$ および $d=t(n+1/2)$ が
+元の全係数を一意に復元するので所要の特殊化である。
+
+\emph{二共鳴面。}
+残る $AB=0$ は $R^2\ne-1$ なら分類稿の共鳴排除定理により AS 点を持たない。
+$R^2=-1$ では $A=B=0$ が同時に起き、$h\ne0$,
+$t=\pm(R-1)K/h$ である。$\rho=B$ と $\delta=(R^2+1)/B$ を用いて
+$q=(\rho+2)/K$, $R^2=-1+\delta\rho$ とする。$H_*=h^2/(4K^2)$ と書くと、
+$F/\rho$ は正則であり、$\rho=0$ では
+\[
+ (-2k-\delta h^2)(n^2+H_*)-2s^2-4K\delta H_*s=0 .
+\]
+各 $k$ と各 $t$ の符号で $n,s$ を独立に取ると、この一次式は
+$\delta$ の単純根を与える。その根は $s$ の非定数有理関数なので一般に
+$A/\rho,J/\rho,J'/\rho$ の特殊値
+$-2k-\delta h^2,-2k+\delta h,-2-\delta h$ は非零である。
+形式陰関数定理により $R,t$ の指定した枝上で $\delta$ を持ち上げられる。
+七つのグラフ式の $J,J',A$ による除法は分子分母を $\rho$ で割って正則になる。
+従って $n,s$ が独立な二次元の極限像を得る。
+分類稿の共鳴面は各符号で既約二次元である。実際、有限表示 $(a_0,T_0)$ の
+無限遠直線の指定値 $T_\infty$ は
+$a_0=1/x$, $T_0=x^2(-1-x^2T_\infty/(1+x)^2)$ の極限で得られる。
+よってこの極限像は共鳴面に稠密であり、全点が同じ閉包に入る。
+全ての極限で五つの奇ピボットと $u\ne0$ が六列の階数を保つ。
+\end{proof}
+
+\begin{corollary}\label{cor:moduli-mixed-five-jordan-collision}
+命題\ref{prop:moduli-mixed-five-two-squares-closure}の十八次元閉包は
+$Z_{5,\mathrm{bal}}$ の余次元一の部分集合である。これを含む全 AS 閉包の
+既約成分は $Z_{5,\mathrm{bal}}$ だけである。
+\end{corollary}
+\begin{proof}
+三固有値から Jordan 型への一つの交点を構成する。前系の記号で $R=x$ を
+局所パラメータとし、$I^2=-1$ と取る。次の三係数を固定する。
+\[
+ k=1-91Ix/20+(-8281/800+455I/36)x^2,\quad
+ q=9/100+819Ix/4000,\quad n=-13x/20 .
+\]
+$K=k+1$, $\eta=(x^2+1)K/2-x^2kq$ と置く。分類稿の基底方程式
+\[
+ t^2\bigl(q\eta+2(x-1)(kq-\eta/x)/K-1-(x-1)^2/x\bigr)=(x-1)^2
+\]
+では $xt$ の特殊値 $80I/91$ を選ぶ。次に前系の二次式 $F=0$ で
+$s/x^2$ の特殊値 $-65/128$ を選ぶ。どちらも $\mathbb Q(I)[[x]]$ 上で
+単純根を持つ方程式である。実際、第一式の $t^2$ の値に $x^2$ を
+掛けた定数項は $(80I/91)^2$、第二式で $s=x^2y$ とおいた
+$F/x^4$ の $y=-65/128$ での定数項は零で、その $y$ 微分の定数項は $1183/800$ である。
+従って Hensel の補題で両方の枝が存在する。$A,B,J,J'$ の付値は
+$2,0,1,1$ なので一般点は通常射影に属し、その関係平面は $Z_{5,\mathrm{bal}}$ に入る。
+
+巡回トップに次の基底変換 $M$ を施し、$\det M$ で割る。
+\[
+ E=\begin{pmatrix}1&1&0&1\\ Ix&-Ix&0&0\\0&0&0&x\\0&0&1&0\end{pmatrix},
+ \quad M=E\operatorname{diag}(a^{-1},b^{-1},c^{-1},1),
+ \quad a,b=91Ix/40\mathbin{\pm}8281x^2/1600,\quad c=3/(10x).
+\]
+奇作用素は $E\operatorname{diag}(0,0,1,x)E^{-1}$ であり、
+$T(p)=x_1+xp$, $T(q_1)=q_1$, $T(x_1)=T(y_1)=0$ となる
+（$x_1,y_1,p,q_1$ は生成元）。
+よって原点で Jordan 表の正規化した奇トップを回収する。
+
+偶トップの一致を次の有限計算で確かめる。通常射影の七つのグラフ式で
+$d/t=1/2+n$, $i/t=\eta/2+s$ から対称六形式の Gram 行列 $G$ を復元する。
+各形式 $B_j$ を $M B_j M^{\mathsf T}$ に移し、上三角の十成分を列とする
+行列 $L$ を作ると、$LGL^{\mathsf T}/\det M$ の全百成分は正則であり、
+特殊値は $(z,v,w)=(2,3,5)$ における Jordan 表の対称ブロックである。
+\path{code/verify_moduli_mixed_five_jordan_collision.py} は係数を
+$\mathbb Q(I)$ で計算し、全ての除法で失われる精度を差し引いてから
+定数項を比較する。偶トップはこの対称ブロックから三つの添字置換の和差で決まる。
+従って変換後のトップは全体が正則で、極限の平坦化は階数六であり、
+列空間の特殊化により指定点が $Z_{5,\mathrm{bal}}$ に属する。
+この点では命題\ref{prop:moduli-mixed-five-two-squares-closure}により
+$\XX$ の接次元が十九である。十九次元成分が通るので局所環は正則となり、
+この点を通る唯一の成分に Jordan 表の既約閉包全体が含まれる。
+\end{proof}
+
+\begin{corollary}\label{cor:moduli-mixed-five-jordan-all}
+奇作用素が $(2,1)$ と別の単根を持つ負恒等中山・零交換子の全 AS 通常像閉包は、
+命題\ref{prop:moduli-mixed-five-two-squares-closure}の十八次元閉包と
+命題\ref{prop:moduli-mixed-five-xp-closure}の十五次元閉包 $W_{xp}$ の二成分からなる。
+\end{corollary}
+\begin{proof}
+分類稿の十三表のうち二次二表と $Q_{xp}$ 四表は両命題に属する。
+五表は空で、残る $y^2+\epsilon q^2$（$\epsilon=0,1$）は各一軌道である。
+後者二点を $Q_{xp}$ 表から同時に得る。命題\ref{prop:moduli-mixed-five-xp-closure}の
+連続表示に $i=1$, $c=0$, $o=z$, $e=1+z$,
+$\beta=(z-1)/(z(z+1))$, $\epsilon_{xp}=-\epsilon/z$ を代入する。
+$\beta,\epsilon_{xp}$ はそれぞれ $o$ との積でしか現れないので六関係は
+$z=0$ で正則であり、極限は
+\[
+ Q_{xq}=0,\quad [x,y]=x^2,\quad Q_{yq}=2xq,\quad
+ [x,p]=-Q_{xy},\quad [y,p]=x^2-y^2-\epsilon q^2,\quad
+ Q_{pq}=-2[y,q] .
+\]
+これは分類稿の線形二表の代表であり、非零小行列式 $-2e$ も保たれる。
+従って二閉包で全表を覆う。十八次元閉包は次元で $W_{xp}$ に含まれず、
+$W_{xp}$ の試験点では三次必要条件の接次元が十七なので十八次元閉包は通れない。
+\end{proof}

@@ -1,0 +1,35 @@
+{
+  "status": "PASS_RECOVERED_MINUS9_AND_QUARTER_FULL_ORIGINAL_AS_CLASSIFICATION",
+  "scope": "Allclosed t0,xy1,q=x³=-9 or-1/4: original Punit/rank6 candidate scheme eight reduced KoszulASpoints; fourclasses/Nak, AutGm. Extends678 fromconstructedtofulloriginalcandidate.",
+  "input_sha256": "c062983e50108daaec414fee4f26e7f6d7c0e33b1d5ff732bb9c16e79e209c9a",
+  "records": [
+    {
+      "q": "-9",
+      "original_candidate_length": 8,
+      "v11_zero_Punit_boundary_empty": true,
+      "QQ_basis_size": 24,
+      "independent_S_pairs": 276,
+      "independent_original_inputs": 32,
+      "unit_negative_control_rejected": true
+    },
+    {
+      "q": "-1/4",
+      "original_candidate_length": 8,
+      "v11_zero_Punit_boundary_empty": true,
+      "QQ_basis_size": 24,
+      "independent_S_pairs": 276,
+      "independent_original_inputs": 32,
+      "unit_negative_control_rejected": true
+    }
+  ],
+  "scheme_reduced": true,
+  "all_original_candidates_are_Koszul_AS": true,
+  "classes_per_Nak_sign_each": 4,
+  "graded_automorphism_group_each": "Gm",
+  "ambient_exhaustion": true,
+  "generic_curve_ambient_exhaustion": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "full_AS4_classification": false,
+  "seconds": 5.91008041598252
+}

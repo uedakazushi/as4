@@ -1,0 +1,85 @@
+{
+  "status": "PASS_ORIGINAL_N3_PUNIT_CANDIDATE_SCHEME_EMPTY_NO_AS",
+  "scope": "All closed first-form t=0,x=y=3: original P-unit rank-six candidate scheme empty and no AS-regular algebra. The homogeneous mu6/reflection orbit has the same conclusion. No claim for the whole cubic discriminant curve.",
+  "input_sha256": "6a2c4a5f78c770d37728243acc858ddffe71ecea1620b787f26b23bfa75e31fe",
+  "point": [
+    3,
+    3,
+    0
+  ],
+  "fresh_closed_cyclic_constraint_rank": 54,
+  "fresh_closed_full_kernel_dimension": 12,
+  "fresh_original_PL_identities": [
+    {
+      "target_key": 1665,
+      "all_QQ_coefficients_zero": true,
+      "nonzero_source_coefficients": 534
+    },
+    {
+      "target_key": 1666,
+      "all_QQ_coefficients_zero": true,
+      "nonzero_source_coefficients": 534
+    },
+    {
+      "target_key": 1667,
+      "all_QQ_coefficients_zero": true,
+      "nonzero_source_coefficients": 534
+    }
+  ],
+  "unit_generator_order": [
+    "fifteen original necessary quadrics",
+    "fifteen original border Pfaffians",
+    "three derived linear forms",
+    "P-1"
+  ],
+  "unit_polynomial_count": 34,
+  "unit_coefficient_term_counts": [
+    591,
+    587,
+    524,
+    587,
+    524,
+    536,
+    524,
+    587,
+    589,
+    589,
+    595,
+    583,
+    589,
+    592,
+    536,
+    0,
+    0,
+    0,
+    10,
+    28,
+    0,
+    10,
+    0,
+    10,
+    34,
+    0,
+    34,
+    10,
+    34,
+    2,
+    2548,
+    3392,
+    4594,
+    162
+  ],
+  "maximum_unit_coefficient_degree": 11,
+  "all_unit_identity_QQ_coefficients_verified": true,
+  "constant_and_existing_generator_coefficient_negative_controls_rejected": true,
+  "only_QQ_constant_denominators": true,
+  "ambient_Pone_unit_identity_by_literal_substitution": true,
+  "Punit_emptiness_by_homogeneous_cube_scaling": true,
+  "both_scalar_Nakayama_signs": true,
+  "full_projection_orbit": "t=0,(x,y)=(3*zeta,3*zeta^2),zeta^3=1",
+  "entire_cubic_discriminant_curve_asserted": false,
+  "full_AS4_classification": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 6.938160310994135
+}

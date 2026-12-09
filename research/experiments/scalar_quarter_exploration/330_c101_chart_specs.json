@@ -1,0 +1,104 @@
+[
+  {
+    "name": "global",
+    "sub": {},
+    "targets": [
+      "xi4*(4*xi0*xi4*xi9 + 4*xi1**2*xi4 - 4*xi1**2*xi6 - 4*xi1*xi2*xi9 - 12*xi1*xi3*xi9 + 4*xi1*xi4*xi7 + 4*xi1*xi4*xi8 - 24*xi1*xi6*xi8 + 2*xi2*xi7*xi9 - 14*xi2*xi8*xi9 + 8*xi3*xi4*xi6 + 6*xi3*xi7*xi9 - 42*xi3*xi8*xi9 + 8*xi4*xi5*xi9 + xi4*xi7**2 + 2*xi4*xi7*xi8 + xi4*xi8**2 + xi6*xi7**2 - 2*xi6*xi7*xi8 - 35*xi6*xi8**2)",
+      "xi4*(-2*xi0*xi3*xi4 + 2*xi0*xi3*xi6 + 2*xi0*xi5*xi9 + 4*xi0*xi8**2 + 2*xi1*xi5*xi7 - 2*xi1*xi5*xi8 - 2*xi2*xi3*xi7 + 2*xi2*xi3*xi8 - 6*xi3**2*xi7 + 6*xi3**2*xi8 + xi5*xi7**2 + 4*xi5*xi7*xi8 - 5*xi5*xi8**2)",
+      "xi4*(-2*xi0*xi4**2 + 2*xi0*xi4*xi6 - 2*xi0*xi7*xi9 + 2*xi0*xi8*xi9 - 2*xi1*xi2*xi4 + 2*xi1*xi2*xi6 - 2*xi1*xi3*xi4 + 2*xi1*xi3*xi6 - 4*xi1*xi5*xi9 - 2*xi1*xi7**2 + 12*xi1*xi7*xi8 - 18*xi1*xi8**2 + 2*xi2**2*xi9 + 12*xi2*xi3*xi9 - 3*xi2*xi4*xi7 + 5*xi2*xi4*xi8 + xi2*xi6*xi7 + 5*xi2*xi6*xi8 + 18*xi3**2*xi9 - 11*xi3*xi4*xi7 + 29*xi3*xi4*xi8 + xi3*xi6*xi7 + 5*xi3*xi6*xi8 - 4*xi4**2*xi5 - 2*xi5*xi7*xi9 - 10*xi5*xi8*xi9 - xi7**3 + xi7**2*xi8 + 21*xi7*xi8**2 - 45*xi8**3)",
+      "xi4*(2*xi0*xi8*xi9 + 2*xi1*xi3*xi4 - 2*xi1*xi3*xi6 + 2*xi1*xi7*xi8 - 6*xi1*xi8**2 - 2*xi2*xi3*xi9 - 6*xi3**2*xi9 + xi3*xi4*xi7 + xi3*xi4*xi8 - xi3*xi6*xi7 - xi3*xi6*xi8 + 4*xi5*xi8*xi9 + xi7**2*xi8 - 2*xi7*xi8**2 - 3*xi8**3)",
+      "xi4*(-2*xi0*xi9**2 + 2*xi1*xi4*xi6 - 2*xi1*xi6**2 - 2*xi1*xi7*xi9 + 6*xi1*xi8*xi9 - 2*xi2*xi6*xi9 - 10*xi3*xi6*xi9 + xi4*xi6*xi7 + xi4*xi6*xi8 - 4*xi5*xi9**2 - xi6**2*xi7 - 5*xi6**2*xi8 - xi7**2*xi9 + 2*xi7*xi8*xi9 + 3*xi8**2*xi9)",
+      "xi4*(2*xi0*xi4*xi8 - 2*xi0*xi6*xi8 + 2*xi1*xi4*xi5 - 2*xi1*xi5*xi6 - 2*xi2*xi5*xi9 + 2*xi2*xi7*xi8 - 6*xi2*xi8**2 - 4*xi3**2*xi4 + 4*xi3**2*xi6 - 2*xi3*xi5*xi9 + 2*xi3*xi7*xi8 - 6*xi3*xi8**2 + xi4*xi5*xi7 + 5*xi4*xi5*xi8 - xi5*xi6*xi7 - 5*xi5*xi6*xi8)",
+      "xi6*(4*xi0*xi4*xi9 + 4*xi1**2*xi4 - 4*xi1**2*xi6 - 4*xi1*xi2*xi9 - 12*xi1*xi3*xi9 + 4*xi1*xi4*xi7 + 4*xi1*xi4*xi8 - 24*xi1*xi6*xi8 + 2*xi2*xi7*xi9 - 14*xi2*xi8*xi9 + 8*xi3*xi4*xi6 + 6*xi3*xi7*xi9 - 42*xi3*xi8*xi9 + 8*xi4*xi5*xi9 + xi4*xi7**2 + 2*xi4*xi7*xi8 + xi4*xi8**2 + xi6*xi7**2 - 2*xi6*xi7*xi8 - 35*xi6*xi8**2)",
+      "xi6*(-2*xi0*xi3*xi4 + 2*xi0*xi3*xi6 + 2*xi0*xi5*xi9 + 4*xi0*xi8**2 + 2*xi1*xi5*xi7 - 2*xi1*xi5*xi8 - 2*xi2*xi3*xi7 + 2*xi2*xi3*xi8 - 6*xi3**2*xi7 + 6*xi3**2*xi8 + xi5*xi7**2 + 4*xi5*xi7*xi8 - 5*xi5*xi8**2)",
+      "xi6*(-2*xi0*xi4**2 + 2*xi0*xi4*xi6 - 2*xi0*xi7*xi9 + 2*xi0*xi8*xi9 - 2*xi1*xi2*xi4 + 2*xi1*xi2*xi6 - 2*xi1*xi3*xi4 + 2*xi1*xi3*xi6 - 4*xi1*xi5*xi9 - 2*xi1*xi7**2 + 12*xi1*xi7*xi8 - 18*xi1*xi8**2 + 2*xi2**2*xi9 + 12*xi2*xi3*xi9 - 3*xi2*xi4*xi7 + 5*xi2*xi4*xi8 + xi2*xi6*xi7 + 5*xi2*xi6*xi8 + 18*xi3**2*xi9 - 11*xi3*xi4*xi7 + 29*xi3*xi4*xi8 + xi3*xi6*xi7 + 5*xi3*xi6*xi8 - 4*xi4**2*xi5 - 2*xi5*xi7*xi9 - 10*xi5*xi8*xi9 - xi7**3 + xi7**2*xi8 + 21*xi7*xi8**2 - 45*xi8**3)",
+      "xi6*(2*xi0*xi8*xi9 + 2*xi1*xi3*xi4 - 2*xi1*xi3*xi6 + 2*xi1*xi7*xi8 - 6*xi1*xi8**2 - 2*xi2*xi3*xi9 - 6*xi3**2*xi9 + xi3*xi4*xi7 + xi3*xi4*xi8 - xi3*xi6*xi7 - xi3*xi6*xi8 + 4*xi5*xi8*xi9 + xi7**2*xi8 - 2*xi7*xi8**2 - 3*xi8**3)",
+      "xi6*(-2*xi0*xi9**2 + 2*xi1*xi4*xi6 - 2*xi1*xi6**2 - 2*xi1*xi7*xi9 + 6*xi1*xi8*xi9 - 2*xi2*xi6*xi9 - 10*xi3*xi6*xi9 + xi4*xi6*xi7 + xi4*xi6*xi8 - 4*xi5*xi9**2 - xi6**2*xi7 - 5*xi6**2*xi8 - xi7**2*xi9 + 2*xi7*xi8*xi9 + 3*xi8**2*xi9)",
+      "xi6*(2*xi0*xi4*xi8 - 2*xi0*xi6*xi8 + 2*xi1*xi4*xi5 - 2*xi1*xi5*xi6 - 2*xi2*xi5*xi9 + 2*xi2*xi7*xi8 - 6*xi2*xi8**2 - 4*xi3**2*xi4 + 4*xi3**2*xi6 - 2*xi3*xi5*xi9 + 2*xi3*xi7*xi8 - 6*xi3*xi8**2 + xi4*xi5*xi7 + 5*xi4*xi5*xi8 - xi5*xi6*xi7 - 5*xi5*xi6*xi8)",
+      "xi9*(4*xi0*xi4*xi9 + 4*xi1**2*xi4 - 4*xi1**2*xi6 - 4*xi1*xi2*xi9 - 12*xi1*xi3*xi9 + 4*xi1*xi4*xi7 + 4*xi1*xi4*xi8 - 24*xi1*xi6*xi8 + 2*xi2*xi7*xi9 - 14*xi2*xi8*xi9 + 8*xi3*xi4*xi6 + 6*xi3*xi7*xi9 - 42*xi3*xi8*xi9 + 8*xi4*xi5*xi9 + xi4*xi7**2 + 2*xi4*xi7*xi8 + xi4*xi8**2 + xi6*xi7**2 - 2*xi6*xi7*xi8 - 35*xi6*xi8**2)",
+      "xi9*(-2*xi0*xi3*xi4 + 2*xi0*xi3*xi6 + 2*xi0*xi5*xi9 + 4*xi0*xi8**2 + 2*xi1*xi5*xi7 - 2*xi1*xi5*xi8 - 2*xi2*xi3*xi7 + 2*xi2*xi3*xi8 - 6*xi3**2*xi7 + 6*xi3**2*xi8 + xi5*xi7**2 + 4*xi5*xi7*xi8 - 5*xi5*xi8**2)",
+      "xi9*(-2*xi0*xi4**2 + 2*xi0*xi4*xi6 - 2*xi0*xi7*xi9 + 2*xi0*xi8*xi9 - 2*xi1*xi2*xi4 + 2*xi1*xi2*xi6 - 2*xi1*xi3*xi4 + 2*xi1*xi3*xi6 - 4*xi1*xi5*xi9 - 2*xi1*xi7**2 + 12*xi1*xi7*xi8 - 18*xi1*xi8**2 + 2*xi2**2*xi9 + 12*xi2*xi3*xi9 - 3*xi2*xi4*xi7 + 5*xi2*xi4*xi8 + xi2*xi6*xi7 + 5*xi2*xi6*xi8 + 18*xi3**2*xi9 - 11*xi3*xi4*xi7 + 29*xi3*xi4*xi8 + xi3*xi6*xi7 + 5*xi3*xi6*xi8 - 4*xi4**2*xi5 - 2*xi5*xi7*xi9 - 10*xi5*xi8*xi9 - xi7**3 + xi7**2*xi8 + 21*xi7*xi8**2 - 45*xi8**3)",
+      "xi9*(2*xi0*xi8*xi9 + 2*xi1*xi3*xi4 - 2*xi1*xi3*xi6 + 2*xi1*xi7*xi8 - 6*xi1*xi8**2 - 2*xi2*xi3*xi9 - 6*xi3**2*xi9 + xi3*xi4*xi7 + xi3*xi4*xi8 - xi3*xi6*xi7 - xi3*xi6*xi8 + 4*xi5*xi8*xi9 + xi7**2*xi8 - 2*xi7*xi8**2 - 3*xi8**3)",
+      "xi9*(-2*xi0*xi9**2 + 2*xi1*xi4*xi6 - 2*xi1*xi6**2 - 2*xi1*xi7*xi9 + 6*xi1*xi8*xi9 - 2*xi2*xi6*xi9 - 10*xi3*xi6*xi9 + xi4*xi6*xi7 + xi4*xi6*xi8 - 4*xi5*xi9**2 - xi6**2*xi7 - 5*xi6**2*xi8 - xi7**2*xi9 + 2*xi7*xi8*xi9 + 3*xi8**2*xi9)",
+      "xi9*(2*xi0*xi4*xi8 - 2*xi0*xi6*xi8 + 2*xi1*xi4*xi5 - 2*xi1*xi5*xi6 - 2*xi2*xi5*xi9 + 2*xi2*xi7*xi8 - 6*xi2*xi8**2 - 4*xi3**2*xi4 + 4*xi3**2*xi6 - 2*xi3*xi5*xi9 + 2*xi3*xi7*xi8 - 6*xi3*xi8**2 + xi4*xi5*xi7 + 5*xi4*xi5*xi8 - xi5*xi6*xi7 - 5*xi5*xi6*xi8)"
+    ]
+  },
+  {
+    "name": "open",
+    "sub": {
+      "xi4": "0",
+      "xi6": "0",
+      "xi9": "0",
+      "xi8": "1"
+    },
+    "targets": [
+      "(xi7 + 5)*(4*xi0*xi4*xi9 + 4*xi1**2*xi4 - 4*xi1**2*xi6 - 4*xi1*xi2*xi9 - 12*xi1*xi3*xi9 + 4*xi1*xi4*xi7 + 4*xi1*xi4*xi8 - 24*xi1*xi6*xi8 + 2*xi2*xi7*xi9 - 14*xi2*xi8*xi9 + 8*xi3*xi4*xi6 + 6*xi3*xi7*xi9 - 42*xi3*xi8*xi9 + 8*xi4*xi5*xi9 + xi4*xi7**2 + 2*xi4*xi7*xi8 + xi4*xi8**2 + xi6*xi7**2 - 2*xi6*xi7*xi8 - 35*xi6*xi8**2)",
+      "(xi7 + 5)*(-2*xi0*xi3*xi4 + 2*xi0*xi3*xi6 + 2*xi0*xi5*xi9 + 4*xi0*xi8**2 + 2*xi1*xi5*xi7 - 2*xi1*xi5*xi8 - 2*xi2*xi3*xi7 + 2*xi2*xi3*xi8 - 6*xi3**2*xi7 + 6*xi3**2*xi8 + xi5*xi7**2 + 4*xi5*xi7*xi8 - 5*xi5*xi8**2)",
+      "(xi7 + 5)*(-2*xi0*xi4**2 + 2*xi0*xi4*xi6 - 2*xi0*xi7*xi9 + 2*xi0*xi8*xi9 - 2*xi1*xi2*xi4 + 2*xi1*xi2*xi6 - 2*xi1*xi3*xi4 + 2*xi1*xi3*xi6 - 4*xi1*xi5*xi9 - 2*xi1*xi7**2 + 12*xi1*xi7*xi8 - 18*xi1*xi8**2 + 2*xi2**2*xi9 + 12*xi2*xi3*xi9 - 3*xi2*xi4*xi7 + 5*xi2*xi4*xi8 + xi2*xi6*xi7 + 5*xi2*xi6*xi8 + 18*xi3**2*xi9 - 11*xi3*xi4*xi7 + 29*xi3*xi4*xi8 + xi3*xi6*xi7 + 5*xi3*xi6*xi8 - 4*xi4**2*xi5 - 2*xi5*xi7*xi9 - 10*xi5*xi8*xi9 - xi7**3 + xi7**2*xi8 + 21*xi7*xi8**2 - 45*xi8**3)",
+      "(xi7 + 5)*(2*xi0*xi8*xi9 + 2*xi1*xi3*xi4 - 2*xi1*xi3*xi6 + 2*xi1*xi7*xi8 - 6*xi1*xi8**2 - 2*xi2*xi3*xi9 - 6*xi3**2*xi9 + xi3*xi4*xi7 + xi3*xi4*xi8 - xi3*xi6*xi7 - xi3*xi6*xi8 + 4*xi5*xi8*xi9 + xi7**2*xi8 - 2*xi7*xi8**2 - 3*xi8**3)",
+      "(xi7 + 5)*(-2*xi0*xi9**2 + 2*xi1*xi4*xi6 - 2*xi1*xi6**2 - 2*xi1*xi7*xi9 + 6*xi1*xi8*xi9 - 2*xi2*xi6*xi9 - 10*xi3*xi6*xi9 + xi4*xi6*xi7 + xi4*xi6*xi8 - 4*xi5*xi9**2 - xi6**2*xi7 - 5*xi6**2*xi8 - xi7**2*xi9 + 2*xi7*xi8*xi9 + 3*xi8**2*xi9)",
+      "(xi7 + 5)*(2*xi0*xi4*xi8 - 2*xi0*xi6*xi8 + 2*xi1*xi4*xi5 - 2*xi1*xi5*xi6 - 2*xi2*xi5*xi9 + 2*xi2*xi7*xi8 - 6*xi2*xi8**2 - 4*xi3**2*xi4 + 4*xi3**2*xi6 - 2*xi3*xi5*xi9 + 2*xi3*xi7*xi8 - 6*xi3*xi8**2 + xi4*xi5*xi7 + 5*xi4*xi5*xi8 - xi5*xi6*xi7 - 5*xi5*xi6*xi8)",
+      "(3*xi2 + 19*xi3)*(4*xi0*xi4*xi9 + 4*xi1**2*xi4 - 4*xi1**2*xi6 - 4*xi1*xi2*xi9 - 12*xi1*xi3*xi9 + 4*xi1*xi4*xi7 + 4*xi1*xi4*xi8 - 24*xi1*xi6*xi8 + 2*xi2*xi7*xi9 - 14*xi2*xi8*xi9 + 8*xi3*xi4*xi6 + 6*xi3*xi7*xi9 - 42*xi3*xi8*xi9 + 8*xi4*xi5*xi9 + xi4*xi7**2 + 2*xi4*xi7*xi8 + xi4*xi8**2 + xi6*xi7**2 - 2*xi6*xi7*xi8 - 35*xi6*xi8**2)",
+      "(3*xi2 + 19*xi3)*(-2*xi0*xi3*xi4 + 2*xi0*xi3*xi6 + 2*xi0*xi5*xi9 + 4*xi0*xi8**2 + 2*xi1*xi5*xi7 - 2*xi1*xi5*xi8 - 2*xi2*xi3*xi7 + 2*xi2*xi3*xi8 - 6*xi3**2*xi7 + 6*xi3**2*xi8 + xi5*xi7**2 + 4*xi5*xi7*xi8 - 5*xi5*xi8**2)",
+      "(3*xi2 + 19*xi3)*(-2*xi0*xi4**2 + 2*xi0*xi4*xi6 - 2*xi0*xi7*xi9 + 2*xi0*xi8*xi9 - 2*xi1*xi2*xi4 + 2*xi1*xi2*xi6 - 2*xi1*xi3*xi4 + 2*xi1*xi3*xi6 - 4*xi1*xi5*xi9 - 2*xi1*xi7**2 + 12*xi1*xi7*xi8 - 18*xi1*xi8**2 + 2*xi2**2*xi9 + 12*xi2*xi3*xi9 - 3*xi2*xi4*xi7 + 5*xi2*xi4*xi8 + xi2*xi6*xi7 + 5*xi2*xi6*xi8 + 18*xi3**2*xi9 - 11*xi3*xi4*xi7 + 29*xi3*xi4*xi8 + xi3*xi6*xi7 + 5*xi3*xi6*xi8 - 4*xi4**2*xi5 - 2*xi5*xi7*xi9 - 10*xi5*xi8*xi9 - xi7**3 + xi7**2*xi8 + 21*xi7*xi8**2 - 45*xi8**3)",
+      "(3*xi2 + 19*xi3)*(2*xi0*xi8*xi9 + 2*xi1*xi3*xi4 - 2*xi1*xi3*xi6 + 2*xi1*xi7*xi8 - 6*xi1*xi8**2 - 2*xi2*xi3*xi9 - 6*xi3**2*xi9 + xi3*xi4*xi7 + xi3*xi4*xi8 - xi3*xi6*xi7 - xi3*xi6*xi8 + 4*xi5*xi8*xi9 + xi7**2*xi8 - 2*xi7*xi8**2 - 3*xi8**3)",
+      "(3*xi2 + 19*xi3)*(-2*xi0*xi9**2 + 2*xi1*xi4*xi6 - 2*xi1*xi6**2 - 2*xi1*xi7*xi9 + 6*xi1*xi8*xi9 - 2*xi2*xi6*xi9 - 10*xi3*xi6*xi9 + xi4*xi6*xi7 + xi4*xi6*xi8 - 4*xi5*xi9**2 - xi6**2*xi7 - 5*xi6**2*xi8 - xi7**2*xi9 + 2*xi7*xi8*xi9 + 3*xi8**2*xi9)",
+      "(3*xi2 + 19*xi3)*(2*xi0*xi4*xi8 - 2*xi0*xi6*xi8 + 2*xi1*xi4*xi5 - 2*xi1*xi5*xi6 - 2*xi2*xi5*xi9 + 2*xi2*xi7*xi8 - 6*xi2*xi8**2 - 4*xi3**2*xi4 + 4*xi3**2*xi6 - 2*xi3*xi5*xi9 + 2*xi3*xi7*xi8 - 6*xi3*xi8**2 + xi4*xi5*xi7 + 5*xi4*xi5*xi8 - xi5*xi6*xi7 - 5*xi5*xi6*xi8)",
+      "(3*xi1 + 2)*(4*xi0*xi4*xi9 + 4*xi1**2*xi4 - 4*xi1**2*xi6 - 4*xi1*xi2*xi9 - 12*xi1*xi3*xi9 + 4*xi1*xi4*xi7 + 4*xi1*xi4*xi8 - 24*xi1*xi6*xi8 + 2*xi2*xi7*xi9 - 14*xi2*xi8*xi9 + 8*xi3*xi4*xi6 + 6*xi3*xi7*xi9 - 42*xi3*xi8*xi9 + 8*xi4*xi5*xi9 + xi4*xi7**2 + 2*xi4*xi7*xi8 + xi4*xi8**2 + xi6*xi7**2 - 2*xi6*xi7*xi8 - 35*xi6*xi8**2)",
+      "(3*xi1 + 2)*(-2*xi0*xi3*xi4 + 2*xi0*xi3*xi6 + 2*xi0*xi5*xi9 + 4*xi0*xi8**2 + 2*xi1*xi5*xi7 - 2*xi1*xi5*xi8 - 2*xi2*xi3*xi7 + 2*xi2*xi3*xi8 - 6*xi3**2*xi7 + 6*xi3**2*xi8 + xi5*xi7**2 + 4*xi5*xi7*xi8 - 5*xi5*xi8**2)",
+      "(3*xi1 + 2)*(-2*xi0*xi4**2 + 2*xi0*xi4*xi6 - 2*xi0*xi7*xi9 + 2*xi0*xi8*xi9 - 2*xi1*xi2*xi4 + 2*xi1*xi2*xi6 - 2*xi1*xi3*xi4 + 2*xi1*xi3*xi6 - 4*xi1*xi5*xi9 - 2*xi1*xi7**2 + 12*xi1*xi7*xi8 - 18*xi1*xi8**2 + 2*xi2**2*xi9 + 12*xi2*xi3*xi9 - 3*xi2*xi4*xi7 + 5*xi2*xi4*xi8 + xi2*xi6*xi7 + 5*xi2*xi6*xi8 + 18*xi3**2*xi9 - 11*xi3*xi4*xi7 + 29*xi3*xi4*xi8 + xi3*xi6*xi7 + 5*xi3*xi6*xi8 - 4*xi4**2*xi5 - 2*xi5*xi7*xi9 - 10*xi5*xi8*xi9 - xi7**3 + xi7**2*xi8 + 21*xi7*xi8**2 - 45*xi8**3)",
+      "(3*xi1 + 2)*(2*xi0*xi8*xi9 + 2*xi1*xi3*xi4 - 2*xi1*xi3*xi6 + 2*xi1*xi7*xi8 - 6*xi1*xi8**2 - 2*xi2*xi3*xi9 - 6*xi3**2*xi9 + xi3*xi4*xi7 + xi3*xi4*xi8 - xi3*xi6*xi7 - xi3*xi6*xi8 + 4*xi5*xi8*xi9 + xi7**2*xi8 - 2*xi7*xi8**2 - 3*xi8**3)",
+      "(3*xi1 + 2)*(-2*xi0*xi9**2 + 2*xi1*xi4*xi6 - 2*xi1*xi6**2 - 2*xi1*xi7*xi9 + 6*xi1*xi8*xi9 - 2*xi2*xi6*xi9 - 10*xi3*xi6*xi9 + xi4*xi6*xi7 + xi4*xi6*xi8 - 4*xi5*xi9**2 - xi6**2*xi7 - 5*xi6**2*xi8 - xi7**2*xi9 + 2*xi7*xi8*xi9 + 3*xi8**2*xi9)",
+      "(3*xi1 + 2)*(2*xi0*xi4*xi8 - 2*xi0*xi6*xi8 + 2*xi1*xi4*xi5 - 2*xi1*xi5*xi6 - 2*xi2*xi5*xi9 + 2*xi2*xi7*xi8 - 6*xi2*xi8**2 - 4*xi3**2*xi4 + 4*xi3**2*xi6 - 2*xi3*xi5*xi9 + 2*xi3*xi7*xi8 - 6*xi3*xi8**2 + xi4*xi5*xi7 + 5*xi4*xi5*xi8 - xi5*xi6*xi7 - 5*xi5*xi6*xi8)",
+      "(3*xi0 + 34*xi3**2 - 26*xi5)*(4*xi0*xi4*xi9 + 4*xi1**2*xi4 - 4*xi1**2*xi6 - 4*xi1*xi2*xi9 - 12*xi1*xi3*xi9 + 4*xi1*xi4*xi7 + 4*xi1*xi4*xi8 - 24*xi1*xi6*xi8 + 2*xi2*xi7*xi9 - 14*xi2*xi8*xi9 + 8*xi3*xi4*xi6 + 6*xi3*xi7*xi9 - 42*xi3*xi8*xi9 + 8*xi4*xi5*xi9 + xi4*xi7**2 + 2*xi4*xi7*xi8 + xi4*xi8**2 + xi6*xi7**2 - 2*xi6*xi7*xi8 - 35*xi6*xi8**2)",
+      "(3*xi0 + 34*xi3**2 - 26*xi5)*(-2*xi0*xi3*xi4 + 2*xi0*xi3*xi6 + 2*xi0*xi5*xi9 + 4*xi0*xi8**2 + 2*xi1*xi5*xi7 - 2*xi1*xi5*xi8 - 2*xi2*xi3*xi7 + 2*xi2*xi3*xi8 - 6*xi3**2*xi7 + 6*xi3**2*xi8 + xi5*xi7**2 + 4*xi5*xi7*xi8 - 5*xi5*xi8**2)",
+      "(3*xi0 + 34*xi3**2 - 26*xi5)*(-2*xi0*xi4**2 + 2*xi0*xi4*xi6 - 2*xi0*xi7*xi9 + 2*xi0*xi8*xi9 - 2*xi1*xi2*xi4 + 2*xi1*xi2*xi6 - 2*xi1*xi3*xi4 + 2*xi1*xi3*xi6 - 4*xi1*xi5*xi9 - 2*xi1*xi7**2 + 12*xi1*xi7*xi8 - 18*xi1*xi8**2 + 2*xi2**2*xi9 + 12*xi2*xi3*xi9 - 3*xi2*xi4*xi7 + 5*xi2*xi4*xi8 + xi2*xi6*xi7 + 5*xi2*xi6*xi8 + 18*xi3**2*xi9 - 11*xi3*xi4*xi7 + 29*xi3*xi4*xi8 + xi3*xi6*xi7 + 5*xi3*xi6*xi8 - 4*xi4**2*xi5 - 2*xi5*xi7*xi9 - 10*xi5*xi8*xi9 - xi7**3 + xi7**2*xi8 + 21*xi7*xi8**2 - 45*xi8**3)",
+      "(3*xi0 + 34*xi3**2 - 26*xi5)*(2*xi0*xi8*xi9 + 2*xi1*xi3*xi4 - 2*xi1*xi3*xi6 + 2*xi1*xi7*xi8 - 6*xi1*xi8**2 - 2*xi2*xi3*xi9 - 6*xi3**2*xi9 + xi3*xi4*xi7 + xi3*xi4*xi8 - xi3*xi6*xi7 - xi3*xi6*xi8 + 4*xi5*xi8*xi9 + xi7**2*xi8 - 2*xi7*xi8**2 - 3*xi8**3)",
+      "(3*xi0 + 34*xi3**2 - 26*xi5)*(-2*xi0*xi9**2 + 2*xi1*xi4*xi6 - 2*xi1*xi6**2 - 2*xi1*xi7*xi9 + 6*xi1*xi8*xi9 - 2*xi2*xi6*xi9 - 10*xi3*xi6*xi9 + xi4*xi6*xi7 + xi4*xi6*xi8 - 4*xi5*xi9**2 - xi6**2*xi7 - 5*xi6**2*xi8 - xi7**2*xi9 + 2*xi7*xi8*xi9 + 3*xi8**2*xi9)",
+      "(3*xi0 + 34*xi3**2 - 26*xi5)*(2*xi0*xi4*xi8 - 2*xi0*xi6*xi8 + 2*xi1*xi4*xi5 - 2*xi1*xi5*xi6 - 2*xi2*xi5*xi9 + 2*xi2*xi7*xi8 - 6*xi2*xi8**2 - 4*xi3**2*xi4 + 4*xi3**2*xi6 - 2*xi3*xi5*xi9 + 2*xi3*xi7*xi8 - 6*xi3*xi8**2 + xi4*xi5*xi7 + 5*xi4*xi5*xi8 - xi5*xi6*xi7 - 5*xi5*xi6*xi8)"
+    ]
+  },
+  {
+    "name": "closed",
+    "sub": {
+      "xi4": "0",
+      "xi6": "0",
+      "xi9": "0",
+      "xi8": "0",
+      "xi7": "1"
+    },
+    "targets": [
+      "xi1*(2*xi1 + 1)*(-2*xi0*xi3*xi4 + 2*xi0*xi3*xi6 + 2*xi0*xi5*xi9 + 4*xi0*xi8**2 + 2*xi1*xi5*xi7 - 2*xi1*xi5*xi8 - 2*xi2*xi3*xi7 + 2*xi2*xi3*xi8 - 6*xi3**2*xi7 + 6*xi3**2*xi8 + xi5*xi7**2 + 4*xi5*xi7*xi8 - 5*xi5*xi8**2)",
+      "xi1*(2*xi1 + 1)*(-2*xi0*xi4**2 + 2*xi0*xi4*xi6 - 2*xi0*xi7*xi9 + 2*xi0*xi8*xi9 - 2*xi1*xi2*xi4 + 2*xi1*xi2*xi6 - 2*xi1*xi3*xi4 + 2*xi1*xi3*xi6 - 4*xi1*xi5*xi9 - 2*xi1*xi7**2 + 12*xi1*xi7*xi8 - 18*xi1*xi8**2 + 2*xi2**2*xi9 + 12*xi2*xi3*xi9 - 3*xi2*xi4*xi7 + 5*xi2*xi4*xi8 + xi2*xi6*xi7 + 5*xi2*xi6*xi8 + 18*xi3**2*xi9 - 11*xi3*xi4*xi7 + 29*xi3*xi4*xi8 + xi3*xi6*xi7 + 5*xi3*xi6*xi8 - 4*xi4**2*xi5 - 2*xi5*xi7*xi9 - 10*xi5*xi8*xi9 - xi7**3 + xi7**2*xi8 + 21*xi7*xi8**2 - 45*xi8**3)"
+    ]
+  },
+  {
+    "name": "zero",
+    "sub": {
+      "xi4": "0",
+      "xi6": "0",
+      "xi9": "0",
+      "xi8": "0",
+      "xi7": "1",
+      "xi1": "0"
+    },
+    "targets": [
+      "xi3",
+      "xi5"
+    ]
+  },
+  {
+    "name": "half",
+    "sub": {
+      "xi4": "0",
+      "xi6": "0",
+      "xi9": "0",
+      "xi8": "0",
+      "xi7": "1",
+      "xi1": "-1/2"
+    },
+    "targets": [
+      "(xi2 + xi3)*(-2*xi0*xi3*xi4 + 2*xi0*xi3*xi6 + 2*xi0*xi5*xi9 + 4*xi0*xi8**2 + 2*xi1*xi5*xi7 - 2*xi1*xi5*xi8 - 2*xi2*xi3*xi7 + 2*xi2*xi3*xi8 - 6*xi3**2*xi7 + 6*xi3**2*xi8 + xi5*xi7**2 + 4*xi5*xi7*xi8 - 5*xi5*xi8**2)"
+    ]
+  }
+]

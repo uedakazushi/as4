@@ -1,0 +1,61 @@
+{
+  "status": "PASS_FIVE_INACTIVE_DISCOVERY_RAW_CACHES_LOSSLESSLY_PACKED",
+  "files": [
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/5284_formIII_deviation_heap_M5_state.bin",
+      "RAW_bytes": 94634587,
+      "raw_sha256": "b8aee2d2ded7ba36ad84e6916b82cb5da422c488d2eb1d31d11b13307d43c0cd",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8233_inactive_formIII_rank_byte_backups/b8aee2d2ded7ba36ad84e6916b82cb5da422c488d2eb1d31d11b13307d43c0cd.bin.zst",
+      "compressed_bytes": 21687052,
+      "compressed_sha256": "80309911271c225a31ec3811ffd8e6e4111a6e648307583edbfdaa50fa2de039",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8233_inactive_formIII_rank_byte_backups/b8aee2d2ded7ba36ad84e6916b82cb5da422c488d2eb1d31d11b13307d43c0cd.bin.zst'],stdout=open('/workspace/as4/work/5284_formIII_deviation_heap_M5_state.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/5280_formIII_parity_allunit_M5_state.bin",
+      "RAW_bytes": 61272505,
+      "raw_sha256": "32ce1e9565a387e029e8fa115a55608605482ddf3a9bd1d0ed8a7e59fdb701fd",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8233_inactive_formIII_rank_byte_backups/32ce1e9565a387e029e8fa115a55608605482ddf3a9bd1d0ed8a7e59fdb701fd.bin.zst",
+      "compressed_bytes": 14194372,
+      "compressed_sha256": "a8075dbdb61655909168ce1a0591795e2f121d5bff62047282ea7d19136a8d16",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8233_inactive_formIII_rank_byte_backups/32ce1e9565a387e029e8fa115a55608605482ddf3a9bd1d0ed8a7e59fdb701fd.bin.zst'],stdout=open('/workspace/as4/work/5280_formIII_parity_allunit_M5_state.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/5294_formIII_subset_linear_factor_M5_state.bin",
+      "RAW_bytes": 53457026,
+      "raw_sha256": "c1102594273cadec3a2700f451b596f953674984212d25fbe944edc57aa1d45c",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8233_inactive_formIII_rank_byte_backups/c1102594273cadec3a2700f451b596f953674984212d25fbe944edc57aa1d45c.bin.zst",
+      "compressed_bytes": 12957117,
+      "compressed_sha256": "914704ec52d51ce5ab2795a5ec80cf1c4416a7c169508969d35fc5e33494adf9",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8233_inactive_formIII_rank_byte_backups/c1102594273cadec3a2700f451b596f953674984212d25fbe944edc57aa1d45c.bin.zst'],stdout=open('/workspace/as4/work/5294_formIII_subset_linear_factor_M5_state.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/5290_formIII_subset_localized_M5_state.bin",
+      "RAW_bytes": 48863070,
+      "raw_sha256": "c5dfecd4dec6731da40b0a4864ec70cacb2a22df10ba128cef7cd92fbd288031",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8233_inactive_formIII_rank_byte_backups/c5dfecd4dec6731da40b0a4864ec70cacb2a22df10ba128cef7cd92fbd288031.bin.zst",
+      "compressed_bytes": 11550615,
+      "compressed_sha256": "06d939c11196877138aae438dbd0623c2426f5cdc8923568d8c3cfe0358be4db",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8233_inactive_formIII_rank_byte_backups/c5dfecd4dec6731da40b0a4864ec70cacb2a22df10ba128cef7cd92fbd288031.bin.zst'],stdout=open('/workspace/as4/work/5290_formIII_subset_localized_M5_state.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6376_sorted_k2_small_coefficient_popov_module.bin",
+      "RAW_bytes": 309646358,
+      "raw_sha256": "cb0c176929c4baf080edfe81a1c099f1b77e936e1c879973e78e2922f009c22f",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8233_inactive_formIII_rank_byte_backups/cb0c176929c4baf080edfe81a1c099f1b77e936e1c879973e78e2922f009c22f.bin.zst",
+      "compressed_bytes": 136753332,
+      "compressed_sha256": "04f88657badf3a931e8c95ceb2a882fc2f5b859a3896defd0163c40680fe6a61",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8233_inactive_formIII_rank_byte_backups/cb0c176929c4baf080edfe81a1c099f1b77e936e1c879973e78e2922f009c22f.bin.zst'],stdout=open('/workspace/as4/work/6376_sorted_k2_small_coefficient_popov_module.bin','wb'),check=True)"
+    }
+  ],
+  "scope": "Only four inactive FormIII caches and the old fixed-k2 small-coefficient Popov discovery cache; current full31/root6319/projection/operator images and all active source caches unchanged",
+  "utc": "2026-11-07T11:31:17.333397+00:00",
+  "workspace_free_before": 88526848,
+  "workspace_free_after": 459251712,
+  "net_reclaimed_bytes": 370731058,
+  "seconds": 10.44209841301199
+}

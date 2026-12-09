@@ -1,0 +1,57 @@
+{
+  "status": "PASS_THREE_EXACT_QQ_POINT_MATRICES_CURRENT_PRIMARY_STRICT_RAW_SHA_INDEPENDENT_ALL_ELEVEN_ANCHOR_VALUES",
+  "parent_raw_sha256": "f6044de3ee5ceba969d7d422d76c0b43c4290540580dfd4340e1879ade3f1503",
+  "points": [
+    {
+      "kappa": 5,
+      "tau": 19,
+      "cache": "work/7411_actual_projected269_three_more_points_k5_t19.bin.gz",
+      "output_raw_sha256": "dd4b11d9cea7b5dfd7313450d7ab568fc334319f7865f43e987e471ef0ec1d84",
+      "output_raw_bytes": 18945528,
+      "nonzero_entries": 169579,
+      "zero_entries": 0,
+      "compressed_bytes": 9207808,
+      "compressed_sha256": "3a5c12ee0d587f00077c1819c03c1ff9fca0110834e9f331a150d996bb588145"
+    },
+    {
+      "kappa": 7,
+      "tau": 13,
+      "cache": "work/7411_actual_projected269_three_more_points_k7_t13.bin.gz",
+      "output_raw_sha256": "1cf6076b1703e1471b2d04d9111c7d40bc220164f2b29c625fc7dca00cde64f5",
+      "output_raw_bytes": 17788763,
+      "nonzero_entries": 169579,
+      "zero_entries": 0,
+      "compressed_bytes": 8850631,
+      "compressed_sha256": "f18c07b18140f2a4162d3b2bab03874794bc1d6555a141b94b3763ee803ac6fb"
+    },
+    {
+      "kappa": 11,
+      "tau": 7,
+      "cache": "work/7411_actual_projected269_three_more_points_k11_t7.bin.gz",
+      "output_raw_sha256": "8c1af1eba7689f8d582a7c80984c293f6b6a68ba2608c2964bae18fcb7541565",
+      "output_raw_bytes": 19680619,
+      "nonzero_entries": 169579,
+      "zero_entries": 0,
+      "compressed_bytes": 9474034,
+      "compressed_sha256": "68a4dab23bcb73f9e3e5ac1dec416d934c21a097ef4704814aaa596ffbd38fd8"
+    }
+  ],
+  "independent_anchor_cell_checks": 8877,
+  "source_anchor_keys": [
+    55,
+    211,
+    216,
+    223,
+    232,
+    236,
+    243,
+    256,
+    353,
+    1196,
+    1267
+  ],
+  "all_output_RAW_SHA_independently_verified": true,
+  "small_full_matrix_Sympy_and_IO_control": "work/7397_multiple_exact_point_controls.json",
+  "seconds": 7.950469378003618,
+  "scope": "Complete exact QQ evaluations of all634sources+3targets at three admissible points. Independent eleven-source anchor cell comparisons, not characteristic-zero global identities or membership."
+}

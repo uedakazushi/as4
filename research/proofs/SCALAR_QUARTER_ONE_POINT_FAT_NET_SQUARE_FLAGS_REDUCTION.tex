@@ -1,0 +1,122 @@
+\clearpage
+\section{一点の二次肥厚ネットにおける平方を含む旗の還元}
+\begin{theorem}\label{thm:scalar-quarter-one-point-fat-net-square-flags-reduction}
+中山自己同型 $\pm iI$、実交換子次元一、有限一点支持の場合を考える。
+支持点を含む平面 $a=0$ に対して
+\[
+ \overline U=\langle c^2,cd,d^2\rangle,\qquad
+ \dim(U\cap aV)=2,\qquad a^2\in U
+\]
+と仮定する。この層の AS 正則候補の対称射影は、全て
+\[
+ E=\langle a^2,ac,c^2+ad,cd,d^2+ab\rangle\tag{Q1FS-1}
+\]
+に線形同値である。この段階の結論は必要な還元であり、$E$ の AS 正則な持ち上げの存在を主張しない。
+\end{theorem}
+\begin{proof}
+$T=\langle c,d\rangle$ とする。平面ネット $\operatorname{Sym}^2T$ の安定化群は
+$T$ 上の任意の可逆変換と $b\mapsto Bb+t$（$B\ne0,t\in T$）を含む。
+$U\cap aV=\langle a^2,a\ell\rangle$ における $\ell$ の像は、従って $b$ または $c$ に正規化できる。
+
+\paragraph{旗 $\langle a,b\rangle$.}
+全六係数のグラフから $c,d$ の $a$ 方向への平行移動を二回用いれば、
+\[
+ B(t,u,v,w)=\langle a^2,ab,c^2+tad,cd+uac+vad,d^2+wac\rangle
+\tag{Q1FS-2}
+\]
+となる。二変数の二次式から一次式への写像 $f$ によって、このグラフを $q+af(q)$ と書く。
+$c\mapsto c-va/3,d\mapsto d-ua/3$ により、$f$ は一意にトレース零の写像にできる。
+その値を斉次二次式として表すと
+\[
+ f(c,d)=\left(-\frac{2v}{3}c^2+\frac{4u}{3}cd+wd^2,
+ tc^2+\frac{4v}{3}cd-\frac{2u}{3}d^2\right).
+\]
+対応する三次式は
+\[
+ F(c,d)=\det\bigl((c,d)^t,f(c,d)^t\bigr)
+       =tc^3+2vc^2d-2ucd^2-wd^3.\tag{Q1FS-3}
+\]
+これはトレース零写像の四次元空間と二変数三次式の空間の同型である。
+$g\in\mathrm{GL}_2$ に対する $f\mapsto gf(g^{-1}\,cdot)$ の作用では
+$F\mapsto\det(g)F(g^{-1}\,cdot)$ となる。
+また $a$ のスカラー変換で $F$ の非零定数倍を任意に変更できる。
+従って零、三重根、二重根と単根、三単根の四場合に尽き、代表は
+\[
+ (t,u,v,w)=(0,0,0,0),(1,0,0,0),(0,0,1,0),(1,0,0,1)
+\]
+でよい。これは $\mathbf P^1$ の相異なる三点への射影変換の推移性による。
+各模型の全巡回核は四次元である。
+証明書の実係数座標 $\xi_0,\ldots,\xi_3$ では、実関係空間を張る行列 $F_R$ の列は全四模型で
+\[
+ (F_R)_1=-2\xi_0a^2
+\]
+となり、非退化成分 $H_j$ は全て $\xi_0$ で割れる（列番号は零から数える）。
+$H\ne0$ より $\xi_0\ne0$ なので、実平方関係 $a^2=0$ が生じる。
+補題\ref{lem:no-relation-path}により四模型を排除する。
+
+\paragraph{旗 $\langle a,c\rangle$.}
+$c,d$ の $a$ 方向への平行移動で、全六係数のグラフは
+\[
+ C(t,u,v,w)=\langle a^2,ac,c^2+tab+uad,cd+vab,d^2+wab\rangle
+\tag{Q1FS-4}
+\]
+となる。グラフの二つの変換は
+\[
+ \begin{aligned}
+ (t,u,v,w)&\longmapsto(t,u+tL,v,w),\\
+ (t,u,v,w)&\longmapsto(t,u,v-Xt,w-2Xv+X^2t).
+ \end{aligned}\tag{Q1FS-5}
+\]
+第一は $b\mapsto b+Ld$ の後に新しい $ad$ 項を平行移動で消して得られ、
+第二は $d\mapsto d+Xc$ の後に同じ操作を行って得られる。
+検証器には両者の合成した可逆座標変換を明記している。
+対角変換による係数の重みは
+\[
+ (t,u,v,w)\longmapsto
+ \left(\frac{\alpha\beta}{\gamma^2}t,
+ \frac{\alpha\delta}{\gamma^2}u,
+ \frac{\alpha\beta}{\gamma\delta}v,
+ \frac{\alpha\beta}{\delta^2}w\right).
+\]
+$t\ne0$ なら $u,v$ を消して $t=1,w=0,1$ とできる。
+$t=0,v\ne0$ なら $w$ を消して $v=1,u=0,1$ とできる。
+$t=v=0,w\ne0$ なら $w=1,u=0,1$ とできる。
+$t=v=w=0$ なら $U$ は $a,c,d$ の三変数に含まれ、
+定理\ref{thm:scalar-quarter-full-variable-support}によって排除される。
+ここでは $u$ の重みを $\alpha\beta$ と独立に選べるため、全ての零・非零場合を覆っている。
+
+六模型の計算結果は次のとおりである。
+\[
+\begin{array}{c|c|c|c|l}
+ (t,u,v,w)&\dim\ker M&\det N_{\rm piv}&\det M_{\rm piv}&\text{結論}\\\hline
+ (1,0,0,0)&7&6&-3+3i&\text{実平方}\\
+ (1,0,0,1)&7&36&-3-3i&H=0\\
+ (0,0,1,0)&7&4&16+16i&H=0\\
+ (0,1,1,0)&7&16&-8-8i&H=0\\
+ (0,0,0,1)&10&4&(1+i)/4&\text{平面束へ帰着}\\
+ (0,1,0,1)&10&800&5/16&E
+\end{array}\tag{Q1FS-6}
+\]
+第一模型では、Pfaffian 理想 $I$ に対して
+$(\xi_3H_j)^{e_j}\in I$、$e=(2,3,1,1,1,1)$ の六恒等式がある。
+従って $\xi_3=0$ である。このとき全 $H_j$ は $\xi_1$ で割れ、
+$(F_R)_2=-\xi_1a^2$ なので実平方関係に反する。
+第二模型では $H_j^2\in I$ が全六成分で成立する。
+第三模型では全核上で $H=0$ である。
+第四模型では $H_j^{e_j}\in I$、$e=(2,3,2,2,2,2)$ の六恒等式がある。
+第五模型は $ac,c^2,cd\in U\cap cV$ を持ち、
+定理\ref{thm:scalar-quarter-one-point-plane-pencil-excluded}で排除される。
+最後の模型が $E$ である。
+四つの $B$ 模型の核小行列式は順に $1,3,1,27$、制約小行列式は
+$-128i,-96,-128i,-216$ であり、十模型とも全核を検証している。
+\end{proof}
+
+$E$ の $b=1$ における局所環は
+$k[c,d]/(c^2-d^3,cd,d^4)$ であり、長さ五・埋込次元二である。
+$a\mapsto-a$ と $c,d$ の交換により
+$\langle a^2,ad,cd,c^2-ab,d^2-ac\rangle$ と同値になる。
+検証器名は
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_}\newline
+\texttt{fat\_net\_square\_flags\_reduction.py}
+である。十八本の所属恒等式、十の全核、全グラフ変換を直接確認する。
+平方を含まない旗、他の平面ネット、独立監査、新規性確認および全体分類は未完了である。

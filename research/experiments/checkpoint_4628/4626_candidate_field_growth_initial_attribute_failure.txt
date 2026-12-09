@@ -1,0 +1,12 @@
+FIELD_READY 0 0 4 W4 290 0.8669789279811084
+Traceback (most recent call last):
+  File "/workspace/as4/work/4626_candidate_field_growth.py", line 89, in <module>
+    K,W,data=simplify(rec,fac);print('FIELD_READY',value,fi,K.m,data['primitive'],data['coefficient_complexity'],time.monotonic()-st,flush=True);rels=relations(rec,K,W,source,family);mult={i:{i:O} for i in range(4)};dims=[1,4];degree_records=[]
+                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/4626_candidate_field_growth.py", line 48, in relations
+    C[i][j]=sum((fmpq_mpoly(c,pc).evaluate([n,n,0])*V[k] for k,c in enumerate(row) if c!='0'),Z);C[j][i]=-C[i][j]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/4626_candidate_field_growth.py", line 48, in <genexpr>
+    C[i][j]=sum((fmpq_mpoly(c,pc).evaluate([n,n,0])*V[k] for k,c in enumerate(row) if c!='0'),Z);C[j][i]=-C[i][j]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'flint.types.fmpq_mpoly.fmpq_mpoly' object has no attribute 'evaluate'

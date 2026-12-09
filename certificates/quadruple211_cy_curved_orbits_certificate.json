@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "top": {
+    "c0": "1",
+    "c3": "0",
+    "c4": "0",
+    "c5": "0",
+    "c6": "0",
+    "c9": "0",
+    "c12": "0",
+    "c13": "-1",
+    "c14": "1",
+    "c15": "0",
+    "c18": "1"
+  },
+  "Schur_solution": {
+    "c7": "0",
+    "c8": "0",
+    "c10": "0",
+    "c11": "0",
+    "c20": "c24",
+    "c21": "c24",
+    "c22": "c26",
+    "c25": "c26",
+    "c28": "0",
+    "c29": "0",
+    "c30": "0",
+    "c31": "0"
+  },
+  "generator_actions": [
+    {
+      "L": "Matrix([[1, 0], [0, 1]])",
+      "G_action": "b**3*c19 + 3*b**2*c24*d + 3*b*c26*d**2 + c27*d**3",
+      "Q_action": "Matrix([[c16 + 2*c19*x + 2*c24*y, c17 + 2*c24*x + 2*c26*y], [c17 + 2*c24*x + 2*c26*y, c23 + 2*c26*x + 2*c27*y]])",
+      "D_action": "Matrix([[c1 + c16*x + c17*y + c19*x**2 + 2*c24*x*y + c26*y**2 + q], [c17*x + c2 + c23*y + c24*x**2 + 2*c26*x*y + c27*y**2 + z]])"
+    },
+    {
+      "L": "Matrix([[r, 0], [0, 1/r]])",
+      "G_action": "b**3*c19*r**3 + 3*b**2*c24*d*r + 3*b*c26*d**2/r + c27*d**3/r**3",
+      "Q_action": "Matrix([[r**2*(c16 + 2*c19*x + 2*c24*y), c17 + 2*c24*x + 2*c26*y], [c17 + 2*c24*x + 2*c26*y, (c23 + 2*c26*x + 2*c27*y)/r**2]])",
+      "D_action": "Matrix([[q + r*(c1 + c16*x + c17*y + c19*x**2 + 2*c24*x*y + c26*y**2)], [z + (c17*x + c2 + c23*y + c24*x**2 + 2*c26*x*y + c27*y**2)/r]])"
+    },
+    {
+      "L": "Matrix([[1, h], [0, 1]])",
+      "G_action": "b**3*c19 + 3*b**3*c24*h + 3*b**3*c26*h**2 + b**3*c27*h**3 + 3*b**2*c24*d + 6*b**2*c26*d*h + 3*b**2*c27*d*h**2 + 3*b*c26*d**2 + 3*b*c27*d**2*h + c27*d**3",
+      "Q_action": "Matrix([[c16 + 2*c19*x + 2*c24*y + h*(c17 + 2*c24*x + 2*c26*y) + h*(c17 + 2*c24*x + 2*c26*y + h*(c23 + 2*c26*x + 2*c27*y)), c17 + 2*c24*x + 2*c26*y + h*(c23 + 2*c26*x + 2*c27*y)], [c17 + 2*c24*x + 2*c26*y + h*(c23 + 2*c26*x + 2*c27*y), c23 + 2*c26*x + 2*c27*y]])",
+      "D_action": "Matrix([[c1 + c16*x + c17*y + c19*x**2 + 2*c24*x*y + c26*y**2 + h*(c17*x + c2 + c23*y + c24*x**2 + 2*c26*x*y + c27*y**2) + q], [c17*x + c2 + c23*y + c24*x**2 + 2*c26*x*y + c27*y**2 + z]])"
+    },
+    {
+      "L": "Matrix([[1, 0], [h, 1]])",
+      "G_action": "b**3*c19 + 3*b**2*c19*d*h + 3*b**2*c24*d + 3*b*c19*d**2*h**2 + 6*b*c24*d**2*h + 3*b*c26*d**2 + c19*d**3*h**3 + 3*c24*d**3*h**2 + 3*c26*d**3*h + c27*d**3",
+      "Q_action": "Matrix([[c16 + 2*c19*x + 2*c24*y, c17 + 2*c24*x + 2*c26*y + h*(c16 + 2*c19*x + 2*c24*y)], [c17 + 2*c24*x + 2*c26*y + h*(c16 + 2*c19*x + 2*c24*y), c23 + 2*c26*x + 2*c27*y + h*(c17 + 2*c24*x + 2*c26*y) + h*(c17 + 2*c24*x + 2*c26*y + h*(c16 + 2*c19*x + 2*c24*y))]])",
+      "D_action": "Matrix([[c1 + c16*x + c17*y + c19*x**2 + 2*c24*x*y + c26*y**2 + q], [c17*x + c2 + c23*y + c24*x**2 + 2*c26*x*y + c27*y**2 + h*(c1 + c16*x + c17*y + c19*x**2 + 2*c24*x*y + c26*y**2) + z]])"
+    },
+    {
+      "L": "Matrix([[0, 1], [-1, 0]])",
+      "G_action": "b**3*c27 - 3*b**2*c26*d + 3*b*c24*d**2 - c19*d**3",
+      "Q_action": "Matrix([[c23 + 2*c26*x + 2*c27*y, -c17 - 2*c24*x - 2*c26*y], [-c17 - 2*c24*x - 2*c26*y, c16 + 2*c19*x + 2*c24*y]])",
+      "D_action": "Matrix([[c17*x + c2 + c23*y + c24*x**2 + 2*c26*x*y + c27*y**2 + q], [-c1 - c16*x - c17*y - c19*x**2 - 2*c24*x*y - c26*y**2 + z]])"
+    }
+  ],
+  "normal_types": [
+    "G=b^3+T c^3,T!=0,Q=2Bbc; (T,B)~(-T,-B)",
+    "G=3b^2c,Q=V c^2",
+    "G=b^3,Q=V c^2,V!=0; V modulo cube roots",
+    "G=b^3,Q=2Bbc,B!=0",
+    "G=b^3,Q=0",
+    "G=0,Q=2Bbc,B!=0; B modulo sign",
+    "G=0,Q=b^2",
+    "G=Q=0"
+  ],
+  "full_stabilizer": "det L=1; G(L^T X)=G(X); L(Q+Hess G(w)/3)L^T=Q; (q,z)^T=-L(Qw+grad G(w)/3); rho,p free",
+  "scope": "All Q_1(-1) scalar +1 Jordan211 orbits; Q_0(-1) and independent audit remain."
+}

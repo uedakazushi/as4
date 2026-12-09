@@ -1,0 +1,30 @@
+FACTORED_ONEZERO_DONE GF 0 SECONDS 1.8820237969921436 TAIL ---------------------------------------------------------------------------------------------
+reduce final basis        1 x 1         100.00%        1 new       0 zero         0.00 | 0.00
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)        1.85 sec
+overall(cpu)            1.85 sec
+select                  0.06 sec   3.0%
+symbolic prep.          0.04 sec   2.4%
+update                  1.40 sec  75.8%
+convert                 0.01 sec   0.6%
+linear algebra          0.33 sec  18.1%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                     1
+#terms in basis                   1
+#pairs reduced                 4450
+#GM criterion               3025026
+#redundant elements            2462
+#rows reduced                  8987
+#zero reductions               2080
+max. matrix data               2297 x 5544 (0.917%)
+max. symbolic hash table size  2^13
+max. basis hash table size     2^17
+-----------------------------------------
+
+Grobner basis has a single element
+No solution

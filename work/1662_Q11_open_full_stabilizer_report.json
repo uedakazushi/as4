@@ -1,0 +1,9 @@
+{
+  "P": "Matrix([[A, 0, -A*beta/B, 0], [beta, B, v, w], [0, 0, A**2/B, 0], [0, 0, E, F]])",
+  "topscale": "A**3*F",
+  "first6": "-4*A**2*F*beta",
+  "seven_after_beta0": "-A**3*w",
+  "eight_after_beta_w0": "A*B*F*v",
+  "normalized_parameter": "lam*(B/A)^4",
+  "necessary_normalization": "beta=w=v=0,F=B^3/A^2;E arbitrary"
+}

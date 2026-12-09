@@ -1,0 +1,35 @@
+% Proven abstract criterion; no AS4 matrix fulfilling its hypotheses constructed yet.
+\begin{lemma}
+Let $F$ be a field, $R=F[z_1,\ldots,z_n]$, and $I\subset R$.
+Let $B\subset\Omega$ be finite sets of monomials with $1\in B$ and
+$z_iB\subset\Omega$ for every $i$. Choose finitely many actual elements
+$f_j\in I$ whose full monomial supports lie in $\Omega$.
+If the coefficient matrix of the $f_j$ has a nonzero square minor of order
+$|\Omega|-|B|$ using precisely the rows $\Omega\setminus B$,
+then $\dim_F R/I\le |B|$.
+\end{lemma}
+\begin{proof}
+Projection of the relation span to the coordinates indexed by
+$\Omega\setminus B$ is surjective. Thus every monomial in $\Omega$
+is congruent modulo $I$ to an $F$-linear combination of $B$.
+The span of $B$ in $R/I$ contains $1$ and is preserved by every $z_i$,
+so it is all of $R/I$.
+\end{proof}
+For $F=\mathbb Q(x,y,t)$ and literal polynomial sources, a nonzero reduction
+of this specified minor modulo one good prime at one parameter point
+proves its nonvanishing over $F$. No assertion from modular vanishing is used.
+It is essential to include the FULL characteristic-zero source supports;
+discarding rows whose coefficients happen to vanish at a sample is invalid.
+A numerical Groebner lift can suggest monomial multiples of the original
+sources. Their full characteristic-zero supports define $\Omega$.
+If the matrix does not attain the required rank, add the source multiples
+appearing in reductions of the missing border monomials and repeat.
+No such rank certificate has yet been found in this continuation.
+
+Proposed unconditional generic first-I application: use Q15, fifteen original
+border size-eight Pfaffians, and P-1 in twelve V variables, WITHOUT threeL.
+Every projective P-unit candidate has three distinct representatives on P=1
+(over algebraic closure, since P has degree three). The twelve known generic
+AS points give thirty-six distinct affine points. A positive border matrix
+certificate with |B|=36 would therefore prove unconditional generic exhaustion.
+This is a proposal, not an adopted AS4 result. No all-closed conclusion follows.

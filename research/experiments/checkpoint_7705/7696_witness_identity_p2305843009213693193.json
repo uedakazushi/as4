@@ -1,0 +1,52 @@
+{
+  "status": "PASS_INDEPENDENT_FULL_GF_SOURCE_WITNESS_POLYNOMIAL_IDENTITIES",
+  "prime": 2305843009213693193,
+  "kappa": 5,
+  "matrix_raw_sha256": "2e7c816824e09b6d735c146f524aa941dd33935245e0ee6c2865cf7f5fb004d0",
+  "witness_raw_sha256": "55097d4675aa48c196a96b26e6bc6d08045efa55eba6fb818fee6efa0d0127a9",
+  "identities": 432,
+  "target_plus1_rejections": 3,
+  "details": [
+    {
+      "target": 6000,
+      "source_support": 149,
+      "common_known_factor_denominator_exponents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "target": 6001,
+      "source_support": 149,
+      "common_known_factor_denominator_exponents": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "target": 6002,
+      "source_support": 149,
+      "common_known_factor_denominator_exponents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "seconds": 1.7828954449796584,
+  "scope": "Exact finite-field polynomial identities after clearing only six known-SF factors. No characteristic-zero membership or AS exclusion.",
+  "wall_seconds": 9.722723183978815,
+  "exact_QQ_input_binding": "work/7694_exact_QQ_unprojected144_binding.json",
+  "source_witness_shape_equal_first_prime": true
+}

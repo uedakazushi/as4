@@ -1,0 +1,8 @@
+MODEL C_free_bc
+KERNEL 4
+FREE_MINOR -81*u**5*(t*w - u*v)**6
+NORMALIZED_DENOM 9*u**2*(t*w - u*v)**3
+PRIMITIVE_KMINOR 81*u**5*(t*w - u*v)**6
+UNIT_PIVOTS 45 REMAINDER 6
+M_MINOR 18*I*u**2*(t*w - u*v)**3
+H_NONZERO [0, 1, 2, 3, 4, 5]

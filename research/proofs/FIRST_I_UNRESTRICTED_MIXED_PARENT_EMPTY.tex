@@ -1,0 +1,43 @@
+\subsection{可換な親と相方の退化の排除、非退化な冪零元の選択}
+\label{subsec:first-i-unrestricted-mixed-parent-empty}
+同じ非例外・主 $P$ 可逆の対角域において、$k=0$ なら $e^*\ne0$ である。
+従って冪零元の選択を交換すれば、$k e\ne0$ の一つの開集合で元ASの全候補を被覆できる。
+この選択で、真の第二親を与える三行の位相係数行列は階数三になり、
+第一親では $\gamma$ を $x_2$ に代わる単元座標に使える。
+
+\begin{proof}
+$k=0,e^*=0$ とする。二親の相反式から $B=B^*=0$ である。
+ここで $e^*=0$ の側を先にして前節の最初の消去を使う。
+二つの親平面は横断し、$a\ne A$ である。
+$e^*=B^*=B=0$ だけで、$B$ の因数分解から真の親は
+$a=A/u^2$ を満たす。この式は二親を入れ替えても同じである。
+前節の $c$ の式は最初の消去と $a=A/u^2$ だけで成立する。
+その式を元の順序 $k=0,e^*=0$ に直すと
+\[
+ s=u^2,\quad p=A/u,\quad C=-\frac{p^3+s}{pu}.
+\]
+$n$ はこの段では自由である。真の $x_0/b,x_1/b$ は前節と同じ
+$(1+p)(\delta+s)/(2(1-s^2)),(p\delta-s)/(2s)$ である。
+
+$e^*=0$ の側の $u^*-A^*,r^*-1,M^*,N^*$ は主 Pfaffian 条件により非零である。
+それぞれの単元冪を払うと $p-1,s-p$ および
+\[
+ M_*=nps-p^2-ps-s^2,\qquad N_*=np-p^2-p-1
+\]
+が単元になる。節\ref{subsec:first-i-unrestricted-double-parent-e-empty}により $e\ne0$ であり、
+この親で $e=(1-p)\{nps-(p^2+p+1)(s^2-s+1)\}$ となる。
+これらと $s,p,s\pm1,n,n-1,n+1,n-3,\delta$ のみを既知単元として用いる。
+
+元十五式に上の座標を入れ、元第十行と各行の $x_2$ 係数・定数項の十四個の
+小行列式を再構成する。\path{code/verify_first_I_unrestricted_mixed_parent_empty.py}
+は行ごとの共通因子と第十行の $x_2$ 係数が全て既知単元であることを確かめ、
+\path{certificates/first_I_unrestricted_mixed_parent_empty.json.gz} を再生する。
+$\mathbb Q[s,p,n,\delta]$ 上の十四入力に対し、座標乗算137回、整数線形結合335回、
+既知単元による整除346回からなる832段で $-1$ が得られる。従って仮定は矛盾する。
+
+最後に両方の冪零元で $ke=0$ ならば、$k=j=0$、$e=e^*=0$、
+$k=e^*=0$、$j=e=0$ のいずれかになる。第一は
+節\ref{subsec:first-i-strategy279-both-ratios-zero-empty}、第二は前節、最後の二つは
+今の排除とその交換で不可能である。節\ref{subsec:first-i-ex279-two-nil-incidence}の
+$E=u^2 e$ に対する三行の階数公式と、元の $\gamma_2$ の公式を適用して結論を得る。
+\end{proof}

@@ -1,0 +1,50 @@
+PARAMETERIZED_ORIGINAL_CANDIDATE_READY fzero_quadratic 0 2 W3 109 1.641707211965695
+Traceback (most recent call last):
+  File "/workspace/as4/work/4674_parameterized_candidate_finite_filtrations.py", line 38, in <module>
+    try:Q,psi,up,um=point_quadratic(F,R,chart);break
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "parameterized_confluent_point_quadratic", line 39, in point_quadratic
+    except (AssertionError,StopIteration,ZeroDivisionError) as exc:errors.append([chart,type(exc).__name__,str(exc)])
+                                                                                                                    ^^
+NameError: name 'echelon' is not defined
+PARAMETERIZED_FILTRATION_RESULT fzero_quadratic 0 FAILED_NO_AS_CONCLUSION 1.7622229859698564
+PARAMETERIZED_ORIGINAL_CANDIDATE_READY fzero_quadratic 1 2 W3 101 1.868982236017473
+Traceback (most recent call last):
+  File "/workspace/as4/work/4674_parameterized_candidate_finite_filtrations.py", line 38, in <module>
+    try:Q,psi,up,um=point_quadratic(F,R,chart);break
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "parameterized_confluent_point_quadratic", line 39, in point_quadratic
+    except (AssertionError,StopIteration,ZeroDivisionError) as exc:errors.append([chart,type(exc).__name__,str(exc)])
+                                                                                                                    ^^
+NameError: name 'echelon' is not defined
+PARAMETERIZED_FILTRATION_RESULT fzero_quadratic 1 FAILED_NO_AS_CONCLUSION 1.9690924210008234
+PARAMETERIZED_ORIGINAL_CANDIDATE_READY fzero_quadratic 2 4 W4 432 2.0755861150100827
+Traceback (most recent call last):
+  File "/workspace/as4/work/4674_parameterized_candidate_finite_filtrations.py", line 38, in <module>
+    try:Q,psi,up,um=point_quadratic(F,R,chart);break
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "parameterized_confluent_point_quadratic", line 39, in point_quadratic
+    except (AssertionError,StopIteration,ZeroDivisionError) as exc:errors.append([chart,type(exc).__name__,str(exc)])
+                                                                                                                    ^^
+NameError: name 'echelon' is not defined
+PARAMETERIZED_FILTRATION_RESULT fzero_quadratic 2 FAILED_NO_AS_CONCLUSION 2.2847115279873833
+PARAMETERIZED_ORIGINAL_CANDIDATE_READY fzero_quadratic 3 4 W0 273 2.4116416739998385
+Traceback (most recent call last):
+  File "/workspace/as4/work/4674_parameterized_candidate_finite_filtrations.py", line 38, in <module>
+    try:Q,psi,up,um=point_quadratic(F,R,chart);break
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "parameterized_confluent_point_quadratic", line 39, in point_quadratic
+    except (AssertionError,StopIteration,ZeroDivisionError) as exc:errors.append([chart,type(exc).__name__,str(exc)])
+                                                                                                                    ^^
+NameError: name 'echelon' is not defined
+PARAMETERIZED_FILTRATION_RESULT fzero_quadratic 3 FAILED_NO_AS_CONCLUSION 2.587538580002729
+PARAMETERIZED_ORIGINAL_CANDIDATE_READY fzero_quadratic 4 8 W4 1571 2.7604641679790802
+Traceback (most recent call last):
+  File "/workspace/as4/work/4674_parameterized_candidate_finite_filtrations.py", line 38, in <module>
+    try:Q,psi,up,um=point_quadratic(F,R,chart);break
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "parameterized_confluent_point_quadratic", line 39, in point_quadratic
+    except (AssertionError,StopIteration,ZeroDivisionError) as exc:errors.append([chart,type(exc).__name__,str(exc)])
+                                                                                                                    ^^
+NameError: name 'echelon' is not defined
+PARAMETERIZED_FILTRATION_RESULT fzero_quadratic 4 FAILED_NO_AS_CONCLUSION 2.984841066005174

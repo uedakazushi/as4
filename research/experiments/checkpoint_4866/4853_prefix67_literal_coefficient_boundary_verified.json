@@ -1,0 +1,26 @@
+{
+  "status": "PASS_LITERAL_ALL4256248_INTEGER_COEFFICIENT_BOUNDARY_EQUALITY_NO_HASH_INFERENCE",
+  "all_integer_coefficients_equal": true,
+  "method": "Exact bytes of every canonical polynomial exponent/coefficient row compared, disregarding column/row iteration order; gzip CRC and full file boundaries checked. No hash equality used to infer coefficient equality.",
+  "search_state": "work/4827_tzero_duplicate_aware_rank_stage9_state.bin.gz",
+  "independent_prefix_output_used_directly_as_suffix_input": "work/4831_exact_prefix67_replayed_state.bin.gz",
+  "search_record": {
+    "columns": 110,
+    "integer_terms": 4256248,
+    "raw_bytes": 172258097,
+    "gzip_sha256": "f5c84f75c8e24ee51ef50af80f12e139b109e1065e11b8378e0fcf62bfa8fc66"
+  },
+  "prefix_record": {
+    "columns": 110,
+    "integer_terms": 4256248,
+    "raw_bytes": 172258097,
+    "gzip_sha256": "82c4e40cf5e07559c1318406d5867625c6f3146fde094209d01b5fc00d62c79c"
+  },
+  "canonical_matrix": {
+    "canonical_matrix_sha256": "59313f723e4aed5dc6a3fa54ad5fa7b0a843f5f762a8e3cf68dd12c5b95ae3a8",
+    "columns": 110,
+    "integer_terms": 4256248,
+    "raw_bytes": 172258097
+  },
+  "seconds": 12.063739879988134
+}

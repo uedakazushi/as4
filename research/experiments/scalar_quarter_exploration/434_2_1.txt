@@ -1,0 +1,35 @@
+// ** Could not find dynamic library: p_Procs_FieldIndep.so (path )
+// ** Singular will work properly, but much slower.
+// ** See the INSTALL section in the Singular manual for details.
+REDUCED
+0,
+0
+COEFF 1 1
+0
+COEFF 1 2
+0
+// ** redefining bb (int bb=1;) work/434_2_1.sing:7
+COEFF 2 1
+(1/2*i)*z4*z8*h
+COEFF 2 2
+(1/2*i)*z5*z8*h+(1/4*i)*z8^2*h+1/2*z8*z10*h
+// ** redefining bb (int bb=1;) work/434_2_1.sing:7
+COEFF 3 1
+0
+COEFF 3 2
+0
+// ** redefining bb (int bb=1;) work/434_2_1.sing:7
+COEFF 4 1
+0
+COEFF 4 2
+0
+// ** redefining bb (int bb=1;) work/434_2_1.sing:7
+COEFF 5 1
+0
+COEFF 5 2
+1/4*z8^2*h-1/2*z8*z10*h+(-1/2*i-1/2)*z8*z14*h
+// ** redefining bb (int bb=1;) work/434_2_1.sing:7
+COEFF 6 1
+-z4+(-1/2*i+1/2)*z8+(i-1)*z10-2*z14
+COEFF 6 2
+-z5+(1/4*i-1/4)*z8+(1/2*i-1/2)*z10+(-i)*z14

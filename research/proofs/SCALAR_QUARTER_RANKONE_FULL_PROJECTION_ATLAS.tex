@@ -1,0 +1,135 @@
+\section{階数一釣り合い配置の全追加二次式の幾何的分類}
+\label{sec:quarter-rankone-full-atlas}
+$U_0=\langle ab,ad,b^2-a^2,bc,bd-ac\rangle$ とする。
+$U=U_0+\langle Q\rangle$ の基点が二被約点である全場合について、
+追加二次式の幾何的な網羅性を確定する。
+\begin{theorem}
+全 $\mathrm{GL}_4$ 射影軌道は次の九型に尽くされる。
+表中 $\chi\in\{0,1\}$ であり、$\mathrm D_\chi$ が二つの連続族、残りが七つの固定軌道である。
+\[
+ \begin{array}{c|l|l}
+ \text{射影型}&Q\pmod{U_0}&\text{パラメータ}\\ \hline
+ \mathrm D_\chi(\lambda)&c^2+\lambda d^2+\chi a^2&\lambda\ne0,1,-1\\
+ \mathrm S_\chi&c^2+d^2+\chi a^2&\text{各一軌道}\\
+ \mathrm J_\chi&2c^2+2icd+\chi a^2&\text{各一軌道}\\
+ \mathrm T_0&cd&\text{一軌道}\\
+ \mathrm T_1&cd+a^2&\text{一軌道}\\
+ \mathrm T_2&cd+ac&\text{一軌道}
+ \end{array}\tag{QFA1}
+\]
+異なる型同士は同型でない。
+連続族の全幾何的同型条件は、同じ $\chi$ で
+$\lambda'=\lambda$ または $\lambda^{-1}$ となることである。
+これらの射影は全て、いずれの基点でも分裂しない。
+\end{theorem}
+\begin{proof}[全型の網羅性]
+前の正規化群補題により、商の一般元は
+$Q=xa^2+yac+uc^2+vcd+wd^2$、$v^2-4uw\ne0$ と書ける。
+二基点からその支持直線、消滅一次式 $S$、$U_0=U\cap SV$ が復元されるので、
+全射影同型は既に証明した $U_0$ の全正規化群に属する。
+$\tau=u+w$ が零の場合は既証の三軌道 $\mathrm T_0,\mathrm T_1,\mathrm T_2$ で尽くされる。
+
+$\tau\ne0$ の場合は、shear $\eta=-y/(2\tau)$ によって $y$ を消せる。
+残る係数
+\[
+ \xi=x-\frac{y^2}{4\tau}
+ \tag{QFA2}
+\]
+は全正規化群の下で非零の倍率 $\rho$ を受ける。
+従ってその零・非零は不変であり、共通倍率 $\mu$ により $\chi=0,1$ へ標準化できる。
+二変数の対称行列
+$M=\left(\begin{smallmatrix}u&v/2\\v/2&w\end{smallmatrix}\right)$ は非退化である。
+その作用は直交共役と非零スカラー倍だから、次の三場合を全て扱えばよい。
+
+相異なる固有値 $r,s$ の場合、両固有直線は直交し、ともに非等方である。
+等方直線の直交補が自身であるという二次元の性質が、異なる固有直線の等方性を排除する。
+従って正規直交基底で $M=\operatorname{diag}(r,s)$ とできる。
+$r,s\ne0$、$r+s\ne0$、$r\ne s$ より $\lambda=s/r\ne0,-1,1$。
+$\xi\ne0$ なら $\mu^2=\xi/r$ を選び、全体を $\mu^2r$ で割って $\chi=1$ にし、
+$\xi=0$ なら同様に $\chi=0$ とする。これが $\mathrm D_\chi$ である。
+
+固有値が反復する場合、$M=rI+N$、$r\ne0,N^2=0$ と書ける。
+$N=0$ なら $\mathrm S_\chi$。
+$N\ne0$ なら対称な階数一行列なので $N=\beta ee^{\mathsf t}$ と書け、
+$N^2=0$ より $e$ は等方ベクトルである。
+反射によってその直線を $\langle(1,i)\rangle$ に移せる。
+\[
+ N_0=\begin{pmatrix}1&i\\i&-1\end{pmatrix},\qquad
+ T_z=\begin{pmatrix}(z+z^{-1})/2&(z-z^{-1})/(2i)\\
+ -(z-z^{-1})/(2i)&(z+z^{-1})/2\end{pmatrix}
+\]
+は $T_z^{\mathsf t}T_z=I$、$T_zN_0T_z^{\mathsf t}=z^2N_0$ を満たす。
+従って非零の冪零部分の倍率を吸収し、$M=I+N_0$ にできる。
+これは $2c^2+2icd$ を与え、$\xi$ も零・非零に従って標準化して $\mathrm J_\chi$ となる。
+これで全ての固有値・Jordan場合を覆った。
+\end{proof}
+\begin{proof}[全同型条件と非分裂性]
+トレースの零・非零、(QFA2)の零・非零、対称作用素の相異固有値・スカラー・非半単純の区別は、
+いずれも全正規化群の作用で保存される。
+トレース零三型も、$y$ の零・非零、および $y=0$ における $x$ の零・非零で区別される。
+従って異なる表の型同士は移らない。
+相異固有値型の不変量は固有値の非順序比なので、必要条件は
+$\lambda'=\lambda$ または $\lambda^{-1}$ に尽くされる。
+後者は $m^2=\lambda^{-1}$ を選び、
+$a\leftrightarrow b,c\mapsto md,d\mapsto mc$ とする写像で実現する。
+これは $\chi=0,1$ の両方で元の五式を保存し、
+追加式を $c^2+\lambda^{-1}d^2+\chi a^2$ に移す。
+行列式は $m^2\ne0$ なので十分性も成り立つ。
+
+任意の基点に関する分裂なら、その消滅超平面は $S=\langle a,b\rangle$ を含み、
+外の生成元 $h=\alpha c+\beta d+\ell a+mb$ は $(\alpha,\beta)\ne(0,0)$ を満たす。
+しかし $ha,hb$ の $SV/U_0$ における混合係数はそれぞれ $\alpha ac,\beta ac$。
+$U\cap SV=U_0$ なので、その少なくとも一方は $U$ に入らない。
+従って $hS\subset U$ が成立せず、全九型で分裂は不可能である。
+\end{proof}
+\begin{lemma}[Jordan型の有理係数模型]
+$\mathrm J_\chi$ は、次の有理係数射影と同じ軌道である：
+\[
+ \langle ab,ad,a^2+b^2,bc,bd+ac,c^2-cd+\chi a^2\rangle.
+ \tag{QFA3}
+\]
+\end{lemma}
+\begin{proof}
+$\chi=0$ では $(a,b,c,d)\mapsto(a,ib,c,id)$、
+$\chi=1$ では $(a,b,c,d)\mapsto(\sqrt2a,i\sqrt2b,c,id)$ とすればよい。
+五式の空間は(QFA3)の最初の五式へ移り、追加式は最後の式の二倍になる。
+可逆性と全式の空間一致を確認し、四アフィン座標でも二被約基点を検査した。
+\end{proof}
+\begin{proposition}[スカラー固有値型の平方補正の排除]
+スカラー中山 $\pm i$、零交換子層では、$\mathrm S_1$ に正則対象は存在しない。
+\end{proposition}
+\begin{proof}
+$U_0+\langle c^2+d^2+a^2\rangle$ の全巡回核は十二次元である。
+元の全原始四次Pfaffianと対称Pfaffianの可逆化 $hP-1$ の
+厳密有理係数イデアルが単位であることを確認した。
+全元式を全スカラー列で還元したため、階数六候補そのものが存在しない。
+\end{proof}
+\begin{proposition}[平方補正曲線の全候補の一開チャート被覆]
+$Q=c^2+td^2+a^2$、$t\ne0,-1$ の全階数六候補は、
+前節の完全核座標でトップの非零倍を除いて
+\[
+ v_1=1,\qquad v_5=v_8=0
+ \tag{QFA4}
+\]
+の一開チャートに入る。
+その中間行列は既知単位 $C_{0,2}=1$ を持つ。
+この開部分の排除は後の節\ref{sec:quarter-rankone-diagonal-one-excluded}で完成させる。
+\end{proposition}
+\begin{proof}
+二つの元の有理多項式恒等式により、全候補で $v_5=v_8=0$ となることは既証である。
+$v_1=0$ の残余を、$v_4\ne0$、$v_4=0,v_{10}\ne0$、$v_4=v_{10}=0$ の三場合に分ける。
+最初の二場合はトップのスカラーでそれぞれ $v_4=1,v_{10}=1$ とできる。
+この三つの全パラメータチャートは、元の十五Schur条件および
+$t(t+1)P$ の可逆化に関する厳密有理係数単位計算で全排除される。
+任意のパラメータ因子を反転していない。
+従って $v_1\ne0$ であり、非零倍によって(QFA4)が得られる。
+\end{proof}
+\noindent
+幾何的配置は全九型に分類される。後続の各型の分類・排除と
+節\ref{sec:quarter-rankone-full-q-complete}で全九型のAS分類を完成させる。
+$\mathrm D_1(2)$ と $\mathrm D_1(1/2)$ は前節の排除と全幾何的同型で既に排除される。
+他のKronecker配置、階数低下束、残余一点・非被約二重点・空基点、全体分類・独立監査は残る。
+再現コードは \texttt{code/} 内の次の三つである：\\
+\texttt{verify\_scalar\_quarter\_rankone\_full\_projection\_atlas.py}\\
+\texttt{verify\_scalar\_quarter\_rankone\_traceful\_scalar\_squared\_excluded.py}\\
+\texttt{verify\_scalar\_quarter\_rankone\_traceful\_squared\_open\_reduction.py}。

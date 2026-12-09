@@ -1,0 +1,24 @@
+{
+  "status": "VERIFIED_SEVEN_UNIT_ROW_PROJECTION_PRIMARY270_ADOPTED_AFTER_FULL_PARENT_RAW_GZIP_BYTE_INVERSE",
+  "time_utc": "2026-11-06T05:08:37.112380+00:00",
+  "primary": "work/7384_actual_seven_unit_row_projection_factorized.bin.gz",
+  "primary_physical_path": "/tmp/as4-research/7384_actual_seven_unit_row_projection_factorized.bin.gz",
+  "primary_raw_sha256": "2556a6d9b83842265fdabf92d44b01a9efb0520d7184e9a675dc171e3cc907f1",
+  "primary_compressed_sha256": "668a3a893a0577c214f09be9a18e8b5572fec089ce13bb9069f0ba62dc536b93",
+  "sources": 634,
+  "rows": 270,
+  "target_rows": [
+    270,
+    270,
+    270
+  ],
+  "gzip_level": 1,
+  "all_targets_nonzero": true,
+  "removed_link": "work/7327_retry_actual_three_independent_unit_row_projection_factorized.bin.gz",
+  "removed_physical_cache": "/tmp/as4-research/7327_retry_actual_three_independent_unit_row_projection_factorized.bin.gz",
+  "bytes_reclaimed": 3236737292,
+  "full_inverse_binding": "work/7388_full_actual_seven_unit_projection_inverse_binding.json",
+  "regeneration": "7382_strict_inverse_unit_row_projection(current270,7381literal,FIFO,report,RAW2556...) restores7327_retry277 entirely asgzip1. Then7212inverse with7324literal restores7314, and existing fixed full-byte inverse chain continues. Keep7381/7324literaloperators and all earlier source operators.",
+  "formal_AS_claims_unchanged": 788,
+  "full_classification": "OPEN"
+}

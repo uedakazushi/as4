@@ -1,0 +1,84 @@
+{
+  "status": "PASS_EIGHT_DEGREE7_FULL_ACTUAL_EXACT_QQ_POINT_CACHES_STRICT_PHYSICAL261_PARENT_RAW_OUTPUT_RAW_HASHES_ALL26_SOURCE_ANCHOR_VALUES_AND_ACTUAL_PLUSONE_NEGATIVES",
+  "input_physical_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "rows": 261,
+  "sources": 634,
+  "targets": 3,
+  "points": [
+    {
+      "kappa": 53,
+      "tau": 43,
+      "cache": "/tmp/as4-research/7623_eight_degree7_physical261_exact_points_k53_t43.bin.gz",
+      "raw_sha256": "606080828f1c8ef091ec231ece22a26525ac6c7c8a0869c46edba077132ce978",
+      "compressed_sha256": "b263cf89ced57f937179fbd055043fd3e83235c99d326ea8cd23493b55e2ee30",
+      "all26_anchor_QQ_cells_checked": 6786
+    },
+    {
+      "kappa": 59,
+      "tau": 47,
+      "cache": "/tmp/as4-research/7623_eight_degree7_physical261_exact_points_k59_t47.bin.gz",
+      "raw_sha256": "c401496512a3bdd039d46f6138bf9ba32e3dce9b3539ebcb4c95eb2f67caa63c",
+      "compressed_sha256": "b4321281cc7e7c349eb56c74217146934197275df2d6f5ecd0ac063fe8e59903",
+      "all26_anchor_QQ_cells_checked": 6786
+    },
+    {
+      "kappa": 61,
+      "tau": 53,
+      "cache": "/tmp/as4-research/7623_eight_degree7_physical261_exact_points_k61_t53.bin.gz",
+      "raw_sha256": "c82a245820609907aa9ff082aaeb28b61e05edfb23972cf05b6a24bc09185720",
+      "compressed_sha256": "157c81a00afc432b2a69fc639931493ef035e4bc91ab6c6fa853a294a3a6b066",
+      "all26_anchor_QQ_cells_checked": 6786
+    },
+    {
+      "kappa": 67,
+      "tau": 59,
+      "cache": "/tmp/as4-research/7623_eight_degree7_physical261_exact_points_k67_t59.bin.gz",
+      "raw_sha256": "53836647bf712c12ccf548e1220571f9939599142dd110e7a0a49c2d05297174",
+      "compressed_sha256": "68c83bfa93a2efb5401cbf3265d668ab772e592df115f8c6aaa17eb0d9f4914d",
+      "all26_anchor_QQ_cells_checked": 6786
+    },
+    {
+      "kappa": 71,
+      "tau": 61,
+      "cache": "/tmp/as4-research/7623_eight_degree7_physical261_exact_points_k71_t61.bin.gz",
+      "raw_sha256": "c10eb0baba243a8c56f482602e8452f84f670aef97b1a7b7ba9ed857747618e9",
+      "compressed_sha256": "65e29ddb29dbba4e95ab733c37c5760cfac48d1400f117ce42ed4aeee6fccef7",
+      "all26_anchor_QQ_cells_checked": 6786
+    },
+    {
+      "kappa": 73,
+      "tau": 67,
+      "cache": "/tmp/as4-research/7623_eight_degree7_physical261_exact_points_k73_t67.bin.gz",
+      "raw_sha256": "33da032671cc8f81b80e683c47b165ea7156500724fa0b3fdcc976b82c430a5f",
+      "compressed_sha256": "023bf21f11af3e1f0fd2fa37a23ca40e7326fe27574dd569c143dee791e1321f",
+      "all26_anchor_QQ_cells_checked": 6786
+    },
+    {
+      "kappa": 79,
+      "tau": 71,
+      "cache": "/tmp/as4-research/7623_eight_degree7_physical261_exact_points_k79_t71.bin.gz",
+      "raw_sha256": "8d198629571f29f17ae120b03ab8358c8283eb5c4e28fc8ca86cf66b238ea72e",
+      "compressed_sha256": "5b3cf54148b7f6edc5271043fb42af8d4647a01a2f040ae4bf35e2f1ed6bd3ca",
+      "all26_anchor_QQ_cells_checked": 6786
+    },
+    {
+      "kappa": 83,
+      "tau": 73,
+      "cache": "/tmp/as4-research/7623_eight_degree7_physical261_exact_points_k83_t73.bin.gz",
+      "raw_sha256": "808df67848b07c4bf333fcfd340a46db09b41e968ea79e19fc184af23cd30f8f",
+      "compressed_sha256": "f1b2e59cd9a82dcafe4f3b8cac4e0f24bfa55c6cf0bd0d4349d87586b1ef6fdc",
+      "all26_anchor_QQ_cells_checked": 6786
+    }
+  ],
+  "all_independent_source_anchor_QQ_checks": 54288,
+  "actual_source_numerator_plusone_rejections": 8,
+  "full_row_deletion_inverse_ancestry": [
+    "work/7328_full_actual_three_unit_projection_inverse_binding.json",
+    "work/7388_full_actual_seven_unit_projection_inverse_binding.json",
+    "work/7409_full_actual_one_degree3_unit_projection_inverse_binding.json",
+    "work/7423_full_actual_seven_cubic_projection_inverse_binding.json",
+    "work/7438_full_actual_nonunit_domain_projection_inverse_binding.json"
+  ],
+  "seconds": 25.2840710740129,
+  "scope": "Full actual QQ point data and independent20anchor controls. Finite points impose necessary row-covector constraints; no global positive identity or AS classification claim."
+}

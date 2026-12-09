@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "scope": "The entire displayed two-parameter Sklyanin extension family, not every one-point projection.",
+  "parameters": "(p+q)^3+1!=0; exclude (0,0) and (xi^j,xi^j),j=0,1,2,xi primitive cube root",
+  "relations": "ba=-iab,ca=-iac,da=-iad; pbc+qcb+d^2=pcd+qdc+b^2=pdb+qbd+c^2=0",
+  "projection": "U_lambda=<ab,ac,ad,b^2-lambda cd,c^2-lambda bd,d^2-lambda bc>,lambda=-p-q",
+  "base_scheme": "one reduced point [1:0:0:0] for lambda^3!=1;all four affine charts localized exactly",
+  "SS_determinant": "8*i",
+  "first_flattening_constant_minor": "i",
+  "uniform_relation_minor": 1,
+  "all_values_regularity": "Iyudu-Shkarin1601.00564v2 Theorem1.1; explicit exact Zhang twist, no noetherian preservation theorem assumed",
+  "four_bad_points_cubic_dimensions": [
+    1,
+    4,
+    10,
+    22
+  ],
+  "bad_boundary_stages": [
+    {
+      "degree": 2,
+      "shape": [
+        6,
+        16
+      ],
+      "rank": 6,
+      "dimension": 10,
+      "free_columns": [
+        0,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "degree": 3,
+      "shape": [
+        24,
+        40
+      ],
+      "rank": 18,
+      "dimension": 22,
+      "free_columns": [
+        0,
+        4,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        16,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        32,
+        34,
+        35,
+        36,
+        37,
+        39
+      ]
+    }
+  ],
+  "Hessian_identity": "det Hess(f_lambda)+54lambda^2 f_lambda=216(1-lambda^3)bcd",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Exhaustiveness among all one-point projections, empty/two-point bases and the global classification remain open."
+  ]
+}

@@ -1,0 +1,88 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の共通因子部分の完全分類}
+\label{sec:scalar-quarter-common-factor-complete}
+\begin{theorem}\label{thm:scalar-quarter-common-factor-complete}
+中山自己同型が $\pm iI$ の対象について、対称射影 $U=\pi_S(R)$ の全二次式が
+共通の非定数因子を持つことと、前節の量子型 $\mathrm F$ に属することは同値である。
+特に実交換子次元二で共通因子を持つ対象は存在しない。
+\end{theorem}
+\begin{proof}
+四交換子以上は排除されており、三交換子の場合は前節で分類済みである。
+共通因子を持つ独立二次式の空間の次元は四以下なので、残る可能性は
+$\dim U=4$、従って $U=aV=\langle a^2,ab,ac,ad\rangle$ だけである。
+正符号を扱い、この候補を全係数で排除する。
+
+次の十個の二次テンソルを四ブロックに分けて並べる。
+\[
+ (a^2),\quad (ab,ac,ad),\quad
+ (a\wedge b,a\wedge c,a\wedge d),\quad
+ (b\wedge c,b\wedge d,c\wedge d).
+ \tag{QF1}
+\]
+最初の四個は対称テンソルとして解釈する。
+この空間上の交代係数の全四十五未知数に巡回条件を課すと、解空間は十次元である。
+三列 $u,v,r\in\Bbbk^3$ と $h\in\Bbbk$ を用いて、全解の係数行列は
+\[
+ B=\begin{pmatrix}
+ 0&2iu^{\mathsf T}&u^{\mathsf T}&(-v+2ir)^{\mathsf T}\\
+ -2iu&-4iA(v)-4A(r)&-A(v)&-2ihJ\\
+ -u&-A(v)&A(r)&hJ\\
+ v-2ir&2ihJ&-hJ&0
+ \end{pmatrix},\tag{QF2}
+\]
+\[
+ A(r)=\begin{pmatrix}0&r_1&r_2\\-r_1&0&r_3\\-r_2&-r_3&0\end{pmatrix},
+ \qquad J=\begin{pmatrix}0&0&1\\0&-1&0\\1&0&0\end{pmatrix}
+\]
+となる。全巡回核の基底と(QF2)との一致を厳密に検証した。
+埋め込みの列は独立なので、必要な平坦化階数は $\operatorname{rank}B=6$ である。
+
+$h\ne0$ の場合、第二・第四ブロックで選ぶ六次主小行列の行列式は $-64h^6$ である。
+その Schur 補行列を、残る $(a^2)$ と第三ブロックの順に取ると
+\[
+ S=\begin{pmatrix}0&2\eta^{\mathsf T}/h\\-2\eta/h&2iA(v-ir)\end{pmatrix},\tag{QF3}
+\]
+\[
+ \eta=\begin{pmatrix}
+ hu_1-v_1r_2+v_2r_1\\
+ hu_2-v_1r_3+v_3r_1\\
+ hu_3-v_2r_3+v_3r_2
+ \end{pmatrix}.
+\]
+階数六は $S=0$ と同値である。
+下右ブロックから $v=ir$、続いて $u=0$ を得る。
+(QF2)の左上四次ブロックはこのとき零である。
+従って $SS=0$ の既存分類により正則対象なら $\mathrm F$ となるが、
+その対称射影は三次元であり、ここでの $\dim U=4$ に反する。
+
+$h=0$ の場合、第四ブロックの三列は第一座標以外で零である。
+$-v+2ir\ne0$ なら、この列空間は $a^2$ の座標を含む。
+よって $a^2\in R$ となり、補題\ref{lem:no-relation-path}の平方関係障害に反する。
+残る $v=2ir$ の場合、第一座標と第二・第三ブロックだけが残り、
+後者の六次主ブロックは
+\[
+ C=\begin{pmatrix}4&-2i\\-2i&1\end{pmatrix}\otimes A(r)
+ \tag{QF4}
+\]
+である。左の二次行列の行列式は八、右の交代三次行列の階数は二以下なので
+$\operatorname{rank}C\le4$ である。
+
+ここで一般の交代行列
+$D=\left(\begin{smallmatrix}0&p^{\mathsf T}\\-p&C\end{smallmatrix}\right)$ を考える。
+$p\in\operatorname{im}C$ なら合同変換により第一行・列を消去でき、
+$\operatorname{rank}D=\operatorname{rank}C$ である。
+$p\notin\operatorname{im}C=(\ker C)^\perp$ なら、
+ある $k\in\ker C$ に対して $p^{\mathsf T}k\ne0$ となり、
+$D(0,k)$ は第一座標だけが非零のベクトルである。
+従って(QF4)の状況で全体の階数が六なら、再び第一座標 $a^2$ が列空間に入る。
+これも平方関係障害に反する。
+これで全 $h$ と全十係数を処理した。
+
+負符号は係数共役で同様である。
+逆に $\mathrm F$ の対称射影は $d\langle a,b,c\rangle$ なので共通因子を持つ。
+従って全交換子次元にわたる同値が従う。
+\end{proof}
+
+この排除は domain 性を対象全体へ仮定していない。
+平方関係から二次双対の五次成分が非零となる、既存の有限双対障害だけを使った。
+今後の $\pm iI$ の交換子次元二以下の分類では、対称射影の最大公約因子を一としてよい。

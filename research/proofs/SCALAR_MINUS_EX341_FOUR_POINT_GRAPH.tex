@@ -1,0 +1,110 @@
+\subsection{負恒等・四固有点での二つの非零順序積の全ファイバー}
+\label{subsec:scalar-minus-ex341-four-point-graph}
+\S\ref{subsec:scalar-minus-ex340-four-eigenpoints} の四点配置で $A B\ne0$ のみを仮定する。
+以下は共鳴、放物型およびすべての低次の補正を含むパラメータ表示である。
+各出力は Koszul AS 正則環を与える。軌道同定は末尾の整数指標の検査で決まる。
+
+$A=1$ と規格化し、$b=B/A$ と $\gamma$ を選ぶ。必要な非零条件は
+\[
+ b(b-1)(b+1)\big((1-b)^2-4\gamma^2\big)\ne0 .
+\]
+以下 $U=(x,y)$, $P=(z,w)$ とし、添字の順序は $xz,xw,yz,yw$ とする。
+$\Gamma=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ とし
+\[
+ L=\begin{pmatrix}0&1\\b&0\end{pmatrix},\quad
+ H=L^{\mathsf T}\otimes\Gamma,\quad C=J^{-1}H^{\mathsf T}=\operatorname{diag}(b,-b,-1,1),\quad d=\gamma^2+b.
+\]
+ここで $J=\epsilon\otimes\epsilon$ は前節の行列である。
+
+\paragraph{混合二次語の選び方.}
+$d\ne0$ なら $\delta^2=d$ とする。$i=1,\ldots,4$ について八本の列
+$(e_i,\pm\delta e_i)$ を数 $C_{ii}(\gamma\pm\delta)$ が等しいものごとにまとめる。
+各群の張る空間から任意の部分空間を選び、次元の合計を四とする。
+群の次元は高々二なので、零、全体、または二次元群の射影直線上の一点を選ぶだけでよい。
+選んだ部分空間の直和の列基底を $\binom{X}{Y}$ とし、$\det X\ne0$ のものを取る。
+$N=YX^{-1}$ の二つの部分トレースが零となるものを残す。これは $N$ の七つの一次条件で、
+全体を同時に満たす必要がある。$d=0$ の場合には $N=0$ を取る。両場合とも
+\[
+              S=J(N+\gamma I),\qquad T=S^{-1}H
+\]
+とする。
+
+\paragraph{低次項と表示.}
+$D_b=\operatorname{diag}(-1/b,-1/b,-b,-b)$ とし、$v\in\ker(T^{\mathsf T}-D_b)$ を選ぶ。
+$(1+b^2)m=v^{\mathsf T}S^{-1}v$ を満たす $m$ を選ぶ。
+従って $b^2=-1$ なら核内の指定二次錐上で $m$ は任意で、それ以外では $m$ は一意である。
+\[
+ f_0=(-v_1/b,-v_2/b,0,0)^{\mathsf T},\quad f_1=(0,0,v_3,v_4)^{\mathsf T},\quad
+ c=S^{-1}v,\quad n=f_1-T^{\mathsf T}f_0,\quad a=-bm-c^{\mathsf T}f_0 .
+\]
+$u_i p_\alpha$ を列 $M$、$p_\alpha u_i$ を列 $M'$ として、二次双対の全関係は
+\[
+ x^2=y^2=z^2=w^2=0,\quad wz=zw,\quad
+ M'=T^{\mathsf T}M+n\,zw,\qquad yx=b\,xy+c^{\mathsf T}M+a\,zw .
+\]
+例えば $b=2,\gamma=0$, $N=\operatorname{diag}(1,-1)\otimes
+\left(\begin{smallmatrix}0&1\\-2&0\end{smallmatrix}\right)$, $v=0$ は、
+$\operatorname{tr}(xzyz)\ne0$ である共鳴ファイバーを与える。
+$b=-4,\gamma=2$, $N=0$, $v=0$ は放物型の実例である。
+
+\begin{proof}
+前節の二重次数 $(2,2)$ の導出は $AB\ne0$ のみを使う。
+$S,S^\iota$ の Schur 等式は $(N-\gamma I)C(N+\gamma I)=bC$ である。
+$J(N-\gamma I)=S^\iota$ および $S$ の対称性を保証する条件は
+$N\in\mathfrak{sl}_2\otimes\mathfrak{sl}_2$ である。これは二つの部分トレースの条件に等しい。
+Schur 等式は $N$ のグラフの、次の線形作用素による不変性と同値である。
+\[
+       (v_0,w_0)\longmapsto\bigl(C(\gamma v_0+w_0),C(dv_0+\gamma w_0)\bigr).
+\]
+$d\ne0$ では表示の八本が固有基底をなし、$\gamma\pm\delta$ はいずれも非零で、
+$C_{ii}$ は相異なる。従って全不変部分空間は記載の直和から得られる。
+$d=0$ では $\gamma\ne0$ で四つの相異なる二次 Jordan ブロックとなる。
+各一般固有空間から第一成分へは $e_i$ の直線しか像が出ないので、
+可逆なグラフの各ブロック次元は一、唯一の固有線は $(e_i,0)$ である。
+Schur 等式で $bC$ が可逆なため $N\pm\gamma I$ および $S$ は可逆である。
+
+$P$ を三文字以上含む巡回語は零である。$P$ が一文字なら零でない候補は
+$xyx p_\alpha$, $yxy p_\alpha$ の巡回、零文字なら $xyxy$ の巡回のみである。
+これら前四つの値が $f_0$ の前半と $f_1$ の後半、最後が $m$ である。
+二次語 $M,M',xy,yx,zw$ の巡回対合は
+\[
+ \begin{pmatrix}
+ S&H&f_0&f_1&0\\ H^{\mathsf T}&S^\iota&f_1&f_0&0\\
+ f_0^{\mathsf T}&f_1^{\mathsf T}&m&0&1\\
+ f_1^{\mathsf T}&f_0^{\mathsf T}&0&m&b\\0&0&1&b&0
+ \end{pmatrix}.
+\]
+$(M,xy,zw)$ の主小行列は可逆である。$M'$ と $yx$ をこの六次元の基底に投影すれば、
+表示の $T,n,c,a$ が得られる。残る五つの行列要素はちょうど
+$T^{\mathsf T}v=f_0-bf_1=D_bv$, $(1+b^2)m=c^{\mathsf T}v$ である。
+従って構成した巡回形式はすべてちょうど六階数の二対二対合をもつ。
+一次縮約も独立である。実際 $(2,2)$ 成分では $L,\Gamma$ が可逆なので
+$U$ のベクトルは $UPP$ 型の三文字、$P$ のベクトルは $PUU$ 型の三文字で検出できる。
+低い $P$ 次数の成分の付加はこの最高重み成分の階数を下げない。
+
+上の二次表示では通常次数、$U$ 文字数、辞書順 $x<y<z<w$ の順で簡約が停止し、
+整列した平方自由語が商を張る。巡回形式の消滅環はこの商からの全射を受け、
+二次と一次の階数および巡回完全対合により次元列が $1,4,6,4,1$ である。
+整列語が各次数でこの個数だけあるためすべて基底となり、二次 PBW、従って Koszul 性が従う。
+双対は所定の AS 正則環である。
+
+二重次数 $(2,2)$ 以外の巡回評価は反転偶であり、四相異文字以外の混合交互語も反転偶である。
+従って反転奇成分に対応する $T$ 型は対角である。純語 $[x,y]$ と $zw$ の対合は $1-b$、
+$\{x,y\}$ と $zw$ の対合は $1+b$ である。
+混合の対称四語と交代四語との対合 $2\gamma J+H^{\mathsf T}-H$ の行列式は
+$((1-b)^2-4\gamma^2)^2$ である。このため対称六階数、奇五階数となり、
+$[z,w]$ が唯一の純交代関係である。$z,w$ の二乗と $x,y$ の二乗のみがそれぞれの
+固有方向上で消え、重複面では $\{x,y\}\ne0$ なので基点は指定の四点に一致する。
+
+基点は射影標構で、そのうち $x,y$ が内在する重複固有面に属する。
+従って同型候補は $(x,y)$ と $(z,w)$ の各交換、および各軸の倍率に尽きる。
+有限個の置換ごとに、二つの元四次係数表を $\operatorname{tr}(xyzw)=1$ に戻し、
+非零の語の集合が一致することを検査する。対応する係数の商を $r_w$、
+語の各文字の出現回数から一ずつ引いたベクトルを $h_w\in\mathbb Z^4$ とする。
+倍率による同値の必要十分条件は $\sum e_wh_w=0$ を満たす整数関係の基底ごとに
+$\prod r_w^{e_w}=1$ となることである。実際代数閉体上のトーラスの像はこの指標格子で定まる。
+同じ検査を同一表に施せば、適合する置換と各場合の対角倍率の全解が自己同型群である。
+この単項行列群の単冪元は恒等だけである。
+\path{code/verify_scalar_minus_ex341_rank_five_four_point_graph.py} は全二百五十六語と
+両 Schur 残差を計算し、上記二つの特殊ファイバーも元行列に代入する。
+\end{proof}

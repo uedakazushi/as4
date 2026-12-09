@@ -1,0 +1,38 @@
+work/8062_original_GF_quadratic_rank_selector.cpp: In function ‘int main(int, char**)’:
+work/8062_original_GF_quadratic_rank_selector.cpp:25:110: error: ‘DigestInput’ was not declared in this scope
+   25 |  if(argc!=4)return 2;auto start=std::chrono::steady_clock::now();std::ifstream raw(argv[1],std::ios::binary);DigestInput input(raw);
+      |                                                                                                              ^~~~~~~~~~~
+work/8062_original_GF_quadratic_rank_selector.cpp:26:9: error: ‘input’ was not declared in this scope; did you mean ‘int’?
+   26 |  if(r32(input)!=0x4153344B||r32(input)!=0)throw std::runtime_error("requires original AS4K integer coefficient matrix");
+      |         ^~~~~
+      |         int
+work/8062_original_GF_quadratic_rank_selector.cpp:27:14: error: ‘input’ was not declared in this scope; did you mean ‘int’?
+   27 |  auto ns=r32(input),nt=r32(input);if(!ns||ns>2000||nt!=3)throw std::runtime_error("bounded source and fixed three target roles");
+      |              ^~~~~
+      |              int
+work/8062_original_GF_quadratic_rank_selector.cpp:27:52: error: ‘nt’ was not declared in this scope; did you mean ‘nz’?
+   27 |  auto ns=r32(input),nt=r32(input);if(!ns||ns>2000||nt!=3)throw std::runtime_error("bounded source and fixed three target roles");
+      |                                                    ^~
+      |                                                    nz
+work/8062_original_GF_quadratic_rank_selector.cpp:31:26: error: ‘nt’ was not declared in this scope; did you mean ‘nz’?
+   31 |  for(size_t col=0;col<ns+nt;col++){
+      |                          ^~
+      |                          nz
+work/8062_original_GF_quadratic_rank_selector.cpp:32:67: error: ‘n’ was not declared in this scope
+   32 |   auto key=r32(input),n=r32(input);if(!unique.insert(key).second||n>2000000)throw std::runtime_error("duplicate role or unbounded cell count");
+      |                                                                   ^
+work/8062_original_GF_quadratic_rank_selector.cpp:35:20: error: ‘n’ was not declared in this scope
+   35 |   for(size_t j=0;j<n;j++){
+      |                    ^
+work/8062_original_GF_quadratic_rank_selector.cpp:50:75: error: ‘nt’ was not declared in this scope; did you mean ‘nz’?
+   50 |  auto sourceRank=E.basis.size();std::vector<size_t>ranks;for(size_t j=0;j<nt;j++){auto B=E;B.insert(matrix[ns+j],keys[ns+j]);ranks.push_back(B.basis.size());}
+      |                                                                           ^~
+      |                                                                           nz
+work/8062_original_GF_quadratic_rank_selector.cpp:51:36: error: ‘nt’ was not declared in this scope; did you mean ‘nz’?
+   51 |  auto augmented=E;for(size_t j=0;j<nt;j++)augmented.insert(matrix[ns+j],keys[ns+j]);
+      |                                    ^~
+      |                                    nz
+work/8062_original_GF_quadratic_rank_selector.cpp:58:210: error: ‘nt’ was not declared in this scope; did you mean ‘nz’?
+   58 |  std::ofstream out(argv[2]);out<<"{\"status\":\"PASS_ORIGINAL_INTEGER_MATRIX_GF1009_SQUARED_RANK_SELECTOR_ONLY_NOT_CHAR0_MEMBERSHIP\",\"input_raw_sha256\":\""<<argv[3]<<"\",\"sources\":"<<ns<<",\"targets\":"<<nt<<",\"rows\":"<<rows.size()<<",\"all_original_cells\":"<<cells<<",\"all_original_integer_terms\":"<<terms<<",\"p\":1009,\"field_polynomial\":[1,138,1],\"k_coordinates\":[0,1],\"tau_coordinates\":[43,0],\"source_rank\":"<<sourceRank<<",\"individual_augmented_ranks\":[";
+      |                                                                                                                                                                                                                  ^~
+      |                                                                                                                                                                                                                  nz

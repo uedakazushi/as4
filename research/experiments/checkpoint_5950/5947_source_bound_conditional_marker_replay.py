@@ -1,0 +1,16 @@
+from pathlib import Path
+import json,hashlib,time,subprocess,sys
+st=time.monotonic();root=Path.cwd();cert=json.load(open('research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_simple_marked_plane_all_closed_exclusion.json'));parents=cert['pinned_sha256'];
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+for p,h in parents.items():assert sha(p)==h,p
+old=json.load(open('work/5906_conditional_six_free_model.json'));old_semantic={k:v for k,v in old.items()if k!='seconds'}
+sources=['work/5894_double_surface_global_33Pf_export.py','work/5889_build_double_surface_global_split_model.py','work/5906_conditional_six_laurent_model.py','work/5900_conditional_parameter_module.json','work/5907_six_free_marker_tests.py','work/5935_six_marker_rank_one_pencil.py','work/5936_five_after_quadric_K_model.py','work/5940_export_five_membership.py','work/5943_five_marker_pencil_geometry.py','work/5944_marker_pencil_rank_drop_factors.py','work/5945_verify_marker_endpoint_lines.py','work/5948_verify_simple_plane_matches_six_kernel.py'];hashes={p:sha(p)for p in sources};stages=[]
+for p in[sources[0],sources[2],sources[4],sources[5],sources[6],sources[7],sources[8],sources[9],sources[10],sources[11]]:
+ log=Path('work/5947_'+Path(p).stem+'.txt')
+ with log.open('w')as f:subprocess.run([sys.executable,p],cwd=root,stdout=f,stderr=subprocess.STDOUT,check=True)
+ stages.append({'source':p,'log':str(log),'log_sha256':sha(log),'elapsed':time.monotonic()-st});print('FRESH_CONDITIONAL_STAGE_PASS',p,time.monotonic()-st,flush=True)
+now=json.load(open('work/5906_conditional_six_free_model.json'));assert {k:v for k,v in now.items()if k!='seconds'}==old_semantic
+last=json.load(open('work/5945_verify_marker_endpoint_lines.json'));assert last['status']=='PASS_EXACT_GENERIC_BASE_ALL_OUTSIDE_MARKER_PLANE_PUNIT_CANDIDATES_EXCLUDED_CONDITIONAL_FIVE_MODEL'
+for p,h in parents.items():assert sha(p)==h,p
+assert hashes=={p:sha(p)for p in sources}
+files=['work/5906_conditional_six_free_model.json','work/5935_six_marker_rank_one_pencil.json','work/5936_five_after_quadric_K_model.json','work/5943_five_marker_pencil_geometry.json','work/5944_marker_pencil_rank_drop_factors.json','work/5945_verify_marker_endpoint_lines.json','work/5948_verify_simple_plane_matches_six_kernel.json'];report={'status':'PASS_FRESH_ORIGINAL_N_C_CONDITIONAL_SIX_SPACE_FULL_MARKER_EXCLUSION_CHAR0','scope':'Geometric generic double coefficient base. Assuming the three additional pilot linears, original Punit rank6 candidates lie in SIMPLEmarker plane and hence are exactly four geometric points as a SET, all NONAS by768. Full original necessity of the pilot three linears remains UNPROVEN. No reduced candidate-scheme assertion.','stages':stages,'source_sha256':hashes,'fresh_model_semantically_identical_to_model_used_by_native_proofs':True,'result_sha256':{p:sha(p)for p in files},'parent768_all493_hashes_unchanged':True,'all_closed_coefficient_theorem':False,'full_original_double_surface_exhaustion':False,'full_AS4_complete':False,'seconds':time.monotonic()-st};Path('work/5947_source_bound_conditional_marker_replay.json').write_text(json.dumps(report,indent=2)+'\n');print(report['status'],report['seconds'],flush=True)

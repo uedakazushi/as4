@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "top_K_by_compact_basis": [
+    {
+      "basis": 0,
+      "top_K_bc": "1/2 - I/2",
+      "top_K_bd": "0",
+      "top_K_cd": "-x*(1 - I)/(2*y)"
+    },
+    {
+      "basis": 1,
+      "top_K_bc": "0",
+      "top_K_bd": "1/2 - I/2",
+      "top_K_cd": "-z*(1 - I)/(2*y)"
+    },
+    {
+      "basis": 2,
+      "top_K_bc": "0",
+      "top_K_bd": "0",
+      "top_K_cd": "0"
+    },
+    {
+      "basis": 3,
+      "top_K_bc": "0",
+      "top_K_bd": "0",
+      "top_K_cd": "0"
+    },
+    {
+      "basis": 4,
+      "top_K_bc": "0",
+      "top_K_bd": "0",
+      "top_K_cd": "0"
+    },
+    {
+      "basis": 5,
+      "top_K_bc": "0",
+      "top_K_bd": "0",
+      "top_K_cd": "0"
+    },
+    {
+      "basis": 6,
+      "top_K_bc": "0",
+      "top_K_bd": "0",
+      "top_K_cd": "0"
+    },
+    {
+      "basis": 7,
+      "top_K_bc": "0",
+      "top_K_bd": "0",
+      "top_K_cd": "0"
+    },
+    {
+      "basis": 8,
+      "top_K_bc": "0",
+      "top_K_bd": "0",
+      "top_K_cd": "0"
+    }
+  ],
+  "two_edge_orbit_cover": [
+    {
+      "nonzero_edges": [
+        0,
+        1
+      ],
+      "permutation_to_bc_bd_nonzero": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "nonzero_edges": [
+        0,
+        2
+      ],
+      "permutation_to_bc_bd_nonzero": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "nonzero_edges": [
+        1,
+        2
+      ],
+      "permutation_to_bc_bd_nonzero": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "nonzero_edges": [
+        0,
+        1,
+        2
+      ],
+      "permutation_to_bc_bd_nonzero": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "scope": "Top coefficient mapping/shear covariance and finite edge support cover ONLY. Complete parameter-frame/cyclic invariance from prior remaining atlas. Partial flags2/3/4 still need permanent strict replay before theorem integration."
+}

@@ -1,0 +1,67 @@
+\subsection{スカラー中山 $-I$ の三交換子層における混合成分の全分類}
+\label{subsec:scalar-minus-three-mixed}
+$\dim(R\cap\bigwedge^2 V)=3$ とする。第\ref{sec:scalar-minus-four-commutators}節の
+$(12)(34)$ によるトップの奇成分が非零ならば、全対象はただ一つの量子多項式環
+\[
+ k\langle v,x,y,z\rangle/
+ \bigl([x,y],[y,z],[z,x],vx+xv,vy+yv,vz+zv\bigr)
+\]
+に尽きる。全次数付き自己同型群は $\mathbb G_m\times\operatorname{GL}_3$ で、
+単冪元の共役類は $\operatorname{GL}_3$ の三つの分割 $111,21,3$ で尽くされる。
+奇成分が零の場合は本節の対象外である。
+
+\paragraph{階数三の混合写像.}
+前節の奇成分は $T\in\operatorname{End}(V)/kI$ から来て、その混合 flattening は
+$Z\mapsto TZ-ZT^{\mathsf T}$ と書ける。ここで $Z$ は交代行列で、
+volume による $\bigwedge^2 V^*$ と $\bigwedge^2V$ の同一視を用いた。
+$\dim\pi_S R=3$ と前節の下界より、その階数は三である。
+$T$ を Jordan 基底で表したとき、異なる二つの Jordan ブロックの間の交代行列の
+自由度は、固有値が等しければサイズの最小値、異なれば零となる。
+実際、一方の非対角ブロックの intertwiner を選べば、反対側はその負の転置である。
+同じ単一ブロック $J$ の内部では解行列に逆対角置換行列を掛けると $J$ の多項式となり、
+元の解行列は全て対称なので交代解は零である。
+従って核次元三が起こるのは、三重の半単純固有値と異なる単根、
+または一固有値の分割 $211$ の場合に限られる。
+いずれも $T$ からスカラーを引いて $v\otimes l$ と書け、$v,l$ は非零である。
+
+$H=\ker l$ とおくと、混合写像の像は $U=v\odot H$ であり、
+これが $\pi_S R$ 全体である。実際
+$Tv_1\odot v_2-v_1\odot T v_2
+ =v\odot(l(v_1)v_2-l(v_2)v_1)$ である。
+奇成分では volume の一因子を $l$ で縮約して $v$ を挿入するので、
+その二対二混合ブロックは $U$ と $\bigwedge^2H$ の間にある。
+階数三より両側の三次元空間がその全支持となる。
+
+\paragraph{偶成分と全階数.}
+偶成分の対称ブロック $S$ は $\operatorname{Sym}^2 U$ に属する。
+前節の $C_{ab,cd}=S_{ad,bc}-S_{ac,bd}$ に $q_u=v\odot u$ を代入すると、
+$q_u\otimes q_w+q_w\otimes q_u$ の交代ブロックは
+$(v\wedge u)\otimes(v\wedge w)+(v\wedge w)\otimes(v\wedge u)$ である。
+ここでは $v\odot u=v\otimes u+u\otimes v$ の規格化を使った。
+もし $v\in H$ なら、偶奇両成分を合わせた全トップは $H^{\otimes4}$ に属し、
+第一 flattening の階数四に反する。
+
+$v\notin H$ なら $V=kv\oplus H$ で、
+$\bigwedge^2 V=\bigwedge^2H\oplus(v\wedge H)$ となる。
+$U,\bigwedge^2H,v\wedge H$ の順で全 flattening の非零可能な部分は
+\[
+ \begin{pmatrix}S&B&0\\B^{\mathsf T}&0&0\\0&0&C\end{pmatrix}
+\]
+と書ける。$B$ は三次可逆、左上の六次部分は $S$ の値によらず可逆である。
+従って全階数六から $C=0$ を得る。
+$u\mapsto v\wedge u$ は $H$ 上で単射なので上の公式から $S=0$ となり、
+$R=U\oplus\bigwedge^2H$ が従う。
+
+得た量子多項式環は各頂点で係数の行積が $-1$ であり、
+定理\ref{thm:scalar-quantum}より $\nu=-I$ の Koszul AS 正則対象である。
+そのトップは $(T_1-T_2+T_3-T_4)\Omega$, $T=v\otimes l$, $l(v)=1$ に取れる。
+実際この非零巡回テンソルの像が上記六関係であり、双対四次の次元は一である。
+次数付き自己同型は量子行の二つの同値類 $kv,H$ をそれぞれ保つ。
+各単冪の中央化群は $\mathbb G_m$ と、$111$ では $\operatorname{GL}_3$、
+$21$ では
+$\left\{\left(\begin{smallmatrix}a&b&c\\0&a&0\\0&d&e\end{smallmatrix}\right):ae\ne0\right\}$、
+$3$ では $\{aI+bN+cN^2:a\ne0\}$ との直積である。
+最後の $N$ は三次の正則冪零 Jordan 行列である。これらの単冪持上げと同型条件は
+既述の量子基底の全持上げ定理に含まれる。
+\path{code/verify_scalar_minus_three_mixed.py} は四次元の全 Jordan 配置、
+偶成分の交代ブロック、二つの階数一型の全テンソル支持を検証する。

@@ -1,0 +1,23 @@
+{
+  "status": "PASS_EXACT_CHUNK_CONCATENATION_AND_FULL_GZIP_RAW_RESTORATION",
+  "original_filename": "8340_quadratic_row_division_independent_certificate.json.gz",
+  "compressed_bytes": 13998827,
+  "compressed_sha256": "c4976c9b9bd7064dda7e71850ae9614778bdb18ea0217ae363396cc10364385b",
+  "decoded_RAW_bytes": 47650617,
+  "decoded_RAW_sha256": "68d845ebf6052e8c5309cc3f72ee91d0ea1dd87a23b721fc33bd939878567bbf",
+  "max_chunk_bytes": 8388608,
+  "parts": [
+    {
+      "name": "000.bin",
+      "bytes": 8388608,
+      "sha256": "2dc261cb8b35a810e6823f5e308132c3b159a1265dc52c385db623d41bcd721e"
+    },
+    {
+      "name": "001.bin",
+      "bytes": 5610219,
+      "sha256": "f1a49b598d08d31f7027d327ba65c21c11e0703c81685f9586ca5bae724c0e54"
+    }
+  ],
+  "reason": "GitHub App MCP request body maximum16MiB including base64; each binary blob is at most8MiB",
+  "restore_python": "from pathlib import Path; import json,hashlib; d=Path('research/experiments/checkpoint_8349/8340_quadratic_row_division_independent_certificate.json.gz.parts'); m=json.loads((d/'manifest.json').read_text()); b=b''.join((d/p['name']).read_bytes()for p in m['parts']); assert len(b)==m['compressed_bytes']and hashlib.sha256(b).hexdigest()==m['compressed_sha256']; (d.parent/m['original_filename']).write_bytes(b)"
+}

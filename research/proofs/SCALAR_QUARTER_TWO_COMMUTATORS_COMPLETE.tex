@@ -1,0 +1,73 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の二交換子層の完全分類}
+\label{sec:scalar-quarter-two-commutators-complete}
+\begin{theorem}\label{thm:scalar-quarter-two-commutators-complete}
+$\sigma=\pm i$ とする。中山自己同型が $\sigma I$、実交換子次元が二である全対象は、
+次の四行の既述の代数で尽くされる。
+\[
+\begin{array}{c|c|c}
+\text{対称射影}&\text{一変数族の同型類座標}&\text{追加同型類}\\\hline
+ \langle ab,ac,ad,b^2+cd\rangle&u\in\Bbbk\setminus\{0,2\sigma\}&J\\
+ \langle ac,ad,bc,bd\rangle&v\in\Bbbk\setminus\{2\}&N\\
+ \langle a^2,ab,bc,bd\rangle&\text{なし}&P,J\\
+ \langle ab,ac,ad,bc\rangle&u\in\Bbbk\setminus\{0,2\sigma\}&T_0,T_1
+\end{array}
+\tag{QC1}
+\]
+第一行は定理\ref{thm:scalar-quarter-conic-outside-complete}、
+第二行は定理\ref{thm:scalar-quarter-segre-complete}、
+第三行は定理\ref{thm:scalar-quarter-tangent-line-complete}、
+第四行は定理\ref{thm:scalar-quarter-intersecting-lines-complete} の表示・全特殊値・全自己同型群を用いる。
+行をまたぐ同型はなく、同じ行での全同型条件はそれぞれの定理のものだけである。
+従って各符号の全同型類は三つの明示された一変数族と六つの追加同型類である。
+この「追加同型類」という表現は変形理論的な剛性を主張するものではない。
+異なる符号の対象は同型でなく、非次数付き同型の存在も同じ一覧で判定される。
+\end{theorem}
+\begin{proof}
+網羅性を、射影の全分岐を追って確認する。
+共通因子型の分類から、この層の四次元対称射影 $U$ は原始的である。
+線形 syzygy による曲線帰着から、そのイデアルの高さは二であり、
+一般平面切断による議論から、共通零点の曲線は直線を含むか、滑らかな平面円錐曲線となる。
+ここで非被約成分の厚さを勝手に制限する仮定は使っていない。
+
+直線を含まない場合は四つの円錐曲線射影型に帰着する。
+$O_1,I_2$ は射影次元低下で排除済み、$I_1$ は全係数で排除済みであり、
+$O_0$ の全係数分類が表の第一行を与える。
+
+直線を含む場合、その定義一次式空間を $L$ とし、
+$k=\dim(U\cap\operatorname{Sym}^2L)$ とする。
+$\dim\operatorname{Sym}^2L=3$ なので $k=0,1,2,3$ の四つが全てである。
+\begin{enumerate}
+\item $k=0$：二変数三次式の最大公約数による六射影型への帰着と、
+五型の全係数排除により Segre 射影だけが残る。その全係数分類が第二行である。
+\item $k=1$：六つの持上げと全支持・連続係数比の解析により五候補 $S_1,S_2,P_1,P_2,P_3$ へ帰着する。
+$S_1,S_2$ と $P_2,P_3$ は全係数で排除され、$P_1$ の全分類が第四行である。
+\item $k=2$：二変数二次式の鉛筆は接線型または割線型である。
+割線型は全て排除され、接線型の全八射影・全係数の分類が第三行である。
+\item $k=3$：$U$ が $\operatorname{Sym}^2L$ を含む場合の全排除が適用される。
+\end{enumerate}
+この議論は一つの共通直線を選べば適用でき、その一意性を仮定していない。
+各残存射影の同型分類では別途その全安定化群を求めたので、
+異なる共通直線の選択から生じる同型も取り落としていない。
+これで全対象の網羅性が従う。
+
+四行の射影の被約共通零点集合は、それぞれ
+「滑らかな円錐曲線と孤立点」「互いに交わらない二直線」
+「一直線と孤立点」「交わる二直線と孤立点」である。
+これらは線形同値でないため、行をまたぐ代数同型も存在しない。
+各行の存在・正則性・例外点・同型・自己同型は引用した全係数定理で既に確認している。
+
+第一・第四行の座標 $u=q-q^{-1}$ では、同じ $u$ の逆像は
+$q^2-uq-1=0$ の二根 $q,-1/q$ である。
+除外される $q=\pm1$ は $u=0$、$q=\sigma$ は $u=2\sigma$ に対応し、
+後者では $q^2-2\sigma q-1=(q-\sigma)^2$ となる。
+第二行の $v=q^4+q^{-4}$ は八変換軌道を分離し、
+$v=2$ では $q^8-2q^4+1=(q^4-1)^2$ となる。
+これらから表の座標範囲と、全パラメータの同型判定が従う。
+最後に中山自己同型の自然性と既述の Bell--Zhang の結果を適用する。
+\end{proof}
+
+この統合定理の証明は十五の明示した成分証明に依存する。
+検証器は、それらの証明書の状態、原稿への組込み、有限な分岐表と商座標恒等式を確認する。
+一交換子層は定理\ref{thm:scalar-quarter-one-commutator-complete}、
+零交換子層を含む全体は定理\ref{thm:scalar-quarter-all-bases-complete}を参照されたい。

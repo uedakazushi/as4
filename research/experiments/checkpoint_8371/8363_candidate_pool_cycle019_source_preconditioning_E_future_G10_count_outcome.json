@@ -1,0 +1,25 @@
+{
+  "status": "PASS_COMPLETE_CANONICAL_COUNT_FORECAST_NO_ACTUAL_OUTPUT_OR_EQUIVALENCE_CLAIM",
+  "input_raw_sha256": "7d32e30b74cc34f2a71806e268b4cbbbd81d575822b49f2b24968cf83f61e4bd",
+  "candidate_prefix": "work/8363_candidate_pool_cycle019_source_preconditioning_E_verified_unit",
+  "candidate_index": 3,
+  "output_raw_sha256": "2353080853cc6642859f802964698a5c23cc703160eabcbc033b7633d50554d3",
+  "output_RAW_bytes": 3530182503,
+  "output_NN": 23166620,
+  "output_rows": 130,
+  "target_rows": [
+    130,
+    130,
+    130
+  ],
+  "target_NN": [
+    496408,
+    513158,
+    476168
+  ],
+  "literal_trace_raw_sha256": "c21dbaf7be65ca30af3b7daad7cf02f3d1a127d97903bc7473f3aed260529d27",
+  "matrix_output_bytes": 0,
+  "full_E_verification_pending": false,
+  "verified_E_output_replay": "work/8363_candidate_pool_cycle019_source_preconditioning_E_literal_RAW_replay.json",
+  "verified_E_actual_delete_fresh_W": "work/8363_candidate_pool_cycle019_source_preconditioning_E_literal_RAW_restore.json"
+}

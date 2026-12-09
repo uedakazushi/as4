@@ -1,0 +1,132 @@
+\subsection{非平方結合の支持平面と第二束方向の自己対零}
+\label{subsec:minus-star-graph-binary-null-pairing}
+非退化な水平形式を含む一交換子の非水平束で $V=(b,0)$,
+$\operatorname{rank} F=1$ とし、結合した水平形式 $Q$ は平方でないとする。
+$D_1=Q+jt^2,D_2=S+kt^2$, $J=\left(\begin{smallmatrix}m&n\\n&o\end{smallmatrix}\right)$
+と書く。第二束方向の自己対 $o$ の零性は補元を $D_2\mapsto cD_2+dD_1$ と変えても保たれる
+（係数行列は逆行列による合同変換を受ける）。
+\begin{theorem}\label{thm:minus-star-graph-binary-null-pairing}
+$Q$ は階数二で $b\in U=\operatorname{im}Q$。$o=0$ で $b$ が $Q|_{U^*}$ の逆形式に関して等方的なら正則な対象はない。
+$o=0$ の全対象は $ah(a^2-1)\ne0$ に対する次の六関係のうち、
+定理\ref{thm:minus-star-graph-square-transverse-regular}の八階数条件 (GQR) を満たすものに一致する。
+\[
+\begin{gathered}
+ [Y,Z]=-\{T,X\},\quad [Z,X]=-\{T,Y\},\quad [X,Y]=\{T,Z\}=a[X,T],\\
+ X^2+Y^2+T^2=0,\qquad Z^2=h\big(a X^2-\{T,Y\}+(a-1/a)T^2\big).
+\end{gathered}                                                       \tag{BN}
+\]
+$(a,h)=(2,1)$ で正則である。同型である必要十分条件は
+$(a',h')=(a,h)$ または $(-a,-h)$。全群は $k^\times\times\mu_2$、
+単冪元は恒等のみで中央化群は全群である。
+\end{theorem}
+\begin{proof}
+$F=[b]_\times Q$ の階数は $\operatorname{rank}Q-\dim(\operatorname{im}Q\cap kb)$。
+非平方なら階数一条件はちょうど $\operatorname{rank}Q=2$, $b\in\operatorname{im}Q$ である。
+$U=\langle x,y\rangle$, $b=v y$ とし、$Q$ の可逆二次行列を $q$, $\delta=\det q$ と書く。
+体積座標で $F=z w^{\mathsf T}$, $w=-v Q x\ne0$、最後の三列の階数一から $G=\gamma ww^{\mathsf T}$。
+ここでの $z$ は交代座標としては $[x,y]$ を指す。
+
+\paragraph{六次の階数条件}
+$o=0$ とする。対称射影から $n\ne0$。束列の $J$ は可逆で
+$(J^{-1})_{11}=0$ なので、二列を消しても $A_0$ に補正がなく、残りの階数は四である。
+$A_0=G+(mj+nk)Q+njS$, $H=-m\operatorname{adj}Q-n\operatorname{adj}_{\rm mix}(Q,S)$。
+
+$G=0$ なら最後の一方向と水平交代 $z$ の間に可逆な二次ブロックがあり、その逆の
+$zz$ 成分は零。他の列はこの $z$ 側にのみ結合する。よって残余は
+\[
+ \begin{pmatrix}A_0&-\iota\\-\iota^{\mathsf T}&H_U\end{pmatrix}
+\]
+で階数二、$\iota:k^2\hookrightarrow k^3$ は最初の二方向の包含である。
+最後の二列が独立なので階数二の非退化商では対応する二ベクトルが基底で、$H_U$ は可逆、
+$A_0=\iota H_U^{-1}\iota^{\mathsf T}$。$S$ は二元支持でないので $j=0$。
+元の第二束列 $nD_1$ は $Q$ を関係とし、最後の列は $[x,y]$ を関係とする。
+可換化した二元二次形式 $Q$ を一次因子二つに分解すると、両順序の積が零になり
+命題\ref{prop:minus-star-graph-uncoupled}の回文三次の障害に反する。
+
+$G\ne0$ なら残った最後の対角を消し、$H$ を $H'=H-zz^{\mathsf T}/\gamma$ に変える。
+交差が $-I_3$ の六次行列の階数が三であることは $H'A_0=I_3$ と同値である。
+$s=S_{zz}$ とすれば $H'_U=-ns\operatorname{adj}q$。
+$s=0$ では非退化三次元対称形式に二次元の全等方部分空間を生じるため不可能。
+$S(\operatorname{Ann}U)$ を第三軸に取り、再尺度化して $S=R+z^2$ にできる。
+この座標では $A_{0,zz}=nj$ なので $j\ne0$。$H'_U$ から $A_{0,U}=-q/(n\delta)$ と分かる。
+
+二元合同変換で二つの場合を下表に取る。$F=-v z\ell^{\mathsf T}$, $G=g\ell\ell^{\mathsf T}$,
+$g\ne0$ である。$\theta=\ell^{\mathsf T}(\operatorname{adj}q)\ell$ とする。
+\[
+\begin{array}{c|c|c|c|c}
+ b&Q&\ell&\delta&\theta\\\hline
+ \text{等方的}&xy+yx&y&-1&0\\
+ \text{非等方的}&x^2+y^2&x&1&1
+\end{array}
+\]
+$A_{0,U}=-q/(n\delta)$ から $R$ は $q$ と $\ell^2$ の線形結合。
+$D_2$ に $D_1$ の倍数を加え $q$ 成分を除くと、改めてその座標で
+\[
+ S=z^2-\frac{g}{nj}\ell^2,\qquad mj+nk=-\frac1{n\delta},\qquad
+ m=\frac{g\theta/j-v^2/g-1/(nj)}{\delta},\quad k=\frac{jv^2/g-g\theta}{n\delta}.
+\]
+第三式は $H'_{zz}A_{0,zz}=1$ による。逆にこの表で平坦化の階数は六、対称射影の階数は五である。
+
+\paragraph{全係数の関係と除外曲線}
+束の二列から $Q+jt^2=0$ と $v\{t,y\}+n(S+kt^2)=0$ を得る。
+水平交代の最初の二列は $([y,z],[z,x])^{\mathsf T}=-q(\{t,x\},\{t,y\})^{\mathsf T}/(n\delta)$、
+最後の二方向は $[x,y]=(g/v)[\ell,t]$, $\{t,z\}=[x,y]/(nj)$ を与える。
+
+等方的なら $(X,Y,Z,T)=(v x/g,g y/(vj),n z,t)$, $h=njv^2/g$ と置いて
+\[
+ [Y,Z]=\{T,Y\},\quad [Z,X]=\{T,X\},\quad [X,Y]=[Y,T]=\{T,Z\},
+ \quad \{X,Y\}=-T^2,\quad Z^2=h(Y-T)^2 .
+\]
+$\mathbb Q(h)$ 上の次数五の商次元は $57$。
+非等方的なら $r^2=j$ として $(X,Y,Z,T)=(x,y,nr z,r t)$,
+$a=g/(vr),h=nvr$ で (BN) を得る。逆に $j=v=1,n=h,g=a$ で全ての非零対を実現できる。
+$a=1,-1$ はそれぞれ $\mathbb Q(h)$ 上で次数五の商次元が $59$。
+いずれも自由テンソル空間での両側関係行列の階数は特殊化で上がらず、
+全点で必要次元 $56$ を超える。曲率、全列の関係表示とこれら三計算は
+\path{code/verify_scalar_minus_one_odd_star_graph_binary_null_pairing.py} が再生する。
+
+\paragraph{全閉点の正則性}
+$e=-1/a$, $f=1/(ah)$, $C=Z^2$ と置く。まず $C$ の中心性を関係式から示す。
+$\deg$ 優先・同長で $t<z<x<y$ の辞書順を用い、次の表では最初 $C$ を語 $zz$ と読む。
+\[
+\begin{aligned}
+ yz&\to zy-2tx+e(tz+zt),&yt&\to-ty-zx+xz,&yx&\to xy-tz-zt,\\
+ xt&\to tx-e(tz+zt),&xx&\to e(zx-xz)+(e^2-1)tt+f C,&
+ yy&\to -e(zx-xz)-e^2tt-f C .
+\end{aligned}
+\]
+これは (BN) の行基本変形である。$E_{uvw}$ を重なり語 $uvw$ の左の関係を先に使った簡約値から
+右を先に使った簡約値を引いたものとし、$B_s$ を $zzs-szz$ の簡約値とする。直接に
+\[
+ B_x+E_{xxx}+E_{yyx}=0,\quad B_t+E_{xxt}+E_{yyt}=0,\quad
+ B_y-E_{xxt}/e+(f/e)B_t=0 .
+\]
+従って $C$ は中心である。続いて $k[C]$ 上で $zz\to C$ を加え、重なり
+$yzz,yxt,yxzx,yztx,xxzx$ をこの順に処理する。その差の首項は
+$ztx,xzx,zttt,ztzt,xztt$ で、係数は $-2,-2,e(e^2-1),2e^2,1-e^2$。
+各差をモニックにして右辺を得ると、十二移動の全重なりが零に簡約される。
+\path{code/verify_scalar_minus_one_odd_star_graph_binary_null_regular.py} はこれらの等式を
+$e,f,C$ を不定元として検算する。分母は非零有理数と $e,e^2-1$ の積の因子に限られるため、
+全ての対象係数で同じ正規語が $k[C]$ 自由基底をなす。
+
+先頭単項環は定理\ref{thm:minus-star-graph-square-transverse-regular}と同じで、
+$C$ は正則、$H_A(s)=(1-s)^{-4}$、最初の五段の Tor 内部次数上限は $2,4,6,8,10$。
+元の巡回トップの二対二平坦化が階数六であることは上の Schur 消去で示した。
+従って同定理の証明がそのまま適用される。具体的には六関係 $r_j$ の係数から作る
+$D_n:(u_l)\mapsto(\sum_{i,l}(r_j)_{il}\,i u_l)_j$ の次数 $3$ から $10$ の階数が
+$4,15,36,70,120,189,280,396$ であることが必要十分である。これが全閉点での有限判定であり、
+$(a,h)=(2,1)$ では上記検算器で八階数がこの値になる。
+
+\paragraph{次数付き同型}
+奇トップの三重空間 $L$ と単根線 $kT$ は内在的である。平坦化の対称部分で
+混合対称空間と $\operatorname{Sym}^2L+kT^2$ を結ぶテンソルは階数一である。
+従ってその二つの因子から $kY$ と $kD_1=k(X^2+Y^2+T^2)$ が保存され、
+水平射影の支持 $U$ とその $Y$ に直交する $X$ 線も保存される。
+鉛筆の任意の補元の水平部を $S$ として $S(\operatorname{Ann}U)=kZ$ も内在的である。
+四倍率を順に $A,B,E,D$ と書くと、$D_1$ から $A^2=B^2=D^2$。
+$[Y,Z]=-\{T,X\}$ より $BE=DA$、$[X,Y]=a[X,T]$ より $a'=aD/B$。
+ここで各辺の次数二類は非零である。最後の関係で $\{T,Y\}$ の係数を比較すると $h'=h B/D$。
+実際 $X^2,\{T,Y\},T^2$ は六関係から次数二で独立である。逆に $(a,h)\mapsto(-a,-h)$ は
+$(X,Y,Z,T)\mapsto(X,-Y,-Z,T)$ が与える。同一係数では $B=D$, $E=A=\pm D$、
+いずれの符号も全関係を保つ。従って群と単冪中央化群は主張の通りである。
+\end{proof}

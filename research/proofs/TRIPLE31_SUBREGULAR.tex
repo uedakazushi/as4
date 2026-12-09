@@ -1,0 +1,210 @@
+\section{Jordan型$(2,1)$の一般三重固有値の全分類}\label{sec:triple31-subregular}
+この節では$G(x)=x$、$G(y)=y+x$、$G(z)=z$を固定する。
+以下の同型と自己同型は次数付きのものを指す。
+各三次元代数$B$から作る四次元代数は、常に
+\[
+ \mathcal A_a(B)=B[t;aG\theta_B^{-1}],\qquad a\ne0,\quad a^8\ne1
+\]
+とする。$\theta_B$は前節までと同じ右巡回の規約である。
+
+\begin{theorem}\label{thm:triple31-subregular}
+中山行列が$\operatorname{diag}(aG,a^{-3})$に共役する全対象は、以下の九場合で尽くされる。
+異なる場合の対象、および異なる$a$の対象は同型ではない。
+以下に明記した同一視以外は、全パラメータが同型不変である。
+
+\textbf{量子平面の場合（二場合）。}
+$q\in k^\times\setminus\{1\}$、$A,E\in k$に対して
+\[
+ zx=qxz,\qquad yx=xy+Ax^2+\eta z^2,\qquad
+ yz=q^{-1}zy+Exz
+\]
+とする。通常の場合は$\eta=0$であり、自己同型群は$(k^\times)^3\times k$である。
+追加の場合は$q=-1$、$\eta=1$であり、自己同型群は$(k^\times)^2\times k\times C_2$である。
+この二場合では
+\[
+ \theta_B(x)=qx,\quad \theta_B(z)=q^{-2}z,\quad
+ \theta_B(y)=qy-q(2A+E)x.
+\]
+
+\textbf{Jordan平面の場合（一場合）。}
+$\beta,\delta\in k$に対して
+\[
+ zx=xz+x^2,\qquad yx=xy+\beta xz,\qquad
+ yz=(z-x)y+\delta x^2-\beta xz+\beta z^2
+\]
+とする。自己同型群は$(k^\times)^2\times k^2$であり、
+\[
+ \theta_B(x)=x,\quad \theta_B(z)=z-3x,\quad
+ \theta_B(y)=y+6\beta x-3\beta z.
+\]
+
+\textbf{可換平面の場合（六場合）。}
+$B=k[x,z][y;\partial]$とし、$yx-xy=\partial(x)$、$yz-zy=\partial(z)$とする。
+補助変数$v$を使い、二本の多項式$P,Q$から
+\[
+ \partial(x)=x^2P(z/x),\qquad
+ \partial(z)=x^2\big((z/x)P(z/x)+Q(z/x)\big)
+\]
+で定める。右辺は次の表の全行で二次多項式であり、$x$を可逆化する定義ではない。
+\[
+\begin{array}{c|c|c|c}
+ &P(v)&Q(v)&H\\\hline
+\mathrm{C2}&v^2+p&-v^3+q_2v^2+q_1v+q_0& H_2\\
+\mathrm{C1}&v&q_2v^2+q_1v+q_0&1\\
+\mathrm{C02}&A&v^2+\Delta&1\\
+\mathrm{C01}&A&\ell v\ (\ell\ne0)&k^\times\\
+\mathrm{C00}&A&1&k\\
+\mathrm{C0Z}&A&0&\operatorname{Aff}_1(k)
+\end{array}
+\]
+C2では唯一の同一視が
+$(p,q_2,q_1,q_0)\sim(p,-q_2,q_1,-q_0)$であり、
+$H_2=C_2$となるのは$q_2=q_0=0$のときだけで、それ以外は$H_2=1$である。
+他の行のパラメータは全て剛性である。
+全六場合の自己同型群は
+\[
+ (k^\times)^2\times(k^2\rtimes H).
+\]
+ここで$H$は$v\mapsto u+wv$の部分群で、C01ではスカラー変換、C00では平行移動、
+C0Zでは全アフィン群、C2の非自明な場合では$v\mapsto-v$である。
+$k^2$への作用は、$H$の$\Span(x,z)$への自然な線型作用である。
+$\partial(x)=Ax^2+Bxz+Cz^2$、$\partial(z)=Dx^2+Exz+Fz^2$と書けば
+\[
+ \theta_B(x)=x,\quad\theta_B(z)=z,\quad
+ \theta_B(y)=y-(2A+E)x-(B+2F)z
+\]
+である。群の表示で$k,k^2$は加法群を表す。
+\end{theorem}
+
+\begin{proof}
+\textbf{全対象から二変数Ore拡大への帰着。}
+定理\ref{thm:triple31-jordan}により、$(B,G)$の同型を分類する。
+$N=G-I$の不変三次テンソルは十三次元である。その一般元を
+$f=xr_x+yr_y+zr_z$と書くと
+\begin{align*}
+ r_x&=c_0x^2-(c_2+c_5)xy+c_1xz+c_2yx-c_6yz+c_3zx-c_7zy+c_4z^2,\\
+ r_y&=c_5x^2+c_6xz+c_7zx,\\
+ r_z&=c_8x^2-c_{10}xy+c_9xz+c_{10}yx+c_{11}zx+c_{12}z^2.
+\end{align*}
+実際、三重テンソル上の$N$の微分の階数は14で、この十三係数表示が全核を与える。
+巡回ねじりは$N$と可換なので
+\[
+ \theta_B=\begin{pmatrix}\alpha&b&g\\0&\alpha&0\\0&d&\epsilon\end{pmatrix},
+ \qquad \alpha\epsilon\ne0.
+\]
+巡回式には$\alpha c_7+c_6=0$、$\alpha c_{10}+c_7=0$、
+$c_{10}=\epsilon c_6$が含まれる。
+$c_6=0$なら$r_y=c_5x^2$となり、収縮の退化または実際の平方関係を生じるため不可能である。
+よって$c_6=1$と正規化すると、$c_7=-\alpha^{-1}$、$c_{10}=\alpha^{-2}$、
+$\epsilon=\alpha^{-2}$である。
+
+$q=\alpha$、$h=c_5$と置く。三関係を順に解くと
+\[
+ C=k\langle x,z\rangle/(zx-qxz-qhx^2),\qquad
+ B=C[y;\sigma,\partial],\qquad
+ \sigma(x)=x,\quad\sigma(z)=q^{-1}z-hx
+\]
+の形となる。ここではOre表示を先に仮定していない。
+関係を$yx,yz,zx$について解けば、順序$y>z>x$で$ x^iz^jy^k$が全次数を張る。
+$B$のHilbert級数が$(1-z_0)^{-3}$なので、これらは基底であり、$C$は$B$に埋め込まれる。
+従って$\partial$は$C$上の$\sigma$-導分でなければならず、表示は実際にOre拡大である。
+
+固定$G$の中心化群は
+\begin{equation}\label{eq:triple31-subregular-centralizer}
+ x'=rx,\qquad z'=ux+wz,\qquad y'=sx+ry+vz,
+ \qquad rw\ne0
+\end{equation}
+である。$q$はこの変換で不変である。
+$q\ne1$では$z$に$x$の倍を足して$h=0$にでき、
+$q=1,h\ne0$ではスカラー変換で$h=1$にできる。
+残る場合は$q=1,h=0$である。この三場合は、$\ker N$が生成する代数と
+その中の直線$\operatorname{im}N=kx$の組で区別される。
+
+\textbf{量子平面。}
+$h=0$、$q\ne1$とする。
+$\partial(x)=Ax^2+Bxz+Cz^2$、$\partial(z)=Dx^2+Exz+Fz^2$と書く。
+$\partial(zx-qxz)=0$の各正規語の係数を比較すると
+\[
+ D=0,\qquad B=qF,\qquad (q^2-1)C=0.
+\]
+$y$に$z$の倍を足すことで$F=0$にでき、$A,E$は変わらない。
+$C\ne0$が可能なのは$q=-1$だけであり、$z$と$x,y$の相対スカラーで$C=1$にできる。
+正規化後の同型では、式\eqref{eq:triple31-subregular-centralizer}の$u,v$は零となり、
+$A,E$は固定される。$C=0$では$r,w,s$が自由であり、$C=1$では$w=\pm r$である。
+拡大変数$t$の独立スカラーを加えると、定理の二つの自己同型群を得る。
+
+\textbf{Jordan平面。}
+$q=h=1$では同じ導分条件が
+\[
+ C=0,\qquad F=B,\qquad E=A-B
+\]
+を与え、$D$は自由である。
+全体のスカラーを除き、$z'=z+ux$、$y'=y+vz+sx$と書くと
+\[
+ A'=A+v-Bu,\qquad B'=B,\qquad D'=D.
+\]
+従って$A=0$へ正規化でき、$\beta=B,\delta=D$が全ての不変量である。
+安定化群では$v=\beta u$であり、$s,u$の群演算は
+$(s,u)(s',u')=(s+s'+\beta uu',u+u')$である。
+$s-\beta u^2/2$を座標とすれば加法群$k^2$となり、定理の群を得る。
+この計算は$\beta=0$も含んでいる。
+
+\textbf{可換平面の全アフィン軌道。}
+$q=1,h=0$では$\sigma=\id$であり、二次導分の六係数は全て自由である。
+比$v=z/x$を記号的に使うと
+\[
+ P(v)=A+Bv+Cv^2,\qquad
+ Q(v)=D+(E-A)v+(F-B)v^2-Cv^3
+\]
+となる。$y$に$\Span(x,z)$の元を足しても導分は変わらず、全体のスカラーも係数に作用しない。
+残る作用は$v'=u+wv$、$w\ne0$による
+\begin{equation}\label{eq:triple31-affine-action}
+ P'(v')=P((v'-u)/w),\qquad
+ Q'(v')=wQ((v'-u)/w)
+\end{equation}
+だけである。
+
+$\deg P=2$では平方完成とスカラーにより$P=v^2+p$となり、残る変換は$v\mapsto\pm v$だけである。
+$Q$の三次係数は$-1$なので、C2の同一視と安定化群を得る。
+$\deg P=1$では$P=v$へ一意に正規化でき、C1となる。
+$P=A$が定数なら、$Q$は高々二次である。
+二次$Q=q_2v^2+q_1v+q_0$は$w=q_2,u=q_1/2$で
+$v^2+q_2q_0-q_1^2/4$となり、残る変換は恒等だけである。
+一次$Q$の非零傾き$\ell$は不変で、定数項を消すと安定化群はスカラー群となる。
+非零定数$Q$は1にでき、その安定化群は平行移動群である。
+$Q=0$の安定化群は全アフィン群である。
+これで六場合の全パラメータと全特殊値を網羅した。
+式\eqref{eq:triple31-subregular-centralizer}の$y$の二つの平行移動を戻せば、
+安定化群は$k^\times\times(k^2\rtimes H)$となる。
+さらに$t$のスカラーを加えて、定理の自己同型群を得る。
+
+\textbf{全正規形の存在と巡回ねじり。}
+以上の全正規形は$\sigma$-導分条件を満たすため、唯一の二次重なり$yzx$が解消する。
+従って二次PBW基底を持ち、KoszulかつHilbert級数$(1-z_0)^{-3}$である。
+前掲の十三係数表示に、量子平面では
+\[
+ (c_0,\ldots,c_{12})=
+ (0,-A,0,(E+A)/q,0,0,1,-q^{-1},-A/q^2,0,q^{-2},0,-\eta/q^2),
+\]
+Jordan平面では
+\[
+ (\delta+\beta,2\beta,-2,-\beta,\beta,1,1,-1,-\beta,-2\beta,1,\beta,0),
+\]
+可換平面の一般の六係数では
+\[
+ (D,-A,0,E+A,F,0,1,-1,-A,-B-F,1,F,-C)
+\]
+を代入する。これらの一次収縮は表示した三関係を張り、
+定理の$\theta_B$について$(\theta_B\otimes\id^2)\tau f=f$を満たす。
+左右の収縮行列には、行$yz,xz,xy$からなる行列式$q^{-2}$の小行列がある
+（後二場合では$q=1$）。
+従って二次双対の次元列は$(1,3,3,1)$で完全な積を持ち、$B$はAS正則である。
+$G$はこれらのテンソルを固定するので、定理\ref{thm:triple31-jordan}を適用できる。
+全対象の存在、全同型、全自己同型がこれで揃う。
+\end{proof}
+
+\begin{remark}
+これで$a^8\ne1$の三重固有値一般域の非半単純部分は、Jordan型$(3)$と$(2,1)$の両方について明示分類された。
+半単純部分は三次元AS正則代数の同型類と全単射で対応する。
+$a^4=-1$の追加共鳴境界、四重固有値、全体の網羅性と独立監査は未完了である。
+\end{remark}

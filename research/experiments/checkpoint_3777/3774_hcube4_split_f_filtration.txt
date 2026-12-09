@@ -1,0 +1,10 @@
+PROJECTIVE_A9_CANDIDATE_PASS {'kind': 'h_cube4', 'V11': 0, 'principal_Pf_norm_nonzero': True, 'all15_border_Pf_zero': True, 'field_degree': 12, 'seconds': 0.7868740019912366}
+A9_CLOSED_NIL_COLON_PLANE h_cube4 a1 0.8365886269893963
+A9_POINT_MINOR_ROWSPACE h_cube4 8 1.0046585629752371
+Traceback (most recent call last):
+  File "/workspace/as4/work/3774_hcube4_split_f_filtration.py", line 16, in <module>
+    exec(compile(s,'h4_split_f_prepare','exec'))
+  File "h4_split_f_prepare", line 26, in <module>
+  File "h4_actual_split_f_closed_model", line 40, in <module>
+  File "h4_point_filtration_functions", line 85, in analyze_model
+StopIteration

@@ -1,0 +1,23 @@
+ACTUAL_ZERO_CHART_P r**3*(r - 2)*(r**3 - 24)*(r**2 + 2*r + 4)/256 (r - 2)*(r + 2)*(r**2 - 2*r + 4)*(r**2 + 2*r + 4)/256
+ACTUAL_ZERO_CHART_ALL15PF_RANK6_256CYCLIC_PASS 3.894912747993658
+POINT_RANKDROP_DONE
+9
+1
+-1
+p1*p3^2+135*p2*p3^2-189*p1^2-189*p1*p2+111*p1*p3+304*p2*p3+63*p3^2-504*p1-441*p2-72*p3-304,
+p2^2*p3+423*p2*p3^2-494*p3^3-6*p1^2+123*p1*p2-393*p2^2+89*p1*p3+16*p2*p3+196*p3^2-456*p1-127*p2-357*p3+145,
+p1*p2*p3-494*p2*p3^2+118*p3^3-264*p1^2+383*p1*p2-309*p1*p3+234*p2*p3-338*p3^2-88*p1-363*p2+495*p3+62,
+p1^2*p3+494*p2*p3^2-118*p3^3+268*p1^2-379*p1*p2+307*p1*p3-236*p2*p3+338*p3^2+56*p1+331*p2-495*p3-62,
+p1*p2^2-217*p2*p3^2+178*p3^3-436*p1^2-101*p1*p2-457*p2^2+184*p1*p3+82*p2*p3+361*p3^2+453*p1+294*p2+353*p3-56,
+p1^2*p2+173*p2*p3^2+59*p3^3+133*p1^2-309*p1*p2-287*p1*p3+104*p2*p3+99*p3^2+107*p1+116*p2-409*p3-238,
+p1^3-307*p2*p3^2+67*p3^3+46*p1^2+488*p1*p2-315*p1*p3+240*p2*p3-38*p3^2-91*p1+405*p2-466*p3+179,
+p3^4+401*p2*p3^2-468*p3^3-470*p1^2-494*p1*p2-161*p1*p3+305*p2*p3-234*p3^2-288*p1+337*p2+99*p3+171,
+p2*p3^3-228*p2*p3^2+256*p3^3-90*p1^2-474*p1*p2-153*p1*p3+493*p2*p3+473*p3^2+504*p1-110*p2-468*p3-309
+   ? The ideal G has to be 0-dimensional
+   ? error occurred in or before work/2702_zero_rankdrop_points.sing line 4: `=fglm(r,G);print("LEX_ZERO_CHART_R_ONE");print(L);print(factorize(L[1]));quit;`
+   ? expected ideal-expression. type 'help ideal;'
+LEX_ZERO_CHART_R_ONE
+`L`
+   ? `L` is not defined
+   ? error occurred in or before work/2702_zero_rankdrop_points.sing line 4: `=fglm(r,G);print("LEX_ZERO_CHART_R_ONE");print(L);print(factorize(L[1]));quit;`
+ 

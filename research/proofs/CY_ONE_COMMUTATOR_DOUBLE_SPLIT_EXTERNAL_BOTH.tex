@@ -1,0 +1,129 @@
+\clearpage
+\section{二重分裂追加型の両外側交換子}
+\label{sec:cy-one-commutator-double-split-external-both}
+本節では$U_0=\langle ac,ad,bc,bd\rangle$,
+$U=U_0+k(ab+cd)$で、唯一の実交換子が$s[a,b]+t[c,d]$、$st\ne0$の場合を分類する。
+$K$の列順は$ab,ac,ad,bc,bd,cd$とする。
+定理\ref{thm:cy-one-commutator-sixteen-projections}の規格化で、全混合行列は
+\[
+ B=\begin{pmatrix}
+ x_{10}&x_0&x_1&x_3&x_{14}+x_5-x_9&-x_{10}\\
+ x_{11}&x_1&x_2&x_5-x_9&x_6&x_{11}\\
+ -x_{12}&x_3&x_{14}+x_5&x_4&x_7&-x_{12}\\
+ -x_{13}&x_5&x_6&x_7&x_8&x_{13}\\
+ x_9&x_{10}&x_{11}&x_{12}&x_{13}&x_{14}
+ \end{pmatrix}.
+\tag{DE1}
+\]
+十五係数は独立であり、符号付き巡回条件を満たすので、同定理の次元計算により全核を尽くす。
+
+\begin{theorem}\label{thm:cy-double-split-external-both-complete}
+本節の全AS正則代数は、次の一つの孤立同型類となる。$i^2=-1$を固定する。
+\[
+ da=i ad,\quad ba=-dc,\quad ca=\tfrac14 db,\quad
+ bd=-4ac,\quad cd=-ab,\quad cb=-i bc.
+\tag{DE2}
+\]
+これはPBW、Koszul、四次元AS正則、CYであり、Hilbert級数は$(1-t)^{-4}$である。
+$S$を$(a,b)$と$(c,d)$を交換する行列とすると、全次数付き自己同型は
+\[
+ \operatorname{diag}(p,b,\varepsilon b,\varepsilon p),\qquad
+ \operatorname{diag}(p,b,\varepsilon i b,-\varepsilon i p)S,
+ \qquad pb\ne0,\quad\varepsilon=\pm1.
+\tag{DE3}
+\]
+従って$\operatorname{Aut}_{\rm gr}\simeq\mathbb G_m^2\rtimes C_4$であり、
+$C_4$の生成元は二つのトーラス座標を交換する。
+\end{theorem}
+
+\begin{proof}
+(DE1)に$x_9=s$, $x_{14}=t$, $x_{10}=\cdots=x_{13}=0$を代入する。
+$H=B_0[:,ac,ad,bc,bd]$, $J_4=2A_0$と置くと、Schur補行列は
+\[
+ D_{\{ab,cd\}}=\begin{pmatrix}0&\gamma\\\gamma&0\end{pmatrix},\qquad
+ D_{\rm cross}=(1/8-\gamma)J_4-2H^{\mathsf T}J_4H
+\]
+で、両部分を結ぶ成分は零である。$t e_{ab}-s e_{cd}\in\ker b$により
+$\gamma st=0$、従って$\gamma=0$となる。
+交差四次元空間は$\ker b$に含まれるので$D_{\rm cross}=0$である。
+$T=HJ_4$, $T^*=J_4T^{\mathsf T}J_4$とすると
+\[
+ T^*T=\tfrac1{16}I,\qquad
+ T-T^*=\operatorname{diag}(t-s,t+s,-t-s,s-t)=:\Lambda.
+\]
+$T$は可逆だから$TT^*=\tfrac1{16}I$、従って$[T,\Lambda]=0$となる。
+四固有値の差の積は$-64s^2t^2(s-t)(s+t)$である。
+$s^2\ne t^2$なら$T$は対角となり、$H$には$x_5$だけが残るが、
+$(D_{\rm cross})_{14}+(D_{\rm cross})_{23}=-2st\ne0$となって矛盾する。
+ここで添字$1,4$等は全$K$座標での添字である。
+よって$t=\pm s$である。
+
+$U_0$は無順序の二ブロックを内在的に定める。
+$ab+cd$の剰余を保つブロック保存変換は$\operatorname{diag}(P,Q)$で、
+\[
+ P=\begin{pmatrix}p&0\\0&\rho/p\end{pmatrix}
+ \ \text{または}\ 
+ \begin{pmatrix}0&p\\\rho/p&0\end{pmatrix},\qquad
+ Q=\begin{pmatrix}q&0\\0&\rho/q\end{pmatrix}
+ \ \text{または}\ 
+ \begin{pmatrix}0&q\\\rho/q&0\end{pmatrix},\qquad \rho pq\ne0.
+\tag{DE4}
+\]
+これに$S$を加えたものが全安定化群である。
+$\det P=\epsilon_P\rho$, $\det Q=\epsilon_Q\rho$とすると、
+規格化された外側係数への作用は
+$(s,t)\mapsto(\epsilon_Qs,\epsilon_Pt)$、$S$は二係数を交換する。
+従って$t=s$へ移せる。
+このとき$\Lambda$の重複は第一・第四座標だけなので、可換性から
+$x_1=x_2=x_3=x_4=x_6=x_7=0$を得る。
+残るSchur条件は正確に
+\[
+ x_5x_0=x_5x_8=0,\qquad x_0x_8+s^2=0,\qquad
+ x_5^2-s^2-1/16=0.
+\]
+前二式と$s\ne0$から$x_5=0$となり、$s^2=-1/16$, $x_0x_8=1/16$である。
+この必要条件は全Schur条件に十分でもあり、例外点は残らない。
+
+$x_0\ne0$なので、$q^2x_0=1$を選んだ
+$\operatorname{diag}(1,1,q,q^{-1})$で$x_0=1$, $x_8=1/16$にできる。
+$s$の二符号は
+$\operatorname{diag}(1,1,4,1/4)\operatorname{diag}(W,W)$、
+$W=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$で交換される。
+従って唯一の代表は
+\[
+ x_0=1,\quad x_8=1/16,\quad x_9=x_{14}=i/4,\quad\gamma=0,
+ \quad\text{他の }x_j=0.
+\tag{DE5}
+\]
+この代表では$D=0$、六関係空間は
+$[\,U_0+KB_0^{\mathsf T}A_0^{-1},\ Kb^{\mathsf T},\ ab+cd\,]$であり、
+これを解くと(DE2)になる。上の二規格化は全トップの恒等式としても検証している。
+
+(DE2)は順序$a<d<b<c$の六逆順積の書換えである。
+次数辞書式順序で右辺は小さく、四つの三次重なりは全て解消する。
+よって$a^\alpha d^\beta b^\gamma c^\delta$が基底をなし、Koszulかつ所要Hilbert級数を持つ。
+二次双対の次数$0$から$5$の次元は$(1,4,6,4,1,0)$であり、
+次数$1$対$3$、$2$対$2$、$3$対$1$の積対の行列式は
+それぞれ$i/4,-1/16,i/4$である。
+従って双対はFrobeniusで、AS正則性が従う。
+全トップの中間階数6と最初の平坦化階数4、および符号付き巡回性からCYである。
+
+最後に全自己同型を求める。$s=t=i/4$を固定するため、(DE4)では
+$\epsilon_P=\epsilon_Q=1$を要し、両ブロックとも対角である。
+$P=\operatorname{diag}(p,b)$、$Q=\operatorname{diag}(q,pb/q)$と置くと、
+(DE5)の係数保存は、$S$なしで$q^2=b^2$、$S$ありで$q^2=-b^2$に正確に帰着する。
+よって(DE3)が全群である。各行列は全トップを$p^2b^2$倍する。
+$T(p,b)=\operatorname{diag}(p,b,b,p)$、$\zeta=(1+i)/\sqrt2$とし、
+$\sigma=\zeta\operatorname{diag}(1,1,i,-i)S$と置くと
+\[
+ \sigma^4=I,\quad \sigma^2=\operatorname{diag}(-1,1,-1,1),\quad
+ \sigma T(p,b)\sigma^{-1}=T(b,p).
+\]
+$\langle\sigma\rangle$とこのトーラスの交わりは自明で、四成分を全て生成する。
+これで主張した半直積表示も従う。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_external\_both.py}は、
+全巡回式、Schur恒等式、共鳴でのGr\"obner基底、規格化、PBW、双対Frobenius性、
+全四成分のトップ保存と半直積を厳密検証する。
+外側成分が一方のみの族を併せた結果は系\ref{cor:cy-double-split-external-complete}に示す。

@@ -1,0 +1,33 @@
+{
+  "status": "PASS_EXACT_LITERAL_PROTECTED_E_SUBSET_AND_FULL_PREIMAGE_NN_RAW_COST_FUTURE_GG_CHECK_PENDING",
+  "input_raw_sha256": "57e9a2c7fef6bdb57abab472f12820f2f221dc2317cc2f1d0d5ff5efafcf7042",
+  "accepted_sources": 131,
+  "source_destination_operations": 131,
+  "source_AXPY_summands": 131,
+  "accepted_ops_raw_sha256": "d9d9667562348fcfbd6a0d3d2c5a23c54458ad70e4828f639c263765e57665f6",
+  "input_NN": 17265728,
+  "input_RAW_bytes": 1627072959,
+  "predicted_output_NN": 17347949,
+  "predicted_output_RAW_bytes": 1623051667,
+  "protected_unit_sources": [
+    178,
+    210,
+    216,
+    1376,
+    1419,
+    1470,
+    1488,
+    1493,
+    1496,
+    1499,
+    1651
+  ],
+  "all_unit_construction_sources_unchanged_by_E": true,
+  "source_E_carrier": 178,
+  "current_full_GG_baseline": "work/8357_LLL_unit_G10_count_outcome.json",
+  "future_unit_candidate_file": "work/8357_LLL_unit_actual_candidates.json",
+  "future_unit_index": 3,
+  "original_R_scalar_proof": "work/8340_quadratic_row_division_independent_certificate.json",
+  "future_GG_cost_not_yet_measured": true,
+  "actual_matrix_operation_applied": false
+}

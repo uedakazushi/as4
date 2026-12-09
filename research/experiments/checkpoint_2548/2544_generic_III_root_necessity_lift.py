@@ -1,0 +1,13 @@
+"""Bounded QQ(q) original degree-five membership probe for the root quadratic."""
+import sys,json,itertools,time,re
+from pathlib import Path
+sys.path.insert(0,'code')
+import sympy as s
+from scalar_quarter_native_pfaffians import native_pfaffians
+from scalar_quarter_nonreduced_211_cas import replay
+start=time.monotonic();q=s.Symbol('q',real=True);x,y,u,w=s.symbols('x y u w',real=True);params=[x,y,u,w];d=json.loads(Path('certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json').read_text());rec=next(r for r in d['charts']if r['chart']=='v_one');N=s.Matrix([[s.sympify(c,locals={str(p):p for p in params}).subs({x:1,y:q,u:0,w:0})for c in row]for row in rec['polynomial_kernel']]);native=native_pfaffians(N,(q,),());ctx=native['context'];v=ctx.gens()[:12];P=native['SS'];target=P*v[11]*(v[11]+ctx.gens()[-1]*v[10]);source=[(ix,pp)for ix,pp in native['sources']if pp];fix=lambda z:re.sub(r'(\w+)\^(\d+)',r'(\1^(\2))',str(z).replace('**','^'))
+script='ring r=(0,q),('+','.join('v'+str(j)for j in range(12))+'),dp;\nshort=0;\ndegBound=5;\nideal ORIGINAL='+','.join(fix(pp)for ix,pp in source)+';\nideal TARGET='+fix(target)+';\nprint("GENERIC_III_ROOT_TARGET_READY");\nideal G=std(ORIGINAL);\nideal RED=reduce(TARGET,G);\nif(RED[1]!=0){ERROR("TargetNotInDegreeFiveIdeal");}\nmatrix LIFT=lift(ORIGINAL,TARGET);\nmatrix CHECK=matrix(ORIGINAL)*LIFT-matrix(TARGET);\nif(CHECK[1,1]!=0){ERROR("FullOriginalLiftIdentity");}\nprint("GENERIC_ROOT_LIFT_BEGIN");\nfor(int j=1;j<=nrows(LIFT);j++){if(LIFT[j,1]!=0){print("ROOT_ENTRY "+string(j)+":"+string(LIFT[j,1]));}}\nprint("GENERIC_ROOT_LIFT_END");\nprint("GENERIC_III_ORIGINAL_ROOT_NECESSITY_LIFT_PASS");quit;\n';Path('work/2544_generic_III_root_necessity_lift.sing').write_text(script);print('GENERIC_III_ROOT_SCRIPT_BYTES',len(script),'SOURCE_COUNT',len(source),'SECONDS',time.monotonic()-start,flush=True)
+try:
+ result=replay(script,'2544_generic_III_root_necessity_lift','scalar_quarter_Kronecker_samples_discovery','GENERIC_III_ORIGINAL_ROOT_NECESSITY_LIFT_PASS',timeout=150,return_stdout=True);out=result.pop('stdout');Path('work/2544_generic_III_root_necessity_lift_raw.txt').write_text(out);report={'status':'CAS_QQ_q_LIFT_RETURNED_NEEDS_NATIVE_IDENTITY_REPLAY','scope':'Original generic rootnecessity probe, not yet permanentproof/fullcandidatecover','source_indices':[list(ix)for ix,pp in source],'replay':result,'seconds':time.monotonic()-start};print(out[-1800:],flush=True)
+except Exception as exc:report={'status':'UNRESOLVED','reason':type(exc).__name__+':'+str(exc)[-2000:],'seconds':time.monotonic()-start};print(report,flush=True)
+Path('work/2544_generic_III_root_necessity_lift.json').write_text(json.dumps(report,indent=2)+'\n')

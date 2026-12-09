@@ -1,0 +1,10 @@
+NF2_BLOCK_START phi6 iteration 0 variables 12 actual 1126 free [0, 1, 2, 3, 4, 5, 6, 7, 9] dependent [8, 10, 11] QQsize 2270 rows 1360 seconds 10.039846970001236
+NF2_BLOCK_SOLVE_PASS phi6 0 21.64161974399758
+NF2_FULL_KERNEL_PASS phi6 iteration 0 dimension 9 Pzero False seconds 24.90107996799634
+NF2_BLOCK_START phi6 iteration 1 variables 9 actual 468 free [0, 1, 2, 3, 4, 5] dependent [6, 7, 8] QQsize 948 rows 495 seconds 31.029599927001982
+NF2_BLOCK_SOLVE_PASS phi6 1 32.17193691599823
+NF2_FULL_KERNEL_PASS phi6 iteration 1 dimension 6 Pzero False seconds 32.96898097200028
+NF2_BLOCK_START phi6 iteration 2 variables 6 actual 119 free [0, 1, 2, 3, 4] dependent [5] QQsize 248 rows 126 seconds 33.88886572200863
+NF2_BLOCK_SOLVE_PASS phi6 2 33.93498699199699
+NF2_FULL_KERNEL_PASS phi6 iteration 2 dimension 5 Pzero False seconds 34.08987310700468
+PASS_ALL_CLOSED_QUADRATIC_EXCEPTION_FIBRES_ORIGINAL_CANDIDATES_IN_NATURAL_NON_AS_FIVE_SPACE phi6 seconds 34.09271311700286

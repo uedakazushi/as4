@@ -1,0 +1,204 @@
+{
+  "status": "PASS",
+  "scope": "Scalar +/-iI,c0,nondegenerate noncurvilinear3+1 base;exactly one isomorphism class per sign,represented by the stated Jordan3D normal Ore extension.",
+  "primitive_cyclic_kernel_dimension": 18,
+  "principal_8_pfaffians": 495,
+  "distinct_nonzero_pfaffian_generators": 386,
+  "exact_cas_replays": [
+    {
+      "case": "binary_rank1",
+      "singular_version": "4.4.1",
+      "script_sha256": "1ca48661a33e8ecb35fcda2c387603b795fb54612eb6060638d0ace442fc2824",
+      "script": "certificates/noncurvilinear31_elimination/binary_rank1.sing",
+      "substitutions": {
+        "0": "1",
+        "1": "0",
+        "6": "0"
+      },
+      "targets": [
+        "v16",
+        "-4*v11*v2 + v7**2"
+      ]
+    },
+    {
+      "case": "binary_rank2",
+      "singular_version": "4.4.1",
+      "script_sha256": "bb755e5416bcda449b67f9552d7cfade476da9762aaf57bca27b9b37937edcaf",
+      "script": "certificates/noncurvilinear31_elimination/binary_rank2.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "1",
+        "6": "0"
+      },
+      "targets": [
+        "v16",
+        "-4*v11*v2 + v7**2"
+      ]
+    },
+    {
+      "case": "zero_rank1_base",
+      "singular_version": "4.4.1",
+      "script_sha256": "46ce0b169cf7655cba42c509a8fa96870395f0513daa4dc1237199fa9816d04a",
+      "script": "certificates/noncurvilinear31_elimination/zero_rank1_base.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "6": "0",
+        "2": "1",
+        "7": "0",
+        "11": "0",
+        "3": "0",
+        "4": "0"
+      },
+      "targets": [
+        "2*h*v12**2 + 1"
+      ]
+    },
+    {
+      "case": "zero_rank1_normalized",
+      "singular_version": "4.4.1",
+      "script_sha256": "c340af140fd94ce518c851c707da8ec3907a8ffead13522bf69310373ada57f9",
+      "script": "certificates/noncurvilinear31_elimination/zero_rank1_normalized.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "6": "0",
+        "2": "1",
+        "7": "0",
+        "11": "0",
+        "3": "0",
+        "4": "0",
+        "12": "1",
+        "16": "1"
+      },
+      "targets": [
+        "v5**4 - 8*v5**3 + 24*v5**2 - 32*v5 + 16",
+        "v8**4 + 8*v8**3 + 24*v8**2 + 32*v8 + 16",
+        "v9**4 + 8*v9**3 + 24*v9**2 + 32*v9 + 16",
+        "v10**4 - 4*v10**3 + 6*v10**2 - 4*v10 + 1",
+        "v13**4",
+        "v14**4",
+        "v15**4",
+        "v17**4"
+      ]
+    },
+    {
+      "case": "zero_rank2_base",
+      "singular_version": "4.4.1",
+      "script_sha256": "2946e088db6bec9ce9831ce03bed0cf0e7f5a2950ade1483e0d8212fca3ca35f",
+      "script": "certificates/noncurvilinear31_elimination/zero_rank2_base.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "6": "0",
+        "2": "0",
+        "7": "1",
+        "11": "0",
+        "8": "0",
+        "9": "0"
+      },
+      "targets": [
+        "v3",
+        "v13",
+        "h*v12*v4 + 1"
+      ]
+    },
+    {
+      "case": "zero_rank2_normalized_C0",
+      "singular_version": "4.4.1",
+      "script_sha256": "5e0bda825f4ebfdfa328663e859e4ace03cb818dc5dabf0695c9f338cd8765b2",
+      "script": "certificates/noncurvilinear31_elimination/zero_rank2_normalized_C0.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "6": "0",
+        "2": "0",
+        "7": "1",
+        "11": "0",
+        "8": "0",
+        "9": "0",
+        "4": "1",
+        "12": "1",
+        "17": "0"
+      },
+      "targets": [
+        "v3**4",
+        "v16**4 + 4*v16**3*v5 + 6*v16**2*v5**2 + 4*v16*v5**3 + v5**4",
+        "v10**4 + 4*v10**3*v16 + 2*v10**3 + 6*v10**2*v16**2 + 6*v10**2*v16 + 3*v10**2/2 + 4*v10*v16**3 + 6*v10*v16**2 + 3*v10*v16 + v10/2 + v16**4 + 2*v16**3 + 3*v16**2/2 + v16/2 + 1/16",
+        "v13**4",
+        "v14**4",
+        "v15**4",
+        "256*v16**8 + 256*v16**6 + 96*v16**4 + 16*v16**2 + 1"
+      ]
+    },
+    {
+      "case": "zero_rank2_normalized_C1",
+      "singular_version": "4.4.1",
+      "script_sha256": "6f89093bfe60f3816e29bd700281fd2555d4a5e653d8bf154ba7f3ae3803881d",
+      "script": "certificates/noncurvilinear31_elimination/zero_rank2_normalized_C1.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "6": "0",
+        "2": "0",
+        "7": "1",
+        "11": "0",
+        "8": "0",
+        "9": "0",
+        "4": "1",
+        "12": "1",
+        "17": "1"
+      },
+      "targets": [
+        "v3**4",
+        "v16**4 + 4*v16**3*v5 + 6*v16**2*v5**2 + 4*v16*v5**3 + v5**4",
+        "v10**4 + 4*v10**3*v16 + 2*v10**3 + 6*v10**2*v16**2 + 6*v10**2*v16 + 3*v10**2/2 + 4*v10*v16**3 + 6*v10*v16**2 + 3*v10*v16 + v10/2 + v16**4 + 2*v16**3 + 3*v16**2/2 + v16/2 + 1/16",
+        "v13**4",
+        "v14**4",
+        "v15**4",
+        "256*v16**8 + 256*v16**6 + 96*v16**4 + 16*v16**2 + 1"
+      ]
+    }
+  ],
+  "bad_canonical_points": [
+    {
+      "v16": "I/2",
+      "v17": 0,
+      "exact_cubic_relation_rank": 42,
+      "degree3_dimension": 22
+    },
+    {
+      "v16": "-I/2",
+      "v17": 0,
+      "exact_cubic_relation_rank": 42,
+      "degree3_dimension": 22
+    },
+    {
+      "v16": "I/2",
+      "v17": 1,
+      "exact_cubic_relation_rank": 42,
+      "degree3_dimension": 22
+    },
+    {
+      "v16": "-I/2",
+      "v17": 1,
+      "exact_cubic_relation_rank": 42,
+      "degree3_dimension": 22
+    }
+  ],
+  "canonical_regular_coordinates": {
+    "2": "1",
+    "5": "2",
+    "8": "-2",
+    "9": "-2",
+    "10": "1",
+    "12": "1",
+    "16": "1"
+  },
+  "graded_automorphism_group": "Gm^2 x Ga",
+  "coverage_method": "GL2 binary quadratic-form ranks;two Ga shears;independent torus characters;rank1 square quotient obstruction;four exact degree3 obstructions.",
+  "limitations": [
+    "Exact elimination explicitly depends on Singular4.4.1 replay,not expanded multipliers.",
+    "Other4finitefatmodels,degenerate/empty/positivebase geometries,independent audit,novelty search,and global classification remain open."
+  ]
+}

@@ -1,0 +1,71 @@
+\clearpage
+\section{三交差支持の正規化と零体積の排除}
+\label{sec:cy-one-commutator-double-split-cross-triple-reduction}
+二交差支持を終え、四つの交差係数のうちちょうど三つが非零の場合へ進む。
+三係数の全てを1に規格化することはできず、一つの積を残す必要がある。
+
+\begin{proposition}\label{prop:cy-double-split-cross-triple-reduction}
+$\mathrm{S4\_22}$の三交差支持は、実生成元変換によって
+\[
+ b=s[a,b]+[a,c]+[a,d]+h[b,c]+t[c,d],\qquad h\ne0
+ \tag{TC1}
+\]
+へ移る。全Schur候補で
+\[
+ s\ne0,\quad t\ne0,\quad\gamma\ne0,\quad s\ne t,
+ \qquad\gamma st+2h(s-t)^2=0
+ \tag{TC2}
+\]
+が必要である。特に$\gamma=0$には候補が存在しない。
+この範囲の正則代数が存在すれば、その全次数付き自己同型群は$\mathbb G_m$である。
+\end{proposition}
+
+\begin{proof}
+交差係数を$(u,v,w,z)=(x_{10},x_{11},x_{12},x_{13})$とする。
+二つの軸交換とブロック交換は、零となる一つの位置に推移的に作用するので、$z=0$へ移せる。
+$P=\operatorname{diag}(p,\rho/p)$、$Q=\operatorname{diag}(q,\rho/q)$から来る生成元変換の作用は、
+全トップを$\rho^2$で規格化した後に
+\[
+ (u,v,w,z)\longmapsto(\alpha u,\beta v,\beta^{-1}w,\alpha^{-1}z),
+ \qquad\alpha=pq/\rho,\quad\beta=p/q
+ \tag{TC3}
+\]
+となり、$s,t,\gamma$は変わらない。
+代数閉体上では$\alpha,\beta$を独立に任意の非零値へ取れる。
+従って$u=v=1$とし、$h=vw$を残して(TC1)を得る。
+
+$B,D$を(DE1)の行列とし、(TC1)を代入する。
+$b$の$[a,c]$係数が1なので、全Schur条件は
+\[
+ Q=D-b^{\mathsf T}D_{1,*}-D_{*,1}b+D_{11}b^{\mathsf T}b=0
+ \tag{TC4}
+\]
+である。外側の二成分とその線型結合は
+\[
+ Q_{00}|_{s=0}=Q_{55}|_{t=0}=-4h,
+ \qquad t^2Q_{00}+s^2Q_{55}-2stQ_{05}
+ =-2\bigl(\gamma st+2h(s-t)^2\bigr).
+ \tag{TC5}
+\]
+これで$s,t\ne0$と最後の等式が従う。
+$\gamma=0$なら$h\ne0$から$s=t$となる。
+この二条件を全十五式へ代入し、
+$\mathbb Q[x_0,\ldots,x_8,s,h]$の次数逆辞書式でGr\"obner基底を計算すると、
+基底は$\{1\}$である。従って零体積候補はない。
+最後に$s=t$なら(TC5)は$\gamma st=0$を与えて矛盾するので、$s\ne t$も必要となる。
+
+固定した零位置と交差支持を保つ標識付き群の成分は、対角成分とブロック交換成分である。
+対角成分では$u=v=1$の保存が$\alpha=\beta=1$を強制し、共通スカラーだけが残る。
+$G=\operatorname{diag}(1,-1,1,-1)S$に対し
+\[
+ N=T_{-1/h}G
+\]
+は交差係数を再び$(1,1,h,0)$へ移し、外側の$(s,t)$を$(t,s)$へ交換する。
+規格化係数は$h^{-2}$であり、$N^2=-h^{-1}I$である。
+$s\ne t$なので、この成分に自己同型はない。
+これで全自己同型群の必要結論も得られる。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_cross\_triple\_reduction.py}は、
+トーラス作用、全十五式、(TC5)、零体積での単位イデアル、ブロック交換後の再規格化を厳密検証する。
+体積は定理\ref{thm:cy-double-split-triple-volume-reduction}で決まる。

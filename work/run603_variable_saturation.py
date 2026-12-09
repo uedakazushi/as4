@@ -1,0 +1,3 @@
+from pathlib import Path
+text=Path('work/601_proper_pfaffians.sing').read_text();text='LIB "/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD/customstd.so";\n'+text;text=text.replace('ideal G=slimgb(J);','ideal nonzero=z0,z1,z2,z9,z12,z13,z15,z16;\nideal G=satstdInternal(J,nonzero);').replace('601_proper_pfaffians_basis','603_variable_saturation_basis');Path('work/603_variable_saturation.sing').write_text(text)
+exec(Path('work/run596_full_pfaffians.py').read_text().replace('596_full_pfaffians.sing','603_variable_saturation.sing').replace('596_full_pfaffian_solve.log','603_variable_saturation.log').replace('596_solve_report.json','603_solve_report.json').replace("'field_characteristic':1009","'field_characteristic':0"))

@@ -1,0 +1,22 @@
+{
+  "status": "EXACT_QQ_CONDITIONAL_LATENT_INPUT_MOD_PRIME",
+  "prime": 1048573,
+  "sources": 15495,
+  "source_breakdown": [
+    5940,
+    5460,
+    4095
+  ],
+  "targets": [
+    "P*(v4*v1+B*(y*v4+B-v6))",
+    "P*(2*v4*v8+B*(t*v5-v6))"
+  ],
+  "B": "v3-y*v4+2*t*v5-2*v6",
+  "target_terms": [
+    733,
+    601
+  ],
+  "bytes": 108395504,
+  "seconds": 3.4687363260018174,
+  "scope": "Conditional on all three L=0 and Punit; knownQ necessary. No QQ identity adopted from GF discovery."
+}

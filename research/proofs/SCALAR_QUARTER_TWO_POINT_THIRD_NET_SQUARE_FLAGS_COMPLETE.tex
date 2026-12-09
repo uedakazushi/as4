@@ -1,0 +1,100 @@
+\clearpage
+\section{第三平面型の全平方包含旗の完全分類}
+\label{sec:scalar-quarter-two-point-third-net-square-flags-complete}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-square-flags-complete}
+中山自己同型が $\pm iI$、実交換子次元が一、平面 $a=0$ への制限が
+$N_3=\langle bc,cd,d^2\rangle$、かつ $\dim(U\cap aV)=2$ とする。
+$a^2\in U$ である全対象は、正確に定理
+\ref{thm:scalar-quarter-two-point-third-net-ore-model-complete}の
+$O^{(2)}_{P,Q}$（$PQ\ne1$）、$O^{(1)}_h$（$h\ne0$）、$O^{(0)}$
+および係数共役である。
+$O^{(2)}$ の同型は $(P,Q)$ の交換だけ、$O^{(1)}$ の $h$ は同型不変であり、三種類間の同型はない。
+全次数付き自己同型群も同定理のとおりである。
+\end{theorem}
+\begin{proof}[平面安定化群と全五旗]
+$N_3$ に属する平方 $(rb+sc+td)^2$ は、$b^2,c^2$ の係数比較から
+$r=s=0$ となる。従って唯一の平方直線は $kd^2$ である。
+また
+\[
+ N_3\cap d\langle b,c,d\rangle=\langle cd,d^2\rangle.
+ \tag{Q3SF1}
+\]
+よって $N_3$ の任意の平面安定化変換は
+\[
+ d\mapsto Dd,\quad c\mapsto Cc+Td,\quad b\mapsto Bb+Ec+Xd,
+ \qquad BCD\ne0
+ \tag{Q3SF2}
+\]
+と書ける。$bc$ の像の $bd,c^2$ 係数はそれぞれ $BT,EC$ なので、$T=E=0$ となる。
+逆に
+\[
+ b\mapsto Bb+Xd,\quad c\mapsto Cc,\quad d\mapsto Dd,
+ \qquad BCD\ne0
+ \tag{Q3SF3}
+\]
+は常に $N_3$ を保存し、その関係基底変換の行列式は $BC^2D^3\ne0$ である。
+これが全安定化群である。
+
+$a^2\in U$ のとき $U\cap aV=\langle a^2,a\ell\rangle$ と書ける。
+$\ell=rb+sc+td$ の像の係数は $(Br,Cs,Xr+Dt)$ となる。
+$r\ne0$ なら $X$ により $d$ 成分を消し、$s=0$ か否かで $b,b+c$ に帰着する。
+$r=0,s\ne0$ なら $t=0$ か否かで $c,c+d$ に帰着する。
+$r=s=0$ なら $d$ である。従って全五軌道は
+\[
+ \ell=b,\quad b+c,\quad c,\quad c+d,\quad d.
+ \tag{Q3SF4}
+\]
+$r=0$、$s=0$、および $r=0$ の場合の $t=0$ は群作用で保たれるので、これらは互いに異なる。
+生成元への $a$ の加算は平面制限を変えず、$\ell$ の $a$ 成分も $a^2$ に吸収できる。
+従ってこの五軌道分類は任意のリフトにも適用できる。
+\end{proof}
+\begin{proof}[既証明の全係数結果の統合]
+各旗の結果をまとめると
+\[
+\begin{array}{c|c|l}
+ \ell&\text{結論}&\text{適用する定理}\\\hline
+ b&\text{全排除}&\ref{thm:scalar-quarter-two-point-third-net-ab-square-flag-excluded}\\
+ b+c&\text{全排除}&\ref{thm:scalar-quarter-two-point-third-net-mixed-square-flag-excluded}\\
+ c& O^{(2)}_{P,Q},O^{(1)}_h,O^{(0)}&\ref{thm:scalar-quarter-two-point-third-net-ac-square-flag-complete}\\
+ c+d&\text{全排除}&\ref{thm:scalar-quarter-two-point-third-net-mixed-cd-square-flag-excluded}\\
+ d&\text{全排除}&\ref{thm:scalar-quarter-two-point-third-net-ad-square-flag-excluded}
+\end{array}\tag{Q3SF5}
+\]
+となる。各定理は全グラフ係数と全階数下降境界を含むため、被覆に抜けはない。
+正則な残存族の存在、全通常同型条件と自己同型群は
+定理\ref{thm:scalar-quarter-two-point-third-net-ore-model-complete}で証明した。
+そこでは通常同型の存在から次数付き同型の存在へ帰着しているので、
+全ての同型写像が次数を保つという主張は必要としていない。
+係数共役により両符号を扱い、異なるスカラー中山の二符号間に同型はない。
+\end{proof}
+
+\begin{proposition}\label{prop:scalar-quarter-two-point-third-net-square-free-five-flags}
+同じ平面制限と交差次元二で $a^2\notin U$ の場合、残る旗は
+\[
+ U\cap aV=aW,\qquad
+ W=\langle b,c\rangle,\ \langle b,c-d\rangle,\ \langle c,d\rangle,
+ \ \langle b,d\rangle,\ \langle b-c,d\rangle
+ \tag{Q3SF6}
+\]
+の五型で覆われる。ここでは各型のグラフ係数の正則性はまだ主張しない。
+\end{proposition}
+\begin{proof}
+$W$ は $ka$ と交わらないので、平面への射影に沿ったグラフである。
+$b,c,d$ への $a$ の加算により、このグラフを平面内の二次元部分空間へ直せる。
+その消滅方向を $(r,s,t)$ とすると、(Q3SF3) の双対作用は
+\[
+ (r,s,t)\mapsto\bigl(r/B-Xt/(BD),\ s/C,\ t/D\bigr).
+ \tag{Q3SF7}
+\]
+$t\ne0$ では第一成分を消せるので $(0,0,1),(0,1,1)$ の二型である。
+$t=0$ では $(1,0,0),(0,1,0),(1,1,0)$ の三型である。
+それぞれの消滅二平面が (Q3SF6) であり、全場合を覆う。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_}\\
+\texttt{square\_flags\_complete.py}。\par
+全平面安定化群の係数比較、五つの直線軌道と五つの双対直線軌道の可逆な正規化、
+個別の全係数定理への依存を確認する。
+第三平面型の平方包含部分は完了したが、平方非包含五旗、平面制限四次元の場合、
+他の大域的な層と全体分類は未完了である。独立監査と新規性調査も未了である。

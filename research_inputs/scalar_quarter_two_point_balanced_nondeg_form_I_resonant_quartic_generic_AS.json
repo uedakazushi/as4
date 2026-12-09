@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "scope": "Geometrically irreducible rational coefficient quartic G=8x3-x2y2-70xy+8y3+343 at t0, three ordinary nodes, two distinct original projective candidate points at geometric generic coefficient, both Koszul AS for each scalar Nakayama sign, each Aut contains Gm x mu2. No allclosed curve AS sufficiency, exhaustion, full Aut or isomorphism counts.",
+  "limitations": [
+    "Generic existence of at least two candidate points; no complete original candidate classification.",
+    "No nonisomorphism assertion for the two points and no complete generic automorphism group.",
+    "No allclosed curve AS sufficiency; full AS4 classification, independent audit and novelty remain open."
+  ],
+  "literal": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_quartic_generic_AS_literal.json",
+  "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_QUARTIC_GENERIC_AS.tex",
+  "closed_AS_parent_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_all_closed_complete_certificate.json",
+  "expected_support_minor": {
+    "prime": 1009,
+    "i_embedding": 469,
+    "sqrt2_embedding": 439,
+    "first_flattening_rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "triple_word_column_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "determinant": 334,
+    "characteristic_zero_rank4_lower_bound_at_n7_sample": true
+  },
+  "pinned_sha256": {
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_QUARTIC_GENERIC_AS.tex": "24a6a1870850894c11cd6ebbfe8a201373322403b3d63573be879e306021f452",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_quartic_generic_AS_literal.json": "25aed63aa7e91b166a4a9436474e92a6e9f78cb79e8e4a9e0b7288fa42a3a23a",
+    "code/first_I_tzero_resonant_quartic.py": "ea8456d577b5f6a133206323ad3ff3921c77f3b595f6ca9217210a492e56c575",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_resonant_quartic_generic_AS.py": "003aad6aaa121e4c41aab63b990c7a8eaf3243191fbb41376af7c0e6396df837",
+    "code/exact_gaussian_multivariate_function.py": "cf47e1fb2847255a346b516c5070a60f3a67e3c32ce5ccde053172898fadb33b",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_all_closed_complete.json": "942be8091209043a1e59d4ab701d56e598323375c75465a371dc444c5a2ff5f8",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_all_closed_complete_certificate.json": "55df6277c4d8dbb8b761717f00029a48c73177569a26e77855092bdd95419924",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_DIAGONAL_ALL_CLOSED_COMPLETE.tex": "226ac8e741eeaf6b17e5536b9c1ae153af8ebba904883ef9688e96af717f732d",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family_certificate.json": "76c330730c282574532a5bfc55d149569fd36ee3fc17f0871cd84bc66e7aac38",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_THREE_PARAMETER_AS_FAMILY.tex": "1fe95d41ff497c2fddfd17346edec6e03e67f3423e419bc8984f70daf834b677"
+  }
+}

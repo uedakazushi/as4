@@ -1,0 +1,27 @@
+{
+  "status": "PASS_EXACT_QQ_SOURCE_WITNESS_VERIFIER_INDEPENDENT_KNOWN_UNIT_TOY_AND_NEGATIVES",
+  "specialization_kappa": 5,
+  "rows": 2,
+  "sources": 3,
+  "targets": 3,
+  "QQ_polynomial_identities": 6,
+  "target_plusone_rejections": 3,
+  "source_products": 5,
+  "matrix_raw_sha256": "7585f01a308752579ec474e6983ab5d91177928b7fa69201e958b399c7186a68",
+  "matrix_raw_bytes": 641,
+  "witness_raw_sha256": "359a3a876918411ca71647892b7e565d28e4aa06e51d596dee0ac024139eea37",
+  "seconds": 0.000188786,
+  "scope": "Exact QQ polynomial source identities for the supplied column-scaled fixed-kappa presentation, clearing only six known linear factors. Earlier original-AS ancestor audit and AS inference are separate.",
+  "negative_controls": [
+    "wrong_matrix_SHA",
+    "wrong_witness_SHA",
+    "missing_witness_trailer1",
+    "missing_witness_trailer8",
+    "actual_witness_coefficient_changed_with_correct_new_hash"
+  ],
+  "independent_exact_formulas": [
+    "s1/(x-2)-s2/(x*(x-2))",
+    "s2/x",
+    "s2/x"
+  ]
+}

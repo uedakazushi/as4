@@ -1,0 +1,196 @@
+\clearpage
+\section{一辺支持の非零直線 chart の完全分類}
+\label{sec:scalar-quarter-edge-nonzero-line-chart-complete}
+前節と同じ一辺支持と十二座標を使い、原始化した六三次式を
+$(H_{ab},H_{ac},H_{ad},H_{bc},H_{bd},H_{cd})$ と書く。
+前節の $H_0$ の二倍が、ここでの $H_{ab}$ である。
+追加の代数を
+\[
+\begin{split}
+ S=\Bbbk\langle a,b,c,d\rangle/\bigl(&[a,b],\ cd+dc,\\
+ &ac+(1-i)da,\ bc+(1-i)db,\\
+ &ad+\tfrac{1-i}{2}ca,\ bd+\tfrac{1-i}{2}cb\bigr)
+\end{split}
+ \tag{QEL1}
+\]
+と定める。
+\begin{theorem}\label{thm:scalar-quarter-edge-nonzero-line-chart-complete}
+中山 $iI$、実交換子次元一、一辺支持で $H_{ab}\ne0$ の全対象は、
+前節の行列族 $A_M$ と(QEL1)の一つの追加同型類で尽くされる。
+$S$ は行列族のどの元とも通常同型でなく、
+\[
+ \operatorname{Aut}_{\rm gr}S\simeq GL_2\times\mathbb G_m\times C_2.
+ \tag{QEL2}
+\]
+さらに一辺支持の全階数六候補について
+\[
+ H_{ab}=0\ \Longrightarrow\ H_{cd}=0
+ \tag{QEL3}
+\]
+が成り立つ。$-iI$ の結果は係数共役で得られる。
+$H_{ab}=H_{cd}=0$ の交差成分の分類は、この定理の範囲外である。
+\end{theorem}
+
+\begin{proof}[全係数の普遍恒等式]
+座標を読みやすく
+\[
+ (u_0,\ldots,u_{11})=(\alpha,p,s,e,t,q,f,g,h,j,r,v)
+ \tag{QEL4}
+\]
+と書く。このとき
+\[
+ \begin{split}
+ H_{ab}&=-(\alpha g-pq+st)(s+t-2r-2v),\\
+ H_{cd}&=-\alpha hj+sfh-etj-efg.
+ \end{split}
+ \tag{QEL5}
+\]
+全百五十七個の非零八次主 Pfaffian を原始化し、そのイデアルを $I$ とする。
+次の二十六多項式を $F_k$ とする。最初の二十個は
+\[
+ z\ell\quad
+ (z=p,q;\ \ell=\alpha,e,f,g,h,j,r,v),\qquad
+ z(s-t),\quad z(t^2-2pq)\quad(z=p,q)
+ \tag{QEL6}
+\]
+であり、残る六個は $D=fh-ej$ を用いて
+\[
+\begin{gathered}
+ st+2\alpha g-2pq-2tr-2sv-4rv,\\
+ D(r+v),\quad Dg,\quad D(s-t),\\
+ e^2g-seh+teh+\alpha h^2,\\
+ 2seg+t^2h-2\alpha gh-4egv+4hv^2
+\end{gathered}
+ \tag{QEL7}
+\]
+である。元の有理数係数多項式環で、明示した乗数により
+\[
+ F_kH_{ab}^{n_k}\in I\quad(1\le k\le26),\qquad
+ H_{cd}^4\in I+(H_{ab})
+ \tag{QEL8}
+\]
+を検証する。ここで最初の二十一個は $n_k=2$、最後の五個は $n_k=1$ である。
+最後の所属は(QEL3)を直ちに与える。
+$H_{ab}\ne0$ の全候補では二十六個の $F_k$ が全て零となる。
+これは飽和計算の出力を信頼する手順ではなく、保存した係数を使う多項式恒等式の直接検証である。
+\end{proof}
+
+\begin{proof}[全候補を尽くす分岐]
+$W=\langle a,b\rangle$ 上の $G\in GL_2$、および $c,d$ の倍率 $l_c,l_d$ は、
+一辺支持と完全巡回核を保つ。その作用は
+\[
+ H_{ab}\longmapsto (\det G)^3(l_cl_d)^3H_{ab},\quad
+ \binom e h\longmapsto l_c^2l_dG\binom e h,\quad
+ \binom f j\longmapsto l_cl_d^2G\binom f j.
+ \tag{QEL9}
+\]
+また $p,q$ はそれぞれ $(\det G)l_c^2, (\det G)l_d^2$ 倍される。
+$c,d$ の交換は $H_{ab}$ を保って二つの列を交換する。
+これらの全係数合同変換を普遍的に確認する。
+
+$p$ または $q$ が非零なら(QEL6)により
+\[
+ \alpha=e=f=g=h=j=r=v=0,\qquad s=t,\qquad t^2=2pq.
+ \tag{QEL10}
+\]
+$H_{ab}=-t^3\ne0$ なので $p,q,t$ は全て非零である。
+従って後で扱う一つの正則対象へ帰着する。
+
+残りは $p=q=0$ とする。$e=f=h=j=0$ なら、(QEL7)の最初の式が
+前節の行列成分の方程式となり、その完全分類を適用できる。
+そうでなければ(QEL9)と $c,d$ の交換を用い、$e=0,h=1$ とできる。
+この正規化は $H_{ab}\ne0$ を保つので、変換後も全ての $F_k$ が零である。
+(QEL7)の最後の二式は
+\[
+ \alpha=0,\qquad t^2+4v^2=0
+ \tag{QEL11}
+\]
+を与える。$H_{ab}=-st(s+t-2r-2v)\ne0$ より $s,t,v\ne0$ である。
+ある $\varepsilon\in\{1,-1\}$ について $t=-2\varepsilon iv$ と置くと、
+(QEL7)の最初の式は
+\[
+ -2(1+\varepsilon i)v(s-2\varepsilon ir)=0
+ \tag{QEL12}
+\]
+となり、$s=2\varepsilon ir$ が従う。
+残りの三つの積条件は $f(r+v)=fg=0$ を含む。
+従って全候補は次の四つの多項式族に入る。
+\[
+\begin{array}{c|c}
+ B_\varepsilon&(0,0,-2\varepsilon iv,0,-2\varepsilon iv,0,f,0,1,j,-v,v)\\
+ C_\varepsilon&(0,0,2\varepsilon ir,0,-2\varepsilon iv,0,0,g,1,j,r,v)
+\end{array}
+ \tag{QEL13}
+\]
+$f=0$ なら後者、$f\ne0$ なら前者である。これで全係数の分岐を尽くす。
+\end{proof}
+
+\begin{proof}[四つの族の全特殊値を含む排除]
+(QEL13)それぞれに、元の全十一列の関係行列 $F=ZB$ を代入する。
+次数三の積関係行列は
+\[
+ T=(I_4\otimes F\mid F\otimes I_4)\in\operatorname{Mat}_{64\times88}.
+ \tag{QEL14}
+\]
+$B_\varepsilon$ では厳密な関数体 $\mathbb Q(i)(v,f,j)$ 上で、
+$C_\varepsilon$ では $\mathbb Q(i)(r,v,g,j)$ 上で行基本変形を行うと、
+両符号の全四族で $\operatorname{rank}T=42$ となる。
+これは有限標本の計算ではない。
+
+$T$ の各成分は表示した自由係数の多項式である。
+従って関数体上で零である全四十三次小行列式は多項式として恒等的に零であり、
+全ての特殊値で $\operatorname{rank}T\le42$ が成り立つ。
+元の十一関係列を全て使っているため、一般点の六列基底が特殊値で退化する問題もない。
+従って全値で $\dim A_3\ge64-42=22$ となり、目標 Hilbert 級数の三次係数二十と矛盾する。
+これで(QEL13)は境界も含め全て排除される。
+\end{proof}
+
+\begin{proof}[追加の一同型類と全自己同型]
+(QEL10)では $q=t^2/(2p)$ である。
+$c$ を保ち $d\mapsto(2p/t)d$ とし、トップテンソルの全体倍率を $1/p$ とすれば、
+$(p,t,q)=(1,2,2)$ に移る。
+この可逆変換による係数行列の一致を、全 $pt\ne0$ で検証する。
+元の全関係列の像は、正確に(QEL1)の六次元関係空間である。
+
+量子平面 $B_0=\Bbbk\langle c,d\rangle/(cd+dc)$ の自己同型
+\[
+ \sigma(c)=(i-1)d,\qquad \sigma(d)=\tfrac{i-1}{2}c,
+ \qquad \sigma^2=-iI
+ \tag{QEL15}
+\]
+を取る。まず $B_0[a;\sigma]$ を作り、次に $\sigma$ を $a\mapsto a$ により延長して
+$b$ で Ore 拡大すると(QEL1)を得る。
+従って $S$ は二次 Koszul、四次元 AS 正則で、Hilbert 級数 $(1-t)^{-4}$ を持つ。
+完全巡回核の非零トップテンソルも確認しており、本稿の中山規約は $iI$ である。
+実対称像は $U$ の全五次元なので対象の実交換子次元は一である。
+
+対称基点は直線 $\mathbb P(W)$ と孤立点 $[c],[d]$ であるから、
+自己同型は $W$ を保ち、$c,d$ を個別に保つか交換する。
+$W$ 上の任意の $GL_2$ は(QEL1)を保つ。
+$c\mapsto kc,d\mapsto ld$ の場合、必要十分条件は $k=l$ である。
+$c\mapsto kd,d\mapsto lc$ の場合は $k=2l$ が必要十分である。
+後者の切断として
+\[
+ c\longmapsto\sqrt2\,d,\qquad d\longmapsto c/\sqrt2
+ \tag{QEL16}
+\]
+を取れる。これは位数二で、$GL_2(W)$ と共通倍率に可換であり、
+その積との交わりは単位元だけなので(QEL2)の直積を得る。
+
+最後に $S$ の関係空間について
+\[
+ R_S\cap(Wc+cW)=R_S\cap(Wd+dW)=0
+ \tag{QEL17}
+\]
+を厳密な階数計算で確認する。一方、行列族ではこの二次元数はどちらも二である。
+全次数付き同型は $W$ と孤立点の組を保つため、これは両族を区別する不変量である。
+既述の Bell--Zhang の結果により通常同型の存在も除外される。
+\end{proof}
+
+証明書と入力証明書には全二十七恒等式の乗数、四族の関数体と階数、
+正則対象の関係基底と自己同型条件を保存する。検証器は
+\begin{quote}\small\ttfamily
+verify\_scalar\_quarter\_edge\_nonzero\_line\_chart\_complete.py
+\end{quote}
+である。残る一辺支持の $H_{ab}=H_{cd}=0$ の範囲と一般六辺、他の基点配置は未解決であり、
+独立監査・新規性調査・全体分類も未完である。

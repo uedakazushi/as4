@@ -1,0 +1,168 @@
+\clearpage
+\section{五二次式の階数五関係の全射影分類}
+\label{sec:five-quadrics-rankfive-conic-classification}
+以下は可換二次式の定理であり、AS正則性やPBWを仮定しない。
+
+\begin{theorem}\label{thm:five-quadrics-rankfive-conic-classification}
+$\dim V=4$、$U\subset\operatorname{Sym}^2V$、$\dim U=5$とする。
+積写像の核$I_2(U)$が階数5の二次関係を含むなら、ある$V$の基底$a,b,c,d$により
+\[
+ U=\langle a^2,ab,ac,ad,b^2+c^2+d^2\rangle
+ \tag{RFC1}
+\]
+と書ける。従ってこのような$U$は一つの$\operatorname{GL}(V)$軌道を成す。
+逆に(RFC1)は階数5の唯一の二次関係を持つ。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:five-quadrics-rankfive-unique}から$\dim I_2(U)=1$である。
+基底$q_0,\ldots,q_4$を選び、その唯一の関係を
+\[
+ q_0q_4-q_1^2-q_2^2-q_3^2=0
+ \tag{RFC2}
+\]
+へ移す。対応する射影二次超曲面$Q\subset\mathbb P^4$は滑らかであり、
+二次式系は有理写像$\phi:\mathbb P^3\dashrightarrow Q$を定める。
+その像の閉包は整な非退化射影多様体である。
+実際、像が超平面に含まれれば$q_i$の一次独立性に反する。
+また$q_i$に非定数共通因子はない。共通一次因子を持つ二次式の空間は四次元以下であり、
+共通二次因子を持てば一次元以下だからである。
+従って基点集合の余次元は少なくとも2である。
+
+\paragraph{滑らかな三次元二次超曲面の錐の素因子分解}
+ここで用いる階数5の二次超曲面の座標環
+\[
+ R=k[z_0,z_1,z_2,z_3,z_4]/(z_0z_4-z_1^2-z_2^2-z_3^2)
+ \tag{RFC3}
+\]
+は一意分解整域であることを確認する。
+三変数二次式$z_1^2+z_2^2+z_3^2$は階数3なので既約である。
+従って$R/(z_0)$は整域、すなわち$z_0$は素元である。
+一方、
+\[
+ R[z_0^{-1}]=k[z_0,z_0^{-1},z_1,z_2,z_3]
+\]
+は一意分解整域で、その単元は$cz_0^n$、$c\in k^*$、$n\in\mathbb Z$である。
+
+この局所化での素因子を、$z_0$の冪を掛けて$R$の元$p$とし、
+さらに$z_0$で割れるだけ割ることで$p\notin(z_0)$とできる。
+有限回で止まることは正次数の斉次次数から従う。
+$z_0f=ph$なら、$R/(z_0)$が整域で$p\notin(z_0)$であることから$h=z_0h_1$となり、$f=ph_1$である。
+従って$(p)$は$z_0$に関して飽和しており、局所化で素イデアルなので$R$でも素イデアルである。
+任意の非零元を局所化で素因子分解すると、$R$内では$cz_0^n$とこのような素元の積になる。
+$n<0$なら$z_0$がそれらの積を割って素性に反するため、$n\ge0$である。
+これで$R$が一意分解整域であることが示された。
+
+\paragraph{像の次元が3であること}
+像が曲線$C$なら、基点を避ける一般の直線$\mathbb P^1\subset\mathbb P^3$への制限は非定数で、
+次数2の多項式で$C$へ全射する。
+従って$2=e\deg C$、$e\ge1$となる。
+しかし$\mathbb P^4$内の非退化整曲線の次数は少なくとも4であり、矛盾する。
+この次数の下限は、正規化上の次数$\deg C$の直線束が五つの独立切断を持つことと、
+曲線上で次数$d$の直線束の切断次元が$d+1$以下であることからも従う。
+像が点である場合も非退化性に反する。
+
+像が曲面$S$であると仮定する。
+一般の平面$\mathbb P^2\subset\mathbb P^3$に制限すると、基点は有限集合で、
+写像は$S$上優越かつ生成的有限になる。
+$S$の二つの一般超平面切断の交点を、写像が有限で分離的な開集合内に取る。
+その逆像は、共通曲線成分を持たない二つの平面二次曲線の交点の一部である。
+B\'ezoutにより
+\[
+ e\deg S\le4,\qquad e\ge1
+ \tag{RFC4}
+\]
+を得る。基点の寄与を引く可能性があるため、ここでは等号を仮定していない。
+
+$S\subset Q$の斉次素イデアルは$R$内で高さ1である。
+上の一意分解性から、それは斉次元$f$一本で生成される。
+$S$は非退化なので$\deg f\ge2$である。
+$S$は次数2と$\deg f$の完全交差であり、そのHilbert級数または次数の積から
+\[
+ \deg S=2\deg f\ge4
+\]
+となる。(RFC4)と合わせれば$\deg f=2$である。
+$f$を五変数の二次式へ持ち上げると、(RFC2)から独立な二つ目の二次関係となり、
+$\dim I_2(U)=1$に反する。
+従って像は三次元であり、$\phi$は$Q$上優越である。
+
+\paragraph{微分の全階数点における全係数の復元}
+標数零なので、この生成的有限写像は分離的であり、定義域のある点で微分の階数は3である。
+その点を$a$軸上に取り、$Q$の直交座標変換とスカラー規格化で像を$(1,0,0,0,0)$とする。
+残る三変数に関する一次式$\ell,\ell_i,\ell_4$と二次式$h,f_i,f_4$を使って
+\[
+ q_0=a^2+a\ell+h,\quad q_i=a\ell_i+f_i\ (1\le i\le3),\quad q_4=a\ell_4+f_4
+\]
+と書ける。(RFC2)の$a^3$係数から$\ell_4=0$となる。
+$a$について平方完成して$q_0=a^2+h$とし、$f_i,h$を改めて同じ文字で表す。
+微分の階数3という条件は$\ell_1,\ell_2,\ell_3$の一次独立性である。
+従ってそれらを残る座標$b_1,b_2,b_3$としてよい。
+$a^2,a,1$の係数を比較すると、$b=(b_1,b_2,b_3)^{\mathsf T}$、$f=(f_1,f_2,f_3)^{\mathsf T}$について
+\[
+ q_4=B:=b^{\mathsf T}b,\qquad b^{\mathsf T}f=0,\qquad f^{\mathsf T}f=hB
+ \tag{RFC5}
+\]
+となる。
+
+全二次syzygy$b^{\mathsf T}f=0$は、定数$3\times3$行列$M$を用いて
+\[
+ f=b\mathbin{\times}(Mb)
+ \tag{RFC6}
+\]
+と表せる。これを網羅的に確認するには、三成分の二次式の空間の次元が18であり、
+$f\mapsto b^{\mathsf T}f$が三変数三次式の十次元空間上へ全射することを使えばよい。
+その核は八次元である。一方、(RFC6)の九変数$M$に関する核はスカラー行列の一本だけである。
+実際、全ての$b$について$Mb$が$b$と比例する行列はスカラー行列である。
+従って(RFC6)の像も八次元であり、全syzygyを尽くす。
+
+ベクトル積の恒等式から
+\[
+ f^{\mathsf T}f=B(Mb)^{\mathsf T}(Mb)-(b^{\mathsf T}Mb)^2
+ \tag{RFC7}
+\]
+を得る。(RFC5)と$B$の既約性により$B\mid b^{\mathsf T}Mb$であり、両辺は二次式なので
+$b^{\mathsf T}Mb=\lambda B$、$\lambda\in k$となる。
+従って$M=\lambda I+K$、$K$は交代行列である。
+$\lambda I$は(RFC6)に寄与せず、$Kb=w\times b$となる定数ベクトル$w$を選べる。
+すると
+\[
+ f=wB-b(w^{\mathsf T}b),\qquad
+ h=(w^{\mathsf T}w)B-(w^{\mathsf T}b)^2
+ \tag{RFC8}
+\]
+である。
+
+$A=a-w^{\mathsf T}b$と置けば
+\[
+ q_i=Ab_i+w_iB,\qquad
+ q_0=A^2+2A(w^{\mathsf T}b)+(w^{\mathsf T}w)B.
+ \tag{RFC9}
+\]
+従って
+\[
+ B=q_4,\qquad Ab_i=q_i-w_iq_4,\qquad
+ A^2=q_0-2\sum_{i=1}^3w_iq_i+(w^{\mathsf T}w)q_4
+ \tag{RFC10}
+\]
+となる。この二次式の基底変換も、$a$から$A$への生成元変換も行列式は1である。
+全$w$で可逆であり、例外値はない。
+よって$U=\langle A^2,Ab_1,Ab_2,Ab_3,b_1^2+b_2^2+b_3^2\rangle$を得て、(RFC1)が示された。
+逆の主張は表示された関係の階数が5であることから従う。
+全十五積の係数行列の階数14も検証でき、唯一性と一致する。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-one-commutator-rankfive-excluded}
+CY型で実交換子部分が一次元、対称flatteningの階数が5であるAS正則対象は存在しない。
+従って、実交換子部分が一次元であるCY型の分類全体が完了した。
+\end{corollary}
+\begin{proof}
+命題\ref{prop:cy-commutator-symmetric-rank-bound}から、対称階数は4または5である。
+階数5なら上の定理により対称射影は(RFC1)に同値であり、
+定理\ref{thm:cy-one-commutator-conic-base-excluded}が全混合係数を含めてこれを排除する。
+残る階数4は系\ref{cor:cy-one-commutator-rankfour-complete}で全分類済みである。
+\end{proof}
+
+検証器\texttt{verify\_five\_quadrics\_rankfive\_conic\_classification.py}は、
+全二次syzygyの八次元性、全行列$M$の帰着、全$w$での恒等式と行列式1、標準系の積写像階数14を確認する。
+像の次数、錐の一意分解性および優越性は上の証明で担保しており、有限計算だけで幾何的網羅性を主張していない。
+独立監査と新規性調査は未完了であり、零交換子CY型および他の大域的な層の分類は引き続き残る。

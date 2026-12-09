@@ -1,0 +1,130 @@
+
+Legend for f4 information
+--------------------------------------------------------
+deg       current degree of pairs selected in this round
+sel       number of pairs selected in this round
+pairs     total number of pairs in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current f4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  4       6      40      15 x 54         13.83%        6 new       0 zero         0.00 | 0.00         
+  6  compute kernel      23 x 73          9.28%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.00 | 0.00         
+  6  compute kernel     118 x 599         1.06%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.00 | 0.00         
+  6  compute kernel     496 x 2301        0.33%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.00 | 0.00         
+  6  compute kernel    1859 x 6271        0.12%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.01 | 0.01         
+  6  compute kernel    5043 x 13971       0.05%        normal form time           0.01 | 0.01         
+                                                       0 new kernel elements      0.03 | 0.03         
+  6  compute kernel   11468 x 27659       0.03%        normal form time           0.07 | 0.07         
+                                                       0 new kernel elements      0.14 | 0.14         
+  3       1      60       3 x 3          77.78%        0 new       1 zero         0.00 | 0.00         
+  4       4      59      22 x 70          7.47%        4 new       0 zero         0.00 | 0.00         
+  5      27      72     147 x 383         1.75%       17 new      10 zero         0.00 | 0.00         
+  4       9     106      36 x 79          5.66%        2 new       7 zero         0.00 | 0.00         
+  5      44     107     246 x 588         1.26%       32 new      12 zero         0.00 | 0.00         
+  5      59     215     367 x 835         1.07%       34 new      25 zero         0.00 | 0.00         
+  5      41     354     307 x 708         1.30%       17 new      24 zero         0.00 | 0.00         
+  5      20     399     159 x 464         2.06%       13 new       7 zero         0.00 | 0.00         
+  5      15     450     213 x 612         1.74%       10 new       5 zero         0.00 | 0.00         
+  5       7     504     242 x 648         1.83%        6 new       1 zero         0.00 | 0.00         
+  6     505     539    2174 x 2979        0.47%      157 new     351 zero         0.02 | 0.02         
+  5      61     857     586 x 1159        1.34%       22 new      39 zero         0.01 | 0.01         
+  5      18     894     364 x 842         1.95%        9 new       9 zero         0.00 | 0.00         
+  5       8     921     324 x 798         2.19%        3 new       5 zero         0.00 | 0.00         
+  5       9     911     290 x 726         2.51%        5 new       4 zero         0.00 | 0.00         
+  6     775     941    3148 x 3553        0.61%       82 new     693 zero         0.03 | 0.03         
+  6     311     635    2665 x 3454        0.67%       95 new     216 zero         0.03 | 0.03         
+  5      67     910     770 x 1361        1.51%       43 new      24 zero         0.02 | 0.02         
+  4       9    1065      49 x 229         6.11%        3 new       6 zero         0.00 | 0.00         
+  5     164    1077     985 x 1442        1.48%        5 new     159 zero         0.00 | 0.00         
+  6     498     953    2861 x 3273        0.83%       60 new     440 zero         0.02 | 0.02         
+  6     191     791    2463 x 3107        0.85%       30 new     161 zero         0.02 | 0.02         
+  6     159     752    2437 x 3106        0.86%       14 new     147 zero         0.01 | 0.01         
+  6      60     655    1622 x 2324        1.14%        8 new      52 zero         0.01 | 0.01         
+  6      54     611    1348 x 1965        1.39%        9 new      45 zero         0.01 | 0.01         
+  6      68     594    2484 x 3206        0.84%        6 new      62 zero         0.01 | 0.01         
+  6      17     557    2039 x 2792        0.94%        0 new      17 zero         0.00 | 0.00         
+  7     528     540    5639 x 6088        0.47%       13 new     516 zero         0.02 | 0.02         
+  6      26     105    1300 x 1925        1.33%       26 new       0 zero         0.01 | 0.01         
+  5      27     265     707 x 1254        2.08%       21 new       6 zero         0.01 | 0.01         
+  5     126     424    1012 x 1457        1.75%       45 new      83 zero         0.02 | 0.02         
+  4      54     675     216 x 421         3.04%        4 new      50 zero         0.00 | 0.00         
+  4      36     635     147 x 337         3.52%        0 new      36 zero         0.00 | 0.00         
+  5     274     599    1127 x 1360        1.52%        5 new     269 zero         0.00 | 0.00         
+  5      27     370     953 x 1447        1.46%        4 new      23 zero         0.00 | 0.00         
+  5      36     379     669 x 1064        1.84%        9 new      27 zero         0.00 | 0.00         
+  5      81     424     650 x 981         1.95%        4 new      77 zero         0.00 | 0.00         
+  5      36     358     292 x 585         2.77%        0 new      36 zero         0.00 | 0.00         
+  6     232     322    3050 x 3469        0.76%       70 new     162 zero         0.03 | 0.03         
+  5      81     465    1087 x 1471        1.42%       34 new      48 zero         0.01 | 0.01         
+  4      25     550     134 x 297         3.61%        8 new      17 zero         0.00 | 0.00         
+  3      15     521      44 x 71          5.67%        2 new      13 zero         0.00 | 0.00         
+  4      39     516     179 x 347         2.73%        6 new      33 zero         0.00 | 0.00         
+  4      18     526     238 x 460         2.76%        4 new      14 zero         0.00 | 0.00         
+  4      17     528     211 x 417         2.95%        4 new      13 zero         0.00 | 0.00         
+  3      16     527      45 x 73          5.45%        2 new      14 zero         0.00 | 0.00         
+  4      18     524     120 x 246         3.88%        3 new      15 zero         0.00 | 0.00         
+  5     232     531    1309 x 1452        1.32%       50 new     182 zero         0.02 | 0.02         
+  5     179     566    1282 x 1418        1.28%       61 new     120 zero         0.03 | 0.03         
+  5     314     668    1477 x 1429        1.37%       63 new     251 zero         0.03 | 0.03         
+  4      36     644     389 x 518         3.16%       15 new      21 zero         0.01 | 0.01         
+  4      72     709     455 x 542         2.95%       24 new      48 zero         0.02 | 0.02         
+  4      72     736     430 x 494         3.05%       14 new      58 zero         0.01 | 0.01         
+  4      45     739     379 x 466         3.19%       11 new      34 zero         0.01 | 0.01         
+  4      27     748     338 x 437         3.22%        9 new      18 zero         0.00 | 0.00         
+  4      54     743     455 x 535         2.75%       17 new      37 zero         0.01 | 0.01         
+  4      72     781     535 x 585         2.55%        8 new      64 zero         0.00 | 0.00         
+  4      27     752     441 x 531         2.82%        3 new      24 zero         0.00 | 0.00         
+  5     650     747    1814 x 1259        1.40%        0 new     669 zero         0.00 | 0.00         
+  6      83      97    2582 x 2613        0.60%        0 new      83 zero         0.00 | 0.00         
+  7       3      14     527 x 543         2.64%        0 new       3 zero         0.00 | 0.00         
+  8       7      11    2633 x 2702        0.46%        5 new       2 zero         0.00 | 0.00         
+  4      45      49     429 x 493         3.05%       27 new      18 zero         0.02 | 0.02         
+  4     243     247     692 x 531         2.56%       10 new     233 zero         0.01 | 0.01         
+  4      90      94     475 x 457         2.88%        0 new      90 zero         0.00 | 0.00         
+  9       4       4    4481 x 4525        0.26%        0 new       4 zero         0.01 | 0.01         
+  9  compute kernel   47145 x 47145       0.02%        normal form time           0.01 | 0.01         
+                                                      48 new kernel elements
+                                                      48 new       0 zero         0.09 | 0.09         
+  2      17     324      41 x 39          6.63%        0 new      17 zero         0.00 | 0.00         
+  3     166     307     334 x 191         3.73%        0 new     167 zero         0.00 | 0.00         
+  4     141     141     477 x 360         1.91%        0 new     141 zero         0.00 | 0.00         
+testing if system is already saturated: yes.                                    0.02 sec
+------------------------------------------------------------------------------------------------------
+reduce final basis       66 x 90          5.07%                                   0.00 | 0.00         
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.85 sec
+overall(cpu)            0.85 sec
+select                  0.03 sec   3.0%
+symbolic prep.          0.09 sec  10.6%
+update                  0.43 sec  50.3%
+convert                 0.04 sec   4.3%
+linear algebra          0.21 sec  25.2%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                    34
+#terms in basis                 138
+#pairs reduced                 7541
+#GM criterion                937052
+#redundant elements            1380
+#rows reduced                 17514
+#zero reductions               6279
+max. matrix data               5639 x 6088 (0.470%)
+max. symbolic hash table size  2^16
+max. basis hash table size     2^17
+-----------------------------------------
+

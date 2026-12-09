@@ -1,0 +1,20 @@
+{
+  "status": "PASS_LITERAL_COMPLETION_EVENT_REPLAY_ALL_RAW_BYTES_POSITIVE_AND_CHANGED_TARGET_CONTROLS_WRONG_PIVOT_REJECTED_AND_INITIAL_ROW_PROJECTION_ALL_BYTES_CHANGED_TARGET_REJECTED",
+  "event_replay_cases": [
+    {
+      "case": "positive",
+      "all_raw_bytes_match_previous_verified_control": true,
+      "all_targets_zero": true
+    },
+    {
+      "case": "changed_target",
+      "all_raw_bytes_match_previous_verified_control": true,
+      "all_targets_zero": false
+    }
+  ],
+  "initial_row_projection_all_retained_entry_bytes_match_independent_filter": true,
+  "initial_row_projection_all_augmented_ZZ_and_actual_negative": true,
+  "actual_changed_target_blocks_row_projection": true,
+  "wrong_prescribed_completed_source_rejected": true,
+  "scope": "Small exact reconstruction controls. Real old-prefix regeneration and real combined row-projecting prefix not yet run."
+}

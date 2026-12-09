@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/4674_parameterized_candidate_finite_filtrations.py", line 11, in <module>
+    st=time.monotonic();source=fresh_diagonal_sources(Path.cwd());family=json.load(open('research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json'));records=json.load(open('work/4671_quadratic_coefficient_reduced_coordinates.json'));ref=json.load(open('research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json'));reports=[]
+                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'work/4671_quadratic_coefficient_reduced_coordinates.json'

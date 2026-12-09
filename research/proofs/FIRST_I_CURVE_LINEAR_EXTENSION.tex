@@ -1,0 +1,95 @@
+\section{基底置換による残余曲線上の一次式の延長}
+\label{sec:first-I-curve-linear-extension}
+前節の源関係を用い、残っていた曲線上の$L_2$必要性と反射側を有限集合へ帰着する。
+ここでも係数域は$S_{21}^{-1}\mathbb Q[\kappa,\tau]$であり、元の$P$可逆・階数六候補を扱う。
+
+源1535を$a$と書き、式\eqref{eq:first-I-four-source-relations}のその行の係数を
+$N_{aj}$とする。次の四つの$S_{21}$単元$U_j$で割ると整数多項式$G_j$が得られる。
+\[
+\begin{array}{c|l|c}
+j&U_j&\deg_{\kappa,\tau}G_j\\\hline
+0&-1440\kappa(\kappa+2)(\tau-4)&(40,41)\\
+1,2&-1440\kappa(\kappa+2)(2\kappa+1)(\tau-4)&(40,41)\\
+3&1440\kappa^2(\kappa+2)(2\kappa+1)(\tau-4)^2&(38,40)
+\end{array}
+\qquad N_{aj}=U_jG_j.
+\tag{CE1}\label{eq:first-I-replacement-denominators}
+\]
+全係数は\path{certificates/first_I_curve_extension.json}に収録する。
+
+\begin{theorem}[個別一次式の例外も有限である]
+\label{thm:first-I-curve-linear-extension}
+\[
+ F=V(D,G_0,G_1,G_2,G_3)\cap
+ \operatorname{Spec}S_{21}^{-1}\overline{\mathbb Q}[\kappa,\tau]
+\]
+と置く。$F$は有限集合で、幾何学的点数は高々3159である。
+元の$P$可逆・階数六候補は、$F$の外で$L_1=L_2=0$を満たす。
+従って$F\cup\rho(F)$の外では$L_0=L_1=L_2=0$が必要である。
+両中山符号と全ての標識付き根を含む。
+\end{theorem}
+
+\begin{proof}
+親の二つの整数所属恒等式を、元の共通因子$\kappa^{32}$で分母を払った形で
+\[
+ d_\ell T_\ell=\sum_{i\in I}A_{i\ell}\widehat M_i
+ \qquad(\ell=0,1)
+\]
+と書く。$T_0,T_1$は元の$PL_1,PL_2$へ非零係数を除いて戻る二標的である。
+式\eqref{eq:first-I-source-normalization}との換算は
+\[
+ \widehat M_i=g_iM_i,\qquad
+ g_i=\kappa^{32-m_i}(\kappa+2)^{B_i}(2\kappa+1)^{A_i}\tau^{\gamma_i}
+\]
+である。指数の$A_i$と整数分子$A_{i\ell}$を区別し、$B_{i\ell}=g_iA_{i\ell}$と置く。
+式\eqref{eq:first-I-four-source-relations}を用いて源$a$を源$e_j$へ置換すると
+\[
+ d_\ell N_{aj}T_\ell
+ =\sum_{i\ne a}(B_{i\ell}N_{aj}-B_{a\ell}N_{ij})M_i
+    +c_jHB_{a\ell}M_{e_j}.
+ \tag{CE2}\label{eq:first-I-basis-replacement}
+\]
+各差の整数係数多項式としての整除
+\[
+ Q_{i\ell j}=\frac{B_{i\ell}N_{aj}-B_{a\ell}N_{ij}}{D}
+       \ \in\mathbb Z[\kappa,\tau]
+ \tag{CE3}\label{eq:first-I-D-cancellation}
+\]
+を、全$300\times2\times4=2400$成分で検査した。
+$H/D$も整数多項式であるから、式\eqref{eq:first-I-basis-replacement}を$D$で割ると
+\[
+ (d_\ell/D)N_{aj}T_\ell
+   =\sum_{i\ne a}Q_{i\ell j}M_i+c_j(H/D)B_{a\ell}M_{e_j}
+ \tag{CE4}\label{eq:first-I-new-membership}
+\]
+という全494行での恒等式を得る。ここでの除算は自由多項式加群内の恒等式の除算であり、
+$D=0$を課した後に$D$を単元としたものではない。
+$d_\ell/D$と$U_j$は$S_{21}$上の単元なので、$G_j\ne0$では二標的が源に属する。
+元の候補では源が零であり、$P$を反転して$L_1=L_2=0$を得る。
+$D\ne0$の部分は親の恒等式が既に覆うため、残余は$F$に含まれる。
+
+$D,G_0$はいずれも$\mathbb Q[\tau]$上で原始的である。
+$\tau=3$、素数1009の還元では$\kappa$次数39と40を保ち、最大公約数は一である。
+従ってSylvester行列式は整数上でも非零であり、両多項式は共通曲線を持たない。
+$\mathbb P^1_\kappa\times\mathbb P^1_\tau$での双次数は$(39,39)$と$(40,41)$だから、
+共通点の全交点長は
+\[
+ 39\cdot41+39\cdot40=3159
+\]
+である。$F$はこの共通点集合の一部なので点数の主張を得る。
+最後に元の反射は候補を保ち、$L_2\circ\rho=L_0/2$であるから、最後の必要性が従う。
+\end{proof}
+
+\paragraph{検証と未解決部分。}
+\path{code/verify_first_I_curve_extension.py}は、親の二つの固定整数分子と
+前節の源関係から式\eqref{eq:first-I-D-cancellation}の全2400商を計算し、
+各商に$D$を掛け戻して元の差に一致することを検査する。
+商は同じ入力から再生成できるので巨大な重複表を保存しない。
+全494行への適用は、監査済みの親の恒等式と四源関係の代数的な合成である。
+本節で2400商を全494行へ独立に再乗算したとはしない。
+四つの$G_j$、その単元因子、原始性と全次数を保つ最大公約数の証拠も検査する。
+
+この結果は、曲線全体を未知としていた個別一次式を明示有限集合へ帰着したものである。
+$F$の標数零での正確な長さや排除は未証明である。
+有限体上の飽和の長さや単位イデアルの観測を、標数零の結論に読み替えない。
+AS十分性・候補の全排除・全体被覆・全同型は引き続き未解決である。

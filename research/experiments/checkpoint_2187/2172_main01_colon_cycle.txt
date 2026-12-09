@@ -1,0 +1,4 @@
+  File "/workspace/as4/work/2172_main01_colon_cycle.py", line 30
+    candidate=CC[1];II=idealspace(candidate);valid=all(II[n].shape[0]==CC[n].shape[0] and(II[n]*eqs[n]).is_zero_matrix for n in range(4))andII[4].shape[0]==1
+                                                                                                                                         ^^^^^
+SyntaxError: invalid syntax

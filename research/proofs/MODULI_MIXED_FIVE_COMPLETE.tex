@@ -1,0 +1,81 @@
+\subsection{負恒等中山・零交換子・混合階数五の通常像の完全分解}
+\begin{theorem}\label{thm:moduli-mixed-five-complete}
+負恒等中山・零交換子・混合階数五の全 AS 通常関係像の被約閉包は、下表の十既約成分の和である。
+半単純補面を持つ三固有値型だけで最初の六成分を得る。
+$W_{\rm diag},W_{\rm opp},W_{\rm Weyl}$ はそれぞれ
+定理\ref{thm:moduli-mixed-five-even-zero-self}の第一・第三行、定理\ref{thm:moduli-mixed-five-even-weyl}の
+twist 前の通常像閉包である。$D$ は関係空間次元、$q,s$ は通常有理同型商、$\GL_4$ 商スタックの次元である。
+\[
+\begin{array}{c|c|c|c|c|c}
+\text{通常像の成分}&D&\text{一般自己同型群}&q&s&\text{唯一の全 AS 含有成分}\\\hline
+ Z_{5,\mathrm{bal}}&19&\mathbb G_m&4&3&Z_{5,\mathrm{bal}}\\
+ Z_{5,\mathrm{off}},\ Z_{5,P}&17&\mathbb G_m\times\mu_4&2&1&\text{各々自身}\\
+ W_{\rm diag}&16&\mathbb G_m^2\times\mu_2&2&0&Z_{xp}\\
+ W_{\rm opp}&16&\mathbb G_m^2&2&0&Z_{5,\mathrm{opp}}\\
+ W_{\rm Weyl}&16&\mathbb G_m^2&2&0&Z_{5,\mathrm{Weyl}}\\
+ Z_{\mathrm J,\eta}\ (\eta^4=-1)&16&\mathbb G_m\times\mu_4&1&0&\text{各々自身}
+\end{array}
+\]
+\end{theorem}
+\begin{proof}
+分類稿の \texttt{thm:scalar-minus-terminal-cover} の Jordan ブロック公式では、
+階数五の型は $(11)|(1)|(1)$、$(11)|(2)$、$(21)|(1)$、$(31)$ で尽きる。
+まず最初の型を扱う。$U$ を重複固有面、$P$ を半単純補面、第六形式を $A+B$ とする。
+$A,B\ne0$ のとき $A$ が階数一の三表は分類稿で全排除される。
+階数二では第六形式との四つの混合対合の非零個数で分ける。
+四は系\ref{cor:moduli-mixed-five-four-support-complete}により閉包が $Z_{5,\mathrm{bal}}$、
+三と二は定理\ref{thm:moduli-mixed-five-three-entry-complete}および
+命題\ref{prop:moduli-mixed-five-two-entry-confluence}により同成分に入る。一は分類稿で空である。
+零のとき自己対合 $n$ が零なら定理\ref{thm:moduli-mixed-five-even-zero-self}の三行である。
+$n\ne0$ で $Q_{pq}$ との対合 $m$ が零なら命題\ref{prop:moduli-mixed-five-even-zero-cross-confluence}が
+$Z_{5,\mathrm{bal}}$ への包含を与え、$m\ne0$ なら $W_{\rm Weyl}$ を得る。
+
+残る純支持と他の Jordan 型を比較するため、まず二つの十六次元閉包を係数条件で書く。
+$W_{\rm diag}$ は定理\ref{thm:moduli-mixed-five-xp-carrier}の表示に
+$d=-\ell/v$ を課し、平方係数 $f,h$ を任意にした飽和閉包である。
+実際、定理\ref{thm:moduli-mixed-five-even-zero-self}の第一行で
+$d=-\ell/v_0$ であり、$\xi=(1-v_0)/(1+v_0)$, $r=\xi(1+\ell)/(1-\ell)$ により
+一般の $(\ell,v_0)$ を得る。$c\ne0$, $c^2\ne1$ なので平方係数も任意に取れる。
+従って既約な全係数源の閉包が一致する。一般 $(\ell,v_0)$ で $w,p_0$ の交換と $x,q$ の交換は
+同じ Ore 成分の証明の除外式に反し、群は記載の通りである。
+
+$W_{\rm Weyl}$ は定理\ref{thm:moduli-mixed-five-even-weyl}の七係数 $(T_0,F)$ に
+$\det T_0=I$ または $-I$, $I^2=-1$ を課した飽和閉包である。
+実際、通常表の $\det H=-\kappa$, $\operatorname{tr}H=\mp I(1-\kappa)$ から
+$\det T=\pm I$ となる。行列式を固定した係数源は既約六次元、基底変更による
+六次元の冗長性から飽和像は高々十六次元である。両符号の飽和閉包は
+$x,y$ の交換に伴う $(T_0,F)\mapsto(T_0^{-1},T_0^{-1}FT_0^{-\mathsf T})$ で一致する。
+既に通常像が十六次元なので、これが全切断の飽和閉包である。
+
+$A=0$ の全係数では定理\ref{thm:moduli-mixed-five-pure-complement}が適用される。
+$r=-1$ は $Z_{5,P}$ を与え、$r\ne-1$ は $d=1$, $\ell/v_0=-1$ なので $W_{\rm diag}$ に入る。
+$B=0$ では分類稿の \texttt{thm:minus-zero-rank-five-complement-u-only} により
+混合対合は全て零で、$\Delta=1-r$ として $(\Delta^2+m^2)n=0$ である。
+$n=0$ は上の三行で平方項を零としたものである。
+$n\ne0$ なら $d=(\Delta+m)/(\Delta-m)$ は $d^2=-1$ を満たす。
+片側三角の非対角共鳴 $\xi^2=-1,-r^2$ では $\xi^2(\Delta^2+m^2)$ は $4r,4r^3$ なので起こらない。
+対角表または対向第二表の混合関係は $xw=T(w)x$, $yw=T^{-1}(w)y$ と書ける。
+$T$ の二つの非零成分の積はそれぞれ $\ell/v_0=-d$、$(\xi+1)/(\xi-1)=-d$ である。
+従って $\det T=\pm I$、$F=-\Delta Q_{pq}/(n(1-d))$ とおくと内部二式は
+$xy=F$, $yx=dF$ であり、$T(dF)T^{\mathsf T}=F$ が成り立つ。
+よって全て $W_{\rm Weyl}$ に入る。これで半単純補面の十一表を尽くした。
+
+$(11)|(2)$ は系\ref{cor:moduli-mixed-five-jordan-complement-weyl}の全係数 $T$ が
+$\det T=-I$ なので通常像全体が $W_{\rm Weyl}$ に入る。
+$(21)|(1)$ の二つの既約閉包のうち十八次元の方は
+系\ref{cor:moduli-mixed-five-jordan-collision}により $Z_{5,\mathrm{bal}}$ に入る。
+他方 $W_{xp}$ に定理\ref{thm:moduli-mixed-five-xp-carrier}の Jordan 平面への特殊化を使う。
+同証明の $s=\ell-1$, $v=-(1+sk/g)$, $M=B/(\ell-1/\ell)$ をそのまま用い、
+$G$ を $G(s)=M(1+\ell/v)$ に置き換える。$g=-(z+1)$, $k=-2$, $B=2$ なので
+$G(s)$ は $s=0$ で正則で元の $G(0)=-(z-1)/(z+1)$ を持つ。
+$d=1-G(s)/M=-\ell/v$ が恒等的に成立し、一般ファイバーは $W_{\rm diag}$ に入る。
+同証明の正則な六列は $G$ に関して多項式であるため端点は同じであり、
+$W_{xp}\subset W_{\rm diag}$ を得る。
+\path{code/verify_moduli_mixed_five_complete.py} は元の六平面でこの極限と上の行列式を検算する。
+最後の $(31)$ は定理\ref{thm:moduli-qh3-four-components}により四つの $Z_{\mathrm J,\eta}$ に尽きる。
+その一般係数で分類稿の対角自己同型は $\epsilon=1$, $(b/a)^4=1$ を満たし、表示の群となる。
+
+各通常閉包はそれぞれの定義族で実現される。表の末列は互いに異なる全 AS 成分であり、
+三つの $W$ では上記の滑らかな一般試験点によって含有成分が一意である。
+従って表のいずれの閉包も他の行の閉包に含まれず、これが全既約成分分解である。
+\end{proof}

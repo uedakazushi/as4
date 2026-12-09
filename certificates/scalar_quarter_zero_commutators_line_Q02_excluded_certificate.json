@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "scope": "Entire Q02 c0 scalar +/-i projection U=<a^2,ab,b^2,ac-bd,ad,bc> is empty for AS4.",
+  "full_kernel_dimension": 18,
+  "full_front": [
+    "v7",
+    "v14",
+    "v17"
+  ],
+  "coverage": "Zero front gives a free two-generator quotient. Every nonzero binary form has rank one or two; arbitrary GL2 is realized by P=diag(M,M^-T), hence the two primitive unit charts are exhaustive.",
+  "exact_QQ_unit_replays": [
+    {
+      "case": "rankone_aa",
+      "singular_version": "4.4.1",
+      "script_sha256": "25ce2cafa7c5fec9238cf2ca0f3d6714d74a20bae649e919f5cfd629aa6761bf",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q02_excluded/rankone_aa.sing",
+      "primitive_quartic_count": 243,
+      "unit": true,
+      "substitutions": {
+        "7": "1",
+        "14": "0",
+        "17": "0"
+      },
+      "necessary_targets": []
+    },
+    {
+      "case": "ranktwo_ab",
+      "singular_version": "4.4.1",
+      "script_sha256": "a6cc21c3d80a8575922e70a78621d7cb1d6444359d7da51563233417f50e416e",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q02_excluded/ranktwo_ab.sing",
+      "primitive_quartic_count": 211,
+      "unit": true,
+      "substitutions": {
+        "7": "0",
+        "14": "1",
+        "17": "0"
+      },
+      "necessary_targets": []
+    }
+  ],
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Q01, lowlength/empty base, independent audit and global AS4 classification remain incomplete."
+  ]
+}

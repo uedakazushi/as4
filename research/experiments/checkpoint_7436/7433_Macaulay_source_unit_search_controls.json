@@ -1,0 +1,21 @@
+{
+  "status": "PASS_EXACT_SOURCE_ROW_MACAULAY_UNIT_SEARCH_CONSTANT_LINEAR_MULTIPLIER_AND_NONUNIT_COMMON_FACTOR_CONTROLS",
+  "controls": [
+    {
+      "fixture": "constant",
+      "witness_found": true,
+      "required_multiplier_degree": 0
+    },
+    {
+      "fixture": "requires_linear_multiplier",
+      "witness_found": true,
+      "required_multiplier_degree": 1
+    },
+    {
+      "fixture": "nonunit_common_factor",
+      "witness_found": false,
+      "required_multiplier_degree": null
+    }
+  ],
+  "target_not_used_as_source": true
+}

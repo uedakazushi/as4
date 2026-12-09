@@ -1,0 +1,61 @@
+\subsection{差射影の正比率二標識における全平方自由ファイバーの Koszul 正則性と同型}
+\label{subsec:scalar-quarter-b2s-ex335-positive-koszul}
+前節の $T^3-BT+A$ が平方自由なら、記載の全 $P$ 単元位相は Koszul AS 正則四次元を与える。
+巡回符号を固定したこれらの同型類は
+\[
+ (h,\tau)\sim\bigl(-h,-1/(8\tau)\bigr)
+\]
+で尽くされ、各自己同型群は次数倍率 $\mathbb G_m$ である。
+
+\begin{proof}
+標識根は既に単根なので、平方自由性は $4B-3h^2\ne0$ に等しい。前節の二例外直線はこれに反し、
+以下 $\delta\ne0$ である。元の六対称式は四変数全てを本質的に用いるから、階数六の巡回トップ
+$\Phi$ の apolar 代数 $E$ は次数列 $(1,4,6,4,1)$ の Frobenius 代数である。
+$u^2=s^2=0$、両標識の交代収縮は階数二で根基積 $uv,st$ は非零なので、
+各標識の左右乗法はともに次数一で階数三である。
+
+$P_u=\langle u,v\rangle$, $P_s=\langle s,t\rangle$ とする。
+$u$ に対し適合基底 $e_j$ で $H_{ij}=\Phi(u,e_j,e_i,v)$ を作る。
+$s,t$ 二列の余因子により、$u$ 成分を零にした左核ベクトル $l$ を作る。
+二行 $s,t$ からは同様に右核ベクトル $r$ を作る。
+両 $v$ 成分は $H$ の同じ $s,t$ 主小行列式で、単元である。
+$H$ の $u$ 行・列の消滅と $l^tH=Hr=0$ より $H$ は階数二となる。
+\[
+ C_{ij}=\Phi(u,e_j,e_i,l),\qquad J_{ij}=\Phi(u,r,e_i,e_j)
+\]
+とすると、いずれも $s,t$ 行が零、$J$ は $u,v$ 列も零で、
+両者にただ一つの非零二次小行列式がありいずれも単元である。
+$(u,v)$ と $(s,t)$ を交換しても同じ結論が成り立つ。
+
+これらの単元性の検算では、元の全二百五十六成分に前節の $B,Y$ を入れ、
+二百五十六語に共通の $\delta$ の冪で分母を払う。
+上記の零成分・核等式は $\mathbb Q(i)[h,\tau]$ の恒等式である。
+各小行列式 $f$ の零因子が
+\[
+ U=\delta\,N\,\psi\,\tau\{4(3h^2\delta-N)-3h^2\delta\}
+\]
+に含まれることも同じ係数体で検証する。
+具体的には $f\bar f$ の各有理既約因子 $b$ について、
+$b\mid f$ のときは $b\mid U$、それ以外では $b\mid\bar f U$ を検算する。
+有理既約 $b$ はガウス有理数体への二次拡大で既約のままか共役二因子に分解する。
+従って後者の検算でも $f$ に現れる側は $U$ に含まれる。
+これは閉点の実性なしで元のガウス式そのものの単元性を与える。
+\path{code/verify_scalar_quarter_b2s_ex335_positive_koszul.py} が両標識について全成分を再生する。
+
+$uE_1=(E_1u)^\perp$ により、$H$ の左核は $(Eu:v)_1=\langle u,l\rangle$、
+$C$ の左核は $(Eu:l)_1=P_s$ となる。交換した二式と合わせて
+補題\ref{lem:scalar-Frobenius-nil-planes-hyperplanes}で全次数の四平面のコロン等式を得る。
+さらに $J$ は $E_2$ 上の汎関数であり、左核 $P_s$、右核 $P_u$ と完全な交差対合を持つ。
+交換した汎関数もあるので、補題\ref{lem:two-perfect-pencils-Koszul}で $E$ は Koszul である。
+その二次双対は元の六関係で定まり、Frobenius 自己双対解消から
+AS 正則四次元性と Hilbert 級数 $(1-s)^{-4}$ が従う。
+
+最後に節\ref{subsec:quarter-two-point-b2s-marked-reduction}の全正規化群は
+次数倍率を除き恒等と $(x,y,z,w)\mapsto(-x,y,w,z)$ だけを含む。
+後者は $v_2=-1$ の正規化を戻す際にトップを $e$ で割る。
+$L$ と $M$ は符号を伴って交換され、$h\mapsto-h$, $B\mapsto B$ となる。
+二次対合の交代性より $\Phi(uv,st)\mapsto-\Phi(uv,st)/e$。
+ゆえに $\tau\mapsto-\tau/e=-1/(8\tau)$ である。
+逆にこの作用は実際の語の基底変換である。固定点には $h=0,8\tau^2=-1$ が必要だが、
+そのとき $\psi=0$ であるから自己同型は次数倍率だけとなる。
+\end{proof}

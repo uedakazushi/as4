@@ -1,0 +1,97 @@
+\clearpage
+\section{第一平面型の釣り合い横断旗における零方向の排除}
+\label{sec:scalar-quarter-two-point-first-net-balanced-zero-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-first-net-balanced-zero-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が $b,c$ の二点で、
+平面 $a=0$ への制限が $N_1=\langle bd,cd,bc+d^2\rangle$ であるとする。
+$U\cap aV=\langle a(c-b),ad\rangle$ を満たす対象は存在しない。
+\end{theorem}
+\begin{proof}[全グラフの正規化と被覆]
+全六係数のグラフを
+\[
+ bd+ta^2+uab,\quad cd+va^2+wab,\quad bc+d^2+xa^2+yab
+ \tag{Q2Z1}
+\]
+とする。$b,c$ への同時 $za$ 加算により、係数は
+\[
+ (t,u,v,w,x,y)\mapsto(t+uz,u,v+wz,w,x+yz+z^2,y+2z)
+ \tag{Q2Z2}
+\]
+と移る。$z=-y/2$ により、全対象は
+\[
+ U(t,u,v,w,x)=\langle a(c-b),ad,bd+ta^2+uab,cd+va^2+wab,bc+d^2+xa^2\rangle
+ \tag{Q2Z3}
+\]
+で表される。平面外では $a=1,c=b=s,d=0$ だから、追加基点の条件は
+\[
+ t+us=v+ws=s^2+x=0.
+ \tag{Q2Z4}
+\]
+$\Delta=tw-uv$ と置く。$(u-w)\Delta\ne0$ の範囲を $A$ とする。
+$u=w\ne0,\Delta\ne0$ では $a$ の相対倍率により $u=w=1$ とでき、
+$t\ne v$ の範囲 $B$ を得る。
+$\Delta=0,(u,w)\ne(0,0)$ では、必要なら $b,c$ を交換して $u\ne0$ とし、
+$u=1,v=tw$ とできる。この場合、有限二点支持条件は $L=t^2+x\ne0$ となる。
+$u=w=0$ では $(t,v)\ne(0,0)$ が必要であり、交換と倍率により $t=1$ とできる。
+従って次の八範囲が全対象を覆う。
+\[
+\begin{array}{c|c|l}
+ &(t,u,v,w,x)&\text{条件}\\\hline
+ A&(t,u,v,w,x)&(u-w)\Delta\ne0\\
+ B&(t,1,v,1,x)&t\ne v\\
+ C&(t,1,tw,w,x)&Lw(w-1)\ne0\\
+ C_0&(t,1,0,0,x)&L\ne0\\
+ C_1&(t,1,t,1,x)&L\ne0\\
+ D&(1,0,v,0,x)&v(v-1)\ne0\\
+ D_0&(1,0,0,0,x)&x\in\Bbbk\\
+ D_1&(1,0,1,0,x)&x\in\Bbbk
+\end{array}\tag{Q2Z5}
+\]
+ここで倍率 $a\mapsto ha$ は $(t,u,v,w,x)\mapsto(h^2t,hu,h^2v,hw,h^2x)$、
+交換 $b\leftrightarrow c$ は $(t,u)\leftrightarrow(v,w)$ を誘導する。
+いずれも可逆な生成元変換と可逆な関係基底変換であり、核の同値を保つ。
+\end{proof}
+
+\begin{proof}[核が増大する境界を含む完全計算]
+全十一方向・五十五交代係数の巡回制約行列を $M$ とする。
+各範囲に対し多項式行列 $N$ を与え、$MN^{\mathsf T}=0$ を検証する。
+核行列の指定小行列式と、核の完全性を保証する制約小行列式は次の通りである。
+\[
+\begin{array}{c|r|r|l}
+ &\dim\ker M&\det N_*&\det M_*\\\hline
+ A&1&1&-256(u-w)\Delta^3\\
+ B&2&1&(-32+32i)v(t-v)^3\\
+ C&3&1&-8iwL^3(w-1)^2\\
+ C_0&3&1&8L^3\\
+ C_1&5&32&(-1+i)L^3/2\\
+ D&3&1&-8iv(v-1)^2\\
+ D_0&3&1&8\\
+ D_1&5&32&(-1+i)/2
+\end{array}\tag{Q2Z6}
+\]
+$B$ には第二の五十三次小行列式 $m_1=(-32+32i)t(t-v)^3$ があり、
+表の小行列式を $m_0$ とすると
+\[
+ \frac{m_1-m_0}{-32+32i}=(t-v)^4.
+ \tag{Q2Z7}
+\]
+よって $t\ne v$ の全域で核は正確に二次元である。
+他の七範囲では表の小行列式自体が非零である。
+特に $C_1,D_1$ での五次元核を別途全て計算し、一般点の三次元核で代用していない。
+
+$N$ の一般線形結合を十一方向の交代行列に戻し、
+既定の位相補正 $\operatorname{diag}(1,1,1,1,1,-i,-i,-i,-i,-i,-i)$ を施して $C$ とする。
+最初の五方向の四次 Pfaffian から作る符号付き根基ベクトルを $r_j$ とすると、
+正確な対称射影次元五に必要な式
+\[
+ H_k=\sum_{j=0}^4r_jC_{j,5+k},\qquad 0\le k<6
+ \tag{Q2Z8}
+\]
+は、八つの全核のいずれでも恒等的に零となる。
+従って全範囲で対象は存在しない。$-iI$ は係数共役による。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_first\_net\_balanced\_zero\_flag\_excluded.py}であり、
+全グラフ変換、八核、全小行列式、被覆恒等式、六式の恒等消滅を再計算する。
+独立監査と新規性調査は未了である。
+同じ旗族の非零方向、第二・第三平面型、平面交差次元一、一点支持および他の大域層は未完了である。

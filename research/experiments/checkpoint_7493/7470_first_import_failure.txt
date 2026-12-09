@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7470_virtual_point_bounded_covector_constraints.py", line 13, in <module>
+    K,T,ns,nt,values,pwords=decodepoint(path);assert(K,T)==(case['kappa'],case['tau']);assert(ns,nt)==(634,3)
+                            ^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in decodepoint
+NameError: name 'gzip' is not defined. Did you mean: 'zip'? Or did you forget to import 'gzip'?

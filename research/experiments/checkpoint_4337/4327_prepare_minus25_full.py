@@ -1,0 +1,8 @@
+from pathlib import Path
+import json,hashlib
+P='scalar_quarter_two_point_balanced_nondeg_';slug=P+'form_I_xy_one_q_minus25_complete';src=json.load(open('research_inputs/'+P+'form_I_xy_one_recovered_values_exhaustion.json'));paths={k:src[k]for k in ['split_verifier','curve_source_helper','family_input','quadric_input','necessity_proof','normalizer_proof']};paths.update(parent_n_factor_data='research_inputs/'+P+'form_I_xy_one_effective_closed_constructed_AS_open_n_factors.json',parent_closed_proof='research/proofs/'+(P+'form_I_xy_one_effective_closed_constructed_AS_open').upper()+'.tex',infinity_proof='research/proofs/'+(P+'form_I_xy_one_infinity_Koszul').upper()+'.tex',infinity_certificate='certificates/'+P+'form_I_xy_one_infinity_Koszul_certificate.json');records=[]
+for chart,fn in [('finite','work/4292_minus25_one.txt'),('boundary_one','work/4325_minus25_boundary_u7_one.txt'),('boundary_zero','work/4325_minus25_boundary_u7_zero.txt')]:
+ lines=Path(fn).read_text().splitlines();j=next(j for j,l in enumerate(lines)if'_GENERATORS='in l)+1;k=lines.index('MU3_CURVE_QQ_GEOMETRY_DONE');records.append({'chart':chart,'groebner_basis':[s.rstrip(',')for s in lines[j:k]]})
+p=Path('certificates/'+slug+'_literal.json');p.write_text(json.dumps({'records':records},indent=2)+'\n');paths['literal_data']=str(p);inp={'scope':'Allclosed t0,xy1,x³=-25: original Punit/rank6 candidate scheme8reducedKoszulASpoints, finite6 andinfinity2; fourclasses/Nak,AutGm.','pinned_paths':list(paths),**paths}
+for k,v in paths.items():inp[k+'_sha256']=hashlib.sha256(Path(v).read_bytes()).hexdigest()
+Path('research_inputs/'+slug+'.json').write_text(json.dumps(inp,ensure_ascii=False,indent=2)+'\n')

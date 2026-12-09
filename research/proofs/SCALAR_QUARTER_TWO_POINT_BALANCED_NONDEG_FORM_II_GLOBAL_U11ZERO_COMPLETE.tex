@@ -1,0 +1,116 @@
+\section{第二形式の元の零chart全体の分類}
+\label{sec:quarter-balanced-form-II-global-u11zero-complete}
+\begin{theorem}
+第二形式 $Q=b^2+bc+xa^2+yac$、$P\ne0$、$u_{11}=0$ の元の全候補を考える。
+$y\ne0$ では、(QBGd93) の八平面条件が全て必要である。
+従って節\ref{sec:quarter-balanced-form-II-conditional-plane-complete}の候補被覆は、
+元の零chart全体の被覆となる。
+
+全 $x,y$ において、この零chart内の分類対象は $x=0$ 上の既証族 $\mathcal A_y$ だけである。
+固定した巡回符号での全同型条件は $y'^3=y^3$、全次数付き自己同型群は
+$y\ne0$ で $\mathbf G_m$、$y=0$ で $\mathbf G_m\times\mu_3$ である。
+元の $u_{11}\ne0$ chartの全パラメータ被覆と、全体分類を本定理に含めない。
+\end{theorem}
+\begin{proof}
+\paragraph{三つの短い元のPfaffian恒等式。}
+まず $y\ne0$ とし、$\xi=xy,\eta=y^3$ および (QBGd92) を用いる。
+(QBGd93) の各左辺を、前節で定義した通り $H_0,\ldots,H_7$ と置く。
+これは行列式 $1/2$ の座標変換であり、この段階で平面条件は仮定していない。
+前節の全域定理により、元の全候補で
+\[
+ H_7=0
+ \tag{QBGd105}
+\]
+が既に必要である。
+
+元の降下核へ $H_7=0$ だけを代入し、$\widehat C=\eta C$、
+$\widehat P=\operatorname{Pf}(\widehat C_{S,S})$ と置く。
+$S=\{0,\ldots,5\}$ とし、$F_{ij}=\operatorname{Pf}(\widehat C_{S\cup\{i,j\}})$ と書く。
+元の行列から次の三つの多項式恒等式を有理数上で全係数確認する。
+\[
+\begin{aligned}
+ 2F_{7,8}&=-\eta\widehat P(H_1+H_4),\\
+ 2F_{7,10}&=-\eta\widehat P H_4,\\
+ 2F_{6,7}&=\eta\widehat P
+       (\xi H_1-H_2+H_3+\xi H_4-2H_5).
+\end{aligned}
+\tag{QBGd106}
+\]
+階数六候補では左辺が全て零であり、$\eta\widehat P\ne0$ だから
+$H_4=H_1=0$、$H_3=H_2+2H_5$ が従う。
+これらの式は全閉パラメータで有効であり、数値標本の恒等式ではない。
+
+\paragraph{残る四条件の非零chartを全て排除する。}
+以上の必要条件を元の核へ代入すると、独立な七座標は
+\[
+ (H_0,H_2,H_5,H_6,p,q,z),\qquad (p,q,z)=(V_8,V_9,V_{10})
+ \tag{QBGd107}
+\]
+である。$H_3=H_2+2H_5$ を代入しているので、これは元の候補を落とさない表示である。
+残る各 $H_i$、$i\in\{0,2,5,6\}$ が非零なら、最高テンソルのスカラーで $H_i=1$ と正規化できる。
+$\eta$ と $\widehat P$ の非零性は保たれる。
+
+各場合について、元の核から十二次交代行列を新たに構成し、全四百九十五個の八次Pfaffianを計算する。
+零式を除き、可逆な $\eta$ の共通冪と非零有理数倍だけを取り除いて重複を除くと、各場合で百八十一式 $G_{i,j}$ が残る。
+残る六つのcompact座標を $\mathbf a_i$、その場合の元の対称Pfaffianを $\widehat P_i$ とする。
+標数零の環 $\mathbf Q[b,t,\mathbf a_i,\xi,\eta]$ において、四つ全てで
+\[
+ (G_{i,1},\ldots,G_{i,181},b\widehat P_i-1,t\eta-1)=(1),
+ \qquad i=0,2,5,6
+ \tag{QBGd108}
+\]
+が厳密に成立する。
+全生成式を元の行列から再生してGr\"obner基底を計算し、単位基底であることを確認する。
+射影パラメータもこの有理数係数環の変数であり、$\xi$ や他のパラメータ因子は反転しない。
+
+従ってどの $H_i$ も非零にはできず、$H_0=H_2=H_5=H_6=0$ である。
+すると $H_3=H_2+2H_5=0$ でもあり、(QBGd105)--(QBGd106) と合わせて八条件が全て必要となる。
+候補がこの平面に属すると先に仮定した議論ではなく、元の全候補から導いた結論である。
+
+\paragraph{全候補被覆と成長障害の適用。}
+節\ref{sec:quarter-balanced-form-II-conditional-plane-complete}は、
+八平面条件のもとで $V_{10}\ne0$ と $V_{10}=0$ の両方を全て扱っている。
+特に正規化から落ちる場合は
+\[
+ V_{10}=0\ \Longrightarrow\ \eta=-4,\qquad(V_8:V_9)=(-3:1)
+ \tag{QBGd109}
+\]
+という実際の候補境界だけであり、その境界も任意の $\xi$ で成長障害により排除済みである。
+主たる弱候補曲面とこの境界は、全許容閉値で $\dim A_6\ge88>84$ を満たす。
+従って本定理でも、$V_{10}$ の反転、一般点だけの議論、分岐点の除外は行わない。
+
+この完全被覆により、$y\ne0$ の零chartの分類対象は
+$\xi=0,p=1,q=0,V_{10}=1$ のみとなる。
+元の座標では
+\[
+\begin{split}
+ x&=0,\\
+ u&=(0,-1,0,0,1/2,0,0,y,1,0,1,0),
+\end{split}
+\tag{QBGd110}
+\]
+すなわち全閉値でAS正則性が既証の $\mathcal A_y$ である。
+
+\paragraph{既証の $y=0$ 直線と全同型。}
+$y=0$ は節\ref{sec:quarter-balanced-form-II-x-line-complete}で既に全分類されている。
+$x\ne0$ では $P\ne0$ の階数六候補自体がなく、$x=0$ の分類対象は $\mathcal A_0$ の一同型類だけである。
+(QBGd110) の $y=0$ はこの族の元で、実際に $u_{11}=0$ を満たす。
+よって零chartのAS対象は全 $x,y$ で $\mathcal A_y$ に尽くされる。
+既証の族内の全同型・全自己同型を適用すると
+\[
+ \mathcal A_y\cong\mathcal A_{y'}\iff y'^3=y^3,\qquad
+ \operatorname{Aut}_{\rm gr}(\mathcal A_y)=
+ \begin{cases}\mathbf G_m,&y\ne0,\\
+ \mathbf G_m\times\mu_3,&y=0
+ \end{cases}
+ \tag{QBGd111}
+\]
+を得る。いずれも固定した巡回符号での結論である。
+\end{proof}
+
+永久検証器は \texttt{code/} の次のファイルである。\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\par\noindent
+\texttt{form\_II\_global\_u11zero\_complete.py}}\par
+元の核全体の降下、三つの元の多項式恒等式、四つの全域単位イデアルを再生し、
+既証の第一必要条件、平面の全候補被覆と成長障害、$y=0$ の定理への依存を明示する。
+第二形式の元の非零chartの全パラメータ被覆、全体分類、独立監査と新規性調査は未完了である。

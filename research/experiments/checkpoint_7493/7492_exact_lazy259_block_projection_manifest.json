@@ -1,0 +1,60 @@
+{
+  "schema": "as4-exact-lazy-block-projection-v1",
+  "status": "EXACT_MODULE_EQUIVALENCE_BY_TWO_KNOWN_UNIT_TRIANGULAR_BLOCK_LEMMA_WITH_FULL_ACTUAL_SOURCE_VECTOR_CERTIFICATES",
+  "sources_stored": 634,
+  "nonzero_source_count": "not_computed_after_second_projection",
+  "targets": 3,
+  "logical_ambient_rows": 259,
+  "target_rows": [
+    259,
+    259,
+    259
+  ],
+  "all_targets_zero": false,
+  "projection": {
+    "kind": "two_known_unit_triangular_source_projection",
+    "physical_base_file": "work/7437_actual_nonunit_domain_row_projection_factorized.bin.gz",
+    "physical_base_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+    "source_vectors": [
+      {
+        "file": "work/7447_actual_delta_squared_virtual_source_virtual_source.bin.gz",
+        "raw_sha256": "e5cfc4a0e5d93f30aa88e19fafc385e003058d46e013249ff353696d0aadc7d6",
+        "pivot_row": 8858374144,
+        "weights_file": "work/7443_delta_square_actual_source_weights.txt"
+      },
+      {
+        "file": "work/7487_exact_second_virtual_source.bin.gz",
+        "raw_sha256": "0a115fb2c10dfaee95a234c31d22cc966065f00004d41e88e8396b569faf3679",
+        "pivot_row": 8590983424,
+        "weights_file": "work/7484_tau_square_tau_minusfour_source_weights.txt"
+      }
+    ],
+    "lambda1": "C[r1]/B1[r1]",
+    "lambda2": "(C[r2]-lambda1*B1[r2])/B2[r2]",
+    "retained_value": "C[w]-lambda1*B1[w]-lambda2*B2[w]",
+    "delete_rows": [
+      8858374144,
+      8590983424
+    ],
+    "all_original_source_keys_retained": true,
+    "all_values_unscaled": true
+  },
+  "expression_sha256": "797688b1fe241960b18c73b7a84bf09998e9296d03a787a3619f0ad409a2ae14",
+  "expression_hash_is_not_RAW_matrix_hash": true,
+  "full_logical_child_RAW_sha256": null,
+  "full_logical_child_gzip_sha256": null,
+  "whole_second_child_stream_generated": false,
+  "whole_second_parent_byte_inverse_claimed": false,
+  "first_full_stream_manifest": "work/7462_actual_virtual_delta_squared_projection_verified_virtual_matrix.json",
+  "source_membership_certificates": [
+    "work/7451_independent_actual_virtual_source_certificate.json",
+    "work/7487_independent_second_virtual_source_certificate.json"
+  ],
+  "actual_three_target_projection_inverse_binding": "work/7491_three_actual_target_projection_inverse_binding.json",
+  "target_snapshot_file": "/tmp/as4-research/7488_actual_three_targets_second_projection_factorized.bin.gz",
+  "target_snapshot_RAW_sha256": "f681e3612233ae0271fd50991340f7c130451e4ea538c62dd1e1f042fa4b6d91",
+  "target_snapshot_compressed_sha256": "46e9f3351ec2ec983f76968a390c4d79134cd56c91fe68357a32d9dd7e4ee390",
+  "physical_base_must_not_be_deleted": true,
+  "proof": "Both B1 and B2 belong to the original physical source module. B2[r1]=0; B1[r1] and B2[r2] are known units. The2x2pivot block is lower triangular with unit determinant. The displayed projection has kernel RB1+RB2, and is injective on the quotient by that kernel. Because the kernel lies in the source module, target membership is equivalent before and after projection over any commutative ring. The3actual target columns were independently updated and completely byte-inverted. Other source values are exact symbolic definitions, not a materialized or hashed whole child.",
+  "scope": "Exact lazy R-module presentation only. Formal AS claims788; full classification and global target membership remain OPEN."
+}

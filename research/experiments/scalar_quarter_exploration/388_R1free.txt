@@ -1,0 +1,95 @@
+MODEL R1_free_bchart_full
+UNIT_KERNEL_REDUCTION 46 RESIDUAL 38 9
+KERNEL 1
+FREE_MINOR -1
+NORMALIZED_DENOM 1
+PRIMITIVE_KMINOR 1
+RECT_UNIT_PIVOTS 46 REMAINDER 210 9
+ORDERED_REMAINDER 8
+DETERMINANT_DONE
+M_MINOR -(h*t - k*v + x)*(-h**2*t*y + h**2*u*x + h*k*v*y - h*k*w*x + h*t*w - h*u*v + k**2*t*w - k**2*u*v - k*t*y + k*u*x)**2/32768
+H_NONZERO []
+MODEL R1_free_bchart_A
+UNIT_KERNEL_REDUCTION 46 RESIDUAL 38 9
+KERNEL 3
+FREE_MINOR -(-h*k*r + h*p + k**2*p)*(-h**2*k*r + h**2*p + 2*h*k**2*p - k**3*q + k**2*r - k*p)
+MODEL R1_free_bchart_A
+UNIT_KERNEL_REDUCTION 46 RESIDUAL 38 9
+KERNEL 3
+RECT_UNIT_PIVOTS 46 REMAINDER 210 9
+FREE_MINOR -8*(h**2*p - h*k*q + k*p)*(-h**2*r + h*q + k**2*q - k*r)
+NORMALIZED_DENOM 4*(h**2*p - h*k*q + k*p)*(-h**2*r + h*q + k**2*q - k*r)
+PRIMITIVE_KMINOR -16*(h**2*p - h*k*q + k*p)*(-h**2*r + h*q + k**2*q - k*r)
+RECT_UNIT_PIVOTS 46 REMAINDER 210 9
+ORDERED_REMAINDER 6
+DETERMINANT_DONE
+M_MINOR h**2*(h**2*p - h*k*q + k*p)*(-h**2*r + h*q + k**2*q - k*r)/65536
+H_NONZERO []
+MODEL R1_free_bchart_B
+UNIT_KERNEL_REDUCTION 46 RESIDUAL 28 9
+KERNEL 3
+RECT_UNIT_PIVOTS 46 REMAINDER 210 9
+FREE_MINOR -8*I*(-h*k*r + h*p + k**2*p)**2
+NORMALIZED_DENOM 4*(-h*k*r + h*p + k**2*p)
+PRIMITIVE_KMINOR -32*(-h*k*r + h*p + k**2*p)**2
+RECT_UNIT_PIVOTS 46 REMAINDER 210 9
+ORDERED_REMAINDER 6
+DETERMINANT_DONE
+M_MINOR -p*(-h*k*r + h*p + k**2*p)**2/32768
+H_NONZERO []
+MODEL R1_free_cchart_full
+UNIT_KERNEL_REDUCTION 50 RESIDUAL 20 5
+KERNEL 1
+RECT_UNIT_PIVOTS 50 REMAINDER 206 5
+FREE_MINOR 2
+NORMALIZED_DENOM 4
+PRIMITIVE_KMINOR 4
+RECT_UNIT_PIVOTS 50 REMAINDER 206 5
+ORDERED_REMAINDER 4
+REMAINDER_ENTRY_SIZES [(2, 3), (0, 0), (2, 2), (0, 0), (2, 3), (0, 0), (2, 2), (0, 0), (2, 2), (2, 2), (0, 0), (2, 2), (2, 2), (2, 2), (0, 0), (2, 2)]
+LEIBNIZ_DONE 21
+DETERMINANT_DONE
+M_MINOR -(-k**2*t*y + k**2*u*x + k*v*y - k*w*x + t*w - u*v)**2/16384
+H_NONZERO []
+MODEL R1_free_cchart_A
+UNIT_KERNEL_REDUCTION 50 RESIDUAL 8 5
+KERNEL 3
+RECT_UNIT_PIVOTS 50 REMAINDER 206 5
+FREE_MINOR (k*p - q)**2*(-k**2*r + q)
+NORMALIZED_DENOM 4*(k*p - q)*(-k**2*r + q)
+PRIMITIVE_KMINOR -64*(k*p - q)**2*(-k**2*r + q)
+RECT_UNIT_PIVOTS 50 REMAINDER 206 5
+ORDERED_REMAINDER 2
+REMAINDER_ENTRY_SIZES [(2, 3), (0, 0), (2, 2), (2, 2)]
+LEIBNIZ_DONE 4
+DETERMINANT_DONE
+M_MINOR (k*p - q)*(-k**2*r + q)/32768
+H_NONZERO []
+MODEL R1_free_cchart_B
+UNIT_KERNEL_REDUCTION 50 RESIDUAL 12 5
+KERNEL 3
+RECT_UNIT_PIVOTS 50 REMAINDER 206 5
+FREE_MINOR (-k*r + p)**2*(-k**2*r + q)
+NORMALIZED_DENOM 8*(-k*r + p)*(-k**2*r + q)
+PRIMITIVE_KMINOR -64*(-k*r + p)**2*(-k**2*r + q)
+RECT_UNIT_PIVOTS 50 REMAINDER 206 5
+ORDERED_REMAINDER 2
+REMAINDER_ENTRY_SIZES [(0, 0), (2, 3), (2, 2), (4, 4)]
+LEIBNIZ_DONE 4
+DETERMINANT_DONE
+M_MINOR -(-k*r + p)*(-k**2*r + q)/32768
+H_NONZERO []
+MODEL R1_free_cd
+UNIT_KERNEL_REDUCTION 48 RESIDUAL 16 7
+KERNEL 3
+RECT_UNIT_PIVOTS 48 REMAINDER 208 7
+FREE_MINOR 8*I*(t*w - u*v)*(-t*y + u*x)
+NORMALIZED_DENOM 4*(t*w - u*v)*(-t*y + u*x)
+PRIMITIVE_KMINOR -32*(t*w - u*v)*(-t*y + u*x)
+RECT_UNIT_PIVOTS 48 REMAINDER 208 7
+ORDERED_REMAINDER 4
+REMAINDER_ENTRY_SIZES [(1, 1), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (1, 1)]
+LEIBNIZ_DONE 4
+DETERMINANT_DONE
+M_MINOR (t*w - u*v)*(-t*y + u*x)/32768
+H_NONZERO []

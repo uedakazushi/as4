@@ -1,0 +1,58 @@
+{
+  "param": [
+    "hh*tt",
+    "0",
+    "I*g*tt + hh - 2*I*k",
+    "e*tt",
+    "g*tt*(-1 + I) - 2*I*k",
+    "0",
+    "f*tt",
+    "g",
+    "e",
+    "f",
+    "-k - I*(-g*tt + hh)/2",
+    "k"
+  ],
+  "upper_shear": [
+    "0",
+    "0",
+    "-g*tt*(1 - I) + hh - 2*I*k",
+    "0",
+    "I*(g*tt - 2*k)",
+    "0",
+    "0",
+    "g",
+    "e",
+    "f",
+    "I*(g*tt*(1 - I) - hh + 2*I*k)/2",
+    "-(g*tt - 2*k)/2"
+  ],
+  "lower_shear": [
+    "0",
+    "0",
+    "2*I*r",
+    "0",
+    "-2*I*k",
+    "0",
+    "0",
+    "I*(2*bb*k + 2*bb*r - I*g)",
+    "e",
+    "f",
+    "r",
+    "k"
+  ],
+  "diagonal": [
+    "0",
+    "0",
+    "2*I*alpha*eta*gamma*lc*ld*r",
+    "0",
+    "-2*I*alpha*eta*gamma*k*lc*ld",
+    "0",
+    "0",
+    "eta*g*gamma**2*lc*ld",
+    "e*eta*gamma*lc**2*ld",
+    "eta*f*gamma*lc*ld**2",
+    "alpha*eta*gamma*lc*ld*r",
+    "alpha*eta*gamma*k*lc*ld"
+  ]
+}

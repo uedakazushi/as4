@@ -1,0 +1,100 @@
+\subsection{一交換子の非水平束で混合対称方向間のブロックが零の場合}
+\label{subsec:minus-star-graph-zero-block}
+三重固有空間を $L$、単根の線を $kt$ とする。対称射影を
+$(t\mathbin\odot L)\oplus D$、$D=\langle Q_0,Q_1+t^2\rangle$ と書き、
+$Q_0,Q_1\in\operatorname{Sym}^2 L$ は独立とする。対称トップの
+$(t\mathbin\odot L)$ 同士のブロックを $A_0$ とする。この分解は二つの固有空間から定まり、
+$A_0=0$ は生成元の選択によらない。
+\begin{theorem}\label{thm:minus-star-graph-zero-block}
+この非水平束で $A_0=0$ の全対象は、独立な二元二次形式
+\[
+ Q_0=A x^2+2Bxy+C y^2,\qquad Q_1=D_1x^2+2Exy+F y^2
+\]
+に対する次の表示で尽きる。対称テンソルとしての $2xy$ は $xy+yx$ を表す。
+\[
+ [x,y]=0,\quad [y,z]=Q_0,\quad [z,x]=Q_1+t^2,\quad
+ \{t,x\}=\{t,y\}=0,\quad
+ \{z,t\}=(\partial_yQ_0-\partial_xQ_1)t.
+ \tag{GB}
+\]
+全ての独立対で所定の Koszul AS 正則性を持つ。
+\end{theorem}
+\begin{proof}
+第\ref{subsec:scalar-minus-one-odd-star-square-pencil}節の奇トップと同じ規格化を用い、
+三つの混合対称方向、二つの束方向に関する対称行列を
+$\left(\begin{smallmatrix}0&V\\ V^{\mathsf T}&J\end{smallmatrix}\right)$,
+$J=\left(\begin{smallmatrix}m&n\\n&o\end{smallmatrix}\right)$ と書く。
+交代側を水平三方向と $L\wedge t$ に分け、その曲率行列の三ブロックを
+$H,F_0,G$ とする。混合対称方向と水平交代方向の混合行列は $-I$、
+他の対称・交代間のブロックは零である。従って可逆な六方向のブロックとその逆は
+\[
+ \begin{pmatrix}0&-I\\-I&H\end{pmatrix},\qquad
+ \begin{pmatrix}-H&-I\\-I&0\end{pmatrix}.
+\]
+全階数六は残余の三式
+$G=0$, $V^{\mathsf T}F_0=0$, $J=-V^{\mathsf T}HV$ と同値である。
+最後の二つの対称行の独立性は、最後の等式により $V$ の列の独立性を要する。
+$V$ の列を $x,y$ に取り、第三軸を $z$ とする。この規格化では $t$ のスカラーと
+束の第一生成元の倍率を使える。具体的には $L$ の変換 $g$ が二列を $x,y$ に送った後、
+$t$ の倍率 $s$ を $s^2=\det g$ に取れば $t^2$ に対する第二列が $y$ になり、
+第一列の倍率を $Q_0$ に吸収できる。
+
+$G=-nQ_0-oQ_1$ なので二形式の独立性から $n=o=0$。
+曲率式は対称係数 $S_{ij,kl}$ を用いて
+$K_{ij,kl}=S_{il,jk}-S_{ik,jl}$ である。
+$Q_0,Q_1$ の第三列を $(X,Y,Z),(U,V_1,W)$ とし、左上二次を定理の六係数とすると
+\[
+ F_0=\begin{pmatrix}U&V_1&W\\-X&-Y&-Z\\B-D_1&C-E&Y-U\end{pmatrix},
+ \qquad H=-m\operatorname{adj}Q_0 .
+\]
+$V^{\mathsf T}F_0=0$ は両形式の第三列の消滅を意味する。
+すると $\operatorname{adj}Q_0$ は第三対角だけに支持され、残る Schur 条件は $m=0$ となる。
+逆に任意の独立二元対で三式は成立し、対称射影の階数は五である。
+元の平坦化の最初の五列と第三の水平交代列は、符号を除いてちょうど (GB) の六関係を与える。
+ここでは $[x,t]=2xt$, $[y,t]=2yt$ を用いた。これらの曲率と全十一列は
+\path{code/verify_scalar_minus_one_odd_star_graph_zero_block.py} で検算できる。
+
+存在を全係数で確かめる。$B_0=k[x,y][t;\tau]$, $\tau(x,y)=(-x,-y)$ とする。
+$\sigma(x,y,t)=(x,y,-t)$ とし、$g=Q_1+t^2$, $h=-Q_0$, $f=\partial_yQ_0-\partial_xQ_1$ とおく。
+$\delta(x,y,t)=(g,h,ft)$ は次数一の左 $\sigma$ 導分になる。実際 $g,h$ は $B_0$ の中心にあり、
+$\delta(tx+xt)=-tg+ftx+xft+gt=0$、$ty+yt$ にも同じ式が成り立つ。
+$\delta([x,y])=0$ も従う。従って (GB) は $B_0[z;\sigma,\delta]$ そのものである。
+これは次数一・次数付き自己同型による反復 Ore 拡大なので次元四の AS 正則代数である
+（\cite[第3節冒頭]{SG}）。整列語 $x^iy^jt^kz^l$ が基底で、二次 PBW より Koszul、級数は $(1-u)^{-4}$。
+上で構成した巡回四テンソルの二次縮約はちょうど六関係であり、
+四次 Koszul 双対の双対空間が一次元なのでその非零生成元である。
+従って中山は $-I$、奇トップは指定の星型を持ち、関係に含まれる純交換子は $k(x\otimes y-y\otimes x)$ である。
+\end{proof}
+
+\begin{proposition}\label{prop:minus-star-graph-zero-block-group}
+二つの (GB) が同型であるための必要十分条件は、$p,b,e,s\ne0$, $r\in k$ があり、
+$P(x)=px+ry,P(y)=by$, $s^2=pe$ として
+\[
+ be Q'_0=P(Q_0),\qquad pe Q'_1=P(Q_1)+erQ'_0
+ \tag{GI}
+\]
+となることである。全同型はこのデータと $w\in kx+ky$ による
+$(x,y,z,t)\mapsto(Px,Py,ez+w,st)$ である。
+\end{proposition}
+\begin{proof}
+奇トップの三重・単根固有空間は内在的であり、一意の純交換子が $U=\langle x,y\rangle$ を定める。
+従って $z\mapsto ez+w$。$[y,z]$ は $U^2$ に等しく、$[x,z]$ は非零の $t^2$ 成分を持つ。
+PBW 基底で両者を比較すると $y$ の像の $x$ 係数は零である。
+二つの交換子の比較で (GI) を得る。逆に (GI) の二式を微分し、連鎖律を用いれば
+$P(\partial_yQ_0-\partial_xQ_1)=e(\partial_yQ'_0-\partial_xQ'_1)$ となるので六関係は全て保存される。
+写像は生成空間で可逆であり、級数も同じなので同型である。
+\end{proof}
+
+自己同型群は同じ二形式を (GI) の両側に置いて得られる。
+その単冪元は $p=b=e=s=1$ の場合ちょうどで、データを $(r,u)$, $u\in U$ と書く。
+$r=0$ は常に許され、$r\ne0$ を許すのは
+$Q_0=C y^2$, $Q_1=-Cxy+F y^2$, $C\ne0$ の場合だけで、その場合は任意の $r$ が許される。
+実際 $Q_0(x+ry,y)=Q_0$ から $A=B=0$、
+$Q_1(x+ry,y)+rQ_0=Q_1$ から $D_1=0,2E=-C$ を得る。
+$P_r(x)=x+ry,P_r(y)=y$ と書く。二単冪元 $(r,u),(r',u')$ が共役であるための必要十分条件は、
+自己比較の (GI) を満たす $P,e,s$ と $w\in U$ が存在して
+\[
+ b r=p r',\qquad e u'=P u-(P_{r'}-I)w
+\]
+となることである。実際これは二つのブロック行列の積を両順序で比較した式である。
+$r'=r,u'=u$ とおけば中央化群の全要素を与える。

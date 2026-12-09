@@ -1,0 +1,49 @@
+{
+  "status": "PASS_EXACT_CONSTRUCTED_SEEDS",
+  "normalization": "3v1+2v8=1",
+  "scope": "Two complete closed T7 AS4 classes; all original seed Pfaffians and GL equivalence checked by companion full verifier",
+  "seeds": [
+    {
+      "case": "eta_positive",
+      "t": "sqrt(7)",
+      "eta": "3*sqrt(7)",
+      "r": "sqrt(6)*I/6",
+      "Z": "1/4 - sqrt(6)*I/6",
+      "v": [
+        "-sqrt(7)/4 + sqrt(42)*I/12",
+        "1/4 - sqrt(6)*I/24",
+        "0",
+        "-1/4 - 5*sqrt(6)*I/24",
+        "sqrt(6)*I/24",
+        "0",
+        "-1/8 - sqrt(6)*I/16",
+        "sqrt(7)/8 - sqrt(42)*I/24",
+        "1/8 + sqrt(6)*I/16",
+        "-sqrt(7)/4",
+        "-sqrt(7)/4 - sqrt(42)*I/12",
+        "1/4 - sqrt(6)*I/6"
+      ]
+    },
+    {
+      "case": "eta_negative",
+      "t": "sqrt(7)",
+      "eta": "-3*sqrt(7)",
+      "r": "sqrt(3)*I/5",
+      "Z": "-9/20 - sqrt(3)*I/5",
+      "v": [
+        "2*sqrt(7)/5 + sqrt(21)*I/10",
+        "1/4 - sqrt(3)*I/20",
+        "-sqrt(7)/10",
+        "9/20 - sqrt(3)*I/4",
+        "sqrt(3)*I/20",
+        "sqrt(7)/10",
+        "-1/8 - 3*sqrt(3)*I/40",
+        "-sqrt(7)/10 - sqrt(21)*I/20",
+        "1/8 + 3*sqrt(3)*I/40",
+        "-3*sqrt(7)/20",
+        "2*sqrt(7)/5 - sqrt(21)*I/10",
+        "-9/20 - sqrt(3)*I/5"
+      ]
+    }
+  ]
+}

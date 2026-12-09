@@ -1,0 +1,116 @@
+\section{二重根主曲線の零パラメータ射影の完全分類}
+\label{sec:quarter-unbalanced-double-curve-zero}
+\begin{theorem}
+スカラー中山 $\pm iI$、実交換子次元零、対称射影
+\[
+ U=\langle bc,bd,a^2,ac-b^2,ad,c^2+d^2+ac\rangle
+ \tag{QUZ1}
+\]
+の全 $\mathrm{GL}_4$ 軌道には、各中山符号につき一つのAS四次元正則同型類がある。
+全次数付き自己同型群はスカラー倍 $\mathbb G_m$ である。
+これは主曲線 $Q=c^2+d^2+t ab+ac$ の $t=0$ の全分類であり、非零パラメータの結論ではない。
+
+正符号の代表は、対称極化の六列
+$\mathbf q=(bc,bd,a^2,ac-b^2,ad,c^2+d^2+ac)$ と
+$\mathbf k=(a\wedge b,a\wedge c,a\wedge d,b\wedge c,b\wedge d,c\wedge d)$ を使い、
+\[
+ r_j=\widehat q_j+\frac i4\sum_{\ell=1}^6M_{\ell j}k_\ell,
+ \qquad
+ M=\begin{pmatrix}
+ 2&0&-6&4&0&2\\
+ 1&1&0&1&3&1\\
+ -3&1&6&-7&1&-1\\
+ -3&-1&0&-3&-3&-3\\
+ 3&-3&-6&7&-3&1\\
+ -2&0&0&-2&0&2
+ \end{pmatrix}
+ \tag{QUZ2}
+\]
+で明示される。
+\end{theorem}
+\begin{proof}[全候補の四枝と全軌道]
+元の完全巡回核は十二次元であり、自由行は
+$0,1,3,4,5,7,9,11,12,13,15,22$ である。
+元の全Pfaffianと $hP-1$ に $v_{11}=0$ を加えた有理係数イデアルは単位なので、
+トップの倍率で $v_{11}=1$ とできる。
+この開チャートにおいて、元の全式と全標的の厳密有理係数還元から
+\[
+\begin{gathered}
+ p=v_3,\quad s=v_4,\quad p^2=s^2=9,\\
+ v_0=-24,\quad v_1=-p,\quad v_2=\frac43ps,\quad
+ v_5=v_7=-\frac13ps,\quad v_6=9,\\
+ v_8=-\frac53ps,\quad v_9=0,\quad v_{10}=3
+\end{gathered}\tag{QUZ3}
+\]
+という全必要条件を得る。
+
+全射影アトラスから、(QUZ1)の全正規化群は
+\[
+ g=A\operatorname{diag}(1,r,1,\varepsilon),\qquad
+ r^2=\varepsilon^2=1.
+ \tag{QUZ4}
+\]
+完全核の全係数で検査すると、規格化した二座標 $(p,s)$ は
+$(\varepsilon r p,\varepsilon s)$ へ移る。
+これは全四枝への忠実な推移作用なので、$p=s=3$ の代表だけを扱えばよい。
+その元の交代行列の階数六と対称ブロックの可逆性を確認し、
+関係グラフの上六行が恒等行列、下六行が $M/4$ となることを全係数で検査した。
+これで(QUZ2)が実際の候補であることも確認される。
+\end{proof}
+\begin{proof}[九イデアルのKoszul濾過]
+元の二次双対 $E=A^!$ の厳密次数は $1,4,6,4,1,0$ であり、
+元の四次テンソルの外平坦化階数四・中間階数六から有限Frobeniusである。
+$E_1$ の生成元を $\alpha,\beta,\gamma,\delta$ とし、
+\[
+ u_\pm=\gamma\pm i\delta,\qquad h=\alpha+\beta,\qquad
+ g=\alpha+\frac13\beta-\frac i3\delta,\qquad
+ h_0=\alpha+\frac13\beta
+ \tag{QUZ5}
+\]
+と置く。以下を一次生成左イデアルとする：
+\[
+\begin{gathered}
+ L_\pm=(u_\pm),\quad C_0=(\gamma,\delta),\quad
+ P_1=(h,u_-),\quad P_0=(g,u_-),\quad P_2=(h,u_+),\\
+ H_1=(h,\gamma,\delta),\quad H_0=(h_0,\gamma,\delta),\quad
+ \mathfrak m=E_{\ge1}.
+\end{gathered}\tag{QUZ6}
+\]
+次の表は各行で $I=J+Ex$ と左コロン $(J:x)$ の完全な等式を与える。
+\[
+\begin{array}{c|c|c|c}
+ I&J&x&(J:x)\\\hline
+ L_\pm&0&u_\pm&L_\pm\\
+ C_0&L_+&\gamma&P_1\\
+ P_1&L_-&h&P_0\\
+ P_0&L_-&g&P_2\\
+ P_2&L_+&h&C_0\\
+ H_1&C_0&h&H_0\\
+ H_0&P_0&h_0&H_1\\
+ \mathfrak m&H_0&\alpha&\mathfrak m
+\end{array}\tag{QUZ7}
+\]
+元の四次テンソルの全収縮から積を復元し、全行の全包含と全次元を次数零から四で検査した。
+探索とは別の算術実装でも全九イデアルのコロンを再生し、
+全ピボットのノルムが非零定数であることを確認した。
+従って有限体標本ではなく元の有理複素数上の全等式である。
+各 $J$ の生成一次部分空間は $I$ より一次元小さいので、
+Koszul濾過補題により $E$ はKoszulである。
+有限Frobenius性と二次双対性により、$A$ はKoszul AS正則、大域次元四、
+Hilbert級数 $(1-t)^{-4}$ となる。
+\end{proof}
+\begin{proof}[全自己同型と異型間の区別]
+正則代表が存在するので、(QUZ3)の全四枝は一つの同型類に尽くされる。
+トップの直線を保つ(QUZ4)の元は、$p,s\ne0$ より $r=\varepsilon=1$ に限られる。
+従って全次数付き自己同型はスカラー倍だけである。
+負符号は係数共役によって同様であり、正負のスカラー中山は異なるので両対象は同型ではない。
+前の全射影アトラスにより、この射影と二つの主固定射影は互いに移らない。
+従って各符号について、既分類の主零補正型・主ab補正型・本節の曲線零点型は
+相互に非同型の三対象である。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_two\_point\_unbalanced\_double\_curve\_zero\_complete.py}。
+\par\noindent
+次節で四境界射影を全排除し、非零 $t$ の主曲線は
+節\ref{sec:quarter-unbalanced-double-curve-complete}で全分類する。
+他配置・階数低下束・他基点層、全体分類と独立監査は未完了である。

@@ -1,0 +1,20 @@
+{
+  "status": "PASS_FULL_ACTUAL_RAW_BYTE_AND_NN_PREVIEW_MATCH_PRODUCER_NN_ONLY_FALSE_OPTIMIZATION_AND_NONCANONICAL_INPUT_REJECTED",
+  "cases": [
+    {
+      "label": "decreases_NN_and_bytes",
+      "accepted": 1,
+      "predicted_all_RAW_bytes_equal_actual_full_producer": true,
+      "predicted_NN_equal_actual": true
+    },
+    {
+      "label": "NN_decrease_RAW_increase",
+      "accepted": 0,
+      "predicted_all_RAW_bytes_equal_actual_full_producer": true,
+      "predicted_NN_equal_actual": true
+    }
+  ],
+  "NN_only_acceptance_with_actual_RAW_growth_reproduced": true,
+  "noncanonical_rational_text_with_fresh_input_and_ops_hash_rejected": true,
+  "unknown_polynomial_coefficient_inversion_used": false
+}

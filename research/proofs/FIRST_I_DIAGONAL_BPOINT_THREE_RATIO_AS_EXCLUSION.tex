@@ -1,0 +1,117 @@
+\section{元ASの二冪零元の可換性と、親境界の三比率を全閉排除する}
+\label{sec:first-I-diagonal-Bpoint-three-ratio-AS-exclusion}
+
+ここで冪零元は対象ASの二次双対$E$の次数一元を指し、積も$E$で取る。
+元の主Pfaffian可逆ASでは、二つの冪零元の対合は既に全閉で階数二と分かっている。
+この事実と元親行の短い恒等式を合わせると、親射影境界の一点を三比率で排除できる。
+特に元ASの二冪零元が可換になる可能性が除かれる。
+
+\subsection{元の親行と実際の二つの対合係数}
+\[
+ n\ne-1,0,1,3,\qquad u(u^2-1)(u^2+1)\ne0,
+ \qquad t=u+u^{-1}
+ \tag{BR1}
+\]
+とする。二冪零元を
+\[
+ v=b-u^{-1}c,\qquad z=b-uc
+\]
+と書く。親射影平面の境界点$[A:C:D]=[0:1:0]$は$e=c$である。
+$\kappa=ik$として、元十二位相$\theta$への親条件を
+\[
+              M_B(k)\theta=(M_{B,0}+kM_{B,1})\theta=0
+ \tag{BR2}
+\]
+と書く。これは既存の元行列の親座標$C$の係数を取り出したものであり、
+親条件の$e$に関する斉次一次性によって境界点の元行列に等しい。
+
+対合を計算する正則な双対枠には$(v,z,d,a)$を使う。
+この行列式は$u-u^{-1}$であり、$c$を独立な枠ベクトルとして使ってはいない。
+元のテンソルそのものから十二位相に対する線形汎関数
+\[
+       \beta_+(\theta)=w(v,d,v,a),\qquad
+       \beta_-(\theta)=w(z,d,z,a)
+ \tag{BR3}
+\]
+を構成した。
+元$C$枠と実生成元変換の全係数を用いた計算であり、閉係数点の実性は仮定しない。
+
+実際の行ベクトル$\lambda$について次を厳密に確認した。
+\[
+\begin{array}{c|c|c}
+ k&\text{元行恒等式}&\text{全最終重み分母の因子}\\\hline
+ 0&\beta_+=\lambda_{0,+}M_B(0),\quad
+    \beta_-=\lambda_{0,-}M_B(0)&u,\ u^2+1\\
+ 1&\beta_+=\lambda_{1,+}M_B(1)&u\\
+ -1&\beta_-=\lambda_{-1,-}M_B(-1)&\text{なし}
+\end{array}
+ \tag{BR4}
+\]
+全四十八個の元位相係数を独立に再乗算した。
+これら全ての分母は(BR1)の基底単元であるため、
+追加の階数開や係数の一般性を要求しない。
+有限体は独立な小さい係数系を選ぶためにだけ使い、恒等式は標数零で確認した。
+
+さらに$k=1$では、前節の全閉六列源を代入した
+\[
+                  \bigl(w(v,e_i,v,e_j)\bigr)_{i,j}
+ \tag{BR5}
+\]
+の線形係数九十六個が、全て恒等的に零であることも直接確認した。
+この確認に元二次式や八次Pfaffian条件は要らない。
+
+\begin{theorem}\label{thm:first-I-diagonal-Bpoint-three-ratio-AS-exclusion}
+(BR1)上の元主Pfaffian可逆対象ASには、親が$[0:1:0]$で
+内在比率が$0,+i,-i$となる点は、いずれの閉係数にも存在しない。
+また、この対象域の元ASにおいて二冪零元$v,z$は可換でない。
+逆スカラー中山符号にも同じ結論が成立する。
+\end{theorem}
+
+\begin{proof}
+反対称対合$B_v(x,y)=\lambda(vxvy)$を用いる。
+既証の全閉正規冪零排除定理により、元主Pf単元ASでは$B_v,B_z$は共に階数二である。
+この結論は元三一次式や構成族への包含を仮定していない。
+
+親が$c$で、$\kappa\in\{0,+i,-i\}$なら
+\[
+ vc=qcv,\qquad q=\frac{1+\kappa}{1-\kappa}\in\{1,i,-i\}.
+\]
+$z=v+(u^{-1}-u)c$と$v^2=z^2=0$から
+\[
+                    vz=qzv,
+ \tag{BR6}
+\]
+となる。$q$は非零である。
+従って$vzv=qzv^2=0$、$zvz=q^{-1}vz^2=0$であり、
+$v,z$はそれぞれ他方の冪零対合のradicalにも属する。
+二対合の階数が二であるため、そのradicalは正確に$\langle v,z\rangle$である。
+正則な基底$(v,z,d,a)$の残り二方向に対する対合は非退化なので、
+$\beta_+,\beta_-$は共に非零でなければならない。
+しかし元親条件(BR2)と(BR4)は、各比率で少なくとも一方の$\beta$を零にする。
+この矛盾によって三比率のASを全閉で排除する。
+
+もし元ASで$vz=zv$なら、$v,z$は互いの対合のradicalに入る。
+従ってその内在的親平面は$\langle v,z\rangle=\langle b,c\rangle$である。
+主Pf単元の対称積微分の核は$kv$だから、$vz+zv$は零でない。
+よって内在比率は零で、親射影点は$[0:1:0]$となり、既に排除した場合に当たる。
+これで二冪零元の非可換性が従う。
+
+係数の形式的Gaussian共役により、逆スカラー中山符号にも同じ恒等式を得る。
+比率集合$\{0,+i,-i\}$はこの共役で保たれる。
+これは多項式係数の恒等式の移送であり、閉点の座標が実数であるという仮定ではない。
+\end{proof}
+
+\subsection{親chartのAS被覆への接続}
+正$i$比率では、$D=0,A\ne0$の親は既証の実生成元変換
+$J:a\leftrightarrow d,\ b\leftrightarrow c$により$D'\ne0$へ移る。
+残る$[0:1:0]$は上でAS排除したので、
+この比率の元ASは、実際の生成元変換を許せば$D=1$親chartで全て扱える。
+次数付き同型とtwist同値を混同していない。
+
+固定証明書は
+\path{certificates/first_I_diagonal_Bpoint_three_ratios_all_closed_AS_exclusion_and_two_nil_noncommutativity.json.gz}、
+検証器は
+\path{code/verify_first_I_diagonal_Bpoint_three_ratio_AS_exclusion.py}である。
+大きなPf所属計算の追加分母をAS仮定に持ち込まず、実元行の恒等式と既証対合階数を用いる。
+境界点の他比率、元三一次式必要性、六・七源への元Q/Pf/AS条件、
+$n=0,1$の元網羅接合、構成外主Pf零・他形式と全AS4は引き続き未完である。

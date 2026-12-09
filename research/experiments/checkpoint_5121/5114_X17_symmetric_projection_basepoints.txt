@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/5114_X17_symmetric_projection_basepoints.py", line 11, in <module>
+    F=IteratedQuadraticAlgebra(A,ae(data['eta_square']))
+                                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/5114_X17_symmetric_projection_basepoints.py", line 10, in ae
+    def ae(v):return A(A.K.poly(v))
+                       ^^^^^^^^^^^
+  File "/workspace/as4/code/exact_gaussian_number_field.py", line 18, in poly
+    def poly(self,v):return sum((c*tt**(j%self.m)*ii**(j//self.m) for j,c in enumerate(v) if c),Z)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_gaussian_number_field.py", line 18, in <genexpr>
+    def poly(self,v):return sum((c*tt**(j%self.m)*ii**(j//self.m) for j,c in enumerate(v) if c),Z)
+                                 ~^~~~~~~~~~~~~~~
+TypeError: can't multiply sequence by non-int of type 'flint.types.fmpq_mpoly.fmpq_mpoly'

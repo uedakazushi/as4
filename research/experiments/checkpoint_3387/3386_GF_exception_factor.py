@@ -1,0 +1,4 @@
+from pathlib import Path
+import json,sympy as s
+from flint import nmod_poly
+p=998244353;x=s.Symbol('ell');t=Path('work/3379_GF_raw_target_module.txt').read_text();line=next(l for l in t.splitlines()if l.startswith('TAIL_DETERMINANT '));expr=s.sympify(line.split(' ',1)[1].replace('^','**'),locals={'ell':x});poly=s.Poly(expr,x,domain=s.ZZ);a=nmod_poly([int(poly.nth(k))for k in range(poly.degree()+1)],p);X=nmod_poly([0,1],p);proposal=-(X**5)*(X+1)**6*(2*X-1)*pow(2,-1,p);assert a==proposal;Path('work/3386_GF_exception_factor.json').write_text(json.dumps({'status':'EXACT_GF_TAIL_MODULE_DETERMINANT_FACTOR_NOT_QQ_PROOF','prime':p,'factorization':'-lambda^5*(lambda+1)^6*(2lambda-1)/2','only_extra_parameter_zero_on_lambda_pm_one_open':'lambda=1/2','QQ_coefficient_lift_still_unproved':True},indent=2)+'\n');print('GF_EXTRA_FACTOR_EXACT_2LAMBDA_MINUS_ONE')

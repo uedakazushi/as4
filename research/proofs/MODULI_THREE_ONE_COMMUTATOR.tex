@@ -1,0 +1,57 @@
+\subsection{位数三の標識と CY 一交換子層}
+\begin{proposition}\label{prop:moduli-three-one-commutator-exclusion}
+真の中山 $\nu$ が位数三で射影自己同型群が有限な標準 $14641$ 型代数 $A$ では、
+CY 代数 $B=A^{\nu^2}$ の交換子次元は一と異なる。
+\end{proposition}
+\begin{proof}
+$g=\nu$ は $B$ の四次トップ $w$ を固定し、$A=B^g$ の自己同型群は
+$\operatorname{Aut}(B)$ における $g$ の中心化群である。
+系\ref{cor:moduli-finite-projective-spectra}より、$g$ の固有値は
+共通の三乗根倍を除いて $(1,1,\omega,\omega^{-1})$ である。
+補題\ref{lem:moduli-connected-marking}より、$g$ は $\operatorname{Aut}(B)^\circ$ の外にある。
+
+交換子次元を一とする。CY 分類稿の
+\texttt{cor:cy-one-commutator-rankfour-complete} により
+$(U_0,U)=(\operatorname{im}SS,\operatorname{pr}_{S^2V} R_B)$ は
+十六型に尽きる。ここで $SS$ は $w$ の両対を対称化した成分である。
+同稿で排除済みの対称階数五と、十六型のうち次表の十三型を先に除く。
+表は同系の各行が参照する全自己同型群の表示から読んだもので、
+$D$ は全許容係数における $|\pi_0\operatorname{Aut}(B)|$ の公倍数を表す。
+\[
+\begin{array}{c|l|c}
+U_0&q\quad(U=U_0+kq)&D\\\hline
+\langle ac,ad,bc,bd\rangle&a^2,\ a^2+cd&4\\\hline
+\langle a^2,ab,ac,bc\rangle&d^2,\ (b+c)d&\text{AS 点なし}\\
+ &d^2+b^2&4\\
+ &d^2+b^2+c^2&8\\
+ &ad,\ bd+c^2,\ b^2&1\\
+ &ad+b^2,\ ad+b^2+c^2,\ bd,\ b^2+c^2&2
+\end{array}
+\]
+例えば非共有 $a^2$ の内部型では上三角の行列の自由変数はトーラスと
+アフィン空間を動き、成分を区別する選択は符号と反対角交換だけである。
+$a^2+cd$ の外部型でも選択は符号と反対角交換、内部に残る五つの交差支持図の群は
+スカラー群である。表の全ての群で $g^3=1$ は $g\in\operatorname{Aut}(B)^\circ$ を与える。
+
+残りは非共有 $q=ab,a^2+c^2,ab+cd$ である。$U_0=EF$ の二平面
+$E=\langle a,b\rangle$, $F=\langle c,d\rangle$ は因子として順序を除き内在し、
+奇数位数の $g$ は各平面を保存する。
+$SS$ は $ac\mathbin{\odot}bd-ad\mathbin{\odot}bc$ の非零倍なので、その倍率は
+$\det(g|_E)\det(g|_F)=\det g$ である。$g$ は $w$ を固定するので $\det g=1$、
+従って重複固有値は $1$ である。$U/U_0$ は
+$S^2E\oplus S^2F$ の中の直線 $kq$ と同一視できる。
+$q=ab$ または $ab+cd$ では各非零二次式の二つの一次因子を $g$ が個別に保つ。
+$q=a^2+c^2$ では $ka,kc$ を保ち、それらの固有値の平方が一致するため、
+両方が重複固有値 $1$ に属する。各平面を固有基底で補えば、
+どの場合も $U$ の任意の元で二つの単純固有文字の各平方係数は零である。
+
+固有文字に整数重み $0,0,1,-1$ を取る。
+$w$ に現れる語の重みは $0\bmod 3$ で、長さ四で重み $\pm3$ が生じるのは
+同一単純固有文字が三回、重み零の文字が一回現れる場合だけである。
+その巡回移動の一つは単純固有文字の平方で始まる。
+$2|2$ flattening の全列は $R_B$ にあり、その平方係数は対称射影で変わらないので、
+この語の係数は零となる。反巡回性から元の語も消える。
+従って $w$ の全語は整数重み零で、同じ重みで作用する
+非スカラーの乗法群が $w$ を保存し $g$ と可換する。
+これで残る三型も全係数で排除される。
+\end{proof}

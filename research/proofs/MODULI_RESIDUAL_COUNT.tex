@@ -1,0 +1,77 @@
+\begin{corollary}\label{cor:moduli-residual-count}
+一般射影群が有限で真の中山が非スカラーの全体成分はちょうど百五十九個である。
+非スカラートーラスの六十三成分と合わせると、二つの部分の全成分数は二百二十二である。
+残る数を、一般射影群が有限かつ真の中山が $\lambda I$ の成分数 $s_\lambda$ と、
+一般射影群が正次元でトーラスを持たない成分数 $u$ で表せば、全成分総数は
+\[
+                    222+s_1+s_{-1}+2s_i+u
+\]
+である。後掲の定理と認定表により $s_1+s_{-1}+2s_i\ge48$, $u=7$ である。
+\end{corollary}
+\begin{proof}
+系\ref{cor:moduli-only-finite-scalar-left}の位数別被覆のうち、
+射影群が有限の一般点を持つ全体成分だけを次元別に数える。
+\[
+\begin{array}{c|rrrrr|r}
+\operatorname{ord}(\nu)&19&18&17&16&15&\text{合計}\\\hline
+2&1&5&2&7&10&25\\
+3&0&1&3&2&4&10\\
+4&0&0&0&7&42&49\\
+5,10&0&0&0&7&16&23\\
+6&0&1&3&4&8&16\\
+8&0&0&0&4&14&18\\
+12&0&0&0&2&0&2\\
+7,14,20,28&0&0&0&0&16&16\\\hline
+&1&7&8&33&110&159
+\end{array}
+\]
+位数二では正負三重と二平面の三表、位数四では三重の二表、
+二つの原始固有平面、および (FB1) の十六軌道を足した。
+位数五と十には定理\ref{thm:moduli-five-ten-supports}の有限群部分を使う。
+有限群開部で中山の特性多項式は局所定数なので、異なるスペクトル間の重複はない。
+系\ref{cor:moduli-torus-total}の成分は一般点の射影群次元でこれらと分かれる。
+残りで一般群が有限なら四スカラーのいずれかで、命題\ref{prop:moduli-finite-scalar-sections}
+により $s_i=s_{-i}$ である。正次元でトーラスを持たないものは定義どおり $u$ に寄与する。
+既認定の二百七十七成分の表では一般群次元一が二百七個で、差が四十八である。
+正次元・トーラスなしの具体例は微分 Ore 成分、正則単冪第二行および
+$Z_{31,\mathrm{II}}$ に加え、反射付き微分 Ore 成分と $Z_{211,i},Z_{211,-i}$ がある。次元は順に二十一、十五、十六、十八、十六、十六である。
+\end{proof}
+
+\begin{theorem}\label{thm:moduli-all-unipotent-components}
+非スカラートーラスを含まず正次元である一般射影自己同型群を持つ
+全体成分の個数は $u=7$ である。七成分は
+\[
+ Z_{\mathrm{Ore}},\quad Z_{J,\mathrm{II}},\quad Z_{31,\mathrm{II}},
+ \quad Z_{\mathrm{Ore},-},\quad Z_{211,i},\quad Z_{211,-i},\quad Z_{3,\mathrm{diff}}.
+\]
+従って有限射影群のスカラー中山成分数を用いれば全成分総数は
+$229+s_1+s_{-1}+2s_i$ であり、定理\ref{thm:moduli-cy-finite-complete}の $s_1=14$ を用いると $243+s_{-1}+2s_i$ となる。
+\end{theorem}
+\begin{proof}
+長い単冪部 $(4),(3,1)$ の全通常関係像は既に被覆した。
+半単純部がスカラーで短い型では、階数一は系\ref{cor:moduli-single-eigenvalue-transvection}、
+階数二の負号と原始四乗根は定理\ref{thm:moduli-short-scalar-spectra}による。
+残る正符号の階数二はスペクトル稿の三最高重みの表を用いる。
+交代先頭は命題\ref{prop:moduli-jordan22-alternating-limit}で尽きる。
+対称先頭の $S_1,S_2$ は命題\ref{prop:moduli-jordan22-symmetric-limits}により既認定成分に入る。
+$S_3,S_5$ は非スカラートーラスを持ち、$S_4$ では
+$\operatorname{diag}(p,h)$ の二つの独立な剪断がある。
+Jordan 先頭の J 表も全群に二次元単冪群を含む。
+これらは標準単冪部と可換し、解除後の基底でも次元二以上の単冪群を与える。
+長い鎖があれば命題\ref{prop:moduli-unipotent-fibres}、
+それ以外では全矩形、超平面、共通像・共通核、二つの鉛筆の被覆を適用する。
+
+非スカラー半単純部では階数二は二つの二次元固有空間の場合だけで
+命題\ref{prop:moduli-short-rank-two-nonscalar}に入る。
+階数一は重複度が $(3,1),(2,2),(2,1,1)$ の順に
+定理\ref{thm:moduli-subregular-triple}, \ref{thm:moduli-single-jordan-two-planes},
+\ref{thm:moduli-jordan211-three-eigenvalues}で尽きる。
+
+従って真の中山が非半単純な全通常関係点はトーラス成分と表示した七成分の和に入る。
+半単純中山で射影群が正次元かつ非スカラートーラスを持たない点でも、
+全群の連結成分は非自明な単冪部分群を持つ。非零なその導分 $D$ に沿い
+$\exp(sD)$ で右 twist すれば、$s\ne0$ の中山は非半単純であり、六関係の
+正則な特殊化 $s=0$ が元の点である。よってこの場合も同じ閉和に入る。
+七成分の成分性・相異性はそれぞれの認定定理による。一般群は表の通り
+次数倍率を除いて単冪群の有限拡大であるから、トーラス成分との重複もない。
+\end{proof}

@@ -1,0 +1,7 @@
+APOLAR3_BASIS [0, 1, 2, 3] DET (32*u**8 + 8*u**4 + 1)**2/(16*u**4)
+G3 BUILT
+G3 RANK 20 MINOR I*(u**4*(4 - 4*I) + 1)**2*(u**4*(4 - 4*I) - I)**2*(u**8*(64 - 32*I) + u**4*(16 - 8*I) - I)/(64*(2*u**2 - 2*u + 1)**5*(2*u**2 + 2*u + 1)**5)
+APOLAR4_BASIS 2 DET (1/4 - I/4)*(8*u**4 + 1)/u**2
+G4 RANK15 MINOR u**5*(-256 - 256*I)*(8*u**4 + 1)**2*(u**16*(1024 - 1024*I) + u**12*(512 - 128*I) + u**8*(128 + 64*I) + u**4*(16 + 20*I) + I)/((2*u**2 - 2*u + 1)*(2*u**2 + 2*u + 1)*(32*u**8 + 8*u**4 + 1)**5)
+G5 RANK4 MINOR -16*I*u**7*(32*u**8 + 8*u**4 + 1)/((8*u**4 + 1)**2*(2*u**2 - 2*u + 1)*(2*u**2 + 2*u + 1))
+PASS: generic quadratic dual has dimensions14641 and nondegenerate apolar Frobenius pairings;Koszulity not asserted

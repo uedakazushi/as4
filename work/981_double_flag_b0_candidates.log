@@ -1,0 +1,21 @@
+WEIGHT_DETS 8 -4
+front0 A3 20
+NATIVE DEGREE 2 dimension 10 elapsed 0.00032027300039771944
+NATIVE DEGREE 3 dimension 20 elapsed 0.0023240109876496717
+NATIVE DEGREE 4 dimension 35 elapsed 0.008251193998148665
+NATIVE DEGREE 5 dimension 56 elapsed 0.027230469000642188
+NATIVE DEGREE 6 dimension 84 elapsed 0.07401620999735314
+NATIVE DEGREE 7 dimension 120 elapsed 0.1982752969925059
+front0 EXACT_HILBERT [1, 4, 10, 20, 35, 56, 84, 120]
+front0 LEFT_TOP_RANK_MINOR 4 -I/8
+front1_sign1_epsilon0 A3 21
+front1_sign1_epsilon0 LEFT_TOP_RANK_MINOR 4 I/4
+front1_sign1_epsilon1 A3 21
+front1_sign1_epsilon1 LEFT_TOP_RANK_MINOR 4 I/4
+front1_sign-1_epsilon0 A3 21
+front1_sign-1_epsilon0 LEFT_TOP_RANK_MINOR 4 -1/4
+front1_sign-1_epsilon1 A3 21
+front1_sign-1_epsilon1 LEFT_TOP_RANK_MINOR 4 -1/4
+front2 A3 20
+front2 PBW (3, 1, 0, 2) RULES {'(0, 1)': {'(1, 0)': '1', '(1, 1)': '1', '(3, 0)': '2*I'}, '(0, 3)': {'(1, 1)': '-I', '(3, 0)': '1'}, '(1, 3)': {'(3, 1)': '1', '(3, 3)': 'I'}, '(2, 0)': {'(0, 2)': 'I'}, '(2, 1)': {'(1, 2)': 'I'}, '(2, 3)': {'(3, 2)': 'I'}}
+front2 LEFT_TOP_RANK_MINOR 4 I/4

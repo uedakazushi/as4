@@ -1,0 +1,244 @@
+{
+  "status": "FINITE_SPARSE_SUPPORT_FOUR_AND_SIX_CANDIDATES_ONLY_NOT_CHAR0_IDENTITIES",
+  "prime": 1000000007,
+  "kappa": 3,
+  "tau": 3,
+  "rows": 335,
+  "source_columns": 676,
+  "finite_nullity": 163,
+  "fundamental_nullspace_support_histogram": {
+    "6": 3,
+    "12": 1,
+    "13": 2,
+    "173": 157
+  },
+  "projected_four_row_candidates": [
+    {
+      "rows": [
+        4311748609,
+        4328521729,
+        4580184064,
+        4596957184
+      ],
+      "anchor_source_keys": [
+        55,
+        223,
+        232
+      ],
+      "finite_coefficients": [
+        4,
+        2,
+        1000000005
+      ]
+    },
+    {
+      "rows": [
+        4311752704,
+        4328525824,
+        73014444304,
+        141733920784
+      ],
+      "anchor_source_keys": [
+        55,
+        223,
+        232
+      ],
+      "finite_coefficients": [
+        1000000005,
+        1000000006,
+        1000000005
+      ]
+    }
+  ],
+  "six_row_fundamental_circuits": [
+    {
+      "rows": [
+        4114,
+        16777234,
+        268439569,
+        285212689,
+        536875024,
+        553648144
+      ],
+      "anchor_source_keys": [
+        55,
+        158,
+        165,
+        223,
+        1233
+      ],
+      "finite_nullspace_coefficients": [
+        8,
+        4,
+        1000000003,
+        1000000005,
+        2,
+        1
+      ]
+    },
+    {
+      "rows": [
+        1052674,
+        17825794,
+        269488129,
+        286261249,
+        537923584,
+        554696704
+      ],
+      "anchor_source_keys": [
+        55,
+        158,
+        165,
+        178,
+        223
+      ],
+      "finite_nullspace_coefficients": [
+        8,
+        4,
+        1000000003,
+        1000000005,
+        2,
+        1
+      ]
+    },
+    {
+      "rows": [
+        73729,
+        16846849,
+        268509184,
+        285282304,
+        302055424,
+        68987977729
+      ],
+      "anchor_source_keys": [
+        55,
+        158,
+        165,
+        178,
+        189
+      ],
+      "finite_nullspace_coefficients": [
+        4,
+        2,
+        1000000005,
+        1000000006,
+        500000003,
+        1
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "rows": [
+        4311748609,
+        4328521729,
+        4580184064,
+        4596957184
+      ],
+      "anchor_source_keys": [
+        55,
+        223,
+        232
+      ],
+      "finite_coefficients": [
+        4,
+        2,
+        1000000005
+      ]
+    },
+    {
+      "rows": [
+        4311752704,
+        4328525824,
+        73014444304,
+        141733920784
+      ],
+      "anchor_source_keys": [
+        55,
+        223,
+        232
+      ],
+      "finite_coefficients": [
+        1000000005,
+        1000000006,
+        1000000005
+      ]
+    },
+    {
+      "rows": [
+        4114,
+        16777234,
+        268439569,
+        285212689,
+        536875024,
+        553648144
+      ],
+      "anchor_source_keys": [
+        55,
+        158,
+        165,
+        223,
+        1233
+      ],
+      "finite_nullspace_coefficients": [
+        8,
+        4,
+        1000000003,
+        1000000005,
+        2,
+        1
+      ]
+    },
+    {
+      "rows": [
+        1052674,
+        17825794,
+        269488129,
+        286261249,
+        537923584,
+        554696704
+      ],
+      "anchor_source_keys": [
+        55,
+        158,
+        165,
+        178,
+        223
+      ],
+      "finite_nullspace_coefficients": [
+        8,
+        4,
+        1000000003,
+        1000000005,
+        2,
+        1
+      ]
+    },
+    {
+      "rows": [
+        73729,
+        16846849,
+        268509184,
+        285282304,
+        302055424,
+        68987977729
+      ],
+      "anchor_source_keys": [
+        55,
+        158,
+        165,
+        178,
+        189
+      ],
+      "finite_nullspace_coefficients": [
+        4,
+        2,
+        1000000005,
+        1000000006,
+        500000003,
+        1
+      ]
+    }
+  ],
+  "scope": "Full finite augmented entries checked; exact cofactor identities, common-factor division, known-unit row coefficient and actual negatives are still mandatory."
+}

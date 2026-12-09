@@ -1,0 +1,58 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 4,
+  "completed": 4,
+  "reports": [
+    {
+      "model": "simple3_flag_full",
+      "case": "lowzero_v2one",
+      "source": "/workspace/as4/work/1076_simple_remaining_modular_scan/simple3_flag_full_lowzero_v2one.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "6": "0",
+        "2": "1"
+      },
+      "script_sha256": "de44c2f2c17c03e8afb183022b61286eb1d0d35726fba311aafc7249ddcf112c",
+      "status": "UNIT",
+      "seconds": 0.13,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "v0one",
+      "source": "/workspace/as4/work/1076_simple_remaining_modular_scan/simple3_lambda2_v0one.sing",
+      "substitutions": {
+        "0": "1"
+      },
+      "script_sha256": "23feed8daa8bec56b7d587396f27f03b71bbe0955879563f4abefabe117ad02a",
+      "status": "PROPER",
+      "seconds": 34.98,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "v0one",
+      "source": "/workspace/as4/work/1076_simple_remaining_modular_scan/simple3_flag_full_v0one.sing",
+      "substitutions": {
+        "0": "1"
+      },
+      "script_sha256": "36747f7d77af25808c7b0ec493362170e0e8e578e6ec886f5eb9a23598ccf840",
+      "status": "TIMEOUT",
+      "seconds": 55.06,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_lambda3",
+      "case": "v0one",
+      "source": "/workspace/as4/work/1076_simple_remaining_modular_scan/simple3_lambda3_v0one.sing",
+      "substitutions": {
+        "0": "1"
+      },
+      "script_sha256": "0de9a2f0eec4bd1c1ceb402ad9ac95867db81513c4c0df34a692a6ba88c49864",
+      "status": "TIMEOUT",
+      "seconds": 55.13,
+      "returncode": 124
+    }
+  ]
+}

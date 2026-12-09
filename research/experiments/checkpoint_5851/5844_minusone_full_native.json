@@ -1,0 +1,751 @@
+{
+  "status": "PASS_ENTIRE_DOUBLE_MINUSONE_COEFFICIENT_CURVE_ALL_CLOSED_ORIGINAL_CANDIDATES_NON_AS",
+  "all_T_original_kernel": {
+    "all_t_full_kernel_dimension": 12,
+    "constant_unit_pivots": 54,
+    "global_N_is_full_kernel_at_every_t": true,
+    "free_rows": [
+      26,
+      34,
+      39,
+      43,
+      46,
+      52,
+      54,
+      55,
+      57,
+      60,
+      61,
+      65
+    ],
+    "pivot_columns": [
+      48,
+      5,
+      4,
+      8,
+      38,
+      42,
+      13,
+      23,
+      27,
+      28,
+      22,
+      31,
+      35,
+      37,
+      30,
+      1,
+      53,
+      9,
+      45,
+      7,
+      11,
+      40,
+      33,
+      17,
+      3,
+      20,
+      50,
+      64,
+      21,
+      29,
+      25,
+      49,
+      2,
+      19,
+      12,
+      10,
+      36,
+      62,
+      14,
+      47,
+      24,
+      16,
+      6,
+      51,
+      63,
+      18,
+      59,
+      44,
+      0,
+      15,
+      58,
+      32,
+      41,
+      56
+    ]
+  },
+  "first_original_generic_membership": {
+    "all1365_polynomial_rows_for_five_PL_and_extra_actual_source": true,
+    "common_D_degree": 91,
+    "source_union_generic_rank_at_most1128": true
+  },
+  "first_all_closed_necessity": {
+    "all_membership_denominator_roots_except_tau0_2_4_covered_by_actual_source_rank1128": true,
+    "factor_degrees": [
+      1,
+      1,
+      1,
+      12,
+      67
+    ],
+    "all_closed_original_Punit_candidates_satisfy_regular_five_rows": true
+  },
+  "global_regular_five_linear_space": true,
+  "second_generic_membership_and_rank_upper": {
+    "four_original_PL_memberships_all210_rows": true,
+    "all435_source_rank_at_most192_by_eighteen_independent_row_kernels": true,
+    "generic_rank192_positive_minor": true,
+    "all193_source_and_augmented_target_minors_vanish": true,
+    "small_D_degree": 44
+  },
+  "second_closed_positive_cover": {
+    "all_finite_second_step_exception_factors_covered_by_actual_source_rank192": true,
+    "covered_factor_degrees": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      4,
+      4,
+      4,
+      5,
+      5,
+      6
+    ],
+    "parameter_content_divisions_not_assumed_at_closed_values": true,
+    "regular_charts_at_all_old_RREF_poles_verified": true
+  },
+  "entire_flat_simple_marked_plane_closed": {
+    "exact_regularization_of_all12_coordinates_at_r_minusone": true,
+    "both_auxiliary_conics_reconstructed_by_local_rplus1_divisions": true,
+    "both_P_times_aux_identities_all21_rows_common_denominator1": true,
+    "conic_pencil_determinant": "-24*tau**2*(6*lam - tau)*(tau - 4)*(3*lam - tau + 4)*(6*lam - tau + 8)",
+    "two_pencil_roots_separated_by4_over3": true,
+    "finite_flat_length4_for_all_tau_not0_4": true,
+    "all_closed_flat_plane_candidates_in_764_Z_and_non_AS": true
+  },
+  "tau2_original_linear_reductions": {
+    "original_three_PL_identities_all1365_rows": true,
+    "additional_four_Psquare_L_identities_all120_lift_coefficients": true,
+    "all_tau2_original_Punit_candidates_in_five_free_model": true
+  },
+  "tau2_candidate_scheme_six_reduced_points": true,
+  "tau2_three_irreducible_quadratic_factors": true,
+  "tau2_four_points_in_764_Z": true,
+  "tau2_extra_quadratic_coefficients": [
+    "2",
+    "-2",
+    "1"
+  ],
+  "tau2_extra_two_growth": {
+    "status": "PASS_BOTH_EXTRA_TAU2_CANDIDATES_NON_AS_A4_37",
+    "field_modulus": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "fixed_Nakayama_sign_plus_i": true,
+    "two_kappa_roots_checked_separately": true,
+    "all495_original8Pfaffians_checked": true,
+    "candidates": [
+      {
+        "kappa_sign": 1,
+        "kappa_coefficients": [
+          "1",
+          "0",
+          "1"
+        ],
+        "top12_original_V": [
+          [
+            "-1",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "-3",
+            "0",
+            "3"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "1/2",
+            "0",
+            "1/2"
+          ],
+          [
+            "0",
+            "-3/2",
+            "0",
+            "1/2"
+          ],
+          [
+            "-3/2",
+            "0",
+            "-1/2"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "-1"
+          ]
+        ],
+        "original_P": [
+          "0",
+          "0",
+          "0",
+          "-16"
+        ],
+        "relations": [
+          [
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "-1"
+            ],
+            [
+              "0",
+              "-1"
+            ],
+            []
+          ],
+          [
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "-1"
+            ],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "-1",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "-1",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [
+              "-1"
+            ],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "-1",
+              "0",
+              "1"
+            ],
+            [
+              "-1"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "1"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "-1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "-1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "-1"
+            ],
+            [
+              "0",
+              "-1",
+              "0",
+              "2"
+            ],
+            []
+          ]
+        ],
+        "dimensions": {
+          "3": 20,
+          "4": 37
+        },
+        "seconds": 3.5575724160007667
+      },
+      {
+        "kappa_sign": -1,
+        "kappa_coefficients": [
+          "1",
+          "0",
+          "-1"
+        ],
+        "top12_original_V": [
+          [
+            "-1",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "-1",
+            "0",
+            "-1"
+          ],
+          [
+            "-3",
+            "0",
+            "-3"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "1/2",
+            "0",
+            "-1/2"
+          ],
+          [
+            "0",
+            "-1/2",
+            "0",
+            "3/2"
+          ],
+          [
+            "-3/2",
+            "0",
+            "1/2"
+          ],
+          [
+            "1",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "-1"
+          ]
+        ],
+        "original_P": [
+          "0",
+          "16"
+        ],
+        "relations": [
+          [
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "-1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            [],
+            [],
+            [],
+            []
+          ],
+          [
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0",
+              "1"
+            ],
+            [],
+            [
+              "0",
+              "-1"
+            ],
+            [],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [],
+            [
+              "0",
+              "-1"
+            ],
+            [],
+            []
+          ],
+          [
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "-1",
+              "0",
+              "-1"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [],
+            [
+              "-1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "-2",
+              "0",
+              "1"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            []
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "2"
+            ],
+            [
+              "-2",
+              "0",
+              "2"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "2"
+            ],
+            [
+              "-1",
+              "0",
+              "2"
+            ],
+            [],
+            [
+              "0",
+              "-1",
+              "0",
+              "-2"
+            ],
+            [
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            []
+          ]
+        ],
+        "dimensions": {
+          "3": 20,
+          "4": 37
+        },
+        "seconds": 3.496049222012516
+      }
+    ],
+    "seconds": 7.054126704009832
+  },
+  "tau0_excluded_by_pinned_global_tzero_discriminant_theorem": true,
+  "tau4_outside_balanced_nondegenerate_stratum": true,
+  "all_closed_x_minusone_y_minusone_curve_AS_absence": true,
+  "actual_normalizer_orbit_three_coefficient_curves_AS_absence": true,
+  "both_Nakayama_signs": true,
+  "candidate_emptiness_claimed": false,
+  "independent_audit": "pending",
+  "novelty": "unsearched",
+  "full_AS4_complete": false,
+  "seconds": 42.97268279700074
+}

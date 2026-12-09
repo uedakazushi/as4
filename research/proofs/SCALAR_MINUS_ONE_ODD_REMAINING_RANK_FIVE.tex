@@ -1,0 +1,78 @@
+\subsection{スカラー中山 $-I$、一交換子の混合階数五に残る二つの Jordan 型の排除}
+\label{subsec:scalar-minus-one-odd-remaining-rank-five}
+
+第\ref{subsec:scalar-minus-one-odd-three-eigenvalues}節、
+第\ref{subsec:scalar-minus-one-odd-complementary-jordan}節の他には、
+一固有値に Jordan 分割 $(2,1)$、他に単根を持つ型と、
+全固有値が等しい $(3,1)$ 型だけが混合階数五となる。
+これは第\ref{subsec:scalar-minus-two-rank-four-mixed}節の
+$\sum_{i<j}\min(d_i,d_j)=1$ を固有値ごとに解いたものである。
+この二つの型のいずれにも一交換子の AS 候補はない。
+
+\paragraph{共通の六次 Schur 行列.}
+対称方向を $00,01,02,03,11,12,13,22,23,33$、交代方向を
+$01,02,03,12,13,23$ の順に置く。
+奇成分の $10\times6$ 行列 $O$ の階数五なので、
+その列空間が関係の対称射影に等しい。
+辞書順で最初の独立な五行 $I$ と五列 $J$ を取り、
+$P=O_{*,J}O_{I,J}^{-1}$ とする。全ての可能な対称ブロックは
+$P G P^{\mathsf T}$ で、$G$ は一般の対称五次行列である。
+その対角を含む上三角を行ごとに $a,b,\ldots,o$ と置く。
+$C$ は $PGP^{\mathsf T}$ の曲率である。交代側で $J$ の順序を先に置き、
+第六列から $O_{I,J}^{-1}O_{I,J^c}$ 倍の最初の五列を引く基底変換をする。
+同時に対称側で $O_{I,J}^{-1}$ を掛けると、非零部分は
+\[
+ \begin{pmatrix} A&I&0\\ I&D&v\\0&v^{\mathsf T}&b_0\end{pmatrix}.
+\]
+ここで $A=O_{I,J}^{-1}G O_{I,J}^{-\mathsf T}$ で、$D,v,b_0$ は
+基底変換後の $C$ である。階数六の条件は
+\[
+ \operatorname{rank} L=1,\qquad
+ L=\begin{pmatrix}I-DA&v\\-v^{\mathsf T}A&b_0\end{pmatrix}
+\]
+に等しい。
+
+\paragraph{$(2,1)$ と単根.}
+基底 $x,y,p,q$ で $Tp=x$, $Tq=q$, $Tx=Ty=0$ とする。
+$P$ の五形式は $x^2,Q_{xy},Q_{xq},Q_{yq},Q_{pq}$ で、$Q_{uv}=uv+vu$ と書いた。
+$L$ の最終列は $(0,0,l,0,n,o)^{\mathsf T}$、
+第四行は $(i^2,-hi,fi,gi+i^2+1,-bi/2,0)$ である。
+この行は常に非零なので $l=n=o=0$。
+$i=0$ なら第四行の非零列は第四列だけだが、第一、第二の対角は
+$1-eh/2$, $1-eh$ となり両者は同時に消えない。よって $i\ne0$。
+第四行の第一列 $i^2$ で他の行を消すと、
+第二行の式は
+\[
+ d=(eh-2)/i,\qquad b=ef/i,\qquad a=e^2f/i^2,\qquad c=e(gi-1)/i^2
+\]
+となる。これを $i^2 L-L_{*,1}L_{4,*}$ に代入した第一行の第三・第四列、
+第五行の第二列、第三行の第四列は順に
+$-fi(i^2+1)$, $1-i^2$, $im(i^2+1)$, $-(i^2+1)(ek-ij)$ である。
+よって $i=\varepsilon\in\{1,-1\}$, $f=m=a=b=0$, $j=\varepsilon e k$。
+残る自由量は $e,g,h,k$ であり、これで全小行列式は消える。
+
+$T$ を保つ変換 $x\mapsto A x$, $y\mapsto Bx+Cy$,
+$p\mapsto Dx+Ey+Ap$, $q\mapsto Fq$ で、$ACF\ne0$ とする。
+トップを行列式で割ると $(e,h,g,k)$ は
+\[
+ ((Ae+2B\varepsilon)/C,\ (Ch+E\varepsilon)/A,\
+ g+(Bh+D\varepsilon)/A,\ Fk/A)
+\]
+に移る。従って $e=h=g=0$, $k\in\{0,1\}$ とできる。
+二符号二値の各標準点で、元の関係を左右に全生成元で掛けた三次関係を
+有理数上で消去すると $\dim A_3>20$ となる。従って四点とも排除される。
+
+\paragraph{$(3,1)$ 単固有値.}
+$Tp=y$, $Ty=x$, $Tx=Tq=0$ とする。対称形は順に
+$x^2,Q_{xy},Q_{xp}-2y^2,Q_{xq},Q_{yq}$。
+$L$ の第六列は $(-2j,0,l,0,0,0)^{\mathsf T}$、
+第五行は $(lo,-ln,l^2,il,1-el/2,0)$ である。
+第五行が常に非零なので $j=l=0$。
+このとき元テンソルの行 $yp,py,pp$ は全て恒等的に零である。
+ゆえに $x=q=0$ とし、さらに $y^2=0$ とおくと
+$k\langle y,p\rangle/(y^2)$ への全射を得る。
+このモノミアル環では $pp,yp$ の任意の積が異なる整列語であり指数成長となる。
+
+\path{code/verify_scalar_minus_one_odd_remaining_rank_five.py} は両 Jordan 型の
+奇作用素を四次 volume に作用させ、独立行列、曲率、元の十六次行列から
+上記の消去、軌道変換、三次元数と消滅三行を再現する。

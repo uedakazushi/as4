@@ -1,0 +1,52 @@
+PASS_FRESH_CLOSED_R2_FULL_CYCLIC_KERNEL_RANK54 5.360990485001821
+PASS_UNCONDITIONAL_RESTRICTED_THREE_LINEAR_NECESSITIES 6.092753889010055
+PASS_NONZERO_CONSTANT_MINOR_GIVES_QQ_Q_LOWER_RANK 2 51 388675382 1.7214067979948595
+PASS_INDEPENDENT_COMPLETE_COMMUTATIVE_QUOTIENT 2 30 1.7258654980105348
+PASS_NONZERO_CONSTANT_MINOR_GIVES_QQ_Q_LOWER_RANK 3 222 990171567 1.8075948549958412
+PASS_INDEPENDENT_COMPLETE_COMMUTATIVE_QUOTIENT 3 48 1.9082725930202287
+PASS_NONZERO_CONSTANT_MINOR_GIVES_QQ_Q_LOWER_RANK 4 403 571695856 2.4330527830170467
+PASS_INDEPENDENT_COMPLETE_COMMUTATIVE_QUOTIENT 4 29 3.247341570997378
+PASS_NONZERO_CONSTANT_MINOR_GIVES_QQ_Q_LOWER_RANK 5 231 647559385 3.4012659160071053
+PASS_INDEPENDENT_COMPLETE_COMMUTATIVE_QUOTIENT 5 30 4.397118385008071
+PASS_NONZERO_CONSTANT_MINOR_GIVES_QQ_Q_LOWER_RANK 6 238 570050424 4.538431423017755
+PASS_INDEPENDENT_COMPLETE_COMMUTATIVE_QUOTIENT 6 32 5.0415494150074665
+PASS_NONZERO_CONSTANT_MINOR_GIVES_QQ_Q_LOWER_RANK 7 254 381269140 5.193477490014629
+PASS_INDEPENDENT_COMPLETE_COMMUTATIVE_QUOTIENT 7 34 5.644810742000118
+PASS_ALL495_ORIGINAL_PF 8.471437885018531
+P_POWER_L 1 0 False 8.475076016009552
+P_POWER_L 1 1 False 8.48215128100128
+P_POWER_L 1 2 False 8.4889245259983
+P_POWER_L 1 3 False 8.496363095997367
+P_POWER_L 1 4 False 8.504647244000807
+P_POWER_L 1 5 False 8.509004246006953
+P_POWER_L 2 0 True 13.271436147013446
+P_POWER_L 2 1 True 18.721787854010472
+P_POWER_L 2 2 True 19.001808098022593
+P_POWER_L 2 3 True 19.373491856997134
+P_POWER_L 2 4 True 19.576091112016
+P_POWER_L 2 5 True 19.98757194299833
+PASS_ORIGINAL_P_TIMES_BOTH_MODEL_CONICS_IDENTITIES 36.067381945002126
+ValueError: Error from parse_expr with transformed code: "Integer (16 )*Symbol ('qq' )**Integer (8 )*ff **Integer (2 )+Integer (10 )*Symbol ('qq' )**Integer (7 )*Symbol ('ss' )*Symbol ('zz' )-Integer (41 )*Symbol ('qq' )**Integer (7 )*ff **Integer (2 )-Symbol ('qq' )**Integer (7 )*Symbol ('zz' )**Integer (2 )-Integer (28 )*Symbol ('qq' )**Integer (6 )*Symbol ('ss' )*Symbol ('zz' )+Integer (103 )*Symbol ('qq' )**Integer (6 )*ff **Integer (2 )-Integer (3 )*Symbol ('qq' )**Integer (6 )*Symbol ('zz' )**Integer (2 )+Integer (48 )*Symbol ('qq' )**Integer (5 )*Symbol ('ss' )*Symbol ('zz' )-Integer (177 )*Symbol ('qq' )**Integer (5 )*ff **Integer (2 )+Symbol ('qq' )**Integer (5 )*Symbol ('zz' )**Integer (2 )-Integer (28 )*Symbol ('qq' )**Integer (4 )*Symbol ('ss' )*Symbol ('zz' )+Integer (159 )*Symbol ('qq' )**Integer (4 )*ff **Integer (2 )-Symbol ('qq' )**Integer (4 )*Symbol ('zz' )**Integer (2 )+Integer (6 )*Symbol ('qq' )**Integer (3 )*Symbol ('ss' )*Symbol ('zz' )-Integer (71 )*Symbol ('qq' )**Integer (3 )*ff **Integer (2 )+Integer (9 )*Symbol ('qq' )**Integer (2 )*ff **Integer (2 )+Symbol ('qq' )*ff **Integer (2 )+ff **Integer (2 )"
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_discriminant_generic_original_complete.py", line 34, in <module>
+    poly=read(string);lead=S.Poly(poly,ss,ff,zz).coeff_monomial(ss*ss if j==0 else ff*ff);assert lead and S.cancel(poly-lead*expected[j])==0;assert S.cancel(poly.subs({qq:qval,ss:W[3],ff:W[4],zz:W[8]},simultaneous=True))==0
+         ^^^^^^^^^^^^
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_discriminant_generic_original_complete.py", line 29, in <lambda>
+    k,qq,ss,ff,zz,ll=S.symbols('kk qq ss ff zz ll');read=lambda z:S.sympify(z.replace('^','**'));V=list(map(read,parent['simple_model']['original_coordinates']));free=[0,1,3,4,5,6,8,9,11];U=[V[0]+2*V[7]]+[V[j]for j in free[1:]];W=[S.cancel(k**(2*a)*v)for a,v in zip(data['weights'],U)];qval=k**6
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/sympify.py", line 507, in sympify
+    expr = parse_expr(a, local_dict=locals, transformations=transformations, evaluate=evaluate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/parsing/sympy_parser.py", line 1090, in parse_expr
+    raise e from ValueError(f"Error from parse_expr with transformed code: {code!r}")
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/parsing/sympy_parser.py", line 1081, in parse_expr
+    rv = eval_expr(code, local_dict, global_dict)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/parsing/sympy_parser.py", line 905, in eval_expr
+    expr = eval(
+           ^^^^^
+  File "<string>", line 1, in <module>
+TypeError: unsupported operand type(s) for ** or pow(): 'FunctionClass' and 'Integer'

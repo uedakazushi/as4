@@ -1,0 +1,56 @@
+\subsection{加法対応全域における二つの比率の積の四乗条件}
+\label{subsec:first-i-ex304-shifted-ratio-product}
+非例外対角域で $j=2-k$ を満たす元 AS の二つの比率は
+\[
+                   (kj)^2=-1
+\]
+を満たす。従って $k$ は $k^4-4k^3+4k^2+1$ の四根のいずれかである。
+
+\begin{proof}
+相反親 $Aa=1$ は節\ref{subsec:first-i-diagonal-shifted-reciprocal-parents-empty}
+で排除された。節\ref{subsec:first-i-diagonal-direct297-endpoint-parent-graph}の
+端点 $d,b$ の和と積を $A',B'$ と書く。$Aa\ne1$ では $(A',B',V,X,k)$ から
+親と位相を同節によって復元できる。元の共同位相の零始まり第 $1,5$ 組と、
+元 $Q_{10}$ を用いて $Y$ を消去した $Q_1,Q_0,Q_2$ を取る。
+実反転に関する対称部・交代部を取り、さらに冪零元の交換
+\[
+ (A',B',V,X,k)\longmapsto(A'/B',1/B',1/V,X/B',2-k)
+\]
+を適用する。従ってこれらすべてが各元点で消える。
+
+このうち十九式を用いた有理係数の有限証明を与える。
+変数乗算二十七回、$\mathbb Q[k]$ 係数の一次結合五十八回と、
+元単元での整除五十七回を用いる。元単元のリストは
+\[
+ B',\ V,\ X,\ (A')^2-4B',\ X^2+A'X+B',\ X+1,\ X+B',\
+ V^2-B',\ (k^2-1)(X+1)-2k
+\]
+である。最初の八式の単元性は端点の復元と $Aa\ne1$ から従い、
+最後の式は位相グラフの $(k^2-1)(X+\alpha_k)$ である。
+各整除では $\mathbb Q[k,A',B',V,X]$ の擬除法を使い、掛け戻したものと
+元の節点の多項式倍の等式を検査する。従って $k$ の特殊化による
+最高係数の消失はこの含意を変えない。
+
+別に、各節点で $k$ だけのモニックな整因子 $c_i(k)$ を記録し、取り除く。
+これらの最小公倍式の平方因子を除いたものを $H(k)$ とする。
+$H(k)\ne0$ であれば、上記の各操作は元点での消失を保つ。
+第 $161$ 節点の結果は定数 $1$ であるから、元点では $H(k)=0$ である。
+$\mathbb Q[k]$ 上で直接
+\[
+\begin{aligned}
+ \deg H&=408,\\
+ \gcd(H(k),H(2-k))&=k(k-1)(k+1)(k-2)(k-3)\\
+ &\quad\cdot(k^2-2k-1)\bigl((k^2-2k)^2+1\bigr)
+\end{aligned}
+\]
+が成り立つ。冪零元の交換で同じ元点から入れ替えた標識が得られるので、
+$H(2-k)$ も零となる。$k,2-k$ はいずれも $0,1,-1$ を取らず、
+$k^2-2k-1=0$ は $kj=-1$ であるため
+節\ref{subsec:first-i-diagonal-global-inverse-ratios-empty}が排除する。
+残る最後の因子から主張が従う。
+
+\path{code/verify_first_I_ex304_shifted_ratio_product.py} は実際の元方程式を用いて
+\path{certificates/first_I_ex304_shifted_ratio_product.json.gz} の全式を検証する。
+全ての一次結合係数を有理係数多項式として再生し、取り除いた各 $c_i$ の全変数での整除、
+端点の元単元での整除、最後の定数と反射最大公約元を検査する。
+\end{proof}

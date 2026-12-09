@@ -1,0 +1,6 @@
+import sys,json;sys.path.insert(0,'code')
+from pathlib import Path
+import sympy as s
+from scalar_quarter_finite_three_model import build_model
+from apolar_linear_filtration import certify_apolar_linear_filtration
+D=build_model(True,'simple3_lambda2');vals={int(j):s.sympify(co,locals={'n':s.Integer(0)})for j,co in json.loads(Path('research_inputs/scalar_quarter_finite_three_simple_lambda2_main_candidates.json').read_text())[0].items()};C=D['matrix'].subs({var:vals.get(j,0)for j,var in enumerate(D['symbols'])});W=(D['frame']*C*D['frame'].T).applyfunc(s.expand);a=s.Symbol('a');r=json.loads(Path('work/1132_lambda2_general_linear_filtration_report.json').read_text());table={int(j):tuple(e)for j,e in r['filtration'].items()};ids={0}|set(table)|{e[0]for e in table.values()}|{e[2]for e in table.values()};spaces={j:s.Matrix([[s.sympify(co).xreplace({s.I:a*a})for co in row]for row in r['subspaces'][j]])if j else s.zeros(0,4)for j in ids};points=[s.Matrix([s.sympify(co).xreplace({s.I:a*a})for co in pp])for pp in r['points']];report=certify_apolar_linear_filtration(s.Matrix(list(W)).xreplace({s.I:a*a}),a,spaces,points,table,r['full']);Path('work/1135_lambda2_M0_independent_filtration_report.json').write_text(json.dumps(report,indent=2,default=str)+'\n');print('INDEPENDENT_M0_KOSZUL_FILTRATION_PASS',flush=True)

@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "scope": "All irreducible nodal leading cubics; independent audit pending.",
+  "regularity": "rho!=0 and rho^2!=4*gamma^2",
+  "universal_PBW_overlap": {
+    "(0, 1, 2)": "(2*gamma - rho)/(2*gamma + rho)",
+    "(1, 1, 1)": "6*rho/(2*gamma + rho)",
+    "(0, 0, 0)": "-6*rho/(2*gamma + rho)"
+  },
+  "excluded_boundaries": [
+    {
+      "rho": 2,
+      "gamma": 1,
+      "matrix_rank": 64,
+      "degree4_dimension": 17
+    },
+    {
+      "rho": -2,
+      "gamma": 1,
+      "matrix_rank": 64,
+      "degree4_dimension": 17
+    }
+  ],
+  "gamma0_rank": 66,
+  "full_projective_stabilizer_Groebner_basis": [
+    "iv - 1",
+    "lam - 1",
+    "u",
+    "v",
+    "-r**2 + t",
+    "r**3 - 1"
+  ],
+  "projective_group": "C3 semidirect C2 = S3",
+  "unique_translation": true,
+  "residual_generator_weights": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "gamma1_exchange": "rho -> -rho, Q -> -Q(y,x,z), R -> -R(y,x,z)",
+  "full_actual_generator_lifts_checked": true,
+  "comparison_bound": 12,
+  "automorphisms": "Gm times explicit subgroup of Gm x C3 (gamma1), or Gm x S3 (gamma0)"
+}

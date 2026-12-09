@@ -1,0 +1,12 @@
+FIXED_K_POINT 5 7 142
+FIXED_K_POINT 5 11 142
+FIXED_K_POINT 5 13 142
+FIXED_K_POINT 5 17 142
+FIXED_K_POINT 5 19 142
+FIXED_K_POINT 5 23 142
+FIXED_K_POINT 5 29 142
+Traceback (most recent call last):
+  File "/workspace/as4/work/7632_fixed_kappa5_univariate_covector_necessary_kernel.py", line 45, in <module>
+    a=h.index('frames={}');b=h.index('for key in keys:',a);exec(h[a:b]);polycols=[];checks=0
+      ^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found

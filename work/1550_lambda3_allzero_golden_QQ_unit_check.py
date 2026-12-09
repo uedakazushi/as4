@@ -1,0 +1,8 @@
+from pathlib import Path
+import json,sympy as s,os,subprocess,time,resource
+rec=json.loads(Path('work/1540_lambda3_allzero_grassmann_rank_data.json').read_text());b0,b1,b2,y0,y1,y3=s.symbols('b0 b1 b2 y0 y1 y3');f1=s.factor_list(s.sympify(rec['P']))[1][0][0];target=s.expand(f1*f1+3*f1+1);src=Path('work/1542_lambda3_allzero_grassmann_factored_global.in').read_text().splitlines();names=src[0].split(',')+['hh'];items='\n'.join(src[2:]).strip().rstrip(',')+',\nhh*('+str(target).replace('**','^')+')-1';base='work/1550_lambda3_allzero_golden_QQ_unit_check';script='ring T=0,('+','.join(names)+'),dp;ideal J='+items+';ideal G=slimgb(J);if(reduce(poly(1),G)!=0){ERROR("Goldenconditionnotnecessary");}print("ALLZERO_GOLDEN_NECESSARY_QQ_PASS");quit;';Path(base+'.sing').write_text(script);env=dict(os.environ,LD_LIBRARY_PATH='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu',SINGULAR_PROCS_DIR='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD');start=time.monotonic()
+def limit():resource.setrlimit(resource.RLIMIT_AS,(2*1024**3,2*1024**3))
+try:
+ rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',base+'.sing'],env=env,capture_output=True,text=True,timeout=120,preexec_fn=limit);Path(base+'.out').write_text(rr.stdout);Path(base+'.err').write_text(rr.stderr);assert rr.returncode==0 and not rr.stderr and not any(q.lstrip().startswith('?')for q in rr.stdout.splitlines())and'ALLZERO_GOLDEN_NECESSARY_QQ_PASS'in rr.stdout;print('GOLDEN_NECESSARY_QQ_PASS','SECONDS',time.monotonic()-start,flush=True)
+except subprocess.TimeoutExpired as ex:
+ Path(base+'.out').write_bytes(ex.stdout or b'');Path(base+'.err').write_bytes(ex.stderr or b'');print('GOLDEN_NECESSARY_QQ_TIMEOUT',flush=True)

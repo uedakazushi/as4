@@ -1,0 +1,91 @@
+\subsection{差射影における負の例外比率の全面排除}
+\label{subsec:scalar-quarter-b2s-ex337-negative-empty}
+$\mathrm B_{2s}$ の差射影で、一方の標識が負の例外比率を持つ対象 AS 代数は存在しない。
+従って、いずれかの標識が例外比率を持つ対象の全同型類は、
+節\ref{subsec:scalar-quarter-b2s-ex335-positive-koszul}の族である。
+
+\begin{proof}
+巡回符号を $i$ とし、$zL=-iLz$ とする。逆の標識順は差射影の標識交換で従う。
+節\ref{subsec:scalar-quarter-b2s-difference-nil-planes}より
+$L=px+ay+bw\bmod z$ で $(p,a)\ne(0,0)$、位相の尺度を選べば $(v_0,v_2)=(a,-p)$ である。
+$p=0,a=1$ では親関係と元二次語の対合のうち $wx,wy,xz,xw,xx$ の定数ピボットで
+$yy=-i/2$ が残る。$p=1$ では $wx,yz,wy,yw$ で $v_4,v_5,v_7,v_6$ を消せる。
+$xw,xy$ の二行は $m=b-a(a+1)$ により
+\[
+ A=(a+1)(B-(a-1)^2)-4b,\qquad m(2m+3a^2+1-B)=0
+\]
+を与える。従って $h^3-Bh+A=0$ なる根 $h$ を用いて
+\[
+ (a,b)=(h-1,h(h-1))\quad\text{または}\quad
+ (a,b)=(h+1,(B-h^2)/2).
+\]
+$Y=v_{11}-v_{10}$ とすると双方の $xx$ 行の $v_{10}$ 係数は $-2i$ で、
+この後の $z$ の親関係はすべて恒等式である。後者で主 Pfaffian $P$ は恒等的に零となる。
+前者では $D=B-3h^2+6h-4=0$ で $P=0$ であるから、以下 $D\ne0$ とする。
+
+他方を $N=p_0x+a_0y+b_0z\bmod w$, $wN=ijNw$ と書く。
+$(v_1,v_3)=e(a_0,-p_0)$, $e\ne0$ である。$j=i$ は $wN+Nw\ne0$ より除かれ、
+$j=1$ は節\ref{subsec:scalar-quarter-b2s-ex336-one-positive-rigidity}で除かれる。
+$j=-1$ では標識交換による上記二枝の認識を $w$ に適用する。
+$N=x+(g+1)y-g(g+1)z$, $g^3-Bg+A=0$ を得る。
+$g=h$ なら元の $w$ の親関係の $wy,yz,xx$ 行で三位相を消すと $xy,xz$ のイデアルに
+$P$ の単元倍が属する。$g\ne h$ なら $B=h^2+hg+g^2$ で $h-g-2\ne0$ は $D\ne0$ から従う。
+$wy,yz$ の消去後、$xx,xy,xz$ のイデアルへの同じ所属が成立する。
+
+\paragraph{無限遠の方向と二平面の交差.}
+ここから $j$ は有限で $j\ne i,1,-1$ とする。
+$p_0=0,a_0=1$ のとき $zy,wx,xx$ で $v_9,v_8,Y$ が決まる。
+$yz,yy$ の単元ピボットで $b_0,B$ を決めると $j=-i$ で $P=0$。
+$j\ne-i$ のとき $xy$ 行で $h$ も回収でき、
+$(zw,zy,wz,yz,zx,wx,xw,yw)$ の八次 Pfaffian が既知の単元を除き $P$ を割る。
+$p_0=1$ のとき $q=h-1-a_0$, $R=b_0+h^2-h(q+1)$ とする。
+$wy,xy$ で $v_8,Y$ が決まる。$q=0,j\ne-i$ では $yz,zy$ の $R$ を消すと
+単元倍の $D$ が残る。$q=0,j=-i$ では $yz$ で $R$ を決めると $xz$ が単元となる。
+
+\paragraph{横断チャート.}
+$q\ne0$ ではさらに $zy$ で $v_9$ が決まる。$j=-i$ なら $yz$ で $R$ が決まり、
+$xz$ は $e=q/4$ を強制する。この値で非零の $xx$ 行は元 $P$ を単元の局所化で割る。
+以下 $j\ne-i$ とする。$yz,zx$ の二行は $(D,R,h,1)$ について線形である。
+係数の二次小行列式を列 $0,1,2,3$ の番号で $m_{ab}$ とする。
+$q\ne2$ のとき $m_{12}$ は単元で
+\[
+ m_{13}=-m_{12}(q+2)/3,\qquad m_{32}=m_{12}(q+2)^2/6.
+\]
+$(m_{12},-m_{10},-m_{02})$ の共通単元因子を取り除いたものを $(d,c_1,c_2)$ とすると、
+この二行は一つの単元 $t$ により
+\[
+ D=dt,\qquad h=(q+2)/3+c_1t,\qquad R=-(q+2)^2/6+c_2t
+\]
+と解ける。以下の計算は常に $\mathbb Q(i)$ 係数で、元の語の生成にもこの体しか要しない。
+
+$(u,v,s,l)=(z,L,w,N)$、六語を $\mathcal B=(us,ul,su,sv,uv,sl)$ とする。
+$j\ne0$ では $\mathcal B$ に $vs,lu$ を加えた Pfaffian に上記グラフを代入し、
+既知の単元因子を除いたもの $G$ は $q,j,e$ のみに依存する。
+主 $P$、$xx$ 行および末尾を $(vs,vv),(lu,vv)$ とした二 Pfaffian は
+既知単元因子を除くと $t$ に関し一次となる。後三者の各々を $F$ とすれば
+\[
+ G\mid F\partial_tP-P\partial_tF .
+\]
+よって $G=F=0$, $P\ne0$ なら三つの $F|_{t=0}$ も零になる。
+しかし $G$ とこの三定数項から単元因子を除いたイデアルに
+$q(q-2)ej(j^2-1)(j^2+1)$ の冪が属する。
+$j=0$ の場合は $\mathcal B$ の末尾を $ls$ に替える。
+この枠と $vs,lu$ または $lu,vv$ の二 Pfaffian、および $xx$ 行の
+三変数 $(t,q,e)$ のイデアルに元 $P$ の既知単元倍が属する。
+
+最後に $q=2$ とする。列 $1,2,3$ のすべての二次小行列式が零であり $D\ne0$ なので
+$m_{03}=0$ である。この式は既知単元倍の
+$(ij+1)e+(1-i)(j-1)/2$ であり、$e$ を決める。
+$yz$ から $h$ を単元係数で回収した後は $(D,R,j)$ の三変数だけが残る。
+$(zw,zy,wz,yz)$ からの八つの元八次 Pfaffian と $xx$ 行のイデアルに
+元 $P$ の単元倍が属する。ここでは $j=0$ も含む。
+$j=\infty$ は語の反転と係数の共役で $z$ の負の例外比率を保ったまま $j=0$ に移る。
+反対の巡回符号は全係数の共役で従う。
+
+元の巡回核に基づく認識とすべての親行は
+\path{code/scalar_quarter_b2s_ex337_negative_parent.py}、
+二つの負の親、無限遠方向、交差方向および $j=-i$ の恒等式と所属は
+\path{code/verify_scalar_quarter_b2s_ex337_negative_closed.py}、
+横断グラフと残る三変数の全所属は
+\path{code/verify_scalar_quarter_b2s_ex337_negative_transverse.py} が再計算する。
+\end{proof}

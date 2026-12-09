@@ -1,0 +1,31 @@
+\subsection{被約一点、二個の $a$ 成分が零の場合の直線基点ネットの排除}
+\label{subsec:scalar-quarter-onepoint-ex327-line-net-empty}
+スカラー中山 $\pm iI$、純交換子零、被約一点射影の $K=0$ の全域で、
+三次元の平面ネット $W$ の基点が正次元になることはない。
+\begin{proof}
+平面二次式三元の共通曲線は、その独立性により共通直線 $z=0$ で、
+$W=zT$ である。$P=\mathbb P(\operatorname{Ann}(z))\simeq\mathbb P^1$ と置く。
+節\ref{subsec:scalar-quarter-onepoint-ex326-triangular-complete}の元の行列の議論から、
+$P$ の全点で $C_p=L_p-iR_p$ と $S_p=Z(p,p,-,-)$ は $E$ の独立な二元で、
+両方とも $J_p(S)=S(-,p)-iS(p,-)$ の核に入る。
+$C_p\wedge S_p$ の三成分は共通零点を持たない二元三次式なので、
+$P\to\mathbb P(\bigwedge^2 E)$ の直線束 $\mathcal O(1)$ の引き戻しは $\mathcal O_P(3)$ である。
+
+もし $J_p$ が直線上で恒等的に零でなければ、固定したある $v\in T^*$ について
+$S\mapsto J_p(S)(v)$ は $E^*$ 値の非零一次式である。その定める有理写像は
+共通因子を消すと次数高々一の射になる。
+他方、$\mathbb P(\bigwedge^2 E)\simeq\mathbb P(E^*)$ の下で、二元 $C_p,S_p$ の張る平面を零化することにより、
+これは上の三次の射と稠密開集合上で一致する。両射の一致により直線束の次数が矛盾する。
+
+従って $J_p$ は恒等的に零で、$S(x,p)=iS(p,x)$ が全 $S\in E$、全 $x\in T^*$
+および $p\in\operatorname{Ann}(z)$ で成立する。
+$E\to W$ の同型により可換像 $z^2$ を持つ $S$ を取る。
+$S(x,p)+S(p,x)=0$ なので両値とも零、従って $S=z^2$ である。
+すると $TE\cap ET$ は $z^3$ と $G$ の二つの独立元を含む。
+実際 $G$ が $z^3$ の倍ならその両端収縮は $E$ を張らない。
+元の四生成元六関係空間 $R$ で $VR\cap RV$ を取ると、
+これらに加え、$T^*$ の基底による四次トップの三つの左収縮も入る。
+各収縮の $a$ を含む部分から $L_p,R_p$ が別の位置で読み取れ、
+$p\mapsto C_p$ の単射性により三つは $T^{\otimes3}$ を法として独立である。
+従って $\dim A_3=64-48+\dim(VR\cap RV)\ge21$ となり、所定値 $20$ に反する。
+\end{proof}

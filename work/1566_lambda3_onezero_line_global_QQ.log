@@ -1,0 +1,31 @@
+ONEZERO_GLOBAL_INPUT_READY line {'equations': 49, 'variables': ('v8', 'v9', 'v10', 'v13', 'z', 'yy', 'u'), 'characteristic': 0, 'serialization': 'Expandedintegercoefficients;everypolynomialindependentlyroundtripped'}
+ONEZERO_GLOBAL_MSOLVE_FINISHED line 0 SECONDS 0.16085847400245257 -------------
+
+
+---------- COMPUTATIONAL DATA -----------
+[11][13][4][1][1][1]
+#polynomials to lift             31
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+multi-mod overall(elapsed)      0.01 sec
+learning phase                  0.00 Gops/sec
+application phase               0.00 Gops/sec
+-----------------------------------------
+
+multi-modular steps
+------------------------------------------------------------------------------------------------------
+{1}{2}<90.32%><100.00%>{4}<100.00%>
+------------------------------------------------------------------------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+Max coeff. bitsize               50
+#primes                           5
+#bad primes                       0
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+CRT     (elapsed)               0.00 sec
+ratrecon(elapsed)               0.00 sec
+-----------------------------------------

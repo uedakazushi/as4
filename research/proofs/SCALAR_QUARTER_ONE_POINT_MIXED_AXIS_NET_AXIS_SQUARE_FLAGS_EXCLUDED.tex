@@ -1,0 +1,56 @@
+\clearpage
+\section{一点混合軸ネットの平方軸の旗}
+\begin{theorem}\label{thm:scalar-quarter-one-point-mixed-axis-net-axis-square-flags-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持、
+平面制限 $D_1=\langle c^2,d^2,b(c+d)\rangle$ とする。
+$U\cap aV=\langle a^2,ac\rangle$ または $\langle a^2,ad\rangle$ となる全持ち上げは、目標 AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+$c,d$ の交換は $D_1$ を保存するので、$ac$ の旗だけを扱えばよい。
+全グラフを
+\[
+ \langle a^2,ac,c^2+uab+vad,d^2+wab+xad,b(c+d)+yab+zad\rangle
+\]
+と書く。$c\mapsto c+(-y+x/2)a,d\mapsto d-xa/2,b\mapsto b-za$ により
+\[
+ C(u,v,w)=\langle a^2,ac,c^2+uab+vad,d^2+wab,b(c+d)\rangle   \tag{Q1MA-1}
+\]
+へ移る。$a^2,ac$ の倍数を取り除く基底変換の行列式は一である。
+対角変換 $(a,b,c,d)\mapsto(Aa,Bb,Cc,Cd)$ は
+$(u,v,w)\mapsto(ABu/C^2,Av/C,ABw/C^2)$ と作用する。
+$u,w$ の共通重みと $v$ の重みは独立なので、六模型
+\[
+ (u,v,w)=(1,\epsilon,t),\quad(0,\epsilon,1),\quad(0,\epsilon,0),
+ \qquad \epsilon=0,1,\quad t\in k                           \tag{Q1MA-2}
+\]
+で全係数を覆う。
+
+完全巡回核の次元と小行列式は次の通りである。
+\[
+\begin{array}{c|r|r|l|l}
+ (u,v,w)&n&\det N_0&\det M_0&\text{処理}\\\hline
+ (1,0,t),\ t\ne0,1&3&6&(-512+512\mathrm i)t(t-1)&H=0\\
+ (1,1,t),\ t\ne0,1&3&6&(128-128\mathrm i)t(t-1)&H=0\\
+ (0,0,1)&3&1&1024\mathrm i&H=0\\
+ (0,1,1)&3&6&-256+256\mathrm i&H=0\\
+ (0,0,0)&4&1&-512&H_2^2\in I\\
+ (0,1,0)&4&12&128\mathrm i&H_2^2,H_3^2,H_6^2\in I\\
+ (1,0,0)&3&6&-512&H=0\\
+ (1,1,0)&3&6&256\mathrm i&H=0\\
+ (1,0,1)&4&6&1024&H_1^2,H_2^2,H_4^2\in I\\
+ (1,1,1)&4&12&64\mathrm i&H_1^2,H_2^2,H_3^2,H_4^2,H_6^2\in I
+\end{array}                                                       \tag{Q1MA-3}
+\]
+$I$ は位相変換後の交代行列の $8\times8$ Pfaffian イデアルである。
+表の境界核の核小行列式は保存データの基底による。
+全十核に対し、制約行列と核行列の積の零、小行列式、$C$ と $H$ を直接再計算する。
+表の六核は $H$ 恒等零である。残る四核では、表に記したもの以外の $H$ 成分は恒等零で、
+計十二本の包含を明示的多項式恒等式として保存した。
+従ってどの核でも $I=0$ なら $H=0$ となり、必要条件 $H\ne0$ に矛盾する。
+一般族の両境界 $t=0,1$ を別核で処理したので、全係数が排除される。
+\end{proof}
+検証器は十完全核、十二所属恒等式と全座標変換を厳密計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_mixed\_axis\_net\_}
+\newline\texttt{axis\_square\_flags\_excluded.py}
+\par
+他の $\ell=c+kd$ の平方旗、平方なし旗、独立監査と全体分類は未完了である。

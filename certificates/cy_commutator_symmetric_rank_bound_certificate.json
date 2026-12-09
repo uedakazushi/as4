@@ -1,0 +1,219 @@
+{
+  "status": "PASS",
+  "scope": "Universal bound rank(SS)>=6-2 dim(R intersect Lambda²V), plus all U=dV+kq candidates.",
+  "universal_cross_block_minors": [
+    {
+      "u": 1,
+      "SS_rank": 0,
+      "minor_size": 2,
+      "determinant": "-1"
+    },
+    {
+      "u": 1,
+      "SS_rank": 1,
+      "minor_size": 1,
+      "determinant": "z0"
+    },
+    {
+      "u": 2,
+      "SS_rank": 0,
+      "minor_size": 4,
+      "determinant": "1"
+    },
+    {
+      "u": 2,
+      "SS_rank": 1,
+      "minor_size": 3,
+      "determinant": "-z0"
+    },
+    {
+      "u": 2,
+      "SS_rank": 2,
+      "minor_size": 2,
+      "determinant": "z0*z1"
+    },
+    {
+      "u": 3,
+      "SS_rank": 0,
+      "minor_size": 6,
+      "determinant": "-1"
+    },
+    {
+      "u": 3,
+      "SS_rank": 1,
+      "minor_size": 5,
+      "determinant": "z0"
+    },
+    {
+      "u": 3,
+      "SS_rank": 2,
+      "minor_size": 4,
+      "determinant": "-z0*z1"
+    },
+    {
+      "u": 3,
+      "SS_rank": 3,
+      "minor_size": 3,
+      "determinant": "z0*z1*z2"
+    },
+    {
+      "u": 4,
+      "SS_rank": 0,
+      "minor_size": 8,
+      "determinant": "1"
+    },
+    {
+      "u": 4,
+      "SS_rank": 1,
+      "minor_size": 7,
+      "determinant": "-z0"
+    },
+    {
+      "u": 4,
+      "SS_rank": 2,
+      "minor_size": 6,
+      "determinant": "z0*z1"
+    },
+    {
+      "u": 4,
+      "SS_rank": 3,
+      "minor_size": 5,
+      "determinant": "-z0*z1*z2"
+    },
+    {
+      "u": 4,
+      "SS_rank": 4,
+      "minor_size": 4,
+      "determinant": "z0*z1*z2*z3"
+    },
+    {
+      "u": 5,
+      "SS_rank": 0,
+      "minor_size": 10,
+      "determinant": "-1"
+    },
+    {
+      "u": 5,
+      "SS_rank": 1,
+      "minor_size": 9,
+      "determinant": "z0"
+    },
+    {
+      "u": 5,
+      "SS_rank": 2,
+      "minor_size": 8,
+      "determinant": "-z0*z1"
+    },
+    {
+      "u": 5,
+      "SS_rank": 3,
+      "minor_size": 7,
+      "determinant": "z0*z1*z2"
+    },
+    {
+      "u": 5,
+      "SS_rank": 4,
+      "minor_size": 6,
+      "determinant": "-z0*z1*z2*z3"
+    },
+    {
+      "u": 5,
+      "SS_rank": 5,
+      "minor_size": 5,
+      "determinant": "z0*z1*z2*z3*z4"
+    },
+    {
+      "u": 6,
+      "SS_rank": 0,
+      "minor_size": 12,
+      "determinant": "1"
+    },
+    {
+      "u": 6,
+      "SS_rank": 1,
+      "minor_size": 11,
+      "determinant": "-z0"
+    },
+    {
+      "u": 6,
+      "SS_rank": 2,
+      "minor_size": 10,
+      "determinant": "z0*z1"
+    },
+    {
+      "u": 6,
+      "SS_rank": 3,
+      "minor_size": 9,
+      "determinant": "-z0*z1*z2"
+    },
+    {
+      "u": 6,
+      "SS_rank": 4,
+      "minor_size": 8,
+      "determinant": "z0*z1*z2*z3"
+    },
+    {
+      "u": 6,
+      "SS_rank": 5,
+      "minor_size": 7,
+      "determinant": "-z0*z1*z2*z3*z4"
+    },
+    {
+      "u": 6,
+      "SS_rank": 6,
+      "minor_size": 6,
+      "determinant": "z0*z1*z2*z3*z4*z5"
+    }
+  ],
+  "conic_base_types": [
+    {
+      "residual_quadric_rank": 1,
+      "quadrics": [
+        "a**2",
+        "a*d",
+        "d**2",
+        "b*d",
+        "c*d"
+      ],
+      "multiplication_rank": 14,
+      "unique_SS_rank": 3
+    },
+    {
+      "residual_quadric_rank": 2,
+      "quadrics": [
+        "d**2",
+        "a*d",
+        "b*d",
+        "a*b",
+        "c*d"
+      ],
+      "multiplication_rank": 14,
+      "unique_SS_rank": 4
+    },
+    {
+      "residual_quadric_rank": 3,
+      "quadrics": [
+        "a**2 + b**2 + c**2",
+        "a*d",
+        "b*d",
+        "c*d",
+        "d**2"
+      ],
+      "multiplication_rank": 14,
+      "unique_SS_rank": 5
+    }
+  ],
+  "conic_base_classification": {
+    "rank1": "excluded by SS rank3 <4",
+    "rank2": "exactly the two regular classes from verifier150",
+    "rank3": "excluded by verifier149"
+  },
+  "remaining_CY_strata": {
+    "commutator_dimension1": "SS rank4 or5 only",
+    "commutator_dimension0": "SS rank6 only"
+  },
+  "limitations": [
+    "Classification of arbitrary five- and six-dimensional symmetric projections remains.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

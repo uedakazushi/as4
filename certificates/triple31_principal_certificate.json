@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "a != 0, a^8 != 1, Nakayama diag(a exp(N),a^-3), N principal nilpotent",
+  "invariant_tensor_dimension": 7,
+  "elimination": "Exact equality of two polynomial ideals over Q; no parameter localization",
+  "sole_parameter_equation": "(b^2-2*d)*(3*e-b)=0",
+  "outer_contraction_minors": [
+    1,
+    1
+  ],
+  "quadratic_overlap": "zyx; discrepancy (b^2-2*d)*(3*e-b)*x^3/3",
+  "centralizer_action": "c -> c+2*v*(b-3*e); b,d,e fixed",
+  "orbit_representatives": [
+    "e=b/3; arbitrary b,d,c",
+    "d=b^2/2; c=0; 3*e != b"
+  ],
+  "isomorphism_classes_fixed_a": "k^3 disjoint union (k times k*)",
+  "automorphism_groups": [
+    "Gm^2 times Ga^2",
+    "Gm^2 times Ga"
+  ],
+  "limitations": "Homological proof and exhaustiveness are in TRIPLE31_PRINCIPAL.tex; independent audit and other Jordan types remain."
+}

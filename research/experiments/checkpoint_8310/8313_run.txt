@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8313_quadratic_carrier_number_field_units.py", line 4, in <module>
+    resource.setrlimit(resource.RLIMIT_AS,(768*1024**2,768*1024**2));start=time.monotonic();m=importlib.import_module('8218_univariate_quotient_lift');k,t=S.symbols('k tau');z=(-1+S.sqrt(-3))/2;K=S.QQ.alg_field(z);data=json.load(open('work/8312_quadratic_carrier_actual_numerators.json'))
+                                                                                                                                                                                                    ^^^^^^^^^^^^^^
+AttributeError: 'RationalField' object has no attribute 'alg_field'. Did you mean: 'get_field'?

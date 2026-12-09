@@ -1,0 +1,38 @@
+{
+  "status": "PLANNED_NOT_IMPLEMENTED_SOURCE_AXPY_PRECONDITIONER",
+  "current_verified_Gauss_pivots": 149,
+  "current_prefix": "/tmp/as4-research/7800_S21_original_L_batch22",
+  "current_RAW_sha256": "f8fc9b4fe931d4fa176206f1d28062d877ca3c955157fcfec03d55b11a42d39a",
+  "current_dimensions": [699, 333, 3],
+  "current_unknown_N_terms": 35279699,
+  "warning": "Current term count exceeds the 33M Gaussian admission guard. Do not repeatedly run zero-step Gaussian cycles or silently increase guards. Try actual elementary source reduction; if a later bounded guard change is needed, justify measured memory and disk bounds explicitly.",
+  "coefficient_candidates": "work/7832_batch22_constant_difference_coefficients.json",
+  "candidate_count": 517,
+  "coefficient_independent_control": "work/7834_constant_difference_unitizer_independent_control_certificate.json",
+  "concrete_first_operation": {
+    "source_a": 158,
+    "source_b": 165,
+    "row": 49,
+    "old_row_a": "-10080*k^5*tau^4*(tau-18)",
+    "old_row_b": "-1008*k^6*tau^4*(tau-22)",
+    "lambda": "10/k",
+    "operation": "C_a_new=C_a_old-lambda*C_b",
+    "new_row": "-40320*k^5*tau^4",
+    "inverse": "C_a_old=C_a_new+lambda*C_b",
+    "already_performed": false
+  },
+  "implementation": [
+    "Build new native producer and an independently compiled literal source-AXPY replay verifier. Keep AS4V21 coefficient matrix serialization and the frozen 7790 arithmetic/I/O. Do not change permanent pinned formal code.",
+    "Preview candidate full columns A-lambda B using actual current coefficients, before applying. Prefer strict reduction in unknown numerator term mass; also verify the intended row becomes a known unit. If a candidate A or B was changed earlier in a batch, recompute and verify the actual coefficient pattern; never trust stale pair metadata.",
+    "First actual trial may be just the explicit pair158/165; compute full-column old/new term mass before deciding. For resource reduction, a batch of strictly mass-decreasing source AXPYs can avoid repeated whole-matrix serialization. Target columns remain byte-identical.",
+    "Literal trace must record actual source A/B keys, all literal lambda q/N/S21 exponents, source roles, input/output RAW hashes, step order, and optional admitted row. Source AXPY does not require an invertible pivot coefficient: it is an elementary invertible source basis operation by its explicit inverse.",
+    "Independent replay reads exact actual input and trace, checks roles and every changed component in ZZ, and compares every actual final output cell including unchanged sources and targets. Verify all input/trace/output whole RAW hashes and strict gzip EOF/CRC. Add altered lambda with correct new SHA and altered output negative controls, plus an independent small Sympy example.",
+    "Provide independent literal replay-to-output restoration mode. It must recover the exact whole output RAW from input plus literal trace without the old output or candidate search. Actual storage-safe test: fully compare producer output; record and delete only that non-active candidate cache; restore the same fresh filename from the retained parent plus trace; require exact pinned output RAW SHA before promoting it.",
+    "Only after full replay and actual restoration PASS, append explicit chain.elementary_source_preconditioners record and advance active_prefix/STATE. Keep Gauss cycle list and count unchanged: source count remains 699 and the 848-minus-Gauss-count invariant still holds. Next Gauss cycle index23 starts from the new preconditioned prefix with its own parent certificate.",
+    "Use a prefix containing S21_, e.g. /tmp/as4-research/7839_S21_source_axpy_precondition01, because current Gaussian driver parent reclamation asserts that substring. Parent certificate may use accurate status prefix PASS_INDEPENDENT_LITERAL_S21_TRACE_ELEMENTARY_SOURCE_AXPY_ALL_BYTES_ZZ, accepted by current Gaussian driver. Explicitly record the new non-Gauss operation in the lineage.",
+    "Add AXPY changed-cell ZZ counts separately and include them in future all-operation cumulative totals. Current PDF counts only actual Gauss changed-cell checks. Preserve every literal operator and all proof source hashes before parent cache reclamation.",
+    "After valid source reduction, measure whether total terms fall below the current33M guard. If not, choose further strict mass reduction, a mathematically useful new unit pivot, or an explicitly measured finite resource adjustment. No unknown denominator or det inversion. All target source-membership and original AS interpretation remain open until actually proved."
+  ],
+  "alternative_storage_tool": "A reverse literal Gaussian restorer is possible: parent C_j = child C_j + lambda_j*pivot, restoring removed pivot columns in original trace key order. This could recover old parents for diagnostics without replaying all ancestry, but it is not implemented and should not delay the current source reduction task.",
+  "selection_findings": "12-candidate initial lookahead chose the same first actual pivot as old greedy. A later baseline on31.3M input performed zero steps because the old30M guard fired, so it gives no method comparison. Two-stage sampling can misestimate term growth. Do not claim speedup or termination."
+}

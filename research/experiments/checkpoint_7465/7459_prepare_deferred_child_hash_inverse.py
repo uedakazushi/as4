@@ -1,0 +1,2 @@
+from pathlib import Path
+s=Path('work/7449_stream_redundant_source_full_inverse.cpp').read_text();assert 'if(childsha!=argv[7])'in s;s=s.replace('if(childsha!=argv[7])','if(std::string(argv[7])!="-"&&childsha!=argv[7])').replace('EXACT_REDUNDANT_SOURCE_PARENT_RECONSTRUCTED_STRICT_CHILD_VIRTUAL_SOURCE_MULTIPLIER_RAW_SHA_VERIFIED_EXPECTED_PARENT_BYTES_PENDING','EXACT_STREAMED_REDUNDANT_PARENT_STRICT_CRC_CHILD_SHA_RECORDED_BINDING_DEFERRED_EXPECTED_PARENT_BYTES_PENDING');Path('work/7459_streamed_child_redundant_inverse.cpp').write_text(s)

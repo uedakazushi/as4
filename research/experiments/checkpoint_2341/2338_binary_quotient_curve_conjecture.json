@@ -1,0 +1,18 @@
+{
+  "scope": "DISCOVERY ONLY,notQQparameterproof",
+  "lambda_polynomial": "4*(t4-25t\u00b2+36)*lambda\u00b2-4t*(t\u00b2-6)*(t\u00b2+2)*lambda+(t\u00b2-6)\u00b2*(t\u00b2-7)",
+  "delta": "(t\u00b2-4)*(4t\u00b2-7)",
+  "mu_expression": "[-t*(t4-23t\u00b2+40)+6h]/[4*(t4-25t\u00b2+36)], h\u00b2=delta",
+  "modular_matches": [
+    {
+      "prime": 1000000007,
+      "matched_samples": 12
+    },
+    {
+      "prime": 1000000009,
+      "matched_samples": 12
+    }
+  ],
+  "mu_polynomial": "16*A*mu\u00b2+8*t*(T\u00b2-23*T+40)*mu+(T-1)*(T\u00b2-20*T+28), T=t\u00b2,A=T\u00b2-25*T+36",
+  "r_square": "(T-4)*(T\u00b2-8*T+10+4*t*(T-8)*mu)/(2*A)"
+}

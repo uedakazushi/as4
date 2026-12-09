@@ -1,0 +1,56 @@
+\clearpage
+\section{一点混合軸ネットの和方向平方旗の全排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-mixed-axis-net-sum-square-flag-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持、平面制限 $D_1=\langle c^2,d^2,b(c+d)\rangle$ とする。
+$U\cap aV=\langle a^2,a(c+d)\rangle$ となる全持ち上げは目標 AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+全グラフに $c\mapsto c+va/2,d\mapsto d-xa/2$ を施すと、
+係数 $y$ を $y+(v-x)/2$ と置き直して
+\[
+ K(u,w,y,z)=\langle a^2,a(c+d),c^2+uab,d^2+wab,b(c+d)+yab+zad\rangle         \tag{Q1MS-1}
+\]
+となる。対角作用は
+\[
+ (u,w,y,z)\mapsto(ABu/C^2,ABw/C^2,Ay/C,Az/B).
+\]
+$u,w$ の共通重みと $y,z$ の重みは、任意の異なる二つが独立である。
+従って全係数は次の十模型で覆われる。
+\[
+\begin{gathered}
+ K(1,t,1,z),\quad K(1,t,0,1),\quad K(1,t,0,0),\\
+ K(0,1,1,z),\quad K(0,1,0,1),\quad K(0,1,0,0),\\
+ K(0,0,1,1),\quad K(0,0,1,0),\quad K(0,0,0,1),\quad K(0,0,0,0).
+\end{gathered}                                                    \tag{Q1MS-2}
+\]
+$t,z$ は自由である。第一族は命題~\ref{prop:scalar-quarter-real-cyclic-D1-charts} で全係数が排除済みである。
+以下の七模型は表の完全巡回核上で $H$ 恒等零となる。
+\[
+\begin{array}{c|r|r|l}
+ (u,w,y,z)&n&\det N_0&\det M_0\\\hline
+ (1,t,0,1),\ t\ne1&5&1&(128+128\mathrm i)(t-1)^2\\
+ (0,1,1,z)&5&-8&-256+256\mathrm i\\
+ (0,1,0,1)&5&8&-128-128\mathrm i\\
+ (0,1,0,0)&5&4&-128+128\mathrm i\\
+ (0,0,1,1)&5&1&2048\\
+ (0,0,1,0)&5&1&1024\mathrm i\\
+ (0,0,0,0)&7&1&-128+128\mathrm i
+\end{array}                                                       \tag{Q1MS-3}
+\]
+残る場合は全て平面 $c+d=0$ によって処理する。
+$K(1,t,0,0)$ の制限は
+\[
+ \langle a^2,c^2+ab,c^2+tab\rangle.
+\]
+$t\ne1$ では基底変換の小行列式 $t-1$ が非零なので、$\langle a^2,c^2,ab\rangle$ と一致し、$D_0$ ネットの全排除に帰着する。
+$t=1$ では二次元束 $\langle a^2,c^2+ab\rangle$ であり、定理~\ref{thm:scalar-quarter-one-point-plane-pencil-excluded} に反する。
+$K(1,1,0,1)$ の制限は $\langle a^2,ac,c^2+ab\rangle$ で、既排除の曲線状ネットである。
+$K(0,0,0,1)$ の制限は $\langle a^2,ac,c^2\rangle$ で、既排除の二次肥厚ネット $F$ である。
+全ての平面は被約支持点 $[0:1:0:0]$ を含み、制限空間の等号と次元を厳密計算で確認している。
+従って各既証定理の仮定を満たし、十模型の全係数が排除される。
+\end{proof}
+検証器は七完全核、全グラフ正規化と対角作用、四種類の平面変更を再計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_mixed\_axis\_net\_}
+\newline\texttt{sum\_square\_flag\_excluded.py}
+\par
+平方なし旗、独立監査、新規性と全体分類は未完了である。

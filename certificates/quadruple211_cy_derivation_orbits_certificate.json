@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "Schur_solution": {
+    "c7": "0",
+    "c8": "-c10",
+    "c11": "0",
+    "c20": "c24",
+    "c22": "c26",
+    "c29": "0"
+  },
+  "derivation": [
+    "a**2*c10 + a*b*(c21 - c24) + a*c*(-c25 + c26) - b**2*c28 - b*c*c30 - c**2*c31",
+    "a**2*c2 + a*b*(-c10 + c17) + a*c*c23 + b**2*c24 + b*c*(c25 + c26) + c**2*c27",
+    "-a**2*c1 - a*b*c16 - a*c*(c10 + c17) - b**2*c19 - b*c*(c21 + c24) - c**2*c26"
+  ],
+  "divergence": "0",
+  "parameter_map_rank": 15,
+  "conic_normal_types": [
+    "bc+k a^2",
+    "ac-b^2",
+    "b^2+k a^2",
+    "ab",
+    "k a^2"
+  ],
+  "nondegenerate_weights": {
+    "D1": 1,
+    "D2": -1,
+    "U": 2,
+    "V": -2,
+    "C": 3,
+    "T": -3,
+    "E": 1,
+    "F": -1,
+    "B": 0
+  },
+  "nondegenerate_involution": "(D1,D2,U,V,C,T,E,F,B) -> (-D2,-D1,-V,-U,-T,-C,-F,-E,-B)",
+  "parabola_actions": {
+    "1": {
+      "D1": "3*B*x**2 + C*x**2 + D1 + 2*D2*x + 4*E*x**3 + 5*F*x**4 + 2*T*x**5 + U*x + 2*V*x**3 - 2*x**4",
+      "D2": "B*x + D2 + E*x**2 + 2*F*x**3 + T*x**4 + V*x**2 - x**3",
+      "U": "4*B*x + 2*C*x + 10*E*x**2 + 16*F*x**3 + 8*T*x**4 + U + 4*V*x**2 - 6*x**3",
+      "B": "B + 2*E*x + 6*F*x**2 + 4*T*x**3 + 2*V*x - 3*x**2",
+      "V": "2*F*x + 2*T*x**2 + V - 2*x",
+      "C": "C + 6*E*x + 12*F*x**2 + 8*T*x**3 - 3*x**2",
+      "E": "E + 4*F*x + 4*T*x**2 - x",
+      "F": "F + 2*T*x",
+      "T": "T"
+    },
+    "-1": {
+      "D1": "3*B*x**2 + C*x**2 + D1 + 2*D2*x + 4*E*x**3 + 5*F*x**4 + 2*T*x**5 + U*x + 2*V*x**3 - 2*x**4",
+      "D2": "-B*x - D2 - E*x**2 - 2*F*x**3 - T*x**4 - V*x**2 + x**3",
+      "U": "-4*B*x - 2*C*x - 10*E*x**2 - 16*F*x**3 - 8*T*x**4 - U - 4*V*x**2 + 6*x**3",
+      "B": "B + 2*E*x + 6*F*x**2 + 4*T*x**3 + 2*V*x - 3*x**2",
+      "V": "-2*F*x - 2*T*x**2 - V + 2*x",
+      "C": "C + 6*E*x + 12*F*x**2 + 8*T*x**3 - 3*x**2",
+      "E": "-E - 4*F*x - 4*T*x**2 + x",
+      "F": "F + 2*T*x",
+      "T": "-T"
+    }
+  },
+  "parabola_normalization": "E=2V; C2 negates D2,U,V,T, fixes D1,B,C,F",
+  "scope": "Ore structure for the full Q_0(-1) chart; complete orbits for q=bc+k a^2 and q=ac-b^2 only. Three remaining conic types and independent audit remain."
+}

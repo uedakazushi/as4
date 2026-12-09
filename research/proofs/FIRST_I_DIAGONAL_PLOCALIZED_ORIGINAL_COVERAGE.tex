@@ -1,0 +1,105 @@
+\section{主Pf局所化だけを用いた元候補網羅開の拡張}
+\label{sec:first-I-diagonal-Plocalized-original-coverage}
+構成族の全閉AS判定が完成したので、元候補の網羅性へ戻る。
+旧網羅開にあった$LMGH$可逆条件は、必要代数全体の直積分解のための条件であった。
+主Pf単元部分の網羅性には次の弱い補題で十分である。
+
+\begin{lemma}\label{lem:torsionfree-P-localized-quotient}
+$B$を整域、$K$をその分数体とする。
+$A$を有限な$B$代数で、$B$加群としてtorsionfreeとする。
+全射$A\to C$の核を$I$、$P\in A$とする。
+$\dim_K I_K\le m$で、$(I_K)_P=0$なら
+\[
+                    P^m I=0,\qquad A_P\xrightarrow{\sim}C_P.
+ \tag{PLC1}
+\]
+\end{lemma}
+\begin{proof}
+有限次元$K$空間$I_K$への$P$倍写像は、その$P$局所化が零なので冪零である。
+Cayley--Hamiltonから$P^mI_K=0$となる。
+$I\subset A$は基底$B$上torsionfreeなので、分数体で零となる$P^mI$は元から零である。
+局所化した全射の核は$I_P=0$であり、(PLC1)を得る。
+分類する非可換AS代数の整域性は仮定していない。
+ここでの$B$は可換な係数基底であり、$A$も候補を表す可換係数代数である。
+\end{proof}
+
+二枝が衝突する場合もこの補題は使える。
+例えば$A=\mathbb Q[s,x]/(x^2-sx)$、$C=\mathbb Q[s]$、$x\mapsto0$、$P=x-s$なら
+$P\ker(A\to C)=0$である。
+$s=0$のfiberは非被約であるが、$A_P=C_P$はその境界を含む基底上で正しい。
+
+\subsection{元三minorだけで指定する係数開}
+元の索引付き実行列式$\delta_{1132},\delta_{471},\beta_{330}$は(DCP14)と同じものとし、
+\[
+ \mathcal V=D\bigl(t(n+1)(n-3)(T-4)
+                  \delta_{1132}\delta_{471}\beta_{330}\bigr),\qquad T=t^2
+ \tag{PLC2}
+\]
+と置く。元全行列・全行列索引は既存固定証明書
+\path{certificates/first_I_diagonal_indexed_closed_coverage_open.json.gz}のものを保持する。
+$LMGH$は(PLC2)で反転していない。
+
+\begin{theorem}\label{thm:first-I-diagonal-Plocalized-original-coverage}
+$\mathcal V$の全幾何学的閉係数で、元の主Pf単元必要候補schemeは
+構成$K_{12}$の主Pf単元部分に正確に一致する。
+従って元主Pf単元対象ASはその構成点で尽くされ、
+全構成主Pf単元点はKoszul AS四次元である。
+この開上で全次数付き同型判定、全自己同型群$\mathbb G_m$と非自明単冪なしの結論も成立する。
+fiberを常に十二個の被約点と数える主張ではない。
+\end{theorem}
+\begin{proof}
+まず三一次式を課す前の元$1365\times1665$四次源を使う。
+旧の全多項式上界により、元$PL_1,PL_2$を加えた全$1133$minorは恒等零である。
+$\delta_{1132}$単元なら両標的は元源の列空間に入る。
+$P$単元部分で$L_1=L_2=0$、実反射から$L_0=0$も必要となる。
+この議論は$LMGH$の単元性を使わない。
+
+多項式split$B_0=(I-GL)E$で九変数へ移す。
+全十五二次式の四十五二次倍と全四百九十五Pfaffianの元四次行列について、
+全$472$minorは既証の多項式上界により零である。
+従って$\delta_{471}$単元で四次余核は局所自由階数二十四である。
+$\beta_{330}$単元は$v_{11}=0$の四次境界の全射性を与える。
+これにより$v_{11}=1$の必要代数$A$は二十四元で生成される有限係数代数である。
+四次余核からの全射は一般体で同じ長さ二十四なので、
+その核は基底torsionである。局所自由な四次余核はtorsionfreeであるため、核は零となる。
+従って$A$は有限flat二十四次である。
+ここまでにも$LMGH$は使わない。
+
+元の全閉射影埋込みと構成被覆のflat性により、$K_{12}$は必要schemeの閉部分schemeである。
+元の三一次式も一般体で構成被覆上零であり、
+可逆層の押し出しが基底torsionfreeなので全被覆で零となる。
+境界全射性から$K_{12}$全体が$v_{11}\ne0$に入る。
+従って$C=\mathcal O(K_{12})$は$A$の有限flat十二次の商である。
+
+一般体では既証の元網羅性から$(A_K)_P=(C_K)_P$である。
+$I=\ker(A\to C)$の一般次元は十二であり、
+補題から$P^{12}I=0$および$A_P=C_P$を全係数基底上で得る。
+$P=0$での二つの閉包の交差や非被約構造は、この局所化の結論を妨げない。
+構成点の全閉AS必要十分性は前節の完成定理による。
+全同型・自己同型・単冪もその一様定理へ接続する。
+\end{proof}
+
+\subsection{旧Pf零因子上での実質的拡張}
+全元源を新しく生成した実minor値は次の通りである。
+有限体は$p=1009$であり、有理数の分母は全て単元である。
+\[
+\begin{array}{c|r|r|r|r}
+ (n,t)&\delta_{1132}&\delta_{471}&\beta_{330}&\text{旧零因子}\\\hline
+ (-17/5,14/5)&133&533&142&H=0\\
+ (5/4,\sqrt2/2)&715&981&922&G=0
+\end{array}
+ \tag{PLC3}
+\]
+第二行では$\mathbb Q[q]/(q^2-2)$の$q\mapsto439$という適切な素点を使い、
+$439^2=2\bmod1009$と分母二の単元性を確認した。
+両点で旧$D=(T-4)LMGH$は標数零でも厳密に零であり、
+三minorは標数零で非零である。
+従って$\mathcal V$は旧$\mathcal U$より実質的に大きく、
+特に$G,H$曲線上に元AS分類の新しい非空開を与える。
+非零有限値を全閉網羅性の証明に代用してはいない。
+全閉結論は(PLC1)と元多項式階数条件から得たものである。
+
+同じ試行の$L=0$の$(8,3)$と$M=0$の$(4,3)$では選択三minorが全て零だった。
+これらの点が非ASであるという結論は導かない。
+三minor開の外の元候補網羅性、構成外主Pf零点、他形式と全AS四次元は未完である。
+検証器は\path{code/verify_first_I_diagonal_Plocalized_original_coverage.py}である。

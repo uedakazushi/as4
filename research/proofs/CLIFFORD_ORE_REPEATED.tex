@@ -1,0 +1,146 @@
+\section{立方の和から得られる完全交差双対とOre族}\label{sec:clifford-ore-repeated}
+前節で排除しなかった$D$型の$(A_1,A_2)=(x_1^3+x_2^3,0)$から、次の族が得られる。
+この構成は二次双対の可換完全交差を使い、四生成表示がPBWであるとは仮定しない。
+新規性・先行研究における名称の同定は未確認である。
+
+\begin{theorem}\label{thm:clifford-ore-repeated}
+$a^4=-1$, $t\ne0$, $\epsilon\in\{1,-1\}$とする。$\mathcal G^{\epsilon}_{a,t}$を生成元$X,Y,S,Z$と関係
+\begin{align*}
+X^2+\epsilon a^2Z^2&=0,&Y^2+a^3tZ^2&=0,&SZ+\epsilon aZS&=0,\\
+XS+a^3SX&=0,&YS+a^3SY&=0,&
+(X+\epsilon atY)Z+\epsilon Z(X+\epsilon atY)&=0
+\end{align*}
+で定義する。これは本研究のAS正則対象であり、中山行列は
+$\operatorname{diag}(a,a,-a,-a)$である。
+この族内の同型条件は
+\[
+\mathcal G^{\epsilon}_{a,t}\simeq\mathcal G^{\epsilon'}_{a',t'}
+\quad\Longleftrightarrow\quad
+a'=a,\quad\epsilon'=\epsilon,\qquad t'^3=t^3\ \text{または}\ t'^3=\frac{a^2}{t^3}.
+\]
+次数付き自己同型群は
+\[
+\Aut_{\gr}(\mathcal G^{\epsilon}_{a,t})\simeq
+\begin{cases}
+(\Gm)^2\times C_2,&t^6\ne a^2,\\
+(\Gm)^2\times C_4,&t^3=\epsilon a,\\
+(\Gm)^2\times C_2\times C_2,&t^3=-\epsilon a.
+\end{cases}
+\]
+この族のどの点も、既存の$\mathcal F,\mathcal E,Q,V$の点と同型ではない。
+ただし、$D$型の残余全体や重複境界全体の網羅性は主張しない。
+\end{theorem}
+
+\begin{proof}
+\textbf{正符号の三生成部分の完全交差双対。}
+まず$\epsilon=1$とする。
+$B$を$X,Y,Z$と三関係
+\[
+X^2+a^2Z^2=0,\quad Y^2+a^3tZ^2=0,\quad
+(X+atY)Z+Z(X+atY)=0
+\]
+で定義する。その二次双対は可換代数
+\[
+E=\Bbbk[x,y,z]/\bigl(xy,\ (y-atx)z,\ z^2-a^2x^2-a^3t y^2\bigr)
+\]
+である。三つの二次式の共通零点は原点だけである。
+実際$xy=0$で、$x=0$なら$yz=0$、$y=0$なら$xz=0$となり、
+第三式と$a,t\ne0$から残りも零になる。
+従って多項式環のCohen--Macaulay性により、この三つの二次式は正則列である。
+
+ここで使う「可換な二次完全交差はKoszul」という事実は、次の線型解消で確認できる。
+一般に$E=\Bbbk[x_1,\ldots,x_n]/(q_1,\ldots,q_m)$で二次正則列を取る。
+$E$上のKoszul複体に、ホモロジー次数2・内部次数2のdivided-power変数$f_j$を加え、
+$q_j=\sum_i x_i\ell_{ji}$に対して$df_j=\sum_i\ell_{ji}e_i$と定める。
+元のKoszulホモロジーは正則列のKoszul解消から、これら$m$個の次数1類の外積代数である。
+divided-power次数でのスペクトル系列の次頁は
+$\Lambda([df_1],\ldots,[df_m])\otimes\Gamma(f_1,\ldots,f_m)$で、$f_j$を対応する外積生成元へ送る。
+これは正のホモロジー次数でホモロジーが零となり、各内部次数で有限なフィルトレーションなので収束する。
+得られた自由解消は全ての生成元の内部次数とホモロジー次数が一致し、微分係数が一次である。
+従って$E$はKoszulである。
+
+今回の$E$は、辞書式順序$z>y>x$で
+\[
+xy,\quad yz-atxz,\quad z^2-a^2x^2-a^3t y^2,\quad
+x^2z,\quad y^3-x^3,\quad x^4
+\]
+をGr\"obner基底に持つ。従って基底は
+\[
+1;\quad x,y,z;\quad x^2,y^2,xz;\quad x^3
+\]
+である。トップ係数$x^3\mapsto1$による次数1と2の積の行列は
+$\operatorname{diag}(1,1,a^2)$で可逆である。
+これで$E$のFrobenius性とHilbert級数$(1+t_0)^3$を得る（$t_0$は級数変数）。
+Koszul双対性により$B$もKoszulで、Hilbert級数$(1-t_0)^{-3}$、大域次元3のAS正則代数である。
+
+\textbf{Ore拡大と中山行列。}
+$\sigma(X)=aX$, $\sigma(Y)=aY$, $\sigma(Z)=-aZ$は$B$の可逆自己同型である。
+上の六関係はちょうど$B[S;\sigma]$の関係$Sb=\sigma(b)S$である。
+斉次な自己同型によるskew polynomial拡大は、基底側の線型Koszul解消と
+新変数の二項複体からなるmapping coneによりKoszul性を保つ。
+その二次双対は、ベクトル空間として$E\oplus E s$で、可逆なねじりを持つ外積拡大になる。
+従ってFrobeniusの完全な積は一段上へ移り、大域次元4とHilbert級数$(1-t_0)^{-4}$を得る。
+この議論ではdomain性や任意の四生成PBW表示を追加仮定にしていない。
+
+負符号の代数は、$\mathcal G^+_{a,-t}$を自己同型
+$\Phi(X,Y,S,Z)=(-X,-Y,-S,Z)$でZhang twistしたものである。
+積$u*v=u\Phi^{\deg u}(v)$へ六関係を書き換えると、負符号の表示に一致する。
+この次数付き加群の完全同値は線型解消を保ち、二次双対の積の可逆なねじりは完全対を保つので、
+負符号もKoszulかつAS正則である。これは代数同型と同一視する主張ではない。
+
+中山行列は両符号について規約の違いを避け、トップテンソルで確認する。
+巡回代表$SXXX,SYYY$の係数を1とし、$UVVV$の辞書順係数を
+\begin{align*}
+B_1&=(0,0,0,-\epsilon a^3,0,1,\epsilon a,0),\\
+B_2&=(0,0,0,t,0,\epsilon at,a^2t,0).
+\end{align*}
+とする。ここで$U=(X,Y)$、$V=(S,Z)$であり、八成分の順序は
+\[
+SSS,\ SSZ,\ SZS,\ SZZ,\ ZSS,\ ZSZ,\ ZZS,\ ZZZ
+\]
+である。
+すなわち$B_2$の非零成分は$SZZ:t$, $ZSZ:\epsilon at$, $ZZS:a^2t$だけである。
+有限証明書は、全巡回式、全三箇所の関係包含、flattening階数$4,6,4$を確認する。
+従ってこのテンソルは実際の一次元トップ空間を張り、表示した中山行列を与える。
+
+\textbf{全同型の制限。}
+偶関係の二つの射影は
+\[
+K_U=\Span(X^2,Y^2),\qquad K_V=\Span(SZ+\epsilon aZS,Z^2)
+\]
+で、純粋な$V$関係は$\Span(SZ+\epsilon aZS)$である。
+$K_U$の階数1点は二つの平方直線、$K_V$の階数1点は$Z^2$の一つだけである。
+この違いから固有空間の交換は不可能で、$a'=a$となる。
+$U$側の変換は対角または反対角である。
+$V$側は$Z$直線を保存し、さらに純粋関係$SZ+\epsilon aZS$を保存する。
+$\epsilon a\ne-1$なので、$S$に$Z$を足すshearも消え、$V$側も対角であり、純粋関係の二係数の比から$\epsilon'=\epsilon$となる。
+
+対角の場合、像を$(\alpha X,\beta Y,\gamma S,\delta Z)$と書くと、六関係の比較は
+\[
+\delta^2=\alpha^2,\qquad t\delta^2=\beta^2t',\qquad t\beta=\alpha t'
+\]
+になる。従って$\omega=\beta/\alpha$は$\omega^3=1$を満たし、$t'=\omega t$である。
+反対角の場合、像を$(\alpha Y,\beta X,\gamma S,\delta Z)$と書くと
+\[
+\delta^2=\epsilon a\alpha^2t',\qquad \epsilon at\delta^2=\beta^2,\qquad
+\alpha=a^2tt'\beta
+\]
+である。従って$\omega=\beta/\alpha$について$\omega^3=1$、
+$t'=\omega^2/(a^2t)$となる。
+逆にこれらの値では可逆な対角係数を選べ、全六関係を保存する。
+三乗を取れば、定理の同型条件に一致する。
+
+\textbf{自己同型の特殊値。}
+対角部分は$\beta=\alpha$, $\delta=\pm\alpha$、$\gamma$任意で、$(\Gm)^2\times C_2$である。
+反対角部分は$t^6=a^2$の場合に限って現れる。
+その元$g$の平方で、$Z$倍率と$U$の共通倍率との比は
+\[
+\frac{\delta^2}{\alpha\beta}=\epsilon a^3t^3.
+\]
+$t^3=\epsilon a$ならこの比は$-1$、$t^3=-\epsilon a$なら1である。
+可逆な共通倍率の平方根を取って$g$を正規化すると、前者では$g^2$が$Z$の符号変換、
+後者では$g^2=1$となる。全ては二次元トーラスと可換なので、表示した$C_4$または$C_2\times C_2$を得る。
+
+最後に射影階数は$(2,2)$なので$\mathcal E,Q,V$とは異なり、
+$\mathcal F$では両方の射影平面の階数1点が一つであるため、$\mathcal F$とも異なる。
+\end{proof}

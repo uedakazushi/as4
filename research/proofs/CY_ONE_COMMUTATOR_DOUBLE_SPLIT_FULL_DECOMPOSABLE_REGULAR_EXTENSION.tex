@@ -1,0 +1,148 @@
+\clearpage
+\section{分解可能四交差族の正則域の拡大}
+\label{sec:cy-double-split-full-decomposable-regular-extension}
+命題\ref{prop:cy-double-split-full-decomposable-open-regular}の
+選択小行列式による制限を除き、短い四因子による十分条件を得る。
+(FD2)の$s,t,h,k,p,m$と$st hkp\ne0$を保ち、$z,v$を自由変数とする。
+$e,f,d,N$は(FD4)の式とし、さらに
+\[
+ J=mhz-pv+kmt-2k^2
+ \tag{FRE1}
+\]
+と置く。$ed\ne0$上で$x_2=(z^2+v/s)/e$, $x_6=z$, $x_7=-N/d$, $x_8=v$とし、
+\[
+ x_4=-\frac{h^2}{t}+\frac{2hkJ}{td}+\frac{fJ^2}{d^2}
+ \tag{FRE2}
+\]
+および(FD3)で残る係数を定める。この表示は$f=0$でも定義される。
+
+\begin{proposition}\label{prop:cy-double-split-full-decomposable-regular-extension}
+(FRE1)--(FRE2)は$ed\ne0$上で全Schur条件を満たす。
+\[
+\begin{aligned}
+ \mathcal A&=sz-k,&
+ \mathcal C&=32(pv-mhz)+k(1-16pm),\\
+ B_\epsilon&=4m+\epsilon,&
+ U_\epsilon&=(4p-\epsilon)B_\epsilon z+64v,\\
+ \mathcal G_\epsilon&=
+ sU_\epsilon^2+128k^2U_\epsilon
+ -16tB_\epsilon^2(\epsilon v+4k^2),&&\epsilon=\pm1
+\end{aligned}\tag{FRE3}
+\]
+と置く。この族は
+\[
+ sthkp\,ed\,\mathcal A\mathcal C\mathcal G_+\mathcal G_-\ne0
+ \tag{FRE4}
+\]
+の全点で四次元AS正則かつCYである。
+$f=0$で(FRE4)を満たす点も存在する。
+また、有限apolar代数における$a,c$の左右一次積の階数が3であることは、
+それぞれ$\mathcal A\ne0$, $\mathcal C\ne0$と同値であり、
+$b,d$の左右一次積の階数は$ed\ne0$上で常に3である。
+
+(FRE4)がAS正則性の必要条件であることや、$efd=0$で本表示以外の候補がないことは、
+本命題には含めない。同型と全自己同型は命題\ref{prop:cy-double-split-full-both-orbits}に従う。
+\end{proposition}
+
+\begin{proof}
+まず直接展開により
+\[
+ N=\frac{hk}{t}d+fJ,
+ \qquad
+ N^2-\frac{h^2v}{t}d^2
+ =f\left(-\frac{h^2}{t}d^2+\frac{2hk}{t}dJ+fJ^2\right)
+ \tag{FRE5}
+\]
+を得る。従って$f\ne0$では(FD5)と一致し、全係数の分母は$sthkp ed$の因子だけである。
+既存のSchur恒等式はこの局所化環の恒等式として延長するので、$f=0$でも候補となる。
+検証器でも延長後の全Schur成分が零であることを直接確認する。
+
+以下、(FOA1)の定数生成元変換後の関係行列を$\widetilde R$とする。
+定数な六座標表示の行列式、Schur積対、交代三次縮約の非消失も同じ環で延長する。
+よって全$ed\ne0$上で有限apolar代数$\overline E$はFrobeniusで、
+Hilbertベクトルは$(1,4,6,4,1)$である。まだ二次性は仮定しない。
+
+小行列式の比較を記述するため、$f\doteq g$は、
+$\mathbb Q[p,m,z,v,(sthkp ed)^{-1}]$または表示した特殊化後の同環で、
+$f/g$が単元であることを表す。
+軸$i$の左右積の行列から零である平方の行を除き、$3\times6$行列$M_i$を得る。
+列を$0,\ldots,5$で番号付けする。最初に列$024$の小行列式を取ると、左右とも
+\[
+\begin{array}{c|c|c|c}
+ i&\det(M_i)_{024}&\text{追加の零条件}&\text{その上で使う列と小行列式}\\\hline
+ a&\doteq\mathcal A(sz+k)&sz+k=0&234:\ \doteq\mathcal A^2\\
+ b&\doteq1&\text{不要}&\text{不要}\\
+ c&\doteq\mathcal C(v-hz+tk)&v-hz+tk=0&134:\ \doteq\mathcal C^2\\
+ d&\doteq(v-kz)&v-kz=0&134:\ \doteq1
+\end{array}\tag{FRE6}
+\]
+となる。追加条件はそれぞれ$z=-k/s$, $z=(v+tk)/h$, $v=kz$と、基本単元だけを使って解ける。
+検証器は両側について代入後の比が単元であることを因数分解で確認する。
+従って(FRE4)で全軸の階数は3である。
+さらに$a,c$については全二十個の三次小行列式の分子が、
+それぞれ$\mathcal A,\mathcal C$で割り切れる。
+この事実と(FRE6)により、命題の階数の必要十分条件も得る。
+
+四平面は前節の
+\[
+ J_0=(a,b),\quad J_1=(b,\ell_1),\quad
+ J_2=(c,d),\quad J_3=(d,\ell_3)
+\]
+を用いる。ここで$\ell_1,\ell_3$は(FOA1)の線形形式である。
+$J_0,J_2$の積の階数を示す際には、欠損関係の特定の座標で割ることを避ける。
+$\widetilde R$の列$0,\ldots,4$と、順に
+\[
+ I_0=(1,2,3,6,7),\qquad I_2=(8,9,11,12,13)
+ \tag{FRE7}
+\]
+の五行を取り、行列$T_j$を作る。
+その第1行を除いた四行に対して、交代符号付きの四次余因子を並べた五成分を$q_j$とする。
+第六成分として零を付加したベクトルを$\widehat q_j$と書く。
+直接計算で、$\widehat q_j$は対応する平面の全八行の核に入り、
+$\widetilde R\widehat q_0$は行$c,d$・列$a,b$のブロックだけに、
+$\widetilde R\widehat q_2$は行$a,b$・列$c,d$のブロックだけに支持を持つ。
+その二次行列式はそれぞれ
+\[
+ \det\bigl(\widetilde R\widehat q_0\bigr)_{cd,ab}
+ \doteq\mathcal G_+,
+ \qquad
+ \det\bigl(\widetilde R\widehat q_2\bigr)_{ab,cd}
+ \doteq\mathcal G_-.
+ \tag{FRE8}
+\]
+従って$q_j\ne0$で、四行の階数は4である。
+一方、$ab,ba$の二行の和、または$cd,dc$の二行の和は
+$(0,0,0,0,0,64)$である。よって全平面行列の階数は少なくとも5となる。
+非零の核$\widehat q_j$があるので高々5でもあり、正確に5である。
+(FRE8)は同時に、すべての超平面を扱うための欠損ブロックの可逆性を与える。
+
+$J_1,J_3$については(FOA2)の五次小行列式がそれぞれ
+$\mathcal G_-,\mathcal G_+$の単元倍になる。
+全六次小行列式は恒等的に零であるので、こちらも階数は5である。
+最後に四つのコロン包含について、軸積の三行に各候補積を付加した
+$4\times6$行列の全四次小行列式が恒等的に零となることを確認する。
+既に軸の階数3を全点で示したため、一般点で選んだpivotを仮定せずに
+\[
+ (a\overline E:b)=J_1\overline E,\quad
+ (b\overline E:\ell_1)=J_2\overline E,\quad
+ (c\overline E:d)=J_3\overline E,\quad
+ (d\overline E:\ell_3)=J_0\overline E
+ \tag{FRE9}
+\]
+の一次包含を得る。
+
+ここから高次の議論は命題\ref{prop:cy-double-split-full-decomposable-open-regular}と同じである。
+左右軸積の階数3と平方零から、その一次消去子は軸自身となる。
+Frobenius双対性で軸、四平面、$ab$または$cd$を含む全超平面の
+イデアルHilbertベクトルは順に
+$(0,1,3,3,1)$, $(0,2,5,4,1)$, $(0,3,6,4,1)$となる。
+(FRE9)の包含は各次数の次元比較で等号となり、(FRE8)が超平面族のコロン閉性を与える。
+同じKoszul filtrationを適用して$\overline E$はKoszul、従って二次であり、
+その二次双対である元の代数は所要のAS正則かつCYとなる。
+
+例えば$(p,m,z,v)=(1,2,0,1)$は(FRE4)を満たす。
+また$(1,2,0,-3969/2048)$では$f=0$であるが、(FRE4)の全因子は非零である。
+これらは非空性と$f=0$への延長の例であり、正則性の証明自体は上記の全係数計算による。
+\end{proof}
+
+四因子の零集合と $ed=0$ も含む判定は命題\ref{prop:cy-double-split-full-decomposable-complete}で証明する。

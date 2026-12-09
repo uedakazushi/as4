@@ -1,0 +1,12 @@
+DOUBLE3_LAMBDA001_EXACT_PASS global_normal_form
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_finite_three_double_lambda001_complete.py", line 25, in <module>
+    assert all(rules[lm]=={word:K.from_sympy(co)for word,co in rr.items()}for lm,rr in expected.items());assert all(key(word)<key(lm)for lm,rr in rules.items()for word in rr)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/verify_scalar_quarter_finite_three_double_lambda001_complete.py", line 25, in <genexpr>
+    assert all(rules[lm]=={word:K.from_sympy(co)for word,co in rr.items()}for lm,rr in expected.items());assert all(key(word)<key(lm)for lm,rr in rules.items()for word in rr)
+                                ^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/gaussiandomains.py", line 263, in from_sympy
+    r, b = a.as_coeff_Add()
+           ^^^^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'as_coeff_Add'

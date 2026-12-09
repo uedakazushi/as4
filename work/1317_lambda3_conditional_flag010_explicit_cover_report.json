@@ -1,0 +1,9 @@
+{
+  "scope": "ConditionalAaxisnonzero,linearflag010,genericlowparameters;notglobalcoverage.",
+  "low_cover": "T^2=r^2-s^2+1",
+  "c_over_a": "-(-T*r - T + r**2 + r*s - 2*r - 2*s**2 - s + 1)/(8*s*(r - s - 1))",
+  "b_over_a": "(T + r - s - 1)/(4*s*(r - s)*(r - s - 1))",
+  "a_squared": "-8*s**2*(r - s - 1)**2/((r - s)*(s + 1))",
+  "ratio_polynomial_B": "(r + 2*s - 1)/(4*s)",
+  "ratio_polynomial_C": "(r**3*s - 3*r**3 - r**2*s**2 - 3*r**2*s + 2*r**2 - 2*r*s**3 + 4*r*s**2 + 3*r*s - 3*r + 2*s**4 + 2*s**3 - s**2 - s)/(32*s**2*(r - s - 1)**2)"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,D1 plane net,square flag U cap aV=<a²,a(c+d)>.",
+  "normal_model_count": 10,
+  "new_full_kernel_charts": 7,
+  "all_H_zero_count": 7,
+  "conclusion": "Every graph coefficient and every parameter boundary of the sum-direction square flag are excluded.",
+  "geometric_reductions": [
+    "Ku:t!=1 toD0,t=1 toplane pencil",
+    "Kuz:t=1 toC",
+    "Kz toF"
+  ],
+  "dependencies": [
+    "scalar_quarter_real_cyclic_constraints",
+    "scalar_quarter_one_point_double_axis_net_complete",
+    "scalar_quarter_one_point_plane_pencil_excluded",
+    "scalar_quarter_one_point_curvilinear_net_complete",
+    "scalar_quarter_one_point_fat_net_complete"
+  ],
+  "limitations": [
+    "Square-free D1 flags remain.",
+    "Independent audit,novelty and global classification remain incomplete."
+  ]
+}

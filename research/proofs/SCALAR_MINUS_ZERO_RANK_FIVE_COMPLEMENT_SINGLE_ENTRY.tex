@@ -1,0 +1,50 @@
+\subsection{階数二の固有面成分と混合対合が一成分だけの場合}
+\label{subsec:minus-zero-rank-five-complement-single-entry}
+\begin{proposition}\label{prop:minus-zero-rank-five-complement-single-entry}
+前定理で $A=Q_{xy}$ とし、$B=\beta p^2+\gamma q^2\ne0$ とする。
+$L=A+B$ と $Q_{xp},Q_{xq},Q_{yp},Q_{yq}$ との四対合のうち
+ちょうど一つだけが非零なら、半単純補面の全固有値比、全残余係数で正則対象はない。
+\end{proposition}
+\begin{proof}
+前節の六対称方向と係数記号をそのまま使う。二本の補固有線および
+$Q_{xy}$ の二因子の交換を許し、対角倍率を取り、非零成分を
+$o=(Q_{yp},L)=1$ に正規化する。$f=k=r=0$。
+$F_{pq}$ の曲率列による六置換は前節と同じである。
+同じ五ピボットと $o$ のピボットで得た五行六列の残差を $H$ とする。
+$H_{00},H_{01},H_{03}$ より $b=g=0$, $i=R\gamma u/(R-1)$。
+$H_{04},H_{05},H_{23}$ より
+\[
+ (R-1)dt=R(R-1)^2-R\beta\gamma u^2,\qquad
+ u((R-1)d+Rt)=0,\qquad \gamma t u=0 .
+\]
+
+$u\ne0$ とする。$\gamma=0$ なら $t=-(R-1)d/R$、
+$H_{04}=H_{31}=0$ はそれぞれ $d^2=-R^2$, $(2R-1)d^2=R^2$ を要し矛盾する。
+従って $\gamma\ne0$、$t=d=0$, $\beta\gamma u^2=(R-1)^2$。
+$(x,y,p,q)$ の倍率を $(\alpha,\lambda,\mu,\nu)$ とすれば、
+奇成分を元に戻したとき $o,u,\gamma$ はそれぞれ
+$\lambda/\nu$, $\alpha\lambda/(\mu\nu)$, $\nu^2/(\alpha\lambda)$ 倍となる。
+これで $o=u=\gamma=1$ としてよい。$H_{11}=H_{25}=0$ は $a=0,c=1-R$、
+$H_{35}=H_{33}=0$ は $m=0$, $p=(1-l)/(R-1)^2$ を与える。
+残る係数は自由な $R,l$ で決まり、残差は消える。
+元の関係の関数体 $\mathbb Q(R,l)$ 上での次数三の次元は $21$ である。
+
+$u=0$ なら $dt=R(R-1)$, $H_{31}=0$ より $d^2-dt=R$。
+従って $d=\varepsilon R,t=\varepsilon(R-1)$, $\varepsilon=\pm1$。
+$H_{10}=0$ より $a=0$、残差の $(3,3),(3,4),(4,3)$ 成分は順に
+\[
+ m=-\frac{\varepsilon}{R-1}\left(\frac{cp}{R}+\frac{\gamma}{R-1}\right),\qquad
+ l=-\frac{c^2 p(R^2-1)+2R^2 c\gamma}{2R^2(R-1)^2},\qquad
+ (R^2+1)p=0
+\]
+を与える。他の残差もこの二分岐で零となる。
+$p=0$ の関数体 $\mathbb Q(R,\beta,\gamma,c)$ では、いずれの符号も次数三の次元が $21$。
+$R^2=-1$ の関数体 $\mathbb Q(\sqrt{-1},\beta,\gamma,c,p)$ では、
+次数三・四の次元が $20,37$ である。一つの平方根での計算を有理数体の共役により
+他方にも移せる。検証器は各符号を独立に検算する。
+
+これらは前節の十六列から、左側の全関係で割りながら末尾の二次関係を
+順次消去した厳密次元である。次数三で $21$ の各行は $40$ 列に対する階数 $19$、
+次数四で $37$ の行は $80$ 列に対する階数 $43$ となる。
+各分岐で元の全関係を用いる特殊化不等式から、各閉係数で要求次元 $20$ または $35$ を超える。
+\end{proof}

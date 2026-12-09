@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "parameter_domain": "u(1+4u^4)!=0",
+  "planes": [
+    {
+      "X": "a+u*(1+i)*b",
+      "Y": "(1-i)*c/(2*u)+d"
+    },
+    {
+      "X": "a+u*(1-i)*b",
+      "Y": "(1+i)*c/(2*u)+d"
+    }
+  ],
+  "relation": "X*Y=i*Y*X",
+  "injectivity_reason": "The character B -> k[a], b ->0 detects every X power. In the external-letter filtration, the leading part of Y^n is alpha^n c^n+d^n; left B-freeness detects the maximal Y exponent of every homogeneous polynomial.",
+  "limitations": [
+    "No assertion that these exhaust quantum planes at the nine-support boundary."
+  ]
+}

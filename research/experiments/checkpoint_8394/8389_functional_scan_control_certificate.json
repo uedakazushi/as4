@@ -1,0 +1,14 @@
+{
+  "status": "PASS_FUNCTIONAL_SCAN_POSITIVE_UNIT_EXACT_SOURCE_COMPONENTS_TARGET_EXCLUSION_TWO_NONUNIT_CASES_AND_HASH_GUARDS",
+  "positive": 1,
+  "nonunit_cases": [
+    "unit_one",
+    "known_unit_k"
+  ],
+  "negative_controls": [
+    "whole_input_SHA",
+    "whole_functional_SHA"
+  ],
+  "initial_toy_counter_detected_and_fixed": "functional scalar entries were initially included in diagnostic all_cells; reset before actual input scan",
+  "large_actual_scan_pending": true
+}

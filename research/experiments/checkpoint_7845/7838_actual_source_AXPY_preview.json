@@ -1,0 +1,20 @@
+{
+  "status": "PASS_ACTUAL_FULL_ONE_SOURCE_AXPY_COLUMN_ZZ_PREVIEW_NO_MATRIX_OPERATION_ACCEPTED",
+  "input_raw_sha256": "f8fc9b4fe931d4fa176206f1d28062d877ca3c955157fcfec03d55b11a42d39a",
+  "literal_lambda_raw_sha256": "7df53758a49ee2988486b1aadb6dbda1200117dec29aaa4462f5228d6a17fc44",
+  "source_a": 158,
+  "source_b": 165,
+  "unit_row": 49,
+  "all_changed_source_A_cells_ZZ_checked": 308,
+  "source_A_terms_before": 17505,
+  "source_A_terms_after": 16644,
+  "whole_matrix_terms_before": 35279699,
+  "whole_matrix_terms_if_applied": 35278838,
+  "strict_term_mass_decrease": true,
+  "oldA_raw_sha256": "0f1c38262c8edc2ea7ec80f4e2e08c788673d8687a2c146cb43ad5513e551560",
+  "newA_raw_sha256": "295bf6c06ac26e718e08edd6530c1e90b4a48f8a046177639f2649dcb741832b",
+  "oldB_raw_sha256": "bf24e2747a34b88aa20aed8cae460aad63d6731d5778efdab70234224976ea11",
+  "peak_RSS_MiB": 14.8828,
+  "seconds": 12.8745,
+  "scope": "Actual full input and lambda bytes pinned. Full source A replacement preview and every changed cell integer identity only; no new whole matrix produced or promoted, and no target membership claimed."
+}

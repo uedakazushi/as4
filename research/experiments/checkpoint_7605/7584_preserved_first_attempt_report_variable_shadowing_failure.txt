@@ -1,0 +1,10 @@
+INDEPENDENT_PRIME_EXACT_ANCHOR 1000000007 415 kernel 22 11.425527724990388
+INDEPENDENT_PRIME_EXACT_ANCHOR 1000000007 528 kernel 22 18.896598396007903
+INDEPENDENT_PRIME_EXACT_ANCHOR 1000000007 813 kernel 22 26.417162284982624
+INDEPENDENT_PRIME_EXACT_ANCHOR 1000000007 1428 kernel 22 34.01761043298757
+INDEPENDENT_PRIME_EXACT_ANCHOR 1000000007 1655 kernel 22 41.636672691995045
+Traceback (most recent call last):
+  File "/workspace/as4/work/7584_restrict_degree6_by_five_original_B1_contributors.py", line 54, in <module>
+    report={k:v for k,v in D.items()if k not in ['canonical_rref_kernel','kernel_canonical_free_coordinate_rows','seconds','scope','status','rank','nullity']};report.update(status='EXACT_LAZY230_DEGREE6_31_QQ_POINTS_25_ACTUAL_POLYNOMIAL_SOURCE_ANCHORS_NECESSARY_KERNEL',nullity=dim,rank=nv-dim,canonical_rref_kernel=canonical,kernel_canonical_free_coordinate_rows=[c[0][0]for c in canonical],extra_five_source_anchor_constraints=restrictions,parent_kernel=f'work/7582_lazy230_rawdegree6_fresh_p{P}.json',seconds=time.monotonic()-start,scope='Necessary QQ polynomial degree6 covector constraints; zero proves bounded absence, positive requires rational reconstruction and full actual identities. No classification claim.')
+                           ^^^^^^^
+AttributeError: 'flint.types.nmod_mat.nmod_mat' object has no attribute 'items'

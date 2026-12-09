@@ -1,0 +1,42 @@
+\subsection{全非例外比率での親関係 $n=1+r+r^{-1}$ の排除}
+\label{subsec:first-i-diagonal-direct292-m-zero-all-ratios-empty}
+節\ref{subsec:first-i-diagonal-direct290-global-phase-graph}の元 AS 親では、
+いずれの冪零元を標識しても $M=nr-r^2-r-1$ は単元である。
+
+\begin{proof}
+$M=0$ と仮定する。前節の $t$ が零なら $B=0$ でもあるが、
+$M=B=0$ は節\ref{subsec:first-i-unrestricted-phase-scale-unit}で既に排除されている。
+従って $(r-1)M=-Et(X+\alpha)$ から $X=-\alpha=2k/(k^2-1)-1$ を得る。
+$P_0=T(X+\alpha)=0$, $W=T(X+1)=2kT/(k^2-1)$ と書けば $W$ は単元である。
+$n=1+r+1/r$ と $n+1\ne0$ により $r+1$ は単元であり、
+$y=\tau(r+1)/(r-1)$ も単元である。そこで
+\[
+ z=\tau/y,\quad \nu=z^2,\quad H=2L/y,\quad v=(1-2/W)/y
+\]
+と置くと、$\theta=\nu y^2$ で、復元式は
+\begin{align*}
+ n&=(3+\nu)/(1-\nu), & \ell&=H/(1-z),\\
+ r&=(1+z)/(1-z), &s&=(1+yz)/(1-yz),\\
+ d&=Xy(v+z)/(1-yv), & Z&=rXy(v-z)/(1-yv).
+\end{align*}
+$\nu,\nu-1,\nu+1,\nu+3$ は $\tau,r,n,n-1$ の単元条件から従い、
+$y,y-1,H,k,k\pm1,k^2+2k-1,2k-k^2+1,\nu y^2-1,1-yv$ も既証単元である。
+$d,Z$ の積から $v^2-\nu$ は単元である。
+第二親の $r_z=Z/d$ について $r_z\ne1,1/s$ が成り立つので $Z-d$ と $sZ-d$ は単元であり、
+復元式から $v-1,(y+1)v-y\nu-1$ が単元になる。
+
+元の二重被覆で第十行により $Y$ を消去し、反転に関する偶部と奇部を取る。
+\path{code/first_I_direct290_phase_parity_rows.py} は
+$P_0=T(X+\alpha)$, $W=T(X+1)$ を記号に保ったまま元の十五行からこの操作を行い、
+二十八の必要式を返す。各零点では $\tau$ と $-\tau$ の双方が元の対象に対応するので、両部とも消える。
+補助変数の独立性は使っていない。
+$P_0=0$, $W=2/(1-yv)$ と上記の復元式で分母を払うと、
+$\mathbb Q[\nu,y,v,H,k]$ には異なる二十の必要式が残る。
+元主 Pfaffian の線形位相因子 $\gamma$ にも同じ消去を行う。
+ここでは $\gamma$ の偶部と奇部の共通尺度を保つ。上記の特殊化で奇部が恒等的に消えることを検算するので、
+残った偶部は単元である。
+二十の必要式から出発し、既証単元による割算、座標倍および整数線形結合から
+なる二千六十七段の恒等式で定数 $1$ を得る。
+\path{code/verify_first_I_diagonal_direct292_m_zero_all_ratios_empty.py} は
+元十五式から特殊化、$\gamma$ の奇部の消滅および最後の有理数恒等式を再生する。
+\end{proof}

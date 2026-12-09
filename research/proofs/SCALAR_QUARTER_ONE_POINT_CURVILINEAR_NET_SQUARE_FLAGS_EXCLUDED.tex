@@ -1,0 +1,157 @@
+\clearpage
+\section{一点曲線状平面ネットの平方旗の全排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-curvilinear-net-square-flags-excluded}
+スカラー Nakayama $\nu=\pm\mathrm i I$、実交換子次元 $c=1$、
+対称射影 $U$ の基点集合が有限一点である場合を考える。
+支持点を含む平面 $a=0$ への制限が
+$P=\langle c^2,cd,bc+d^2\rangle$、$\dim(U\cap aV)=2$ であるとする。
+$a^2\in U$ なら、この $U$ から目標の AS 正則代数は生じない。
+\end{theorem}
+\begin{proof}
+$\nu=\mathrm i I$ を扱えば他方は係数の共役で従う。
+$P$ の平方は $c^2$ のみで、$P\cap cV=\langle c^2,cd\rangle$ である。
+従って平面上の安定化群は
+\[
+ c\mapsto Cc,\qquad d\mapsto Dd+Xc,\qquad
+ b\mapsto D^2b/C+Yd+Zc,\qquad CD\ne0                 \tag{Q1CS-1}
+\]
+となる。逆にこの全てが $P$ を保存する。
+$U\cap aV=\langle a^2,a\ell\rangle$ と書くと、$\ell$ の軌道は $b,d,c$ の三つである。
+実際 $\ell=rb+sc+td$ の $r\ne0$ では $Y,Z$ で後二項を消せ、
+$r=0,t\ne0$ では $X$ で $c$ 項を消せる。
+生成元への $a$ の加算と関係式の基底変換により、全グラフは
+\[
+\begin{aligned}
+ S_b(v,w,x)&=(a^2,ab,c^2+vad,cd+wac+xad,bc+d^2),\\
+ S_d(u,w,y)&=(a^2,ad,c^2+uab,cd+wab,bc+d^2+yab),\\
+ S_c(u,v,w,x)&=(a^2,ac,c^2+uab+vad,cd+wab+xad,bc+d^2)
+\end{aligned}                                                     \tag{Q1CS-2}
+\]
+に尽きる。例えば $S_b$ の正規化前の最後の三式を
+$c^2+a(uc+vd),cd+a(wc+xd),bc+d^2+a(yc+zd)$ とすれば、
+$c\mapsto c-ua/2,d\mapsto d-za/2,b\mapsto b-ya$ により
+$S_b(v,w-z/2,x-u/2)$ を得る。
+$S_d$ の同様の六係数グラフは
+$c\mapsto c-va/2,d\mapsto d-xa,b\mapsto b-za$ により $S_d(u,w,y-v/2)$ へ、
+$S_c$ の六係数グラフは $c\mapsto c-ya,d\mapsto d-za/2$ により
+$S_c(u,v,w,x-y)$ へ移る。全ての関係空間の一致を検証した。
+
+正規形内の一冪単変換の作用を記す。
+\[
+\begin{array}{c|l}
+ S_b& (v,w,x)\mapsto(v,w+2xX-3vX^2/2,x-3vX/2)\\
+ S_d& y\mapsto y-Yw,\qquad y\mapsto y-3uZ/2\\
+ S_c& (u,v,w,x)\mapsto(u,v+uY,w,x+2wY+uZ)\\
+     & (u,v,w,x)\mapsto(u,v,w-Xu,x+X(2w-v)-X^2u).
+\end{array}                                                       \tag{Q1CS-3}
+\]
+これらは実際の可逆な座標変換である。
+$S_b$ では $A=-vX/2,B=Xx-vX^2/2,E=2Xw+2xX^2-vX^3$ として
+$c\mapsto c+Aa,d\mapsto d+Xc+(B+XA)a,b\mapsto b+Ea$ を使う。
+$S_d$ の第二変換では
+$c\mapsto c-uZa/2,d\mapsto d-wZa,b\mapsto b+Zc+(uZ^2/2-yZ)a$ を使う。
+$S_c$ の第一変換では $A=Yw+Zu,B=(Yx+wY^2+Zv+uYZ)/2$ として
+$b\mapsto b+Yd+Zc+(YB+ZA)a,c\mapsto c+Aa,d\mapsto d+Ba$ を使う。
+第二変換では $A=2Xw-X^2u,B=Xx-X^2v/2$ として
+$c\mapsto c+Aa,d\mapsto d+Xc+(B+XA)a$ を使う。
+これらの関係基底変換の行列式は全て一である。
+
+$a\mapsto\alpha a,c\mapsto Cc,d\mapsto Dd,b\mapsto D^2b/C$ の重みは
+\[
+\begin{array}{c|l}
+S_b&(v,w,x)\mapsto(\alpha Dv/C^2,\alpha w/D,\alpha x/C)\\
+S_d&(u,w,y)\mapsto(\alpha D^2u/C^3,\alpha Dw/C^2,\alpha y/C)\\
+S_c&(u,v,w,x)\mapsto(\alpha D^2u/C^3,\alpha Dv/C^2,\alpha Dw/C^2,\alpha x/C).
+\end{array}                                                       \tag{Q1CS-4}
+\]
+$S_b$ は $v\ne0$ なら $x=0$ とし、独立な二重みで $(v,w)=(1,0),(1,1)$ にできる。
+$v=0,x\ne0$ なら $w=0,x=1$、残りは $(w,x)=(1,0),(0,0)$ である。
+$S_d$ は $(u,w)\ne(0,0)$ なら $y=0$ とし、$(u,w)=(1,0),(0,1),(1,1)$ にできる。
+残りは $y=0,1$ である。
+$S_c$ は $u\ne0$ なら順に $w,v,x$ を消して $u=1$ とする。
+$u=0,(v,w)\ne(0,0)$ なら $x$ を消し、$w\ne0$ の場合は $(v,w)=(t,1)$、
+$w=0$ なら $(v,w)=(1,0)$ にできる。
+残りは $x=0,1$ である。従って以下の模型で全係数が覆われる。
+
+各模型について $Z$ を五対称式と六標準反対称式の列行列、
+$M$ を $\tau^{-1}+\mathrm i$ の制約行列とした。
+完全核 $N$ と、独立性を保証する核小行列式および制約小行列式は次の通りである。
+表の $n$ はトップテンソル線形解空間の次元である。
+\[
+\begin{array}{c|r|l|l}
+\text{模型}&n&\det N_0&\det M_0\\\hline
+S_b(1,0,0)&4&9&36\\
+S_b(1,1,0)&4&27&36\\
+S_b(0,0,1)&4&6&-96\\
+S_b(0,1,0)&4&6&-96\mathrm i\\
+S_b(0,0,0)&4&6&-96\\
+S_d(1,0,0)&5&4&4+4\mathrm i\\
+S_d(0,1,0)&7&3&3/4\\
+S_d(1,1,0)&4&2&-16\\
+S_d(0,0,0)&7&6&-3-3\mathrm i\\
+S_d(0,0,1)&7&3&(3+3\mathrm i)/2\\
+S_c(1,0,0,0)&5&6&12+12\mathrm i\\
+S_c(0,t,1,0)&7&-4t(t-4)^2&t(t-4)(t+1)^3\\
+S_c(0,1,0,0)&7&4&1+\mathrm i\\
+S_c(0,0,0,1)&10&6&(3+3\mathrm i)/8\\
+S_c(0,0,0,0)&10&12&-3/2\\
+S_c(0,0,1,0)&7&4&8\\
+S_c(0,4,1,0)&7&2&-1000\mathrm i
+\end{array}                                                       \tag{Q1CS-5}
+\]
+一係数族の一般行は $t\ne0,4,-1$ で用いる。
+$t=0,4$ は表の最後の二行で完全核を再計算した。
+$t=-1$ は既に排除した曲線状長さ五の埋込み
+$(c^2-ab,ac-bd,a^2-cd,ad,d^2)$ に
+$(a,b,c,d)\mapsto(-c,b,d,a)$ を施したものなので排除される。
+
+位相変換後の交代行列を $C$、$8\times8$ Pfaffian 全体のイデアルを $I$、
+対称ブロックの Pfaffian 根基から得る六成分を $H_j$ とする。
+必要条件は $I=0$ および $H\ne0$ である。
+$S_d(1,0,0),S_c(1,0,0,0),S_c(0,0,1,0)$ は完全核上で $H=0$ となる。
+$S_b(1,0,0),S_b(1,1,0),S_b(0,0,1)$ では $H_j^2\in I$ が六成分全てで成立する。
+$S_c(0,4,1,0)$ では指数 $(2,3,2,2,2,2)$ の同じ包含が成立する。
+これら二十四本の包含には明示的な多項式係数の恒等式を保存した。
+
+$F=Z\operatorname{diag}(1^5,\mathrm i^6)C$ の列は実関係空間に属する。
+以下、列番号は零から数える。
+$S_b(0,1,0),S_b(0,0,0)$ では $F_1=2\mathrm i z_0a^2$ であり、
+$z_0=0$ なら $H=0$ である。
+$S_d(1,1,0)$ では $F_8=-2z_2a^2,F_9=4z_3a^2$ であり、
+$z_2=z_3=0$ なら $H=0$ である。
+よってこれらは実関係に非零の平方を含み、補題~\ref{lem:no-relation-path} で排除される。
+
+$S_d(0,1,0)$ では有理可逆な核座標 $\xi_0,\ldots,\xi_6$ を用いる。
+さらに八本の明示的恒等式で
+\[
+ H_1^2,H_3^2,H_4^2,H_5^2,H_6^2,
+ (\xi_2H_2)^2,\xi_4H_2,\xi_6H_2\in I                 \tag{Q1CS-6}
+\]
+を得た。従って $H\ne0$ なら $H_2\ne0$ かつ $\xi_2=\xi_4=\xi_6=0$ である。
+この制限上では $H_2=\xi_3^3$、$F_4=2\xi_3a^2$ なので、同じ平方障害を得る。
+一係数族 $S_c(0,t,1,0)$ の有理核座標では
+\[
+ F_9=\tfrac43t\xi_6a^2,\qquad
+ F_4\big|_{\xi_6=0}=-2t(\xi_3+3\xi_5)a^2.             \tag{Q1CS-7}
+\]
+平方障害を避けるには $\xi_6=\xi_3+3\xi_5=0$ が必要だが、その制限上で $H=0$ となる。
+これは $t\ne0,4,-1$ 全域の排除である。
+
+残る五模型は既に排除した平面層へ還元される。
+$S_d(0,0,0),S_d(0,0,1),S_c(0,1,0,0)$ は、それぞれ
+$c=0,a+c=0,c=0$ への制限が全二変数二次式空間となるため、
+定理~\ref{thm:scalar-quarter-one-point-fat-net-complete} の肥厚ネットで排除される。
+$S_c(0,0,0,0)$ は $cV$ に独立な三式 $ac,c^2,cd$ を持ち、
+$S_c(0,0,0,1)$ は $(a+c)V$ に独立な三式
+$(a+c)^2,a^2-c^2,(a+c)d$ を持つ。
+従って既証の一点平面束の排除に帰着する。
+以上で全三旗、全グラフ係数、および全特殊値を処理した。
+\end{proof}
+
+検証器は十七の完全核、三十二の多項式恒等式、全正規化変換、
+実平方の列公式と幾何的還元を厳密に再計算する。
+\par\noindent\texttt{code/verify\_scalar\_quarter\_one\_point\_}
+\newline\texttt{curvilinear\_net\_square\_flags\_excluded.py}
+\par
+本結果は平方を含む旗についての排除であり、この曲線状ネットの平方を含まない旗は残る。
+独立監査・新規性の調査・全体分類は未完了である。

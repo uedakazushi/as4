@@ -1,0 +1,32 @@
+{
+  "status": "UNTRUSTED_REVERSE_OPERATOR_TRACE_ORIGINAL_ROOT_WITNESS_PROPOSALS_PENDING_ALL_ORIGINAL_INTEGER_ROWS",
+  "operator_trace_sha256": "e6056c6608a05f7abc58cf80f461a85d8abe7afa09ec3c4029cde0c3dd491ff0",
+  "original_source_keys": [
+    10,
+    11
+  ],
+  "target_keys": [
+    6000
+  ],
+  "pivots": 1,
+  "records": [
+    {
+      "target_key": 6000,
+      "original_source_coefficients": 2,
+      "nonzero_source_coefficients": 2,
+      "cleared_target_multiplier_degree": 0,
+      "known_six_factor_denominator_clearing_minimum": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unknown_target_factor_inherited_from_passed_residual_identity": true,
+      "scope": "UNVERIFIED until separate ORIGINAL root allrow integer checker passes; untrusted trace cannot establish identity."
+    }
+  ],
+  "proposal_sha256": "e5eb69818e6d0cdf7d9f1b9608bc603b7ffa9805e3ae359a4d57c9ac1496eb82",
+  "seconds": 0.002340980019653216
+}

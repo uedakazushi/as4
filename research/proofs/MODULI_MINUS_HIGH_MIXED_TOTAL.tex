@@ -1,0 +1,37 @@
+\subsection{負恒等中山の大きい混合階数と有限射影群}
+\begin{proposition}\label{prop:moduli-minus-high-mixed-total}
+真の中山が $-I$ で反転奇作用素の混合階数が六なら、全 AS 点に
+$0001,0011,0112$ のいずれかの非スカラートーラスが作用する。
+従って $-I$ の有限射影群開部で混合階数が四以上の通常像の閉包は、
+十九次元二つ、十八次元一つ、十七次元四つ、十六次元四つの
+相異なる十一の全体成分の和で尽きる。
+\end{proposition}
+\begin{proof}
+負恒等稿の \texttt{thm:scalar-minus-terminal-cover} を用いる。
+混合階数六では反転奇作用素 $T$ は巡回で、交換子数は零である。
+四単根の場合の符号不変表では四文字を一度ずつ含む語と二文字の交互語だけがある。
+正則性の必要条件 \texttt{thm:scalar-minus-zero-simple-parity} により
+ある補対分割 $ij\mid kl$ で $u_{ij}=u_{kl}=0$ である。
+従って残るどの語も二平面から二文字ずつを使い、$0011$ の倍率が作用する。
+同稿の全支持の排除後、他は零辺二類と四辺の二周期二類のみである。
+前者の全語には第四文字が一回だけ現れる。後者には二周期ごとの独立倍率が作用する
+（同稿の \texttt{thm:scalar-minus-zero-simple-no-binary},
+\texttt{thm:scalar-minus-zero-simple-four-binary-paired-cycles}）。
+従ってそれぞれ $0001,0011$ に入る。
+三固有値では二重固有値の平面と二単純線の倍率を $X,Y,Z$ と記せば、
+追加係数零なら三倍率が独立、非零なら $YZ=X^2$ を課すだけである。
+二固有値では $(2,2)$ の二表に二面倍率があり、$(3,1)$ は空。
+単一固有値の $J_4$ も空である。これで全許容値を尽くした。
+
+階数四の通常像は系\ref{cor:moduli-mixed-four-full}の五表で、
+$W_2$ の一般群は正次元射影トーラスを持つ。他の四つは一般群次元一の
+$Z_{\rm ax},Z_{22},Z_\infty,Z_{\rm cb}$ である。
+階数五では定理\ref{thm:moduli-mixed-five-complete}の十表のうち
+$Z_{5,\mathrm{bal}},Z_{5,\mathrm{off}},Z_{5,P}$ と
+$Z_{\mathrm J,\eta}$ ($\eta^4=-1$) の七つだけが一般群次元一である。
+一交換子の五表も定理\ref{thm:moduli-one-commutator-rank-five}により
+すべて一般群次元二以上である。群次元の上半連続性により、これら除いた表の
+AS 特殊点にも有限射影群は現れない。一方、挙げた十一成分では有限射影群は
+稠密開である。四と五の像は稠密開での混合階数で分かれ、同階数内の
+相異性と全体成分性は上の定理による。
+\end{proof}

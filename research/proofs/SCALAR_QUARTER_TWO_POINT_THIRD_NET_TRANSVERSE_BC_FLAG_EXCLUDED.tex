@@ -1,0 +1,139 @@
+\clearpage
+\section{第三平面型の $\langle ab,ac\rangle$ 横断旗の全排除}
+\label{sec:scalar-quarter-two-point-third-net-transverse-bc-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-transverse-bc-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が正確に二点、
+平面 $a=0$ への制限が $N_3=\langle bc,cd,d^2\rangle$、
+かつ $U\cap aV=\langle ab,ac\rangle$ となる対象は存在しない。
+全グラフ係数と全特殊値を含む。
+\end{theorem}
+\begin{proof}[全グラフと二十族の被覆]
+全グラフを
+\[
+ V_{bc}(t,u,v,w,x,y)=\langle ab,ac,bc+ta^2+uad,cd+va^2+wad,d^2+xa^2+yad\rangle
+ \tag{Q3BC1}
+\]
+と書く。$d\mapsto d+La$ により
+\[
+ (t,u,v,w,x,y)\mapsto(t+uL,u,v+wL,w,x+yL+L^2,y+2L)
+ \tag{Q3BC2}
+\]
+となり、関係基底変換の行列式は一である。$L=-y/2$ として $y=0$ とする。
+以下 $V(t,u,v,w,x)=V_{bc}(t,u,v,w,x,0)$ と略記する。
+$a\mapsto\alpha a,b\mapsto\beta b,c\mapsto\gamma c$ による作用は
+\[
+ (t,u,v,w,x)\mapsto
+ \left(\frac{\alpha^2t}{\beta\gamma},\frac{\alpha u}{\beta\gamma},
+ \frac{\alpha^2v}{\gamma},\frac{\alpha w}{\gamma},\alpha^2x\right).
+ \tag{Q3BC3}
+\]
+平面外では $a=1,b=c=0$ となるので、追加点が存在する条件は
+\[
+ t+ud=v+wd=d^2+x=0\quad\text{となる }d\in k\text{ の存在}
+ \tag{Q3BC4}
+\]
+である。二点支持の仮定によりこの条件を除く。
+
+$u,w\ne0$ では $(\alpha,\beta,\gamma)=(1,u/w,w)$ として $u=w=1$ にできる。
+残る $(\alpha,\beta,\gamma)=(\alpha,1,\alpha)$ は $(t,v,x)$ に重み $(1,1,2)$ で作用する。
+$t\ne v$ では差を一にし、$r=v$、$\Delta=r^2+r+x$ とおく。
+$t=v\ne0$ では両者を一にでき、(Q3BC4) より $x\ne-1$ である。
+$t=v=0$ では $x\ne0$ なので非零平方根を使って $x=1$ とできる。
+従って次の四族で覆われる。
+\[
+\begin{array}{ll}
+ A_{r,x}=V(r+1,1,r,1,x)&(\Delta\ne0),\\
+ B_r=V(r+1,1,r,1,-r(r+1)),&\\
+ C_x=V(1,1,1,1,x)&(x\ne-1),\\
+ D=V(0,1,0,1,1).&
+\end{array}\tag{Q3BC5}
+\]
+ここで $\Delta=0$ は除外せず、全 $r$ の別核で扱う。
+
+$u=0,w\ne0$ では $w=1$ とする。残る $\gamma=\alpha$ は
+$(t,v,x)\mapsto(\alpha t/\beta,\alpha v,\alpha^2x)$ と作用する。
+$t,v$ がともに非零なら両者を一にする。
+$t\ne0,v=0$ では $t=1,x=0,1$ にできる。
+$t=0,v\ne0$ では $v=1$ とし、(Q3BC4) より $x\ne-1$ である。
+$t=v=0$ では $x=1$ にできる。従って五族は
+\[
+ E_x=V(1,0,1,1,x),\quad F_\epsilon=V(1,0,0,1,\epsilon),\quad
+ G_x=V(0,0,1,1,x),\quad H=V(0,0,0,1,1),
+ \tag{Q3BC6}
+\]
+ただし $\epsilon=0,1$、$G_x$ だけは $x\ne-1$ である。
+
+$w=0,u\ne0$ では $u=1$ とする。残る $\beta\gamma=\alpha$ は
+$(t,v,x)\mapsto(\alpha t,\alpha^2v/\gamma,\alpha^2x)$ と作用する。
+同様に五族
+\[
+ I_x=V(1,1,1,0,x),\quad J_\epsilon=V(0,1,1,0,\epsilon),\quad
+ K_x=V(1,1,0,0,x),\quad L=V(0,1,0,0,1)
+ \tag{Q3BC7}
+\]
+を得る。$K_x$ だけは $x\ne-1$ とし、$\epsilon=0,1$ である。
+ここまでの根の選択は全て代数閉体上で可能で、全倍率は非零である。
+
+$u=w=0$ では $t=v=0$ なら $d^2+x=0$ の根が追加点を与える。
+従って $(t,v)\ne(0,0)$ である。
+$x$ の非零値を $\alpha$、$v$ の非零値を $\gamma$、$t$ の非零値を $\beta$ で順に一にできる。
+残る六模型を
+\[
+ M_{tvx}=V(t,0,v,0,x),\qquad
+ (t,v,x)\in\{010,011,100,101,110,111\}
+ \tag{Q3BC8}
+\]
+と書く。以上で全グラフを覆う。
+\end{proof}
+
+\begin{proof}[二十完全核と七十二恒等式]
+全十一方向の巡回制約 $M$ と核行列 $N$ について、次の小行列式を厳密に検証する。
+\[
+\begin{array}{c|r|l|l|c}
+ \text{族}&\dim\ker M&\det N_*&\det M_*&\text{排除恒等式}\\\hline
+ A_{r,x}&4&8\Delta^3&-8i\Delta&H_j^2\in I\\
+ B_r&4&-4&8&H_j^2\in I\\
+ C_x&4&4&8i(x+1)^3&H_j^2\in I\\
+ D&4&4&8i&H_j^2\in I\\
+ E_x&4&1&-8i&H_j^2\in I\\
+ F_0&4&1&8&H_j^2\in I\\
+ F_1&4&4&8i&H_j^2\in I\\
+ G_x&5&2&-(x+1)^3&H=0\\
+ H&5&2&-1&H=0\\
+ I_x&4&8&-8i&H_j^2\in I\\
+ J_0,J_1&4&4&8i&H_j^2\in I\\
+ K_x&5&-2&4i(x+1)^3&H=0\\
+ L&5&2&-4&H=0\\
+ M_{010}&5&2&-1&H=0\\
+ M_{011}&5&2&(1+i)/2&H=0\\
+ M_{100}&5&2&4i&H=0\\
+ M_{101}&5&2&2+2i&H=0\\
+ M_{110},M_{111}&4&4&8i&H_j^2\in I
+\end{array}\tag{Q3BC9}
+\]
+全て $MN^{\mathsf T}=0$ を満たす。小行列式は先に指定した範囲で非零なので、
+表示した核は各パラメータ値の完全核である。
+特に $B_0,G_0,K_0$ を含めて有効であり、一般点の核だけを特殊化しているのではない。
+
+位相補正した交代係数行列を $C$ とし、$I$ をその全八次 Pfaffian のイデアルとする。
+対称ブロックの五つの符号付き四次 Pfaffian を $h_j$ とすると、必要な非退化条件は
+\[
+ (H_0,\ldots,H_5)\ne0,\qquad
+ H_k=\sum_{j=0}^4h_j C_{j,5+k}.
+ \tag{Q3BC10}
+\]
+これは実交換子次元一で対称ブロックの階数が正確に四であることと、
+全像が六次元であることから従う。
+八族では六つの $H_k$ が恒等的に零となる。
+残る十二族では、模型パラメータと核係数を全て変数に含めた有理係数多項式環で
+各 $H_k^2$ の明示的な $I$ への所属式を検証する。
+合計 $12\cdot6=72$ 恒等式であり、パラメータの有理関数体上だけの計算ではない。
+従って必要な全八次 Pfaffian の消滅は全 $H_k=0$ を強制し、全二十族が排除される。
+係数共役で $-iI$ の場合も従う。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_}\\
+\texttt{transverse\_bc\_flag\_excluded.py}。\par
+全グラフ作用、二十完全核、七十二所属恒等式と全特殊値の被覆を確認する。
+独立監査、新規性調査、残る二つの混合型の平方非包含旗、平面制限四次元の場合と全体分類は未完了である。

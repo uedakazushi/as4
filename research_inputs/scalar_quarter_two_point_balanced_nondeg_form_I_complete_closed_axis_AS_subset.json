@@ -1,0 +1,91 @@
+{
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "family_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_THREE_PARAMETER_AS_FAMILY.tex",
+  "family_proof_sha256": "1fe95d41ff497c2fddfd17346edec6e03e67f3423e419bc8984f70daf834b677",
+  "seed_filtration_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json",
+  "seed_filtration_input_sha256": "a38fcdc4edb161b9683bcc63119ed7b5d4d0822134f6debe3ff6d41968ed2b18",
+  "scope": "Complete ALL CLOSED constructed projective axis AS subset, not ambient AS4: at q=-27/4 the double-h projective line has C rank<=4 everywhere and the other four candidates have A4=37, so none AS. Combined priorallclosed results give exact AS subset at every q, iso/Aut.",
+  "models": [
+    "double_h_line",
+    "double_h_infinity",
+    "h_cube4_four_finite_nonAS"
+  ],
+  "expected_new_degree": 2,
+  "h_open_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_X_AXIS_FINITE_OPEN_KOSZUL_FILTRATION.tex",
+  "h_open_proof_sha256": "157a7647339f9f92a309dbd857df81e219d4c003c2e7409510974d205f33711c",
+  "h_open_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_x_axis_finite_open_Koszul_filtration_certificate.json",
+  "h_open_certificate_sha256": "530fa9cc33c995a5de2dd618577332aefab1b2804fa54fe2b9f2a0f93288e4a3",
+  "prior_open_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_X_CUBE_MINUS125_OVER16_CLASSIFICATION.tex",
+  "prior_open_proof_sha256": "2f4fd602fd7942c12b1eed9bd26f12bf80dd8ca7f669fd818c072a4de7fd302c",
+  "prior_open_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_x_cube_minus125_over16_classification_certificate.json",
+  "prior_open_certificate_sha256": "73974636da4d7afba75ccd5eee0891872490e8ec3595248cffaf6225be52678c",
+  "normalizer_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_Q_ATLAS.tex",
+  "normalizer_proof_sha256": "22c21272b44afc76d6fdc1d707ad0c76e51571aa917e74a53b4c01357e54db46",
+  "homogeneous_V": [
+    [
+      "0",
+      "(2*hh**3 + 1)/hh",
+      "0"
+    ],
+    [
+      "3/hh",
+      "0",
+      "1/hh"
+    ],
+    [
+      "0",
+      "(4*hh**3 + 2)/hh**2",
+      "0"
+    ],
+    [
+      "(-6*hh**3 - 3)/hh**2",
+      "0",
+      "-1/hh**2"
+    ],
+    [
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "(-4*hh**3 - 3)/(2*hh**2)",
+      "0",
+      "-1/(2*hh**2)"
+    ],
+    [
+      "0",
+      "(1 - 2*hh**3)/(2*hh)",
+      "0"
+    ],
+    [
+      "(4*hh**3 + 3)/(2*hh)",
+      "0",
+      "1/(2*hh)"
+    ],
+    [
+      "0",
+      "hh**(-2)",
+      "0"
+    ],
+    [
+      "0",
+      "2*hh**3 + 1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "expected_AS_points": 10,
+  "expected_non_AS_points": 2,
+  "expected_AS_classes": 5,
+  "expected_AS_at_last_q": 0
+}

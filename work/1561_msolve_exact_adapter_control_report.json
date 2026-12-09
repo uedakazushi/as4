@@ -1,0 +1,43 @@
+[
+  {
+    "case": "quadratic",
+    "metadata": {
+      "equations": 1,
+      "variables": [
+        "x"
+      ],
+      "characteristic": 0,
+      "serialization": "Expandedintegercoefficients;everypolynomialindependentlyroundtripped"
+    },
+    "output": "#Reduced Groebner basis data\n#---\n#field characteristic: 0\n#variable order:       x\n#monomial order:       graded reverse lexicographical\n#length of basis:      1 element\n#---\n[x^2+x-2\n]:\n",
+    "returncode": 0
+  },
+  {
+    "case": "saturation",
+    "metadata": {
+      "equations": 2,
+      "variables": [
+        "z",
+        "x"
+      ],
+      "characteristic": 0,
+      "serialization": "Expandedintegercoefficients;everypolynomialindependentlyroundtripped"
+    },
+    "output": "#Reduced Groebner basis data\n#---\n#field characteristic: 0\n#variable order:       z, x\n#monomial order:       graded reverse lexicographical\n#length of basis:      2 elements sorted by increasing leading monomials\n#---\n[x-1, \n2*z-1\n]:\n",
+    "returncode": 0
+  },
+  {
+    "case": "finite_fraction",
+    "metadata": {
+      "equations": 3,
+      "variables": [
+        "z",
+        "x"
+      ],
+      "characteristic": 1009,
+      "serialization": "Expandedintegercoefficients;everypolynomialindependentlyroundtripped"
+    },
+    "output": "#Reduced Groebner basis data\n#---\n#field characteristic: 1009\n#variable order:       z, x\n#monomial order:       graded reverse lexicographical\n#length of basis:      2 elements sorted by increasing leading monomials\n#---\n[1*x^1+1007,\n1*z^1]:\n",
+    "returncode": 0
+  }
+]

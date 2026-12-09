@@ -1,0 +1,76 @@
+\begin{theorem}\label{thm:moduli-one-commutator-graph}
+真の中山 $-I$、純交換子一、反転奇混合階数三の半単純星型で、
+非水平な graph 束に非退化な水平形式があり、結合が二方向あるとする。
+この全通常像の閉包は一つの十九次元全 AS 成分 $Z_{\mathrm{star},1}$ である。
+一般表示は分類稿 (ID)、一般全群は一様倍率であり、有理商・
+$\GL_4$ 商スタック次元は四、三である。
+\end{theorem}
+\begin{proof}
+分類稿 \texttt{thm:minus-star-graph-rank-two-in-plane}、
+\texttt{prop:minus-star-graph-rank-two-transverse} により曲率線は結合平面に横断する。
+同稿の水平二形式の二次行列と束係数を
+\[
+ q=\begin{pmatrix}A&B\\B&C\end{pmatrix},\quad
+ r=\begin{pmatrix}B&C\\C&D\end{pmatrix},\quad
+ J=\begin{pmatrix}m&n\\n&o\end{pmatrix},\quad
+ \delta=\det q,\ \eta=\det r,\ \chi=AD-BC
+\]
+とする。二形式は $q+z^2,r$ であり、二つの $t^2$ 係数を $j,k$、
+残る垂直成分を $g$ と書く。$J=I$ の行 (ID) は
+\[
+ (AC-B^2)j=C-1,\qquad k=B/\eta,\qquad g=-1/(\delta+\eta)-j .
+\]
+この超曲面は既約である。$j$ の係数と定数項は互いに素で、
+$\eta(\delta+\eta)\ne0$ と $(j,k)\ne(0,0)$ を課す。
+分類稿 \texttt{thm:minus-star-graph-diagonal-nonzero} の (IDC) が非空開で
+全次数 Koszul AS 正則性を与え、全同型は有限個の符号同一視だけである。
+$(A,B,C,D)=(2,3,5,7)$ はこの開にあり、五階数 $(44,41,15,4,19)$ を持つ。
+接次元と像次元の一致により十九次元成分となる。一般全群は同稿
+\texttt{thm:minus-star-graph-invertible-orbits} による。全点で定義された平坦化の
+列空間を取るので、同じ (ID) に属する全正則境界もこの閉包に入る。
+
+\paragraph{二方向結合の一つの Schur 表示}
+$J$ が可逆で $L=mq+nr$, $U=m\delta+n\chi+o\eta$ と書く。
+$\eta U\det L\ne0$ なら、原典 (TS) の解を
+\[
+ t_1=\eta\det J/U,\qquad g=(t_1-L_{22})/\det L,\qquad
+ \binom{\alpha}{\beta}=\frac1{\eta\det J}\binom{-L_{22}}{L_{12}}
+                    -\frac g{t_1}\binom mn,\qquad
+ \binom jk=J^{-1}\binom\alpha\beta
+\]
+と取れる。実際
+$(t_1\alpha+gm)q+(t_1\beta+gn)r=t_1J^{-1}-\operatorname{diag}(1,0)$,
+$-(g+\alpha)U=1$ である。これは七変数 $(A,B,C,D,m,n,o)$ の有理表示であり、
+一般点は $m\ne0$ のため (ID) へ正規化される。
+反対角表 (IA) の全係数では $m=o=0,n=1$、
+$U=\chi$, $\det L=\eta$ がともに非零で、この解は
+$k=D/\eta$, $j=-(C+1)/\eta-D\chi/\eta^2$, $g=-1/\chi-D/\eta$ である。
+従って同表の $D=0$ も含め、全正則値が (ID) の成分に入る。
+
+\paragraph{特異な束係数}
+原典 \texttt{thm:minus-star-graph-rank-two-transverse-singular}
+の (TN),(TI) は元の $J=\operatorname{diag}(1,0)$ の表で
+$(q,r+z^2)$ を取れる。$x,y$ と束二列を同時に交換し、体積を保つため
+$z$ の符号を変えると $J=\operatorname{diag}(0,1)$、
+$(A,B,C,D)$ は $(D,C,B,A)$ となる。この後、同稿の上三角変換
+$b=u,p=h=1$ は $C\mapsto C+uD$, $B\mapsto B+2uC+u^2D$,
+$j\mapsto j+uk$ であり、$J,k,g$ を保つ。
+(TN) の交換後は $(A,B,C,D)=(d,c,0,1)$,
+$k=1+1/c$, $g=-1/c$ なので $u=1$ を取る。
+(TI) は交換後 $(d,0,1,0)$, $k=c$, $g=1$ なので $u=-c/2$ とする。
+両方とも $C=1$, $k=B/\eta$, $g=-1/\eta$ となる。
+
+この係数 $A,B,D,j$ を固定して $m=s,n=0,o=1$ とし、
+\[
+ C_s=\frac{1-s^2 B^2 j}{1-s^2 A j},\quad
+ \delta_s=A C_s-B^2,\quad \eta_s=BD-C_s^2,\quad
+ k_s=B/\eta_s,\quad g_s=-1/(s\delta_s+\eta_s)-sj
+\]
+とおく。$C_s=1+s^2\delta_sj$ より原典 (TR) の対角行が成り立つ。
+$s\ne0$ の一般点は (ID) で、$s=0$ で所要の特異表に戻る。
+原典の全対象は特殊点でも階数六であり、関係射はそこで正則である。
+以上の有理恒等式と厳密な五階数を
+\path{code/verify_moduli_one_commutator_graph.py} が検証する。
+既知の冪零旗 $Z_{\mathrm{nf}}$ とこの十九次元成分は
+一般の反転奇作用素が冪零、半単純であることで区別される。
+\end{proof}

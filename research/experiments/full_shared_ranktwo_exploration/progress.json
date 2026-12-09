@@ -1,0 +1,68 @@
+{
+  "status": "Exploratory exact coverage and exclusion completed in all branches; self-contained formal integration and independent audit pending",
+  "as_of_utc": "2026-10-26T21:11:00Z",
+  "ranktwo_chart": {
+    "M": "[[p,1,1],[1,q,1],[1,1,(p+q-2)/(pq-1)]]",
+    "d": "pq-1 !=0",
+    "kernel": "(1-q,1-p,d)",
+    "X": "H^-t N; MX=h cross(kernel); X kernel=alpha kernel",
+    "alpha_nonzero": "Follows from cross consistency and lambda(lambda+1)!=0; proof to formalize"
+  },
+  "boundary_p1": {
+    "exact_consistency": [
+      "h=0",
+      "g=-alpha*lambda*z1/2+lambda/8",
+      "4alpha^2+1=0"
+    ],
+    "support_obstruction": "h=0 and p=1 imply middle row of N is zero, including x10,x12"
+  },
+  "generic_chart": {
+    "units": [
+      "lambda",
+      "lambda+1",
+      "p-1",
+      "q-1",
+      "pq-1",
+      "alpha"
+    ],
+    "consistency": "(4alpha^2+1)*F=0",
+    "F": "lambda^2*p*(q-1)^2-2lambda*(p-1)*(q-1)+q*(p-1)^2"
+  },
+  "alpha_root": {
+    "alpha": "i/2; conjugate sign analogous but not formalized",
+    "h": "0",
+    "beta": "alpha*(pq-1)*(8g-lambda)",
+    "gzero": "All 3x3 coefficient minors force L0=lambda*p*q+lambda*p-2lambda+p-1=0; division cofactors have saturated GB[1]. L0 yields p=(2lambda+1)/(lambda*q+lambda+1). Remaining equations force z=1/(2lambda) by another saturated GB[1].",
+    "allstars": "Then c,d determinants force (2lambda+1)q+1=0. Restored c,d blocks rank1, so verifier246 excludes. Generic Hilbert1,4,10,20,35,58 corroborates.",
+    "gotherroots": "Permutation covariance reduction to g0 remains to formalize.",
+    "gnonroot": "H necessary condition established. On its theta-rational chart, the three diagonal z resultants force G=(8g-2lambda-1)(8g-1)(8g+1)*(8g*(lambda^2+2lambda*theta+2lambda+theta)-(2lambda+1)*(lambda+1)*theta)=0. All four branches have coefficient-minor saturated GB[1], including all parameters in their stated localization. S3 covariance and the H chart boundary still need self-contained formal registration."
+  },
+  "Fzero": {
+    "theta": "(p-1)/(q-1)",
+    "p": "theta*(2lambda+1-theta)/(lambda^2+theta)",
+    "q": "lambda*((lambda+2)*theta-lambda)/(theta*(lambda^2+theta))",
+    "forced_units": [
+      "theta",
+      "theta-lambda",
+      "lambda^2+theta"
+    ],
+    "h": "-(4alpha^2+1)*(lambda^2+theta)/(8alpha*(lambda+1)*(lambda-theta))",
+    "native_blocks": "N,L,Q and lowerD computed exactly over QQ(lambda,theta,alpha,g,z); cross kernel consistency and Q shape checked. Direct full-block verification remains to add.",
+    "reduction": "w=alpha^2*z, aa=alpha^2 gives six polynomials in lambda,theta,aa,g,w. gzero saturated GB running; other branches open.",
+    "gzero": "Complete exploratory exclusion for alpha^2*(4alpha^2+1)!=0. Rzero forces4aa+1=0. Rnonzero coefficient-Veronese equations imply lambda1,-2, orK=500lambda^2+500lambda-91=0. Firsttwo original saturated GB[1]. K branch adds theta^2-388lambda*theta/285-24832lambda/45125+182theta/1425+99736/1128125=0; reducing original equations modulo these two quadratics gives GB[1] with aa(4aa+1) saturation.",
+    "gnonroot_identity": "For N,T invertible, put X=H^-t N, S=MX=h cross(k), Z=N^-1 Q, T=(C+gJ)_cross. Cross gives S Z=T-X^tL=:B0, lowerD gives T^tZ+Z^tT=0. Thus V=B0 T^-1-tr(B0 T^-1)I/2 has each row proportional to k^t. Six resulting necessary equations computed exactly; full equivalence to the CY-shaped Q remains to implement.",
+    "gnonroot": "Complete exploratory exclusion using the N,T invertible identity, G1/G3 split, and CY-required Q. Details in HANDOFF. G1 generic aa=-1/12,w=(lambda+1)*((lambda+2)theta-lambda)/(12(lambda-theta)^2), all residual GB1; its two pivot boundaries also excluded. G3 yields rational theta,aa,w; full shared support removes three quadratic factors from the CY shape constraints, leaving three sextics. Their lex basis forces lambda^12(lambda-1)^5(lambda+1)^12(lambda+2)^5(2lambda+1)^5=0. Atlambda1,-2,-1/2 the g gcd is respectively8g-1,8g+1,g, each a known nonzero unit. Exact product of16known unit factors also reduces tozero in the sextic ideal."
+  },
+  "failed_or_stopped_methods": [
+    "One-shot alpha-root symbolic expression grew to3.6GB; coefficient method completed.",
+    "Unnormalized maximal-minor products caused large polynomial expansion; switched to known-unit normalization and stripping known units during determinant multiplication.",
+    "Fzero initial native script failed at unsupported int/Fraction division before producing Q; reciprocal expressions and H inverse orientation corrected in v2, which completed.",
+    "Full Fzero Sympy coefficient method stopped after N/L because native computation completed in seconds."
+  ],
+  "remaining": [
+    "Integrate all ranktwo reductions and exclusions in fresh self-contained verification",
+    "Write ranktwo proof and update all manuscripts/PDFs after PASS",
+    "P/T all algebraic specializations, other geometric strata, global classification, independent audit and novelty search"
+  ],
+  "permutation_coverage": "All six a-fixed S3 permutations checked from U/Km matrices. alpha invariant, nonroot g product changes by a unit, g roots map to0, and exceptional nonroot lines g=-1/8 or(2lambda+1)/8 map to+1/8. H-chart exceptional lambda1,-1/2 maps to-2."
+}

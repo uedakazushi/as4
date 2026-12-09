@@ -1,0 +1,308 @@
+\section{二次補助環上の十一イデアル濾過と固定二次式の正則分類}
+\label{sec:quarter-balanced-nondeg-binary-zero-complete}
+まず明示した六関係から一つの正則代数を構成する。
+この存在証明は候補の全消去にも第一形式の正則性定理にも依存しない。
+その後で、前節の候補被覆と正規化群の作用を用いて固定射影の分類を得る。
+
+\begin{lemma}[分類から独立な正則種点]
+\label{lem:quarter-balanced-independent-seed}
+$h=\sqrt7$、$k=i\sqrt5$、$K_0=\mathbb Q(i,\sqrt5,\sqrt7)$ と置く。
+$V=\langle a,b,c,d\rangle_{K_0}$ において
+\[
+\begin{aligned}
+ (q_1,\ldots,q_6)&=(ab,ad,bd-a^2,cd,d^2-ac,b^2+c^2),\\
+ (w_1,\ldots,w_6)&=([a,b],[a,c],[a,d],[b,c],[b,d],[c,d])
+\end{aligned}
+\]
+とし、$\operatorname{sym}(ab)=(ab+ba)/2$ 等によって二次式を対称テンソルへ移す。
+次の六関係で定める二次代数を $A_0$ とする：
+\[
+ r_j=\operatorname{sym}(q_j)+\frac{i}{60}\sum_{\ell=1}^6M_{\ell j}w_\ell,
+ \qquad
+ A_0=T(V)/(r_1,\ldots,r_6).
+ \tag{QBS1}
+\]
+ここで行列 $M$ は次のとおりである。
+\begingroup
+\setlength{\arraycolsep}{3pt}
+\small
+\[
+M=\begin{pmatrix}
+-45-19k&-60+4k&15h-17hk&-15+11k&-15h-13hk&30h+2hk\\
+-15h+3hk&12hk&-105-27k&15h+3hk&-75+27k&-30-18k\\
+-75+11k&34k&-45h-17hk&75+11k&-45h+17hk&-28hk\\
+-8k&8k&-4hk&-8k&4hk&4hk\\
+-15h+3hk&12hk&-75-27k&15h+3hk&-105+27k&30-18k\\
+15+11k&60+4k&-15h+13hk&45-19k&15h+17hk&-30h+2hk
+\end{pmatrix}.
+ \tag{QBS2}
+\]
+\endgroup
+$A_0$ はHilbert級数 $(1-s)^{-4}$ を持つAS四次元正則代数であり、
+中山自己同型は $iI$、実交換子次元は零である。
+係数共役によって中山自己同型が $-iI$ の種点も得られる。
+これらの主張は標数零の代数閉体への係数拡大後も成立する。
+\end{lemma}
+\begin{proof}
+\paragraph{元の六関係と巡回テンソル。}
+十六個の二文字語を $a,b,c,d$ の辞書式順序で並べ、
+十二列のフレームを
+\[
+ \mathcal F=(\operatorname{sym}(q_1),\ldots,\operatorname{sym}(q_6),
+                 iw_1,\ldots,iw_6)
+\]
+とする。
+固定値 $Q=b^2+c^2$ における巡回条件だけを用いて、
+交代係数行列 $C$ の六十六成分から四次テンソル
+$\mathcal F C\mathcal F^{\mathsf T}$ を作る線形写像の核を計算する。
+具体的には $0\le p<q\le11$ を辞書式に並べ、
+$\mathcal Z_{pq}=\mathcal F_p\otimes\mathcal F_q-
+\mathcal F_q\otimes\mathcal F_p$ とする。
+右巡回を $\tau(abcd)=dabc$ とすると、元の方程式は
+$(\tau^{-1}+i)\sum_{p<q}C_{pq}\mathcal Z_{pq}=0$ である。
+その係数行列を $L$、実部を $L_0$ とすると、語の反転後の左巡回で定まる
+行置換 $P$ に対して $L=L_0-iPL_0$、$P^2=I$ が成立する。
+$(I-iP)^{-1}=(I+iP)/2$ なので、$L$ と有理行列 $L_0$ は同じ核を持つ。
+$L_0$ の階数は五十四である。
+零から数えた上三角成分の行
+\[
+ (0,1,2,3,4,5,6,7,9,10,12,13)
+\]
+を単位行列とする有理核基底を $N_0$ と書く。
+これは六十六未知数の固定線形計算で定まり、階数六候補の被覆を仮定しない。
+
+次の一つのベクトルを代入して $C$ の上三角成分を $N_0\mathbf v$ とする：
+\[
+\begin{gathered}
+ f=\frac{h(3+4k)}{178},\qquad g=\frac{3(-17+7k)}{178},\\
+\begin{aligned}
+ (v_0,\ldots,v_5)&=
+ \left(-6f,\frac{29+9k}{89},-12f,\frac{91-27k}{89},
+                 \frac{-20+3k}{89},-2f\right),\\
+ (v_6,\ldots,v_{11})&=(-g,f,g,-2f,-6f,1).
+\end{aligned}
+\end{gathered}
+ \tag{QBS3}
+\]
+この式は (QBZ1) の $\omega=1$、正の $f$ の選択と一致するが、
+ここでは一つの明示係数として用いる。
+$C_{SS}$ を最初の六行六列のブロックとすると、$K_0$ 上の計算で
+\[
+\begin{gathered}
+ \det C_{SS}=\frac{1296(1060-693k)^2}{89^6}\ne0,\qquad
+ T=C_{\{0,\ldots,11\},S}C_{SS}^{-1}
+       =\begin{pmatrix}I_6\\M/60\end{pmatrix},\\
+ C=T C_{SS}T^{\mathsf T},\qquad
+ R:=\mathcal FT=(r_1,\ldots,r_6),\qquad
+ W:=\mathcal F C\mathcal F^{\mathsf T}=R C_{SS}R^{\mathsf T}
+\end{gathered}
+ \tag{QBS4}
+\]
+を得る。
+元の二百五十六成分で $(iI\otimes\mathrm{id}^{\otimes3})\tau(W)=-W$ を満たし、
+中央平坦化の像は正確に $R$、階数は六である。
+六つの対称射影 $q_j$ は独立なので、$R\cap\bigwedge^2V=0$ である。
+
+\paragraph{二次双対とapolar代数の一致。}
+元の関係行列 $R$ の直交補空間を十個の二次関係として、$E=A_0^!$ を計算する。
+次数 $n-1$ の商基底から次数 $n$ の関係行列を作り、
+各元の関係が得られた商座標で零になることと自由列の独立性を確認すると、
+次の厳密な消去表を得る。
+\[
+\begin{array}{c|c|c|c}
+ n&\text{行列の大きさ}&\text{階数}&\dim E_n\\\hline
+ 2&10\times16&10&6\\
+ 3&40\times24&20&4\\
+ 4&60\times16&15&1\\
+ 5&40\times4&4&0
+\end{array}
+ \tag{QBS5}
+\]
+従って $H_E(s)=1+4s+6s^2+4s^3+s^4$ であり、$E_n=0$ は全ての $n\ge5$ で成立する。
+
+$W$ の次数 $d$ と $4-d$ の語による平坦化を $\Phi_d$ とする。
+行・列の語はそれぞれ辞書式に零から数える。
+次の行集合 $I_d$ と列集合 $J_d$ に対し、
+$\Delta_d=\Phi_d[I_d,J_d]$ は可逆であり、全行について
+\[
+ \Phi_d=\Phi_d[:,J_d]\Delta_d^{-1}\Phi_d[I_d,:]
+\]
+が成立する。
+\[
+\begin{array}{c|c|c|c}
+ d&I_d&J_d&\operatorname{rank}\Phi_d\\\hline
+ 1&(0,1,2,3)&(0,1,2,3)&4\\
+ 2&(0,1,2,3,4,5)&(0,1,2,3,4,5)&6\\
+ 3&(0,1,2,3)&(0,1,2,3)&4\\
+ 4&(1)&(0)&1
+\end{array}
+ \tag{QBS6}
+\]
+巡回性により $W$ のannihilatorは両側イデアルであり、
+その二次部分は (QBS4) から $R^\perp$ である。
+従って $E$ から $W$ の有限apolar代数への全射がある。
+(QBS5),(QBS6) の全次数での次元一致により、この全射は同型である。
+さらに (QBS6) の平坦化は次数 $d$ と $4-d$ の完全対合を与えるので、
+$E$ は有限Frobenius代数である。
+ここまでの議論ではKoszul性を仮定していない。
+
+\paragraph{二次係数拡大上の一次核と十一イデアル。}
+同じ $h,k,K_0$ を用い、補助環と次の係数を取る：
+\[
+\begin{gathered}
+ S=K_0[\xi]/(\xi^2-D),\qquad D=(7-4h)(5+2k)/3,\\
+ b_0=\{5+k-h(1+k)\}/2,\quad
+ c_0=\{-41+20h+(4-h)k\}/12,\quad z=(-b_0+\xi)/2,\\
+ \rho=(h-1)(1+k)/6,\quad
+ \ell_0=(k-h)/3,\quad \ell_1=(h+1)(k-1)/6.
+\end{gathered}
+ \tag{QBK1}
+\]
+$D=b_0^2-4c_0\ne0$ なので $S$ は二次有限エタール環である。
+以下、濾過を記す間は $E\otimes_{K_0}S$ を $E$ と略記する。
+この部分の次元は自由 $S$ 加群としての階数を表し、$S$ が分裂する場合も両体因子で同じ値を取る。
+双対生成元を $\alpha,\beta,\gamma,\delta$ とし、
+\[
+ u_\pm=\beta\pm i\gamma,\qquad
+ \psi_0=\alpha+(\ell_0+\ell_1z)\beta+z\gamma+\rho\delta
+ \tag{QBK2}
+\]
+とする。
+$\psi_{j+1}$ は写像 $E_1\to E_2,\ x\mapsto x\psi_j$ の一次元核の生成元を、
+先頭の非零座標が一となるよう規格化したものとする。
+元の六関係の係数による $4\times6$ 行列を
+\[
+ B_j(p,q)=\sum_{\ell=0}^3R_{4p+\ell,q}(\psi_j)_\ell,
+ \qquad 0\le p\le3,\quad 0\le q\le5
+\]
+と書けば、核の式は $\psi_{j+1}^{\mathsf T}B_j=0$ である。
+四つの $B_j$ で、行 $(1,2,3)$、列 $(0,1,2)$ の小行列式の
+$S/K_0$ ノルムが非零であり、この三列の余因子から核を作る。
+全六列に対する核の式、四つの階数が正確に三であること、
+規格化後の $\psi_4=\psi_0$ を $S$ 上で確認する。
+この構成は元の二次双対の次数一と二の線形計算だけで行う。
+
+次の十一個の非零左イデアルと零イデアルを用いる：
+\[
+\begin{aligned}
+ L_\pm&=(u_\pm),\\
+ P_0&=(u_+,\psi_0),&P_1&=(u_-,\psi_1),\\
+ P_2&=(u_+,\psi_2),&P_3&=(u_-,\psi_3),\\
+ H_0&=(u_+,u_-,\psi_0),&H_1&=(u_+,u_-,\psi_1),\\
+ H_2&=(u_+,\psi_0,\psi_3),&H_3&=(u_-,\psi_2,\psi_3),\\
+ \mathfrak m&=E_{\ge1}.
+\end{aligned}
+ \tag{QBK3}
+\]
+各行で $I=J+Ex$ と一次元の増加が成立し、
+左コロン $(J:x)=\{e\in E\mid ex\in J\}$ は次のとおりである：
+\[
+\begin{array}{c|c|c|c}
+ I&J&x&(J:x)\\\hline
+ L_+&0&u_+&L_+\\
+ L_-&0&u_-&L_-\\
+ P_0&L_+&\psi_0&P_1\\
+ P_1&L_-&\psi_1&P_2\\
+ P_2&L_+&\psi_2&P_3\\
+ P_3&L_-&\psi_3&P_0\\
+ H_0&P_0&u_-&H_3\\
+ H_3&P_3&\psi_2&H_1\\
+ H_1&P_1&u_+&H_2\\
+ H_2&P_0&\psi_3&H_0\\
+ \mathfrak m&H_0&\psi_1&\mathfrak m
+\end{array}
+ \tag{QBK4}
+\]
+表の全等式は、(QBS6) の商座標を用い、語の右端に一次式を付けることで
+元の巡回テンソルから再構成した積写像で確認する。
+各イデアルの次数零から四までの次元は
+\[
+\begin{array}{c|ccccc}
+ &0&1&2&3&4\\\hline
+ L_\pm&0&1&3&3&1\\
+ P_j&0&2&5&4&1\\
+ H_j&0&3&6&4&1\\
+ \mathfrak m&0&4&6&4&1
+\end{array}
+ \tag{QBS7}
+\]
+である。
+各行の右端を $I'$ とし、$\mu_{d,x}:E_d\to E_{d+1}/J_{d+1}$ を
+右から $x$ を掛ける写像とすると、$0\le d\le3$ で
+\[
+ I'_d\subset\ker\mu_{d,x},\qquad
+ \dim I'_d=\dim E_d-\operatorname{rank}\mu_{d,x}
+\]
+を厳密に確認する。
+$d=4$ では $E_5=0$ と $I'_4=E_4$ によって同じ等式が成立する。
+従って (QBK4) は次数零から四、さらに消滅する全高次でのコロン等式である。
+元の二次双対と有限apolar代数の一致は既に (QBS5),(QBS6) で証明したので、
+補助的な有限代数の等式を元の二次双対へ未証明で移す段階はない。
+
+\paragraph{係数算術と単元の確認。}
+検証では $\theta=i+\sqrt5+\sqrt7$ として
+\[
+ K_0=\mathbb Q[\theta]/
+ (\theta^8-44\theta^6+542\theta^4+964\theta^2+841)
+ \tag{QBK5}
+\]
+の厳密算術を用いる。
+全平坦化と濾過の再構成で行う百九十七回の小行列反転について、
+対象の行列式を $a+b\xi$ と書くと、
+\[
+ N_{S/K_0}(a+b\xi)=a^2-Db^2\ne0
+ \tag{QBK6}
+\]
+を $K_0$ の中で確認する。
+従って各ピボットは $S$ の単元であり、$\xi$ のどちらの根への評価でも有効である。
+小行列式の位置は、有限体で
+\[
+ (p,\theta,\xi)=(1061,759,415)
+\]
+と評価した行列に対し、列を辞書式に走査してピボットを選ぶことで再生成できる。
+行位置は転置行列に同じ手順を適用して選び、選んだ元の小行列を $S$ 上で反転する。
+全ての残りの行をその小行列から再構成し、各次数のidealとコロンについても
+元の積写像の包含と階数を確認する。
+有限体の計算自体を階数の上界やコロン等式の証明には用いない。
+二次補助環は新しい代数のパラメータではなく、濾過を書くための係数拡大である。
+
+\paragraph{Koszul性と正則性。}
+ここで記号 $E$ を元の $K_0$ 上の二次双対 $A_0^!$ へ戻す。
+(QBK4) は $E\otimes_{K_0}S$ のKoszul濾過の条件である。
+$S$ が体ならその体上で、二体の積なら各体因子上で、
+反対代数に \cite[Definition~4, Proposition~2.1]{PiontkovskiKF} を適用する。
+従って $E\otimes_{K_0}S$ はKoszulである。
+$K_0\to S$ は忠実平坦なので、Torの平坦基底変換によって
+元の $K_0$ 上の二次双対もKoszulとなる。
+有限Frobenius性とKoszul双対性から、$A_0$ はHilbert級数 $(1-s)^{-4}$ を持つ
+AS四次元正則代数である。
+(QBS4) の巡回式により中山自己同型は $iI$ であり、係数共役が負の符号を与える。
+低次数のHilbert一致だけから正則性を推論していない。
+この十分性の証明に用いたのは、明示した六関係、固定巡回線形計算、
+元の二次双対の次数零から五、全平坦化、十一イデアルの全次数コロンだけである。
+候補全被覆のPfaffian所属証人・候補の全消去・第一形式の正則性定理は用いていない。
+\end{proof}
+
+\begin{theorem}
+$U=\langle ab,ad,bd-a^2,cd,d^2-ac,b^2+c^2\rangle$ 上の
+スカラー中山 $\pm iI$、実交換子次元零のAS四次元正則代数は、各符号につき正確に一同型類である。
+それは (QBZ1) の唯一の二次代数候補であり、全次数付き自己同型群は $\mathbb G_m$ である。
+\end{theorem}
+\begin{proof}
+補題\ref{lem:quarter-balanced-independent-seed}が各符号について正則対象を与える。
+前節の候補被覆により全ての正則対象は (QBZ1) の十二点に含まれる。
+(QBZ7)--(QBZ9) の全正規化群はこれらに忠実推移的に作用し、
+二次双対のFrobenius対合から復元されるトップ直線の安定化群にはスカラーだけが残る。
+従って各符号につき正確に一つの次数付き同型類で、全次数付き自己同型群は $\mathbb G_m$ である。
+ここで候補被覆と正規化群を用いるのは唯一性と自己同型群の決定であり、
+補題の存在証明への入力ではない。
+\end{proof}
+独立種点の再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_independent\_seed.py}。\par\noindent
+この検証器は (QBS1)--(QBS7),(QBK1)--(QBK6) の元の行列と等式を再構成し、
+外部の所属証人・濾過入力ファイルや候補全消去の起動を必要としない。
+固定射影の候補被覆と組み合わせた再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_zero\_complete.py}。\par\noindent
+これにより非退化釣り合い配置の二つの固定射影 $Q=bc$ と $Q=b^2+c^2$ を分類した。
+全追加二次式、他の一様束、階数低下束、一般基点層と全AS四次元分類は、本節の主張の範囲外である。
+この種点の独立な十分性証明を、全候補・全分類の独立監査とは扱わない。

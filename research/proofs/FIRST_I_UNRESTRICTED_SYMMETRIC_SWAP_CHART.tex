@@ -1,0 +1,66 @@
+\subsection{二つの冪零標識を対称に扱う位相座標}
+\label{subsec:first-i-unrestricted-symmetric-swap-chart}
+
+第\ref{subsec:first-i-diagonal-direct290-global-phase-graph}節の実反転不変表示を
+$(c,g,h,\lambda,n,k)$ と第二の内在比率 $j$ に移すと、
+二つの冪零元の標識交換は
+\[
+ (c,g,h,\lambda,n,k,j)\longmapsto(c,h,g,\lambda^{-1},n,j,k)
+\]
+となる。相反親条件 $Aa=1$ は $g=h$ と同値で、
+この閉域における $d/r$ は $\lambda$ 自体である。
+
+\paragraph{交換公式.}
+$W=T(X+1)$、$p=LT(X+\alpha)$ とする。
+第\ref{subsec:first-i-unrestricted-phase-scale-unit}、
+\ref{subsec:first-i-unrestricted-distinct-nil-coordinates}節により $W$ は単元である。
+$d=D_z/D_v$, $Z=ad/u$, $s=u^2$, $r=uA$ と書く。
+第\ref{subsec:first-i-unrestricted-joint-parent-isomorphism}節の標識交換では
+\[
+ s'=1/s,\quad \tau'=-\tau,\quad r'=a/u=Z/d,\quad
+ d'=1/d,\quad Z'=r/d .
+\]
+$X=(rd-sZ)/(r(s-1))$ に代入すると $X'=rX/(dZ)$ を得る。
+$d/X=((1+\tau)W-2)/2$, $Z/(rX)=((1-\tau)W-2)/2$ と
+$d'/X'=Z/(rX)$ から $W'=W$ である。
+
+ここで
+\[
+ c=1-2/W,\quad g=y-c,\quad h=(c^2-\theta)/g,\quad
+ \lambda=(WX/2)g
+\]
+とおく。$dZ$ は $c^2-\theta$ の単元倍なので後者も単元である。
+$r'=r(c-\tau)/(c+\tau)$ を用いると
+$r'-1=-2\tau g/((y-\tau)(c+\tau))$ であり、
+第\ref{subsec:first-i-diagonal-direct285-r-one-all-ratios-empty}節より $g$ は単元である。
+従って $h,\lambda,1-c$ も単元となる。
+さらに
+$y'=(cy-\theta)/(y-c)=c+h$,
+$X'=4/(XW^2(c^2-\theta))$ から表題の交換公式が従う。
+
+\paragraph{両方の元位相の復元.}
+$S=2c+g+h$ とすると
+\[
+\begin{aligned}
+ \theta&=c^2-gh,& y&=c+g,& y^2-\theta&=gS,\\
+ W&=2/(1-c),& X&=\lambda(1-c)/g,&
+ p&=3-n+4\theta/(gS).
+\end{aligned}
+\]
+$S$ は単元である。$P=W(X+\alpha)/(X+1)$,
+$L=p/P$ として第\ref{subsec:first-i-diagonal-direct290-global-phase-graph}節の
+全復元式に戻る。交換した親では $g,h$ と $\lambda,1/\lambda$ を交換して同じ式を使い、
+$p'-p=4\theta(g-h)/(ghS)$ が成り立つ。
+また $Aa=rr'$ であり、
+\[
+ (rr'-1)(c+\tau)(y-\tau)^2=2\tau g(h-g).
+\]
+従って $Aa\ne1$ 上で $g-h$ と $p'-p$ は単元である。
+$g=h$ では $(c+\tau)/r=g$ なので $d/r=\lambda$ となる。
+
+\path{code/verify_first_I_unrestricted_symmetric_swap_chart.py} は
+$t=(c+\tau)/g$, $c=(gt+h/t)/2$, $\tau=(gt-h/t)/2$ として
+両方の元の $s,r,d,Z,X,W$ と上記の交換公式を標数零で検証する。
+\path{code/first_I_unrestricted_symmetric_swap_rows.py} は元二十八式に復元式を代入し、
+一般の場合および $g=h$ の各々について相異なる二十の必要式を返す。
+実装での変数順は $(c,g,h,\lambda,n-3,k)$ である。

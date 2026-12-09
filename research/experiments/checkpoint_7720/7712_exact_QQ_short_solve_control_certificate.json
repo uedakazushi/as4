@@ -1,0 +1,61 @@
+{
+  "status": "PASS_EXACT_QQ_SHORT_SOURCE_SYSTEM_THREE_SOLVERS_AND_INDEPENDENT_FULL_IDENTITIES",
+  "algorithms": [
+    "dixon",
+    "fraction_free",
+    "multi_mod"
+  ],
+  "same_exact_witness_raw_sha256": "9a786b7f586f1a9cf1e5325d098897c194c55511de0cd0d81dcc1c1cf993c460",
+  "verified_runs": [
+    {
+      "status": "PASS_FULL_EXACT_QQ_SOURCE_WITNESS_POLYNOMIAL_IDENTITIES",
+      "specialization_kappa": 5,
+      "rows": 2,
+      "sources": 3,
+      "targets": 3,
+      "QQ_polynomial_identities": 6,
+      "target_plusone_rejections": 3,
+      "source_products": 7,
+      "matrix_raw_sha256": "7262c3e1656f692e07256a7871751c65a23da7724b3b7e464aab771bbe0cd3cd",
+      "matrix_raw_bytes": 629,
+      "witness_raw_sha256": "9a786b7f586f1a9cf1e5325d098897c194c55511de0cd0d81dcc1c1cf993c460",
+      "seconds": 0.00010588,
+      "scope": "Exact QQ polynomial source identities for the supplied column-scaled fixed-kappa presentation, clearing only six known linear factors. Earlier original-AS ancestor audit and AS inference are separate."
+    },
+    {
+      "status": "PASS_FULL_EXACT_QQ_SOURCE_WITNESS_POLYNOMIAL_IDENTITIES",
+      "specialization_kappa": 5,
+      "rows": 2,
+      "sources": 3,
+      "targets": 3,
+      "QQ_polynomial_identities": 6,
+      "target_plusone_rejections": 3,
+      "source_products": 7,
+      "matrix_raw_sha256": "7262c3e1656f692e07256a7871751c65a23da7724b3b7e464aab771bbe0cd3cd",
+      "matrix_raw_bytes": 629,
+      "witness_raw_sha256": "9a786b7f586f1a9cf1e5325d098897c194c55511de0cd0d81dcc1c1cf993c460",
+      "seconds": 5.7044e-05,
+      "scope": "Exact QQ polynomial source identities for the supplied column-scaled fixed-kappa presentation, clearing only six known linear factors. Earlier original-AS ancestor audit and AS inference are separate."
+    },
+    {
+      "status": "PASS_FULL_EXACT_QQ_SOURCE_WITNESS_POLYNOMIAL_IDENTITIES",
+      "specialization_kappa": 5,
+      "rows": 2,
+      "sources": 3,
+      "targets": 3,
+      "QQ_polynomial_identities": 6,
+      "target_plusone_rejections": 3,
+      "source_products": 7,
+      "matrix_raw_sha256": "7262c3e1656f692e07256a7871751c65a23da7724b3b7e464aab771bbe0cd3cd",
+      "matrix_raw_bytes": 629,
+      "witness_raw_sha256": "9a786b7f586f1a9cf1e5325d098897c194c55511de0cd0d81dcc1c1cf993c460",
+      "seconds": 6.2978e-05,
+      "scope": "Exact QQ polynomial source identities for the supplied column-scaled fixed-kappa presentation, clearing only six known linear factors. Earlier original-AS ancestor audit and AS inference are separate."
+    }
+  ],
+  "negative_controls": [
+    "wrong_QQ_matrix_SHA",
+    "wrong_profile_SHA"
+  ],
+  "scope": "Small exact fixtures only. Actual981-variable selected solve and all144 source identities remain pending."
+}

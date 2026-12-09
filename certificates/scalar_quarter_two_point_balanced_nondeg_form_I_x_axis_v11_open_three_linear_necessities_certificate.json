@@ -1,0 +1,41 @@
+{
+  "status": "PASS_ALL_CLOSED_NONZERO_X_V11_OPEN_THREE_ORIGINAL_LINEAR_NECESSITIES",
+  "scope": "ALL closed x on y=t=0: exact original495Pf degree5 identities x\u00b2PL0v11,xPL1v11,PL2v11 with QQ[x]sourcecoeffdegree<=5. Thus atx!=0,P!=0,v11!=0 allthreeLareUNCONDITIONALLYnecessary. No genericaxisexhaustion or v11zero exclusion.",
+  "input_sha256": "64db2fa31a5e6a27538b9d85d7c964900fd377d4d29ed9f2c7b57ff81d4ebec3",
+  "original_polynomial_identities": [
+    {
+      "target_index": 0,
+      "target_multiplier_x_power": 2,
+      "nonzero_original_Pf_times_V_source_weights": 1220,
+      "max_source_x_degree": 5,
+      "all_original_QQ_polynomial_coefficients_equal": true
+    },
+    {
+      "target_index": 1,
+      "target_multiplier_x_power": 1,
+      "nonzero_original_Pf_times_V_source_weights": 1352,
+      "max_source_x_degree": 5,
+      "all_original_QQ_polynomial_coefficients_equal": true
+    },
+    {
+      "target_index": 2,
+      "target_multiplier_x_power": 0,
+      "nonzero_original_Pf_times_V_source_weights": 1370,
+      "max_source_x_degree": 5,
+      "all_original_QQ_polynomial_coefficients_equal": true
+    }
+  ],
+  "axis_full_cyclic_constraint_rank": 54,
+  "axis_full_cyclic_kernel_dimension": 12,
+  "inverted_parameters_in_kernel_replay": [],
+  "necessary_conditions": "rankC<=6,x!=0,P!=0,v11!=0 imply L0=L1=L2=0",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "No assertion thatv11isnonzero onalloriginalaxis candidates.",
+    "No genericaxiscount/exhaustion follows from the linearnecessitiesalone.",
+    "OffaxisthreeLnecessity, independentaudit and fullAS4 classification remainopen."
+  ],
+  "seconds": 2.945523078000406
+}

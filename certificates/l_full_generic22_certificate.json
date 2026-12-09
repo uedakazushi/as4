@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "scope": "Every L_full target has t in the seven nonzero roots of (t^2+1)(t^2+i)(t^3-1).",
+  "constraint_matrix": "Matrix([[0, -q0, 0, 0, q0, 0], [0, q1, 0, q0*t**2*(1 - I)/2, 0, -q0], [0, q2, 0, 0, -q1, 0], [0, 0, -q0, -q0*(1 + I)/2, q2, 0], [q0*(I*t + 1), 0, -q1, I*q1*t**2 + q1*t - I*q1 - I*q2*t - q2, 0, q2], [-q0*t**2/(t + I), q3, 0, t**2*(I*q1 + q2)/(t + I), 0, -q1], [-q0/(t + I), 0, -q2, (-q1*t + q2)/(t + I), q3, 0], [q1*t + I*q2, 0, -q3, -I*q3, 0, q3]])",
+  "constraint_minor": "t**5*(1 - I)/(2*(t + I))",
+  "Q_minors": [
+    "-(1 - I)*(q1 - q2)**2/(2*(t + I))",
+    "I*(1/2 - I/2)*(q2**2 - q3)**2*(t - I)**2*(t + I)",
+    "-I*t**2/(t + I)",
+    "I*(q2 - I*t)*(q2**2 + I*t)*(q2*t**2 - I)/(t + I)"
+  ],
+  "branches": [
+    {
+      "name": "A",
+      "q": "I*t",
+      "substitution": "{}",
+      "B": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rank_five_rows": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "rank_five_columns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minor": "I*t*(t - 1)*(t - I)*(t**2 + t + 1)/(t + I)"
+    },
+    {
+      "name": "B",
+      "q": "I/t**2",
+      "substitution": "{}",
+      "B": [
+        "0",
+        "I*(t - I)",
+        "-I*t**2 - t + I",
+        "0",
+        "t*(t - I)",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "t**4 - I*t**3 - t**2 + I*t + 1",
+        "0",
+        "0"
+      ],
+      "rank_five_rows": [
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "rank_five_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "minor": "I*(t - 1)*(t - I)*(t**2 + t + 1)/t**2"
+    },
+    {
+      "name": "C",
+      "q": "x",
+      "substitution": "{t: I*x**2}",
+      "B": [
+        "0",
+        "1",
+        "x",
+        "0",
+        "x**2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rank_five_rows": [
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "rank_five_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "minor": "-x**5*(x + 1)*(x + I)/(x**2 + 1)"
+    }
+  ],
+  "exception_polynomial": "t*(t**2 + 1)*(t**2 + I)*(t**3 - 1)",
+  "excluded": "A/C contain X^2; B is the all-specialization quartic dimension >=37 family.",
+  "remaining": "The seven nonzero exceptional full-chart values, all exceptional dependent/resonant cases, rank (3,3), global coverage and independent audit."
+}

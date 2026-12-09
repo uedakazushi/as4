@@ -1,0 +1,28 @@
+EXACT_LINEAR_QUOTIENT_MACAULAY 0 20 10 False
+EXACT_LINEAR_QUOTIENT_MACAULAY 1 21 20 False
+EXACT_LINEAR_QUOTIENT_MACAULAY 2 22 30 False
+EXACT_LINEAR_QUOTIENT_MACAULAY 3 23 40 False
+EXACT_LINEAR_QUOTIENT_MACAULAY 4 24 50 False
+EXACT_LINEAR_QUOTIENT_MACAULAY 5 25 60 True
+Traceback (most recent call last):
+  File "/workspace/as4/work/7593_explicit_current230_unit_row_weights.py", line 48, in <module>
+    report=dict(status='CURRENT230_UNIT_ROW_EXPLICIT_SAVED_SOURCE_COMBINATION_DISCOVERY_ONLY'if winner else'BOUNDED_LINEAR_ROW_UNIT_WITNESS_NOT_FOUND',winner=winner,attempts=attempts,seconds=time.monotonic()-start,scope='Exact current230 row-coordinate unit combination only. Requires full actual source vectors, exact two-block coefficient updates and full virtual vector certificate before use. No Gaussian reduction or classification claim.');Path('work/7593_explicit_current230_unit_row_weights.json').write_text(json.dumps(report,indent=2)+'\n');print(report['status'],None if not winner else (len(winner['weights']),winner['maximum_weight_polynomial_degree'],winner['maximum_weight_rational_digits']),report['seconds'],flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

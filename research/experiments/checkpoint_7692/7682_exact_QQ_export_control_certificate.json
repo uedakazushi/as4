@@ -1,0 +1,15 @@
+{
+  "status": "PASS_EXACT_FIXED_KAPPA5_QQ_POLYNOMIAL_EXPORT_INDEPENDENT_SYMPY_AND_ALL_INPUT_PINS",
+  "independent_exact_polynomial_cells": 8,
+  "specialized_zero_source_and_target": true,
+  "negative_controls": [
+    "wrong_parent_RAW_SHA",
+    "wrong_B1_RAW_SHA",
+    "wrong_B2_RAW_SHA",
+    "wrong_L1_RAW_SHA",
+    "wrong_L2_RAW_SHA",
+    "missing_trailer1",
+    "missing_trailer8"
+  ],
+  "scope": "Independent small exact fixtures only; actual QQ presentation and target source membership still require verification."
+}

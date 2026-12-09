@@ -1,0 +1,100 @@
+{
+  "status": "PASS_ALL_CLOSED_FORM_II_Y_AS_FAMILY",
+  "scope": "Constructed AS4 family for every closed q in Q=b\u00b2+bc+qac, x=0. Isomorphism among these members iff qprime\u00b3=q\u00b3. NO claim that all candidates at q\u22600 lie on this family.",
+  "parameter": "q arbitrary",
+  "candidate_v": [
+    "0",
+    "-1",
+    "0",
+    "0",
+    "1/2",
+    "0",
+    "0",
+    "q",
+    "1",
+    "0",
+    "1",
+    "0"
+  ],
+  "original_P": "-1",
+  "polynomial_actual_relation_basis": true,
+  "PBW_order": [
+    "a",
+    "b",
+    "d",
+    "c"
+  ],
+  "PBW_rules": {
+    "(1, 0)": {
+      "(0, 1)": "I"
+    },
+    "(3, 0)": {
+      "(0, 3)": "-I"
+    },
+    "(3, 1)": {
+      "(1, 3)": "-I",
+      "(0, 0)": "1 + I"
+    },
+    "(2, 0)": {
+      "(0, 2)": "I",
+      "(3, 3)": "1 - I"
+    },
+    "(2, 1)": {
+      "(3, 3)": "q*(-1 - I)",
+      "(1, 2)": "-I",
+      "(1, 1)": "-1 - I",
+      "(0, 3)": "2"
+    },
+    "(2, 3)": {
+      "(3, 2)": "-I",
+      "(1, 3)": "-2",
+      "(0, 0)": "2"
+    }
+  },
+  "all_four_overlap_identities": [
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      3,
+      1,
+      0
+    ]
+  ],
+  "original_outer_flattening_constant_minor_columns": [
+    0,
+    2,
+    3,
+    7
+  ],
+  "original_outer_flattening_constant_minors": [
+    "-I*(2 - 2*I)/8",
+    "-I*(2 - 2*I)/8"
+  ],
+  "all_closed_quadratic_dual_H": "(1+t)^4 by all-closed PBW/Koszul identity",
+  "all_closed_AS4": true,
+  "isomorphism_invariant_within_constructed_family": "q\u00b3",
+  "graded_Aut_at_q_zero": "Gm\u00d7mu3",
+  "graded_Aut_at_q_nonzero": "Gm",
+  "opposite_sign": "Gaussian conjugation",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "No ambient candidate coverage at nonzero q.",
+    "General x/y, other strata/global coverage/audits remain open."
+  ],
+  "elapsed_seconds": 0.5771363489911892
+}

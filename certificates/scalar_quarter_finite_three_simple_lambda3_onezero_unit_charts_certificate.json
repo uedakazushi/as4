@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "scope": "WholenormalizedonezerochartsFnonzeroplus/infinity/r=-1ell=-1cornerandF0ell=1areexcludedbyprimitiveQQunitideals.",
+  "cases": [
+    {
+      "case": "Fnonzero_plus",
+      "singular_version": "4.4.1",
+      "script_sha256": "b6c33273829a280b1e771fea0d82fb7840b584b9e1fa44248ed5dd2892eb4073",
+      "script": "certificates/finite_three_simple_lambda3_onezero_unit_charts/Fnonzero_plus.sing",
+      "base": "r*(r - 1)*(r + 1)",
+      "primitive_equations": 72,
+      "coefficient_denominators_checked_as_units": true,
+      "odd_free": [
+        "v5",
+        "v9",
+        "v10",
+        "v13"
+      ]
+    },
+    {
+      "case": "Fnonzero_infinity",
+      "singular_version": "4.4.1",
+      "script_sha256": "11c32d3ed551d25485b4229b9fad43f59dd47bd47df4e385d7d8ddd64be59326",
+      "script": "certificates/finite_three_simple_lambda3_onezero_unit_charts/Fnonzero_infinity.sing",
+      "base": "r*(r - 1)",
+      "primitive_equations": 72,
+      "coefficient_denominators_checked_as_units": true,
+      "odd_free": [
+        "v5",
+        "v9",
+        "v10",
+        "v13"
+      ]
+    },
+    {
+      "case": "Fnonzero_rankdrop_corner",
+      "singular_version": "4.4.1",
+      "script_sha256": "7bb94cdc45f94c7008a50072f4d339a0b3b056d362afae177d4c478b0884e295",
+      "script": "certificates/finite_three_simple_lambda3_onezero_unit_charts/Fnonzero_rankdrop_corner.sing",
+      "base": "1",
+      "primitive_equations": 72,
+      "coefficient_denominators_checked_as_units": true,
+      "odd_free": [
+        "v5",
+        "v7",
+        "v9",
+        "v10",
+        "v13"
+      ]
+    },
+    {
+      "case": "Fzero_plus",
+      "singular_version": "4.4.1",
+      "script_sha256": "adeed531662a0e22f8c10ac249af1dbf7f0d23884508885eba5436419faf1d60",
+      "script": "certificates/finite_three_simple_lambda3_onezero_unit_charts/Fzero_plus.sing",
+      "base": "1",
+      "primitive_equations": 75,
+      "coefficient_denominators_checked_as_units": true,
+      "odd_free": [
+        "v5",
+        "v9",
+        "v10",
+        "v13"
+      ]
+    }
+  ],
+  "coverage_domains": [
+    "r!=0,+-1,ell=r",
+    "r!=0,1,infinity",
+    "r=-1,ell=-1:rank4kernelrecomputed",
+    "r=1,ell=1:high3retained"
+  ],
+  "method": "Originalcompleteprimitivekernel,exacthighsystemwheninvertible,crosskernelatlas,allrank4SchurPfaffiansandnecessaryQ;everyparameterdenominatorunitcheckedbeforeQQclearing.",
+  "limitations": [
+    "Remainingfinitecurvecharts,F0finite/infinityintegration,andwholeclassificationareseparate.",
+    "Independent audit pending;novelty unsearched;finite-threecount30/31."
+  ],
+  "elapsed_seconds": 26.865809082999476
+}

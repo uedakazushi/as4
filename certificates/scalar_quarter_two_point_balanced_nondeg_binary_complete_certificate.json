@@ -1,0 +1,194 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE finite closed nondegenerate binary projection family Q=b\u00b2+c\u00b2+tbc, t\u00b2!=4, for each scalar Nakayama sign. General xa\u00b2+yac corrections and global classification remain open.",
+  "input_sha256": "1506354b72c73b1ddfc9de8603ea9e652131f36a9faab2e1eb6fa43f7a75523f",
+  "uniform_rank_certificates": [
+    {
+      "label": 1,
+      "degree": 2,
+      "rank": 3,
+      "exact_minors": 2,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 1,
+      "degree": 3,
+      "rank": 3,
+      "exact_minors": 2,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 8,
+      "degree": 2,
+      "rank": 5,
+      "exact_minors": 3,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 8,
+      "degree": 3,
+      "rank": 4,
+      "exact_minors": 2,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 13,
+      "degree": 2,
+      "rank": 5,
+      "exact_minors": 2,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 13,
+      "degree": 3,
+      "rank": 4,
+      "exact_minors": 2,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 22,
+      "degree": 2,
+      "rank": 6,
+      "exact_minors": 1,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 23,
+      "degree": 2,
+      "rank": 6,
+      "exact_minors": 1,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 25,
+      "degree": 1,
+      "rank": 3,
+      "exact_minors": 2,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 25,
+      "degree": 2,
+      "rank": 6,
+      "exact_minors": 1,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 31,
+      "degree": 1,
+      "rank": 3,
+      "exact_minors": 2,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 31,
+      "degree": 2,
+      "rank": 6,
+      "exact_minors": 1,
+      "extra_gcd": "1"
+    },
+    {
+      "label": 36,
+      "degree": 1,
+      "rank": 4,
+      "exact_minors": 1,
+      "extra_gcd": "1"
+    }
+  ],
+  "uniform_residual_rank": 9,
+  "uniform_residual_exact_minors": 3,
+  "regular_ring_unique_denominators": 30,
+  "regular_ring_unit_norms": {
+    "eta_square": {
+      "norm_depth": 0,
+      "norm_numerator_degree": 4,
+      "norm_denominator_degree": 0
+    },
+    "r_square": {
+      "norm_depth": 1,
+      "norm_numerator_degree": 8,
+      "norm_denominator_degree": 8
+    },
+    "delta_square": {
+      "norm_depth": 2,
+      "norm_numerator_degree": 8,
+      "norm_denominator_degree": 0
+    },
+    "aux_square": {
+      "norm_depth": 3,
+      "norm_numerator_degree": 64,
+      "norm_denominator_degree": 64
+    },
+    "cubic_f": {
+      "norm_depth": 2,
+      "norm_numerator_degree": 24,
+      "norm_denominator_degree": 24
+    },
+    "scaled_P": {
+      "norm_depth": 2,
+      "norm_numerator_degree": 52,
+      "norm_denominator_degree": 48
+    },
+    "J_cubic_g": {
+      "norm_depth": 2,
+      "norm_numerator_degree": 16,
+      "norm_denominator_degree": 16
+    }
+  },
+  "generic_flag_dependency_sha256": "dc5ecf4db7ef6cd2d9bf776c693f87efa1b86fab15f79f10d8e9f5b1358ed961",
+  "specialization_argument": "Finite locally free apolar algebra and constant ranks of all finite-flag ideals; generic colon containments extend in locally free quotients, and Hilbert-dimension equalities prove every closed colon equality. No infinite intersection of Tor opens.",
+  "closed_fiber_dependencies": {
+    "zero": {
+      "status": "PASS",
+      "dependency_sha256": "4a777439bd4788551d255f0ed9459db9d9ff84a0ba6e89980272dbb4c03981a5"
+    },
+    "one": {
+      "status": "PASS",
+      "dependency_sha256": "62f90d15999e8bed753d9e508ef947af59546a2959c7e275a22764adc6e80f8a"
+    },
+    "ramification": {
+      "status": "PASS",
+      "dependency_sha256": "d51fc13176b69140aeff2f11723237cb830a40bcb9f32a192d145cda1468428e"
+    },
+    "auxiliary_ramification": {
+      "status": "PASS",
+      "dependency_sha256": "1d94aa348023fc6fd9ef343223b8a3c01ec26c2b10098b18e281fce16e074f07"
+    },
+    "exception_T2": {
+      "status": "PASS",
+      "dependency_sha256": "8d73de580071a539a07da2b1c42a361339b1888747c7d7502359a6bc2e543ecd"
+    },
+    "coordinate_pole": {
+      "status": "PASS",
+      "dependency_sha256": "a684e4d70bd29bc1d968f6a40beec5c0adbf69f25d306d91ad46e416bf08109e"
+    },
+    "ell_ramification": {
+      "status": "PASS",
+      "dependency_sha256": "8118a14be9baf18b20a95b14d2663ef7477cb58e94c31a1103fa0b8bbaae16d7"
+    },
+    "witness_pole": {
+      "status": "PASS",
+      "dependency_sha256": "f09c8a1e4cd1d5c8713b2e56e83676b2e7535811b73f0655a1e78377540f7c64"
+    },
+    "denominator_pole": {
+      "status": "PASS",
+      "dependency_sha256": "f22573ecaf1dd4c5574b807b640767c3d8be504f09aca847393cda93f2b64ab0"
+    },
+    "mu_zero": {
+      "status": "PASS",
+      "dependency_sha256": "fff28176c79c1f14feb1b9bf7b3c3784070e10eb144ec6fa59be7659614826e9"
+    }
+  },
+  "T1_actual_kernel_alignment_Y": "3",
+  "full_isomorphism_parameters": "Y\u00b2=T(T\u22124)(4T\u22127), affine, excluding (4,0),(1,\u22123),(4+3i,\u221215i),(4\u22123i,+15i)",
+  "full_graded_Aut": "Gm",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Global classification, general xa\u00b2+yac corrections, other strata and independent audits remain open.",
+    "Only graded automorphism groups; ordinary isomorphism existence uses Bell\u2013Zhang.",
+    "Generic flag and closed-fiber results are explicit proved SHA-pinned dependencies, not replayed by this verifier."
+  ],
+  "elapsed_seconds": 149.4349897140055
+}

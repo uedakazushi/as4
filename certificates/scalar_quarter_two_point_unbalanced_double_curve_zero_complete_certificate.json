@@ -1,0 +1,287 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE GL4 orbit U=<bc,bd,a\u00b2,ac-b\u00b2,ad,c\u00b2+d\u00b2+ac>, scalar +/-i,c0. Exactly the t=0 fiber of the geometric maincurve, NOT the wholecurve.",
+  "classification": "Exactly one AS4 isomorphism class per Nakayama sign. Full graded Aut=Gm, onlyscalar maps.",
+  "full_necessary_QQ": [
+    {
+      "case": "z_zero_unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "476081a5143f4afeab098422a0e37640d074c8d0afa90afdb159417727cd007d",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_curve_zero_complete/z_zero_unit.sing",
+      "primitive_quartic_count": 482,
+      "unit": true,
+      "substitutions": {
+        "11": "0"
+      },
+      "necessary_targets": []
+    },
+    {
+      "case": "z_one_four_points",
+      "singular_version": "4.4.1",
+      "script_sha256": "222973086fed28817aa8d25fa41c3c5e9469b5edc83fd6d46e7c2cd91c906426",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_curve_zero_complete/z_one_four_points.sing",
+      "primitive_quartic_count": 482,
+      "unit": false,
+      "substitutions": {
+        "11": "1"
+      },
+      "necessary_targets": [
+        "v9",
+        "v0 + 24",
+        "v6 - 9",
+        "v10 - 3",
+        "v1 + v3",
+        "v3**2 - 9",
+        "v4**2 - 9",
+        "5*v3*v4 + 3*v8",
+        "v3*v4 + 3*v7",
+        "v3*v4 + 3*v5",
+        "3*v2 - 4*v3*v4"
+      ]
+    }
+  ],
+  "candidate_four_branches": "v11unitnormalize1;p=v3,q=v4,p\u00b2=q\u00b2=9,v0=-24,v1=-p,v2=4pq/3,v5=v7=-pq/3,v6=9,v8=-5pq/3,v9=0,v10=3.",
+  "representative_top_values": {
+    "0": "-24",
+    "1": "-3",
+    "2": "12",
+    "3": "3",
+    "4": "3",
+    "5": "-3",
+    "6": "9",
+    "7": "-3",
+    "8": "-15",
+    "10": "3",
+    "11": "1"
+  },
+  "representative_relation_graph_integer_matrix": [
+    [
+      "2",
+      "0",
+      "-6",
+      "4",
+      "0",
+      "2"
+    ],
+    [
+      "1",
+      "1",
+      "0",
+      "1",
+      "3",
+      "1"
+    ],
+    [
+      "-3",
+      "1",
+      "6",
+      "-7",
+      "1",
+      "-1"
+    ],
+    [
+      "-3",
+      "-1",
+      "0",
+      "-3",
+      "-3",
+      "-3"
+    ],
+    [
+      "3",
+      "-3",
+      "-6",
+      "7",
+      "-3",
+      "1"
+    ],
+    [
+      "-2",
+      "0",
+      "0",
+      "-2",
+      "0",
+      "2"
+    ]
+  ],
+  "relation_graph_scale": 4,
+  "presentation_convention": "Symmetric polarizations ofq=[bc,bd,a\u00b2,ac-b\u00b2,ad,c\u00b2+d\u00b2+ac] plus(i/4)*sum_k M_kj*(wedgeab,ac,ad,bc,bd,cd)_k.",
+  "full_normalizer_orbit": "A*diag(1,r,1,epsilon),r\u00b2=epsilon\u00b2=1. Roots(p,q) changeby(epsilon*r*p,epsilon*q),faithfullytransitiveonallfourpoints;stabilizeronlyr=epsilon=1,soAut=Gm.",
+  "dual_H": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0
+  ],
+  "outer_rank": 4,
+  "middle_rank": 6,
+  "Koszul_filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "1": [
+        0,
+        0,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        2
+      ],
+      "3": [
+        1,
+        2,
+        4
+      ],
+      "4": [
+        2,
+        3,
+        5
+      ],
+      "5": [
+        2,
+        4,
+        6
+      ],
+      "6": [
+        1,
+        3,
+        3
+      ],
+      "7": [
+        3,
+        3,
+        8
+      ],
+      "8": [
+        5,
+        5,
+        7
+      ],
+      "9": [
+        8,
+        6,
+        9
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "3": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "4": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "5": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "6": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "7": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "8": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "9": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "4": [
+        2
+      ]
+    },
+    "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion",
+    "verified_constant_norm_count": 161
+  },
+  "filtration_witness": "research_inputs/scalar_quarter_two_point_unbalanced_double_curve_zero_filtration.json",
+  "filtration_witness_sha256": "afc6210e5f0f02b6a10100988f6856119b71a978310c9e22124759042f812659",
+  "regularity_argument": "OriginalE=A! exactfinite14641/zero5 andoriginalWperfectpairings identifyEwithfiniteapolarFrobeniusalgebra. Allnineideals/colonsdegree0..4replayedbyindependentnativearithmeticwithallpivotnormsnonzeroconstants. Koszulfiltrationlemma=>E/A Koszul,HS4,AS4. No inferencefromfiniteprimalgrowthalone.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Nonzerotmaincurve/boundaries/otherconfigurations/rankdrops/generalbase/globalclassification/independentauditsremainopen."
+  ]
+}

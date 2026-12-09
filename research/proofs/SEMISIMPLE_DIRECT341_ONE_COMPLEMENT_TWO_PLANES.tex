@@ -1,0 +1,85 @@
+\section{両純四次を持つ符号二平面の一補文字型と三次元Ore基底}
+\label{sec:direct341-one-complement-two-planes}
+
+\begin{theorem}\label{thm:direct341-one-complement-two-planes}
+$(1,1,-1,-1)$の固有平面を$U,V$とし、両純四次が非零、奇二次関係が四次元とする。
+純$U$反巡回項の対称二次因子が階数一で、その直線を$kx$とする。$U=kx\oplus ky$におき、全トップが$U/kx$方向を高々一文字含む全域を考える。
+この全対象は次の正規データで得られる。
+\[
+ K\in\GL_2,\quad L\notin kK,\quad L\otimes K+K\otimes L\text{ が巡回},\quad
+ W K W^{\mathsf T}=K,\qquad
+ \beta(\det W-1)J+W L-(W L)^{\mathsf T}=0.                         \tag{OC1}
+\]
+ここで$J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$とし、純二次テンソル同士の積と平坦化を区別する。
+$M=K^{\mathsf T}W^{\mathsf T}=Y+\alpha J$を対称部分$Y$と交代部分に分け、
+$X=\left(\begin{smallmatrix}\beta&\alpha\\\alpha&0\end{smallmatrix}\right)$とする。
+偶関係は$xy-yx+L,\ x^2+K$、混合関係は次の階数四交代行列の像である。
+\[
+ F=\begin{pmatrix}F_x&N\\-N^{\mathsf T}&0\end{pmatrix},\qquad
+ F_x=\begin{pmatrix}\beta J&-L\\ L^{\mathsf T}&-\beta J\end{pmatrix},
+ \qquad N=\begin{pmatrix}M&K\\K^{\mathsf T}&M^{\mathsf T}\end{pmatrix} .  \tag{OC2}
+\]
+順序は$(xV,Vx,yV,Vy)$である。全データが実際にAS正則で、$x,V$上の三次元AS正則基底の一次Ore拡大となる。
+
+通常同型を判定するには$P=\left(\begin{smallmatrix}a&b\\0&c\end{smallmatrix}\right)\in\GL(U)$、$B\in\GL(V)$、$\chi=a^3c$について
+\[
+ K'=a^{-2}BKB^{\mathsf T},\quad L'=(ac)^{-1}BLB^{\mathsf T},\quad
+ X'=\chi^{-1}\det(B) PXP^{\mathsf T},\quad Y'=a^{-2}BYB^{\mathsf T}          \tag{OC3}
+\]
+を用いる。全自己同型は同一点の全解である。$\alpha\ne0$なら非自明な単冪持上げはない。
+$\alpha=0$なら単冪全体は$y\mapsto y+v x$だけである。その非零係数の共役は$ v\mapsto v/\lambda$、
+中央化群は(OC3)の安定化で$\lambda=c/a=1$を満たすもの全体である。
+\end{theorem}
+
+\begin{proof}
+系\ref{cor:direct331-both-pure-rank-two}の両射影同型と反巡回階数二の式
+$F_U=J\otimes P_0+P_0\otimes J$により、$P_0=x^2$と規格化すると全偶ブロックは
+$(J+L)\otimes(x^2+K)+(x^2+K)\otimes(J+L)$である。$K,L$は独立で、
+$G=J\otimes K+x^2\otimes L$が$UUVV$成分となる。
+$UVUV$成分は$X\otimes J+J\otimes Y$で、二つの$y$を含まないことは$X_{22}=0$と同値である。
+従って符号巡回の添字計算で(OC2)となる。
+
+$K$が特異なら階数一である。二変数の巡回四次は反転で不変であり、従って$L\otimes K+K\otimes L$は同時転置で不変である。
+独立な$L,K$の張る二平面でこの双曲テンソルの二つの等方因子線は$kL,kK$であるから、転置はこれらを保つか交換する。
+保つ場合は両者対称（両者交代なら従属）である。交換の場合は$L\parallel K^{\mathsf T}$、
+$K=S+uJ$として$u\ne0, S$対称、巡回条件が$\det S=u^2$となり$\det K=2u^2\ne0$である。
+従って特異な$K$は対称で、$K=z^2$と取れる。$F$の階数四から$\operatorname{rank}N\le2$である。
+$M=\left(\begin{smallmatrix}i&j\\k&l\end{smallmatrix}\right)$とすると$N$の三次小行列式には$\pm j^2,\pm k^2,\pm l^2$があり、$M=iK$となる。
+$K,L$が対称な場合の巡回条件は行列式の極化$K_{11}L_{22}+K_{22}L_{11}-2K_{12}L_{12}=0$であり、$L_{22}=0$である。
+そこで$x,z$を消すと偶関係も混合関係も残りの$y,w$上で零になり、二生成元自由商が出る。よって$K$は可逆である。
+
+$K$が可逆なら$N$はちょうど階数二である。この条件は$M^{\mathsf T}K^{-1}M=K^{\mathsf T}$と同値で、
+$W=M^{\mathsf T}K^{-1}$と置けば最初の等長式になる。$\operatorname{im}N$は$\binom{I}{W}$の像である。
+従って$F$の階数四は$(-W,I)F_x\binom{-W^{\mathsf T}}{I}=0$と同値で、これが(OC1)の最後の式である。
+この計算は逆にも成り立つ。例えば、対称$K$は$I$と取れ、そのとき$L$は跡零の非零対称行列である。
+$W\in\mathrm O_2$が行列式一なら$W=uI+vJ$のため$WL$は自動的に対称で、$\beta$は自由である。
+行列式マイナス一なら$\beta$を一意に決める。非対称$K$は前述の式から$K=I+J,L\parallel I-J$と規格化できる。
+このとき$W\in\mathrm{SO}_2$で$W(I-J)$が対称である条件は$W=\pm(I+J)/\sqrt2$である。
+
+\paragraph{全係数の十分性}
+$x,V$のみの三関係$x^2+K,\ xv=-W(v)x$を持つ代数を$D$とする。これらは$\operatorname{im}N$と純関係から得る。
+元のトップを$y^*$で先頭収縮した三次テンソルはこの三関係を左右から張る。
+実際、$yx^3$に非零係数があり、$yxVV$の可逆係数$K$によって$V^*$の二つの収縮も独立である。末尾収縮でも巡回により同じである。
+$D$内の$V$生成部分で$K=-x^2$は$V$と可逆作用素$W^2$で交換する正規元である。
+その$K$による商は二文字一非退化関係$T(V)/(K)$の商なので多項式増大する。従って$V$生成部分自体も多項式増大する。
+$D$はこの部分とその右に$x$を加えた語で張られるので、補題\ref{lem:cubic-polynomial-growth}より$D$はHilbert級数$(1-u)^{-3}$の三次元Koszul AS正則代数である。
+
+残る三関係は$y r=\sigma_0(r)y+\partial_0(r)$、$r\in kx\oplus V$で書け、一次$\sigma_0$は可逆である。
+実際$yx$の規則は純関係から、$yV$関係の最高部分は$\operatorname{im}N^{\mathsf T}$の両射影同型から得られる。
+$\partial_0(r)$は基底文字の二次式である。従って構成した三次の空間は$D_3,D_2 y,D_1 y^2,ky^3$の像で張られる。
+上界は二十であり、元の四つの独立な一次収縮が三次関係挿入の交差に入るので下界も二十である。
+独立性は$y$が一つ出る最高部分の$yx^3$および$yxVV$ブロックの可逆性から従う。
+そこで$D$の各二次関係$r_0$に対して$yr_0$を右に送ると、$\sigma_0(r_0)y+\partial_0(r_0)$の二つの成分は
+それぞれ$D_2,D_3$で零である。ここで$\sigma_0$と$\sigma_0$導分$\partial_0$はまず自由環へ延長した。
+ゆえに$\sigma_0$は$D$の自己同型に、$\partial_0$は$D$の導分に降りる。元の六関係の代数がこの次数付きOre拡大と同型である。
+線型変数の次数による随伴次数環がKoszulな斜多項式拡大なので元もKoszulとなり、得られたHilbert級数と元トップの階数$4,6,4$からAS正則性が従う。
+
+\paragraph{群}
+$kx$は純$U$反巡回から一意で、$PJP^{\mathsf T}=acJ$により純トップ倍率は$a^3c$となる。
+残りの$UUVV,UVUV$を移すと(OC3)を得る。固定点で$B=a T$と置くと$T K T^{\mathsf T}=K$、
+$T L T^{\mathsf T}=\lambda L$、$TYT^{\mathsf T}=Y$である。
+対称$K$ならその等長群は$\mathrm O_2$で、非対称$K$でも非退化対称部分の等長群に含まれるため、$T$に非自明な単冪はない。
+$t=b/a$とすると残りは$\alpha\det T=\alpha,\ \lambda\beta=\det T(\beta+2t\alpha)$である。
+全作用が単冪なら$a=1$と$B=T$が単冪なので$T=I$、$\lambda=1$となる。
+従って$\alpha\ne0$では$t=0$、$\alpha=0$では全剪断が可能で、その共役式と中央化群は主張の通りである。
+\end{proof}

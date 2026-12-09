@@ -1,0 +1,30 @@
+\subsection{四単根における指標付きグレブナー判定と三つの全係数ファイバー}
+\label{subsec:scalar-minus-zero-simple-spectral-certificates}
+相異なる四固有値を $\lambda_i$ $(i=0,1,2,3)$ とする。辺 $ij$ は $i<j$ の辞書順とする。
+反転偶トップの対称ブロックを $g=(g_{ij,kl})$、反転奇の対称・交代ブロックを $O$ とする。
+$g_{ij,kl}$ は辺の中の順序に依存せず、$i=j$ または $k=l$ のとき零とする。
+節\ref{subsec:scalar-minus-zero-single-jordan-block}の規約では
+\[
+ O_{ij,kl}=\epsilon_{ijkl}(\lambda_i-\lambda_j),\qquad
+ C_{ij,kl}=g_{il,jk}-g_{ik,jl},\qquad g O^{-\mathsf T} C=O .
+\]
+$g_{ij,ij}=u_{ij}$、最初の三辺およびそれぞれの補辺との係数を $q_0,q_1,q_2$ とする。
+残る十二成分は $t_{ab}$ とし、$a$ を両辺の共通頂点、$b$ を欠字とする。
+実巡回語 $ijij$ および三文字反復語の値はそれぞれ対応する $u,t$ の二倍である。
+
+\begin{proposition}\label{prop:scalar-minus-zero-simple-spectral-certificates}
+弁別する四単根を固定し、各順序対 $(a,b)$ について $t_{ab}=1$ とした上の三十六式のイデアルを作る。
+常に $d\ne b$ となる九変数 $t_{cd}$ の正冪がこのイデアルに入れば、
+全対象は定理\ref{thm:scalar-minus-zero-simple-parity}のリストちょうどに一致する
+（固有値型を元の奇成分で検査する）。
+特にこの結論は $\{0,1,3,7\},\{0,1,3,8\},\{0,1,2,5\}$ の全アフィン同値型で成り立つ。
+\end{proposition}
+\begin{proof}
+奇成分の標準体積倍率で割った対角基底変換は $t_{ab}$ に文字倍率の比 $d_a/d_b$ を掛ける。
+従って非零項は一に規格化できる。仮定の下では全非零三文字項の欠字が一定となり、
+命題\ref{prop:scalar-minus-zero-simple-star-triangle}に反する。
+最後の三スペクトルの各十二順序対については、これら九変数自体の標準基底による剰余が全て零である。
+\path{code/verify_scalar_minus_zero_simple_spectral_certificates.py} は三十六回とも有理数係数上で
+体積および $C$ を再構成し、この包含を検査する。固有値を一斉に平行移動・非零倍率変換した場合は
+奇部代表と全トップの尺度を変えるだけなので判定は同じである。
+\end{proof}

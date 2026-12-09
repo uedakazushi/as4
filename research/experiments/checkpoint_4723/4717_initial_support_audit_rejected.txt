@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/4717_diagonal_candidate_ramification_support.py", line 12, in <module>
+    expr=B.to_sympy(value).subs(param,n if branch=='h1' else h);rnum,rden,num,den=reduced_support(expr,branch);assert rden==S.Poly(1,n)
+                                                                                                                      ^^^^^^^^^^^^^^^^^
+AssertionError

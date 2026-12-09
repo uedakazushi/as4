@@ -1,0 +1,15 @@
+PROJECTIVE_A9_CANDIDATE_PASS {'kind': 'h_cube4', 'V11': 0, 'principal_Pf_norm_nonzero': True, 'all15_border_Pf_zero': True, 'field_degree': 12, 'seconds': 0.7643276160233654}
+A9_CLOSED_NIL_COLON_PLANE h_cube4 a1 0.808451959019294
+A9_POINT_MINOR_ROWSPACE h_cube4 8 1.063952999014873
+H4_SELECT_C_ROOT 1 multiplicity 1
+H4_SELECTED_B_DEGREE 1
+Traceback (most recent call last):
+  File "/workspace/as4/work/3782_hcube4_choose_point_filtration.py", line 26, in <module>
+    p=Path('work/3774_hcube4_split_f_filtration.py').read_text().replace('work/3773_hcube4_closed_filtration.py','work/3782_hcube4_choose_point_base.py');POINT_INDEX=int(__import__('sys').argv[1]);exec(compile(p,'h4_selected_point_driver','exec'))
+                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h4_selected_point_driver", line 16, in <module>
+  File "h4_split_f_prepare", line 27, in <module>
+  File "h4_actual_split_f_closed_model", line 40, in <module>
+  File "h4_point_filtration_functions", line 157, in analyze_model
+  File "h4_point_filtration_functions", line 142, in nextpoint
+AssertionError

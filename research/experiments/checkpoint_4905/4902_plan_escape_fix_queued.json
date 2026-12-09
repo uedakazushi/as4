@@ -1,0 +1,9 @@
+{
+  "status": "PLAN_ONLY_LATEX_ESCAPE_FIX_QUEUED_AFTER_ACTIVE_BUILD",
+  "timestamp": "2026-11-03T07:22:45.432621+00:00",
+  "issue": "Non-raw Python literal turned LaTeX backslash-t in times into an actual TAB, leaving imes in the added plan summary.",
+  "mathematical_proof_and_native_inputs_affected": false,
+  "active_TeX_source_not_modified": true,
+  "registration_script_reproduction_fixed_to_raw_string": true,
+  "next": "After full4901build finishes, replace actual TAB+imes by literal backslash-times in plan only; rebuild only plan with existing build_pdfs module; then run all3 QA/visual review."
+}

@@ -1,0 +1,76 @@
+\subsection{Klein 割線の階数三、非分解混合核における巡回作用素}
+\label{subsec:scalar-minus-two-even-secant-cyclic-pencil}
+第\ref{subsec:scalar-minus-two-even-secant-low-mixed-complete}節の割線で $\dim UV=3$ とし、
+$U\otimes V\to UV$ の核を生成するテンソルが階数二とする。
+この層で元 AS の対称四関係と単冪持ち上げに以下の制限がある。
+\begin{theorem}
+尺度を除く同一視 $U\simeq V=L$ を取ると、四次元の対称積空間 $D$ に
+可逆な自己随伴作用素 $T$ と単射 $z:\operatorname{Sym}^2 L\to D$ が存在し、
+各ブロックの対称積は順に $Tz,z,T^{-1}z$ である。$T$ は巡回的である。
+$D$ を巡回加群 $B=k[T]$ と同一視し、$z_{ij}=z(e_i e_j)\in B$
+（$i,j=0,1$）とすると $z_{00}z_{11}-z_{01}^2\in B^\times$ である。
+全許容点で次数付き自己同型群は非自明な単冪元を持たない。
+\end{theorem}
+\begin{proof}
+混合核を $\bigwedge^2 L$ とする二平面の同一視は尺度を除いて一意である。
+$u_i,v_i$ を対応する二組の基底とし、$z_{ij}=u_iv_j=u_jv_i$、
+$A_{ij}=\eta(u_i,u_j)$, $C_{ij}=\eta(v_i,v_j)$ とする。
+全 $z_{ij}$ の張る空間を $Z$ と書く。
+前節の二つの外積代数商により
+$D=Z+\langle A_{ij}\rangle=Z+\langle C_{ij}\rangle$ である。
+混合四次積で $u$ と $v$ は可換であり、$[U,U]V=[V,V]U=0$ なので
+どの混合語でも各ブロック内の順序も交換できる。$u_iv_j=u_jv_i$ を用いれば
+四つの二元添字の任意の置換で値が変わらない。従って二重添字を $p,q$ として
+\[
+ \langle A_p,z_q\rangle=\langle z_p,A_q\rangle,\qquad
+ \langle C_p,z_q\rangle=\langle z_p,C_q\rangle,\qquad
+ \langle A_p,C_q\rangle=\langle z_p,z_q\rangle .
+\]
+$Tz_p=A_p$, $TC_p=z_p$ と置く。$z_\lambda+C_\mu=0$ なる線形関係があれば、
+像候補 $A_\lambda+z_\mu$ は上の三等式により全 $z_q,C_q$ に直交するため零である。
+従って $T$ は定義され、像が $D$ 全体なので可逆である。同じ三等式が自己随伴性を与える。
+
+固有ベクトル $\xi\ne0$, $T\xi=t\xi$ を取る。$m_{ij}=\langle\xi,z_{ij}\rangle$ は
+全零ではない。全零なら $T Z+Z=D$ にも直交するからである。
+$m$ が階数一なら $m_{ij}=a_i a_j$ とし、可換値
+\[
+                       u_i\mapsto\sqrt t\,a_i,\qquad
+                       v_i\mapsto a_i/\sqrt t
+\]
+を与える。全対称積の値がそれぞれ $\langle\xi,A_{ij}\rangle,m_{ij},
+\langle\xi,C_{ij}\rangle$ に一致するので、元の全二次関係を消す非零射影点となる。
+有限次元二次双対にはこのような点はない。従って各固有空間の射影化は
+$\det (\langle\xi,z_{ij}\rangle)=0$ という一つの斉次二次式を避ける。
+代数閉体であるため、各固有空間は一次元で $T$ は巡回的である。
+
+巡回加群の同一視 $D\cong B=k[T]$ では対合が $\lambda(xy)$ と書ける。
+各局所因子は切断一変数環で、そのソクルを張る元がその固有値の固有ベクトルである。
+よって先の $m_{ij}$ は各局所剰余における $z_{ij}$ の共通非零倍数であり、
+その全剰余での非退化性が行列式の単元性を与える。
+さらに $\Delta=z_{00}z_{11}-z_{01}^2$ とすると四添字の対称性から
+\[
+          \lambda(\Delta)=\lambda(T\Delta)=\lambda(T^{-1}\Delta)=0 .
+\]
+$T$ の最小多項式の次数は四、$T$ は単元なので $1,T,T^{-1}$ は一次独立である。
+したがって、この三等式は $\lambda$ を尺度を除いて定める。
+
+自己同型は二つの固有ブロック $U,V$ を保つか入れ替えるので、単冪元はそれぞれを保つ。
+混合核を保つため両ブロックの二元行列は共通の射影写像を与える。
+その尺度の比は $T$ の固有値集合に掛かる非零数であり、単冪元では一である。
+そこで $D$ 上に誘導する作用は $T$ と可換する。
+巡回性から $B$ のある単元の乗法であり、各局所剰余ではスカラーである。
+一方 $z:\operatorname{Sym}^2L\to D$ の同変性により共通の二元射影写像は、
+各剰余における非退化二元二次式の直線を保つ。
+その二つの零点を保つ射影群には非自明な単冪元がない。
+従って $U,V$ 上でも元はスカラーであり、単冪なら恒等である。
+\end{proof}
+$T$ の四固有値 $t_i$ が相異なる場合には $B=k^4$ である。
+各 $i$ で非退化な二元二次形式 $(m^{(i)}_{pq})$ があり、元の対称四関係は順に
+\[
+ \sum_{p,q}m^{(i)}_{pq}
+ (\sqrt{t_i}\,u_p^*+v_p^*/\sqrt{t_i})\otimes
+ (\sqrt{t_i}\,u_q^*+v_q^*/\sqrt{t_i})
+ \qquad(i=1,2,3,4)
+\]
+で張られる。すなわち各関係は相補的な二つの内在平面の間のグラフ平面に載る。
+この表示は必要条件である。全パラメータでの Koszul 性には別の判定を要する。

@@ -1,0 +1,165 @@
+{
+  "status": "PASS",
+  "scope": "Complete three-family classification and every automorphism for beta Ore algebras with three collinear singular support points.",
+  "families": [
+    {
+      "family": "T",
+      "affine_field": [
+        "beta*(x*y + 1)",
+        "x*y + y**2*(beta - 1) + 1"
+      ],
+      "homogeneous_beta_field": [
+        "beta*x*y + 4*beta*z**2 - x**2 + 2*x*y",
+        "beta*y**2 + 3*x*y - 2*y**2 + 4*z**2",
+        "-3*beta*y*z - x*z + 2*y*z"
+      ],
+      "universal_component_minor": 3,
+      "affine_unit_ideal_certificate": "x**2*y**2 + (-x*y + 1)*(x*y + 1)",
+      "infinite_singular_polynomial": "4*x*y*(x-y)"
+    },
+    {
+      "family": "L",
+      "affine_field": [
+        "kappa + x*y",
+        "kappa + x*y + x"
+      ],
+      "homogeneous_beta_field": [
+        "4*kappa*z**2 - x**2 + 3*x*y",
+        "4*kappa*z**2 + 3*x*y + 4*x*z - y**2",
+        "-x*z - y*z"
+      ],
+      "universal_component_minor": 3,
+      "affine_unit_ideal_certificate": "1",
+      "infinite_singular_polynomial": "4*x*y*(x-y)"
+    },
+    {
+      "family": "C",
+      "affine_field": [
+        "c + x*y",
+        "f + x*y"
+      ],
+      "homogeneous_beta_field": [
+        "4*c*z**2 - x**2 + 3*x*y",
+        "4*f*z**2 + 3*x*y - y**2",
+        "-x*z - y*z"
+      ],
+      "universal_component_minor": 3,
+      "affine_unit_ideal_certificate": "1",
+      "infinite_singular_polynomial": "4*x*y*(x-y)"
+    }
+  ],
+  "all_six_localized_isomorphism_systems": [
+    {
+      "case": "T_identity",
+      "exact_localized_groebner_basis": [
+        "b**4*inv - 2*b**3*inv + b**2*inv - 1",
+        "h - t",
+        "u",
+        "v",
+        "-b + bp",
+        "t**2 - 1"
+      ],
+      "expected_complete_solution": [
+        "h - t",
+        "u",
+        "v",
+        "-b + bp",
+        "t**2 - 1"
+      ],
+      "invertibility": "b*bp*h*inv*t*(b - 1)*(bp - 1) - 1"
+    },
+    {
+      "case": "T_exchange",
+      "exact_localized_groebner_basis": [
+        "b**4*inv - 2*b**3*inv + b**2*inv + 1",
+        "h - t",
+        "u",
+        "v",
+        "b + bp - 1",
+        "t**2 + 1"
+      ],
+      "expected_complete_solution": [
+        "h - t",
+        "u",
+        "v",
+        "b + bp - 1",
+        "t**2 + 1"
+      ],
+      "invertibility": "b*bp*h*inv*t*(b - 1)*(bp - 1) - 1"
+    },
+    {
+      "case": "L_identity",
+      "exact_localized_groebner_basis": [
+        "inv*k**2 - 1",
+        "h - 1",
+        "u",
+        "v",
+        "-k + kp",
+        "t - 1"
+      ],
+      "expected_complete_solution": [
+        "h - 1",
+        "t - 1",
+        "u",
+        "v",
+        "-k + kp"
+      ],
+      "invertibility": "h*inv*k*kp*t - 1"
+    },
+    {
+      "case": "L_exchange_impossible",
+      "exact_localized_groebner_basis": [
+        "1"
+      ],
+      "expected_complete_solution": [
+        "1"
+      ],
+      "invertibility": "h*inv*k*kp*t - 1"
+    },
+    {
+      "case": "C_identity",
+      "exact_localized_groebner_basis": [
+        "cp**2*inv*t**4 - 2*cp*fp*inv*t**4 + fp**2*inv*t**4 - 1",
+        "h - t",
+        "u",
+        "v",
+        "c - cp*t**2",
+        "f - fp*t**2"
+      ],
+      "expected_complete_solution": [
+        "h - t",
+        "u",
+        "v",
+        "c - cp*t**2",
+        "f - fp*t**2"
+      ],
+      "invertibility": "h*inv*t*(-c + f)*(-cp + fp) - 1"
+    },
+    {
+      "case": "C_exchange",
+      "exact_localized_groebner_basis": [
+        "cp**2*inv*t**4 - 2*cp*fp*inv*t**4 + fp**2*inv*t**4 + 1",
+        "h - t",
+        "u",
+        "v",
+        "c - fp*t**2",
+        "-cp*t**2 + f"
+      ],
+      "expected_complete_solution": [
+        "h - t",
+        "u",
+        "v",
+        "c - fp*t**2",
+        "-cp*t**2 + f"
+      ],
+      "invertibility": "h*inv*t*(-c + f)*(-cp + fp) - 1"
+    }
+  ],
+  "full_parameter_identifications": "T: beta~1-beta,beta!=0,1. L:kappa!=0 unique. C:[c:f]~[f:c], [c:f]!=[1:1]. No cross-family isomorphisms.",
+  "all_H_groups": "T:C2, enlarged to C4 atbeta=1/2; L:trivial; C:C2,enlarged to C4 at[1:-1].",
+  "exhaustion": "All support lies on an invariant line. The affine quadratic field has no zeros, forcing a linear or quadratic common factor in its leading pair; the explicit conic/line elimination exhausts both cases.",
+  "remaining_beta_scope": "Zero-dimensional singular schemes supported at two points only.",
+  "limitations": [
+    "Independent audit, novelty search and other global classification strata remain."
+  ]
+}

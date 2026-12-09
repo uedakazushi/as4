@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1 finite exactly two-point support with plane-intersection dimension2. Classifies all plane nets; excludes the N1 square-containing flag whose second linear factor is nonzero at both points.",
+  "plane_nets": [
+    "N1=<bd,cd,bc+d^2>",
+    "N2=<bc,d(b-c),d^2>",
+    "N3=<bc,cd,d^2>"
+  ],
+  "exclusion": "All four parameters of (a^2,a(b+c+r*d),bd,cd+p*ac,bc+d^2+q*ac+t*ad) are excluded.",
+  "full_kernel_dimensions": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "coverage": "r*p nonzero; p=0,r nonzero; r=0,p nonzero with paired-minor identity; r=p=0 with constant minor. All q,t included.",
+  "limitations": [
+    "Independent audit and novelty search remain pending.",
+    "Other square flags, flags without a^2, plane-intersection dimension1, one-point support,c0,and other spectra remain incomplete."
+  ]
+}

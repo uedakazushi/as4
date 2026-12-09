@@ -1,0 +1,13 @@
+# G零の採用前検証：射影写像の独立条件
+
+最初の四chartの32個のrank・対合ノルムは厳密に計算できたが、原始化した関係行の独立性だけから射影写像の定義を推論してはいけない。この含意は採用前の本文監査で分離した。
+
+旧ファイル `certificates/first_I_diagonal_G_zero_all_constructed_individual_Punit_AS.json.gz` は未採用である。内部の完了statusは分類定理として採用しない。SHA256は `0eec02732e39548ac36b76f118347d31599f12df81bb1ea0ff8d42dc0fe0b019`。そのバイトは変更せずローカルに保持する。必要な正確な旧ソースは、証明書のpinと一致するハッシュを確認して `research_inputs/first_I_diagonal_G_zero_pre_adoption_point_map_audit.json.gz` に保存した。旧32ノルムは新記録にも全て保持する。
+
+採用対象は別の新証明書 `certificates/first_I_diagonal_G_zero_all_constructed_individual_Punit_AS_with_point_norm.json.gz` である。各chartで第九のノルムとして実際の射影座標 `Y1` の四次乗法ノルムを計算し、係数代数で `Y0=k*Y1` を厳密に検査した。これにより写像が全ファイバーで定義され、逆座標 `k=Y0/Y1` が得られる。
+
+元被覆への局所閉包含は有限な基底上でproperなので閉包含である。両被覆の局所自由な階数が四であることから同型となる。追加四ノルムの全零・極支持はそれぞれの既存Dに含まれ、二つの正Bezout恒等式と十一次数の共通gcdは変わらない。
+
+登録検証器は新しい第九ノルムを毎回再計算し、旧証明書を期待値として参照しない。旧記録を失敗した証明義務の保存と、新しい全閉分類証明とに区別する。
+
+旧36MBファイルは未追跡のローカル記録であり、重複するpayloadを再開bundleへ採録しない。旧pinに一致するソース・失敗した含意・全追加四座標ノルムは上記監査archiveで永続保存し、旧32ノルムの全数値も新証明書に含む。

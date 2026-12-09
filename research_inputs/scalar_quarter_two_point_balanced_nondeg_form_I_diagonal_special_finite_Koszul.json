@@ -1,0 +1,272 @@
+{
+  "scope": "All original geometric Punit candidates n2,−2,5/3 are Koszul AS4; all eight geometric n7 candidates (four simple and four double) are Koszul AS4; collapsed finite filtrations on the double candidates over the base fields; both Nak signs. Origin positive control. No new isomorphism-count assertion.",
+  "candidate_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_special_candidate_counts.json",
+  "candidate_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_special_candidate_counts_certificate.json",
+  "candidate_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_DIAGONAL_SPECIAL_CANDIDATE_COUNTS.tex",
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "source_helper": "code/diagonal_original_sources.py",
+  "field_helper": "code/exact_gaussian_number_field.py",
+  "algebra_helper": "code/diagonal_closed_candidate_algebra.py",
+  "filtration_helper": "code/apolar_native_quadratic_filtration.py",
+  "quadratic_helper": "code/exact_gaussian_multivariate_function.py",
+  "filtration_table": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json",
+  "reduced_coordinates": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_special_finite_Koszul_reduced_coordinates.json.gz",
+  "filtration_literals": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_special_finite_Koszul_filtration_literals.json.gz",
+  "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_DIAGONAL_SPECIAL_FINITE_KOSZUL.tex",
+  "geometric_counts": {
+    "0": 12,
+    "2": 12,
+    "-2": 12,
+    "5/3": 8,
+    "7": 8
+  },
+  "separating_elements": {
+    "0": {
+      "n": "0",
+      "Punit_length": 12,
+      "Punit_geometric_points": 12,
+      "linear_coefficients": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "shift_on_Punit": 1,
+      "factors": [
+        {
+          "coefficients": [
+            "31033044",
+            "-5669832",
+            "1113400",
+            "-95764",
+            "7921"
+          ],
+          "residue_degree": 4,
+          "local_length": 1
+        },
+        {
+          "coefficients": [
+            "229784595154508241",
+            "15390338876677728",
+            "-79732165009680",
+            "-65498125131552",
+            "37353801764104",
+            "1337941881472",
+            "116320835520",
+            "13625640832",
+            "1003875856"
+          ],
+          "residue_degree": 8,
+          "local_length": 1
+        }
+      ]
+    },
+    "2": {
+      "n": "2",
+      "Punit_length": 12,
+      "Punit_geometric_points": 12,
+      "linear_coefficients": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "shift_on_Punit": 1,
+      "factors": [
+        {
+          "coefficients": [
+            "11072884",
+            "364824",
+            "-179496",
+            "-2916",
+            "729"
+          ],
+          "residue_degree": 4,
+          "local_length": 1
+        },
+        {
+          "coefficients": [
+            "212364422273767",
+            "98995629752112",
+            "23917678709808",
+            "3647034830304",
+            "417167508888",
+            "37645587648",
+            "2217523392",
+            "92969856",
+            "4000752"
+          ],
+          "residue_degree": 8,
+          "local_length": 1
+        }
+      ]
+    },
+    "5/3": {
+      "n": "5/3",
+      "Punit_length": 8,
+      "Punit_geometric_points": 8,
+      "linear_coefficients": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "shift_on_Punit": 1,
+      "factors": [
+        {
+          "coefficients": [
+            "77727079677241527696",
+            "46482838007292055728",
+            "13689623278285555380",
+            "2479522501843032588",
+            "304993256879835769",
+            "26374449361098392",
+            "1679684922207180",
+            "76173806705312",
+            "2303516494756"
+          ],
+          "residue_degree": 8,
+          "local_length": 1
+        }
+      ]
+    },
+    "7": {
+      "n": "7",
+      "Punit_length": 12,
+      "Punit_geometric_points": 8,
+      "linear_coefficients": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "shift_on_Punit": 1,
+      "factors": [
+        {
+          "coefficients": [
+            "-19421740799",
+            "58100230328",
+            "-45729497020",
+            "8593024496",
+            "1182121924"
+          ],
+          "residue_degree": 4,
+          "local_length": 1
+        },
+        {
+          "coefficients": [
+            "-433",
+            "-442",
+            "169"
+          ],
+          "residue_degree": 2,
+          "local_length": 2
+        },
+        {
+          "coefficients": [
+            "-497",
+            "-6",
+            "103"
+          ],
+          "residue_degree": 2,
+          "local_length": 2
+        }
+      ]
+    },
+    "-2": {
+      "n": "-2",
+      "Punit_length": 12,
+      "Punit_geometric_points": 12,
+      "linear_coefficients": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "shift_on_Punit": 1,
+      "factors": [
+        {
+          "coefficients": [
+            "277165300",
+            "-181020360",
+            "52416776",
+            "-7341348",
+            "461041"
+          ],
+          "residue_degree": 4,
+          "local_length": 1
+        },
+        {
+          "coefficients": [
+            "9580572805",
+            "-234642080",
+            "-5142744",
+            "-545168",
+            "27716"
+          ],
+          "residue_degree": 4,
+          "local_length": 1
+        },
+        {
+          "coefficients": [
+            "5662303045",
+            "306853680",
+            "27802856",
+            "661232",
+            "27716"
+          ],
+          "residue_degree": 4,
+          "local_length": 1
+        }
+      ]
+    }
+  },
+  "pinned_paths": [
+    "candidate_input",
+    "candidate_certificate",
+    "candidate_proof",
+    "family_input",
+    "source_helper",
+    "field_helper",
+    "algebra_helper",
+    "filtration_helper",
+    "quadratic_helper",
+    "filtration_table",
+    "reduced_coordinates",
+    "filtration_literals",
+    "proof"
+  ],
+  "candidate_input_sha256": "2696e3a48e359dfe4e16c90974bf1143598dda3ccaa3937bbfdf969e42f47713",
+  "candidate_certificate_sha256": "1c05d52c57e6a18127e3935262e7f7c2385c1b8ce727b88371556d2fff969c28",
+  "candidate_proof_sha256": "7b53aa969888d2e43f482461f83d9103fbbf1259f25e340b321b38e02696748c",
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "source_helper_sha256": "edffdfc33d4be7cff305efcff399483666583de4a60807b19e4ce7c6674ba5af",
+  "field_helper_sha256": "5e5e4c55ecca0baf7c198162ebf885a4beab168e205729a76c26f98d2a795be6",
+  "algebra_helper_sha256": "0dbd6c6f86a95d35aa22291f86b9de4a199a52b21fdef515a7370e5a2b400773",
+  "filtration_helper_sha256": "ce45487591d3b71c30c8bf6bd972cabb941c43d8343bd70b30cdd682132aa044",
+  "quadratic_helper_sha256": "cf47e1fb2847255a346b516c5070a60f3a67e3c32ce5ccde053172898fadb33b",
+  "filtration_table_sha256": "a38fcdc4edb161b9683bcc63119ed7b5d4d0822134f6debe3ff6d41968ed2b18",
+  "reduced_coordinates_sha256": "14da24ec9b371467c612abfbd6080d9957ac283dbf8d57ea52440194ad442dcc",
+  "filtration_literals_sha256": "4ac7b33710a4624c428c9571473c346423081d4f337da874a7363064777cf266",
+  "proof_sha256": "b6a32bc2e8c9b0a066294d80f4bec11e4d41949688033cf92806a2566cd420d0"
+}

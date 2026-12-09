@@ -1,0 +1,39 @@
+{
+  "name": "unbalanced_double",
+  "quadrics": [
+    "b*c",
+    "b*d",
+    "a**2",
+    "a*c - b**2",
+    "a*d",
+    "c*d"
+  ],
+  "kernel_dimension": 13,
+  "free_rows": [
+    0,
+    3,
+    4,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    22,
+    23,
+    38
+  ],
+  "SS": "(v0**2*v10 + v0*v1*v3 - 2*v0*v10*v9 - 2*v0*v11*v7 + 2*v1*v11*v4 - 2*v1*v3*v9 - 2*v10*v2*v4 - 2*v2*v3*v7)/2",
+  "rank_six_chart": {
+    "case": "unbalanced_double",
+    "singular_version": "4.4.1",
+    "script_sha256": "0b66432e4bd8a1d244e9ea9b50f5dfc23723c7e55e1456cc0f75550a25ad38c5",
+    "script": "certificates/scalar_quarter_Kronecker_samples_discovery/unbalanced_double.sing",
+    "unit": false,
+    "primitive_quartic_count": 318,
+    "substitutions": {},
+    "necessary_targets": [],
+    "computed_unit": true
+  }
+}

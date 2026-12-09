@@ -1,0 +1,44 @@
+{
+  "status": "PASS_BOUND_DOUBLE_SURFACE_TWO_TARGETS_ALL494_INTEGER_ROWS",
+  "timestamp_utc": "2026-11-04T13:18:08.114032+00:00",
+  "specialized_matrix_sha256": "debebf6a77591d05d007cfaee5037bbf223881ede1d873c543c80a39e5eff6b2",
+  "basis300_sha256": "50dae0b8ca492dc4e492e891f39615802ca71f263d157d59763944b9a0f0475b",
+  "integer_verifier_source_sha256": "5749152ac2d87203d5111bde8996eab353abfecf7a4a2266c257c9d0c3c9ca83",
+  "executed_native_binary_sha256": "98ed1d9da94789f814442cb9e23a0552263d8bc4772e9c583e5696c6f8f0baf6",
+  "literal_sha256": {
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_generic_three_linear_necessity_target0_integer_witness.json.gz": "a2b5147061016a15c96e856fd17ba582edd27f6db8084b56355b6b9c194f53ce",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_generic_three_linear_necessity_target1_integer_witness.json.gz": "38f06920225c1f9040ccfd73845a8579fc3ea92cfff1b0ee0230395145dd005c"
+  },
+  "original_rational_proposal_sha256": "479683001149f2b86ecf4b205932fb5348f44150c00dbc338d860b8141c9bd26",
+  "native_report": {
+    "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+    "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+    "source_functions_per_target": 300,
+    "targets": 2,
+    "all_rows_checked": 494,
+    "records": [
+      {
+        "target_key": 1666,
+        "all_rows_checked": 494,
+        "integer_denominator_degrees": [
+          46,
+          43,
+          0
+        ],
+        "literal_path": "work/5878_double_surface_integer_verified.target0.literal.json.gz"
+      },
+      {
+        "target_key": 1667,
+        "all_rows_checked": 494,
+        "integer_denominator_degrees": [
+          46,
+          41,
+          0
+        ],
+        "literal_path": "work/5878_double_surface_integer_verified.target1.literal.json.gz"
+      }
+    ],
+    "seconds": 404.161
+  },
+  "scope": "Complete all494 integer coefficient rows for each of two targets, source-bound by the exact fresh original828prefix+matrixspecialization pipeline. Fast permanent mode regenerates that matrix and verifies hashes. Full mode replays all integer identities."
+}

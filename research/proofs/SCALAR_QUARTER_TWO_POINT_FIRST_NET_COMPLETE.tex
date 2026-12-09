@@ -1,0 +1,176 @@
+\clearpage
+\section{二点支持の第一平面型の完全排除}
+\label{sec:scalar-quarter-two-point-first-net-complete}
+\begin{theorem}\label{thm:scalar-quarter-two-point-first-net-complete}
+中山自己同型が $\pm iI$、実交換子次元が一で、有限基点の被約支持が二点であるとする。
+その二点を含む平面 $a=0$ への対称関係空間の制限が
+$N_1=\langle bd,cd,bc+d^2\rangle$ となる対象は存在しない。
+全グラフ係数、全旗および非被約構造を含む。
+\end{theorem}
+\begin{proof}[最後の方向族と全六係数]
+制限空間の次元が三なので $\dim(U\cap aV)=2$ である。
+平方包含旗は既に全排除した。
+平方を含まない場合、$a$ 方向加算により $U\cap aV=aW$、$W\subset\langle b,c,d\rangle$ とできる。
+$N_1$ の平面安定化群は $\operatorname{diag}(B,C,D)$、$BC=D^2$ と $b,c$ の交換である。
+$W$ を消す射影方向は、この群により
+\[
+ (0,0,1),\quad(1,0,0),\quad(1,0,1),\quad(1,1,r)
+ \tag{Q2R1}
+\]
+に帰着する。最初の三方向と最後の $r=0$ は既に全排除した。
+従って $r\ne0$、$W=\langle c-b,d-rb\rangle$ のみを扱えばよい。
+
+全グラフを
+\[
+ bd+\alpha a^2+\beta ab,\quad cd+\gamma a^2+\delta ab,
+ \quad bc+d^2+\epsilon a^2+\zeta ab
+ \tag{Q2R2}
+\]
+と書く。$(b,c,d)$ への $(1,1,r)za$ 加算は係数対を
+\begin{align*}
+ (\alpha,\beta)&\mapsto(\alpha+\beta z+rz^2,\beta+2rz),\\
+ (\gamma,\delta)&\mapsto(\gamma+\delta z+rz^2,\delta+2rz),\\
+ (\epsilon,\zeta)&\mapsto(\epsilon+\zeta z+(1+r^2)z^2,\zeta+2(1+r^2)z)
+\end{align*}
+と移す。$z=-\beta/(2r)$ により
+\[
+ U_r(t,v,w,x,y)=\langle a(c-b),a(d-rb),bd+ta^2,cd+va^2+wab,bc+d^2+xa^2+yab\rangle
+ \tag{Q2R3}
+\]
+を得る。$a=1$ にある追加基点は $c=b=s,d=rs$ であり、
+\[
+ rs^2+t=A+ws=B+rys=0,\quad
+ A=v-t,\quad B=rx-(r^2+1)t.
+ \tag{Q2R4}
+\]
+従って
+\[
+ K=rA^2+tw^2,\qquad\Delta=wB-ryA
+ \tag{Q2R5}
+\]
+と置くと、$w\ne0$ の場合の追加基点条件は $K=\Delta=0$ である。
+$w=0,A\ne0$ なら追加基点はない。
+$w=A=0$ では、$y\ne0$ なら有限二点支持条件は $B^2+rty^2\ne0$、
+$y=0$ なら $B\ne0$ である。
+\end{proof}
+
+\begin{proof}[六つの標準範囲]
+$a$ の相対倍率 $\lambda$ は $(t,v,w,x,y)$ に重み $(2,2,1,2,1)$ で作用する。
+これと先の加算を使うと、全対象は以下の六範囲で覆われる。
+\begin{itemize}
+\item $A$: (Q2R3)で $K\Delta\ne0$。
+\item $B$: $K=0,\Delta\ne0$ では $w=1$ とし、$q=A$ と置いて $z=-q$ を選ぶ。
+  すると
+  \[
+  \langle a(c-b),a(d-rb),bd+hab,cd+(h+1)ab,bc+d^2+xa^2+yab\rangle,
+  \quad rx\ne0
+  \tag{Q2R6}
+  \]
+  を得る。新しい $x$ は元の $x-yq+(r^2+1)q^2$ であり、元の $\Delta$ は $r$ 倍の新しい $x$ である。
+\item $C$: $\Delta=0,K\ne0,w\ne0$ では $w=1$、$v=t+q$、$x=(r+r^{-1})t+yq$ とする。
+  $z=-q$ による加算の後、第五列を $r$ 倍して第三列の $(r^2+1)$ 倍を引くと
+  \[
+  \begin{aligned}
+  C_r(k,h,y)=\langle &a(c-b),a(d-rb),bd+ka^2+hab,\\
+  &cd+ka^2+(h+1)ab,r(bc+d^2)-(r^2+1)bd+yab\rangle,
+  \quad rk\ne0.
+  \end{aligned}
+  \tag{Q2R7}
+  \]
+  を得る。新係数は $k=t+rq^2,h=-2rq$ と、元の $y$ の $r$ 倍である。
+\item $D$: $w=0,A\ne0,\Delta=0$ は $y=0,A=1$ とでき、$U_r(t,t+1,0,x,0)$ となる。全 $t,x$ を許す。
+\item $E$: $w=A=0,y\ne0$ は $U_r(t,t,0,x,1)$ となる。有限条件は $[rx-(r^2+1)t]^2+rt\ne0$ である。
+\item $F$: $w=A=y=0$ では $B=1$ とでき、第五列を $r$ 倍して
+  \[
+  \langle a(c-b),a(d-rb),bd+ta^2,cd+ta^2,r(bc+d^2)+((r^2+1)t+1)a^2\rangle
+  \tag{Q2R8}
+  \]
+  を得る。全 $t$ を許す。
+\end{itemize}
+以上では常に $r\ne0$ を保つ。第五列の倍率を含め全基底変換の可逆性を検証する。
+\end{proof}
+
+\begin{proof}[一般方向の完全核と相補小行列式]
+全十一方向の巡回制約を $M$ とする。
+六範囲の多項式核行列 $N$ について $MN^{\mathsf T}=0$ を検証する。
+$R=r^2-1$ とすると、$C,D$ でまず $R\ne0$ を仮定した場合の核データは
+\[
+\begin{array}{c|rrrrrr}
+ &A&B&C&D&E&F\\\hline
+ \dim\ker M&1&2&3&3&5&5\\
+ \det N_*&1&r^2&(2rR)^3&(2rR)^3&32&32
+\end{array}\tag{Q2R9}
+\]
+である。
+$A$ の五十四次制約小行列式は $256K\Delta^2$ である。
+$B$ の二つの五十三次小行列式は
+$(32-32i)r^2x^3(h+1)$ と $(32-32i)r^2x^3h$ であり、差が常に非零となる。
+$E$ には五十次小行列式 $-ir^3/2$ があるので、実際には有限条件を使わず全 $t,x$ で核が五次元となる。
+
+$C$ では $\ell=hr^2+y,c=k^3r^9R$ と置く。
+四つの五十二次小行列式は
+\[
+\begin{aligned}
+ m_0&=-16ic(h+1)(\ell-1),&m_1&=(-16-16i)c(h+1)\ell,\\
+ m_2&=(16+16i)ch(\ell-1),&m_3&=-16ch\ell.
+\end{aligned}\tag{Q2R10}
+\]
+各定数係数を除いた式の組合せ $m_1-m_0-m_3+m_2$ は $c$ となる。
+ここで「定数係数を除く」は各 $m_j$ を表示された $-16i,-16-16i,16+16i,-16$ でそれぞれ割ることを意味する。
+従って $rkR\ne0$ の全域で核は正確に三次元である。
+
+$D$ でも $\ell=rx-t,c=r^2R$ として、定数倍を除いた四小行列式は
+\[
+ c(t+1)(\ell-1),\quad ct\ell,\quad ct(\ell-1),\quad c(t+1)\ell
+ \tag{Q2R11}
+\]
+となり、第四引く第一引く第二足す第三が $c$ である。
+従って全 $t,x$ で核は正確に三次元である。
+
+$F$ では $f=(r^2t+1)^2((r^2+1)t+1)$ と置くと、小行列式は
+$-ir^9f/2$ と $(1-i)r^{12}t^3/2$ である。
+$a_1=3r^2+1,a_2=3r^4+2r^2$、$g=1-a_1t+(a_1^2-a_2)t^2$ と置けば、
+\[
+ gf-t^3q=1,\qquad q=(gf-1)/t^3\in\Bbbk[r,t].
+ \tag{Q2R12}
+\]
+よってこれら二小行列式が同時に零になることはない。
+\end{proof}
+
+\begin{proof}[$r=\pm1$ の全境界]
+$d\mapsto-d$ は (Q2R3) の係数を
+$(r,t,v,w,x,y)\mapsto(-r,-t,-v,-w,x,y)$ と移すので、$r=1$ だけで十分である。
+$A,B,E,F$ は既にこの値を含む。残る $C,D$ では以下の別の全核を用いる。
+
+$C_1(k,h,y)$ に対し $q=y-1,\ell=h+y$ とする。
+$q\ne0$ では三次元核の小行列式が $(2q)^3$ であり、制約小行列式は
+\[
+ m_0=-16ik^3q(h+1)(\ell-1),\quad m_1=-16k^3qh\ell,
+ \quad\frac{m_0}{-16i}-\frac{m_1}{-16}=k^3q^2.
+ \tag{Q2R13}
+\]
+$q=0$、すなわち $y=1$ でも別の三次元多項式核があり、その核小行列式は $1$ である。
+制約小行列式は $m_0=(8+8i)k^3(h+1)^2$、$m_1=-(8+8i)k^3h^2$ となり、
+\[
+ (1-2h)m_0-(2h+3)m_1=(8+8i)k^3\ne0.
+ \tag{Q2R14}
+\]
+従ってこの境界にも例外はない。
+
+$D$ の $r=1$ では $q=x-2t-1,\ell=x-t$ とする。
+$q\ne0$ で核小行列式 $(2q)^3$ の三次元核があり、
+制約小行列式 $-16iq(t+1)(\ell-1)$ と $-16qt\ell$ の同じ定数補正付き差が $q^2$ となる。
+$q=0$ では核小行列式 $1$ の三次元核を使い、
+制約小行列式 $(8+8i)(t+1)^2$ と $-(8+8i)t^2$ に (Q2R14) の $h=t,k=1$ を適用する。
+これで $r=\pm1$ の全係数を覆った。
+
+十個の全核を位相補正済み交代行列に戻すと、対称射影次元五に必要な六三次式 $H_j$ は全て恒等的に零である。
+従って非零方向族にも対象は存在しない。
+(Q2R1) の全旗分類と先の各排除を合わせると定理を得る。
+中山 $-iI$ は係数共役による。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_first\_net\_complete.py}である。
+小行列式は定数の非零ピボットを消去してから残りの多項式行列式を厳密に計算する。
+全係数・全境界の被覆恒等式は八本であり、独立監査と新規性調査は未了である。
+第二・第三平面型、平面交差次元一、一点支持および他の大域層は未完了である。

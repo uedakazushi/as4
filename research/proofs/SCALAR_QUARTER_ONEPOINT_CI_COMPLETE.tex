@@ -1,0 +1,67 @@
+\subsection{完全交差ネットを持つ被約一点射影の全分類}
+\label{subsec:scalar-quarter-onepoint-ci-complete}
+
+\begin{theorem}\label{thm:scalar-quarter-onepoint-ci-complete}
+スカラー中山 $\pm iI$、実交換子零、対称射影 $U$ の基点スキームが一つの
+被約点であるとする。その点の核超平面を $T$ とし、
+$W=U\cap\operatorname{Sym}^2T$ は平面で基点を持たないとする。
+この全域の AS 正則代数は節\ref{subsec:scalar-quarter-onepoint-direct312-ci-zero-top}
+の一覧で尽くされる。正の符号では、三次元 Sklyanin 基底 $B_{p,q}$ に対する
+分裂拡大 $A_{p,q}$ が全許容値にあり、
+\[
+  (p+q)^3+1\ne0,\qquad
+  (p,q)\notin\{(0,0),(1,1),(\xi,\xi),(\xi^2,\xi^2)\},
+  \qquad\xi^2+\xi+1=0.
+\]
+さらに $pq(p^2+q^2)=p+q$ では非分裂 Ore 拡大がある。その固定基底での
+同型類は $\mathbb P^2/(C_3\times C_3)$ であり、自己同型群は四つの特別軌道で
+$\mathbb G_m\times C_3$、それ以外では $\mathbb G_m$ である。
+分裂族の全同型・自己同型は定理\ref{thm:scalar-quarter-onepoint-hesse-complete}、
+異なる基底間の非分裂同型は同節の有限行列判定による。負符号は係数共役で得られる。
+\end{theorem}
+
+\begin{proof}
+正符号を考える。定理\ref{thm:scalar-quarter-onepoint-radical-cubic} と
+節\ref{subsec:scalar-quarter-onepoint-finite-radical-ratios} の
+$K\ne0$ の全候補を排除する。有限比 $t$ では同じ規格化
+$G_{bdd}=1,G_{cdd}=0$ をとり、$M=(G_{xyd})_{x,y=b,c}$ とする。
+添字 $0,1,2$ は $b,c,d$ を表す。$M_{bc}=0$ は $d\mapsto d+v c$ で常に取れる。
+$t\ne-1$ では $M_{bb}=0$ とする。$\beta=M_{cc}$ の非零・零で場合分けする。
+
+$\beta\ne0$ のときは $t=1$ の巡回式 $cddd$ が $2i\beta=0$ を与える。
+$t\ne1$ では $c\mapsto c+z b$ と $M_{bc}$ を零に戻す操作で
+$M_{cb}=0$、倍率で $\beta=1$ とし、$G_{cdb}=0,1$ を取る。
+$t=-1$ では $M_{bb}$ を自由に保つ。有限比の表示多項式の各因子につき、
+$0,-1$ と二つの二次式、二つの三次式、一つの四次式をそれぞれその全零点で扱う。
+$t\ne-1$ の場合、第三の $W$ 基底は $c^2+(1+t)bd$ で、
+残りの二基底のこの滑らかな二次曲線上の二元四次終結式が零となる。
+$t=-1$ ではこの基底は $c^2+M_{bb}b^2$ である。
+$M_{bb}=-e^2$ とおき、二直線 $c=\pm e b$ 上で二元二次終結式を取ると、
+その積は零となる。基礎体は代数閉なのでこの表示は全閉点を覆い、$e=0$ の重複直線も含む。
+
+$\beta=0$ のときに残る比は $t=\pm1$ または $t^2=i$ である。
+$t=-1$ での $M_{bb}$ は再び自由とする。
+$M_{cb}$ は残る対角作用で $\alpha=0,1$ にできる。
+実際 $b,c,d$ の倍率を $B,C,D$ とすると、既定の
+$K_{bc}=G_{bdd}=1$ を復元した後の $M_{cb}$ は $C M_{cb}/D$ となる。
+第三基底は常に $b$ で割れる。$t=1,-1$ では直線 $b=0$ 上で先の
+二基底の終結式は零である。$t^2=i$ の場合、もう一つの直線は
+$\alpha c+(1+t)d=0$ であり、二直線の終結式の積が零となる。
+いずれの場合も三基底は共通射影零点を持ち、$W$ の仮定に反する。
+
+これらの閉係数計算は
+\path{code/verify_scalar_quarter_onepoint_ci_complete.py}
+で再構成する。各チャートで $Z_{yzwx}-iZ_{xyzw}$ の全式を作り、定数単元の
+一次ピボットを消去する。残りの式と $t$ の当該多項式、必要な場合は
+$M_{bb}+e^2$ からなるイデアルの Gröbner 基底を $\mathbb Q(i)$ 上で求める。
+用いる直線・二次曲線が第三基底を零にすることを検算し、第一、第二基底の
+斉次 Sylvester 行列を作り、行列式の積をこの基底で還元する。
+十四個の $\beta=1$ チャートと六個の $\beta=0$ チャートの全二十個で
+剰余は零である。二元式は次数低下も含めて斉次の固定次数で扱う。
+
+$t=\infty$ のとき反対代数を取ると、中山符号が反転し、語順の反転により
+$L_d,R_d$ が同じ非零定数倍を除いて交換される。対称射影とその基点は保たれ、
+$t=0$ に移る。正符号での $t=0$ の排除を係数共役すれば負符号の排除も得られる。
+従って全ての対象で $K=0$ である。節\ref{subsec:scalar-quarter-onepoint-direct312-ci-zero-top}
+が全ての射影補正を含めて存在、正則性と同型判定を与えており、結論が従う。
+\end{proof}

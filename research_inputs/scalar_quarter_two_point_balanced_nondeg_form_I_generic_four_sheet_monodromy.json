@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "dependencies": [
+    {
+      "path": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+      "sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a"
+    },
+    {
+      "path": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_COVER_IRREDUCIBILITY.tex",
+      "sha256": "536e0f3b3d30d0ed91e60120cdfd61b0113a6b389ddd33045c47e6ebf9a2950d"
+    }
+  ],
+  "pencil_cubic": "hh^11*t^6 - 16*hh^11*t^4 + 16*hh^11*t^2 + 128*hh^11 - 2*hh^10*y*t^6 + 34*hh^10*y*t^4 - 80*hh^10*y*t^2 - 96*hh^10*y - 3*hh^10*t^4*z + 32*hh^10*t^2*z - 48*hh^10*z + hh^9*y^2*t^6 - 20*hh^9*y^2*t^4 + 64*hh^9*y^2*t^2 + 3*hh^9*y*t^4*z - 36*hh^9*y*t^2*z + 80*hh^9*y*z + 3*hh^9*t^2*z^2 - 16*hh^9*z^2 + 2*hh^8*y^3*t^4 - 8*hh^8*y^3*t^2 + 3*hh^8*y^2*t^4*z - 28*hh^8*y^2*t^2*z + 40*hh^8*y^2*z + 2*hh^8*y*z^2 + 13*hh^8*t^6 - 142*hh^8*t^4 + 416*hh^8*t^2 - hh^8*z^3 - 224*hh^8 - 3*hh^7*y^3*t^4*z + 36*hh^7*y^3*t^2*z - 76*hh^7*y^3*z - 6*hh^7*y^2*t^2*z^2 + 32*hh^7*y^2*z^2 - 10*hh^7*y*t^6 + 116*hh^7*y*t^4 - 352*hh^7*y*t^2 - hh^7*y*z^3 + 192*hh^7*y - 31*hh^7*t^4*z + 220*hh^7*t^2*z - 336*hh^7*z - 4*hh^6*y^4*t^2*z + 12*hh^6*y^4*z - 4*hh^6*y^3*z^2 + hh^6*y^2*t^6 - 14*hh^6*y^2*t^4 + 40*hh^6*y^2*t^2 + 2*hh^6*y^2*z^3 - 5*hh^6*y*t^4*z + 20*hh^6*y*t^2*z + 23*hh^6*t^2*z^2 - 78*hh^6*z^2 + 3*hh^5*y^4*t^2*z^2 - 16*hh^5*y^4*z^2 + 2*hh^5*y^3*z^3 + 23*hh^5*y^2*t^4*z - 172*hh^5*y^2*t^2*z + 284*hh^5*y^2*z + 24*hh^5*y*t^2*z^2 - 72*hh^5*y*z^2 + 4*hh^5*t^6 - 40*hh^5*t^4 + 80*hh^5*t^2 - 5*hh^5*z^3 + 64*hh^5 + 2*hh^4*y^5*z^2 - hh^4*y^4*z^3 - 3*hh^4*y^3*t^4*z + 28*hh^4*y^3*t^2*z - 52*hh^4*y^3*z - 18*hh^4*y^2*t^2*z^2 + 76*hh^4*y^2*z^2 + 24*hh^4*y*t^2 - 9*hh^4*y*z^3 - 96*hh^4*y - 8*hh^4*t^4*z + 48*hh^4*t^2*z - 40*hh^4*z - hh^3*y^5*z^3 - 16*hh^3*y^3*t^2*z^2 + 56*hh^3*y^3*z^2 + 2*hh^3*y^2*z^3 - 8*hh^3*y*t^4*z + 48*hh^3*y*t^2*z - 52*hh^3*y*z + 4*hh^3*t^2*z^2 - 8*hh^3*z^2 + 3*hh^2*y^4*t^2*z^2 - 14*hh^2*y^4*z^2 + 10*hh^2*y^3*z^3 - 12*hh^2*y^2*z + 8*hh^2*y*t^2*z^2 - 16*hh^2*y*z^2 - 8*hh^2*t^2 + 32*hh^2 + 3*hh*y^4*z^3 + 4*hh*y^2*t^2*z^2 - 8*hh*y^2*z^2 + 4*hh*z - y^5*z^3 + 4*y*z",
+  "determinant_prefactor": "hh^4*(t-2)*(t+2)*(hh+y)*(2*hh^3-hh^2*y+1)/32",
+  "specialization_h_y": [
+    2,
+    0
+  ],
+  "specialized_cubic": "688*t^6 - 896*t^4*z - 8800*t^4 + 380*t^2*z^2 + 7712*t^2*z + 17724*t^2 - 52*z^3 - 1656*z^2 - 11599*z + 25872",
+  "specialized_cubic_content": 8,
+  "discriminant_scalar": 386201104,
+  "discriminant_squarefree_part": "32*t^8-704*t^6-4247*t^4+42252*t^2+833",
+  "logarithmic_matrix_shape": [
+    60,
+    45
+  ],
+  "logarithmic_matrix_rank": 44,
+  "scope": "Geometric monodromy S4 over K(h,y,t) only; not full12sheet group and not candidate exhaustion."
+}

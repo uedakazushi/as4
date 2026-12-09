@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "Independent rational-function arithmetic comparisons.",
+  "identities": 144,
+  "reference": "Native SymPy QQ_I(x), exact equality.",
+  "backend_sha256": "e6f1939b1cc20d6007bda7c71e70fd3c4faaad5fc1db5ef63f4a85ab2ddd4435",
+  "limitations": [
+    "A finite arithmetic regression check; mathematical algorithms and each quotient identity are checked separately."
+  ]
+}

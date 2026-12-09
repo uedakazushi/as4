@@ -1,0 +1,28 @@
+{
+  "status": "PASS_INDEPENDENT_PARALLEL_COLUMN_REPLAY_HIGH_DEGREE_KNOWN_RANK3_RANK4",
+  "records": [
+    {
+      "status": "PASS_EXACT_ALL_SOURCE_COLUMNS_ZERO_OPERATION_CERTIFICATE",
+      "initial_sources": 18,
+      "exact_generic_pivots": 3,
+      "exact_row_divisions": 10,
+      "exact_column_divisions": 16,
+      "exact_duplicate_relations": 15,
+      "nonzero_residual_source_columns": 0,
+      "remaining_integer_terms": 0,
+      "seconds": 0.496113
+    },
+    {
+      "status": "PASS_EXACT_ALL_SOURCE_COLUMNS_ZERO_OPERATION_CERTIFICATE",
+      "initial_sources": 18,
+      "exact_generic_pivots": 4,
+      "exact_row_divisions": 9,
+      "exact_column_divisions": 17,
+      "exact_duplicate_relations": 14,
+      "nonzero_residual_source_columns": 0,
+      "remaining_integer_terms": 0,
+      "seconds": 0.134086
+    }
+  ],
+  "seconds": 0.6851877219742164
+}

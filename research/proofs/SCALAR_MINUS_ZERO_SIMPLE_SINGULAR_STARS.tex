@@ -1,0 +1,76 @@
+\subsection{四つの六辺支持を覆う特異な星と三角形の復元}
+\begin{theorem}\label{thm:scalar-minus-zero-simple-singular-stars}
+負恒等・零交換子・混合階数六の非中心対称四単根で六辺全てが非零とする。
+頂点 $v$ に接する三辺の Gram 主小行列を $A_v$ とする。
+各平坦点で少なくとも一つの $A_v$ は特異である。
+$f(X)=\prod_v(X-\lambda_v)$ と書くと、可逆な $A_v$ の頂点では $f'(\lambda_v)$ の値がすべて等しい。
+特に十矢の支持 $61,62$ では
+\[
+             z(z-1)+w(w-1)\ne0
+\]
+なら頂点 $2,3$ の少なくとも一方で、下の一変数標準形 \textup{(d)} を取れる。
+この二次曲線上を含む四支持 $61,62,65,66$ の全域は、頂点の選択と次の四形で覆われる。星の三辺の並べ替えを許す。
+\[
+\begin{array}{c|c|l}
+ & A_v &\text{条件}\\ \hline
+\mathrm{(a)} & \mathbf1\mathbf1^{\mathsf T} & \mathbf1=(1,1,1)^{\mathsf T}\\[2pt]
+\mathrm{(b)} &\left(\begin{smallmatrix}1&1&1\\1&1&1\\1&1&s\end{smallmatrix}\right)&s\ne0,1\\[2pt]
+\mathrm{(c)} &\left(\begin{smallmatrix}-1-s&1&s\\1&-1-t&t\\s&t&-s-t\end{smallmatrix}\right)& st(1+s)(1+t)(s+t)(s+t+st)\ne0\\[2pt]
+\mathrm{(d)} &\left(\begin{smallmatrix}1&0&-1\\0&s&-s\\-1&-s&1+s\end{smallmatrix}\right)&s\ne0,-1 .
+\end{array}
+\]
+各形に対し、以下の線形核と拡大行列の階数条件は、指定した交差ブロックから元の平坦点を復元できるための必要十分条件を与える。
+\end{theorem}
+\begin{proof}
+既出の「最大混合階数における分解三次の禁止と平方零固有点の親」の局所 Gram 判別式を、六辺の生の係数で書き直す。$gO^{-\mathsf T}C=O$ より $g$ は可逆で $C=O^{\mathsf T}g^{-1}O$。
+$v$ の星を $S$、その補集合である三角形を $T$ とし、$T$ の辺は $S$ の各辺の対辺の順に並べる。
+$C_{SS}=J A_v J$ で、$J_{ee}=1$ は $v$ が辺 $e$ の小さい端点のとき、それ以外は $-1$ である。
+これは $C_{ab,cd}=g_{ad,bc}-g_{ac,bd}$ の直接の代入である。$O_{TS}$ は対角なので、
+Jacobi の相補主小行列式公式から
+\[
+ \det A_v=\det(O_{TS})^2\,\det (g^{-1})_{TT}
+          = P_v\frac{\det A_v}{\det g},\qquad
+ P_v=\prod_{\{i,j\}\subseteq\{0,1,2,3\}\setminus\{v\}}(\lambda_i-\lambda_j)^2
+     =\frac{\operatorname{disc}(f)}{f'(\lambda_v)^2}.
+\]
+従って $A_i,A_j$ がともに可逆なら二つの導関数値の二乗は等しい。他の二根を $c,d$、該当する根を $a,b$ とすると
+\[
+ f'(a)+f'(b)=(a-b)^2(a+b-c-d),\qquad
+ f'(a)-f'(b)=(a-b)\big((a-c)(a-d)+(b-c)(b-d)\big).
+\]
+第一式は非中心対称性から非零であり、第二式が消える。
+$f'$ は次数三なので四根すべてで同じ値を取れない。三頂点で可逆なら、残る根を $d$ とし $f=(X-d)h$、共通値を $a$ と書くと $f'-a=4h$。従って $(X-d)h'-3h=a$ より $h=(X-d)^3-a/3$ である。
+十矢の二支持はともに欠矢の始点が $2,3$ なので、両星が可逆なら上の第二式から表示の二次式が零となる。
+
+固有線の倍率 $d_i$ により、$A_v$ には任意の可逆対角合同が作用する。
+実際、星の辺 $vi$ に $p_i=d_vd_i/\sqrt{\prod_j d_j}$ を割り当てると、成分の倍率は $p_i p_j$ である。任意の三倍率 $p_i$ に対して
+$d_v=\prod_{i\ne v}p_i$, $d_i=p_i$ と取り、平方根に $d_v$ を選べる。この合同は全平坦化を保つ。
+各星の対角成分はすべて非零で、非対角三成分は $v$ から出る三矢に対応する。四支持では欠ける出矢は各頂点で高々一本である。
+
+階数一なら $A_v=aa^{\mathsf T}$ で $a$ の三成分は非零なので (a) となる。
+階数二の核は一成分だけでは支えられない。二成分なら合同で核を $(1,-1,0)$ にでき、最初の二行は一致する。このとき一つの欠矢も許されない（第三列の二成分が一致する）。両行の共通対角成分、第三列の共通成分を順に一として (b) を得る。
+三成分なら核を $\mathbf1$ として、各対角成分を残る二成分の和の負にできる。全非対角成分が非零なら共通倍率で第一非対角成分を一として (c) を得る。二次主小行列式は $s+t+st$ である。
+一本欠けるならそれを第一・第二成分の間に移し、第一対角成分を一として (d) を得る。逆に表の開条件の下で (b)--(d) の階数は二である。従って十矢で特異な星を欠矢の始点に取れるときは必ず (d) である。
+
+最後に星と三角形の順で
+\[
+ g=\begin{pmatrix}A&H\\H^{\mathsf T}&B\end{pmatrix},\qquad
+ O^{-\mathsf T}CO^{-1}=\begin{pmatrix}E(B)&K(H)\\K(H)^{\mathsf T}&F(A)\end{pmatrix}
+\]
+と分ける。$H$ の九成分は $q$ の三成分と、$v$ 以外の三頂点間の六矢である。$E,K,F$ は元の $C$ から定まる線形写像であり、$F(A)=\Delta A\Delta$、$\Delta=O_{TS}^{-1}J$ である。
+スペクトルと $A$ を固定し、$H$ の指定された零成分を除いた同次一次系
+$AK(H)+H F(A)=0$ の核を取る。支持で非零を指定した矢が消える点は捨てる。各 $H$ に対して
+\[
+ A E(B)=I-HK^{\mathsf T},\qquad B F(A)=I-H^{\mathsf T}K,\qquad
+ H^{\mathsf T}E(B)+B K^{\mathsf T}=0
+\]
+は残った $B$ の成分 $b$ に関する一次系 $L b=d$ である。
+$B$ の必須零成分は事前に消す。非零を要する座標を $i$ とすると必要十分条件は
+\[
+ \operatorname{rank} L=\operatorname{rank}[L\mid d],\qquad
+ \operatorname{rank}\!\begin{bmatrix} L&d\\ e_i^{\mathsf T}&0\end{bmatrix}>
+ \operatorname{rank}[L\mid d]\quad(\text{各 }i).
+\]
+第一式は解の存在を、第二式はそのアフィン解空間が座標超平面に含まれないことを表す。
+体が無限なので有限個の超平面を同時に避けられる。得られた開解集合の各 $B$ が元の三十六式を満たし、全ての復元はこの方法で得られる。ここでは平坦点の存在を核の各点で判定しており、スペクトルと核の全点を解いたという主張は含まない。
+\end{proof}

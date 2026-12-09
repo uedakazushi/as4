@@ -1,0 +1,27 @@
+{
+  "status": "EXACT_QQ_SELECTED_SOURCE_WITNESS_CANDIDATE_FULL_POLYNOMIAL_IDENTITIES_PENDING",
+  "specialization_kappa": -2,
+  "rows": 311,
+  "sources": 848,
+  "targets": 3,
+  "total_output_degree_bound": 13,
+  "selected_source_variable_rank": 2547,
+  "algorithm": "dixon",
+  "selected_GF_prime": 1000000007,
+  "independently_recomputed_selected_GF_determinant": 140230355,
+  "source_supports": [
+    351,
+    351,
+    351
+  ],
+  "maximum_witness_polynomial_degree": 9,
+  "maximum_rational_coefficient_height_bits": 2086,
+  "matrix_raw_sha256": "804378ca52612d1609440d7b9063754fbd381767cbc43c2656ffd8e87142e8fb",
+  "matrix_raw_bytes": 23579150,
+  "profile_raw_sha256": "f0cf885c1774d89fa701cb1129d9fe04f3d1a511047780cf035319061e5c7bd9",
+  "profile_GF_parent_raw_sha256": "25ad8f11ef4d91d3d633573e4b05e571dab91fa354f246eb415960ffd1872de1",
+  "witness_raw_sha256": "f506499a5ee6a121f1d2f733d38932882f002917467973d3ae0f92046d640d8f",
+  "witness_raw_bytes": 3375347,
+  "solve_and_output_seconds": 25.6024,
+  "scope": "Exact solution of a selected coefficient square system only. All source/target polynomial coordinates must still be checked independently before any characteristic-zero membership or original AS inference."
+}

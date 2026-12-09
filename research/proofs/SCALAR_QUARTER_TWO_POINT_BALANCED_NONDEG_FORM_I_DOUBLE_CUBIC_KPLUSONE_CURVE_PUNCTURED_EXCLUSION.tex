@@ -1,0 +1,129 @@
+\section{追加二重根係数曲線の二閉値以外の排除}
+\label{sec:double-kplusone-punctured-exclusion}
+
+\begin{theorem}
+第一形式の係数を $x=r^2+2/r,\ y=2r+r^{-2}$、
+$\kappa=r^3,\ \tau=t^2=(\kappa+1)^2/\kappa$ とする。
+\begin{equation}
+ r\ne0,\qquad \kappa^2+1\ne0
+ \tag{QBDPX1}\label{eq:QBDPX1}
+\end{equation}
+ならば、元の $P$ 可逆・階数六 chart の全候補は AS 対象ではない。
+全閉係数、両中山符号で成立する。
+この曲線の残る $\kappa$ の値は $\kappa^2+1=0,\ \tau=2$ の二値である。
+それらの分類、別 chart の被覆、全 AS 四次元分類はここでは主張しない。
+\end{theorem}
+
+\begin{proof}
+第\ref{sec:double-kplusone-closed-sunit-exclusion}節の開集合から残る軸を、
+三構成条件を仮定せず元の十二座標で処理する。
+二つの係数は
+\begin{equation}
+ (\kappa,\tau)=(-2,-1/2),\quad(-1/2,-1/2).
+ \tag{QBDPX2}\label{eq:QBDPX2}
+\end{equation}
+前者は $x=0$、後者は $y=0$ である。
+従って $xy$ を可逆とした消去を用いない。
+
+元の座標を $V_h=r^{-a_h}T^{b_h}z_h$ と置く。ただし $T=t$ であり、
+$a_h,b_h$ は固定した元の降下表の整数重みである。
+元の交代行列を $C$ とする。行重みを
+\[
+ f=(5,1,0,3,2,4,5,2,1,1,0,3),\qquad
+ \alpha_i=2f_i\bmod3,\quad \beta_i=f_i\bmod2
+\]
+とし、対角合同変換
+\begin{equation}
+ C'_{ij}=r^{\alpha_i+\alpha_j}T^{-\beta_i-\beta_j}C_{ij}
+ \tag{QBDPX3}\label{eq:QBDPX3}
+\end{equation}
+を行う。両軸で $r,T$ は非零なので、これは可逆である。
+従って階数を保ち、選択した六次主 Pfaffian の可逆性も保つ。
+
+元の $N_{ij,h}$ の一項 $c x^p y^q t^s$ に由来する係数は
+\begin{equation}
+ c(\kappa+2)^p(2\kappa+1)^q
+ \kappa^{(\alpha_i+\alpha_j-p-2q-a_h)/3}
+ \tau^{(s+b_h-\beta_i-\beta_j)/2}.
+ \tag{QBDPX4}\label{eq:QBDPX4}
+\end{equation}
+元の全二百二十八項について二つの指数が整数であることを確認する。
+軸で消える項についても、この検査を省かない。
+式 \eqref{eq:QBDPX2} では $\kappa,\tau$ が非零の有理数なので、
+$C'$ は有理数係数となる。
+その後に全四百九十五個の八次 Pfaffian と $P$ を計算する。
+元の十五二次必要式も同じ降下座標へ移す。
+これとは独立に、合同変換前の式から直接降下した十五二次式、
+$P$、既存の三十三 Pfaffian との非零有理数倍の一致も確認する。
+除く内容は非零の有理数定数だけである。
+この計算は両軸で別々に行い、反射による軸の同一視を仮定しない。
+
+十五二次式と全七十八二次単項式の積、および全四百九十五 Pfaffian を合わせ、
+元の千六百六十五個の次数四源を得る。
+そのうち千百二十一源 $F_i$ と、五つの \emph{自由標的} $Pz_0,\ldots,Pz_4$ を選ぶ。
+残る七標的に対し
+\begin{equation}
+ D_jPz_j=\sum_{i=1}^{1121}A_{ji}F_i+
+              \sum_{\ell=0}^{4}B_{j\ell}Pz_\ell,
+ \qquad 5\le j<12,\quad D_j\in\mathbb Z\setminus\{0\}
+ \tag{QBDPX5}\label{eq:QBDPX5}
+\end{equation}
+を全ての非自明な千三百六十単項式行で整数恒等式として検証する。
+有限体は源と正方部分の選択にだけ使い、全行の再乗算を省かない。
+選択行の外の標的一係数だけを変えると、同じ復元係数と整数証明書が拒否されることも、
+両軸の実際の入力で確認する。
+
+五つの自由標的を零とは仮定しない。
+それらを左辺へ移し、$P$ と非零整数 $D_j$ の可逆性を使うと、
+七つの必要一次式
+\[
+ z_j-\sum_{\ell=0}^{4}(B_{j\ell}/D_j)z_\ell=0
+\]
+を得る。従属七座標の係数部分が単位行列なので、その全核は五次元である。
+この核へ元の十五二次式、全四百九十五 Pfaffian、$P$ を引き戻す。
+非零の有理数定数内容だけを除いた後、
+二次式と二次単項式の積および Pfaffian から六十三源 $G_i$ を選ぶ。
+二つの自由標的 $Ph_0,Ph_1$ を加えた六十五列に対して
+\begin{equation}
+ E_cPh_c=\sum_{i=1}^{63}M_{ci}G_i+
+               \sum_{\ell=0}^{1}N_{c\ell}Ph_\ell,
+ \qquad c=2,3,4,\quad E_c\in\mathbb Z\setminus\{0\}
+ \tag{QBDPX6}\label{eq:QBDPX6}
+\end{equation}
+を全七十単項式行で整数恒等式として確認する。
+ここでも自由標的は左辺へ移す。
+従ってさらに三一次条件が必要であり、従属三座標の単位部分から全核は二次元となる。
+
+二段の全核を合成し、元の十二座標への有理数係数埋込みを $U_j(h_0,h_1)$ とする。
+第\ref{sec:double-simple-plane-all-closed}節の平面係数表 $\Pi$ について、
+両係数で全十二行の
+\begin{equation}
+ U_j=\Pi_{j0}U_4+\Pi_{j1}U_5+\Pi_{j2}U_{11},
+ \qquad 0\le j<12
+ \tag{QBDPX7}\label{eq:QBDPX7}
+\end{equation}
+を有理数係数の恒等式として検証する。
+平面の分母は $1,\kappa,\kappa+1,\kappa^2+\kappa$ だけなので、
+両軸で全て可逆である。さらに $\tau=-1/2\ne4$ であり、
+既証の全閉係数平面排除により、両軸の全候補は AS 対象ではない。
+合同変換と座標変換は全て単元によるので、
+同じ有理数の計算が全ての $r^3=\kappa,\ T^2=\tau$ の根の選択を覆う。
+既証の符号作用により両中山符号で結論する。
+
+最後に曲線全体の被覆を確認する。
+\begin{equation}
+ S=\kappa(\kappa-1)(\kappa+1)(\kappa^2+1)(\kappa+2)(2\kappa+1).
+ \tag{QBDPX8}\label{eq:QBDPX8}
+\end{equation}
+$S\ne0$ は第\ref{sec:double-kplusone-closed-sunit-exclusion}節で排除済みである。
+残る $\kappa=1$ は第\ref{sec:triple-cubic-all-closed}節の全閉三重根係数の排除、
+$\kappa=-1$ は第\ref{sec:double-minusone-all-closed}節の全閉係数曲線の排除を使う。
+二つの軸は上で排除した。$r\ne0$ により $\kappa=0$ は生じない。
+従って $\kappa^2+1\ne0$ の全閉値が覆われる。
+
+これは元の必要条件による全候補の包含と排除であり、
+候補スキームの正確な長さ、被約性、全ての chart の被覆を主張しない。
+有限体の標本や計算機代数の基底を証明の代用とせず、
+元の全源、合同変換、全行整数恒等式、全核と全十二平面恒等式を再生成して検証する。
+残る $\kappa^2+1=0$ の二値、独立監査、新規性、全 AS 四次元分類は未完である。
+\end{proof}

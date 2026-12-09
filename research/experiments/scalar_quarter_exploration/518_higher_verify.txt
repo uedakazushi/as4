@@ -1,0 +1,67 @@
+EXACT_HIGHER_PASS 7 0 unit multiplier
+EXACT_HIGHER_PASS 7 1 unit multiplier
+EXACT_HIGHER_PASS 7 2 unit multiplier
+EXACT_HIGHER_PASS 7 3 unit multiplier
+EXACT_HIGHER_PASS 7 4 unit multiplier
+EXACT_HIGHER_PASS 7 5 unit multiplier
+EXACT_HIGHER_PASS 7 6 unit multiplier
+EXACT_HIGHER_PASS 7 7 unit multiplier
+EXACT_HIGHER_PASS 7 8 unit multiplier
+EXACT_HIGHER_PASS 7 9 unit multiplier
+EXACT_HIGHER_PASS 7 10 unit multiplier
+EXACT_HIGHER_PASS 7 11 unit multiplier
+EXACT_HIGHER_PASS 7 12 unit multiplier
+EXACT_HIGHER_PASS 7 13 unit multiplier
+EXACT_HIGHER_PASS 7 14 unit multiplier
+EXACT_HIGHER_PASS 7 15 unit multiplier
+EXACT_HIGHER_PASS 7 16 unit multiplier
+EXACT_HIGHER_PASS 7 17 unit multiplier
+EXACT_HIGHER_PASS 7 18 unit multiplier
+EXACT_HIGHER_PASS 7 19 unit multiplier
+EXACT_HIGHER_PASS 7 20 unit multiplier
+EXACT_HIGHER_PASS 7 21 unit multiplier
+EXACT_HIGHER_PASS 7 22 unit multiplier
+EXACT_HIGHER_PASS 7 23 unit multiplier
+EXACT_HIGHER_PASS 7 24 unit multiplier
+EXACT_HIGHER_PASS 7 25 unit multiplier
+EXACT_HIGHER_PASS 7 26 unit multiplier
+EXACT_HIGHER_PASS 7 27 unit multiplier
+EXACT_HIGHER_PASS 7 28 unit multiplier
+EXACT_HIGHER_PASS 7 29 unit multiplier
+EXACT_HIGHER_PASS 7 30 unit multiplier
+EXACT_HIGHER_PASS 7 31 unit multiplier
+EXACT_HIGHER_PASS 7 32 unit multiplier
+EXACT_HIGHER_PASS 7 33 unit multiplier
+EXACT_HIGHER_PASS 7 34 unit multiplier
+EXACT_HIGHER_PASS 7 35 unit multiplier
+EXACT_HIGHER_PASS 7 36 unit multiplier
+EXACT_HIGHER_PASS 7 37 unit multiplier
+EXACT_HIGHER_PASS 8 0 unit multiplier
+EXACT_HIGHER_PASS 8 1 unit multiplier
+EXACT_HIGHER_PASS 8 2 unit multiplier
+EXACT_HIGHER_PASS 8 3 unit multiplier
+EXACT_HIGHER_PASS 8 4 unit multiplier
+EXACT_HIGHER_PASS 8 5 unit multiplier
+EXACT_HIGHER_PASS 8 6 unit multiplier
+EXACT_HIGHER_PASS 8 7 unit multiplier
+EXACT_HIGHER_PASS 8 8 unit multiplier
+EXACT_HIGHER_PASS 8 9 unit multiplier
+EXACT_HIGHER_PASS 8 10 unit multiplier
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_zero_commutator_higher_weights.py", line 65, in <module>
+    assert result.returncode==0 and 'HIGHER_EXACT_REPLAY_PASS'in result.stdout and not any(line.lstrip().startswith('?')for line in result.stdout.splitlines()),result.stdout[-2000:]+result.stderr[-1000:]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError:    ? `poly` ^ `number` failed
+   ? expected `poly` ^ `int`
+   ? error occurred in or before /tmp/as4-higher-0t1xxdn9/input.sing line 2: `(-z1*z15*z9 + z1*z8 + z11*z4*z8 - z11*z9 + z15*z4 - 1) - 1,g*z1*z15*z2*z9 - 1;`
+   ? expected ideal-expression. type 'help ideal;'
+   ? `J` is not defined
+   ? error occurred in or before /tmp/as4-higher-0t1xxdn9/input.sing line 3: `ideal G=slimgb(J);`
+   ? expected ideal-expression. type 'help ideal;'
+   ? `G` is not defined
+   ? error occurred in or before /tmp/as4-higher-0t1xxdn9/input.sing line 6: `ideal ORIG=reduce(J,G);`
+   ? wrong type declaration. type 'help ideal;'
+   ? `ORIG` is not defined
+   ? error occurred in or before /tmp/as4-higher-0t1xxdn9/input.sing line 6: `forif (!(k<=size(ORIG))) break;`
+HIGHER_EXACT_REPLAY_PASS
+

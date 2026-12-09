@@ -1,0 +1,68 @@
+\subsection{非例外対角親における生成元反射の固定点排除}
+\label{subsec:first-I-diagonal-reflection-fixed-empty}
+定理\ref{thm:first-I-global-beta-unit-Q-P-affine-three-phase}の第一形式対角において、
+$n\notin\{-1,0,1,3\}$、$u(u^2-1)(u^2+1)\ne0$ とし、第一内在比率を
+$ik$、$k^2\ne1$ とする。主 Pfaffian $P\ne0$ の元 AS 対象の
+射影四次テンソルを固定する生成元反射 $J=(a\ d)(b\ c)$ は存在しない。
+
+\paragraph{二つの冪零元が位相を固定する.}
+$J$ が四次テンソルを射影的に固定すると仮定する。その固有値は $\pm1$ である。
+節\ref{thm:first-I-diagonal-projective-parent-AD-units}の対称六次元枠で
+$J$ の行列式は一で、主 Pfaffian は $J$ 不変な三次式である。従って
+$P\ne0$ より固有値は $+1$ である。$v=b-c/u$, $z=b-uc$ と書けば
+$Jv=-z/u$ で、両方の内在比率は等しい。節\ref{subsec:first-i-strategy279-both-ratios-zero-empty}
+より $k\ne0$ である。
+
+$B_v$ の根基は $v$ と $Aa+Cc+d$ を含み、
+$D_v=B_v(a,c)$、$D_z=B_z(a,c)$ はいずれも単元である。
+四次テンソルは $J$ 不変で、$B_v$ は $v$ に二次なので
+\[
+ D_z=u^2 B_v(d,b)=u B_v(d,c)=-uA D_v .
+\]
+また $J(Aa+Cc+d)=a+Cb+Ad$ を $z$ を法として $d$ 係数一に正規化すると、
+第二親の $a$ 係数は $1/A$ である。
+節\ref{subsec:first-i-strategy279-joint-nil-phase}の元位相公式に
+$\delta=-uA$ とこの第二親係数を入れると $x_0=0$, $x_1=-b$ を得る。
+$b$ は単元なので $b=1$, $Y=x_2/b$ と規格化する。
+
+\paragraph{元の一つの二次式と反射の四行.}
+第230版の十二行四列の元位相写像を $R$、
+節\ref{thm:first-I-diagonal-projective-parent-AD-units}の反射行列を
+$T=T(n,n,u+1/u)$ とする。$R_i$ を零から数えた列とすると、必要式は
+$(T-I)(R_2Y+R_3-R_1)=0$ である。
+その第2行の $Y$ 係数は単元である。
+この行で $Y$ を消去する。反射の第 $1,9,3$ 行と、
+元十五式の第 $10$ 行から順に得る四式を $F_0,\ldots,F_3$ とする。
+二次式もここで $Y$ の一次式で、元九列を順に $q_0,\dots,q_8$ と書けば
+$(q_1-q_3)Y+q_0-q_2+q_4$ である。
+四式とも $(n,C)$ のアフィン一次式である。$r=uA$ とおくと共通解
+\[
+ n_0=(r^2+r+1)/r,\qquad C_0=-(r+1)/u
+\]
+を持つ。同じ $Y$ の消去を元の一次主 Pfaffian 因子 $\gamma$ に施した式は、
+$(n_0,C_0)$ で恒等的に消える。従ってこの共通解が一意であれば矛盾する。
+
+$D_{ij}$ を $F_i,F_j$ の $(n,C)$ 一次係数行列式とする。
+以下の $\doteq$ はその場合に可逆な共通因子を除いた等しさを示す。
+$Q_-=k^2-2k-1$ とすると
+\[
+ D_{01}\doteq (r-1)Q_-,\qquad D_{03}|_{r=1}\doteq1.
+\]
+$Q_-=0$ で $L=(5k+2)r^2+k(u^2-A^2)-5k-2$ とおくと
+\[
+ D_{02}\doteq(r-1)L,\quad D_{03}\doteq(r+1)L,\quad
+ D_{12}\doteq(r-1)(A^2-1),\quad D_{13}\doteq(r+1)(A^2-1).
+\]
+四式が全て零なら $A^2=1$ かつ $L=0$ である。しかしそこでは
+$L=(u^2-1)(6k+2)$ で、$Q_-(-1/3)=-2/9$ であるから矛盾する。
+これで全ての閉値で一次係数の階数は二となり、固定点排除が従う。
+計算は\path{code/verify_first_I_diagonal_reflection_fixed_empty.py}が
+元反射、第230版の元四位相写像、元二次式、元 $\gamma$ の全係数から再生する。
+整除には $n,n-1,n+1,n-3,u,u-1,u+1,u^2+1,A,k,k-1,k+1,k^2+2k-1$
+および非零有理数だけを用いた。末尾の二次因子は元非例外域の既証の単元である。
+
+従って節\ref{subsec:first-i-unrestricted-joint-parent-isomorphism}の
+二親データによる全同型判定のうち、自己同型群が反射を含む場合は実際には空である。
+この非例外対角域の元 AS 全てで $\operatorname{Aut}_{\mathrm{gr}}=\mathbb G_m$、
+単冪共役類は恒等のみで、その中央化群も $\mathbb G_m$ である。
+従来の対角構成族の自己同型計算と同じ結論が、この域では構成族への所属を仮定せずに成立する。

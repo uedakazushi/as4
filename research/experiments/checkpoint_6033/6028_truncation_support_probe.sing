@@ -1,0 +1,11 @@
+ring R=0,(x,y),dp;
+ideal I=x2+y2,xy;
+degBound=2;
+ideal G=std(I);
+print("STD_DEGBOUND2");G;
+ideal H=slimgb(I);
+print("SLIMGB_DEGBOUND2");H;
+degBound=0;
+ideal F=std(I);
+print("STD_FULL");F;
+quit;

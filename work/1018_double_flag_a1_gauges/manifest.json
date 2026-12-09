@@ -1,0 +1,79 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 4,
+  "completed": 4,
+  "reports": [
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v1plusv5zero",
+      "source": "/workspace/as4/work/1018_double_flag_a1_gauges/double3_flag_a_eps1_v1plusv5zero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "4": "1 - v2/2",
+        "5": "-v1",
+        "9": "1",
+        "6": "0",
+        "3": "0",
+        "14": "0"
+      },
+      "script_sha256": "1da1d9f6c99ee47135ae0d0613955829019d6f3fb302704136f588876dc947f2",
+      "status": "UNIT",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v1zero_generic",
+      "source": "/workspace/as4/work/1018_double_flag_a1_gauges/double3_flag_a_eps1_v1zero_generic.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "0",
+        "4": "-v2/2 - v5 + 1",
+        "3": "0",
+        "7": "0",
+        "12": "0"
+      },
+      "script_sha256": "dfa18c2ee754ac78de04f7b927dc6b4edab87b80a6b5b8d899cac1133536a76a",
+      "status": "PROPER",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v9one_generic",
+      "source": "/workspace/as4/work/1018_double_flag_a1_gauges/double3_flag_a_eps1_v9one_generic.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "1",
+        "6": "0",
+        "3": "0",
+        "12": "0"
+      },
+      "script_sha256": "79342792f9d3d1d2840d745a53a207ab6912963626003c4c747d8240115e011b",
+      "status": "UNIT",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v9zero_generic",
+      "source": "/workspace/as4/work/1018_double_flag_a1_gauges/double3_flag_a_eps1_v9zero_generic.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "3": "0",
+        "12": "0"
+      },
+      "script_sha256": "4ecb13b28a222423bc3e6a50da724b40d8afb50cd7d2830e27d484ca8e06d4fd",
+      "status": "PROPER",
+      "seconds": 0.48,
+      "returncode": 0
+    }
+  ]
+}

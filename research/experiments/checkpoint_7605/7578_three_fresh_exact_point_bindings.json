@@ -1,0 +1,44 @@
+{
+  "status": "PASS_THREE_FRESH_FULL_ACTUAL_EXACT_QQ_POINT_CACHES_STRICT_PHYSICAL261_PARENT_RAW_OUTPUT_RAW_HASHES_ALL20_SOURCE_ANCHOR_VALUES_AND_ACTUAL_PLUSONE_NEGATIVES",
+  "input_physical_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "rows": 261,
+  "sources": 634,
+  "targets": 3,
+  "points": [
+    {
+      "kappa": 37,
+      "tau": 29,
+      "cache": "/tmp/as4-research/7577_three_fresh_physical261_exact_points_k37_t29.bin.gz",
+      "raw_sha256": "f7f921c27aa679e5c52905314be1d2c292b7d92ef8d0e528e2e2661331afd7a0",
+      "compressed_sha256": "91a93aa7a1c066fbcc6b97a2922df1d66f41a7d72fa0dcf5d4db0eeace1f8a18",
+      "all20_anchor_QQ_cells_checked": 5220
+    },
+    {
+      "kappa": 41,
+      "tau": 31,
+      "cache": "/tmp/as4-research/7577_three_fresh_physical261_exact_points_k41_t31.bin.gz",
+      "raw_sha256": "fe91bf4b5acea65705a96b70937b3271ecf1922e0a0b7b5e95f62a6cdda9e184",
+      "compressed_sha256": "824d79e9735134c4fc09c09efbbf432523fa16784b747b65ce5c1cd60802061b",
+      "all20_anchor_QQ_cells_checked": 5220
+    },
+    {
+      "kappa": 11,
+      "tau": 23,
+      "cache": "/tmp/as4-research/7577_three_fresh_physical261_exact_points_k11_t23.bin.gz",
+      "raw_sha256": "aaee37ad25c8ab94431f13e160fac44d5372b8fdac75873592b8e8d6c7fcaa89",
+      "compressed_sha256": "f27f7a7f80803dedc9d02371e0f40db38ec09bbc329e164c7cac917a86496b7c",
+      "all20_anchor_QQ_cells_checked": 5220
+    }
+  ],
+  "all_independent_source_anchor_QQ_checks": 15660,
+  "actual_source_numerator_plusone_rejections": 3,
+  "full_row_deletion_inverse_ancestry": [
+    "work/7328_full_actual_three_unit_projection_inverse_binding.json",
+    "work/7388_full_actual_seven_unit_projection_inverse_binding.json",
+    "work/7409_full_actual_one_degree3_unit_projection_inverse_binding.json",
+    "work/7423_full_actual_seven_cubic_projection_inverse_binding.json",
+    "work/7438_full_actual_nonunit_domain_projection_inverse_binding.json"
+  ],
+  "seconds": 12.33212600601837,
+  "scope": "Full actual QQ point data and independent20anchor controls. Finite points impose necessary row-covector constraints; no global positive identity or AS classification claim."
+}

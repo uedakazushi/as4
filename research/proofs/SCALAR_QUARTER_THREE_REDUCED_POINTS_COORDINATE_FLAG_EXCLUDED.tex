@@ -1,0 +1,90 @@
+\clearpage
+\section{被約三点の平方非包含座標旗型の排除}
+\label{sec:scalar-quarter-three-reduced-points-coordinate-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-three-reduced-points-coordinate-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一で、基点スキームが平面 $a=0$ の
+$b,c,d$ の被約三座標点ちょうどからなる対象を考える。
+$U\cap aV=\langle ac,ad\rangle$ である対象は存在しない。
+この主張は被約性を仮定し、一点に厚みを持つ同じ旗型を除外するものではない。
+\end{theorem}
+
+\begin{proof}[被約性と全グラフの正規化]
+この旗型の全対称射影は
+\[
+ U=\langle ac,ad,bc+ta^2+uab,bd+va^2+wab,cd+xa^2+yab\rangle
+ \tag{QRC1}
+\]
+で表される。
+$c,d$ の支持点は常に被約である。$b=1$ の局所 chart では、第三・第四式から
+$c=-ta^2-ua$、$d=-va^2-wa$ となる。
+残る式の一次部分は $ya$ だけであり、この局所零次元スキームが被約であるための必要十分条件は $y\ne0$ である。
+実際、$y\ne0$ なら局所環の極大イデアルはその平方に等しく、Nakayama の補題から零になる。
+$y=0$ なら接空間は少なくとも一次元で、被約一点ではない。
+
+$b\mapsto b+za$ はこの旗を保ち、係数に
+\[
+ (t,v,x)\mapsto(t+uz,v+wz,x+yz),\qquad (u,w,y)\mapsto(u,w,y)
+ \tag{QRC2}
+\]
+と作用する。$z=-x/y$ により $x=0$ とできる。
+このとき $t=v=0$ なら $[1:0:0:0]$ が第四基点となるので、三点という仮定から
+$(t,v)\ne(0,0)$ である。$c,d$ の交換によって $v\ne0$ とできる。
+対角変換 $\operatorname{diag}(A,B,C,D)$ の作用は
+\[
+ (t,u,v,w,x,y)\mapsto
+ \left(\frac{A^2}{BC}t,\frac ACu,\frac{A^2}{BD}v,
+ \frac ADw,\frac{A^2}{CD}x,\frac{AB}{CD}y\right).
+ \tag{QRC3}
+\]
+$A=B=1,D=v,C=y/v$ と選ぶことで、全対象は
+\[
+ U_{t,u,w}=\langle ac,ad,bc+ta^2+uab,bd+a^2+wab,cd+ab\rangle
+ \tag{QRC4}
+\]
+に帰着する。
+この形では $a\ne0$ の基点は存在しない。
+実際 $a=1$ とすると $c=d=0$、最後の式から $b=0$、第四式から $1=0$ となる。
+\end{proof}
+
+\begin{proof}[一般部分と全階数境界]
+$\Delta=tw-u$ と置く。
+$\Delta\ne0$ では全巡回核は四次元である。
+五十五係数への制約行列の五十一次小行列式と核基底の四次小行列式は
+\[
+ -(1+i)\Delta^3,\qquad -256i
+ \tag{QRC5}
+\]
+であり、この開集合の全点で核の完全性を保証する。
+さらに定数 $-256$ の行列式を持つ係数変換で交代行列 $C$ を有理係数多項式行列にできる。
+その非零な八次 Pfaffian は六十六本で、生成イデアルを $J$ とすると、六三次式は
+\[
+ H_0=H_3=H_4=H_5=0,\qquad H_1^2,H_2^2\in J
+ \tag{QRC6}
+\]
+を満たす。
+後半の二本は元の六十六本を係数とする明示的恒等式として全 $t,u,w$ と四巡回係数上で検証する。
+よって階数六条件では全 $H_j=0$ となり、正確な対称射影次元五の条件に反する。
+
+次に $\Delta=0$、すなわち $u=tw$ を代入して全巡回核を改めて計算する。
+$t\ne0$ の場合、核は五次元であり、制約行列の五十次小行列式と核基底の五次小行列式は
+\[
+ t^2/4,\qquad (4+4i)t^2
+ \tag{QRC7}
+\]
+である。この全二変数核上では六本の $H_j$ が恒等的に零である。
+従って $t\ne0$ の全境界が排除される。
+
+残る $t=0$ では $u=0$ である。
+(QRC4)の $v=y=1$ を保つ対角変換は $D=A^2/B,C=B^2/A$ と取れ、
+$w\mapsto wB/A$ と作用する。
+従って $w=0,1$ の二代表で尽くされる。
+それぞれの全巡回核は五次元で、六三次式は全て恒等零である。
+制約行列の五十次小行列式は共に $-1/4$、核の五次小行列式はそれぞれ一と千二十四である。
+これは一般核を特殊化したものではなく、それぞれの全核を計算した結果である。
+以上で全ての $\Delta,t,w$ の境界を処理した。
+中山 $-iI$ は係数共役で従う。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_three\_reduced\_points\_coordinate\_flag\_excluded.py}である。
+四つの全核と両方向の階数保証、二本の元 Pfaffian イデアル所属恒等式、全グラフの shear・対角作用を検証する。
+独立監査と新規性の調査は未了であり、残る二つの平方非包含旗型と非被約な三点支持は未処理である。

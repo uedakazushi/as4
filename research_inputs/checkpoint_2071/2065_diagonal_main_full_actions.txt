@@ -1,0 +1,4 @@
+MAIN_NATIVE_FULL_RANK6_PASS
+MAIN_NATIVE_RELATIONS_PASS
+MAIN_FULL_ACTION {'action': 'J', 'Anew': '(u + 1)**2*(A*B + A - B*u - B + u**2 + 2*u + 1)/(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1)', 'Bnew': '(u + 1)**2/B', 'Cnew': 'B*(u + 1)', 'Fnew': '-B*(u + 1)'}
+MAIN_FULL_ACTION {'action': 'inv', 'Anew': '-(A*B + A + B*u**2 + 3*B*u + 3*B + u**2 + 2*u + 1)/((u + 1)*(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1))', 'Bnew': 'B/(u + 1)**2', 'Cnew': '(u + 1)**2', 'Fnew': '-(u + 1)**3'}

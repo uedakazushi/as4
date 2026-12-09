@@ -1,0 +1,336 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE J0 projection orbit; U=<a\u00b2,b\u00b2,ac-ad,ac-bc,bd,cd>. No AS assertion for other D/J types.",
+  "parameter_domain": "p*q*(p+q+p*q)!=0, all values, no further exceptions",
+  "canonical_kernel_values": {
+    "0": "1",
+    "1": "p",
+    "2": "0",
+    "3": "0",
+    "4": "0",
+    "5": "q",
+    "6": "q*(p*q + p + q)/p",
+    "7": "0",
+    "8": "0",
+    "9": "0",
+    "10": "p/q",
+    "11": "1"
+  },
+  "kernel_free_rows": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    13,
+    14,
+    20,
+    30,
+    31,
+    38
+  ],
+  "relation_matrix": [
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "I*q"
+    ],
+    [
+      "0",
+      "0",
+      "-I*p/2 + 1/2 - I/2",
+      "1/2",
+      "I*p/(2*q)",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-(1 - I)/2",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-I*q"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "I*p/2",
+      "-1/2",
+      "-I*p/(2*q)",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "I*q/2",
+      "-I*q/(2*p)",
+      "-1/2",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "I*p/2 + 1/2 + I/2",
+      "1/2",
+      "-I*p/(2*q)",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-I*p/2",
+      "-1/2",
+      "I*p/(2*q)",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "I*p/(2*p*q + 2*p + 2*q)",
+      "-I*p/(2*p*q**2 + 2*p*q + 2*q**2)",
+      "0",
+      "0",
+      "0",
+      "1/2"
+    ],
+    [
+      "0",
+      "0",
+      "-I*(1 - I)/2",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-I*q/2",
+      "I*q/(2*p)",
+      "-1/2",
+      "0"
+    ],
+    [
+      "-I*p/(2*p*q + 2*p + 2*q)",
+      "I*p/(2*p*q**2 + 2*p*q + 2*q**2)",
+      "0",
+      "0",
+      "0",
+      "1/2"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "short_relation_basis_change_determinant": "p*(-4 + 4*I)/q",
+  "presentation_convention": "Each of the six columns is a relation, rows aa,ab,ac,ad,ba,bb,bc,bd,ca,cb,cc,cd,da,db,dc,dd.",
+  "full_necessity": {
+    "case": "full_rank6_necessary",
+    "singular_version": "4.4.1",
+    "script_sha256": "0fc224af7377ae52a6f8681942966e8b1246ab2599fd80dd536b8714000e1bd6",
+    "script": "certificates/scalar_quarter_rankone_jordan_zero_complete/full_rank6_necessary.sing",
+    "primitive_quartic_count": 493,
+    "unit": false,
+    "substitutions": {},
+    "necessary_targets": [
+      "v2",
+      "v3",
+      "v4",
+      "v7",
+      "v8",
+      "v9",
+      "-v1*v11 + v10*v5",
+      "v0*v1*v6 - v5*(v0*v1 + v0*v5 + v1*v5)",
+      "v0*v1*v11 + v0*v10*v6 + v0*v11*v2 + v0*v11*v5 - v0*v7*v9 + v1*v11*v5 + v1*v3**2/2 + v1*v3*v4 + v1*v3*v7 + v1*v3*v8 + v1*v4*v7 + v1*v7**2/2 + v1*v7*v8 - v10*v2*v5 - 2*v11*(v0*v1 + v0*v5 + v1*v5) + v2*v3**2/2 + v2*v3*v4 + v2*v3*v8 + v2*v4*v7 + v3**2*v5/2 + v3**2*v6/2 + v3*v4*v5 - v3*v4*v6 + v3*v5*v7/2 + v3*v5*v8 + v3*v5*v9"
+    ]
+  },
+  "necessary_parameterization": "A=v0,B=v1,C=v5,F=v11 all nonzero;L=AB+AC+BC nonzero;v6=C*L/(A*B),v10=B*F/C. Remaining six v2,v3,v4,v7,v8,v9=0;PS=2FL.",
+  "full_normalizer": "diag(x,x,y,y),x*y!=0; all shears vanish; unique zero in the 3-edge mixed pairing prevents any axis/point permutation.",
+  "canonical_normalization": "Use cycle scaling and (y/x)^2=A/F to normalize A=F=1; p=B/A,q=C/A.",
+  "full_isomorphisms": "J_(p,q) isomorphic J_(pprime,qprime) iff pprime=p and qprime=q; opposite signed scalar Nakayama is not isomorphic.",
+  "full_Aut": "s*diag(1,1,epsilon,epsilon),s!=0,epsilon=+/-1;Gm times C2,two components for every allowed parameter.",
+  "filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "4": [
+        0,
+        2,
+        4
+      ],
+      "8": [
+        0,
+        3,
+        8
+      ],
+      "9": [
+        8,
+        0,
+        12
+      ],
+      "12": [
+        4,
+        3,
+        9
+      ],
+      "13": [
+        12,
+        0,
+        14
+      ],
+      "14": [
+        12,
+        1,
+        13
+      ],
+      "15": [
+        14,
+        0,
+        15
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "4": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "8": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "9": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "12": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "13": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "14": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "15": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "4": [
+        237
+      ]
+    },
+    "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+  },
+  "all_pivot_norm_factors": [
+    "p",
+    "p*q + p + q",
+    "q"
+  ],
+  "verified_norm_count": 123,
+  "regularity_argument": "Original full cycle and rank-six factorization checked. All apolar ranks14641 and seven ideal colons checked over QQ(i)[p,q,(pq(p+q+pq))^-1]; every inverse norm has only declared unit factors. Finite Frobenius Koszul duality gives Koszul AS4 and HS(1-t)^-4. No global PBW/domain/noetherian assumption.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "D0,D1,J1 and other projection pencils / global classification remain open."
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "case": "conic2",
+    "base": "u*(u - 1)*(u + 1)*(u**2 + 1)",
+    "checks": 110,
+    "uncovered_denominators": [],
+    "scope": "Semicontinuityisvalidonthismodel-definedbase;canonicalcoverageisseparateandrank6isfromnonzeroPfSS."
+  },
+  {
+    "case": "line",
+    "base": "u*(u - 1)*(u + 1)*(u**2 + 1)",
+    "checks": 110,
+    "uncovered_denominators": [],
+    "scope": "Semicontinuityisvalidonthismodel-definedbase;canonicalcoverageisseparateandrank6isfromnonzeroPfSS."
+  },
+  {
+    "case": "F0finite",
+    "base": "u*(u - 2)*(u - 1)*(u**2 - 2)*(u**2 - 2*u - 2)*(u**2 - 2*u + 2)*(3*u**2 - 6*u + 2)*(5*u**4 - 20*u**3 + 24*u**2 - 8*u + 4)/15",
+    "checks": 113,
+    "uncovered_denominators": [],
+    "scope": "Semicontinuityisvalidonthismodel-definedbase;canonicalcoverageisseparateandrank6isfromnonzeroPfSS."
+  }
+]

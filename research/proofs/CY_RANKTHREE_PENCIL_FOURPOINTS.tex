@@ -1,0 +1,157 @@
+\clearpage
+\section{四単純基点を持つ双対中心商の全同型}\label{sec:cy-rankthree-pencil-fourpoints}
+本節の分類対象は中心商の双対$D$である。
+元の代数$A$の分類では、さらに前節の七次元の係数空間を扱う必要がある。
+二本の$(1,2)$式を可換式として見た二平面を$\mathcal L$とし、
+その行一次式行列の二行は分数体上独立と仮定する。
+
+\begin{lemma}\label{lem:cy-rankthree-pencil-full-isomorphism}
+この範囲の二代数$D(\mathcal L),D(\mathcal L')$が次数付き同型であるための必要十分条件は、
+$\mathcal L,\mathcal L'$が$\operatorname{GL}_2(\mathrm{row})\times
+\operatorname{GL}_2(\mathrm{column})$の同じ軌道に属することである。
+全同型は、この二因子から誘導される生成元の線型写像である。
+\end{lemma}
+\begin{proof}
+二次関係の交代部分は
+\[
+ \langle a\wedge c,\ b\wedge d,\ a\wedge d+b\wedge c\rangle
+\]
+であり、非退化な外積三平面である。
+その分解可能元の円錐曲線はSegre二次曲面の片方の直線族を復元する。
+従って、その全安定化群は二因子$\operatorname{GL}_2\times\operatorname{GL}_2$の像である。
+因子交換は直線族を交換するため、この交代三平面を保たない。
+これは命題\ref{prop:cy-rankthree-biform}の安定化群の議論と、二因子を入れ替えた同じ議論である。
+
+対称関係部分は、$ad-bc$の一次元成分と、
+$\operatorname{Sym}^2(k^2)\otimes\operatorname{Sym}^2(k^2)$内の
+\[
+ N=\langle uF_1,vF_1,uF_2,vF_2\rangle
+\]
+との直和である。両成分は上の群で保存される。
+この$N$から$\mathcal L$を一意に復元できることを示す。
+二重次数$(1,2)$の$F$が$uF,vF\in N$を満たすとすると、行一次式$A_i,B_i$を用いて
+\[
+ uF=A_1F_1+A_2F_2,\qquad vF=B_1F_1+B_2F_2
+\]
+と書ける。分数体上の独立性により$vA_i-uB_i=0$である。
+$u,v$が互いに素なので$A_i=uc_i,B_i=vc_i$となる定数$c_i$が存在し、
+$F=c_1F_1+c_2F_2$を得る。従って$\mathcal L$は復元できる。
+逆に$\mathcal L$を移す二因子変換は八次元の全関係空間を移すので、代数同型を誘導する。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-rankthree-fourpoint-orbits}
+$\mathcal L$の共通零点が四つの相異なる単純点であり、
+$\mathbb P^1\times\mathbb P^1$の両因子への射影がその四点上で単射である層を考える。
+この層の全代数は
+\[
+ (\lambda,\mu)\in k^2,\qquad
+ \lambda\mu(\lambda-1)(\mu-1)(\lambda-\mu)\ne0
+\]
+を用い、次の二式で表示できる。
+\begin{align*}
+ F_1&=s\{-\lambda(\mu-1)ut+\mu(\lambda-1)vs+(\mu-\lambda)vt\},\\
+ F_2&=t\{(\mu-\lambda)us+(\lambda-1)ut+(1-\mu)vs\}.
+\end{align*}
+非可換式へ戻す際には、$st$を$(st+ts)/2$へ置き換える。
+全同型の必要十分条件は
+\[
+ (\lambda',\mu')=(h(\lambda),h(\mu))
+\]
+となる同じ$h$が、次の六変換の中に存在することである。
+\[
+ h(q)=q,\quad q^{-1},\quad1-q,\quad(1-q)^{-1},\quad
+ \frac{q}{q-1},\quad\frac{q-1}{q}.
+\]
+この層の全次数付き自己同型群は
+\[
+ \operatorname{Aut}_{\mathrm{gr}}D\cong
+ \begin{cases}
+ \mathbb G_m\times A_4,
+ &\lambda,\mu\text{が }q^2-q+1\text{の異なる二根の場合},\\
+ \mathbb G_m\times V_4,&\text{それ以外},
+ \end{cases}
+\]
+である。前者の例外は、上の六変換によって一つの軌道になる。
+この層の全ての$D$について、前節の全Hilbert級数と対称二次積の中心性が成立する。
+Koszul性については、本定理だけでは結論しない。
+\end{theorem}
+\begin{proof}
+基点を順序付け、両因子で初めの三点を$\infty,0,1$へ移す。
+四点は
+\[
+ (\infty,\infty),\quad(0,0),\quad(1,1),\quad(\lambda,\mu)
+\]
+となり、単射性から$\lambda,\mu\notin\{0,1\}$である。
+四点での評価写像$H^0(\mathcal O(1,2))\to k^4$には
+$-\mu(\lambda-1)$という非零四次小行列式があるので、核は二次元である。
+表示した二式はこの核の基底となる。
+もし$\lambda=\mu$なら、この核は四点を通る$(1,1)$曲線の式と列一次式との積になり、
+共通零点が有限という仮定に反する。従って$\lambda\ne\mu$である。
+
+逆に表示されたパラメータから出発する。
+$F_1=sG_1,F_2=tG_2$とすると、二つの$(1,1)$式$G_i$は
+係数行列の行列式が非零なので既約である。
+また$\lambda\ne\mu$により互いに比例せず、$s,t$との共通因子もない。
+従って$F_1,F_2$は共通成分を持たない。
+交点数は$(1,2)\cdot(1,2)=4$であり、上の四つの相異なる点を既に持つので、
+共通零点スキームはちょうどその四単純点である。
+
+前補題により、全同型は四基点の同じ置換を両因子に実現する射影変換から生じる。
+四点の順序の24通りの変更は、交比に対して表示した六変換を各四回与える。
+ゆえに二交比には同じ変換を適用しなければならず、表示した条件が必要十分である。
+
+射影自己同型群は、写像$S_4\to S_3$の下で二交比をともに固定する部分群の逆像である。
+その核は二重互換の群$V_4$である。
+三つの非自明な位数二変換の、$0,1$を除いた固定点はそれぞれ$-1,1/2,2$の一点なので、
+異なる$\lambda,\mu$を同時に固定しない。
+二つの位数三変換の固定点はともに$q^2-q+1$の二根である。
+従って射影群は、通常$V_4$、表示した例外で$A_4$となる。
+
+全線型群が上の直積になることも確認する。
+座標点への射影変換を与える二行列を
+\[
+ R_1(q)=\begin{pmatrix}0&1\\q&0\end{pmatrix},\qquad
+ R_2(q)=\begin{pmatrix}-1&1\\-q&1\end{pmatrix}
+\]
+と置く。生成元の像を列に書く規約では
+\[
+ P_i=R_i(\lambda)^{\mathsf T}\otimes R_i(\mu)^{\mathsf T}
+\]
+が同じ二重互換の持上げである。
+直接計算により
+\[
+ P_1^2=\lambda\mu I,\qquad
+ P_2^2=(1-\lambda)(1-\mu)I,\qquad P_1P_2=P_2P_1
+\]
+となる。代数閉体上で二つの平方根を選んで正規化すれば、$V_4$の線型持上げを得る。
+
+例外の場合、$\mu=1-\lambda$であり、両平方は既に$I$である。
+さらに
+\[
+ R_3=\begin{pmatrix}1&-1\\1&0\end{pmatrix},\qquad
+ P_3=R_3^{\mathsf T}\otimes R_3^{\mathsf T},\qquad P_3^3=I
+\]
+が三基点の巡回置換を持ち上げる。
+$Q_1=P_1,Q_2=P_3Q_1P_3^{-1},Q_3=P_3Q_2P_3^{-1}$と置くと、
+これらは可換な対合で、その積は$I$または$-I$である。
+後者なら三つの符号を一斉に変えると積は$I$となる。
+従って$Q_i$と$P_3$は$V_4\rtimes C_3=A_4$を与える。
+いずれの場合も射影化の核は生成元の一斉スカラーだけであり、上の有限持上げとの交わりは自明である。
+これで全群の直積表示が従う。
+
+最後に、二行一次式行列の三つの最大小行列式を行二次式として係数行列にすると、
+その行列式は
+\[
+ -\lambda\mu^2(\lambda-1)^4(\mu-1)^2\ne0
+\]
+となる。従って小行列式は$k[u,v]_2$を張り、全ての射影行点で二行は独立である。
+注意\ref{rem:cy-rankthree-clifford-condition}と定理\ref{thm:cy-rankthree-dual-clifford}を適用できる。
+\end{proof}
+
+\paragraph{検証範囲.}
+検証器101は四点の評価小行列式、元の一次式行列の小行列式、
+全24置換の交比作用、$V_4$の持上げと二式の共変性、例外の$A_4$関係を厳密計算する。
+この層が元の十五係数で実現することも、$(\lambda,\mu)=(2,3)$の七次元線型解空間内の
+列係数階数三・$\mathcal T$階数四の有理数標本で確認した。
+重複基点、射影が単射でない場合、共通成分を持つ場合は本節の範囲外である。
+独立監査と新規性調査は未了である。

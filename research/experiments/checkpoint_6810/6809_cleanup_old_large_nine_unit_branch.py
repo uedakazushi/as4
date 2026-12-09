@@ -1,0 +1,9 @@
+from pathlib import Path
+import hashlib,json,subprocess,datetime
+p=Path('work/6768_global_L_relative_bounded_auto_completion_factorized.bin.gz');diagnostic=json.load(open('work/6771_global_L_auto_completion_independent_finite.json'));assert str(p)==diagnostic['result']
+assert not subprocess.check_output(['git','ls-files',str(p)])and subprocess.run(['git','check-ignore','-q',str(p)]).returncode==0
+for root in ['research_inputs','code']:
+ r=subprocess.run(['rg','-l','-F',p.name,root],capture_output=True,text=True);assert r.returncode==1,(p,r.stdout)
+h=hashlib.file_digest(p.open('rb'),'sha256').hexdigest();assert h==diagnostic['result_file_sha256']
+r=dict(status='CHECKED_OLD_SUPERSEDED_NINE_UNIT_EXPLORATORY_BRANCH_BEFORE_REMOVAL',time_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),removed=str(p),bytes=p.stat().st_size,sha256=h,uncompressed_sha256=diagnostic['result_uncompressed_sha256'],input_retained='work/6762_actual_large_gzip_roundtrip_factorized.bin.gz',regeneration_engine='work/6763_automatic_QQ_unitizer_completion_prefix.cpp',literal_six_completion_weights_and_positions_retained=True,seven_pivot_trace='work/6768_global_L_relative_bounded_auto_completion_pivots.txt',all_exact_completion_identities_and_independent_finite_trace_report_retained=True,archive='research/experiments/checkpoint_6780',no_formal_input_or_code_reference=True,current_kept='work/6802_thirteen_unit_global_L_prefix_factorized.bin.gz',reason='Superseded huge experimental branch, all code/weights/pivots/logs/reports retained for regeneration; preserve space for new exact row-redundancy research. No frozen witness or PDF removed.')
+Path('work/6809_removed_old_large_nine_unit_branch.json').write_text(json.dumps(r,indent=2)+'\n');p.unlink();print('removed old regenerable branch',r['bytes'])

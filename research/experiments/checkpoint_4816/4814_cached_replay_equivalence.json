@@ -1,0 +1,36 @@
+{
+  "status": "PASS_CACHED_FACTOR_REPLAY_EXACT_SAME_ALL4577188_INTEGER_TERMS_AND_OPERATION_LOGS_AS_UNCACHED_STAGE5",
+  "matrix_digest": {
+    "canonical_matrix_sha256": "a17eb1903d54795af483a640e121a9efb41723f1dcd07ffc5ddf31f653ef0644",
+    "columns": 149,
+    "integer_terms": 4577188,
+    "raw_bytes": 175883968
+  },
+  "uncached_report": {
+    "status": "TIME_BUDGET_INCONCLUSIVE",
+    "initial_sources": 152,
+    "new_exact_generic_pivots": 2,
+    "nonzero_residual_source_columns": 149,
+    "source_rows_normalized": 1,
+    "source_column_normalizations": 299,
+    "initial_terms": 4997344,
+    "remaining_terms": 4577188,
+    "state_saved": true,
+    "state_bytes": 175883968,
+    "seconds": 156.094
+  },
+  "cached_report": {
+    "status": "TIME_BUDGET_INCONCLUSIVE",
+    "initial_sources": 152,
+    "new_exact_generic_pivots": 2,
+    "nonzero_residual_source_columns": 149,
+    "source_rows_normalized": 1,
+    "source_column_normalizations": 299,
+    "initial_terms": 4997344,
+    "remaining_terms": 4577188,
+    "state_saved": true,
+    "state_bytes": 175883968,
+    "seconds": 143.402
+  },
+  "seconds": 5.970404714986216
+}

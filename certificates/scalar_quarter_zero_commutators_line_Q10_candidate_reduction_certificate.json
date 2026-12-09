@@ -1,0 +1,352 @@
+{
+  "status": "PASS",
+  "scope": "All regular c0 scalar +/-i Q10 candidates have ab-front nonzero, after gauging v12=0 have vector rank zero, and obey the stated core equations. Both rank-two components are uniformly excluded by A3>=21; all three rank-one charts and the u=-1 and u=0,S=0 exceptions are empty.",
+  "exact_QQ_replays": [
+    {
+      "case": "square_front",
+      "singular_version": "4.4.1",
+      "script_sha256": "5e231fb6e37b0a709e45895754715832c5a2c876ea70ed0cebb9cc8e3ab94da7",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/square_front.sing",
+      "primitive_quartic_count": 449,
+      "unit": true,
+      "substitutions": {
+        "7": "0",
+        "12": "1"
+      },
+      "necessary_targets": []
+    },
+    {
+      "case": "gauged_front",
+      "singular_version": "4.4.1",
+      "script_sha256": "e6645277f736997d502a77a78428dbdb03e4111096212a109744c8cd9ce51d44",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/gauged_front.sing",
+      "primitive_quartic_count": 447,
+      "unit": false,
+      "substitutions": {
+        "7": "1",
+        "12": "0"
+      },
+      "necessary_targets": [
+        "v13",
+        "v19"
+      ]
+    },
+    {
+      "case": "rank1_Aonly",
+      "singular_version": "4.4.1",
+      "script_sha256": "340c7fee601e9c7a74dc5f1bf8242f682ab2da327e71a72a20961ad808d9a987",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank1_Aonly.sing",
+      "primitive_quartic_count": 447,
+      "unit": true,
+      "substitutions": {
+        "7": "1",
+        "12": "0",
+        "1": "1",
+        "2": "0",
+        "10": "0",
+        "11": "0"
+      },
+      "necessary_targets": []
+    },
+    {
+      "case": "rank1_Bonly",
+      "singular_version": "4.4.1",
+      "script_sha256": "8848571dc1a060ec206f416047c2ed94746dc42aa72c3dce286f3cfbec125763",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank1_Bonly.sing",
+      "primitive_quartic_count": 447,
+      "unit": true,
+      "substitutions": {
+        "7": "1",
+        "12": "0",
+        "1": "0",
+        "2": "0",
+        "10": "1",
+        "11": "0"
+      },
+      "necessary_targets": []
+    },
+    {
+      "case": "rank1_both",
+      "singular_version": "4.4.1",
+      "script_sha256": "266c2e19d828ce4fb461d1d33e640594de218b700807f63332d33ba6bc9615b4",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank1_both.sing",
+      "primitive_quartic_count": 447,
+      "unit": true,
+      "substitutions": {
+        "7": "1",
+        "12": "0",
+        "1": "1",
+        "2": "0",
+        "10": "1",
+        "11": "0"
+      },
+      "necessary_targets": []
+    },
+    {
+      "case": "rank2",
+      "singular_version": "4.4.1",
+      "script_sha256": "6c9d4eaf4f54f1535616affb9035a896400768c89043825041266afd30b93b48",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank2.sing",
+      "primitive_quartic_count": 447,
+      "unit": false,
+      "substitutions": {
+        "7": "1",
+        "12": "0",
+        "1": "1",
+        "2": "0",
+        "10": "0",
+        "11": "1"
+      },
+      "necessary_targets": [
+        "v13",
+        "v14",
+        "v18",
+        "v19",
+        "v17 - 2",
+        "2*h + v16",
+        "-4*h + v15",
+        "8*h**2 + 4*h + 1",
+        "2*v6 - v9*(2*h - 1)",
+        "2*h*v9 + v4",
+        "-4*h*v8 + v3 + 2*v5",
+        "-4*h + 2*v0 + v9*(v3 - v8)"
+      ]
+    },
+    {
+      "case": "rank0",
+      "singular_version": "4.4.1",
+      "script_sha256": "d205cd9955544af847391631f674e6e4a23327391c5814df44c258bce10cff1b",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank0.sing",
+      "primitive_quartic_count": 447,
+      "unit": false,
+      "substitutions": {
+        "7": "1",
+        "12": "0",
+        "1": "0",
+        "2": "0",
+        "10": "0",
+        "11": "0"
+      },
+      "necessary_targets": [
+        "v13",
+        "v19",
+        "2*v16 - v17 + 2",
+        "2*v6 + v9",
+        "2*v5 + v8",
+        "-2*v14*v18 + v15**2 + 2*v15 + v17**2 - 2*v17",
+        "v15*v9 + v17*v4 - v18*v3 - v18*v8",
+        "v15*v4 - v17*v9 - v18*v3 + v18*v8 + 2*v4 + 2*v9",
+        "2*v14*v9 - v15*v3 - v15*v8 + v17*v3 - v17*v8 - 2*v3 - 2*v8",
+        "2*v14*v4 - v15*v3 + v15*v8 - v17*v3 - v17*v8 + 2*v3 + 2*v8"
+      ]
+    },
+    {
+      "case": "rank0_u_minusone",
+      "singular_version": "4.4.1",
+      "script_sha256": "dcb99925cb1fb26e1dd9172477f0b5bbfa6d22534f9bb6b3f15d76dca3f989c4",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank0_u_minusone.sing",
+      "primitive_quartic_count": 435,
+      "unit": true,
+      "substitutions": {
+        "7": "1",
+        "12": "0",
+        "1": "0",
+        "2": "0",
+        "10": "0",
+        "11": "0",
+        "15": "v17 - 2"
+      },
+      "necessary_targets": []
+    },
+    {
+      "case": "rank0_u_zero_S_zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "87f57ff9c5806f5f792f6864300bfb47027680e2d80ec03d8d18dcdc14405047",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank0_u_zero_S_zero.sing",
+      "primitive_quartic_count": 363,
+      "unit": true,
+      "substitutions": {
+        "7": "1",
+        "12": "0",
+        "1": "0",
+        "2": "0",
+        "10": "0",
+        "11": "0",
+        "14": "0",
+        "15": "0",
+        "17": "0",
+        "18": "0"
+      },
+      "necessary_targets": []
+    },
+    {
+      "case": "rank0_u_zero_S_rankone",
+      "singular_version": "4.4.1",
+      "script_sha256": "d1f00c479c719e2df12267c8612d801818c790f35478310efa1059d7920a450f",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank0_u_zero_S_rankone.sing",
+      "primitive_quartic_count": 396,
+      "unit": false,
+      "substitutions": {
+        "7": "1",
+        "12": "0",
+        "1": "0",
+        "2": "0",
+        "10": "0",
+        "11": "0",
+        "14": "1",
+        "15": "0",
+        "17": "0",
+        "18": "0"
+      },
+      "necessary_targets": [
+        "v13",
+        "v19",
+        "v16 + 1",
+        "2*v6 + v9",
+        "2*v5 + v8",
+        "v4 + v9",
+        "v3 + v8 - v9",
+        "h*v9**2 - 1"
+      ]
+    }
+  ],
+  "ranktwo_growth": [
+    {
+      "h": "-1/4 + I/4",
+      "generic_dimensions": [
+        1,
+        4,
+        10,
+        21
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 19,
+          "dimension": 21,
+          "free_columns": [
+            0,
+            7,
+            8,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "h": "-1/4 - I/4",
+      "generic_dimensions": [
+        1,
+        4,
+        10,
+        21
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 19,
+          "dimension": 21,
+          "free_columns": [
+            0,
+            8,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        }
+      ]
+    }
+  ],
+  "remaining_invariant": "u=(v15-v17)/2; symmetric S has det u(u+2)",
+  "remaining_u_zero_model": "v14=1,v16=-1,v3=q9-q8,v4=-q9,v5=-q8/2,v6=-q9/2, v0=q0,v8=q8,v9=q9,v7=1;others0;PfSS=q9^2!=0",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Canonical regularity, full isomorphisms and Aut are verified separately.",
+    "Other line projections and the global AS4 goal remain incomplete."
+  ]
+}

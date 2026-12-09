@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "scope": "Formal local completeness in the normalized first-form rank-six candidate chart at all twelve known AS seed points; generic constructed points are reduced isolated points of their projection fiber. No exclusion of other disconnected generic candidate components and no global closed-parameter classification.",
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "family_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_THREE_PARAMETER_AS_FAMILY.tex",
+  "isomorphism_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_FAMILY_ISOMORPHISM.tex",
+  "seed_algebra_variables": [
+    "af",
+    "kk"
+  ],
+  "seed_algebra_relations": [
+    "af^2-(7/178^2)*(-71+24*kk)",
+    "kk^2+5"
+  ],
+  "seed_v": [
+    "-6*af",
+    "(29+9*kk)/89",
+    "-12*af",
+    "(91-27*kk)/89",
+    "(-20+3*kk)/89",
+    "-2*af",
+    "-3*(-17+7*kk)/178",
+    "af",
+    "3*(-17+7*kk)/178",
+    "-2*af",
+    "-6*af",
+    "1"
+  ],
+  "jacobian_column_variables": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "selected_pf_row_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "selected_8sets": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      11
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      10
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      11
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      10
+    ]
+  ],
+  "minor_determinant": "9822808359636342147459659098981297360067604480000/2698299829934026858188701891291272124537823795259869647341289*af*kk + 23890948085058538516851452424922665750076416000000/2698299829934026858188701891291272124537823795259869647341289*af",
+  "minor_norm": "466584104166958275221454120080368880796027953409494127476736000000000000000000/57671390841970448259729381208066199180597409287365290066759945459734154709075183654894573096200892310960096427082464361827841",
+  "normalization": "v11=1; invert P, v4 and the existing family denominators near the seed.",
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "family_proof_sha256": "1fe95d41ff497c2fddfd17346edec6e03e67f3423e419bc8984f70daf834b677",
+  "isomorphism_proof_sha256": "9d47c7a74d456e59b8d6d463cc1ef3394594efd4e00b36d81ae472ccc2442c4a"
+}

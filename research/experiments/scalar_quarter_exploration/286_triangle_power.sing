@@ -1,0 +1,6 @@
+< "work/286_triangle_data.sing";
+ideal G=std(I);
+print("TRIANGLE_STD_DONE");
+int k;
+for(k=2;k<=5;k++){print(k);print(reduce(H[1]^k,G)==0);}
+quit;

@@ -1,0 +1,79 @@
+\clearpage
+\section{平方ネットを持つ非分裂一点射影の二つの三変数部分}
+\label{sec:scalar-quarter-onepoint-fermat-graph-blocks}
+基点を $[1:0:0:0]$ とし、$T=\langle b,c,d\rangle$、
+$U\cap\operatorname{Sym}^2T=\langle b^2,c^2,d^2\rangle$ とする。
+基点が被約なので $U\to aT$ は全射である。
+$a$ を $T$ の一次式で平行移動して三係数を消すと、$U$ は
+\[
+\begin{split}
+ U_{A,B,C,D,E,F}=\langle&ab+Acd,\ ac+Bbd+Dcd,\\
+                      &ad+Cbc+Ebd+Fcd,\ b^2,c^2,d^2\rangle
+\end{split}\tag{QG1}
+\]
+と書ける。例えば元の $ab,ac,ad$ の補正をそれぞれ $g_b,g_c,g_d$ としたとき、
+$a$ の平行移動で $g_b$ の $bc,bd$ 係数と $g_c$ の $bc$ 係数を消せる。
+残る六係数が(QG1)である。どの値でも基点スキームは被約一点である。
+
+\begin{theorem}\label{thm:scalar-quarter-onepoint-fermat-graph-blocks}
+スカラー中山 $\pm iI$、実交換子零で対称射影(QG1)を持つ対象について、
+次の二部分には AS 正則対象が存在しない。
+\[
+ \begin{array}{ll}
+ (A,B,C)\ne(0,0,0),&D=E=F=0,\\
+ A=B=C=0,&(D,E,F)\ne(0,0,0).
+ \end{array}\tag{QG2}
+\]
+二つの三次元線型部分の和集合上の正則対象は、原点の既証 $A_z$ 族だけである。
+両ブロックが同時に非零となる混合部分の分類は、本定理の範囲に含めない。
+\end{theorem}
+\begin{proof}
+対角変換の $b/a,c/a,d/a$ に関する三文字の行列は、各ブロックについて
+\[
+ \begin{pmatrix}-1&1&1\\1&-1&1\\1&1&-1\end{pmatrix},\qquad
+ \begin{pmatrix}0&0&1\\1&0&0\\0&1&0\end{pmatrix}
+\]
+であり、行列式は四と一である。
+従って代数閉体上では、各ブロックの全非零係数を独立に一へ正規化できる。
+零・非零の支持は保たれるので、それぞれ七支持だけを扱えば全パラメータを被覆する。
+
+第一ブロックの七支持では、全巡回核を再構成すると $SS$ Pfaffian が恒等的に零である。
+実交換子零の階数六トップでは $SS$ が可逆でなければならないため、全て排除される。
+この確認は七つの任意標本ではなく、上記トーラス正規化による全軌道の確認である。
+
+第二ブロックに対し、次の六二次関係の空間を $R_{D,E,F}^{\mathrm{bad}}$ とする。
+\[
+\begin{gathered}
+ b^2=c^2=d^2=0,\qquad ba+iab=0,\\
+ ca+iac+D(cd+idc)=0,\\
+ da+iad+E(db+ibd)+F(dc+icd)=0.
+\end{gathered}\tag{QG3}
+\]
+各支持の全巡回核は九次元である。
+(QG3)の十六対六関係行列 $R$ は、$bb,cc,dd,ba,ca,da$ の六行で単位小行列を持つ。
+全中間行列 $W$ に対し $W-RW_{\mathrm{lead}}$ の全成分の実・虚部が張る線型条件は六個である。
+原始八次 Pfaffian 全体と $h\operatorname{Pf}(C_{SS})-1$ から、
+この六条件が従うことを、七支持ごとに有理数上の所属計算で確認した。
+元の全イデアル列の剰余も零であることを確認し、CAS 入力とハッシュを保存した。
+従って任意の階数六候補について $\operatorname{im}W\subset R_{D,E,F}^{\mathrm{bad}}$ であり、
+両辺六次元なので等しい。
+
+この関係空間には $b^2$ が実際の非可換関係として含まれる。
+その二次双対を $E$ とすると、$b^*$ 以外を零に送る写像で $E$ は多項式環 $k[b^*]$ に全射する。
+実際、$R^\perp$ の全二次関係の $(b^*)^2$ 係数が零だからである。
+従って $E$ は無限次元であり、AS4 の有限 Koszul 双対に反する。
+
+成長による別確認もできる。
+$B=k\langle b,c,d\rangle/(b^2,c^2,d^2)$、$\sigma|_T=iI$ とし、
+\[
+ \delta(b)=0,\quad \delta(c)=D(icd-dc),\quad
+ \delta(d)=E(idb-bd)+F(idc-cd)
+\]
+と置くと、$R_{D,E,F}^{\mathrm{bad}}$ の代数は $B[a;\sigma,\delta]$ である。
+各 $\delta(x)=ixL-Lx$ に対して
+$\delta(x^2)=-x^2L-Lx^2$ となるため、導分は三平方関係を保つ。
+$B$ の長さ三の標準語は十二個なので、Ore 基底により四変数代数の三次元数は二十二である。
+七支持の元の商行列でも $(1,4,10,22)$ を厳密確認した。
+従って成長の必要条件からも全て非正則となる。
+原点は平方対角分裂射影であり、その全分類は既に得られている。
+\end{proof}

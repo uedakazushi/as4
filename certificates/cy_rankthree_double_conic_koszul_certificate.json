@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "scope": "Koszulity of D for every semisimple-double or scalar conic endomorphism, and finite regularity criterion for original candidates in this stratum.",
+  "pencil": "[[0,rho*v,u],[-v,-rho*u,0]], rho!=0",
+  "conic_eigenvalues": [
+    "1",
+    "1",
+    "rho²"
+  ],
+  "basis_change": [
+    "x=a+d",
+    "y=a-d",
+    "z=b+c",
+    "w=b-c"
+  ],
+  "basis_change_determinant": "4",
+  "PBW_domain": "rho*(rho+1)!=0; rho=-1 is identified withrho=1 byb,d ->-b,-d.",
+  "rules": {
+    "xx": {
+      "yy": "1",
+      "ww": "-2/(rho + 1)"
+    },
+    "xy": {
+      "yx": "1",
+      "wz": "2"
+    },
+    "xz": {
+      "zx": "-1/rho",
+      "wy": "-(rho - 1)/rho"
+    },
+    "xw": {
+      "zy": "-(rho + 1)/rho",
+      "wx": "1/rho"
+    },
+    "yz": {
+      "zy": "-1/rho",
+      "wx": "-(rho - 1)/rho"
+    },
+    "yw": {
+      "zx": "-(rho + 1)/rho",
+      "wy": "1/rho"
+    },
+    "zz": {
+      "ww": "(rho - 1)/(rho + 1)"
+    },
+    "zw": {
+      "wz": "-1"
+    }
+  },
+  "overlaps": [
+    "xxx",
+    "xxy",
+    "xxz",
+    "xxw",
+    "xyz",
+    "xyw",
+    "xzz",
+    "xzw",
+    "yzz",
+    "yzw",
+    "zzz",
+    "zzw"
+  ],
+  "normal_words": "w^i z^epsilon y^j x^delta, i,j>=0, epsilon,delta in{0,1}",
+  "dimensions": [
+    1,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "regularity_criterion": "For the original full-column-rank-three,rank(T)=4 candidates with this pencil type, A is AS4 iff E=A! is Frobenius with dimensions14641. It suffices to check E through degree5 and complementary-degree pairings.",
+  "reason": "The two additional quadratic relationsD->E are symmetric and hence central; the full Hilbert equality forces them to be regular, and central quadratic Koszul descent applies.",
+  "limitations": [
+    "Other constant-rank Jordan types remain.",
+    "Full original-A orbit normal forms are not supplied here.",
+    "Independent audit and novelty search pending."
+  ]
+}

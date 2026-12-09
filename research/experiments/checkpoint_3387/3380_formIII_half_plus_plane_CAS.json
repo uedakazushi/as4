@@ -1,0 +1,196 @@
+{
+  "status": "FIXED_HALF_PLUS_HYPOTHESES_DISCOVERY",
+  "lambda": "1/2",
+  "plus_pivots": [
+    1,
+    3,
+    5
+  ],
+  "free_original_coordinates": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "kernel_map": [
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "2",
+      "-2",
+      "0",
+      "3",
+      "7/6",
+      "2",
+      "-2",
+      "2"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-8/3",
+      "0",
+      "0",
+      "-4"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "2",
+      "1/3",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "results": [
+    {
+      "characteristic": 32003,
+      "chart": "s_one",
+      "status": "CONDITIONAL_THREE_PLUS_PLANES_FIXED_HALF_CAS_NOT_UNCONDITIONAL_AS_CLASSIFICATION",
+      "returncode": 0,
+      "summary": [
+        "DIM 1",
+        "SIZE 14"
+      ],
+      "errors": []
+    },
+    {
+      "characteristic": 32003,
+      "chart": "s_zero",
+      "status": "CONDITIONAL_THREE_PLUS_PLANES_FIXED_HALF_CAS_NOT_UNCONDITIONAL_AS_CLASSIFICATION",
+      "returncode": 0,
+      "summary": [
+        "DIM -1",
+        "SIZE 1"
+      ],
+      "errors": []
+    },
+    {
+      "characteristic": 0,
+      "chart": "s_one",
+      "status": "TIMEOUT_NO_CONCLUSION",
+      "limit": 60
+    },
+    {
+      "characteristic": 0,
+      "chart": "s_zero",
+      "status": "CONDITIONAL_THREE_PLUS_PLANES_FIXED_HALF_CAS_NOT_UNCONDITIONAL_AS_CLASSIFICATION",
+      "returncode": 0,
+      "summary": [
+        "DIM -1",
+        "SIZE 1"
+      ],
+      "errors": []
+    }
+  ],
+  "seconds": 74.83626416701009
+}

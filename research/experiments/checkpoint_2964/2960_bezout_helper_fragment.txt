@@ -1,0 +1,35 @@
+import os,subprocess
+from flint import fmpq_mpoly_ctx
+pc3=fmpq_mpoly_ctx.get(('xi','eta','z'),ordering='lex')
+bez_env=os.environ.copy();bez_env['LD_LIBRARY_PATH']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu';bez_env['SINGULAR_PROCS_DIR']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD'
+def bezout_unit_pivot(pending,basis,pivots,tag,iteration):
+ eligible=[r for r in pending if r['last']==len(basis)]
+ if not eligible:return None
+ columns=set(m for rec in eligible for m in rec['row'].groups());columns=sorted(columns,key=lambda m:(-sum(bool(rec['row'].coefficient(m))for rec in eligible),sum(len(rec['row'].coefficient(m).p)for rec in eligible)));attempts=[]
+ def ser(p):return '+'.join('('+str(c)+')'+('*(xi^'+str(m[-2])+')'if m[-2]else'')+('*(eta^'+str(m[-1])+')'if m[-1]else'')for m,c in p.to_dict().items())or'0'
+ for col in columns:
+  coeffs=[];seen=set();gg=None
+  for k,rec in enumerate(eligible):
+   c=rec['row'].coefficient(col)
+   if not c:continue
+   lc=c.p.leading_coefficient();p=c.p/lc
+   if str(p)in seen:continue
+   seen.add(str(p));coeffs.append((k,c,lc,p));gg=p if gg is None else gg.gcd(p)
+  if gg is None or gg.total_degree()>0:continue
+  number=len(attempts);path=Path('work/2960_'+tag+'_bezout_'+str(iteration)+'_'+str(number)+'.sing');source='ring R=0,(xi,eta,z),dp;short=0;ideal J='+','.join(ser(v[3])for v in coeffs)+',z*xi*eta-1;ideal G=std(J);if(ncols(G)==1 && G[1]==1){ideal H=1;matrix U=lift(J,H);poly check=0;int j;for(j=1;j<=ncols(J);j++){check=check+J[j]*U[j,1];}if(check!=1){ERROR("Invalid Bezout lift");}print("MODULE_COLUMN_BEZOUT_UNIT_PASS");for(j=1;j<ncols(J);j++){printf("BEZ_COEF %s %s",j,string(U[j,1]));}}else{print("MODULE_COLUMN_PROPER_IDEAL");}quit;\n';path.write_text(source)
+  try:rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',str(path)],env=bez_env,text=True,capture_output=True,timeout=10)
+  except subprocess.TimeoutExpired:attempts.append({'column':list(map(int,col)),'status':'TIMEOUT'});continue
+  valid=rr.returncode==0 and not any(c.lstrip().startswith('?')for c in rr.stdout.splitlines());unit=valid and'MODULE_COLUMN_BEZOUT_UNIT_PASS'in rr.stdout.splitlines();attempts.append({'column':list(map(int,col)),'status':'UNIT'if unit else'PROPER_OR_ERROR','output':rr.stdout,'stderr':rr.stderr});print('MODULE_BEZOUT_COLUMN_RESULT',tag,iteration,number,len(coeffs),unit,time.monotonic()-start,flush=True)
+  if unit:
+   qlist={}
+   for line in rr.stdout.splitlines():
+    if not line.startswith('BEZ_COEF '):continue
+    _,h,p=line.split(' ',2);u=zerolp
+    for m,c in fmpq_mpoly(p,pc3).to_dict().items():u=u+Laurent(ctx.constant(c),int(m[0]-m[2]),int(m[1]-m[2]))
+    k,c,lc,_=coeffs[int(h)-1];qlist[k]=u*Laurent(ctx.constant(1/lc),-c.x,-c.e)
+   combo=zerolp;check=zerolp;witness=[]
+   for k,q in qlist.items():combo=combo+q*eligible[k]['row'];check=check+q*eligible[k]['row'].coefficient(col);witness.append({'source':eligible[k]['source'],'source_reductions':eligible[k]['reductions'],'coefficient':q.encode()})
+   assert not(check-one);assert not(combo.coefficient(col)-one);reference=combo.groups();assert all(not reference.get(m,zerolp)for m in pivots)
+   return combo,col,{'origin':'verified_Bezout_column_unit','pending_source_combinations':witness,'Bezout_source':source,'Bezout_output':rr.stdout,'coefficient_column':list(map(int,col)),'attempts':attempts}
+  if len(attempts)>=6:break
+ return None

@@ -1,0 +1,1 @@
+< "work/330_c101_zero_data.sing";ideal Targets;int jj;for(jj=1;jj<=ncols(matrix(T));jj++){Targets[jj]=T[jj]^1;}matrix W=lift(I,Targets);print(matrix(I)*W-matrix(Targets));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){if(W[aa,bb]!=0){write("work/330_c101_zero_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}}quit;

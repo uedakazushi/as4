@@ -1,0 +1,17 @@
+PROJECTIVE_A9_CANDIDATE_PASS {'kind': 'h_cube4', 'V11': 0, 'principal_Pf_norm_nonzero': True, 'all15_border_Pf_zero': True, 'field_degree': 12, 'seconds': 0.4648027280054521}
+A9_CLOSED_NIL_COLON_PLANE h_cube4 a1 0.494779483997263
+A9_POINT_MINOR_ROWSPACE h_cube4 8 0.6549404289980885
+H4_SELECT_C_ROOT 2 multiplicity 2
+H4_SELECTED_B_DEGREE 2
+H4_POINT_MOD_RANK 0 3
+H4_POINT_MOD_RANK 1 3
+H4_POINT_MOD_RANK 2 3
+H4_POINT_MOD_RANK 3 3
+H4_POINT_MOD_RANK 4 2
+H4_POINT_MOD_RANK 5 2
+Traceback (most recent call last):
+  File "/workspace/as4/work/3787_hcube4_GF_filtration.py", line 33, in <module>
+    source=source.replace('range(8):','range(4):').replace('len(nodes)>5000','len(nodes)>2000');exec(compile(source,'h4_GF_discovery','exec'))
+                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h4_GF_discovery", line 24, in <module>
+KeyError: ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1))

@@ -1,0 +1,104 @@
+\section{二重根配置の零補正主射影の完全分類}
+\label{sec:quarter-unbalanced-double-main-zero}
+\begin{theorem}
+スカラー中山 $\pm iI$、実交換子次元零、対称射影
+\[
+ U=\langle bc,bd,a^2,ac-b^2,ad,c^2+d^2\rangle
+ \tag{QUM1}
+\]
+の全 $\mathrm{GL}_4$ 軌道には、中山の各符号についてちょうど一つのAS四次元正則同型類がある。
+正符号の代表は $\zeta=(1+i)/\sqrt2$ として
+\[
+\begin{gathered}
+ bc+\zeta db=0,\qquad bd-\zeta cb=0,\\
+ a^2-\sqrt2(cd-dc)=0,\qquad ac-i ca-(1-i)b^2=0,\\
+ ad+i da=0,\qquad c^2+d^2=0.
+\end{gathered}\tag{QUM2}
+\]
+これは全次数でKoszul、Hilbert級数 $(1-t)^{-4}$、大域次元四であり、全自己同型群は
+\[
+ \operatorname{Aut}_{\mathrm{gr}}A=\mathbb G_m\times C_4,
+ \qquad g=A\operatorname{diag}(1,r,r^2,r^2),\quad r^4=1.
+ \tag{QUM3}
+\]
+\end{theorem}
+\begin{proof}[全候補と全軌道]
+元の全巡回式と独立左巡回式の核は十二次元である。
+交代上三角の零始まり辞書式自由行は
+$0,2,3,4,8,9,10,11,12,13,15,22$ である。
+元の全四次Pfaffianと $hP-1$ の有理係数イデアルから、
+\[
+\begin{gathered}
+ v_1=v_2=v_3=v_6=v_7=v_8=v_9=v_{10}=0,\\
+ v_0=-2v_5,\qquad v_4^2+2v_5^2=0
+\end{gathered}\tag{QUM4}
+\]
+を全標的・全元式のスカラー列で厳密に再生した。
+$x=v_4,y=v_5,z=v_{11}$ とすると $P=2xyz$ なので三係数は単元である。
+
+前節の全正規化群を(QUM1)に制限すると
+\[
+ g=\operatorname{diag}(A,B,B^2/A,\varepsilon B^2/A),\qquad
+ \varepsilon=\pm1.
+ \tag{QUM5}
+\]
+完全核の全係数でこの作用を検査すると、$x/y$ は $\varepsilon$ 倍され、
+$y/z$ は $(B/A)^4$ 倍される。
+代数閉体上で四乗根とトップの共通倍率を選び、$y=z=1,x=i\sqrt2$ とできる。
+この代表の全行列の階数六を直接検査し、その関係空間が(QUM2)に一致することを確認した。
+従って全候補は一つの軌道に入る。
+(QUM4)と(QUM5)から、トップの直線を保つ必要十分条件は
+$\varepsilon=1,(B/A)^4=1$ であり、(QUM3)を得る。
+\end{proof}
+\begin{proof}[全次数の成長と二つの正規二次元]
+$q_1=a^2,q_2=b^2$ と置くと、左正規性の文字は生成元 $(a,b,c,d)$ の順に
+\[
+ \chi_1=(1,-i,-1,-1),\qquad \chi_2=(i,1,-i,-i).
+ \tag{QUM6}
+\]
+この八つの正規性等式は、元の三次関係行列の階数四十四の商で既に成立することを検査した。
+従って以下の持上げで余分な三次関係を課してはいない。
+$z_1=q_1,z_2=q_2$ を二次の記号として加え、
+\[
+\begin{gathered}
+ aa\mapsto z_1,\quad bb\mapsto z_2,\quad cc\mapsto-dd,\quad
+ cd\mapsto dc+z_1/\sqrt2,\\
+ ac\mapsto i ca+(1-i)z_2,\quad ad\mapsto-i da,\quad
+ bc\mapsto-\zeta db,\quad bd\mapsto\zeta cb,\\
+ z_jx\mapsto\chi_j(x)xz_j,\qquad z_2z_1\mapsto-z_1z_2
+\end{gathered}\tag{QUM7}
+\]
+とする。重みは $(1,1,1,1,2,2)$、同重みでは普通の語長、次に
+$d<c<b<a<z_1<z_2$ の辞書式順序を用いる。
+全三十二重なりの剰余は $\mathbb Q(i,\sqrt2)$ 上で零となる。
+
+$B=A/(q_1,q_2)$ の標準語は $d^n c^\epsilon$ の後に $a,b$ の交代語を置くもので、
+\[
+ H_B(t)=\frac{(1+t)^2}{(1-t)^2}.
+\]
+(QUM7)の標準語はこれに $z_1^p z_2^q$ を続けるものなので、
+$H_A(t)=H_B(t)/(1-t^2)^2=(1-t)^{-4}$ となる。
+同じ基底から $q_1,q_2$ は正規正則列である。
+\end{proof}
+\begin{proof}[Koszul性とAS正則性]
+$B$ は二次PBWなので $B^!$ はKoszulで、
+$H_{B^!}(t)=(1+t)^2/(1-t)^2$ である。
+元の二次双対 $E=A^!$ の各次数を厳密に計算すると
+$H_E(t)=(1+t)^4$、五次成分は零となる。
+正規二次元双対補題\ref{lem:dual-normal-quadric}を二回適用すると、
+$E$ は $B^!$ を二つの正規二次元で割ったものである。
+両Hilbert級数の等式と、零化元があればその最小次数で正の余剰が生じることから、
+双対の二元も正則列である。
+既証のKoszul降下補題により $E$、従って $A$ はKoszulとなる。
+元の四次巡回テンソルの外平坦化階数は四、中間階数は六である。
+これらは $E$ の次数 $1,3$ と $2,2$ の完全対合を与えるので、
+$E$ は有限Frobeniusである。従って $A$ は大域次元四のAS正則代数となる。
+負符号は係数共役による。正負の中山自己同型は異なるスカラーなので同型ではない。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_two\_point\_unbalanced\_double\_main\_zero\_complete.py}。
+\par\noindent
+これは一つの固定射影上の全分類である。
+他の主固定射影・主曲線の零点と境界は後続節で扱う。
+非零主パラメータも節\ref{sec:quarter-unbalanced-double-curve-complete}で全分類する。
+他配置・階数低下束・全体分類は未完了である。

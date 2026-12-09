@@ -1,0 +1,52 @@
+uedakazushi/as4 を、このCloud環境で継続研究できる状態にしてください。
+このメッセージに添付する as4_cloud_codex_20261110.zip が実際にあることを最初に確認してください。
+
+1. Cloud環境に設定された uedakazushi/as4 のチェックアウトを特定してください。
+   research/plan_ja.tex、AGENTS.md、research/STATE.json、research/HANDOFF.md を読んでください。
+   実際の main の先端と作業状態を確認し、未保存の変更を保持してください。
+   キットが調査した基準コミットは da4b1f993695cf76da13a12ecb8cbc7015f31c71 です。
+   先端が進んでいたら、最新の方針・依存関係と今回のスクリプトを照合してください。
+
+2. ZIPを一時ディレクトリに展開して中身を確認し、scripts/、prompts/、patches/ の追加ファイルを
+   リポジトリの同名ディレクトリへ配置してください。既存の同名ファイルがある場合は差分を確認して統合してください。
+   AGENTS.md、STATE、研究本文、既存の検証器・入力・証明書をキットの内容で置き換えないでください。
+
+3. Python 3.12を推奨します。requirements.txt の SymPy 1.14.0 と python-flint 0.9.0、
+   Node.js、C++17/OpenMP/GMP/MPFR/FLINT開発環境、日本語LuaLaTeX・Harano Aji・Popplerを準備してください。
+   リポジトリルートで最初に
+     bash scripts/cloud_codex_setup.sh --plan
+   を実行し、導入内容を確認してから
+     bash scripts/cloud_codex_setup.sh
+   を実行してください。既存の認証・モデル・sandbox・管理remoteを変更しないでください。
+   通信が環境ポリシーで拒否される場合は、その設定画面で必要な接続先を設定する手順を示してください。
+   Codex CLI/APIキーの追加はこの構成には必要ありません。
+
+4. 現行UIの Install script には、この実際のチェックアウトで上記セットアップを実行するコマンドを記録してください。
+   Start skill の内容は prompts/CLOUD_ENV_START_ja.txt を使ってください。
+   旧UIで Setup script / Maintenance script が表示される場合だけ、README_ja.txt の対応を使ってください。
+   起動時に make research / research_cycle.py / codex exec を呼ばないでください。
+   make verify と全5文書の一括PDFビルドをセットアップの必須条件にしないでください。
+
+5. doctor、workflow、C++と日本語TeXのsmokeの実測結果を報告してください。
+   調査時点ではrank0証明書の inputs.parent_certificate.sha256 に古いハッシュが残っています。
+   まず
+     .venv/bin/python scripts/cloud_codex_reconcile_certificate.py
+   で診断し、既知の1項目以外が一致して修正可能と判定された場合に
+     .venv/bin/python scripts/cloud_codex_reconcile_certificate.py --apply
+   でこの参照ハッシュだけを修正してください。既に修正済みなら検証だけ行います。
+   別の変更があってguardに拒否された場合は、guardや検証を外さず、新しい差分の原因を調べてください。
+   patches/0001-rank-zero-parent-certificate-hash.patch は同じ1箇所の変更のレビュー用です。
+   数学的進捗のrevisionは増やさず、環境整備の記録に修正理由と再検証結果を残してください。
+   その後の初回の証明書照合は
+     .venv/bin/python scripts/cloud_codex_check.py current --timeout 300
+   で個別に実行できます。これは完全分類の検証ではありません。
+   失敗、未実行、timeoutをPASSとして報告せず、証明書を一括再生成して期待値を合わせないでください。
+
+6. 追加した補助スクリプトと開始指示を差分確認し、既存の保存方針に従ってmainへ保存してください。
+   保存担当は1つとし、既存の認証と通常のGit操作を使ってください。
+   PR・作業ブランチ・force push・GitHub Actionsを使わず、管理remoteを書き換えないでください。
+   保存先や実行権限に実際の障害があれば、ファイルを保持してその障害と未保存範囲を報告してください。
+
+ここで行うのは環境構築です。研究本文や数学的 progress.revision をセットアップ成功のために変更しないでください。
+最後に、環境の保存・Publishを行う準備が整ったか、残る障害があるかを簡潔に示してください。
+Publish後の本研究は、新しいタスクで prompts/CLOUD_START_ja.txt に従って開始します。

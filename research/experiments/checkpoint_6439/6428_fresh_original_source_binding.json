@@ -1,0 +1,99 @@
+{
+  "status": "PASS_FRESH_ORIGINAL_ALL228_CONGRUENCE_Q15_PF495_AND_THREE_ORIGINAL_L_PHASE_DESCENTS_AND_EARLY_K2_RAW_BINDING",
+  "input_pins": {
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_fifteen_necessary_quadrics.json": "5f49b4214c114ee0818528d42414e42b91f886318cc34151ea223ce5c424f55b",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_unconditional_generic_exhaustion_descent_literal.json.gz": "1a4090d012b9051d78bf493985cb0ab75761f0725b53e869a4d2281ed74f8a92"
+  },
+  "two_parameter_raw_sha256": "5688eb4b89048cd78728e6e786c27c3802b6c89ad6705055cd75a486b77f400c",
+  "early_k2_raw_sha256": "83cb11fdb79d5d9c0da273d8691d3fd3103b8909a3194c895fa313d48bf52629",
+  "all_1668_normalizers_equal": true,
+  "fresh_L_root_phase_proofs": [
+    {
+      "descended_L_coefficients": [
+        "2*k^2 - k*tau + 6*k + 2",
+        "4*k*tau + 2*tau",
+        "0",
+        "-k*tau - 2*tau",
+        "2*k^2*tau + k*tau + 2*tau",
+        "-4*k - 8",
+        "2*k*tau + 4*tau",
+        "4*k^2 - 2*k*tau + 16*k + 4",
+        "8*k*tau + 4*tau",
+        "-8*k - 4",
+        "0",
+        "-2*k*tau"
+      ],
+      "original_L_descent": {
+        "original_terms_phase_checked": 15,
+        "removed_r_T_unit_phase": [
+          0,
+          0
+        ],
+        "k_tau_clearing_powers": [
+          1,
+          0
+        ],
+        "QQ_scale": "1"
+      }
+    },
+    {
+      "descended_L_coefficients": [
+        "-4*k^3 - 12*k^2 - 12*k - 8",
+        "-8*k^2*tau + k*tau^2 - 26*k*tau - 8*tau",
+        "4*k",
+        "2*k^2*tau + 4*k*tau + 6*tau",
+        "-4*k^3*tau - 2*k^2*tau^2 + 6*k^2*tau - 4*k*tau^2 + 16*k*tau - 6*tau",
+        "8*k^2 + 16*k + 24",
+        "-4*k^2*tau - 8*k*tau - 12*tau",
+        "-8*k^3 - 32*k^2 - 40*k - 16",
+        "-16*k^2*tau - 2*k*tau^2 - 28*k*tau - 16*tau",
+        "16*k^2 + 4*k*tau + 16*k + 16",
+        "0",
+        "4*k^2*tau + 8*k*tau"
+      ],
+      "original_L_descent": {
+        "original_terms_phase_checked": 25,
+        "removed_r_T_unit_phase": [
+          1,
+          0
+        ],
+        "k_tau_clearing_powers": [
+          1,
+          0
+        ],
+        "QQ_scale": "6"
+      }
+    },
+    {
+      "descended_L_coefficients": [
+        "-2*k^3 - 4*k^2 - 6*k",
+        "0",
+        "0",
+        "k*tau",
+        "-2*k^3*tau - 6*k^2*tau - 7*k*tau",
+        "4*k^2 + 4*k*tau + 4*k + 4",
+        "-6*k*tau",
+        "-4*k^3 - 8*k^2 - 12*k",
+        "-4*k^2*tau - 8*k*tau",
+        "4*k^2 + 8*k",
+        "2*k",
+        "0"
+      ],
+      "original_L_descent": {
+        "original_terms_phase_checked": 14,
+        "removed_r_T_unit_phase": [
+          2,
+          0
+        ],
+        "k_tau_clearing_powers": [
+          1,
+          0
+        ],
+        "QQ_scale": "2"
+      }
+    }
+  ],
+  "scope": "Original construction L rows, NOT additional A0/A1/A2; prefix replay and all-row identity/domain coverage required for necessity.",
+  "seconds": 24.235389058012515
+}

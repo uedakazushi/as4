@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7632_fixed_kappa5_univariate_covector_necessary_kernel.py", line 6, in <module>
+    source_text=Path('work/7626_lazy208_rawdegree7_41points_26anchors.py').read_text();argv=sys.argv;sys.argv=['prototype',str(P),'7'];exec(source_text[:source_text.index('cases=list(old')]);sys.argv=argv
+                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 7, in <module>
+AssertionError

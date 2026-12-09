@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/5057_resonant_third_degree40_open_723_PDF_QA.py", line 4, in <module>
+    for tag in tags:assert len([p for p in Path('research/proofs').glob('*.tex')if('\\tag{'+tag+'}')in p.read_text()])==1
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

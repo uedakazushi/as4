@@ -1,0 +1,18 @@
+{
+  "status": "PASS_GENERAL_UNIT_ROW_RELATIONS_ALL_SOURCE_TARGET_SYMPY_FULL_OUTPUT_AND_ACTUAL_DELETE_RESTORE",
+  "independent_exact_identities": 35,
+  "negative_controls": [
+    "anchor_coefficient_changed_fresh_SHA",
+    "drop_coefficient_changed_fresh_SHA",
+    "unknown_polynomial_alpha_cannot_be_inverted",
+    "deleted_reconstruction_anchor",
+    "source_target_roles",
+    "target_only_relation_corruption_checked",
+    "actual_output_and_footer_all_three_new_hashes",
+    "gzip_trailer_checked",
+    "wrong_input_hash",
+    "existing_restore_output_rejected"
+  ],
+  "producer_source_sha256": "1f6908fe10190fbdbf0a2f8bbdf8de45e449cf8b28c0cef7b6aff6d27b06d8ad",
+  "verifier_source_sha256": "ccb42b1e65c8f3ecea3a4cf5ed364d14ba7f2c8f8810caa94912a9ce14f6aee2"
+}

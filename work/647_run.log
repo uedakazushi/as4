@@ -1,0 +1,9 @@
+SHAPE 2008 3185 SECONDS 1.099894316001155
+RREF 1352 SECONDS 6.43703405999986
+ROW_PIVOTS SECONDS 10.32737420200283
+RECONSTRUCTION_FAILURES 1 CACHED CacheInfo(hits=18, misses=68, maxsize=None, currsize=68) SECONDS 10.328988096000103
+Traceback (most recent call last):
+  File "/workspace/as4/work/explore647_rational_rowspace_certificate.py", line 38, in <module>
+    if fail:raise RuntimeError('Need more primes; no rational certificate adopted')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Need more primes; no rational certificate adopted

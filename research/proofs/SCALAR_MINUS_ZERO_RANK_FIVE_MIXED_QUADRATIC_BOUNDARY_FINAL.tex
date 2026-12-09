@@ -1,0 +1,72 @@
+\subsection{二固有値混合型の自己対合零の二表の完結}
+\begin{theorem}\label{thm:minus-zero-rank-five-mixed-quadratic-boundary-final}
+命題\ref{prop:minus-zero-rank-five-mixed-quadratic-boundary}の二表
+$Q=p^2+y^2+\epsilon q^2$、$\epsilon=0,1$ で $u=0$ とする。
+同命題の正規形のうち
+\[
+ kt\ne0,\qquad h^2+i^2=1,\qquad \epsilon k^2+t^2=1,\qquad i+t\ne0
+\]
+となる全ての係数が四次元 Koszul AS 正則代数を与える。
+この表示と同命題の同型判定で二表の自己対合零の全対象を分類できる。
+自己同型群は次数倍率で、単冪元は恒等元のみである。
+\end{theorem}
+\begin{proof}
+必要性と同型の主張は同命題による。平方根 $I^2=-1$ を固定する。
+$h=(w-w^{-1})/(2I)$, $i=(w+w^{-1})/2$ と取れる。$w=i+Ih$ は常に非零である。
+$\epsilon=0$ なら符号と補固有線の倍率で $t=k=1$ としてよく、$w+1\ne0$ が残る。
+$\epsilon=1$ では $z=t+Ik$ により $t=(z+z^{-1})/2$, $k=(z-z^{-1})/(2I)$ と書け、
+\[
+ wz(z^2-1)(z^2+1)(w+z)(wz+1)\ne0
+\]
+がパラメータ域を尽くす。
+
+元の巡回四次形式の六つの二次縮約を列とする $C$ を用いる。以下のベクトルは
+$(x,y,p,q)$ の双対基底での成分であり、記号を簡単にするため同じ文字を使う。
+$X=y+Ip$, $Y=y-Ip$, $b=\epsilon p+q$, $b'=-\epsilon p+q$ と置く。
+$E=\langle X,Y\rangle$, $F=\langle b,p\rangle$ とし、
+$E'=\langle Y,w_1\rangle$, $F'=\langle b,w_2\rangle$ を次表で定める。
+\[
+\begin{array}{c|c|c|c}
+ \epsilon&w_1&w_2&\theta\\\hline
+ 0 &(I,-I,0,1)&(1,1,0,0)&1\\
+ 1 &(-(z^2+1)/(z^2-1),2z/(z^2-1),0,1)&(I(z-I)/(z+I),1,0,0)&-I(z^2-1)/(z^2+1)
+\end{array}
+\]
+$L=w+I$, $M=w-I$ と置く。$ED_1$ を消す関係テンソル $T_E$ は行 $(x,q)$、
+列 $(x,y)$ のみに支持され、$FD_1$ を消す $T_F$ は行 $(x,y)$、列 $(x,q)$ のみに支持される。
+それぞれのブロックを次で取れる。
+\[
+ \begin{pmatrix}\theta M&I\theta L\\ IL&-M\end{pmatrix},\qquad
+ \begin{pmatrix}-\theta L&-IM\\ -I\theta M&L\end{pmatrix}.
+\]
+その行列式は $4Iw\theta,-4Iw\theta$ であり、両方とも単元である。
+所属は関数体で $C$ の列により検査し、階数六一定により全点に延びる。
+$T_E$ の左核は $E$、右核は $F$、$T_F$ では逆になる。
+$E\cap F=\langle p\rangle$ なので、左一文字縮約の核は $kp$ に含まれる。
+$C$ の $pp$ 行は第六形式の Gram 行 $(0,k,0,0,t,0)$ であり零でないから、
+一文字縮約は単射である。巡回性により右でも同様で、縮約から作る Frobenius 代数 $D$ の
+次元列は $1,4,6,4,1$ となる。
+
+六列に対し $X^2=Y^2=bb'=b'b=0$ となる。付属検証で四点 $X,Y,b,b'$ の
+左右積の階数三、四平面 $E,F,E',F'$ の右積の階数五、および
+\[
+ Y E'\subset XD_1,\qquad w_1 F\subset YD_1,\qquad
+ p F'\subset bD_1,\qquad w_2 E\subset bD_1
+\]
+を確認する。階数の上界と包含に必要な拡大行列の小行列式は関数体で恒等的に消える。
+下界には各点の三次小行列式と各平面の五次小行列式を指定した。
+$E,F$ については二つがそれぞれ $w-I,w+I$ のみを非単元既約因子として持つ。
+$\epsilon=1$ の $X,Y$ の左右積も同じ二因子を使う。他の階数下界は各一つの単元小行列式による。
+従って閉係数を除かず全ての包含と階数を得る。
+
+ここでは $E,F$ が一本の線で交わるので、定理\ref{thm:minus-zero-rank-five-complement-three-koszul}
+の証明における超平面のステップを明示する。
+$B=E,F$ とし $v\notin B$ とすると、$T_B$ の左核が $B$ に等しいので
+$(B+kv)D_1=D_2$。$(BD:v)_1=\ker(v^{\mathsf T}T_B)$ は
+$T_B$ の右核を含む超平面、つまり他方の平面を含む超平面である。
+$BD_2=D_3$ は指定した点の左右階数三と平面の次元二から同定理と同じく従い、
+$(BD:v)$ の次数二以上は全体である。この超平面は他方の平面を真に含むので、
+その一次部でコロンを生成する。点と四平面のコロンも上の包含・階数から同定理の
+次数別次元比較で等式に昇格する。よって同じ右イデアル族が Koszul filtration を与え、
+二次双対の元の代数は Hilbert 級数 $(1-t)^{-4}$ の四次元 Koszul AS 正則代数となる。
+\end{proof}

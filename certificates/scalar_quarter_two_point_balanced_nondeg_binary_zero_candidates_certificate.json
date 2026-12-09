@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "scope": "ENTIREfixedprojection U=<ab,ad,bd-a\u00b2,cd,d\u00b2-ac,b\u00b2+c\u00b2>. Allrank6cycliccandidates formONEgradedquadratic-algebraclass; Thiscandidate-onlyverifierdoesnotassertAS;seethecompanioncompleteverifier.",
+  "classification": "Exactly12normalizedrank6cyclictopcandidates,onefullprojectionnormalizerorbit; fullgradedAutofrepresentativequadratic algebra=Gm. NoASexistenceclaim.",
+  "witness": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_span_witness.json.gz",
+  "witness_sha256": "f3239e152c1d58357ecc604a53ed5d8d538917f1aed2d4dd473e5c13c3a94194",
+  "original_QQ_quadratic_identity_count": 66,
+  "CAS_SS_integer_multiplier": 4,
+  "necessary_strict_QQ": [
+    {
+      "case": "v11_unit_and_linears_QQ",
+      "singular_version": "4.4.1",
+      "script_sha256": "603388ee438d46d2b492918eaafff42cbecf31e8ae4a366dd0a0ec67b21ccd8f",
+      "script": "certificates/scalar_quarter_two_point_balanced_nondeg_binary_zero_candidates/v11_unit_and_linears_QQ.sing"
+    },
+    {
+      "case": "v11_one_twelve_candidates_QQ",
+      "singular_version": "4.4.1",
+      "script_sha256": "413ef290e3da183e69faac97ffc19234f27934400a99a1e78c8dfa780180edd7",
+      "script": "certificates/scalar_quarter_two_point_balanced_nondeg_binary_zero_candidates/v11_one_twelve_candidates_QQ.sing"
+    }
+  ],
+  "twelve_candidates": "k\u00b2=-5,omega\u00b3=1,f=+-sqrt7*(3+4k)/178,g=3*(-17+7k)/178;v=(-6f,omega*(29+9k)/89,-12omega*f,omega\u00b2*(91-27k)/89,(-20+3k)/89,-2omega\u00b2*f,-omega\u00b2*g,f,omega*g,-2omega*f,-6omega\u00b2*f,1).",
+  "representative_values": [
+    "-3*sqrt(7)*(3 + 4*sqrt(5)*I)/89",
+    "29/89 + 9*sqrt(5)*I/89",
+    "-6*sqrt(7)*(3 + 4*sqrt(5)*I)/89",
+    "91/89 - 27*sqrt(5)*I/89",
+    "-20/89 + 3*sqrt(5)*I/89",
+    "-sqrt(7)*(3 + 4*sqrt(5)*I)/89",
+    "51/178 - 21*sqrt(5)*I/178",
+    "sqrt(7)*(3 + 4*sqrt(5)*I)/178",
+    "-51/178 + 21*sqrt(5)*I/178",
+    "-sqrt(7)*(3 + 4*sqrt(5)*I)/89",
+    "-3*sqrt(7)*(3 + 4*sqrt(5)*I)/89",
+    "1"
+  ],
+  "original_dual_H": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0
+  ],
+  "outer_rank": 4,
+  "middle_rank": 6,
+  "full_orbit_argument": "Theeffectivefullprojectionnormalizerhas12elementsmodscalars:diag(1,r^-1,r\u00b2,r),r6=1,andJ. racts(f,omega,k)->(r\u00b3f,r\u00b2omega,k),transitivelyon6sign/rootchoices;Jflipsthekbranch. All12existbytheexactseedandframecovariance. Stabilizeronlyscalars. E4isone-dimensionalsooriginaltopisrecoverablefromquadraticrelations,evenwithoutKoszul.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Regularityisprovedbythecompanionbinary_zero_completeverifier,notbycandidateclassification.",
+    "GeneraladditionalQofB2n,otheruniformtypes/rankdrops/generalbase/globalclassificationandauditsOPEN."
+  ]
+}

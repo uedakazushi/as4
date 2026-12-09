@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7592_restrict_degree6_by_two_further_QQ_points.py", line 8, in <module>
+    D=json.load(open(f'work/7570_lazy230_rawdegree6_p{P}.json'));current=json.load(open('work/7554_exact_lazy230_domain_block_manifest.json'));words=D['word_rows'];monos=D['monomials'];nv=D['variables'];d=D['nullity'];nm=len(monos);assert len(words)==230 and nm==28 and nv==6440 and d==22 and D['exact_lazy_expression_sha256']==current['expression_sha256']and words==current['expression']['retained_word_rows']
+                                                                                                                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

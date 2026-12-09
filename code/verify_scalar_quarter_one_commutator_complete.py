@@ -1,0 +1,10 @@
+"""Dependency and disjoint-geometric-strata assembly for the c1 scalar quarter classification."""
+import json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];SLUG='scalar_quarter_one_commutator_complete'
+deps=['scalar_quarter_one_commutator_height','scalar_quarter_positive_dimensional_base_complete','scalar_quarter_four_independent_points_complete','scalar_quarter_plane_four_points_complete','scalar_quarter_three_point_full_transverse_flag_excluded','scalar_quarter_two_point_complete','scalar_quarter_one_point_complete']
+for name in deps:assert json.loads((ROOT/'certificates'/f'{name}_certificate.json').read_text())['status']=='PASS'
+strata=[{'dimension':1,'support_count':None,'classification':'All positive-dimensional families in their complete theorem.'},{'dimension':0,'support_count':5,'families':['T_theta']},{'dimension':0,'support_count':4,'families':['J0','J1','C_u','P_exc','A_v, v!=2']},{'dimension':0,'support_count':3,'families':['Q0','Q1']},{'dimension':0,'support_count':2,'families':['O2_PQ, PQ!=1','O1_h, h!=0','O0']},{'dimension':0,'support_count':1,'families':[]}]
+assert len({(r['dimension'],r['support_count'])for r in strata})==len(strata)
+report={'status':'PASS','claim_status':'proof_written; independent audit pending; novelty unsearched','scope':'Scalar Nakayama +/-i,real commutator dimension1,all target AS4 algebras.','conclusion':'Every positive-dimensional and every finite base scheme is classified; the one-commutator stratum is complete with parameter identifications and automorphism groups inherited from the cited complete theorems.','strata':strata,'dependencies':deps,'limitations':['This assembly verifies exact dependency statuses and the disjoint geometric indexing; it does not replace the manuscript proofs.','Zero-commutator scalar-quarter stratum,global integration,independent audit and novelty remain incomplete.']}
+(ROOT/'certificates'/f'{SLUG}_certificate.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');print('PASS: complete one-commutator scalar-quarter classification assembled with explicit scope')

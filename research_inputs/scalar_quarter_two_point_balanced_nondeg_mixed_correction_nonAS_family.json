@@ -1,0 +1,29 @@
+{
+  "scope": "Literal rational rank6 formIII family, not ambientcandidateclassification",
+  "v": [
+    "(3*q**2+1)/(2*q**2)",
+    "(-q**2-2*q+1)/(2*q)",
+    "-1",
+    "1/q",
+    "(-3*q**2+2*q-1)/(4*q)",
+    "2-q",
+    "(q**2+1)**2/(4*q)",
+    "(-q**2+2*q+1)/2",
+    "(-3*q**2+2*q-1)/(2*q)",
+    "(q**2+1)/2",
+    "1",
+    "0"
+  ],
+  "P": "-(q-1)**4*(q+1)/(2*q**2)",
+  "expected_generic_H": [
+    1,
+    4,
+    10,
+    20,
+    35,
+    56,
+    88
+  ],
+  "dependency": "certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json",
+  "dependency_sha256": "e50c4caf45eda362da8394dee8eec81a8885cba622cb2499807ec62ce27c1f7c"
+}

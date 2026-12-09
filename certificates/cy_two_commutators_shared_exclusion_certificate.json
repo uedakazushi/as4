@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "scope": "All shared-Segre symmetric-projection candidates excluded, without domain assumptions.",
+  "unipotent_action": [
+    "-p*q**2*x12 + 3*p*q*v*x11 + 2*p*q*x9 + 3*p*v*x5/2 + p*x3 - q**2*x10 - q*u*x11 + 3*q*v*x8/2 - q*x4/2 + 3*q*x6/2 - u*x5/2 + v*x2 + x0",
+    "p**2*q*x12 - p**2*x9 + 3*p*q*w*x11 + 2*p*q*x10 - p*u*x11 + 3*p*w*x5/2 + 3*p*x4/2 - p*x6/2 + 3*q*w*x8/2 + q*x7 - u*x8/2 + w*x2 + x1",
+    "3*p*q*x11 + 3*p*x5/2 + 3*q*x8/2 + x2",
+    "-q**2*x12 + 2*q*v*x11 + 2*q*x9 + v*x5 + x3",
+    "p*q*x12 - p*x9 + 2*q*w*x11 + q*x10 - u*x11 + w*x5 + x4",
+    "2*q*x11 + x5",
+    "-p*q*x12 + 2*p*v*x11 + p*x9 - q*x10 - u*x11 + v*x8 + x6",
+    "p**2*x12 + 2*p*w*x11 + 2*p*x10 + w*x8 + x7",
+    "2*p*x11 + x8",
+    "-q*x12 + v*x11 + x9",
+    "p*x12 + w*x11 + x10",
+    "x11",
+    "x12",
+    "g"
+  ],
+  "x11_nonzero": {
+    "normal_form": {
+      "x0": "0",
+      "x1": "0",
+      "x2": "0",
+      "x3": "0",
+      "x4": "1/2",
+      "x5": "0",
+      "x6": "0",
+      "x7": "0",
+      "x8": "0",
+      "x9": "0",
+      "x10": "0",
+      "x11": "1",
+      "x12": "0",
+      "g": "1/2"
+    },
+    "actual_relation_cycle": [
+      "a*b",
+      "b*c",
+      "c*a"
+    ],
+    "obstruction": "nonzero diagonal Tor in arbitrarily high homological degrees"
+  },
+  "x11_zero_gamma_nonzero": "rank-two Schur condition impossible; complete zero/nonzero split of x5,x8",
+  "x11_gamma_zero": {
+    "x5_or_x8_zero": "free two-generator quotient, exponential lower bound",
+    "x5_x8_nonzero": "rank-two minors force x9=x10=x12=0; actual a^2 relation"
+  },
+  "limitations": [
+    "The five Veronese-extension candidates remain to be treated.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

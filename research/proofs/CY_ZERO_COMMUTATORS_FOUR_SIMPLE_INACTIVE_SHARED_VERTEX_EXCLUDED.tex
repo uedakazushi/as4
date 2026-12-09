@@ -1,0 +1,161 @@
+\clearpage
+\section{共有係数を出さない頂点が残る支持の排除}
+\label{sec:cy-zero-commutators-four-simple-inactive-shared-vertex-excluded}
+共有係数を、重み$t_i/t_j$を持つ有向辺$i\longrightarrow j$として表示する。
+対応は
+\[
+\begin{array}{c|ccc}
+ a&x_4:a\to b&x_3:a\to c&x_1:a\to d\\
+ b&x_{13}:b\to a&x_{10}:b\to c&x_6:b\to d\\
+ c&x_{18}:c\to a&x_{16}:c\to b&x_7:c\to d\\
+ d&x_{19}:d\to a&x_{17}:d\to b&x_{12}:d\to c
+\end{array}\tag{IV1}
+\]
+である。零でない辺だけを数える。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-inactive-shared-vertex-excluded}
+四単純基点型の全残余方程式$D=0$について、共有係数が少なくとも一つ非零で、
+各頂点の出次数が$0$または$3$であると仮定する。
+このとき全ての頂点の出次数は$3$である。
+従って、出次数$1$の既分類chartと出次数$2$の前節までの候補分類を除くと、
+残る共有係数の支持は十二本全て非零のものだけである。
+この結論は全ての$\lambda\ne0,-1$を含み、正則性を仮定せずに$D$の全解について成立する。
+\end{theorem}
+
+\begin{proof}
+置換は(IV1)の辺を同じ頂点置換で移し、係数には$\lambda,\lambda+1$の単元倍を掛ける。
+全24置換について、$A,B,C+gJ$の全ブロックとこの辺の対応を正確に確認する。
+出次数$3$の頂点を$a$へ移し、対角変換
+$\operatorname{diag}(1,x_4,x_3,x_1)$で
+\[
+ x_1=x_3=x_4=1
+ \tag{IV2}
+\]
+とできる。ここで$x_0,x_2,x_5$は自由パラメータであり、さらに$0$や$1$へ規格化しない。
+出次数$3$の頂点を活性頂点と呼ぶ。
+置換により、活性頂点が一つ、二つ、三つの場合を、それぞれ$a$、$a,b$、$a,b,c$にできる。
+
+一つの場合、他の九つの共有係数を零とした全$D$を単元係数で消去すると、
+残余に$(\lambda+1)/8$と$-\lambda/8$があり矛盾する。
+二つの場合は$x_6,x_{10},x_{13}$が非零で、他の二頂点から出る六係数は零である。
+全$D$の単元消去後に、
+\[
+ r=-x_{10}x_9+x_{13}x_6,\qquad
+ x_9r=0,\qquad r(x_{10}r+x_{13}^2)=0
+ \tag{IV3}
+\]
+が残る。$r\ne0$なら$x_9=0$、次いで$x_{13}^2=0$となるので、$r=0$でなければならない。
+$x_9=x_{13}x_6/x_{10}$を全$D$へ戻して消去すると、再び同じ二つの非零定数が残り矛盾する。
+
+以下では活性頂点が$a,b,c$で、$x_{12}=x_{17}=x_{19}=0$とする。
+\[
+ A_0=(\lambda+1)(x_0-1)x_{15}-x_6+x_8
+ \tag{IV4}
+\]
+と置く。全残余式は、非零と分かっている係数による単元倍を除いて
+\[
+ x_8A_0=0,\qquad (x_8-x_{15})A_0=0,\qquad
+ (x_8-x_{11})x_{16}A_0=0
+ \tag{IV5}
+\]
+を含む。$A_0\ne0$では$x_8=x_{15}=x_{11}=0$となり、全$D$の消去に$-1/4$が残る。
+従って$A_0=0$である。
+この式で$x_8$を解いた全残余式には
+\[
+ (x_0+x_2-2)F=0,\qquad
+ F=\lambda(\lambda+1)x_{15}+(\lambda+1)x_{11}x_2-\lambda x_7
+ \tag{IV6}
+\]
+がある。$F=0$では$x_7$を解いて全$D$を消去すると$(\lambda+1)/8$が残る。
+従って$x_2=2-x_0$だけを調べればよい。
+
+この枝の単元消去に、次の可逆な座標変換を施す。
+\[
+\begin{gathered}
+ p=x_0,\quad v=x_{10}\ne0,\quad
+ x_{15}=v(\alpha-1)/\lambda,\quad x_{11}=v\beta,\\
+ x_7=\frac{(\lambda+1)v}{\lambda}\{\alpha+(1-p)\beta\},\qquad
+ x_9=\frac{v^2(\lambda+1)^2}{\lambda^2}\tau.
+\end{gathered}\tag{IV7}
+\]
+逆変換は$\alpha=1+\lambda x_{15}/v$、$\beta=x_{11}/v$、
+$\tau=\lambda^2x_9/(v^2(\lambda+1)^2)$である。
+全係数の復元は特に
+\[
+\begin{gathered}
+ x_5=x_{14}=x_{20}=0,\quad x_{13}=v^2(\lambda+1)^2/\lambda^2,\\
+ x_6=\frac{v(\lambda+1)}\lambda U,\quad
+ x_{16}=\frac v\lambda(\alpha-\beta),\qquad
+ U=\alpha p-p+1,\quad W=\alpha+(1-p)\beta
+\end{gathered}\tag{IV8}
+\]
+を与える。従って$U,W,\alpha-\beta$は非零である。
+
+残余の七式のうち五式は$v$の単元単項式を除くと$\tau$の一次式であり、
+残る二式は$V=v^2$の一次式である。
+後者の$V$に関する終結式を$-16\lambda^3U$で割ると、さらに$\tau$の一次式を得る。
+この六つの式から$\tau$を消去する。
+$F_0=\alpha-\lambda\beta-1$、$d=\alpha-\beta$とし、
+\[
+\begin{aligned}
+ P&=\lambda^2(\lambda+1)d^2+\lambda\{\alpha(\lambda+2)-\beta\lambda\}+1,\\
+ Q&=\lambda^2(\lambda+1)d^2+\lambda^2d(\alpha+\beta)+\lambda d+\lambda+1,\\
+ H&=\{\alpha\lambda(\lambda+2)-\beta\lambda^2\}^2
+       +\alpha(-\lambda^3+3\lambda)+\beta(\lambda^3+\lambda)+1,\\
+ L&=\alpha\lambda(4\lambda+5)-\beta\lambda(2\lambda+1)+2\lambda^2+4\lambda+3,\\
+ H_1&=\lambda d-1,\qquad H_2=\lambda(\lambda+2)d+2\lambda+1
+\end{aligned}\tag{IV9}
+\]
+と置く。終結式の五つは、それぞれ$F_0P,F_0Q,F_0H,F_0L,F_0H_1H_2$の単元倍である。
+ここで割った因子は$\lambda,\lambda+1,U,d$だけであり、$F_0$はまだ割っていない。
+
+$F_0=0$では$\alpha=\lambda\beta+1$を代入する。
+六つの一次式のうち$\tau$を含まなくなる四式は、単元倍を除いて
+\[
+\begin{aligned}
+ E_0={}&\beta^2\lambda^3p+\beta\lambda^2p+2\beta\lambda p-\beta\lambda+1,\\
+ E_1={}&(\beta\lambda+1)\{\beta^2\lambda(\lambda-1)^2p
+ +\beta\lambda^2p+\beta\lambda^2-2\beta\lambda-\beta p+\beta+\lambda+1\},\\
+ E_2={}&-\beta^2\lambda^3+2\beta^2\lambda^2p-\beta^2\lambda^2-\beta^2\lambda p
+ -2\beta\lambda^2+2\beta\lambda p-\beta\lambda+\beta p-2\beta-\lambda,\\
+ E_3={}&(\beta\lambda+1)\{\beta\lambda(\lambda-1)^2p-5\lambda-1\}
+\end{aligned}\tag{IV10}
+\]
+である。これらを
+\[
+ \lambda(\lambda+1)(\beta\lambda p+1)
+ \{\beta(\lambda-1)+1\}\{\beta(\lambda+1-p)+1\}
+ \tag{IV11}
+\]
+で飽和したイデアルは単位イデアルである。
+(IV11)の後ろ三因子はそれぞれ$U,d,W$なので、許容する点を失っていない。
+
+$F_0\ne0$では$P=Q=H=L=0$かつ$H_1H_2=0$となる。
+$\lambda(\lambda+1)dF_0$で飽和した全Groebner基底の比較により、二枝は正確に
+\[
+\begin{array}{c|l}
+ H_1=0&\alpha=-(\lambda+1)/\lambda,\quad\beta=-(\lambda+2)/\lambda,\\
+ H_2=0&\lambda^2+\lambda+1=0,\quad
+ \alpha=(\lambda+1)/2,\quad\beta=(1-\lambda)/2
+\end{array}\tag{IV12}
+\]
+となる。飽和を用いるため、係数が消える$\lambda$を一般点の除算で捨てていない。
+最初の枝では、元の七式のうち二式の差が$(\lambda+1)/8$であり矛盾する。
+第二の枝では、$\lambda^2+\lambda+1=0$で全残余式を還元し、
+$v$の単元単項式のみを除いた五式を用いる。
+これらと$\lambda^2+\lambda+1$のイデアルを
+$\lambda(\lambda+1)((\lambda-1)p+2)$で飽和すると単位イデアルになる。
+最後の因子は$2U$であり、非零条件そのものである。
+
+具体的には、最初の一次式から
+$\tau=2\lambda p+4(1-\lambda)/3$となり、別の式から
+\[
+ (\lambda+2)\left(p-\frac{2(\lambda+2)}3\right)
+ \left(p-\frac{2(2\lambda+1)}3\right)=0
+ \tag{IV13}
+\]
+を得る。前者の根では$U=0$、後者の根では別の残余が$-2v^2$であり、どちらも不可能である。
+以上で活性頂点三つの場合も全て排除された。
+\end{proof}
+
+残る十二辺では、可逆な主ブロックを持つ場合を 定理\ref{thm:cy-zero-commutators-four-simple-full-shared-invertible-reduction} で扱う。

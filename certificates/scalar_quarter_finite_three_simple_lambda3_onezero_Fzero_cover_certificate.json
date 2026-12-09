@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "scope": "Fzeroonezeroell!=+-1finitewholecandidatecanonicaltriangularnecessitywithallthreequadraticexceptioncoversandinfinityfourpointcover;growthandcornerregularityseparate.",
+  "all_sources_reconstructed_from_primitive_model": true,
+  "parameter_denominators_units_checked": true,
+  "finite_base": "ell\u00b2-1!=0",
+  "finite_generic_extra_factors": "(ell\u00b2+1)(ell\u00b2+4ell+1)(3ell\u00b2+4ell+3)",
+  "cases": [
+    {
+      "case": "finite_global_triangular",
+      "singular_version": "4.4.1",
+      "script_sha256": "b16bbbd3ac457a5ec6101f91e62ca470ba8afb9a16d67a046b21904358dea961",
+      "script": "certificates/finite_three_simple_lambda3_onezero_Fzero_cover/finite_global_triangular.sing"
+    },
+    {
+      "case": "finite_I_unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "d0998c5453485cd512fe781d2fa57d25bc7d65501ff504ac4d73e40d4bebd894",
+      "script": "certificates/finite_three_simple_lambda3_onezero_Fzero_cover/finite_I_unit.sing"
+    },
+    {
+      "case": "finite_zero_four_points",
+      "singular_version": "4.4.1",
+      "script_sha256": "815265f98514f9da8ee22398f62c710f7a719fc0172b9f1f8cea2512c5eccd90",
+      "script": "certificates/finite_three_simple_lambda3_onezero_Fzero_cover/finite_zero_four_points.sing"
+    },
+    {
+      "case": "finite_disc_eight_points",
+      "singular_version": "4.4.1",
+      "script_sha256": "6bed110a596df1c4defb558ca8c82f11da71fe8291db58a2c822dd4ff0bf14e2",
+      "script": "certificates/finite_three_simple_lambda3_onezero_Fzero_cover/finite_disc_eight_points.sing"
+    },
+    {
+      "case": "infinity_four_points",
+      "singular_version": "4.4.1",
+      "script_sha256": "9b6b6fd7750a2c7095fcb2be4aee2c9da9a4a29ca6ff8a37e5eeeea2c2fb1b22",
+      "script": "certificates/finite_three_simple_lambda3_onezero_Fzero_cover/infinity_four_points.sing"
+    }
+  ],
+  "exceptional_targets": {
+    "zero": [
+      "v11 + 2",
+      "v12 + 2",
+      "ell + 8*v14 + 2",
+      "4*v13**2 + 1",
+      "4*v10 - v13*(ell - 1)",
+      "-v13*(3*ell + 7) + 2*v8",
+      "-v13*(ell + 2) + v9",
+      "-16*v13*(ell + 2) + 3*z"
+    ],
+    "disc": [
+      "v11 + 2",
+      "v12 + 2",
+      "72*ell*v14 + 80*v14**2 + 48*v14 - 45",
+      "4*v13**2 - 1",
+      "12*ell*v13*v14 + 27*ell*v13 + 24*v10 - 4*v13*v14 + 33*v13",
+      "9*ell*v13 - 4*v13*v14 + 6*v13 + 6*v9",
+      "12*ell*v13*v14 + 45*ell*v13 + 20*v13*v14 + 21*v13 + 12*v8",
+      "36*ell*v13 + 80*v13*v14 + 24*v13 + 15*z"
+    ],
+    "infinity": [
+      "v14",
+      "v11 + 2",
+      "v12 + 2",
+      "-2*v10 + v9",
+      "v10 + v5",
+      "3*v13 + z*(8*z**2 + 35)",
+      "4*v10 + z*(8*z**2 + 33)",
+      "64*z**4 + 272*z**2 + 1"
+    ]
+  },
+  "limitations": [
+    "Exactgrowthofthesemodelsandwholeonezerointegrationremainseparate.",
+    "Independent audit pending;novelty unsearched;globalclassificationincomplete;finite-three30/31."
+  ],
+  "elapsed_seconds": 10.997777835000306
+}

@@ -1,0 +1,38 @@
+G3_SMITH_START
+   ? matrix size not compatible(40x40, 44x24) in *
+   ? error occurred in or before /workspace/as4-cas/root/usr/share/singular/LIB/jacobson.lib::diagonal_with_trafo line 457: `    list RUECK=TrafoRM;`
+   ? leaving /workspace/as4-cas/root/usr/share/singular/LIB/jacobson.lib::diagonal_with_trafo (443)
+   skipping text from `;` error at token `)`
+   ? leaving /workspace/as4-cas/root/usr/share/singular/LIB/jacobson.lib::smith (213)
+CHECK
+   ? `def` * `matrix` failed
+   ? expected `poly` * `matrix`
+   ? expected `number` * `matrix`
+   ? expected `int` * `matrix`
+   ? expected `matrix` * `matrix`
+   ? expected `bigint` * `matrix`
+   ? error occurred in or before work/564_g3_smith.sing line 9: `print("CHECK");print(S[1]*M*S[3]-S[2]);`
+DIAGONAL 1
+   ? [(`def`,`int`,`int`) failed
+   ? expected [(`string`,`int`,`int`)
+   ? expected [(`intmat`,`int`,`int`)
+   ? expected [(`bigintmat`,`int`,`int`)
+   ? expected [(`intmat`,`int`,`intvec`)
+   ? expected [(`bigintmat`,`int`,`intvec`)
+   ? expected [(`intmat`,`intvec`,`int`)
+   ? expected [(`bigintmat`,`intvec`,`int`)
+   ? expected [(`matrix`,`int`,`int`)
+   ? expected [(`smatrix`,`int`,`int`)
+   ? expected [(`matrix`,`int`,`intvec`)
+   ? expected [(`matrix`,`intvec`,`int`)
+   ? error occurred in or before work/564_g3_smith.sing line 10: `print("DIAGONAL "+string(k));print(string(S[2][k,k]));`
+   ? wrong type declaration. type 'help string;'
+   ? wrong range[1] in list _(0)
+   ? error occurred in or before work/564_g3_smith.sing line 11: `write("work/564_g3_U.txt",string(S[1]));`
+   ? wrong type declaration. type 'help string;'
+   ? wrong range[2] in list _(0)
+   ? error occurred in or before work/564_g3_smith.sing line 12: `write("work/564_g3_D.txt",string(S[2]));`
+   ? wrong type declaration. type 'help string;'
+   ? wrong range[3] in list _(0)
+   ? error occurred in or before work/564_g3_smith.sing line 13: `write("work/564_g3_V.txt",string(S[3]));`
+   ? wrong type declaration. type 'help string;'

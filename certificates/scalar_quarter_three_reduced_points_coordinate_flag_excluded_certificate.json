@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i c1, base scheme exactly three reduced points b,c,d in a=0, and U intersect aV=<ac,ad>.",
+  "conclusion": "This reduced coordinate-flag stratum is empty.",
+  "coverage": "All six graph coefficients reduce to U=(ac,ad,bc+t a^2+u ab,bd+a^2+w ab,cd+ab); Delta=tw-u nonzero, Delta=0 t nonzero, and two t=0 boundary representatives are covered.",
+  "identity_count": 2,
+  "kernel_dimensions": [
+    4,
+    5,
+    5,
+    5
+  ],
+  "limitations": [
+    "Nonreduced three-point coordinate flags and the other two square-free flags remain unresolved here.",
+    "Independent audit, novelty search, and the global classification remain pending."
+  ]
+}

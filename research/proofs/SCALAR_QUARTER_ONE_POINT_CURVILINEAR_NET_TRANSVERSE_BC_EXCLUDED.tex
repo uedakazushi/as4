@@ -1,0 +1,102 @@
+\clearpage
+\section{曲線状平面ネットの横断旗 $\langle ab,ac\rangle$}
+\begin{theorem}\label{thm:scalar-quarter-one-point-curvilinear-net-transverse-bc-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、
+対称射影の基点集合が有限一点で、平面制限が $\langle c^2,cd,bc+d^2\rangle$ の場合、
+$U\cap aV=\langle ab,ac\rangle$ の全グラフは目標の AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+全グラフの最後の式の $yad$ 項は $d\mapsto d-ya/2$ によって消せる。
+これに伴い他の三係数は $t\mapsto t-uy/2,v\mapsto v-wy/2,x\mapsto x-y^2/4$ となる。
+従って五係数の空間
+\[
+ B(t,u,v,w,x)=\langle ab,ac,c^2+ta^2+uad,cd+va^2+wad,bc+d^2+xa^2\rangle
+                                                               \tag{Q1CB-1}
+\]
+を扱えばよい。
+$h=u(X^2-Z)-2Xw$ として
+\[
+ c\mapsto c,\quad d\mapsto d+Xc-ha/2,\quad b\mapsto b+Zc
+\]
+を施すと、五係数は
+\[
+ \left(t-\frac{uh}{2},\ u,\ v-Xt-\frac{(w-Xu)h}{2},\ w-Xu,
+ x-2Xv+(X^2-Z)t-\frac{h^2}{4}\right)                          \tag{Q1CB-2}
+\]
+に移る。関係基底変換の行列式は一である。
+対角変換 $a\mapsto\alpha a,c\mapsto Cc,d\mapsto Dd,b\mapsto D^2b/C$ の重みは
+\[
+ (t,u,v,w,x)\mapsto\left(\frac{\alpha^2t}{C^2},
+ \frac{\alpha Du}{C^2},\frac{\alpha^2v}{CD},
+ \frac{\alpha w}{C},\frac{\alpha^2x}{D^2}\right).             \tag{Q1CB-3}
+\]
+
+$u\ne0$ では $X=w/u,Z=-(w^2+2t)/u^2$ とおくと
+\[
+ (t,u,v,w,x)\mapsto
+ \left(0,u,v-\frac{wt}{u},0,
+ x-\frac{2wv}{u}+\frac{2w^2t+t^2}{u^2}\right).               \tag{Q1CB-4}
+\]
+第三成分が非零なら独立な重みで $u=v=1$ にでき、第五成分を自由係数として残す。
+第三成分が零なら一点支持のため第五成分が非零であり、$u=x=1$ にできる。
+実際 $a\ne0$ では $b=c=0$ となり、残る基点方程式は
+\[
+ ud+t=0,\qquad wd+v=0,\qquad d^2+x=0                       \tag{Q1CB-5}
+\]
+である。ここでは $a=1$ とした。
+
+$u=0$ のとき変換式は
+\[
+ (t,0,v+X(w^2-t),w,x-2Xv+X^2(t-w^2)-Zt).                    \tag{Q1CB-6}
+\]
+$t\ne0,w^2\ne t$ なら $X$ で $v$ を、続いて $Z$ で $x$ を消す。
+$w\ne0$ では $w=1$ とし $t=\kappa\ne0,1$ を残す。
+$w=0$ では $t=1$ とする。
+$t=w^2\ne0$ では $v$ は $X$ で変わらず、$Z$ で $x$ を消した後に $w=1,v=0,1$ とできる。
+$t=0,w\ne0$ なら $X=-v/w^2$ で $v$ を消すと $x$ は $x+v^2/w^2$ になる。
+(Q1CB-5) よりその値は非零なので $w=x=1$ にできる。
+$t=w=0,v\ne0$ なら $X=x/(2v)$ で $x$ を消し、$v=1$ にできる。
+$t=w=v=0$ では $d^2+x$ の根が平面外の基点を与えるため、仮定に反する。
+以上から八模型で全てが覆われる。
+\[
+\begin{array}{c|ccccc|r|l|l}
+ &t&u&v&w&x&n&\det N_0&\det M_0\\\hline
+ G_\rho&0&1&1&0&\rho&4&81&-18\mathrm i\\
+ H&0&1&0&0&1&4&4&-8\mathrm i\\
+ J_\kappa&\kappa&0&0&1&0&4&6(\kappa-1)^2&-12\mathrm i\kappa^3(\kappa-1)^2\\
+ K&1&0&0&0&0&4&4&-8\mathrm i\\
+ L_0&1&0&0&1&0&4&6&-48\mathrm i\\
+ L_1&1&0&1&1&0&4&12&-48\\
+ M&0&0&0&1&1&5&1&4\mathrm i\\
+ N&0&0&1&0&0&5&3&12
+\end{array}                                                     \tag{Q1CB-7}
+\]
+ここで $\rho$ は任意、$\kappa\ne0,1$ である。
+$t=w^2$ の全グラフは $L_0,L_1$ で別に処理したので、境界の係数は捨てていない。
+表には完全トップテンソル核の次元と二つの独立性小行列式を記した。
+$M$ は $\tau^{-1}+\mathrm i$ の制約行列である。
+
+$M,N$ は完全核上で六成分 $H$ が恒等的に零である。
+残る六模型では、恒等的に零でない各成分について $H_j^2\in I$ が成立する。
+ここで $I$ は位相変換後の交代行列の $8\times8$ Pfaffian 全体のイデアルである。
+非零成分の添字は
+\[
+\begin{array}{c|l}
+G_\rho,J_\kappa,L_1&1,2,3,4,5,6\\
+H,K&1,2,3\\
+L_0&1,3,4,5,6
+\end{array}                                                     \tag{Q1CB-8}
+\]
+で、計二十九本の包含に対して明示的多項式恒等式を保存した。
+連続族の恒等式は係数を変数とする多項式環上で成立し、
+$G_\rho$ の全係数と $J_\kappa$ の全許容係数に一様に適用できる。
+必要条件 $I=0,H\ne0$ に矛盾し、八模型全てが排除される。
+\end{proof}
+
+検証器は八完全核、二十九恒等式、全座標変換、各係数分岐と重みの独立性、
+および平面外基点の方程式を再計算する。
+\par\noindent\texttt{code/verify\_scalar\_quarter\_one\_point\_}
+\newline\texttt{curvilinear\_net\_transverse\_bc\_excluded.py}
+\par
+この曲線状ネットでは最後の横断旗 $\langle ab,ad\rangle$ が残る。
+独立監査、新規性の調査、他の一点支持層と全体分類も未了である。

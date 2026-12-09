@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "scope": "All symmetric quadratic central elements when rank(T)=4; dimension2 in column rank3 and dimension3 in column rank2. Generic full degree-two center has dimension2.",
+  "universal_cubic_quotient_dimension": 40,
+  "universal_reversal_minus_dimension": 12,
+  "F_basis": "For colquad(a²,2ab,b²), [q,c],[q,d]; for(c²,2cd,d²), -[q,a],-[q,b], interleaved by column quadric.",
+  "Delta_commutator_coordinates": [
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-1",
+      "0"
+    ],
+    [
+      "1/2",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "-1/2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1/2",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-1/2"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "center_formula": "z in J=Sym²(row) tensor Sym²(column) is central iff im Z(z) subset im T; take the quotient by U. No symmetric central element has a nonzero determinant component.",
+  "reversal_minus_A3": "(k6/im T) tensor k2, dimension2*(6-rank T)",
+  "examples": [
+    {
+      "name": "generic_witness",
+      "parameters": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9,
+        -10,
+        11,
+        -12,
+        13,
+        -14,
+        15
+      ],
+      "catalecticant_rank": 4,
+      "prolongation_equation_rank": 4,
+      "symmetric_center_dimension": 2,
+      "full_center_operator_shape": [
+        80,
+        10
+      ],
+      "full_center_operator_rank": 8
+    },
+    {
+      "name": "nonkoszul94",
+      "parameters": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "catalecticant_rank": 4,
+      "prolongation_equation_rank": 4,
+      "symmetric_center_dimension": 2,
+      "full_center_operator_shape": [
+        80,
+        10
+      ],
+      "full_center_operator_rank": 8,
+      "center_basis": [
+        "c²",
+        "ba+bc+da+dc"
+      ],
+      "linear_syzygy": "-c²*(b+d)+(ba+bc+da+dc)*(a+2b+c+2d)=0",
+      "central_product_rank": 7,
+      "central_quotient_degree3": 13
+    }
+  ],
+  "limitations": [
+    "The full center is asserted to be two-dimensional only generically; additional reversal-odd centers at special points are not classified.",
+    "A two-dimensional central space need not be a regular sequence;94 has an explicit linear syzygy.",
+    "Independent audit and novelty search pending."
+  ]
+}

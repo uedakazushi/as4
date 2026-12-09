@@ -1,0 +1,138 @@
+{
+  "status": "EXACT_CENTRAL_BC_ALL_UNIPOTENT_LIFTS",
+  "pinned_dependencies": {
+    "research/proofs/SCALAR_LARGE_COMMUTATORS.tex": "3c3a88f190d0ca6ad47e75c7372bb11087b7810731fe2e187a406d54925f1be7",
+    "research/proofs/UNIPOTENT_UNTWIST.tex": "10c530abad4c83dc1bb7efcf50ac6cba129aa30ef14f20c2fad1a62cec97cde5"
+  },
+  "base_top": "alternating0123 -0101 +1010; flattening ranks4,6,4",
+  "seven_normal_form_rows": [
+    {
+      "case": "I_zero",
+      "U": "Matrix([[1, 0], [0, 1]])",
+      "C": "Matrix([[0, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        0,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 9,
+        "linear_constraint_rank": 1,
+        "nonzero_minor": "-1",
+        "all_parameter_denominators_supported_at_d0": true
+      },
+      "component_order": 2
+    },
+    {
+      "case": "I_isotropic_rank1",
+      "U": "Matrix([[1, 0], [0, 1]])",
+      "C": "Matrix([[1, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        1,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 7,
+        "linear_constraint_rank": 3,
+        "nonzero_minor": "-1",
+        "all_parameter_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "case": "I_nonisotropic_rank1",
+      "U": "Matrix([[1, 0], [0, 1]])",
+      "C": "Matrix([[1, 0], [1, 0]])",
+      "nilpotent_power_ranks": [
+        1,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 6,
+        "linear_constraint_rank": 4,
+        "nonzero_minor": "1",
+        "all_parameter_denominators_supported_at_d0": true
+      },
+      "component_order": 2
+    },
+    {
+      "case": "I_invertible",
+      "U": "Matrix([[1, 0], [0, 1]])",
+      "C": "Matrix([[1, 0], [0, d]])",
+      "nilpotent_power_ranks": [
+        2,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 6,
+        "linear_constraint_rank": 4,
+        "nonzero_minor": "d**2",
+        "all_parameter_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "case": "J_zero",
+      "U": "Matrix([[1, 1], [0, 1]])",
+      "C": "Matrix([[0, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        1,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 5,
+        "linear_constraint_rank": 5,
+        "nonzero_minor": "-1",
+        "all_parameter_denominators_supported_at_d0": true
+      },
+      "component_order": 2
+    },
+    {
+      "case": "J_isotropic",
+      "U": "Matrix([[1, 1], [0, 1]])",
+      "C": "Matrix([[1, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        2,
+        1,
+        0
+      ],
+      "centralizer": {
+        "dimension": 4,
+        "linear_constraint_rank": 6,
+        "nonzero_minor": "-1",
+        "all_parameter_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "case": "J_nonisotropic",
+      "U": "Matrix([[1, 1], [0, 1]])",
+      "C": "Matrix([[1, 0], [d, 0]])",
+      "nilpotent_power_ranks": [
+        2,
+        1,
+        0
+      ],
+      "centralizer": {
+        "dimension": 4,
+        "linear_constraint_rank": 6,
+        "nonzero_minor": "d**2",
+        "all_parameter_denominators_supported_at_d0": true
+      },
+      "component_order": 2
+    }
+  ],
+  "all_symbolic_centralizer_charts_checked": 13,
+  "invertible_C_parameter": "nonzero d modulo sign",
+  "J_nonisotropic_parameter": "nonzero d, no identification",
+  "explicit_sign_conjugator": "Matrix([[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 0, d], [0, 0, -1/d, 0]])",
+  "nonautomorphism_centralizer_control": "REJECTED",
+  "limits": [
+    "The written proof establishes orbit exhaustivity and all centralizer components.",
+    "The b^2 base and other nonquantum bases remain separate obligations."
+  ]
+}

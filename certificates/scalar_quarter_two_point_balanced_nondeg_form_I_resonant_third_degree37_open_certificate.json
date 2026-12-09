@@ -1,0 +1,41 @@
+{
+  "status": "PASS_RESONANT_THIRD_ELLIPTIC_DEGREE37_ALL_CLOSED_AS_OPEN",
+  "input_sha256": "39effaed1c4334b0e0670d05d1a6b0b581e8bc35779ac53d47def50214c2b7d3",
+  "scope": "The pinned original third resonant elliptic component, all closed u outside D37=D40/((u-1)(u²-198u+1)), all r/Nakayama/geometric branch choices. Only sufficient AS open; remaining37 roots/infinity/third full isomorphism/exhaustion/fullAS4 open.",
+  "fresh_source_n7_transfer_and_complement_graph": {
+    "status": "PASS_THIRD_D37_OPEN_BY_N7_AND_COMPLEMENT_GRAPH",
+    "degree37_squarefree": true,
+    "degree37_factor_count": 11,
+    "source_points_q_original_P_and_h_denominators_regular_units_on_three_removed_values": true,
+    "exact_projection_transfer_checks_mod_z3_equals1": 192,
+    "n7_transfer_graphs": [
+      "u=1, h=z,z³=1",
+      "u=delta³=99-70r, h=delta*z,z³=1"
+    ],
+    "complement_graph": "r=(u-99)/70,u²-198u+1=0",
+    "full16_i_Y_eta_T_positive_radicand_units": 3,
+    "full16_positive_rank_units": 2,
+    "other51_rank_norms_already_units_by_exact_parent_norms": true,
+    "all_closed_D37_nonzero_Koszul_AS_both_r_both_Nak_all_branches": true,
+    "remaining37_roots_infinity_third_full_isomorphism_candidate_exhaustion_fullAS4": false,
+    "proof_uses_pinned_n7_all_candidate_AS_theorem_and_parent_constant_rank_extension": true,
+    "seconds": 8.25159714099982
+  },
+  "all_closed_D37_nonzero_Koszul_AS": true,
+  "all_r_Nakayama_signs_and_geometric_branches": true,
+  "D37_squarefree_degree": 37,
+  "D37_factor_count": 11,
+  "remaining37_roots_and_infinite_parameter_classified": false,
+  "third_full_closed_isomorphism_and_original_candidate_exhaustion": false,
+  "full_AS4_classification": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "The 37 remaining excluded values and infinity are not classified.",
+    "The n7 transfer uses the pinned all-candidate AS theorem for the first-I diagonal stratum.",
+    "Complementary graph covers retain all16 i,Y,eta,T conjugates and use only positive finite unit evidence.",
+    "Third full closed isomorphism, original candidate exhaustion, fullAS4 classification, independent audit and novelty remain open."
+  ],
+  "seconds": 8.378490547999945
+}

@@ -1,0 +1,80 @@
+\section{二奇関係の三成分割線の排除と反対角割線の全三次元族}
+\label{sec:direct347-sparse-secants}
+
+\begin{lemma}\label{lem:direct347-coupled-quotient}
+$k\langle x,z,w\rangle/(zz,zw,wz,ww,xz-\lambda wx)$ は $\lambda\ne0$ で指数成長する。全語の逆順を取っても同じである。
+\end{lemma}
+\begin{proof}
+$x>w>z$ の次数辞書順で $xz\mapsto\lambda wx$、$VV\mapsto0$ ($V=kz+kw$) および $wxw\mapsto0$ とする。
+最後の規則は $xzw$ の二簡約の差から従う。$xz$ の末尾に $z$ または $w$ が続く重複では両経路が零となり、
+残りの重複は両側に零規則を持つ。従って $wx^2,wx^3$ の全連接が相異なる正規単項式である。
+\end{proof}
+
+\begin{theorem}\label{thm:direct347-sparse-secants}
+定理\ref{thm:direct345-mixed-rank-two-pencils}の割線で $H$ の四成分のうち一つだけが零なら真正例はない。
+$H$ が反対角なら全通常同型類は
+\[
+      (C,D,E)\in\mathbb A^2\times\mathbb G_m,\qquad (C,D,E)\sim(-C,-D,-E)
+\]
+で、各点はAS正則である。$P=x^2+C(xy+yx)+y^2$ と置いた六関係は
+\[
+ xy-yx,\quad 2P+z^2+w^2,\quad z^2-w^2,\quad
+ xy+yx+D(z^2+w^2)+E(zw+wz),\quad xz+wx,\quad yw+zy.                 \tag{SS1}
+\]
+全自己同型群は $\mathbb G_m\times\mu_2^2$、単冪は自明である。
+\end{theorem}
+
+\begin{proof}
+割線の基底は $E_0=(xz,yw), E'_0=(xw,yz)$ であった。$H=(a,b;c,d)$ と並べると $G$ は
+$(xx,zw),(yx,zz),(xy,ww),(yy,wz)$ の位置に順に $-a,-b,-c,-d$ を持つ。
+係数が三つのとき $G$ は階数三である。純 $U$ 行列 $F$ の階数が三なら $\operatorname{im}G\subset\operatorname{im}F$ が必要になる。
+このとき欠けた唯一の座標共変ベクトルが $F$ を零にしなければならないが、階数三形 (RP2) は全ての列に元の非零な $\pm1$ 成分を持つ。
+階数二なら $F=J\odot P_0$ で、$\operatorname{im}F\subset\operatorname{im}G$ が必要である。従って $J=xy-yx$ の片側が欠ける非対角零では不可能である。
+
+同時交換で対角零は $a=0$、非対角零は $b=0$ としてよい。
+$a=0$ では対角倍率で $H=(0,1;-1,1)$ とできる。$F$ が可逆なら $F_V=G^{\mathsf T}F^{-1}G$ の巡回式に $2A^2,2AB-1$ があり不可能である。
+$F$ が階数二なら $\operatorname{im}F\subset\operatorname{im}G$ から偶関係の $U^2$ 射影には $x^2$ がない。
+$y$ と $V^2$ を消すと二奇関係の一方が零となり、残りは $xz+wx$ となるので補題\ref{lem:direct347-coupled-quotient}が適用される。
+$b=0$ の場合は既に $F$ が可逆であり、$\operatorname{im}F_V\subset\operatorname{im}G^{\mathsf T}$ で $z^2$ 成分がない。
+$w$ と $U^2$ を消せば混合関係は $xz-dzy$ のみとなり、同じ補題による。
+
+\paragraph{反対角の純階数}
+$H=(0,1;-1,0)$ と規格化する。$F$ が可逆なら巡回式は $2AB=1$、残る $U$ の対角比で $A=1,B=1/2$ と取れる。
+元六関係の次数四挿入行列は $\mathbb Q(c)$ 上で階数 $218$ であり、付属検証器が $288\times256$ の行列を正確に消去する。
+従って全特殊化で四次商次元は少なくとも $38$ となる。$F$ が階数三なら $\operatorname{im}G=\langle xy,yx\rangle$ の直交内に
+$\ker F$ が必要であるが、$F(xx)^*,F(yy)^*$ は $yy,xx$ の非零成分により独立である。
+
+$F=J\odot P_0$ が階数二で $P_0=A x^2+C(xy+yx)+B y^2$ とする。$A=0$ なら $y$ と $V^2$ を消した商に $xz+wx$ だけが残り、
+$B=0$ なら $x$ と $V^2$ を消して $yw+zy$ だけが残る。ゆえに $AB\ne0$。$H$ の規格化を保存する二対角比で $A=B=1$ とできる。
+$S=(z^2+w^2)/2,T=(w^2-z^2)/2,L=xy+yx$ として $G=J\otimes S+L\otimes T$ である。
+偶テンソルで $J\odot(P+S)$ の階数二対を分離すると、残余の交差は $L\otimes T$、残余全階数は二であり、$F_V=T\odot D_0$ と書ける。
+二文字の巡回四次の同時転置不変性から $D_0$ は対称で、行列式二次形式で $T$ と直交するため
+$D_0=D(z^2+w^2)+E(zw+wz)$ である。よって偶像と奇像は (SS1) の六関係に一致する。
+$E=0$ のとき次数三挿入の $\mathbb Q(C,D)$ 上の階数は $42$ であり、全特殊値で三次商次元は少なくとも $22$ である。
+
+\paragraph{全点の十分性}
+$E\ne0$ では、二次双対を $B_0$ と書く。ここで $E$ は係数である。
+付属検証器は (SS1) と元の符号巡回トップから $B_{0,2}$ の積表を作る。次数三を
+$B_{0,2}\otimes B_{0,1}$ の二次関係挿入による商で計算する。四次は $B_{0,3}\otimes B_{0,1}$ に $B_{0,2}$ から同じ挿入を行う。
+この際、三次の基底は元トップの末尾一文字との対合で取る。得る二行列の階数下界はそれぞれ $20,15$ で、検証器は
+$\mathbb Q[C,D,E,E^{-1}]$ の単元である $E$ の単項式だけをピボットに用いて証明する。
+元トップの四一次収縮とトップ自体が反対の下界を与えるため、双対次元は順に $4,1$ である。五次は非退化トップの両端からの挿入像の交差が零なので消える。
+元トップの階数から $B_0$ はFrobeniusである。
+
+右イデアル $I_M$ をビット集合 $M$ の座標文字で生成する。次の各組 $(M,P,i,K)$ は
+$I_M=I_P+e_iB_0,\ (I_P:e_i)=I_K$ を与える。文字番号は $x,y,z,w=0,1,2,3$ である。
+\[
+ (1,0,0,8),\ (2,0,1,4),\ (4,0,2,1),\ (8,0,3,2),\quad
+ (9,8,0,12),\ (12,8,2,9),\ (14,12,1,14),\ (15,14,0,15).
+\]
+包含は全ての $e_i e_j$ ($j\in K$) の二次積の所属である。各イデアルの一次・二次は積表を用い、三次はFrobenius対合により左からの一次零化の余次元で求められる。
+検証器はこれらの次元にも単元ピボットを用い、全 $n$ で
+$\dim(B_0/I_K)_n=\dim(I_M/I_P)_{n+1}$ を照合する。これで包含は等号となる。
+定理\ref{thm:direct339-separated-mixed-full-planes}の短完全列による帰納と同様にKoszulフィルトレーションが得られ、原代数は全点で所要のAS正則となる。
+
+\paragraph{全群}
+二Segre点を保つ作用は $U$ で $\operatorname{diag}(a,b)$、$V$ で $eI$ である。
+$A=B=1$ から $a/e,b/e=\pm1$ であり、三係数の全てに同じ $ab/e^2$ が掛かる。二Segre点の同時交換もこの対角作用と
+$(x,y,z,w)\mapsto(y,x,w,z)$ の積で尽きる。後者は真の対合である。
+$E\ne0$ なので一対象の対角固定は全体倍率と片側平面符号の積だけで、両対合が可換である。
+\end{proof}

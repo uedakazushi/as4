@@ -1,0 +1,29 @@
+ALL256_W_GAUSSIAN_TWO_PARAMETER_READY 0.32623338000121294
+UNIFORM_APOLAR_B2_READY 0.40402966900001047
+UNIFORM_ALL_DEGREES_APOLAR_COORDINATES_READY 0.4221772660021088
+GENERIC_POINT_QUADRATIC_READY False 1.8577113029969041
+GENERIC_SIX_POINTS_FOUR_CYCLE_EXACT 3.062692441002582
+Traceback (most recent call last):
+  File "/workspace/as4/work/5578_debug_surface.py", line 94, in <module>
+    if all(rank([[v.v[e]for v in row]for row in spaces[smaller]]+[[v.v[e]for v in candidate]])==len(rows)for e in range(Bp.n)):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/5578_debug_surface.py", line 94, in <genexpr>
+    if all(rank([[v.v[e]for v in row]for row in spaces[smaller]]+[[v.v[e]for v in candidate]])==len(rows)for e in range(Bp.n)):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/5578_debug_surface.py", line 42, in rank
+    a[j],a[s]=a[s],a[j];iv=1/a[j][c];a[j]=[v*iv for v in a[j]]
+                           ~^~~~~~~~
+  File "flint/flint_base/flint_base.pyx", line 137, in flint.flint_base.flint_base.flint_scalar.__rtruediv__
+ZeroDivisionError
+Traceback (most recent call last):
+  File "/workspace/as4/work/5578_debug_surface.py", line 94, in <module>
+    if all(rank([[v.v[e]for v in row]for row in spaces[smaller]]+[[v.v[e]for v in candidate]])==len(rows)for e in range(Bp.n)):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/5578_debug_surface.py", line 94, in <genexpr>
+    if all(rank([[v.v[e]for v in row]for row in spaces[smaller]]+[[v.v[e]for v in candidate]])==len(rows)for e in range(Bp.n)):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/5578_debug_surface.py", line 42, in rank
+    a[j],a[s]=a[s],a[j];iv=1/a[j][c];a[j]=[v*iv for v in a[j]]
+                           ~^~~~~~~~
+  File "flint/flint_base/flint_base.pyx", line 137, in flint.flint_base.flint_base.flint_scalar.__rtruediv__
+ZeroDivisionError

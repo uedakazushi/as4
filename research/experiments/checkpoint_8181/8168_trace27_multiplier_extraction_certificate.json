@@ -1,0 +1,29 @@
+{
+  "status": "PASS_G27_MULTIPLIER_EXTRACTION_INDEPENDENT_ORIGINAL_SOURCE_ROWS_FOR_ONE_TWO_THREE_DONORS",
+  "cases": [
+    {
+      "donors": 1,
+      "all_actual_source_multipliers_equal_independent_full_original_input_row_divided_by_constructed_known_unit": true,
+      "records": 4
+    },
+    {
+      "donors": 2,
+      "all_actual_source_multipliers_equal_independent_full_original_input_row_divided_by_constructed_known_unit": true,
+      "records": 4
+    },
+    {
+      "donors": 3,
+      "all_actual_source_multipliers_equal_independent_full_original_input_row_divided_by_constructed_known_unit": true,
+      "records": 4
+    }
+  ],
+  "independent_actual_multiplier_checks": 12,
+  "actual_G6_trace_raw_sha256": "ed154a96aeda544a34ff98e80b598e00f719c1aa96975907bff108b2d47b8cb3",
+  "actual_E_candidates_independent_R_scalar_checks": 3,
+  "actual_E_candidates_not_applied": true,
+  "entire_affected_source_NN_upper_bound": 113274,
+  "current_all_NN": 15261570,
+  "max_fractional_NN_saving": "113274/15261570",
+  "RAW_saving_not_inferred_from_NN": true,
+  "decision": "Keep current matrix unchanged: even whole affected sources becoming zero saves under one percent of NN; prioritize verified next unit."
+}

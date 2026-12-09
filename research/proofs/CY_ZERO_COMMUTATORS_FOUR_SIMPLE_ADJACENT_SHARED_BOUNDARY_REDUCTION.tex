@@ -1,0 +1,201 @@
+\clearpage
+\section{隣接共有係数の残る境界と一般点の正則性}
+\label{sec:cy-zero-commutators-four-simple-adjacent-shared-boundary-reduction}
+本節は全パラメータでの正則性を主張するものではない。
+全候補の被覆と通常同型を求め、正則性については有理関数体上の一般点と明示した特殊点を扱う。
+\[
+ x_0=x_1=x_4=1,\quad x_3=0,\quad x_2=q+1,\quad x_5=q^{-1},\quad q\ne0
+ \tag{AB1}
+\]
+が、前節までに残った行列式零境界である。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-adjacent-shared-boundary-reduction}
+(AB1)の全$D=0$解は、以下の$T^\eta_\lambda$と$S_\zeta$で尽くされる。
+$T$では$\eta=\pm1,\lambda\ne0,-1$とし、$q=\lambda+1$、$z=\eta iq/4$を置く。
+\[
+\begin{gathered}
+ g=q/8,\quad x_0=x_1=x_4=1,\quad x_3=0,\quad
+ x_2=\lambda+2,\quad x_5=q^{-1},\\
+ x_6=-x_8=\lambda z/2,\quad x_7=-z(q^2+1)/2,\\
+ x_{10}=-x_{12}=\frac{\eta i\lambda^2}{8q},\quad
+ x_{17}=-x_{15}=\frac{\eta i\lambda}{8q},\quad
+ x_{16}=\frac{\eta i(q^2+1)}{8q},\quad x_{11}=-\lambda x_{16},\\
+ x_{18}=\frac{\lambda^2(\lambda+2)}{64},\quad
+ x_{13}=-\frac{\lambda^2(q^2+1)}{64},\quad
+ x_{19}=\frac{\lambda^2(q^2+1)}{64q^2},\quad x_{14}=-\lambda x_{19},\\
+ x_9=-\frac{\lambda^5+4\lambda^4+9\lambda^3+14\lambda^2+12\lambda+4}{64},\quad
+ x_{20}=\frac{\lambda^3+6\lambda^2+8\lambda+4}{64q^2}.
+\end{gathered}\tag{AB2}
+\]
+$S$では$\zeta\ne0$、$u=(1-16\zeta^2)/(32\zeta)$とし、
+\[
+\begin{gathered}
+ \lambda=-2,\quad g=-1/8,\quad x_0=x_1=x_4=1,\quad x_2=x_3=0,\quad x_5=-1,\\
+ x_8=x_{15}=\zeta,\quad x_{10}=x_{11}=2\zeta,\quad x_{12}=-2\zeta,\\
+ x_6=x_7=x_{17}=u,\quad x_{16}=-u,\quad x_{18}=0,\\
+ x_{13}=-x_{19}=\zeta^2-1/16,\quad x_{14}=-4\zeta^2,\quad x_9=x_{20}=-u^2.
+\end{gathered}\tag{AB3}
+\]
+$S$の全値、および$T^\eta_{-2}$は対象ではない。
+$T^\eta_\lambda$は$\mathbb Q(i)(\lambda)$上でKoszulな四次元CY型AS正則代数であり、
+Hilbert級数$(1-t)^{-4}$を持つ。従って標数零の代数閉体で$\lambda$が超越的なら正則である。
+また$\lambda=-1\pm i$は正則で、既出の$J^\eta_h$、$h^2=1/32$と通常同型である。
+
+$\lambda,\lambda'\ne0,-1,-2$に対する全通常同型条件は
+\[
+ T^\eta_\lambda\simeq T^{\eta'}_{\lambda'}
+ \quad\Longleftrightarrow\quad
+ \eta'=\eta,\qquad
+ \lambda'\in\{\lambda,-\lambda/(\lambda+1)\}.
+ \tag{AB4}
+\]
+全てのこの値で次数付き自己同型群は$\mathbb G_m$である。
+$\lambda\notin\{0,-1,-2,-1\pm i\}$の$T$は既分類の共有係数部分の族から分離される。
+全代数的$\lambda$での正則性は後の定理\ref{thm:cy-zero-commutators-four-simple-adjacent-shared-all-regular}で解決する。全共有係数非零の候補被覆も後続節で扱う。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全残余式からの被覆}
+$u=x_6,c=x_8,b=x_{11},w=x_7$と置き、
+$\zeta=c+(u-w)/q$を導入する。
+$\lambda,\lambda+1,q$を単元とした全$D$の線型消去を行う。
+$\zeta=0$では残余に$-(\lambda+1)/8$があり矛盾する。
+$\zeta\ne0$では残余の単元係数の式から
+\[
+ b=\frac{\lambda c}{\lambda+1}+\frac{\lambda u}{q(\lambda+1)}
+ -\frac{\lambda(2\lambda+3)\zeta}{2(\lambda+1)^2}-\frac{\lambda}{32\zeta}
+ \tag{AB5}
+\]
+となる。これを全$D$へ戻して再び単元消去すると、残る変数は$q,u,c,\zeta$であり、
+残余に
+\[
+ \{q+(\lambda+1)^2\}\{16\zeta^2+(\lambda+1)^2\}=0
+ \tag{AB6}
+\]
+の単元倍がある。従って二枝を考えれば十分である。
+\[
+ c=\zeta\alpha,\qquad
+ u=\frac{q\zeta}{\lambda+1}(\tau-\alpha+1/2)
+ \tag{AB7}
+\]
+は、既に非零と分かった量だけを割る座標変換である。
+
+まず$\zeta=i(\lambda+1)/4$を考える。残余の三式はそれぞれ
+$(2\tau-1)F_1,(2\tau+1)F_4,(2\lambda-2\tau+1)F_6$の単元倍であり、
+$F_j$は$\alpha$の二次式である。
+三つの線型因子は$\lambda\ne0,-1$の下で異なる。
+$\tau=1/2,\lambda+1/2$では$\lambda(\lambda+1)q$による全残余の飽和イデアルが単位イデアルである。
+$\tau=-1/2$では同じ飽和イデアルが
+$(\alpha+\lambda/2,q-\lambda-1)$と一致する。
+三因子が全て非零の場合には
+\[
+ F_1-F_4=4(\alpha+\lambda)(\lambda+1)(4\alpha\lambda-2\lambda+2\tau+1).
+ \tag{AB8}
+\]
+従って$\alpha=-\lambda$または$\tau=\lambda-1/2-2\alpha\lambda$である。
+各枝で三因子も含めて飽和すると全残余イデアルは単位イデアルとなる。
+このように$\tau=-1/2,\alpha=-\lambda/2,q=\lambda+1$だけが残り、全係数の復元が(AB2)である。
+負符号は全式を$\mathbb Q(i)$の共役で移して得る。
+
+次に$q=-(\lambda+1)^2$とする。
+$\rho=16\zeta^2/(\lambda+1)^2$、$A_0=\rho\alpha,B_0=\rho\tau$と置くと$\rho\ne0$である。
+$\zeta^2=\rho(\lambda+1)^2/16$で全残余の分子・分母を還元する。
+分子は$\zeta$の一つの単項式と$\mathbb Q[\lambda,\rho,A_0,B_0]$の多項式との積なので、
+$\zeta$の単元因子だけを除くことができる。
+三線型因子は$2B_0+1,2B_0-1,2B_0+2\lambda+1$である。
+$B_0=-1/2,-\lambda-1/2$では全飽和イデアルは単位イデアルである。
+$B_0=1/2$では
+\[
+ (\lambda+2,(A_0-\rho)(\rho-1),A_0^2-2A_0-\rho^2+2\rho)
+ \tag{AB9}
+\]
+を$\lambda(\lambda+1)\rho$で飽和したものと一致する。
+体上の点では$A_0=\rho$となる。実際、$\rho\ne1$は第二式から、
+$\rho=1$は第三式$(A_0-1)^2=0$から従う。
+ここではイデアルが被約であるとは主張しない。
+
+三因子が非零の枝で、対応する二次の余因子を$F_1,F_4,F_6$とする。
+$e_1=F_1-\lambda F_4$、$e_2=(F_1-F_6)/\lambda$は$A_0$の一次以下の式であり、
+\[
+\begin{split}
+ \operatorname{Res}_{A_0}(e_1,e_2)
+ ={}&4\lambda(\lambda+1)(2B_0-2\lambda\rho-1)\\
+ &\cdot(2B_0+2\lambda\rho-1)
+ (6B_0-5\lambda\rho+\lambda-10\rho-1).
+\end{split}\tag{AB10}
+\]
+各線型因子を零と置き、全残余を$\lambda(\lambda+1)\rho$と三非零因子で飽和すると、
+いずれも単位イデアルとなる。従って(AB9)だけが残り、全係数を復元すると(AB3)を得る。
+逆に(AB2),(AB3)を全$D$へ代入すると零であることを確認する。
+これで必要条件の消去だけでなく、候補全体の被覆と十分性を得た。
+
+\paragraph{悪い族と正則な一般点}
+$\mathbb Q(\zeta)$上の$S$の四次次元は厳密に37である。
+全許容値で表示行列の分母は非零なので、特殊化で関係行列の階数は増えず、
+全ての$S_\zeta$で四次次元が37以上となる。
+$T^\eta_{-2}=S_{-\eta i/4}$を全係数で確認できるため、この値も除外される。
+
+$T^+_\lambda$の二次双対を$E$とする。
+$\mathbb Q(i)[\lambda]_{(\lambda+1-i)}$上で、直交関係と二次から五次までの商を単元pivotだけで計算する。
+結果は次数別に自由で、階数は$(1,4,6,4,1,0)$である。
+五次が零なので、それ以降も零であり、全次数で有限自由である。
+積の対合行列式は、採用した基底で
+\[
+\begin{gathered}
+ d_{13}=d_{31}=-\frac{\lambda^3(\lambda+1)}{512}
+ \{(1-2i)\lambda^3+(4-6i)\lambda^2+(4-8i)\lambda-4i\},\\
+ d_{22}=-i\lambda^2(\lambda+1)^4/32
+\end{gathered}\tag{AB11}
+\]
+であり、全てこの局所環の単元である。
+特殊ファイバー$\lambda=-1+i$には右イデアルのKoszul filtration
+\[
+ 0,a,b,c,d,ac,bc,bd,cd,bcd,abcd
+ \tag{AB12}
+\]
+がある。生成元の集合をビットマスクで表示した全colonの証明書は
+\[
+\begin{array}{c|rrrrrrrrrr}
+ I&1&2&4&8&5&6&10&12&14&15\\\hline
+ J&0&0&0&0&1&2&8&4&6&14\\
+ (J:v)&1&2&4&8&12&5&6&10&14&15\\
+ v&a&b&c&d&c&c&b&d&d&a
+\end{array}\tag{AB13}
+\]
+である。各一次包含と、全ての次数での次元等式を正確に確認する。
+補題\ref{lem:generic-koszul-flat-fiber}から$E\otimes\mathbb Q(i)(\lambda)$はKoszulであり、
+有限Frobenius性と合わせて双対$T^+_\lambda$の正則性を得る。
+負符号は共役による。この議論は有理関数体上の一般点についてのものであり、
+全代数的特殊値に共通する有限個の除外因子の存在を主張していない。
+
+\paragraph{通常同型と特殊点}
+$\lambda\ne0,-1,-2,-1\pm i$では共有係数の支持は十二本中十一であり、
+唯一零の辺は$a\longrightarrow c$である。
+対称関係空間の全安定化群がmonomial群であることから、同型の置換部分は$a,c$を固定し、
+恒等置換または$(bd)$に限られる。
+$x_0=x_1=x_4=1$が対角部分をスカラーを除いて一意に決める。
+恒等置換ではパラメータも符号も変わらず、$(bd)$では
+\[
+ P=\operatorname{diag}\left(1,-\frac1{\lambda+1},
+ -\frac1{(\lambda+1)^2},-\frac1{\lambda+1}\right)P_{(bd)},\qquad
+ (\lambda,\eta)\longmapsto\left(-\frac\lambda{\lambda+1},\eta\right).
+ \tag{AB14}
+\]
+全$A,B,C+gJ$ブロックを照合してこの作用を検証する。
+この対合の固定点は$0,-2$だけで、いずれも今の範囲にない。
+
+$\lambda=-1\pm i$では$x_7$も零になり、共有支持は七本である。
+$\lambda=-1-i$には列置換$(3,2,0,1)$、$\lambda=-1+i$には$(3,1,0,2)$を施す。
+置換後の$x_1,x_0,x_5$を$\beta,b_0,b_5$とし、
+$z_0^2=b_0b_5$を満たす非零$z_0$を取る。
+対角変換$\operatorname{diag}(1,z_0\beta/b_0,z_0,\beta)$により、
+全係数は$J^\eta_h$、$h^2=1/32$となる。
+$z_0^2$はそれぞれ$i/16,-i/16$である。
+既出の$J$の全同型定理により、特殊点でも符号は保存され、自己同型はスカラーだけである。
+二つの特殊点は(AB14)で交換されるため、(AB4)は全域で成り立つ。
+共有支持の本数により、特殊点と一般の十一支持の点は同型にならない。
+同じ理由で、十一支持の点は前節までの既分類族から分離される。
+通常の非次数付き同型の存在についてはBell--Zhangによる次数付き同型への帰着を用いる。
+\end{proof}
+
+ここで得た一般点の結論を全許容値に延ばす証明は 定理\ref{thm:cy-zero-commutators-four-simple-adjacent-shared-all-regular} にある。

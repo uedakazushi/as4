@@ -1,0 +1,79 @@
+\clearpage
+\section{一点混合軸ネットの一般方向平方旗の全排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-mixed-axis-net-generic-square-flags-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持、
+平面制限 $D_1=\langle c^2,d^2,b(c+d)\rangle$ とする。
+$k\ne0,1$ に対し、$U\cap aV=\langle a^2,a(c+kd)\rangle$ となる全持ち上げは目標 AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+全グラフを
+\[
+ \langle a^2,a(c+kd),c^2+uab+vad,d^2+wab+xad,b(c+d)+yab+zad\rangle
+\]
+と書く。$k\ne0,1$ なので
+$c\mapsto c+va/(2k),d\mapsto d-xa/2,b\mapsto b-za/(1-k)$ により
+\[
+ L(k,u,w,y)=\langle a^2,a(c+kd),c^2+uab,d^2+wab,b(c+d)+yab\rangle             \tag{Q1MG-1}
+\]
+に正規化できる。ただし最後の $y$ を $y+v/(2k)-x/2$ と置き直した。
+この基底変換の行列式は一である。
+対角変換 $(a,b,c,d)\mapsto(Aa,Bb,Cc,Cd)$ は
+$(u,w,y)\mapsto(ABu/C^2,ABw/C^2,Ay/C)$ と作用する。
+二つの重みは独立なので、全係数は次の六模型に尽くされる。
+\[
+ L(k,1,t,\epsilon),\quad L(k,0,1,\epsilon),\quad L(k,0,0,\epsilon),
+ \qquad \epsilon=0,1,\quad t\in\Bbbk.                          \tag{Q1MG-2}
+\]
+命題~\ref{prop:scalar-quarter-real-cyclic-D1-charts} により、$L(k,0,1,\epsilon)$ は全 $k\ne0,1$ で排除済みである。
+$L(k,1,t,1)$ も $t\ne1,kt\ne-1$ なら排除済みである。
+
+残る核を次の十一完全核で覆う。表の $H_j$ は位相変換後の六成分、$I$ は全 $8\times8$ Pfaffian のイデアルとする。
+「因子」は核と制約の二つの独立性小行列式の積に現れる非定数因子で、非零定数と正の冪を省いて記す。
+制約には元の複素行列または補題~\ref{lem:scalar-quarter-real-cyclic-constraints} の同値な有理行列を使う。
+\[
+\begin{array}{c|r|l|l}
+ \text{模型}&n&\text{因子}&\text{処理}\\\hline
+ L(k,1,t,0)&3&k(k-1)t(t-1)(kt+1)&H=0\\
+ L(k,0,0,0)&4&k(k-1)(k+1)&H_2^2,H_3^2,H_6^2\in I\\
+ L(k,0,0,1)&4&k(k-1)(k+1)&H_2^2,H_3^2,H_6^2\in I\\
+ L(-1,0,0,0)&5&1&H=0\\
+ L(-1,0,0,1)&5&1&H=0\\
+ L(k,1,0,0)&3&k(k-1)(k+1)&H=0\\
+ L(-1,1,0,0)&3&1&H=0\\
+ L(k,1,1,1)&4&k(k-1)(k+1)&m_jH_j^2\in I\ (j=1,\ldots,6)\\
+ L(-1,1,1,1)&5&1&H=0\\
+ \widetilde L(k,0)&3&k(k-1)(k+1)&H=0\\
+ \widetilde L(k,1)&3&k(k-1)(k+1)&H=0
+\end{array}                                                       \tag{Q1MG-3}
+\]
+最後の二行は
+\[
+ \widetilde L(k,\epsilon)=
+ \langle a^2,a(c+kd),c^2+ab,kd^2-ab,b(c+d)+\epsilon ab\rangle.       \tag{Q1MG-4}
+\]
+これは $L(k,1,-1/k,\epsilon)$ の第四基底を $k$ 倍した空間なので、$k\ne0$ では全候補を保つ。
+$L(k,1,1,1)$ の倍率は順に
+\[
+ (m_1,\ldots,m_6)=(8k,4k(k-1),4(k-1),8k,1,8).                \tag{Q1MG-5}
+\]
+従って表の全域で非零である。
+計十二本の包含には二次多項式係数による明示的恒等式を保存し、元の Pfaffian から全係数を厳密照合した。
+特に $L(k,0,0,1)$ では $k^2+1$ を分母とする暫定表示を使わず、倍率一の別表示を構成した。
+従って $k=\pm\mathrm i$ のような追加の例外値を捨てていない。
+表の八つの核で $H$ は恒等零、残る三つも $I=0$ なら $H=0$ となる。
+
+表に含まれない $L(k,1,1,0)$ は、平面 $c+d=0$ への制限が
+\[
+ \langle a^2,(k-1)ad,d^2+ab\rangle=\langle a^2,ad,d^2+ab\rangle
+\]
+となる。制限空間の基底変換の小行列式は $k-1\ne0$ であり、全空間として一致する。
+これは既排除の曲線状平面ネットである。
+$k=-1$ で二つの曲線 $t=1$ と $kt=-1$ が交わる場合、
+$\epsilon=0$ はこの平面変更、$\epsilon=1$ は表の $L(-1,1,1,1)$ の完全核で処理する。
+以上で六正規形の全係数と全境界が尽くされる。
+\end{proof}
+検証器は十一完全核、十二所属恒等式、二つの制約行列の同核性と、平面変更・非零倍の空間等号を再計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_mixed\_axis\_net\_}
+\newline\texttt{generic\_square\_flags\_excluded.py}
+\par
+$k=1$ の旗は別に扱う。平方なし旗、独立監査、新規性と全体分類も未完了である。

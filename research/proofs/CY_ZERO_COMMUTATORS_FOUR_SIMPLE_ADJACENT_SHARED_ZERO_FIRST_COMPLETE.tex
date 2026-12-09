@@ -1,0 +1,151 @@
+\clearpage
+\section{四単純基点型の隣接共有係数・第一対角零の全範囲}
+\label{sec:cy-zero-commutators-four-simple-adjacent-shared-zero-first-complete}
+前節の$x_2=0$という制限を取り除く。すなわち本節の範囲は
+\[
+ x_1=x_4=1,\qquad x_0=x_3=0,\qquad x_2,x_5\text{ は任意}
+ \tag{AF1}
+\]
+およびその全monomial軌道である。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-adjacent-shared-zero-first-complete}
+(AF1)の全AS正則対象は、前節の二つの類$L^\pm_\omega$と、
+定理\ref{thm:cy-zero-commutators-four-simple-imaginary-boundary-complete}の全族
+\[
+ J^\eta_h,\qquad \eta=\pm1,\quad h\ne0
+ \tag{AF2}
+\]
+で尽くされる。ここで$\omega$は固定した原始三乗根である。
+$J$同士の通常同型条件は$\eta'=\eta,h'^2=h^2$であり、二つの$L$は互いに、
+また全ての$J$と非同型である。
+これらは全てKoszulなCY型四次元AS正則代数で、Hilbert級数は$(1-z)^{-4}$である。
+次数付き自己同型群は、$L$では単位成分$\mathbb G_m^2$と三成分、
+$J$ではスカラー$\mathbb G_m$である。
+\end{theorem}
+
+\begin{proof}
+$x_2=0$は前節で処理した。
+残余対角変換$\operatorname{diag}(1,1,z,1)$は$x_2$を$zx_2$へ写すので、
+$x_2\ne0$では$x_2=1$に規格化できる。
+同時に$x_5$は$x_5/z$へ写るため、規格化後の$f=x_5$は自由なパラメータとして保つ。
+この$f$をさらに1へ規格化する自由度は使わない。
+
+\paragraph{単元による消去と$f=0$側}
+$x_0=x_3=0,x_1=x_2=x_4=1$を全$D=0$へ代入し、
+$\lambda,\lambda+1$だけを割る線型消去を行うと
+\[
+ b=x_{11},\quad f=x_5,\quad u=x_6,\quad w=x_7,\quad c=x_8,\quad r=x_9
+ \tag{AF3}
+\]
+が残る。残余式の一つは$f(u-c)=0$の単元倍である。
+
+まず$f=0$で、$w,r$を含まない式を考える。
+$u=0$側の$\lambda(\lambda+1)$による飽和イデアルは
+\[
+ 16b^2-\lambda^2,\qquad\{\lambda c-(\lambda+1)b\}^2
+\]
+を含む。従って体上の全点で
+$b=\sigma\lambda/4,c=\sigma(\lambda+1)/4$、$\sigma=\pm1$となる。
+全残余式を戻すと$r=0$で、$w$は自由となる。
+この両符号の全族の三次全語商の次元は$\mathbb Q(\lambda,w)$上で22である。
+元の全語関係行列の階数の特殊化により、全許容特殊値でも次元22以上となるため、
+目標値20を持つ対象は存在しない。
+
+$u\ne0$側では、$s u\lambda(\lambda+1)-1$で飽和した基底係数のイデアルは
+\[
+ \bigl(\lambda^2+\lambda+1,\ 2b-u,\ 2c-(\lambda+2)u,\
+ 12u^2-\lambda-1,\ s u\lambda(\lambda+1)-1\bigr)
+ \tag{AF4}
+\]
+と一致する。しかし全残余式を加えると、辞書式Groebner基底は$\{1\}$となる。
+従ってこの枝には解自体がない。以上により$f=0$側は全て除外される。
+
+\paragraph{$f\ne0$側の全分岐}
+最初の式から$c=u$となり、別の残余式は
+\[
+ fu\{(\lambda+1)^2b+\lambda^2u\}=0
+ \tag{AF5}
+\]
+の単元倍である。
+$u=0$側の全イデアルは、$f\lambda(\lambda+1)$で局所化すると
+\[
+ \bigl(16b^2-\lambda^2,\ \lambda w-(\lambda+1)b,\ f-1,\ r\bigr)
+ \tag{AF6}
+\]
+と一致する。従って両符号について
+$b=\sigma\lambda/4,w=\sigma(\lambda+1)/4,f=1,r=0$である。
+この全族の三次次元は$\mathbb Q(\lambda)$上で21となり、全特殊値も含めて除外される。
+
+残る$u\ne0$側では、(AF5)により$b=-\lambda^2u/(\lambda+1)^2$である。
+次の二つの線型式の係数は$f,u,\lambda,\lambda+1$の積の単元であり、
+順に
+\[
+ r=\frac{(\lambda+1)^2}{16f}-u^2+2uw,\qquad
+ w=u-\frac{(2\lambda+1)u}{f(\lambda+1)}
+ \tag{AF7}
+\]
+と解ける。その後の残余式には
+\[
+ 16(2\lambda+1)^2u^2-(\lambda+1)^4=0
+ \tag{AF8}
+\]
+が単元倍として含まれる。
+従って$2\lambda+1=0$は不可能であり、
+\[
+ u=\frac{\sigma(\lambda+1)^2}{4(2\lambda+1)},\qquad\sigma=\pm1
+ \tag{AF9}
+\]
+となる。これを代入した全残余イデアルは
+\[
+ (f-1)(2\lambda^2+2\lambda+1)=0
+ \tag{AF10}
+\]
+と同値である。厳密には$s f\lambda(\lambda+1)(2\lambda+1)-1$を加えた
+$\mathbb Q[s,f,\lambda]$の辞書式基底の一致を確認した。
+
+$f=1$の両符号の全族は、$\mathbb Q(\lambda)$上で四次次元37を持つ。
+ここで分母に現れるのは$\lambda,\lambda+1,2\lambda+1$だけである。
+従ってこれらの許容域の全特殊値でも四次次元は37以上であり、目標値35を超える。
+特に$f=1$と二次式の零点との交わりも除外済みである。
+
+以上により残存候補は正確に
+\[
+ \lambda=(-1+\varepsilon i)/2,\quad
+ u=\sigma/8,\quad c=u,\quad b=u,\qquad
+ \varepsilon,\sigma=\pm1,\quad f\ne0,1,
+ \tag{AF11}
+\]
+であり、$w,r$は式\textup{(AF7)}によって定まる。
+逆代入により全$D=0$を確認した。
+
+\paragraph{既出族への全パラメータ同定}
+$\varepsilon=-1$には列置換$(1,2,3,0)$、$\varepsilon=1$には$(2,1,3,0)$を施す。
+置換後の$\beta=x_1^\sigma,b_0=x_0^\sigma,b_5=x_5^\sigma$を用い、
+\[
+ T=\operatorname{diag}(1,z\beta/b_0,z,\beta),\qquad z^2=b_0b_5
+ \tag{AF12}
+\]
+で規格化する。
+$\beta,b_0,b_5$の分子・分母は$\mathbb Q(i)$の非零定数と$f,f-1$だけを因子に持つので、
+許容域のどの特殊値でもこの変換は可逆である。
+全混合行列を比較すると、変換後は$\lambda'=i,g'=i/8$であり、
+\[
+ \eta_J=-\varepsilon\sigma,\qquad
+ h_J^2=-\frac{\varepsilon i(f-1)}{32}
+ \tag{AF13}
+\]
+の$J^{\eta_J}_{h_J}$に一致する。
+行列の一致は$z^2-b_0b_5$を法として全係数で検証している。
+従って正則性は既出の$J$の正則性から従う。
+低次数Hilbert級数の一致を正則性の根拠にしてはいない。
+
+逆に任意の$h\ne0$を取る。
+$\varepsilon=1$に対し$f=1+32ih^2$とすれば、$h^2\ne i/32$で$f\ne0,1$となる。
+残る$h^2=i/32$は$\varepsilon=-1,f=2$で実現する。
+符号$\sigma$により$\eta_J$は自由に選べるので、全ての$J$が式\textup{(AF1)}の範囲に現れる。
+$x_2=0$側の結果を合わせると、これに二つの$L$だけが加わる。
+既出の全同型条件、共有支持による分離、自己同型群の計算から定理の全主張を得る。
+\end{proof}
+
+全消去、飽和基底、排除に使う全語商、および\textup{(AF12)}の変換は、対応する検証器と
+JSON証明書に保存した。反対側の $x_5=0$ の被覆は定理\ref{thm:cy-zero-commutators-four-simple-adjacent-shared-zero-fifth-complete}に示す。

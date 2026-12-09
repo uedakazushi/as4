@@ -1,0 +1,237 @@
+{
+  "status": "PASS",
+  "scope": "Two explicit scalar-quarter c0 AS4 Ore extensions of the three-generator exceptional T14/T15 algebras;full automorphism groups;not yet exhaustive for the six-weight triangle locus.",
+  "claim_status": "proof_written;independent audit pending;novelty unsearched",
+  "literature": "Iyudu-Shkarin,Potential algebras with few generators,Theorem1.7,T14/T15;primary table inspected 2026-10-28.",
+  "representatives": [
+    {
+      "label": "T14",
+      "Nakayama_base": [
+        [
+          "0",
+          "0",
+          "omega"
+        ],
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "sigma": [
+        [
+          "0",
+          "I",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "I"
+        ],
+        [
+          "-I*omega - I",
+          "0",
+          "0"
+        ]
+      ],
+      "aut_lifts": [
+        {
+          "permutation": [
+            0,
+            1,
+            2
+          ],
+          "diagonal": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "diagonal": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "diagonal": [
+            1,
+            1,
+            0
+          ]
+        }
+      ],
+      "top_repeated_weights": [
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "label": "T15",
+      "Nakayama_base": [
+        [
+          "0",
+          "0",
+          "-omega - 1"
+        ],
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "sigma": [
+        [
+          "0",
+          "I",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "I"
+        ],
+        [
+          "I*omega",
+          "0",
+          "0"
+        ]
+      ],
+      "aut_lifts": [
+        {
+          "permutation": [
+            0,
+            1,
+            2
+          ],
+          "diagonal": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "diagonal": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "diagonal": [
+            2,
+            2,
+            0
+          ]
+        }
+      ],
+      "top_repeated_weights": [
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "limitations": [
+    "Exhaustiveness of the triangle locus,higher supports,other base geometries and global classification remain open."
+  ]
+}

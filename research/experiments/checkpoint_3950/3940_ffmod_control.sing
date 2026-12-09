@@ -1,0 +1,13 @@
+LIB "ffmodstd.lib";
+ring r=(0,a,b,c),(u,v),dp;
+short=0;
+ideal I=u^2+a*v-b,u*v-c;
+ideal G=ffmodStd(I);
+attrib(G,"isSB",0);
+ideal H=std(G);
+ideal RR=reduce(I,H);
+if(size(RR)!=0){print("ERROR_FORWARD_INCLUSION");quit;}
+print("CONTROL_DIM="+string(dim(H)));
+print("CONTROL_LENGTH="+string(vdim(H)));
+print("CONTROL_DONE");
+quit;

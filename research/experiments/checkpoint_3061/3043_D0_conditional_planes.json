@@ -1,0 +1,22 @@
+{
+  "status": "CONDITIONAL_EXPERIMENT_ONLY_PLANES_ASSUMED_NOT_PROVED",
+  "source_count": 824,
+  "P_restricted": "1/64*v2^2*xi^6 - 1/64*v2*v5*xi^6 + 1/64*v2*v6*xi^6 + 1/64*v2*v10*xi^7 + 1/128*v2*xi^8 - 1/64*v5*v6*xi^6 - 1/256*v5*xi^8 + 1/64*v6*v10*xi^7 + 1/256*v6*xi^8 + 1/256*v10*xi^9 + 1/1024*xi^10",
+  "linear_substitution": [
+    "v0",
+    "v10 - xi^2 - 1/2*xi",
+    "v2",
+    "v5",
+    "v10 - 1/4*xi^2",
+    "v5",
+    "v6",
+    "v10 + 2*xi",
+    "-3/2*xi",
+    "-1/2*xi",
+    "v10",
+    "1",
+    "xi",
+    "eta"
+  ],
+  "input_bytes": 490006
+}

@@ -1,0 +1,35 @@
+\documentclass[10pt,a4paper]{ltjsarticle}
+\newcommand{\DocShort}{組版回帰試験}
+\input{common}
+\begin{document}
+\section{回帰試験}
+\let\ASFourOutsideParagraph\paragraph
+\paragraph{証明外の見出し。} 通常の節見出し。
+\begin{theorem}\label{thm:test}
+$1+1=2$.
+\end{theorem}
+\begin{proof}
+\paragraph{階数一の二次元核。}
+前定理と同じ $\widetilde G,L,R,A$ を各頂点 $i$ で使う。
+\[
+  N M=I.
+\]
+\paragraph{調べる頂点の選択。}
+$\det G=P_i$ とする。
+\paragraph*{星付き見出し。} 本文。
+\paragraph[短い見出し]{長い見出し。} 本文。
+\begin{enumerate}
+\item 項目一。
+\item 項目二。
+\end{enumerate}
+\paragraph{最後の見出し。}
+\begin{equation}\label{eq:test}
+1+1=2.\qedhere
+\end{equation}
+\end{proof}
+\ifx\paragraph\ASFourOutsideParagraph\else\errmessage{paragraph leaked outside proof}\fi
+\begin{proof}[別の証明]
+通常の文で始める。定理\ref{thm:test}と式\eqref{eq:test}。
+\end{proof}
+\paragraph{証明後の見出し。} 通常の節見出し。
+\end{document}

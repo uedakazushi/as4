@@ -1,0 +1,8 @@
+AXIS_SOURCE_ALL_SCHUR_Q_PASS 33.13
+AXIS_SOURCE_W_R_TAU_PASS 42.84
+AXIS_RATIONAL_FIELD_MAP_PASS 60.88
+Traceback (most recent call last):
+  File "/workspace/as4/work/1340_lambda3_direct_rational_family_replay.py", line 7, in <module>
+    for c,text in zip(row,expected):assert c==K.from_sympy(s.sympify(text,locals={'q':q,'s':z}))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

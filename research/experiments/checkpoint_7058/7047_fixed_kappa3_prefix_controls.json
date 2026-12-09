@@ -1,0 +1,37 @@
+{
+  "status": "PASS_FIXED_KAPPA3_SIX_UNIT_PREFIX_SERIAL_PARALLEL_BYTES_AND_TARGET_SCALES_KNOWN_FACTOR_REMOVAL_UNKNOWN_S_MINUS3_NOT_INVERTED_BAD_SECOND_VARIABLE_REJECTED",
+  "raw_sha256": "4d1a8d6bf8d009a3673df6b68f6c493861a2a00e394823f747cd1ea9c4e29486",
+  "actual_prefix_report": {
+    "status": "PASS_EXACT_EXPLICIT_KNOWN_CURVE_UNIT_PREFIX_ONLY_NOT_LINEAR_NECESSITY",
+    "initial_sources": 2,
+    "targets": 1,
+    "unit_pivots": 1,
+    "residual_sources": 1,
+    "residual_rows": 2,
+    "stop": "NO_MORE_UNIT_PIVOTS",
+    "unit_factors": [
+      "k",
+      "k-2",
+      "k-4",
+      "3*k-16",
+      "2*k-3",
+      "4*k+3"
+    ],
+    "target_unit_scales": [
+      {
+        "key": 6000,
+        "QQscalar": "1/2",
+        "factor_powers": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "seconds": 0.00241876
+  },
+  "negative_second_variable_message": "ERROR fixed kappa source must be univariate in ORIGINAL tau"
+}

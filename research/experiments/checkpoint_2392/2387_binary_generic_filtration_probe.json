@@ -1,0 +1,96 @@
+{
+  "scope": "FINITE FIELD DISCOVERY ONLY, no characteristiczero or closedregularity theorem",
+  "prime": 1000000181,
+  "four_cycle": [
+    [
+      1,
+      879363672,
+      570841859,
+      692581039
+    ],
+    [
+      1,
+      785217419,
+      74694630,
+      277563346
+    ],
+    [
+      1,
+      38985422,
+      239986435,
+      692581039
+    ],
+    [
+      1,
+      432804882,
+      280029551,
+      277563346
+    ]
+  ],
+  "nilpoints": [
+    [
+      0,
+      1,
+      13081274,
+      0
+    ],
+    [
+      0,
+      1,
+      432851821,
+      0
+    ]
+  ],
+  "filtration_pattern": {
+    "nil_swap": 0,
+    "cycle_shift": 0,
+    "points": [
+      [
+        0,
+        1,
+        13081274,
+        0
+      ],
+      [
+        0,
+        1,
+        432851821,
+        0
+      ],
+      [
+        1,
+        879363672,
+        570841859,
+        692581039
+      ],
+      [
+        1,
+        785217419,
+        74694630,
+        277563346
+      ],
+      [
+        1,
+        38985422,
+        239986435,
+        692581039
+      ],
+      [
+        1,
+        432804882,
+        280029551,
+        277563346
+      ]
+    ],
+    "colon_count": 11,
+    "pivot_count": 197
+  },
+  "attempts": [
+    {
+      "nil_swap": 0,
+      "cycle_shift": 0,
+      "status": "GF_PATTERN_PASS",
+      "log": "NATIVE_APOLAR_FLAT_PASS 1 4\nNATIVE_APOLAR_FLAT_PASS 2 6\nNATIVE_APOLAR_FLAT_PASS 3 4\nNATIVE_APOLAR_FLAT_PASS 4 1\nNATIVE_APOLAR_IDEAL_PASS 36\nNATIVE_APOLAR_IDEAL_PASS 22\nNATIVE_APOLAR_IDEAL_PASS 31\nNATIVE_APOLAR_IDEAL_PASS 23\nNATIVE_APOLAR_IDEAL_PASS 25\nNATIVE_APOLAR_IDEAL_PASS 8\nNATIVE_APOLAR_IDEAL_PASS 13\nNATIVE_APOLAR_IDEAL_PASS 10\nNATIVE_APOLAR_IDEAL_PASS 15\nNATIVE_APOLAR_IDEAL_PASS 2\nNATIVE_APOLAR_IDEAL_PASS 1\nNATIVE_APOLAR_COLON_PASS 36\nNATIVE_APOLAR_COLON_PASS 22\nNATIVE_APOLAR_COLON_PASS 31\nNATIVE_APOLAR_COLON_PASS 23\nNATIVE_APOLAR_COLON_PASS 25\nNATIVE_APOLAR_COLON_PASS 8\nNATIVE_APOLAR_COLON_PASS 13\nNATIVE_APOLAR_COLON_PASS 10\nNATIVE_APOLAR_COLON_PASS 15\nNATIVE_APOLAR_COLON_PASS 2\nNATIVE_APOLAR_COLON_PASS 1\n"
+    }
+  ]
+}

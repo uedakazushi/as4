@@ -1,0 +1,233 @@
+\clearpage
+\section{三単純点型の零持上げ辺方向旗の完全分類}
+\begin{theorem}\label{thm:scalar-quarter-finite-three-simple-edge0-complete}
+$u\in k^\times\setminus\{-1\}$ に対し、$\mathcal F^{\rm edge}_u$ を次の六関係で定める。
+\[
+\begin{aligned}
+[a,b]&=\frac{i(u+1)}u d^2,\\
+ca&=iubc,\qquad cb=\frac iu ac,\\
+d(b-a)&=-i(b-a)d+i(a+ub)c,\\
+cd+dc&=\frac{1-u}u d^2,\qquad cd-dc=i(ab+ba).
+\end{aligned}
+\]
+また $\mathcal F^{\rm edge}_{N},\mathcal F^{\rm edge}_{Z}$ は共通の四関係
+\[
+ab+ba=0,\qquad ca=ibc,\qquad cb=iac,\qquad d(b-a)=-i(b-a)d
+\]
+に、それぞれ
+\[
+\begin{array}{c|c|c}
+&d^2&cd+dc\\\hline
+\mathcal F^{\rm edge}_{N}&iab&-d^2\\
+\mathcal F^{\rm edge}_{Z}&2iab&0
+\end{array}
+\]
+を課して定める。全て中山 $iI$、AS正則四次元、$H=(1-t)^{-4}$ である。
+中山 $iI$、実交換子次元零で対称射影が
+\[
+U=\langle ab,ac,bc,(b-a)d,cd,d^2\rangle
+\]
+と線形同値な全所要対象は、これらで尽くされる。
+二孤立類は互いに、また全族要素と非同型であり、族内では
+\[
+\mathcal F^{\rm edge}_u\cong\mathcal F^{\rm edge}_{u'}
+\quad\Longleftrightarrow\quad u'=u\ \text{または}\ u'=u^{-1}.
+\]
+従って族の同型類は $\chi=u+u^{-1}\in k\setminus\{-2\}$ で一意に添字付けられる。
+全次数付き自己同型群は
+\[
+\begin{array}{c|c}
+\text{対象}&\operatorname{Aut}_{\rm gr}\\\hline
+\mathcal F^{\rm edge}_u,\ u\ne1&\mathbb G_m\times C_2\\
+\mathcal F^{\rm edge}_1&\mathbb G_m\times C_4\\
+\mathcal F^{\rm edge}_{N}&\mathbb G_m\times C_4\\
+\mathcal F^{\rm edge}_{Z}&\mathbb G_m^2\times C_4
+\end{array}
+\]
+である。中山 $-iI$ の対応対象は係数共役で得られる。
+\end{theorem}
+\begin{proof}[原始必要条件と加法正規化]
+対称基底は表示の順とし、完全巡回核十五次元の自由成分を順に
+\[
+\begin{gathered}
+(0,1),(0,2),(0,4),(1,2),(1,3),(1,4),(1,5),(1,10),\\
+(2,3),(2,4),(2,5),(3,4),(3,5),(3,11),(4,5)
+\end{gathered}
+\]
+とする。原始八次主Pfaffianと $hP-1$ から $v_3=0$ を厳密有理所属で得る。
+射影を保つ加算 $(a,b)\mapsto(a+td,b-td)$ は $v_0,v_1,v_3$ を固定し、
+\[
+v'_4=v_4-tv_0,\qquad v'_8=v_8-tv_1
+\]
+と作用する。
+$v_0=0,v_1\ne0$ は $v_1=1,v_8=0$ にし、$v_0=v_1=0$ はそのまま扱うと、
+両方の原始イデアルは単位となる。
+従って $v_0\ne0$ であり、トップ倍率と加算で $v_0=1,v_4=0$ にできる。
+
+この核心の原始イデアルから五十四本の必要式を厳密再実行する。
+以下では $r=v_1,n=v_{13}$ とし、使用する式を示す。
+\[
+\begin{gathered}
+v_2=0,\quad(r-1)v_7=(r-1)v_8=(r-1)n=(r-1)v_{14}=0,\\
+(r-1)(v_6+v_{10})=0,\quad(r-1)(rv_5-v_9)=0,\quad
+(r-1)v_{11}^2+4v_9v_{12}=0,\\
+v_{12}v_8=v_{12}n=v_{12}v_{14}=v_{12}(v_7-v_8)=0,\\
+v_{12}(v_6+v_{10})=v_{12}(2v_{10}-v_{11})=v_{12}(rv_5-v_9)=0,\\
+(v_5+v_9)v_7=(v_5+v_9)v_8=(v_5+v_9)n=(v_5+v_9)v_{14}=0,\\
+(v_5+v_9)(v_6+v_{10})=(v_5+v_9)(rv_5-v_9)=0,\\
+v_8^2+v_6-v_{10}+v_{11}-2n=0,\qquad
+\big((v_{11}-2n)^2-2v_9v_{12}\big)h=1.
+\end{gathered}
+\]
+全五十四式と以下の二境界の必要式は、保存基底を証明とせず、それぞれ原始イデアルから所属検査する。
+\end{proof}
+\begin{proof}[核心の全被覆]
+$r\ne1$ では、上式から
+\[
+v_7=v_8=n=v_{14}=0,\quad v_{10}=-v_6,\quad v_{11}=-2v_6,
+\quad v_9=rv_5,\quad rv_5v_{12}=(1-r)v_6^2
+\]
+となる。局所化式は $2(r+1)v_6^2h=1$ なので $r\ne0,-1$ かつ
+$v_6v_5\ne0$ である。対角三指標 $(v_0,v_6,v_5)$ の行列式は $-8$ だから
+$v_6=v_5=1$ にできる。全候補は
+\[
+v_0=1,\quad v_1=u,\quad v_5=v_6=1,\quad v_9=u,\quad
+v_{10}=-1,\quad v_{11}=-2,\quad v_{12}=(1-u)/u
+\tag{$F_u$}
+\]
+で、他の成分は零となる。
+
+$r=1,v_{12}\ne0$ なら $v_5=v_7=v_8=v_9=n=v_{14}=0$、
+$v_6=-v_{10},v_{11}=2v_{10}$ である。
+$v_{10}\ne0$ で、三指標 $(v_0,v_{10},v_{12})$ の行列式八により
+$v_{10}=v_{12}=1$ にできる。従って唯一の候補は
+\[
+v_0=v_1=1,\quad v_6=-1,\quad v_{10}=1,\quad v_{11}=2,\quad v_{12}=1,
+\qquad v_j=0\text{（他）}.
+\tag{$N$}
+\]
+
+$r=1,v_{12}=0$ では $(v_5-v_9)(v_5+v_9)=0$ となる。
+$v_9=v_5\ne0$ なら $v_7=v_8=n=v_{14}=0$、
+$v_{10}=-v_6,v_{11}=-2v_6$ であり、$v_5=v_6=1$ に移せる。
+これは $(F_u)$ の $u=1$ に一致する。
+残る $v_9=-v_5$ は $v_5=0$ も含める。
+$k=v_{11}-2n$ と置けば $k^2h=1$ である。
+独立指標を使い $k=1$、さらに $v_5=\epsilon=0,1$ にできる。
+対応する二つの原始イデアルの必要式を別々に厳密検査する。
+
+$x=v_7,y=v_8,z=v_{14},t=v_{10}$ と書く。
+$\epsilon=1$ では必要式の一部は
+\[
+\begin{gathered}
+xy+2n+1=0,\quad2yn+x+z=0,\quad4xn+2yn+3x-y+2z=0,\\
+v_6=t+4n,\quad8n^2-yz-v_6+t+8n+1=0,\quad2yt-2x-3z=0.
+\end{gathered}
+\]
+初めの式を消去すると、$Q=y^2-2xy-1$ に対し $xQ=(xy+1)Q=0$ を得るので $Q=0$ である。
+従って $y\ne0$ で、全成分は下記の曲線に決まる。
+$\epsilon=0$ では、必要式は
+\[
+\begin{gathered}
+2yn+x+z=0,\quad4xn-2yn+x-y=0,\quad n(v_6-t-4n)=0,\\
+y^2+v_6-t+1=0,\quad8tn+8n^2+2yz+2t-1=0,\quad2yt-2x-3z=0
+\end{gathered}
+\]
+を含む。$n\ne0$ なら $y\ne0$ が従い、同じ曲線に移る。
+$n=0$ なら $x=y,z=-y,t=1/2+y^2,y(2t+1)=0$ となる。
+$y\ne0$ の場合は $y^2=-1$ で同じ曲線上にあり、$y=0$ の場合だけ追加の一点
+\[
+v_0=v_1=1,\quad v_6=-1/2,\quad v_{10}=1/2,\quad v_{11}=1,
+\qquad v_j=0\text{（他）}
+\tag{$Z$}
+\]
+を得る。
+
+二つの曲線は $y\ne0,\epsilon=0,1$ に対し
+\[
+\begin{gathered}
+v_0=v_1=1,\quad v_5=\epsilon,\quad v_9=-\epsilon,\quad
+v_8=y,\quad v_7=\frac{y^2-1}{2y},\quad v_{13}=-\frac{y^2+1}{4},\\
+v_{14}=\frac{y^4+1}{2y},\quad v_{10}=\frac{3y^4+2y^2+1}{4y^2},\quad
+v_6=\frac{1-2y^2-y^4}{4y^2},\quad v_{11}=\frac{1-y^2}{2},
+\qquad v_j=0\text{（他）}
+\end{gathered}
+\]
+である。両者で $P=1$、全Schur条件が零だが、三次関係階数は
+$\mathbb Q(i)(y)$ 上で四十三となる。
+分母を $4y^2$ で払った多項式行列の全四十四次小行列式が恒等零なので、
+全 $y\ne0$ で $\dim A_3\ge21$ となり、曲線を全排除できる。
+これで全候補は $(F_u),(N),(Z)$ となった。
+\end{proof}
+\begin{proof}[表示と全パラメータ正則性]
+三候補の $\det C_{SS}$ は順に $4(u+1)^2,16,1$ である。
+定理の各六関係と $ZC_{:,S}$ が同じ空間を張ることを確認する。
+対称六座標の小行列式は順に
+$(8+8i)(u+1)/u,-8-8i,-8-8i$ で、全許容値で非零である。
+
+巡回トップの有限アポーラル商 $E$ を、二次性を仮定せず定義する。
+スカラー巡回性により両側Frobenius代数となり、全平坦化階数は $(1,4,6,4,1)$ である。
+双対文字を $A,B,C,D$ とし、$I_T=E\langle T\rangle$ と書く。
+三候補に共通のKoszul filtrationは次の六イデアルである。
+\[
+\begin{array}{c|c|c|c}
+I&J&x&(J:x)\\\hline
+I_A&0&A&I_A\\
+I_B&0&B&I_B\\
+I_{AB}&I_A&B&I_{BD}\\
+I_{BD}&I_B&D&I_{AB}\\
+I_{ABC}&I_{AB}&C&I_{ABC}\\
+I_{ABCD}&I_{ABC}&D&I_{ABCD}
+\end{array}
+\]
+各等式は全次数零から四で厳密検査し、上の次数は代数の定義により零である。
+族では $\mathbb Q(i)[u,1/(u(u+1))]$ 上で全計算を行う。
+全復元成分の分母と全階数小行列式がこの環の単元であることを個別に確認する。
+実際、使う小行列式は非零定数と $u$ の整数冪の積だけであり、$u=1$ も保たれる。
+従って表は全許容値で同じ等式・次元を持つ。
+二孤立点は $\mathbb Q(\zeta_8)$、$i=\zeta_8^2$ 上でも独立に再実行する。
+Koszul filtrationから $E$ はKoszul、特に二次代数となる。
+中間像が元の六関係なので $E=A^!$ であり、双対性から所要Hilbert級数、AS正則四次元と中山 $iI$ が従う。
+有限次数のHilbert一致から正則性を推測していない。
+\end{proof}
+\begin{proof}[全同型と自己同型]
+この射影の全安定化群は、
+\[
+a\mapsto ta+Ad,\quad b\mapsto tb-Ad,\quad c\mapsto\gamma c,
+\quad d\mapsto\delta d,\qquad t\gamma\delta\ne0,
+\]
+およびその $a,b$ 交換との合成である。
+三単純点と旗方向の保存により平面上の群はこの対角群と交換であり、
+持上げの保存が $b$ への加算を $-A$、$c$ への加算を零とする。
+全正則候補では交換後も $v_4=0$ なので、加法パラメータ $s$ に関する
+$v'_4=v_4-sv_0$ の作用から、
+候補間の全同型で加算は零となる。
+対角群は $v_1/v_0$ を固定し、交換は逆数に移す。
+$z^2=-u$ とすれば
+\[
+(a,b,c,d)\longmapsto(b,a,z^{-1}c,zd)
+\]
+が族内の $u\mapsto u^{-1}$ を実現する。
+孤立点は $v_1/v_0=1$ であるが、族の $u=1$ と $v_5,v_9$ の同時零・非零で分離される。
+孤立二点は $v_{12}$ の零・非零で分離される。これらの区別は対角群と交換で不変である。
+
+$a,b$ を交換する行列を $S$ と書く。族の対角自己同型は全て
+$\operatorname{diag}(t,t,\epsilon t,\epsilon t)$、$\epsilon^2=1$ である。
+交換成分は $u^2=1$ を強制し、許容域では $u=1$ のみである。
+この点で追加生成元は
+\[
+J_F=\operatorname{diag}(1,1,-i,i)S,\qquad J_F^2=\operatorname{diag}(1,1,-1,-1),
+\]
+となる。従って族の全群は定理の通りである。
+孤立点ではそれぞれ
+\[
+J_N=\operatorname{diag}(1,1,i,i)S,\qquad
+J_Z=\operatorname{diag}(1,1,1,i)S
+\]
+が位数四の生成元となる。
+$N$ の連結部分は共通スカラー、$Z$ の連結部分は
+$\operatorname{diag}(t,t,s,t)$ であり、各生成元と可換で交わりは自明である。
+各行列の十分性と、全対角・交換成分の必要な係数等式をトップ上で厳密検査し、全群を得る。
+通常同型の存在も既述の次数付き帰着で同じ分類となる。
+\end{proof}
+独立数学監査と新規性調査、残る四つの三単純点型と全体分類は未了である。

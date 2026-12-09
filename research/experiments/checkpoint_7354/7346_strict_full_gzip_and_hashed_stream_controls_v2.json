@@ -1,0 +1,49 @@
+{
+  "status": "PASS_STRICT_GZIP_ERROR_STATE_AND_OUTER_BADBIT_PROPAGATION_VALID_INPUTS_CRC_AND_MISSING_TRAILER_REJECTIONS",
+  "controls": [
+    {
+      "fixture": "good",
+      "expected_success": true,
+      "exit": 0,
+      "stdout": "PASS_FULL_RAW_SHA_AND_STRICT_GZIP_READ\n",
+      "stderr": ""
+    },
+    {
+      "fixture": "plain",
+      "expected_success": true,
+      "exit": 0,
+      "stdout": "PASS_FULL_RAW_SHA_AND_STRICT_GZIP_READ\n",
+      "stderr": ""
+    },
+    {
+      "fixture": "wrong_crc_same_payload",
+      "expected_success": false,
+      "exit": 1,
+      "stdout": "",
+      "stderr": "ERROR strict gzip read failure or incomplete trailer\n"
+    },
+    {
+      "fixture": "missing1trailer",
+      "expected_success": false,
+      "exit": 1,
+      "stdout": "",
+      "stderr": "ERROR strict gzip read failure or incomplete trailer\n"
+    },
+    {
+      "fixture": "missing8trailer",
+      "expected_success": false,
+      "exit": 1,
+      "stdout": "",
+      "stderr": "ERROR strict gzip read failure or incomplete trailer\n"
+    },
+    {
+      "fixture": "missing10bytes",
+      "expected_success": false,
+      "exit": 1,
+      "stdout": "",
+      "stderr": "ERROR strict gzip read failure or incomplete trailer\n"
+    }
+  ],
+  "legacy_trailer_bug_probe": "work/7346_trailer_truncation_probe.json",
+  "scope": "New input wrapper only. Earlier actual caches have valid writer-close and whole compressed-byte inverse bindings; currentprimary gets fresh strict check in the next exact-evaluation run. No new data corruption found."
+}

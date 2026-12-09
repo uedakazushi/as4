@@ -1,0 +1,36 @@
+{
+  "status": "PASS_COMPRESSED_E28_AND_MULTI_SOURCE_G27_BYTE_EQUAL_FULL_V_ACTUAL_DELETE_FRESH_W",
+  "cases": [
+    {
+      "kind": "E28",
+      "all_canonical_RAW_equal_reference": true,
+      "independent_actual_full_output_V": true,
+      "actual_compressed_child_deleted_then_fresh_literal_W": true
+    },
+    {
+      "kind": "G27",
+      "donors": 1,
+      "all_canonical_matrix_and_trace_RAW_equal_reference": true,
+      "independent_actual_full_output_ZZ_V": true,
+      "actual_compressed_child_deleted_then_fresh_literal_W": true
+    },
+    {
+      "kind": "G27",
+      "donors": 2,
+      "all_canonical_matrix_and_trace_RAW_equal_reference": true,
+      "independent_actual_full_output_ZZ_V": true,
+      "actual_compressed_child_deleted_then_fresh_literal_W": true
+    },
+    {
+      "kind": "G27",
+      "donors": 3,
+      "all_canonical_matrix_and_trace_RAW_equal_reference": true,
+      "independent_actual_full_output_ZZ_V": true,
+      "actual_compressed_child_deleted_then_fresh_literal_W": true
+    }
+  ],
+  "reference_independent_Sympy_certificates": [
+    "work/8068_zero_auxiliary_unit_independent_certificate.json",
+    "work/8007_RAW_multi_source_independent_certificate.json"
+  ]
+}

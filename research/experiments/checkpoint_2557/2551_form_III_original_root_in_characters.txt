@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/as4-checkpoint-recovery/work/2551_form_III_original_root_in_characters.py", line 40, in <module>
+    if sum(weights[j]*int(mon[j])for j in range(12))%2:raise AssertionError('OddRootNeedsOwnBlock')
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: OddRootNeedsOwnBlock

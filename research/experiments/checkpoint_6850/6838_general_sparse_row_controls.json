@@ -1,0 +1,38 @@
+{
+  "status": "PASS_EXACT_SUPPORT_FOUR_AND_SIX_SOURCE_ONLY_COFACTORS_COMMON_UNKNOWN_FACTOR_ZERO_RANKDROP_ALL_AUGMENTED_ZZ_AND_CHANGED_TARGET_REJECTION",
+  "cases": [
+    {
+      "support": 4,
+      "changed_actual_target": false,
+      "deleted_rows": [
+        65536
+      ]
+    },
+    {
+      "support": 4,
+      "changed_actual_target": true,
+      "deleted_rows": []
+    },
+    {
+      "support": 6,
+      "changed_actual_target": false,
+      "deleted_rows": [
+        16777216
+      ]
+    },
+    {
+      "support": 6,
+      "changed_actual_target": true,
+      "deleted_rows": []
+    }
+  ],
+  "common_unknown_factor": "tau+1",
+  "factor_zero_point": {
+    "kappa": 3,
+    "tau": -1
+  },
+  "factor_zero_inside_SF13_base": true,
+  "rank_drop_at_factor_zero": true,
+  "unknown_factor_not_inverted": true,
+  "scope": "Exact localized-module implementation controls; not AS4 classification."
+}

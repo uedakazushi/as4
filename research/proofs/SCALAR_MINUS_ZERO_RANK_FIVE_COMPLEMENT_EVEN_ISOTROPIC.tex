@@ -1,0 +1,72 @@
+\subsection{交差対合が零の偶次数境界の全候補}
+\label{subsec:minus-zero-rank-five-complement-even-isotropic}
+\begin{proposition}\label{prop:minus-zero-rank-five-complement-even-isotropic}
+前節で $n\ne0$, $m=0$ とする。正則対象を含み得るのは $A=Q_{xy}$,
+$B=p^2+q^2$ の表のみで、$n=1-r=\delta$ と正規化できる。
+以下では $U$ 上の行列 $X,Y,Z$ を使い、$P$ 添字をブロック番号として
+$M=\left(\begin{smallmatrix}X&Y\\Z&-X\end{smallmatrix}\right)$ とする。
+必要な候補は次の二行で尽き、各行の全係数が平坦化の要求階数を満たす。
+\begin{enumerate}
+\item $r\ne-1$。$u\in k$, $1+u^2\ne0$ とし、
+\[
+ t=\frac{2r}{(1+r)(1+u^2)},\qquad
+ X=t\begin{pmatrix}-u&1\\1&u\end{pmatrix},\quad
+ Y=\frac{r\delta}{1+r}D+uX,\quad Z=-\frac{\delta}{1+r}D+uX.
+\]
+\item $r=-1$。$a\ne0$, $N=a\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ として
+$X=aD,\ Y=D+N,\ Z=-D+N$。
+\end{enumerate}
+内部関係は $2xy=-(p+q)^2,\ 2yx=-(p-q)^2$。
+混合関係は $(Q_{UP},F_{UP})$ の座標で上段が $I$、下段が $G$ の列であり、
+$K=I_U\otimes K_0$, $W=\left(\begin{smallmatrix}0&\delta\\-\delta&0\end{smallmatrix}\right)$,
+$S=D\otimes W$ として $G=J(M-S)(KJ)^{-1}$ である。
+この命題は二行の全係数での正則性を未決としている。
+\end{proposition}
+\begin{proof}
+前節の内部行列式より $\beta\gamma n^2=\delta^2$。
+命題\ref{prop:minus-zero-rank-five-complement-lifts}の正規化で
+$\beta=\gamma=1$、よって $n=\pm\delta$。$x,y$ を交換すると奇成分が符号を変える。
+トップ全体に $-1$ を掛けて奇成分を戻すと $n$ が符号を変えるので $n=\delta$ と取れる。
+
+今は $P$ 添字で前節の階数条件 $(M-S)KM=rK$ を開く。
+$X^2=\lambda I$ と書けば対角・非対角の式は
+\begin{align*}
+ (Y-\delta D)Z&=(1-\lambda/r)I,&(Z+\delta D)Y&=r(r-\lambda)I,\\
+ XY-rYX&=-r\delta DX,& ZX-rXZ&=-\delta DX .
+\end{align*}
+まず $X\ne0$, $r\ne-1$ とする。無跡部分を取って
+$[X,(1+r)Y-r\delta D]=[X,(1+r)Z+\delta D]=0$。
+無跡中央化空間より
+$Y=r\delta D/(1+r)+uX$, $Z=-\delta D/(1+r)+vX$。
+$a=X_{11}$ とすると、同じ二式のスカラー部分は
+$u\lambda=v\lambda=-2ra/(1+r)$。
+$\lambda=0$ なら $a=0$、従って $X$ は片側三角の冪零行列である。
+第一式の対角を比較すると $\delta^2=(1+r)^2$ が必要で矛盾する。
+$\lambda\ne0$ なので $u=v$、従って $Z=Y-\delta D$。
+第一式に $a$ を代入し、$\lambda(1+u^2)=4r^2/(1+r)^2$ を得る。
+すると $a=-tu$, $X_{12}X_{21}=t^2\ne0$。行列式一の $U$ の対角変換による
+共役で両成分を $t$ に揃えられる。逆に第一行の値は四式全てを満たす。
+
+$r=-1$, $X\ne0$ なら非対角式の無跡部分より $[D,X]=0$、ゆえに $X=aD$。
+スカラー部分から $Y_{11}=1$, $Z_{11}=-1$ である。
+$(Y-2D)Z$ がスカラーで両因子は無跡なので可換であり、両方の左上成分が $-1$ なので
+$Z=Y-2D$。$Y=D+N$ とすると $N$ は零対角で、$N_{12}N_{21}=a^2$。
+同じ対角共役で成分を揃える。逆に第二行は $a^2=-1$ の場合も含め四式を満たす。
+両行とも混合の対称射影が四次元、内部の対称射影が二次元である。
+
+最後に全 $r$ で $X=0$ を除く。このとき $(Y-\delta D)Z=I$。
+$(Y-\delta D)^2=dI$, $d\ne0$ と書くと $Z=(Y-\delta D)/d$。
+$(Z+\delta D)Y=r^2 I$ より、$d=1$ または $DY$ はスカラーである。
+後者は $Y=yD,Z=zD$ と置け、$(y-\delta)z=1$, $(z+\delta)y=r^2$ より
+$(y+r)^2=0$。従ってやはり $d=1$。すると $Y^2=r^2 I$ と
+$(Y-\delta D)^2=I$ の差から $Y_{11}=-r$。
+ゆえに $Y=-rD+N$, $Z=-D+N$ で、$N=0$ または $E_{12},E_{21}$ の倍数。
+$G=(M-S)^{\mathsf T}K^{-1}$ と見ると、$N^{\mathsf T}$ が消す $D$ の固有線 $k e\subset U$
+上で $G$ は $e\otimes P$ を保ち、その制限行列は符号を除き
+$\left(\begin{smallmatrix}0&-1\\-1&0\end{smallmatrix}\right)$。
+従って $v e,e w$ がともに関係になる非零 $v,w\in P$ がある。
+正則なら $v e w$ は三次の一文字トップ縮約で、その反転との差の中間平坦化の階数は一以下。
+第\ref{subsec:minus-zero-rank-five-complement-even}節の奇縮約小行列に反する。
+
+両行それぞれの関数体上の元の六関係について、再現検証は次数五の成分の次元を $56$ と得る。低次数の一致だけでは必要な複体の完全性は従わない。
+\end{proof}

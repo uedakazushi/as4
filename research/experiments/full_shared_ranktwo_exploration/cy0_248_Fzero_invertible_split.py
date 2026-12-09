@@ -1,0 +1,6 @@
+import sys,pickle,sympy as s
+sys.path.insert(0,'code');from verify_cy_zero_commutators_four_simple_two_rank_one_blocks_excluded import core
+from verify_cy_zero_commutators_four_simple_second_shared_open_complete import elimination
+D,theta,aa,w,NT,LT,es,units=pickle.load(open('work/cy0_248_Fzero_invertible_identity.pkl','rb'));lam,x,g,*_=D;gv=-(lam+1)*theta/(8*(lam-theta));u=[lam,lam+1,theta,theta-lam,lam**2+theta,aa,4*aa+1];small=[core(e.subs(g,gv),u) for e in es];print('G1_EQS',[s.factor(e) for e in small],flush=True);ss,rest,tr=elimination(s.Matrix(small),{},lam,extra_units=u);print('G1_SOL',ss,'REST',rest,flush=True)
+polys,units0=pickle.load(open('work/cy0_248_Fzero_invertible_minors.pkl','rb'));common=s.factor(s.polys.polytools.gcd_list(polys));F=s.cancel(common/(8*g*lam-8*g*theta+lam*theta+theta));po=s.Poly(F,theta);print('THETA_COEFFICIENT',s.factor(po.LC()),flush=True);print('THETA_CONSTANT',s.factor(po.TC()),flush=True)
+sat=s.symbols('sat');GG=s.groebner([po.LC(),po.TC(),sat*lam*(lam+1)*g*(8*g-lam)*(8*g-lam-1)-1],sat,g,lam,order='grevlex');print('C3_PIVOT_ZERO',list(GG),flush=True);pickle.dump((gv,small,ss,rest,tr,F,list(GG)),open('work/cy0_248_Fzero_invertible_split.pkl','wb'))

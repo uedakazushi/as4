@@ -1,0 +1,23 @@
+## 06:20 UTC: full five-form projection quotient; t=1 six cyclic candidates under investigation
+
+ACTIVE /tmp/as4-checkpoint-recovery. Last1e76f62d99bc24c8368c88247edf0b531264879b ACK2026-10-30 05:58:28UTC. PUSH THIS CHECKPOINT NOW then CONTINUE, no final/no agents. All original26cy timing edits stay untouched in /workspace/as4. Full global classification/audits OPEN. Core fixedQbb+ccAS4 theorem and previous wholeU21/B1/U3 results remain valid. All 571 claim IDs unique/DAG PASS. Use explicit Git-object commit helper; no bulk add/checkout/status in old metadata-I/O-broken repo. No active PDF builds.
+
+PERMANENT extended q_atlas verifier/proof/certificate: five disjoint canonical forms, COMPLETE PROJECTION GEOMETRY ONLY:
+I uwunit: Q=bb+cc+xaa+yac+tbc,t²!=4; residual(x,y,t)->(r²x,r4y,r³t),r6=1, andswapxy.
+II exactlyoneu/wactive: orientQ=bb+bc+xaa+yac; residual(x/r,ry),r³=1, NOswap withinchosenorientation.
+III u=w0,xyunit:Q=bc+aa+lambda ac,lambda=xyunit INVARIANT, notlambda-inverse.
+IV exactlyoneofxyactive:Qbc+aa,oneprojectionorbit.
+V bothxy0:Qbc,oldcompleteASfiber.
+Projectionstabilizersmodscalars III/IV/V=C2/trivial/Gm semidirectC2, notindividualalgebraAut.
+No additionalASexistenceclaim. Notes/paper rebuilt2294; 0refs/0rerun/3oldoverfullseach. makecheckPASS. QA2303 hashes/DAG/PDF PASS; existingclaimstatement updated, no new ID.
+
+CLEAN CAS RESTORED: /tmp/as4-cas-clean/root/usr/bin/Singular4.4.1, officialDebianHTTPS .deb extraction ONLY in/tmp, packages/SHA2288json. Use per-command AS4_SINGULAR=/tmp/as4-cas-clean/root/usr/bin/Singular; strictreplay setslocalLD_LIBRARY_PATH. No globalapt/config/authchange. OldSingular134815 remainsD-state previouslyTERMsignalled; don'tuseit.
+2285originallocalCAS input had INVALID Singular powers theta^7/denom parsedtheta^(7/denom), similarlyparampowers; allpowers must be parenthesized. Strictreplay correctlyREJECTEDerrors/falsemarkers. 2288firstfixonlytheta insufficient. Corrected2289allpowers K8 full3param localstd TIMEOUT65 withactualCPU (notI/O). 2290t-onlyslice alsoboundedTIMEOUT65. 2292rebuildoverMINIMAL seedfieldQQ(sqrt7+i sqrt5),theta4-4theta²+144,K4,also65timeout. No localdimension/allorders/formalfamilyclaim from these failures. Previous jetsONLY through4 remain the finite-order result. All original failed sources/logs archived, not accepted as proof.
+
+NEW t=1 FIXED PROJECTION Q=bb+bc+cc:
+2295 degree5Maccharblocksmod3: each1980sources,1448/1446monomials,rank971,24necessaryquadraticrelations. Initial16primebudget FAIL recovery, notfalseidentity; 2297 char0 CRT22primes638bits passes all originalQQidentities. Efficientalternative2299_direct_qq_span.py: same modular-selected971x971 minor solvedexactlyFLINTfmpq_mat.solve(algorithm=dixon), ~2seconds solve, ~40-55seconds allQQchecks; certifiesEVERYoriginalpolynomialidentity. NOmodularrankassumption. 2299char0 and2300chars1/2 ALL72necessaryquadrics QQPASS, fullwitnessesJSONgz archived. DirectandCRT char0 independentlyPASS. Reportscope originalsourceQQwitness, notASregularity. Readarchivecompressedmanifest/reconstruct rawJSON to work paths if needed; workoriginals still exist.
+2302 usesONLYchar0 24PROVENquad plusoriginal15Pf8 and h*(4SS)-1: strictQQproperGB,dim1(projectivescale), forcesv11unit via9v11³h-4=0, v9=0, etc. 2306 normalizedv11=1 properdim0 vdim6. Allsourcecolumns checkedstrictCAS; archivedsourceexactbytes/digestrecord. Hence fullcyclicnondegcandidate space has atMOST6 points countedwithmultiplicity; suff/allorbit formalintegration next.
+2304 exactseed m=i sqrt6,z=(6-5m)/12 satisfies z³=(-414+35m)/288. v7=1/4+m/24,v10=z,v6=(-2+19m)z/124,v8=(-38+11m)/(96z),v2=(-25-5m)/(12z),v0=2-10v7,v1=(4v2-10v8)/15,v3=(50v6+10z)/19,v4=-1/4,v5=(6z-8v6)/19,v9=0,v11=1.
+OriginalC=N(0,0,1)*v rank6 exact; originalA_H through5=1,4,10,20,35,56; E14641zero5. This is NOTKoszul/ASproof. m-sign gives2conjugates andmu3normalizer scalesz to3cube-roots; likely6distinctallcandidates. NeedverifyfullnormalizerJaction/allisoAut and allnKoszulproof. Newseed coefficients onlyQQ(i,sqrt6)degree4; m aloneQQ(sqrt-6)degree2 forC. Can derive explicitcandidateformula and fullfibercover fromchar0GB; SS afterv11normalize=9/16.
+
+2301 exploratory t=3 Qbb+3bc+cc onlyGF/CRT-discovered22char0quadrelations (vs24att1); NOQQwitness/no newnecessityproof. First2298singleprime reconstructionfailed; corrected2301uses2-3primes, savesproposalonly. Extraquadricsatt1indicates specialfiber, not globalASexclusion/inference. Generic t andfull3param AS stillopen. All remaining B2square/U111/rankdroppencils/onepointFermat/fatdouble/empty/general/globalcoverage/independentproofandnoveltyaudits OPEN. Continue immediatelyafterpush.

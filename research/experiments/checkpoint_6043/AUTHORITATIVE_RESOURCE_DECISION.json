@@ -1,0 +1,11 @@
+{
+  "status": "INTENTIONAL_RESOURCE_STOP_REDUNDANT_GROUP1_SAVED_STATES_PRESERVED",
+  "utc": "2026-11-04T18:13:48.193644+00:00",
+  "manager_pid": 41504,
+  "manager_state": "SIGSTOPPED_DO_NOT_RESUME_WITHOUT_HANDLING_PENDING_GROUP2",
+  "stopped_worker_pid": 41506,
+  "preserved_active_group0_pid": 41505,
+  "reason": "Measured cgroup anon12.8GB/16GiB and rising; old FF workers RSS6.5GB+5.8GB. Frozen formal770 proves only original A0 necessity is needed, so group1(A1) and pendinggroup2(A2) are redundant for current proof goal. Group0(A0) continues. Stop before OOM while preserving all saved states/probes; no final original necessity proof yet.",
+  "saved_bytes": 323671697,
+  "resume": "Group1 can later resume same cwd/input/subset --resume; do not modifysavedinputs. Manager internal pending2 remains; keepmanagerstopped until intentionalcleanup, do not SIGCONT blindly."
+}

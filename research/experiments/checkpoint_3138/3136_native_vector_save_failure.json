@@ -1,0 +1,6 @@
+{
+  "status": "METADATA_SERIALIZATION_FAILURE_NO_DURABLE_MODULE_CACHE",
+  "last_logged_necessary_unit_basis_count": 75,
+  "failure": "FLINT fmpz was not JSON serializable; final save failed after mathematical stage. No final basis/target membership result or new theorem claimed.",
+  "correction": "Pivot exponents explicitly int and trusted exact-number JSON conversion fixed for future code; unchanged fromzero run not repeated. Next method uses wellconditioned594prefix small sourcepool."
+}

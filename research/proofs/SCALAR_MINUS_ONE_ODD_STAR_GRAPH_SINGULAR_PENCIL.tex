@@ -1,0 +1,94 @@
+\subsection{一交換子の非水平束で水平鉛筆が全て特異な場合}
+\label{subsec:minus-star-graph-singular-pencil}
+前節の $D=\langle Q_0,Q_1+t^2\rangle$ において、以下で鉛筆の行列式とは
+三元二次形式 $sQ_0+uQ_1$ の行列式をいう。
+\begin{theorem}\label{thm:minus-star-graph-singular-pencil}
+真正な非水平束では次の三条件は同値である。
+\begin{enumerate}
+\item $\det(sQ_0+uQ_1)$ は恒等的に零である。
+\item ある平面 $U\subset L$ に対して $Q_0,Q_1\in\operatorname{Sym}^2U$ である。
+\item $A_0=0$ である。
+\end{enumerate}
+従ってこの範囲の全対象・同型・単冪共役・中央化群は
+定理\ref{thm:minus-star-graph-zero-block}と命題\ref{prop:minus-star-graph-zero-block-group}で与えられる。
+\end{theorem}
+\begin{proof}
+平坦化の座標を混合対称三方向、水平交代三方向、$D$ の二方向、$L\wedge t$ の三方向の順にすると
+\[
+ M=\begin{pmatrix}
+ A_0&-I&V&0\\-I&H&0&F\\V^{\mathsf T}&0&J&0\\0&F^{\mathsf T}&0&G
+ \end{pmatrix},\qquad J=\begin{pmatrix}m&n\\n&o\end{pmatrix},\qquad G=A_0-nQ_0-oQ_1 .
+\]
+真の関係は六次元、その対称射影は五次元なので
+$\operatorname{rank}M=6$, $\operatorname{rank}(V^{\mathsf T}\ J)=2$。
+最後の三列は純交代線に入るので $\operatorname{rank}\binom FG\le1$。
+左上六次を $K$ と書く。$K$ が可逆なら残りの Schur 補行列は零であり、
+特に $J=V^{\mathsf T}(K^{-1})_{11}V$ である。従ってこのとき $V$ は階数二である。
+
+\paragraph{二元支持}
+$U=\langle x,y\rangle$、第三軸を $z$ とし、$\ell^{\mathsf T}$ を $V$ の第三行とする。
+$Q_i$ の二次ブロックを $q_i$ とすると曲率式は
+\[
+ H=hzz^{\mathsf T},\qquad F_{*,3}=0,\qquad
+ F_{1:2,1:2}=\begin{pmatrix}0&-1\\1&0\end{pmatrix}(\ell_1 q_0+\ell_2 q_1).
+\]
+ここで $h$ は $J$ に線形であり、$J=aa^{\mathsf T}$ のとき
+$h=-\det(a_1q_0+a_2q_1)$ である。特に $\det(\ell_1q_0+\ell_2q_1)=0$、また $\operatorname{tr}F=0$。
+
+まず $G_{*,3}=0$ とする。$A_0$ は $U$ に支持されるため $HA_0=A_0H=0$。
+このとき $K$ の逆の対角ブロックは $-H,-A_0$、非対角ブロックはともに $-I$。
+よって $J=-h\ell\ell^{\mathsf T}$、$G=-F^{\mathsf T}A_0F$ となる。
+第一式を $h$ の式に入れると $h=h\det(\ell_1q_0+\ell_2q_1)=0$、従って $J=0$, $A_0=G$。
+もし $G\ne0$ なら $G=\gamma ww^{\mathsf T}$、列階数条件から $F=a w^{\mathsf T}$。
+$w^{\mathsf T}a=\operatorname{tr}F=0$ なので $F^{\mathsf T}A_0F=0$ となり矛盾する。ゆえに $A_0=0$。
+
+$G_{*,3}\ne0$ なら $F_{*,3}=0$ と最後の三列の階数から $F=0$。
+従って $\ell_1q_0+\ell_2q_1=0$、二形式の独立性から $\ell=0$ である。
+$G=\gamma ww^{\mathsf T}$ の像は $U$ の外にあるので、第三軸をこの像に選ぶ。
+この基底でも $V$ の両列は $U$ にあり、$G=\gamma zz^{\mathsf T}$, $\gamma\ne0$、
+$A_0$ は水平二次ブロックと $\gamma zz^{\mathsf T}$ の和である。
+$x,y$ に対応する対称・交代の四方向を消去すると、二つの $D$ 方向の残余は $J$ のままで、
+他の残余は $\left(\begin{smallmatrix}\gamma&-1\\-1&h\end{smallmatrix}\right)$ と $G$ の直和になる。
+実際この四方向で $H$ が零で、その逆の左上が零だからである。階数六から
+$\operatorname{rank}J+\operatorname{rank}\left(\begin{smallmatrix}\gamma&-1\\-1&h\end{smallmatrix}\right)+1=2$。
+従って $J=0$ かつ $\gamma h=1$ だが、$J=0$ は $h=0$ を与える。これで二元支持を尽くした。
+
+\paragraph{三元支持で共通一次因子を持つ場合}
+共通因子を $z$ とし、二つの相手を $x,y$ に取る。三元支持なのでこれは基底で、
+$Q_0=xz+zx,Q_1=yz+zy$ としてよい。$V=\left(\begin{smallmatrix}a&d\\b&e\\c&f\end{smallmatrix}\right)$ と書くと
+\[
+ H=\begin{pmatrix}o&-n&0\\-n&m&0\\0&0&0\end{pmatrix},\qquad
+ F=\begin{pmatrix}b&e&-f\\-a&-d&c\\0&0&d-b\end{pmatrix}.
+\]
+$F$ の階数は高々一なので $d=b$。実際 $d-b\ne0$ なら左上二次の四係数が全て零になる。
+$S=V_{1:2,*}$ は従って対称で階数高々一である。
+$S\ne0$ なら $S=ll^{\mathsf T}$ と書ける。$F$ の第三列は最初の二列に比例する方向にあり、
+$(c,f)$ も $l^{\mathsf T}$ の倍数である。従って $S=0$ の場合を含め常に
+$\operatorname{rank}V\le1$。最初に見た通り $K$ は特異でなければならない。
+
+$U=\langle x,y\rangle$ とおく。$K$ の核は $s=HA_0s$ を満たす $s$ と
+$A_0s$ の対からなり、とくに $s\in U$。$A_0$ の $U$ 上の主ブロックは $G_U$ で、
+$H_U=\operatorname{adj}J$ である。$H_U G_U$ は階数高々一なので、$K$ の核は正確に一次元。
+$S=0,V=0$ のとき $J$ は可逆で $F=0$ のため、直和の $K,J$ だけで階数が七以上になる。
+$S=0,V\ne0$ のとき $F$ の第三列だけが非零である。最後の三列の階数条件で
+$G$ の最初の二列が零、従って $G_U=0$ となり $K$ の特異性に反する。
+
+$S=ll^{\mathsf T}\ne0$ なら、$F$ の最初の二列の上二成分は
+$(l_2,-l_1)^{\mathsf T}l^{\mathsf T}$ である。
+同じ階数条件と対称性から $G_U=\gamma ll^{\mathsf T}$。$K$ が特異なので
+$\gamma l^{\mathsf T}H_Ul=1$ かつ核の $s$ は $H_Ul$ に比例する。
+従って $V^{\mathsf T}s=S^{\mathsf T}s_U\ne0$。
+階数五の対称ブロックの核と非自明に対をなす列と対応する行を加えれば階数は二上がる。
+これは $\operatorname{rank}M=6$ に反する。
+
+\paragraph{特異鉛筆の被覆}
+独立な二形式が張る直線の全点が階数一以下ということはない。独立な二平方の和は階数二だからである。
+従って行列式が恒等的に零なら、水平鉛筆の一つの階数二の元を $xy+yx$ に取れる。
+この段落で束の基底を使うのは水平支持を判別するためであり、$t^2$ を伴う元を変更する必要はない。
+残りの元の行列を $\left(\begin{smallmatrix}a&b&d\\ b&c&e\\ d&e&f\end{smallmatrix}\right)$ とする。
+行列式で $b$ を $b+u$ にした多項式が恒等的に零である。その係数から $f=0$, $de=0$,
+$a e^2+c d^2=0$ を得る。$d=e=0$ なら二元支持、$e\ne0$ なら共通因子 $y$、
+$d\ne0$ なら共通因子 $x$ である。後二者の三元支持は前段で排除した。
+従って (1) から (2)、二元支持での証明から (3) が従う。(3) から (2) は前節の定理、
+(2) から (1) は共通核の存在による。
+\end{proof}

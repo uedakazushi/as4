@@ -1,0 +1,52 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 3,
+  "completed": 3,
+  "reports": [
+    {
+      "model": "simple3_lambda2",
+      "case": "lowzero_v2one",
+      "source": "/workspace/as4/work/1099_simple_lambda2_low_scan/simple3_lambda2_lowzero_v2one.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "1"
+      },
+      "script_sha256": "d659f78f1bb6c94eb8b8d388e95eb79728087b75ea8a6c3862509119d08da0fd",
+      "status": "UNIT",
+      "seconds": 0.13,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "lowzero_v2zero_v5one",
+      "source": "/workspace/as4/work/1099_simple_lambda2_low_scan/simple3_lambda2_lowzero_v2zero_v5one.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "0",
+        "5": "1"
+      },
+      "script_sha256": "31563745d272818fc448fcbdffed653c34ea6f8cc0694c71b641b87940169db0",
+      "status": "PROPER",
+      "seconds": 0.52,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "v0v11zero_v12one",
+      "source": "/workspace/as4/work/1099_simple_lambda2_low_scan/simple3_lambda2_v0v11zero_v12one.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "1"
+      },
+      "script_sha256": "a255d555e59c877280083526d24f15ab37546d7d56deb820c88a41c0aef9cc6f",
+      "status": "PROPER",
+      "seconds": 0.74,
+      "returncode": 0
+    }
+  ]
+}

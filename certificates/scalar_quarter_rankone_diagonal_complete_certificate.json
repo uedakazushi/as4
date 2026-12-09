@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE diagonal D0 projection type, without natural F0 lift hypothesis; all t!=0,+/-1 and both geometric parameter charts.",
+  "conclusion": "Every AS4 candidate has all five F0-even coordinates zero. Non-F0 rank-six candidates have actual square relations, so are excluded by the established finite quadratic-dual necessity. Thus the prior main/boundary families exhaust D0, with their full isomorphism and automorphism classifications.",
+  "compact_free_rows": [
+    0,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    20
+  ],
+  "prior_two_coordinate_certificate": "certificates/scalar_quarter_rankone_diagonal_two_even_reduction_certificate.json",
+  "cross_witness": "research_inputs/scalar_quarter_rankone_diagonal_complete_cross_witness.json",
+  "cross_witness_sha256": "036992f35726886a144acfb30fb5a5eab2817e7c661ea21c853b23c4978645f5",
+  "cross_source_count": 2146,
+  "six_product_labels": [
+    [
+      9,
+      3,
+      0
+    ],
+    [
+      9,
+      7,
+      1
+    ],
+    [
+      9,
+      10,
+      0
+    ],
+    [
+      11,
+      3,
+      0
+    ],
+    [
+      11,
+      7,
+      1
+    ],
+    [
+      11,
+      10,
+      0
+    ]
+  ],
+  "residual_strict_QQ_replays": [
+    {
+      "case": "residual_flag_0",
+      "singular_version": "4.4.1",
+      "script_sha256": "fe2fc89031db479ab6e2c1ce517bce48b6f90baca117f625bec0f12172826d22",
+      "script": "certificates/scalar_quarter_rankone_diagonal_complete/residual_flag_0.sing"
+    },
+    {
+      "case": "residual_flag_1",
+      "singular_version": "4.4.1",
+      "script_sha256": "c520ab4eda3dec6f7664d806edc04e799fcf2488d908ca17044dcacc3a273a2c",
+      "script": "certificates/scalar_quarter_rankone_diagonal_complete/residual_flag_1.sing"
+    },
+    {
+      "case": "residual_flag_2",
+      "singular_version": "4.4.1",
+      "script_sha256": "7067b4ec21202a3754ac31c35a82148054cacdfa9e0f77da8a80c132d3905378",
+      "script": "certificates/scalar_quarter_rankone_diagonal_complete/residual_flag_2.sing"
+    }
+  ],
+  "actual_square_argument": "CSS*B=P*I checked in original polynomial ring; all twelve bottom(C*B) entries in columns0/2 reduce tozero in every residual chart. Thus the actual relation graph contains ab and b\u00b2-a\u00b2, hence (a+i*b)\u00b2 and (a-i*b)\u00b2. No domain hypothesis used.",
+  "global_classification": "OPEN;D1,otherpencils/rankdrops/onepoint/fatdouble/empty/audits remain",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched"
+}

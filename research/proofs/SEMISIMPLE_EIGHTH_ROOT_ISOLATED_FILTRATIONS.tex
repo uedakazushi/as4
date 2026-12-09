@@ -1,0 +1,43 @@
+\subsection{位数八の全奇数スペクトルにおける二つの個別候補のKoszul性}
+\label{subsec:semisimple-eighth-root-isolated-filtrations}
+$u$ を原始八乗根とし、文字の順を $(a,b,c,d)$ とする。
+次の各行に列挙する六関係による代数は、大域次元四、Hilbert級数 $(1-t)^{-4}$ の Koszul AS 正則代数である。
+\[
+\begin{array}{ll}
+\mathrm A:&ac+u ca-d^2,\quad b^2+(u^3-u)ca+d^2,\quad ab-u cd,\quad ba-u dc,\\
+ &a^2+u^2 c^2-u^3 db,\quad bd+(1-u^2)c^2+u^3 db;\\[2pt]
+\mathrm B:&ad+cb,\quad bc-da,\quad ac+u^3 ca+d^2,\quad b^2+(u^3+u)ca-u^2d^2,\\
+ &a^2+c^2-u^3 db,\quad bd+(1+u^2)c^2+u db .
+\end{array}
+\]
+\begin{proof}
+二次双対を $E$ とする。元の六行の直交補の十行から次数五までの逐次関係商を取ると、
+各々の $E$ の次元は $1,4,6,4,1,0$ である。全高次は生成性によって零である。
+次数四の三位置に十行を挿入し、得られた行列の一次元核の元を $\Phi$ とする。
+$1|3,2|2,3|1$ の平坦化の階数は $4,6,4$ なので $E$ は Frobenius である。
+
+$a,b,c,d$ の双対文字にそれぞれビット $1,2,4,8$ を割り当て、$I_m$ を $m$ の含む
+文字が生成する左イデアルとする。下表の各行 $(m,b,j,c)$ は
+$I_m=I_b+Ej$ と $(I_b:j)=I_c$ を表す。$j$ は対応する双対文字である。
+\[
+\begin{array}{rrrr|rrrr|rrrr}
+\multicolumn{4}{c|}{\text{両方}}&\multicolumn{4}{c|}{\mathrm A}&\multicolumn{4}{c}{\mathrm B}\\
+m&b&j&c&m&b&j&c&m&b&j&c\\\hline
+5&1&c&10 &1&0&a&8 &1&0&a&2\\
+10&8&b&5 &8&0&d&1 &2&0&b&1\\
+15&7&d&15 &2&0&b&4 &4&0&c&8\\
+&&&&4&0&c&2 &8&0&d&4\\
+&&&&7&5&b&14 &7&5&b&11\\
+&&&&14&10&c&7 &11&10&a&7
+\end{array}
+\]
+これらの等式は次の有限な階数検査だけを要する。$I_{b,n}$ の行は、
+長さ $n-1$ の全語の末尾に $b$ の各文字を付けて $\Phi$ を縮約すれば得られる。
+$c$ の各生成元 $z$ について $zj$ を $I_{b,2}$ の行に加えても階数は増えない。
+従って $I_c\subset (I_b:j)$ である。右から $j$ を掛ける $E\to I_m/I_b$ の次数を考えると、
+次数 $n$ の核次元は $\dim E_n-\dim I_{m,n+1}+\dim I_{b,n+1}$ であり、各 $n=0,\ldots,4$ で
+$\dim I_{c,n}$ と一致する。\path{code/verify_semisimple_eighth_root_isolated_filtrations.py}
+は二つの元六関係からこれらの等式を $\mathbb Q[u]/(u^4+1)$ 上で厳密に再生する。
+$0$ と表中のイデアルはそれぞれ $I_{15}=E_+$ を含む Koszul filtration をなすので、
+$E$ はKoszulである。二次双対性と上の完全対合から結論が従う。
+\end{proof}

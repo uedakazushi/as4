@@ -1,0 +1,17 @@
+{
+  "status": "PASS_EXACT_DEGREE2_ELLIPTIC_QUOTIENT_BY_ACTUAL_REFLECTION",
+  "source": "Y^2=u*(u^2+c*u+b)",
+  "actual_reflection": "(u,Y)->(b/u,-b*Y/u^2)",
+  "fixed_point_free_when": "b*(c^2-4*b)!=0; infinity and (0,0) exchanged",
+  "invariant_map": {
+    "X": "u+c+b/u",
+    "Yprime": "Y*(1-b/u^2)"
+  },
+  "target": "Yprime^2=X*(X^2-2*c*X+c^2-4*b)",
+  "projection_parameter": "j_projection=u+b/u=X-c",
+  "standard_source": "y^2=x^3+5*x^2+2*x",
+  "standard_quotient": "y^2=x^3-10*x^2+17*x",
+  "quotient_j_invariant": "941192/289",
+  "source_j_invariant": "438976/17",
+  "seconds": 0.06736236799042672
+}

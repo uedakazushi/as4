@@ -1,0 +1,62 @@
+\clearpage
+\section{残る一次低下鉛筆の重み退化とKoszul性}\label{sec:cy-rankthree-linear-rankdrop-koszul}
+二低下点型の全Koszul性から、一次低下の残存二範囲も重み退化で処理できる。
+この段階では元の係数の正則性を結論せず、双対中心商$D$のKoszul性を確定する。
+
+\begin{lemma}\label{lem:finite-weight-koszul-lifting}
+次数一生成の局所有限な次数付き代数$D$に、生成元の非負整数重みによる増大フィルトレーションを入れる。
+各内部次数でこのフィルトレーションが有限であり、$\operatorname{gr}D$が内部次数についてKoszulなら、$D$もKoszulである。
+\end{lemma}
+\begin{proof}
+既約bar複体に重みフィルトレーションを入れる。
+内部次数$n$を固定すると、barのホモロジー次数は高々$n$で、重みの範囲も有限である。
+従ってそのスペクトル系列は収束し、最初のホモロジー頁は
+$\operatorname{Tor}^{\operatorname{gr}D}(k,k)$、極限は$\operatorname{Tor}^D(k,k)$の随伴次数付き空間となる。
+前者はKoszul性により内部次数とホモロジー次数が等しい位置だけにある。
+従って後者もそれ以外の位置には成分を持てず、$D$はKoszulである。
+ここでは無限次数に対する一様な有限検証を仮定していない。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-rankthree-linear-rankdrop-koszul}
+一次低下鉛筆$F_1=uA+vB,F_2=vC$の残存二範囲
+\[
+ (A,C,B)=(s(s+t),st,t^2),
+\]
+および
+\[
+ (A,C,B)=(s^2+\eta st+t^2,st,s^2-t^2),\qquad \eta^2\ne4
+\]
+の$D$は、全パラメータでKoszulである。
+\end{theorem}
+\begin{proof}
+$a=us,b=ut$の重みを一、$c=vs,d=vt$の重みを零とする。
+Segreの四関係は重みに関して斉次である。
+残る四関係を$uF_1,vF_1,uF_2,vF_2$と書くと、その最高重み部分はそれぞれ
+\[
+ u^2A,\qquad uvA,\qquad uvC,\qquad v^2C
+\]
+である。よって二低下点鉛筆$uA,vC$の代数を$D_0$とすれば、次数付き全射
+\[
+ D_0\longrightarrow\operatorname{gr}D
+\]
+を得る。初期関係がこれらだけで尽くされるとは、まだ仮定していない。
+
+$A,C$はともに非退化である。
+$D$の唯一の低下点では残る二次式$A$が非退化なので、
+定理\ref{thm:cy-rankthree-dual-clifford}から$H_D=(1+t)^2/(1-t)^2$を得る。
+$D_0$にも同じ定理が適用でき、$H_{D_0}=(1+t)^2/(1-t)^2$である。
+各内部次数で重みフィルトレーションは有限なので、$D$と$\operatorname{gr}D$の次元は等しい。
+従って上の全射は全次数で同次元空間の全射となり、同型である。
+これにより高次の追加初期関係がないことも示された。
+
+共通根型の$D_0$は$\mathrm S_{\rm meet}$、非交差根族の$D_0$は$\mathrm S_\eta$である。
+定理\ref{thm:cy-rankthree-two-drop-koszul}により、どちらも全パラメータでKoszulである。
+内部次数$n$では重みは零から$n$の範囲なので、前補題を適用して$D$のKoszul性を得る。
+\end{proof}
+
+\paragraph{検証範囲.}
+検証器122は$vB$の係数を独立変数にして、八関係の最高重み部分が
+二低下点型の関係行列と厳密に一致することを確認する。
+全Hilbert級数を保証する有限小行列式も、$\eta=0$を除外せずに確認する。
+全次数の同型は既に証明したHilbert級数と全射から従い、低次数の一致だけからは推測しない。
+元の七係数の有限Frobenius双対と全軌道、全体分類、独立監査、新規性調査は未了である。

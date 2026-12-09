@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,finite base with exactly two support points,N3 plane restriction,U intersect aV=<ac,ad>.",
+  "conclusion": "In the complete graph V(t,u,v,w,x,y),AS regularity is possible only at t=u=v=w=y=0,x!=0;these projections give exactly the already classified Ore families O2,O1,O0 and their conjugates.",
+  "full_polynomial_kernel_count": 6,
+  "polynomial_identity_count": 30,
+  "pfaffian_counts": {
+    "N3_sf_cd_w1x1": 54,
+    "N3_sf_cd_v1": 164,
+    "N3_sf_cd_v0t1_u0": 122,
+    "N3_sf_cd_v0t1_u1": 140
+  },
+  "exceptional_candidate_hilbert": [
+    1,
+    4,
+    10,
+    20,
+    37
+  ],
+  "coverage": "Six universal full kernels;all30identities;one isolated A4=37 obstruction;all parameter normalizations;remaining boundaries reduced by explicit plane changes to the complete square-flag classification.",
+  "limitations": [
+    "The finite base with exactly two support points is essential;omitted parameter cases have another point or a line.",
+    "Independent audit and novelty search remain pending.",
+    "The other four square-free flags,plane restriction dimension four,and other global strata remain incomplete."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "status": "PASS_THIRD_ALL_CLOSED_PUNIT_ELLIPTIC_CLASSES_AND_AUTOMORPHISM_AUDIT",
+  "raw_denominator_leaf_checks": 3976,
+  "raw_denominator_support_only_u_B14": true,
+  "compact_C14_equals_1_over_u_and_C06_equals_eta_over_u": true,
+  "node_marked_root_recovery_S_unit": true,
+  "S_exception_on_Punit_graphs": [
+    "quartic_critical_Yplus"
+  ],
+  "two_eta_even_Y_coefficient_norm_gcd": "(u^2-6u+1)^2*(u^2-34u+1)^2",
+  "Punit_complementary_r_Y_and_eta_units": true,
+  "B14_W3_over_W1_Y_recovery_and_W2_over_W1_zeta_unit": true,
+  "whole256_g_action_is_minus_eta_sign": true,
+  "r_redundancy_whole256_diagonal_identity": true,
+  "fixed_r_quotient": "Z^2=X^3-10X^2+17X",
+  "map_X": "5/c*(u+c+b/u)",
+  "map_Z": "r/(2delta^2)*Y*(1-b/u^2)",
+  "removed_points": [
+    "infinity",
+    "(9,6r)",
+    "(9,-6r)",
+    "(1,-2r)",
+    "(17,-34r)"
+  ],
+  "Pzero_graph_images": {
+    "u^2-6*u+1": [
+      "9",
+      "both signs 6r"
+    ],
+    "u^2+6*u+1": [
+      "1",
+      "-2r"
+    ],
+    "u^2-34*u+1": [
+      "9",
+      "both signs 6r"
+    ],
+    "u^2+34*u+1": [
+      "1",
+      "-2r"
+    ],
+    "u^4-120*u^3+270*u^2-120*u+1": [
+      "17",
+      "-34r"
+    ]
+  },
+  "exceptional_Aut_point": "(25,-70r)",
+  "ordinary_full_graded_Aut": "Gm",
+  "exceptional_full_graded_Aut": "Gm x mu2",
+  "set_of_isomorphism_classes_not_scheme_or_stack_identification": true,
+  "uses_written_closed_normalization_injectivity_and_extension_proof": true,
+  "seconds": 10.816853977999926
+}

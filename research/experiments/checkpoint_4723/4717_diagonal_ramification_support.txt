@@ -1,0 +1,7 @@
+RAMIFICATION_SUPPORT h1 H_discriminant 3*n**2 - 2*n - 5 1 1
+RAMIFICATION_SUPPORT h1 F_discriminant_norm (n**2 - 14*n + 49)/(9*n**2 - 30*n + 25) 1 1
+RAMIFICATION_SUPPORT h1 h1_gJ_fixed_obstruction (16*n**10 - 96*n**9 - 48*n**8 + 896*n**7 + 288*n**6 - 3648*n**5 - 3296*n**4 + 4992*n**3 + 9936*n**2 + 6048*n + 1296)/(9*n**2 - 30*n + 25) 1 1
+RAMIFICATION_SUPPORT quadratic H_discriminant 2*h**5 + 5*h**4 + 2*h**3 + 5*h**2 + 2*h n**2 + n/2 - 5/2 1
+RAMIFICATION_SUPPORT quadratic F_discriminant_norm (h**10 - 6*h**9 - 5*h**8 + 36*h**7 - 5*h**6 - 6*h**5 + h**4)/(h**6 - 6*h**5 + 3*h**4 + 20*h**3 + 3*h**2 - 6*h + 1) 1 1
+RAMIFICATION_SUPPORT quadratic quad_J_fixed_obstruction (h**8 - 4*h**6 + 6*h**4 - 4*h**2 + 1)/h**4 1 1
+PASS_DIAGONAL_CANDIDATE_GENERATOR_RECOVERY_AND_ONLY_REMAINING_RAMIFICATION_QUADRATIC_COLLISION

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7279_polynomial_shift_independent_controls.py", line 9, in <module>
+    report=json.load(open(prefix+'_report.json'));assert report['unit_pivots']==1 and report['completion_events']==1
+                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

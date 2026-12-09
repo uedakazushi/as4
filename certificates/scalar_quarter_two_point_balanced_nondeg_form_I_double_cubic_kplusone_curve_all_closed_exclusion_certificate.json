@@ -1,0 +1,237 @@
+{
+  "status": "PASS_ENTIRE_KPLUSONE_DOUBLE_ROOT_COEFFICIENT_CURVE_ALL_CLOSED_ORIGINAL_PUNIT_RANK6_CANDIDATES_NON_AS",
+  "scope": "ENTIRE CLOSED double-root first-I coefficient curve x=r²+2/r,y=2r+r^-2,k=r³ UNIT,t²=(k+1)²/k: ALL original globalN/Punit/rank6 chart candidates NON-AS, both Nakayama signs, all root choices. Fresh exceptional k²+1=0,t²2 original candidate pointset exactly4 for each fixedcoefficient andNaks;2plane+2growthA4=37. Other coefficients via parent775. No otherchart coverage or fullAS4 claim.",
+  "fresh_original228_term_congruence_and_all495Pf": true,
+  "Gaussian_integer_all1360_rows": {
+    "status": "PASS_EXACT_GAUSSIAN_INTEGER_ALL_SOURCE_ROWS",
+    "scope": "Exact QQ(i) identities only. Original source binding separately required. Combined freePw columns must move LEFT before necessities; they do not vanish.",
+    "source_functions_per_target": 1126,
+    "targets": 5,
+    "all_rows_checked": 1360,
+    "records": [
+      {
+        "target_key": 3007,
+        "all_rows_checked": 1360,
+        "literal_path": "/tmp/as4-kplusone-all-closed-6s3m94t3/work/6169_gaussian_integer_positive.target0.literal.json.gz",
+        "positive_integer_denominator_bits": 232
+      },
+      {
+        "target_key": 3008,
+        "all_rows_checked": 1360,
+        "literal_path": "/tmp/as4-kplusone-all-closed-6s3m94t3/work/6169_gaussian_integer_positive.target1.literal.json.gz",
+        "positive_integer_denominator_bits": 236
+      },
+      {
+        "target_key": 3009,
+        "all_rows_checked": 1360,
+        "literal_path": "/tmp/as4-kplusone-all-closed-6s3m94t3/work/6169_gaussian_integer_positive.target2.literal.json.gz",
+        "positive_integer_denominator_bits": 235
+      },
+      {
+        "target_key": 3010,
+        "all_rows_checked": 1360,
+        "literal_path": "/tmp/as4-kplusone-all-closed-6s3m94t3/work/6169_gaussian_integer_positive.target3.literal.json.gz",
+        "positive_integer_denominator_bits": 231
+      },
+      {
+        "target_key": 3011,
+        "all_rows_checked": 1360,
+        "literal_path": "/tmp/as4-kplusone-all-closed-6s3m94t3/work/6169_gaussian_integer_positive.target4.literal.json.gz",
+        "positive_integer_denominator_bits": 235
+      }
+    ],
+    "seconds": 0.226066
+  },
+  "actual_unselected_imaginary_row_negative": {
+    "status": "PASS_ACTUAL_GAUSSIAN_UNSELECTED_IMAGINARY_TARGET_ROW_CORRUPTION_REJECTS_SAME_PROPOSAL_AND_INTEGER_LITERAL",
+    "matrix_sha256": "6a8a4a8dcf79f50430d8a836532b09b8951dac3558040394b2068851fccae7f5",
+    "negative_matrix_sha256": "ef094f062756f439c49d636ea15cf88689828ebce06277bd2d9eb6e34b1f94fd",
+    "target_key": 3007,
+    "unselected_row": 536871424,
+    "old_real_imag": [
+      "0",
+      "0"
+    ],
+    "new_real_imag": [
+      "0",
+      "1"
+    ],
+    "same_target0_precheck_literal_sha256": "870e615a00fad85cf5a76f9b8a07cca06f00eb8d6b81f6cffd14a05ba9df1c54",
+    "seconds": 0.30355935799889266
+  },
+  "free_Pw_columns_moved_left_not_assumed_vanishing": true,
+  "five_necessary_linears_full_seven_kernel": true,
+  "three_more_necessary_linears_all210_integer_rows_full_four_kernel": true,
+  "exceptional_k_squared_plus_one_exact_candidate_count_per_k_r_t_and_nak": 4,
+  "exceptional_candidates_reduced": true,
+  "four_distinct_QQ_i_roots": [
+    {
+      "coefficients": [
+        [
+          "-3/2",
+          "-5/6"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "degree": 1,
+      "multiplicity": 1,
+      "degree_in_parent_plane": 0
+    },
+    {
+      "coefficients": [
+        [
+          "-289/181",
+          "61/181"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "degree": 1,
+      "multiplicity": 1,
+      "degree_in_parent_plane": 1
+    },
+    {
+      "coefficients": [
+        [
+          "-5/6",
+          "5/6"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "degree": 1,
+      "multiplicity": 1,
+      "degree_in_parent_plane": 0
+    },
+    {
+      "coefficients": [
+        [
+          "-71/39",
+          "35/39"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "degree": 1,
+      "multiplicity": 1,
+      "degree_in_parent_plane": 1
+    }
+  ],
+  "two_in_parent768_plane": true,
+  "other_two_both_Naks_original_A3_A4": [
+    {
+      "3": 20,
+      "4": 37
+    },
+    {
+      "3": 20,
+      "4": 37
+    },
+    {
+      "3": 20,
+      "4": 37
+    },
+    {
+      "3": 20,
+      "4": 37
+    }
+  ],
+  "all_cube_root_choices_and_both_t_roots_covered": {
+    "status": "PASS_ALL_CUBE_ROOT_CHOICES_AND_T_SIGNS_TRANSPORT_BY_EXACT_DIAGONAL_GENERATOR_CHANGES",
+    "cube_root_diagonal_exponents": [
+      0,
+      2,
+      2,
+      1
+    ],
+    "symmetric_frame_identity_entries": 96,
+    "alternating_frame_identity_entries": 96,
+    "symmetric_frame_diagonal_factors": [
+      "zeta^2",
+      "zeta",
+      "1",
+      "1",
+      "zeta^2",
+      "zeta"
+    ],
+    "selected_P_six_frame_scale_product": "1",
+    "coefficient_transport": "r->zeta*r, x->zeta²*x,y->zeta*y,t->t,k=r³ unchanged,zeta²+zeta+1=0",
+    "rank_and_selected_Punit_preserved_by_diagonal_congruence": true,
+    "t_sign_diagonal": [
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "both_scalar_Nakayama_signs_commute_with_diagonal": true,
+    "scope": "FullglobalN kernel chart completeness is a frozen parent input; natural tensor change transports it because displayed symmetric/alternating frames transform diagonally. All r³=k roots from r=-k whenk²=-1, and both t roots covered.",
+    "seconds": 0.0012388769973767921
+  },
+  "both_Nakayama_signs": true,
+  "other_coefficients_covered_by_parent775": true,
+  "CAS_or_FireFly_invoked": false,
+  "other_chart_coverage_asserted": false,
+  "independent_audit": "pending",
+  "novelty": "unsearched",
+  "full_AS4_complete": false,
+  "stages": [
+    {
+      "stage": "Gaussian_integer_backend_compile",
+      "elapsed": 2.214374383998802
+    },
+    {
+      "stage": "6164_k2plus1_gaussian_congruence_source.py",
+      "elapsed": 25.465777109988267
+    },
+    {
+      "stage": "6165_gaussian_constant_combined_module.py",
+      "elapsed": 34.104504589995486
+    },
+    {
+      "stage": "five_all1360_Gaussian_integer_identities",
+      "elapsed": 34.40340922999894
+    },
+    {
+      "stage": "6171_gaussian_actual_negative.py",
+      "elapsed": 34.75547015799384
+    },
+    {
+      "stage": "6172_gaussian_seven_space.py",
+      "elapsed": 42.01845419598976
+    },
+    {
+      "stage": "6173_gaussian_small_linear_reduction.py",
+      "elapsed": 45.16876312799286
+    },
+    {
+      "stage": "6174_gaussian_finite_candidates.py",
+      "elapsed": 50.182483718992444
+    },
+    {
+      "stage": "6175_gaussian_plane_split.py",
+      "elapsed": 50.26963273399451
+    },
+    {
+      "stage": "6176_gaussian_extra_two_growth.py",
+      "elapsed": 53.09259653498884
+    },
+    {
+      "stage": "6177_gaussian_root_transport.py",
+      "elapsed": 53.16798324800038
+    }
+  ],
+  "seconds": 53.61199828000099,
+  "input_sha256": "22944fd6d9249c6b0a55cdc6a80fac685c3f2ff7b0529125567bdb77c4b94dee",
+  "pinned_files": 608,
+  "limitations": [
+    "Only specified original globalN/Punit/rank6 chart; otherchartcoverage not established.",
+    "Four point exact count at exceptional two k values only, not other coefficients.",
+    "Reduced Q quotient verified; no stronger general scheme claim.",
+    "Full AS4 classification, independent audit and novelty remain open."
+  ]
+}

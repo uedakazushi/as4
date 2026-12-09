@@ -1,0 +1,150 @@
+\section{量子親平面から対角構成族の全閉AS判定へ}
+\label{sec:first-I-diagonal-all-constructed-Punit-AS}
+前節の有限集合を全て処理する。
+新しい点は、選択nil minorのノルムを追加で反転するのでなく、
+元の親平面の量子関係と完全対合からnil階数三を導くことである。
+
+\begin{lemma}\label{lem:first-I-quantum-parent-nil-rank-three}
+$E$を次数一生成の有限Frobenius代数とし、次数列を$(1,4,6,4,1)$とする。
+最高対合$w(a,b,c,d)=\lambda(abcd)$が
+$w(a,b,c,d)=\omega w(d,a,b,c)$、$\omega^2=-1$を満たすとする。
+$0\ne v\in E_1$が$v^2=0$を満たし、ある$e\in E_1$について
+$0\ne ve=qev$、$q\ne0$とする。
+また、ある$x,z\in E_1$について$\lambda(vxvz)\ne0$とする。
+このとき、$v$の左右の$E_1\to E_2$乗法は共に階数三である。
+\end{lemma}
+\begin{proof}
+$B(a,b)=\lambda(ab)$を$E_2$上のFrobenius対合とする。
+二段の巡回から$B$は反対称である。
+$L=vE_1$、$R=E_1v$と置く。
+$v^2=0$と一段の巡回により$B(L,R)=0$である。
+また
+\[
+ B(xv,zv)=\lambda(xvzv)=\omega\lambda(vxvz)
+                       =\omega B(vx,vz).
+ \tag{QPN1}
+\]
+仮定から$B|_L,B|_R$は共に零でない反対称形式であり、階数は少なくとも二である。
+一方、非零元$ve=qev$は$L\cap R$に属し、
+直交性から両制限形式のradicalに属する。
+従って$L,R$の次元は共に少なくとも三である。
+左右乗法の核には非零元$v$が入るので、その階数は高々三である。
+\end{proof}
+
+\subsection{元の量子親平面と共役余因子}
+まず$h(h^2-1)u(u^4-1)LMH\ne0$上の元の全射影四次被覆を使う。
+前節と同じく主Pfaffian$P$は零でない三次切断である。
+元の六二次積座標で、新しく
+\[
+        v_\pm^2=0,\qquad v_\pm e_\pm=i\,e_\pm v_\pm
+ \tag{QPN2}
+\]
+を全成分で確認した。
+特にこの関係は、選択nil三minorや$A_{46}$を反転した場合だけの関係ではない。
+
+元テンソル自体も
+\[
+       \overline{w(a,b,c,d)}=w(\bar b,\bar a,\bar d,\bar c)
+ \tag{QPN3}
+\]
+という係数Gaussian対合を満たす。
+ここで棒は係数の形式的対合であり、閉点の座標には実性を仮定しない。
+前節の$K_{bj}=w(v_+,e_j,e_b,e_+)$について、(QPN2)、(QPN3)と巡回から
+\[
+                          \bar K=-iK^{\mathsf T}
+ \tag{QPN4}
+\]
+となる。元の全十六成分でも再検査した。
+
+三つの生右余因子を$x_j$とし、今回は
+\[
+                     a_j=\bar x_j,\qquad
+                     L_j(b,c)=w(v_+,x_j,b,c)
+ \tag{QPN5}
+\]
+と取る。
+全三chartで$Kx_j=0$、$K^{\mathsf T}a_j=0$と、元の左右親平面の核包含を新しく検査した。
+(QPN3)と一段の巡回はさらに
+\[
+ \bigl(w(v_+,e_j,e_b,a_j)\bigr)_{b,j}
+                              =i\bar L_j
+ \tag{QPN6}
+\]
+を与える。全十六成分の厳密な零検査で確認した。
+従って第二平面の階数を、旧余核基底の極を含む小行列式から推測する必要はない。
+
+\subsection{完全対合がnilと四平面の全階数を強制する}
+前節の大域ノルム式のうち
+\[
+         \mathcal N\bigl(\det(L_j|_{P_+\times P_-})/P^2\bigr)
+                                     =U_j\mathcal B_j^2
+ \tag{QPN7}
+\]
+は$A_{46}$を含まない。
+$U_j$は$h(h^2-1)u(u^4-1)LMH\ne0$上で単元であり、
+三つの$\mathcal B_j$の正被覆は同じ全係数基底で成立する。
+従って各閉係数で一つの$j$を選べば、$L_j$と$\bar L_j$の交差対合は
+全四次fiberで同時に完全となる。$E=0,F=0$も除かない。
+以下はその各幾何学的点での議論である。
+
+$L_j$の対合が完全なので$x_j\ne0$である。
+$x_j$は実際の二minorの生余因子であり、従って$\operatorname{rank}K\ge2$である。
+$e_+v_+=0$なら巡回から$K=0$となるので、$e_+v_+\ne0$である。
+(QPN2)により$0\ne v_+e_+=i e_+v_+$となる。
+完全対合の第一行が零でないことから、ある$z\in P_-$について
+\[
+                    L_j(v_+,z)=\lambda(v_+x_jv_+z)\ne0.
+\]
+従って前補題により$v_+$の左右階数は共に三である。
+同じ元テンソルを固定する$u\mapsto u^{-1}$で$v_-,e_-$へ移れば、
+その左右階数三も全閉値で得られる。
+これで前節の追加nilノルム条件は不要となった。
+
+$L_j$の右核は$P_+$、左核は$P_-$である。
+(QPN6)と$\bar L_j$の完全性により$a_j\ne0$である。
+生余因子の第二座標は零、$v_+$の第二座標は一なので、$a_j,v_+$は独立である。
+$K^{\mathsf T}$の核に両者が含まれ、既に$\operatorname{rank}K\ge2$なので
+$\operatorname{rank}K=2$となる。
+
+左右nil階数三とFrobenius直交性により、$v_+E_1$の四汎関数は
+$E_2/(Ev_+)_2$の双対を張る。
+従って$K^{\mathsf T}$の階数は$y\mapsto ye_+\bmod(Ev_+)_2$の階数と一致し、二である。
+同じ同一視を$a_j$に使うと、(QPN6)により
+$y\mapsto ya_j\bmod(Ev_+)_2$も階数二で、その核は$P_-$である。
+逆側も同様に得られる。
+全次数Frobenius補題から四平面の次数列は$(0,2,5,4,1)$となり、
+四つのコロン等式は全次数で正しい。
+
+$L_j$と$\bar L_j^{\mathsf T}$は二親平面の逆向きの完全対合を与える。
+後者が元の$E_2$の汎関数であることは、(QPN6)と巡回からも直接従う。
+従って二完全pencilのKoszul family補題を適用でき、$E$はKoszulとなる。
+その二次双対は元の六関係代数であり、Frobenius自己双対Koszul解消から
+AS四次元性とHilbert級数$(1-z)^{-4}$を得る。
+全議論は有限apolar代数の全次数を使い、低次数Hilbert一致だけから結論していない。
+
+\begin{theorem}\label{thm:first-I-diagonal-all-constructed-AS-iff-Punit}
+$n\ne-1,3$, $t(t^2-4)\ne0$とする。
+全閉構成$K_{12}$の各幾何学的点が対象AS四次元であることと、
+その個別主Pfaffianが非零であることは同値である。
+正の場合は全てKoszulである。
+両スカラー中山符号に成立し、前節の有限集合の未処理点も残らない。
+全次数付き同型判定は既証の$G(r),J$の必要十分条件、
+全次数付き自己同型群は$\mathbb G_m$で、非自明単冪はない。
+\end{theorem}
+\begin{proof}
+$LMH\ne0$では残標識の全四次被覆に前の議論が適用される。
+$u+u^{-1}=t$は$t^2\ne4$上の忠実flat二重被覆なので、
+全閉値のAS性を元の係数へ戻せる。
+二つの$h$標識も全て被覆される。
+$LMH=0$は既証の全構成点の個別$P$単元十分性へ接続する。
+$h=1$の全閉個別十分性と、全構成$P=0$の対象AS排除も既証である。
+従って全構成族で必要十分性となる。
+逆Gaussian符号は全元恒等式の共役で同じ結論となる。
+全同型と自己同型・単冪については、全構成$P$単元AS点の一様定理を適用する。
+\end{proof}
+
+元全量子親関係、最高テンソルの全256対合式、三chartの全核積と(QPN6)、
+既証の大域ノルム比・正312minor被覆との係数一致は
+\path{code/verify_first_I_diagonal_all_constructed_Punit_AS.py}で生成・独立固定再生する。
+元候補の構成族への全閉網羅性、対角面の外と他形式、完全AS四次元分類はなお未完である。
+本節はその未解決部分まで完成したとは主張しない。

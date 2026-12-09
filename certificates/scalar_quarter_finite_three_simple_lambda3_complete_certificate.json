@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "scope": "Complete fixed-iI,c0 simple3_lambda3 projection: two disjoint regular strata, whole lowopen surface and whole onezero curve; all candidate exclusions/coverage, all values, all iso/Aut.",
+  "projection": "U=<ab-d\u00b2,ac-d\u00b2,bc-d\u00b2,ad,bd,cd>",
+  "lowopen_surface": {
+    "equation": "T\u00b2=r\u00b2-s\u00b2+1",
+    "domain": "r*s*(s+1)*(r-s)*(r-s-1)*(T-1)*(r-T-s+1)!=0",
+    "all_values": "Koszul ASregular4,NakiI",
+    "isomorphisms": "identity or (r,s,T)->(1/r,-s/r,T/r)",
+    "Aut": "Gm x C2 iff r=-1,T=0,s\u00b2=2; Gm otherwise"
+  },
+  "onezero_curve": {
+    "domain": "u*(4u\u00b2+1)!=0",
+    "all_values": "Koszul ASregular4,NakiI",
+    "isomorphisms": "uprime=+-u",
+    "Aut": "Gm"
+  },
+  "families_disjoint": "Full U stabilizer preserves zero/nonzero low product; all twelve signed low actions checked.",
+  "allzero_and_twozero_excluded": true,
+  "dependencies": [
+    {
+      "case": "lowopen_complete",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_lowopen_complete_certificate.json",
+      "sha256": "d20ae8f44b40c07b46c955e64ac91b53ead16c51f206c8932e63516b9a826593"
+    },
+    {
+      "case": "onezero_boundary",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_boundary_certificate.json",
+      "sha256": "3a930087deec14ee2c1be871153b5f51b50e4471cb0d0f9b2eaaaff96012becd"
+    },
+    {
+      "case": "twozero_exclusion",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_twozero_exclusion_certificate.json",
+      "sha256": "44c12c4749b07d46765391ae22db9b406938c4aa688363e127f34f938eb271e7"
+    },
+    {
+      "case": "allzero_excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_allzero_excluded_certificate.json",
+      "sha256": "b49aa56649c3874297fefd97d74e4170656e8f199eecfac36d131abe022f2d17"
+    },
+    {
+      "case": "lowopen_isomorphism",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_lowopen_isomorphism_certificate.json",
+      "sha256": "b6ab238310713b8ac6535c6454c4615fc3f295c68a217133df8b4d1d0b8d089d"
+    }
+  ],
+  "limitations": [
+    "Independent mathematical audit andnoveltysearchpending.",
+    "Thiscompletesoneprojectionandwithpreviousresultsthe31finite-threeprojections;globalAS4classificationstillincomplete."
+  ]
+}

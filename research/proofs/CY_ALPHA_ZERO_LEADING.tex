@@ -1,0 +1,114 @@
+\clearpage
+\section{alpha族の零先頭式と全十九係数の網羅}\label{sec:cy-alpha-zero-leading}
+\begin{theorem}\label{thm:cy-alpha-zero-leading}
+先頭式$H|_{a=0}=0$を持つalpha族は、$\gamma=1$での次の二対象に限られ、互いに同型でない。
+\[
+ \begin{array}{c|c|c}
+ &H&\operatorname{Aut}_{\rm gr}\\\hline
+ I&a(b^2+c^2+d^2)&\mathbb G_m\times\operatorname{SO}_3\\
+ II&abc+a^2d&\mathbb G_m\times(\mathbb G_a^3\rtimes\mathcal N)
+ \end{array}
+\]
+ここで$\mathcal N=N_{\operatorname{SL}_2}(T)$は前節の正規化群である。
+$C\in\mathcal N$について$(bc)(C(b,c)^{\mathsf T})=\epsilon(C)bc$と書けば$\epsilon(C)=\pm1$であり、
+第二対象の半直積作用は$\mathbb G_a^3=k^2\oplus k$上で
+\[
+ (v,u)\longmapsto(\epsilon(C)Cv,\epsilon(C)u)
+\]
+である。$\gamma=0$からは対象を生じない。
+\end{theorem}
+\begin{proof}
+$\gamma=0$では商の収縮階数は零であり除外される。
+$\gamma\ne0$を1へ規格化し、$H=aQ(X)+a^2R(X)$と書く。
+$Q=X^{\mathsf T}SX$、$R=r^{\mathsf T}X$とすると、三偏導関数の独立性は
+\[
+ \operatorname{rank}(2S\mid r)=3
+\tag{Z1}
+\]
+と同値である。商は可換三変数多項式環なので、定理\ref{thm:cy-three-alpha}より、これが正則性の唯一の追加条件である。
+従って$S$の階数は3、または2でなければならず、階数2では$R$が$Q$の根基上で非零でなければならない。
+
+全変換条件を記す。$M=L^{\mathsf T}$、相対$a$倍率を$t$、平行移動を$w$とすると、
+$\kappa=(\det M)^{-1}$であり、
+\[
+ Q'=\kappa tQ(MX),\qquad
+ R'=\kappa\left(t\nabla Q(MX)\cdot w+t^2R(MX)\right).
+\tag{Z2}
+\]
+階数3では$w$で$R$を全て除去でき、二次形式の合同変換と$t$により$Q=b^2+c^2+d^2$とできる。
+階数2では$w$で$R$の根基以外の二成分を除き、$Q=bc$, $R=Gd$、$G\ne0$とできる。
+さらに対角倍率で$G=1$へ送れる。
+二次形式の階数は(Z2)で保存されるため、この二対象は非同型であり、網羅性も得る。
+
+第一対象の全自己同型を求める。
+$R=0$を保つため$w=0$であり、ある$\lambda\ne0$に対して
+\[
+ M^{\mathsf T}M=\lambda I_3,\qquad t\lambda=\det M
+\]
+が必要十分である。行列式を比較すると
+$\lambda^3=(\det M)^2=t^2\lambda^2$なので$\lambda=t^2$、$\det M=t^3$となる。
+$M=tN$と書けば$N^{\mathsf T}N=I_3$, $\det N=1$である。
+従って全生成元行列は$t\operatorname{diag}(1,N^{\mathsf T})$であり、表示した直積を得る。
+
+第二対象では、$Q$の根基が$kd$なので
+\[
+ M=\begin{pmatrix}A_2&0\\(p,q)&r_0\end{pmatrix},\qquad
+ (bc)(A_2(b,c)^{\mathsf T})=\lambda bc
+\]
+となる。ここでは下段を$(p,q,r_0)$と読む。
+$A_2$は対角または反対角であり、$\det A_2=\epsilon\lambda$、$\epsilon=\pm1$と置く。
+(Z2)の$Q$と$R$の$d$係数は
+\[
+ r_0=\epsilon t,\qquad \det A_2=t^2
+\]
+を強制する。
+$J=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$とすれば、
+$R$の$b,c$成分が零である条件は
+\[
+ (w_b,w_c)^{\mathsf T}=-tJ A_2^{-\mathsf T}(p,q)^{\mathsf T}
+\]
+であり、$w_d$だけが自由である。
+
+$A_2=tC^{\mathsf T}$、$(p,q)^{\mathsf T}=tv$、$w_d=th$と置くと、$C\in\mathcal N$となる。
+全ての実際の生成元行列は
+\[
+ t\begin{pmatrix}
+ 1&-(JC^{-1}v)^{\mathsf T}&h\\
+ 0&C&v\\
+ 0&0&\epsilon(C)
+ \end{pmatrix}
+\tag{Z3}
+\]
+である。$C=I_2$の部分を$(v_b,v_c,h)$で書くと
+\[
+ N(v_b,v_c,h)=
+ \begin{pmatrix}
+ 1&-v_c&-v_b&h\\0&1&0&v_b\\0&0&1&v_c\\0&0&0&1
+ \end{pmatrix}.
+\]
+行列積では、$h$に$-v_cv_b'-v_bv_c'$が加わる。
+従って$u=h+v_bv_c$を使えば$(v_b,v_c,u)$は加法座標となり、この核は$\mathbb G_a^3$である。
+$\operatorname{diag}(1,C,\epsilon(C))$による共役は、これらの座標へ
+$(v,u)\mapsto(\epsilon(C)Cv,\epsilon(C)u)$と作用する。
+(Z3)の先頭成分によって共通スカラー$t$は独立に分離でき、表示した全自己同型群を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-alpha-complete-finite-classification}
+定理\ref{thm:cy-three-alpha}のalpha十九係数中心拡大族の全範囲を、
+有限な許容条件、有限個の同型比較、および全自己同型の明示的記述として分類した。
+\end{corollary}
+\begin{proof}
+$F=H|_{a=0}$が非零かつ被約なら、系\ref{cor:cy-alpha-reduced-leading-complete}が全範囲を覆う。
+非零かつ非被約の三次式は、代数閉体上で二重直線と別の直線、または三重直線に限られる。
+これらは定理\ref{thm:cy-alpha-double-line}, \ref{thm:cy-alpha-triple-line}で覆われる。
+$F=0$は本定理の二対象だけである。
+$F$の射影曲線型、被約性、零であることは、元の全同型式で保存される。
+従って異なる先頭型の間に同型はなく、各節の全比較を合わせれば網羅性を得る。
+滑らかな先頭式では、定理\ref{thm:cy-alpha-smooth-cubic}の四次行列階数66の条件を保持する。
+この有限正則性条件を、滑らかさだけで代用してはいない。
+\end{proof}
+
+\texttt{verify\_cy\_alpha\_zero\_leading.py}は、全係数の偏導行列とTaylor変換、
+二つの対象の定数非零小行列式、全正規化群の両成分に対する実際の同型行列、
+三次元加法群とその全作用を検証する。
+他の外積型との接合は定理\ref{thm:cy-complete}に従う。

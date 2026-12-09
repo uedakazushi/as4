@@ -1,0 +1,31 @@
+\clearpage
+\section{完全二変数射影の混合階数二型の全排除}
+\label{sec:scalar-quarter-zero-commutators-line-q02-excluded}
+\begin{proposition}\label{prop:scalar-quarter-zero-commutators-line-q02-excluded}
+対称射影 $Q_{0,2}=\langle a^2,ab,b^2,ac-bd,ad,bc\rangle$ を持つ
+スカラー中山 $\pm iI$、実交換子零の AS 正則対象は存在しない。
+\end{proposition}
+\begin{proof}
+完全十八次元巡回核の混合 $cd$ 行は $(v_7,v_{14},v_{17},0,0,0)$ である。
+この全行が零なら、$a=b=0$ とした関係の制限は全て零なので、
+二生成元自由代数への全射を得て所要増大に反する。
+よって二変数形式 $f=v_7a^2+v_{14}ab+v_{17}b^2$ は非零である。
+
+任意の $M\in\mathrm{GL}_2$ に対し、$\langle a,b\rangle$ 上を $M$、
+$\langle c,d\rangle$ 上を $M^{-\mathsf T}$ とするブロック対角変換は $Q_{0,2}$ を保つ。
+実際、混合超平面の汎関数は $\ell(ac)=\ell(bd)=1$、他を零と取れ、
+変換後は $M^{\mathsf T}M^{-\mathsf T}=I$ により同じ汎関数となる。
+従って $f$ には任意の二変数基底変更が作用し、その外に非零倍率が掛かるだけである。
+標数零の代数閉体上、非零二変数二次式は階数一と二の二軌道に尽くされるから、
+トップの倍率も用いて
+\[
+ (v_7,v_{14},v_{17})=(1,0,0)\quad\text{または}\quad(0,1,0)
+\]
+とできる。この帰着は平方型と二相異なる一次因子型を全て含む。
+
+それぞれの全原始八次 Pfaffian と $h\operatorname{Pf}(C_{SS})-1$ を
+有理数上で再生成した局所化イデアルは、どちらも単位である。
+検証器は完全巡回核、上記ブロック変換の全成分、二つの原始単位計算、
+元の全イデアル列の剰余を厳密に確認した。
+従って階数六と $SS$ 可逆性が両立する候補はなく、結論を得る。
+\end{proof}

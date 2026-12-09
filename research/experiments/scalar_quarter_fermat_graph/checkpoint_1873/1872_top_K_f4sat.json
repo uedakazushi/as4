@@ -1,0 +1,25 @@
+{
+  "input_metadata": {
+    "equations": 16,
+    "variables": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6",
+      "v7",
+      "v8",
+      "x",
+      "y",
+      "z"
+    ],
+    "characteristic": 469762049,
+    "serialization": "Native rational coefficients;only constant denominators cleared;every expanded integer equation independently flat-roundtripped"
+  },
+  "result": {
+    "timeout_seconds": 180
+  },
+  "seconds": 180.08740064298036,
+  "scope": "Finite field discovery only. F4sat first15 borderPf saturated by xyz*v1*P,not an equationforcingthisproductzero;no QQ proof."
+}

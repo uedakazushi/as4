@@ -1,0 +1,92 @@
+{
+  "status": "PASS_EXACT_PBW_CANDIDATE_AND_CONDITIONAL_COVER",
+  "scope": "One actual original AS4 candidate, exact ordered PBW/Ore presentation; fullcandidatecover uses eleven separately QQcertified necessities.",
+  "v": [
+    "0",
+    "-1",
+    "0",
+    "0",
+    "-1/2",
+    "0",
+    "0",
+    "0",
+    "-1",
+    "0",
+    "1",
+    "0"
+  ],
+  "original_P": "1",
+  "final_unconstrained_v0_border_values": [
+    [
+      [
+        6,
+        8
+      ],
+      "-z/2"
+    ]
+  ],
+  "candidate_C_rank": 6,
+  "ordered_alphabet": [
+    "b",
+    "a",
+    "d",
+    "c"
+  ],
+  "rules": {
+    "(0, 1)": {
+      "(1, 0)": "I"
+    },
+    "(3, 0)": {
+      "(0, 3)": "I"
+    },
+    "(3, 1)": {
+      "(1, 3)": "-I",
+      "(0, 0)": "1 + I"
+    },
+    "(2, 3)": {
+      "(3, 2)": "I"
+    },
+    "(2, 0)": {
+      "(0, 2)": "I",
+      "(3, 3)": "1 - I"
+    },
+    "(2, 1)": {
+      "(1, 2)": "I",
+      "(0, 0)": "-1 + I",
+      "(0, 3)": "2"
+    }
+  },
+  "overlaps": [
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      3,
+      0,
+      1
+    ]
+  ],
+  "original_256_scalar_cyclic_identity": true,
+  "original_flattening_ranks": [
+    1,
+    4,
+    6,
+    4,
+    1
+  ],
+  "AS_argument": "Original six relations equal six ordered PBW rules; all four degree-three overlaps resolve exactly. Therefore PBW=>Koszul and HS4. Actual quadratic dual14641/zero5 from2507 equals apolar Frobenius algebra (all original contraction ranks); Koszul/Frobenius duality=>AS4. Or homogeneous iterated Ore extension with invertible diagonal automorphisms.",
+  "full_graded_Aut": "Gm because original fixedprojection stabilizer modulo scalars is trivial (QBN7/8 formIV).",
+  "seconds": 0.4706160629866645
+}

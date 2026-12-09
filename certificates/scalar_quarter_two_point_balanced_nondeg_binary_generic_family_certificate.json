@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "scope": "CONSTRUCTED GENERIC AS4 FAMILY ONLY. At leasttwoAS4isomorphismclassespergenericfixedbinaryprojection;ambientcandidatecompletenessandspecialfiberregularityOPEN.",
+  "original_cyclic_constraint_rank": 54,
+  "original_kernel_dimension": 12,
+  "original_border_pfaffians": 15,
+  "input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_generic_family.json",
+  "input_sha256": "b1be4f1f4193fd2c5557d54c655eeda0df9b65e496d257ce152cd04327e2954e",
+  "base": "QQ(i)(t);T=t\u00b2,A=T\u00b2-25T+36,Delta=(T-4)(4T-7)",
+  "tower": "eta\u00b2=Delta,mu=(-t*(T\u00b2-23T+40)+6eta)/(4A),r\u00b2=(T-4)*(T\u00b2-8T+10+4t*(T-8)mu)/(2A),Z\u00b3=f; finiteetalealgebra,irreducibilityofcubicNOTassumed.",
+  "coordinate_scale": "u=Z*v;D(u)=3u1+2u8=Z;originalC=N(t)u;noZdivisioninPfaffiancheck",
+  "normP": "6561*(t - 2)**10*(t - 1)**8*(t + 1)**8*(t + 2)**10*(t**4 - 8*t**2 + 25)*(625*t**4 - 3074*t**2 + 7921)**3/(68719476736*(t**4 - 25*t**2 + 36)**12)",
+  "normf": "(t - 2)**6*(t + 2)**6*(625*t**4 - 3074*t**2 + 7921)**3/(16777216*(t**4 - 25*t**2 + 36)**6)",
+  "normS": "(t - 2)**2*(t + 2)**2*(t**4 - 8*t**2 + 25)/(t**4 - 25*t**2 + 36)**2",
+  "finite_etale_base_open": "Invert A*(T-4)*(4T-7)*(T-1)*(T\u00b2-8T+25)*(625T\u00b2-3074T+7921); contains t=0. Explicitrank6familyonthisopen,ASassertionGENERICPOINTONLY.",
+  "original_specialization_all12_seed_coordinates": true,
+  "all12_zero_fiber_AS_dependency": "certificates/scalar_quarter_two_point_balanced_nondeg_binary_zero_complete_certificate.json",
+  "fixed_AS_dependency_sha256": "4a777439bd4788551d255f0ed9459db9d9ff84a0ba6e89980272dbb4c03981a5",
+  "generic_Koszul_proof": "Finiteetale12coveroverconnectedbaseopencontaining0,soeverygenericcomponentmeetst0. All12t0pointsareoriginalrank6candidatesofthecompletelyprovedASQbb+ccfiber. FiniteMacaulayminorsandoriginalWgivethefiniteflatFrobeniusE14641/zero5onneighborhoodsofthezerofiber. Eachfiniteinternal-degreebarcomplexhasoffdiagonalhomology0atspecialASpoint;semicontinuitygivesgenericToroffdiagonal0forALLdegrees. HencegenericE/A Koszul,andfiniteFrobeniusdualitygivesAS4HS4. DoesNOTassertasingleopenofKoszulnessfrominfinitelymanyopens.",
+  "cubic_descent": "All256coefficientsofWtilde=Z*G(1/Z)^tensor4*WscaledlieinQQ(i)(t,eta,r);originalscalarcyclicidentitiesfreshlyrechecked.",
+  "constructed_family_full_isomorphisms": "Withinconstructedgenericfamily,allr/ZchoicesareonefreeS3orbitforeachmu;twoindependentmuvaluesaretwodistinctfullgradedisomorphismclassesatfixedgenerict. Acrossbinaryprojections,only(t,eta)->(-t,-eta),sofullgenericinvariants(T,Y=t*eta),Y\u00b2=T*(T-4)*(4T-7). AllgradedAutGm. NongradedisomorphismexistenceviaBell-Zhang;notallungradedautomorphismsgraded.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "NoexhaustivenessofallgenericAScandidatesontheseprojections.",
+    "NoASclaimforallclosedparametersoftheexplicitrank6open;finiteexceptions/Koszuluniformityremainopen.",
+    "Generalx/yQ,otherglobalstrataandindependentauditsremainopen."
+  ]
+}

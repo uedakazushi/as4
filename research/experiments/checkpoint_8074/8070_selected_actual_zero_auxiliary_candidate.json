@@ -1,0 +1,61 @@
+{
+  "candidate_index": 0,
+  "candidate": {
+    "file": "work/8069_zero_aux_candidate0_scalars.bin.gz",
+    "raw_sha256": "e519a95bf37df9c464256d85539e1087945b98d46567fc1b8ef215c47964a25e",
+    "input_raw_sha256": "f5c588aa71b7fd0636bc9d6328a15c665dcc967aba7538c6a0a6ca6e663c345d",
+    "source_a": 54,
+    "pivot_word": 8589934609,
+    "donors": [
+      1496,
+      1470
+    ],
+    "source_ops_file": "work/8069_zero_aux_candidate0_source_ops.bin.gz",
+    "source_ops_raw_sha256": "479b6c11ce67701b3c93ea47c314770974a26409ef17e9f42aef8bdd60991958",
+    "source_AXPY_summands": 2,
+    "expected_unit_polynomial": "1",
+    "actual_zero_source_certificate": "work/8066_unit9_source_mass.json",
+    "actual_source_A_all_rows_zero": true,
+    "unknown_polynomial_inverse_used": false
+  },
+  "preview": {
+    "status": "EXACT_FULL_SOURCE_MULTI_AXPY_PREVIEW_KNOWN_UNIT_PIVOT_NO_MATRIX_OPERATION_APPLIED",
+    "input_raw_sha256": "f5c588aa71b7fd0636bc9d6328a15c665dcc967aba7538c6a0a6ca6e663c345d",
+    "scalar_raw_sha256": "e519a95bf37df9c464256d85539e1087945b98d46567fc1b8ef215c47964a25e",
+    "source_a": 54,
+    "donors": 2,
+    "pivot_word": 8589934609,
+    "source_A_terms_before": 0,
+    "constructed_source_terms": 16002,
+    "constructed_source_rows": 137,
+    "exact_full_source_combination_ZZ_identities": 137,
+    "literal_pivot_raw_sha256": "9a81bba913b7ec21056528ed0ef5495f9a2f3b8f0194dff8cd9fd39d2c9b811a",
+    "target_previews": [
+      {
+        "key": 6000,
+        "terms_before": 113090,
+        "terms_after": 124488,
+        "rows_after": 141
+      },
+      {
+        "key": 6001,
+        "terms_before": 117832,
+        "terms_after": 129587,
+        "rows_after": 141
+      },
+      {
+        "key": 6002,
+        "terms_before": 103597,
+        "terms_after": 114678,
+        "rows_after": 141
+      }
+    ],
+    "total_target_terms_before": 334519,
+    "total_target_terms_after": 368753,
+    "seconds": 16.4624
+  },
+  "all_preview_target_NN": [
+    368753,
+    368753
+  ]
+}

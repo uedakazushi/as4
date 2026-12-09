@@ -1,0 +1,80 @@
+\clearpage
+\section{非被約四基点を持つJordan型PBW代数}
+\begin{theorem}\label{thm:scalar-quarter-nonreduced-211-pbw}
+次の六関係で定める次数付き代数 $J$ は、大域次元四、
+Hilbert級数 $(1-t)^{-4}$、中山行列 $iI$ を持つAS正則代数である：
+\[
+\begin{aligned}
+ab&=ba+ib^2,& dc&=-cd,\\
+cb&=-\frac{1+i}{2}bd,& db&=-(1+i)bc,\\
+ca&=-\frac{1+i}{2}ad+\frac{1-i}{2}bd,&
+da&=-(1+i)ac+(1-i)bc.
+\end{aligned}
+\]
+実交換子次元は零で、対称射影の基点スキームは
+$[1:0:0:0]$ の $b$ 方向の二重点と、二つの単純点
+$[0:0:1:0],[0:0:0:1]$ からなる。
+次数付き自己同型群は
+$\mathbb G_m^2\times\mathbb G_a\times C_2$ である。
+普遍係数の $i\mapsto-i$ によって中山 $-iI$ 版も得られる。
+\end{theorem}
+\begin{proof}[PBW性と正則性]
+$b<a<c<d$ の次数辞書式順序で六関係をそのまま規則に取る。
+先頭語は $ab,ca,cb,da,db,dc$ であり、四つの臨界語
+$dca,dcb,dab,cab$ の両側簡約は全て一致する。
+従って標準単項式は $b^r a^s c^t d^u$ であり、
+$H_J=(1-t)^{-4}$、二次PBW性からKoszulである。
+
+右巡回を $\tau$ として
+$\operatorname{cyc}_i(v)=\sum_{j=0}^3(-i)^j\tau^j(v)$ と置く。
+四次テンソル
+\[
+\begin{aligned}
+w=\operatorname{cyc}_i\bigl(&\tfrac i2(abcd+abdc)
+ +\tfrac12(acdb+adcb)\\
+ &+\tfrac{1+i}{2}acbc+\tfrac{1+i}{4}adbd
+ +\tfrac12(bbcd+bbdc)\bigr)
+\end{aligned}
+\]
+は $\tau(w)=iw$ を満たす。
+その $(2,2)$ 中間行列の階数は六で、像は表示した六関係の空間に等しい。
+$(1,3),(3,1)$ 中間行列の階数はいずれも四である。
+これらは表示した有限テンソルの厳密な係数計算で確認する。
+巡回恒等式により $w$ は二次双対の四次トレースへ降りる。
+Koszul性とHilbert級数から二次双対の次元列は $1,4,6,4,1$ であり、
+上の三つの階数は全相補次数の積対が非退化であることを示す。
+従って双対はFrobeniusで、Koszul双対性により $J$ はAS正則である。
+本稿の規約 $(\nu\otimes\mathrm{id}^{\otimes3})\tau(w)=-w$ により $\nu=iI$ となる。
+
+六関係の対称射影は独立で、厳密に
+\[
+U=\langle b^2,ac,ad,bc,bd,cd\rangle
+\]
+を張る。従って純交換子との交わりは零である。
+この可換二次イデアルの基点スキームは記述した長さ四の標準模型である。
+特に四独立単純点の一覧とは基点スキームによって分離される。
+\end{proof}
+\begin{proof}[全自己同型群]
+自己同型は可換化の基点スキームを保つ。
+二重点は一意なので、その支持と接方向を保ち、単純二点だけを交換し得る。
+このスキームの全線形安定化群は、単純点を交換しない場合
+\[
+a\mapsto Aa+Bb,\quad b\mapsto Db,\quad c\mapsto Cc,\quad d\mapsto Ed,
+\qquad ADCE\ne0
+\]
+であり、交換する場合は末尾を $c\mapsto Cd,d\mapsto Ec$ に置き換える。
+例えば座標環を $k[\epsilon]/(\epsilon^2)\oplus k\oplus k$ と見れば、
+可逆元による乗法と成分の代数自己同型が正確にこの安定化群を与える。
+
+二次双対のトップが一次元なので、自己同型は $w$ の直線を保つ。
+せん断 $a\mapsto a+\lambda b$ は $w$ を固定する。
+残る対角作用について $bbcd,abcd,acbc$ の係数を比較すると
+$A=D,C=E$ が必要であり、この条件で全係数は同一倍率 $A^2C^2$ となる。
+交換する場合は同じ比較から $A=D,E=2C$ が必要十分である。
+従って恒等成分は、独立な共通スカラー $(a,b)$、共通スカラー $(c,d)$、
+および $a\mapsto a+\lambda b$ からなる $\mathbb G_m^2\times\mathbb G_a$ である。
+$c\mapsto d/\sqrt2,d\mapsto\sqrt2c$ は位数二で、この恒等成分と可換である。
+これで表示した直積群を得る。
+\end{proof}
+この定理は非被約 $2+1+1$ 射影の一つの同型類の存在と全自己同型群を述べる。
+同じ射影を持つ全係数の網羅性は後節で証明する。

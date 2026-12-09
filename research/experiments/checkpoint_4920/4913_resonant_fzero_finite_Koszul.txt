@@ -1,0 +1,7 @@
+ORIGINAL_FZERO_MODEL_READY 3.3576616309583187
+POINT_QUADRATIC_READY collapsed True 5.16349203500431
+Traceback (most recent call last):
+  File "/workspace/as4/work/4913_resonant_fzero_finite_Koszul.py", line 42, in <module>
+    assert v==first;assert len({tuple(sample(c)for c in point)for point in points})==6
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

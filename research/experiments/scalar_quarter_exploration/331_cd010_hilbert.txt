@@ -1,0 +1,28 @@
+A
+5 []
+9 []
+NATIVE DEGREE 2 dimension 10 elapsed 0.0028852319810539484
+NATIVE DEGREE 3 dimension 22 elapsed 0.015939924982376397
+NATIVE DEGREE 4 dimension 46 elapsed 0.07886918302392587
+NATIVE DEGREE 5 dimension 95 elapsed 0.3379820989794098
+DIMS [1, 4, 10, 22, 46, 95]
+REL [('aa', '1'), ('cb', '-2*I*xi5/xi4'), ('cd', '1'), ('da', '1 - I'), ('dc', '-I')]
+REL [('ac', '1'), ('dc', '-1')]
+REL [('ad', '1'), ('cd', '1'), ('da', '-I'), ('dc', '-I')]
+REL [('bc', '1'), ('cb', '1'), ('cd', 'I*xi4/xi5'), ('da', 'xi4*(1 + I)/xi5'), ('dc', 'xi4/xi5')]
+REL [('ca', '1'), ('cd', '-1')]
+REL [('dd', '1')]
+B
+5 []
+9 []
+NATIVE DEGREE 2 dimension 10 elapsed 0.0027780200471170247
+NATIVE DEGREE 3 dimension 22 elapsed 0.02382774301804602
+NATIVE DEGREE 4 dimension 46 elapsed 0.139998683007434
+NATIVE DEGREE 5 dimension 95 elapsed 0.4254077920340933
+DIMS [1, 4, 10, 22, 46, 95]
+REL [('aa', '1')]
+REL [('ac', '1'), ('dc', '-1')]
+REL [('ad', '1'), ('cd', 'I'), ('da', 'I'), ('dc', '1')]
+REL [('bc', '1'), ('cd', '-xi4/(2*xi5)'), ('da', 'xi4*(-1/2 + I/2)/xi5'), ('dc', 'I*xi4/(2*xi5)'), ('dd', 'I*xi4/(2*xi5)')]
+REL [('ca', '1'), ('cd', '-1')]
+REL [('cb', '1'), ('cd', '-xi4/(2*xi5)'), ('da', 'xi4*(-1/2 + I/2)/xi5'), ('dc', 'I*xi4/(2*xi5)'), ('dd', '-I*xi4/(2*xi5)')]

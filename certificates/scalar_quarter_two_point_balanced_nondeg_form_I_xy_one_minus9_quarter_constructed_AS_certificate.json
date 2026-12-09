@@ -1,0 +1,262 @@
+{
+  "status": "PASS_CLOSED_MINUS9_AND_QUARTER_CONSTRUCTED_AS_AND_DELTA7_OPEN",
+  "scope": "Allclosedq=x³=-9 or-1/4 on t0,xy1: constructed Punit locus eight reduced KoszulASpoints/fourconstructedclasses per fixedprojection/Nak sign/AutGm. Recover twoqvalues and reduce Delta9 to Delta7; no ambientexhaustion.",
+  "input_sha256": "f228b7a6fdfcd3506e374b4587cd56756699aba093561271397bc8cf282c4237",
+  "new_a_plus_d_chart": {
+    "status": "PASS_SEMILOCAL_GENERIC_CURVE_CONSTRUCTED_AS_MINOR_CHART",
+    "branch": "quadratic",
+    "n_factor_count": 1,
+    "n_target_degree": 3,
+    "accepted_norms": 197,
+    "rejected_nonunit_minors": 58,
+    "all_source_and_point_coefficients_regular": true,
+    "all_inverse_norms_unit_at_all_target_roots": true,
+    "filtration": {
+      "dimensions": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "colon_table": {
+        "36": [
+          22,
+          3,
+          36
+        ],
+        "22": [
+          8,
+          1,
+          31
+        ],
+        "31": [
+          15,
+          4,
+          23
+        ],
+        "23": [
+          13,
+          0,
+          25
+        ],
+        "25": [
+          8,
+          5,
+          22
+        ],
+        "8": [
+          1,
+          2,
+          13
+        ],
+        "13": [
+          2,
+          3,
+          10
+        ],
+        "10": [
+          1,
+          4,
+          15
+        ],
+        "15": [
+          2,
+          5,
+          8
+        ],
+        "2": [
+          0,
+          1,
+          2
+        ],
+        "1": [
+          0,
+          0,
+          1
+        ]
+      },
+      "ideal_dimensions": {
+        "0": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "36": [
+          0,
+          4,
+          6,
+          4,
+          1
+        ],
+        "22": [
+          0,
+          3,
+          6,
+          4,
+          1
+        ],
+        "31": [
+          0,
+          3,
+          6,
+          4,
+          1
+        ],
+        "23": [
+          0,
+          3,
+          6,
+          4,
+          1
+        ],
+        "25": [
+          0,
+          3,
+          6,
+          4,
+          1
+        ],
+        "8": [
+          0,
+          2,
+          5,
+          4,
+          1
+        ],
+        "13": [
+          0,
+          2,
+          5,
+          4,
+          1
+        ],
+        "10": [
+          0,
+          2,
+          5,
+          4,
+          1
+        ],
+        "15": [
+          0,
+          2,
+          5,
+          4,
+          1
+        ],
+        "2": [
+          0,
+          1,
+          3,
+          3,
+          1
+        ],
+        "1": [
+          0,
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "basis_words": {
+        "0": [
+          0
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "4": [
+          1
+        ]
+      },
+      "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+    },
+    "seconds": 120.22408896600245,
+    "all_literal_points_and_norms_match": true
+  },
+  "closed_geometry": {
+    "status": "PASS_CLOSED_MINUS9_QUARTER_GEOMETRY_AND_OLD_CERTIFICATE_UNIT_GCDS",
+    "records": [
+      {
+        "branch": "rational",
+        "target": "9*n^6-1",
+        "all_old_source_point_and_inverse_norm_factors_coprime": true
+      },
+      {
+        "branch": "rational",
+        "target": "n^6-4",
+        "all_old_source_point_and_inverse_norm_factors_coprime": true
+      },
+      {
+        "branch": "quadratic",
+        "target": "n^3-3",
+        "all_old_source_point_and_inverse_norm_factors_coprime": true
+      },
+      {
+        "branch": "quadratic",
+        "target": "4*n^6-1",
+        "all_old_source_point_and_inverse_norm_factors_coprime": true
+      },
+      {
+        "quarter_infinity_branch_f_sign": 1,
+        "all_original_C_coefficients_regular": true,
+        "homogeneous_conics_zero": true,
+        "original_principal_Pf_zero": true
+      },
+      {
+        "quarter_infinity_branch_f_sign": -1,
+        "all_original_C_coefficients_regular": true,
+        "homogeneous_conics_zero": true,
+        "original_principal_Pf_zero": true
+      }
+    ],
+    "quarter_infinity_points": "s=1,v11=0,f=+/-i*h,h^3=-1/2",
+    "quarter_no_Punit_constructed_points_at_infinity": true,
+    "closed_constructed_Punit_points_each_q": 8,
+    "closed_constructed_classes_per_Nak_sign_each_q": 4,
+    "graded_automorphism_group": "Gm",
+    "ambient_exhaustion": false,
+    "seconds": 0.15383785299491137
+  },
+  "recovered_q_values": [
+    "-9",
+    "-1/4"
+  ],
+  "constructed_Punit_points_per_fixedprojection": 8,
+  "constructed_classes_per_Nak_sign": 4,
+  "graded_automorphism_group": "Gm",
+  "new_open_polynomial": "q*(q^2-1)*(9*q+1)*(q+25)*(q^2+34*q+1)",
+  "remaining_nonzero_q_values": [
+    "1",
+    "-1",
+    "-1/9",
+    "-25",
+    "-17+12sqrt2",
+    "-17-12sqrt2"
+  ],
+  "ambient_exhaustion_proved": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 121.38606480698218
+}

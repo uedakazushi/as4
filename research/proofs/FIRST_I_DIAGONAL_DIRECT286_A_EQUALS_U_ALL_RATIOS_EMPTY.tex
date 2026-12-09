@@ -1,0 +1,86 @@
+\subsection{反転不変な実位相による全非例外比率での $A=u$ の排除}
+\label{subsec:first-i-diagonal-direct286-a-equals-u-all-ratios-empty}
+
+節\ref{thm:first-I-global-beta-unit-Q-P-affine-three-phase}の第一形式対角、
+主 Pfaffian 単元の非例外親で、全ての元 AS 対象は $A\ne u$ を満たす。
+
+\paragraph{反対側の余因子と一つの元必要式.}
+$A=u$ と仮定し、$s=u^2$, $r=uA=s$, $\ell=u(A+C)+1$ とする。
+節\ref{subsec:first-i-diagonal-direct282-e-zero-all-ratios-empty}の親単元は
+$E=s(s-1)\ell$ に等しいので $\ell$ は単元である。
+また $k,k\pm1,F=k^2+2k-1$ は既証単元である。
+節\ref{subsec:first-i-strategy279-joint-nil-phase}の元位相で $b=1$ とし、
+\[
+ d=D_z/D_v=-2(s^2-1)x_0-2sx_1-3s,\qquad Z=2x_1+1
+\]
+と置く。第二親の一成分 $a_z$ は $a_zd=uZ$ を満たす。
+$d,Z,r_z=a_z/u=Z/d$ は単元であり、
+節\ref{subsec:first-i-diagonal-direct285-r-one-all-ratios-empty}を第二冪零元へ適用すると
+$r_z\ne1$ である。従って $d-Z$ も単元である。
+$x_1=(Z-1)/2$, $x_0=-(d+sZ+2s)/(2(s^2-1))$ を元十五式に入れる。
+$M=ns-s^2-s-1$ とすると、二十四段の正の恒等式で
+\[
+ (k^2-1)(d-Z)(s+d-Z-1)M+
+ \ell(sd-Z)\bigl((k^2-1)(d-Z)+(k^2-2k-1)(s-1)\bigr)=0
+\]
+を得る。
+
+\paragraph{全域での親と位相の復元.}
+\[
+ x=\frac{d-Z}{s-1},\qquad B=\frac{sd-Z}{s-1},\qquad
+ \alpha=\frac{k^2-2k-1}{k^2-1}.
+\]
+先の式は $Mx(x+1)+\ell B(x+\alpha)=0$ に等しい。
+$x$ と $1-\alpha=2k/(k^2-1)$ は単元なので
+\[
+ t=\frac{B+(M/\ell)x}{x(1-\alpha)},\qquad
+ M=-\ell t(x+\alpha),\qquad B=t x(x+1)
+\]
+を得る。最後の二式は前の等式を代入して両辺を掛け戻せばよく、
+$x+1$ や $x+\alpha$ の値には依存しない。
+従って $d=x(t(x+1)-1)$, $Z=x(t(x+1)-s)$,
+$n=(s^2+s+1-\ell t(x+\alpha))/s$ である。
+元十五行にこれらを戻すと、残る元位相 $Y=x_2$ は全行に一次以下である。
+元行を $0,\ldots,14$ と数えたとき、第十行の実際の $Y$ 係数は
+\[
+ 4x s(s-1)(s+1)(k-1)^2(k+1)
+\]
+という単元である。$Y$ は一意に復元でき、他の十四行からこれを消去する。
+
+\paragraph{実生成元反転で不変な五座標.}
+実際の反転 $\mathcal J:(a,b,c,d_{\rm gen})\mapsto(d_{\rm gen},c,b,a)$ は
+親に $(u,A,C)\mapsto(u^{-1},A^{-1},uC/A)$ として作用する。
+従って $A=u$ を保ち、$r'=s'=1/s$, $\ell'=\ell/s$, $n'=n$, $k'=k$ である。
+元二次対合を $B_v(\xi,\eta)=w(v,\xi,v,\eta)$ とする。
+反転後の標準冪零元は $v'=-u\mathcal Jv$, $z'=-u^{-1}\mathcal Jz$ である。
+$B_v$ の根基に $b-u^{-1}c$ と $Aa+Cc+d_{\rm gen}$ が入るので、
+$B_v(d_{\rm gen},b)=-A D_v/u$。同様に $B_z(d_{\rm gen},b)=-u a_z D_z$ である。
+従って第230版の全体共通尺度を $\lambda\ne0$ とすると
+\[
+ D'_v=-\lambda rD_v,\qquad D'_z=-\lambda r_zD_z,\qquad
+ d'=Z/r,\quad Z'=d/r .
+\]
+最後の等式には第二親の反転 $r'_z=1/r_z$ と $Z'=r'_zd'$ を用いた。
+これで $x'=x$, $B'=B/s$, $M'=M/s^2$, $t'=t/s$ を得る。
+\[
+ a=s+s^{-1},\qquad L=\frac{\ell}{s+1},\qquad
+ T=\frac{t}{s+1},\qquad x,\ k
+\]
+は全て反転不変である。
+
+十四式に $\ell=(s+1)L$, $t=(s+1)T$ を戻し、$s$ の単元冪を各行から除く。
+$s^2-as+1=0$ で $U+Vs$ に戻すと、反転像 $U+Vs^{-1}$ も必要である。
+$s-s^{-1}$ が単元なので $U=V=0$ であり、単元内容と重複を除いて
+五変数 $a,L,x,T,k$ の二十二式が得られる。ここで
+$w=T(x+1)$ とすると $(a+2)w(w-1)+1=dZ/(sx^2)$ が単元である。
+$n,n\pm1,n-3$ の分子は
+$n=(a+1)-(a+2)LT(x+\alpha)$ によって計算する。
+
+\paragraph{単位イデアルの証明.}
+\path{certificates/first_I_diagonal_direct286_a_equals_u_all_ratios_empty.json.gz} は
+最初の二十四段に加え、この二十二式から単元 $1$ を得る千百七十八段を与える。
+\path{code/verify_first_I_diagonal_direct286_a_equals_u_all_ratios_empty.py} は
+第230版の元十五行、$A=u$ と $C=(\ell-s-1)/u$ の物理親代入、親グラフ、
+実際の第十行による消去、反転二成分、全千二百二段と全整除の余りを
+有理多項式で検証する。これで $A=u$ の全親・全位相が排除される。
+反対の中山符号は既証の Gaussian 共役で得られる。

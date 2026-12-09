@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "parameter_domain": "u(1+4u^4)!=0",
+  "quartic": "Q=baab-abba",
+  "normality_inside_base": "Q*x=i*x*Q",
+  "base_quotient_Hilbert_series": "(t**2 + 1)/(t - 1)**2",
+  "base_quotient_ambiguities": 45,
+  "base_quotient_basis_size": 8,
+  "quartic_base_normal_form": [
+    [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      "(0 + -1*I)*u**2/(4 + 0*I)"
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      "u**2/(4 + 0*I)"
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      "(0 + 1*I)*u**2/(4 + 0*I)"
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      "(-1 + 0*I)*u**2/(4 + 0*I)"
+    ]
+  ],
+  "nonzerodivisor_reason": "The quotient basis gives H_(B/QB)=(1-t^4)H_B, so the kernel of multiplication by Q is zero. Left B-freeness transfers injectivity to A, and normality gives right injectivity.",
+  "regular_central_power": "Q^4 is central and a nonzerodivisor,degree16",
+  "limitations": [
+    "A is not asserted finite over its center."
+  ]
+}

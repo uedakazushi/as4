@@ -1,0 +1,14 @@
+AD_LINEARIZED_EVEN_MODULE_EXIT 0 0.5328570519995992    ? `poly` ^ `number` failed
+   ? expected `poly` ^ `int`
+   ? error occurred in or before work/5199_Sunit_AD_even_Hcubic_lift.sing line 10: ` 8*H^2*y^3/3 - 32*H^2/3 - 8*H*x^2/3 - 4*H*x*y^2 + 28*H*y/3 + 4*x^2*y/3 - 4*x];`
+   ? expected module-expression. type 'help module;'
+   ? `poly` ^ `number` failed
+   ? expected `poly` ^ `int`
+   ? error occurred in or before work/5199_Sunit_AD_even_Hcubic_lift.sing line 11: `H^2*x^2 - 8*H^2*x*y^2 - 16*H^2*y + 4*H*x^2*y + 20*H*x + 8*H*y^2 - 4*x*y - 12];`
+   ? expected module-expression. type 'help module;'
+LINEARIZED_EVEN_Q_TARGET_BEGIN
+   ? `II` is not defined
+   ? error occurred in or before work/5199_Sunit_AD_even_Hcubic_lift.sing line 13: `matrix TT=lift(II,TARGET);`
+   ? expected matrix-expression. type 'help matrix;'
+   ? `II` is not defined
+   ? error occurred in or before work/5199_Sunit_AD_even_Hcubic_lift.sing line 14: `forif (!(col<=ncol 

@@ -1,0 +1,50 @@
+\subsection{二固有値混合型の両対合非零で $j=0$ の分類}
+\begin{theorem}\label{thm:minus-zero-rank-five-mixed-quadratic-open-zero-j}
+定理\ref{thm:minus-zero-rank-five-mixed-quadratic-open}の $ut\ne0$, $j=0$ の正則対象を次で尽くす。
+$g\ne0$ が必要であり、$D=t^2-\epsilon u^2$ に対し $D/t=1$ と正規化する。
+$R=t/u$ を用いると正則係数は
+\[
+ Rg(R^2-\epsilon)\ne0,\qquad g(R+v)\ne1\quad(v^2=\epsilon)
+\]
+を満たす全ての $(R,g)$ で、全て四次元 Koszul AS 正則である。
+$\epsilon=0$ では $Rg\in k\setminus\{0,1\}$ が完全同型不変量である。
+$\epsilon=1$ では $(R,g)\sim(-R,-g)$ だけを課す。両表とも自己同型群は次数倍率で、
+単冪元は恒等元のみ、その中央化群は全群である。
+\end{theorem}
+\begin{proof}
+必要性と $g=0$ の全排除は上記の定理による。$D/t=1$ の表示で
+\[
+ \begin{aligned}
+ &u=R/(R^2-\epsilon),\quad t=Ru,\quad f=1/R,\quad e=-1,\\
+ &a=4f(f-g)/g+f^2/u,\quad i=-Rg,\quad P=R^2g-R,\quad b=d=j=k=0 .
+ \end{aligned}
+\]
+残る係数は同定理の三角式で与える。
+
+定理\ref{thm:minus-zero-rank-five-mixed-quadratic-boundary-final}の四点
+$X,Y,b_0,b'_0$ を用いる（ここで $b_0=\epsilon p+q$, $b'_0=-\epsilon p+q$）。
+二平面 $E=\langle X,Y\rangle$, $F=\langle b_0,p\rangle$ に対して
+\[
+ w_1=(-IR,IR,0,1),\qquad w_2=(R/(R+\epsilon),1,0,0),\qquad
+ E'=\langle Y,w_1\rangle,\quad F'=\langle b_0,w_2\rangle .
+\]
+$T_E,T_F$ のブロックは前掲の二族と同じ支持にあり、それぞれ
+\[
+ \begin{pmatrix}1&gR\\R&-gR^2\end{pmatrix},\qquad
+ \begin{pmatrix}1&R\\-gR&gR^2\end{pmatrix}
+\]
+でとれる。行列式は $-2gR^2,2gR^2$、一文字縮約の核の候補 $kp$ は $pp$ 行の
+自己対合 $u\ne0$ で排除できる。二ブロックの六列への所属、四零積、
+四つのコロンの包含と階数上界は $\mathbb Q(I)(R,g)$ で直接検証した。
+$\epsilon=0$ で $Rg(Rg-1)$、$\epsilon=1$ で
+$Rg(R^2-1)(gR+g-1)(gR-g-1)$ を可逆とするだけで、
+四点の左右評価の三次小行列式と四平面の五次小行列式のそれぞれ一つが単元となる。
+添字は付属検証器に記した。従って全特殊化で四平面のコロンと
+Koszul filtration が成立し、主張した正則性が従う。
+
+最後に定理\ref{thm:minus-zero-rank-five-mixed-quadratic-open}の同型公式で
+$D'=D$ と $t'=\sigma t$ なので、正規化を保つには $\sigma=1$ が必要である。
+従って $(R,g)\mapsto(\lambda R,g/\lambda)$ となる。
+$\epsilon=0$ では $\lambda$ は任意、$\epsilon=1$ では $\lambda=\pm1$ である。
+$R\ne0$ により自己比較では $\lambda=1$。二表は第六形式の補固有線上の平方の零非零で区別される。
+\end{proof}

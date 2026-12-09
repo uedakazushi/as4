@@ -1,0 +1,41 @@
+{
+  "status": "PASS_INDEPENDENT_INTEGER_GENERATOR_QQ_SUBSPACE_MODULAR_CANONICAL_BASIS_LLL_ALL_FULL_VECTOR_SPANS_AND_TRANSFORM",
+  "recovered_vectors": 2,
+  "control": {
+    "probes": [
+      2,
+      3,
+      4
+    ],
+    "lattice_dimension": 5,
+    "exact_LLL_transform_product_verified": true,
+    "all_reduced_probe_congruences_verified": true,
+    "rows": [
+      {
+        "lattice_row": 0,
+        "max_abs_full_coefficient": "4",
+        "nonzero_coefficients": 4
+      },
+      {
+        "lattice_row": 1,
+        "max_abs_full_coefficient": "7",
+        "nonzero_coefficients": 5
+      },
+      {
+        "lattice_row": 2,
+        "max_abs_full_coefficient": "124428442408",
+        "nonzero_coefficients": 5
+      },
+      {
+        "lattice_row": 3,
+        "max_abs_full_coefficient": "209684967762",
+        "nonzero_coefficients": 5
+      },
+      {
+        "lattice_row": 4,
+        "max_abs_full_coefficient": "215829582204",
+        "nonzero_coefficients": 5
+      }
+    ]
+  }
+}

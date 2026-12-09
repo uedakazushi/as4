@@ -1,0 +1,41 @@
+{
+  "status": "CANDIDATE_STREAMED_S21_PLAIN_KNOWN_UNIT_GAUSS_FULL_LITERAL_REPLAY_PENDING",
+  "input_raw_sha256": "48641474510cb8faa5ade37dff9e8c69cfa72cea0431d409028d7c924bab1277",
+  "input_raw_bytes": 996450934,
+  "literal_lambda_raw_sha256": "",
+  "source_a": 1255,
+  "source_b": null,
+  "pivot_word": 268435504,
+  "source_axpy_operations": 0,
+  "completed_steps": 1,
+  "input_source_count": 696,
+  "output_source_count": 695,
+  "targets": 3,
+  "input_unknown_numerator_terms": 38698100,
+  "source_A_terms_before": 51509,
+  "source_A_terms_after_axpy": 51509,
+  "producer_AXPY_column_ZZ_checks": 0,
+  "Gaussian_changed_cells_pending_full_ZZ_replay": 107906,
+  "changed_columns": 331,
+  "output_rows": 325,
+  "output_cells": 214180,
+  "output_unknown_numerator_terms": 38249786,
+  "all_targets_zero": false,
+  "target_rows": [
+    325,
+    325,
+    325
+  ],
+  "target_unknown_numerator_terms": [
+    94738,
+    100545,
+    81523
+  ],
+  "output_raw_sha256": "f0b1dbc7c50010f4fd771088a887ec95d56f0ff7dafaef65524385d15a9258ed",
+  "output_raw_bytes": 999414173,
+  "trace_raw_sha256": "8cb8fdf67dc4c539661d55fb062af17aee9e0cb04eb3aa47594bad8a4af79283",
+  "trace_raw_bytes": 1351792,
+  "peak_RSS_MiB": 24.6641,
+  "seconds": 70.7625,
+  "scope": "Candidate actual source known-unit Gauss pivot with column streaming. No full equivalence PASS before separate trace replay and every actual output cell comparison."
+}

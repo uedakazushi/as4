@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Geometric structure of finite two-support five-dimensional quadric spaces whose restriction to every support plane is four-dimensional.",
+  "conclusions": [
+    "All such spaces admit the five-coefficient Hankel presentation, with independent consecutive rows, plus a quadric nondegenerate on the support line. This is an exhaustive presentation with redundancy, not an isomorphism classification.",
+    "Universal cubic identities give VU0=(S)3, no linear syzygies for U0, and exactly two linear syzygies for U.",
+    "The cyclic contraction support necessarily has dimension two and equals the equations of the support line; the unique actual commutator is its exterior square.",
+    "A concrete two-simple-point example has all plane intersections one-dimensional and two linear syzygies, but its complete three-dimensional cyclic kernel has H identically zero."
+  ],
+  "exact_checks": [
+    "Cubic kernel and all maximal minors of the canonical multiplication pencil.",
+    "Hankel commutativity identity and a reusable parameter chart.",
+    "Twelve universal cubic identities imply the precise syzygy dimension.",
+    "All support-plane intersections, two reduced local rings and syzygy dimension of the example.",
+    "Complete cyclic kernel with minors2 and32;all six H zero."
+  ],
+  "limitations": [
+    "The vector-bundle and kernel-degree arguments are written mathematical proofs, not formalized in a proof assistant.",
+    "The presentation has unresolved coordinate redundancies.",
+    "AS regularity in the remaining presentation is not yet classified.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

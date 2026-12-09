@@ -1,0 +1,202 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written;independent audit pending;novelty unsearched",
+  "scope": "Scalar +/-i,c0,four independent base points;exactly the supports listed in the witness.",
+  "support_counts": {
+    "7": {
+      "excluded_supports": 792,
+      "all_supports": 792,
+      "excluded_orbits": 38
+    },
+    "8": {
+      "excluded_supports": 495,
+      "all_supports": 495,
+      "excluded_orbits": 27
+    },
+    "9": {
+      "excluded_supports": 196,
+      "all_supports": 220,
+      "excluded_orbits": 12
+    },
+    "10": {
+      "excluded_supports": 54,
+      "all_supports": 66,
+      "excluded_orbits": 4
+    },
+    "11": {
+      "excluded_supports": 12,
+      "all_supports": 12,
+      "excluded_orbits": 1
+    }
+  },
+  "method": "All original equations reconstructed from the primitive cyclic kernel;71 expanded rational multiplier identities and13 exact Singular4.4.1 replays;only proven units divided;all nonzero chart coefficients and the Pfaffian explicitly inverted.",
+  "expanded_multiplier_records": 71,
+  "cas_replays": [
+    {
+      "support_size": 8,
+      "case": 11,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "632f7680f43ecf64e1e1b903928c81a8c937ea58d54d2ebe5807cf24e867f147"
+    },
+    {
+      "support_size": 8,
+      "case": 14,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "e36f95121344089383258b9843d3f0ec43cb7a2ba0b47c03ad71bc45267f4279"
+    },
+    {
+      "support_size": 8,
+      "case": 19,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "45bbd2de919d299684f261e98cfcfe2fa3584f5d038d0c07c5f7a1678c3026a7"
+    },
+    {
+      "support_size": 8,
+      "case": 26,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "a0a8afaaa7249dc0a590d48b91f6d5b7aac8571008de2ca2ab24c78ed185ec31"
+    },
+    {
+      "support_size": 9,
+      "case": 0,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "2646b9bedf0ab5248d3afd477f0e8a888554e7129db3b7e9283ee0b105025d6a"
+    },
+    {
+      "support_size": 9,
+      "case": 4,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "ad352e197514806d8d7306397629b5f547880e1c2032062e1f1e4af1bda16719"
+    },
+    {
+      "support_size": 9,
+      "case": 8,
+      "kind": "point",
+      "singular_version": "4.4.1",
+      "script_sha256": "673d59fc0f69a666b7fb8310d2b891d4835b54d8c4ee1d98b6d032a437875bf0"
+    },
+    {
+      "support_size": 9,
+      "case": 10,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "be2b7ae2d8181313ec3289ee32462106e4edc5e842820e6739f54df1bbb9feae"
+    },
+    {
+      "support_size": 9,
+      "case": 12,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "72846b5c0c7d399df354e3387c0c0c392d8d0025382c4d25dff4305fa79f12be"
+    },
+    {
+      "support_size": 10,
+      "case": 2,
+      "kind": "curve",
+      "singular_version": "4.4.1",
+      "script_sha256": "f4b1277dba5c4d9553f9f92b0fed5206a873af01063523848175129cd6e18f7a"
+    },
+    {
+      "support_size": 10,
+      "case": 3,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "a263bae02cf83a5f202d733a4e5a1af767e4e9525a7e3b790287e65c6d5af4c1"
+    },
+    {
+      "support_size": 10,
+      "case": 4,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "49ece8ae74429928fae49b5e9c44e67ffea9d681c3f52854e8edf02860a9c3d0"
+    },
+    {
+      "support_size": 11,
+      "case": 0,
+      "kind": "unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "5b3f5840226b6f79af885a15ce847d774d7d315ab5e2a0db7e48e5ea671378f9"
+    }
+  ],
+  "surviving_candidates": [
+    {
+      "support_size": 9,
+      "case": 8,
+      "targets": [
+        "z4",
+        "z5",
+        "z8",
+        "z10 + 2*z14",
+        "z11 + 2*z14",
+        "z0 - 4*z14**2",
+        "z1 + 4*z14**3",
+        "-4*z14**3 + z2",
+        "z13 + 4*z14**3",
+        "-4*z14**3 + z16",
+        "h - z14",
+        "g - 4*z14**2",
+        "8*z14**4 + 1"
+      ],
+      "substitution": {
+        "z4": "0",
+        "z5": "0",
+        "z8": "0",
+        "z10": "-2*z14",
+        "z11": "-2*z14",
+        "z0": "4*z14**2",
+        "z1": "-4*z14**3",
+        "z2": "4*z14**3",
+        "z13": "-4*z14**3",
+        "z16": "4*z14**3",
+        "h": "z14",
+        "g": "4*z14**2"
+      },
+      "regularity": "unproved"
+    },
+    {
+      "support_size": 10,
+      "case": 2,
+      "targets": [
+        "z4",
+        "z8",
+        "z10",
+        "-2*z14 + z5",
+        "z11 - 2*z14",
+        "-2*z14**2 + z15",
+        "z12 - 2*z14**2",
+        "4*z14**3 + z2",
+        "z1 - 4*z14**3",
+        "2*z14**2*z9 + 1",
+        "2*z0*z14**2 - 8*z14**4 - 1",
+        "8*h*z14**4 + 2*h - z14",
+        "128*g*z14**10 + 16*g*z14**6 - 1"
+      ],
+      "substitution": {
+        "z4": "0",
+        "z8": "0",
+        "z10": "0",
+        "z5": "2*z14",
+        "z11": "2*z14",
+        "z15": "2*z14**2",
+        "z12": "2*z14**2",
+        "z2": "-4*z14**3",
+        "z1": "4*z14**3",
+        "z9": "-1/(2*z14**2)",
+        "z0": "(8*z14**4 + 1)/(2*z14**2)",
+        "h": "z14/(8*z14**4 + 2)",
+        "g": "1/(16*z14**6*(8*z14**4 + 1))"
+      },
+      "regularity": "unproved"
+    }
+  ],
+  "limitations": [
+    "Seven,eight and eleven weights are empty;only one orbit survives at nine and one at ten. Candidate sufficiency for the rank equations is symbolic,not an AS regularity proof. Twelve weights remain open.",
+    "Other base geometries,independent audit and global classification remain open."
+  ]
+}

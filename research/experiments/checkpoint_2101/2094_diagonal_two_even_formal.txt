@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_rankone_diagonal_two_even_reduction.py", line 14, in <module>
+    original=reconstruct_unit_kernel([a*b,a*d,b*b-a*a,b*c,b*d-a*c,c*c+t*d*d],(t,),(t,));free=[0,2,3,4,10,11,12,13,14,15,16,20];field=s.QQ.frac_field(t);minor=DomainMatrix.from_Matrix(original['kernel'][free,:]).convert_to(field);det=s.factor(minor.det().as_expr());assert det==-16384*(t+1)
+                                                                                                                                                                                                                                                                                ^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,42 @@
+% Research derivation, not a claim that the required quotient has been found.
+\begin{proposition}
+Let $F$ be a characteristic-zero field and $A$ a finite commutative $F$-algebra
+with $\dim_F A\le24$. Assume that over $\overline F$ it has twelve distinct
+points where $P\in A$ is nonzero. Then $\dim_F A/(P)\le12$.
+If an $F$-algebra quotient $B$ of $A/(P)$ with $\dim_F B=12$ is constructed,
+then $\dim_F A=24$ and $A[P^{-1}]$ is finite etale of degree twelve.
+Its geometric points are exactly the twelve known points.
+\end{proposition}
+\begin{proof}
+Work after faithfully flat extension to $\overline F$.
+Evaluation at the twelve distinct points gives a surjection
+$A_{\overline F}\twoheadrightarrow\overline F^{12}$.
+Its kernel is comaximal with the ideal $(P)$, since $P$ is invertible in the point quotient.
+The Chinese remainder theorem gives a surjection
+$A_{\overline F}\twoheadrightarrow\overline F^{12}\times(A/(P))_{\overline F}$.
+The dimension bound implies the asserted upper bound twelve.
+For a twelve-dimensional quotient $B$, the analogous surjection
+$A_{\overline F}\twoheadrightarrow\overline F^{12}\times B_{\overline F}$
+has equal source and target dimensions, hence is an isomorphism.
+Localizing at $P$ leaves exactly the point factor.
+\end{proof}
+
+Application under the three constructed-family linear assumptions:
+use all fifteen known necessary quadrics and the thirty-three original Pfaffians
+listed in work/3944_compact_global_cost.json. Their homogeneous degree-four matrix
+has shape $495\times708$ and a specified nonzero $471$-minor with value $550$
+modulo $1009$ at $(2,3,7)$. The $v_{11}=0$ boundary has shape $330\times573$
+and a specified $330$-minor with value $311$ at the same reduction.
+These positive minors imply generic finiteness and length at most twenty-four
+for this larger necessary scheme. They do not show that the thirty-three Pfaffians
+generate the full Pfaffian ideal.
+
+For a proposed ideal $H$ over $F=\mathbb Q(x,y,t)$, computing an exact standard basis
+of $H$, checking dimension zero and length twelve, and reducing the compact
+necessary generators and $P$ exactly to zero modulo $H$ constructs the required $B$.
+Only the forward inclusion $I_{\rm compact}+(P)\subset H$ is required for this
+quotient construction. Reverse membership in the original ideal is not assumed.
+Interpolation is allowed to propose $H$ but is not a proof.
+
+No such general quotient has yet been validated. Off-axis three-linear necessity
+and the unconditional classification remain open.

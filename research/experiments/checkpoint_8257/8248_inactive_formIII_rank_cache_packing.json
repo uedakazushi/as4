@@ -1,0 +1,91 @@
+{
+  "status": "PASS_EIGHT_INACTIVE_FIXED_K2_DISCOVERY_RAW_CACHES_LOSSLESSLY_PACKED",
+  "files": [
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6406_original_k2_rational_tau_field_residual.bin",
+      "RAW_bytes": 284010586,
+      "raw_sha256": "1fb70f41825f136a142ae4ba4841bda0c3396c58d9093592418ba9a0c0f550cc",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/1fb70f41825f136a142ae4ba4841bda0c3396c58d9093592418ba9a0c0f550cc.bin.zst",
+      "compressed_bytes": 112614274,
+      "compressed_sha256": "12190505d55d88b2e29811e740a50d42aedba0219236b61071c3a3880ca9afba",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/1fb70f41825f136a142ae4ba4841bda0c3396c58d9093592418ba9a0c0f550cc.bin.zst'],stdout=open('/workspace/as4/work/6406_original_k2_rational_tau_field_residual.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6364_original_exact_tau_weak_popov_module.bin",
+      "RAW_bytes": 227739757,
+      "raw_sha256": "1dd23efed8c54b3cb680d5735084a11397da44f15bec25cc83d3ad4938520203",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/1dd23efed8c54b3cb680d5735084a11397da44f15bec25cc83d3ad4938520203.bin.zst",
+      "compressed_bytes": 87485126,
+      "compressed_sha256": "84a65ea62888259951d8dab5c504f6258f3f1f74b0431c943f146898ee6297a9",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/1dd23efed8c54b3cb680d5735084a11397da44f15bec25cc83d3ad4938520203.bin.zst'],stdout=open('/workspace/as4/work/6364_original_exact_tau_weak_popov_module.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6371_sorted_original_tau_weak_popov_module.bin",
+      "RAW_bytes": 201920470,
+      "raw_sha256": "3122e478397d25b063e86fe7e88a402d531f21b877c3373dc585da86c982c00c",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/3122e478397d25b063e86fe7e88a402d531f21b877c3373dc585da86c982c00c.bin.zst",
+      "compressed_bytes": 73804843,
+      "compressed_sha256": "baa9991de425204df59331a2327c94464a9bac13d4dbed322e698f4d9f697b82",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/3122e478397d25b063e86fe7e88a402d531f21b877c3373dc585da86c982c00c.bin.zst'],stdout=open('/workspace/as4/work/6371_sorted_original_tau_weak_popov_module.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6367_k2_exact_tau_weak_popov_resume_module.bin",
+      "RAW_bytes": 194308320,
+      "raw_sha256": "b4cbacc12fe2aa6ce08bce2762295e15009a96847d7e786a13b5a4fe96df7005",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/b4cbacc12fe2aa6ce08bce2762295e15009a96847d7e786a13b5a4fe96df7005.bin.zst",
+      "compressed_bytes": 85573341,
+      "compressed_sha256": "dff0b2d4bad713ddff0f6923dbdce845d20bcf328c7d1d01eb33f2204a527487",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/b4cbacc12fe2aa6ce08bce2762295e15009a96847d7e786a13b5a4fe96df7005.bin.zst'],stdout=open('/workspace/as4/work/6367_k2_exact_tau_weak_popov_resume_module.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6362_k2_exact_tau_weak_popov_module.bin",
+      "RAW_bytes": 154824331,
+      "raw_sha256": "6caa7bf151e7f36922a0e4500d83bf4945948cf531027fef8e6b877e04d3ec1e",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/6caa7bf151e7f36922a0e4500d83bf4945948cf531027fef8e6b877e04d3ec1e.bin.zst",
+      "compressed_bytes": 67324947,
+      "compressed_sha256": "7a9ea0dc091c192b6811d480ef39e7431c1071840eaabb8d95fb409db7c38c83",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/6caa7bf151e7f36922a0e4500d83bf4945948cf531027fef8e6b877e04d3ec1e.bin.zst'],stdout=open('/workspace/as4/work/6362_k2_exact_tau_weak_popov_module.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6335_k2_univariate_unit_prefix_stage2_residual.bin",
+      "RAW_bytes": 139837447,
+      "raw_sha256": "87933196c092750d697d5664655fc4621fe97a5362a910d13202a49031b147b0",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/87933196c092750d697d5664655fc4621fe97a5362a910d13202a49031b147b0.bin.zst",
+      "compressed_bytes": 58286279,
+      "compressed_sha256": "232f104c9abfe1cf101050c5bc2268de21ba5c68c7fb7e236dbcb87943520e5f",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/87933196c092750d697d5664655fc4621fe97a5362a910d13202a49031b147b0.bin.zst'],stdout=open('/workspace/as4/work/6335_k2_univariate_unit_prefix_stage2_residual.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6345_k2_known_curve_prefix_residual.bin",
+      "RAW_bytes": 133911533,
+      "raw_sha256": "aa6c5606d95ddbc44fd2347aaf7c07747605e089b5a785dab2f77ec8d964321a",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/aa6c5606d95ddbc44fd2347aaf7c07747605e089b5a785dab2f77ec8d964321a.bin.zst",
+      "compressed_bytes": 57423816,
+      "compressed_sha256": "fe6d28c85e0e2268085d39a44f76c23953f5ebbab37e4a9fff8c6064d5c6de74",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/aa6c5606d95ddbc44fd2347aaf7c07747605e089b5a785dab2f77ec8d964321a.bin.zst'],stdout=open('/workspace/as4/work/6345_k2_known_curve_prefix_residual.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6377_sorted_conditional_small_coefficient_popov_module.bin",
+      "RAW_bytes": 125181317,
+      "raw_sha256": "9cef583f7b81b8a773375436d12caef975cb517e9d11f2e13dce88c7dff4dff8",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/9cef583f7b81b8a773375436d12caef975cb517e9d11f2e13dce88c7dff4dff8.bin.zst",
+      "compressed_bytes": 56599181,
+      "compressed_sha256": "a5f01d92af65810bca960d3c4822ddc7b30518ae087741daab3dfaf7ae15635d",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8248_inactive_formIII_rank_byte_backups/9cef583f7b81b8a773375436d12caef975cb517e9d11f2e13dce88c7dff4dff8.bin.zst'],stdout=open('/workspace/as4/work/6377_sorted_conditional_small_coefficient_popov_module.bin','wb'),check=True)"
+    }
+  ],
+  "scope": "Only eight old inactive fixed-k2 and conditional Popov discovery caches; current full31/root6319/projection/operator images and all active source caches unchanged",
+  "utc": "2026-11-07T12:01:26.821332+00:00",
+  "workspace_free_before": 257896448,
+  "workspace_free_after": 1120497664,
+  "net_reclaimed_bytes": 862621954,
+  "seconds": 27.6489052560064
+}

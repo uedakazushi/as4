@@ -1,0 +1,105 @@
+{
+  "status": "PASS_EXACT_KNOWN_AS_UNIT_INVENTORY_PARENT_BINDINGS_AND_R2_NORMALIZER_ORBIT_INVARIANTS",
+  "time_utc": "2026-11-05T16:55:18.441399+00:00",
+  "declared_base": "k*tau*(k^2-1)*(tau-4)!=0",
+  "scope": "Necessary coefficient units ONLY under a hypothetical AS candidate in the original double-root selected-Punit/rank6 chart on the declared base. No L/flat-six assumption. No full coefficient-plane exclusion.",
+  "unit_factors": [
+    "k",
+    "tau",
+    "tau-2",
+    "tau-4",
+    "k^2-k*tau+2*k+1",
+    "k-1",
+    "k+1",
+    "(k+5)*tau-6*k+6",
+    "(5*k+1)*tau+6*k-6",
+    "k-2",
+    "2*k-1",
+    "k-8",
+    "8*k-1"
+  ],
+  "parent_bindings": {
+    "tau2_all_closed_AS_exclusion": {
+      "input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_tau2_all_closed_AS_exclusion.json",
+      "input_sha256": "44d0de3338438ba945ce379b7d262665c05bf7ca70eba76d741500c31a9dad39",
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_tau2_all_closed_AS_exclusion_certificate.json",
+      "certificate_sha256": "acb3fd8d4d0a2359359c20fda5a0bd9a0a4b761acee4cbc5502e0d621744ce8e",
+      "status": "PASS_ENTIRE_TAU2_DOUBLE_ROOT_COEFFICIENT_CURVE_ALL_CLOSED_ORIGINAL_PUNIT_RANK6_CANDIDATES_NON_AS",
+      "pinned_files": 728
+    },
+    "kplusone_curve_all_closed_exclusion": {
+      "input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_kplusone_curve_all_closed_exclusion.json",
+      "input_sha256": "22944fd6d9249c6b0a55cdc6a80fac685c3f2ff7b0529125567bdb77c4b94dee",
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_kplusone_curve_all_closed_exclusion_certificate.json",
+      "certificate_sha256": "fe059a73bab499a2a0bc80689e14ab328f0579de490d7c02c5fcd3867e151558",
+      "status": "PASS_ENTIRE_KPLUSONE_DOUBLE_ROOT_COEFFICIENT_CURVE_ALL_CLOSED_ORIGINAL_PUNIT_RANK6_CANDIDATES_NON_AS",
+      "pinned_files": 608
+    },
+    "H_reflection_transport": {
+      "input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_H_reflection_transport.json",
+      "input_sha256": "67386001238b300f7ff6665496be8b729b967d9e967b6a81837f0225dd4b7284",
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_H_reflection_transport_certificate.json",
+      "certificate_sha256": "80b851664ea0c3b3a110e83a6ef3213c92af99450c9ca9e2c569a775163c5aa1",
+      "status": "PASS_ORIGINAL_ALL_CLOSED_H_AND_REFLECTED_H_CURVES_NON_AS_BY_GLOBAL_GENERATOR_REFLECTION",
+      "pinned_files": 918
+    },
+    "ktwo_all_closed_AS_exclusion": {
+      "input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_ktwo_all_closed_AS_exclusion.json",
+      "input_sha256": "7efe47a6b6929ac877b06deb183061e1097efd56020227416af12705b8c654fc",
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_ktwo_all_closed_AS_exclusion_certificate.json",
+      "certificate_sha256": "5625fb41557edf59b8804a817a7397c8316d8329c8ee6924cff883c711c4ccd0",
+      "status": "PASS_ENTIRE_FIXED_KAPPA2_DOUBLE_ROOT_COEFFICIENT_CURVE_ALL_CLOSED_T_ORIGINAL_PUNIT_RANK6_CANDIDATES_NON_AS",
+      "pinned_files": 814
+    },
+    "ktwo_reflection_transport": {
+      "input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_ktwo_reflection_transport.json",
+      "input_sha256": "e5272f3d5195dfc57f8e2578ae6e8c03e499add60af19ad8d294a8b5b95937c4",
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_ktwo_reflection_transport_certificate.json",
+      "certificate_sha256": "aca0be1721089b64d709b07dd61488f914db8ec14361352d7f5a7b55647e3910",
+      "status": "PASS_ALL_CLOSED_KAPPA_HALF_ORIGINAL_PUNIT_RANK6_CANDIDATES_NON_AS_BY_GLOBAL_GENERATOR_REFLECTION",
+      "pinned_files": 821
+    },
+    "r2_all_closed_AS_exclusion": {
+      "input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_r2_all_closed_AS_exclusion.json",
+      "input_sha256": "fbfcd24b6556586c553d3a0f7da8818a2deeaeae3b4667a681f1e09d0445b865",
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_r2_all_closed_AS_exclusion_certificate.json",
+      "certificate_sha256": "92c1c1aff233d02f9cc4024db1024a6477a33f72f9b905065bec33cc33e92568",
+      "status": "PASS_ENTIRE_DOUBLE_R2_COEFFICIENT_CURVE_ALL_CLOSED_ORIGINAL_CANDIDATES_NON_AS",
+      "pinned_files": 439
+    }
+  },
+  "unique_parent_pin_paths_checked": 969,
+  "additional_r2_orbit_invariants": [
+    {
+      "kappa": "8",
+      "x_cubed": "125",
+      "y_cubed": "4913/64",
+      "xy": "85/4",
+      "all_three_r_roots_have_same_invariants": true
+    },
+    {
+      "kappa": "1/8",
+      "x_cubed": "4913/64",
+      "y_cubed": "125",
+      "xy": "85/4",
+      "all_three_r_roots_have_same_invariants": true
+    }
+  ],
+  "additional_units_from_formal765": [
+    "k-8",
+    "8*k-1"
+  ],
+  "tau4_handling": "Formal765 assumes tau!=4, already part of declared base; formal777 also excludes tau4.",
+  "kappa_two_and_half_units_from_formal783_787": [
+    "k-2",
+    "2*k-1"
+  ],
+  "unknown_examples_not_inverted": [
+    "k+5",
+    "k+2",
+    "2*k+1"
+  ],
+  "no_parent_wrapper_rerun_or_certificate_overwritten": true,
+  "formal_claim_count_unchanged": 787,
+  "full_AS4_complete": false
+}

@@ -1,0 +1,41 @@
+\subsection{Klein 割線の混合積階数四の全排除と割線全体の閉分類}
+\label{subsec:scalar-minus-two-even-secant-full-mixed-empty}
+\begin{theorem}
+反転偶・二交換子で Klein 割線のとき、$U\otimes V\to D$ の階数は二または三である。
+従って全割線の通常同型類は、階数二の二対二 Clifford 型、
+階数三の一零積表、階数三の巡回二元束の三つの互いに交わらない閉分類で尽くされる。
+\end{theorem}
+\begin{proof}
+$u_0,u_1$ と $v_0,v_1$ を二つの内在平面の基底とし、
+$\alpha=[u_0,u_1]/2$, $\beta=[v_0,v_1]/2$ とする。
+第\ref{subsec:scalar-minus-two-even-secant-low-mixed-complete}節より
+$\operatorname{tr}(\alpha^2)\ne0$, $\alpha V=\beta U=0$ であり、
+両平面間は可換なので混合四次は各二元添字について対称になる。
+階数四とすると $z_{ij}=u_i v_j$ は対称四空間の基底である。
+$a_m$ $(m=0,1,2)$ を $u_0^2,\eta(u_0,u_1),u_1^2$ とし、その座標を
+$X_{2i+j,m}$ と書く。$Y_{2i+j,m}$ は $z_{ij}$ と $V$ の対応する三対称積との
+四次対合の値とする。混合三次添字の対称性から、八スカラー $q_{i,s}$ により
+$Y_{2i+j,m}=q_{i,j+m}$ である。$F=X^tY$ は $U$ の三対称積と
+$V$ の三対称積との対合であり、混合積基底の Gram 行列は
+\[
+           H_{2i+j,2k+l}=F_{i+k,j+l}.
+\]
+さらに $A=HX$ とすれば、残る混合四次の対称性より
+$r_{ij}=A_{j,i+1}-A_{2+j,i}=0$ $(i,j=0,1)$ となる。
+
+ここで $X$ を任意の $4\times3$ 行列とし、$Y,F,H,A,r$ を上記のように
+定めれば、二十の独立変数 $X,q$ 上の整数係数恒等式
+\[
+ (X^tHX)_{02}-(X^tHX)_{11}=
+ \sum_{j=0}^1\bigl(-(X_{j,1}+X_{2+j,2})r_{0j}
+                    +(X_{j,0}+X_{2+j,1})r_{1j}\bigr)
+\]
+が成立する。これは $F_{mn}=\sum_{i,j}X_{2i+j,m}q_{i,j+n}$ を両辺に代入して
+展開すれば従う。固定検算は \texttt{verify\_scalar\_minus\_two\_even\_secant\_full\_mixed\_empty.py} である。
+右辺は元の混合対称性で零、左辺は
+$\operatorname{tr}(u_0^2u_1^2)-\operatorname{tr}(\eta(u_0,u_1)^2)
+=-\operatorname{tr}(\alpha^2)$ となり矛盾する。
+階数二以下の判定は前掲の低階数節、階数三の二通りは
+第\ref{subsec:scalar-minus-two-even-secant-one-zero}節と
+第\ref{subsec:scalar-minus-two-even-secant-cyclic-complete}節で全閉値を扱った。
+\end{proof}

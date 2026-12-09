@@ -1,0 +1,50 @@
+\subsection{負の混合比で内部係数が原始四乗根となる双曲線}
+\label{subsec:minus-zero-rank-five-four-negative-mixed-primitive}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-negative-mixed-primitive}
+自己対合非零・交差対合零・四成分、混合比 $k=-1$ とする。
+内部係数を $I=\lambda$, $I^2=-1$ とし、固有値比は $R(R^2-1)(R^2+1)\ne0$ とする。
+全平坦化候補は一つの双曲線 $Z\in k_0^\times$ であり、全点が AS 正則である。
+二つの正則点が次数付き同型となる必要十分条件は
+$(I,R,Z)$ が二つの独立な対合 $Z\mapsto-1/Z$, $R\mapsto1/R$ で移り合うことである。
+$Z^2=-1$ の二点では自己同型群は $k_0^\times\times\mu_2$、他の点では $k_0^\times$。
+単冪元は恒等元のみで中央化群は各点の全群である。
+\end{theorem}
+\begin{proof}
+既証の係数制約から $u=-I(R+1)/R$, $\beta=(1-R)/(R+1)$, $\gamma=R^2\beta$。
+以下 $a,b,c,d,g,i,l,m,p$ の各係数を $I$ で割ったものにバーを付ける。
+全候補の復元式は
+\begin{align*}
+ \bar p&=(R+R^2Z)/(R+1),&\bar g&=(R-R^2/Z)/(R+1),\\
+ \bar m&=1-\bar p/R,&\bar b&=\bar g/R-1,\\
+ \bar l&=(\bar p+R^2-R)/R^2,&\bar a&=(\bar g+R^2-R)/R^2,\\
+ \bar c&=(R-1)/R,&\bar i&=R^2-R,\qquad \bar d=0 .
+\end{align*}
+実際、旗の定理の残差 $(A_0-C)E^{-1}A_0-E^{\mathsf T}$ に代入すると全項が消える。
+逆に残差の分子のイデアルを $R(R^2-1)(R^2+1)$ で飽和した辞書式基底では、
+下三行の六線形式と $\bar d=0$、および
+$((R+1)\bar g-R)((R+1)\bar p-R)+R^4$ の分子が零に簡約される。
+従って $Z=((R+1)\bar p-R)/R^2\ne0$ が一意に得られる。ここに使う恒等式は
+$\mathbb Q(I)$ 上にあり、$I$ の二つの埋め込みのいずれにも成り立つ。
+
+$z=Q+RP$, $z'=Q-RP$ とし、定理\ref{thm:minus-zero-rank-five-complement-three-koszul}の四平面を
+\[
+ w_1=R(R-1)x+IR(R+I)P+(R-I)Q,\qquad
+ w_2=(1-I)(R-1)x/[2(R+1)]-(1+I)y/2+P
+\]
+で与える。$ED_1,FD_1$ を消す純混合関係線の非零ブロックにはそれぞれ
+\[
+ \begin{pmatrix}1&IZ\\ R&-IRZ\end{pmatrix},\qquad
+ \begin{pmatrix}1&R\\ -IZ&IRZ\end{pmatrix}
+\]
+が属し、両者の行列式は単元である。各関係への所属は一般点で直接計算し、
+元の列階数六が一定であるため全点で保たれる。元の六対称評価列に対し、
+$R,R\pm1,R\pm I,Z$ のみを反転した環で四点の左右乗法の階数三と四平面の右積の階数五を
+小行列式によって確認する。四つの零積と四コロン包含も同じ行列から得られる。
+従って四平面の Koszul filtration により全点が AS 正則である。
+
+行交換、列交換の後の四倍率を $(-1,-1,-1,1)$, $(R,-R,1,1)$ に取ると、
+元の四次テンソルがそれぞれ $(I,R,-1/Z)$, $(I,1/R,Z)$ のものに移る。
+内在的な二対の線からこの二交換が全同型を尽くし、順序を保つ変換は共通倍率だけである。
+$R\ne R^{-1}$ のため安定化群を増やすのは行交換の固定点だけで、その持ち上げは二乗が恒等である。
+これで群と単冪元の主張を得る。
+\end{proof}

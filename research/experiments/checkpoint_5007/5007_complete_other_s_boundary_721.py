@@ -1,0 +1,18 @@
+from pathlib import Path
+import json,hashlib,shutil
+qa=json.loads(Path('work/5005_resonant_other_s_boundary_721_PDF_QA.json').read_text());assert len(json.loads(Path('research/CLAIMS.json').read_text())['claims'])==721
+for row,n,h in zip(qa,[44,1279,1276],[0,3,3]):
+ assert row['pages']==n and row['overfull_hboxes']==h and row['references_stable'] and row['author_blank'];assert hashlib.sha256(Path(row['document']+'.pdf').read_bytes()).hexdigest()==row['pdf_sha256']
+assert qa[0]['new_summary_pages']==[3,4] and qa[1]['rendered_notes_pages_covering_entire_new_proof_and_adjacent_pages']==[1194,1195,1196,1197]
+message='Formal721 COMPLETE: freshnative44.289593s, ALL3matchingPDF44/1279/1276, refs stable/blankauthors/baselinehboxes0/3/3. Entire newproof+adjacentnotes1194–1197 and ENTIREplannewsummaryp3–4 ACTUALLYVIEWED. Other-s finiteprojectionu∈k* completeASiffu outside{delta,−delta,delta²}; boundaryu−delta exacttopranks(3,4,3,1)/kernel(−epsilon*i,−delta,−epsilon*i,1) excludesonlythese tops, sameprojection hasfzeroAS. Thirdcomponent rawu source and ellipticnormalizedsource prepared exactly; pointconstruction raw90/normalized120/constantpivot120/modularselected120 TIMEOUT, allfailurestages cached. NEW finite discovery64samples p65537 ALL16 i/r/Y/eta embeddings yielded5pointcoefficients in7.612s, UNVERIFIEDchar0. Safe boundedrecentPDFpacking19immutableblobs97.8MB->23.69MB, verify-pack/prune-packed only, refsunchanged; physicalfree+83.15MB. Infiniteprojection/thirdcomponent/fullclosedoriginalcandidateexhaustion/fullAS4/audit/noveltyOPEN.'
+next_action='CONTINUE NOFINAL. All721code/input/proof/cert PINNED immutable addchildrenonly. Next thirdcomponent pointformula reconstruction from work5008_third_point_interpolation_samples.json: 64splitu values mod65537, basisexponents(i,r,Y,eta)16, functionsrho/ell0/ell1/b/c. ThesearefiniteDISCOVERYnotproof. Reconstructmodp rationalfunctions viaNewtoninterpolant + extendedEuclidean rational reconstruction, thencoeffrational/CRT orsmallcoeffguesses, verifyALLoriginalR pointrelations and4periodiccycle overexactfield beforeclaim. Exactnormalizedsource work4999_third_component_elliptic_exact_u_model.json; Y²=2(1+alpha)*u*(u²+c*u+delta³), eta=f/h. Nativepointwedge+echelon tooexpensive:4997raw90timeout;4999normalized120timeout afterwedge54;5003constantpivot3x5wedge61 then120timeout;5004modularrowselection9of10 polynomials15monomials then120timeout, cached4.4MBpolys reproducible/NOTarchived (work5004_third_point_reduced_polynomials.json). No blindrepeat. Needfinitefiltration for thirdellipticcomponent thenclosedAS + candidateexhaustion. Noagents/PR/Actions/authchanges/fullmakeverify/parentcertwrites. MainnormalHTTPSpush<=30min prepare20min Japaneseupdates<=60sec; fullAS4OPEN.'
+p=Path('research/STATE.json');d=json.loads(p.read_text());d['last_checkpoint'].update(kind='formal721_complete_matching_three_PDFs',summary=message,next_action=next_action);d['last_checkpoint'].setdefault('verification',[]).append(message);d['migration_status'].update(local_repository='main721_complete_matching_three_PDFs',local_exact_verification=message);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+for name in ['README.md','research/HANDOFF.md','research/TASKS.md']:
+ p=Path(name);p.write_text('2026-11-03 11:15 UTC: '+message+'\n\nNext: '+next_action+'\n\n'+p.read_text())
+archive=Path('research/experiments/checkpoint_5007');archive.mkdir(exist_ok=True)
+for num in range(4997,5009):
+ for p in Path('work').glob(str(num)+'*'):
+  if p.is_file() and p.suffix in {'.py','.json','.txt','.tex','.png'} and p.stat().st_size<2_000_000:
+   q=archive/p.name;shutil.copy2(p,q)
+   if q.suffix!='.png':q.write_text('\n'.join(s.rstrip()for s in q.read_text().splitlines())+'\n')
+print(message)

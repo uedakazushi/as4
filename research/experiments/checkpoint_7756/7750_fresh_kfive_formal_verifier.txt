@@ -1,0 +1,22 @@
+KFIVE_STAGE 6673_original_first_I_global_kernel_binding.py 2.171321864996571
+KFIVE_STAGE 6300_two_parameter_double_root_original_source.py 12.63788173298235
+KFIVE_STAGE 6307_export_two_parameter_all_source_raw.py 7.93278044697945
+KFIVE_STAGE compile_QQ_k_tau_only_prefix 1.9004168209794443
+KFIVE_STAGE 6308_two_parameter_unit_prefix 18.957946646987693
+KFIVE_STAGE 6309_two_parameter_unit_prefix_stage2 47.042692677991
+KFIVE_STAGE 6316_two_parameter_unit_prefix_stage3 48.56879514901084
+KFIVE_STAGE original_L_phases_and_PL_combinations 4.929964192997431
+KFIVE_STAGE compile_standalone_integer_verifier 1.4540463860030286
+KFIVE_STAGE L_all_original_integer_rows 2.1911170380190015
+FAILED_SCRATCH_PRESERVED /tmp/as4-research/as4-kfive-87wme2e3
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_kfive_all_closed_AS_exclusion.py", line 20, in <module>
+    assert sha(path)==report['input_sha256']
+                           ^^^^^^
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_kfive_all_closed_AS_exclusion.py", line 16, in main
+    report=verify_kfive_closed(ROOT,inp,scratch);assert report['status']=='PASS_ALL_CLOSED_ORIGINAL_KAPPA5_AND_RECIPROCAL_FIFTH_PUNIT_RANK6_CANDIDATES_NON_AS';report.update(input_sha256=sha(path),pinned_files=len(inp['pinned_sha256']),frozen_parent_bindings=frozen,scope=inp['scope'],limitations=inp['limitations'],total_verifier_seconds=time.monotonic()-started)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/first_I_double_cubic_kfive_closed_exclusion.py", line 47, in verify_kfive_closed
+    sourcejson=json.load(open(work/'6300_two_parameter_double_root_original_source.json'));assert hashlib.sha256(json.dumps({k:v for k,v in sourcejson.items()if k!='seconds'},sort_keys=True,separators=(',',':')).encode()).hexdigest()==inp['original_source_canonical_sha256']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

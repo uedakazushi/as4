@@ -1,0 +1,146 @@
+\section{二重根係数面の固定六表示を全閉値で AS 排除}
+\label{sec:double-closed-flat-six-exclusion}
+
+\begin{theorem}
+第一形式の二重根係数 $x=r^2+2/r$, $y=2r+r^{-2}$, $t=T$ に対し、
+$\kappa=r^3$, $\tau=T^2$ と置く。全ての閉係数
+\[
+ S=\kappa\tau(\kappa^2-1)(\tau-4)\ne0
+ \tag{QBDCF1}\label{eq:QBDCF1}
+\]
+を考える。元の大域核・選択 $P$ 可逆・階数六 chart の候補が、
+第\ref{sec:double-conditional-marker-exclusion}節の固定した六表示 $G_6$ の像に属すると仮定する。
+この候補は元の単純根標識平面に入り、対象 AS 代数ではない。
+前節の $K=0$ は本定理では仮定しない。また $\kappa=-1/2$ も含む。
+全ての根の選択と両中山符号について成り立つ。
+固定六表示への包含は依然として仮定であり、
+元の構成式・追加式の全閉必要性や、追加三行の階数落ちでの全元候補の包含は主張しない。
+\end{theorem}
+
+\begin{proof}
+六座標を $v_0,\ldots,v_5$ とする。前節の正規化 $K$ の分母を外した
+\[
+\begin{aligned}
+ \widetilde K&=\kappa(\kappa+1/2)K=\kappa J,\\
+ J={}&(\kappa+1/2)v_0-\left(\tau/2+\frac3{2\kappa}\right)v_1
+       +\left(\kappa\tau+2\tau-1+\frac2\kappa\right)v_2\\
+ &+\left(\tau-4-\frac1\kappa\right)v_3-2v_4+v_5
+\end{aligned}
+\tag{QBDCF2}\label{eq:QBDCF2}
+\]
+を使う。$\widetilde K$ は $\kappa,\tau$ の多項式係数を持つので、
+$\kappa=-1/2$ でも定義される。
+$J$ の $v_5$ 係数は全基底で一であり、三標識との恒等式は
+\[
+ 8\kappa\widetilde K=3\kappa^2M_0+M_1-2M_2.
+ \tag{QBDCF3}\label{eq:QBDCF3}
+\]
+まず、元の必要式から $\widetilde K=0$ を全閉基底で導く。
+
+元の十五二次式から十本を選ぶ。
+六変数の全二十一二次単項式行に対する整数恒等式により、
+五標的
+\[
+ \widetilde K\bigl(\kappa^2\tau v_j-\widehat q_jv_0\bigr),
+ \quad 1\le j\le5,
+ \qquad \widehat q_0=\kappa^2\tau
+ \tag{QBDCF4}\label{eq:QBDCF4}
+\]
+が二次式の空間に入ることを、実際の分母が非零の範囲で確認する。
+正規化では非零有理数だけを除き、全源と標的を元の六表示から再構成する。
+使う多項式点の残る成分は
+\[
+\begin{aligned}
+ \widehat q_1&=-\kappa(\kappa+1)(\kappa\tau+\kappa-1)/2,\\
+ \widehat q_2&=-\kappa(\kappa^2+\kappa\tau-1)/4,\\
+ \widehat q_3&=\kappa^3\tau/4,\\
+ \widehat q_4&=\frac{\kappa\tau}{8}
+       \bigl(\kappa(\kappa-1)\tau-\kappa^3-\kappa^2+5\kappa+1\bigr),\\
+ \widehat q_5&=-(\kappa+1)(\kappa^2+\kappa\tau-1)/4.
+\end{aligned}
+\tag{QBDCF5}\label{eq:QBDCF5}
+\]
+元の主三次式について $P_6(\widehat q)=0$ を全係数で検査する。
+$\widehat q_0$ は単元なので、$\widetilde K\ne0$ なら五標的の消滅により
+$v$ は $\widehat q$ に比例し、$P_6(v)=0$ となる。これは $P$ 可逆性に反する。
+この議論で使う実際の五分母の最小公倍式は、$S$ の単元以外には
+次の二因子しか持たない：
+\[
+\begin{aligned}
+ F_1&=\kappa^2-\kappa\tau-2\kappa+1,\\
+ F_2&=\kappa^4-\kappa^3\tau+2\kappa^3-6\kappa^2-\kappa\tau+2\kappa+1.
+\end{aligned}
+\tag{QBDCF6}\label{eq:QBDCF6}
+\]
+従って、その外では $\widetilde K=0$ が必要である。
+
+二曲線上では、六空間の十五二次式と全二十一二次単項式との積、
+および三十三 Pfaffian の計三百四十八実源を使う。
+曲線の全点を覆う表示は
+\[
+ F_1=0:\quad \tau=\frac{(\kappa-1)^2}{\kappa},
+ \qquad
+ F_2=0:\quad
+ \tau=\frac{\kappa^4+2\kappa^3-6\kappa^2+2\kappa+1}
+                  {\kappa(\kappa^2+1)}.
+ \tag{QBDCF7}\label{eq:QBDCF7}
+\]
+各々の分子 $B$ と分母 $A$ について $\gcd(A,B)=1$ を厳密に確認する。
+よって、有限な閉係数の曲線上で $A$ が零となる点はない。
+この代入では、各源と標的に $A^{\deg_\tau}$ を掛けて分母を除き、
+さらに非零有理数と $\kappa$ の単項式だけを除く。
+従って、元の源の消滅と標的 $P_6\widetilde K$ の必要性を失わない。
+
+各曲線で異なる三組の百十四実源を取り、
+標的 $P_6\widetilde K$ の整数所属式を全百二十六四次単項式行で確認する。
+実際の三分母を $D_{ia}$ とすると、非零定数倍を除いて
+\[
+\begin{array}{c|c|c}
+ \text{曲線}&(\deg D_{i1},\deg D_{i2},\deg D_{i3})&
+       \gcd_aD_{ia}\\\hline
+ F_1=0&(84,84,170)&(\kappa-1)^2\\
+ F_2=0&(149,149,258)&(\kappa-1)^2(\kappa+1)^3
+\end{array}
+\tag{QBDCF8}\label{eq:QBDCF8}
+\]
+となる。これは一変数 $\mathbb Q[\kappa]$ の厳密計算であり、
+全閉基底 \eqref{eq:QBDCF1} で少なくとも一つの所属式が有効である。
+従って、$P$ 可逆性より両曲線の全点でも $\widetilde K=0$ となる。
+一般係数の小証明とこの六証明には、各々、実際の非選択標的行へ $1$ を加えた負例を用意し、
+全源と同じ証明係数を変えずに七つ全てが拒否されることも確認する。
+
+$2\kappa+1\ne0$ なら $K=0$ が従い、
+第\ref{sec:double-closed-conditional-marker-exclusion}節が適用できる。
+残る $\kappa=-1/2$ では、分母を持つ $K$ へ戻らず、
+$v_5$ に関してモニックな $J$ の核を使う。
+この核の全五表示は
+\[
+ (v_0,v_1,v_2,v_3,v_4)=(w_0,w_1,w_2,w_3,w_4),\qquad
+ v_5=(\tau/2-3)w_1+(5-3\tau/2)w_2+(2-\tau)w_3+2w_4.
+ \tag{QBDCF9}\label{eq:QBDCF9}
+\]
+自由座標部分は単位行列なので、全閉 $\tau$ で核全体を表す。
+元の十五二次式、三十三 Pfaffian、主三次式と三標識をこの表示へ入れ、
+除いた内容が全て非零有理数と $\tau$ の単項式であることを全五十二式で確認する。
+二標識 $M_0,M_1$ の $P$ 倍に対し、異なる二組の五十九実源から
+全七十四次単項式行の整数所属式を作る。
+二標的の実際の分母の最小公倍式の次数は $14,24$、その最大公約数は
+\[
+ \gcd(D_1,D_2)=\tau(\tau-4)^2
+ \tag{QBDCF10}\label{eq:QBDCF10}
+\]
+である。従って全閉 $\tau\ne0,4$ で $M_0=M_1=0$ が必要であり、
+式 \eqref{eq:QBDCF3} から $M_2=0$ も従う。
+ここでも二組の実際の非選択行改変を同じ証明係数で拒否する。
+
+三標識の核と元の単純根標識平面との全成分一致、および
+列 $0,4,5$ の小行列式 $-192\kappa^3$ は、前節で確認した有理関数恒等式である。
+それらに必要な分母は $S$ の単元だけなので、$\kappa=-1/2$ でも有効である。
+よって残るこの係数でも元候補は元の平面に入り、
+第\ref{sec:double-simple-plane-all-closed}節により対象 AS 代数ではない。
+全ての源、正規化、実際の分母と負例を元の大域核から独立に再生成して検査する。
+\end{proof}
+
+これで明示基底の固定六表示は、$K$ の追加仮定なしに全閉係数で排除された。
+全元候補がこの六表示へ入ること、元一次条件の全閉必要性、
+追加三行の階数落ち、別 chart、全 AS 四次元分類、独立監査と新規性は未完である。

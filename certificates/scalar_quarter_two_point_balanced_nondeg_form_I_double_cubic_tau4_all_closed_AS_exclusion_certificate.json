@@ -1,0 +1,476 @@
+{
+  "status": "PASS_ENTIRE_DOUBLE_ROOT_TAU4_COEFFICIENT_CURVE_ALL_CLOSED_ORIGINAL_PUNIT_RANK6_CANDIDATES_NON_AS",
+  "scope": "ENTIRE CLOSED first-I double-root coefficient curve x=r²+2/r,y=2r+r^-2,r UNIT,t²4: ALL originalglobalN/Punit/rank6chart candidates NON-AS,bothNak signs,allrootchoices. Two fresh QQ(k)all1360integer8targetframes plus2independentQQaxis8targetframes forcePzero onfull4kernels;exactdenominatorgcdcover plusoldtriple/minusoneASexclusions. Nootherchartcoverage/fullAS4classification.",
+  "fresh_original228_terms_and_ALL495Pf_over_QQ_k": true,
+  "both_univariate_frames": [
+    {
+      "label": "first",
+      "all1360_integer_rows": {
+        "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+        "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+        "source_functions_per_target": 1082,
+        "targets": 8,
+        "all_rows_checked": 1360,
+        "records": [
+          {
+            "target_key": 3003,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              35,
+              0,
+              0
+            ],
+            "literal_path": "work/6191_tau4_univariate_integer_positive.target0.literal.json.gz"
+          },
+          {
+            "target_key": 3004,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              36,
+              0,
+              0
+            ],
+            "literal_path": "work/6191_tau4_univariate_integer_positive.target1.literal.json.gz"
+          },
+          {
+            "target_key": 3006,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              29,
+              0,
+              0
+            ],
+            "literal_path": "work/6191_tau4_univariate_integer_positive.target2.literal.json.gz"
+          },
+          {
+            "target_key": 3007,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              37,
+              0,
+              0
+            ],
+            "literal_path": "work/6191_tau4_univariate_integer_positive.target3.literal.json.gz"
+          },
+          {
+            "target_key": 3008,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              32,
+              0,
+              0
+            ],
+            "literal_path": "work/6191_tau4_univariate_integer_positive.target4.literal.json.gz"
+          },
+          {
+            "target_key": 3009,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              31,
+              0,
+              0
+            ],
+            "literal_path": "work/6191_tau4_univariate_integer_positive.target5.literal.json.gz"
+          },
+          {
+            "target_key": 3010,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              34,
+              0,
+              0
+            ],
+            "literal_path": "work/6191_tau4_univariate_integer_positive.target6.literal.json.gz"
+          },
+          {
+            "target_key": 3011,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              38,
+              0,
+              0
+            ],
+            "literal_path": "work/6191_tau4_univariate_integer_positive.target7.literal.json.gz"
+          }
+        ],
+        "seconds": 2.2466
+      },
+      "same_proposal_actual_negative": {
+        "status": "PASS_ACTUAL_UNIVARIATE_TAU4_UNSELECTED_ROW_CORRUPTION_REJECTS_SAME_PROPOSALS_AND_PRECHECK_INTEGER_LITERAL",
+        "source_sha256": "40835385786ab588a3742bda6e80a375af7f1f662b6a9e1a7e51441540890933",
+        "negative_sha256": "8de26f1a1f32fd5586b514f5cf68a923c1ff9550c1529b6c27b11c20187ef3b9",
+        "target_key": 3003,
+        "unselected_row": 536871424,
+        "changed_k_power": 0,
+        "old_integer_coefficient": "0",
+        "new_integer_coefficient": "1",
+        "same_target0_precheck_literal_sha256": "7e7fb0006a6ccd022b1b9e645085033340dbfe22e71f20f31aadcf0fd8e04a7f",
+        "seconds": 0.4895743870001752
+      },
+      "all_eight_linears_full_four_kernel_Pzero": true,
+      "free_Pw_indices": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "denominator_radical": [
+        "0",
+        "42057728/2089199",
+        "569754624/2089199",
+        "-2487931312/298457",
+        "-1413146942/2089199",
+        "1556107148609/8356796",
+        "32544190957/212912",
+        "-36909460359937/33427184",
+        "-23289843644397/19101248",
+        "6303605938253/2387656",
+        "136081179419511/38202496",
+        "-363607738633325/133708736",
+        "-727896415890319/133708736",
+        "-14096710123147/38202496",
+        "126129186871793/38202496",
+        "33056241757087/16713592",
+        "-11937925497243/133708736",
+        "-159944649940265/267417472",
+        "-5626757043947/19101248",
+        "-1891996467327/66854368",
+        "1148939190037/33427184",
+        "277205329361/16713592",
+        "24696326493/8356796",
+        "109459873/596914",
+        "1"
+      ]
+    },
+    {
+      "label": "second",
+      "all1360_integer_rows": {
+        "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+        "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+        "source_functions_per_target": 1082,
+        "targets": 8,
+        "all_rows_checked": 1360,
+        "records": [
+          {
+            "target_key": 3002,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              37,
+              0,
+              0
+            ],
+            "literal_path": "work/6200_tau4_common_integer_positive.target0.literal.json.gz"
+          },
+          {
+            "target_key": 3004,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              38,
+              0,
+              0
+            ],
+            "literal_path": "work/6200_tau4_common_integer_positive.target1.literal.json.gz"
+          },
+          {
+            "target_key": 3006,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              31,
+              0,
+              0
+            ],
+            "literal_path": "work/6200_tau4_common_integer_positive.target2.literal.json.gz"
+          },
+          {
+            "target_key": 3007,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              39,
+              0,
+              0
+            ],
+            "literal_path": "work/6200_tau4_common_integer_positive.target3.literal.json.gz"
+          },
+          {
+            "target_key": 3008,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              38,
+              0,
+              0
+            ],
+            "literal_path": "work/6200_tau4_common_integer_positive.target4.literal.json.gz"
+          },
+          {
+            "target_key": 3009,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              37,
+              0,
+              0
+            ],
+            "literal_path": "work/6200_tau4_common_integer_positive.target5.literal.json.gz"
+          },
+          {
+            "target_key": 3010,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              39,
+              0,
+              0
+            ],
+            "literal_path": "work/6200_tau4_common_integer_positive.target6.literal.json.gz"
+          },
+          {
+            "target_key": 3011,
+            "all_rows_checked": 1360,
+            "integer_denominator_degrees": [
+              40,
+              0,
+              0
+            ],
+            "literal_path": "work/6200_tau4_common_integer_positive.target7.literal.json.gz"
+          }
+        ],
+        "seconds": 3.49533
+      },
+      "same_proposal_actual_negative": {
+        "status": "PASS_ACTUAL_UNIVARIATE_TAU4_UNSELECTED_ROW_CORRUPTION_REJECTS_SAME_PROPOSALS_AND_PRECHECK_INTEGER_LITERAL",
+        "source_sha256": "7bd831ba7f1b18f24e29e59c20bef7d279cdd2f2c8b0876e6b0d8568b80ed2eb",
+        "negative_sha256": "d4ef8f224f5f92c0222f321685cf8ec66c9935bd6020f63c9f15eb7e8f03633e",
+        "target_key": 3002,
+        "unselected_row": 536871424,
+        "changed_k_power": 0,
+        "old_integer_coefficient": "0",
+        "new_integer_coefficient": "1",
+        "same_target0_precheck_literal_sha256": "f02ce3ddb0cc457135a46e3b21bb9c6e90350dc34efeaf093d033197ad1abcf8",
+        "seconds": 0.6735355790005997
+      },
+      "all_eight_linears_full_four_kernel_Pzero": true,
+      "free_Pw_indices": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "denominator_radical": [
+        "0",
+        "152748032/165980859",
+        "27470455808/769547619",
+        "105033712448/8465023809",
+        "-783194382980/497942577",
+        "-3683989083486/940558201",
+        "173139834804181/16930047618",
+        "277438022932337/8465023809",
+        "-564459474898295/33860095236",
+        "-194726161598801/2821674603",
+        "622663036480553/24625523808",
+        "-2447896338977/24625523808",
+        "-38826787253101387/270880761888",
+        "42266943469897/270880761888",
+        "85899568497978445/1083523047552",
+        "-54893983147887317/1083523047552",
+        "587287354397035/1083523047552",
+        "98413327898122057/1083523047552",
+        "6969493872330779/180587174592",
+        "348250819259197/541761523776",
+        "2482536008918843/270880761888",
+        "371503306813051/90293587296",
+        "-29821864771925/7967081232",
+        "-30298528369483/12312761904",
+        "-2377371243217/8465023809",
+        "121626996545/1539095238",
+        "1021446541/55326953",
+        "1"
+      ]
+    }
+  ],
+  "source_combinations_only_constant_integer_combinations_of_original_vanishing_sources": true,
+  "free_Pw_moved_left_not_assumed_zero": true,
+  "both_full_four_kernels_original_P_identically_zero": true,
+  "independent_axes": [
+    {
+      "k": "-2",
+      "eight_native_all1360_rows": true,
+      "full_four_kernel_original_Pzero": true,
+      "same_proposal_actual_negative_rejected": true
+    },
+    {
+      "k": "-1/2",
+      "eight_native_all1360_rows": true,
+      "full_four_kernel_original_Pzero": true,
+      "same_proposal_actual_negative_rejected": true
+    }
+  ],
+  "all_closed_denominator_cover": {
+    "status": "PASS_TWO_UNIVARIATE_FRAMES_PLUS_BOTH_AXES_COVER_ENTIRE_TAU4_CURVE_EXCEPT_OLD_TRIPLE_AND_MINUSONE_FIBRES",
+    "first_H_degree": 24,
+    "second_H_degree": 27,
+    "gcd_H1_H2": [
+      "0",
+      "-1",
+      "-3/2",
+      "3/2",
+      "1"
+    ],
+    "gcd_factors": [
+      {
+        "coefficients": [
+          "0",
+          "1"
+        ],
+        "multiplicity": 1
+      },
+      {
+        "coefficients": [
+          "1",
+          "2"
+        ],
+        "multiplicity": 1
+      },
+      {
+        "coefficients": [
+          "-1",
+          "1"
+        ],
+        "multiplicity": 1
+      },
+      {
+        "coefficients": [
+          "2",
+          "1"
+        ],
+        "multiplicity": 1
+      }
+    ],
+    "gcd_divides_k_kminus1_kplus1_kplus2_2kplus1": true,
+    "axes": [
+      {
+        "k": "-2",
+        "tau": "4",
+        "full4kernel_Pzero": true,
+        "eight_all1360_integer_row_identities": true,
+        "same_proposal_actual_negative_rejected": true
+      },
+      {
+        "k": "-1/2",
+        "tau": "4",
+        "full4kernel_Pzero": true,
+        "eight_all1360_integer_row_identities": true,
+        "same_proposal_actual_negative_rejected": true
+      }
+    ],
+    "remaining_k1_and_minus1_NONAS_by_old_complete_parents": true,
+    "all_other_k_except0_empty_original_Punit_rank6_chart": true,
+    "scope": "Allchar0closedκunit: at leastonewhole8identityframe has allDs/K invertible outsidegcdH; BOTH fullkernels forcePzero. Axes separatelynative, k±1parentNONAS. Finitefactorrootcontrolsdidnotserveasproof. Nootherchartcoverage/fullAS4.",
+    "seconds": 0.0036234860017430037
+  },
+  "k_equals_plusminus1_covered_by_complete_parents": true,
+  "all_r_cuberoots_and_t_signs_covered_by_unit_congruence": true,
+  "both_Nakayama_signs": true,
+  "other_chart_coverage_asserted": false,
+  "entire_candidate_emptiness_at_k_plusminus1_asserted": false,
+  "CAS_or_FireFly_invoked": false,
+  "independent_audit": "pending",
+  "novelty": "unsearched",
+  "full_AS4_complete": false,
+  "stages": [
+    {
+      "stage": "integer_backend_compile",
+      "elapsed": 2.1531813480105484
+    },
+    {
+      "stage": "fresh_fixed_k2_control_source",
+      "elapsed": 4.211086722003529
+    },
+    {
+      "stage": "6189_fixed_tau_univariate_congruence_source.py",
+      "elapsed": 22.56641442399996
+    },
+    {
+      "stage": "6190_tau4_univariate_combined_matrix.py",
+      "elapsed": 32.03848693201144
+    },
+    {
+      "stage": "6199_rebuild_tau4_common_frame_exact.py",
+      "elapsed": 40.66400765599974
+    },
+    {
+      "stage": "first_all1360_positive",
+      "elapsed": 43.035858445000486
+    },
+    {
+      "stage": "first_actual_negative",
+      "elapsed": 43.567709155002376
+    },
+    {
+      "stage": "first_full_kernel_and_Pzero",
+      "elapsed": 43.87240721999842
+    },
+    {
+      "stage": "second_all1360_positive",
+      "elapsed": 47.48641579700052
+    },
+    {
+      "stage": "second_actual_negative",
+      "elapsed": 48.22207174199866
+    },
+    {
+      "stage": "second_full_kernel_and_Pzero",
+      "elapsed": 48.43570005601214
+    },
+    {
+      "stage": "xzero_fresh_original_source",
+      "elapsed": 51.31346135500644
+    },
+    {
+      "stage": "xzero_matrix",
+      "elapsed": 59.51479556399863
+    },
+    {
+      "stage": "xzero_all1360_positive",
+      "elapsed": 59.7795114670007
+    },
+    {
+      "stage": "xzero_actual_negative",
+      "elapsed": 60.021471976011526
+    },
+    {
+      "stage": "xzero_full_kernel_Pzero",
+      "elapsed": 61.38001967300079
+    },
+    {
+      "stage": "yzero_fresh_original_source",
+      "elapsed": 63.112961227001506
+    },
+    {
+      "stage": "yzero_matrix",
+      "elapsed": 71.18763254000805
+    },
+    {
+      "stage": "yzero_all1360_positive",
+      "elapsed": 71.44191949300875
+    },
+    {
+      "stage": "yzero_actual_negative",
+      "elapsed": 71.72832693700911
+    },
+    {
+      "stage": "yzero_full_kernel_Pzero",
+      "elapsed": 72.56220148700231
+    },
+    {
+      "stage": "6201_tau4_two_frame_closed_cover.py",
+      "elapsed": 72.64562562400533
+    }
+  ],
+  "seconds": 73.12314592199982,
+  "input_sha256": "f32248d428751ff449463bca87c0906d4127d29ed6ce7038755f1eb19bd9854a",
+  "pinned_files": 653,
+  "limitations": [
+    "Only displayed original globalN/Punit/rank6 chart; selected Pzero othercharts are NOT excluded.",
+    "Both native full4kernels forcePzero oncoveredclosedcoefficients, oldk±1parents only used forASabsence.",
+    "No fullcandidatecount/reducedscheme/otherchartcoverage conclusion.",
+    "Full AS4 classification, independent audit and novelty remain open."
+  ]
+}

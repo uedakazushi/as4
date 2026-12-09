@@ -1,0 +1,31 @@
+{
+  "status": "PASS_EXACT_GLOBAL_THREE_LINEAR_REFLECTION_MATRIX_AND_ANTI_INVARIANT_COMBINATION",
+  "formula": "L(y,x,t)*J(x,y,t)=K(x,y,t)*L(x,y,t)",
+  "K": [
+    [
+      "0",
+      "0",
+      "2"
+    ],
+    [
+      "-x/3",
+      "-1",
+      "-2*y/3"
+    ],
+    [
+      "1/2",
+      "0",
+      "0"
+    ]
+  ],
+  "all36_polynomial_coefficients_checked": true,
+  "involution_all9_entries_checked": true,
+  "determinant": "1",
+  "anti_invariant_combination": "3*L1+2*y*L2",
+  "anti_invariant_all12_coefficients_checked": true,
+  "input_sha256": {
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_reflected_necessary_quadrics.json": "4051b5db8ac70438b70302352a6606ebd914a0efd3d60008449c58a91f0ab165"
+  },
+  "closed_L_necessity_claim": false
+}

@@ -1,0 +1,111 @@
+{
+  "status": "RECORDED_NONADOPTED_EXPLORATORY_STATE_BEFORE_CACHE_REMOVAL",
+  "time_utc": "2026-11-05T16:21:55.697455+00:00",
+  "path": "work/6774_mass_ordered_global_L_completion_factorized.bin.gz",
+  "bytes": 1379906068,
+  "sha256": "adc1fcbc2dc61177aa375b4bd18f879d47ce3b5867e4ebed2689c95d099c96fa",
+  "regeneration_input": "work/6762_actual_large_gzip_roundtrip_factorized.bin.gz",
+  "engine_source": "work/6772_mass_ordered_automatic_completion_prefix.cpp",
+  "pivot_trace": "work/6774_mass_ordered_global_L_completion_pivots.txt",
+  "all_four_literal_completion_events_retained": true,
+  "final_report": {
+    "status": "PASS_EXACT_MASS_ORDERED_AUTOMATIC_COMPLETION_PREFIX_ONLY_NOT_GLOBAL_NECESSITY",
+    "initial_sources": 649,
+    "targets": 3,
+    "unit_pivots": 4,
+    "residual_sources": 645,
+    "residual_rows": 323,
+    "stop": "GLOBAL_NUMERATOR_SIZE_LIMIT_PARTIAL_VALID_PREFIX",
+    "all_targets_zero": false,
+    "compact_entries_preserve_exact_unscaled_Gaussian_values": true,
+    "ordinary_export_first_word_leading_positive": true,
+    "ordinary_export_written": false,
+    "completion_events": 4,
+    "unit_factors": [
+      "k",
+      "tau",
+      "tau-2",
+      "tau-4",
+      "k^2-k*tau+2*k+1",
+      "k-1",
+      "k+1",
+      "(k+5)*tau-6*k+6",
+      "(5*k+1)*tau+6*k-6"
+    ],
+    "target_unit_scales": [
+      {
+        "key": 6000,
+        "QQscalar": "-703581427940589173556000/11",
+        "factor_powers": [
+          6,
+          5,
+          1,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "key": 6001,
+        "QQscalar": "703581427940589173556000/11",
+        "factor_powers": [
+          6,
+          5,
+          1,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "key": 6002,
+        "QQscalar": "140716285588117834711200/11",
+        "factor_powers": [
+          6,
+          4,
+          1,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "final_target_statistics": [
+      {
+        "key": 6000,
+        "rows": 323,
+        "unknown_numerator_terms": 112518,
+        "unknown_total_degree": 41,
+        "max_abs_unit_power": 6
+      },
+      {
+        "key": 6001,
+        "rows": 323,
+        "unknown_numerator_terms": 120972,
+        "unknown_total_degree": 42,
+        "max_abs_unit_power": 6
+      },
+      {
+        "key": 6002,
+        "rows": 323,
+        "unknown_numerator_terms": 105427,
+        "unknown_total_degree": 40,
+        "max_abs_unit_power": 6
+      }
+    ],
+    "load_seconds": 17.4108,
+    "arithmetic_seconds": 76.2253,
+    "seconds": 144.64
+  },
+  "reason": "Two paths reach323 rows. This path has338917 target terms vs356319, but uses1.380GB compressed vs1.316GB. No clear overall improvement; parked to preserve disk for a broader original-pool search. All actual completion-column integer identities/negatives passed. No independent full finite trace audit done on this parked branch. No frozen input or proof witness.",
+  "retained_verified_residual": "work/6768_global_L_relative_bounded_auto_completion_factorized.bin.gz"
+}

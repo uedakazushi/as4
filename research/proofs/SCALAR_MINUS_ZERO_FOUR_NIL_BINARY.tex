@@ -1,0 +1,81 @@
+\section{中心二次元の平方障害と冪零二ブロックでの二元直線の排除}
+\label{sec:scalar-minus-zero-four-nil-binary}
+
+$\nu=-I$ の四次巡回トップを $\Phi$、その収縮代数を $E$ とする。
+任意の $0\ne p\in Z(E)_2$ に対して、$B_p(x,y)=\operatorname{tr}(pxy)$ は
+元代数の対称二次関係であり、階数は二以上である。実際、$p$ は二次積の線形結合なので
+$B_p$ は $2|2$ 収縮の行空間に属し、中心性と巡回性より対称である。
+完全対合により非零で、階数一なら元代数に平方関係 $l^2$ がある。
+その場合は全ての $m$ について $l^{\otimes m}$ が次数 $m$ の双対の逆系に属し、
+$E=A^!$ の有限性に反する。とくに半単純二平面の節\ref{sec:scalar-minus-zero-four-central-binary}
+で $\dim U^2=1$ なら、そこでの $Q_W$ は自動的に非退化であり、同節は
+$\min(\dim U^2,\dim W^2)=1$ の全域を分類する。
+
+\paragraph{冪零平面での結論}
+$R\cap\bigwedge^2 V=0$、反転奇成分の作用素が、スカラー平行移動を除いて
+$J_2\oplus J_2$ であるとする。双対生成空間では $W=\operatorname{im}T^*$ とする。
+このときすべての正則対象で $\dim W^2=2$ である。
+
+$u_1,u_2,w_1,w_2$ を $T^*u_i=w_i,T^*w_i=0$ として選ぶ。
+対称積の像が $E_2$ を張るので、
+節\ref{subsec:scalar-minus-two-rank-four-mixed}の混合階数四の公式から
+$\Gamma=[E_1,E_1]$ は四次元、$Z=\Gamma^\perp=Z(E)_2$ は二次元である。
+奇トップ $(T_1-T_2+T_3-T_4)\Omega$ から、
+$[w_1,w_2]=0, [u_1,w_2]=[u_2,w_1]$ で、
+$w_iw_j$ と $r_{ij}=u_i w_j+w_i u_j=r_{ji}$ は全て $Z$ に入る。
+$\Gamma$ の基底は $[u_1,u_2]$ と対称な添字を持つ三つの交差交換子である。
+$P$ を対称二次行列として $D(P)=\sum P_{ij}[u_i,w_j]$ と置くと
+\[
+ \left(\operatorname{tr}(D(P)\{u_k,u_l\})\right)_{kl}
+                    =c\,\operatorname{adj}(P),\qquad c\ne0 .
+\]
+ここで $\{x,y\}=xy+yx$。奇成分は $w$ を一個持つ語だけに支持を持つ。
+$[u_1,u_2]$ は混合対称積に非自明に対合し、三つの交差交換子はそれらと直交する。
+これらの係数、符号、階数を
+\path{code/verify_scalar_minus_zero_four_nil_binary.py} が volume の元の作用から検算する。
+
+$W^2=0$ なら元代数は二元自由商を持つ。
+$W^2=kp$ として $w_i w_j=Q_{ij}p$ と書く。
+$Q$ の階数が一なら元代数の $W^*$ への二元商には平方関係が一つだけで指数増大する。
+従って $Q$ は非退化であり、等方基底での乗法から $pW=0$ である。
+$B_{ij}=\operatorname{tr}(pu_i u_j)$ は中心二次関係 $B_p$ の唯一の非零ブロックなので非退化である。
+
+まず $p\in\Gamma$ を示す。$r_{ij}$ の中心性と結合則から
+\[
+ r_{ij}w_k-r_{jk}w_i=Q_{jk}pu_i-Q_{ij}pu_k.
+\]
+もし $p\not\perp Z$ なら $z\in Z$ を $\operatorname{tr}(pz)=1$ とし、
+$r_{ij}=c_{ij}z+d_{ij}p$ と書ける。上式と $w_l$ を対合すれば
+$c_{ij}Q_{kl}=c_{jk}Q_{il}$。$Q$ の二行が独立なので $c_{ij}=0$ がすべて従う。
+すると上式は $Q_{jk}pu_i=Q_{ij}pu_k$ となり、同じ独立性から $pU=0$、
+$B$ の非退化性に反する。ゆえに $p\perp Z$、すなわち $p\in\Gamma$。
+$p$ は混合対称積に直交するので $p=D(P)$、従って $\operatorname{adj}(P)$ は $B$ の非零倍である。
+
+$W^3=0$ なので、$w$ 数が最大の部分 $\Phi_0$ は $2U+2W$ である。
+実際 $\Phi_0(u_i u_j w_k w_l)=B_{ij}Q_{kl}$。
+$W$ の拡縮の極限であるため $2|2$ 階数は六以下。
+内部積ブロックは階数二、$uw,wu$ の混合ブロックは可逆な $C=B\otimes Q$ を含むので階数四である。
+$\Phi_0$ は反転偶で、行列は
+\[
+    \begin{pmatrix}K&C\\ C&K\end{pmatrix},
+ \qquad K_{ia,jb}=K_{ib,ja},\qquad G=C^{-1}K,\quad G^2=I .
+\]
+従って $G$ は $C$ に関して自己共役である。混合語の係数空間
+$X=k^2\otimes k^2$ で、$wu$ の係数を $uw$ 座標に移す写像が $G$ である。
+元の交差交換子を元の混合語と対合しても $w$ 数はちょうど二なので、
+この部分の対合はそのまま $\Phi_0$ に等しい。
+$[u_1,w_2]=[u_2,w_1]$ より $e_{12}-e_{21}$ が $G$ の固定ベクトルである。
+また $D(P)=p$ は全混合語に直交するので、$P$ も固定される。
+一方、$r_{ij}$ は $Z$ に入り $p$ は混合語に直交するので、その混合空間への射影は高々一次元。
+これは対称添字上の $(I+G)\operatorname{Sym}^2 k^2$ が高々一次元であることを表す。
+よって $G$ の固定平面は上の二ベクトルの張る空間と一致する。
+
+$u,w$ に同時基底変更して $B=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ とする。
+奇テンソルは体積の倍率だけ変わるので $\operatorname{adj}(P)\propto B$ が引き続き成立し、
+固定平面は $F=\langle e_{12},e_{21}\rangle$ となる。
+$C$ のこの平面への制限は $Q_{12}B$。自己共役な対合の固定平面は非退化なので $Q_{12}\ne0$。
+従って $G=2\operatorname{pr}_F-I$ の直交射影を代入すると
+\[
+           K_{11,22}-K_{12,21}=2\det(Q)/Q_{12}.
+\]
+左辺は部分転置の対称性により零で、非退化な $Q$ に矛盾する。

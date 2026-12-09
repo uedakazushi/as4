@@ -1,0 +1,1 @@
+Formal776 proposed proof sources; fresh permanent verifier, written proof, PDF QA still required. Five Gaussian integer witnesses are untrusted input. ALL real/imag1360 source rows must be freshly regenerated and checked. No CRT/finite samples are a proof. Independent6120 source is additional comparison only. Source6164 itself regenerates original228term congruence and ALL495Pf.

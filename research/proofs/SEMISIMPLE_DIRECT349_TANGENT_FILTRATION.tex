@@ -1,0 +1,25 @@
+\section{接線低下の全係数の正則性と開曲線の二除外点}
+\label{sec:direct349-tangent-filtration}
+\begin{theorem}\label{thm:direct349-tangent-filtration}
+定理\ref{thm:direct346-tangent-drop}の (TD1) は両符号とも $(A,d)\in\mathbb A^2$ の全点でAS正則である。
+従ってその二つの通常同型類空間は各々 $\mathbb A^2/\{\pm1\}$ そのものである。
+全群は $(A,d)\ne(0,0)$ で $\mathbb G_m\times\mu_2^2$、原点で $\mathbb G_m\times\mu_4\times\mu_2$ である。
+可逆な接線鉛筆の (RP1) ではさらに $B=1,-1$ が排除される。
+\end{theorem}
+\begin{proof}
+(TD1) の純 $U$ 行列は $J\odot(Ax^2+y^2)$、純 $V$ 行列は $(zw+wz)\odot(dz^2+w^2)$ で、
+隣接行列は $-b(x^2\otimes(zw+wz)+J\otimes z^2)$ である。元トップを展開し、定理\ref{thm:direct347-sparse-secants}と同じ
+二次双対の圧縮挿入行列を作る。検証器は三次・四次行列でそれぞれ $20,15$ の階数下界を\emph{非零有理定数}のピボットだけで証明する。
+ゆえに二つのパラメータをどう特殊化しても次元は $4,1$、五次は非退化トップから零であり、双対はFrobeniusである。
+両符号に共通のKoszulフィルトレーションは同定理のビット記法で
+\[
+ (2,0,1,8),\ (8,0,3,2),\ (10,8,1,12),\ (12,8,2,10),\ (14,12,1,14),\ (15,14,0,15).
+\]
+各二次包含と、イデアルの左右一次積の階数による全次数のcolon等号にも定数ピボットだけが必要である。
+従って全域でKoszul、元代数はAS正則となる。前定理の $\eta^2=\rho^2=\pm1$ のうち原点以外では両平方が一であり、
+原点では $\eta\in\mu_4,\ \rho/\eta\in\mu_2$ が任意なので記載の群となる。
+
+(RP1)の接線 $H=\operatorname{diag}(-1,1)$ で $B=\pm1$ を代入すると $A=B,c=0$ となる。
+(RP2)の四偶関係と二奇関係から五文字での全二次挿入行列を作ると、両符号で $\mathbb Q$ 上の階数は $966$ である。
+従って五次商は $1024-966=58$ 次元であり、必要な $56$ と異なる。
+\end{proof}

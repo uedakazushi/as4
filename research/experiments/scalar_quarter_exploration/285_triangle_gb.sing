@@ -1,0 +1,10 @@
+< "work/285_triangle_data.sing";
+print("START_TRIANGLE_STD");
+ideal G=std(I);
+print("TRIANGLE_STD_DONE");
+print(size(G));
+print(dim(G));
+write("work/285_triangle_gb.txt",G);
+int j;
+for(j=1;j<=6;j++){ print(reduce(H[j]^2,G)==0); }
+quit;

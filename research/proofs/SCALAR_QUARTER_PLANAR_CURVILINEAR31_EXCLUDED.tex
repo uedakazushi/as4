@@ -1,0 +1,35 @@
+\clearpage
+\section{平面内の曲線的三重点と単純点の排除}
+\begin{proposition}\label{prop:scalar-quarter-planar-curvilinear31-excluded}
+中山 $\pm iI$、実交換子次元零で、対称射影の基点が平面内に張る
+曲線的三重点と単純点であるAS正則代数は存在しない。
+\end{proposition}
+\begin{proof}
+六標準射影の被覆により $U$ を $ac-b^2,bc,ad,bd,cd,d^2$ と取る。
+自由成分の添字対は平面内局所長さ四の場合と同じである。
+巡回制約階数は四十八、全核は十八次元で、相異なる非零八次主Pfaffianは四百五十四本である。
+$hP=1$ を加える。四せん断
+\[
+a\mapsto a+B b+Dd,\quad b\mapsto b+Fd,\quad c\mapsto c+Hd,\quad d\mapsto d
+\]
+と、指標 $a=(1,0,0),b=(0,1,0),c=(-1,2,0),d=(0,0,1)$ の対角作用を用いる。
+作用は $v_0'=v_0,v_1'=v_1+Bv_0$ を与える。
+
+$v_0\ne0$ なら一とし、$B$ で $v_1=0$ とした後、$F,D$ で $v_8=v_3=0$ とする。
+このchartの有理Pfaffianイデアルは単位である。
+$v_0=0,v_1\ne0$ なら $v_1=1$ とし、$F,D$ で $v_3=v_{14}=0$ とすると、やはり単位である。
+残る $v_0=v_1=0$ のchartからは厳密消去で
+\[
+v_{11}=0,\qquad v_4^2=0,\qquad (v_8-2v_{12})^2=0
+\]
+を得る。体上で $v_4=0,v_8=2v_{12}$ である。
+$K_{ab}$ に対応する $KS$ 行は一般に
+\[
+(0,0,0,v_0,v_1-v_{11}-v_4/2,-v_{12}+v_8/2)
+\]
+なので、このchartでは全て零となる。
+従って $c=d=0$ とした商 $k\langle a,b\rangle/(b^2)$ が指数増大し、所要Hilbert級数に反する。
+三つのchartが全係数を覆い、主張が従う。
+$-i$ は普遍係数の共役による。
+\end{proof}
+三chartは原始核からの厳密Singular~4.4.1再実行で認証する。

@@ -1,0 +1,19 @@
+\clearpage
+\section{一点混合軸ネットの全平方包含旗の統合}
+\begin{theorem}\label{thm:scalar-quarter-one-point-mixed-axis-net-square-flags-complete}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、基点集合が有限一点で、
+支持平面 $a=0$ での対称射影の制限が $D_1=\langle c^2,d^2,b(c+d)\rangle$ となるとする。
+このとき $a^2\in U$ となる目標 AS 正則代数は存在しない。
+\end{theorem}
+\begin{proof}
+平面制限が三次元なので $\dim(U\cap aV)=2$ であり、
+$a^2\in U$ なら $U\cap aV=\langle a^2,a\ell\rangle$、$\ell\in\langle b,c,d\rangle\setminus\{0\}$ と書ける。
+$\ell$ の $b$ 係数が非零なら、定理~\ref{thm:scalar-quarter-one-point-mixed-axis-net-nonvanishing-square-flags-excluded} で全グラフが排除される。
+$b$ 係数が零なら、$c$ 係数が零の場合の $\ell=d$ と、それ以外の $\ell=c+kd$ に尽くされる。
+$\ell=c,d$ は定理~\ref{thm:scalar-quarter-one-point-mixed-axis-net-axis-square-flags-excluded}、
+$k\ne0,1$ は定理~\ref{thm:scalar-quarter-one-point-mixed-axis-net-generic-square-flags-excluded}、
+$k=1$ は定理~\ref{thm:scalar-quarter-one-point-mixed-axis-net-sum-square-flag-excluded} で排除した。
+これらで全ての一次因子と全持ち上げ係数を覆うので結論が従う。
+\end{proof}
+これは $D_1$ の平方包含旗の全排除であり、$a^2\notin U$ の平方なし旗は残る。
+独立監査、新規性と全体分類も未完了である。

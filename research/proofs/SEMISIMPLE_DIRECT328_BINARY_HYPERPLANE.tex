@@ -1,0 +1,52 @@
+\section{符号対合中山の三重固有平面に内在する二次元平面}
+\label{sec:direct328-binary-hyperplane}
+
+\begin{proposition}\label{prop:direct328-binary-hyperplane}
+$\nu|_U=\epsilon I$、$\dim U=3$、$\nu(t)=-\epsilon t$、$\epsilon=\pm1$とする。
+真正な対象には内在的平面$W\subset U$、可逆作用素$H$が存在し、偶奇分解に関する全ての奇二次関係は正確に
+\[
+               t x=H(x)t\quad(x\in W),\qquad \det H=\epsilon.         \tag{BH1}
+\]
+四次トップのうち$t$を含む全係数は$W\oplus kt$だけに属する。
+二つの$t$が連続する成分$Q=([x_ix_jtt]w)_{ij}$は$W$上で階数二である。
+純$U$成分$f$は$2|2$階数四であり、その二次収縮の像は$Q$を含む。
+偶二次関係はその四次元像から$kt^2$へ向かう線形写像のグラフである。
+特に$\epsilon=-1$では$[t^4]w=0$で、$Q$そのものが二次関係である。
+\end{proposition}
+
+\begin{proof}
+$\nu^{\otimes4}w=w$より$t$の個数は偶数である。有限指標のEuler漸化式で二次関係の偶・奇次元を求めると$(4,2)$に限られる。
+これは二文字の$t$個数の偶奇による命名である。二次では$\epsilon^2=1$なので作用素$\nu^{\otimes2}$の符号と一致する。
+$\epsilon=-1$でも一次、三次の符号が一括で反転するだけで同じ二次解となる。
+$K_{ij}=[x_i t x_j t]w$とすると右巡回の二回適用から$K^{\mathsf T}=-K$である。
+右巡回で最後の$t$は$\epsilon$倍、最後の$U$文字は$-\epsilon$倍になるので、$(Ut,tU)$順の奇$2|2$行列は
+\[
+       \begin{pmatrix}K&-\epsilon Q^{\mathsf T}\\ \epsilon Q&\epsilon K\end{pmatrix}.         \tag{BH2}
+\]
+この行列の階数は二である。
+
+$K=0$なら$Q=u\otimes v$が階数一である。式(BH2)の像は$vt,tu$を含むため
+$vtu$は$(R\otimes A_1)\cap(A_1\otimes R)=W_3$に属する。三次の$t$個数が奇の部分は一次元で、
+四次トップを$t^*$により先頭から収縮したテンソルが張る。実際、線型最小解消より四つの第三収縮は一次空間の双対と同じ次元を持ち、
+$t^*$が奇、$U^*$が偶の部分を張る。この$t^*$収縮には$tuv$が係数一で含まれる。
+先頭因子が$t$の成分のうち$U\otimes U$を後続させる部分は$Q$であり、$vtu$の同じ部分は零である。
+これは奇部分が一次元であることに反する。
+
+よって$K$の階数は二であり、$W=\operatorname{im}K$と置く。式(BH2)の階数二と対角上の二つの$K$の階数二より、
+その像の両射影は同じ$W$へ同型である。従って像は$(-Hx,x)$のグラフで、式(BH1)を得る。
+$Q$も$W^{\otimes2}$に属する。$W$の基底で式(BH2)を
+\[
+    \binom{-H}{1}\,\epsilon K\,\bigl(-H^{\mathsf T},1\bigr)
+\]
+と比較すると、$HKH^{\mathsf T}=\epsilon K$、$Q^{\mathsf T}=HK$である。
+従って$\det H=\epsilon$で、$Q$は階数二となる。混合トップは$K,Q$の巡回で全部決まるので、その全支持も従う。
+
+$r=[t^4]w$とし、$(U^2,kt^2)$順の偶行列を$\left(\begin{smallmatrix}F&Q\\Q^{\mathsf T}&r\end{smallmatrix}\right)$と書く。
+ここで$Q$は九成分の列に展開し、$F$は純$U$トップの対称$2|2$行列である。
+$t^2$は二次関係に入らない。もし入れば全ての$t^{\otimes n}$がKoszul空間$W_n$に入り、有限次元双対に反する。
+従って偶関係空間から$U^2$への射影は単射である。$Q\notin\operatorname{im}F$なら$F$の対称性によりその核に
+$Q^{\mathsf T}v\ne0$となる$v$があり、偶行列による$(v,0)$の像は$kt^2$の非零元になってしまう。
+よって$Q\in\operatorname{im}F$かつ$\operatorname{rank}F=4$である。
+偶像はその上のグラフであり、最終列は$Q+rt^2$を与える。
+$r$は最後の$t$による巡回で$\epsilon r=r$を満たすから、$\epsilon=-1$なら零である。
+\end{proof}

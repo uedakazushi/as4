@@ -1,0 +1,23 @@
+{
+  "status": "PASS_EXACT_RESONANT_PLANE_QUARTIC_PARAMETRIZATION_INVERSE_AND_THREE_ORDINARY_NODES",
+  "G": "8*x**3 - x**2*y**2 - 70*x*y + 8*y**3 + 343",
+  "constant_extension": "r^2=2,alpha=3+2r,delta=3-2r",
+  "parameterization": {
+    "x": "alpha*h^2+(1+delta)/h",
+    "y": "(1+alpha)*h+delta/h^2"
+  },
+  "inverse": "h=(1+delta)*(7*x-y^2)/(8*x^2-x*y^2-7*y)",
+  "inverse_denominator_nonzero_as_function": true,
+  "opposite_marked_component_same_coefficient_curve": "(r,h) -> (-r,alpha*h)",
+  "homogeneous_degree4_map": "[H:T] -> [alpha*H^4+(1+delta)*H*T^3 : (1+alpha)*H^3*T+delta*T^4 : H^2*T^2]",
+  "homogeneous_map_basepoint_free_argument": "If H*T nonzero then last coordinate nonzero. At H=0 second coordinate delta*T^4 nonzero; at T=0 first coordinate alpha*H^4 nonzero. Inverse gives generic degree1, hence image degree4 equals G; geometrically irreducible and P1 normalization.",
+  "affine_singular_ideal_exact_reduced_Groebner_basis": [
+    "x - y**2/7",
+    "y**3 - 343"
+  ],
+  "affine_nodes": "(x,y)=(7*zeta,7*zeta^2),zeta^3=1",
+  "Hessian_determinant_at_7_7": "-14112",
+  "two_infinite_points_smooth": true,
+  "all_closed_AS_sufficiency_or_exhaustion_proved": false,
+  "seconds": 0.08320053003262728
+}

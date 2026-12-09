@@ -1,0 +1,21 @@
+{
+  "status": "PASS_CANONICAL_DIAGNOSTIC_PREFIX_EXACT_THREE_FULL_TINY_REFERENCES_AND_HARD_256M_CAP",
+  "cases": [
+    {
+      "donors": 1,
+      "full_tiny_RAW_equal_independent_verified_reference": true
+    },
+    {
+      "donors": 2,
+      "full_tiny_RAW_equal_independent_verified_reference": true
+    },
+    {
+      "donors": 3,
+      "full_tiny_RAW_equal_independent_verified_reference": true
+    }
+  ],
+  "hard_256MiB_cap_exact": true,
+  "first_256MiB_exact_even_when_next_write_exceeds_cap": true,
+  "algebra_and_roles_unchanged": true,
+  "large_prefix_never_claimed_a_complete_matrix_or_module_proof": true
+}

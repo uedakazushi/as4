@@ -1,0 +1,96 @@
+\subsection{負恒等・四固有点で一方の順序積が消える全境界の排除}
+\label{subsec:scalar-minus-ex343-four-point-one-sided-empty}
+節\ref{subsec:scalar-minus-ex341-four-point-graph}の四点配置では $AB\ne0$ は自動である。
+従って同節の表示と同型判定で四点型の分類が完結する。
+
+\begin{proof}
+$A-B\ne0$ は $[x,y]$ と $zw$ の対合による。両順序を取り替えて $A=1,B=0$ と仮定する。
+以下の語を関係として読む際は元代数の双対基底に同じ文字を用いる。
+$P$ が二文字の最高成分で純語の対合が階数二、混合の対称と交代の間が階数四なので、
+混合八語の行列 $M$ はちょうど階数四である。$H=L^{\mathsf T}\otimes\Gamma$,
+$L=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$ とし、$S^\iota=S-2\gamma J$ とおく。
+奇写像の四方向が独立であることから $4\gamma^2\ne1$ である。
+$Q=J^{-1}(S+S^\iota+H+H^{\mathsf T})/2$,
+$R=J^{-1}(S+S^\iota-H-H^{\mathsf T})/2$ とすれば、混合対称語と交換子の対合は
+$2JK$, $K=\gamma I+\operatorname{diag}(-1,1,-1,1)/2$ となる。
+従って $Q-R=O=\operatorname{diag}(1,-1,-1,1)$, $R K^{-1}Q=\widehat K=J^{-1}K^{\mathsf T}J$ である。
+これは $D=K^{-1}Q$ が $D^2-K^{-1}OD=K^{-1}\widehat K$ を満たすこと、すなわち
+$D$ のグラフが $(v,w)\mapsto(w,K^{-1}\widehat K v+K^{-1}Ow)$ の不変空間となることに等しい。
+$q=(2\gamma+1)/(2\gamma-1)$ とすると、その $xz,xw,yz,yw$ 各座標における固有値対は
+\[
+       (-1,q),\quad(-1,1/q),\quad(1,-q),\quad(1,-1/q).
+\]
+$4\gamma^2\ne-1$ なら前半と後半のスペクトルは交わらない。$\gamma=0$ でも
+前半は $-1$ のみ、後半は $1$ のみである。従ってグラフも $x,y$ に沿って分解し、
+$Q,D$ は $U$ 添字についてブロック対角となる。$J$ が $U$ 添字を交換するため
+$S$ の二つの対角ブロックは零である。
+
+\paragraph{両対角ブロックが零の全場合.}
+$Z$ を $S$ の右上二次ブロックとする。$M$ を $(xP,yP,Px,Py)$ 順に並べれば
+対角は零であり、隣り合う上三ブロックは $Z,\Gamma,Z^{\mathsf T}$ となる。
+階数四の条件は $Z\Gamma^{-1}Z^{\mathsf T}=0$ である。
+$Z\ne0$ ならその各行は同じ $\Gamma$ 等方線に入る。$z,w$ の交換を許し
+$Z=u(1,0)$ と書ける。$(yP,Px)$ 四語が可逆な主部分である。
+低評価 $f_x=(\operatorname{tr}(xyxz),\operatorname{tr}(xyxw))$,
+$f_y=(\operatorname{tr}(yxyz),\operatorname{tr}(yxyw))$ を取る。
+$yx$ は $zw$ に直交するので、その混合八語との対合は $M$ の列空間に入る。
+$xP$ と $Py$ の行を主部分の行で表すと、それぞれ $u$ 倍の $wx$ と $yw$ である。
+これらの $yx$ 列では左辺が零であり、$u\ne0$ より $f_{x,w}=f_{y,w}=0$ である。
+従って元の全関係行列の $zw,yw,wx$ 行はそれぞれ $xy,zx,yz$ である。
+この三つの単項関係は閉路をなし、任意長の反復テンソル $xyzxyz\cdots$ は任意の隣接二文字が
+関係空間に入る。そのため二次双対の全次数が非零となり、所定の Frobenius 次元列に反する。
+
+$Z=0$ なら同じ元の行は $xy$ と、$p\in P$ に関する二つの線形族
+$(p+a(p)y)x$, $y(p+b(p)x)$ を含む。ここで $a,b$ は $f_y,f_x$ からくる線形形式である。
+$(p+a(p)y)xy$, $xy(p+b(p)x)$ は互いに独立な四つの三次 syzygy を与え、いずれも $P$ が一文字以下である。
+四次トップの $x,y$ による二縮約も syzygy であり、その $P$ が二文字の成分は
+それぞれ $yPP$ の巡回配置と $xPP$ の巡回配置を持つ非零の独立なテンソルである。
+従って三次 syzygy が六次元以上あり、元代数の三次次元は少なくとも二十二となる。
+以上は $\gamma$ に関係なく適用できる。
+
+\paragraph{残るガウス有理数体上の共鳴.}
+共役を許して $2\gamma=i$ とする。
+$S=\left(\begin{smallmatrix}X&Z\\Z^{\mathsf T}&Y\end{smallmatrix}\right)$,
+$X=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$,
+$Z=\left(\begin{smallmatrix}d&f+i\\f&g\end{smallmatrix}\right)$,
+$Y=\left(\begin{smallmatrix}h&k\\k&l\end{smallmatrix}\right)$ とする。
+$R K^{-1}Q=\widehat K$ の十六個の二次式から有理数体の二次拡大上の厳密なイデアル帰属により
+\[
+ b^2=ac,\quad k^2=hl,\quad af=bd,\quad ag=b(f+i),\quad ak=d(f+i),\quad al=f(f+i)=ch
+\]
+を得る。上の段階で処理済みの $X=Y=0$ を除く。反対代数と $x,y$ の交換の合成は
+$X,Y$ を交換し、$z,w$ の交換は必要に応じ $i$ を共役に移す。
+よって $X\ne0$ とし、階数一の対角成分と倍率を使い $a=1$ とできる。
+$b\ne0$ ではさらに $b=1$ と規格化でき、$t=f$ とすると
+\[
+   X=\begin{pmatrix}1&1\\1&1\end{pmatrix},\quad
+   Z=\begin{pmatrix}t&t+i\\t&t+i\end{pmatrix},\quad Y=t(t+i)X .
+\]
+$b=0$ では $c=f=g=l=k=d=0$, $h$ は任意である。
+どの $h$ も $b\ne0$ の閉包に入る。実際 $b=\tau$ とし、
+$f(f+i)=h\tau^2$, $f(0)=0$ を形式的に解く。
+$d=f/\tau$, $g=\tau(f+i)$, $k=d(f+i)$, $l=f(f+i)$ により全係数が正則に延長される。
+非零 $b$ で規格化した行列は十六式を満たすので、この形式曲線も必要な階数の軌跡に入る。
+
+低評価を列 $(f_x,f_y)$ とする。$yx$ の混合八語との対合が $M$ の列空間に入る条件は
+規格化 $b=1$ 上で
+\[
+ (f_{x,z},f_{x,w},f_{y,z},f_{y,w})=(iv,-iu,tu,(t+i)v)
+\]
+である。$t=0,-i$ においても階数は二である。
+$b=0$ 上の同条件は $(v,u,hu,v)$ で、全 $h$ で階数二を保つ。
+これは元の八行に対する四行の消去で確認できる。
+残る $m=\operatorname{tr}(xyxy)$ は $yx$ の自己対合から唯一に決まる。
+以上の線形核は階数一定のベクトル束で、$m$ は各可逆四次主小行列上の正則関数である。
+従って上の閉包はすべての低評価を含めて成立し、$t(t+i)u\ne0$ の稠密部分だけで
+元代数の四次次元の一様な下界を求めれば足りる。
+残る $U,P$ の相対倍率で $u=1$ とする。このとき $m=-i(t-v^2t-iv^2)$ である。
+
+$\mathbb Q(i)(t,v)$ 上で元の六つの関係を四次の全位置に置いて得る行列は
+二百五十六列、階数二百十九である。従って稠密部分で四次次元は三十七であり、
+全特殊化で三十五を超える。これは元の全関係行列での上半連続性によるもので、
+特定の基底の特殊化で関係が減ったことを利用していない。
+\path{code/verify_scalar_minus_ex343_rank_five_four_point_boundary.py} は
+元の Schur 十六式による上のイデアル帰属、全閉ファイバーの線形ピボット、
+および二不定元の関数体上の四次ランクを厳密に再現する。
+\end{proof}

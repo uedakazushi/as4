@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "families": [
+    {
+      "family": "v9_plus",
+      "parameters": [
+        "alpha",
+        "beta"
+      ],
+      "generic_cubic_relation_rank": 42,
+      "uniform_cubic_dimension_lower_bound": 22,
+      "exact_rational_factorization_identity": true,
+      "argument": "The exact rational-function factorization proves that every(rank+1)-minor is the zero rational function;after clearing only denominators of the original relation matrix,the polynomial identities persist at every allowed specialization.",
+      "coordinates": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "I/2",
+        "0",
+        "0",
+        "1",
+        "1",
+        "-I/2",
+        "1",
+        "0",
+        "alpha",
+        "I/2",
+        "-I",
+        "0",
+        "beta"
+      ],
+      "original_relation_denominators": [
+        "1",
+        "2"
+      ],
+      "seconds": 0.3604113819965278
+    },
+    {
+      "family": "v9_minus",
+      "parameters": [
+        "alpha",
+        "beta"
+      ],
+      "generic_cubic_relation_rank": 42,
+      "uniform_cubic_dimension_lower_bound": 22,
+      "exact_rational_factorization_identity": true,
+      "argument": "The exact rational-function factorization proves that every(rank+1)-minor is the zero rational function;after clearing only denominators of the original relation matrix,the polynomial identities persist at every allowed specialization.",
+      "coordinates": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-I/2",
+        "0",
+        "0",
+        "1",
+        "1",
+        "I/2",
+        "1",
+        "0",
+        "alpha",
+        "-I/2",
+        "I",
+        "0",
+        "beta"
+      ],
+      "original_relation_denominators": [
+        "1",
+        "2"
+      ],
+      "seconds": 0.3054376090003643
+    },
+    {
+      "family": "line_plus",
+      "parameters": [
+        "z",
+        "L",
+        "M",
+        "T"
+      ],
+      "generic_cubic_relation_rank": 42,
+      "uniform_cubic_dimension_lower_bound": 22,
+      "exact_rational_factorization_identity": true,
+      "argument": "The exact rational-function factorization proves that every(rank+1)-minor is the zero rational function;after clearing only denominators of the original relation matrix,the polynomial identities persist at every allowed specialization.",
+      "coordinates": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-I/2",
+        "0",
+        "0",
+        "2*z + 1 + I",
+        "0",
+        "I*z - 1/2 + I/2",
+        "2*I*z",
+        "0",
+        "0",
+        "z",
+        "L",
+        "M",
+        "T"
+      ],
+      "original_relation_denominators": [
+        "(1 + I)*(z*(1 - I) + 1)",
+        "1",
+        "2",
+        "2*I*(z*(1 - I) + 1)",
+        "2*z",
+        "8*z"
+      ],
+      "seconds": 1.0560275989992078
+    },
+    {
+      "family": "line_minus",
+      "parameters": [
+        "z",
+        "L",
+        "M",
+        "T"
+      ],
+      "generic_cubic_relation_rank": 42,
+      "uniform_cubic_dimension_lower_bound": 22,
+      "exact_rational_factorization_identity": true,
+      "argument": "The exact rational-function factorization proves that every(rank+1)-minor is the zero rational function;after clearing only denominators of the original relation matrix,the polynomial identities persist at every allowed specialization.",
+      "coordinates": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "I/2",
+        "0",
+        "0",
+        "2*z + 1 - I",
+        "0",
+        "-I*z - 1/2 - I/2",
+        "-2*I*z",
+        "0",
+        "0",
+        "z",
+        "L",
+        "M",
+        "T"
+      ],
+      "original_relation_denominators": [
+        "(1 + I)*(z*(1 - I) - I)",
+        "1",
+        "2",
+        "2*I*(z*(1 - I) - I)",
+        "2*z",
+        "8*z"
+      ],
+      "seconds": 0.9303503090050071
+    }
+  ],
+  "scope": "Four explicit candidate families;each has A3 dimension at least22 at all allowed parameter values.",
+  "limitations": [
+    "Coverage of the entire projection must be established separately.",
+    "Independent audit and global classification remain open."
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "status": "PASS_GENERIC_XY_ONE_EIGHT_CONSTRUCTED_KOSZUL_AS_POINTS",
+  "scope": "Generic xy=1 constructed locus only: eight reduced Punit constructed Koszul AS points, four constructed isomorphism classes per fixed generic net and Nak sign; ambient exhaustion and allclosed AS sufficiency remain open.",
+  "input_sha256": "620b3873a4a4d1235381c62060db5fee44b2b200bd8f0722bb3fbac425151bed",
+  "branches": [
+    {
+      "branch": "rational",
+      "all_original_border_Pfaffians_zero": 15,
+      "all_original_cyclic_coefficients_verified": 256,
+      "filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "36": [
+            22,
+            3,
+            36
+          ],
+          "22": [
+            8,
+            1,
+            31
+          ],
+          "31": [
+            15,
+            4,
+            23
+          ],
+          "23": [
+            13,
+            0,
+            25
+          ],
+          "25": [
+            8,
+            5,
+            22
+          ],
+          "8": [
+            1,
+            2,
+            13
+          ],
+          "13": [
+            2,
+            3,
+            10
+          ],
+          "10": [
+            1,
+            4,
+            15
+          ],
+          "15": [
+            2,
+            5,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            0,
+            0,
+            1
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "36": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ],
+          "22": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "31": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "23": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "25": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "13": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "1": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            1
+          ]
+        },
+        "uniformity": "Onlygenericfieldidentities"
+      },
+      "norm_count": 197,
+      "all_literal_points_and_norms_match": true,
+      "seconds": 19.002595035999548
+    },
+    {
+      "branch": "quadratic",
+      "all_original_border_Pfaffians_zero": 15,
+      "all_original_cyclic_coefficients_verified": 256,
+      "filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "36": [
+            22,
+            3,
+            36
+          ],
+          "22": [
+            8,
+            1,
+            31
+          ],
+          "31": [
+            15,
+            4,
+            23
+          ],
+          "23": [
+            13,
+            0,
+            25
+          ],
+          "25": [
+            8,
+            5,
+            22
+          ],
+          "8": [
+            1,
+            2,
+            13
+          ],
+          "13": [
+            2,
+            3,
+            10
+          ],
+          "10": [
+            1,
+            4,
+            15
+          ],
+          "15": [
+            2,
+            5,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            0,
+            0,
+            1
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "36": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ],
+          "22": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "31": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "23": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "25": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "13": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "1": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            1
+          ]
+        },
+        "uniformity": "Onlygenericfieldidentities"
+      },
+      "norm_count": 197,
+      "all_literal_points_and_norms_match": true,
+      "seconds": 28.564836747013032
+    }
+  ],
+  "excluded_branch": {
+    "branch": "excluded_quadratic",
+    "original_principal_Pfaffian_zero": true
+  },
+  "branch_geometry": {
+    "rational_four_reduced_points": true,
+    "quadratic_four_points_per_h_two_excluded_by_P": true,
+    "squarefree_sixth_degree_numerator": true,
+    "normalizer_order_mod_scalars": 2,
+    "normalizer_flips_nonzero_v5_and_preserves_v4_v11_normalization": true
+  },
+  "constructed_Punit_points_per_fixed_generic_projection": 8,
+  "constructed_isomorphism_classes_per_Nak_sign": 4,
+  "generic_graded_automorphism_group": "Gm",
+  "ambient_candidate_exhaustion_proved": false,
+  "allclosed_AS_sufficiency_proved": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 50.0428656800068
+}

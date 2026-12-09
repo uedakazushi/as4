@@ -1,0 +1,119 @@
+{
+  "dimensions": [
+    1,
+    4,
+    10,
+    20,
+    35,
+    56,
+    84,
+    120,
+    165,
+    220,
+    286,
+    364,
+    455
+  ],
+  "stages": [
+    {
+      "degree": 2,
+      "dimension": 10,
+      "expected": 10,
+      "shape": [
+        6,
+        16
+      ]
+    },
+    {
+      "degree": 3,
+      "dimension": 20,
+      "expected": 20,
+      "shape": [
+        24,
+        40
+      ]
+    },
+    {
+      "degree": 4,
+      "dimension": 35,
+      "expected": 35,
+      "shape": [
+        60,
+        80
+      ]
+    },
+    {
+      "degree": 5,
+      "dimension": 56,
+      "expected": 56,
+      "shape": [
+        120,
+        140
+      ]
+    },
+    {
+      "degree": 6,
+      "dimension": 84,
+      "expected": 84,
+      "shape": [
+        210,
+        224
+      ]
+    },
+    {
+      "degree": 7,
+      "dimension": 120,
+      "expected": 120,
+      "shape": [
+        336,
+        336
+      ]
+    },
+    {
+      "degree": 8,
+      "dimension": 165,
+      "expected": 165,
+      "shape": [
+        504,
+        480
+      ]
+    },
+    {
+      "degree": 9,
+      "dimension": 220,
+      "expected": 220,
+      "shape": [
+        720,
+        660
+      ]
+    },
+    {
+      "degree": 10,
+      "dimension": 286,
+      "expected": 286,
+      "shape": [
+        990,
+        880
+      ]
+    },
+    {
+      "degree": 11,
+      "dimension": 364,
+      "expected": 364,
+      "shape": [
+        1320,
+        1144
+      ]
+    },
+    {
+      "degree": 12,
+      "dimension": 455,
+      "expected": 455,
+      "shape": [
+        1716,
+        1456
+      ]
+    }
+  ],
+  "scope": "Finite-degree Hilbert computation only;not Koszul/AS proof."
+}

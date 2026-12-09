@@ -1,0 +1,100 @@
+\subsection{原始四乗根の釣り合い二基点型の境界}
+
+\begin{theorem}\label{thm:moduli-quarter-balanced-boundaries}
+真の中山 $\eta I$, $\eta=\pm i$ を固定する。異なる二被約基点を持つ
+釣り合い非退化型 $\mathrm B_{2n}$ のうち、射影自己同型群が有限な通常像の
+飽和閉包には、相異なる二つの既約成分がある。一方は十八次元の全 AS 成分
+$Z_{\eta,\mathrm I}$、他方は第二形式の族 $A_y$ の十六次元飽和閉包で、
+全 AS 成分 $Z_{\eta,\mathrm H}$ に含まれる。一般全群はともに $\mathbb G_m$ である。
+正次元射影群を許したときに加わる第五形式の全点は $Y_{20,991}$ に入る。
+\end{theorem}
+
+\begin{proof}
+原始四乗根稿 \texttt{sec:scalar-quarter-balanced-nondegenerate-complete} の五形式表を使う。
+第一形式には定理\ref{thm:moduli-quarter-first-component}が適用される。
+二元鉛筆 $b^2+c^2+tbc$ の楕円曲線による表はこの $x=y=0$ の全閉点である。
+第二形式の $A_y$ は $y^3$ で分類され、一般軌道次元十五なので
+飽和閉包の次元は十六である。$y=2$ で四次トップは
+$D_w(-b^*+c^*)=0$ を満たす。定理\ref{thm:moduli-primitive-cyclic-contraction}により
+この点は $Z_{\eta,\mathrm H}$ に入る。ここで元の六関係から
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta)=(44,42)$ となるので、
+全 AS 閉包の接次元は高々十八で、同点は十八次元成分の正則点である。
+この点を通る成分は一意で、既約な $A_y$ の全像が $Z_{\eta,\mathrm H}$ に入る。
+特に $A_y$ の閉包はこれと異なる $Z_{\eta,\mathrm I}$ に含まれない。
+
+
+\emph{第二形式の曲面と第三形式。}
+表の四列を双対基底 $(u,v,s,t)$ とする。$a,b,c,d$ はここでは双対基底ベクトルを略記する。
+\[
+\begin{array}{c|cccc}
+ &u& v&s&t\\\hline
+ \mathcal B_{3,1} &c&a-2b+d&b-c&-2b+d\\
+ \text{第三形式 }\rho=-1 &b&d-c&c&b-2a
+\end{array}
+\]
+いずれも $u^2=s^2=0$, $uv=i vu$, $st=i ts$ である。
+六語を命題\ref{prop:moduli-quarter-transverse-parents}の順に並べる。
+上三角の第 $(1,2),(3,4),(5,6)$ 成分は順に
+\[
+ ((-1+i)/2,(1-i)/16,-i/4),\qquad
+ (-2+2i,(-1+i)/4,i).
+\]
+従って同命題の Pfaffian は非零で、両点とも $Z_{\eta,\mathrm I}$ に入る。
+両方で $(\operatorname{rank}\mu,\operatorname{rank}\Theta)=(44,42)$ となるので
+この成分は局所的に一意である。$\mathcal B_{x,r}$ の源は二次元アフィン空間の開集合、
+第三形式 $A_\rho$ の源は直線の開集合であり、両方で関係写像は全許容係数で正則である。
+よって両族とも全係数が $Z_{\eta,\mathrm I}$ に入る。
+
+\emph{第四、第五形式。}
+$G(e)=\operatorname{diag}(1,e^{-1},e^2,e)$ と置く。
+第四形式へは $A_e$ に $G(e^{-1})$ を施す。
+対称式は $e^3 b^2+bc+ac$ となり、位相の $e^2$ 倍は
+$(0,-1,0,0,1/2,0,0,1,1,0,1,0)$ に移る。
+$(a,d)(b,c)$ の交換後の関係が分類稿 (QBGs2) に等しく、唯一の第四形式を得る。
+以上で有限射影群の場合の両包含を得た。
+
+第五形式 (QBAL2) のトーラスは順序 $(b,a,d,c)$ で $t(1,s,s^2,s^3)$
+であり、全許容係数でこれが全群である。トップ指標は $t^4s^6$。
+その核の二つの連結成分のうち $\eta I$ は非恒等側なので、
+定理\ref{thm:moduli-torus-0123}の参照スペクトルは位数二十に取れる。
+重みが適合する支持は $476,477,991$。最初の二つはそれぞれ零、一個の独立な
+多重次数差しか持たず、すべての対角 twist で対角自己同型群次元が三以上となる。
+従って第五形式は全域で $Y_{20,991}$ に入る。
+
+逆の巡回符号は係数共役で従う。
+\end{proof}
+
+\begin{corollary}\label{cor:moduli-quarter-three-lambda}
+三単純基点で対称射影が
+$\langle ab-d^2,ac-d^2,bc-d^2,ad,bd,cd\rangle$
+となる全通常像は $Z_{\eta,\mathrm I}$ に含まれる。
+\end{corollary}
+\begin{proof}
+分類稿 \texttt{thm:scalar-quarter-finite-three-simple-lambda3-complete} の二行を調べる。
+曲面 $B_{r,s,T}$ の $(r,s,T)=(-7,-5,5)$ で補助平方根を $15i$ とする。
+双対基底の略記で印
+\[
+ (u,v,s',t)=(a,\ d+i(b+c)/4,\ b,\ d-7i(a+c)/2)
+\]
+は二つの正比率の横断親である。
+六語の三つの対合は $-15(1+i)/8,-105(1+i)/8,-225i/16$ となる。
+命題\ref{prop:moduli-quarter-transverse-parents}によりこの点は $Z_{\eta,\mathrm I}$ に入り、
+接階数 $(44,42)$ からこの成分は局所的に一意である。
+曲面 $T^2=r^2-s^2+1$ は既約であり、その許容開上に補助平方根二通りを取った
+表示は $d\mapsto-d$ によって同型である。有限エタール二重被覆のどの成分も基底を
+支配し、二成分に分かれる場合も同じ通常飽和像を持つ。従って全曲面が同成分に入る。
+同じ三単純点射影の一零境界 $A_u$ では、分類稿
+\texttt{thm:scalar-quarter-finite-three-simple-lambda3-onezero-corner-regular} の
+規格化された十五座標のまま双対基底
+\[
+ (a^*,\ b^*+c^*,\ b^*,\ d^*-2u(a^*+c^*))
+\]
+を取る。二つの第一・第三基底元の平方と二つの正比率関係は全係数で消滅する。
+この順の六語の Pfaffian は $-(4u^2+1)^3/(128u^4)$ であり、
+許容条件 $u(4u^2+1)\ne0$ そのものから全点で非退化である。
+従って命題\ref{prop:moduli-quarter-transverse-parents}により全 $A_u$ が $Z_{\eta,\mathrm I}$ に入る。
+
+\path{code/verify_moduli_quarter_balanced_boundaries.py} は各表の元の巡回核を
+二百五十六係数から再構成し、四つの局所接階数、第四形式の行空間の一致と
+横断親の Pfaffian を厳密に検算する。
+\end{proof}

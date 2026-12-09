@@ -1,0 +1,24 @@
+{
+  "status": "PASS_NEW_SHIFTED_KNOWN_FACTOR_COMPLETION_TO_ZERO_ACTUAL_TARGET_PLUS_ONE_NONZERO_PREVIOUS_RREF_BASIS_UNIT_PRODUCT_BOUNDED_METHOD_DOES_NOT_COMPLETE",
+  "cases": [
+    {
+      "case": "positive",
+      "target_unit_polynomial": "k*tau-tau",
+      "all_targets_zero": true,
+      "completion_events": 1,
+      "pivots": 1
+    },
+    {
+      "case": "changed_target",
+      "target_unit_polynomial": "k*tau-tau",
+      "all_targets_zero": false,
+      "completion_events": 1,
+      "pivots": 1
+    }
+  ],
+  "previous_method_completion_events": 0,
+  "previous_method_pivots": 0,
+  "previous_method_still_nonzero": true,
+  "unknown_factors_not_inverted": true,
+  "scope": "Exact differential small-module controls. Previous bounded search noncompletion is not a nonmembership claim. No real AS classification claim."
+}

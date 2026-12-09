@@ -1,0 +1,56 @@
+\subsection{三成分で原始四乗根の全正則点}
+\label{subsec:minus-zero-rank-five-complement-three-fourth-regular}
+\begin{theorem}\label{thm:minus-zero-rank-five-complement-three-fourth-regular}
+命題\ref{prop:minus-zero-rank-five-complement-three-fourth}の $I=R$, $I^2=-1$,
+$u=\epsilon(1+I)/2$ の各曲面において、AS 正則性の必要十分条件は
+\[
+ A\ne0,\qquad D\ne0,\qquad (A+D)^2+(1-I)A\ne0
+\]
+である。この範囲で正規化係数 $(I,\epsilon,A,D)$ は通常の次数付き同型類を一意に表す。
+自己同型は次数倍率のみで、唯一の単冪元の中央化群は全群である。
+\end{theorem}
+\begin{proof}
+先の命題で残った $A\ne0$ の曲面の座標を $h=D/A$,
+$\Delta=A(h+1)^2+1-I$ と書き直す。$\epsilon=1$ をまず扱う。
+$\Delta=0$ では $h+1\ne0$ で $A=-(1-I)/(h+1)^2$。
+元の二次列を用いた $\mathbb Q(I)(h)$ 上の商次元は次数二から四で $10,20,37$。
+$h=0$ では $\mathbb Q(I)(A)$ 上の次数二から七の商次元は
+\[
+ 10,20,35,56,84,121 .
+\]
+次数七の必要値は $\binom{10}{3}=120$ なのでこの境界も全て排除できる。
+両計算とも元の十六列の全ての両側倍を考えれば特殊化で階数は上がらず、
+表示が定義される全閉点に下界が及ぶ。
+
+残る $Ah\Delta\ne0$ で定理\ref{thm:minus-zero-rank-five-complement-three-koszul}
+の巡回四次形式の有限双対代数を使う。そこでの相補平面の基底を $q,p$ の順にとり、
+二点を $z=z'=q$ とする。四平面は
+\[
+ E=\langle x,y\rangle,\qquad F=\langle p,q\rangle,\qquad
+ E'=\langle y,(-1+I)x+q\rangle,\qquad
+ F'=\langle q,(-1+I)(x+y)+p\rangle
+\]
+である。前定理の三条件のうち、点の左右乗法階数は $x,y,q$ の六個を調べればよい。
+四平面の積の階数は各五である。
+$\mathbb Q(I)[A,h,(Ah\Delta)^{-1}]$ 上でこれらの階数を保証する十個の小行列式を
+検証器に指定した。各行列式の分子・分母の非常数既約因子は $A,h,\Delta$ のみである。
+$ED_1$ を消す関係線の純混合二行二列の行列式は $(4+4I)\Delta$、
+$FD_1$ に対するものは $(4+4I)A$ となる
+（関係線の倍率は検証器の核基底による）。
+四つのコロン包含は上記 $E',F'$ を代入して三行空間への包含を確かめる。
+これらの上界と包含は前定理と同じく元の階数六が保たれるため全閉点で成立する。
+従って Koszul filtration は全ての許容係数で存在し、四次元 AS 正則性と所要の級数を与える。
+
+二符号を結ぶ表示についても示す。$\tau$ を $x,y$ を負にし $p,q$ を固定する対合、
+$W^{\mathrm{rev}}$ を四文字の順序を逆にしたテンソルとする。$u,t,S_*$ を同時に負にした
+テンソルは $-\tau^{\otimes4}W^{\mathrm{rev}}$ になる。
+実際、偶部分の係数行列で混合形式と $Q_{pq}$ または第六形式との対合は符号を保つ。
+他の成分は符号を変える。これは偶部分に対する $-\tau^{\otimes4}$ の作用と一致し、
+偶部分自体は語順反転で固定される。奇部分は四つの異なる文字を持ち、
+反転で交代記号は不変、固有値の交代和は負になるため同じ公式が成立する。
+従って負符号の代数は正符号の反対代数と同型であり、正則性も各次数の次元も一致する。
+$\mathbb Q(I)$ 上の等式は両方の原始四乗根に通用する。
+最後に三成分の固定した支持と定理\ref{thm:minus-zero-rank-five-complement-flags}により
+行・列の交換はなく、正規化後の四倍率は共通である。
+トップを復元すれば $I,u,S_*$（負符号では $-S_*$）が読めるため、同型なら $A,D$ も一致する。
+\end{proof}

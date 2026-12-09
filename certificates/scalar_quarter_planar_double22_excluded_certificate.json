@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "scope": "Every scalar +/-iI,c0 algebra with planar two-double-point base excluded.",
+  "primitive_kernel_dimension": 18,
+  "distinct_nonzero_pfaffian_generators": 448,
+  "exact_cas_replays": [
+    {
+      "case": "global_growth_targets",
+      "singular_version": "4.4.1",
+      "script_sha256": "507c55815b7bb8d866e9732b31efe2badfb9211ad3f8719509bc48767379a004",
+      "script": "certificates/planar_double22_elimination/global_growth_targets.sing",
+      "substitutions": {},
+      "unit": false,
+      "targets": [
+        "v11**2",
+        "v1**2",
+        "v0*v4",
+        "-v0*v12 + v0*v8/2",
+        "v2*v6",
+        "v14*v2/2 - v16*v2",
+        "v4*v6",
+        "v14*v4**2/2 - v16*v4**2",
+        "-v12*v6**2 + v6**2*v8/2"
+      ]
+    },
+    {
+      "case": "last_normal",
+      "singular_version": "4.4.1",
+      "script_sha256": "e502966bca0ee9144e90df9279c664209c84edb39a81daa3ec26bf8f268a09ec",
+      "script": "certificates/planar_double22_elimination/last_normal.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "2": "0",
+        "4": "0",
+        "6": "0",
+        "11": "0",
+        "12": "v8/2 - 1",
+        "16": "v14/2 - 1",
+        "3": "1",
+        "5": "1",
+        "7": "0"
+      },
+      "unit": false,
+      "targets": [
+        "h*v9 + 1",
+        "v13*v14**2 - 4*v13*v14 + 2*v13 - v14",
+        "v14**2*v9 - 2*v14**2 - 4*v14*v9 + 2*v14 + 2*v9",
+        "v14*v8 - 2*v14 - 2*v8 + 2"
+      ]
+    }
+  ],
+  "all_fiber_obstructions": [
+    {
+      "domain": "z*(z-1)*(z-2)*(z\u00b2-4z+2)*(3z\u00b2-6z+2)!=0,beta arbitrary",
+      "field": "QQ(i)(z,beta)",
+      "exact_rank": 42,
+      "uniform_degree3_dimension_lower_bound": 22
+    },
+    {
+      "domain": "Both roots of3z\u00b2-6z+2,beta arbitrary",
+      "field": "QQ(i,sqrt3)(beta)",
+      "exact_rank": 42,
+      "uniform_degree3_dimension_lower_bound": 22
+    }
+  ],
+  "limitations": [
+    "Exact elimination depends on Singular4.4.1 replay,not expanded multipliers.",
+    "Other planarfinite,empty,andpositivebase geometries,independent audit,novelty search,andglobal classification remain open."
+  ]
+}

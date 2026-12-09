@@ -1,0 +1,33 @@
+{
+  "status": "PASS_ACTUAL_SIX_UNIT_ROW_PROJECTION_ALL_AUGMENTED_ZZ_RELATIONS_AND_ENTIRE_PARENT_RAW_COMPRESSED_BYTES_INVERSE",
+  "parent": "work/7195_actual_new_unit_one_pivot_factorized.bin.gz",
+  "parent_raw_sha256": "464d97a9b3a3c81b7d7e54d4e74d249220e41abff9289b956b4b03e37bd01b62",
+  "parent_compressed_sha256": "d5d2fd82c68f1e451134761169aaa65e5abdc86eca641fdd0810105e117fbc42",
+  "parent_compressed_bytes": 1296959078,
+  "child": "work/7213_actual_six_unit_row_projection_factorized.bin.gz",
+  "child_compressed_sha256": "f0b3aebb6bf2500839e97a87e037a89fd521f5c3f23ecf021bbff1f21a595c79",
+  "child_compressed_bytes": 1290860011,
+  "child_raw_sha256": "c867c9daf1a635da69ece4d0703a4d2f2a08fcf5c250293ccc60bbb703bca0e9",
+  "literal_relations": "work/7209_actual_six_literal_row_relations.txt",
+  "literal_relations_sha256": "bd22e291b96a96be83cae75b08d89f5261257057fdd412be5ddf4d41ee34c8aa",
+  "all_actual_augmented_ZZ_identities": 3864,
+  "actual_target_plus_one_negative_count": 18,
+  "independent_actual_target_negatives": "work/7209_actual_six_rechecked_report.json",
+  "native_inverse_report": {
+    "status": "ENTIRE_UNIT_ROW_PARENT_BYTE_STREAM_RECONSTRUCTED_EXPECTED_HASH_COMPARISON_PENDING",
+    "raw_sha256": "464d97a9b3a3c81b7d7e54d4e74d249220e41abff9289b956b4b03e37bd01b62",
+    "raw_bytes": 2565292198,
+    "restored_entry_records": 3726,
+    "no_unknown_inverse": true,
+    "all_input_CRC_EOF_checked": true,
+    "seconds": 89.2734
+  },
+  "rows": 292,
+  "nonzero_sources": 640,
+  "stored_sources": 641,
+  "three_targets_still_nonzero": true,
+  "no_unknown_inverse": true,
+  "no_rescaling_retained_coefficients": true,
+  "scope": "Exact unit row projection only; uniform andallclosedfiber source membership equivalent onR15base. Notglobalnecessity/fullclassification.",
+  "seconds": 90.408247992018
+}

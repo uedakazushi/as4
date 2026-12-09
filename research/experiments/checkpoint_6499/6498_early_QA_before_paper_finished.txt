@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6498_all_closed_k2_PDF_QA.py", line 12, in <module>
+    loc={tag:next(i+1 for i,p in enumerate(parts)if tag in p)for tag in tags};r['new_proof_tag_pages']=loc
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

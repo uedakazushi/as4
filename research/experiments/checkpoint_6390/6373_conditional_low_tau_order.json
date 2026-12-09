@@ -1,0 +1,52 @@
+{
+  "status": "PASS_EXACT_COLUMN_REORDERING_ONLY_ALL_SOURCE_AND_TARGET_RECORDS_BYTE_PRESERVED",
+  "input": "work/6348_conditional_additional_L_module.bin",
+  "source_count": 708,
+  "target_count": 3,
+  "input_sha256": "a9ef084366d59ccbc8329113a89ec60db95e8efc87a596a0550f6e24beb369de",
+  "output_sha256": "66a68df2199a7eedd43ee4c7299aed98d1fb83f6165ac9d9fb97116b4c83aaa2",
+  "source_sort_key": [
+    "max_tau_degree",
+    "parameter_term_count",
+    "word_row_count",
+    "max_k_degree",
+    "source_key"
+  ],
+  "tau_degree_counts": {
+    "1": 45,
+    "2": 495,
+    "3": 135,
+    "5": 8,
+    "6": 19,
+    "7": 6
+  },
+  "first_25_sorted_keys": [
+    450,
+    451,
+    452,
+    453,
+    454,
+    455,
+    456,
+    457,
+    458,
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    474
+  ],
+  "target_records_sha256": "64400b2d6de58aed78366f84254fd357f30946ceb65e08fab041413a2d474ff6",
+  "seconds": 0.42534586699912325
+}

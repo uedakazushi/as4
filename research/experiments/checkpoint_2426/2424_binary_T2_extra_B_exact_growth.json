@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "scope": "Two explicit rank6 scalar-cyclic tensors on T2 give actual quadratic algebras A4 dimension37 instead of35, hence excluded from AS4/HS4 target. Entireclosedfiber candidatecover remains pending.",
+  "field": "QQ(i,sqrt2), exact4dimensionalregularrepresentationoverQQ",
+  "results": [
+    {
+      "r": "I",
+      "parameter": "sqrt2",
+      "v": [
+        "0",
+        "1/4 - I/4",
+        "3*sqrt(2)/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8 + 3*I/8",
+        "-sqrt(2)/8",
+        "0",
+        "0"
+      ],
+      "original_SS_P": "-I/4",
+      "original_border_pfaffians": 15,
+      "original_scalar_cyclic_coefficients": 256,
+      "outer_rank": 4,
+      "middle_rank": 6,
+      "exact_primal_H_through4": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "ranks": [
+        {
+          "degree": 3,
+          "exact_QQ_regular_representation_block_ranks": [
+            56,
+            60,
+            60
+          ],
+          "exact_K_relation_rank": 44,
+          "dimension": 20
+        },
+        {
+          "degree": 4,
+          "exact_QQ_regular_representation_block_ranks": [
+            292,
+            292,
+            292
+          ],
+          "exact_K_relation_rank": 219,
+          "dimension": 37
+        }
+      ]
+    },
+    {
+      "r": "-I",
+      "parameter": "sqrt2",
+      "v": [
+        "0",
+        "1/4 + I/4",
+        "3*sqrt(2)/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8 - 3*I/8",
+        "-sqrt(2)/8",
+        "0",
+        "0"
+      ],
+      "original_SS_P": "I/4",
+      "original_border_pfaffians": 15,
+      "original_scalar_cyclic_coefficients": 256,
+      "outer_rank": 4,
+      "middle_rank": 6,
+      "exact_primal_H_through4": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "ranks": [
+        {
+          "degree": 3,
+          "exact_QQ_regular_representation_block_ranks": [
+            56,
+            60,
+            60
+          ],
+          "exact_K_relation_rank": 44,
+          "dimension": 20
+        },
+        {
+          "degree": 4,
+          "exact_QQ_regular_representation_block_ranks": [
+            292,
+            292,
+            292
+          ],
+          "exact_K_relation_rank": 219,
+          "dimension": 37
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 0.8198297779890709
+}

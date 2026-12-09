@@ -1,0 +1,40 @@
+{
+  "status": "PASS_RAW_MULTI_SOURCE_UNIT_ALL_SYMPY_OUTPUT_IDENTITIES_NATIVE_REPLAY_TAMPER_AND_ACTUAL_DELETE_RESTORE",
+  "independent_sympy_output_identities": 72,
+  "cases": [
+    {
+      "donors": 1,
+      "matrix_RAW_identical_to_legacy": true,
+      "trace_RAW_identical_to_legacy": true,
+      "actual_RAW_all_source_target_native_replay": true,
+      "actual_RAW_child_destroyed_and_restored": true
+    },
+    {
+      "donors": 2,
+      "matrix_RAW_identical_to_legacy": true,
+      "trace_RAW_identical_to_legacy": true,
+      "actual_RAW_all_source_target_native_replay": true,
+      "actual_RAW_child_destroyed_and_restored": true
+    },
+    {
+      "donors": 3,
+      "matrix_RAW_identical_to_legacy": true,
+      "trace_RAW_identical_to_legacy": true,
+      "actual_RAW_all_source_target_native_replay": true,
+      "actual_RAW_child_destroyed_and_restored": true
+    }
+  ],
+  "negative_controls": [
+    "donor0_coefficient_new_SHA",
+    "donor1_coefficient_new_SHA",
+    "Gaussian_multiplier_new_SHA",
+    "nonpivot_constructed_source_coefficient_new_SHA",
+    "duplicate_donor",
+    "target_used_as_donor",
+    "source_A_reused_as_donor",
+    "unbounded_donor_count",
+    "actual_RAW_output_and_footer_all_three_fresh_hashes"
+  ],
+  "source_role_and_unknown_inverse_policy_unchanged": true,
+  "actual_research_step_not_yet_run": true
+}

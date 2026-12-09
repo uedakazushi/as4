@@ -1,0 +1,4 @@
+from pathlib import Path
+import json
+from flint import fmpq_poly,fmpq
+r=json.load(open('work/5357_K_generic_filtration.json'));D=fmpq_poly([fmpq(c)for c in r['D_coefficients']]);parts=[fmpq_poly([D[3*j+k]for j in range((D.degree()-k)//3+1)])for k in range(3)];E=parts[0].gcd(parts[1]).gcd(parts[2]);E=E/E.leading_coefficient();Er=fmpq_poly(list(reversed(E.coeffs())));G=E.gcd(Er);G=G/G.leading_coefficient();out={'D_degree':D.degree(),'D_factors':r['all_denominator_and_norm_factors'],'mu3_fourier_parts':list(map(str,parts)),'mu3_common_u_polynomial':str(E),'mu3_common_u_factors':[(str(f),n)for f,n in E.factor()[1]],'J_intersection_u_polynomial':str(G),'J_intersection_u_factors':[(str(f),n)for f,n in G.factor()[1]]};Path('work/5358_K_filtration_exception_reduction.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps({k:v for k,v in out.items()if k!='D_factors'},indent=2))

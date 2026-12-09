@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/5819_minusone_tau2_iterated_linear_closure.py", line 17, in <module>
+    assert E*K==fmpq_mat(nr,len(free));LR,lr=K.transpose().rref();L=fmpq_mat([[LR[i,j]for j in range(n)]for i in range(lr)]);Y=X*L.transpose();assert A*Y==B*L.transpose();print('TAU2_ITERATED_PL_LINEAR_CLOSURE','round',step,'n',n,'rank',r,'monrows',nr,'newL',lr,'sec',time.monotonic()-st,flush=True)
+                                                                                                                               ~^~~~~~~~~~~~~~
+  File "flint/types/fmpq_mat.pyx", line 235, in flint.types.fmpq_mat.fmpq_mat.__mul__
+  File "flint/types/fmpq_mat.pyx", line 209, in flint.types.fmpq_mat.fmpq_mat._fmpq_mat__mul_fmpq_mat
+ValueError: incompatible shapes for matrix multiplication

@@ -1,0 +1,108 @@
+{
+  "project": "AS4",
+  "date": "2026-12-03",
+  "maintenance_version": 21,
+  "canonical_repository": "https://github.com/uedakazushi/as4",
+  "canonical_branch": "main",
+  "read_first": "research/plan_ja.tex",
+  "context_command": "python3 scripts/research_context.py",
+  "state": "research/STATE.json",
+  "claims": "research/CLAIMS.json",
+  "mathematical_revision": 477,
+  "complete_classification": "proof_written",
+  "documents": [
+    {
+      "source": "papers/as4.tex",
+      "role": "中山自己同型の簡約・有限係数分類・全同型・可構成性"
+    },
+    {
+      "source": "papers/as4-spectra.tex",
+      "role": "スペクトル下降、単冪解除、共通の正則性補題と個別同型"
+    },
+    {
+      "source": "papers/as4-calabi-yau.tex",
+      "role": "中山が恒等となる代数の全許容係数分類"
+    },
+    {
+      "source": "papers/as4-scalar-minus.tex",
+      "role": "中山が負恒等となる代数の全許容係数分類"
+    },
+    {
+      "source": "papers/as4-scalar-quarter.tex",
+      "role": "中山が原始四乗根スカラーとなる代数の幾何と全被覆"
+    },
+    {
+      "source": "papers/finite_cubic_pfaffian_ja.tex",
+      "role": "第一形式の有限三次被覆・Pfaffian降下・全閉係数分類"
+    },
+    {
+      "source": "research/plan_ja.tex",
+      "role": "現行研究方針"
+    },
+    {
+      "source": "research/notes_ja.tex",
+      "role": "詳細研究ノート"
+    },
+    {
+      "source": "research/notes/CLASSIFICATION_ROUTE.md",
+      "role": "分類証明の分岐・手法・依存を追う主題別ノート。現在の次の課題はplanとSTATEによる。"
+    },
+    {
+      "source": "papers/nonkoszul_frobenius_ja.tex",
+      "role": "二次Frobenius非Koszul例"
+    },
+    {
+      "source": "research/z_periodicity/papers/as4_z_periodicity_ja.tex",
+      "role": "Z-algebra周期性の独立研究"
+    },
+    {
+      "source": "research/notes/ASSET_SEPARATION_PLAN.md",
+      "role": "二repoの固定計算資産・選択取得・再現条件。現在の移行状態はSTATE maintenance.asset_migrationによる。"
+    }
+  ],
+  "generated_outputs": "build/ (untracked)",
+  "validation_scope": "research/VALIDATION.md",
+  "mathematical_verifiers_rerun_during_organization": true,
+  "mathematical_verification_scope": {
+    "commands": [
+      "python3 code/verify_semisimple_hyperplane_amalgams.py",
+      "python3 code/verify_two_squares_amalgam_geometry.py",
+      "python3 code/verify_scalar_quarter_independent_seed.py",
+      "python3 code/verify_scalar_quarter_two_point_balanced_nondeg_uniform_kernels.py",
+      "python3 code/verify_paper_series.py",
+      "texlua papers/proof_rewrite.lua --check"
+    ],
+    "result": "passed within the explicit finite and static scopes documented in research/VALIDATION.md; local AI proof review, not independent verification of the full classification",
+    "full_registered_gate_run": false,
+    "existing_registered_checks_preserved": 927,
+    "new_classification_result": false,
+    "structural_results": [
+      "two-hyperplane pushout recognition by independent mutual-zero dual pairs; minimal quadratic gluing number",
+      "rank-two regular amalgams for both cubic 3:1 families at all allowed coefficients",
+      "rank-two regular amalgams for all five negative-triple quartic rows",
+      "complete mutual-zero pair classification on the finite regular two-squares chart",
+      "two-sided nonflatness over every amalgamation base, with four Tor_1 degree-two dimensions equal to two",
+      "independent seed and split cyclic kernels retained and locally rechecked"
+    ],
+    "typesetting": "Local excerpts: pushout recognition/nonflatness 5 pages, rank-two theorem and uniform amalgams 7, introduction 1, notes section 2, plan 4; all 19 pages visually reviewed. Final excerpts have no overfull/underfull boxes or missing glyphs. Excerpt-only unresolved references: 13 actual labels and 2 citations, present in the full static source check. Full six-paper build and full notes build for revision 477 not run.",
+    "prior_full_build_record": "research/VALIDATION.md: 2026-12-01 baseline; not a full build of the revised sources",
+    "human_review": false,
+    "formal_verification": false,
+    "external_peer_review": false
+  },
+  "file_identity": "Git tree/blob IDs identify source files; assets/lock.json fixes registered external bytes by SHA-256.",
+  "data_repository": "https://github.com/uedakazushi/as4-data",
+  "cloud_setup": "scripts/cloud_codex_setup.sh",
+  "cloud_start": "scripts/cloud_research_start.py",
+  "assets_lock": "assets/lock.json",
+  "asset_migration": "research/STATE.json#maintenance.asset_migration",
+  "paper_series": "papers/series.json",
+  "publication_reader_guide": "papers/README.md",
+  "publication_editorial_sources": [
+    "common.tex",
+    "papers/proof_rewrite.lua",
+    "papers/proof_layout.lua",
+    "papers/proof_scope.lua",
+    "papers/proof_scope_rules.json"
+  ]
+}

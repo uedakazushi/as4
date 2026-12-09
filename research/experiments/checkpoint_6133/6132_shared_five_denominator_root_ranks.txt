@@ -1,0 +1,30 @@
+RAW_708_PLUS9_READY M 7 seconds 0.39501709400792606
+SPECIALIZED_AND_NORMALIZED seconds 1.4509320860088337
+SELECTOR456_READY seconds 2.18656041000213
+EXACT_UNIVARIATE_GLOBAL_FIVE_TARGET_INPUT_BUILT_NOT_MEMBERSHIP_PROOF bytes 2755303 checks 1058805 seconds 5.294087721995311
+{'degree': 10, 'prime': 1013, 'k': 580, 'all708_source_rank': 456, 'source_plus_all5_targets_rank': 456, 'first456_source_rank': 455}
+{'degree': 18, 'prime': 1019, 'k': 511, 'all708_source_rank': 456, 'source_plus_all5_targets_rank': 456, 'first456_source_rank': 455}
+Traceback (most recent call last):
+  File "/workspace/as4/work/6132_shared_five_denominator_root_ranks.py", line 19, in <module>
+    Path('work/6132_shared_denominator_root_ranks.json').write_text(json.dumps(report,indent=2)+'\n');print(report['status'],'seconds',report['seconds'],flush=True)
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

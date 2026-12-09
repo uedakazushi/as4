@@ -1,0 +1,192 @@
+\section{第三形式の共鳴値 $\lambda=1/2$ に現れるAS族の全分類}
+\label{sec:quarter-balanced-formIII-half-AS-open}
+以下は前節の八平面を仮定しない存在定理である。
+$k$ は標数零の代数閉体とし、$i^2=-1$ を固定する。
+$V=\langle a,b,c,d\rangle$ とし、対称二次式を
+\[
+ (Q_1,\ldots,Q_6)=(ab,ad,bd-a^2,cd,d^2-ac,bc+a^2+\tfrac12 ac)
+ \tag{QBGIII8}
+\]
+と置く。$\widetilde Q_j\in V^{\otimes2}$ は対称持上げ、
+$(K_1,\ldots,K_6)=(ab-ba,ac-ca,ad-da,bc-cb,bd-db,cd-dc)$ とする。
+$D=4\rho-1$ に対し、次の行列で六つの関係式を定める：
+\[
+ \begin{gathered}
+ R_j=\widetilde Q_j+i\sum_{r=1}^6(X_\rho)_{rj}K_r,
+ \qquad A_\rho=T(V)/(R_1,\ldots,R_6),\\[-2pt]
+ X_\rho=\frac1D
+ \begin{pmatrix}
+ 0&0&0&-2D&2D&0\\
+ \frac14&-\frac12&\frac34&1&2(\rho-1)&-\frac12\\
+ \frac14&-\frac12&\frac{2\rho+1}2&1&2(\rho-1)&-\frac{8\rho^2-2\rho+1}2\\
+ \frac12&-1&\frac32&2&-3&-1\\
+ \frac12&-1&2\rho+1&2&-3&-\frac{4\rho+1}2\\
+ \frac D8&0&\frac D4&0&0&-\frac D4
+ \end{pmatrix}.
+ \end{gathered}
+ \tag{QBGIII9}
+\]
+\begin{theorem}
+\[
+ \begin{gathered}
+ H(\rho)=(4\rho-1)(4\rho+1)(8\rho^2-4\rho+1)\\[-2pt]
+ {}\cdot(128\rho^4-256\rho^3+248\rho^2-108\rho+17)
+ \end{gathered}
+ \tag{QBGIII10}
+\]
+が非零である全ての $\rho\in k$ に対して、$A_\rho$ はKoszul AS正則であり、
+大域次元四、Hilbert級数 $(1-t)^{-4}$ を持つ。
+固定したスカラー中山符号の一方を持ち、Gaussian共役により他方にも同じ結論が成り立つ。
+これは明示開集合上の全閉値の主張であり、$H=0$ の残りの値の分類は含まない。
+\end{theorem}
+\begin{proof}
+全域巡回核を $N(\lambda)$ と書く。元のコンパクト座標に
+\[
+ v_\rho=(2-4\rho,-2,-2,-2,0,1,\rho,\tfrac12,0,\tfrac34,1,\tfrac12)
+ \tag{QBGIII11}
+\]
+を代入し、$C_\rho=N(1/2)v_\rho$ に対応する交代行列を取る。
+元の四百九十五本の八行主Pfaffianは全て恒等的に零であり、
+対称六行のPfaffianは $P=4\rho-1$ となる。
+$T_\rho=\binom{I_6}{X_\rho}$ とすると、対称六行のブロックを $B_\rho$ として
+$C_\rho=T_\rho B_\rho T_\rho^t$ が全成分で成立する。
+従って $P\ne0$ 上で、元の関係空間は正確に (QBGIII9) の六次元空間である。
+元のフレームを $F=(\widetilde Q_1,\ldots,\widetilde Q_6,iK_1,\ldots,iK_6)$ とすると、
+$w_\rho=FC_\rho F^t$ の二百五十六成分は所要のスカラー捩れ巡回式を満たす。
+これらは近似や標本でなく、多項式恒等式として検証する。
+
+$s^2=i(4\rho-1)$ とし、次の六点を使う：
+\[
+\begin{array}{c|rrrr}
+ 0&1&-(s+1)/2&(1+i)(s-1)&1+i\\
+ 1&1&i(s+i)/2&-(1+i)(s-i)&1-i\\
+ 2&1&-i(s-i)/2&(1+i)(s+i)&1-i\\
+ 3&1&(s-1)/2&-(1+i)(s+1)&1+i\\
+ 4&0&1&0&0\\
+ 5&0&0&1&0
+\end{array}
+ \tag{QBGIII12}
+\]
+元の六関係式の多重線形化により、$0\to2\to3\to1\to0$ の四辺と
+二固定点を全て確認する。六点が点スキームの全点である、という主張は用いない。
+
+$E_\rho=T(V^*)/\operatorname{Ann}(w_\rho)$ をアポーラ代数とする。
+順序付き収縮の結合性は右イデアル性を与え、スカラー捩れ巡回式は左イデアル性を与える。
+従ってこの商は両側代数である。各次数の収縮行列の核で割ることと巡回性から、
+次数 $n$ と $4-n$ の積の対は完全となる。
+収縮行列の全再構成で、全許容閉値における次数次元は $(1,4,6,4,1)$ である。
+従って $E_\rho$ は頂次数四のFrobenius代数である。
+
+点番号の集合 $S_j$ が張る一次空間で生成される左イデアルを $I_j$ とする。
+$I_0=0$ とし、次の表の各行で
+$I_j=I_h+E_\rho p_x$、$\dim(I_j)_1=\dim(I_h)_1+1$、
+$(I_h:p_x)=I_c$ が成立する。
+\[
+\begin{array}{c|c|rrr}
+ j&S_j&h&x&c\\\hline
+ 1&0&0&0&2\\ 2&1&0&1&8\\
+ 35&2,3,5&31&3&22\\ 4&2&0&2&1\\ 8&3&0&3&4\\
+ 15&0,1,2,3&21&1&15\\ 17&0,4&1&4&17\\
+ 21&0,2,4&17&2&24\\ 22&1,2,4&29&2&21\\
+ 24&0,3,4&17&3&35\\ 29&1,5&2&5&29\\ 31&2,5&4&5&31
+\end{array}
+ \tag{QBGIII13}
+\]
+全ての積とcolonの包含・次元を次数零から四で検証する。
+次数五以上は代数自体が零なので、これで全次数を尽くす。
+最大イデアルは $I_{15}$ である。
+
+ここで全閉値への特殊化を明確にする。
+上記の有限計算に用いる二百二個の行列式ノルムは、その分子・分母とも
+$\mathbb Q(i)[\rho,H^{-1}]$ の単元である。
+点の初期分母も単元であり、$s^2=i(4\rho-1)$ は同環上有限エタールである。
+従って全収縮行列、全イデアル、全colonの再構成は、$H\ne0$ の任意の閉値の両平方根で成立する。
+標本はピボットの提案にしか使わず、これらの単元性と恒等式は全て標数零で確認する。
+
+表は有限Koszulフィルトレーションである。
+実際、$I_j/I_h\simeq(E_\rho/I_c)(-1)$ の完全列を用い、
+Torの次数についての帰納と同次数での一次生成元数についての帰納を組み合わせると、
+全 $I_j$ が線形解消を持つ。従って $k=E_\rho/I_{15}$ は線形解消を持ち、$E_\rho$ はKoszulである。
+一次生成のKoszul代数は二次代数なので、アポーラ代数の二次性を先に仮定する必要はない。
+その次数二の関係空間は、$C_\rho$ の階数六の像が $R_\rho$ であることから $R_\rho^\perp$ に等しい。
+従って $E_\rho=A_\rho^!$ である。
+有限Frobenius Koszul双対の判定により、$A_\rho$ は所要のKoszul AS正則代数となり、
+$H_{A_\rho}(t)=H_{E_\rho}(-t)^{-1}=(1-t)^{-4}$ を得る。
+\end{proof}
+
+\begin{corollary}
+前節の八平面条件は、第三形式の全AS対象の必要条件ではない。
+\end{corollary}
+\begin{proof}
+$\rho=0$ では $P=-1$、$H=-17$ なので上の定理を適用できる。
+前節と同じ八一次式の値は、番号 $1,2,3,4,5,7,8,9$ の順に
+\[
+ (-7/4,-5/4,-6,5/8,1/2,-1/8,9/4,-1/8)
+ \tag{QBGIII14}
+\]
+であり、全て非零である。前節の条件付き排除定理はそのまま正しいが、
+その仮定を全射影の必要条件へ昇格させることはできない。
+\end{proof}
+
+\begin{theorem}
+表示族 $A_\rho$ は全ての $\rho\ne1/4$ でKoszul AS正則である。
+固定したスカラー中山符号のもとで、全同型条件と自己同型群は
+\[
+ A_\rho\simeq A_\sigma\quad\Longleftrightarrow\quad
+ \sigma=\rho\ \text{または}\ \sigma=\tfrac12-\rho,
+ \qquad \operatorname{Aut}_{\rm gr}(A_\rho)=\Gm.
+ \tag{QBGIII15}
+\]
+従って表示族の同型類集合は、完全不変量
+$\gamma=(4\rho-1)^2\in k^\times$ によって一意に表示される。
+\end{theorem}
+\begin{proof}
+$J=(a,d)(b,c)$、$G=\operatorname{diag}(1,2,1/4,1/2)J$ と置く。
+元のフレーム上の作用を $M$ とすると、全成分の恒等式
+\[
+ G^2=\tfrac12 I_4,\quad
+ (G\otimes G)(R_1(\rho),\ldots,R_6(\rho))
+ =(R_1(\tfrac12-\rho),\ldots,R_6(\tfrac12-\rho))M_{SS},
+ \quad\det M_{SS}=\tfrac1{64}
+ \tag{QBGIII16}
+\]
+を得る。従って $\rho\mapsto1/2-\rho$ は、$4\rho-1\ne0$ の全域で実際の代数同型を与える。
+
+$Q(\rho)=8\rho^2-4\rho+1$ と書く。
+有理係数多項式の明示Bezout恒等式で
+\[
+ \gcd\bigl(H(\rho),H(\tfrac12-\rho)\bigr)
+ =(4\rho-1)Q(\rho)
+ \quad\text{（非零定数倍を除く）}
+ \tag{QBGIII17}
+\]
+となる。従って $Q\ne0$ の残りの値は、前の開集合か、その同型像に必ず入る。
+$Q=0$ の二値は $\rho=(1\pm i)/4$ で互いに同型である。
+$\rho=(1+i)/4$、$s=i$ を (QBGIII12)--(QBGIII13) に代入すると、
+同じ十二イデアルの全収縮行列・全colonが成立する。
+二百二の行列式ノルムは、今度は全て非零な $\mathbb Q(i)$ の定数として検証できる。
+従って同じ有限Koszulフィルトレーションの証明がこの閉値にも適用でき、全域のAS性を得る。
+$\rho=1/4$ は関係式の定義域外であり、その値の代数をこの表示から主張しない。
+
+最後に全同型を確認する。
+対称関係空間から復元される内在的 $U_0$ と、その全正規化群は射影アトラスで証明済みである。
+第三形式の $\lambda=1/2$ を保つ元は、全体スカラーと上の $G$ だけである。
+正規化関係グラフから
+$\rho=-((X_\rho)_{3,6}-(X_\rho)_{2,6})$ を復元できるので、
+恒等元の場合は $\sigma=\rho$、$G$ の場合は $\sigma=1/2-\rho$ が必要となる。
+逆向きは (QBGIII16) で与えられる。
+反射の唯一の固定値は定義域外の $1/4$ であるから、全次数付き自己同型はスカラーだけである。
+また $(4\sigma-1)^2-(4\rho-1)^2=16(\sigma-\rho)(\sigma+\rho-1/2)$ なので、
+$\gamma$ の主張も必要十分である。
+Bell--Zhangの定理により、非次数付き同型の存在条件も同じである。
+全ての同型写像が次数を保つという主張ではない。
+\end{proof}
+
+以上で表示した一係数族自体の全閉値AS性と全同型・自己同型を決定した。
+第三形式の射影全体に対する候補の網羅性は別の課題であり、本節から結論しない。
+再現コードは \texttt{code/} 内の次の二ファイルである。\par\noindent
+\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\\
+\texttt{form\_III\_half\_family\_AS\_open.py}、\\
+\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\\
+\texttt{form\_III\_half\_family\_complete.py}。
+入力と証明書は対応する \texttt{research\_inputs/} と \texttt{certificates/} にある。

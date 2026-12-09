@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,N3=<bc,cd,d²>,square flag U intersect aV=<a²,ad>.",
+  "conclusion": "All graph coefficients and all eight boundary models are excluded.",
+  "full_polynomial_kernel_count": 8,
+  "polynomial_identity_count": 65,
+  "pfaffian_counts": {
+    "N3_d_000": 78,
+    "N3_d_001": 66,
+    "N3_d_010": 164,
+    "N3_d_011": 117,
+    "N3_d_110": 73
+  },
+  "coverage": "Three H-zero kernels;all-H powers for two models;all other candidates excluded by actual squares or cd/dc two-cycles;complete graph normalizations.",
+  "limitations": [
+    "Independent audit and novelty search remain pending.",
+    "Combining all five square-flag orbits still requires the plane stabilizer proof.",
+    "All N3 square-free flags and other global strata remain incomplete."
+  ]
+}

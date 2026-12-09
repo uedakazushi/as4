@@ -1,0 +1,28 @@
+{
+  "status": "EXACT_UNIT_GJ_RESIDUAL_CANDIDATE_GLOBAL_FULL_ACTUAL_PENDING",
+  "support": 153,
+  "drop": 2097169,
+  "coefficient": {
+    "q": "8",
+    "N": "k + 2",
+    "powers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "all_previously_projected_rows_zero": true,
+  "scope": "One residual relation after known-unit GJ. A nonunit drop is not treated as a unit; any later inverse would require exact polynomial divisibility and coefficient-domain projection semantics."
+}

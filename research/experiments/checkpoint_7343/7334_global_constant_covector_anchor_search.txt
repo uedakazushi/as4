@@ -1,0 +1,25 @@
+BEGIN_GLOBAL_CONSTANT_COVECTOR_STRATEGY unscaled_rows
+ANCHOR_POLYNOMIAL_BLOCK 55 monomials 938 constraints_so_far 938
+ANCHOR_POLYNOMIAL_BLOCK 211 monomials 102 constraints_so_far 1040
+ANCHOR_POLYNOMIAL_BLOCK 216 monomials 102 constraints_so_far 1142
+ANCHOR_POLYNOMIAL_BLOCK 223 monomials 873 constraints_so_far 2015
+ANCHOR_POLYNOMIAL_BLOCK 232 monomials 1069 constraints_so_far 3084
+ANCHOR_POLYNOMIAL_BLOCK 236 monomials 885 constraints_so_far 3969
+ANCHOR_POLYNOMIAL_BLOCK 243 monomials 885 constraints_so_far 4854
+ANCHOR_POLYNOMIAL_BLOCK 256 monomials 916 constraints_so_far 5770
+GLOBAL_CONSTANT_MODULAR_NULLITY unscaled_rows 2 rows 5770 variables 277
+EXACT_GLOBAL_SOURCE_ANCHOR_COVECTOR unscaled_rows index 0 support 8
+EXACT_GLOBAL_SOURCE_ANCHOR_COVECTOR unscaled_rows index 1 support 2
+BEGIN_GLOBAL_CONSTANT_COVECTOR_STRATEGY inverse_first_anchor_known_unit_part
+ANCHOR_POLYNOMIAL_BLOCK 55 monomials 865 constraints_so_far 865
+ANCHOR_POLYNOMIAL_BLOCK 211 monomials 115 constraints_so_far 980
+ANCHOR_POLYNOMIAL_BLOCK 216 monomials 115 constraints_so_far 1095
+ANCHOR_POLYNOMIAL_BLOCK 223 monomials 803 constraints_so_far 1898
+ANCHOR_POLYNOMIAL_BLOCK 232 monomials 989 constraints_so_far 2887
+ANCHOR_POLYNOMIAL_BLOCK 236 monomials 815 constraints_so_far 3702
+ANCHOR_POLYNOMIAL_BLOCK 243 monomials 815 constraints_so_far 4517
+ANCHOR_POLYNOMIAL_BLOCK 256 monomials 844 constraints_so_far 5361
+GLOBAL_CONSTANT_MODULAR_NULLITY inverse_first_anchor_known_unit_part 2 rows 5361 variables 277
+EXACT_GLOBAL_SOURCE_ANCHOR_COVECTOR inverse_first_anchor_known_unit_part index 0 support 4
+EXACT_GLOBAL_SOURCE_ANCHOR_COVECTOR inverse_first_anchor_known_unit_part index 1 support 2
+DONE_GLOBAL_CONSTANT_COVECTORS [('unscaled_rows', 2, 2), ('inverse_first_anchor_known_unit_part', 2, 2)] 11.843706329993438

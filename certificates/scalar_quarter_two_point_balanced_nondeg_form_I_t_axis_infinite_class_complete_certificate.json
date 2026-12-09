@@ -1,0 +1,51 @@
+{
+  "status": "PASS_U_SEVEN_FULL_PROJECTIVE_CLASS_COMPLETE",
+  "scope": "Entire firstI x=y0,t\u00b27, bothscalarNak signs, fullprojectiveclassincludingf0",
+  "input_sha256": "87d92fb5d76b782dc17ca13fb8bc6aa5bab9c14b266a56c7695884ba22410b83",
+  "branches": [
+    {
+      "branch": 0,
+      "status": "PASS_EXACT_U_SEVEN_FIXED_BRANCH_KOSZUL",
+      "norm_count": 197,
+      "auxiliary_discriminant_zero": false,
+      "direct_field_residue_replayed": false,
+      "original_cyclic256": true,
+      "opposite_R_wordtranspose": true,
+      "Pfactor_identity": true,
+      "class_invariant": "[0:1]",
+      "literal_data": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_axis_infinite_class_complete_branch0_literal.json.gz",
+      "literal_sha256": "ed3b3f01028adc4422d75a1fd84d1959ec236cf6ad66dab2851e279c08985a90",
+      "seconds": 58.86085479299072
+    },
+    {
+      "branch": 1,
+      "status": "PASS_EXACT_U_SEVEN_FIXED_BRANCH_KOSZUL",
+      "norm_count": 197,
+      "auxiliary_discriminant_zero": true,
+      "direct_field_residue_replayed": true,
+      "original_cyclic256": true,
+      "opposite_R_wordtranspose": true,
+      "Pfactor_identity": true,
+      "class_invariant": "[1:-1]",
+      "literal_data": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_axis_infinite_class_complete_branch1_literal.json.gz",
+      "literal_sha256": "e9f221d88739253bc5c39fcee40d35028ec06e7e077e06037e5dab75643bed74",
+      "seconds": 30.42258911099634
+    }
+  ],
+  "strict_QQsqrt7_Pone_length": 36,
+  "projective_original_candidates": 12,
+  "all12_Koszul_AS": true,
+  "projective_scheme_reduced": true,
+  "iso_classes_per_scalar_Nak_sign": 2,
+  "total_stratum_AS_iso_classes": 4,
+  "graded_automorphism_group": "Gm",
+  "class_invariants": [
+    "[0:1]",
+    "[1:-1]"
+  ],
+  "auxiliary_nilpotent_residue_independently_verified": true,
+  "all_closed_t_axis_AS_classification_complete": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 90.31820238000364
+}

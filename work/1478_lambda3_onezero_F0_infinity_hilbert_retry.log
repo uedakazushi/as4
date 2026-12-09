@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/1476_lambda3_onezero_F0_infinity_hilbert.py", line 35, in <module>
+    RR,piv=DM.from_list(rows,K).transpose().rref();assert len(piv)==6;rels=[[(word//4,word%4,co)for word,co in enumerate(row)if co]for row in RR.to_list()];dims,stages=hilbert(rels,K,4);print('F0_INFINITY_HILBERT',dims,flush=True);Path('work/1476_lambda3_onezero_F0_infinity_hilbert_report.json').write_text(json.dumps({'scope':'AllfourzrootscoveredbydnegandQ(sqrt2)conjugation;QQexactrelations/Q/Pchecked','H_A':dims,'stages':stages,'z_squared_minpoly':'64*t^2+272*t+1'},indent=2)+'\n')
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/domainmatrix.py", line 326, in from_list
+    domain_rows = [[conv(e) for e in row] for row in rows]
+                    ^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/domainmatrix.py", line 325, in <lambda>
+    conv = lambda e: domain(*e) if isinstance(e, tuple) else domain(e)
+                                                             ^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 381, in __call__
+    return self.new(*args)
+           ^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/algebraicfield.py", line 328, in new
+    return self.dtype(element, self.mod.to_list(), self.dom)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polyclasses.py", line 2859, in __new__
+    rep = [dom.convert(rep)]
+           ^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 468, in convert
+    raise CoercionFailed("Cannot convert %s of type %s to %s" % (element, type(element), self))
+sympy.polys.polyerrors.CoercionFailed: Cannot convert ANP([1/12, 0, 1/12, 1/2], [1, 0, -2, 0, 9], QQ) of type <class 'sympy.polys.polyclasses.ANP'> to QQ

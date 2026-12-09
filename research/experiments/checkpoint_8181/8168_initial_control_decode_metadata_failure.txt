@@ -1,0 +1,6 @@
+ACTUAL_G27_SOURCE_MULTIPLIERS 4 4
+Traceback (most recent call last):
+  File "/workspace/as4/work/8168_trace27_multiplier_extraction_controls.py", line 11, in <module>
+    actual={record['source']:record for record in r['records']};expected={key for key in list(C)[:ns]if key!=10 and C[key].get(16,0)!=0};assert set(actual)==expected
+                                                                                         ~~~~~~~^^^^^
+TypeError: slice indices must be integers or None or have an __index__ method

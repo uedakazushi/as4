@@ -1,0 +1,31 @@
+{
+  "status": "PASS_TWO_INACTIVE_TRIPLE_RANK_RAW_CACHES_LOSSLESSLY_PACKED",
+  "files": [
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/5601_triple_tau_PL_rank_state.bin",
+      "RAW_bytes": 376627823,
+      "raw_sha256": "ad75039302d6d62b0a50610c933f157074e918c3d6aa95c541a7e5ea19b492cf",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8110_inactive_triple_rank_byte_backups/ad75039302d6d62b0a50610c933f157074e918c3d6aa95c541a7e5ea19b492cf.bin.zst",
+      "compressed_bytes": 166892301,
+      "compressed_sha256": "af7ba742818be8bd668ad97a1d63b7681e5ef0c40a3c3154b1e0d0eccded9f7a",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8110_inactive_triple_rank_byte_backups/ad75039302d6d62b0a50610c933f157074e918c3d6aa95c541a7e5ea19b492cf.bin.zst'],stdout=open('/workspace/as4/work/5601_triple_tau_PL_rank_state.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/5597_triple_PL_rank_state.bin",
+      "RAW_bytes": 311096794,
+      "raw_sha256": "79d148d45f18c854f46143a57d9dadf49e9b448c38e9dc0e890859eb10ecb4b4",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8110_inactive_triple_rank_byte_backups/79d148d45f18c854f46143a57d9dadf49e9b448c38e9dc0e890859eb10ecb4b4.bin.zst",
+      "compressed_bytes": 131042153,
+      "compressed_sha256": "66f942bf1a7cf0dd1b05af7f5d2ae265e64df2b39eb0d367bc7fc1363d608103",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8110_inactive_triple_rank_byte_backups/79d148d45f18c854f46143a57d9dadf49e9b448c38e9dc0e890859eb10ecb4b4.bin.zst'],stdout=open('/workspace/as4/work/5597_triple_PL_rank_state.bin','wb'),check=True)"
+    }
+  ],
+  "scope": "Only two inactive triple-root rank caches; current full31/root6319/projection/operator images and all active source caches unchanged",
+  "utc": "2026-11-07T02:47:21.108958+00:00",
+  "workspace_free_before": 416292864,
+  "workspace_free_after": 806076416,
+  "net_reclaimed_bytes": 389790163,
+  "seconds": 41.64251547498861
+}

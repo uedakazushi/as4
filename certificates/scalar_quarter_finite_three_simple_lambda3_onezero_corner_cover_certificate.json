@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "Allrank-six/PSSnonzeroonezero-lowr1ell-1cornercandidateslieonthetworationalcurves;familyregularityandisoareseparate",
+  "cross_kernel_rank": 4,
+  "linear_solutions": {
+    "v2": "-v7",
+    "v3": "v10 + v13 + v9/2",
+    "v4": "-v10 - v13 + v8 + v9/2",
+    "v5": "-v10/2 + v13/2 + 3*v9/4"
+  },
+  "strict_QQ_cases": [
+    {
+      "case": "v7zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "7e266cfc049efa802696e62c5c1b197b53e4a609479da72956329deac2b97604",
+      "script": "certificates/finite_three_simple_lambda3_onezero_corner_elimination/v7zero.sing"
+    },
+    {
+      "case": "v7nonzero",
+      "singular_version": "4.4.1",
+      "script_sha256": "fa229e11c077870c920b71f5df02fe07777c369212bd31d3da6a90b4edfc1485",
+      "script": "certificates/finite_three_simple_lambda3_onezero_corner_elimination/v7nonzero.sing"
+    }
+  ],
+  "necessary_equations": [
+    "2v8k+1=0",
+    "v9=2k",
+    "4v13k=v14",
+    "16v7k^3+(4k\u00b2+1)v14=0",
+    "v14\u00b2=(4k\u00b2+1)\u00b2",
+    "highsumanddifferenceasstated"
+  ],
+  "nonzero_parameter": "k*(4k\u00b2+1)!=0forcedbyv7!=0andtheseequations",
+  "parameter": "u=k=v10+v13",
+  "conclusion": "v14=\u00b1(4u\u00b2+1);allfifteenvaluesuniquelydetermined;bcidentifiesthetwobranches",
+  "limitations": [
+    "Otheronezerochartsandallzero-lowstratumareseparate;globalclassification,audit,noveltyremainopen."
+  ]
+}

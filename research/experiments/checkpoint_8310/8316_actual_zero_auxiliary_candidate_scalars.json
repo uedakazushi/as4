@@ -1,0 +1,59 @@
+[
+  {
+    "file": "work/8316_quotient_unit_candidate0_scalars.bin.gz",
+    "raw_sha256": "5696965f72d525c0d8ae95c535a139945ac44538ba75f6b4ceaf4367da5fbc60",
+    "input_raw_sha256": "bef8fe73efc164b921ada637e7bc0cad117b4dc12e38334794177f984d3a1822",
+    "source_a": 210,
+    "pivot_word": 17592186175744,
+    "donors": [
+      1419,
+      216,
+      178
+    ],
+    "source_ops_file": "work/8316_quotient_unit_candidate0_source_ops.bin.gz",
+    "source_ops_raw_sha256": "564811fedbb234b4149a47f54e1c8a63ea23c8cca59aaca43cb542fd4d8ef54b",
+    "source_AXPY_summands": 3,
+    "expected_unit_polynomial": "1",
+    "actual_zero_source_certificate": "work/8316_current_source_zero_certificate.json",
+    "actual_source_A_all_rows_zero": true,
+    "unknown_polynomial_inverse_used": false
+  },
+  {
+    "file": "work/8316_quotient_unit_candidate1_scalars.bin.gz",
+    "raw_sha256": "e413ba9b4ab33434262dc7d3efcd10f6863f7b356b83440a92df3824875568ea",
+    "input_raw_sha256": "bef8fe73efc164b921ada637e7bc0cad117b4dc12e38334794177f984d3a1822",
+    "source_a": 210,
+    "pivot_word": 8590000129,
+    "donors": [
+      1419,
+      216,
+      178
+    ],
+    "source_ops_file": "work/8316_quotient_unit_candidate1_source_ops.bin.gz",
+    "source_ops_raw_sha256": "2b187b746bc0b164b5e1eea886a63fcc420bf0dc74b6f1486f5376c144e41ee7",
+    "source_AXPY_summands": 3,
+    "expected_unit_polynomial": "1",
+    "actual_zero_source_certificate": "work/8316_current_source_zero_certificate.json",
+    "actual_source_A_all_rows_zero": true,
+    "unknown_polynomial_inverse_used": false
+  },
+  {
+    "file": "work/8316_quotient_unit_candidate2_scalars.bin.gz",
+    "raw_sha256": "2d1ea0012b620f67b92a695b11915d457efd94b2f3c3e928f06229aa30a7f00c",
+    "input_raw_sha256": "bef8fe73efc164b921ada637e7bc0cad117b4dc12e38334794177f984d3a1822",
+    "source_a": 210,
+    "pivot_word": 8858435584,
+    "donors": [
+      1419,
+      216,
+      178
+    ],
+    "source_ops_file": "work/8316_quotient_unit_candidate2_source_ops.bin.gz",
+    "source_ops_raw_sha256": "a266506a3d7d994a03e882ccad945ef09fea197c88b90b3b1fbbceb4d6dfea8c",
+    "source_AXPY_summands": 3,
+    "expected_unit_polynomial": "1",
+    "actual_zero_source_certificate": "work/8316_current_source_zero_certificate.json",
+    "actual_source_A_all_rows_zero": true,
+    "unknown_polynomial_inverse_used": false
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "closed_counterexample_verification": {
+    "all_closed_original_three_L_extension_false": true,
+    "counterexample_coefficient": "x=y=-1,t²=2",
+    "fixed_Nakayama_sign": "+i",
+    "counterexamples": [
+      {
+        "sign": 1,
+        "L_values_in_QQ_zeta8": [
+          [],
+          [
+            "-2/3",
+            "0",
+            "2/3"
+          ],
+          []
+        ],
+        "original_Punit_rank6_and_H4_37_by_pinned766": true
+      },
+      {
+        "sign": -1,
+        "L_values_in_QQ_zeta8": [
+          [],
+          [
+            "-2/3",
+            "0",
+            "-2/3"
+          ],
+          []
+        ],
+        "original_Punit_rank6_and_H4_37_by_pinned766": true
+      }
+    ]
+  },
+  "status": "PASS_GEOMETRIC_GENERIC_DOUBLE_ROOT_ORIGINAL_THREE_LINEAR_NECESSITY",
+  "scope": "GEOMETRIC GENERIC double-root first-I coefficient SURFACE x=r²+2/r,y=2r+r^-2,t=T: on original Punit rank6 candidate SCHEME all three construction linear forms are necessary, without assuming them. Fresh828 QQ monomial prefix remains invertible on the double surface; two exact integer residual identities ALL494rows overQQ(kappa,tau),kappa=r³,tau=T²; reflection gives third. Explicit closed original counterexamples atx=y=-1,t²2 haveL1=2/3(±i-1)nonzero andH4=37. Not full candidate exhaustion, full closed surface AS exclusion, or fullAS4.",
+  "fresh_original_source": {
+    "status": "PASS_FRESH_ORIGINAL_ALL1665_SOURCES_TWO_TARGETS_INTEGER_DESCENT_NO_CACHES",
+    "source_columns": 1665,
+    "target_keys": [
+      1666,
+      1667
+    ],
+    "all_original_linear_targets_defined": 3,
+    "all_N_mu6_weights": true,
+    "all_column_Laurent_descent": true,
+    "reflection_P_fixed_and_L2_to_L0_half": true,
+    "all_integer_coefficients": 628990,
+    "seconds": 15.229926332001924
+  },
+  "fresh_all828_QQ_prefix": {
+    "status": "PASS_FRESH_ALL828_QQ_PREFIX_EXPORTED_SELECTED304_SOURCES_AND_TWO_TARGETS",
+    "initial_sources": 1665,
+    "exact_QQ_monomial_pivots": 828,
+    "residual_sources": 837,
+    "selected_sources": 304,
+    "targets": 2,
+    "residual_rows": 494,
+    "seconds": 128.638
+  },
+  "fresh_basis300_sha256": "50dae0b8ca492dc4e492e891f39615802ca71f263d157d59763944b9a0f0475b",
+  "fresh_specialized_matrix_sha256": "debebf6a77591d05d007cfaee5037bbf223881ede1d873c543c80a39e5eff6b2",
+  "all494_integer_row_proof": {
+    "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+    "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+    "source_functions_per_target": 300,
+    "targets": 2,
+    "all_rows_checked": 494,
+    "records": [
+      {
+        "target_key": 1666,
+        "all_rows_checked": 494,
+        "integer_denominator_degrees": [
+          46,
+          43,
+          0
+        ],
+        "literal_path": "work/5878_double_surface_integer_verified.target0.literal.json.gz"
+      },
+      {
+        "target_key": 1667,
+        "all_rows_checked": 494,
+        "integer_denominator_degrees": [
+          46,
+          41,
+          0
+        ],
+        "literal_path": "work/5878_double_surface_integer_verified.target1.literal.json.gz"
+      }
+    ],
+    "seconds": 404.161
+  },
+  "replay_mode": "FRESH_ORIGINAL_SOURCE_PREFIX_AND_SPECIALIZATION_WITH_PINNED_COMPLETED_ALLROW_INTEGER_RUN",
+  "double_parameter_embedding": "k=r³,tau=T²; x=(k+2)/r,y=(2k+1)/r²",
+  "three_linear_conditions_necessary_on_original_Punit_rank6_scheme": true,
+  "reflected_L0_from_original_J_identity_and_r_to_inverse_r": true,
+  "all_closed_coefficients_classified": false,
+  "full_original_double_candidate_exhaustion": false,
+  "double_surface_AS_absence_proved": false,
+  "independent_audit": "pending",
+  "novelty": "unsearched",
+  "full_AS4_complete": false,
+  "seconds": 156.31622600099945,
+  "input_sha256": "8f1cf26d6fc501c847582345344573d54c60ebbbf12fb0bb501f1f361be76cc4",
+  "pinned_files": 514,
+  "limitations": [
+    "Geometric generic two-parameter double-root coefficient surface, not all closed coefficients or full original candidate exhaustion.",
+    "The allclosed original three-linear extension is false: both pinned766 extra tau2 candidates haveL1 nonzero andH4=37; no AS counterexample claimed.",
+    "Fast mode binds the completed404.161s allrow integer run to regenerated exact source matrices and pinned integer literals; default mode freshly replays all integer row identities.",
+    "Independent audit pending, novelty unsearched, proof assistant verification and fullAS4 open."
+  ]
+}

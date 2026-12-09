@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE nonzero-t geometric maincurve. Every rank6cycliccandidate is equivalent,bytoprescalingandd-sign,to the rationalfamily t=z-z\u00b3. ASregularity/fullisomorphismsareseparate.",
+  "strict_global_QQ": [
+    {
+      "case": "global_quadratic_targets_QQ",
+      "singular_version": "4.4.1",
+      "script_sha256": "b80256b065884c4d24061e78c94da0b6db8ff12f1f69987451115f672afa3ba7",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_curve_candidate_cover/global_quadratic_targets_QQ.sing"
+    },
+    {
+      "case": "pzero_sign_choice_QQ",
+      "singular_version": "4.4.1",
+      "script_sha256": "7a2a774ac702a6f3c0c9c32364d1e14a105a6cbbc962946423c5a1f4cc0bc0d3",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_curve_candidate_cover/pzero_sign_choice_QQ.sing"
+    },
+    {
+      "case": "second_branch_intersection_QQ",
+      "singular_version": "4.4.1",
+      "script_sha256": "1c46f3bb08002c5254050e676b3c1abc45d533e4d135d8ea29b3115bdfc7b991",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_curve_candidate_cover/second_branch_intersection_QQ.sing"
+    },
+    {
+      "case": "A_two_rational_cover_QQ",
+      "singular_version": "4.4.1",
+      "script_sha256": "856ef4d41be50c2b72b945a5fb46c81c49a3f35ee20751366581a0d2727ea6db",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_curve_candidate_cover/A_two_rational_cover_QQ.sing"
+    }
+  ],
+  "normalizer_d_sign_characters_seven_coordinates": [
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "candidate_cover_argument": "Signquadratic permitsplusbranch B=2p-3A/2. qfactor givesq=A/2orq=3p-A/2. Onpunitnormalizep1:secondbranchforcesA3,henceintersection. Onp0 q\u00b2=A\u00b2/4;dsignselectsfirstbranch. A0impossible:forp1,qA2,globalquadandbilinearforcecontradiction-48=0;forp0 allcoordinatesvanish afterglobalquadsandCtarget. NormalizeA2,retainallp,obtain r-C+2t=0,2(p+1)C=(3p+7)t,(2C-3t)\u00b2=2(1-p). p+1unit since tunit. Setz=2t/(p+1);thenz\u00b2=(1-p)/2,t=z-z\u00b3 andallcoordinatesaretheexplicitfamily.",
+  "parameter": "z!=0,z\u00b2!=1,3z\u00b2!=1 fornonzero-t rank6candidates",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "NoASregularityorfullisomorphismclassificationclaim.",
+    "Otherglobalstrataandindependentauditsremainopen."
+  ]
+}

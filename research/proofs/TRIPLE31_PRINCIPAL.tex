@@ -1,0 +1,101 @@
+\section{サイズ三Jordanブロックを持つ一般三重固有値の全分類}\label{sec:triple31-principal}
+以下では
+\[
+ N=\begin{pmatrix}0&1&0\\0&0&1\\0&0&0\end{pmatrix},
+ \qquad G=\exp N=I+N+\tfrac12N^2
+\]
+を固定する。
+以下の同型と自己同型は次数付きのものを指す。
+\begin{theorem}\label{thm:triple31-principal}
+$a^8\ne1$、$a\ne0$とし、中山行列が$\operatorname{diag}(aG,a^{-3})$に共役する目標対象を考える。
+その同型類は、各$a$について、互いに交わらない次の二族で尽くされる。
+\begin{enumerate}
+\item $(b,d,c)\in k^3$、$e=b/3$の族。全パラメータは同型不変であり、
+自己同型群は$(k^\times)^2\times k^2$である。
+\item $(b,e)\in k^2$、$3e\ne b$、$d=b^2/2$、$c=0$の族。
+全パラメータは同型不変であり、自己同型群は$(k^\times)^2\times k$である。
+\end{enumerate}
+ここで$k^2,k$は加法群を表す。異なる$a$の対象も同型ではない。
+従って固定$a$の同型類集合は$k^3\sqcup(k\times k^\times)$である。
+\end{theorem}
+
+\begin{proof}
+前節により$(B,G)$の共役類を分類すればよい。
+トップ三次テンソル$f$は$N\otimes\id^2+\id\otimes N\otimes\id+\id^2\otimes N$の核に属する。
+この核は七次元であり、一般の$f$の非零になり得る係数は次の表で与えられる。
+表にない語の係数は零とする。
+\[
+\begin{array}{c|rrrrrrrr}
+\text{語}&xxx&xxy&xxz&xyx&xyy&xyz&xzx&xzy\\\hline
+\text{係数}&c_0&-c_1-c_3&c_2+2c_4+c_5&c_1&-c_2-c_4&-c_6&c_2&c_6
+\end{array}
+\]
+\[
+\begin{array}{c|rrrrrrrr}
+\text{語}&yxx&yxy&yxz&yyx&yzx&zxx&zxy&zyx\\\hline
+\text{係数}&c_3&-c_4-c_5&c_6&c_4&-c_6&c_5&-c_6&c_6
+\end{array}
+\]
+もし$c_6=0$なら、左$z$収縮は$c_5x^2$である。
+$c_5=0$では左収縮の階数が不足し、$c_5\ne0$では$x^2$が実際の二次関係となる。
+後者では$x^{\otimes n}\in W_n(B)$が全$n$で非零になり、Koszulな$B$の大域次元3に反する。
+従って$c_6\ne0$であり、テンソルの比例を使って$c_6=1$とする。
+
+$G$と可換な巡回ねじりは$\theta=\alpha I+bN+dN^2$である。
+巡回式の$xyz$係数から$\alpha=1$となる。
+残る式を定数係数だけで消去すると、$c=c_0$、$e=c_4$として
+\begin{equation}\label{eq:triple31-principal-coeff}
+ c_1=\frac{2d-b^2}{3},\quad c_2=-2e,\quad
+ c_3=-be+\frac{2b^2-d}{3},\quad c_5=b-2e,
+ \qquad (b^2-2d)(3e-b)=0
+\end{equation}
+を得る。これは十分条件でもあり、消去中に$b,d,e$で割っていない。
+この表と式により$f=f_{b,d,e,c}$を定義し、その左一次収縮を関係とする代数を$B_{b,d,e,c}$と置く。
+目標対象の明示表示は
+\[
+ A_a(b,d,e,c)=B_{b,d,e,c}[t;aG(I+bN+dN^2)^{-1}]
+\]
+である。
+
+\textbf{全係数での存在。}
+$h=b-2e$、$q=2e^2-2be+(2b^2-d)/3$と置く。
+三つの収縮関係は、辞書式順序$z>y>x$で
+\begin{align*}
+ yx&\longmapsto xy-hx^2,\\
+ zx&\longmapsto xz-hxy+qx^2,\\
+ zy&\longmapsto yz+(4e-b)xz-ey^2+(q-eh)xy
+ +\left(-c+\frac{2d-b^2}{3}h+2eq\right)x^2
+\end{align*}
+と書ける。唯一の重なり$zyx$の二つの正規化の差は
+$\frac13(b^2-2d)(3e-b)x^3$であり、式\eqref{eq:triple31-principal-coeff}で零となる。
+従って全ての許容パラメータで二次Gr\"obner基底があり、$B$はKoszul、$H_B=(1-z_0)^{-3}$である。
+$f$の左右収縮行列には、行$yz,xz,xy$からなる行列式1の小行列がある。
+従ってその双対の次数1と2の積は両側で完全であり、$B^!$は次元列$(1,3,3,1)$のFrobenius代数である。
+これで$B$のAS正則性を得る。
+$G$は$f$を固定するので$B$の自己同型であり、前節によって表示した全ての$A_a$が存在する。
+
+\textbf{軌道と全特殊値。}
+$G$の中心化群の任意の元は、一意に
+\[
+ P=\rho\exp(sN+uN^2),\qquad \rho\ne0
+\]
+と書ける。直接作用させると
+\[
+ \rho^{-3}P^{\otimes3}f_{b,d,e,c}
+ =f_{b,d,e,\ c+2u(b-3e)}.
+\]
+従って$b,d,e$は全て不変であり、$3e=b$のとき$c$も不変である。
+この枝では全中心化群が安定化群なので、$\rho,s,u$と$t$の独立スカラーから
+$(k^\times)^2\times k^2$を得る。
+$3e\ne b$のときは式\eqref{eq:triple31-principal-coeff}により$d=b^2/2$で、
+一意の$u$により$c=0$へ正規化できる。その安定化群では$u=0$であり、
+自己同型群は$(k^\times)^2\times k$となる。
+両枝は不変条件$3e=b$で区別されるため同型にならず、漏れも重複もない。
+添字$a$の剛性は前節の中山半単純部分の共役条件による。
+\end{proof}
+
+\begin{remark}
+ここで明示分類したのは$a^8\ne1$のサイズ三Jordanブロック部分である。
+Jordan型$(2,1)$の単冪自己同型の共役代表、追加共鳴境界、四重固有値は引き続き別課題である。
+この部分分類の新規性と独立監査は未確定である。
+\end{remark}

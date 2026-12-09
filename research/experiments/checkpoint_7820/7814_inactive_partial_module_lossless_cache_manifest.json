@@ -1,0 +1,33 @@
+{
+  "status": "PASS_LOSSLESS_CACHE_COMPRESSION",
+  "files": [
+    {
+      "status": "PASS_LOSSLESS_GZIP_REOPENED_ALL_BYTES_EQUAL_PINNED_6390_SNAPSHOT",
+      "original_raw_cache": "/tmp/as4-research/6369_original_exact_tau_weak_popov_resume_module.bin",
+      "work_raw_cache_symlink": "work/6369_original_exact_tau_weak_popov_resume_module.bin",
+      "compressed_cache": "/tmp/as4-research/7814_lossless_6369_original_exact_tau_weak_popov_resume_module.bin.gz",
+      "raw_bytes": 587479530,
+      "raw_sha256": "1808c02c704c271fc8459c3355b0a81b876589bf5de2bf255a1c901305a682c5",
+      "gzip_bytes": 251300431,
+      "gzip_sha256": "10d6ee2164f8cc88274da033ce0233626ec7c2981f12955d1112ee11db9831b5",
+      "inventory": "research/experiments/checkpoint_6390/6388_latest_partial_module_inventory.json",
+      "restoration": "gzip -dc /tmp/as4-research/7814_lossless_6369_original_exact_tau_weak_popov_resume_module.bin.gz > /tmp/as4-research/6369_original_exact_tau_weak_popov_resume_module.bin",
+      "scope": "Inactive failed partial search cache only. Exact full raw bytes retained losslessly; no theorem, physical base, active S21 matrix, source root, or literal trace removed. Existing work raw symlink needs explicit restoration before future reuse.",
+      "utc": "2026-11-06T17:42:39.668470+00:00"
+    },
+    {
+      "status": "PASS_LOSSLESS_GZIP_REOPENED_ALL_BYTES_EQUAL_PINNED_6390_SNAPSHOT",
+      "original_raw_cache": "/tmp/as4-research/6378_sorted_original_small_coefficient_popov_resume_module.bin",
+      "work_raw_cache_symlink": "work/6378_sorted_original_small_coefficient_popov_resume_module.bin",
+      "compressed_cache": "/tmp/as4-research/7814_lossless_6378_sorted_original_small_coefficient_popov_resume_module.bin.gz",
+      "raw_bytes": 423810135,
+      "raw_sha256": "d1042acd0aeb7d0283bf436e882e76581e29146316a5230f5bc97d6100174b56",
+      "gzip_bytes": 175035040,
+      "gzip_sha256": "f7c71b9c5eb4b7048f571138503a667c1f637d9defa1adb88654a735e1feac9b",
+      "inventory": "research/experiments/checkpoint_6390/6388_latest_partial_module_inventory.json",
+      "restoration": "gzip -dc /tmp/as4-research/7814_lossless_6378_sorted_original_small_coefficient_popov_resume_module.bin.gz > /tmp/as4-research/6378_sorted_original_small_coefficient_popov_resume_module.bin",
+      "scope": "Inactive failed partial search cache only. Exact full raw bytes retained losslessly; no theorem, physical base, active S21 matrix, source root, or literal trace removed. Existing work raw symlink needs explicit restoration before future reuse.",
+      "utc": "2026-11-06T17:43:18.475112+00:00"
+    }
+  ]
+}

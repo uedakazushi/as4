@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "scope": "Strict necessary lambda1 charts and six uniform growth exclusions;both-axes component and complete classification remain pending.",
+  "exact_replays": [
+    {
+      "case": "global_targets",
+      "singular_version": "4.4.1",
+      "script_sha256": "18328092453096901376b5d8a008e4a406a79c4e57f9ae613fe6205d21849ae8",
+      "script": "certificates/finite_three_simple_lambda1_elimination/global_targets.sing",
+      "substitutions": {},
+      "targets": [
+        "-2*v13 + v5",
+        "v6",
+        "v10",
+        "2*v0 + v12",
+        "2*v1 + v14",
+        "v11*v12",
+        "v11*v14",
+        "v11*v3",
+        "v11*v4",
+        "v11*v9"
+      ]
+    },
+    {
+      "case": "core",
+      "singular_version": "4.4.1",
+      "script_sha256": "72cee41bbd29e66ff94d3144c26f011e9c36887322243381d8aac311808c203a",
+      "script": "certificates/finite_three_simple_lambda1_elimination/core.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "5": "2*v13",
+        "6": "0",
+        "10": "0",
+        "11": "0",
+        "12": "0",
+        "14": "0"
+      },
+      "targets": [
+        "v4",
+        "v9",
+        "-2*v13**2 - 2*v13*v2 - 2*v13*v7 - v13*v8 + v7*v8",
+        "2*h*v13*v2*v8 - 1",
+        "4*v13**2*v3 + v3*v8**2"
+      ]
+    },
+    {
+      "case": "v11one",
+      "singular_version": "4.4.1",
+      "script_sha256": "02e9d2c37aa645b93d1f02d10e8e37124612adacb33f02b12664df9f7a5dd1b0",
+      "script": "certificates/finite_three_simple_lambda1_elimination/v11one.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "3": "0",
+        "4": "0",
+        "5": "2",
+        "6": "0",
+        "9": "0",
+        "10": "0",
+        "11": "1",
+        "12": "0",
+        "13": "1",
+        "14": "0"
+      },
+      "targets": [
+        "v7**2 + 1",
+        "2*v2 - v7*v8 + 2*v7 + v8 + 2",
+        "2*h*v2*v8 - 1"
+      ]
+    },
+    {
+      "case": "v14one",
+      "singular_version": "4.4.1",
+      "script_sha256": "95d0a7dd70563aa01fc53818ac2d1ca5ef066248e87b687bfd09cceeb61de45d",
+      "script": "certificates/finite_three_simple_lambda1_elimination/v14one.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "-1/2",
+        "4": "0",
+        "5": "2*v13",
+        "6": "0",
+        "10": "0",
+        "11": "0",
+        "12": "0",
+        "14": "1"
+      },
+      "targets": [
+        "-2*v13**2 - 2*v13*v2 - 2*v13*v7 - v13*v8 + v7*v8",
+        "4*v13**2 + v8**2",
+        "4*h*v13**2*v2 + 8*h*v13**2*v7 + 4*h*v13**2*v8 + 1",
+        "-2*v13*v2*v9 - 4*v13*v7*v9 - 2*v13*v8*v9 + 2*v2*v7*v9 - v7"
+      ]
+    },
+    {
+      "case": "both_axes_one",
+      "singular_version": "4.4.1",
+      "script_sha256": "6b111bb9650105dc4ef2b779fa4d1af07788269c854ca741b109032cf42be548",
+      "script": "certificates/finite_three_simple_lambda1_elimination/both_axes_one.sing",
+      "substitutions": {
+        "0": "-1/2",
+        "1": "-1/2",
+        "5": "2*v13",
+        "6": "0",
+        "10": "0",
+        "11": "0",
+        "12": "1",
+        "14": "1"
+      },
+      "targets": [
+        "-v4 + v9",
+        "2*v2**2 + 4*v2*v7 + 2*v2*v8 + 4*v7**2 + 4*v7*v8 + v8**2 + 1",
+        "-4*v2*v4*v7 - 2*v2*v4*v8 + v4 + 2*v7",
+        "2*v13 - 4*v2**2*v4 - 4*v2*v4*v7 - 2*v2*v4*v8 + 2*v2 - v4 + 2*v7 + v8"
+      ]
+    }
+  ],
+  "growth_bounds": [
+    {
+      "kind": "v11",
+      "epsilon": 1,
+      "rank_upper_bound": 43,
+      "dim_A3_lower_bound": 21
+    },
+    {
+      "kind": "v11",
+      "epsilon": -1,
+      "rank_upper_bound": 43,
+      "dim_A3_lower_bound": 21
+    },
+    {
+      "kind": "core",
+      "epsilon": 1,
+      "rank_upper_bound": 43,
+      "dim_A3_lower_bound": 21
+    },
+    {
+      "kind": "core",
+      "epsilon": -1,
+      "rank_upper_bound": 43,
+      "dim_A3_lower_bound": 21
+    },
+    {
+      "kind": "v14",
+      "epsilon": 1,
+      "rank_upper_bound": 43,
+      "dim_A3_lower_bound": 21
+    },
+    {
+      "kind": "v14",
+      "epsilon": -1,
+      "rank_upper_bound": 43,
+      "dim_A3_lower_bound": 21
+    }
+  ],
+  "limitations": [
+    "No complete length-three or lambda1 classification asserted.",
+    "Independent audit pending."
+  ]
+}

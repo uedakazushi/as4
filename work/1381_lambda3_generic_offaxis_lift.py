@@ -1,0 +1,7 @@
+import subprocess,os,time
+from pathlib import Path
+src=Path('certificates/finite_three_simple_lambda3_generic_offaxis/generic_low_Dzero_AC_nonzero.sing').read_text();script=src[:src.index(';ideal G=slimgb(J);')]+''';short=0;matrix LIFT=lift(J,ideal(1));matrix ERR=matrix(J)*LIFT-matrix(ideal(1));if(ERR!=0){ERROR("Liftidentity");}print("QQ_UNIT_LIFT_IDENTITY_PASS");number den=1;for(int j=1;j<=nrows(LIFT);j++){poly q=LIFT[j,1];while(q!=0){den=den*denominator(leadcoef(q));q=q-lead(q);}}print("UNIT_LIFT_DENOMINATOR_BEGIN");den;print("UNIT_LIFT_DENOMINATOR_END");print("UNIT_LIFT_MATRIX_BEGIN");LIFT;print("UNIT_LIFT_MATRIX_END");quit;''';name='work/1381_lambda3_generic_offaxis_lift';Path(name+'.sing').write_text(script);env=dict(os.environ,LD_LIBRARY_PATH='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu',SINGULAR_PROCS_DIR='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD');start=time.monotonic()
+try:
+ rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',name+'.sing'],capture_output=True,text=True,env=env,timeout=120);Path(name+'.out').write_text(rr.stdout);Path(name+'.err').write_text(rr.stderr);print('LIFT_FINISHED',rr.returncode,'SECONDS',time.monotonic()-start,'BYTES',len(rr.stdout),'HEAD',rr.stdout[:350],flush=True)
+except subprocess.TimeoutExpired as ex:
+ Path(name+'.out').write_bytes(ex.stdout or b'');Path(name+'.err').write_bytes(ex.stderr or b'');print('LIFT_TIMEOUT_NO_CERTIFICATE',flush=True)

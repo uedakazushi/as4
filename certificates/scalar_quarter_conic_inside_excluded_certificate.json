@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "All scalar +/-i c=2 coefficients with U=<a^2,ab,ac,b^2+cd> excluded.",
+  "normalizing_generator_images": [
+    "A*a",
+    "B*b + T*c + a*u",
+    "C*c",
+    "B**2*d/C - 2*B*T*b/C + a*w - T**2*c/C"
+  ],
+  "generator_determinant": "A*B**3",
+  "cross_SS_action": [
+    "B**2*(A**2*r0 + A*r1*u)",
+    "A*B**3*r1",
+    "B**2*(A*C*r2 + A*T*r1)"
+  ],
+  "all_four_nonzero_cross_SS_charts": [
+    {
+      "chart": "middle",
+      "fixed_t4_t6_t5": [
+        "0",
+        "-1/2",
+        "0"
+      ],
+      "pf8_groebner": [
+        "t0",
+        "t1",
+        "t2 - 2*I*t3"
+      ]
+    },
+    {
+      "chart": "first",
+      "fixed_t4_t6_t5": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "pf8_groebner": []
+    },
+    {
+      "chart": "first_last",
+      "fixed_t4_t6_t5": [
+        "1/2",
+        "0",
+        "-1/4"
+      ],
+      "pf8_groebner": [
+        "1"
+      ]
+    },
+    {
+      "chart": "last",
+      "fixed_t4_t6_t5": [
+        "0",
+        "0",
+        "-1/4"
+      ],
+      "pf8_groebner": []
+    }
+  ],
+  "last_chart_constant_six_pivot": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    9
+  ],
+  "pivot_pfaffian": "-I/2",
+  "last_chart_cubic_relation_shape": [
+    64,
+    48
+  ],
+  "five_polynomial_syzygies_identity_verified": true,
+  "syzygy_independence_sample": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "independence_minor_columns": [
+    0,
+    1,
+    4,
+    8,
+    10
+  ],
+  "independence_minor": "(-20383 - 44337*I)*(1160290625/295147905179352825856 - 1160290625*I/295147905179352825856)*(1616893398323297921 + 1185189359852671039*I)",
+  "polynomial_syzygy_data": "research_inputs/scalar_quarter_conic_inside_syzygies.json",
+  "data_sha256": "dfe7c6d7d8b6b8e71a47c3122d16e727652e14a35bd794c692b902f7abfbe9e1",
+  "uniform_conclusion": "The last chart has a polynomial six-relation basis at every parameter; five generically independent polynomial syzygies force every44minor to vanish identically, hence dim A3>=21 at every specialization.",
+  "limitations": [
+    "Outside conic O0, all line-containing projections, other global strata, independent audit and novelty remain open."
+  ]
+}

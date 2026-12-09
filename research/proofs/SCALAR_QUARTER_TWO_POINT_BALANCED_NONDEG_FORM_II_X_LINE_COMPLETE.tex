@@ -1,0 +1,54 @@
+\section{第二形式の全 $a^2$ 補正直線の分類}
+\label{sec:quarter-balanced-form-II-x-line-complete}
+\begin{theorem}
+対称射影 $Q=b^2+bc+za^2$ を持つスカラー中山 $\pm iI$ の対象は、
+$z\ne0$ では存在しない。
+$z=0$ では、各中山符号につき既述の一つのAS正則同型類だけであり、
+全次数付き自己同型群は $\mathbf G_m\times\mu_3$ である。
+非零 $z$ については、より強く $P\ne0$ の階数六巡回候補そのものが存在しない。
+\end{theorem}
+\begin{proof}
+前節と同じ全域可逆座標 $v$ を用いる。
+(QBGd13), (QBGd14) から、幾何的候補では $v_6=v_{11}=0$ が必要である。
+この二座標を零とした行列、八次主Pfaffian、対称Pfaffianを
+$\overline C,\overline F_I,\overline P$ と書く。
+有理数係数多項式による次の三恒等式を、この商多項式環の全係数で検証する。
+\begin{align}
+ \overline P v_7^2
+ &=\sum_{I,j,\,0\le e\le2}c_{I,j,e}z^ev_j\overline F_I,
+ \tag{QBGd15}\\
+ z\overline P v_8^2
+ &=\sum_{I,j,\,0\le e\le2}d_{I,j,e}z^ev_j\overline F_I,
+ \tag{QBGd16}\\
+ \overline P v_9^2
+ &=\sum_{I,j,\,0\le e\le2}e_{I,j,e}z^ev_j\overline F_I.
+ \tag{QBGd17}
+\end{align}
+ここで $j$ は残った十座標を走り、非零項数は順に五十八、千百七十三、百九である。
+これらは元のPfaffianを $v_6=v_{11}=0$ に制限して得た恒等式であり、
+未知の中間必要条件を仮定していない。
+係数は有理数定数、パラメータの冪は零から二までであるため、
+分母や除外する非零閉値は一つもない。
+
+階数六なら全 $\overline F_I$ が消えるので、$\overline P\ne0$ から
+まず $v_7=v_9=0$ が従う。
+このとき対称Pfaffianは、直接の多項式恒等式
+\[
+ \left.\overline P\right|_{v_7=v_9=0}
+ =v_8v_{10}\bigl(v_1-2v_4-\tfrac32v_{10}\bigr)
+ \tag{QBGd18}
+\]
+を満たす。
+$z\ne0$ なら (QBGd16) は $v_8=0$ も強制するので、(QBGd18) により
+$\overline P=0$ となり矛盾する。
+従って非零 $z$ の全候補が排除される。
+$z=0$ は既証の第二形式基点分類 (QBGd1)--(QBGd6) そのものであり、
+その存在、全同型条件と自己同型群を適用する。
+反対の中山符号は元の恒等式全体のGaussian共役で同様に処理される。
+\end{proof}
+
+永久検証器は \texttt{code/} 内の\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_form\_II\_x\_line\_complete.py}}
+である。全域核、前節の二恒等式、この三恒等式と (QBGd18) を再生する。
+この定理は第二形式の $y=0$ 直線の全分類であり、
+$y\ne0$ における全候補、一般補正や全体分類を含まない。

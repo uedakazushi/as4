@@ -1,0 +1,86 @@
+\section{元ASの正$i$親支持は三位置に限られる}
+\label{sec:first-I-diagonal-plus-i-AS-parent-three-positions}
+
+全閉線形atlasの六列補集合を、元ASの冪零対合階数で排除する。
+この段階では元三一次式も構成族への包含も仮定しない。
+\[
+ n\ne-1,0,1,3,\quad u(u^2-1)(u^2+1)\ne0,\quad
+ t=u+u^{-1},\quad v=b-u^{-1}c,\quad z=b-uc
+ \tag{AP1}
+\]
+とし、元スカラー中山符号と内在親比率は共に正$i$とする。
+
+\subsection{元六列全体での対合消滅}
+親$D=1$の正則な双対枠は$(v,z,e,a)$であり、$e=Aa+Cc+d$と書く。
+元$C$枠、元生成元変換、全閉六tensor位相源$B_6$から
+\[
+                  \bigl(w(v,e_i,v,e_j)\bigr)_{i,j}
+ \tag{AP2}
+\]
+を直接計算した。全十六成分の六位相係数、計九十六個が恒等的に零である。
+これは$A,C,n,u$の関数としての厳密な零式であり、
+元二次式やPfaffian条件を課す前に成立する。
+源の全分母は既存の基底単元だけなので、親係数の一般性を要求しない。
+
+既証の元全閉定理は、元主Pfaffian可逆ASで$v$の対合階数が二であることをいう。
+従って、この六列の像には元対象ASは存在しない。
+
+\begin{theorem}\label{thm:first-I-diagonal-plus-i-AS-parent-three-positions}
+(AP1)上の元主Pf可逆ASで内在親比率が正$i$なら、親は$D\ne0$かつ$A\ne0$であり、
+$D=1$で次の有限エタール三位置のいずれかである。
+\[
+ \left(A,C\right)=\left(\frac1u,\frac{1-n}{u}\right),
+ \qquad
+ \left(A,C\right)=\left(\frac h u,-\frac{h+1}{u}\right),
+ \quad h^2-(n-1)h+1=0.
+ \tag{AP3}
+\]
+各位置の全七核において、元ASの成分は既存の六列像に属さない。
+この非零商方向は冪零対合係数そのもので検出できる。
+逆スカラー中山符号と対応する負$i$親比率にも同じ結論が成立する。
+\end{theorem}
+
+\begin{proof}
+$D=1$で(AP3)以外では、完成した全閉線形atlasにより元全核は$B_6$の像に等しい。
+(AP2)と元ASの対合階数二に矛盾するため、全てAS排除される。
+
+$D=0,A\ne0$なら、既証の実生成元変換$J:a\leftrightarrow d$, $b\leftrightarrow c$により
+$D'=1,A'=0$へ移る。元の中山符号、親比率、主Pf単元条件、AS性を保つ実同型である。
+(AP3)の全位置は$A'\ne0$なので、移った親は既に排除した六列補集合に属する。
+残る$[0:1:0]$は前節の全比率B点排除で処理済みである。
+従って元ASの親支持は正確に(AP3)の部分集合に限られる。
+三位置のそれぞれでASが存在するという十分性はここでは主張しない。
+
+七核上では、親条件から$(v,z,e,a)$に関する対合の非零可能部分は
+\[
+                  \beta=w(v,z,v,a)
+ \tag{AP4}
+\]
+と、その反対称位置だけである。二つの七源で全百十二係数を直接確認した。
+一次位置の旧七位相を$y_0,\ldots,y_6$とすると、$\beta$の$y_0$係数は
+\[
+                  \frac{(1-i)(u^2-1)^2}{2u^2}
+ \tag{AP5}
+\]
+である。他の係数も元テンソルから保持しており、(AP5)は基底単元である。
+二次位置の実六tensor係数と不足成分からなる新七位相では
+\[
+                  \beta=\frac{(1-i)(u^2-1)^3}{u^4}\psi_6.
+ \tag{AP6}
+\]
+この係数も全許容閉値で単元である。
+
+従って$\beta$の核は各七次元核内の六次元部分空間であり、
+(AP2)により既存六列像を含むので、正確にその像に等しい。
+元ASの対合階数二は$\beta\ne0$を強制する。
+一次位置では(AP5)を用いて$\beta$を新しい一位相にでき、
+二次位置では実不足位相$\psi_6$自体が非零である。
+係数の形式的Gaussian共役により逆符号の場合へ移る。
+\end{proof}
+
+固定証明書は
+\path{certificates/first_I_diagonal_plus_i_original_AS_parent_support_etale_three_and_unit_seven_source_nil_pairing.json.gz}、
+検証器は\path{code/verify_first_I_diagonal_plus_i_AS_parent_three_positions.py}である。
+これで正$i$の元ASに対する親位置認識は全閉で完成した。
+七核上の元三一次式必要性、構成族への認識とAS十分性、他の親比率の閉補集合、
+$n=0,1$接合・構成外主Pf零・他形式・全AS4は別の未完義務である。

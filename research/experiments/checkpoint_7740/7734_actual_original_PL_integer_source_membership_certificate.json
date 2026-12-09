@@ -1,0 +1,27 @@
+{
+  "status": "PASS_FULL_ORIGINAL_PL_ROOT_FIXED5_INTEGER_SOURCE_WITNESS_IDENTITIES",
+  "specialization_kappa": 5,
+  "rows": 516,
+  "sources": 848,
+  "targets": 3,
+  "integer_polynomial_identities": 1548,
+  "actual_target_numerator_plusone_rejections": 3,
+  "actual_input_cells": 379205,
+  "selected_input_cells": 160840,
+  "actual_input_monomials": 11200934,
+  "source_products": 477951,
+  "original_root_raw_sha256": "c9c9873e392edc0e4b7f754383d4db4bf966fa13582ad702514aefb2e660db53",
+  "original_root_raw_bytes": 248352175,
+  "all_original_input_bytes_hashed_EOF_verified": true,
+  "source_witness_raw_sha256": "11741761429f94264bac5c8d3ec6d83a03caa66cadfe5b9b88568444bc723b06",
+  "QQ_constant_denominator_LCM_bits": [
+    2307,
+    2306,
+    2301
+  ],
+  "seconds": 2.13114,
+  "scope": "Direct integer polynomial identities on the original AS4K source data after kappa5 evaluation, clearing only nonzero QQ denominators and powers of tau and tau-2. Original AS source/PL interpretation and additional flat-six constraints remain separate.",
+  "independent_controls": "work/7734_original_PL_integer_control_certificate.json",
+  "previous_independent_QQ_identity_check": "work/7731_original_PL_full516_QQ_source_membership_certificate.json",
+  "frozen_original_source_binding": "work/6702_fresh_global_original_L_residual_binding.json"
+}

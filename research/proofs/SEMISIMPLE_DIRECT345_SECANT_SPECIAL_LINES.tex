@@ -1,0 +1,126 @@
+\section{可逆割線鉛筆の二曲線の排除と一つの垂直線の全分類}
+\label{sec:direct345-secant-special}
+\begin{theorem}\label{thm:direct345-secant-special}
+定理\ref{thm:direct345-mixed-rank-two-pencils}の可逆割線 (RP1) では次が成り立つ。
+\begin{enumerate}
+\item 二次双対は全候補で Hilbert 級数 $(1+t)^4$ の Frobenius 代数である。
+\item $a=1,-1$ の全許容点を排除する。
+\item $\kappa=-1/2$ 上では $(2a^2-1)(a^2-1)\ne0$ が四次元 AS 正則となる必要十分条件である。
+この域の各 $a$ が一つの相異なる次数付き同型類を与える。
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+$\Delta=2(\kappa+1)a^2+\kappa$ とし、$\kappa(\kappa+1)\Delta\ne0$ とする。
+偶列と奇列は (RP2) の表示、双対は $E$ と書く。
+
+\paragraph{全係数での双対}
+$a=0$ は系\ref{cor:direct345-secant-axis}による。$a\ne0$ では
+$zz,zw,wz,ww,xz,yw$ の六行で二次座標を規格化し、
+定理\ref{thm:direct345-tangent-open}と同じ三次・四次の圧縮挿入行列を作る。
+三次では偶奇の別々のブロックに十行式
+$-a^2\kappa/(\kappa+1)^2,-\kappa$ があり、四次では八行式 $\kappa(\kappa+1)$ と七行式 $\kappa+1$ がある。
+行列と行列式の行・列添字は \path{code/verify_semisimple_direct345_secant_dual.py} に示した。
+係数恒等式は $c^2=(2\kappa+1)(2a^2-1/(\kappa+1))$ で還元する。
+よって必要な階数下界は $20,15$。四次形式の純 $U$ および純 $V$ の二対二平坦化
+$F,G^{\mathsf T}F^{-1}G$ は可逆であるから、それぞれの第一枠縮約の階数は二である。
+符号次数により両者の一次縮約は独立となる。全二対二階数は六である。
+同じ双対次元の下界、五次消滅と対合の論証から第一の主張を得る。
+
+\paragraph{二つの除外曲線}
+$a=\pm1$ で $s^2=\kappa+1$ とすると $c=2s-1/s$ と取れる。
+$s\mapsto-s$ がもう一方の平方根を与える。
+$\Q(s)$ 上で各符号の元代数の次数 $0$ から $5$ の次元は
+$1,4,10,20,35,58$ である。検算は \path{code/verify_semisimple_direct345_secant_unit.py}。
+各段で $A_{n-1}\otimes A_1$ を $A_{n-2}$ の基底に最後の二枠の六関係を掛けた像で割る。
+先の枠への挿入は既に $A_{n-1}$ の構成に含まれるので、この再帰は次数 $n$ の商そのものを計算する。
+特殊化には元の全語に対する関係挿入行列を使う。その係数は $s\ne0$ で定義されており、
+特殊化で階数は一般階数を超えない。従って各許容点で $\dim A_5\ge58>56$。
+$\kappa=-1/2$ のこの二点ではさらに $\dim A_4=36>35$ である。
+
+\paragraph{右核で超平面を補う}
+以下、$T=E_1$、$I(W)=WE$ と書く。前節の colon 表を拡張する補題を示す。
+双対が上の Frobenius 次元を持ち、既に零、いくつかの直線・二平面の右イデアルについて
+前節の $(W,P,Z)$ の条件が閉じているとする。その中の二平面の空でない集合 $\mathcal B$ について、
+$\dim I(W)_2=5,\ \dim I(W)_3=4$ とする。
+$I(W)_2$ の零化直線にある元の二次関係を行列 $r_W$ とする。
+これが階数二で、右核 $W'=\ker r_W$ が再び $\mathcal B$ に入るなら、
+これらのイデアルを Koszul filtration に拡張できる。
+
+実際 $r_W$ の左核は $W$ である。$W$ を含む任意の超平面 $H=W+kv$ で
+$v^{\mathsf T}r_W\ne0$ なので $I(H)_2=E_2$。$C=\ker(v^{\mathsf T}r_W)$ は
+$W'$ を含む超平面で $vC\subset I(W)_2$、また $I(C)_2=E_2$。
+$I(H),I(C)$ の次数一以上の次元は共に $3,6,4,1$。
+従って前節の次元式で $(I(W):v)=I(C)$。
+このような全超平面を加え、$T$ はその一つ $H$ から $(I(H):v)=I(T)$
+（$v\notin H$）で作れる。無限個の超平面を取っても、
+$0\to E/I(Z)(-1)\to E/I(P)\to E/I(W)\to0$ に対する
+Tor 完全列で、ホモロジー次数、次いで $\dim W$ について帰納すると各商の線形性を得る。
+特に $k=E/I(T)$ は線形解消を持つ。
+
+\paragraph{垂直線の共役する二平面}
+$\kappa=-1/2$ なら $c=0$。割線軸と除外曲線を除き $a(2a^2-1)(a^2-1)\ne0$ とする。
+$d^2=2$ の両根について $t^2=a/d-1$, $h=1+t^2$ と置く。$t$ の両符号を許す。
+$x,y,z,w$ は双対座標である。次の行は射影直線、または複数行の張る二平面を表す。
+\[
+\begin{array}{ll}
+ p_0=(1,0,t,dt),&p_1=(t,-dt,-dt^2,-2h),\\
+ p_2=(0,1,-dt/2,-t),&p_3=(t,dt,dh,2t^2),\\
+ A=\langle x,z+dw\rangle,&B=\langle y,z+dw\rangle,\\
+ D=\langle(1,-d,0,0),(0,0,t^2,dh)\rangle,&
+ F_0=\langle(1,d,0,0),(0,0,h,dt^2)\rangle,\\
+ U=\langle(t,0,-h,dh),(0,1,dt/2,t)\rangle,&
+ V=\langle(1,0,t,dt),(0,t,-dh/2,h)\rangle .
+\end{array}
+\]
+上付き $-$ は $t\mapsto-t$、星印は $d\mapsto-d,\ t^2\mapsto-t^2-2$ である。
+星印は $t^2$ だけに依存する空間に使う。
+各直線の親 $P$ は零で、colon は
+$x\to w\to y\to z\to x$、および
+$p_0\to p_1\to p_2\to p_3\to p_0^-$ の矢の先である。
+二平面の表と、補題に使う $\mathcal B=\{A,B,D,F_0\}_{d=\pm\sqrt2}$ の右核は
+\[
+\begin{array}{c|cccccc}
+ W&A&B&D&U&F_0&V\\
+ P&x&y&p_1&p_2^-&p_3&p_0\\
+ Z&D&F_0&U&F_0^*&V&D^*
+\end{array}
+\qquad
+\begin{array}{c|cccc}
+ W&D&F_0&A&B\\
+ \ker r_W&B^*&A^*&D^*&F_0^*
+\end{array}
+\]
+である。全表を \path{code/verify_semisimple_direct345_secant_half.py} により検算する。
+直線の右イデアルの次元は次数一以上で $1,3,3,1$、二平面では $2,5,4,1$。
+親の包含、$WZ\subset I(P)_2$ と次元式で colon を確定する。
+右核は、表示された $W'$ に対して $I(W)_2+T W'$ が五次元であること、
+および零化関係の $4\times4$ 行列の階数二から従う。
+計算は $\Q(\sqrt2)[t]$ 上で行い、下界は係数 $m_0+dm_1$ の正則表現で
+$\Q[t]$ 上に移して証明する。この表現は代数閉体上で両共役行列の直和となるので、
+階数上界 $r$ と正則表現の下界 $2r$ は両根で階数 $r$ を証明する。
+小行列式の各許容既約因子を剰余体で検査し、$t=0$ を含めて点の合流で次元を落とさない。
+補題によって $E$ は Koszul。Frobenius 双対性と (RP1) の同型一意性で証明が終わる。
+\end{proof}
+
+\begin{corollary}\label{cor:direct345-secant-horizontal-generic}
+$(a^2-1)(2a^2-1)\ne0$ なる $a$ を固定すれば、可逆割線の幾何学的水平一般点は正則である。
+特に $\kappa$ が $\Q(a)$ 上超越的なら正則である。
+\end{corollary}
+\begin{proof}
+$c^2=(2\kappa+1)(2a^2(\kappa+1)-1)/(\kappa+1)$ の右辺は $\kappa=-1$ で単極を持つため、
+$\Q(a)$ の代数閉包上で被約係数曲線は既約である。
+この曲線は定理\ref{thm:direct345-secant-special}の正則点 $\kappa=-1/2$ を通る。
+系\ref{cor:direct345-secant-fiber-generic}の内部次数ごとのバー複体の開性をこの曲線に適用する。
+\end{proof}
+
+\begin{remark}\label{rem:direct345-secant-split-incidence}
+一般の割線で上の補題の候補を求めるには $W=\langle x+u y,z+v w\rangle$ の
+偶関係の四次元係数空間への左右評価を使える。$WT,TW$ のそれぞれの偶四行式を $D_L,D_R$ とすると
+\[
+ D_L-D_R=((\kappa+1)u^2-1)\bigl(c(\kappa v^2+1)-2a(2\kappa+1)v\bigr).
+\]
+添字は双対検算の \texttt{verify\_split\_incidence} に与えた。
+左右双方で偶成分が退化する二平面はこの二因子の零点上で $D_L=0$ を解いて得る。
+無限遠の直線は各固有平面の二つの斉次座標で式を二重斉次化して読む。
+この条件だけで colon の閉性は得られない。
+\end{remark}

@@ -1,0 +1,109 @@
+\clearpage
+\section{二点支持の第一平面型における全平方包含旗の排除}
+\label{sec:scalar-quarter-two-point-first-net-square-flags-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-first-net-square-flags-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一で、有限基点の被約支持が二点であるとする。
+その二点を含む平面 $a=0$ への制限が $N_1=\langle bd,cd,bc+d^2\rangle$ で、
+$\dim(U\cap aV)=2$ なら、$a^2\notin U$ である。
+従って第一平面型の平方包含旗は全て存在しない。
+\end{theorem}
+\begin{proof}[残る三旗と全グラフ]
+$a^2\in U$ と仮定し、$U\cap aV=\langle a^2,a\ell\rangle$ と書く。
+前節で $\ell$ が両支持点で非零の場合は全排除した。
+$N_1$ の安定化群は $\operatorname{diag}(B,C,D)$、$BC=D^2$ と $b,c$ の交換なので、
+片方の点だけで非零なら $\ell=b,b+d$、両方で零なら $\ell=d$ に帰着する。
+
+まず $\ell=b+ed$、$e=0,1$ とする。
+全グラフは最初の二列に
+\[
+ bd+p_0ac+q_0ad,\quad cd+s_0ac+t_0ad,\quad bc+d^2+v_0ac+w_0ad
+ \tag{Q2F1}
+\]
+を加えたものである。
+$b,c,d$ への $a$ 方向加算 $(v_b,v_c,v_d)$ によって、六係数は
+\[
+ (p_0,q_0+v_b-ev_d),\quad(s_0+v_d,t_0+v_c),\quad
+ (v_0+v_b,w_0+2v_d-ev_c)
+ \tag{Q2F2}
+\]
+へ移る。
+$v_d=-s_0,v_c=-t_0,v_b=-q_0-es_0$ と選ぶことで
+\[
+ U_e(p,q,t)=\langle a^2,a(b+ed),bd+pac,cd,bc+d^2+qac+tad\rangle
+ \tag{Q2F3}
+\]
+に帰着する。三係数は任意である。
+
+$\ell=d$ の場合も全六グラフ係数を残して加算を行うと
+\[
+ V(p,q,t)=\langle a^2,ad,bd+pac,cd+qab+tac,bc+d^2\rangle
+ \tag{Q2F4}
+\]
+に帰着する。
+実際、元の三グラフを
+\[
+ bd+p_0ab+q_0ac,\quad cd+s_0ab+t_0ac,\quad bc+d^2+v_0ab+w_0ac
+\]
+とすると、$v_d=-p_0,v_c=-v_0,v_b=-w_0$ によって
+$(p,q,t)=(q_0,s_0,t_0-p_0)$ となる。
+いずれも係数による除算を使わず、元の全五列への可逆変換を検証する。
+\end{proof}
+
+\begin{proof}[片方の点で非零となる二旗]
+(Q2F3)の全巡回核を、全十一方向・五十五交代係数から求める。
+必要な核小行列式と制約小行列式は次の通りである。
+\[
+\begin{array}{c|c|c|c}
+ \text{範囲}&\dim\ker M&\det N_*&\det M_*\\\hline
+ e=0,\ p\ne0&3&1&-32ip^4\\
+ e=0,\ p=0&5&32&2-2i\\
+ e=1,\ p\ne0&3&1&32ip^3\\
+ e=1,\ p=0&4&1&-8i
+\end{array}\tag{Q2F5}
+\]
+全ての行は任意の $q,t$ に有効である。
+特に $q=0,t=0,p+q=0$ などを追加の例外として残していない。
+最初の三行では全六三次式 $H_j$ が恒等的に零なので排除される。
+
+最後の四次元核では、係数を四つの行列座標 $u_0,\ldots,u_3$ に移す変換の行列式は定数 $-64i$ である。
+この座標では非零な八次 Pfaffian は八十本となる。
+その元イデアルを $J$ とすると、全 $q,t,u_0,\ldots,u_3$ 上で
+\[
+ H_j^2\in J\qquad(0\le j\le5)
+ \tag{Q2F6}
+\]
+が成立する。
+六本とも明示的な元イデアル所属恒等式であり、特定のパラメータ値での検査ではない。
+階数六条件では全 $H_j=0$ となるため、正確な対称射影次元五に反する。
+これで(Q2F3)の両方の $e$ と全係数が排除された。
+\end{proof}
+
+\begin{proof}[両方の点で零となる最後の旗]
+(Q2F4)には五行の多項式核行列があり、指定五次小行列式は定数一である。
+制約行列の二つの五十次小行列式は
+\[
+ (-2-2i)p^3,\qquad(2+2i)q^3
+ \tag{Q2F7}
+\]
+である。
+従って $(p,q)\ne(0,0)$ なら、全 $t$ で巡回核は正確に五次元である。
+その全核上で全 $H_j$ は恒等的に零となるので、この範囲は全て排除される。
+
+$p=q=0$ では、$a$ の倍率によって $t=0,1$ の二代表に帰着する。
+両方とも全巡回核は七次元であり、$t=0$ では全 $H_j$ が恒等零である。
+$t=1$ の全核には百十八本の非零八次 Pfaffian があり、その元イデアルに対して
+\[
+ H_0^2,\ldots,H_5^2\in J
+ \tag{Q2F8}
+\]
+という六本の明示恒等式が成立する。
+従って最後の二代表も排除される。
+
+以上では五つの全多項式核と二つの全定数核を用い、十二本の元 Pfaffian 所属恒等式を検証した。
+前節の両支持点で非零となる旗の排除と合わせ、第一平面型の平方包含旗が全て排除された。
+中山 $-iI$ は係数共役で従う。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_first\_net\_square\_flags\_excluded.py}である。
+独立監査と新規性調査は未了である。
+第一型の平方非包含旗、第二・第三平面型、平面交差次元一、一点支持および他の大域層は未完了である。

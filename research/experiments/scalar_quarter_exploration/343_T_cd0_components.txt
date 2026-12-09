@@ -1,0 +1,178 @@
+                     SINGULAR                                 /
+ A Computer Algebra System for Polynomial Computations       /   version 4.4.1
+                                                           0<
+ by: W. Decker, G.-M. Greuel, G. Pfister, H. Schoenemann     \   Jan 2025
+FB Mathematik der Universitaet, D-67653 Kaiserslautern        \  Debian 1:4.4.1+ds-2
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/elim.lib (4.3.2.5,Jul_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/ring.lib (4.4.0.6,Sep_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/primdec.lib (4.4.0.8,Dec_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/modfinduni.lib (4.4.0.0,Dec_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/modular.lib (4.2.0.0,Dec_2020)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/resources.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/parallel.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/tasks.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/absfact.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/triang.lib (4.4.0.6,Oct_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/matrix.lib (4.3.2.3,Aug_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/nctools.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/random.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/polylib.lib (4.4.0.0,Nov_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/general.lib (4.4.0.6,Oct_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/inout.lib (4.1.2.0,Feb_2019)
+DATA_READY
+// ** redefining sat1 (;return();) work/343_T_cd0_components.sing:1
+// ** redefining sat2 (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minSat (;return();) work/343_T_cd0_components.sing:1
+// ** redefining quotMin (;return();) work/343_T_cd0_components.sing:1
+// ** redefining factor (;return();) work/343_T_cd0_components.sing:1
+// ** redefining idealsEqual (;return();) work/343_T_cd0_components.sing:1
+// ** redefining idealsEqual (;return();) work/343_T_cd0_components.sing:1
+// ** redefining specialIdealsEqual (;return();) work/343_T_cd0_components.sing:1
+// ** redefining stdIdealsEqual (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primaryTest (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primaryTest (;return();) work/343_T_cd0_components.sing:1
+// ** redefining gcdTest (;return();) work/343_T_cd0_components.sing:1
+// ** redefining gcdTest (;return();) work/343_T_cd0_components.sing:1
+// ** redefining splitPrimary (;return();) work/343_T_cd0_components.sing:1
+// ** redefining splitCharp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining zero_decomp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining zero_decomp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining extF (;return();) work/343_T_cd0_components.sing:1
+// ** redefining zeroSp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining zeroSepClos (;return();) work/343_T_cd0_components.sing:1
+// ** redefining insepDecomp_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining clearSB (;return();) work/343_T_cd0_components.sing:1
+// ** redefining clearSBNeu (;return();) work/343_T_cd0_components.sing:1
+// ** redefining teilt (;return();) work/343_T_cd0_components.sing:1
+// ** redefining independSet (;return();) work/343_T_cd0_components.sing:1
+// ** redefining maxIndependSet (;return();) work/343_T_cd0_components.sing:1
+// ** redefining prepareQuotientring (;return();) work/343_T_cd0_components.sing:1
+// ** redefining cleanPrimary (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssPrimesoldE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssPrimesold (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssPrimesold_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primT (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssPrimesE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssPrimes (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssPrimes_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining union (;return();) work/343_T_cd0_components.sing:1
+// ** redefining equidim (;return();) work/343_T_cd0_components.sing:1
+// ** redefining equidim (;return();) work/343_T_cd0_components.sing:1
+// ** redefining equidimMax (;return();) work/343_T_cd0_components.sing:1
+// ** redefining equidimMax (;return();) work/343_T_cd0_components.sing:1
+// ** redefining islp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining algeDecoE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining algeDeco (;return();) work/343_T_cd0_components.sing:1
+// ** redefining algeDeco_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining prepare_absprimdec (;return();) work/343_T_cd0_components.sing:1
+// ** redefining decompE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining decomp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining decomp_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining powerCoeffs (;return();) work/343_T_cd0_components.sing:1
+// ** redefining sep (;return();) work/343_T_cd0_components.sing:1
+// ** redefining sep (;return();) work/343_T_cd0_components.sing:1
+// ** redefining zeroRad (;return();) work/343_T_cd0_components.sing:1
+// ** redefining zeroRad (;return();) work/343_T_cd0_components.sing:1
+// ** redefining algeRad (;return();) work/343_T_cd0_components.sing:1
+// ** redefining radicalEHV (;return();) work/343_T_cd0_components.sing:1
+// ** redefining radicalEHV (;return();) work/343_T_cd0_components.sing:1
+// ** redefining Ann (;return();) work/343_T_cd0_components.sing:1
+// ** redefining Ann (;return();) work/343_T_cd0_components.sing:1
+// ** redefining int_ass_primary_e (;return();) work/343_T_cd0_components.sing:1
+// ** redefining AnnExt_R (;return();) work/343_T_cd0_components.sing:1
+// ** redefining analyze (;return();) work/343_T_cd0_components.sing:1
+// ** redefining simplifyIdeal (;return();) work/343_T_cd0_components.sing:1
+// ** redefining ini_mod (;return();) work/343_T_cd0_components.sing:1
+// ** redefining min_ass_prim_charsets_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining min_ass_prim_charsets0_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining min_ass_prim_charsets1_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining prim_dec_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining pseudo_prim_dec_charsets_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining pseudo_prim_dec_special_charsets_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining pseudo_prim_dec_i_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining extraction (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minsat (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minsat_ppd (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minquot (;return();) work/343_T_cd0_components.sing:1
+// ** redefining special_ideals_equal (;return();) work/343_T_cd0_components.sing:1
+// ** redefining convList (;return();) work/343_T_cd0_components.sing:1
+// ** redefining reconvList (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdecGTZE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdecGTZE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdecGTZ (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdecGTZ (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdecGTZ_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining absPrimdecGTZE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining absPrimdecGTZE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining absPrimdecGTZ (;return();) work/343_T_cd0_components.sing:1
+// ** redefining absPrimdecGTZ (;return();) work/343_T_cd0_components.sing:1
+// ** redefining absPrimdecGTZ_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdecSYE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdecSYE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdecSY (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdecSY (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdecSY_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssGTZE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssGTZE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssGTZ (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssGTZ (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssGTZ_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssCharE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssCharE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssChar (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssChar (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssChar_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssChar_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining equiRadical (;return();) work/343_T_cd0_components.sing:1
+// ** redefining equiRadical (;return();) work/343_T_cd0_components.sing:1
+// ** redefining radical (;return();) work/343_T_cd0_components.sing:1
+// ** redefining radical (;return();) work/343_T_cd0_components.sing:1
+// ** redefining radicalKL (;return();) work/343_T_cd0_components.sing:1
+// ** redefining radicalSL (;return();) work/343_T_cd0_components.sing:1
+// ** redefining radicalReduction (;return();) work/343_T_cd0_components.sing:1
+// ** redefining radicalSLIteration (;return();) work/343_T_cd0_components.sing:1
+// ** redefining newMaxIndependSetDp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining newMaxIndependSetDp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining prepareAss (;return();) work/343_T_cd0_components.sing:1
+// ** redefining prepareAss (;return();) work/343_T_cd0_components.sing:1
+// ** redefining equidimMaxEHV (;return();) work/343_T_cd0_components.sing:1
+// ** redefining equidimMaxEHV (;return();) work/343_T_cd0_components.sing:1
+// ** redefining testPrimaryE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining testPrimaryE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining testPrimary (;return();) work/343_T_cd0_components.sing:1
+// ** redefining testPrimary (;return();) work/343_T_cd0_components.sing:1
+// ** redefining testPrimary_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining zerodec (;return();) work/343_T_cd0_components.sing:1
+// ** redefining zerodec (;return();) work/343_T_cd0_components.sing:1
+// ** redefining newDecompStepE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining newDecompStep (;return();) work/343_T_cd0_components.sing:1
+// ** redefining newDecompStep_i (;return();) work/343_T_cd0_components.sing:1
+// ** redefining newReduction (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssE (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssSL (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAssSLIteration (;return();) work/343_T_cd0_components.sing:1
+// ** redefining newMaxIndependSetLp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining newZero_decomp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining check_variables (;return();) work/343_T_cd0_components.sing:1
+// ** redefining prep_decomp (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAss (;return();) work/343_T_cd0_components.sing:1
+// ** redefining minAss (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdec (;return();) work/343_T_cd0_components.sing:1
+// ** redefining primdec (;return();) work/343_T_cd0_components.sing:1
+// ** redefining fastIrred (;return();) work/343_T_cd0_components.sing:1
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/primdec.lib (4.4.0.8,Dec_2024)
+COMPONENT
+1
+DIM
+7
+xi9,
+xi8,
+xi7
+HMOD
+0,
+-6*xi3*xi4*xi5-4*xi4*xi5*xi6,
+2*xi4*xi5^2,
+0,
+0,
+0
+Auf Wiedersehen.

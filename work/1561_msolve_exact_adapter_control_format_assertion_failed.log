@@ -1,0 +1,36 @@
+EXACT_ADAPTER_CONTROL quadratic #Reduced Groebner basis data
+#---
+#field characteristic: 0
+#variable order:       x
+#monomial order:       graded reverse lexicographical
+#length of basis:      1 element
+#---
+[x^2+x-2
+]:
+
+EXACT_ADAPTER_CONTROL saturation #Reduced Groebner basis data
+#---
+#field characteristic: 0
+#variable order:       z, x
+#monomial order:       graded reverse lexicographical
+#length of basis:      2 elements sorted by increasing leading monomials
+#---
+[x-1,
+2*z-1
+]:
+
+EXACT_ADAPTER_CONTROL finite_fraction #Reduced Groebner basis data
+#---
+#field characteristic: 1009
+#variable order:       z, x
+#monomial order:       graded reverse lexicographical
+#length of basis:      2 elements sorted by increasing leading monomials
+#---
+[1*x^1+1007,
+1*z^1]:
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/1561_msolve_exact_adapter_control.py", line 8, in <module>
+    assert'x^2+x-2'in records[0]['output']and'2*z-1'in records[1]['output']and'x-2'in records[2]['output'];Path('work/1561_msolve_exact_adapter_control_report.json').write_text(json.dumps(records,indent=2)+'\n')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

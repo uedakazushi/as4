@@ -1,0 +1,21 @@
+{
+  "status": "EXACT_QQ_PARAMETER_ROOT_COVER_FACTOR_IDENTITIES_ONLY",
+  "eta": "-theta*(theta+xi)",
+  "monic_free_rank2_extension": "theta\u00b2+xi*theta+eta=0, faithfully flat over the original localized base; derivative xi+2theta is unit when D is unit",
+  "unit_factors": [
+    "xi",
+    "theta",
+    "theta+xi",
+    "xi+2theta",
+    "theta+1",
+    "theta+xi-1",
+    "3theta+xi+1",
+    "3theta+2xi-1"
+  ],
+  "D": "(xi+2theta)^2",
+  "L": "-(theta+1)*(theta+xi-1)",
+  "C": "-(3theta+xi+1)*(3theta+2xi-1)",
+  "relation": "C=L-2D",
+  "candidate_chart_coverage_claimed": false,
+  "suggested_next_method": "Linear-factor localization after faithfully flat quadratic extension; candidate compact Z9 remains separate from parameter theta. Necessary identities over this cover would descend."
+}

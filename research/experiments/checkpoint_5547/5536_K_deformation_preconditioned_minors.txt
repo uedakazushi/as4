@@ -1,0 +1,23 @@
+ALL256_W_GAUSSIAN_TWO_PARAMETER_READY 0.3683181570013403
+UNIFORM_APOLAR_B2_READY 0.45555854700069176
+UNIFORM_ALL_DEGREES_APOLAR_COORDINATES_READY 0.47507279500132427
+GENERIC_POINT_QUADRATIC_READY False 2.0881823879972217
+GENERIC_SIX_POINTS_FOUR_CYCLE_EXACT 3.423987358000886
+PASS_HOMOGENEOUS_POINT_NORMALIZATION_AT_Z2 [[0, 0], [0, 0], [-1, 0], [0, -1], [-1, 0], [0, -1]] 3.4285214349947637
+CHOSEN_DISCOVERY_SAMPLE (2, 3) 469 42 3.429630639999232
+CONSTANT_GL4_APOLAR_COORDINATES_TRANSFORMED 3.571366019998095
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+NATIVE_APOLAR_IDEAL_PASS 36
+Traceback (most recent call last):
+  File "/workspace/as4/work/5536_K_deformation_preconditioned_minors.py", line 26, in <module>
+    result=certify(W,Q,sample,p,spaces,points,table,int(ref['full']),coordinate_data=Qdata,unit_callback=unit,unit_pivot_search=True);norms=result.pop('pivot_norms')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_finite_filtration_basis_trace.py", line 165, in certify
+    ideal[degree]=basis(matrix(rows,dims[degree]))[0]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_finite_filtration_basis_trace.py", line 124, in basis
+    raise NonUnitPivotError(('NO_GLOBAL_UNIT_PIVOT',M.rows,M.cols,rank,failures[:8]))
+apolar_finite_filtration_basis_trace.NonUnitPivotError: ('NO_GLOBAL_UNIT_PIVOT', 3, 4, 3, ['nonunit at one of eight common components', 'nonunit at one of eight common components', 'nonunit at one of eight common components', 'nonunit at one of eight common components', 'nonunit at one of eight common components', 'nonunit at one of eight common components', 'nonunit at one of eight common components', 'nonunit at one of eight common components'])

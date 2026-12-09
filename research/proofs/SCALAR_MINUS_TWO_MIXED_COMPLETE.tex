@@ -1,0 +1,70 @@
+\subsection{スカラー中山 $-I$ の反転奇成分が非零の二交換子層の完全分類}
+\label{subsec:scalar-minus-two-mixed-complete}
+
+\begin{theorem}\label{thm:scalar-minus-two-mixed-complete}
+$\nu=-I$, $\dim(R\cap\bigwedge^2V)=2$、四次トップの反転奇成分が非零である対象は
+次の互いに素な五行に尽きる。各行の許容条件は全閉点で必要十分である。
+\[
+ \begin{array}{c|l|l}
+ \text{奇作用素}&\text{係数域}&\text{全正則表示}\\\hline
+ 2+2\ \text{半単純}&\text{混合階数四}&
+    wu=q\,uw+(Xu)(Yw),\ (X\otimes Y)^2=(1+q^2)I,\ q\ne0\\
+ 1+3\ \text{半単純}&c=0&
+    D+LDL^{\mathsf T}=0,\quad \det(I+L)\ne0\\
+ 1+3\ \text{半単純}&c\ne0,\ \operatorname{rank}B=2&
+    h^2=1,\quad D_{3,-}=0,\quad\operatorname{tr}D_2=\alpha c\\
+ 1+3\ \text{半単純}&c\ne0,\ \operatorname{rank}B=3&
+    e=0,\quad\operatorname{rank}(A+iK)=1,\quad m^{\mathsf T}m\ne0\\
+ (2,1,1)\ \text{冪零}&\text{混合階数三}&
+    v^2=\gamma[x,y],\ f^2=ax^2+b\{x,y\}+c' y^2,\ \gamma(ac'-b^2)\ne0
+ \end{array}
+\]
+第一行は \ref{subsec:scalar-minus-two-rank-four-mixed}節、第二行は
+\ref{subsec:scalar-minus-two-mixed-star-zero-square}節、第三・第四行は
+\ref{subsec:scalar-minus-two-mixed-star-nonzero-square}節と
+\ref{subsec:scalar-minus-two-mixed-star-anisotropic}節、最終行は
+\ref{subsec:scalar-minus-two-nilpotent-transverse-square}節の関係を使う。
+上の二つの半単純固有空間の次元、固有方向の冪零性、$c$ の消滅と水平階数は
+それぞれの行を内在的に区別する。
+\end{theorem}
+
+実際、混合射影の階数は三以上で、全対称射影の次元四を超えない。
+階数四の Jordan $(2,2)$ は最高二重次数で排除され、階数三では表の二作用素型に限る。
+半単純の全等方境界を \ref{subsec:scalar-minus-two-mixed-star-isotropic-empty}節、
+冪零の残存する全係数を \ref{subsec:scalar-minus-two-nilpotent-complement-empty}節で排除した。
+第一・最終行の同型条件と群および第二行の全軌道条件は各表示に記した。
+
+\paragraph{非零 $c$ の半単純行の全同型条件と群.}
+水平階数二では $B=\operatorname{diag}(1,1,0),m=z,c=1$ に取れる。
+実際、前節の $h=\pm1$ は水平面積の向きで、$c$ は $v$ の倍率で正規化できる。
+残るデータは対称二次行列 $D_2$ だけで、$\alpha=\operatorname{tr}D_2$ である。
+二対象の同型条件は
+\[
+                  D_2'=r^2 O D_2 O^{\mathsf T},\qquad
+                  O\in\operatorname{SO}_2,\quad r\in k^\times .
+\]
+水平階数三なら $B=I$, $c=1$, $m=hz$, $h\ne0$ に取る。
+ここでは $h^2$ が不変で、それぞれの $h^2$ に一つの平方根を固定する。
+残るデータは $\det A_2=h^2$ の対称二次行列で、同じ $h$ での同型条件は
+\[
+                         A_2'=O A_2 O^{\mathsf T},\qquad O\in\operatorname{SO}_2 .
+\]
+
+具体的に、$v\mapsto u v$, $H$ の基底変換 $G$ とする。
+$Q$ の水平ブロックの正規化倍率が $t^2$ なら、
+奇トップを $u\det G$ で正規化した後の係数は
+\[
+ B'=GBG^{\mathsf T}/t^2,\quad
+ m'=t^2 Gm/\det G,\quad
+ c'=c t^4/(u\det G),\quad D'=u GDG^{\mathsf T}/\det G,\quad
+ \alpha'=u^2\alpha/t^2 .
+\]
+これは一般の固有空間を保つ変換を全て含み、逆にこれらの式を満たせば同型である。
+階数二で $m=z$ を保てば $G=\operatorname{diag}(tO,s)$, $O\in\operatorname{SO}_2$、
+$u=t^2/s$ となり、上の $r=t/s$ が得られる。
+階数三で $m=hz$ を保てば
+$G=t\operatorname{diag}(O,\epsilon)$, $O\in\operatorname{SO}_2$, $\epsilon=\pm1$,
+$u=t\epsilon$ となる。この全ての行列のうち上のデータを固定するものが各自己同型群である。
+$\operatorname{SO}_2$ はトーラスで、これら二行に非自明な単冪元はない。
+第二行も同節の $D,m,Q$ を固定する $(u,g)$ を取れば全自己同型群で、
+その単冪元は $u=1$、$g$ が単冪であるものに限る。

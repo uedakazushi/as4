@@ -1,0 +1,148 @@
+{
+  "input_raw_sha256": "control_only",
+  "word": 16,
+  "status": "POSITIVE_LIFTED_KNOWN_S21_UNIT_IDENTITY_INDEPENDENT_CHECK_PENDING",
+  "target_unit_N": [
+    [
+      0,
+      0,
+      "1"
+    ]
+  ],
+  "target_known_S21_powers": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "coefficients": [
+    {
+      "source": 10,
+      "q": "1",
+      "e": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_N": [
+        [
+          1,
+          0,
+          "1"
+        ],
+        [
+          0,
+          0,
+          "7"
+        ]
+      ],
+      "polynomial_weight": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          0,
+          "7"
+        ]
+      ]
+    },
+    {
+      "source": 12,
+      "q": "1",
+      "e": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual_N": [
+        [
+          1,
+          1,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "7"
+        ],
+        [
+          0,
+          1,
+          "7"
+        ],
+        [
+          0,
+          0,
+          "48"
+        ]
+      ],
+      "polynomial_weight": [
+        [
+          0,
+          0,
+          "-1"
+        ]
+      ]
+    }
+  ],
+  "basis_count": 2,
+  "S_pairs": 0,
+  "unknown_polynomial_inverse_used": false,
+  "seconds": 0.002338062971830368
+}

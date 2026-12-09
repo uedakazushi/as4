@@ -1,0 +1,6 @@
+import os,subprocess,json
+from pathlib import Path
+env=dict(os.environ,LD_LIBRARY_PATH='/workspace/as4-msolve/root/usr/lib/x86_64-linux-gnu:/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu');rows=[]
+for name,polys in[('fraction','1/2*x-1,x-2,y'),('integer','x-2,x-2,y')]:
+ base='work/1453_msolve_GF_'+name;Path(base+'.in').write_text('x,y\n1009\n'+polys+'\n');Path(base+'.out').unlink(missing_ok=True);rr=subprocess.run(['/workspace/as4-msolve/root/usr/bin/msolve','-f',base+'.in','-o',base+'.out','-t','1','-g','2','-l','2','-c','0','-v','2'],env=env,capture_output=True,text=True,timeout=20);Path(base+'.log').write_text(rr.stdout+'\nSTDERR\n'+rr.stderr);out=Path(base+'.out').read_text()if Path(base+'.out').exists()else'';print('GF_RATIONAL_CONTROL',name,rr.returncode,out[-400:],flush=True);rows.append({'case':name,'returncode':rr.returncode,'output':out,'stdout_tail':rr.stdout[-500:]})
+Path('work/1453_msolve_GF_rational_positive_control_report.json').write_text(json.dumps({'expected':'Bothidealsare<x-2,y>,nonunitoverGF1009;fractionandintegerinputsaremathematicallyidentical.','results':rows,'rule':'AllfuturemsolveGFinputsmustclearconstantrationaldenominatorstointegers;QQformaltheoremsnotaffected.'},indent=2)+'\n')

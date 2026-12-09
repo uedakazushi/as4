@@ -1,0 +1,7 @@
+import sys,os,subprocess,time,json
+from pathlib import Path
+name=sys.argv[1];src=Path('work/1455_lambda3_onezero_curve_'+name+'.sing').read_text();head=src[:src.index(';ideal G=slimgb(J);')];tail=''';option(redSB);ideal G=std(J);matrix LL=lift(J,G);matrix ERR=matrix(J)*LL-matrix(G);int a,b;for(a=1;a<=nrows(ERR);a++){for(b=1;b<=ncols(ERR);b++){if(ERR[a,b]!=0){ERROR("Exactliftidentity");}}}print("CURVE_LIFT_QQ_IDENTITY_PASS");short=0;print("DENOMS_BEGIN");int i,j;poly pp;for(j=1;j<=ncols(LL);j++){for(i=1;i<=nrows(LL);i++){pp=LL[i,j];while(pp!=0){print(string(denominator(leadcoef(pp))));pp=pp-lead(pp);}}}print("DENOMS_END");print("TARGETS_BEGIN");G;print("TARGETS_END");print("LIFT_BEGIN");LL;print("LIFT_END");quit;''';base='work/1471_lambda3_curve_'+name+'_lift';Path(base+'.sing').write_text(head+tail);env=dict(os.environ,LD_LIBRARY_PATH='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu',SINGULAR_PROCS_DIR='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD');start=time.monotonic()
+try:
+ rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',base+'.sing'],capture_output=True,text=True,env=env,timeout=120);Path(base+'.out').write_text(rr.stdout);Path(base+'.err').write_text(rr.stderr);print('CURVE_LIFT_FINISHED',name,rr.returncode,'SECONDS',time.monotonic()-start,'BYTES',len(rr.stdout),'HEAD',rr.stdout[:140],flush=True)
+except subprocess.TimeoutExpired as ex:
+ Path(base+'.out').write_bytes(ex.stdout or b'');Path(base+'.err').write_bytes(ex.stderr or b'');print('CURVE_LIFT_TIMEOUT',name,flush=True)

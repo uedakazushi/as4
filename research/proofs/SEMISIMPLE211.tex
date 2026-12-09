@@ -1,0 +1,168 @@
+\section{最小の重複固有値層の半単純部分}\label{sec:semisimple211}
+前節と同じ正確な共鳴集合$\{2011,1111,0211\}$を持ち、今度は
+\[
+\nu=\operatorname{diag}(a,a,b,a^{-2}b^{-1})
+\]
+が半単純な場合を扱う。$X=(x_1,x_2)^{\mathsf T}$、$U=\Span(x_1,x_2)$とする。
+以下の行列表示$yX=MXy$では、$M$の\emph{行}が生成元の像の係数を与える。
+通常の列像行列は$M^{\mathsf T}$であり、中山行列の規約を変更するものではない。
+
+\begin{theorem}\label{thm:semisimple211}
+この半単純部分の対象は、可逆な二行二列行列$Q,M$と$\kappa\ne0$で
+\[
+M^{\mathsf T}QM=\kappa Q
+\]
+を満たすものを用い、次の表示で尽くされる。
+\begin{equation}\label{eq:semisimple211presentation}
+X^{\mathsf T}QX=0,\qquad yX=MXy,\qquad zX=LXz,\qquad zy=b\kappa yz,
+\quad L=-aM^{-1}K,\quad K=Q^{-\mathsf T}Q.
+\end{equation}
+逆にこれらは全て所定の中山行列を持つAS正則代数である。
+
+固定した順序付きスペクトルでの同型条件は、ある$P\in\GL_2$, $c\ne0$について
+\[
+Q'=cP^{\mathsf T}QP,\qquad M'=P^{-1}MP
+\]
+となることである。$G(Q)=\{P\in\GL_2:P^{\mathsf T}QP\in\Bbbk^\times Q\}$と置くと
+\[
+\Aut_{\gr}=C_{G(Q)}(M)\times(\Gm)^2.
+\]
+順序を外した場合は、さらに
+\[
+(a,b,Q,M)\longmapsto(a,a^{-2}b^{-1},Q,L)
+\]
+という$y,z$の交換を取ればよい。
+
+この行列問題は以下の明示的な標準形で解ける。
+$Q_q=\left(\begin{smallmatrix}0&1\\-q&0\end{smallmatrix}\right)$（$q\ne0$）と
+$Q_J=\left(\begin{smallmatrix}-1&-1\\1&0\end{smallmatrix}\right)$を使う。
+表の全ての$m,n,s,\delta$は非零、$u$は任意である。
+\begin{center}\small
+\begin{tabular}{lll}
+二次関係&$M$の標準形&$\Aut_{\gr}$\\\hline
+$Q_q$, $q\ne\pm1$&$\operatorname{diag}(m,n)$&$(\Gm)^4$\\
+$Q_1$&$\operatorname{diag}(m,n)$, $m\ne n$&$(\Gm)^4$\\
+$Q_1$&$mI$&$\GL_2\times(\Gm)^2$\\
+$Q_1$&$\left(\begin{smallmatrix}m&1\\0&m\end{smallmatrix}\right)$&$(\Gm)^3\times\mathbb G_a$\\
+$Q_{-1}$&$\operatorname{diag}(m,n)$, $m\ne n$&$(\Gm)^4$\\
+$Q_{-1}$&$mI$&$((\Gm)^2\rtimes C_2)\times(\Gm)^2$\\
+$Q_{-1}$&$\left(\begin{smallmatrix}0&1\\\delta&0\end{smallmatrix}\right)$&$(\Gm)^3\times C_2$\\
+$Q_J$&$s\left(\begin{smallmatrix}1&0\\u&1\end{smallmatrix}\right)$&$(\Gm)^3\times\mathbb G_a$
+\end{tabular}
+\end{center}
+第一行の重複は$(q,m,n)\sim(q^{-1},n,m)$であり、$q=\pm1$の対角行では$(m,n)$を順序なしで取る。
+他の各行のパラメータには重複がなく、異なる行も同型ではない。
+ただし、スペクトルの順序を外すときは前述の$y,z$交換をさらに適用する。
+\end{theorem}
+
+\begin{proof}
+\textbf{候補と階数。}
+巡回代表$yx_ix_jz$, $yx_izx_j$, $yzx_ix_j$（$i,j=1,2$）の係数を
+それぞれ二行二列行列$A,C,E$にまとめる。これが全12係数の候補である。
+$U^2$と$\Span(yz,zy)$の相互ブロックの階数を$s$、$Uy+yU$と$Uz+zU$の相互ブロックを$t$とすると、
+巡回式から$s+t=3$である。$yz,zy$に関係がなければ自由二生成商が生じるので$1\le s\le2$。
+$U^2$の関係空間は$A,E$を係数行列とする二つの二次式の張る空間であり、
+$Uy+yU$のブロックは
+\begin{equation}\label{eq:semisimple211block}
+\frac1b\begin{pmatrix}-C&A^{\mathsf T}/a\\-E&C^{\mathsf T}/a\end{pmatrix}
+\end{equation}
+である。
+
+\textbf{階数$(s,t)=(2,1)$の排除。}
+\eqref{eq:semisimple211block}の後半二列を$a$倍した行列を階数一分解して
+\[
+-C=pr^{\mathsf T},\quad A^{\mathsf T}=ps^{\mathsf T},\quad
+-E=qr^{\mathsf T},\quad C^{\mathsf T}=qs^{\mathsf T}
+\]
+とする。ここだけ$p,q,r,s$は二成分列ベクトルである。
+$C=0$なら$A,E$の独立性から対角外ブロックの階数が合計2以上になり矛盾する。
+$C\ne0$なので、ある$\gamma\ne0$について$q=\gamma r$, $s=-\gamma^{-1}p$となる。
+$A,E$が独立なため$p,r$も独立であり、$u=p^{\mathsf T}X$, $v=r^{\mathsf T}X$を基底に取れる。
+関係は$u^2,v^2,yz,zy$と、非零係数の$vy+\alpha yu$, $uz+\beta zv$となる。
+これらに現れる各単項式を個別に零とした商でも、$uyyvz$と$uyvzz$を自由に連結できる。
+従って指数増大に反し、この分岐は存在しない。
+
+\textbf{階数$(1,2)$の退化境界。}
+まず$A,E$はともに非零である。
+一方が零なら$yz,zy$の関係は単項式となる。
+双対Frobenius代数は多重次数$(\deg_U,\deg_y,\deg_z)$を持ち、最高次数は$(2,1,1)$である。
+この次数の自由語を$y$が$z$より先か後かで二分する。
+双対の二次関係は$U^2,Uy+yU,Uz+zU$内のものと、$yz$または$zy$の単項式なので、
+この二つの相対順序を混ぜない。従って最高次数商も二部分の直和になる。
+一方、非零の最高語をFrobeniusの巡回恒等式で回転すると、両方の相対順序に非零語を得る。
+中山は$U,y,z$上でそれぞれスカラーなので、この回転は語を非零スカラー倍で移す。
+これは最高次数が一次元であることに反する。
+よって$E=vA$、$v\ne0$と書ける。
+
+$A$の階数が1で平方なら、$U$だけの商は一平方零の自由代数となり指数増大する。
+平方でない階数1なら、基底を選び$A=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$とできる。
+$C=\left(\begin{smallmatrix}p&q\\r&t\end{smallmatrix}\right)$と置く。
+階数2の三次小行列式には$pt$, $qr$、非零定数倍を除いて
+$p(pt-qr-v)$, $t(pt-qr-v)$が含まれる。
+$v\ne0$より$p=t=0$, $qr=0$である。ここで$v$以外の因子を割っていない。
+$r=0$では$z=0$の商で$x_1x_2=x_2y=yx_1=0$となり、
+$x_1x_1yx_2$と$x_1yyx_2$を自由に連結できる。
+$q=0$では$y=0$の商で$x_1x_2=x_2z=zx_1=0$となり、同じ二語の$y$を$z$に替えればよい。
+従って全ての階数1境界は排除され、$A$は可逆である。
+
+\textbf{行列表示の回収と正則性。}
+可逆な$A^{\mathsf T}$を使って\eqref{eq:semisimple211block}の階数2条件を取ると
+\[
+C^{\mathsf T}A^{-\mathsf T}C=vA
+\]
+となる。従って$C$も可逆である。
+$Q=A$, $M=aA^{-\mathsf T}C$, $\kappa=a^2v$と置けば
+$M^{\mathsf T}QM=\kappa Q$を得る。
+四ブロックの行空間を取ると\eqref{eq:semisimple211presentation}を回収する。
+
+逆に、その表示のパラメータから$A=Q$, $C=a^{-1}Q^{\mathsf T}M$, $E=a^{-2}\kappa Q$で候補を作れる。
+$M^{\mathsf T}QM=\kappa Q$とその転置式から$M$は$K=Q^{-\mathsf T}Q$と可換であり、
+$K^{\mathsf T}QK=Q$である。よって$L=-aM^{-1}K$も二次関係を保つ可逆作用で、$ML=LM$である。
+下記の二生成関係の標準形はいずれも量子平面またはJordan平面なのでPBWである。
+$y,z$の作用はこの平面の可換な自己同型であり、$z$が$y$を$b\kappa y$へ送る作用も整合する。
+従って四つの二次重なりは解消し、代数は反復Ore拡大としてPBWかつKoszulになる。
+
+最高テンソルは巡回式から三つの関係空間の交わりに入り、中央flatteningの階数は6である。
+外側flatteningでは、$U$の二行は$C$の可逆性から階数2を持つ。
+$y,z$の行はそれぞれ$A,E$が非零なので非零であり、多重次数の違いから前の行とも互いとも独立である。
+従って外側の階数は両方4である。
+PBW/Frobenius判定からAS正則性と所定の中山行列を得る。
+標準形各族について、四重なり、三包含、小行列式も有限証明書で確認する。
+
+\textbf{行列同型問題の完全な解。}
+非退化な二次式の対称部分の階数で場合分けする。
+階数0では交代形$Q_1$、階数1では非零交代部分を含むので$Q_J$へ正規化できる。
+階数2では代数閉体上で対称二次式の二つの等方直線を基底に取り、$Q_q$の形にできる。
+非退化性から$q\ne0$、この場合の対称部分は非零なので$q\ne1$である。
+二つの等方直線の交換が$q\leftrightarrow q^{-1}$を与える。
+これで二生成関係の全標準形とその重複を得る。
+
+$q\ne\pm1$では$K=\operatorname{diag}(-q,-q^{-1})$が単純スペクトルなので、$G(Q_q)$は対角群である。
+従って$M$も対角で、共役では変わらない。基底交換だけが表に記した重複を与える。
+$q=1$では$G(Q_1)=\GL_2$であり、可逆二行二列行列のJordan標準形が表の三場合を与える。
+$q=-1$では対称式の二つの等方直線を保つ群、すなわち対角行列と反対角行列の群になる。
+対角$M$の重複は二固有値の交換だけであり、反対角$M$は対角共役により
+$\left(\begin{smallmatrix}0&1\\\delta&0\end{smallmatrix}\right)$へ一意に正規化できる。
+この二種類は$G(Q_{-1})$の異なる成分に属するので混ざらない。
+最後に$Q_J$では$K=\left(\begin{smallmatrix}-1&0\\-2&-1\end{smallmatrix}\right)$であり、
+その中心化群から$G(Q_J)=\{s\left(\begin{smallmatrix}1&0\\u&1\end{smallmatrix}\right)\}$を得る。
+この群は可換なので$M$の共役による追加同一視はない。
+
+固定スペクトルの同型は$U$上の任意の$P$と$y,z$の独立のスカラーに限られる。
+関係を比較すれば定理の行列同型条件が必要であり、その条件は関係空間の一致も与えるので十分である。
+各標準形の中心化群は二行二列行列で直接計算でき、表の自己同型群となる。
+反対角の場合の中心化群は、スカラー行列とその$M$倍の二成分で、
+$\sqrt\delta$を選べるため$(\Gm)\times C_2$である。
+
+順序を外す場合、二重固有値の空間$U$は保存され、残るのは$y,z$交換だけである。
+$L^{\mathsf T}QL=a^2\kappa^{-1}Q$なので、交換後の$zy$係数は
+$(a^{-2}b^{-1})(a^2\kappa^{-1})=(b\kappa)^{-1}$となり、表示が実際に一致する。
+これが必要十分な残りの同一視である。
+\end{proof}
+
+\begin{remark}
+前節と本節により、正確な共鳴集合$2011,1111,0211$を持つ層では、
+半単純・非半単純の両方の分類証明が揃う。
+さらに共鳴が生じる特殊値や、他の固有値重複型は含まない。
+新証明の別担当監査と新規性調査は未了である。
+\end{remark}

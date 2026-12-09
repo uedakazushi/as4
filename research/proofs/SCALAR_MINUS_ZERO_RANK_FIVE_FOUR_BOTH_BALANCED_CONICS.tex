@@ -1,0 +1,78 @@
+\subsection{釣り合う非共鳴四成分の全候補曲線}
+\label{subsec:minus-zero-rank-five-four-both-balanced-conics}
+\begin{proposition}\label{prop:minus-zero-rank-five-four-both-balanced-conics}
+命題\ref{prop:minus-zero-rank-five-four-both-balanced-resonant}の入力条件の下で
+$R\ne-1$, $\beta u^2\ne2$, $\gamma u^2\ne2k$ とする。
+順序を付けた各基底 $(R,k,q,t)$ における平坦化候補のスキームは、
+滑らかなアフィン二次曲線であり、基礎体の乗法群と同型である。
+以下は二つの線形射影の例外も含む復元式である。
+\end{proposition}
+\begin{proof}
+$S$ の九係数を
+$\left(\begin{smallmatrix}a&b&c&d\\ b&g&d&i\\ c&d&l&m\\ d&i&m&p\end{smallmatrix}\right)$
+と書く。元の係数は各文字の $t$ 倍である。次を置く。
+\[
+ h=k-1,\quad B=Kq-2,\quad C=(R^2+1)h,\quad
+ A=2R^2 k B-Ch,\quad J=2R^2kB+C,\quad J'=2R^2B-C.
+\]
+$K\eta-2k=-A/2$ より $AB\ne0$。行交換は
+$(k,q,\eta,t)\mapsto(1/k,kq,\eta/k,-t)$,
+$(J,J')\mapsto(J'/k,J/k)$ と作用する。
+正規化した九係数は同じ順序で $(kl,m,kc,d,p/k,i/k,ka,b,g/k)$ に移る。
+これは元の四次テンソルで四倍率 $(-1,-1,k,1)$ を掛ける変換である。
+
+\paragraph{$JJ'\ne0$ の場合}
+必要なら行交換して $kq\ne1$ とする。両方の順序でこの不等式が破れるなら
+$k=q=1$ だが、このとき $D=0$ である。
+$n=d-1/2$, $s=i-\eta/2$, $H=(R-1)^2/(4t^2)$ と置くと、自由座標の式は
+\[
+ A(n^2+H)-2Bs^2+8K(R^2+1)Hs/(R^2-1)=0 .
+\]
+残りは次のアフィン一次式で一意に決まる。
+\begin{align*}
+ p&=1/K+\{RAn-Ah(R^2-1)/(4K)-Cs\}/J,\\
+ g&=k^2/K+\{RAn+Ah(R^2-1)/(4K)+Cs\}/J',\\
+ l&=1/K+(2B/A)(p-1/K),\qquad
+ a=1/K+(2B/A)(g-k^2/K).
+\end{align*}
+$v=(1,k,1,1)^{\mathsf T}$, $w=(-1,1/R,-k,1/R)$ とし、行ベクトル
+$L=(wv)v^{\mathsf T}/K-((kq,\eta,q,\eta)-v^{\mathsf T})/(1-R)$ の成分を零から数える。
+すると $b=(g+i)/R-kd-L_1$, $m=((i+p)/R-d-L_3)/k$,
+$c=((b+d)/R-a-L_0)/k$ である。
+$n=0$ での $s$ の二次式の判別式は $-4JJ'/((R+1)^2t^2)\ne0$。
+二次部分の両係数も非零であり、射影閉包は滑らかで無限遠の二点は異なる。
+代数閉体上ではこの二点を除いた二次曲線は乗法群と同型である。
+
+\paragraph{$JJ'=0$ の場合}
+行交換して $J=0$ とする。このとき
+$q=(2-C/(2R^2k))/K$, $J'=-CK/k$ である。$C=0$ なら $B=0$ に反するため
+$h(R^2+1)J'\ne0$。また $t^2=-4R^2K^2/((R+1)^2h^2)$ である。
+\[
+ p_0=\frac{R^2k^2-1}{(R^2-1)K},\quad
+ m_0=-\frac{R^2k^2-2R^2k-R^2+k^2+2k-1}{2k(R^2-1)K},\quad
+ C_0=R^2h^2/4.
+\]
+$(p-p_0)^2-R^2k^2(m-m_0)^2=-C_0$ となるので
+$z=p-p_0-Rk(m-m_0)$ は乗法群の座標である。
+逆は $p=p_0+(z-C_0/z)/2$, $m=m_0-(z+C_0/z)/(2Rk)$ である。残りは
+\begin{align*}
+ l&=p_0/k^2+(p-p_0)/(R^2k^2),&
+ i&=k(R^2h+2)/(2K)-kz/K,\\
+ g&=k^2/K+2k^2z/K^2,& d&=1/2+z/(RK),\\
+ c&=(2R^2k-k+1)/(2R^2kK)-z/(R^2kK),&
+ b&=k/K-2kz/(RK^2),\\
+ a&=1/K+2z/(R^2K^2).
+\end{align*}
+
+\paragraph{原方程式との同値性}
+両表示で、二次式と七つの座標のグラフ式を前命題の四ブロックと比較する。
+付属検証では二つの自由座標を最後に置く辞書式順序を用いる。
+先頭単項式は七つの異なる変数と別の変数の二乗で互いに素である。
+各先頭係数が単元であることを確認し、この基底による全残差の剰余が零であることを検算する。
+逆向きには元の各残差の分子から八本のグラフ式の分子への多項式係数行列を
+\texttt{lift} で求め、積を元の環で照合する。行列の各係数の分母も因数ごとに検証する。
+第一表示で許す因子は $R,k,K,R\pm1,A,B,J,J',kq-1$ および $t^2$ の既約表示の分母の因子、
+第二表示では $R,k,K,h,R\pm1,R^2+1$ の因子のみである。
+従って両イデアルの一致は各表示の全許容点で特殊化でき、行交換で元の順序にも戻せる。
+この命題は候補曲線の決定であり、その上の AS 正則性は別の判定を要する。
+\end{proof}

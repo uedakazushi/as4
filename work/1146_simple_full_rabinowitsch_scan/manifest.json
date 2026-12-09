@@ -1,0 +1,135 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 9,
+  "completed": 9,
+  "reports": [
+    {
+      "model": "simple3_flag_full",
+      "case": "off2_sat_v7",
+      "source": "/workspace/as4/work/1146_simple_full_rabinowitsch_scan/simple3_flag_full_off2_sat_v7.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "1"
+      },
+      "script_sha256": "081178ba740dd2e5437571486375884ddd6c299f64dbd7286261af5b3addacad",
+      "status": "TIMEOUT",
+      "seconds": 30.05,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off2_v7plus",
+      "source": "/workspace/as4/work/1146_simple_full_rabinowitsch_scan/simple3_flag_full_off2_v7plus.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "1",
+        "7": "1"
+      },
+      "script_sha256": "6712f2cb4ca44933f6c8a6ef81d9c2162ec7e41ae484168c1392833ff5c0e0c1",
+      "status": "TIMEOUT",
+      "seconds": 30.05,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off2_sat_linear",
+      "source": "/workspace/as4/work/1146_simple_full_rabinowitsch_scan/simple3_flag_full_off2_sat_linear.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "1"
+      },
+      "script_sha256": "efe40c76226bd5914f122f2cbc390510728da441bfdfa8a96b87971c2027cf05",
+      "status": "TIMEOUT",
+      "seconds": 30.06,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off2_v7minus",
+      "source": "/workspace/as4/work/1146_simple_full_rabinowitsch_scan/simple3_flag_full_off2_v7minus.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "1",
+        "7": "-1"
+      },
+      "script_sha256": "6171ec098e7b34790ce83add505bc5118a4dd3b6b16af3e3684d0ec94f8d2c66",
+      "status": "TIMEOUT",
+      "seconds": 30.05,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off2_branch2",
+      "source": "/workspace/as4/work/1146_simple_full_rabinowitsch_scan/simple3_flag_full_off2_branch2.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "1",
+        "7": "-1",
+        "10": "-1/2"
+      },
+      "script_sha256": "13b37fb2df0793dd14b375fa050e4953fbd8c996602ac400ad6eae78114c6d4d",
+      "status": "TIMEOUT",
+      "seconds": 30.05,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off2_branch1",
+      "source": "/workspace/as4/work/1146_simple_full_rabinowitsch_scan/simple3_flag_full_off2_branch1.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "1",
+        "7": "1",
+        "10": "1/2"
+      },
+      "script_sha256": "11c3a0e7387d6f6b61a92fa84a84864b841f01d28fc19224d8ff6d78fe601af3",
+      "status": "TIMEOUT",
+      "seconds": 30.08,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off3_sat_v6",
+      "source": "/workspace/as4/work/1146_simple_full_rabinowitsch_scan/simple3_flag_full_off3_sat_v6.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "1"
+      },
+      "script_sha256": "0c5191b20741da1c4859a70a5f6d42d130589ddf923924cbf7136ada064f163c",
+      "status": "TIMEOUT",
+      "seconds": 30.04,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off2_branch3",
+      "source": "/workspace/as4/work/1146_simple_full_rabinowitsch_scan/simple3_flag_full_off2_branch3.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "1",
+        "7": "-1",
+        "10": "3/2"
+      },
+      "script_sha256": "6aefc8be233f441d9e55ae7c6326bc123cce8da7f9a8bf7351acb5d897b65b51",
+      "status": "TIMEOUT",
+      "seconds": 30.07,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off3_v6minus",
+      "source": "/workspace/as4/work/1146_simple_full_rabinowitsch_scan/simple3_flag_full_off3_v6minus.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "1",
+        "6": "-1"
+      },
+      "script_sha256": "c0eba293c0dde445be34c00090e3c3ceec7e8702c7aecc8d31082aece0b09fa4",
+      "status": "TIMEOUT",
+      "seconds": 30.04,
+      "returncode": 124
+    }
+  ]
+}

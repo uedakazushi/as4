@@ -1,0 +1,131 @@
+\section{選択源の階数と有限例外上の三一次式}
+\label{sec:first-I-source-rank-extension}
+本節で、前節までに残った有限例外上の必要一次式を延長する。
+係数域は引き続き$S_{21}^{-1}\mathbb Q[\kappa,\tau]$であり、
+元の$P$可逆・階数六チャートを用いる。AS十分性や候補の排除は主張しない。
+
+\begin{lemma}[階数一定な開集合への所属の延長]
+\label{lem:first-I-rank-extension}
+$R$を整域、$F$をその分数体とし、$M\in\operatorname{Mat}_{n,m}(R)$と
+$T\in\operatorname{Mat}_{n,e}(R)$が
+\[
+ \operatorname{rank}_F M=\operatorname{rank}_F(M\mid T)=d
+\]
+を満たすとする。$M$の$d$次小行列$B$について、$R[(\det B)^{-1}]$上では
+$M$の全列と$T$の全列が、$B$を含む$d$本の源列の線形結合となる。
+これは任意の可換代数への基底変更で保たれる。
+\end{lemma}
+
+\begin{proof}
+選んだ行列を先頭へ移し、$B$で消去する。
+残るSchur成分に$\det B$を掛けたものは、符号を除き$(M\mid T)$の
+$(d+1)$次小行列式である。仮定により分数体で零であり、$R$が整域なので$R$でも零。
+従ってSchur成分は局所化環で全て零である。
+消去の係数の分母は$\det B$の冪だけなので、最後の主張も従う。
+\end{proof}
+
+\paragraph{行列と四つの多項式関係。}
+親の828段消去後の固定行列を$C(s,q,u)$とする。
+これは選択304源、二標的、494行を持つ整数係数行列であり、
+\path{code/verify_first_I_parent_replay.py}で元の1665源から再生成できる。
+その\texttt{fresh\_selected304.bin}のSHA--256は
+\begin{center}\ttfamily\small
+71a40b443a7c72b920fcc21d500ed70e77484e29b5f6b412e01bb9c12f8d8b8f
+\end{center}
+である。源列$j$の全ての非零単項式$s^a q^b u^c$について
+\[
+ m_j=\max(a+b),\quad B_j=\min(a+3b),\quad
+ A_j=\min a,\quad \gamma_j=\min c
+\]
+と置き、次の列を定義する。
+\[
+ M_j=\frac{\kappa^{m_j}}{(\kappa+2)^{B_j}(2\kappa+1)^{A_j}\tau^{\gamma_j}}
+ C_j\left(\frac{(\kappa+2)(2\kappa+1)}{\kappa},
+           \frac{(\kappa+2)^3}{\kappa},\tau\right).
+ \tag{SR1}\label{eq:first-I-source-normalization}
+\]
+ここで$C_j(\cdots)$は行列$C$の第$j$列を表す。
+各単項式の像は
+\[
+ \kappa^{m_j-a-b}(\kappa+2)^{a+3b-B_j}
+ (2\kappa+1)^{a-A_j}\tau^{c-\gamma_j}
+\]
+なので、$M_j$の494成分は全て$\mathbb Z[\kappa,\tau]$に属する。
+列の変更係数は$S_{21}$域で単元である。
+
+親の固定300列集合を$I$とし、残る四列を順に
+\[
+ (e_0,e_1,e_2,e_3)=(1557,1401,1536,1404),\qquad
+ (c_0,c_1,c_2,c_3)=(23040,3840,3840,2880)
+\]
+とする。列番号は元1665源の零始まりのキーである。
+$D$を前節の固定分母の非自明因子とし、
+\[
+ H=\kappa(\kappa+2)(2\kappa+1)\tau(\tau-4)^2D
+\]
+と置く。添付の1200個の整数係数多項式$N_{ij}$について、
+\[
+ \boxed{\quad c_j H M_{e_j}=\sum_{i\in I}N_{ij}M_i
+       \quad(0\le j<4)\quad}
+ \tag{SR2}\label{eq:first-I-four-source-relations}
+\]
+が、494成分全ての整数多項式恒等式として成立する。
+全係数は\path{research_inputs/first_I_source_rank_relations.json.gz}に収録する。
+この式には元の$Q=0$やPfaffian条件を代入していない。
+
+\begin{theorem}[一般階数300と有限例外上の三一次式]
+\label{thm:first-I-source-rank-exception-extension}
+行列$M$の$\mathbb Q(\kappa,\tau)$上の階数は正確に300である。
+また、許容例外$E=V(D,D^\rho)\cap\operatorname{Spec}S_{21}^{-1}
+\overline{\mathbb Q}[\kappa,\tau]$の全点で、元の$P$可逆・階数六候補は
+\[
+ L_0=L_1=L_2=0
+\]
+を満たす。両中山符号と$r^3=\kappa,t^2=\tau$の全ての根を含む。
+従って、反射反変式$Z=3L_1+2yL_2$は$S_{21}$域の全閉係数で必要である。
+\end{theorem}
+
+\begin{proof}
+$H$は非零多項式なので、式\eqref{eq:first-I-four-source-relations}により
+分数体上で304源は$I$の300源の線形包に入る。よって階数は高々300である。
+一方、\path{certificates/first_I_exception_minor.json}で指定した300小行列式は、
+許容例外の2368次数体$K=\mathbb Q(\tau,\kappa)$で非零である。
+式\eqref{eq:first-I-source-normalization}の列因子は$K$の単元なので、
+同じ小行列式は$M$についても非零。従って一般階数は300である。
+
+親の両494行の整数所属恒等式から、二標的は一般係数で$I$の線形包に属する。
+従って二標的を付加した行列も一般階数300である。
+この段階では$D$を反転しているが、補題\ref{lem:first-I-rank-extension}は
+そのような一般係数での所属を、任意の非零300小行列式の開集合へ延長する。
+指定小行列式は$K$の単元なので、二標的は$K$上で実際に源の線形包へ入る。
+特に、前節の194行・六列のSchur残余は全て零である。
+四つの源残余だけを仮定で零にしたのではない。
+
+親の変数変更と828ピボットは$S_{21}$上で可逆である。
+二標的を元の式に戻すと、非零係数を除いて$PL_1,PL_2$である。
+従って$P$可逆の候補では$L_1=L_2=0$となる。
+有限例外の係数代数は被約な一つの数体$K$であるため、
+この所属は全ての標数零幾何学的埋め込みと標識付き被覆へ移る。
+有限体の一点で零だったことからの延長ではない。
+
+反射$\kappa\mapsto\kappa^{-1}$は$E$と元の候補条件を保ち、
+$L_2(y,x,t,J\mathbf v)=L_0(x,y,t,\mathbf v)/2$である。
+従って$L_0=0$も従う。$E$の外の$Z$必要性は
+定理\ref{thm:first-I-finite-linear-exceptions}で証明済みなので、最後の主張を得る。
+\end{proof}
+
+\paragraph{検証と残余。}
+四関係の発見には有限体の二変数補間と有理数復元を用いたが、証明の根拠は
+式\eqref{eq:first-I-four-source-relations}そのものの整数乗算である。
+\path{code/verify_first_I_source_rank.cpp}は固定の元不変式行列を読み、
+各列の四指数を再計算し、式\eqref{eq:first-I-source-normalization}を直接構成する。
+元の4247357項から規格化後7512555項を構成し、四式それぞれの全494行を検査した。
+親の300小行列に含まれない一行の源係数だけを改変した対照入力は、同じ関係式で拒否された。
+\path{certificates/first_I_source_rank.json}は入力ハッシュと完全再実行の記録を結び付ける。
+Python入口の\texttt{--run}が完全再実行であり、引数なしはその記録と全入力ハッシュの照合である。
+
+元$Q15$必要性、巡回核の被覆、元の反射の幾何学的輸送、AS対象上の$S_{21}$必要性は
+既存の依存として保持する。今回これらを全て再監査したとはしない。
+有限例外上の必要一次式の欠落は埋まったが、$D=0,D^\rho\ne0$での$L_2$必要性と
+反射側の$L_0$必要性は残る。$P=0$、$xy=0$、$t^2=4$、三重根、
+AS十分性、全被覆と全同型は本定理から結論しない。

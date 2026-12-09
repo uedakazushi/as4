@@ -1,0 +1,102 @@
+\section{$r=0$ の枝が消える閉値 $T^2-8T+25=0$ の完全分類}
+\label{sec:quarter-balanced-binary-ell-ramification-complete}
+$r^2$ のノルムが消える閉値では、形式的に構成したトップの主Pfaffianも消えることがある。
+その場合は、構成族だけでなくその枝の全ての持ち上げを排除する必要がある。
+\begin{theorem}
+$Q=b^2+c^2+tbc$、$T=t^2$、$T^2-8T+25=0$ とする。
+各固定 $t$ と各スカラー中山符号について、規格化した非退化巡回候補は六点であり、
+全て四次元AS正則かつHilbert級数 $(1-u)^{-4}$ である。
+全同型類は一つで、全次数付き自己同型群は $\mathbf G_m$ である。
+全同型不変量は
+\[
+ (T,Y)=(4+3i,15i),\qquad (4-3i,-15i)
+ \tag{QBGl1}
+\]
+である。各 $T$ における他方の $\eta$ は $r=0$ を強制し、
+その枝には主Pfaffian非零の候補が存在しない。
+\end{theorem}
+\begin{proof}
+$\sigma\in\{1,-1\}$ に対して
+\[
+ t=\frac{\sqrt2(3+\sigma i)}2,\quad T=4+3\sigma i,\quad
+ \eta_0=\frac{3\sqrt2(1+3\sigma i)}2,\quad
+ \delta=\frac{\sqrt6(1+\sigma i)}2
+ \tag{QBGl2}
+\]
+と置く。両方の $\sigma$ を直接検証し、$t$ の符号は全フレーム変換で覆う。
+$T-2$、$T-4$、$A$、$\Delta$ と $C_\mu=(T-1)(T^2-20T+28)$ は全て非零である。
+既証の必要 $B$ 二次式と $B$ 零境界排除により $D=1$ とでき、
+$\eta=\pm\eta_0$、所定の $\mu$ と $\lambda$ が必要となる。
+この閉値で
+\[
+ A=11-17T,\qquad K_0=1926(T-4),\qquad (T-4)K_0=-17334\ne0.
+ \tag{QBGl3}
+\]
+従って分母を払った元の必要 $\mathcal A$ 恒等式は、両方の枝で適用できる。
+
+\subsection*{$r=0$ の枝全体を主Pfaffianの所属で排除する}
+$\eta=-\eta_0$ では $S=0$、従って $r=0$ である。
+この枝については、数体 $K_b=\mathbf Q(i,\sqrt2)$ 上で
+残る八座標を未知数として元のPfaffianを再構成する。
+三本の必要 $\mathcal A$ 恒等式を乗数 (QBGl3) の下で直接検証し、
+全 $J$ 作用から $\mathcal D$ 線形式も得る。
+$P\ne0$ を仮定した候補は、従って二変数 $Z,W$ の形に限られる。
+
+元の全Pfaffianをこの二変数へ代入し、有限個の単項式倍を取る。
+得られる多項式の全単項式空間は十次元であり、
+\[
+ \Phi(Z^aW^b)=f^{(a-b)/3}
+ \tag{QBGl4}
+\]
+という非零な厳密汎関数を持つ。全ての使用単項式で $a-b$ は三の倍数であり、$f\ne0$ である。
+元の全Pfaffianの使用した倍は $\Phi$ で消え、
+良い有限体埋込みにおける固定小行列式は、標数零の数体での行列階数が少なくとも九であることを示す。
+$\Phi$ による上界九と合わせて、その行空間はちょうど $\ker\Phi$ である。
+
+ここでは、主Pfaffianを代入した多項式 $P_2$ も同じ単項式空間に属し、
+\[
+ \Phi(P_2)=0
+ \tag{QBGl5}
+\]
+を厳密に確認できる。
+従って $P_2$ は元の代入後のPfaffianの単項式倍の線形結合、すなわちそれらが生成するイデアルに属する。
+元のPfaffianが全て零なら $P_2=0$ となり、仮定 $P\ne0$ に反する。
+両方の $\sigma$ でこの全係数計算を再検証する。
+これは構成した一つの族の退化だけでなく、$r=0$ の枝の全ての持ち上げの排除である。
+
+\subsection*{残る六候補の網羅性と正則性}
+$\eta=\eta_0$ では
+\[
+ r^2=\frac{-99-168\sigma i}{845},\qquad
+ r=\frac{\sqrt{15}(4-7\sigma i)}{65}
+ \tag{QBGl6}
+\]
+と選べる。この場合は $K=\mathbf Q(i,\sqrt2,\sqrt3,\sqrt5)$ を用いる。
+必要 $\mathcal A$ 恒等式、全 $J$ 作用、二変数への元の全Pfaffianの代入を直接再検証する。
+同じ十次元単項式空間で行階数九を得るが、今度は $\Phi(P_2)\ne0$ である。
+従って主Pfaffian非零の候補は $ZW=1$、$Z^3=f\ne0$ で尽くされる。
+二つの $r$ と三つの $Z$、計六点である。
+
+元の有限点表をこの数体へ特殊化し、補助二次代数の中で
+四つの消滅関係と点行列の階数三、収縮階数 $(1,4,6,4,1)$ を検証する。
+全十一行のイデアルと全colon写像を再構成し、
+各 $\sigma$ で百九十七個の非零ピボットノルムを確認する。
+これにより実際の閉点のapolar代数がKoszulとなる。
+$K[Z]/(Z^3-f)$ の中で元の十二座標も構成し、
+元の十五境界Pfaffianの消滅、主Pfaffianによる乗法の非零行列式、
+$\widetilde W=Z^2G(1/Z)^{\otimes4}W(v)$ の全二百五十六係数を検証する。
+従って各 $Z$ の根の実代数に旗が対応し、
+補題\ref{lem:scalar-cyclic-apolar-koszul-recognition}から全六点がAS正則となる。
+
+固定した非零 $t$ の全正規化群をスカラーで割った $S_3$ は、
+$r\ne0$、$Z\ne0$ の六点に自由かつ推移的に作用する。
+従って全同型類は一つであり、四次トップ直線の復元から全次数付き自己同型群は $\mathbf G_m$ となる。
+$t\eta_0=15\sigma i$ を計算すれば (QBGl1) を得る。
+通常の同型の存在には既述のBell--Zhangを用い、自己同型群は次数付き群に限る。
+\end{proof}
+
+再現コードは \texttt{code/} 内の\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_ell\_ramification\_complete.py}}、\par\noindent
+全 $r=0$ 枝の排除は同じディレクトリの
+\texttt{scalar\_quarter\_binary\_L0\_empty\_branch.py} に収録する。
+他の閉例外値と一般補正、全体の網羅性および独立監査は未完了である。

@@ -1,0 +1,26 @@
+{
+  "x": "(s**4 + 2*s**2*y**2 + y**4 + 4*y)/(4*s*y)",
+  "y": "y",
+  "p": "-(s**2 - 2*s*y + 3*y**2)/(2*s*y)",
+  "q": "(s**2 + y**2)/(2*s)",
+  "u": [
+    "(s**2 + 3*y**2)*(s**4 + 2*s**2*y**2 + y**4 + 4*y)/(8*s**2*y**3)",
+    "-(-s**2 + 2*s*y + y**2)/(2*s*y)",
+    "-1/s",
+    "1/(s*y)",
+    "-(s**2 - 2*s*y + 3*y**2)/(4*s*y)",
+    "-(-s**5 + s**4*y - 2*s**3*y**2 + 2*s**2*y**3 - s*y**4 - 8*s*y + y**5 + 4*y**2)/(4*s**2*y)",
+    "(s**2 + y**2)**2/(4*s*y)",
+    "-(-s**2 - 2*s*y + y**2)/(2*s)",
+    "-(s**2 - 2*s*y + 3*y**2)/(2*s*y)",
+    "(s**2 + y**2)/(2*s)",
+    "1",
+    "0"
+  ],
+  "P": "-(-s + y)**4*(s + y)/(2*s**3*y**2)",
+  "uniform_kernel_dependency": "certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json",
+  "uniform_kernel_dependency_sha256": "e50c4caf45eda362da8394dee8eec81a8885cba622cb2499807ec62ce27c1f7c",
+  "scope": "Constructed original two-parameter rational weak surface, all allowed closed parameters excluded by A6>=88; no completeness of the original candidate charts or global AS4 classification.",
+  "candidate_open": "s*y*(s^2-y^2) != 0",
+  "canonical_open": "eta*v*(v^2-1) != 0"
+}

@@ -1,0 +1,35 @@
+\subsection{両対合非零の四成分で混合比が負一となる場合の排除}
+\label{subsec:minus-zero-rank-five-four-both-negative}
+\begin{proposition}\label{prop:minus-zero-rank-five-four-both-negative}
+半単純補面の階数二混合支持で、四成分 $f,k,o,r$ が全て非零、自己対合と交差対合が
+$ut\ne0$ とする。$(f,k,o,r)=(1,-1,1,1)$ の平坦化候補は、どの固有値比にも存在しない。
+\end{proposition}
+\begin{proof}
+不変等方旗の第二条件 $t(R+1)(k-1)(k+1-tu)=0$ から $R=-1$ であり、
+第一条件は $F=\beta\gamma u^2+4\beta-4\gamma-4-t^2=0$ となる。
+既出の漸化式のモーメント $M_3=x_0^{\mathsf T}Ex_4-x_3^{\mathsf T}Ex_1$ は
+\[
+ M_3=2(\gamma-\beta)^2
+ -\frac{F}{8u^2}\left[(\beta\gamma u^2-t^2-u^2)^2+4u^2\right].
+\]
+これは $x_0=e_5$, $Ex_1=(h^{\mathsf T},s)^{\mathsf T}$,
+$Ex_{j+2}=E^{\mathsf T}x_j+Cx_{j+1}$ から展開して得られる。
+等方性より $M_3=0$ なので $\gamma=\beta$、従って $(\beta u)^2-t^2=4$。
+$\xi=(\beta u+t)/2$ と置くと $\xi\ne0$, $\beta u=\xi+\xi^{-1}$,
+$t=\xi-\xi^{-1}$ であり、$t\ne0$ より $\xi^2\ne1$ である。
+
+残差 $Z=(A_0-C)E^{-1}A_0-E^{\mathsf T}$ の添字を零から数える。
+$j=2,3$ に対して $(n_2,h_2)=(c+d,l-m)$, $(n_3,h_3)=(d+i,m-p)$ と書くと
+\[
+ \xi Z_{4j}=-\xi n_j+\xi h_j+1,\qquad
+ u\xi Z_{j4}/2=-n_j+\xi^2h_j+\xi .
+\]
+両式が零なら $n_j=h_j+\xi^{-1}$,
+$(\xi^2-1)(h_j+\xi^{-1})=0$ である。
+従って $c=i=-d$, $l=m-\xi^{-1}$, $p=m+\xi^{-1}$。
+これを二つの対角残差へ戻すと
+\[
+ u\xi(Z_{33}-Z_{22})=2u(\xi-\xi^{-1})=2ut\ne0 .
+\]
+残差の全成分が零にはならず、元の階数条件に矛盾する。
+\end{proof}

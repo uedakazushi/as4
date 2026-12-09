@@ -1,0 +1,18 @@
+{
+  "status": "PASS_ANTI_INVARIANT_TARGET_COMBINATION_PREVIEW_INDEPENDENT_SYMPY_BOTH_ZERO_AND_NONZERO_AND_FRESH_INPUT_HASH_REJECTION",
+  "cases": [
+    {
+      "case": "nonzero",
+      "all_actual_full_input_and_output_checked": true,
+      "zero_as_expected": false
+    },
+    {
+      "case": "zero",
+      "all_actual_full_input_and_output_checked": true,
+      "zero_as_expected": true
+    }
+  ],
+  "all_sympy_target_word_identities": 4,
+  "mathematical_module_operation_applied": false,
+  "original_membership_claim": false
+}

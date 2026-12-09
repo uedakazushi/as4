@@ -1,0 +1,78 @@
+{
+  "status": "PASS_LITERAL_EIGHT_SOURCE_SPLIT_AND_FULL_RAW_BYTE_REASSEMBLY",
+  "input": "work/7330_actual_eight_full_source_frame.bin.gz",
+  "input_compressed_sha256": "9a83cb18c0429785aad020a297332293192edc0a2803d777141d517bb2840b76",
+  "input_compressed_bytes": 29408523,
+  "input_raw_sha256": "9cacfb1292c717a47170ebaf052807df2714f47137469976f2d32c66ff3c0dea",
+  "input_raw_bytes": 57785641,
+  "sources": [
+    {
+      "source": 55,
+      "rows": 280,
+      "cache": "work/7372_exact_anchor_source_55.bin.gz",
+      "compressed_bytes": 4609962,
+      "compressed_sha256": "23718bc08998eb2834c883edc39a28067e9626c4d09e00b97ede4e7d5792fa4b",
+      "raw_sha256": "a184ee9a614f0d134e453a87860eaee48e404a47a12c07a526ba2db8cddf2a6c"
+    },
+    {
+      "source": 211,
+      "rows": 171,
+      "cache": "work/7372_exact_anchor_source_211.bin.gz",
+      "compressed_bytes": 34977,
+      "compressed_sha256": "f7bffc1f8ee83d99fffe1fa16b9992c17dec25bed13abbdb328b7aad0821fc1f",
+      "raw_sha256": "ef4bb6ee09f6c7dd388b16d6d75ddb79a14bb31032fb6a46ae4099905966bcc4"
+    },
+    {
+      "source": 216,
+      "rows": 171,
+      "cache": "work/7372_exact_anchor_source_216.bin.gz",
+      "compressed_bytes": 34990,
+      "compressed_sha256": "ea1edb78f16b26dfbed737821755c44f9f9222add3096c57bb9e9d4e98c2d8a1",
+      "raw_sha256": "9505e119247aa20ef854672f20803bd88e47febee7e7cad19e1432bca290eda9"
+    },
+    {
+      "source": 223,
+      "rows": 280,
+      "cache": "work/7372_exact_anchor_source_223.bin.gz",
+      "compressed_bytes": 4084751,
+      "compressed_sha256": "4e6200d3484a72152c59f98cc61d7765f407defda642f390d1e61276c3c106b0",
+      "raw_sha256": "c621db451c1d2a4970852a9af027559be28859a48835a773c3fd8a234d1d8a30"
+    },
+    {
+      "source": 232,
+      "rows": 280,
+      "cache": "work/7372_exact_anchor_source_232.bin.gz",
+      "compressed_bytes": 5872347,
+      "compressed_sha256": "c3c3858d76b520cd97f1fc737c4dc35fcaf003a3067b0820865c16861787c6b3",
+      "raw_sha256": "ef00a406b8722cc400c1566dbbf6443de362bae6ccbee7ec1f7818f4e496d8f2"
+    },
+    {
+      "source": 236,
+      "rows": 280,
+      "cache": "work/7372_exact_anchor_source_236.bin.gz",
+      "compressed_bytes": 4286798,
+      "compressed_sha256": "0f09ca2570b995a37e6800cf66157bea6ae421f69f9d6f73a872f7e02c5421d1",
+      "raw_sha256": "b1ce496ec36e4054c6bbeece8623084ddd4edf83c22e946e16a3b469f586ac3e"
+    },
+    {
+      "source": 243,
+      "rows": 280,
+      "cache": "work/7372_exact_anchor_source_243.bin.gz",
+      "compressed_bytes": 4186707,
+      "compressed_sha256": "f12ce66e63dad2faa0c4c0577b270b25e935a1174ce174e1ff0e45d84c26e224",
+      "raw_sha256": "93dcc41bed38dc3dcc98fa1de0cc90e1f3ceb43c235cce3882025b08f0e60bbb"
+    },
+    {
+      "source": 256,
+      "rows": 280,
+      "cache": "work/7372_exact_anchor_source_256.bin.gz",
+      "compressed_bytes": 4650122,
+      "compressed_sha256": "e5c0a930d9805cf57a111060501247003356d8e264f9d536c11861ee44fa826f",
+      "raw_sha256": "b6795dc054796db3f4fb6e047ba65cb92efcf0a590ec5820ba442c3d48c35627"
+    }
+  ],
+  "reassembly_recipe": "Concatenate each decompressed single-source snapshot after its 16-byte header in listed source order; prepend original <4I header (0x41533456,15,8,0). Full RAW bytes and SHA agree exactly with original 7330 eight-anchor frame. Source and polynomial bytes are copied literally, not transformed.",
+  "parent_binding": "work/7330_actual_eight_full_source_frame.json",
+  "seconds": 7.048788956017233,
+  "scope": "Reproducibility source kit for exact coefficient constraints; no new row identity or classification claim."
+}

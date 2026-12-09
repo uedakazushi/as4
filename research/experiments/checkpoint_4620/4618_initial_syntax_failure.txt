@@ -1,0 +1,4 @@
+  File "/workspace/as4/work/4618_closed_point_multiplicities.py", line 6
+    d=json.loads(gzip.decompress(Path('work/4617_closed_n'+value.replace('/','_')+'/finite_algebra_literal.json.gz').read_bytes()));M=[fmpq_mat([[fmpq(c)for c in row]for row in mat])for mat in d['multiplication_matrices']];E=fmpq_mat([[fmpq(c)for c in row]for row in d['Punit_idempotent']]);_,length=E.rref();expected=8 if value in ['5/3','7']else12;found=False
+                                                                                                                                                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression

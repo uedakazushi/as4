@@ -1,0 +1,24 @@
+{
+  "status": "VERIFIED_ONE_DEGREE3_UNIT_ROW_PROJECTION_PRIMARY269_ADOPTED_AFTER_FULL_PARENT_RAW_GZIP_BYTE_INVERSE",
+  "time_utc": "2026-11-06T05:20:03.435958+00:00",
+  "primary": "work/7403_actual_one_degree3_unit_row_projection_factorized.bin.gz",
+  "primary_physical_path": "/tmp/as4-research/7403_actual_one_degree3_unit_row_projection_factorized.bin.gz",
+  "primary_raw_sha256": "f6044de3ee5ceba969d7d422d76c0b43c4290540580dfd4340e1879ade3f1503",
+  "primary_compressed_sha256": "69abc0980b1fbd3cf968d09364919a4a4da50b406c586c00ef4e1dbae355e932",
+  "sources": 634,
+  "rows": 269,
+  "target_rows": [
+    269,
+    269,
+    269
+  ],
+  "gzip_level": 1,
+  "all_targets_nonzero": true,
+  "removed_link": "work/7384_actual_seven_unit_row_projection_factorized.bin.gz",
+  "removed_physical_cache": "/tmp/as4-research/7384_actual_seven_unit_row_projection_factorized.bin.gz",
+  "bytes_reclaimed": 3179846261,
+  "full_inverse_binding": "work/7409_full_actual_one_degree3_unit_projection_inverse_binding.json",
+  "regeneration": "7382_strict_inverse_unit_row_projection(current269,7395literal,FIFO,report,currentRAW) restores7384parent270entirely asgzip1; then same7382strictinverse with7381literal restores7327parent277. Existing7212inverse7324literal then restores7314parent280 and the older full-byte chain continues. All literal operators retained.",
+  "formal_AS_claims_unchanged": 788,
+  "full_classification": "OPEN"
+}

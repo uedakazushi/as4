@@ -1,0 +1,68 @@
+{
+  "status": "PASS_NATIVE_OLD_NEW_GCD_CLOSED_CONSTRUCTION_LINEAR_COVER_ON_KPLUSONE_CURVE",
+  "records": [
+    {
+      "target_key": 1666,
+      "old_specialized_denominator_degree": 122,
+      "new_normalized_denominator_degree": 82,
+      "common_factor_removed_from_new": "1",
+      "closed_cover_gcd": "2*k^6 + 3*k^5 + k^4 - 2*k^2 - 3*k - 1",
+      "closed_cover_factors": [
+        [
+          "k - 1",
+          1
+        ],
+        [
+          "2*k + 1",
+          1
+        ],
+        [
+          "k^2 + 1",
+          1
+        ],
+        [
+          "k + 1",
+          2
+        ]
+      ],
+      "old_new_cofactor_gcd_constant": true,
+      "normalized_witness": "work/6101_kplusone_target0_normalized_witness.json.gz"
+    },
+    {
+      "target_key": 1667,
+      "old_specialized_denominator_degree": 118,
+      "new_normalized_denominator_degree": 80,
+      "common_factor_removed_from_new": "1",
+      "closed_cover_gcd": "2*k^4 - k^3 - k^2",
+      "closed_cover_factors": [
+        [
+          "k - 1",
+          1
+        ],
+        [
+          "2*k + 1",
+          1
+        ],
+        [
+          "k",
+          2
+        ]
+      ],
+      "old_new_cofactor_gcd_constant": true,
+      "normalized_witness": "work/6101_kplusone_target1_normalized_witness.json.gz"
+    }
+  ],
+  "L0_reflected_L1_gcd_reciprocal": "k^6 + 3*k^5 + 2*k^4 - k^2 - 3*k - 2",
+  "all_three_L_cover_unit_radical": "2*k^7 + 5*k^6 + 2*k^5 - 2*k^3 - 5*k^2 - 2*k",
+  "all_three_L_cover_unit_factors": [
+    "k + 2",
+    "k^2 + 1",
+    "k",
+    "k - 1",
+    "2*k + 1",
+    "k + 1"
+  ],
+  "proof": "Nativeboth494identitiesnewbasis293normalizedbyEXACTcommonfactordivision. Parent767integeridentitiesspecializeoldDnonzero. Foranyclosed\u03bawithgcd(oldD,newD)nonzeroatleastoneoriginalP*LidentityhasunitD; prefix828Laurentpivotsalso require\u03ba(\u03ba+1)(\u03ba+2)(2\u03ba+1)unit. L0viaoriginalreflection\u03ba->1/\u03ba. NoGFupperrankinference. Sourcebinding/negativecontrol6100 requiredbeforeformalpromotion.",
+  "scope": "Closed\u03ba ondisplayedunitopen, constructionLnecessityonly; notclosedASexclusion/fullAS4. Freshsourcepermanentwrapper/TeX/PDFstillpending.",
+  "seconds": 2.2362540629983414
+}

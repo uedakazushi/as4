@@ -1,0 +1,177 @@
+\clearpage
+\section{全支持平面で四次元となる残余の乗法行列}
+\label{sec:scalar-quarter-two-point-all-plane-four-structure}
+\begin{theorem}\label{thm:scalar-quarter-two-point-all-plane-four-structure}
+$U\subset\operatorname{Sym}^2V$ は五次元、$\dim V=4$ とし、その基点が有限で被約支持が正確に二点であるとする。
+二点を結ぶ直線の方程式空間を $S\subset V$ とする。
+全ての $0\ne\ell\in S$ に対して $\dim(U\cap\ell V)=1$ である場合、次の表示が存在する。
+
+$V$ の基底 $e_0,e_1,e_2,e_3$ と五係数 $r_0,\ldots,r_4$ を取り、
+\[
+ a=r_0e_0+r_1e_1+r_2e_2+r_3e_3,\qquad
+ d=r_1e_0+r_2e_1+r_3e_2+r_4e_3
+ \tag{Q2RF1}
+\]
+が一次独立で $S=\langle a,d\rangle$ となる。
+三次元空間 $Q$ の基底を選び、
+\[
+ M_a=\begin{pmatrix}1&0&0&0\\0&1&0&0\\0&0&1&0\end{pmatrix},\qquad
+ M_d=\begin{pmatrix}0&1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix}
+ \tag{Q2RF2}
+\]
+によって $\mu:SV\to Q$ を $av\mapsto M_av,dv\mapsto M_dv$ と定めると、
+\[
+ U_0=\ker\mu=U\cap SV,\qquad U=U_0+\Bbbk q.
+ \tag{Q2RF3}
+\]
+$q$ の $\operatorname{Sym}^2(V/S)$ への像は非退化二次式である。
+
+逆に、(Q2RF1) の二元が独立となる任意の五係数と、直線上で非退化な任意の $q$ から、
+ちょうどこの幾何学的条件を満たす $U$ が得られる。
+これは重複を許す全表示であり、AS 正則性や同型の必要十分条件を述べたものではない。
+\end{theorem}
+\begin{proof}[全平面条件から三次の核へ]
+直線上で二支持点に消える二次式の空間は一次元である。
+$U\subset SV$ なら直線全体が基点となって矛盾するので、制限像は正確に一次元であり、$U_0=U\cap SV$ は四次元である。
+$\mathbb P(S)$ 上で各 $[\ell]$ における制限写像を考える。
+$V=S\oplus T$ と補空間を選べば
+\[
+ SV/\ell V\simeq\operatorname{Sym}^2(S/\Bbbk\ell)
+ \oplus(S/\Bbbk\ell)\otimes T.
+\]
+従って全平面条件はベクトル束の全射と完全列
+\[
+ 0\longrightarrow\mathcal O(-4)\longrightarrow
+ U_0\otimes\mathcal O\longrightarrow
+ \mathcal O(2)\oplus\mathcal O(1)^{\oplus2}\longrightarrow0
+ \tag{Q2RF4}
+\]
+を与える。核は階数一であり、次数は行列式から $-4$ である。
+乗法写像 $\ell V\to SV/U_0$ の核を $\ell$ で割ると、
+\[
+ V\otimes\mathcal O\longrightarrow(SV/U_0)\otimes\mathcal O(1)
+ \tag{Q2RF5}
+\]
+の核は $\mathcal O(-3)$ となる。
+よってこの行列束の核は、共通零点を持たない三次の $V$ 値斉次多項式で生成される。
+
+その四つの係数は $V$ を張る。
+実際、係数が $r<4$ 次元の部分空間 $V'$ に入るなら、(Q2RF5) の $V'$ への制限は一般点で階数 $r-1$ となる。
+独立な $r-1$ 行の余因子から、次数 $r-1\le2$ の非零核ベクトルを得る。
+他の行も有理関数体上で同じ行空間に入るため、これは全行の核に属する。
+しかし $\mathcal O(-3)$ は次数二以下の非零多項式核ベクトルを持たず、矛盾する。
+
+従って基底を取り直して、$\ell=sa+td$ に対する核を
+\[
+ -t^3e_0+st^2e_1-s^2te_2+s^3e_3
+ \tag{Q2RF6}
+\]
+とできる。$(sa+td)$ を掛けて係数比較すると
+\[
+ M_de_0=M_ae_3=0,\quad
+ M_ae_0=M_de_1,\quad M_ae_1=M_de_2,\quad M_ae_2=M_de_3.
+\]
+後の三元は $M_a$ の像を張り、階数が三なので独立である。
+これを $Q$ の基底とすれば (Q2RF2) となる。
+可換積 $ad=da$ より $M_ad=M_da$ であり、座標比較が正確に (Q2RF1) を与える。
+\end{proof}
+\begin{proof}[表示の十分性と基点の位置]
+(Q2RF1) は $M_ad=M_da$ を満たすので、$aV\cap dV=\Bbbk ad$ 上で両定義が一致し、
+$\mu$ は矛盾なく定まる。$M_a$ は全射だから $\dim\ker\mu=7-3=4$ である。
+$sM_a+tM_d$ の四つの最大小行列式は
+\[
+ s^3,\quad s^2t,\quad st^2,\quad t^3
+ \tag{Q2RF7}
+\]
+であり、全ての $[s:t]$ で階数は三である。
+従って $\dim(U_0\cap\ell V)=1$ である。
+
+$U_0$ の被約基点は正確に直線 $Z(S)$ である。
+包含 $Z(S)\subset Z(U_0)$ は明らかである。
+逆に $p\in Z(U_0)$ を $V$ 上の非零評価汎関数とみなす。
+二次評価は $SV/U_0=Q$ を経由するので、ある $\rho\in Q^*$ について
+\[
+ M_a^{\mathsf T}\rho=a(p)p,\qquad
+ M_d^{\mathsf T}\rho=d(p)p.
+ \tag{Q2RF8}
+\]
+$(a(p),d(p))\ne(0,0)$ なら、(Q2RF7) より
+$d(p)M_a^{\mathsf T}-a(p)M_d^{\mathsf T}$ は単射である。
+従って $\rho=0$、さらに $p=0$ となって矛盾する。
+これで被約基点が直線に限られる。
+$q$ の直線への制限が非退化であることは、零点が異なる二点となることと同値である。
+また $q\notin SV$ なので $U\cap\ell V=U_0\cap\ell V$ であり、全平面条件を保つ。
+必要性も、直線上の二点が既に全支持であることから従う。
+\end{proof}
+
+\begin{lemma}\label{lem:scalar-quarter-all-plane-four-two-syzygies}
+前定理の表示について $VU_0=(S)_3$ であり、$U_0$ の一次シジジーは零である。
+$U$ の一次シジジー空間は正確に二次元である。
+\end{lemma}
+\begin{proof}
+$B=\operatorname{Sym}(V)/(U_0)$ で計算する。(Q2RF2) より
+$de_0=ae_3=0$ および $Q_j=ae_j=de_{j+1}$ ($j=0,1,2$) である。
+従って全 $j$ で $Q_je_0=Q_je_3=0$ となる。
+残る積も
+\[
+ \begin{aligned}
+ Q_0e_1&=Q_1e_0=0,& Q_0e_2&=Q_2e_0=0,\\
+ Q_1e_1&=Q_0e_2=0,& Q_2e_1&=Q_0e_3=0,\\
+ Q_1e_2&=Q_2e_1=0,& Q_2e_2&=Q_1e_3=0.
+ \end{aligned}
+\]
+である。よって $(S)_3$ の全元が $VU_0$ に入る。
+$(S)_3$ の次元は $20-4=16=\dim(V\otimes U_0)$ なので、乗法写像は同型であり、一次シジジーはない。
+$U=U_0+\Bbbk q$ の一次シジジーで $q$ の係数を $h$ とする。
+直線上へ制限すると $\bar h\bar q=0$ であり、$\bar q\ne0$ なので $h\in S$ である。
+逆に各 $h\in S$ に対し $hq\in(S)_3=VU_0$ は一意に表示される。
+従って一次シジジー空間は $S$ と同型で、次元二である。
+\end{proof}
+
+\begin{proposition}\label{prop:scalar-quarter-all-plane-four-contraction-two}
+前定理の $U$ が対象の対称射影であるとする。
+一般収縮定理の支持空間 $W$ は必ず二次元である。
+このとき $W=S$、$\operatorname{im}(w_{SS})=U_0$ であり、唯一の実交換子関係は $ad-da$ の非零倍数である。
+\end{proposition}
+\begin{proof}
+前補題と一般収縮定理より $2\le\dim W\le\dim\operatorname{Syz}_1(U)=2$ である。
+対称ブロックの階数は四なので、四次元空間 $P=\operatorname{im}(w_{SS})$ は $WV$ に含まれる。
+$U=P+\Bbbk q$ と書く。
+直線 $Z(W)$ 上で $q$ は恒等的に零ではない。そうなら基点が有限でなくなるためである。
+従って直線上の二次式の零点は少なくとも一つの支持点を与える。
+他方の支持点がこの直線の外にあると仮定する。
+この点と直線を含む平面を $\ell=0$ とすれば $\ell\in W$ であり、$W=\langle\ell,w\rangle$ と書ける。
+平面への $P$ の制限は $w(V/\Bbbk\ell)$ に入る。
+外の点では $w\ne0$ なので、その一次因子は全て当該点で消える二次元空間に入る。
+よって制限の次元は二以下、$\dim(P\cap\ell V)\ge2$ となり、全平面条件に反する。
+ゆえに両支持点は $Z(W)$ 上にあり、$W=S$ である。
+$P\subset U\cap SV$ と双方の次元四から $P=U_0$ を得る。
+対称ブロックの根基に対応する非零交換子は $\bigwedge^2W$ に属するので、$ad-da$ の非零倍数となる。
+\end{proof}
+
+\begin{proposition}\label{ex:scalar-quarter-all-plane-four-chain}
+幾何学だけでこの残余を排除することはできない。
+\[
+ U=\langle bc,ab,ac+bd,cd+a^2,d^2\rangle
+ \tag{Q2RF9}
+\]
+の基点は $b,c$ の二単純点であり、全ての支持平面で交差次元は一となる。
+実際、$a+zd$ の場合の交差は
+\[
+ \Bbbk\bigl(ab+z(ac+bd)+z^2(cd+a^2)-z^4d^2\bigr)
+ =\Bbbk(a+zd)(b+zc+z^2a-z^3d),
+ \tag{Q2RF10}
+\]
+$d$ の場合は $\Bbbk d^2$ である。
+一次シジジー空間は二次元で、表示した五元に対する基底は
+$(a,-c,0,0,0)$ と $(d,a,0,-b,0)$ である。
+ただしこれは AS 正則な反例ではない。
+全巡回制約の完全核は三次元で、核小行列式 $2$、制約小行列式 $32$ を持ち、
+六つの必要な非退化三次式 $H_j$ が恒等的に零となるため全排除される。
+\end{proposition}
+
+検証器は行列束の小行列式、連続する二行の可換性、具体例の全平面・局所環・シジジー・完全巡回核を確認する。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_}\\
+\texttt{all\_plane\_four\_structure.py}。\par
+ベクトル束と次数の議論は上記の数学的証明によるもので、証明支援系による形式化ではない。
+この全表示内の正則性、座標変換の重複、独立監査、新規性と全体分類は未完了である。

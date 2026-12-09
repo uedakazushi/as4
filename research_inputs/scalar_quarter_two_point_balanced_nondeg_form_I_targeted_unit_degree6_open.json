@@ -1,0 +1,111 @@
+{
+  "scope": "Constructed axis family on explicit invariant degree6 open; targeted unit-minor finite Koszul filtration covers all roots of the prior quintic and cubic factors. Same complete closed isomorphism/Aut classification; no ambient exhaustion.",
+  "parameter_relation": "x=h^-1-h^2; h^3+x*h-1=0",
+  "tower_squares": [
+    "h^3*(h^3-6)",
+    "f²=-(coefficient of f^0 in q2)/(coefficient of f^2 in q2)",
+    "Dpsi=bpsi²-4cpsi"
+  ],
+  "s_coordinate": "(-(6h^6+11h^3+3)+(2h^3+1)*k)/(8h^9+36h^6+36h^3+9)",
+  "square_zero_points": [
+    "beta+i*gamma",
+    "beta-i*gamma"
+  ],
+  "finite_ideal_count": 11,
+  "pivot_norm_count": 197,
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "family_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_THREE_PARAMETER_AS_FAMILY.tex",
+  "family_proof_sha256": "1fe95d41ff497c2fddfd17346edec6e03e67f3423e419bc8984f70daf834b677",
+  "seed_filtration_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json",
+  "seed_filtration_input_sha256": "a38fcdc4edb161b9683bcc63119ed7b5d4d0822134f6debe3ff6d41968ed2b18",
+  "filtration_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_BINARY_ZERO_COMPLETE.tex",
+  "filtration_proof_sha256": "846ab6aca9b019ed79fcefed4ede67ca2c6ff093772199fba04163df006348e6",
+  "expected_exclusion_factor_count": 18,
+  "expected_squarefree_x_exclusion_degree": 294,
+  "pivot_priority": "lex",
+  "sample_h": 1,
+  "expected_alternative_x_factor_count": 20,
+  "expected_alternative_x_exclusion_degree": 444,
+  "expected_invariant_exclusion_degree": 14,
+  "expected_remaining_q_factors": [
+    [
+      704969,
+      224784,
+      21744,
+      576
+    ],
+    [
+      27,
+      2
+    ],
+    [
+      125,
+      16
+    ],
+    [
+      27,
+      4
+    ],
+    [
+      158340421,
+      -379481728,
+      212509664,
+      58436864,
+      5637376,
+      102400
+    ],
+    [
+      158340421,
+      75781696,
+      12072000,
+      640000
+    ]
+  ],
+  "prior_classification_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_CUBE6_CLOSED_FIVE_AS_CLASSES.tex",
+  "prior_classification_proof_sha256": "a8d450931c909c4b09874c147b30577ae8372357ccbd0fdabd078745e032c034",
+  "prior_classification_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_cube6_closed_five_AS_classes_certificate.json",
+  "prior_classification_certificate_sha256": "f2e23c6cba9b716fc2209485d8f366b130d6702298aa1b84c2c7c059790480f4",
+  "target_q_factors": [
+    [
+      158340421,
+      -379481728,
+      212509664,
+      58436864,
+      5637376,
+      102400
+    ],
+    [
+      158340421,
+      75781696,
+      12072000,
+      640000
+    ]
+  ],
+  "expected_final_q_factors": [
+    [
+      704969,
+      224784,
+      21744,
+      576
+    ],
+    [
+      27,
+      2
+    ],
+    [
+      125,
+      16
+    ],
+    [
+      27,
+      4
+    ]
+  ],
+  "expected_target_h_degree": 72,
+  "expected_final_q_degree": 6,
+  "prior_open_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_TWO_FILTRATION_DEGREE14_OPEN.tex",
+  "prior_open_proof_sha256": "f5c120cfe18664fb1120328d70919f5d38e608d3d2c2a64528f8673796d7aea0",
+  "prior_open_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_two_filtration_degree14_open_certificate.json",
+  "prior_open_certificate_sha256": "0924038ca8f177acfbfa19484b681df4bf7c5119f47acb359e9c2aef71d54b12"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "AxisC=D=Ezero,flag010,lowproduct!=0,A!=0,alllowcoefficientsincluded",
+  "scale_equation": "A^2*(v1-v6)*(v6+v0)+8*v6^2*(v1-v6-v0)^2=0",
+  "identity_degree": 7,
+  "source_count": 1191,
+  "full_QQ_identity_verified": true,
+  "forced_nonzero": [
+    "v1-v6",
+    "v6+v0",
+    "v1-v6-v0"
+  ],
+  "limitations": [
+    "Onlyflag010scaleequation;allothercoordinates/fullaxisflags/generalregularity/allisoAutopen.",
+    "Finite-threecompleted30/31;globalclassificationopen."
+  ]
+}

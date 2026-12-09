@@ -1,0 +1,51 @@
+{
+  "status": "BOUNDED_SOURCE_ROW_IDEAL_SEARCH_NO_WITNESS_WITHIN_BUDGET",
+  "winner": null,
+  "attempts": [
+    {
+      "row": 16,
+      "degree": 0,
+      "source_count": 2,
+      "unknowns": 2,
+      "coefficient_rows": 5,
+      "rank_A": 2,
+      "known_unit_targets_in_exact_QQ_span": [],
+      "seconds": 0.0005198759899940342
+    },
+    {
+      "row": 16,
+      "degree": 1,
+      "source_count": 2,
+      "unknowns": 6,
+      "coefficient_rows": 8,
+      "rank_A": 5,
+      "known_unit_targets_in_exact_QQ_span": [],
+      "seconds": 0.001679382985457778
+    },
+    {
+      "row": 16,
+      "degree": 2,
+      "source_count": 2,
+      "unknowns": 12,
+      "coefficient_rows": 13,
+      "rank_A": 9,
+      "known_unit_targets_in_exact_QQ_span": [],
+      "seconds": 0.0019330049981363118
+    },
+    {
+      "row": 16,
+      "degree": 3,
+      "source_count": 2,
+      "unknowns": 20,
+      "coefficient_rows": 19,
+      "rank_A": 14,
+      "known_unit_targets_in_exact_QQ_span": [],
+      "seconds": 0.0022152199817355722
+    }
+  ],
+  "budget_seconds": 5.0,
+  "seconds": 0.0022211080067791045,
+  "input_pool_sha256": "50471e2102f438e0c853fac86a001d5da9c3da80b67c4f62e3b99fe1dc9af7e5",
+  "input_primary_raw_sha256": "8997febdba67e5fb6e13e34fe704698cd43f8390b88aac8de085341105f8fa9b",
+  "scope": "Exact row-coordinate source combination only. No full source vector, Gaussian pivot, R-module span replacement, AS exclusion or classification claim. If no coefficient weight is a known unit, all original sources must be retained through the proved redundant-source projection lemma. A failed bounded search is not nonexistence."
+}

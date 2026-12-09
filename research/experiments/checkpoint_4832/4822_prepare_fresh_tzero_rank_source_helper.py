@@ -1,0 +1,2 @@
+from pathlib import Path
+s=Path('code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_finite_necessity_exceptions.py').read_text().split('# y=1/x;')[0];out='"""Fresh original t0 sources and all482 constant QQ pivots; no work cache."""\n\ndef fresh_residual_sources(root):\n'+''.join(' '+line+'\n' for line in s.splitlines())+' assert ROOT.resolve()==Path(root).resolve()\n return cols\n';Path('work/4822_first_I_tzero_original_source.py').write_text(out)

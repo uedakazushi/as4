@@ -1,0 +1,1 @@
+< "work/327_N3_c_001_data.sing";ideal G=std(I);ideal T=xi1*H[3],xi3*H[3],xi4*H[3],xi5*H[3],xi6*H[3],xi8*H[3],xi9*H[3];int j,e;for(j=1;j<=size(T);j++){for(e=1;e<=5;e++){if(reduce(T[j]^e,G)==0){print("POWER "+string(j)+" "+string(e));break;}}}quit;

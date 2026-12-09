@@ -1,0 +1,5 @@
+from pathlib import Path
+import json
+curve=json.loads(Path('work/1104_lambda2_maincurves_report.json').read_text())[0]['coordinates'];literal='{'+','.join(str(k)+':'+repr(v)for k,v in curve.items())+'}'
+t=Path('work/1068_simple_edge0_extra_pbw.py').read_text();start=t.index("D=build_model(True");end=t.index(";C=D['matrix']",start);t=t[:start]+"D=build_model(True,'simple3_lambda2');Z=D['frame'];sv=D['symbols'];u=s.Symbol('n');vals={int(j):s.sympify(co,locals={'n':u})for j,co in "+literal+".items()}"+t[end:];t=t.replace("u=s.Symbol('n')","u=s.Symbol('n')");Path('work/1106_lambda2_maincurve_pbw.py').write_text(t)
+t=Path('work/1064_simple_edge0_original_apolar_search.py').read_text();start=t.index("D=build_model(True");end=t.index(";C=D['matrix']",start);t=t[:start]+"D=build_model(True,'simple3_lambda2');v=D['symbols'];values={int(j):s.sympify(co,locals={'n':s.Integer(0)})for j,co in "+literal+".items()}"+t[end:];t=t.replace('1064_simple_edge0_original_apolar_report','1106_lambda2_maincurve_apolar_report');Path('work/1106_lambda2_maincurve_apolar.py').write_text(t)

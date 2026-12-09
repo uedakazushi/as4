@@ -1,0 +1,80 @@
+{
+  "status": "PASS_ALL_CLOSED_RESIDUAL_TARGET_MEMBERSHIP_OVER_DECLARED_SIX_FACTOR_RING",
+  "records": [
+    {
+      "target_key": 6000,
+      "first_denominator_degree": 49,
+      "second_denominator_degree": 66,
+      "closed_cover_gcd_monic": "k^3",
+      "known_six_factor_powers": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unknown_gcd_degree": 0,
+      "unknown_gcd_monic": "1",
+      "all_Bezout_coefficients_exact_QQ_polynomials": true,
+      "Bezout_polynomial_identity_checked": true,
+      "normalized_witnesses": [
+        "work/7100_original_root_kappa3_all_closed_PL_cover.target0.frame0.normalized.json.gz",
+        "work/7100_original_root_kappa3_all_closed_PL_cover.target0.frame1.normalized.json.gz"
+      ],
+      "bezout_dag": "work/7100_original_root_kappa3_all_closed_PL_cover.target0.bezout_dag.json.gz"
+    },
+    {
+      "target_key": 6001,
+      "first_denominator_degree": 50,
+      "second_denominator_degree": 67,
+      "closed_cover_gcd_monic": "k^4 - 2*k^3",
+      "known_six_factor_powers": [
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unknown_gcd_degree": 0,
+      "unknown_gcd_monic": "1",
+      "all_Bezout_coefficients_exact_QQ_polynomials": true,
+      "Bezout_polynomial_identity_checked": true,
+      "normalized_witnesses": [
+        "work/7100_original_root_kappa3_all_closed_PL_cover.target1.frame0.normalized.json.gz",
+        "work/7100_original_root_kappa3_all_closed_PL_cover.target1.frame1.normalized.json.gz"
+      ],
+      "bezout_dag": "work/7100_original_root_kappa3_all_closed_PL_cover.target1.bezout_dag.json.gz"
+    },
+    {
+      "target_key": 6002,
+      "first_denominator_degree": 46,
+      "second_denominator_degree": 62,
+      "closed_cover_gcd_monic": "1",
+      "known_six_factor_powers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unknown_gcd_degree": 0,
+      "unknown_gcd_monic": "1",
+      "all_Bezout_coefficients_exact_QQ_polynomials": true,
+      "Bezout_polynomial_identity_checked": true,
+      "normalized_witnesses": [
+        "work/7100_original_root_kappa3_all_closed_PL_cover.target2.frame0.normalized.json.gz",
+        "work/7100_original_root_kappa3_all_closed_PL_cover.target2.frame1.normalized.json.gz"
+      ],
+      "bezout_dag": "work/7100_original_root_kappa3_all_closed_PL_cover.target2.bezout_dag.json.gz"
+    }
+  ],
+  "original_kappa": 3,
+  "serialized_k_is_original_tau": true,
+  "only_six_declared_factors_and_QQ_constants_inverted": true,
+  "uses_finite_samples_as_membership_or_upper_rank_proof": false,
+  "scope": "Exact residual membership; actual frame/source binding, target units and original relation/source provenance required separately. Conditional B source assumes original L; original PL source does not. No AS exclusion by this report alone.",
+  "seconds": 2.535349748999579
+}

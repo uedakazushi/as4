@@ -1,0 +1,742 @@
+[
+  {
+    "name": "e2_quad",
+    "character": 1,
+    "source_labels": [
+      {
+        "constraint": 1,
+        "multiplier": [],
+        "scale": "-16"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [],
+        "scale": "32"
+      }
+    ],
+    "shape": [
+      2,
+      38
+    ],
+    "results": [],
+    "fullQQidentitiesverified": true
+  },
+  {
+    "name": "e2_cubic",
+    "character": -1,
+    "source_labels": [
+      {
+        "constraint": 0,
+        "multiplier": [
+          1
+        ],
+        "scale": "-16/3"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          0
+        ],
+        "scale": "16"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          1
+        ],
+        "scale": "16"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          2
+        ],
+        "scale": "16"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          0
+        ],
+        "scale": "-16"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          2
+        ],
+        "scale": "-32"
+      },
+      {
+        "constraint": 16,
+        "multiplier": [],
+        "scale": "-32"
+      }
+    ],
+    "shape": [
+      7,
+      69
+    ],
+    "results": [],
+    "fullQQidentitiesverified": true
+  },
+  {
+    "name": "e3_quad",
+    "character": 1,
+    "source_labels": [
+      {
+        "constraint": 0,
+        "multiplier": [
+          3
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          5
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          6
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          9
+        ],
+        "scale": "16/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          10
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          3
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          4
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          5
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          6
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          7
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          8
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          9
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          10
+        ],
+        "scale": "-20/9"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          11
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          3
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          4
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          7
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          9
+        ],
+        "scale": "8"
+      }
+    ],
+    "shape": [
+      18,
+      160
+    ],
+    "results": [],
+    "fullQQidentitiesverified": true
+  },
+  {
+    "name": "e3_cubic",
+    "character": -1,
+    "source_labels": [
+      {
+        "constraint": 0,
+        "multiplier": [
+          3,
+          0
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          3,
+          1
+        ],
+        "scale": "-8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          3,
+          2
+        ],
+        "scale": "-8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          5,
+          0
+        ],
+        "scale": "4"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          5,
+          1
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          5,
+          2
+        ],
+        "scale": "-8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          6,
+          0
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          6,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          6,
+          2
+        ],
+        "scale": "-4/9"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          9,
+          0
+        ],
+        "scale": "16/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          9,
+          1
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          10,
+          0
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          10,
+          1
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 0,
+        "multiplier": [
+          10,
+          2
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          3,
+          0
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          3,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          3,
+          2
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          4,
+          0
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          4,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          4,
+          2
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          5,
+          0
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          5,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          5,
+          2
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          6,
+          0
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          6,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          6,
+          2
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          7,
+          0
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          7,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          7,
+          2
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          8,
+          0
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          8,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          8,
+          2
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          9,
+          0
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          9,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          9,
+          2
+        ],
+        "scale": "-8/9"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          10,
+          0
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          10,
+          1
+        ],
+        "scale": "8/3"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          10,
+          2
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          11,
+          0
+        ],
+        "scale": "-4/3"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          11,
+          1
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 1,
+        "multiplier": [
+          11,
+          2
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          3,
+          0
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          3,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          3,
+          2
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          4,
+          0
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          4,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          4,
+          2
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          7,
+          0
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          7,
+          1
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          7,
+          2
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          9,
+          0
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          9,
+          1
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          9,
+          2
+        ],
+        "scale": "-8"
+      },
+      {
+        "constraint": 9,
+        "multiplier": [
+          11,
+          0
+        ],
+        "scale": "8"
+      },
+      {
+        "constraint": 12,
+        "multiplier": [
+          0
+        ],
+        "scale": "16"
+      },
+      {
+        "constraint": 14,
+        "multiplier": [
+          3
+        ],
+        "scale": "16"
+      },
+      {
+        "constraint": 14,
+        "multiplier": [
+          4
+        ],
+        "scale": "16"
+      },
+      {
+        "constraint": 14,
+        "multiplier": [
+          7
+        ],
+        "scale": "16"
+      },
+      {
+        "constraint": 14,
+        "multiplier": [
+          9
+        ],
+        "scale": "-16"
+      },
+      {
+        "constraint": 16,
+        "multiplier": [
+          3
+        ],
+        "scale": "-4"
+      },
+      {
+        "constraint": 16,
+        "multiplier": [
+          4
+        ],
+        "scale": "-4"
+      },
+      {
+        "constraint": 16,
+        "multiplier": [
+          5
+        ],
+        "scale": "-10"
+      },
+      {
+        "constraint": 16,
+        "multiplier": [
+          6
+        ],
+        "scale": "-10"
+      },
+      {
+        "constraint": 16,
+        "multiplier": [
+          7
+        ],
+        "scale": "-2"
+      },
+      {
+        "constraint": 16,
+        "multiplier": [
+          8
+        ],
+        "scale": "-2"
+      }
+    ],
+    "shape": [
+      65,
+      275
+    ],
+    "results": [],
+    "fullQQidentitiesverified": true
+  }
+]

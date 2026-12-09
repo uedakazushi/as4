@@ -1,0 +1,6 @@
+LIB "elim.lib";
+< "work/286_adjacent_data.sing";
+option(redSB);option(redTail);
+int k;ideal J;string ss;
+for(k=1;k<=6;k++){if(k==1 || k==4 || k==6){print("SAT_COMPONENT");print(k-1);J=sat(I,ideal(H[k]));print(size(J));print(dim(J));ss="work/288_adjacent_sat"+string(k-1)+".txt";write(ss,J);print(J);}}
+quit;

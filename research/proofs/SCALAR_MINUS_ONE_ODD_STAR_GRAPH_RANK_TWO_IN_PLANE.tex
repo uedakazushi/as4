@@ -1,0 +1,151 @@
+\subsection{階数二結合における曲率の行空間と結合平面}
+\label{subsec:minus-star-graph-rank-two-in-plane}
+一交換子・半単純星型の非水平束で結合 $V$ の階数を二とする。既出の特異鉛筆の分類の外、
+水平鉛筆に非退化な元がある場合を扱う。結合の像を $U\subset L$ とする。
+\begin{theorem}\label{thm:minus-star-graph-rank-two-in-plane}
+$F$ を水平交代成分と垂直交代成分の間の曲率とすると、
+$\operatorname{im}F^{\mathsf T}$ は $U$ の外にある直線である。
+この線を第三軸に取った全残余の水平二形式は
+\[
+ Q=q+z^2,\qquad S=r,\qquad
+ q=\begin{pmatrix}A&B\\B&C\end{pmatrix},\quad r=\begin{pmatrix}B&C\\C&D\end{pmatrix}
+                                                                    \tag{RT}
+\]
+に取れる。二形式の $t^2$ 係数 $(j,k)\ne(0,0)$ は別に記録する。
+\end{theorem}
+\begin{proof}
+二つの束方向に付随する結合ベクトルを $x,y$ とすると $U=\langle x,y\rangle$。
+定理\ref{thm:minus-star-graph-zero-cross}と最後の三列の階数条件より $F$ は階数一。
+$F=a w^{\mathsf T}$ と書けば $a^{\mathsf T}w=\operatorname{tr}F=0$,
+$G=gww^{\mathsf T}$。体積座標の $a$ は水平空間上の共変ベクトルとして扱う。
+水平完全分類の曲率式により $F$ の第一行は $S$ の第三列の転置、第二行は
+$Q$ の第三列の転置の負号、第三行は $(Q_{xy}-S_{xx},Q_{yy}-S_{xy},Q_{yz}-S_{xz})$ である。
+$w\notin U$ なら $z$ を $w$ の方向に取れ、二形式から $xz,yz$ 項が消える。
+第三行の最初の二係数も零となる。$z^2$ の二係数は同時に零でなく、水平方向の基底と
+束の双対基底を同時に変え $(1,0)$ にすれば (RT) となる。
+以下 $w\in U$ を排除する。
+
+\paragraph{平面内の基底}
+$y$ の線を $w$ に取る。$a|_U=0$ なら二形式とも $U$ に支持されてしまう。
+$a(y)=0$ なので $a(x)\ne0$、第三軸を $\ker a$ 内に取る。
+従って $F$ は $xy^{\mathsf T}$ の非零倍であり、
+$Q$ は二元形式、$S_{xz}=S_{zz}=0$, $S_{yz}\ne0$。
+$S_{yz}$ を一に正規化すると
+\[
+ Q=q,\qquad S=r+yz+zy,\qquad F=xy^{\mathsf T},\qquad G=gyy^{\mathsf T}
+\]
+で、$q,r$ は (RT) と同じ二元行列。
+ここで結合ベクトルは常に束基底と双対に変える。例えば $x'=p x,y'=v y,z'=w_0z$ とし
+奇トップを体積で再規格化すると、新しい $Q,S$ の水平係数は置換後の旧形式に順に
+$v w_0,p w_0$ を掛けたものになる。従って $S_{yz}$ の倍率は $p/v$ である。
+同じ倍率 $p=v$ にした後も $w_0/p$ が $q$ の全体倍率として残る。
+
+\paragraph{平坦化の階数}
+$J=\left(\begin{smallmatrix}m&n\\n&o\end{smallmatrix}\right)$,
+$(\alpha,\beta)^{\mathsf T}=J(j,k)^{\mathsf T}$ とする。
+$A_0=\alpha Q+\beta S+gy^2$。次の略記を用いる。
+\[
+ u=An+Bo,\quad v=Bn+Co,\quad
+ H_0=-m(AC-B^2)-n(AD-BC)-o(BD-C^2).
+\]
+水平交代ブロックは $\left(\begin{smallmatrix}o&0&-v\\0&0&u\\-v&u&H_0\end{smallmatrix}\right)$。
+混合対称 $z$ と水平交代 $z$ の二次ブロック
+$\left(\begin{smallmatrix}0&-1\\-1&H_0\end{smallmatrix}\right)$ を消すと、残余の階数は四でなければならない。
+水平交代 $y$ の行は混合対称 $y$ の位置の $\beta u-1$ だけとなる。
+これが非零ならこの二方向をさらに消せる。残る座標を混合対称 $x$、水平交代 $x$、束二方向、最後の垂直方向の順にすると
+\[
+ \begin{pmatrix}A\alpha+B\beta&-1&1&0&0\\-1&o&0&0&1\\
+ 1&0&m&n&0\\0&0&n&o&0\\0&1&0&0&g\end{pmatrix}
+\]
+が階数二となるはずである。第三列と第五列は独立だから、それらの Gram 行列
+$\operatorname{diag}(m,g)$ が可逆となる。その二つを消しても先頭二方向の交差 $-1$ は変わらず、矛盾する。
+従って $\beta u=1$。零となった行列の一行一列を除いた残余は
+\[
+ \begin{pmatrix}K&I_3\\I_3&E\end{pmatrix},\quad
+ E=\operatorname{diag}(J,g),\quad
+ K=\begin{pmatrix}A\alpha+B/u&B\alpha+C/u&-1\\
+ B\alpha+C/u&C\alpha+D/u+g+H_0/u^2&-v/u\\-1&-v/u&o\end{pmatrix}.
+\]
+従って $\operatorname{rank}(I_3-EK)=1$ が必要十分である。
+
+$d=1-go$, $\Delta=mo-n^2$, $b_0=(1,v/u)^{\mathsf T}$ とする。
+$d\ne0$ なら最後のピボットから
+$J(K_{UU}+(g/d)b_0b_0^{\mathsf T})=I_2$。
+すなわち $\Delta\ne0$ であり
+\[
+ \Delta\det q=-d u^2,\qquad
+ \alpha=-\{v+(g/d)(nu+ov)\}/u^2.                                \tag{RP}
+\]
+実際、第一行を $(n,o)$ に掛けると $\alpha$ の式が得られ、その第一行の二成分は
+$(o,-n)$ が非零であることから行列式の式に同値となる。
+第二対角は $Du-Cv+H_0=-m\det q$, $v^2-C(nu+ov)=-n^2\det q$ から同時に成立する。
+$d=0$ では $go=1$、$I_3-EK$ の最後の行に非零成分があるため、最後の列は零でなければならない。
+従って $Jb_0=0$, $nu+ov=0$, $m=n^2/o$。これらは十分でもある。
+実際残る条件は $(n,o)K_{UU}(n,o)^{\mathsf T}=o$ である。
+$w_1=Cn+Do$ とすれば $H_0=-(uw_1-v^2)/o$ で、左辺から $o$ を引くと
+$\alpha(nu+ov)+v(nu+ov)/u^2=0$ になる。
+$\det q=-u^2/o^2$ であり、いずれの分岐でも $q$ は可逆である。
+
+\paragraph{二つの標準表示}
+$A=0$ なら $B\ne0$、$x$ に $y$ の倍数を加え $C=0$ にする。
+$A\ne0$ なら同じ操作で $B=0$ にする。いずれも束の双対基底を同時に変えた後、
+$z$ に $y$ の倍数を加えて $D=0$ とできる。
+先の倍率により $(A,B,C)=(0,1,0)$ または $(1,0,c)$、$c\ne0$ に取る。
+前者は $y$ が $q^{-1}$ に対して等方的、後者は非等方的な場合である。
+
+等方的なら $u=o\ne0$。$L=o^2j$, $s=n/o$, $T=t/o$, $(X,Y,Z)=(x,y,z)$ とする。
+(RP) と $\beta u=1$ より $s=-Ld^2/2$, $m/o=s^2+d$, $o^2k=1-sL$。
+$d=0$ でも $n=m=0$ と同じ式が成立する。元の六関係は
+\[
+\begin{gathered}
+ [X,Y]=\{T,Y\},\quad \{T,X\}=d[Y,T]-s\{T,Y\},\quad
+ \{X,Y\}=-[Y,T]-Ld\{T,Y\}-LT^2,\\
+ [Y,Z]=-(1-d)[Y,T],\quad X^2+\{Y,Z\}+T^2+s\{X,Y\}+[X,Y]=0,\\
+ \{T,Z\}=-s[Y,Z]+[Z,X]+(s^2+d)[X,Y].
+\end{gathered}
+\]
+$\mathbb Q(d,L)$ 上で五次元数は $57$ である。
+
+非等方的なら $u=n\ne0$。$s=o/n$, $h=ng$, $M=m/n$, $J_0=n^2j$, $K_0=n^2k$, $T=t/n$ とする。
+このとき全関係は
+\[
+\begin{gathered}
+ [X,Y]=\{T,Y\},\qquad \{T,X\}=d[Y,T]-cs\{T,Y\},\quad
+ X^2+cY^2+J_0T^2=cs[Y,T]-J_0d\{T,Y\},\\
+ [Y,Z]=-h[Y,T],\quad
+ \{T,X\}+M(X^2+cY^2)+c\{X,Y\}+\{Y,Z\}+(MJ_0+K_0)T^2=0,\\
+ \{T,Z\}=-cs[Y,Z]+[Z,X]+(-Mc+sc^2)[X,Y].
+\end{gathered}                                                       \tag{RI}
+\]
+(RP) と $\alpha n=MJ_0+K_0$, $J_0+sK_0=1$ から一般部では
+\[
+ s d\ne0,\qquad h=(1-d)/s,\quad M=(1-d/c)/s,\quad
+ J_0=c(1+cs^2)/d^2,\qquad K_0=(1-J_0)/s .
+\]
+$s=0$ なら $d=c=J_0=1$, $K_0=-h-M$。$d=0$ なら $s\ne0$,
+$c=-1/s^2$, $M=h=1/s$, $K_0=(1-J_0)/s$。これで全ての係数を尽くす。
+両表示の元の平坦化の全列との一致は
+\path{code/verify_scalar_minus_one_odd_star_graph_rank_two_in_plane.py} で検算する。
+用いた六関係の次数二の小行列式は全域で定数単元、元の列空間も仮定で六次元である。
+
+\paragraph{次数五の全係数障害}
+(RI) の $\mathbb Q(c,s,d)$ 上の次数二から五の次元は $10,20,35,57$。
+\path{code/verify_scalar_minus_one_odd_star_graph_rank_two_in_plane_growth.py} が
+次数五までの重なりを用いて再現する。各次数で同長辞書順 $y<t<x<z$ とし、
+既出の規則の重なり差を簡約した後にその次数で行消去して新しい首項を加える。
+次数二から五の新しい首項数は順に $6,4,8,7$ である。
+各次数の新しい首項は以前の禁止語を含まず、同長の相異なる語で包含は生じない。
+その次数以下の全ての重なりは処理済みであり、新しい規則との真の重なりはさらに高次にある。
+従って固定次数までのダイヤモンド補題から、得られた首項を含まない語が、検査した各次数の基底である。
+
+固定次数の自由テンソル空間では両側関係の行列が係数に関して正則なので、
+商次元は特殊化で減らない。一般部の全点で上記次元が下界である。
+$s=0$ の点では形式変数 $\epsilon$ に対して
+$s=\epsilon$, $d=1-h\epsilon$, $c=d/(1-M\epsilon)$ として一般部から近づける。
+$J_0=1+(M+h)\epsilon+O(\epsilon^2)$ なので $K_0$ の特殊値も正しい。
+$d=0$ の点では $d=\epsilon$ とし $s,J_0$ を固定、
+$c(1+cs^2)=J_0\epsilon^2$ の $c(0)=-1/s^2$ の形式解を取る。
+$c$ 微分が $-1$ なのでこの解は常に存在し、他の係数にも極はない。
+従って両境界でも五次元数は少なくとも $57$。等方的表示でも同じ特殊化の議論から全域で $57$ 以上。
+指定の Hilbert 級数が要求する値は $56$ であり、$w\in U$ の全域が排除される。
+\end{proof}

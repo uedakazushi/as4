@@ -1,0 +1,7 @@
+import sys,json;sys.path.insert(0,'code')
+import sympy as s
+from pathlib import Path
+from scalar_quarter_finite_three_model import build_model
+from apolar_quadratic_cover_filtration import certify_quadratic_cover_filtration
+D=build_model(True,'simple3_lambda2');n,t=s.symbols('n t');h=s.Rational(3,2)-2*n;L=s.I*(2*n-1)*(4*n-1)/2;G=(2*n-1)*(4*n-1)*(4*n-3)
+ell=lambda tt:s.Matrix([h+tt,(1+s.I)*(-4*n+2*tt+2-s.I)/(4*n-3),-1+s.I,1]);mm=lambda tt:s.Matrix([h-s.I*tt,(-1-s.I)*(-4*s.I*n+2*tt-1+2*s.I)/(4*n-3),-1-s.I,1]);points=[s.eye(4)[:,j]for j in range(3)]+[ell(-t),mm(-t),mm(t),ell(t)];subsets={1:(0,),2:(1,),39:(0,5,6),10:(0,3),13:(0,6),46:(1,4,6),16:(1,4),17:(1,5),58:(0,1,2,3),30:(0,1,3),31:(0,1,4)};spaces={0:s.zeros(0,4)}|{j:s.Matrix.vstack(*[points[k].T for k in subset])for j,subset in subsets.items()};r=json.loads(Path('work/1132_lambda2_general_linear_filtration_report.json').read_text());table={int(j):tuple(e)for j,e in r['filtration'].items()};vals={int(j):s.sympify(co,locals={'n':n})for j,co in json.loads(Path('research_inputs/scalar_quarter_finite_three_simple_lambda2_main_candidates.json').read_text())[0].items()};C=D['matrix'].subs({var:vals.get(j,0)for j,var in enumerate(D['symbols'])});W=(D['frame']*C*D['frame'].T).applyfunc(s.expand);report=certify_quadratic_cover_filtration(list(W),n,t,L,spaces,points,table,r['full'],G);Path('work/1141_lambda2_quadratic_cover_filtration_report.json').write_text(json.dumps(report,indent=2,default=str)+'\n');print('ALL_M_PARAMETER_COVER_FILTRATION_PASS',flush=True)

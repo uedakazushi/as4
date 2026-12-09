@@ -1,0 +1,87 @@
+\section{符号対合の三重固有平面で二重次数が均衡する全対象}
+\label{sec:direct329-balanced-binary-planes}
+
+\begin{theorem}\label{thm:direct329-balanced-binary-planes}
+命題\ref{prop:direct328-binary-hyperplane}の$W\subset U$を持つ$(\epsilon I_3,-\epsilon)$の対象で、
+$U=W\oplus kz$となる補直線を選ぶと、トップの$(W,kz\oplus kt)$に関する二重次数が$(2,2)$であるとする。
+この部分の通常同型類集合は、各$\epsilon=\pm1$について$\mathbb G_m\sqcup\{1\text{点}\}$である。
+$W$の基底を$x,y$とし、$K_0=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$とする。
+$Q=H^{-1}K_0$を$W^{\otimes2}$の二次関係の係数行列とし、次の六関係を取る。
+\[
+    Q(x,y)=0,\quad z^2=t^2,\quad tw=H(w)t,\quad zw=J(w)z\quad(w\in W).    \tag{BA1}
+\]
+列像行列で$J=LH$と書けば標準形は以下の二つである。
+\[
+\begin{array}{c|c|c|c}
+ &L&H&\Aut_{\gr}\\\hline
+ h\in k^\times&\operatorname{diag}(1,-1)&\operatorname{diag}(h,\epsilon/h)&(\mathbb G_m)^3\times\mu_2\\
+ \text{一点}&\operatorname{diag}(i,-i)&\left(\begin{smallmatrix}0&1\\-\epsilon&0\end{smallmatrix}\right)&(\mathbb G_m)^2\times\mu_2
+\end{array}
+\]
+全てのパラメータでAS正則である。補直線$kz$は結果から一意に復元され、非自明な単冪持上げはない。
+\end{theorem}
+
+\begin{proof}
+二重次数$(2,2)$のトップを持つ二平面分解なので、系\ref{cor:direct320-balanced-plane-hilbert}の二重Euler式の証明を適用できる。
+従って$W$の二文字、混合二文字、$N=\langle z,t\rangle$の二文字の関係数は$1,4,1$である。
+$t$の個数は偶数で、$z,t$の混じるトップ語は命題\ref{prop:direct328-binary-hyperplane}から存在しない。
+$Q_s=([x_i x_j ss]w)$、$K_s=([x_i s x_j s]w)$を$s=z,t$について取る。
+純$W^2$関係は一で$Q_t$が可逆なので、$Q_t,Q_z$は同じ可逆行列$Q$のスカラー倍である。
+一方が零なら$N^2$関係が純平方となるため、両方とも非零である。
+$z,t$の倍率により$N^2$関係を$z^2-t^2$として、$Q_z=-Q_t$とできる。
+
+$\xi$を$s$の固有値とし$\sigma=\epsilon\xi$とする。
+$K_s^{\mathsf T}=\sigma K_s$で、$(Ws,sW)$順の行列は
+\[
+    \begin{pmatrix} K_s&-\epsilon Q_s^{\mathsf T}\\ -\xi Q_s&-\xi K_s\end{pmatrix}.
+\]
+$Q_s$は可逆なので両ブロック列像の両射影は階数二である。混合関係が合計四であり、$s=z,t$の部分は別々の重みに属するため、
+各行列の像は正確に階数二である。これを$(-J_s u,u)$のグラフと書く。$J_t=H,J_z=J$である。
+行列を$\binom{-J_s}{1}(-\xi K_s)(-J_s^{\mathsf T},1)$と比較すれば
+\[
+ J_sK_s=-\sigma Q_s^{\mathsf T},\qquad J_sK_sJ_s^{\mathsf T}=-\xi K_s,\qquad
+ J_s Q_s=\sigma Q_s^{\mathsf T} J_s^{\mathsf T},\qquad
+ J_s^2=-\epsilon Q^{\mathsf T}Q^{-1}.
+\]
+また$J_s Q J_s^{\mathsf T}=-\xi Q$となる。従って$HQ$は交代、$JQ$は対称、$J^2=H^2$である。
+$Q$は直線として定まるため、倍率を調整し$HQ=K_0$とできる。
+$L=JH^{-1}$を置くと$LK_0$が対称である条件は$\operatorname{tr}L=0$である。
+$J^2=H^2$は$LHL=H$となる。$L^2=lI$、$l=-\det L\ne0$として$LH=l^{-1}HL$を二回使えば$l^2=1$を得る。
+$l=1$なら$L$の$+1,-1$固有線をこの順に取り、$H$は両方を保つ。
+$\det H=\epsilon$より表の一行目である。$l=-1$なら$L$は$i,-i$固有線を持ち$H$はこれらを交換する。
+固有基底の倍率と行列式から二行目である。逆に両行で上の全行列式を等式として逆向きに確認できる。
+特に$J_s$は$Q$の直線を保つ。$Q_z=Q,\ Q_t=-Q$、$K_s=-\sigma J_s^{-1}Q_s^{\mathsf T}$を取れば、
+指定巡回係数は整合し、対応する四次テンソルの六収縮は式(BA1)そのものである。
+
+\paragraph{AS十分性}
+$D=T(W)/(Q)$と$E=T(N)/(z^2-t^2)$はいずれも二次元AS正則な量子平面である。
+実際、表の一行目の$Q$は二つの交差項の非零線型結合で、二行目の$Q$と$z^2-t^2$は階数二の対称形式である。
+群$\Gamma=\langle Z,T\mid Z^2=T^2\rangle$を取り、$E$を$\deg z=Z,\deg t=T$で群次数付けする。
+$J^2=H^2$より$Z,T$を$J,H$に送る$\Gamma$の$D$上の自己同型作用を持つ。
+従って式(BA1)の代数はベクトル空間$D\otimes E$上の積
+\[
+ (d\otimes e)(d'\otimes e')=d\,(\deg_\Gamma e)(d')\otimes ee'
+\]
+を持つ。各斉次語を右に送れば、この積と二次表示が互いに逆であり、正しいHilbert級数を得る。
+通常次数と$\Gamma$次数を合わせた加群に$m*a=m(\deg_\Gamma m)(a)$を入れる完全同値は、
+$D\otimes E$の二つの線型Koszul解消のテンソル積を同じ通常次数の自由解消に移す。
+ここで$D$の群次数は単位元とし、各自由生成元の群次数によるずれは係数の自己同型で同型になる。
+従って式(BA1)はKoszulである。
+
+二次双対でも$D^!\otimes E^!$の同じベクトル空間表示がある。双対の混合関係では$Z,T$を
+$-J^{-\mathsf T},-H^{-\mathsf T}$に送る。これらの二乗も等しく、$E^!$の関係は
+$z^*t^*=t^*z^*=0,\ (z^*)^2+(t^*)^2=0$なので引き続き$\Gamma$斉次である。
+双対はFrobeniusとなる。具体的には双次数を固定し、非零成分の一つの群次数を選び、$E^!$側の完全対合で
+その群次数成分の係数を非零の$D^!$元として取り出す。異なる群次数の成分は一次元の$E^!$トップの群次数に達しない。
+次に$D^!$側の完全対合を使う。係数に作用する固定された群元は可逆なので左右ともトップへの非退化性を得る。
+従ってAS正則で、上に作った巡回テンソルが真の四次トップを張る。
+
+\paragraph{非重複と自己同型}
+中山固有空間と$W$は内在的であり、比較行列は$z\mapsto a z+v$、$t\mapsto b t$、$v\in W$の形である。
+$z^2=t^2$を写し、二重次数ごとに見ると$a^2=b^2$かつ$v^2=0$となる。
+$D$は量子平面として埋め込まれているので$v=0$である。二つの均衡表示の同型は従って$H,J$の同時共役に等しい。
+$HQ$は交代なので、この同時共役は自動的に$Q$の直線を運ぶ。
+また他の補直線が均衡条件を満たせば、同じ二重Euler式と巡回からその生成元の平方も$t^2$の非零倍になり、同じ議論が補直線の一意性を与える。
+一行目は$L$の$+1$固有線における$H$の固有値$h$で分かれ、二行目とは$L^2$で分かれる。
+$H,L$の同時中央化群は順に対角群とスカラー群である。$z,t$の倍率$a,b$の条件を加えると表の群になる。
+\end{proof}

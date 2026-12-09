@@ -1,0 +1,37 @@
+{
+  "status": "PASS_ENTIRE_LAMBDA_PM1_AS_LOCUS_EMPTY",
+  "scope": "ENTIRE canonical formIII closed projections Q=bc+a\u00b2+ac and Q=bc+a\u00b2\u2212ac: no P-unit scalarcyclic rank6 candidate, hence no AS4 for either Nakayama sign. Other formIII values/global classification remain open.",
+  "input_sha256": "f78754ad02c2a0e2db36c36d9f2064c83ca4c4a6b20e967cdbb9b3aa1f6c610a",
+  "cases": [
+    {
+      "lambda": 1,
+      "status": "NO_P_UNIT_RANK6_SCALAR_CYCLIC_CANDIDATES",
+      "original_QQ_necessary_quadrics": 36,
+      "original_degree_five_sources": 5940,
+      "original_full_cyclic_constraint_rank": 54,
+      "ideal_one_QQ_polynomial_coefficients": 37,
+      "identity_one_verified_against_actual_original_sources": true,
+      "AS_classes_per_sign": 0
+    },
+    {
+      "lambda": -1,
+      "status": "NO_P_UNIT_RANK6_SCALAR_CYCLIC_CANDIDATES",
+      "original_QQ_necessary_quadrics": 38,
+      "original_degree_five_sources": 5940,
+      "original_full_cyclic_constraint_rank": 54,
+      "ideal_one_QQ_polynomial_coefficients": 39,
+      "identity_one_verified_against_actual_original_sources": true,
+      "AS_classes_per_sign": 0
+    }
+  ],
+  "CAS_required_for_this_replay": false,
+  "opposite_scalar_Nakayama_sign": "All actual QQ necessity/ideal1 identities transfer under Gaussian conjugation",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "No complete formIII parameter classification.",
+    "General forms/other strata, global coverage and independent audits remain open."
+  ],
+  "elapsed_seconds": 128.77781229501124
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS_ONE_EXTRA_FULL_ACTUAL_EXACT_QQ_POINT_CACHES_STRICT_PHYSICAL261_PARENT_RAW_OUTPUT_RAW_HASHES_ALL15_SOURCE_ANCHOR_VALUES_AND_ACTUAL_PLUSONE_NEGATIVES",
+  "input_physical_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "rows": 261,
+  "sources": 634,
+  "targets": 3,
+  "points": [
+    {
+      "kappa": 31,
+      "tau": 23,
+      "cache": "/tmp/as4-research/7529_one_extra_physical261_point_k31_t23.bin.gz",
+      "raw_sha256": "6333f78cf8c723aa94104671ab6870b6a71cb00ed576eb0a0a1a0360f6e18f91",
+      "compressed_sha256": "275656df2f555cd80d2072d9a4dd88ae8e260fe62a16ecdf6f35adf245d75af3",
+      "all15_anchor_QQ_cells_checked": 3915
+    }
+  ],
+  "all_independent_source_anchor_QQ_checks": 3915,
+  "actual_source_numerator_plusone_rejections": 1,
+  "full_row_deletion_inverse_ancestry": [
+    "work/7328_full_actual_three_unit_projection_inverse_binding.json",
+    "work/7388_full_actual_seven_unit_projection_inverse_binding.json",
+    "work/7409_full_actual_one_degree3_unit_projection_inverse_binding.json",
+    "work/7423_full_actual_seven_cubic_projection_inverse_binding.json",
+    "work/7438_full_actual_nonunit_domain_projection_inverse_binding.json"
+  ],
+  "seconds": 7.233306612004526,
+  "scope": "Full actual QQ point data and independent15anchor controls. Finite points impose necessary row-covector constraints; no global positive identity or AS classification claim."
+}

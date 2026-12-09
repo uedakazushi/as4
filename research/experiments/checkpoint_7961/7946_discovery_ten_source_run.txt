@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7946_run_discovery_ten_source_unit_cycle.py", line 6, in <module>
+    run([producer,parent+'_matrix.bin.gz',a['file'],prefix,a['input_raw_sha256'],a['raw_sha256'],str(a['source_a']),str(a['pivot_word'])],'work/'+name+'_produce.txt');R=json.load(open(prefix+'_report.json'));shutil.copy2(prefix+'_report.json','work/'+name+'_producer_certificate.json');assert R['completed_steps']==1 and R['source_axpy_operations']==9;print('DISCOVERY_TEN_SOURCE_CANDIDATE_FULL_PARENT_UNCHANGED',R['output_rows'],R['output_unknown_numerator_terms'],flush=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/7946_run_discovery_ten_source_unit_cycle.py", line 5, in run
+    with open(log,'w')as f:subprocess.run(args,check=True,stdout=f,stderr=subprocess.STDOUT)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['work/7908_stream_S21_multi_source_AXPY_unit_Gauss_60M', '/tmp/as4-research/7938_discovery_S21_batch01_matrix.bin.gz', '/tmp/as4-research/7941_discovery_unit_candidate0_scalars.bin.gz', '/tmp/as4-research/7946_discovery_S21_multi02', '376b5adf7360167a9e559187e3a4a1e6a4746fb2c076670ff0d30710a7defe0a', '72a1bba4241f240337b468b207fbb55cf5b603eb3648d9fd7cbcc80c12bab46d', '582', '4311744514']' returned non-zero exit status 1.

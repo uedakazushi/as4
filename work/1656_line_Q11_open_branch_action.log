@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/1656_line_Q11_open_branch_action.py", line 9, in <module>
+    PSS=s.factor(D['SS_Pfaffian'].subs({v[j]:co for j,co in sub.items()},simultaneous=True));assert PSS==4*q0-4*q7*q7*q14+s.Rational(3,2)*q7*q6*q6
+                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

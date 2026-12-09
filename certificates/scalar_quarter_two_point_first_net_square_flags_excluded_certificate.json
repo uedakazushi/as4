@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,two-point net N1 and all square-containing flags.",
+  "conclusion": "All remaining flags ell=b,b+d,d are excluded. Together with316, N1 has no square-containing flag.",
+  "polynomial_kernel_dimensions": [
+    3,
+    5,
+    3,
+    4,
+    5
+  ],
+  "constant_kernel_dimensions": [
+    7,
+    7
+  ],
+  "identity_count": 12,
+  "coverage": "All original six-coefficient graphs; no omitted values of p,q,t; both zero and nonzero last-coefficient boundary orbits.",
+  "limitations": [
+    "Independent audit and novelty search remain pending.",
+    "Flags without a^2, N2,N3, plane-intersection dimension1, one-point support,c0,and other spectra remain incomplete."
+  ]
+}

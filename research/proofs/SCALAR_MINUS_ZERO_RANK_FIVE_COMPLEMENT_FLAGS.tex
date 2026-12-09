@@ -1,0 +1,104 @@
+\subsection{自己対合非零の全係数を与える不変等方旗}
+\label{subsec:minus-zero-rank-five-complement-flags}
+半単純補面で $A=Q_{xy}$, $B=\operatorname{diag}(\beta,\gamma)\ne0$、
+$u\ne0$ とする。$v=(f,k,o,r)^{\mathsf T}$ は四つの混合対合、
+$z=Q_{pq}$ との対合は $t$ とする。$z$ の行列を
+$Z=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ と書く。
+以下では内部係数と固有値比を入力とし、残る九つの二次係数を復元する。
+\begin{theorem}\label{thm:minus-zero-rank-five-complement-flags}
+$R\ne0,1$, $\delta=1-R$, $O=(I_2\otimes\operatorname{diag}(1,R))J$,
+$E=\operatorname{diag}(O,\delta)$ とする。
+\begin{align*}
+ j&=(f,k,-o,-r)^{\mathsf T},&
+ h&=(\beta k,\gamma f,\beta r,\gamma o)^{\mathsf T}-(t/u)v,&
+ s&=\beta\gamma u-t^2/u,\\
+ C_4&=Z\otimes(tZ+uB)-vv^{\mathsf T}/u,&
+ C&=\begin{pmatrix}C_4&h-j\\(h-j)^{\mathsf T}&s-u\end{pmatrix}.
+\end{align*}
+所要の平坦化階数と対称射影を持つ候補の全係数は、次の有限段の構成で尽きる。
+\[
+ P=\begin{pmatrix}0&I_5\\E^{-1}E^{\mathsf T}&E^{-1}C\end{pmatrix},\qquad
+ \Omega=\begin{pmatrix}0&E\\-E^{\mathsf T}&0\end{pmatrix},\qquad
+ w=\binom{e_5}{E^{-1}(h^{\mathsf T},s)^{\mathsf T}} .
+\]
+\begin{enumerate}
+\item $w,Pw,\ldots,P^9w$ の張る空間 $W$ を作る。$W$ が $\Omega$ 等方であり、
+前半五座標への射影が単射の場合だけ続ける。
+\item $W$ の次元が五未満なら $W^{\perp}/W$ 上の誘導作用のいずれかの固有線を選び、
+その逆像を新たな $W$ とする。前半への射影を単射に保ち次元五まで繰り返す。
+選択は各固有空間の射影空間から行い、非半単純な作用にも同じ指示を使う。
+\item 得られた五平面の基底を列 $\binom{X}{Y}$ に並べ、
+$A_0=EY X^{-1}$, $S=(A_0)_{1:4,1:4}+vv^{\mathsf T}/u$ とする。
+零始まりで $S_{03}=S_{12}$ を課す。この条件は最後の固有線の座標には線形である。
+初めから $\dim W=5$ の場合は直接この等式を調べる。
+\end{enumerate}
+$S$ が混合四対称方向の係数行列であり、$v,t,u$ および
+$F_{pq}$ の六置換で第\ref{subsec:minus-zero-rank-five-complement-rank-one}節の $S_0$ の残りも定まる。
+そこに記した元の十六列の張る六平面が二次関係である。
+これは各閉係数での階数条件の必要十分なパラメータ表示である。同じ五平面を与える旗は同じ係数を与える。
+
+入力について次の二式が必要である。
+\begin{align*}
+ \beta\gamma u^2+2(R-1)\beta kr-2(R-1)\gamma fo/R
+  &=\delta^2+t^2+\delta^2(fr+ko)t/(Ru),\\
+ t(R+1)(ko-fr)(ko+fr-tu)&=0 .
+\end{align*}
+混合対合が三成分以上の正則点の間では各二本の線の交換（補面交換は $R\mapsto1/R$）を試し、
+非零な三成分を再正規化した六平面の一致で次数付き同型が判定できる。
+三成分の自己同型群は次数倍率 $k^\times$、四成分では次数倍率を核に持ち、
+その商は二対の交換のうち実際に六平面を保つ部分群である。
+いずれも単冪元は恒等元のみ、中央化群は全自己同型群である。
+\end{theorem}
+\begin{proof}
+第六方向の $u$ で最初に消去する。残る対称方向を混合四方向と $z$、
+交代方向を混合四方向と $F_{xy}$ の順に並べる。
+$F_{pq}$ の零列条件を使うと対称ブロックは
+\[
+ A_0=\begin{pmatrix}D&h\\h^{\mathsf T}&s\end{pmatrix},\qquad D=S-vv^{\mathsf T}/u .
+\]
+交代ブロックは $A_0-C$、奇ブロックは $E$ である。実際、混合曲率を
+$C_{il,jk}-C_{ik,jl}$ から取ると混合四次ブロックは $S-Z\otimes(tZ+uB)$、
+$F_{xy}$ との交差列は $j$、自己成分は $-u\det Z=u$ となる。
+$E$ は可逆なので全階数六の条件は
+$(A_0-C)E^{-1}A_0=E^{\mathsf T}$。対称射影は $E$ の五方向と $u$ の列で六次元である。
+
+$T=E^{-1}A_0$ と置くと
+$T^2-E^{-1}CT=E^{-1}E^{\mathsf T}$ は $T$ のグラフが $P$ 不変であることに等しい。
+$ET$ の対称性はそのグラフが $\Omega$ 等方であること、$A_0$ の最後の列の指定は
+$w$ がグラフに属することに等しい。$P^{\mathsf T}\Omega P=-\Omega$ なので
+不変等方空間の直交補も不変となる。Cayley--Hamilton により最初の $W$ は
+$w$ を含む最小の不変空間である。
+求める五平面を一つ固定すれば、それを $W$ で割った不変空間には標数零の代数閉体上で
+固有線が存在する。逆に等方空間 $W$ を $W^\perp/W$ の一つの固有線だけ拡大すると
+再び不変等方空間になる。従ってこの帰納は全てのグラフを被覆する。
+実装上は固有値 $\lambda$ ごとに
+$W^{\perp}\cap\{b:(P-\lambda)b\in W\}$ を線形方程式で求め $W$ で割ればよい。
+初期段で射影が単射でなければ、どの拡大もグラフにならない。
+
+最後の付加列に対し $\det X\ne0$ は開条件である。
+$A_{0,ij}\det X$ は $X$ の第 $j$ 行だけを $EY$ の第 $i$ 行に替えた行列式なので、
+$S_{03}-S_{12}$ に $\det X$ を掛けたものはその付加列に線形である。
+これで各段は線形消去、固有空間、明記した開条件によって構成される。
+得たグラフからの復元を逆に辿ると元の平坦化条件が全て成立する。
+
+入力の絞り込みも示す。$v_1=O^{-\mathsf T}j$, $v_2=O^{-1}h$ とすれば
+行列方程式の最終行・最終列から
+\[
+ v_1^{\mathsf T}h+us/\delta=\delta,\qquad
+ Dv_1=-uh/\delta,\qquad Dv_2=C_4v_2-js/\delta .
+\]
+第一式が定理の一番目の入力条件である。
+$D$ の対称性による $v_1^{\mathsf T}Dv_2=v_2^{\mathsf T}Dv_1$ の左辺と右辺の差は
+$t(R-1)(R+1)(ko-fr)(ko+fr-tu)/(R^2u^2)$ であり、第二式を得る。
+ここでは $\beta,\gamma$ や混合対合で除算していない。
+
+正則なら第\ref{subsec:minus-zero-rank-five-complement-even}節と同じく奇作用素と
+第六形式により二対の線が内在的である。四倍率 $(\alpha,\lambda,\mu,\nu)$ の
+対合への作用の重みは順に $\alpha/\nu,\alpha/\mu,\lambda/\nu,\lambda/\mu$。
+三成分の支持は二行と二列を結ぶ連結な三辺を含む。従ってその三成分を一にすると
+線の順序を保つ残りの倍率は全て等しい。どの交換後も三成分の倍率条件を一意に
+（共通スカラーを除き）解いてから、移した六関係を直接比較できる。
+ちょうど三成分なら非零の三辺を保つ行交換・列交換は恒等のみ。
+四成分の場合にも自己比較で得た全ての変換と共通スカラーが全群である。
+交換を含むと二直線上の固有値対は反対となり、単冪性は不可能である。
+\end{proof}

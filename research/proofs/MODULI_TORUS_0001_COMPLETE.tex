@@ -1,0 +1,44 @@
+\subsection{一文字トーラスの全成分}
+\begin{corollary}\label{cor:moduli-torus-0001-complete}
+重み $0001$ のトーラスを持つ AS 点の通常飽和閉包は、次の三十個の
+全 AS 関係空間の既約成分の和である。
+\[
+\begin{array}{c|c|l}
+\dim&\text{成分数}&\text{成分または一般代表の出典}\\\hline
+18&1&Z_{\rm q}\\
+17&3&Z_{\rm scOre},\ Z_{\rm cycOre},\ Y_{953}\\
+16&5&Z_T,\ Z_{0013},\ Z_{\rm ell,inv},    \mathrm{T18}(a)\ (s,p)=(\pm1,1)\\
+15&21&\begin{aligned}
+ &C_{i,1},C_{-i,1},\ Z_{\rm T2,sw},\ \text{T12--T15 の十四成分},\\
+ &\mathrm{T16}\ (s,p)=(\pm1,-1),\ C_{i,-1},C_{-i,-1}
+ \end{aligned}
+\end{array}
+\]
+ここで $Z_{\rm scOre}$ はスカラー Sklyanin--Ore 成分である。
+T12--T15 の十四には $C_{\kappa,\rho}$ の $\kappa,\rho\in\{i,-i\}$ の四成分を含む。
+\end{corollary}
+\begin{proof}
+系\ref{cor:moduli-torus-0001-ore}の Ore 表示と三元の全表 P1--P8, T1--T18 を使う。
+P の八行には命題\ref{prop:moduli-torus-0001-cyclic-boundary}を適用する。
+T1 の三相対成分のうち二つは $Z_{\rm q},Z_{0013}$、三巡回の像は
+$Z_{\rm cycOre}$ の因子である（命題\ref{prop:moduli-quantum-base-ore}）。
+T2--T11 は定理\ref{thm:moduli-torus-0001-twisted-rows}、最後の七行は
+定理\ref{thm:moduli-ore-exceptional-four}, \ref{thm:moduli-torus-0001-last-three}
+が尽くす。これで全係数、全自己同型について右辺への包含が従う。
+
+逆に量子四空間は一般点で T1 基底を持つ。二つの Sklyanin--Ore 成分と楕円反転、
+$C_{\pm i,1}$ は定理\ref{thm:moduli-torus-0001-elliptic}の五成分であり、
+$Y_{953},Z_{\rm T2,sw}$ の一般代表は T2 の Ore 表示である。
+$Z_{0013},Z_T$ の一般代表は定理\ref{thm:moduli-torus-0013}における
+反交換面上の二回の自動同型 Ore 拡大で、いずれも最後の文字だけを独立に拡大できる。
+最後の七行の二定理は表示した各成分の稠密な Ore 族を与える。
+従って全成分が実際に左辺に含まれる。
+
+同一次元の新旧比較で三元基底を使う理由も確認する。
+一般自己同型群の次元が二なら、三平面と補直線の二倍率が単位成分に等しい。
+従って $0001$ の三平面は通常同型の下で内在し、異なる三元分類行の汎用 Ore 族の閉包は
+一致しない。十六次元の $Z_T,Z_{0013}$ は群次元三で互いに相異なり、十七次元の三成分は
+定理\ref{thm:moduli-torus-0001-seventeen}で分離した。
+同じ三元行に残る成分間の相違は上記の各成分定理で示した。
+従って T1 の三巡回因子や別表示の (CO) を再計上することなく表の数を得る。
+\end{proof}

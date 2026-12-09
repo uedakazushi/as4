@@ -1,0 +1,169 @@
+\section{全対象の分類定理と係数からの復元}
+\label{sec:global-classification-atlas}
+$V=k^4$ とする。$\mathcal T$ は、半単純中山が表\ref{tab:global-terminal-index}の七つのスペクトル型を持つ
+明示的な六関係の全許容係数族である。原始十六乗根 $\omega$ を一つ固定し、
+\[
+ i=\omega^4,\qquad \eta=\omega^2,\qquad
+ L=\{1,i,-1,-i\},\quad M=\{\eta,\eta^3\},\quad N=\{\omega,\omega^3\}
+\]
+と置く。表の $\lambda(v_1,v_2,v_3,v_4)$ は中山の固有値の多重集合を表す。
+各 $C\in\mathcal T$ は $T(V)/(R_C)$ と表示される。
+六関係と全閉許容条件の取り出し先は表の直後に指定する。
+右 twist $C^H$ の積は、斉次元について
+$a*b=aH^{\deg a}(b)$ とする。
+
+\begin{theorem}[一回の twist による完全分類]\label{thm:global-classification-atlas}
+基本設定の対象は、次数付き同型を除き、全許容係数にわたり、ちょうど
+\[
+ C^H,\qquad C\in\mathcal T,\quad H\in\Aut_{\mathrm{gr}}(C)
+\]
+で与えられる。二つの表示の関係六平面を
+$R=(I\otimes H^{-1})R_C$、$R'=(I\otimes (H')^{-1})R_{C'}$ とすると、次数一への制限により
+\[
+ \operatorname{Isom}_{\mathrm{gr}}(C^H,(C')^{H'})
+ =\{X\in\GL(V):(X\otimes X)R=R'\}.
+\]
+従ってこれは、全許容点で AS 正則な有限個の明示的係数族による、全対象の分類である。
+\end{theorem}
+
+終端では $\nu_C^4$ はスカラーで、$\nu_C^{16}=I$ である。
+七型を展開すると三十八個の参照スペクトルとなる。
+七も三十八も代数の同型類数・既約成分数ではない。各スペクトルに係数族があり、
+その許容条件を含めたものが $\mathcal T$ である。
+従って、$\nu^{16}=I$ という条件だけを $\mathcal T$ の定義にはしない。
+また $C,H$ は一意ではなく、出力の同型を組 $(C,H)$ の共役だけで判定するとは主張しない。
+同型と自己同型を内在的に扱う標準分解は、別に定理\ref{thm:unipotent-untwist}で与える。
+すなわち $G=(\nu_A)_{\mathrm u}$、$B=A^{G^{-1/4}}$ とすると、
+\[
+ A=B^{G^{1/4}},\qquad
+ \Aut_{\mathrm{gr}}(A)=C_{\Aut_{\mathrm{gr}}(B)}(G).
+\]
+ここで $B$ の中山は半単純であり、中央化群の式はこの標準的な組 $(B,G)$ についての主張である。
+
+\begin{lemma}[中心的な twist の合成]\label{lem:central-twist-composition}
+次数付き代数の列 $A_j=A_{j-1}^{h_j}$ で、各 $h_j$ が
+$\Aut_{\mathrm{gr}}(A_{j-1})$ の中心に属するとする。
+このとき全ての $h_j$ は $A_0$ の互いに可換な自己同型であり、
+$K=h_1\cdots h_m$ に対し $A_m=A_0^K$、$A_0=A_m^{K^{-1}}$ である。
+\end{lemma}
+\begin{proof}
+$h\in\Aut_{\mathrm{gr}}(D)$ と可換な次数付き線型写像について、
+$D$ の積を保つことと $D^h$ の積を保つことは同値である。
+一方向は $f(a*_h b)=f(a)h^{\deg a}(f(b))$、逆は $D=(D^h)^{h^{-1}}$ による。
+従って $h$ が $\Aut_{\mathrm{gr}}(D)$ の中心なら
+\[
+ \Aut_{\mathrm{gr}}(D)
+ =C_{\Aut_{\mathrm{gr}}(D^h)}(h)
+ \subseteq\Aut_{\mathrm{gr}}(D^h).
+\]
+次段の中心元は $h$ と可換なので、この等式により前段の自己同型でもある。
+帰納的に全ての $h_j$ は元の代数の互いに可換な自己同型となり、各段でも保存される。
+可換な $h,h'$ に対し $(D^h)^{h'}=D^{hh'}$ は斉次元の積から直接従う。
+積 $K$ も終端の自己同型であり、その逆 twist が $A_0$ を与える。
+\end{proof}
+
+\begin{table}[htbp]\centering\small
+\caption{終端族を指定する七つのスペクトル型。}\label{tab:global-terminal-index}
+\begin{tabular}{c|l|r}
+\text{中山の固有値}&\lambda\text{ の範囲}&\text{参照数}\\\hline
+$\lambda(1,1,1,1)$&$L$&4\\
+$\lambda(1,1,1,-1)$&$L\cup M$&6\\
+$\lambda(1,1,-1,-1)$&$\{1,i\}\cup M$&4\\
+$\lambda(1,1,i,-1)$&$L\cup\{\eta,\eta^{-1}\}\cup N$&8\\
+$\lambda(1,1,-1,-i)$&$L\cup M\cup N$&8\\
+$\lambda(1,1,i,-i)$&$M\cup N$&4\\
+$\lambda(1,i,-1,-i)$&$\{1,\eta\}\cup N$&4\\
+\end{tabular}
+\end{table}
+
+\paragraph{六関係と許容係数。}
+スカラー中山 $I,-I,\pm iI$ には、それぞれ定理\ref{thm:cy-complete}、
+\ref{thm:scalar-minus-terminal-cover}、\ref{thm:scalar-quarter-all-bases-complete}を使う。
+非スカラーの位数二は定理\ref{thm:direct337-negative-hyperplane-complete}、
+\ref{thm:direct338-positive-hyperplane-complete}と系\ref{cor:semisimple-minus-only}の二対二の全枝、
+位数四は重複度に応じて定理\ref{thm:semisimple-quarter-signed-filtered}、
+\ref{thm:semisimple-quarter-signed-cubic}、\ref{thm:semisimple-fourth-root-two-planes-complete}、
+第\ref{sec:semisimple-fourth-root-binary-plane-complete}節、定理\ref{thm:semisimple-fourth-root-simple}を使う。
+位数八は系\ref{cor:all-two-primary-reference-order-eight}、位数十六は
+定理\ref{thm:direct325-repeated-order16}、\ref{thm:direct323-simple-order16}による。
+三十八の指数四組と証明先は\path{research/CLASSIFICATION_ATLAS.csv}にも記載する。
+各引用先の除外式・例外点を保持し、空と証明した枝は含めない。
+反対代数を使う参照では $R\mapsto\tau R$（$\tau$ は二因子交換）で逆スペクトルの表示を得る。
+円分共役や反対代数を同型とみなすことはなく、重複は最終六平面で判定する。
+
+\begin{proof}[主定理の全被覆と全許容点での正則性]
+補題\ref{lem:resolution}により、対象の解消は線型で、次数一は四次元、二次関係は六次元である。特に二次双対は Hilbert 級数 $(1+t)^4$ の Frobenius 代数である。
+任意の半単純中山の対象に定理\ref{thm:direct321-bounded-spectra}を適用する。一回以下の対角自己同型の逆 twist で、位数 $q$ が
+$1,2,3,4,5,6,7,8,10,12,14,16,20,28$ の一つである参照に移る。
+定理\ref{thm:direct327-two-primary-components}の証明における次の辺は、奇数部分を取る中山の冪による逆 twist、または実支持のトーラスによる逆 twist であり、停止しない各辺の先の位数は真の約数である。実際、奇数部分 $m$ を除く辺では $g=\nu^k$ がトップを固定し、$\nu^{1-4k}$ の位数は $q/\gcd(q,1-4k)=q/m$ となる。
+成分群の辺では実支持を固定する対角群が関係を保ち、その単位成分で四乗根を取れる。
+従って成分の位数 $c<q$ を持つ代表へ実際に移れる。どちらの辺も逆向きには移った代数の自己同型を使える。
+$q\le28<2^5$ なので四辺を超える真の約数列はない。従って最初の辺と合わせて五辺で七十四参照に至る。この経路は通常の次数付き自己同型 twist のみを用いる。
+さらに定理\ref{thm:direct342-multigraded-cocycle-descent}の通常対角 twist を使う。
+真の位数、相異なる固有値の数、指数四組の辞書順を順に比較する下降は停止し、
+位数別に $1,4,14,11,8$ 個、合計三十八参照へ至る。
+これを同じ $\omega$ の冪で書き直したものが表\ref{tab:global-terminal-index}である。
+同位数の下降も加わるので、五辺という評価は七十四参照までの段数に限る。
+
+位数 $1,2,4$ の振分けは定理\ref{thm:seven-semisimple-base-spectra}と系\ref{cor:semisimple-four-base-spectra}、\ref{cor:semisimple-two-base-spectra}の証明による。系\ref{cor:semisimple-minus-only}が最後まで残した負恒等も本稿の定理\ref{thm:scalar-minus-terminal-cover}で尽くした。位数 $8,16$ を含む各終端の六関係と全許容閉係数は上に指定した引用先による。この代入により半単純基底を作るときの未決の存在条件が消える。
+
+この下降を一回の twist にまとめる。補題\ref{lem:naturality}より、全次数付き自己同型は
+中山行列と可換する。従って、半単純中山の各固有空間上でスカラーとなる自己同型は
+現在の自己同型群の中心に属する。
+定理\ref{thm:direct321-bounded-spectra}の群 $D$ はまさにこのような固有空間別スカラーの群であり、
+四乗根 $g\in D^\circ$ による下降は中心的である。
+定理\ref{thm:direct326-component-spectra}でも各段の固有空間と実支持から同じ構成を行う。
+定理\ref{thm:direct327-two-primary-components}の残る辺は中山の冪なので、これも中心的である。
+定理\ref{thm:direct342-multigraded-cocycle-descent}の通常 twist は、現在の固有空間の文字数で定めた
+次数群 $G_S$ の指標による。従って各固有空間上でスカラーであり、追加の下降も中心的である。
+固有値が合流しても、次段ではその時点の固有空間を用いるため、この論証は変わらない。
+
+一般の対象 $A$ では、まず定理\ref{thm:unipotent-untwist}により
+$A^{G^{-1/4}}$、$G=(\nu_A)_{\mathrm u}$ に移る。この初期 twist も中心的である。
+実際、中山の自然性からその単冪部分と一意的な単冪四乗根も全自己同型と可換する。
+これに上の有限下降を続けて終端 $C\in\mathcal T$ へ至る。
+補題\ref{lem:central-twist-composition}により、下降元の積の逆である
+一つの $H\in\Aut_{\mathrm{gr}}(C)$ で $A\simeq C^H$ を得る。
+終端を表の表示へ同定するときは $H$ も同時に輸送する。
+
+六関係を独立な列で書き、$D_R$ を全零化空間の行基底とする。
+終端 $C$ の $R=R_C$ から一回の twist を作るパラメータ式は
+\[
+ D_R(H\otimes H)R=0,\qquad u\det H=1,\qquad
+ R'=(I\otimes H^{-1})R,\qquad D'=D_R(I\otimes H). \tag{GA1}
+\]
+前二式は $H$ が $C$ の自己同型であることと同値である。これは $H$ の可逆性、$\ker D_R=\operatorname{im}R$ および両六平面の次元からである。右 twist は $x*y=xH^{\deg x}(y)$ なのでその二次関係と零化行列は後二式となる。$H$ を実際の全自己同型から取れば、上で合成した全ての復元を含む。余分に得る表示も全て正則である。実際、次数付き加群の twist 同値は自由加群の次数シフトと線型自由解消を保ち、二次双対は $E^{(H^*)^{-1}}$ になる。相補次数 $i,4-i$ の Frobenius 対合は、右因子に可逆な $((H^*)^{-1})^i$ を挿入したものなので完全である。従って全許容点で Koszul 性・大域次元四・AS-Gorenstein 性が保たれる。次数付きベクトル空間は同じなので成長と Hilbert 級数も保たれる。これに整域性や noetherian 性の追加仮定は要らない。
+
+基底や零化行列を取り出すピボットは全ての非零最大小行列式の有限個の開集合で扱える。
+終端の明示的許容条件に式 \textup{(GA1)} を加えるだけなので、構成は有限個の係数族となる。
+出力の中山に半単純性を課したり、閉点を一般点へ移したりする必要はない。
+\end{proof}
+
+\begin{proof}[全同型と標準単冪分解の係数表示]
+定理\ref{thm:unipotent-untwist}により任意の対象 $A$ の中山の乗法的 Jordan 分解を $S G$ と書くと、$B=A^{G^{-1/4}}$ は半単純中山 $S$ を持つ。逆に半単純基底 $B$ での復元は
+\[
+ \begin{aligned}
+ &(G-I)^4=0,\qquad D_{R_B}(G\otimes G)R_B=0,\qquad N=G-I,\\
+ &H=I+N/4-3N^2/32+7N^3/128,\qquad R_A=(I\otimes H^{-1})R_B .
+ \end{aligned} \tag{GA2}
+\]
+定理\ref{thm:finite-unipotent-atlas}の一変数単冪群の議論により $H$ は実自己同型で $H^4=G$、トップの指標は一である。従って全許容点が対象となり、全被覆も上の標準解除から従う。
+半単純基底を係数で選ぶときも条件は有限である。四次 Koszul 空間
+$\bigcap_{a+b=2}V^{\otimes a}R_BV^{\otimes b}$ の一次元の生成元から本稿の巡回式で中山行列を復元し、
+可逆な基底変換で対角になることを課せばよい。この条件は標準分解を利用する場合のもので、
+主定理の一回の twist による出力条件には含めない。
+
+二つの最終表示の関係を $R_A,R_{A'}$ とする。$X$ は未知の四次行列、$u$ は一変数として
+\[
+  \big(\operatorname{entries}D_{R_{A'}}(X\otimes X)R_A,\;
+                 u\det X-1\big)\ne(1) .                     \tag{GA3}
+\]
+これが同型の存在と同値である。次数一で生成される二次代数の同型は次数一で可逆で、関係六平面を他方に移すことが必要十分である。代数閉体上の零点定理が可逆行列の存在をイデアル判定に変える。係数を与えた各点で高々十七変数・六十一生成元を用い、全ての零点の $X$ が全同型である。
+
+さらに基底対 $(B,G),(B',G')$ に対して
+\[
+ XG=G'X,\qquad D_{R_{B'}}(X\otimes X)R_B=0,\qquad u\det X=1 . \tag{GA4}
+\]
+同型は中山の Jordan 成分を運ぶので、標準解除を通して式 \textup{(GA3)} の同型は全て \textup{(GA4)} に一致する。逆向きには $XH=H'X$ により twist の積を保つ。$B'=B$ とすれば \textup{(GA4)} の可解性は実自己同型群内での二つの単冪の共役と同値である。さらに $G'=G$ とすると零点の $X$ が中央化群全体であり、これが $\operatorname{Aut}_{\rm gr}(A)$ である。群演算は行列積、逆は $u\operatorname{adj}(X)$ で与えられる。表示間の標識の一致や生成元の置換形を先に要求しないため、族内外の全ての同一視を含む。
+\end{proof}
+

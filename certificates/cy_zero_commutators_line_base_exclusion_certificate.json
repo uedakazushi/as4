@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "scope": "Complete exclusion of the zero-commutator CY line-base projection U=<a²,ab,b²,bc,ac-bd,ad>, including every nondegenerate marked quadric relation.",
+  "full_mixed_dimension": 22,
+  "full_mixed_matrix": "Matrix([[x0, x1, x2, -x14/2 + x4/2, -x17/2 + x5/2, -x18/2 - x21/2], [x3, x4, x5, -x11 + 2*x7, x14 + 2*x8, x16 - x20], [x6, x7, x8, x9, x10, x13/2 + x15/2], [x11, x15, x16, x12, x13, 0], [x14, -x20, -x21, x15, x16, 0], [x17, x18, x19, x20, x21, 0]])",
+  "C0": "Matrix([[0, 1/8, 0, 0, 1/8, 0], [1/8, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [1/8, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]])",
+  "external_binary_quadric": [
+    "-x18/2 - x21/2",
+    "x16 - x20",
+    "x13/2 + x15/2"
+  ],
+  "rank_bound_identity": "D[1,5]+D[4,5]=2*(v1^2-4*v0*v2)",
+  "full_normalizing_action": {
+    "source": "diag(T,T^-transpose), T in GL2",
+    "SS_scale": "t0*t3 - t1*t2",
+    "external_action": "Sym²(T)*v/det(T)^2"
+  },
+  "rank0_obstruction": "All relations vanish after killing a,b; quotient k<c,d> has exponential growth.",
+  "rank1_normalization": {
+    "x18": "-x21 - 2",
+    "x16": "0",
+    "x13": "0",
+    "x12": "0",
+    "x15": "0",
+    "x20": "0",
+    "g": "2*x11"
+  },
+  "rank1_small_equations": [
+    "x10*x21",
+    "x7*(x21 + 2)",
+    "x10*(x21 + 2) + x11 - x21*x7",
+    "x11*(x21 + 1) - 2*x21*x7"
+  ],
+  "polynomial_certificates": [
+    "e4-(z+1)e3-(z-3)e2+(z+3)e1=6u-2w",
+    "z*(6u-2w)+2e1-6e2=-12u"
+  ],
+  "forced_coefficients": [
+    "x9=0",
+    "x7=0",
+    "x10=0",
+    "x11=0"
+  ],
+  "rank1_obstruction": "The actual relation column0 equals a², so the degree5 relation path contradicts AS4.",
+  "limitations": [
+    "The five finite-base pencil projections and CI(2,3), CI(2,4) image cases remain.",
+    "Independent audit and full novelty search remain incomplete."
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "records": [
+    {
+      "path": "work/6694_global_original_L_nine_unit_prefix_residual.bin",
+      "source_columns": 812,
+      "target_columns": 3,
+      "targets": [
+        {
+          "key": 6000,
+          "rows": 477,
+          "terms": 23978,
+          "max_k_degree": 14,
+          "max_tau_degree": 9,
+          "max_total_parameter_degree": 22
+        },
+        {
+          "key": 6001,
+          "rows": 477,
+          "terms": 27498,
+          "max_k_degree": 15,
+          "max_tau_degree": 10,
+          "max_total_parameter_degree": 23
+        },
+        {
+          "key": 6002,
+          "rows": 477,
+          "terms": 24793,
+          "max_k_degree": 14,
+          "max_tau_degree": 10,
+          "max_total_parameter_degree": 22
+        }
+      ],
+      "total_target_terms": 76269,
+      "bytes": 292860944,
+      "sha256": "c7d0b567d297dbb6d11810ae85420f34e96c86c3d1915fcc01a611484d1073bb"
+    },
+    {
+      "path": "work/6699_global_L_after_constant_shears_unit_prefix_residual.bin",
+      "source_columns": 803,
+      "target_columns": 3,
+      "targets": [
+        {
+          "key": 6000,
+          "rows": 468,
+          "terms": 23996,
+          "max_k_degree": 14,
+          "max_tau_degree": 9,
+          "max_total_parameter_degree": 22
+        },
+        {
+          "key": 6001,
+          "rows": 468,
+          "terms": 27503,
+          "max_k_degree": 15,
+          "max_tau_degree": 10,
+          "max_total_parameter_degree": 23
+        },
+        {
+          "key": 6002,
+          "rows": 468,
+          "terms": 24807,
+          "max_k_degree": 14,
+          "max_tau_degree": 10,
+          "max_total_parameter_degree": 22
+        }
+      ],
+      "total_target_terms": 76306,
+      "bytes": 290242030,
+      "sha256": "343386558e40111fc462ab15e1439cc8157aa267557619f70a9a33a2b20a94db"
+    },
+    {
+      "path": "work/6703_global_L_forced_first_shear_pivot_residual.bin",
+      "source_columns": 811,
+      "target_columns": 3,
+      "targets": [
+        {
+          "key": 6000,
+          "rows": 476,
+          "terms": 29803,
+          "max_k_degree": 15,
+          "max_tau_degree": 10,
+          "max_total_parameter_degree": 24
+        },
+        {
+          "key": 6001,
+          "rows": 476,
+          "terms": 34804,
+          "max_k_degree": 16,
+          "max_tau_degree": 11,
+          "max_total_parameter_degree": 25
+        },
+        {
+          "key": 6002,
+          "rows": 476,
+          "terms": 31428,
+          "max_k_degree": 15,
+          "max_tau_degree": 11,
+          "max_total_parameter_degree": 24
+        }
+      ],
+      "total_target_terms": 96035,
+      "bytes": 415315594,
+      "sha256": "5085b699aa760491b73296607a3232328c7d4ad074c49d89c0bbb8117575f993"
+    }
+  ],
+  "seconds": 30.923352718993556
+}

@@ -1,0 +1,44 @@
+\begin{proposition}[中心二元成分の認定点における唯一性]\label{prop:moduli-central-binary-double}
+(CBII3) の点 $p$ を通る $\XX$ および $\overline\UU$ の既約成分は
+$Z_{\rm cb}$ に限る。必要条件スキームの完備局所環は
+\[
+ \widehat{\mathcal O}_{\XX,p}\simeq k[[u_1,\ldots,u_{17},e]]/(e^2).
+\]
+特にこの点の被約 AS 閉包は滑らかである。
+\end{proposition}
+\begin{proof}
+まず (CBII1) の一般点に沿って $\dim T\XX\ge18$ を示す。
+$R$ を六平面、$M$ を巡回トップの対称な二対二行列、$K=R^\perp=\ker M$ と置く。
+階数六の接条件は $\delta M|_{K\times K}=0$ である。これを満たす横断変分を
+全係数に共通に一つ書ける。次の語とその巡回移動に表の値を取り、他の値を零とする。
+\[
+\begin{array}{c|rrrrrr}
+ &aaab&abbb&aacc&bbcc&aadd&bbdd\\\hline
+ \delta w&-r^2&r^2&-fr^2&fr^2&-gr^2&gr^2\\
+\end{array}\qquad
+\begin{array}{c|rrrr}
+ &abcd,abdc&acac&adad&acbd\\\hline
+ \delta w&-(f+g)\lambda r&-2f\lambda&2f\lambda&-(f-g)r
+\end{array}
+\]
+(CBII2) の単位行を $P$、残る行を $F$ とし、座標挿入を $E_P,E_F$ と書けば
+$K$ の基底行列は $K_0=E_F-E_P R_F^{\mathsf T}$ である。
+上表を代入すると $K_0^{\mathsf T}\delta M K_0=0$ となる
+（\path{code/verify_moduli_central_binary_double.py}）。
+元のトップでは $a,b$ は合計二回以下しか使われない。
+従って係数変分でも一文字だけを置き換える軌道変分でも
+$aaab$ の係数は零である。$-r^2\ne0$ によりこの変分は既知の十七方向と独立である。
+
+これらの方向は $T_R\XX$ に単射する。実際、双対数環上の巡回形式で階数六の
+可逆小行列と Schur 補の消滅を保てば、その列像は直和因子の六平面になる。
+巡回性により一文字縮約の像は $VR\cap RV$ にあり、特殊ファイバーで独立な
+四縮約は双対数環上でも直和因子を張る。三次積の核にこれらの四つの独立な
+持ち上げがあるので $45$ 次小行列式は全て消える。
+さらに六平面の変分が零なら四次形式の変分も一定の $K_4(R)$ に入り、
+この空間は一次元なので射影変分は零である。これで単射を得た。
+基底変換と上半連続性により、滑らかな係数源の飽和像に沿う全点で接次元は十八以上である。
+
+(CBII3) で像微分の階数は十七、(CBII6) の二次係数は $-4500$ である。
+従って系\ref{cor:moduli-excess-one-double}を $e=18$ に適用すれば所要の完備局所環を得る。
+既に $Z_{\rm cb}$ が十七次元成分なので、この点の被約芽を尽くす。
+\end{proof}

@@ -1,0 +1,14 @@
+{
+  "status": "WIP_NO_NEW_NECESSITY_THEOREM",
+  "exact_pivots_total": 899,
+  "targets_zero": 0,
+  "scratch_state": {
+    "path": "work/3611_III_degree_first_probe_state.bin",
+    "bytes": 664452869,
+    "sha256": "24ae70c95c7e548f3005a3ee8f5b27a4904033e1cf2b091cbd6c19534291036e",
+    "committed": false
+  },
+  "PML_status": "TIMEOUT450_NO_QQ_CONCLUSION",
+  "LLL_nontrivial_identity_status": "REJECTED",
+  "summary": "WIP3613: formal637 and all matching PDFs remain complete; global AS4 classification OPEN. III shared-denominator LLL on 119-bit CRT recovers only row225, which is the trivial target dependency f12=(ell^2-2ell/3+1/3)f8, not a Pfaffian necessity identity. Row60 proposals all fail actual QQ identity checks; rejected. Exact degree/height-first elimination adds15 pivots to884 (899 total), all14 targets nonzero, degree57/112-bit coefficients; no necessity proof. Reduced PML uses corrected1608 sources and13 targets (drop redundant12, exact QQ check), 1621x2120/615329 entries. Timeout450 seconds, no kernel returned/no result adopted. Next instrument kernel construction versus canonical Popov reduction and save raw kernel before expensive normalization; avoid blind CRT prime batches. Original-frame QQ replay remains required for any theorem."
+}

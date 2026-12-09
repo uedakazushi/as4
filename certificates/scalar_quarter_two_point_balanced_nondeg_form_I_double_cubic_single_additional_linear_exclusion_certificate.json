@@ -1,0 +1,83 @@
+{
+  "status": "PASS_GENERIC_DOUBLE_SINGLE_ADDITIONAL_A0_FOUR_POINT_SET_NON_AS",
+  "scope": "Geometric generic double-root first-I coefficients x=r²+2/r,y=2r+r^-2,t=T, k=r³,tau=T². On original Punit rank6 candidate points, assuming ONLY additional A0 from parent769 implies A1=A2=0. Thus exactly four geometric candidate points AS A SET, all NONAS; both Nakayama signs. A0 necessity is NOT proved.",
+  "only_A0_assumed": true,
+  "A0_necessity_for_all_original_candidates_proved": false,
+  "fresh_original_N_C_Q_P_and_one_flag_eight_space": true,
+  "five_Q_relations_and_six_by_eight_ratio_pencil_checked": true,
+  "generic_kernel_m0_m1_coordinates_identically_zero": true,
+  "all_maximal_minor_common_factors": [
+    {
+      "factor": "k*u + u - 1",
+      "multiplicity": 1,
+      "u_degree": 1
+    },
+    {
+      "factor": "k^3*u - k^2*tau*u + 3*k^2*u - k^2 - k*tau*u + 3*k*tau - k*u - 3*u + 1",
+      "multiplicity": 1,
+      "u_degree": 1
+    },
+    {
+      "factor": "k^2*tau*u - 8*k^2*u + k*tau*u - 4*k*u + 8*k - 2",
+      "multiplicity": 2,
+      "u_degree": 1
+    }
+  ],
+  "three_rational_ratio_values_distinct_over_generic_base": true,
+  "infinity_rank_six_forces_m0_m1_zero": true,
+  "all_three_exception_P_m1_identities_all_parameter_coefficients_checked": true,
+  "exception_rows": [
+    15,
+    15,
+    35
+  ],
+  "exception_source_counts": [
+    14,
+    14,
+    30
+  ],
+  "remaining_A1_A2_pointwise_necessary_from_A0": true,
+  "conditional_candidate_point_set_exactly_four_all_non_AS_by769": true,
+  "reduced_candidate_scheme_asserted": false,
+  "all_closed_coefficient_theorem": false,
+  "full_original_double_candidate_exhaustion": false,
+  "external_CAS_or_FireFly_used": false,
+  "stages": [
+    {
+      "source": "5889_build_double_surface_global_split_model.py",
+      "elapsed": 1.5753653519932413
+    },
+    {
+      "source": "5954_one_flag_eight_Q_export.py",
+      "elapsed": 3.1008715109928744
+    },
+    {
+      "source": "5966_eight_one_flag_pencil.py",
+      "elapsed": 4.422580868995283
+    },
+    {
+      "source": "5967_eight_ratio_kernel_and_binary_gcd.py",
+      "elapsed": 11.894079109988525
+    },
+    {
+      "source": "5968_eight_ratio_exception_factors.py",
+      "elapsed": 12.464968978994875
+    },
+    {
+      "source": "5974_replay_eight_exception_literals.py",
+      "elapsed": 20.86449131599511
+    }
+  ],
+  "independent_audit": "pending",
+  "novelty": "unsearched",
+  "full_AS4_complete": false,
+  "seconds": 21.256198524002684,
+  "input_sha256": "9fa366d80f0f13d2a99321998a0f5927a8291c3904b7e1fc558729e57ba069f7",
+  "pinned_files": 554,
+  "limitations": [
+    "A0 is an ADDITIONAL ASSUMPTION; its necessity for all original candidates remains unproved.",
+    "Geometric generic coefficient base only; exceptional closed coefficient values are not classified.",
+    "Conclusion concerns geometric candidate points as a SET. No reduced-scheme or infinitesimal claim.",
+    "Full original double-surface exhaustion, all-closed AS absence, fullAS4 classification, independent audit and novelty remain open."
+  ]
+}

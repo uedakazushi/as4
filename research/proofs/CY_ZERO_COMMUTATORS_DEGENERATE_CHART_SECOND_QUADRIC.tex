@@ -1,0 +1,208 @@
+\clearpage
+\section{退化接空間からの第二二次関係と零交換子CY型の完結}
+\label{sec:cy-zero-commutators-degenerate-chart-second-quadric}
+前節で残した高次数完全交差の可能性を、六二次式系そのものの局所表示から排除する。
+
+\begin{theorem}\label{thm:cy-zero-commutators-degenerate-chart-second-quadric}
+六つの独立な二次式の空間 $U\subset k[a,b,c,d]_2$ が階数六の二次関係 $Q$ を持つとする。
+対応する有理写像 $\phi:\mathbb P^3\dashrightarrow V(Q)$ の微分が階数三で、
+その像上の接二次形式が退化する点が存在するなら、$U$ は $Q$ と独立な第二の二次関係を持つ。
+この結論は接形式が一般点で退化する場合だけでなく、上記の一点が存在すれば成立する。
+\end{theorem}
+
+\begin{proof}
+\paragraph{退化接空間の全規格化}
+指定した点を $(1:0:0:0)$ とし、その像を $(1:0:\cdots:0)$ とする。
+階数六の形式をWitt分解して
+\[
+ Q=z_0z_5-z_1z_2-z_3z_4
+ \tag{DC1}
+\]
+と書く。接二次空間は非退化四次元であるから、その三次元部分空間の根基は高々一次元である。
+従って退化制限の階数は正確に二である。
+根基と残る双曲平面を基底に取れば、微分像を $z_4=0$、制限形式を $z_1z_2$ にできる。
+微分の階数三により、対応する三つの一次式を独立な座標 $b,c,d$ と取れる。
+$Q(q)=0$ の $a^3$ 係数は $q_5$ に $a$ の一次項がないことを与える。
+$q_0$ の $a$ 一次項を $a$ の平行移動で消すと、全表示は
+\[
+\begin{gathered}
+ q_0=a^2+h,\quad q_1=ab+f_1,\quad q_2=ac+f_2,\quad
+ q_3=ad+f_3,\quad q_4=f_4,\quad q_5=bc,\\
+ cf_1+bf_2+df_4=0,\qquad hbc=f_1f_2+f_3f_4
+\end{gathered}\tag{DC2}
+\]
+となる。$h,f_j$ は $b,c,d$ の二次式であり、$q_5=bc$ は $a^2$ 係数から従う。
+ここまでの変換は全て可逆な線型変換である。
+
+三次式のシジジーの全解は
+\[
+ f_1=b\ell+dm,\qquad f_2=-c\ell+dn,\qquad f_4=-cm-bn,
+ \qquad \ell,m,n\in k[b,c,d]_1
+ \tag{DC3}
+\]
+である。実際、$d=0$ で互いに素な $b,c$ の整除性を使うと
+$f_1=b\ell$, $f_2=-c\ell$ を法 $d$ で得て、残りを $dm,dn$ と置けば第三式も従う。
+表示の冗長性は一つの定数 $s$ による
+\[
+ (\ell,m,n)\longmapsto(\ell+sd,m-sb,n+sc)
+ \tag{DC4}
+\]
+だけである。係数写像の階数八と三次式への写像の階数十も厳密計算で確認する。
+
+(DC2)の最後の式を $b=0$ および $c=0$ で制限すると、それぞれ
+\[
+ \begin{aligned}
+ &m|_{b=0}\,(d^2n-cd\ell-cf_3)|_{b=0}=0,\\
+ &n|_{c=0}\,(bd\ell-bf_3+d^2m)|_{c=0}=0
+ \end{aligned}\tag{DC5}
+\]
+を得る。二変数多項式環は整域なので、各行の一方の因子は恒等的に零である。
+$m\in(b)$ かつ $n\in(c)$ なら $f_4$ が $bc$ に比例し、$q_4,q_5$ の独立性に反する。
+残る三枝を以下で全て処理する。
+
+\paragraph{$m\notin(b)$、$n\notin(c)$ の枝}
+(DC5)の第二因子がともに恒等的に零である。
+その全係数を比較すると、$m_d=n_d=0$ かつ $n_c-m_b=2\ell_d$ となる。
+(DC4)で $\ell_d=0$ とすれば
+\[
+\begin{gathered}
+ \ell=\alpha b+\beta c,\quad m=\mu b+\nu c,\quad
+ n=\xi b+\mu c,\quad \nu\xi\ne0,\\
+ f_3=\alpha bd-\beta cd+\mu d^2+\kappa bc
+\end{gathered}\tag{DC6}
+\]
+を得る。これは係数が消える点を除外した一般解ではなく、二つの三次恒等式の全解である。
+検証器はその八個の線型条件と(DC6)の規格化前の条件の行空間が一致することを確認する。
+
+$A=a+\mu d+\alpha b-\beta c$ と置き、標的の基底を可逆に変えると、六二次式は
+\[
+\begin{aligned}
+ p_0&=A^2+\nu\xi d^2,&p_1&=Ab+\nu cd,&p_2&=Ac+\xi bd,\\
+ p_3&=Ad,&p_4&=-\xi b^2-\nu c^2,&p_5&=bc
+\end{aligned}\tag{DC7}
+\]
+となる。具体的には $p_1=q_1-2\beta q_5$、$p_2=q_2+2\alpha q_5$、
+$p_3=q_3-\kappa q_5$、$p_4=q_4+2\mu q_5$、$p_5=q_5$ とし、
+\[
+ p_0=q_0+2\alpha q_1-2\beta q_2+2\mu q_3-\kappa q_4
+       -2(2\alpha\beta+\kappa\mu)q_5
+\]
+とすればよい。この六次元基底変換の行列式は一である。
+(DC7)には二つの独立な関係
+\[
+ p_0p_5-p_1p_2-p_3p_4=0,\qquad
+ p_0p_4+\xi p_1^2+\nu p_2^2-4\nu\xi p_3p_5=0
+ \tag{DC8}
+\]
+がある。独立性は $p_0p_4$ の係数を見れば分かる。
+従って二次関係の次元は少なくとも二である。
+
+\paragraph{片方だけが整除される枝}
+$b,c$ および $f_1,f_2$ を交換すれば二枝は移り合うので、$m\in(b)$、$n\notin(c)$ とする。
+(DC4)により $m=0$ とできる。
+(DC5)の第二行から $f_3=d\ell+ct$、$t\in k[b,c,d]_1$ を得る。
+$A=a+\ell$ と置くと、六二次式は
+\[
+\begin{gathered}
+ q_0=A(A-2\ell)-nt,\quad q_1=bA,\quad
+ q_2=c(A-2\ell)+dn,\\
+ q_3=dA+ct,\quad q_4=-bn,\quad q_5=bc
+\end{gathered}\tag{DC9}
+\]
+である。これらは、符号と順序を除いて、二つの一次式ベクトル
+\[
+ u=(A,n,-c,0)^{\mathsf T},\qquad
+ v=(t,A-2\ell,d,b)^{\mathsf T}
+ \tag{DC10}
+\]
+の外積 $u\wedge v$ の六成分である。
+
+$\ell=\ell_b b+\ell_c c+\ell_d d$、$n=n_b b+n_c c+n_d d$、
+$t=t_b b+t_c c+t_d d$ とする。
+$x=(A,b,c,d)^{\mathsf T}$ に関する $\alpha u+\beta v$ の係数行列の行列式は
+\[
+ \beta\{n_d\alpha^3+(n_c-2\ell_d)\alpha^2\beta
+                -(2\ell_c+t_d)\alpha\beta^2-t_c\beta^3\}.
+ \tag{DC11}
+\]
+これが零多項式でない場合と、恒等的に零の場合に分ける。
+
+恒等的に零なら
+\[
+ n_d=0,\quad n_c=2\ell_d,\quad t_d=-2\ell_c,\quad t_c=0,
+ \qquad n_b\ne0
+ \tag{DC12}
+\]
+となる。最後の非零条件は $n\notin(c)$ から従い、新しい一般点仮定ではない。
+$X=A-2\ell_c c$ と置くと、$U$ は次の六式の空間に等しい。
+\[
+ b^2,\quad bX,\quad bc,\quad Xd,\quad cX+n_bbd,\quad X^2.
+ \tag{DC13}
+\]
+例えば $b^2=-(q_4+2\ell_dq_5)/n_b$、$bX=q_1-2\ell_cq_5$、
+$Xd=q_3-t_bq_5$、$cX+n_bbd=q_2+2\ell_bq_5$ であり、最後の式は
+\[
+ X^2=q_0+2\ell_bq_1+2\ell_dq_3-2\ell_cq_2
+          +n_bt_b b^2-4\ell_b\ell_cq_5
+\]
+で与えられる。この基底変換の行列式は符号を除いて $n_b^{-1}$ であり、可逆である。
+(DC13)では最初、第二、最後の式に $(b^2)(X^2)-(bX)^2=0$ の階数三の関係がある。
+元の関係は階数六なので、この新しい関係は独立である。
+
+\paragraph{可逆元を持つ一次式行列鉛筆}
+(DC11)が恒等的に零でなければ、体が無限であることから
+ある一次結合 $\alpha u+\beta v$ の係数行列は可逆である。
+これを第一ベクトルにし、独立な一次結合を第二ベクトルに取る。
+外積は非零定数倍になるだけである。
+次いで第一ベクトルを四つの入力座標 $x$ に取ると、第二はある定数行列 $T$ による $Tx$ である。
+従って $U$ は $x\wedge Tx$ の六成分の空間となる。
+
+六成分が独立であることから $T$ は巡回行列である。
+実際、$T$ が巡回でなければ、代数閉体上のJordan標準形により、
+ある固有値 $\lambda$ に対して独立な二つの左固有ベクトル $\alpha,\beta$ がある。
+すると非零の交代形式 $\alpha\wedge\beta$ が
+\[
+ (\alpha\wedge\beta)(x,Tx)
+ =\alpha(x)\beta(Tx)-\beta(x)\alpha(Tx)=0
+\]
+を与え、六成分の一次独立性に反する。
+ここで、各固有値にJordanブロックが一つだけであることと、最小多項式の次数が四であること、
+および巡回ベクトルの存在は同値である。
+
+$\bigwedge^4 k^4\simeq k$ を一つ固定し、$\bigwedge^2 k^4$ 上の二つの二次形式
+\[
+ Q_0(z)=z\wedge z,\qquad Q_T(z)=z\wedge(\bigwedge^2T)z
+ \tag{DC14}
+\]
+を考える。$z=x\wedge Tx$ では
+$(\bigwedge^2T)z=Tx\wedge T^2x$ なので、両形式は零になる。
+一方、巡回ベクトル $w$ を選んで $z=w\wedge T^2w$ と置けば
+\[
+ Q_0(z)=0,\qquad
+ Q_T(z)=w\wedge T^2w\wedge Tw\wedge T^3w\ne0.
+ \tag{DC15}
+\]
+従って $Q_0,Q_T$ は独立である。
+これは $T$ の対角化可能性や可逆性を仮定せず、全てのJordan特殊値を含む。
+検証器は一般の十六係数行列による外積恒等式と、
+巡回基底で(DC15)の値が $-1$ になることを厳密に確認する。
+
+以上で(DC5)の全分岐に第二の二次関係を得た。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-zero-commutators-complete}
+零交換子CY型の対象AS正則代数の対称射影像は、必ず $CI(2,2)$ である。
+従って像が $CI(2,3)$ または $CI(2,4)$ となる対象は存在しない。
+零交換子CY型全体は定理\ref{thm:cy-zero-commutators-ci22-complete}の一覧で尽くされ、
+同定理とその参照先が全存在条件、全特殊値、通常同型条件、全次数付き自己同型群を与える。
+\end{corollary}
+\begin{proof}
+像の帰着定理により三次元像であり、標数零なので一般点で微分の階数は三である。
+その像上の接二次形式が非退化となる点があれば、非退化接空間定理から $CI(2,2)$ となる。
+そのような点がなければ本定理から二次関係が少なくとも二つある。
+像の帰着定理の $CI(2,3),CI(2,4)$ では二次関係は一次元なので、いずれも不可能である。
+残る $CI(2,2)$ の全分類は前節に揃っている。
+\end{proof}
+
+この完結は零交換子CY層に関するものである。一般の中山自己同型の残余層、
+既存証明の独立監査および新規性調査を含む全AS4分類は、引き続き別の証明義務である。

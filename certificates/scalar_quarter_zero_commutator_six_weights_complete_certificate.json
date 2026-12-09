@@ -1,0 +1,387 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written;independent audit pending;novelty unsearched",
+  "scope": "Scalar +/-i,c0,four independent base points,at most six repeated multidegrees.",
+  "method": "Exact rational Singular SlimGB replay of the global inverse-parameter ideal;12 exact cyclotomic candidate-to-Ore isomorphisms.",
+  "singular_version": "4.4.1",
+  "groebner_script_sha256": "bf8ef1f0a51e6d6b9d3f7fad62b696c25ccf9f4f6410b3d32ebb633bdf4b8a0b",
+  "targets": [
+    "g**2 + g + 1",
+    "z1 + z17 + z7",
+    "g*z7 - z17",
+    "g*z10 - z14",
+    "g*z8 - z11",
+    "-z11 + z4 - z8",
+    "z10 - z11 - z14 + 3*z5 + z8",
+    "-g**2 + z17**3",
+    "g*z17 + 4*z10*z8",
+    "g*z17**2 + 2*z10 + z8"
+  ],
+  "candidate_maps": [
+    {
+      "exponent": 1,
+      "sign": 1,
+      "maps": [
+        {
+          "label": "T15",
+          "permutation": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 1,
+      "sign": -1,
+      "maps": [
+        {
+          "label": "T14",
+          "permutation": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            2,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 2,
+      "sign": 1,
+      "maps": [
+        {
+          "label": "T14",
+          "permutation": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 2,
+      "sign": -1,
+      "maps": [
+        {
+          "label": "T15",
+          "permutation": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            2,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 4,
+      "sign": 1,
+      "maps": [
+        {
+          "label": "T15",
+          "permutation": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 4,
+      "sign": -1,
+      "maps": [
+        {
+          "label": "T14",
+          "permutation": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            2,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 5,
+      "sign": 1,
+      "maps": [
+        {
+          "label": "T14",
+          "permutation": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 5,
+      "sign": -1,
+      "maps": [
+        {
+          "label": "T15",
+          "permutation": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            2,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 7,
+      "sign": 1,
+      "maps": [
+        {
+          "label": "T15",
+          "permutation": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 7,
+      "sign": -1,
+      "maps": [
+        {
+          "label": "T14",
+          "permutation": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            2,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 8,
+      "sign": 1,
+      "maps": [
+        {
+          "label": "T14",
+          "permutation": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "label": "T14",
+          "permutation": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "exponent": 8,
+      "sign": -1,
+      "maps": [
+        {
+          "label": "T15",
+          "permutation": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "label": "T15",
+          "permutation": [
+            2,
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusion": "The six-weight complete directed triangle consists of precisely two nonisomorphic TypeE Ore algebras. At most six weights:quantum,B_m,H_alpha,E_omega,E_omega^2.",
+  "limitations": [
+    "The necessary elimination step is a replayed exact CAS algorithm,not an expanded ideal-membership multiplier certificate. Singular is an additional required dependency.",
+    "Seven or more weights,other base geometries,independent audit and global classification remain open."
+  ]
+}

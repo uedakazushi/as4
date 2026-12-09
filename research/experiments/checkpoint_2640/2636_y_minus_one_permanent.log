@@ -1,0 +1,50 @@
+NATIVE DEGREE 2 dimension 6 elapsed 0.012488054999948872
+NATIVE DEGREE 3 dimension 4 elapsed 0.11906957099995452
+NATIVE DEGREE 4 dimension 1 elapsed 0.19944901700000628
+NATIVE DEGREE 5 dimension 0 elapsed 0.20591521899996224
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+NATIVE_APOLAR_IDEAL_PASS 15
+NATIVE_APOLAR_IDEAL_PASS 11
+NATIVE_APOLAR_IDEAL_PASS 14
+NATIVE_APOLAR_IDEAL_PASS 12
+NATIVE_APOLAR_IDEAL_PASS 13
+NATIVE_APOLAR_IDEAL_PASS 6
+NATIVE_APOLAR_IDEAL_PASS 9
+NATIVE_APOLAR_IDEAL_PASS 2
+NATIVE_APOLAR_IDEAL_PASS 1
+NATIVE_APOLAR_COLON_PASS 15
+NATIVE_APOLAR_COLON_PASS 11
+NATIVE_APOLAR_COLON_PASS 14
+NATIVE_APOLAR_COLON_PASS 12
+NATIVE_APOLAR_COLON_PASS 13
+NATIVE_APOLAR_COLON_PASS 6
+NATIVE_APOLAR_COLON_PASS 9
+NATIVE_APOLAR_COLON_PASS 2
+NATIVE_APOLAR_COLON_PASS 1
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_II_y_minus_one_extra_AS4.py", line 138, in <module>
+    (ROOT/'certificates'/(SLUG+'_certificate.json')).write_text(json.dumps(report, indent=2)+'\n')
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type One is not JSON serializable

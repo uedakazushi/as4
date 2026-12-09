@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7161_test_fresh_direct_original_B_source.py", line 4, in <module>
+    r=build_original_B_matrix(fresh+'6300_two_parameter_double_root_original_source.json',fresh+'6702_fresh_three_L_residual_binding.json',kit+'5889_double_surface_conditional_model.json',kit+'5906_conditional_six_free_model.json',kit+'6594_original_nine_flat_B_targets.json',kit+'all495_QQ_k_tau_normalizers.json',kit+'7126_legacy33_to_original495_exact_binding.json',kit+'7153_actual_Q_and_PB_original_form_binding.json','work/7161_fresh_direct_B_source.bin')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/first_I_double_cubic_kthree_sources.py", line 36, in build_original_B_matrix
+    source=json.load(open(source_json));nine=json.load(open(nine_json));six=json.load(open(six_json));Bdata=json.load(open(B_json));norms=json.load(open(normalizers_json));legacy=json.load(open(legacy_json));ratios=json.load(open(actual_form_ratios_json));Ldata=json.load(open(L_phase_json))
+                                                       ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'research/experiments/checkpoint_7160_kthree_sourcekit/5889_double_surface_conditional_model.json'

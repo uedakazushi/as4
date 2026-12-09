@@ -1,0 +1,93 @@
+#include "6709_factorized_known_unit_arithmetic.hpp"
+#include <set>
+using FCol=std::unordered_map<uint32_t,RatUnit>;
+struct ExportScale{fmpq_t q;Powers e{};fmpz_t K,g;int sign=1;ExportScale(){fmpq_init(q);fmpq_one(q);fmpz_init(K);fmpz_one(K);fmpz_init(g);}~ExportScale(){fmpq_clear(q);fmpz_clear(K);fmpz_clear(g);}};
+void export_scale(ExportScale&s,const FCol&c,const std::vector<uint64_t>&wordkeys){
+ if(c.empty()){fmpz_one(s.g);return;}s.e=c.begin()->second.e;uint64_t first=std::numeric_limits<uint64_t>::max();const RatUnit*leading=nullptr;
+ for(auto&[r,a]:c){for(size_t i=0;i<9;i++)s.e[i]=std::min(s.e[i],a.e[i]);fmpz_lcm(s.K,s.K,fmpq_denref(a.q));if(wordkeys[r]<first){first=wordkeys[r];leading=&a;}}
+ fmpz_t z;fmpz_init(z);for(auto&[r,a]:c){fmpz_divexact(z,s.K,fmpq_denref(a.q));fmpz_mul(z,z,fmpq_numref(a.q));fmpz_gcd(s.g,s.g,z);}s.sign=fmpq_sgn(leading->q);fmpz_set(z,s.K);if(s.sign<0)fmpz_neg(z,z);fmpq_set_fmpz_frac(s.q,z,s.g);for(auto&e:s.e)e=-e;fmpz_clear(z);
+}
+void write32(std::ostream&f,uint32_t x){f.write((char*)&x,4);}void write64(std::ostream&f,uint64_t x){f.write((char*)&x,8);}
+void write_polynomial(std::ostream&f,const Pol&p){
+ slong nn=fmpz_mpoly_length(p.p,CTX);write32(f,nn);fmpz_t z;fmpz_init(z);
+ for(slong i=0;i<nn;i++){ulong e[3];fmpz_mpoly_get_term_exp_ui(e,p.p,i,CTX);if(e[0]>255||e[1]>255||e[2])throw std::runtime_error("exported numerator exponent overflow");fmpz_mpoly_get_term_coeff_fmpz(z,p.p,i,CTX);char*t=fmpz_get_str(nullptr,10,z);std::string text(t);flint_free(t);write32(f,e[0]|e[1]<<8);write32(f,text.size());f.write(text.data(),text.size());}fmpz_clear(z);
+}
+std::string qstring(const fmpq_t q){char*t=fmpq_get_str(nullptr,10,q);std::string s(t);flint_free(t);return s;}
+int main(int argc,char**argv){try{
+ if(argc<4){std::cerr<<"input outprefix seconds [prescribed_or_dash] [compact-only]\n";return 2;}auto start=std::chrono::steady_clock::now();auto elapsed=[&](){return std::chrono::duration<double>(std::chrono::steady_clock::now()-start).count();};initialize_known_unit_context();double budget=std::stod(argv[3]);bool prescribed=argc>4&&std::string(argv[4])!="-",raw_export=!(argc>5&&std::string(argv[5])=="compact-only");
+ std::ifstream input(argv[1],std::ios::binary);uint32_t magic=r32(input);if(magic!=0x4153344B&&magic!=0x41533455)throw std::runtime_error("raw or factorized input magic");r32(input);uint32_t ns=r32(input),nt=r32(input);std::vector<std::unique_ptr<FCol>>cols;std::vector<uint32_t>keys;std::unordered_map<uint32_t,uint32_t>sourcepos;std::vector<uint64_t>wordkeys;std::unordered_map<uint64_t,uint32_t>rowid;std::vector<std::unordered_set<uint32_t>>rows;fmpz_t integer;fmpz_init(integer);
+ for(uint32_t j=0;j<ns+nt;j++){
+  keys.push_back(r32(input));if(j<ns)sourcepos[keys.back()]=j;auto col=std::make_unique<FCol>();uint32_t count=r32(input);
+  for(uint32_t i=0;i<count;i++){
+   uint64_t word=r64(input);uint32_t r;if(rowid.count(word))r=rowid.at(word);else{r=wordkeys.size();rowid[word]=r;wordkeys.push_back(word);rows.emplace_back();}RatUnit a;
+   if(magic==0x41533455){uint32_t nc=r32(input);std::string q(nc,0);input.read(q.data(),nc);if(!input||fmpq_set_str(a.q,q.c_str(),10))throw std::runtime_error("factorized QQ scalar");fmpq_canonicalise(a.q);input.read((char*)a.e.data(),9*sizeof(int64_t));if(!input)throw std::runtime_error("factorized unit powers");}
+   uint32_t nn=r32(input);for(uint32_t h=0;h<nn;h++){uint32_t ex=r32(input),nc=r32(input);std::string text(nc,0);input.read(text.data(),nc);if(!input||ex>>16||fmpz_set_str(integer,text.c_str(),10))throw std::runtime_error("input integer coefficient");ulong e[3]={ex&255,(ex>>8)&255,0};fmpz_mpoly_set_coeff_fmpz_ui(a.n.p,integer,e,CTX);}
+   if(magic==0x4153344B)normalize(a);if(nonzero(a)){col->emplace(r,std::move(a));rows[r].insert(j);}
+  }
+  cols.push_back(std::move(col));if((j+1)%250==0)std::cout<<"FACTORIZED_SOURCE_LOADED "<<j+1<<" / "<<ns+nt<<" seconds "<<elapsed()<<std::endl;
+ }
+ if(input.peek()!=std::char_traits<char>::eof())throw std::runtime_error("extra input data");double load_seconds=elapsed();std::cout<<"LOADED_FACTORIZED_KNOWN_UNIT_MATRIX "<<ns<<" targets "<<nt<<" rows "<<rows.size()<<" seconds "<<load_seconds<<std::endl;
+ std::ifstream sequence;uint32_t expected=0;if(prescribed){sequence.open(argv[4]);uint32_t ignored;sequence>>ignored>>expected;if(!sequence)throw std::runtime_error("prescribed pivot header");}std::vector<std::pair<uint32_t,uint64_t>>pivots;std::string stop="TIME_LIMIT_PARTIAL_VALID_PREFIX";
+ while(elapsed()<budget){
+  if(prescribed&&pivots.size()==expected){stop="PRESCRIBED_PREFIX_COMPLETE";break;}uint32_t pc=0,pr=0;bool found=false;
+  if(prescribed){uint32_t key;uint64_t word;sequence>>key>>word;if(!sequence||!sourcepos.count(key)||!rowid.count(word))throw std::runtime_error("prescribed pivot index");pc=sourcepos.at(key);pr=rowid.at(word);found=true;}
+  else{
+   std::vector<uint64_t>cw(cols.size(),0),rw(rows.size(),0);for(uint32_t j=0;j<cols.size();j++)if(cols[j])for(auto&[r,a]:*cols[j]){uint64_t w=fmpz_mpoly_length(a.n.p,CTX);cw[j]+=w;rw[r]+=w;}
+   using Candidate=std::tuple<uint64_t,size_t,uint32_t,uint64_t,uint32_t,uint32_t>;
+   std::vector<Candidate> shortlist;
+   for(uint32_t j=0;j<ns;j++)if(cols[j]&&!cols[j]->empty())for(auto&[r,a]:*cols[j])if(known_unit(a))shortlist.emplace_back((cw[j]-1)*(rw[r]-1),cols[j]->size(),keys[j],wordkeys[r],j,r);
+   std::sort(shortlist.begin(),shortlist.end());
+   if(!shortlist.empty()){
+    uint64_t minimum_cost=std::get<0>(shortlist.front());std::tuple<size_t,slong,uint64_t,uint32_t,uint64_t> best;
+    size_t tried=0;
+    for(auto&candidate:shortlist){
+     auto[cost,nrows,key,word,j,r]=candidate;if(tried>=8 || (minimum_cost&&cost>2*minimum_cost))break;
+     size_t trial_terms=0;slong trial_degree=0;RatUnit p=cols[j]->at(r);
+     for(uint32_t t=ns;t<cols.size();t++){
+      FCol trial=*cols[t];auto at=trial.find(r);
+      if(at!=trial.end()){
+       RatUnit mult=divide_by_known_unit(at->second,p);
+       for(auto&[rr,value]:*cols[j]){
+        RatUnit term=multiply(mult,value);auto it=trial.find(rr);
+        if(it==trial.end()){if(nonzero(term))trial.emplace(rr,negate(term));}
+        else{RatUnit next=add_or_subtract(it->second,term,true);if(nonzero(next))it->second=std::move(next);else trial.erase(it);}
+       }
+       if(trial.count(r))throw std::runtime_error("lookahead failed row cancellation");
+      }
+      for(auto&[rr,a]:trial){trial_terms+=fmpz_mpoly_length(a.n.p,CTX);trial_degree=std::max(trial_degree,fmpz_mpoly_total_degree_si(a.n.p,CTX));}
+     }
+     tried++;auto rank=std::make_tuple(trial_terms,trial_degree,cost,key,word);
+     if(!found||rank<best){best=rank;found=true;pc=j;pr=r;}
+    }
+    std::cout<<"TARGET_LOOKAHEAD selected_key "<<keys[pc]<<" row "<<wordkeys[pr]<<" candidates "<<tried<<" target_terms "<<std::get<0>(best)<<" degree "<<std::get<1>(best)<<" cost "<<std::get<2>(best)<<" minimum_cost "<<minimum_cost<<" seconds "<<elapsed()<<std::endl;
+   }
+  }
+  if(!found){stop="NO_MORE_KNOWN_UNIT_PIVOTS";break;}if(!cols[pc]||!cols[pc]->count(pr)||!known_unit(cols[pc]->at(pr)))throw std::runtime_error("pivot is not explicit known unit");FCol&pivot=*cols[pc];RatUnit p=pivot.at(pr);auto affected=std::vector<uint32_t>(rows[pr].begin(),rows[pr].end());
+  for(uint32_t j:affected){if(j==pc)continue;FCol&c=*cols[j];RatUnit multiplier=divide_by_known_unit(c.at(pr),p);
+   for(auto&[r,value]:pivot){RatUnit term=multiply(multiplier,value);auto it=c.find(r);if(it==c.end()){if(nonzero(term)){c.emplace(r,negate(term));rows[r].insert(j);}}else{RatUnit next=add_or_subtract(it->second,term,true);if(nonzero(next))it->second=std::move(next);else{c.erase(it);rows[r].erase(j);}}}
+   if(c.count(pr))throw std::runtime_error("exact factorized pivot row failed to cancel");
+  }
+  for(auto&[r,a]:pivot)rows[r].erase(pc);pivots.emplace_back(keys[pc],wordkeys[pr]);cols[pc].reset();
+  if(pivots.size()%10==0||(prescribed&&expected<=10)){
+   size_t terms=0;slong degree=0;int64_t power=0;std::cout<<"FACTORIZED_EXACT_PIVOTS "<<pivots.size()<<" target_rows";
+   for(uint32_t j=ns;j<cols.size();j++){std::cout<<" "<<cols[j]->size();for(auto&[r,a]:*cols[j]){terms+=fmpz_mpoly_length(a.n.p,CTX);degree=std::max(degree,fmpz_mpoly_total_degree_si(a.n.p,CTX));for(auto e:a.e)power=std::max(power,std::abs(e));}}
+   std::cout<<" unknown_numerator_terms "<<terms<<" degree "<<degree<<" max_abs_unit_power "<<power<<" seconds "<<elapsed()<<std::endl;
+   if(terms>2000000||degree>160||power>512){stop="SIZE_LIMIT_PARTIAL_VALID_PREFIX";break;}
+  }
+  if(elapsed()>=budget)stop="TIME_LIMIT_PARTIAL_VALID_PREFIX";
+ }
+ if(prescribed&&pivots.size()!=expected)throw std::runtime_error("prescribed factorized prefix incomplete");double arithmetic_seconds=elapsed()-load_seconds;std::vector<uint32_t>active;std::set<uint64_t>remainingrows;
+ for(uint32_t j=0;j<ns;j++)if(cols[j]&&!cols[j]->empty())active.push_back(j);uint32_t active_sources=active.size();for(uint32_t j=ns;j<cols.size();j++)active.push_back(j);std::string prefix=argv[2];
+ std::ofstream compact(prefix+"_factorized.bin",std::ios::binary);write32(compact,0x41533455);write32(compact,0);write32(compact,active_sources);write32(compact,nt);
+ std::ofstream raw;if(raw_export){raw.open(prefix+"_residual.bin",std::ios::binary);write32(raw,0x4153344B);write32(raw,0);write32(raw,active_sources);write32(raw,nt);}std::vector<std::string>target_scales;std::vector<size_t>target_rows;std::vector<std::string>final_target_statistics;
+ for(uint32_t j:active){FCol&c=*cols[j];std::vector<std::pair<uint64_t,uint32_t>>order;for(auto&[r,a]:c)order.emplace_back(wordkeys[r],r);std::sort(order.begin(),order.end());ExportScale scale;export_scale(scale,c,wordkeys);write32(compact,keys[j]);write32(compact,c.size());if(raw_export){write32(raw,keys[j]);write32(raw,c.size());}
+  for(auto[word,r]:order){remainingrows.insert(word);const RatUnit&a=c.at(r);write64(compact,word);std::string qs=qstring(a.q);write32(compact,qs.size());compact.write(qs.data(),qs.size());compact.write((char*)a.e.data(),9*sizeof(int64_t));write_polynomial(compact,a.n);
+   if(raw_export){write64(raw,word);Powers e{};for(size_t i=0;i<9;i++)e[i]=a.e[i]+scale.e[i];Pol p=attach_nonnegative_powers(a.n,e);fmpz_t z;fmpz_init(z);fmpz_divexact(z,scale.K,fmpq_denref(a.q));fmpz_mul(z,z,fmpq_numref(a.q));fmpz_divexact(z,z,scale.g);if(scale.sign<0)fmpz_neg(z,z);fmpz_mpoly_scalar_mul_fmpz(p.p,p.p,z,CTX);write_polynomial(raw,p);fmpz_clear(z);}
+  }
+  if(j>=ns){std::string s="{\"key\":"+std::to_string(keys[j])+",\"QQscalar\":\""+qstring(scale.q)+"\",\"factor_powers\":[";for(size_t i=0;i<9;i++)s+=(i?",":"")+std::to_string(scale.e[i]);s+="]}";target_scales.push_back(s);target_rows.push_back(c.size());size_t terms=0;slong degree=0;int64_t maxpower=0;for(auto&[rr,a]:c){terms+=fmpz_mpoly_length(a.n.p,CTX);degree=std::max(degree,fmpz_mpoly_total_degree_si(a.n.p,CTX));for(auto e:a.e)maxpower=std::max(maxpower,std::abs(e));}std::string stat="{\"key\":"+std::to_string(keys[j])+",\"rows\":"+std::to_string(c.size())+",\"unknown_numerator_terms\":"+std::to_string(terms)+",\"unknown_total_degree\":"+std::to_string(degree)+",\"max_abs_unit_power\":"+std::to_string(maxpower)+"}";final_target_statistics.push_back(stat);}
+ }
+ compact.close();if(!compact)throw std::runtime_error("compact output failure");if(raw_export){raw.close();if(!raw)throw std::runtime_error("ordinary output failure");}std::ofstream pv(prefix+"_pivots.txt");pv<<0<<" "<<pivots.size()<<"\n";for(auto[key,word]:pivots)pv<<key<<" "<<word<<"\n";
+ bool all_zero=std::all_of(target_rows.begin(),target_rows.end(),[](size_t x){return x==0;});std::ofstream report(prefix+"_report.json");report<<"{\"status\":\"PASS_EXACT_TARGET_LOOKAHEAD_KNOWN_UNIT_PREFIX_ONLY_NOT_GLOBAL_NECESSITY\",\"initial_sources\":"<<ns<<",\"targets\":"<<nt<<",\"unit_pivots\":"<<pivots.size()<<",\"residual_sources\":"<<active_sources<<",\"residual_rows\":"<<remainingrows.size()<<",\"stop\":\""<<stop<<"\",\"all_targets_zero\":"<<(all_zero?"true":"false")<<",\"compact_entries_preserve_exact_unscaled_Gaussian_values\":true,\"ordinary_export_first_word_leading_positive\":true,\"ordinary_export_written\":"<<(raw_export?"true":"false")<<",\"unit_factors\":[";
+ for(size_t i=0;i<SN.size();i++)report<<(i?",":"")<<"\""<<SN[i]<<"\"";report<<"],\"target_unit_scales\":[";for(size_t i=0;i<target_scales.size();i++)report<<(i?",":"")<<target_scales[i];report<<"],\"final_target_statistics\":[";for(size_t i=0;i<final_target_statistics.size();i++)report<<(i?",":"")<<final_target_statistics[i];report<<"],\"load_seconds\":"<<load_seconds<<",\"arithmetic_seconds\":"<<arithmetic_seconds<<",\"seconds\":"<<elapsed()<<"}\n";
+ std::cout<<"EXACT_UNIT_FILTER_COUNTS nondivision_shortcuts "<<filter_nondivision_shortcuts<<" exact_division_attempts "<<filter_exact_division_attempts<<std::endl;std::cout<<"PASS_EXACT_TARGET_LOOKAHEAD_KNOWN_UNIT_PREFIX_ONLY_NOT_GLOBAL_NECESSITY pivots "<<pivots.size()<<" residual_sources "<<active_sources<<" rows "<<remainingrows.size()<<" all_targets_zero "<<all_zero<<" stop "<<stop<<" seconds "<<elapsed()<<std::endl;return 0;
+ }catch(const std::exception&e){std::cerr<<"ERROR "<<e.what()<<std::endl;return 1;}}

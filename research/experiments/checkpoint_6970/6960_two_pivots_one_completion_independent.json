@@ -1,0 +1,30 @@
+{
+  "status": "PASS_INDEPENDENT_FINITE_ALL_ACTUAL_COMPLETION_EVENTS_GAUSSIAN_PIVOTS_AND_ALL_COLUMN_VALUES_DIAGNOSTIC_ONLY",
+  "prime": 1000000007,
+  "kappa": 5,
+  "tau": 7,
+  "finite_source_rank_diagnostic_only": 152,
+  "finite_augmented_rank_diagnostic_only": 152,
+  "finite_word_rows": 302,
+  "rank_is_NOT_a_char0_upper_bound": true,
+  "source": "work/6919_actual_unknown_divisor_pivot_factorized.bin.gz",
+  "source_file_sha256": "ac217145892c09e200849d02678a4b7ae1c016cdcc610dbc2365f9ed176d93a2",
+  "source_uncompressed_sha256": "2ae8b1a537f243d551540bc2ba759b56ea4be7b2618ec061dc4a2f69905af291",
+  "result": "work/6954_after_failed_export_retry_factorized.bin.gz",
+  "result_file_sha256": "857404db0fbb75040e64b1876ef700258ffb1a8be2e49f2f888ad87bff60fc99",
+  "result_uncompressed_sha256": "e2f8df2ac93f8847e60d419528d7b757f90751591cffb00e18a744f7426c86be",
+  "pivots": 2,
+  "completion_events": 1,
+  "all_residual_columns_checked": 646,
+  "all_source_and_target_values_match_without_projective_rescaling": true,
+  "actual_target_integer_coefficient_plus_one_rejected": {
+    "key": 6000,
+    "word_row": 34,
+    "packed_parameter_exponent": 2059,
+    "original_integer_coefficient": "1688068442677292699063040",
+    "changed_integer_coefficient": "1688068442677292699063041",
+    "evaluation_delta": 813810442
+  },
+  "scope": "Independent finite scalar trace diagnostic only, not characteristic-zero membership, necessity, a rank upper bound, or classification.",
+  "seconds": 81.26281927098171
+}

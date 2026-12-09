@@ -1,0 +1,39 @@
+{
+  "status": "PASS_COMPLETE_ZERO_U11_CANDIDATE_ATLAS_GENERIC_DUAL_NOT_AS",
+  "scope": "Complete original P-unit rank6 u11=0 candidate atlas at z!=0: old A_z or a quadratic curve E_(r,h), h\u00b2=r\u00b3(16-r\u00b3), r(r\u00b3-8)!=0. AS/Koszulity of E is NOT claimed; its geometric-generic actual dual is finite Frobenius.",
+  "input_sha256": "8c4f31809e9343a31de3c97eea7723b9fb0d0e6ceda3cec9c404029decbbf6fe",
+  "original_necessary_quadrics_replayed": 46,
+  "zero_chart_source_lift_targets": 10,
+  "nonzero_lift_terms": 297,
+  "square_consequence": "q41|u11=0=z\u00b2*v7\u00b2, hence v7=0 over fields when z!=0",
+  "linear_reduction": "l=pz-q; original reduced v=(0,2l,p,-p/z,q/2,-3p,p,0,q,lz/2,t,0)",
+  "remaining_conditions": [
+    "p\u00b2+z*l\u00b2=0",
+    "l*(t\u00b2-z\u00b3*l\u00b2+2pz*l)=0"
+  ],
+  "l_zero_component": "P=-t\u00b3, normalize t=1 to the proved A_z",
+  "l_nonzero_component": "normalize l=1, z=-r\u00b2/4 and h=8t; h\u00b2=r\u00b3(16-r\u00b3), r(r\u00b3-8)!=0",
+  "curve_original_P": "(r\u00b3-8)*(r\u00b3*(r\u00b3-24)+h*(r\u00b3+8))/256",
+  "curve_original_P_norm": "r\u00b3*(r\u00b3-8)^5/32768",
+  "all_closed_candidate_identity_scope": "Original15Pf/rank6/cyclic256 and regular six-relation basis, including ramified h=0. No AS conclusion.",
+  "generic_actual_dual_H": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0
+  ],
+  "generic_dual_Frobenius": "Original actual dual matches original apolar14641 by exact rank4/6/4 and H through5 zero; generic field only.",
+  "conditional_AS_member_isomorphisms": "rprime\u00b3=r\u00b3 and hprime=h; Aut_gr=Gm. Distinct from the old A and u11-nonzero B AS families.",
+  "CAS_required_for_replay": false,
+  "finite_field_required_for_replay": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "This verifier proves candidates and a generic finite dual only; the dependent y_line_complete verifier and written rank-specialization proof exclude the curve from the target AS4 class.",
+    "Other correction directions/configurations and global classification remain open."
+  ],
+  "elapsed_seconds": 19.82526859099744
+}

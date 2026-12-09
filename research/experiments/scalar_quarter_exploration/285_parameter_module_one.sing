@@ -1,0 +1,8 @@
+< "work/285_parameter_module_data.sing";
+module N1=N[1];
+print("START_MODULO");
+module A1=modulo(N1,M);
+print("ANNIHILATOR");
+print(A1);
+write("work/285_parameter_module_ann1.txt",A1);
+quit;

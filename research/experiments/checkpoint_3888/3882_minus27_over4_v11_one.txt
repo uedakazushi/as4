@@ -1,0 +1,14 @@
+   ? `q` is not defined
+   ? error occurred in or before work/3882_minus27_over4_v11_one.sing line 7: `u6*u7^2 + 81*u6*u7*u9 + 324*u7^2*u8 + 12*u7^2 + 459*u7*u8*u9 + 162*u8*u9^2)-1;`
+   ? expected ideal-expression. type 'help ideal;'
+   ? `I` is not defined
+   ? error occurred in or before work/3882_minus27_over4_v11_one.sing line 8: `ideal G=std(I);`
+   ? expected ideal-expression. type 'help ideal;'
+   ? `G` is not defined
+   ? error occurred in or before work/3882_minus27_over4_v11_one.sing line 9: `print("EXACT_FIBER_DIM="+string(dim(G)));`
+   ? wrong type declaration. type 'help string;'
+   ? `G` is not defined
+   ? error occurred in or before work/3882_minus27_over4_v11_one.sing line 10: `print("EXACT_FIBER_LENGTH="+string(vdim(G)));`
+   ? wrong type declaration. type 'help string;'
+   ? `G` is not defined
+   ? error occurred in or before work/3882_minus27_over4_v11_one.sing line 12: `print("EXACT_FIBER_DONE");`

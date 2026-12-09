@@ -1,0 +1,23 @@
+{
+  "status": "PASS_INDEPENDENT_FINITE_ALL_COMPACT_VALUES_AND_ACTUAL_COEFFICIENT_NEGATIVE_DIAGNOSTIC_ONLY",
+  "prime": 1000000007,
+  "kappa": 3,
+  "tau": 3,
+  "source": "work/6712_factorized_prescribed_nine_factorized.bin",
+  "source_sha256": "6d3a808ce54254679b230b55e2a079f6a57a5afa76efc942ff89be339c67eec6",
+  "result": "work/6734_global_L_factorized_continuation_factorized.bin",
+  "result_sha256": "dc72e6a88ac1826d05c8e0685514027850dbdd373e58f1c49d9d203dbb9465d3",
+  "pivots": 82,
+  "all_residual_columns_checked": 712,
+  "all_source_and_target_values_match_without_projective_rescaling": true,
+  "actual_target_coefficient_negative": {
+    "key": 6000,
+    "word_row": 34,
+    "packed_parameter_exponent": 518,
+    "original_integer_coefficient": "48600",
+    "changed_integer_coefficient": "48601",
+    "change_in_evaluated_value": 457594686
+  },
+  "scope": "Finite diagnostic only. Does not prove characteristic-zero membership, necessity, rank bound, or full classification.",
+  "seconds": 42.38683613599278
+}

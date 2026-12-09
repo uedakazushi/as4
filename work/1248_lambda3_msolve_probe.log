@@ -1,0 +1,48 @@
+generic_sat RETURN 1 SECONDS 0.03 OUTBYTES 0
+STDERR
+Error: not implemented yet (prime field of too low characteristic)
+
+
+------------------------------------------------------------------------------------
+msolve overall time           0.00 sec (elapsed) /  0.00 sec (cpu)
+------------------------------------------------------------------------------------
+
+F0_sat RETURN 1 SECONDS 0.01 OUTBYTES 0
+STDERR
+Error: not implemented yet (prime field of too low characteristic)
+
+
+------------------------------------------------------------------------------------
+msolve overall time           0.00 sec (elapsed) /  0.00 sec (cpu)
+------------------------------------------------------------------------------------
+
+generic_aux RETURN 0 SECONDS 84.36 OUTBYTES 2193527  x 245904 (0.050%)
+max. symbolic hash table size  2^18
+max. basis hash table size     2^21
+-----------------------------------------
+
+
+STDERR
+
+--------------- INPUT DATA ---------------
+#variables                      13
+#equations                      14
+#invalid equations               0
+field characteristic          1009
+homogeneous input?               0
+signature-based computation      0
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       2
+generate pbm files               0
+------------------------------------------
+
+
+------------------------------------------------------------------------------------
+msolve overall time          84.31 sec (elapsed) / 84.33 sec (cpu)
+------------------------------------------------------------------------------------

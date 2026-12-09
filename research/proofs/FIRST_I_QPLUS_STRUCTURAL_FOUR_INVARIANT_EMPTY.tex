@@ -1,0 +1,71 @@
+\subsection{元の一般 $q_+$ の排除}
+\label{subsec:first-i-qplus-structural-four-invariant-empty}
+
+節\ref{subsec:first-i-qplus-direct275-four-parent}の一般 $q_+$ の許容チャートには
+元 AS 点が存在しない。二次式に加えて元の三次式とその実反転を課すと、
+それらが生成するイデアルは許容環で単位イデアルになる。
+
+\paragraph{元の式と位相の次数.}
+$K=\mathbb Q[k]/(k^2+2k-1)$ とし、同節の四つの親座標
+$(y,z,T,v)$ と $m=n-(1+r+1/r)$ を取る。
+元第244版の十五行を $0,\ldots,14$ と番号づける。
+$b=(s+1)(1+v)$、$X=Z-b/2$、$\ell=Lm$ を代入した行 $0$ は
+$Y=Y_0+Y_1m$ を与える。
+行 $6,7,8,9,11,12,13$ の $Y$ を含まない係数は $m$ について三次以下、
+$Y$ の係数は二次以下である。これらの行に $Y$ を戻すと
+$P(m)=\sum_{j=0}^3p_jm^j=0$ を得る。$\lambda=v/m$ を使えば
+\[
+  \lambda^3P(v/\lambda)=\sum_{j=0}^3p_jv^j\lambda^{3-j}=0 .
+\]
+既知の単元を一行全体から除き、各ブロックを $v$ の冪で展開すると、
+幅は順に $1,4,6,7$ となる。
+前節と同じ反転 $x\mapsto-x$ を課し、一行の全係数を同時に通分してから、
+偶部分と奇部分を $(y,z,T)$ に降ろす。元と反転で $\lambda$ は共通であり、
+得られる十四行はすべて必要条件である。
+
+第\ref{subsec:first-i-qplus-direct275-four-parent}節の二つの共通因子を
+\[
+ d_0=(z-1)(y-1)(T+z)^2(T+2y-z)^2,\qquad
+ d_1=(T+z)(T+2y-z)(z-y)
+\]
+と書く。$g=(d_0/d_1)\lambda$ は単元である。
+したがって $c=\gcd(d_0,d_1)$ として、第 $j$ ブロックに
+$(d_1/c)^{3-j}(d_0/c)^j$ を掛ければ、
+同節の六つの二次式と全く同じ $g$ で十四の三次式が得られる。
+
+\paragraph{単位イデアルの証明書.}
+$K[y,z,T,v,g]$ で次の元を可逆にする。
+\[
+\begin{gathered}
+T,\ z-1,\ y-1,\ T+z,\ T+2y-z,\
+U=2Ty+2zy-z^2,\ z-y,\ z,\ y,\\
+v-1,\ v+1,\ v,\ v-1-2zv,\ g .
+\end{gathered}
+\]
+先頭九個の単元性は節\ref{subsec:first-i-qplus-direct274-rank-two}、
+$v$ に関する四個は節\ref{subsec:first-i-qplus-direct275-four-parent}で確認した。
+実際、$\omega=(v-1)/(2v)$ とし、$z=(a-1)T$, $q=4Tv/(v-1)$ に戻せば
+$v-1-2zv=2v(\omega-z)=2vT(1-a+2/q)$ である。
+最後の因子は $(a-x)\ell/m$ であり、元の許容座標で単元である。
+この環における上記二十式のイデアルを $I$ とする。
+\path{certificates/first_I_qplus_structural_four_invariant_empty.json.gz} は、
+十八個の入力行、座標による乗算二百七十八回、$K$ 上の線形結合五百三十五回、
+指定単元による整除四百四十七回を与える。
+全段に共通して二つの $K$ 成分を同じ非零有理数で原始化してよい。
+線形結合の係数は $a+bk$（$a,b\in\mathbb Z$）で記録する。
+二成分 $(H,J)$ に掛けると
+$(aH+bJ,\,bH+(a-2b)J)$ となるから、検算はすべて有理数上で行える。
+検算器は各整除の余りが零であることも確かめる。
+最後の四回は $U,y,g,g$ による整除で、結果は $K$ の非零定数である。
+各段の値が $I$ に属するため、$1\in I$ である。
+
+\path{code/first_I_qplus_structural_four_invariant_rows.py} は元十五行から
+上記の二十式を再構成し、\path{code/verify_first_I_qplus_structural_four_invariant_empty.py}
+は固定された全千二百七十八段を標数零で再生する。
+従って両方の $k$ に対して許容チャートの必要解スキームは空である。
+
+第\ref{subsec:qplus-entire-h-zero-actual-J-AS-empty}節で $h=0$ は既に全排除されている。
+第\ref{thm:first-I-global-beta-unit-Q-P-affine-three-phase}節の対象、すなわち
+第一形式対角・元主 $P$ 可逆、$n\notin\{-1,0,1,3\}$、$u(u^2-1)(u^2+1)\ne0$、
+$\kappa=ik$, $k^2\ne1$ の残余親全域では、従って $k^2+2k-1$ は元AS単元となる。
+二つの冪零根と負中山符号への共役も同じ排除を満たす。

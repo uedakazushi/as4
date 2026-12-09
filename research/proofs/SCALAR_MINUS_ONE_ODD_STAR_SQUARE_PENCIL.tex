@@ -1,0 +1,111 @@
+\subsection{スカラー中山 $-I$、一交換子、半単純星型で固有線の平方を含む全分類}
+\label{subsec:scalar-minus-one-odd-star-square-pencil}
+
+奇作用素の三重固有空間を $L$、単根の固有線を $kt$ とし、
+$T|_L=0$, $Tt=t$ と正規化する。関係の対称射影が $t^2$ を含む場合の全代数は、
+$Q=A x^2+B(xy+yx)+C y^2\ne0$ に対する次の族である。
+\[
+ [x,y]=0,\quad [y,z]=Q,\quad [z,x]=t^2,\quad
+ \{t,x\}=\{t,y\}=0,\quad \{t,z\}=B[x,t]+C[y,t].
+\]
+ここで $L=\langle x,y,z\rangle$ である。全ての値で所定の Koszul AS 正則性を持つ。
+同型の必要十分条件は
+\[
+ (A',B',C')=(\rho\sigma^2 A,\rho\sigma B,\rho C),\qquad \rho\sigma\ne0
+\]
+である。特に $AC\ne0$ なら $B^2/(AC)$ が完全不変量、
+$AC=0$ なら零でない係数の添字集合が完全不変量である。
+
+\paragraph{二次平坦化.}
+奇の対称像は $t\mathbin{\odot} L$ である。
+従って残る対称二方向は $Q_0\in\operatorname{Sym}^2 L$ と $t^2$ に取れる。
+$Q_{ut}=ut+tu$ を初めの三方向、$Q_0,t^2$ を第四、第五方向として対称行列を
+\[
+ \begin{pmatrix}A_0&v&f_0\\v^{\mathsf T}&m&n\\f_0^{\mathsf T}&n&o\end{pmatrix},\qquad
+ A_0=\begin{pmatrix}a&b&c\\b&f&g\\c&g&j\end{pmatrix},
+ \quad v=(d,h,k)^{\mathsf T},\quad f_0=(e,i,l)^{\mathsf T}
+\]
+と書く。交代側を $yz,zx,xy,xt,yt,zt$ の順とし、
+奇成分は初めの三対の間に $-I$ を与える。
+最後の三交代列は対称成分が零なので、その像の階数は高々一である。
+曲率の左上は $-m\operatorname{adj}(Q_0)$、右下は $G=A_0-nQ_0$ となる。
+
+\paragraph{$Q_0=x^2$.}
+水平交代と $t$ 交代との曲率は $w(1,0,0)$、$w=(0,k,-h)^{\mathsf T}$ である。
+左上曲率は零なので、初めの三混合方向と三水平交代方向で六方向を非退化に消去できる。
+残りは零でなければならない。第四、第五対称方向から $m=n=o=0$、
+その交代との対応から $i k-hl=0$、最後の三行から
+$A_0=-(w^{\mathsf T}A_0w)\operatorname{diag}(1,0,0)$ を得る。
+$w$ の第一成分が零なので $A_0=0$。
+第五次の対称射影の条件は $v,f_0$ の独立性である。
+以上は $x\in\langle v,f_0\rangle$ と同値であり、逆にこの条件で全残余は零である。
+
+\paragraph{$Q_0=xy+yx$.}
+水平交代と $t$ 交代との曲率の初めの二行は $(-k,0,0),(0,k,0)$ なので $k=0$。
+$x,y$ に対応する二組の可逆な混合対を消去すると、残りの七次行列は
+\[
+ \begin{pmatrix}
+ j&0&l&-1&0&0&0\\0&m&n&0&0&0&0\\l&n&o&0&0&0&0\\
+ -1&0&0&m&d&-h&0\\0&0&0&d&a&b-n&c\\0&0&0&-h&b-n&f&g\\0&0&0&0&c&g&j
+ \end{pmatrix}
+\]
+で、その階数は二である。$mj=1$ なら $j\ne0$ なので、最後の三列が比例するためには
+$d=h=0$ が必要である。すると最後の三次ブロックが階数一以上、初めの四次ブロックも
+対角の $j,m$ から階数二以上となり矛盾する。
+従って第一、第四の二方向が非退化である。他の全成分はこの二方向で決まる。
+第二行は当該二方向と直交するため $m=n=0$、第七行も同様に $c=g=j=0$。
+第四対称方向が非零なので $(d,h)\ne(0,0)$、第三行と第五、第六行の
+関係から $ld=lh=0$、よって $l=0$。全残余の消滅は
+$o=0$, $a=b=f=0$ を与える。
+逆に $v,f_0$ が $\langle x,y\rangle$ の基底で、他の係数が零なら全条件が成り立つ。
+
+\paragraph{$Q_0=x^2+y^2+z^2$.}
+水平交代と $t$ 交代との曲率は $v$ の交代交積行列であり、$v\ne0$ なら階数二である。
+よって $v=0$。$m=0$ なら六つの混合・水平交代方向が非退化で、
+残余から $m=n=o=0$ となり第四対称方向が消えてしまう。
+$m\ne0$ として三水平交代と第四対称方向を消すと、最終階数は
+\[
+ 4+\operatorname{rank}G+
+ \operatorname{rank}\begin{pmatrix}
+ (n+1/m)I+G&f_0\\f_0^{\mathsf T}&o-n^2/m
+ \end{pmatrix},\qquad \operatorname{rank}G\le1 .
+\]
+この値が六なら $n=-1/m$ である。
+$G=0$ なら $f_0\ne0$ でなければならず、残余の像には $t^2$ が含まれる。
+これは元の列操作でも純粋な同じ関係で、$t^3$ は回文三次縮約の矛盾を与える。
+$G=zz^{\mathsf T}\ne0$ と書くと、最後の四次行列は階数一なので
+$f_0=\lambda z$、$o-n^2/m=\lambda^2$。
+この残余列と独立な交代列から $\{t,z\}+\lambda t^2$ と $[t,z]$ がともに関係である。
+従って $t(z+\lambda t/2)=(z+\lambda t/2)t=0$ となり、
+第\ref{subsec:scalar-minus-one-odd-rank-four-semisimple}節の回文三次縮約に反する。
+ここでは奇対称像 $t\mathbin{\odot}L$ が四変数全体を支持する。
+\path{code/verify_scalar_minus_one_odd_star_square_pencil.py} は三代表それぞれの
+元 volume と曲率からこれらのブロックを計算する。
+
+\paragraph{存在、同型と全群.}
+存在可能なデータは、二つの独立な $v,f_0\in L$ と、その張る平面上の非零二次式 $Q_0$ である。
+対称ブロックの非零項は $\{v,t\}$ と $Q_0$ の対、$\{f_0,t\}$ と $t^2$ の対のみである。
+$v=x,f_0=y$ と正規化すれば、冒頭の六式は元の平坦化の第三までの対称列と
+三水平交代列そのものである。$x,y,t$ の三式で整列し、
+$z$ を右端へ動かす三規則の補正は $x,y,t$ のみとなる。
+三次縮約の四次元独立性により二十個の三次整列語が基底となるので全重なりが解消する。
+二次 PBW、双対 Frobenius と巡回符号から主張を得る。
+
+二固有空間は内在的で、$L$ 上を $G_0$、$t\mapsto st$ と書ける。
+奇トップを正規化するため全体を $s\det G_0$ で割ると、
+$Q_0\otimes v$ は $(\operatorname{Sym}^2 G_0)(Q_0)\otimes G_0v/\det G_0$ に、
+$f_0$ は $s^2G_0f_0/\det G_0$ に移る。
+これが上記正規化の可能性も与える。すなわち $G_0v=x$,
+$G_0f_0=y$ とする写像を選んだのち、$s^2=\det G_0$ とすればよい。
+標準表示間の全写像は
+\[
+ G_0=\begin{pmatrix}\alpha&0&p\\0&\beta&q\\0&0&\delta\end{pmatrix},
+ \qquad s^2=\alpha\delta,\quad
+ \rho=\beta/\delta,\quad\sigma=\alpha/\beta
+\]
+で冒頭の係数条件を満たすものとなる。自己比較でこれが全自己同型群を与える。
+単冪元は四対角が一で $(p,q)$ のみを持ち、共役の必要十分条件は
+$Q$ を固定する $(\rho,\sigma)$ により $(p',q')=(\rho\sigma p,\rho q)$ と移ることである。
+$A,B,C$ の非零位置ごとに $\rho\sigma^2,\rho\sigma,\rho$ の当該指標を一と置けば
+この二変数トーラスが明示される。中央化群は同じ全群でさらに
+$(\rho\sigma-1)p=(\rho-1)q=0$ と課したものである。

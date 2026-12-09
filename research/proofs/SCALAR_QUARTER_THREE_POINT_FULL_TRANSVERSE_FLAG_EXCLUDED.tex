@@ -1,0 +1,195 @@
+\clearpage
+\section{最後の横断旗型の排除と有限三点支持の完全分類}
+\label{sec:scalar-quarter-three-point-full-transverse-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-three-point-full-transverse-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一で、有限基点の被約支持が平面 $a=0$ の
+$b,c,d$ の三座標点となる対象を考える。
+$U\cap aV=\langle a(b-c),a(b-d)\rangle$ である対象は存在しない。
+\end{theorem}
+
+\begin{proof}[全グラフと三つの範囲]
+全グラフは最初の二列に
+\[
+ bc+\alpha a^2+\beta ab,\quad bd+\gamma a^2+\delta ab,
+ \quad cd+\epsilon a^2+\zeta ab
+ \tag{QFT1}
+\]
+を加えて得られる。
+$b,c,d$ 全てへの同時 shear $b,c,d\mapsto b+za,c+za,d+za$ は各係数対に
+\[
+ (\alpha,\beta)\mapsto(\alpha+\beta z+z^2,\beta+2z)
+ \tag{QFT2}
+\]
+と作用し、他の二対にも同じ式が成り立つ。
+$z=-\beta/2$ とすることで、全対象は
+\[
+ U=\langle a(b-c),a(b-d),bc+ta^2,bd+va^2+wab,cd+xa^2+yab\rangle
+ \tag{QFT3}
+\]
+で表される。
+$a=1$ の基点は $b=c=d=s$ を満たし、その条件は
+\[
+ s^2+t=s^2+v+ws=s^2+x+ys=0.
+ \tag{QFT4}
+\]
+従って
+\[
+ \Delta=-tw+ty-vy+wx
+ \tag{QFT5}
+\]
+が非零なら追加基点はない。
+この場合は(QFT3)の全五係数をそのまま扱う。
+
+$\Delta=0$ かつ $(w,y)\ne(0,0)$ の場合、$b,c$ の交換で $w\ne0$ とできる。
+$\operatorname{diag}(A,B,B,B)$ により $w=1$ と正規化すると、$v=t+k,x=t+ky$ と書ける。
+(QFT4)に共通根がない条件は $K=t+k^2\ne0$ である。
+$w=y=0$ の場合は $(t,v,x)$ が全て同じでないことが必要十分である。
+交換と対角変換により $v=t+1$ とできる。
+従って残る範囲は次の二族で尽くされる。
+\[
+\begin{array}{c|c|c|c|l}
+ \text{族}&q_3&q_4&q_5&\text{範囲}\\\hline
+ P(t,k,y)&bc+ta^2&bd+(t+k)a^2+ab&cd+(t+ky)a^2+yab&K\ne0\\
+ Z(t,x)&bc+ta^2&bd+(t+1)a^2&cd+xa^2&t,x\in\Bbbk
+\end{array}\tag{QFT6}
+\]
+各行には共通に $a(b-c),a(b-d)$ を加える。
+\end{proof}
+
+\begin{proof}[全五係数の開集合]
+$\Delta\ne0$ の範囲で、全五十五係数に対する巡回制約行列 $M$ の五十一次小行列式は
+\[
+ \det M_*=(1+i)\Delta^3
+ \tag{QFT7}
+\]
+である。
+この大きい小行列式は、$(t,v,x,w,y)=(0,1,0,0,1)$ での定数行列 $M_{*,0}$ を使って計算する。
+$M_{*,0}^{-1}M_*$ は、同時行列並べ替えにより一つの十五次ブロックと三十六個の一次ブロックを持つ三角ブロック行列になる。
+十五次ブロックの行列式は $-\Delta^3$、他は全て一、$\det M_{*,0}=-1-i$ であり、(QFT7)が従う。
+検証器はこの有限行列計算を再計算する。
+
+多項式核行列 $N$ は $MN^{\mathsf T}=0$ を満たし、その指定四列の小行列式は $\Delta^3$ である。
+従って全開集合で核が正確に四次元であり、余分な係数の非零条件は必要ない。
+この核から得られる非零な八次 Pfaffian は百六十三本である。
+その生成イデアル $J$ に対し、六三次式は全て
+\[
+ H_j^2\in J\qquad(0\le j\le5)
+ \tag{QFT8}
+\]
+を満たす。
+これを全五射影係数と四巡回係数上の元イデアル所属恒等式として検証する。
+計算中の共通因子の除去は、最後に元の Pfaffian に戻した恒等式で確認している。
+よって階数六条件では全 $H_j=0$ となり、正確な対称射影次元五に反する。
+これで $\Delta\ne0$ の全対象を排除した。
+\end{proof}
+
+\begin{proof}[二境界族の一般部分]
+$P$ では $y\notin\{0,1,-1\}$、$Z$ では $q=x-t\notin\{0,1,-1\}$ の範囲で、全巡回核は四次元である。
+核基底と制約行列の指定小行列式は
+\[
+\begin{array}{c|c|c}
+ &N\text{ の四次小行列式}&M\text{ の五十一次小行列式}\\\hline
+ P&256iy^2(y-1)&-(1+i)yK^3(y-1)(y+1)\\
+ Z&256iq^2(q-1)&-(1+i)q(q-1)(q+1)
+\end{array}\tag{QFT9}
+\]
+である。
+両方とも非零な八次 Pfaffian は九十二本で、全変数上で
+\[
+ H_3=H_4=H_5=0,\qquad H_0^2,H_1^2,H_2^2\in J
+ \tag{QFT10}
+\]
+が成立する。
+従って両族の一般部分が排除される。
+(QFT8),(QFT10)で使う所属恒等式は合計十二本である。
+
+$y=-1$ と $q=-1$ の境界では、別に計算した制約小行列式はそれぞれ
+$6(1+i)K^3$ と $6(1+i)$ である。
+(QFT9)の核小行列式はこの値でも非零なので、一般核の特殊化が境界の全四次元核を尽くす。
+従って多項式恒等式(QFT10)が適用でき、この二境界も排除される。
+\end{proof}
+
+\begin{proof}[零・一境界の全値被覆]
+$P$ の $y=0$ では、五行の多項式核行列に定数 $4+4i$ の五次小行列式がある。
+制約行列の二つの五十次小行列式は
+\[
+ m_1=\frac{-1+i}{4}ktK^2,\qquad
+ m_2=\frac i4K^2(K+kt).
+ \tag{QFT11}
+\]
+これらは
+\[
+ \frac4i m_2-\frac4{-1+i}m_1=K^3
+ \tag{QFT12}
+\]
+を満たす。
+従って $K\ne0$ の全範囲で少なくとも一つが非零であり、核は正確に五次元である。
+$t=0$、$k=0$、$K+kt=0$ などを例外として残していない。
+この全核上で六本の $H_j$ は恒等的に零である。
+
+$Z$ の $q=0$ でも、核の五次小行列式は定数 $4+4i$ である。
+制約の二小行列式は
+\[
+ m_1=\frac{-1+i}{4}t,\qquad m_2=\frac i4(t+1),\qquad
+ \frac4i m_2-\frac4{-1+i}m_1=1.
+ \tag{QFT13}
+\]
+従って全 $t$ で核が正確に五次元であり、全 $H_j$ が恒等零となる。
+
+残る一境界は明示変換で零境界へ移る。
+\[
+ a\mapsto-a,\quad b\mapsto b+\frac a2,\quad
+ c\mapsto d+\frac a2,\quad d\mapsto c+\frac a2
+ \tag{QFT14}
+\]
+は可逆な対合であり、$P(t,k,0)$ の射影を
+\[
+ P\left(t+k-\frac14,\frac12-k,1\right)
+ \tag{QFT15}
+\]
+へ移す。
+変換後の $K$ は元の $K$ に等しく、パラメータ変換も対合なので全ての $y=1$ を覆う。
+また $a\mapsto ia,c\mapsto d,d\mapsto c,b\mapsto b$ は、
+$Z(t,t+1)$ を $Z(-t-1,-t-1)$ へ移す。
+従って全ての $q=1$ も排除される。
+両変換について元の全五列への可逆な列変換を検証し、射影空間の一致を確認する。
+以上で(QFT3)の全係数と全境界が排除された。
+中山 $-iI$ は係数共役で従う。
+\end{proof}
+
+\begin{corollary}\label{cor:scalar-quarter-finite-three-point-complete}
+中山自己同型が $iI$、実交換子次元が一で、有限基点スキームの被約支持がちょうど三点である対象は、
+定理\ref{thm:scalar-quarter-three-point-two-coordinate-flag-complete}の二通常同型類 $Q_0,Q_1$ に尽くされる。
+その全次数付き自己同型群はそれぞれ $\mathbb G_m^2\times C_4$、$\mathbb G_m\times C_4$ である。
+非被約な基点成分も全て含む。
+中山 $-iI$ ではその係数共役である二類を得る。
+\end{corollary}
+\begin{proof}
+三支持点が同一直線上にあれば、全二次式はその直線上で三零点を持つため直線全体で零となり、有限性に反する。
+従って三点は唯一の平面を張り、その平面を $a=0$、三点を $b,c,d$ とできる。
+定理\ref{thm:scalar-quarter-three-point-plane-pencil-excluded}により
+$U\cap aV=aW_2$、$\dim W_2=2$ である。
+
+$a\in W_2$ なら $W_2=\langle a,\ell\rangle$ と書ける。
+三点を保つ対角変換と置換により、$\ell$ の座標支持数に応じて
+$\ell=b,b+c,b+c+d$ の三型となる。
+$a\notin W_2$ なら、$W_2$ の平面への射影は二次元であり、$b,c,d$ への $a$ 方向 shear によってその持ち上げを平面内へ移せる。
+平面内の二次元部分空間の消滅線形形式の支持数により
+\[
+ W_2=\langle c,d\rangle,\quad
+ \langle b-c,d\rangle,\quad
+ \langle b-c,b-d\rangle
+ \tag{QFT16}
+\]
+の三型となる。これで六つの旗型が全対象を覆う。
+
+平方を含む三型は、座標旗型の排除、二座標一次式旗型の完全分類、三座標一次式旗型の排除で処理済みである。
+平方を含まない三型は、横断座標旗型、二座標横断旗型、本節の最後の旗型の排除で処理済みである。
+従って残るのは定理\ref{thm:scalar-quarter-three-point-two-coordinate-flag-complete}の二類だけである。
+同定理は存在、AS 正則性、全非零係数の正規化、族間非同型と全自己同型群を与えている。
+これらを合わせて主張を得る。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_three\_point\_full\_transverse\_flag\_excluded.py}である。
+十二本の元イデアル所属恒等式、ブロックによる小行列式、零境界の二つの被覆恒等式、二つの可逆変換を検証する。
+独立監査と新規性の調査は未了であり、有限二点・一点支持、実交換子零の層、他の大域的スペクトル型はなお未完了である。

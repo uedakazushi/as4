@@ -1,0 +1,49 @@
+{
+  "scope": "Generic QQ(i)(u,A,B) identities only;notallfibers/noKoszulclaim",
+  "normal_quadrics": [
+    {
+      "name": "F",
+      "terms": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "coefficients": [
+        "1",
+        "I*(A + B*u + 2*B + u**2 + 2*u + 1)/(2*(A*B + A + B + u**2 + 2*u + 1))",
+        "-I*B*(-A + u + 1)/(2*(A*B + A + B + u**2 + 2*u + 1))"
+      ]
+    },
+    {
+      "name": "iF",
+      "terms": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coefficients": [
+        "1",
+        "-I*(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1)/(A + u**2 + 2*u + 1)",
+        "I*B*(-A + u + 1)/(A + u**2 + 2*u + 1)"
+      ]
+    }
+  ]
+}

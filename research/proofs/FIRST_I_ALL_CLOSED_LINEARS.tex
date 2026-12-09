@@ -1,0 +1,158 @@
+\section{第一形式の三構成一次式は許容域の全閉値で必要}
+\label{sec:first-I-all-closed-linears}
+本節で、前節までの有限係数残余を全て取り除く。
+対象は$S_{21}$域の元の大域核・選択$P$可逆・階数六候補である。
+非可換代数そのものの整域性やPBW性を追加しない。
+
+\begin{lemma}[一方の次数を保つ還元による互いに素性]
+\label{lem:first-I-one-degree-coprimality}
+$f_0,f_1\in\mathbb Z[u]$と素数$p$について、
+$\deg f_0\le d$、$\deg\overline f_0=d$、
+$\gcd(\overline f_0,\overline f_1)=1$とする。
+このとき$\gcd_{\mathbb Q[u]}(f_0,f_1)=1$である。
+\end{lemma}
+\begin{proof}
+共通の非定数原始因子$h\in\mathbb Z[u]$があれば、Gaussの補題により
+$f_0$の最高次係数は$h$の最高次係数の整数倍である。
+仮定からそれは$p$で割れないため、$h$の還元は次数を保つ非定数共通因子となり矛盾する。
+\end{proof}
+
+\paragraph{係数上の単位イデアル。}
+式\eqref{eq:first-I-D-cancellation}で固定した源$a=1535$以外の源も使う。
+第一の源関係の分子を$N_i=N_{i0}$と書く。
+300基底の位置$0,13,26,\ldots,299$にある非零$N_i$から$S_{21}$因子を除いた多項式と、
+$D,G_0,G_1,G_2,G_3$を取る。計算では$D$を二度置き、28本の順序付き多項式
+$p_0,\ldots,p_{27}\in\mathbb Z[\kappa,\tau]$とする。
+全ての除いた因子について元の$N_i$への掛け戻しを検査する。
+その正確な生成規則は\path{code/first_I_unit_lift_probe.py}にある。
+
+\begin{proposition}[必要な係数開集合は許容域を覆う]
+\label{prop:first-I-coefficient-unit-ideal}
+次の強い単位イデアル恒等式が成立する。
+\[
+ (p_0,\ldots,p_{27})=
+ \mathbb Q[\kappa,\tau,\tau^{-1},(\tau-4)^{-1}].
+ \tag{AC1}\label{eq:first-I-unit-ideal}
+\]
+\end{proposition}
+
+\begin{proof}
+$\Lambda=\mathbb Q[\tau,\tau^{-1},(\tau-4)^{-1}]$と置く。
+$0\le i<28$, $0\le d\le43$について、$\kappa^dp_i$の
+$\kappa^0,\ldots,\kappa^{89}$の係数を列に並べた$90\times1232$行列を$M$とする。
+全$p_i$の$\kappa$次数は高々46なので、これは全係数を含む。
+第$r$行の共通因子$g_r\in\mathbb Q[\tau]$でモニックに規格化して割り、$M'$とする。
+第零行では$g_0=1$を用いる。証明書の非定数因子は第89行の33次因子だけであり、
+全$g_r(0)g_r(4)$は非零である。各除算の正確性を整数多項式で検査する。
+モニック因子で割った後の全成分も整数多項式である。
+
+まず、$M$のどの90列の小行列式も
+\[
+ H_*=\tau^3(\tau-4)^{196}
+ \tag{AC2}\label{eq:first-I-boundary-factor}
+\]
+で割り切れることを示す。
+$(\kappa,\tau)=(-1,0)$で全$p_i$は通常の位数二以上である。
+従って$(s,e)^2$で割った局所代数
+$\mathbb Q[s,e]/(s^2,se,e^2)$へ全て零として写り、この代数の長さは3である。
+ここで$\kappa=-1+s$, $\tau=e$である。
+
+$(\kappa,\tau)=(1,4)$では$\kappa=1+s$, $\tau=4+e$とし、
+$\operatorname{wt}s=1$, $\operatorname{wt}e=2$を用いる。
+全$p_i$の最小重みは26以上である。
+重み28以上の全単項式を零とした210次元代数を$V$とする。
+$V$内の$p_i$が生成するイデアルは、$p_i$と$sp_i$の像の線形包である。
+重み二以上を持つ乗数は全て零に写るからである。
+これらの像は重み26、27の28単項式の線形包に入り、
+係数行列の右核には13本の独立な整数ベクトルがある。
+核恒等式は整数上で直接乗算し、独立性は指定13次小行列式の非零還元で検査する。
+従って、このイデアルの階数は高々15であり、
+\[
+ A_4=V/(\overline p_0,\ldots,\overline p_{27})
+ \quad\text{は長さ少なくとも }210-15=195
+\]
+を持つ。
+さらに全$p_i(-1,4)=0$である。$(1,4)$の厚み付き支持と$(-1,4)$は互いに素なので、
+$\tau=4$上に長さ少なくとも$195+1=196$の商を得る。
+
+以上の商は$\mathbb Q[\tau]$加群として、いずれも$1,\kappa,\ldots,\kappa^{89}$の像で生成される。
+実際、$A_4$では$s^{28}=0$であり、他の点との中国剰余表示にも$\kappa$次数29未満で足りる。
+どの列$\kappa^dp_i$も商へ零と写るので、90列の正方行列の余核はこれらの商へ全射する。
+$\mathbb Q[\tau]$の局所化DVRにおけるSmith形、または行列式と加群長の公式より、
+その行列式の$\tau=0$、$\tau=4$での位数はそれぞれ3、196以上である。
+これで式\eqref{eq:first-I-boundary-factor}の整除を得た。
+$g_r(0)g_r(4)\ne0$なので、同じ整除は$M'$の全90次小行列式にも成立する。
+
+証明書で指定した二組の90列を$J_0,J_1$とし、
+$\Delta_j=\det M'_{J_j}=H_*f_j$と書く。
+素数$p=1000000007$における新しい多項式行列式の計算は
+\[
+ \deg\overline\Delta_0=3151,\qquad
+ \deg\overline\Delta_1=3314,\qquad
+ \gcd(\overline f_0,\overline f_1)=1
+ \tag{AC3}\label{eq:first-I-unit-minors-modp}
+\]
+を与える。両$f_j$の有限体係数を全て証明書へ収録し、固定列から再計算する。
+
+ここで次数落ちの可能性を除くため、第一の行列式に標数零の上界を与える。
+指定整数$u_r,v_c$は全成分について
+$\deg(M'_{J_0})_{rc}\le u_r+v_c$、$\sum u_r+\sum v_c=3152$を満たす。
+$\tau^{u_r+v_c}$の係数を並べた最高次係数行列には、非零の整数右核ベクトルがある。
+従って行列式の3152次係数は零であり、$\deg\Delta_0\le3151$である。
+式\eqref{eq:first-I-unit-minors-modp}と合わせて次数が保たれ、
+$\deg f_0=\deg\overline f_0=3151-199=2952$となる。
+補題\ref{lem:first-I-one-degree-coprimality}により$f_0,f_1$は有理数上でも互いに素である。
+第二の行列式の標数零での最高次数の等号は必要ない。
+
+$H_*$は$\Lambda$の単元なので、二つの小行列式は$\Lambda$上で単位イデアルを生成する。
+それぞれの余因子行列を使うと、$M'$は$\Lambda$上で右逆を持つ。
+従って$M'x=(1,0,\ldots,0)^{\mathsf T}$を満たす$x\in\Lambda^{1232}$がある。
+$g_0=1$で他の行の標的は零なので、同じ$x$は$Mx=(1,0,\ldots,0)^{\mathsf T}$を満たす。
+列の定義から、これは式\eqref{eq:first-I-unit-ideal}そのものである。
+巨大な余因子やB\'ezout係数を展開して保存する必要はない。
+\end{proof}
+
+\begin{theorem}[三構成一次式の全閉必要性]
+\label{thm:first-I-all-closed-linears}
+$S_{21}$域の元の$P$可逆・階数六候補では、全ての幾何学的閉係数において
+\[
+ \boxed{L_0=L_1=L_2=0}
+\]
+が必要である。両中山符号、$r^3=\kappa$, $t^2=\tau$の全ての根を含む。
+\end{theorem}
+
+\begin{proof}
+可換係数環$R=S_{21}^{-1}\mathbb Q[\kappa,\tau]$はUFDである。
+これは非可換AS代数に整域性を仮定する主張ではない。
+第一の源関係で$N_a=U_0G_0$であり、前節で$D,G_0$が互いに素と証明した。
+従って$\gcd_R(D,N_a)=1$である。
+親標的の規格化分子を$B_i$と書くと、全$i$について
+$D\mid(B_iN_a-B_aN_i)$は証明済みである。
+任意の別源$b$について
+\[
+ N_a(B_iN_b-B_bN_i)
+ =N_b(B_iN_a-B_aN_i)-N_i(B_bN_a-B_aN_b)
+\]
+だから、UFDでのEuclidの補題により$D\mid(B_iN_b-B_bN_i)$が$R$内で成り立つ。
+前節の基底置換と同じ恒等式により、$N_b\ne0$でも両標的が源の像へ入る。
+この議論は両標的に有効で、商の係数は$R$の元なので、未知の係数因子を反転していない。
+
+元の所属は$D\ne0$、前節の所属は$G_j\ne0$、直前の所属は選んだ$N_b\ne0$の各開集合で有効である。
+命題\ref{prop:first-I-coefficient-unit-ideal}と、除いた$S_{21}$因子の可逆性により、
+これらの開集合は$\operatorname{Spec}R$を覆う。
+よって両標的の所属は全閉係数へ延長され、元の$P$を反転して$L_1=L_2=0$となる。
+実際の生成元反射が$S_{21}$と候補条件を保ち、$L_2\circ\rho=L_0/2$なので$L_0=0$も従う。
+標識付き係数体の拡大でも恒等式は保たれる。
+\end{proof}
+
+\paragraph{検証と次の分類命題。}
+\path{code/verify_first_I_all_closed_linears.py}は元の四源関係と前節の入力から28係数式を再生成し、
+全ての除いた因子、行の整除、二境界のjet、13本の核ベクトルと独立性、最高次係数の核を検査する。
+\path{code/verify_first_I_unit_minors.cpp}は指定二行列式を$\mathbb F_p[\tau]$上で毎回新しく計算する。
+全係数・列番号・小さい整数核・入力ピンは\path{certificates/first_I_all_closed_linears.json}にある。
+有限点の零から標数零の零を推定する手法や、未検証の有理係数復元は使わない。
+
+これで$S_{21}$上の三構成一次式の必要性に係数例外は残らない。
+次は三式の核上の追加一次式$A_0$の全閉必要性、または固定六表示への全閉包含を証明し、
+既存の条件付きAS排除へ接続することである。
+$P=0$、$xy=0$、$t^2=4$、三重根、AS十分性、全被覆・全同型を本定理で処理済みとはしない。

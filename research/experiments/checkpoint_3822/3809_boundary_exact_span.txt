@@ -1,0 +1,25 @@
+SUPPORT_BLOCK_GF {'sources': 81, 'monomials': 139, 'modular_rank': 75}
+BOUNDARY_P_DEGREE3_MEMBERS []
+SUPPORT_BLOCK_GF {'sources': 736, 'monomials': 489, 'modular_rank': 455}
+SUPPORT_BLOCK_GF {'sources': 749, 'monomials': 507, 'modular_rank': 466}
+BOUNDARY_P_TIMES_V_DEGREE4_MEMBERS [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+EXACT_SUPPORT_BLOCK 736 sources 6 targets
+SPAN_SELECTED 736 489 RANK 455 TARGETS 6
+SPAN_CRT 1 BITS 10 RECONSTRUCTION_PENDING
+SPAN_CRT 2 BITS 40 RECONSTRUCTION_PENDING
+SPAN_CRT 3 BITS 70 RECONSTRUCTION_PENDING
+SPAN_CRT 4 BITS 100 RECONSTRUCTION_PENDING
+SPAN_CRT 5 BITS 130 RECONSTRUCTION_PENDING
+SPAN_CRT 6 BITS 160 RECONSTRUCTION_PENDING
+SPAN_CRT 7 BITS 190 RECONSTRUCTION_PENDING
+SPAN_CRT 8 BITS 220 RECONSTRUCTION_PENDING
+Traceback (most recent call last):
+  File "/workspace/as4/work/3809_x2_v11_boundary_exact_span.py", line 11, in <module>
+    cert=certify_polynomial_span_blocks(sources4,targets4,max_primes=8);Path('work/3809_boundary_P_V_QQ_certificate.json').write_text(json.dumps(cert,indent=2)+'\n');print('PASS_BOUNDARY_ALL11_P_V_IN_QQ_Q_V2_AND_PF',flush=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_polynomial_span_blocks.py", line 57, in certify_polynomial_span_blocks
+    cert=certify_polynomial_span([sources[j] for j in ii],pieces,max_primes=max_primes,prefer_sparse=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_polynomial_span.py", line 70, in certify_polynomial_span
+    raise AssertionError('No verified rational identity recovered within bounded prime budget')
+AssertionError: No verified rational identity recovered within bounded prime budget

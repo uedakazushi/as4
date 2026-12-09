@@ -1,0 +1,26 @@
+{
+  "status": "PASS_EXACT_QQ_T_REFLECTION_OF_L2",
+  "L2_reflected_row": [
+    "-1/2*t^2 + 1/2",
+    "0",
+    "0",
+    "0",
+    "-2*t",
+    "0",
+    "0",
+    "-t^2 + 3",
+    "0",
+    "0",
+    "0",
+    "-t"
+  ],
+  "proportional_targets": [
+    {
+      "target": 0,
+      "factor_numerator": "-1/2*t^2 + 1/2",
+      "factor_denominator": "-t^2 + 1"
+    }
+  ],
+  "reflection_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_reflected_necessary_quadrics.json",
+  "scope": "Generic t only if multiplier nonzero; uses prior proved reflection preserves originalC/P andx=y0."
+}

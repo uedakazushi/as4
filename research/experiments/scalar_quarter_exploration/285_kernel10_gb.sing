@@ -1,0 +1,10 @@
+< "work/285_kernel10_data.sing";
+print("START_KERNEL10_STD");
+ideal G=std(I);
+print("KERNEL10_STD_DONE");
+print(size(G));
+print(dim(G));
+write("work/285_kernel10_gb.txt",G);
+int j;
+for(j=1;j<=6;j++){ print(reduce(H[j]^2,G)); }
+quit;

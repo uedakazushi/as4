@@ -1,0 +1,29 @@
+In file included from work/8117_weighted_GF_source_pool_selector.cpp:2:
+work/7967_complete_source_image_virtual_input.hpp:7:36: error: ‘PhysicalActualInput’ does not name a type
+    7 |  EVP_MD_CTX*h=nullptr;uint64_t n=0;PhysicalActualInput*physical=nullptr;std::ostream*mirror=nullptr;
+      |                                    ^~~~~~~~~~~~~~~~~~~
+work/7967_complete_source_image_virtual_input.hpp: In member function ‘uint64_t As4ImageDigest::bytes() const’:
+work/7967_complete_source_image_virtual_input.hpp:10:31: error: ‘physical’ was not declared in this scope
+   10 |  uint64_t bytes()const{return physical?physical->digest->bytes():n;}
+      |                               ^~~~~~~~
+work/7967_complete_source_image_virtual_input.hpp: At global scope:
+work/7967_complete_source_image_virtual_input.hpp:22:8: error: redefinition of ‘struct ActualInput’
+   22 | struct ActualInput{
+      |        ^~~~~~~~~~~
+In file included from work/8117_two_point_S21_evaluation_helpers.hpp:2,
+                 from work/8117_weighted_GF_source_pool_selector.cpp:1:
+work/7956_S21_codec_actual_stream_IO.hpp:6:8: note: previous definition of ‘struct ActualInput’
+    6 | struct ActualInput{std::unique_ptr<std::ifstream>raw;std::unique_ptr<As4StrictGzipInput>gz;std::unique_ptr<DigestInput>digest;uint32_t ns,nt,version;uint64_t normalized_original_cells=0;explicit ActualInput(const char*path){std::string p(path);if(p.size()>=3&&(p.substr(p.size()-3)==".gz"||p.substr(p.size()-3)=="zst")){gz=std::make_unique<As4StrictGzipInput>(path);digest=std::make_unique<DigestInput>(*gz);}else{raw=std::make_unique<std::ifstream>(path,std::ios::binary);digest=std::make_unique<DigestInput>(*raw);}auto magic=r32(*digest),v=r32(*digest);if(magic==0x4153344B&&v==0)version=0;else if(magic==0x41533456&&v==21)version=21;else throw std::runtime_error("requires original AS4K or explicit S21 AS4V21");ns=r32(*digest);nt=r32(*digest);}
+      |        ^~~~~~~~~~~
+work/8117_weighted_GF_source_pool_selector.cpp: In function ‘int main(int, char**)’:
+work/8117_weighted_GF_source_pool_selector.cpp:9:2: error: ‘PhysicalActualInput’ was not declared in this scope
+    9 |  PhysicalActualInput input(argv[1]);if(input.version!=21)throw std::runtime_error("canonical S21 required");
+      |  ^~~~~~~~~~~~~~~~~~~
+work/8117_weighted_GF_source_pool_selector.cpp:9:40: error: ‘input’ was not declared in this scope; did you mean ‘int’?
+    9 |  PhysicalActualInput input(argv[1]);if(input.version!=21)throw std::runtime_error("canonical S21 required");
+      |                                        ^~~~~
+      |                                        int
+work/8117_weighted_GF_source_pool_selector.cpp:10:85: error: ‘input’ was not declared in this scope; did you mean ‘int’?
+   10 |  As4ImageDigest canonical;canonical.u32(0x41533456);canonical.u32(21);canonical.u32(input.ns);canonical.u32(input.nt);
+      |                                                                                     ^~~~~
+      |                                                                                     int

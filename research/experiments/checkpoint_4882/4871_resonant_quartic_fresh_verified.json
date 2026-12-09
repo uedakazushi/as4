@@ -1,0 +1,380 @@
+{
+  "geometry": {
+    "G": "8*x^3-x^2*y^2-70*x*y+8*y^3+343",
+    "parameterization": {
+      "x": "alpha*h^2+(1+delta)/h",
+      "y": "(1+alpha)*h+delta/h^2"
+    },
+    "cubic_roots": [
+      "h",
+      "alpha*h",
+      "delta/h^2"
+    ],
+    "birational_inverse": "h=(1+delta)*(7*x-y^2)/(8*x^2-x*y^2-7*y)",
+    "affine_singular_ideal_reduced_Groebner_basis": [
+      "x - y**2/7",
+      "y**3 - 343"
+    ],
+    "three_ordinary_nodes": "(7*zeta,7*zeta^2),zeta^3=1",
+    "Hessian_determinant_at_7_7": -14112,
+    "two_infinite_points_smooth": true,
+    "basepoint_free_degree4_P1_map_and_inverse_verified": true
+  },
+  "generic_original_candidate_and_regular_AS_sample_records": [
+    {
+      "sqrt2_sign": 1,
+      "all15_original_border_Pfaffians_zero": true,
+      "original_P_nonzero": true,
+      "both_constructed_quadrics_zero": true,
+      "all3_original_linear_forms_zero": true,
+      "h_recovered_from_original_coordinates": true,
+      "all12_coordinates_and_P_regular_at_h1_and_equal_fresh_original_n7_sample": true,
+      "original_256_coefficient_twisted_cyclic_tensor_signs": [
+        1,
+        -1
+      ],
+      "g_top_tensor_eigenvalues": [
+        -1,
+        -1
+      ],
+      "V": [
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "-1/7*h^11 + 29/7*h^8 - 4*h^5 - 2/7*h^2",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          },
+          "b": {
+            "real_numerator": "2/7*h^11 - 5/2*h^8 - 3*h^5 - 3/14*h^2",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "-17/7*h^10 + 16*h^7 - 37/14*h^4 + 1/14*h",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          },
+          "b": {
+            "real_numerator": "13/7*h^10 - 11*h^7 - 18/7*h^4",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "8/7*h^9 + 1/14*h^6 - 1/2*h^3",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          },
+          "b": {
+            "real_numerator": "-11/14*h^9 - 5/14*h^3",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "-11/14*h^10 + 65/14*h^7 - 3/14*h^4 + 1/14*h",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          },
+          "b": {
+            "real_numerator": "4/7*h^10 - 13/4*h^7 - 5/14*h^4 + 1/28*h",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "11/14*h^11 - 65/14*h^8 + 3/14*h^5 - 1/14*h^2",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          },
+          "b": {
+            "real_numerator": "-4/7*h^11 + 13/4*h^8 + 5/14*h^5 - 1/28*h^2",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "1",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        }
+      ],
+      "P": {
+        "a": {
+          "real_numerator": "-652/343*h^33 + 29796/343*h^30 - 278578/343*h^27 + 727570/343*h^24 + 10666/49*h^21 + 19498/343*h^18 - 71686/343*h^15 + 25510/343*h^12 - 2658/343*h^9 + 58/343*h^6",
+          "imaginary_numerator": "0",
+          "denominator": "h^36 + 48/7*h^33 - 7767/98*h^30 - 145781/343*h^27 + 3421671/1372*h^24 + 2414397/343*h^21 - 12243593/392*h^18 - 4068705/1372*h^15 - 846501/2744*h^12 - 9965/686*h^9 - 1917/2744*h^6 - 3/196*h^3 - 1/2744"
+        },
+        "b": {
+          "real_numerator": "464/343*h^33 - 21050/343*h^30 + 196740/343*h^27 - 515619/343*h^24 - 44824/343*h^21 + 3541/343*h^18 - 51172/343*h^15 + 18015/343*h^12 - 1880/343*h^9 + 41/343*h^6",
+          "imaginary_numerator": "0",
+          "denominator": "h^36 + 48/7*h^33 - 7767/98*h^30 - 145781/343*h^27 + 3421671/1372*h^24 + 2414397/343*h^21 - 12243593/392*h^18 - 4068705/1372*h^15 - 846501/2744*h^12 - 9965/686*h^9 - 1917/2744*h^6 - 3/196*h^3 - 1/2744"
+        }
+      }
+    },
+    {
+      "sqrt2_sign": -1,
+      "all15_original_border_Pfaffians_zero": true,
+      "original_P_nonzero": true,
+      "both_constructed_quadrics_zero": true,
+      "all3_original_linear_forms_zero": true,
+      "h_recovered_from_original_coordinates": true,
+      "all12_coordinates_and_P_regular_at_h1_and_equal_fresh_original_n7_sample": true,
+      "original_256_coefficient_twisted_cyclic_tensor_signs": [
+        1,
+        -1
+      ],
+      "g_top_tensor_eigenvalues": [
+        -1,
+        -1
+      ],
+      "V": [
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "-1/7*h^11 + 29/7*h^8 - 4*h^5 - 2/7*h^2",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          },
+          "b": {
+            "real_numerator": "-2/7*h^11 + 5/2*h^8 + 3*h^5 + 3/14*h^2",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "-17/7*h^10 + 16*h^7 - 37/14*h^4 + 1/14*h",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          },
+          "b": {
+            "real_numerator": "-13/7*h^10 + 11*h^7 + 18/7*h^4",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "8/7*h^9 + 1/14*h^6 - 1/2*h^3",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          },
+          "b": {
+            "real_numerator": "11/14*h^9 + 5/14*h^3",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "-11/14*h^10 + 65/14*h^7 - 3/14*h^4 + 1/14*h",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          },
+          "b": {
+            "real_numerator": "-4/7*h^10 + 13/4*h^7 + 5/14*h^4 - 1/28*h",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "11/14*h^11 - 65/14*h^8 + 3/14*h^5 - 1/14*h^2",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          },
+          "b": {
+            "real_numerator": "4/7*h^11 - 13/4*h^8 - 5/14*h^5 + 1/28*h^2",
+            "imaginary_numerator": "0",
+            "denominator": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        },
+        {
+          "a": {
+            "real_numerator": "1",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          },
+          "b": {
+            "real_numerator": "0",
+            "imaginary_numerator": "0",
+            "denominator": "1"
+          }
+        }
+      ],
+      "P": {
+        "a": {
+          "real_numerator": "-652/343*h^33 + 29796/343*h^30 - 278578/343*h^27 + 727570/343*h^24 + 10666/49*h^21 + 19498/343*h^18 - 71686/343*h^15 + 25510/343*h^12 - 2658/343*h^9 + 58/343*h^6",
+          "imaginary_numerator": "0",
+          "denominator": "h^36 + 48/7*h^33 - 7767/98*h^30 - 145781/343*h^27 + 3421671/1372*h^24 + 2414397/343*h^21 - 12243593/392*h^18 - 4068705/1372*h^15 - 846501/2744*h^12 - 9965/686*h^9 - 1917/2744*h^6 - 3/196*h^3 - 1/2744"
+        },
+        "b": {
+          "real_numerator": "-464/343*h^33 + 21050/343*h^30 - 196740/343*h^27 + 515619/343*h^24 + 44824/343*h^21 - 3541/343*h^18 + 51172/343*h^15 - 18015/343*h^12 + 1880/343*h^9 - 41/343*h^6",
+          "imaginary_numerator": "0",
+          "denominator": "h^36 + 48/7*h^33 - 7767/98*h^30 - 145781/343*h^27 + 3421671/1372*h^24 + 2414397/343*h^21 - 12243593/392*h^18 - 4068705/1372*h^15 - 846501/2744*h^12 - 9965/686*h^9 - 1917/2744*h^6 - 3/196*h^3 - 1/2744"
+        }
+      }
+    }
+  ],
+  "two_distinct_projective_candidate_points_at_same_generic_coefficient": true,
+  "same_coefficient_marked_involution": "(r,h)->(-r,(3+2*r)*h)",
+  "generic_Koszul_AS_inference_uses_written_flat_Frobenius_bar_complex_specialization_proof": true,
+  "allclosed_AS_sufficiency_or_candidate_exhaustion_proved": false,
+  "seconds": 0.772081382048782
+}

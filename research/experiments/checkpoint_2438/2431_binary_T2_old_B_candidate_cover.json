@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scope": "T2oldBcandidatecoverwithtwoMUvalues,6pointseach; extraBhandledseparately",
+  "cases": [
+    {
+      "case": "eta_plus",
+      "status": "PASS",
+      "normalized_closed_candidates": 6,
+      "original_closed_A_necessary_identities": 3,
+      "D_by_original_J": true,
+      "two_variable_exact_functional": true,
+      "two_variable_fixed_rank": 9,
+      "two_variable_monomials": 10,
+      "original_constructed_SS_P_nonzero": true,
+      "finite_flag_dependency_nonzero_norms": 197
+    },
+    {
+      "case": "eta_minus",
+      "status": "PASS",
+      "normalized_closed_candidates": 6,
+      "original_closed_A_necessary_identities": 3,
+      "D_by_original_J": true,
+      "two_variable_exact_functional": true,
+      "two_variable_fixed_rank": 9,
+      "two_variable_monomials": 10,
+      "original_constructed_SS_P_nonzero": true,
+      "finite_flag_dependency_nonzero_norms": 197
+    }
+  ],
+  "elapsed_seconds": 51.852830912015634
+}

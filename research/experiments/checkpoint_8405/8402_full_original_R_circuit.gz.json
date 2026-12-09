@@ -1,0 +1,46 @@
+{
+  "status": "CANDIDATE_SPARSE_SOURCE_POOL_TO_FULL_ORIGINAL_R_CIRCUIT_FULL_TARGET_CHECK_REQUIRED",
+  "full_original_input_raw_sha256": "1aab087774e0abd00718ffc438a418f94f08294381630681104cd5e3b964747d",
+  "verified_complete_source_parent_raw_sha256": "1aab087774e0abd00718ffc438a418f94f08294381630681104cd5e3b964747d",
+  "pool_root_sources": 4,
+  "pool_retired_pivots_retained_as_global_sources": [
+    10
+  ],
+  "pool_source_update_coefficients_deferred": 2,
+  "pooled_multi_pivot_source_flushes": 0,
+  "pool_source_and_target_R_operations": 2,
+  "full_prefix_R_operations": 0,
+  "final_pruned_R_operations": 2,
+  "final_needed_original_source_keys": [
+    10,
+    282
+  ],
+  "circuit_raw_sha256": "f8f9636e8a38c510a27203fe74fe07c14f57f7b7a1f5b3cfcf7860208a52d583",
+  "circuit_file": "work/8402_full_original_R_circuit.gz",
+  "all_full_actual_targets_zero_not_yet_checked": true,
+  "full_prefix_trace_bindings": [],
+  "pool_trace_bindings": [
+    {
+      "trace": "work/8402_extension_trace.bin.gz",
+      "raw_sha256": "d118dd36410e5fdee17dcc65081696d042e51dbd49c1629d38bc1b3a8fdcca54",
+      "version": 36,
+      "steps": 0,
+      "injective_coordinate_extension_only": true,
+      "synthetic_word": 0,
+      "functional_rows": [
+        16,
+        64
+      ]
+    },
+    {
+      "trace": "work/8402_G_trace.bin.gz",
+      "raw_sha256": "2fbdab1f069ba2dfaee1edf84ecd89203417c24ac15c2aaef4ac3613c1737e80",
+      "version": 27,
+      "steps": 1,
+      "stop": "multi_source_axpy_plus_one_known_unit_Gauss"
+    }
+  ],
+  "source_subset_not_claimed_to_equal_full_source_module": true,
+  "intermediate_source_subsets": 0,
+  "injective_functional_row_extensions": 1
+}

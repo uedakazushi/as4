@@ -1,0 +1,44 @@
+\subsection{等しい内在比率の二値への制限と残る親の大域復元}
+\label{subsec:first-i-strategy292-equal-ratio-quadric}
+非例外対角域で二つの冪零元の内在比率がともに $ik$ である元ASでは
+\[
+ k^2-2k-1=0 .
+\]
+残る二根のいずれでも、$(s,r,H,d)=(u^2,uA,a/A,D_z/D_v)$ を指定すれば
+$n,uC,uc$ は一意に定まり、これら四座標の正則有理関数である。
+
+節\ref{subsec:first-i-strategy279-joint-nil-phase}の二つの相反式と元番号1の二親行に
+$A=r/u$, $a=Hr/u$, $C=L/u$, $c=l/u$, $j=k$, $\delta=d$ を入れる。
+これら三行は $(n,L,l)$ のアフィン一次式である。
+節\ref{subsec:first-i-diagonal-direct290-global-phase-graph}において
+$X=d(1-H)/(s-1)$, $B=d(s-H)/(s(s-1))$ である。
+従って同節の必要式を分母払いすると第四のアフィン一次式
+\[
+ (k^2-1)s(r-1)M(1-H)\{d(1-H)+s-1\}
+  +E(s-H)\{(k^2-1)d(1-H)+(k^2-2k-1)(s-1)\}=0
+\]
+を得る。ここで $M=nr-r^2-r-1$、
+$E=nr(s-r)+(s-1)rL+r^3-s$ である。
+
+四行は列 $(n,L,l,1)$ に非零の核ベクトルを持つ。係数行列式から
+$s,r,H,k,d,k\pm1,s\pm1,H-1,r-1,s-rH,s-r^2H$ の因子を除くと、
+モニック正規化した結果は正確に $(s-H)(k^2-2k-1)$ である。
+$H-1$ は二親の横断性より単元であり、第二親の $r$ は $r_2=rH/s$ なので
+$s-rH$ も単元である。$s-r^2H=s(1-Aa)$ は
+節\ref{subsec:first-i-strategy291-equal-reciprocal-empty}から単元である。
+さらに節\ref{subsec:first-i-unrestricted-distinct-nil-coordinates}の $r_2\ne r$ は
+$s-H\ne0$ を与える。よって表示した二次式が従う。
+
+この二次体で二つの相反式と第四の行を取り、三行四列の符号付き極大
+小行列式ベクトルを $(v_0,v_1,v_2,v_3)$ とする。
+同じ単元因子を除いた $v_3$ は
+\[
+ D=s^2(r-1)+H(s-rH)d^3
+\]
+であり、$rv_0-(r^2+r+1)v_3$ は単元倍の $s-H$ である。
+従ってベクトル自体は非零で三行の階数は三である。
+核には $(n,L,l,1)$ があるから $v_3$ は非零で、三未知数は
+$(v_0,v_1,v_2)/v_3$ によって全閉値で復元できる。特に $D$ も単元である。
+$u$ の符号の二重被覆を戻せば二つの親が定まり、元位相は既証の一意性から定まる。
+\path{code/verify_first_I_strategy292_equal_ratio_quadric.py} は四行を元二親式と大域位相式から
+再構成し、四次行列式と二次体での小行列式を全係数で検査する。

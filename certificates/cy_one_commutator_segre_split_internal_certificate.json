@@ -1,0 +1,693 @@
+{
+  "status": "PASS",
+  "scope": "U equivalent to <ac,ad,bc,bd,ab>, with zero cd coefficient in the unique actual commutator.",
+  "normal_forms": [
+    {
+      "name": "S_F",
+      "f": "a**2 + a*b*z + b**2",
+      "gamma": "1/8 - 2*h**2",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-(-4*h - 1)/(4*h - 1)"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-(1 - 4*h)/(4*h + 1)"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-(1 - 4*h)/(4*h + 1)"
+          },
+          "(3, 1)": {
+            "(1, 3)": "-(-4*h - 1)/(4*h - 1)"
+          },
+          "(3, 2)": {
+            "(0, 0)": "-8/(16*h**2 - 1)",
+            "(0, 1)": "-8*z/(16*h**2 - 1)",
+            "(1, 1)": "-8/(16*h**2 - 1)",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    },
+    {
+      "name": "S_E",
+      "f": "a**2 + a*b",
+      "gamma": "1/8 - 2*h**2",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-(-4*h - 1)/(4*h - 1)"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-(1 - 4*h)/(4*h + 1)"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-(1 - 4*h)/(4*h + 1)"
+          },
+          "(3, 1)": {
+            "(1, 3)": "-(-4*h - 1)/(4*h - 1)"
+          },
+          "(3, 2)": {
+            "(0, 0)": "-8/(16*h**2 - 1)",
+            "(0, 1)": "-8/(16*h**2 - 1)",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    },
+    {
+      "name": "S_M",
+      "f": "a*b",
+      "gamma": "1/8 - 2*h**2",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-(-4*h - 1)/(4*h - 1)"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-(1 - 4*h)/(4*h + 1)"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-(1 - 4*h)/(4*h + 1)"
+          },
+          "(3, 1)": {
+            "(1, 3)": "-(-4*h - 1)/(4*h - 1)"
+          },
+          "(3, 2)": {
+            "(0, 1)": "-8/(16*h**2 - 1)",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    },
+    {
+      "name": "Z",
+      "f": "a*b",
+      "gamma": "1/8",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(0, 1)": "8",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    },
+    {
+      "name": "R1_M",
+      "f": "a*b",
+      "gamma": "1/8",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 2)": "-8",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(0, 1)": "8",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    },
+    {
+      "name": "R1_F",
+      "f": "a**2 + b**2",
+      "gamma": "1/8",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 2)": "-8",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(0, 0)": "8",
+            "(1, 1)": "8",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    },
+    {
+      "name": "L_M",
+      "f": "a*b",
+      "gamma": "1/8",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(0, 2)": "8",
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-8",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(0, 1)": "8",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    },
+    {
+      "name": "L_F",
+      "f": "a**2*lam + b**2",
+      "gamma": "1/8",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(0, 2)": "8",
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-8",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(0, 0)": "8*lam",
+            "(1, 1)": "8",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    },
+    {
+      "name": "R_F",
+      "f": "a**2 + a*b*z + b**2",
+      "gamma": "1/8",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 2)": "8",
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(1, 2)": "-8",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(0, 0)": "8",
+            "(0, 1)": "8*z",
+            "(1, 1)": "8",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    },
+    {
+      "name": "R_E",
+      "f": "a**2 + a*b",
+      "gamma": "1/8",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 2)": "8",
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(1, 2)": "-8",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(0, 0)": "8",
+            "(0, 1)": "8",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    },
+    {
+      "name": "R_M",
+      "f": "a*b",
+      "gamma": "1/8",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 2)": "8",
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(1, 2)": "-8",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(0, 1)": "8",
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_minor": "gamma^4"
+    }
+  ],
+  "parameter_domains": {
+    "S_F": "h not 0,+1/4,-1/4; z²!=4; independent h~ -h and z~ -z",
+    "S_E_and_S_M": "h not 0,+1/4,-1/4; h~ -h",
+    "L_F": "lam!=0, with exact equality as the only identification",
+    "R_F": "z²!=4; z~ -z"
+  },
+  "count": "Five continuous normal-form families and six isolated types; no overlaps among listed types.",
+  "isolated_types": [
+    "Z",
+    "R1_M",
+    "R1_F",
+    "L_M",
+    "R_E",
+    "R_M"
+  ],
+  "full_automorphism_components": {
+    "S_F": [
+      {
+        "P": "Matrix([[r, 0], [0, r]])",
+        "Q": "Matrix([[q, 0], [0, r**2/q]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[0, r], [r, 0]])",
+        "Q": "Matrix([[0, q], [-r**2/q, 0]])",
+        "special": "None"
+      }
+    ],
+    "S_F_z0_extra": [
+      {
+        "P": "Matrix([[r, 0], [0, -r]])",
+        "Q": "Matrix([[q, 0], [0, r**2/q]])",
+        "special": "{z: 0}"
+      },
+      {
+        "P": "Matrix([[0, r], [-r, 0]])",
+        "Q": "Matrix([[0, q], [-r**2/q, 0]])",
+        "special": "{z: 0}"
+      }
+    ],
+    "S_E": [
+      {
+        "P": "Matrix([[r, 0], [0, r]])",
+        "Q": "Matrix([[q, 0], [0, r**2/q]])",
+        "special": "None"
+      }
+    ],
+    "S_M": [
+      {
+        "P": "Matrix([[r, 0], [0, t]])",
+        "Q": "Matrix([[q, 0], [0, r*t/q]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[0, r], [t, 0]])",
+        "Q": "Matrix([[0, q], [-r*t/q, 0]])",
+        "special": "None"
+      }
+    ],
+    "Z": [
+      {
+        "P": "Matrix([[r, 0], [0, t]])",
+        "Q": "Matrix([[q, v], [w, (r*t + v*w)/q]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[0, r], [t, 0]])",
+        "Q": "Matrix([[q, v], [w, (r*t + v*w)/q]])",
+        "special": "None"
+      }
+    ],
+    "Z_q0": [
+      {
+        "P": "Matrix([[r, 0], [0, t]])",
+        "Q": "Matrix([[0, v], [-r*t/v, w]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[0, r], [t, 0]])",
+        "Q": "Matrix([[0, v], [-r*t/v, w]])",
+        "special": "None"
+      }
+    ],
+    "R1_M": [
+      {
+        "P": "Matrix([[r, 0], [0, t]])",
+        "Q": "Matrix([[t, v], [0, r]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[r, 0], [0, t]])",
+        "Q": "Matrix([[-t, v], [0, -r]])",
+        "special": "None"
+      }
+    ],
+    "R1_F": [
+      {
+        "P": "Matrix([[t, 0], [0, t]])",
+        "Q": "Matrix([[t, v], [0, t]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[t, 0], [0, t]])",
+        "Q": "Matrix([[-t, v], [0, -t]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[-t, 0], [0, t]])",
+        "Q": "Matrix([[I*t, v], [0, -I*t]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[-t, 0], [0, t]])",
+        "Q": "Matrix([[-I*t, v], [0, I*t]])",
+        "special": "None"
+      }
+    ],
+    "L_M": [
+      {
+        "P": "Matrix([[r, 0], [0, r]])",
+        "Q": "Matrix([[q, 0], [0, r**2/q]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[-r, 0], [0, r]])",
+        "Q": "Matrix([[0, q], [r**2/q, 0]])",
+        "special": "None"
+      }
+    ],
+    "L_F": [
+      {
+        "P": "Matrix([[r, 0], [0, r]])",
+        "Q": "Matrix([[q, 0], [0, r**2/q]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[-r, 0], [0, r]])",
+        "Q": "Matrix([[0, q], [-r**2/q, 0]])",
+        "special": "None"
+      }
+    ],
+    "R_F": [
+      {
+        "P": "Matrix([[r, 0], [0, r]])",
+        "Q": "Matrix([[r, v], [0, r]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[0, r], [r, 0]])",
+        "Q": "Matrix([[-I*r, v], [0, I*r]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[r, 0], [0, r]])",
+        "Q": "Matrix([[-r, v], [0, -r]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[0, r], [r, 0]])",
+        "Q": "Matrix([[I*r, v], [0, -I*r]])",
+        "special": "None"
+      }
+    ],
+    "R_F_z0_extra": [
+      {
+        "P": "Matrix([[r, 0], [0, -r]])",
+        "Q": "Matrix([[r, v], [0, r]])",
+        "special": "{z: 0}"
+      },
+      {
+        "P": "Matrix([[0, r], [-r, 0]])",
+        "Q": "Matrix([[-I*r, v], [0, I*r]])",
+        "special": "{z: 0}"
+      },
+      {
+        "P": "Matrix([[r, 0], [0, -r]])",
+        "Q": "Matrix([[-r, v], [0, -r]])",
+        "special": "{z: 0}"
+      },
+      {
+        "P": "Matrix([[0, r], [-r, 0]])",
+        "Q": "Matrix([[I*r, v], [0, -I*r]])",
+        "special": "{z: 0}"
+      }
+    ],
+    "R_E": [
+      {
+        "P": "Matrix([[r, 0], [0, r]])",
+        "Q": "Matrix([[r, v], [0, r]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[r, 0], [0, r]])",
+        "Q": "Matrix([[-r, v], [0, -r]])",
+        "special": "None"
+      }
+    ],
+    "R_M": [
+      {
+        "P": "Matrix([[r, 0], [0, w**2/r]])",
+        "Q": "Matrix([[w, v], [0, w]])",
+        "special": "None"
+      },
+      {
+        "P": "Matrix([[0, r], [-w**2/r, 0]])",
+        "Q": "Matrix([[-w, v], [0, w]])",
+        "special": "None"
+      }
+    ]
+  },
+  "general_criterion": "Centralize HJ4 with P tensor Q and satisfy f(Pa,Pb)=det(Q) f(a,b).",
+  "uniform_regularity": "All parameter values in the stated domains satisfy universal PBW identities and first-flattening minor gamma^4.",
+  "limitations": [
+    "The nonzero-cd-coefficient chart of this rank-two-added projection remains.",
+    "Other marked projections, rank-five systems, independent audit, novelty search and global classification remain incomplete."
+  ]
+}

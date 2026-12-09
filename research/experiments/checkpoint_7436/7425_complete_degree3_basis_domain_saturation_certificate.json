@@ -1,0 +1,100 @@
+{
+  "status": "PASS_COMPLETE_RAW_TOTAL_DEGREE_AT_MOST_THREE_GLOBAL_COVECTOR_SPACE_EXACTLY_EIGHT_BY_COEFFICIENT_DOMAIN_SATURATION",
+  "rows": 269,
+  "variables": 2690,
+  "modular_rank_lower_bound": 2682,
+  "characteristic_zero_dimension_upper_bound": 8,
+  "independent_global_QQ_basis_count": 8,
+  "exact_QQ_identity_free_minor": [
+    2641,
+    2652,
+    2660,
+    2662,
+    2670,
+    2671,
+    2672,
+    2680
+  ],
+  "coordinate_operator_ZZ_identities": 2152,
+  "nonempty_coordinate_operator_ZZ_identities": 1238,
+  "real_candidate_coefficient_plusone_rejections": 8,
+  "proofs": [
+    {
+      "kernel_column": 4,
+      "all_coordinate_ZZ_identities": 269,
+      "real_nonpivot_coefficient_plusone_rejected": true
+    },
+    {
+      "kernel_column": 6,
+      "all_coordinate_ZZ_identities": 269,
+      "real_nonpivot_coefficient_plusone_rejected": true
+    },
+    {
+      "kernel_column": 5,
+      "all_coordinate_ZZ_identities": 269,
+      "real_nonpivot_coefficient_plusone_rejected": true
+    },
+    {
+      "kernel_column": 0,
+      "all_coordinate_ZZ_identities": 269,
+      "real_nonpivot_coefficient_plusone_rejected": true
+    },
+    {
+      "kernel_column": 7,
+      "all_coordinate_ZZ_identities": 269,
+      "real_nonpivot_coefficient_plusone_rejected": true
+    },
+    {
+      "kernel_column": 2,
+      "all_coordinate_ZZ_identities": 269,
+      "real_nonpivot_coefficient_plusone_rejected": true
+    },
+    {
+      "kernel_column": 3,
+      "all_coordinate_ZZ_identities": 269,
+      "real_nonpivot_coefficient_plusone_rejected": true
+    },
+    {
+      "kernel_column": 1,
+      "all_coordinate_ZZ_identities": 269,
+      "real_nonpivot_coefficient_plusone_rejected": true
+    }
+  ],
+  "domain_scale": {
+    "q": "8",
+    "known_factor_powers": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "unknown_numerator": "k + 2"
+  },
+  "algebraic_certificate": "For unit relations u_s with distinct coefficient-one drops d_s, set alpha_s=v[d_s] and vprime=v-sum alpha_s*u_s. For global residual r with r[d_s]=0 and g=r[d8]!=0, verify g*vprime=vprime[d8]*r in R at all269 coordinates using denominator-cleared ZZ polynomials. Thus g*(v.V)=0 for every actual source/target V, and the coefficient domain implies v.V=0. No inverse of g is used.",
+  "all_eight_source_relations_bound_to_full_actual_same_primary_RAW": true,
+  "full_actual_positive_source_relation_count": 8,
+  "unknown_factor_kplus2_not_inverted": true,
+  "coefficient_domain_only_not_AS_domain": true,
+  "bounded_modular_upper_bound_source": "work/7414_projected269_degree3_fifteen_point_kernel.json",
+  "input_hashes": {
+    "work/7407_remaining_seven_cubic_literal_relations.txt": "58ce854f3db3fbaaa96b3518c9e864c65b5d3c265226b501de1868b9c64c425c",
+    "work/7417_nonunit_residual_literal_relation.txt": "469880832426babc87586141f66e0a11116004e061df87f37d247e2254b05fb9",
+    "work/7410_actual_projected269_seven_cubic_relations_report.json": "92f615450352af7b2b9c27feda5d551a8dbf05eb27da23c8b2e586f53ef0c5bd",
+    "work/7417_actual_nonunit_residual_report.json": "5f286e21d9f816476490193590979e392390a2fab46da952179ec96192c745b5",
+    "work/7424_fifteen_point_degree3_QQ_candidates.json": "d9c004267e5786cacaa17573140c22207faf37626cd5c46954631ec58b410ef9",
+    "work/7414_projected269_degree3_fifteen_point_kernel.json": "35650c7c1b2c949f24a8057405e1a2f795986867de0d369dc7a2769d970880f6"
+  },
+  "seconds": 1.3003661159891635,
+  "scope": "Complete basis only in raw total polynomial coefficient degree<=3 on this269-row primary. Not all rational covectors, target source-module membership, AS exclusion or full classification."
+}

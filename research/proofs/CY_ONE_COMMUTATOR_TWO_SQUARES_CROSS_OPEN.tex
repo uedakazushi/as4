@@ -1,0 +1,128 @@
+\clearpage
+\section{二平方追加Segre型の交差開集合の候補曲面}\label{sec:cy-one-commutator-two-squares-cross-open}
+本節は候補の帰着と非正則部分の排除を行う。
+二チャートの正則域は定理\ref{thm:cy-two-squares-finite-regular}、\ref{thm:cy-two-squares-infinity-regular}で決定する。
+前節と同じ$U=\langle ac,ad,bc,bd,a^2+c^2\rangle$を使い、実交換子を
+\[
+ \beta=sK_{ab}+uK_{ac}+v_0K_{ad}+w_0K_{bc}+zK_{bd}+tK_{cd}
+\]
+とする。本節の開条件は$stz\ne0$である。
+
+\begin{proposition}\label{prop:cy-two-squares-cross-open-candidates}
+この開集合のAS正則対象は、次の二つの巡回トップ候補チャートのいずれかに含まれる。
+どちらでも
+\[
+ \gamma=1/8,\qquad
+ \beta=K_{ab}+8K_{ac}+\frac18K_{bd}+K_{cd}
+       =(a-d/8)\wedge(b+8c)
+\tag{O1}
+\]
+と規格化できる。
+全混合係数は検証器159の$B$を使い、
+\[
+ (x_0,x_1,x_2,x_3,x_4,x_5,x_6,x_7,x_8)
+ =(A,-B,-C,B,-C,C,-D,D,E)
+\]
+とする。残る二チャートは
+\begin{align*}
+ (A,B,C,D,E)
+ &=\left(A,Av,2v-Av^2,2v^2-Av^3,v/32-2v^3+Av^4\right),
+ &&A\in k,\ v\ne0,\\
+ (A,B,C,D,E)&=(0,2,0,1/32,e),&&e\in k.
+\end{align*}
+これらは全て階数六・実交換子次元一の巡回トップ候補となる。
+ただし、どの候補がAS正則となるかは本命題では決定しない。
+
+規格化したトップの全同型条件は、第一チャートでは
+$(A,v)\sim(-A,-v)$、第二チャートでは$e\sim-e$である。
+二チャート間に同型はない。
+AS正則となる部分では、これらが代数同型の全条件を与える。
+\end{proposition}
+
+\begin{proof}
+追加二平方を保存するブロック変換は
+\[
+ P=\begin{pmatrix}r&p\\0&b_0\end{pmatrix},\qquad
+ Q=\begin{pmatrix}\varepsilon r&q\\0&d_0\end{pmatrix},\qquad
+ \varepsilon=\pm1
+\]
+と、二ブロックの交換である。
+交差係数を$Z=\left(\begin{smallmatrix}u&v_0\\w_0&z\end{smallmatrix}\right)$と書く。
+混合成分の規格化により、作用は
+\[
+ s'=\frac r{\varepsilon d_0}s,\quad t'=\frac r{b_0}t,
+ \qquad Z'=\frac{PZQ^{\mathsf T}}{\varepsilon b_0d_0}.
+\]
+$z\ne0$なので$p=-rv_0/z$, $q=-\varepsilon rw_0/z$により交差二成分を消去できる。
+さらに$b_0=rt$, $d_0=\varepsilon rs$として$s'=t'=1$とする。
+残る交差成分は
+\[
+ u'=\frac\varepsilon{st}(u-v_0w_0/z),\qquad z'=\varepsilon z
+\]
+である。従って、以後$\beta=(1,u,0,0,z,1)$と書ける。
+
+$b=\beta$の核の基底を用いて$D|_{\ker b}=0$を全て展開し、
+変数順$(\gamma,x_0,\ldots,x_8,u,z)$の次数逆辞書式順序で厳密消去する。
+16本のGr\"obner基底から
+\[
+ \gamma=1/8,\quad z^2=1/64,\quad
+ x_1=-x_3,\ x_2=x_4=-x_5,\ x_6=-x_7,
+\]
+および
+\[
+ (u-64z)x_3=(u-64z)x_5=(u-64z)x_7=(u-64z)x_8=0
+\]
+を得る。両符号を同時に変える作用で$z=1/8$とできる。
+もし$u\ne8$なら$x_3=x_5=x_7=x_8=0$である。
+このとき$x_0=A$だけを自由に残した全関係行列は、次数3で
+$\mathbb Q(A,u)$上の階数42を持つ。
+行列は両変数の多項式なので、全特殊化で$\dim A_3\ge22$となり、正則対象ではない。
+同じ計算は$u=8$におけるこの直線も排除する。
+よって正則対象では$u=8$が必要である。
+
+残りの階数六条件は、正確に次の六式となる。
+\begin{align*}
+ AC+B^2-2B&=0,& -AD+BC&=0,\\
+ 32AE-B-32C^2+64D&=0,&32AE+32BD-B&=0,\\
+ 32BE-32CD+C-64E&=0,&32CE+32D^2-D&=0.
+\tag{O2}
+\end{align*}
+消去後のSchur成分と(O2)が同じイデアルを生成することを、両方向の剰余零で検証した。
+
+$A\ne0$では$v=B/A$と置き、最初の式、第二の式、第四の式の順に解くと第一チャートを得る。
+$A=0$では$B=0$または$2$である。
+$B=0$なら$D=C^2/2$, $E=C/64-C^3/4$であり、$v=C/2$として第一チャートに含まれる。
+$B=2$なら$C=0,D=1/32$で、$E=e$は自由となり、第二チャートを得る。
+第一チャートの$v=0$は、先ほど除外した直線そのものである。
+これで残る全候補を尽くす。
+
+これらの式上では、全関係空間の一様基底を
+\[
+ \left(U_0+KB_0^{\mathsf T}A_0^{-1},\quad K\beta^{\mathsf T},\quad q+KD[:,ab]\right),
+ \qquad q=\operatorname{sym}(a^2+c^2)
+\]
+と取れる。対称五座標と$K_{ab}$座標を選んだ小行列式は$-1$である。
+また全トップがこの基底の列空間に含まれることを(O2)の剰余で検証した。
+従って候補は全て中間階数6、対称射影次元5、実交換子次元1である。
+これは正則性の結論とは別である。
+\end{proof}
+
+\paragraph{全トップ軌道と残る証明義務}
+規格化した(O1)を保つブロック対角変換は、全体スカラーだけである。
+実際、$z\ne0$が二つの上三角移動を零にし、$s=t=1$が残る対角比を固定する。
+ブロック交換を含む成分を加えると、全変換は全体スカラーと
+\[
+ G_0=\begin{pmatrix}0&I_2\\-I_2&0\end{pmatrix},\qquad G_0^2=-I_4
+\]
+で尽くされる。
+その全トップ上の作用は
+\[
+ (A,B,C,D,E)\longmapsto(-A,B,-C,D,-E)
+\]
+である。従って命題に記した二チャートの同型条件となる。
+第一チャートに固定点はなく、第二チャートでは$e=0$だけが固定点である。
+巡回トップの安定化群は、通常はスカラー群、$e=0$ではスカラー群と$G_0$で生成される群である。
+後者は$iG_0$を使えば$\mathbb G_m\times\mu_2$と書ける。
+正則性が証明された点では、ASトップの一意性により、これが代数の全次数付き自己同型群となる。
+
+\path{verify_cy_one_commutator_two_squares_cross_open.py} は、(O2) と全 Schur 成分が生成するイデアルの両方向の包含、除外直線の一様階数、規格化したトップの全変換を検査する。

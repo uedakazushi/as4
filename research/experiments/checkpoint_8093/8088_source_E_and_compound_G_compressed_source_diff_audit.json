@@ -1,0 +1,19 @@
+{
+  "status": "PASS_IO_ONLY_SOURCE_DIFF_NOT_YET_RUNTIME_VALIDATED",
+  "variants": [
+    {
+      "original": "8014_protected_source_E_RAW_output.cpp",
+      "clone": "8088_protected_source_E_compressed_output.cpp",
+      "all_bytes_outside_output_writer_identical": true,
+      "original_sha256": "f8164a0727643ca5e404ea4204dde6f9e7f7fd24aef7e0b627bf753cacf61cb0",
+      "clone_sha256": "cb8ccb969b72d75c36ea5fa0bfe3fee1344b72ea223c9339c92ba8c8ddaffeef"
+    },
+    {
+      "original": "8005_multi_source_unit_RAW_output.cpp",
+      "clone": "8088_multi_source_unit_compressed_output.cpp",
+      "all_bytes_outside_output_writer_identical": true,
+      "original_sha256": "a1ac51ed09ac74aefea422c28473787a407afc889dbab2ae8106257f1d21b5c1",
+      "clone_sha256": "80f2085e379d8861e2a3845853b7b685dbbe071c1ca8f3ebe573b65b836bfd8a"
+    }
+  ]
+}

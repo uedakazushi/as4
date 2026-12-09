@@ -1,0 +1,258 @@
+\clearpage
+\section{共有Segre型の放物型平方追加射影の完全分類}
+\label{sec:cy-one-commutator-shared-parabolic-square-complete}
+本節では$U_0=\langle a^2,ab,ac,bc\rangle$、
+$U=U_0+k(ad+b^2)$、すなわち$S3\_ad\_b2$を分類する。
+
+\begin{theorem}\label{thm:cy-one-commutator-shared-parabolic-square-complete}
+この射影の全AS正則対象は、以下の三連続族と一特殊類で尽くされる。
+第一の族$A_j$、$j\in k$の六関係は
+\[
+\begin{gathered}
+ [a,b]=0,\qquad a^2+[a,c]=0,\qquad ab+ba-2[b,c]=0,\\
+ ac+ca+4[a,d]=0,\qquad bc+cb-4[b,d]=0,\\
+ ad+da+2b^2+\tfrac14[a,c]+2j[b,c]+2[c,d]=0.
+\end{gathered}\tag{SPQ1}
+\]
+この族の同型条件は$j'=\pm j$である。
+残りの表示には、$t\ne0,1,-1$、$u,v\in k$に対し次の六関係を持つ$C(t,u,v)$を使う。
+\[
+\begin{gathered}
+ [a,c]=0,\qquad a^2+\frac{8t}{t+1}[a,b]=0,\qquad
+ ab+ba-4t[a,d]=0,\\
+ ac+ca-\frac{16u}{t+1}[a,b]+\frac{8(t-1)}{t+1}[b,c]=0,\\
+ bc+cb+4u[a,d]+2(t-1)[c,d]=0,\\
+ ad+da+2b^2+\left(\frac14-\frac{16tv}{t+1}\right)[a,b]
+ -\frac{8t(t-1)}{t+1}[b,d]=0.
+\end{gathered}\tag{SPQ2}
+\]
+重複を除いた残りの一覧は
+\[
+ T_t=C(t,0,0)\quad(t\notin\{0,1,-1,3\}),\qquad
+ V_v=C(3,0,v)\quad(v\in k),\qquad I=C(1/3,1,0)
+ \tag{SPQ3}
+\]
+である。$T_t$内と$V_v$内ではパラメータの一致が同型の必要十分条件であり、
+一覧の異なる区分の間には同型がない。
+全ての表示点は二次PBW、Koszul、四次元AS正則かつCYで、Hilbert級数は$(1-t)^{-4}$である。
+なお$I$は一覧上の一特殊類を意味し、モジュライ空間の孤立成分であるという主張は含まない。
+\end{theorem}
+
+\paragraph{全自己同型行列}
+\[
+ N(P,Q,R,S,T)=
+ \begin{pmatrix}1&P&Q&R\\0&1&0&S\\0&0&1&T\\0&0&0&1\end{pmatrix}
+ \tag{SPQ4}
+\]
+と置く。$A_j$の全次数付き自己同型は、共通の非零スカラー倍を除き
+\[
+ \operatorname{diag}(\epsilon,1,\epsilon,\epsilon)
+ N(0,Q,Q^2/4,S,Q/2),\qquad
+ \epsilon=\pm1,\quad\epsilon j=j
+ \tag{SPQ5}
+\]
+である。従って$j\ne0$では$\mathbb G_m\times\mathbb G_a^2$、
+$j=0$では$\mathbb G_m\times(\mathbb G_a^2\rtimes C_2)$であり、
+$C_2$は$Q$を固定し$S$の符号を変える。
+(SPQ3)の全自己同型は、共通の非零スカラー倍を除き
+\[
+ \operatorname{diag}(1,1,\lambda,1)
+ N\left(P,Q,R,-\frac{4P}{t+1},0\right),\qquad\lambda\ne0,
+ \tag{SPQ6}
+\]
+ただし
+\[
+ (3t-1)Q=0,\qquad
+ (3-t)\left(R/2+P^2/(t+1)\right)=0,\qquad
+ u=1\Longrightarrow\lambda=1
+ \tag{SPQ7}
+\]
+で尽くされる。群としては
+\[
+\begin{array}{c|c}
+ T_t,\ t\ne1/3&\mathbb G_m^2\times\mathbb G_a\\
+ T_{1/3}&\mathbb G_m\times(\mathbb G_a^2\rtimes\mathbb G_m)\\
+ V_v&\mathbb G_m^2\times\mathbb G_a^2\\
+ I&\mathbb G_m\times\mathbb G_a^2
+\end{array}\tag{SPQ8}
+\]
+である。第二行の後ろのトーラスは$P$を固定し、$Q$を$\lambda^{-1}Q$へ移す。
+
+\begin{proof}
+全巡回核は
+\[
+ B=\begin{pmatrix}
+ x_0&x_1&x_2&(x_4-x_6)/2&(x_5-x_{13})/2&(x_8-x_{14})/2\\
+ x_3&x_4&x_5&2x_{14}-x_9&2x_{15}&x_{11}\\
+ x_6&x_7&x_8&x_{10}&x_{11}&0\\
+ x_9&x_{10}&x_{11}&x_{12}&0&0\\
+ x_{13}&x_{14}&x_{15}&0&0&0
+ \end{pmatrix},\qquad C_0=(E_{01}+E_{10})/8.
+ \tag{SPQ9}
+\]
+これは152の全混合核との厳密な係数比較で確認できる。
+従来の$A_0,J_6$を用いて
+$D=C_0+\gamma J_6-B_0^TA_0^{-1}B_0$と置く。
+最終行は実交換子$a\wedge(x_{13}b+x_{14}c+x_{15}d)$を与える。
+
+全標識付き安定化群は
+\[
+ a\mapsto ra,\quad b\mapsto pa+sb,\quad c\mapsto qa+\tau c,\quad
+ d\mapsto va+wb+zc+(s^2/r)d,\qquad rs\tau\ne0.
+ \tag{SPQ10}
+\]
+$U_0$の共有直線と二つのSegre方向からこの形が従い、
+$ad+b^2$の二係数の一致が$d$の倍率を定める。
+$b,c$交換は$b^2$を$c^2$に移すため禁止される。
+$d$の平行移動と非零対角倍率から、実交換子は
+$[a,d]$、$[a,b]$、$[a,c]$、$[a,b]+[a,c]$の四軌道に尽くされる。
+
+\paragraph{消去される全候補}
+$[a,d]$のSchur基底は42本であり、
+$\gamma^2,x_7^2,x_8^2,x_{10}^2,x_{12}^2,x_{11}$と
+$x_4+x_6$, $4x_0-x_3x_5$, $x_5x_9-4x_6$を含意する。
+定数式$x_1x_9+x_6^2=1/16$から$x_9\ne0$となるので、全候補は
+\[
+\begin{gathered}
+ x_0=up,\quad x_1=1/(16z)-u^2z,\quad x_2=t,\quad x_3=p,\quad
+ x_4=-uz,\quad x_5=4u,\quad x_6=uz,\quad x_9=z,\\
+ x_{15}=1,\qquad z\ne0,\qquad\text{他の }x_j,\gamma\text{ は零}
+\end{gathered}\tag{SPQ11}
+\]
+となる。逆代入も成立するが、実六関係行列は$\mathbb Q(u,z,p,t)$上で$\dim A_3=22$を与える。
+元の三次関係行列のより大きな小行列式の恒等消滅により、全$z\ne0$で$\dim A_3\ge22$であり、全排除される。
+$[a,b]+[a,c]$では全Schurイデアルの$\mathbb Q$上の次数逆辞書式基底が$\{1\}$となり、候補自体がない。
+
+残る二軌道ではまず$2x_{11}^2=0$なので$x_{11}=0$である。
+$[a,b]$, $\gamma=0$の全Schur基底は
+$x_{10}^2=x_{12}x_7$, $x_{12}x_8=0$を含意する。
+$x_{12}=0$なら$x_{10}=0$であり、実関係$a^2+2x_9[a,b]$と$[a,b]$から実平方$a^2$を得る。
+$x_{12}\ne0$なら$x_8=0$で、$a,b$を零にした商は自由代数$k\langle c,d\rangle$に一致する。
+どちらも対象の正則性または成長に反する。
+$[a,c]$, $\gamma=0$では基底は
+\[
+ x_8(x_8-1)=0,\qquad x_j(x_8-1)=0\quad(j=6,9,10,12)
+\]
+を含意する。$x_8=0$なら$x_9=x_{10}=x_{12}=0$から実$a^2$を得る。
+$x_8=1$なら再び$a,b$を零にして自由代数$k\langle c,d\rangle$への全射を得る。
+自由商の主張は、全トップの$c^2,cd,dc,d^2$の四行が零であることを直接確認している。
+
+\paragraph{残る全係数と軌道帰着}
+$[a,b]$, $\gamma\ne0$では$Y\gamma-1$で飽和した基底から、全候補は
+\[
+\begin{gathered}
+ x_0=U,\quad x_1=PT,\quad x_2=P,\quad x_3=V,\quad
+ x_4=-T,\quad x_5=-1,\quad x_6=T,\quad x_7=-\gamma P/2,\\
+ x_{10}=\gamma/2,\quad x_{13}=1,\qquad x_8=x_9=x_{11}=x_{12}=x_{14}=x_{15}=0
+\end{gathered}\tag{SPQ12}
+\]
+となる。逆代入は全Schur式を零にする。
+規格化された交換子を保つ対角群は$\tau=s^2/r$であり、
+共通スカラー$s$を除く$\operatorname{diag}(\rho,1,\rho^{-1},\rho^{-1})$は
+\[
+ (\gamma,U,P,T,V)\mapsto(\gamma/\rho^2,\rho^2U,\rho P,T,\rho V)
+\]
+と作用する。従って$\gamma=1$にできる。
+(SPQ4)の全単冪作用を、入力係数との混同を避けて$n=N(p,q,r,s,t)$と書けば
+\[
+\begin{split}
+ P'&=P-2p,\quad V'=V+2p,\quad T'=T+t-q\gamma/2,\\
+ U'&=U+p^2-2ps+pV-q^2\gamma/2+2qT+2r+sP.
+\end{split}\tag{SPQ13}
+\]
+従って$P,T,U$を順に零にでき、残る$j=P+V$だけが不変である。
+$\gamma=1$を保つ対角群は$\rho=\pm1$であり、$j\mapsto\pm j$を与える。
+これで(SPQ1)とその全同型条件を得る。
+
+$[a,c]$, $\gamma\ne0$では、飽和基底は$x_5=x_{10}=x_{12}=0$と
+\[
+\begin{gathered}
+ x_0=x_2x_4,\quad x_6=x_4x_8,\quad (x_8+1)x_3=4x_2,\\
+ (x_8+1)x_9=4x_8,\quad\gamma=4x_8-2x_9
+\end{gathered}
+\]
+を含意する。$x_8=-1$は二番目の行で矛盾する。
+$t=x_8$とすれば、全候補は
+\[
+\begin{gathered}
+ \gamma=4t(t-1)/(t+1),\quad t\ne0,1,-1,\qquad
+ x_0=up,\quad x_1=v,\quad x_2=u,\quad x_3=4u/(t+1),\\
+ x_4=p,\quad x_6=pt,\quad x_7=z,\quad x_8=t,\quad
+ x_9=4t/(t+1),\quad x_{14}=1,
+ \qquad\text{他の }x_j\text{ は零}
+\end{gathered}\tag{SPQ14}
+\]
+となり、逆代入も成立する。以上の基底計算は全て係数を多項式変数として$\mathbb Q$上で行い、
+一般係数体での未監査の特殊化を使わない。
+
+単冪作用で$p,z$は常に零にできる。その後、この規格化を保つ単冪行列は
+$N(P,Q,R,-4P/(t+1),0)$であり、残る係数には
+\[
+ u\mapsto u+(3t-1)Q/2,\qquad
+ v\mapsto v+(3-t)\left(P^2/(t+1)+R/2\right)
+ \tag{SPQ15}
+\]
+と作用する。実交換子を保つ対角群は$s=r$であり、共通スカラーを除いて
+$\operatorname{diag}(1,1,\lambda,1)$となる。その作用は
+$t\mapsto t$, $u\mapsto u/\lambda$, $v\mapsto v$である。
+従って$t\ne1/3,3$では$u=v=0$、$t=1/3$では$v=0$かつ$u=0,1$、
+$t=3$では$u=0$かつ$v$任意となる。これが(SPQ2)--(SPQ3)を尽くす。
+実交換子の二軌道は(SPQ10)で交わらないので、$A_j$と残る一覧の間にも同型はない。
+
+\paragraph{全域のPBW正則性}
+$A_j$では順序$a<b<c<d$に関する規則は
+\[
+\begin{array}{lll}
+ ba=ab,&ca=ac+a^2,&da=ad+ac/2+a^2/4,\\
+ cb=bc-ab,&db=bd-bc/2+ab/4,&dc=cd+ad+b^2+ac/4+jab.
+\end{array}\tag{SPQ16}
+\]
+$C(t,u,v)$にも同じ順序を使う。
+六逆順語$ba,ca,da,cb,db,dc$に関する関係係数行列の行列式は、
+グラフ基底の規格化でそれぞれ$-4$と
+$256t^3(t-1)^3/(t+1)^3$である。
+後者を逆にして得られる規則の全分母は$t,t-1,t+1$の積だけで、
+全右辺は次数辞書式順序で左辺より小さい。
+四つの三次重なり$cba,dba,dca,dcb$を両側からこの規則で還元すると、
+全ての係数差は$\mathbb Q(t,u,v)$で恒等的に零となる。
+検証器は六規則、四重なり、および分母の全因子を保存し、$u,v$には一切除算しない。
+従って$t=1/3,3$を含む全許容値でPBW基底$a^ib^jc^kd^\ell$を得る。
+$A_j$についても(SPQ16)の四重なりが全$j$で解消する。
+よって全点でKoszulかつ所要のHilbert級数を持つ。
+
+AS条件を別途確認する。元の全トップは反巡回的であり、三つの後方添字を交代化すると
+\[
+ \operatorname{Alt}_{234}F=6\gamma\,\mathrm{vol}
+ \tag{SPQ17}
+\]
+となる。両表示で$\gamma\ne0$なので、一次flatteningは全点で階数4である。
+標準形の六列を$R$とすれば
+\[
+ F=R\operatorname{diag}\left(A_0,
+ \begin{pmatrix}0&1\\1&0\end{pmatrix}\right)R^T,
+ \qquad\det\operatorname{diag}\left(A_0,
+ \begin{pmatrix}0&1\\1&0\end{pmatrix}\right)=-1/16.
+\]
+$R$の独立性は上記PBW主小行列式で保証されるため、二次flatteningの階数は6である。
+PBW性から二次双対のHilbertベクトルは$(1,4,6,4,1)$であり、
+この非退化なトップ対合が全次数のFrobenius性を与える。
+Koszul--Frobenius双対と反巡回性から四次元AS正則性とCY性が従う。
+低次数Hilbert一致だけに依拠していない。
+
+\paragraph{全自己同型群の確定}
+全点の正則性から、トップの一意性により(SPQ10)を調べれば全同型を尽くす。
+$A_j$の標準形に(SPQ13)を代入し、始点と終点を同じ標準形に置けば、
+$p=0$, $t=q/2$, $r=q^2/4$、$s$任意となる。
+対角条件$\epsilon j=j$も合わせて(SPQ5)を得る。
+二つの加法座標$q,s$は可換し、対角の位数二作用は$s$だけの符号を変える。
+
+$C$の標準形では(SPQ15)と対角作用からちょうど(SPQ6)--(SPQ7)を得る。
+通常は$Q=0$, $R=-2P^2/(t+1)$で、一つの加法群と二つのトーラスが可換する。
+$t=1/3$では$Q$も自由となり、後ろのトーラスは$Q$へ逆重みで作用する。
+$u=1$ならこのトーラスは消える。
+$t=3$では$R$も自由となり、$R+P^2/2$を第二加法座標にすると二加法群が可換する。
+これで(SPQ8)が従う。全表示変換は可逆であり、検証器は規格化倍率を含めた全トップの等式を確認するので、
+単なる関係空間への一方向の包含に留まらない。
+\end{proof}
+
+この射影と他の階数四射影との対応は系\ref{cor:cy-one-commutator-rankfour-complete}の表に示す。

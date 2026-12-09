@@ -1,0 +1,6 @@
+EIGHT_EXCEPTION_KERNEL 0 rank 5 n 3 m1zero False SEC 0.12230059198918752
+Traceback (most recent call last):
+  File "/workspace/as4/work/5970_eight_exception_linear_colons.py", line 96, in <module>
+    sub2=[sum((re(cc.real*(LCD//cc.den))*v for cc,v in zip(row,RV)),rz)for row in YY];assert not P.compose(*(sub2+[rks,rts]));rec.update(m1_forced_zero_by_pencil=False,quadric_rank=qr,quadric_basis_indices=ids,linear_colon_dimension=len(U),linear_colon_basis=[[enc(cc)for cc in row]for row in U],M_times_colon_lifts=[[enc(cc)for cc in row]for row in lifts],all_quadratic_monomial_rows_checked=len(mons2),P_zero_on_linear_colon_common_space=True,kernel_images=list(map(str,X)),normalized_P=str(P),normalized_m1=str(M));records.append(rec);print('EIGHT_EXCEPTION_LINEAR_COLON_P_M1_PASS',fi,'Qrank',qr,'colon',len(U),'SEC',time.monotonic()-st,flush=True)
+                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

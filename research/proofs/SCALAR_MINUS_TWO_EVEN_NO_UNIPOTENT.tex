@@ -1,0 +1,86 @@
+\subsection{二交換子の反転偶トップ全体の単冪剛性}
+\label{subsec:scalar-minus-two-even-no-unipotent}
+\begin{theorem}
+中山 $-I$、純交換子関係が二次元、四次トップが反転偶である全ての元 AS 代数で、
+次数付き自己同型群の単冪元は恒等だけである。従って単冪共役類は一つで、
+その中央化群は次数付き自己同型群全体である。
+\end{theorem}
+\begin{proof}
+Klein 包含直線は節\ref{subsec:scalar-clifford-no-unipotent}で処理した。
+残る割線または接線では $W=E_1$ 上の交代二形式の束 $K$ に非退化なものがある。
+$E_2=D\perp F$ を対称積の四空間と交代積の二空間に分け、
+$\eta(x,y)=(xy+yx)/2$, $f(x,y)=(xy-yx)/2$ と書く。
+交代積のノルムは曲率
+\[
+ C(xy,xy)=\langle f(x,y),f(x,y)\rangle
+ =\langle\eta(x,y),\eta(x,y)\rangle-\langle x^2,y^2\rangle
+\]
+である。ここで $C$ の引数の $xy$ は $x\wedge y$ を表す。
+単冪元の対数 $N$ は $E$ の次数零導分で、四次トップを固定するから $D,F$ の対合について歪随伴である。
+二次元非退化対称形式の直交群に非自明な単冪元はないので $N|_F=0$ であり、
+束のすべての交代形式について $N|_W$ は歪随伴である。
+
+$N|_W$ が長さ四の鎖 $q,Nq,N^2q,N^3q$ を持てば、$N^5(q^2)=N^6(q^2)=0$ から
+$\eta(N^2q,N^3q)=(N^3q)^2=0$ となる。$f(N^2q,N^3q)=0$ は
+$N|_F=0$ で $N$ を片側から他方へ繰り返し移せば従う。
+従って $N^3q$ が二空間を双方向に零化し、増大に反する。
+長さ三と一の型も非退化交代形式の歪随伴性に反する。
+実際 $N^2q$ は $q,Nq,\ker N$ の全てに直交する。
+以下 $N\ne0$, $N^2|_W=0$ と仮定する。
+
+\paragraph{階数二.}
+$P=NW=\ker N$ は $f(P,P)=0$ を満たす。$D$ 上で $N^2=0$ なら
+$N^2\eta(x,y)=2\eta(Nx,Ny)=0$ より $P^2=0$ となり、増大に反する。
+$N^3|_D=0$ は積の導分則から従うので、$D$ 上での型は長さ三と一である。
+$\operatorname{im}(N|_D)$ の対合の根基はその $\ker N$ との交わり $kn$, $kn=N^2D$ である。
+$Nm=n$ とする $m\in ND$ を取ると $\langle m,m\rangle\ne0$ である。
+\[
+  (Nx)^2=b(x)n,\qquad x\bmod P\in W/P .
+\]
+ここで $b$ は非退化二元二次式である。実際、二極化の根基に非零元があれば、
+対応する $P$ の非零元が $P$ 全体を零化する。
+$A_x=\eta(Nx,x)=N(x^2)/2$ とおくと $N A_x=(Nx)^2$, $A_x\equiv b(x)m\pmod{kn}$ である。
+歪随伴性から $\langle (Nx)^2,x^2\rangle=-2\langle A_x,A_x\rangle$ となり、
+\[
+              C((Nx)x,(Nx)x)=3\langle m,m\rangle b(x)^2.                 \tag{*}
+\]
+
+割線では二つの相補二平面内の交代積 $\alpha,\beta$ は直交し、両者のノルムは非零である。
+単冪元は両平面を保つので $N$ は各面に階数一で作用する。
+$W/P$ の二つの座標を $l_1,l_2$ とすれば $f(Nx,x)$ は
+$\alpha l_1^2,\beta l_2^2$ の非零定数倍の和になる。
+ノルム $c_1 l_1^4+c_2 l_2^4$, $c_1c_2\ne0$ は平方でなく、$(*)$ に反する。
+
+接線では束の二重分解可能点を $\tau$ とし、それ以外の元を $\sigma$ とする。
+すなわち $\tau$ は階数二、$\sigma$ は階数四、$\tau\wedge\sigma=0$ である。
+曲率の全交代化が零であるからノルムの $\sigma^2$ 係数は零で、
+非退化性から $\tau\sigma$ 係数は非零である。
+$\sigma$ に $\tau$ の倍数を加えればノルムは非零定数倍の $\sigma\tau$ となる。
+$\sigma(Nx,x)$ は $W/P$ 上で非退化二元二次式である。実際 $P$ は $\sigma$ に関して
+全等方で、$N:W/P\to P$ と $P\times W/P$ の対合はいずれも非退化である。
+一方で $\tau(Nx,x)$ の階数は高々一である。$\tau$ は分解可能で $P$ は全等方だから、
+$W/\ker\tau$ の二空間で $P$ の像は高々直線である。
+この二式の積は非退化二元二次式の平方にはならず、再び $(*)$ に反する。
+
+\paragraph{階数一.}
+$Nq=p$, $H=\ker N$ とし、$N|_W=p\otimes\lambda$ と書く。
+$[p,H]=0$ は $N|_F=0$ から従う。
+$N^2D\ne0$ なら $D$ 上の型は三と一なので、$pH=N\eta(q,H)\subset ND\cap\ker N$
+が一次元以下になり、増大に反する。ゆえに $N^2D=0$, $p^2=0$ である。
+割線では $N$ が一方の二平面だけに階数一で作用し、$p$ はその平面に属するから
+節\ref{subsec:scalar-minus-two-even-secant-low-mixed-complete}の自乗非消滅に反する。
+
+接線の場合、$\sigma$ に関する歪随伴性から $\lambda$ は $\sigma(p,-)$ の非零倍数で、
+$\tau(p,-)$ もその倍数である。$\tau-c\sigma$ は $c\ne0$ で非退化なので、
+$\tau(p,-)=0$ でなければならない。$\ker\tau$ は $\sigma$ に関して全等方である
+（$\tau\wedge\sigma=0$）。従って $\ker\tau\subset H=p^{\perp_\sigma}$ で $\tau|_{H\times H}=0$ となる。
+ノルムの二極化より $C(pq,hh')=0$ が全 $h,h'\in H$ について成り立つ。
+$N^2D=0$ で $ND$ は全等方、$pH\subset ND$ は増大から二次元以上なので
+$pH=ND=\ker(N|_D)$ は二次元である。曲率公式によれば
+\[
+     (h,h')\longmapsto \langle ph,\eta(q,h')\rangle
+\]
+は対称であり、$ph=N\eta(q,h)$ と歪随伴性から同時に交代である。
+従って零となる。しかし第一因子は $ND$ 全体を張り、第二因子を $N$ で写すとやはり $ND$
+全体となるので、その $D/ND$ への像は全体である。両者の自然な対合の非退化性に反する。
+\end{proof}

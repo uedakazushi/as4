@@ -1,0 +1,733 @@
+{
+  "status": "PASS_TRIPLE_CUBIC_ALL_CLOSED_NO_AS_WITH_EXHAUSTIVE_TAU2_GROWTH_OBSTRUCTION",
+  "second_full_original_polynomial_memberships": {
+    "all1365_polynomial_rows_times_six_targets_zero": true,
+    "selected_original_columns": 1122,
+    "D_degree": 101,
+    "max_numerator_degree": 104,
+    "seconds": 22.095273455001006
+  },
+  "original_cubic": {
+    "all56_cubic_coefficient_rows_zero": true,
+    "columns": 90,
+    "linear_conditions_pivot_columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "second_cubic": {
+    "all56_cubic_coefficient_rows_zero": true,
+    "columns": 90,
+    "linear_conditions_pivot_columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "common_linear_exception_coefficients": [
+    "0",
+    "-2496/61",
+    "1024/61",
+    "812/61",
+    "-472/61",
+    "1"
+  ],
+  "common_cubic_exception_coefficients": [
+    "0",
+    "-312/61",
+    "-106/61",
+    "1"
+  ],
+  "remaining_open_cover_exception_degree": 5,
+  "H_all_closed": {
+    "all_H_roots_excluded": true,
+    "exact_row_transformation": true,
+    "H_cancelled_from_original_memberships": true,
+    "all_original_rows_rechecked_after_cancellation": {
+      "all1365_polynomial_rows_times_six_targets_zero": true,
+      "selected_original_columns": 1122,
+      "D_degree": 74,
+      "max_numerator_degree": 80,
+      "seconds": 18.10371918400051
+    },
+    "all_cubic_rows_rechecked": {
+      "all56_cubic_coefficient_rows_zero": true,
+      "columns": 90,
+      "linear_conditions_pivot_columns": [
+        6,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "seconds": 20.939679050999985
+  },
+  "additional_rational_closed_checks": [
+    {
+      "tau": "-4",
+      "all1365_rows_six_PL_memberships": true,
+      "all56_cubic_coefficients_exact": true,
+      "P_squared_in_original_necessary_ideal": true,
+      "seconds": 1.1848409860031097
+    },
+    {
+      "tau": "-16/7",
+      "all1365_rows_six_PL_memberships": true,
+      "all56_cubic_coefficients_exact": true,
+      "P_squared_in_original_necessary_ideal": true,
+      "seconds": 1.1648839849949582
+    }
+  ],
+  "tau2_exhaustion": {
+    "all1365_rows_four_original_PL_memberships": true,
+    "seven_exact_necessary_ideal_lifts_recomputed": true,
+    "Q15_plus_Punit_used_for_reduced_exhaustion": true,
+    "candidate_ratios": "r/v=1+i or 1-i; v invertible",
+    "projective_candidate_count": 2,
+    "both_candidates_growth_checked_separately": true,
+    "seconds": 2.247065591000137
+  },
+  "tau2_growth": {
+    "status": "EXACT_TAU2_CANDIDATE_GROWTH_COMPUTATION",
+    "field_modulus": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "candidates": [
+      {
+        "sign": 1,
+        "rho_coefficients": [
+          "1",
+          "0",
+          "1"
+        ],
+        "V_coefficients": [
+          [
+            "-1",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "-1/3",
+            "0",
+            "-1/3"
+          ],
+          [
+            "1",
+            "0",
+            "-1"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "1/2",
+            "0",
+            "1/2"
+          ],
+          [
+            "0",
+            "1/2",
+            "0",
+            "-1/6"
+          ],
+          [
+            "1/2",
+            "0",
+            "1/6"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "-1"
+          ]
+        ],
+        "P_coefficients": [
+          "0",
+          "0",
+          "0",
+          "16/27"
+        ],
+        "relations": [
+          [
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "-1"
+            ],
+            [
+              "0",
+              "-1"
+            ],
+            []
+          ],
+          [
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "1/3"
+            ],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [
+              "1/3",
+              "0",
+              "1/3"
+            ],
+            [
+              "0",
+              "1/3"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "5/3",
+              "0",
+              "5/3"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [
+              "1/3"
+            ],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1/3",
+              "0",
+              "-1/3"
+            ],
+            [
+              "1/3"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "-4/3",
+              "0",
+              "-5/3"
+            ],
+            [
+              "1"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "-1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "-1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "-1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "3"
+            ],
+            [
+              "-1"
+            ],
+            [
+              "0",
+              "-1",
+              "0",
+              "2"
+            ],
+            []
+          ]
+        ],
+        "dimensions": {
+          "3": 20,
+          "4": 37
+        },
+        "seconds": 3.653519712999696
+      },
+      {
+        "sign": -1,
+        "rho_coefficients": [
+          "1",
+          "0",
+          "-1"
+        ],
+        "V_coefficients": [
+          [
+            "-1",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1/3",
+            "0",
+            "1/3"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "1/2",
+            "0",
+            "-1/2"
+          ],
+          [
+            "0",
+            "1/6",
+            "0",
+            "-1/2"
+          ],
+          [
+            "1/2",
+            "0",
+            "-1/6"
+          ],
+          [
+            "1",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "-1"
+          ]
+        ],
+        "P_coefficients": [
+          "0",
+          "-16/27"
+        ],
+        "relations": [
+          [
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "-1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            [],
+            [],
+            [],
+            []
+          ],
+          [
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "-1/3"
+            ],
+            [
+              "-1/3",
+              "0",
+              "-1/3"
+            ],
+            [
+              "0",
+              "-4/9",
+              "0",
+              "4/9"
+            ],
+            [
+              "0",
+              "-1"
+            ],
+            [],
+            [
+              "0",
+              "-1/3"
+            ],
+            [
+              "-4/3",
+              "0",
+              "5/9"
+            ],
+            [],
+            [
+              "0",
+              "-5/9",
+              "0",
+              "-4/9"
+            ],
+            [
+              "-4/9",
+              "0",
+              "4/9"
+            ],
+            []
+          ],
+          [
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "1/3"
+            ],
+            [
+              "0",
+              "1/3",
+              "0",
+              "1/3"
+            ],
+            [
+              "4/9",
+              "0",
+              "4/9"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "1/3"
+            ],
+            [
+              "0",
+              "4/3",
+              "0",
+              "-5/9"
+            ],
+            [],
+            [
+              "-4/9",
+              "0",
+              "5/9"
+            ],
+            [
+              "0",
+              "4/9",
+              "0",
+              "-4/9"
+            ],
+            [
+              "-1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "-1/3"
+            ],
+            [],
+            [],
+            [],
+            [
+              "2/3",
+              "0",
+              "-1/3"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "1/3"
+            ],
+            [
+              "0",
+              "0",
+              "-1/3"
+            ],
+            []
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-2/3"
+            ],
+            [
+              "2/3",
+              "0",
+              "-2/3"
+            ],
+            [
+              "0",
+              "1/9",
+              "0",
+              "-8/9"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-1"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "-2/3"
+            ],
+            [
+              "-1/9",
+              "0",
+              "-2/3"
+            ],
+            [],
+            [
+              "0",
+              "-1/9",
+              "0",
+              "-10/9"
+            ],
+            [
+              "1/9",
+              "0",
+              "-8/9"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            []
+          ]
+        ],
+        "dimensions": {
+          "3": 20,
+          "4": 37
+        },
+        "seconds": 3.6490295819967287
+      }
+    ],
+    "seconds": 7.303087830994627
+  },
+  "tau0_excluded_by_pinned_all_closed_tzero_theorem": true,
+  "tau4_outside_balanced_nondegenerate_stratum": true,
+  "all_closed_triple_cubic_AS_absence": true,
+  "all_closed_triple_cubic_candidate_emptiness_claimed": false,
+  "scope": "ALLclosed balanced nondegenerate firstI x³=y³27,xy9,t²!=4, both scalar Nak signs: NO AS algebra. Original Punit/rank6 candidate empty at tau!=0,2,4. At tau2 exactly two projective candidates, both A4=37. Tau0 uses pinned allclosed tzero theorem. FullAS4 remains open.",
+  "full_AS4_complete": false,
+  "seconds": 61.260123485000804,
+  "input_sha256": "6e619771bffe04677a8ec890260ca8cc291cbd9d13949439a753d866c003d1b3",
+  "pinned_files": 348,
+  "limitations": [
+    "Only full triple-cubic coefficient curves; full discriminant, full nonzero-t firstI and fullAS4 remain open.",
+    "At tau2 candidate emptiness is false; exclusion is the exact A4=37 growth obstruction after exhaustive seven necessary ideal identities.",
+    "No finite-field zero or finite-point agreement is used as proof.",
+    "Independent audit, novelty and formalization remain pending."
+  ]
+}

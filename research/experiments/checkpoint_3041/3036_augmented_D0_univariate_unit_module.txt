@@ -1,0 +1,12 @@
+/workspace/as4/work/3036_augmented_D0_univariate_unit_module.py:120: SyntaxWarning: invalid decimal literal
+  assert row.e==0 and row.loc[2]==0and all(m[-1]==0 for m in row.p.monoms());assert not(evaluate(row,pivot)-one)and all(not evaluate(row,p)for p in pivots);basis.append(row);pivots.append(pivot);node['pivot']=encpivot(pivot);nodes.append(deepcopy(node))
+AUGMENTED_D0_MODULE_RESUME 610 64 201 24.54327686400211
+D0_UNIT_MODULE_PASS 1 616 58 33.725636133996886
+D0_UNIT_MODULE_PASS 2 616 58 34.14923347700096
+CLEAN_D0_CHOSEN_PIVOT (55639, 30, 29) 6904 column_Bezout_for_shifted_cubic16_functional 62.00236523798958
+D0_UNIT_MODULE_PASS 3 617 58 187.623890139992
+D0_UNIT_MODULE_CACHE_SAVED 617 58 376.4951191799919
+AUGMENTED_D0_EXACT_P_LINEAR_TARGET 0 False 13217 416.5877032330027
+AUGMENTED_D0_EXACT_P_LINEAR_TARGET 1 False 13217 454.1525590999954
+AUGMENTED_D0_EXACT_P_LINEAR_TARGET 2 False 13217 493.38288182199176
+AUGMENTED_D0_EXACT_P_LINEAR_TARGET 3 False 12999 557.9563012180006

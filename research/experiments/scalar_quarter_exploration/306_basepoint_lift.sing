@@ -1,0 +1,2 @@
+< "work/306_tangent_basepoint_data.sing";
+ideal T;int j;for(j=1;j<=6;j++){T=T,H[j]^2;}T=simplify(T,2);matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){write("work/306_basepoint_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}quit;

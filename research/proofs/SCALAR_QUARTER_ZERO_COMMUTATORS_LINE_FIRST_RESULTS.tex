@@ -1,0 +1,66 @@
+\clearpage
+\section{零交換子直線基点の一射影排除と正則例}
+\label{sec:scalar-quarter-zero-commutators-line-first-results}
+\begin{proposition}\label{prop:scalar-quarter-zero-commutators-line-binary-ranktwo-excluded}
+前節の $Q_2=\langle a^2,b^2,ac,ad,bc,bd\rangle$ は、
+中山自己同型 $\pm iI$、実交換子零の AS 正則対象の対称射影にならない。
+\end{proposition}
+\begin{proof}
+完全十七次元巡回核の全係数から、十二次交代係数行列 $C$ を復元する。
+全四百九十五個の八次 Pfaffian を取り、零と定数倍の重複を除くと
+四百七十九個の四次式を得る。
+$P=\operatorname{Pf}(C_{SS})$ とし、これらに $hP-1$ を加えた
+$\mathbb Q[v_0,\ldots,v_{16},h]$ のイデアルは単位である。
+これは全原始式を再構成した厳密な Singular 計算で検証した。
+単項式順序は次数付き逆辞書式、係数は有理数であり、
+出力の全元と単位判定を検査した入力をハッシュ付きで保存している。
+精密階数公式により必要な $SS$ 可逆性と全体階数六が両立しないので、結論を得る。
+\end{proof}
+
+\begin{proposition}\label{prop:scalar-quarter-zero-commutators-line-pbw-example}
+次の六関係を持つ代数は、Hilbert 級数 $(1-t)^{-4}$、大域次元四、
+中山自己同型 $iI$ の Koszul AS 正則代数であり、実交換子次元は零である。
+\[
+\begin{aligned}
+ ba&=-i ab,&ca&=i ac,&da&=i ad,\\
+ cb&=-bc+2a^2,&db&=-bd,&dc&=cd-i b^2.
+\end{aligned}\tag{QL1}
+\]
+対称射影は $Q_{1,1}$ であり、その射影的可換基点スキームは被約直線 $a=b=0$ である。
+係数共役は中山自己同型 $-iI$ の例を与える。
+これは存在命題であり、$Q_{1,1}$ の全正則部分や全同型の分類ではない。
+\end{proposition}
+\begin{proof}
+$a<b<c<d$ の次数付き辞書式順序で六関係を上記の向きに簡約する。
+全右辺は左辺より小さく、包含曖昧さはない。
+四つの交差語 $cba,dba,dca,dcb$ は、両方の簡約順序でそれぞれ
+\[
+ -abc+2a^3,\quad -abd,\quad -acd+iab^2,\quad
+ bcd-ib^3-2a^2d
+\]
+へ移る。
+従って Diamond lemma により $a^p b^q c^r d^s$ が全次数の基底となる。
+特に二次 PBW 性と Koszul 性、および所要 Hilbert 級数を得る。
+
+完全巡回核の自由座標を前節の規約で取り、
+$v_0=v_9=1$、$v_{13}=-2$、$v_{15}=2$、他を零とする。
+対応する $C$ は階数六、$\det C_{SS}=16$ である。
+原始テンソルフレームを $Z_0$ とすると、$Z_0C_{:,S}$ の像が
+(QL1)の六関係の空間に等しいことを厳密に確認できる。
+この対称射影の次元は六なので実交換子はない。
+
+トップ $w=Z_0CZ_0^{\mathsf T}$ は全二百五十六式
+$w+i\tau(w)=0$ を満たす。
+Koszul 性と Hilbert 級数から、二次双対の次元列は $(1,4,6,4,1)$ である。
+$w$ は隣接する二変数位置の全双対関係を零化するため双対の最上次数の汎関数へ降りる。
+その一対三、二対二の平坦化の階数はそれぞれ四、六なので、
+全相補次数の対合は完全である。
+従って双対は Frobenius であり、Koszul 双対性から AS 正則性を得る。
+固定した巡回規約で中山自己同型は $iI$ である。
+
+最後に対称射影の二次式は $Q_{1,1}$ を張る。
+その $c=1$ チャートでは $ac=0$ と $bc-a^2=0$ から $a=b=0$、
+$d=1$ チャートでは $ad=bd=0$ から同じ結論を得る。
+$a=1$ または $b=1$ チャートのイデアルは単位なので、
+基点スキーム全体は被約直線である。
+\end{proof}

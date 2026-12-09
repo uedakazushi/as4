@@ -1,0 +1,54 @@
+\section{元の非零chartにおける全域三次必要条件}
+\label{sec:quarter-balanced-form-II-nonzero-cubic-necessities}
+\begin{proposition}
+第二形式の元の巡回核において、$y\ne0,u_{11}\ne0$ とする。
+$\xi=xy,\eta=y^3$ と (QBGd92) の全十二座標の降下を用い、
+付属入力の行列 $T\in\operatorname{GL}_{12}(\mathbf Q[\xi])$ によって $V=TZ$ と置く。
+この行列は行列式一、第十一座標 $V_{11}=Z_{11}$ を保ち、降下核の各列の $\xi$ 次数を一次以下にする。
+元の階数六以下の全候補は、付属証明書で指定する五十四本の斉次三次方程式
+\[
+ Q_j(Z;\xi,\eta)=0\quad(1\le j\le54)
+ \tag{QBGd121}
+\]
+を満たす。$P$ や $\xi$ を反転する必要はなく、$\eta Z_{11}\ne0$ だけで有効である。
+五十四本が独立であること、それらの十分性、非零chartの全候補被覆は主張しない。
+\end{proposition}
+\begin{proof}
+元の全域核の六十六行・十二列の各係数に、(QBGd92) の座標冪と生成元の重みを作用させる。
+$\xi=xy,\eta=y^3$ の置換後、全七百九十二係数が降下し、元の係数へ戻ることを確認する。
+行列 $T$ の全百四十四成分は付属入力に指定し、多項式性、行列式一、最終行 $(0,\ldots,0,1)$ を直接検証する。
+従ってこの座標変換は任意の閉値で可逆であり、候補の平面条件を先に仮定するものではない。
+元の交代行列を降下・変換した $C(Z)$ に対し、$\widehat C=\eta C$ と置く。
+全四百九十五個の八次Pfaffianを
+\[
+ p_I=\operatorname{Pf}(\widehat C_{I,I}),\qquad |I|=8
+ \tag{QBGd122}
+\]
+と書く。$p_I^0=p_I|_{Z_{11}=0}$ は全て非零である。
+その $\eta$ 共通冪を $e_I$ とし、残る多項式の辞書式先頭係数を $\ell_I\in\mathbf Q^\times$ とする。
+ここで変数順は $Z_0,\ldots,Z_{11},\xi,\eta$ と固定する。
+$K=\max_I e_I$ と置くと、付属する五十四組の有理数係数 $\lambda_{j,I,a,b}$ は
+\[
+ \sum_{I,\ a+b\le2}
+ \frac{\lambda_{j,I,a,b}}{\ell_I}
+ \xi^a\eta^{K-e_I+b}p_I
+ =c_j\eta^{f_j}Z_{11}Q_j,
+ \qquad c_j\in\mathbf Q^\times,\quad f_j\ge0
+ \tag{QBGd123}
+\]
+を満たす。$Q_j$ の全compact次数は三であり、左辺は全compact次数四である。
+左辺の各 $p_I$ を元の核から新たに再構成し、この等式を有理数係数多項式環の全係数で検証する。
+係数は有限体標本の一致や一般位置の仮定によって検証するものではない。
+$K-e_I+b\ge0$ なので、(QBGd123) 自体にはパラメータの分母も残らない。
+
+階数六以下の候補では全 $p_I=0$ であり、$\eta,Z_{11},c_j$ は非零なので $Q_j=0$ が従う。
+$V_{11}=Z_{11}$ かつ $u_{11}=y^2V_{11}$ だから、仮定 $u_{11}\ne0$ とここでの反転は正確に一致する。
+五十四本は生成式の一覧であり、独立な五十四条件として数えない。
+これらを満たす任意の座標が元のPfaffian条件を満たすという逆向きの結論も用いていない。
+\end{proof}
+
+永久検証器は \texttt{code/} の次のファイルである。\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\par\noindent
+\texttt{form\_II\_nonzero\_cubic\_necessities.py}}\par
+入力に全域核のハッシュ、全座標変換、六つのパラメータ単項式、圧縮した五十四組の所属証明書を保存する。
+検証は必要条件だけを再生するものであり、元の一般非零chartの被覆、全体分類、独立監査と新規性調査は未完了である。

@@ -1,0 +1,55 @@
+{
+  "status": "PASS_SMALL_EXACT_SOURCE_WITNESS_EXTRACTION_AND_INDEPENDENT_IDENTITY_CONTROLS",
+  "prime": 1009,
+  "kappa": 5,
+  "matrix_raw_sha256": "31061009eb3101822da8517093337f2e79bd99fd818ada0fc6b6380166540e01",
+  "witness_raw_sha256": "aec081c0be62ae62ac96eb8a972fea264cc623f62f1463acae36588dc0b529d6",
+  "identities": 6,
+  "target_plus1_rejections": 3,
+  "details": [
+    {
+      "target": 4,
+      "source_support": 3,
+      "common_known_factor_denominator_exponents": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "target": 5,
+      "source_support": 3,
+      "common_known_factor_denominator_exponents": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "target": 6,
+      "source_support": 3,
+      "common_known_factor_denominator_exponents": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "seconds": 0.0005928190075792372,
+  "scope": "Exact finite-field polynomial identities after clearing only six known-SF factors. No characteristic-zero membership or AS exclusion.",
+  "actual_witness_coefficient_change_rejected": true,
+  "independent_exact_target_formulas": [
+    "(s1-s2/x)/(x-2)",
+    "s2/x",
+    "s2/x"
+  ]
+}

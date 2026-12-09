@@ -1,0 +1,206 @@
+\clearpage
+\section{四次元の交換子関係を持つCalabi--Yau層}\label{sec:cy-four-commutators}
+次に$\nu=I$で$\dim(R\cap\bigwedge^2V)=4$の場合を全て処理する。
+この条件では、量子多項式環以外の対象を直接認識できる。
+
+\begin{theorem}\label{thm:cy-four-commutators-structure}
+この層の全対象は
+\[
+ A_H=k[a,b,c][u;\delta_H],\qquad
+ \delta_H(a)=0,\quad\delta_H(b)=H_c,\quad\delta_H(c)=-H_b
+\]
+と表される。ここで$H\in k[a,b,c]_3/(ka^3)$は任意の斉次三次式で、
+$H_b,H_c$は線形独立である。全てのそのような$H$は実際に対象を与える。
+二代数の同型は、次の作用による$H$の軌道の一致と同値である。
+\begin{equation}\label{eq:cy-four-full-action}
+ H'\equiv\frac{H(ra,wa+L^{\mathsf T}X)}{s\det L}\pmod{ka^3},
+ \qquad X=(b,c)^{\mathsf T},\quad r,s\in k^*,\quad L\in\operatorname{GL}_2,\quad w\in k^2.
+\end{equation}
+全自己同型群は、$H'=H$を満たす$(r,s,L,w)$と任意の$h_0,h_1,h_2$からなる行列
+\[
+ \begin{pmatrix}
+ r&w_1&w_2&h_0\\
+ 0&L_{11}&L_{12}&h_1\\
+ 0&L_{21}&L_{22}&h_2\\
+ 0&0&0&s
+ \end{pmatrix}
+\]
+の全体である。この式は下記の全特殊正規形にも適用できる。
+\end{theorem}
+\begin{proof}
+$S=\operatorname{Sym}^2V$, $K=\bigwedge^2V$とする。
+$U=\pi_S(R)$は二次元である。独立な二次形式$q_1,q_2$の間には
+非零の二次斉次関係が存在しない。
+実際、二変数二次式は代数閉体上で一次式の積に分解し、
+多項式環のdomain性から、関係があれば$q_1,q_2$が比例してしまう。
+従って$\operatorname{Sym}^2U\to\operatorname{Sym}^4V$は単射である。
+トップ$w$の完全対称化は$\tau w=-w$により零なので、$w$の$S\otimes S$成分は零になる。
+
+そのような巡回テンソルの全空間を先に求める。
+混合部分の六十係数と$\operatorname{Sym}^2K$の二十一係数に巡回式を課す
+$256\times81$行列は、階数35、核次元46を持つ。
+核の$K\otimes K$への射影は一次元で、標準volume$\Omega$そのものである。
+全核と非零最大階数小行列式を有限証明書で確認する。
+従って任意の$w$は
+\[
+ w=\gamma\Omega+q_1\otimes\omega_1+\omega_1\otimes q_1
+                   +q_2\otimes\omega_2+\omega_2\otimes q_2
+\]
+と表せる。$U$の次元2から、$\omega_1,\omega_2\in K$も独立である。
+$\gamma=0$なら二重flatteningは階数4になり、所要の6に反する。
+トップの倍率を用いて$\gamma=1$とする。
+
+$\Omega$の$K$上の行列は非退化な外積対
+$K\otimes K\to\bigwedge^4V\simeq k$である。
+この六次行列に関するSchur補を取ると、全flatteningの階数が6である条件は
+\[
+ \omega_i\wedge\omega_j=0\qquad(1\le i,j\le2)
+\]
+に等しい。ここでは$q_1,q_2$の独立性により二次元側の係数行列を消去できる。
+特に各$\omega_i$は分解可能である。
+二つの対応する二平面は外積零から交わり、独立性から交わりは直線、和は三平面になる。
+従って基底を選んで$\omega_1=a\wedge b$, $\omega_2=a\wedge c$とできる。
+この共通直線$ka$と和$\Span(a,b,c)$は$w$から内在的に決まる旗である。
+
+この二つの$\omega_i$に対して巡回条件をもう一度解くと、
+二つの対称二次式の二十未知係数に十一の独立条件があり、
+全九次元の解は$q_1=H_b,q_2=H_c$である。
+ここで$H$は$a,b,c$だけの三次式で、$a^3$を加える自由を持つ。
+符号を$H$に吸収して、トップを
+\[
+ w=\Omega-H_b\otimes(a\wedge b)-(a\wedge b)\otimes H_b
+          -H_c\otimes(a\wedge c)-(a\wedge c)\otimes H_c
+\]
+とする。二次式には対称テンソル持ち上げを用いる。
+全二重縮約の像は、実際に
+\[
+ [a,b],\ [a,c],\ [a,u],\ [b,c],\ [b,u]+H_c,\ [c,u]-H_b
+\]
+の六関係に一致する。固定六次小行列式は非零定数である。
+従って表示したOre拡大を得る。
+そのPBW性、双対Hilbert級数$(1+t)^4$、volumeによる第一・第三flatteningの完全対から、
+前節と同じくAS正則性と$\nu=I$が全パラメータで従う。
+対称射影の次元はちょうど$\Span(H_b,H_c)$の次元なので、独立性が本節の層を正確に表す。
+
+全同型はトップを倍率まで保存し、その混合部分から復元した旗も保存する。
+従って次数一の行列は定理の形に限られる。
+可換な基底部分からの$u$への加算は導分を変えないため、$h_0,h_1,h_2$は任意である。
+残る二導分関係を写し、$L^{\mathsf T}J=(\det L)JL^{-1}$、
+$J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$を使うと、
+必要十分条件は\eqref{eq:cy-four-full-action}になる。
+$b,c$に関する両偏微分が零の三次式は$a^3$の倍率だけなので、法$ka^3$を失わない。
+行列の可逆性と六関係空間の次元から、関係包含は一致となる。
+従って十分性も成立し、同じ式の固定群が全自己同型群である。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-four-commutators-orbits}
+全同型類の集合は
+\[
+ k^2\ \sqcup\ \mathbb P^1\ \sqcup\ k\ \sqcup\ \{\text{十三点}\}
+\]
+である。以下に全正規形と全ての有限同一視を示す。
+\[
+ H=\frac13G(b,c)+\frac a2Q(b,c)+a^2(D_1b+D_2c)
+\]
+と書き、表の異なる行に同型はない。
+\[
+\begin{array}{c|c|c|c|c}
+ &G&Q&(D_1,D_2)&\text{全パラメータ・同一視}\\\hline
+ A_1&b^3+c^3&2bc&(d_1,d_2)&(d_1d_2,d_1^3+d_2^3)\in k^2\\
+ A_2&b^3+c^3&0&D(j)&j\in\mathbb P^1\\
+ A_3&b^3+c^3&0&(0,0)&\text{一点}\\\hline
+ B_1&3b^2c&c^2&(d,1)&d\sim-d,\quad d^2\in k\\
+ B_{2,3}&3b^2c&c^2&(1,0),(0,0)&\text{二点}\\
+ B_{4,5,6,7}&3b^2c&0&(1,1),(1,0),(0,1),(0,0)&\text{四点}\\\hline
+ C_{1,0},C_{1,1}&b^3&c^2&(\varepsilon,0)&\varepsilon=0,1\\
+ C_2&b^3&2bc&(0,0)&\text{一点}\\
+ C_3&b^3&0&(0,1)&\text{一点}\\\hline
+ D_1&0&2bc&(0,0)&\text{一点}\\
+ D_2&0&b^2&(0,1)&\text{一点}
+\end{array}
+\]
+$A_1$では、同じ二不変量を持つ全ての$(d_1,d_2)$が同型であり、それ以外の同一視はない。
+$A_2$では$D(\infty)=(1,0)$、有限$j$について
+\[
+ D(j)=(z,1),\qquad z\ne0,\quad z^3+z^{-3}=j
+\]
+とする。方程式のどの根を選んでも同じ同型類を与える。
+全行の自己同型群は前定理の明示固定行列群であり、有限の特別値を含め省略がない。
+\end{theorem}
+\begin{proof}
+全体スカラーの行列は三次式への作用を変えないので、まず$r=1$とできる。
+$s=1$の部分群は、定理\ref{thm:quadruple211-cy-constant}の$\kappa=0$における
+Hamiltonianのaffine作用そのものである。
+ここでは同定した\emph{多項式への作用とその軌道計算}だけを利用する。
+その定理で扱った非半単純中山の代数と本節の代数が同型だと主張しているのではない。
+残る$s$は$H$全体の非零倍率であり、この追加作用も各正規形上で処理する。
+先頭の二変数三次式の根重複型は、全作用で不変である。
+
+三単根型では$G=b^3+c^3$, $Q=2Bbc$へ移せる。
+従来の残余作用は
+\[
+ (B,D_1,D_2)\mapsto(B,\omega D_1,\omega^2D_2),\quad\omega^3=1;
+ \qquad(B,D_1,D_2)\mapsto(-B,D_2,D_1)
+\]
+である。追加作用を$G$が元に戻るように正規化すると
+\[
+ (B,D_1,D_2)\mapsto(tB,t^2D_1,t^2D_2),\qquad t\ne0
+\]
+を得る。これは$L=t^{-1}I,s=t^{-1},r=1$で実現する。
+$B\ne0$では$B=1$とし、残る作用は$D_1,D_2$の三乗根作用と交換である。
+その全軌道は$u=D_1D_2$, $v=D_1^3+D_2^3$で分離される。
+実際、$D_1^3,D_2^3$は$X^2-vX+u^3=0$の根であり、
+交換と三乗根作用で元の対を尽くせる。零の境界も同じ式で含まれる。
+これが$A_1$である。
+$B=0,D\ne0$では共通倍率を除いて$[D_1:D_2]\in\mathbb P^1$となる。
+比$z$への残る作用は$z\mapsto\omega z,z^{-1}$なので、
+$z^3+z^{-3}$と無限遠が全軌道を分離する。これが$A_2$である。
+$B=D=0$は$A_3$となる。
+
+二重根型では$G=3b^2c$, $Q=Vc^2$へ移せる。
+追加倍率も含む全残余作用は
+\[
+ (V,D_1,D_2)\mapsto(\alpha\beta V,\alpha^2D_1/\beta,\alpha^2D_2),
+ \qquad\alpha,\beta\ne0
+\]
+である。$r=\alpha,L=\operatorname{diag}(1,\beta),s=1$で直接実現する。
+$V\ne0$を1とすると$(D_1,D_2)$の重みは$(3,2)$となる。
+$D_2\ne0$を1にすれば$D_1$の符号だけが残り、$B_1$を得る。
+$D_2=0$なら$D_1=1$または0の二点である。
+$V=0$では$D_1,D_2$をそれぞれ0か1にでき、四点を得る。
+これで$B$の全てを尽くす。
+
+三重根型では、従来の表の$Q=c^2,D=(d,0)$に対し
+\[
+ r=t^3,\quad L=\operatorname{diag}(t,1),\quad s=t^2
+\]
+は$d\mapsto t^4d$を与える。従って$d=0,1$の二点となる。
+$Q=2Bbc,B\ne0$の場合は$D=0$で、$a$の倍率から$B=1$にできる。
+$Q=0$の場合は$D=(0,1)$か$D=(\varepsilon,0)$であるが、
+後者は$H_c=0$となるため本節の独立性に反する。
+従って$C$の四点だけが残る。
+
+$G=0$の場合、従来の$Q=2Bbc,B\ne0,D=0$は$B=1$の一点になる。
+$Q=b^2$では$D=(0,1)$だけが独立な二偏微分を持ち、$D=0$は除外される。
+$Q=0$の全ては$H_b,H_c$が$a^2$の倍率となって独立でない。
+従って$D$の二点を得る。
+
+全表示で二偏微分が独立であることを、パラメータに依存しない二次小行列式で検証する。
+各根重複型内では、引用したaffine軌道計算に全ての下位係数の消去と全安定化群が含まれ、
+さらに今回の追加倍率の全作用を処理したので、残る同一視はない。
+孤立した正規形は$1+6+4+2=13$個となる。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-four-nonquantum}
+本節の全対象は量子多項式環と非同型である。
+前節の三対象を合わせ、四次元以上の交換子関係を持つCalabi--Yau対象の同型類は集合として
+$k^2\sqcup\mathbb P^1\sqcup k\sqcup\{\text{十六点}\}$となる。
+\end{corollary}
+\begin{proof}
+量子多項式環では$\dim(R\cap\bigwedge^2V)$は$q_{ij}=1$となる六組中の組数に等しい。
+Calabi--Yau条件は各行積1であり、非1の係数を持つ辺のグラフには次数1の頂点がない。
+辺が二本以下なら、単純グラフでこの条件を満たすのは辺零の場合だけである。
+従って四つ以上の交換子関係を持つ量子Calabi--Yau代数は可換多項式環に限られる。
+これは本節の次元4の条件に属さない。
+前節の三同型類との非交性も、実際の交換子空間の次元から従う。
+\end{proof}

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/2940_select_sparse_new_quartics.py", line 50, in <module>
+    inv=pow(rrr[nz],-1,prime);rrr=[a*inv%prime for a in rrr];basis_res[nz]=rrr;selected.append({'equation_index':index,'native_terms':cost,'new_point_pivot':nz});extra_rows.append(row);print('SELECTED_GLOBAL_QUARTIC_BY_POINT_MINOR',index,cost,len(selected),flush=True)
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/nmod.pyx", line 227, in flint.types.nmod.nmod.__pow__
+TypeError: three-argument pow() not supported by nmod

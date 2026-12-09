@@ -1,0 +1,2 @@
+< "work/311_y1_v1_pf_data.sing";
+ideal G=std(I);print("GBSIZE "+string(size(G)));print(reduce(H[2]^2,G));print(reduce(H[3]^2,G));ideal T=H[2]^2,H[3]^2;matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){write("work/311_y1_v1_pf_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}quit;

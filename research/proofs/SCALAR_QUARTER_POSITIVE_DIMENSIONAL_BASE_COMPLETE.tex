@@ -1,0 +1,108 @@
+\clearpage
+\section{一交換子層の正次元基点全体の分類}
+\label{sec:scalar-quarter-positive-dimensional-base-complete}
+\begin{theorem}\label{thm:scalar-quarter-positive-dimensional-base-complete}
+中山自己同型が $iI$、実交換子次元が一で、対称射影 $U$ の共通零点集合が正の次元を持つ対象は、
+次の一覧に尽くされる。これは可換イデアル $(U)$ の高さが二の場合の完全分類である。
+\[
+\begin{array}{c|l|l}
+ \text{基点集合の形}&\text{代表}&\text{分類を与える定理}\\\hline
+ \text{滑らかな二次曲線}&Q^{\mathrm{con}}_0,Q^{\mathrm{con}}_1&\ref{thm:scalar-quarter-smooth-conic-complete}\\
+ \text{相異なる二直線}&Q^{\mathrm{red}}_0,Q^{\mathrm{red}}_1&\ref{thm:scalar-quarter-reducible-conic-complete}\\
+ \text{直線と二点}&A_M,S&\ref{thm:scalar-quarter-edge-complete}\\
+ \text{直線と一点、交差次元二}&\mathcal I_\lambda,\mathcal D_\rho,\mathcal J&\ref{thm:scalar-quarter-line-degenerate-pencil-complete}\\
+ \text{直線と一点、非退化交差}&B_{\lambda,0},B_{-1,1}&\ref{thm:scalar-quarter-line-ranktwo-binary-complete}\\
+ \text{直線のみ}&T&\ref{thm:scalar-quarter-line-ranktwo-binary-complete}\\
+ \text{直線と一点、平方交差}&D_\eta&\ref{thm:scalar-quarter-line-rankone-binary-complete}
+\end{array}\tag{QPD1}
+\]
+表の異なる行の間には通常同型がない。
+各行の全存在条件、例外値、同型の必要十分条件、全次数付き自己同型群は指定した定理の通りである。
+具体的なパラメータの同一視は
+\[
+\begin{array}{c|l}
+ A_M&\det M\det(I-M)\det(M-iI)(\det M+i)\ne0,
+ \quad M\sim PMP^{-1}\sim iM^{-1}\\
+ \mathcal I_\lambda&\lambda\in\Bbbk,\quad\lambda\sim-\lambda\\
+ \mathcal D_\rho&\rho\in\Bbbk^*,\quad\rho\text{ は完全不変量}\\
+ B_{\lambda,0}&\lambda\in\Bbbk\setminus\{0,(-1+i)/2,(-1-i)/2\},
+ \quad\lambda\text{ は完全不変量}\\
+ D_\eta&\eta\in\Bbbk,\quad\eta\text{ は完全不変量}
+\end{array}\tag{QPD2}
+\]
+であり、$S,\mathcal J,B_{-1,1},T$ は各表示の追加一類である。
+中山 $-iI$ の一覧は係数共役で得られ、異なる符号の対象同士に通常同型はない。
+本定理は独立監査を終えたという意味での最終確定を主張せず、各依存定理と同じ証明原稿の状態にある。
+\end{theorem}
+
+\begin{proof}[直線を含む全射影]
+ある基点直線を $a=b=0$ とし、$L=\langle a,b\rangle$ と置く。
+この直線を消す二次式空間は $LV$ なので $U\subset LV$ である。
+$W=\langle c,d\rangle$ に対して
+$LV=\operatorname{Sym}^2L\oplus(L\otimes W)$、後者の次元は四だから
+\[
+ 1\le k:=\dim(U\cap\operatorname{Sym}^2L)\le3.
+ \tag{QPD3}
+\]
+$k=3$ は定理\ref{thm:scalar-quarter-line-full-binary-excluded}で全て排除される。
+
+$k=2$ の二次式束は、二変数二次式の三次元空間内の超平面である。
+その消滅双対二次式の階数が二か一かにより、
+$\langle a^2,b^2\rangle$ と $\langle a^2,ab\rangle$ の二軌道に尽くされる。
+前者は定理\ref{thm:scalar-quarter-line-nondegenerate-pencil-excluded}で排除される。
+後者は定理\ref{thm:scalar-quarter-line-degenerate-pencil-complete}により、
+二直線の二類と $\mathcal I_\lambda,\mathcal D_\rho,\mathcal J$ に尽くされる。
+
+$k=1$ は唯一の二次式の階数が二か一かにより $\Bbbk ab$、$\Bbbk a^2$ に分かれる。
+定理\ref{thm:scalar-quarter-line-ranktwo-binary-complete}と
+定理\ref{thm:scalar-quarter-line-rankone-binary-complete}がそれぞれ全係数を分類する。
+従って直線を含む全対象が(QPD1)の第二行以降に尽くされる。
+ここで基点直線の非被約な厚みや埋込成分を除いていない。
+使用した条件は、選んだ被約直線上で全 $U$ が消えることだけである。
+\end{proof}
+
+\begin{proof}[全ての正次元基点への拡張]
+高さは二または三という定理\ref{thm:scalar-quarter-one-commutator-height}から、
+正次元の場合は高さ二、基点集合の次元は一である。
+その被約集合が射影空間全体を張るなら、四つの射影的独立点を選べる。
+定理\ref{thm:scalar-quarter-four-independent-points-complete}を適用すると、
+正次元の基点集合を持つ行は一辺支持だけであり、既に(QPD1)に含まれる。
+
+従って残りでは被約集合はある平面内にある。
+直線を含むなら前段で分類済みなので、直線を含まないと仮定する。
+正次元の既約成分 $C$ を選ぶと、$C$ はその平面内の既約曲線である。
+次数が三以上なら、平面上の二次式で $C$ 上消えるものは零式だけである。
+従って全ての $U$ が平面の一次方程式 $a$ を因子に持ち、$U\subset aV$ となる。
+これは $\dim U=5>4$ に反する。
+残る次数二の既約平面曲線は、代数閉体・標数零の下で滑らかな二次曲線である。
+その消滅二次式空間は五次元なので $U$ と一致し、
+定理\ref{thm:scalar-quarter-smooth-conic-complete}から第一行を得る。
+以上で、被約性を仮定せず正次元の全基点を被覆した。
+\end{proof}
+
+\begin{proof}[印を忘れた各行の非同型]
+滑らかな二次曲線、二直線、唯一直線という一次元成分の形は内在的不変量である。
+唯一直線の場合、線外の孤立した被約点の数はそれぞれ二、一、零である。
+同じ「直線と一点」の三行は、唯一の直線の消滅一次式空間 $L$ を使って
+$k$ と $U\cap\operatorname{Sym}^2L$ の階数で分離できる。
+正確な射影代表と不変量は
+\[
+\begin{array}{c|l|c|c}
+ &U&k&\text{一二次式の階数}\\\hline
+ \mathcal I,\mathcal D,\mathcal J&\langle a^2,ab,ad,bc,bd\rangle&2&\text{対象外}\\
+ B&\langle ab,ac+b^2,ad,bc,bd\rangle&1&2\\
+ D&\langle a^2,ac,ad,bc,bd\rangle&1&1
+\end{array}\tag{QPD4}
+\]
+である。検証器はこの交差次元と階数を直接計算し、
+$a=1$、$b=1$ の両 chart で元の二次式の Gr\"obner 基底を計算して、
+線外の点とそれ以外の成分がないことも確認する。
+直線のみの $T$ と直線・二点の edge 型についても同じ全 chart 確認を行う。
+従って選んだ直線や座標への印を忘れても異なる行は同型にならない。
+各行内の必要十分条件と自己同型群は既証明の全安定化群計算から得られる。
+通常同型の存在への帰着と中山の共役不変性によって、定理の通常同型と符号間非同型の主張が従う。
+\end{proof}
+
+検証器は \texttt{verify\_scalar\_quarter\_positive\_dimensional\_base\_complete.py} である。
+一交換子層で残るのは、有限基点で四つの独立した被約点を持たない場合である。
+零交換子層と他の大域的な層、独立監査・新規性調査を含む全体分類は未完である。

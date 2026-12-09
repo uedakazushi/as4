@@ -1,0 +1,59 @@
+\subsection{半単純中山の基底ごとの単冪標識}
+\begin{proposition}\label{prop:moduli-unipotent-fibres}
+真の中山が半単純な AS 代数 $B$ を固定し、$H=\Aut_{\rm gr}(B)$ とする。
+$B$ を標準単冪 untwist とする全通常像の $G$ 飽和閉包は既約である。
+$H^\circ$ の一つの極大単冪部分群 $U$ を取れば、
+$\operatorname{Lie}(U)$ の一般元の Jordan 型だけでその閉包を得る。
+特に $\operatorname{Lie}(U)$ に三段以上の鎖が一つあれば、$B$ 上の
+\emph{全て}の単冪標識は $(4),(3,1)$ 型の既認定包含先の和に入る。
+\end{proposition}
+\begin{proof}
+分類主稿の標準単冪解除定理 \texttt{thm:unipotent-untwist} を使う。
+半単純部 $S$ を持つ基底 $B$ の単冪標識 $h$ から $B^h$ を作ると、
+その真の中山は $S h^4$ となる。逆に中山の単冪部の一意な単冪四乗根が $h$ を回収する。
+従って固定した $B$ での通常同型は $H$ 共役に一致し、全群は $C_H(h)$ である。
+
+標数零なので $H$ の各単冪元はその対数の一径数群とともに $H^\circ$ に属する。
+連結線形代数群の極大単冪部分群の共役性から全単冪元は $U$ の共役の和である。
+従って全飽和像は $G\times\operatorname{Lie}(U)$ の
+$(g,D)\mapsto g R(B^{\exp D})$ による像となる。指数とその逆は有限多項式で、
+六関係への twist は可逆線形変換なので全域で正則である。
+この源は既約であり、$D,D^2,D^3$ の各階数が同時に最大となる非空開で
+$D$ の Jordan 型が定まる。この開の像の閉包に全特殊標識が入る。
+三段以上の鎖があれば一般型は $(4)$ または $(3,1)$ である。
+前者の全係数定理および後者の正負両符号・トーラス部の被覆を適用すればよい。
+\end{proof}
+
+\begin{proposition}\label{prop:moduli-square-zero-maximal-unipotent}
+単冪標識が全トーラスと上記の長い単冪型の既認定成分の外に寄与し得る半単純中山基底では、
+$\mathfrak u=\operatorname{Lie}(U)$ の一般元は平方零である。
+$\mathfrak u\ne0$ とすると、その作用は以下のいずれかである。
+\begin{enumerate}
+\item $W=\mathfrak u V\subset K=\bigcap_{D\in\mathfrak u}\ker D$ で、
+$\mathfrak u$ は $\operatorname{Hom}(V/K,W)$ の線形部分空間である。
+一般階数二なら $W=K$ は二平面であり、全ての標識を二行二列の同じ線形行列族で扱える。
+一般階数一なら $W$ は直線または $K$ は超平面である。
+\item ある二元 $X,Y\in\mathfrak u$ によって $V=\bigwedge(k^2)$ と同定でき、
+$\mathfrak u=\langle X,Y,XY\rangle$ は標準二生成元およびその積による左乗法である。
+一般型は $(2,2)$ で、$B$ の半単純な真の中山はスカラーに限る。
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+前命題より長い鎖をもつ場合は処理済みである。平方零は閉条件なので
+残部ではすべての $D$ で $D^2=0$ である。偏極して $XY=-YX$ と分かる。
+従って $XY=[X,Y]/2\in\mathfrak u$ で、$XYZ=-ZXY=-XYZ$ より全三重積は零である。
+全二重積も零なら直ちに $W\subset K$ となり、一般階数二のとき
+$2\le\dim W\le\dim K\le 2$ である。
+階数一の線形族では二つの階数一テンソルの和も階数一以下であるため、
+任意の二つは像直線または余像の共変直線を共有する。
+一対で像が異なれば、両者と比較して全元の共変直線が一致し、$K$ は超平面となる。
+
+$XY\ne0$ なら $XYv\ne0$ と取る。$v,Xv,Yv,XYv$ の一次関係に
+順に $XY,Y,X$ を作用させると四元の独立性が分かる。従って $X,Y$ はこの基底で
+外積代数の生成元の左乗法である。$Z\in\mathfrak u$ は $X,Y$ と反交換するから
+$Zv$ だけで定まり、$Zv=av+bXv+cYv+dXYv$ ならこの基底での
+$Z$ の三角行列の対角は $(a,-a,-a,a)$ である。冪零性より $a=0$。
+ゆえに $Z=bX+cY+dXY$ であり、$X$ の階数は二である。
+真の中山は両生成元と可換なので外積代数上の右乗法である。
+スカラー部を除いた右乗法は冪零で、半単純ならスカラーとなる。
+\end{proof}

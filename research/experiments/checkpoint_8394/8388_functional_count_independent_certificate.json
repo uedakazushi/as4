@@ -1,0 +1,35 @@
+{
+  "status": "PASS_SPLIT_COLUMN_FUNCTIONAL_COUNT_ALL_SOURCES_TARGETS_CANONICAL_RAW_NN_SHA_INDEPENDENT_SYMPY_AND_NEGATIVE_GUARDS",
+  "cases": [
+    {
+      "case": "unit_one",
+      "all_sources_targets_independent_Sympy": true,
+      "canonical_RAW_NN_rows_SHA_exact": true,
+      "source_reconstructed_from_actual_two_columns": true,
+      "functional_coefficients_both_nonunits": true,
+      "count_matrix_output_bytes": 0
+    },
+    {
+      "case": "known_unit_k",
+      "all_sources_targets_independent_Sympy": true,
+      "canonical_RAW_NN_rows_SHA_exact": true,
+      "source_reconstructed_from_actual_two_columns": true,
+      "functional_coefficients_both_nonunits": true,
+      "count_matrix_output_bytes": 0
+    }
+  ],
+  "negative_controls": [
+    "unit_one_whole_input_SHA",
+    "unit_one_whole_functional_SHA",
+    "unit_one_target_as_source",
+    "unit_one_unknown_polynomial_inverse_forbidden",
+    "unit_one_duplicate_functional_row",
+    "known_unit_k_whole_input_SHA",
+    "known_unit_k_whole_functional_SHA",
+    "known_unit_k_target_as_source",
+    "known_unit_k_unknown_polynomial_inverse_forbidden",
+    "known_unit_k_duplicate_functional_row"
+  ],
+  "actual_large_matrix_operation_applied": false,
+  "seconds": 1.35783073696075
+}

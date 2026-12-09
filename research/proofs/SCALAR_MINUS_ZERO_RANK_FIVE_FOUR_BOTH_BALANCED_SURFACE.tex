@@ -1,0 +1,114 @@
+\subsection{釣り合う二共鳴が合流する原始四乗根面の全分類}
+\label{subsec:minus-zero-rank-five-four-both-balanced-surface}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-both-balanced-surface}
+四成分 $(1,k,1,1)$、$ut\ne0$, $k+1=tu$, $R^2=-1$ で
+$\beta u^2=2$ または $\gamma u^2=2k$ とする。この二条件は一致する。
+原始四乗根を一つ $I$ と定め、列交換で $R=I$ とする。
+$k(k^2-1)\ne0$, $K=k+1$, $h=k-1$, $\sigma=\pm1$ として
+\[
+ t=\sigma(I-1)K/h,\qquad u=K/t,\qquad \beta=2/u^2,\qquad \gamma=2k/u^2 .
+\]
+各 $(k,\sigma)$ の候補面は次の有限部 $(A,T)\in k_0^2$ と
+無限遠の一本の直線 $(\infty,T)$ で、重複なく尽くされる。
+\begin{align*}
+ (P,V,W)&=((1+A)^2T,\ A(1+A)T,\ A^2T),\\
+ N&=(1+A)(1+A(1+A)T),\qquad L=-(1+A)^2(1+A^2T).
+\end{align*}
+無限遠では $(P,V,W,N,L)=(-1,-1,-1,-1,T)$ とする。AS 正則性の必要十分条件はそれぞれ
+\[
+ \begin{array}{c|l}
+ A\ \text{有限} &(A+1)(kA+1)(kA^2+1)T(1+A^2T)\ne0,\\
+ A=\infty & T\ne0 .
+ \end{array}
+\]
+$R$ の正規化後、正則点が次数付き同型となる必要十分条件は $\sigma$ が等しく、
+パラメータが等しいか、次の行交換で移り合うことである。
+\[
+ (k,A,T)\mapsto(1/k,kA,T/k^2),\qquad
+ (k,\infty,T)\mapsto(1/k,\infty,k^2T).
+\]
+自己同型群は全点で次数倍率 $k_0^\times$、単冪元は恒等元だけで、中央化群は全群である。
+\end{theorem}
+\begin{proof}
+命題\ref{prop:minus-zero-rank-five-four-both-balanced-resonant}により二共鳴が合流し、
+$k=1$ は不可能である。$R=-I$ なら列交換で $R=I$ にできる。
+以下九つの文字は元の係数を $t$ で割ったものである。
+\begin{align*}
+ Kp&=1+P,& Km&=1+IN,& Kl&=1+L,\\
+ Kg&=k^2+P+2hV+h^2W,& K(d-1/2)&=-kIN+Ih(V+1/2).
+\end{align*}
+残りは
+\begin{align*}
+ a&=-g+k^2l+p+2hId-hI,& b&=-Ig+km+Ip-hd+h(I+1)/2,\\
+ c&=-kl-Im-Id+(k+3)(I+1)/(2K),&
+ i&=kIm-p+Id-(3k+1)(I-1)/(2K).
+\end{align*}
+これらは元の六関係を与える復元式である。実際、前命題の右上四成分の
+$(a,b,c,i)$ に関する行列式は $Ih^4/K^8$ であり、上の解は下側の四成分も消す。
+残る五変数の変換も $hK\ne0$ により可逆である。
+
+候補面の方程式は、次の二行四列の行列の六つの二次小行列式である。
+\[
+ B=\begin{pmatrix}
+ P+1&N+1&P-2V+W&V-W\\ N-1&-L-1&V-W&W
+ \end{pmatrix}.
+\]
+検証器は残差の左上十六成分の $K^2$ 倍を各小行列式の線形結合として再展開する。
+小行列式を列の組の辞書順に並べると、係数行列の零始まりの行 $0,1,2,5,6,8$
+に対応する六次行列式は $-256kK^{12}/h^3$ である。
+従って全許容 $k$ で両方の方程式系は同値である。
+
+第一行が非零なら第二行はその一意な倍率 $A$ 倍である。
+$T=P-2V+W$ として第三・四列から $V-W=AT$, $W=A^2T$、従って $P=(1+A)^2T$。
+第一・二列が順に $N,L$ の表示を与える。逆にこの表示の第一行が零なら
+第二行も零で、第一列と第二列は $N=1,-1$ を同時に要求する。
+第一行が零の解はちょうど表示した無限遠直線で、どの点も小行列式を消す。
+
+\paragraph{正則部分}
+$v^2=k$ と取り、双対一次基底 $x,y,p_1,q_1$ で $z=q_1+vp_1$, $z'=q_1-vp_1$ とする。
+定理\ref{thm:minus-zero-rank-five-complement-three-koszul}の
+$\langle y,w_1\rangle$, $\langle z,w_2\rangle$ に用いる追加ベクトルは
+\[
+\begin{array}{c|ll}
+ \sigma&w_1&w_2\\\hline
+ +1&(1-I)x+h q_1&(1-I)(x+y)+h p_1\\
+ -1&(I-1)x+h p_1&(1-I)(x+ky)+vh p_1 .
+\end{array}
+\]
+有限部で $U=1+A^2T$, $D=kU+AT$, $F=U+AT$ とする。
+正符号で最初の二平面の積を消す純混合関係ブロックは順に
+\[
+ B_1=\begin{pmatrix}(kA+1)U&-(A+1)U\\-ID&IF\end{pmatrix},\qquad
+ B_2=\begin{pmatrix}D&-IT(kA+1)\\-F&IT(A+1)\end{pmatrix}.
+\]
+行列式は $-IhU,IhT$。無限遠では順に
+$\left(\begin{smallmatrix}kT&-T\\-I&I\end{smallmatrix}\right)$,
+$\left(\begin{smallmatrix}1&-Ik\\-1&I\end{smallmatrix}\right)$ で行列式は $IhT,-Ih$。
+負符号では両チャートとも $B_2^{\mathsf T},B_1^{\mathsf T}$ を取る。
+元の六対称評価列の張る空間への所属は関数体上で検算し、列階数が六で一定のため全点に及ぶ。
+
+同じ六列で四つの零積、四コロン包含と四点の左右階数三、四平面の積の階数五を検証する。
+上界は関数体での小行列式恒等式による。下界は指定小行列式の分子イデアルを、
+$v,v\pm1,v\pm I,T$ と、有限部に限り $A+1,kA+1,1+A^2T,Av\pm I$ の因子で飽和すると
+全十二組で単位イデアルとなることによる。分母も同じ単元のみを持つ。
+従って両符号で既証の四平面の Koszul filtration が使える。
+
+\paragraph{補集合}
+$T=0$, $A^2T=-1$ の各有限曲線、および無限遠の $T=0$ では、
+元の関係空間での次数二から四の商次元はそれぞれの関数体上で $10,20,37$。
+特殊化により全点で次数四は $35$ を超える。
+残る四曲線では、点 $b$ ごとに
+$O_b=\{c:b\otimes c\in\mathcal R^\perp\}$, $I_b=\{c:c\otimes b\in\mathcal R^\perp\}$
+を作ると、いずれも二次元である。
+$A=-1,-1/k$ ではそれぞれ $b=y,x$ について
+$(O_b\otimes I_b)\cap\mathcal R^\perp$ が二次元となり、独立な連結から $\dim A_{3n}\ge2^n$。
+$A=I/v,-I/v$ ではそれぞれ $b=z,z'$ についてその交わりが階数二テンソルの張る直線であり、
+$zz'=z'z=0$ と長さ六の連結から $\dim A_{6n}\ge 2^n$。
+これらは $\mathbb Q(I)(v,T)$ 上の消去で得られ、自由語の全関係の特殊化により各下界は
+全閉点に及ぶ。よって補集合に所要の代数は存在しない。
+
+最後に $R$ を固定した後は列交換ができず、内在的な二対の線から残るのは行交換と次数倍率である。
+四倍率 $(-1,-1,k,1)$ を掛けると $t\mapsto-t$, $k\mapsto1/k$ となり $\sigma$ を保つ。
+元の四次テンソルの変換は有限部・無限遠でそれぞれ定理の作用となる。
+$k^2\ne1$ なので行交換はどの点も固定しない。
+\end{proof}

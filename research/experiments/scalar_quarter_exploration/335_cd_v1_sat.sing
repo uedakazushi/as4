@@ -1,0 +1,1 @@
+< "work/335_N3_sf_cd_v1_data.sing";ideal J=sat(I,ideal(H[6]));print("SAT_SIZE "+string(size(J)));J;write("work/335_cd_v1_sat.txt",J);quit;

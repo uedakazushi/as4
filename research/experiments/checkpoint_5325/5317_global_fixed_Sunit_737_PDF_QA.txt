@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/5317_global_fixed_Sunit_737_PDF_QA.py", line 4, in <module>
+    for tag in tags:assert len([p for p in Path('research/proofs').glob('*.tex')if('\\tag{'+tag+'}')in p.read_text()])==1
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

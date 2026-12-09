@@ -1,0 +1,89 @@
+\section{三重八乗根境界の正則拡大と同型条件}\label{sec:triple31-eighth-extension}
+前節で保留した正規元の正則性は、三生成元の全ねじれポテンシャル分類を使って解決できる。
+ここではHilbert級数を先に仮定する分類と、仮定しない分類を区別する。
+
+\begin{lemma}\label{lem:cubic-polynomial-growth}
+三次テンソル$f\in U^{\otimes3}$の左右収縮がともに階数3で、同じ関係空間$R$を張るとする。
+$B=T(U)/(R)$が多項式増大なら、$B$はHilbert級数$(1-z)^{-3}$の三次元AS正則代数である。
+\end{lemma}
+\begin{proof}
+\cite[Theorems 1.6, 1.7]{ISpotential}は、Hilbert級数を仮定せずに全三生成元三次ねじれポテンシャル代数を分類する。
+左右の収縮が同じ三次元空間の二つの基底なので、可逆な基底変換が巡回移動と元の$f$を結ぶ。
+従って原典の非退化なねじれポテンシャルの仮定が満たされる。
+表の P1--P8, T1--T18 は Koszul で級数 $(1-z)^{-3}$ を持つ。
+P15--P18, T22--T23 は収縮の階数が三に達しない。
+残る P9--P14, T19--T21、すなわち関係階数3の部分で、Hilbert級数$(1-z)^{-3}$かつKoszulという結論を満たさない候補の級数は
+\[
+ \frac{1+z}{1-2z},\qquad
+ \frac{(1+z)(1+z^2)(1+z+z^2)}{1-z-z^3-2z^4},\qquad
+ \frac{1+z+z^2+z^3+z^4}{1-2z+z^2-z^3-z^4}
+\]
+の三種類だけである。いずれも$(0,1)$内に極を持つので多項式増大しない。
+後二つの分母は$0$で正、$2/3$でそれぞれ$-29/81,-31/81$であり、分子は正である。
+従って残る$B$はKoszulで$H_B=(1-z)^{-3}$である。
+その双対の次数は$(1,3,3,1)$で、トップ$f$の左右収縮が非退化なので全相補次数の積対合は完全である。
+よって双対はFrobeniusであり、$B$はAS正則である。
+\end{proof}
+
+\begin{theorem}\label{thm:triple31-eighth-extension}
+$a^4=-1$とする。半単純中山$\nu=\operatorname{diag}(a,a,a,-a)$の全対象は、
+三次元AS正則代数$B=T(U)/(\partial f)$、$H_B=(1-z)^{-3}$と
+\[
+ g\in\ker(\theta_f+a^2 I)
+\]
+から、前節の表示\eqref{eq:triple31-eighth-presentation}によって得られる。
+全てのこのデータが対象を定め、$t$は両側正則正規元、$A/(t)=B$である。
+
+データ$(a,f,g)$と$(b,f',g')$の間の次数付き同型は、ちょうど
+\begin{equation}\label{eq:triple31-curved-iso}
+ a=b,\quad P\in\GL(U),\quad c,\lambda\in k^\times,\qquad
+ P^{\otimes3}f=\lambda f',\quad c^2Pg=\lambda g'
+\end{equation}
+を満たす写像$u\mapsto P(u),\ t\mapsto ct$である。
+固定した$B$と$f$について$P^{\otimes3}f=\chi_f(P)f$と書けば
+\[
+ \Aut_{\mathrm{gr}}A=
+ \{(P,c)\in\Aut_{\mathrm{gr}}B\times k^\times:
+       c^2Pg=\chi_f(P)g\}.
+\]
+従って固定した$B$の上の同型類は、零追加項の一点と
+$\Aut_{\mathrm{gr}}B$による$\mathbb P\ker(\theta_f+a^2I)$の軌道で尽くされる。
+この射影空間が空の場合は零追加項だけである。
+\end{theorem}
+
+\begin{proof}
+必要性では、前節の命題により$B=A/(t)$は補題の非退化ねじれポテンシャル代数である。
+$A$の商なので多項式増大し、補題から$B$は三次元AS正則となる。
+
+以下は必要性と構成の十分性に共通する。
+$\sigma=a\theta_f^{-1}$、$\kappa(r_j)=a^{-1}g_j$と置く。
+前節の計算から$\sigma$は$\sigma(t)=t$により全表示の自己同型となり、$t$は$\sigma$正規である。
+純粋関係の$U^2$射影は独立で、混合関係は可逆なグラフなので、
+$tA_1$および$A_1t$には零因子関係がない。従って$t$は次数1まで正則である。
+
+前節の四次テンソル$w(f,g)$は全六関係を二次収縮として与える。
+実際、$L=R\theta_f^T$、$\theta_fg=-a^2g$、$\operatorname{rank}R=3$から
+同節のブロック$M$は階数3、全flatteningは階数6となる。
+巡回恒等式により$w\in W_4(A)$であり、左$t$収縮は$W_3(A)$に属し、
+$t=0$への射影で$f$となる。$W_3(B)=kf$だから写像$W_3(A)\longrightarrow W_3(B)$は全射である。
+
+ここで\cite[Theorem 2.6 and Corollary 2.7]{LBSV96}を適用する。
+必要な仮定は二次表示、次数1まで正則な正規元、対応する自己同型、
+AS正則かつKoszulな商$B$、および今示した三次syzygyの全射である。
+従って$t$は全次数で両側正則、$A$はKoszulかつ四次元AS正則で
+$H_A=(1-z)^{-4}$となる。この適用は$t$の正則性や整域性を先に仮定していない。
+$w$の巡回式は構成時から$\operatorname{diag}(a,a,a,-a)$を与えるので、中山規約も一致する。
+
+同型は中山自己同型を共役するため、重複度3の固有値から$a=b$、
+二つの固有空間から写像は$\operatorname{diag}(P,c)$に限られる。
+トップテンソルは一次元であり、$t$が一つの成分と三つの成分を比較すれば、
+式\eqref{eq:triple31-curved-iso}が必要である。
+逆にこの式は$w$を非零倍に送り、二次収縮の六次元関係空間を可逆に移すので十分である。
+自己同型式も従う。$k$が代数閉で$c^2$を任意の非零値にできることから射影軌道の記述を得る。
+\end{proof}
+
+\begin{remark}
+この定理は半単純境界の全存在条件と同型の必要十分条件を三次元の既知対象に帰着する。
+次節以降で、非半単純な同境界と各$B$での射影軌道の明示的な正規形を扱う。
+非次数付き同型の存在には、前節までと同じBell--Zhangの定理を適用できる。
+\end{remark}

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "/workspace/as4/code/first_I_tzero_global_orbit_surface.py", line 108, in verify_global_orbit_surface
+    st=time.monotonic();actions=verify_full_normalizer(root);surface=verify_Punit_surface_and_invariants(root)
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/first_I_tzero_global_orbit_surface.py", line 104, in verify_Punit_surface_and_invariants
+    assert vv.compose(z,c,Iu,J,-one,v)==-v-2
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

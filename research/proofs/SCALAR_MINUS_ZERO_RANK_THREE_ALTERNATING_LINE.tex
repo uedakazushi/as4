@@ -1,0 +1,122 @@
+\subsection{一平方方向における交代射影直線の全排除}
+\label{subsec:minus-one-square-alternating-line}
+\begin{theorem}\label{thm:minus-one-square-alternating-line}
+定理\ref{thm:minus-one-square-projected-pencil}の一平方方向の場合に、
+二文字射影 $N$ が直線なら、その生成テンソルの階数は一である。
+従って基底を取れば二つの可能性 $ky^2,k(yz)$ だけが残る。
+\end{theorem}
+\begin{proof}
+系\ref{cor:minus-one-square-no-jordan}により $N=kD$, $D=[y,z]$ を排除すればよい。
+$x^2=p=Z$、核の関係を $r=xh+kx+c_0p$、もう一つを $s=D+xu+wx+dp$ とする。
+$h,k$ は同時には零でない。(SR3-1) より真正なら
+$H_{A_0}(t)=(1-t)^{-3}(1-t^2)^{-1}$ で、(OS) の階数は二である。
+
+\paragraph{左右の方向が独立な核}
+持ち上げを取り直して $r=xy-zx$ とできる。
+$B=A_0/(p)$ と $C=A_0/\operatorname{Ann}(p)$ において、
+各内部次数を $y,z$ の合計文字数でろ過する。
+$p$ は中心なので $0\to C(-2)\xrightarrow{\cdot p}A_0\to B\to0$ は完全である。
+$B$ の随伴次数環は
+\[
+                     T(x,y,z)/(x^2,xy-zx,yz-zy)
+\]
+の商である。この表示では $xy^i z^j x=z^i x^2 y^j=0$。
+従って $x$ を含まない語と $y^i z^j x z^k$ が張り、内部次数 $n$ での次元は $O((n+1)^2)$。
+$C$ ではさらに $yx=xz$ が成り立つ。実際 $xrx=p(yx-xz)$ である。
+よって $\operatorname{gr} C$ では $x$ を右に移動でき、$y,z$ は可換であり、
+$y^i z^j x^k$ が張る。こちらも同じ次数上界を持つ。
+各内部次数のろ過は有限なので完全列から $\dim(A_0)_n=O((n+1)^2)$。
+指定された Hilbert 級数の係数は三次のオーダーであり矛盾する。
+
+\paragraph{左右の方向が従属し、反交換型でない核}
+$h,k$ が従属し $h\ne k$（片側零を含む）とする。
+命題\ref{prop:minus-one-square-projected-line}の証明の $xr,rx$ の比較は階数二の任意の $Q$ で成り立つので、
+$[p,W]$ は $F/(M)$ の三次で独立である。$k=-h$ のときも $c_0=0$ は純交換子排除に反する。
+(OS) より三次の追加関係はすべて $[p,W]$ の一次結合で、$B=T(H)/(p,r,s)$。
+共通の方向を $y$ とし、必要なら反対環に移れば、$p=0$ で核関係は $yx=\lambda xy$ と書ける。
+$s$ にこの式を使うと $yz=(z+u_0x)y+f(x,z)$ となる（$f$ は斉次二次式）。
+従って $B$ は $T(x,z)/(x^2)$ 上の Ore 拡大である。
+実際 $\sigma(x)=\lambda x,\ \sigma(z)=z+u_0x$ は商の自己準同型で、
+$\partial(x)=0,\ \partial(z)=f(x,z)$ による $\sigma$-導分も $x^2$ を消し、
+Ore 拡大の生成関係はこの三本と一致する。$\lambda=0$ でも係数環は埋め込まれる。
+$xz,xzz$ の任意の連結語は係数環で独立なので $B$ は指数増大し、再び矛盾する。
+
+\paragraph{反交換型の核}
+残る $h=k\ne0$ では前節と同じく $r=xy+yx$ に規格化して
+\[
+ s=D+Lxy+M_1xz+N_1zx+dp,\qquad
+ D_0=\begin{pmatrix}a&m&n\\m&b&e\\n&e&c\end{pmatrix}
+\]
+とする。$D_0$ の各行は $\delta x,\delta y,\delta z$ の $D,[z,x],[x,y]$ 係数である。
+系\ref{cor:minus-one-square-no-jordan}の重なりの無い簡約に $g=0$ を入れる。
+$Q_0=[p,z],P_0=\delta p,R_0=\delta r,S_0=\delta s$ とする。
+$P_0$ が $Q_0$ の倍数であることと
+$a(N_1-M_1)=2m,\ aL=2n$ は同値である。
+独立なら $R_0$ の $yxz,yzx,yyx$ の三係数はすべて消えねばならず、
+前節の係数式から再び同じ二等式を得る。従って二等式は必須である。
+$a=0$ なら $m=n=0$ となり、平方方向では $\delta x\ne0$ であることに反する。
+
+$K=M_1+m/a$, $B_1=b-m^2/a$, $E_1=e-mn/a$ とする。
+$K=0$ なら前節の最終計算は $g=0$ にも適用できる。
+$B_1$ または $E_1$ が非零なら $Q_0,R_0,S_0$ は独立で、
+両方零なら $R_0=S_0=0$ となる。従って $K\ne0$。
+このとき次の正規語係数だけで $D_0$ の核が決まる。
+\[
+\begin{array}{c|rr}
+ &R_0&S_0\\ \hline
+ xzz&0&-(aK^2+B_1)\\
+ yxz&2aK&2(Kn-E_1)\\
+ yxx&-4(Kn+E_1)&-4Kc
+\end{array}
+\]
+これらの位置で $Q_0$ は零であり、$Q_0,R_0$ は独立である。
+$S_0$ がその線形結合となるには
+\[
+ B_1=-aK^2,\qquad c-n^2/a=-E_1^2/(aK^2)
+\]
+が必要である。$a$ を軸にした Schur 補の行列式は零、左上二行二列の行列式は
+$-a^2K^2\ne0$。ゆえに $z'=z+u_1y+v_1x$ で $\delta z'=0$ となるものがある。
+
+$(x,y,z')$ に移ると、交換子基底の変換は行列式一の基底変換の余因子変換なので
+水平導分の行列は依然対称である。$D,[z,x]$ の各係数 $a,m,b$ は変わらず、
+新しい $n,e,c$ は零である。$r$ はそのままで、$s$ の $xz',z'x$ の係数 $M_1,N_1$ も変わらない。
+先ほどの必要条件 $aL=2n$ により新しい $L$ も零である。以下 $z'$ を $z$ と書き、新しい $p$ の係数を $d'$ とする。
+関係 $s=0$ と $M_1=K-m/a,\ N_1=K+m/a$ から
+\[
+ \{v,x\}=aD+m[z,x]=-aK\{x,z\}-ad'p,\qquad \{v,z\}=0 .
+\]
+四元数中心式 (MR3-1) では $\Theta=(ab-m^2)z^2=-a^2K^2z^2$ である。
+実際、二変数ブロックの余因子は $zz$ 成分 $ab-m^2$ だけで、これは行列式一の基底変更による
+対角表示の中心式から従う（同じ二次式は二変数の剪断による平方完成でも得られる）。
+従って $w=v+aKz$ は $w^2=p$, $\{w,x\}=-ad'p$ を満たす。
+$\lambda^2-ad'\lambda+1=0$ の任意の根を取ると $(w+\lambda x)^2=0$。
+この一次元は $v$ 成分が一であり非零である。一次元 $l\ne0$ の平方が関係なら
+$l^{\otimes j}$ は全 $j$ で二次双対の次数 $j$ の双対空間に属し、
+有限な Koszul 双対に反する。重根を含めて全係数が排除された。
+\end{proof}
+
+\begin{corollary}\label{cor:minus-one-square-distinct-product-incidence}
+直線の生成元が $uv$ で $u,v\in W$ が独立な場合、
+核関係 $xh+kx+c_0p$ の $h,k$ も独立なら、真正性には
+$u\parallel h$ または $v\parallel k$ が必要である。
+ここで各方向の比較は $H/kx$ で行う。
+\end{corollary}
+\begin{proof}
+紛らわしさを避けて右側の係数ベクトルを $k_0$ と書く。
+$h,k_0$ の持ち上げの符号と $x$ 成分を変え、核関係を $xh-k_0 x$ とする。
+$p$ の完全列と文字数ろ過を定理と同様に使う。二文字環 $P=T(u,v)/(uv)$ は
+$v^i u^j$ の基底を持つ。$h=\alpha u+\beta v$, $k_0=\gamma u+\epsilon v$ とし、
+二つの入射がともに無い、すなわち $\beta\gamma\ne0$ とする。
+各 $P_n$ は $h^i k_0^{n-i}$ ($0\le i\le n$) で張られる。
+実際 $hP_{n-1}$ は $n$ 次元である。$n\ge2$ ならその基底は
+$\alpha u^n+\beta v u^{n-1}$ と $v^j u^{n-j}$ ($2\le j\le n$) に取れる。
+$k_0^n$ の $u^n,vu^{n-1}$ の係数は $\gamma^{n-1}(\gamma,\epsilon)$ で、
+$(\alpha,\beta)$ と独立である。従って $P_n=hP_{n-1}+k k_0^n$ から帰納できる。
+$n=1$ は仮定そのものである。
+
+$\operatorname{gr} B$ で $xh^i k_0^j x=k_0^i x^2h^j=0$ なので、二つの $x$ を含む語は零となる。
+一つの $x$ を含む語では左側もこの基底で展開し、$k_0$ の冪を $x$ の右に移せる。
+従って $P$ と $h^i xP$ が張り、次数 $n$ は $O((n+1)^2)$ である。
+$C$ では再び $xk_0=hx$ なので $\operatorname{gr} C$ は $P x^j$ で張られ同じ上界を持つ。
+$p$ の完全列は再び必要な三次の増大と矛盾する。
+\end{proof}

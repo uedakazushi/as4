@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('work/3038_raw_height_aware_D0_univariate_module.py').read_text();exec(compile(p[:p.index('pending=[')],'raw_sources','exec'))
+rho=s.symbols('rho',real=True);model=json.loads(Path('work/2887_reduced_B_model.json').read_text())
+def param1(ex):return ctx.from_dict({(0,)*12+(int(m[0]),0):fmpq(str(c))for m,c in s.Poly(s.cancel(ex),xi,domain=s.QQ).terms()})
+centers=[s.cancel(s.sympify(q,locals={'xi':xi,'eta':eta,'rho':rho}).subs({eta:xi**2/4,rho:0}))for q in model['coordinates']];assert all(s.denom(q).is_Integer for q in centers);subs=[g[j]+param1(centers[j])for j in range(12)];subs[11]=ctx.constant(1)
+# w1,w3,w4,w7,w8 are the five model-plane deviations; w9=rho/2.
+subs[1]+=g[10]-(3-g[-2])*g[9];subs[3]+=g[5];subs[4]+=g[10]-2*g[9];subs[7]+=g[10]+2*g[9];subs[8]+=param1(s.diff(s.sympify(model['coordinates'][8],locals={'xi':xi,'eta':eta,'rho':rho}),rho)*2)*g[9]
+selected=[transform_polynomial(q)for q in raw_cubics]+[transform_polynomial(q)for ix,q in nn['sources']if set(range(6)).issubset(ix)]+[transform_polynomial(fmpq_mpoly(r['divided_equation'],ctx))for r in module_witness['selected_quartic_equations']];polys=[q.compose(*(subs+list(g[-2:])))for q in selected];polys=list({str(q):q for q in polys if q}.values());Pc=transform_polynomial(nn['SS']).compose(*(subs+list(g[-2:])))
+def output(q):return str(q).replace('v','w')
+vars=','.join(['w'+str(j)for j in range(11)]+['h']);out=Path('work/3045_D0_centered_candidate.sing');out.write_text('ring r=(0,xi),('+vars+'),dp;\nideal I='+',\n'.join(output(q)for q in polys)+',h*('+output(Pc)+')-1;\nprint("CENTERED_BUILT");\nideal G=std(I);\nprint("CENTERED_STD");G;\nquit;\n');Path('work/3045_D0_centered_candidate.json').write_text(json.dumps({'status':'EXACT_INPUT_TRANSFORMATION_EXPLORATION_NO_COVERAGE_YET','sources':len(polys),'terms':sum(len(q)for q in polys),'P_terms':len(Pc),'model_centers':[str(q)for q in centers],'substitution':[str(q)for q in subs],'input_bytes':out.stat().st_size},indent=2)+'\n');print('CENTERED_INPUT',len(polys),sum(len(q)for q in polys),out.stat().st_size,time.monotonic()-start,flush=True)

@@ -1,0 +1,455 @@
+{
+  "status": "PASS",
+  "scope": "U=<ac,ad,bc,bd,a²+c²>, actual commutator in Lambda²(L1)+Lambda²(L2).",
+  "external_reduction": "gamma*s*t=0; gamma=0 is impossible by the trace-zero conformal-orthogonal nilpotent-skew lemma. Block exchange and scaling give b=cd, gamma=1/8.",
+  "nilpotent_skew_certificate": {
+    "cube_zero": true,
+    "square": "Matrix([[0, 0, 0, -8*ss*tt], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])"
+  },
+  "normal_forms": [
+    {
+      "name": "A_h",
+      "nonzero_coordinates": {
+        "x1": "h - 1"
+      },
+      "PBW": {
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "rules": {
+          "(0, 2)": {
+            "(2, 0)": "-1"
+          },
+          "(1, 2)": {
+            "(2, 0)": "8 - 8*h",
+            "(2, 1)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          },
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1",
+            "(2, 2)": "8"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-8*h - 8",
+            "(1, 3)": "-1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(1, 0, 2)",
+          "(3, 0, 2)",
+          "(3, 1, 2)",
+          "(3, 1, 0)"
+        ]
+      },
+      "first_flattening_minor": "1/64"
+    },
+    {
+      "name": "A_delta",
+      "nonzero_coordinates": {
+        "x0": "1",
+        "x1": "-1",
+        "x2": "delta"
+      },
+      "PBW": {
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "rules": {
+          "(0, 2)": {
+            "(2, 0)": "-1"
+          },
+          "(1, 2)": {
+            "(0, 3)": "8*delta",
+            "(2, 0)": "8",
+            "(2, 1)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          },
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1",
+            "(2, 2)": "8"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-8",
+            "(1, 3)": "-1",
+            "(2, 0)": "8"
+          }
+        },
+        "resolved_ambiguities": [
+          "(1, 0, 2)",
+          "(3, 0, 2)",
+          "(3, 1, 2)",
+          "(3, 1, 0)"
+        ]
+      },
+      "first_flattening_minor": "1/64"
+    },
+    {
+      "name": "A_zero",
+      "nonzero_coordinates": {
+        "x1": "-1"
+      },
+      "PBW": {
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "rules": {
+          "(0, 2)": {
+            "(2, 0)": "-1"
+          },
+          "(1, 2)": {
+            "(2, 0)": "8",
+            "(2, 1)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          },
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1",
+            "(2, 2)": "8"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-8",
+            "(1, 3)": "-1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(1, 0, 2)",
+          "(3, 0, 2)",
+          "(3, 1, 2)",
+          "(3, 1, 0)"
+        ]
+      },
+      "first_flattening_minor": "1/64"
+    },
+    {
+      "name": "A_c",
+      "nonzero_coordinates": {
+        "x0": "1",
+        "x1": "-1"
+      },
+      "PBW": {
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "rules": {
+          "(0, 2)": {
+            "(2, 0)": "-1"
+          },
+          "(1, 2)": {
+            "(2, 0)": "8",
+            "(2, 1)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          },
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1",
+            "(2, 2)": "8"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-8",
+            "(1, 3)": "-1",
+            "(2, 0)": "8"
+          }
+        },
+        "resolved_ambiguities": [
+          "(1, 0, 2)",
+          "(3, 0, 2)",
+          "(3, 1, 2)",
+          "(3, 1, 0)"
+        ]
+      },
+      "first_flattening_minor": "1/64"
+    },
+    {
+      "name": "A_d",
+      "nonzero_coordinates": {
+        "x1": "-1",
+        "x2": "1"
+      },
+      "PBW": {
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "rules": {
+          "(0, 2)": {
+            "(2, 0)": "-1"
+          },
+          "(1, 2)": {
+            "(0, 3)": "8",
+            "(2, 0)": "8",
+            "(2, 1)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          },
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1",
+            "(2, 2)": "8"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-8",
+            "(1, 3)": "-1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(1, 0, 2)",
+          "(3, 0, 2)",
+          "(3, 1, 2)",
+          "(3, 1, 0)"
+        ]
+      },
+      "first_flattening_minor": "1/64"
+    },
+    {
+      "name": "B_c1",
+      "nonzero_coordinates": {
+        "x3": "1"
+      },
+      "PBW": {
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "rules": {
+          "(0, 2)": {
+            "(2, 0)": "-1"
+          },
+          "(1, 2)": {
+            "(2, 1)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          },
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1",
+            "(2, 2)": "8"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1",
+            "(2, 0)": "-8"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-16",
+            "(1, 3)": "-1",
+            "(2, 0)": "-64",
+            "(2, 1)": "8"
+          }
+        },
+        "resolved_ambiguities": [
+          "(1, 0, 2)",
+          "(3, 0, 2)",
+          "(3, 1, 2)",
+          "(3, 1, 0)"
+        ]
+      },
+      "first_flattening_minor": "1/64"
+    },
+    {
+      "name": "B_c2",
+      "nonzero_coordinates": {
+        "x4": "1"
+      },
+      "PBW": {
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "rules": {
+          "(0, 2)": {
+            "(2, 0)": "-1"
+          },
+          "(1, 2)": {
+            "(2, 1)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          },
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1",
+            "(2, 2)": "8"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1",
+            "(2, 1)": "-8"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-16",
+            "(1, 3)": "-1",
+            "(2, 1)": "-64"
+          }
+        },
+        "resolved_ambiguities": [
+          "(1, 0, 2)",
+          "(3, 0, 2)",
+          "(3, 1, 2)",
+          "(3, 1, 0)"
+        ]
+      },
+      "first_flattening_minor": "1/64"
+    },
+    {
+      "name": "B_dtheta",
+      "nonzero_coordinates": {
+        "x1": "-2",
+        "x2": "theta",
+        "x8": "1"
+      },
+      "PBW": {
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "monomial_order": "total degree, number of non-d letters, then lexicographic order",
+        "rules": {
+          "(2, 3)": {
+            "(3, 2)": "1"
+          },
+          "(0, 3)": {
+            "(3, 0)": "-1"
+          },
+          "(1, 3)": {
+            "(3, 1)": "-1"
+          },
+          "(0, 2)": {
+            "(2, 0)": "-1",
+            "(3, 1)": "8"
+          },
+          "(1, 2)": {
+            "(2, 0)": "16",
+            "(2, 1)": "-1",
+            "(3, 0)": "-8*theta",
+            "(3, 1)": "-64"
+          },
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1",
+            "(2, 2)": "8"
+          }
+        },
+        "resolved_ambiguities": [
+          "(0, 2, 3)",
+          "(1, 2, 3)",
+          "(1, 0, 3)",
+          "(1, 0, 2)"
+        ]
+      },
+      "first_flattening_minor": "1/64"
+    },
+    {
+      "name": "B_d1",
+      "nonzero_coordinates": {
+        "x1": "-2",
+        "x6": "1"
+      },
+      "PBW": {
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "monomial_order": "total degree, number of non-d letters, then lexicographic order",
+        "rules": {
+          "(2, 3)": {
+            "(3, 2)": "1"
+          },
+          "(0, 3)": {
+            "(3, 0)": "-1"
+          },
+          "(1, 3)": {
+            "(3, 1)": "-1"
+          },
+          "(0, 2)": {
+            "(2, 0)": "-1",
+            "(3, 0)": "8"
+          },
+          "(1, 2)": {
+            "(2, 0)": "16",
+            "(2, 1)": "-1",
+            "(3, 0)": "-64",
+            "(3, 1)": "-8"
+          },
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1",
+            "(2, 2)": "8"
+          }
+        },
+        "resolved_ambiguities": [
+          "(0, 2, 3)",
+          "(1, 2, 3)",
+          "(1, 0, 3)",
+          "(1, 0, 2)"
+        ]
+      },
+      "first_flattening_minor": "1/64"
+    }
+  ],
+  "parameter_domains": {
+    "A_h": "h!=0, exact equality only",
+    "A_delta": "delta!=0, exact equality only",
+    "B_dtheta": "theta arbitrary, exact equality only"
+  },
+  "isolated_types": [
+    "A_zero",
+    "A_c",
+    "A_d",
+    "B_c1",
+    "B_c2",
+    "B_d1"
+  ],
+  "automorphism_summary": "All groups are the explicit block matrices in the theorem, including both epsilon components; all verified on the full top.",
+  "uniform_regularity": "All four overlaps and the constant first-flattening minor 1/64 hold for every listed parameter. The B_d types use the displayed weighted monomial order.",
+  "limitations": [
+    "Actual commutators with a nonzero L1 tensor L2 component remain in this projection.",
+    "Other projections, rank-five systems, independent audit, novelty search and global classification remain incomplete."
+  ]
+}

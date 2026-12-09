@@ -1,0 +1,27 @@
+{
+  "status": "PASS_COMPLETE_RAW_TOTAL_DEGREE4_GLOBAL_QQ_COVECTOR_SPACE_OLD_VIRTUAL260_DIMENSION29",
+  "old_virtual_matrix": "work/7462_actual_virtual_delta_squared_projection_verified_virtual_matrix.json",
+  "old_virtual_matrix_raw_sha256": "2191359baef7d93e6aad6c026914cfaeee451fe1dfb119170527dc0e61a69d8a",
+  "coefficient_ring": "QQ[k,tau,S15^-1]",
+  "raw_polynomial_coefficient_degree_bound": 4,
+  "characteristic_zero_QQ_dimension": 29,
+  "necessary_system_prime": 1000000009,
+  "necessary_system_variables": 3900,
+  "necessary_system_rank": 3871,
+  "necessary_system_upper_bound": 29,
+  "necessary_system_certificate": "work/7541_virtual260_quartic_p1000000009.json",
+  "actual_all634_source_plus3_target_integer_identities": 18473,
+  "actual_target_coefficient_plusone_negatives": 87,
+  "physical_full_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "physical_full_raw_bytes": 6085680111,
+  "known6_global_report": "work/7525_six_quartic_all_actual_physical261_relations_report.json",
+  "new23_global_report": "work/7550_twenty_three_quartic_all_actual_physical261_relations_report.json",
+  "serialized_actual_input_covectors_all_degree_at_most4": true,
+  "independent_exact_QQ_free_coordinate_minor_determinant": "-20540890350537373535120720732618835886080",
+  "basis_covector_files": [
+    "work/7524_six_virtual260_QQ_covector_operators.bin.gz",
+    "work/7549_twenty_three_virtual260_QQ_covector_operators.bin.gz"
+  ],
+  "proof": "Every global QQ degree-at-most4covector obeys the rational coefficient and admissible exact-point necessary constraints, whose prime reduction has rank3871outof3900variables. Thus dimension is at most29. All29serialized QQcovectors transport exactly to the physical matrix and annihilate all634sources and3targets, and their exact29coordinate minor is nonzero. Thus dimension is at least29and hence exactly29.",
+  "scope": "Bounded QQ global covectors of oldvirtual260only. Not the entire R-annihilator, not completeness of currentlazy230degree4, no targetmembership or ASclassification conclusion."
+}

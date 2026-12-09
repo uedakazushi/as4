@@ -1,0 +1,43 @@
+{
+  "repo": "uedakazushi/as4-data",
+  "tag_name": "as4-fixed-20261201-pilot",
+  "release_id": 463880196,
+  "target_commitish": "00a659957d2c28e3d007910f505cdae19d6d9e07",
+  "expected_attachments": [
+    {
+      "name": "first-I-D4-all-closed.json.gz",
+      "size": 123529,
+      "sha256": "ceeeb4ef0a7850c3b980bed8b2284e291231750ae1982f2d2ab2902345c8cc7c",
+      "format": "file",
+      "path": "certificates/first_I_D4_all_closed_exclusion.json.gz"
+    },
+    {
+      "name": "first-I-pf495-parts.tar",
+      "size": 66498560,
+      "sha256": "3910f861ba5fa78bdfe12067f257d316a4d951997ac7e7c97713e59d4e2b0993",
+      "format": "tar",
+      "members": [
+        {
+          "path": "research_inputs/first_I_diagonal_general_quadratic_parent_rs_verified495_Pf_rows.json.gz.part000",
+          "size": 20971520,
+          "sha256": "3bd52fd83144b0b21ebeba7ab168de94ce67d78ca461b03ea026444621feffd6"
+        },
+        {
+          "path": "research_inputs/first_I_diagonal_general_quadratic_parent_rs_verified495_Pf_rows.json.gz.part001",
+          "size": 20971520,
+          "sha256": "215ecc847ca653dcdf7c5ee5c6e4cd3618396ad70831478dff886d02c0782a96"
+        },
+        {
+          "path": "research_inputs/first_I_diagonal_general_quadratic_parent_rs_verified495_Pf_rows.json.gz.part002",
+          "size": 20971520,
+          "sha256": "930232929e47284844d637feb42691118de196cb2d4f39cdd51a06d582d76457"
+        },
+        {
+          "path": "research_inputs/first_I_diagonal_general_quadratic_parent_rs_verified495_Pf_rows.json.gz.part003",
+          "size": 3577259,
+          "sha256": "70e35a6f223bdc0822b1be8e05c44e387b8a6d3eb407fa9d270e22d913254cd5"
+        }
+      ]
+    }
+  ]
+}

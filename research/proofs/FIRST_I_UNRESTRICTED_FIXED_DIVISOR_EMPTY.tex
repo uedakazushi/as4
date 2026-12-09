@@ -1,0 +1,47 @@
+\subsection{非例外対角域における固定境界因子 $\ell=u(A+C)+1$ の全排除}
+\label{subsec:first-i-unrestricted-fixed-divisor-empty}
+
+非例外対角域の元 AS 候補では $\ell=u(A+C)+1$ は単元である。
+第\ref{subsec:first-i-unrestricted-beta-fixed-curve}節で次元一以下に絞った固定境界全体を排除する。
+
+第\ref{subsec:first-i-diagonal-direct290-global-phase-graph}節の反転不変座標を使い、
+$a_0=k^2-1$, $b_0=k^2-2k-1$, $\alpha=b_0/a_0$,
+$P=T(X+\alpha)$, $W=T(X+1)$ とする。
+$\ell=0$ ならば $(y-1)P=-2$ である。ゆえに $X+\alpha$ は単元となり、
+\[
+        p=\frac{L}{y-1},\qquad v=\frac{X+1}{X+\alpha}
+\]
+とおける。$v-1=(1-\alpha)/(X+\alpha)$ と $1-\alpha=2k/a_0$ は単元であり、
+\[
+ L=p(y-1),\qquad P=\frac{-2}{y-1},\qquad
+ X=\frac{a_0-b_0v}{a_0(v-1)},\qquad W=\frac{-2v}{y-1}.
+\]
+ここで $b_0v-a_0$ は $X$ の単元性により単元である。
+$L$ は同節の反転不変座標を表す。
+
+元第230版の十五二次式で最後の位相を復元し、
+残る十四式の反転の偶部・奇部を取って二十八の必要式を得る。
+上の代入を行い、単元因子を除いて同一行をまとめると
+$\mathbb Q[\theta,y,p,v,k]$ 上の二十式となる。
+整除に使う親・位相の単元は
+\[
+ \theta,\quad \theta-1,\quad \theta-y^2,\quad y-1,\quad p,\quad
+ k,\quad k-1,\quad k+1,\quad k^2+2k-1,\quad b_0,\quad
+ k-2,\quad b_0v-a_0,\quad v-1 .
+\]
+特に $k=0,2$ と $b_0=0$ の固定境界での排除は
+第\ref{subsec:first-i-unrestricted-beta-fixed-kzero-empty}、\ref{subsec:first-i-unrestricted-beta-fixed-qminus-empty}節による。
+どの元候補もこれらの既知単元で局所化された領域に含まれる。
+
+まず二十式から798段の有理数演算で $y$ 自体を得る。
+従って $y=0$、すなわち $r=-1$ が必要である。
+全二十式に $y=0$ を代入し、同じ単元の零でない特殊化を用いると、
+471段の有理数演算で $-1$ を得る。この矛盾により固定境界全体が空となる。
+従って上記一般チャートの $2+(y-1)T(X+\alpha)$ も元 AS 上の単元となる。
+
+\path{code/first_I_direct290_phase_parity_rows.py} は元十五式の第十行から
+最後の位相を消去し、二十八の反転不変必要式を再構成する。
+\path{code/verify_first_I_unrestricted_fixed_divisor_empty.py} はこれを直接読み、
+\path{certificates/first_I_unrestricted_fixed_divisor_empty.json.gz} にある
+両演算列について、全整数線形結合・変数乗算・既知単元による整除と二つの終値を
+標数零で再生する。

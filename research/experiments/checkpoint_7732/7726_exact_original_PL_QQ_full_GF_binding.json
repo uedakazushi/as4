@@ -1,0 +1,37 @@
+{
+  "status": "PASS_EXACT_QQ_ORIGINAL_PL_ROOT_FIXED5_DIRECT_GF_ALL_RAW_BYTE_BINDING",
+  "QQ_export": {
+    "status": "EXACT_QQ_ORIGINAL_PL_ROOT_FIXED5_EXPORTED_PENDING_INDEPENDENT_BINDINGS",
+    "specialization_kappa": 5,
+    "rows": 516,
+    "sources": 848,
+    "targets": 3,
+    "input_raw_sha256": "c9c9873e392edc0e4b7f754383d4db4bf966fa13582ad702514aefb2e660db53",
+    "input_raw_bytes": 248352175,
+    "input_cells": 379205,
+    "input_monomials": 11200934,
+    "known_column_unit_degrees_removed": 0,
+    "maximum_tau_degree": 12,
+    "polynomial_coefficients": 2466750,
+    "output_raw_sha256": "569d71c4165dd29144006988a14f83afad952e3266286c8664a71696b9764747",
+    "output_raw_bytes": 45328915,
+    "seconds": 5.91268,
+    "scope": "Direct exact QQ specialization at kappa5 of independently fresh-bound original PL root. Column scaling divides only known six linear SF and records signed exponents. Original L necessity or source membership is not asserted before full exact identities."
+  },
+  "GF_reduction": {
+    "status": "PASS_EXACT_QQ_TO_GF_REDUCTION_STRICT_RAW_AND_RATIONAL_DENOMINATORS",
+    "prime": 1000000007,
+    "rows": 516,
+    "sources": 848,
+    "targets": 3,
+    "input_raw_sha256": "569d71c4165dd29144006988a14f83afad952e3266286c8664a71696b9764747",
+    "input_raw_bytes": 45328915,
+    "output_raw_sha256": "6be2e4c1d28047b258f4f924cbce4172a484ea58509a2697c7252dcb814f79a5",
+    "output_raw_bytes": 21538976,
+    "QQ_polynomial_coefficients_reduced": 2466750,
+    "seconds": 1.03184,
+    "scope": "Literal modular reduction of exact fixed-kappa QQ polynomial matrix only. No characteristic-zero source membership."
+  },
+  "original_fresh_source_binding": "work/6702_fresh_global_original_L_residual_binding.json",
+  "scope": "Exact fixed-kappa5 original PL root polynomial presentation only. No root source membership or original L necessity asserted before full exact source identities."
+}

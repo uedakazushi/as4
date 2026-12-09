@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8122_candidate_root_loader_and_snapshot_controls.py", line 8, in <module>
+    d['verified_full_parent_physical_cache']='/tmp/as4-research/8122_missing.zst';Path(descriptor).write_text(json.dumps(d));fd=cache.materialize(descriptor,d['output_raw_sha256'],d['output_RAW_bytes'],'work/8122_full_parent_fallback');os.close(fd)
+                                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8122_candidate_source_pool_compressed_loader.py", line 107, in materialize
+    if d['kind']=='source_subset_candidate_root':return materialize_subset_root(d,expected,n,logprefix,deadline)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8122_candidate_source_pool_compressed_loader.py", line 74, in materialize_subset_root
+    fullfd=full.materialize(d['full_parent_image'],d['full_parent_raw_sha256'],d['full_parent_RAW_bytes'],logprefix+'_full_parent',deadline=deadline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8111_complete_source_compressed_loader_logical4.py", line 83, in materialize
+    d=json.loads(Path(image).read_text());assert d['kind']in ['protected_source_E_complete_image','literal_unit_trace24_complete_image','literal_multi_source_trace27_complete_image']and d['output_raw_sha256']==expected and d['output_RAW_bytes']==n
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1028, in read_text
+    return f.read()
+           ^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte

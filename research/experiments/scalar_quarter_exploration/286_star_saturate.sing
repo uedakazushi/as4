@@ -1,0 +1,9 @@
+LIB "elim.lib";
+< "work/286_star_data.sing";
+print("START_STAR_H5_SATURATION");
+list L=sat(I,ideal(H[6]));
+ideal J=L[1];
+print("STAR_H5_SATURATION_DONE");print(size(J));print(dim(J));
+write("work/286_star_saturated.txt",J);
+print(J);
+quit;

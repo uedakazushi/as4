@@ -1,0 +1,117 @@
+\subsection{負恒等・混合階数五の四固有点における一般量子表示と反復語}
+\label{subsec:scalar-minus-ex340-four-eigenpoints}
+前節の三固有値半単純型で、追加対称二次式が重複固有面上の非退化二元二次式であり、
+二つの単純固有線上で消える場合をとる。対称射影の基点は射影標構をなす四点である。
+二次双対の四平方零方向を重複固有面上の $x,y$ と二単純線 $z,w$ とする。
+以下の開条件のもとで、全二次双対の生成元はこの四元で、関係は
+\[
+\begin{gathered}
+ x^2=y^2=z^2=w^2=0,\qquad wz=zw,\qquad yx=tu\,xy-tu\,m\,zw,\\
+ zx=t^{-1}xz,\quad wx=u^{-1}xw,\quad zy=t\,yz,\quad wy=u\,yw,\\
+                   (1+t^2u^2)m=0 .
+\end{gathered}
+\]
+全許容値で Koszul AS 正則な二次双対を与える。$m=0$ は二変数の量子族である。
+非零 $m$ は一に規格化でき、$(tu)^2=-1$ のとき $m=0$ と別の類を与える。
+$(t,u)$ の同一視は二つの操作 $(t,u)\mapsto(u,t)$, $(t,u)\mapsto(1/t,1/u)$
+が生成する。全自己同型群は $m=0$ のとき $(\mathbb G_m)^4$、
+$m\ne0$ のときその部分トーラス $c_xc_y=c_zc_w$ であり、単冪元は恒等のみである。
+
+\paragraph{開条件の元係数での判定.}
+$A=\operatorname{tr}(xyzw), B=\operatorname{tr}(yxzw)$ とし $AB\ne0$ とする。
+$u_0=x,u_1=y,p_0=z,p_1=w$ とおき、混合交互語の行列
+$S_{i\alpha,j\beta}=\operatorname{tr}(u_i p_\alpha u_j p_\beta)$ を取る。
+$S^\iota_{i\alpha,j\beta}=S_{i\beta,j\alpha}$, $J=\epsilon\otimes\epsilon$,
+$\epsilon_{01}=-\epsilon_{10}=1$ とすれば $(S-S^\iota)/2=\gamma J$ である。
+$\delta^2=\gamma^2+AB\ne0$ とし、いずれかの根について
+\[
+ t=(\delta+\gamma)/A,\quad u=(\delta-\gamma)/A,\quad
+ (tu)^2\ne1,\quad t^4,u^4\ne1,\qquad (-t/u)^k\ne1\quad(1\le k\le4)
+\]
+を課す。二根を取り替えると $(t,u)$ は $(-u,-t)$ になり条件は同じである。
+表示における根の符号は下の行列 $N$ により決まる。例えば $t=2,u=3$ はこの開集合に属する。
+
+\begin{proof}
+$z,w$ は可換で平方零なので、その三文字積は零である。最高 $z,w$ 次数の
+$(2,2)$ 成分を $\Phi_0$ とする。$z,w$ の交換を許すから
+$\operatorname{tr}(u_i u_j p_\alpha p_\beta)=L_{ij}D_{\alpha\beta}$ であり、
+\[
+             L=\begin{pmatrix}0&A\\B&0\end{pmatrix},\qquad
+             D=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\]
+$\Phi_0$ は重み極限として二対二階数六以下で、純二次語の間では階数二を使う。
+一方、$u_i p_\alpha,p_\alpha u_i$ の二順序の間の対合は $L^{\mathsf T}\otimes D$ で可逆だから、
+八つの混合語の行列はちょうど階数四である。全二巡回によりこの行列は
+\[
+                 \begin{pmatrix} S&L^{\mathsf T}\otimes D\\L\otimes D&S^\iota\end{pmatrix}.
+\]
+$N=J^{-1}(S-\gamma J)\in\mathfrak{sl}_2\otimes\mathfrak{sl}_2$ とおく。
+これは $S-\gamma J$ が両添字対でそれぞれ対称であることから従う。
+$C=J^{-1}(L\otimes D)$ の四固有値は $A,-A,B,-B$ で相異なり、
+$J^{-1}(L^{\mathsf T}\otimes D)C=AB I$ である。従って Schur 方程式は
+\[
+ (N-\gamma I)C(N+\gamma I)=AB C,\qquad
+ C N C^{-1}=f(N),\quad f(n)=AB/(n-\gamma)-\gamma
+\]
+となる。逆写像に使う $N\pm\gamma I$ はこの式から可逆である。
+
+$f$ の固定点は $\delta,-\delta$ で、$(n-\delta)/(n+\delta)$ 座標では
+$\lambda=-(\delta+\gamma)/(\delta-\gamma)$ 倍となる。
+$N$ の固有値は高々四個で $f$ で置換されるため、仮定よりすべて固定点である。
+$\delta$ の一般固有空間で $Q=(N-\delta I)(N+\delta I)^{-1}$ は
+$CQC^{-1}=\lambda Q$ を満たす。この空間は $C$ で保たれ、
+$C$ の共役の固有値は $\{\pm1,\pm A/B,\pm B/A\}$ に含まれる。
+$\lambda\ne\pm1$ および $t^4,u^4\ne1$ により $Q=0$ である。
+$-\delta$ の空間でも逆の座標で同様である。従って $f(N)=N$ で $N$ は対角行列であり、
+両因子の部分トレースが零なので
+$N=\delta\operatorname{diag}(1,-1,-1,1)$ と根を選べる。
+このとき $S_{00,11}=At$, $S_{01,10}=Au$ とその転置以外は零である。
+$\Phi_0$ では混合の逆順序 $p_\alpha u_i$ が順序積 $u_i p_\alpha$ の
+$s_{i\alpha}$ 倍で
+\[
+                (s_{i\alpha})=\begin{pmatrix}1/t&1/u\\t&u\end{pmatrix}.
+\]
+
+元のトップに戻る。$p_\alpha u_i-s_{i\alpha}u_i p_\alpha$ は全混合二次語と $zw$ に直交する。
+実際それらとの対合は $\Phi_0$ によるもの、または補三文字を含んで零のものである。
+混合順序積四語は逆順序との対合により独立で、$zw$ はこれらにも自身にも直交し、
+$xy$ と非零に対をなす。そのため上記の差は $zw$ の倍数である。
+各 $s_{i\alpha}\ne1$ なので、$u'_i=u_i+c_i z+d_i w$ と一意にずらして
+$p_\alpha u'_i=s_{i\alpha}u'_i p_\alpha$ とできる。
+四巡回性より、$p_\alpha$ 一文字と $u'_0,u'_1$ の双方を含む語の評価は零である。
+実際一巡の倍率は $s_{0\alpha}$ または $s_{1\alpha}$ となる。
+$u'_i$ 一種類だけを三度含む語は反転偶であり、
+二文字アルファベットの四次巡回語もすべて反転偶である。
+よってこの新しい分解でも反転奇成分は二重次数 $(2,2)$ のみである。
+奇成分を与える $\operatorname{End}(V)/kI$ の同一視により $T^{\mathsf T}$ は新しい二平面を保つ。
+$\langle z,w\rangle$ の相補平面に誘導される作用は重複固有値のスカラーだから、
+$\langle u'_0,u'_1\rangle$ は元の重複固有空間と一致する。従ってずらしは零で、
+$u_i^2=0$ により残る補一文字の語も消える。
+
+$A=1$ と正規化し $m=\operatorname{tr}(xyxy)$ とする。
+純 $x,y$ の巡回語の非零候補は $xyxy,yxyx$ のみである。
+混合四方向と直交する $(xy,yx,zw)$ 上の行列は
+\[
+              \begin{pmatrix}m&0&1\\0&m&tu\\1&tu&0\end{pmatrix}
+\]
+となる。その階数二は $(1+t^2u^2)m=0$ と同値で、関係
+$yx=tu\,xy-tu\,m\,zw$ を与える。
+逆に表示の十関係を平方消去と昇順への書換えとする。通常次数、$x,y$ の文字数、
+辞書順で整列すれば停止し、三次の全重なりは $(1+t^2u^2)m=0$ で一致する。
+従って平方自由整列語が PBW 基底で Koszul である。
+四相異文字の評価はこの量子交換則と $\operatorname{tr}(xyzw)=1$、
+反復語は表示の二語の $m$ であり、巡回対合は完全となる
+（純二次ブロックは上の階数二、混合ブロックは階数四、一次は四相異文字で検出する）。
+双対は所定の AS 代数を与える。混合対称・交代の四方向はともに独立、
+純方向では $1+tu,1-tu\ne0$ より対称六階数・混合五階数である。
+反転奇部は四相異文字だけに支持を持つから $T$ は対角で、混合核により
+重複固有面も表示通りである。
+
+四基点のうち二本は内在する重複固有面上にあるため、同型は軸の倍率と両対内の交換に限る。
+交換係数が上記二操作を与え、$m$ は
+$(c_xc_y)/(c_zc_w)$ の指標により非零値を一軌道とする。
+許容条件ではいずれの非自明な軸置換も元の $(t,u)$ を固定しない。
+従って全群も上記通りである。
+\path{code/verify_scalar_minus_ex340_rank_five_four_points.py} は Möbius 恒等式、
+二順序の行列、全巡回語の関係および全三次重なりを元の四生成元で再計算する。
+\end{proof}

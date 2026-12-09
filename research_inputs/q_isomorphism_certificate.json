@@ -1,0 +1,717 @@
+{
+  "status": "PASS",
+  "scope": "Q degree-two map checker and four final branches; exceptional reduction is checked separately by verify_q_isomorphism.py",
+  "coefficient_domain": "Q(i)[h,h^-1] with indicated nonzero parameters",
+  "proof_status": "internally reviewed; full proof and audit recorded in research/",
+  "convention": "nu, not nu^-1; column images; (nu tensor id^3) tau(w)=-w",
+  "row_words": [
+    "11",
+    "12",
+    "13",
+    "14",
+    "22",
+    "23",
+    "24",
+    "33",
+    "34",
+    "44"
+  ],
+  "relation_words": [
+    "21",
+    "43",
+    "31",
+    "32",
+    "41",
+    "42"
+  ],
+  "characteristic_polynomial": "-(-T + h**2)*(T + h**2)*(T**2*h**4 + 1)/h**4",
+  "necessary_parameter_equation": "-(h - k)*(h + k)*(h**2 + k**2)*(h**4*k**4 + 1)/(h**4*k**4)",
+  "eigenbasis": [
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "1"
+    ],
+    [
+      "0",
+      "0",
+      "I",
+      "-I"
+    ]
+  ],
+  "eigenvalues": [
+    "h**2",
+    "-h**2",
+    "-I/h**2",
+    "I/h**2"
+  ],
+  "identity": {
+    "matrix": [
+      [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "determinant": "1",
+    "relations": "all zero"
+  },
+  "two_torus": {
+    "matrix": [
+      [
+        "u",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "u",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "v",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "v"
+      ]
+    ],
+    "determinant": "u**2*v**2",
+    "relations": "all zero"
+  },
+  "involution": {
+    "matrix": [
+      [
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "I"
+      ],
+      [
+        "0",
+        "0",
+        "-I",
+        "0"
+      ]
+    ],
+    "determinant": "1",
+    "relations": "all zero"
+  },
+  "torus_times_involution": {
+    "matrix": [
+      [
+        "-u",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "u",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "I*v"
+      ],
+      [
+        "0",
+        "0",
+        "-I*v",
+        "0"
+      ]
+    ],
+    "determinant": "u**2*v**2",
+    "relations": "all zero"
+  },
+  "negative_controls": {
+    "zero_matrix": "relations vanish; determinant zero; rejected",
+    "diag_2_1_1_1": [
+      {
+        "word": "13",
+        "relation": "32",
+        "coefficient": "-h"
+      },
+      {
+        "word": "13",
+        "relation": "42",
+        "coefficient": "-h"
+      },
+      {
+        "word": "14",
+        "relation": "32",
+        "coefficient": "-h"
+      },
+      {
+        "word": "14",
+        "relation": "42",
+        "coefficient": "h"
+      }
+    ],
+    "identity_Qh_to_Qminus_h": [
+      {
+        "word": "13",
+        "relation": "32",
+        "coefficient": "-2*h"
+      },
+      {
+        "word": "13",
+        "relation": "41",
+        "coefficient": "2*h"
+      },
+      {
+        "word": "13",
+        "relation": "42",
+        "coefficient": "-2*h"
+      },
+      {
+        "word": "14",
+        "relation": "31",
+        "coefficient": "-2*h"
+      },
+      {
+        "word": "14",
+        "relation": "32",
+        "coefficient": "-2*h"
+      },
+      {
+        "word": "14",
+        "relation": "42",
+        "coefficient": "2*h"
+      },
+      {
+        "word": "23",
+        "relation": "32",
+        "coefficient": "-2*h"
+      },
+      {
+        "word": "24",
+        "relation": "42",
+        "coefficient": "-2*h"
+      }
+    ],
+    "zero_parameter": "rejected as outside Q family"
+  },
+  "simple_spectrum_same_fourth_power_branches": {
+    "h": {
+      "matrix": [
+        [
+          "a",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "b",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "c",
+          "d"
+        ],
+        [
+          "0",
+          "0",
+          "-d",
+          "c"
+        ]
+      ],
+      "determinant": "a*b*(c**2 + d**2)",
+      "residuals": [
+        {
+          "word": "13",
+          "relation": "32",
+          "coefficient": "-h*(a*c + a*d - b*c + b*d)"
+        },
+        {
+          "word": "13",
+          "relation": "42",
+          "coefficient": "-h*(a*c - a*d - b*c - b*d)"
+        },
+        {
+          "word": "14",
+          "relation": "32",
+          "coefficient": "-h*(a*c - a*d - b*c - b*d)"
+        },
+        {
+          "word": "14",
+          "relation": "42",
+          "coefficient": "h*(a*c + a*d - b*c + b*d)"
+        },
+        {
+          "word": "33",
+          "relation": "43",
+          "coefficient": "2*c*d"
+        },
+        {
+          "word": "44",
+          "relation": "43",
+          "coefficient": "-2*c*d"
+        }
+      ],
+      "normalized_equations": [
+        "-a*c - a*d + b*c - b*d",
+        "-a*c + a*d + b*c + b*d",
+        "a*c + a*d - b*c + b*d",
+        "2*c*d",
+        "-2*c*d"
+      ]
+    },
+    "minus_h": {
+      "matrix": [
+        [
+          "a",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "b",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "c",
+          "d"
+        ],
+        [
+          "0",
+          "0",
+          "-d",
+          "c"
+        ]
+      ],
+      "determinant": "a*b*(c**2 + d**2)",
+      "residuals": [
+        {
+          "word": "13",
+          "relation": "31",
+          "coefficient": "-2*a*d*h"
+        },
+        {
+          "word": "13",
+          "relation": "32",
+          "coefficient": "-h*(a*c + a*d + b*c - b*d)"
+        },
+        {
+          "word": "13",
+          "relation": "41",
+          "coefficient": "2*a*c*h"
+        },
+        {
+          "word": "13",
+          "relation": "42",
+          "coefficient": "-h*(a*c - a*d + b*c + b*d)"
+        },
+        {
+          "word": "14",
+          "relation": "31",
+          "coefficient": "-2*a*c*h"
+        },
+        {
+          "word": "14",
+          "relation": "32",
+          "coefficient": "-h*(a*c - a*d + b*c + b*d)"
+        },
+        {
+          "word": "14",
+          "relation": "41",
+          "coefficient": "-2*a*d*h"
+        },
+        {
+          "word": "14",
+          "relation": "42",
+          "coefficient": "h*(a*c + a*d + b*c - b*d)"
+        },
+        {
+          "word": "23",
+          "relation": "32",
+          "coefficient": "-2*b*c*h"
+        },
+        {
+          "word": "23",
+          "relation": "42",
+          "coefficient": "-2*b*d*h"
+        },
+        {
+          "word": "24",
+          "relation": "32",
+          "coefficient": "2*b*d*h"
+        },
+        {
+          "word": "24",
+          "relation": "42",
+          "coefficient": "-2*b*c*h"
+        },
+        {
+          "word": "33",
+          "relation": "43",
+          "coefficient": "2*c*d"
+        },
+        {
+          "word": "44",
+          "relation": "43",
+          "coefficient": "-2*c*d"
+        }
+      ],
+      "normalized_equations": [
+        "-2*a*d",
+        "-a*c - a*d - b*c + b*d",
+        "2*a*c",
+        "-a*c + a*d - b*c - b*d",
+        "-2*a*c",
+        "a*c + a*d + b*c - b*d",
+        "-2*b*c",
+        "-2*b*d",
+        "2*b*d",
+        "2*c*d",
+        "-2*c*d"
+      ],
+      "invertible_solution_exclusion": "Groebner basis of I+(z*det-1) is [1]"
+    },
+    "i_h": {
+      "matrix": [
+        [
+          "0",
+          "a",
+          "0",
+          "0"
+        ],
+        [
+          "b",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "c",
+          "d"
+        ],
+        [
+          "0",
+          "0",
+          "d",
+          "-c"
+        ]
+      ],
+      "determinant": "a*b*(c**2 + d**2)",
+      "residuals": [
+        {
+          "word": "13",
+          "relation": "31",
+          "coefficient": "I*b*h*(c + d)"
+        },
+        {
+          "word": "13",
+          "relation": "32",
+          "coefficient": "-a*h*(c + I*d)"
+        },
+        {
+          "word": "13",
+          "relation": "41",
+          "coefficient": "-I*b*h*(c - d)"
+        },
+        {
+          "word": "13",
+          "relation": "42",
+          "coefficient": "I*a*h*(c + I*d)"
+        },
+        {
+          "word": "14",
+          "relation": "31",
+          "coefficient": "I*b*h*(c - d)"
+        },
+        {
+          "word": "14",
+          "relation": "32",
+          "coefficient": "I*a*h*(c + I*d)"
+        },
+        {
+          "word": "14",
+          "relation": "41",
+          "coefficient": "I*b*h*(c + d)"
+        },
+        {
+          "word": "14",
+          "relation": "42",
+          "coefficient": "a*h*(c + I*d)"
+        },
+        {
+          "word": "23",
+          "relation": "31",
+          "coefficient": "I*b*h*(c + I*d)"
+        },
+        {
+          "word": "23",
+          "relation": "32",
+          "coefficient": "-b*h*(c + d)"
+        },
+        {
+          "word": "23",
+          "relation": "41",
+          "coefficient": "b*h*(c + I*d)"
+        },
+        {
+          "word": "23",
+          "relation": "42",
+          "coefficient": "-b*h*(c - d)"
+        },
+        {
+          "word": "24",
+          "relation": "31",
+          "coefficient": "b*h*(c + I*d)"
+        },
+        {
+          "word": "24",
+          "relation": "32",
+          "coefficient": "b*h*(c - d)"
+        },
+        {
+          "word": "24",
+          "relation": "41",
+          "coefficient": "-I*b*h*(c + I*d)"
+        },
+        {
+          "word": "24",
+          "relation": "42",
+          "coefficient": "-b*h*(c + d)"
+        },
+        {
+          "word": "33",
+          "relation": "43",
+          "coefficient": "2*c*d"
+        },
+        {
+          "word": "44",
+          "relation": "43",
+          "coefficient": "-2*c*d"
+        }
+      ],
+      "normalized_equations": [
+        "I*b*c + I*b*d",
+        "-a*c - I*a*d",
+        "-I*b*c + I*b*d",
+        "I*a*c - a*d",
+        "I*b*c - I*b*d",
+        "a*c + I*a*d",
+        "I*b*c - b*d",
+        "-b*c - b*d",
+        "b*c + I*b*d",
+        "-b*c + b*d",
+        "b*c - b*d",
+        "-I*b*c + b*d",
+        "2*c*d",
+        "-2*c*d"
+      ],
+      "invertible_solution_exclusion": "Groebner basis of I+(z*det-1) is [1]"
+    },
+    "minus_i_h": {
+      "matrix": [
+        [
+          "0",
+          "a",
+          "0",
+          "0"
+        ],
+        [
+          "b",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "c",
+          "d"
+        ],
+        [
+          "0",
+          "0",
+          "d",
+          "-c"
+        ]
+      ],
+      "determinant": "a*b*(c**2 + d**2)",
+      "residuals": [
+        {
+          "word": "13",
+          "relation": "31",
+          "coefficient": "-I*b*h*(c + d)"
+        },
+        {
+          "word": "13",
+          "relation": "32",
+          "coefficient": "-a*h*(c - I*d)"
+        },
+        {
+          "word": "13",
+          "relation": "41",
+          "coefficient": "I*b*h*(c - d)"
+        },
+        {
+          "word": "13",
+          "relation": "42",
+          "coefficient": "-I*a*h*(c - I*d)"
+        },
+        {
+          "word": "14",
+          "relation": "31",
+          "coefficient": "-I*b*h*(c - d)"
+        },
+        {
+          "word": "14",
+          "relation": "32",
+          "coefficient": "-I*a*h*(c - I*d)"
+        },
+        {
+          "word": "14",
+          "relation": "41",
+          "coefficient": "-I*b*h*(c + d)"
+        },
+        {
+          "word": "14",
+          "relation": "42",
+          "coefficient": "a*h*(c - I*d)"
+        },
+        {
+          "word": "23",
+          "relation": "31",
+          "coefficient": "-I*b*h*(c - I*d)"
+        },
+        {
+          "word": "23",
+          "relation": "32",
+          "coefficient": "-b*h*(c + d)"
+        },
+        {
+          "word": "23",
+          "relation": "41",
+          "coefficient": "b*h*(c - I*d)"
+        },
+        {
+          "word": "23",
+          "relation": "42",
+          "coefficient": "-b*h*(c - d)"
+        },
+        {
+          "word": "24",
+          "relation": "31",
+          "coefficient": "b*h*(c - I*d)"
+        },
+        {
+          "word": "24",
+          "relation": "32",
+          "coefficient": "b*h*(c - d)"
+        },
+        {
+          "word": "24",
+          "relation": "41",
+          "coefficient": "I*b*h*(c - I*d)"
+        },
+        {
+          "word": "24",
+          "relation": "42",
+          "coefficient": "-b*h*(c + d)"
+        },
+        {
+          "word": "33",
+          "relation": "43",
+          "coefficient": "2*c*d"
+        },
+        {
+          "word": "44",
+          "relation": "43",
+          "coefficient": "-2*c*d"
+        }
+      ],
+      "normalized_equations": [
+        "-I*b*c - I*b*d",
+        "-a*c + I*a*d",
+        "I*b*c - I*b*d",
+        "-I*a*c - a*d",
+        "-I*b*c + I*b*d",
+        "a*c - I*a*d",
+        "-I*b*c - b*d",
+        "-b*c - b*d",
+        "b*c - I*b*d",
+        "-b*c + b*d",
+        "b*c - b*d",
+        "I*b*c + b*d",
+        "2*c*d",
+        "-2*c*d"
+      ],
+      "invertible_solution_exclusion": "Groebner basis of I+(z*det-1) is [1]"
+    }
+  },
+  "opposite_lower_eigenline_anticommutator": "2*x3^2+2*x4^2 != 0 in PBW basis",
+  "generic_draft_conclusion": {
+    "hypothesis": "h != 0 and h^8 != -1; k != 0",
+    "isomorphism": "Q_h is graded-isomorphic to Q_k iff k=h",
+    "automorphism_group": "G_m^2 x C_2, matrices torus and torus*involution",
+    "outside_this_script": "h^8=-1: see verify_q_isomorphism.py for exhaustive-reduction identities"
+  }
+}

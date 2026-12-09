@@ -1,0 +1,62 @@
+{
+  "status": "PASS_ALLCLOSED_DISCRIMINANT_ORIGINAL_PUNIT_THREE_LINEAR_NECESSITIES",
+  "scope": "ALL CLOSED r!=0, t0,x=r\u00b2+2/r,y=2r+r^-2: every ORIGINAL Punit/rank6 candidate satisfies all three original linear conditions. At q=r\u00b3 in1,-1,-2,-1/2 no target scalarNak\u00b1i AS. Extra sixL/allclosed remaining AS classification not asserted.",
+  "input_sha256": "4e17ba0085e512238450826c15027c8b8d414d030e2a78602a1d1e449b62e763",
+  "full_closed_kernel_dimension": 12,
+  "original_reflection_squared_verified": true,
+  "original_three_linear_reflection_covariance_all36_entries": true,
+  "linear_reflection_matrix_determinant": 1,
+  "reciprocal_Bezout_identities": [
+    {
+      "target_key": 1665,
+      "D_degree": 219,
+      "gcd_degree": 48,
+      "all_Bezout_QQ_coefficients_zero": true
+    },
+    {
+      "target_key": 1666,
+      "D_degree": 219,
+      "gcd_degree": 48,
+      "all_Bezout_QQ_coefficients_zero": true
+    },
+    {
+      "target_key": 1667,
+      "D_degree": 219,
+      "gcd_degree": 48,
+      "all_Bezout_QQ_coefficients_zero": true
+    }
+  ],
+  "critical_geometry": [
+    {
+      "q": "1",
+      "x_cube": "27",
+      "y_cube": "27",
+      "xy": "9"
+    },
+    {
+      "q": "-1",
+      "x_cube": "-1",
+      "y_cube": "-1",
+      "xy": "1"
+    },
+    {
+      "q": "-2",
+      "x_cube": "0",
+      "y_cube": "-27/4",
+      "xy": "0"
+    },
+    {
+      "q": "-1/2",
+      "x_cube": "-27/4",
+      "y_cube": "0",
+      "xy": "0"
+    }
+  ],
+  "all_four_critical_AS_strata_empty_by_pinned_prior_proofs": true,
+  "allclosed_extra_six_linear_necessity_asserted": false,
+  "allclosed_discriminant_AS_classification_complete": false,
+  "full_AS4_classification": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 3.096942787989974
+}

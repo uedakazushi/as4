@@ -1,0 +1,94 @@
+\begin{proposition}\label{prop:moduli-even-tangent-double-factor}
+真の中山が $-I$ で反転偶、純交換子二空間が Klein 接線であり、
+内在可換平面の対称積の階数が二である全 AS 通常像の閉包は既約二十一次元である。
+核が重因子を持つ場合の閉包はその既約な余次元一の部分で、
+一般全群は次数倍率、有理商次元は五である。
+両閉包をそれぞれ含む全 AS 成分は $Z_{\rm sec}$ 一つだけである。
+\end{proposition}
+\begin{proof}
+負恒等稿の \path{SCALAR_MINUS_TWO_EVEN_TANGENT_LOW_PLANE.tex} の重因子表を使う。
+二次双対上の対称積を $s$ と書き、四次元の対称積空間の基底を
+$I=(ab,au)$, $K=(b^2,s(b,u))$ の順に並べる。
+同表の係数は
+\[
+ T=\begin{pmatrix}A&B\\B&C\end{pmatrix},\qquad
+ F=\begin{pmatrix}F_0&F_1\\F_1&F_2\end{pmatrix},\qquad D_0,F_3,q,\kappa,
+ \qquad \det T\ne0,\quad\kappa\ne0
+\]
+である。変数 $e$ によって
+\[
+ a^2=e^2 b^2,\qquad s(a,z)=e^2 q\,s(b,u),\qquad bz=qau
+\]
+とし、交代積 $[u,z]/2=\alpha$, $[a,z]/2=[u,b]/2=\beta$ は保つ。
+$(I,K)$ の Gram 行列と、三積 $u^2,s(u,z),z^2$ との対合を順に
+\[
+ S_e=\begin{pmatrix}e^2F&T\\T&F\end{pmatrix},\qquad
+ H_e=\begin{pmatrix}
+ C&e^2q F_2&e^2q^2 C\\
+ D_0&e^2q F_3&e^2q^2D_0+(e^2q-1)\kappa\\
+ F_2&q C&e^2q^2F_2\\
+ F_3&qD_0+\kappa&e^2q^2F_3
+ \end{pmatrix}
+\]
+とする。$\det S_0=(AC-B^2)^2\ne0$ なので三積の座標 $S_e^{-1}H_e$、
+それらの対合 $L_e=H_e^{\mathsf T}S_e^{-1}H_e$ はすべて $e=0$ で正則である。
+交代部は $\langle\alpha^2\rangle=L_{22}-L_{13}$,
+$\langle\alpha\beta\rangle=\kappa$, $\langle\beta^2\rangle=0$ とする。
+
+この変形で $p_\pm=a\pm eb$, $w_\pm=u\pm ez$ とおくと $p_+p_-=0$ であり、
+$s(p_\pm,z)=\pm eq\,s(p_\pm,u)$ を満たす。$p_\pm W$ の対称二平面は
+それぞれ $I_1\pm eK_1,I_2\pm eK_2$ で張られ、$S_e$ に関して互いに直交する。
+一般ファイバーではこの二面が互いに補空間で非退化である。
+従って $(p_+,p_-,w_+,w_-)$ を用いると異なる二因子表になり、
+その二傾きはいずれも $(1-e^2q)/(1+e^2q)$ である。
+実際 $[w_+,w_-]/2=-2e\alpha$, $[p_+,w_-]/2=[w_+,p_-]/2=-2e\beta$
+なので、新しい交代対合は $4e^2\kappa\ne0$。
+同表の他の係数は $p_+^j w_+^{4-j}$ と $p_-^j w_-^{4-j}$ の四次トレースで与えられる。
+$H_e$ の三列は $p_\pm^2$ に対して比 $1,\pm eq,e^2q^2$ の対合を取り、
+$s(p_\pm,u)$ に対しては
+\[
+ h_1=\pm eq\,h_0\pm e\kappa,\qquad h_2=\pm eq\,h_1-\kappa
+\]
+としたものである。これらは対称積の添字交換における交代積の対合補正である。
+\path{code/verify_moduli_even_tangent_double_factor.py} は全 $256$ 語について
+四次巡回性と反転不変性を記号的にも確認する。したがって両二次小行列式の非消滅と
+$4e^2\kappa\ne0$ により、分類稿の二因子表の全次数正則性定理が一般ファイバーで適用できる。
+特殊ファイバーは重因子表の元の全係数に一致する。独立六座標 $I,K,\alpha,\beta$ は
+原点を含めて一次積で張られるので、通常関係面への写像も特殊化する。
+従って重因子像は二因子像の閉包に含まれ、系\ref{cor:moduli-two-clifford-ruling}
+により全体が $Z_{\rm sec}$ に入る。
+
+分類稿の両係数源は既約で、一般有理商次元は二因子で六、重因子で五であり、
+スカラー以外の一般安定化群は有限である。従って飽和次元は二十一、二十である。
+重因子の一般点で $A\ne0$ として平行移動を $B=F_1=0$ により消す。
+残る尺度を $(a,b,u,z)\mapsto (s a,t b,vsu,vtz)$ とすると、
+$A,F_0,C,D_0$ の非零性から $st^3=t^4=s^3t v^2=s^4v^3$、
+ゆえに $s=t,v=1$ である。
+$(A,B,C,D_0,F_0,F_1,F_2,F_3,q,\kappa)=(2,3,7,5,11,13,17,19,23,29)$
+の重因子点では、同検証器が有理数体上で
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta,\operatorname{rank}O,
+\operatorname{rank}P,\operatorname{rank}(O\mid P))=(44,37,15,9,20)$
+を与える。接次元二十三に達する $Z_{\rm sec}$ はこの点を通る唯一の全体成分であり、
+二つの相対閉包それぞれを含む全体成分の一意性が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:moduli-minus-even-all}
+負恒等中山・反転偶・二交換子の通常像閉包は $Z_{\rm sec}$ に等しい。
+負恒等中山で混合階数が零の通常像全体の閉包の相異なる既約成分は、
+通常 Clifford、一交換子反転偶、$Z_{\rm sec}, Z_3$、および
+$Z_\infty$ の中の四交換子閉包で、次元は順に $24,24,23,20,16$ である。
+\end{corollary}
+\begin{proof}
+二交換子の Klein 直線は包含、割線、接線のいずれかである。
+包含直線は中心乗法が階数四なら命題\ref{prop:moduli-even-secant-ruling}、
+三なら Clifford 対合型で系\ref{cor:moduli-two-clifford-ruling}に入る。
+割線は混合積次元四が負恒等稿の排除定理により空、次元二はもう一つの
+Clifford 対合型である。次元三は核の非分解・分解に応じて
+命題\ref{prop:moduli-even-secant-ruling}, \ref{prop:moduli-even-secant-one-zero-limit}
+が尽くす。接線の高階数も前者に入り、低階数は直前の命題による。
+定理\ref{thm:moduli-two-even-secant-component}の定義族自体が反転偶の二交換子なので等号となる。
+零交換子なら六式が全て対称で通常 Clifford、一交換子なら
+定理\ref{thm:moduli-one-even-marked}、三以上なら定理\ref{thm:moduli-klein-limits}を使う。
+最初の四つは相異なる全体成分である。四交換子閉包の一般点を通る全体成分は
+$Z_\infty$ 一つなので最初の四つには含まれない。
+\end{proof}

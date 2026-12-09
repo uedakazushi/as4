@@ -1,0 +1,5 @@
+from pathlib import Path
+import json,hashlib
+slug='scalar_quarter_two_point_balanced_nondeg_form_II_simultaneous_surface_generic_AS';d=json.loads(Path('work/2722_actual_two_parameter_surface.json').read_text());assert d['status']=='ACTUAL_TWO_PARAMETER_ORIGINAL15PF_AND_P_IDENTITY_PASS_NOT_AS_YET'
+for key,value in {'uniform_kernel_dependency':'certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json','proved_axis_family_input':'research_inputs/scalar_quarter_two_point_balanced_nondeg_form_II_y_generic_extra_AS_family.json','proved_uniform_AS_input':'research_inputs/scalar_quarter_two_point_balanced_nondeg_form_II_y_four_cycle_uniform_AS.json'}.items():d[key]=value;d[key+'_sha256']=hashlib.sha256(Path(value).read_bytes()).hexdigest()
+d['scope']='Explicit rational two-parameter original cyclic family at Q=b²+bc+x a²+(x²-r²)ac/4; all declared P-unit candidates, geometric-generic Koszul AS4 by the written finite-flat-dual/bar argument from (0,-1). Whole x0 axis is the proved B_r. No all-closed AS or full simultaneous candidate coverage.';Path('research_inputs/'+slug+'.json').write_text(json.dumps(d,indent=2)+'\n')

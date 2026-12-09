@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,finite base with exactly two support points,including all plane restrictions.",
+  "conclusion": "Exactly O2(P,Q),PQ!=1 modulo exchange;O1(h),h!=0;O0,and conjugates,with full ordinary isomorphism criteria and graded automorphisms as in the Ore theorem.",
+  "new_exclusion": "All-plane-four residual is empty. Its two-syzygy contraction fixes the commutator;binary-quartic normalization covers three source families;rank six and SS rank four force the quadric restriction to the support line to vanish.",
+  "exact_checks": [
+    "Binary-quartic shear,diagonal and exchange actions.",
+    "Three complete polynomial kernels,including both exceptional minors of the parameter family.",
+    "Nine explicit Pfaffian identities force all three restricted-quadric coefficients zero."
+  ],
+  "limitations": [
+    "The orbit coverage uses the written algebraically closed binary-quartic argument.",
+    "Independent audit and novelty search remain pending.",
+    "One-support,c0,and other global strata remain incomplete."
+  ]
+}

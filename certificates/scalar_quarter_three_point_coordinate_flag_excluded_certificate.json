@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i c1 finite three-point base, with U intersect aV equal to <a^2,ab> after placing its support at b,c,d in a=0.",
+  "conclusion": "This coordinate-flag stratum is empty.",
+  "normal_forms": "U=(a^2,ab,bc+beta*ad,bd+gamma*ac+delta*ad,cd); beta*gamma!=0 gives beta=gamma=1 and delta arbitrary; four boundary representatives cover beta*gamma=0.",
+  "identity_count": 38,
+  "all_parameter_kernel": "Five-dimensional kernel for every delta, verified by constant constraint minor -2-2i and kernel minor128i; all H vanish.",
+  "boundary_obstructions": "Two seven-dimensional kernels have H_j^2 in the Pfaffian ideal. Both ten-dimensional kernels force a free two-generator quotient modulo one square, violating degree13 growth.",
+  "limitations": [
+    "The other five plane-intersection flags and finite supports of size2 or1 remain open, as do c0 and other global strata.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

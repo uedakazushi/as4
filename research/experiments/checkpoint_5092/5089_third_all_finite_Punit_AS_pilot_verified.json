@@ -1,0 +1,64 @@
+{
+  "status": "PASS_THIRD_ALL_FINITE_NONZERO_PUNIT_KOSZUL_AS_BRANCHES",
+  "exact_raw_compact_P_independent_eta": true,
+  "complete_Punit_and_Pzero_boundary_graphs": {
+    "u^2-6*u+1": {
+      "critical_r_graph": "(-1/2)*x + 3/2",
+      "complement_r_all_Y_Punit": true,
+      "critical_r_all_Y_Pzero": true
+    },
+    "u^2+6*u+1": {
+      "critical_r_graph": "1/2*x + 3/2",
+      "complement_r_all_Y_Punit": true,
+      "critical_r_all_Y_Pzero": false,
+      "critical_Punit_Y_plus": "5*x + 1",
+      "critical_Pzero_Y_minus": "(-5)*x + (-1)"
+    },
+    "u^2-34*u+1": {
+      "critical_r_graph": "(-1/12)*x + 17/12",
+      "complement_r_all_Y_Punit": true,
+      "critical_r_all_Y_Pzero": true
+    },
+    "u^2+34*u+1": {
+      "critical_r_graph": "1/12*x + 17/12",
+      "complement_r_all_Y_Punit": true,
+      "critical_r_all_Y_Pzero": false,
+      "critical_Punit_Y_plus": "(-29/6)*x + (-1/6)",
+      "critical_Pzero_Y_minus": "29/6*x + 1/6"
+    },
+    "u^4-120*u^3+270*u^2-120*u+1": {
+      "critical_r_graph": "3/224*x^3 + (-355/224)*x^2 + 213/224*x + 45/32",
+      "complement_r_all_Y_Punit": true,
+      "critical_Punit_Y_plus": "3/16*x^3 + (-2469/112)*x^2 + 1875/112*x + (-19/112)",
+      "critical_Pzero_Y_minus": "(-3/16)*x^3 + 2469/112*x^2 + (-1875/112)*x + 19/112"
+    }
+  },
+  "Punit_graph_count": 8,
+  "core_rank_conditions": 47,
+  "omitted_cycle_only_pair_distinctions": [
+    "distinct_points_2_3",
+    "distinct_points_2_4",
+    "distinct_points_2_5",
+    "distinct_points_3_4",
+    "distinct_points_3_5",
+    "distinct_points_4_5"
+  ],
+  "all_reference_ideal_inverse_sigma_annihilator_pairs_covered_by_remaining9": true,
+  "all11_colon_dimension_vectors_match_without_cycle_point_distinctness": true,
+  "full_graph_conjugate_degrees": {
+    "quadratic_0_complement": 16,
+    "quadratic_1_complement": 16,
+    "quadratic_1_critical_Yplus": 8,
+    "quadratic_2_complement": 16,
+    "quadratic_3_complement": 16,
+    "quadratic_3_critical_Yplus": 8,
+    "quartic_complement": 16,
+    "quartic_critical_Yplus": 8
+  },
+  "positive_unit_rank_Bezout_witnesses": 376,
+  "compressed_minor_count": 0,
+  "finite_free_monic_algebras_allowed_without_radical_unit_assumption": true,
+  "all_closed_nonzero_u_Punit_members_Koszul_AS_uses_parent_D13_and_written47_core_lemma": true,
+  "Pzero_member_AS_classification_u0_infinity_full_third_isomorphism_candidate_exhaustion_full_AS4": false,
+  "seconds": 17.479249828999855
+}

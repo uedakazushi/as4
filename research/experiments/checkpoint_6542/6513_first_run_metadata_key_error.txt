@@ -1,0 +1,25 @@
+FRESH_CONDITIONAL_STAGE_PASS work/5894_double_surface_global_33Pf_export.py 5.431989164004335
+FRESH_CONDITIONAL_STAGE_PASS work/5906_conditional_six_laurent_model.py 10.35714503901545
+FRESH_CONDITIONAL_STAGE_PASS work/5907_six_free_marker_tests.py 16.472214339999482
+FRESH_CONDITIONAL_STAGE_PASS work/5935_six_marker_rank_one_pencil.py 18.369744549010647
+FRESH_CONDITIONAL_STAGE_PASS work/5936_five_after_quadric_K_model.py 20.975466773990775
+FRESH_CONDITIONAL_STAGE_PASS work/5940_export_five_membership.py 22.3515253259975
+FRESH_CONDITIONAL_STAGE_PASS work/5943_five_marker_pencil_geometry.py 22.60434119301499
+FRESH_CONDITIONAL_STAGE_PASS work/5944_marker_pencil_rank_drop_factors.py 22.676761939015705
+FRESH_CONDITIONAL_STAGE_PASS work/5945_verify_marker_endpoint_lines.py 25.4459091250028
+FRESH_CONDITIONAL_STAGE_PASS work/5948_verify_simple_plane_matches_six_kernel.py 25.915594099991722
+PASS_FRESH_ORIGINAL_N_C_CONDITIONAL_SIX_SPACE_FULL_MARKER_EXCLUSION_CHAR0 26.187281471997267
+FRESH_GENERAL_MARKER_STAGE compile_checker 28.36446980497567
+FRESH_GENERAL_MARKER_STAGE 6501_general_five_marker_degree4_probe.py 30.653255663986783
+FRESH_GENERAL_MARKER_STAGE 6503_general_five_two_marker_integer_rows 30.762139307975303
+FRESH_GENERAL_MARKER_STAGE 6503_general_five_two_marker_integer_rows_negative_actual_mutation 30.823871223983588
+FRESH_GENERAL_MARKER_STAGE 6503_general_five_two_marker_integer_rows_negative_reject 30.882333082990954
+FRESH_GENERAL_MARKER_STAGE 6507_general_five_marker_k2_regular_frame.py 33.290289358992595
+FRESH_GENERAL_MARKER_STAGE 6509_general_five_two_marker_integer_rows 33.42549759399844
+FRESH_GENERAL_MARKER_STAGE 6509_general_five_two_marker_integer_rows_negative_actual_mutation 33.48764001898235
+FRESH_GENERAL_MARKER_STAGE 6509_general_five_two_marker_integer_rows_negative_reject 33.54968538598041
+Traceback (most recent call last):
+  File "/workspace/as4/work/6513_fresh_bivariate_five_marker_binding.py", line 44, in <module>
+    d=json.load(open(work/name));normalizers[name]={'D':d.get('D',d.get('common_D')),'parameter_contents':d.get('parameter_contents',d.get('removed_parameter_contents'))}
+                                                        ^^^^^^
+KeyError: 'D'

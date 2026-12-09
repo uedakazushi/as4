@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('work/7395_reconstruct_all_degree3_kernel_columns.py').read_text().replace("D=json.load(open('work/7394_projected270_degree3_ten_point_full.json'));R=json.load(open('work/7394_projected270_degree3_ten_point_restriction.json'));assert D['complete_modular_kernel']==R['complete_modular_kernel'];", "D=json.load(open('work/7402_projected270_degree3_twelve_point_kernel.json'));").replace('work/7395_all_degree3_QQ_candidates.json','work/7404_twelve_point_degree3_QQ_candidates.json').replace('direct_and_cached_kernel_equal=True','preceding_ten_point_direct_and_cached_kernel_equal=True')
+Path('work/7404_reconstruct_all_twelve_point_columns.py').write_text(s)

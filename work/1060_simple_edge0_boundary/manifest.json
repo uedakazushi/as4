@@ -1,0 +1,47 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 2,
+  "completed": 2,
+  "reports": [
+    {
+      "model": "simple3_flag_edge_eps0",
+      "case": "minus_v5_0",
+      "source": "/workspace/as4/work/1060_simple_edge0_boundary/simple3_flag_edge_eps0_minus_v5_0.sing",
+      "substitutions": {
+        "0": "1",
+        "1": "1",
+        "2": "0",
+        "3": "0",
+        "4": "0",
+        "12": "0",
+        "9": "-v5",
+        "11": "2*v13 + 1",
+        "5": "0"
+      },
+      "script_sha256": "aaec83c1c54b7bd80b78ae2456607b2023b6e119acfc899714204b8bfad3a6cd",
+      "status": "PROPER",
+      "seconds": 0.02,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_flag_edge_eps0",
+      "case": "minus_v5_1",
+      "source": "/workspace/as4/work/1060_simple_edge0_boundary/simple3_flag_edge_eps0_minus_v5_1.sing",
+      "substitutions": {
+        "0": "1",
+        "1": "1",
+        "2": "0",
+        "3": "0",
+        "4": "0",
+        "12": "0",
+        "9": "-v5",
+        "11": "2*v13 + 1",
+        "5": "1"
+      },
+      "script_sha256": "345c4b769fffe51d7535125ad43e82eb9ce3718d82ecd957cb59f0d845c314c8",
+      "status": "PROPER",
+      "seconds": 0.02,
+      "returncode": 0
+    }
+  ]
+}

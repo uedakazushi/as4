@@ -1,0 +1,67 @@
+{
+  "status": "EXACT_EXCEPTION_FACTOR_AND_INFINITY_AUDIT_ONLY",
+  "factors": [
+    {
+      "factor": "tau - 4",
+      "multiplicity": 1,
+      "u_degree": 0
+    },
+    {
+      "factor": "k*u + u - 1",
+      "multiplicity": 1,
+      "u_degree": 1
+    },
+    {
+      "factor": "k^3*u - k^2*tau*u + 3*k^2*u - k^2 - k*tau*u + 3*k*tau - k*u - 3*u + 1",
+      "multiplicity": 1,
+      "u_degree": 1
+    },
+    {
+      "factor": "k + 1",
+      "multiplicity": 2,
+      "u_degree": 0
+    },
+    {
+      "factor": "k^2*tau*u - 8*k^2*u + k*tau*u - 4*k*u + 8*k - 2",
+      "multiplicity": 2,
+      "u_degree": 1
+    },
+    {
+      "factor": "k - 1",
+      "multiplicity": 4,
+      "u_degree": 0
+    },
+    {
+      "factor": "k^4 - k^3*tau + 2*k^3 - 6*k^2 - k*tau + 2*k + 1",
+      "multiplicity": 4,
+      "u_degree": 0
+    },
+    {
+      "factor": "tau",
+      "multiplicity": 6,
+      "u_degree": 0
+    },
+    {
+      "factor": "k",
+      "multiplicity": 7,
+      "u_degree": 0
+    }
+  ],
+  "generic_kernel_m0_m1_zero": true,
+  "u_infinity_rank": 6,
+  "infinity_m0_forced_zero": true,
+  "infinity_m1_forced_zero": true,
+  "infinity_rref_pivots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "infinity_free": [
+    6,
+    7
+  ],
+  "seconds": 0.13149105101183522
+}

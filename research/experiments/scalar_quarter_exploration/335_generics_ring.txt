@@ -1,0 +1,42 @@
+MODEL N3_sf_bc
+KERNEL 4
+FREE_MINOR 2*(t*w - u*v)**2*(2*t*v - t*w*y - u*v*y + 2*u*w*x)**3
+NORMALIZED_DENOM 2*(t*w - u*v)*(2*t*v - t*w*y - u*v*y + 2*u*w*x)
+PRIMITIVE_KMINOR 1
+UNIT_PIVOTS 45 REMAINDER 6
+M_MINOR -4*I*(t*w - u*v)**2*(2*t*v - t*w*y - u*v*y + 2*u*w*x)
+Traceback (most recent call last):
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 411, in from_expr
+    poly = self._rebuild_expr(expr, mapping)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 405, in _rebuild_expr
+    return _rebuild(sympify(expr))
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 393, in _rebuild
+    return reduce(add, list(map(_rebuild, expr.args)))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 395, in _rebuild
+    return reduce(mul, list(map(_rebuild, expr.args)))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 403, in _rebuild
+    return self.ground_new(domain.convert(expr))
+                           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 456, in convert
+    return self.from_sympy(element)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/gaussiandomains.py", line 272, in from_sympy
+    raise CoercionFailed("{} is not Gaussian".format(a))
+sympy.polys.polyerrors.CoercionFailed: 1/(t*w - u*v) is not Gaussian
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/cy0_335_generics.py", line 28, in <module>
+    ddom=s.QQ_I.poly_ring(*(pars+list(co)));CC=[[ddom.from_sympy(v)for v in row]for row in C.tolist()]
+                                                 ^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/polynomialring.py", line 91, in from_sympy
+    return self.ring.from_expr(a)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 413, in from_expr
+    raise ValueError("expected an expression convertible to a polynomial in %s, got %s" % (self, expr))
+ValueError: expected an expression convertible to a polynomial in Polynomial ring in t, u, v, w, x, y, z0, z1, z2, z3 over QQ_I with lex order, got -2*v**2*z3/(t*w - u*v) + 2*v*w*y*z3/(t*w - u*v) - 2*w**2*x*z3/(t*w - u*v)

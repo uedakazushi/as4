@@ -1,0 +1,238 @@
+{
+  "status": "PASS",
+  "scope": "Every original regular candidate with degree-two common maximal-minor factor has one of four nonsquare pencil types; one type is provedKoszul.",
+  "pencil_reduction": [
+    "diag(u,v)",
+    "[[u,v],[0,u]]",
+    "uI"
+  ],
+  "scalar_pencil_exclusion": "uI forcesF0..F3 into a fixed line, henceT rank<=3.",
+  "square_form_exclusion": "A decomposable relationuQ orvQ withQ square forces an actual column fourth-power evaluation and an exponential quotient.",
+  "models": [
+    {
+      "name": "S_meet",
+      "forms": [
+        "s*u*(s + t)",
+        "s*t*v"
+      ],
+      "maximal_minors": [
+        "u*v",
+        "0",
+        "0"
+      ],
+      "common_factor": "u*v",
+      "cubic_minor_columns": [
+        0,
+        1,
+        5,
+        11
+      ],
+      "cubic_surjectivity_determinant": "1/256",
+      "original_full_rank_witness": {
+        "eta": null,
+        "quartic_coefficients": [
+          "-4",
+          "0",
+          "0",
+          "0",
+          "1",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "9",
+          "16",
+          "25",
+          "36",
+          "49"
+        ],
+        "T_rank": 4,
+        "column_rank": 3
+      }
+    },
+    {
+      "name": "S_eta",
+      "forms": [
+        "u*(eta*s*t + s**2 + t**2)",
+        "s*t*v"
+      ],
+      "maximal_minors": [
+        "u*v",
+        "0",
+        "-u*v"
+      ],
+      "common_factor": "u*v",
+      "cubic_minor_columns": [
+        0,
+        1,
+        3,
+        11
+      ],
+      "cubic_surjectivity_determinant": "(eta - 2)**2*(eta + 2)**2/128",
+      "original_full_rank_witness": {
+        "eta": 1,
+        "quartic_coefficients": [
+          "-13",
+          "-16",
+          "-25",
+          "-36",
+          "1",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "9",
+          "16",
+          "25",
+          "36",
+          "49"
+        ],
+        "T_rank": 4,
+        "column_rank": 3
+      }
+    },
+    {
+      "name": "J_sec",
+      "forms": [
+        "u*(s**2 - t**2) + v*(s**2 + t**2)",
+        "u*(s**2 + t**2)"
+      ],
+      "maximal_minors": [
+        "0",
+        "2*u**2",
+        "0"
+      ],
+      "common_factor": "2*u**2",
+      "cubic_minor_columns": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "cubic_surjectivity_determinant": "2",
+      "original_full_rank_witness": {
+        "eta": null,
+        "quartic_coefficients": [
+          "0",
+          "0",
+          "0",
+          "-36",
+          "23",
+          "1",
+          "4",
+          "9",
+          "16",
+          "25",
+          "0",
+          "0",
+          "0",
+          "36",
+          "49"
+        ],
+        "T_rank": 4,
+        "column_rank": 3
+      }
+    },
+    {
+      "name": "J_tan",
+      "forms": [
+        "s**2*u + s*t*v",
+        "s*t*u"
+      ],
+      "maximal_minors": [
+        "u**2",
+        "0",
+        "0"
+      ],
+      "common_factor": "u**2",
+      "cubic_minor_columns": [
+        0,
+        1,
+        4,
+        8
+      ],
+      "cubic_surjectivity_determinant": "1/128",
+      "original_full_rank_witness": {
+        "eta": null,
+        "quartic_coefficients": [
+          "0",
+          "0",
+          "0",
+          "-4",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "4",
+          "9",
+          "16",
+          "25",
+          "36",
+          "49"
+        ],
+        "T_rank": 4,
+        "column_rank": 3
+      },
+      "PBW_rules": {
+        "xy": {
+          "wz": "1"
+        },
+        "xz": {
+          "zx": "-1"
+        },
+        "xw": {
+          "wx": "1"
+        },
+        "yx": {
+          "wz": "-1"
+        },
+        "yz": {
+          "zy": "1"
+        },
+        "yw": {
+          "zy": "-2",
+          "wy": "-1"
+        },
+        "zz": {},
+        "zw": {
+          "wz": "-1"
+        }
+      },
+      "overlaps": [
+        "xyx",
+        "xyz",
+        "xyw",
+        "xzz",
+        "xzw",
+        "yxy",
+        "yxz",
+        "yxw",
+        "yzz",
+        "yzw",
+        "zzz",
+        "zzw"
+      ],
+      "normal_word_counts": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24
+      ],
+      "Koszul": true
+    }
+  ],
+  "all_isomorphisms": "Four types are disjoint; S_eta identifieseta with-eta and no other values.",
+  "full_automorphisms": "Exactly the4x4 matricesR^T tensorH^T described in the theorem, including the free row torus or shear.",
+  "limitations": [
+    "OnlyJ_tan Koszulity is proved here.",
+    "Full-rank original witnesses are not claimed regular from finite checks.",
+    "Original fiber regularity/orbits, remaining pencil Koszulity and global classification remain.",
+    "Independent audit and novelty search pending."
+  ]
+}

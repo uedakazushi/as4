@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6926_bind_divisor_inverse_reconstruction.py", line 3, in <module>
+    r=json.load(open('work/6924_all_original_bytes_inverse_reconstruction.json'));old=json.load(open('work/6915_exact_row_projection_byte_audit.json'));finite=json.load(open('work/6922_actual_unknown_divisor_independent.json'));assert r['original_raw_sha256']==old['output_uncompressed_sha256']and r['original_raw_bytes']==old['output_uncompressed_bytes'];assert r['reconstructed_original_entry_records']==old['retained_actual_entry_records_all_bytes_compared'];assert r['all_inverse_coordinate_ZZ_checks']==197640
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

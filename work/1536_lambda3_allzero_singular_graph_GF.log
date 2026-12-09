@@ -1,0 +1,30 @@
+ALLZERO_SINGULAR_GRAPH GF 0 SECONDS 27.910456911995425          3.59 | 3.59
+ 12      68      68   83812 x 104470      0.52%        2 new      66 zero         3.11 | 3.11
+ 13      13      13  131244 x 157981      0.34%        0 new      13 zero         2.94 | 2.94
+------------------------------------------------------------------------------------------------------
+reduce final basis    33674 x 48863       0.97%      504 new       0 zero         0.68 | 0.68
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)       27.32 sec
+overall(cpu)           27.31 sec
+select                  0.58 sec   2.1%
+symbolic prep.          9.40 sec  34.4%
+update                  0.13 sec   0.5%
+convert                 0.55 sec   2.0%
+linear algebra         16.57 sec  60.7%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   504
+#terms in basis             1667652
+#pairs reduced                 4341
+#GM criterion                325737
+#redundant elements             309
+#rows reduced                  9196
+#zero reductions               3547
+max. matrix data             131244 x 157981 (0.337%)
+max. symbolic hash table size  2^18
+max. basis hash table size     2^17
+-----------------------------------------

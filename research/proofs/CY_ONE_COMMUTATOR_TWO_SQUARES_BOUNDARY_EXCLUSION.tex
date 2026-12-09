@@ -1,0 +1,52 @@
+\clearpage
+\section{二平方追加Segre型の残る境界曲線の五次排除}
+\label{sec:cy-one-commutator-two-squares-boundary-exclusion}
+\begin{theorem}\label{thm:cy-two-squares-boundary-excluded}
+命題\ref{prop:cy-two-squares-cross-boundary-candidates}の候補曲線上では、
+全ての$m$に対し$\dim A_5\ge57$である。
+従って、この曲線にはHilbert級数$(1-t)^{-4}$の代数は存在しない。
+同命題の先行排除と合わせ、$z\ne0$, $st=0$の交差境界は全て除外される。
+\end{theorem}
+
+\begin{proof}
+同命題の固定した六本の関係基底を$R(m)$とする。
+その係数は$\mathbb Q[m]$の多項式であり、基底の固定小行列式は$-1/8$である。
+まず$m$を不定元とし、$\mathbb Q(m)$上で逐次商を厳密計算する。
+得られる次元と各段階の行列は次のとおりである。
+\[
+\begin{array}{c|c|c|c}
+ n&\text{逐次関係行列の形}&\text{階数}&\dim A_n\\\hline
+ 2&6\times16&6&10\\
+ 3&24\times40&20&20\\
+ 4&60\times80&45&35\\
+ 5&120\times140&83&57
+\end{array}
+\]
+この逐次計算の正確性を説明する。
+$A_{n-1}\otimes V$を使うと、最初の$n-1$文字中に入る関係は既に商に取られている。
+残る関係は$A_{n-2}\otimes R$の像であり、これを全て行にする。
+従って各段階で$6\dim A_{n-2}$行、$4\dim A_{n-1}$列となり、その商は正確に$A_n$である。
+計算は有理関数体上の厳密行簡約であり、有限個の$m$の標本を用いてはいない。
+
+次に、全ての$uR(m)v$, $|u|+|v|=3$を行に並べた次数5の全関係行列を$M_5(m)$とする。
+これは$1536\times1024$の多項式行列である。
+上の逐次計算により、$\mathbb Q(m)$上の階数は
+\[
+ \operatorname{rank}M_5=4^5-57=967
+\]
+となる。
+従って全ての968次小行列式は$\mathbb Q(m)$で零であり、もともと多項式なので
+$\mathbb Q[m]$上で恒等的に零である。
+任意の標数零の体への任意の特殊化で$\operatorname{rank}M_5(m)\le967$となるため、
+\[
+ \dim A_5(m)\ge1024-967=57
+\]
+が全点で成立する。
+逐次行簡約で現れた分母の零点も、この多項式行列による議論に含まれる。
+要求される係数$[t^5](1-t)^{-4}=56$に反し、全曲線が排除される。
+\end{proof}
+
+検証器\texttt{verify\_cy\_one\_commutator\_two\_squares\_boundary\_exclusion.py}は、
+$\mathbb Q(m)$上の全逐次階数と自由列を保存する。
+この候補は一般点で四次までは必要なHilbert次元と一致するので、五次までの検査が実際に必要だった。
+開集合の二チャートの正則域は定理\ref{thm:cy-two-squares-finite-regular}、\ref{thm:cy-two-squares-infinity-regular}に従う。

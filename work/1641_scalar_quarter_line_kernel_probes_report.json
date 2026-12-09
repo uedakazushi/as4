@@ -1,0 +1,110 @@
+{
+  "scope": "Fiveproposedlineprojectionnormalforms;coverageandregularitynotyetproved.",
+  "models": [
+    {
+      "model": "binary_ranktwo",
+      "quadrics": [
+        "a**2",
+        "b**2",
+        "a*c",
+        "a*d",
+        "b*c",
+        "b*d"
+      ],
+      "affine_chart_lengths": [
+        0,
+        0,
+        "positive-dimensional",
+        "positive-dimensional"
+      ],
+      "full_cyclic_constraint_rank": 49,
+      "full_kernel_dimension": 17,
+      "SS_Pfaffian": "-v0*v14*v8 + v0*v15*v7 - v0*v16*v6 + v1*v11*v8 - v1*v12*v7 + v1*v16*v5 - v10*v2*v8 + v10*v3*v7 - v11*v3*v6 + v12*v2*v6 + v14*v3*v5 - v15*v2*v5",
+      "bordered_Pfaffian_count": 15
+    },
+    {
+      "model": "binary_rankone_zero",
+      "quadrics": [
+        "a*b",
+        "b**2",
+        "a*c",
+        "a*d",
+        "b*c",
+        "b*d"
+      ],
+      "affine_chart_lengths": [
+        1,
+        0,
+        "positive-dimensional",
+        "positive-dimensional"
+      ],
+      "full_cyclic_constraint_rank": 46,
+      "full_kernel_dimension": 20,
+      "SS_Pfaffian": "v0*v13*v19 - v0*v14*v18 + v0*v15*v17 + v1*v10*v18 - v1*v11*v17 - v1*v19*v9 + v10*v13*v4 - v10*v15*v2 - v11*v13*v3 + v11*v14*v2 - v14*v4*v9 + v15*v3*v9 + v17*v4*v8 - v18*v3*v8 + v19*v2*v8",
+      "bordered_Pfaffian_count": 15
+    },
+    {
+      "model": "binary_rankone_nonzero",
+      "quadrics": [
+        "a*b",
+        "b**2",
+        "a*c",
+        "a*d",
+        "b*d",
+        "-a**2 + b*c"
+      ],
+      "affine_chart_lengths": [
+        0,
+        0,
+        "positive-dimensional",
+        "positive-dimensional"
+      ],
+      "full_cyclic_constraint_rank": 49,
+      "full_kernel_dimension": 17,
+      "SS_Pfaffian": "-(2*v0*v12*v16 + 2*v0*v12*v6 + 2*v0*v13*v15 - 2*v1*v10*v16 - 2*v1*v10*v6 - 2*v1*v11*v15 - 2*v1*v14*v5 + 2*v10*v13*v4 - 2*v11*v12*v4 - 2*v12*v3*v5 + 2*v13*v2*v5 - v14*v4**2 + 2*v14*v4*v7 + v15*v3*v4 - 2*v15*v3*v7 + v16*v2*v4 - 2*v16*v2*v7 + v2*v4*v6 - 2*v2*v6*v7)/2",
+      "bordered_Pfaffian_count": 15
+    },
+    {
+      "model": "binary_full_mixed_rankone",
+      "quadrics": [
+        "a**2",
+        "a*b",
+        "b**2",
+        "a*c",
+        "a*d",
+        "b*c"
+      ],
+      "affine_chart_lengths": [
+        0,
+        0,
+        "positive-dimensional",
+        "positive-dimensional"
+      ],
+      "full_cyclic_constraint_rank": 46,
+      "full_kernel_dimension": 20,
+      "SS_Pfaffian": "v0*v13*v18 + v0*v14*v15 + v0*v15*v19 + v0*v16*v17 + v1*v10*v18 - v1*v11*v17 - v1*v14*v9 - v1*v19*v9 + v10*v15*v4 - v10*v16*v2 - v11*v13*v2 - v11*v15*v3 + v13*v4*v9 + v14*v2*v8 + v16*v3*v9 + v17*v4*v8 - v18*v3*v8 + v19*v2*v8",
+      "bordered_Pfaffian_count": 15
+    },
+    {
+      "model": "binary_full_mixed_ranktwo",
+      "quadrics": [
+        "a**2",
+        "a*b",
+        "b**2",
+        "a*c - b*d",
+        "a*d",
+        "b*c"
+      ],
+      "affine_chart_lengths": [
+        0,
+        0,
+        "positive-dimensional",
+        "positive-dimensional"
+      ],
+      "full_cyclic_constraint_rank": 48,
+      "full_kernel_dimension": 18,
+      "SS_Pfaffian": "(-2*v0*v13*v17 + 2*v0*v14*v15 - 2*v0*v16*v7 + v0*v17*v4 - 2*v0*v17*v5 - v0*v17*v9 - 2*v1*v10*v17 + 2*v1*v11*v7 - 2*v1*v14*v9 + 2*v10*v15*v4 - 2*v10*v16*v2 - 2*v11*v13*v2 - 2*v11*v15*v3 + v11*v2*v4 - 2*v11*v2*v5 - v11*v2*v9 + 2*v13*v4*v9 + 2*v14*v2*v8 + 2*v16*v3*v9 + 2*v17*v3*v8 - v4**2*v9 + 2*v4*v5*v9 - 2*v4*v7*v8 + v4*v9**2)/2",
+      "bordered_Pfaffian_count": 15
+    }
+  ]
+}

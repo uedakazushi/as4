@@ -1,0 +1,81 @@
+\subsection{二本の短い鎖の対称型と交換標識}
+\begin{proposition}\label{prop:moduli-jordan22-symmetric-limits}
+真の中山の固有値が $1$、Jordan 型が $(2,2)$ の対称先頭型のうち、
+分類稿 \texttt{thm:quadruple22-three-orbits} の $S_1,S_2$ の全通常像は、
+それぞれ十六次元の既認定成分 $D_{1,1},Z_{\rm BM,J}$ に含まれる。
+\end{proposition}
+\begin{proof}
+$S_1$ の不変量を $t\ne0$、$z^2=-t$ とする。通常関係の生成元を
+$a,u,b,c$ として二文字 $b,c$ の符号を反転する右 twist を施す。
+$X=a+zb,\ Y=a-zb,\ U=u+zc,\ V=u-zc$ とすれば、元の符号は
+二対 $(X,U),(Y,V)$ の交換 $\tau$ になる。$p=t-1/4$, $q=-t-1/4$ と置く。
+さらに関係の第二スロットに、$X,Y$ を固定する共通剪断
+$H(U)=U-qX$, $H(V)=V-qY$ を施すと、六関係は
+\[
+ [U,X]=(p-q)X^2,\quad [V,Y]=(p-q)Y^2,\qquad
+ [X,Y]=[X,V]=[U,Y]=[U,V]=0.
+\]
+この等式は \path{code/verify_moduli_jordan22_symmetric_limits.py} が
+四次トップの全列で検証する。次元は任意の $z\ne0$ で六であるため、
+元の通常環は同じ Jordan 平面のテンソル積を $\tau H$ で右 twist したものとなる。
+
+$d=p-q=2t$ とし、第一平面を $UX=(1+e)XU+dX^2$ に、第二平面も同じ式に
+変形する。$U'=U+dX/e$, $V'=V+dY/e$ で一般点は二つの量子平面になる。
+$U',V'$ を $1-eq/d$ 倍し $X,Y$ を固定する自己同型 $H_e$ は
+固定基底で $U\mapsto (1-eq/d)U-qX$, $V\mapsto(1-eq/d)V-qY$ となり、
+原点で $H$ を与える。交換 $\tau$ は全域で $H_e$ と可換する。
+一般点で $U',V'$ を同時に任意の倍率で動かすトーラスは $\tau H_e$ と可換するから、
+その右 twist は $0011$ を持つ。二元 Ore 拡大のテンソル積と
+自己同型 twist によって全ファイバーが AS 正則であり、固定六関係は
+$1+e$ と $1-eq/d$ が可逆な領域で階数六を保つ。従って任意の $S_1$
+の通常関係がこの閉包に入る。
+具体的に一般点の二面を $(X,Y),(U',V')$ とすると、交換 twist 後の
+各純関係は二平方差となる。四混合式は $v_i u_j=k_{ij}u_{1-j}v_{1-i}$ であり、
+同じ添字の二係数は $1/(1-eq/d)$、異なる添字の二係数は $(1+e)/(1-eq/d)$ である。
+従って式\eqref{eq:moduli-quantum-double}の $D_{1,1}$ に入る。
+
+\emph{第二行の二平面を同時に合流させる変形。}
+$S_2$ のパラメータを $t\ne0$ とし、今度は
+\[
+ A=1-e/4,\quad q=-1+et,\quad D=2etA,\quad H=e
+\]
+と置く。二面を $(a,b),(z,w)$ とし、次の二重斉次な六関係を取る。
+\[
+ ba=-ab,\quad wz=qzw,\quad za=Aaz,\quad wa=-Aaw,\quad
+ zb=Aq\,bz+Daw,\quad wb=-(A/q)bw+Haz .                          \tag{SC}
+\]
+これは三変数 $a,z,w$ の量子多項式環に $b$ を添加する Ore 拡大である。
+斜導分は $a,z,w$ をそれぞれ $0,-Daw/(Aq),qHaz/A$ に送り、
+自己同型はそれぞれ $-1,1/(Aq),-q/A$ 倍する。三つの量子関係に
+斜 Leibniz 則を適用するといずれも零になり、$Aq\ne0$ で全次数 AS 正則である。
+
+固定生成元に $z=a+eu,w=b+ec$ で戻す。
+六つの逆順語 $ba,ua,ub,ca,cb,cu$ への射影は、(SC) の六列を順に
+$ba,za,zb,wa,wb,wz$ の関係として取ると行列式が $\pm e^6$ である。
+この射影を恒等に正規化してから原点に特殊化すると
+\[
+\begin{gathered}
+ ab+ba=0,\quad [a,u]=a^2/4,\quad [c,b]=a^2+(t-1/4)b^2,\\
+ ac+ca=-ba/4,\qquad ub+bu=-(t-1/4)ba,\\
+ uc+cu=-(t^2-t/4-1/16)ba-(2t+1/4)bu+(t+1/4)ca .
+\end{gathered}
+\]
+分母 $e$ の消去は恒等式であり、検証器はこの六列が四次トップから復元した
+$S_2$ の通常関係空間を全 $t$ で張ることを確かめる。
+
+包含先は定理~\ref{thm:moduli-torus-0011-complete} の (BJ) で特定できる。
+低面と高面の純関係の行列を $Q=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$,
+$P=\left(\begin{smallmatrix}0&-q\\1&0\end{smallmatrix}\right)$ とする。
+混合四語を $az,aw,bz,bw$ 順に置き、逆順四語をこの四語へ書き換える行列を $T$ とする。
+面倍率の twist で $T$ を $T/A$ にした後、$l^2=-q$, $J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ として
+同定式 $M=T(Q\otimes P^{\mathsf T})(J\otimes J)/(Al)$,
+$L=(Q^{\mathsf T}J^{-1}\otimes PJ^{-1})/l$ から
+\[
+ M=\operatorname{diag}(l^{-1},l,l,l^{-1})
+       -\tfrac{Hq}{Al} e_{14}-\tfrac{D}{Al}e_{23},\qquad
+ L=\operatorname{diag}(l,-l^{-1},-l,l^{-1})
+\]
+を得る。$DH\ne0$, $l^2\ne1$ で二つの双曲倍率を使えば (BJ) の
+$a=l^{-1},s=-1$ に一致する。この (BM) 対の六関係の再構成と面倍率で
+(SC) に戻るので一般点は $Z_{\rm BM,J}$ に入り、全特殊値にも包含が従う。
+\end{proof}

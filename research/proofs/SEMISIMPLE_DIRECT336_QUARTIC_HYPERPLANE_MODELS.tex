@@ -1,0 +1,87 @@
+\section{三重負固有空間の補方向四次における全係数}
+\label{sec:direct336-quartic-hyperplane-models}
+
+\begin{proposition}\label{prop:direct336-quartic-hyperplane-models}
+$\nu|_U=-I_3,\nu(t)=t$の真の対象で、$U/W$の方向に四次成分が非零とする。
+$W=\langle x,y\rangle, U=W\oplus kz$とし、$q$を$WWtt$係数、$H$を$t$との交換行列とする。
+全対象は以下の五行の表示のいずれかにある。各行に共通する関係は
+\[
+ q=0,\quad t w=H(w)t\ (w\in W),\quad z^2=-\tau x^2,\quad
+ xz+\tau zx=-E,\quad t^2=-D_0-N .                                  \tag{QH1}
+\]
+表では$e=x^2,f=y^2,s=xy+yx, j=xy-yx$とし、$m\ne0$、$a,d,l\in k$は自由である。
+\[
+\begin{array}{c|c|c|c|c|c}
+ q&H&\tau&E&N&D_0\\\hline
+ e+f&hJ&1&ae+ms&m(yz+zy)&de+ls\\
+ e+f&hJ&-1&-mj&m(yz+zy)&de+ls\\
+ xy+yx&\operatorname{diag}(-h,h)&1&ae+mf&m(yz+zy)&de+lf\\
+ xy-yx&hI&1&ae+mf&m(yz-zy)&0\\
+ xy-pyx&\operatorname{diag}(ph,h)&-1&mf&m(-yz+pzy)&d xy
+\end{array}                                                         \tag{QH2}
+\]
+$J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$である。
+$\det H=-1$を課し、最後の行は$p^2=-1$である。各行の全係数が非退化な巡回四次テンソルと正しい六つの二次収縮を持つ。
+\end{proposition}
+
+\begin{proof}
+$[z^4]w=1$と規格化し、$z\mapsto z+v$で$[x_i zzz]w=0$とする。純$U$は巡回するのでこの$v$は一意である。
+偶行列を$W^2,(Wz,zW),z^2,t^2$に分ける。$t^2$列には最上部の$q$だけがある。
+$z^2$の主成分一を分離し、$q,t^2$の双曲対も分離すると、残余は階数一である。
+$(Wz,zW)$主ブロックは$\left(\begin{smallmatrix}K&Q_z^{\mathsf T}\\Q_z&K\end{smallmatrix}\right)$である。
+これが零なら$Q_z=0$なので$z^2$列は純平方$z^2$だけとなり、矛盾する。
+ゆえに$K=x\otimes x,Q_z=\tau x\otimes x$、$\tau=\pm1$と基底を選べる。
+この$kx$と$\tau$は内在的である。
+
+$T_{ij,k}=C_{ijk}=[x_i x_j x_k z]w,\ V_{ij,k}=C_{kij}$とする。上記の三対角成分を除いた階数一行列を外積で書くと
+\[
+ T=Ex^{\mathsf T}+qu^{\mathsf T},\quad V=\tau E x^{\mathsf T}+qv^{\mathsf T},\quad
+ F_0=x^2\otimes x^2+E\otimes E+q\otimes D+D\otimes q,                 \tag{QH3}
+\]
+ただし$F_0$は巡回する。$E$に$q$の倍数を加えて$u,v,D$を取り直せる。
+偶関係が$q,z^2+\tau x^2,xz+\tau zx+E,t^2+D+uz+zv$であることもこの式から従う。
+表の$D_0$は$D$の実関係$q$による剰余である。
+
+\paragraph{二文字形式の全候補}
+$\tau=1$なら前節の式(CH4)と同じく、交代でも対称でもない$q$に対して$C$が$x^3$の倍数となる。その場合$z^2+x^2$と$xz+zx+Ax^2$は二つの独立な対称二次関係である。
+対称二行二列行列のこの鉛筆には行列式零の非零元があるから実平方関係が生じる。
+$\tau=-1$なら$C_{ijk}+C_{kij}=q_{ij}r_k$となり、
+$2C_{ijk}=q_{ij}r_k-q_{ki}r_j+q_{jk}r_i$である。$r=0$なら$C=0$で、
+$xz-zx,z^2-x^2$が逆向き二語$(z-x)(z+x),(z+x)(z-x)$を関係にするため不可能である。
+$q_{ij}=\left(\begin{smallmatrix}A&B\\C'&D'\end{smallmatrix}\right)_{ij}$と書く。
+$C_{ijy}$が$q_{ij}$の倍数であるため、
+$r\otimes(B,D')-(C',D')\otimes r=\lambda q$となる。
+$D'\ne0$なら$yy$成分から$\lambda=0$であり、$r\ne0$より$(B,D')=(C',D')$、すなわち$q$は対称である。
+$D'=0$なら$BC'\ne0$である。成分比較で
+$-C'r_y=\lambda B,\ B r_y=\lambda C',\ (B-C')r_x=\lambda A$と得る。
+$\lambda=0$なら$r_y=0,B=C'$で対称となる。その他は$B^2+C'^2=0$であるから、
+$y$の剪断と倍率により$q=xy-pyx,p^2=-1$とできる。
+対称形は$kx$が$H$の固有線か否かに応じて$xy+yx$または$x^2+y^2$に、交代形は$xy-yx$に規格化する。
+これらの$H$は$Hq$の交代性から表の通りである。
+
+\paragraph{係数の閉値}
+$C$の成分を$xxx,xxy,xyx,xyy,yxx,yxy,yyx,yyy$の辞書順で並べる。(QH3)の最初の二式の全解は次の表である。
+\[
+\begin{array}{c|c|c}
+q&\tau&C\\\hline
+e+f& 1&(a,m,m,0,m,0,0,m)\\
+e+f&-1&(0,m,-m,0,m,0,0,m)\\
+xy+yx&1&(a,0,0,m,0,m,m,0)\\
+xy+yx&-1&(0,0,b,0,0,0,0,0)\\
+xy-yx&1&(a,0,b,m,0,-m,m,0)\\
+xy-pyx,\quad p^2=-1&-1&(0,0,0,-m,0,pm,m,0).
+\end{array}
+\]
+最後の巡回条件は$D$に線形である。第一・二行では$D$は対称で$\operatorname{tr}D=\tau m^2$、
+第三行では対角が自由で両非対角が$am/2$である。第五行で$b=0$なら$D=-am q/2$となり、
+第六行では$D\in k(yx-pxy)$である。いずれも表(QH2)の$D_0$を与える。
+これらの等式は付属検証器で全解として確認する。
+
+対称固有線の$\tau=-1$を考える。表の$C$では$u_y=v_y=0$である。
+$x$を消すと$z^2=0$で$y,t$だけの二関係$ty=hyt,t^2+d y^2=0$が残る。
+この商は$k[z]/(z^2)$と後者の二文字環の自由積であり、左右の文字を交代させると$yz,tz$の全語が独立になるため指数増大する。
+交代形で$m=0$でも同じ自由積が生じる。交代形の$m\ne0$では$y$に$x$の倍率を加えると$b$が$2m$倍の変化率で動くので$b=0$にできる。
+残る各行で$m=0$なら上の対称鉛筆または逆向き二関係の矛盾が起きる。
+これで五行を得る。逆に(QH3)から元の符号巡回テンソルを全行で構成でき、その階数は一次四、二次六、三次四である。
+一次の独立性は$z^4$と$WWtt$の可逆$q$からも直ちに従う。
+\end{proof}

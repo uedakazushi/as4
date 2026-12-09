@@ -1,0 +1,90 @@
+\subsection{通常射影で二つの非零平方係数が等しい場合の完全判定}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-both-balanced-equal-squares}
+命題\ref{prop:minus-zero-rank-five-four-both-balanced-two-squares-cover}の第二表示を取り、
+$\beta=\gamma\ne0$, $k\ne1$, $R(R^4-1)\ne0$ とする。
+$V=W$, $Z=\zeta U$, $\epsilon=\pm1$ は同命題の座標である。
+$T=(R^2+1)(V^2+1)$, $L_\pm=T\pm4RV$, $d_0=T-4R^2$, $n_0=T-4V^2$ と置く。
+通常射影の基底条件は
+\[
+ R(R^4-1)V(V^4-1)(R^2-V^2)n_0d_0 L_+L_-\ne0 .
+\]
+$U\ne0$ として次の三式を定める。
+\begin{align*}
+ F_x&=(V+1)U+(V-1)L_-,\\
+ F_y&=(V-1)U+(V+1)L_+,\\
+ F_z&=(R+V)(V+1)(RV+1)U-(R-V)(V-1)(RV-1)L_+ .
+\end{align*}
+どちらの符号でも、AS 正則性の必要十分条件は $F_xF_yF_z\ne0$。
+各基底の乗法群から除く点は $(RV)^2=1$ のときちょうど二つ、それ以外はちょうど三つである。
+従って各許容基底に正則点がある。正則点の次数付き同型は $\epsilon$ が等しく、
+$(R,V,U)$ が次の二変換の生成する同じ軌道に属するとき、かつそのときに限る。
+\[
+ (R,-V,L_+L_-/U),\qquad (1/R,1/V,-U/(R^2V^2)).
+\]
+自己同型群は次数倍率 $k_0^\times$、単冪元は恒等元のみで中央化群は全群である。
+行交換でこの形になる $\eta=k^2q$ の全候補にも同じ判定が適用できる。
+\end{theorem}
+\begin{proof}
+$k=n_0/d_0$, $k-1=4(R^2-V^2)/d_0$,
+$k+1=2(R^2-1)(V^2-1)/d_0$。前命題と $A/(2B)=V^2$ より上記の基底条件を得る。
+例えば $J'=-4(R^2-V^2)/(V^2+1)$,
+$J=4(R^2-V^2)L_+L_-/((V^2+1)d_0^2)$ である。
+符号の変更は補題\ref{lem:minus-zero-rank-five-four-both-opposite-time}で扱えるので、
+正則性について $\epsilon=1$ としてよい。
+
+\paragraph{四平面と全係数での階数}
+基底を $x,y,P,Q$ と書き、$z=P+Q$, $z'=-P+Q$,
+\[
+ w=\left(-\frac{(R-1)d_0}{4(R^2-V^2)},
+          -\frac{(R-1)T}{4(R^2-V^2)},1,0\right)
+\]
+とする。$E=\langle x,y\rangle$, $F=\langle P,Q\rangle$,
+$E'=\langle y,z'\rangle$, $F'=\langle z,w\rangle$ は全基底で二次元。
+$m=-d_0/L_+$ と置くと、$ED_1,FD_1$ を消すテンソルの純混合ブロックは
+\[
+ \begin{pmatrix}U+L_-&m(U+L_+)\\ V(U-L_-)&mV(U-L_+)\end{pmatrix},
+ \qquad
+ \begin{pmatrix}U-L_-&V(U+L_-)\\ m(U-L_+)&mV(U+L_+)\end{pmatrix}.
+\]
+行列式はそれぞれ $2mVU(L_--L_+)$ とその負で、いずれも単元である。
+関係空間の元の六列を用い、関数体でこれらの所属、
+$x^2=y^2=zz'=z'z=0$ と四つの包含
+$yE'\subset xD_1$, $z'F\subset yD_1$, $PF'\subset zD_1$, $wE\subset zD_1$
+に必要な増大行列の階数上界を確認する。
+六列の一定階数六と小行列式の恒等式で所属および上界は各閉点に移る。
+
+$F_xF_yF_z\ne0$ 上の下界には再現検証器に指定した三次・五次の小行列式を使う。
+各分母が基底と三因子の積を反転した環の単元であることを確認し、分子からも単元だけを除く。
+四点の左右積八組のうち六組と、$E',F'$ の右積では一つの小行列式が単元となる。
+残る二つの点の積ではそれぞれ二小行列式の $U$ に関する終結式が単元となる。
+$E$ の右積も同様である。$F$ の右積では二種類の行集合と二種類の列集合を使う。
+各行集合で二小行列式の最大公約数を取り、それで割った二式の終結式が単元であること、
+さらに二つの最大公約数どうしの終結式が単元であることを確認する。
+これで各閉点における八組の階数三と四平面の階数五が従い、
+定理\ref{thm:minus-zero-rank-five-complement-three-koszul}の filtration により AS 正則である。
+
+\paragraph{除外点}
+$F_x,F_y$ は定数項・先頭係数ともに単元である。
+$F_z$ は $(RV)^2=1$ では先頭係数と定数項の片方だけが消え、
+その他では乗法群上の一点を与える。$(F_x,F_y),(F_x,F_z),(F_y,F_z)$ の終結式は順に
+\[
+ 4V(R+1)^2(V^2+1),\quad -2V(R^2-1)^2(V^2-1)(V^2+1),\quad
+ -2V(R+1)^2(V^2+1)L_+
+\]
+で全て単元である。三式の各零集合は基底の開集合上の有理関数のグラフとなる。
+$F_x,F_y$ のグラフの一般点で $a=x,y$ とすると、
+左右の零積相手 $O_a,I_a$ と $(O_a\otimes I_a)\cap\mathcal R^\perp$ はいずれも二次元。
+従って二つの独立な連結により $\dim A_{3n}\ge2^n$。
+$F_z$ では $a=z$ として両空間が二次元で、交わりは階数二テンソルが張る直線である。
+$zz'=z'z=0$ を用いる両向きの連結から $\dim A_{6n}\ge2^n$ が従う。
+各グラフについて次数ごとの関係行列を特殊化すれば、全点に同じ下界が成立する。
+
+\paragraph{同型}
+補助根 $W$ の変更は $V\mapsto-V$, $Z\mapsto\zeta^2L_+L_-/Z$ である。
+列交換は $R\mapsto1/R$, $V\mapsto1/V$, $Z\mapsto Z/V^2$ であり、
+$t\mapsto-t/R$ と $\zeta$ の変換式を代入すると第二の座標変換を得て $\epsilon$ は保たれる。
+行交換は平方比 $\eta/q=1$ を $1/k^2\ne1$ へ移し、列交換はこの比を逆数にする。
+従って平方が等しい表示同士では、行交換を奇数回含む同型はない。
+逆に $\eta=k^2q$ は行交換で平方比一となる。
+命題\ref{prop:minus-zero-rank-five-four-both-balanced-torus}から同型と群の主張が従う。
+\end{proof}

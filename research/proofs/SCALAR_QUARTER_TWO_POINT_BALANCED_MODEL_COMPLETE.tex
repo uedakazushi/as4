@@ -1,0 +1,107 @@
+\section{非分裂二被約点の釣り合い模型の全分類}
+\label{sec:quarter-balanced-two-point}
+基礎体は標数零の代数閉体とし、$i^2=-1$ を固定する。
+この節ではスカラー中山 $+i$、零交換子層の射影
+\[
+ U_B=\langle ab,ad,bd-a^2,cd,d^2-ac,bc\rangle
+ \subset\operatorname{Sym}^2\langle a,b,c,d\rangle
+ \tag{QBAL1}
+\]
+の全 $\mathrm{GL}_4$ 軌道を扱う。共役により中山 $-i$ も同様である。
+\begin{theorem}
+(QBAL1)を持つ全正則対象は、次の $P_r$ に尽くされる：
+\[
+ \begin{gathered}
+ da=r ad,\qquad ba=r^{-1}ab,\\
+ bd=i db+(1-i)a^2,\qquad ca=i ac+(1-i)d^2,\\
+ cd=r dc,\qquad cb=-r^{-1}bc+2ad,
+ \qquad r\in k^*\setminus\{1,-1\}.
+ \end{gathered}\tag{QBAL2}
+\]
+全許容値でKoszul AS正則、大域次元四、Hilbert級数 $(1-t)^{-4}$ である。
+同符号の中山に対する通常同型の存在条件は
+\[
+ P_r\cong P_{r'}\quad\Longleftrightarrow\quad r'=r\ \text{または}\ r^{-1}.
+ \tag{QBAL3}
+\]
+全次数付き自己同型群は常に連結な $\mathbb G_m^2$ であり、
+生成元の順序 $(a,b,c,d)$ で
+$\operatorname{diag}(A,A^2/D,D^2/A,D)$、$A,D\ne0$ である。
+パラメータ商は $r+r^{-1}\in\mathbb A^1\setminus\{2,-2\}$。
+この射影は二被約基点を持つが、いずれの基点でも分裂しない。
+\end{theorem}
+\begin{proof}[候補の網羅性]
+四つのアフィン座標環で基点イデアルを計算すると、$P_b,P_c$ の二被約点となる。
+六対称関係と六交代方向の枠における、全巡回および独立な左巡回制約の
+有理係数核は十二次元である。その自由変数を $v_0,\ldots,v_{11}$ とする。
+階数六条件の全四百九十三個の原始四次式と対称Pfaffian $P$ の可逆化から、
+厳密な有理多項式計算で
+\[
+ v_0=v_2=v_3=v_5=v_6=v_7=v_9=v_{11}=0,
+ \quad 2v_4=v_8,\quad v_1^2+v_8^2+2v_1v_{10}=0
+ \tag{QBAL4}
+\]
+を得る。元の全式と各必要式の還元を全スカラー列で確認している。
+この円錐曲線上では $P=v_1v_8v_{10}$ なので三因子は全て非零。
+トップの非零倍を除いて
+\[
+ v_1=1,\quad v_8=t,\quad v_4=t/2,\quad
+ v_{10}=-(1+t^2)/2,\quad t\ne0,i,-i
+\]
+と書ける。$r=(t+i)/(t-i)$、逆変換 $t=i(r+1)/(r-1)$ により
+ちょうど $r\ne0,1,-1$ となる。
+元の十六行の関係行列は全係数で(QBAL2)と同じ空間を持つ。
+これには一定の左逆行列を使い、特殊値での階数低下を隠していない。
+\end{proof}
+\begin{proof}[全値の正則性]
+順序 $a<d<b<c$ の次数辞書式順序で(QBAL2)を向き付けると、
+六つの非整列二次語をすべて整列語へ書き換える。
+四つの重なり $bda,cba,cbd,cda$ は $k[r,r^{-1}]$ 上で恒等的に解消する。
+従って整列単項式 $a^j d^k b^\ell c^m$ が全次数の基底となり、
+二次PBW性からKoszul性と所要のHilbert級数が従う。
+双対の次元列は $1,4,6,4,1$、五次以上は零である。
+完全巡回核から得た四次トップについて、対称中間ブロックの行列式は
+$t^2(t^2+1)^2/4$、一次対三次の外側平坦化の一小行列式は
+$-i(t^2+1)^4/64$ である。
+全許容値でこれらは非零なので、中間および外側の積ペアリングは完全である。
+巡回性で反対側も完全となり、双対はFrobenius。
+Koszul双対によるAS正則性判定が適用でき、中山も指定した $+i$ となる。
+有限次数の標本一致に依存せず、domainやnoetherianを追加仮定していない。
+なお $r=\pm1$ は対称射影の階数が落ちて(QBAL1)を離れる値であり、
+それらの代数が別の交換子層で正則である可能性を排除する主張ではない。
+\end{proof}
+\begin{proof}[全同型と非分裂性]
+任意の同型は対称射影の正規化群に入り、二基点を置換する。
+そのため $S=\langle a,d\rangle$ は保存され、
+$U_B\cap\operatorname{Sym}^2S=\langle ad\rangle$ により $a,d$ の二直線も置換される。
+基点および両直線を個別に固定する場合、
+\[
+ a'=Aa,\quad d'=Dd,\quad b'=Bb+\ell a+md,\quad
+ c'=Cc+na+od
+\]
+と書ける。商 $\operatorname{Sym}^2V/U_B$ の基底は $a^2,b^2,c^2,d^2$、
+その中で $bd=a^2,ac=d^2$ である。
+$ab,cd,bd-a^2,ac-d^2$ を順に使うと
+$\ell=o=m=n=0$、$BD=A^2$、$AC=D^2$ を得る。
+基点と $a,d$ の一方の対だけを交換する二場合は、
+$ab$ の像に非零の $ABd^2$ または $ABa^2$ が残り、不可能。
+両方を交換する写像は $J:a\leftrightarrow d,b\leftrightarrow c$ と上記トーラスの積で、
+元の全六関係において $r\mapsto r^{-1}$ と作用する。
+この正規化群の全場合により(QBAL3)が必要十分となる。
+反転の固定値 $r=\pm1$ は許容域外なので、自己同型群に追加成分はない。
+通常同型の存在は次数付き同型の存在へ帰着する既述の結果を用いる。
+異符号のスカラー中山は共役で同一にならない。
+
+最後に $P_b$ に関する分裂なら、$T=\langle a,c,d\rangle$ に対して
+$h=b+\ell a+md+nc$ が $hT\subset U_B$ を満たす必要がある。
+$ha$ の商像は $\ell a^2+nd^2$ なので $\ell=n=0$。
+しかし $hd$ の商像は $a^2+md^2$ となり零にならない。
+$P_c$ でも $h=c+\ell a+md+nb$ に対し、
+$hd$ が $na^2+md^2$ を持ち、$ha$ が $d^2+\ell a^2$ を残す。
+従って両基点とも分裂せず、既証の分裂節点族とは同型でない。
+\end{proof}
+\noindent
+再現コードは \texttt{code/verify\_scalar\_quarter\_two\_point\_balanced\_model\_complete.py}。
+証明書は同名の \texttt{certificates/} 内JSONおよび元の有理係数計算スクリプトである。
+ここで完了したのは(QBAL1)の一射影軌道全体であり、他の非分裂二点射影、
+一点残余、非被約二重点、空基点および全体分類・独立監査は残る。

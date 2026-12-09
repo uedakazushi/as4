@@ -1,0 +1,173 @@
+\clearpage
+\section{有限一点支持の平面二次式束の全排除}
+\label{sec:scalar-quarter-one-point-plane-pencil-excluded}
+\begin{theorem}\label{thm:scalar-quarter-one-point-plane-pencil-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が正確に一点であるとする。
+その点を含む任意の平面の方程式 $a$ に対し
+\[
+ \dim(U\cap aV)\le2
+ \tag{Q1P1}
+\]
+である。従って平面制限が二次元の二次式束となる場合は全て空である。
+\end{theorem}
+\begin{proof}[一点支持の平面二次式束の全型]
+交差次元四なら平面内の二次曲線が基点となって有限性に反し、五なら $U\subset aV$ の次元に反する。
+以下では交差次元三と仮定する。
+平面上の二つの二次式は共通因子を持たず、完全交差の長さは四である。
+唯一の支持点を $b$ の座標点とする。
+この点での勾配階数は零または一である。二なら局所長が一となるためである。
+
+勾配がともに零なら、両二次式は $c,d$ のみの式となる。
+無共通因子の二元二次式束は二つの独立な平方を含み、
+これらが一致する接線型なら共通因子を持つので、
+\[
+ P_C=\langle c^2,d^2\rangle
+ \tag{Q1P2}
+\]
+に帰着する。
+勾配階数が一なら、一方を $bc$ に二次項を加えた形とし、他方は $c,d$ の二次式とする。
+$b$ への $c,d$ の加算で前者の $c^2,cd$ 項を除ける。
+前者の $d^2$ 係数が零なら局所長四と有限性は両立しない。
+従って前者を $bc+d^2$ とできる。
+後者を $\alpha c^2+\beta cd+\gamma d^2$ とし、$b=1$ で $c=-d^2$ を消去すると、
+局所長四から $\gamma=\beta=0,\alpha\ne0$ である。
+従ってもう一つの型は
+\[
+ P_T=\langle c^2,bc+d^2\rangle.
+ \tag{Q1P3}
+\]
+両型の局所環は $k[c,d]/(c^2,d^2)$ と $k[d]/(d^4)$ であり、これで全場合が尽くされた。
+\end{proof}
+
+\begin{proof}[全グラフと旗]
+$a^2\notin U$ なら、平面変数への $a$ の加算で
+\[
+ O_C(t,s)=\langle ab,ac,ad,c^2+ta^2,d^2+sa^2\rangle,\qquad
+ O_T(t,s)=\langle ab,ac,ad,c^2+ta^2,bc+d^2+sa^2\rangle
+ \tag{Q1P4}
+\]
+となる。$(t,s)=(0,0)$ は $a$ の座標点を追加するため除かれる。
+$C$ 型では $c,d$ の独立な倍率と交換により $(t,s)=(1,0),(1,1)$ へ帰着する。
+$T$ 型では $b\mapsto b+Zc$ が $(t,s)\mapsto(t,s-Zt)$ と作用する。
+従って $t\ne0$ は $(1,0)$、$t=0$ は $(0,1)$ とできる。
+
+$a^2\in U$ なら $U\cap aV=\langle a^2,aW\rangle$、$\dim W=2$ とする。
+$P_C$ は $b\mapsto Bb+Xc+Zd,c\mapsto Cc,d\mapsto Dd$ と $c,d$ の交換を許す。
+$W$ の消滅方向を $(r,s,t)$ とすると、双対作用は
+\[
+ (r,s,t)\mapsto\left(\frac rB-\frac{Xs}{BC}-\frac{Zt}{BD},\frac sC,\frac tD\right).
+ \tag{Q1P5}
+\]
+$s=t=0$、片方のみ非零、両方非零に分けて、
+$W=\langle c,d\rangle,\langle b,c\rangle,\langle b,c+d\rangle$ が全体を覆う。
+
+$P_T$ は
+\[
+ c\mapsto Cc,\quad d\mapsto Dd+Xc,\quad
+ b\mapsto(D^2/C)b-(2DX/C)d+Zc
+ \tag{Q1P6}
+\]
+を許す。$C=D=1$ とした双対作用では
+$s'=s,t'=t-Xs,r'=r-Zs+2X(t-Xs)$ である。
+$s\ne0$ は $X=t/s,Z=r/s$ で $(0,s,0)$、
+$s=0,t\ne0$ は $X=-r/(2t)$ で $(0,0,t)$、
+$s=t=0$ は $(r,0,0)$ となる。
+従って $W=\langle b,d\rangle,\langle b,c\rangle,\langle c,d\rangle$ が全体を覆う。
+\end{proof}
+
+\begin{proof}[六旗の全二係数]
+各旗の全グラフは次のとおりである。
+\[
+\begin{array}{c|l}
+ C_{cd}(u,v)&a^2,ac,ad,c^2+uab,d^2+vab\\
+ C_{bc}(u,v)&a^2,ab,ac,c^2+uad,d^2+vad\\
+ C_{b,c+d}(u,v)&a^2,ab,a(c+d),c^2+uad,d^2+vad\\
+ T_{cd}(u,v)&a^2,ac,ad,c^2+uab,bc+d^2+vab\\
+ T_{bc}(u,v)&a^2,ab,ac,c^2+uad,bc+d^2+vad\\
+ T_{bd}(u,v)&a^2,ab,ad,c^2+uac,bc+d^2+vac
+\end{array}\tag{Q1P7}
+\]
+右辺は張る空間を表す。
+$C_{bc},T_{bc}$ では $d\mapsto d-va/2$ により $v=0$ となる。
+$C_{b,c+d}$ では $c\mapsto c+ua/2,d\mapsto d-va/2$ により $u=v=0$ となる。
+$T_{cd}$ では $c\mapsto c-va$ により $v=0$ となる。
+$T_{bd}$ では $c\mapsto c-ua/2,b\mapsto b-va$ により $u=v=0$ となる。
+これらの関係基底変換の行列式は一である。
+残る $C_{bc},T_{cd},T_{bc}$ の $u$ は $a$ の倍率で $0,1$ にできる。
+$C_{cd}$ の $u,v$ は $c,d$ の倍率と交換で $(0,0),(1,0),(1,1)$ にできる。
+必要な非零平方根は代数閉体に存在する。
+これで前の四つの平方非包含模型と合わせ、全体は十五模型に帰着した。
+\end{proof}
+
+\begin{proof}[十五完全核と十一模型の排除]
+全十一方向の巡回制約 $M$ と核行列 $N$ の小行列式は次のとおりである。
+\[
+\begin{array}{c|r|l|l|l}
+ \text{模型}&\dim\ker M&\det N_*&\det M_*&\text{最初の障害}\\\hline
+ O_C(1,0)&7&1&(1+i)/2&H=0\\
+ O_C(1,1)&7&1&(-1+i)/2&H=0\\
+ O_T(1,0)&7&4&i/8&H=0\\
+ O_T(0,1)&7&1&-1/4&H=0\\
+ C_{cd}(0,0)&10&1&-2+2i&\text{三変数支持}\\
+ C_{cd}(1,0)&10&12&3/2&\text{後述}\\
+ C_{cd}(1,1)&10&36&-9i/4&\text{後述}\\
+ C_{bc}(0,0)&7&1&8+8i&H=0\\
+ C_{bc}(1,0)&7&12&-12+12i&H=0\\
+ C_{b,c+d}(0,0)&7&1&-8-8i&H=0\\
+ T_{cd}(0,0)&10&2&(1+i)/8&\text{後述}\\
+ T_{cd}(1,0)&10&16&1/8&\text{後述}\\
+ T_{bc}(0,0)&7&1&4&H=0\\
+ T_{bc}(1,0)&7&12&6i&H=0\\
+ T_{bd}(0,0)&7&2&1&H=0
+\end{array}\tag{Q1P8}
+\]
+全て $MN^{\mathsf T}=0$ を満たし、両小行列式は定数非零なので完全核である。
+十模型で必要な六つの非退化三次式 $H_j$ が恒等的に零となる。
+$C_{cd}(0,0)\subset\operatorname{Sym}^2\langle a,c,d\rangle$ は
+定理\ref{thm:scalar-quarter-full-variable-support}で排除される。
+\end{proof}
+
+\begin{proof}[残る四模型の五十四恒等式]
+残る四模型で位相補正済み核係数を $\xi_0,\ldots,\xi_9$ とする。
+全八次 Pfaffian のイデアルを $I$ とすると、非零生成式の個数は順に $53,53,78,112$ である。
+以下の添字は零始まりであり、$H=(H_0,\ldots,H_5)$ とする。
+表の一行は $(gH_j)^{e_j}\in I$ という六恒等式を表す。
+\[
+\begin{array}{c|l|l}
+ \text{模型}&g&(e_0,e_1,e_2,e_3,e_4,e_5)\\\hline
+ C_{cd}(1,0)&\xi_6&(2,3,2,1,1,2)\\
+ &\xi_8&(2,2,2,1,1,2)\\
+ C_{cd}(1,1)&\xi_5,\ \xi_6&(2,2,2,1,1,2)\quad\text{各々}\\
+ T_{cd}(0,0)&\xi_7&(2,3,2,2,2,3)\\
+ &\xi_8&(1,2,1,1,1,2)\\
+ &\xi_9&(1,2,2,1,1,2)\\
+ T_{cd}(1,0)&1&(2,4,3,2,2,2)
+\end{array}\tag{Q1P9}
+\]
+これらは有理係数多項式環上の明示的な所属式であり、成分分解の探索結果を前提にしない。
+必要な $H\ne0$ により、各行の $g$ は零となる。
+最後の模型は直ちに排除される。
+
+$C_{cd}(1,0)$ ではさらに
+\[
+ H_j\in I+(\xi_6,\xi_8,\xi_2)\qquad(0\le j<6)
+ \tag{Q1P10}
+\]
+という六恒等式を検証する。
+従って $\xi_6=\xi_8=0$ の下で $H\ne0$ なら $\xi_2\ne0$ である。
+この下で全実関係行列 $F$ の第五列は正確に $\xi_2a^2/2$ となる。
+
+$C_{cd}(1,1)$ では $\xi_5=\xi_6=0$ となり、全ての $H_j$ は $\xi_2+\xi_4$ で割れる。
+従って $\xi_2+\xi_4\ne0$ であり、$F$ の第五列は $(\xi_2+\xi_4)a^2/2$ である。
+$T_{cd}(0,0)$ では $\xi_7=\xi_8=\xi_9=0$ となり、全ての $H_j$ は $\xi_5$ で割れる。
+従って $\xi_5\ne0$ であり、$F$ の第四列は $2\xi_5a^2$ である。
+この三模型は実関係空間に $a^2$ を含み、補題\ref{lem:no-relation-path}の有限二次双対障害に反する。
+domain 性は仮定していない。
+所属式は合計 $18+12+18+6=54$ 本であり、全十五模型が排除された。
+係数共役で両符号を扱い、定理を得る。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_plane\_pencil\_excluded.py}。\par
+全旗と全グラフの変換、十五完全核、五十四所属恒等式、実平方関係を確認する。
+一点支持の平面制限三・四・五次元の場合、独立監査、新規性と全体分類は未完了である。

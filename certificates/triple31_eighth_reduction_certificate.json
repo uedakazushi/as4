@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "scope": "Semisimple diag(a,a,a,-a), a^4=-1",
+  "tensor_coefficients": 30,
+  "cyclic_equations": 256,
+  "flattening": "M=[-a^3 R,a^2 L; a^2 g^T,a^3 g^T], Mprime=-a^2 M^T",
+  "degenerate_chart": "f=Axxz+Bxzz+Cxyz+D xzy-a^2D yxz; D != 0",
+  "kernel_rank_eight_minor": "a**8*(a**2 + 1)",
+  "fifth_syzygy": "ztx",
+  "five_by_five_minor": "D**3",
+  "relation_basis_minor": "-D**2*a**2",
+  "conclusion": "Both cubic outer contractions have rank3; t is normal and theta g=-a^2g",
+  "limitations": "Regularity of t and A/(t), existence and orbit classification for g!=0, and nonsemisimple boundary remain unresolved."
+}

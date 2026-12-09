@@ -1,0 +1,78 @@
+{
+  "status": "PASS_ALL_CLOSED_FIRST_I_MIXED_AXIS_AS_CLASSIFICATION_ELLIPTIC_MINUS_FIVE_POINTS",
+  "scope": "Entire firstI mixedaxis allclosed AS recognition/sufficiency/fullisomorphisms; two Nak copies of an elliptic curve minus five points",
+  "input_sha256": "0432ad659a08574977bb797c821c6b790b64147e670e5156ba25fd8d4dacab98",
+  "semilocal_certificates": [
+    {
+      "chart": "nine",
+      "u_factor_indices": [
+        5,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "target_n_degree": 344,
+      "accepted_norms": 197,
+      "rejected_nonunit_minors": 58,
+      "all_original_cyclic_coefficients_verified": true,
+      "principal_Pf_norm_verified_and_unit": true,
+      "all_source_and_point_coefficients_regular": true,
+      "every_inverse_norm_unit_at_all_target_roots": true,
+      "all_literal_norms_match": true,
+      "dimensions": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "seconds": 438.4459068859869
+    },
+    {
+      "chart": "six",
+      "u_factor_indices": [
+        11
+      ],
+      "target_n_degree": 24,
+      "accepted_norms": 197,
+      "rejected_nonunit_minors": 14,
+      "all_original_cyclic_coefficients_verified": true,
+      "principal_Pf_norm_verified_and_unit": true,
+      "all_source_and_point_coefficients_regular": true,
+      "every_inverse_norm_unit_at_all_target_roots": true,
+      "all_literal_norms_match": true,
+      "dimensions": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "seconds": 190.5285787449975
+    }
+  ],
+  "remaining_t_axis_AS_sufficiency_factors": 0,
+  "all_AS_iff_original_Punit_and_constructed_33quad_model": true,
+  "all_AS_objects_Koszul": true,
+  "elliptic_equation": "Y²=u(4u-7)(u-4)",
+  "elliptic_j": "7189057/3969",
+  "removed_points": [
+    "infinity",
+    "(1,3)",
+    "(4,0)",
+    "u²-8u+25=0,Y=5(u-4):two points"
+  ],
+  "isomorphism_classes": "Two disjoint Nak-sign copies of geometric points of E minus five points",
+  "all_graded_automorphism_groups": "Gm",
+  "coarse_moduli_universal_property_claimed": false,
+  "full_AS4_classification_complete": false,
+  "offaxis_complete": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 629.4830326430092
+}

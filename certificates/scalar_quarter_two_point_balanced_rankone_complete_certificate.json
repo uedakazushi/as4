@@ -1,0 +1,505 @@
+{
+  "status": "PASS",
+  "scope": "Entire scalar +/-i,c0 GL4 orbit U=<ab,ad,b\u00b2-a\u00b2,bc,bd-ac,cd>,two reduced pointsPc/Pd,bothNONsplit.",
+  "parameters": "[p:q:k] inP\u00b2,D=p\u00b2-2kp+4q\u00b2!=0,H=(p-2k)\u00b2+4q\u00b2!=0",
+  "relations": [
+    "a\u00b2-b\u00b2+(2iq/D)(cd-dc)",
+    "ab+ba+(i(p-2k)/D)(cd-dc)",
+    "cd+dc-2ik(ab-ba)",
+    "ad+i cb",
+    "da-i bc",
+    "ac+i ca-bd-i db"
+  ],
+  "all_isomorphisms": "[pprime:qprime:kprime]=[p:q:k] or[p:-q:k],necessary and sufficient;oppositeNakscalar distinct.",
+  "full_Aut_matrix_description": "Exactlydiag(A,A,D,D)*Eps^e*J^j withA,Dnonzero,e,jin{0,1},lambda=A\u00b2/D\u00b2,(-1)^jlambda*p=p,(-1)^elambda*q=q,(-1)^jlambda*k=k. IdentityGm. Generic(q!=0,(p,k)!=0) Gm\u00d7C4,4components;enhanced q=0 OR[p:q:k]=[0:1:0] has8components,fullgroupgivenbythematrixformula.",
+  "full_necessity": {
+    "case": "all_rank_six",
+    "singular_version": "4.4.1",
+    "script_sha256": "dcacb3d75ace6463efffec2da5cd84cc5c3ef319abe3e3bac4ca1a16c5fa01c2",
+    "script": "certificates/scalar_quarter_two_point_balanced_rankone_complete/all_rank_six.sing",
+    "primitive_quartic_count": 488,
+    "unit": false,
+    "substitutions": {},
+    "necessary_targets": [
+      "v7",
+      "v10",
+      "2*v4 - v6",
+      "v2 + 2*v5",
+      "v3*(4*v5**2 + (v0 - 2*v9)**2)",
+      "(v11 + v8)*(4*v5**2 + (v0 - 2*v9)**2)",
+      "2*v0*v8 - 2*v1*v8 - 4*v11*v9 + v3**2 + v6**2 - 4*v8*v9"
+    ]
+  },
+  "square_branch_obstruction": "H0branchesdelta=+/-2i v5containactual(a+/-i b)\u00b2 inR,checkedbyfullsixantisymmetrycoordinates,notprojectiononly.",
+  "coverage": "Allrank6necessityH*v3=H*(v8+v11)=0;Hunitforcesfirstcomponent. PSforcesv11unit;normalizev11=1,unipotentshearremovesv6. Torusgivesprojective[p:q:k]. ThreeexplicitlocalizationscoverallD*H!=0 includingp0 andq0.",
+  "uniform_Koszul_Frobenius_charts": [
+    {
+      "name": "q_unit",
+      "localization": "u*(4*u**2 + (1 - 2*z)**2)*(4*u**2 - 2*z + 1)",
+      "filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "4": [
+            0,
+            2,
+            4
+          ],
+          "5": [
+            4,
+            0,
+            12
+          ],
+          "7": [
+            5,
+            1,
+            11
+          ],
+          "8": [
+            0,
+            3,
+            8
+          ],
+          "10": [
+            8,
+            1,
+            12
+          ],
+          "11": [
+            10,
+            0,
+            7
+          ],
+          "12": [
+            4,
+            3,
+            10
+          ],
+          "15": [
+            7,
+            3,
+            15
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "4": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "5": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "7": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "11": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "12": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            11
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            59
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "all_norm_factors": [
+        "4*u^2 + 4*z^2 - 4*z + 1",
+        "u"
+      ],
+      "verified_pivot_norm_count": 141
+    },
+    {
+      "name": "delta_unit",
+      "localization": "(1 - 2*z)*(4*u**2 + (1 - 2*z)**2)*(4*u**2 - 2*z + 1)",
+      "filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "4": [
+            0,
+            2,
+            4
+          ],
+          "5": [
+            4,
+            0,
+            12
+          ],
+          "7": [
+            5,
+            1,
+            11
+          ],
+          "8": [
+            0,
+            3,
+            8
+          ],
+          "10": [
+            8,
+            1,
+            12
+          ],
+          "11": [
+            10,
+            0,
+            7
+          ],
+          "12": [
+            4,
+            3,
+            10
+          ],
+          "15": [
+            7,
+            3,
+            15
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "4": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "5": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "7": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "11": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "12": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            11
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            59
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "all_norm_factors": [
+        "2*z - 1",
+        "4*u^2 + 4*z^2 - 4*z + 1"
+      ],
+      "verified_pivot_norm_count": 141
+    },
+    {
+      "name": "p_zero",
+      "localization": "z**2 + 1",
+      "filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "4": [
+            0,
+            2,
+            4
+          ],
+          "5": [
+            4,
+            0,
+            12
+          ],
+          "7": [
+            5,
+            1,
+            11
+          ],
+          "8": [
+            0,
+            3,
+            8
+          ],
+          "10": [
+            8,
+            1,
+            12
+          ],
+          "11": [
+            10,
+            0,
+            7
+          ],
+          "12": [
+            4,
+            3,
+            10
+          ],
+          "15": [
+            7,
+            3,
+            15
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "4": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "5": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "7": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "11": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "12": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            11
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            59
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "all_norm_factors": [
+        "z^2 + 1"
+      ],
+      "verified_pivot_norm_count": 141
+    }
+  ],
+  "regularity_argument": "Allapolarflatranks14641andall8idealcolonsuniformatall3charts;finiteKoszulfiltrationmakesapolarFrobeniusalgebraquadratic/Koszul;itsquadraticdualhasexactlyoriginalsixrelations,soAS4/Koszul/HS4. Noadditionalglobaldomain/noetherian/PBWassumption.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Onlythisfixedprojectionorbit.OtherKroneckermodels/generalq/rankdroppencils/onepoint/fatdouble/empty/globalclassificationandindependentauditremainopen."
+  ]
+}

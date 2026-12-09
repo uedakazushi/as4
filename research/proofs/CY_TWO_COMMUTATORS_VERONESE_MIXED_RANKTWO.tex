@@ -1,0 +1,263 @@
+\clearpage
+\section{最後のVeronese候補とCY二交換子層の完全分類}\label{sec:cy-two-commutators-veronese-mixed-two}
+最後の候補は$U=\operatorname{Span}(a^2,ab,b^2,ac+bd)$である。
+以下でこの候補の全特殊値、全同型、全自己同型を解決する。
+
+\paragraph{表示の規約}
+$A$は前二節の$3\times3$Veronese行列、$A_4=\operatorname{diag}(A,0)$、$C_0=E_{00}/4$とする。
+$U_0$は上記四二次式の対称テンソル列、$\omega$は順序$(ab,ac,ad,bc,bd,cd)$の交換子列である。
+係数$(B,\gamma)$から定まる代数とは、
+\[
+ (U_0,\omega)\begin{pmatrix}A_4&B\\B^{\mathsf T}&C_0+\gamma J_6\end{pmatrix}(U_0,\omega)^{\mathsf T}
+\tag{VT}
+\]
+の像を関係空間とする二次代数を指す。
+
+$t\ne-1/3,0,1$に対し
+\[
+ \beta=\frac{2t}{3t+1},\qquad \gamma_t=\frac{2t(t-1)}{3t+1},\qquad
+ \iota(t)=\frac{1-t}{3t+1}
+\]
+と置き、$A_t(r_0,r_1,r_2)$を$\gamma=\gamma_t$および
+\[
+ B_t(r)=\begin{pmatrix}
+ r_0&0&0&(t-1)/2&0&0\\
+ r_1&t&0&0&2\beta-1&0\\
+ r_2&0&\beta&0&0&0\\
+ 1&0&0&0&0&0
+ \end{pmatrix}
+\tag{VB}
+\]
+で定める。
+この表示は、$\rho_t=1/(4t)+1/(4(2\beta-1))$と置くと、次の六つの書換え規則とも同値である。
+\[
+\begin{aligned}
+ ba&=ab,&ca&=ac-\frac{ab}{2t},&da&=ad+\frac{a^2}{2\beta},\\
+ cb&=bc+\frac{b^2}{t-1},&db&=bd-\frac{ab}{2(2\beta-1)},\\
+ dc&=cd+\gamma_t^{-1}\left(ac+bd+r_0a^2+r_2b^2+
+ (r_1-\rho_t)ab\right).
+\end{aligned}
+\tag{VR}
+\]
+
+\begin{theorem}\label{thm:cy-veronese-mixed-ranktwo-complete}
+この対称射影を持つ対象は、以下の互いに重ならない一覧に尽きる。
+\begin{enumerate}
+\item $A_t(0,0,0)$、ただし$t\notin\{-1/3,0,1,-1,3,-1/5\}$。
+この項の同型条件は$t'=t$または$t'=\iota(t)$だけである。
+\item $A_3(\epsilon,0,0)$、$\epsilon=0,1$。この二つは非同型である。
+\item $A_{-1}(0,\eta,0)$、$\eta\in k$。同型条件は$\eta'=\eta$または$-\eta$である。
+\item 追加の一つの孤立型$I$。これは$\gamma=-2/9$および
+\[
+ B_I=\begin{pmatrix}
+ 0&3/4&-9/16&-1/3&1/4&0\\
+ 0&1/3&1/2&0&-1/3&0\\
+ 0&0&1/3&0&0&0\\
+ 1&0&0&0&0&0
+ \end{pmatrix}
+\]
+を(VT)へ入れたものである。
+\end{enumerate}
+全ての表示値がAS正則Calabi--Yau対象を与える。
+特に、$t=1/3$の型と$I$は同じ$\gamma=-2/9$を持つが、互いに非同型である。
+\end{theorem}
+
+\begin{proof}
+全巡回混合核は
+\[
+ B=\begin{pmatrix}
+ x_0&x_1&x_2&(x_4-k)/2&x_5/2&0\\
+ x_3&x_4&x_5&2x_7&2x_8-k&0\\
+ x_6&x_7&x_8&x_9&x_{10}&0\\
+ k&0&0&0&0&0
+ \end{pmatrix},\qquad k\ne0.
+\tag{VG}
+\]
+$L=\operatorname{Span}(a,b)$は内在的であり、$ac+bd$は$L$と$V/L$の非退化な対を与える。
+従って$U$の全安定化群は、ブロックで
+\[
+ \begin{pmatrix}P&Z\\0&\lambda P^{-\mathsf T}\end{pmatrix},\qquad
+ P\in\operatorname{GL}_2,\quad\lambda\ne0
+\]
+となる。
+$SS$の規格化後は$k\mapsto k\lambda/\det P$、$\gamma\mapsto\gamma\lambda^2/(\det P)^2$なので、
+$k=1$に規格化できる。
+以後の全変換は$\lambda=\det P$を満たし、$\gamma$を固定する。
+
+$Y=B_{\{0,1,2\},\{1,2,3,4\}}$、$J_c=(J_6)_{\{1,2,3,4\}}$と置く。
+$A$と$k\omega_{ab}$の二座標を消すと、残る階数条件は
+\[
+ \operatorname{rank}(\gamma J_c-Y^{\mathsf T}A^{-1}Y)=1.
+\tag{VG1}
+\]
+$\gamma=0$なら$\operatorname{rank}Y\le2$である。
+$Y$の階数が高々1なら、$\ker(Y^{\mathsf T}A^{-1})$は二次元以上で等方ベクトルを持つ。
+階数2なら制限Gram形式の階数が1なので、その直交補空間の一次元は根基に含まれ、やはり等方である。
+この等方ベクトルは二変数の平方を表す。
+実関係のグラフでは混合交換子補正が零となり、残る$ab$交換子補正も実関係$\omega_{ab}$で除ける。
+よって実際の平方関係が生じ、$\gamma=0$は全て除外される。
+
+$\gamma\ne0$では、前節のGram議論により(VG1)は
+\[
+ YJ_cY^{\mathsf T}=\gamma A
+\tag{VG2}
+\]
+と同値である。
+逆向きは$\gamma^{-1}Y^{\mathsf T}A^{-1}YJ_c$が階数3の冪等行列となることから従う。
+これで四次小行列式の大量の方程式を、六つの二次式へ置き換えられる。
+
+全軌道を解くため、$M=A^{-1}$とし
+\[
+ N=\begin{pmatrix}
+ (1-x_4)/2&(2x_1-x_5)/4&x_2\\
+ -2x_7&(x_4-2x_8+1)/2&x_5\\
+ -x_9&(x_7-x_{10})/2&x_8
+ \end{pmatrix},\quad
+ v=\begin{pmatrix}x_1+x_5/2\\x_4+2x_8-1\\x_7+x_{10}\end{pmatrix}
+\]
+と置く。
+$\operatorname{tr}N=1$であり、$MN-N^{\mathsf T}M$は$v$の外積行列である。
+$S(P)=\operatorname{Sym}^2P$を二次式係数に作用する行列とすると、実変換は
+\[
+ N\mapsto S(P)NS(P)^{-1},\qquad
+ v\mapsto\frac{S(P)}{\det P}v,
+ \qquad r=\begin{pmatrix}x_0\\x_3\\x_6\end{pmatrix}
+ \mapsto\frac{S(P)}{\det P}r.
+\tag{VC}
+\]
+$S(P)/\det P$は$M$の特殊直交群を全て与える。
+これは二変数平方の射影円錐の自己同型群が$\operatorname{PGL}_2$であることからも分かる。
+従って$v$について、非等方、零、非零等方の三場合を扱えばよい。
+
+\paragraph{$v$が非等方の場合}
+$v=(0,h,0)$、$h\ne0$へ移す。
+$x_1=-x_5/2$, $x_{10}=-x_7$, $x_4=u+h/2$, $x_8=(1+h/2-u)/2$と置く。
+(VG2)の六式の厳密消去は
+\[
+ hx_5=hx_7=0,\quad h(h-1)x_2=h(h+1)x_9=0,
+\]
+\[
+ (\gamma-2h+2)x_2=(\gamma+2h+2)x_9=0,
+ \qquad h(u-3\gamma/4-1/2)=0
+\]
+を与える。
+これらは保存した17本のGroebner基底で剰余零として検証される。
+$h\gamma\ne0$なので$x_2=x_5=x_7=x_9=0$となる。
+$t=x_4$, $\beta=x_8$と書けば、残る二式は
+\[
+ \gamma=2t(2\beta-1)=\beta(t-1).
+\]
+従って$\beta=2t/(3t+1)$、$\gamma=\gamma_t$である。
+ここで$t=-1/3,0,1$は許されない。
+$h=t+2\beta-1=(3t-1)(t+1)/(3t+1)$であり、$h$の符号交換は$t\mapsto\iota(t)$となる。
+$\gamma_t$を固定した二次方程式の二根は正確に$t,\iota(t)$なので、他の同型はない。
+
+\paragraph{$v=0$の場合}
+$N$は$M$自己共役で、(VG2)は$N^2=-\gamma I_3/2$となる。
+$\gamma\ne0$だから半単純である。
+跡1より、全固有値が$1/3$の場合か、固有値が$1,1,-1$の場合に限る。
+それぞれ$t=1/3$と$t=-1$の表示に一致する。
+直交固有空間の分類により、各々に他の軌道はない。
+
+\paragraph{$v\ne0$が等方の場合}
+$v=(1,0,0)$へ移す。
+$x_1=1-x_5/2$, $x_4=1-2x_8$, $x_{10}=-x_7$を(VG2)へ入れると、
+六式のGroebner基底は
+\[
+ x_2+9/16,\quad x_5-1/2,\quad x_7,\quad x_8-1/3,\quad x_9,\quad\gamma+2/9
+\]
+となる。
+従って、表示した$I$の先頭係数以外に解はない。
+$v$の零・非零が$t=1/3$の型と$I$を区別する。
+
+\paragraph{残る三係数と全特殊値}
+$c\mapsto c+ua+vb$, $d\mapsto d+wa+hb$という実変換は先頭係数を保ち、$r$に線形に作用する。
+対角族ではその変位は
+\[
+ \Delta r=\begin{pmatrix}
+ (3-t)u/2\\
+ (t+1)v+2(t+1)w/(3t+1)\\
+ (5t+1)h/(3t+1)
+ \end{pmatrix}.
+\tag{VL}
+\]
+従って$t\notin\{3,-1,-1/5\}$なら変位写像は全射で、$r=0$ に移せる。同じ移動を与える四係数の差は一次元の核に属する。
+$t=3$では$r_0$だけが残り、対角$P=\operatorname{diag}(r,s)$は$r_0\mapsto(r/s)r_0$と作用するので、
+$r_0=0,1$の二軌道となる。
+$t=-1/5$は$\iota(3)$であり、同じ二軌道に含まれる。
+$t=-1$では$r_1=\eta$だけが残る。
+先頭係数を保つ$P$は対角または反対角であり、後者は$\eta\mapsto-\eta$と作用する。
+従ってこの場合の全同型条件は$\eta'=\pm\eta$である。
+$I$の場合、変位行列は
+\[
+ \begin{pmatrix}4/3&3/4&-1/4&-9/16\\0&4/3&4/3&1/2\\0&0&0&4/3\end{pmatrix}
+\]
+で階数3なので、全ての$r$を除去できる。
+これで一覧と全同型条件を得た。
+
+\paragraph{全ての表示値の正則性}
+(VR)は順序$a<b<c<d$について下降する六隣接対を厳密に減少させる。
+四つの三次重なりは、$t$と$r_0,r_1,r_2$を変数とした有理式として全て解消する。
+分母は除外済みの$t(3t+1)(t-1)$の因子だけである。
+$I$についても同じ順序で四重なりが全て解消する。
+従って全てが二次PBWであり、Hilbert級数$(1-t)^{-4}$とKoszul性を持つ。
+双対の次元は$1,4,6,4,1$となる。
+構成したトップの$(2,2)$行列は階数6、$(1,3)$行列には小行列式$\gamma^4\ne0$がある。
+従って双対の全積対合は非退化であり、AS正則性と巡回トップによるCalabi--Yau性を得る。
+これは一部の数値例からの外挿ではなく、全表示値に対する証明である。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-veronese-mixed-ranktwo-all-aut}
+全自己同型を、実生成元行列として次のように書ける。
+\[
+ T(P,W)=\begin{pmatrix}P&PW\\0&(\det P)P^{-\mathsf T}\end{pmatrix}.
+\]
+以下の表示は全ての成分を含み、$r,s\ne0$である。
+\begin{enumerate}
+\item 通常の$t$、ただし$t\ne1/3$では
+$P=\operatorname{diag}(r,s)$、
+$W=\left(\begin{smallmatrix}0&-(3t+1)z/2\\z&0\end{smallmatrix}\right)$。
+群は$\mathbb G_m^2\times\mathbb G_a$である。
+\item $t=1/3$では$P$は任意の$\operatorname{GL}_2$、
+$W=z\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$。
+群は$\operatorname{GL}_2\times\mathbb G_a$である。
+\item $t=3$, $\epsilon=0$では$P=\operatorname{diag}(r,s)$、
+$W=\left(\begin{smallmatrix}u&-5z\\z&0\end{smallmatrix}\right)$。
+$\epsilon=1$ではさらに$r=s$となり、群は$\mathbb G_m\times\mathbb G_a^2$である。
+\item $t=-1$では$W=\left(\begin{smallmatrix}0&u\\z&0\end{smallmatrix}\right)$。
+$\eta\ne0$なら$P$は対角に限り、群は$\mathbb G_m^2\times\mathbb G_a^2$である。
+$\eta=0$なら$P$は対角または反対角を全て動く。
+\item $I$では
+$P=r\left(\begin{smallmatrix}1&z\\0&1\end{smallmatrix}\right)$、
+$W=u\left(\begin{smallmatrix}3/4&1\\-1&0\end{smallmatrix}\right)$。
+群は$\mathbb G_m\times\mathbb G_a^2$である。
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+通常の非等方$v$の安定化群は特殊直交二次元トーラスで、その$\operatorname{GL}_2$逆像は対角群である。
+$v=0$のスカラー作用素では全$\operatorname{GL}_2$、固有値$(1,1,-1)$では対角群の正規化群となる。
+非零等方$v$では、その固定群の逆像は$P=r\left(\begin{smallmatrix}1&z\\0&1\end{smallmatrix}\right)$である。
+固定した$v$に対する解が一意なので、これが先頭係数の全固定群である。
+(VL)と$I$の変位行列の全核を取り、残る$r_0$または$r_1$を保つ条件を加えると、表示した行列を得る。
+加法方向が主張した直積因子と可換することも行列積で確認できる。
+特に有限成分の存在を無視せず、$\eta=0$の場合の反対角成分を含めた。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-two-commutators-complete}
+Calabi--Yau対象で実際の交換子関係がちょうど二次元であるものは、
+定理\ref{thm:cy-two-commutators-disjoint-segre}の量子族と二孤立型、
+定理\ref{thm:cy-veronese-mixed-rankone-complete}の一孤立型、
+および本節の一覧に尽きる。
+これらの異なる対称射影層の間に同型はない。
+各層内の存在条件、全特殊値、全同型、全自己同型は上記の有限表示で与えられる。
+\end{corollary}
+\begin{proof}
+七候補の網羅性、共有Segreと三つのVeronese候補の全除外、
+および残る三層の分類を合わせればよい。
+対称射影は実際の生成元変換に関する内在的不変量である。
+\end{proof}
+
+\texttt{verify\_cy\_two\_commutators\_veronese\_mixed\_ranktwo.py}は、
+作用素の全共変性、非等方・等方の全消去式、変位行列の全階数低下、
+パラメータ対合、全パラメータのPBW重なり、非退化小行列式、全自己同型成分を検証する。
+他の交換子次元との接合は定理\ref{thm:cy-complete}に示す。

@@ -1,0 +1,4 @@
+PROJECTIVE_P_AFFINE 32*s^3*t^2 + 64*s^3 + 40*s^2*f*t^3 + 152*s^2*f*t + 16*s^2*t^2 + 32*s^2 + 12*s*f^2*t^4 + 114*s*f^2*t^2 + 14*s*f*t^3 + 46*s*f*t + 2*s*t^2 + 4*s + 27*f^3*t^3 + 3*f^2*t^4 + 15*f^2*t^2 + f*t^3 + 2*f*t
+PROJECTIVE_P_J_DIAGONAL -U*(f*t + w)*(2*f*t**3 - 5*f*t - t**2*w - 2*w)
+PROJECTIVE_P_MOD_Q1 -U*(f*t + w)*(2*f*t**3 - 5*f*t - t**2*w - 2*w)
+CLASS_P_RESIDUE_NORM -81*(t - 2)*(t - 1)**4*(t + 1)**4*(t + 2)

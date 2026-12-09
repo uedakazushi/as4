@@ -1,0 +1,108 @@
+\subsection{相異なる二因子の積を射影直線に持つ全係数の排除}
+\label{subsec:minus-one-square-product-line}
+(SR3-1) で $p=x^2=Z$、$H=kx\oplus W$ とする。元代数の四番目の生成元を $v_0$ と書く。
+次数付き左イデアルについての補題\ref{lem:as4-ideal-finite-right-parameters}は、$A_0$ の左イデアル $J$ が
+実際に可換な少数の斉次元上で右有限となったときにも使える。
+実際 $AJ=J\oplus v_0J$ は非零なら同じ右作用で有限な $A$ の左イデアルである。左右を逆にしてもよい。
+
+\begin{lemma}\label{lem:minus-square-linear-annihilator}
+真正なら $pL=0$, $L\in H$ は $L\in kx$ を含意する。
+\end{lemma}
+\begin{proof}
+$L\notin kx$ とする。定理\ref{thm:minus-one-square-projected-pencil}の証明中の
+$pL=0$ に対する二文字商の議論により、$H/kL$ で $M$ の像は $kp$ に入る。
+その議論は核の形を使わず、そうでなければ $A_0/\operatorname{Ann}(p)$ が
+$k[p,s]$ 上左右いずれかで有限になることだけを用いた。
+$p$ は $v_0$ とも可換であり $\{v_0,L\}=\delta L$ だから $p\delta L=0$。
+$\delta L\bmod L$ が非零ならこれは残る $x,z$ の交換子の非零倍なので、
+$A_0/\operatorname{Ann}(p)$ は $k[p,z]$ 上有限となり、同じ補題に反する。
+従って $\delta$ は $T(H/kL)$ に降りる。そこで $M$ の像は $p$ の倍数、
+$\delta x$ は $[z,x]$ の倍数なので (SR3-1) は
+\[
+                A_0/(L,p)=T(x,z)/(x^2,m xzx)\qquad(m\in k)
+\]
+を与える。$xz^2,xz^3$ の任意の連結語は異なる生き残る単項式で、指数増大する。
+\end{proof}
+
+\paragraph{中心平方のイデアル上での一次元の移動}
+以下、$N=k(uv)$ で $u,v$ は $W$ の独立な二文字とする。$M$ の一行は $s=uv+$ $W$ の文字数が一以下の項である。
+$g$ が非零で $A_0g=gA_0$ かつ $gx=0$ となるとき、$gA_0x=0$ が従う。
+そこでこの両側イデアルの右作用は $P=T(u,v)/(uv)$ を経由する。
+$P$ で $v$ に終わる非零の正規語は $v^i$ だけである。
+$gv\ne0$ なら左イデアル $A_0gv=gA_0v$ は $gv^i$ ($i\ge1$) で張られ、
+右 $k[v]$ 上有限である。$gv=0$ なら $gA_0$ 自身が $gu^i$ で張られる。
+いずれも先のイデアル補題に反する。特に $px=0$ は不可能である。
+
+さらにある $W$ の対合 $T$ を $T(x)=x$ でテンソル代数の対合に延長し、
+\[
+                  p x w=p T(w)x \quad(w\in W)
+                  \tag{PI}
+\]
+とする。真正なら $T(u)T(v)$ は $uv$ に比例することを示す。
+$p^2=0$ の場合には $j=0,1$ で $g=px^j\ne0$, $gx=0$ となる最後の $j$ を取る。
+(PI) と $T^2=1$ により $g$ は上記の正規元であり矛盾する。
+
+$p^2\ne0$ とし、$C=A_0/\operatorname{Ann}(p^2)$ を取る。
+(PI) を語に反復すると $p x s x=p^2 T(s)=0$ なので $s,T(s)$ とも $C$ の関係である。
+$C/(p)$ を $W$ の文字数でろ過する。随伴次数環で $x^2=0$、$xw=T(w)x$ であり、
+二文字の部分は $P/(T(u)T(v))$ の商である。もし二つの積が比例しなければ、
+追加される関係は $P$ で $A u^2+Bvu+C_1v^2\ne0$ と書ける。
+$A\ne0$ なら左から $u$ を掛けて $u^3=0$ となり、正規語 $v^i u^j$ は左 $k[v]$ 上有限である。
+$C_1\ne0$ なら右から $v$ を掛けて同様に右 $k[u]$ 上有限である。
+$A=C_1=0$ なら $uv=vu=0$ で $k[u+v]$ 上有限となる。
+$x$ は片側へ移せるので随伴次数環全体が同じ側で一元 $s_1$ 上有限である。
+ろ過次数の帰納で $C/(p)$ に、次に内部次数の帰納で $C$ に持ち上げると、
+$C$ は同じ側で可換な $p,s_1$ 上有限である。$p^2 A_0$ に先のイデアル補題を適用すると矛盾する。
+従って (PI) のもとで $u,v$ はともに $T$ の固有方向でなければならない。
+
+\begin{theorem}\label{thm:minus-one-square-product-line}
+真正な一平方方向の対象で $N$ が直線なら、それは平方の張る直線である。
+\end{theorem}
+\begin{proof}
+定理\ref{thm:minus-one-square-alternating-line}により、上の $N=k(uv)$ の排除で十分である。
+核関係を $r=xh+k_0 x+c_0p$ とする。$h,k_0$ が独立なら持ち上げと符号を選び $xy=zx$
+とできる。$xrx=0$ より $p(yx-xz)=0$、従って $y,z$ を交換する $T$ が (PI) を満たす。
+$u,v$ はその固有方向に限られるが、系\ref{cor:minus-one-square-distinct-product-incidence}は
+$u\parallel y$ または $v\parallel z$ を要求する。$y,z$ はどちらも固有方向でなく矛盾する。
+
+従属する場合は必要なら反対環を使い $xy=\lambda yx+c_0p$ と書く。片側零は $\lambda=0$ に入る。
+二回使うと $p((1-\lambda^2)y-(1+\lambda)c_0x)=0$。
+補題\ref{lem:minus-square-linear-annihilator}より $\lambda=\pm1$。
+$\lambda=1$ は $c_0=0$ なら純交換子、$c_0\ne0$ なら $px=0$ を生む。
+従って $y$ の持ち上げを変えて $r=xy+yx$ である。
+
+$D=[u,v]$、$\delta x=aD+[x,l]$ と書く。
+$F/(M)$ の三次で $W$ 三文字の先頭関係 $Wuv,uvW$ は交わらない。
+$W$ 二文字の先頭関係 $Wr,rW,xuv,uvx$ の六行も独立である。
+中央の $x$ の相殺には $wr+rw'$ の $w=\rho y,w'=-\rho y$ が必要で、
+両端には $\rho y^2$ が残る。$uv$ は平方に比例しない。ゆえに一文字以下で使える関係は $xr,rx$ だけである。
+$Q_0=[p,z]$ が非零で $[p,y]=0$（$z$ は $y$ の補方向）。
+$a\ne0$ なら $P_0=[\delta x,x]$ の二文字成分も非零である。
+実際 $Dx-xD$ の相殺には同じ中央比較から $D\in k(uv)+ky^2$ が必要であるが、
+$D-tuv=(1-t)uv-vu$ は $t\ne1$ で階数二、$t=1$ でも平方ではない。
+さらに $\delta r$ の三文字成分 $a[D,y]$ は $P$ で非零である。
+$y=\alpha u+\beta v$ としてそれは $a(-\alpha vu^2+\beta v^2u)$ である。
+すると三つの異なる最高成分を持つ行が (OS) の階数二に反する。
+
+従って $a=0$、$l\ne0$。$l\in ky$ なら $P_0=-4lp$ （$xy=-yx$）となり
+補題\ref{lem:minus-square-linear-annihilator}に反する。
+残る $l$ を $z$ とし、$P_0=2xzx-zp-pz=0$ と $p$ の中心性を使えば $xzx=pz$、
+従って $p[x,z]=0$ である。$T(y)=-y,T(z)=z$ は (PI) を満たす。
+ゆえに $uv$ は $yz$ または $zy$ に比例し、反対環を使えば $yz$ としてよい。
+
+ここで $Q_0,P_0$ は $F/(M)$ の三次で独立である。実際 $xr,rx$ には $xz x$ 成分も
+$z$ 成分もない。従って (OS) により残る全三次式は両者の一次結合である。
+$B=A_0/(p)$ ではちょうど $x^2,xzx,r,s$ が生成関係となる。
+$r$ で $yx$ を移動して $s=yz+Lxy+M_1xz+N_1zx+dp$ と書けば、
+$B$ は $D_1=T(x,z)/(x^2,xzx)$ 上の Ore 拡大である。実際
+\[
+ \sigma(x)=-x,\quad\sigma(z)=-Lx,\qquad
+ \partial(x)=0,\quad\partial(z)=-M_1xz-N_1zx
+\]
+は $D_1$ の自己準同型と $\sigma$-導分を与える。
+$x^2$ の像は零で、$\sigma(xzx)$ は $x^3$ の倍数、
+$\partial(xzx)=-x\partial(z)x$ の二項も $x^2$ を含む。
+$yb=\sigma(b)y+\partial(b)$ の二本はちょうど $r,s$ である。
+従って係数環 $D_1$ は $B$ に埋め込まれ、$xz^2,xz^3$ の連結語による指数増大が真正性に反する。
+これで全ての核関係と全閉係数を尽くした。
+\end{proof}

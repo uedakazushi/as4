@@ -1,0 +1,49 @@
+\section{二進化と成分降下を併用した74参照スペクトル}
+\label{sec:direct327-two-primary-components}
+
+\begin{theorem}\label{thm:direct327-two-primary-components}
+全半単純中山の参照基底は74スペクトル、28円分共役軌道に取れる。
+位数と重複度の内訳は
+\[
+\begin{array}{c|rrrrr}
+\text{位数}&1&2&4&8&16\\\hline
+\text{スペクトル数}&1&4&16&27&26\\
+\text{円分共役軌道数}&1&4&9&10&4
+\end{array}\qquad
+\begin{array}{c|rrrrr}
+\text{重複度}&(4)&(3,1)&(2,2)&(2,1,1)&(1,1,1,1)\\\hline
+\text{スペクトル数}&4&8&4&46&12
+\end{array}.
+\]
+正確なリストは定理\ref{thm:direct326-component-spectra}の凍結表で位数が二の冪となる行である。
+位数16の全二十六個には定理\ref{thm:direct323-simple-order16}、\ref{thm:direct325-repeated-order16}があり、
+したがって他の局所分類と突き合わせる対象は位数8以下の48スペクトル以内である。これが全て未解決であることも、
+候補の全てで基底が存在することも仮定しない。標識の存在・全属間同型・次数付き自己同型群とその単冪部分は各段で復元できる。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:direct321-bounded-spectra}でまず有限位数の真正なAS基底へ移る。
+そこから真に小さい位数への二種類の辺に沿い、正整数の強い帰納法を適用する。
+現在の位数$q=2^s m$が奇因子$m>1$を持つとき、定理\ref{thm:semisimple-two-primary-reference-reduction}の
+$g=\nu^k$による逆twistを選ぶ。$2^s\mid k$かつ$4k\equiv1\pmod m$であり、移った基底の位数は正確に$2^s<q$である。
+従ってその基底に帰納法を適用できる。
+$q$が二の冪なら、実支持$S$が定める$D/D^\circ$内の$\nu$の位数を$c$とする。
+$c<q$なら定理\ref{thm:direct326-component-spectra}のトーラス逆twistにより、正確に位数$c$の真正なAS基底に移る。
+$c\mid q$なのでこの辺も二進範囲にとどまり、帰納法が適用できる。
+
+残る場合は$q$が二の冪で$c=q$である。この固定点は定理\ref{thm:direct326-component-spectra}の証明の通り、
+実関係の指標、多重度の有理包、四次巡回の全必要条件を満たすため102表に属する。
+定理\ref{thm:semisimple-two-primary-reference-reduction}の旧280表の二進部分の同定から104表にも属する。
+従って二表の共通部分が停止先を覆う。各辺で位数が真に小さくなることが、この共通部分に至る根拠である。
+逆に共通部分に載ることだけからAS存在は導かない。
+
+元の対象を復元するには辺を逆順にたどる。奇数辺では$g^m=1$、トップの固定とスペクトルを課し、
+復元した中山から$(\eta g^4)^k=g$を回収する。成分辺では固有空間別の実支持、固定された四乗根、トップの固定を検査する。
+トーラス標識の有限性は定理\ref{thm:direct321-bounded-spectra}、奇数標識の非連結群内の有限性は
+定理\ref{thm:semisimple-two-primary-reference-reduction}による。いずれも復元後の自己同型群は直前の真の群における標識の中央化群となる。
+内在的な逆操作があるので、各段の群内共役が全通常同型を区別する。単冪持上げと最後の中央化群はこの群で定理\ref{thm:finite-unipotent-atlas}を用いる。
+
+\path{code/verify_semisimple_direct327_two_primary_components.py}は280表から二進化の指数を再計算し、
+成分降下の全指標・Hermite検査を再実行する。全円分共役をそれぞれ展開し、得られた104個と102個の共通部分を取ると、
+表の74個に一致する。通常同型の計数には円分共役を個別に残している。
+\end{proof}

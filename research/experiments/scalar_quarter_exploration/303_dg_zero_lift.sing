@@ -1,0 +1,2 @@
+< "work/302_dg_zero_data.sing";
+ideal J=I,2*u8-u9-2;ideal G=std(J);ideal T=H[1],H[2],H[3],H[4],H[5],H[6]-2*u4,u0*u4,u1*u4,u2*u4,u3*u4,u11*u4,(u7-u9)*u4,(u9^2-u6*u10-2)*u4;print(reduce(T,G));print("COUNT "+string(size(T)));matrix W=lift(J,T);print(matrix(J)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){write("work/303_dg_zero_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}quit;

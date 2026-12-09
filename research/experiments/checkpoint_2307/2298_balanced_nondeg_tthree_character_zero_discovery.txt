@@ -1,0 +1,6 @@
+DEGREE_FIVE_BLOCK_START 0 1980 1448 26
+Traceback (most recent call last):
+  File "/tmp/as4-checkpoint-recovery/work/2298_balanced_nondeg_tthree_character_zero_discovery.py", line 33, in <module>
+    coeff=[_integer_rational_reconstruction(int(BB[k,j]),prime,s.ZZ)for j in range(len(labels))];assert all(c is not None for c in coeff);relations.append(sum((R.domain.convert(c)*R.gens[j]*R.gens[k]for c,(j,k)in zip(coeff,labels)),R.zero))
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

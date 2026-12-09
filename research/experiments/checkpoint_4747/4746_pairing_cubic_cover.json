@@ -1,0 +1,23 @@
+{
+  "status": "PASS_UNIVERSAL_QQ_XYT_PAIRING_ALGEBRA_IS_FAMILY_CUBIC_COVER",
+  "coefficient_ring": "QQ[x,y,t,1/(xy)]",
+  "basis": "I,A=H1^-1 H0,B=H1^-1 H2",
+  "multiplication_table": {
+    "A^2": "y/2*A-x/4*I-1/10*B",
+    "A*B": "-5/4*I",
+    "B^2": "25/2*A-25*y/4*I-5*x/2*B"
+  },
+  "cubic_generator": "h=2*A",
+  "cubic": "h^3-y*h^2+x*h-1",
+  "explicit_inverse": "h^-1=-2/5*B",
+  "all225_polynomial_cubic_entries_zero": true,
+  "trace_h": "5*y",
+  "trace_h_squared": "5*(y^2-2*x)",
+  "cubic_discriminant": "-4*x^3 + x^2*y^2 + 18*x*y - 4*y^3 - 27",
+  "generic_characteristic_polynomial": "(h^3-y*h^2+x*h-1)^5",
+  "characteristic_polynomial_proof": "Over the separable splitting field, the cubic identity diagonalizes h. Total dimension 15 and the first two trace identities give the three eigenvalue multiplicities uniquely by a nonsingular Vandermonde matrix; all are 5.",
+  "irreducibility_proof": "h^3-y*h^2+x*h-1 is primitive and degree one in x over QQ[y,h]. Coefficient h and constant h^3-y*h^2-1 are coprime, so it is irreducible in QQ[x,y,h], hence in QQ(x,y,t)[h] by Gauss.",
+  "scope": "Universal polynomial identities, generic multiplicity-five cubic module; no full source M4 rank upper or full AS4 classification asserted",
+  "source_sha256": "a72d5ae8cf7e6ac9310deb7703805fef1ea956c4813e70eb8c589fdf5b330362",
+  "seconds": 0.02442900894675404
+}

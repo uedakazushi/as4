@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "scope": "Both Gplus=0 and Gminus=0 divisors in the extended e*d!=0 decomposable four-cross family197.",
+  "coefficient_field": "QQ(p,m,u); the unused fourth native polynomial variable has been checked absent from every input coefficient.",
+  "parametrization_Gplus": {
+    "u": "Uplus",
+    "v": "(s*u^2+128*k^2*u-64*t*(4*m+1)^2*k^2)/(16*t*(4*m+1)^2)",
+    "z": "(u-64*v)/((4*p-1)*(4*m+1))",
+    "base_domain": "s*t*h*k*p*e*d!=0"
+  },
+  "coverage": "The Gplus equation is linear in v when u=Uplus; all divisors used to solve it are original nonzero base factors. Thus all points of this Gplus divisor are covered.",
+  "relation_basis": "Ralt=Ftilde*W^T; det(W*Rtilde)=-2^34, det(W*Ralt)=-2^64; the exact basis-change identity is checked.",
+  "dimensions": [
+    1,
+    4,
+    10,
+    20,
+    37
+  ],
+  "steps": [
+    {
+      "degree": 2,
+      "shape": [
+        6,
+        16
+      ],
+      "rank": 6,
+      "dimension": 10,
+      "free_columns": [
+        0,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "degree": 3,
+      "shape": [
+        24,
+        40
+      ],
+      "rank": 20,
+      "dimension": 20,
+      "free_columns": [
+        0,
+        5,
+        10,
+        11,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        29,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "degree": 4,
+      "shape": [
+        60,
+        80
+      ],
+      "rank": 43,
+      "dimension": 37,
+      "free_columns": [
+        0,
+        5,
+        10,
+        14,
+        15,
+        18,
+        21,
+        23,
+        24,
+        29,
+        31,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        45,
+        50,
+        51,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        69,
+        71,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ]
+    }
+  ],
+  "generic_full_degree4_rank": 219,
+  "uniform_exclusion": "Clear only base-unit denominators in the original full degree4 relation matrix. Every220x220 minor vanishes identically because its generic rank is219. Thus every allowed specialization has dim A4>=37>35.",
+  "opposite_action": {
+    "generator_normalization": "diag(-1,-1,1,1) after reversing products",
+    "parameters": "(p,m,z,v)->(-p,-m,-z,-v)",
+    "top_identity_checked": true,
+    "Gplus": "-Gminus",
+    "Gminus": "-Gplus",
+    "e": "-e",
+    "d": "d",
+    "A": "A",
+    "C": "C",
+    "warning": "This is only an opposite-algebra/Hilbert comparison, not an ordinary isomorphism identification."
+  },
+  "consequence": "AS regularity in the displayed extended family requires Gplus*Gminus!=0; together with197, only the A and C zero divisors remain for regularity inside its e*d chart.",
+  "elapsed_seconds": 391.1935161840229,
+  "limitations": [
+    "The A and C zero divisors and remaining candidate boundary components are not classified here.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

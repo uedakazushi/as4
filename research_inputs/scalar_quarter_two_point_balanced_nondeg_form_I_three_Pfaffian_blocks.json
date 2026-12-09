@@ -1,0 +1,20 @@
+{
+  "scope": "Generic F=QQ(x,y,t); original first-I fifteen necessary quadrics, split cubic Pfaffian blocks, exact CM dimension3 and degree125. No AS candidate exhaustion added.",
+  "literal": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_three_Pfaffian_blocks_literal.json",
+  "artinian_literal": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_three_Pfaffian_blocks_artinian_literal.json.gz",
+  "parent_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_cubic_syzygy_structure.json",
+  "pinned_sha256": {
+    "code/first_I_three_Pfaffian_blocks.py": "67ecb5465bef5e723a4b2dc744f58970b25f2e125c03fa2376ae90d799d489b8",
+    "code/generic_skew_five_cycle.py": "3a74b249da6e11d3739b07142fb25dc647d840658abab1442cc92ba7b414deae",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_three_Pfaffian_blocks.py": "1328edfc6a046510a50fcac8aa613665c2c84096c74ace28508d645ff2dd0fa6",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_three_Pfaffian_blocks_literal.json": "f5806608753c618af335497227f53338743057cc465f7e55e3ea5f7207986d8f",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_three_Pfaffian_blocks_artinian_literal.json.gz": "2a119ca81a09bbc0987d593646067efab25618ce8d66d9ffcd5181be9cc503b0",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_cubic_syzygy_structure.json": "0fda9f43d478bbe9ca629edc83bedf6fdcb13cedd388c301f4861f9b37403abc",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_THREE_PFAFFIAN_BLOCKS.tex": "b66c959aeb625696ac975951f81d05cd55d6a0f925ce4142be3604ed030bde53"
+  },
+  "limitations": [
+    "Generic Q15 geometry only; closed special fibers need separate analysis.",
+    "Original full495Pfaffian M4 source rank upper1132 and allclosed three-linear necessities remain open.",
+    "Full AS4 classification, independent audit and novelty remain open."
+  ]
+}

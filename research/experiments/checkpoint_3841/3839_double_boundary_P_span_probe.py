@@ -1,0 +1,2 @@
+from pathlib import Path
+s=Path('work/3809_x2_v11_boundary_exact_span.py').read_text();s=s[:s.index('if m3:')];s=s.replace("q.subs(vv[11],0)","q.subs(vv[11],0).subs(vv[4],0)").replace("P=P.subs(vv[11],0)","P=P.subs(vv[11],0).subs(vv[4],0)");s+='\nif m3:\n cert=certify_polynomial_span_blocks(sources3,targets3,max_primes=12);Path("work/3839_double_boundary_P_QQ_certificate.json").write_text(json.dumps(cert,indent=2)+"\\n");print("PASS_X2_DOUBLE_BOUNDARY_P_QQ_IDENTITY",flush=True)\n';exec(compile(s,'double_boundary_probe','exec'))

@@ -1,0 +1,2 @@
+< "work/301_open_zero_data.sing";
+ideal J=I,u8-1,u9;ideal G=std(J);print("GB");print(G);write("work/301_open_y0_gb.txt",G);print("H");print(reduce(H,G));int h;ideal S;for(h=1;h<=6;h++){S=sat(J,ideal(H[h]));write("work/301_open_y0_sat"+string(h)+".txt",S);print("SAT "+string(h));print(S);}quit;

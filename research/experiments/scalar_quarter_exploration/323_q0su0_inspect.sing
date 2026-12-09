@@ -1,0 +1,2 @@
+< "work/323_N2_square_q0su0_data.sing";
+ideal G=std(I);print(G);int j;ideal Q;for(j=1;j<=2;j++){Q=sat(I,ideal(H[j]));print("SAT "+string(j));print(Q);}quit;

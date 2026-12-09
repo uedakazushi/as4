@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "scope": "All scalar +/-iI,c0 candidates with finite square-zero length-three base excluded:two complements by prior theorem,two containing-d flags by new exact growth obstruction.",
+  "new_exact_replays": [
+    {
+      "case": "fat3_flag_b_eps0",
+      "singular_version": "4.4.1",
+      "script_sha256": "86492551c4677181d7891c146428396ecef77077b4191a0d4d5b8f91dfc4b628",
+      "script": "certificates/finite_three_squarezero_flags_elimination/fat3_flag_b_eps0.sing",
+      "necessary_zero_coordinates": [
+        4
+      ],
+      "full_kernel_dimension": 15
+    },
+    {
+      "case": "fat3_flag_b_eps1",
+      "singular_version": "4.4.1",
+      "script_sha256": "29f88d7ef495bd4ebdc0a14d03c34c9f2dd0e1716b15c33aa2af944175253275",
+      "script": "certificates/finite_three_squarezero_flags_elimination/fat3_flag_b_eps1.sing",
+      "necessary_zero_coordinates": [
+        5,
+        8
+      ],
+      "full_kernel_dimension": 15
+    }
+  ],
+  "uniform_growth_quotient": "A surjects to k<a,b>/(b\u00b2);2^m distinct words oflength2m using blocks aa,ba.",
+  "dependencies": [
+    "scalar_quarter_finite_three_complement_kernels_certificate.json",
+    "scalar_quarter_finite_three_projection_geometry_certificate.json"
+  ],
+  "limitations": [
+    "Other finite-three base types,independent audit,andglobal classification remain open."
+  ]
+}

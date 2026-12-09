@@ -1,0 +1,48 @@
+{
+  "status": "PASS_ACTUAL_EIGHT_SOURCE_KNOWN15_UNIT_COMPLETION_ONE_GAUSSIAN_PIVOT_ALL_ZZ_AND_ENTIRE_PARENT_RAW_COMPRESSED_BYTE_INVERSE",
+  "parent": "work/7232_actual_six_domain_row_projection_factorized.bin.gz",
+  "parent_raw_sha256": "f45590be1c597496f7ec951213d80c4c2ea90d2d9e498c4359134d005a5ad7c5",
+  "parent_compressed_sha256": "b2aee0137c023dac32e03e885b785df58468169e43eb4ce6f34ee7c85f029a1d",
+  "entire_parent_compressed_bytes": 1262737448,
+  "child": "work/7241_actual_eight_source_completion_one_pivot_factorized.bin.gz",
+  "child_compressed_sha256": "8303b339c1df33e39933d1efebd25bf9fad0bca62bd918092e2baa8c66fe61a4",
+  "child_compressed_bytes": 1322471877,
+  "child_raw_sha256": "b5739dc487fe663def748c474d595b63da119dd26511467d8c7518eac7c7baf6",
+  "all_actual_Gaussian_ZZ_identities": 181520,
+  "actual_target_integer_plus_one_negative_count": 3,
+  "literal_pivot": "work/7241_actual_eight_source_completion_one_pivot_literal_pivot.bin.gz",
+  "literal_multipliers": "work/7241_actual_eight_source_completion_one_pivot_literal_multipliers.bin.gz",
+  "inverse_manifest": "work/7241_actual_eight_source_completion_one_pivot_inverse_manifest.txt",
+  "native_inverse_report": {
+    "status": "ENTIRE_PARENT_R15_BYTE_STREAM_RECONSTRUCTED_EXPECTED_HASH_COMPARISON_PENDING",
+    "raw_sha256": "f45590be1c597496f7ec951213d80c4c2ea90d2d9e498c4359134d005a5ad7c5",
+    "raw_bytes": 2497081721,
+    "all_input_CRC_EOF_checked": true,
+    "inverse_gaussian_columns": 643,
+    "sources_reconstructed": 641,
+    "targets_reconstructed": 3,
+    "no_unknown_polynomial_inverse": true,
+    "seconds": 139.987,
+    "child_known_unit_candidate_count": 0,
+    "child_known_unit_best_candidates": []
+  },
+  "child_nonzero_sources": 639,
+  "child_stored_sources": 640,
+  "child_rows": 285,
+  "child_target_unknown_terms": [
+    104293,
+    112910,
+    99291
+  ],
+  "scope": "One exact known-unit Gaussian prefix only. Three targets remain NONZERO; no global necessity or completeclassification.",
+  "seconds": 141.30173514201306,
+  "completion": {
+    "all_actual_full_column_ZZ_identities": 286,
+    "actual_combined_nonpivot_cell_plus_one_rejected": true,
+    "known_unit_determinant": true,
+    "source_weights": "work/7241_actual_eight_source_completion_one_pivot_completion_weights.txt",
+    "source_weights_sha256": "8d3e7143df5b7de9bf4c1710a9f9eab679898211d0dd48eccff057136b38d4e4",
+    "original_destination_snapshot": "work/7241_actual_eight_source_completion_one_pivot_original_destination.bin.gz",
+    "original_destination_compressed_sha256": "aa024347db5f48a89991e5ebf2ac5671fd9e28f93435407b4529b010e00e7f96"
+  }
+}

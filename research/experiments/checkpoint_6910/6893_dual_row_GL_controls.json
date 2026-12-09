@@ -1,0 +1,39 @@
+{
+  "status": "PASS_DUAL_ROW_GL_FORWARD_INVERSE_UNIT_DETERMINANT_RANKDROP_AND_MALFORMED_OR_CHANGED_SOURCE_REJECTIONS",
+  "cases": [
+    {
+      "case": "positive",
+      "expected_success": true,
+      "returncode": 0
+    },
+    {
+      "case": "changed_source",
+      "expected_success": false,
+      "returncode": 1
+    },
+    {
+      "case": "zero_weight",
+      "expected_success": false,
+      "returncode": 1
+    },
+    {
+      "case": "duplicate_row",
+      "expected_success": false,
+      "returncode": 1
+    },
+    {
+      "case": "target_as_source",
+      "expected_success": false,
+      "returncode": 1
+    }
+  ],
+  "rank_drop_at_g_zero_inside_SF13": {
+    "kappa": 3,
+    "tau": -1,
+    "g": "tau+1",
+    "rank_before": 2,
+    "rank_at_zero": 1
+  },
+  "unknown_g_not_inverted": true,
+  "scope": "Implementation control for invertible row transformations, not AS classification."
+}

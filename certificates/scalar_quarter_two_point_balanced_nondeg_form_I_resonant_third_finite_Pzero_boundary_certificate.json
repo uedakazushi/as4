@@ -1,0 +1,244 @@
+{
+  "status": "PASS_RESONANT_THIRD_FINITE_PZERO_EXCLUSIONS_AND_ALL_FINITE_AS_IFF_PUNIT",
+  "input_sha256": "9507703d63df3500697bd40eed044ca12aa2b82fa141c7fab3eef185b438c605",
+  "scope": "Specified third first-I resonant curve, all finite nonzero u primitive top candidates, both r/Nak and all geometric square roots. All four finite Pzero orbit representatives excluded by exact characteristic-zero ranks or A3=22; AS iff principalPf nonzero, closed classes/Aut inherited from728. No u0/infinity, crosscomponentgluing or original exhaustion/fullAS4 claim.",
+  "fresh_exact_boundary_audit": {
+    "status": "PASS_THIRD_ALL_FINITE_PZERO_TOPS_EXCLUDED",
+    "representatives": [
+      {
+        "name": "X9_Zplus6r",
+        "constant_quotient_modulus": "x^2 + (-2)",
+        "r_graph": "x",
+        "u_graph": "(-2)*x + 3",
+        "Z_graph": "6*x",
+        "eta_zero": false,
+        "all256_original_top_coefficients_regular_and_evaluated": true,
+        "exact_flattening_ranks": [
+          4,
+          4,
+          4,
+          1
+        ],
+        "pivot_columns": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        "all_pivots_full_QQ_norm_units_and_all_remainder_rows_zero": true
+      },
+      {
+        "name": "X9_Zminus6r",
+        "constant_quotient_modulus": "x^2 + (-2)",
+        "r_graph": "x",
+        "u_graph": "(-2)*x + 3",
+        "Z_graph": "(-6)*x",
+        "eta_zero": true,
+        "all256_original_top_coefficients_regular_and_evaluated": true,
+        "exact_flattening_ranks": [
+          4,
+          4,
+          4,
+          1
+        ],
+        "pivot_columns": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        "all_pivots_full_QQ_norm_units_and_all_remainder_rows_zero": true
+      },
+      {
+        "name": "X1_Zminus2r",
+        "constant_quotient_modulus": "x^2 + (-2)",
+        "r_graph": "x",
+        "u_graph": "2*x + (-3)",
+        "Z_graph": "(-2)*x",
+        "eta_zero": false,
+        "all256_original_top_coefficients_regular_and_evaluated": true,
+        "exact_flattening_ranks": [
+          3,
+          4,
+          3,
+          1
+        ],
+        "pivot_columns": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "all_pivots_full_QQ_norm_units_and_all_remainder_rows_zero": true
+      },
+      {
+        "name": "X17_Zminus34r",
+        "constant_quotient_modulus": "x^4 + (-120)*x^3 + 270*x^2 + (-120)*x + 1",
+        "r_graph": "3/224*x^3 + (-355/224)*x^2 + 213/224*x + 45/32",
+        "u_graph": "x",
+        "Z_graph": "(-51/112)*x^3 + 6035/112*x^2 + (-3621/112)*x + (-765/16)",
+        "eta_zero": false,
+        "all256_original_top_coefficients_regular_and_evaluated": true,
+        "exact_flattening_ranks": [
+          4,
+          6,
+          4,
+          1
+        ],
+        "pivot_columns": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        "all_pivots_full_QQ_norm_units_and_all_remainder_rows_zero": true,
+        "actual_relation_columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "actual_symmetric_projection_dimension": 5,
+        "degree3_relation_matrix_shape": [
+          64,
+          48
+        ],
+        "degree3_exact_rank": 42,
+        "degree3_quotient_dimension": 22,
+        "degree3_pivot_columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ]
+      }
+    ],
+    "all_four_finite_Pzero_orbit_representatives_excluded": true,
+    "first_three_fail_required_top_rank_4_6_4_1": true,
+    "fourth_uses_actual_full_contraction_relation_space_and_A3_22_not_20": true,
+    "all_finite_nonzero_third_primitive_top_candidates_AS_iff_Punit_uses_written_parent_group_extension_and_cover": true,
+    "u0_infinity_other_components_and_full_AS4": false,
+    "seconds": 10.090281156000856
+  },
+  "all_finite_nonzero_primitive_third_top_candidates_AS_iff_Punit": true,
+  "finite_class_set_and_full_Aut": "Inherited complete punctured-elliptic classification from728",
+  "u0_infinity_cross_component_gluing_original_exhaustion_full_AS4": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "This is the complete AS criterion for the specified finite-nonzero third candidate curve, not all candidates with the same coefficient projection.",
+    "At X17 the full contraction relation space must be used; the old first-six compact columns have rank five.",
+    "u0/infinity, cross-component identifications, original candidate exhaustion, fullAS4, independent audit and novelty remain open.",
+    "Nonzero scalar top ranks alone do not prove AS; X17 has (4,6,4,1) but actual A3=22."
+  ],
+  "seconds": 10.109978926999247
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS_FILTER_ON_OFF_FULL_RAW_AND_COMPACT_BYTES_IDENTICAL_AND_ZERO_STEP_COMPACT_CODEC_ROUNDTRIP_ALL_TARGET_SCALES",
+  "filter_on_off_actual_byte_matches": [
+    {
+      "retained": "work/6712_factorized_prescribed_nine_factorized.bin",
+      "duplicate": "work/6715_filtered_prescribed_nine_factorized.bin",
+      "bytes": 241530429,
+      "sha256": "6d3a808ce54254679b230b55e2a079f6a57a5afa76efc942ff89be339c67eec6"
+    },
+    {
+      "retained": "work/6712_factorized_prescribed_nine_residual.bin",
+      "duplicate": "work/6715_filtered_prescribed_nine_residual.bin",
+      "bytes": 290238839,
+      "sha256": "a1a818feb2e6b9e4dd5cee56f20a82ee25bbc99d3e58e90a3bdf60d4a09e794a"
+    }
+  ],
+  "codec_roundtrip_actual_byte_matches": [
+    {
+      "retained": "work/6712_factorized_prescribed_nine_factorized.bin",
+      "duplicate": "work/6717_factorized_codec_roundtrip_factorized.bin",
+      "bytes": 241530429,
+      "sha256": "6d3a808ce54254679b230b55e2a079f6a57a5afa76efc942ff89be339c67eec6"
+    },
+    {
+      "retained": "work/6712_factorized_prescribed_nine_residual.bin",
+      "duplicate": "work/6717_factorized_codec_roundtrip_residual.bin",
+      "bytes": 290238839,
+      "sha256": "a1a818feb2e6b9e4dd5cee56f20a82ee25bbc99d3e58e90a3bdf60d4a09e794a"
+    }
+  ],
+  "all_target_export_scales_identical": true,
+  "codec_run_is_zero_steps_not_unit_pivot_exhaustion": true,
+  "baseline_factorized_seconds": 49.36,
+  "filtered_factorized_seconds": 33.6736,
+  "baseline_arithmetic_seconds": 36.1865,
+  "filtered_arithmetic_seconds": 22.2453,
+  "removed_regenerable_negative": {
+    "path": "work/6713_actual_target_row_negative.bin",
+    "sha256": "9d7325e98415ca5a10a2bb40336e0c4144469fb788b15149e2187ff27f417db7",
+    "bytes": 290238839,
+    "reason": "Regenerable actual negative already rejected; all source files and exact mutation code retained."
+  },
+  "seconds": 10.62296339101158,
+  "scope": "Exact arithmetic implementation and compact serialization audit only. No target zero or global necessity."
+}

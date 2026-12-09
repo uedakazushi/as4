@@ -1,0 +1,23 @@
+{
+  "status": "PASS_FULL_CANONICAL_G24_COUNT_ONLY_FORECAST_NO_ACTUAL_OUTPUT_OR_EQUIVALENCE",
+  "input_raw_sha256": "c56f7808bb6782aeb7af0f28a8eae76bf4cda50dd0e77ca4741fbfaa0ed8144f",
+  "output_raw_sha256": "cd8309346825d592eb73f66e0e822530272702a2b9b2250ba4f53ac8296a1822",
+  "output_RAW_bytes": 1409596986,
+  "output_NN": 17792428,
+  "output_rows": 132,
+  "literal_trace_raw_sha256": "d50ee9d37bdb7effc136029d0e4449eb34fcf6959a51584164eea0e69a166a01",
+  "target_rows": [
+    132,
+    132,
+    132
+  ],
+  "target_NN": [
+    211230,
+    222441,
+    197997
+  ],
+  "completed_steps": 1,
+  "matrix_FD_bytes": 0,
+  "seconds": 105.60756455099909,
+  "utc": "2026-11-07T04:25:43.186602+00:00"
+}

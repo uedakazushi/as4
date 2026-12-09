@@ -1,0 +1,39 @@
+{
+  "status": "PASS_ORIGINAL_ALL_PARAMETER_Y_NECESSITIES_AND_V11_NONZERO_BOUNDARY_EXCLUDED",
+  "scope": "All rank6 original candidates obey v11*(v2-v11)=0 and z*v11*(v7+v9)=0. If z and v11 are nonzero, normalized v11=v2=1,v7=-v9 and v9!=0. Not complete candidate coverage.",
+  "input_sha256": "e03e00bbb4e2b0d19d2f7dbb44e73cbf6ffd2aaa42aaf5bddac302e89c4e4701",
+  "uniform_full_constraint_rank": 54,
+  "uniform_kernel_dimension": 12,
+  "polynomial_change_determinant": "1",
+  "original_compact_u11_equals_new_v11": true,
+  "identities": [
+    "P*v11*(v2-v11) = sum QQconstant*originalPf8*v_j*z^k",
+    "P*z*v11*(v7+v9) = sum QQconstant*originalPf8*v_j*z^k",
+    "On v11=v2=1,v7=v9=0: z*P = sum b_ij*originalSSborderPf8"
+  ],
+  "nonzero_witness_terms": [
+    1800,
+    1800
+  ],
+  "source_parameter_powers": [
+    0,
+    1,
+    2
+  ],
+  "inverted_parameters_for_two_identities": [],
+  "boundary_argument_units": [
+    "P",
+    "z",
+    "v11 for projective normalization"
+  ],
+  "consequence": "On z*v11*P!=0 normalize v11=v2=1, v7=-v9 and necessarily v9!=0.",
+  "CAS_required_for_replay": false,
+  "finite_field_required_for_replay": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Remaining chart equations, the v11=0 chart, AS candidate completeness and global classification are open."
+  ],
+  "elapsed_seconds": 3.700328081002226
+}

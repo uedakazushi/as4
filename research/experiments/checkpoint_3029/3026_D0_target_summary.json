@@ -1,0 +1,33 @@
+{
+  "status": "EXACT_D0_UNIT_MODULE_P_LINEAR_REDUCTIONS",
+  "base_units": [
+    "xi",
+    "xi-2"
+  ],
+  "basis_count": 615,
+  "source_span_complete": false,
+  "original_file_sha256": "f5c4da7d52d9ab40981eaaa1b26c0b4bc0bf1f945029f2d4f2e0d7962dded5a6",
+  "targets": [
+    {
+      "form": "v3 - v5",
+      "membership": false,
+      "residual_terms": 16401
+    },
+    {
+      "form": "v1 - v9*xi + 3*v9 - v10 + 1/2*v11*xi^2 + 2*v11*xi",
+      "membership": false,
+      "residual_terms": 16401
+    },
+    {
+      "form": "v4 + 2*v9 - v10 + 1/4*v11*xi^2 + v11*xi",
+      "membership": false,
+      "residual_terms": 16401
+    },
+    {
+      "form": "v7 - 2*v9 - v10 - 3*v11*xi",
+      "membership": false,
+      "residual_terms": 16401
+    }
+  ],
+  "omitted": "Large nonzero residual expressions and reduction traces remain scratch; generation code and basis DAG sufficient to recompute."
+}

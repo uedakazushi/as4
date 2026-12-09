@@ -1,0 +1,75 @@
+\section{対称曲線の三重根係数における全候補の排除}
+\label{sec:quarter-balanced-formI-diagonal-nthree-empty}
+\begin{theorem}
+第一形式の $(x,y,t)=(3,3,0)$ では、元の $P$ 単元・階数六候補スキームは空である。
+従って、対象とするスカラー中山 $\pm iI$ のAS正則代数は存在しない。
+同じ結論は
+\[
+ t=0,\qquad (x,y)=(3\zeta,3\zeta^2),\qquad \zeta^3=1
+ \tag{QBGIDN1}\label{QBGIDN1}
+\]
+でも成立する。
+\end{theorem}
+\begin{proof}
+まず $(3,3,0)$ を扱う。
+元の十二座標を $v_0,\ldots,v_{11}$ とし、元の巡回核から $C$ と主Pfaffian $P$ を再生成する。
+この閉値の巡回制約を独立に再計算し、階数五十四・核次元十二であることと、
+使用する十二列がその核全体に一致することも確認する。
+十五必要二次式を $Q_j$、全四百九十五個の八次Pfaffianを $\Phi_I$ とする。
+元候補上では $P$ が単元であり、既証の一様な所属式により全ての $Q_j$ も零となる。
+
+この特殊値でも、三つの一次式
+\begin{align}
+ \ell_0&=10v_0-12v_5+24v_7-12v_9,\notag\\
+ \ell_1&=-6v_0+\tfrac23v_2+8v_5-16v_7+8v_9,\notag\\
+ \ell_2&=-6v_0+v_{10}+6v_5-12v_7+6v_9
+ \tag{QBGIDN2}\label{QBGIDN2}
+\end{align}
+が必要であることを先に証明する。
+元の四次源 $S_j=Q_av_bv_c$ または $\Phi_I$ を新規生成すると、
+保存した五百五十五本の源の係数について
+\[
+ P\ell_i=\sum_j c_{ij}S_j,\qquad c_{ij}\in\mathbb Q,
+ \quad i=0,1,2
+ \tag{QBGIDN3}\label{QBGIDN3}
+\]
+が、有理数上で文字通り成立する。
+検証は選んだ小行列の行だけでなく、元の全四次多項式の全係数について行う。
+この恒等式に変数の分母はなく、従って元の $P$ 単元候補上で $\ell_i=0$ が従う。
+
+次に、最初の六添字に二添字を加えた十五個の境界Pfaffianを $F_j$ とする。
+元の三十四式
+\[
+ (Q_0,\ldots,Q_{14},F_0,\ldots,F_{14},\ell_0,\ell_1,\ell_2,P-1)
+ \tag{QBGIDN4}\label{QBGIDN4}
+\]
+に対し、保存した三十四個の有理係数多項式によって
+\[
+ 1=\sum_j a_jQ_j+\sum_j b_jF_j+\sum_i d_i\ell_i+e(P-1)
+ \tag{QBGIDN5}\label{QBGIDN5}
+\]
+を得る。この式も元の行列から作り直した全多項式で係数和を計算し、独立に検証する。
+三一次条件を仮定して元候補を縮めるのではなく、式\eqref{QBGIDN3}でその必要性を証明した後に用いる。
+実際、$P\ell_i$ の恒等式を式\eqref{QBGIDN5}へ代入すれば
+\[
+ 1=\sum_j a_jQ_j+\sum_j b_jF_j+
+       \sum_{i,j}d_ic_{ij}S_j+
+       \left(e-\sum_i d_i\ell_i\right)(P-1)
+ \tag{QBGIDN6}\label{QBGIDN6}
+\]
+となり、元の全Pfaffian・必要二次式・$P-1$ だけによる単位恒等式も明示される。
+
+もし $P$ 単元候補があれば、$P$ は座標について三次斉次なので、
+頂テンソルを非零スカラー倍して $P=1$ とできる。
+二次式、Pfaffian、三一次式の零条件はいずれも斉次なので保存される。
+すると式\eqref{QBGIDN5}により $1=0$ となる。
+基礎体は代数閉体であり、この有限型候補スキームは閉点を持たないから空である。
+AS対象に対する既証のFrobeniusグラフの必要条件 $P\ne0$ により、AS対象も存在しない。
+全係数は有理数であり、Gaussian共役により両中山符号に同じ結論が従う。
+
+最後に、既証の全射影正規化群の六次根作用
+$(x,y,t)\mapsto(r^2x,r^4y,r^3t)$、$r^6=1$ を適用する。
+$\zeta=r^2$ とすれば、その軌道は式\eqref{QBGIDN1}の三点であり、
+可逆な生成元変換は元候補スキームとAS性を保存する。
+\end{proof}
+この三点の排除を、三次被覆の判別式曲線全体の排除とは主張しない。

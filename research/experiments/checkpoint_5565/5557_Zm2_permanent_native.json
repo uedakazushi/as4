@@ -1,0 +1,112 @@
+{
+  "status": "PASS_K_DEFORMATION_Z_MINUS2_ALL_CLOSED_AS_IFF_U_NOT_4_OR_QUARTER_AND_COMPLETE_CLASSES",
+  "generic_norms": 189,
+  "generic_rank_checks": 150,
+  "localization_degree": 230,
+  "localization_factors": 29,
+  "residual_irreducible_count": 6,
+  "reciprocal_local_case_count": 3,
+  "local_units": [
+    {
+      "q_coefficients": [
+        "21",
+        "12",
+        "16"
+      ],
+      "prime": 193,
+      "u": 87,
+      "all_four_embeddings": [
+        [
+          81,
+          56
+        ],
+        [
+          81,
+          137
+        ],
+        [
+          112,
+          96
+        ],
+        [
+          112,
+          97
+        ]
+      ],
+      "all189_complete_norms_positive": true,
+      "all150_generic_rank_bounds_matched": true,
+      "edge_weights_lifted_to_char0_and_all_quotient_ranks_verified": true
+    },
+    {
+      "q_coefficients": [
+        "1864",
+        "4996",
+        "6929",
+        "4076",
+        "904"
+      ],
+      "prime": 193,
+      "u": 189,
+      "all_four_embeddings": [
+        [
+          81,
+          53
+        ],
+        [
+          81,
+          140
+        ],
+        [
+          112,
+          47
+        ],
+        [
+          112,
+          146
+        ]
+      ],
+      "all189_complete_norms_positive": true,
+      "all150_generic_rank_bounds_matched": true,
+      "edge_weights_lifted_to_char0_and_all_quotient_ranks_verified": true
+    },
+    {
+      "q_coefficients": [
+        "8",
+        "36",
+        "45",
+        "-36",
+        "72"
+      ],
+      "prime": 193,
+      "u": 168,
+      "all_four_embeddings": [
+        [
+          81,
+          30
+        ],
+        [
+          81,
+          163
+        ],
+        [
+          112,
+          79
+        ],
+        [
+          112,
+          114
+        ]
+      ],
+      "all189_complete_norms_positive": true,
+      "all150_generic_rank_bounds_matched": true,
+      "edge_weights_lifted_to_char0_and_all_quotient_ranks_verified": true
+    }
+  ],
+  "AS_iff_on_allowed_h_unit_u_not_plus_minus_one": "u!=4 and u!=1/4",
+  "non_AS_at_4_and_quarter_uses_pinned_allclosed_discriminant_exclusion": true,
+  "complete_isomorphism": "u prime equals u or 1/u",
+  "complete_classes": "u+1/u in A1 minus {-2,2,17/4}",
+  "automorphisms": "Gm",
+  "full_AS4_complete": false,
+  "seconds": 11.524191497002903
+}

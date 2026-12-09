@@ -1,0 +1,28 @@
+{
+  "status": "PASS_INACTIVE_TEMP_FIXTURE_DUPLICATES_RECLAIMED_WITH_CANONICAL_AND_BYTE_EXACT_PACKED_BACKUPS",
+  "files": [
+    {
+      "old_copy": "/tmp/as4-research/as4-kfive-jutkacgc/proof/work/5906_conditional_six_free_model.json",
+      "independent_canonical": "/workspace/as4/work/5906_conditional_six_free_model.json",
+      "complete_byte_backup": "work/8028_identical_verification_fixture_backups/57c05b4cabdf393e6b2fe4d63391d2f17e67c034d692265f7625466ee5087d65.json.gz",
+      "original_bytes": 5997647,
+      "raw_sha256": "57c05b4cabdf393e6b2fe4d63391d2f17e67c034d692265f7625466ee5087d65",
+      "backup_gzip_full_CRC_EOF_and_RAW_checked": true,
+      "canonical_untouched": true,
+      "restore_python": "import gzip,pathlib; p=pathlib.Path('/tmp/as4-research/as4-kfive-jutkacgc/proof/work/5906_conditional_six_free_model.json');p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(gzip.open('work/8028_identical_verification_fixture_backups/57c05b4cabdf393e6b2fe4d63391d2f17e67c034d692265f7625466ee5087d65.json.gz',\"rb\").read())"
+    },
+    {
+      "old_copy": "/tmp/as4-research/as4-kfive-87wme2e3/proof/work/5906_conditional_six_free_model.json",
+      "independent_canonical": "/workspace/as4/work/5906_conditional_six_free_model.json",
+      "complete_byte_backup": "work/8028_identical_verification_fixture_backups/57c05b4cabdf393e6b2fe4d63391d2f17e67c034d692265f7625466ee5087d65.json.gz",
+      "original_bytes": 5997647,
+      "raw_sha256": "57c05b4cabdf393e6b2fe4d63391d2f17e67c034d692265f7625466ee5087d65",
+      "backup_gzip_full_CRC_EOF_and_RAW_checked": true,
+      "canonical_untouched": true,
+      "restore_python": "import gzip,pathlib; p=pathlib.Path('/tmp/as4-research/as4-kfive-87wme2e3/proof/work/5906_conditional_six_free_model.json');p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(gzip.open('work/8028_identical_verification_fixture_backups/57c05b4cabdf393e6b2fe4d63391d2f17e67c034d692265f7625466ee5087d65.json.gz',\"rb\").read())"
+    }
+  ],
+  "reclaimed_original_bytes": 11995294,
+  "tmp_free_before": 110120960,
+  "tmp_free_after": 122122240
+}

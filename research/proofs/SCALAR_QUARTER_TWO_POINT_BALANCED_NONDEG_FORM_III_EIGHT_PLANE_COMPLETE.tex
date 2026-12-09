@@ -1,0 +1,99 @@
+\section{第三形式の八平面条件付き全閉値排除}
+\label{sec:quarter-balanced-form-III-eight-plane}
+本節は第三形式 $Q=bc+a^2+\lambda ac$、$\lambda\ne0$ を扱う。
+元の全域巡回核の十二座標を $v_0,\ldots,v_{11}$ とし、$s=v_{10},t=v_{11}$ と置く。
+既出の非AS族 (QBGn1) の座標を $e^{(0)}(\lambda)$ とする。
+生成元の可逆変換
+\[
+ G_\lambda=\operatorname{diag}(1,\lambda^{-1},\lambda^2,\lambda)J,
+ \qquad J=(a,d)(b,c),\qquad G_\lambda^2=\lambda I
+ \tag{QBGIII1}
+\]
+は元の射影を保つ。
+対称六式・交代六方向のフレームを $F$、その作用を
+$G_\lambda^{\otimes2}F=FM_\lambda$ と書く。
+元の交代行列を $C(v)$ とすると、第二の座標 $e^{(1)}$ は
+\[
+ M_\lambda C(e^{(0)})M_\lambda^{\mathsf t}
+ =-\lambda^2 C(e^{(1)}),\qquad
+ e^{(0)}_{10}=e^{(1)}_{10}=1,\quad
+ e^{(0)}_{11}=0,\quad e^{(1)}_{11}=-\lambda
+ \tag{QBGIII2}
+\]
+で定まる。全座標は付属入力に指定し、全六十六成分でこの式を確認する。
+$\det (M_\lambda)_{SS}=\lambda^6$ であり、全係数の分母は $\lambda$ の冪だけである。
+次の十本の一次式のうち、番号集合 $\mathcal J$ の八式だけを仮定する。
+\[
+ \begin{gathered}
+ \Psi_j=v_j-e^{(0)}_js-
+ \frac{e^{(0)}_j-e^{(1)}_j}{\lambda}t\quad(0\le j\le9),\\
+ \mathcal J=\{1,2,3,4,5,7,8,9\}.
+ \end{gathered}
+ \tag{QBGIII3}
+\]
+ここで $\Psi_0,\Psi_6$ は仮定していない。
+
+\begin{theorem}
+元の第三形式の全閉値 $\lambda\ne0$ において、八平面式
+$\Psi_j=0$、$j\in\mathcal J$ を満たすAS対象は存在しない。
+より強く、$\lambda(\lambda^2-1)\ne0$ の元の $P\ne0$ の巡回・階数六候補で
+この八式を満たすものは、射影的に $e^{(0)},e^{(1)}$ の二点だけである。
+両点は (QBGIII1) により同型な非AS代数を与える。
+\end{theorem}
+\begin{proof}
+$\lambda=\pm1$ のAS空性は、元の全候補に関する既証結果を適用する。
+以下では $B=\lambda(\lambda^2-1)$ を単位とする。
+元の二百五十六巡回制約から核を新たに構成し、階数五十四、全十二次元の核、
+保存した核との全七百九十二係数一致を確認する。
+従って、その核から作る全四百九十五Pfaffianは元の候補の必要条件である。
+
+$\delta_0=\Psi_0,\delta_6=\Psi_6$ を残した座標変換で、八仮定を主係数一で代入する。
+共通の $\lambda$ の冪を払った後、$B$ の単位だけで正規化すると、
+四変数 $\delta_0,\delta_6,s,t$ 上の四百七十六必要式 $F_i$ を得る。
+同じ処理をした主Pfaffianを $P_8$ とする。
+$P\ne0$ の条件は補助変数 $h$ により $hP_8-1=0$、
+$B\ne0$ は補助変数 $z$ により $zB-1=0$ と表す。
+
+まず全必要式、二補助式、および $s$ を源 $I_i^{(0)}$ とすると
+\[
+ 1=\sum_i U_i I_i^{(0)},\qquad
+ U_i\in\mathbf Q[\lambda,\delta_0,\delta_6,s,t,h,z]
+ \tag{QBGIII4}
+\]
+という全多項式恒等式が成立する。従って候補では $s\ne0$ であり、
+元の斉次座標を $s=1$ に規格化できる。
+全必要式、二補助式、および $s-1$ を源 $I_i^{(1)}$ とすると、さらに
+\[
+ \delta_0=\sum_i V_iI_i^{(1)},\qquad
+ \delta_6=\sum_i W_iI_i^{(1)},\qquad
+ t(t+\lambda)=\sum_i Z_iI_i^{(1)}
+ \tag{QBGIII5}
+\]
+が成立する。付属する四恒等式の非零係数は合計二十九個である。
+検証器は各源を元の核から再構成し、全係数の一致を有理数上で確認する。
+係数体 $\mathbf Q(\lambda)$ の一般点だけの消去結果は、この被覆の証明に使わない。
+
+(QBGIII5) より残る二偏差も零であり、$t=0,-\lambda$ の二点だけとなる。
+両点は元の全四百九十五Pfaffianを満たし、元の規格化で
+\[
+ P(e^{(0)})=-\frac{(\lambda-1)^4(\lambda+1)}{2\lambda^2},
+ \qquad
+ P(e^{(1)})=\frac{(\lambda-1)^4(\lambda+1)}{2\lambda^2}
+ \tag{QBGIII6}
+\]
+である。従って許容域では実際に階数六であり、存在の十分性も含めて二候補が尽くされる。
+
+(QBGIII1)--(QBGIII2) は元の四次テンソルを可逆変数変換と非零スカラー倍で結ぶため、
+実際の六関係空間、従って両代数も同型である。
+第一族については、既証の全閉値の成長障害
+\[
+ \dim (A_6)\ge88>84
+ \tag{QBGIII7}
+\]
+があるので、両方とも本研究対象のAS正則代数ではない。
+共役によって反対のスカラー中山符号にも同じ必要式・被覆・成長障害が成立する。
+\end{proof}
+
+本節の八平面式は追加仮定であり、次節の $\lambda=1/2$ のAS族が全対象での必要性に反例を与える。
+従って本節の条件付き排除を、第三形式全体のAS空性へ昇格させることはできない。
+他のパラメータでの必要性と、第三形式全体の候補被覆は別に検証する。

@@ -1,0 +1,7 @@
+ring rr=(0,r,s,T),(b,d),dp;
+minpoly=T^2-r^2+s^2-1;
+print(minpoly);
+number n=T*T-r*r+s*s-1;
+print(n);
+print("MIXED_PARAMETER_FIELD_DONE");
+quit;

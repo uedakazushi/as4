@@ -1,0 +1,61 @@
+\subsection{最大混合階数における分解三次の禁止と平方零固有点の親}
+\label{subsec:scalar-minus-zero-cyclic-parent-discriminants}
+\begin{proposition}
+負恒等の場合に反転奇作用素 $T$ が巡回なら、三次 Koszul 空間
+$(R\otimes V)\cap(V\otimes R)$ は非零の分解可能三次テンソルを含まない。
+従ってどの三つの非零元 $a,b,c\in V$ に対しても、$a\otimes b,b\otimes c$ が
+同時に元の二次関係になることはない。
+\end{proposition}
+\begin{proof}
+左右反転を三文字に作用させたとき、$a\otimes b\otimes c$ の奇成分は、
+中央位置と残る二位置との平坦化で階数一以下である。一方、対象の三次 Koszul 空間は
+$\Phi$ の一次収縮であり、四次巡回性によりその奇成分は反転奇トップの同じ一次収縮に等しい。
+$S=T^{\mathsf T}$ とし、収縮を $\ell\in W$、中央位置の評価を $v\in W$ で表す。
+四次 volume で外側の二位置を二ベクトルと同一視すれば、
+この収縮の中央平坦化は非零定数倍を除き
+\[
+            v\longmapsto S\ell\wedge v+
+             \ell\wedge\bigl(S-\tfrac12\operatorname{tr}(S)I\bigr)v .
+\]
+四因子に $S$ を作用させた和は volume にトレース倍で作用するから、
+これは $(T_1-T_2+T_3-T_4)\Omega$ の公式から従う。
+$S\ell\notin k\ell$ なら $W/k\ell$ に射影した写像が階数二である。
+$S\ell=\lambda\ell$ なら元の写像の階数は
+$W/k\ell$ 上の $\bar S-(\operatorname{tr}(S)/2-\lambda)I$ の階数に等しい。
+この三次元商は巡回 $k[S]$ 加群の商で巡回、従って各固有空間は高々一次元である。
+この場合も階数は二以上であり、主張を得る。
+\end{proof}
+
+四単純固有値 $\lambda_1,\ldots,\lambda_4$ の場合には、縮約代数における非自明な親関係が必ず存在する。
+$x_i$ を平方零固有線の生成元とし、$F_i=(\Phi(x_ix_jx_ix_k))_{j,k\ne i}$ と置く。
+$s_{ab}=x_ax_b+x_bx_a$, $a_{ab}=x_ax_b-x_bx_a$ $(a<b)$ とし、$G$ を六つの $s_{ab}$ の Gram 行列とする。
+volume を固有基底で一に正規化した反転奇作用素を使うと、$p(X)=\prod_j(X-\lambda_j)$,
+$\Delta=\prod_{a<b}(\lambda_a-\lambda_b)$ に対して
+\[
+   \det F_i\left(\det G-4^6\Delta^2/p'(\lambda_i)^2\right)=0
+                         \qquad(1\le i\le4).
+\]
+従って $\det F_i\ne0$ となる全頂点上で $p'(\lambda_i)^2$ は同じである。
+少なくとも一頂点で $F_i$ は退化し、四つの導関数平方が相異なる場合は少なくとも三頂点で退化する。
+
+\begin{proof}
+六つの対称積と六つの交代積はいずれも二次空間の基底である。混合 Gram 行列 $L$ は、
+補対 $(ab,cd)$ の位置にだけ $4\epsilon_{abcd}(\lambda_a-\lambda_b)$ を持つ。
+従って交代積の Gram 行列は $L^{\mathsf T}G^{-1}L$ である。
+$i$ を含む三辺集合を $I$ と置く。$x_i^2=0$ と巡回性により、$i$ を左側に揃えた向きで
+$\langle s_{ij},s_{ik}\rangle=\langle a_{ij},a_{ik}\rangle=2(F_i)_{jk}$。
+Jacobi の補ミノル公式で両三次行列式を比較すると主張の等式を得る。
+もし全 $p'(\lambda_i)^2$ が同じなら、$1/p'(\lambda_i)$ は一つの値とその負だけを取る。
+部分分数分解により $\sum_i\lambda_i^j/p'(\lambda_i)=0$ $(j=0,1,2)$。
+従って二個ずつの正負の固有値群に分かれ、二つの対は各々の和と二乗和が一致する。
+二対の積も等しくなるので相異なる四根に反する。
+
+$F_i$ が退化する頂点で、$P=\langle s_{ij}\rangle_{j\ne i}$,
+$Q=\langle x_ix_j-x_jx_i\rangle_{j\ne i}$ とする。いずれも三次元で $P\perp Q$ ゆえ $P^\perp=Q$。
+$K=\ker F_i$ に制限した対称積と交代積の二写像は、ともに $K\to P\cap Q$ の同型となる。
+その比は非零有限次元空間 $K$ 上の可逆作用素なので固有線を持つ。
+その元を $u\bmod kx_i$ とすれば $x_i u$ と $u x_i$ は比例し、和と差はともに零でない。
+従って親比率は $1,-1$ 以外である。ここで片側積が零の可能性を除いていない。
+\path{code/verify_scalar_minus_zero_cyclic_parent_discriminants.py} は元の反転奇作用素から
+四つの混合補行列式、局所 Gram の恒等式、固有値の三つの部分分数恒等式を検査する。
+\end{proof}

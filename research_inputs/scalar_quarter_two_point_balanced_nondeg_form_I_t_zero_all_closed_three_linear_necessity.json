@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "scope": "ALL closed characteristic-zero coefficients t=0 of first-I original Punit/rank-six candidates satisfy L0=L1=L2=0; both scalar Nakayama signs. No AS sufficiency, candidate counts or complete closed plane isomorphism classification.",
+  "limitations": [
+    "Necessity only; closed AS sufficiency and complete candidate classification remain open.",
+    "No rank constancy for arbitrary closed coefficients is inferred from the generic source rank.",
+    "Full AS4 classification, independent audit and novelty remain open."
+  ],
+  "original_matrix_canonical_digest": {
+    "canonical_sha256": "8110faf840656be840c566157b80d59de87b481522cfb077e738e8193e58e12d",
+    "source_columns": 344,
+    "all_rows": 167,
+    "integer_terms": 1348150
+  },
+  "rank_operations_decompressed_sha256": "ebd380051560f81de9140bd9c7ade676b994f8b6b28f3dc46d1887e4cc19ca64",
+  "completed_rank_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_all_closed_three_linear_necessity_rank78_certificate.json",
+  "native_replayer": "code/first_I_tzero_rank_replay.cpp",
+  "prefix_replayer_source": "research/experiments/checkpoint_4832/4828_exact_rank_operation_replayer.cpp",
+  "cover_literal": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_all_closed_three_linear_necessity_cover_literal.json.gz",
+  "minor_literal": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_all_closed_three_linear_necessity_split_minor_literal.json",
+  "rank_operations": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_all_closed_three_linear_necessity_rank_operations.txt.gz",
+  "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_T_ZERO_ALL_CLOSED_THREE_LINEAR_NECESSITY.tex",
+  "parent_slugs": [
+    "scalar_quarter_two_point_balanced_nondeg_form_I_fifteen_necessary_quadrics",
+    "scalar_quarter_two_point_balanced_nondeg_form_I_x_axis_all_closed_three_linear_necessities",
+    "scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_generic_complete",
+    "scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_finite_necessity_exceptions",
+    "scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_all_closed_three_linear_necessities"
+  ],
+  "pinned_sha256": {
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_T_ZERO_ALL_CLOSED_THREE_LINEAR_NECESSITY.tex": "e9c99519b7cf62be24967655ee039f74f60ae140b7ebf31c0eed1d682d6cc9a2",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_all_closed_three_linear_necessity_rank78_certificate.json": "2007b355279a713584e8f70808899cd059673cbbb48346edd2f88f14ca230e45",
+    "research/experiments/checkpoint_4832/4828_exact_rank_operation_replayer.cpp": "fcd2d622ae8d50d8ee623a55aadc95fe0eea58b2fa1acea2f918955f94307270",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_all_closed_three_linear_necessity.py": "b42e2e397394b42d3fc55ccfecadb1292f5b0c76c51f241334417e7839397568",
+    "code/first_I_tzero_original_source.py": "7a57ed24ca371b2cf8c074a6b2f8b9779e55437c3c9b67584a067a426d45eb86",
+    "code/first_I_tzero_rank_IO.py": "92353acd3a602c3224a5b82d927b476a7b41e607f0a82b44863b69fbe62fab4f",
+    "code/first_I_tzero_target_memberships.py": "556321f909cd409d6ae21e7bda3dea130642b0470702bca10d1531d7f2abd789",
+    "code/first_I_tzero_exception_cover.py": "ad19becb2e3b979c163745cd64af2058d22a0fccfe1ebb73dbc1b725558698d0",
+    "code/first_I_tzero_split_minor.py": "1c01a847604b8c235b858b93e0d686a84e94d586a933eb6e8cb6db8a26a42216",
+    "code/first_I_tzero_rank_replay.cpp": "d42bf2fa54adf224f4be4c0c796fae42998a710ed55a73e0cf1d89c334b7df9a",
+    "code/first_I_tzero_rank_replay_controls.py": "380114ab4da9c5b5b4c69330b1edc28096186ad9a96a14684642ec4ac0ca9558",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_all_closed_three_linear_necessity_cover_literal.json.gz": "942ce731e88a90a968e08f5debda92b7c62dbe6ace41983aa4f279862c011fdc",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_all_closed_three_linear_necessity_split_minor_literal.json": "ad0bfbf5fb32e4cf57c27bae4ba210034d069c840dd30d56d53b48d966232630",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_all_closed_three_linear_necessity_rank_operations.txt.gz": "dc54e4db23c1b69e3a49387f55c566d768e9e475e284efba4bc8241377866d1d",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_fifteen_necessary_quadrics.json": "5f49b4214c114ee0818528d42414e42b91f886318cc34151ea223ce5c424f55b",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_fifteen_necessary_quadrics_certificate.json": "dffb0f58c2e888d7cc0063646ca765386aa2f69aa8af5db9bb302201362bca0e",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_FIFTEEN_NECESSARY_QUADRICS.tex": "419e9254e488a30dba995db8e00a5b3041df74c1115653cc58d681dc134f9841",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_x_axis_all_closed_three_linear_necessities.json": "296bfd83a7aa4480242694d7348c9a94efbf81e729696fc85467e3a83dfca119",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_x_axis_all_closed_three_linear_necessities_certificate.json": "b89b2f2911883c612501eb068356346be8fc9afcf1984972bccbebbbc4a7df89",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_X_AXIS_ALL_CLOSED_THREE_LINEAR_NECESSITIES.tex": "34ed417b3f0410051df4e4b25aee3f98284d277e54842ae72589ce8d8440981b",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_generic_complete.json": "ecb3ee2a1c5016d5e654e76a2dbb7821295ecde6fed6f8c655f7d127c606ae7a",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_generic_complete_certificate.json": "07b943ade1e1568c9eabe395d2bd5bab30fea636f7822bf301953b2949ab5507",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_T_ZERO_PLANE_GENERIC_COMPLETE.tex": "1f08194df297ca0a9324d71d3caeed631e45ae65356aaf459bc3e432a8f7850f",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_finite_necessity_exceptions.json": "79e6776ffd9ee780cde76c1fe226c5204245aaaa5aebad0f8852e19f9adfe54d",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_finite_necessity_exceptions_certificate.json": "2b26f317ea0582895f3ba19bd761109d5c1e5cb161c2268475568f18384a74d1",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_T_ZERO_PLANE_FINITE_NECESSITY_EXCEPTIONS.tex": "46a61656f3ae17564b52d00d0516aeac99d5e5d69e6cd79126d9336a558f9bfc",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_all_closed_three_linear_necessities.json": "0de9082ba2639aaf53e8993897bb9087b2fb5137ea106b24faf9e0286fb8c8ff",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_all_closed_three_linear_necessities_certificate.json": "a6a7c358641cc7d399e22d0ef31a4594775f97063996fd381d545776a641cb39",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_DIAGONAL_ALL_CLOSED_THREE_LINEAR_NECESSITIES.tex": "0eab4ba66929272402b5b04717c1b3a9d9588b89461bea831e150a7eeeac78f0"
+  }
+}

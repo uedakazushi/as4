@@ -1,0 +1,93 @@
+\section{両反射曲線の既知極を除く全閉三次階数117}
+\label{sec:first-I-Q3-reflected-uniform-rank}
+
+本節の$C_3$と$M$は定理\ref{thm:first-I-Q3-exact-small-matrix-rank}のものである。
+特に$C_3$は元候補の可換係数環における$135$本の$w_jQ_i$の行列であり、
+AS代数の三次Hilbert値とは区別する。
+$T$は同定済みの$19$原始scalar因子の積とする。
+
+\begin{theorem}\label{thm:first-I-Q3-reflected-uniform-rank}
+$S_{21}$の全因子と$T$が非零である両反射曲線
+$\widehat F_{15}=0$、$\widehat F_{38}=0$の全閉係数対で、
+\[
+ \operatorname{rank}M=22,\qquad \operatorname{rank}C_3=117.
+\]
+一般点だけでなく、以下の小行列式の最高次係数が退化するfiberも含む。
+\end{theorem}
+
+\begin{lemma}[次数・整数上界による行列式の厳密復元]
+\label{lem:first-I-integer-grid-determinant}
+$A=(a_{ij})\in\mathbb Z[k,\tau]^{n\times n}$について、
+$d_k=\sum_i\max_j\deg_k a_{ij}$、$d_\tau=\sum_i\max_j\deg_\tau a_{ij}$とする。
+$L_{ij}$を$a_{ij}$の全整数係数の絶対値の和とし、
+\[
+ B=1+\left\lfloor\sqrt{\prod_i\sum_jL_{ij}^2}\right\rfloor.
+\]
+相異なる素数$p>d_k,d_\tau$において、各座標$d_k+1,d_\tau+1$点の
+全直積格子上で$\det A$を計算・補間すれば、その法$p$の全係数が定まる。
+素数積$N>2B$なら、全係数のbalanced CRT復元は$\mathbb Z$上の$\det A$と一致する。
+\end{lemma}
+\begin{proof}
+行列式の各座標次数は$d_k,d_\tau$以下である。
+複素単位二重円上では$|a_{ij}|\leq L_{ij}$なので、Hadamardの不等式により
+$|\det A|\leq\sqrt{\prod_i\sum_jL_{ij}^2}<B$となる。
+二変数のCauchy係数公式により、各整数係数の絶対値も$B$以下である。
+有限体上の相異なる格子点はこの次数範囲の多項式を一意に定める。
+各係数について区間$[-B,B]$内の整数は法$N>2B$で高々一つなので結論する。
+整数多項式の恒等式を得た後は、任意の標数零の体へ移せる。
+\end{proof}
+
+\begin{proof}[定理の証明]
+$M$の二組の$22$列を選ぶ。各正方行列の行・列の非零整数contentだけを除き、
+$A^{(0)},A^{(1)}$を得る。これらのcontentは全て標数零で可逆である。
+列番号、全contentと全整数係数は固定入力から毎回再生成する。
+補題の具体的な上界とCRT法は次の通りである。
+\[
+\begin{array}{c|c|c|c|c}
+ & (d_k,d_\tau)&B\text{のbit長}&\text{素数数}&N\text{のbit長}\\\hline
+A^{(0)}&(197,196)&731&25&750\\
+A^{(1)}&(219,196)&782&27&810
+\end{array}
+\]
+各素数は$10^9<p<2^{30}$の相異なる素数である。
+各法で全格子を計算し、$N>2B$を整数で直接確認して全係数を復元する。
+したがって、以下は有限点からの推測ではなく、整数多項式の行列式恒等式である。
+
+$S_{21}$および$T$の因子だけからなる単元倍を除くと、第一行列式の非定数因子は
+\[
+\begin{split}
+ a_2&=4\tau^2-13\tau+12,\\
+ a_4&=83\tau^4-608\tau^3+1536\tau^2-1536\tau+512,\\
+ b_{22}&=k^2\tau^2-16k^2\tau+20k^2
+             +2k\tau^2-11k\tau+14k-3\tau+2
+\end{split}                                                        \tag{Q33}
+\]
+の各一乗だけとなる。第二行列式の残余$R$は双次数$(14,16)$の明示的整数多項式であり、
+その全係数と元行列式への積恒等式を証明書に固定する。
+単元として除いた全因子は毎回既知の局所化に属することを照合する。
+
+$M$の階数が$22$未満なら、両行列式が零である。
+従って$H\in\{a_2,a_4,b_{22}\}$の一つについて$H=R=0$となる。
+各$H$と各反射曲線$\widehat F$に対し、
+\[
+ \gcd\bigl(\operatorname{Res}_{\tau}(H,R),
+           \operatorname{Res}_{\tau}(H,\widehat F)\bigr)
+ =\begin{cases}1&H=a_2,a_4,\\ k^2&H=b_{22}\end{cases}           \tag{Q34}
+\]
+を$\mathbb Z[k]$で正確に再計算する。非零整数contentは無視してよい。
+共通零ならこれら二resultantも零であるため、前二者は不可能であり、後者は$k=0$だけを残す。
+これは$S_{21}$で除外される。最高次係数を一度も逆にしていないので、
+次数低下するfiberをこの消去で落としていない。
+よって対象開集合の全閉点で$\operatorname{rank}M=22$である。
+前の点ごとの構造帰着$\operatorname{rank}C_3=95+\operatorname{rank}M$から結論する。
+\end{proof}
+
+\paragraph{検証範囲と次の義務。}
+\path{code/verify_first_I_Q3_reflected_uniform_rank.py}は元の固定$50$源から$M$を再生成し、
+両行列式を全格子・全素数で新しく復元する。
+さらに六つの整数点で直接整数行列式と比較し、全九resultantを標数零で再計算して、
+独立$18$有限体Sylvester行列式とも照合する。
+固定証明書は\path{certificates/first_I_Q3_reflected_uniform_rank.json.gz}である。
+元$15$二次forward恒等式・全$50$正S恒等式は前節の独立検証を依存として保持する。
+$T=0$の既存AS排除定理への明示的な接続と、他の正規化ゲートの全閉被覆は別に必要である。
+AS排除済みの相異なる対象数は二十三数体$4735$対のままで、全AS4分類は未完である。

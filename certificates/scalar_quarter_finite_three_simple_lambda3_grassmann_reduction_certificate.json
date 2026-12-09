@@ -1,0 +1,215 @@
+{
+  "status": "PASS",
+  "scope": "All lambda111 rank-six topswithPfSS!=0 lie inF_nonzero orodd Grassmann charts,with11/10freecoordinates. No regularity or full classification claim.",
+  "five_exact_QQ_saturation_identities": [
+    {
+      "certificate": "odd_quadratics",
+      "exact_identities": 2
+    },
+    {
+      "certificate": "even_quadratics",
+      "exact_identities": 3
+    }
+  ],
+  "Grassmann_coordinate_determinant": "-1/65536",
+  "Pfaffian_ratios": [
+    "-1/4",
+    "1/4",
+    "-1/4",
+    "1/4",
+    "-1/4"
+  ],
+  "S3_actions": [
+    {
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "B_upper": [
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9"
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "B_upper": [
+        "-b0",
+        "-b1 + b4",
+        "-4*b1 + b2 - 2*b3 + 4*b4 - b5 + 2*b6",
+        "-b3 + b6",
+        "b4",
+        "4*b4 - b5 + 2*b6",
+        "b6",
+        "-b7 + 2*b8",
+        "b8",
+        "4*b8 - b9"
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "B_upper": [
+        "-b0",
+        "b4 - b5/4 + 3*b6/8",
+        "-b5",
+        "-b6",
+        "b1 - b2/4 + 3*b3/8",
+        "-b2",
+        "-b3",
+        "-b7 + 3*b9/8",
+        "-b8 + b9/4",
+        "b9"
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "B_upper": [
+        "b0",
+        "b5/4 - b6/8",
+        "-4*b4 + b5 - 2*b6",
+        "-b6",
+        "-b2/4 + b3/8 + b5/4 - b6/8",
+        "4*b1 - b2 + 2*b3 - 4*b4 + b5 - 2*b6",
+        "b3 - b6",
+        "b7 - b8/2 - 3*b9/8",
+        "-b9/4",
+        "4*b8 - b9"
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "B_upper": [
+        "b0",
+        "b1 - b2/4 + 3*b3/8 - b4 + b5/4 - 3*b6/8",
+        "4*b1 - b3/2 - 4*b4 + b6/2",
+        "-b3 + b6",
+        "b1 - b2/4 + 3*b3/8",
+        "4*b1 - b3/2",
+        "-b3",
+        "b7 - 2*b8 + b9/8",
+        "-b8 + b9/4",
+        "-4*b8"
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "B_upper": [
+        "-b0",
+        "-b2/4 + b3/8",
+        "-4*b1 + b3/2",
+        "b3",
+        "-b2/4 + b3/8 + b5/4 - b6/8",
+        "-4*b1 + b3/2 + 4*b4 - b6/2",
+        "b3 - b6",
+        "-b7 + b8/2 - b9/8",
+        "-b9/4",
+        "-4*b8"
+      ]
+    }
+  ],
+  "odd_orbit_rank": 6,
+  "even_quotient_orbit_rank": 3,
+  "zero_B_PfSS_identically_zero": true,
+  "even_only_QQ_unit": {
+    "case": "even_only_B_boundary",
+    "singular_version": "4.4.1",
+    "script_sha256": "53ab826674d144c20aadcdcf6d23307fb9d2ad230717811312f1681267ab77b3",
+    "script": "certificates/finite_three_simple_lambda3_grassmann/even_only_B_boundary.sing"
+  },
+  "remaining_charts": {
+    "F_nonzero": {
+      "B_upper": [
+        "1",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b0*b4 - b1*b3",
+        "b0*b5 - b2*b3",
+        "b1*b5 - b2*b4"
+      ],
+      "V": [
+        "2*b0*b4 - b0*b5 - 2*b1*b3 - b1*b5/2 + b2*b3 + b2*b4/2 - y4/2 + 4",
+        "-2*b0*b4 + b0*b5 + 2*b1*b3 - b2*b3 - y2/2 - 4",
+        "-16*b0 - 2*b2 + 8*b3 + 2*b4 - b5 - 2*y3",
+        "16*b0 + 4*b2 - 8*b3 - 2*b4 - b5 + 2*y0 + 2*y3",
+        "4*b1 - 2*b2 - 4*b4 + 2*b5 + 2*y0",
+        "y0",
+        "-4*b0*b4 + 2*b0*b5 + 4*b1*b3 + b1*b5/2 - 2*b2*b3 - b2*b4/2 - y2/2 + y4/2 - 4",
+        "16*b0 + 2*b2 - 2*b4 + b5 + 2*y3",
+        "-16*b0 + 4*b1 - 6*b2 + 2*y1",
+        "-16*b0 - 4*b2 + 2*b4 - b5 + 2*y1 - 2*y3",
+        "y1",
+        "12*b0*b4 - 10*b0*b5 - 12*b1*b3 - b1*b5 + 10*b2*b3 + b2*b4 + y2 - y4 + 16",
+        "y2",
+        "y3",
+        "y4"
+      ]
+    },
+    "odd": {
+      "B_upper": [
+        "0",
+        "1",
+        "b0",
+        "b1",
+        "b2",
+        "b0*b2",
+        "b1*b2",
+        "b3",
+        "b4",
+        "b0*b4 - b1*b3"
+      ],
+      "V": [
+        "-b0*b4/2 + b1*b3/2 + 2*b3 - b4 - y4/2",
+        "-2*b3 + b4 - y2/2",
+        "2*b0*b2 - b1*b2 - 2*b1 + 8*b2 - 2*y3 - 16",
+        "-2*b0*b2 - b1*b2 + 4*b1 - 8*b2 + 2*y0 + 2*y3 + 16",
+        "-4*b0*b2 + 4*b0 + 2*b1*b2 - 2*b1 + 2*y0",
+        "y0",
+        "b0*b4/2 - b1*b3/2 - 4*b3 + 2*b4 - y2/2 + y4/2",
+        "-2*b0*b2 + b1*b2 + 2*b1 + 2*y3 + 16",
+        "4*b0 - 6*b1 + 2*y1 - 16",
+        "2*b0*b2 - b1*b2 - 4*b1 + 2*y1 - 2*y3 - 16",
+        "y1",
+        "-b0*b4 + b1*b3 + 12*b3 - 10*b4 + y2 - y4",
+        "y2",
+        "y3",
+        "y4"
+      ]
+    }
+  },
+  "limitations": [
+    "Both remainingcharts needcandidateclassification/regularity/exclusion/fullisoAut.",
+    "Globalclassification,independentaudit,andnoveltysearchremainopen."
+  ]
+}

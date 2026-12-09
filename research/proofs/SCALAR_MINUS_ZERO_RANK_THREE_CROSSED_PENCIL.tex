@@ -1,0 +1,114 @@
+\subsection{交差積の射影鉛筆の全排除}
+\label{subsec:minus-one-square-crossed-pencil}
+\begin{theorem}\label{thm:minus-one-square-crossed-pencil}
+(SR3-1) の真正な一平方方向の対象に $N=\langle yz,zy\rangle$ はない。
+\end{theorem}
+\begin{proof}
+$W=ky+kz$ とする。$y,z$ の持ち上げにそれぞれ $x$ の倍数を加えて、二関係を
+\[
+ yz=Pzx+Axy+B xz+h p,\qquad
+ zy=Qyx+Cxy+D xz+k p,\qquad p=x^2
+ \tag{CP}
+\]
+と書ける。実際最初の $yx$ と二番目の $zx$ の係数を消せばよい。
+次数三で $W$ 三文字の重なりは $yzy,zyz$ である。
+その二文字 $W$ 成分は $xN,Nx$ を法として
+\[
+\begin{aligned}
+ T_1&=Axyy+Pzxy-Cyxy-Dyxz-Qyyx,\\
+ T_2&=Dxzz+Qyxz-Azxy-Bzxz-Pzzx .
+\end{aligned}
+\]
+両端の $xyy,yyx,xzz,zzx$ と中央の各語の係数をみると、
+独立にならないのは $P=Q=A=D=0,\ BC=0$ の場合だけである。
+実際一方だけが端成分を持つ場合は他方が非零なら独立、いずれも端成分が無ければ
+$-Cyxy,-Bzxz$ の二行である。両方が端成分を持てばその支持は互いに素である。
+従属時は $y,z$ の交換も用い $zy=kp,\ yz=Bxz+hp$ としてよい。
+$yzy$ の結合則から $p(Bkx+(h-k)y)=0$ で、補題\ref{lem:minus-one-square-pencil-ann}より $Bk=0,h=k$。
+$B=0$ は純交換子を与える。$B\ne0$ なら $h=k=0$ で $(y-Bx)zy\in MH\cap HM$ が非零となる。
+従って真正なら $T_1,T_2$ は独立である。
+
+そのとき $F/(M)$ の三次で $W$ 一文字以下の関係は無い。
+実際、三文字の最高部が消えると二つの重なりだけが残り、二文字部で $xN,Nx$ を除いても両者は独立である。
+従って $[p,y],[p,z]$ が独立で、(OS) より三次の追加関係はこの二行で尽きる。
+$B_0=A_0/(p)=T(x,y,z)/(x^2,\text{(CP) の $p=0$ の二式})$ は多項式増大であり、
+\[
+ \dim (B_0)_4=\dim(A_0)_4-\dim(pA_0)_4\ \ge\ 22-7=15 .
+ \tag{CF}
+\]
+ここでは $p$ の正則性を仮定していない。
+
+\paragraph{四次下界と指数増大で残る表示}
+以下 \cite[補題9.2の証明、(9.3)--(9.5)]{IS18} の四次の消去を使う。
+同文献の $(x,y,z)$ はここでは $(y,z,x)$、同文献の $(a,b,c,d,p,q)$ は
+$(A,B,C,D,P,Q)$ に当たる。必要なのは (CF) であり、同文献の分類定理を適用するために
+$B_0$ の Hilbert 級数を先に指定することはしない。
+$y,z$ の交換と反対環を取れる。反対環で持ち上げを選び直すと $(A,B,C,D,P,Q)$ は
+$(Q,-B,-C,P,D,A)$ になる（同文献 (9.4)）。$p$ の係数は引き続き任意としてよい。
+
+$PQ\ne0$（または反対環でこれに帰着する $AD\ne0$）なら、拡大縮小で $P=Q=1$。
+同文献 Case 1 の正規語は次数四で残り十六、その間の二行 $r_1,r_2$ は $B\ne0$ または $C\ne0$ なら独立である。
+$B=C=0$ のとき残る四座標の行は $(-D,1,-AD,A),(1,-A,D,-AD)$ となる。
+(CF) から階数は高々一、よって $A=D=\eta$, $\eta=\pm1$ である。
+検算では $zxyx$ の係数一の行で他方を消すと、残差の $yxzx,zxzx,yxyx,xzxy$ 成分は
+$1-AD,-B,-AC,A^2-AD$ となる。得た二表示を (I) と書く。
+
+$PQ=AD=0$ とする。$P,Q,A,D$ のいずれかが非零なら、文字交換と反対環でその係数を $Q$ に持って来られる。
+実際、文字交換は $P,Q$ と $A,D$ をそれぞれ交換し、(9.4) は二組を入れ替える。
+従って $Q=1,P=0$、かつ $A=0$ または $D=0$ としてよい。
+$A=0$ の場合、同文献 Case 3a の次数四では十七の語から三行を引き、
+$D\ne0$ または $BC\ne0$ でその三行は独立なので $D=0,BC=0$ が必要である。
+$B=0$ では $y=0$ とした商 $T(x,z)/(x^2)$ が指数増大する。従って $B\ne0,C=D=0$ である。
+残りで $P=Q=A=D=0$ とする。この場合は重なりの独立性から $BC\ne0$ が必要だが、
+\[
+             B_0=T(x,y,z)/(x^2,yz-Bxz,zy-Cxy)
+\]
+は指数増大である。実際この三つの移動に $yxy,zxz\mapsto0$ を加えれば完備である。
+後二行は $yzy,zyz$ の重なりから従い、それ以外の非自明な重なりは
+二つの零または $x^2$ を含む語へ簡約される。$yxzx$ と $yyxzx$ の連結語には左辺が現れず、互いに異なる。
+
+最後に $Q=1,P=D=0$ で $A\ne0$ の場合を扱う。同文献 Case 3c の十七語・三行の行列は
+$C\ne0$ で階数三であり (CF) に反する。$C=0$ で $B=0$ なら再び $y=0$ の商が指数増大する。
+従ってこれらの残りは全て $Q=1,B\ne0,P=C=D=0$。$y$ の拡大縮小で $B=1$ とし、$t=A$ と書く。
+この表示を (II) とする。$t=0$ も含み、根の位数について制限を課していない。
+なお同文献 Case 3a の $P=A=Q=B=0,C=D=1$ に対する四次元数十四の記述は使わない。
+この点では次数四の八十一語に三つの二次関係を全位置で課した行列の階数は六十六で、実際の次元は十五である。
+(9.4) と文字交換で $(A,B,C,D,P,Q)=(0,-1,0,0,0,1)$ に移り、上記 (II) の $t=0$ に含まれる。
+
+
+\paragraph{候補 (I), (II) の三次条件}
+$\delta x,\delta y,\delta z$ の交換子基底 $[y,z],[z,x],[x,y]$ における対称行列を $G$ とする。
+$[p,y],[p,z]$ を課した $F/(M)$ で $\delta p$, $\delta M$ が零となる必要がある。
+$G_{11}=a$ とおくと、その線形条件は各行で次の行列だけを許す。
+\[
+\begin{array}{c|c|c}
+ & (yz,zy) \text{ の右辺から }(hp,kp)\text{ を引いたもの} & G/a\\\hline
+ (\mathrm I+) &(zx+xy,\ yx+xz)&
+ \left(\begin{smallmatrix}1&-1&-1\\-1&1&1\\-1&1&1\end{smallmatrix}\right)\\
+ (\mathrm I-) &(zx-xy,\ yx-xz)&
+ \left(\begin{smallmatrix}1&0&0\\0&-1&-1\\0&-1&-1\end{smallmatrix}\right)\\
+ (\mathrm {II}) &(txy+xz,\ yx)&
+ \left(\begin{smallmatrix}1&1/2&-(t+1)/2\\1/2&0&-1/2\\-(t+1)/2&-1/2&t\end{smallmatrix}\right)
+\end{array}
+\]
+$G$ が零なら $\delta x\ne0$ に反するため、実際 $a\ne0$。
+計算手順は、$yz,zy$ を (CP) で、$yxx,zxx$ を $xxy,xxz$ で移し、
+$yzy,zyz$ の二簡約の差の先頭語を (I) では $yyx,zzx$、(II) では $yyx,yxz$ として消す。
+次数三で必要な差はすべて入っており、ピボットは単元である。
+$G$ の上三角を順に $(a,m,n,b,j,c)$ と書く。
+$\delta p$ の $xzx,xyx$ の二成分で (I+) は $m=n=-a$、(I-) は $m=n=0$、
+(II) は $m=a/2,n=-a(t+1)/2$ を得る。
+次に (I) の一つ目の関係の導分で $zxz,yxz,xzx$、(II) の二つ目で $zxz,xyy,xyx$ を比較すれば
+残る三係数が表の通り決まる。これらの係数と全成分の逆代入は
+\path{code/verify_scalar_minus_ternary_crossed_pencil.py} で $h,k,t$ を不定元として再現する。
+
+(I+) は $\operatorname{rank}G=1$ なので余因子二次式 $\Theta=0$、$v^2=p$。
+しかも $\{v,x\}=a(h-k)p$ である。(I-) では $L=y-z$ が $G$ の核方向で
+$\Theta=-a^2 L^2$、$\delta x=-a\{x,L\}+a(h-k)p$。従って $w=v+aL$ は $w^2=p$ で
+$\{w,x\}=a(h-k)p$ を満たす。
+(II) では $L=x+(t-1)y+z$ が核方向で $\Theta=-a^2 L^2/4$。
+$\delta x=(a/2)\{x,L\}+a(h-k-1)p$ より $w=v-aL/2$ も $w^2=p$、
+$\{w,x\}=a(h-k-1)p$ を満たす。
+いずれも（最初では $w=v$）$\{w,x\}=s p$ と書いて $1+s\lambda+\lambda^2=0$ の根を取れば
+$(w+\lambda x)^2=0$。非零な次数一の元が平方零であることは有限 Koszul 双対に反する。
+\end{proof}

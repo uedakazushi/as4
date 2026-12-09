@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/1484_lambda3_onezero_cross_rank_uniform.py", line 13, in <module>
+    assert safe,(name,'Noallsafe minor found');out.append({'case':name,'rank':5,'safe_minor':safe[0],'pivots':piv});print('UNIFORM_CROSS_RANK_PASS',name,safe[0],flush=True)
+           ^^^^
+AssertionError: ('finite_generic', 'Noallsafe minor found')

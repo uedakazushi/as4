@@ -1,0 +1,18 @@
+{
+  "status": "REGENERABLE_OLD_INPUT_CACHE_REMOVED_AFTER_CURRENT_CHILD_TRACE_AND_EXACT_ROOT_REPLAY_PARENT_RESTORE_IN_PROGRESS",
+  "time_utc": "2026-11-05T19:52:07.701132+00:00",
+  "path": "work/6919_actual_unknown_divisor_pivot_factorized.bin.gz",
+  "bytes": 759906528,
+  "sha256": "ac217145892c09e200849d02678a4b7ae1c016cdcc610dbc2365f9ed176d93a2",
+  "uncompressed_sha256": "2ae8b1a537f243d551540bc2ba759b56ea4be7b2618ec061dc4a2f69905af291",
+  "last_verified_current": "work/6954_after_failed_export_retry_factorized.bin.gz",
+  "actual_verified_root_replay": "work/6977_actual_root_literal_replay_factorized.bin.gz",
+  "root_full_bytes_binding": "work/6979_actual_root_literal_replay_full_bytes_binding.json",
+  "regeneration": [
+    "6972:initialfourrowprojectionzero-pivots fromroot6977 using6980literalfile ->original6912; match6915outputfullrawSHA",
+    "6916:exactdivisoronepivot using6919choice fromrestored6912 ->original6919; match6960sourcefullrawSHA"
+  ],
+  "literal_unknown_pivot_and_all_multipliers": "work/6919_actual_unknown_divisor_pivot_literal_pivot_and_multipliers.json.gz",
+  "formal_inputs_unchanged": true,
+  "reason": "Space for exact regeneration audit and next row-projected prefix. Current child and source6886 remain; all recorded operators and exact hash bindings retained."
+}

@@ -1,0 +1,49 @@
+\begin{proposition}\label{prop:moduli-jordan22-alternating-limit}
+真の中山が固有値一で型 $(2,2)$ の交代先頭表
+（分類稿 \texttt{thm:quadruple22-alternating-orbits}）では、
+D の第一行の全通常像が十六次元成分 $Z_{31,\mathrm{II}}$ に入る。
+他の全行も既認定成分に含まれる。
+\end{proposition}
+\begin{proof}
+D の第一行で分類稿の $T=3k\ne0$ とする。標準 CY untwist の生成元を $a,u,b,c$ と書くと
+$a$ は中心で、残る三関係と単冪標識は
+\[
+ [u,b]=kab,\qquad[c,b]=-a^2+kb^2,\qquad
+ [u,c]=k\{b,u\}-kac,\qquad Nu=a,\ Nc=b,\ Na=Nb=0 .
+\]
+分類稿の四次係数 $(c_0,c_{12},c_{13},c_{15},c_{16})=(1,-k,-1,k,1)$
+（他は零）の二文字縮約でこの表示を得る。
+
+$s$ を変形変数、$w=b-su$ とし、$a$ を中心に保って
+\[
+ [u,b]=kaw,\quad
+ [c,b]=-a^2+ksac-kb^2/2+3kw^2/2,\quad
+ [u,c]=k\{b,u\}-kac-3ksu^2/2
+\]
+と置く。$D_su=a$, $D_sc=b$, $D_sb=sa$, $D_sa=0$ とする。
+$s\ne0$ で $x=a,y=b/s,z=c/s,t=w$ に換えれば $D_s$ は $z\mapsto y\mapsto x$
+を持つ長さ三の鎖で $t$ を固定する。三交換子は
+定理\ref{thm:moduli-jordan31-cy-second}の (JC2) の
+$(b,f,j,l,m,n)=(k/2,-3k/(2s^2),0,0,-1/s,1/s^2)$ そのものである。
+従って一般点で $\exp(D_s/4)$ により twist した代数は $Z_{31,\mathrm{II}}$ に入る。
+固定基底で $D_s^3=0$ なので指数とその逆は $s$ の多項式である。
+六関係は単元小行列式を持ち、$s=0$ で元のテンソルの関係射を回復する。
+\path{code/verify_moduli_jordan22_alternating_limit.py} はこの小行列式、全列、
+基底変換と導分を $k$ を不定元のまま検算する。
+
+残る行では分類稿 \texttt{prop:quadruple22-alternating-aut} の $3\times3$ 行列 $L$ を使う。
+A,B,C、D の第二から四行、E の第二、三、五、七から九行ではそれぞれ
+$\operatorname{rank}L\le2$ である。実際 A は階数一、B は二つの対角係数だけ、
+C は二つの像ベクトルだけを持つ。D のこれらの行は $T=0$ で第三行が零、
+E で $G=2Bxy$ の第二、三行は $T=0,3B$ により三係数の一つが消える。
+E の第五行は像が二方向、最後の三行は $L=0$ である。
+核の非スカラー剪断と中山の剪断は二次元鉛筆を張り、CY untwist でも作用する。
+可逆な剪断を標準化すればこの鉛筆は対角型または単一 Jordan 型なので
+定理\ref{thm:moduli-diagonal-pencil}, \ref{thm:moduli-short-jordan-pencil}が適用できる。
+E の第一、第六行では $H=0$ で二つの面の同時対角倍率があるから重み $0011$ の被覆に入る。
+E の第四行では $H=0$, $G=x^2$ なので、同じ上三角単冪を両面に作用させた導分 $M$
+が CY untwist に残る。$N,M$ は可換、$M^2=N^2=0$, $NM\ne0$ である。
+従って $N+rM$ は $r\ne0$ で型 $(3,1)$、その指数 twist は
+定理\ref{thm:moduli-jordan31-cy}の六つの相対成分の一つに入り、
+$r=0$ への特殊化もこれらの和に含まれる。
+\end{proof}

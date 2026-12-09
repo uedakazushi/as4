@@ -1,0 +1,59 @@
+FRESH_ORIGINAL_TZERO_QQ_SOURCE_MATCH 0 0 0.04266739502782002
+FRESH_ORIGINAL_TZERO_QQ_SOURCE_MATCH 150 298 0.07970561599358916
+FRESH_ORIGINAL_TZERO_QQ_SOURCE_MATCH 300 585 0.1269559669890441
+FRESH_ORIGINAL_TZERO_QQ_SOURCE_MATCH 450 909 0.17458564700791612
+FRESH_ORIGINAL_TZERO_QQ_SOURCE_MATCH 600 1214 0.3628424520138651
+FRESH_ORIGINAL_TZERO_QQ_SOURCE_MATCH 750 1511 1.1802902460331097
+FRESH_PYTHON_QQ_UNIT_PREFIX 50 [219, 265, 297] 1.9536535000079311
+FRESH_PYTHON_QQ_UNIT_PREFIX 100 [235, 287, 345] 2.1359845750266686
+FRESH_PYTHON_QQ_UNIT_PREFIX 150 [245, 301, 372] 2.446704856993165
+FRESH_PYTHON_QQ_UNIT_PREFIX 200 [260, 323, 394] 2.888167033030186
+FRESH_PYTHON_QQ_UNIT_PREFIX 250 [278, 322, 388] 3.606343817024026
+FRESH_PYTHON_QQ_UNIT_PREFIX 300 [268, 298, 329] 4.740517893980723
+FRESH_PYTHON_QQ_UNIT_PREFIX 350 [249, 293, 292] 6.879567665979266
+FRESH_PYTHON_QQ_UNIT_PREFIX 400 [238, 257, 256] 10.043421800015494
+FRESH_PYTHON_QQ_UNIT_PREFIX 450 [204, 204, 204] 18.05200466403039
+PASS_ALL482_FRESH_QQ_UNIT_PIVOTS 30.14487518602982
+PASS_FRESH_ALL167_GENERIC_TARGET_IDENTITY 1665 13.143014889967162
+PASS_FRESH_ALL167_GENERIC_TARGET_IDENTITY 1666 39.15756828698795
+PASS_FRESH_ALL167_GENERIC_TARGET_IDENTITY 1667 74.33101898198947
+concurrent.futures.process._RemoteTraceback:
+"""
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/queues.py", line 264, in _feed
+    obj = _ForkingPickler.dumps(obj)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/reduction.py", line 51, in dumps
+    cls(buf, protocol).dump(obj)
+_pickle.PicklingError: Can't pickle <function _check_modular at 0x7fbe3f1e19e0>: import of module 'finite_exception_cover' failed
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/4844_replay_all_closed_necessity_components.py", line 8, in <module>
+    finite=cover.verify(Path('.'),json.loads(gzip.decompress(Path('work/4812_tzero_exception_cover_literal.json.gz').read_bytes())))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/4812_tzero_exception_cover.py", line 17, in verify
+    with concurrent.futures.ProcessPoolExecutor(max_workers=3,initializer=_init_modular,initargs=(AD,BD,co)) as pool:assert set(pool.map(_check_modular,primes))==set(primes)
+                                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/queues.py", line 264, in _feed
+    obj = _ForkingPickler.dumps(obj)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/reduction.py", line 51, in dumps
+    cls(buf, protocol).dump(obj)
+_pickle.PicklingError: Can't pickle <function _check_modular at 0x7fbe3f1e19e0>: import of module 'finite_exception_cover' failed

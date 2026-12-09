@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c0,four independent base points,at most three repeated-letter multidegrees.",
+  "three_weight_supports": 220,
+  "support_orbits": 13,
+  "orbit_sizes": [
+    24,
+    12,
+    24,
+    8,
+    4,
+    24,
+    24,
+    12,
+    24,
+    4,
+    24,
+    12,
+    24
+  ],
+  "ideal_witnesses": 17,
+  "case0": "Six independent cubic relation dependencies for every parameter with p!=0;dim A3>=22 excludes the full locus.",
+  "case6": "Actual coordinate triangle on both conjugate branches.",
+  "case10": "Two normalized tops,both explicitly isomorphic to D.",
+  "exceptional_top_maps": [
+    [
+      1,
+      "I",
+      1
+    ],
+    [
+      -1,
+      "-I",
+      -1
+    ]
+  ],
+  "classification": "Scalar quantum algebras;B_m;one exceptional derivation Ore class D.",
+  "limitations": [
+    "Four or more repeated weights,other c0 base geometries,independent audit and global classification remain open."
+  ]
+}

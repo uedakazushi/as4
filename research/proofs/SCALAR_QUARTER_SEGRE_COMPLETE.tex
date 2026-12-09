@@ -1,0 +1,140 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の Segre 射影の完全分類}
+\label{sec:scalar-quarter-segre-complete}
+\begin{theorem}\label{thm:scalar-quarter-segre-complete}
+$\sigma=\pm i$ とする。中山自己同型が $\sigma I$、実交換子次元が二、
+対称射影が $U=\langle ac,ad,bc,bd\rangle$ と同値である対象は、次で尽くされる。
+\[
+\begin{array}{ll}
+ Q_q:&ab=ba,\quad cd=dc,\quad ac=qca,\quad ad=-\sigma q^{-1}da,\\
+     &bc=\sigma q^{-1}cb,\quad bd=-qdb,
+       \qquad q\ne0,\quad q^4\ne1;\\[2pt]
+ N:&ab=ba,\quad cd=dc,\quad ac=\zeta ca,\quad ad=-\zeta da,\\
+   &bc=\zeta cb+\zeta ca,\quad bd=-\zeta db+\zeta da,
+       \qquad \zeta^2=\sigma.
+\end{array}
+\tag{QS1}
+\]
+$N$ の二つの平方根は同型で、一同型類を表す。
+$Q_q\simeq Q_{q'}$ の必要十分条件は
+\[
+ q'\in\{i^j q,i^j/q:0\le j<4\}.
+ \tag{QS2}
+\]
+$N$ はいずれの $Q_q$ とも同型でない。従って各符号の全同型類は
+$\Bbbk\setminus\{2\}$（座標 $q^4+q^{-4}$）と一点 $N$ の非交和である。
+異なる符号の対象は同型でない。
+
+$Q_q$ の次数付き自己同型群は、$q^4\ne-1$ では $\Gm^4$、
+$q^4=-1$ では $\operatorname{GL}_2\times\Gm^2$ である。
+$N$ の全次数付き自己同型は
+\[
+ a\mapsto Aa,\quad b\mapsto Ab+Ta,\quad c\mapsto Cc,\quad d\mapsto Dd,
+ \qquad ACD\ne0,
+ \tag{QS3}
+\]
+すなわち $\Gm^3\times\mathbb G_a$ である。
+\end{theorem}
+\begin{proof}
+正符号を扱う。$L=\langle a,b\rangle$、$M=\langle c,d\rangle$ と置く。
+$U$ の共通零点集合は二本の互いに交わらない直線なので、
+$U$ の全安定化群は $(\operatorname{GL}(L)\times\operatorname{GL}(M))\rtimes C_2$ である。
+ここで $C_2$ は両二次元空間を交換する。
+従って指定した直線だけを保存する部分群に同型判定を制限していない。
+
+全四十五巡回係数の七次元核を、前節の証明書の $t_0,\ldots,t_6$ で表す。
+$h=t_0$ とし、
+\[
+ H_L=\begin{pmatrix}t_1&(t_3-t_4)/2\\(t_3-t_4)/2&t_6\end{pmatrix},
+ \qquad
+ H_M=\begin{pmatrix}t_2&(t_3+t_4)/2\\(t_3+t_4)/2&t_5\end{pmatrix}
+ \tag{QS4}
+\]
+と置く。$A\in\operatorname{GL}(L)$ の作用は
+$(h,H_L,H_M)\mapsto(\det(A)h,AH_LA^{\mathsf T},\det(A)H_M)$、
+$D\in\operatorname{GL}(M)$ の作用も左右を交換した式になる。
+両空間の交換は
+\[
+ (t_0,t_1,t_2,t_3,t_4,t_5,t_6)
+ \mapsto(-t_0,t_2,t_1,t_3,-t_4,t_6,t_5)
+ \tag{QS5}
+\]
+である。これらは全係数行列上の恒等式として確認する。
+$J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ とすると、
+$H_LJ$、$H_MJ$ は跡零行列であり、共通の行列式因子を除いた作用は共役作用となる。
+従ってそれぞれを零、非零冪零、非零半単純の三型へ移せる。
+
+対応する九つの全代表を
+\[
+ t_1=\epsilon_L,\quad t_2=\epsilon_M,\quad
+ t_3=(x+y)/2,\quad t_4=(y-x)/2,\quad t_5=t_6=0
+ \tag{QS6}
+\]
+とする。各側は零型 $(\epsilon,x)=(0,0)$、冪零型 $(1,0)$、
+半単純型 $(0,x)$、$x\ne0$ のいずれかである。
+全八次主 Pfaffian と全六次主 Pfaffian を計算すると、九型の全てで
+\[
+ \operatorname{rank}B=6
+ \quad\Longleftrightarrow\quad h\ne0,\qquad h^2=2(x^2+y^2)
+ \tag{QS7}
+\]
+となる。右辺が矛盾する型もそのまま含めている。
+厳密な確認方法は、八次 Pfaffian イデアルを $h$ で飽和して右辺の等式を得ること、
+逆向きに全八次 Pfaffian がその等式の倍数であること、
+六次 Pfaffian イデアルを $h$ で局所化すると単位イデアルになることである。
+$h=0$ では、八次 Pfaffian と $h$ のイデアルに全六次 Pfaffian の平方が入り、
+階数六は不可能となる。この計算は一般値だけでなく全特殊化を含む。
+
+従って両側が半単純または零の部分と、一方が非零冪零、他方が非零半単純の部分だけが残る。
+前者の非零射影円錐曲線は
+\[
+ h=2(1+v^2),\quad x=1+2v-v^2,\quad y=1-2v-v^2
+ \tag{QS8}
+\]
+でパラメータ付けられる。$h\ne0$ は $v\ne\pm i$ に対応する。
+実関係空間は $Q_q$ で
+\[
+ q=i\frac{v-i}{v+i}
+ \tag{QS9}
+\]
+となる。唯一省いた $v=\infty$ は $(h,x,y)=(2,-1,-1)$、$q=i$ である。
+$q$ が零または無限大となる二点は既に $h=0$ で排除されている。
+$Q_q$ の四つの交差関係の対称部分が全て非零となる条件は $q^4\ne1$ であり、
+それ以外は実対称射影次元が三へ落ちる。
+これは量子表示を先に仮定したのでなく、全七係数からの認識である。
+
+後者では空間交換と半単純行列の固有線交換を用い、
+$h=\sqrt2,x=0,y=1,\epsilon_L=1$ へ移せる。
+射影スカラーと冪零行列の非零振幅は独立に正規化できる。
+この点の実関係空間を $a\mapsto ia/2$ で移すと、
+(QS1)の $N$、$\zeta=-(1+i)/\sqrt2$ を得る。
+$b\mapsto-b,c\leftrightarrow d$ は二平方根を交換する。
+
+$Q_q$ の正則性は既述の量子多項式分類による。
+$N$ は順序 $c<d<a<b$ で全六つの逆順語を書き換え、四つの三次重なりが全て解消する。
+従って PBW、Koszul、Hilbert 級数 $(1-t)^{-4}$ である。
+同時に巡回テンソルの中間平坦化階数は六、一次平坦化階数は四である。
+Koszul 双対の Hilbert 級数 $1+4t+6t^2+4t^3+t^4$ と
+そのテンソルの完全対を用いて Frobenius 性を得るので、AS 正則性と指定した中山を得る。
+これは一般の候補へ PBW を追加仮定する議論ではない。
+
+最後に同型と自己同型を確認する。
+冪零型と半単純型は(QS4)の共役型で区別され、全安定化群でも混ざらない。
+量子部分では既証明の正規一次元補題により、同型の存在は生成元置換で判定できる。
+可換な二対 $\{a,b\},\{c,d\}$ を保つ八置換だけを調べればよく、
+その $q$ への作用が(QS2)である。
+$q^4+q^{-4}$ はその軌道を完全に分離する。
+行の重複は $q^4=-1$ の場合だけで、一組のみが重複する。
+八置換の固定部分は、一般には自明、$q^4=-1$ ではこの重複組の内部交換だけである。
+従って量子部分の自己同型群は表示した通りとなる。
+$N$ では両側の型が異なるので空間交換は不可能である。
+$h\ne0$ により射影倍率は行列式因子に固定され、
+残る群は非零冪零行列と非零半単純行列のそれぞれの中心化群となる。
+これが(QS3)を与え、関係空間上でもその全作用を直接確認する。
+負符号は係数共役により同様である。
+非次数付き同型の存在は既述の Bell--Zhang の結果により同じ判定になる。
+\end{proof}
+
+本節と直線横断型の全排除により、共通直線の定義空間 $L$ に対して
+$U\cap\operatorname{Sym}^2L=0$ となる二交換子部分の分類は完結した。
+交差次元一・二、実交換子次元一・零、他の中山層、独立監査と新規性調査は残っている。

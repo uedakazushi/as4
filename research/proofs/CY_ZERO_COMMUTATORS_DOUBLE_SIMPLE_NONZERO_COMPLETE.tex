@@ -1,0 +1,245 @@
+\clearpage
+\section{長さ2・1・1基点型の一つの不変非零層の完全分類}
+\label{sec:cy-zero-commutators-double-simple-nonzero-complete}
+本節は射影型全体の分類ではない。次の全係数表示で$x_0\ne0$となる不変層を扱う。
+\[
+ U=(b^2,ac,ad,bc,bd,cd),\quad
+ Q=-z_1z_4+z_2z_3-z_0z_5+z_3z_4,\quad A=\tfrac12\operatorname{Hess}(Q).
+ \tag{DS1}
+\]
+\[
+ B=\begin{pmatrix}
+ x_0&x_6/2&x_{10}/2&x_1&x_2&(x_9-x_{13})/2\\
+ 0&x_3&x_4&x_7&x_{11}-x_{15}&-x_{16}\\
+ 0&x_4&x_5&x_{11}-x_{15}&x_{12}&x_{17}\\
+ x_6&x_7&x_{11}&x_8&x_9&-x_{18}\\
+ x_{10}&x_{11}&x_{12}&x_{13}&x_{14}&x_{19}\\
+ x_{15}&x_{16}&x_{17}&x_{18}&x_{19}&x_{20}
+ \end{pmatrix},\qquad R=U+KB^{\mathsf T}A^{-1}.
+ \tag{DS2}
+\]
+$U$は対称テンソル、$K$は順に$ab,ac,ad,bc,bd,cd$の交換子の列行列を表す。
+
+\begin{theorem}\label{thm:cy-zero-commutators-double-simple-nonzero-complete}
+零交換子CY型で、(DS1)の射影を持ち、(DS2)の$x_0$が非零であるAS正則対象は、
+次表の三つの個別代表と三つの一パラメータ族で尽くされる。
+全行で$x_0=1,x_{15}=0$、表にない係数は零である。
+\begingroup\setlength{\arraycolsep}{3pt}
+\[
+\begin{array}{c|l|c}
+ &\text{非零係数}&g\\ \hline
+\mathcal L_\kappa&
+ x_3=1,\ x_4=x_{11}=x_{13}=x_9=\kappa,\ 
+ x_5=-1/16,\ x_{12}=-1/8,\ x_{14}=-1/4,\ x_{20}=1/8&-1/4\\
+\mathcal T_h&
+ x_3=1,\ x_5=x_{12}=h,\ x_8=-1/(16h),\
+ x_{14}=h-1/16,\ x_{20}=1/8&-1/4\\
+\mathcal P&
+ x_{11}=i/4,\ x_{20}=1/8&-1/4\\
+\mathcal U_u&
+ x_7=1,\ x_{11}=x_{13}=x_9=u,\ x_{12}=u^2+1/16,\
+ x_{14}=2u^2+1/8,\ x_{20}=1/8&-1/4\\
+\mathcal V_h&
+ x_7=1,\ x_{12}=h,\ x_{14}=x_{20}=h+1/16&-2h-1/8
+\end{array} \tag{DS3}
+\]
+\endgroup
+ここで$\kappa=\pm i/4$、$\mathcal T_h$では$h\ne0$、
+$\mathcal U_u$では$u\ne0$、$\mathcal V_h$では$h\ne-1/16$である。
+全て四次元CY型AS正則、Hilbert級数$(1-t)^{-4}$である。
+異なる行の対象間に同型はなく、$\mathcal L_{i/4}$と$\mathcal L_{-i/4}$も同型でない。
+$\mathcal T_h,\mathcal V_h$ではパラメータの一致が同型の必要十分条件である。
+$\mathcal U_u$の条件は
+\[
+ \mathcal U_u\simeq\mathcal U_{u'}
+ \iff u'=u\quad\text{または}\quad
+ \{u'=-u,\ u^2+1/16\ne0\}.
+ \tag{DS4}
+\]
+特に$u=i/4$と$u=-i/4$の二点は互いに同型でない。
+全次数付き自己同型群は
+\[
+\begin{array}{c|c}
+\text{対象}&\operatorname{Aut}_{\mathrm{gr}}\\ \hline
+\mathcal L_{\pm i/4},\ \mathcal T_h,\ \mathcal V_h\ (h\ne0)
+ &\mathbb G_m\times C_4\\
+\mathcal P&\mathbb G_m^2\\
+\mathcal U_u,\ \mathcal V_0&\mathbb G_m\times C_2
+\end{array} \tag{DS5}
+\]
+である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全安定化群と非零層}
+基点環は$k[t]/t^2\times k\times k$である。
+全切断$(e_0,t,e_1,e_2)$から、全射影安定化群は
+\[
+ \begin{pmatrix}u_0&0&0&0\\u_1&u_0\alpha&0&0\\
+ 0&0&v&0\\0&0&0&w\end{pmatrix},\qquad u_0\alpha vw\ne0
+\]
+と$c,d$の交換で生成される。
+$Q_0=-z_1z_4+z_2z_3$、$Q_1=-z_0z_5+z_3z_4$はそれぞれ
+$u_0^2\alpha vw$倍、$u_0^2\alpha^2vw$倍となるので、
+階数6の印付けを$Q_0+Q_1$へ統一できる。
+単純点の交換は$Q_0$の符号を変えるため、$b$の符号反転で補正する。
+従って共通スカラーを除く全印付き安定化群は
+\[
+ N(p)=I+pE_{10},\quad T(v,w)=\operatorname{diag}(1,1,v,w),\quad
+ W=\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&0&1\\0&0&1&0\end{pmatrix}.
+ \tag{DS6}
+\]
+巡回条件の混合核は21次元で、(DS2)が全表示である。
+$C_{14}=-1/8,C_{23}=1/8,C_{34}=-1/8$と対称成分、
+$J_{05}=1,J_{14}=-1,J_{23}=1$と対称成分を用いると全残余条件は
+\[
+ D=C+gJ-B^{\mathsf T}A^{-1}B=0. \tag{DS7}
+\]
+$x_0$は$N$で不変、$T$で$(vw)^{-1}$倍、$W$で符号反転される。
+従って$x_0\ne0$は全同型群で不変な層であり、$x_0=1$に規格化できる。
+$D_{00}=4x_0x_{15}$から$x_{15}=0$となる。
+
+\paragraph{全候補の抽出}
+$(x_3,x_5)\ne(0,0)$なら交換とトーラスで$x_3=1$とし、
+$x_7'=x_7+px_3$を用いて$x_7=0$とする。
+有理定数だけを使う一次消去後、
+\[
+ D_{22}=4x_4(x_4^2-x_5).
+ \tag{DS8}
+\]
+$x_4\ne0$なら$x_5=x_4^2$。
+この代入後$D_{24}=-x_4x_{16}^2$なので$x_{16}=0$である。
+$x_4$の冪だけを反転して残りを消去し、
+逆元変数を加えたGr\"obner基底を計算すると
+\[
+ x_4^2+1/16=0,\qquad x_1=x_2=x_6=0
+\]
+を得る。残る係数は一意で、これが$\mathcal L_{\pm i/4}$である。
+$x_4=0,x_5\ne0$では同様に
+\[
+ x_5x_8=-1/16,\qquad x_1=x_{16}=x_2=x_6=0
+\]
+を得て$\mathcal T_h$となる。
+$x_4=x_5=0$の枝では残余定数式$-1/8=0$が現れ、空である。
+
+$x_3=x_5=0,x_4\ne0$なら$p$で$x_{11}=0$とできる。
+$x_4$で飽和した残余イデアルはGr\"obner基底$\{1\}$を持つ。
+従って残るのは$x_3=x_4=x_5=0$である。
+$(x_7,x_{12})\ne(0,0)$なら、交換とトーラスで$x_7=1$とし、
+$x_8'=x_8+2px_7$により$x_8=0$とする。
+この枝の全残余Gr\"obner基底は$x_6^2,x_{18}^2$を含むので、
+$x_6=x_{18}=0$、さらに消去式から$x_{10}=0$。
+$u=x_{11}=x_{13}$、$s=x_{12}$、$r=x_9$、$z=x_{20}$と書けば、
+消去された残りは
+\[
+ x_{16}=x_{17}=x_{18}=x_{19}=0,\quad
+ x_{14}=s+ur+1/16,\quad g=2u^2-2s-1/8
+\]
+であり、全条件はちょうど
+\[
+ z=s-u^2+1/16,\quad x_1z=x_2z=0,\quad
+ (u-r)z=0,\quad rz=(u+r)/16.
+ \tag{DS9}
+\]
+$z=0$では実関係$b^2$が現れるので除外する。
+$z\ne0$なら$x_1=x_2=0,u=r$となり、
+$u(z-1/8)=0$である。
+$u\ne0$の枝が$\mathcal U_u$、$u=0$の枝が$\mathcal V_h$で尽くされる。
+
+最後に$x_7=x_{12}=0$なら、全残余基底は
+$x_{10}^2,x_6^2,x_8^2,x_{14}^2$を含む。
+これらの係数を零とし、$u=x_{11},r=x_{13}-x_9,z=x_{20}$と書くと、
+全条件は
+\[
+ z=1/16-u^2,\quad ur=u^2+1/16,\quad
+ x_1z=x_2z=rz=0.
+ \tag{DS10}
+\]
+ここでも$z=0$は実$b^2$で排除される。
+従って$r=x_1=x_2=0,u=\pm i/4,z=1/8$。
+$x_9'=x_9+2pu$により$x_9=0$とでき、
+二つの符号は$T(1,-1)W$で同型なので$\mathcal P$を得る。
+以上は全係数を保持した場合分けであり、
+途中の一次消去では非零有理数、または各枝で明示した非零係数の冪だけを反転している。
+残余式・Gr\"obner基底・必要な各式の剰余零は証明書で再現する。
+
+\paragraph{全パラメータの正則性}
+全代表で$D=0$かつ$F=RAR^{\mathsf T}$は反巡回である。
+二次双対$E$はHilbert次元$(1,4,6,4,1,0)$を持ち、
+三つの積対の行列式は$\mathcal L_\kappa$で$(4,16,4)$、
+他では$(4,-16,4)$である。
+$\mathcal U_u,\mathcal V_h,\mathcal P$には
+\[
+ \{0,I_a,I_{ac},I_{acd},E_+\}
+ \tag{DS11}
+\]
+を用い、$a,c,d,b$の順に加えたcolonは新しいイデアル自身となる。
+$\mathcal L_\kappa$では生成元の線型変換
+$P=I+16\kappa E_{23}$を先に施す。
+双対では$c$を$c+16\kappa d$へ替えた座標に対応する。
+その後
+$\{0,I_a,I_{ac},I_{abc},E_+\}$が同じ意味でKoszul flagを与える。
+通常の座標イデアルだけによる失敗を、非Koszul性とは解釈していない。
+
+$\mathcal T_h$には次の八イデアルを用いる。
+\[
+ \{0,I_c,I_d,I_{ac},I_{ad},I_{abc},I_{abd},E_+\}.
+\]
+必要なcolon表は
+\[
+\begin{gathered}
+(0:c)=I_c,\quad(0:d)=I_d,\quad
+(I_c:a)=I_{ad},\quad(I_d:a)=I_{ac},\\
+(I_{ac}:b)=I_{abd},\quad(I_{ad}:b)=I_{abc},\quad
+(I_{abc}:d)=E_+.
+\end{gathered} \tag{DS12}
+\]
+全次数の包含と次元が一致するのでKoszul filtrationである。
+$\mathcal T_h$では$h$のみ、$\mathcal V_h$では$16h+1$のみ、
+$\mathcal U_u$では$u$のみを反転した環上で検証する。
+特に$\mathcal U_{\pm i/4}$や$\mathcal V_0$も含め、許容値を落としていない。
+Frobenius性と合わせて全代表のAS正則性が従う。
+
+\paragraph{全同型と自己同型}
+最高次テンソルの一意性により、全同型は(DS6)の群内で判定できる。
+$x_4$は全群で不変なので$\mathcal L$の二つの符号は分離される。
+$(x_3,x_4,x_5)$の階数と零パターン、その後の$x_{11}$、
+$(x_7,x_{12})$の零・非零により異なる行を分離する。
+$\mathcal T_h$では$x_3x_5$、
+$\mathcal V_h$では$x_7x_{12}$がパラメータを固定する。
+$\mathcal U_u$では非交換成分が$u=x_{11}$を固定し、交換成分が符号を変える。
+交換後に$x_7=1$へ戻せる条件は$x_{12}=u^2+1/16\ne0$である。
+この条件下では
+\[
+ N(1)T(v,-1/v)W,\qquad v^2=(u^2+1/16)^{-1}
+ \tag{DS13}
+\]
+が$\mathcal U_u\to\mathcal U_{-u}$を与える。
+$x_{12}=0$では交換後の$x_7$が零となり、$N,T$では非零にできない。
+従って(DS4)は両方向に必要十分である。
+
+$S=T(-1,-1)$と置く。
+$\mathcal L_\kappa,\mathcal T_h,\mathcal U_u,\mathcal V_h$の
+非交換成分の自己同型は共通スカラーと$S$だけである。
+$\mathcal P$では$\{\lambda T(v,1/v)\}$となる。
+交換成分の自己同型が存在する場合、その代表はそれぞれ
+\[
+\begin{array}{c|c}
+\mathcal L_\kappa&N(2)T(4,-1/4)W\\
+\mathcal T_h&N(1)T(v,-1/v)W,\quad v^2=-1/h\\
+\mathcal V_h,\ h\ne0&
+N((h+1/16)/(2h))T(v,-1/v)W,\quad v^2=1/h
+\end{array} \tag{DS14}
+\]
+である。全て二乗が$S$、四乗が$I$で、スカラー群との共通部分は自明。
+$\mathcal U_u$では$u\ne0$が符号反転されるので追加自己同型はなく、
+$\mathcal V_0$でも交換後$x_7=0$となるので追加成分はない。
+全21係数への作用で(DS13),(DS14)の十分性を検証し、
+規格化を保持する条件から必要性も従う。これで(DS5)を得る。
+\end{proof}
+
+\paragraph{範囲と証明状態}
+検証器
+\texttt{verify\_cy\_zero\_commutators\_double\_simple\_nonzero\_complete.py}
+は本節の不変層$x_0\ne0$だけを完全に扱う。
+$x_0=0$ は $x_{15}$ の非消滅と消滅に分かれ、それぞれ定理\ref{thm:cy-zero-commutators-double-simple-second-complete}、\ref{thm:cy-zero-commutators-double-simple-final-exclusion}で扱う。

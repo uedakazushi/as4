@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8278_two_generator_row_kernel_controls.py", line 9, in <module>
+    U=h*b;V=-h*a;assert S.expand(U*a+V*b)==0 and U*P+V*Q==h*K;checks+=1
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

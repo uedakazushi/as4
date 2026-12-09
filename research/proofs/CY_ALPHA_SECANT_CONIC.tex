@@ -1,0 +1,113 @@
+\clearpage
+\section{alpha族の二次曲線と二点で交わる直線}\label{sec:cy-alpha-secant-conic}
+先頭曲線が滑らかな二次曲線と直線の和で、交点が二つの場合を扱う。
+\[
+ F_0=bcd+d^3,\qquad
+ H=\rho F_0+aQ+a^2R,\quad
+ Q=u_1b^2+u_2c^2+u_3d^2,\quad R=v_1b+v_2c+v_3d
+\]
+と置く。$E(r)=\operatorname{diag}(r,r^{-1},1)$、$S$は$b,c$交換行列とする。
+
+\begin{theorem}\label{thm:cy-alpha-secant-conic}
+この先頭曲線型の全対象は、$\gamma=0,\rho=1$、または
+$\gamma=1,\rho\notin\{0,2,-2\}$で与えられ、低次六係数は任意である。
+全同型は
+\[
+ M=S^\epsilon E(r),\quad r,t\in k^*,\quad\epsilon\in\{0,1\},\qquad
+ \kappa=\begin{cases}1,&\gamma=0,\\(-1)^\epsilon,&\gamma=1\end{cases}
+\]
+に対する
+\[
+ \rho'=\kappa\rho,\qquad
+ Q'=\kappa tQ(MX),\qquad R'=\kappa t^2R(MX)
+\tag{S1}
+\]
+で決定される。$\gamma=0$では$\rho=\rho'=1$であり、二つの$\gamma$範囲間に同型はない。
+全ての実際の生成元行列は$c\operatorname{diag}(t,M^{\mathsf T})$, $c\in k^*$である。
+
+$(r,t)$による六係数の重みは
+\[
+\begin{array}{c|rrrrrr}
+ &u_1&u_2&u_3&v_1&v_2&v_3\\\hline
+ &(2,1)&(-2,1)&(0,1)&(1,2)&(-1,2)&(0,2)
+\end{array}
+\tag{S2}
+\]
+である。非零支持$I$の重み格子を$L_I\subset\mathbb Z^2$とし、
+固定順序で最初の独立な重みを選んだ部分格子を$L_{I,0}$とする。
+選択係数を1にした後の残余は$\operatorname{Hom}(L_I/L_{I,0},k^*)$で、位数は高々5である。
+交換と合わせた最大10個の比較で、全支持上の同型が有限に決定される。
+
+$\mathcal N=\langle E(r),S\rangle$と置くと、全自己同型は
+\[
+ \operatorname{Aut}_{\rm gr}(A)\simeq\mathbb G_m\times K,
+\]
+\[
+ K=\{\operatorname{diag}(t,N):N\in\mathcal N,
+ \ tQ(N^{\mathsf T}X)=Q,\ t^2R(N^{\mathsf T}X)=R,
+ \ \gamma=1\text{なら}\det N=1\}
+\tag{S3}
+\]
+である。対角部分は$\operatorname{Hom}(\mathbb Z^2/L_I,k^*)$であり、
+$\gamma=0$のときだけ、成功した交換に対応する一剰余類をさらに持ち得る。
+恒等成分は$\mathbb G_m^{3-\operatorname{rank}L_I}$である。
+交換部分との分裂は仮定しない。
+\end{theorem}
+\begin{proof}
+直線を$d=0$、二つの交点を$e_1,e_2$へ送ると、二次曲線の式は
+$\alpha bc+d(\beta b+\delta c)+\epsilon d^2$となり、$\alpha\ne0$である。
+$b,c$への$d$の加算で中間二項を除け、二次曲線が滑らかなので残る$d^2$係数も非零である。
+対角変換と共通倍率により先頭式を$\rho F_0$へ移せる。
+三偏導関数は$\rho cd,\rho bd,\rho(bc+3d^2)$であり、
+$X\mapsto X+wa$で$Q$の$bc,bd,cd$成分を一意に除ける。
+この際$d^2$係数も変わるが、任意係数$u_3$として保持している。
+
+$\alpha_0=\gamma-\rho/2$, $\beta_0=\gamma+\rho/2$と置く。
+両者が非零なら、商の三関係を
+\[
+ bc=\frac{\beta_0}{\alpha_0}cb+\frac{3\rho}{\alpha_0}d^2,\qquad
+ cd=\frac{\beta_0}{\alpha_0}dc,\qquad
+ bd=\frac{\alpha_0}{\beta_0}db
+\]
+と書ける。次数辞書式順序$b>c>d$で唯一の重なり$bcd$は、両側で
+\[
+ \frac{\beta_0}{\alpha_0}dcb+\frac{3\rho}{\alpha_0}d^3
+\]
+となる。従ってPBW基底を持ち、商の四次次元は15である。
+三つの対称偏導関数は独立なので、定理\ref{thm:cy-three-alpha}が全低次係数に適用できる。
+$\alpha_0\beta_0=0$の二境界は$\gamma=1,\rho=\pm2$に規格化される。
+$\rho=2$ で $c$ を $-c/3$ に取り直すと $cb=d^2,\ dc=bd=0$ である。
+節点の場合と同じ四文字の語の計数では55成分ができ、零語に達しない成分は
+大きさ1が16個、2が5個となる。$\rho=-2$ は語順を逆にして同じ計数に帰着する。
+従って両境界で四次元数は21であり、元の四次行列の階数60と一致する。
+従って正確な条件は$\rho^2\ne4\gamma^2$となる。
+
+先頭曲線の次数1成分は一意なので、全射影安定化群はその直線と二交点を保つ。
+交点交換を除けば、行列の代表は
+\[
+ M=\begin{pmatrix}r&0&u\\0&s&v\\0&0&1\end{pmatrix}
+\]
+である。$F_0(MX)=\lambda F_0(X)$の$bd^2,cd^2,d^3,bcd$係数を比較すると
+$u=v=0$, $\lambda=1$, $rs=1$となる。
+よって全群は$E(r)$と$S$から生成される。
+先頭式の倍率は常に1で、行列式は交換符号であるから、
+元の全同型式は(S1)へ正確に帰着する。
+対角二次式の補空間はこの群で保存されるため、
+規格化後の同型に平行移動は残らない。
+逆に(S1)は表示した可逆行列で全関係を保存し、十分性も成立する。
+
+(S2)の独立な一重みの飽和指数は1または2、独立な二重みの行列式絶対値は1,2,3,4,5のいずれかである。
+前節と同じ格子の議論で、全支持について選択係数の規格化が可能であり、
+残余群の位数は5以下となる。二つの比較を合わせれば上界10を得る。
+$u_3,v_3$だけが非零の支持は階数1となるが、この議論はその場合も含む。
+
+自己同型では、$\gamma=1$のとき$\rho\ne0$から交換が禁止される。
+$\gamma=0$では交換を許す。
+各先頭行列の第三対角成分は1なので共通スカラーとの積は直積となり、(S3)が全群を与える。
+対角核の指標群は$\mathbb Z^2/L_I$であり、非対角部分は成功する交換の一剰余類で尽くされる。
+恒等成分はその対角部分の連結核と共通スカラーから、表示したトーラスとなる。
+\end{proof}
+
+\texttt{verify\_cy\_alpha\_secant\_conic.py}は、全パラメータPBW重なり、
+二つの除外境界、先頭安定化群、全64支持のSmith格子、および全生成元変換を検証する。
+各先頭式の分類を合わせた結果は系\ref{cor:cy-alpha-complete-finite-classification}に示す。

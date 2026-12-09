@@ -1,0 +1,154 @@
+{
+  "status": "EXACT_POLYNOMIAL_WEIGHT_KNOWN_UNIT_CANDIDATES_ONLY",
+  "input_raw_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "coefficient_degree_bound": 1,
+  "approved_target_count": 699,
+  "rows_available": 1,
+  "rows_processed": 1,
+  "time_guard_reached": false,
+  "candidates": [
+    {
+      "word": 16,
+      "source_count": 2,
+      "coefficient_degree_bound": 1,
+      "target_unit_polynomial": "k**2 - 1",
+      "target_unit_N": [
+        [
+          2,
+          0,
+          "1"
+        ],
+        [
+          0,
+          0,
+          "-1"
+        ]
+      ],
+      "target_known_S21_powers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit_anchor_source": 10,
+      "coefficients": [
+        {
+          "source": 10,
+          "polynomial_weight": [
+            [
+              1,
+              0,
+              "1"
+            ]
+          ],
+          "q": "1",
+          "e": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "actual_N": [
+            [
+              1,
+              0,
+              "1"
+            ],
+            [
+              0,
+              1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "source": 20,
+          "polynomial_weight": [
+            [
+              0,
+              0,
+              "-1"
+            ]
+          ],
+          "q": "1",
+          "e": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "actual_N": [
+            [
+              1,
+              1,
+              "1"
+            ],
+            [
+              0,
+              0,
+              "1"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "source_support_histogram": {
+    "2": 1
+  },
+  "seconds": 0.014346331998240203,
+  "matrix_operation_applied": false,
+  "unknown_polynomial_inverse_used": false,
+  "anchor_restriction": "one nonzero QQ times k^a tau^b coefficient"
+}

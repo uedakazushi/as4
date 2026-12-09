@@ -1,0 +1,13 @@
+{
+  "status": "PASS_FULL_ACTUAL_LARGE_GZIP_INPUT_ZERO_STEP_OUTPUT_ALL_COMPRESSED_BYTES_IDENTICAL",
+  "retained": "work/6762_actual_large_gzip_roundtrip_factorized.bin.gz",
+  "removed_duplicate": "work/6766_global_L_automatic_completion_factorized.bin.gz",
+  "compressed_bytes": 563384560,
+  "compressed_sha256": "51376b7286ff4b57c307871866cc634d4ec5a87bddbb0e38f2deeb844843cc8a",
+  "all_actual_compressed_bytes_compared_directly": true,
+  "all_target_export_scales_and_final_statistics_equal": true,
+  "zero_pivots_due_to_old_12million_term_guard_not_mathematical_failure": true,
+  "initial_actual_unknown_numerator_terms": 35733374,
+  "scope": "Lossless large-input codec only. Old guard revised to initial mass plus 50 percent for new run6768.",
+  "seconds": 1.881992843002081
+}

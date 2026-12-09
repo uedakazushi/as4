@@ -1,0 +1,146 @@
+\section{有限Frobenius双対のKoszul filtrationによる構成}\label{sec:h-filtration22}
+
+ここでは二次Gr\"obner基底を仮定せず、有限次元代数の積と有限個のイデアルの計算から
+新たな正則対象を構成する。記号$\mathcal H$は本節の表示に対する名前であり、
+文献の同名の族との同一視や新規性を主張するものではない。
+
+\begin{lemma}\label{lem:finite-koszul-filtration}
+$B$を次数一で生成されたconnected graded代数とする。
+次数一で生成された左イデアルの有限集合$\mathcal F$が$0,B_+$を含み、
+各$0\ne I\in\mathcal F$について、ある$J\in\mathcal F$と$x\in B_1$が
+\[
+I=J+Bx,\qquad \dim J_1=\dim I_1-1,\qquad
+(J:x)=\{b\in B:bx\in J\}\in\mathcal F
+\]
+を満たすなら、$B$はKoszulである。この補題では二次表示を先に仮定しない。
+\end{lemma}
+\begin{proof}
+各$I$について$B/I$が線型解消を持つことを示す。
+\[
+0\longrightarrow B/(J:x)(-1)\xrightarrow{\;\cdot x\;}B/J
+\longrightarrow B/I\longrightarrow0
+\]
+のTor完全列を使い、ホモロジー次数$n$の帰納法の中で$\dim I_1$について帰納する。
+$\operatorname{Tor}_n^B(\Bbbk,B/J)$は後者の帰納法により内部次数$n$に集中し、
+$\operatorname{Tor}_{n-1}^B(\Bbbk,B/(J:x))(-1)$は前者の帰納法によって同じ次数に集中する。
+従って$B/I$についても成立する。$I=0$が各$n$の始点、$n=0$は全$I$について明らかである。
+$I=B_+$を取ると$B$はKoszulであり、特にその定義イデアルは二次で生成される。
+\end{proof}
+
+\begin{theorem}\label{thm:h-filtration22}
+$a^4=-1$とする。生成元$X,Y,S,Z$と六関係
+\begin{align*}
+XY-a^3S^2+a^3Z^2&=0,& XS+a^3ZY&=0,\\
+XZ-YS-a^3SY-a^3ZX&=0,& YX-aS^2-aZ^2&=0,\\
+YZ+a^3SX&=0,& SZ+a^2ZS&=0
+\end{align*}
+で定める$\mathcal H_a$は分類目標のAS正則代数である。
+中山自己同型は$\operatorname{diag}(a,a,-a,-a)$であり、
+$\mathcal H_a\simeq\mathcal H_b$の必要十分条件は$a=b$である。
+また
+\[
+\Aut_{\gr}(\mathcal H_a)
+=\{t\operatorname{diag}(\zeta^2,1,\zeta,\zeta^3):t\ne0,\ \zeta^4=1\}
+\simeq\Gm\times C_4.
+\]
+従ってこの表示は四つの相異なる同型類を与える。
+\end{theorem}
+
+\begin{proof}
+\textbf{有限双対を先に構成する。}
+標準候補の$A_1=XYX$, $A_2=YXY$と、辞書順で
+\[
+B_1=(-1,0,0,1,0,a^2,-1,0),\qquad
+B_2=(0,-a^2,1,0,a^2,0,0,a^2)
+\]
+を取った巡回テンソルを$w$とする。
+その$2|2$平坦化像は、表示した六関係の空間$R$に等しい。
+双対生成空間を$W=\Span(x,y,s,z)$とし、$0\le n\le4$について
+\[
+I_n=\{f\in W^{\otimes n}:w(fg)=0\text{ for every }g\in W^{\otimes(4-n)}\},
+\qquad I_n=W^{\otimes n}\quad(n>4)
+\]
+と定める。ここで$w$を四重双対テンソル上の線型汎関数として評価する。
+$I=\bigoplus I_n$は両側イデアルである。
+右からの積に対する閉性は定義から従う。
+左からの積に対する閉性は、可逆な中山作用を持つ巡回式で先頭の文字を末尾へ動かして得る。
+
+$B=T(W)/I$は有限次元の次数付き代数であり、トップの評価による積の対は
+左側について定義から、右側について巡回式から非退化である。
+従って$B$はFrobeniusである。
+全平坦化階数の厳密計算により$H_B(t)=(1+t)^4$となる。
+具体的な単語基底は
+\[
+\begin{array}{c|l}
+n&B_n\text{の基底}\\\hline
+0&1\\
+1&x,y,s,z\\
+2&xy,xs,xz,yx,yz,sz\\
+3&xyx,xyz,xsz,yxs\\
+4&x y x s
+\end{array}
+\]
+である。この時点で$I$が二次生成であるとは仮定していない。
+
+\textbf{有限個のcolonイデアル。}
+$I_T=\sum_{v\in T}Bv$と書く。次の表は各行で$I_T=J+Bx_0$とcolonの全次数での等式を与える。
+\[
+\begin{array}{c|c|c|c}
+I_T&J&x_0&(J:x_0)\\\hline
+I_x&0&x&I_x\\
+I_y&0&y&I_y\\
+I_{x,y}&I_y&x&I_{x,z}\\
+I_{x,z}&I_x&z&I_{x,y}\\
+I_{x,y,z}&I_{x,y}&z&I_{x,y,z}\\
+B_+&I_{x,y,z}&s&B_+
+\end{array}
+\]
+表の有限検算を再現するには、$F_n$を$w$の$n|4-n$平坦化とし、
+上の基底語に対応する行を$P_n$、その独立列の組を$C_n$と取る。
+任意の長さ$n$の語の座標行列は
+$F_n[:,C_n](P_n[:,C_n])^{-1}$である。
+この行列から$B_{n-1}T$の像と、右から$x_0$を掛ける写像の$J_n$を法とする核を比較する。
+添付証明書は$\mathbb Q[a]/(a^4+1)$上で各像の包含と次元一致を全て確認する。
+四次までのイデアルの次元は順に
+\[
+\begin{array}{c|c}
+I_x,I_y&(0,1,3,3,1)\\
+I_{x,y},I_{x,z}&(0,2,5,4,1)\\
+I_{x,y,z}&(0,3,6,4,1)\\
+B_+&(0,4,6,4,1)
+\end{array}
+\]
+であり、五次以降は$B$の定義によって零である。
+これは無限次元の未知の二次双対について低次数だけを検査した議論ではない。
+表と補題\ref{lem:finite-koszul-filtration}により$B$はKoszul、従って$I$は二次生成である。
+$I_2=R^\perp$なので$\mathcal H_a=B^!$となる。
+Koszul--Frobenius双対の判定により、$\mathcal H_a$は大域次元4のAS正則代数で、
+$H_{\mathcal H_a}(t)=(1-t)^{-4}$を持つ。
+元の巡回式がその中山行列を決める。
+
+\textbf{全同型と自己同型。}
+偶関係の$\Span(X,Y)^{\otimes2}$への射影は$\Span(XY,YX)$で階数二、
+$\Span(S,Z)^{\otimes2}$への射影は階数三である。
+従って同型はこれらの固有空間を交換できず、$a=b$が必要である。
+前者の射影には分解可能テンソルの直線が$XY,YX$の二本しかないので、
+生成空間$\Span(X,Y)$の変換は対角または反対角に限られる。
+二つの独立立方$XYX,YXY$との対応から、$\Span(S,Z)$の変換も同じ対角型となる。
+同時の反対角変換は純粋関係$SZ+a^2ZS$の係数比を$a^{-2}=-a^2$に変えるため不可能である。
+
+対角変換を$(\alpha X,\beta Y,\gamma S,\delta Z)$とすると、トップの$A$部分と$B$部分の比較は
+\[
+\gamma\alpha=\delta\beta,\qquad
+\gamma^2=\alpha\beta,\qquad \gamma^2\alpha=\beta^3
+\]
+と同値である。従って$\alpha/\beta=\zeta^2$, $\gamma/\beta=\zeta$、
+$\delta/\beta=\zeta^3$、$\zeta^4=1$を得る。
+この四成分の全てが六関係を保つことも直接確認できる。
+スカラー群との交わりは自明で、共役作用も自明なので主張の群構造を得る。
+\end{proof}
+
+\begin{remark}
+$X$型の純粋関係の逆符号$SZ-a^2ZS$から得られる、両振幅を1にした標準候補も同じ四対象である。
+実際、$X\leftrightarrow Y$, $S\mapsto a^3Z$, $Z\mapsto a^3S$は
+正符号のトップを$a^3$倍の負符号のトップへ移す。
+残る$X$型候補全体の正則性をこの定理から結論してはいない。
+\end{remark}

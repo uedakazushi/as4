@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Explicit scalar Nakayama +/-i,c0 exceptional derivation Ore algebra D;not yet the full three-weight support classification.",
+  "relations": "bc=-cb;ab=zeta ca;ac=zeta ba;db=-zeta cd+ac;dc=-zeta bd-ab;da=-ad; zeta=(1+i)/sqrt2",
+  "Ore_compatibility": "tau and delta preserve all three defining relations of the first Ore extension,verified by exact PBW reductions.",
+  "symmetric_projection_determinant": "8*I",
+  "top_repeated_weights": [
+    [
+      1,
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      1,
+      0
+    ]
+  ],
+  "automorphisms": "Gm^2 x C2, torus(a,d)->lambda(a,d),(b,c)->mu(b,c); involution b<->c,d->-d.",
+  "limitations": [
+    "Existence and full automorphisms of this algebra only;full three-weight coverage is a separate obligation.",
+    "Independent audit,novelty and global classification remain open."
+  ]
+}

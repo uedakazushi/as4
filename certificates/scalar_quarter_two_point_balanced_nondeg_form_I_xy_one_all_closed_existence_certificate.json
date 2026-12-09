@@ -1,0 +1,48 @@
+{
+  "status": "PASS_ALL_CLOSED_XY_ONE_AS_EXISTS_IFF_Q_NOT_MINUS1_AND_REFLECTED_COMPLETE_LOCI",
+  "scope": "ALL CLOSED t0,xy1: scalarNak±i AS algebras exist iff x³!=-1. In addition fulloriginal8reducedAS/fourclasses/AutGm classification transfers to q=-1/9,-4,-1/25 by exact global reflection. General curve ambient exhaustion not proved.",
+  "input_sha256": "32f00819e818eccc645ad89c53ef26da529aec6586504c58cd365ae26bc24acf",
+  "global_original_real_and_imaginary_tensor_reflection_components": 512,
+  "global_compact_coordinate_involution_components": 12,
+  "global_original_principal_Pfaffian_invariant": true,
+  "corrupted_tensor_coefficient_negative_control_rejected": true,
+  "open_polynomial": "9*x^7 + 532*x^6 + 7709*x^5 + 544*x^4 + (-7693)*x^3 + (-1076)*x^2 + (-25)*x",
+  "cleared_reciprocal_polynomial": "(-25)*x^6 + (-1076)*x^5 + (-7693)*x^4 + 544*x^3 + 7709*x^2 + 532*x + 9",
+  "monic_gcd": "x^4 + 34*x^3 + (-34)*x + (-1)",
+  "Bezout_coefficients_after_gcd_removal": [
+    "(-41855/239616)*x + (-1883371/1198080)",
+    "(-8371/133120)*x^2 + (-377759/239616)*x + (-1/9)"
+  ],
+  "Bezout_literal_identity": true,
+  "uncovered_common_roots": [
+    "1",
+    "-1",
+    "roots(q²+34q+1)"
+  ],
+  "q1_and_discriminant_pair_AS": true,
+  "qminus1_original_empty": true,
+  "allclosed_AS_existence_criterion": "x³+1 != 0 on t0,xy1",
+  "full_reflected_original_candidate_classifications": [
+    [
+      "-9",
+      "-1/9"
+    ],
+    [
+      "-1/4",
+      "-4"
+    ],
+    [
+      "-25",
+      "-1/25"
+    ]
+  ],
+  "each_reflected_original_candidate_length": 8,
+  "each_reflected_original_candidate_scheme_reduced": true,
+  "each_reflected_classes_per_Nak_sign": 4,
+  "each_reflected_graded_automorphism_group": "Gm",
+  "general_curve_ambient_exhaustion": false,
+  "full_AS4_classification": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 0.053707334998762235
+}

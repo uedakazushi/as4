@@ -1,0 +1,81 @@
+\clearpage
+\section{量子比$a^2$候補の一般点の正則性}\label{sec:quantum-i33-generic}
+有限双対を変形することにより、一般パラメータの無限次数の問題を扱える。
+ここで「一般点」は有理関数体上の点を意味する。
+全てのパラメータ、または一つのZariski開集合全体を意味する言葉としては用いない。
+
+\begin{lemma}\label{lem:generic-koszul-flat-fiber}
+$K$を体、$D=K[t]_{(t)}$、$L=K(t)$とする。
+$B=\bigoplus_{j\ge0}B_j$を次数一で生成された次数付き$D$代数とし、
+$B_0=D$、各$B_j$が有限自由$D$加群であると仮定する。
+特殊ファイバー$B/tB$がKoszulなら、$B\otimes_D L$もKoszulである。
+\end{lemma}
+\begin{proof}
+拡大イデアル$B_+$を用いる正規化bar複体を、内部次数$j$ごとに取る。
+$D$を両側にテンソルした後の第$n$項は
+\[
+ C_{n,j}=\bigoplus_{d_1+\cdots+d_n=j\atop d_r>0}
+ B_{d_1}\otimes_D\cdots\otimes_D B_{d_n}
+\]
+であり、有限自由である。$n>j$では零なので、固定$j$について有限複体となる。
+その微分は隣り合う因子の積の符号付き和である。
+特殊ファイバーと一般ファイバーはそれぞれ対応する代数の正規化bar複体になる。
+
+特殊点で非零な小行列式は$D$の単元なので、各微分の一般点での階数は
+特殊点での階数以上である。一方、連続する微分の積が零であることから
+\[
+ \operatorname{rank}_L d_{n,j}+\operatorname{rank}_L d_{n+1,j}
+ \le \dim_L(C_{n,j}\otimes_D L).
+\]
+$n\ne j$では特殊ファイバーのKoszul性により、特殊点でこの不等式は等号となる。
+従って一般点でも等号で、$\operatorname{Tor}_{n,j}^{B\otimes L}(L,L)=0$である。
+$j$は任意なので、一般点のKoszul性を得る。
+各$j$で必要な小行列式が異なってよい議論であり、
+全ての$j$に共通する有限個の除外多項式の存在は主張していない。
+\end{proof}
+
+\clearpage
+\begin{theorem}\label{thm:quantum-i33-generic}
+$K=\mathbb Q[a]/(a^4+1)$とし、$\lambda$を不定元とする。
+定理\ref{thm:quantum-i33}の有限候補は$K(\lambda)$上でKoszulかつAS正則であり、
+大域次元4、Hilbert級数$(1-t)^{-4}$を持つ。
+従って標数零の任意の代数閉体で、$\lambda$が$\mathbb Q$上超越的なら、この候補は目標の代数である。
+これらの同型類は$a$と$\lambda$で区別される。
+未決定なのは、有限候補については代数的な特殊値、および無限遠の候補の正則性である。
+\end{theorem}
+\begin{proof}
+$D=K[\lambda]_{(\lambda)}$とし、表示した多項式係数の巡回テンソルを$w(\lambda)$とする。
+その$n\mid4-n$平坦化を$F_n$と書く。
+各$n=1,2,3,4$について、$\lambda=0$で非零の小行列式を選ぶ。
+厳密証明書は、その行集合$R_n$と列集合$C_n$について
+\[
+ F_n=F_n[:,C_n]\,F_n[R_n,C_n]^{-1}\,F_n[R_n,:]
+\]
+を$K(\lambda)$上で検証し、選んだ行列式が$\lambda=0$で単元であることも確認する。
+従ってこの等式は$D$上の等式で、平坦化像は階数$4,6,4,1$の自由加群である。
+座標行列の$R_n$行は単位行列なので、核と商は特殊化と両立する。
+
+$W=D^4$とし、全次数で
+\[
+ I_n=\{f\in W^{\otimes n}:w(\lambda)(fg)=0\text{ for every }g\in W^{\otimes(4-n)}\}
+ \quad(0\le n\le4),\qquad I_n=W^{\otimes n}\quad(n>4)
+\]
+と置く。巡回式と可逆な中山行列により$I=\bigoplus I_n$は両側イデアルである。
+$E_D=T_D(W)/I$は次数一生成で、次数別階数$1,4,6,4,1$の有限自由$D$代数となる。
+この段階では二次生成を仮定しない。
+
+$\mathcal T_a$のトップを$w_T$とすると、全256係数について
+\[
+ w(0)=a^{-1}\operatorname{diag}(1,1,a,a)^{\otimes4}w_T
+\]
+が成立する。従って特殊ファイバーは既にKoszul性を証明した$\mathcal T_a$の有限双対と同型である。
+補題\ref{lem:generic-koszul-flat-fiber}から$E_{K(\lambda)}$はKoszul、特に二次生成となる。
+巡回性と平坦化からこの有限代数はトップ次数4のFrobenius代数である。
+その二次双対は元の候補であり、Koszul--Frobenius双対の判定により結論を得る。
+
+$\lambda_0$が$\mathbb Q$上超越的なら、$a$の任意の選択に対し
+$K(\lambda)\hookrightarrow k$, $\lambda\mapsto\lambda_0$という体の埋込みがある。
+有限型の線型解消、ASのExt条件、Hilbert級数は体拡大で保たれるので、
+$\lambda_0$での目標性が従う。同型の主張は定理\ref{thm:quantum-i33}から従う。
+代数的な特殊値へはこの体の埋込みが存在しないため、この議論だけでは結論できない。
+\end{proof}

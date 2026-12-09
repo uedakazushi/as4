@@ -1,0 +1,95 @@
+{
+  "status": "PASS_FRESH_ORIGINAL_N_C_CONDITIONAL_SIX_SPACE_FULL_MARKER_EXCLUSION_CHAR0",
+  "scope": "Geometric generic double coefficient base. Assuming the three additional pilot linears, original Punit rank6 candidates lie in SIMPLEmarker plane and hence are exactly four geometric points as a SET, all NONAS by768. Full original necessity of the pilot three linears remains UNPROVEN. No reduced candidate-scheme assertion.",
+  "stages": [
+    {
+      "source": "work/5894_double_surface_global_33Pf_export.py",
+      "log": "work/5947_5894_double_surface_global_33Pf_export.txt",
+      "log_sha256": "10db93939db9a738a3d3eb996bd1d256a4a87146c1a3fb88a3c9aa63abf618c9",
+      "elapsed": 20.780236311999033
+    },
+    {
+      "source": "work/5906_conditional_six_laurent_model.py",
+      "log": "work/5947_5906_conditional_six_laurent_model.txt",
+      "log_sha256": "69f0ca6d2954736605c46e6d2ebb40b845b8a86850b0e2578af9ad7329e294d9",
+      "elapsed": 40.20958786299161
+    },
+    {
+      "source": "work/5907_six_free_marker_tests.py",
+      "log": "work/5947_5907_six_free_marker_tests.txt",
+      "log_sha256": "5fbb3c21ba1f7a35243cf6520627455c8093b50e090e9cd95872601bae1f03e5",
+      "elapsed": 64.75148490999709
+    },
+    {
+      "source": "work/5935_six_marker_rank_one_pencil.py",
+      "log": "work/5947_5935_six_marker_rank_one_pencil.txt",
+      "log_sha256": "e0c1d75502176da2f1faca4e2e32c0404337e0a843f3394a3acb9b2b14bcde81",
+      "elapsed": 75.23237175199029
+    },
+    {
+      "source": "work/5936_five_after_quadric_K_model.py",
+      "log": "work/5947_5936_five_after_quadric_K_model.txt",
+      "log_sha256": "5b31445e3b064c725802135a65dbdefa228c38a89b82051f4b1415ab7ed7820b",
+      "elapsed": 85.94902866600023
+    },
+    {
+      "source": "work/5940_export_five_membership.py",
+      "log": "work/5947_5940_export_five_membership.txt",
+      "log_sha256": "4337072bc859b91f670b64ef6a627d61c2af2b6fe67a6f0edba8d3a8c8783e8e",
+      "elapsed": 91.90495488498709
+    },
+    {
+      "source": "work/5943_five_marker_pencil_geometry.py",
+      "log": "work/5947_5943_five_marker_pencil_geometry.txt",
+      "log_sha256": "957917544669eb14ba304de6c86b24333217526ce5cfdbf767758eec5fdaad07",
+      "elapsed": 92.552750250994
+    },
+    {
+      "source": "work/5944_marker_pencil_rank_drop_factors.py",
+      "log": "work/5947_5944_marker_pencil_rank_drop_factors.txt",
+      "log_sha256": "8fd781f00011bab8c9ad26315dad688bbab326eb9f2421ca2af19bd7ab88d4d8",
+      "elapsed": 92.88569814398943
+    },
+    {
+      "source": "work/5945_verify_marker_endpoint_lines.py",
+      "log": "work/5947_5945_verify_marker_endpoint_lines.txt",
+      "log_sha256": "34489c0dc235e8b168424c9554edd653cceb2f334e691a01d2d8f05c2e176a05",
+      "elapsed": 99.82170861899795
+    },
+    {
+      "source": "work/5948_verify_simple_plane_matches_six_kernel.py",
+      "log": "work/5947_5948_verify_simple_plane_matches_six_kernel.txt",
+      "log_sha256": "1e52facebd09a2012ab193b42a9812a2272c2fd4bcd3a50e45e02e7efb624f3f",
+      "elapsed": 101.61024664599972
+    }
+  ],
+  "source_sha256": {
+    "work/5894_double_surface_global_33Pf_export.py": "7c30919eb32feb7720f718f2d3aed9a242b871293cddc0268c4aad248ba23601",
+    "work/5889_build_double_surface_global_split_model.py": "1797d6ba3dfd890d921c554ad755c0619cdc57fd8c136e6f430a1460b6ee77a8",
+    "work/5906_conditional_six_laurent_model.py": "9d6171da0596e8180a001d52566ea293e37ff0f8f3a9718ebee533aa2d3f9ac3",
+    "work/5900_conditional_parameter_module.json": "6fb0aa65b8afd68e52b84f5e4c84b714ac245e9b9c58f7a48c6b3b685ed991ba",
+    "work/5907_six_free_marker_tests.py": "d3d5675e97c86a5ecbbfe337c0d5a5470f24aeb851058dc375d6c9ac9fc9702e",
+    "work/5935_six_marker_rank_one_pencil.py": "e603e987f31bab60c36c2bc6117ce98494a5443894e02270a94da885016e8493",
+    "work/5936_five_after_quadric_K_model.py": "3856922e901020215f761d274c8ab57f42ff8b89b714c29079de43728442526c",
+    "work/5940_export_five_membership.py": "83f15e587337913626ca351a95ecdeffc1ab5649b9d74d1ded67cb8c97b00335",
+    "work/5943_five_marker_pencil_geometry.py": "494224894a3ebbd03996b0c5b987d3dac31ba901ce8f569c42782833b55745dc",
+    "work/5944_marker_pencil_rank_drop_factors.py": "4f8f72d78652e1bb2033a1c508c93431dc8641c78556a1689b0a09547f177a36",
+    "work/5945_verify_marker_endpoint_lines.py": "52f990d2fc81492ba5c8c42ae4bba856d7dc8aee2ade2a2fdb0fb9e0322d51c3",
+    "work/5948_verify_simple_plane_matches_six_kernel.py": "08b0f628d251aabe02de57b79b94af680632f19f0ad28185baee84b668031aa3"
+  },
+  "fresh_model_semantically_identical_to_model_used_by_native_proofs": true,
+  "result_sha256": {
+    "work/5906_conditional_six_free_model.json": "57c05b4cabdf393e6b2fe4d63391d2f17e67c034d692265f7625466ee5087d65",
+    "work/5935_six_marker_rank_one_pencil.json": "25d27ea85c9fd251bfe49ccda9e98f15704ab1bca52dc6c30ba489cbcb2af679",
+    "work/5936_five_after_quadric_K_model.json": "b081de22f1ef1a0f167e6af6699a6eead023727c9016e019f8ca12e98763f72f",
+    "work/5943_five_marker_pencil_geometry.json": "30b3394e3d7bd98c952e9e9d581f18077e07d8570bc506fde9888596e9a9f1a4",
+    "work/5944_marker_pencil_rank_drop_factors.json": "afa239acb967087b61fc8072376895a992845785e488de833bfdeaeb2dda69ed",
+    "work/5945_verify_marker_endpoint_lines.json": "99091e29d27395dcb96e4432a9bbddeb3e2fd5e16f5c4f2710d563b7d8018f25",
+    "work/5948_verify_simple_plane_matches_six_kernel.json": "9ecbae4345ec51ee948be3b12621d44170dc471539dd2f035b7b5528babb4633"
+  },
+  "parent768_all493_hashes_unchanged": true,
+  "all_closed_coefficient_theorem": false,
+  "full_original_double_surface_exhaustion": false,
+  "full_AS4_complete": false,
+  "seconds": 102.80158324399963
+}

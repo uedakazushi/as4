@@ -1,0 +1,49 @@
+{
+  "status": "PASS_INDEPENDENT_FULL_GF_SOURCE_WITNESS_POLYNOMIAL_IDENTITIES",
+  "prime": 1000000007,
+  "kappa": 5,
+  "matrix_raw_sha256": "bb64bd7c012767b93e2545c44592740e434cc1dbf1481a275df640a0338aa663",
+  "witness_raw_sha256": "58766321c2e2f6408f5b36d95f9197116933cddac9d58076d894cbc8e5d6bb54",
+  "identities": 933,
+  "target_plus1_rejections": 3,
+  "details": [
+    {
+      "target": 6000,
+      "source_support": 311,
+      "common_known_factor_denominator_exponents": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "target": 6001,
+      "source_support": 311,
+      "common_known_factor_denominator_exponents": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "target": 6002,
+      "source_support": 308,
+      "common_known_factor_denominator_exponents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "seconds": 1.6304360349895433,
+  "scope": "Exact finite-field polynomial identities after clearing only six known-SF factors. No characteristic-zero membership or AS exclusion."
+}

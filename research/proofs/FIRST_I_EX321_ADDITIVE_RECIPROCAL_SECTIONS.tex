@@ -1,0 +1,47 @@
+\subsection{横断通常親における三つの例外係数断面の排除}
+\label{subsec:first-i-ex321-additive-reciprocal-sections}
+第一形式の横断する有限通常親で $j=2-k$ とする。
+$s=u^2$, $H=a/A$ とすると、元AS点では
+\[
+              (H+1)(sH-1)(s+1)\ne0.
+\]
+\begin{proof}
+節\ref{subsec:first-i-ex313-ordinary-parent-curve}の八行三列の元係数行列を使う。
+節\ref{subsec:first-i-direct316-additive-rank-drop}と
+節\ref{subsec:first-i-strategy317-equal-scaled-parents-empty}により
+余因子直線は存在し $s-H\ne0$ である。
+節\ref{subsec:first-i-direct317-additive-quadratic-empty}、
+\ref{subsec:first-i-strategy318-phase-coordinate-units}、
+\ref{subsec:first-i-direct318-additive-cofactor-nonzero}を合わせると
+\[
+ k^2-2k-1,\quad sd-1,\quad Hd-1,\quad
+ B=sk(k-2)(H-1)^2+H(s-1)^2
+\]
+も単元となる。元の八行の最初の二行と残る一行を選んだ六個の三次小行列式はいずれも実在点で零である。
+
+三つの断面を $H=-1$, $H=1/s$, $s=-1$ の順に扱い、
+自由な基底座標を最初の二つでは $t=s$、最後では $t=H$ とする。
+$H=1/s$ の代入では単元 $t$ の冪で分母を払う。
+各断面で $t+1$ が単元なのは $s-H\ne0$ による。
+小行列式から元の基底単元と上の単元の因子を除くと、
+六つとも $d$ に関する四次式になる。
+その係数行列 $M(t,k)$ は六行五列で、真の候補において
+$(1,d,d^2,d^3,d^4)^{\mathsf T}$ を核に持つ。
+
+$M$ の六個の五次小行列式を、上記の単元を除いて $p_i$ とする。
+各対について $t$ の終結式を取り、非零な結果の最大公約数から同じ単元を除く。
+得られる必要式 $F(k)$ の次数は三つの断面でそれぞれ $28,6,54$ である。
+先頭四行の符号付き四次余因子を $v_0,\ldots,v_4$ と置く。
+この四行の階数が四なら余因子ベクトルは上の冪ベクトルに比例し、
+階数が四未満ならすべての $v_i$ が零になる。両方の場合に
+$v_0v_2-v_1^2=0$ が必要である。
+この式から単元を除いたものを $G$、先頭五行の小行列式を正規化したものを $p_0$ とする。
+三つの断面のそれぞれにおいて有理数上の正確な多項式演算で
+\[
+              \gcd\bigl(F(k),\operatorname{Res}_t(p_0,G)\bigr)=1
+\]
+を得る。次数低下を伴う特殊化でも有限な共通根は終結式を零にするため、
+各断面の全閉点を排除した。
+元の八行からの全ての行列式と終結式は
+\path{code/verify_first_I_ex321_additive_reciprocal_sections.py} が再計算する。
+\end{proof}

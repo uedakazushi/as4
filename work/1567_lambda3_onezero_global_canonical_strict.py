@@ -1,0 +1,6 @@
+import sys,json,sympy as s
+from pathlib import Path
+sys.path.insert(0,'code')
+from exact_msolve_input import write_msolve_input
+from scalar_quarter_nonreduced_211_cas import replay
+name=sys.argv[1];stem='work/1566_lambda3_onezero_'+name+'_global_QQ';rec=json.loads(Path(stem+'_data.json').read_text());variables=s.symbols(' '.join(rec['variables']));loc=dict(zip(rec['variables'],variables));src=Path(stem+'.in').read_text().splitlines();target_path=Path('work/1567_lambda3_'+name+'_targets.in');write_msolve_input(target_path,variables,[s.sympify(q,locals=loc)for q in rec['targets']]);target=target_path.read_text().splitlines();script='ring T=0,('+src[0]+'),dp;ideal J='+'\n'.join(src[2:])+';ideal G=slimgb(J);ideal TARGET='+'\n'.join(target[2:])+';ideal RED=reduce(TARGET,G);for(int j=1;j<=ncols(RED);j++){if(RED[j]!=0){ERROR("Targetnotnecessary");}}print("ONEZERO_GLOBAL_CANONICAL_COVER_PASS");quit;';report=replay(script,'global_canonical_'+name,subdir='finite_three_simple_lambda3_onezero_global_curves',marker='ONEZERO_GLOBAL_CANONICAL_COVER_PASS',timeout=90);Path('work/1567_lambda3_'+name+'_global_cover_report.json').write_text(json.dumps(report,indent=2)+'\n');print('WHOLE_PARAMETER_GLOBAL_CANONICAL_COVER_PASS',name,flush=True)

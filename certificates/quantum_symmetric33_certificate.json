@@ -1,0 +1,405 @@
+{
+  "status": "PASS",
+  "scope": "Every rank-(3,3) target with annihilator congruent to xy+yx is excluded.",
+  "coefficient_ring": "Q(i), i=a^2; both embeddings cover all four a^4=-1.",
+  "charts": [
+    {
+      "chart": "01_z0",
+      "A_coefficients": [
+        "1",
+        "0",
+        "x",
+        "y",
+        "0",
+        "1",
+        "0",
+        "v"
+      ],
+      "constant_pivots": [
+        "-1 + I",
+        "1",
+        "-1",
+        "-1 + I",
+        "-1",
+        "-I",
+        "1 + I",
+        "-1 - I"
+      ],
+      "residual_shape": [
+        8,
+        4
+      ],
+      "necessary_equations": [
+        "y**4",
+        "(v - x)**4"
+      ],
+      "lex_basis": [
+        "v**4 - 4*v**3*x + 6*v**2*x**2 - 4*v*x**3 + x**4",
+        "v**3*y - 3*v**2*x*y + 3*v*x**2*y - x**3*y",
+        "v**2*y**2 - 2*v*x*y**2 + x**2*y**2",
+        "v*y**3 - x*y**3",
+        "y**4"
+      ]
+    },
+    {
+      "chart": "01_z1",
+      "A_coefficients": [
+        "1",
+        "0",
+        "x",
+        "y",
+        "0",
+        "1",
+        "1",
+        "v"
+      ],
+      "constant_pivots": [
+        "-1 + I",
+        "1",
+        "-I",
+        "-I",
+        "-1",
+        "-2",
+        "-1",
+        "-1 - I",
+        "-1 + I"
+      ],
+      "residual_shape": [
+        7,
+        3
+      ],
+      "necessary_equations": [
+        "y**4",
+        "x**2",
+        "-y**2 + (v + 1)**2"
+      ],
+      "lex_basis": [
+        "v**2 + 2*v - y**2 + 1",
+        "v*x + x",
+        "v*y - y**2 + y",
+        "x**2",
+        "x*y",
+        "y**4"
+      ]
+    },
+    {
+      "chart": "02",
+      "A_coefficients": [
+        "1",
+        "x",
+        "0",
+        "y",
+        "0",
+        "0",
+        "1",
+        "z"
+      ],
+      "constant_pivots": [
+        "-1 + I",
+        "-1",
+        "-1",
+        "-1",
+        "1 + I",
+        "-1",
+        "1",
+        "-I",
+        "I",
+        "1 + I",
+        "-1 + I",
+        "1 + I"
+      ],
+      "residual_shape": [
+        4,
+        0
+      ]
+    },
+    {
+      "chart": "03",
+      "A_coefficients": [
+        "1",
+        "x",
+        "y",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "constant_pivots": [
+        "-1 + I",
+        "-I",
+        "-1",
+        "-I",
+        "-1",
+        "-I",
+        "-I",
+        "-1 + I"
+      ],
+      "residual_shape": [
+        8,
+        4
+      ],
+      "necessary_equations": [
+        "x**2*(x**2 + y)**2",
+        "y**2*(x**2 + y)**2"
+      ],
+      "lex_basis": [
+        "x**6 + 2*x**4*y + x**2*y**2",
+        "x**5*y + 2*x**3*y**2 + x*y**3",
+        "x**4*y**2 + 2*x**2*y**3 + y**4"
+      ]
+    },
+    {
+      "chart": "12",
+      "A_coefficients": [
+        "0",
+        "1",
+        "0",
+        "x",
+        "0",
+        "0",
+        "1",
+        "y"
+      ],
+      "constant_pivots": [
+        "-1 - I",
+        "-1 + I",
+        "-1",
+        "-I",
+        "1",
+        "-I",
+        "-1 - I",
+        "-1",
+        "-I",
+        "-I",
+        "1 - I",
+        "-1 + I"
+      ],
+      "residual_shape": [
+        4,
+        0
+      ]
+    },
+    {
+      "chart": "13",
+      "A_coefficients": [
+        "0",
+        "1",
+        "x",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "constant_pivots": [
+        "-1 - I",
+        "-1 + I",
+        "-I",
+        "-1",
+        "-I",
+        "-1",
+        "1 + I",
+        "-1",
+        "-I",
+        "-I",
+        "1 + I",
+        "-1 + I"
+      ],
+      "residual_shape": [
+        4,
+        0
+      ]
+    },
+    {
+      "chart": "23",
+      "A_coefficients": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "constant_pivots": [
+        "-1 + I",
+        "1 + I",
+        "-I",
+        "I",
+        "-I",
+        "I",
+        "-I",
+        "I"
+      ],
+      "residual_shape": [
+        8,
+        4
+      ]
+    }
+  ],
+  "full_kernels": [
+    {
+      "case": "01_z0",
+      "A_coefficients": [
+        "1",
+        "0",
+        "x",
+        "0",
+        "0",
+        "1",
+        "0",
+        "x"
+      ],
+      "full_kernel_H": "Matrix([[-t0*x, 0, t0], [-t1*x, 0, t1], [-t2*x, 0, t2], [-t3*x, 0, t3]])",
+      "kernel_dimension": 4,
+      "constant_pivots": [
+        "-1 + I",
+        "1",
+        "-1",
+        "-1 + I",
+        "-1",
+        "-I",
+        "1 + I",
+        "-1 - I"
+      ],
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "01_z1",
+      "A_coefficients": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "-1"
+      ],
+      "full_kernel_H": "Matrix([[0, 0, 0], [0, I*t0, I*t0], [0, -t0, t0], [0, I*t1, t1]])",
+      "kernel_dimension": 2,
+      "constant_pivots": [
+        "-1 + I",
+        "1",
+        "-I",
+        "-I",
+        "-2",
+        "-1",
+        "-2",
+        "-I",
+        "-1",
+        "-1 - I"
+      ],
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "03_origin",
+      "A_coefficients": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "full_kernel_H": "Matrix([[0, t0, 0], [0, t1, 0], [0, t2, 0], [0, t3, 0]])",
+      "kernel_dimension": 4,
+      "constant_pivots": [
+        "-1 + I",
+        "-I",
+        "-1",
+        "-I",
+        "-1",
+        "-I",
+        "-I",
+        "-1 + I"
+      ],
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "03_nonzero",
+      "A_coefficients": [
+        "1",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "full_kernel_H": "Matrix([[-I*t0, t0, 0], [-I*t1, I*t1, 0], [t1, t1, 0], [0, 0, 0]])",
+      "kernel_dimension": 2,
+      "constant_pivots": [
+        "-1 + I",
+        "-1 + I",
+        "-I",
+        "-I",
+        "2",
+        "-I",
+        "I",
+        "-I",
+        "-I",
+        "-2*I"
+      ],
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "23",
+      "A_coefficients": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "full_kernel_H": "Matrix([[t0, 0, 0], [t1, 0, 0], [t2, 0, 0], [t3, 0, 0]])",
+      "kernel_dimension": 4,
+      "constant_pivots": [
+        "-1 + I",
+        "1 + I",
+        "-I",
+        "I",
+        "-I",
+        "I",
+        "-I",
+        "I"
+      ],
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "coverage": "Six Grassmannian charts; z=0/nonzero split in01 and x=0/nonzero split in03; every resulting kernel has rank H<=2.",
+  "remaining": "Other nonzero quantum ratios except +/-i, square hyperplanes, independent audit, global coverage."
+}

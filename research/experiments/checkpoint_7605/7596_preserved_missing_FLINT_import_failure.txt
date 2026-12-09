@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7596_build_actual_third_virtual_source.py", line 17, in <module>
+    q,es,F=C[e['source_key']][row['row']];assert q==Fraction(e['q'])and es==tuple(e['known_factor_powers'])and F==ctx.from_dict({tuple(map(int,m)):int(c)for m,c in fmpz_mpoly(e['N'],ctx).to_dict().items()});checks+=1
+                                                                                                                                                                    ^^^^^^^^^^
+NameError: name 'fmpz_mpoly' is not defined. Did you mean: 'fmpz_mpoly_ctx'?

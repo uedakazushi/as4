@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE scalar +/-i,c0 S0 projection orbitU0+<c\u00b2+d\u00b2>,equivalentlyU=<a\u00b2,b\u00b2,ac,bd,ad-bc,cd>.",
+  "parameters": "q in k*,allvalues,noextraexceptions.",
+  "full_isomorphisms": "S_q isomorphic S_qprime iff qprime=q;signedNakscalarsdifferent.",
+  "relations": [
+    "a\u00b2+(iq/2)(cd-dc)",
+    "b\u00b2-(iq\u00b2/2)(cd-dc)",
+    "ca+(i/q)bd",
+    "db+iq ac",
+    "ad-bc+i da-i cb+ac+q^-1 bd",
+    "cd+dc+(2i/q)(ab-ba)"
+  ],
+  "full_Aut": "Allmatrices s*Sq^j,s!=0,j0..3, Sq=diag(1,-1/q,i,-i/q)*J(a<->b,c<->d). Sq\u00b2=-q^-1diag(1,1,-1,-1),Sq\u2074=q^-2I. Hence Gm\u00d7C4,exactly4components,allq.",
+  "full_necessity": {
+    "case": "full_rank6_necessary",
+    "singular_version": "4.4.1",
+    "script_sha256": "e3104d8e7441ba3c009d2e4fd5acb632630f6b663f9e5669bcc966e286f797d5",
+    "script": "certificates/scalar_quarter_rankone_scalar_binary_complete/full_rank6_necessary.sing",
+    "primitive_quartic_count": 481,
+    "unit": false,
+    "substitutions": {},
+    "necessary_targets": [
+      "v1",
+      "v3",
+      "v4",
+      "v7",
+      "v8",
+      "v9",
+      "v10*v6 - v11*v2",
+      "-v0*v11**2 + v10**2*v5",
+      "-v0*v6**2 + v2**2*v5",
+      "-v0*v11*v6 + v0*v7**2/2 + v0*v7*v8 - v1*v10*v6 - v1*v11*v2 - v1*v3*v8 - v1*v4*v7 + v10*v2*v5 - v2*v7*v9 - v3**2*v5/2 + v3*v4*v5 + v3*v6*v9"
+    ]
+  },
+  "unit_parameter_argument": "PS=2v0v6v11forcesv0,v6,v11unit;v5v10\u00b2=v0v11\u00b2forcesv5/v10unit;v6v10=v2v11forcesv2unit. FullcandidatefourunitsA=v0,B=v6,C=v11,D=v2,v10=DC/B,v5=AB\u00b2/D\u00b2. Toruscharacterdet8normalizesA=D=C1;q=D\u00b3/(A\u00b2B),Jpreservesq.",
+  "filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "4": [
+        0,
+        2,
+        4
+      ],
+      "6": [
+        4,
+        1,
+        12
+      ],
+      "7": [
+        6,
+        0,
+        11
+      ],
+      "8": [
+        0,
+        3,
+        8
+      ],
+      "9": [
+        8,
+        0,
+        12
+      ],
+      "11": [
+        9,
+        1,
+        7
+      ],
+      "12": [
+        4,
+        3,
+        9
+      ],
+      "15": [
+        7,
+        3,
+        15
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "4": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "6": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "7": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "8": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "9": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "11": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "12": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "15": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "4": [
+        2
+      ]
+    },
+    "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+  },
+  "all_pivot_norm_factors": [
+    "q"
+  ],
+  "verified_norm_count": 142,
+  "regularity_argument": "All14641apolarflatranksandall8idealcolonsverifieduniformlyinQQ(i)[q,q^-1];twistedcyclicapolaralgebraisFrobenius;Koszulfiltrationmakesitquadratic/Koszul,dualoriginalrelationsgiveAS4/HS4. No globalPBW/domain/noetherianhypothesis.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "OnlywholeS0projectionorbit;D0/D1/J0/J1 andotherpencils/onepoint/fatdouble/empty/globalclassification/auditsremainopen."
+  ]
+}

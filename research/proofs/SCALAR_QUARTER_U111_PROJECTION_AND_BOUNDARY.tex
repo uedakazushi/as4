@@ -1,0 +1,111 @@
+\section{非釣り合い三単根配置の全射影軌道と境界上の全分類}
+\label{sec:scalar-quarter-u111-projection-and-boundary}
+二基点で純交換子が零、中山は $\pm iI$ とする。一様乗法束の
+$\mathrm U_{111}$ では $S=\langle a,c\rangle$ と
+\[
+ U_0=\langle ac,ad,bc-a^2,c^2-ab,cd\rangle
+\]
+が二基点と対称射影から内在的に復元される。
+\begin{theorem}\label{thm:scalar-quarter-u111-projection-and-boundary}
+この配置の全射影は $U_0+\langle Q\rangle$ として次の二チャートに尽くされる。
+\[
+ Q=b^2+d^2+xa^2+yc^2,\qquad Q=bd+xa^2+yc^2 .
+\]
+主チャートでは $(x,y)$ の同型は $(x,y)\mapsto(\zeta^2x,\zeta y)$、$\zeta^3=1$、
+および $x,y$ の交換で尽くされる。境界チャートでは同じ作用に $(x,y)$ の共通非零倍を加える。
+異なるチャートの間に同型はない。
+
+境界チャート上の AS 正則対象の全リストは各符号について次の通りである。
+$x=y=0$ では定理\ref{thm:scalar-quarter-two-reduced-points-split-complete}の
+節点族 $N_p,\ p\notin\{0,1\},\ p\sim1-p$ を得る。
+$x,y$ の一方のみ非零なら射影は一軌道で、正則対象は一同型類だけである。
+正符号に対し $x=1,y=0$ としたその表示は
+\[
+\begin{gathered}
+ca=iac,\quad da=iad,\quad dc=icd,\\
+ ba=-iab+(1+i)c^2,\quad bc=icb+(1-i)a^2,\quad
+ bd=-idb-(1+i)a^2 .
+\end{gathered}
+\]
+この点の次数付き自己同型群は $\mathbb G_m\times\mu_3$ である。
+$xy\ne0$ の境界射影には正則対象は存在しない。各許容元は Koszul で、
+次数付き自己同型群に恒等元以外の単冪元はない。
+\end{theorem}
+\begin{proof}[全正規化群と二被約点の条件]
+乗法束の共通核は $kd$ であり、$U_0\cap\operatorname{Sym}^2 S=kac$ である。
+従って $d$ の直線、二直線 $ka,kc$ の無順序対は保存される。
+最後の二直線を個別に固定する場合 $a\mapsto P a,\ c\mapsto Hc,\ d\mapsto Dd$ とおく。
+$b\mapsto B b+L d+A a+C c$ として $bc-a^2,c^2-ab$ を商で比較すると
+$A=C=0,\ BH=P^2,\ BP=H^2$ となる。従って
+\[
+ a\mapsto\zeta B a,\quad c\mapsto\zeta^2 Bc,\quad
+ b\mapsto B b+L d,\quad d\mapsto Dd,\qquad BD\ne0,\quad\zeta^3=1
+\]
+および $a,c$ の交換が全群である。
+基点の支持は $a=c=0$ であり、同直線上の任意の点の法方向に対する一次微分は
+$b,d$ のいずれかが非零なので階数二である。この直線に制限した
+$u b^2+vbd+wd^2$ が相異なる二根を持つことが二被約点の必要十分条件となる。
+$a^2,c^2,b^2,bd,d^2$ が商の基底である。上の三角変換により $u\ne0$ のとき
+平方完成して $b^2+d^2$、$u=0$ のとき $bd$ とする。
+両正規形内では $L=0$ で、残る倍率が定理の作用を与える。
+
+\end{proof}
+\begin{proof}[二補正がともに非零の全係数での排除]
+$x=1,\ y=n\ne0$ とする。上に掲げた五式と $bd+a^2+nc^2$ をこの順で
+対称六枠とし、交代六枠を加える。元の $256$ 語巡回式を $k[n]$ 上の
+単元ピボットで解くと自由行は零始まりで
+\[
+ 16,26,40,52,55,58,60,61,62,63,64,65
+\]
+の十二個である。主 Pfaffian を $P$、全八次 Pfaffian を $F_I$ とする。
+各段で現行座標を $z_0,z_1,\ldots$ と振り直すと、順に次の必要式を得る。
+\[
+\begin{array}{c|l}
+12&z_9=0\\
+11&z_4+z_6=z_5-z_6=z_7=z_{10}=0\\
+7&z_0=z_2=z_3=z_5=z_6=0 .
+\end{array}
+\]
+各行で記載の線形方程式の標準自由変数基底を取る。
+最初の二行はそれぞれの左辺 $\ell$ について $nP\ell=\sum a_I(n)F_I$、
+第三行は $P\ell=\sum a_I(n)F_I$ という有理多項式の恒等式による。
+係数を全項再展開して照合したので、既知単元 $P,n$ 以外の零点を取り逃さない。
+最後の二座標 $(r_0,r_1)$ では $P=-8r_0^3$、全 $F_I$ が $r_0^2+4r_1^2$ の倍数である。
+商のうち $n$ の単項式を除いて定数係数となるものを $r_0=1$ に置くと
+$k[r_1]$ の最大公約数は一となる。従って残る候補は $r_1/r_0=\pm i/2$ のみである。
+両方の元関係の四次商は関数体 $k(n)$ 上で次元 $37$ を持ち、
+関係行列の分母は定数のみなので全許容閉点でも次元は $37$ 以上である。
+\end{proof}
+
+\begin{proof}[境界軸上の全閉位相と正則表示]
+$x=y=0$ の射影は $d\langle a,b,c\rangle$ と残る三次元ネットの直和で
+あるから、二被約点の分裂定理をそのまま適用できる。$x=1,y=0$ では元巡回核の
+自由行正規化を取り直す。この固定枠の自由座標を $v_j$ とし
+$A=v_3,\ B=v_7,\ L=v_8,\ N=v_{10},\ D=v_{11}$ とする。
+$hP=1$ と全八次 Pfaffian のイデアルから、これら以外の成分は
+\[
+ (v_0,v_1,v_2,v_4,v_5,v_6,v_9)=(2N,D-B/2,-2L,0,-N,B/2,0)
+\]
+となり、$hD(2B^2-8BD+8D^2-4AD)=-1$ が必要である。
+$D=1$ と規格化すれば残りの必要式は
+\[
+\begin{gathered}
+ (B-2)L=(B-2)N=(B-2)(A+B)=0,\quad L^2+(A-2)N=0,\\
+ (A^2+4)L=(A^2+4)N=0,\quad (B-2)(B^2+4)=(A+2)(A^2+4)=0 .
+\end{gathered}
+\]
+$(A,B,L)=(-2,2,0)$ のほかは $(\pm2i,\mp2i,0)$ および
+$(\pm2i,2,L)$ である。後の二点と二直線は元関係の四次商の次元が
+$37$ 以上なので排除される。唯一残る点の全関係を元行列から復元すると定理の表示である。
+これは三変数量子多項式環 $k\langle a,c,d\rangle$ に $b$ を加えた斜導分 Ore 拡大である。
+自己同型は $(a,c,d)\mapsto(-ia,ic,-id)$、対応する斜導分は
+$(a,c,d)\mapsto((1+i)c^2,(1-i)a^2,-(1+i)a^2)$ であり、
+$ca-iac,da-iad,dc-icd$ を全て零へ移すことは三式の代入から従う。
+従って Koszul AS 正則であり、復元された最高テンソルが中山符号を与える。
+この射影の全安定化群はスカラー倍と $\operatorname{diag}(\zeta,1,\zeta^2,\zeta^2)$ であり、
+全てが六関係を保つ。負符号には係数共役を用いる。
+\end{proof}
+
+\path{code/verify_scalar_quarter_u111_boundary.py} と
+\path{certificates/scalar_quarter_u111_boundary_linear_units.json} が上記の
+各恒等式、四次商、元関係の復元を検査する。

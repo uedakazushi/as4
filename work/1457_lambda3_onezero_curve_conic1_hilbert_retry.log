@@ -1,0 +1,9 @@
+CURVE_ODD_SCALE conic1 Z2 -u*(u**2 + 1)**6/(16*(u - 1)**8*(u + 1)**2) COEFFS ['4*(u - 1)**4*(u + 1)*(u**2 + 2*u - 1)/(u*(u**2 + 1)**4)', '8*(u - 1)**4*(u + 1)/(u**2 + 1)**4', '2*(u - 1)**4*(u + 1)*(u**2 + 2*u - 1)/(u*(u**2 + 1)**4)', '-4*(u - 1)**5*(u + 1)/(u**2 + 1)**4']
+CURVE_ALL_NECESSARY_EQ_AND_P_INVERSE_PASS conic1
+NATIVE DEGREE 2 dimension 10 elapsed 0.17733918900194112
+NATIVE DEGREE 3 dimension 20 elapsed 8.177636514010374
+ONEZERO_CURVE_H_A3 conic1 [1, 4, 10, 20]
+NATIVE DEGREE 2 dimension 10 elapsed 0.1771151610009838
+NATIVE DEGREE 3 dimension 20 elapsed 8.285810262008454
+NATIVE DEGREE 4 dimension 35 elapsed 105.1366270550061
+ONEZERO_CURVE_H_A4 conic1 [1, 4, 10, 20, 35]

@@ -1,0 +1,36 @@
+FIELD_TOWER_READY 0.012743760999001097
+SCALED_ORIGINAL_6_RELATIONS_READY 0.0563781220043893
+SCALED_ORIGINAL_256_TENSOR_READY 0.16778034500021022
+SYMPLECTIC_RELATION_FRAME_NORMALIZED 0.27020209000329487
+POINT_LEFT_NULL_READY 0.30104582000058144
+POINT_RHO_READY 0.3139547520040651
+POINT_MINORS_READY 1.3863465309987077
+POINT_LINE_QUAD_READY 2.6938366390022566
+GENERIC_POINT_CHART_PASS 0 extra_extension True 2.9919246499994188
+GLOBAL_B3_SIGN_TEST 1 True 3.0333195220009657
+PASS_UNIFORM_FREE_APOLAR_14641_COORDINATES_USING_ONLY_CSS_INVERSE 1 3.0365011200046865
+POINT_CYCLE_STEP 0 3.4438808710037847
+POINT_CYCLE_STEP 1 3.830366859998321
+POINT_CYCLE_STEP 2 4.245587303004868
+POINT_CYCLE_STEP 3 4.629574856000545
+SIX_DISTINCT_CYCLE_READY 4.629793649000931
+MODULAR_PIVOT_SAMPLE_READY 1009 469 (2, 3) 0 362 [[0, 2, 469, 0], [0, 2, 540, 0], [1, 265, 259, 1007], [1, 124, 467, 336], [1, 912, 906, 1007], [1, 390, 175, 336]] 4.636585327003559
+ALLOWED_UNIT_SEARCH_READY 4.646158629002457
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+NONALLOWED_PIVOT_REJECTED 1 5.424824125999294
+NONALLOWED_PIVOT_REJECTED 2 5.989797786001873
+NONALLOWED_PIVOT_REJECTED 3 6.076994873998046
+NONALLOWED_PIVOT_REJECTED 4 6.126158393002697
+Traceback (most recent call last):
+  File "/workspace/as4/work/5453_main_allowed_unit_pivot_search_run.py", line 59, in <module>
+    res=certify([Q(v)for v in W],Q,sample,p,spaces,points,table,int(ref['full']),coordinate_data=Qdata,unit_callback=allowed_unit,unit_pivot_search=True);norms=res.pop('pivot_norms');assert all(full_norm(v)for v in norms)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_finite_filtration_basis_trace.py", line 165, in certify
+    ideal[degree]=basis(matrix(rows,dims[degree]))[0]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_finite_filtration_basis_trace.py", line 124, in basis
+    raise NonUnitPivotError(('NO_GLOBAL_UNIT_PIVOT',M.rows,M.cols,rank,failures[:8]))
+apolar_finite_filtration_basis_trace.NonUnitPivotError: ('NO_GLOBAL_UNIT_PIVOT', 24, 4, 4, ['outside stated coefficient/Gamma/z1 opens', 'outside stated coefficient/Gamma/z1 opens', 'outside stated coefficient/Gamma/z1 opens', 'outside stated coefficient/Gamma/z1 opens', 'outside stated coefficient/Gamma/z1 opens', 'outside stated coefficient/Gamma/z1 opens', 'outside stated coefficient/Gamma/z1 opens', 'outside stated coefficient/Gamma/z1 opens'])

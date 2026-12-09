@@ -1,0 +1,9 @@
+{
+  "status": "PASS_COMPRESSED_PARENT_HINT_FULL_SHA_ENFORCED_DURABLE_FALLBACK_NO_FD_LEAK_AND_SNAPSHOT_ACTUAL_V_DELETE_W_BEFORE_PARENT_RETIRE",
+  "correct_hint_full_RAW_verified": true,
+  "missing_hint_durable_fallback_verified": true,
+  "wrong_existing_hint_rejected_without_FD_leak": true,
+  "missing_child_deletion_receipt_rejected_before_parent_unlink": true,
+  "actual_native_V_child_delete_fresh_W_before_snapshot": true,
+  "already_verified_compressed_bytes_copied_and_independently_decoded": true
+}

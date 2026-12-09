@@ -1,0 +1,5 @@
+from pathlib import Path
+import sys,json,time
+sys.path.insert(0,str(Path('code').resolve()))
+from first_I_resonant_other_s_all_closed import verify_exception_graphs,regular_coordinates,verify_local_covers
+st=time.monotonic();pre='scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_';load=lambda n:json.load(open(n));uniform=load('research_inputs/'+pre+'uniform_Koszul_literals.json');projective=load('research_inputs/'+pre+'projective_classification_literals.json');literals=load('research_inputs/'+pre+'all_closed_AS_classification_literals.json');generic=load('certificates/'+pre+'uniform_Koszul_certificate.json')['fresh_original_rationalized_candidate_finite_filtration_and_localization'];reference=load('research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json');graphs=verify_exception_graphs(uniform,projective,literals);typed=regular_coordinates(Path('.'),uniform,projective,literals);covers=verify_local_covers(typed,literals,generic,reference);print('PASS_ALL_CLOSED_OTHER_S_PUNIT_AS_IFF_U_NOT_DELTA_SQUARED',len(covers),time.monotonic()-st,flush=True)

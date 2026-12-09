@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8086_run_one_unit_compressed_full_source.py", line 21, in <module>
+    Path('work/'+name+'_failed_compressed_candidate.json').write_text(json.dumps(dict(status='FAILED_UNVERIFIED_COMPRESSED_UNIT_CANDIDATE_PARENT_UNCHANGED',compressed_bytes=os.fstat(childfd).st_size,input_raw_sha256=expected,returncode=q.returncode),indent=2)+'\n');os.close(childfd);os.close(fd);raise RuntimeError('producer failed, inspect retained log; parent ledger unchanged')
+                                                                                                                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: producer failed, inspect retained log; parent ledger unchanged

@@ -1,0 +1,181 @@
+\clearpage
+\section{共有Segre型の\texorpdfstring{$bd+c^2$}{bd+c2}追加射影の完全分類}
+\label{sec:cy-one-commutator-shared-tangent-square-complete}
+本節では$U_0=\langle a^2,ab,ac,bc\rangle$、$U=U_0+k(bd+c^2)$、すなわち$S3\_bd\_c2$を分類する。
+
+\begin{theorem}\label{thm:cy-one-commutator-shared-tangent-square-complete}
+この射影の全AS正則対象は、$h\ne0$, $\lambda\in k$に対し、次の六規則を関係として持つ二変数族で尽くされる。
+\[
+\begin{aligned}
+ ba&=ab,\\
+ ca&=ac+ab-\tfrac h2a^2,\\
+ da&=ad+(\tfrac h2+\tfrac14)a^2-ab+2ac-\tfrac4hbc,\\
+ cb&=bc-(\tfrac{h^2}2+\tfrac h8)a^2+hab,\\
+ db&=bd+(\tfrac{h^2}2+\tfrac h8)a^2+(\tfrac14-h)ab+(2h+\tfrac12)ac-4bc,\\
+ dc&=cd+c^2+bd+(h+\tfrac14)ac-\tfrac h2ab-2bc+
+       (\tfrac{h^2}4+\tfrac h8+\lambda)a^2.
+\end{aligned}\tag{STS1}
+\]
+全点が二次PBW、Koszul、四次元AS正則かつCYで、Hilbert級数は$(1-t)^{-4}$である。
+全同型条件は$(h',\lambda')=(h,\lambda)$であり、パラメータの追加同定はない。
+$h=-1/4$も例外なく含まれる。
+全次数付き自己同型は、共通の非零スカラー倍を除いて
+\[
+ \begin{pmatrix}
+ 1&0&q&-2q^2/h\\0&1&0&0\\0&0&1&-4q/h\\0&0&0&1
+ \end{pmatrix},\qquad q\in k
+ \tag{STS2}
+\]
+で尽くされる。従って全点で$\operatorname{Aut}_{\rm gr}A=\mathbb G_m\times\mathbb G_a$である。
+\end{theorem}
+
+\begin{proof}
+前節の混合核の二成分を
+\[
+ B_{2,3}=x_{10}-2x_{13},\qquad B_{3,5}=2x_{15}
+ \tag{STS3}
+\]
+と変更する。他の成分と$C_0$は同じであり、152の全核との一致を確認する。
+全標識付き安定化群は(STP4)に
+\[
+ t^2=s\delta
+ \tag{STS4}
+\]
+を加えたものである。これは$bd,c^2$の係数の一致から従う。
+$b,c$交換は禁止されたままであり、三つの実交換子軌道$[b,d]$、$[b,c]$、$[a,b]$を尽くせばよい。
+
+\paragraph{$[b,d]$の全候補と五次障害}
+実変換$c\mapsto c+qa$は、この交換子の規格化と射影を保ち、
+\[
+ x_{11}\longmapsto x_{11}+2q
+ \tag{STS5}
+\]
+と作用する。この恒等式はSchur条件を課す前の全巡回係数で検証できるため、全候補を$x_{11}=0$へ移せる。
+
+$\gamma=0$を加えた$\mathbb Q$上のSchur基底は15本であり、その零点条件は正確に
+\[
+\begin{gathered}
+ x_3=L,\quad x_4=x_6=H,\quad x_7=M,\quad x_{12}=m,\quad x_{15}=1,\\
+ HL=HM=0,\quad LM+H^2=-1/16,\qquad
+ \text{他の }x_j,\gamma\text{ は零}
+\end{gathered}\tag{STS6}
+\]
+となる。従って$H=0$, $L\ne0$, $M=-1/(16L)$と、
+$H=\pm i/4$, $L=M=0$の三chartで尽くされる。
+全Schur式への逆代入も成立する。
+この三chartの実六関係について、厳密係数体での次数0から5の次元は
+\[
+\begin{array}{c|c|c}
+ \text{chart}&\text{係数体}&(\dim A_0,\ldots,\dim A_5)\\\hline
+ H=0&\mathbb Q(L,m)&(1,4,10,20,35,57)\\
+ H=i/4&\mathbb Q(i)(m)&(1,4,10,20,35,60)\\
+ H=-i/4&\mathbb Q(i)(m)&(1,4,10,20,35,60)
+\end{array}\tag{STS7}
+\]
+である。四次までは所要の次元と一致するが、五次では必要な56を超える。
+元の五次関係行列のより大きな全小行列式が恒等的に零なので、
+全$L\ne0$、全$m$でこの五次元成分の下限が成立する。
+従って三chartは特殊値を含め全排除される。
+
+$\gamma\ne0$を$Y\gamma-1$で飽和した規格化後の基底も15本であり、全候補は
+\[
+ x_0=\gamma/4,\quad x_3=\gamma^2m,\quad x_5=-2\gamma^2,\quad
+ x_{10}=1/(4\gamma),\quad x_{12}=m,\quad x_{15}=1,
+ \qquad\text{他の }x_j\text{ は零}
+ \tag{STS8}
+\]
+となる。逆代入も成立するが、実六関係の$\mathbb Q(\gamma,m)$上の次元は$\dim A_3=21$である。
+同じ小行列式の議論により全$\gamma\ne0$、全$m$で$\dim A_3\ge21$となり、全排除される。
+
+\paragraph{$[b,c]$と零体積の排除}
+$[b,c]$ではSchur行列が212の同じ交換子の場合と完全に一致する。
+従って全候補は(STP9)の二chartである。ただし実関係には$c^2$が追加されるため、
+元の六関係行列で計算し直す。
+両方とも$\mathbb Q(r,z,t,w)$上で$\dim A_3=22$であり、
+全$r\ne0$、全$z,t,w$で同じ下限が成立して全排除される。
+
+残る$[a,b]$ではSchur成分から$x_{11}=0$、続いて$x_8=0$となる。
+$\gamma=0$のとき、$a,b$を零にした商の実関係空間は$c^2$だけを張る。
+従って商は$k\langle c,d\rangle/(c^2)$であり、
+$d^2,cd$を$n$個連結した$2^n$語が独立となるため指数成長する。
+これは所要のHilbert級数に反するので、この境界も全排除される。
+
+\paragraph{残る全係数と全軌道}
+$[a,b]$, $\gamma\ne0$を飽和して得られる基底は19本である。
+$x_{10}=4$、$x_{12}x_5=-4$から$x_5\ne0$が従い、$t=x_5$と置けば全候補は
+\[
+\begin{gathered}
+ x_0=u,\quad x_1=-t(\gamma+4t)z/8,\quad
+ x_2=-t(\gamma+4t)/8,\quad x_3=v,\quad x_4=tz,\quad x_5=t,\\
+ x_7=-(\gamma+4t)/2,\quad x_9=z,\quad x_{10}=4,\quad
+ x_{12}=-4/t,\quad x_{13}=1,\quad x_6=x_8=x_{11}=x_{14}=x_{15}=0.
+\end{gathered}\tag{STS9}
+\]
+ここで$\gamma t\ne0$、$u,v,z$は任意である。
+$\gamma+4t=0$を除外しておらず、全Schur式への逆代入もこの値を含めて成立する。
+以上の基底計算は全て係数を多項式変数として$\mathbb Q$上で行い、
+飽和に使った非零条件以外の例外を省略していない。
+
+全単冪変換は212の$N(q,V,Z)$と同じ形であり、係数に
+\[
+\begin{split}
+ u'&=u-q^2-t(V+qz)/2,\\
+ v'&=v+2V+2qz+4q^2/t,\qquad z'=z+Z+4q/t,\\
+ t'&=t,\qquad\gamma'=\gamma
+\end{split}\tag{STS10}
+\]
+と作用する。従って
+\[
+ \lambda=u+tv/4
+ \tag{STS11}
+\]
+は不変であり、$V,Z$によって$v=z=0$にできる。
+(STP4)の$c$の対角倍率をここでは$\tau$と書く。
+実交換子係数の規格化は$\delta=r\tau/s$を与え、$\tau^2=s\delta$と合わせて$\tau=r$となる。
+共通スカラーを除く残余対角行列を
+$\operatorname{diag}(\rho,1,\rho,\rho^2)$と書けば、(STS9)の係数には
+\[
+ (\gamma,t,u,v,z)\longmapsto(\rho\gamma,\rho t,u,v/\rho,z/\rho)
+ \tag{STS12}
+\]
+と作用する。従って$\gamma=1$へ正規化でき、
+\[
+ h=t/\gamma\ne0,\qquad\lambda=u+tv/4
+ \tag{STS13}
+\]
+の二つが残る。$\gamma=1$を保つ対角条件は$\rho=1$だけなので、追加の符号同定もない。
+標準形の係数は
+\[
+\begin{gathered}
+ \gamma=1,\quad x_0=\lambda,\quad x_2=-h(1+4h)/8,\quad x_5=h,\\
+ x_7=-(1+4h)/2,\quad x_{10}=4,\quad x_{12}=-4/h,\quad x_{13}=1,
+ \qquad\text{他の }x_j\text{ は零}
+\end{gathered}\tag{STS14}
+\]
+である。
+
+\paragraph{全域の正則性と全同型}
+(STS14)の実六関係から逆順語$ba,ca,da,cb,db,dc$を解く行列の行列式は$-4$であり、
+得られる規則は正確に(STS1)である。
+$a<b<c<d$の次数辞書式順序で全右辺が左辺より小さく、
+四重なり$cba,dba,dca,dcb$の両還元は$\mathbb Q(h,\lambda)$で恒等的に一致する。
+全分母因子は$h$だけなので、$h=-1/4$や$\lambda$の全特殊値を含めてPBW性が成立する。
+従って全点でKoszul性と所要のHilbert級数を得る。
+
+全トップの反巡回性、$\operatorname{Alt}_{234}F=6\gamma\,\mathrm{vol}$、
+$F=R\operatorname{diag}(A_0,\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right))R^T$、
+中央の行列式$-1/16$も変更後の行列で確認する。
+$\gamma=1$なので一次flatteningは階数4、二次flatteningは階数6である。
+PBW双対のHilbertベクトル$(1,4,6,4,1)$と非退化トップ対合によりFrobenius性が成立し、
+四次元AS正則性とCY性が従う。
+
+トップの一意性から全同型は既述の全標識付き安定化群から得られるため、
+(STS13)は全同型不変量であり、パラメータ一致が必要である。
+一方、実変換の可逆性と規格化倍率を含む全トップの等式により、既述の正規化は全て実際の同型を与える。
+従って表示した同型条件は必要十分である。
+標準形を(STS10)で保つ条件は$V=-2q^2/h$, $Z=-4q/h$であり、(STS2)を得る。
+行列積は$q$の加法に一致し、残る対角群は共通スカラーだけである。
+これらは可換で交わりが自明なので、全点の自己同型群は$\mathbb G_m\times\mathbb G_a$となる。
+\end{proof}
+
+この射影と他の階数四射影との対応は系\ref{cor:cy-one-commutator-rankfour-complete}の表に示す。

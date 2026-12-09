@@ -1,0 +1,31 @@
+ALLZERO_V2_INTEGER_GF 0 SECONDS 7.139058960005059        0.13 | 0.13
+ 10     171     171   32508 x 44909       1.04%        6 new     165 zero         1.31 | 1.31
+ 11      37      37   46241 x 62418       0.73%        1 new      36 zero         0.97 | 0.97
+ 12       7       7   64209 x 85394       0.58%        0 new       7 zero         1.07 | 1.07
+------------------------------------------------------------------------------------------------------
+reduce final basis     7297 x 16963       2.28%      332 new       0 zero         0.11 | 0.11
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)        6.89 sec
+overall(cpu)            6.88 sec
+select                  0.21 sec   3.0%
+symbolic prep.          2.47 sec  35.9%
+update                  0.05 sec   0.7%
+convert                 0.14 sec   2.1%
+linear algebra          3.98 sec  57.9%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   332
+#terms in basis              681719
+#pairs reduced                 2742
+#GM criterion                144954
+#redundant elements             212
+#rows reduced                  5824
+#zero reductions               2215
+max. matrix data              64209 x 85394 (0.579%)
+max. symbolic hash table size  2^17
+max. basis hash table size     2^17
+-----------------------------------------

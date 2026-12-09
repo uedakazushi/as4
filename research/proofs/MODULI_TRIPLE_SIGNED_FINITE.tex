@@ -1,0 +1,96 @@
+\subsection{符号中山の三重固有値と有限射影群の全通常像}
+\begin{theorem}\label{thm:moduli-triple-signed-finite}
+$\nu=\epsilon I_3\oplus(-\epsilon)$ で射影自己同型群が有限な全 AS 通常像の閉包は
+次の全 AS 成分の和である。
+\[
+\begin{array}{c|rrrrr|r}
+ &19&18&17&16&15&\text{計}\\\hline
+\epsilon=1&0&2&1&0&9&12\\
+\epsilon=-1&1&1&0&6&1&9
+\end{array}
+\]
+正側は $\mathsf C_+,\mathsf C_-,\mathsf N$、(PH1) の八軌道と以下の一軌道、
+負側は $\mathsf Q_1,\mathsf Q_2,\mathsf Q_{4,h},\mathsf Q_{5,p,h}$ と以下の一軌道である。
+新しい二軌道の代表は、$[u,v]=uv-vu$, $\{u,v\}=uv+vu$ として
+\[
+\begin{array}{c|l}
++&x^2+y^2,\quad xz+i zy,\quad yz+i zx,\quad z^2-t^2+[x,y],\quad tx+yt,\quad ty-xt\\
+-&\{x,y\},\quad[x,z],\quad[y,z],\quad z^2-t^2+x^2+y^2,\quad[t,x],\quad\{t,y\}.
+\end{array}
+\]
+全群は順に $\mathbb G_m\times\mu_2^2$, $\mathbb G_m\times\mu_2^3$、有理商はともに一点である。
+\end{theorem}
+\begin{proof}
+スペクトル詳論 \texttt{thm:direct337-negative-hyperplane-complete},
+\texttt{thm:direct338-positive-hyperplane-complete} と
+命題\ref{prop:moduli-five-boundaries}により、補方向二次以下の (FH1) だけを扱えばよい。
+$\langle x,y\rangle$ は $t$ と二次関係を持つ三重固有空間内の内在平面である。
+(FH1) の対角型では非零係数の指標が二次元を張る場合、孤立型では非零指標がある場合だけが
+有限射影群を与える。従って正側の $h=1,-1,$ 孤立と、負側の $h=-1,1,$ 孤立の六行に限る。
+(FH2) の巡回係数を収縮すると、正孤立型の単一係数、負 $h=1$ の二係数が全て非零の場合は
+トーラスでそれぞれ一に規格化でき、上の二つの六関係となる。
+最高部を保つ群において共通倍率以外の制約は順に $A^2=1$、
+$A^2=B^2=1$ で、両行とも独立した $t$ の符号がある。これで全群を得る。
+両代表は (FH2) のフィルター付き PBW 定理で AS 正則である。全接階数は
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta)=(44,45)$、
+軌道次元十五と局所次元上界が一致する。正孤立型は射影群が $\mu_8$ の (PH1) と異なる。
+
+\paragraph{正側の二行}
+必要なら $x,y$ を交換すると、$h=\pm1$ の全係数は
+\[
+ [x,y]=[x,z]=0,\quad \{y,z\}+u x^2=0,\quad z^2-t^2+D=0,
+ \qquad tw=hwt\ (w=x,y)
+\]
+である。$D$ は任意の二変数二次式。形式変数 $s$ に対し (MC) の生成元を
+$X=x,Y=y,Z=z+y/s,T=\lambda t$、$\lambda^2=-1/s$ とし、
+$c=-1/s^2,a=u/s,b=0$、最後の二次式を $D/s-u x^2/s^2+2y^2/s^3$ とする。
+$Z^2+aX^2+cY^2$ の $s$ 倍は $s z^2+\{y,z\}+u x^2$、
+これの $s^{-2}$ 倍を最後の関係へ足して $s$ 倍すると正確に $z^2-t^2+D$ となる。
+よって両行とも全係数で $Z_{\mathsf C_h}$ に入る。
+
+\paragraph{負側の対角型}
+$h=-1$ の全係数は
+\[
+ \{x,y\}=0,\quad tx=-xt,\quad ty=yt,\quad
+ U=\{x,z\}-v y^2=0,\quad V=\{y,z\}-u x^2=0,\quad z^2-t^2+D=0
+\]
+で、$D\in\langle x^2,y^2\rangle$。
+(QH2) 第一行に $X=Sx+Ry,\ Y=-i(Sx-Ry),\ Z=z+P(x+y)$ を代入する。
+$P=1/s$、$S^2=-P^2-Pu,\ R^2=-P^2-Pv$ とし、$sS\to i,sR\to-i$ の根を取る。
+$X^2+Y^2=0$ は元の $\{x,y\}=0$ であり、$tX=-iYt,\ tY=iXt$ である。
+第一純関係 $Z^2+X^2$ は $r_1=z^2+P(U+V)$。
+\[
+ a-2im=(-Ru-2SP)/S^2,\qquad a+2im=(-Sv-2RP)/R^2
+\]
+とすれば第二純関係 $\{X,Z\}+aX^2+m\{X,Y\}$ は $r_2=SU+RV$ になる。
+この $m$ の定数項は $-1$ である。
+$L=2im/(P/S-P/R),\ n=im-LP/S$ とし、$T=\lambda t,\ \lambda^2=-L$ とする。
+最後の関係 $r_3=T^2+dX^2+\ell\{X,Y\}+m\{Y,Z\}$ に対し、
+$r_3+Lr_1+nr_2$ の $\{x,z\},\{y,z\}$ 係数は零である。
+$X^2,\{X,Y\}$ は $x^2,y^2$ の独立結合なので $d,\ell$ によりこれを
+$L(z^2-t^2+D)$ とできる。$L\to1$ で、$s r_1,s r_2$ は $U+V,i(U-V)$ に移る。
+従ってこの全行は $Z_{\mathsf Q_1}$ に入る。
+
+\paragraph{負側の孤立型}
+(FH2) の変数から $X=x-iy,\ Y=x+iy$ と取ると、$X^2+Y^2=0$、
+$tX=-iYt,\ tY=iXt$ のほかの三関係は
+\[
+ [X,z]-m[X,Y],\qquad V=\{Y,z\}-2mX^2,\qquad t^2-z^2+D
+ \quad(D\in\langle X^2,\{X,Y\}\rangle)
+\]
+である。全 $m,D$ を許す。(QH2) 第二行の生成元と係数を
+$(LX,LY,z+PY,\lambda t),\ L^2=-P^2+2mP,\ m'=(P+m)/L$、
+$P=1/s$, $\lambda^2=(P+m)/P$ と取る。$m'\ne0$ である。
+第一純関係は $z^2+P V$、第二純関係は $L([X,z]-m[X,Y])$ になる。
+最後の関係から第一純関係の $\lambda^2$ 倍を引くと $\{Y,z\}$ が消え、
+残る任意の二つの二次係数によって $\lambda^2(t^2-z^2+D)$ にできる。
+従って全行は $Z_{\mathsf Q_2}$ に入る。
+
+以上の根は必要なら $k((s))$ の有限拡大で取り、表した行の極限はすべて元の六つの独立関係を与える。
+これで通常の Grassmann 閉包で係数の零境界を含めた包含が従う。逆包含には既認定成分の
+有限射影群を持つ稠密な通常族を使う。各包涵先の既約性と相異性は
+命題\ref{prop:moduli-positive-triple-components}, \ref{prop:moduli-negative-triple-components}
+と (PH1) の剛性軌道の証明による。検証器は (FH2) の全巡回核から六行の表示を再構成し、
+四変形を記号計算で照合する。二剛性点では $i\mapsto\pm22$ modulo $97$ の
+$\mu$ の四十四ピボットを使って $\Theta$ の非零小行列式を標数零へ持ち上げる。
+\end{proof}

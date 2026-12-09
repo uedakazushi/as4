@@ -1,0 +1,360 @@
+{
+  "status": "PASS_GENERIC_FIRST_I_Q15_THREE_PFAFFIAN_BLOCKS_COHEN_MACAULAY_DIMENSION3_DEGREE125",
+  "input_sha256": "a42ada1110e341d7c82ff807a1d6e1c1168fcadb3b9d473892dc795998b54d41",
+  "scope": "Generic F=QQ(x,y,t); original first-I fifteen necessary quadrics, split cubic Pfaffian blocks, exact CM dimension3 and degree125. No AS candidate exhaustion added.",
+  "parent_universal_cubic_replay": {
+    "all15_original_QQ_polynomial_syzygies_zero": true,
+    "all3_pairings_and12_coefficient_matrices_self_dual": true,
+    "two_sided_inverse_denominator": "-1679616/244140625*x*y",
+    "all225_cubic_and_product_identities_zero": true,
+    "cubic": "h^3-y*h^2+x*h-1",
+    "trace_h": "5*y",
+    "trace_h_squared": "5*(y^2-2*x)",
+    "generic_cubic_eigenvalue_multiplicities": [
+      5,
+      5,
+      5
+    ],
+    "generic_M3_rank": 165,
+    "generic_linear_syzygy_dimension": 15,
+    "generic_self_dual_pairing_dimension": 3,
+    "generic_M4_rank": 915,
+    "generic_M4_kernel_dimension": 255,
+    "positive_minors": {
+      "syzygy_independence": {
+        "order": 15,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 892581007
+      },
+      "pairing_independence": {
+        "order": 3,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 999999991
+      },
+      "M3_rank_lower": {
+        "order": 165,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 349301255
+      },
+      "pairing_rank_lower": {
+        "order": 222,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 788766003
+      },
+      "M4_kernel_independence": {
+        "order": 255,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 124251466
+      },
+      "M4_rank_lower": {
+        "order": 915,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 395133065
+      }
+    },
+    "seconds": 1.3773898180224933
+  },
+  "original_block_and_generic_height_replay": {
+    "all15_eigenbasis_equations_zero": true,
+    "skew5_block_exact_original_congruence": true,
+    "ten_block_linear_entries_generically_independent": true,
+    "all5_times78_Pfaffian_membership_identities_zero": true,
+    "fifteen_trace_quadrics_generically_independent": true,
+    "three_conjugate_blocks_span_original_Q15": true,
+    "all30_block_linear_entries_span_all12_variables": true,
+    "artinian_reduction_all100_exact_memberships_verified": true,
+    "artinian_reduction_degree7_all6435_monomials_covered": true,
+    "generic_quotient_dimension": 3,
+    "generic_Q15_ideal_height": 9,
+    "generic_quotient_Cohen_Macaulay": true,
+    "generic_Hilbert_series": "(1+3*t+t^2)^3/(1-t)^3",
+    "degree": 125,
+    "eighteen_join_linear_equations_form_regular_sequence": true,
+    "seconds": 0.895890021987725
+  },
+  "five_cycle_free_module": {
+    "status": "PASS_FIVE_CYCLE_MONOMIAL_RING_FINITE_FREE_RANK_FIVE_OVER_TWO_LINEAR_PARAMETERS",
+    "cycle_variables": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "cycle_edges": [
+      "a*c",
+      "a*d",
+      "b*d",
+      "b*e",
+      "c*e"
+    ],
+    "parameters": {
+      "u": "a+b+c+d+e",
+      "v": "a+2*b+3*c+4*d+5*e"
+    },
+    "eliminated_variables": {
+      "a": "c*e",
+      "b": "-2*c - 3*d - 4*e - u + v"
+    },
+    "monic_groebner_polynomials_over_QQ_u_v": [
+      "e**3 + e**2*(17*u/4 - 5*v/4) + e*(u**2 - 5*u*v/4 + v**2/4)",
+      "c**2 + c*(2*u - v) + d*(8*u - 2*v) - 8*e**2/3 + e*(-2*u/3 + 2*v/3)",
+      "c*d + d*(-4*u + v) + 4*e**2/3 + e*(u/3 - v/3)",
+      "d**2 + d*(3*u - v) - 8*e**2/3 + e*(-2*u/3 + 2*v/3)",
+      "c*e",
+      "d*e + 4*e**2/3 + e*(u/3 - v/3)"
+    ],
+    "explicit_membership_in_five_original_relations": [
+      [
+        "-3*e/2",
+        "-9*e/4",
+        "-3*e/2",
+        "-c - e/4 - u + v/4",
+        "-c/2 - 3*d/4"
+      ],
+      [
+        "1",
+        "6",
+        "4",
+        "2/3",
+        "-5/3"
+      ],
+      [
+        "0",
+        "-3",
+        "-2",
+        "-1/3",
+        "-2/3"
+      ],
+      [
+        "0",
+        "2",
+        "1",
+        "2/3",
+        "4/3"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1/3",
+        "-2/3"
+      ]
+    ],
+    "all15_Buchberger_pairs_zero_over_QQ_u_v": true,
+    "order": "grevlex(c,d,e), coefficients QQ[u,v]",
+    "leading_monomials": [
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "free_standard_basis_exponents": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "graded_free_basis_degrees": [
+      0,
+      1,
+      1,
+      1,
+      2
+    ],
+    "Hilbert_numerator": "1+3*t+t^2",
+    "seconds": 0.5403196450206451
+  },
+  "generic_skew_Pfaffian_initial_ring": {
+    "status": "PASS_GENERIC_SKEW5_PFAFFIAN_IDEAL_FIVE_CYCLE_INITIAL_IDEAL",
+    "variables": [
+      "p01",
+      "p02",
+      "p03",
+      "p04",
+      "p12",
+      "p13",
+      "p14",
+      "p23",
+      "p24",
+      "p34"
+    ],
+    "weights": [
+      1,
+      2,
+      2,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1
+    ],
+    "order": "weighted degree then lex",
+    "signed_Pfaffians": [
+      "p12*p34 - p13*p24 + p14*p23",
+      "-p02*p34 + p03*p24 - p04*p23",
+      "p01*p34 - p03*p14 + p04*p13",
+      "-p01*p24 + p02*p14 - p04*p12",
+      "p01*p23 - p02*p13 + p03*p12"
+    ],
+    "Groebner_polynomials": [
+      "-p01*p23 + p02*p13 - p03*p12",
+      "-p01*p24 + p02*p14 - p04*p12",
+      "-p01*p34 + p03*p14 - p04*p13",
+      "-p02*p34 + p03*p24 - p04*p23",
+      "-p12*p34 + p13*p24 - p14*p23"
+    ],
+    "quadratic_QQ_membership_coefficients": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "leading_monomials": [
+      "p02*p13",
+      "p02*p14",
+      "p03*p14",
+      "p03*p24",
+      "p13*p24"
+    ],
+    "cycle_variable_map": {
+      "a": "p02",
+      "b": "p03",
+      "c": "p13",
+      "d": "p14",
+      "e": "p24"
+    },
+    "all10_Buchberger_pairs_zero": true,
+    "dimension": 7,
+    "Hilbert_series": "(1+3*t+t^2)/(1-t)^7",
+    "Cohen_Macaulay_proof": "Initial ring is five free boundary variables times five-cycle monomial ring. Certificate4765 makes the latter finite free with basis degrees0,1,1,1,2 over two linear parameters. Boundary variables and those homogeneous-weight two linear forms lift a regular sequence of length7 under the positive weight filtration.",
+    "seconds": 0.08553591702366248
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "full_AS4_classification": false,
+  "limitations": [
+    "Generic Q15 geometry only; closed special fibers need separate analysis.",
+    "Original full495Pfaffian M4 source rank upper1132 and allclosed three-linear necessities remain open.",
+    "Full AS4 classification, independent audit and novelty remain open."
+  ],
+  "seconds": 3.2274533190065995
+}

@@ -1,0 +1,114 @@
+\clearpage
+\section{四閉路射影の正則族：二段階のねじりによる存在証明}
+\label{sec:scalar-quarter-cycle-regular-families}
+\begin{theorem}\label{thm:scalar-quarter-cycle-regular-families}
+$x\ne0$、$\epsilon\in\{1,-1\}$ とする。
+$C_{\epsilon,x}\subset V^{\otimes2}$ を次の六つの対称関係が張る空間とする。
+\[
+\begin{aligned}
+ a^2-d^2,&\quad b^2+\epsilon x^{-1}d^2,\quad c^2-\epsilon x^{-1}d^2,\\
+ ab+ba-cd-dc,&\quad ad+da-cd-dc,\quad bc+cb-x^{-1}(cd+dc).
+\end{aligned}
+\tag{QCR1}
+\]
+線形写像 $J,G$ を
+\[
+ J=\operatorname{diag}(1,-1,1,-1),\qquad
+ G(a,b,c,d)=(\epsilon ix c,d,\epsilon ia,xb)
+ \tag{QCR2}
+\]
+で定める。ここで右辺の各成分は生成元の像を表す。
+このとき
+\[
+ R_{\epsilon,x}=(1\otimes G^{-1}J)C_{\epsilon,x}
+ \tag{QCR3}
+\]
+で定まる代数は、全ての $x\ne0$ で対象の AS 正則代数である。
+中山自己同型は $iI$、実交換子次元は一、対称射影は
+\[
+ U_x=\langle ac,\ ad-xab,\ bc-ab,\ bd,\ cd-ab\rangle
+ \tag{QCR4}
+\]
+である。係数共役により中山 $-iI$ の族も得られる。
+本定理は存在・正則性の主張であり、二つの符号や異なる $x$ が通常同型であるか、
+また四閉路射影の正則対象を全て尽くすかは、ここでは決定していない。
+\end{theorem}
+\begin{proof}
+まず $C=C_{\epsilon,x}$ の六元は、平方項の三元と交差項の三元を分けて見れば独立である。
+全て対称なので、その二次双対は可換環であり、直接の直交計算で
+\[
+ (T(V)/(C))^!=\Bbbk[a,b,c,d]/(ac,bd,Q,D),
+ \tag{QCR5}
+\]
+ただし
+\[
+ Q=ab+ad+x^{-1}bc+cd,\qquad
+ D=a^2-\epsilon x^{-1}b^2+\epsilon x^{-1}c^2+d^2
+\]
+となる。
+この四二次式には非零共通零点がない。
+実際、$ac=bd=0$ から点は座標平面
+$(a,b)$、$(a,d)$、$(c,b)$、$(c,d)$ のいずれかに入る。
+各平面で $Q$ は二つの座標の積の非零倍であり、片方の座標が零となる。
+残る座標の平方係数は $D$ で全て非零なので、もう片方も零となる。
+従って(QCR5)は四つの二次式の Artin 完全交差である。
+その Koszul 性と Gorenstein 性から二次双対は AS 正則で、Hilbert 級数は $(1-t)^{-4}$ となる。
+これはスカラー Clifford 判定\ref{thm:scalar-clifford-finite}の基本原理でもある。
+
+次に $R'=(1\otimes J)C$ と置く。
+これは三つの対角二次式
+\[
+ a^2+d^2,\quad b^2+\epsilon x^{-1}d^2,\quad c^2+\epsilon x^{-1}d^2
+\]
+と、三つの交換子
+\[
+ [a,b]-[c,d],\quad [a,d]-[c,d],\quad [b,c]+x^{-1}[c,d]
+\]
+が張る空間である。
+$J$ と $G$ はともにこの関係空間を保存する。
+これは六元への代入で確認でき、検証器も全係数で包含を確認する。
+両写像が可逆で六関係は独立なので、包含は空間の一致である。
+さらに $G^4=x^2I$ であり、$G$ は $(1\otimes G^{-1})R'$ の自己同型でもある。
+従って $C$、$R'$、$R_{\epsilon,x}$ は二段階の可逆な Zhang ねじりで結ばれる。
+ねじりが正則性と Hilbert 級数を保つことから、(QCR3)も全非零 $x$ で正則である。
+ここではねじり同値を通常の代数同型と同一視していない。
+
+中山自己同型と対称射影を確認するため、全巡回核の表示を使う。
+四閉路の旧七係数を $t_j^{\rm old}$ とし、
+\[
+ t_2^{\rm old}=(2x-1)t_2,\qquad
+ t_5^{\rm old}=xt_5,\qquad t_6^{\rm old}=xt_6
+ \tag{QCR6}
+\]
+と置き、他の係数はそのままとする。
+旧表示へ代入して約分すると、係数行列 $B_x(t)$ は $x$ の多項式になる。
+その七係数は、対称ブロックの成分から
+\[
+ t_0=B_{01}/4,\ t_1=B_{02}/4,\ t_2=-B_{12}/4,\
+ t_3=B_{14}/4,\ t_4=B_{23}/4,\ t_5=-B_{24}/(4x),\ t_6=B_{13}/4
+\]
+と復元できるので、$x=1/2$ を含む全非零 $x$ で独立である。
+巡回恒等式も多項式恒等式として延長する。
+全核次元は七なので、これが全非零 $x$ で完全な核基底となる。
+
+ここに
+\[
+ (t_0,t_1,t_2,t_3,t_4,t_5,t_6)
+ =(1,\epsilon x,0,0,-\epsilon x,0,1)
+ \tag{QCR7}
+\]
+を代入する。$Z$ を(QCR4)と六交換子の基底行列とすると、
+$w$ の中間平坦化 $ZB_xZ^t$ は正確に(QCR3)を像とし、階数六である。
+対称射影も全非零 $x$ で階数五となる。
+検証器は小行列式の一変数最大公約因子が $x$ の非零単項式であることにより、全特殊値を確認する。
+また $w\ne0$ と $\tau w+iw=0$ を直接検査する。
+正則性が既に示されたため、この非零巡回元は唯一の四次トップを張り、
+規約 $(\nu\otimes1^{\otimes3})\tau w=-w$ から $\nu=iI$ となる。
+補足として
+\[
+ G^{\otimes4}w=-ix^2w,\qquad
+ (1\otimes G\otimes G^2\otimes G^3)w
+ \ \text{は通常の CY 巡回条件を満たす}
+\]
+ことも厳密に確認した。従って中間のねじりは CY 層へ移すものである。
+\end{proof}

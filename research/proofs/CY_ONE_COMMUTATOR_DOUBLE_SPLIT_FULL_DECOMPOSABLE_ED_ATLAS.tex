@@ -1,0 +1,81 @@
+\clearpage
+\section{分解可能四交差の全候補に対する二重可逆チャート}
+\label{sec:cy-double-split-full-decomposable-ed-atlas}
+$sthkp\ne0$と(FD2)を引き続き仮定する。
+本節では(FRE1)--(FRE2)の延長表示が、$ed\ne0$の候補をすべて尽くすことを示す。
+従って$f=0$における表示の網羅性を、このチャート全体で解決する。
+
+\begin{proposition}\label{prop:cy-double-split-full-decomposable-ed-atlas}
+$ed\ne0$の全候補は(FRE1)--(FRE2)と(FD3)で一意に表示される。
+$\mathcal A,\mathcal C$は(FRE3)の二因子とする。この座標では
+\[
+\begin{aligned}
+ J&=-\mathcal C/32,\\
+ e&=\frac{s\mathcal C+32mh\mathcal A}{32ps},&
+ d&=\frac{2t\mathcal A-m\mathcal C}{32p},\\
+ \mathcal A&=\frac{s(d+me)}{pk},&
+ \mathcal C&=\frac{2(st e-16mh d)}{pk},\\
+ z&=\frac{\mathcal A+k}{s},&v&=e-\frac{k^2}{s}.
+\end{aligned}\tag{FEA1}
+\]
+したがって、各許容基本点$(p,m)$上の$ed\ne0$候補全体は、
+座標$(e,d)$を持つ$(\mathbb G_m)^2$そのものである。
+三つの混合係数は
+\[
+\begin{aligned}
+ x_2&=\frac1s+\frac{\mathcal A(\mathcal A+2k)}{s^2e},\\
+ x_7&=-\frac{hk}{t}+\frac{f\mathcal C}{32d},\\
+ x_4&=-\frac{h^2}{t}-\frac{hk\mathcal C}{16td}
+                  +\frac{f\mathcal C^2}{1024d^2}
+\end{aligned}\tag{FEA2}
+\]
+と書ける。
+
+ブロック交換$S$は$p'=p,m'=-m,z'=-x_7/h,v'=-v$であり、
+\[
+ e'=-f,\qquad d'=-\frac{stef}{16hd},\qquad
+ \mathcal A'=-\frac{tf\mathcal C}{32hd},\qquad
+ \mathcal C'=-\frac{2tf\mathcal A}{d}
+ \tag{FEA3}
+\]
+を満たす。従って像が再び$ed\ne0$チャートに入ることは$f\ne0$と同値である。
+また$m=0$では、このチャートに$\mathcal A=0$または$\mathcal C=0$の点は存在しない。
+\end{proposition}
+
+\begin{proof}
+まず$ed\ne0$の全候補において、(FD11)の第一式と第三式により$x_2,x_7$は一意である。
+(FD3)も全候補で必要なので、残る自由係数は$x_4$だけである。
+$f\ne0$では(FD11)の第二式も解けるため、既に表示の網羅性がある。
+そこで$f=0$, すなわち$v=k^2/t$に限る。
+
+延長表示の$x_4$を$x_4^{\rm ext}$とし、$x_4=x_4^{\rm ext}+\xi$と置く。
+(FD3)の$x_3,x_0$もこの変更に合わせて定める。
+この全候補表示をSchur行列$Q$に代入すると、各成分は$\xi$の一次式で、
+定数項は零となる。
+検証器は全成分についてこの事実を確認し、特に
+\[
+ \frac{Q_{44}}{\xi}\doteq m^2(z+k/t),\qquad
+ \left.\frac{Q_{03}}{\xi}\right|_{m=0}=-4096d,\qquad
+ \left.\frac{Q_{45}}{\xi}\right|_{z=-k/t}=-\frac{4m}{p}
+ \tag{FEA4}
+\]
+を得る。最初の$\doteq$は、$sthkp ed$の局所化環における単元倍を表す。
+$m=0$なら第二式、$m\ne0$かつ$z+k/t\ne0$なら第一式、
+$m\ne0$かつ$z=-k/t$なら第三式により、必ず$\xi=0$である。
+よって$f=0$でも追加の候補はなく、延長表示の一意性と網羅性が従う。
+
+(FEA1)--(FEA2)は(FD2)の$h,k,s,t$を用いた直接の恒等式である。
+$\mathcal A,\mathcal C$は$z,v$の可逆なアフィン座標で、
+(FEA1)は$e,d$との間にも逆変換を明示している。
+従って$e,d$は独立に任意の非零値を取れ、その各点が一意の候補を与える。
+
+$S$の作用は命題\ref{prop:cy-double-split-full-both-orbits}の実生成元変換である。
+その係数を(FEA1)--(FEA2)へ代入すると(FEA3)を得る。
+基本非消失条件は$S$で保たれ、$e,d,s,t,h$は非零なので、
+像の$e'd'$の非消失は$f\ne0$に等しい。
+最後に(FEA1)から、$\mathcal A=0$は$d=-me$、
+$\mathcal C=0$は$st e=16mh d$に等しい。
+$m=0$で前者は$d=0$、後者は$e=0$を強制し、このチャートではともに不可能である。
+\end{proof}
+
+$ed=0$ で残る候補は命題\ref{prop:cy-double-split-full-decomposable-boundary-atlas}で決定する。

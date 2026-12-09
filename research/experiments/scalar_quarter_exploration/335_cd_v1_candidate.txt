@@ -1,0 +1,14 @@
+H [0, 0, 0, 0, 0, 8]
+RANK 6
+REL [('aa', '1'), ('dc', '1')]
+REL [('ab', '1'), ('ba', 'I'), ('dd', '1 + I')]
+REL [('ac', '1'), ('ca', '1')]
+REL [('ad', '1'), ('cb', '-I'), ('da', '1 + I')]
+REL [('bc', '1'), ('cb', '1 - I'), ('da', 'I')]
+REL [('cd', '1'), ('dc', '-1')]
+NATIVE DEGREE 2 dimension 10 elapsed 0.0015090929809957743
+NATIVE DEGREE 3 dimension 20 elapsed 0.006381269020494074
+NATIVE DEGREE 4 dimension 37 elapsed 0.024587224994320422
+NATIVE DEGREE 5 dimension 67 elapsed 0.07412086398107931
+NATIVE DEGREE 6 dimension 122 elapsed 0.2312724490184337
+[1, 4, 10, 20, 37, 67, 122]

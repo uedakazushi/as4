@@ -1,0 +1,55 @@
+{
+  "status": "PASS_FIVE_NEW_ACTUAL_SOURCE_ANCHOR_LITERAL_SNAPSHOTS_FULL_FRAME_RAW_BYTE_REASSEMBLY",
+  "original_frame": "/tmp/as4-research/7535_five_new_full_source_anchors.bin.gz",
+  "original_frame_raw_sha256": "02fa91684b5bea1ccd53cf1f41e264a59e3e45ed543e09e1d20051e399954160",
+  "original_frame_raw_bytes": 44081311,
+  "original_frame_compressed_sha256": "d320afafb5df59a6c4e582d260d2c8d345572c00795eeb9d935e0dde2ba8e3ad",
+  "original_frame_compressed_bytes": 22488242,
+  "sources": [
+    {
+      "source_key": 552,
+      "rows": 261,
+      "file": "work/7539_exact_new_anchor_source_552.bin.gz",
+      "compressed_sha256": "81bf5c571d33277513efa3099ec9d85432d6123ff1ece84841152bb66832251a",
+      "compressed_bytes": 4295789,
+      "raw_sha256": "b8ce9dfc9bf6ef6a681234ef2fda77f6d15bec3a2a6646a6b9661d853e4b9c09"
+    },
+    {
+      "source_key": 963,
+      "rows": 261,
+      "file": "work/7539_exact_new_anchor_source_963.bin.gz",
+      "compressed_sha256": "199b6d1e58ae55b0d22422181f93f4027cd266b5e9b3ae440276aa921a5719c3",
+      "compressed_bytes": 4470041,
+      "raw_sha256": "1bf40ab3266c4f2526a890e993664e094d7a0aa1c8054711e9d212cc5c884815"
+    },
+    {
+      "source_key": 1287,
+      "rows": 261,
+      "file": "work/7539_exact_new_anchor_source_1287.bin.gz",
+      "compressed_sha256": "f8a11d0aed3e3ca73aa0990dca7eb4437b0df1d6005ebc670a0b68964cc635bb",
+      "compressed_bytes": 4675151,
+      "raw_sha256": "67f5bcbdc82ece87406b56094b5a04dedbeadce3fbbf1e5a2afb8c7aa3d19d3e"
+    },
+    {
+      "source_key": 1441,
+      "rows": 261,
+      "file": "work/7539_exact_new_anchor_source_1441.bin.gz",
+      "compressed_sha256": "e137a27e6853582500b7419a106cb22113c0f3657e707c8848d24b88c7551806",
+      "compressed_bytes": 3704630,
+      "raw_sha256": "5281237d3bf097cbf929fcce085639dfe19c219bae41359db3362dfafc302aa2"
+    },
+    {
+      "source_key": 1580,
+      "rows": 261,
+      "file": "work/7539_exact_new_anchor_source_1580.bin.gz",
+      "compressed_sha256": "f3e1d5b16c13b5f62942a318303f8dd553cb6d5deec7bb57a263aecf3232f596",
+      "compressed_bytes": 4078461,
+      "raw_sha256": "528ec2207b110eaddd3bf3cf7206b9117ec4f030608228bce095c5c81489ef73"
+    }
+  ],
+  "full_literal_RAW_reassembly_equal": true,
+  "reassembled_native_gzip1_bytes_also_equal": true,
+  "recipe": "Concatenate each decompressed single-source snapshot after its16-byte header, in listed source order; prepend <4I (0x41533456,15,5,0). Full RAW equals original7535frame. Native7422gzip1literalcopy recreates the measured compressed stream when equality flag true.",
+  "seconds": 5.717434304999188,
+  "scope": "Canonical verification source kit, no new matrix transformation or classification claim."
+}

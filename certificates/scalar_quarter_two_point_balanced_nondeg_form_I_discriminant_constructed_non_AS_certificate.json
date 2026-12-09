@@ -1,0 +1,45 @@
+{
+  "status": "PASS_GENERIC_DISCRIMINANT_ALL_CONSTRUCTED_POINTS_NON_AS",
+  "scope": "Geometricgeneric cubic-discriminant curve t0,x=r\u00b2+2/r,y=2r+r^-2: entire prior constructed cubic/conic family has no target AS points; original ambient exhaustion NOT asserted.",
+  "input_sha256": "c55aa7b37f1383e04ef724bf0eac46cf06e89900581ac4993179f76951d07f3f",
+  "simple_branch_Punit_geometric_points": 4,
+  "all_original_border_Pfaffians_zero": true,
+  "simple_branch_A4_lower_bound": 37,
+  "surjective_quotient_dimensions": [
+    1,
+    4,
+    10,
+    20,
+    37
+  ],
+  "growth_quotient_records": [
+    {
+      "degree": 2,
+      "surjective_quotient_dimension": 10,
+      "all_original_relation_rows_zero": true,
+      "free_coordinate_identity": true
+    },
+    {
+      "degree": 3,
+      "surjective_quotient_dimension": 20,
+      "all_original_relation_rows_zero": true,
+      "free_coordinate_identity": true
+    },
+    {
+      "degree": 4,
+      "surjective_quotient_dimension": 37,
+      "all_original_relation_rows_zero": true,
+      "free_coordinate_identity": true
+    }
+  ],
+  "negative_coordinate_control_rejected": true,
+  "rationalization": "r=k\u00b2; k and -k give distinct s; g flips nonzero f",
+  "double_branch_entire_projective_line_Pzero_verified": true,
+  "simple_conic_leading_determinant": "-(kk - 1)**2*(kk + 1)**2*(kk**2 + 1)*(kk**2 - kk + 1)**2*(kk**2 + kk + 1)**2*(kk**4 - kk**2 + 1)*(4*kk**21 - 3*kk**18 - 2*kk**15 + 7*kk**12 + 4*kk**9 - 3*kk**6 - 2*kk**3 - 1)*(4*kk**21 + 3*kk**18 - 2*kk**15 - 7*kk**12 + 4*kk**9 + 3*kk**6 - 2*kk**3 + 1)/kk**60",
+  "all_66_original_C_sign_covariance_entries_verified": true,
+  "original_ambient_exhaustion_asserted": false,
+  "full_AS4_classification": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 156.4647442260175
+}

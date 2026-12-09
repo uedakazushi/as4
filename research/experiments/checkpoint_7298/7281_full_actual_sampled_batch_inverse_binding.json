@@ -1,0 +1,82 @@
+{
+  "status": "PASS_ACTUAL_TRACED_R15_BATCH_ALL_GAUSSIAN_ZZ_AND_ENTIRE_PARENT_RAW_COMPRESSED_BYTE_INVERSE",
+  "parent": "work/7262_actual_second_traced_batch_factorized.bin.gz",
+  "parent_raw_sha256": "797239646453e06b2663057598254e824530822dc0f5466041202f2028e03be1",
+  "parent_compressed_sha256": "2dfee475f42135ca449674a69b0cd0737882caf02ec6dfc16a03ecef00c68779",
+  "parent_compressed_bytes": 1720153875,
+  "parent_gzip_level": 6,
+  "child": "work/7276_sampled_source_actual_batch_factorized.bin.gz",
+  "child_physical_path": "/tmp/as4-research/7276_sampled_source_actual_batch_factorized.bin.gz",
+  "child_compressed_sha256": "c81db8aa16723a949840b54e2c4084f7f50807bac937fec2a0893010f97c4897",
+  "child_compressed_bytes": 1717365572,
+  "child_raw_sha256": "77326b868c0015be04edbb613edf4c5d3b467f588a39ba2306958785bed46ba0",
+  "child_gzip_level": 6,
+  "batch_unit_pivots": 1,
+  "completion_events": 0,
+  "all_actual_Gaussian_ZZ_identities": 1128,
+  "actual_target_coordinate_plus_one_negatives": 0,
+  "sources": 635,
+  "rows": 281,
+  "all_targets_zero": false,
+  "final_target_statistics": [
+    {
+      "key": 6000,
+      "rows": 281,
+      "unknown_numerator_terms": 129756,
+      "unknown_total_degree": 47,
+      "max_abs_unit_power": 6
+    },
+    {
+      "key": 6001,
+      "rows": 281,
+      "unknown_numerator_terms": 138623,
+      "unknown_total_degree": 48,
+      "max_abs_unit_power": 6
+    },
+    {
+      "key": 6002,
+      "rows": 281,
+      "unknown_numerator_terms": 124190,
+      "unknown_total_degree": 46,
+      "max_abs_unit_power": 6
+    }
+  ],
+  "operator_records": {
+    "work/7276_sampled_source_actual_batch_original_keys.txt": {
+      "sha256": "203e174e9ed288914f6ea50c380bef856385953390255105fd9b4cc69a56c23c",
+      "bytes": 2991
+    },
+    "work/7276_sampled_source_actual_batch_operators.txt": {
+      "sha256": "97523d30028affc894beefd030ee0b3f32bb9a1ef3931346e4041f8ac6e33a33",
+      "bytes": 138
+    },
+    "work/7276_sampled_source_actual_batch_op_0_multipliers.bin.gz": {
+      "sha256": "b388e10d8a35cc3e9cf6620bc151d5ea5a74921b8a3a7fb55fc20d1418368fa3",
+      "bytes": 1139
+    },
+    "work/7276_sampled_source_actual_batch_op_0_pivot.bin.gz": {
+      "sha256": "1fa3a58d01672b6cfd81aac62806877f8a5eb8f45445ed403276b5e423ff25df",
+      "bytes": 3013642
+    }
+  },
+  "native_inverse_report": {
+    "status": "PASS_SINGLE_PASS_BATCH_INVERSE_ENTIRE_ORIGINAL_PARENT_RAW_SHA256_VERIFIED",
+    "operators": 1,
+    "original_sources": 636,
+    "original_targets": 3,
+    "raw_sha256": "797239646453e06b2663057598254e824530822dc0f5466041202f2028e03be1",
+    "raw_bytes": 3637566017,
+    "output_gzip_level": 6,
+    "one_child_matrix_pass": true,
+    "zero_and_removed_source_columns_recovered": true,
+    "all_literals_and_child_EOF_CRC_checked": true,
+    "actual_column_inverse_additions": 4,
+    "no_unknown_inverse": true,
+    "seconds": 383.239
+  },
+  "no_unknown_inverse": true,
+  "uniform_R15_membership_preserved": true,
+  "special_fiber_converse_after_earlier_domain_projection_not_claimed": true,
+  "scope": "Exact bounded known-unit prefix only. The sampled-source heuristic was not used here: an ordinary unit pivot existed, then bounded QQ completion found no witness. No exhaustion or classification claim.",
+  "seconds": 385.0013297899859
+}

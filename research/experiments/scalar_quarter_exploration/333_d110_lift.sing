@@ -1,0 +1,1 @@
+< "work/327_N3_d_110_data.sing";ideal Targets=xi5^4;matrix W=lift(I,Targets);print(matrix(I)*W-matrix(Targets));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){if(W[aa,bb]!=0){write("work/333_d110_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}}quit;

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/5488_nonzero_t_Sunit_pt4_boundary_probe.py", line 15, in <module>
+    F=[cv(q)for q in polys];F.append(zz*cv(pp)-1);vars=[v for v in syms if any(v in g.free_symbols for g in F)]
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/5488_nonzero_t_Sunit_pt4_boundary_probe.py", line 15, in <genexpr>
+    F=[cv(q)for q in polys];F.append(zz*cv(pp)-1);vars=[v for v in syms if any(v in g.free_symbols for g in F)]
+                                                                                    ^^^^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'free_symbols'

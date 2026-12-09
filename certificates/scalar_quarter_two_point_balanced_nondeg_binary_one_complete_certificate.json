@@ -1,0 +1,299 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE fixed projection U=<ab,ad,bd-a\u00b2,cd,d\u00b2-ac,b\u00b2+bc+c\u00b2>, scalarcyclic +/-i. ExactlyONE AS4classper sign; fullgradedAutGm.",
+  "classification": "Exactlysixnormalizedrank6cyclictopsinonefreefullS3normalizerorbit. Originalquadraticdualhasexact11idealKoszulfiltration; E/A Koszul,finiteFrobeniusdualitygivesAS4andHS(1-t)^-4.",
+  "original_QQ_quadratic_identity_count": 24,
+  "span_witness": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_one_span_witness.json.gz",
+  "span_witness_sha256": "de967ddd4c8cce3f5e65dc602579725948966b7e56a02266c47033e250466b1c",
+  "kernel_witness": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_one_kernel.json",
+  "kernel_witness_sha256": "b909a5648ac0e7016baf463735d2a9fd27ba282e2740692722448c895ac4d50f",
+  "strict_QQ_cases": [
+    {
+      "case": "whole_v11_unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "bf328871f74a49d621f251b1532b26318bf45c501671868a5c8ed547bbcecad1",
+      "script": "certificates/scalar_quarter_two_point_balanced_nondeg_binary_one_complete/whole_v11_unit.sing"
+    },
+    {
+      "case": "normalized_six_candidates",
+      "singular_version": "4.4.1",
+      "script_sha256": "5600ca9ba6872f0d354181dadf66c17f115c46ada4bf4f12c16b0fdef049abe5",
+      "script": "certificates/scalar_quarter_two_point_balanced_nondeg_binary_one_complete/normalized_six_candidates.sing"
+    }
+  ],
+  "saturation_convention": "h*(4*SS)-1; normalizedidentity9*v11\u00b3*h-4, so v11 isunit.",
+  "normalized_candidate_scheme_length": 6,
+  "representative_values": [
+    "-1/2 - 5*sqrt(6)*I/12",
+    "4*(-25 - 5*sqrt(6)*I)/(15*(6 - 5*sqrt(6)*I)) - 2*(-38 + 11*sqrt(6)*I)/(3*(48 - 40*sqrt(6)*I))",
+    "(-25 - 5*sqrt(6)*I)/(6 - 5*sqrt(6)*I)",
+    "5/19 - 25*sqrt(6)*I/114 + 25*(-2 + 19*sqrt(6)*I)*(1/2 - 5*sqrt(6)*I/12)/1178",
+    "-1/4",
+    "3/19 - 5*sqrt(6)*I/38 - 2*(-2 + 19*sqrt(6)*I)*(1/2 - 5*sqrt(6)*I/12)/589",
+    "(-2 + 19*sqrt(6)*I)*(1/2 - 5*sqrt(6)*I/12)/124",
+    "1/4 + sqrt(6)*I/24",
+    "(-38 + 11*sqrt(6)*I)/(48 - 40*sqrt(6)*I)",
+    "0",
+    "1/2 - 5*sqrt(6)*I/12",
+    "1"
+  ],
+  "original_dual_H": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0
+  ],
+  "outer_rank": 4,
+  "middle_rank": 6,
+  "full_orbit_argument": "QBN8 restrictsr6=1totfixed1,thus r\u00b3=1,togetherwithJ; effectiveS3order6. rmultiplieszbyrandleavesm;Jmapsmtominusmandztoconjugate. SixdistinctpointsfilltheQQlength6upperbound,stabilizertrivialmodscalars. E4one-dimensionalrecoversWfromquadraticR. OrdinaryisomorphismexistenceviaBell-Zhang,notallungradedautomorphismsgraded.",
+  "original_four_point_kernel_minors": [
+    {
+      "point": 0,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "point": 1,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "point": 2,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "point": 3,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "auxiliary_base_field": "sqrt(2) + sqrt(6) + I",
+  "auxiliary_square": "D=-24*i*sqrt2-12*i*sqrt6",
+  "filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "36": [
+        22,
+        3,
+        36
+      ],
+      "22": [
+        8,
+        1,
+        31
+      ],
+      "31": [
+        15,
+        4,
+        23
+      ],
+      "23": [
+        13,
+        0,
+        25
+      ],
+      "25": [
+        8,
+        5,
+        22
+      ],
+      "8": [
+        1,
+        2,
+        13
+      ],
+      "13": [
+        2,
+        3,
+        10
+      ],
+      "10": [
+        1,
+        4,
+        15
+      ],
+      "15": [
+        2,
+        5,
+        8
+      ],
+      "2": [
+        0,
+        1,
+        2
+      ],
+      "1": [
+        0,
+        0,
+        1
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "36": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ],
+      "22": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "31": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "23": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "25": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "8": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "13": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "10": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "15": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "4": [
+        1
+      ]
+    },
+    "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion",
+    "verified_nonzero_base_field_norm_count": 197
+  },
+  "filtration_witness": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_one_filtration.json",
+  "filtration_witness_sha256": "76af607bb530e70d5747bbc230f02a7c2db4a21fefd11b265edd8c271d620f5f",
+  "regularity_argument": "Everyoriginalmultiplication/colonmatrixcheckedexactlyinL[xi]/(xi\u00b2-D);all197pivotnormsarenonzeroinL,soeverypivotisunitunderbothrootembeddings. Eleven-idealKoszulfiltrationplusoriginalE14641/zero5andperfectWpairingsgiveKoszulAS4. FiniteprimalHilbertchecksarenotusedasasubstitute.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "GeneraladditionalQofthisconfiguration,otheruniformtypes/rankdrops/generalbase/globalAS4classificationandindependentauditsremainopen.",
+    "Onlygradedautomorphismgroupisclaimed."
+  ]
+}

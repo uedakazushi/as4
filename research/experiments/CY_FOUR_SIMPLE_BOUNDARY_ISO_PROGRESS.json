@@ -1,0 +1,119 @@
+{
+  "status": "exploratory exact calculation; proof integration pending",
+  "rows": [
+    [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lam",
+      "[1]",
+      "1",
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      "1/lam",
+      "[1]",
+      "1/lam",
+      "1/lam",
+      "1/lam",
+      "0"
+    ],
+    [
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      "lam",
+      "[-1]",
+      "I*lam**2/(4*lam + 4)",
+      "-1",
+      "lam**2/16 - 1/16",
+      "0"
+    ],
+    [
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      "1/lam",
+      "[-1]",
+      "I/(4*lam**2 + 4*lam)",
+      "-1/lam",
+      "(1 - lam**2)/(16*lam)",
+      "0"
+    ],
+    [
+      [
+        2,
+        0,
+        3,
+        1
+      ],
+      "1/lam",
+      "[-1]",
+      "I*lam/(4*lam + 4)",
+      "lam**3/(16*lam**2 + 32*lam + 16)",
+      "(lam**2 - 1)/(16*lam)",
+      "0"
+    ],
+    [
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      "lam",
+      "[-1]",
+      "I/(4*lam + 4)",
+      "1/(16*lam**2 + 32*lam + 16)",
+      "1/16 - lam**2/16",
+      "0"
+    ],
+    [
+      [
+        3,
+        1,
+        2,
+        0
+      ],
+      "1/lam",
+      "[1]",
+      "-lam/(16*lam**2 + 32*lam + 16)",
+      "-lam**3/(16*lam**2 + 32*lam + 16)",
+      "-1/lam",
+      "0"
+    ],
+    [
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      "lam",
+      "[1]",
+      "-lam**2/(16*lam**2 + 32*lam + 16)",
+      "-1/(16*lam**2 + 32*lam + 16)",
+      "-1",
+      "0"
+    ]
+  ],
+  "interpretation": "lambda_prime=lambda or 1/lambda; eta signs merge for lambda!=1, remain distinct at lambda1. Aut identity Gm, 4 components generic and 8 at lambda1. All b0,beta nonzero; eta-flipping rows require b5!=0, exactly lambda!=1.",
+  "limitations": "Ordinary-isomorphism proof still to be written; AS regularity must not be inferred from this calculation."
+}

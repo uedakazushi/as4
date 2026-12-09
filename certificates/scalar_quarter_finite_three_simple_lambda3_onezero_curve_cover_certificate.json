@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "scope": "AllFnonzerofiniteonezerocandidatesonthelineandfirstconicarecanonical,includingalllift-denominatorexceptions;lineu\u00b2+1rootsexcluded.",
+  "curves": [
+    {
+      "curve": "line",
+      "physical_inverse_Pfaffian_retained": true,
+      "source_reconstructed_from_primitive_model": true,
+      "whole_QQ_cover": {
+        "case": "line_global",
+        "singular_version": "4.4.1",
+        "script_sha256": "e6af6c21bb101d628c39bc00ab1264dac00fe98f98c1ed1eda727a1cac091287",
+        "script": "certificates/finite_three_simple_lambda3_onezero_curve_cover/line_global.sing"
+      },
+      "remaining_u_squared_plus_one_unit": {
+        "case": "line_I_unit",
+        "singular_version": "4.4.1",
+        "script_sha256": "16f0adcf22d36c9638eb760b13ba827a2588c524b1f3bf9c2e1e00d93f26ec74",
+        "script": "certificates/finite_three_simple_lambda3_onezero_curve_cover/line_I_unit.sing"
+      }
+    },
+    {
+      "curve": "conic1",
+      "physical_inverse_Pfaffian_retained": true,
+      "source_reconstructed_from_primitive_model": true,
+      "all_source_and_target_denominators_units_on_base": true,
+      "lifts": [
+        {
+          "case": "conic1_original_lift",
+          "singular_version": "4.4.1",
+          "script_sha256": "59f8050f6b571561a0ca93fd728dd08df2b2c598e4fbb3ea0990e7b04f7c1f34",
+          "script": "certificates/finite_three_simple_lambda3_onezero_curve_cover/conic1_original_lift.sing",
+          "denominator_squarefree_product": "u*(u - 1)*(u + 1)*(u + 3)*(u**2 + 1)*(5*u**3 + 14*u**2 + 9*u - 4)*(u**6 - 3*u**5 - 26*u**4 - 10*u**3 + 29*u**2 + 25*u - 8)/5"
+        },
+        {
+          "case": "conic1_reverse_lift",
+          "singular_version": "4.4.1",
+          "script_sha256": "37a89d87eea769ac5da45d2c0e367d4946663a9cf3aea743d223254e0865181f",
+          "script": "certificates/finite_three_simple_lambda3_onezero_curve_cover/conic1_reverse_lift.sing",
+          "denominator_squarefree_product": "u*(u - 1)*(u + 1)*(u**2 + 1)*(u**2 + 2*u - 1)*(5*u**3 + 14*u**2 + 9*u - 4)*(6*u**5 + 13*u**4 + 6*u**3 - 16*u**2 + 12*u - 5)/30"
+        }
+      ],
+      "common_denominator_bad_polynomial": "u*(u - 1)*(u + 1)*(u**2 + 1)*(5*u**3 + 14*u**2 + 9*u - 4)/5",
+      "remaining_cubic": "u**3 + 14*u**2/5 + 9*u/5 - 4/5",
+      "cubic_all_roots_cover": {
+        "case": "conic1_cubic",
+        "singular_version": "4.4.1",
+        "script_sha256": "bb947b766031972e6a029541116f06cc805154d0aac8ea8817319a89a652a67b",
+        "script": "certificates/finite_three_simple_lambda3_onezero_curve_cover/conic1_cubic.sing"
+      }
+    }
+  ],
+  "all_scalar_lift_entries_checked": true,
+  "limitations": [
+    "SecondconicgeneratortranspositionandF0chartsareseparate.",
+    "Independent audit pending;novelty unsearched;globalclassificationincomplete;finite-three30/31."
+  ],
+  "elapsed_seconds": 138.7407602299936
+}

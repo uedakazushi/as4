@@ -1,0 +1,32 @@
+COLON 1 remove 0 target ((1, 0, 0, 0),) LINEAR True
+COLON 2 remove 1 target ((0, 1, 0, 0),) LINEAR True
+COLON 3 remove 0 target ((1, 0, 0, 0),) LINEAR False
+COLON 3 remove 1 target ((0, 1, 0, 0),) LINEAR False
+COLON 4 remove 2 target ((0, 0, 1, 0),) LINEAR True
+COLON 5 remove 0 target ((1, 0, 0, 0),) LINEAR False
+COLON 5 remove 2 target ((0, 0, 1, 0),) LINEAR False
+COLON 6 remove 1 target ((0, 1, 0, 0),) LINEAR False
+COLON 6 remove 2 target ((0, 0, 1, 0),) LINEAR False
+COLON 7 remove 0 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 7 remove 1 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 7 remove 2 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 8 remove 3 target ((0, 0, 0, 1),) LINEAR True
+COLON 9 remove 0 target ((1, 0, 0, 0),) LINEAR False
+COLON 9 remove 3 target ((0, 0, 0, 1),) LINEAR False
+COLON 10 remove 1 target ((0, 1, 0, 0),) LINEAR False
+COLON 10 remove 3 target ((0, 0, 0, 1),) LINEAR False
+COLON 11 remove 0 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 11 remove 1 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 11 remove 3 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 12 remove 2 target ((0, 0, 1, 0),) LINEAR False
+COLON 12 remove 3 target ((0, 0, 0, 1),) LINEAR False
+COLON 13 remove 0 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 13 remove 2 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 13 remove 3 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 14 remove 1 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 14 remove 2 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 14 remove 3 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 15 remove 0 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 15 remove 1 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 15 remove 2 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True
+COLON 15 remove 3 target ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) LINEAR True

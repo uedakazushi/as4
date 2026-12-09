@@ -1,0 +1,109 @@
+\section{四次係数行列の新零因子と全1002閉係数対の排除}
+\label{sec:first-I-C4-determinant-closed-exclusion}
+
+旧四恒等式の四次係数行列を$C$とする。
+既知の$19$個の原始因子を、固定入力
+\path{research_inputs/first_I_A0_scalar_factors.json}の順序で$F_0,\ldots,F_{18}$と書く。
+
+\begin{lemma}\label{lem:first-I-C4-determinant-factorization}
+原始既約な双次数$(27,17)$の多項式$H$を用いて、$\mathbb Q(k,\tau)$で
+\[
+ \det C=-2048\,H(k,\tau)
+ (k^2-k\tau+2k+1)^7\prod_{i=0}^{18}F_i^{e_i},       \tag{CD1}
+\]
+\[
+ (e_0,\ldots,e_{18})=
+ (1,4,3,1,10,3,5,7,-4,0,1,1,1,1,1,0,0,0,0)
+\]
+となる。二次因子$k^2-k\tau+2k+1$は$S_{21}$の指定単元そのものである。
+従って既知因子の零・極を除く$S_{21}$内で、新しい行列式零因子は$H$だけである。
+$H$の全整数係数は
+\path{research_inputs/first_I_quartic_frame_determinant.json}に固定する。
+\end{lemma}
+
+\begin{proof}
+固定された$16$個の有理多項式係数から、既知$19$因子の符号付き指数を正確に抽出する。
+行と列の最小指数を外へ出し、残る多項式$4\times4$行列に分数なしBareiss消去を行う。
+途中の各除算で、余り零と掛け戻しを全係数で確認する。
+残る既知因子を厳密な整除で取り除いた原始多項式は双次数$(41,24)$、$882$項であり、
+その完全因数分解は$H(k,\tau)(k^2-k\tau+2k+1)^7$となる。
+整数定数は$-2048$であり、全因子の再乗算も確認する。
+この計算は固定係数に対する正確な恒等式である。
+別の有限点$(p,k,\tau)=(1009,8,9)$でも元行列の行列式$674$と一致する。
+二次因子が$S_{21}$単元であることは、既存の単元表との文字列・多項式一致で確認する。
+\end{proof}
+
+\begin{lemma}\label{lem:first-I-C4-all1002-intersections}
+$H=\widehat F_{15}=0$および$H=\widehat F_{38}=0$の$S_{21}$内の許容係数対は、
+相異なる$1002$対である。順に$289$次・$713$次の既約数体の全埋込みで表される。
+\end{lemma}
+
+\begin{proof}
+非零整数定数倍を除く完全resultantは
+\[
+\begin{aligned}
+ \operatorname{Res}_\tau(\widehat F_{15},H)
+   &=k^{34}(k+1)^{23}(k-1)^{92}h_{289},\\
+ \operatorname{Res}_\tau(\widehat F_{38},H)
+   &=k^{75}(k+1)^{61}(k-1)^{182}h_{713}.
+\end{aligned}                                      \tag{CD2}
+\]
+全因子を保持して再乗算し、$k=0,\pm1$だけを対象域外として除く。
+各主因子では元二式の$\tau$先頭係数は単元である。
+$24$次・$32$次の整数多項式Sylvester行列の二余因子から、
+単元$C_0$と一意の$\tau=C_1/C_0=A/B$を得る。
+元の二式に整数分母を払って代入し、全係数で零を確認する。
+二余因子の別実装による有限体行列式、元と反射後の全$S_{21}$単元、
+$A$の定数項への$1$の追加を拒否する対照も検査した。
+従って存在、一意性、全閉値の網羅が得られる。
+二既約因子は次数が異なり、個数は$289+713=1002$である。
+二次残余因子上の交点は$S_{21}$外であり、この数に加えない。
+\end{proof}
+
+\begin{theorem}\label{thm:first-I-C4-all1002-non-AS}
+これら全$1002$係数対では元の候補はAS正則でない。
+全埋込みと中山の両符号を含む。
+前の十五数体$3216$対との和集合は、相異なる十七数体$4218$対である。
+\end{theorem}
+
+\begin{proof}
+前節の多項式$468$列
+$M=[Z'_{433}\mid\Phi_{33}\mid\Psi_0\mid\Psi_1]$を用いる。
+一般$[M\mid PA_0]$の全$467$次minorは恒等的に零である。
+二数体の証拠点と$466$次minorは
+\[
+\begin{array}{c|r|r|r|r}
+ \text{次数}&p&k&\tau&\det M_{466}\pmod p\\\hline
+ 289&1009&453&796&824\\
+ 713&1009&353&197&953
+\end{array}                                                     \tag{CD3}
+\]
+であり、各数体の全埋込みで$\operatorname{rank}M=466$となる。
+従って$PA_0\in\operatorname{im}M$が延長される。
+元二次・三次源の非零$15$次・$117$次minorと、既証の三次上界$117$により、
+閉値でも$Z'$の全列は元の$(Q)_4$に属する。
+残る$35$列は元の必要Pfaffianそのものである。
+ゆえに元候補で$PA_0=0$が必要となり、選択Pf局所化から$A_0=0$を得る。
+
+両証拠点で旧$C$の行列式は実際に零であり、$Z'$の階数は$432$、
+旧$33$Pfまで加えた階数も$465$である。
+この退化した枠を$433$として扱わず、二つの追加Pfを含めた式(CD3)を使っている。
+元$D$の値は$661,862$で非零、反射前の$D$は零である。
+単一$A_0$後のpencilのSylvester値は$544,403$で非零であり、全例外核と使用正規化も成立する。
+旧$65$個の標数零恒等式、原座標と固定$G_6$の全係数を新しく確認し、
+既存の全閉固定六表示の排除定理を適用する。
+これで全$1002$対をAS排除する。
+
+次数$289,713$は前の十五既約因子の次数と異なるので共通の$k$を持たず、
+和集合は$3216+1002=4218$対である。
+\end{proof}
+
+\paragraph{再現と残余。}
+\path{code/first_I_quartic_frame_determinant.py}は式(CD1)の全多項式演算と因数分解を再計算する。
+\path{code/first_I_C4_closed_intersections.py}は全resultant、二余因子、元式への全係数代入を再計算する。
+固定入力は\path{research_inputs/first_I_C4_closed_intersections.json}にある。
+\path{code/verify_first_I_C4_closed_exclusion.py}は式(CD3)と全$15/117$minor、
+実際の$PA_0$と一成分改変、全単元・pencil・原座標を確認する。
+証明書は\path{certificates/first_I_C4_closed_exclusion.json}。
+一般所属の依存と初回商列の監査状態は前節のまま保持する。
+別のrank・pencil境界、他チャートの被覆、全AS4分類は未完である。

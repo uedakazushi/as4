@@ -1,0 +1,858 @@
+\section{局所化係数環上の加群所属}
+\label{sec:localized-membership-methods}
+本節は加群所属の計算に用いる現在有効な補題と障害を集める。
+一般補題の証明はここに保持し、実行回数・容量・チェックポイントの履歴は含めない。
+特定のAS係数域に適用する命題の依存証明は主張台帳にある。
+それらの全証明書を今回再実行したとは主張しない。
+
+可換環上の列を「源」、所属を示したい列を「標的」と呼ぶ。
+一般の補題は表示した任意の可換環で成立する。
+特定の係数環は $R=\mathbb Q[\kappa,\tau,S_{21}^{-1}]$ であり、
+$k$ と書く一変数はこの節では $\kappa$ と同じ係数変数を意味する。
+$S_{21}$ は次の二十一因子で生成される乗法系である。
+\[
+\begin{gathered}
+\kappa,\ \tau,\ \tau-2,\ \tau-4,\ \kappa-1,\ \kappa+1,\
+\kappa-8,\ 8\kappa-1,\\
+(\kappa+1)^2-\kappa\tau,\
+(\kappa+5)\tau-6\kappa+6,\
+(5\kappa+1)\tau+6\kappa-6,\\
+\kappa-2,\ 2\kappa-1,\ \kappa-3,\ 3\kappa-1,\
+\kappa-5,\ 5\kappa-1,\
+\kappa+2,\ 2\kappa+1,\ \kappa+5,\ 5\kappa+1 .
+\end{gathered}
+\]
+この局所化は係数環の操作であり、分類対象の非可換代数を整域と仮定していない。
+
+\subsection{単元成分による所属の同値}
+
+\begin{lemma}
+$R$を可換環、$C_1,\ldots,C_n,T\in R^m$とする。
+ある源$C_a$の座標$d$が単元$p$なら
+\[
+ G(v)=v-v_dp^{-1}C_a,\qquad G(v)_d=0
+\]
+と置く。このとき、座標$d$を除く射影を$\pi$として
+\[
+ T\in\sum_j RC_j\quad\Longleftrightarrow\quad
+ \pi G(T)\in\sum_{j\ne a}R\pi G(C_j).
+\]
+\end{lemma}
+\begin{proof}
+$G(C_a)=0$と線形性から左から右が従う。
+逆に、右辺の同じ係数で$G(T)$を表示し、
+各列の恒等式$v=G(v)+v_dp^{-1}C_a$を戻せば、$T$は元の源の線形結合になる。
+$G(v)$は座標$d$が零なので、射影は情報を失わない。
+未知の係数を逆元とする必要はなく、$R$の整域性も使わない。
+\end{proof}
+
+\subsection{AS対象での二十一因子の非消滅}
+
+\label{sec:S21-original-AS-domain-closed-cover}
+この命題は既存の部分分類の帰結であり、今回その依存証明書を独立再実行していない。
+証明中の番号は主張台帳の保持された配列番号を指す。対応表は本節末尾に置く。
+
+\begin{lemma}
+元の第一形式の二重根係数
+\[
+ x=(\kappa+2)/r,\quad y=(2\kappa+1)/r^2,\quad
+ \kappa=r^3\ne0,\quad \tau=T^2
+\]
+を考える。元の大域巡回核・選択$P$可逆・階数六チャートの候補が
+対象AS代数を定めるなら、既知二十一因子は全て非零である。
+全閉係数、全ての根の選択、両スカラー中山符号を含む。
+\end{lemma}
+\begin{proof}
+$\kappa$は構成上非零である。$T=0$なら二重根表示で判別式$\Delta$が恒等的に零となり、
+研究主張750の存在条件に反する。$\tau=4,2$はそれぞれ777、780で排除済みである。
+
+三重根、対称二重根、固定二重根の係数については、厳密な恒等式
+\[
+\begin{aligned}
+ \kappa=1 &: (xy,x^3,y^3)=(9,27,27),\\
+ \kappa=-1 &: (xy,x^3,y^3)=(1,-1,-1),\\
+ \kappa\in\{8,1/8\} &: xy=85/4,\quad
+       \{x^3,y^3\}=\{125,4913/64\}
+\end{aligned}
+\]
+が成り立つ。761、766、765の実際の正規化群軌道の排除が全ての根を覆う。
+これらの定理の$\tau\ne4$という範囲は、既に使った777で補う。
+従って$\kappa-1,\kappa+1,\kappa-8,8\kappa-1$は非零である。
+
+$\delta=(\kappa+1)^2-\kappa\tau=0$は776の全閉元候補排除で処理する。
+ここまでで$S=\kappa\tau(\kappa^2-1)(\tau-4)$は非零であるから、
+786の元$H$曲線排除と実生成元反射の定理を適用できる。
+これにより$H=(\kappa+5)\tau-6\kappa+6$と
+$H^{\mathrm{ref}}=(5\kappa+1)\tau+6\kappa-6$も非零となる。
+元の一次条件や固定六表示への包含を仮定する必要はない。
+
+残る固定係数$2,1/2$は783、787、$3,1/3$は788、
+$5,1/5$は789、$-2,-1/2$は790、$-5,-1/5$は791が全閉$T$で排除する。
+これで二十一因子の零点を全て覆った。
+\end{proof}
+
+\subsection{二源からの単元成分の構成}
+
+\begin{lemma}
+可換環$R$上の源$C_a,C_b\in R^m$を考える。
+ある座標$d$で、単元$u_a,u_b$と$M,c_a,c_b\in R$により
+\[
+ (C_a)_d=u_a(M+c_a),\qquad (C_b)_d=u_b(M+c_b),
+ \qquad c_a-c_b\in R^\times
+\]
+と書けるなら、$\lambda=u_au_b^{-1}$として
+\[
+ C'_a=C_a-\lambda C_b
+\]
+は座標$d$に単元$u_a(c_a-c_b)$を持つ。
+他の源を保ったこの置換は源の生成加群を変えない。
+\end{lemma}
+\begin{proof}
+座標$d$の式は直接の減算による。
+逆変換$C_a=C'_a+\lambda C_b$があるため、源の生成加群は両方向に包含される。
+未知の$M+c_a$や$M+c_b$で割る必要はない。
+得られた単元に前節のGauss操作を適用できる。
+\end{proof}
+
+\subsection{複数の単元消去}
+
+\begin{lemma}
+可換環$R$上で、互いに異なる源番号$a_0,\ldots,a_{h-1}$と座標$d_j$を選ぶ。
+$G_j(v)=v-v_{d_j}p_j^{-1}P_j$と置く。ただし
+\[
+ P_j=G_{j-1}\cdots G_0(C_{a_j}),\qquad
+ p_j=(P_j)_{d_j}\in R^\times
+\]
+である。各段の除去座標を除く射影を$\pi$とすると、
+標的の元の源所属と、$\pi G_{h-1}\cdots G_0(T)$の残余源への所属は同値である。
+\end{lemma}
+\begin{proof}
+各$P_j$が実際の現時点の源であり、その指定係数が単元なので、
+前の単元Gauss補題を順に適用すればよい。
+各列の逆式は$v^{\mathrm{old}}=v^{\mathrm{new}}+\mu P_j$である。
+\end{proof}
+
+\subsection{二座標の復元関係}
+
+\begin{lemma}
+$R$を可換環とし、源と標的の全ての列$v$が
+\[
+ \alpha v_d-\beta v_a=0,\qquad \alpha\in R^\times,\quad\beta\in R
+\]
+を満たすとする。座標$a$を残して$d$を除く射影は、同じ$R$係数による標的の源所属を保つ。
+\end{lemma}
+\begin{proof}
+射影後の等式の差を$e=T-\sum f_jC_j$と置く。
+残す座標では$e_a=0$であり、全列の関係から$\alpha e_d=\beta e_a=0$なので$e_d=0$である。
+射影前の等式から射影後の等式は自明である。
+\end{proof}
+
+\subsection{複数座標の復元関係}
+
+\begin{lemma}
+$R$ を可換環とし、源と標的の全ての列 $v$ が
+\[
+ \alpha v_d+\sum_{a\in A}\gamma_a v_a=0,
+ \qquad \alpha\in R^\times,\quad \gamma_a\in R
+\]
+を満たすとする。$A$ の各座標を残し $d$ を除く射影は、同じ $R$ 係数による
+標的の源所属を保つ。複数の関係についても、除く座標がどの関係の復元座標にも
+現れなければ同時に適用できる。
+\end{lemma}
+\begin{proof}
+残す座標で $T=\sum_j f_jC_j$ が成り立つとき、その差 $e$ にも同じ行関係が
+成り立つ。従って $\alpha e_d=0$ であり、$\alpha$ の可逆性から $e_d=0$ を得る。
+複数の場合も各々の $e_d$ が零となる。逆方向は等式を射影するだけである。
+未知の多項式を逆元にしていない。
+\end{proof}
+
+\subsection{復元関係の移送}
+
+\begin{lemma}
+線形形式 $\ell$ が元の全源・全標的を消すとする。
+既知単元を用いる源の初等変換と Gauss 操作を行っても、残る語への $\ell$ の制限は
+全源・全標的を消す。ただし先行する行射影の後に使うには、その射影で除いた座標の
+係数が零であるか、保存済みの復元関係を代入して移送する必要がある。
+\end{lemma}
+\begin{proof}
+源の初等変換は源の $R$ 線形結合なので $\ell$ により消える。
+Gauss 操作は、実際の源 $C$ とその単元成分 $p=C_d$ に対する
+$G(v)=v-v_dp^{-1}C$ である。
+$\ell(G(v))=\ell(v)-v_dp^{-1}\ell(C)=0$ であり、$G(v)_d=0$ だから
+座標 $d$ を除いても線形形式の値は変わらない。行射影の注意点は、除いた座標が
+Gauss 操作のように恒等的に零とは限らないことによる。
+\end{proof}
+
+\subsection{可逆な源変換と単元消去}
+
+\begin{lemma}
+$R$ を可換環とする。互いに異なる源 $C_a,C_{b_1},\ldots,C_{b_r}$ と
+任意の既知係数 $\lambda_i\in R$ に対し
+\[
+ D=C_a-\sum_{i=1}^r\lambda_iC_{b_i}
+\]
+と置く。$C_a$ を $D$ に替えても源の張る $R$ 加群は変わらない。
+さらに $D_d$ が単元なら、$D$ による Gauss 操作と座標 $d$ の削除により
+同じ係数環での標的の源所属を保ち、源の本数を一つ減らせる。
+\end{lemma}
+\begin{proof}
+$D$ は元の源の線形結合であり、逆に
+$C_a=D+\sum_i\lambda_iC_{b_i}$ である。
+従って両方向の包含が成り立つ。後半は源 $D$ と単元 $D_d$ に対する
+既証の Gauss 補題による。各 $\lambda_i$ 自体が単元である必要はない。
+\end{proof}
+
+\subsection{源の線形結合による消去}
+
+\begin{lemma}
+$R$ を可換環とし、$M=\sum_{s=1}^n RC_s\subset R^m$ とする。
+既知の $b_s\in R$ により $D=\sum_s b_sC_s$ が与えられ、ある座標 $d$ の成分
+$p=D_d$ が単元であるとする。$G(v)=v-v_dp^{-1}D$ とし、座標 $d$ を除く射影を
+$\pi$ と書けば
+\[
+ T\in M\quad\Longleftrightarrow\quad
+ \pi G(T)\in\sum_s R\,\pi G(C_s).
+\]
+この主張には、いずれかの $b_s$ が単元であるという仮定を要しない。
+\end{lemma}
+\begin{proof}
+順方向は線形性による。逆に $\pi G(T)=\sum_s f_s\pi G(C_s)$ と置く。
+$G(v)_d=0$ なので、射影前にも $G(T-\sum_s f_sC_s)=0$ である。
+$E=T-\sum_s f_sC_s$、$\delta=E_d/p$ とすれば $E=\delta D$ であり、
+\[
+ T=\sum_s(f_s+\delta b_s)C_s\in M
+\]
+を得る。逆元は既知単元 $p$ にしか使っていない。\qedhere
+\end{proof}
+
+\subsection{作業座標と元の全座標}
+
+\begin{lemma}
+$R$ を可換環とし、源 $C_1,\ldots,C_n$ と標的 $T$ の座標集合を $I\sqcup J$ に分ける。
+$I$ 座標の列に対し、$R$ 係数の可逆な源の初等変換と、実際の源の単元成分を
+用いる Gauss 操作を有限回行ったとする。ピボット座標は毎回、残る $I$ から選ぶ。
+同じ操作を元の全座標へ施す写像を $H$ と書く。
+候補探索で得た最後の $I$ 成分が零であり、別途、実際の元の列から計算した
+全 $J$ 成分も
+\[
+ [H(T)]_w=0\qquad(w\in J)
+\]
+を満たすなら、$T\in\sum_s RC_s$ である。
+\end{lemma}
+\begin{proof}
+源の初等変換は座標射影と可換である。
+ある段の実際の全源 $D$ に対して、保持座標 $d\in I$ の成分 $p=D_d$ は
+射影した源の同じ成分と等しい。従って候補探索で確認した $p\in R^\times$ は
+全源でも単元であり、$G(v)=v-v_dp^{-1}D$ を全座標で定義できる。
+その $I$ への射影は候補探索の操作と等しい。
+各段についてこの事実を帰納的に適用すると、全座標での最後の標的は、
+残る $I$ と全 $J$ において零になる。各段の源所属の同値を逆にたどれば結論を得る。
+逆元は確認済みの単元 $p$ にしか使わない。
+\end{proof}
+
+\subsection{元の全座標での正の所属証明}
+
+\begin{lemma}\label{lem:full-R-source-circuit}
+$R$ を可換環、$C_s,T_a\in R^m$ とし、$M=\sum_s RC_s$ と置く。
+活動源を最初は $C_s$、活動標的を最初は $T_a$ とする。
+係数がすべて $R$ に属する次の操作の有限列を許す。
+\begin{enumerate}
+\item 活動源 $A$ を、他の活動源 $B_i$ により
+$A-\sum_i\lambda_iB_i$ に置き換える。
+\item 活動源 $D$ の現在値を保存し、指定された他の活動源または標的 $V_j$ を
+$V_j-\mu_jD$ に置き換えた後、源 $D$ を活動リストから除く。
+\item 標的 $V$ を、活動源 $D$ により $V-\lambda D$ に置き換える。
+\end{enumerate}
+最後の各標的が、実際の元の列から計算した全 $m$ 座標で零であれば、
+すべての $T_a$ は $M$ に属する。
+\end{lemma}
+\begin{proof}
+各時点で、全活動源が $M$ に属し、元の標的と現在の対応する標的との差が
+$M$ に属することを帰納的に示す。初期には明らかである。
+第一の操作は $M$ の元の $R$ 線形結合なので源に関する性質を保つ。
+第二の操作で保存した $D$ は $M$ に属するから、各更新は両方の性質を保つ。
+源を活動リストから外してもこの包含は変わらない。第三の操作も同様である。
+最後の標的が零なら、元の標的と零との差が $M$ に属する。
+\end{proof}
+
+\subsection{消去係数の相殺}
+
+\begin{lemma}\label{lem:last-pivot-source-precondition}
+$R$ を可換環とし、ある源 $D$ による消去後の活動源が
+$C'_j=C_j-\mu_jD$ と表されているとする。
+$\mu_j=u_jN_j$、$u_j\in R^\times$ とし、変更しない源の添字集合を $B$ とする。
+$a\notin B$ について
+\[
+ N_a=\sum_{b\in B}c_{ab}N_b,\qquad c_{ab}\in\Q
+\]
+が成り立ち、$\Q\subset R$ であるとする。
+$\lambda_{ab}=c_{ab}u_a/u_b\in R$ と置けば、
+\[
+ C''_a=C'_a-\sum_{b\in B}\lambda_{ab}C'_b
+       =C_a-\sum_{b\in B}\lambda_{ab}C_b .
+\]
+したがって、この源の表示における直前の $D$ の寄与は消える。
+全ての変更先を $B$ の外に取れば、各変換は可逆であり、
+標的を変えずに源の生成する $R$ 加群を保つ。
+\end{lemma}
+\begin{proof}
+定義から
+$\sum_b\lambda_{ab}\mu_b
+=u_a\sum_bc_{ab}N_b=u_aN_a=\mu_a$ である。
+$C'_a-\sum_b\lambda_{ab}C'_b$ を展開すると $D$ の係数が零になり、
+表示式を得る。源 $C'_b$ は変更しないので、逆変換は
+$C'_a=C''_a+\sum_b\lambda_{ab}C'_b$ である。
+\end{proof}
+
+\subsection{単元候補の移送}
+
+\begin{lemma}\label{lem:unit-candidate-transport}
+$R$ を可換環とし、源 $A,B_1,\dots,B_s$ に対し
+$D_0=A-\sum_b\lambda_bB_b$、$D_1=A-\sum_b\rho_bB_b$ と置く。
+$p=(D_0)_d\in R^\times$ とし、$G(v)=v-v_dp^{-1}D_0$ とすれば、
+\[
+ G(D_1)=\sum_b(\lambda_b-\rho_b)G(B_b).
+\]
+$c_a=\lambda_a-\rho_a$ が単元なら、
+$c_a^{-1}G(D_1)$ は、残る源 $G(B_a)$ の係数を1とする源の初等変換で表せる。
+\end{lemma}
+\begin{proof}
+$D_1=D_0+\sum_b(\lambda_b-\rho_b)B_b$ に $R$ 線形写像 $G$ を適用し、
+$G(D_0)=0$ を使う。最後は $c_a$ で割ればよい。
+\end{proof}
+
+\subsection{既知単元を標的とする合成}
+
+\begin{lemma}\label{lem:known-unit-polynomial-target}
+$R=S_{21}^{-1}\Q[\kappa,\tau]$ とする。源の座標 $w$ の実係数を
+$(C_j)_w=u_jN_j$、$u_j\in R^\times$、$N_j\in\Q[\kappa,\tau]$ と書く。
+ある既知の単元多項式 $U\in R^\times\cap\Q[\kappa,\tau]$ と
+$c_j\in\Q$ が
+\[
+ \sum_jc_jN_j=U
+\]
+を満たすなら、この座標に単元を持つ源の組合せを得る。
+さらに $c_a\ne0$ を一つ選べば、係数が1の源 $C_a$ を含む
+可逆な源の初等変換として実現できる。
+\end{lemma}
+\begin{proof}
+$b_j=c_ju_j^{-1}$ とすると、$D=\sum_jb_jC_j$ は $D_w=U$ を満たす。
+$b_a$ は単元であるから、$b_a^{-1}D=C_a+\sum_{j\ne a}(b_j/b_a)C_j$
+の座標 $w$ は $U/b_a\in R^\times$ である。全係数は $R$ に属する。
+\end{proof}
+
+\subsection{多項式係数による合成}
+
+\begin{lemma}\label{lem:polynomial-unit-anchor}
+$R=S_{21}^{-1}\Q[\kappa,\tau]$ とし、源の座標 $w$ の係数を
+$(C_j)_w=u_jN_j$、$u_j\in R^\times$、$N_j\in\Q[\kappa,\tau]$ と書く。
+多項式 $a_j\in\Q[\kappa,\tau]$ と既知の単元 $U\in R^\times$ が
+\[
+ \sum_j a_jN_j=U
+\]
+を満たし、ある $a$ について $a_a\in R^\times$ とする。このとき
+\[
+ D=C_a+\sum_{j\ne a}\frac{a_j u_a}{a_a u_j}C_j,
+ \qquad D_w=\frac{u_a}{a_a}U\in R^\times
+\]
+は、可逆な源の初等変換で得られる。
+他の $a_j$ は単元でなくてもよい。
+\end{lemma}
+\begin{proof}
+係数 $a_j u_a/(a_a u_j)$ は全て $R$ に属する。
+$C_a$ 以外を固定するこの変換の逆は、同じ和を引く変換である。
+座標 $w$ を取れば、仮定の恒等式に $u_a/a_a$ を掛けたものになる。
+使用した逆数は $u_j$ と $a_a$ の逆数だけであり、
+他の多項式 $a_j$ や未知の分子を反転していない。
+\end{proof}
+
+\subsection{多項式除算による前処理}
+
+\begin{lemma}[直前の消去係数の多項式除算]\label{lem:source-division-preconditioner}
+単元消去の直前の源を $C_j$、使用した源を $D$ とし、
+消去後を $C'_j=C_j-\mu_jD$、
+$\mu_j=u_jN_j$、$u_j\in R^\times$ と書く。
+保護して固定する源の添字集合 $B$ と $a\notin B$ について
+\[
+ N_a=\sum_{b\in B}Q_bN_b+r,\qquad Q_b,r\in\Q[\kappa,\tau]
+\]
+とする。$\lambda_b=(u_a/u_b)Q_b\in R$ と置けば、
+\[
+ C'_a-\sum_{b\in B}\lambda_bC'_b
+ =C_a-\sum_{b\in B}\lambda_bC_b-u_a rD.
+\]
+この源の初等変換は可逆であり、標的は固定できる。
+\end{lemma}
+\begin{proof}
+左辺に $C'_j=C_j-\mu_jD$ を代入すると、
+$D$ の係数は $-\mu_a+\sum_b\lambda_b\mu_b=-u_a r$ となる。
+保護源を固定しているため、逆変換は同じ和を加える変換である。
+多項式の除算は有理数係数環の中で行い、
+源の操作には未知の $N_b$ の逆数を用いていない。
+\end{proof}
+
+\subsection{二つの分母では覆えない障害}
+
+分母 $D$ の係数データと有限体証拠は既存の入力に依存する。
+この命題の証明本文を保持するが、当該巨大係数表の再実行は今回の監査範囲外である。
+
+\begin{proposition}\label{prop:reflected-denominator-obstruction}
+$D\in\mathbb Z[\kappa,\tau]$ を、一般係数の整数証明書の分母から
+既知21因子を除いた残余の原始整数多項式とする。
+ここで対象の係数表は保存記録
+\texttt{8058\_extension\_common\_denominator\_point.json}
+に結び付けた1454項、両変数次数39の表である。
+$D^\rho=\kappa^{39}D(\kappa^{-1},\tau)$ と置く。
+$R=S_{21}^{-1}\mathbb Q[\kappa,\tau]$ において
+\[
+ (D,D^\rho)R\ne R.
+\]
+従って、この二つの分母の恒等式だけをBézout結合して、未知分母を
+全て取り除くことはできない。
+\end{proposition}
+\begin{proof}
+素数 $p=1009$ と $f(X)=X^2+138X+1$ を用いる。
+判別式は $878\bmod p$ で、$878^{504}=-1\bmod p$ なので、
+$f$ は $\mathbb F_p$ 上既約である。
+$\alpha$ を $f$ の根とした二次体で、
+保存した整数係数を独立の整数対演算で全て再乗算すると
+\[
+ D(\alpha,43)=D^\rho(\alpha,43)=0.
+\]
+この点での二式のヤコビ行列は
+\[
+ \begin{pmatrix}
+ 979+179\alpha&246+432\alpha\\
+ 973+805\alpha&634+968\alpha
+ \end{pmatrix},
+ \qquad \det=866+409\alpha\ne0.
+\]
+全21既知因子も非零である。特に $\tau,\tau-2,\tau-4$ は
+$43,41,39$、$\kappa^2-\kappa\tau+2\kappa+1$ は $830\alpha$、
+二つの混合因子は $221+37\alpha$ と $37+221\alpha$ となる。
+他の因子は、係数対が非零の $\alpha$ の一次式である。
+
+完備環 $\mathcal O=\mathbb Z_p[A]/(A^2+138A+1)$ を取る。
+これは剰余体 $\mathbb F_{p^2}$ を持ち、その分数体は標数零である。
+二式を $F=(D,D^\rho)$ と書く。
+$F(v_n)=0\bmod p^n$ を満たす持ち上げ $v_n$ があるとき、
+上の可逆なヤコビ行列で
+\[
+ J h_n=-p^{-n}F(v_n)\pmod p
+\]
+を解き、$v_{n+1}=v_n+p^n h_n$ とすれば、
+多項式の一次展開から $F(v_{n+1})=0\bmod p^{n+1}$ となる。
+従って、完備性により全ての持ち上げの極限
+$(\widehat\kappa,\widehat\tau)\in\mathcal O^2$ で $D=D^\rho=0$ となる。
+剰余で非零であった全21因子は、この極限で $\mathcal O$ の単元である。
+これにより $R$ から $\operatorname{Frac}(\mathcal O)$ への単位的準同型があり、
+$D,D^\rho$ を共に零へ送る。よって両者が生成するイデアルは単位イデアルでない。
+
+計算では、有限体演算ライブラリによる点の探索とは別に、
+SymPyで整数多項式を再読込みし、整数対の独立実装で二式、
+全21因子、ヤコビ行列、既約性を確認した。
+$p^2,p^3,p^4,p^5$ での実際の持ち上げも検査した。
+標数零の結論は、この有限精度検査だけではなく、上の帰納的論証による。
+\end{proof}
+
+\subsection{零成分を持つ補助源}
+
+\begin{lemma}\label{lem:zero-auxiliary-unit}
+$R=S_{21}^{-1}\mathbb Q[\kappa,\tau]$ とし、
+$(C_j)_w=u_jN_j$、$u_j\in R^\times$ とする。
+源の添字 $a$ が他の添字と異なり、$(C_a)_w=0$ とする。
+多項式 $b_j\in\mathbb Q[\kappa,\tau]$ が
+$\sum_jb_jN_j=U\in R^\times$ を満たすなら、
+\[
+ D=C_a+\sum_j(b_j/u_j)C_j
+\]
+への源の置換は可逆であり、$D_w=U$ である。
+$b_j$ のいずれかが単元である必要はない。
+\end{lemma}
+\begin{proof}
+他の源を固定して同じ和を引けば元に戻る。
+座標 $w$ を取れば仮定の恒等式になる。
+使う逆数は既知の $u_j$ の逆数だけであり、
+$b_j$ や $N_j$ の逆数は使わない。
+$C_a$ の他の成分が零である必要もない。
+\end{proof}
+
+\subsection{保護した源による置換}
+
+\begin{lemma}\label{lem:protected-unit-vector-replacement}
+可換環 $R$ 上で、保護して固定する源を $B_j$ とする。
+ある源が $C=C_0+\sum_jb_jB_j$ と書けるとき、
+\[
+ C\longmapsto C-\sum_j(b_j-c_j)B_j
+       =C_0+\sum_jc_jB_j
+\]
+は可逆な源の初等変換である。
+係数 $b_j,c_j$ が単元である必要はない。
+新しい右辺の座標が既知単元なら、その座標で単元消去を行える。
+\end{lemma}
+\begin{proof}
+保護源を固定し、同じ和を加える変換が逆である。
+右辺の式は展開による。使う全係数が $R$ に属することだけが必要である。
+\end{proof}
+
+\subsection{零補助源を用いる可逆な組替え}
+
+\begin{lemma}[二つの零補助源による二源の可逆な組替え]
+可換環 $R$ 上の源 $C_1,C_2$ と $a_1,a_2,b_1,b_2\in R$ が
+$a_1b_1+a_2b_2=1$ を満たすとする。
+二つの補助源 $Z_0,Z_1$ が零なら、次の六つの源の初等変換は
+\[
+ (C_1,C_2,Z_0,Z_1)\longmapsto(0,0,D,E),\quad
+ D=a_1C_1+a_2C_2,\quad E=-b_2C_1+b_1C_2
+\]
+を与える。
+\begin{align*}
+ Z_0&\leftarrow Z_0+a_1C_1+a_2C_2,\\
+ C_1&\leftarrow C_1-b_1Z_0,\\
+ C_2&\leftarrow C_2-b_2Z_0,\\
+ Z_1&\leftarrow Z_1-b_2C_1+b_1C_2,\\
+ C_1&\leftarrow C_1+a_2Z_1,\\
+ C_2&\leftarrow C_2-a_1Z_1.
+\end{align*}
+各変換は自分自身の係数が1であるから、全ての係数が非単元でも可逆である。
+\end{lemma}
+\begin{proof}
+最初の三変換の後は $Z_0=D$、$C_1=-a_2E$、$C_2=a_1E$ である。
+第四変換は $Z_1=(b_2a_2+b_1a_1)E=E$ を与える。
+最後の二変換で $C_1,C_2$ が零になる。
+各変換の逆は同じ他源の和を逆符号で加える操作である。
+従って補助源が零でない場合にも、六変換全体の可逆性自体は保たれる。
+\end{proof}
+
+\subsection{部分加群での探索と正の証明}
+
+\begin{lemma}[部分加群での探索と元の全座標での十分証明]
+可換環 $R$ 上の全源 $C_1,\ldots,C_n\in R^m$ と標的 $T_i$ を固定する。
+作業用の源にはその一部を選び、源の初等変換と
+既知単元を使う標的の更新 $T_i\leftarrow T_i-\mu D$ を行う。
+各実係数を $R$ の元として記録し、同じ係数の源の初等変換と標的の更新を
+元の $R^m$ で実行した最終標的が全て零なら、元の全標的は全源の $R$ 加群に属する。
+作業用部分加群と全源加群の一致を証明する必要はない。
+\end{lemma}
+\begin{proof}
+源の更新後の各源は元の全源の $R$ 線形結合である。
+各標的の差はその時点の源の $R$ 倍なので、元の全源加群に属する。
+これを操作数について帰納し、最終標的が元の全座標で零であることを用いる。
+\end{proof}
+
+\subsection{途中での源の選択}
+
+\begin{lemma}
+作業源への初等操作と単元消去から作る正の所属用回路には、
+任意の途中段階での作業源の部分集合への制限を挿入できる。
+元の全座標で三標的の最終値が零なら、元の源加群への所属が従う。
+\end{lemma}
+\begin{proof}
+取り除いた作業源を以後の供給源として使わない。
+残す各作業源の元の列に関する表示と、標的と元の標的の差の源表示は維持される。
+全座標用回路では使い終えたpivot源を保存し、残す源への未処理の更新は使用前に実行する。
+取り除いた源への未処理更新は、その源が以後使われないので実行する必要がない。
+この不変量と元の全座標での最終零から結論が従う。
+全源加群との一致や、失敗時の非所属は主張しない。
+\end{proof}
+
+\subsection{非単元の行を扱う正の判定}
+
+\begin{lemma}
+可換環 $R$ 上の列 $C_1,\ldots,C_n,T_1,\ldots,T_s\in R^m$ と
+一つの座標 $w$ を取り、$b_j=(C_j)_w$, $t_i=(T_i)_w$ とする。
+$t_i=\sum_j\lambda_{ij}b_j$ と $\sum_jv_{hj}b_j=0$ が $R$ 上で成立するとき、
+$T'_i=T_i-\sum_j\lambda_{ij}C_j$ と $D_h=\sum_jv_{hj}C_j$ は座標 $w$ で零である。
+残る全座標で $T'_i=\sum_h a_{ih}D_h$ が成立すれば、$T_i$ は元の源の $R$ 加群に属する。
+この正の判定には、$b_j$ が生成するイデアルが単位イデアルであることも、
+$v_h$ が関係加群の全てを生成することも必要ない。
+\end{lemma}
+\begin{proof}
+座標 $w$ の主張は仮定の恒等式を代入した結果である。
+他の全座標の恒等式と合わせると
+$T_i=\sum_j(\lambda_{ij}+\sum_h a_{ih}v_{hj})C_j$ となる。
+係数は全て $R$ に属し、未知多項式を逆転していない。
+逆向きの加群同値や、失敗時の非所属は主張していない。
+\end{proof}
+
+\subsection{座標共通因子の除去}
+
+\begin{lemma}
+$R$ 上の列 $C_j,T$ の各座標が $C_{j,i}=d_i C'_{j,i}$, $T_i=d_i T'_i$ と
+正確に因数分解されるとする。
+$T'=\sum_j\lambda_j C'_j$ が $R$ の係数で成立すれば、
+$T=\sum_j\lambda_j C_j$ も成立する。
+$R$ が整域で $d_i$ が非零なら、逆方向も成立する。
+\end{lemma}
+\begin{proof}
+各座標の等式へ $d_i$ を掛けると前向きの結論が従う。
+逆方向では $d_i$ が零因子でないことから差を消去する。
+前向きの証明に $d_i^{-1}$ を操作係数として入れる必要はない。
+多項式 $d_i$ が零となるパラメータ値を追加で除外することもない。
+\end{proof}
+
+\subsection{一次商からの恒等式の持上げ}
+
+\begin{lemma}
+$N_0=\alpha(\tau-c)$ とする。ただし $\alpha\in\mathbb Q^\times$, $c\in\mathbb Q$ である。
+$N_j\in\mathbb Q[k,\tau]$, $a_j\in\mathbb Q[k]$ とし、
+$R$ の既知単元である多項式 $U\in\mathbb Q[k,\tau]$ が
+\[
+ \sum_{j=1}^s a_j(k)N_j(k,c)=U(k,c)
+\]
+を満たすなら、ある $b\in\mathbb Q[k,\tau]$ により
+\[
+ \sum_{j=1}^s a_j(k)N_j(k,\tau)+b(k,\tau)N_0(k,\tau)=U(k,\tau)
+\]
+が成り立つ。
+\end{lemma}
+\begin{proof}
+$H=U-\sum_j a_jN_j$ は $\tau=c$ で零である。
+多項式の除法により $H=(\tau-c)Q$ となるので、$b=Q/\alpha$ と置けばよい。
+これは二変数多項式環での恒等式であり、実際のパラメータを $\tau=c$ に制限しない。
+未知の多項式を係数として逆転することもない。
+\end{proof}
+
+\subsection{一次担体に沿う局所化の除去}
+
+ここでは $A,B,u,v\in\mathbb Q[k]$、
+$uA+vB=G\in R^\times$、$N_0=A\tau+B$、
+$H=(u-v\tau)/G$ とする。逆転する $G$ は既知二十一因子だけの積とする。
+
+\begin{lemma}
+$H=(u-v\tau)/G\in R$ と置くと
+\[
+ AH=1-\frac vG N_0.
+\]
+従って、$N_0$ を含む任意のイデアル $I\subset R$ において、
+$A$ の像は $R/I$ の単元であり、その逆は $H$ の像である。
+特に $I:A^\infty=I$ である。
+\end{lemma}
+\begin{proof}
+$G-A(u-v\tau)=v(A\tau+B)=vN_0$ を $G$ で割れば最初の式を得る。
+$N_0\in I$ より剰余環で $AH=1$ となる。
+従って $A^mF\in I$ なら、剰余環で $H^m$ を掛けて $F\in I$ を得る。
+\end{proof}
+
+\subsection{分母を払った恒等式の復元}
+
+ここでは $A,B,u,v\in\mathbb Q[k]$、
+$uA+vB=G\in R^\times$、$N_0=A\tau+B$、
+$H=(u-v\tau)/G$ とする。逆転する $G$ は既知二十一因子だけの積とする。
+
+\begin{lemma}
+$m\geq1$ とし、$U,N_1,\ldots,N_s\in R$ について
+\[
+ A^m U=\sum_{j=1}^s c_jN_j+dN_0,\qquad c_j,d\in R
+\]
+が得られたなら、次の元の係数環での恒等式が成り立つ。
+\[
+ U=\sum_{j=1}^s H^m c_jN_j+
+ \left(H^m d+\frac{vU}{G}\sum_{r=0}^{m-1}(AH)^r\right)N_0.
+\]
+\end{lemma}
+\begin{proof}
+$1-(AH)^m=(1-AH)\sum_{r=0}^{m-1}(AH)^r$ と最初の補題を用いる。
+与えられた式を $H^m$ 倍して差を補えばよい。
+すべての係数は $R$ に属し、未知の $A^{-1}$ は現れない。
+\end{proof}
+
+\subsection{二生成元行イデアルの核}
+
+$R=\mathbb Q[k,\tau,S_{21}^{-1}]$、$M=\sum_j RC_j\subset R^n$ とする。
+ある行 $r$ の源成分のイデアルは互いに素な非零元 $a,b$ で生成され、
+$P,Q\in M$ は行成分 $a,b$ を持つと仮定する。
+実際の係数 $(C_j)_r=\alpha_j a+\beta_j b$ を固定し、
+$Z_j=C_j-\alpha_jP-\beta_jQ$、$K=bP-aQ$ と置く。
+
+\begin{lemma}
+この条件の下で
+\[
+ M\cap\ker(\text{行 }r)=\sum_jRZ_j+RK.
+\]
+従って標的の行成分について $T_r=\alpha_Ta+\beta_Tb$ が確認されれば、
+$Z_T=T-\alpha_TP-\beta_TQ$ と、行 $r$ を削る写像 $\pi$ に対して
+\[
+ T\in M\quad\Longleftrightarrow\quad
+ \pi Z_T\in\sum_jR\pi Z_j+R\pi K
+\]
+が成り立つ。$a$ または $b$ を単元とする必要はない。
+\end{lemma}
+\begin{proof}
+$Z_j,K\in M$ であり、行 $r$ は零だから、右辺は左辺に含まれる。
+逆に、$V\in M$ を元の源列で表して $C_j=Z_j+\alpha_jP+\beta_jQ$ を代入すると
+$V=\sum_j\lambda_jZ_j+UP+V'Q$ と書ける。
+行 $r$ が零なら $Ua+V'b=0$ である。
+$R$ は一意分解整域で $\gcd(a,b)=1$ だから、$b$ は $U$ を割り、
+$U=hb$, $V'=-ha$ となる。従って残りは $hK$ である。
+標的の同値では $P,Q\in M$ を使い、最後に行が零の全列に対する
+$\pi$ の単射性を使う。
+証明には $a^{-1},b^{-1}$ や新たなパラメータ除外は現れない。
+\end{proof}
+
+\subsection{一次担体を含む行イデアル}
+
+$N_0=A(k)\tau+B(k)$、
+$uA+vB=G_0\in R^\times$ とし、$N_0$ が単元でない場合を考える。
+$A\ne0$ とし、$H=(u-v\tau)/G_0$ と置く。
+
+\begin{lemma}
+$N_0$ を含む任意の有限生成イデアル $I\subset R$ に対し、
+ある $g(k)\in\mathbb Q[k]$ を選んで $I=(N_0,g)$ とできる。
+$g=0$、$g\in R^\times$、それ以外の三つの場合を区別できる。
+ただし、実際の源・標的へ使うには生成元の所属係数を具体的に復元する必要がある。
+\end{lemma}
+\begin{proof}
+前節より $A$ は $R/(N_0)$ で単元である。
+従って $\tau=-B/A$ を使い、この剰余環は
+$\mathbb Q[k]$ に $A$ と既知因子の代入像を加えて逆にした環と同型である。
+これは一変数多項式環の局所化だから主イデアル整域である。
+$I/(N_0)$ はそこで一つの分数で生成され、単元である分母を払えば
+多項式 $g(k)$ を生成元に選べる。
+商のイデアルが全環なら $g=1$、零なら $g=0$ を選ぶ。
+その他の場合も、局所化で可逆な因子を除いて生成元を正規化する。
+イデアルの対応により $I=(N_0,g)$ となる。
+計算で $A$ の分母を使っても、その逆の像は $H=(u-v\tau)/G_0$ に置き換えられる。
+既知因子の代入像の逆も、元の既知因子の逆と $H$ の有限積を使って持ち上げられる。
+残差は $N_0$ の倍数として回収する。
+ここで未知分母を元の $R$ で無条件に逆転してはいない。
+\end{proof}
+
+\subsection{行イデアルの仮定が必要な反例}
+$A=k+7$、$B=(k+7)(k+8)$ では、$(k,\tau)=(-7,11)$ で
+$A=N_0=0$ となる。従って $A$ を $R/(N_0)$ の単元とはみなせない。
+また $g=k+7$、$a=g$、$b=g(\tau+7)$、
+$P=(a,1,0)^{\mathsf T}$、$Q=(b,0,1)^{\mathsf T}$ とすると、
+\[
+ T=(\tau+7)P-Q=(0,\tau+7,-1)^{\mathsf T}
+\]
+は源加群に属するが、$bP-aQ=gT$ だけでは $T$ を生成できない。
+この例では互いに素という仮定を落としたことが障害である。
+部分加群での失敗や不完全な関係列の失敗を、全源への非所属と解釈しない。
+
+\subsection{一次担体を使う具体的な分母除去}
+$A=k^2+k+1$ とした二例では
+\[
+\begin{array}{c|c|c|c}
+B&u&v&(G,H)\\\hline
+13k^2-83k+13&13&-1&(96k,(13+\tau)/(96k))\\
+-\frac92(k^2-k+1)&\frac92&1&(9k,(\frac92-\tau)/(9k))
+\end{array}
+\]
+となる。$A=0$ でも $N_0$ はそれぞれ $-96k,9k$ となるため、
+その閉集合を追加で捨てずに係数恒等式を持ち上げられる。
+
+一般に $N_0=A(k)\tau+B(k)$ が原始的で $\gcd(A,B)=1$ とする。
+$F_i=A^{d_i}N_i(k,-B/A)$、$d_i=\deg_\tau N_i$ に対し
+$aF_1+bF_2=1$ が得られれば、
+\[
+ C=\frac{1-aA^{d_1}N_1-bA^{d_2}N_2}{N_0}\in\mathbb Q[k,\tau]
+\]
+であり、$1=aA^{d_1}N_1+bA^{d_2}N_2+CN_0$ となる。
+分子の特殊化が零で、原始性とGaussの補題から多項式として割り切れる。
+未知の $A^{-1}$ を元の環へ導入していない。
+
+\subsection{二次担体と有限商からの持上げ}
+$A=\kappa^2+\kappa+1$、$K=\mathbb Q(\zeta)$、
+$\zeta^2+\zeta+1=0$ とする。
+$K[\tau]$ で $a\overline N_1+b\overline N_2=1$ が得られれば、
+係数を $\kappa$ 次数一以下へ戻した $\widetilde a,\widetilde b$ に対し
+\[
+ 1=\widetilde aN_1+\widetilde bN_2+CA,\qquad
+ C=(1-\widetilde aN_1-\widetilde bN_2)/A\in\mathbb Q[\kappa,\tau].
+\]
+これは係数の恒等式を探す商計算であり、実際のパラメータを $A=0$ に制限しない。
+
+さらに $\deg F=3$ の $F\in K[\tau]$ について
+$V=K[\tau]/(F)$ は
+$1,\zeta,\tau,\zeta\tau,\tau^2,\zeta\tau^2$ を有理基底に持つ。
+既約性は不要である。実分子と $\kappa$ 倍の像に整数関係
+$\sum n_jv_j=c\cdot1$、$c\in\mathbb Q^\times$ があれば、
+正規化後の残差を $F$、次いで $A$ で割って元の単元恒等式へ戻す。
+格子算法の近似や係数の短さではなく、全有理座標と元の二変数恒等式を検証する。
+
+\subsection{線形汎関数による単元分裂}
+可換環 $R$、$D\in R^n$、$\varphi:R^n\to R$ と
+$p=\varphi(D)\in R^\times$ に対して
+\[
+ \Pi(V)=V-p^{-1}\varphi(V)D
+\]
+と置く。直接計算により $\Pi^2=\Pi$、$\Pi D=0$、$\varphi\Pi=0$、
+$R^n=RD\oplus\ker\varphi$ である。従って
+\[
+ T\in RD+\sum_iRC_i
+ \quad\Longleftrightarrow\quad
+ \Pi T\in\sum_iR\Pi C_i .
+\]
+逆方向は $T-\Pi T=p^{-1}\varphi(T)D$ による。
+$\iota(V)=(\varphi(V),V)$ とする補助行の追加は単射であり、
+通常の単元消去後の列は $(0,\Pi V)$ に一致する。
+元の座標を削ったと解釈してはならない。
+
+$\varphi(x)=\sum f_ix_i$ に対し
+$a=f_B+h f_C\in R^\times$ が分かれば、
+$\ker\varphi$ 上で $x_B$ を除き $x_C^*=x_C-hx_B$ とする座標は可逆である。
+逆は
+\[
+ x_B=-a^{-1}\left(f_Cx_C^*+\sum_{i\ne B,C}f_ix_i\right),\qquad
+ x_C=x_C^*+hx_B
+\]
+である。全源・全標的が核に入ることを先に確認する。
+
+\subsection{二源の関係から零補助源を構成する}
+$U_B,U_C,u\in R^\times$、
+$U_BaB+U_CbC+\sum_i\alpha_iC_i=0$、
+$ua+vb=1$ を仮定する。まず
+\[
+ C'=C-\frac vu\frac{U_B}{U_C}B
+\]
+と変換すると、
+\[
+ B'=B+\frac{uU_C}{U_B}bC'+\frac u{U_B}\sum_i\alpha_iC_i=0 .
+\]
+各回で変更先以外を固定すれば二つとも可逆な源変換であり、
+未知の $a^{-1},b^{-1}$ は不要である。
+
+\subsection{計算資産の選択に使う線形性}
+単元源 $D$ と提供源 $B_b$ を固定すれば、
+$\Gamma_D(C)=C-C_rD/D_r$ は線形なので
+\[
+ \Gamma_D(C_j-\sum_b\lambda_{jb}B_b)
+ =\Gamma_D(C_j)-\sum_b\lambda_{jb}\Gamma_D(B_b).
+\]
+固定した正規化による分子項数・非圧縮保存量は列ごとに加法的である。
+圧縮量はその性質を持たない。局所的な小分子だけの改善を全体の改善とみなさず、
+全列の費用と最終的な元の全座標の恒等式を区別して確認する。
+
+\subsection{二つの分母を反転で重ねる際の注意}
+元の一次式には
+\[
+ L(y,x,t)J(x,y,t)=
+ \begin{pmatrix}0&0&2\\-x/3&-1&-2y/3\\1/2&0&0\end{pmatrix}L(x,y,t)
+\]
+という反射作用があり、$Z=3L_1+2yL_2$ は符号を変える。
+各 $L_i$ を個別に不変と仮定して分母証明書を重ねてはならない。
+$D,D^\rho$ の共通零点の存在は前の障害命題に従う。
+それは元の標的の非所属を意味しない。
+
+\subsection{S21の依存結果}
+上のAS係数域の命題に現れる番号は、現行台帳で維持した主張の位置を表す。
+全てのIDは共通接頭辞
+\path{C-SCALAR-QUARTER-TWO-POINT-BALANCED-NONDEG-FORM-I-}
+を持つ。末尾は次のとおりである。
+
+\par\noindent 750: \path{TZERO-ALL-CLOSED-CLASSIFICATION}.
+\par\noindent 761: \path{TRIPLE-CUBIC-ALL-CLOSED-AS-EXCLUSION}.
+\par\noindent 765: \path{DOUBLE-CUBIC-R2-ALL-CLOSED-AS-EXCLUSION}.
+\par\noindent 766: \path{DOUBLE-CUBIC-MINUSONE-ALL-CLOSED-AS-EXCLUSION}.
+\par\noindent 776: \path{DOUBLE-CUBIC-KPLUSONE-CURVE-ALL-CLOSED-EXCLUSION}.
+\par\noindent 777: \path{DOUBLE-CUBIC-TAU4-ALL-CLOSED-AS-EXCLUSION}.
+\par\noindent 780: \path{DOUBLE-CUBIC-TAU2-ALL-CLOSED-AS-EXCLUSION}.
+\par\noindent 783: \path{DOUBLE-CUBIC-KTWO-ALL-CLOSED-AS-EXCLUSION}.
+\par\noindent 786: \path{DOUBLE-CUBIC-H-ALL-CLOSED-AS-EXCLUSION}.
+\par\noindent 787: \path{DOUBLE-CUBIC-KTWO-REFLECTION-TRANSPORT}.
+\par\noindent 788: \path{DOUBLE-CUBIC-KTHREE-ALL-CLOSED-AS-EXCLUSION}.
+\par\noindent 789: \path{DOUBLE-CUBIC-KFIVE-ALL-CLOSED-AS-EXCLUSION}.
+\par\noindent 790: \path{DOUBLE-CUBIC-KMINUS2-ALL-CLOSED-AS-EXCLUSION}.
+\par\noindent 791: \path{DOUBLE-CUBIC-KMINUS5-ALL-CLOSED-AS-EXCLUSION}.
+

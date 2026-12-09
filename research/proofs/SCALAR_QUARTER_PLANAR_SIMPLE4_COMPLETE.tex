@@ -1,0 +1,135 @@
+\clearpage
+\section{平面内四単純点のアフィン直線族と全特殊値}
+\begin{theorem}\label{thm:scalar-quarter-planar-simple4-complete}
+$s\in k^\times$ とし、$\mathcal P^4_s$ を
+\[
+a^2=b^2=c^2,\qquad [c,a+sb]=id^2,\qquad
+da=iad,\quad db=ibd,\quad dc=-icd
+\]
+で定める。全値でこれは中山 $iI$、大域次元四、$H=(1-t)^{-4}$ のAS正則代数である。
+中山 $iI$、実交換子次元零で、対称射影の基点が平面内の四単純点となる対象はこの族で尽くされる。
+通常同型の必要十分条件は
+\[
+s'=\pm s\quad\text{または}\quad s'=\pm s^{-1}
+\]
+である。同型類の集合は $u=s^2+s^{-2}$ によるアフィン直線 $k$ である。
+次数付き自己同型群は
+\[
+\begin{array}{c|c}
+s^4\ne1&\mathbb G_m\times C_4\\
+s^2=1&\mathbb G_m\times C_4\times C_2\\
+s^2=-1&\mathbb G_m\times C_8
+\end{array}
+\]
+である。トーラスは共通スカラーである。
+$C_4$ の生成元は $g:a,b\mapsto a,b,c\mapsto-c,d\mapsto id$。
+$s^2=1$ で追加する位数二写像は $a,b$ 交換と $c\mapsto sc,d\mapsto d$ である。
+$s^2=-1$ では $\delta^2=s$ を選び、$a\mapsto-b,b\mapsto a,c\mapsto c,d\mapsto\delta d$ が位数八生成元となる。
+中山 $-iI$ は普遍係数の共役で得られる。
+\end{theorem}
+\begin{proof}[全パラメータの正則性]
+原始核座標を $v_0=v_4=v_{17}=1,v_5=s$、他は零とすると、$P=-s\ne0$ で全Schur条件が零になる。
+関係空間は表示した六関係に一致する。
+$x=a+sb,y=a-sb$ とし、$\mu=2(1-s^2),\nu=2(1+s^2)$ と置く。
+関係空間は正確に
+\[
+\begin{gathered}
+yx+xy=\mu c^2,\quad y^2+x^2=\nu c^2,\quad cx-xc=id^2,\\
+xd=-idx,\quad yd=-idy,\quad cd=idc
+\end{gathered}
+\]
+へ移る。原始関係空間からの変換行列式は $(1+i)/(64s^3)$ で、全域で非零である。
+$\theta=\operatorname{diag}(1,1,-1,i)$ はこの代数の自己同型である。
+積を $v*w=v\theta(w)$ とするZhang twistの二次双対は
+\[
+\begin{gathered}
+E=S[D;\sigma]/(D^2+XC),\\
+S=k[X,Y,C]/(X^2-Y^2,YC,C^2-\mu XY-\nu X^2),
+\end{gathered}
+\]
+$\sigma(X,Y,C)=(-X,-Y,-C)$ と正確に等しい。
+この双対関係空間の一致は、九本の定数関係と追加関係
+$C^2-\mu XY-\nu X^2$ の独立性および元の六関係への直交性で検証する。
+
+$S$ の三二次式には射影共通零点がない。
+実際、$YC=0$ で $Y=0$ なら $X=C=0$、$C=0$ なら $Y=\pm X$ であり、
+\[
+\nu+\mu=4\ne0,\qquad \nu-\mu=4s^2\ne0
+\]
+から $X=Y=0$ となる。
+従って三式は可換多項式環上の正則列であり、$S$ はHilbert級数 $(1+t)^3$ のArtin完全交差Frobenius代数である。
+多項式環のKoszul性に正方向の二次正則商の下降を三回適用すると、$S$ もKoszulである。
+次数一のskew多項式拡大 $S[D;\sigma]$ はKoszulである。
+$D^2+XC$ は中心的で $D$ についてmonicなので、$S$ に零因子があっても左右正則である。
+補題\ref{lem:koszul-regular-quadric-descent}により $E$ もKoszulとなる。
+
+$E=S\oplus SD$、$H_E=(1+t)^4$ である。
+$S_3D$ の係数を取るトレースはFrobenius積対を与える。
+実際、$S_i$ と $S_{3-i}D$ の交差積対、および $S_{i-1}D$ と $S_{4-i}$ の交差積対は
+$S$ のFrobenius積対と $\sigma$ により非退化である。
+従って二次双対性からtwistはAS正則四次元であり、ねじりを戻した $\mathcal P^4_s$ も同じである。
+Hilbert級数は $(1-t)^{-4}$、元の一意な巡回トップから中山行列は $iI$ である。
+\end{proof}
+\begin{proof}[全係数の被覆]
+$U=a^2-b^2,b^2-c^2,ad,bd,cd,d^2$ の完全核を用い、八次主Pfaffian四百五十九本と $hP=1$ を課す。
+全十八係数の厳密有理消去は $v_{11}=v_{12}=v_{13}=v_{16}=0$ と
+\[
+\begin{gathered}
+v_4v_6=v_5v_6=v_1v_4=v_2v_4=v_1v_5=v_2v_5=v_0v_1=v_0v_2=0,\\
+v_4(v_0-v_4)=v_5(v_0-v_4)=v_2(v_2-v_6)=v_1(v_2-v_6)=v_4v_8=0
+\end{gathered}
+\]
+を与える。従って先頭七成分 $(v_0,v_1,v_2,v_4,v_5,v_6,v_{11})$ は
+\[
+(\lambda,0,0,\lambda,\mu,0,0),\quad
+(0,\lambda,\mu,0,0,\mu,0),\quad
+(\lambda,0,0,0,0,\mu,0)
+\]
+の三平面で覆われる。
+全先頭成分が零なら $P=0$ なので除外される。
+$a,b,c$ の置換は三平面を推移的に移し、第一平面上の $a,b$ 交換は $\lambda,\mu$ を交換する。
+従って $\lambda\ne0$ とし、対角作用で $\lambda=1$ とできる。
+このとき $v_8=0$ でもある。
+
+$d$ 方向の三せん断を $D,F,H$ と書くと
+\[
+v_3'=v_3+D,\quad v_9'=v_9+2H,\quad v_7'=v_7+D+F\mu
+\]
+である。$\mu\ne0$ なら $v_3=v_9=v_7=0$ とでき、その上で $P=-\mu v_{17}\ne0$ となる。
+独立な二対角指標で $\lambda=v_{17}=1$ とする。
+このchartの厳密な必要式は $v_{10}=v_{14}=v_{15}=0,\mu h+1=0$ であり、冒頭の族に正確に一致する。
+$\mu=0$ では $D,H$ で $v_3=v_9=0$ とすると $P=-v_{14}v_7\ne0$ である。
+残る対角作用で $v_7=1$、$F$ で $v_{15}=0$ とでき、このchartは単位となる。
+三つの有理chartと全座標作用を厳密再実行することで、全係数と全境界が覆われる。
+\end{proof}
+\begin{proof}[全通常同型と自己同型]
+四平面基点の射影安定化群は、$a,b,c$ の符号付き座標置換二十四個で実現される $S_4$ である。
+全線形安定化群は、これに $a,b,c$ 共通スカラー、$d$ 独立スカラー、$d$ 方向三せん断を加えたものである。
+先頭三平面は原点以外互いに交わらない。
+第一平面を保つ有限部分は八個で、そのパラメータ作用は正確に $s,-s,s^{-1},-s^{-1}$ である。
+正規形の三零条件に対するせん断作用の行列式は $-2s\ne0$ なので、正規形間のせん断は零である。
+従ってこれ以外の同型は存在しない。
+$b\mapsto-b$ が $s\mapsto-s$ を、$a,b$ 交換と $d\mapsto\sqrt s\,d$ が $s\mapsto s^{-1}$ を与え、十分性も従う。
+$u=s^2+s^{-2}$ の等式は $(s'^2-s^2)(s'^2s^2-1)=0$ と同値で、全 $u\in k$ が実現される。
+
+一般値では有限自己同型は $g$ の四冪で尽くされる。
+$s^2=1$ では表示した位数二写像が $g$ と可換で、有限部分は $C_4\times C_2$ となる。
+$s^2=-1$ の位数八写像の四乗は $d\mapsto-d$、八乗は恒等写像であり、
+$g$ はその冪と共通スカラーで生成される。
+いずれも共通スカラーとの交わりは自明で、表示した直積群を得る。
+これら以外の特殊値は、四つのパラメータ作用の固定条件から存在しない。
+\end{proof}
+\begin{corollary}\label{cor:scalar-quarter-finite-length4-complete}
+中山 $\pm iI$、実交換子次元零で、対称射影の基点が有限で長さ四である対象は、
+非退化九標準射影の既分類と、平面内の二類 $\mathcal P^{211}_0,\mathcal P^{211}_1$、
+および平面内四単純点のアフィン直線族 $\mathcal P^4_s$ で尽くされる。
+異なる基点型および異なる張る空間の一覧は交わらない。
+\end{corollary}
+\begin{proof}
+有限な長さ四基点が直線内に含まれると、全二次式のその直線への制限が恒等零となり、基点が有限であることに反する。
+従って $Z$ の線形包は平面または全空間である。全空間なら系\ref{cor:scalar-quarter-finite-nondegenerate-complete}
+を用いる。その四単純点の項は系\ref{cor:scalar-quarter-fourpoints-complete}で反復支持数が十二の場合まで扱った。
+平面なら命題\ref{prop:scalar-quarter-planar-four-projections}の六模型のうち、
+四単純点と二重点・二単純点が上記の一覧を与え、残る四模型は排除される。
+\end{proof}
+他の非空基点との統合は系\ref{cor:scalar-quarter-nonempty-complete}、空基点の扱いは定理\ref{thm:scalar-quarter-all-bases-complete}を参照されたい。

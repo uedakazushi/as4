@@ -1,0 +1,13 @@
+diff --git a/ntl-extras/mat_lzz_pX_extra/src/mat_lzz_pX_kernel.cpp b/ntl-extras/mat_lzz_pX_extra/src/mat_lzz_pX_kernel.cpp
+index ab06b2e..7770f39 100644
+--- a/ntl-extras/mat_lzz_pX_extra/src/mat_lzz_pX_kernel.cpp
++++ b/ntl-extras/mat_lzz_pX_extra/src/mat_lzz_pX_kernel.cpp
+@@ -725,7 +725,7 @@ void kernel_basis_zls_via_interpolation(
+     // choosing this order (with factor 2) is sufficient to ensure that the
+     // interpolant basis captures the whole kernel when n <= m/2 and pmat is
+     // sufficiently generic
+-    const long order = 2 * ceil((double)rho / n) + 1;
++    const long order = std::max<long>(2 * ceil((double)rho / n) + 1, deg(pmat) + 1);
+ 
+     // compute interpolant basis, along with shift-row degree and pivot degree
+     // --> it does not necessarily capture the whole kernel; but does in two

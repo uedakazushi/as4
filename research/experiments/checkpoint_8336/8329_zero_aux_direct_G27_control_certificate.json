@@ -1,0 +1,41 @@
+{
+  "status": "PASS_ZERO_AUX_DIRECT_G27_FULL_SYMPY_REFERENCE_TWO_STAGE_BYTE_EQUAL_COUNT_NATIVE_V_ACTUAL_DELETE_FRESH_W_AND_FULL_R",
+  "cases": [
+    {
+      "initial_A_all_zero": true,
+      "initial_pivot_entry_absent": true,
+      "full_Sympy_all_sources_targets_verified": true,
+      "identical_to_actual_reference_E_then_old_G_RAW": true,
+      "new_count_has_zero_matrix_bytes_and_identical_full_counts_hash_trace": true,
+      "new_plain_and_compressed_V_actual_delete_fresh_W": true,
+      "unchanged_full_R_checker_all_three_original_targets_zero": true,
+      "output_raw_sha256": "754e9aeb2b40d64c828cac64076850c33f8e7ea384c097f0461a82ba94c0bc72"
+    },
+    {
+      "initial_A_all_zero": false,
+      "initial_pivot_entry_absent": true,
+      "full_Sympy_all_sources_targets_verified": true,
+      "identical_to_actual_reference_E_then_old_G_RAW": true,
+      "new_count_has_zero_matrix_bytes_and_identical_full_counts_hash_trace": true,
+      "new_plain_and_compressed_V_actual_delete_fresh_W": true,
+      "unchanged_full_R_checker_all_three_original_targets_zero": true,
+      "output_raw_sha256": "40519b5ba0b5da9dcc26f95fe885a9c332a3ad5e146937dae39af02558f224bd"
+    }
+  ],
+  "negative_rejections": [
+    "0_missing_actual_A",
+    "0_target_as_A",
+    "0_constructed_nonunit",
+    "0_bad_scalar_SHA",
+    "0_nonempty_output_FD",
+    "1_missing_actual_A",
+    "1_target_as_A",
+    "1_constructed_nonunit",
+    "1_bad_scalar_SHA",
+    "1_nonempty_output_FD"
+  ],
+  "all_resource_limits_unchanged": true,
+  "frozen_arithmetic_and_stream_headers_unchanged": true,
+  "actual_large_direct_G27_not_yet_applied": true,
+  "seconds": 0.648955331009347
+}

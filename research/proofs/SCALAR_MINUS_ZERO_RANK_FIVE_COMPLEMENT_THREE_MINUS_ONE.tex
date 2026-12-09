@@ -1,0 +1,49 @@
+\subsection{三成分で固有値比が負一のときの全平坦化}
+\label{subsec:minus-zero-rank-five-complement-three-minus-one}
+\begin{proposition}\label{prop:minus-zero-rank-five-complement-three-minus-one}
+命題\ref{prop:minus-zero-rank-five-complement-three-entry}の三成分の正規化で $R=-1$ なら、
+必ず $tu=1$ である。従って平坦化の全候補は各 $u\ne0$ に対する同命題の直線
+$b+g=0$ で尽きる。内部係数は $\beta=4+1/u^2$, $\gamma=1/u^2$ である。
+これにより三成分で平坦化の解を記述していない固有値比はなくなる。
+\end{proposition}
+\begin{proof}
+交差対合零は既に排除したので $t\ne0$。$z=tu\ne1$ と仮定して矛盾を導く。
+定理\ref{thm:minus-zero-rank-five-complement-flags}の内部係数条件は
+\[
+ \beta\gamma u^3=4\gamma u+t^2u-4t+4u.
+\]
+$M_j=x_0^{\mathsf T}Ex_{j+1}-x_j^{\mathsf T}Ex_1$ は
+命題\ref{prop:minus-zero-rank-five-complement-three-entry}の軌道の等方条件で零である。
+$\gamma\ne0$ として上式で $\beta$ を消し、漸化式を用いると
+\[
+ M_3=\frac{2}{u^4}\bigl[(\gamma u^2+z-2)^2-4(z-1)(z-1-u^2)\bigr].
+\]
+$y=(\gamma u^2+z-2)/(2(z-1))$ とすると
+$(z-1)(1-y^2)=u^2$ なので $y^2\ne1$、
+\[
+ t=1/u+u/(1-y^2),\qquad \gamma=1/u^2+(2y-1)/(1-y^2).
+\]
+同じ漸化式で二段進めると
+$M_5=32y(y^2-1-u^2)/[(y-1)^2(y+1)^4]$。
+$y^2=1+u^2$ なら $z=0$ となって $t\ne0$ に反するため $y=0$。ここで
+$\beta=\gamma=1/u^2-1\ne0$, $t=1/u+u$ となる。
+
+$X=[\bar x_1,\bar x_2,\bar x_3]$, $Y=[Y_1,Y_2,Y_3]$ として、
+零始まりの行 $0,2,3$ からなる $N$ は $\det N=16(u^2-1)/u^3$ で可逆である。
+$\eta=X_{1,:}N^{-1}$, $T'=YN^{-1}$ とすると、$SX=Y$ は $j=0,2,3$ の各列
+（この順序で添字 $n=1,2,3$）について
+$S_{:j}=T'_{:n}-\eta_n S_{:1}$ を与える。$S_{11}=g$ と置き対称性を使うと
+\[
+ S_{03}=(3u^2+1)/(4u),\qquad S_{12}=(3u^2+5)/(4u).
+\]
+差が $-1/u$ のため混合対称係数条件を満たさない。
+
+$\gamma=0$ なら $\beta\ne0$ で、内部条件は $4u^2=z(4-z)$ となる。
+$8u^8 M_3$ は $u,z,\beta$ の多項式であり、この内部条件で $u$ について割った剰余は
+$-z^4(z-4)^2(z-2)$。$u\ne0$ により $z=2$, $u=\epsilon$, $t=2\epsilon$,
+$\epsilon\in\{1,-1\}$ である。
+今度は $X$ の第 $2$ 行が零で、第 $0,1,3$ 行の小行列式は符号を除き $16\beta$。
+$Y$ にこの小行列の逆を右から掛けて $S$ の三列を得ると
+$S_{03}-S_{12}=-\epsilon$ となる。従ってこの場合も不可能である。
+残る $tu=1$ の係数表示と逆向きの存在（平坦化条件）は前命題から従う。
+\end{proof}

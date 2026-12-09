@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "scope": "All q over U0=<bc,bd,a\u00b2,ac-b\u00b2,ad>,S=<b,a>,forwhichUhasexactlytwo reducedbasepoints. Geometricprojectionorbits only,scalar +/-i,c0 ASclassificationseparate.",
+  "full_normalizer": "a->A*a,b->B*b,c->(B\u00b2/A)*c+ell*d,d->D*d;A*B*D!=0. Complete by intrinsicdouble/simplecubiclines inS and commonkernelKd, followed by original coefficient equations.",
+  "full_parameter_action": [
+    "A*B*x",
+    "B**2*y",
+    "B**4*u/A**2",
+    "(B**2*D*v + 2*B**2*ell*u)/A",
+    "D**2*w + D*ell*v + ell**2*u"
+  ],
+  "parameter_domain": "v\u00b2-4uw!=0",
+  "boundary_orbits": [
+    "cd",
+    "cd+ab",
+    "cd+ac",
+    "cd+ab+ac"
+  ],
+  "main_isolated_orbits": [
+    "c\u00b2+d\u00b2",
+    "c\u00b2+d\u00b2+ab"
+  ],
+  "main_curve": "c\u00b2+d\u00b2+t*ab+ac, all t in k, equivalence tprime=+/-t only",
+  "all_orbits_disjoint_except_declared_curve_sign": true,
+  "cover_argument": "u0=>vunit,shearwto0,tworank2torusweights independentlynormalizex,y0/1. uunit=>shearvto0anddiagonalnondeg,torusnormalizesu=w1;residualweights(x,y)=(r\u00b3x,r\u00b2y),givingzero,xonly,and yunit curve with t~+/-t.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Geometricnormalformsdo not determine AS existence or classify relation-topparameters.",
+    "Otheruniformconfigurations/rankdroppencils/generalbase/globalclassificationandauditsremainopen."
+  ]
+}

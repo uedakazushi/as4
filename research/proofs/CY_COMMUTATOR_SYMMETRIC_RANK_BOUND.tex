@@ -1,0 +1,68 @@
+\clearpage
+\section{交換子次元と対称成分の一般階数制約}\label{sec:cy-commutator-symmetric-rank-bound}
+前節までの個別計算を補い、残る層を制限する一般の線形代数を明記する。
+
+\begin{proposition}\label{prop:cy-commutator-symmetric-rank-bound}
+Calabi--Yau対象について
+\[
+ c=\dim(R\cap\textstyle\bigwedge^2V),\qquad
+ u=\dim\pi_{\operatorname{Sym}^2V}(R)=6-c,\qquad r=\operatorname{rank}SS
+\]
+と置くと
+\[
+ 6-2c\le r\le6-c.
+\]
+従って実交換子次元1では$r=4$または5、実交換子次元0では$r=6$である。
+\end{proposition}
+\begin{proof}
+$U=\pi_S(R)$の基底を用い、対称トップ行列を
+$F=\left(\begin{smallmatrix}A&B\\B^{\mathsf T}&C\end{smallmatrix}\right)$と書く。
+ここで$A$は$u\times u$、階数$r$であり、$\operatorname{rank}(A\ B)=u$である。
+$A$の核上で$B^{\mathsf T}$は単射である。
+実際、両方で零となるベクトルは$(A\ B)$の左核に入り、全行階数に反する。
+$x\in\ker A$に対して
+\[
+ F\begin{pmatrix}x\\0\end{pmatrix}=\begin{pmatrix}0\\B^{\mathsf T}x\end{pmatrix}\in R\cap\bigwedge^2V
+\]
+なので、$u-r\le c$を得る。
+$u=6-c$を代入すれば下限となり、上限$r\le u$は自明である。
+$c=1,0$の結論はこれを代入すればよい。
+\end{proof}
+
+\paragraph{小行列式による同じ制約の証明書}
+$A$を$\operatorname{diag}(A_r,0)$とし、$B^{\mathsf T}|_{\ker A}$の独立な$u-r=t$方向を選ぶと、
+階数$2u-r$の候補小行列は
+\[
+ \begin{pmatrix}A_r&0&P\\0&0&I_t\\P^{\mathsf T}&I_t&C_t\end{pmatrix}
+\]
+となる。
+行列式1の合同変換で$P$と$C_t$を順に除け、その行列式は$(-1)^t\det A_r\ne0$である。
+従って$6=\operatorname{rank}F\ge2u-r$となり、同じ不等式を得る。
+検証器は$u\le6$の全ての$r$について、任意の$P,C_t$を保ったこの合同恒等式を確認する。
+
+\begin{corollary}\label{cor:cy-one-commutator-all-conic-bases}
+実交換子次元1の対象で、対称射影がある非零$d\in V$について$dV$を含むものは、
+定理\ref{thm:cy-one-commutator-split-conic-complete}の二型に尽きる。
+従って、この範囲の存在、全同型、全自己同型は解決済みである。
+\end{corollary}
+\begin{proof}
+$U$は五次元なので$U=dV+kq$と書ける。
+$dV$を法として$q$を$V/kd$上の非零二次式と見なすと、その階数は1,2,3のいずれかである。
+代数閉体上の合同変換により、順に$a^2$, $ab$, $a^2+b^2+c^2$へ移せる。
+各場合の積写像$\operatorname{Sym}^2U\to\operatorname{Sym}^4V$の核は一次元で、
+その生成関係の階数は順に3,4,5である。
+階数1の場合は上の命題に反するので除外される。
+階数3の場合は定理\ref{thm:cy-one-commutator-conic-base-excluded}で除外済みであり、
+階数2の場合は前節の二型で尽くされる。
+\end{proof}
+
+この不等式により、一交換子層で三階数Veronese関係から始める必要はなくなった。
+次に残る問題は、五次元射影における階数4と5の関係の全体構造である。
+階数4の関係があれば、その四次元像は共有または非共有Segre型であり、$U$はその一次元拡大となる。
+ただし、積写像の核が多次元の場合は、どの関係を選んだかを同型判定で区別する必要がある。
+また、階数5の場合が全て前節の滑らかな円錐曲線型へ帰着することは、まだ証明していない。
+零交換子層では、六次元射影と非退化な階数6の対称関係を扱う必要がある。
+
+\texttt{verify\_cy\_commutator\_symmetric\_rank\_bound.py}は、一般合同恒等式と、
+平面二次曲線の三階数に対応する全積写像核・対称関係階数を検証する。
+独立監査、新規性調査、全体分類は未完了である。

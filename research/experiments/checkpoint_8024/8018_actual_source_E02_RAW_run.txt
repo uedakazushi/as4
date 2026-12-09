@@ -1,0 +1,9 @@
+SOURCE_E02_ALL_RAW_REPLAY_AND_ACTUAL_RAW_RESTORE_PASS_FRESH_UNIT_CELLS 16
+Traceback (most recent call last):
+  File "/workspace/as4/work/8018_run_second_protected_source_E_RAW_cycle.py", line 35, in <module>
+    final,snapshot=snapshotter.save_snapshot(parent_physical,parent_image,childfd,descriptor,R,prefix,name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8018_verified_snapshot_helper.py", line 7, in save_snapshot
+    retire=dict(status='OLD_PHYSICAL_PARENT_RECLAIMED_ONLY_AFTER_ALL_RAW_OUTPUT_VERIFICATION_AND_ACTUAL_RAW_RESTORE',path=str(parent_physical),compressed_bytes=parent_physical.stat().st_size,compressed_sha256=hashlib.file_digest(parent_physical.open('rb'),'sha256').hexdigest(),raw_sha256=expected,durable_parent_complete_image=parent_image,durable_child_complete_image=descriptor,child_live_RAW_kernel_seals=15)
+                                                                                                                                                                                                                                                                                                 ^^^^^^^^
+NameError: name 'expected' is not defined

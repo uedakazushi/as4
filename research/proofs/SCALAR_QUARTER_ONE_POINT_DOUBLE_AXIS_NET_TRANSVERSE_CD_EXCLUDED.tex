@@ -1,0 +1,105 @@
+\clearpage
+\section{一点二重軸ネットの平方なし横断旗 $\langle ac,ad\rangle$}
+\begin{theorem}\label{thm:scalar-quarter-one-point-double-axis-net-transverse-cd-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持、
+平面制限 $D_0=\langle c^2,d^2,bc\rangle$ の場合、
+$U\cap aV=\langle ac,ad\rangle$ の全持ち上げは目標の AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+全グラフを
+\[
+ D(t,u,v,w,x,y)=\langle ac,ad,c^2+ta^2+uab,d^2+va^2+wab,bc+xa^2+yab\rangle
+                                                               \tag{Q1DT-1}
+\]
+とする。平面外では $a=1,c=d=0$ なので基点方程式は
+$T+bB=0$、$T=(t,v,x),B=(u,w,y)$ である。
+一点支持は $B=0,T\ne0$ または $\operatorname{rank}(T,B)=2$ と同値である。
+$b\mapsto b+Xc$ により $(x,y)\mapsto(x-Xt,y-Xu)$、
+$b\mapsto b+La$ により $T\mapsto T+LB$ となる。
+対角作用は
+\[
+ (t,u,v,w,x,y)\mapsto
+ (A^2t/C^2,ABu/C^2,A^2v/D^2,ABw/D^2,A^2x/(BC),Ay/C).       \tag{Q1DT-2}
+\]
+
+$u\ne0$ では $X=y/u,L=-t/u$ により
+$(t,u,v,w,x,y)=(0,u,v-tw/u,w,x-ty/u,0)$ へ移る。
+第三・第五成分は同時に零でない。
+両方非零なら独立な三重みで $u=v=x=1$ とし $w$ を残す。
+一方だけ非零ならそれを $u$ と共に一にし、$w=0,1$ とする。
+$u=0,t\ne0,w\ne0$ では $L=-v/w,X=(x-vy/w)/t$ により $v=x=0$ とし、$t=w=1$ とする。
+$u=w=0,t\ne0$ では $X=x/t$ とし、$t=1,v=0,1$ とする。
+$u=t=0,w\ne0$ では $L=-v/w$ とし、一点支持より $x-vy/w\ne0$ なので $w=x=1,y=0,1$ とする。
+$u=t=w=0,y\ne0$ では $L=-x/y$ とし、一点支持より $v\ne0$ なので $v=y=1$ とする。
+最後に $B=0,t=0$ の残りは $(v,x)=(1,0),(0,1),(1,1)$ とできる。
+各正規化で同時に一にした重みは独立である。
+従って次の十四模型で全係数を覆う。$k$ は任意、$\epsilon=0,1$ である。
+\[
+\begin{array}{c|rrrrrr}
+ &t&u&v&w&x&y\\\hline
+ P_k&0&1&1&k&1&0\\
+ A_\epsilon&0&1&1&\epsilon&0&0\\
+ B_\epsilon&0&1&0&\epsilon&1&0\\
+ Q_k&1&0&0&1&0&k\\
+ R_{\epsilon,k}&1&0&\epsilon&0&0&k\\
+ E_\epsilon&0&0&0&1&1&\epsilon\\
+ F&0&0&1&0&0&1\\
+ H_{10}&0&0&1&0&0&0\\
+ H_{01}&0&0&0&0&1&0\\
+ H_{11}&0&0&1&0&1&0
+\end{array}                                                       \tag{Q1DT-3}
+\]
+
+$P_k$ の完全核は $k\ne0$ で次元三、小行列式 $(-2,32k)$ を持つ。
+$k=0$ は別の三次元核で小行列式 $(2,-32)$ を持つ。
+$A_\epsilon,B_\epsilon$ は核次元三、$E_\epsilon,F$ は五、$H_{10}$ は七であり、
+全て非零定数の独立性小行列式を持つ。
+これら十核は $H\equiv0$ なので排除される。
+
+$H_{01},H_{11}$ は平面 $c=0$ への制限が
+$\langle a^2,ad,d^2\rangle$ となり、既証の $F$ ネットの全排除に帰着する。
+$R_{\epsilon,0}$ も同じ制限を持つ。
+$k=\pm1$ の $Q_k,R_{\epsilon,k}$ では $\ell=c+ka$ とおく。
+$\ell^2\in U$ であり、$bc+kab=b\ell$ なので $\ell=0$ 上の制限はそれぞれ
+\[
+ Q_k:\ \langle a^2,ad,d^2+ab\rangle,\qquad
+ R_{\epsilon,k}:\ \langle a^2,ad,d^2\rangle.                 \tag{Q1DT-4}
+\]
+前者は $C$ ネット、後者は $F$ ネットで、いずれも全持ち上げが排除済みである。
+これらの制限は全三式の空間として一致し、単なる包含ではない。
+
+残る一般核の小行列式は
+\[
+\begin{array}{c|r|l|l}
+ &n&\det N_0&\det M_0\\\hline
+ Q_k&4&2(k-1)^2(k+1)^2&4\mathrm i(k-1)(k+1)\\
+ R_{0,k}&4&(k-1)(k+1)&-16k^4(k-1)(k+1)\\
+ R_{1,k}&4&(k-1)(k+1)&16\mathrm ik^4(k-1)(k+1).
+\end{array}                                                       \tag{Q1DT-5}
+\]
+$Q$ では $k\ne\pm1$、$R$ では $k\ne0,\pm1$ で有効である。
+$\operatorname{Pf}_8(C)$ のイデアルを $I$ とすると、非零 $H$ 成分の平方に
+次の倍率を掛けた元が $I$ に属する。
+\[
+\begin{array}{c|l|l}
+ &\text{成分}&\text{対応する倍率}\\\hline
+ Q_k&2,3,4,5,6&1,k^2-1,1,k^2-1,k\\
+ R_{0,k}&2,3,6&k^2-1,k^2-1,k^2-1\\
+ R_{1,k}&2,3,6&k^2-1,k^2-1,k^2-1.
+\end{array}                                                       \tag{Q1DT-6}
+\]
+十一包含の明示的多項式恒等式を保存した。倍率の零点は全て上述の境界であるが、
+$Q_0$ はさらに直接確認する。実核座標 $\xi_0,\ldots,\xi_3$ において、
+その Pfaffian の一つは $\xi_3^4$、$H$ は
+\[
+ (0,-\xi_0\xi_3^2,0,\xi_2\xi_3^2,0,\xi_3^3)
+\]
+である。従ってここでも $I=0$ なら $H=0$ となる。
+全境界と全係数について必要条件 $I=0,H\ne0$ に矛盾し、結論を得る。
+\end{proof}
+検証器は十五完全核、十一所属恒等式、零点の直接 Pfaffian、
+全座標作用と幾何的境界還元を再計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_double\_axis\_net\_}
+\newline\texttt{transverse\_cd\_excluded.py}
+\par
+残る四つの平方なし旗、他の一点平面ネット、独立監査と全体分類は未完了である。

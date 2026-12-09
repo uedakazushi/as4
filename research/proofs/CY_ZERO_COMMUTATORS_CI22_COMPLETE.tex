@@ -1,0 +1,170 @@
+\clearpage
+\section{零交換子CY型の $CI(2,2)$ 層の分類の統合}
+\label{sec:cy-zero-commutators-ci22-complete}
+本節は直前までの部分定理を統合し、被覆の論理と族をまたぐ同型判定を明記する。
+独立監査を完了したという意味ではなく、既出の証明に依存する分類定理である。
+
+\begin{theorem}\label{thm:cy-zero-commutators-ci22-complete}
+零交換子CY型の対象AS正則代数で、対称射影の像が $CI(2,2)$ である部分は、
+以下の七行によって尽くされる。各行のパラメータ域は引用する定理の全許容域である。
+\begin{center}
+\begin{tabular}{c|p{11.5cm}}
+射影型&分類の所在と対象\\\hline
+$D$&定理\ref{thm:cy-zero-commutators-double-cover-complete}の二つの一パラメータ族。\\
+$L$&定理\ref{thm:cy-zero-commutators-line-base-exclusion}により対象なし。\\
+$4$&定理\ref{thm:cy-zero-commutators-curvilinear-four-complete}の二対象。\\
+$31$&定理\ref{thm:cy-zero-commutators-curvilinear-three-one-complete}の一対象。\\
+$22$&定理\ref{thm:cy-zero-commutators-curvilinear-two-two-complete}の三個別代表と三つの一パラメータ族。\\
+$211$&定理\ref{thm:cy-zero-commutators-double-simple-final-exclusion}が統合する三個別代表、四つの一パラメータ族、一つの二パラメータ族。\\
+$1111$&下記の一覧と有限同型判定。全特殊値の存在は $T,P$ を含めて証明済み。\\
+\end{tabular}
+\end{center}
+異なる射影型の間に同型はない。各対象の存在条件、全特殊値、
+通常同型の必要十分条件および全次数付き自己同型群が、引用定理と下記の判定で定まる。
+
+$1111$ の全代表の一覧は次の通りである。名前の添字・上付きにより、
+異なる節で使われた同じ文字を区別する。
+\begin{center}
+\begin{tabular}{p{6cm}|p{7cm}}
+代表&定義とパラメータ域\\\hline
+$\mathcal S_{\lambda,t}$&定理\ref{thm:cy-zero-commutators-four-simple-diagonal-open-complete}\\
+$\mathcal Q_{\lambda,A,B,C},\mathcal O_{\lambda,A},\mathcal H^0_\lambda,\mathcal H^1_\lambda$
+ &定理\ref{thm:cy-zero-commutators-four-simple-shared-zero-complete}\\
+$L_c,M_c,F^\varepsilon_\lambda,G^\varepsilon,K$
+ &定理\ref{thm:cy-zero-commutators-four-simple-first-shared-complete}\\
+$H_{\lambda,p}$&定理\ref{thm:cy-zero-commutators-four-simple-second-shared-open-complete}\\
+$J^\eta_h,R^\eta_\lambda$
+ &定理\ref{thm:cy-zero-commutators-four-simple-imaginary-boundary-complete}、\ref{thm:cy-zero-commutators-four-simple-general-boundary-complete}\\
+$M^\varepsilon_p,N,C$
+ &定理\ref{thm:cy-zero-commutators-four-simple-zero-fifth-open-complete}、\ref{thm:cy-zero-commutators-four-simple-zero-fifth-boundary-complete}\\
+$L^\eta_\omega$
+ &定理\ref{thm:cy-zero-commutators-four-simple-adjacent-shared-zero-corner-complete}\\
+$T^\eta_\lambda$, $\lambda\ne0,-1,-2$
+ &定理\ref{thm:cy-zero-commutators-four-simple-adjacent-shared-boundary-reduction}、\ref{thm:cy-zero-commutators-four-simple-adjacent-shared-all-regular}\\
+$P^\eta_{\lambda,r}$, $\lambda(\lambda+1)(r-1)a_0d_0e_0f_0\ne0$
+ &定理\ref{thm:cy-zero-commutators-four-simple-full-shared-invertible-reduction}、\ref{thm:cy-zero-commutators-four-simple-full-shared-all-regular}\\
+\end{tabular}
+\end{center}
+この表は既出の表示を保っているため、一部重複する。
+例えば $H_{\lambda,0}\simeq F^1_\lambda$、$M^0_0\simeq K$、$M^1_0\simeq G^1$、
+$T^\eta_{-1\pm i}\simeq J^\eta_h$（$h^2=1/32$）である。
+表の任意の二代表について、下記の判定は族内・族間を区別せず必要十分であり、
+未決定な同型条件を残さない。
+\end{theorem}
+
+\paragraph{全同型を判定する有限手順}
+$1111$ の二つの表示の関係行列を
+\[
+ R=U+KF,\qquad R'=U+KF',\qquad F=B^{\mathsf T}A^{-1}
+ \tag{CC1}
+\]
+と書く。$U,K$ は順序 $ab,ac,ad,bc,bd,cd$ の対称・交代基底行列である。
+$\sigma\in S_4$ に対し
+\[
+ S_\sigma=\ell_U(P_\sigma\otimes P_\sigma)U,
+ \quad K_\sigma=\ell_K(P_\sigma\otimes P_\sigma)K,
+ \quad F^\sigma=K_\sigma F S_\sigma^{-1}
+ \tag{CC2}
+\]
+を計算する。ここで $\ell_U=(U^{\mathsf T}U)^{-1}U^{\mathsf T}$、
+$\ell_K=(K^{\mathsf T}K)^{-1}K^{\mathsf T}$ である。
+
+まず $F^\sigma$ と $F'$ の各成分の零・非零が一致しなければ、この置換は不適合である。
+一致するとき、共通の非零成分 $(j,k)$ ごとに
+\[
+ c_{jk}=F'_{jk}/F^\sigma_{jk},\qquad
+ w_{jk}=\chi_{\{j\}}-\chi_{\{k\}}\in\mathbb Z^4
+ \tag{CC3}
+\]
+を作る。ここで $\{j\}$ は $j$ 番目の生成元対を意味し、$\chi$ はその特性ベクトルである。
+$w_{jk}$ を行とする $m\times4$ 整数行列を $W$ とし、Smith 分解
+\[
+ D=LWT,\qquad L\in GL_m(\mathbb Z),\quad T\in GL_4(\mathbb Z),
+ \qquad \operatorname{rank}W=\rho
+ \tag{CC4}
+\]
+を取る。置換 $\sigma$ が実際に同型を与える必要十分条件は、有限個の等式
+\[
+ \prod_{(j,k)}c_{jk}^{\,L_{\alpha,(j,k)}}=1
+ \qquad(\rho\le\alpha<m)
+ \tag{CC5}
+\]
+である。$m=0$ のとき条件は空とする。
+全24置換の少なくとも一つが適合することが、通常同型の存在の必要十分条件となる。
+この手順は係数を一般点と仮定せず、入力された特殊値で零成分を判定してから実行する。
+
+全ての次数付き同型行列も復元できる。
+非零対角元 $d=(d_0,d_1,d_2,d_3)$ に対する方程式は
+\[
+ d^{w_{jk}}=c_{jk}.
+ \tag{CC6}
+\]
+(CC4)で単項座標変換すると、$\rho$ 個の非零整数 $s_\alpha=D_{\alpha\alpha}$ に対する
+$y_\alpha^{s_\alpha}=\prod c_{jk}^{L_{\alpha,(j,k)}}$ と、残る自由な $4-\rho$ 個の座標となる。
+全ての解を元の座標へ戻した $\operatorname{diag}(d)P_\sigma$ が、全同型行列である。
+特に $F'=F$ とすれば全次数付き自己同型群を得る。
+恒等置換の核は
+$\mathbb G_m^{4-\rho}\times\prod_{\alpha<\rho}\mu_{|s_\alpha|}$
+と同型であり、許容される各置換についてその陪集合を取る。
+この記述は群の行列集合を完全に指定し、群の積は通常の行列積である。
+
+\begin{proof}
+まず被覆を確認する。射影系は定理\ref{thm:cy-zero-commutators-quadric-pencil-projections}の七型に尽きる。
+$D,L,4,31,22,211$ は上表の定理が全係数と全特殊値を処理している。
+基点スキームの型は線型生成元変換に不変なので、異なる行に同型はない。
+
+$1111$ では共有係数を四頂点間の十二本の有向辺として数える。
+共有係数が全て零なら、共有係数零の完全分類が適用される。
+出次数一の頂点があれば、置換により
+$x_1\ne0,x_3=x_4=0$ とできる。
+$x_0=0$ は最初の共有係数定理で処理済みである。
+$x_0\ne0$ では $x_0=x_1=1$ へ規格化し、
+$x_5\ne0$ と $x_5=0$、さらに $x_2-1\ne0$ と $x_2-1=0$ に分ける。
+$x_5\ne0$ は $x_5=1$ とできる。
+四枝は順に第二開部分、一般境界、第五対角零開部分、第五対角零境界の四定理で尽くされる。
+
+出次数一の頂点がなく、出次数二の頂点があれば、
+$x_1=x_4=1,x_3=0$ とできる。
+$x_0=0$ と $x_5=0$ は隣接共有係数の零境界の完全分類で処理される。
+$x_0x_5\ne0$ では $x_0=1$ とし、
+$(x_2-1)x_5-1$ が非零なら開部分の排除定理、
+零なら隣接共有境界の候補分類を適用する。
+後者の $S$ は全て排除済み、$T$ はちょうど $\lambda\ne0,-1,-2$ で正則である。
+
+残る出次数は全て零または三である。
+活性頂点排除定理により、共有係数非零なら四頂点全てが出次数三である。
+この十二辺支持について、可逆主ブロックがある場合は $P$ の表示へ帰着する。
+全主ブロックが特異なら、各主ブロックは非零の非対角成分を持つため階数零ではない。
+階数一がある場合、または全て階数二の場合は、それぞれ対応する排除定理で不可能である。
+$P$ の全許容値の正則性は前節で証明した。
+従って全ての枝が閉じている。
+
+検証器は十二辺の $2^{12}=4096$ 支持を列挙し、上述の順序で重複なく分配する。
+さらに全置換で同じ分岐へ写ること、出次数一・二の規格化に必要な置換の存在を確認する。
+全支持の置換軌道は218個である。
+これは各排除定理そのものの再証明ではなく、既証明の適用範囲に漏れがないことの有限検証である。
+
+次に同型判定を示す。四つの単純基点は座標点なので、$U$ の安定化群は全monomial群である。
+関係空間の対称射影は $U$ と同型であるから、どの次数付き同型もこの群に属する。
+逆に $G=\operatorname{diag}(d)P_\sigma$ による関係空間の一致は
+\[
+ (G\otimes G)(U+KF)=(U+KF')S_G
+ \quad\Longleftrightarrow\quad K_GF=F'S_G
+\]
+である。ここで表示の一時的な記号 $S_G,K_G$ は、$G\otimes G$ の対称・交代部分の作用を表す。
+各行列は可逆であり、包含だけでなく六次元関係空間の一致を確認している。
+対角部分の両作用はともに
+$\operatorname{diag}(d_0d_1,d_0d_2,d_0d_3,d_1d_2,d_1d_3,d_2d_3)$
+なので、成分条件は正確に(CC6)となる。
+全24置換と全対角重みの恒等式を、独立な36個の形式係数を持つ $F$ で検証する。
+
+整数Smith分解の左右行列はユニモジュラーなので、出力・入力の単項座標変換は可逆である。
+標数零の代数閉体では、非零定数は全て非零の $s$ 乗根を持つ。
+従って非零対角成分に対応する方程式に追加障害はなく、零行の条件(CC5)だけが必要十分である。
+これは整数核の全格子を使う判定であり、有理核の基底を個々に整数化するだけの判定ではない。
+以上で族をまたぐ場合も含め、同型と自己同型を得る。
+通常同型の存在と次数付き同型の存在の同値は、本稿で用いてきた次数一生成の場合の
+Bell--Zhang の結果による。全ての通常同型写像が次数を保つと主張しているのではない。
+\end{proof}
+
+像の次数が $6,8$ の場合は、次節の定理\ref{thm:cy-zero-commutators-degenerate-chart-second-quadric}と系\ref{cor:cy-zero-commutators-complete}で排除する。

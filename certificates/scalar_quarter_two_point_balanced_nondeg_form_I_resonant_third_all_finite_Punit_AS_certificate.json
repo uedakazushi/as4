@@ -1,0 +1,85 @@
+{
+  "status": "PASS_RESONANT_THIRD_ALL_FINITE_NONZERO_PUNIT_KOSZUL_AS",
+  "input_sha256": "7073256da0c3f94a8889e7d9caae0636f6c84ad4b6ffc5b90a83c9e92c5a6efb",
+  "scope": "The specified first-I third resonant component, regular primitive presentations, all closed finite nonzero u and all geometric branches whose principal Pfaffian is nonzero. Exact eight boundary P-unit graph separation plus D13 open; all r/scalar-Nakayama choices. This is a chart-specific AS theorem, not the full AS4 classification or full closed isomorphism/exhaustion.",
+  "fresh_source_exact_Punit_graphs_and47_core_filtration": {
+    "status": "PASS_THIRD_ALL_FINITE_NONZERO_PUNIT_KOSZUL_AS_BRANCHES",
+    "exact_raw_compact_P_independent_eta": true,
+    "complete_Punit_and_Pzero_boundary_graphs": {
+      "u^2-6*u+1": {
+        "critical_r_graph": "(-1/2)*x + 3/2",
+        "complement_r_all_Y_Punit": true,
+        "critical_r_all_Y_Pzero": true
+      },
+      "u^2+6*u+1": {
+        "critical_r_graph": "1/2*x + 3/2",
+        "complement_r_all_Y_Punit": true,
+        "critical_r_all_Y_Pzero": false,
+        "critical_Punit_Y_plus": "5*x + 1",
+        "critical_Pzero_Y_minus": "(-5)*x + (-1)"
+      },
+      "u^2-34*u+1": {
+        "critical_r_graph": "(-1/12)*x + 17/12",
+        "complement_r_all_Y_Punit": true,
+        "critical_r_all_Y_Pzero": true
+      },
+      "u^2+34*u+1": {
+        "critical_r_graph": "1/12*x + 17/12",
+        "complement_r_all_Y_Punit": true,
+        "critical_r_all_Y_Pzero": false,
+        "critical_Punit_Y_plus": "(-29/6)*x + (-1/6)",
+        "critical_Pzero_Y_minus": "29/6*x + 1/6"
+      },
+      "u^4-120*u^3+270*u^2-120*u+1": {
+        "critical_r_graph": "3/224*x^3 + (-355/224)*x^2 + 213/224*x + 45/32",
+        "complement_r_all_Y_Punit": true,
+        "critical_Punit_Y_plus": "3/16*x^3 + (-2469/112)*x^2 + 1875/112*x + (-19/112)",
+        "critical_Pzero_Y_minus": "(-3/16)*x^3 + 2469/112*x^2 + (-1875/112)*x + 19/112"
+      }
+    },
+    "Punit_graph_count": 8,
+    "core_rank_conditions": 47,
+    "omitted_cycle_only_pair_distinctions": [
+      "distinct_points_2_3",
+      "distinct_points_2_4",
+      "distinct_points_2_5",
+      "distinct_points_3_4",
+      "distinct_points_3_5",
+      "distinct_points_4_5"
+    ],
+    "all_reference_ideal_inverse_sigma_annihilator_pairs_covered_by_remaining9": true,
+    "all11_colon_dimension_vectors_match_without_cycle_point_distinctness": true,
+    "full_graph_conjugate_degrees": {
+      "quadratic_0_complement": 16,
+      "quadratic_1_complement": 16,
+      "quadratic_1_critical_Yplus": 8,
+      "quadratic_2_complement": 16,
+      "quadratic_3_complement": 16,
+      "quadratic_3_critical_Yplus": 8,
+      "quartic_complement": 16,
+      "quartic_critical_Yplus": 8
+    },
+    "positive_unit_rank_Bezout_witnesses": 376,
+    "compressed_minor_count": 0,
+    "finite_free_monic_algebras_allowed_without_radical_unit_assumption": true,
+    "monic_norm_counts_ramified_conjugates_with_multiplicity": true,
+    "all_closed_nonzero_u_Punit_members_Koszul_AS_uses_parent_D13_and_written47_core_lemma": true,
+    "Pzero_member_AS_classification_u0_infinity_full_third_isomorphism_candidate_exhaustion_full_AS4": false,
+    "seconds": 17.272111330999905
+  },
+  "all_closed_nonzero_u_Punit_members_Koszul_AS": true,
+  "all_r_Nakayama_signs_and_geometric_branches": true,
+  "Pzero_member_AS_classification_and_u0_infinity": false,
+  "third_full_closed_isomorphism_and_original_candidate_exhaustion": false,
+  "full_AS4_classification": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "The principal-Pfaffian-zero branches are separated but their AS status is not determined here.",
+    "u=0 and infinity, third full closed isomorphism, original candidate exhaustion, fullAS4 classification, independent audit and novelty remain open.",
+    "The finite Koszul proof uses47 core conditions, omitting only six redundant distinctions among fourcycle points; nine fixed-point pair distinctions still ensure every required higher-ideal dimension.",
+    "Monic coefficient algebras can be finite free and ramified; norms count multiplicities and positive unit witnesses are not finite-field zero inferences."
+  ],
+  "seconds": 17.41059810600018
+}

@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "All S4_22 candidates with exactly three nonzero crossed coefficients.",
+  "normalized_commutator": "s[ab]+[ac]+[ad]+h[bc]+t[cd], h!=0",
+  "torus_action": [
+    "x9",
+    "p*q*x10/rho",
+    "p*x11/q",
+    "q*x12/p",
+    "rho*x13/(p*q)",
+    "x14"
+  ],
+  "remaining_invariant": "h=original_x11*original_x12 after moving the zero entry to x13.",
+  "all_Schur_equations": [
+    "-4*hh**2*x0*x5 + 4*hh**2*x1*x3 + 4*hh*ss*x3 + 4*hh*x0*x7 - 4*hh*x1*x4 - 4*ss*x4 - 4*x3*x7 + 4*x4*x5",
+    "-4*tt*x1 + 4*tt*x2 - 4*x0*x5 + 4*x0*x6 + 4*x1*x3 - 4*x1*x6 - 4*x2*x3 + 4*x2*x5",
+    "2*hh**2*x1 + 2*hh*ss - 4*hh*tt*x0*x5 + 4*hh*tt*x1*x3 - 2*hh*x3 - 4*hh*x5 + 2*ss*tt*x3 + 2*tt*x0*x7 - 2*tt*x1*x4 + 2*x4 + 2*x7",
+    "2*hh**2*x1 - 4*hh*ss*x0*x5 + 4*hh*ss*x1*x3 + 2*hh*ss - 2*hh*x3 + 2*ss**2*x3 + 2*ss*x0*x7 - 2*ss*x1*x4 + 2*x4 - 2*x7",
+    "2*hh*x1 - 2*hh*x2 - 2*ss*tt*x1 - 4*ss*x0*x5 + 2*ss*x0*x6 + 4*ss*x1*x3 - 2*ss*x2*x3 + 2*tt - 2*x3 + 4*x5 - 2*x6",
+    "2*hh*x1 - 2*hh*x2 - 2*tt**2*x1 - 4*tt*x0*x5 + 2*tt*x0*x6 + 4*tt*x1*x3 - 2*tt*x2*x3 + 2*tt - 2*x3 + 2*x6",
+    "4*hh*ss*x1 - 4*hh - 4*ss**2*x0*x5 + 4*ss**2*x1*x3 - 4*ss*x3 + 4*ss*x5",
+    "4*hh*tt*x1 - 4*hh - 4*tt**2*x0*x5 + 4*tt**2*x1*x3 - 4*tt*x3 - 4*tt*x5",
+    "4*ss*x8 - 4*tt*x8 - 4*x5*x8 + 4*x6*x7",
+    "g + 2*hh*ss*x1 + 2*hh*tt*x1 - 4*hh - 4*ss*tt*x0*x5 + 4*ss*tt*x1*x3 - 2*ss*x3 - 2*ss*x5 - 2*tt*x3 + 2*tt*x5",
+    "g - 2*hh*tt*x1 - 4*hh*x0*x5 + 2*hh*x0*x6 + 4*hh*x1*x3 - 2*hh*x2*x3 - 2*ss*tt + 2*ss*x3 - 2*ss*x5 + 2*tt*x5 + 2*x0*x7 - 2*x1*x4 - 2*x1*x7 + 2*x2*x4 - 2*x3*x6 + 2*x5**2 - 1/8",
+    "g - 2*ss*x5 + 2*ss*x6 + 2*tt*x5 + 2*x0*x8 - 2*x1*x7 - 2*x1*x8 + 2*x2*x7 - 2*x3*x6 + 2*x5**2 - 1/8",
+    "g*hh - 2*hh*ss*x5 + 2*hh*tt*x5 + 2*hh*x0*x8 - 2*hh*x1*x7 - 2*hh*x3*x6 + 2*hh*x5**2 - hh/8 - 2*tt*x7 - 2*x3*x8 + 2*x4*x6",
+    "g*ss - 2*hh*x6 - 2*ss**2*x5 + 2*ss*tt*x5 + 2*ss*x0*x8 - 2*ss*x1*x7 - 2*ss*x3*x6 + 2*ss*x5**2 - ss/8 + 2*x7 - 2*x8",
+    "g*tt - 2*hh*x6 - 2*ss*tt*x5 + 2*tt**2*x5 + 2*tt*x0*x8 - 2*tt*x1*x7 - 2*tt*x3*x6 + 2*tt*x5**2 - tt/8 + 2*x7 + 2*x8"
+  ],
+  "external_identity": "-2*(g*ss*tt + 2*hh*ss**2 - 4*hh*ss*tt + 2*hh*tt**2)",
+  "necessary_units": [
+    "h",
+    "s",
+    "t",
+    "gamma",
+    "s-t"
+  ],
+  "zero_volume_elimination": {
+    "substitution": "gamma=0,t=s",
+    "monomial_order": "grevlex",
+    "coefficient_field": "QQ",
+    "variables": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "ss",
+      "hh"
+    ],
+    "basis": [
+      1
+    ]
+  },
+  "remaining_base_relation": "gamma*s*t+2*h*(s-t)^2=0",
+  "block_involution_matrix": "Matrix([[0, 0, -1/hh, 0], [0, 0, 0, -1], [1, 0, 0, 0], [0, 1/hh, 0, 0]])",
+  "block_action": "(s,t,h,gamma)->(t,s,h,gamma)",
+  "full_automorphisms_if_regular": "Gm: the diagonal normalization leaves only common scalars, and the block component cannot stabilize s!=t.",
+  "limitations": [
+    "Nonzero-volume mixed coefficients and regularity are not yet classified.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

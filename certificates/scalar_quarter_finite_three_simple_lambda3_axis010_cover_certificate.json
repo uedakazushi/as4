@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "Everylambda3lowproductnonzero,C=Dzero,Aactive,flag010candidatehasexplicitquadratic-covercoordinates;alllowcoefficientsincludingr=-1covered.",
+  "scale_equation": "a^2=-8*s^2*(r-s-1)^2/((r-s)*(s+1))",
+  "T": "(r-s-1)*(4*s*(r-s)*b/a-1)",
+  "T_square": "r^2-s^2+1",
+  "b_over_a": "(T+r-s-1)/(4*s*(r-s)*(r-s-1))",
+  "c_over_a": "((r+1)*T-r^2-r*s+2*r+2*s^2+s-1)/(8*s*(r-s-1))",
+  "remaining_coordinates": "j=-a/4-(r-s)*b/2;h=c+a/2-(r-s)*b/2+1/b;p=r*(a+2*j+2*c)/(s+1);v9=h+j+c+a/4;highuniqueSchur",
+  "B_QQ_identity_verified": true,
+  "quadratic_b_relation_all_r_including_minus_one_verified": true,
+  "T_square_polynomial_identity_verified": true,
+  "limitations": [
+    "Necessityanduniquecoordinatesforthisflagonly;otherthreeaxisflags/Azero/offaxislowexceptioncurves/lowzeroboundariesremainopen.",
+    "Regularityofallparticularfibers/fullisoAut/globalclassificationnotproved;30/31finite-threecomplete."
+  ]
+}

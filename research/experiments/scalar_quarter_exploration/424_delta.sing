@@ -1,0 +1,7 @@
+ring r=0,(z4,z5,z8,z10,z11,z14),dp;
+ideal J=2*z10*z4 - 4*z10*z5 - z11*z4 + 2*z11*z5 - 2*z14*z4 - 4*z14*z5 + z4*z8 + 2*z5*z8,2*z10*z11 + 4*z10*z14 + 2*z10*z4 - 4*z10*z5 - z11*z8 + 2*z14*z8 + z4*z8 + 2*z5*z8,2*z10*z11 + 4*z10*z14 + z11*z4 - 2*z11*z5 - z11*z8 + 2*z14*z4 + 4*z14*z5 + 2*z14*z8,2*z10*z11 + 4*z10*z14 + 2*z10*z4 - 4*z10*z5 - z11^2 - z11*z4 + 2*z11*z5 - z11*z8 + 4*z14^2 + 2*z14*z4 - 4*z14*z5 - 2*z14*z8 + z4*z8 + 2*z5*z8;
+ideal G=std(J);
+poly delta=z11^2 + 4*z14^2;
+poly p=z11*z4*z8;
+for(int n=0;n<=4;n++){print(n);print(reduce(delta*p^n,G));if(reduce(delta*p^n,G)==0){matrix L=lift(J,ideal(delta*p^n));write("work/424_delta_lift.txt",L);break;}}
+quit;

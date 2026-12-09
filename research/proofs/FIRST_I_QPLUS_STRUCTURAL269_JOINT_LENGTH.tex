@@ -1,0 +1,63 @@
+\subsection{一般 $q_+$ の $\ell$ と位相を合わせた長さ八、および階数低下の判別式}
+\label{subsec:first-i-qplus-structural269-joint-length}
+$k^2+2k-1=0$ を満たす標数零の代数閉体 $F$ 上で、許容基底 $(n,s,r,k)$ を固定する。
+一般 $q_+$ の既証の開部分 $h=1$, $EHM\ne0$ で、元・実反転を合わせた三十必要式の
+正規化位相と $\ell$ のファイバーを $Z$ とする。$\rho_a$ は $\ell=a$ における
+三十行九列の位相係数行列の階数である。
+\begin{proposition}
+$Z$ は有限で、$\operatorname{length} Z\le8$ である。
+より詳しく、$Z_a$ を $\ell=a$ に支持を持つ局所成分の和とすると、
+\[
+ \sum_{a\in\ell(|Z|)}
+ \max\{\operatorname{length} Z_a,9-\rho_a\}\le8.
+\]
+第\ref{subsec:firstI-general-qplus-parent-monic-ell-eight}節のモニック八次式を
+$\mathcal L$ とすると、$\Delta=\operatorname{Res}_{\ell}(\mathcal L,\partial_{\ell}\mathcal L)$
+は三座標基底上の非零な正則関数である。$\Delta\ne0$ 上では、存続する各 $\ell$ で
+$\rho_a=8$ であり、$Z_a$ は被約な一点である。
+$\Delta=0$ 上でも、$\rho_a\le 7$ となる存続値は固定基底当たり高々四つ、
+$\rho_a\le 6$ となる存続値は高々二つである。
+\end{proposition}
+\begin{proof}
+有限性は既証のモニック八次式と有限位相射から従う。$a\in\ell(|Z|)$ と置き、
+$A=F[\ell]_{(\ell-a)}$、$T=\mathcal O(Z)\otimes_{F[\ell]}A$ とする。
+有限長 $A$ 加群 $T$ の剰余 $T/(\ell-a)T$ は位相のみのファイバーの座標環である。
+前節までの位相階数定理によって、その空間は
+$1,X,b,Y,X^2,Xb,b^2,XY,bY$ の九列の値が張る。
+元の十五行の行列に使った九列は $(x_0,X,Y,b)$ の二次単項式から $Y^2$ を除いたものだった。
+$x_0=h-\alpha X-\delta b$ はこの九次元の二次形式空間で可逆な基底変換を定める。
+実際、順変換も逆変換も $Y^2$ を生じない。$h=1$ で先の九列を得るので、
+中山の補題より元の九単項式の値による $A^9\to T$ は全射である。
+
+モニック八次式の構成に用いた二つの九行小行列を $B_i$、その行列式を $D_i$ とする。
+各行は元の必要式なので上の全射は $\operatorname{coker}B_i^{\mathsf t}$ を経由する。
+$D_i\ne0$ であれば離散付値環 $A$ 上の単因子分解から
+$\operatorname{length}_A T\le\operatorname{ord}_a D_i$ である。
+また $B_i(a)$ の階数は $\rho_a$ 以下である。実際、元十五式から
+正規化の元側十五式への移行は単元による行基本変形と上の可逆な列変換からなる。
+したがって少なくとも $9-\rho_a$ 個の単因子が剰余体上で零になり、
+$\operatorname{ord}_a D_i\ge9-\rho_a$ でもある。$D_i=0$ の場合は付値を $+\infty$ とする。
+
+$D_i=\ell^2J^2Q_i$、$\mathcal L=Uv_1^{-1}Q_1+Vv_2^{-1}Q_2$ であり、
+この親で $\ell,J,v_1,v_2$ は単元である。従って
+\[
+ \max\{\operatorname{length}_A T,9-\rho_a\}
+ \le\min_i\operatorname{ord}_a D_i
+ \le\operatorname{ord}_a\mathcal L .
+\]
+モニック八次式の全零点の付値の和は八であり、$\operatorname{length}_A T=\dim_F T$ なので
+所望の大域上界を得る。$a$ が単根なら $\rho_a\ge 8$ で、位相の単項式ベクトルが
+非零の核ベクトルを与えるので $\rho_a=8$ である。局所長も一だから、位相および
+$\ell$ 方向を合わせて被約な一点である。
+
+判別式が零多項式でないことは、一つの分母の消えない還元で確認できる。
+$65537$ を法とし、$k=4079$、$(n,s,r)=(7,11,13)$ で、元十五行から
+両方の行列式とモニック結合を作り直すと
+\[
+ \mathcal L(t)=t^8+53655t^7+9870t^6+10525t^5+60008t^4
+                +61584t^3+54884t^2+23912t+37885 .
+\]
+導関数との終結式は $49065\pmod{65537}$ である。この還元は $k$ の最小多項式を保ち、
+元の有理係数と使用した基底単元の分母はすべて可逆である。
+\end{proof}
+固定器は \path{code/verify_first_I_qplus_structural269_joint_length.py} である。

@@ -1,0 +1,103 @@
+\section{残る親一点の全閉AS排除と三位置への縮小}
+\label{sec:first-I-minus-i-Bpoint-exclusion}
+
+\begin{theorem}[親一点は他方のnil対合の零を強制する]
+\label{thm:first-I-diagonal-minus-i-Bpoint-all-closed-AS-exclusion}
+$n\ne-1,0,1,3$、$t(t^2-4)\ne0$ とする。
+元の中山符号 $i$、主Pfaffian可逆の全対象ASにおいて、
+\[
+ v=(0,t-2,0,1),\qquad e=(0,1,0,0),\qquad ve=-i\,ev
+\]
+となる親一点は存在しない。
+従って前節の反対親比率 $\kappa=-i$ の全射影四位置atlasは、
+対象ASについては明示した有限\'{e}tale三位置族だけに縮小する。
+この三位置上のAS認識と、他の比率、$n=0,1$ は別の残余である。
+\end{theorem}
+
+\begin{proof}
+以下では $D=t^2-4$ と書く。
+実際の元親行列 $M$ の行 $0,1,2,6,7,9$、
+列 $5,1,11,8,3,0$ の六小行列式は
+\[
+ -\frac{(t-2)^7(t+2)^8}{16t}
+\]
+であり、対象域の全閉値で単元である。
+元親核の六位相基底 $B$ は多項式で、自由六行に単位行列を持ち、
+元 $M B=0$ を全七十二係数で厳密に照合する。
+従って全閉値で $\ker M=\operatorname{im}B$ となり、
+この六位相は元親候補を失わない。
+
+六位相を $\phi_0,\ldots,\phi_5$ とする。
+元Schur Pfaffianの添字 $1,13$ の二本は、それぞれ正確に $P\ell_1,P\ell_{13}$ であり、
+\[
+\begin{split}
+\ell_1={}&-\frac{(t-2)^2(t+2)(2t+3)}{16}\phi_0
+ +\frac{(t-2)(t+2)^2(2t-5)}{16}\phi_1-\frac D4\phi_4,\\
+\ell_{13}={}&-\frac{(t-2)^2(t+2)^3(2t-3)}{16}\phi_0
+ +\frac{(t-2)^3(t+2)^2(2t+5)}{16}\phi_1+\frac{D^2}4\phi_4.
+\end{split}
+\]
+元Pfaffianからの全係数再乗算でこの因数分解を確認した。
+$P$ 可逆より両 $\ell$ は零となる。
+その全閉核は、多項式四位相 $y_0,\ldots,y_3$ により
+\[
+ \phi_0=(t^2-5)y_0,\quad\phi_1=(t^2-3)y_0,
+ \quad\phi_2=y_1,\quad\phi_3=y_2,
+ \quad\phi_4=-\tfrac t2 y_0,\quad\phi_5=y_3
+\]
+で与えられる。
+$t^2-3$ と $t^2-5$ を逆にしていない。
+実際、$y_0=(\phi_1-\phi_0)/2$ を含む左逆 $J$ と上の行列 $T$ は $JT=I_4$ を満たし、
+\[
+ (I_6-TJ)\phi=U\begin{pmatrix}\ell_1\\\ell_{13}\end{pmatrix}
+\]
+を満たす正の係数行列 $U$ を作れる。
+$U$ の非零行は、行 $0,1$ が $(-2/D,-2/D^2)$、行 $4$ が $(-2/D,2/D^2)$ である。
+左逆の全十六係数と射影恒等式の全三十六係数を厳密に照合した。
+従って追加のパラメータ極なく全閉核を覆う。
+
+この四位相で実際の主Pfaffianは
+\[
+ P=-\tfrac12y_0y_2^2-2D^3y_0^3
+\]
+となるので、$P$ 可逆なら $y_0\ne0$ である。
+元二次必要式の添字 $1$ の偶成分は $2D y_0y_2$ であり、$y_2=0$ を強制する。
+元添字 $6$ の偶・奇成分を $y_2=0$ へ戻すと、それぞれ
+\[
+ \frac{2D}{5}y_0(2nt y_0+t y_3+y_1),\qquad
+ -\frac25y_0(2nD y_0-Dy_3-t y_1)
+\]
+になる。
+これは元式と実反射から正当に取り出した二成分であり、
+全係数で元の式と照合している。
+$y_1,y_3$ の係数行列の行列式は $4$ なので、
+唯一の射影位相候補は
+\[
+ [y_0:y_1:y_2:y_3]=[1:ntD:0:-n(t^2-2)]
+\]
+となる。
+
+この位相を実際の元 $F,C$ へ戻し、他方の冪零元
+\[
+ v_-=(0,t-2,0,-1)
+\]
+の平方が全十二成分で零、その対合 $B_{v_-}(x,z)=w(v_-,x,v_-,z)$ が
+全十六成分で零であることを新しく確認した。
+これらは $\mathbb Q(i)(n,t)$ 上の元係数の恒等式である。
+一方、既証明の全対角元主Pfaffian可逆対象ASに対するnil対合非零定理
+（\path{research/proofs/FIRST_I_DIAGONAL_ALL_CLOSED_NORMAL_NIL_AS_EXCLUSION.tex}）は、
+両nilで $B_v$ が階数二であることを全閉値で与える。
+従ってこの候補は対象ASではなく、親一点は全閉排除される。
+前節の四位置被覆と合わせて三位置への縮小が従う。
+\end{proof}
+
+\paragraph{検証と残余}
+\path{code/verify_first_I_diagonal_minus_i_Bpoint_all_closed_AS_exclusion.py}
+は元六小行列式、全閉六核、二Pf因数、正の四核射影、元二次式三本、
+候補の実両nil対合を新生成する。
+\path{certificates/first_I_diagonal_minus_i_Bpoint_all_closed_original_target_AS_exclusion.json.gz}
+へ固定する。
+有限点や低次数Hilbert一致をAS判定に用いず、
+元全閉nil対合非零定理へ矛盾させている。
+残る三親位置の元Q/PfとAS認識、他比率、$n=0,1$、元全候補網羅、
+構成族外の主Pfaffian零、対角面外、他形式と全AS4は未完である。

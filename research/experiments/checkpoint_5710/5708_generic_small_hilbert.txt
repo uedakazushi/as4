@@ -1,0 +1,16 @@
+EXACT_FUNCTION_FIELD_PIVOT quadratic 5 terms 54527 seconds 1.5588594669970917
+EXACT_FUNCTION_FIELD_PIVOT quadratic 6 terms 20701 seconds 2.33523833900108
+SIX_QUADRATIC_RELATIONS_RREF_COMPLETE 2.4599862249961006
+EXACT_FUNCTION_FIELD_PIVOT cubic 5 terms 182969 seconds 2.856917748002161
+EXACT_FUNCTION_FIELD_PIVOT cubic 10 terms 469309 seconds 4.1432865649985615
+EXACT_FUNCTION_FIELD_PIVOT cubic 15 terms 448501 seconds 7.60722695000004
+EXACT_FUNCTION_FIELD_PIVOT cubic 20 terms 457040 seconds 10.695307317997504
+EXACT_FUNCTION_FIELD_PIVOT cubic 25 terms 992716 seconds 15.47562190300232
+Traceback (most recent call last):
+  File "/workspace/as4/work/5708_generic_small_hilbert.py", line 47, in <module>
+    AM=nmod_mat([[sample(v)for v in row]for row in src3],prime);RR,r3=AM.rref();assert r3==44;piv3=[next(j for j in range(64)if RR[i,j])for i in range(44)];R3,piv3=echelon(src3,64,piv3,'cubic');free3=[j for j in range(64)if j not in piv3];nf=[{}for _ in range(64)]
+                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/5708_generic_small_hilbert.py", line 35, in echelon
+    terms=sum(complexity(v)for row in rows for v in row.values());print('EXACT_FUNCTION_FIELD_PIVOT',stage,rank,'terms',terms,'seconds',time.monotonic()-st,flush=True);save(stage,rows,piv);assert terms<500000,('COEFFICIENT_GROWTH_LIMIT',stage,rank,terms)
+                                                                                                                                                                                                    ^^^^^^^^^^^^
+AssertionError: ('COEFFICIENT_GROWTH_LIMIT', 'cubic', 25, 992716)

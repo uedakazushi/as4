@@ -1,0 +1,46 @@
+{
+  "status": "PASS_K_DEFORMATION_Z2_ALL_CLOSED_KOSZUL_AS_AND_COMPLETE_TWO_PUNCTURED_LINE_CLASSIFICATION",
+  "generic_norms": 189,
+  "generic_rank_checks": 150,
+  "localization_degree": 40,
+  "localization_factors": 10,
+  "reciprocal_residual_irreducible_degree": 10,
+  "closed_local_unit": {
+    "prime": 193,
+    "u": 186,
+    "residual_degree": 10,
+    "all_four_embeddings": [
+      [
+        81,
+        40
+      ],
+      [
+        81,
+        153
+      ],
+      [
+        112,
+        41
+      ],
+      [
+        112,
+        152
+      ]
+    ],
+    "all189_complete_norms_positive": true,
+    "all150_intrinsic_generic_rank_bounds_matched": true
+  },
+  "all_closed_AS_on_h_unit_u_not_plus_minus_one": true,
+  "complete_isomorphism": "u prime equals u or 1/u",
+  "complete_classes": "u+1/u in A1 minus {-2,2}",
+  "automorphisms": "Gm",
+  "full_AS4_complete": false,
+  "seconds": 7.286488224002824,
+  "scope": "Allclosed allowed K-deformation Z=2 members KoszulAS; exact flat-limit finite filtration, degree40 localization/reflection, sole degree10 residual full4-embedding positive unit proof; complete two-punctured-line classes and AutGm. Not fullAS4.",
+  "input_sha256": "a8198c294f424b181a202c202713bfbe3a680464cc5c29793eff484bde9ee647",
+  "pinned_files": 300,
+  "limitations": [
+    "Only the K-deformation Z=2 subfamily; full firstI t nonzero exhaustion and other Z allclosed sufficiency remain open.",
+    "Independent audit, novelty and formalization remain pending."
+  ]
+}

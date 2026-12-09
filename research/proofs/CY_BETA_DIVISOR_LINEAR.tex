@@ -1,0 +1,167 @@
+\clearpage
+\section{三交換子Ore族の一次特異因子：全係数軌道}\label{sec:cy-beta-divisor-linear}
+補題\ref{lem:cy-beta-divisor-reduction}の一次因子の場合を完結する。
+非零一次式$g=a^{\mathsf T}X$と行列$B$に対し
+\[
+ Q_{B,g}=4gBX-\bigl(a^{\mathsf T}BX+\operatorname{tr}(B)g\bigr)X
+\]
+と置く。$B$へのスカラー行列の加算は$Q_{B,g}$を変えない。
+$B$または$g$の非零倍率は$Q$の非零倍率を与えるだけなので、代数同型類は変えない。
+
+\begin{lemma}\label{lem:cy-beta-linear-cyclic}
+$\deg\gcd(X\times Q_{B,g})=1$であることと、$B$の最小多項式が三次であることは同値である。
+三成分の独立性を別途課せば、この一次因子範囲の全同型問題は
+組$(B,[g])$を、共役、$B\mapsto cB+dI_3$（$c\ne0$）、$g$の非零倍率で割る問題に一致する。
+\end{lemma}
+\begin{proof}
+$X\times Q_{B,g}=4g(X\times BX)$である。
+$X\times BX$の射影零点は$B$の固有ベクトルの集合であり、各固有空間の射影化の有限和である。
+従って共通非定数因子がないことと、全固有空間の次元が1であることは同値である。
+三次正方行列では、これは各固有値のJordanブロックが一つだけ、
+すなわち最小多項式が三次であることに等しい。
+一次最大公約数$g$は内在的で、その除去後の外積から$B$はスカラー加算まで復元できる。
+導分の共通倍率と変数変換を合わせると、表示した同値関係が必要十分となる。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-beta-divisor-linear}
+一次特異因子を持つ三交換子beta Ore代数の全同型類は、次の一覧で与えられる。
+異なる行列のJordan型の間に同型はない。
+\begin{enumerate}
+\item 三相異固有値の場合、
+\[
+ B=\operatorname{diag}(0,1,\lambda),\quad \lambda\ne0,1,\qquad
+ g=\sum_{i\in S}x_i,\quad\varnothing\ne S\subset\{1,2,3\}.
+\]
+$|S|\ge2$なら全て許容される。$|S|=1$では、さらに次の値を除く。
+\[
+\begin{array}{c|c}
+S&\lambda\text{ の除外値}\\\hline
+\{1\}&-1,3,1/3\\
+\{2\}&-2,2,2/3\\
+\{3\}&-1/2,3/2,1/2
+\end{array}
+\]
+$b=(0,1,\lambda)$と置く。全同型は、$\sigma\in S_3$による六つの変換
+\[
+ (\lambda,S)\longmapsto
+ \left(\frac{b_{\sigma(3)}-b_{\sigma(1)}}{b_{\sigma(2)}-b_{\sigma(1)}},\ \sigma^{-1}S\right)
+\]
+だけである。
+\item $B=J_2(0)\oplus(1)$の場合、$g=x,x+z,y,y+z,z$の五型があり、
+全て許容され、互いに非同型である。
+\item $B=J_3(0)$の場合、$g=x,y$の二型があり、互いに非同型である。
+ここで$J_n(0)$の上隣接成分を1とする。
+\end{enumerate}
+全ての許容データはCY AS正則代数を与える。
+\end{theorem}
+\begin{proof}
+三次最小多項式を持つ行列のJordan型は、表示した三種類だけである。
+相異固有値の場合、対角中心化群は$g$の各非零係数を独立に1へ規格化できる。
+固有値を二つ選び、平行移動と倍率で0、1へ送れば表示したパラメータとなる。
+残る重複は固有値の順序の六つの選び方だけである。
+
+成分独立性を確認するため$D=a^{\mathsf T}BX+\operatorname{tr}(B)g$と置く。
+$D$が$g$の倍数でない場合、$w^{\mathsf T}Q=0$なら
+$4g\,w^{\mathsf T}BX=D\,w^{\mathsf T}X$から$g\mid w^{\mathsf T}X$となる。
+従って$w$は$a$の倍数であるが、非零の倍数なら
+$3a^{\mathsf T}BX=\operatorname{tr}(B)g$を強い、$D\notin kg$に反する。
+この場合は成分が独立である。
+$D=\mu g$の場合は、成分独立性が$\det(4B-\mu I_3)\ne0$と同値となる。
+相異固有値で$|S|\ge2$なら前者の場合である。
+$S=\{i\}$なら$\mu=b_i+\sum_jb_j$なので
+$\prod_j(4b_j-b_i-\sum_kb_k)\ne0$が条件であり、表の除外値を得る。
+
+$J_2(0)\oplus(1)$では、重複固有値と単純固有値を交換できないため、アフィン規格化の重複はない。
+中心化群は
+\[
+ \begin{pmatrix}r&t&0\\0&r&0\\0&0&v\end{pmatrix},\qquad rv\ne0
+\]
+であり、行ベクトル$(a_1,a_2,a_3)$の軌道は
+$(1,0,0),(1,0,1),(0,1,0),(0,1,1),(0,0,1)$の五つである。
+前段の独立性判定から全て許容される。
+$J_3(0)$の中心化群は可逆上三角Toeplitz行列であり、
+最初の非零成分の位置により$g=x,y,z$の三軌道となる。
+行列の非零倍率を許してもこの位置は変わらない。
+$g=z$では$Q=4zBX$が成分従属で除外され、$g=x,y$は許容される。
+最後に定理\ref{thm:cy-three-beta}を適用する。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-beta-linear-aut}
+前定理の各代数の全次数付き自己同型群は
+$\mathbb G_m\times(\mathbb G_a^3\rtimes H)$である。
+$H$を与える実際の三次行列は、次の条件を満たす全$M$から
+\[
+ BM=M(cB+dI_3),\qquad g(MX)=\rho g(X),\qquad
+ N=\frac{M^{\mathsf T}}{\rho c}
+\]
+として得られる。ここで$c\rho\ne0$である。
+具体的には次の通りであり、全特殊値を含む。
+\begin{enumerate}
+\item 相異固有値の場合、$P_\sigma e_j=e_{\sigma(j)}$と置く。
+$b_{\sigma(j)}=cb_j+d$を全$j$で満たし、$\sigma S=S$となる置換だけを取り、
+\[
+ M=P_\sigma\operatorname{diag}(d_1,d_2,d_3),\qquad
+ d_j=\rho\ (j\in S),\quad d_j\ne0\ (j\notin S)
+\]
+とする。これが全てである。
+抽象群では、$|S|=1$なら$H=\mathbb G_m^2$である。
+$|S|=2$なら通常$H=\mathbb G_m$であり、選んだ二固有値が三固有値の等差数列の両端である場合だけ
+$H=\mathbb G_m\times C_2$となる。
+$|S|=3$なら、三固有値が等差数列のとき$H=C_2$、
+$\lambda^2-\lambda+1=0$のとき$H=C_3$、それ以外は自明である。
+\item $J_2(0)\oplus(1)$では$c=1,d=0$であり、
+\[
+\begin{array}{c|c|c}
+g&M&\rho\\\hline
+x&\operatorname{diag}(r,r,v)&r\\
+x+z&rI_3&r\\
+y&\begin{pmatrix}r&t&0\\0&r&0\\0&0&v\end{pmatrix}&r\\[1mm]
+y+z&\begin{pmatrix}r&t&0\\0&r&0\\0&0&r\end{pmatrix}&r\\[1mm]
+z&\begin{pmatrix}r&t&0\\0&r&0\\0&0&v\end{pmatrix}&v
+\end{array}
+\]
+となる。$r,v\ne0$で、$H$は順に
+$\mathbb G_m,1,\mathbb G_a\times\mathbb G_m,\mathbb G_a,\mathbb G_a\times\mathbb G_m$である。
+\item $J_3(0)$では$d=0$であり、
+\[
+\begin{array}{c|c|c}
+g&M&\rho\\\hline
+x&\operatorname{diag}(r,cr,c^2r)&r\\
+y&\begin{pmatrix}r&0&v\\0&cr&0\\0&0&c^2r\end{pmatrix}&cr
+\end{array}
+\]
+となる。$rc\ne0$で、第一型の$H$は$\mathbb G_m$、第二型は
+$\mathbb G_a\rtimes\mathbb G_m$である。
+第二型の実際の$N$は対角成分$(c^{-2},c^{-1},1)$と任意の$(3,1)$成分を持ち、
+対角部分の加法部分への共役の重みは2である。
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+$B$のスカラー加算が$Q$を変えないことと発散の変換則から、表示した二条件は
+$Q(MX)=\rho c\,MQ(X)$と同値である。
+正確には必要性は最大公約数とその除去後の外積の一意性から従い、十分性は直接代入で従う。
+従って前節の一意的な規格化により$N=M^{\mathsf T}/(\rho c)$を得る。
+相異固有値では固有直線の置換により$M$は単項行列に限られ、
+$g$の条件は表示した係数条件と一致する。
+固有値三点集合の有限アフィン対称群は、その重心を固定するので有限巡回群である。
+非自明な場合は、等差数列の反転$C_2$か、重心を中心とする三巡回$C_3$だけである。
+前者のパラメータは$\lambda\in\{-1,2,1/2\}$、後者は$\lambda^2-\lambda+1=0$である。
+$C_2$の固定する中央固有値だけを$S$に選ぶ場合は、前定理の成分従属条件で除外される。
+従って許容な非自明対称群の補集合上の置換作用は自明であり、
+持ち上げ$P_\sigma^{\mathsf T}/c$も同じ有限位数を持つため、記載した直積群を得る。
+
+第二型は前定理の中心化行列に$g$の条件を代入すれば表を得る。
+第三型で$BM=cMB$を解くと
+\[
+ M=\begin{pmatrix}r&t&v\\0&cr&ct\\0&0&c^2r\end{pmatrix}
+\]
+となり、$g=x$では$t=v=0$、$g=y$では$t=0$を得る。
+各表を規格化した行列の積から表示した抽象群が従う。
+\end{proof}
+
+\paragraph{範囲と検証}
+前節と合わせ、特異集合が曲線を含むbeta Ore族は全て分類された。
+検証器は三つのJordan型、各許容一次式、相異固有値の全六比較と除外値、
+全自己同型行列の共変式を厳密に確認する。
+零次元で非被約な長さ7の特異スキームの全軌道は依然として未完了であり、
+本節の独立監査と新規性確認も未了である。

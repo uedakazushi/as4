@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,U projectively equivalent to <a²,ac,bc,cd,d²>.",
+  "classification": "All and only the four-parameter Ore family A(p,q,r,s) with pq-rs!=0; complete ordinary isomorphism normal forms O2(P,Q),O1(h),O0.",
+  "normal_forms": {
+    "O2": "(p,q,r,s)=(P,Q,1,1),PQ!=1;O2(P,Q) isomorphic to O2(Pprime,Qprime) iff unordered pairs equal.",
+    "O1": "(1,h,1,0),h!=0;isomorphic iff parameters equal.",
+    "O0": "(1,1,0,0),one class.",
+    "cross_family": "No isomorphism between the three types, or between Nakayama iI and -iI."
+  },
+  "graded_automorphisms": {
+    "O2_unequal_and_O1": "Ga^2 x Gm^2",
+    "O2_equal": "(Ga^2 semidirect C2) x Gm^2",
+    "O0": "(Ga^2 semidirect S3) x Gm^2"
+  },
+  "full_kernel_dimension": 10,
+  "pfaffian_count": 114,
+  "polynomial_identity_slots": 47,
+  "nonzero_polynomial_identity_count": 36,
+  "regularity": "Explicit genuine Ore extension of a quantum polynomial algebra, with all sigma-derivation identities verified.",
+  "coverage": "xi2 or xi9 nonzero excluded by actual squares;xi2=xi9=0,xi6!=0 gives exactly the Ore family;remaining closed locus excluded by a common vc/cv relation cycle.",
+  "limitations": [
+    "Other N3 square models, square-free flags and the remaining global strata are incomplete.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

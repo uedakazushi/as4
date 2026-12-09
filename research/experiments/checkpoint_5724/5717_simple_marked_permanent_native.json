@@ -1,0 +1,68 @@
+{
+  "status": "PASS_SIMPLE_MARKED_DOUBLE_COMPONENT_AND_ALL_CLOSED_LIMITS_NON_AS_BY_A4_AT_LEAST37",
+  "conic_diagonalization_and_four_generic_point_cover": {
+    "original_two_conics_verified_up_to_base_units": true,
+    "simultaneous_diagonalization_exact": true,
+    "three_distinct_generic_pencil_values": true,
+    "independent_square_classes": [
+      "r*(t\u00b2-4)",
+      "t\u00b2-4"
+    ],
+    "all_four_geometric_generic_constructed_points_covered": true,
+    "four_point_cover": "r=h\u00b2,t=q+q^-1; signs h and q inversion"
+  },
+  "fresh_original12top_and_6relations_verified": true,
+  "all15_original_border_Phi_zero_and_generic_P_nonzero": true,
+  "all256_original_cyclic_coefficients": true,
+  "Laurent_weight_change": {
+    "exact_Laurent_generator_change_weights": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "row_rescaling_units_verified": true,
+    "h_cube_descent_to_k_verified_every_coefficient": true
+  },
+  "exact_truncated_noncommutative_basis": {
+    "all11_generator_derivation_identities_recomputed": true,
+    "first6_triangular_source_ideal_equivalence": true,
+    "six_quadratic_two_cubic_three_quartic_generators": true,
+    "all16_ambiguities_degree_at_most4_recomputed_zero": true,
+    "truncated_only_not_full_Groebner_basis": true,
+    "normal_word_counts_through_degree4": [
+      1,
+      4,
+      10,
+      20,
+      37
+    ],
+    "leading_words_original_generators": [
+      "cd",
+      "cc",
+      "ca",
+      "cb",
+      "bd",
+      "ba",
+      "ddc",
+      "ddb",
+      "dddd",
+      "ddda",
+      "ddac"
+    ],
+    "finite_field_zeros_used_as_proof": false
+  },
+  "generic_A4_dimension": 37,
+  "generic_original_degree4_relation_rank": 219,
+  "all220_by220_original_relation_minors_vanish_identically_on_image_closure": true,
+  "closed_Punit_points_have_six_independent_original_relations": true,
+  "all_closed_image_closure_A4_dimension_at_least": 37,
+  "all_closed_component_AS_absence": true,
+  "includes_projective_limits_and_generic_GB_denominator_zeros": true,
+  "closed_generic_pivot_units_assumed": false,
+  "both_Nakayama_signs": true,
+  "scope": "Closure in original firstI coefficient space x projective top space of the rational simple-marker family r=h\u00b2,t=q+q^-1; all four geometric generic constructed candidates and all Punit closed limits are nonAS. No exhaustion of all original double-root candidates.",
+  "all_original_double_root_candidates_exhausted": false,
+  "full_AS4_complete": false,
+  "seconds": 21.759916565999447
+}

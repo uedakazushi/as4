@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Finite one-point base scheme of scalar Nakayama +/-i,c1 target.",
+  "finite_checks": [
+    "Universal gradient-rank-one restriction rank3",
+    "CI Hilbert filtration dimensions1,4,7,8",
+    "Universal socle-layer product ranks and all intersection inequalities"
+  ],
+  "written_structural_proofs": [
+    "Five independent quadrics with finite nonempty base have length<=5 via dehomogenized CI Frobenius pairing.",
+    "Gradient rank>=2; curvilinear lengths3,4,5 force a plane restriction of dimension<=3."
+  ],
+  "conclusion": "Only the reduced point and length-two curvilinear point remain.",
+  "limitations": [
+    "Finite checks support but do not replace the manuscript commutative-algebra proof.",
+    "These two residual strata, independent audit and global classification remain incomplete."
+  ]
+}

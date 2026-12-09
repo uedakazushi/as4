@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Explicit full one-parameter matching family F_A,including the exceptional D specialization;not yet all four-weight supports.",
+  "parameters": "A!=0; A^2!=i/2; K=-i*A-1/A",
+  "relations": "ab=A ca+K bd;ac=A ba-K cd;db=iA ba-A cd;dc=-iA ca-A bd;da=-ad;cb=-bc",
+  "PBW_critical_words": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      2
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ],
+  "symmetric_projection_determinant": "-8*I*(A*(1 - I) - 1)*(A*(1 - I) + 1)",
+  "isomorphisms": "A prime squared is A^2 or i-A^2,with both parameters nonzero;the A^2=i specialization is D.",
+  "nonredundant_parameter": "x=A^2(i-A^2) in k minus {-1/4};x=0 is D.",
+  "automorphisms": "D(lambda,mu){1,F,G,GF} if A^2!=i;G: a->d,d->a/l,b->b,c->-c;l=i/A^2-1. At A^2=i only D(lambda,mu){1,F}.",
+  "permitted_permutations": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      2,
+      1,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      3,
+      1
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "ratio_actions": [
+    "(-A**2 + I)/A**2",
+    "(-A**2 + I)/A**2",
+    "-A**2/(A**2 - I)",
+    "-A**2/(A**2 - I)",
+    "-A**2/(A**2 - I)",
+    "-A**2/(A**2 - I)",
+    "(-A**2 + I)/A**2",
+    "(-A**2 + I)/A**2"
+  ],
+  "limitations": [
+    "AS regularity follows from PBW plus the nondegenerate scalar cyclic top in the written proof.",
+    "Exhaustiveness of the other four-weight supports and all larger supports,other base geometries,independent audit and global classification remain open."
+  ]
+}

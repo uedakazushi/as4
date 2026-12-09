@@ -1,0 +1,77 @@
+\clearpage
+\section{一点二重軸ネットの横断旗 $\langle ab,ac\rangle$}
+\begin{theorem}\label{thm:scalar-quarter-one-point-double-axis-net-transverse-bc-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持、
+平面制限 $D_0=\langle c^2,d^2,bc\rangle$ の場合、
+$U\cap aV=\langle ab,ac\rangle$ の全持ち上げは目標の AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+全グラフの三式を $c^2+ta^2+uad,d^2+va^2+wad,bc+xa^2+yad$ と書く。
+$d\mapsto d-wa/2$ により係数を
+$(t-uw/2,u,v-w^2/4,x-yw/2,y)$ に変更すれば、五係数の形
+\[
+ B(t,u,v,x,y)=\langle ab,ac,c^2+ta^2+uad,d^2+va^2,bc+xa^2+yad\rangle
+                                                               \tag{Q1DB-1}
+\]
+になる。$b\mapsto b+Xc$ により $(x,y)\mapsto(x-Xt,y-Xu)$ であり、
+対角作用は
+\[
+ (t,u,v,x,y)\mapsto
+ (A^2t/C^2,ADu/C^2,A^2v/D^2,A^2x/(BC),ADy/(BC)).             \tag{Q1DB-2}
+\]
+平面外では $a=1,b=c=0$ なので基点方程式は
+\[
+ t+ud=0,\qquad d^2+v=0,\qquad x+yd=0.                     \tag{Q1DB-3}
+\]
+
+$u\ne0$ では $X=y/u$ で $y$ を消す。$t\ne0$ なら $u=t=1$ とし、
+残る $x$ が非零か零かに応じて $x=1$ または $x=0$ とする。
+後者では (Q1DB-3) より $v\ne-1$ である。
+$t=0$ なら $(v,x)\ne(0,0)$ なので非零成分を独立な重みで一にできる。
+$u=0,t\ne0$ では $X=x/t$ で $x$ を消し、$t=1,v=0,1,y=0,1$ とする。
+$u=t=0,y\ne0,x\ne0$ では $x=y=1$ とし $v$ を残す。
+このとき一点支持は $v\ne-1$ と同値である。
+$u=t=0,y\ne0,x=0$ では $v\ne0$ なので $v=y=1$ とする。
+$u=t=y=0$ では $x\ne0$ なので $x=1,v=0,1$ とする。
+全ての同時正規化の重みは独立であり、次の十三模型が全係数を覆う。
+\[
+\begin{array}{c|rrrrr}
+ &t&u&v&x&y\\\hline
+ A_k&1&1&k&1&0\\
+ B_k&1&1&k&0&0\\
+ C&0&1&1&0&0\\
+ D&0&1&0&1&0\\
+ E&0&1&1&1&0\\
+ F_{\epsilon\delta}&1&0&\epsilon&0&\delta\\
+ G_k&0&0&k&1&1\\
+ H&0&0&1&0&1\\
+ I_\epsilon&0&0&\epsilon&1&0
+\end{array}                                                       \tag{Q1DB-4}
+\]
+$\epsilon,\delta\in\{0,1\}$、$A$ の $k$ は任意、$B,G$ では $k\ne-1$ である。
+完全核の次元と小行列式は次の通りである。
+\[
+\begin{array}{c|r|r|l}
+ &n&\det N_0&\det M_0\\\hline
+ A_k&2&1&64+64\mathrm i\\
+ B_k\ (k\ne0)&5&1&\mathrm i k^3/2\\
+ B_0,C&5&1&1/2\\
+ D,E&2&1&64-64\mathrm i\\
+ F_{00}&5&1&-2\\
+ F_{10}&5&1&-2\mathrm i\\
+ F_{01},F_{11}&2&1&-64-64\mathrm i\\
+ G_k\ (k\ne0)&5&1&-4\mathrm ik^3\\
+ G_0,H&5&1&-8\\
+ I_0&5&2&-16\\
+ I_1&5&2&-8\mathrm i
+\end{array}                                                       \tag{Q1DB-5}
+\]
+$B_0,G_0$ は一般式の小行列式が零になるため別の完全核を保存した。
+全十五完全核で、対称ブロックの Pfaffian 根基から得る六成分は $H\equiv0$ である。
+必要条件 $H\ne0$ に矛盾するため、各模型の全テンソルが排除される。
+\end{proof}
+検証器は十五完全核と独立性小行列式、全グラフ変換、係数作用と重み、基点方程式を再計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_double\_axis\_net\_}
+\newline\texttt{transverse\_bc\_excluded.py}
+\par
+このネットの他の三平方なし旗、他の一点平面ネット、独立監査と全体分類は未完了である。

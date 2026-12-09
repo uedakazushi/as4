@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "scope": "Entire D1 projection type U0minus+<c\u00b2+t*d\u00b2+a\u00b2>, t!=0,+/-1, no natural symmetry hypothesis.",
+  "conclusion": "Every rank-six candidate has v1!=0,v5=v8=v11=0 and t\u00b2+6t+1=0. Normalize v1=1. Only the two conjugate exceptional fibers remain; this certificate alone does not exclude those fibers.",
+  "full_uniform_kernel_dimension": 12,
+  "compact_free_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    13,
+    15
+  ],
+  "compact_basis_minor": "16384/t\u00b3",
+  "known_parameter_units": "u,u+1,u+2, with u=t-1; D1 domain t!=0,+/-1",
+  "product_labels": [
+    [
+      11,
+      1,
+      1
+    ],
+    [
+      11,
+      4,
+      0
+    ],
+    [
+      11,
+      10,
+      1
+    ]
+  ],
+  "annihilator_in_u": "u\u00b2+8u+8",
+  "original_QQ_annihilator_source_count": 8868,
+  "witness": "research_inputs/scalar_quarter_rankone_traceful_squared_exception_witness.json",
+  "witness_sha256": "380da925cf38334e63a2438cabfd0539732751814d89669c7a67036af8833a2c",
+  "prior_open_certificate": "certificates/scalar_quarter_rankone_traceful_squared_open_reduction_certificate.json",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Exceptional fibers and whole AS classification remain to be excluded/classified independently.",
+    "Otherpencils/rankdrops/onepoint/fatdouble/empty/globalclassification/auditsremainopen."
+  ]
+}

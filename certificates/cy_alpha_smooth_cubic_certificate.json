@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "scope": "Smooth leading cubic only; proof_written, independent audit pending.",
+  "universal_Taylor_identity": true,
+  "unique_gradient_translation": true,
+  "residual_weights": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+  ],
+  "full_generator_lift_checked": true,
+  "finite_comparison_bound": 6048,
+  "rank_examples": [
+    {
+      "k": 0,
+      "gamma": 0,
+      "gradient_pivot_rows": [
+        0,
+        3,
+        5
+      ],
+      "degree_four_rank": 57,
+      "admissible": false
+    },
+    {
+      "k": 0,
+      "gamma": 1,
+      "gradient_pivot_rows": [
+        0,
+        3,
+        5
+      ],
+      "degree_four_rank": 66,
+      "admissible": true
+    },
+    {
+      "k": 3,
+      "gamma": 0,
+      "gradient_pivot_rows": [
+        0,
+        1,
+        2
+      ],
+      "degree_four_rank": 66,
+      "admissible": true
+    },
+    {
+      "k": 3,
+      "gamma": 1,
+      "gradient_pivot_rows": [
+        0,
+        1,
+        2
+      ],
+      "degree_four_rank": 66,
+      "admissible": true
+    }
+  ],
+  "exact_flex_examples": [
+    {
+      "k": 0,
+      "gamma": 1,
+      "field": "QQ[zeta]/(zeta^2+zeta+1)",
+      "ordered_frame_bound": 3024,
+      "valid_frames": 1296,
+      "flex_configuration_maps": 216,
+      "cubic_maps": 54,
+      "maps_compatible_with_gamma": 9
+    },
+    {
+      "k": 3,
+      "gamma": 0,
+      "field": "QQ[zeta]/(zeta^2+zeta+1)",
+      "ordered_frame_bound": 3024,
+      "valid_frames": 1296,
+      "flex_configuration_maps": 216,
+      "cubic_maps": 18,
+      "maps_compatible_with_gamma": 18
+    }
+  ],
+  "source": "Artebani--Dolgachev arXiv:math/0611590v3, Section2; algebraically closed characteristic0."
+}

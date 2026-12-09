@@ -1,0 +1,24 @@
+\subsection{分数一次対応における相反親の跡の係数の可逆性}
+\label{subsec:first-i-diagonal-mobius-reciprocal-closed-trace-empty}
+$Aa=1$, $j=(k+1)/(k-1)$ とする。
+節\ref{subsec:first-i-unrestricted-reciprocal-ratio-finite} の
+$H(k,D)(r+1/r)=N(k,D)$ において、全ての元 AS で $H\ne0$ である。
+
+同節の共同照合行 $1,5$ の $t$ に関する係数行列式を使う。
+$k^2-2k+3=0$ なら二比率が $j=2-k$ も満たすため
+節\ref{subsec:first-i-diagonal-shifted-reciprocal-parents-empty} により除かれる。
+その因子を除いた同節の三次式を $P(r,k,D)$ とする。$P$ とその反転から
+同じ $H,N$ を取り出す。$H=0$ を仮定すれば $N=0$ である。
+$H$ から $(k,D)$ の既知単元因子を除いて $H_0$ とし、
+$\operatorname{Res}_D(H_0,N)$ を計算する。既知単元を除いた後の
+$k$ の既約因子は次数十と三十四の二つである。どちらの数体でも、
+$H_0,N$ の $D$ に関する最大公約式は一次となる。
+
+元 $Q_1$ と $Q_{10}$ の $Y$ に関する係数行列式を $U$ とする。
+$U$ は $t$ に一次である。$U$ と共同照合行 $1$ の $t$ の係数行列式を $V$ とする。
+上記の各数体において一意に得た $D$ を $P,V$ に代入する。
+$P$ を $r(r-1)(r+1)$ で飽和した後は二次であり、$V$ との最大公約式は
+どちらの体でも定数となる。従って $H=0$ を満たす元の相反親は存在しない。
+\path{code/verify_first_I_diagonal_mobius_reciprocal_closed_trace_empty.py} は
+同節と同一の元共同行、元物理式から $P,H,N,V$ を再建し、
+両数体上の正確な除算を検証する。

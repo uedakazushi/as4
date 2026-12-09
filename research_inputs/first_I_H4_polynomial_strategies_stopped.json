@@ -1,0 +1,72 @@
+{
+  "status": "STOPPED_H4_POLYNOMIAL_STRATEGIES_NOT_USED_IN_REVISION38_PROOF",
+  "direct_solve": {
+    "status": "NO_PROOF_TIMEOUT",
+    "method": "FLINT polynomial matrix solve177",
+    "outer_timeout_seconds": 300,
+    "input_sha256": "6e5f21197792595cd64b393067e0fbc033099b55f6018c592cf6d747f6b7277f",
+    "no_candidate_written": true
+  },
+  "primitive_ansatz": {
+    "status": "NO_GENERIC_POSITIVE_IDENTITY",
+    "error": "three primitive univariate bounds exhausted without proof",
+    "seconds": 24.534564546000183,
+    "attempts": [
+      {
+        "weight_degree": 4,
+        "D_degree": 2,
+        "rows": 7140,
+        "columns": 1578,
+        "nnz": 1619910,
+        "modular_rank": 1578,
+        "dependent_D_columns": 0
+      },
+      {
+        "weight_degree": 8,
+        "D_degree": 4,
+        "rows": 7560,
+        "columns": 2840,
+        "nnz": 2913150,
+        "modular_rank": 2840,
+        "dependent_D_columns": 0
+      },
+      {
+        "weight_degree": 11,
+        "D_degree": 7,
+        "rows": 8190,
+        "columns": 3788,
+        "nnz": 3893160,
+        "modular_rank": 3462,
+        "dependent_D_columns": 0
+      }
+    ]
+  },
+  "module_reductions": [
+    {
+      "order": "natural",
+      "operation_cap": 50000,
+      "status": "exhausted",
+      "seconds": 1.63387
+    },
+    {
+      "order": "interleaved",
+      "operation_cap": 50000,
+      "status": "exhausted",
+      "seconds": 2.75362
+    },
+    {
+      "order": "primitive_shifted",
+      "operation_cap": 50000,
+      "status": "exhausted",
+      "seconds": 1.16592
+    }
+  ],
+  "one_prime_evaluation": {
+    "prime": 1000000007,
+    "sample_count": 1024,
+    "all210_polynomial_rows_zero": true,
+    "common_denominator_degree": 446,
+    "seconds": 4.17114,
+    "proof_status": "discovery_only_no_QQ_reconstruction"
+  }
+}

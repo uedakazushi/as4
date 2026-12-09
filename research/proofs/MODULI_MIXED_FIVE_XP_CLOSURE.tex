@@ -1,0 +1,207 @@
+\subsection{混合階数五の $Q_{xp}$ 四表の通常像閉包}
+\begin{proposition}\label{prop:moduli-mixed-five-xp-closure}
+負恒等中山・零交換子で奇作用素の型が $(2,1)$ と別の単根であるとする。
+第六形式 $Q_{xp}+\beta y^2+\epsilon q^2$ の四表を合わせた
+AS 通常関係像の飽和閉包 $W_{xp}$ は既約十五次元である。
+一般点の自己同型群は $\mathbb G_m\times\mu_2\times\mathbb G_a$、
+有理同型商は有理曲線、$\GL_4$ 商スタック次元は $-1$ である。
+一般自己同型の単冪一径数群による右 twist の飽和像閉包は十六次元で、
+$W_{xp}$ を真に含む。従って $W_{xp}$ を含む全 AS 閉包の既約成分の次元は十六または十七である。
+\end{proposition}
+\begin{proof}
+分類稿の四表の全係数定理
+（\path{research/proofs/SCALAR_MINUS_ZERO_RANK_FIVE_MIXED_XP.tex}）
+により、$h=d=0$ とした次の六関係を使える。添字 $uv$ に対し $Q_{uv}=uv+vu$ と書く。
+\[
+\begin{gathered}
+ Q_{xq},\quad [x,y]-ex^2,\quad [x,q]-i Q_{yq},\quad
+ [x,p]+i Q_{xy},\quad eQ_{pq}+2[y,q],\\
+ [y,p]-(c+e)x^2-o(Q_{xp}+\beta y^2+\epsilon q^2).
+\end{gathered}
+\]
+ここで $i$ は非零の係数である。
+$z=io$ とすると $i(e-o)=1$, $e(i-\beta o)=2$, $eio\ne0$ は
+\[
+ z\ne0,-1,\qquad o=z/i,\quad e=(z+1)/i,\quad
+ \beta=\frac{i^2(z-1)}{z(z+1)}
+\]
+と同値である。$\epsilon,c$ を自由に取れば、$(i,z,\epsilon,c)$ の既約な係数源が得られる。
+この表示を元の四表と照合する。$y\mapsto sy$, $q\mapsto vq$（$sv\ne0$）は
+$(i,z,\beta,\epsilon,c)$ を $(si,z,s^2\beta,v^2\epsilon,c/s)$ へ移す。
+従って代数閉体上で非零の $\beta,\epsilon$ を独立に一にできる。
+元の四表の全係数定理から、この連続表示の全域で Koszul AS 正則性が従う。
+また行 $(xq,xy,qx,px,pq,py)$ の関係小行列式は $-2e\ne0$ なので、
+全域で関係六平面への正則射が定まる。
+
+$p\mapsto p+Dx$ は $c$ を $c+D(e+2o)$ に変える。
+$z\ne-1/3$ では $c=0$ にできる。$z=-1/3$ の任意の $c$ も源に残しておけば、
+その点は $i,\epsilon,c$ を固定して $z$ を動かす族の極限である。
+同様に $z=1$ が $\beta=0$ の全点を含み、$\epsilon=0$ も同じ源の中にある。
+よって $\beta\epsilon(3z+1)\ne0$ 上の飽和像の閉包が $W_{xp}$ に一致する。
+この開集合で $i=\epsilon=1$, $c=0$ と選べるので一般点は $z$ の一変数族となる。
+$z=io$ は正規化表の全同型で不変であり、正規化に用いた対角変換でも変わらない。
+従ってこの族は一般軌道を各一回通り、標数零で有理同型商の関数体は $k(z)$ である。
+分類稿の自己比較では $y$ の対角倍率は $x,p$ と同じ、$q$ の相対倍率は $\pm1$、
+単冪部分は $\mathbb G_a$ で、これらは可換である。
+従って飽和閉包の次元は $16-2+1=15$ となる。
+特に四表 $(\beta,\epsilon)=(1,1),(1,0),(0,1),(0,0)$ の各飽和像次元は順に
+$15,14,14,13$ である。実際 $\epsilon=0$ では $q$ の倍率が自由となり、
+$\beta=0$ では $z=1$ に固定される。
+$z=-1/3$ では、増える単冪次元一の分だけ軌道次元が下がり、
+$c$ が一変数自由になる。
+
+$(i,z,\epsilon,c)=(1,2,1,0)$ において、三次必要条件の行列は
+$\operatorname{rank}\mu=44$, $\operatorname{rank}\Theta=43$ を持つ。
+軌道微分の階数は十四、$z$ 微分を加えた階数は十五である。
+一般表示 $i=\epsilon=1,c=0$ の次数一空間で
+$N(y)=x$, $N(p)=-(i+\beta o)y/o$, $N(x)=N(q)=0$ とする。
+分類稿の自己同型式から $H_b=1+bN+b^2N^2/2$ は全ての $b$ で自己同型であり、
+$(1\otimes H_b^{-1})R(z)$ は Zhang の twist により全次数で AS 正則である。
+$z,b$ を動かした飽和像閉包は既約で、$b=0$ の稠密な通常像から $W_{xp}$ を含む。
+元の可換な二次元自己同型群は各 $H_b$ と可換なので twist 後も作用し、源の二変数と合わせて
+像の次元は $14+2=16$ 以下である。他方、この点において $b$ 微分を加えた飽和微分は
+十六次小行列式 $-917504/6561$ を持つ。よってこの既約閉包は十六次元で、
+$W_{xp}$ は全 AS 閉包の既約成分ではない。
+\path{code/verify_moduli_mixed_five_xp_closure.py} は
+基底変換、六次小行列式およびこの点の階数を有理数上で検算する。
+従ってこの点を通る全 AS 閉包の局所次元は $60-43=17$ 以下である。
+\end{proof}
+
+\begin{theorem}[二つの平方項を持つ量子空間上の Ore 成分]
+\label{thm:moduli-mixed-five-xp-carrier}
+$\ell,v,d\in k^\times$ とし、四生成元 $x,w,q,p_0$ に次の関係を課す。
+\[
+ wx=\ell xw,\quad qx=-xq,\quad qw=vwq,\quad
+ p_0x=\ell^{-1}xp_0,\quad p_0q=vqp_0,\quad
+ p_0w=dwp_0+x^2+q^2 .
+\]
+この族の飽和閉包 $Z_{xp}$ は全 AS 閉包および三次必要条件スキームの
+十七次元既約成分である。一般自己同型群は $\mathbb G_m^2\times\mu_2$、
+有理同型商次元は三、$\GL_4$ 商スタック次元は一である。
+$W_{xp}$ は $Z_{xp}$ に余次元二で含まれ、これを含む全 AS 成分は一意である。
+前命題の単冪 twist の十六次元閉包も $Z_{xp}$ に含まれる。
+\end{theorem}
+\begin{proof}
+平方項を $fx^2+hq^2$ とした表示も用いる。$fh\ne0$ のとき
+$x,q$ の独立な倍率で両係数を一とでき、$f,h$ が零の境界も六関係の
+六つの逆順語（順序 $x<w<q<p_0$）における単位小行列により同じ閉包に属する。
+三文字 $x,w,q$ の代数は量子三空間であり、$qwx$ の重なりは両順序で
+$-v\ell xwq$ となる。その上の Ore 拡大の自己同型は
+$\sigma(x,w,q)=(\ell^{-1}x,dw,vq)$、$\sigma$ 導分は
+$\delta(x)=\delta(q)=0$, $\delta(w)=fx^2+hq^2$ である。
+$\delta(wx-\ell xw)=[\delta(w),x]=0$、
+$\delta(qw-vwq)=v[q,\delta(w)]=0$、$\delta(qx+xq)=0$ であるから
+$p_0wx,p_0qw,p_0qx$ の三つの重なりも解消する。
+従って全係数で二次 PBW であり、次数一の Ore 拡大による AS 正則性の保存
+\cite[Theorem~3.3]{LWW2014}により次元四の Koszul AS 正則代数となる。
+$(\ell,v,d)=(2,3,5)$、$f=h=1$ における
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta,
+\operatorname{rank}O,\operatorname{rank}P,\operatorname{rank}(O\mid P))
+=(44,43,14,3,17)$ は有理数上の階数である。
+$\Theta$ と $(O\mid P)$ の小行列式はそれぞれ
+$-2631893102899200000000000$, $-91125/16$ である。
+滑らかな既約源の飽和微分階数が接次元に一致するので成分性を得る。
+
+対角変換 $(x,w,q,p_0)\mapsto(tx,sw,\pm tq,t^2p_0/s)$ は全点で自己同型である。
+軌道階数十四の開集合では、その連結トーラスが自己同型群の単位成分を尽くす。
+従って一般自己同型はこのトーラスを正規化し、その重複度二の重み空間
+$\langle x,q\rangle$ を保ち、二つの単重み直線 $kw,kp_0$ を保つか交換する。
+$[x^2,q]=[q^2,x]=0$ および $qx=-xq$ のもとで $x^2,q^2$ は独立であり、
+$\{a x+bq,cx+eq\}=2ac x^2+2be q^2$ である。
+従って $\langle x,q\rangle$ 上の変換も単項である。
+$w,p_0$ の交換は $wx=\ell xw$ の像から $\ell=\ell^{-1}$ または $\ell=v$ を要求し、
+$w$ を保って $x,q$ を交換するには $\ell=v^{-1}$ が必要である。
+一般点では全て排除され、最後の関係が対角倍率に対しちょうど上記の二条件を課す。
+商次元は従って $17-14=3$ および $17-16=1$ である。
+他の同次元の認定成分のうち、一般自己同型群次元が二なのは二つの Sklyanin--Ore 成分である。
+これらの一般第一点集合は滑らかな平面三次と孤立点の和である
+（補題\ref{lem:moduli-sklyanin-ore-point-separation}の証明）。
+本族では $x=q=0$ の商が $p_0 w=dwp_0$ の量子平面なので、
+第一点集合は直線全体を含む。両者の稠密可構成像は一致し得ない。
+他の次元の成分とは次元で異なる。
+
+\emph{Jordan 平面への特殊化。}
+前命題の稠密な通常表示 $i=\epsilon=1,c=0$ を取る。
+$g=-(z+1)$, $k=-2$, $B=2$, $P=g$, $G=-(z-1)/(z+1)$,
+$E=(z-1)(z+1)$, $h=-z$ を固定する。$s=\ell-1$ として、
+一般ファイバーにおいて基底と係数を
+\[
+ \begin{gathered}
+ a=1/\ell,\qquad v=-(1+sk/g),\qquad M=B/(\ell-a),\\
+ N=(P-Mg)/(1-a),\qquad d=1-G/M,\quad b=g(d-a)/s,\\
+ w=y+gx/s,\qquad p=p_0+My+Nx,\qquad f=E+N(dg+b)
+ \end{gathered}
+\]
+と置く。直接代入すると、六つの逆順語を消す関係は
+\[
+\begin{aligned}
+ yx&=\ell xy+g x^2, & qx&=-xq, & qy&=v yq-k xq,\\
+ px&=a xp+P x^2+Bxy, & pq&=v q p+Jxq+Kyq,\\
+ py&=dyp+b xp+E x^2+Fxy+Gy^2+hq^2 .
+\end{aligned}
+\]
+ここで $b,F,J,K$ は極を持たず、具体的には
+\[
+ \begin{gathered}b=-\frac{g(G\ell+G-B)}{B\ell},\quad
+ F=\frac{(P\ell-Bg)(G\ell+G-B)}B,\\
+ J=\frac{k\ell(-P\ell-P+Bg-Bk)}{g(\ell+1)},\quad
+ K=-\frac{Bk\ell(2g+sk)}{g^2(\ell+1)} .\end{gathered}
+\]
+$s=0$ において $a=d=1$, $v=-1$, $b=-2z$, $F=-2z$,
+$J=-4/g$, $K=4/g$ となり、前命題の $i=\epsilon=1,c=0$ における六関係の整列表示に一致する。
+全六列は逆順語で単位小行列を持つため $s=0$ でも Grassmann 多様体への射が定まる。
+従って稠密な通常像とその閉包 $W_{xp}$ は $Z_{xp}$ に含まれる。
+前命題の $z=2$ の点で接次元は十七である。そこを通る $Z_{xp}$ も十七次元であるから
+三次必要条件スキームの局所環は正則であり、この点を通る成分は一つである。
+前命題の単冪 twist 閉包もこの点を通る既約集合なので同じ成分に含まれる。
+\end{proof}
+
+\begin{theorem}[可換二平面上の平方二次形式を持つ Ore 成分]
+\label{thm:moduli-mixed-five-xp-positive-carrier}
+$\ell,v,d\in k^\times$, $m\in k$ とする。前定理の族で $qx=xq$ とし、
+最後の関係を $p_0w=dwp_0+x^2+m xq+q^2$ に変えた族の飽和閉包
+$Z_{xp}^{+}$ は全 AS 閉包および三次必要条件スキームの十八次元既約成分である。
+一般自己同型群は $\mathbb G_m^2$、有理同型商次元は四、
+$\GL_4$ 商スタック次元は二である。
+$W_{xp}$ を与える四表で $q$ の符号だけを変える自己同型による
+全 AS 通常 twist 像はこの成分に入る。
+\end{theorem}
+\begin{proof}
+$\delta(w)=x^2+m xq+q^2$ は可換な $x,q$ の両方と可換である。
+従って前定理と同じく三変数量子空間上の次数一の Ore 拡大となり、
+$qwx$ は両順序で $v\ell xwq$、残る三つの重なりは
+$[\delta(w),x]=[q,\delta(w)]=\delta(qx-xq)=0$ で消える。
+全係数で Koszul AS 正則である。
+$(\ell,v,d,m)=(2,3,5,7)$ において
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta,\operatorname{rank}O,
+\operatorname{rank}P,\operatorname{rank}(O\mid P))=(44,42,14,4,18)$
+であり、飽和微分と接次元が一致する。
+$(x,w,q,p_0)\mapsto(tx,sw,tq,t^2p_0/s)$ が連結な二次元トーラスを与えるので、
+一般自己同型は再びこのトーラスを正規化する。
+$kw$ と $kp_0$ の交換には $\langle x,q\rangle$ との交換係数の組
+$\{\ell,v^{-1}\}$ と $\{\ell^{-1},v\}$ の一致が必要で、一般点では等しくない。
+従って $kw$ は保たれ、$\ell\ne v^{-1}$ より $kx,kq$ も個別に保たれる。
+$m\ne0$ なら最後の関係で $x^2,xq,q^2$ の三倍率が等しく、
+全自己同型は上記トーラスに一致する。
+既認定の他の十八次元成分は量子多項式成分の一般自己同型群次元が四、
+$C_+,C_-,Q_2,Z_{22}$ の一般自己同型群次元が一なので、いずれも本成分と異なる。
+
+$H(x,w,q,p_0)=(x,w,-q,p_0)$ とする。前定理の $fx^2+hq^2$ を持つ族に
+$1\otimes H^{-1}$ を施すと $qx=xq$, $v'=-v$ となり、平方項は
+$fx^2-hq^2$ となる。従って $fh\ne0$ で $x,q$ を拡大縮小すれば
+$m=0$ の本族に入り、$fh=0$ も係数を動かすことでその閉包へ入る。
+前定理の退化の基底変換は $q$ と $\langle x,y,p\rangle$ を分けるので $H$ と可換である。
+特殊ファイバーで得るのはしたがって稠密な $i=\epsilon=1,c=0$ の表示の $H$ 右 twist である。
+四表の連続係数源で $H$ は全点に共通し、正規化に使った対角変換と剪断にも可換である。
+関係射に固定された線型同型 $1\otimes H^{-1}$ を合成すれば、
+例外の $c$ を含む全四表の $H$ 右 twist が $Z_{xp}^{+}$ に入る。
+
+さらに $z=2$ の $H$ 右 twist 点では $\operatorname{rank}\Theta=42$ であり、
+ここを通る $Z_{xp}^{+}$ は必要条件スキームの唯一の成分である。
+従って前命題の $H_b$ と $H$ の積による二変数の右 twist 像閉包も
+$Z_{xp}^{+}$ に含まれる。$z,b$ の飽和微分はこの点で階数十六、
+可換な一般自己同型群による上界も十六である。これで一般係数の全自己同型の
+一段右 twist は、次数倍率を除いて $H_b$ と $HH_b$ の二枝とも包含先が決まる。
+$\epsilon=0$ で自由になる $q$ の倍率、$3z+1=0$ で増える単冪方向については、
+これらの二枝から全 twist の包含は従わない。
+\end{proof}

@@ -1,0 +1,548 @@
+{
+  "status": "PASS",
+  "scope": "Complete finite coefficient classification for finite beta schemes with a support frame, and for exactly three noncollinear support points.",
+  "frame_parameter_space": "P6, component rank3, constant gcd of the cubic singular equations. Nonreduced schemes included.",
+  "frame_comparison_bound": 840,
+  "triangle_comparison_bound": 24,
+  "triangle_admissibility": "Component rank3 and(xy)^7,(xz)^7,(yz)^7 in the cubic singular ideal.",
+  "universal_nine_coefficients": [
+    "b12*x*y + b13*x*z + c1*y*z + x**2*(-b21/2 - b31/2)",
+    "b21*x*y + b23*y*z + c2*x*z + y**2*(-b12/2 - b32/2)",
+    "b31*x*z + b32*y*z + c3*x*y + z**2*(-b13/2 - b23/2)"
+  ],
+  "weights": [
+    [
+      0,
+      1,
+      -1
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1
+    ]
+  ],
+  "all_normalization_lattice_indices": [
+    {
+      "rank": 1,
+      "all_independent_choices": [
+        {
+          "columns": [
+            0
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            1
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            2
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            3
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            4
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            5
+          ],
+          "saturation_index": 1
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "all_independent_choices": [
+        {
+          "columns": [
+            0,
+            1
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            2
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            3
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            4
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            5
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            1,
+            2
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            1,
+            3
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            1,
+            4
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            1,
+            5
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            2,
+            3
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            2,
+            4
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            2,
+            5
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            3,
+            4
+          ],
+          "saturation_index": 2
+        },
+        {
+          "columns": [
+            3,
+            5
+          ],
+          "saturation_index": 2
+        },
+        {
+          "columns": [
+            4,
+            5
+          ],
+          "saturation_index": 2
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "all_independent_choices": [
+        {
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            1,
+            3
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            1,
+            4
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            1,
+            5
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            2,
+            3
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            2,
+            4
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            2,
+            5
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            0,
+            3,
+            4
+          ],
+          "saturation_index": 2
+        },
+        {
+          "columns": [
+            0,
+            3,
+            5
+          ],
+          "saturation_index": 2
+        },
+        {
+          "columns": [
+            1,
+            2,
+            3
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            1,
+            2,
+            4
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            1,
+            2,
+            5
+          ],
+          "saturation_index": 1
+        },
+        {
+          "columns": [
+            1,
+            3,
+            4
+          ],
+          "saturation_index": 2
+        },
+        {
+          "columns": [
+            1,
+            4,
+            5
+          ],
+          "saturation_index": 2
+        },
+        {
+          "columns": [
+            2,
+            3,
+            5
+          ],
+          "saturation_index": 2
+        },
+        {
+          "columns": [
+            2,
+            4,
+            5
+          ],
+          "saturation_index": 2
+        },
+        {
+          "columns": [
+            3,
+            4,
+            5
+          ],
+          "saturation_index": 4
+        }
+      ]
+    }
+  ],
+  "five_point_nonreduced_example": {
+    "q": [
+      "2*x*y + y*z",
+      "4*x*z - y**2",
+      "3*x*y"
+    ],
+    "points": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1
+      ]
+    ],
+    "valid_frames": 72,
+    "all_support_symmetries": [
+      {
+        "projective_matrix": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "preserves_scheme": true
+      },
+      {
+        "projective_matrix": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "preserves_scheme": true
+      },
+      {
+        "projective_matrix": [
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0"
+          ]
+        ],
+        "preserves_scheme": false
+      },
+      {
+        "projective_matrix": [
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "-1",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0"
+          ]
+        ],
+        "preserves_scheme": false
+      }
+    ],
+    "full_normalized_lifts": [
+      [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      [
+        [
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1"
+        ]
+      ]
+    ]
+  },
+  "triangle_example": {
+    "q": [
+      "x**2 - 2*x*y",
+      "x*y + 2*y**2",
+      "-3*x*z - 2*y*z"
+    ],
+    "local_lengths": [
+      2,
+      1,
+      4
+    ],
+    "local_groebner_bases": [
+      [
+        "y**2",
+        "z"
+      ],
+      [
+        "x",
+        "z"
+      ],
+      [
+        "x**2",
+        "x*y + y**2",
+        "y**3"
+      ]
+    ],
+    "finite_membership_matrix_shape": [
+      120,
+      234
+    ],
+    "rank": 113,
+    "full_H": "diag(1,1,t),t!=0"
+  },
+  "remaining_beta_geometries": [
+    "Two support points",
+    "Three collinear support points",
+    "Four support points with exactly three collinear"
+  ],
+  "limitations": [
+    "Independent audit, novelty search and other global classification strata remain."
+  ]
+}

@@ -1,0 +1,65 @@
+\section{$T$族の全特殊値における有限Frobenius双対}
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-adjacent-shared-finite-dual}
+$\lambda\ne0,-1$, $\eta=\pm1$ の全ての値について、
+$T^\eta_\lambda$ の二次双対 $E^\eta_\lambda$ は有限次元次数付きFrobenius代数であり、
+Hilbert多項式は $1+4t+6t^2+4t^3+t^4$ である。
+ただし $\lambda=-2$ ではKoszulでない。
+従ってこの有限双対の記述だけから、残る全特殊値の正則性は結論しない。
+\end{theorem}
+
+\begin{proof}
+まず $\eta=1$ とする。$T$ の既出の全係数を元の関係行列 $R$ へ代入する。
+全成分は $\mathbb Q(i)[\lambda,1/(\lambda(\lambda+1))]$ に属する。
+以下の七因子を単元とする局所化を $\mathcal O$ とする。
+\[
+ \lambda,\quad\lambda+1,\quad\lambda+2,\quad\lambda+2+2i,\quad
+ \lambda+1-i,\quad\lambda+1+i,\quad
+ f=\lambda^2+(1-i)\lambda-\frac{2+6i}{5}.
+\]
+$R^t$ の核を、単元ピボットだけの行基本変形で計算し、二次双対の十関係を得る。
+次いで次数二から五まで、直前の次数の商基底に右から生成元を掛け、
+各左側単語を掛けた二次関係を同じ単元消去で割る。
+全ピボットと各商写像を検証器に記録し、元の行列との積が零になることも確認する。
+得られる各次数の自由階数は
+\[
+ (\dim E_0,\ldots,\dim E_5)=(1,4,6,4,1,0).
+\]
+五次が零で二次代数は次数一生成なので、六次以降も零である。
+したがって全次数で有限自由であり、この局所化の全ての特殊化と両立する。
+
+$E_4$ の基底係数を取る汎関数を $\varepsilon$ とする。
+商基底の単語を連結して計算した三つの積対合
+\[
+ E_j\times E_{4-j}\longrightarrow E_4\xrightarrow{\varepsilon}\mathcal O
+ \qquad(j=1,2,3)
+\]
+の行列式は、いずれも上の七因子の単元積である。
+従ってこの局所化の全値で対合は完全であり、Frobenius性を得る。
+零次と四次の対合は基底の選び方により非退化である。
+
+残る許容値は有限個であり、正確に
+\[
+ -2,\quad -2-2i,\quad -1+i,\quad-1-i,\quad
+ \rho_\pm=\frac{-1+i\pm\sqrt{(8+14i)/5}}2
+\]
+である。実際 $f=(\lambda-\rho_+)(\lambda-\rho_-)$ である。
+各値について、局所化で作った商基底にそのまま代入することはせず、
+元の $R$ から二次双対と全商を再生成する。
+前四値は $\mathbb Q(i)$、後二値は $\mathbb Q(i,\rho_\pm)$ 上の厳密演算であり、
+いずれも次元列 $(1,4,6,4,1,0)$ と三対合行列式の非零性を得る。
+数体の演算は定義多項式で還元し、根の数値近似を用いない。
+これにより、一般点からの半連続性だけに頼らず全特殊値を覆う。
+負符号の関係行列は $i\mapsto-i$ による係数共役であり、同じ全パラメータの結論を得る。
+
+最後に $\lambda=-2$ では、既出の除外計算により $\dim(T^\eta_{-2})_4\ge37$ である。
+もしその二次双対がKoszulなら、双対のHilbert恒等式から
+\[
+ H_{T^\eta_{-2}}(t)=\frac1{H_{E^\eta_{-2}}(-t)}=(1-t)^{-4}
+\]
+となり、四次次元は35でなければならない。これは矛盾する。
+従ってこの値の有限Frobenius双対はKoszulでない。
+\end{proof}
+
+この結果により、$T$族では有限双対の階数低下やFrobenius対合の退化は
+残る例外の原因ではないことが全代数的パラメータで確定する。
+$\lambda=-2$ の排除は直前の次数4の障害による。残る各値で必要な Koszul 性は 定理\ref{thm:cy-zero-commutators-four-simple-adjacent-shared-all-regular} で示す。

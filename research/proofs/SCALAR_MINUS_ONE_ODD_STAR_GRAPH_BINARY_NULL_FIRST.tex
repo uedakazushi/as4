@@ -1,0 +1,96 @@
+\subsection{非平方結合の垂直交代非零と第一自己対}
+\label{subsec:minus-star-graph-binary-null-first}
+以下 $o\ne0$, $F=-v z\ell^{\mathsf T}$, $G=g\ell\ell^{\mathsf T}\ne0$ とし、
+直交化後の束係数を $J=\operatorname{diag}(\mu,o)$ とする。
+$q$ は $Q$ の支持平面 $U$ 上の二次行列、$\delta=\det q$ である。
+\begin{theorem}\label{thm:minus-star-graph-binary-null-first}
+$\mu=0$ なら非等方的結合だけが生存し、全対象は $h(L-1)\ne0$ の次の表示のうち
+八階数条件 (GQR) を満たすものに一致する。
+\[
+\begin{gathered}
+ [X,Y]=[X,T],\quad\{T,Y\}=0,\quad\{T,Z\}=-[X,T],\quad [Y,Z]=\{T,X\},\\
+ [Z,X]=X^2+Y^2+L T^2,\qquad Z^2=h(Y^2+T^2).
+\end{gathered}                                                       \tag{BF}
+\]
+$(L,h)=(0,1)$ は正則。異なる係数対は非同型。全群は $k^\times\times\mu_2$、
+単冪元は恒等のみ、その中央化群は全群である。
+\end{theorem}
+\begin{proof}
+垂直交代の最後の一方向と第二束方向を消すと、階数四となるべき残余は
+\[
+ \begin{pmatrix} A&-I&b\\-I&H'&0\\b^{\mathsf T}&0&\mu\end{pmatrix},
+ \quad A=g\ell^2+\mu jQ+okS,\quad
+ H'=-o\operatorname{adj}S-(\mu\delta+v^2/g)zz^{\mathsf T}.
+\]
+$\mu=0$ とし、$b=v y$ に対応する混合対称 $y$ と最後の束方向の二次ブロックを消す。
+その逆の $yy$ 成分は零で、他の方向の相互成分は変わらない。
+混合対称 $x,z$ と水平交代三方向の残余は階数二。$I=\{x,z\}$ とすると、
+二つの混合対称列は交差 $-I_2$ により独立だから $A_{II}$ は可逆で、
+$H'$ は $I$ に支持され $H'_{II}=(A_{II})^{-1}$。
+特に $\operatorname{adj}S\,y=0$。$S$ が階数一以下なら $H'$ の階数二に反する。
+従って $S$ は階数二、支持平面は $y$ を含み $U$ と異なる。第三軸をこの平面の中に取り $S$ を $y,z$ に載せる。
+等方的なら $\ell=y$ のため $A_{II}$ が特異で排除される。
+非等方的なら $Q=x^2+y^2$, $\ell=x$。
+可逆性から $kS_{zz}\ne0$ なので第三軸を改めて $S=B y^2+z^2$ と取る。
+二つの対角の等式は $B=-1/(og)$, $k=-g/(ov^2)$ である。
+逆にこれらで残余の階数は二、元の平坦化の階数は六、対称射影は五となる。
+
+束列は $\{t,y\}=0$, $S+kt^2=0$ を与える。交代列と残る混合列は
+$[y,z]=g\{t,x\}$, $\{t,z\}=-v[x,t]$, $[x,y]=(g/v)[x,t]$,
+$[z,x]=v(Q+jt^2)$ を与える。$X=x,Y=y,Z=z/v,T=(g/v)t$ と取ると
+$L=jv^2/g^2$, $h=1/(ogv^2)$ で (BF) を得る。逆に $v=g=1,o=1/h,j=L$ で足りる。
+$L=1$ の関数体 $\mathbb Q(h)$ 上での五次元数は $59$ で全閉点の下界となる。
+
+\paragraph{正則性と同型}
+$C=Z^2=h(Y-T)^2$ は $X$ と可換であり、$h(Y^2+T^2)$ は $Y,T$ とも可換である。
+$k[C]$ 上で $zz\to C$ を加える。残る最初の六移動は
+\[
+\begin{aligned}
+ yx&\to xy+tz+zt,& yt&\to-ty,& xt&\to tx-tz-zt,\\
+ yz&\to zy+2tx-tz-zt,& xx&\to zx-xz-C/h+(1-L)tt,& yy&\to C/h-tt .
+\end{aligned}
+\]
+重なりの差から $ztx,xzx,zttt,ztzt,xztt$ の順に新しい首項を得てモニックにする。
+各段で使う首項係数は $\pm2,\pm(1-L)$ のいずれかで、最終の全重なりは零に簡約される。
+\path{code/verify_scalar_minus_one_odd_star_graph_binary_null_first.py} は元の全列、除外境界、
+不定元上の十二移動と $(0,1)$ の八階数を検算する。
+全許容係数で同じ基底と Tor 上限が得られ、二対二の平坦化が階数六なので
+定理\ref{thm:minus-star-graph-square-transverse-regular}の証明から (GQR) が必要十分である。
+
+内在的な結合の因子が $kY$ と $kD_1$ を指定し、$Q=x^2+y^2$ の支持平面内の $Y$ に
+直交する線 $kX$、補元の極線 $S(\operatorname{Ann}U)=kZ$、奇トップの単根線 $kT$ も保存される。
+四倍率を $A,B,E,D$ とすると $[X,Y]=[X,T]$ と $\{T,Z\}=-[X,T]$ から $B=D$, $E=A$。
+$[Z,X]$ の関係の $Y^2,T^2$ 各係数を比較して $A^2=B^2$, $L'=L$
+（$Y^2,T^2$ は二次元で独立）。$Z^2$ の関係より $h'=h$。
+$A=E=\pm D$, $B=D$ の全てが実現し、主張に従う。
+\end{proof}
+
+\begin{proposition}\label{prop:minus-star-graph-binary-invertible-first}
+残る $\mu\ne0$ の非平方結合で平坦化が階数六であるためには $S$ が非退化でなければならない。
+$D=\det S$, $s=S_{zz}$, $w=Sz$, $t_0=\mu\delta+v^2/g$,
+$P=g\ell^2+\mu j Q-bb^{\mathsf T}/\mu$ と置くと、階数六の必要十分条件は
+\[
+ D(oD+t_0s)\ne0,\qquad ok=-1/(oD+t_0s),\qquad
+ P=\frac{t_0}{oD(oD+t_0s)}(ww^{\mathsf T}-sS).                     \tag{BR}
+\]
+$t_0\ne0$ のとき $s=0$ なら $P$ は階数一、$s\ne0$ なら階数二である。
+$t_0=0$ では非等方的な行は $(g,j)=(-v^2/\mu,v^2/\mu^2)$、
+等方的な行は $(g,j)=(v^2/\mu,0)$ に限り、いずれも正則でない。
+\end{proposition}
+\begin{proof}
+第一束方向も消せば残余の階数三は $H'(ok S+P)=I$ と同値である。
+$S$ が特異なら余因子は階数一以下で、$H'$ は可逆になれない。
+非退化な場合、$H'=-oD S^{-1}-t_0 zz^{\mathsf T}$。
+その可逆条件は $oD+t_0s\ne0$ で、逆は
+$-S/(oD)+t_0ww^{\mathsf T}/(oD(oD+t_0s))$。
+$Pz=0$, $w\ne0$ よりこの逆を $z$ に作用させると $ok$ の式が決まり、差をとれば (BR) を得る。
+逆にこの条件から同じ積が恒等になり階数は六である。
+$(ww^{\mathsf T}-sS)_{UU}$ の行列式は $sD$。$s=0$ では $ww^{\mathsf T}$ は非零である。
+$t_0=P=0$ なら $q=I$ と $q=xy+yx$ について二元の係数比較で末尾の二式を得る。
+実際 $\beta=v/\mu$ とする。等方的な行では束の第一列は $\{x+\beta t,y\}$ の倍数、
+最後の垂直列は $[x+\beta t,y]$ の倍数なので、二つの非零一次式の積が両順序で零になる。
+非等方的な行ではそれらの列から $x^2+(y+\beta t)^2=0$, $[x,y+\beta t]=0$。
+$\iota^2=-1$ とすれば $x\pm\iota(y+\beta t)$ の両順序の積が零である。
+双方とも命題\ref{prop:minus-star-graph-uncoupled}の回文三次障害に反する。
+従って残余は $t_0\ne0$ の (BR) に限られ、その正則性は未決定である。
+\end{proof}

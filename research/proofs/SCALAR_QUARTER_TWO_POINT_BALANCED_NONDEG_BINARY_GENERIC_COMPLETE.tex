@@ -1,0 +1,131 @@
+\section{二進射影の一般点における候補の完全被覆}
+\label{sec:quarter-balanced-binary-generic-complete}
+本節では $t$ を不定元とする。全ての閉パラメータや一般の $xa^2+yac$ 補正を扱う結果ではない。
+\begin{theorem}
+標数零の代数閉体上、
+$U_0=\langle ab,ad,bd-a^2,cd,d^2-ac\rangle$、$Q=b^2+c^2+tbc$ の
+一般点で、$P\ne0$ の全巡回候補は (QBG3)--(QBG6) の十二点で尽くされる。
+各点は四次元AS正則代数であり、Hilbert級数は $(1-u)^{-4}$ である。
+固定した一般の $t$ には各スカラー中山符号についてちょうど二つの同型類がある。
+一般点間の全同型の必要十分不変量は
+\[
+ T=t^2,\qquad Y=t\eta,\qquad Y^2=T(T-4)(4T-7)
+\]
+であり、全次数付き自己同型群は $\mathbf G_m$ である。
+\end{theorem}
+\begin{proof}
+前節により $D=1$ と規格化でき、全候補の $B$ 座標は四点に限られる。
+その一つを固定し、$F=k(t,\eta,r)$ とする。
+$\Delta$ は平方でなく、$r^2$ の $k(t,\eta)/k(t)$ に関するノルムは
+$(T-4)^2(T^2-8T+25)/A^2$ である。
+$T^2-8T+25$ は $k(t)$ で平方でないから、$F/k(t)$ は次数四の拡大である。
+その基底は $1,\eta,r,\eta r$ である。
+以下の必要条件はこの体上で証明するので、一般点では全ての非零なパラメータ多項式を割ってよい。
+
+\subsection*{残る三つの必要線形式}
+$\mathcal A=(v_0,v_4,v_7,v_{11})$、
+$\mathcal D=(v_3,v_5,v_6,v_{10})$ と書く。
+$B$ 座標を固定した元のPfaffianのうち、六乗根作用の次数が零となる百六十五本を取り、
+$B=0$ のときの最初の非零な有理数係数で割ったものを $I_s$ とする。
+$I_s$ の $\mathcal A,\mathcal D$ に関する最高四次部分は $I_s^0=I_s|_{B=0}$ である。
+元の有理数係数計算により七十二本の多項式関係
+\[
+ \sum_s a_{ks}(t)I_s^0=0\quad (1\le k\le72)
+ \tag{QBGc1}
+\]
+を得る。各 $a_{ks}$ は次数三以下であり、この恒等式自体を元の多項式で再検証する。
+従って $Q_k=\sum_s a_{ks}I_s$ は $\mathcal A,\mathcal D$ の次数が三以下となる。
+また (QBNec2) の係数を $w_{is}(t)$ と書けば、
+\[
+ P^0v_i=\sum_s w_{is}I_s^0\quad(i=0,4,7,11)
+ \tag{QBGc2}
+\]
+である。ここで $P^0=P|_{B=0}$ である。
+
+$F_i$ は (QBG6) の有理関数、$Z=v_{11}$ とし、$i=0,4,7$ について
+\[
+ R_i=P(v_i-F_iZ)-\sum_s(w_{is}-F_iw_{11,s})I_s
+ \tag{QBGc3}
+\]
+と置く。(QBGc2) によって最高四次部分が消えるので、$R_i$ も次数三以下となる。
+七十二個の $Q_k$ と三個の $R_i$ に現れる単項式は計五十四個である。
+係数を $1,\eta,r,\eta r$ に展開して、二百十六個の $k(t)$ 上の係数方程式とする。
+全ての行の分母を払った上で、次の三つの恒等式を $\mathbf Q[t]$ 上で検証する：
+\[
+ (T-4)K_0 R_i
+  =\sum_{k=1}^{72}\sum_{b=0}^{3}\sum_{e=0}^{8}
+       c_{ikbe}t^e\xi_b Q_k,
+ \quad \xi=(1,\eta,r,\eta r),\quad c_{ikbe}\in\mathbf Q.
+ \tag{QBGc4}
+\]
+ここで $K_0=625T^2-3074T+7921$ である。
+全ての有理数 $c_{ikbe}$ を付属入力に保存する。
+検証コードは、元の巡回行列から $I_s$ を再構成し、
+(QBGc1)、(QBGc2)、全百六十五本の最高次部分、および (QBGc4) の全二百十六方程式を再検証する。
+部分行列の解だけを確認するものではない。
+従って、全ての元のPfaffianが消え $P\ne0$ である候補では
+\[
+ (v_0,v_4,v_7)=Z(F_0,F_4,F_7)
+ \tag{QBGc5}
+\]
+が必要である。
+
+\subsection*{反転による残る四座標の還元}
+元の $N(t)$ 上の反転作用を $M$ とする。
+$D=1$ の規格化では $\widetilde J=-M$ が $D$ を保存し、$\mu$ を固定して $r$ を $-r$ に送る。
+この $B$ ブロックの作用は未知の $\mathcal A,\mathcal D$ に依存しない。
+$M$ は $\mathcal A$ と $\mathcal D$ を交換し、交換ブロック $M_{\mathcal A\mathcal D}$ の行列式は一である。
+構成族の元の全座標で検証した共変性は、$F$ 上の恒等式
+\[
+ -M_{\mathcal A\mathcal D}G=g\overline{F},\qquad
+ g^3=f\overline f\ne0
+ \tag{QBGc6}
+\]
+を与える。ここで $G=(G_3,G_5,G_6,G_{10})^{\mathsf T}$、
+$F=(F_0,F_4,F_7,1)^{\mathsf T}$、横棒は $r\mapsto-r$ の共役を表す。
+任意の候補に $\widetilde J$ を作用させて (QBGc5) を適用し、
+(QBGc6) と交換ブロックの可逆性を使うと、ある $W$ に対して
+\[
+ (v_3,v_5,v_6,v_{10})=W(G_3,G_5,G_6,G_{10})
+ \tag{QBGc7}
+\]
+が必要となる。構成した点の共変性だけから全候補を推測しているのではなく、
+元の全巡回核上の作用と、全候補に適用できる (QBGc5) を使っている。
+
+\subsection*{二変数残余の厳密な階数証明}
+これで未知数は $Z,W$ のみとなる。元の $N(t)v$ に (QBGc5)、(QBGc7) を代入し、
+元のPfaffianに適切な次数二以下の単項式を掛ける。
+必要な作用次数零の単項式空間 $V$ は十次元となる。
+この空間には零でない $F$ 線形汎関数
+\[
+ \Phi(Z^aW^b)=f^{(a-b)/3}
+ \quad (a+2b\equiv0\pmod3)
+ \tag{QBGc8}
+\]
+がある。これは $W=Z^{-1}$、$Z^3=f$ での評価である。
+採用する全ての元のPfaffianの単項式倍は $\Phi$ で厳密に零となり、
+\[
+ P(ZW-1),\qquad P(Z^3-f)
+ \tag{QBGc9}
+\]
+も $\ker\Phi$ に属する。
+一方、元の係数行列の良い有限体特殊化で九次小行列式の非零性を確認する。
+使用する素数は $1000000181$、$t=3$ であり、
+$\eta=986098705$、$r=296491852$ とする。
+これらが二つの拡大関係を満たし、全係数の分母が非零であることを検証する。
+よって標数零の固定した係数行列の階数は少なくとも九である。
+他方、厳密な (QBGc8) は上界九を与えるので、その行空間は $\ker\Phi$ に等しい。
+従って (QBGc9) は元のPfaffianの線形結合である。
+これは固定行列の階数の証明であり、有限体での消去イデアルから標数零の所属を推論するものではない。
+
+$P\ne0$ より $ZW=1$、$Z^3=f$ となり、(QBG3)--(QBG6) を得る。
+四つの $B$ 座標とそれぞれ三つの相異なる $Z$ が全候補を尽くす。
+前の構成定理により全十二点が実現し、一般点で全てAS正則である。
+同型と全次数付き自己同型の計算も構成族の計算から全候補に拡張され、定理を得る。
+\end{proof}
+
+全係数入力は \texttt{research\_inputs/} 内の\par\noindent
+\texttt{scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_\allowbreak generic\_complete.json.gz}、\par\noindent
+再現コードは \texttt{code/} 内の\par\noindent
+\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_\allowbreak generic\_complete.py} である。
+全閉パラメータの例外とKoszul性、$xa^2+yac$ 補正、他の全配置の被覆と独立監査は残っている。

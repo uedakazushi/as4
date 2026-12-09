@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/4707_orbit_maps.py", line 42, in <module>
+    K,ww,data=simplify(rec,fac);_,_,_,tensor=original_algebra(rec,K,ww,source,family)
+              ^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_gaussian_number_field.py", line 32, in simplify
+    B=fmpq_mat([K.vec(p) for p in [powers[-1]]+W+[tt]]).transpose();X=A.solve(B,algorithm='dixon');assert A*X==B
+                ^^^^^^^^
+  File "/workspace/as4/code/exact_gaussian_number_field.py", line 16, in vec
+    for (a,b),c in a.to_dict().items():assert a<self.m and b<2;v[a+self.m*b]=c
+                                              ^^^^^^^^^^^^^^^^
+AssertionError

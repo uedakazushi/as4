@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "scope": "Every five-dimensional space of quadrics in four variables having a rank5 quadratic relation is GL4-equivalent to <a^2,ab,ac,ad,b^2+c^2+d^2>.",
+  "geometric_proof": "FIVE_QUADRICS_RANKFIVE_CONIC_CLASSIFICATION.tex: unique quadratic relation, degree bounds for lower-dimensional images, factorial smooth-quadric cone, dominance and a full-rank differential point.",
+  "quadratic_syzygy_map": {
+    "shape": [
+      10,
+      18
+    ],
+    "rank": 10,
+    "kernel_dimension": 8,
+    "cross_parameter_rank": 8,
+    "cross_kernel": "scalar matrices"
+  },
+  "universal_matrix_reduction": {
+    "m0": "lam",
+    "m4": "lam",
+    "m8": "lam",
+    "m3": "-m1",
+    "m6": "-m2",
+    "m7": "-m5"
+  },
+  "universal_polynomials": [
+    "a**2 + (b**2 + c**2 + d**2)*(w1**2 + w2**2 + w3**2) - (b*w1 + c*w2 + d*w3)**2",
+    "a*b + c*(-b*w2 + c*w1) - d*(b*w3 - d*w1)",
+    "a*c - b*(-b*w2 + c*w1) + d*(-c*w3 + d*w2)",
+    "a*d + b*(b*w3 - d*w1) - c*(-c*w3 + d*w2)",
+    "b**2 + c**2 + d**2"
+  ],
+  "coordinate_change_on_quadrics": "Matrix([[1, -2*w1, -2*w2, -2*w3, w1**2 + w2**2 + w3**2], [0, 1, 0, 0, -w1], [0, 0, 1, 0, -w2], [0, 0, 0, 1, -w3], [0, 0, 0, 0, 1]])",
+  "coordinate_change_determinant": 1,
+  "source_linear_change": "a -> a-w1*b-w2*c-w3*d, determinant1; all wi allowed.",
+  "canonical_projection": [
+    "a**2",
+    "a*b",
+    "a*c",
+    "a*d",
+    "b**2 + c**2 + d**2"
+  ],
+  "multiplication_rank": 14,
+  "relation_rank": 5,
+  "relation_determinant": "1/4",
+  "CY_consequence": "The conic-base exclusion eliminates the entire one-commutator symmetric rank5 stratum. Combined with all sixteen rank4 projections, the whole one-commutator CY stratum is classified.",
+  "limitations": [
+    "The geometric argument is a written proof, not formalized by these finite checks.",
+    "Independent audit, novelty search and the remaining global strata are incomplete."
+  ]
+}

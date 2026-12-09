@@ -1,0 +1,190 @@
+\clearpage
+\section{第三平面型の $ac$ 平方旗の完全分類}
+\label{sec:scalar-quarter-two-point-third-net-ac-square-flag-complete}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-ac-square-flag-complete}
+中山自己同型が $\pm iI$、実交換子次元が一、平面 $a=0$ への制限が
+$N_3=\langle bc,cd,d^2\rangle$、かつ $U\cap aV=\langle a^2,ac\rangle$ である対象は、
+正確に定理\ref{thm:scalar-quarter-two-point-third-net-ore-model-complete}の
+$O^{(2)}_{P,Q},O^{(1)}_h,O^{(0)}$ とその係数共役である。
+全グラフ係数、全退化境界、通常同型の必要十分条件と次数付き自己同型群を含む。
+\end{theorem}
+\begin{proof}[全グラフと六つの定数模型]
+旗を使ってリフトから $a^2,ac$ を除くと、全グラフは
+\[
+ \langle a^2,ac,bc+Pab+Vad,cd+Sab+Tad,d^2+U_cab+Z_cad\rangle
+ \tag{Q3AC1}
+\]
+である。$c\mapsto c-Pa,d\mapsto d-Z_ca/2$ により
+\[
+ G(p,s,t,u)=\langle a^2,ac,bc+pad,cd+sab+tad,d^2+uab\rangle,
+ \quad(p,s,t,u)=(V,S,T-P,U_c)
+ \tag{Q3AC2}
+\]
+となる。さらに可逆な変換
+\[
+ b\mapsto b+Xd,\qquad c\mapsto c+sXa,\qquad d\mapsto d-uXa/2
+ \tag{Q3AC3}
+\]
+は、関係基底を戻すと
+\[
+ (p,s,t,u)\mapsto(p-Xt-sX^2,s,t+2sX,u)
+ \tag{Q3AC4}
+\]
+を与える。両方の関係基底変換の行列式は一である。
+$a\mapsto\alpha a,b\mapsto\beta b,c\mapsto\gamma c,d\mapsto d$ は
+\[
+ (p,s,t,u)\mapsto
+ (\alpha p/(\beta\gamma),\alpha\beta s/\gamma,\alpha t/\gamma,\alpha\beta u)
+ \tag{Q3AC5}
+\]
+と作用する。
+
+$s\ne0$ は後述の二つの全核で直接排除する。
+$s=0,t\ne0$ なら $X=p/t$ により $p=0$ とでき、倍率により $t=1,u\in\{0,1\}$ となる。
+$s=t=0$ なら $p,u$ の二つの重みは独立であり、各非零係数を一にできる。
+具体的に $\alpha=1$ とし、$u\ne0$ なら $\beta=1/u$、$u=0$ なら $\beta=1$ とする。
+$p\ne0$ なら $\gamma=p/\beta$ とでき、$p=0$ なら $\gamma=1$ としてよい。
+従って $E_{ptu}=G(p,0,t,u)$ と略記すれば、全て
+\[
+ E_{000},E_{001},E_{010},E_{011},E_{100},E_{101}
+ \tag{Q3AC6}
+\]
+に帰着する。$E_{000}$ は前定理の Ore 模型そのものであり、
+$E_{100}$ は定理\ref{thm:scalar-quarter-two-point-third-net-fat-point-model-excluded}で全排除した。
+残る四模型を以下で排除する。
+\end{proof}
+
+\begin{proof}[六つの全核]
+全十一方向の巡回制約 $M$ に対する完全核 $N$ と小行列式は以下となる。
+\[
+\begin{array}{c|r|r|l|r}
+ \text{範囲}&\dim\ker M&\det N_*&\det M_*&\text{非零八次 Pfaffian 数}\\\hline
+ s\ne0,u\ne0&5&1&(-2+2i)s^5u&\text{不要}\\
+ s\ne0,u=0&5&1&-4is^6&\text{不要}\\
+ E_{001}&10&1024&(1+i)/128&143\\
+ E_{010}&7&1&(1-i)/2&27\\
+ E_{011}&7&128&(1-i)/4&106\\
+ E_{101}&10&1024&(-1+i)/128&164
+\end{array}\tag{Q3AC7}
+\]
+全て $MN^{\mathsf T}=0$ を満たし、表示した範囲で両小行列式が非零である。
+最初の二つの全核では必要な六三次式 $H_j$ が恒等的に零となる。
+これで $s\ne0$ の全パラメータが排除される。
+残る各核を定数可逆な係数変換で実係数の位相補正済み交代行列 $C$ に直し、
+その係数を $\xi_j$、八次 Pfaffian イデアルを $I$ とする。
+以下の添字は零始まりで、全実関係行列を $F$ と書く。
+\end{proof}
+
+\begin{proof}[$E_{001}$ と $E_{010}$]
+$E_{001}$ では
+\[
+ H_0^2,H_1^4,H_3^2,H_4^2,H_5^3\in I
+ \tag{Q3AC8}
+\]
+である。さらに $g=(\xi_1,\xi_3,\xi_4,\xi_5,\xi_6,\xi_8,\xi_9)$、
+$e=(2,2,2,2,2,2,1)$ とすると、全成分で $(g_jH_2)^{e_j}\in I$ を検証する。
+従って必要な $H_2\ne0$ は全 $g_j=0$ を強制する。
+この条件下で $H_2=-\xi_7^3$、$F_{[:,2]}=\xi_7a^2$ となるので、実平方関係で排除される。
+
+$E_{010}$ では、全 $j$ と $g\in\{\xi_5,\xi_6,\xi_3\xi_4\}$ に対して
+\[
+ (gH_j)^2\in I,\qquad H_3^2\in I
+ \tag{Q3AC9}
+\]
+を検証する。ある $H_j\ne0$ より $\xi_5=\xi_6=\xi_3\xi_4=0$ である。
+残る必要式は
+\[
+ (-\xi_1\xi_2^2,\ \xi_0\xi_1\xi_4,\ (\xi_2+2\xi_4)\xi_1\xi_3,
+ -\xi_1\xi_2\xi_4,\ 0,\ 0)
+ \tag{Q3AC10}
+\]
+となる。従って $\xi_1\ne0$、また (Q3AC9) から $\xi_2\xi_4=0$ である。
+$\xi_2\ne0$ なら $\xi_4=0$ であり、$F_{[:,2]}=2\xi_2a^2$ となる。
+$\xi_2=0$ なら、$\xi_3\xi_4=0$ と非零条件から $\xi_4\ne0,\xi_3=0$ となり、
+$F_{[:,3]}=2\xi_1d^2$ となる。
+両方とも実平方関係の障害で排除される。
+\end{proof}
+
+\begin{proof}[$E_{011}$]
+$(\xi_5H_j)^{e_j}\in I$、$e=(1,2,1,1,1,1)$ により $\xi_5=0$ である。
+このとき $H_1,H_2$ 以外は零で、両方が $\xi_6$ で割り切れる。
+従って $\xi_6=1$ と正規化できる。
+代入後のイデアル $I'$ では
+\[
+ \xi_1(2\xi_1-1)H_1,\quad\xi_1(2\xi_1-1)H_2\in I'
+ \tag{Q3AC11}
+\]
+となるので、$\xi_1=0$ または $1/2$ である。
+$\xi_1=0$ では $\xi_3,\xi_4$ 自体が代入後のイデアルに属し、
+$F_{[:,2]}=a^2$ となる。
+$\xi_1=1/2$ では $2\xi_3-1,\xi_2-3\xi_4$ が代入後のイデアルに属する。
+従って残る族は
+\[
+ (\xi_0,\ldots,\xi_6)=(x,1/2,3y,1/2,y,0,1)
+ \tag{Q3AC12}
+\]
+で尽くされる。その全十一多項式関係列による一般 Hilbert 関数は
+$1,4,10,20,42$ である。
+固定次数の関係行列の階数は特殊化で上がらないので、全 $x,y$ で
+$\dim A_4\ge42>35$ となり排除される。
+\end{proof}
+
+\begin{proof}[$E_{101}$ の開いた部分]
+全 $j$ と $k\in\{4,6,9\}$ に対して
+\[
+ (\xi_kH_j)^2\in I
+ \tag{Q3AC13}
+\]
+であるから、$\xi_4=\xi_6=\xi_9=0$ である。
+まず $\xi_8\ne0$ とし、全体の定数倍を除いて $\xi_8=1$ とする。
+代入後のイデアルでは、全 $j$ について $gH_j$ が属することを、次の四つの $g$ に対して検証する。
+\[
+ g=\xi_7+5,\quad 3\xi_2+19\xi_3,\quad3\xi_1+2,\quad
+ 34\xi_3^2+3\xi_0-26\xi_5.
+ \tag{Q3AC14}
+\]
+必要な非零条件により四つとも零なので、残る族は
+\[
+ (\xi_0,\ldots,\xi_9)=
+ ((26z-34y^2)/3,-2/3,-19y/3,y,0,z,0,-5,1,0)
+ \tag{Q3AC15}
+\]
+となる。その全十一関係列による一般 Hilbert 関数は $1,4,10,20,37$ である。
+従って全特殊値で $\dim A_4\ge37>35$ となり、全て排除される。
+\end{proof}
+
+\begin{proof}[$E_{101}$ の閉じた部分]
+$\xi_8=0$ とする。既に $\xi_4=\xi_6=\xi_9=0$ であり、残る非零候補は
+\[
+\begin{aligned}
+ H_1&=\xi_7\bigl((2\xi_1+\xi_7)\xi_5-2\xi_3(\xi_2+3\xi_3)\bigr),\\
+ H_2&=-\xi_7^2(2\xi_1+\xi_7)
+\end{aligned}\tag{Q3AC16}
+\]
+だけである。従って $\xi_7=1$ と正規化できる。
+この代入後で $\xi_1(2\xi_1+1)H_1,\xi_1(2\xi_1+1)H_2$ がイデアルに属するため、
+$\xi_1=0$ または $-1/2$ である。
+$\xi_1=0$ なら $\xi_3,\xi_5$ 自体がイデアルに属し、$F_{[:,2]}=a^2$ となる。
+
+$\xi_1=-1/2$ なら $H_2=0$ であり、必要な $H_1\ne0$ に対して
+$(\xi_2+\xi_3)H_1\in I'$ が成り立つ。
+従って残る族は
+\[
+ (\xi_0,\ldots,\xi_9)=(x,-1/2,-y,y,0,z,0,1,0,0)
+ \tag{Q3AC17}
+\]
+で尽くされる。その全十一関係列による一般 Hilbert 関数は $1,4,10,22$ であり、
+全特殊値で $\dim A_3\ge22>20$ となる。
+これで四つの定数模型が全排除された。
+
+以上の三つの Hilbert 下界は有理関数体上の厳密な商計算による。
+分母を持つ関係基底の特殊化には依存せず、常に元の全十一多項式列を用いる。
+素成分分解や飽和イデアルの探索出力をそのまま証明の前提にしてはいない。
+全グラフの被覆と、$E_{000}$ の完全分類、$E_{100}$ の全排除を合わせて定理を得る。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_ac\_square\_flag\_complete.py}である。
+六つの完全核、全ての多項式恒等式、三つの全特殊値 Hilbert 下界、
+実平方関係、全グラフ変換を厳密に確認する。
+この旗の分類は完了したが、第三平面型の他の旗と全体分類は未完了である。
+独立監査と新規性調査も未了である。

@@ -1,0 +1,129 @@
+\clearpage
+\section{外側の二次形式が非零であるVeronese三候補の除外}\label{sec:cy-two-commutators-veronese-positive}
+本節では七候補のうち
+\[
+ U=\operatorname{Span}(a^2,ab,b^2,q),\qquad
+ q=cd,\quad c^2,\quad c^2+ad
+\]
+を全て除外する。
+ここで「外側」とは、$L=\operatorname{Span}(a,b)$を法とした二次形式を指す。
+
+\begin{lemma}\label{lem:binary-cubic-Gram-rankone}
+\[
+ A=\begin{pmatrix}0&0&1/2\\0&-1&0\\1/2&0&0\end{pmatrix},\qquad
+ J_c=\begin{pmatrix}0&0&0&-1\\0&0&1&0\\0&1&0&0\\-1&0&0&0\end{pmatrix},\qquad
+ Y=\begin{pmatrix}x_1&x_2&x_4/2&x_5/2\\x_4&x_5&2x_7&2x_8\\x_7&x_8&x_9&x_{10}\end{pmatrix}
+\]
+とする。$\operatorname{rank}(\gamma J_c-Y^{\mathsf T}A^{-1}Y)\le1$なら$\gamma=0$である。
+\end{lemma}
+\begin{proof}
+$\gamma\ne0$と仮定する。
+階数の差から$\operatorname{rank}Y=3$で、階数一の残差を$vv^{\mathsf T}$と書ける。
+$\det(\gamma J_c-vv^{\mathsf T})=0$より$v^{\mathsf T}J_cv=\gamma$である。
+従って$YJ_cv=0$となり、
+$Y^{\mathsf T}A^{-1}Y=\gamma J_c-vv^{\mathsf T}$の左から$YJ_c$を掛け、$Y$の全射性を使うと
+\[
+ YJ_cY^{\mathsf T}=\gamma A
+\]
+を得る。
+その$(0,0),(0,1)$成分は
+$x_1x_5-x_2x_4=0$, $x_1x_8-x_2x_7=0$である。
+$(x_1,x_2)\ne(0,0)$なら、$(x_4,x_5)$と$(x_7,x_8)$は共に$(x_1,x_2)$に比例する。
+よって$d=x_4x_8-x_5x_7=0$となるが、$(1,1)$成分は$-4d=-\gamma$なので矛盾する。
+従って$x_1=x_2=0$である。
+このとき$(0,2)$成分は$d/2=\gamma/8$である一方、右辺は$\gamma/2$となり、再び矛盾する。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-two-commutators-veronese-positive-excluded}
+前記三つの対称射影は、実交換子次元2のCalabi--Yau対象を与えない。
+\end{theorem}
+\begin{proof}
+$SS$の最初の三行三列は上の$A$で、第四行・列は零である。
+混合ブロックの最初の三行を$B_0$、最終行を$b$とする。
+対称射影の階数が4であることは$b\ne0$と同値である。
+$A$を消すと、残る行列は
+\[
+ \begin{pmatrix}0&b\\b^{\mathsf T}&D\end{pmatrix},\qquad
+ D=C_0+\gamma J_6-B_0^{\mathsf T}A^{-1}B_0,\qquad C_0=E_{00}/4
+\]
+となり、その階数は3でなければならない。
+$b$が一つの座標にのみ非零成分を持つようにした場合、その座標と最初の行を消せば、
+$D$から対応する行・列を削った$5\times5$行列$S$の階数が1となる。
+また$\omega b^{\mathsf T}$は実際の交換子関係であり、
+$U_{0,3}+\omega B_0^{\mathsf T}A^{-1}$の三列も実際の関係である。
+
+\paragraph{$q=cd$の場合}
+全混合核は
+\[
+ B_0=\begin{pmatrix}
+ x_0&x_1&x_2&x_4/2&x_5/2&0\\
+ x_3&x_4&x_5&2x_7&2x_8&0\\
+ x_6&x_7&x_8&x_9&x_{10}&0
+ \end{pmatrix},\qquad b=(0,0,0,0,0,k),\quad k\ne0.
+\tag{VP}
+\]
+従って$S$は添字$ab,ac,ad,bc,bd$の部分である。
+その最後の四行四列は補題の行列なので、$\gamma=0$である。
+このとき
+\[
+ S=M^{\mathsf T}\operatorname{diag}(1,-A^{-1})M,\qquad
+ M=\begin{pmatrix}1/2&0&0&0&0\\ & &B_{0,\{0,1,2,3,4\}}&&\end{pmatrix}.
+\]
+非退化四次元対称空間の$r$次元部分空間では、制限形式の階数は少なくとも$2r-4$である。
+$S$の階数は1なので$\operatorname{rank}M\le2$となり、$Y=B_{0,\{1,2,3,4\}}$の階数は高々1である。
+
+$Y\ne0$なら、その共通の列直線は$A^{-1}$について等方である。
+実際、各二列
+$(x_1,x_4,x_7)^{\mathsf T},(x_4/2,2x_7,x_9)^{\mathsf T}$、および$d$側の同様の二列が比例する条件は、
+共通列$(r_0,r_1,r_2)$について$4r_0r_2-r_1^2=0$を与える。
+端の列だけが非零の場合にもこの式は成立する。
+これは二変数平方のVeronese円錐であり、実際の$\operatorname{GL}(L)$変換で共通列を$(1,0,0)^{\mathsf T}$へ移せる。
+(VP)の形から$x_4=x_5=x_7=x_8=x_9=x_{10}=0$、$(x_1,x_2)\ne(0,0)$となる。
+$S$の最後の四つの対角成分は零であり、階数一の対称行列では対角成分が零ならその行全体が零となる。
+従って$S_{01}=-2x_1x_6$, $S_{02}=-2x_2x_6$から$x_6=0$を得る。
+すると実関係の第一列は$a^2$そのものである。
+
+$Y=0$なら、$S$の非零像は$ab$交換子方向の一本である。
+従って$\omega_{ab}$が実関係に入り、最初の三つの対称関係の交換子補正を全て除ける。
+この場合も$a^2$が実関係となる。
+いずれも補題\ref{lem:actual-relation-directed-cycle}に反する。
+
+\paragraph{$q=c^2$の場合}
+$B_0$は(VP)と同じで、$b=(0,x_{11},0,x_{12},0,x_{13})$である。
+$x_{13}\ne0$なら$d$に$a,b$の一次結合を加えることで$b$を$cd$交換子方向へ移せる。
+これは$U$を保つ実変換である。
+先の証明は$B_0,A,C_0$のみに依存するので、そのまま実平方関係を与える。
+$x_{13}=0$なら、$b\ne0$と$\operatorname{GL}(L)$作用により$b$を$ac$方向へ移せる。
+この場合、$S$の$cd$対角成分は零で、その$ab$方向への成分は$\gamma$である。
+階数一から$\gamma=0$となる。
+ここで$a,b$を零にすると、全ての関係の像は$c^2$の張る空間に入る。
+従って$A$は$k\langle c,d\rangle/(c^2)$へ全射する。
+長さ$2m$で、各二文字を$dd$または$cd$から選ぶ$2^m$個の語はこの商で独立である。
+その指数的成長は必要なHilbert級数に反する。
+
+\paragraph{$q=c^2+ad$の場合}
+$b=(0,k,0,0,0,0)$、$k\ne0$である。
+$B_0$は(VP)の$(0,5)$成分を$-k/2$へ変えたものとなる。
+$ac$行・列を削った$S$を、順序$(ab,ad,bc,bd,cd)$で書く。
+最後の対角成分は零で、最後の行は
+\[
+ (\gamma+kx_6,\ kx_8,\ kx_9,\ kx_{10},\ 0)
+\]
+である。
+従って$\gamma=-kx_6$、$x_8=x_9=x_{10}=0$となる。
+次に$bd$対角成分が零で、その$ab$成分が$-x_5x_6$なので$x_5x_6=0$である。
+$ad,bc$に対応する二次小行列式は
+\[
+ kx_6(4x_5x_7-kx_6)
+\]
+となる。
+もし$x_6\ne0$なら$x_5=0$からこれが非零となるので、$x_6=0$である。
+実関係の第一列は$a^2+2x_7\omega_{ac}$となり、$\omega_{ac}$も実関係である。
+従って$a^2$を得て除外される。
+これで三候補全てを尽くした。
+\end{proof}
+
+\texttt{verify\_cy\_two\_commutators\_veronese\_rank\_positive.py}は、
+全巡回係数、Gram行列の矛盾を与える一般式、Schur行列の各成分、商への射影、
+および実際の平方関係を検証する。
+外側の二次形式が零となる二型は定理\ref{thm:cy-veronese-mixed-rankone-complete}, \ref{thm:cy-veronese-mixed-ranktwo-complete}に従う。

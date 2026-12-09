@@ -1,0 +1,2 @@
+from pathlib import Path
+text=Path('work/1096_simple_full_GF_components.py').read_text().replace('1096_simple_full_GF_components','1103_lambda2_GF_components').replace("G=Path('work/1092_simple_full_GF_radical/basis.txt')","G=Path('work/1094_simple_lambda2_refinement/simple3_lambda2_v0one_v2one_basis.txt')").replace("work/1086_simple_full_torus_scan/simple3_flag_full_off2.sing","work/1094_simple_lambda2_refinement/simple3_lambda2_v0one_v2one.sing");Path('work/1103_lambda2_GF_components.py').write_text(text)

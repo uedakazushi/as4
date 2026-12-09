@@ -1,0 +1,31 @@
+{
+  "status": "PASS_ORIGINAL_TZERO_SZERO_HUNIT_EMPTY_OFF_XY1_AND_CUBIC_DIAGONALS",
+  "fresh_full_Szero_original_3L_kernel_Q15_Phi15_and_P": true,
+  "all_closed_open_conditions": [
+    "xy!=1",
+    "x^3!=y^3"
+  ],
+  "H=(2v6-v3)/2_on_v4_zero": true,
+  "H_unit_forces_A0_CminusH": true,
+  "f_zero_reduced_to_pinned_fixed_Szero_empty": true,
+  "h_t_both_units_derived_without_other_coefficient_exceptions": true,
+  "quadric_f_squared_relation": "(4-h*t^2)*f^2=h*t^2",
+  "P_after_relation": "4*t^3",
+  "cleared_Phi12": "4*h*t^4*(2*h+t)*(4-h*t^2)",
+  "cleared_Phi0_at_t_minus2h": "512*h^3*(h^3-1)^2",
+  "telescope_quotients_verified_for_P_and_both_Phi": true,
+  "remaining_unclassified_Szero_candidates_H_zero": true,
+  "AS_sufficiency_or_global_AS4_completion": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 0.06054186400069739,
+  "input_sha256": "b2dce8e0223895399e056fbef4bdac353bb9e24cda66fd51fb8d986b3aa49d86",
+  "scope": "Entire first-I t=0 coefficient plane, original Punit rank6 v4zero candidates on xy!=1 and x^3!=y^3: H=(2v6-v3)/2 must vanish. Necessary reduction only; exceptional coefficient sets already classified by prior results.",
+  "limitations": [
+    "Requires v4zero and the two explicitly stated coefficient opens.",
+    "No AS sufficiency or candidate count on the remaining Hzero chart.",
+    "Independent audit pending, novelty unsearched, global AS4 incomplete."
+  ],
+  "pinned_files": 168
+}

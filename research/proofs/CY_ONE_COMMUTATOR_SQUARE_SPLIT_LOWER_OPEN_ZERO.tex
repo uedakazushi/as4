@@ -1,0 +1,119 @@
+\clearpage
+\section{平方・分裂追加型の両下行交差：非零$cd$・零$ab$境界}
+\label{sec:cy-one-commutator-square-split-lower-open-zero}
+式(LZ1)の$t\ne0$を$t=1$へ正規化する。
+本節は$s=0$、従って実交換子が
+\[
+ b=v[a,d]+[b,c]+k[b,d]+[c,d],\qquad k\ne0
+\tag{LOZ1}
+\]
+となる全範囲を扱う。
+
+\begin{theorem}\label{thm:cy-square-split-lower-open-zero-excluded}
+式(LOZ1)に対応するAS正則代数は存在しない。
+全候補は三つの型へ帰着し、それぞれ全パラメータで
+$\dim A_3\ge21$または$\dim A_5\ge57$を満たす。
+\end{theorem}
+
+\paragraph{全係数消去}
+全Schur式の$\mathbb Q[x_0,\ldots,x_8,\gamma,v,k]$における
+次数逆辞書式Gr\"obner基底は
+\[
+ \gamma^2+k=0,\qquad v(16v^2+1)=0,\qquad
+ v(8\gamma-1)=0,\qquad v(64k+1)=0
+\tag{LOZ2}
+\]
+を含む。$k\ne0$なので$\gamma\ne0$である。
+従って$v=0$、または$v=\pm i/4$、$\gamma=1/8$, $k=-1/64$の場合だけが残る。
+
+\paragraph{$v=0$, $\gamma\ne1/8$の全排除}
+$e=x_8$と置く。全式は$x_3=x_5=x_6=0$を強制し、残りは
+\[
+\begin{array}{ll}
+ x_0=(6\gamma^4-\gamma^3-2e)/(2\gamma^6),&
+ x_1=(-12\gamma^4+\gamma^3+4e)/(4\gamma^4),\\
+ x_2=(\gamma^4-e)/\gamma^2,&
+ x_4=(-8\gamma^4+\gamma^3+2e)/(2\gamma^4),\\
+ x_7=(8\gamma^4-\gamma^3-4e)/(4\gamma^2),&x_8=e
+\end{array}
+\tag{LOZ3}
+\]
+となる。
+ここで分母を払った五式に$(8\gamma-1)$を掛けた多項式は、
+$k=-\gamma^2$を代入した元の全イデアルに属する。
+この包含を多項式環上で検証しており、$\gamma$を一般値とした計算だけには依存しない。
+逆に(LOZ3)は全Schur式を満たす。
+$\mathbb Q(\gamma,e)$上で全三次行列の階数は43である。
+分母は非零の$\gamma$の冪のみなので、全許容値で$\dim A_3\ge21$となり、この枝を全て排除する。
+
+\paragraph{$v=0$, $\gamma=1/8$の全曲面}
+このとき$k=-1/64$である。
+\[
+ t=4096x_8,\qquad A=x_0/64,\qquad B=x_1+1,\qquad C=64x_2
+\]
+と置く。全Schurイデアルは、次の式が生成するイデアルと正確に一致する。
+\[
+\begin{gathered}
+ x_3=x_5=x_6=0,\quad x_4=t,\quad x_7=-t/64,\\
+ (t-1)A+(t+1)(B-1)=0,\qquad
+ (t-1)(B+1)+(t+1)C=0.
+\end{gathered}
+\tag{LOZ4}
+\]
+特に$t=\pm1$を除いていない。追加の二次式$AC=B^2-1$はこれらから従う。
+$u=(A+2B+C)/2$とすると、$(A,B,C)$に関する三線形式の係数行列
+\[
+ \begin{pmatrix}t-1&t+1&0\\0&t-1&t+1\\1&2&1\end{pmatrix}
+\]
+の行列式は定数4である。従って全曲面は$(t,u)\in\mathbb A^2$により
+\[
+ A=(t+1)^2u/2-(t+1),\quad
+ B=t-(t^2-1)u/2,\quad
+ C=(t-1)^2u/2-(t-1)
+\tag{LOZ5}
+\]
+と一つの多項式表示を持つ。この表示と逆写像は全点で定義される。
+関係行列も$t,u$の多項式である。計算では生成元変換
+$\operatorname{diag}(8,1,\left(\begin{smallmatrix}1&64\\1&-64\end{smallmatrix}\right))$と
+関係空間の基底変更を用い、関数体で$p=u^{-1}$と置くと全係数が$t,p$の一次式になる。
+この操作は一般階数を保ち、$\mathbb Q(t,u)$上の厳密増分計算で
+\[
+ (\dim A_0,\ldots,\dim A_5)=(1,4,10,20,35,57)
+\]
+を得る。全五次関係行列の階数は967なので、全曲面で$\dim A_5\ge57$である。
+これにより$t=\pm1$の両特殊ファイバーを含めて全排除する。
+
+\paragraph{二つの虚係数枝}
+$v=i/4$の場合の全消去は、$e=x_8$を唯一の自由変数として
+\[
+\begin{array}{lll}
+ x_0=-262144e-64,&x_1=4096e+1,&x_2=-64e-3/64,\\
+ x_3=-i(32768e+8),&x_4=4096e,&x_5=i(512e+1/8),\\
+ x_6=-i(8e+1/512),&x_7=-64e,&x_8=e
+\end{array}
+\tag{LOZ6}
+\]
+を与える。これらは全Schur式を満たす。
+係数が複素数であることによる計算の膨張を避けるため、全単射な再パラメータ化$e=iz$と
+\[
+ H=\operatorname{diag}\left(
+ \begin{pmatrix}1&-8i\\0&1\end{pmatrix},
+ \begin{pmatrix}64&64i\\1&-i\end{pmatrix}\right)
+\]
+を用いる。実際の生成元変換$H^{-1}$の後、関係空間を標準行簡約すると全係数が$\mathbb Q(z)$に属する。
+簡約後と変換前の関係空間の一致および六次元性を厳密に検証した。
+この有理係数表示により五次までの次元は$(1,4,10,20,35,57)$となる。
+元の関係行列は$e$の多項式なので、一般階数967は全特殊値への階数上界となり、
+全$e$で$\dim A_5\ge57$が従う。
+
+もう一方の$v=-i/4$へは、実際の生成元変換
+\[
+ G=\operatorname{diag}\left(
+ \begin{pmatrix}1&16i\\0&1\end{pmatrix},
+ \begin{pmatrix}0&64\\1/64&0\end{pmatrix}\right)
+\]
+が$e\mapsto-e$とともに移す。
+全トップに対するこの共変性を検証しているので、負符号の枝も全て排除される。
+以上で(LOZ2)が許すすべての場合を尽くした。
+
+両下行交差で $s\ne0$ の場合は定理\ref{thm:cy-square-split-lower-open-complete}で扱う。

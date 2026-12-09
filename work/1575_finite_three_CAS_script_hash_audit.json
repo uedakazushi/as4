@@ -1,0 +1,20 @@
+{
+  "scope": "Activefinite-threecertificatebyte-hashaudit;onlyEOFnewlineschangedtorestorethealreadyrecordedhash;noalgebraicstatementchanged",
+  "records": [
+    {
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_corner_cover_certificate.json",
+      "script": "certificates/finite_three_simple_lambda3_onezero_corner_elimination/v7zero.sing",
+      "expected": "7e266cfc049efa802696e62c5c1b197b53e4a609479da72956329deac2b97604",
+      "before": "79070a9e2b1b82ad7f7be49d5a8345ca26fef6ae5a7184b2dce70a461037ec8b",
+      "status": "EOF_only_reconciled"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_corner_cover_certificate.json",
+      "script": "certificates/finite_three_simple_lambda3_onezero_corner_elimination/v7nonzero.sing",
+      "expected": "fa229e11c077870c920b71f5df02fe07777c369212bd31d3da6a90b4edfc1485",
+      "before": "090970fbfdac63a074de86a37711b508dcb0f94a3d97268f7f32da46a3b63a09",
+      "status": "EOF_only_reconciled"
+    }
+  ],
+  "unresolved": 0
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS_FIRST_FORM_NORMAL_RATIONAL_CUBIC_QUOTIENT_AND_GENERIC_QUARTIC_S4",
+  "input_sha256": "26630e2f15cd462b3fcf90a375d8047b5bdcf19310667bd3d3e60bc839561e85",
+  "computation_status": "passed",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "Laurent_reflection_involution_exact": true,
+  "all_cone_generators_invariant_exact": true,
+  "cone_relation_exact": true,
+  "cubic_cone_polynomial_isomorphism_both_directions_exact": true,
+  "original_cubic_parameter_link_exact": true,
+  "cubic_discriminant_exact": true,
+  "special_fibers_1_minus2_and_9_54_exact": true,
+  "singular_locus_gradient_exact": true,
+  "invariant_ring": "K[X,Y,Z,w]/(XY+Z^2)",
+  "rational_intermediate_field": "K(u,d,w), d=xh+y/h-2",
+  "global_cubic_model_singular_line": "u=1,v=-2,d=0, w arbitrary",
+  "generic_constructed_AS_field_degree_over_rational_base": 4,
+  "generic_constructed_AS_monodromy_over_rational_base": "S4",
+  "argument": "mu6 quotient is Laurent polynomial ring K[H,H^-1,k,w]; reflection H->H^-1,k->kH. Even k-degrees give powers of Y times polynomials in X; odd degrees give Z times those polynomials. Thus invariant ring is the cone. Polynomial coordinate change gives monic cubic model, free rank3 over projection quotient. Cone chart Y!=0 gives rational field K(u,d,w). Generic AS field E over this B has degree4, and base change to L recovers the known S4 fourpoint cover.",
+  "limitations": [
+    "Rationality is for the intermediate cubic base, not for the AS-class field E.",
+    "Global quotient geometry and its singularities are not an AS-regularity test.",
+    "No all-closed AS regularity, special AS isomorphism classification, candidate exhaustion, independent audit or novelty established."
+  ],
+  "seconds": 0.0019335069810040295
+}

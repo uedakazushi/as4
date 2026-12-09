@@ -1,0 +1,82 @@
+{
+  "status": "PASS_UNCONDITIONAL_GENERIC_FIRST_I_NECESSITY_AND_EXHAUSTION_TWELVE_KOSZUL_AS_POINTS",
+  "input_sha256": "aced388370b8bdf22ccb3c9e032b77f5e5d9904ea8f1936105bc15c6625a27f0",
+  "rational_proposal_sha256": "5a8a6ce4b0c57da5723b50ef665b390aea8cdedde486469f32330b6e59bc1ee4",
+  "scope": "GEOMETRIC GENERIC first-I (x,y,t): three construction linears are necessary on the original Punit rank6 candidate scheme; the full scheme is reduced length12, all Koszul AS, twelve fixed-projection/Nak-sign full graded classes each AutGm. No allclosed 3parameter or fullAS4 assertion.",
+  "fresh_original_source_and_descent": {
+    "status": "PASS_FRESH_ORIGINAL_ALL1665_SOURCES_TWO_TARGETS_INTEGER_DESCENT_NO_CACHES",
+    "source_columns": 1665,
+    "target_keys": [
+      1666,
+      1667
+    ],
+    "all_original_linear_targets_defined": 3,
+    "all_N_mu6_weights": true,
+    "all_column_Laurent_descent": true,
+    "reflection_P_fixed_and_L2_to_L0_half": true,
+    "all_integer_coefficients": 628990,
+    "seconds": 14.91505310300272
+  },
+  "fresh_all828_prefix": {
+    "status": "PASS_FRESH_ALL828_QQ_PREFIX_EXPORTED_SELECTED304_SOURCES_AND_TWO_TARGETS",
+    "initial_sources": 1665,
+    "exact_QQ_monomial_pivots": 828,
+    "residual_sources": 837,
+    "selected_sources": 304,
+    "targets": 2,
+    "residual_rows": 494,
+    "seconds": 211.989
+  },
+  "selected_matrix_canonical_digest": {
+    "canonical_sha256": "dbb6133c6ff9e6164d988e649f5111f3d74b40e7336d6054250ce459c4355391",
+    "sources": 304,
+    "targets": 2,
+    "all_rows": 494,
+    "target_keys": [
+      1666,
+      1667
+    ],
+    "integer_terms": 4324540
+  },
+  "exact_integer_residual_verification": {
+    "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+    "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+    "source_functions_per_target": 304,
+    "targets": 2,
+    "all_rows_checked": 494,
+    "records": [
+      {
+        "target_key": 1666,
+        "all_rows_checked": 494,
+        "integer_denominator_degrees": [
+          40,
+          26,
+          57
+        ],
+        "literal_path": "work/4690_global_integer_residual_verified.target0.literal.json.gz"
+      },
+      {
+        "target_key": 1667,
+        "all_rows_checked": 494,
+        "integer_denominator_degrees": [
+          40,
+          26,
+          55
+        ],
+        "literal_path": "work/4690_global_integer_residual_verified.target1.literal.json.gz"
+      }
+    ],
+    "seconds": 3562.12
+  },
+  "replay_mode": "PINNED_COMPLETED_LONG_ALLROW_RUN_WITH_FRESH_SOURCE_PREFIX_AND_CANONICAL_MATRIX_REPLAY",
+  "three_linear_conditions_unconditional_over_geometric_generic_field": true,
+  "generic_original_Punit_candidate_scheme_reduced_length": 12,
+  "all_candidates_Koszul_AS": true,
+  "full_graded_classes_per_fixed_generic_projection_and_Nak_sign": 12,
+  "each_graded_automorphism_group": "Gm",
+  "all_closed_coefficients_classified": false,
+  "full_AS4_classification": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 249.95846456399886
+}

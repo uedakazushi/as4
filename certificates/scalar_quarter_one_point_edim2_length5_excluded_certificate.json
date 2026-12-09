@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,U=<a²,ad,cd,c²-ab,d²-ac>.",
+  "conclusion": "All AS candidates are excluded. Together with the preceding reduction, both square-containing flags of the fat3 plane net are excluded.",
+  "full_kernel_count": 1,
+  "kernel_dimension": 10,
+  "pfaffian_count": 140,
+  "polynomial_identity_count": 11,
+  "identity_groups": {
+    "global_nil": 4,
+    "ac_normalized_chart": 4,
+    "ad_homogeneous_chart": 3
+  },
+  "coverage": "The full stabilizer shear covers both possible commutator directions; all nonzero and zero coordinate boundaries are handled.",
+  "limitations": [
+    "Other one-support plane nets and square-free fat-net flags remain incomplete.",
+    "Independent audit,novelty search and global classification remain incomplete."
+  ]
+}

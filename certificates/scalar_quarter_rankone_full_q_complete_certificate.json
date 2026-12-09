@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "scope": "All q over U0=<ab,ad,b\u00b2-a\u00b2,bc,bd-ac> for which U=U0+<q> has exactly two reduced basepoints; scalar +/-i,c0. Not other Kronecker configurations.",
+  "classification": {
+    "D0": "main three-parameter and boundary two-parameter AS4 families, fulliso/Aut",
+    "S0": "one-parameter AS4 family,fulliso/Aut",
+    "J0": "two-parameter AS4 family,fulliso/Aut",
+    "T0": "B_[p:q:k],DH!=0,fulliso/Aut",
+    "D1": "excluded",
+    "S1": "excluded",
+    "J1": "excluded",
+    "T1": "excluded",
+    "T2": "excluded"
+  },
+  "nine_type_full_geometric_cover": true,
+  "all_cross_type_isomorphisms_excluded_by_projection_atlas": true,
+  "dependency_certificates": [
+    {
+      "certificate": "certificates/scalar_quarter_rankone_full_projection_atlas_certificate.json",
+      "sha256": "5334c7d870e2e8dafe020cbbb0becbce1260ea76204afb7e65e0c6e9d01260b9"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_rankone_diagonal_complete_certificate.json",
+      "sha256": "86597b788a6809286b584e299d6dd537ae5c7ea2c75828ce75b728d1c7e1f1f0"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_rankone_diagonal_one_excluded_certificate.json",
+      "sha256": "b83c3f571248da86ab5dddf86ff2ba1a099e59ea1e3113309effaf25cdf52a3c"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_rankone_scalar_binary_complete_certificate.json",
+      "sha256": "92599ab752666dd65b05eb8a7b91a0d25689ffbc3f319fedb2ac495a17a950c6"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_rankone_jordan_zero_complete_certificate.json",
+      "sha256": "f05d148c833ffae40478f6205f3b7a20895172a9bcc4e92f51b28a1b5c1e0d61"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_rankone_jordan_one_excluded_certificate.json",
+      "sha256": "fdfbd0152a6ba0f6e2d38f996e46ec564c7b241af09132eb1e32f9f17fdbeb57"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_rankone_traceful_scalar_squared_excluded_certificate.json",
+      "sha256": "f6006776c274bf02674901065f579b5eeb9805d7709d7e627a894d7107af80ae"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_rankone_complete_certificate.json",
+      "sha256": "ca4cc47394eab9d69000a544d11d52e395b6fa4a1cd201059a32a2b8b23b12d9"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_rankone_tracezero_residual_excluded_certificate.json",
+      "sha256": "9443e97abdbbcb6a18e15fbdd0d54b884fd4ef0984357dbb8d373781c267d742"
+    }
+  ],
+  "verified_CAS_input_hashes": [
+    "certificates/scalar_quarter_rankone_diagonal_complete/residual_flag_0.sing",
+    "certificates/scalar_quarter_rankone_diagonal_complete/residual_flag_1.sing",
+    "certificates/scalar_quarter_rankone_diagonal_complete/residual_flag_2.sing",
+    "certificates/scalar_quarter_rankone_diagonal_one_excluded/both_exceptional_roots_actual_squares_QQ.sing",
+    "certificates/scalar_quarter_rankone_scalar_binary_complete/full_rank6_necessary.sing",
+    "certificates/scalar_quarter_rankone_jordan_zero_complete/full_rank6_necessary.sing",
+    "certificates/scalar_quarter_rankone_jordan_one_excluded/restricted_seven_QQ_unit.sing",
+    "certificates/scalar_quarter_rankone_traceful_scalar_squared_excluded/full_projection_unit.sing",
+    "certificates/scalar_quarter_two_point_balanced_rankone_complete/all_rank_six.sing",
+    "certificates/scalar_quarter_two_point_rankone_tracezero_residual_excluded/residual_square_necessity.sing",
+    "certificates/scalar_quarter_two_point_rankone_tracezero_residual_excluded/residual_mixed_unit.sing"
+  ],
+  "verification_scope": "This aggregator audits the exact input hashes and PASS dependencies. New D0/D1 necessity proofs are separately reconstructed and replayed by their full verifiers; this registry is not an independent mathematical audit.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "global_classification": "OPEN;otherpencils/rankdrops/onepoint/fatdouble/empty and independent audits remain"
+}

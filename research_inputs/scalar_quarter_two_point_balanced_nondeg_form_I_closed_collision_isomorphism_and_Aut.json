@@ -1,0 +1,33 @@
+{
+  "scope": "All constructed closed axis fibers y=t=0 on common open Delta(x³)!=0, with degree97 polynomial Delta andDelta(0)!=0. Fixed sign: one class atx0/AutGm, six at every nonzero x; allAutGm except two f0 classes atx³=-343/8 withAutGm×mu2. Complete nonzero within-family invariants(x³,h/x²,s). No ambient exhaustion.",
+  "closed_point_count_per_projection": 10,
+  "graded_class_count": 6,
+  "automorphism_class_counts": {
+    "Gm": 4,
+    "Gm_times_mu2": 2
+  },
+  "complete_invariants": [
+    "x³",
+    "h/x²",
+    "s"
+  ],
+  "generator_involution": [
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "normalizer_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_Q_ATLAS.tex",
+  "normalizer_proof_sha256": "22c21272b44afc76d6fdc1d707ad0c76e51571aa917e74a53b4c01357e54db46",
+  "closed_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_X_CUBE_MINUS_343_OVER_8_CONSTRUCTED_AS.tex",
+  "closed_proof_sha256": "a2cb81b53faec389d1ca551e9826ca1baf7532b685f3a482290bbe91df7ca2ef",
+  "closed_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_x_cube_minus_343_over_8_constructed_AS_certificate.json",
+  "closed_certificate_sha256": "1e2cbdd7c4ea07c8875bcf9e1fd7ec53378ef61f53ad896c43c59edd6269c758",
+  "rotation_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_FAMILY_ISOMORPHISM.tex",
+  "rotation_proof_sha256": "9d47c7a74d456e59b8d6d463cc1ef3394594efd4e00b36d81ae472ccc2442c4a",
+  "origin_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_BINARY_ZERO_COMPLETE.tex",
+  "origin_proof_sha256": "846ab6aca9b019ed79fcefed4ede67ca2c6ff093772199fba04163df006348e6",
+  "expected_invariant_exclusion_degree": 97
+}

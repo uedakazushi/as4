@@ -1,0 +1,20 @@
+{
+  "status": "PASS_POLYNOMIAL_SOURCE_SHIFT_UNIT_COMPLETION_IDENTITY_AND_AGGREGATED_WEIGHT_NONUNIT_COUNTEREXAMPLE",
+  "source_numerators": [
+    "k+tau",
+    "k*tau+1"
+  ],
+  "shifted_identity": "k*(k+tau)-(k*tau+1)=k^2-1",
+  "source_column_weights": [
+    "k/(k^2-1)",
+    "-1/(k^2-1)"
+  ],
+  "destination_weight_is_known_unit": true,
+  "all15_factors_nonzero_at_counterexample_point": {
+    "k": 5,
+    "tau": -5
+  },
+  "sum_of_individual_units_k_and_tau_is_nonunit": "k+tau",
+  "sum_unit_assumption_rejected": true,
+  "scope": "General coefficient-ring lemma controls only. Source-shift extension not yet implemented in actual solver; no ASclassification claim."
+}

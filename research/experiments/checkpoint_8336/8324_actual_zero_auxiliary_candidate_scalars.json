@@ -1,0 +1,23 @@
+[
+  {
+    "file": "work/8324_quotient_unit_candidate0_scalars.bin.gz",
+    "raw_sha256": "d0690525e9428706595c8b9874288b67d8aca713d31ed785ed9a888167614cf4",
+    "input_raw_sha256": "bef8fe73efc164b921ada637e7bc0cad117b4dc12e38334794177f984d3a1822",
+    "source_a": 210,
+    "pivot_word": 17592186175744,
+    "donors": [
+      1496,
+      216,
+      1376,
+      1419,
+      178
+    ],
+    "source_ops_file": "work/8324_quotient_unit_candidate0_source_ops.bin.gz",
+    "source_ops_raw_sha256": "3efc0ec0c2b8c588022e4450ebc0fde03f0c441696929019fb084e53f712a7a2",
+    "source_AXPY_summands": 5,
+    "expected_unit_polynomial": "1",
+    "actual_zero_source_certificate": "work/8316_current_source_zero_certificate.json",
+    "actual_source_A_all_rows_zero": true,
+    "unknown_polynomial_inverse_used": false
+  }
+]

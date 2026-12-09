@@ -1,0 +1,5 @@
+import runpy,json
+from pathlib import Path
+ns=runpy.run_path('work/2243_balanced_nondeg_qzero_candidate.py');globals().update(ns)
+J=s.zeros(4);J[3,0]=J[0,3]=J[2,1]=J[1,2]=1;frame0=frame.to_Matrix();free_rows=list(frame0.T.rref()[1]);H=frame0[free_rows,:].inv()*(s.kronecker_product(J,J)*frame0)[free_rows,:];assert (s.kronecker_product(J,J)*frame0-frame0*H)==s.zeros(16,12);HH=DM.from_Matrix(H).convert_to(K);TT=HH*CC*HH.transpose();raw=TT.to_list();vp=[raw[i][j]for i,j in [PAIRS[ix]for ix in rec['free_rows']]];vp=[co/vp[11]for co in vp];kp=(89*vp[4]+20)/3;kk=K.from_sympy(s.I*s.sqrt(5));print('SWAP_K_CHARACTER',kp==kk,kp==-kk,flush=True);assert kp in [kk,-kk];assert DM.from_Matrix(N).convert_to(K)*DM([[co]for co in vp],(12,1),K)==DM([[raw[i][j]/raw[PAIRS[rec['free_rows'][11]][0]][PAIRS[rec['free_rows'][11]][1]]]for i,j in PAIRS],(66,1),K)
+Path('work/2249_balanced_nondeg_qzero_full_orbits.json').write_text(json.dumps({'scope':'Fullfixedqprojectionorbits,ASstatusnotyetproved','J_k_sign':1 if kp==kk else-1,'J_normalized_v':[str(K.to_sympy(co))for co in vp],'frame_action_J':H.tolist()},default=str,indent=2)+'\n')

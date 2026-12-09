@@ -1,0 +1,200 @@
+{
+  "status": "EXACT_FINITE_UNIPOTENT_ATLAS_CONTROLS",
+  "pinned_inputs": {
+    "research/proofs/UNIPOTENT_UNTWIST.tex": "10c530abad4c83dc1bb7efcf50ac6cba129aa30ef14f20c2fad1a62cec97cde5",
+    "research/proofs/CY_COMPLETE.tex": "d1a9c6378a23c108a525d02601b3862246d678e75bbec950db347fa8610b0885",
+    "research/proofs/CENTRAL_BC_UNIPOTENT_LIFTS.tex": "77d7b0f2cf79c123bdbff46c2e2127eb419d9b12145bd09af40ff93cdfa99cd7",
+    "research/proofs/CENTRAL_SQUARE_UNIPOTENT_LIFTS.tex": "c82279e5664eb9a83056e8d324523fab87f3828e521f071fe4039d4c00d5997b",
+    "certificates/cy_complete_certificate.json": "9c604b11adbcc69e4fb3bf7ae9588c0250542e81984b73fe3668a8f309335642",
+    "code/quadratic_unipotent_atlas.py": "c7ae9c91f8da2254ab1a4a39846fd133b2bce64edb3945ab2d329af058be98ce"
+  },
+  "eight_exact_orbit_queries": [
+    {
+      "case": "square_sign",
+      "accepted": true,
+      "intertwiner_dimension": 4,
+      "auxiliary_variables": 5,
+      "equation_count": 1,
+      "reduced_groebner_basis": [
+        "atlas_det_inverse*atlas_t3**4 - 1"
+      ],
+      "solution_dimension": 4
+    },
+    {
+      "case": "square_same_Jordan_reject",
+      "accepted": false,
+      "intertwiner_dimension": 4,
+      "auxiliary_variables": 5,
+      "equation_count": 3,
+      "reduced_groebner_basis": [
+        "1"
+      ],
+      "solution_dimension": -1
+    },
+    {
+      "case": "bc_det_sign",
+      "accepted": true,
+      "intertwiner_dimension": 8,
+      "auxiliary_variables": 9,
+      "equation_count": 5,
+      "reduced_groebner_basis": [
+        "atlas_det_inverse*atlas_t5**2*atlas_t6**2 + 1",
+        "atlas_t4",
+        "atlas_t7"
+      ],
+      "solution_dimension": 6
+    },
+    {
+      "case": "bc_det_reject",
+      "accepted": false,
+      "intertwiner_dimension": 8,
+      "auxiliary_variables": 9,
+      "equation_count": 5,
+      "reduced_groebner_basis": [
+        "1"
+      ],
+      "solution_dimension": -1
+    },
+    {
+      "case": "bc_J_value_reject",
+      "accepted": false,
+      "intertwiner_dimension": 6,
+      "auxiliary_variables": 7,
+      "equation_count": 5,
+      "reduced_groebner_basis": [
+        "1"
+      ],
+      "solution_dimension": -1
+    },
+    {
+      "case": "bc_J_sign_is_not_equivalence",
+      "accepted": false,
+      "intertwiner_dimension": 6,
+      "auxiliary_variables": 7,
+      "equation_count": 5,
+      "reduced_groebner_basis": [
+        "1"
+      ],
+      "solution_dimension": -1
+    },
+    {
+      "case": "bc_rank1_image_reject",
+      "accepted": false,
+      "intertwiner_dimension": 10,
+      "auxiliary_variables": 11,
+      "equation_count": 9,
+      "reduced_groebner_basis": [
+        "1"
+      ],
+      "solution_dimension": -1
+    },
+    {
+      "case": "different_canonical_bases_same_Nakayama",
+      "accepted": false,
+      "intertwiner_dimension": 4,
+      "auxiliary_variables": 5,
+      "equation_count": 3,
+      "reduced_groebner_basis": [
+        "1"
+      ],
+      "solution_dimension": -1
+    }
+  ],
+  "four_full_centralizer_presentations": [
+    {
+      "case": "square_principal",
+      "dimension": 4,
+      "matrix_space_dimension": 4,
+      "all_equations": [
+        "atlas_det_inverse*atlas_t3**4 - 1"
+      ],
+      "reduced_groebner_basis": [
+        "atlas_det_inverse*atlas_t3**4 - 1"
+      ]
+    },
+    {
+      "case": "bc_rank2",
+      "dimension": 6,
+      "matrix_space_dimension": 8,
+      "all_equations": [
+        "-atlas_t4*atlas_t5",
+        "-atlas_t6*atlas_t7",
+        "-2*atlas_t5*atlas_t6",
+        "2*atlas_t5*atlas_t6",
+        "atlas_det_inverse*(atlas_t4**2*atlas_t7**2 - 2*atlas_t4*atlas_t5*atlas_t6*atlas_t7 + atlas_t5**2*atlas_t6**2) - 1"
+      ],
+      "reduced_groebner_basis": [
+        "atlas_det_inverse*atlas_t4**2*atlas_t7**2 - 1",
+        "atlas_t5",
+        "atlas_t6"
+      ]
+    },
+    {
+      "case": "bc_J_nonisotropic",
+      "dimension": 4,
+      "matrix_space_dimension": 6,
+      "all_equations": [
+        "atlas_t0**2 - atlas_t0*atlas_t5",
+        "atlas_t2**2 - atlas_t2*atlas_t5",
+        "2*atlas_t0*atlas_t2 - atlas_t0*atlas_t5 - atlas_t2*atlas_t5 + atlas_t5**2",
+        "-2*atlas_t0*atlas_t2 + atlas_t0*atlas_t5 + atlas_t2*atlas_t5 - atlas_t5**2",
+        "atlas_det_inverse*(-atlas_t0*atlas_t5**3 + atlas_t2*atlas_t5**3) - 1"
+      ],
+      "reduced_groebner_basis": [
+        "atlas_det_inverse*atlas_t5**5 - 2*atlas_t2 + atlas_t5",
+        "atlas_det_inverse*atlas_t2*atlas_t5**3 - atlas_det_inverse*atlas_t5**4/2 - 1/2",
+        "atlas_t2**2 - atlas_t2*atlas_t5",
+        "atlas_t0 + atlas_t2 - atlas_t5"
+      ]
+    },
+    {
+      "case": "square_extra_component",
+      "dimension": 6,
+      "matrix_space_dimension": 10,
+      "all_equations": [
+        "-2*atlas_t0*atlas_t3",
+        "-atlas_t3**2",
+        "-2*atlas_t0*atlas_t6",
+        "-2*atlas_t3*atlas_t6",
+        "-atlas_t6**2",
+        "atlas_t6*atlas_t9",
+        "atlas_t7*atlas_t9",
+        "-atlas_t0**2 + atlas_t9**2",
+        "-atlas_t6*atlas_t9",
+        "-atlas_t7*atlas_t9",
+        "atlas_t0**2 - atlas_t9**2",
+        "atlas_det_inverse*(atlas_t0*atlas_t4*atlas_t9**2 - atlas_t1*atlas_t3*atlas_t9**2) - 1"
+      ],
+      "reduced_groebner_basis": [
+        "atlas_det_inverse*atlas_t4*atlas_t9**4 - atlas_t0",
+        "atlas_det_inverse*atlas_t0*atlas_t4*atlas_t9**2 - 1",
+        "atlas_t0**2 - atlas_t9**2",
+        "atlas_t3",
+        "atlas_t6",
+        "atlas_t7"
+      ]
+    }
+  ],
+  "explicit_unipotent_chart": {
+    "variables": 16,
+    "equations": 36,
+    "maximum_degree": 4,
+    "actual_principal_point_satisfies_every_equation": true
+  },
+  "explicit_positive_witnesses_checked_on_actual_twisted_relations": [
+    "Matrix([[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, -1, 0], [0, 0, 0, -1]])",
+    "Matrix([[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 0, 1], [0, 0, -1, 0]])"
+  ],
+  "omitting_relation_constraints_wrongly_accepts_same_Jordan_pair": true,
+  "nonautomorphism_and_float_controls": "REJECTED",
+  "CY_coverage_provenance": {
+    "dependency_count": 173,
+    "all_hashes_checked": true,
+    "independent_proof_reaudit": false
+  },
+  "limits": [
+    "The general finite atlas and the complete unipotent-Nakayama stratum use the written theorem and existing CY theorem.",
+    "These finite controls do not test AS regularity of an unverified relation space.",
+    "Scalar -I,+/-iI and other uncovered semisimple bases remain outside the global coverage."
+  ]
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8377_unimodular_kernel_zero_controls.py", line 16, in <module>
+    assert S.cancel(literal[0][1][10][0]*literal[0][1][10][2]*S.prod(f**e for f,e in zip(SF,literal[0][1][10][1]))-first)==0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

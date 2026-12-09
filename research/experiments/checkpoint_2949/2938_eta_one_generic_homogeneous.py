@@ -1,0 +1,7 @@
+from pathlib import Path
+import re,json,time,os,subprocess
+st=time.monotonic();source=Path('work/2924_generic_homogeneous_truncated.sing').read_text().replace('ring R=(0,xi,eta),','ring R=(0,xi),',1);source=re.sub(r'\beta\b','1',source);path=Path('work/2938_eta_one_generic_homogeneous.sing');path.write_text(source);env=os.environ.copy();env['LD_LIBRARY_PATH']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu';env['SINGULAR_PROCS_DIR']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD'
+try:
+ rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',str(path)],env=env,text=True,capture_output=True,timeout=90);valid=rr.returncode==0 and not any(c.lstrip().startswith('?')for c in rr.stdout.splitlines());good=valid and'GENERIC_EXACT_QQ_DEG5_ALL_NINE_LINEAR_NECESSITIES_PASS'in rr.stdout.splitlines();out={'status':'PASS_GENERIC_QQ_XI_ETA_ONE_NINE_NECESSITIES'if good else'NONZERO_TARGET_OR_CAS_FAILURE','output':rr.stdout,'stderr':rr.stderr,'seconds':time.monotonic()-st};print('ETA_ONE_GENERIC_TRUNCATED_RESULT',good,rr.stdout[-2500:],time.monotonic()-st,flush=True)
+except subprocess.TimeoutExpired as e:out={'status':'TIMEOUT_NO_ETA_ONE_GENERIC_NECESSITY','partial_stdout':str(e.stdout),'seconds':time.monotonic()-st};print('ETA_ONE_GENERIC_TRUNCATED_TIMEOUT',time.monotonic()-st,flush=True)
+Path('work/2938_eta_one_generic_homogeneous.json').write_text(json.dumps(out,indent=2)+'\n')

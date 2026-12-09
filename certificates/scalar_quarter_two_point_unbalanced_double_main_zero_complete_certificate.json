@@ -1,0 +1,320 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE GL4 projection orbit U=<bc,bd,a\u00b2,ac-b\u00b2,ad,c\u00b2+d\u00b2>,uniformdouble-rootmainzeroresiduals,scalar +/-i,c0.",
+  "classification": "Exactly ONE AS4 isomorphism class for each Nakayama sign. Full Aut=Gm x C4, all maps A*diag(1,r,r\u00b2,r\u00b2),r\u2074=1. Different Nakayama signs cannot be isomorphic.",
+  "relations": "bc+zeta*db,bd-zeta*cb,a\u00b2-sqrt2*(cd-dc),ac-i*ca-(1-i)*b\u00b2,ad+i*da,c\u00b2+d\u00b2;zeta=(1+i)/sqrt2",
+  "full_necessary_QQ": {
+    "case": "all_rank6_necessary",
+    "singular_version": "4.4.1",
+    "script_sha256": "0c2b63fa7194647a98e4cd9f3cdd942bcf762b0da90a2ac721c3c5bba48652c2",
+    "script": "certificates/scalar_quarter_two_point_unbalanced_double_main_zero_complete/all_rank6_necessary.sing",
+    "primitive_quartic_count": 477,
+    "unit": false,
+    "substitutions": {},
+    "necessary_targets": [
+      "v1",
+      "v2",
+      "v3",
+      "v6",
+      "v7",
+      "v8",
+      "v9",
+      "v10",
+      "v0 + 2*v5",
+      "v4**2 + 2*v5**2"
+    ]
+  },
+  "necessary_plane": "v0=-2v5;v1,v2,v3,v6,v7,v8,v9,v10zero;v4\u00b2+2v5\u00b2=0;P=2v4*v5*v11,allthreeunits.",
+  "full_normalizer": "diag(A,B,B\u00b2/A,epsilon*B\u00b2/A),epsilon=+/-1. Complete usingintrinsicdouble/simpleSdirections/commonkernelandqnormalizationfromfullQatlas.",
+  "complete_orbit_argument": "x/y changesbyepsilon; y/z changesby(B/A)^4. Bothconicbranchesareexchangedbyepsilonminus andnonzero y,z normalizebytopscale/fourthroot. Autrequiresepsilonplus,(B/A)^4=1,soGm xmu4.",
+  "cubic_normality_original_quotient_rank": 44,
+  "lift_critical_count": 32,
+  "dual_H": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0
+  ],
+  "outer_rank": 4,
+  "middle_rank": 6,
+  "normal_quadrics": [
+    "a\u00b2",
+    "b\u00b2"
+  ],
+  "regularity_proof": "All32weightedDiamondoverlapsvanishoverQQ(i,sqrt2). NormalityalreadycheckedinoriginalA3. BasequotientBnormalwords d^n*c^epsilon*alternating(a,b),HB=(1+t)\u00b2/(1-t)\u00b2;liftbasisB*z1^p*z2^q givesHA=(1-t)^-4 andnormalregularsequence. Establisheddualnormalquadriclemma plusEdual14641forcesdualregularsequence;CassidySheltondescentgivesE/A Koszul. PerfectpairingsfromoriginalW giveAS4.",
+  "rules": [
+    {
+      "lead": [
+        0,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            4
+          ],
+          "1"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        1,
+        1
+      ],
+      "rhs": [
+        [
+          [
+            5
+          ],
+          "1"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        2,
+        2
+      ],
+      "rhs": [
+        [
+          [
+            3,
+            3
+          ],
+          "-1"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        2,
+        3
+      ],
+      "rhs": [
+        [
+          [
+            3,
+            2
+          ],
+          "1"
+        ],
+        [
+          [
+            4
+          ],
+          "sqrt(2)/2"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        0,
+        2
+      ],
+      "rhs": [
+        [
+          [
+            2,
+            0
+          ],
+          "I"
+        ],
+        [
+          [
+            5
+          ],
+          "1 - I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        0,
+        3
+      ],
+      "rhs": [
+        [
+          [
+            3,
+            0
+          ],
+          "-I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        1,
+        2
+      ],
+      "rhs": [
+        [
+          [
+            3,
+            1
+          ],
+          "-sqrt(2)/2 - sqrt(2)*I/2"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        1,
+        3
+      ],
+      "rhs": [
+        [
+          [
+            2,
+            1
+          ],
+          "sqrt(2)/2 + sqrt(2)*I/2"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        4,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            0,
+            4
+          ],
+          "1"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        4,
+        1
+      ],
+      "rhs": [
+        [
+          [
+            1,
+            4
+          ],
+          "-I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        4,
+        2
+      ],
+      "rhs": [
+        [
+          [
+            2,
+            4
+          ],
+          "-1"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        4,
+        3
+      ],
+      "rhs": [
+        [
+          [
+            3,
+            4
+          ],
+          "-1"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        5,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            0,
+            5
+          ],
+          "I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        5,
+        1
+      ],
+      "rhs": [
+        [
+          [
+            1,
+            5
+          ],
+          "1"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        5,
+        2
+      ],
+      "rhs": [
+        [
+          [
+            2,
+            5
+          ],
+          "-I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        5,
+        3
+      ],
+      "rhs": [
+        [
+          [
+            3,
+            5
+          ],
+          "-I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        5,
+        4
+      ],
+      "rhs": [
+        [
+          [
+            4,
+            5
+          ],
+          "-1"
+        ]
+      ]
+    }
+  ],
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Onlythisfixedprojectionorbit;remainingU21maincurve/boundariesandotherpencils/rankdrops/generalbase/globalclassification/auditsremainopen."
+  ]
+}

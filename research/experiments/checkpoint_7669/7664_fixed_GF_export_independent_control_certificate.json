@@ -1,0 +1,17 @@
+{
+  "status": "PASS_FIXED_KAPPA5_GF_POLYNOMIAL_EXPORT_INDEPENDENT_SYMPY_KNOWN_UNIT_COLUMN_SCALES_SOURCE_TARGET_ROLES_SPECIALIZED_ZERO_COLUMNS_ALL_RAW_PINS_TRAILERS_AND_PRIMALITY",
+  "all_independent_polynomial_cells": 8,
+  "prime": 1009,
+  "specialization_kappa": 5,
+  "negative_controls": [
+    "wrong_parent_SHA",
+    "wrong_B1_SHA",
+    "wrong_B2_SHA",
+    "wrong_L1_SHA",
+    "wrong_L2_SHA",
+    "missing_trailer1",
+    "missing_trailer8",
+    "composite_prime"
+  ],
+  "scope": "Small independent fixtures only. Full actual GF matrix still pending; no characteristic-zero source membership or AS conclusion."
+}

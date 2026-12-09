@@ -1,0 +1,32 @@
+\subsection{分数一次関係を持つ二比率の親座標の一意復元}
+\label{subsec:first-i-strategy294-mobius-parent-chart}
+非例外対角域で $j=(k+1)/(k-1)$ かつ $Aa\ne1$ とする。
+$(s,r_1,r_2,d,k)=(u^2,uA,a/u,D_z/D_v,k)$ から $n,uC,uc$ は一意な正則有理関数である。
+元の $u$ の符号を除けば、元の位相も一意に決まる。
+
+節\ref{subsec:first-i-strategy292-equal-ratio-quadric}で使った二相反式と
+節\ref{subsec:first-i-diagonal-direct290-global-phase-graph}の第一親の位相式を使う。
+後者は元の比率 $k$ だけを使うので、$j=k$ を仮定せず同じ行が使える。
+ここでは両相反式に $j=(k+1)/(k-1)$ を入れる。
+三つのアフィン一次式の $(n,uC,uc,1)$ の係数行列の
+符号つき極大小行列式を $(v_0,v_1,v_2,v_3)$ とする。
+$H=a/A=sr_2/r_1$ を入れ、四成分の共通因子を除く。
+共通因子の各因子は $s,r_1,r_2,k,k\pm1,k^2+2k-1,r_i-1,r_1-s,sr_2-1,
+s\pm1,r_1-r_2,1-r_1r_2,r_1-sr_2$ の単元からなる。
+最後の因子は二親の横断性による。
+\[
+ r_1v_0-(r_1^2+r_1+1)v_3
+ \ \doteq\ (k^2-1)d(r_1-sr_2)+(k^2-2k-1)r_1(s-1).
+\]
+ここで $\doteq$ は既知単元倍である。右辺は
+$(k^2-1)r_1(s-1)(X+\alpha)$ に等しい。
+節\ref{subsec:first-i-diagonal-direct292-m-zero-all-ratios-empty}の $M\ne0$ と
+$(r_1-1)M=-Et(X+\alpha)$ により $X+\alpha$ は単元である。
+従って三行の階数は三、$v_3$ は単元である。
+上記三座標は $v_i/v_3$ で復元できる。二親のうち交わらない二平面での
+位相一意性から残りの主張も従う。
+
+この解を共同六行の元番号 $2,9,10,11$ の式に戻し、前掲の単元因子だけを除く。
+相異なる三つの多項式が残り、その $s$ 次数は順に $3,5,4$ となる。
+\path{code/verify_first_I_strategy294_mobius_parent_chart.py} は二次体への
+特殊化をせず、実際の三行の小行列式と共同六行からこの表示を再現する。

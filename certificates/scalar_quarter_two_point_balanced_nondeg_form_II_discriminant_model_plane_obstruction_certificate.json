@@ -1,0 +1,26 @@
+{
+  "status": "PASS_CONDITIONAL_DISCRIMINANT_MODEL_SIX_PLANE_OBSTRUCTION",
+  "scope": "Original P,S units, xi nonzero and eta=xi\u00b2/4. CONDITIONAL on six explicitly stated modelplanes: then xi=2, which prior617excludes. Necessity of the sixplanes is NOT claimed; no entireD0curve coverage.",
+  "input_sha256": "ab1f88455314b56181cef2283ab69343f0ab1f2f1c9cc254c1714b0adc1743d4",
+  "original_kernel_descent_identities": 792,
+  "original_Pfaffians_rebuilt": 495,
+  "global_quartic_ancestors_replayed": 787,
+  "global_quartic_necessities_replayed": [
+    1,
+    5
+  ],
+  "homogeneous_identity_terms": 6,
+  "identity": "(xi-2)*S*P_restricted=sum six parameter-polynomial multiples of restricted original necessities",
+  "plane_hypotheses": 6,
+  "necessity_of_plane_hypotheses_proved": false,
+  "all_discriminant_curve_candidates_classified": false,
+  "parameter_units": [
+    "xi",
+    "eta"
+  ],
+  "P_unit_used_only_for_conclusion": true,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 66.71960900300473
+}

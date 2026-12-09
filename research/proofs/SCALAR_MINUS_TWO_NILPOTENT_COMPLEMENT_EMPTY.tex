@@ -1,0 +1,66 @@
+\subsection{二交換子の冪零混合階数三における残り全成分の排除}
+\label{subsec:scalar-minus-two-nilpotent-complement-empty}
+
+$T=v\otimes\ell$, $H=\ker\ell\ni v$, $M=v\odot H$ とし、
+全対称射影を $M+kQ$ とする。$f\notin H$ で $V=H\oplus kf$ と書き、
+$Q$ の $f^2$ 係数を $q$、トップの対称ブロック内の $Q\otimes Q$ 係数を $c$ とする。
+$qc=0$ なら目標の AS 正則代数は存在しない。
+従って冪零混合階数三をもつ全同型類は
+\ref{subsec:scalar-minus-two-nilpotent-transverse-square}節の族で尽きる。
+
+\paragraph{$q\ne0,c=0$ の場合.}
+$f$ に $H$ の元を加え、$Q=f^2+B$, $B\in\operatorname{Sym}^2H$ とする。
+対称ブロックには $(v\odot m)\otimes Q+Q\otimes(v\odot m)$ が現れる。
+$f$ 方向の混合関係は $[f,\operatorname{im}(v\odot m)]$ だけであるから、
+前節の交互語による成長判定で $v,m$ は独立である。これで二つの純交換子を使い切る。
+$H$ の基底を $v,m,y$ とし、$m_i=v\odot h_i$, $k_i$ を相補面積基底とする。
+$f$ 一文字のブロック以外の $M+kQ+\bigwedge^2 H$ 上の行列の階数は四である。
+その像は $M+kQ$ に同型に射影されるので、対称側の四次ブロック
+\[
+            P=\begin{pmatrix}D&m\\m^{\mathsf T}&0\end{pmatrix}
+\]
+は可逆である。実際、像が対称側のグラフとなる対称行列では、グラフの包含行列の
+上部が恒等なので全体階数と上左ブロックの階数が等しい。
+$M,\bigwedge^2H$ 間のブロックは恒等、$Q,\bigwedge^2H$ 間は零なので、
+内部曲率 $C_H$ は $P^{-1}$ の上左三次ブロックとなり、特に $C_Hm=0$ である。
+
+基底順 $h_0=v,h_1=m,h_2=y$ の $(0,1)$ 面積成分は
+$C_{my,yv}=S_{mv,yy}-S_{my,yv}=B_{yy}$ である。前者の $Q$ と $v\odot m$ の寄与だけが残り、
+後者および $M\otimes M$ からの寄与は零である。
+ゆえに $B_{yy}=0$ となる。元代数で $v=m=0$ とすると、残る関係は $f^2$ の倍に限られる。
+実際、$f$ の混合交換子は消え、交代内部関係も一文字 $y$ 上で消え、
+対称射影は $Q\mapsto f^2$ だけである。商 $k\langle y,f\rangle/(f^2)$ は指数成長する。
+
+\paragraph{$q=0$ の場合の共通成長条件.}
+$Q=f\odot u+B$, $u\in H$, $B\in\operatorname{Sym}^2H$ と書く。
+$u=0$ なら奇成分も含め全トップが $H^{\otimes4}$ に入り、第一縮約階数に反する。
+$f^*\in V^*$ を $H$ を消す双対元、$H^*$ を $f$ を消す双対三空間とする。
+$G=cQ+v\odot m$ とおく。$h\in H^*$ について、交代入力 $f^*\wedge h$ の像は
+奇成分が $H$ だけを使うため純交代で、曲率公式より符号を除き
+\[
+                      u\wedge G(h)
+\]
+である。$h(u)=0$ なら対称入力 $f^*\odot h$ の像は零である。
+実際 $Q(f^*,h)=h(u)=0$、全 $M$ の同評価も零である。
+また $f^*\otimes f^*$ の全縮約は零である。
+従って $h(u)=0$ の二平面の非零元について $G(h)\in ku$ となれば、
+$f^*$ と $\langle f^*,h\rangle$ の両順序の積が全関係を消し、
+\ref{subsec:scalar-minus-three-smooth-klein-tangent-empty}節の指数成長判定に反する。
+この二平面で $G(h)$ の $f$ 成分は零なので、その $H/ku$ への写像は同型である。
+それゆえ純交換子の全二空間はちょうど $u\wedge H$ となる。
+$c\ne0$ で $h(u)\ne0$ を選ぶと、$u\wedge G(h)$ が非零の $u\wedge f$ 成分をもち矛盾する。
+
+最後に $c=0$ なら、$H/ku$ 上の $v\odot m$ の非退化性から $v,m,u$ は独立である。
+$H$ をこの順に取る。$Q$ 列は $v\odot m$ そのもので、既に三つの水平関係
+\[
+                 v\odot m,\qquad [u,v],\qquad [u,m]
+\]
+を得る。$f$ 一文字を含む成分への全関係空間の射影は三次元である。
+実際、対称入力 $M$ のうち $m$ に対応する列が $Q$ を係数一でもち、
+その奇出力は内部の面積だけなので $f\odot u$ が現れる。
+交代内部入力からの $f$ 交代出力は、上で求めた $f^*\wedge H^*\to u\wedge H$ の転置で
+二次元であり、これらの列の奇出力は内部の $M$ に属する。
+他方、対称入力 $M$ のうち第三基底 $u$ に対応する列には
+$Q$ が現れず、奇出力が相補面積 $[v,m]$、偶出力が $M$ の線型結合である。
+これも水平関係で、その交代部分は先の二内部交換子に独立である。
+従って全階数は少なくとも $4+3=7$ となり、必要な六に反する。

@@ -1,0 +1,121 @@
+\section{従属$L_t$型の非退化部分の全分類}\label{sec:l-line-nondegenerate22}
+\begin{theorem}\label{thm:l-line-nondegenerate22}
+$a^2=i$、$(A_1,A_2)=(f_t,0)$とし、
+\[
+ t(t-i)(t^2+i)\ne0
+\]
+とする。この範囲の全対象は、既出の$\mathcal F,Q,V,\mathcal J,\mathcal K$のいずれかである。
+以下の証明で全パラメータを対応させるので、族内・族間の同型条件も既出の定理により決定される。
+残る従属型の値は三つのSmith退化点$t=i$、$t^2=-i$だけである。
+三乗根での追加型$(f_t+X^3,0)$は、この定理の仮定に含まれない。
+\end{theorem}
+\begin{proof}
+\textbf{純粋関係の正規化。}
+\S\ref{sec:l-generic22}の八行六列行列$C(Q,t)$と、係数写像の階数16を使う。
+平方関係は除外する。
+$q_3\ne0$では非零核に$q_1=q_2$が必要であり、$Z\mapsto Z+cS$と対角変換により
+$Q=S^2+Z^2$にできる。
+$q_3=0$では単項$SZ,ZS$は非零小行列式で排除され、
+$Q=cS^2+SZ+qZS$とできる。
+$q\ne-1$なら同じshearで$c=0$にでき、$q=-1,c\ne0$では既出の行列式
+$-i(t-i)^2(t^2+i)^2/t$が非零なので不可能である。
+従って$Q=SZ+qZS$と$Q=S^2+Z^2$だけを調べればよい。
+
+\textbf{$Q=SZ+qZS$の四支持。}
+$g_q=SZZ+qZSZ+q^2ZZS$と書く。
+八式を解くと、残差の四支持と全$B$係数の対応は
+\[
+\begin{array}{c|c|c}
+\text{支持}&\text{条件}&\text{寄与する係数}\\\hline
+A&q=-i/t&B_1=rSZS\\
+B&q=-it^2&B_2=hSZS\\
+C&q^2=i/t&B_1=rg_q\\
+D&q^2=it^2&B_2=hg_q
+\end{array}
+\]
+となる。ここでは同時に条件を満たす支持を足し合わせる。
+係数写像は単射なので、表にない追加係数は存在しない。
+支持が重なる条件は
+\[
+\begin{array}{c|cccccc}
+\text{組}&AB&AC&AD&BC&BD&CD\\\hline
+\text{条件}&t^3=1&t=i&t^4=i&t^5=-i&t^2=-i&t^3=1
+\end{array}
+\]
+である。三支持の任意の組は$AC$または$BD$を含むので、現在の範囲では三重の重なりはない。
+
+$A,B$だけの全寄与では、$H=rX+hY$として実際の$M$の二行から
+$SH,HS\in R$を得る。従って単独支持も含め、閉路の補題で排除される。
+$C$だけの場合は$B_2=0$で、$YS$列から$X^2\in R$を得る。
+$D$だけの場合は既出の正規形であり、
+\[
+ q=-at:\ \mathcal F_{a,-at},\qquad
+ q=at:\ \mathcal F_{-a,1/t}
+\]
+となる。
+
+\textbf{$CD$の重なり。}
+$B_1=rg_q,B_2=hg_q$であり、$h=0$は平方、$r=0$は$D$の既知族である。
+$t^2+t+1=0$なら、$Y\mapsto Y-(r/h)X$は$f_t$を変えず、$B_1$を零にする。
+従ってこの場合も$D$へ帰着する。
+$t=1$で両振幅が非零なら、対角変換による重み
+$r\mapsto r\delta^2/(\alpha\beta)$、$h\mapsto h\delta^2/\alpha^2$により$r=h=1$にできる。
+$q=\epsilon a$で、これは定理\ref{thm:k-clifford22}の$\mathcal K_a^\epsilon$である。
+
+\textbf{$BC$の重なり。}
+$B_1=rg_q,B_2=hSZS$である。零振幅は上の平方・閉路で排除され、
+両振幅非零では重み$\delta^2/(\alpha\beta)$と$\gamma\delta/\alpha^2$が独立なので$r=h=1$にできる。
+条件$t^5=-i$のうち$t=-i$では、この候補の五次次元は62である。
+残る$t$は原始20乗根である。
+原始40乗根$\xi$を用いて
+\[
+ a=\xi^5,\quad t=\xi^6,\quad i=\xi^{10},\quad q=\xi^2
+\]
+とすると、全16組の$(a,t)$はこの組のGalois共役で尽くされる。
+$\mathbb Q(\xi)$上の厳密な四次次元は37である。
+従って$BC$は全て排除される。
+
+\textbf{$AD$の重なりと$Q,V$への同型。}
+零振幅は既出の$D$または閉路であり、両振幅非零では
+\[
+ B_1=qSZS,\quad B_2=g_q,\qquad t^8=-1,\quad q=-t^3,\quad a=\pm t^2
+\]
+へ正規化できる。
+$a=-t^2$では$Q_{-t}$へ、$a=t^2$では$V_{-t^5}$へ、次の生成元像で写る。
+標的の生成元を$x_1,x_2,x_3,x_4$とする。
+\begin{align*}
+Q_{-t}:\quad
+ X&\mapsto t^4x_3-x_4,&Y&\mapsto t(t^4-1)x_2/2,\\
+ S&\mapsto x_1,&Z&\mapsto-tx_3+t^5x_4;\\[2pt]
+V_{-t^5}:\quad
+ X&\mapsto t^4x_3-x_4,&Y&\mapsto t^5(1-t^4)(x_1-x_2/2),\\
+ S&\mapsto t^4x_2,&Z&\mapsto-t^5x_3-tx_4.
+\end{align*}
+行列式はそれぞれ$t^6-t^2$と$2t^6+2t^2$であり、$t^8=-1$で非零である。
+全関係の像が零であることと、関係空間の階数6を同じ係数環で検証したので、これは代数同型である。
+逆にこれにより、重複スペクトルにおける$Q,V$の各八対象を全て得る。
+
+\textbf{$Q=S^2+Z^2$の場合。}
+八式から残差核の非零条件は$t^2=-1$または$t^4=-1$である。
+現在の範囲では$t=-i$または$t^2=i$に限られる。
+$t=-i$では全復元は
+$B_1=r(0,1,-1,0,1,0,0,1),B_2=0$なので、$X^2\in R$となる。
+$t^2=i$では逆に
+\[
+ B_1=0,\qquad B_2=r(0,1,-1,0,1,0,0,1),\qquad r\ne0
+\]
+である。共通倍率を除き$r=1$とできる。
+この六関係は
+\begin{align*}
+ XY+tYX&=0,&S^2+Z^2&=0,&X^2+a^3(SZ-ZS)&=0,\\
+ SX-atXS&=0,&YS-aSY&=0,&YZ+aZY&=0.
+\end{align*}
+$\mathcal J_{-a,1/t}$の生成元を$(X_J,Y_J,S_J,Z_J)$とすると、
+\[
+ X_J\mapsto S+a^2Z,\quad Y_J\mapsto-S+a^2Z,\quad
+ S_J\mapsto Y,\quad Z_J\mapsto X
+\]
+は可逆で、全六関係を保つ。ここでは$\kappa=-1$である。
+従ってこの分岐は既知の$\mathcal J$の八対象で尽くされる。
+全純粋関係を処理したので定理を得る。
+\end{proof}

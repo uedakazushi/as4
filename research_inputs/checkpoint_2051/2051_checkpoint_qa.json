@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "pdfs": [
+    {
+      "name": "as4_plan_ja_20261024_v1",
+      "overfull": 0,
+      "warnings": 3,
+      "bad": []
+    },
+    {
+      "name": "as4_notes_ja_20261024_v1",
+      "overfull": 3,
+      "warnings": 244,
+      "bad": []
+    },
+    {
+      "name": "as4_paper_ja_20261024_v1",
+      "overfull": 3,
+      "warnings": 244,
+      "bad": []
+    }
+  ],
+  "checked_new_CAS_hashes": [
+    "certificates/scalar_quarter_rankone_jordan_zero_complete/full_rank6_necessary.sing",
+    "certificates/scalar_quarter_rankone_jordan_one_excluded/restricted_seven_QQ_unit.sing"
+  ],
+  "claim_dependency_DAG_count": 546,
+  "formal_verifiers": "2047diagonalboundaryallvalues/fullgenericisoAut PASS;prior2003/2012/2020/2022 PASS",
+  "filtration_helper_regressions": "2007S0 and2015balancedrankoneall3chartsPASS",
+  "global_classification": "OPEN;D0/D1 andotherpencils/generalbase/auditsremain"
+}

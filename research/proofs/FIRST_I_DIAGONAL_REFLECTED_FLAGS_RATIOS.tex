@@ -1,0 +1,90 @@
+\subsection{二つの冪零親平面を交換する生成元反射の全排除}
+\label{subsec:first-i-diagonal-reflected-flags-ratios}
+節\ref{subsec:first-I-diagonal-reflection-fixed-empty}の同じ非例外対角域で、
+生成元反射が内在親平面を交換する条件 $Aa=1$, $Ac=uC$ を課す。
+この二条件を同時に満たす元 AS 対象は存在しない。
+したがって反射は二つの冪零直線を交換するが、両方の親平面を対応させることはできない。
+これは二つの比率の一致を仮定しない主張である。第二内在比率を $ij$ とする。
+
+\paragraph{相反式と共同線形入射.}
+$s=u^2$, $r=uA$, $m=rn-r^2-r-1$, $l=uC+r+1$, $K=k^2-1$,
+$d=-\delta/r$, $D=dK/(2k)$ とおく。
+$e=(s-r)m+r(s-1)l$ は節\ref{subsec:first-i-diagonal-direct282-e-zero-all-ratios-empty}
+の単元である。両比率は節\ref{subsec:first-i-diagonal-direct284-all-commuting-empty}より非零で、
+$r\ne1$ は節\ref{subsec:first-i-diagonal-direct285-r-one-all-ratios-empty}である。
+$k=j$ なら両平面の条件により生成元反射が実際の自己同型となるので
+節\ref{subsec:first-I-diagonal-reflection-fixed-empty}から $k\ne j$ である。
+節\ref{subsec:first-i-strategy279-joint-nil-phase}の二つの相反式に
+$(a,c)=(1/A,uC/A)$ を代入すると
+\[
+   dK(s-r)(m+(r+1)l)=2ke,\qquad jK d^2=k(j^2-1).                 \tag{RF1}
+\]
+第一式から $s-r$ も単元である。
+
+まず $A^2\ne1$ とする。節\ref{subsec:first-i-strategy279-joint-nil-phase}の
+共同六行を元の順に $H_0,\ldots,H_5$ とする。$H_0$ と (RF1) 第一式はともに
+$(m,l)$ の斉一次式で、$e\ne0$ よりこのベクトルは非零である。
+従って係数の二次小行列式は零である。(RF1) 第二式で $d^2$ を還元すると
+既知単元倍を除いて
+\[
+             (kj-k-j-1)\big((k-1)d+j-1\big)=0.
+\]
+第二因子から得る $d=(1-j)/(k-1)$ を (RF1) 第二式に戻すと
+$(j-k)(kj+k+j-1)=0$ を得る。よって $j$ は $(k+1)/(k-1)$ または
+$(1-k)/(k+1)$ であり、いずれも (RF1) から $D^2=1$ である。
+後者が前者と異なるなら第二因子の式から $D=1$ である。
+
+$D=1$ と仮定する。(RF1) 第一式は $(r^2-s)l=0$ となるので
+$l=0$ であり、$e\ne0$ から $m$ は単元である。
+$H_1,H_4,H_5$ は全行から確認できる既知単元と $m$ の冪を除くと
+$m$ の一次式である。$j=(1-k)/(k+1)$ のとき
+$H_1,H_4$ の係数行列式は $k^2+1$ の単元倍である。
+$j=(k+1)/(k-1)$ のとき $H_1,H_5$ の行列式は
+$(k^2+1)(2uk-AK)$ の単元倍である。ここで $k^2+1\ne0$ とすれば
+$A=2uk/K$ であり、$H_1$ は $(k^2+1)(2sk-K)$ の単元倍となる。
+従って $r=1$ となり矛盾する。いずれにも $k^2+1=0$ が必要である。
+このとき $d=j=-k$ で、
+\[
+ H_1\doteq (uk+A)(m+(r-1)^2),\qquad
+ H_4|_{A=-uk}\doteq m-u^4+2u^2k+1=m+(r-1)^2.
+\]
+ここで $m+(r-1)^2=r(n-3)$ は単元であるから矛盾する。
+従って $D=-1$ であり $j=(k+1)/(k-1)$ に限る。
+
+残る $D=-1$, $j=(k+1)/(k-1)$ では、$j\ne k$ より
+$Q_-=k^2-2k-1$ は単元である。(RF1) の第一式から
+\[
+ m=-\frac{l(2u^2A-uA^2+u-2A)}{2(u-A)}.
+\]
+$l=0$ なら $m=0$ で $e\ne0$ に反する。ここでこの公式を
+$H_1,H_5$ に代入して、$l$ と既知単元因子を除いた正規化を
+$P_1,P_5$ とする。両方とも $l$ の一次式で、
+\[
+ P_5-(A^2+1)P_1 \doteq Q_-(A^2-1)u(u-A)(uA-1)A^2.
+\]
+この表示では両辺の比は非零有理定数である。全ての因子が単元なので
+$A^2\ne1$ における最後の可能性も排除された。
+
+\paragraph{一致する親係数.}
+$A^2=1$ なら $a=A$ なので二つの平面は直線で交わり、
+節\ref{subsec:first-i-ex279-two-nil-incidence}より $j=(1-k)/(1+k)$ である。
+また $r^2=s$ なので $e=(s-r)(m+(r+1)l)$ となり、
+(RF1) より $D=1$ である。
+$A=a=\epsilon=\pm1$ では六行への縮約で $A-a$ を割れない。
+ここでは双方の元十二位相 $R(x_0,x_1,x_2,b)^{\mathsf t}$ に戻る。
+第一親の $b=1$ に対し、第二親の $b'$ は同節の元対合 $D_z/D_v=\delta$ から
+\[
+ b'=ru^6d\,\frac{k^2-1}{j^2-1}=-ru^6(k+1)^2/2
+\]
+である。両親の $x_0/b,x_1/b$ は節\ref{subsec:first-i-strategy279-joint-nil-phase}
+の二式で定まる。残る位相はいずれも同じ方向 $V(\epsilon)$ の倍数である。
+したがって元ベクトル同士の差の第 $i$ 行からその第七行の $V_i(\epsilon)$ 倍を引けば
+$V_7=1$ より必要式を得る。$i=1,2,10$ の三行で十分であり、
+$V_i$ は順に $0,2,-2$ である。第一式は $l$ の単元倍なので $l=0$,
+$e=(s-r)m\ne0$ である。残る二行は $m$ の冪と単元を除くと
+$m$ の一次式であり、その係数行列式は $k^2+1$ の単元倍である。
+$k^2+1=0$ における第2行は $(uk+\epsilon)(m+(r-1)^2)$ の単元倍となる。
+$uk=-\epsilon$ なら $u^2=-1$ となるからここでも矛盾する。
+これで両方の $\epsilon$ が排除された。
+\path{code/verify_first_I_diagonal_reflected_flags_ratios.py} がこの三行と、
+相異なる親係数の場合の元六行、多項式還元および行列式を標数零で再生する。

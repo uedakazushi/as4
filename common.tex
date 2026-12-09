@@ -1,0 +1,129 @@
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage{luatexja-fontspec}
+% IPAex is preferred; Harano Aji is supplied by standard TeX Live Japanese fonts.
+\IfFontExistsTF{IPAexMincho}{%
+  \setmainjfont[BoldFont=IPAexGothic]{IPAexMincho}
+  \setsansjfont[BoldFont=IPAexGothic]{IPAexGothic}
+}{%
+  \setmainjfont[BoldFont=HaranoAjiGothic-Bold]{HaranoAjiMincho-Regular}
+  \setsansjfont[BoldFont=HaranoAjiGothic-Bold]{HaranoAjiGothic-Regular}
+}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{booktabs,array,longtable,enumitem,xcolor,fancyhdr}
+\usepackage{xr-hyper}
+\usepackage{hyperref}
+\definecolor{inkblue}{RGB}{25,57,87}
+\hypersetup{colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue,pdfauthor={}}
+% Preserve the actual symbols used in mathematical bookmark titles.  These
+% definitions are local to PDF strings; they do not change the typeset formulae.
+% Scripts and math-mode delimiters remain explicit warnings where no faithful
+% title-level alternative has been supplied.
+\pdfstringdefDisableCommands{%
+  \def\ne{≠}\def\neq{≠}%
+  \def\kappa{κ}\def\mu{μ}\def\lambda{λ}\def\tau{τ}%
+  \def\Delta{Δ}\def\ell{ℓ}\def\pm{±}%
+  \def\langle{⟨}\def\rangle{⟩}%
+  \def\mathrm#1{#1}%
+}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\setlist{topsep=0.5em,itemsep=0.25em}
+% Permit line breaks in identifiers from byte-pinned proof inputs.
+\newenvironment{breakableidentifiers}
+  {\let\asFourLiteralUnderscore\_\def\_{\asFourLiteralUnderscore\allowbreak}}{}
+% These two commands preserve every printed character, with preferred breaks
+% at identifier separators and less preferred breaks within a long component.
+% They are selected only by the source-checked proof layout overlay below.
+\ExplSyntaxOn
+\cs_new_protected:Npn \asfour_breakable_identifier:n #1
+  {
+    \leavevmode\group_begin:\ttfamily
+    \tl_map_inline:nn {#1}
+      {
+        ##1
+        \str_case:nnF {##1}
+          {{/}{\penalty0\relax}{_}{\penalty0\relax}{\_}{\penalty0\relax}{-}{\penalty0\relax}{.}{\penalty50\relax}}
+          {\penalty200\relax}
+      }
+    \group_end:
+  }
+\NewDocumentCommand{\ASFourBreakablePath}{v}{\asfour_breakable_identifier:n {#1}}
+\NewDocumentCommand{\ASFourBreakableText}{m}{\asfour_breakable_identifier:n {#1}}
+\ExplSyntaxOff
+% A single long run-in heading is set on its own line by the layout overlay.
+\newcommand{\ASFourBlockParagraph}[1]{%
+  \par\noindent\textbf{#1}\par\nobreak\noindent\ignorespaces}
+% Layout runs first, reviewed scope prose second, then LuaTeX-ja input processing.
+\directlua{as4_proof_layout = dofile("papers/proof_layout.lua")}
+\directlua{as4_proof_scope = dofile("papers/proof_scope.lua")}
+\AtEndDocument{\directlua{as4_proof_layout.finish(); as4_proof_scope.finish()}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 四次元AS正則代数の分類}
+\fancyhead[R]{\small \DocShort}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{定理}[section]
+\newtheorem{proposition}[theorem]{命題}
+\newtheorem{lemma}[theorem]{補題}
+\newtheorem{corollary}[theorem]{系}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定義}
+\newtheorem{example}[theorem]{例}
+\newtheorem{problem}[theorem]{問題}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{注意}
+\renewcommand{\proofname}{証明}
+\newcommand{\kk}{k}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\AQ}{\mathsf Q}
+\newcommand{\AV}{\mathsf V}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\gr}{\mathrm{gr}}
+\newcommand{\one}{\boldsymbol 1}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Span}{span}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Gr}{Gr}
+\DeclareMathOperator{\gldim}{gldim}
+\DeclareMathOperator{\GKdim}{GKdim}
+\DeclareMathOperator{\hdet}{hdet}
+\DeclareMathOperator{\HH}{HH}
+\newcommand{\NR}{\mathrm{NR}_4}
+\newcommand{\anti}[2]{\{#1,#2\}}
+\newcommand{\word}[1]{[#1]}
+
+
+% Leave actual room for three-digit section/subsection numbers, a series
+% prefix, and a visible gap before the title; notes do not need a DocShort test.
+\newlength{\ASFourTocSubsectionNumberWidth}
+\newlength{\ASFourTocSubsubsectionNumberWidth}
+\settowidth{\ASFourTocSubsectionNumberWidth}{\normalfont S999.999\enspace}
+\settowidth{\ASFourTocSubsubsectionNumberWidth}{\normalfont S999.999.99\enspace}
+\makeatletter
+\renewcommand*{\l@subsection}{%
+  \@tempdima\jsc@tocl@width \advance\@tempdima -1\zw
+  \@dottedtocline{2}{\@tempdima}{\ASFourTocSubsectionNumberWidth}}
+\renewcommand*{\l@subsubsection}{%
+  \@tempdima\jsc@tocl@width
+  \@dottedtocline{3}{\@tempdima}{\ASFourTocSubsubsectionNumberWidth}}
+% Four-digit page numbers in the research notes need a wider TOC page box.
+\renewcommand{\@pnumwidth}{2.5em}
+\renewcommand{\@tocrmarg}{3.5em}
+\makeatother
+
+% Proof subdivisions are run-in text headings, not document sections.
+% Keep byte-pinned proof inputs unchanged; scope the replacement to proof.
+\NewDocumentCommand{\ASFourProofParagraph}{s o m}{%
+  \par\noindent\textbf{#3}\enspace\ignorespaces}
+\AddToHook{env/proof/begin}{\let\paragraph\ASFourProofParagraph}

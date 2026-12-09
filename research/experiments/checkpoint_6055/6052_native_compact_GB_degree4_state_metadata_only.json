@@ -1,0 +1,26 @@
+{
+  "status": "PAUSED_PARAMETER_TERM_SIZEGUARD_NO_COMPLETE_TRUNCATED_GB_PROOF",
+  "source_sha256": "efa7d618d91d2ea882b2e667a2d6f31c8f20f8a219712aa11960ec171345e99e",
+  "phase": "validate",
+  "source_index": 41,
+  "verify_index": 65,
+  "current_pair": null,
+  "generator_source": "work/6051_compact_GB_candidate_degree4.json",
+  "generator_count": 41,
+  "pairs": [],
+  "stats": {
+    "reductions": 48,
+    "pairs_processed": 0,
+    "product_criterion_skips": 0
+  },
+  "seconds_this_run": 8.805766916993889,
+  "inherited_degree3_parent": {
+    "state_sha256": "38fc8c8093699f9cc6e695e54a8621dd00c2e5d04d96b0d7ca4b56028d9f54bf",
+    "generator_source_sha256": "4b40f73843fbd7fbfd29999ef26e7ae0aaa12c2975c4f0a6d2057602803a298d",
+    "verified_check_count": 65,
+    "reason": "Identicalfirst37generatorsandpriority; degree4checklistprefixequalsall65completeddegree3checks. Quarticgeneratorscannotalterdegree<=3reductions."
+  },
+  "omitted_literal_sha256": "51700ba0cc7550bae992eae222b540812ef7d8fda72547f1bcabc8e5f7d48260",
+  "omission_reason": "Static41generatorliteral deduplicated in6051candidate4; largepausedQ4f reproducible9s andnotproof.",
+  "omitted_current_w_terms": 106
+}

@@ -1,0 +1,77 @@
+{
+  "status": "EXACT_POINT_TOWER_INVENTORY_ONLY_NOT_FULL_EXCEPTION_CLASSIFICATION",
+  "cycle_coordinate_denominator": {
+    "coefficient": "1/244140625",
+    "factors": [
+      {
+        "polynomial": "t - 2",
+        "exponent": 3,
+        "degree": 1
+      },
+      {
+        "polynomial": "t + 2",
+        "exponent": 3,
+        "degree": 1
+      },
+      {
+        "polynomial": "t**4 - 4*t**2 + 9",
+        "exponent": 2,
+        "degree": 4
+      },
+      {
+        "polynomial": "625*t**4 - 3074*t**2 + 7921",
+        "exponent": 3,
+        "degree": 4
+      },
+      {
+        "polynomial": "t**4 - 25*t**2 + 36",
+        "exponent": 4,
+        "degree": 4
+      }
+    ]
+  },
+  "auxiliary_discriminant_norm_over_QQ_t_numerator": {
+    "coefficient": "43046721/79228162514264337593543950336",
+    "factors": [
+      {
+        "polynomial": "t - 2",
+        "exponent": 16,
+        "degree": 1
+      },
+      {
+        "polynomial": "t + 2",
+        "exponent": 16,
+        "degree": 1
+      },
+      {
+        "polynomial": "t**2 - 7",
+        "exponent": 8,
+        "degree": 2
+      },
+      {
+        "polynomial": "t**4 - 8*t**2 + 25",
+        "exponent": 4,
+        "degree": 4
+      },
+      {
+        "polynomial": "625*t**4 - 3074*t**2 + 7921",
+        "exponent": 16,
+        "degree": 4
+      }
+    ]
+  },
+  "auxiliary_discriminant_norm_over_QQ_t_denominator": {
+    "coefficient": "1",
+    "factors": [
+      {
+        "polynomial": "t**4 - 25*t**2 + 36",
+        "exponent": 32,
+        "degree": 4
+      }
+    ]
+  },
+  "limitations": [
+    "197colon pivotnorms still need separate inventory.",
+    "Macaulay/candidate-cover exceptions also need tracking; this is not the final excluded set."
+  ]
+}

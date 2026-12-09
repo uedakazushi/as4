@@ -1,0 +1,8 @@
+PASS_ALL_COEFFICIENTS_GLOBAL_SPLIT_KERNEL_FIVE_MATRIX_IDENTITIES 0.04482481500599533
+T_ZERO_PLANE_FULL_M4_RANK 471
+T_ZERO_PLANE_BOUNDARY_RANK 330
+Traceback (most recent call last):
+  File "/workspace/as4/work/4147_tzero_plane_positive_minors.py", line 19, in <module>
+    nn=fmpq_mpoly(n,pc);dd=fmpq_mpoly(d,pc);assert ev(dd);vals.append(ev(nn)*pow(ev(dd),-1,p)%p)
+                                                   ^^^^^^
+AssertionError

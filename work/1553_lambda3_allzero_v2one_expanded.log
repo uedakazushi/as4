@@ -1,0 +1,39 @@
+FULL_EXPANDED_INTEGER_INPUT_PASS v2one POLYS 13
+EXPANDED_ALLZERO_MSOLVE_FINISHED v2one 0 SECONDS 0.4750719589937944 pairs reduced                 1271
+#GM criterion                 69982
+#redundant elements             367
+#rows reduced                  2555
+#zero reductions                907
+max. matrix data               3344 x 6328 (4.992%)
+max. symbolic hash table size  2^13
+max. basis hash table size     2^16
+-----------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+[5][4][2]
+#polynomials to lift             11
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+multi-mod overall(elapsed)      0.07 sec
+learning phase                  0.00 Gops/sec
+application phase               0.00 Gops/sec
+-----------------------------------------
+
+multi-modular steps
+------------------------------------------------------------------------------------------------------
+{1}{2}<100.00%>
+------------------------------------------------------------------------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+Max coeff. bitsize                3
+#primes                           3
+#bad primes                       0
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+CRT     (elapsed)               0.00 sec
+ratrecon(elapsed)               0.00 sec
+-----------------------------------------

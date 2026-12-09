@@ -1,0 +1,30 @@
+.venv/bin/python code/build_pdfs.py
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2025/dev/Debian) 
+ restricted system commands enabled.
+(./as4_plan_ja_20261024_v1.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+[\directlua]:1: module 'luaotfload-main' not found:
+	no field package.preload['luaotfload-main']
+	[kpse lua searcher] file not found: 'luaotfload-main'
+Error in luaotfload: reverting to OT1
+
+! LaTeX Error: File `ltjsarticle.cls' not found.
+
+Type X to quit or <RETURN> to proceed,
+or enter new name. (Default extension: cls)
+
+Enter file name: 
+! Emergency stop.
+<read *> 
+   
+l.2 \newcommand
+             {\DocShort}{研究計画 v1}
+ 275 words of node memory still in use:
+   1 hlist, 1 dir, 39 glue_spec nodes
+   avail lists: 2:12,3:3,4:1
+!  ==> Fatal error occurred, no output PDF file produced!
+Transcript written on as4_plan_ja_20261024_v1.log.
+
+LuaLaTeX failed: /workspace/as4/build/as4_plan_ja_20261024_v1.pass1.txt
+make: *** [Makefile:28: pdf] Error 1

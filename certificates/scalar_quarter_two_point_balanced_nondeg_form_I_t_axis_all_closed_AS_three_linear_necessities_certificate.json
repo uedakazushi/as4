@@ -1,0 +1,220 @@
+{
+  "status": "PASS_ALL_NONZERO_T_AXIS_AS_THREE_LINEAR_NECESSITIES",
+  "scope": "All closed nonzero t on x=y=0: every fixed-projection AS object satisfies threeL. Original rank6/Punit candidates satisfy L0,L2 for all t!=0 and L1 for t(t²-2)!=0; at t²2 exactlytwo projective L1nonzero candidates exist and have A4=37, hence are not AS. No candidate exhaustion for the L1zero subset or full AS4 classification.",
+  "input_sha256": "c7d5d2100c36de236d644d4ab58adeffe4f5b63e19695ce73cff886b87b8f52d",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "fresh_original_source_witnesses": [
+    {
+      "kind": "first",
+      "weight": 1,
+      "target_L_index": 2,
+      "source_count": 378,
+      "denominator_degree": 69,
+      "all_original_V_monomial_rows": 454
+    },
+    {
+      "kind": "first",
+      "weight": 2,
+      "target_L_index": 1,
+      "source_count": 376,
+      "denominator_degree": 72,
+      "all_original_V_monomial_rows": 453
+    },
+    {
+      "kind": "alternative",
+      "weight": 1,
+      "target_L_index": 2,
+      "source_count": 378,
+      "denominator_degree": 113,
+      "all_original_V_monomial_rows": 454
+    },
+    {
+      "kind": "alternative",
+      "weight": 2,
+      "target_L_index": 1,
+      "source_count": 376,
+      "denominator_degree": 95,
+      "all_original_V_monomial_rows": 453
+    }
+  ],
+  "L2_gcd": "t^3",
+  "L1_gcd": "t^3*(t^2-2)",
+  "exact_reflection": "P(Tv)=P(v), L2(Tv)=L0(v)/2, T^2=I",
+  "all_nonzero_t_original_Punit_L0_L2_necessary": true,
+  "all_nonzero_t_squared_not_two_original_Punit_L1_necessary": true,
+  "critical_Pone_scheme_length": 6,
+  "critical_projective_extra_candidates": 2,
+  "critical_extra_candidates_exhausted_by_distinct_six_scaled_points": true,
+  "critical_CAS_input_sha256": "ce026822ed69ee6e64324a2e2389a4747f72331dcdce1760d4d719611b36b518",
+  "critical_CAS_output": "EXACT_CRITICAL_DIM=0\nEXACT_CRITICAL_LENGTH=6\nEXACT_CRITICAL_DONE\n",
+  "critical_extra_original_models": [
+    {
+      "lambda_sign": 1,
+      "t_sign": 1,
+      "P": [
+        "288/125",
+        "-416/125",
+        "0",
+        "0"
+      ],
+      "L_values": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2/15",
+          "2/5"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "all15_original_border_Pfaffians_zero": true,
+      "all256_original_cyclic_coefficients_zero": true
+    },
+    {
+      "lambda_sign": 1,
+      "t_sign": -1,
+      "P": [
+        "288/125",
+        "-416/125",
+        "0",
+        "0"
+      ],
+      "L_values": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-2/15",
+          "-2/5"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "all15_original_border_Pfaffians_zero": true,
+      "all256_original_cyclic_coefficients_zero": true
+    },
+    {
+      "lambda_sign": -1,
+      "t_sign": 1,
+      "P": [
+        "288/125",
+        "416/125",
+        "0",
+        "0"
+      ],
+      "L_values": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2/15",
+          "-2/5"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "all15_original_border_Pfaffians_zero": true,
+      "all256_original_cyclic_coefficients_zero": true
+    },
+    {
+      "lambda_sign": -1,
+      "t_sign": -1,
+      "P": [
+        "288/125",
+        "416/125",
+        "0",
+        "0"
+      ],
+      "L_values": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-2/15",
+          "2/5"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "all15_original_border_Pfaffians_zero": true,
+      "all256_original_cyclic_coefficients_zero": true
+    }
+  ],
+  "all_extra_candidates_non_AS_A4": 37,
+  "all_nonzero_t_original_AS_threeL_necessary": true,
+  "all_nonzero_t_rank6_Punit_threeL_necessary": false,
+  "candidate_exhaustion_under_threeL_claim": false,
+  "limitations": [
+    "t=0 not newly analyzed; existing origin AS classification remains separate.",
+    "Rank6/Punit candidates at t^2=2 need not satisfy L1; they are excluded only by the AS growth requirement.",
+    "Allclosed t-axis AS candidate exhaustion under threeL, full AS4, independent audit and novelty remain open."
+  ],
+  "seconds": 7.6072471819934435
+}

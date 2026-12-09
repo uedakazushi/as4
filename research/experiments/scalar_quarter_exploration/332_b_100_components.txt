@@ -1,0 +1,64 @@
+                     SINGULAR                                 /
+ A Computer Algebra System for Polynomial Computations       /   version 4.4.1
+                                                           0<
+ by: W. Decker, G.-M. Greuel, G. Pfister, H. Schoenemann     \   Jan 2025
+FB Mathematik der Universitaet, D-67653 Kaiserslautern        \  Debian 1:4.4.1+ds-2
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/elim.lib (4.3.2.5,Jul_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/ring.lib (4.4.0.6,Sep_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/primdec.lib (4.4.0.8,Dec_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/modfinduni.lib (4.4.0.0,Dec_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/modular.lib (4.2.0.0,Dec_2020)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/resources.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/parallel.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/tasks.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/absfact.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/triang.lib (4.4.0.6,Oct_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/matrix.lib (4.3.2.3,Aug_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/nctools.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/random.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/polylib.lib (4.4.0.0,Nov_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/general.lib (4.4.0.6,Oct_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/inout.lib (4.1.2.0,Feb_2019)
+DATA_READY
+COMPONENTS 3
+COMP 1
+G[1]=xi6
+G[2]=xi5
+G[3]=xi4
+G[4]=xi3
+H_MOD
+_[1]=0
+_[2]=-xi1*xi2^2
+_[3]=0
+_[4]=0
+_[5]=0
+_[6]=0
+// ** redefining G (ideal G=std(L[j]);print("COMP "+string(j));G;print("H_MOD");reduce(H,G);) work/332_b_100_components.sing:1
+COMP 2
+G[1]=4*xi3*xi5+xi2*xi6
+G[2]=2*xi3*xi4-xi0*xi6
+G[3]=xi2*xi4+2*xi0*xi5
+G[4]=2*xi1*xi3+xi4*xi6
+G[5]=xi1*xi2-2*xi4*xi5
+G[6]=xi0*xi1+xi4^2
+H_MOD
+_[1]=0
+_[2]=0
+_[3]=0
+_[4]=0
+_[5]=0
+_[6]=0
+// ** redefining G (ideal G=std(L[j]);print("COMP "+string(j));G;print("H_MOD");reduce(H,G);) work/332_b_100_components.sing:1
+COMP 3
+G[1]=xi5
+G[2]=xi4
+G[3]=xi3
+G[4]=xi2
+H_MOD
+_[1]=0
+_[2]=0
+_[3]=0
+_[4]=0
+_[5]=-xi0*xi6^2
+_[6]=0
+Auf Wiedersehen.

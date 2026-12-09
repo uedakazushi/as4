@@ -1,0 +1,104 @@
+\section{追加一次条件を一本に絞った二重根一般候補の排除}
+\label{sec:double-single-additional-linear-exclusion}
+
+\begin{theorem}
+第\ref{sec:double-conditional-marker-exclusion}節の幾何学的一般係数と座標を使う。
+元の $P$ 可逆・階数六候補に、式 \eqref{eq:QBDCM2} のうち
+\begin{equation}
+ A_0=0
+ \tag{QBDONE1}\label{eq:QBDONE1}
+\end{equation}
+だけを仮定すれば、$A_1=A_2=0$ も閉候補点で必要となる。
+従って、この一本の追加仮定下の元候補は集合として正確に四幾何学的点であり、
+全て対象 AS 代数ではない。両中山符号で成立する。
+$A_0$ が全元候補に必要であること、候補スキームの被約性、
+全閉係数での結論は主張しない。
+\end{theorem}
+
+\begin{proof}
+基底体を $K=\mathbb Q(\kappa,\tau)$ とする。
+元の核、交代行列、十五二次必要式 $Q_\alpha$ と $P$ を作り直す。
+元の三構成一次式は既証の一般二重根必要条件を使う。
+$A_0$ の $U_7$ 係数は $D=12\kappa(\kappa-1)$ なので、この座標を解いて
+八自由座標 $v=(v_0,\ldots,v_7)$ を取る。
+残る八座標の順序は $U_0,U_1,U_2,U_3,U_4,U_5,U_6,U_8$ とし、それらを $Dv$ に対応させる。
+$A_1,A_2$ の引き戻しから非零パラメータ内容を除くと、
+\begin{equation}
+\begin{aligned}
+ M_0={}&-\kappa(\kappa+5)v_0+3(\kappa-1)v_1
+       +2(\kappa-1)(\kappa-2)v_3\\
+ &+4(5\kappa+4)v_4-8(\kappa+2)v_5
+       -2(11\kappa+1)v_6-2\kappa(\kappa-1)v_7,\\[2pt]
+ M_1={}&-\kappa(\kappa+2)(\kappa+3)v_0+3(\kappa-1)v_2\\
+ &+(\kappa-1)(2\kappa^2+2\kappa-3)v_3
+       +4(5\kappa^2+10\kappa+3)v_4\\
+ &-2(4\kappa^2+17\kappa+3)v_5
+       -4\kappa(7\kappa+5)v_6-2\kappa^2(\kappa-1)v_7
+\end{aligned}
+\tag{QBDONE2}\label{eq:QBDONE2}
+\end{equation}
+を得る。二式の表示は元の係数表と厳密に照合する。
+
+$(M_0,M_1)$ と他の六座標に変える。
+二式を零にした六空間上で、十五二次式の行空間は階数十である。
+選択十式との全係数比較から、五つの独立な二次式の結合
+$F_i\in(M_0,M_1)$ を作る。ここでは $M_0=M_1=0$ を候補への仮定にしていない。
+$F_i=m_0B_i+m_1D_i$ と書き、$m_i=M_i$、$u=m_0/m_1$ として、
+五つの線形方程式 $uB_i+D_i=0$ と $m_0-u m_1=0$ の
+$6\times8$ 行列 $E(u)$ を作る。
+$K(u)$ 上での厳密消去により
+\begin{equation}
+ \operatorname{rank}E=6,\qquad
+ \ker E=\langle X_0(u),X_1(u)\rangle,\qquad
+ (X_j)_{m_0}=(X_j)_{m_1}=0
+ \tag{QBDONE3}\label{eq:QBDONE3}
+\end{equation}
+を確認する。
+
+全二十八個の六次小行列式の最大公約数は、$K$ の非零元倍を除き
+\begin{equation}
+\begin{aligned}
+ f_1f_2f_3^2,\qquad f_1={}&(\kappa+1)u-1,\\
+ f_2={}&(\kappa^3-\kappa^2\tau+3\kappa^2-\kappa\tau-\kappa-3)u
+               -\kappa^2+3\kappa\tau+1,\\
+ f_3={}&\kappa((\kappa+1)\tau-8\kappa-4)u+8\kappa-2
+\end{aligned}
+\tag{QBDONE4}\label{eq:QBDONE4}
+\end{equation}
+である。最後の行が恒等的に零になる一小行列式も、この一覧に含む。
+三つの根は $K$ 上で有限かつ相異なる。
+式 \eqref{eq:QBDONE3} により $m_0,m_1$ の行は一般行空間に入り、
+それらを加えた全七次小行列式は $K[u]$ 上で恒等的に零である。
+従って $f_1f_2f_3\ne0$ で行列の階数が六である限り、閉値でも同じ行空間包含が成立する。
+この領域で $m_1\ne0$ の候補はない。
+$u=\infty$ でも先頭係数行列の階数六と、両標識行の包含を厳密に確認する。
+従って $m_1=0,m_0\ne0$ という無限遠の場合も生じない。
+
+残る三つの有理根で元の行列を作り直す。その階数は順に $5,5,4$ であり、
+核の次元は $3,3,4$ となる。核の自由座標をそれぞれ $z$ と書く。
+元の全十五二次式と $P,m_1$ を核上へ引き戻し、次数四の恒等式
+\begin{equation}
+ D_i\,P m_1=\sum_{\alpha,\beta\le\gamma}
+       N^{(i)}_{\alpha\beta\gamma}\,Q_\alpha z_\beta z_\gamma,
+ \qquad D_i\in\mathbb Q[\kappa,\tau]\setminus\{0\}
+ \tag{QBDONE5}\label{eq:QBDONE5}
+\end{equation}
+を検証する。選択源の数は順に $14,14,30$、再乗算する全単項式行の数は
+\begin{equation}
+ 15,\qquad15,\qquad35
+ \tag{QBDONE6}\label{eq:QBDONE6}
+\end{equation}
+である。係数は入力の有限リテラルに固定し、毎回元の $N,C,Q,P$ と核を作り直して、
+全行・全 $\kappa,\tau$ 係数を再乗算する。
+選択した正方小行列だけの一致を証明とはしない。
+$D_i$ は一般係数体の単元なので、全例外でも $P$ 可逆なら $m_1=0$ となる。
+重複して現れる因子 $f_3^2$ についても、ここで扱うのは閉点である。
+
+これで全候補点で $M_0=M_1=0$、従って $A_1=A_2=0$ を得る。
+第\ref{sec:double-conditional-marker-exclusion}節を適用すると、候補点は正確に四つで全て非対象となる。
+三例外の有理関数分母を任意の閉係数で単元とは仮定していない。
+また、$u$ の重複因子を含む無限小方向の消去や、候補スキームの被約性は結論しない。
+\end{proof}
+
+残る課題は、この一本の $A_0$ の元候補全体での必要性、その例外係数、
+他の第一形式・射影形式、独立監査、新規性確認と全 AS 四次元分類である。

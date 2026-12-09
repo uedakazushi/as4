@@ -1,0 +1,34 @@
+[
+  {
+    "case": "abfront",
+    "singular_version": "4.4.1",
+    "script_sha256": "043fa16dc2bb6d361260c1ddfcf4d11c39dc9782bdfbcbb068b29272a2bc8f8a",
+    "script": "certificates/scalar_quarter_c0_Q01_initial_necessity/abfront.sing",
+    "primitive_quartic_count": 406,
+    "unit": true,
+    "substitutions": {
+      "14": "1",
+      "7": "0"
+    },
+    "necessary_targets": []
+  },
+  {
+    "case": "aafront",
+    "singular_version": "4.4.1",
+    "script_sha256": "39f2bc79cf0bf7688413cc77ec34e52220358bb4f0ad9d2328c56743eafeda17",
+    "script": "certificates/scalar_quarter_c0_Q01_initial_necessity/aafront.sing",
+    "primitive_quartic_count": 364,
+    "unit": false,
+    "substitutions": {
+      "14": "0",
+      "7": "1"
+    },
+    "necessary_targets": [
+      "v13",
+      "v19",
+      "v18**2",
+      "v17**2 + 4*v17 + 2",
+      "v10 - v17*v6"
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "dependencies": [
+    {
+      "path": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_family_isomorphism.json",
+      "sha256": "05c00809f2ec60a235dfc6830332f909f5fd3ea2be79688e50895f269a422b18"
+    },
+    {
+      "path": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_FAMILY_ISOMORPHISM.tex",
+      "sha256": "9d47c7a74d456e59b8d6d463cc1ef3394594efd4e00b36d81ae472ccc2442c4a"
+    },
+    {
+      "path": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_COVER_IRREDUCIBILITY.tex",
+      "sha256": "536e0f3b3d30d0ed91e60120cdfd61b0113a6b389ddd33045c47e6ebf9a2950d"
+    },
+    {
+      "path": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_TWELVE_SHEET_MONODROMY.tex",
+      "sha256": "d891690fb358da981ca9fa68bfc5549fa313b6c1067942f6fe85c15f24616eb7"
+    }
+  ],
+  "rotation_weights_x_y_t_h": [
+    2,
+    4,
+    3,
+    4
+  ],
+  "group_order": 12,
+  "invariants": [
+    "x*y",
+    "x^3+y^3",
+    "t^2"
+  ],
+  "coordinate_names": [
+    "u",
+    "v",
+    "w"
+  ],
+  "projection_branch_polynomial": "w*(v^2-4*u^3)",
+  "jacobian": "6*t*(y^3-x^3)",
+  "fixed_field_degrees": {
+    "M_over_U": 12,
+    "F_over_M": 12,
+    "F_over_E": 12,
+    "E_over_U": 12,
+    "L_over_U": 36,
+    "L_over_B": 12,
+    "B_over_U": 3,
+    "E_over_B": 4
+  },
+  "descended_monodromy_group": "S4 wr S3",
+  "descended_monodromy_order": 82944,
+  "scope": "Polynomial invariants and all closed orbits of the explicit D12 parameter action. Generic constructed-family isomorphism quotient only; no all-closed AS quotient or additional special normalizers classified.",
+  "descended_cubic_generator": "h^3+h^(-3)-2",
+  "descended_cubic_polynomial": "q^3+(6*u-v)*q^2+(u^3+9*u^2-3*u*v)*q+4*u^3-v^2",
+  "descended_cubic_discriminant_at_u0_v1": -31
+}

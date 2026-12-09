@@ -1,0 +1,72 @@
+{
+  "cases": [
+    {
+      "case": "finite_generic",
+      "free": [
+        "v8",
+        "v9",
+        "v10",
+        "v13"
+      ],
+      "solutions": {
+        "v2": "0",
+        "v3": "-(2*ell*v10 + ell*v8 - 2*r*v10 - 4*r*v13 + r*v8 - 2*v9)/(2*r*(-ell + r))",
+        "v4": "-(2*ell**2*v10 - ell**2*v8 - 2*ell*r*v10 - 4*ell*r*v13 + 3*ell*r*v8 - 2*r*v9)/(2*r*(-ell + r))",
+        "v5": "(-2*ell**2*v10 + ell**2*v8 + 2*ell*r*v10 - 4*ell*r*v13 + ell*r*v8 - 4*ell*v9 + 2*r*v9)/(4*r*(-ell + r))",
+        "v7": "0"
+      },
+      "scope": "Genericcoefficientfield;denominatorboundariesneedchecking"
+    },
+    {
+      "case": "plus",
+      "free": [
+        "v5",
+        "v9",
+        "v10",
+        "v13"
+      ],
+      "solutions": {
+        "v2": "0",
+        "v3": "-(-2*r*v10 + 2*r*v5 - v9)/r**2",
+        "v4": "-(-2*r*v10 + 2*r*v13 + 2*r*v5 - v9)/r",
+        "v7": "0",
+        "v8": "(2*r*v13 + v9)/r"
+      },
+      "scope": "Genericcoefficientfield;denominatorboundariesneedchecking"
+    },
+    {
+      "case": "minus",
+      "free": [
+        "v8",
+        "v9",
+        "v10",
+        "v13"
+      ],
+      "solutions": {
+        "v2": "0",
+        "v3": "(2*r*v10 + 2*r*v13 + v9)/(2*r**2)",
+        "v4": "(-2*r*v10 - 2*r*v13 + 2*r*v8 + v9)/(2*r)",
+        "v5": "-(2*r*v10 - 2*r*v13 - 3*v9)/(4*r)",
+        "v7": "0"
+      },
+      "scope": "Genericcoefficientfield;denominatorboundariesneedchecking"
+    },
+    {
+      "case": "infinity",
+      "free": [
+        "v5",
+        "v9",
+        "v10",
+        "v13"
+      ],
+      "solutions": {
+        "v2": "0",
+        "v3": "2*v10/r",
+        "v4": "2*(2*r*v10 - 2*r*v13 + r*v5 - v9)/r",
+        "v7": "0",
+        "v8": "2*v10"
+      },
+      "scope": "Genericcoefficientfield;denominatorboundariesneedchecking"
+    }
+  ]
+}

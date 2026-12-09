@@ -1,0 +1,36 @@
+\subsection{片側比率の加法対応の全排除}
+\label{subsec:first-i-ex300-shifted-one-sided-empty}
+非例外対角域の元 AS 候補で $k^2=-1$, $j=2-k$ は起こらない。
+標識の交換により $j^2=-1$, $k=2-j$ も起こらない。
+
+\begin{proof}
+$Aa=1$ は節\ref{subsec:first-i-ex297-shifted-one-sided-reciprocal}で除外した。
+残る $Aa\ne1$ では共役により $k=i$, $j=2-i$ とする。
+節\ref{subsec:first-i-diagonal-direct297-endpoint-parent-graph}の
+$d,b$ の和と積を $A',B'$ とし、$V,X$ と合わせて四座標を取る。
+節\ref{subsec:first-i-diagonal-direct294-two-ratio-curves}で作った元の三つの
+一次式の余因子から $n,uC,uc$ を復元する。共同位相の零始まり
+第 $1,5$ 組にこれらを入れる。さらに $Q_{10}$ と $Q_j$, $j=1,0,2$ の
+定数項・$Y$ 項から三つの二次小行列式を作る。$Q_{10}$ の $Y$ 係数は
+全元点で単元である。節\ref{subsec:first-i-ex299-shifted-one-sided-finite}と同じく、
+この計五式のそれぞれで $d,b$ を入れ替えた対称部と交代部を取り、
+さらに両親を交換する。こうして得た二十式はすべて元点で消える。
+
+これらに変数乗算二十九回と $\mathbb Q(i)$ 上の一次結合五十九回を行い、
+途中で証明済み単元による整除を五十七回用いると定数 $1$ を得る。
+使用する単元は
+\[
+ B',\quad V,\quad X,\quad (A')^2-4B',\quad X^2+A'X+B',\quad
+ X+1,\quad X+B',\quad V^2-B',\quad (k^2-1)(X+1)-2k .
+\]
+判別式は $(d-b)^2$、第五の式は $(X+d)(X+b)$ である。
+$X+B'$ は第二親の $X_z+1$ の $B'$ 倍、
+$V^2-B'$ の非零性は $Aa\ne1$ から従う。最後の式は元位相グラフの
+$(k^2-1)(X+\alpha_k)$ である。各式の単元性は同じ端点復元で全閉値に及ぶ。
+
+\path{code/verify_first_I_ex300_shifted_one_sided_empty.py} は元方程式から
+二十式を再構成し、\path{certificates/first_I_ex300_shifted_one_sided_empty.json.gz}
+の全 $165$ 節点を $\mathbb Q(i)[A',B',V,X]$ で検証する。
+各整除では取り除いた因子を掛け直した多項式が直前の節点に等しいことも
+検査する。最後の節点は $1$ であり、この領域に元点は存在しない。
+\end{proof}

@@ -1,0 +1,10 @@
+2026-11-04T22:29:52.343813+00:00
+    PID STAT     ELAPSED     TIME   RSS COMMAND
+  41504 T       08:42:55 00:00:44 12076 .venv/bin/python -u work/5899_run_conditional_reconstruction.py
+  41505 Z       08:42:55 11:29:45     0 [5896_conditiona] <defunct>
+  41506 Z       08:42:55 07:12:27     0 [5896_conditiona] <defunct>
+  54695 Tl         18:50 00:20:16 3714140 /workspace/as4/work/5896_conditional_reconstruct /workspace/as4/work/6108_global_five_basis456.bin coefficients.txt
+  54930 Tl         14:08 00:10:51 99452 /workspace/as4/work/5896_conditional_reconstruct /workspace/as4/work/6116_global_five_basis456.bin coefficients.txt
+  55311 S          05:41 00:00:08 199336 .venv/bin/python -u work/6118_native_global_five_replay_manager.py
+  55434 Rl         03:39 00:04:59 204196 work/6121_native_univariate_reconstruct work/6116_global_five_basis456.bin work/6121_frame6116_proposal.txt work/6121_frame6116_proposal.json 1025 32
+  55515 S          00:04 00:00:04 18700 .venv/bin/python -u work/6124_checkpoint_global_closed_reduction.py

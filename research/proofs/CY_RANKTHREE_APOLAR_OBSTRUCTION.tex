@@ -1,0 +1,112 @@
+\clearpage
+\section{列係数階数三の必要条件と非Koszul例}\label{sec:cy-rankthree-apolar-obstruction}
+一般の五つの列行列を
+$M_i=\left(\begin{smallmatrix}f_i&h_i\\h_i&g_i\end{smallmatrix}\right)$と書き、
+\[
+ \mathcal T=\begin{pmatrix}
+ f_0&f_1&f_2&f_3\\f_1&f_2&f_3&f_4\\
+ h_0&h_1&h_2&h_3\\h_1&h_2&h_3&h_4\\
+ g_0&g_1&g_2&g_3\\g_1&g_2&g_3&g_4
+ \end{pmatrix}
+\]
+と置く。前節の行列式判定をこの行列の階数条件へ拡張すると、必要条件は得られるが十分ではない。
+
+\begin{proposition}\label{prop:cy-rankthree-apolar-necessary}
+$\dim U=3$とする。次の二条件は同値である。
+\begin{enumerate}
+\item $\operatorname{rank}\mathcal T<4$。
+\item ある可換二平面$L_{(u:v)}=\Span(ua+vc,ub+vd)$について、
+$U\cap\operatorname{Sym}^2L_{(u:v)}\ne0$。
+\end{enumerate}
+これらが成り立つ候補の大域次元は無限である。
+従って本研究の正則対象では$\operatorname{rank}\mathcal T=4$が必要となる。
+\end{proposition}
+\begin{proof}
+前節と同じHankel行列$H_f,H_h,H_g$を用いる。
+任意の$r=(r_0,r_1,r_2)^{\mathsf T}$に対して
+$Q_r=r_0q_1+r_1q_3+r_2q_2$と置く。
+その$(a,c)$部分の係数は$H_fr$、$(b,d)$部分は$H_gr$、混合部分は$H_hr$である。
+具体的に$(H_fr)_1$は$ac$の係数の半分であり、
+$(H_hr)_1$は$ad,bc$の各係数の半分である。
+従って$Q_r\in\operatorname{Sym}^2L_{(u:v)}$であることは、
+三ベクトル$H_fr,H_hr,H_gr$が全て
+$w=(u^2,uv,v^2)^{\mathsf T}$に比例することと同値である。
+
+前節の三次式因子分解と恒等式を三つのHankel行列へ同時に適用すれば、
+\[
+ \mathcal T
+ \begin{pmatrix}-vr_0\\ur_0-vr_1\\ur_1-vr_2\\ur_2\end{pmatrix}
+ =\begin{pmatrix}DH_fr\\DH_hr\\DH_gr\end{pmatrix},
+ \qquad D=\begin{pmatrix}-v&u&0\\0&-v&u\end{pmatrix}
+\]
+となる。$\ker D=kw$であることと、任意の非零二変数三次式が一次因子を持つことから、
+二条件は同値である。$\dim U=3$により、得られた$r\ne0$から$Q_r\ne0$が従う。
+
+$L_{(u:v)}$内の二元は交換する。非零二変数二次式$Q_r$を代数閉体上で因数分解する。
+平方なら実際の関係空間に非零平方$\ell\otimes\ell$が入り、
+二つの独立な因子なら対称関係と交換子から
+$\ell\otimes m,m\otimes\ell$がともに入る。
+前者の反復語、または後者の交互語は、全ての次数$n$で
+\[
+ \bigcap_{i=0}^{n-2}V^{\otimes i}\otimes R\otimes V^{\otimes(n-i-2)}
+\]
+の非零元となる。これは二次代数の対角Tor部分
+$\operatorname{Tor}^A_n(k,k)_n$に一致する。
+この一致自体にはKoszul性を仮定しない。
+従って任意に高い次数でTorが非零となり、大域次元は無限である。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-rankthree-apolar-not-sufficient}
+列係数階数三、$\operatorname{rank}\mathcal T=4$、トップの三flattening階数が$4,6,4$であり、
+二次双対がHilbert級数$(1+t)^4$のFrobenius代数であるにもかかわらず、
+元の代数がKoszulでない例が存在する。
+\end{proposition}
+\begin{proof}
+次の整数行列を取る。
+\[
+ M_0=\begin{pmatrix}1&1\\1&1\end{pmatrix},\qquad
+ M_1=M_2=M_4=\begin{pmatrix}1&1\\1&0\end{pmatrix},\qquad
+ M_3=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\]
+これらは対称$2\times2$行列の三次元空間を張る。
+このとき
+\[
+ \mathcal T=\begin{pmatrix}
+ 1&1&1&0\\1&1&0&1\\1&1&1&1\\1&1&1&1\\1&0&0&0\\0&0&0&0
+ \end{pmatrix}
+\]
+であり、第一・二・三・五行の四次小行列式は1である。
+三つの対称関係は、可換多項式表示で
+\begin{align*}
+ q_1&=a^2+2ab+2ac+2ad+b^2+2bc+c^2+2cd,\\
+ q_2&=a^2+2ab+2ad+2bc+c^2+2cd,\\
+ q_3&=a^2+2ab+2ac+2ad+2bc+2cd
+\end{align*}
+となる。これらを対称テンソルへ持ち上げ、前節までと同じ三交換子を加える。
+対応する巡回トップのflattening階数は厳密計算で$4,6,4$となる。
+
+二次双対$E$の十関係は、この六関係の直交補として有理数上で求める。
+全ての位置へ全関係を挿入した元の行列を使い、各次数の商を直接計算した。
+結果と元の代数$A$の結果は
+\[
+ \begin{array}{c|rrrrrr}
+ n&0&1&2&3&4&5\\\hline
+ \dim E_n&1&4&6&4&1&0\\
+ \dim A_n&1&4&10&20&35&57
+ \end{array}
+\]
+である。$E_5=0$と次数一生成性から、それより高い次数も零となる。
+$E_i\times E_{4-i}\to E_4$の三つの積対合の行列式は全て非零であり、
+Frobenius性を確認した。またトレースは次数四のgraded-symmetricなものである。
+証明書には全双対関係、基底語、行列階数と対合の全成分を記録した。
+
+特に$A_5$を求める元の関係行列は$1536\times1024$、有理数上の階数は967である。
+したがって$\dim A_5=57$は、有限体からの推定でも逐次商の近似でもない。
+もし$A$または$E$がKoszulなら、二次双対性によるHilbert級数の積公式から
+$H_A(t)=(1-t)^{-4}$となり、$\dim A_5=56$でなければならない。
+この矛盾から両者の非Koszul性と、所定のAS正則対象でないことが従う。
+\end{proof}
+
+この例は、可換二平面上の二次関係による障害を全て除いた後にも、
+高次のKoszul障害が残ることを示す。一般層の正則性判定を解決するものではない。
+独立監査と新規性の調査は未了である。

@@ -1,0 +1,213 @@
+\clearpage
+\section{共有Segre型の\texorpdfstring{$b^2+c^2$}{b2+c2}追加射影と階数四部分の完結}
+\label{sec:cy-one-commutator-shared-two-squares-complete}
+$U_0=\langle a^2,ab,ac,bc\rangle$、$U=U_0+k(b^2+c^2)$、すなわち$S3\_b2\_c2$を分類する。
+
+\begin{theorem}\label{thm:cy-one-commutator-shared-two-squares-complete}
+この標識付き対称射影のAS正則対象は、次の六関係を持つ唯一の同型類で尽くされる。
+\[
+\begin{aligned}
+ ba&=ab,&ca&=ac+\tfrac18a^2,\\
+ da&=ad+\tfrac18a^2+2ac,&cb&=bc-\tfrac14ab,\\
+ db&=bd+\tfrac12ab-4bc,&dc&=cd-\tfrac1{64}a^2+b^2+c^2.
+\end{aligned}\tag{TWS1}
+\]
+これは二次PBW、Koszul、四次元AS正則かつCYであり、Hilbert級数は$(1-t)^{-4}$である。
+全次数付き自己同型は、共通の非零スカラー倍を除いて
+\[
+ \operatorname{diag}(1,\epsilon,1,1)
+ \begin{pmatrix}1&0&Q&8Q^2\\0&1&0&0\\0&0&1&16Q\\0&0&0&1\end{pmatrix},
+ \qquad\epsilon=\pm1,\quad Q\in k
+ \tag{TWS2}
+\]
+で尽くされる。従って$\operatorname{Aut}_{\rm gr}A\cong\mathbb G_m\times\mathbb G_a\times C_2$である。
+\end{theorem}
+
+\begin{proof}
+全混合核は(SOS3)から三成分を
+\[
+ B_{2,3}=x_{10}-2x_{13},\qquad B_{2,5}=2x_{15},\qquad B_{3,5}=2x_{17}
+ \tag{TWS3}
+\]
+と変更したもので、152の核と一致する。
+$A,C_0,J,D$と実関係行列の作り方は前節と同じである。
+
+\paragraph{連続交換子位置の網羅}
+全標識付き安定化群は(SOS4)に$t=\epsilon s$、$\epsilon=\pm1$を課した群と、
+その$b,c$交換との合成である。
+追加二次形式の二係数を等しく保つことから$t^2=s^2$が従い、平行移動は全て許される。
+対称部分の規格化係数は$\eta=\epsilon r^2s^2$なので、実交換子への作用は
+\[
+ \beta\longmapsto\frac1{\epsilon r^2}\bigwedge\nolimits^2N(\beta).
+ \tag{TWS4}
+\]
+$W=\langle a,b,c\rangle$として$\beta=\beta_0+v\wedge d$と書く。
+$v=0$なら$bc$成分の有無により$bc$または$ab+\kappa ac$へ移せる。
+ここで$\kappa\in k$は任意であり、$ab$成分が零の位置は$b,c$交換で含まれる。
+$v\ne0$なら$a$または$b+\kappa c$へ移せる。
+$d$の平行移動で$\beta_0$を$\bigwedge^2W/(v\wedge W)$へ落とし、
+その係数が零か非零かで分ける。非零係数は残る対角自由度で1に規格化できる。
+従って次の六つの支持族が全候補を覆う。
+\[
+ bc,\quad ab+\kappa ac,\quad ad,\quad ad+bc,\quad
+ bd+\kappa cd,\quad bd+\kappa cd+ac,\qquad\kappa\in k.
+ \tag{TWS5}
+\]
+$\kappa$の符号変更と非零時の逆数への変更は群作用で可能だが、以下では全$\kappa$を保持し、
+その商を一般点だけで扱うことはしない。
+
+\paragraph{$ad$、$ad+bc$、$bc$と内部位置}
+$ad$と$ad+bc$の全Schurイデアルは$\mathbb Q$上でともに単位イデアルであり、候補自体が存在しない。
+$bc$のSchur行列は215と一致し、$x_{11}=0$の後に$\gamma^2,x_8^3$を含む。
+従って$\gamma=x_8=x_{11}=0$となる。
+このとき$a=b=0$で実関係を射影すると$c^2$だけが残るため、
+商は$k\langle c,d\rangle/(c^2)$である。
+$d^2,cd$を$n$個連結した$2^n$語が独立なので、指数成長により全排除される。
+
+$ab+\kappa ac$ではSchur成分に$2x_{11}^2$と$-4x_{11}x_2+4x_5x_8$があり、
+$x_{11}=0$、$x_5x_8=0$となる。
+$\gamma=0$では、$x_5=x_8=0$なら同じ指数成長の商で排除できる。
+$x_5\ne0$ならSchur式から
+\[
+ x_8=x_{12}=0,\qquad x_{10}=2,\qquad\kappa x_9=2
+ \tag{TWS6}
+\]
+を得る。このとき実関係の第一列から実交換子の$2x_9$倍を引くと$a^2$になる。
+$x_8\ne0$なら
+\[
+ x_5=x_{12}=0,\qquad x_9=2\kappa,\qquad x_{10}=2\kappa^2
+ \tag{TWS7}
+\]
+となり、第一列から実交換子の$4\kappa$倍を引けば$a^2$になる。
+いずれも補題\ref{lem:no-relation-path}で排除される。
+検証器は$Yx_5-1$および$Yx_8-1$による飽和で、全$\kappa$についてこれらの帰結を確認する。
+
+$\gamma\ne0$では、Schur成分$-\gamma-x_{10}x_5+\kappa x_5x_9$から$x_5\ne0$となる。
+従って$x_8=0$であり、別の成分$-\gamma\kappa$から$\kappa=0$を得る。
+この唯一残る位置は後で扱う。
+
+\paragraph{外部位置の一般部分}
+二つの支持族$bd+\kappa cd$、$bd+\kappa cd+ac$に対し、実変換
+\[
+ b\mapsto b+\kappa qa,\qquad c\mapsto c-qa
+ \tag{TWS8}
+\]
+は交換子の規格化を保ち、全巡回係数空間で
+\[
+ x_{11}\longmapsto x_{11}+2q(\kappa^2-1)
+ \tag{TWS9}
+\]
+と作用する。従って$\kappa^2\ne1$なら$x_{11}=0$へ移せる。
+この規格化の後、$Y(\kappa^2-1)-1$で飽和した全Schurイデアルを計算する。
+分解位置では$\gamma=0$を加え、非分解位置では$\gamma=0$が式から従う。
+$mu=0,1$をそれぞれの位置に対応させると、全候補は
+\[
+\begin{gathered}
+ x_3=L,\quad x_4=x_6=H,\quad x_7=M,\quad x_{12}=m,\quad x_9=2\mu,\\
+ x_{14}=\mu,\quad x_{17}=1,\quad x_{18}=\kappa,\qquad
+ HL=HM=0,\quad LM+H^2=-1/16,
+ \qquad\text{他の }x_j,\gamma=0
+\end{gathered}\tag{TWS10}
+\]
+となる。この全関係行列で、最後の関係と$bc$を対称射影に持つ関係の2倍の和は正確に$(b+c)^2$である。
+従って全$\kappa^2\ne1$、全$L,H,M,m$が平方関係で排除される。
+
+分解位置で$\gamma\ne0$の残りを$Y\gamma(\kappa^2-1)-1$で飽和すると、$\kappa=0$が必須であり、全候補は
+\[
+ x_0=\gamma/4,\quad x_3=\gamma^2m,\quad x_5=-2\gamma^2,\quad
+ x_{10}=1/(4\gamma),\quad x_{12}=m,\quad x_{17}=1,
+ \qquad\text{他の }x_j=0
+ \tag{TWS11}
+\]
+となる。実関係の$\mathbb Q(\gamma,m)$上の計算は$\dim A_3=21$を与える。
+元の三次関係行列のより大きな全小行列式が恒等的に零なので、全$\gamma\ne0$、全$m$で$\dim A_3\ge21$となり全排除される。
+
+\paragraph{特別な値$\kappa=\pm1$}
+実対角変換$\operatorname{diag}(1,1,-1,-1)$は、両支持族とも$\kappa$を$-\kappa$へ移す。
+従って$\kappa=1$での候補帰着を確認すれば十分である。
+分解位置ではSchur成分$-4x_{11}^2$から$x_{11}=0$となる。
+その後の全基底は$\gamma^2,x_5^2,x_8^2$を含み、$\gamma=x_5=x_8=0$が従う。
+
+非分解位置では、$x_{11}=0$を初めから仮定してはならない。
+全Schur式に$Yx_{11}-1$を加えたイデアルが単位イデアルになることを$\mathbb Q$上で確認する。
+従って全候補で$x_{11}=0$である。
+その後の全基底には$\gamma,x_5-x_8,x_8^2$が含まれ、同じく$\gamma=x_5=x_8=0$となる。
+
+両位置、両符号について、この帰結を実関係行列へ代入すると
+\[
+ R_5+2\kappa R_3=(b+\kappa c)^2
+ \tag{TWS12}
+\]
+が恒等的に成立する。ここで$R_3$は$bc$を、$R_5$は$b^2+c^2$を対称射影に持つ列であり、
+最後の交換子の$bd$係数をpivotに取っている。
+従って特別な二値も全排除される。一般部分の消去で割った$\kappa^2-1$の零点を省略していない。
+
+\paragraph{唯一の正則候補と全変換}
+内部位置$ab$、$\gamma\ne0$で残る全候補を$Y\gamma-1$で飽和すると、
+\[
+\begin{gathered}
+ x_0=u,\quad x_1=hv/4,\quad x_2=-\gamma v/16,\quad x_3=p,\quad
+ x_4=h,\quad x_5=-\gamma/4,\\
+ x_7=v,\quad x_{10}=4,\quad x_{13}=1,
+ \qquad\text{他の }x_j=0
+\end{gathered}\tag{TWS13}
+\]
+を得る。ここで$\gamma\ne0$、$u,p,h,v$は全て任意で、全Schur式への逆代入も成立する。
+全単冪行列
+\[
+ N=\begin{pmatrix}1&P&Q&R\\0&1&0&S\\0&0&1&T\\0&0&0&1\end{pmatrix}
+\]
+の実作用は
+\[
+\begin{gathered}
+ v'=v+6P,\qquad p'=p+2P-\gamma S/4,\qquad h'=h+4Q-\gamma T/4,\\
+ u'=u+P^2-3\gamma PS/8+Pp-Q^2-Qh/2+\gamma R/8-\gamma Sv/16,\\
+ \gamma'=\gamma.
+\end{gathered}\tag{TWS14}
+\]
+従って$P,S,T,R$を選んで$v,p,h,u$を全て零にできる。
+$ab$の規格化を保つ対角部分は
+$\operatorname{diag}(r,\epsilon r,r,\delta)$で、
+\[
+ (\gamma,p,v,u,h)\longmapsto(\delta\gamma/r,\epsilon p,\epsilon v,u,h).
+ \tag{TWS15}
+\]
+これで$\gamma=1$へ規格化でき、全候補が一つの標準形となる。
+標準形の安定化条件は$\delta=r$、$P=S=0$、$T=16Q$、$R=8Q^2$である。
+$b,c$交換は$ab$を$ac$へ移すので安定化群には入らない。
+全標識付き群を既に尽くしたため、これが全自己同型である。
+単冪部分は$Q$の加法で合成し、符号行列と可換なので(TWS2)の直積構造を得る。
+
+\paragraph{正則性}
+(TWS13)で$\gamma=1$、$u=p=h=v=0$とすると(TWS1)が得られる。
+$a<b<c<d$の降順二文字係数小行列式は$-4$で、四つの三文字重なりが全て解決される。
+従って二次PBW、Koszul性とHilbert級数$(1-t)^{-4}$を得る。
+全巡回行列の最後の三位置の交代化は$6\gamma$倍の体積形式であり、第一flatteningは階数4である。
+実六関係行列は(SOS16)と同じ完全な中間対を持ち、その行列式は$-1/16$。
+PBWから二次双対のHilbert列は$(1,4,6,4,1)$なので、Frobenius性とKoszul双対判定により四次元AS正則性が従う。
+巡回条件から中山自己同型は恒等である。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-one-commutator-rankfour-complete}
+CY型で交換子部分が一次元、対称flatteningの階数が4の場合の分類は、
+存在条件、全特殊値、全同型条件および全次数付き自己同型群を含めて完了した。
+\end{corollary}
+\begin{proof}
+定理\ref{thm:cy-one-commutator-sixteen-projections}は内在的な組$(U_0,U)$の相異なる全16射影を与える。
+五つの非共有型と十一の共有型を、追加二次式 $q$ ごとに照合すると次の通りである。
+\begin{center}
+\begin{tabular}{l|l|l}
+射影型 & 追加二次式 $q$ & 左と同じ順の証明先\\\hline
+非共有 & $a^2,\ ab,\ a^2+c^2,\ a^2+cd,\ ab+cd$ & \ref{cor:cy-segre-square-full-projection-complete}、\ref{cor:cy-segre-split-full-projection-complete}、\ref{cor:cy-two-squares-full-projection-complete}、\ref{cor:cy-square-split-full-projection-complete}、\ref{cor:cy-double-split-projection-complete}\\
+共有 & $d^2,\ d^2+b^2,\ d^2+b^2+c^2$ & \ref{thm:cy-one-commutator-shared-square-exclusion}、\ref{thm:cy-one-commutator-shared-ranktwo-square-complete}、\ref{thm:cy-one-commutator-shared-rankthree-square-complete}\\
+共有 & $ad,\ ad+b^2,\ ad+b^2+c^2$ & \ref{thm:cy-one-commutator-split-conic-complete}、\ref{thm:cy-one-commutator-shared-parabolic-square-complete}、\ref{thm:cy-one-commutator-shared-parabolic-two-squares-complete}\\
+共有 & $bd,\ bd+c^2,\ (b+c)d$ & \ref{thm:cy-one-commutator-shared-tangent-product-complete}、\ref{thm:cy-one-commutator-shared-tangent-square-complete}、\ref{thm:cy-one-commutator-shared-sum-product-exclusion}\\
+共有 & $b^2,\ b^2+c^2$ & \ref{thm:cy-one-commutator-shared-one-square-complete}、\ref{thm:cy-one-commutator-shared-two-squares-complete}\\
+\end{tabular}
+\end{center}
+異なる標識付き射影は同型で混同されない。
+\end{proof}
+
+検証器\texttt{verify\_cy\_one\_commutator\_shared\_two\_squares\_complete.py}は、
+全係数核、各飽和、全巡回空間でのshear、実平方関係、全パラメータの三次障害、全変換、PBWとFrobenius条件を確認する。
+対称階数5の排除は系\ref{cor:cy-one-commutator-rankfive-excluded}に従う。

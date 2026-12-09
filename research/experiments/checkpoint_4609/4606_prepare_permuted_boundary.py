@@ -1,0 +1,2 @@
+from pathlib import Path
+s=Path('work/4602_direct_boundary_M4.py').read_text();s=s.replace("for tag,c in [('zero',0),('one',1)]:","for tag,c in [('zero_permuted',0)]:");old="sub=[n]+w+[-c*w[0]];Q=";new="perm=[4,0,7,2,5,1,6,3];ww=[w[j]for j in perm];sub=[n]+ww+[-c*ww[0]];Q=";assert old in s;s=s.replace(old,new);s=s.replace('work/4602_direct_boundary_M4.txt','work/4606_direct_permuted_boundary.txt');Path('work/4606_direct_permuted_boundary.py').write_text(s)

@@ -1,0 +1,16 @@
+{
+  "status": "PASS_SOURCE_PRECONDITIONER_PREVIEW_INDEPENDENT_SYMPY_AND_ROLE_CONTROLS",
+  "sympy_identities": 6,
+  "input_NN": 54,
+  "predicted_output_NN": 27,
+  "cases": [
+    "good",
+    "target_destination",
+    "target_donor",
+    "protected_donor_also_destination",
+    "self_donor",
+    "trailing",
+    "wrong_ring_context"
+  ],
+  "actual_matrix_operation_applied": false
+}

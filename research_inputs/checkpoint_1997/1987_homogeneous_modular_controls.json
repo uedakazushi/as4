@@ -1,0 +1,45 @@
+{
+  "case": "homogeneous_modular_controls",
+  "singular_version": "4.4.1",
+  "script_sha256": "86e0a4adeec8f19a77db0d906cd6d2bac95cb58f227c4fb9202417b38394be24",
+  "script": "certificates/scalar_quarter_Kronecker_samples_discovery/homogeneous_modular_controls.sing",
+  "controls": [
+    [
+      "homogeneous_two_quadrics",
+      101,
+      true
+    ],
+    [
+      "false_larger_homogeneous_ideal",
+      101,
+      false
+    ],
+    [
+      "bad_prime_containment_rejected",
+      2,
+      false
+    ],
+    [
+      "nonhomogeneous_affine_false_unit_rejected",
+      2,
+      false
+    ],
+    [
+      "correct_homogeneous_basis",
+      3,
+      true
+    ],
+    [
+      "correct_basis_bad_prime_is_inconclusive",
+      2,
+      false
+    ],
+    [
+      "homogenized_affine_unit",
+      101,
+      true
+    ]
+  ],
+  "stdout": "CONTROL homogeneous_two_quadrics\n1\nCONTROL false_larger_homogeneous_ideal\n0\nCONTROL bad_prime_containment_rejected\n0\nCONTROL nonhomogeneous_affine_false_unit_rejected\n0\nCONTROL correct_homogeneous_basis\n1\nCONTROL correct_basis_bad_prime_is_inconclusive\n0\nCONTROL homogenized_affine_unit\n1\nHOMOGENEOUS_MODULAR_CERTIFICATION_CONTROLS_PASS\n",
+  "scope": "Exactpositive/negativecontrolsofthehomogeneousHilbertcomparisonlemma,NOTalargechartresult."
+}

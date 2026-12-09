@@ -1,0 +1,138 @@
+\clearpage
+\section{割線Jordan型の有限Koszul filtration}\label{sec:cy-rankthree-secant-jordan-regular}
+割線Jordan型では、元の二次双対の右イデアルを使う。
+以下の有限計算は、全係数を覆う二つの局所化上で行うもので、標本からの推測ではない。
+
+右イデアルについて用いる判定は Piontkovski\cite[Definition 4, Proposition 2.1]{PiontkovskiKF}による。
+ここでは各係数で検証する条件が分かるように、その証明を記す。
+\begin{lemma}\label{lem:finite-right-koszul-filtration}
+次数一生成の有限次元次数付き代数$E$に対し、次数一の部分空間で生成される右イデアルの族
+$\mathcal F$が$0,E_{\ge1}$を含むとする。
+各$0\ne I\in\mathcal F$について、$J\in\mathcal F$と$x\in E_1$が存在し、
+\[
+ I=J+xE,\qquad \dim I_1=\dim J_1+1,\qquad
+ (J:x)=\{e\in E\mid xe\in J\}\in\mathcal F
+\]
+を満たせば、$E$はKoszulである。
+\end{lemma}
+\begin{proof}
+全ての$I\in\mathcal F$が一次解消を持つことを、Torの次数$n$と$\dim I_1$の二重帰納法で示す。
+$n=0$は次数一生成性から従う。
+$K=(J:x)$とすると
+$0\to J\to I\to(E/K)(-1)\to0$がある。
+$\operatorname{Tor}_n^E((E/K)(-1),k)$は、$n>0$では
+$\operatorname{Tor}_{n-1}^E(K,k)$の次数を一つ上げたものなので、帰納法により次数$n+1$に集中する。
+$\operatorname{Tor}_n^E(J,k)$も生成元数に関する帰納法から同じ次数に集中する。
+長完全列により$I$も同様である。
+$I=E_{\ge1}$に適用すると、$k$の最小解消が線型となる。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-rankthree-secant-jordan-regular}
+割線Jordan鉛筆
+\[
+ F_1=u(s^2-t^2)+v(s^2+t^2),\qquad F_2=u(s^2+t^2)
+\]
+の元の七係数は
+\[
+ f=(0,0,0,r,\ell),\qquad g=(0,0,0,-r,-2r-\ell),\qquad
+ h=(h_0,h_1,h_2,h_3,h_4)
+\]
+と書ける。全ファイバーの正則性の必要十分条件は
+\[
+ r\ne0,\qquad \delta=h_0h_2-h_1^2\ne0
+\]
+である。
+この範囲の元の代数は、$r=1,\ell=-1$の五係数表示へ同型であり、
+その二次双対は全係数でFrobeniusかつKoszul、Hilbert級数は$(1+t)^4$となる。
+\end{theorem}
+\begin{proof}
+$L\mathcal T=0$の八式を解くと表示した七係数を得る。
+$f$の二行が最後の二列を張り、$g$の二行もその中に入るので、
+$\operatorname{rank}\mathcal T=4$は$r\delta\ne0$と同値である。
+従って必要性は収縮の必要条件から従う。
+
+生成元の変換$a\mapsto a+\tau c,b\mapsto b+\tau d$は
+\[
+ r\mapsto r,\qquad\ell\mapsto\ell+4\tau r,\qquad
+ h_i\mapsto\sum_{j=0}^i\binom ij\tau^jh_{i-j}
+\]
+を誘導し、$\delta$を保つ。
+全係数を$r$で割り、$\tau=-(r+\ell)/(4r)$を選ぶと$r=1,\ell=-1$となる。
+以下ではこの正規化を使う。
+
+元の三つの対称関係を、可換式の対称テンソル持上げという規約で書くと
+\begin{align*}
+ q_1&=2\{h_0ab+h_1(ad+bc)+h_2cd\},\\
+ q_3&=c^2-d^2+2\{h_1ab+h_2(ad+bc)+h_3cd\},\\
+ q_2&=2ac-c^2-2bd-d^2+2\{h_2ab+h_3(ad+bc)+h_4cd\}
+\end{align*}
+である。これらと既定の三交換子を六列にした行列$R$から、
+$E$の十関係を直交補$R^\perp$として求める。
+以下の$a,b,c,d$は、この計算では$E$の双対生成元を表す。
+
+まず$E$が有限Frobeniusであることを全係数で確認する。
+計算域を
+\[
+ k[h_0,\ldots,h_4,h_0^{-1},\delta^{-1}],\qquad
+ k[h_1,h_2,h_3,h_4,h_1^{-1}]\quad(h_0=0)
+\]
+の二つとする。これらは$\delta\ne0$を尽くす。
+元の関係の逐次商行列を、この環で可逆な元だけをpivotとして行簡約する。
+得られる次数$2,3,4,5$の次元は両域で$6,4,1,0$である。
+第二次の基底はそれぞれ
+\[
+ (ab,ba,da,db,dc,dd),\qquad(ba,cb,da,db,dc,dd)
+\]
+であり、第三次は両域で$(dda,ddb,ddc,ddd)$、第四次は$dddc$である。
+非定数pivotは、第一域では$-\delta/h_0^2$および$\pm2h_0$、
+第二域では$\pm2h_1$だけで、全て仮定した域の単元である。
+商座標が元の全関係を消し、自由列上で恒等になることも検証する。
+従ってこの次元は一般点だけでなく、各域の全ての点で成立する。
+
+$dddc$の係数による三つの相補次数の積対合の行列式は、第一域で
+$1,-4h_0^2,1$、第二域で$1,-4h_1^2,1$となる。
+全て非零なので$E$はFrobeniusである。
+
+$S\subset\{a,b,c,d\}$に対し、$I_S=\sum_{x\in S}xE$と書く。
+次の九つの右イデアルを取る。
+\[
+ \mathcal F=\{0,I_a,I_b,I_{ab},I_{ac},I_{bd},I_{abc},I_{abd},I_{abcd}\}.
+\]
+全ての係数で成立するcolonの一覧は次のとおりである。
+\[
+\begin{array}{c|c|c|c}
+ I&J&x&(J:x)\\\hline
+ I_a&0&a&I_a\\ I_b&0&b&I_b\\
+ I_{ab}&I_b&a&I_{ac}\\ I_{ac}&I_a&c&I_{ab}\\
+ I_{abc}&I_{ab}&c&I_{abc}\\ I_{bd}&I_b&d&I_{ab}\\
+ I_{abd}&I_{ab}&d&I_{abd}\\ I_{abcd}&I_{abc}&d&I_{abcd}
+\end{array}
+\]
+これらの等式を有限の厳密計算で確認する仕組みも明記する。
+上の二局所化で右イデアルの全斉次成分を計算すると、Hilbert級数は
+\[
+\begin{array}{c|l}
+ I_a,I_b&t+3t^2+3t^3+t^4\\
+ I_{ab},I_{ac},I_{bd}&2t+5t^2+4t^3+t^4\\
+ I_{abc},I_{abd}&3t+6t^2+4t^3+t^4\\
+ I_{abcd}&4t+6t^2+4t^3+t^4
+\end{array}
+\]
+である。表の候補$K$について$xK_1\subset J_2$を直接確認すれば、右イデアル性から$xK\subset J$となる。
+さらに全次数で
+\[
+ \dim K_n=\dim E_n-\dim I_{n+1}+\dim J_{n+1}
+\]
+が成立することを上の表で確認する。
+これは実際のcolonの次元そのものなので、包含は等号となる。
+$E_5=0$以降は自動的に零であり、ここでは無限次数を有限標本で置き換えていない。
+
+従って前補題が適用でき、$E$は全係数でKoszulとなる。
+Frobenius--AS正則双対性から元の代数は大域次元四、Hilbert級数$(1-t)^{-4}$のAS正則代数である。
+\end{proof}
+
+\paragraph{範囲.}
+検証器115は二局所化の全pivot、商基底、積対合、右イデアルの全成分とcolonを記録する。
+この有限十分条件は本族の具体的なfiltrationを使うもので、一般の有限Koszul判定問題を解いたという主張ではない。
+双対中心商$D$のKoszul性を逆向きの中央拡大定理から推測してもいない。
+元の係数の全同型と自己同型は次節で扱う。他の階数低下型、独立監査、新規性調査は引き続き課題である。

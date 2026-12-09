@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,finite base with exactly two support points,N3 plane restriction,U intersect aV=<a(b-c),ad>.",
+  "conclusion": "All graph coefficients and all boundary cases are excluded.",
+  "full_polynomial_kernel_count": 14,
+  "polynomial_identity_count": 54,
+  "pfaffian_counts": {
+    "N3_sf_bcdiff_w1y1": 155,
+    "N3_sf_bcdiff_w1y1_x0": 70,
+    "N3_sf_bcdiff_w1y1_J0": 155,
+    "N3_sf_bcdiff_w1y0t1": 133,
+    "N3_sf_bcdiff_w1y0t1_x1": 96,
+    "N3_sf_bcdiff_w1y0t0": 119,
+    "N3_sf_bcdiff_w1y0t0_x1": 63,
+    "N3_sf_bcdiff_w0y1v1": 143,
+    "N3_sf_bcdiff_w0y0v1x1": 67
+  },
+  "H_identically_zero_family_count": 5,
+  "coverage": "Full two-parameter shear and torus;all nine normalized families and every exceptional determinant locus;fourteen complete kernels;54 polynomial H-square identities.",
+  "limitations": [
+    "Finite exactly-two-point support is essential.",
+    "Independent audit and novelty search remain pending.",
+    "Plane restriction dimension four and other global strata remain incomplete."
+  ]
+}

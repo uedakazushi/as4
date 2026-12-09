@@ -1,0 +1,8 @@
+from pathlib import Path
+p=Path('work/5430_universal_Sunit_generic_point_SS_normalized.py').read_text()
+p=p.replace("us,vs=sp.symbols('u v');K=GaussianMultivariateFunctionField(us,vs);U,V=K(us),K(vs)","us,ss=sp.symbols('u s');K=GaussianMultivariateFunctionField(us,ss);U,SS=K(us),K(ss);V=-(SS*SS+2*(U-1)*SS+4*U+1)/(SS*SS-3)")
+p=p.replace('E=IteratedQuadraticAlgebra(K,D);z=(-E(b)+4*E(U-1)*E.generator)/E(alpha)**2;F=IteratedQuadraticAlgebra(E,z);r=F.generator;UU,VV=F(U),F(V)', 'eta=(U-1)+SS*(V+1);assert eta*eta==D;z=(-b+4*(U-1)*eta)/alpha**2;F=IteratedQuadraticAlgebra(K,z);r=F.generator;UU,VV=F(U),F(V)')
+p=p.replace("encode(E.square)","encode(D)").replace('5428_universal_Sunit_scaled_cache','5431_rational_quadric_scaled_cache').replace('5430_universal_Sunit_generic_point_SS_normalized.json','5431_rational_quadric_generic_point.json')
+p=p.replace("exec(source,g);point=g['point_quadratic']", "source=source.replace('left=null(list(map(list,zip(*mu))),6,F);assert len(left)==3',\"left=null(list(map(list,zip(*mu))),6,F);assert len(left)==3;print('POINT_LEFT_NULL_READY',time.monotonic()-st,flush=True)\").replace('rr=next(row for row in constraints if row[3-chart]);rho=-rr[chart]/rr[3-chart]',\"rr=next(row for row in constraints if row[3-chart]);rho=-rr[chart]/rr[3-chart];print('POINT_RHO_READY',time.monotonic()-st,flush=True)\").replace('polys=list(wedge.values());mons=',\"print('POINT_MINORS_READY',time.monotonic()-st,flush=True);polys=list(wedge.values());mons=\").replace('disc=b*b-4*c;Q=',\"print('POINT_LINE_QUAD_READY',time.monotonic()-st,flush=True);disc=b*b-4*c;Q=\");exec(source,g);point=g['point_quadratic']")
+p=p.replace("g['F_U']=F(U)","g['F_U']=F(U);g['time']=time;g['st']=st")
+Path('work/5431_rational_quadric_generic_point.py').write_text(p)

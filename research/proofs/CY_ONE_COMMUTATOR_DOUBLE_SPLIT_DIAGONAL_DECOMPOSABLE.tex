@@ -1,0 +1,64 @@
+\clearpage
+\section{対角交差・零体積の分解境界の全排除}
+\label{sec:cy-one-commutator-double-split-diagonal-decomposable}
+前節の残る境界は$\gamma=0$, $t=-s$, $k=-s^2$, $s\ne0$であり、
+実交換子は$(a+sd)\wedge(sb+c)$と分解する。
+
+\begin{theorem}\label{thm:cy-double-split-diagonal-decomposable-excluded}
+この境界の全候補は$\dim A_3\ge22$となり、分類対象のAS正則代数を一つも含まない。
+従って$\gamma=0$の対角二交差成分は、前節の一変数族$D(s)$で全てである。
+\end{theorem}
+
+\begin{proof}
+次の平行移動した九座標を導入する。
+\[
+ \begin{gathered}
+ A=x_0-1/s,\quad B=x_1,\quad C=x_3,\quad D=x_2,\quad E=x_5-s,\\
+ F=x_4,\quad G=x_6,\quad H=x_7,\quad N=x_8+s^3.
+\end{gathered}
+\]
+全Schur式は正確に
+\[
+ \operatorname{rank}\begin{pmatrix}A&B&D\\C&E&G\\F&H&N\end{pmatrix}=1,
+ \qquad E^2+DF-BH-CG=1/16
+\tag{DR1}
+\]
+に同値である。階数零は第二式によって除かれる。
+この同値性は$\mathbb Q[s,s^{-1}]$上で、元の全Schur多項式と九つの二次小行列式に第二式を加えたものとの
+生成元線形包が一致することにより検証した。分母は$s$の冪だけなので、$s$の特殊値を落としていない。
+
+(DR1)の多様体は幾何学的に既約である。
+実際、階数一行列を$uv^{\mathsf T}$と書くと、第二式は
+\[
+ (u_0u_2-u_1^2)(v_0v_2-v_1^2)=1/16
+\tag{DR2}
+\]
+となる。左辺から右辺を引いた多項式は$u_2$について一次で、その係数と定数項は互いに素である。
+すなわち$u_0(v_0v_2-v_1^2)$と
+$-u_1^2(v_0v_2-v_1^2)-1/16$は、どの基礎体拡大後にも共通因子を持たない。
+Gaussの補題により(DR2)は既約である。
+その階数一行列への写像は(DR1)へ全射なので、像も既約となる。
+$s\in\mathbb G_m$との積も既約である。
+
+非空開集合$A\ne0$は稠密である。
+$d=D-B^2/A$と置くと、(DR1)から$d\ne0$であり、全候補はこの開集合上で
+\[
+\begin{gathered}
+ D=d+B^2/A,\qquad F=1/(16d)+C^2/A,\qquad E=BC/A,\\
+ G=DC/A,\qquad H=BF/A,\qquad N=DF/A
+\end{gathered}
+\tag{DR3}
+\]
+と書ける。従って$\mathbb Q(s,A,B,C,d)$上で、(DA2)による全三次関係行列を厳密に行簡約できる。
+その$48\times64$行列の階数は42である。
+
+元の全関係行列は(DR1)の座標と$s^{-1}$の多項式である。
+稠密開集合で全43次小行列式が零なので、既約性からそれらは多様体全体で零となる。
+従って$A=0$の境界を含む全候補について
+$\dim A_3\ge64-42=22$となり、必要な三次元数20に反する。
+前節と合わせて$\gamma=0$の全範囲が閉じる。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_diagonal\_decomposable.py}は、
+全係数環での生成元包の両包含、行列式積の恒等式、稠密座標と一般三次階数42を厳密検証する。
+非零体積に残る二値は定理\ref{thm:cy-double-split-diagonal-volume-reduction}に従う。

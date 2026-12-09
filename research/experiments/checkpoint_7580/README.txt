@@ -1,0 +1,3 @@
+2026-11-06T10:27:25.611500+00:00
+WIP789: 正式788・全分類OPEN、verified lazy230/634 original source keys/三T/physical261必須は不変。7570 current230 rawdegree6 28 exactQQ点+20 actual polynomial source anchors必要核はP=1000000007及び1000000009で共に328次元、変数6440。これはglobal関係の証明ではない。7571一般化rational-subspace lattice法を旧検証済み29次元例で試験、7572で29本復元、7573で全3900係数のQQ変換を既知complete29空間と照合PASS。7574評価診断では328候補の評価rankが旧点88、新点212となり制約不足が判明。巨大328格子計算へ進む前に新しい全actualsource評価を追加する。新global関係採用なし、原稿PDFは7568版維持。
+新QQ点(37,29),(41,31),(11,23)をphysical261 RAW68caからstrict whole RAW/CRC付きnative multi-point engineで生成、20 actual polynomial source anchorsとの全座標独立照合後、既存328必要核を新3点の全634source+3target条件で両素数独立に制限。縮小核からQQ復元、B2 then B1 lift、full actual634+3整数検証へ進む。未知det及びk+2等は反転しない。全分類OPEN788。20分からcheckpoint準備、25–30分通常main pushを継続。

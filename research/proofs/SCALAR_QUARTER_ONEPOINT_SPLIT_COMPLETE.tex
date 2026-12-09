@@ -1,0 +1,69 @@
+\clearpage
+\section{完全交差ネットによる全分裂一点射影への拡張}
+\label{sec:scalar-quarter-onepoint-split-complete}
+\begin{lemma}\label{lem:scalar-quarter-pureT-ci-vanishing}
+$T=\langle x_1,x_2,x_3\rangle$、$W\subset\operatorname{Sym}^2T$ は三次元で、
+平面上の共通基点が空とする。
+$z\in T^{\otimes4}$ が左巡回移動の固有値 $i$ を持ち、
+各行の最後の二文字の可換像が $W$ に入るなら $z=0$ である。
+\end{lemma}
+\begin{proof}
+$W$ の三二次式は三変数多項式環の正則列である。
+その Koszul 解消から一次係数の syzygy はなく、積写像
+$T\otimes W\longrightarrow\operatorname{Sym}^3T$ は単射である。
+$z_{ijkl}$ を係数として、
+$q_{ij}=\sum_{k,l}z_{ijkl}x_kx_l\in W$、$g_i=\sum_jx_jq_{ij}$ と置く。
+巡回性から
+\[
+ \sum_jx_jq_{ji}=-i\sum_{j,k,l}z_{iklj}x_jx_kx_l=-ig_i.
+\]
+積写像の単射性により $q_{ji}=-iq_{ij}$ が各 $i,j$ について成り立つ。
+添字を二度交換すると $q_{ij}=-q_{ij}$ なので全て零である。
+従って $z$ は最後の二文字について反対称であり、巡回性から全ての隣接二文字について反対称となる。
+三次元上の四次交代テンソルは零なので $z=0$ である。
+検証器は十八次元の全巡回基底でこの恒等式を確認し、
+最後の二文字の可換化写像の階数が十八であることも独立に確認した。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-onepoint-split-complete}
+スカラー中山 $iI$、実交換子零で、ある分解 $V=ka\oplus T$ に対して対称射影が
+\[
+ U=aT\oplus W,\qquad \dim T=\dim W=3,\qquad
+ W\subset\operatorname{Sym}^2T,\quad Z_{\mathbb P(T^*)}(W)=\varnothing
+ \tag{QS1}
+\]
+と書ける対象の全 AS 正則代数は、定理\ref{thm:scalar-quarter-onepoint-hesse-complete}の
+二パラメータ族に尽くされる。全同型と全自己同型群も同定理の通りである。
+特に、任意の完全交差ネット $W$ があらかじめ Hesse 勾配ネットであるという仮定は不要である。
+本定理は分裂性(QS1)を仮定しており、任意の被約一点射影の分裂性は主張しない。
+\end{theorem}
+\begin{proof}
+$U$ の基点スキームは被約一点 $[1:0:0:0]$ である。
+トップ $w$ は $aa$ を隣接する語を持たず、巡回性により三個以上の $a$ を持つ語もない。
+$a$ が零個の部分は、最後の対称射影が $W$ に入るので前補題で零となる。
+従って $X=aT\oplus Ta$、$Y=T^{\otimes2}$ 上の中間行列は
+前定理と同じブロック形(QH7)となる。
+$SS$ 可逆性と全階数六から長方形ブロックの階数は三である。
+その行空間 $E$ の対称射影は $W$ への同型である。
+
+$a$ が一個の部分を $aG$ の巡回和と書くと、$G$ の左・右部分微分の可換像は $W$ に属する。
+可換三次式を両側から展開した差は一次係数の syzygy なので零であり、
+単射 $E\to W$ から実際の左・右部分微分も等しい。
+従って $G$ は巡回的である。
+さらに長方形ブロックの零化空間上で二個 $a$ 部分が $(i-1)K$ となることから、
+全階数六は $K=0$ を強制する。これらの議論は $W$ の特定の正規形を使わない。
+
+$G$ の可換像を $f\in\operatorname{Sym}^3T$ とすると、その三つの勾配は $W$ の基底をなす。
+従って $f$ の平面三次曲線は滑らかである。
+標数零の代数閉体上では、任意の滑らかな平面三次曲線は Hesse 標準形を持つ
+\cite[Section~2, Lemma~1]{ArtebaniDolgachev2009}。
+よって可逆な $T$ の変換と非零倍率の後に
+\[
+ f=b^3+c^3+d^3-3\lambda bcd,\qquad \lambda^3\ne1
+\]
+となり、同時にその勾配空間 $W$ も Hesse ネットへ移る。
+巡回三次テンソルの可換化の核は一つの交代三次式であるから、
+$G$ は三純立方と二つの混合巡回和で表示され、$p+q=-\lambda$ を満たす。
+したがって前定理の全値・全同型・全自己同型の分類がそのまま適用される。
+負符号は係数共役で得る。
+\end{proof}

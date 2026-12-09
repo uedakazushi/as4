@@ -1,0 +1,43 @@
+\section{三重固有値の一般域と三次元AS正則代数}\label{sec:triple31-ore}
+この節では三次テンソルの右巡回も$\tau(ijk)=kij$とし、そのねじりを
+$(\theta\otimes\id^{\otimes2})\tau(f)=f$で定義する。
+文献の中山自己同型の逆を採る規約との混同を避け、拡大の式にはこの$\theta$を直接使う。
+
+\begin{theorem}\label{thm:triple31-ore}
+$a\in k^\times$、$a^8\ne1$とする。中山行列が半単純で
+$\operatorname{diag}(a,a,a,a^{-3})$となる目標対象は、ちょうど
+\[
+ A_a(B)=B[t;\sigma],\qquad \sigma|_{B_1}=a\theta_B^{-1},
+ \qquad tb=\sigma(b)t
+\]
+である。ここで$B$はHilbert級数$(1-z)^{-3}$を持つ三次元AS正則代数、
+$\theta_B$はそのトップ三次テンソルの上記のねじりである。
+正規元$t$の存在、両側正則性、$B$のAS正則性は結論であり、追加仮定ではない。
+また
+\[
+ A_a(B)\cong_{\mathrm{gr}} A_b(C)
+ \quad\Longleftrightarrow\quad a=b\ \text{かつ}\ B\cong_{\mathrm{gr}} C,
+ \qquad
+ \operatorname{Aut}_{\mathrm{gr}}A_a(B)
+ \cong\operatorname{Aut}_{\mathrm{gr}}B\times k^\times.
+\]
+\end{theorem}
+
+\begin{proof}
+$U=kx_1+kx_2+kx_3$, $kt$ をそれぞれ三重・単純固有空間とする。
+$U$ の文字が $m$ 個の四次語の重みは $a^{4m-12}$ である。
+$a^8\ne1$ の下では、トップには $m=3$ の語のほか、$a^3=-1$ の場合にだけ $ct^4$ が現れ得る。
+後者も階数により消える。実際、$t$ が一個の部分の $2|2$ 行列は
+$U^2$ と $Ut+tU$ を結ぶ二ブロックからなり、両階数は巡回式により一致する。
+$ct^4$ は別の一次元対角ブロックで、全階数六が偶数なので $c=0$ となる。
+定理\ref{thm:direct324-single-letter-ore}に $M=aI$, $\delta=a^{-3}$ を適用すれば表示と逆構成を得る。
+$a\ne a^{-3}$ のため同型は重複度から $a$ と両固有空間を復元する。
+$M$ の中心化群は $\Aut_{\gr}B$ 全体である。
+\end{proof}
+
+\begin{remark}
+この定理は$a^8\ne1$の表示した半単純層を三次元AS正則代数の同型類と全単射で対応させる。
+非半単純な三重固有空間、$a^4=-1$の三重固有値境界、四重固有値は含まない。
+三次元分類の表の再転記や新規性の主張でもない。非次数付き同型の存在については
+Bell--Zhang\cite[Theorem 0.1]{BZ}により同じ条件となる。
+\end{remark}

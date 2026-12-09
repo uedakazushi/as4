@@ -1,0 +1,10 @@
+GOLDEN_IDENTITY_INPUT SOURCES 144 TARGET_TERMS 296 A (-4*v10**2 - 4*v10*v2 - 8*v10*v5 - 4*v10*v8 + 4*v10*v9 + 16*v13**2 + 8*v13*v2 + 8*v13*v4 - 32*v13*v5 - 16*v13*v8 + 8*v13*v9 + 2*v2*v4 - 4*v2*v5 - 6*v2*v8 + 4*v2*v9 + v4**2 - 8*v4*v5 - 4*v4*v8 + 2*v4*v9 + 12*v5**2 + 8*v5*v7 + 12*v5*v8 - 4*v5*v9 + 3*v8**2 - 2*v8*v9)/64
+SPAN_SELECTED 144 483 RANK 126 TARGETS 1
+Traceback (most recent call last):
+  File "/workspace/as4/work/1546_lambda3_allzero_golden_identity.py", line 17, in <module>
+    target=R.from_expr(F);print('GOLDEN_IDENTITY_INPUT','SOURCES',len(sources),'TARGET_TERMS',len(target),'A',s.factor(A),flush=True);report=certify_polynomial_span(sources,[target],max_primes=8);report.update({'A':str(A),'B02':str(a),'target':'A²+3A*B02²+B02⁴','scope':'FullQQhomogeneousidentity,necessaryallzero-rank3crosscondition,notfullclassification'});Path('work/1546_lambda3_allzero_golden_identity_report.json').write_text(json.dumps(report,indent=2)+'\n');print('ALLZERO_GOLDEN_FULL_QQ_IDENTITY_PASS',flush=True)
+                                                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_polynomial_span.py", line 51, in certify_polynomial_span
+    assert not any(rem),('Selected rows failed to span target in a new prime',prime,target)
+           ^^^^^^^^^^^^
+AssertionError: ('Selected rows failed to span target in a new prime', 1009, 0)

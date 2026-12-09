@@ -1,0 +1,155 @@
+\clearpage
+\section{二次元交換子層の七つの対称射影候補}\label{sec:cy-two-commutators-projection}
+本節から、Calabi--Yau型で実際の交換子関係が二次元以下である範囲へ進む。
+$S=\operatorname{Sym}^2V$, $K=\bigwedge^2V$、トップの$(2,2)$行列を$F_w$とし、
+その$S\otimes S$成分を$A_w$と書く。
+
+\begin{proposition}\label{prop:cy-zero-SS-covered}
+本研究のCalabi--Yau対象について
+\[
+ A_w=0\quad\Longleftrightarrow\quad\dim(R\cap K)\ge3.
+\]
+従って、これまでの交換子次元3以上の分類の外に残るCY対象は、正確に$A_w\ne0$の範囲に属する。
+\end{proposition}
+\begin{proof}
+右から左は定理\ref{thm:cy-veronese-exclusion}である。
+逆に$A_w=0$とする。
+全巡回核の計算により、$S\oplus K$での行列は
+\[
+ F_w=\begin{pmatrix}0&B\\B^{\mathsf T}&\gamma J\end{pmatrix}
+\]
+となる。ここで$J$は外積対の非退化な$6\times6$行列で、$J^2=I_6$と規格化する。
+$\gamma=0$なら$\operatorname{rank}F_w=2\operatorname{rank}B=6$なので$\operatorname{rank}B=3$である。
+$\gamma\ne0$ならSchur合同変換は
+\[
+ F_w\sim\operatorname{diag}(-\gamma^{-1}BJB^{\mathsf T},\gamma J)
+\]
+を与える。階数6から$BJB^{\mathsf T}=0$となり、$B$の行空間は六次元非退化対称空間の等方部分空間なので、
+$\operatorname{rank}B\le3$である。
+対称射影$\pi_S(R)$は$\operatorname{im}B$だから、どちらの場合も
+$\dim(R\cap K)=6-\operatorname{rank}B\ge3$を得る。
+\end{proof}
+
+以下では$\dim(R\cap K)=2$とし、$U=\pi_S(R)$、$\dim U=4$と置く。
+
+\begin{theorem}\label{thm:cy-two-commutators-seven-projections}
+$U$の$\operatorname{GL}(V)$軌道は、次の七候補のいずれかである。
+七つは互いに異なる軌道である。
+\[
+\begin{array}{c|c|c|c}
+ \text{型}&U\text{ の基底}&\operatorname{rank}A_w&\text{規格化した巡回候補の係数数}\\\hline
+ V_2&a^2,ab,b^2,cd&3&13\\
+ V_{10}&a^2,ab,b^2,c^2&3&15\\
+ V_{11}&a^2,ab,b^2,c^2+ad&3&13\\
+ V_{01}&a^2,ab,b^2,ac&3&15\\
+ V_{02}&a^2,ab,b^2,ac+bd&3&13\\
+ S_3&a^2,ab,ac,bc&4&14\\
+ S_4&ac,ad,bc,bd&4&10
+\end{array}
+\]
+各候補で積写像$\operatorname{Sym}^2U\to\operatorname{Sym}^4V$の核は一次元である。
+基底を$q_0,q_1,q_2,q_3$とすると、その生成元は$V$型で$q_0q_2-q_1^2$、
+$S$型で$q_0q_3-q_1q_2$である。
+
+この七候補のうち、系\ref{cor:cy-two-commutators-complete}の三型が正則対象を持つ。
+\end{theorem}
+\begin{proof}
+$F_w$の像は$R$なので、$A_w\in\operatorname{Sym}^2U$である。
+巡回符号から完全対称化は零で、混合部分と$K\otimes K$部分の完全対称化も零である。
+従って$A_w$は積写像の核に入る。
+前命題より$A_w\ne0$である。
+階数1または2の二次関係は、代数閉体上で二つの一次式の積へ分解する。
+多項式環のdomain性により一方の$U$内の一次結合が零となり、基底の独立性に反する。
+従って関係の階数は3または4である。
+
+階数3なら関係を$q_0q_2=q_1^2$と書け、補題\ref{lem:three-quadrics-veronese}の一意分解の議論により
+$\operatorname{Span}(q_0,q_1,q_2)=\operatorname{Sym}^2L$、$\dim L=2$となる。
+$U=\operatorname{Sym}^2L\oplus kq$と書く。
+$L=\operatorname{Span}(a,b)$とし、$q$を$a,b$だけの二次式を法として
+\[
+ q=2x^{\mathsf T}By+y^{\mathsf T}Cy,\qquad
+ x=(a,b)^{\mathsf T},\ y=(c,d)^{\mathsf T},\ C=C^{\mathsf T}
+\]
+と表す。$L$を保つ変換$x\mapsto Ax$, $y\mapsto Zx+My$は
+\[
+ C\mapsto M^{\mathsf T}CM,\qquad
+ B\mapsto A^{\mathsf T}BM+Z^{\mathsf T}CM
+\]
+と作用する。
+$C$の階数が2なら$Z$で$B$を全て除け、$q=cd$となる。
+階数1なら$C=\operatorname{diag}(1,0)$とでき、$B$の第一列を除去できる。
+残る第二列が零か非零かにより$q=c^2$または$c^2+ad$となる。
+$C=0$なら$B$の階数は1または2であり、$q=ac$または$ac+bd$となる。
+これが五つの$V$型である。
+
+この場合、積写像の核は最初の一本だけである。
+実際、他の二次関係があれば
+$\alpha q^2+q f_2(a,b)+f_4(a,b)=0$と書ける。
+$q$は$c,d$に正次数を持つので、その最高次数を比較して$\alpha=0$、続いて$f_2=0$を得る。
+残る関係は二変数Veroneseの一本だけである。
+従ってこの核の階数3部分の像から$\operatorname{Sym}^2L$、さらに$L$が内在的に復元される。
+上の$C$の階数と、その根基上の$B$の階数も不変なので、五型は相異なる。
+
+階数4なら$q_0q_3=q_1q_2$と書ける。
+$\gcd(q_0,q_1)=f$として$q_0=fu,q_1=fv$、$\gcd(u,v)=1$と置くと、
+一意分解から$q_2=gu,q_3=gv$となる。
+四式の独立性により$(f,g)$と$(u,v)$はそれぞれ独立で、いずれも正次数を持つ。
+全次数が2なので、四つは一次式である。
+従って$U=L_1L_2$、$\dim L_1=\dim L_2=2$となる。
+$L_1+L_2$の次元は3または4であり、順に$S_3,S_4$の表示へ移せる。
+各場合の十個の積は、表示した一本以外では九つの独立な四次単項式となる。
+よって核は一次元で、階数4である。
+この階数は$V$型と区別し、必要な一次変数空間の次元3または4は$S_3,S_4$を区別する。
+これで七候補の網羅性と相違を得る。
+\end{proof}
+
+\paragraph{全巡回係数の有限な線形表示}
+各表の基底を対称テンソルとして$U_0$の四列に置き、
+$\omega=(a\wedge b,a\wedge c,a\wedge d,b\wedge c,b\wedge d,c\wedge d)$を用いる。
+$A$を表示した核の対称行列とする。
+すなわち$V$型では$A_{02}=A_{20}=1/2,A_{11}=-1$、
+$S$型では$A_{03}=A_{30}=1/2,A_{12}=A_{21}=-1/2$で、他は零とする。
+トップの共通倍率でこの規格化を選べる。
+全ての巡回候補は、埋め込み$(U_0,\omega)$に対して
+\[
+ \begin{pmatrix}A&B\\B^{\mathsf T}&C_0+\gamma J\end{pmatrix}
+\tag{P2}
+\]
+と書ける。$B$は$4\times6$で、混合テンソルの全巡回条件の核を動く。
+$C_0$は次の固定テンソルに対応する。
+\[
+\begin{array}{c|l}
+ V\text{ の五型}&\tfrac14\omega_{ab}\otimes\omega_{ab}\\
+ S_3&\tfrac18(\omega_{ab}\otimes\omega_{ac}+\omega_{ac}\otimes\omega_{ab})\\
+ S_4&\tfrac18(\omega_{ac}\otimes\omega_{bd}+\omega_{bd}\otimes\omega_{ac}
+ -\omega_{ad}\otimes\omega_{bc}-\omega_{bc}\otimes\omega_{ad})
+\end{array}
+\]
+これらを代入すると巡回式を直接満たす。
+語の逆順は$S\otimes S+K\otimes K$に符号$+1$、混合部分に符号$-1$で作用し、
+巡回固有空間を保つため、この二部分の条件は独立である。
+同次な$K\otimes K$解はvolumeの一本だけである。
+混合核の次元は表の順に$12,14,12,14,12,13,9$であり、$\gamma$を加えて表の係数数を得る。
+これらは全$256\times24$線形系の厳密階数と全核基底で検証される。
+
+元の対象であるための必要条件は、(P2)の階数が6、かつ$\operatorname{rank}(A\ B)=4$である。
+この二条件だけからAS正則性やKoszul性は結論しない。
+次節以降でこの係数問題を各型について解く。
+
+\paragraph{実在する非共有Segre型}
+既に分類した量子多項式環の中で
+\[
+ q_{01}=q_{23}=1,\quad q_{02}=q_{13}=t,\quad q_{03}=q_{12}=t^{-1},
+ \qquad t\ne0,1
+\]
+を取ると、全行積は1で、実際の交換子次元はちょうど2となる。
+対称射影は$S_4$である。
+量子反対称トップの六次小行列式は$-1$、$SS$の四次小行列式は
+\[
+ (t-1)^8/(256t^4)
+\]
+となり、全許容値で非零である。
+従って候補範囲全体を空として排除することはできない。
+これは既知の量子部分の証人であり、新たな量子族の発見は主張しない。
+\texttt{verify\_cy\_two\_commutators\_projection.py}は、全七積写像、全巡回核、
+一般Schur合同式、放物型変換、およびこの全パラメータ証人を検証する。

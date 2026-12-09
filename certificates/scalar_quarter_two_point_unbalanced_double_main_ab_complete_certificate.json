@@ -1,0 +1,287 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE GL4 projection orbit U=<bc,bd,a\u00b2,ac-b\u00b2,ad,c\u00b2+d\u00b2+ab>, scalar +/-i,c0.",
+  "classification": "Exactly one AS4 isomorphism class for each Nakayama sign;full graded Aut=Gm,connected,onlyscalar maps.",
+  "full_necessary_QQ": [
+    {
+      "case": "z_zero_unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "3a795a448806e71bda81250543703e96c8e7e2b3d87270f271a1d063043ba9bf",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_main_ab_complete/z_zero_unit.sing",
+      "primitive_quartic_count": 482,
+      "unit": true,
+      "substitutions": {
+        "11": "0"
+      },
+      "necessary_targets": []
+    },
+    {
+      "case": "z_one_six_points",
+      "singular_version": "4.4.1",
+      "script_sha256": "b3cc1f5a618d2d013ca9c1c9fcf4b8686229f922d4c09b8044b52ac6259d184c",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_main_ab_complete/z_one_six_points.sing",
+      "primitive_quartic_count": 482,
+      "unit": false,
+      "substitutions": {
+        "11": "1"
+      },
+      "necessary_targets": [
+        "v9",
+        "v8 + 2",
+        "v2 - 1",
+        "-2*v4**2 + v6",
+        "24*v4**4 + v5",
+        "v0 - 64*v4**4",
+        "v1 + 8*v4**3",
+        "-8*v4**4 + v7",
+        "v10 - 3*v4**2",
+        "v3 - 16*v4**5",
+        "64*v4**6 - 1"
+      ]
+    }
+  ],
+  "candidate_six_branches": "v11unitnormalize1;x=v4,64x^6=1;v0=64x^4,v1=-8x\u00b3,v2=1,v3=16x^5,v5=-24x^4,v6=2x\u00b2,v7=8x^4,v8=-2,v9=0,v10=3x\u00b2.",
+  "representative_top_values": {
+    "0": "4",
+    "1": "1",
+    "2": "1",
+    "3": "-1/2",
+    "4": "-1/2",
+    "5": "-3/2",
+    "6": "1/2",
+    "7": "1/2",
+    "8": "-2",
+    "10": "3/4",
+    "11": "1"
+  },
+  "representative_relation_graph_integer_matrix": [
+    [
+      "-3",
+      "0",
+      "6",
+      "6",
+      "-3",
+      "3"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3",
+      "0"
+    ],
+    [
+      "2",
+      "0",
+      "-4",
+      "-1",
+      "0",
+      "4"
+    ],
+    [
+      "-3",
+      "0",
+      "0",
+      "3",
+      "-3",
+      "6"
+    ],
+    [
+      "0",
+      "-3",
+      "-4",
+      "1",
+      "3",
+      "2"
+    ],
+    [
+      "-2",
+      "0",
+      "0",
+      "2",
+      "0",
+      "-2"
+    ]
+  ],
+  "relation_graph_scale": 6,
+  "presentation_convention": "Symmetric polarizations ofq=[bc,bd,a\u00b2,ac-b\u00b2,ad,c\u00b2+d\u00b2+ab] plus(i/6)*sum_k M_kj*(wedgeab,ac,ad,bc,bd,cd)_k.",
+  "full_normalizer_orbit": "g=A*diag(1,r,r\u00b2,epsilon*r\u00b2),r\u00b3=1,epsilon\u00b2=1;rootx=v4/v11 changesbyepsilon*r,faithfullytransitiveonallsixroots. Stabilizerrequiresr=epsilon=1,soAut=Gm.",
+  "dual_H": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0
+  ],
+  "outer_rank": 4,
+  "middle_rank": 6,
+  "Koszul_filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "89": [
+        53,
+        1,
+        89
+      ],
+      "53": [
+        38,
+        0,
+        76
+      ],
+      "76": [
+        28,
+        6,
+        53
+      ],
+      "28": [
+        5,
+        2,
+        41
+      ],
+      "41": [
+        6,
+        7,
+        38
+      ],
+      "38": [
+        5,
+        9,
+        44
+      ],
+      "44": [
+        6,
+        10,
+        28
+      ],
+      "6": [
+        0,
+        5,
+        6
+      ],
+      "5": [
+        0,
+        4,
+        5
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "89": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ],
+      "53": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "76": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "28": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "41": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "38": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "44": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "6": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "5": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "4": [
+        1
+      ]
+    },
+    "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion",
+    "verified_constant_norm_count": 161
+  },
+  "filtration_witness": "research_inputs/scalar_quarter_two_point_unbalanced_double_main_ab_filtration.json",
+  "filtration_witness_sha256": "5a4f4692e64a513e4b11a7f8cb99ccc04958d3ea6e83f02c76f3c3c83137c2f0",
+  "regularity_argument": "OriginalE=A! finite14641/zero5 andoriginalWperfectpairings identifyitwiththeapolarFrobeniusalgebra. Allnineidealcolonsverifiedindegrees0..4=>E Koszul byexistingKoszulfiltrationlemma;henceA Koszul,HA=(1-t)^-4 andAS4. No inferencefromfiniteprimalHalone.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "OtherU21boundaryprojections/maincurve,otheruniformconfigurations/rankdrops/generalbase/globalclassification/independentauditsremainopen."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "scope": "All AS4 targets with a D-type rank-two projection at a^4=-1.",
+  "residual": "Matrix([[r4, s4, r0*(1 - I), s0*(1 - I), r1, s1], [r5, s5, -I*r1 + r2, -I*s1 + s2, r3, s3], [r6, s6, -I*r2 + r4, -I*s2 + s4, r5, s5], [r7, s7, -I*r3 + r6, -I*s3 + s6, r7, s7]])",
+  "D_Q": "Matrix([[-q0, I*q1 + q2, -q0], [-q1, 0, q2], [-q2, q3, I*q1], [-q3, 0, q3]])",
+  "q3_zero_determinant": "-(q1 - I*q2)*(q1**2 + I*q2**2)",
+  "linear_image_rank": 16,
+  "linear_constraints_rank": 8,
+  "cycle_branch": "Q=(0,1,-a^2,0) gives S H and H S for H=rr X+ss Y !=0",
+  "regular_branches": [
+    {
+      "epsilon": 1,
+      "B1": [
+        "0",
+        "0",
+        "0",
+        "-a**3*kappa",
+        "0",
+        "kappa",
+        "a*kappa",
+        "0"
+      ],
+      "B2": [
+        "0",
+        "0",
+        "0",
+        "kappa*t",
+        "0",
+        "a*kappa*t",
+        "a**2*kappa*t",
+        "0"
+      ],
+      "all_six_relations": "column space containment; both dimensions six",
+      "normalization": "Z -> kappa^(-1/2) Z; a,t unchanged"
+    },
+    {
+      "epsilon": -1,
+      "B1": [
+        "0",
+        "0",
+        "0",
+        "a**3*kappa",
+        "0",
+        "kappa",
+        "-a*kappa",
+        "0"
+      ],
+      "B2": [
+        "0",
+        "0",
+        "0",
+        "kappa*t",
+        "0",
+        "-a*kappa*t",
+        "a**2*kappa*t",
+        "0"
+      ],
+      "all_six_relations": "column space containment; both dimensions six",
+      "normalization": "Z -> kappa^(-1/2) Z; a,t unchanged"
+    }
+  ],
+  "zero_boundary": "B1=0 forces X^2; B2=0 forces Y^2",
+  "classes_as_sets": "eight affine lines; J=t^3+a^2/t^3, labeled by a^4=-1 and epsilon=+/-1",
+  "remaining": "Other projection planes, rank (3,3), global coverage and independent-reader audit."
+}

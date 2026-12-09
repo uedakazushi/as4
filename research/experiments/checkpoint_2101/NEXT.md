@@ -1,0 +1,6 @@
+## 01:10UTC checkpoint: GLOBAL D0 TWO COORDINATES / D1 F0 EXCLUDED
+
+Last remote fcfae26a53b1709a804400bc1bc1d263b6b356c1 ACK00:42:47UTC; push by01:12:47. 2096 permanent D0 two-even verifier PASS: old eigen t domain t!=0,+/-1, v4=v6=0 without symmetry. Primitive known-unit row normalization and original QQ coefficient witness fully checked. 2095 permanent D1 F0-lift exclusion PASS all t!=0 including endpoints, strict QQ unit onlyt/P inverted. 2097 all PDFs BUILT. Global classification OPEN, audits pending.
+
+2098 Eodd chi0 proper QQ GB: v3=(t+7)v10, v7=-(t+1)v10, (t²+6t+1)v10=0, v2=-2v5, v8*v10=0. Exceptional root -3+2sqrt2, v2=-2,v3=t+7,v5=v10=1,v7=-(t+1),rest0 gives full rank6 but actual (a+/-i*b)^2 in R and exact H1..4=1,4,10,22,46; NOT AS4. 2100 exact QQ(i,sqrt2) verifies. Thus global rank6 Fsymmetry is FALSE; must exclude nonsymmetric nonregular candidates. Candidate only, not all exceptional fibers classified. 2099 degree2 parameter ansatz finds only two known coordinates; no further QQ proof. NEXT prove products between E+/F- [v0,v1,v9,v11] and E-/F+ [v3,v7,v10] after v4=v6=0, or identities with nonunit g(t)=t²+6t+1; classify Eodd fibers/all exceptions, chi1 Eodd. Do not rerun identical failed module methods. Noagents/nofinal/26cytimingsunstaged.
+

@@ -1,0 +1,18 @@
+318正式PASS。scalar±i,c1,二点支持N1の平方非包含旗U∩aV=<ab,ac>を全排除。全6graphからd方向shearで5coef、全有限条件を五族に被覆。全核次元2,5,5,5,5でHall0。Delta族Nminor1,Mminor(-32+32i)(tw-1)³。k1族Nminor32,Mminor-(1+i)(x+1)³/2。k0/x0族Nminor32,Mminor-(1+i)/2、x1族Nminor32,Mminor-i/2。従って全人工零境界除去済。独立監査pending。
+319探索ほぼ排除可能、まだ正式検証器/証明なし。N1の次の平方非包含旗U∩aV=<ac,ad>（消滅方向p=b）。全graph U=(ac,ad,bd+t a²+u ab,cd+v a²+w ab,bc+d²+x a²+y ab)。残余b+=z aで(t,v,x)→(t,v,x)+z(u,w,y)。N1対角をalpha=A/D,beta=B/Dと書くとweights(t,u,v,w,x,y)=(alpha²/beta,alpha,alpha² beta,alpha beta²,alpha²,alpha beta)。平面外追加基点はa1 c=d0,t+u b=v+w b=x+y b0。b点はw!=0ならreduced、c点は常にreduced。
+全正規化被覆:
+w!=0: shear v0、finiteは(t,x)neq0。x!=0ならw=x1⇒3param(t,u,y) reduced_x1。x0ならw=t1⇒2param(u,y) reduced_x0。
+w0,y!=0: shear x0、finiteは(t,v)neq0。y=v1なら(t,u)2params y1v1。v0ならy=t1,uparam y1v0。
+w=y0,u!=0: shear t0、finiteは(v,x)neq0。u=v1,xparam u1v1。v0ならu1,x!=0,param u1v0。
+u=w=y0: (t,v,x)neq0。x!=0はx1でt!=0ならt1,vparam zero_x1t1（v0はextra constant101）、t0ならv1or0（constants011,001）。x0は(t,v)=(1,0),(0,1),(1,1)（constants100,010,110）。BCswapはannp=bを固定しないのでt/vを不用意に交換しない。この7poly+6constで全対象を被覆。
+全核データと改善minor:
+reduced_x1: work/319_trans_b_reduced_x1_minimal0.json、全3paramkernel3,Nminor1,Mminor8i,Hall0。minimal1はbadchartなので使用不要。
+reduced_x0: minimal0全kernel3,Nminor8,Mminor-16i,Hall0。
+y1v1: minimal0全kernel4,Nminor1,Mminor-2i、C realcoordinate minor1、Pf135、H0=0,他5H²所属とGB確認済。
+y1v0: minimal0全kernel5,Nminor32,Mminor(1+i)/2、Hall0。
+u1v1: full全kernel4,Nminor16,Mminor-4i、realminor16、Pf112、H0=0,他5H²所属GB確認済。
+u1v0: full全kernel5,Nminor32,Mminor(1+i)x³/2、x!=0なので完全、Hall0。
+zero_x1t1: fullkernel5,Nminor32v5,Mminor(1-i)v4/2、v!=0、Hall0。v0は7kernelでextra101。
+constant319_constant.json五行＋319_extra.json一行。011kernel5Hall0,001kernel7Hall0,100kernel7Pf122全6H²nil,010kernel5Hall0,110kernel5Hall0,101kernel7Pf140全6H²nil。したがって22lifts（5+5+6+6）を作ってformalverificationすれば全annp=b旗が排除できる見込み。現在GB所属確認のみ、明示lift未作成。
+実座標の注意: 任意pivotを選ぶとy1v1でminor256(u+1)となって人工例外が生じた。Nfreeの選択列rec['kernel_pivot']に対応するC座標を選ぶとminor1（u1v1は16）で全パラメータ有効。work/cy0_319_pf.pyは修正済、失敗ログは上書きされ最終成功状態。今後この方法を優先。
+次のN1平方非包含旗は消滅方向p=(1,0,1)とp=(1,1,r)全r。未着手。N2/N3全旗、平面交差次元1、一点支持も残る。

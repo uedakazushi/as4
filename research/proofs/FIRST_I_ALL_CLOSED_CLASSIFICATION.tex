@@ -1,0 +1,68 @@
+\section{スカラー中山の二基点第一射影形式の完全分類}
+\label{sec:first-i-all-closed-classification}
+\begin{theorem}\label{thm:first-i-all-closed-classification}
+標数零の代数閉体上でスカラー中山を $\omega I$, $\omega=\pm i$ とし、
+元関係空間の対称射影を次の第一形式とする。
+\[
+ U_{x,y,t}=\langle ab,ad,bd-a^2,cd,d^2-ac,\ b^2+c^2+xa^2+yac+tbc\rangle,
+ \qquad t^2\ne4 .
+\]
+指定した射影と中山符号を持つ対象が存在する必要十分条件は
+\[
+     \Delta=x^2y^2-4x^3-4y^3+18xy-27\ne0
+\]
+である。存在するとき、次の有限表示が全対象を与える。
+
+\begin{enumerate}
+\item $u+u^{-1}=t$ の解を一つ選び、$f(T)=T^3-yT^2+xT-1$ の三根をそれぞれ一回標識する。
+各根 $h$ に対し、定理\ref{thm:first-i-gdim309-positive-quartic}の二つの二次式の交わり
+$X_h\subset\mathbb P^2$ を作る。これは長さ四である。
+$X_h$ の幾何学的点で元主 Pfaffian $P$ が非零のものをすべて取り、
+同定理の位相の復元式から最高テンソル直線 $[w]$ と元の六関係を得る。
+反対符号の表示は係数共役で得られる。全ての点で Koszul AS 正則、
+大域次元四、Hilbert 級数 $(1-z)^{-4}$ である。
+非被約点では同じ閉点を一回取る。従って各固定射影・各符号で候補の幾何点は高々十二である。
+\item 同一符号の二表示を通常の代数として同定するための必要十分条件は、
+ある $\rho^6=1$, $\epsilon\in\{0,1\}$ に対して
+\[
+ G=\operatorname{diag}(1,\rho^{-1},\rho^2,\rho)J^\epsilon,
+ \qquad J=(a,d)(b,c),
+\]
+が第一の射影係数を第二へ送り、かつ $[G^{\otimes4}w]=[w']$ となることである。
+対角行列は係数を $(\rho^2x,\rho^4y,\rho^3t)$ に移し、$J$ は $x,y$ を交換する。
+この有限判定は異なる標識・重複度・$u$ の選び方の比較にも適用される。相異なる中山符号は同型にならない。
+\item $t\ne0$ の次数付き自己同型群は全点で $\mathbb G_m$ である。
+$t=0$ の全点では既証の第一形式 $t=0$ 全閉分類の安定化群表、または上の十二変換で、
+$\mathbb G_m$ と $\mathbb G_m\times\mu_2$ のどちらかに決まる。
+どの閉値でも単冪元は恒等元だけで、中央化群は全自己同型群である。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+存在条件は節\ref{subsec:first-i-global-projection-existence}による。
+$\omega=i$ に固定する。節\ref{subsec:first-i-strategy307-all-coeff-nil-planes}により
+両平方零元には比率が一意にあり、定理\ref{thm:first-i-quadratic315-all-parent-endpoints-units}
+により親の両端点は単元である。正比率を一つ持てば、
+節\ref{subsec:first-i-gdim314-opposite-pair-empty}により両親は正比率かつ同じ標識に属する。
+定理\ref{thm:first-i-gdim309-positive-quartic}の元平坦化との両向きの同定と、
+定理\ref{thm:first-i-ex310-positive-quartic-all-koszul}の $P$ 非零点における全閉 Koszul 証明が
+第一項を与える。標識 $h$ は親位置から復元できるので、異なる標識は同じ固定枠のテンソルを重複して数えない。
+
+正比率がない場合を排除する。節\ref{subsec:first-i-gdim318-negative-open-empty}が負比率を、
+節\ref{subsec:first-i-direct315-finite-zero-parent}が零比率を排除する。
+親が交わる場合は節\ref{subsec:first-i-intersecting-two-sided-empty}および
+節\ref{subsec:first-i-gdim319-intersecting-one-sided-empty}で尽くされる。
+従って二親は横断し、節\ref{subsec:first-i-ex311-ordinary-additive-ratio}から
+規格化比率 $k,j$ は $k+j=2$ となる。$s=u^2$, $H=a/A$ とすると、
+節\ref{subsec:first-i-additive-cayley-bulk-empty}が $(s+1)(H+1)(sH-1)\ne0$ を、
+節\ref{subsec:first-i-ex321-additive-reciprocal-sections}が残る三曲面を全排除する。
+これで全係数の全対象が正比率四次被覆で得られる。
+
+同型の必要性は次数一の関係空間と最高テンソル直線が内在的であり、
+第一形式の射影正規化群がスカラー倍を除いて上の十二行列で尽くされることから従う。
+十分性は $[w]$ が平坦化の像として元の六関係を定めることによる。
+次数を忘れた同型が存在するかどうかについても、本研究で用いた
+連結次数付き・次数一生成代数の同型定理により同じ判定を適用できる。
+$t\ne0$ の安定化群は節\ref{sec:first-I-diagonal-closed-classification}末尾の全域の系で決定済みである。
+$t=0$ では元射影も元テンソルも固定する十二行列の部分を用いた既存の全閉表と一致する。
+\end{proof}

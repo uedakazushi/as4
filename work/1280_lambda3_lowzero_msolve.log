@@ -1,0 +1,30 @@
+onezero RETURN -11 SECONDS 66.42 BYTES 0 time           0.05 | 0.05
+                                                       0 new kernel elements      0.18 | 0.18
+  6     485     501   11771 x 26044       1.31%      238 new     247 zero         1.96 | 1.94
+  4  compute kernel   37470 x 69798       0.84%        normal form time           2.57 | 2.57
+                                                       0 new kernel elements      4.88 | 4.87
+  7    1728    1765   41019 x 72237       1.16%      657 new    1071 zero        35.85 | 35.76
+  7      28    5697   42750 x 75179       1.03%       25 new       3 zero         3.68 | 3.67
+  8    5833    5891
+STDERR
+
+--------------- INPUT DATA ---------------
+#variables                      13
+#equations                      20
+#invalid equations               0
+field characteristic    1000000007
+homogeneous input?               0
+signature-based computation      0
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       2
+generate pbm files               0
+------------------------------------------
+
+twozero TIMEOUT
+allzero TIMEOUT

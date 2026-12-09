@@ -1,0 +1,51 @@
+{
+  "status": "PASS_FOUR_INACTIVE_DUPLICATE_RAW_CACHES_RECLAIMED_WITH_FULL_BYTE_EXACT_BACKUPS",
+  "scope": "Four inactive untracked conditional-k2 RAW cache copies only; retained compressed backups and all foundational/active modules unchanged",
+  "files": [
+    {
+      "original_untracked_generated_cache": "/workspace/as4/work/6447_conditional_k2_all_pf_rational_tau_input.bin",
+      "RAW_bytes": 264293086,
+      "raw_sha256": "8f9051ce869235ba13f5a76c569f9f49eb6dafd7e37282d3a503d5f08116fb24",
+      "byte_exact_backup": "/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/8f9051ce869235ba13f5a76c569f9f49eb6dafd7e37282d3a503d5f08116fb24.bin.gz",
+      "backup_compressed_sha256": "95896a44378bba21c8883607d473ba225c85fdcc8275b14e1f58db0186c6da42",
+      "backup_bytes": 116962732,
+      "full_backup_decompression_CRC_EOF_and_original_RAW_hash_verified": true,
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/8f9051ce869235ba13f5a76c569f9f49eb6dafd7e37282d3a503d5f08116fb24.bin.gz','rb'),open('/workspace/as4/work/6447_conditional_k2_all_pf_rational_tau_input.bin','wb'))"
+    },
+    {
+      "original_untracked_generated_cache": "/workspace/as4/work/6446_conditional_k2_full_pf_prescribed_prefix_residual.bin",
+      "RAW_bytes": 264293086,
+      "raw_sha256": "efd253babb61dafb7947b25d64b65e8b9f7a454ce82f503ab900a849adb7890d",
+      "byte_exact_backup": "/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/efd253babb61dafb7947b25d64b65e8b9f7a454ce82f503ab900a849adb7890d.bin.gz",
+      "backup_compressed_sha256": "c28a21e487cf00e46081729f4b90f6d7d6c31415d1691a8d963042a6edf48505",
+      "backup_bytes": 117345093,
+      "full_backup_decompression_CRC_EOF_and_original_RAW_hash_verified": true,
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/efd253babb61dafb7947b25d64b65e8b9f7a454ce82f503ab900a849adb7890d.bin.gz','rb'),open('/workspace/as4/work/6446_conditional_k2_full_pf_prescribed_prefix_residual.bin','wb'))"
+    },
+    {
+      "original_untracked_generated_cache": "/workspace/as4/work/6433_conditional_k2_rational_tau_input.bin",
+      "RAW_bytes": 95613852,
+      "raw_sha256": "47bbe40ce4d20bf4d76c10a8a9abf97cc2df56e74d4f1273657450be71cc1454",
+      "byte_exact_backup": "/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/47bbe40ce4d20bf4d76c10a8a9abf97cc2df56e74d4f1273657450be71cc1454.bin.gz",
+      "backup_compressed_sha256": "aa4be9bcfdf0bd85012bbacaa7dc8650e825bcaacd26e0cb1062954686d2df17",
+      "backup_bytes": 42072694,
+      "full_backup_decompression_CRC_EOF_and_original_RAW_hash_verified": true,
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/47bbe40ce4d20bf4d76c10a8a9abf97cc2df56e74d4f1273657450be71cc1454.bin.gz','rb'),open('/workspace/as4/work/6433_conditional_k2_rational_tau_input.bin','wb'))"
+    },
+    {
+      "original_untracked_generated_cache": "/workspace/as4/work/6431_conditional_k2_known_unit_prefix_residual.bin",
+      "RAW_bytes": 95613852,
+      "raw_sha256": "5352c7fd7841a3a1835fb69fe1eb5055c0a062e7fef2942b7a38e44da3ed5823",
+      "byte_exact_backup": "/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/5352c7fd7841a3a1835fb69fe1eb5055c0a062e7fef2942b7a38e44da3ed5823.bin.gz",
+      "backup_compressed_sha256": "2662516582644cbcc2f977f9389c08298bb301f18ee182c582faefafff9efccc",
+      "backup_bytes": 42220633,
+      "full_backup_decompression_CRC_EOF_and_original_RAW_hash_verified": true,
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/5352c7fd7841a3a1835fb69fe1eb5055c0a062e7fef2942b7a38e44da3ed5823.bin.gz','rb'),open('/workspace/as4/work/6431_conditional_k2_known_unit_prefix_residual.bin','wb'))"
+    }
+  ],
+  "workspace_free_before": 83947520,
+  "utc": "2026-11-07T02:16:50.946310+00:00",
+  "reclaimed_bytes": 719813876,
+  "workspace_free_after": 803766272,
+  "seconds": 6.226192926988006
+}

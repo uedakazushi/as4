@@ -1,0 +1,4 @@
+PARAM_COLON 1 Matrix([[0, 0, 1, (-I*k - 2 - 3*I)/(k - 3 + 4*I)]])
+RANK_DROP_GCD 1 k + I
+PARAM_COLON -1 Matrix([[0, 0, 1, I]])
+RANK_DROP_GCD -1 (k - I)*(k + 3 + 2*I)

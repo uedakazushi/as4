@@ -1,0 +1,230 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE closed binary projection t\u00b2=7/4, scalar Nakayama +/-i: exactly SIX normalized rank6 cyclic candidates, ONE AS4 isomorphism class per sign, full graded Aut Gm. tflip identifies +/-sqrt7/2. Not global classification.",
+  "parameter": "t=+sqrt7/2; opposite t by exact full tflip",
+  "original_all_parameter_kernel_dependency": "Fresh generic family verifier reconstructs full polynomial kernel/cyclic constraints, all parameter frame covariance",
+  "necessary_B_dependency_sha256": "a65cdfe305a56d92949f466e7ed447ee53a29f97a53e1b0e0404a924334c7c9e",
+  "original_closed_A_necessary_identities": 3,
+  "A_multiplier": "(t\u00b2-4)*(625t\u2074-3074t\u00b2+7921), explicitly nonzero",
+  "D_linears_by_original_J": true,
+  "mu": "3t/20",
+  "r_square": "-9/5",
+  "two_variable_exact_functional": true,
+  "two_variable_fixed_matrix_rank": 9,
+  "two_variable_monomials": 10,
+  "original_SS_P_nonzero": true,
+  "normalized_closed_candidates": 6,
+  "filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "36": [
+        22,
+        3,
+        36
+      ],
+      "22": [
+        8,
+        1,
+        31
+      ],
+      "31": [
+        15,
+        4,
+        23
+      ],
+      "23": [
+        13,
+        0,
+        25
+      ],
+      "25": [
+        8,
+        5,
+        22
+      ],
+      "8": [
+        1,
+        2,
+        13
+      ],
+      "13": [
+        2,
+        3,
+        10
+      ],
+      "10": [
+        1,
+        4,
+        15
+      ],
+      "15": [
+        2,
+        5,
+        8
+      ],
+      "2": [
+        0,
+        1,
+        2
+      ],
+      "1": [
+        0,
+        0,
+        1
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "36": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ],
+      "22": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "31": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "23": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "25": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "8": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "13": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "10": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "15": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "4": [
+        1
+      ]
+    },
+    "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+  },
+  "verified_nonzero_K_pivot_norms": 197,
+  "closed_field": "QQ(i,sqrt5,sqrt7),theta0=i+sqrt5+sqrt7; auxiliary quadratic etale algebra, irreducibility not assumed",
+  "auxiliary_square": "58653/1600 + 8379*sqrt(7)/400 + 672903*sqrt(5)*I/20000 + 96129*sqrt(35)*I/5000",
+  "AS_recognition": "For scalar-cyclic quartic W its full contraction annihilator is two-sided and yields finite Frobenius apolar E14641. The exact 11-ideal Koszul filtration proves E Koszul, hence QUADRATIC. Therefore E=A! from the original degree2 contraction kernel, and Koszul-Frobenius duality gives original A AS4/HS4. No inference from finite Hilbert agreement.",
+  "full_isomorphisms": "Full fixed nondegenerate binary normalizer modulo scalars is S3; exact original mu3/J actions preserve this fiber and act freely on the six points (r nonzero, Z\u00b3=f nonzero). Thus one class and gradedAutGm. Opposite t is full-frame tflip. Top tensor recovered from quadratic dual E4 line.",
+  "embedding_for_pivot_choices_only": [
+    1000721,
+    80291,
+    437878,
+    314942,
+    833111,
+    376777
+  ],
+  "input_dependencies": {
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_family.json": "b1be4f1f4193fd2c5557d54c655eeda0df9b65e496d257ce152cd04327e2954e",
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_complete.json.gz": "6789f8da2e586995418366c02ed85de8f52511680f2a97fec523b3c265517f88",
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_koszul_open.json.gz": "41851ed5468b14ab3f4005af1fc95fd9356ed394c7636ffce4dae78f4eabb490"
+  },
+  "explicit_seed": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_ramification_seed.json",
+  "explicit_seed_sha256": "93525df503c35c30369410bf0a78d2dc2448790d66c4dc1709ae773608ba1d77",
+  "explicit_seed_original_SS_P": "243*sqrt(5)*I/2000",
+  "explicit_seed_original_border_pfaffians": 15,
+  "explicit_seed_original_GL_descent_coefficients": 256,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Other exceptional binary parameters remain open.",
+    "General xa\u00b2+yac corrections, other global strata/coverage/audits remain open.",
+    "Only graded automorphism groups; ordinary isomorphism existence via Bell-Zhang does not assert all maps graded."
+  ],
+  "elapsed_seconds": 16.596663102012826
+}

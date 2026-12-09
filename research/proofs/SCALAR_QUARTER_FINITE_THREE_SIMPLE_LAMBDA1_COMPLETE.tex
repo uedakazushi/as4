@@ -1,0 +1,82 @@
+\clearpage
+\section{三単純点・一非零変形係数の完全分類}
+\begin{theorem}\label{thm:scalar-quarter-finite-three-lambda1-complete}
+中山 $iI$、実交換子次元零で、対称射影が
+\[
+U_1=\langle ab-d^2,ac,bc,ad,bd,cd\rangle
+\]
+と線形同値な全対象は、定理\ref{thm:scalar-quarter-finite-three-quantum-weyl}の
+$\mathcal W_{p,q}$、$pq(p-1)(q^2-1)(pq-i)\ne0$ で尽くされる。
+従って全同型条件は恒等または $(p,q)\mapsto(p^{-1},-q^{-1})$、
+全次数付き自己同型群は一般 $\mathbb G_m^3$、$(-1,i)$ で $\mathbb G_m^3\rtimes C_2$ である。
+中山 $-iI$ の全対象は係数の共役で得られる。
+\end{theorem}
+\begin{proof}[最後の両軸領域の全排除]
+命題\ref{prop:scalar-quarter-finite-three-lambda1-partial}の両軸領域を使う。
+$v_{12},v_{14},v_3$ の三指標を並べた行列は
+\[
+\begin{pmatrix}4&2&2\\2&4&2\\1&1&2\end{pmatrix}
+\]
+で、行列式は十六である。従って $v_{12}=v_{14}=1$ を保つ残余トーラスは、
+$v_3$ を零または一に正規化できる。他の必要座標は前二指標の有理線形結合の重みを持ち、
+この残余トーラスで変わらない。
+
+二次曲線 $u^2+y^2+1=0$ を
+\[
+u=\frac{i(1-r^2)}{1+r^2},\qquad y=\frac{2ir}{1+r^2}
+\]
+で表示する。逆写像は $r=y/(u+i)$ である。
+欠落点 $u=-i,y=0$ は $P=2u(u^2+1)(2tu-1)^2=0$ となり元々不可である。
+許容される各点では $1+r^2\ne0$ で、表示は全ての点を覆う。
+$v_3=0,1$ のそれぞれで $R=ZC_{:,S}$ の三次関係行列 $M$ を
+$\mathbb Q(i)(r,t)$ 上で構成すると、階数四十三、厳密因子分解
+\[
+M=AB,\qquad A\text{ は }48\times43,\quad B\text{ は }43\times64
+\]
+を得る。従って全四十四次小行列式は恒等零である。
+$M$ の係数の分母は $1+r^2$ の冪だけなので、この零恒等式は全許容特殊化でも成り立つ。
+実際の候補では $C_{SS}$ が可逆で $R$ の階数は六であるから、$\dim A_3\ge21$ となり矛盾する。
+二つの正規化を合わせて最後の両軸領域を全排除する。
+\end{proof}
+\begin{proof}[残る中心領域の全復元]
+前命題の排除と合わせ、全正則対象は
+\[
+v_2=u,\quad v_5=2n,\quad v_7=m,\quad v_8=x,\quad v_{13}=n,
+\qquad v_j=0\text{（他）}
+\]
+に帰着する。ここで
+\[
+unx\ne0,\quad x^2+4n^2\ne0,\quad m^2+n^2\ne0,
+\qquad mx-2un-2mn-xn-2n^2=0.
+\]
+トップ直線を $n=1$ に正規化すると $u=(mx-2m-x-2)/2$ となる。
+\[
+q=\frac{x+2i}{x-2i},\qquad pq=\frac{1+im}{m+i},\qquad
+\rho=\frac{(m+i)(x+2i)}4
+\]
+と置く。境界の非零条件により $p,q,\rho$ は全て定義され非零で、
+\[
+q^2-1=\frac{8ix}{(x-2i)^2},\qquad
+pq-i=\frac2{m+i},\qquad
+p-1=\frac{2(i-1)u}{(m+i)(x+2i)}
+\]
+も非零となる。
+$\mathcal W_{p,q}$ のトップの核座標は
+\[
+\begin{aligned}
+v_2&=(-1-i)(p-1),&
+v_5&=-i(q-1)(pq-i)/q,\\
+v_7&=-(q-1)(pq+i)/(2q),&
+v_8&=(q+1)(pq-i)/q,\\
+v_{13}&=-i(q-1)(pq-i)/(2q)
+\end{aligned}
+\]
+他は零である。これに $\rho$ を掛けると、先ほどの $(u,2,m,x,1)$ に正確に一致する。
+従って全残余トップ直線は $\mathcal W$ のものに等しく、関係空間も等しい。
+逆に定理\ref{thm:scalar-quarter-finite-three-quantum-weyl}がこの全domainの正則性を与える。
+同型と自己同型もその定理が全て決定しているので、網羅性と存在の両方向が揃う。
+\end{proof}
+有限検証器は、原始五chartと六つの境界階数を再実行した上で、
+二つの全二次曲線階数因子分解、指標行列式十六、量子Weylトップの全核座標と有理逆式を検査する。
+三単純点の変形係数支持二・三、他の平面ネット、含 $d$ 旗と全体分類は、この定理の範囲外である。
+独立数学監査と新規性調査は未了である。

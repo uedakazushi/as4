@@ -1,0 +1,120 @@
+\subsection{三交換子の滑らかな Klein 円錐曲線上の二つの係数表示}
+\label{subsec:scalar-minus-three-smooth-klein-charts}
+中山 $-I$、三交換子、反転奇成分零の元 AS を考える。
+消滅平面 $\mathbb P(P)$ と Klein 二次曲面との交わりが滑らかな円錐曲線なら、
+対称ブロックの必要式は以下の二つの表示に尽きる。
+どちらでも関係の網は、内在的な二生成元面上の非退化二次関係を含む。
+
+$W=V^*=L\otimes J$、$\dim L=\dim J=2$ とおき、円錐曲線に対応する二平面を
+$L\otimes j$（$[j]\in\mathbb P(J)$）とする。
+実際、円錐曲線の異なる二点の二ベクトルの外積は非零なので対応平面は相補的である。
+第三の平面はこの二平面の間の同型のグラフであり、その同型を用いて両平面を $L$ に揃えると、
+三点の張る Klein 平面における全分解可能点はちょうど上記の族となる。
+第\ref{subsec:scalar-minus-three-klein-planes}節と同じく、
+対称ブロックを三次元の非退化対称内積空間 $D$ と全射
+$\eta:\operatorname{Sym}^2W\to D$ で表す。
+
+\paragraph{二つの Lagrange 空間の和.}
+$L$ の基底 $l_1,l_2$ に対し
+\[
+ A_j(w)=(\eta(l_1\otimes j,w),\eta(l_2\otimes j,w))\in D\oplus D
+\]
+とおく。$D\oplus D$ には
+$\omega((b,c),(d,e))=\langle b,e\rangle-\langle c,d\rangle$ を入れる。
+$C(\bigwedge^2(L\otimes j))=0$ より各 $\operatorname{im} A_j$ は等方的で、階数は高々三である。
+$M=\sum_j\operatorname{im} A_j$ とする。
+$M^{\perp_\omega}$ に成分が比例する非零 $(b,c)$ があれば、ある非零 $d\in D$ と $l\in L$ で
+$q_d=\langle d,\eta\rangle$ が $l\otimes J$ を根基に含む。
+この非零二次関係は階数二以下で、支持は $(l\otimes J)^\perp=l^\perp\otimes J^*$ にある。
+その面積は $P^\perp$ に入るため、平方または両順序の積が関係となり、双対五次の消滅に反する。
+比例対は $\mathbb P^5$ 内の三次元 Segre 多様体をなすので、
+$\dim M^{\perp_\omega}\le2$、従って $\dim M\ge4$ である。
+
+$J$ の一般基底に対する二写像を $A,B$ と書く。
+$A+tB$ の等方性から $Q=A^{\mathsf T}\omega B$ は対称であり、
+任意の異なる二方向の組に対する同じ行列は $Q$ の非零定数倍である。
+従って全 $j$ について $\ker A_j\subset\ker Q$ が成り立つ。
+$\dim M=6$ なら $\operatorname{im} A,\operatorname{im} B$ は横断的 Lagrange 空間で、
+$Q$ の階数は三となる。全 $A_j$ の核が同じ直線となり、$\eta$ に共通核が生じて矛盾する。
+
+\paragraph{四次元の場合の全排除.}
+$\dim M=4$ と仮定する。$\omega|_M$ は階数二でなければならない。
+四次元の等方空間は存在せず、階数四なら一般 $A,B$ の像は $M$ 内で横断的な二次元 Lagrange 空間となる。
+このとき $\operatorname{rank} Q=2$ で、一般 $A_j$ の核は同じ二平面 $\ker Q$ となり共通核を生じる。
+従って $R_0=M^{\perp_\omega}\subset M$ は二次元である。
+この平面の非零対は成分が独立であるから、基底を $(b_0,b_1),(b_1,b_2)$ と取れて、
+$b_0,b_1,b_2$ は $D$ の基底となる。
+実際、二つの成分射影はともに単射で、像が同じ二平面ならその上の変換の固有ベクトルから
+比例対が生じる。異なる二平面の共通線の逆像は二つの異なる直線であり、
+その生成元を揃えると表示の基底になる。
+
+$q_i=\langle b_i,\eta\rangle$ とおくと、$R_0\perp_\omega M$ は
+$q_i(l_2 j,w)=q_{i+1}(l_1 j,w)$（$i=0,1$）を与える。ここでは $l j=l\otimes j$ と略記した。
+これと各 $q_i$ の対称性から $q_i(l_1 j,l_2 j')$ は $j,j'$ に関して対称である。
+$i=0$ では $q_1$ の $l_1,l_1$ 成分、$i=1$ では $q_2$ の $l_1,l_1$ 成分、
+$i=2$ では $q_1$ の $l_2,l_2$ 成分を使えばよい。
+従って $A_j(l j')=A_{j'}(l j)$ である。
+二次元のシンプレクティック商 $M/R_0$ への $A_j$ の像は高々一次元で、全体では二次元を張る。
+全要素の階数が一以下の行列の束は共通像または共通の線形汎関数をもつ。
+これは独立な像と独立な汎関数をもつ二つの階数一行列の和の階数が二になることによる。
+ここでは共通像がないので、ある非零 $b\in W^*$ と同型 $T:J\to M/R_0$ で
+$A_j(w)\bmod R_0=b(w)Tj$ と書ける。
+すると $b(l j')Tj=b(l j)Tj'$ となり、独立な $j,j'$ を取れば $b=0$ となる。これで四次元も除かれる。
+
+\paragraph{五次元の場合の内在的二平面.}
+$\dim M=5$ なら一般の二像は三次元 Lagrange 空間であって直線で交わる。
+よって $\operatorname{rank}Q=2$、$K=\ker Q$ は二次元である。
+各 $A_j|_K$ の階数は高々一で、共通核がないから共通の像直線をもつ。
+従って $J$ 上の面積形式 $\epsilon$、同型 $G:J\to K$、固定された $p,q\in D$ が存在して
+\[
+ \eta(Gj,l_1j')=\epsilon(j,j')p,\qquad
+ \eta(Gj,l_2j')=\epsilon(j,j')q
+\]
+を満たす。$p,q$ が従属なら $\langle p,q\rangle^\perp$ 内の少なくとも二つの独立な元の
+二次形式が $K$ を根基に含む。二元形式の束に平方があり、これは不可能である。
+$G=l_1\otimes G_1+l_2\otimes G_2$ と書く。
+$\eta(Gj,Gj')$ の対称性と $p,q$ の独立性から
+$\operatorname{tr}G_1=\operatorname{tr}G_2=0$ となる。
+実際、$\epsilon(j,G_i j')-\epsilon(j',G_i j)=\operatorname{tr}(G_i)\epsilon(j,j')$ である。
+二行列が従属なら $K=l\otimes J$ であり、$p,q$ に直交する非零元の二次形式から
+冒頭と同じ両順序関係が生じる。従って $G_1,G_2$ は $\mathfrak{sl}(J)$ の二平面を張る。
+その射影直線は冪零円錐曲線の割線か接線である。
+割線なら二冪零の異なる核を基底に取れば $(E_{12},E_{21})$、
+接線なら上三角無跡空間を用いて $(\operatorname{diag}(1,-1),E_{12})$ に取れる。
+
+\paragraph{元関係へ戻せる二表示.}
+行列の順を $l_1j_1,l_1j_2,l_2j_1,l_2j_2$ とする。
+上で得た $\eta(Gj,l_i j')$ を係数比較すれば、独立な $p,q$ と $u,v,w\in D$ で
+$\eta$ の全行列は順に次のいずれかとなる。
+\[
+ \begin{pmatrix}
+ -p&0&-q&0\\0&u&v&p\\-q&v&w&0\\0&p&0&q
+ \end{pmatrix},\qquad
+ \begin{pmatrix}
+ 0&p&0&q\\p&u&u&v\\0&u&u-q&v\\q&v&v&w
+ \end{pmatrix}.
+\]
+五つのベクトルは $D$ を張る。内積を並置で表すと、$C(P)=0$ の全線型 Gram 条件は
+\[
+ \begin{array}{c|l}
+ \text{割線型}& pv=qv=0,\quad qu=p^2,\quad pw=-q^2,\quad pq+uw=v^2\\
+ \text{接線型}& pq=pu,\quad q^2=qu=pv,\quad pw=qv,\quad uw=v^2 .
+ \end{array}
+\]
+$F=(f_{i+j})_{0\le i,j\le2}$ について
+$(f_0,\ldots,f_4)=(-pu,-p^2,-pq,-q^2,qw)$、
+または $(-p^2,-pq,-q^2,-qv,-qw)$ とすると、$C$ の階数三は $\det F\ne0$ となる。
+
+さらに $D$ の正規直交基底に関する行列式を $[p,q,z]$ とする。
+$K^\perp\subset V$ を支持とする対称関係は、$p,q$ に直交する方向の形式であり、
+その二元行列の三係数は $[p,q,u],[p,q,v],[p,q,w]$ となる。
+割線型では第二、第三生成元、接線型では第二と第三の生成元の和および第四生成元を基底に使う。
+どちらでも
+\[
+ [p,q,u][p,q,w]-[p,q,v]^2=\det F\ne0
+\]
+である。よってこの一関係は基底変換で二生成元の反交換関係にできる。
+\path{code/verify_scalar_minus_three_smooth_klein_charts.py} は
+両行列から交代ブロック全体を作り、五個の Gram 条件が全条件を張ること、
+両方の三次 Hankel 行列と最後の行列式恒等式を検証する。
+ここで得た二表示は元 AS の必要条件であり、その各パラメータの正則性は別途判定を要する。

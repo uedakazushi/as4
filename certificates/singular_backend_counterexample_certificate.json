@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "All17 original generators and all16 archived basis polynomials vanish at the exact quartic point;all required inverses are nonzero.",
+  "minimal_polynomial": "8*a**4+1",
+  "point": {
+    "z4": "0",
+    "z5": "0",
+    "z8": "0",
+    "z10": "-2*a",
+    "z11": "-2*a",
+    "z14": "a",
+    "z0": "4*a**2",
+    "z1": "-4*a**3",
+    "z2": "4*a**3",
+    "z13": "-4*a**3",
+    "z16": "4*a**3",
+    "h": "a",
+    "g": "4*a**2"
+  },
+  "backend_observation": "Archived output says SIZE 16, DIM 0 and gives a nonunit basis, consistent with the point. The earlier assertion that the execution returned1 was a reading error.",
+  "limitations": [
+    "The historical filename is retained for traceability. This is a proper-ideal regression example,not a counterexample to the backend and not an AS regularity proof."
+  ]
+}

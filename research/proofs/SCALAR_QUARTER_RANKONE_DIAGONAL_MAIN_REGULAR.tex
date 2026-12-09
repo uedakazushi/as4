@@ -1,0 +1,184 @@
+\section{対角主開部分の三変数全正則性}
+\label{sec:quarter-rankone-diagonal-main-regular}
+本節では対角型の三変数開部分を全値で正則と証明する。
+対角型の全候補がこの開部分と前節の境界族に尽くされるという必要条件は、まだ証明していない。
+\[
+ \Delta=\tau^3+\tau(A+B)-AB,\quad
+ H=AB+A+B+\tau^2,\quad
+ D=-\frac{A(B+1)+B(\tau^2+\tau+1)+\tau^2}{\Delta}
+ \tag{QDM1}
+\]
+と置く。
+\begin{theorem}
+$\tau\ne0,\pm1$、$B\Delta H(A+\tau^2)\ne0$ の全値に対し、
+以下で定義する $\mathcal M_{\tau,A,B}$ はKoszul AS四次元正則で、
+Hilbert級数は $(1-t)^{-4}$ である。$A=0$ を除く必要はない。
+全通常同型は、次の二つの可換な対合が作る高々四点の軌道で正確に与えられる：
+\[
+ \begin{split}
+ J(\tau,A,B)&=\left(\tau,
+ \frac{\tau^2(AB+A-B\tau+\tau^2)}{\Delta},\frac{\tau^2}{B}\right),\\
+ I(\tau,A,B)&=\left(\tau^{-1},D/\tau,B/\tau^2\right).
+ \end{split}\tag{QDM11}
+\]
+両作用は定理の全開部分を保つ。
+全次数付き自己同型群は $B\ne\tau$ で $\mathbb G_m\times C_2$ の二成分、
+$B=\tau$ で $\mathbb G_m\times C_4$ の四成分であり、他の拡大値はない。
+中山 $-i$ は係数の $i$ を $-i$ に変えて得られ、異符号の族間に同型はない。
+\end{theorem}
+定義を有限行列で明示する。
+$F$ は、対称テンソルへの標準埋込みを用いた
+\[
+ a^2,b^2,ac-ad,ac-bc,\tau ac-bd,cd
+ \tag{QDM2}
+\]
+の六列と、$i(a\wedge b),i(a\wedge c),i(a\wedge d),
+i(b\wedge c),i(b\wedge d),i(c\wedge d)$ の六列からなる $16\times12$ 行列とする。
+$a\wedge b=a\otimes b-b\otimes a$ である。
+行・列を $E=(0,1,5,6,11)$、$O=(2,3,4,7,8,9,10)$ の順に並べた交代行列を
+$C=\left(\begin{smallmatrix}0&L\\-L^t&0\end{smallmatrix}\right)$ とし、
+$L=(L_0\mid L_1)$ を次で与える：
+\[
+ L_0=\begin{pmatrix}
+ A&B&\tau\\1&-B-D\tau-1&D\\
+ \tau&-B&-1\\\tau&-B&-1\\\tau/2&B/2&-1/2
+ \end{pmatrix},\tag{QDM3}
+\]
+\[
+ L_1=\begin{pmatrix}
+ -(A+B+\tau^2)/2&A/2&B/2&\tau/2\\
+ B/2&1/2&-(B+D\tau+1)/2&D/2\\
+ -B/2&-\tau/2&B/2&1/2\\
+ -B/2&-\tau/2&B/2&1/2\\
+ -B/4&\tau/4&B/4&-1/4
+ \end{pmatrix}.\tag{QDM4}
+\]
+$C$ を元の零から十一の順序へ戻し、$C_{SS}=C_{0:6,0:6}$ とする。
+関係空間は $R=FC_{:,0:6}C_{SS}^{-1}$ の六列で定義する。
+従ってこれは探索条件ではなく、六関係を一意に与える明示的な定義である。
+\begin{proof}[完全核と正規二次元]
+この $C$ は、完全巡回核のJordan自由行座標で
+\[
+ v_0=A,\ v_1=B,\ v_2=\tau,\ v_5=1,\ v_6=D,\ v_{10}=B,\ v_{11}=1,
+ \qquad v_3=v_4=v_7=v_8=v_9=0
+ \tag{QDM5}
+\]
+を取ったものに一致する。
+元の全巡回式、独立な左巡回式と全階数六因子分解を検査した。
+特に
+\[
+ \det C_{SS}=\left(\frac{2B(A+\tau^2)H}{\Delta}\right)^2\ne0.
+ \tag{QDM6}
+\]
+元の三次関係空間を単元ピボットだけで消去すると次元は正確に二十である。
+次の二元を置く：
+\[
+ \begin{split}
+ q_1&=ba+\frac{i[A+B(\tau+1)+\tau^2]}{2H}cd
+              -\frac{iB(\tau-A)}{2H}dc,\\
+ q_2&=bd-\frac{i\Delta}{A+\tau^2}ca
+              +\frac{iB(\tau-A)}{A+\tau^2}cb.
+ \end{split}\tag{QDM7}
+\]
+$S=\langle a,b\rangle$、$T=\langle c,d\rangle$ に対して、元の全三次商写像から
+\[
+ q_1S=S q_1,\quad q_1T=-Tq_1,\qquad
+ q_2S=iS q_2,\quad q_2T=-iTq_2
+ \tag{QDM8}
+\]
+を得る。ここで等式は各生成元について同じ順序で読む。
+全消去で可逆化した非定数因子は正確に
+$\tau-1,\tau,\tau+1,B,\Delta,H,A+\tau^2$ に限る。
+従って標本や有理関数体の一般点だけの証明ではなく、定理の全許容値で成立する。
+\end{proof}
+\begin{proof}[正則な正規化列とPBW表示]
+$z_1=q_1,z_2=q_2$ を次数二の補助記号として加える。
+元の六関係と二つの定義関係を消去すると、二文字の先頭語は
+\[
+ dc,db,da,cd,cb,ca,bb,ba
+ \tag{QDM9}
+\]
+となる。(QDM8)の八規則で $z_j$ を右へ移し、さらに $z_2z_1=-z_1z_2$ とする。
+順序は重み付き次数、通常の語長、$a<b<c<d<z_1<z_2$ の辞書式の順に比べる。
+全規則はこの順序を下げる。
+三十二個の全重なりを元の有理係数上で正確に零へ簡約した。
+規則の分母とピボットのノルムは上記の許された因子のみを持つ。
+正規性(QDM8)は既に元の六関係から導いたので、この表示は余分な三次関係を課していない。
+
+$\mathcal B=\mathcal M/(q_1,q_2)$ は(QDM9)の二次PBW表示を持つ。
+その正規語は $a$ の冪の後に、高々一つの $b$ と、$c$ または $d$ の冪を置いたものなので
+\[
+ H_{\mathcal B}(t)=\frac{(1+t)^2}{(1-t)^2}.
+\]
+持ち上げの正規語はこれらに $z_1^jz_2^k$ を右から掛けたものに尽くされる。
+従って $q_1,q_2$ は順に正則な正規化列をなし、
+$H_{\mathcal M}(t)=H_{\mathcal B}(t)/(1-t^2)^2=(1-t)^{-4}$ となる。
+\end{proof}
+\begin{proof}[双対の正規二次元によるKoszul降下]
+元の十個の双対二次関係について、全許容値で
+\[
+ H_{\mathcal M^!}(t)=1+4t+6t^2+4t^3+t^4
+ \tag{QDM10}
+\]
+を検査した。次数五が零なので全次数の式である。
+元の四次トップの外側平坦化階数四と中間階数六も単元ピボットで検査し、
+この双対が有限Frobeniusアポーラル代数と一致することを確認した。
+これらの元の商写像と外側階数の検査に用いる七十九個のピボットも、同じ七因子のみを反転する。
+
+正規二次元双対補題\ref{lem:dual-normal-quadric}を二回使うと、
+$\mathcal B^!\twoheadrightarrow\mathcal M^!$ の核は二つの正規二次元による列で生成される。
+$\mathcal B$ は二次PBWなのでKoszulであり、
+$H_{\mathcal B^!}(t)=(1+t)^2/(1-t)^2$。
+これに $(1-t^2)^2$ を掛けると(QDM10)に一致するので、双対側の二元も正則である。
+実際、いずれかの零化イデアルが非零なら、その最小非零次数のHilbert係数が正に増え、
+この等式に反する。
+従って補題\ref{lem:koszul-regular-quadric-descent}による正規正則二次元の降下で
+$\mathcal M^!$ はKoszulとなる。
+有限Frobenius双対判定により $\mathcal M$ は所要のKoszul AS四次元正則代数である。
+Koszulな商から元の代数へ、仮定のない上昇を使っていない。
+\end{proof}
+\begin{proof}[全同型と自己同型]
+前節と同じ混合対 $K_\tau$ の全正規化群を使う。
+二つの平方方向と二基点により全変換は単項式ブロックに限られ、
+shearは $\tau+1\ne0$ によって消える。
+同じ $\tau$ の成分は $\operatorname{diag}(x,x,y,y)$ とその $J_\tau$ 倍だけであり、
+単独交換は $\tau$ を逆数にする。
+三対一の次数を持つ $v_0,v_1,v_5,v_6$ はトーラスで同じ文字を持つので、
+$A=v_0/v_5,B=v_1/v_5$ はその完全不変量である。
+元の全十二次元核上の作用を検査すると、$J_\tau$ と
+$(a,b,c,d)\mapsto(b,a,c,\tau d)$ が、それぞれ(QDM11)を与える。
+二回の作用が恒等であり互いに可換なことも元の有理恒等式で検査した。
+
+$J$ の後の $\Delta,H,A+\tau^2$ はそれぞれ
+\[
+ \frac{\tau^4(\tau+1)^2}{\Delta},\qquad
+ \frac{\tau^3(\tau+1)H}{B\Delta},\qquad
+ \frac{\tau^2(\tau+1)(A+\tau^2)}{\Delta}.
+\]
+$I$ の後はそれぞれ
+\[
+ \frac{B^2(\tau+1)^2}{\tau^3\Delta},\qquad
+ -\frac{B(\tau+1)H}{\tau^3\Delta},\qquad
+ -\frac{B(\tau+1)(A+\tau^2)}{\tau^2\Delta}.
+\]
+従って例外の零点を取り落とすことなく全開部分で作用し、全幾何的同型の被覆から必要十分性が従う。
+
+トーラス自己同型は $y=\pm x$ であり、非自明成分は
+$F_0=\operatorname{diag}(1,1,-1,-1)$ が生成する。
+$I$ は $\tau^2\ne1$ のため自己同型にならない。
+$J$ の固定条件では $B=\pm\tau$ であり、さらに
+\[
+ A_J-A=\frac{(\tau-A)(\tau-B)(A+\tau^2)}{\Delta}.
+\]
+$B=-\tau$ の場合は $A=\tau$ が必要だが、その点は $H=0$ なので許されない。
+従って拡大は正確に $B=\tau$ 上だけで起こる。
+そこで $M=\operatorname{diag}(1,1,i,i)J_\tau$ はトップを $i\tau^2$ 倍し、
+$M^2=\tau F_0$ を満たす。
+$\sqrt\tau$ で割ると位数四となり、非自明な冪はスカラーでない。
+これが述べた全自己同型群を与える。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_rankone\_diagonal\_main\_regular.py}。
+\par\noindent
+対角型の全候補を被覆する必要条件、除外した因子の零点での分類、
+他配置と全体分類・独立監査は残る。

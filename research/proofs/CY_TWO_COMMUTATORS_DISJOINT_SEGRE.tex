@@ -1,0 +1,197 @@
+\clearpage
+\section{非共有Segre対称射影の完全分類}\label{sec:cy-two-commutators-disjoint-segre}
+本節では、前節の候補$S_4$、すなわち
+$U=\operatorname{Span}(ac,ad,bc,bd)$を完全に解く。
+全体のAS正則性を仮定したdomainの議論は使わない。
+
+\begin{theorem}\label{thm:cy-two-commutators-disjoint-segre}
+Calabi--Yau対象で実交換子次元が2、対称射影が$S_4$であるものは、以下に尽きる。
+\begin{enumerate}
+\item 量子族$Q_q$：$ab=ba$, $cd=dc$、および
+\[
+ ac=qca,\quad ad=q^{-1}da,\quad bc=q^{-1}cb,\quad bd=qdb,
+ \qquad q\in k^*\setminus\{1\}.
+\]
+$Q_q\cong Q_{q'}$の必要十分条件は$q'=q$または$q^{-1}$である。
+\item 孤立型$N_1$：$ab=ba$, $cd=dc$、および
+\[
+ ca=-ac,\quad da=-ad,\quad cb=-bc,\quad db=-bd-8ac.
+\]
+\item 孤立型$N_2$：$ab=ba$, $cd=dc$、および
+\[
+ ca=-ac,\quad da=-ad,\quad cb=-bc+8ac,\quad db=-bd-8ad.
+\]
+\end{enumerate}
+三項の間に同型はなく、表示した全ての代数が対象である。
+この表示の全自己同型群は命題\ref{prop:cy-disjoint-segre-all-aut}で与える。
+\end{theorem}
+
+\begin{proof}
+前節の埋め込み$(U_0,\omega)$を用いる。
+$4\times4$行列$J$を
+$J_{03}=J_{30}=1$, $J_{12}=J_{21}=-1$、他を零として定める。
+全巡回解の混合ブロックは
+\[
+ B=(0\ H\ 0),\qquad
+ H=\begin{pmatrix}
+ x_0&x_1&x_3&x_5\\
+ x_1&x_2&x_5&x_6\\
+ x_3&x_5&x_4&x_7\\
+ x_5&x_6&x_7&x_8
+ \end{pmatrix}.
+\]
+$SS$ブロックは$A=J/2$で、$C_0$の中央四行四列は$J/8$である。
+$A$を消去したSchur行列は、添字$(0,5)$に$\left(\begin{smallmatrix}0&\gamma\\\gamma&0\end{smallmatrix}\right)$、
+中央四行四列に
+\[
+ D=(1/8-\gamma)J-2HJH
+\]
+を持ち、これらの間の成分は零である。
+
+$\gamma=0$では$F_w$の全ての行・列は混合語
+$ac,ad,bc,bd,ca,da,cb,db$にのみ支えられる。
+従って$R$の各関係も混合語だけからなり、$c,d$を零とする写像は
+$A\twoheadrightarrow k\langle a,b\rangle$を与える。
+その次数$n$の次元$2^n$は$\binom{n+3}{3}$を最終的に超えるので、対象のHilbert級数に反する。
+この境界は、平方関係やdomain性の仮定なしに除外される。
+
+$\gamma\ne0$では全階数が6であるための必要十分条件は$D=0$である。
+$T=HJ$と置くと、これは
+\[
+ T^2=\delta I_4,\qquad \delta=1/16-\gamma/2,\qquad
+ T^{\mathsf T}J=JT,\quad\operatorname{tr}T=0
+\tag{DS}
+\]
+となる。逆に$J$自己共役かつ跡零の$T$は、ちょうど表示した九係数の$H$に対応する。
+
+$U$の共通零点は二つの互いに交わらない射影直線である。
+従って$U$を保つ実際の生成元変換は、二平面$L_1=\operatorname{Span}(a,b)$、
+$L_2=\operatorname{Span}(c,d)$を保つか交換するものに限る。
+前者を$\operatorname{diag}(P,Q)$、$G=P\otimes Q$、$\eta=\det P\det Q$と書くと
+\[
+ GJG^{\mathsf T}=\eta J,\qquad
+ H\longmapsto\eta^{-1}GHG^{\mathsf T},\quad
+ T\longmapsto GTG^{-1},\quad\gamma\longmapsto\gamma.
+\tag{DT}
+\]
+後者の基本変換$a\leftrightarrow c$, $b\leftrightarrow d$は、
+$2\times2$行列の転置を表す$Z$により$T\mapsto-ZTZ$となる。
+これらは実際の$\operatorname{GL}(V)$変換であり、二次係数空間だけの基底変換ではない。
+
+必要な直交分類を確認する。
+二次形式$J$は$2\times2$行列の行列式に比例し、その等方二次曲面は階数一行列のSegre曲面である。
+その二組の直線族を保つ変換は$P\otimes Q$、交換する変換は$(P\otimes Q)Z$である。
+従ってこれらは直交相似群の全成分を与える。
+$\delta\ne0$なら$T$は半単純で、跡零から二つの固有空間は各二次元である。
+自己共役性より両者は直交し、それぞれ非退化である。
+各固有空間の正規直交基底を選べば、同じ固有値を持つ全ての$T$は直交共役である。
+固有空間内の反射で共役変換の行列式の符号を調整できるので、直交群の恒等成分でも十分である。
+よって
+\[
+ H_h=\begin{pmatrix}0&0&0&h\\0&0&h&0\\0&h&0&0\\h&0&0&0\end{pmatrix},
+ \qquad T_h=h\operatorname{diag}(1,-1,-1,1),\qquad h^2=\delta
+\]
+に移り、$h$と$-h$は同値である。
+
+$\delta=0$では$T^2=0$で、$\operatorname{im}T$は全等方、$\ker T=(\operatorname{im}T)^\perp$となる。
+従って階数は0,1,2に限る。
+像を固定したWitt基底では、$T$はその双対空間から像への非退化対称行列で表される。
+この行列は代数閉体上で合同により単位行列へ移るので、各階数に一つの直交軌道だけがある。
+階数1の場合は残る非退化二次元空間の反射で行列式を調整できる。
+階数2の場合には全等方平面の二つの族があるが、$Z$が両者を交換し、
+付随する$T$の符号は対称行列の合同で除去できる。
+従って実際の生成元変換でも、階数0,1,2の三軌道となる。
+代表は$H=0$, $H_1=E_{00}$, $H_2=E_{01}+E_{10}$でよい。
+
+$\gamma\ne0$なので、半単純型は$h\ne\pm1/4$を満たす。
+$h=0$も含め、関係空間は
+\[
+ R=\operatorname{Span}\bigl(\omega_{ab},\omega_{cd},
+ U_0+\omega B^{\mathsf T}A^{-1}\bigr)
+\tag{DR}
+\]
+である。
+$H=H_h$を代入すると
+$q=-(1-4h)/(1+4h)$の量子族を得る。
+この変換は$h\ne\pm1/4$と$q\ne0,1$を対応させ、$h\mapsto-h$は$q\mapsto q^{-1}$となる。
+$H_1,H_2$を代入すれば表示した$N_1,N_2$となる。
+$T$の半単純性・零性・冪零階数が三項を区別する。
+
+量子族の正則性は既に確認済みである。
+$N_1$では$a<c<b<d$、$N_2$では$a<c<d<b$の次数辞書式順序を選ぶ。
+表示した六関係を下降する隣接対の書換えにすると、各右辺は厳密に小さい。
+各々の四つの三次重なりは全て解消し、順序単項式が基底となる。
+従って Hilbert 級数は $(1-t)^{-4}$ である。既約語は下降隣接対を含まない語なので、
+二次の PBW 基底から Koszul 性が従う\cite[Definition~5.1, Theorem~5.3]{Priddy70}。
+双対の次数0から5の次元は$1,4,6,4,1,0$で、次数4への三つの積対合はいずれも非退化である。
+これは保存した厳密有理計算で確認する有限なFrobenius証明である。
+Koszul--Frobenius双対性により大域次元4のAS正則性を得る。
+巡回トップは既に構成され、双対の非退化性によりNakayamaは恒等となる。
+二孤立型の正則性は、次の反復 Ore 表示からも従う。
+$N_1$ では $k[a,b]$ に $ca=-ac$, $cb=-bc$ で $c$ を加える。
+さらに $d$ を $dx=\tau(x)d+\partial(x)$ で加える。ここで
+\[
+ \tau(a,b,c)=(-a,-b,c),\qquad \partial(a)=\partial(c)=0,\quad\partial(b)=-8ac .
+\]
+$\tau$ は三関係を保つ対合である。$ba-ab$, $cb+bc$ の斜微分はそれぞれ
+$-8(aca+a^2c)$, $-8(cac+ac^2)$ で零になり、$ca+ac$ の斜微分も零である。
+$N_2$ では $c$ の作用を $\sigma(a,b)=(-a,-b+8a)$、$d$ の作用を
+$\sigma^{-1}(a,b)=(-a,-b-8a)$ とする。両作用は可換なので後者は
+$c$ を固定して第一拡大に延びる。いずれも冒頭の六関係が得られる。
+次数一の自己同型型 Ore 拡大で Koszul AS 正則性が保たれ、次元が一つ増すことも
+各段に適用できる\cite[\S 3]{SG}。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-disjoint-segre-all-aut}
+前定理の全次数付き自己同型群は次の通りである。
+以下のブロックは生成元$(a,b\mid c,d)$に作用し、各列が生成元の像を表す。
+\begin{enumerate}
+\item $q\ne-1$の量子族では
+$\operatorname{Aut}_{\mathrm{gr}}(Q_q)\cong\mathbb G_m^4\rtimes C_4$。
+$C_4$は巡回置換$(a\ c\ b\ d)$で生成される。
+$q=-1$では$(\operatorname{GL}_2\times\operatorname{GL}_2)\rtimes C_2$で、$C_2$は二ブロックを交換する。
+\item $N_1$では、全ての行列は
+\[
+ \begin{pmatrix}P&0\\0&Q\end{pmatrix}
+ \quad\text{または}\quad
+ \begin{pmatrix}0&P\\Q&0\end{pmatrix},\qquad
+ P=\begin{pmatrix}p&u\\0&r\end{pmatrix},\quad
+ Q=\begin{pmatrix}q&v\\0&t\end{pmatrix}
+\]
+であり、$p,r,q,t\ne0$、前者で$pq=rt$、後者で$pq=-rt$を満たす。
+これは全成分を含む具体的な行列群の表示であり、交換成分の拡大が分裂すると主張しない。
+\item $N_2$ではブロック交換は存在せず、全ての行列は$\operatorname{diag}(P,Q)$で
+\[
+ P=\begin{pmatrix}\epsilon r&u\\0&r\end{pmatrix},\qquad
+ \begin{cases}
+ Q=\operatorname{diag}(q,t),&\epsilon=1,\\
+ Q=\left(\begin{smallmatrix}0&q\\t&0\end{smallmatrix}\right),&\epsilon=-1,
+ \end{cases}
+ \qquad rqt\ne0
+\]
+となる。
+\end{enumerate}
+全ての同型行列も、(DT)とその交換版で$T$を目標の$T'$へ移す条件により尽くされる。
+\end{proposition}
+\begin{proof}
+前定理で全ての同型は二ブロックの保存または交換へ帰着している。
+$T_h\ne0$は$hD\otimes D$、$D=\operatorname{diag}(1,-1)$である。
+保存変換が可換するには両方が対角、または両方が反対角であることが必要十分である。
+交換変換では$T$に符号が付くので、一方だけが反対角となる。
+四つの置換成分は表示した四周期で生成される。
+$T=0$なら条件は消え、全ブロック群と交換を得る。
+
+$N_1$では$T=E_{03}$である。
+その像の分解テンソル直線と核を保存する条件から$P,Q$は上三角である。
+$GT=TG$は$pq=rt$、交換時の$GZT=-TGZ$は$pq=-rt$となる。
+$N_2$では$T=N\otimes\operatorname{diag}(-1,1)$、$N=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$である。
+二つの非零分解テンソルの等式から
+$PNP^{-1}=\lambda N$、$QDQ^{-1}=\lambda^{-1}D$となり、後式の固有値より$\lambda=\pm1$である。
+これを解くと表示した行列を得る。
+また像は一方のSegre直線族に属する全等方平面であり、交換後は他の族に属する。
+ブロック保存変換で両者を一致させられないので、交換自己同型は存在しない。
+\end{proof}
+
+\texttt{verify\_cy\_two\_commutators\_disjoint\_segre.py}は、全九係数の巡回式、
+一般Schur式、全ブロック変換と交換の共変性、三つの代表、全PBW重なり、
+冪零二型の双対Frobenius対合、表示した全成分の行列恒等式を検証する。

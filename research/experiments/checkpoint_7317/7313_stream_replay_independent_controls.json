@@ -1,0 +1,35 @@
+{
+  "status": "PASS_FOUR_COLUMN_STREAM_REPLAY_ALL_CHILD_RAW_BYTES_MATCH_INDEPENDENTLY_SYMPY_CHECKED_FIXTURES_ENTIRE_PARENT_INVERSE_AND_WRONG_INPUT_SHA_REFUSAL",
+  "controls": [
+    {
+      "fixture": "work/7301_high_quotient",
+      "all_child_RAW_bytes_match_independently_Sympy_checked_native_fixture": true,
+      "entire_parent_bytes_restored": true,
+      "all_updated_coefficients_ZZ": 4,
+      "actual_target_negatives": 1
+    },
+    {
+      "fixture": "work/7303_high_quotient",
+      "all_child_RAW_bytes_match_independently_Sympy_checked_native_fixture": true,
+      "entire_parent_bytes_restored": true,
+      "all_updated_coefficients_ZZ": 6,
+      "actual_target_negatives": 1
+    },
+    {
+      "fixture": "work/7289_unit_product",
+      "all_child_RAW_bytes_match_independently_Sympy_checked_native_fixture": true,
+      "entire_parent_bytes_restored": true,
+      "all_updated_coefficients_ZZ": 4,
+      "actual_target_negatives": 1
+    },
+    {
+      "fixture": "work/7289_nonunit_other",
+      "all_child_RAW_bytes_match_independently_Sympy_checked_native_fixture": true,
+      "entire_parent_bytes_restored": true,
+      "all_updated_coefficients_ZZ": 4,
+      "actual_target_negatives": 1
+    }
+  ],
+  "wrong_parent_raw_sha_rejected_before_final_rename": true,
+  "scope": "Small controls; real replay not yet run. Source completion determinant premises are separately proved by the original fixture controls."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS_EXACT_COMMON_UNKNOWN_FACTOR_CANCELLATION_THREE_ROW_REDUCTION_AT_ACTUAL_RANK_DROP_AND_CHANGED_TARGET_REJECTED",
+  "cancelled_unknown_factor": "tau+1",
+  "factor_zero_specialization_inside_declared_base": {
+    "kappa": 3,
+    "tau": -1
+  },
+  "source_rank_drops_at_factor_zero": true,
+  "deleted_row_coefficient_after_cancellation_is_one": true,
+  "source_and_target_reconstruction_identity_valid_at_factor_zero": true,
+  "all_augmented_columns_independent_ZZ_checked": true,
+  "actual_target_plusone_rejected": true,
+  "changed_actual_target_prevents_deletion": true,
+  "scope": "Exact localized-module syzygy implementation controls, not a global AS4 theorem."
+}

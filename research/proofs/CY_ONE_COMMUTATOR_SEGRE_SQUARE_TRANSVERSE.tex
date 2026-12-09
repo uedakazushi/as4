@@ -1,0 +1,155 @@
+\clearpage
+\section{平方追加Segre型の横断交換子枝}\label{sec:cy-one-commutator-segre-square-transverse}
+十六候補のうち
+\[
+ U_0=\langle ac,ad,bc,bd\rangle,\qquad U=U_0\oplus ka^2
+\]
+を扱う。$L_1=\langle a,b\rangle$, $L_2=\langle c,d\rangle$とする。
+本節の範囲は、唯一の実交換子の$\Lambda^2L_2$成分が非零である枝である。
+\begin{theorem}\label{thm:cy-segre-square-transverse-complete}
+上記の枝の全AS正則代数は、一つの族$A_h$、$h\in k$と、三つの孤立型$N,B_1,B_2$に分類される。
+全型に共通する関係は
+\[
+ ba=ab+8a^2,\qquad ca=-ac,\qquad dc=cd
+\]
+であり、残る三関係は次の表で与えられる。
+\[
+\begin{array}{c|c|c|c}
+ &da&cb&db\\\hline
+ A_h&-ad&-bc+8(h-1)ac&-bd-8(h+1)ad\\
+ N&-ad&-bc-8ac&-bd-8ac-8ad\\
+ B_1&-ad+8ac&-bc&-bd-16ad+64ac-8bc\\
+ B_2&-ad+8bc&-bc&-bd-16ad+64bc
+\end{array}
+\]
+全ての$h$で正則かつCYであり、$h=0,1,-1$も含む。
+族内の同型条件は$h'=h$または$h'=-h$である。
+三孤立型は互いに非同型で、族のどの点とも非同型である。
+\end{theorem}
+
+\paragraph{全階数六解の帰着}
+$K$の順序を$ab,ac,ad,bc,bd,cd$とし、前節の$A,C_0,J_6$を使う。
+全混合係数は
+\[
+ B=\begin{pmatrix}
+ -2x_{12}&x_0&x_1+2x_{14}&x_3&x_5&0\\
+ -2x_{13}&x_1&x_2&x_5&x_6&0\\
+ 0&x_3&x_5&x_4&x_7&0\\
+ 0&x_5&x_6&x_7&x_8&0\\
+ x_9&x_{10}&x_{11}&x_{12}&x_{13}&x_{14}
+ \end{pmatrix}.
+\]
+本節の条件は$x_{14}\ne0$である。
+$a,b$の相対拡大で$x_{14}=1$と規格化できる。
+$\gamma$はこの変換で不変である。
+$B_0$を先頭四行、$H=B_0[:,ac,ad,bc,bd]$とする。
+$D=C_0+\gamma J_6-B_0^{\mathsf T}A_0^{-1}B_0$に対し、$D_{cd,cd}=0$、
+$D_{cd,*}=\gamma e_{ab}^{\mathsf T}$である。
+条件(R4)は従って
+\[
+ D=\gamma\bigl(b^{\mathsf T}e_{ab}^{\mathsf T}+e_{ab}b\bigr),
+ \qquad b=B[4,:]
+\tag{T1}
+\]
+となる。特に四つの交差座標上では
+\[
+ (1/8-\gamma)J_4-2H^{\mathsf T}J_4H=0,
+ \qquad J_4=2A_0.
+\tag{T2}
+\]
+この十個の二次方程式を、変数順$(\gamma,x_0,\ldots,x_8)$の次数逆辞書式順序で消去すると、
+Gr\"obner基底は17本となり、$\gamma-1/8$を含む。
+全基底と剰余零の検証を証明書に保存した。局所化や非零係数による割算は使っていない。
+よって$\gamma=1/8$で、$\operatorname{im}H$は$J_4$に関する全等方部分空間となる。
+
+さらに$H-H^{\mathsf T}=2(E_{01}-E_{10})$で、その二ベクトルの台は
+$I_0=aL_2$である。
+$\operatorname{im}H\subset I$なら、この二ベクトルは$I\wedge(U_0)$に属する。
+従って$I_0$の$U_0/I$への像は高々一次元となる。
+$\operatorname{rank}H=1$では$\operatorname{im}H\subset I_0$である。
+階数2では、Segre二次形式の最大等方平面の二つの族から
+\[
+ \operatorname{im}H\subset aL_2,
+ \qquad\text{または}\qquad
+ \operatorname{im}H=L_1\ell\quad(0\ne\ell\in L_2)
+\]
+のいずれかとなる。
+後者は$L_2$の変換で$\ell=c$とできる。
+従って$H$は次の二形に尽きる。
+\[
+ H_A=\begin{pmatrix}x_0&x_1+2&0&0\\x_1&x_2&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},
+ \qquad
+ H_B=\begin{pmatrix}x_0&2&x_3&0\\0&0&0&0\\x_3&0&x_4&0\\0&0&0&0\end{pmatrix}.
+\]
+$H_B$では$(x_3,x_4)\ne(0,0)$を課し、前者との重複を除く。
+(T1)の残りの式は、いずれの場合も
+\[
+ x_9=x_{10}=x_{11}=x_{12}=x_{13}=0
+\]
+を強制する。例えば$H_B$では、残余は定数倍を除き
+$x_9,x_{11},x_{13},x_{10}+32x_{13}x_3,x_{12}+32x_{13}x_4$である。
+従って実交換子は$[c,d]$そのものとなる。
+これで全階数六解が得られ、逆に両形の任意の残る係数は階数六を満たす。
+
+\paragraph{係数軌道と全自己同型}
+$U_0$の二平面と、追加平方が指定する$ka\subset L_1$は内在的である。
+ブロック交換は追加平方を保存しない。
+規格化後の全変換は
+\[
+ P=rN(u),\qquad Q\in\operatorname{GL}_2,
+ \qquad N(u)=\begin{pmatrix}1&u\\0&1\end{pmatrix}
+\]
+のブロック対角変換であり、$H$への作用は
+\[
+ H\longmapsto
+ \frac{(P\otimes Q)H(P\otimes Q)^{\mathsf T}}{r^2\det Q}.
+\tag{T3}
+\]
+$H_A$の左上ブロックを$S+\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$と書く。
+$S$は対称で、作用は$S\mapsto QSQ^{\mathsf T}/\det Q$である。
+これは二次元の行列共役へ移せる標準的な合同作用で、
+$S=h\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$、$h\sim-h$と、
+非零階数1の$S=E_{00}$に尽きる。
+前者が$A_h$、後者が$N$である。
+
+$H_B$の像の平面を保存する$Q$は
+$\left(\begin{smallmatrix}q&v\\0&t\end{smallmatrix}\right)$である。
+(T3)は正確に
+\[
+ x_4'=\frac qt x_4,\quad
+ x_3'=\frac qt(x_3+ux_4),\quad
+ x_0'=\frac qt(x_0+2ux_3+u^2x_4)+\frac{2v}{t}
+\]
+となる。$x_4\ne0$なら$(x_0,x_3,x_4)=(0,0,1)$、
+$x_4=0$なら$(0,1,0)$へ移り、それぞれ$B_2,B_1$となる。
+像の平面の位置とこれらの係数不変量により、記載した以外の同型はない。
+
+全自己同型は実際の生成元行列$\operatorname{diag}(P,Q)$として次の通りである。
+$r,q,t$は非零、$u,v$は任意とする。
+\[
+\begin{array}{c|c|c}
+ &P&Q\\\hline
+ A_h\ (h\ne0)&rN(u)&\operatorname{diag}(q,t)\\
+ A_0&rN(u)&\text{任意の }Q\in\operatorname{GL}_2\\
+ N&rN(u)&qN(v)\\
+ B_1&rN(u)&qN(-u)\\
+ B_2&rI_2&qI_2
+\end{array}
+\]
+これは(T3)の全安定化群を解いたものであり、表示した行列の保存性も全トップ上で検証した。
+
+\paragraph{全パラメータでの正則性}
+定理の六関係は$a<b<c<d$の順序で全て逆順積を書き換える。
+四つの三次重なりは恒等的に解消する。
+従って全型がPBWで、Hilbert級数は$(1-t)^{-4}$、Koszul双対の次元は$(1,4,6,4,1)$となる。
+全トップの中間平坦化は階数6で、最初の平坦化の列$2,3,11,27$の小行列式は、
+四型を通じて定数$1/64$である（列番号は零始まり）。
+従ってトップによる次数$1$対$3$、次数$2$対$2$の積対は全て非退化となる。
+双対はFrobeniusで、AS正則性が従う。
+全トップが符号付き巡回であるため中山自己同型は恒等写像である。
+この議論は$h$で割らず、$h=0,\pm1$にもそのまま適用される。
+
+\texttt{verify\_cy\_one\_commutator\_segre\_square\_transverse.py}は、
+全巡回式、消去、残余係数、全群作用、全PBW重なり、定数小行列式を厳密検証する。
+さらに三孤立型と族の$h=0,\pm1$で双対積を直接検証した。
+同じ射影の$cd$成分が零の枝、他の射影候補、独立監査、全体分類は引き続き残る。

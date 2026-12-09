@@ -1,0 +1,89 @@
+\section{二次関係の分解可能テンソルによる有限双対障害}\label{sec:relation-path-obstruction}
+
+\begin{lemma}\label{lem:no-relation-path}
+本研究の対象の二次関係空間を$R\subset W^{\otimes2}$とする。
+非零の$v_1,\ldots,v_5\in W$で
+$v_i\otimes v_{i+1}\in R$（$1\le i\le4$）を満たすものは存在しない。
+特に$R$は非零平方$u\otimes u$を含まず、分解可能関係テンソルの有向閉路も持たない。
+\end{lemma}
+\begin{proof}
+対象はKoszulで大域次元4なので、二次双対$A^!$は次数5で零である。
+一方、二次双対の定義から
+\[
+(A^!_5)^*=\bigcap_{j=0}^{3}W^{\otimes j}\otimes R\otimes W^{\otimes(3-j)}.
+\]
+仮定の下では非零純粋テンソル$v_1\otimes\cdots\otimes v_5$がこの交差に入って矛盾する。
+平方または閉路があれば、繰り返すことで五文字の道を作れる。
+同じ障害は正規化 bar 複体からも直接読める。任意の連結次数付き代数 $A$ で
+$v_i\in A_1\setminus\{0\}$, $v_iv_{i+1}=0$ なら、
+$[v_1|\cdots|v_n]\in(A_+^{\otimes n})_n$ は非零で、隣接積が全て零なのでサイクルである。
+内部次数 $n$ では $(A_+^{\otimes(n+1)})_n=0$ のため境界にはならず、
+$\operatorname{Tor}^A_n(k,k)_n\ne0$ を得る。
+特に実平方関係や閉路があれば任意の長さに繰り返せるので大域次元は無限である。
+この議論には Koszul 性、整域性、Noether 性を仮定しない。
+\end{proof}
+
+\begin{proposition}\label{prop:semisimple22-D-full-excluded}
+\S\ref{sec:semisimple22-reduction}の$D$型で
+$(A_1,A_2)=(x_1^3,x_2^3)$となる表示には、本研究の対象は存在しない。
+ここでは残る$B_1,B_2$の全16係数を許す。
+\end{proposition}
+\begin{proof}
+$j=a^2$と置く。$j^2=-1$であり、どちらの平方根も同じ計算で扱える。
+$B_1,B_2$の三文字辞書順の係数を、それぞれ$r_0,\ldots,r_7$、$s_0,\ldots,s_7$とする。
+$M$の上側の独立な二行と二列を消去し、残る六列を非零な$a$の冪で割ると、残差は
+\[
+L=\begin{pmatrix}
+r_4&s_0&(j+1)r_0&s_0&r_1&j s_1+s_4\\
+r_5&s_1&j r_2+r_1&s_2&r_3&j s_3+s_5\\
+r_6&s_2&j r_4+r_2&s_4&r_5&j s_5+s_6\\
+r_7&s_3&j r_6+r_3&s_6&r_7&(j+1)s_7
+\end{pmatrix}.
+\]
+必要な階数は1なので$L=QZ^{\mathsf T}$と書く。
+$Q=(q_0,q_1,q_2,q_3)^{\mathsf T}\ne0$は
+$(x_3^2,x_3x_4,x_4x_3,x_4^2)$を係数基底とする純粋な$V$関係である。
+$Z=(z_0,\ldots,z_5)^{\mathsf T}\ne0$と置くと、上の反復係数の比較は
+\[
+C_X\begin{pmatrix}z_0\\z_2\\z_4\end{pmatrix}=0,\qquad
+C_Y\begin{pmatrix}z_1\\z_3\\z_5\end{pmatrix}=0,
+\]
+ただし
+\[
+C_X=\begin{pmatrix}
+-j q_0&j q_1+q_2&-j q_0\\-q_1&0&q_2\\
+-j q_2&q_3&-q_1\\-q_3&0&q_3
+\end{pmatrix},\qquad
+C_Y=\begin{pmatrix}
+-q_0&q_0&0\\q_2&-q_1&0\\j q_1&q_2&-q_0\\
+q_3&q_3&j q_1-q_2
+\end{pmatrix}
+\]
+となる。これら八条件は、$L$の16次元線型像の全ての条件でもある。
+
+もし$Z_X=(z_0,z_2,z_4)$と$Z_Y=(z_1,z_3,z_5)$の双方が非零なら、
+$C_X,C_Y$の三次小行列式は全て零である。
+そのうち四つから
+\[
+q_0^2(q_1-q_2)=q_3^2(q_1-q_2)=0,
+\quad q_0(2q_0q_3-q_1^2-q_2^2)=q_3(2q_0q_3-q_1^2-q_2^2)=0
+\]
+を得る。$q_0$または$q_3$が非零なら、$q_1=q_2$かつ$q_0q_3=q_1^2$である。
+これは非零の$Q$が平方テンソルであることを意味する。
+$q_0=q_3=0$なら、残りの二小行列式の和と差から
+\[
+q_1^3+q_2^3=0,\qquad q_1q_2(q_1-q_2)=0
+\]
+となり、標数零で$q_1=q_2=0$となって$Q\ne0$に反する。
+従って双方の非零性は、必ず平方関係を生み、補題\ref{lem:no-relation-path}に反する。
+
+残る場合では$Z_X=0$または$Z_Y=0$である。
+上の表示を順に読むと、$j+1\ne0$なので、前者では$B_1=0$、後者では$B_2=0$である。
+$B_1=0$なら$M$の$13$列は$-a^3x_1^2$だけを残し、$B_2=0$なら$24$列は$-a^3x_2^2$だけを残す。
+いずれも非零平方が$R$に入り、同じ補題に反する。
+\end{proof}
+
+\begin{remark}
+この排除は$D$型の二つの三次テンソルが独立な場合だけを扱う。
+$(A_1,A_2)=(x_1^3+x_2^3,0)$の表示や、他の標準形はこの命題に含めない。
+\end{remark}

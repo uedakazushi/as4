@@ -1,0 +1,498 @@
+{
+  "status": "EXACT_QQ_WITNESS_REPLAY_RESULT",
+  "prefix": "work/3580_raw_D1_allQ_T6_weight2",
+  "weight": 2,
+  "identity_count": 2,
+  "failed": [],
+  "records": [
+    {
+      "number": 903,
+      "quadric": "v0^2*x*t - 3/2*v0*v1*t^2 - 1/2*v0*v2*t + 2*v0*v4*x*t^2 - 3*v0*v5*y*t + 4*v0*v7*x*t + v0*v8*t^2 - v0*v9*t + v1^2*y*t - 1/2*v1*v3*x*t - 1/2*v1*v4*x*y*t - 7*v1*v4*t + v1*v6*x*t - 3*v1*v7*t^2 + 2*v1*v8*y*t - 2*v1*v11*t - v2*v7*t - 1/2*v3^2*t + 2*v3*v4*y*t + 2*v3*v5*t^2 - v3*v8*x*t + 6*v4^2*x*t - 3/2*v4^2*y^2*t - 2*v4*v5*y*t^2 - 2*v4*v6*y*t + 4*v4*v7*x*t^2 - v4*v8*x*y*t - 2*v4*v8*t + 2*v4*v11*x*t + 8*v5^2*t - 4*v5*v6*t^2 - 6*v5*v7*y*t - 2*v5*v10*t + 2*v6^2*t + 2*v6*v8*x*t + 4*v7^2*x*t + 2*v7*v8*t^2 - 2*v7*v9*t",
+      "source_weights": [
+        {
+          "raw_source_key": 73,
+          "parameter_shift": 1,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 80,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 84,
+          "parameter_shift": 1,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 91,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 100,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 108,
+          "parameter_shift": 1,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 115,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 116,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 120,
+          "parameter_shift": 2,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 123,
+          "parameter_shift": 1,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 126,
+          "parameter_shift": 1,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 127,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 137,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 151,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 153,
+          "parameter_shift": 3,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 161,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 164,
+          "parameter_shift": 3,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 168,
+          "parameter_shift": 3,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 169,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 175,
+          "parameter_shift": 3,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 376,
+          "parameter_shift": 2,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 412,
+          "parameter_shift": 3,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 615,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 651,
+          "parameter_shift": 3,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 1034,
+          "parameter_shift": 2,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 1070,
+          "parameter_shift": 3,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 1705,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 1741,
+          "parameter_shift": 3,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 2712,
+          "parameter_shift": 2,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 2748,
+          "parameter_shift": 3,
+          "coefficient": "-8"
+        }
+      ]
+    },
+    {
+      "number": 1019,
+      "quadric": "v0*v1*x*y + 2*v0*v1 - v0*v2*t - 2*v0*v4*x + 2*v0*v8*x*y - 2*v0*v11*x - 1/2*v1^2*y*t + 1/2*v1*v2*y + v1*v4*x*y*t + 2*v1*v4*t - v1*v5*y^2 + 2*v1*v7*x*y + 4*v1*v7 - v1*v9*y + v1*v11*t - 3*v2*v4 - 2*v2*v7*t + v2*v8*y - v2*v11 - v3^2*t + v3*v4*y*t - v3*v5*t^2 - 4*v3*v5 + 4*v3*v6*t - 2*v4^2*x*t + v4*v5*y*t^2 + 2*v4*v5*y - 2*v4*v6*y*t - 4*v4*v7*x + 2*v4*v8*x*y*t - 2*v4*v9 - 2*v4*v11*x*t - 4*v5^2*t + 2*v5*v6*t^2 + 8*v5*v6 - 2*v5*v8*y^2 + 2*v5*v11*y - 4*v6^2*t + 4*v7*v8*x*y - 4*v7*v11*x + 2*v8^2*y*t - 2*v8*v9*y - 2*v8*v11*t + 2*v9*v11",
+      "source_weights": [
+        {
+          "raw_source_key": 25,
+          "parameter_shift": 0,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 32,
+          "parameter_shift": 0,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 36,
+          "parameter_shift": 0,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 43,
+          "parameter_shift": 0,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 52,
+          "parameter_shift": 0,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 73,
+          "parameter_shift": 1,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 80,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 84,
+          "parameter_shift": 1,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 91,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 100,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 109,
+          "parameter_shift": 2,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 112,
+          "parameter_shift": 0,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 116,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 119,
+          "parameter_shift": 0,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 125,
+          "parameter_shift": 0,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 137,
+          "parameter_shift": 1,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 138,
+          "parameter_shift": 0,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 144,
+          "parameter_shift": 2,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 149,
+          "parameter_shift": 0,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 151,
+          "parameter_shift": 2,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 153,
+          "parameter_shift": 3,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 154,
+          "parameter_shift": 0,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 157,
+          "parameter_shift": 3,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 159,
+          "parameter_shift": 0,
+          "coefficient": "2"
+        },
+        {
+          "raw_source_key": 160,
+          "parameter_shift": 2,
+          "coefficient": "6"
+        },
+        {
+          "raw_source_key": 161,
+          "parameter_shift": 1,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 162,
+          "parameter_shift": 0,
+          "coefficient": "-12"
+        },
+        {
+          "raw_source_key": 164,
+          "parameter_shift": 3,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 169,
+          "parameter_shift": 1,
+          "coefficient": "2"
+        },
+        {
+          "raw_source_key": 176,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 177,
+          "parameter_shift": 0,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 397,
+          "parameter_shift": 0,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 404,
+          "parameter_shift": 0,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 412,
+          "parameter_shift": 3,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 636,
+          "parameter_shift": 1,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 640,
+          "parameter_shift": 0,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 643,
+          "parameter_shift": 1,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 647,
+          "parameter_shift": 0,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 651,
+          "parameter_shift": 3,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 1041,
+          "parameter_shift": 2,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 1052,
+          "parameter_shift": 2,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 1056,
+          "parameter_shift": 2,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 1059,
+          "parameter_shift": 1,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 1062,
+          "parameter_shift": 1,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 1063,
+          "parameter_shift": 2,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 1066,
+          "parameter_shift": 0,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 1070,
+          "parameter_shift": 3,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 1075,
+          "parameter_shift": 2,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 1252,
+          "parameter_shift": 2,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 1431,
+          "parameter_shift": 2,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 1729,
+          "parameter_shift": 3,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 1731,
+          "parameter_shift": 0,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 1732,
+          "parameter_shift": 2,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 1734,
+          "parameter_shift": 0,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 1736,
+          "parameter_shift": 3,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 1741,
+          "parameter_shift": 3,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 2353,
+          "parameter_shift": 2,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 2737,
+          "parameter_shift": 1,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 2738,
+          "parameter_shift": 0,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 2744,
+          "parameter_shift": 1,
+          "coefficient": "-8"
+        },
+        {
+          "raw_source_key": 2748,
+          "parameter_shift": 3,
+          "coefficient": "8"
+        },
+        {
+          "raw_source_key": 3360,
+          "parameter_shift": 2,
+          "coefficient": "8"
+        }
+      ]
+    }
+  ],
+  "source_parameter_shifts": [
+    0,
+    65536,
+    256,
+    1
+  ],
+  "combined_with_known_six_point_rank": 6,
+  "independent_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "scope": "Only records with actual QQ identity PASS prove necessity. Finite-field/failed reconstruction records not adopted. No ambient exhaustion yet.",
+  "seconds": 0.03435484500369057
+}

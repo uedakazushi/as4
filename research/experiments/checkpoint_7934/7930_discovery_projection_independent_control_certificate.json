@@ -1,0 +1,24 @@
+{
+  "status": "PASS_DISCOVERY_PROJECTED_BYTE_FIDELITY_AND_EXACT_COUNTEREXAMPLE_TO_FULL_MEMBERSHIP_INFERENCE",
+  "negative_controls": [
+    "actual_retained_cell_all_new_hashes",
+    "source_target_roles",
+    "wrong_input_SHA",
+    "strict_output_gzip_trailer"
+  ],
+  "hand_exact_counterexample_source": [
+    1,
+    0
+  ],
+  "hand_exact_counterexample_target": [
+    1,
+    1
+  ],
+  "projected_target_equals_source": true,
+  "original_omitted_residual": 1,
+  "changed_omitted_target_with_all_new_hashes_has_residual": 2,
+  "full_membership_equivalence_asserted": false,
+  "omitted_coordinate_native_completion_checker_implemented": false,
+  "producer_source_sha256": "bcbb38eddfb6daf29310545e69f61f9f15be54c6157b64b2909b4649167fdaf9",
+  "verifier_source_sha256": "d029ad9c0c8caf02e326dbc202c60c828a2bb530f7316fbfb14beb6b8cf9146f"
+}

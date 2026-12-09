@@ -1,0 +1,197 @@
+\clearpage
+\section{零交換子CY型のVeronese射影の全排除}
+\label{sec:cy-zero-commutators-veronese-exclusion}
+本節では$\dim(R\cap\bigwedge^2V)=0$の場合を扱う。
+
+\begin{theorem}\label{thm:cy-zero-commutators-veronese-exclusion}
+零交換子のCY型AS正則対象の対称射影は、三次元部分空間$W\subset V$に対する
+$U=\operatorname{Sym}^2W$とは同値にならない。
+\end{theorem}
+
+\begin{proof}
+命題\ref{prop:cy-commutator-symmetric-rank-bound}から$SS$の階数は6である。
+$W=\langle a,b,c\rangle$、$V=W\oplus kd$、
+$U$の基底を$(a^2,b^2,c^2,ab,ac,bc)$とする。
+対称$3\times3$行列$Z$の六座標を使えば、Veronese射影の全二次関係は
+$\operatorname{tr}(S\operatorname{adj}Z)$、$S$対称、で表せる。
+実際、六つの余因子は独立で、全21積の係数行列の階数は15である。
+$\operatorname{rank}S=1,2,3$に対する関係行列の階数はそれぞれ3,4,6となる。
+$\operatorname{GL}(W)$の合同作用で$S=I_3$へ規格化できるので、全候補を
+\[
+ A=\operatorname{diag}\left(
+ \begin{pmatrix}0&1/2&1/2\\1/2&0&1/2\\1/2&1/2&0\end{pmatrix},-I_3\right),
+ \qquad\det A=-1/4
+ \tag{VEX1}
+\]
+で扱えば十分である。
+この規格化の安定化群は、$W$上の相似直交変換、$d$の平行移動および非零倍である。
+
+全巡回条件から、混合係数$B$の空間は25次元で、$KK$成分は
+\[
+ C=C_0+\gamma J,\qquad
+ C_0=\tfrac14\operatorname{diag}(1,1,0,1,0,0)
+ \tag{VEX2}
+\]
+となる。交換子の順序は$(ab,ac,ad,bc,bd,cd)$である。
+$A$が可逆なので、全flatteningの階数が6である条件は正確に
+\[
+ D=C_0+\gamma J-B^{\mathsf T}A^{-1}B=0,
+ \qquad R=U+K B^{\mathsf T}A^{-1}
+ \tag{VEX3}
+\]
+である。ここで$R$の六列は実関係空間の基底であり、$U,K$は対応するテンソルの基底行列を表す。
+
+\paragraph{全三次式と最大等方部分空間}
+$B_d=B_{:,\{ad,bd,cd\}}$の全係数は、任意の三次式$P(a,b,c)$に対して
+\[
+ (B_d)_{ij}=\text{二次式 }q_i\text{ の、}\tfrac13\partial_jP\text{ における係数}
+ \tag{VEX4}
+\]
+と一意に書ける。これは全25次元核から得られる十係数の線形恒等式である。
+$D_{d,d}=0$は$B_d^{\mathsf T}A^{-1}B_d=0$なので、三つの偏微分が張る部分空間は等方的である。
+それを六次元非退化二次空間の最大等方三平面へ拡大する。
+
+この最大等方三平面を漏れなく扱うため、$i^2=-1$を固定し、
+\[
+ u=a+ib,\qquad v=c,\qquad w=-a+ib
+\]
+とする。四次元空間$T$の基底を$e_0,e_1,e_2,e_3$とし、次の線形写像を用いる。
+\[
+\begin{array}{c|rrrrrr}
+ &e_{01}&e_{02}&e_{03}&e_{12}&e_{13}&e_{23}\\\hline
+ \Phi&u^2&2uv&-uw+4v^2&uw&2vw&w^2
+\end{array}\tag{VEX5}
+\]
+$e_{ij}=e_i\wedge e_j$である。
+この写像は$\Phi^{\mathsf T}A^{-1}\Phi=-8J$を満たす等長同型である。
+$T$を二変数三次式$(X^3,X^2Y,XY^2,Y^3)$の表現とし、
+$u,v,w$を$(X^2,XY,Y^2)$の表現とすると、(VEX5)は$\operatorname{SL}_2$同変である。
+検証器は二つの生成微分$X\partial_Y,Y\partial_X$についてこの全行列恒等式を確認する。
+この作用は$uw-v^2=-(a^2+b^2+c^2)$を保つ$\operatorname{SO}_3$の全作用を与える。
+実際、等方円錐曲線の自己同型群は$\operatorname{PGL}_2$であり、その二次式表現がこの直交作用を実現する。
+
+$\bigwedge^2T$の最大等方三平面は、次の二種類で尽くされる。
+\[
+ \alpha(s)=s\wedge T\quad(0\ne s\in T),\qquad
+ \beta(H)=\bigwedge^2H\quad(\dim H=3).
+ \tag{VEX6}
+\]
+これは、全ての元が分解可能で互いの外積が零となることから初等的に従う。
+二つの独立な元を$e_{01},e_{02}$とすれば、第三の元も$e_0$を因子に持つか、
+$\langle e_0,e_1,e_2\rangle$の外積に入るかの二場合である。
+
+二変数三次式$s$は、射影変換で三重根、二重根と単根、相異なる三根の三軌道に分かれる。
+代表を$e_0,e_1,e_1-e_2$と取る。
+双対空間にも同じ三軌道があり、交代形式
+$\langle e_0,e_3\rangle=1$、$\langle e_1,e_2\rangle=-1/3$で$H=s^\perp$と書く。
+従って(VEX6)の全場合は六平面で覆われる。
+
+各平面に対して$\partial_aP,\partial_bP,\partial_cP$が入るという線形条件を解くと、
+全三次式空間は次表になる。
+\[
+\begin{array}{c|c|l}
+ &s\text{ の根型}&P\text{ の空間}\\\hline
+ \alpha&\text{三重}&\langle u^3,u^2v,u(-uw+8v^2)\rangle\\
+ \alpha&\text{二重}&\langle u^3,u^2w\rangle\\
+ \alpha&\text{三単根}&kP_\alpha\\
+ \beta&\text{三重}&\langle u^3,u^2v,u^2w\rangle\\
+ \beta&\text{二重}&ku^3\\
+ \beta&\text{三単根}&kP_\beta
+\end{array}\tag{VEX7}
+\]
+ここで厳密計算と同じスカラー規格化として
+\[
+\begin{aligned}
+ P_\alpha&=(a^2+b^2)(c-ib),\\
+ P_\beta&=-\tfrac i4\bigl(27a^2b+27ia^2c-5b^3-21ib^2c+24bc^2+4ic^3\bigr)
+\end{aligned}\tag{VEX8}
+\]
+を使う。(VEX7)は全十個の三次係数についての線形核の計算であり、有限標本の分類ではない。
+
+\paragraph{三次式の全境界の規格化}
+$m=a-ib=-w$、$K=u(um+8v^2)$と置く。
+直交変換
+\[
+ u\mapsto u,\quad v\mapsto v+tu,\quad w\mapsto w+2tv+t^2u
+ \tag{VEX9}
+\]
+は、$u^2(Au+Bv+Cw)$の係数を
+$(A+Bt+Ct^2,B+2Ct,C)$へ移す。
+また$Au^3+Bu^2v+CK$の係数を
+$(A+Bt+7Ct^2,B+14Ct,C)$へ移す。
+$C\ne0$ならそれぞれ$B=0$へ移せ、$C=0$も別に処理できる。
+対角変換$(u,v,w)\mapsto(\lambda u,v,\lambda^{-1}w)$と$d$の非零倍を使えば、
+残る$A/C$は零か非零かで分かれるだけである。
+従って$P=0$以外は、次の八代表で全てを覆える。
+\[
+ u^3,\quad u^2v,\quad u^2m,\quad u^2(m+u),\quad
+ K,\quad K+u^3,\quad P_\alpha,\quad P_\beta.
+ \tag{VEX10}
+\]
+$d$の非零倍は$P$の全体スカラーを調整し、同時に$\gamma$も変える。
+以下は規格化後の全$\gamma$を保持するため、どの候補も失われない。
+
+\paragraph{零三次式と初めの六代表}
+$P=0$なら$B_d=0$であり、(VEX3)の交差成分から$\gamma=0$となる。
+このとき全実関係は$W^{\otimes2}$内にある。
+$B_0=T(W)/(R)$と書けば、代数は$B_0*k[d]$である。
+$\dim(B_0)_1=3$、$\dim(B_0)_2=3$なので、三次語を$d$の位置で分けると
+\[
+ \dim A_3=1+9+6+9+\dim(B_0)_3\ge25
+ \tag{VEX11}
+\]
+となり排除される。
+
+(VEX10)の最初の四代表では、(VEX3)の$3\times3$交差ブロックの一次条件だけで$\gamma=0$が従う。
+その全一次解を実関係行列へ代入すると、常に実平方$(a+ib)^2$が関係空間に入る。
+これは、$u^2$が$B_d$の像に入り、交差条件と$D_{d,d}=0$により$B^{\mathsf T}A^{-1}u^2=0$となることからも確認できる。
+補題\ref{lem:no-relation-path}により全排除される。
+残る二代表$K,K+u^3$では交差ブロックの階数は9である。
+全一次解の七自由係数を残して内部ブロックを代入すると、
+$\mathbb Q(i)$上の全残余イデアルはどちらも単位イデアルとなる。
+従ってこれらには候補自体が存在しない。
+
+\paragraph{三単根の二位置の全候補}
+$P_\alpha,P_\beta$でも交差ブロックの階数は9で、全一次解は七変数$\tau_0,\ldots,\tau_6$で表せる。
+ここで$\gamma=\tau_6$であり、全置換式は検証証明書に記録する。
+内部ブロックの全Gr\"obner基底は、それぞれ次の四式と同値である。
+\[
+\begin{aligned}
+ P_\alpha:\quad&9\gamma^2+1=0,\qquad 2\tau_0+3i\tau_3-6\gamma=0,\\
+ &\tau_2=\tau_5,\qquad 2\tau_4=3\gamma,\\
+ P_\beta:\quad&16\gamma^2-27=0,\qquad 8\tau_0+7i\tau_1+9i\tau_5=0,\\
+ &9\tau_2=2\gamma,\qquad 72\tau_3+63i\tau_4+14i\gamma=0.
+\end{aligned}\tag{VEX12}
+\]
+全式への逆代入も成立する。
+従って両位置とも各符号につき三自由係数が残り、
+その係数はそれぞれ$(\tau_1,\tau_3,\tau_5)$と$(\tau_1,\tau_4,\tau_5)$である。
+
+$d\mapsto d+z_0a+z_1b+z_2c$を、これら三係数が零の代表へ作用させる。
+全係数行列の計算から、それぞれ三係数の像は
+\[
+ (2z_1/3,-2z_0/3,2z_2/3),\qquad
+ (9z_2/2,4iz_0,4iz_1-7z_2/2)
+ \tag{VEX13}
+\]
+となる。Jacobianの行列式は$8/27$と$-72$で非零だから、各符号内の全候補がこの平行移動で結ばれる。
+実対角変換$\operatorname{diag}(1,-1,-1,-1)$は、両三次式の規格化を保って$\gamma$を$-\gamma$へ移す。
+従って各位置につき一つの代表だけを検証すれば全候補を判定できる。
+
+$\gamma=i/3$、$\gamma=3\sqrt3/4$をそれぞれ選び、三自由係数を零にした実六関係について、
+厳密係数体でのHilbert成分は
+\[
+\begin{array}{c|c|c}
+ &\text{係数体}&\text{次元列}\\\hline
+ P_\alpha&\mathbb Q(i)&(1,4,10,22)\\
+ P_\beta&\mathbb Q(i,\sqrt3)&(1,4,10,20,37)
+\end{array}\tag{VEX14}
+\]
+である。必要な三次元成分20、四次元成分35にそれぞれ反する。
+(VEX13)と符号交換の全同型により、この排除は全自由係数と両符号に及ぶ。
+以上で全等方三平面、全三次式、全混合係数および全$\gamma$を尽くした。
+\end{proof}
+
+検証器\texttt{verify\_cy\_zero\_commutators\_veronese\_exclusion.py}は、
+全巡回核、同変等長写像、六平面の全三次核、八代表の全一次・二次条件、実平方、全平行移動および厳密Hilbert障害を確認する。
+独立監査、新規性調査と他の六次元対称射影の分類は未完了である。

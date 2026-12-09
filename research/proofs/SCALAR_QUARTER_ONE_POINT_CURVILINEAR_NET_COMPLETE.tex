@@ -1,0 +1,119 @@
+\clearpage
+\section{最後の横断旗と一点曲線状平面ネットの完了}
+\begin{theorem}\label{thm:scalar-quarter-one-point-curvilinear-net-complete}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、
+対称射影の基点集合が有限一点である場合、支持点を含むある平面への制限が
+$\langle c^2,cd,bc+d^2\rangle$ になる対称射影は、目標の AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+まず最後の横断旗 $U\cap aV=\langle ab,ad\rangle$ を処理する。
+全グラフの $c^2$ の持ち上げに現れる $uac$ は $c\mapsto c-ua/2$ で消せる。
+これに伴い $t,v,x$ は $t-u^2/4,v-wu/2,x-yu/2$ に移る。
+従って正規化グラフは
+\[
+ D(t,v,w,x,y)=\langle ab,ad,c^2+ta^2,cd+va^2+wac,bc+d^2+xa^2+yac\rangle.
+                                                               \tag{Q1CC-1}
+\]
+$b\mapsto b+Ld$ により $(x,y)\mapsto(x-Lv,y-Lw)$ となる。
+対角安定化群の有効二変数を $r=\alpha/C,s=C/D$ とすれば
+\[
+ (t,v,w,x,y)\mapsto(r^2t,r^2sv,rsw,r^2s^2x,rs^2y).             \tag{Q1CC-2}
+\]
+各変換の関係空間の一致と可逆性を検証した。
+$a\ne0$ の基点は $a=1,b=d=0$ として
+\[
+ c^2+t=0,\qquad wc+v=0,\qquad yc+x=0                         \tag{Q1CC-3}
+\]
+を満たす。
+
+$w\ne0$ なら $L=y/w$ で $y$ を消す。
+$v\ne0$ なら $r=w/v,s=v/w^2$ として $v=w=1$ にでき、$t,x$ の二係数を残す。
+$v=0,t\ne0$ なら $t=w=1$ とし $x$ を残す。
+$v=t=0$ なら $w=1$ とし、(Q1CC-3) より $x\ne0$ が必要である。
+$w=0,v\ne0$ なら $L=x/v$ で $x$ を消す。
+$y\ne0$ では独立な重みで $v=y=1$ にし、$t$ を残す。
+$y=0$ では $v=1,t=0,1$ にする。
+$w=v=0$ では、$xy\ne0$ なら $x=y=1$ にでき、(Q1CC-3) より $t\ne-1$ が必要である。
+$x=0,y\ne0$ なら $t\ne0$ が必要で、$t=y=1$ にする。
+$y=0,x\ne0$ なら $x=1,t=0,1$ にする。
+$x=y=0$ では常に平面外の基点があるので除く。
+従って十模型で全てが覆われる。
+\[
+\begin{array}{c|ccccc|l}
+ &t&v&w&x&y&\text{許容範囲}\\\hline
+ A_{p,q}&p&1&1&q&0&(p,q)\ne(-1,0)\\
+ B_q&1&0&1&q&0&q\text{ 任意}\\
+ C_q&0&0&1&q&0&q\ne0\\
+ D_p&p&1&0&0&1&p\text{ 任意}\\
+ E_0&0&1&0&0&0&\\
+ E_1&1&1&0&0&0&\\
+ F_p&p&0&0&1&1&p\ne-1\\
+ G&1&0&0&0&1&\\
+ H_0&0&0&0&1&0&\\
+ H_1&1&0&0&1&0&
+\end{array}                                                     \tag{Q1CC-4}
+\]
+重みの正規化で使う二つの重みは各場合に独立である。
+代数閉体上で必要な平方根または三乗根を取れるので、これらの正規形は全係数を覆う。
+一意性は必要とせず主張もしない。
+
+完全トップテンソル核は以下の十五行で証明する。
+$N_0$ は核の独立性を、$M_0$ は $\tau^{-1}+\mathrm i$ の制約行列の階数を保証する小行列である。
+\[
+\begin{array}{c|r|l|l}
+\text{模型と領域}&n&\det N_0&\det M_0\\\hline
+ A_{p,q},\ q(p+1)\ne0&4&-81q(p+1)^5&-18\mathrm i q(p+1)^2\\
+ A_{p,0},\ p\ne-1&4&6&12\mathrm i(p+1)^3\\
+ A_{-1,q},\ q\ne0&4&-12&48\mathrm i q^3\\
+ B_q,\ q\ne0&4&-9q&-18\mathrm i q\\
+ B_0&4&6&12\mathrm i\\
+ C_q,\ q\ne0,1&4&3(q-1)&-24q^3(q-1)\\
+ C_1&4&6&48\mathrm i\\
+ D_p&4&27&18\mathrm i\\
+ E_0,E_1&4&6&12\mathrm i\\
+ F_p,\ p\ne0,-1&5&2p&-(2+2\mathrm i)p^2(p+1)^2\\
+ F_0&5&2&4\mathrm i\\
+ G&5&2&4\\
+ H_0&5&2&4\mathrm i\\
+ H_1&5&2&-2-2\mathrm i
+\end{array}                                                     \tag{Q1CC-5}
+\]
+$E_0,E_1$ は別々に検証した二行を一行に表示した。
+各一般行の小行列式が零になる許容値は、必ず表の他の行で完全核を再計算している。
+除外した $A_{-1,0},C_0,F_{-1}$ は、それぞれ $c=-1,0,-1$ によって
+(Q1CC-3) の平面外基点を持つ。
+
+$n=5$ の五行では $H$ が完全核上で恒等的に零である。
+残る十行では、非零の全成分について $H_j^2\in I$ を示す明示的恒等式を得た。
+$A_{p,q}$ の一般行、$A_{-1,q},B_q,C_q,D_p$ は各六本、
+$A_{p,0},B_0,E_0,E_1$ は各三本、$C_1$ は五本で、合計四十七本である。
+$I$ は位相変換後の交代行列の $8\times8$ Pfaffian 全体のイデアルである。
+連続係数も含む多項式環上で恒等式を検証しており、個々の標本への依存はない。
+従って全ての許容係数について必要条件 $I=0,H\ne0$ に矛盾する。
+これで最後の横断旗が排除された。
+
+最後に旗の網羅性を確認する。
+$U\cap aV=aW$ で $\dim W=2$ である。
+$a\in W$ の三平方旗は定理
+\ref{thm:scalar-quarter-one-point-curvilinear-net-square-flags-excluded} で処理済みである。
+$a\notin W$ では、$b,c,d$ への $a$ の加算で $W\subset\langle b,c,d\rangle$ とできる。
+$c\in W$ の場合、$W=\langle c,rb+td\rangle$ と書け、
+$r\ne0$ なら $b$ への $d$ の加算で $\langle b,c\rangle$ へ、
+$r=0$ なら $\langle c,d\rangle$ になる。
+$c\notin W$ なら $W=\langle b+rc,d+sc\rangle$ と書け、
+$b\mapsto b-rc,d\mapsto d-sc$ で $\langle b,d\rangle$ になる。
+これらは全て曲線状平面ネットの安定化群に属する。
+従って平方を含まない三旗は $\langle ac,ad\rangle,\langle ab,ac\rangle,\langle ab,ad\rangle$ で尽きる。
+最初の二つは定理
+\ref{thm:scalar-quarter-one-point-curvilinear-net-transverse-cd-excluded},
+\ref{thm:scalar-quarter-one-point-curvilinear-net-transverse-bc-excluded} で処理済みである。
+六旗の全てが排除され、主張が従う。
+\end{proof}
+
+検証器は十五完全核、四十七恒等式、全グラフ正規化、
+平面外基点の式、許容係数の全境界と旗の安定化変換を再計算する。
+\par\noindent\texttt{code/verify\_scalar\_quarter\_one\_point\_}
+\newline\texttt{curvilinear\_net\_complete.py}
+\par
+一点平面ネット六型のうち、二次肥厚型と曲線状型の全持ち上げを排除した。
+残る四型 $D_0,D_1,R_0,R_1$、平面制限次元四・五の層、独立監査、新規性調査と全体分類は未了である。

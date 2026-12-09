@@ -1,0 +1,28 @@
+{
+  "status": "PASS_INDEPENDENT_ACTUAL_SOURCE_FULL_RANK_MODULAR_MINOR_PROVES_NO_NONZERO_CONSTANT_QQ_LEFT_RELATION_FOR_THIS_MATRIX",
+  "input": "work/6886_latest_transported_row_reduction_factorized.bin.gz",
+  "input_compressed_sha256": "f0bdbc207067ab55930f4e015a5aa6c9fcbac6ce882b39d8b5e19185dc3a65b6",
+  "input_uncompressed_sha256": "91661f84bbe3aba19c0278d72e72d743c3d7953ee89bf58ac0c7638bc3b006c6",
+  "native_minor": "work/6900_constant_row_obstruction_minor.json",
+  "native_minor_sha256": "ad7d594ca1762c9ca03d9712933047eca1390c3221d6ec4c20056bb4e1ae3603",
+  "prime": 1000000007,
+  "prime_independently_checked": true,
+  "dimension": 317,
+  "all_actual_source_minor_entries_independently_evaluated": 100489,
+  "all_source_entry_QQ_denominators_p_admissible": 206126,
+  "all_selected_points_SF13_nonzero": true,
+  "independent_determinant_mod_prime": 377136165,
+  "actual_selected_source_integer_coefficient_plus_one_rejected_by_fixed_entry_certificate": {
+    "source_key": 55,
+    "word_row": 34,
+    "parameter_exponent_packed": 1029,
+    "original_integer_coefficient": "8692124",
+    "changed_integer_coefficient": "8692125",
+    "evaluation_delta_mod_p": 324175116,
+    "minor_row": 0,
+    "minor_column": 0
+  },
+  "proof": "All source entries and chosen evaluation maps are defined over Z_(p). A hypothetical nonzero QQ constant left relation clears to a primitive integer vector, nonzero mod p. Its evaluations annihilate this source-only minor, contradicting its nonzero determinant. Therefore no nonzero constant QQ left relation exists. This does not exclude polynomial/R13 left relations.",
+  "scope": "Exact negative method result for this exploratory matrix. No R13 row independence, target membership, global necessity, AS regularity or classification claim.",
+  "seconds": 21.834580089023802
+}

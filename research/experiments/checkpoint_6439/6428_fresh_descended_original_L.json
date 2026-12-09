@@ -1,0 +1,88 @@
+{
+  "reports": [
+    {
+      "descended_L_coefficients": [
+        "2*k^2 - k*tau + 6*k + 2",
+        "4*k*tau + 2*tau",
+        "0",
+        "-k*tau - 2*tau",
+        "2*k^2*tau + k*tau + 2*tau",
+        "-4*k - 8",
+        "2*k*tau + 4*tau",
+        "4*k^2 - 2*k*tau + 16*k + 4",
+        "8*k*tau + 4*tau",
+        "-8*k - 4",
+        "0",
+        "-2*k*tau"
+      ],
+      "original_L_descent": {
+        "original_terms_phase_checked": 15,
+        "removed_r_T_unit_phase": [
+          0,
+          0
+        ],
+        "k_tau_clearing_powers": [
+          1,
+          0
+        ],
+        "QQ_scale": "1"
+      }
+    },
+    {
+      "descended_L_coefficients": [
+        "-4*k^3 - 12*k^2 - 12*k - 8",
+        "-8*k^2*tau + k*tau^2 - 26*k*tau - 8*tau",
+        "4*k",
+        "2*k^2*tau + 4*k*tau + 6*tau",
+        "-4*k^3*tau - 2*k^2*tau^2 + 6*k^2*tau - 4*k*tau^2 + 16*k*tau - 6*tau",
+        "8*k^2 + 16*k + 24",
+        "-4*k^2*tau - 8*k*tau - 12*tau",
+        "-8*k^3 - 32*k^2 - 40*k - 16",
+        "-16*k^2*tau - 2*k*tau^2 - 28*k*tau - 16*tau",
+        "16*k^2 + 4*k*tau + 16*k + 16",
+        "0",
+        "4*k^2*tau + 8*k*tau"
+      ],
+      "original_L_descent": {
+        "original_terms_phase_checked": 25,
+        "removed_r_T_unit_phase": [
+          1,
+          0
+        ],
+        "k_tau_clearing_powers": [
+          1,
+          0
+        ],
+        "QQ_scale": "6"
+      }
+    },
+    {
+      "descended_L_coefficients": [
+        "-2*k^3 - 4*k^2 - 6*k",
+        "0",
+        "0",
+        "k*tau",
+        "-2*k^3*tau - 6*k^2*tau - 7*k*tau",
+        "4*k^2 + 4*k*tau + 4*k + 4",
+        "-6*k*tau",
+        "-4*k^3 - 8*k^2 - 12*k",
+        "-4*k^2*tau - 8*k*tau",
+        "4*k^2 + 8*k",
+        "2*k",
+        "0"
+      ],
+      "original_L_descent": {
+        "original_terms_phase_checked": 14,
+        "removed_r_T_unit_phase": [
+          2,
+          0
+        ],
+        "k_tau_clearing_powers": [
+          1,
+          0
+        ],
+        "QQ_scale": "2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PML_ZLS_INTERPOLATION_8_THREADS_BOUNDED_EXPERIMENT",
+  "results": [
+    {
+      "case": "smoke",
+      "status": "GF_POLYNOMIAL_KERNEL_FULL_IDENTITY_CHECK_NOT_QQ_PROOF",
+      "returncode": 0,
+      "summary": "INPUT_READY 3 2 6\nKERNEL_READY 1 3\nEXPORTED_TARGET_KERNEL_CANDIDATES 1\nTARGET_RELATION_ROWS 1\nSELECTED_IDENTITIES_VERIFIED 1 seconds 0.00243113\n"
+    },
+    {
+      "case": "odd_M4",
+      "status": "GF_POLYNOMIAL_KERNEL_FULL_IDENTITY_CHECK_NOT_QQ_PROOF",
+      "returncode": -6,
+      "summary": "INPUT_READY 240 636 88350\nDegree too large for geometric evaluate.\n"
+    }
+  ],
+  "seconds": 3.2692958889965666
+}

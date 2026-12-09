@@ -1,0 +1,126 @@
+CASE b_000 A
+1 [('aa', '-2*xi0'), ('ac', '-2*I*xi2'), ('ca', '2*I*xi2')]
+2 [('aa', '-2*xi2')]
+3 [('dd', '2*xi1')]
+4 [('cd', 'xi1*(-1 - I)'), ('dc', 'xi1*(-1 + I)')]
+5 [('aa', 'xi0'), ('ac', '-I*xi2'), ('ca', 'I*xi2')]
+6 [('ab', 'xi2*(1 + I)'), ('ba', 'xi2*(1 - I)')]
+7 []
+8 [('aa', '-xi2')]
+9 []
+10 [('dd', 'xi1')]
+NATIVE DEGREE 2 dimension 10 elapsed 0.0007079360075294971
+NATIVE DEGREE 3 dimension 22 elapsed 0.0047041920479387045
+NATIVE DEGREE 4 dimension 46 elapsed 0.014442014042288065
+DIMS [1, 4, 10, 22, 46]
+REL [('aa', '1')]
+REL [('ab', '1'), ('bc', 'I*xi2/(2*xi0)'), ('cb', 'xi2/(2*xi0)')]
+REL [('ac', '1'), ('ca', '-1')]
+REL [('ba', '1'), ('bc', 'xi2/(2*xi0)'), ('cb', '-I*xi2/(2*xi0)')]
+REL [('cd', '1'), ('dc', '-I')]
+REL [('dd', '1')]
+CASE b_000 B
+0 [('ab', 'xi0*(1 - I)'), ('ba', 'xi0*(1 + I)')]
+1 [('aa', '-2*xi0'), ('bc', 'xi3*(-2 + 2*I)'), ('cb', 'xi3*(-2 - 2*I)')]
+3 [('bc', 'xi5*(2 + 2*I)'), ('cb', 'xi5*(2 - 2*I)'), ('dd', '2*xi1')]
+4 [('cd', 'xi1*(-1 - I)'), ('dc', 'xi1*(-1 + I)')]
+5 [('aa', 'xi0'), ('bc', 'xi3*(-1 - I)'), ('cb', 'xi3*(-1 + I)')]
+6 []
+7 []
+9 []
+10 [('bc', 'xi5*(-1 + I)'), ('cb', 'xi5*(-1 - I)'), ('dd', 'xi1')]
+NATIVE DEGREE 2 dimension 10 elapsed 0.0014967829920351505
+NATIVE DEGREE 3 dimension 20 elapsed 0.00876204197993502
+NATIVE DEGREE 4 dimension 36 elapsed 0.02946016500936821
+DIMS [1, 4, 10, 20, 36]
+REL [('aa', '1'), ('dd', 'xi1*xi3/(xi0*xi5)')]
+REL [('ab', '1'), ('dc', '-xi5/xi3')]
+REL [('ba', '1'), ('dc', '-I*xi5/xi3')]
+REL [('bc', '1'), ('dd', '-I*xi1/(2*xi5)')]
+REL [('cb', '1'), ('dd', 'I*xi1/(2*xi5)')]
+REL [('cd', '1'), ('dc', '-I')]
+CASE b_000 C
+0 [('ab', 'xi0*(1 - I)'), ('ba', 'xi0*(1 + I)')]
+1 [('aa', '-2*xi0')]
+2 [('dd', '2*xi6')]
+3 [('bd', '-2*I*xi6'), ('db', '2*I*xi6'), ('dd', '2*xi1')]
+5 [('aa', 'xi0')]
+6 []
+7 []
+8 [('dd', '-xi6')]
+9 [('cd', 'xi6*(1 - I)'), ('dc', 'xi6*(1 + I)')]
+10 [('bd', 'I*xi6'), ('db', '-I*xi6'), ('dd', 'xi1')]
+NATIVE DEGREE 2 dimension 10 elapsed 0.0005710800178349018
+NATIVE DEGREE 3 dimension 22 elapsed 0.002838863991200924
+NATIVE DEGREE 4 dimension 46 elapsed 0.010813120985403657
+DIMS [1, 4, 10, 22, 46]
+REL [('aa', '1')]
+REL [('ab', '1'), ('ba', 'I')]
+REL [('bc', '1'), ('cb', 'I'), ('dc', '2*xi1/xi6')]
+REL [('bd', '1'), ('db', '-1')]
+REL [('cd', '1'), ('dc', 'I')]
+REL [('dd', '1')]
+CASE b_010 A
+1 [('aa', '-2*xi0')]
+5 [('aa', 'xi0')]
+9 []
+NATIVE DEGREE 2 dimension 10 elapsed 0.0024442599969916046
+NATIVE DEGREE 3 dimension 22 elapsed 0.014230696018785238
+NATIVE DEGREE 4 dimension 46 elapsed 0.05138476600404829
+DIMS [1, 4, 10, 22, 46]
+REL [('aa', '1')]
+REL [('ab', '1'), ('ba', 'I')]
+REL [('ac', '1'), ('dc', '1')]
+REL [('ad', '1'), ('cb', '2*I*xi5/xi4'), ('da', '-1'), ('dd', '-1')]
+REL [('bc', '1'), ('cb', '-1'), ('dd', '-I*xi4/xi5')]
+REL [('ca', '1'), ('cd', '1')]
+CASE b_100 A
+1 [('aa', '-2*xi0'), ('ac', '-2*I*xi2'), ('ca', '2*I*xi2')]
+2 [('aa', '-2*xi2')]
+3 [('dd', '2*xi1')]
+4 [('cd', 'xi1*(-1 - I)'), ('dc', 'xi1*(-1 + I)')]
+5 [('aa', 'xi0'), ('ac', '-I*xi2'), ('ca', 'I*xi2')]
+6 [('ab', 'xi2*(1 + I)'), ('ba', 'xi2*(1 - I)')]
+7 [('aa', 'xi2')]
+8 [('aa', '-xi2')]
+9 []
+10 [('dd', 'xi1')]
+NATIVE DEGREE 2 dimension 10 elapsed 0.001055939996149391
+NATIVE DEGREE 3 dimension 22 elapsed 0.010277264053002
+NATIVE DEGREE 4 dimension 46 elapsed 0.04435704502975568
+DIMS [1, 4, 10, 22, 46]
+REL [('aa', '1')]
+REL [('ab', '1'), ('ba', '-I')]
+REL [('ac', '1'), ('ca', '-1')]
+REL [('ad', '1'), ('ba', '2*I*xi0/xi2'), ('bc', 'I'), ('cb', '1'), ('da', 'I')]
+REL [('cd', '1'), ('dc', '-I')]
+REL [('dd', '1')]
+CASE b_100 B
+0 [('ab', 'xi0*(1 - I)'), ('ba', 'xi0*(1 + I)')]
+1 [('aa', '-2*xi0')]
+2 [('dd', '2*xi6')]
+3 [('bd', '-2*I*xi6'), ('db', '2*I*xi6'), ('dd', '2*xi1')]
+5 [('aa', 'xi0')]
+6 []
+7 [('dd', 'xi6')]
+8 [('dd', '-xi6')]
+9 [('cd', 'xi6*(1 - I)'), ('dc', 'xi6*(1 + I)')]
+10 [('bd', 'I*xi6'), ('db', '-I*xi6'), ('dd', 'xi1')]
+NATIVE DEGREE 2 dimension 10 elapsed 0.0010559799848124385
+NATIVE DEGREE 3 dimension 22 elapsed 0.006235930020920932
+NATIVE DEGREE 4 dimension 46 elapsed 0.02288926299661398
+DIMS [1, 4, 10, 22, 46]
+REL [('aa', '1')]
+REL [('ab', '1'), ('ba', 'I')]
+REL [('ad', '1'), ('bc', '-I'), ('cb', '1'), ('da', '-I'), ('dc', '-2*I*xi1/xi6')]
+REL [('bd', '1'), ('db', '-1')]
+REL [('cd', '1'), ('dc', 'I')]
+REL [('dd', '1')]
+CASE d_010 A
+2 [('aa', '-2*xi2')]
+3 [('aa', '2*xi4'), ('ad', '-2*I*(xi2*(1 - 2*I) + xi7*(1 - I))'), ('da', '-2*(xi2*(2 - I) + xi7*(1 - I))')]
+4 [('aa', '-xi1'), ('ac', '-2*I*xi2'), ('ca', '2*I*xi2')]
+5 [('aa', 'xi1/2'), ('ac', '-I*xi2'), ('ca', 'I*xi2')]
+8 [('aa', '-xi2')]
+9 []
+10 [('aa', '-xi4'), ('ad', '-xi2 - xi7*(1 - I)'), ('da', '-xi2 - xi7*(1 + I)')]

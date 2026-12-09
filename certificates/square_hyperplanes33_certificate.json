@@ -1,0 +1,234 @@
+{
+  "status": "PASS",
+  "normal_forms": 12,
+  "projective_charts": 33,
+  "membership_identities": 117,
+  "open_chart_growth": [
+    [
+      1,
+      4,
+      10,
+      20,
+      36
+    ],
+    [
+      1,
+      4,
+      10,
+      20,
+      36
+    ]
+  ],
+  "E_isomorphisms": [
+    {
+      "epsilon": 1,
+      "sigma": 1,
+      "E_parameter": "a",
+      "scale_S": "1"
+    },
+    {
+      "epsilon": 1,
+      "sigma": -1,
+      "E_parameter": "-a",
+      "scale_S": "a"
+    },
+    {
+      "epsilon": -1,
+      "sigma": 1,
+      "E_parameter": "-a",
+      "scale_S": "-a**3"
+    },
+    {
+      "epsilon": -1,
+      "sigma": -1,
+      "E_parameter": "a",
+      "scale_S": "a**2"
+    }
+  ],
+  "result": "Exactly the known E family at a^4=-1; independent audit pending.",
+  "charts": {
+    "I_d1_e1": {
+      "residual_shape": [
+        8,
+        4
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "-a",
+        "-1",
+        "-a**3",
+        "-a"
+      ]
+    },
+    "I_d1_e0": {
+      "residual_shape": [
+        5,
+        1
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "-a",
+        "-1",
+        "-a",
+        "a**3",
+        "a**2",
+        "-a**2",
+        "-1"
+      ]
+    },
+    "I_d0_e1_x1": {
+      "residual_shape": [
+        5,
+        1
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "-a**3",
+        "-a**3",
+        "a**2",
+        "-1",
+        "a**2",
+        "-a",
+        "-a"
+      ]
+    },
+    "I_d0_e1_x0": {
+      "residual_shape": [
+        4,
+        0
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "-a",
+        "-a**3",
+        "a**2",
+        "a**2",
+        "a**2",
+        "-a",
+        "-a",
+        "-1"
+      ]
+    },
+    "I_d0_e0": {
+      "residual_shape": [
+        4,
+        0
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "-a**3",
+        "-a**3",
+        "a**2",
+        "-1",
+        "a**2",
+        "-a",
+        "-a",
+        "a**2"
+      ]
+    },
+    "II_x1_f1": {
+      "residual_shape": [
+        8,
+        4
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "-a",
+        "-a**2",
+        "-a**2 - 1",
+        "-a**3"
+      ]
+    },
+    "II_x1_f0": {
+      "residual_shape": [
+        8,
+        4
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "-a",
+        "-a**2",
+        "-a**2 - 1",
+        "-a**3"
+      ]
+    },
+    "II_x0": {
+      "residual_shape": [
+        6,
+        2
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "-a",
+        "a**2",
+        "-a**2",
+        "-a**2 - 1",
+        "-a",
+        "1"
+      ]
+    },
+    "III_Dnonzero_a1": {
+      "residual_shape": [
+        8,
+        4
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "-1",
+        "-a**3",
+        "-a**3",
+        "a**2 - 1"
+      ]
+    },
+    "III_Dnonzero_a0": {
+      "residual_shape": [
+        8,
+        4
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a",
+        "-a",
+        "-a**3",
+        "-1",
+        "a**2 - 1"
+      ]
+    },
+    "III_Dzero_k0": {
+      "residual_shape": [
+        9,
+        5
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "a**2",
+        "a**2",
+        "a**2 - 1"
+      ]
+    },
+    "III_Dzero_k1": {
+      "residual_shape": [
+        8,
+        4
+      ],
+      "constant_pivots": [
+        "-a**3",
+        "-a**3",
+        "a**2",
+        "a**2",
+        "a**2",
+        "-1"
+      ]
+    }
+  }
+}

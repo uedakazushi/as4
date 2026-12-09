@@ -1,0 +1,93 @@
+\subsection{二つの内在親平面による一般 $q_+$ 位相の復元}
+\label{subsec:first-i-ex277-other-nil-phase-units}
+一般 $q_+$ の元主 Pfaffian 可逆 AS の必要条件を求める。
+$u^2=s,\ r=uA,\ \ell=1+u(A+C)$ とし、選んだ冪零元を
+$v=b_{\rm gen}-u^{-1}c$、もう一方を $z_0=b_{\rm gen}-uc$ と書く。
+元の四位相は $(x_0,X,Y,b)$ とする。以下の $Z=2X+b$ は
+節\ref{subsec:first-i-qplus-direct275-four-parent}の $Z$ の二倍である。
+\[
+ W=2r(s^2-1)h-sZ,\qquad
+ E=(s-r)(nr-r^2-r-1)+r(s-1)\ell.
+\]
+元 AS では $Z,W$ が単元となる。さらに $K_v=\ker B_v$ と
+$K_{z_0}=\ker B_{z_0}$ は互いに補空間であり、
+第二の親の射影座標と最初の親を合わせると正規化した全位相を復元できる。
+
+\paragraph{元巡回源上の二番目の親.}
+第228版の元 $16\times12$ 枠 $F$ と十二位相交代行列 $\mathcal C$ を使う。
+$t=u+u^{-1}$ を代入し $F'=uF$, $\mathcal C'=u\mathcal C$ と置く。
+$j=a,c,d$ に対して $L_j=F'(z_0,j),\ R_j=F'(j,z_0)$ とし、
+$[x,y]=x^{\mathsf T}\mathcal C' y$ と書く。
+\[
+ (P_A,P_C,P_D)=([L_c,L_d],[L_d,L_a],[L_a,L_c]).
+\]
+$B_{z_0}$ は階数二で $z_0$ を殺す。従って残る三方向における交代行列の
+この余因子ベクトルは非零であり、
+$e_z=P_Aa+P_Cc+P_Dd$ が $z_0$ とともに $K_{z_0}$ を張る。
+第228版の定理\ref{thm:first-I-diagonal-projective-parent-AD-units}により、
+非例外比率なら $P_A,P_D$ はともに単元である。
+反対の比率 $-i$ は元全閉域で排除される。
+一方の比率が $+i$ なら系\ref{cor:first-I-diagonal-intrinsic-plus-i-three-parent-allclosed}
+により両比率が $+i$ となり、選んだ $q_+$ 比率に矛盾する。
+これで第二の比率を $q_+$ と仮定せず $P_A,P_D$ の単元性を得る。
+
+第237版の元十二行四列を代入し $g=(i-1)k A^2u^4(s-1)^3$ と置くと、
+\[
+ \frac{P_A}{g}=Z,\qquad \frac{uP_D}{g}=-\frac{W}{r},
+ \qquad \frac{P_C}{g}=H_h h+H_Z Z+\frac{E}{r(s-1)}b ,
+\]
+\[
+ H_h=\frac{2(s+1)(-\ell r-nr+r^2+r+s)}r,\qquad
+ H_Z=\frac{-nr^2s+nrs+r^3-s^2}{r^2(s-1)}.
+\]
+検証器は $k^2+2k-1=i^2+1=0$ で十二個の位相係数を直接再計算する。
+$g$ は単元であるから $Z,W$ は単元となる。
+$(h,Z,b)$ から $(P_A,P_C,uP_D)/g$ への三行列の行列式は
+$-2(s+1)E/r$ である。節\ref{subsec:first-i-qplus-direct269-ray}の $E$ 単元性により、
+第二親の射影座標は位相平面の射影一次座標を与える。
+$h=1$ として $x_0,X,b$ を復元した後、元基準行から $Y$ も一意に決まる。
+また $e_v=Aa+Cc+d$ と $e_z$ の $a,d$ 成分の行列式は
+\[
+             A P_D-P_A=-2g r(s^2-1)h/s .
+\]
+$h$ の既証単元性から $(v,z_0,e_v,e_z)$ が基底となる。
+
+\paragraph{実反転商での式.}
+第二親の被覆値は $u_z=1/u$ である。従って
+$r_z=P_A/(uP_D)=-rZ/W$, $\ell_z=1+(P_A+P_C)/(uP_D)$ となる。
+$h=1,\ S=s+1$, $Z=2r(S+2T)$ を使えば
+\[
+             r_z=r\frac{S+2T}{S+2sT}.
+\]
+$S+2T$ と $S+2sT$ はともに単元である。
+$x=(s-1)/(s+1)$ のとき両式を $S$ で割った積は
+$(1+T)^2-x^2T^2$ である。
+節\ref{subsec:first-i-qplus-direct274-rank-two}の
+$x^2T^2=(T+z)(T+2y-z)$ と $U=2Ty+2zy-z^2$ により、
+不変親単元 $1+2T-U$ を得る。
+生成元の実反転は両親平面をそれぞれ写すので冪零元の選び直しと可換である。
+この二つの対合からなる実対象の軌道は高々四点である。
+
+\paragraph{比率に依存しない三十六係数.}
+零始まり第三座標行を $e_2^{\mathsf T}$ とし
+$D_j=e_2^{\mathsf T}\mathcal C'(L_j-iR_j)$ と置くと、十二の元位相全体で
+\[
+ u(u^2-1)(D_a,D_c,D_d)=2(nuP_D,P_A,-u^2P_D).
+\]
+実親条件 $z_0e_z-e_z z_0=\kappa_z(z_0e_z+e_z z_0)$ と合わせると、
+$S_z(e_z)=F'(z_0,e_z)+F'(e_z,z_0)$ に対して
+\[
+ (1+i)(\kappa_z-i)u(u^2-1)e_2^{\mathsf T}\mathcal C'S_z(e_z)
+    =4\{P_A(P_C+nuP_D)-u^2P_D^2\}.
+\]
+さらに $S_z(e_z)$ の交代六成分は零で、対称成分の先頭は $uP_A$ である。
+従って主 Pfaffian 可逆の場合、$\Delta_z=F'(z_0,e_z)-F'(e_z,z_0)$ および
+対称六行の添字 $S_0$ を使って
+\[
+ \kappa_z=
+ \frac{\left((\mathcal C'_{S_0,S_0})^{-1}\mathcal C'_{S_0,*}
+                         \Delta_z\right)_0}{uP_A}
+\]
+と比率そのものも復元できる。これらの三十六係数と対称成分の式には
+$q_+$ 特殊化を用いない。負の中山符号には形式的 Gaussian 共役を施す。
+固定検証器は \path{code/verify_first_I_ex277_other_nil_phase_units.py} である。

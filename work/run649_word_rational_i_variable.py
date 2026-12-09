@@ -1,0 +1,3 @@
+from pathlib import Path
+text=Path('work/645_word_orbit.sing').read_text();header=text.split('ideal J=',1)[0];varpart=header.split('ring r=(0,ii),(',1)[1].split('),dp;',1)[0];text=text.replace(header,'ring r=0,('+varpart+',ii),dp;\n');text=text.replace('ideal J=','ideal J=ii^2+1,').replace('645_word_orbit_basis','649_word_rational_i_basis').replace('WORD_QI_UNIT_PASS','WORD_QQ_I_VARIABLE_UNIT_PASS');Path('work/649_word_rational_i.sing').write_text(text)
+exec(Path('work/run596_full_pfaffians.py').read_text().replace('596_full_pfaffians.sing','649_word_rational_i.sing').replace('596_full_pfaffian_solve.log','649_word_rational_i.log').replace('596_solve_report.json','649_solve_report.json').replace("'field_characteristic':1009","'field_characteristic':0"))

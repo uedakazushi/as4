@@ -1,0 +1,96 @@
+{
+  "status": "EXACT_ORIGINAL_PF_QUOTIENTS_CONDITIONAL_ON_DISPLAYED_DEFECTS",
+  "stages": [
+    {
+      "assumed_proved_defects": [
+        7
+      ],
+      "compact_variable_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "quotients": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "quotient": "eta*(h1*xi - h2 + h3 + h4*xi - 2*h5)/2"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "quotient": "-eta*(h1 + h4)/2"
+        },
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            10
+          ],
+          "quotient": "-eta*h4/2"
+        }
+      ]
+    },
+    {
+      "assumed_proved_defects": [
+        1,
+        4,
+        7
+      ],
+      "compact_variable_labels": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "quotients": [
+        {
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "quotient": "-eta*(h2 - h3 + 2*h5)/2"
+        }
+      ]
+    }
+  ],
+  "seconds": 0.7003309950014227
+}

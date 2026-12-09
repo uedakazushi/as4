@@ -1,0 +1,36 @@
+// ** int overflow(^), result may be wrong
+// ** int overflow(*), result may be wrong
+// ** int overflow(^), result may be wrong
+// ** int overflow(*), result may be wrong
+// ** int overflow(^), result may be wrong
+// ** int overflow(*), result may be wrong
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+// ** redefining k (int k=1;) work/1337_lambda3_point_serializer_sanity.sing:0
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+// ** redefining k (int k=1;) work/1337_lambda3_point_serializer_sanity.sing:0
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+// ** redefining k (int k=1;) work/1337_lambda3_point_serializer_sanity.sing:0
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+// ** redefining k (int k=1;) work/1337_lambda3_point_serializer_sanity.sing:0
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+// ** redefining k (int k=1;) work/1337_lambda3_point_serializer_sanity.sing:0
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+   ? Roundtrip mismatch
+POINT_MATRIX_SERIALIZER_SANITY_PASS
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/1337_lambda3_point_serializer_sanity.py", line 7, in <module>
+    R=s.Matrix([[gf(s.cancel(s.sympify(c,locals={'n':n}).subs(n,-2*s.I)))for c in row]for row in records['R']]);point[3]=point[3]*(6-18*imag)%prime;point=[p*pow(point[3],-1,prime)%prime for p in point];M=s.Matrix(6,4,lambda j,k:(point[0]*R[k,j]+point[1]*R[4+k,j]+R[12+k,j])%prime);assert DM.from_Matrix(M).convert_to(s.GF(prime)).rank()==3;source=Path('work/1334_lambda3_generic_c0_points/input.sing').read_text();matrix=source.split('matrix M[6][4]=',1)[1].split(';ideal Q=',1)[0];matrix=re.sub(r'\bn\b',str((-2*imag)%prime),matrix).replace('ii',str(imag));script='ring rr='+str(prime)+',(a,b),dp;matrix M[6][4]='+matrix+';matrix N=subst(subst(M,a,'+str(point[0])+'),b,'+str(point[1])+');matrix EXPECTED[6][4]='+','.join(map(str,list(M)))+';for(int j=1;j<=6;j++){for(int k=1;k<=4;k++){if(N[j,k]!=EXPECTED[j,k]){ERROR("Roundtrip mismatch");}}}print("POINT_MATRIX_SERIALIZER_SANITY_PASS");quit;';path=Path('work/1337_lambda3_point_serializer_sanity.sing');path.write_text(script);env=os.environ.copy();env['LD_LIBRARY_PATH']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu';env['SINGULAR_PROCS_DIR']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD';rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',str(path)],env=env,capture_output=True,text=True,timeout=10);print(rr.stdout,rr.stderr,flush=True);assert rr.returncode==0 and'POINT_MATRIX_SERIALIZER_SANITY_PASS'in rr.stdout and not rr.stderr.strip()and not any(a.lstrip().startswith('?')for a in rr.stdout.splitlines());Path('work/1337_lambda3_point_serializer_sanity_report.json').write_text(json.dumps({'status':'PASS','prime':prime,'i':imag,'n':(-2*imag)%prime,'point_d1':point,'rank':3,'all24matrixentries_roundtrip':True},indent=2)+'\n')
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

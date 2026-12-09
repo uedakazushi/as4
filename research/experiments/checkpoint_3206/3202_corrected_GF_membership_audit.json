@@ -1,0 +1,24 @@
+{
+  "status": "CORRECTED_INDIVIDUAL_GF_TARGET_MEMBERSHIP_NOT_QQ_PROOF",
+  "prime": 1000000007,
+  "point": [
+    3,
+    5
+  ],
+  "source_rank": 58,
+  "individual_source_only_target_membership": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "prior_bug": "Nonpivot column in sources+all ten targets proves dependence on sources AND earlier targets; it does not establish individual source-only membership. Model6/model10 were incorrectly inferred after the independent model0/model2/model5 targets.",
+  "formal622_conditional_and_native_five_plane_identities_affected": false,
+  "seconds": 6.434848475997569
+}

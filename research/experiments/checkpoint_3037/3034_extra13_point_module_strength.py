@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('work/3032_D0_point_rank_and_planes_impl.py').read_text();pos=p.index('for xq,eq in ');end=p.index(':\n',pos)
+p=p[:pos]+"extra_parent=json.loads(Path('work/2936_compact5_priority_QQ_Buchberger.json').read_text());extra_select=json.loads(Path('work/2940_selected_new_quartic_basis.json').read_text());extra=[fmpq_mpoly(extra_parent['nonzero_chart_equations'][r['equation_index']]['divided_equation'],ctx)for r in extra_select['selected']]\nfor xq,eq in [(fmpq(7),fmpq(11)),(fmpq(4),fmpq(4)),(fmpq(-5,2),fmpq(1)),(fmpq(3),fmpq(2)),(fmpq(2),fmpq(1))]"+p[end:]
+p=p.replace("for ix,p in nn['sources']:","for p in [q for ix,q in nn['sources']]+extra:");p=p.replace('3032_D0_point_rank_and_planes','3034_extra13_point_module_strength');exec(compile(p,'extra13_point_tests','exec'))

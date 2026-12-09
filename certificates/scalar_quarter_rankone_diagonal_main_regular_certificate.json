@@ -1,0 +1,833 @@
+{
+  "status": "PASS",
+  "scope": "Explicit three-parameter open AS4 chart within D0;no full candidate coverage. Full isomorphisms/Aut within this open chart.",
+  "parameters": "tau=u+1,tau!=0,+/-1; B*Delta*H*(A+tau\u00b2)!=0; Delta=tau\u00b3+tau(A+B)-AB,H=AB+A+B+tau\u00b2. A may be zero; no other exceptions.",
+  "canonical_kernel_values": {
+    "0": "A",
+    "1": "B",
+    "2": "tau",
+    "5": "1",
+    "6": "-[A(B+1)+B(tau\u00b2+tau+1)+tau\u00b2]/Delta",
+    "10": "B",
+    "11": "1",
+    "other": "0"
+  },
+  "relations": [
+    [
+      [
+        0,
+        0,
+        "1"
+      ],
+      [
+        2,
+        3,
+        "I*B*(u + 2)/(2*(A*B + A + B + u**2 + 2*u + 1))"
+      ],
+      [
+        3,
+        2,
+        "-I*B*(u + 2)/(2*(A*B + A + B + u**2 + 2*u + 1))"
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        "1"
+      ],
+      [
+        2,
+        3,
+        "I*(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1)/(2*(A*B + A + B + u**2 + 2*u + 1))"
+      ],
+      [
+        3,
+        2,
+        "-I*(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1)/(2*(A*B + A + B + u**2 + 2*u + 1))"
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        "(A*(1 - I) - I*B*u - 2*I*B + u**2*(1 - I) + u*(2 - 2*I) + 1 - I)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        0,
+        3,
+        "-(A*(1 - I) + u**2 + u*(2 + I) + 1 + I)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        1,
+        2,
+        "I*B*(u + 2)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        1,
+        3,
+        "I*(u + 2)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        2,
+        0,
+        "I*(A*(1 - I) + B*u + 2*B + u**2*(1 - I) + u*(2 - 2*I) + 1 - I)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        2,
+        1,
+        "-I*B*(u + 2)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        3,
+        0,
+        "-(A*(1 + I) + u**2 + u*(2 - I) + 1 - I)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        3,
+        1,
+        "-I*(u + 2)/(2*(A + u**2 + 2*u + 1))"
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        "1/2"
+      ],
+      [
+        0,
+        3,
+        "I*(u + 1)/(2*B)"
+      ],
+      [
+        1,
+        2,
+        "-1/2"
+      ],
+      [
+        1,
+        3,
+        "-I/(2*B)"
+      ],
+      [
+        2,
+        0,
+        "1/2"
+      ],
+      [
+        2,
+        1,
+        "-1/2"
+      ],
+      [
+        3,
+        0,
+        "-I*(u + 1)/(2*B)"
+      ],
+      [
+        3,
+        1,
+        "I/(2*B)"
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        "(I*A*B + A*u*(1 - I) + A*(1 - I) - I*B*u - I*B + u**3*(1 - I) + u**2*(3 - 3*I) + u*(3 - 3*I) + 1 - I)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        0,
+        3,
+        "-I*(u + 1)*(-A + u + 1)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        1,
+        2,
+        "I*B*(-A + u + 1)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        1,
+        3,
+        "-(A + u**2*(1 - I) + u*(2 - 3*I) + 1 - 2*I)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        2,
+        0,
+        "I*(-A*B + A*u*(1 - I) + A*(1 - I) + B*u + B + u**3*(1 - I) + u**2*(3 - 3*I) + u*(3 - 3*I) + 1 - I)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        2,
+        1,
+        "-I*B*(-A + u + 1)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        3,
+        0,
+        "I*(u + 1)*(-A + u + 1)/(2*(A + u**2 + 2*u + 1))"
+      ],
+      [
+        3,
+        1,
+        "-I*(-I*A + u**2*(1 - I) + u*(3 - 2*I) + 2 - I)/(2*(A + u**2 + 2*u + 1))"
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        "I"
+      ],
+      [
+        1,
+        0,
+        "-I"
+      ],
+      [
+        2,
+        3,
+        "1/2"
+      ],
+      [
+        3,
+        2,
+        "1/2"
+      ]
+    ]
+  ],
+  "full_isomorphisms_and_Aut": {
+    "scope": "Full isomorphisms/Aut within the stated D0 main open chart;notwholeD0coverage",
+    "generators": [
+      {
+        "action": "J",
+        "Anew": "(u + 1)**2*(A*B + A - B*u - B + u**2 + 2*u + 1)/(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1)",
+        "Bnew": "(u + 1)**2/B",
+        "Cnew": "B*(u + 1)",
+        "Fnew": "-B*(u + 1)"
+      },
+      {
+        "action": "inv",
+        "Anew": "-(A*B + A + B*u**2 + 3*B*u + 3*B + u**2 + 2*u + 1)/((u + 1)*(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1))",
+        "Bnew": "B/(u + 1)**2",
+        "Cnew": "(u + 1)**2",
+        "Fnew": "-(u + 1)**3"
+      }
+    ],
+    "group": "Commuting involutions J andinv,allfourorbits;bothpreservetheentiredeclaredopen.",
+    "full_Aut": "B!=tau:Gm\u00d7C2(two components);B=tau:Gm\u00d7C4(four components),allAallowed. Scalar/Fsign plusM=diag(1,1,i,i)J_tau onB=tau,M\u00b2=tauFsign.",
+    "fixed_locus_argument": "J:Bnew=tau\u00b2/B;Anew-A=(tau-A)(tau-B)(A+tau\u00b2)/Delta. MinusB=-tau forcesA=tau,H=0,excluded;thereforeonlyB=tau. Noinvautomorphismastau\u00b2!=1."
+  },
+  "normal_quadrics": [
+    {
+      "name": "F",
+      "terms": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "coefficients": [
+        "1",
+        "I*(A + B*u + 2*B + u**2 + 2*u + 1)/(2*(A*B + A + B + u**2 + 2*u + 1))",
+        "-I*B*(-A + u + 1)/(2*(A*B + A + B + u**2 + 2*u + 1))"
+      ]
+    },
+    {
+      "name": "iF",
+      "terms": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coefficients": [
+        "1",
+        "-I*(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1)/(A + u**2 + 2*u + 1)",
+        "I*B*(-A + u + 1)/(A + u**2 + 2*u + 1)"
+      ]
+    }
+  ],
+  "normality": "q1*S=S*q1,q1*T=-T*q1;q2*S=i*S*q2,q2*T=-i*T*q2. All original cubic quotient identities checked uniformly with only declared unit pivots.",
+  "PBW_lift": {
+    "alphabet": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "z1",
+      "z2"
+    ],
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "order": "weighteddegree,thenordinarywordlength,thenlex a<b<c<d<z1<z2",
+    "critical_words": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        3,
+        1,
+        0
+      ],
+      [
+        3,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        0
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        2,
+        3
+      ],
+      [
+        4,
+        1,
+        0
+      ],
+      [
+        4,
+        1,
+        1
+      ],
+      [
+        4,
+        2,
+        0
+      ],
+      [
+        4,
+        2,
+        1
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        0
+      ],
+      [
+        4,
+        3,
+        1
+      ],
+      [
+        4,
+        3,
+        2
+      ],
+      [
+        5,
+        1,
+        0
+      ],
+      [
+        5,
+        1,
+        1
+      ],
+      [
+        5,
+        2,
+        0
+      ],
+      [
+        5,
+        2,
+        1
+      ],
+      [
+        5,
+        2,
+        3
+      ],
+      [
+        5,
+        3,
+        0
+      ],
+      [
+        5,
+        3,
+        1
+      ],
+      [
+        5,
+        3,
+        2
+      ],
+      [
+        5,
+        4,
+        0
+      ],
+      [
+        5,
+        4,
+        1
+      ],
+      [
+        5,
+        4,
+        2
+      ],
+      [
+        5,
+        4,
+        3
+      ]
+    ],
+    "rules": [
+      {
+        "lead": [
+          3,
+          2
+        ],
+        "rhs": [
+          [
+            [
+              0,
+              1
+            ],
+            "-2*I"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "2*I*(-A + u + 1)/(u + 2)"
+          ],
+          [
+            [
+              4
+            ],
+            "2*I"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          3,
+          1
+        ],
+        "rhs": [
+          [
+            [
+              1,
+              2
+            ],
+            "I*B*(-A + u + 1)/(A + u**2 + 2*u + 1)"
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            "-I*(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1)/(A + u**2 + 2*u + 1)"
+          ],
+          [
+            [
+              5
+            ],
+            "I"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          3,
+          0
+        ],
+        "rhs": [
+          [
+            [
+              1,
+              2
+            ],
+            "I*B*(u + 2)/(A + u**2 + 2*u + 1)"
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            "-I*(A + B*u + 2*B + u**2 + 2*u + 1)/(A + u**2 + 2*u + 1)"
+          ],
+          [
+            [
+              5
+            ],
+            "I/(u + 1)"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          2,
+          3
+        ],
+        "rhs": [
+          [
+            [
+              0,
+              1
+            ],
+            "-2*I"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "2*I*(A + B*u + 2*B + u**2 + 2*u + 1)/(B*(u + 2))"
+          ],
+          [
+            [
+              4
+            ],
+            "2*I"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          2,
+          1
+        ],
+        "rhs": [
+          [
+            [
+              1,
+              3
+            ],
+            "-I*(A + B*u + 2*B + u**2 + 2*u + 1)/(B*(A + u**2 + 2*u + 1))"
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            "I*(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1)/(B*(A + u**2 + 2*u + 1))"
+          ],
+          [
+            [
+              5
+            ],
+            "I/(u + 1)"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          2,
+          0
+        ],
+        "rhs": [
+          [
+            [
+              1,
+              3
+            ],
+            "-I*(u + 2)/(A + u**2 + 2*u + 1)"
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            "I*(-A + u + 1)/(A + u**2 + 2*u + 1)"
+          ],
+          [
+            [
+              5
+            ],
+            "I/(u + 1)"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          1,
+          1
+        ],
+        "rhs": [
+          [
+            [
+              0,
+              0
+            ],
+            "(-A*B + A*u + A + B*u + B + u**3 + 3*u**2 + 3*u + 1)/(B*(u + 2))"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          1,
+          0
+        ],
+        "rhs": [
+          [
+            [
+              0,
+              1
+            ],
+            "-1"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "(-A*B + A + 2*B*u + 3*B + u**2 + 2*u + 1)/(B*(u + 2))"
+          ],
+          [
+            [
+              4
+            ],
+            "2"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          4,
+          0
+        ],
+        "rhs": [
+          [
+            [
+              0,
+              4
+            ],
+            "1"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          4,
+          1
+        ],
+        "rhs": [
+          [
+            [
+              1,
+              4
+            ],
+            "1"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          4,
+          2
+        ],
+        "rhs": [
+          [
+            [
+              2,
+              4
+            ],
+            "-1"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          4,
+          3
+        ],
+        "rhs": [
+          [
+            [
+              3,
+              4
+            ],
+            "-1"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          5,
+          0
+        ],
+        "rhs": [
+          [
+            [
+              0,
+              5
+            ],
+            "I"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          5,
+          1
+        ],
+        "rhs": [
+          [
+            [
+              1,
+              5
+            ],
+            "I"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          5,
+          2
+        ],
+        "rhs": [
+          [
+            [
+              2,
+              5
+            ],
+            "-I"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          5,
+          3
+        ],
+        "rhs": [
+          [
+            [
+              3,
+              5
+            ],
+            "-I"
+          ]
+        ]
+      },
+      {
+        "lead": [
+          5,
+          4
+        ],
+        "rhs": [
+          [
+            [
+              4,
+              5
+            ],
+            "-1"
+          ]
+        ]
+      }
+    ]
+  },
+  "quotient_Hilbert": "H_B=(1+t)\u00b2/(1-t)\u00b2,from8quadraticPBWleadingwords dc,db,da,cd,cb,ca,bb,ba. OriginalA hasPBWbasis normalwords(B)*z1^i*z2^j;henceH_A=(1-t)^-4andq1/q2formregularnormalizingsequence.",
+  "dual_Hilbert": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0
+  ],
+  "dual_Frobenius": "Originalrank6factorizationandouterrank4unitpivots;quadraticdualequalsquarticapolarFrobeniusalgebra.",
+  "Koszul_argument": "No unsupported Koszul ascent: originalA isquadratic andq1/q2regularnormal;Goetzdualnormalquadriclemma produces B! -> A! with2normalquadrics. B isquadraticPBWsoB!Koszul; H_B!=(1+t)\u00b2/(1-t)\u00b2 andH_A!=(1+t)^4forcebothdualquadricsregularbylowestnonzeroannihilatordegree. Cassidy-SheltonnormalregularquadricDESCENT givesA!Koszul,henceAAS4/Koszul. FrobeniusdualhasH14641.",
+  "primal_dual_and_outer_unit_pivot_norm_factors": [
+    "B",
+    "u",
+    "u + 1",
+    "u + 2",
+    "u^2 + 2*u + A + 1",
+    "u^2 + 2*u + A*B + A + B + 1",
+    "u^3 + 3*u^2 + u*A + u*B + 3*u - A*B + A + B + 1"
+  ],
+  "verified_quotient_pivots": 79,
+  "PBW_pivot_norm_factors": [
+    "B",
+    "u + 1",
+    "u + 2",
+    "u^2 + 2*u + A + 1",
+    "u^2 + 2*u + A*B + A + B + 1"
+  ],
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Six proposed linear necessary conditions for all D0 candidates remain unproved;D1/openotherpencils/globalclassificationremain.",
+    "No claim at excluded divisor values;they must be separately classified,not called nonregular by this certificate.",
+    "Independent audit and novelty investigation pending."
+  ]
+}

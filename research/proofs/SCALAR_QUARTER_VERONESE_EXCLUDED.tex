@@ -1,0 +1,68 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の二交換子 Veronese 部分の全排除}
+\label{sec:scalar-quarter-veronese-excluded}
+\begin{theorem}\label{thm:scalar-quarter-veronese-excluded}
+中山自己同型が $\pm iI$、実交換子次元が二である対象では、
+対称射影 $U$ はどの二次元部分空間 $L\subset V$ に対しても
+$\operatorname{Sym}^2L$ を含まない。
+特に、共通直線の定義一次式空間を $L$ としたとき、
+$\dim(U\cap\operatorname{Sym}^2L)=3$ の場合は全て排除される。
+\end{theorem}
+\begin{proof}
+$L=\langle a,b\rangle$ とし、$U=\operatorname{Sym}^2L+\Bbbk q$ と仮定する。
+既に $U$ のイデアルの高さは二と分かっている。
+もし $q\bmod(a,b)$ が非零なら、その根基は
+$(a,b,q\bmod(a,b))$ となり高さ三なので矛盾する。
+従って $q\in LV$ であり、$\operatorname{Sym}^2L$ の成分を引くと
+$q\in L\otimes\langle c,d\rangle$ とできる。
+この双線型形式の階数一の場合は $q=ac$ に移せ、$U$ が三変数しか必要としないため
+非恒等スカラー中山の対称射影簡約性に反する。
+階数零は $\dim U=4$ に反する。
+よって唯一の候補は
+\[
+ U=\langle a^2,ab,b^2,ac+bd\rangle
+ \tag{QV1}
+\]
+である。
+
+正符号で、$\bigwedge^2(U\oplus K)$ の全四十五係数に巡回条件を課すと、解空間は七次元となる。
+全核基底を保存した上で、係数行列の次の二つの性質を全七係数で確認する。
+第一に、$c\wedge d$ に対応する行・列は恒等的に零である。
+第二に、残る九次元空間を
+\[
+\begin{aligned}
+ E&=\langle a^2,ab,b^2,a\wedge b\rangle,\\
+ F&=\langle ac+bd,a\wedge c,a\wedge d,b\wedge c,b\wedge d\rangle
+\end{aligned}
+\]
+と分けると、全係数行列は
+\[
+ B=\begin{pmatrix}A&D\\-D^{\mathsf T}&0\end{pmatrix},
+ \qquad \dim E=4,\quad\dim F=5
+ \tag{QV2}
+\]
+の形である。
+これは一般値でなく全巡回解に対する恒等的な零ブロックである。
+
+$\operatorname{rank}D=r$ なら、$D$ の可逆な $r$ 次小行列に対応する
+$B$ の $2r$ 次主小行列は非退化であるため、$\operatorname{rank}B\ge2r$ となる。
+必要な階数六から $r\le3$ を得る。
+$\operatorname{im}B$ を $\operatorname{Sym}^2L=\langle a^2,ab,b^2\rangle$ を法として射影する際、
+残る行は $F$ の五行と $a\wedge b$ の一行である。
+$F$ の行階数は $r$、追加の一行は高々一だけ階数を増すので、その射影階数は四以下となる。
+従って
+\[
+ \dim\bigl(R\cap\operatorname{Sym}^2L\bigr)
+ =6-\operatorname{rank}\bigl(R\to(U\oplus K)/\operatorname{Sym}^2L\bigr)
+ \ge2.
+ \tag{QV3}
+\]
+ここで二次テンソル基底の埋め込みは列独立なので、係数行列の像と実関係空間の次元を同一視している。
+
+二変数二次式の三次元空間内の任意の二次元部分空間は、非零の平方を含む。
+実際、射影平面内の平方の非退化円錐曲線と、その部分空間の射影直線は代数閉体上で交わる。
+従って(QV3)から $\ell^2\in R$ となる非零の $\ell\in L$ が存在し、
+有限二次双対の平方関係障害に反する。
+この排除は全七係数と全階数下降に有効であり、domain 性を追加仮定していない。
+負符号は係数共役で同様である。
+\end{proof}

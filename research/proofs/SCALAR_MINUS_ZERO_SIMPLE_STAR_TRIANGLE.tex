@@ -1,0 +1,54 @@
+\subsection{四単根・最大混合階数で三文字語の共通反復または共通欠字は不可能}
+\label{subsec:scalar-minus-zero-simple-star-triangle}
+\begin{proposition}\label{prop:scalar-minus-zero-simple-star-triangle}
+負恒等・零交換子の四単純反転奇固有線を用いる。
+多重度 $(2,1,1,0)$ の非零巡回語が一つ以上ある正則対象では、
+反復文字が少なくとも二種類あり、欠ける文字も少なくとも二種類ある。
+二文字および四文字の語の係数には追加の仮定を置かない。
+\end{proposition}
+\begin{proof}
+六辺を $12|34,13|24,14|23$ の三つの補対に分ける。
+反復文字が一定なら、各三文字項 $ijik$ は二辺 $ij,ik$ を結び、
+使われる辺は頂点 $i$ の星に入る。欠字が一定なら
+使われる辺は残りの三文字の三角形に入る。星、三角形のいずれも
+各補対からちょうど一辺を含む。それを表側、補対の他辺を裏側と呼ぶ。
+各辺をその両方向の語からなる二次元空間で表す。
+表三辺を先に並べると二次平坦化は
+\[
+ \begin{pmatrix} C & \operatorname{diag}(M_1,M_2,M_3)\\
+ \operatorname{diag}(M_1^{\mathsf T},M_2^{\mathsf T},M_3^{\mathsf T})
+ &\operatorname{diag}(v_1 I_2,v_2 I_2,v_3 I_2)\end{pmatrix}.
+\]
+各 $M_j$ は四文字巡回係数からなる補対行列であり、混合階数六より零でない。
+$C_{jk}$ $(j\ne k)$ は対応する三文字係数と二次の置換行列との積である。
+共通頂点を両方の辺の先頭に置けば $C_{jk}=tI_2$ となる。
+
+$v_j\ne0$ の裏辺を Schur 補で消去する。$v_j=0$ となる添字の集合を $I$ とすると、
+残る行列の階数は $2|I|$ に等しい。その右下は零、非対角矩形部分の階数は
+$r=\sum_{j\in I}\operatorname{rank}M_j\ge |I|$ である。
+全階数は $2r$ に、表側の形式をこの矩形部分の左核 $K$ に制限した階数を加えたものである。
+実際、矩形部分の単位小行列を対の基底変換で分離すれば従う。
+よって $I$ に属する各 $M_j$ は階数一で、制限形式は零。
+$K_j$ は $j\in I$ なら $\ker M_j^{\mathsf T}$、そうでなければ全二次元である。
+Schur 補の補正が表側の対角ブロックのみに入るため、
+$t\ne0$ で結ばれた二辺を共通頂点先頭で向き付けると $K_j\perp K_k$ となる。
+両空間は非零なので両添字とも $I$ に属する。
+
+この二辺を $12,13$ とする。定理\ref{thm:scalar-minus-zero-simple-parity}の語の順で、
+対応する二行列の像を張るベクトルを $m,p$ とすると $m^{\mathsf T}p=0$。
+$v_j=v_k=0$ で裏辺は対応先以外と対合しないため、元代数の関係に
+$m_1(12)+m_2(21)$ と $p_1(13)+p_2(31)$ が入る。
+$m,p$ の一方の成分に零があれば、直交性より $31,12$ または $21,13$ の
+二つの順序語が関係となる。節\ref{subsec:scalar-minus-zero-cyclic-parent-discriminants}の
+分解三次禁止に反する。
+
+従って $m=(1,x)^{\mathsf T},p=(1,-1/x)^{\mathsf T}$ と取れ、$x\ne0$。
+二つの行列 $\left(\begin{smallmatrix}a&b\\d&f\end{smallmatrix}\right)$,
+$\left(\begin{smallmatrix}c&d\\b&e\end{smallmatrix}\right)$ にこれを適用すると
+$d=xa,f=xb,c=-xb,e=-a$。第三の補対行列
+$\left(\begin{smallmatrix}e&f\\a&c\end{smallmatrix}\right)$ の二行の和が零となる。
+これは第三補対における対称積と交代積の混合対合の一方を零にし、
+混合階数六に反する。
+\path{code/verify_scalar_minus_zero_simple_star_triangle.py} は全頂点の星と三角形について
+巡回語から上のブロックを再構成し、局所の二つの帰結を全順列で検査する。
+\end{proof}

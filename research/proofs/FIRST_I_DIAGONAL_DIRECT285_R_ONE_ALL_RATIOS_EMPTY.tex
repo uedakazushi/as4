@@ -1,0 +1,49 @@
+\subsection{反対側の実親座標を用いた全非例外比率での $uA=1$ の排除}
+\label{subsec:first-i-diagonal-direct285-r-one-all-ratios-empty}
+
+節\ref{thm:first-I-global-beta-unit-Q-P-affine-three-phase}の第一形式対角、
+主 Pfaffian 単元の非例外域で、任意の元 AS 親が $uA\ne1$ を満たす。
+冪零元を交換しても同じ結論を得る。
+
+\paragraph{反対側の親を表す二つの単元.}
+$r=uA=1$, $s=u^2$, $\ell=2+uC$ と置く。
+$k,k-1,k+1,k^2+2k-1$ は、非例外仮定、
+節\ref{subsec:first-i-qplus-structural-four-invariant-empty}および
+節\ref{subsec:first-i-diagonal-direct284-all-commuting-empty}により単元である。
+第230版の物理正規化 $b=1$ において、節\ref{subsec:first-i-strategy279-joint-nil-phase}の
+反対側の元親余因子の第一・第三成分は
+\[
+ Z=2x_1+1,\qquad
+ d=D_z/D_v=-2(s^2-1)x_0-2sx_1-2s-1
+\]
+を与える。$d$ は単元であり、第二親の第一成分 $a$ は単元で
+$ad=uZ$ ゆえに $Z$ も単元である。
+$x_1=(Z-1)/2$, $x_0=-(d+sZ+s+1)/(2(s^2-1))$ が真の逆写像となる。
+
+$r=1$ では元主 Pfaffian 一次因子の全係数が $(n+\ell-3)^2$ で割り切れる。
+従って $m=s(n+\ell-3)$ は単元である。
+$h=(s-1)^2+s\ell$, $N=m-h+s^2+s+1$ とおけば $n=N/s$。
+$n,n-1,n+1,n-3$ の物理単元は $N,N-s,N+s,N-3s$ で表せる。
+$h$ の値に制約を加えない。
+
+\paragraph{すべての候補を覆う二直線.}
+元十五行の四行から、親単元による整除と有理数上の加法で
+十七段の恒等式
+\[
+  (d-Z)\bigl((k^2-1)(sZ-d)-(k^2-2k-1)(s-1)\bigr)=0
+\]
+を得る。したがって元 AS 点は $d=Z$ か
+$d=sZ-(s-1)(k^2-2k-1)/(k^2-1)$ のいずれかを満たす。
+両方の直線の交点も含む。
+第一の直線では $d=Z$ を元十五式に、第二の直線では後者の式を元十五式に
+それぞれ代入する。第二では $(k^2-1)d$ が実単元である。
+この二つの親・位相環で、第一は四百二十二段で $1$、第二は千五百四十九段で
+$-1$ を得る。どちらにも元 AS 点は存在しない。
+
+\path{certificates/first_I_diagonal_direct285_r_one_all_ratios_empty.json.gz} が
+三つの恒等式の全命令を記録する。
+\path{code/verify_first_I_diagonal_direct285_r_one_all_ratios_empty.py} は
+第230版の元十五行と実主 Pfaffian に $A=1/u$, $C=(\ell-2)/u$ を入れ、
+偶数冪 $s=u^2$、親座標、反対側の実余因子による二位相変換を全係数で行う。
+その後、指定単元による全除法と合計千九百八十八段を有理数上で検証する。
+両方の $u$ と、Gaussian 共役による負の中山符号にも適用できる。

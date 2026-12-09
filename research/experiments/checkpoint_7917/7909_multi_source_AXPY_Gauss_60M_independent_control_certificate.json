@@ -1,0 +1,28 @@
+{
+  "status": "PASS_MULTI_SOURCE_AXPY_UNIT_GAUSS_ALL_SYMPY_IDENTITIES_OUTPUT_AND_ACTUAL_DELETE_RESTORE",
+  "independent_exact_identities": 41,
+  "source_AXPY_operations": 2,
+  "arbitrary_polynomial_R_donor_coefficient_exercised": true,
+  "known_unit_pivot_required": true,
+  "additional_independently_verified_donor_counts": [
+    1,
+    3
+  ],
+  "negative_controls": [
+    "donor0_coefficient_new_SHA",
+    "donor1_coefficient_new_SHA",
+    "Gaussian_multiplier_new_SHA",
+    "nonpivot_constructed_source_coefficient_new_SHA",
+    "duplicate_donor",
+    "target_used_as_donor",
+    "source_A_reused_as_donor",
+    "unbounded_donor_count",
+    "actual_output_and_footer_all_three_new_hashes",
+    "strict_gzip_trailer",
+    "wrong_input_SHA",
+    "existing_output_restore",
+    "producer_target_donor_rejected"
+  ],
+  "producer_source_sha256": "f8d73953b81fa0db2072a39a42c607b6552593409b5366f240e356d6253db32f",
+  "verifier_source_sha256": "ac0f4b52d8cbe547091820284f212f014335fa123a022135b9ce169aec2bdf35"
+}

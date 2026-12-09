@@ -1,0 +1,143 @@
+{
+  "status": "FINITE_FIELD_DISCOVERY_ONLY",
+  "records": [
+    {
+      "field_degree": 34,
+      "witness": {
+        "prime": 1009,
+        "reflected_point": [
+          679,
+          543
+        ],
+        "original_point": [
+          425,
+          543
+        ]
+      },
+      "records": [
+        {
+          "root_index": 0,
+          "ratio": 46,
+          "new_pencil_rank": 5,
+          "initial_kernel_dimension": 3,
+          "stages": [
+            {
+              "n": 3,
+              "new_linear_rank": 2
+            },
+            {
+              "n": 1,
+              "new_linear_rank": 0
+            }
+          ],
+          "outcome": "stable_quadric_marker_chart",
+          "final_P": "188*z0^3",
+          "final_marker": "z0"
+        },
+        {
+          "root_index": 1,
+          "ratio": 100,
+          "new_pencil_rank": 5,
+          "initial_kernel_dimension": 3,
+          "stages": [
+            {
+              "n": 3,
+              "new_linear_rank": 3
+            }
+          ],
+          "outcome": "marker_in_new_linear_span",
+          "final_P": "138*z0^3 + 43*z0^2*z1 + 784*z0^2*z2 + 181*z0*z1^2 + 538*z0*z1*z2 + 452*z0*z2^2 + 595*z1^3 + 968*z1^2*z2 + 784*z1*z2^2 + 547*z2^3",
+          "final_marker": "z0"
+        },
+        {
+          "root_index": 2,
+          "ratio": 277,
+          "new_pencil_rank": 4,
+          "initial_kernel_dimension": 4,
+          "stages": [
+            {
+              "n": 4,
+              "new_linear_rank": 2
+            },
+            {
+              "n": 2,
+              "new_linear_rank": 2
+            }
+          ],
+          "outcome": "marker_in_new_linear_span",
+          "final_P": "413*z0^3 + 975*z0^2*z1",
+          "final_marker": "z0"
+        }
+      ]
+    },
+    {
+      "field_degree": 73,
+      "witness": {
+        "prime": 1009,
+        "reflected_point": [
+          712,
+          365
+        ],
+        "original_point": [
+          248,
+          365
+        ]
+      },
+      "records": [
+        {
+          "root_index": 0,
+          "ratio": 467,
+          "new_pencil_rank": 5,
+          "initial_kernel_dimension": 3,
+          "stages": [
+            {
+              "n": 3,
+              "new_linear_rank": 2
+            },
+            {
+              "n": 1,
+              "new_linear_rank": 0
+            }
+          ],
+          "outcome": "stable_quadric_marker_chart",
+          "final_P": "212*z0^3",
+          "final_marker": "z0"
+        },
+        {
+          "root_index": 1,
+          "ratio": 534,
+          "new_pencil_rank": 5,
+          "initial_kernel_dimension": 3,
+          "stages": [
+            {
+              "n": 3,
+              "new_linear_rank": 3
+            }
+          ],
+          "outcome": "marker_in_new_linear_span",
+          "final_P": "976*z0^3 + 600*z0^2*z1 + 553*z0^2*z2 + 987*z0*z1^2 + 491*z0*z1*z2 + 985*z0*z2^2 + 172*z1^3 + 606*z1^2*z2 + 988*z1*z2^2 + 801*z2^3",
+          "final_marker": "z0"
+        },
+        {
+          "root_index": 2,
+          "ratio": 672,
+          "new_pencil_rank": 4,
+          "initial_kernel_dimension": 4,
+          "stages": [
+            {
+              "n": 4,
+              "new_linear_rank": 2
+            },
+            {
+              "n": 2,
+              "new_linear_rank": 2
+            }
+          ],
+          "outcome": "marker_in_new_linear_span",
+          "final_P": "442*z0^3 + 65*z0^2*z1",
+          "final_marker": "z0"
+        }
+      ]
+    }
+  ]
+}

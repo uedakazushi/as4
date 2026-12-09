@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8044_polynomial_division_source_preconditioner_candidates.py", line 8, in <module>
+    P={x['source']:poly(x['N'])for x in records}
+                   ^^^^^^^^^^^^
+  File "/workspace/as4/work/8044_polynomial_division_source_preconditioner_candidates.py", line 7, in poly
+    def poly(terms):return ctx.from_dict({(a,b):Fraction(q)for a,b,q in terms})
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpq_mpoly.pyx", line 200, in flint.types.fmpq_mpoly.fmpq_mpoly_ctx.from_dict
+TypeError: cannot coerce coefficient '2338458135552' to fmpq

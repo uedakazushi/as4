@@ -1,0 +1,18 @@
+REDUCED_PF_L7_VALUATIONS {0: 360, 1: 120, 2: 13, 3: 2}
+Traceback (most recent call last):
+  File "/workspace/as4/work/2869_L7_divisible_Pfaffians.py", line 14, in <module>
+    print('REDUCED_PF_L7_VALUATIONS',{k:len(v)for k,v in groups.items()});Path('work/2869_L7_divisible_Pfaffians.json').write_text(json.dumps({'status':'EXACT_PF_L7_VALUATION_IN_REDUCED_COORDINATES','groups':groups},indent=2)+'\n')
+                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 377, in _iterencode_dict
+    raise TypeError(f'keys must be str, int, float, bool or None, '
+TypeError: keys must be str, int, float, bool or None, not fmpz

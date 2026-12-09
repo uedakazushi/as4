@@ -1,0 +1,153 @@
+\section{量子基底の全単冪持上げとトーラス基底の剛性}
+\label{sec:quantum-unipotent-lifts}
+
+以下は、標準ねじり解除後の半単純基底が量子多項式環となる部分の分類である。
+元の代数自身が量子多項式表示を持つことは仮定しない。
+$B=Q(q)$を四生成元、$q_{ii}=1$、$q_{ij}q_{ji}=1$、全$q_{ij}\ne0$で定める。
+行一致類を$B_r$、$V_r=\langle x_i:i\in B_r\rangle$、$n_r=|B_r|$とし、
+大きさと類間係数を保つ類置換群を$\Gamma_q$とする。
+
+\begin{theorem}\label{thm:quantum-unipotent-lifts}
+各$r$について$n_r$の整数分割$\lambda_r$を一つ選ぶ。
+$V_r$上の標準単冪Jordan行列を$J_{\lambda_r}$とし、
+\[
+ G_\lambda=\bigoplus_rJ_{\lambda_r},\qquad
+ H_\lambda=G_\lambda^{1/4},\qquad A(q,\lambda)=Q(q)^{H_\lambda}.
+ \tag{QU1}
+\]
+これらは全て対象AS代数であり、標準ねじり解除後の基底が量子多項式環となる全対象を覆う。
+中山行列は$S_qG_\lambda$、ただし
+$S_q=\operatorname{diag}(\prod_jq_{j0},\ldots,\prod_jq_{j3})$である。
+
+二つの表示$A(q,\lambda),A(q',\lambda')$が次数付き代数として同型である必要十分条件は、
+ある添字置換$\sigma\in S_4$が
+\[
+ q_{ij}=q'_{\sigma(i)\sigma(j)}\quad\text{for all }i,j,
+ \qquad \lambda_r=\lambda'_{\sigma(r)}\quad\text{for every row class }r
+ \tag{QU2}
+\]
+を満たすことである。従って判定には全二十四置換だけを用いればよい。
+固定$q$での全単冪共役類は$\prod_r\operatorname{Part}(n_r)/\Gamma_q$である。
+
+$\Gamma_{q,\lambda}$を分割の組の安定化群、
+$M_\mu=\bigoplus_{a\in\mu}k[z]/(z^a)$とすると、全次数付き自己同型群は
+\[
+ \Aut_{\gr}A(q,\lambda)
+ \simeq\left(\prod_r\operatorname{End}_{k[z]}(M_{\lambda_r})^\times\right)
+             \rtimes\Gamma_{q,\lambda}.                    \tag{QU3}
+\]
+恒等成分の次元は$\sum_r\sum_{a,b\in\lambda_r}\min(a,b)$である。
+行が一致しない基底には、非自明な単冪持上げは存在しない。
+これらの式は根付き係数を含む全特殊値に適用できる。
+\end{theorem}
+
+\begin{proof}
+補題\ref{lem:quantum-normal-linear}の証明は一般の非零$q$に対して成立する。
+正規な次数一元の最大線形部分空間はちょうど$V_r$であるため、
+任意の同型はこれらを同じ次元の空間へ置換する。
+同一類内では$q_{ij}=1$、異なる類間では係数が類だけに依存する。
+従って一般の$q$についても
+\[
+ K_q:=\Aut_{\gr}Q(q)=\left(\prod_r\operatorname{GL}(V_r)\right)\rtimes\Gamma_q
+ \tag{QU4}
+\]
+である。類内基底の同じ位置同士を移す置換で切断を選べる。
+同じ議論から$Q(q)\simeq Q(q')$の必要十分条件は式(QU2)の第一条件であり、
+そのような置換の後に残る全同型は類ごとの一般線型写像である。
+ここではスカラー中山の条件を使っていない。
+
+単冪元$G\in K_q$は恒等成分に属する。
+実際$N=\log G$とすると$\exp(tN)$は$t$の多項式行列であり、
+整数$t$では$G$の冪なので関係空間を保存する。
+体は標数零だから、保存条件の多項式恒等式は全$t\in k$で成立する。
+この連結な一変数族は恒等元と$G$を結ぶ。
+従って$G\in\prod_r\operatorname{GL}(V_r)$である。
+各因子内の単冪共役は整数分割で尽くされ、
+有限成分の作用は類を置換して分割の組を置換するだけである。
+これで全単冪共役の必要十分条件を得る。
+
+量子多項式環$Q(q)$は全非零$q$でPBWかつKoszul AS正則であり、
+中山は表示した対角行列$S_q$である。
+同一行の類ではその対角成分も同じなので$S_qG_\lambda=G_\lambda S_q$である。
+$N_\lambda=G_\lambda-I$と書けば$N_\lambda^4=0$であり、四乗根は有限式
+\[
+ H_\lambda=I+\tfrac14N_\lambda-\tfrac3{32}N_\lambda^2
+                         +\tfrac7{128}N_\lambda^3.          \tag{QU5}
+\]
+この行列は各$V_r$を保存するので$B$の自己同型である。
+四次Koszulトップ直線への$H_\lambda^{\otimes4}$の作用は単冪かつ一次元なので一であり、
+$\operatorname{hdet}H_\lambda=1$である。
+定理\ref{thm:unipotent-untwist}を適用すると、式(QU1)は実際に対象を与え、
+中山は$S_qG_\lambda$となる。
+
+右twistの六関係を明示すると
+\[
+ x_iH_\lambda^{-1}(x_j)-q_{ij}x_jH_\lambda^{-1}(x_i)=0,
+ \qquad i<j.                                               \tag{QU6}
+\]
+これは関係空間が$(I\otimes H_\lambda^{-1})R_q$であることから従う。
+逆に標準ねじり解除が量子基底を与える任意の対象は、
+その実際の自己同型群$K_q$内の単冪元から式(QU1)で回復する。
+定理\ref{thm:unipotent-untwist}の同型の自然性により、
+二つの持上げの同型は基底の同型で$G$を絡み合わせるものに限る。
+式(QU4)と各一般線型因子のJordan分類を合わせると、ちょうど式(QU2)となる。
+単に$\mathrm{GL}_4$内のJordan型を比べているのではない。
+
+最後に、$J_\mu$の中央化群は$N_\mu=J_\mu-I$の中央化群と同じである。
+$z$を$N_\mu$として作用させれば、これは
+$\operatorname{End}_{k[z]}(M_\mu)^\times$そのものである。
+二つの巡回加群間のHom次元は$\min(a,b)$なので、表示した次元を得る。
+単元群はこのEnd空間の非空開集合であるから連結であり、これが恒等成分である。
+各有限成分に中央化元がある必要十分条件は、対応する類の分割が一致することである。
+等しい分割に同じ標準Jordan基底を選ぶと、その類置換自身が$G_\lambda$と可換になり、
+この拡大も切断を持つ。
+標準ねじり解除の中央化群公式により、これが式(QU3)の全自己同型群である。
+\end{proof}
+
+\begin{corollary}\label{cor:scalar-quantum-unipotent-counts}
+前節のスカラー中山量子基底に対して、固定された基底一つあたりの全持上げ数は次の通りである。
+\[
+\begin{array}{c|c|c}
+ (n_r)&\text{条件}&\text{単冪共役類数}\\\hline
+ (4)&\rho=1&5\\
+ (3,1)&\rho\ne1&3\\
+ (2,2)&\rho=1&3\\
+ (2,2)&\rho=-1&4\\
+ (2,1,1)&\text{前節の全許容係数}&2\\
+ (1,1,1,1)&\text{全許容係数}&1
+\end{array}
+\]
+$\rho=-1$、$(a,b,c)=(1,i,i)$の$(2,2)$基底では、
+二つの可換二平面のどちらに非自明な$J_2$を置くかで、非同型な二つの持上げを得る。
+両者の中山は$\mathrm{GL}_4$内では同じJordan型$(2,1,1)$を持つ。
+\end{corollary}
+\begin{proof}
+$4$の分割は五個、$3$の分割は三個、$2$の分割は二個である。
+$(2,2)$型の有限交換群は$\rho=1$では二つの二平面を交換するので、二種類の分割の非順序対は三個となる。
+$\rho=-1$では交換が自己同型にならず、順序対は四個のままである。
+$(2,1,1)$の有限交換は単独類だけに作用し、二平面の分割は二個のままである。
+例の二つの分割の組はその実際の自己同型群では交換できないので、式(QU2)から非同型である。
+\end{proof}
+
+\begin{corollary}\label{cor:qv-no-unipotent-lifts}
+半単純基底$B$の全次数付き自己同型群の恒等成分がトーラスなら、
+その単冪持上げは恒等持上げだけである。
+特に全$h,s\ne0$で、標準ねじり解除が$Q_h$または$V_s$となる対象は、
+それぞれ$Q_h$または$V_s$自身と同型であり、中山の非半単純持上げは存在しない。
+これは$h^8=-1$、$s^8=-1$も含む。
+\end{corollary}
+\begin{proof}
+上の一変数族の議論により任意の単冪元は恒等成分に属する。
+トーラスの任意の線型表現はウェイト空間に分解するので、
+その元が単冪なら全ウェイトで固有値一となり、忠実な次数一表現上で恒等である。
+定理\ref{thm:qisoall}、\ref{thm:visoall}によれば、
+$Q_h,V_s$の全自己同型群は全非零パラメータで$(\mathbb G_m)^2\times C_2$である。
+その中山も表示された一定の固有基底で対角化され、重複固有値でも半単純である。
+従って標準ねじり解除の構成に適用でき、結論を得る。
+これは二族の全自己同型群の既存定理を依存として使った帰結であり、
+その全証明書を今回一律再監査したという意味ではない。
+\end{proof}
+
+再現検算は\path{code/verify_quantum_unipotent_lifts.py}。
+正規線型部分空間からの全被覆・Jordan共役・中央化群の同定は上記本文の証明であり、
+有限例の一致をその代用とはしない。

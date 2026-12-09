@@ -1,0 +1,112 @@
+\clearpage
+\section{三交換子Ore族の二次特異因子：五つの全軌道}\label{sec:cy-beta-divisor-quadratic}
+前節と同じ記号を用い、$q$の三成分は独立とする。
+特異集合が曲線を含む場合、$c=X\times q$の最大公約数を$g$とする。
+最大公約数は非零定数倍まで取り、以下ではその次数が2である範囲を完結する。
+
+\begin{lemma}\label{lem:cy-beta-divisor-reduction}
+$\deg g>0$なら$\deg g\in\{1,2\}$である。
+$\deg g=1$なら、スカラー行列の加算まで一意な非スカラー行列$B$を用いて
+\[
+ q=gBX-\frac{\operatorname{div}(gBX)}4X
+\]
+と書ける。$X\times BX$の成分の最大公約数は定数である。
+$\deg g=2$なら非零定数ベクトル$v$を用いて
+\[
+ q=gv-\frac{v\cdot\nabla g}{4}X
+\]
+と書ける。$g$の倍率を固定すれば、後者の$v$は一意である。
+\end{lemma}
+\begin{proof}
+$c$が零なら$q=\ell X$となり、発散零より$q=0$なので仮定に反する。
+$c=gc_0$と置くと$X\cdot c_0=0$である。
+$\deg g=3$なら$c_0$は非零定数ベクトルとなり、この等式は不可能である。
+斉次次数$m$のベクトル$c_0$について$X\cdot c_0=0$なら
+\[
+ X\times\operatorname{curl}(c_0)=-(m+1)c_0
+\]
+である。従って$r=-\operatorname{curl}(c_0)/(m+1)$と置けば
+$c_0=X\times r$となり、$\deg r=2-\deg g$である。
+よって$q-gr=\ell X$となり、発散零条件から
+$\ell=-\operatorname{div}(gr)/4$を得る。
+一次の$r$は$BX$、零次の$r$は$v$である。
+$X\times BX$の核方向への変更は$B\mapsto B+bI_3$だけであり、
+定数$v$の場合はそのような変更はない。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-beta-divisor-quadratic}
+$\deg\gcd(X\times q)=2$である三交換子beta Ore代数は、ちょうど五つの同型類を持つ。
+代表は
+\[
+ q_g=4g e_3-g_zX,\qquad
+ g\in\{z^2,\ x^2+z^2,\ xz,\ x^2+y^2+z^2,\ 2xz+y^2\}.
+\]
+全てが対象のCY AS正則代数を与え、互いに非同型である。
+全次数付き自己同型群は
+\[
+ \mathbb G_m\times(\mathbb G_a^3\rtimes H_g)
+\]
+であり、$H_g$は次表の行列$M$の転置全体である。
+半直積は実際の生成元行列$N=M^{\mathsf T}$の$k^3$上の作用で指定する。
+\[
+\begin{array}{c|c|c}
+g&M&\text{条件}\\\hline
+z^2&\begin{pmatrix}A&0\\0&1\end{pmatrix}&A\in\operatorname{GL}_2\\[2mm]
+x^2+z^2&\begin{pmatrix}\epsilon&0&0\\c&d&0\\0&0&1\end{pmatrix}
+ &\epsilon^2=1,\ d\ne0\\[2mm]
+xz&\begin{pmatrix}1&0&0\\c&d&0\\0&0&t\end{pmatrix}&dt\ne0\\[2mm]
+x^2+y^2+z^2&\begin{pmatrix}A&0\\0&1\end{pmatrix}&A^{\mathsf T}A=I_2\\[2mm]
+2xz+y^2&\begin{pmatrix}1&0&0\\c&d&0\\-c^2/2&-cd&d^2\end{pmatrix}&d\ne0
+\end{array}
+\]
+特に第一型の$H_g$は$\operatorname{GL}_2$、第四型は$\operatorname{O}_2$である。
+表は他の三型も全ての連結成分を含む。
+\end{theorem}
+\begin{proof}
+前補題によりデータは二次形式$g$と非零ベクトル$v$に帰着する。
+$v\cdot\nabla g=0$なら$q=gv$で三成分が従属するので除外する。
+逆に$v\cdot\nabla g\ne0$なら三成分は独立である。
+実際、$v=e_3$として$g=A(x,y)+z\ell(x,y)+bz^2$と書く。
+$q_g$の初めの二成分は$-xg_z,-yg_z$で独立である。
+第三成分がこれらの定数線型結合なら
+$4g=g_z(z+ax+dy)$となるが、$z^2$係数から$b=0$、$z$係数から$\ell=0$となり、
+$g_z\ne0$に反する。従って必要十分条件は$v$が$g$の根基に属さないことだけである。
+また$X\times q_g=4g(X\times e_3)$なので最大公約数は正確に$g$である。
+
+全同型は射影的な組$([g],[v])$の同時$\operatorname{PGL}_3$軌道と一致する。
+これは最大公約数と、その除去後の一次外積から各データが内在的に復元されるためである。
+$g(v)\ne0$なら直交分解により$v$の補空間の二次形式の階数は0、1、2であり、
+表の第一、第二、第四型を得る。
+$g(v)=0$で$v$が根基に入らなければ、$v$を含む双曲平面を選べる。
+残る一次元の二次形式の階数が0または1なので、第三、第五型を得る。
+二次形式の階数と$g(v)=0$かどうかは不変であるため、五型は互いに非同型である。
+各型の三成分独立性と発散零性により、定理\ref{thm:cy-three-beta}から全てが対象を与える。
+
+全自己同型の行列の射影部分は、ある$t,r\ne0$について
+\[
+ M e_3=t e_3,\qquad g(MX)=r g(X)
+\]
+を満たす行列である。このとき連鎖律から
+$g_z(MX)=(r/t)g_z(X)$となり、
+$q_g(MX)=(r/t)Mq_g(X)$である。
+前節の規格化$N=(t/r)M^{\mathsf T}$を行えば、規格化後の転置行列を再び$M$と書いて
+\[
+ M e_3=t e_3,\qquad g(MX)=t g(X)
+\]
+だけを解けばよい。
+$M=\left(\begin{smallmatrix}A&0\\b^{\mathsf T}&t\end{smallmatrix}\right)$を代入する。
+$g(e_3)\ne0$の三型では$z^2$係数から$t=1$、$z$との混合項から$b=0$を得る。
+残る二次形式の等長条件を解くと表の第一、第二、第四行となる。
+$g=xz$では$xz,yz,x^2,xy$の係数を順に比較し、第三行を得る。
+$g=2xz+y^2$では同様に$M_{11}=1,M_{12}=0$、
+$M_{31}=-M_{21}^2/2,M_{32}=-M_{21}M_{22},t=M_{22}^2$となる。
+これが第五行であり、全ての行列が実際に共変式を満たす。
+命題\ref{prop:cy-beta-aut-splitting}により全四生成元自己同型群を得る。
+\end{proof}
+
+\paragraph{検証と次の退化範囲}
+検証器は五型の発散零、成分独立性、最大公約数、相異なる二次形式不変量を確認し、
+表の全パラメータについて二次共変式を厳密に検証する。
+一次特異因子の場合は前補題の$(g,B)$の全軌道へ帰着したが、その分類は次の課題である。
+被約七点の開集合以外の零次元特異スキームも残る。
+独立監査と新規性確認は未了である。

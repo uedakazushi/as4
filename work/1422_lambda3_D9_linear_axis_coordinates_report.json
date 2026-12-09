@@ -1,0 +1,15 @@
+{
+  "scope": "ExactQQ(r,s)allnecessarylinearconditions;lowdenboundariesopen",
+  "free": [
+    "A",
+    "C",
+    "b",
+    "h"
+  ],
+  "solutions": {
+    "p": "(-A*r - C*r - 2*C*s - C + 4*b*r**2*s - 4*b*r*s**2 - 4*h*r)/(2*(s + 1))",
+    "c": "(-A*r**2 + C*s**2 + 2*b*r**3*s - 4*b*r**2*s**2 + b*r**2*s + 2*b*r*s**3 - b*r*s**2 + 2*h*r*s)/(2*r*s)",
+    "k": "(-A*r*s + A*r - C*r*s - 2*C*s**2 + 4*b*r**2*s**2 - 2*b*r**2*s - 4*b*r*s**3 + 2*b*r*s**2 - 4*h*r*s)/(2*r*(r - 1))",
+    "j": "-(A - C + 2*b*r - 2*b*s)/4"
+  }
+}

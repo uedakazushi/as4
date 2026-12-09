@@ -1,0 +1,64 @@
+\subsection{差射影で二つの通常親は常に横断する}
+\label{subsec:scalar-quarter-b2s-intersecting-open-empty}
+第\ref{subsec:scalar-quarter-b2s-difference-nil-planes}節の差射影の対象において、
+二つの標識がともに通常比率を持てば、二つの親平面の交わりは零である。
+\begin{proof}
+第\ref{subsec:scalar-quarter-b2s-intersecting-one-sided}節と二つの水平軸の排除により、
+交わる場合の残りを $E=x+hy+cz+lw$, $h\ne0$, $zE=rEz$, $rwE=iEw$ と書ける。
+$e r(r^4-1)\ne0$ で、最初の四相は $(h,eh,-1,-e)$ である。
+$t=\Phi(EEzw)$ と置く。三空間 $H=\langle E,z,w\rangle$ 上の四次制限は零でなく、
+前掲の共鳴証明から、生きる語は $E,E,z,w$ の置換に限る。
+親比率は零でも無限遠でもなく、巡回性と親関係でこの全ての語は $EEzw$ の非零定数倍に移る。
+従って $t\ne0$。$H$ 内の三重標識語と共通方向との対合は零なので
+\[
+                    t=v_4+h^2\Phi(yyzw).
+\]
+ここで元語では $\Phi(xyzw)=-\Phi(yxzw)$ である。
+
+二親の三十二行とこの $t$ の行から、元符号のまま次の順序で相を回収する。
+\[
+ wxz(4),\quad wwy(5),\quad zyz(7),\quad wzy(6),\quad
+ zyw(8),\quad wxy(10),\quad wxx(11).
+\]
+これらは $er(r^4-1)$ のみを反転して実行でき、$v_9$ が残る。
+この後の $zwx$ 行は $h$ で割れる。その商と $zwy,zxw$ および $t$ の行は
+$(B,l,c,A)$ に関して一次で、四次行列式は $er(r^4-1)$ の因子だけからなる単元である。
+Cramer 則による解は $t$ に関してアフィンであり、その定数項は順に
+\[
+                    3h^2+1,\quad h^2+h,\quad -h^2+h,\quad 2h^3-2h.
+\]
+ここで $t=0$ を実在パラメータとして付加していない。
+
+この解を $zxx,zxy$ 行へ入れると両方が $t$ で割れ、商は
+$a_j h+b_j t+c_j=0$ $(j=1,2)$ となる。
+$a_j,b_j,c_j$ は $\mathbb Q(i)[r,e,1/(er(r^4-1))]$ に属し、
+$a_2c_1-a_1c_2$ は同環の単元である。従って
+$\Delta=a_1b_2-a_2b_1$ は実在解上で常に非零であり、
+\[
+       h=(b_1c_2-b_2c_1)/\Delta,\qquad
+       t=(a_2c_1-a_1c_2)/\Delta .
+\]
+これで元の係数と七相が $(r,e,v_9)$ 上の一つのグラフに入る。
+\path{code/scalar_quarter_b2s_intersecting_open_graph.py} は
+親行を再構成し、四次行列式と二行定数小行列式の全因子、上記の各恒等式を検査する。
+
+このグラフで次の八語の真の交代行列の Pfaffianを $F$ と置く。
+\[
+                   (EE,Ez,Ew,zw,wz,yz,zy,yw).
+\]
+六語 $EE,Ez,Ew,zw+wz,yz+zy,yw+wy$ の Pfaffianを $P$ と置く。
+$Ez,Ew$ はそれぞれ $Ez+zE,Ew+wE$ の単元倍である。
+この六つの対称方向は元の射影上の全六方向を検出する。実際 $xy$ 平面で
+$E,y$ の水平射影は基底であり、$xz,xw,yz,yw$ は第二から第五までの四式の混合部に独立に対合する。
+$EE$ は $x^2$ に非零、$zw+wz$ は追加式に非零であり、それぞれ残る一方向を与える。
+従って $P\ne0$ が必要である。元語の四次係数で計算すると
+\[
+ F=F_0+r^3t^2v_9,\qquad P=P_0+P_1v_9,\qquad
+                   r^3t^2P_0=P_1F_0 .
+\]
+\path{code/verify_scalar_quarter_b2s_intersecting_open_empty.py} は
+全係数をガウス有理数上の二変数有理関数として計算し、この三恒等式を検証する。
+ここに用いた分母は既に単元と証明したものと $\Delta$ に限るので、
+有理関数の恒等式は上のグラフ上の各閉点に適用できる。
+$r^3t^2\ne0$ ゆえ、六次元性の要求 $F=0$ が $P=0$ を強制し、矛盾する。
+\end{proof}

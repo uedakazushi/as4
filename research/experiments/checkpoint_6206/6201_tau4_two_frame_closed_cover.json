@@ -1,0 +1,63 @@
+{
+  "status": "PASS_TWO_UNIVARIATE_FRAMES_PLUS_BOTH_AXES_COVER_ENTIRE_TAU4_CURVE_EXCEPT_OLD_TRIPLE_AND_MINUSONE_FIBRES",
+  "first_H_degree": 24,
+  "second_H_degree": 27,
+  "gcd_H1_H2": [
+    "0",
+    "-1",
+    "-3/2",
+    "3/2",
+    "1"
+  ],
+  "gcd_factors": [
+    {
+      "coefficients": [
+        "0",
+        "1"
+      ],
+      "multiplicity": 1
+    },
+    {
+      "coefficients": [
+        "1",
+        "2"
+      ],
+      "multiplicity": 1
+    },
+    {
+      "coefficients": [
+        "-1",
+        "1"
+      ],
+      "multiplicity": 1
+    },
+    {
+      "coefficients": [
+        "2",
+        "1"
+      ],
+      "multiplicity": 1
+    }
+  ],
+  "gcd_divides_k_kminus1_kplus1_kplus2_2kplus1": true,
+  "axes": [
+    {
+      "k": "-2",
+      "tau": "4",
+      "full4kernel_Pzero": true,
+      "eight_all1360_integer_row_identities": true,
+      "same_proposal_actual_negative_rejected": true
+    },
+    {
+      "k": "-1/2",
+      "tau": "4",
+      "full4kernel_Pzero": true,
+      "eight_all1360_integer_row_identities": true,
+      "same_proposal_actual_negative_rejected": true
+    }
+  ],
+  "remaining_k1_and_minus1_NONAS_by_old_complete_parents": true,
+  "all_other_k_except0_empty_original_Punit_rank6_chart": true,
+  "scope": "Allchar0closed\u03baunit: at leastonewhole8identityframe has allDs/K invertible outsidegcdH; BOTH fullkernels forcePzero. Axes separatelynative, k\u00b11parentNONAS. Finitefactorrootcontrolsdidnotserveasproof. Nootherchartcoverage/fullAS4.",
+  "seconds": 0.0030804150010226294
+}

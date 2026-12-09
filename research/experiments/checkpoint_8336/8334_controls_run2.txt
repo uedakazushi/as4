@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8334_zero_aux_descriptor_loader_controls.py", line 8, in <module>
+    f=plain.materialize(path,P['output_raw_sha256'],n,'work/8334_case'+str(index)+'_plain');assert os.pread(f,os.fstat(f).st_size,0)==expected;os.close(f)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8334_zero_aux_aware_plain_loader.py", line 86, in materialize
+    assert p.wait(timeout=max(.01,deadline-time.monotonic()))==0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

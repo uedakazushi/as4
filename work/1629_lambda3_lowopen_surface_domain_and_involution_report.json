@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "ExplicitfullsurfacecandidatePfSSnonzerodomainandall15generatorinvolutionidentities;wholefiberregularitydependsonotherverifiers.",
+  "surface": "T\u00b2=r\u00b2-s\u00b2+1",
+  "domain": "r*s*(s+1)*(r-s)*(r-s-1)*(T-1)*(r-T-s+1)!=0",
+  "PfSS_over_odd_scale": "s*(r-s-1)^3*(r-T-s+1)*(T-1)*(T-r+s+1)/(2*(s+1)^2*(r-s)^3)",
+  "all_15_coordinate_involution_checks": 15,
+  "scale_and_Pfaffian_involution_checked": true,
+  "qchart_boundary": "q0=>s1,T=-r;involutiongivesqprime=-1;PfSSdomainexcludesr=+-1there",
+  "point_chart_boundary": "D0=>r=-i,T=i*s or r=i,T=-i*s;allfourfactoridentitieschecked",
+  "elapsed_seconds": 59.95323621897842
+}

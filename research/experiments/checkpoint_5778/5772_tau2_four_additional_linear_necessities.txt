@@ -1,0 +1,7 @@
+TAU2_SECOND_MACAULAY_SELECTION 467 0.5828055680030957
+TAU2_ADDITIONAL_LINEAR_COUNT 2 1.2590482770028757
+Traceback (most recent call last):
+  File "/workspace/as4/work/5772_tau2_four_additional_linear_necessities.py", line 16, in <module>
+    assert E*K==fmpq_mat(495,len(free));LR,lr=K.transpose().rref();L=fmpq_mat([[LR[i,j]for j in range(9)]for i in range(lr)]);Y=X*L.transpose();assert A*Y==B*L.transpose();print('TAU2_ADDITIONAL_LINEAR_COUNT',lr,time.monotonic()-st,flush=True);assert lr==4;point={'status':'PASS_TAU2_FOUR_FURTHER_ORIGINAL_LINEAR_NECESSITIES_ALL495ROWS','selected_source_columns':cols,'selected_monomial_rows':rows,'linear_forms':[[str(L[i,j])for j in range(9)]for i in range(4)],'Y':[[str(Y[i,j])for j in range(4)]for i in range(r)],'seconds':time.monotonic()-st}
+                                                                                                                                                                                                                                                           ^^^^^
+AssertionError

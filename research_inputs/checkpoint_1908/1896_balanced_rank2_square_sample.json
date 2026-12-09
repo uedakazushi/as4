@@ -1,0 +1,38 @@
+{
+  "name": "balanced_rank2_square",
+  "quadrics": [
+    "b**2",
+    "b*d",
+    "a**2 + a*d",
+    "a*c + c*d",
+    "a*d - b*c + d**2",
+    "a*c"
+  ],
+  "kernel_dimension": 12,
+  "free_rows": [
+    0,
+    2,
+    3,
+    4,
+    10,
+    12,
+    14,
+    21,
+    22,
+    23,
+    29,
+    31
+  ],
+  "SS": "-(-2*v0*v10*v7 + 2*v0*v11*v8 + v0*v7**2 + 2*v1**2*v10 - v1**2*v7 - v1**2*v9 + 2*v1*v10*v3 - 2*v1*v11*v2 - 2*v1*v4*v9 - 2*v1*v6*v8 - 2*v11*v2*v3 - 2*v2*v5*v9 + 2*v2*v6*v7 + 2*v3*v4*v7 + 2*v3*v5*v8)/2",
+  "rank_six_chart": {
+    "case": "balanced_rank2_square",
+    "singular_version": "4.4.1",
+    "script_sha256": "aa40c94e0a4b067b8d361061c77abdcc93404d468de6768c07feb8935bf77f15",
+    "script": "certificates/scalar_quarter_Kronecker_samples_discovery/balanced_rank2_square.sing",
+    "unit": false,
+    "primitive_quartic_count": 495,
+    "substitutions": {},
+    "necessary_targets": [],
+    "computed_unit": true
+  }
+}

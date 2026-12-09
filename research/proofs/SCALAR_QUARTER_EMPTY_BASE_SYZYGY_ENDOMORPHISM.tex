@@ -1,0 +1,71 @@
+\subsection{空基点の四シジジーの自己準同型と実際の平方関係}
+\label{subsec:scalar-quarter-empty-base-syzygy-endomorphism}
+$B=S/(U)$ とし、$B_3=0$ とする。$\mathcal S$ を四次元の線形シジジー空間、
+$L(x):\mathcal S\to U$ をその評価とする。
+$\mathcal S,U$ には零でない自己準同型対 $(A,D_0)$ があり、
+\[
+ A L(x)=L(x)D_0,\qquad
+ \operatorname{tr}A=\operatorname{tr}D_0=0,\qquad
+ A^2=\delta I_6,\quad D_0^2=\delta I_4
+ \tag{QS1}
+\]
+を満たす。$U$ に基点がなく正則対象が存在するなら、
+その交代対合 $\Omega:E_2=U^*\longrightarrow U$ に関し
+$A\Omega$ が交代となるような対は存在しない。
+特にこの場合 $\operatorname{Sym}^2U\to S_4$ に核がなければ矛盾である。
+
+\begin{proof}
+$B_3=0$ の開集合上、$\mathcal S=\ker(U\otimes T^*\to S_3)$ は階数四のベクトル束である。
+節\ref{subsec:scalar-quarter-empty-base-cyclic-rank-jump}で構成した稠密な二ネットの直和では、
+$A$ を各ネットに $+1,-1$、$D_0$ を各ネットの二シジジーに $+1,-1$ とする。
+これは (QS1) を満たす。$\delta=\operatorname{tr}(A^2)/6$ として消去した (QS1) の全式は
+$\mathbb P(\operatorname{End}(U)\oplus\operatorname{End}(\mathcal S))$ 上で斉次である。
+その閉部分の像は射影性により閉で稠密なので、全ファイバーに非零対がある。
+
+正則対象を仮定し、前節の四つの元シジジーで $T\simeq\mathcal S$ とする。
+これらの係数列は $U$ を張る。実際 $L(x)x=(1-\zeta)\Omega q(x)$ であり、
+$x$ を動かした $q(x)$ は六二次式の独立性から $U^*$ を張る。従って $D_0=0$ なら $A=0$ であり、
+逆に $A=0$ でもシジジーの独立性から $D_0=0$ となる。
+また $q(x)^t L(x)=0$ より
+\[
+ q(x)^t A\Omega q(x)=q(x)^t L(x)D_0x/(1-\zeta)=0 .
+ \tag{QS2}
+\]
+従って二次関係がなければ $A\Omega$ は交代である。
+
+より一般に $A\Omega$ が交代と仮定し、$D=\Omega^{-1}A\Omega$ とおくと、
+$D$ は $E_2$ の交代対合について自己随伴である。
+$\delta\ne0$ なら、$D$ の二固有空間は跡零により各三次元で直交する。
+非退化交代形式を奇数次元に非退化に制限できないから矛盾する。
+$\delta=0$ では $A$ の階数は三以下であり、$A\Omega$ の交代性から正の偶数、従って二である。
+$\operatorname{im}D_0$ は $\operatorname{im}A$ の二二次式に支持される線形シジジーに入る。
+独立な二二次式間の線形シジジーは高々一本である。実際、共通一次因子があるときのみ
+最大公約数を除いた二一次式による関係がある。このため $D_0$ は階数一の二乗零行列である。
+
+$H=\ker D_0$, $T=H\oplus kz$, $D_0z=y\ne0$ とする。$y\in H$ である。
+元シジジーは後ろ二位置の積 $uv-\zeta vu$ の対称枠に対する対合であるから、(QS1) は
+$D(uv-\zeta vu)=(D_0u)v-\zeta v(D_0u)$ を意味する。
+$u,v$ を交換した式と合わせ、$\zeta^2=-1$ を用いると
+\[
+ 2D(uv)=(D_0u)v+u(D_0v)
+              +\zeta\big((D_0v)u-v(D_0u)\big).
+ \tag{QS3}
+\]
+よって $D(HH)=0$, $2D(yz)=(1+\zeta)y^2$ であり、
+自己随伴性から $w(y,y,H,H)=0$ となる。
+
+$h\in H$ とし、$a=w(y,y,h,z)$, $b=w(y,y,z,h)$, $c=w(y,h,y,z)$ と置く。
+順に二次語の対 $(hz,zy),(yh,zz),(yz,zh)$ について
+$2\omega(Du,v)-2\omega(u,Dv)=0$ に (QS3) と左巡回を入れると
+\[
+ \zeta(c-a)=0,\qquad -(1+\zeta)(a+c)=0,\qquad \zeta b+c=0.
+\]
+従って $a=b=c=0$ である。以上から $w(y,y,-,-)$ は
+$\ell\otimes\ell$ のスカラー倍であり、ここで $\ell(H)=0,\ell(z)=1$ とする。
+空基点ゆえ $y^2\ne0$ であり、二次対合の非退化性からこのスカラーは非零である。
+元のトップは実際の関係空間 $R\otimes R$ に入るため、
+$\ell\otimes\ell$ が元の代数の関係となる。四文字 $\ell,\ell,\ell,\ell$ の関係経路は
+補題\ref{lem:no-four-letter-relation-path}に反する。
+\end{proof}
+\path{code/verify_scalar_quarter_empty_base_syzygy_endomorphism.py} は両原始四乗根について、
+三つの純平方行の式を元の語巡回から再計算する。

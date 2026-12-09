@@ -1,0 +1,32 @@
+\section{第二形式の閉値 \texorpdfstring{$(x,y)=(1,0)$}{(x,y)=(1,0)} の除外}
+\label{sec:quarter-balanced-form-II-x-one-empty}
+\begin{theorem}
+(QBN7) の第二形式で $Q=b^2+bc+a^2$ とすると、各スカラー中山符号について
+$P$ 可逆な階数六の巡回候補は存在せず、従って四次元AS正則代数は存在しない。
+\end{theorem}
+\begin{proof}
+元の巡回条件を $(x,y,u,w)=(1,0,1,0)$ で新たに再構成すると、
+階数五十四、核次元十二であり、保存した六十六行・十二列基底 $N$ と一致する。
+交代行列 $C=Nv$ の先頭六行のPfaffianを $P$、
+八元部分集合 $I$ のPfaffianを $F_I$ とする。
+次の元の有理数多項式恒等式を得る：
+\[
+ P^2=\sum_{|I|=8}q_I(v)F_I(v),\qquad
+ q_I\in\mathbf Q[v_0,\ldots,v_{11}]_2.
+ \tag{QBGd11}
+\]
+非零な $q_I$ は三百九十五個、二次単項式の係数は計八千八百七十八個である。
+全係数を付属入力に収録し、元の全Pfaffianから右辺を組み立て、
+有理数上で全単項式の係数が左辺と一致することを検証した。
+最終検証には計算代数系、有限体、中間の必要二次式を用いない。
+
+候補で $\operatorname{rank}C=6$ なら全ての $F_I$ が零なので、
+(QBGd11) は $P^2=0$ を与える。
+これは必要条件 $P\ne0$ と矛盾する。
+係数共役で反対の中山符号も同じ結論となる。
+この固定閉値以外の第二形式全体についての除外は主張しない。
+\end{proof}
+
+再現コードは \texttt{code/} 内の\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_form\_II\_x\_one\_empty.py}}
+にある。元の全巡回核と (QBGd11) を直接再構成して検証する。

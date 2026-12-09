@@ -1,0 +1,28 @@
+DOUBLE_CASE boundary00 kernel 13 Pzero False
+UNBALANCED_DOUBLE_DISCOVERY_QQ_UNIT_PASS boundary00
+DOUBLE_UNIT boundary00
+DOUBLE_CASE boundary01 kernel 12 Pzero False
+UNBALANCED_DOUBLE_DISCOVERY_QQ_UNIT_PASS boundary01
+DOUBLE_UNIT boundary01
+DOUBLE_CASE boundary10 kernel 12 Pzero False
+UNBALANCED_DOUBLE_DISCOVERY_QQ_UNIT_PASS boundary10
+DOUBLE_UNIT boundary10
+DOUBLE_CASE boundary11 kernel 12 Pzero False
+TimeoutExpired:Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-bioz7piz/input.sing']' timed out after 20 seconds
+DOUBLE_CASE main00 kernel 12 Pzero False
+AssertionError:main00
+   ? Unit control
+UNBALANCED_DOUBLE_DISCOVERY_QQ_UNIT_PASS
+
+DOUBLE_CASE main10 kernel 12 Pzero False
+AssertionError:main10
+   ? Unit control
+UNBALANCED_DOUBLE_DISCOVERY_QQ_UNIT_PASS
+
+DOUBLE_CASE main01 kernel 12 Pzero False
+AssertionError:main01
+   ? Unit control
+UNBALANCED_DOUBLE_DISCOVERY_QQ_UNIT_PASS
+
+DOUBLE_CASE main11 kernel 12 Pzero False
+TimeoutExpired:Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-4qkj16rb/input.sing']' timed out after 20 seconds

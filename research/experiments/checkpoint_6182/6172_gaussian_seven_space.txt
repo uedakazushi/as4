@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6172_gaussian_seven_space.py", line 17, in <module>
+    line=old.gen(j)-sum(((re+im*old.gens()[-1])*old.gen(h)for (re,im),h in zip(co,free)),old.constant(0));lines.append(str(line));assert not reduce(line.compose(*images,ii))
+                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpq_mpoly.pyx", line 627, in flint.types.fmpq_mpoly.fmpq_mpoly.compose
+TypeError: all arguments must be fmpq_mpolys

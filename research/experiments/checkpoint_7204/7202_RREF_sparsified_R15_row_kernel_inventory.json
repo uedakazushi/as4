@@ -1,0 +1,143 @@
+{
+  "status": "FINITE_R15_KERNEL_BASIS_RREF_SPARSIFICATION_CANDIDATES_ONLY",
+  "source": "work/7195_actual_new_unit_one_pivot_factorized.bin.gz",
+  "finite_nullity": 148,
+  "support_histograms": {
+    "forward": {
+      "2": 3,
+      "3": 1,
+      "4": 1,
+      "10": 1,
+      "22": 1,
+      "27": 1,
+      "30": 1,
+      "31": 1,
+      "151": 138
+    },
+    "reverse": {
+      "38": 1,
+      "151": 147
+    }
+  },
+  "candidates": [
+    {
+      "rows": [
+        4328521729,
+        4580184064
+      ],
+      "anchor_source_keys": [
+        55
+      ],
+      "finite_coefficients": [
+        1,
+        1000000006
+      ],
+      "finite_discovery_order": "forward"
+    },
+    {
+      "rows": [
+        5100273664,
+        8875147264
+      ],
+      "anchor_source_keys": [
+        55
+      ],
+      "finite_coefficients": [
+        1,
+        285714287
+      ],
+      "finite_discovery_order": "forward"
+    },
+    {
+      "rows": [
+        8606711809,
+        8858374144
+      ],
+      "anchor_source_keys": [
+        55
+      ],
+      "finite_coefficients": [
+        1,
+        1000000006
+      ],
+      "finite_discovery_order": "forward"
+    },
+    {
+      "rows": [
+        8858370049,
+        12901679104,
+        17600776044544
+      ],
+      "anchor_source_keys": [
+        55,
+        232
+      ],
+      "finite_coefficients": [
+        1,
+        642857147,
+        857142863
+      ],
+      "finite_discovery_order": "forward"
+    },
+    {
+      "rows": [
+        73014444049,
+        73282879504,
+        17592187093009,
+        17592455528464
+      ],
+      "anchor_source_keys": [
+        55,
+        223,
+        353
+      ],
+      "finite_coefficients": [
+        1,
+        500000003,
+        1000000003,
+        2
+      ],
+      "finite_discovery_order": "forward"
+    },
+    {
+      "rows": [
+        8589934609,
+        8590000129,
+        8858370064,
+        8858374144,
+        8858435584,
+        73014509569,
+        73282945024,
+        17592187093009,
+        17592455528464,
+        17596749512704
+      ],
+      "anchor_source_keys": [
+        55,
+        211,
+        223,
+        232,
+        236,
+        243,
+        256,
+        257,
+        353
+      ],
+      "finite_coefficients": [
+        1,
+        142857144,
+        500000003,
+        214285715,
+        928571435,
+        500000004,
+        750000005,
+        14,
+        1000000000,
+        42857143
+      ],
+      "finite_discovery_order": "forward"
+    }
+  ],
+  "scope": "RREF ofthe actual finite kernel BASIS, notofthe originalsource rows. Sparse finite proposals only. Characteristic-zero relations notyetchecked.",
+  "seconds": 0.17996482300804928
+}

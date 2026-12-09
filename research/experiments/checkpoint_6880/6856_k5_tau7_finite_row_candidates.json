@@ -1,0 +1,19 @@
+{
+  "status": "FINITE_PROJECTIVE_ROW_GROUP_CANDIDATES_ONLY_NOT_CHAR0_IDENTITIES",
+  "input": "work/6853_actual_large_sparse_row_reduction_factorized.bin.gz",
+  "input_sha256": "c125d7a4e123657763e57c7deabbd370811020d3d009e1d5da4bcf32d7012013",
+  "input_uncompressed_sha256": "48efd97320e3a2e4ec41093ec76070c6aa79c9be7c77c259c83866b7f7a5a361",
+  "prime": 1000000007,
+  "kappa": 5,
+  "tau": 7,
+  "source_columns": 676,
+  "target_columns": 3,
+  "word_rows": 329,
+  "finite_source_rank_diagnostic_only": 173,
+  "finite_augmented_rank_diagnostic_only": 173,
+  "proportional_row_groups": [],
+  "total_candidate_rows": 0,
+  "all_zero_evaluated_rows": [],
+  "seconds": 28.6138459139911,
+  "scope": "Candidate discovery only. Each actual row identity must be checked in QQ[k,tau,SF^-1], and a unit coefficient on a deleted row must be proved. Finite ranks are not char0 upper bounds."
+}

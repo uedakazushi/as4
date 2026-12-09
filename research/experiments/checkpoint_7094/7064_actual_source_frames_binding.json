@@ -1,0 +1,39 @@
+{
+  "status": "PASS_BOTH_ACTUAL_SOURCE_FRAMES_ALL_SOURCE_TARGET_RAW_RECORDS_BOUND_TO_SAME_RESIDUAL_MATRIX",
+  "actual_input_sources": 617,
+  "targets": 3,
+  "all_rows": 294,
+  "frames": [
+    {
+      "frame": "work/7049_fixed_kappa3_actual_frame.bin",
+      "actual_sources": 146,
+      "actual_target_keys": [
+        6000,
+        6001,
+        6002
+      ],
+      "all_word_rows": 294,
+      "all_original_actual_column_records_identical_including_target_coefficients": true,
+      "unselected_row_records_retained": true,
+      "frame_sha256": "ec3862999896c2ac3e2a2e0d8b354eb8dc698653c62bbf17bfde6adeb8ff7eda",
+      "changed_actual_source_record_rejected": true
+    },
+    {
+      "frame": "work/7059_alternate_fixed_kappa3_actual_frame.bin",
+      "actual_sources": 146,
+      "actual_target_keys": [
+        6000,
+        6001,
+        6002
+      ],
+      "all_word_rows": 294,
+      "all_original_actual_column_records_identical_including_target_coefficients": true,
+      "unselected_row_records_retained": true,
+      "frame_sha256": "fa79cb41418d81edb51a880dd2eb39d5a69f514da1f6015833da892e571f40eb",
+      "changed_actual_source_record_rejected": true
+    }
+  ],
+  "two_actual_source_frames_are_disjoint": true,
+  "residual_raw_sha256": "69a62362908927ffe24a83d8e146b153cde63ff0e00d758bc9f0fbb177798855",
+  "seconds": 2.5081856900069397
+}

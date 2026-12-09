@@ -1,0 +1,23 @@
+RAW_S_FULL16_NORM_FACTORS_NUM [('x', 32), ('x^4 + (-120)*x^3 + 270*x^2 + (-120)*x + 1', 4)]
+RAW_S_FULL16_NORM_FACTORS_DEN [('2048*x^14 + (-5760)*x^13 + 988497*x^12 + (-34686040)*x^11 + 271466442*x^10 + (-278853880)*x^9 + (-986217617)*x^8 + (-4932520240)*x^7 + 58247436*x^6 + (-58704560)*x^5 + 10695135*x^4 + (-425080)*x^3 + 2186*x^2 + 40*x + 1', 4)]
+PASS_S_EXCEPTION_EXACTLY_QUARTIC_CRITICAL_YPLUS
+PASS_GLOBAL_RAW_Y_RECOVERY_PLUS_PUNIT_COMPLEMENT_GRAPHS 0.44061536899971543
+PASS_B14_PRIMITIVE_S_AND_Y_RECOVERY 0.5366488529998605
+PASS_ELLIPTIC_QUOTIENT_REMOVED_POINTS_AND_SINGLE_ETA_ZERO_ORBIT -1 {'u^2-6*u+1': '(9, both signs 6r)', 'u^2+6*u+1': '(1,-2r)', 'u^2-34*u+1': '(9, both signs 6r)', 'u^2+34*u+1': '(1,-2r)', 'u^4-120*u^3+270*u^2-120*u+1': '(17,-1*34r)'} 0.8423946880002404
+PASS_CLOSED_PARAMETER_SEPARATION_S_Y_AND_ELLIPTIC_QUOTIENT_POINT_IDENTITIES 0.8424475550000352
+Traceback (most recent call last):
+  File "/workspace/as4/work/5102_third_closed_coordinates_and_eta_zero_graphs.py", line 4, in <module>
+    assert u*u*(C[0][4]-2*C[0][7])==F((u*(1+alpha)-delta))*s
+           ~~~^^~~~~~~~~~~~~~~~~~~
+  File "/workspace/as4/code/exact_gaussian_multivariate_function.py", line 150, in __mul__
+    other=self.F(other)
+          ^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_iterated_quadratic_algebra.py", line 13, in __call__
+    return NativeQuadraticFraction(self,self.base(value),self.base.zero)
+                                        ^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_gaussian_multivariate_function.py", line 23, in __call__
+    return self.from_sympy(s.sympify(value))
+                           ^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/sympify.py", line 491, in sympify
+    raise SympifyError('cannot sympify object of type %r' % type(a))
+sympy.core.sympify.SympifyError: SympifyError: "cannot sympify object of type <class 'exact_gaussian_multivariate_function.NativeQuadraticFraction'>"

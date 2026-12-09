@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8085_compressed_source_IO_independent_controls.py", line 24, in <module>
+    raw=decoded(fd);assert hashlib.sha256(raw).hexdigest()==R['output_raw_sha256']and len(raw)==R['output_raw_bytes']
+        ^^^^^^^^^^^
+  File "/workspace/as4/work/8085_compressed_source_IO_independent_controls.py", line 18, in decoded
+    with cache.alias(fd)as path:return subprocess.check_output(['zstd','-q','-d','-c',path],pass_fds=[fd])
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['zstd', '-q', '-d', '-c', '/tmp/as4-research/as4_owned_compressed_input_uv4fdsyk/matrix.bin.zst']' returned non-zero exit status 1.

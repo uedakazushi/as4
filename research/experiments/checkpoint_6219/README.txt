@@ -1,0 +1,1 @@
+Proposed Formal778: global double-root generator descent exact192polynomialentries and selectedP scaleκ^-5, plus fixedκ2τ2 sixcandidateNONAS proof. Three untrusted integer witnesses requirefresh original228term/Q15/ALL495Pf generation andnativeALL1360rows. Fullτ2curve stillopen. No finite/CAS PASSstate used.

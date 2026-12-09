@@ -1,0 +1,166 @@
+\section{全幾何候補の二円錐曲線交叉模型と長さ十二の有限平坦被覆}
+\label{sec:quarter-balanced-formI-tzero-global-candidate-intersection}
+\begin{theorem}
+係数の開集合を
+\[
+ \mathcal U=\{(x,y):xy\ne1,\ x^3\ne y^3,\ \Delta(x,y)\ne0\}
+ \tag{QBGIPCI1}\label{QBGIPCI1}
+\]
+とする。標識三次根 $H$ の被覆を $\mathcal B\to\mathcal U$ とし、$x=H^{-1}+yH-H^2$ と書く。
+以下の二つの明示二次式で定める模型
+\[
+ \mathcal Y=V(\mathcal Q_h,\mathcal R_h)\subset\mathbb P^2_{\mathcal B},
+ \qquad [S:C:f]
+ \tag{QBGIPCI2}\label{QBGIPCI2}
+\]
+は $\mathcal B$ 上有限平坦次数四、従って $\mathcal U$ 上有限平坦次数十二である。
+元の核への明示写像のもとで、$P\ne0$ の幾何学的点は、元の全 $P$ 単元・階数六候補と一対一に対応する。
+従って各係数・中山符号で元の候補は相異なる幾何学的点として高々十二個である。
+一般係数では既知の十二候補で等号となる。
+
+$S=0$ の境界は、係数曲線 $K=0$ の上で正確に二点あり、既分類の零座標有理族と全座標で一致する。
+この境界の二点は共にKoszul AS正則である。
+これは\emph{構成した模型}の有限平坦性と元候補の幾何学的網羅性であり、
+元の候補スキームとの同一性、閉点の冪零構造、全 $S\ne0$ のAS十分性、全AS四次元分類は主張しない。
+\end{theorem}
+\begin{proof}
+係数を次のように置く。
+\[
+ \begin{gathered}
+ D_H=2H^3-H^2y+1,\quad a=(H-y)D_H,\quad
+ \alpha=-4H^3+3H^2y-1,\\
+ d=8H^4(H^3-1),\quad
+ N_0=16H^8-10H^7y+H^6y^2+6H^5-H^2,\\
+ \beta=8H^6-10H^5y+3H^4y^2+6H^3-4H^2y+1=-\alpha D_H,\\
+ q_2=4H^4,\quad q_1=12H^5-4H^4y,\\
+ q_0=10H^6-7H^5y+H^4y^2+5H^3-H^2y.
+ \end{gathered}
+ \tag{QBGIPCI3}\label{QBGIPCI3}
+\]
+前節の単元判定により、$H,H^3-1,D_H,a,d$ は全て単元である。
+模型の二次式は
+\[
+ \begin{gathered}
+ \mathcal Q_h=q_2C^2+q_1CS+q_0S^2+af^2,\\
+ \mathcal R_h=dCS+N_0S^2+\beta f^2
+ \end{gathered}
+ \tag{QBGIPCI4}\label{QBGIPCI4}
+\]
+である。元の十二自由座標への写像は
+\[
+ \begin{gathered}
+ v_4=S,\quad v_6=C,\quad v_5=f,\quad
+ v_1=2H(y-2H)S-2HC,\\
+ v_3=(y-2H)S+2C,\quad v_8=-HC,\quad v_9=f/H^2,\\
+ v_{11}=(Hy^2-4H^3-3)S-2H(H+y)C,\qquad
+ v_0+2v_7=2f/H
+ \end{gathered}
+ \tag{QBGIPCI5}\label{QBGIPCI5}
+\]
+とし、残る四座標は元の三一次式から定数ピボットで回復する。
+この全斉次表示から、元の $66\times12$ 大域核、十五必要二次式、十五境界Pfaffianと主Pfaffianを新規生成する。
+$S=1$ での全式は、既存の元核からのLaurent表示と全係数で一致する。
+
+まず $S=1$ の元候補には $\mathcal R=\mathcal R_h|_{S=1}=0$ が必要である。
+$\mathcal Q=\mathcal Q_h|_{S=1}$ について既証の元恒等式\eqref{QBGIRGC4}は
+\[
+ H^6\Phi_2+2f(H^2y+1)\mathcal R\equiv0
+ \pmod{\mathcal Q,\ HI-1}
+ \tag{QBGIPCI6}\label{QBGIPCI6}
+\]
+であり、この恒等式自体に共鳴曲線の仮定はない。
+従って $f\ne0$ の場合は単元 $H^2y+1$ を除いて $\mathcal R=0$ となる。
+$f=0$ の場合は前節の座標表示で全奇座標が零となり、全平面固定点層の定理により係数は共鳴曲線にある。
+そこで既証の十九源・千九十五項の元Pfaffian所属式\eqref{QBGIRGC6}を適用する。
+これは $\mathcal Q|_{f=0}$ と $HI-1$ の商で $P\mathcal R=0$ を与えるので、$P$ 単元から同じ結論を得る。
+両段階を新規生成した元の式に結び付け、既存の有理係数恒等式の全積を再確認する。
+従って全候補で $\mathcal Q=\mathcal R=0$ である。
+
+逆に、この二式は残る全Pfaffianを満たす。
+$\mathcal Q=af^2+b$ と書き、$f^2=-b/a$ を各元の $a^2\Phi_i$ に代入する。
+奇数冪の $f$ は残す。この置換の商も作り、差が $\mathcal Q$ の倍数であることを全係数確認する。
+分子の $H$ の冪を払うと、全てに共通して現れる十七項の二次式 $R_2(C,H,y)$ があり、
+\[
+                 2H^2R_2+\alpha\mathcal Q=-(H-y)\mathcal R
+ \tag{QBGIPCI7}\label{QBGIPCI7}
+\]
+が正確に成り立つ。
+全十五分子を $R_2$ で実際に割り、全余りが零であることを確認する。
+この除算の商と前の置換の商の $C,f$ 次数は高々二である。
+従って全式を斉次化すると、非負整数 $m_i$ と明示斉次二次式 $U_i,V_i$ により
+\[
+       2H^{m_i+2}a^2\Phi_i=\mathcal Q_hU_i+\mathcal R_hV_i
+       \qquad(0\le i<15)
+ \tag{QBGIPCI8}\label{QBGIPCI8}
+\]
+を得る。全十五式を、元の大域核から直接作った\emph{斉次}Pfaffianと比較して確認する。
+各元必要二次式も $\mathcal Q_h$ の係数単元環上の倍数である。
+従って $S=0$ も含め、$\mathcal Y$ の $P\ne0$ の全点は元の候補を与える。
+主対称六ブロックは可逆であり、十五境界Pfaffianの消滅とSchur補行列により、元の全交代行列の階数は正確に六である。
+
+境界を確認する。$S=0$ で $\mathcal Q_h=0$ と $a\ne0$ により $C,f$ は共に非零である。
+$\mathcal R_h=\beta f^2=0$ から $\alpha=0$ となる。
+$u=H^3$、$C=-1$ と規格化すると
+\[
+ \begin{gathered}
+ y=(4u+1)/(3H^2),\quad x=(u+4)/(3H),\\
+ f=3ru/(u+1),\quad r^2=2,\qquad
+ P=-96u(u-1)/(u+1)
+ \end{gathered}
+ \tag{QBGIPCI9}\label{QBGIPCI9}
+\]
+である。$u\ne0,1$ は既に単元条件から従い、$u+1\ne0$ は $D_H=2(u+1)/3$ から従う。
+この表示を元の全十二座標、全三十式と主Pfaffianに直接代入して確認する。
+従ってこれは零座標族の既分類と正確に一致し、二点とも $P$ 単元でAS正則である。
+係数曲線 $K$ の正規化と逆式により、$\mathcal U$ の各 $K=0$ 係数で $H$ は一意なので、境界は正確に二点である。
+
+全元候補の網羅性も従う。$S\ne0$ では前節の全候補の標準形と上の $\mathcal R$ 必要性を使う。
+$S=0$ では零座標の全幾何候補の正規形を使う。
+$S\ne0$ なら $H=(yS+2C-v_3)/(2S)$ を回復できる。
+また式\eqref{QBGIPCI5}には
+\[
+                         v_1=2H(v_3-3v_6)
+ \tag{QBGIPCI10}\label{QBGIPCI10}
+\]
+が成り立ち、$S=0$ では $v_3-3v_6=-C\ne0$ から $H=-v_1/(2C)$ を回復できる。
+従って異なる標識根の表示が同じ元候補を重複して表すことはない。
+$[S:C:f]$ も元の三自由座標なので、$P$ 単元幾何候補との一対一性を得る。
+
+模型の有限平坦性を証明する。
+$S=1$ では $d$ が単元なので $C=N/d$、$N=-(N_0+\beta f^2)$ と消去できる。
+元の二次式の代入分子には、共鳴曲線を仮定せず
+\[
+ \begin{gathered}
+ q_2N^2+q_1Nd+(q_0+af^2)d^2=4H^4D_H^2J,\\
+ J=\alpha^2f^4+2H^2bf^2+H^4T,\\
+ b=12H^6-16H^5y+3H^4y^2+24H^3-10H^2y-1,\\
+ T=8H^6-8H^5y+H^4y^2+40H^3-6H^2y+1
+ \end{gathered}
+ \tag{QBGIPCI11}\label{QBGIPCI11}
+\]
+が成り立つ。全係数でこの恒等式を確認する。
+$\alpha\ne0$ のファイバーでは $\beta\ne0$ なので $S=0$ の点はなく、
+アフィン代数は正確に四次式 $J$ の商であり、長さ四となる。
+
+$\alpha=0$ なら $\mathcal R_h=S(dC+N_0S)$ である。
+二直線の交点 $[0:0:1]$ は $\mathcal Q_h=a\ne0$ により交叉模型に含まれない。
+各直線上の $\mathcal Q_h$ は非零二次式で、両方とも $f^2$ の係数が単元 $a$ である。
+従って模型は、互いに交わらない長さ二の二部分からなり、全体の長さは四である。
+特に全ファイバーで二円錐曲線は共通成分を持たず、零次元の完全交叉となる。
+このとき $y=(4H^3+1)/(3H^2)$ と置けば
+\[
+                          b=-4(H^3-1)^2\ne0
+ \tag{QBGIPCI12}\label{QBGIPCI12}
+\]
+であり、アフィン四次式が恒等零になるファイバーもない。
+
+射影性と全ファイバーの零次元性により $\mathcal Y\to\mathcal B$ は有限である。
+二二次式のKoszul複体を各斉次次数で取ると、全ファイバーで正則列なので完全であり、
+次数商の次元は $1,3,4,4,\ldots$ と一定である。
+各次数の有限自由行列で同じ階数の単元小行列を局所的に選ぶことにより、次数商は局所自由となる。
+従って相対Projも平坦であり、有限平坦次数四である。
+最後に、標識三次式の判別式は $\Delta$ で単元なので、$\mathcal B\to\mathcal U$ は有限エタール次数三である。
+合成の有限平坦次数は十二となる。
+元の $P$ 単元幾何候補はこの模型の点の部分集合に一対一に対応するので、高々十二という上界を得る。
+模型と元の候補スキームの冪零構造の一致や、残る全閉値のKoszul性は、この議論から結論していない。
+\end{proof}

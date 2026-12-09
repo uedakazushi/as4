@@ -1,0 +1,105 @@
+\clearpage
+\section{対角二交差の体積八分の一における全候補の二チャート表示}
+\label{sec:cy-one-commutator-double-split-eighth-volume-atlas}
+残る$\gamma=1/8$の候補を、境界を落とさず低次元の曲面へ整理する。
+本節の結論は全Schur条件の解空間であり、AS正則性の判定とは区別する。
+
+\begin{theorem}\label{thm:cy-double-split-eighth-volume-atlas}
+$k\ne0$, $\gamma=1/8$の対角支持の全Schur候補は、次の表示で覆われる。
+\begin{enumerate}
+\item 分解枝は$s+t=\pm1/4$, $k=st$である。
+負符号の枝は実生成元変換で正符号の枝へ移る。
+正符号の枝では
+\[
+ x_5=kx_0+s-t,\quad x_6=kx_1,\quad x_7=kx_3,\quad x_8=kx_5
+ \tag{EA1}
+\]
+と置き、
+\[
+ (Q,R,B,C,D,E)=(kx_0+s,kx_0-t,x_1,x_3,x_2,x_4),
+ \quad L=1/4,\quad \kappa=k
+ \tag{EA2}
+\]
+を用いる。
+\item $s=t$, $k=1/64$の枝では、全Schur条件がさらに
+\[
+ s^4=1/4096,\qquad
+ x_0=4096x_8,\quad x_1=64x_6,\quad x_3=64x_7,\quad x_5=64x_8
+ \tag{EA3}
+\]
+を強制する。従って$s=\pm1/8,\pm i/8$であり、
+\[
+ (Q,R,B,C,D,E)=(x_5+s,x_5-s,x_6,x_7,x_2,x_4),
+ \quad L=2s,\quad\kappa=64
+ \tag{EA4}
+\]
+を用いる。$s=\pm1/8$は分解枝との交点である。
+\end{enumerate}
+いずれも残る条件は、ちょうど
+\[
+\begin{gathered}
+ Q-R=L,\qquad QR=\kappa BC,\qquad DQ=\kappa B^2,\qquad ER=\kappa C^2,\\
+ DC=RB,\qquad EB=QC,\qquad DE=QR
+\end{gathered}
+\tag{EA5}
+\]
+である。$L\kappa\ne0$の各固定値について、この曲面は滑らかかつ幾何学的既約であり、
+次の二つのチャートで全て覆われる。
+\[
+\begin{array}{c|cccccc|c}
+ &Q&R&B&C&D&E&\text{逆座標}\\\hline
+ Q\ne0&L+\kappa w^2z&\kappa w^2z&wQ&wz&\kappa w^2Q&z&(w,z)=(B/Q,E)\\
+ R\ne0&\kappa w^2z&\kappa w^2z-L&wz&wR&z&\kappa w^2R&(w,z)=(C/R,D)
+\end{array}
+\tag{EA6}
+\]
+各行のパラメータ領域は、表示した$Q$または$R$が非零となるアフィン平面の開集合である。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:cy-double-split-diagonal-volume-reduction}の三曲線への必要帰着を用いる。
+$s+t=1/4$, $k=st$を全Schur式へ代入した次数逆辞書式Gr\"obner基底は33本である。
+(EA1)、(EA2)、(EA5)を生成元とするイデアルとの両包含を計算すると、
+正方向の包含は多項式環上で成立し、逆方向は元の各式に$k$を掛ければ成立する。
+従って$k\ne0$の全域で両イデアルは等しい。分数体での一般点だけを比較してはいない。
+$s=t$, $k=1/64$では基底は11本であり、(EA3)--(EA5)のイデアルと
+多項式環上で両包含が成立する。これが必要性と十分性の双方を示す。
+
+(EA6)の代入が(EA5)を満たすことは直接の恒等式である。
+逆に$Q\ne0$なら$w=B/Q$, $z=E$と置く。
+$EB=QC$から$C=wz$、$DQ=\kappa B^2$から$D=\kappa w^2Q$、
+$QR=\kappa BC$から$R=\kappa w^2z$を得る。
+$Q=R+L$により第一行が従う。第二行も$R\ne0$で同様である。
+$Q-R=L\ne0$なので二開集合は全体を覆う。
+各開集合はアフィン平面の非空開部分に同型で、重なりも非空である。
+従って曲面は滑らかかつ幾何学的既約である。
+
+$S$を二ブロック交換とし、次の実生成元変換を考える。
+\[
+ T_\lambda=\operatorname{diag}(\lambda,1,1,\lambda),\qquad
+ H_k=\operatorname{diag}\left(
+ \begin{pmatrix}0&1\\1&0\end{pmatrix},
+ \begin{pmatrix}0&1/k\\k&0\end{pmatrix}\right),\qquad
+ G=\operatorname{diag}(1,-1,1,-1)S.
+\]
+全トップの規格化係数は順に$\lambda^2,1,1$であり、
+外側の$(s,t)$への作用は恒等、$(-s,-t)$、$(t,s)$である。
+特に$H_k$が負の和の枝を正の和の枝へ移す。
+混合係数への作用は
+\[
+\begin{aligned}
+T_\lambda: &(x_0,\lambda x_1,\lambda^2x_2,x_3/\lambda,x_4/\lambda^2,
+ x_5,\lambda x_6,x_7/\lambda,x_8),\\
+H_k: &(x_8/k^2,x_7,k^2x_4,x_6/k^2,x_2/k^2,
+ x_5-s+t,k^2x_3,x_1,k^2x_0),\\
+G: &(-x_0,x_3,-x_4,x_1,-x_2,-x_5,x_7,x_6,-x_8)
+\end{aligned}
+\tag{EA7}
+\]
+である。これらは関係係数だけの形式的変換ではなく、
+$Z=T\otimes T$に対する$ZFZ^{\mathsf T}=\eta F'$を全成分で確認した生成元変換である。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_eighth\_volume\_atlas.py}は、
+二つのイデアル比較、全チャートの順逆式、三つの全トップ変換を厳密に検証する。
+両チャートの正則域と全同型は定理\ref{thm:cy-double-split-eighth-decomposable-complete}、\ref{thm:cy-double-split-eighth-nonisotropic-complete}に従う。

@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "scope": "All nonzero parameters u with(1+4u^4)(1+8u^4)nonzero.",
+  "quantum_plane_relation_planes": [
+    {
+      "X": [
+        "1",
+        "u*(1 + I)",
+        "0",
+        "0"
+      ],
+      "Y": [
+        "0",
+        "0",
+        "(1 - I)/(2*u)",
+        "1"
+      ]
+    },
+    {
+      "X": [
+        "1",
+        "u*(1 - I)",
+        "0",
+        "0"
+      ],
+      "Y": [
+        "0",
+        "0",
+        "(1 + I)/(2*u)",
+        "1"
+      ]
+    }
+  ],
+  "quantum_parameter": "i,for X*Y=i*Y*X;opposite order inverts it.",
+  "partition_certificates": [
+    {
+      "partition": [
+        0
+      ],
+      "observability_rows": [
+        0,
+        1,
+        4
+      ],
+      "unit_minor": "u**5/(8*u**4 + 2)"
+    },
+    {
+      "partition": [
+        1
+      ],
+      "observability_rows": [
+        0,
+        1,
+        3
+      ],
+      "unit_minor": "-1/(16*u*(4*u**4 + 1))"
+    },
+    {
+      "partition": [
+        2
+      ],
+      "observability_rows": [
+        0,
+        1,
+        2
+      ],
+      "unit_minor": "2*I*u**6/(4*u**4 + 1)"
+    },
+    {
+      "partition": [
+        3
+      ],
+      "observability_rows": [
+        0,
+        1,
+        2
+      ],
+      "unit_minor": "-I*u**2*(8*u**4 + 1)/(8*u**4 + 2)"
+    },
+    {
+      "partition": [
+        0,
+        1
+      ],
+      "kernel_basis": "Matrix([[1/u, -1/(2*u**2)], [1, 0], [1, 0], [0, 1]])",
+      "unit_minor": "-2*u**5/(4*u**4 + 1)",
+      "action": "i/2 times identity",
+      "rank_one_condition": "beta^2-2*u*beta+2*u^2=0"
+    },
+    {
+      "partition": [
+        0,
+        2
+      ],
+      "eigenvectors": "Matrix([[-1, 8*u**4 + 1], [-2*u**2, -2*u**2], [-2*u**2, -2*u**2], [1, 1]])",
+      "nonzero_rank_one_determinants": [
+        "-(2*u**2 - 2*u + 1)*(2*u**2 + 2*u + 1)",
+        "(2*u**2 - 2*u + 1)*(2*u**2 + 2*u + 1)"
+      ]
+    },
+    {
+      "partition": [
+        0,
+        3
+      ],
+      "observability_rows": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "unit_minor": "4*I*u**12/(4*u**4 + 1)**3"
+    }
+  ],
+  "ore_obstruction_blocks": [
+    {
+      "missing_axis": 0,
+      "row": 0,
+      "column": 3,
+      "nonzero_block_entry": "I*u**2/(4*u**4 + 1)"
+    },
+    {
+      "missing_axis": 1,
+      "row": 0,
+      "column": 1,
+      "nonzero_block_entry": "8*I*u**7/(4*u**4 + 1)"
+    },
+    {
+      "missing_axis": 2,
+      "row": 1,
+      "column": 4,
+      "nonzero_block_entry": "-I/(4*u**2)"
+    },
+    {
+      "missing_axis": 3,
+      "row": 2,
+      "column": 0,
+      "nonzero_block_entry": "I*u**2/(4*u**4 + 1)"
+    }
+  ],
+  "limitations": [
+    "These are quadratic relation planes;injectivity of a quantum-plane subalgebra is not asserted.",
+    "No degree-one graded Ore presentation over a three-generator quadratic AS3 base,or graded double-Ore presentation over a two-generator AS2 base,is possible.",
+    "AS regularity of these candidates remains unproved;the obstruction concerns these specific constructions."
+  ]
+}

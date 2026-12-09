@@ -1,0 +1,68 @@
+{
+  "status": "PASS_LOOKAHEAD_CANDIDATE_PRODUCER_INDEPENDENT_SYMPY_AND_LITERAL_REPLAY_CONTROLS",
+  "producer_cpp": "work/7826_wider_lookahead_candidate_S21_batch_Gaussian.cpp",
+  "producer_source_sha256": "62f4bf14c67b876091358340a6910935b54ffa1513141b34cca6a0701d131d07",
+  "independent_Sympy_checks": 13,
+  "completed_small_pivots": 2,
+  "all_small_source_and_target_outputs_zero": true,
+  "all_source_sample_exact_integer_mass_prediction_equals_observed": true,
+  "full_literal_replay": {
+    "status": "PASS_INDEPENDENT_LITERAL_S21_TRACE_REPLAY_ALL_ACTUAL_INPUT_OUTPUT_BYTES_AND_CHANGED_CELL_ZZ_IDENTITIES",
+    "input_raw_sha256": "82dc7afae423d02060a0af8c2060c538109eb0227a8fd909fbbfcf8ba7be719d",
+    "literal_trace_raw_sha256": "c90b86c2465b7ed5bba6fa6b2f93e945a7da2ef8f98ef4278c25280688f2810f",
+    "output_raw_sha256": "0f7a793226461e704d7092b716c87018bc2b84555e5f19baacf02ede0cf70101",
+    "input_raw_bytes": 2336,
+    "output_raw_bytes": 40,
+    "completed_steps": 2,
+    "actual_source_unit_pivots_verified": 2,
+    "actual_pivot_row_multiplier_integer_identities": 6,
+    "all_changed_cell_ZZ_identities": 6,
+    "actual_output_cells_exactly_compared": 0,
+    "output_sources": 1,
+    "output_rows": 0,
+    "targets": 2,
+    "all_targets_zero": true,
+    "all_three_full_SHA_and_strict_EOF_CRC": true,
+    "target_rows": [
+      0,
+      0
+    ],
+    "seconds": 0.0019558,
+    "scope": "Literal operator replay with exact source-unit admission, all multiplier roles and every changed-cell integer identity; every actual output coefficient is compared. No greedy pivot selection is rerun. This verifies coefficient-module equivalence, not full AS classification."
+  },
+  "modified_literal_lambda_with_correct_new_SHA_rejected": true,
+  "zero_time_budget_preserves_RAW": true,
+  "wrong_actual_input_RAW_SHA_rejected": true,
+  "scope": "Selection and candidate generation only. Actual original PL batches still require the unchanged separate full integer trace replay and entire output comparison.",
+  "twenty_source_frontier_control": {
+    "candidates_considered": 20,
+    "independent_Sympy_checks": 126,
+    "actual_source_pivot_not_target": true,
+    "full_literal_replay": {
+      "status": "PASS_INDEPENDENT_LITERAL_S21_TRACE_REPLAY_ALL_ACTUAL_INPUT_OUTPUT_BYTES_AND_CHANGED_CELL_ZZ_IDENTITIES",
+      "input_raw_sha256": "4651d67b308e979663b8012a5bc36b6d5658c151630894c23a7165b4b2778ee4",
+      "literal_trace_raw_sha256": "7679dcfa4f9ec05a4a3025dba5fd3ae5cf3d400d5d834fe3924e0055a2482637",
+      "output_raw_sha256": "d4a4912ac9f92d766537578c32d56a59c95ddc6ca64ed75c2ceee8b0d0af2799",
+      "input_raw_bytes": 13488,
+      "output_raw_bytes": 8946,
+      "completed_steps": 1,
+      "actual_source_unit_pivots_verified": 1,
+      "actual_pivot_row_multiplier_integer_identities": 21,
+      "all_changed_cell_ZZ_identities": 63,
+      "actual_output_cells_exactly_compared": 42,
+      "output_sources": 19,
+      "output_rows": 2,
+      "targets": 2,
+      "all_targets_zero": false,
+      "all_three_full_SHA_and_strict_EOF_CRC": true,
+      "target_rows": [
+        2,
+        2
+      ],
+      "seconds": 0.00204447,
+      "scope": "Literal operator replay with exact source-unit admission, all multiplier roles and every changed-cell integer identity; every actual output coefficient is compared. No greedy pivot selection is rerun. This verifies coefficient-module equivalence, not full AS classification."
+    },
+    "input_raw_sha256": "4651d67b308e979663b8012a5bc36b6d5658c151630894c23a7165b4b2778ee4",
+    "output_raw_sha256": "d4a4912ac9f92d766537578c32d56a59c95ddc6ca64ed75c2ceee8b0d0af2799"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS_FIRST_FORM_POLYNOMIAL_PROJECTION_QUOTIENT_AND_DESCENDED_WREATH_MONODROMY",
+  "input_sha256": "497e949fd5966d2bd9267af59e3e1296bce8abf929fc5782243f0127782b985a",
+  "computation_status": "passed",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "distinct_exact_parameter_actions": 12,
+  "all36_invariant_action_identities": true,
+  "group_relations_exact": true,
+  "sextic_coordinate_equations_exact": true,
+  "quotient_jacobian_exact": "-6*x^3*t + 6*y^3*t",
+  "branch_pullback_square_identity_exact": true,
+  "cubic_intermediate_field_D12_stable": true,
+  "projection_invariant_ring": "K[xy,x^3+y^3,t^2]",
+  "projection_quotient": "A3_(u,v,w)",
+  "explicit_group_action_all_closed_orbits_separated": true,
+  "descended_family_field_degree": 12,
+  "descended_cubic_intermediate_degree": 3,
+  "descended_cubic_generator": "h^3+h^(-3)-2",
+  "descended_cubic_characteristic_polynomial_exact": true,
+  "descended_cubic_at_u0v1_discriminant": -31,
+  "descended_fourpoint_degree": 4,
+  "descended_generic_monodromy": "S4 wr S3",
+  "descended_generic_monodromy_order": 82944,
+  "argument": "Polynomial invariants follow from mu3 weights on x,y, independent sign on t, and reflection swapping x3,y3. Artin fixed-field theorem and sextic bound give M/U degree12. D12 acts faithfully on M and stably on F,L; invariant fields E,B have degrees12,3 over U. F=E*M since Gal(F/E) acts faithfully on M. Base change therefore recovers full degree12 cover and its wreath group; B gives three blocks of four, bounding the descended group by the same wreath group.",
+  "limitations": [
+    "All-closed orbit statement concerns only the explicit D12 parameter action.",
+    "AS-isomorphism interpretation and descended family field concern geometric generic parameters only.",
+    "No complete candidate coverage, all-closed AS regularity, additional special normalizers, independent audit or novelty established."
+  ],
+  "seconds": 0.007976408989634365
+}

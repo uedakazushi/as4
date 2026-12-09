@@ -1,0 +1,170 @@
+\clearpage
+\section{二重分裂追加型の隣接二交差成分}
+\label{sec:cy-one-commutator-double-split-cross-adjacent}
+交差係数の$2\times2$行列にちょうど二つの非零成分があり、同じ行または列にある場合を扱う。
+全標識付きモノミアル群とブロック交換により、実交換子を
+$b=s[a,b]+[a,c]+[a,d]+t[c,d]$へ規格化できる。
+
+\begin{theorem}\label{thm:cy-double-split-cross-adjacent-complete}
+本節の全AS正則代数は次の一つの二変数族$A(p,z)$である。
+\[
+\begin{gathered}
+ \gamma=1/8,\quad x_9=1/4,\quad x_{10}=x_{11}=1,
+ \quad x_{12}=x_{13}=x_{14}=0,\\
+ x_0=x_2=4+16p^2z,\quad x_1=p+4-16p^2z,\quad
+ x_3=x_6=4pz,\\
+ x_4=x_8=z,\quad x_7=-z,\quad x_5=1/4-4pz,
+ \qquad pz\ne0.
+\end{gathered}
+\tag{DA1}
+\]
+全混合行列は(DE1)、六関係は
+\[
+ [\,U_0+KB_0^{\mathsf T}A_0^{-1},\ Kb^{\mathsf T},\ ab+cd+KD_{*,1}\,]
+\tag{DA2}
+\]
+で与えられる。全許容値でKoszul、四次元AS正則、CYである。
+$A(p,z)\simeq A(p',z')$の必要十分条件は$(p,z)=(p',z')$であり、
+全次数付き自己同型群はスカラー$\mathbb G_m$である。
+\end{theorem}
+
+\paragraph{全候補の四チャート}
+$b$の$ac$係数が1なので、全Schur条件は前節の(DC2)である。
+$\mathbb Q[x_0,\ldots,x_8,s,t,\gamma]$、次数逆辞書式で全十五式を計算すると、
+七十本のGr\"obner基底を得る。特に
+\[
+ st=0,\quad s^2+t^2=4\gamma^2,\quad
+ x_4=x_8,\quad x_7=-x_8,\quad tx_8=0,\quad
+ (\gamma-1/8)x_8=0
+\tag{DA3}
+\]
+を含意する。$s=t=\gamma=0$を全式に代入した基底は$\{1\}$である。
+従って外側二係数のちょうど一方が非零であり、以下の四場合が全てとなる。
+$\epsilon=\pm1$とする。
+
+$t=0$, $s\ne0$なら$\gamma=\epsilon s/2$で、全式は
+\[
+\begin{gathered}
+ x_0=x_2,\quad x_3=x_6,\quad x_4=x_8,\quad x_7=-x_8,\quad
+ x_5=\epsilon/4-x_6,\\
+ (s-\epsilon/4)x_6=(s-\epsilon/4)x_8=0,\\
+ sx_2-(x_1+x_2-8\epsilon)x_6=1,\quad
+ (x_1+x_2-8\epsilon)x_8=\epsilon x_6/4,\quad
+ x_6^2=(x_2-4\epsilon)x_8
+\end{gathered}
+\tag{DA4}
+\]
+に同値である。$s\ne\epsilon/4$では
+\[
+ x_0=x_2=1/s,\quad x_1=u,\quad x_5=\epsilon/4,
+ \quad x_3=x_4=x_6=x_7=x_8=0
+\tag{DA5}
+\]
+で、$u$が自由である。
+$s=\epsilon/4$では$p=x_1+x_2-8\epsilon$, $z=x_8$を座標に取ると、全曲面は
+\[
+\begin{gathered}
+ x_0=x_2=4\epsilon+16p^2z,\quad x_1=p+4\epsilon-16p^2z,\\
+ x_3=x_6=4\epsilon pz,\quad x_4=x_8=z,\quad x_7=-z,
+ \quad x_5=\epsilon/4-4\epsilon pz
+\end{gathered}
+\tag{DA6}
+\]
+となる。この座標化は多項式同型であり、$p=0$や$z=0$も含む。
+
+$s=0$, $t\ne0$なら$\gamma=\epsilon t/2$である。
+全式から$x_4=x_7=x_8=0$、$x_6=h$、
+$x_5=h+\epsilon/4-t$、$x_3=h+\epsilon/2-t$を得る。
+残る$x_0,x_1,x_2$の三元一次方程式の係数行列式は
+$2\epsilon t^4(4t-\epsilon)$である。
+$t\ne\epsilon/4$なら一意解は
+\[
+ x_0=\frac{2h-3t+\epsilon}{t^2},\quad
+ x_1=\frac{4h-2t+\epsilon}{2t^2},\quad
+ x_2=\frac{2h+t}{t^2}.
+\tag{DA7}
+\]
+$t=\epsilon/4$では$L=4\epsilon h$, $q=32h+4\epsilon$と置き、全例外曲面を
+\[
+ x_0=q+(L+1)^2v,\quad x_1=q+L(L+1)v,\quad x_2=q+L^2v,
+ \quad x_3=h+\epsilon/4,\quad x_5=x_6=h
+\tag{DA8}
+\]
+と書ける。逆座標は$v=x_0-2x_1+x_2$である。
+この式を加えた一次系の最大小行列式の最大公約数は定数となるので、
+$h=0,-\epsilon/4$でも座標化に例外はない。
+全四チャートは全Schur式へ代入して十分性も確認した。
+
+\paragraph{全同型と全自己同型}
+(DA6)の二符号は
+$G=\operatorname{diag}(I,-W)$、
+$W=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$により
+\[
+ (\epsilon,p,z)\longmapsto(-\epsilon,-p,-z)
+\tag{DA9}
+\]
+と対応する。この変換は全トップを規格化係数$-1$を伴って移す。
+従って$\epsilon=1$に固定してよい。
+
+正規支持を保つ群は、行支持を列支持へ移すブロック交換と、第一行を第二行へ移す第一ブロック軸交換を含まない。
+二つの交差係数を1に保つ変換は、スカラーと(DA9)のスカラー倍だけである。
+後者は$s$を反転するので、$s=1/4$の代表間ではスカラーだけが残り、全同型条件と全自己同型群を得る。
+
+\paragraph{十一イデアルによる全正則性}
+$pz\ne0$の係数環$\mathbb Q[p,z,p^{-1},z^{-1}]$で二次双対$E$を計算する。
+その次元は$(1,4,6,4,1,0)$であり、積対の行列式は
+\[
+ -\frac1{16p^2z^2},\qquad-\frac1{4096p^4z^4},\qquad
+ -\frac1{16p^2z^2}
+\]
+となる。いずれもこの環の単元である。
+以下$a,b,c,d$は双対生成元を表し、$\langle\ \rangle E$は右イデアルを表す。
+\[
+\begin{array}{c|c|c|c|c}
+ i&I_i&J&x&(J:x)\\\hline
+ 0&0&-&-&-\\
+ 1&aE&I_0&a&I_1\\
+ 2&bE&I_0&b&I_2\\
+ 3&cE&I_0&c&I_3\\
+ 4&dE&I_0&d&I_4\\
+ 5&\langle a,b\rangle E&I_1&b&I_7\\
+ 6&\langle b,c\rangle E&I_3&b&I_5\\
+ 7&\langle b,d\rangle E&I_2&d&I_8\\
+ 8&\langle c,d\rangle E&I_4&c&I_6\\
+ 9&\langle b,c,d\rangle E&I_6&d&I_9\\
+ 10&E_+&I_9&a&I_{10}
+\end{array}
+\tag{DA10}
+\]
+各行で$I_i=J+xE$、一次元数の差1、$x(J:x)_1\subset J_2$を確認する。
+イデアルの次数$0$から$5$の次元は、一次元生成の四行で$(0,1,3,3,1,0)$、
+二次元生成の四行で$(0,2,5,4,1,0)$、第9行で$(0,3,6,4,1,0)$である。
+これらにより全次数のcolon次元等式も成り立つ。
+全行簡約は$p,z$の単元だけを用いる。
+補題\ref{lem:finite-right-koszul-filtration}から$E$はKoszulとなる。
+双対性、Frobenius性、全トップの巡回性により、(DA1)は所要Hilbert級数を持つAS正則CY代数である。
+
+\paragraph{七次で初めて失敗する境界を含む全排除}
+(DA5)は$\mathbb Q(s,u)$上で$\dim A_3=21$、
+(DA7)は$\mathbb Q(t,h)$上で$\dim A_3=21$となる。
+分母は許された$s,t$の冪だけであり、全特殊値で三次元数21以上となる。
+(DA8)は$\mathbb Q(h,v)$上で$(\dim A_0,\ldots,\dim A_4)=(1,4,10,20,37)$となり、
+元の関係行列は多項式なので、全例外曲面で$\dim A_4\ge37$である。
+いずれも両符号を個別に厳密検証した。
+
+(DA6)では(DA9)により正符号だけを調べればよい。
+$z=0$では$\mathbb Q(p)$上で$\dim A_3=21$となる。
+$p=0$では六次まで所要の次元と一致するが、$\mathbb Q(z)$上の厳密な増分行簡約は
+\[
+ (\dim A_0,\ldots,\dim A_7)=(1,4,10,20,35,56,84,121)
+\tag{DA11}
+\]
+を与える。七次の縮約行列は$336\times336$で階数215、
+全七次関係行列の階数は16263である。
+全行列は$z$の多項式なので、全特殊値で$\dim A_7\ge121$となる。
+所要の七次元数120に反するため、$p=0$も全排除される。
+これで正則性の必要十分条件が$pz\ne0$であることが証明された。
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_cross\_adjacent.py}は、
+全Gr\"obner帰着、例外曲面の多項式座標、十一イデアルの全係数環検証、
+全成長障害と実同型を厳密検証する。

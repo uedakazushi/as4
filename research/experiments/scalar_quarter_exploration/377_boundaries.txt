@@ -1,0 +1,103 @@
+MODEL R0_generic_0
+UNIT_KERNEL_REDUCTION 54 RESIDUAL 0 1
+KERNEL 1
+FREE_MINOR -I/2
+NORMALIZED_DENOM 1
+PRIMITIVE_KMINOR 1
+RECT_UNIT_PIVOTS 54 REMAINDER 202 1
+ORDERED_REMAINDER 0
+REMAINDER_ENTRY_SIZES []
+LEIBNIZ_DONE 1
+DETERMINANT_DONE
+M_MINOR -1/16384
+H_NONZERO []
+MODEL R0_generic_i
+UNIT_KERNEL_REDUCTION 55 RESIDUAL 0 0
+Traceback (most recent call last):
+  File "/workspace/as4/work/cy0_377_R0_square_boundaries.py", line 19, in <module>
+    Z=s.Matrix.hstack(*map(tensor_quad,U),*K);M=s.Matrix.hstack(*[cyclic(s.kronecker_product(Z[:,j],Z[:,k])-s.kronecker_product(Z[:,k],Z[:,j]),s.I)for j,k in ij]);phase0=[s.Integer(1)]*5+[s.I]*6;colsphase=s.diag(*[phase0[j]*phase0[l]for j,l in ij]);Mp=M*colsphase;Rc=((Mp+Mp.applyfunc(lambda e:s.expand(e).xreplace({s.I:-s.I})))/2).applyfunc(s.expand);N=real_unit_kernel(Rc,pars)*colsphase;N=s.Matrix.vstack(*[(N.row(j)/s.gcd_list(list(N.row(j)))).applyfunc(s.cancel)for j in range(N.rows)]);n=N.rows;print('KERNEL',n,flush=True)
+                                                                                                                                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/real_unit_kernel.py", line 21, in real_unit_kernel
+    assert(R*ans.T).applyfunc(s.expand)==s.zeros(R.rows,rows);return ans
+           ~^~~~~~
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/decorators.py", line 118, in binary_op_wrapper
+    return func(self, other)
+           ^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/matrices/matrixbase.py", line 2819, in __mul__
+    return self.multiply(other)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/matrices/matrixbase.py", line 2846, in multiply
+    raise ShapeError(f"Matrix size mismatch: {self.shape} * {other.shape}.")
+sympy.matrices.exceptions.ShapeError: Matrix size mismatch: (256, 55) * (0, 0).
+MODEL R0_generic_i
+Traceback (most recent call last):
+  File "/workspace/as4/work/cy0_377_R0_square_boundaries.py", line 20, in <module>
+    Z=s.Matrix.hstack(*map(tensor_quad,U),*K);M=s.Matrix.hstack(*[cyclic(s.kronecker_product(Z[:,j],Z[:,k])-s.kronecker_product(Z[:,k],Z[:,j]),s.I)for j,k in ij]);phase0=[s.Integer(1)]*5+[s.I]*6;colsphase=s.diag(*[phase0[j]*phase0[l]for j,l in ij]);Mp=M*colsphase;Rc=((Mp+Mp.applyfunc(lambda e:s.expand(e).xreplace({s.I:-s.I})))/2).applyfunc(s.expand);Rformal=Rc;M=M.subs(k,kv);Rc=Rc.subs(k,kv);U=[f.subs(k,kv)for f in U];N=real_unit_kernel(Rc,pars)*colsphase;N=s.Matrix.vstack(*[(N.row(j)/s.gcd_list(list(N.row(j)))).applyfunc(s.cancel)for j in range(N.rows)]);n=N.rows;print('KERNEL',n,flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/real_unit_kernel.py", line 5, in real_unit_kernel
+    dom=s.QQ.poly_ring(*pars);mat=DomainMatrix.from_Matrix(R).convert_to(dom).to_list();columns=list(range(R.cols));steps=[]
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/domainmatrix.py", line 548, in convert_to
+    rep_K = rep.convert_to(K)
+            ^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/sdm.py", line 927, in convert_to
+    Ak = unop_dict(A, lambda e: K.convert_from(e, Kold))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/sdm.py", line 1452, in unop_dict
+    Bij = f(Aij)
+          ^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/sdm.py", line 927, in <lambda>
+    Ak = unop_dict(A, lambda e: K.convert_from(e, Kold))
+                                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 401, in convert_from
+    raise CoercionFailed("Cannot convert %s of type %s from %s to %s" % (element, type(element), base, self))
+sympy.polys.polyerrors.CoercionFailed: Cannot convert (0 + -1/2*I) of type <class 'sympy.polys.rings.PolyElement'> from QQ_I[p,q,r] to QQ[p,q,r]
+MODEL R0_generic_i
+UNIT_KERNEL_REDUCTION 52 RESIDUAL 0 3
+KERNEL 3
+FREE_MINOR -1
+NORMALIZED_DENOM 2
+PRIMITIVE_KMINOR 4
+RECT_UNIT_PIVOTS 52 REMAINDER 204 3
+ORDERED_REMAINDER 0
+REMAINDER_ENTRY_SIZES []
+LEIBNIZ_DONE 1
+DETERMINANT_DONE
+M_MINOR I/65536
+H_NONZERO []
+MODEL R0_generic_mi
+Traceback (most recent call last):
+  File "/workspace/as4/work/cy0_377_R0_square_boundaries.py", line 20, in <module>
+    Z=s.Matrix.hstack(*map(tensor_quad,U),*K);M=s.Matrix.hstack(*[cyclic(s.kronecker_product(Z[:,j],Z[:,k])-s.kronecker_product(Z[:,k],Z[:,j]),s.I)for j,k in ij]);phase0=[s.Integer(1)]*5+[s.I]*6;colsphase=s.diag(*[phase0[j]*phase0[l]for j,l in ij]);Mp=M*colsphase;Rc=((Mp+Mp.applyfunc(lambda e:s.expand(e).xreplace({s.I:-s.I})))/2).applyfunc(s.expand);Rformal=Rc;M=M.subs(k,kv);Rc=Rc.subs(k,kv);U=[f.subs(k,kv)for f in U];N=real_unit_kernel(Rc,pars)*colsphase;N=s.Matrix.vstack(*[(N.row(j)/s.gcd_list(list(N.row(j)))).applyfunc(s.cancel)for j in range(N.rows)]);n=N.rows;print('KERNEL',n,flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/gaussian_unit_kernel.py", line 5, in gaussian_unit_kernel
+    dom=s.QQ_I.poly_ring(*pars);mat=DomainMatrix.from_Matrix(R).convert_to(dom).to_list();columns=list(range(R.cols));steps=[]
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/domainmatrix.py", line 548, in convert_to
+    rep_K = rep.convert_to(K)
+            ^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/sdm.py", line 927, in convert_to
+    Ak = unop_dict(A, lambda e: K.convert_from(e, Kold))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/sdm.py", line 1452, in unop_dict
+    Bij = f(Aij)
+          ^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/sdm.py", line 927, in <lambda>
+    Ak = unop_dict(A, lambda e: K.convert_from(e, Kold))
+                                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 401, in convert_from
+    raise CoercionFailed("Cannot convert %s of type %s from %s to %s" % (element, type(element), base, self))
+sympy.polys.polyerrors.CoercionFailed: Cannot convert -1/2*k of type <class 'sympy.polys.rings.PolyElement'> from QQ[p,q,r,k] to QQ_I[p,q,r]
+MODEL R0_generic_mi
+UNIT_KERNEL_REDUCTION 52 RESIDUAL 0 3
+KERNEL 3
+FREE_MINOR 1
+NORMALIZED_DENOM 2
+PRIMITIVE_KMINOR 4
+RECT_UNIT_PIVOTS 52 REMAINDER 204 3
+ORDERED_REMAINDER 0
+REMAINDER_ENTRY_SIZES []
+LEIBNIZ_DONE 1
+DETERMINANT_DONE
+M_MINOR -I/65536
+H_NONZERO []

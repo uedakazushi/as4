@@ -1,0 +1,11 @@
+{
+  "status": "PREPARED_UNCOMPILED_UNVALIDATED_COUNT_ONLY_FORECAST_AND_MEASURED_COMPRESSED_TIME_BOUND",
+  "base_source_sha256": "a1ac51ed09ac74aefea422c28473787a407afc889dbab2ae8106257f1d21b5c1",
+  "count_forecast_source_sha256": "9ad204cea81663479a2f35643782cfebfa77e49ca01b248923e60a4dad61da4d",
+  "count_only_output_matrix_bytes_stored": 0,
+  "count_only_logical_size_bound_bytes": 6442450944,
+  "NN60M_RSS768MiB_unchanged": true,
+  "explicit_stream_time_bound_seconds": 480,
+  "reason": "Measured verified compressed G10 producer330.640sec at RAW2921423072B; the old compound stream180sec is too short. Count-only writer avoids compressed candidate allocation until full NN and canonical RAW size are known.",
+  "actual_new_AS4_operation_applied": false
+}

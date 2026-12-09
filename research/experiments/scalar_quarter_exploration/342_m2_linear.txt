@@ -1,0 +1,8 @@
+FULL_LINEAR_NULLITY 6
+SAMPLE_NULLITY 6
+N_MINOR 4096
+UNIT_PIVOTS 44 REMAINDER 1
+M_MINOR -128*I*(lam - 1)*(lam + 1)
+SS_PF -16*(lam**3*z3**2 - lam**3*z4*z5 - lam**2*z0*z4 + 2*lam**2*z1*z3 - lam**2*z2*z5 - lam*z0*z2 + lam*z0*z5 + lam*z1**2 + lam*z2*z4 - lam*z3**2 + lam*z4*z5 + z0**2 + z0*z4 - z1*z3 + z2**2 + z2*z5)
+Q [4*z0, 4*z1, 4*z2, 4*z3, 4*z4, 4*z5]
+DISC -16*(4*z0*z2 - z1**2)

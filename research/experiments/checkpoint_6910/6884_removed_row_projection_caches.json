@@ -1,0 +1,46 @@
+{
+  "status": "CHECKED_FOUR_SUPERSEDED_ROW_PROJECTION_CACHE_REMOVALS",
+  "time_utc": "2026-11-05T18:31:47.503302+00:00",
+  "retained_before_projection": "work/6802_thirteen_unit_global_L_prefix_factorized.bin.gz",
+  "retained_latest_row_projection": "work/6853_actual_large_sparse_row_reduction_factorized.bin.gz",
+  "retained_latest_unit_prefix": "work/6858_after_sparse_rows_unit_prefix_factorized.bin.gz",
+  "records": [
+    {
+      "path": "work/6813_actual_exact_row_reduction_factorized.bin.gz",
+      "bytes": 201629359,
+      "sha256": "2391ec675a212d0ebec7af3e5df1b17a1147147fb482eb3253214bec0b921456",
+      "uncompressed_sha256": "fa417da929c6a723363d384002b7b610ce2fa7c12b62feea292441c2f605adc6",
+      "all_retained_records_audit": "work/6814_exact_row_drop_serialized_bytes_audit.json",
+      "all_exact_row_reconstruction_witnesses_retained": true,
+      "reason": "Superseded regenerable exploratory row projection. Regenerate forward from kept6802 using literal candidate/reducer traces, or reconstruct from later rows. No frozen input/code reference or formal proof binary."
+    },
+    {
+      "path": "work/6818_actual_exact_three_row_reduction_factorized.bin.gz",
+      "bytes": 200215599,
+      "sha256": "a75731d9f6aacd2d8e1d4a7cd5483bd5d837e44e9e373a23329ebb35191b3e28",
+      "uncompressed_sha256": "5b4d47da035ac4390cbd25023aa49728c198488387aaee69fac907652ee80438",
+      "all_retained_records_audit": "work/6820_exact_row_drop_serialized_bytes_audit.json",
+      "all_exact_row_reconstruction_witnesses_retained": true,
+      "reason": "Superseded regenerable exploratory row projection. Regenerate forward from kept6802 using literal candidate/reducer traces, or reconstruct from later rows. No frozen input/code reference or formal proof binary."
+    },
+    {
+      "path": "work/6832_rebased_actual_exact_three_row_reduction_factorized.bin.gz",
+      "bytes": 199982328,
+      "sha256": "b7700d4f979408a2e7157be36982a2123df4d86282b82702f1cd364d3fb895b8",
+      "uncompressed_sha256": "81c77d3a13d44dffc84c8a4f368ead31a0b07793fd244421958709efd90ac2b9",
+      "all_retained_records_audit": "work/6834_exact_row_drop_serialized_bytes_audit.json",
+      "all_exact_row_reconstruction_witnesses_retained": true,
+      "reason": "Superseded regenerable exploratory row projection. Regenerate forward from kept6802 using literal candidate/reducer traces, or reconstruct from later rows. No frozen input/code reference or formal proof binary."
+    },
+    {
+      "path": "work/6840_actual_exact_sparse_row_reduction_factorized.bin.gz",
+      "bytes": 198707643,
+      "sha256": "7e2372abb0eca37cf039fd5b747fff1a7645740d59af3354551ea08e8fbca46d",
+      "uncompressed_sha256": "5c99d34b48983164d74fe3f547c204536daa28b9594d2a71afb9f82e5ee5c29c",
+      "all_retained_records_audit": "work/6841_exact_row_drop_serialized_bytes_audit.json",
+      "all_exact_row_reconstruction_witnesses_retained": true,
+      "reason": "Superseded regenerable exploratory row projection. Regenerate forward from kept6802 using literal candidate/reducer traces, or reconstruct from later rows. No frozen input/code reference or formal proof binary."
+    }
+  ],
+  "total_bytes": 800534929
+}

@@ -1,0 +1,64 @@
+{
+  "status": "PASS_FRESH_ORIGINAL_K2_ALL_1044_PRESCRIBED_PIVOTS_ALL_RESIDUAL_BYTES_AND_TARGET_UNITS_AND_ACTUAL_SMALL_FRAME_BOUND",
+  "records": [
+    {
+      "prefix": "work/6430_cold_known_stage1",
+      "pivots": 854,
+      "residual_sources": 807,
+      "all_source_and_target_residual_bytes_identical": true,
+      "residual_sha256": "336d2a0dc5ea62617d8e77ca8b268fbe052c5c4b093f0e4981a0570bb20e2666",
+      "all_three_target_rational_units_exactly_equal": true,
+      "native_seconds": 57.8009
+    },
+    {
+      "prefix": "work/6430_cold_known_stage2",
+      "pivots": 93,
+      "residual_sources": 678,
+      "all_source_and_target_residual_bytes_identical": true,
+      "residual_sha256": "9aaa68d06d2466e4fa23d0d3fcff4f2dee03ad75e297416fdba77ad208e080d6",
+      "all_three_target_rational_units_exactly_equal": true,
+      "native_seconds": 55.6892
+    },
+    {
+      "prefix": "work/6430_cold_field_stage1",
+      "pivots": 55,
+      "residual_sources": 562,
+      "all_source_and_target_residual_bytes_identical": true,
+      "residual_sha256": "1fb70f41825f136a142ae4ba4841bda0c3396c58d9093592418ba9a0c0f550cc",
+      "all_three_target_rational_units_exactly_equal": true,
+      "native_seconds": 52.1594
+    },
+    {
+      "prefix": "work/6430_cold_field_stage2",
+      "pivots": 7,
+      "residual_sources": 516,
+      "all_source_and_target_residual_bytes_identical": true,
+      "residual_sha256": "10e4d42e4c935fb2899ab6519372df73e3c938b735ffaee6746d3fce4bde0ac4",
+      "all_three_target_rational_units_exactly_equal": true,
+      "native_seconds": 65.6438
+    },
+    {
+      "prefix": "work/6430_cold_field_stage3",
+      "pivots": 23,
+      "residual_sources": 468,
+      "all_source_and_target_residual_bytes_identical": true,
+      "residual_sha256": "7c8d7ca47af175935fabb7cbe85dc32666f3a42e6b821a121f0b7f916ead233b",
+      "all_three_target_rational_units_exactly_equal": true,
+      "native_seconds": 331.543
+    },
+    {
+      "prefix": "work/6430_cold_field_stage4",
+      "pivots": 12,
+      "residual_sources": 453,
+      "all_source_and_target_residual_bytes_identical": true,
+      "residual_sha256": "2c19ed093b31421b30e24ded453d8f4c166d904aa2b7cda797dfb4a42bb24232",
+      "all_three_target_rational_units_exactly_equal": true,
+      "native_seconds": 474.682
+    }
+  ],
+  "all_original_source_and_L_fresh_binding_report": "work/6428_fresh_original_source_binding.json",
+  "all_selected_small_frame_bytes_equal": true,
+  "actual_all_row_identity_report": "work/6425_small_frame_exact_all_rows.json",
+  "scope": "Closed cover/actual negative and old certificate/source pin audit remain separate obligations; full AS4 classification not asserted.",
+  "seconds": 1092.2847605829884
+}

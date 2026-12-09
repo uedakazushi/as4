@@ -1,0 +1,21 @@
+FIXED_X2_EXACT_DEGREE5_SOURCES 5940 9.519911100011086
+EXACT_SUPPORT_BLOCK 2970 sources 3 targets
+SPAN_SELECTED 2970 2168 RANK 1485 TARGETS 3
+SPAN_CRT 1 BITS 10 RECONSTRUCTION_PENDING
+SPAN_CRT 2 BITS 40 RECONSTRUCTION_PENDING
+SPAN_CRT 3 BITS 70 RECONSTRUCTION_PENDING
+SPAN_CRT 4 BITS 100 RECONSTRUCTION_PENDING
+SPAN_CRT 5 BITS 130 RECONSTRUCTION_PENDING
+SPAN_CRT 6 BITS 160 RECONSTRUCTION_PENDING
+SPAN_CRT 7 BITS 190 RECONSTRUCTION_PENDING
+SPAN_CRT 8 BITS 220 RECONSTRUCTION_PENDING
+Traceback (most recent call last):
+  File "/workspace/as4/work/3808_x2_direct_P_L_v11_QQ_identity.py", line 23, in <module>
+    report=certify_polynomial_span_blocks(sources,targets,max_primes=8);report['scope']='Three exactQQ identities P*Lj*v11 in ORIGINAL495Pf*V at fixedx2,y=t0. No boundary or fullgenericnecessity by itself.';report['seconds']=time.monotonic()-st;Path('work/3808_x2_direct_QQ_span_certificate.json').write_text(json.dumps(report,indent=2)+'\n');print('PASS_X2_ALLTHREE_P_L_V11_EXACT_QQ_IDENTITIES',report['seconds'],flush=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_polynomial_span_blocks.py", line 57, in certify_polynomial_span_blocks
+    cert=certify_polynomial_span([sources[j] for j in ii],pieces,max_primes=max_primes,prefer_sparse=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_polynomial_span.py", line 70, in certify_polynomial_span
+    raise AssertionError('No verified rational identity recovered within bounded prime budget')
+AssertionError: No verified rational identity recovered within bounded prime budget

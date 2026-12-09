@@ -1,0 +1,8 @@
+from pathlib import Path
+import json,time,subprocess,os
+from flint import nmod_mpoly_ctx,nmod_mpoly
+st=time.monotonic();D=json.load(open('work/3576_necessary_quadric_pool.json'));p=1009;ctx=nmod_mpoly_ctx.get(tuple('v'+str(j)for j in range(12))+('x','y','t'),p,ordering='lex');g=ctx.gens();quads=[str(nmod_mpoly(q,ctx).compose(*g[:12],ctx.constant(2),ctx.constant(3),ctx.constant(7)))for q in D['selected_quadrics']];lines=['ring r=1009,('+','.join('v'+str(j)for j in range(12))+'),dp;','ideal I='+','.join(quads)+';','if(size(I)!=14){print("ERROR_SIZE");quit;}','ideal G=std(I);','print("PROJECTIVE_DIM_RING");print(dim(G));print("PROJECTIVE_DEGREE");print(mult(G));print("GB_SIZE");print(size(G));','print("HILB_NUMERATOR");print(hilb(G,1));','ideal A=std(G+ideal(v11-1));print("AFFINE_V11_ONE_DIM_LENGTH");print(dim(A));print(vdim(A));','print("QUADRIC_PROJECTIVE_HILBERT_COMPLETE");quit;'];src=Path('work/3577_projective_quadric_Hilbert.sing');src.write_text('\n'.join(lines)+'\n');env=os.environ.copy();env['LD_LIBRARY_PATH']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu';env['SINGULAR_PROCS_DIR']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD'
+try:
+ r=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',str(src)],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,env=env,timeout=90);out=r.stdout;status='COMPLETE'if r.returncode==0 and '?'not in out and 'QUADRIC_PROJECTIVE_HILBERT_COMPLETE'in out else 'ERROR'
+except subprocess.TimeoutExpired as e:out=(e.stdout or b'').decode();status='TIMEOUT'
+Path('work/3577_projective_quadric_Hilbert_output.txt').write_text(out);print(status,time.monotonic()-st,flush=True);print(out[-3000:],flush=True)

@@ -1,0 +1,131 @@
+\clearpage
+\section{分解可能・外側両非零の四交差層の完全分類}
+\label{sec:cy-double-split-full-decomposable-complete}
+これまでの候補表示、正則十分条件、同型計算を合わせ、残る境界を七次で排除する。
+本節の完全性は、標識対$S_{4,22}$、四交差支持、外側両非零、
+実交換子の分解可能性という指定層内の主張である。
+
+\begin{lemma}\label{lem:cy-double-split-universal-seventh-obstruction}
+任意の$u,v,w\in k$に対し、次の六関係で定義される四生成元二次代数$B$は
+$\dim B_7\ge121$を満たす。
+\[
+\begin{aligned}
+ &ab+cd,\qquad ba+cd,\\
+ &ac+wcb-\tfrac{w+u}{2}c^2-\tfrac{w+v}{2}cd
+       +(v-w)db+\tfrac{w-v}{2}(dc+d^2),\\
+ &da+(w-u)cb-\tfrac{w-u}{2}(cd+c^2)-wdb
+       +\tfrac{w-u}{2}dc+\tfrac{w-v}{2}d^2,\\
+ &bc+cb-c^2-cd,\qquad bd+db-cd-d^2.
+\end{aligned}\tag{FDC1}
+\]
+\end{lemma}
+\begin{proof}
+まず$\mathbb Q(u,v,w)$上で厳密な斉次商計算を行うと
+\[
+ (\dim B_i)_{i=0}^7=(1,4,10,20,35,56,84,121)
+ \tag{FDC2}
+\]
+となる。検証器は各段階の商写像について、元の関係行列を零に送り、
+自由列上で恒等写像になることを確認する。
+演算は多項式の最大公約因子を用いた既約有理式であり、浮動小数点や特殊化を使わない。
+乗算前の交差約分と加算時の分母の最大公約因子の利用は、通常の体演算と同じ恒等式である。
+
+全七次関係行列は、各二次関係を左右合計五文字で挟んだ行を並べた
+$36864\times16384$の多項式行列である。
+(FDC2)により、その分数体上の階数は$16384-121=16263$である。
+従って全$16264$次小行列式は$\mathbb Q[u,v,w]$で恒等的に零である。
+任意の標数零体への特殊化でも階数は$16263$以下であり、主張が従う。
+有理式消去の途中のピボットを特殊化する論法ではない。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-double-split-full-decomposable-complete}
+$b=(s,1,1,h,k,t)$, $sthk\ne0$, $st+h-k=0$の全AS正則候補は、
+実生成元変換によって$p=s+t\ne0$かつ$ed\ne0$の表示へ移る。
+この表示では、(FD2)、(FD3)、(FRE1)--(FRE2)、または同値な(FEA1)--(FEA2)を用い、
+AS正則性の必要十分条件は正確に
+\[
+ sthkp\,e d\,\mathcal A\mathcal C\mathcal G_+\mathcal G_-\ne0
+ \tag{FDC3}
+\]
+である。特に体積は$\gamma=1/8$であり、この層は四パラメータの開族で尽くされる。
+
+二点の同型の必要十分条件は、命題\ref{prop:cy-double-split-full-both-orbits}の
+八作用$P^aQ^bS^c$のいずれかが、その全係数組を他方へ移すことである。
+主$ed$チャートを八作用すべてが保存するとは仮定しない。
+全次数付き自己同型群は通常$\mathbb G_m$であり、(FBO7)の固定候補では
+$\mathbb G_m\times C_2$である。(FBO7)の二候補は、各許容$p$でともにAS正則である。
+\end{proposition}
+
+\begin{proof}
+命題\ref{prop:cy-double-split-full-decomposable-regular-extension}が(FDC3)の十分性を与え、
+命題\ref{prop:cy-double-split-full-decomposable-g-exclusion}が
+$\mathcal G_+\mathcal G_-=0$を四次元数で排除する。
+主チャートの$\mathcal A=0$と$\mathcal C=0$、および主チャート外の負境界を処理すればよい。
+
+\paragraph{$\mathcal A=0$の一様な変換。}
+この境界では$z=k/s$, $d=-me$であるため$m\ne0$である。
+$q=x_7$を用いると、全係数は
+\[
+\begin{aligned}
+ x_0=x_1=x_2&=1/s,&x_3&=h/s,&x_5&=m+k/s,\\
+ x_6&=k/s,&x_7&=q,&x_8&=mk/2+k/(32p)-mq/p,\\
+ x_4&=hs+(2hk-pq)/m.
+\end{aligned}\tag{FDC4}
+\]
+次の行列を定める。
+\[
+ C_0=\begin{pmatrix}
+ 1&0&0&0\\0&1/s&0&0\\h/s&-1/s&1&0\\k/s&-1/s&0&1
+ \end{pmatrix},\quad
+ Q_0=\begin{pmatrix}4p+1&-(4p-1)\\-(4m-1)&4m+1\end{pmatrix}^{-1},
+ \quad N=\operatorname{diag}(1/(64s),1,Q_0)C_0.
+ \tag{FDC5}
+\]
+$\det N=1/(1024s^3)$である。
+元の関係行列$R$へ$N\otimes N$を作用させると、(FDC1)の関係空間と一致し、
+そのパラメータは
+\[
+ u=(4m+1)(4p-1),\quad v=(4m-1)(4p+1),\quad
+ w=64(hk-sq)/(mp)
+ \tag{FDC6}
+\]
+となる。検証器は、(FDC1)の関係行列の行$ab,ba,ac,da,bc,bd$が恒等行列であることを用い、
+関係基底変換を直接復元する。その行列式は
+$1/(2^{25}(p+m)^9)$で、全基本領域で非零である。
+従ってこれは関係空間の可逆な一致であり、包含だけではない。
+補題より全点で$\dim A_7\ge121>120$となり、$\mathcal A=0$は排除される。
+
+\paragraph{$\mathcal C=0$と負境界への延長。}
+主チャートの$\mathcal C=0$は
+\[
+ v=mhz/p-k(1-16pm)/(32p),\qquad
+ e=mh\mathcal A/(ps),\qquad d=t\mathcal A/(16p)
+ \tag{FDC7}
+\]
+という既約な一次グラフの開部分である。
+その稠密な$f\ne0$部分は(FEA3)の$S$により$\mathcal A'=0$へ移る。
+従ってこの部分で全七次関係行列の階数は$16263$以下である。
+元の係数表示の分母はこのチャートで単元なので、小行列式の恒等的消失が全グラフへ延長する。
+これにより$f=0$を含む$\mathcal C=0$全点が排除される。
+
+命題\ref{prop:cy-double-split-full-decomposable-boundary-atlas}によれば、
+すべての候補は$1$または$S$によって主チャートか負境界$E_-$へ移る。
+$E_-$は基本領域上の自由座標$X=x_2$を持つ既約なアフィン直線族である。
+補題\ref{lem:cy-double-split-minus-to-axis}により、
+その稠密開部分$m(X-1/s)\ne0$は$P$によって主チャートの$\mathcal A'=0$へ移る。
+$E_-$の元の関係係数の分母には$m$も$X-1/s$も不要なので、同じ小行列式の議論により
+$m=0$および$X=1/s$を含む全負境界で$\dim A_7\ge121$となる。
+候補網羅性と合わせ、必要性も証明された。
+
+\paragraph{同型と自己同型。}
+全同型と全自己同型群の候補は命題\ref{prop:cy-double-split-full-both-orbits}で既に尽くされる。
+残るのは(FBO7)の固定候補の正則性である。
+そこでは$m=v=0$, $e=k^2/s\ne0$, $\mathcal C=k\ne0$, $d=2k\mathcal A$となる。
+(FBO7)の二次式を$H_p(z)$と書く。
+検証器は$H_p$と$\mathcal A,\mathcal G_+,\mathcal G_-$との三つの終結式を計算し、
+いずれも基本領域$p(4p-1)(4p+1)\ne0$上の単元であることを因数分解で確認する。
+従って二根とも(FDC3)を満たす。
+$\operatorname{disc}H_p=k^2h/(4p^2)\ne0$なので二候補は異なり、主張した自己同型群を得る。
+\end{proof}
+
+四交差の非分解可能な場合を含む全射影は系\ref{cor:cy-double-split-projection-complete}にまとめる。

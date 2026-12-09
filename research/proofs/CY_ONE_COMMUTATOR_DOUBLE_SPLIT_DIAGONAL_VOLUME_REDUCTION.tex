@@ -1,0 +1,70 @@
+\clearpage
+\section{対角二交差成分の非零体積を二値へ帰着する}
+\label{sec:cy-one-commutator-double-split-diagonal-volume-reduction}
+対角支持$b=s[a,b]+[a,c]+k[b,d]+t[c,d]$、$k\ne0$で、残る$\gamma\ne0$を考える。
+以下は基底パラメータの完全な必要条件への帰着であり、各曲線上の正則性をまだ主張しない。
+
+\begin{theorem}\label{thm:cy-double-split-diagonal-volume-reduction}
+全候補で$s,t\ne0$であり、非零体積係数は次の二値に限られる。
+\begin{enumerate}
+\item $\gamma=1/8$では、基底パラメータは次の三曲線の和集合に属する。
+\[
+ k=st,\quad s+t=1/4\text{ または }-1/4,\quad st\ne0;
+ \qquad k=1/64,\quad s=t\ne0.
+\tag{DV1}
+\]
+最初の二曲線と第三の曲線との交点は、それぞれ$s=t=1/8,-1/8$である。
+\item $\gamma=1/12$では$k=1/108$であり、基底パラメータは四点
+\[
+ (s,t)=(a,2a)\text{ または }(2a,a),\qquad a^2=-1/108
+\tag{DV2}
+\]
+に限られる。この場合$x_1=x_2=x_3=x_4=x_6=x_7=0$である。
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+全Schur条件(DC2)を、
+$\mathbb Q[x_0,\ldots,x_8,s,t,\gamma,k]$の次数逆辞書式で消去する。
+全十五式から再計算されるGr\"obner基底は302本であり、パラメータのみの元には
+次の定数倍が含まれる。
+\[
+ \gamma k(8\gamma-1)(12\gamma-1),\qquad
+ \gamma k(8\gamma-1)(108k-1).
+\tag{DV3}
+\]
+従って$k\gamma\ne0$から二値の結論を得る。
+$s,t\ne0$は前節と同じ$Q_{00}|_{s=0}=Q_{55}|_{t=0}=4k$から従う。
+また(DD2)は
+\[
+ \gamma st=2k(s+t)^2
+\tag{DV4}
+\]
+を与える。
+
+$\gamma=1/8$をパラメータのみの全基底元へ代入したイデアルは
+\[
+ 4k+(s-t)^2=1/16,\qquad st=16k(s+t)^2
+\tag{DV5}
+\]
+を含意する。両式を引き合わせると
+$(1-64k)((s+t)^2-1/16)=0$となる。
+$k\ne1/64$なら$s+t=\pm1/4$かつ$st=k$であり、
+$k=1/64$なら第一式から$s=t$となる。
+これで(DV1)とその交点が従う。
+
+$\gamma=1/12$, $k=1/108$では同じ消去から
+\[
+ s^2+t^2=-5/108,\qquad st=-1/54,
+ \qquad(t-2s)(s-2t)=0
+\]
+を得る。従って(DV2)である。
+さらに全基底は
+$\gamma(\gamma-1/8)x_j$、$j=2,4,6,7$と
+$\gamma(kx_1-x_6)$、$\gamma(kx_3-x_7)$を含意するので、
+記載した六係数は零となる。
+これらは必要条件の完全な場合分けであり、残る混合係数と正則性は次節以降で解く。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_diagonal\_volume\_reduction.py}は、
+全302本の基底を元の式から再計算し、パラメータのみの二消去と全係数の帰結を検証する。

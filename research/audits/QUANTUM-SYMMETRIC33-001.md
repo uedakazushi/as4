@@ -1,0 +1,5 @@
+# Nondegenerate symmetric hyperplanes
+
+Independent audit pending. The self-check exhausts all six Grassmannian charts, splits z=0/nonzero, verifies diagonal normalization weights, and separates the x=0 rank jump in chart03. All remaining kernels are certified by constant pivots and identity coordinate rows. Every three-by-three minor of the general H vanishes, so no target remains. No generic specialization or finite-degree regularity inference is used.
+
+During exploration a shared elimination helper treated an unevaluated expression 0*(1+I) as a nonzero pivot. This produced NaN only in the unpublished p=-1 exploration. The helper now canonicalizes every entry and rejects NaN/infinities; the actual failing pattern has a regression check. All pivot lists in the three previously published dependent certificates were checked and were nonzero. All three verifiers passed after the fix; their mathematical results are unchanged. The Jordan certificate only changed equivalent scalar formatting. A full46-script rerun was started before adding this47th verifier, which has passed individually. Completion is recorded in the run log.

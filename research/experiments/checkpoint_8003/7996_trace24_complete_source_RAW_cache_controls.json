@@ -1,0 +1,22 @@
+{
+  "status": "PASS_FULL_LITERAL_TRACE24_RAW_CACHE_ALL_SOURCE_TARGET_BYTES_AND_NATIVE_READBACK",
+  "cases": [
+    {
+      "steps": 2,
+      "RAW_bytes": 2311,
+      "sources": 4,
+      "targets": 2,
+      "all_source_and_target_RAW_identity": true,
+      "existing_output_rejected": true
+    },
+    {
+      "steps": 4,
+      "RAW_bytes": 48,
+      "sources": 2,
+      "targets": 2,
+      "all_source_and_target_RAW_identity": true,
+      "existing_output_rejected": true
+    }
+  ],
+  "reference_independent_sympy_controls": "work/7987_streamed_batch_independent_control_certificate.json"
+}

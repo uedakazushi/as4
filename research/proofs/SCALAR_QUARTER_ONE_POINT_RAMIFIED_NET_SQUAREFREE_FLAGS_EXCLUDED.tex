@@ -1,0 +1,131 @@
+\clearpage
+\section{一点ネット $R_0$ の全平方なし旗の排除}
+\begin{lemma}\label{lem:scalar-quarter-point-line-boundary}
+$\alpha\in k^3\setminus\{0\}$ とし、三つの一変数二次式を
+$Q_j(z)=\alpha_jz^2+B_jz+T_j$ とする。
+共通零点が存在しない場合、次のいずれかとなる。
+\begin{enumerate}
+\item $\det(\alpha,B,T)\ne0$。
+\item 平行移動 $z\mapsto z+L$ と非零スカラーによる変数の拡大縮小の後、
+$T=\alpha$、$B$ は $\alpha$ と独立である。
+\item 同じ操作の後、$B=0$、$T$ は $\alpha$ と独立である。
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+行列式零の場合、三式の張る空間は二次元以下である。
+$\alpha$ による最高次係数を消した一次以下の式が非定数なら、これらは同じ根 $z_0$ を持つ。
+実際、独立な二つの一次以下の式があれば元の三式は二次式も含めて三次元となるからである。
+$z_0$ を零に移すと残る定数ベクトルは $\alpha$ の倍数となり、その倍数は非零でなければならない。
+変数を拡大縮小し各式を同じ非零係数で割れば $T=\alpha$ となる。
+この場合 $B$ が $\alpha$ に比例すれば三式は一つの二次式の倍数となり、共通零点が生じる。
+非定数一次式がなく、非零定数式がある場合は $B$ が $\alpha$ に比例する。
+平行移動で $B=0$ とでき、共通零点がないため $T$ は $\alpha$ と独立である。
+一次以下の非零式自体がなければ、やはり一つの二次式の倍数であり共通零点が生じる。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-one-point-ramified-net-squarefree-flags-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$ の目標 AS 正則代数で、
+ある支持平面 $a=0$ の制限が $R_0=\langle c^2,bd,bc+d^2\rangle$、
+基点の集合が有限一点、かつ $a^2\notin U$ となるものは存在しない。
+\end{theorem}
+\begin{proof}
+$U\cap aV=aW$ と書く。$W$ の $a$ 成分は可逆な $a$-shear で消去できる。
+命題~\ref{prop:scalar-quarter-one-point-remaining-net-stabilizers} の反変旗作用による全軌道被覆は
+次の六旗である。表の $e$ は補空間の一次式、$\delta$ はその値が一となる平面外直線の方向である。
+\[
+\begin{array}{c|c|c|c}
+ W&e&\delta=(b,c,d)&\alpha=(c^2,bd,bc+d^2)(\delta)\\\hline
+\langle c,d\rangle&b&(1,0,0)&(0,0,0)\\
+\langle c,d-b\rangle&b&(1,0,1)&(0,1,1)\\
+\langle b,c-d\rangle&c&(0,1,1)&(1,0,1)\\
+\langle b,d\rangle&c&(0,1,0)&(1,0,0)\\
+\langle b,c\rangle&d&(0,0,1)&(0,0,1)\\
+\langle c-b,d-kb\rangle&b&(1,1,k)&(1,k,1+k^2)
+\end{array}
+\]
+各全グラフは
+\[
+ F_W(T,B)=\langle aW,c^2+t a^2+uae,bd+v a^2+wae,
+ bc+d^2+x a^2+yae\rangle,\quad T=(t,v,x),\ B=(u,w,y)
+\]
+である。$a=1,(b,c,d)=\delta z$ 上の三式は、ちょうど
+$\alpha_jz^2+B_jz+T_j$ である。
+基点集合が一点なので、これらは共通零点を持たない。
+$\delta$ 方向の $a$-shear は旗を保ち、全空間に
+\[
+ (T,B)\longmapsto(T+LB+L^2\alpha,B+2L\alpha)
+\]
+として作用する。また $a\mapsto Aa$ は $(T,B)\mapsto(A^2T,AB)$ として作用する。
+添付検証器は両作用の可逆な五次元空間等式を全旗で確認する。
+従って補題の正規化は、平面外の点だけの操作ではなく持ち上げ全体の可逆変換である。
+
+まず $\alpha\ne0$ の五旗を処理する。
+$\det(\alpha,B,T)\ne0$ の全グラフは、五つの一次元完全巡回核で排除される。
+対応する $R$ の小行列式は全て $\det(\alpha,B,T)^2$ の非零定数倍であり、核から得る $H$ は恒等零である。
+行列式零では補題により二つの模型
+\[
+ \mathcal A_W(p,q,r)=F_W(\alpha,(p,q,r)),\qquad
+ \mathcal B_W(p,q,r)=F_W((p,q,r),0)
+\]
+で覆われ、$(p,q,r)$ が $\alpha$ と独立であることだけを要する。
+これら十模型とその境界十四模型には全て三次元完全核がある。
+独立性と小行列式の被覆を明記する。下表の各因子は非零定数倍を除く $R$ 小行列式である。
+\[
+\begin{array}{c|c|c|c}
+ W&\text{独立性}&\mathcal A\text{ の因子}&\mathcal B\text{ の因子}\\\hline
+\langle c,d-b\rangle&(p,q-r)\ne(0,0)&(q-r)^2&p(q-r)\\
+\langle b,c-d\rangle&(q,p-r)\ne(0,0)&(p-r)^2&q(p-r)\\
+\langle b,d\rangle&(q,r)\ne(0,0)&qr&q^2\\
+\langle b,c\rangle&(p,q)\ne(0,0)&p^2&q^2\\
+\langle c-b,d-kb\rangle&(q-kp,r-(1+k^2)p)\ne(0,0)&(r-(1+k^2)p)^2&(q-kp)(r-(1+k^2)p)
+\end{array}
+\]
+第一行の $\mathcal A$ で $q=r$ とすると追加因子は $p^2$、
+$\mathcal B$ では $p=0$ に $(q-r)^2$、$q=r$ に $p^2$ が得られる。
+第二行も同様に、$\mathcal A$ の $p=r$ に $q^2$、
+$\mathcal B$ の $q=0$ に $(p-r)^2$、$p=r$ に $q^2$ が得られる。
+第三行の $\mathcal A$ の $q=0,r=0$ にはそれぞれ $r^2,q^2$、
+$\mathcal B$ の $q=0$ には $r^2$ が得られる。
+第四行は $\mathcal A$ の $p=0$ に $q^2$、$\mathcal B$ の $q=0$ に $p^2$ が得られる。
+最後の行では $f=q-kp,g=r-(1+k^2)p$ と書くと、
+$\mathcal A$ の $g=0$ に $f^2$、$\mathcal B$ の $f=0$ に $g^2$、$g=0$ に $f^2$ が得られる。
+これで全 $k$ と全独立係数を覆い、全二十四核で $H$ は恒等零である。
+
+残る $W=\langle c,d\rangle$ は $\alpha=0$ である。
+平面外の三式は $T+Bz$ なので、一点支持の条件は
+$\operatorname{rank}(T,B)=2$ または $B=0,T\ne0$ である。
+$D=vy-wx\ne0$ の全グラフは三次元完全核で排除される。
+$D=0,(w,y)\ne(0,0)$ なら $b$ の $a$-shear で $v=x=0$ とでき、このとき $t\ne0$ である。
+$R_0$ を保つ二次元トーラスと $a$ の拡大縮小により次の表の最初の三模型に帰着する。
+$w=y=0,u\ne0$ では $t=0$ とし、$(v,x)\ne(0,0)$ より次の二模型に帰着する。
+$B=0$ では $T\ne0$ であり、最後の四模型で全て覆われる。
+表の六組は $(t,u,v,w,x,y)$ の順である。
+\[
+\begin{array}{c|c|c}
+\text{模型}&\dim\ker M&R\text{ 小行列式の非零条件}\\\hline
+(1,p,0,1,0,q)&3&\text{全係数}\\
+(1,0,0,0,0,p)&3&p\ne0\\
+(1,1,0,0,0,p)&3&p\ne0\\
+(0,1,1,0,p,0)&3&\text{全係数}\\
+(0,1,0,0,1,0)&3&\text{全係数}\\
+(t,0,v,0,x,0)&5&vx\ne0\\
+(p,0,0,0,1,0)&5&\text{全係数}\\
+(p,0,1,0,0,0)&5&\text{全係数}\\
+(1,0,0,0,0,0)&5&\text{全係数}
+\end{array}
+\]
+正規化に用いる相対トーラスを $r=A/C,s=D/C$ と書くと、係数の重みは
+$t:r^2,u:rs^2,v:r^2s^{-3},w:rs^{-1},x:r^2s^{-2},y:r$ である。
+同時に一へ正規化した各二係数の重みは独立であり、代数閉性で全非零値を処理できる。
+$B=0,vx\ne0$ の模型は $t$ に条件を課さない。
+全九境界核でも $H$ は恒等零である。
+
+以上、六つの一般模型と三十三境界模型、計三十九完全核で全旗・全係数を覆う。
+全核について $MN^{\mathsf T}=0$、核と制約行列の小行列式、全 $H$ 恒等式を検証した。
+核の小行列式は、制約小行列式の零点集合の外では消えないことも多項式商で検証する。
+よって全て目標の必要条件 $H\ne0$ と矛盾する。$-\mathrm i$ は係数共役で同様である。
+\end{proof}
+厳密な全小行列式と多項式核は
+\path{research_inputs/scalar_quarter_one_point_ramified_net_squarefree_flags_excluded_witness.json}
+に収録し、対応する検証器は全三十九核と旗作用を再計算する。
+独立監査は未了である。

@@ -1,0 +1,44 @@
+{
+  "status": "PASS_ACTUAL_THREE_INDEPENDENT_UNIT_ROW_PROJECTION_ALL1911_ZZ_NINE_TARGET_NEGATIVES_AND_ENTIRE_PARENT_RAW_GZIP_BYTE_INVERSE",
+  "parent": "work/7314_actual_streamed_division_recovery_factorized.bin.gz",
+  "parent_raw_sha256": "d4f0d5edc4ec240ee7bcce1d526061ede8ef2d7ec281500bd933aa2b201a75b0",
+  "parent_compressed_sha256": "9c950be434b132a062d429b57bfcb0cb2c1ff65ae050dbfc2a4fa7e888dd6938",
+  "parent_compressed_bytes": 3264303435,
+  "parent_gzip_level": 1,
+  "child": "work/7327_retry_actual_three_independent_unit_row_projection_factorized.bin.gz",
+  "child_physical_path": "/tmp/as4-research/7327_retry_actual_three_independent_unit_row_projection_factorized.bin.gz",
+  "child_compressed_sha256": "ecd7fbf015aeea8c9cb744a57742318270a17cfdd755ccc31e5462c7b968970d",
+  "child_compressed_bytes": 3236737292,
+  "child_raw_sha256": "b308d4fd7f40914112ae74e1f693a8a1aebe1b749589340cca63dabf28a27dc2",
+  "child_raw_bytes": 6350818925,
+  "child_gzip_level": 1,
+  "sources": 634,
+  "rows": 277,
+  "target_rows": [
+    277,
+    277,
+    277
+  ],
+  "all_targets_zero": false,
+  "all_actual_row_ZZ_identities": 1911,
+  "actual_target_coordinate_plus_one_negatives": 9,
+  "artifact_hashes": {
+    "work/7324_three_independent_literal_unit_row_relations.txt": "a09433c7f4d0cc3414554cd068c1bf700e887a2551a61f1fad8d92eb2ba3b5c5",
+    "work/7324_three_independent_unit_row_relations.json": "b19c484540e6e40a68f118806040ef0fd6373f9d16a0850a661d5905e70d5467",
+    "work/7323_parent_lifted_actual_all_column_check_report.json": "b986a63c7c8948e53dbc17ef17329e8288ba57ca699da0cc92d866dd9d4d7eed",
+    "work/7322_parent_lifted_three_row_relations.json": "21de567bcc3ec8b74473239b49af55eec26ffa7511113ca2d75b1c29b1ef4fe5"
+  },
+  "native_inverse_report": {
+    "status": "ENTIRE_UNIT_ROW_PARENT_BYTE_STREAM_RECONSTRUCTED_EXPECTED_HASH_COMPARISON_PENDING",
+    "raw_sha256": "d4f0d5edc4ec240ee7bcce1d526061ede8ef2d7ec281500bd933aa2b201a75b0",
+    "raw_bytes": 6404789784,
+    "restored_entry_records": 1894,
+    "no_unknown_inverse": true,
+    "all_input_CRC_EOF_checked": true,
+    "seconds": 266.39
+  },
+  "no_unknown_inverse": true,
+  "all_retained_coefficients_unscaled": true,
+  "scope": "Exact known-unit row projection of three actual relations, full original parent reconstructed byte forbyte. No generic or fullclassification result.",
+  "seconds": 269.6391699909873
+}

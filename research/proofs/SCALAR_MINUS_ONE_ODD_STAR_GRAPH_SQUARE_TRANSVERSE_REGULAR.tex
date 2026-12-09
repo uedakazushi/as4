@@ -1,0 +1,82 @@
+\subsection{平方結合の横断族の全閉点における有限判定}
+\label{subsec:minus-star-graph-square-transverse-regular}
+\begin{theorem}\label{thm:minus-star-graph-square-transverse-regular}
+定理\ref{thm:minus-star-graph-square-smooth}の (GQ) を考え、$p(K+1)(p^2K-1)\ne0$ とする。
+六つの関係 $r_j=\sum_{i,l}(r_j)_{il}\,i l$ に対し、内部次数 $n$ の行列を
+\[
+ D_n:(A_{n-3})^4\longrightarrow(A_{n-2})^6,\qquad
+ (u_l)_l\longmapsto\left(\sum_{i,l}(r_j)_{il}\,i u_l\right)_j
+\]
+とする。$(p,K)$ で AS 正則である必要十分条件は、$n=3,\ldots,10$ の八つの階数が順に
+\[
+             4,15,36,70,120,189,280,396                                        \tag{GQR}
+\]
+に等しいことである。下記の十二移動がこれらの行列を全係数で定義する。
+$(1,0)$ はこの条件を満たす。従って (GQR) で指定した開集合と $(p,K)\sim(-p,K)$
+が横断族の存在・同型を全閉点で判定する。自己同型群と単冪共役は同定理の通りである。
+\end{theorem}
+\begin{proof}
+$e=1/p$, $C=Z^2$ と置く。$C$ の中心性を先に確かめる。長さ優先・同長で $t<z<x<y$ の辞書順とする。
+小文字で語を書くと次の六移動は (GQ) の行基本変形で得られる。
+\[
+\begin{aligned}
+ yz&\to zy-2tx+e(tz+zt),& yt&\to-ty-zx+xz,& yx&\to xy-K(tz+zt),\\
+ xt&\to tx-e(tz+zt),& xx&\to e(zx-xz)+(e^2-K)tt,&
+ yy&\to-zz-e(zx-xz)-e^2 tt .
+\end{aligned}
+\]
+これら六移動だけで全三次重なりの差と $zzs-szz$ ($s=x,y,t$) を簡約する。
+重なり $yxt,xxx,yxx$ の差から、順に語 $ttz,xzz,txz$ の成分を消す。
+各ピボットは $2(e^2-K),-e^2,2(e^2-K)$ である。その後三つの交換子は全て $zzt-tzz$ の倍数。
+$ xxt, yyt$ の重なりの差の $zzt-tzz$ 係数は順に
+\[
+       -e^2 K/(e^2-K),\qquad (-e^2+K^2+K)/(e^2-K).
+\]
+第二に第一の $(K+1)/e^2$ 倍を加えれば単元 $-e^2/(e^2-K)$ が得られ、これで三つとも消える。
+以上で $Z^2$ は中心であり、$k[C]$ 上に移って $zz\to C$ としてよい。
+
+\paragraph{自由基底と Tor の上界}
+$yy$ の右辺の $zz$ も $C$ に置く。$d=e^2-K$ とし、次の五移動を加える。
+\[
+\begin{array}{c|l}
+ ztx&e ztz+eCt-txz\\
+ xzx&d(ttz+tzt+ztt)\\
+ zttt&(e^2 C/d)(tz+zt)-tttz-ttzt-tztt\\
+ ztzt&-(zttz+Ctt)/2+(zttx+txzt)/(2e)\\
+ xztt&e(zttz+Ctt)+zttx-(e^2 C/d)(zx-xz)+ttzx-ttxz+2e\,tztz
+\end{array}
+\]
+順に $yzz,yxt,yxzx,yztx,xxzx$ の重なりから得る。首項の係数は
+$-2,-2,ed,2e^2,-d$。最終表に包含はなく、全ての重なりの差は零に簡約される。
+\path{code/verify_scalar_minus_one_odd_star_graph_square_transverse_basis.py} が中心性を含めこの有限計算を再生する。
+その計算で用いる分母は $e,d$ と非零有理数だけである。従って全係数において
+定理\ref{thm:minus-star-graph-square-singular}と同じ十二左辺を避ける語が $k[C]$ 自由基底である。
+特に $C$ は正則で Hilbert 級数は $(1-s)^{-4}$。
+重み二の文字 $C$ を左に動かす四移動を加えた先頭単項環も同一なので、
+同定理の bar ろ過により $\operatorname{Tor}_i^A(k,k)$ の内部次数上限は $i=1,\ldots,5$ に対して $2,4,6,8,10$ となる。
+
+\paragraph{階数判定の必要十分性}
+(GQ) の元の巡回トップ $w$ は第二形式 $S=I$, $o=1$, $v=p(K+1)$,
+$\mu=p^2(K+1)$, $j=K-p^{-2}$ から得る。前定理の Schur 計算で二対二平坦化は
+非退化四次ブロックと階数二の残余の直和で、像は六関係 $R$ である。
+従って基底 $r_j$ において $w=\sum M_{jb}r_j\otimes r_b$ の $M$ は可逆である。
+四つの最後の一因子縮約による第三微分は、標的のこの可逆な基底変換を除いてちょうど $D_n$ である。
+第四微分は四文字による左乗法の列で、$Z^2$ が正則なので単射。
+第一、第二微分は四生成元と全関係から作るため零段・一段で完全である。
+
+(GQR) が成り立てば、三次で四列が独立であり、表の値
+$4\dim A_{n-3}-\dim A_{n-4}$ が第四微分の像と第三微分の核の一致を次数十まで保証する。
+Hilbert 級数の交代和で二段も同範囲で完全である。各線形列の最低次数での独立性と
+上記の Tor 上限により、最小解消にこれより高い内部次数の追加生成元を要する段はない
+（定理\ref{thm:minus-star-graph-square-singular}の同じ議論を適用する）。
+従って全線形解消を得る。巡回性、四縮約の独立性と $M$ の可逆性から双対の積の
+一対三と二対二の対合は完全で、四次元 Koszul AS 正則である。
+
+逆に本分類の四生成元二次 AS 正則対象は型 $(1,4,6,4,1)$ の線形解消を持つ。
+その四次の Koszul 空間は一次元で、巡回テンソル $w$ はそこに入る非零元である
+（$zzzz$ 係数は一）。従って四縮約が正しい第三自由項の基底をなし (GQR) が必要である。
+各固定次数の基底は全領域で同一で、行列の成分はそこの正則関数である。上の値は
+第四微分の単射による上界であり、等号条件は最大階数条件として開である。
+\path{code/verify_scalar_minus_one_odd_star_graph_square_transverse_regular.py} は $(1,0)$ の元の巡回テンソルを
+構成し、その縮約を六関係上で展開し、自由基底における全八階数を有理数上で計算する。
+\end{proof}

@@ -1,0 +1,29 @@
+AXIS_SOURCE_ALL_SCHUR_Q_PASS 34.77
+AXIS_SOURCE_W_R_TAU_PASS 44.84
+AXIS_RATIONAL_FIELD_MAP_PASS 60.12
+BOUNDARY_EXACT_POINT p [I/(4*(n + 1 + I)), I/(4*(n + 1 + I)), (-1 + I)*(1 - I)*(n + 1/2 + I/2)/(4*n*(n + 1 + I)), 1]
+BOUNDARY_EXACT_POINT q [(1 - I)/(4*n*(n + 1 + I)), (-1 - I)*(1 - I)*(n**2 + n*(1 + I) - 1/2 + I/2)/(4*n*(n + 1 + I)), (1 - I)/(4*n*(n + 1 + I)), 1]
+BOUNDARY_EXACT_POINT r [1, 1, 0, 0]
+BOUNDARY_EXACT_POINT s [(1 - I)**2*(n**2 + n*(1 + I) + 1/2 + I/2)/(4*n*(n + 1 + I)), (1 - I)/(4*n*(n + 1 + I)), (1 - I)/(4*n*(n + 1 + I)), 1]
+BOUNDARY_COMPLEX_BASE_ALL_INPUT_UNITS_PASS 62.853123811015394
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+Traceback (most recent call last):
+  File "/workspace/as4/work/1626_lambda3_boundary_global_basis_uniform_filtration.py", line 73, in <module>
+    report=certify(w,F,sample,prime,spaces,points,table,13,unit_callback=unit,coordinate_data=coordinate_data);norms=report.pop('pivot_norms');report.update(status='PASS',scope='Alls(s+1)(s+i)(s+1+i)!=0boundaryr=-i,T=i*sisKoszulAS4via13allunitcolons;othercurveandfullclassificationintegrationseparate.',all_original_coefficients_regular=True,all_pivot_norms_units=True,unit_norms=sorted(set(unit_norms)),elapsed_seconds=time.monotonic()-start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 110, in certify
+    ideal[degree]=basis(matrix(rows,dims[degree]))[0]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 71, in basis
+    BB=B.extract(range(rank),cols);BI=inverse(BB)
+                                      ^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 61, in inverse
+    if unit_callback:unit_callback(nn)
+                     ^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/1626_lambda3_boundary_global_basis_uniform_filtration.py", line 60, in unit
+    value=K.to_fraction_field(Gfield,co);assert polyunit(value.numer) and polyunit(value.denom),('Nonunitnorm',s.factor(Gfield.to_sympy(value),extension=s.I));unit_norms.append(s.sstr(s.factor(Gfield.to_sympy(value),extension=s.I)))
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('Nonunitnorm', -I*(n + 1/2 + I/2)**2*(n**3 + n**2*(5/4 + 5*I/4) + 2*I*n - 1/2 + I/2)**2/(2048*n**8*(n + 1 + I)**8))

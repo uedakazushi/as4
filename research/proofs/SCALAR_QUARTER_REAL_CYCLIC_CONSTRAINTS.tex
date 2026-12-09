@@ -1,0 +1,72 @@
+\clearpage
+\section{スカラー四乗根の巡回制約を有理係数化する対称性}
+\begin{lemma}\label{lem:scalar-quarter-real-cyclic-constraints}
+$V$ の固定した語基底に関して、有理係数（または有理係数多項式）の成分を持つ対称テンソル列 $s_j$ と交代テンソル列 $k_j$ を取り、
+$B=(s_j,\mathrm i k_j)$ とする。$B_j\otimes B_l-B_l\otimes B_j$ に関する巡回制約行列を $M$ とし、
+その行の順序は四文字の語で定める。
+$T$ を語の右巡回による係数作用（巡回制約で使う $\tau^{-1}$）、$J$ を語の全反転とし、$P=JT^{-1}$ とおく。
+係数の $\mathrm i\mapsto-\mathrm i$ による共役を上線で表すと、
+\[
+ \overline M=\mathrm iPM,\qquad P^2=I,\qquad
+ R=\frac{M+\overline M}{2},\qquad M=(I-\mathrm iP)R.         \tag{QRC-1}
+\]
+従って $R$ は有理係数の行列であり、$M$ と同じ核を持つ。
+二次式の係数に独立変数を含む場合も、係数共役がそれらの変数を固定する形式的恒等式として成立する。
+特に変数を任意の複素的な体の元へ特殊化した後も、核の同値性は保たれる。
+\end{lemma}
+\begin{proof}
+二次語の反転は $s_j$ を固定し $\mathrm ik_j$ をその係数共役に送る。
+四次語の全反転は二つの二次因子の順序も交換するため、
+交代行列 $C$ の係数を固定するとトップ $w$ について $Jw=-\overline w$ となる。
+$M=(T+\mathrm iI)w$ を係数行列として読めば、$TJ=JT^{-1}$ より
+\[
+ \overline M=(T-\mathrm iI)\overline w
+ =J(-T^{-1}+\mathrm iI)w
+ =\mathrm iJT^{-1}(T+\mathrm iI)w=\mathrm iPM.
+\]
+$JT^{-1}JT^{-1}=I$ なので $P^2=I$ である。
+従って $R=(I+\mathrm iP)M/2$ であり、
+$(I-\mathrm iP)(I+\mathrm iP)=2I$ を使えば最後の等式を得る。
+どの変換にも係数変数の逆元を使わないので、全特殊化で同じ核を持つ。
+\end{proof}
+
+四変数の全対称二次基底十本と全交代二次基底六本について、
+位相付き二次基底は十六本である。
+二次因子について交代な四次テンソル空間は $\binom{16}{2}=120$ 次元で、
+検証器はこの全基底に対する (QRC-1) と $\operatorname{rank}R=60$ を有理数上で再計算する。
+これは一般の Koszul 性・正則性の判定ではなく、巡回線形制約の同値な表示である。
+
+\begin{proposition}\label{prop:scalar-quarter-real-cyclic-D1-charts}
+一点平面ネット $D_1$ の平方旗で
+\[
+\begin{aligned}
+ L(k,u,w,y)&=\langle a^2,a(c+kd),c^2+uab,d^2+wab,b(c+d)+yab\rangle,\\
+ K(u,w,y,z)&=\langle a^2,a(c+d),c^2+uab,d^2+wab,b(c+d)+yab+zad\rangle
+\end{aligned}
+\]
+とおく。以下の全係数域では目標 AS 正則代数は存在しない。
+\[
+\begin{array}{c|l|r|l}
+ U&\text{係数域}&n&\text{有理制約小行列式}\\\hline
+ L(k,1,t,1)&k\ne0,1,\ t\ne1,\ kt\ne-1&3&-(k-1)^3(t-1)(kt+1)/8192\\
+ K(1,t,1,z)&t,z\text{ は任意}&5&1/2048\\
+ L(k,0,1,0)&k\ne0,1&3&-k(k-1)^3/16384\\
+ L(k,0,1,1)&k\ne0,1&3&-k^3(k-1)^3/32768
+\end{array}                                                       \tag{QRC-2}
+\]
+\end{proposition}
+\begin{proof}
+対称二次五本と六交代二次に上の位相を付け、$\binom{11}{2}=55$ 列の巡回制約を作る。
+完全核候補は最初の三つの $L$ 型で次元三、$K$ 型で次元五である。
+核小行列式は $L$ 型で非零定数と $k^4$ の積、$K$ 型で $1$ であり、表の全域で非零である。
+この核が $R$ に含まれることと表の余次元小行列式を厳密計算する。
+補題より $R$ と $M$ は全係数で同じ核なので、これで各域の核の完全性が保証される。
+各完全核上で六成分 $H$ は恒等零となり、必要条件 $H\ne0$ に反する。
+元の複素制約から任意に選んだ一小行列式だけでは現れた余分な例外因子を、
+同値な有理制約の小行列式によって除去している。
+\end{proof}
+検証器は普遍百二十基底の対称性と階数、四つの全パラメータ核、
+表の全小行列式と $H$ の消滅を厳密に再計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_real\_cyclic\_constraints.py}
+\par
+表に含まれない係数境界、独立監査、新規性と全体分類は未完了である。

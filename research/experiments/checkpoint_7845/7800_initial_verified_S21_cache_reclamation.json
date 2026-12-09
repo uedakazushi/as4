@@ -1,0 +1,16 @@
+{
+  "path": "/tmp/as4-research/7792_original_PL_S21_first_pivot_matrix.bin.gz",
+  "gzip_bytes": 106014872,
+  "gzip_sha256": "9a7006f82360aa1ce7150db6e24fc9414ac7eb37f33229e409029857285d6a73",
+  "raw_sha256": "29d77e86d24c8dd891a58e04975467d8d7fdc764dc228cd769e5e031d9c66187",
+  "action": "Reclaim redundant initial S21 matrix only after first10 and next12 unit pivots both independently replayed. Active verified child and all literal pivots/traces retained.",
+  "replay": [
+    "work/7791_S21_one_exact_unit_pivot",
+    "work/6319_three_L_residual_source.bin",
+    "/tmp/as4-research/7792_original_PL_S21_first_pivot",
+    "156",
+    "2097154",
+    "c9c9873e392edc0e4b7f754383d4db4bf966fa13582ad702514aefb2e660db53"
+  ],
+  "replay_seconds": 17.4
+}

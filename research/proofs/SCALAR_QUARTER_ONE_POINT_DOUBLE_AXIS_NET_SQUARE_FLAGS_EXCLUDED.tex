@@ -1,0 +1,112 @@
+\clearpage
+\section{一点二重軸ネット $D_0$ の平方五旗の全排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-double-axis-net-square-flags-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、対称射影の基点集合が有限一点で、
+平面制限が $D_0=\langle c^2,d^2,bc\rangle$ の場合、$a^2\in U$ となる全持ち上げは目標の AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+平面上の支持を $[1:0:0]$ とする。$D_0$ に含まれる平方の因子は $c,d$ だけである。
+安定化群は
+\[
+ c\mapsto Cc,\quad d\mapsto Dd,\quad b\mapsto Bb+Xc,\qquad BCD\ne0
+\]
+である。実際、支持点と二本の平方直線を保存し、$b$ の一次部分 $bc$ によって $c$ を区別する。
+$b$ に $d$ を加えると $bc$ に消去できない $cd$ が現れるので許されない。
+従って $U\cap aV=\langle a^2,a\ell\rangle$ の $\ell$ は
+$b,c,d,c+d,b+d$ の五軌道に尽くされる。
+全六係数グラフに $a$ の倍数を加える座標変換を施すと、次の正規形を得る。
+\[
+\begin{aligned}
+ S_B(v,w,z)&=\langle a^2,ab,c^2+vad,d^2+wac,bc+zad\rangle,\\
+ S_C(u,v,w,z)&=\langle a^2,ac,c^2+uab+vad,d^2+wab,bc+zad\rangle,\\
+ S_D(u,w,x,y)&=\langle a^2,ad,c^2+uab,d^2+wab+xac,bc+yab\rangle,\\
+ S_{CD}(u,w,y)&=\langle a^2,a(c+d),c^2+uab,d^2+wab,bc+yab\rangle,\\
+ S_{BD}(v,w,z)&=\langle a^2,a(b+d),c^2+vad,d^2+wac,bc+zad\rangle.
+\end{aligned}                                                    \tag{Q1DS-1}
+\]
+例えば $S_B$ の正規化前の三式は
+$c^2+uac+vad,d^2+wac+xad,bc+yac+zad$ と書ける。
+$c\mapsto c-ua/2,d\mapsto d-xa/2,b\mapsto b-ya$ で表示形になる。
+$S_C$ では正規化前の三式を
+$c^2+uab+vad,d^2+wab+xad,bc+yab+zad$ とし、
+$c\mapsto c-ya,d\mapsto d-xa/2$ を使う。
+$S_D,S_{CD}$ では三式を
+$c^2+uab+vac,d^2+wab+xac,bc+yab+zac$ とし、
+$c\mapsto c-va/2,b\mapsto b-za$ を使う。
+後者だけ $d\mapsto d+xa/2$ を加える。両者の最後の係数は $y-v/2$ となる。
+$S_{BD}$ では $S_B$ と同じ変換により最後の係数が $z+u/2$ となる。
+いずれも基底変換の行列式は一で、係数に零でない条件を付けていない。
+
+正規形内で、$S_C$ には $b\mapsto b+Xc,c\mapsto c+Xu a$ が作用し、$z\mapsto z-Xv$ となる。
+$S_D$ には
+\[
+ c\mapsto c-uXa/2,\qquad b\mapsto b+Xc+(uX^2/2-yX)a
+\]
+が作用し、$(x,y)\mapsto(x+wX,y-3uX/2)$ となる。
+$S_{CD}$ ではこれに $d\mapsto d+wXa/2$ を加えると $y\mapsto y-3uX/2$ となる。
+従って $S_C$ は $v\ne0$ で $z$ を、$S_D$ は $u\ne0$ で $y$ を、
+$u=0,w\ne0$ で $x$ を、$S_{CD}$ は $u\ne0$ で $y$ を消せる。
+対角変換 $(a,b,c,d)\mapsto(Aa,Bb,Cc,Dd)$ の係数作用は順に
+\[
+\begin{array}{c|l}
+S_B&(ADv/C^2,ACw/D^2,ADz/(BC))\\
+S_C&(ABu/C^2,ADv/C^2,ABw/D^2,ADz/(BC))\\
+S_D&(ABu/C^2,ABw/D^2,ACx/D^2,Ay/C)\\
+S_{CD}\ (D=C)&(ABu/C^2,ABw/C^2,Ay/C)\\
+S_{BD}\ (D=B)&(ABv/C^2,ACw/B^2,Az/C).
+\end{array}                                                       \tag{Q1DS-2}
+\]
+同時に一にする重みは全て独立である。基礎体が代数閉体なので、整数重みの独立性により
+対応するトーラス写像は全射となり、零・非零の全境界を含めて次の模型で覆われる。
+各 $\epsilon$ は独立に $0,1$ を取る。
+\[
+\begin{array}{c|l}
+S_B&(\epsilon_1,\epsilon_2,\epsilon_3)\\
+S_C&(\epsilon_1,1,\epsilon_2,0),\quad(\epsilon_1,0,\epsilon_2,\epsilon_3)\\
+S_D&(1,\epsilon_1,\epsilon_2,0),\quad(0,1,0,\epsilon),\quad(0,0,\epsilon_1,\epsilon_2)\\
+S_{CD}&(1,t,0),\quad(0,\epsilon_1,\epsilon_2)\\
+S_{BD}&(1,1,t),\quad(1,0,\epsilon),\quad(0,1,\epsilon),\quad(0,0,\epsilon).
+\end{array}                                                       \tag{Q1DS-3}
+\]
+$t$ は任意である。
+
+これら全四十二模型について、巡回制約行列 $M$ の核 $N$ を厳密計算した。
+$S_{CD}(1,t,0)$ は $t\ne0,1$ で核次元三、独立性小行列式は $1,-256\mathrm i t(t-1)$ であり、
+$t=0,1$ は別の三次元完全核で処理する。後二つの小行列式はそれぞれ
+$(4,-256\mathrm i),(1,128+128\mathrm i)$ である。
+$S_{BD}(1,1,t)$ の核次元は一、小行列式は $1,-512-512\mathrm i$ で全 $t$ に有効である。
+残りも非零定数の核小行列式と制約小行列式を持ち、合わせて四十四完全核が全係数を保証する。
+位相変換後の交代行列を $C$、対称ブロックの Pfaffian 根基からの六成分を $H$ とする。
+正則候補には $\operatorname{Pf}_8(C)=0,H\ne0$ が必要である。
+
+三十四核は $H\equiv0$ である。さらに次の五核では実平方が強制される。
+\[
+\begin{array}{c|c|c}
+U&\text{実関係の列}&\text{係数}\\\hline
+S_D(0,0,0,0),S_D(0,0,1,0),S_D(0,1,0,0)&F_8&-\mathrm iz_2c^2\\
+S_{CD}(0,0,0)&F_8&-\mathrm iz_1c^2\\
+S_{CD}(0,1,0)&F_8-F_9&-\mathrm iz_1c^2
+\end{array}                                                       \tag{Q1DS-4}
+\]
+添字は零始まり、$F=Z\operatorname{diag}(1^5,\mathrm i^6)C$ である。
+それぞれ全 $H_j$ が表示した $z_2$ または $z_1$ で割れるので、$H\ne0$ なら
+実関係空間に $c^2$ が入り、補題~\ref{lem:no-relation-path} に反する。
+残る五核では $I=\langle\operatorname{Pf}_8(C)\rangle$ に次の元が属する。
+\[
+\begin{array}{c|l}
+ S_{CD}(0,0,1)&H_2^2,H_3^2,H_6^2\\
+ S_{CD}(0,1,1)&H_1^2,H_2^2,H_3^2,H_4^2,H_5^2,H_6^2\\
+ S_D(0,0,0,1)&H_3^2\\
+ S_D(0,0,1,1)&H_2^2,H_3^2,H_6^2\\
+ S_D(0,1,0,1)&H_1^2,H_3^2,H_5^2.
+\end{array}                                                       \tag{Q1DS-5}
+\]
+他の成分は恒等零である。計十六本の包含は、核の実座標上の四次 Pfaffian に
+二次多項式を掛けた明示的恒等式として保存し、全係数を有理数上で再検証した。
+従って全場合で必要条件に矛盾する。
+\end{proof}
+検証器は四十四完全核、十六所属恒等式、五実平方公式、全グラフ変換とトーラス重みを再計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_double\_axis\_net\_}
+\newline\texttt{square\_flags\_excluded.py}
+\par
+このネットの平方を含まない旗、他の一点平面ネット、独立監査と全体分類は未完了である。

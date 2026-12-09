@@ -1,0 +1,72 @@
+\subsection{片側比率の加法対応における全候補の有限性}
+\label{subsec:first-i-ex299-shifted-one-sided-finite}
+$k^2=-1$, $j=2-k$ を満たす正規化された元 AS の親・位相候補は有限個である。
+各 $k$ について、節\ref{subsec:first-i-diagonal-direct297-endpoint-parent-graph}の
+二つの不変量 $(V,X)$ は高々 $2088$ 組であり、各組から生じる対称座標
+$(B_0,A_0)$ は高々 $3\cdot2$ 組である。
+
+\begin{proof}
+$Aa=1$ は節\ref{subsec:first-i-ex297-shifted-one-sided-reciprocal}で除外した。
+以下 $Aa\ne1$ とし、共役により $k=i$, $j=2-i$ を取る。
+この節の計算では端点の和と積 $A_0,B_0$ を $A',B'$ と書く。
+$r=uA$, $p=a/u$ とし、節\ref{subsec:first-i-diagonal-direct294-two-ratio-curves}の
+余因子から $(n,uC,uc)$ を復元する。
+共同位相の零始まり第 $1$ 組の分子と、元 $Q_{10},Q_1$ の
+定数項・$Y$ 項の小行列式を計算する。双方に
+\[
+    s=(X+d)/(X+b),\qquad r=(V-d)/(V-b),\qquad p=rb/d
+\]
+を入れ、実反転が交換する $d,b$ の対称部と、$d-b$ で割った交代部を取る。
+これらはすべて元点で消える。
+共同位相の対称部を $e$、交代部を $p_1$、元位相小行列式の交代部を $u_1$ とする。
+親交換は $(A',B',V,X,k)\mapsto(A'/B',1/B',1/V,X/B',2-k)$ であるから、
+$p_1,u_1$ の交換式 $p_2,u_2$ も必要である。
+$A'$ 次数は $p_1,p_2$ で一、$e,u_1$ で二となる。
+
+各消去では証明済み単元のみを取り除く。
+$c=k^2-1$, $d_j=j^2-1$, $q=c-2k$, $q'=d_j-2j$ と置く。
+節\ref{subsec:first-i-diagonal-direct297-endpoint-parent-graph}の復元式より
+\[
+ B'-V^2,\quad cX+q,\quad d_jX+B'q',\quad
+ N=k(d_jX+B'q')-V^3j(cX+q),\quad
+ C_0=k(d_jX+B'q')-VB'j(cX+q)
+\]
+はすべて単元である。同節の端点単元および既証の $E,M,\ell$ も利用する。
+$H(V,X)=N|_{B'=V^2}$ と置く。この $H$ と $V-1$ の零点は次に独立に調べる。
+
+$R=\operatorname{Res}_{A'}(p_1,p_2)$ と
+$S_1,S_2,S_3=\operatorname{Res}_{A'}(p_1,u_1),\operatorname{Res}_{A'}(p_1,u_2),
+\operatorname{Res}_{A'}(p_2,u_1)$ から単元因子を除く。
+$R$ の $(B',V,X)$ 次数は $(3,6,5)$ である。
+$V=1$ なら $B'-1$ は単元である。これを含む元単元因子を
+$R,S_i$ から除いた後、最初の二つの $B'$ 結果式のノルムの最大公約元は
+$4X^2+1$ の冪に限られる。
+$H=0$, $V\ne1$ なら $H$ は $X$ の一次式であり、定数項と一次係数のノルムは互いに素である。
+$X=-H(V,0)/\partial_XH$ を代入し、$B'-V^2$ を含む元単元を除く。
+三つの $B'$ 結果式のノルムの最大公約元は $5V^2+2V+1$ の冪に限られる。
+$V=1$, $X=\pm i/2$ と、後者の $V=(-1\pm2i)/5$ の計四候補を検査する。
+うち一個は $X=0$ である。残る三個では正規化した $R,S_1,S_2,S_3$ の
+$B'$ 多項式のノルムが互いに共通根を持たない。よって $V-1,H$ は元点で単元である。
+
+そこで $T_i=\operatorname{Res}_{B'}(R,S_i)$ から $V,X,V-1,H$ の因子を除く。
+残る三式の $(V,X)$ 次数は $(31,29),(37,29),(41,29)$ であり、
+それらの Gaussian ノルムの最大公約元は定数である。
+従って第一式と後二式の一般一次結合は共通曲線を持たず、
+二重射影 Bézout 上界 $31\cdot29+41\cdot29=2088$ を得る。
+この議論では $\mathbb Q(i)$ で因子を除いてからノルムを計算する。
+
+$R=\sum_{h=0}^3 b_h(V,X)B'^h$ とする。
+$\operatorname{Res}_X(b_0,b_h)$, $1\le h\le3$ のノルムの最大公約元は
+$V(V-1)$ の因子だけである。従って元点での $B'$ は高々三個である。
+最後に $A'$ のファイバー全体で三式 $p_1,p_2,u_1$ が恒等零になると仮定する。
+$p_1$ の一次係数、$u_1$ の二次係数、$p_1$ の定数項、$p_2$ の一次係数を順に $c_0,c_1,c_2,c_3$ とする。
+$L_h=\operatorname{Res}_{B'}(c_0,c_h)$, $1\le h\le3$ とし、
+上述の元単元因子を取り除く。$\operatorname{Res}_X(L_1,L_2)$,
+$\operatorname{Res}_X(L_1,L_3)$ のノルムは $V$ の因子を除くと互いに素である。
+従って少なくとも一式は $A'$ の非零二次以下の多項式となり、元の $A'$ は高々二個である。
+節\ref{subsec:first-i-diagonal-direct297-endpoint-parent-graph}によってこれらの不変量から
+端点と親の復元は有限であり、$Y$ は元 $Q_{10}$ から一意に決まる。
+\path{code/first_I_ex299_one_sided_endpoint_sources.py} は元の二行と交換式を構成し、
+\path{code/verify_first_I_ex299_shifted_one_sided_finite.py} はすべての消去と
+例外ファイバーを $\mathbb Q(i)$ で検証する。
+\end{proof}

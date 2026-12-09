@@ -1,0 +1,33 @@
+{
+  "status": "PASS_GENERIC_AXIS_ORIGINAL_PUNIT_CANDIDATES_EXHAUSTED_BY_TWELVE_AS",
+  "input_sha256": "c458ab83fc1f08232896f70af652b19344f1e3c0d32284e2b0a312c29b9d6cf0",
+  "scope": "Geometric generic first-I axis y=t=0: all original Punit rank<=6 candidates are exactly twelve distinct known Koszul AS points, six graded classes per sign/allAutGm; no allclosed/offaxis claim.",
+  "original_degree4_relation_source_count": 1170,
+  "homogeneous_degree4_monomial_count": 495,
+  "exact_source_rank": 471,
+  "source_coordinate_kernel_identity_count": 1170,
+  "identity_basis_coordinate_count": 24,
+  "nonzero_minor_prime": 1009,
+  "nonzero_minor_q": 8,
+  "nonzero_minor_determinant": 899,
+  "all_basis_monomials_v11_divisible": true,
+  "affine_basis_degree_at_most": 3,
+  "finite_quotient_dimension_upper_bound": 24,
+  "exact_P_multiplication_matrix_size": 24,
+  "exact_P_multiplication_matrix_rank": 12,
+  "Punit_length_upper_bound": 12,
+  "known_distinct_constructed_Koszul_AS_lower_bound": 12,
+  "generic_original_geometric_candidate_count": 12,
+  "generic_original_geometric_candidates_all_Koszul_AS": true,
+  "generic_graded_classes_per_sign": 6,
+  "generic_graded_automorphism_groups": "Gm",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Geometric generic axis only; no ambient allclosed axis exhaustion.",
+    "Reduced length12 statement applies to the necessary scheme; original candidate assertion is geometric.",
+    "Offaxis necessity, full AS4 classification, independent audit and novelty search remain open."
+  ],
+  "seconds": 60.99805209497572
+}

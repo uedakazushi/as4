@@ -1,0 +1,21 @@
+{
+  "status": "PASS_ONE_INACTIVE_CONDITIONAL_K2_RAW_CACHE_LOSSLESSLY_PACKED",
+  "files": [
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6394_selected_surface_interreduced_popov_module.bin",
+      "RAW_bytes": 187971513,
+      "raw_sha256": "260638fd61d28977b4ec7df5ea318af9e3a03249bf506a3c9ca9d1630a7b3988",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8292_inactive_formIII_rank_byte_backups/260638fd61d28977b4ec7df5ea318af9e3a03249bf506a3c9ca9d1630a7b3988.bin.zst",
+      "compressed_bytes": 73221904,
+      "compressed_sha256": "ba492c5d94fd1ca8c21bbd5830794a080c89698d65dd34825082d79ebe38c2fb",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8292_inactive_formIII_rank_byte_backups/260638fd61d28977b4ec7df5ea318af9e3a03249bf506a3c9ca9d1630a7b3988.bin.zst'],stdout=open('/workspace/as4/work/6394_selected_surface_interreduced_popov_module.bin','wb'),check=True)"
+    }
+  ],
+  "scope": "Only one old conditional fixed-k2 Popov discovery cache; current full31/root6319/projection/operator images and all active source caches unchanged",
+  "utc": "2026-11-07T13:29:00.213769+00:00",
+  "workspace_free_before": 204161024,
+  "workspace_free_after": 318902272,
+  "net_reclaimed_bytes": 114749609,
+  "seconds": 3.518168567039538
+}

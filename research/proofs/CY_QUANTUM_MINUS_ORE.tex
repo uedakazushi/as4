@@ -1,0 +1,171 @@
+\clearpage
+\section{$-1$量子三変数のOre拡大と一般の中心正則列}\label{sec:cy-quantum-minus-ore}
+外積階数三の一般点には三生成元AS正則部分代数が存在しないが、
+そのような部分代数を持つ特殊点は存在する。
+本節では一つの自然なOre部分族を全分類し、
+その特殊点を使って幾何学的一般点の中心正則列を構成する。
+
+\begin{theorem}\label{thm:cy-quantum-minus-ore}
+三変数代数
+\[
+ C=k\langle x,y,z\rangle/(xy+yx,yz+zy,zx+xz)
+\]
+の次数一の導分は、内的導分$\operatorname{ad}(\ell)$、$\ell\in C_1$と
+\[
+ \delta x=\alpha yz,\qquad \delta y=\beta zx,\qquad
+ \delta z=\gamma xy
+\]
+の一意な和である。従って全ての二次導分によるOre拡大は、
+追加生成元の一次加算を除いて$A_{\alpha,\beta,\gamma}=C[f;\delta]$と書ける。
+全ての係数で、これは本研究のKoszulなCY AS正則対象である。
+
+全同型類は、係数の非零個数$r=0,1,2,3$に対応する四種類であり、代表は
+\[
+ (\alpha,\beta,\gamma)=(0,0,0),(1,0,0),(1,1,0),(1,1,1)
+\]
+である。実際の交換子関係は三次元で、その外積対の階数は$r$である。
+
+全同型は、$x_1=x,x_2=y,x_3=z$と置くと
+\[
+ x_i\longmapsto s_i x_{\pi(i)},\qquad f\longmapsto tf,
+ \quad s_i,t\in k^*,\quad\pi\in S_3
+\]
+の形に限られる。係数$\alpha_i$の代数から係数$\beta_i$の代数への条件は
+\[
+ t s_i\beta_{\pi(i)}=\operatorname{sgn}(\pi)\alpha_i s_j s_k,
+ \qquad(i,j,k)\text{ は }(1,2,3)\text{ の巡回置換}
+\]
+であり、これは必要十分である。
+同じ式で$\beta_i=\alpha_i$と置けば、全特殊値の自己同型群が得られる。
+その次元は$4-r$である。特に
+\[
+ \operatorname{Aut}_{\rm gr}A_{1,1,1}\cong\mathbb G_m\times S_4
+\]
+となる。
+\end{theorem}
+\begin{proof}
+$C_2$の六つの整列語を使って、三生成元の像に十八係数の一般二次式を入れる。
+三反交換子への導分条件は$30\times18$の定数行列となり、その階数は12である。
+三つの内的導分と表示した三つの導分が、独立な六次元の全核を張ることを厳密検証した。
+追加生成元を$f-\ell$へ変えれば内的導分を除去できる。
+
+整列順序$x<y<z<f$で、三反交換子と
+\[
+ fx\to xf+\alpha yz,\quad
+ fy\to yf-\beta xz,\quad
+ fz\to zf+\gamma xy
+\]
+を使う。四つの重なり$zyx,fyx,fzx,fzy$は、全係数で解消される。
+従って整列単項式$x^iy^jz^kf^\ell$がPBW基底となり、
+Hilbert級数は$(1-t)^{-4}$、代数はKoszulである。
+
+関係空間を対称部分
+$U=\Span(\{y,z\},\{z,x\},\{x,y\})$と交代部分
+\[
+ \omega_x=f\wedge x-\tfrac\alpha2y\wedge z,\quad
+ \omega_y=f\wedge y-\tfrac\beta2z\wedge x,\quad
+ \omega_z=f\wedge z-\tfrac\gamma2x\wedge y
+\]
+に分ける。対応する対称三元を$q_x,q_y,q_z$とすると、
+\[
+ w=\sum_{i=x,y,z}(q_i\otimes\omega_i+\omega_i\otimes q_i)
+\]
+は右巡回に対して符号$-1$を持つ。
+外側flatteningと六関係には、それぞれ全係数に依存しない非零最大小行列式がある。
+中間flatteningも、独立な$U,W$の完全な交叉対から全係数で階数六となる。
+PBWによるKoszul性とHilbert級数から、双対の次元は$1,4,6,4,1$であり、
+これらの階数は全Frobenius対合の非退化性を与える。
+従ってAS正則性とCY性を得る。
+外積対の行列は、向き$x\wedge y\wedge z\wedge f$に対して
+$\operatorname{diag}(\alpha,\beta,\gamma)$である。
+
+全同型を調べる。対称関係の最小支持空間は
+$T=\Span(x,y,z)$なので、これは代数の関係空間から内在的に復元できる。
+従って全同型は$T$を保つ。
+その上の対称関係$xy,yz,zx$の共通射影零点は三つの座標点であり、
+この空間を保つ全可逆変換は対角変換と座標置換に限られる。
+残る生成元の像は初め$tf+\ell$と書けるが、
+内的導分と表示した三つの外側の導分の直和分解を比較すれば$\ell=0$となる。
+関係の変換は、まさに表示した三つの係数条件である。
+逆にこれらを満たせば六次元の関係空間が一致し、可逆な同型を得る。
+
+対角倍率によって各非零係数を1へ正規化できる。
+例えば三つとも非零なら、代表$(1,1,1)$から元の係数への同型には、
+$s_1^2=\beta\gamma,s_2^2=\alpha\gamma$とし、
+$s_3=s_1s_2/\gamma,t=1$を選べばよい。
+零係数の場合も残る方程式だけを解けばよく、座標置換で四代表に帰着する。
+異なる代表は外積階数が異なるので同型でない。
+
+三つとも1の場合、全自己同型条件は
+$s_i=t\varepsilon_i$、$\varepsilon_i=\pm1$、
+$\varepsilon_1\varepsilon_2\varepsilon_3=\operatorname{sgn}(\pi)$となる。
+全体倍率$t$を除いた三変数部分は、行列式1の符号付き置換行列全24個である。
+これらは四つの直線$(1,\pm1,\pm1)$を忠実に置換し、$S_4$を与える。
+$f$を固定するこの有限群が全体倍率と交わらないので、表示した直積を得る。
+他の支持でも同じ三方程式が全群を記述し、対角部分の次元は$4-r$となる。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-quantum-minus-ore-rankthree-point}
+外積階数三・列係数階数三の十五係数族には、上の非零三係数型に属する点がある。
+具体的な係数は
+\[
+ (h_0,\ldots,h_{14})=(0,1,0,0,1,0,0,0,0,1,0,0,1,0,0)
+\]
+である。また$A_{1,1,1}$の全二次中心は
+\[
+ z_1=x^2-y^2,\qquad z_2=y^2-z^2
+\]
+で張られ、これらは中心正則列をなす。
+\end{proposition}
+\begin{proof}
+表示した点の三対称関係は
+$2b(a+d),2c(a+d),b^2+c^2$の対称持上げである。
+$x=b+\mathrm ic,y=b-\mathrm ic,z=a+d,f=a-d$とすれば、六関係は
+$A_{2,-2,2\mathrm i}$の関係へ可逆に移る。
+行列変換後の関係空間の一致、列係数階数三、$\operatorname{rank}\mathcal T=4$を検証した。
+前定理から、この点は$A_{1,1,1}$と同型である。
+
+$C$は中心多項式環$k[x^2,y^2,z^2]$の上で、八つの平方因子なし整列語を基底とする自由加群である。
+従って独立な線型式$x^2-y^2,y^2-z^2$は$C$上の正則列である。
+さらに$\delta(x^2)=\delta(y^2)=\delta(z^2)=2xyz$なので、両差はOre拡大でも中心となる。
+$A$は左$C$加群として自由であり、第一元で割った後も同じOre表示が残るため、
+この列は$A$上でも正則である。
+全二次中心の交換子行列は階数8であり、二つの独立な中心元が全空間を張ることも直接確認した。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-rankthree-generic-central-sequence}
+十五係数族の幾何学的一般点では、全二次中心の基底$z_1,z_2$を正則列に取れる。
+その商$B=A/(z_1,z_2)$はKoszulであり、
+\[
+ H_B(t)=\frac{(1-t^2)^2}{(1-t)^4}
+       =\frac{(1+t)^2}{(1-t)^2},\qquad
+ \dim B_0=1,\quad\dim B_n=4n\ (n\ge1)
+\]
+となる。
+\end{theorem}
+\begin{proof}
+前命題の点を$p$とする。定理\ref{thm:cy-rankthree-central-prolongation}により、
+列係数階数三かつ$\mathcal T$の階数四の開集合上で、対称な二次中心は階数二のベクトル束となる。
+$p$の近傍で基底を選び、その特殊化を前命題の正則列に合わせる。
+一般点ではこれが全二次中心でもある。
+
+内部次数$n$を固定する。
+$p$と幾何学的一般点では、いずれも$\dim A_n=\binom{n+3}{3}$である。
+元の関係行列の非零小行列式を選ぶと、$p$を含む開集合で必要な有限個の斉次成分を自由加群にできる。
+$z_1:A_n\to A_{n+2}$は$p$で単射なので、最大小行列式の非消滅から一般点でも単射となる。
+これは全$n$について成り立つため、一般点で$z_1$は正則である。
+
+第一元による商の各次数の次元も、$p$と一般点で一致する。
+そこで同じ議論を、$z_2:(A/(z_1))_n\to(A/(z_1))_{n+2}$に適用する。
+前命題から$p$で単射であり、一般点でも全次数で単射となる。
+従って一般点の二つの中心元は正則列である。
+各$n$で使う開集合は異なってよく、単一の有限開条件を仮定する必要はない。
+
+一般点の$A$は定理\ref{thm:cy-rankthree-generic-regularity}によりKoszulである。
+中心二次正則元によるKoszul性の降下を二回適用し、$B$のKoszul性を得る。
+二つの完全列のHilbert級数を取れば、表示した式となる。
+\end{proof}
+
+このOre部分族の全分類と一般点の中心正則列は、
+一般の全特殊値の正則性判定を解決するものではない。
+独立監査と新規性の調査は未了である。

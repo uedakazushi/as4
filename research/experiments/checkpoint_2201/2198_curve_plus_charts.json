@@ -1,0 +1,16 @@
+[
+  {
+    "case": "curve_plus_p0_QQ",
+    "singular_version": "4.4.1",
+    "script_sha256": "a220f3b0096d4eefa7b28f9a82230f4918279978535169a062f3bad78e2c0bf6",
+    "script": "certificates/scalar_quarter_Kronecker_samples_discovery/curve_plus_p0_QQ.sing",
+    "unit": false,
+    "output": "GB_BEGIN\n49*v3^2-128*v4^2,\n49*v2^2-9*v4^2,\n14*v1*v2-3*v3*v4,\n7*v3*t-4*v4,\n4*v2*v4^2*h+147*t^2,\n12*v4^4*h+2401*v2*t^2,\n7*v2*v3-6*v1*v4,\n32*v4*t-7*v3,\n2*v1*v4^2*h+49*t,\n3*v3*v4^3*h+343*v2*t,\n21*v1*v3-64*v2*v4,\n8*t^2-1,\n16*v2*t-3*v1,\n3*v1*t-2*v2,\n49*v1^2-32*v4^2\nGB_END\nCURVE_PLUS_CHART_QQ_DISCOVERY_PASS\n",
+    "p": 0
+  },
+  {
+    "status": "UNRESOLVED",
+    "reason": "TimeoutExpired:Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-g06sr80s/input.sing']' timed out after 45 seconds",
+    "p": 1
+  }
+]

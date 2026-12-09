@@ -1,0 +1,15 @@
+{
+  "ring": "K[X,Y,Z,w]/(X*Y+Z^2)",
+  "map_to_projection": {
+    "u": "1+Z-Y",
+    "v": "X-2+3*Z-6*Y-Y*Z",
+    "w": "w"
+  },
+  "inverse_from_cubic": {
+    "X": "v-6*u+8-u*d+4*d+d^2",
+    "Y": "d+1-u",
+    "Z": "d"
+  },
+  "singular_line": "X=Y=Z=0 -> u=1,v=-2,d=0",
+  "status": "EXACT_QQ_IDENTITIES_PENDING_PROOF"
+}

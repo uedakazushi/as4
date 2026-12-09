@@ -1,0 +1,50 @@
+\begin{proposition}[退化三次を含む CY 中央終端の通常像]
+\label{prop:moduli-central-terminal-ordinary}
+\eqref{eq:moduli-central-potential-family} の六関係が独立となる全係数域の
+$\mathrm{GL}_4$ 飽和像閉包は $Z_{\mathrm{ce}}$ である。
+三次元 AS 正則商を持つ CY 中央終端だけに限っても閉包は同じである。
+\end{proposition}
+\begin{proof}
+$(H_0,H_1,H_2,\gamma)$ のアフィン空間
+$\operatorname{Sym}^3(k^3)^*\times\operatorname{Sym}^2(k^3)^*
+ \times(k^3)^*\times k$ の中で、六列の階数六は開条件である。
+この開集合 $S$ は既約で、関係六平面を取る写像 $S\to\mathcal G$ は正則である。
+$S$ は $\gamma\ne0$ の全係数を含む。実際、交代射影で
+三つの $[z,x_i]$ と三つの $[x_j,x_k]$ が独立である。
+
+三次を $H_0=(A/3)\sum x_i^3+B x_1x_2x_3$ とした源を取る。
+$A\ne0$ とし、$H_1=\tfrac12\sum L_{ir}x_ix_r$、$H_2=\sum t_i x_i$ と書く。
+三つの非中心関係を $A$ で割ると \eqref{eq:moduli-central-family} の係数は
+\[
+ p=(B/2-\gamma)/A,\qquad q=(B/2+\gamma)/A,\qquad L'=L/A,\quad t'=t/A
+\]
+であり、六つの対称係数と三つの定数係数は互いに独立なままである。
+この Hesse 源の $\mathrm{GL}_3$ 移動は全係数空間を支配する。
+すなわち滑らかな三次は補題\ref{lem:moduli-ternary-cubic-cover}の Hesse 形にでき、
+同じ変換は $(H_1,H_2)$ 上で可逆、$\gamma$ には行列式の非零倍率を掛けるだけである。
+$pq\Delta(p,q)\ne0$ はこの既約な支配源の非空開条件である
+（$A=1,B=5,\gamma=1/2$ なら $p=2,q=3$）。
+従って稠密な係数像が定理\ref{thm:moduli-central-component}の定義族の飽和に入る。
+$S$ 上での正則性と $Z_{\rm ce}$ の閉性により、
+$H_0=0$、特異三次、$\gamma=0$ を含む $S$ の全点に包含が延びる。
+逆に同成分の定義族は $A=1,B=p+q,\gamma=(q-p)/2$ で復元でき、
+補題\ref{lem:moduli-central-all-AS}により各点で $z$ は正則中心元、三元商は AS 正則である。
+これで両閉包の一致を得る。
+\end{proof}
+
+\begin{remark}
+規格化 (UJ) の CY 第三行では $z=e_0$ が中心であり、
+$(x,y,t)=(e_1,e_2,e_3)$ とすると三つの残りの関係は
+\[
+ [y,t]=H_x,\quad [t,x]=H_y,\quad [x,y]=H_t,\qquad
+ H=\tfrac c3x^3-czxy+\tfrac u2zx^2+l z^2x-u z^2y+c z^2t .
+\]
+従って全 CY 第三行は $Z_{\rm ce}$ に入る。
+第四行は $e_0,e_1,e_2$ が可換で、$[e_3,e_i]$ ($0\le i\le2$) は順に
+\[
+ b e_0^2,\quad b e_0e_1-u e_0^2,\quad
+ -3b e_0e_2+2b e_1^2-l e_0^2-u e_0e_1
+\]
+であり、CY 第四行は $Z_{\rm Ore}$ に含まれる。
+各式は (UJ) の六列の逆順語係数を単位行列にして得る。
+\end{remark}

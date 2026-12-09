@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "scope": "Entire binary-boundary locus u=0 in q=xab+yac+u*c\u00b2+v*cd+w*d\u00b2, v\u00b2-4uw!=0, overU0=<bc,bd,a\u00b2,ac-b\u00b2,ad>,S=<b,a>, scalar +/-i,c0.",
+  "conclusion": "No AS4 objects exist on ANY boundary extra quadric. Full geometric q-atlas reduces all to cd+epsilon*ab+eta*ac,epsilon/eta in{0,1};allfour rank6candidate ideals excluded.",
+  "all_four_original_QQ_units": [
+    {
+      "case": "boundary_00",
+      "singular_version": "4.4.1",
+      "script_sha256": "d43f7a30e625016b792b87219e463348a48ff3b1febfee213d46339d363d463b",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_boundary_complete/boundary_00.sing",
+      "primitive_quartic_count": 318,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": []
+    },
+    {
+      "case": "boundary_01",
+      "singular_version": "4.4.1",
+      "script_sha256": "a3d2535851e8ec662a3d28d197461e8013686e6b2fc0edfac677124c41297c9e",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_boundary_complete/boundary_01.sing",
+      "primitive_quartic_count": 477,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": []
+    },
+    {
+      "case": "boundary_10",
+      "singular_version": "4.4.1",
+      "script_sha256": "02ad3eca188ad38265bf217d32aa1937362a252905e2c25a6204bc04b10a8111",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_boundary_complete/boundary_10.sing",
+      "primitive_quartic_count": 461,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": []
+    },
+    {
+      "case": "boundary_11",
+      "singular_version": "4.4.1",
+      "script_sha256": "f23bf82b97a0027a82604e5d818d9c34602a315cb0143a76deaa5f5f5b3c1a05",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_double_boundary_complete/boundary_11.sing",
+      "primitive_quartic_count": 350,
+      "unit": true,
+      "substitutions": {
+        "3": "0"
+      },
+      "necessary_targets": []
+    }
+  ],
+  "full_kernel_dimensions": [
+    13,
+    12,
+    12,
+    12
+  ],
+  "last_case_necessary_identity": "P*v3 is an ORIGINAL degree4 Pfaffian QQ-linear combination, so Punitforcesv3=0. Then remaining full primitivePf/hP ideal is strict QQunit. No finite-field result is used as proof.",
+  "last_case_source_count": 480,
+  "QQ_witness": "research_inputs/scalar_quarter_two_point_unbalanced_double_boundary_span_witness.json",
+  "QQ_witness_sha256": "a2a3d022ef8756a937c8f36208d588d558da6dd8c67c3209370813d113f65d1b",
+  "all_base_schemes": "Four affine charts verified exactly;each representative has exactlytwo reducedpoints.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Nonzerotmaincurve andotheruniformconfigurations/rankdroppencils/generalbase/globalclassification/independentauditsremainopen."
+  ]
+}

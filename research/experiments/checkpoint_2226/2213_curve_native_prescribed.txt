@@ -1,0 +1,19 @@
+PRESCRIBED_GLOBAL_APOLAR_BASES_PASS 1
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+NATIVE_APOLAR_IDEAL_PASS 1
+NATIVE_APOLAR_IDEAL_PASS 2
+NATIVE_APOLAR_IDEAL_PASS 3
+NATIVE_APOLAR_IDEAL_PASS 4
+Traceback (most recent call last):
+  File "/workspace/as4/work/2213_curve_native_prescribed.py", line 27, in <module>
+    result=certify(list(WW),F,sample,prime,spaces,points,filtration,9,unit_callback=unit,unit_pivot_search=True,coordinate_data=coordinate_data);norms=result.pop('pivot_norms');result['norm_count']=len(norms);result['rejected_pivots']=extra
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 151, in certify
+    ideal[degree]=basis(matrix(rows,dims[degree]))[0]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 110, in basis
+    raise NonUnitPivotError(('NO_GLOBAL_UNIT_PIVOT',M.rows,M.cols,rank,failures[:8]))
+apolar_native_quadratic_filtration.NonUnitPivotError: ('NO_GLOBAL_UNIT_PIVOT', 8, 6, 5, ['(-729*I*z**16 + z**14*(-2916 + 8748*I) + z**12*(27216 - 39690*I) + z**10*(-100440 + 88452*I) + z**8*(187056 - 98937*I) + z**6*(-183204 + 42120*I) + z**4*(86880 + 12276*I) + z**2*(-14400 - 13920*I) + 1600*I)/(3359232*z**6 - 2239488*z**4 + 373248*z**2)', '(729*I*z**16 + z**14*(2916 - 8748*I) + z**12*(-27216 + 39690*I) + z**10*(100440 - 88452*I) + z**8*(-187056 + 98937*I) + z**6*(183204 - 42120*I) + z**4*(-86880 - 12276*I) + z**2*(14400 + 13920*I) - 1600*I)/(3359232*z**6 - 2239488*z**4 + 373248*z**2)', '(6561*I*z**24 + z**22*(26244 - 104976*I) + z**20*(-349920 + 702756*I) + z**18*(2006208 - 2601072*I) + z**16*(-6477408 + 5847390*I) + z**14*(12930840 - 8140824*I) + z**12*(-16466112 + 6662304*I) + z**10*(13296960 - 2477520*I) + z**8*(-6552864 - 426735*I) + z**6*(1830564 + 747432*I) + z**4*(-259680 - 246516*I) + z**2*(14400 + 33120*I) - 1600*I)/(120932352*z**10 - 80621568*z**8 + 13436928*z**6)', '(-729*I*z**16 + z**14*(-2916 + 8748*I) + z**12*(27216 - 39690*I) + z**10*(-100440 + 88452*I) + z**8*(187056 - 98937*I) + z**6*(-183204 + 42120*I) + z**4*(86880 + 12276*I) + z**2*(-14400 - 13920*I) + 1600*I)/(3359232*z**8 - 2239488*z**6 + 373248*z**4)', '(729*I*z**16 + z**14*(2916 - 8748*I) + z**12*(-27216 + 39690*I) + z**10*(100440 - 88452*I) + z**8*(-187056 + 98937*I) + z**6*(183204 - 42120*I) + z**4*(-86880 - 12276*I) + z**2*(14400 + 13920*I) - 1600*I)/(3359232*z**8 - 2239488*z**6 + 373248*z**4)', '(9*I*z**4 - 24*I*z**2 + 16*I)/(2592*z**4 - 1728*z**2 + 288)', '(-9*I*z**4 + 24*I*z**2 - 16*I)/(2592*z**4 - 1728*z**2 + 288)', '(-81*I*z**12 + 540*I*z**10 - 1386*I*z**8 + 1692*I*z**6 - 969*I*z**4 + 216*I*z**2 - 16*I)/(93312*z**8 - 62208*z**6 + 10368*z**4)'])

@@ -1,0 +1,67 @@
+\clearpage
+\section{一点二重軸ネットの混合旗 $\langle ac,a(b+d)\rangle$}
+\begin{theorem}\label{thm:scalar-quarter-one-point-double-axis-net-mixed-cbd-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持、
+平面制限 $D_0=\langle c^2,d^2,bc\rangle$ の場合、
+$U\cap aV=\langle ac,a(b+d)\rangle$ の全持ち上げは目標の AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+全グラフの三式は $c^2+ta^2+uab,d^2+va^2+wab,bc+xa^2+yab$ と書ける。
+$b\mapsto b-wa/2,d\mapsto d+wa/2$ により
+$(t,u,v,x,y)\mapsto(t-uw/2,u,v-w^2/4,x-yw/2,y)$ として
+\[
+ C(t,u,v,x,y)=\langle ac,a(b+d),c^2+ta^2+uab,d^2+va^2,bc+xa^2+yab\rangle
+                                                               \tag{Q1DC-1}
+\]
+を得る。$b\mapsto b+Xc$ はこの旗を保存し、$(x,y)\mapsto(x-Xt,y-Xu)$ となる。
+対角変換 $(a,b,c,d)\mapsto(Aa,Bb,Cc,Bd)$ の係数作用は
+\[
+ (t,u,v,x,y)\mapsto(A^2t/C^2,ABu/C^2,A^2v/B^2,A^2x/(BC),Ay/C).
+                                                               \tag{Q1DC-2}
+\]
+平面外の基点方程式は $a=1,c=0,d=-b$ として
+\[
+ t+ub=0,\qquad b^2+v=0,\qquad x+yb=0.                     \tag{Q1DC-3}
+\]
+$u\ne0$ では $X=y/u$ で $y$ を消す。
+$t\ne0$ なら $t=u=1$ とし $v,x$ を残す。
+$t=0$ では $v\ne0$ なら $u=v=1$ とし $x$ を残す。
+$v=0$ なら一点支持より $x\ne0$ なので $u=x=1$ とする。
+$u=0,t\ne0$ なら $X=x/t$ で $x$ を消し、$t=1,v=0,1$ とする。
+$u=t=0$ では $y\ne0$ なら $y=1$ とし、$x\ne0$ なら $x=1$ として $v$ を残す。
+$x=0$ なら $v\ne0$ なので $v=1$ とする。
+$y=0$ なら $x\ne0$ なので $x=1,v=0,1$ とする。
+全ての二重みは独立であり、次の九模型で全係数が覆われる。
+\[
+\begin{array}{c|rrrrr|r|l}
+ &t&u&v&x&y&n&\det M_0\\\hline
+ A_{k,z}&1&1&k&z&0&1&(256-256\mathrm i)z^3\\
+ B_z&0&1&1&z&0&1&(256-256\mathrm i)z^3\\
+ C&0&1&0&1&0&1&256-256\mathrm i\\
+ D_{\epsilon,z}&1&0&\epsilon&0&z&2&(64+64\mathrm i)z(z^2-1)\\
+ E_k&0&0&k&1&1&5&-4\mathrm ik^3\\
+ F&0&0&1&0&1&5&-8\\
+ G_0&0&0&0&1&0&5&24\mathrm i\\
+ G_1&0&0&1&1&0&5&-12
+\end{array}                                                       \tag{Q1DC-4}
+\]
+$\epsilon=0,1$ である。核小行列式は $D$ が $-(z^2-1)$、$G$ が $9$、他は $1$ である。
+$A_{k,0}$ では一点支持条件が $k\ne-1$ であり、
+その完全核は次元三、小行列式 $(1,16k(k+1)^2)$ である。
+$k=0$ は別核で小行列式 $(1,-16)$ を持つ。
+$B_0$ は次元三、小行列式 $(1,-16)$ を持つ。
+$D_{0,0},D_{1,0}$ は次元三、小行列式 $(1,-16),(1,16)$ を持つ。
+各 $D_{\epsilon,1},D_{\epsilon,-1}$ は次元二、小行列式 $(1,-128+128\mathrm i)$ を持つ。
+$E_0$ は次元五、小行列式 $(1,-8)$ を持つ。
+以上十追加核により、一般族の全境界を覆う十九完全核となる。
+
+全十九核上で六成分 $H$ は恒等零である。
+全係数での核の完全性は上述の非零小行列式で保証され、
+$H$ の消滅は核の自由係数を変数とする多項式恒等式である。
+必要条件 $H\ne0$ に矛盾し、全持ち上げが排除される。
+\end{proof}
+検証器は十九完全核、全座標作用、重みと基点方程式を厳密計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_double\_axis\_net\_}
+\newline\texttt{mixed\_cbd\_excluded.py}
+\par
+独立監査、新規性と全体分類は未完了である。

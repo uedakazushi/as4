@@ -1,0 +1,27 @@
+binary_full_mixed_rankone ALLPFCOUNT 431 BUILDSECONDS 13.816221740009496
+binary_rankone_nonzero ALLPFCOUNT 453 BUILDSECONDS 16.377481028001057
+LINE_FULL_PFAFFIAN_DISCOVERY_PASS binary_rankone_nonzero
+binary_rankone_nonzero SUCCESS 34.24074923500302 DIMENSION
+7
+BASIS
+G[1]=v12
+G[2]=v15*v16
+G[3]=v4*v15+2*v7*v15
+G[4]=2*v2*v15+3*v6*v15
+G[5]=v13+v15
+G[6]=208154*v9+116136*v13+12059*v15
+G[7]=v1
+G[8]=2*v3*v7*v15^2*h-6*v7*v8*v15^2*h-5*v7*v10*v15^2*h+2*v0*
+binary_full_mixed_ranktwo ALLPFCOUNT 417 BUILDSECONDS 67.79700823602616
+binary_full_mixed_rankone UNFINISHED 75.21959967000294 TimeoutExpired(['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-j4y2bpp2/input.sing'], 75)
+binary_rankone_zero ALLPFCOUNT 481 BUILDSECONDS 110.96778642901336
+binary_full_mixed_ranktwo UNFINISHED 75.10262876498746 TimeoutExpired(['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-63_ysaqh/input.sing'], 75)
+binary_ranktwo ALLPFCOUNT 479 BUILDSECONDS 156.65381089501898
+LINE_FULL_PFAFFIAN_DISCOVERY_PASS binary_ranktwo
+binary_ranktwo SUCCESS 6.249000009993324 DIMENSION
+-1
+BASIS
+G[1]=1
+LINE_FULL_PFAFFIAN_DISCOVERY_PASS
+
+binary_rankone_zero UNFINISHED 75.10959235901828 TimeoutExpired(['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-wktnx3eg/input.sing'], 75)

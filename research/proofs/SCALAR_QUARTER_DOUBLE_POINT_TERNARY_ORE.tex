@@ -1,0 +1,90 @@
+\subsection{局所二重点における三元 Ore 基礎の必然性}
+\label{subsec:scalar-quarter-double-point-ternary-ore}
+中山 $\pm iI$・純交換子零の六射影の基点スキームが長さ二の一点なら、全ての対象は三元二次AS正則代数の次数一の Ore 拡大である。
+
+\begin{proof}
+前節\ref{subsec:scalar-quarter-double-point-nonzero-pairing-empty}により、点の双対座標 $a$ で $a^2=0$、二個の $a$ を含む四次部は零である。
+$T=\langle x,y,z\rangle$ を取り $G_{uvw}=\Phi(auvw)$、純 $T$ の四次部を $Z$ とする。
+$L_j=G_{j--},R_j=G_{--j}$ の張る空間を $E$ とする。点の接方向 $d$ は
+$L_d=iR_d\ne0$ を満たす。非零性は同前節の二文字指数増大商による。
+$L_q=R_q=0$ の共変数 $q\ne0$ も同じ商を与えるため存在しない。
+従って $G$ の第一・第三文字の最小支持 $T_1,T_3\subset T$ は $T_1+T_3=T$ を満たす。
+$2|2$ 行列の $aT,Ta$ と $T^2$ を結ぶ矩形ブロックが階数 $\dim E$ を持つため $\dim E\le3$ である。
+
+片側収縮の階数が三なら他方も三である。例えば $\operatorname{im}L=E$ で $T_3$ が真の部分空間なら
+$E\subset T\otimes T_3$ かつ $\operatorname{im}R\subset E$ から $G\in T\otimes T_3^{\otimes2}$、
+次に $E\subset T_3^{\otimes2}$、$G\in T_3^{\otimes3}$ となる。
+片側が一なら $G=x\otimes M$ または逆順である。反対側の階数も一なら支持和が足りず、
+二なら一方の非零 $d$ 収縮が階数二、他方が階数一となり比例しない。
+残る退化は両側階数二、$T_1=\langle x,y\rangle,T_3=\langle x,z\rangle$ である。
+もし $\dim E=2$ なら左右の像は一致して $T_1\otimes T_3$ に含まれ、
+$G\in T_1\otimes kx\otimes T_3$ となる。両側階数二よりそれぞれの像は $xT_3$ と $T_1x$ であり、一致しない。
+ゆえにどちらの場合も $\dim E=3$ である。
+
+全階数六の必要十分条件は $Z|_{\operatorname{Ann}(E)^2}=0$ である。
+四元空間の共変数を $a$ 方向の係数 $a_0$ と $p\in T^*$ で書くと、第二基点が生じる条件は
+\[
+       E(p,p)=0,\qquad S_p+a_0 C_p=0,\qquad
+       S_p=Z(p,p,-,-),\quad C_p=L_p-iR_p .                         \tag{DT}
+\]
+これは元の $2|2$ 行列に平方を掛けた式である（$a_0$ に一律非零定数を掛ける規約も同値）。
+特に $C_p\ne0$ なら、$S_p$ の比例条件で決まる。
+また接方向 $d$ で $E(d,d)=0$ かつ $S_d\in\operatorname{im}C$ なら、
+$b^*=a^*+\epsilon d+\epsilon^2u$ で適当な $u$ を選んで全二次式の三次の無限小点が得られる。
+したがって局所長二に反する。
+
+\paragraph{左右二平面の全排除}
+$G=xM_{00}x+xM_{01}z+yM_{10}x+yM_{11}z$ と書く。
+$d(x)\ne0$ なら $d=(1,0,0)$ に取れる。$L_d=iR_d\ne0$ から
+$M_{00}=0, M_{01}=\alpha y,M_{10}=-i\alpha z$ で $\alpha\ne0$、
+残る倍率によって全表示は
+\[
+ G=xyz-i yzx+y(sx+u y+w z)z,\qquad s\in k,\quad u,w\in\{0,1\}.
+\]
+この形では $E(d,d)=0$ である。純三元 $i$ 巡回四次の独立十八係数に対し、
+$Z|_{\operatorname{Ann}(E)^2}=0$ を課すと、$s(s^4-1)\ne0$ では各解が
+$S_d\in\operatorname{im}C$ を満たす。
+具体的には $E$ の $yz,zx,xy$ 三列が定数ピボットで、残り六列の核基底を $P$ とする。
+$P^{\mathsf T}ZP$ の十八列行列は階数十五で、用いる小行列式は $s$ または $s^3$ と $s^4-1$ の積の非零定数倍である。
+従って関数体での核の計算はこの開集合の全点に延びる。
+五つの閉値では直接に同じ二次jet、または
+\[
+            p=(u,-s-1,0),\qquad p=(w,0,i-s)
+\]
+の少なくとも一つで $C_p\ne0,E(p,p)=0,S_p\in k C_p$ が得られる。
+
+$d(x)=0$ なら $L_d\ne0$ から $d=(0,1,1)$ にできる。
+$L_y=iR_z$ は $M_{11}=\mu x, M_{01}=\alpha x-i\mu z,
+M_{10}=i\alpha x+i\mu y$ を与える。
+$\mu=0$ なら $L_y=i\alpha x^2\ne0$ が純関係に入り、その全テンソル冪により除外される。
+$\mu=1,\alpha=0$ に取った後、$y\mapsto y+ivx,z\mapsto z+vx$ により
+$M_{00}$ の $y$ 成分を消す。残る倍率で全表示は
+\[
+ G=yxz+i yyx-i xzz+x(Ax+Cz)x,\qquad
+ (A,C)=(s,1),(1,0),(0,0).
+\]
+$p=(1,v,-iv)$ は $v^2-Cv+A/i=0$ で $E(p,p)=0$ となり、$C_p$ は常に非零である。
+$C=1$ では上と同じ線形行列の十五次小行列式が $-4i(s-i/2)^2$ となる。
+$s\ne i/2$ の全係数でこの二次式の剰余を取ると $S_p\wedge C_p=0$ である。
+$s=i/2$ でも $v=(1-i)/2$ が全ての剰余を消す。$(1,0)$ では同じ二次式の任意の根、
+$(0,0)$ では $v=0$ が追加点を与える。これで退化が尽きる。
+
+\paragraph{非退化三次基礎}
+従って $L,R$ はともに $T^*\to E$ の同型で、$G$ は可逆ねじりの三次テンソルである。
+$Z\in E\wedge T^{\otimes2}$ より六関係は、$E$ と $at-\sigma(t)a-D(t)$ $(t\in T)$ に書ける。
+$\sigma$ は三次テンソルのねじりから得る可逆変換で $E$ を保つ。
+$D$ をまず自由代数 $T(T)$ の $\sigma$ 歪導分に延ばし、混合規則だけで定める
+自由 Ore 拡大で計算する。三つの収縮シジジーは
+$V\otimes R$ と $R\otimes V$ の双方に属する。
+テンソルに $a$ が二度現れないので、前者で左端が $a$ の項は $ar_j$ ($r_j\in E$)、
+後者で右端が $a$ の項は $r'_j a$ ($r'_j\in E$) となる。
+$r_j$ は $G$ の片側収縮であり $E$ の基底をなす。
+混合関係はこの自由 Ore 拡大で零である。
+他の項のうち純関係を含むものは $TE+ET$ に入るので、
+$ar_j=\sigma(r_j)a+D(r_j)$ と右正規形に直して定数項を比較すると
+$D(r_j)\in TE+ET$ を得る。$\sigma(E)=E$ と合わせ、$D$ は $B=T(T)/(E)$ に降りる。
+よって $A=B[a;\sigma,D]$ であり、$B$ は埋め込まれる。
+$B$ は多項式増大で、補題\ref{lem:cubic-polynomial-growth}を適用して二次三元AS正則性を得る。
+\end{proof}
+\path{code/verify_scalar_quarter_double_point_degenerate_cubic.py} は七表示の核を元の巡回十八成分から求め、
+開集合の小行列式、全閉値の二次jetまたは追加点、および最後の一変数剰余を検算する。

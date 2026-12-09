@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,finite base with exactly two support points,N3 plane restriction,U intersect aV=<ab,ad>.",
+  "conclusion": "Every graph coefficient and every boundary is excluded.",
+  "full_polynomial_kernel_count": 13,
+  "polynomial_identity_count": 98,
+  "pfaffian_counts": {
+    "N3_sf_bd_w1_11": 62,
+    "N3_sf_bd_w1_10": 161,
+    "N3_sf_bd_w1_00": 160,
+    "N3_sf_bd_y1_101": 51,
+    "N3_sf_bd_u1_01": 152,
+    "N3_sf_bd_u1_11": 159,
+    "N3_sf_bd_zero_011": 148,
+    "N3_sf_bd_zero_101": 148
+  },
+  "hilbert_lower_bounds": {
+    "w1_10": [
+      1,
+      4,
+      10,
+      22
+    ],
+    "w1_00_open": [
+      1,
+      4,
+      10,
+      20,
+      35,
+      58
+    ],
+    "w1_00_closed": [
+      1,
+      4,
+      10,
+      22
+    ],
+    "u1_01": [
+      1,
+      4,
+      10,
+      21
+    ],
+    "zero_011": [
+      1,
+      4,
+      10,
+      21
+    ],
+    "zero_101_coneA": [
+      1,
+      4,
+      10,
+      20,
+      42
+    ],
+    "zero_101_coneB": [
+      1,
+      4,
+      10,
+      20,
+      42
+    ]
+  },
+  "coverage": "All graph shears and scalings;thirteen universal kernels;98 identities;seven growth obstructions including two irreducible quadratic cones;all omitted kernel boundaries reduced to earlier square-flag or pencil exclusions.",
+  "limitations": [
+    "Finite exactly-two-point support is essential.",
+    "Independent audit and novelty search remain pending.",
+    "The other three square-free flags,plane restriction dimension four,and other global strata remain incomplete."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,finite base with exactly two support points,N3 plane restriction,U intersect aV=<ab,ac>.",
+  "conclusion": "All six graph coefficients and all boundary cases are excluded.",
+  "full_polynomial_kernel_count": 20,
+  "polynomial_identity_count": 72,
+  "pfaffian_counts": {
+    "N3_sf_bc_uw1_diff": 146,
+    "N3_sf_bc_uw1_J0_patch": 140,
+    "N3_sf_bc_uw1_equal": 80,
+    "N3_sf_bc_uw1_zero": 80,
+    "N3_sf_bc_u0w1_11_x": 144,
+    "N3_sf_bc_u0w1_10_0": 56,
+    "N3_sf_bc_u0w1_10_1": 130,
+    "N3_sf_bc_u1w0_11_x": 143,
+    "N3_sf_bc_u1w0_10_0": 125,
+    "N3_sf_bc_u1w0_10_1": 130,
+    "N3_sf_bc_uw0_110": 74,
+    "N3_sf_bc_uw0_111": 74
+  },
+  "H_identically_zero_family_count": 8,
+  "coverage": "Exact six-parameter shear and torus action;twenty complete kernels;eight H-zero families;twelve all-H-square polynomial certificates;all exceptional roots and finite-two-support exclusions.",
+  "limitations": [
+    "Finite exactly-two-point support is essential.",
+    "Independent audit and novelty search remain pending.",
+    "The two mixed square-free flags,plane restriction dimension four,and other global strata remain incomplete."
+  ]
+}

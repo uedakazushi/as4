@@ -1,0 +1,308 @@
+{
+  "status": "EXPLORATORY: normal-form coverage and saturation computations not yet formalized",
+  "field": "a4=-1",
+  "cubic_coefficients": "A1=(0,0,c0,c1,0,c2,c3,c4); A2=(0,0,c5,c6,0,c7,c8,c9), likewise for B",
+  "basis": "XY,YX,YY and SZ,ZS,ZZ; M_V=H M_U",
+  "charts": {
+    "I_d1_e1": {
+      "H": [
+        [
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "x",
+          "y",
+          "z"
+        ],
+        [
+          "1",
+          "v",
+          "0"
+        ]
+      ],
+      "extra_nonzero": "z + 1",
+      "residual_shape": [
+        8,
+        4
+      ],
+      "unit_count": 6
+    },
+    "I_d1_e0": {
+      "H": [
+        [
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "x",
+          "y",
+          "z"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "extra_nonzero": "z + 1",
+      "residual_shape": [
+        5,
+        1
+      ],
+      "unit_count": 9
+    },
+    "I_d0_e1_x1": {
+      "H": [
+        [
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "y",
+          "z"
+        ],
+        [
+          "1",
+          "v",
+          "0"
+        ]
+      ],
+      "extra_nonzero": "z + 1",
+      "residual_shape": [
+        5,
+        1
+      ],
+      "unit_count": 9
+    },
+    "I_d0_e1_x0": {
+      "H": [
+        [
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "z"
+        ],
+        [
+          "1",
+          "v",
+          "0"
+        ]
+      ],
+      "extra_nonzero": "z + 1",
+      "residual_shape": [
+        4,
+        0
+      ],
+      "unit_count": 10
+    },
+    "I_d0_e0": {
+      "H": [
+        [
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "y",
+          "z"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "extra_nonzero": "z + 1",
+      "residual_shape": [
+        4,
+        0
+      ],
+      "unit_count": 10
+    },
+    "II_x1_f1": {
+      "H": [
+        [
+          "0",
+          "x",
+          "1"
+        ],
+        [
+          "1",
+          "y",
+          "-1"
+        ],
+        [
+          "0",
+          "1",
+          "z"
+        ]
+      ],
+      "extra_nonzero": "1",
+      "residual_shape": [
+        8,
+        4
+      ],
+      "unit_count": 6
+    },
+    "II_x1_f0": {
+      "H": [
+        [
+          "0",
+          "x",
+          "1"
+        ],
+        [
+          "1",
+          "y",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "extra_nonzero": "1",
+      "residual_shape": [
+        8,
+        4
+      ],
+      "unit_count": 6
+    },
+    "II_x0": {
+      "H": [
+        [
+          "0",
+          "x",
+          "1"
+        ],
+        [
+          "0",
+          "1 - x",
+          "-1"
+        ],
+        [
+          "1",
+          "0",
+          "z"
+        ]
+      ],
+      "extra_nonzero": "1",
+      "residual_shape": [
+        6,
+        2
+      ],
+      "unit_count": 8
+    },
+    "III_Dnonzero_a1": {
+      "H": [
+        [
+          "1",
+          "x",
+          "0"
+        ],
+        [
+          "y",
+          "z",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "extra_nonzero": "x - y + z - 1",
+      "residual_shape": [
+        8,
+        4
+      ],
+      "unit_count": 6
+    },
+    "III_Dnonzero_a0": {
+      "H": [
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "x",
+          "y",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "extra_nonzero": "-x + y + 1",
+      "residual_shape": [
+        8,
+        4
+      ],
+      "unit_count": 6
+    },
+    "III_Dzero_k0": {
+      "H": [
+        [
+          "x",
+          "y",
+          "0"
+        ],
+        [
+          "1 - x",
+          "1 - y",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "extra_nonzero": "1",
+      "residual_shape": [
+        9,
+        5
+      ],
+      "unit_count": 5
+    },
+    "III_Dzero_k1": {
+      "H": [
+        [
+          "x",
+          "y",
+          "0"
+        ],
+        [
+          "1 - x",
+          "1 - y",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "1"
+        ]
+      ],
+      "extra_nonzero": "1",
+      "residual_shape": [
+        8,
+        4
+      ],
+      "unit_count": 6
+    }
+  }
+}

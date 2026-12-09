@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/2146_double_curve_generic_field.py", line 9, in <module>
+    script='ring genericFieldRing=(0,t),('+','.join(map(str,variables))+'),dp;\nideal I='+','.join(fmt(pp) for pp in pre['borders'] if pp)+','+fmt(h*pre['SS']-1)+';\nideal G=slimgb(I);ideal RI=reduce(I,G);for(int j=1;j<=ncols(RI);j++){if(RI[j]!=0){ERROR("Genericoriginalsource");}}if(reduce(poly(1),G)==0){print("IS_UNIT");}else{print("GB_BEGIN");print(G);print("GB_END");}print("DOUBLE_CURVE_GENERIC_FIELD_DISCOVERY_ONLY");quit;\n'
+                                                                                                                                                   ~^~~~~~~~~~
+TypeError: unsupported operand type(s) for *: 'Symbol' and 'PolyElement'

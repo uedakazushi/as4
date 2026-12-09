@@ -1,0 +1,10 @@
+SUNIT_DHC_RECOVERY_SOURCES_READY 6675 10.082713635998516
+SPAN_RESUME_SELECTION 4283 0.9425130679992435
+Traceback (most recent call last):
+  File "/workspace/as4/work/5224_Sunit_localized_A_QQ_recovery.py", line 18, in <module>
+    cert=recover(sources,target,'work/5224_Sunit_A_QQ',20)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "work/5179_resume_polynomial_span.py", line 47, in recover
+    assert not any(rem),('MODULAR_TARGET_NOT_SPANNED',prime)
+           ^^^^^^^^^^^^
+AssertionError: ('MODULAR_TARGET_NOT_SPANNED', 1009)

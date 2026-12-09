@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Alllambda3rank-six/P!=0candidateswithv0*v1*v6!=0haveF=v0-v1+v6!=0.",
+  "normalizations": [
+    "S3aftercolumnproduct:Oa=v2+v7=0",
+    "topline:v0=1",
+    "F=0:v1=n+1/2,v6=n-1/2"
+  ],
+  "QQ_polynomial_identities": 2,
+  "source_count": 122,
+  "bezout_coefficients": [
+    "22275779688*n**5/132606523 - 16832095692*n**4/663032615 - 35729557790*n**3/397819569 + 27010755697*n**2/1989097845 + 180831600659*n/397819569 - 273108731117/3978195690",
+    "-22275779688*n**8/132606523 - 275537512713*n**7/663032615 + 789469432709*n**6/3978195690 + 3137343429221*n**5/7956391380 - 3073748441263*n**4/15912782760 + 530269732417*n**3/10608521840 - 393415374351*n**2/21217043680 - 2373146770109*n/127302262080 + 814224286641/84868174720"
+  ],
+  "denominator_gcd": "(2*n - 1)*(2*n + 1)**2/8",
+  "limitations": [
+    "LowproductzeroandremainingFnonzero,ASregularityandisoAutopen;finite-threecount30/31."
+  ]
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/2716_fixed_r_polynomial_lift.py", line 3, in <module>
+    ns={};exec(Path('work/2712_second_order_obstruction_at_extra_AS.py').read_text().split('records=[]')[0],ns);globals().update(ns)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 3
+    ns={};exec(Path('work/2710_projection_tangent_at_known_AS.py').read_text().split('
+                                                                                     ^
+SyntaxError: unterminated string literal (detected at line 3)

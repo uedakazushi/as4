@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE D1 diagonal projection type U0minus+<c\u00b2+t*d\u00b2+a\u00b2>, t!=0,+/-1, scalar +/-i,c0; no natural symmetry hypothesis.",
+  "conclusion": "No AS4 objects exist. The global QQ reductions force t\u00b2+6t+1=0,v1=1,v5=v8=v11=0. On both exceptional roots, original fifteen SS-bordered Pfaffians force actual (a+i*b)\u00b2 and(a-i*b)\u00b2 relations. The established finite quadratic-dual necessity excludes them.",
+  "global_reduction_certificate": "certificates/scalar_quarter_rankone_traceful_squared_exception_reduction_certificate.json",
+  "exception_polynomial": "u\u00b2+8u+8, u=t-1",
+  "source_border_count": 15,
+  "strict_QQ_exception_replay": {
+    "case": "both_exceptional_roots_actual_squares_QQ",
+    "singular_version": "4.4.1",
+    "script_sha256": "fd7824ce1098d60457e02bea33c99dbc988c267e7e371915f5e61d1da76ef6bf",
+    "script": "certificates/scalar_quarter_rankone_diagonal_one_excluded/both_exceptional_roots_actual_squares_QQ.sing"
+  },
+  "parameter_reduction": "Only polynomial remainder by the already-proved monic exceptional equation; no division by extra parameter factor. Every discarded source/target content is an independently verified QQ unit times powers of u,u+1,u+2.",
+  "square_targets": "All12bottomentries(C_KS*B) incolumns0/2 checked zero; C_SS*B=P*I checked inoriginal polynomialring. Symmetric columns ab,b\u00b2-a\u00b2 are actual relations, not just projections.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "global_classification": "OPEN;otherpencils/rankdrops/onepoint/fatdouble/empty/audits remain"
+}

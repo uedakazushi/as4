@@ -1,0 +1,161 @@
+\clearpage
+\section{スカラー中山を持つ量子多項式部分の全同型と全自己同型}\label{sec:scalar-quantum}
+量子多項式環の一般の同型判定と次数付き自己同型群は既知である
+\cite[Theorem 2.4]{Gaddis17}\cite[Theorem 4.5]{Jin25}。
+本節ではその原理を本研究のスカラー中山層へ適用し、全特殊値を含めた表を得る。
+行列の規約の逆転を避けるため、以下では$\rho$を中山固有値の\emph{逆数}として使う。
+
+\begin{lemma}\label{lem:quantum-normal-linear}
+任意の量子多項式環$Q(q)$を
+\[
+ x_ix_j=q_{ij}x_jx_i,\qquad q_{ii}=1,\quad q_{ij}q_{ji}=1
+\]
+で定める。添字の同値関係を
+\[
+ i\sim j\quad\Longleftrightarrow\quad q_{ik}=q_{jk}\ \text{for all }k
+\]
+とし、その同値類を$B_1,\ldots,B_m$とする。
+零でない次数一元$f$が正規元であることと、ある$r$について
+$f\in V_r=\Span\{x_i:i\in B_r\}$となることは同値である。
+従って全ての$V_r$は代数から内在的に復元できる。
+\end{lemma}
+\begin{proof}
+量子多項式環は、通常の整列単項式基底を持つdomainである。
+これはこの特定の代数に対する事実であり、全分類対象への追加仮定ではない。
+正規元$f$は正則なので$f x_j=g_j f$となる次数一元$g_j$が存在する。
+整列単項式の指数によるNewton多面体を$\mathcal N$とすると
+\[
+ \mathcal N(uv)=\mathcal N(u)+\mathcal N(v)\qquad(u,v\ne0)
+\]
+である。実際、一般の実重みで各因子の最大語は一意となり、
+積のその頂点係数は非零の量子係数を掛けた積で、相殺されない。
+全ての一般重みに対する支持関数の一致から多面体の等式を得る。
+
+したがって
+$\mathcal N(f)+\{e_j\}=\mathcal N(g_j)+\mathcal N(f)$である。
+支持関数を引けば$\mathcal N(g_j)=\{e_j\}$となり、$g_j=\beta_jx_j$である。
+$f=\sum_i a_i x_i$を代入し、独立な二次単項式の係数を比較すると
+\[
+ a_i\ne0\quad\Longrightarrow\quad q_{ij}=\beta_j\quad\text{for all }j
+\]
+を得る。すなわち$f$の支持は同一行の同値類に含まれる。
+逆に同一行の線形結合は、各$x_j$と同じ非零倍率で交換するので正規元である。
+正規な次数一元の集合は有限個の$V_r$の和集合であり、
+体は無限だからその最大線形部分空間はちょうど$V_r$となる。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quantum}
+スカラー中山を持つ量子多項式環は全て
+\[
+ \rho^4=1,\qquad (a,b,c)\in(k^*)^3,
+\]
+\begin{equation}\label{eq:scalar-quantum-parameters}
+ q_{01}=a,\quad q_{02}=b,\quad q_{12}=c,\qquad
+ q_{03}=\frac\rho{ab},\quad q_{13}=\frac{\rho a}c,\quad q_{23}=\rho bc
+\end{equation}
+で表され、$\nu=\rho^{-1}I$である。全ての表示は実際に対象を与える。
+二つが同型であるための必要十分条件は$\rho$が同じであり、
+$(a,b,c)$が次の三変換で生成される$S_4$軌道で一致することである。
+\[
+ (a,b,c)\mapsto(a^{-1},c,b),\qquad
+ (a,b,c)\mapsto(b,a,c^{-1}),\qquad
+ (a,b,c)\mapsto\left(a,\frac\rho{ab},\frac{\rho a}c\right).
+\]
+従って固定$\rho$での全同型類は$(k^*)^3/S_4$であり、
+これは有限個の明示変換による必要十分条件である。
+
+前補題の同値類を使い、$\Gamma_q$を、同値類の大きさと類間の量子係数を保つ
+全ての同値類置換の群とする。このとき
+\[
+ \operatorname{Aut}_{\mathrm{gr}}Q(q)
+ \simeq\left(\prod_{r=1}^m\operatorname{GL}(V_r)\right)\rtimes\Gamma_q.
+\]
+$\Gamma_q$は全24置換のうち$q_{ij}=q_{\sigma(i)\sigma(j)}$を満たすものを取り、
+同値類の内部の置換を除くことで計算できる。
+この式は任意の根付き特殊値にも適用できる。
+\end{theorem}
+\begin{proof}
+量子多項式環の整列単項式はPBW基底であり、二次双対は量子外積代数となる。
+従って全ての非零$q_{ij}$についてKoszul、AS正則、大域次元4であり、
+Hilbert級数は$(1-t)^{-4}$である。
+本研究の符号付き巡回規約では
+\[
+ \nu(x_i)=\left(\prod_jq_{ji}\right)x_i
+\]
+となる。各行の積を$\rho$とすると、全行の積が1なので$\rho^4=1$である。
+最初の三行の積の条件を解けば\eqref{eq:scalar-quantum-parameters}を得て、
+第四行の積は$\rho^{-3}=\rho$となる。これで全パラメータを得る。
+巡回テンソルの符号とこの逆数は検証器でも直接確認する。
+
+同型は正規な次数一元を保存し、前補題の最大線形部分空間$V_r$を、
+同じ次元の部分空間$V'_{r'}$へ置換する。
+同値類内の二生成元は可換であり、異なる同値類間では
+全ての非零ベクトルが同じ量子係数で交換する。
+従って同型は類間の全係数も保つ。
+各類の基底を対応させれば、生成元の置換だけでも同型を得る。
+逆にパラメータ行列の同時置換は明らかに同型を与える。
+三つの隣接交換$(01),(12),(23)$を式へ代入すると、表示した三変換を得る。
+スカラー中山の自然性から異なる$\rho$同士は同型でない。
+
+同じ議論により、各$V_r$を固定する全自己同型は任意の$\operatorname{GL}(V_r)$の積である。
+残る置換はちょうど$\Gamma_q$である。
+各類の基底に順序を選び、同じ位置の基底元を移すことで群の切断を得るので、
+表示した半直積となる。
+非次数付き同型の存在もBell--Zhangの定理により同じ判定に帰着するが、
+全ての非次数付き自己同型が次数を保つとは主張しない。
+\end{proof}
+
+\begin{corollary}\label{cor:scalar-quantum-special}
+行が重複する全特殊部分は、添字置換後に次の表で尽くされる。
+\[
+\begin{array}{c|c|c|c}
+ (|B_r|)&\text{条件}&\text{代表}&\operatorname{Aut}_{\mathrm{gr}}\\\hline
+ (4)&\rho=1&(a,b,c)=(1,1,1)&\operatorname{GL}_4\\
+ (3,1)&\rho\ne1&(1,1,1)&\operatorname{GL}_3\times\Gm\\
+ (2,2)&\rho=1&(1,-1,-1)&(\operatorname{GL}_2^2)\rtimes C_2\\
+ (2,2)&\rho=-1&(1,i,i)&\operatorname{GL}_2^2\\
+ (2,1,1)&\text{下記}&(1,b,b)&(\operatorname{GL}_2\times\Gm^2)\rtimes\Gamma
+\end{array}
+\]
+最後の行は$b\ne1,\rho$であり、$\rho^2=1$ならさらに$b^2\ne\rho$とする。
+全同一視は$b\sim\rho/b$だけである。
+ここで$\Gamma=C_2$となるのは$\rho^2=-1,b^2=\rho$のときに限り、
+それ以外では自明である。非自明元は二つの$\Gm$を交換する。
+行が全て異なる部分では$\operatorname{Aut}_{\mathrm{gr}}=(\Gm)^4\rtimes\Gamma_q$であり、
+前定理の24通りの等式が全有限特殊群を正確に判定する。
+
+対称関係のClifford部分と本節の量子部分の交わりは、
+$\rho=-1,(a,b,c)=(-1,-1,-1)$の一同型類だけである。
+その自己同型群は$(\Gm)^4\rtimes S_4$である。
+\end{corollary}
+\begin{proof}
+全ての行一致条件を省略せずに書くと次の六組になる。
+\[
+\begin{array}{c|c@{\qquad}c|c}
+ 0\sim1&a=1,\ c=b&0\sim2&b=1,\ c=a^{-1}\\
+ 0\sim3&b=\rho/a,\ c=\rho a^2&1\sim2&c=1,\ b=a\\
+ 1\sim3&b=\rho/a^2,\ c=\rho a&2\sim3&a=\rho/b^2,\ c=(\rho b)^{-1}
+\end{array}
+\]
+したがって行が一組でも一致すれば、その組を$\{0,1\}$へ移して$(a,b,c)=(1,b,b)$とできる。
+ここで$b=1$なら添字2が同じ類へ、$b=\rho$なら添字3が同じ類へ入る。
+$\rho=1$では両条件は一致して全四行が同じになる。
+その他に添字2と3だけが一致する条件は$\rho^2=1,b^2=\rho$である。
+この条件から表の二つの$(2,2)$型を得る。
+$\rho=-1$の二候補$b=\pm i$は二類の交換で同型となるが、
+一つの代表の自己同型としては類を交換できない。
+
+残る$(2,1,1)$型では大きさ2の類が一意であるため、その類を固定する必要がある。
+二つの単独類の交換だけが$b\mapsto\rho/b$を与える。
+自己同型になるのは$b^2=\rho$のときであり、
+この型の条件の下では$\rho^2=-1$に限られる。
+他の行の全自己同型群も、類の大きさと類間係数を保存する条件から表の通りである。
+
+最後に$R\subset\operatorname{Sym}^2V$は基底によらない条件である。
+量子関係の互いに素な二語支持から、この条件は全ての$i<j$について$q_{ij}=-1$と同値である。
+その一点は表示したパラメータであり、四行は異なる一方、全$S_4$が行列を保つ。
+\end{proof}
+
+本節は量子多項式表示を持つ対象の全分類である。
+一般のスカラー中山対象がその表示を持つという認識定理は主張しない。
+例えば前節のClifford部分のほとんどは、この一同型類以外に残る。

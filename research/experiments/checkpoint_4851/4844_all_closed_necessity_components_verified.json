@@ -1,0 +1,60 @@
+{
+  "status": "PASS_FRESH_GENERIC_TARGETS_EXACT_FINITE_EXCEPTION_COVER_AND_ALL_SIX_MINOR_NORMS_SOURCE_UPPER_STILL_SEPARATE",
+  "fresh_target_identities": {
+    "exact_generic_target_keys": [
+      1665,
+      1666,
+      1667
+    ],
+    "source_basis_columns": 78,
+    "all_original_residual_rows": 167,
+    "denominator_bidegrees": [
+      52,
+      48
+    ],
+    "all_QQ_polynomial_identities_checked": true,
+    "source_rank_upper_separate_obligation": true,
+    "seconds": 225.7307336369995
+  },
+  "finite_exception_cover": {
+    "exact_original_H_invariants_reconstructed": true,
+    "exact_resultant_degree": 1582,
+    "rigorous_determinant_coefficient_bound_bits": 5742,
+    "verified_prime_count": 96,
+    "CRT_modulus_bits": 5761,
+    "exact_factorization": "content*s^509*(s-1)^22*(s-9)*F60*F495^2",
+    "QQ_irreducible_factor_degrees": [
+      60,
+      495
+    ],
+    "exact_diagonal_resultant": "constant*s^41*(s-1)^4*(s-9)*F60",
+    "remaining_offdiagonal_base_field_degree": 495,
+    "remaining_etale_cover_degree": 6,
+    "remaining_geometric_coefficient_pairs": 2970,
+    "full_split_local_Cramer_minor_order": 24,
+    "full_split_local_Cramer_minor_value": 195,
+    "full_split_prime": 1117,
+    "full_split_s": 80,
+    "full_source_rank_upper78_proved": false,
+    "allclosed_tzero_threeL_proved": false,
+    "seconds": 48.55532476498047
+  },
+  "six_fiber_minor_norm": {
+    "prime": 1117,
+    "s": 80,
+    "same78_minor_determinants_all_six_embeddings": [
+      981,
+      818,
+      435,
+      763,
+      1083,
+      388
+    ],
+    "full_fiber_norm": 850,
+    "all_six_embeddings_checked": true,
+    "full_source_upper_still_separate_obligation": true,
+    "seconds": 2.858850981981959
+  },
+  "source_rank_upper78_proved_by_this_script": false,
+  "seconds": 358.10160716000246
+}

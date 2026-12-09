@@ -1,0 +1,112 @@
+{
+  "status": "PASS_ALL_CLOSED_FIRST_I_AXIS_ORIGINAL_PUNIT_AS_CLASSIFICATION",
+  "scope": "ALL closed first-I axis coefficients y=t=0: original Punit AS candidates exhausted by the projective construction; full iso/Aut inherited. No Pzero or off-axis assertion.",
+  "input_sha256": "6adb00beb9bcb7e972ec3bf0215f1355a0843d5945c372f4e6516f08349a2692",
+  "two_QQ_coordinate_kernel_identity_counts": [
+    1170,
+    1170
+  ],
+  "two_basis_counts": [
+    24,
+    24
+  ],
+  "two_exact_P_matrix_ranks": [
+    12,
+    12
+  ],
+  "common_coordinate_poles": [
+    [
+      "0",
+      "1"
+    ],
+    [
+      "27/4",
+      "1"
+    ],
+    [
+      "704969/576",
+      "1561/4",
+      "151/4",
+      "1"
+    ]
+  ],
+  "full_exact_source_rank_trace": {
+    "pivots": 471,
+    "remaining_nonzero_source_columns": 0,
+    "remaining_source_entries": 0,
+    "partial_pivot": false,
+    "seconds": 5.50031
+  },
+  "division_factor_count": 98,
+  "nonzero_closed_conjugate_rank_minor_count": 96,
+  "closed_fiber_computations": [
+    {
+      "label": "minus343_over8",
+      "chart": "v11_one",
+      "status": "STRICT_PASS",
+      "seconds": 0.20186418399680406,
+      "output": "EXACT_FIBER_DIM=0\nEXACT_FIBER_LENGTH=12\nEXACT_FIBER_GEOMETRIC_POINTS=10\nEXACT_FIBER_DONE\n"
+    },
+    {
+      "label": "minus125_over6",
+      "chart": "v11_one",
+      "status": "STRICT_PASS",
+      "seconds": 0.17019575901213102,
+      "output": "EXACT_FIBER_DIM=0\nEXACT_FIBER_LENGTH=12\nEXACT_FIBER_GEOMETRIC_POINTS=10\nEXACT_FIBER_DONE\n"
+    },
+    {
+      "label": "minus125_over16",
+      "chart": "v11_one",
+      "status": "STRICT_PASS",
+      "seconds": 0.15907168001285754,
+      "output": "EXACT_FIBER_DIM=0\nEXACT_FIBER_LENGTH=10\nEXACT_FIBER_GEOMETRIC_POINTS=10\nEXACT_FIBER_DONE\n"
+    },
+    {
+      "label": "minus27_over4",
+      "chart": "v11_one",
+      "status": "STRICT_PASS",
+      "seconds": 0.10194849001709372,
+      "output": "EXACT_FIBER_DIM=0\nEXACT_FIBER_LENGTH=4\nEXACT_FIBER_GEOMETRIC_POINTS=4\nEXACT_FIBER_DONE\n"
+    },
+    {
+      "label": "minus27_over4",
+      "chart": "v11_zero_v4_one",
+      "status": "STRICT_PASS",
+      "seconds": 0.0244964329758659,
+      "output": "EXACT_FIBER_DIM=-1\nEXACT_FIBER_LENGTH=0\nEXACT_FIBER_DONE\n"
+    },
+    {
+      "label": "Phi3",
+      "chart": "v11_one",
+      "status": "STRICT_PASS",
+      "seconds": 3.4765295200049877,
+      "output": "EXACT_FIBER_DIM=0\nEXACT_FIBER_LENGTH=10\nEXACT_FIBER_DONE\n"
+    },
+    {
+      "label": "Phi3",
+      "chart": "v11_zero_v4_one",
+      "status": "STRICT_PASS",
+      "seconds": 0.27548283102805726,
+      "output": "EXACT_FIBER_DIM=0\nEXACT_FIBER_LENGTH=2\nEXACT_FIBER_DONE\n"
+    }
+  ],
+  "AS_class_counts": {
+    "q_zero": 1,
+    "q_minus27_over4": 0,
+    "q_minus125_over6": 5,
+    "q_minus125_over16": 5,
+    "other_nonzero_q": 6
+  },
+  "AS_automorphism_groups": "Gm except the two q=-343/8 f=0 classes with Gm x mu2",
+  "all_closed_original_Punit_AS_candidates_in_projective_construction": true,
+  "origin_case_uses_existing_complete_classification": true,
+  "Pzero_candidate_exhaustion_claim": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Original Punit chart only; Pzero and offaxis candidates not exhausted.",
+    "Independent audit, novelty and full AS4 classification remain open."
+  ],
+  "seconds": 139.16660174998106
+}

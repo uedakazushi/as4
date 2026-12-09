@@ -1,0 +1,196 @@
+\clearpage
+\section{二点支持の第二平面型の完全排除}
+\label{sec:scalar-quarter-two-point-second-net-complete}
+\begin{theorem}\label{thm:scalar-quarter-two-point-second-net-complete}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が二点であるとする。
+その二点を含む平面 $a=0$ への制限が $N_2=\langle bc,d(b-c),d^2\rangle$ となる対象は存在しない。
+全旗、全グラフ係数および全非被約構造を含む。
+\end{theorem}
+\begin{proof}[最後の旗族と二つの加算作用]
+平方包含旗は既に全排除した。
+平方を含まない場合、$a$ 方向加算により $U\cap aV=aW$、$W\subset\langle b,c,d\rangle$ とできる。
+平面安定化群の変換
+$b\mapsto Bb+Xd,c\mapsto Bc-Xd,d\mapsto Dd$ は、$W$ の消滅方向に
+\[
+ (p_b,p_c,p_d)\mapsto
+ \left(\frac{p_b-Xp_d/D}{B},\frac{p_c+Xp_d/D}{B},\frac{p_d}{D}\right)
+ \tag{Q2NC1}
+\]
+と作用する。
+$p_d\ne0$ の場合は $p_b+p_c$ の零・非零により $(0,0,1),(1,1,1)$ に帰着し、
+これらは軸旗と釣り合い旗として既に全排除した。
+$p_d=0$ では、必要なら $b,c$ を交換して、残る方向を $(1,q,0)$ とできる。
+従って以下では $W=\langle c-qb,d\rangle$ を扱う。
+
+全グラフを
+\[
+ V_q(t,u,v,w,x,y)=\langle a(c-qb),ad,bc+ta^2+uab,d(b-c)+va^2+wab,d^2+xa^2+yab\rangle
+ \tag{Q2NC2}
+\]
+と書く。安定化群の $b\mapsto b+Xd,c\mapsto c-Xd$ を施して平面基底を戻すと
+\[
+ (t,u)\mapsto(t+Xv-X^2x,u+Xw-X^2y),\quad
+ (v,w)\mapsto(v-2Xx,w-2Xy),\quad(x,y)\mapsto(x,y).
+ \tag{Q2NC3}
+\]
+また $b\mapsto b+za,c\mapsto c+qza$ は
+\[
+ (t,u)\mapsto(t+uz+qz^2,u+2qz),\quad
+ v\mapsto v+wz,\quad x\mapsto x+yz
+ \tag{Q2NC4}
+\]
+と作用し、$w,y$ は不変である。
+両作用の関係基底行列式は一である。
+相対倍率 $a\mapsto\alpha a,d\mapsto\delta d$ は
+\[
+ (t,u,v,w,x,y)\mapsto
+ (\alpha^2t,\alpha u,\alpha^2v/\delta,\alpha w/\delta,
+ \alpha^2x/\delta^2,\alpha y/\delta^2)
+ \tag{Q2NC5}
+\]
+を与える。これらは全 $q$ に有効である。
+追加基点は $a=1,b=s,c=qs,d=0$ として
+\[
+ qs^2+t+us=v+ws=x+ys=0
+ \tag{Q2NC6}
+\]
+で与えられる。
+\end{proof}
+
+\begin{proof}[$q\ne0$ の五正規形と全境界]
+$G_q(t,v,w,x,y)=V_q(t,0,v,w,x,y)$ と略記する。
+$y\ne0$ では、(Q2NC3)で $w=0$ とし、(Q2NC4)で $u=0$ とできる。
+$y=1$ に正規化し、$v\ne0$ なら $v=1$ も同時に実現できる。
+実際、$\alpha=\delta^2/y,\delta^3=y^2/v$ と選べばよい。
+$y=0,w\ne0$ では $X=-u/w$ で $u=0$ とし、$w=1$ にできる。
+$y=w=0$ ではまず $u=0$ とする。
+$x\ne0$ なら $X=v/(2x)$ で $v=0$ として $x=1$ にできる。
+$x=0,v\ne0$ なら $X=-t/v$ で $t=0$ として $v=1$ にできる。
+$x=v=0$ なら $qs^2+t$ に根があるため有限二点支持ではない。
+従って全対象は
+\[
+\begin{array}{c|c|l}
+ &\text{正規形}&\text{有限条件}\\\hline
+ A&G_q(t,1,0,x,1)&\text{なし}\\
+ B&G_q(t,0,0,x,1)&t+qx^2\ne0\\
+ C&G_q(t,v,1,x,0)&x\ne0\ \text{または}\ t+qv^2\ne0\\
+ D&G_q(t,0,0,1,0)&\text{なし}\\
+ E&G_q(0,1,0,0,0)&\text{なし}
+\end{array}\tag{Q2NC7}
+\]
+で覆われる。
+
+全十一方向の巡回制約を $M$ とする。
+$q\ne0,1$、かつ $C$ では $x\ne0$ とした完全核のデータは
+\[
+\begin{array}{c|r|l|l}
+ &\dim\ker M&\det N_*&\det M_*\\\hline
+ A&1&1&-256q^2(q-1)\\
+ B&3&1&(-8-8i)(q-1)^2(t+qx^2)^3\\
+ C&2&4(q-1)^2&-128q^3x^4(q-1)\\
+ D&3&1&(-8-8i)q^3(q-1)^2\\
+ E&5&(3(q-1))^5&(6+6i)q^5(q-1)
+\end{array}\tag{Q2NC8}
+\]
+である。$q=1$ では別の全核を用いる。
+\[
+\begin{array}{c|r|r|l}
+ &\dim\ker M&\det N_*&\det M_*\\\hline
+ A&2&1&32-32i\\
+ B&5&32&(-1+i)(t+x^2)^3/2\\
+ C\ (x\ne0)&2&1&-64ix^4\\
+ D&5&1&-1+i\\
+ E&5&1&-2+2i
+\end{array}\tag{Q2NC9}
+\]
+最後に $C$ の $x=0$ は全 $q\ne0$ に対して一つの五次元核で扱え、
+核小行列式は $1$、制約小行列式は $(-2+2i)q^2(t+qv^2)^3$ である。
+以上の十一個の全核では、必要な六三次式 $H_j$ が全て恒等的に零となる。
+\end{proof}
+
+\begin{proof}[$q=0$ の全正規形]
+$V_0$ の追加基点条件は三本の一次式 $t+us=v+ws=x+ys=0$ となる。
+$y\ne0$ では、まず $w=0$、次に $x=0$ とし、$y=1$ にできる。
+有限条件は $(t,v)\ne(0,0)$ なので、$v=1$ または $v=0,t=1$ に帰着する。
+$y=0,w\ne0$ では $u=v=0,w=1$ とでき、有限条件は $(t,x)\ne(0,0)$ である。
+従って $t=1$ または $t=0,x\ne0$ に帰着する。
+$y=w=0,u\ne0$ では $t=0,u=1$ とし、有限条件により
+$(v,x)=(0,1)$ または $(1,0)$ に正規化できる。
+$u=w=y=0$ では、非零の定数係数三つ組に (Q2NC3),(Q2NC5) を作用させ、
+$(t,v,x)=(0,0,1),(1,0,1),(0,1,0),(1,0,0)$ の四形に帰着する。
+これらは元の全係数を覆う。
+
+最初の $t=1,w=1$ の族を $x=0,1$ でも分けると、全十二核のデータは以下となる。
+座標列は $V_0(t,u,v,w,x,y)$ の順である。
+\[
+\begin{array}{c|c|r|l|l}
+ &\text{係数}&\dim\ker M&\det N_*&\det M_*\\\hline
+ A_0&(t,u,1,0,0,1)&3&1&-8-8i\\
+ B_0&(1,u,0,0,0,1)&3&1&-8-8i\\
+ C_0&(1,0,0,1,x,0),\ x\ne0,1&4&(2x(x-1))^4&4ix^2(x-1)\\
+ C_{00}&(1,0,0,1,0,0)&5&1&2-2i\\
+ C_{01}&(1,0,0,1,1,0)&4&16&-8\\
+ D_0&(0,0,0,1,x,0),\ x\ne0&4&1&-4x^3\\
+ E_0&(0,1,0,0,1,0)&4&1&-2i\\
+ F_0&(0,1,1,0,0,0)&5&243&6+6i\\
+ G_0&(0,0,0,0,1,0)&5&1&i/2\\
+ G_1&(1,0,0,0,1,0)&5&32&i\\
+ H_0&(0,0,1,0,0,0)&7&2187&(-3+3i)/8\\
+ I_0&(1,0,0,0,0,0)&7&1&(-1-i)/2
+\end{array}\tag{Q2NC10}
+\]
+各小行列式は指定範囲で非零であり、全て $MN^{\mathsf T}=0$ を満たす。
+$A_0,B_0,C_{00},F_0,G_0,G_1,I_0$ は全 $H_j$ の恒等消滅で排除される。
+\end{proof}
+
+\begin{proof}[二十個の恒等式と最後の閉路障害]
+残る五核を定数可逆な係数変換で実係数の位相補正済み行列 $C$ に直す。
+各核の非零八次 Pfaffian が生成するイデアルを $I$ とすると、保存した明示的係数によって
+次の恒等式を全パラメータ上で検証する。
+添字は零始まりである。
+\[
+\begin{array}{c|r|l}
+ \text{範囲}&\text{非零 Pfaffian 数}&\text{検証する包含}\\\hline
+ C_0&103&H_j^2\in I\quad(j=1,2,3,4,5)\\
+ C_{01}&68&H_j^2\in I\quad(j=1,2,3,4,5)\\
+ D_0&87&H_4^2\in I\\
+ E_0&75&H_j^2\in I\quad(j=2,4,5)\\
+ H_0&117&H_j^2\in I\quad(0\le j<6)
+\end{array}\tag{Q2NC11}
+\]
+$D_0$ 以外では表示していない $H_j$ は恒等的に零なので、必要な対称射影次元を実現できない。
+
+$D_0$ では係数を $u_0,u_1,u_2,u_3$ とし、$A=u_0x-u_0+2u_1$ と置くと、
+非零定数倍を除いた必要式は
+\[
+ (H_0,\ldots,H_5)=(0,-u_0u_2A,-u_0u_3A,u_0u_2u_3,u_0u_3^2,0).
+ \tag{Q2NC12}
+\]
+少なくとも一つが非零であるには $u_0\ne0$ が必要である。
+(Q2NC11)の $H_4^2\in I$ から $u_3=0$ が従う。
+このとき $H_1$ だけが残るので $u_2\ne0$ である。
+
+全十一列の実際の関係行列
+$F=Z\operatorname{diag}(1,1,1,1,1,i,i,i,i,i,i)C$ を $u_3=0$ で評価する。
+その列番号二と八は正確に
+\[
+ -2u_2\bigl((1+i)ac+(1-i)ca\bigr),\qquad
+ u_2\bigl((-1+i)ac+(-1-i)ca\bigr)
+ \tag{Q2NC13}
+\]
+であり、他の単項式成分を持たない。
+$ac,ca$ の二係数行列式は $8iu_2^2\ne0$ なので、$ac,ca\in R$ となる。
+従って非零純粋テンソル $a\otimes c\otimes a\otimes c\otimes a$ が二次双対の次数五の双対に入る。
+これは補題\ref{lem:no-relation-path}に反する。
+domain 性を仮定せず、実際の二つの分解可能関係から矛盾を得ている。
+
+以上で最後の旗族が全排除された。
+平方包含旗、軸旗、釣り合い旗の先の排除と (Q2NC1) の全旗分類を合わせて定理を得る。
+中山 $-iI$ は係数共役による。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_second\_net\_complete.py}である。
+二十三の全核、二十の Pfaffian 恒等式、全グラフ変換と実関係の閉路を厳密に再計算する。
+独立監査と新規性調査は未了である。
+第一・第二平面型の排除により、二点支持で平面制限が三次元なら残る平面型は $N_3=\langle bc,cd,d^2\rangle$ のみである。
+第三平面型、平面交差次元一、一点支持および他の大域層は未完了である。

@@ -1,0 +1,47 @@
+\section{二重根配置の全境界射影の排除}
+\label{sec:quarter-unbalanced-double-boundary-complete}
+\begin{theorem}
+$U_0=\langle bc,bd,a^2,ac-b^2,ad\rangle$ とする。
+追加二次式 $Q=xab+yac+uc^2+vcd+wd^2$ が二被約基点を持つ条件
+$v^2-4uw\ne0$ の下で、$u=0$ の全境界には
+スカラー中山 $\pm iI$、実交換子次元零のAS四次元正則代数は存在しない。
+\end{theorem}
+\begin{proof}
+節\ref{sec:quarter-unbalanced-double-q-atlas}の全正規化群と全値帰着により、
+境界は
+\[
+ U=U_0+\langle cd+\epsilon ab+\eta ac\rangle,
+ \qquad \epsilon,\eta\in\{0,1\}
+ \tag{QUB1}
+\]
+の四型で尽くされる。
+全四型の基点スキームを四つのアフィンチャートで検査すると、いずれも二被約点である。
+元の全巡回式と独立左巡回式の核の次元は、$(\epsilon,\eta)=(0,0),(0,1),(1,0),(1,1)$ の順に
+十三、十二、十二、十二である。
+
+最初の三型では、元の全原始四次Pfaffianと $hP-1$ の有理係数イデアルが単位となる。
+これを全元式の全スカラー列の還元とともに再生したので、階数六候補は存在しない。
+
+最後の $(1,1)$ 型では、単位計算を直接行う前に一つの必要条件を導く。
+完全核の自由係数を $v_0,\ldots,v_{11}$ とすると、
+元の四次Pfaffianの有理係数線形結合として
+\[
+ P v_3\in(\text{元の四次Pfaffian})
+ \tag{QUB2}
+\]
+が成立する。
+重複する定数倍だけを除いた四百八十式を使い、所属証人の全係数を有理数上で再生した。
+有限体は係数の探索だけに用い、最終等式は元の有理多項式環で確認している。
+従って $P\ne0$ から $v_3=0$ となる。
+この必要条件を元の完全核へ代入すると、残る元のPfaffianと $hP-1$ の
+厳密有理係数イデアルは単位となる。
+全元式の還元を含めて検証したので、この型も階数六候補を持たない。
+以上で全四射影と境界の全追加式を排除した。
+負符号は係数共役によって同様である。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_two\_point\_unbalanced\_double\_boundary\_complete.py}。
+\par\noindent
+二重根配置では、境界四型を全排除し、二つの主固定型と主曲線の零点型を全分類した。
+非零 $t$ の主曲線は節\ref{sec:quarter-unbalanced-double-curve-complete}で全分類する。
+他の配置・階数低下束・一般基点層・研究全体の完全分類と独立監査も未完了である。

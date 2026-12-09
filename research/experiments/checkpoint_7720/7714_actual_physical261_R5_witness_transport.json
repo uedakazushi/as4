@@ -1,0 +1,14 @@
+{
+  "status": "QQ_KNOWN_UNIT_COLUMN_SCALES_TRANSPORTED_PENDING_FULL_PHYSICAL_IDENTITIES",
+  "specialization_kappa": 5,
+  "rows": 261,
+  "sources": 634,
+  "targets": 3,
+  "physical_parent_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "scaled_input_witness_raw_sha256": "912546ee46b7253471dd637a16bbc5af13fe61009a44ab3f1dd6a4efff86d1b8",
+  "GF_scale_metadata_raw_sha256": "a319b3184b96ccbaf89116242700b7531a0a542308b7ac74000defe2f35bd3b0",
+  "physical_witness_raw_sha256": "713256af8ef8c0f19075887b222cd15d71c31ff36874b534df7d694c3b0b1e84",
+  "physical_witness_raw_bytes": 1115838,
+  "formula": "g_tj = h_tj * U_j/U_t. Original SF_i=l_i*F_i with monic F_i, so exponent e_g=e_h+u_j-u_t and polynomial scalar multiplies by product l_i^(u_j-u_t). Only nonzero QQ constants and six known SF factors are inverted.",
+  "scope": "Exact coefficient conversion only. Full physical R15 source/target identities and original AS inference require separate checks."
+}

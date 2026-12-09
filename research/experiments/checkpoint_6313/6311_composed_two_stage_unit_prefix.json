@@ -1,0 +1,91 @@
+{
+  "status": "TWO_EXACT_K_TAU_UNIT_PIVOT_STAGES_WITH_COMPOSED_TARGET_SCALES_ONLY_NOT_LINEAR_NECESSITY",
+  "total_unit_pivots": 711,
+  "residual_sources": 954,
+  "residual_rows": 624,
+  "composed_target_unit_scales": [
+    {
+      "key": 3000,
+      "QQscalar": "-32",
+      "k_power": 3,
+      "tau_power": 2
+    },
+    {
+      "key": 3001,
+      "QQscalar": "-480",
+      "k_power": 3,
+      "tau_power": 2
+    },
+    {
+      "key": 3002,
+      "QQscalar": "443520",
+      "k_power": 3,
+      "tau_power": 2
+    },
+    {
+      "key": 3003,
+      "QQscalar": "13440",
+      "k_power": 3,
+      "tau_power": 2
+    },
+    {
+      "key": 3004,
+      "QQscalar": "32",
+      "k_power": 3,
+      "tau_power": 2
+    },
+    {
+      "key": 3005,
+      "QQscalar": "-480",
+      "k_power": 2,
+      "tau_power": 2
+    },
+    {
+      "key": 3006,
+      "QQscalar": "1920",
+      "k_power": 3,
+      "tau_power": 2
+    },
+    {
+      "key": 3007,
+      "QQscalar": "224",
+      "k_power": 3,
+      "tau_power": 1
+    },
+    {
+      "key": 3008,
+      "QQscalar": "-3360",
+      "k_power": 3,
+      "tau_power": 3
+    },
+    {
+      "key": 3009,
+      "QQscalar": "-26880",
+      "k_power": 3,
+      "tau_power": 2
+    },
+    {
+      "key": 3010,
+      "QQscalar": "8870400",
+      "k_power": 4,
+      "tau_power": 3
+    },
+    {
+      "key": 3011,
+      "QQscalar": "-80640",
+      "k_power": 4,
+      "tau_power": 3
+    }
+  ],
+  "regenerable_binary_sha256": {
+    "work/6307_two_parameter_original_all_source.bin": "5688eb4b89048cd78728e6e786c27c3802b6c89ad6705055cd75a486b77f400c",
+    "work/6308_two_parameter_unit_prefix_residual.bin": "fc8cb8daf2884b04cb96d856ef693bc885214727b39110eec5def010aacc0b46",
+    "work/6309_two_parameter_unit_prefix_stage2_residual.bin": "7d08011ae7e54619f75937c1ac9574673f856a9aa3bdeeadc094325b150d4f1b"
+  },
+  "regenerable_binary_bytes": {
+    "work/6307_two_parameter_original_all_source.bin": 14653883,
+    "work/6308_two_parameter_unit_prefix_residual.bin": 36193651,
+    "work/6309_two_parameter_unit_prefix_stage2_residual.bin": 92770601
+  },
+  "scope": "EveryresidualsourceisunitRlinearcombinationoforiginalvanishingQ/Pfsource. Targetresidual_j \u2261 recordedunit_j *originalPz_j modulooriginalsourceideal overQQ[\u03ba\u00b1,\u03c4\u00b1]. NofreePwassumedzero. Eachstagehasindependentfinitecolumn/EXACTtargetunitdiagnostic; characteristiczeroprefixactualintegeroperations. NoASclassification/newnecessarylinearwitness."
+}

@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "scope": "Entire scalar +/-iI c0 simple3_flag_axis_eps1 projection excluded.",
+  "exact_primitive_replays": [
+    {
+      "case": "radical_necessary",
+      "singular_version": "4.4.1",
+      "script_sha256": "3332b56066dffab2f98d64166bf21f1db6a50f5943b5a1e5fb870d3df052f927",
+      "script": "certificates/finite_three_simple_flag_axis_elimination/radical_necessary.sing",
+      "ordered_substitutions": [],
+      "unit": false,
+      "actual_d2_if_proper": false
+    },
+    {
+      "case": "reduced_square",
+      "singular_version": "4.4.1",
+      "script_sha256": "082d55ed1eb006bbd414777cb3a7d6b875a2ab5ef669e1f62e1cc22951c02fb2",
+      "script": "certificates/finite_three_simple_flag_axis_elimination/reduced_square.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          9,
+          "0"
+        ],
+        [
+          5,
+          "-2*v4"
+        ]
+      ],
+      "unit": false,
+      "actual_d2_if_proper": true
+    }
+  ],
+  "necessary_radical_conditions": "v0\u00b2=v8\u00b3=v9\u00b3=0,2v4+v5=0;hencev0=v8=v9=0 overanychar0field",
+  "actual_square": "AllsixKSQe5zero afternecessarysubstitutions,SQ=PI6,purecol5=d\u00b2",
+  "obstruction": "Finitequadraticdual cannot surject tok[D].",
+  "limitations": [
+    "Independent audit,novelty search,andglobal classification remain open."
+  ]
+}

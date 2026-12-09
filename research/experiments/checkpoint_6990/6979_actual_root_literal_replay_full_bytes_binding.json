@@ -1,0 +1,17 @@
+{
+  "status": "PASS_ACTUAL_R13_LITERAL_SEVEN_PIVOTS_THREE_COMPLETION_EVENTS_REPLAY_ALL_COMPACT_RAW_BYTES_AND_COMPRESSED_BYTES_IDENTICAL_TO_ORIGINAL6902",
+  "input": "work/6886_latest_transported_row_reduction_factorized.bin.gz",
+  "result": "work/6977_actual_root_literal_replay_factorized.bin.gz",
+  "compressed_sha256": "0d5c95065313b53048339099abf79b094dd8382ce0235ac6758d7bd2fe0444c1",
+  "uncompressed_sha256": "8870b6d35bbe2b9b5ff317c49d987ee899bf740010600893e277fd08f62aa670",
+  "uncompressed_bytes": 1407254964,
+  "reference": "work/6915_exact_row_projection_byte_audit.json",
+  "pivots": 7,
+  "completion_events": 3,
+  "source_rows": 309,
+  "source_columns": 646,
+  "stop_note": "All seven prescribed pivots completed. Faster prescribed replay reaches the mass guard after the last pivot; old time-bounded run stopped for time at same completed step. Stop-reason difference has no effect on the EXACT matched payload.",
+  "native_seconds": 93.7244,
+  "seconds_for_integrity_and_SHA": 9.536905340995872,
+  "scope": "Actual char0 exact operator replay plus full original serialized byte identity, not merely finite diagnostics. No target-membership/classification result."
+}

@@ -1,0 +1,106 @@
+\subsection{非平方結合で第二自己対が非零かつ垂直交代ブロックが零の場合}
+\label{subsec:minus-star-graph-binary-zero-vertical}
+定理\ref{thm:minus-star-graph-binary-null-pairing}の記号を使う。
+$Q$ は階数二、$b=v y$ はその支持平面 $U=\langle x,y\rangle$ 内にある。
+$o\ne0$ として束の基底を直交化し $J=\operatorname{diag}(\mu,o)$ とする。
+\begin{theorem}\label{thm:minus-star-graph-binary-zero-vertical}
+$G=0$ のとき $\mu=0$ または $b$ が等方的なら正則な対象はない。
+残る全対象は $dh(1-d^2)\ne0$ に対する次の六関係で (GQR) を満たすものに一致する。
+\[
+\begin{gathered}
+ [X,Y]=0,\quad X^2+Y^2+T^2+d\{T,Y\}=0,\quad [Y,Z]=\{T,X\},\\
+ [Z,X]=(1-d^2)\{T,Y\},\quad \{T,Z\}=-d[X,T],\quad
+ Z^2=h\big(X^2+(1-d^2)Y^2\big).
+\end{gathered}                                                       \tag{BV}
+\]
+$(d,h)=(2,1)$ は正則。同型である必要十分条件は $(d'^2,h')=(d^2,h)$。
+全自己同型群は $k^\times\times\mu_2$、単冪元は恒等のみで中央化群は全群である。
+\end{theorem}
+\begin{proof}
+$Q,\ell$ は前定理の二行のいずれかで $F=-v z\ell^{\mathsf T}$。
+$G=0$ のため純交換子は $[x,y]$。
+最後の一方向と水平交代 $z$ の間の可逆二次ブロックを消す。逆の $zz$ 成分は零で、
+残る列はこの $z$ 側にだけ結合するので他の成分は変わらない。さらに第二束方向 $o$ を消すと、
+$\iota:k^2\hookrightarrow k^3$ として
+\[
+ N=\begin{pmatrix}A_0&-\iota& b\\ -\iota^{\mathsf T}&H_U&0\\ b^{\mathsf T}&0&\mu\end{pmatrix},
+ \quad A_0=\mu j Q+okS,\qquad H_U=-o(\operatorname{adj}S)_U,\quad \operatorname{rank}N=3 .
+\]
+
+\paragraph{第一自己対零}
+$\mu=0$ とする。$H_U b\ne0$ なら最後の三列は独立であるが、
+その三ベクトルの Gram 行列 $\operatorname{diag}(H_U,0)$ は特異となり、階数三に反する。
+従って $H_U b=0$ で、最後の束列は水平交代二列の線形結合である。
+$H_U=0$ は交差 $-I_2$ から階数四以上となり不可能。従って $H_U=\eta x x^{\mathsf T}$, $\eta\ne0$。
+このピボットと $y$ の双曲対を消せば、残余の階数零より
+$A_{0,xx}=1/\eta$, $A_{0,xz}=A_{0,zz}=0$。従って $k\ne0$, $S_{xx}\ne0$, $S_{xz}=S_{zz}=0$。
+余因子の式から $S_{yz}\ne0$。第三文字を選び直すと
+$S=A x^2+yz+zy$, $A\ne0$, $k=1/(o^2 A)$ を得る。
+
+束列と交代列から $[x,y]=\{t,y\}=0$, $S+k t^2=0$, $[y,z]=\{t,x\}/o$。
+残りは $[\ell,t]=o A(Q+j t^2)$, $[z,x]=\{t,z\}/(oA)+v(Q+j t^2)$。
+$T=t/(oA),X=x,Y=c y,Z=z/(A c)$ と置く。いずれの行でも最初の四関係は
+\[
+ [X,Y]=0,\quad \{T,Y\}=0,\quad [Y,Z]=\{T,X\},\quad \{Y,Z\}=-X^2-T^2 .
+\]
+等方的な行では $c^2=v/A$, $L=cj(oA)^2$ とし
+$[Y,T]=\{X,Y\}+LT^2$, $[Z,X]=\{T,Z\}+[Y,T]$。
+非等方的な行では $c=1$, $u=v/A$, $L=j(oA)^2$ とし
+$[X,T]=X^2+Y^2+LT^2$, $[Z,X]=\{T,Z\}+u[X,T]$。
+各行の係数関数体で次数四の商次元はともに $36$。従って全特殊化で必要値 $35$ を超える。
+
+\paragraph{第一自己対非零}
+$\mu\ne0$ なら $N$ の最後の対角を消し、階数二の残余を得る。
+二つの水平交代列は独立だから $H_U$ は可逆で、その逆が
+$A_0-bb^{\mathsf T}/\mu$ の $U$ ブロックになり、他成分は零。
+$S$ が二元支持でないので $k=0$, $j\ne0$。
+$\det((\operatorname{adj}S)_U)=S_{zz}\det S$ より $S_{zz}\det S\ne0$。
+前定理と同様に第三軸を選んで $S=R+z^2$ とする。$r^2=j$, $d=v/(\mu r)$,
+$M=q-d^2 yy^{\mathsf T}$ を二元行列として、
+\[
+ H_U^{-1}=\mu j M=-R/(o\det R),\qquad R=-M/(o\mu j\det M).
+\]
+$(X,Y,Z,T)=(x,y,z/(\mu r),rt)$, $h=1/(o\mu^3r^4\det M)$ と取ると六関係は
+\[
+ [X,Y]=0,\quad Q+T^2+d\{T,Y\}=0,\quad
+ \binom{[Y,Z]}{[Z,X]}=M\binom{\{T,X\}}{\{T,Y\}},\quad
+ \{T,Z\}=-d[\ell,T],\quad Z^2=h M(X,Y).
+\]
+$M(X,Y)$ は二元の対称二次式である。逆に $\mu=j=1,v=d,o=1/(h\det M)$ が全ての候補を与え、
+消去の逆から平坦化は階数六、対称射影は五である。
+等方的な行では $Q=XY+YX,\ell=Y$、関数体 $\mathbb Q(d,h)$ で次数五の商次元が $57$ となり
+全閉点で必要値 $56$ を超える。非等方的な行では $M=\operatorname{diag}(1,1-d^2)$、
+可逆性は $d^2\ne1$ で、関係は (BV) となる。
+\path{code/verify_scalar_minus_one_odd_star_graph_binary_zero_vertical.py} は四つの全列表示と三つの関数体次元を検算する。
+
+\paragraph{有限正則性判定}
+$B=1-d^2$, $C=Z^2$ とする。$X,Y$ は可換で $C=h(X^2+BY^2)$ より $C$ は $X,Y$ と可換である。
+$T$ との可換性には、最初 $C$ を $zz$ と読んだ次の六移動を使う。
+\[
+\begin{aligned}
+ yx&\to xy, & yt&\to-ty+(zx-xz)/B,\\
+ xt&\to tx-(tz+zt)/d, & yz&\to zy+2tx-(zt+tz)/d,\\
+ xx&\to(zx-xz)/d+(B/d^2)tt+C/(hd^2), &
+ yy&\to-(zx-xz)/(dB)-tt/d^2-C/(hd^2).
+\end{aligned}
+\]
+前定理の重なり差の記号で $zzt-tzz=h(E_{xxt}-(d^2-1)E_{yyt})$。
+従って中心係数 $C$ を導入し $zz\to C$ を加える。
+重なり $yxx,yxt,yxzx,yztx,xxzx$ から順に首項 $ztx,xzx,zttt,ztzt,xztt$ の移動を得る。
+係数は $-2/d^2,2/B,-B/d^3,-2/d^2,-B/d^2$ で全て単元であり、
+得られた十二移動の全重なりの差は零に簡約される。
+\path{code/verify_scalar_minus_one_odd_star_graph_binary_zero_vertical_regular.py} が不定元上で
+これを再現する。従って全閉点で既約語は $k[C]$ 自由基底、$C$ は正則で
+先頭単項環と Tor 上限は定理\ref{thm:minus-star-graph-square-transverse-regular}に一致する。
+元の巡回トップの平坦化は階数六なので、同定理の必要十分条件を (BV) の六関係に適用できる。
+$(2,1)$ で内部次数三から十の第三微分の階数は $4,15,36,70,120,189,280,396$ である。
+
+\paragraph{同型と群}
+$L,kT$ と結合の二因子が内在的であり、$kY$, $k(X^2+Y^2+T^2)$、従って $kX$ を保つ。
+さらに $S(\operatorname{Ann}U)=kZ$ も保つ。四倍率を $A,D_1,E,D$ とすると
+$A^2=D_1^2=D^2$, $D_1 E=DA$ なので $E^2=D^2$。
+(BV) の第二関係で $\{T,Y\}\ne0$ より $d'=d D_1/D$。
+最後の二次式は非零であり、$Z^2$ の関係から $h'=h$。
+逆に $d'=-d$ なら $Y,Z$ の符号をともに変える写像が同型である。
+同一係数では $D_1=D$, $A=E=\pm D$ の全てが実現し、主張を得る。
+\end{proof}

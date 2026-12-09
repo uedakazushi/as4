@@ -1,0 +1,70 @@
+\section{非釣り合い二重根配置の全追加二次式の射影分類}
+\label{sec:quarter-unbalanced-double-q-atlas}
+$S=\langle b,a\rangle$、$U_0=\langle bc,bd,a^2,ac-b^2,ad\rangle$ とする。
+\begin{theorem}
+$U=U_0+\langle Q\rangle$ が二被約基点を持つ全場合の
+射影の全 $\mathrm{GL}_4$ 軌道は、次の標準形で尽くされる。
+\[
+\begin{array}{c|l}
+\text{境界四軌道}&Q=cd+\epsilon ab+\eta ac,\quad \epsilon,\eta\in\{0,1\}\\
+\text{主部の二固定軌道}&Q=c^2+d^2,\quad c^2+d^2+ab\\
+\text{主部の一変数族}&Q=c^2+d^2+t ab+ac,\quad t\in\Bbbk
+\end{array}\tag{QUD1}
+\]
+異なる行・異なる固定型は移らず、一変数族の全同型条件は $t'=t$ または $-t$ である。
+これは射影の幾何的分類であり、各射影上のAS正則対象の分類は別に必要である。
+\end{theorem}
+\begin{proof}[全正規化群]
+$U_0$ の支持は $a=b=0$ の直線であり、$S$ は内在的である。
+前節の全乗法束分類により、非釣り合い束の共通核は $\langle d\rangle$、
+印の三次式の二重根・単純根は $S$ の相異なる二直線を内在的に与える。
+従って全正規化写像は $a'=Aa,b'=Bb,d'=Dd$ とし、
+$c'=Cc+La+Mb+\ell d$ と書ける。
+$bc$ の像の商成分は $BLab+BMac$、$ac-b^2$ の像の商成分は $(AC-B^2)ac$ である。
+よって $L=M=0,C=B^2/A$ となる。
+逆に次は全て $S,U_0$ を保つ：
+\[
+ a'=Aa,\quad b'=Bb,\quad c'=B^2A^{-1}c+\ell d,\quad d'=Dd,
+ \qquad ABD\ne0.
+ \tag{QUD2}
+\]
+二基点から $S$ と $U_0=U\cap SV$ を復元できるので、
+追加式の全射影同型も(QUD2)から得られる。
+\end{proof}
+\begin{proof}[全追加式の軌道]
+商の一般元を
+$Q=xab+yac+uc^2+vcd+wd^2$ と書く。
+$U_0$ は直線上の全点で法方向の一次微分の階数が二なので、
+二被約基点の条件は $v^2-4uw\ne0$ と同値である。
+(QUD2)の全商作用は
+\[
+\begin{aligned}
+ x'&=ABx,&y'&=B^2y,\\
+ u'&=B^4A^{-2}u,&
+ v'&=B^2A^{-1}(Dv+2\ell u),\\
+ w'&=D^2w+D\ell v+\ell^2u.
+\end{aligned}\tag{QUD3}
+\]
+$u=0$ なら $v\ne0$、$\ell=-Dw/v$ で $w'=0$ とできる。
+追加式の倍率によって $v'=1$ とすると、残る $x,y$ の二トーラス文字は
+$A^2/(BD),A/D$ で独立である。
+従って各係数を零または一に標準化し、境界四軌道を得る。
+
+$u\ne0$ なら $\ell=-Dv/(2u)$ で $v'=0$、
+$w'=D^2(4uw-v^2)/(4u)\ne0$ とできる。
+トーラスと追加式の倍率により $u'=w'=1$ とした後、
+残る作用は
+\[
+ (x,y)\longmapsto(r^3x,r^2y),\qquad r\ne0.
+ \tag{QUD4}
+\]
+従って $x=y=0$、$y=0,x\ne0$ の二固定軌道と、
+$y\ne0$ を $y=1$ にする一変数族が得られる。
+最後の規格化を保つ $r$ は $\pm1$ だけなので、$t\sim-t$ が全同型条件である。
+$u$ と $x,y$ の零・非零は対応する規格化後の全正規化群で不変であり、
+表の異型間には同型がない。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_two\_point\_unbalanced\_double\_q\_atlas.py}。
+\par\noindent
+この射影分類だけでは、関係トップの候補や正則性は決定していない。

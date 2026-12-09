@@ -1,0 +1,232 @@
+\subsection{負恒等中山・混合階数四の通常像}
+\begin{proposition}[冪零二ブロック通常像の包含と横断変形]
+\label{prop:moduli-nil22-matching-axes}
+零交換子で反転奇作用素が $J_2\oplus J_2$ 型となる全 AS 通常像の飽和閉包を
+$N_{22}$ とする。これは $Z_{\mathrm{ax}}$ の既約な余次元一の閉部分集合であり、
+$N_{22}$ を含む $\overline\UU$ の既約成分は $Z_{\mathrm{ax}}$ に限る。
+\end{proposition}
+
+\begin{proof}
+原典の全係数正規形
+（\path{SCALAR_MINUS_ZERO_FOUR_NIL_SECANT.tex}、
+\path{SCALAR_MINUS_ZERO_FOUR_NIL_COMPLETE.tex}）を使う。
+$A,B,S,T\ne0$, $L\in k$, $\xi^2=-1$ とし、
+$D_1=da-bc$, $E_1=ad-cb$ と書く。六関係は
+\[
+ c^2-Aa^2,\quad d^2-Bb^2,\quad [a,c]-Sb^2,\quad [b,d]-Ta^2,
+ \quad ba+\xi ab,\quad 2(D_1-\xi E_1)+Lab .
+\]
+ここで $(A,B,S,T)=(h_1/g_1,h_2/g_2,-2/h_1,-2/h_2)$ である。
+二つの符号は $(a,c)$ と $(b,d)$ の交換で移り合う。
+固定符号の係数源は既約で、原典の三つの完全不変量と
+一般自己同型群次元一より、飽和像閉包は既約十八次元である。
+
+(AX3) の四文字を $x,y,z,w$ と書く。$PQ\ne0$ で
+$\alpha=m/P$, $\beta=n/Q$, $X=P(1-\alpha^2)$,
+$Y=Q(1-\beta^2)$, $V=4/(Y(1+t_{\mathrm{ax}}))$, $U=V+2X$ と置く。
+Gram 行列の列を添字で表せば
+\[
+ C_{xx}/P,\quad C_{yy}/Q,\quad C_{xz}+C_{zx}-2m C_{xx}/P,
+ \quad C_{xz}-C_{zx},\quad C_{xw},\quad C_{wx}
+\]
+は順に
+\[
+ \begin{gathered}
+ x^2+z^2+\alpha\{x,z\},\quad y^2+w^2+\beta\{y,w\},\quad
+ U\{x,z\}-2[y,w],\quad V[x,z]-2\{y,w\},\\
+ uxw+2yz,\qquad uwx-2zy .
+ \end{gathered}
+\]
+行 $(zz,ww,wy,yw,xw,wx)$ の小行列式は $-8u^2$ であり、六列は全関係を張る。
+逆に $UV(U-V)(1-\alpha^2)(1-\beta^2)u\ne0$ なら
+\[
+ X=(U-V)/2,\quad Y=4X/(UV),\quad t_{\mathrm{ax}}=(U+V)/(U-V),
+ \quad P=X/(1-\alpha^2),\quad Q=Y/(1-\beta^2)
+\]
+によって $(t_{\mathrm{ax}}^2-1)XY=4$ となり、(AX1) の点を得る。
+
+任意の上記冪零係数を固定し、$t=e^2$, $k_0=-L/(4\xi)$ として
+\[
+ \begin{gathered}(x,y,z,w)=(a-ec,b-ed,a+ec,b+ed),\\
+ \alpha=-\frac{1+At}{1-At},\quad\beta=-\frac{1+Bt}{1-Bt},
+ \\ U=\frac{2eT}{1-At},\quad V=\frac{2(1-Bt)}{eS},
+ \quad u=2\xi\frac{1+k_0e}{1-k_0e}\end{gathered}
+\]
+と取る。$k((e))$ 上では基底変換は可逆であり、
+$U,V$ の $e$ 進付値が $1,-1$ なので上の開条件は全て成立する。
+六列を書き直すと最初の四関係は冒頭の四関係と同じ部分空間を張る。
+実際、平方の二列をそれぞれ $(1-At)/(4t)$, $(1-Bt)/(4t)$ 倍すれば
+$c^2-Aa^2,d^2-Bb^2$ となり、これらを法として中央の二列はそれぞれ
+$-4e([b,d]-Ta^2)$ と $4(1-Bt)([a,c]-Sb^2)/S$ となる。
+後二列をそれぞれ $(1-k_0e)/2$, $(1-k_0e)/(2\xi)$ 倍して $F,G$ と書く。
+$(F+G)/2,(G-F)/(2e)$ を取れば
+\[
+ \begin{gathered}
+ ba+\xi ab-t(dc+\xi cd)+k_0t(D_1+\xi E_1),\\
+ D_1-\xi E_1+k_0(ba-\xi ab)-k_0t(dc-\xi cd)
+ \end{gathered}
+\]
+となる。従って六平面は $t$ の多項式で表示できる。
+$t=0$ で第五列を法とする第六列の二倍は $2(D_1-\xi E_1)+Lab$ である。
+行 $(cc,dd,ac,bd,ba,da)$ の特殊小行列式は第六列を二倍する前に $1$ であり、
+全許容係数において $t=0$ の近傍で Grassmann 多様体への射を得る。
+一般ファイバーは二次拡大後に (AX1) の飽和像に入るので
+$N_{22}\subset Z_{\mathrm{ax}}$ が従う。
+
+$\xi=i$, $(A,B,S,T,L)=(2/5,3/7,-1,-2/3,11)$ の点で必要条件の接次元は
+$60-41=19$ である。この点を通る $Z_{\mathrm{ax}}$ が十九次元であるから
+必要条件スキームの局所環は正則で、ここを通る既約成分は一つである。
+また飽和微分 $(O\mid P)$ の階数は十八で、上の $t$ 微分を加えると
+十九次小行列式 $266200i/81$ が非零となる。従って余剰接方向は実際に横断曲線で積分される。
+\path{code/verify_moduli_nil22_matching_axes.py} は六列の変換を記号計算し、
+この小行列式を $\mathbf Q(i)$ 上で検証する。
+\end{proof}
+
+\paragraph{冪零二ブロック層に沿う一意性}
+いずれの許容係数の関係点でも、全AS関係空間の被約閉包は滑らかで、
+この点を通る成分は $Z_{\mathrm{ax}}$ だけである。
+実際、上の包含により局所次元は少なくとも $19$ である。
+原典 \path{SCALAR_MINUS_ZERO_FOUR_NIL_COMPLETE.tex}の軌道正規化
+$\xi=i,\ A=S=1$ を用いれば $h_1=g_1=-2$ となる。
+$u=h_2,\ v=g_2,\ t=L$ とおくと $u,v$ は単元である。
+関係行列 $R$ に対し、三次乗法行列 $M=\mu(R)$ の右核の列基底を $K$、
+左核の行基底を $Q$ とする。階数 $44$ 以下の必要条件の接写像は、
+関係の変分 $D$ を $Q\mu(D)K$ に送る。
+\path{code/verify_moduli_nil22_tangent.py} は $t=0$ で選んだピボットを
+係数環 $\mathbb Q(i)[u^{\pm1},v^{\pm1},t]$ 全体で使う。$R$ の六次ピボットは
+単元であり、$M$ の四十四次ピボットは $2^{24}i u^{11}v^3$ である。
+これを反転して得た $K,Q$ は自由座標に単位行列を持ち、全係数で基底となる。
+この基底で接写像の四十一次小行列式は $(-1+i)v^6/(64u^{10})$ である。
+従って各点の接次元は $60-41=19$ 以下である。
+局所次元と埋込み次元はともに $19$ であり、正則局所環の成分の一意性が結論を与える。
+
+\paragraph{二交換子の量子部分。}
+混合階数 $m=4$ の全通常層を考えるとき、純交換子数 $c$ は
+$m\le6-c$ より $0,1,2$ に限る。$c=2$ の原典
+\path{research/proofs/SCALAR_MINUS_TWO_RANK_FOUR_MIXED.tex}の表示は、
+$V=U\oplus W$、$\dim U=\dim W=2$ として
+\[
+ \begin{gathered}{[U,U]}=[W,W]=0,\qquad wu=q\,uw+(Xu)(Yw),\quad
+ \\ X\in\mathfrak{sl}(U),\quad Y\in\mathfrak{sl}(W),\quad
+ \det X\det Y=1+q^2,\quad q\ne0 .\end{gathered}
+\]
+この全通常像の飽和閉包を $W_2$ とする。係数超曲面は既約である。
+実際 $X_{12}$ を最後の変数に取ると $\det X\det Y-1$ は
+他の係数の関数体上で非定数の一次式ゆえ平方でなく、
+$q^2-(\det X\det Y-1)$ は Gauss の補題で既約である。
+内部二交換子と $wu$ の四係数に固定ピボットがあるので関係射は全域で正則。
+$q^2+1\ne0$ では $X,Y$ は半単純で混合交換係数が
+$q\pm\sqrt{1+q^2}$ の対角量子多項式環となる。従って全 $W_2$
+が量子多項式成分に入る。$q=\pm i$ の零テンソル、一因子または両因子が
+冪零となる全表示もこれで被覆される。AS 性は原典の全係数 PBW 証明による。
+一般点では自己同型が二面を保ち、両者の固有軸を同時に交換できるので、
+全群は $(\Gm)^4\rtimes C_2$。二面の交換は $q$ を $-q$ に移し、
+$q^2$ が通常同型の一般係数なので $\dim W_2=12+1=13$、
+有理同型商の次元は一である。
+混合交換係数はいずれも $-1$ にならないため、一般点の純対称関係は零である。
+
+一方 $c=1$ の冪零型は原典で排除され、半単純の二表の全像閉包は
+命題\ref{prop:moduli-semisimple-two-two-source-closure}の $Z_{22}$ である。
+この成分は (S222) の二つの列 $a+b$ により非零の純対称関係を持つ。
+$Z_{\rm ax}$ では (AX3) の $aa,bb$ の列、$Z_\infty$ では
+\eqref{eq:moduli-S-infinity-relations}、$Z_{\rm cb}$ では (CBII2) の二関係、
+冪零二ブロックでも $c^2-Pa^2,d^2-Qb^2$ が純対称である。
+純対称関係が一つ以上あることは閉条件である。従って $W_2$ は
+他のこれらの閉包の和には含まれず、混合階数四の通常像閉包の既約成分をなす。
+全 AS 関係閉包では、これは十八次元の量子多項式成分の真の閉部分である。
+
+\begin{corollary}\label{cor:moduli-mixed-four-full}
+負恒等中山・混合階数四の全 AS 通常関係像の被約閉包の既約成分は
+\[
+ Z_{\mathrm{ax}},\quad Z_{22},\quad Z_\infty,\quad Z_{\mathrm{cb}},\quad W_2
+\]
+であり、次元は順に $19,18,17,17,13$ である。
+\end{corollary}
+\begin{proof}
+原典の混合階数四の層別では、奇作用素の非零型は半単純二対二と冪零二ブロックに尽きる。
+$c=0$ は系\ref{cor:moduli-sem22-zero-full-layer}と命題\ref{prop:moduli-nil22-matching-axes}、
+$c=1,2$ は直前の二交換子と一交換子の議論で全係数を覆う。
+最初の四集合は相異なる全 AS 成分で、最後の集合の非包含は純対称関係の閉条件による。
+\end{proof}
+
+\paragraph{特殊自己同型を含む冪零二ブロックの twist。}
+\begin{proposition}\label{prop:moduli-clifford-four-two-sign}
+$V=A\oplus B$, $\dim A=\dim B=2$ とする。
+$E\in\Gr(4,\operatorname{Sym}^2 A\oplus\operatorname{Sym}^2 B)$、
+$F\in\Gr(2,A\wedge B)$ に対し、すべての $E\oplus F$ は
+定理\ref{thm:moduli-two-even-secant-component}の $Z_{\rm sec}$ に属する。
+\end{proposition}
+\begin{proof}
+$A\otimes B\simeq A\wedge B$ で $F$ を行列束と読む。一般の $\mathbb PF$ は
+階数一の滑らかな二次曲面と相異なる二点で交わり、二点の左右の因子はそれぞれ独立である。
+よって $A,B$ の基底を取れば $F=\langle[e_0,f_0],[e_1,f_1]\rangle$ となる。
+この $F$ を固定し、$E$ の四つの行を
+\[
+ (e_0+t_je_1)^2+u_j(f_0+t_j f_1)^2,\qquad 1\le j\le4
+\]
+とする。相異なる非零 $t_j$ と $u_j\ne0$ で四行が独立なら、
+(SE) で二平面を $(e_0,f_0),(e_1,f_1)$ とし、(SE) のパラメータを
+$t_j^{-1},\ G_j=t_j\operatorname{diag}(1,u_j)$ とした特殊化である。
+$G_j$ を一般の対称行列に動かせば (SE) の三つ組独立条件を満たし、
+独立六行の Grassmann 射が正則なので特殊値も $Z_{\rm sec}$ に属する。
+
+この八係数の写像は $\Gr(4,6)$ を支配する。各行の座標を
+$v(t,u)=(1,t,t^2,u,ut,ut^2)$ とし、$t=(1,2,3,4), u=(2,3,5,7)$ で評価する。
+四行は独立である。右核の基底を
+\[(-1,3,-2,-1,1,0)^{\mathsf T},(-37,30,-17,11,0,1)^{\mathsf T}\]と取る。
+これを列とする行列 $K$ に対し、各行の微分 $\partial_t v,\partial_u v$ に
+$K$ を掛けた二行の行列式は順に $12,-4,4,-12$。
+独立な四行の各々の像を二次元商で自由に動かせるので微分は全射である。
+$Z_{\rm sec}$ は閉で、$(E,F)\mapsto E\oplus F$ は対称・交代の直和による射である。
+従って固定した一般 $F$ で全 $E$ が入り、既約な二つの Grassmann 多様体の積全体でも成立する。
+\end{proof}
+
+冪零二ブロックの六関係を原典通り $P,Q,S,T,L,\xi=i$ で書く。
+全自己同型は共通スカラーを除き
+$g=\operatorname{diag}(1,r,\tau,\tau r)$、$\tau=r^2$、$r^4=1$、
+$(\tau-1)L=0$ である。
+右 twist の関係 $(1\otimes g^{-1})R$ を取ると、$r=-1$ は
+$(P,Q,-S,-T,-L,-i)$ の通常表示になる。$r=1$ は恒等である。
+$L=0$ での追加二枝 $r=\pm i$ では、$A=\langle a,c\rangle$、$B=\langle b,d\rangle$
+として最初の四行は $\operatorname{Sym}^2 A\oplus\operatorname{Sym}^2 B$ に入る。
+第五と第六の行は尺度を除いて
+\[
+ ba+(i/r)ab,\qquad da+(i/r)ad+(i/r)cb+bc
+\]
+である。$r=i$ なら六行が対称で $Z_{\rm Cl}$、$r=-i$ なら最後の二行が
+$A\wedge B$ に入り命題\ref{prop:moduli-clifford-four-two-sign}から
+$Z_{\rm sec}$ に属する。後者の交代鉛筆は $[b,a]$ と $[d,a]+[b,c]$ で張られ、
+Pfaffian は後者の係数の平方の非零倍である。命題はこの接線境界にも適用される。
+従ってこの層からの一回の自己同型 twist は、全許容係数で通常層の閉包と
+二つの既認定成分 $Z_{\rm Cl},Z_{\rm sec}$ の和に入る。
+
+\paragraph{$r=-i$ 像の自己同型。}
+この枝では $P\ne Q$ の全点で、射影自己同型群はもとの四元巡回群と一致する。
+従ってこれらの点からもう一度自己同型で twist しても、元の四つの枝に入る。
+$P=Q$ でのみ射影群は位数八の二面体群に増大する。
+
+実際、$E=R\cap\operatorname{Sym}^2V$ の四関係は
+\[
+ c^2+Pa^2,\quad d^2+Qb^2,\quad
+ \{a,c\}+iS b^2,\quad \{b,d\}-iT a^2.
+\]
+その対称行列すべてに対する $H^{\mathsf T}M=MH$ の解は、
+最初の二式の核を保つから $A,B$ ごとに作用する。
+各平面への制限は対称二次形式全体を張るため、$H$ は各平面上でスカラーである。
+従って自己同型はこの二次元代数の二つの原始冪等元を置換し、二平面を保つか交換する。
+交代鉛筆の唯一の可分解点 $[b,a]$ から平面 $\langle a,b\rangle$ が定まり、
+その $A,B$ との交わりが二軸になる。$E$ に含まれる各平面上の純粋形式はそれぞれ
+最初の二式が張る直線に限られる。この直線を保存または交換する変換では
+$c,d$ の像に軸方向の平行移動は残らない。
+
+平面を保つ場合は $(a,b,c,d)\mapsto(\alpha a,\beta b,\gamma\alpha c,\delta\beta d)$
+と書け、純粋形式と第二の交代関係から $\gamma^2=\delta^2=1$、$\gamma=\delta$ を得る。
+残る二つの対称関係は $(\beta/\alpha)^2=\gamma$ と同値である。
+交換する場合は像を $(\alpha b,\beta a,\gamma\alpha d,\delta\beta c)$ と書く。
+同じ比較は $\gamma^2=P/Q$, $\delta^2=Q/P$, $\gamma=\delta$ を与え、
+二つの対称関係は
+$S\beta^2=-T\gamma\alpha^2$, $-T\alpha^2=S\delta\beta^2$ を与える。
+従って $\gamma\delta=1$、$P=Q$ が必要である。
+逆に $P=Q$ なら $s^2=-T/S$ として $(a,b,c,d)\mapsto(b,sa,d,sc)$ が自己同型であり、
+全交換はその四元巡回群による剰余類になる。この交換は射影的に対合で、
+四元巡回群の生成元を逆元へ共役する。

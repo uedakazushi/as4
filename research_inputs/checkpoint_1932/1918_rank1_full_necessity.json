@@ -1,0 +1,18 @@
+{
+  "case": "rank1_full_necessary",
+  "singular_version": "4.4.1",
+  "script_sha256": "963cdad1564a6ea7130f6b451cc20e05874a216a8bc73d18dab6151dcc8d380e",
+  "script": "certificates/scalar_quarter_Kronecker_samples_discovery/rank1_full_necessary.sing",
+  "primitive_quartic_count": 488,
+  "unit": false,
+  "substitutions": {},
+  "necessary_targets": [
+    "v7",
+    "v10",
+    "2*v4 - v6",
+    "v2 + 2*v5",
+    "v3*(4*v5**2 + (v0 - 2*v9)**2)",
+    "(v11 + v8)*(4*v5**2 + (v0 - 2*v9)**2)",
+    "2*v0*v8 - 2*v1*v8 - 4*v11*v9 + v3**2 + v6**2 - 4*v8*v9"
+  ]
+}

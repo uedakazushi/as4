@@ -1,0 +1,15 @@
+{
+  "status": "PASS_EXACT_RATIONAL_F_ZERO_BRANCH_AND_REGULAR_N7_SPECIALIZATION_ONLY",
+  "constant_field": "QQ(r),r^2=2; the other component is Gaussian-independent r conjugation",
+  "coefficient_invariants": "u=h^3,v=h^2*y=4*u+3+2*r*(u-1)",
+  "f": "0",
+  "s_numerator": "4*u",
+  "s_denominator": "44*u^2*r + 64*u^2 + 4*u + 20*r - 28",
+  "generic_formula": "s=4*u/(a2/(u-1)),t=0; cancellation exact",
+  "denominator_at_h1_u1": "64*r + 40",
+  "denominator_full_QQ_norm_at_u1": "-6592",
+  "source_q2_s2": "44*u^3*r + 64*u^3 - 44*u^2*r - 60*u^2 + 20*u*r - 32*u - 20*r + 28",
+  "source_q2_s": "-4*u*(u-1)",
+  "original_tensor_Punit_AS_or_exhaustion_not_yet_verified": true,
+  "seconds": 0.008111090981401503
+}

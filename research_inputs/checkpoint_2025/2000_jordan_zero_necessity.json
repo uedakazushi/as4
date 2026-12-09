@@ -1,0 +1,20 @@
+{
+  "case": "jordan_zero_full_necessary",
+  "singular_version": "4.4.1",
+  "script_sha256": "0fc224af7377ae52a6f8681942966e8b1246ab2599fd80dd536b8714000e1bd6",
+  "script": "certificates/scalar_quarter_rankone_jordan_zero_discovery/jordan_zero_full_necessary.sing",
+  "primitive_quartic_count": 493,
+  "unit": false,
+  "substitutions": {},
+  "necessary_targets": [
+    "v2",
+    "v3",
+    "v4",
+    "v7",
+    "v8",
+    "v9",
+    "-v1*v11 + v10*v5",
+    "v0*v1*v6 - v5*(v0*v1 + v0*v5 + v1*v5)",
+    "v0*v1*v11 + v0*v10*v6 + v0*v11*v2 + v0*v11*v5 - v0*v7*v9 + v1*v11*v5 + v1*v3**2/2 + v1*v3*v4 + v1*v3*v7 + v1*v3*v8 + v1*v4*v7 + v1*v7**2/2 + v1*v7*v8 - v10*v2*v5 - 2*v11*(v0*v1 + v0*v5 + v1*v5) + v2*v3**2/2 + v2*v3*v4 + v2*v3*v8 + v2*v4*v7 + v3**2*v5/2 + v3**2*v6/2 + v3*v4*v5 - v3*v4*v6 + v3*v5*v7/2 + v3*v5*v8 + v3*v5*v9"
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "status": "PASS",
+  "scope": "U=<ac,ad,bc,bd,a²>, with nonzero cd coefficient in the unique actual commutator.",
+  "rank_equation_groebner_basis": [
+    "-x0*x2*x6 + x1**2*x6 + 2*x1*x6",
+    "-x0*x2*x8 + x1**2*x8 + 2*x1*x8",
+    "-x0*x5 + x1*x3",
+    "-x0*x6 + x2*x3 - 2*x5",
+    "-x0*x7 + x1*x4",
+    "-x0*x8 + x2*x4 - 2*x7",
+    "-x0*x6 + x1*x5",
+    "-x1*x6 + x2*x5 - 2*x6",
+    "-x3*x7 + x4*x5",
+    "-x3*x6 + x5**2",
+    "-x3*x8 + x4*x6",
+    "-x0*x8 + x1*x7",
+    "-x1*x8 + x2*x7 - 2*x8",
+    "-x3*x8 + x5*x7",
+    "-x5*x8 + x6*x7",
+    "-x4*x8 + x7**2",
+    "g - 1/8"
+  ],
+  "forced_gamma": "1/8",
+  "isotropic_image_branches": [
+    {
+      "name": "image_aL2",
+      "remaining_equations": [
+        "-x10/8",
+        "-x11/8",
+        "-x12/8",
+        "-x13/8",
+        "-x9/4",
+        "0"
+      ],
+      "forced_zero_parameters": [
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13"
+      ]
+    },
+    {
+      "name": "image_L1c",
+      "remaining_equations": [
+        "-x10/8 - 4*x13*x3",
+        "-x11/8",
+        "-x12/8 - 4*x13*x4",
+        "-x13/8",
+        "-x9/4",
+        "0"
+      ],
+      "forced_zero_parameters": [
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13"
+      ]
+    }
+  ],
+  "normal_forms": [
+    {
+      "name": "A",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(0, 2)": "8*h - 8",
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-8*h - 8",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_constant_minor": "1/64",
+      "dual_sample": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1,
+          0
+        ],
+        "Frobenius_pairing_determinants": [
+          "1",
+          "-1",
+          "1"
+        ]
+      },
+      "boundary_checks": {
+        "-1": {
+          "dimensions": [
+            1,
+            4,
+            6,
+            4,
+            1,
+            0
+          ],
+          "Frobenius_pairing_determinants": [
+            "1",
+            "-1",
+            "1"
+          ]
+        },
+        "1": {
+          "dimensions": [
+            1,
+            4,
+            6,
+            4,
+            1,
+            0
+          ],
+          "Frobenius_pairing_determinants": [
+            "1",
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "N",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(0, 2)": "-8",
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 2)": "-8",
+            "(0, 3)": "-8",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_constant_minor": "1/64",
+      "dual_sample": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1,
+          0
+        ],
+        "Frobenius_pairing_determinants": [
+          "1",
+          "-1",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "B1",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 2)": "8",
+            "(0, 3)": "-1"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 2)": "64",
+            "(0, 3)": "-16",
+            "(1, 2)": "-8",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_constant_minor": "1/64",
+      "dual_sample": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1,
+          0
+        ],
+        "Frobenius_pairing_determinants": [
+          "1",
+          "-1",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "B2",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 0)": "8",
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1",
+            "(1, 2)": "8"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-1"
+          },
+          "(3, 1)": {
+            "(0, 3)": "-16",
+            "(1, 2)": "64",
+            "(1, 3)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "first_flattening_constant_minor": "1/64",
+      "dual_sample": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1,
+          0
+        ],
+        "Frobenius_pairing_determinants": [
+          "1",
+          "-1",
+          "1"
+        ]
+      }
+    }
+  ],
+  "isomorphisms": "A_h is isomorphic to A_hprime iff hprime=+h or -h; N,B1,B2 are isolated and mutually distinct.",
+  "full_automorphisms": {
+    "A_h_nonzero": "diag(r N(u), diag(q,t))",
+    "A_0": "diag(r N(u), Q), Q in GL2",
+    "N": "diag(r N(u), q N(v))",
+    "B1": "diag(r N(u), q N(-u))",
+    "B2": "diag(r I2,q I2)"
+  },
+  "uniform_regularity": "All six PBW rules and all four overlaps hold identically, including h=0,+1,-1. Hilbert series and Koszul dual dimensions follow; the cyclic top has rank-six middle flattening and constant rank-four first-flattening minor 1/64, so the dual is Frobenius for every parameter.",
+  "limitations": [
+    "The zero-cd-coefficient chart of this projection remains.",
+    "Other rank-four projections and rank-five systems remain.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scope": "ExactcoefficientserializationfromtypedSingularinputandcanonicalas_exprroundtrip;noCASidealclaim",
+  "cases": [
+    {
+      "case": "atlas_finite_generic",
+      "bad_constraint_indices": [],
+      "Pbad": false
+    },
+    {
+      "case": "atlas_plus",
+      "bad_constraint_indices": [],
+      "Pbad": false
+    },
+    {
+      "case": "atlas_minus",
+      "bad_constraint_indices": [],
+      "Pbad": false
+    },
+    {
+      "case": "atlas_infinity",
+      "bad_constraint_indices": [],
+      "Pbad": false
+    },
+    {
+      "case": "curve_line",
+      "bad_constraint_indices": [],
+      "Pbad": false
+    },
+    {
+      "case": "curve_conic1",
+      "bad_constraint_indices": [],
+      "Pbad": false
+    },
+    {
+      "case": "curve_conic2",
+      "bad_constraint_indices": [
+        56,
+        65,
+        67
+      ],
+      "Pbad": false
+    }
+  ]
+}

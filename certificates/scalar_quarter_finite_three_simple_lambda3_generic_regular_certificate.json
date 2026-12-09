@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "scope": "Geometricgenericpointofexplicitconditionalrationaltwo-parameterlambda3familyisKoszulASregular4,H=(1-t)^(-4),NakiI. NOTallparameterfibersorwholelambdaclassification.",
+  "parameters": [
+    "q",
+    "s"
+  ],
+  "original_low": [
+    "1",
+    "(q**2*s + q**2 + s - 1)/(2*q)",
+    "s"
+  ],
+  "original_quadratic_cover_parameter": "(q**2*s + q**2 - s + 1)/(2*q)",
+  "odd_scale_squared": "-4*s**2*(q**2*s + q**2 - 2*q*s - 2*q + s - 1)**2/(q*(q - 1)*(s + 1)*(q*s + q - s + 1))",
+  "PfSS_over_odd_scale": "-s*(s - 1)*(q*s + q + s - 1)*(q**2*s + q**2 - 2*q*s - 2*q + s - 1)**3/(4*q**3*(q - 1)*(s + 1)**2*(q*s + q - s + 1)**2)",
+  "full_kernel_and_all_Schur_fiveQ_256tau_reconstructed": true,
+  "common_W_R_denominator": "q**2*s**3*(s + 1)*(q*s + q - s + 1)*(q**2*s + q**2 - 2*q*s - 2*q + s - 1)**3",
+  "positive_fiber": {
+    "q": "(1-i)/2",
+    "s": "3",
+    "r": "2",
+    "delta": "-2i",
+    "odd_scale_squared": "72",
+    "d_scaling_from_special": "1/(6-18i)",
+    "all_256_W_coefficients_equal": true,
+    "apolar_ranks": [
+      4,
+      6,
+      4,
+      1
+    ],
+    "quadratic_dual_dims": [
+      1,
+      4,
+      6,
+      4,
+      1,
+      0
+    ],
+    "Koszul_certificate": "scalar_quarter_finite_three_simple_lambda3_special_regular_certificate.json"
+  },
+  "proof_method": "Finite-flat-generic-Koszullemma:finitequadraticdualflatnearpositivefiberbyranksemicontinuityandapolarlowerbounds;normalizedbarcomplexrankcomparisoninEVERYinternaldegree=>genericKoszul;Frobeniusduality=>genericASregular.",
+  "W_sha256": "650b3af33eb4d5998bed928f20cd076e65e6d68792adaab38a5533941df1a2cf",
+  "limitations": [
+    "Nofinite-degreeHilbertextrapolationused.",
+    "Doesnotproveregularityatanyotherparticularq,s,norauniformZariskiopenofKoszulfibers.",
+    "Axiscoverage/allflags/denominatorboundaries/lowzero/fullisoAutremainopen.",
+    "Finite-threecompletedcount30/31;globalclassification,independentaudit,andnoveltysearchopen."
+  ],
+  "elapsed_seconds": 61.65286503100651
+}

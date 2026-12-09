@@ -1,0 +1,138 @@
+\section{構成一般同型類の明示四次方程式}
+\label{sec:quarter-balanced-formI-explicit-iso-quartic}
+一般同型類の関数体を、一つの明示四次式と四つの有理不変量で記述する。
+\begin{theorem}
+中山符号を固定した第一形式の構成族の幾何学的一般点を考える。
+既出の $s=v_4,f=v_5$ と $x=h^{-1}+yh-h^2$ を用い、
+\[
+\begin{gathered}
+ u=xy,\qquad \delta=xh+y/h-2,\qquad w=t^2,\\
+ k=y/h-1,\qquad z=tf/h,\qquad
+ \lambda=\frac{(2k-\delta)z}{2s+z}
+\end{gathered}
+ \tag{QBGImod1}
+\]
+と置く。構成族内の一般同型類は、四つの値 $(u,\delta,w,\lambda)$ により分離される。
+その関数体は $E=K(u,\delta,w)(\lambda)$ であり、次の既約四次式が全関係を与える。
+\[
+\begin{aligned}
+ c&=u-\delta-1,&\rho&=4c-\delta^2,&\beta&=2c-\delta(w-2),\\
+ \Gamma&=8c(c-\delta)(w-4)-\beta^2,\\
+ \Sigma&=\beta^2+8c(\delta-4)(w-4),\\
+ \Pi&=4c^2(w-3)-4c\delta(3w-10)\\
+    &\hspace{8mm}-8c(w-2)(w-4)+\delta^2(3w^2-12w+4)
+\end{aligned}
+ \tag{QBGImod2}
+\]
+として、
+\[
+\begin{aligned}
+ \mathcal P(\lambda)={}&\Gamma(w-4)^2\lambda^4
+       +4w\beta\rho(w-4)^2\lambda^3\\
+ &+2w\rho\Pi(w-4)\lambda^2
+       -4w^2\beta\rho^2(w-4)\lambda-w^2\rho^2\Sigma=0.
+\end{aligned}
+ \tag{QBGImod3}
+\]
+$K(u,\delta,w)$ 上の正規閉包の群は $S_4$ である。
+本節は構成族の一般点についての同型記述であり、全閉値のAS性、特殊値の追加同型、候補全体の網羅性は主張しない。
+\end{theorem}
+\begin{proof}
+回転部分群を $R\simeq\mu_6$ とし、$\Omega=F^R$、$K_0=L^R$ と置く。
+前節の計算より
+\[
+ K_0=K(H,k,w),\qquad H=h^3,\qquad B=K(u,\delta,w),
+ \tag{QBGImod4}
+\]
+である。$z=tf/h$ は回転不変で、$t\ne0$ の一般体では元の $f$ を復元できる。
+元二式の商は $L$ 上四次元であり、この可逆変換と平坦な体の基底変更から
+$K_0(s,z)$ も四次体となる。一方 $[F:\Omega]=[L:K_0]=6$ なので、
+$\Omega=K_0(s,z)$ である。
+具体的には元式 $q_1,q_2$ に $y=h(1+k),f=hz/t$ を代入し、
+\[
+ Q_1=\frac{w}{h^2}q_1,\qquad Q_2=\frac{w}{h^3}q_2
+ \tag{QBGImod5}
+\]
+を取る。全係数を整理すると、それぞれ三十六項・五十五項の
+$K[H,k,w][s,z]$ の二次式となり、$Q_1$ の定数項は $w/2$、$Q_2$ の定数項は零である。
+これらは新たな方程式を仮定したものではなく、元二式と単元倍・可逆変数変換で同じである。
+
+反射を $\sigma$ と書く。
+\[
+ \delta=k(H+1),\qquad u=(1+k)(1+kH),\qquad
+ k^2-\delta k+c=0,\qquad H=(\delta-k)/k.
+ \tag{QBGImod6}
+\]
+従って $K_0/B$ は二次で、$\sigma(k)=\delta-k$ である。
+元のテンソル反射とその規格化分母を用い、元の補助座標・三一次式から新たに計算すると
+\[
+ \sigma(s)=\frac{s+z}{\zeta},\qquad
+ \sigma(z)=-\frac{z}{\zeta}
+ \tag{QBGImod7}
+\]
+となる。ここで $\zeta$ は $s,z,1$ の非零一次式であり、元の反射規格化分母を $h$ で割ったものである。
+付属検証器はその全係数、元の補助式との一致、および半線形行列の二乗が単位行列となることを確認する。
+$\varepsilon=2k-\delta$ とすれば
+\[
+ \sigma(\varepsilon)=-\varepsilon,\qquad
+ \varepsilon^2=(\delta+2)^2-4u=-\rho.
+ \tag{QBGImod8}
+\]
+(QBGImod7) より (QBGImod1) の $\lambda$ は反射でも固定され、従って $\lambda\in E$ である。
+分母 $2s+z$ は既知種点で $2s\ne0$ となるので、一般体で非零である。
+
+四次式を導出し、同時に原始生成元であることを確認する。
+\[
+ s=(\varepsilon-\lambda)T,\qquad z=2\lambda T,
+ \qquad T=\frac{2s+z}{2\varepsilon}
+ \tag{QBGImod9}
+\]
+を二式に代入すると
+\[
+ Q_i=A_i(\lambda)T^2+B_i(\lambda)T+C_i,
+ \quad \deg A_i\le2,\quad\deg B_i\le1,
+ \quad C_1=w/2,\ C_2=0
+ \tag{QBGImod10}
+\]
+となる。元の全係数表から、二次拡大 $k^2-\delta k+c=0$ の厳密算術で
+\[
+ \operatorname{Res}_{\lambda}(A_2,B_2)\ne0
+ \tag{QBGImod11}
+\]
+を確認する。$T\ne0$ なので $Q_2=0$ より $TA_2(\lambda)+B_2(\lambda)=0$ である。
+もし $A_2(\lambda)=0$ なら $B_2(\lambda)=0$ も従い、(QBGImod11) に反する。
+従って
+\[
+ T=-B_2(\lambda)/A_2(\lambda)
+ \tag{QBGImod12}
+\]
+が成り立ち、$s,z$ を $K_0(\lambda)$ の中で復元できる。
+よって $\Omega=K_0(\lambda)$ であり、$\lambda$ の次数は四である。
+
+第一式へ (QBGImod12) を代入した分子は
+\[
+ B_2^2A_1-B_2B_1A_2+C_1A_2^2.
+ \tag{QBGImod13}
+\]
+その四次の先頭係数は非零である。
+モニックに規格化した全五係数を計算すると、二次基底 $1,k$ の $k$ 成分が全て零となり、
+正確に (QBGImod3) を先頭係数で割ったものに一致する。
+従って $\mathcal P\in B[\lambda]$ である。
+既知四次体 $\Omega/K_0$ の原始生成元の四次式なので $K_0$ 上既約であり、従って $B$ 上も既約である。
+$\lambda\in E$ と $[E:B]=4$ から $E=B(\lambda)$ を得る。
+幾何モノドロミー $S_4$ は、同じ体 $E/B$ について既証の結果である。
+
+最後に一般同型類の分離を確認する。
+$u,\delta,w$ から射影商の $v$ は (QBGIr14) で復元される。
+射影商の幾何学的一般点上では、$\delta$ の三根と、各根上の $\lambda$ の四根が十二点を分離する。
+既証の一般同型判定は正確に $D$ の軌道によるものであり、$E=F^D$ なので、
+四不変量の一致は構成族内の一般同型の必要十分条件となる。
+反対の中山符号には同じ式と議論を適用でき、異なる符号は中山固有値で分離する。
+全閉値のAS正則性や、構成族以外の候補の不存在はここからは従わない。
+\end{proof}
+
+再現コードは \texttt{code/} 内の\par\noindent
+\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_form\_I\_}\\
+\texttt{explicit\_generic\_isomorphism\_quartic.py} である。\par
+元の二次式・補助式からの再構成、反射、非零結果式、全五係数の降下と明示式との一致を厳密に確認する。
+独立監査と新規性確認は未完了である。

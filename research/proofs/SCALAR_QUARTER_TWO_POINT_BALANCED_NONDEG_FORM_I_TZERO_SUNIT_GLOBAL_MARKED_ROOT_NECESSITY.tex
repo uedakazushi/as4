@@ -1,0 +1,123 @@
+\section{非零座標候補の全平面三次根条件と余分な標識根の排除}
+\label{sec:quarter-balanced-formI-tzero-Sunit-global-marked-root}
+\begin{theorem}
+第一形式 $t=0$ の元の $P$ 単元・階数六幾何候補で $v_4\ne0$ とし、$v_4=1$ と規格化する。
+$A=v_1,C=v_6,D=v_8$、$H=(y+2C-v_3)/2$ と置く。
+\[
+ xy\ne1,\qquad x^3\ne y^3,\qquad \Delta(x,y)\ne0
+ \tag{QBGIHM1}\label{QBGIHM1}
+\]
+ならば、共鳴曲線を仮定せず必ず
+\[
+ H^3-yH^2+xH-1=0
+ \tag{QBGIHM2}\label{QBGIHM2}
+\]
+が成り立つ。従って、この範囲で $H$ は単元である。
+$xy=1$ と $x^3=y^3$ の係数は既に全閉分類され、$\Delta=0$ には対象のAS代数が存在しない。
+よって残る未分類の非零座標AS候補には、この標識三次根条件を無条件に使用できる。
+$D=-HC$、全閉AS十分性、非零座標候補の全網羅性、全AS四次元分類はここでは主張しない。
+\end{theorem}
+\begin{proof}
+全閉係数で既証の三一次条件を、定数ピボットで解いた元の核を使う。
+元の十五二次式を $Q_0,\ldots,Q_{14}$、辞書式の境界Pfaffianを $\Phi_0,\ldots,\Phi_{14}$ とする。
+$f=v_5,j=v_9,p=v_0+2v_7,w=v_{11}$、$E=D+HC$ と置く。
+元の三つの二次式の線形結合と $Q_{10}$ から、全平面で
+\[
+ \begin{gathered}
+ A=2H(y-2H-C)-2E,\qquad D=E-HC,\\
+ w=Hy^2-4H^3-2H(H+y)C-3-2HE
+ \end{gathered}
+ \tag{QBGIHM3}\label{QBGIHM3}
+\]
+が必要となる。これらの消去に係数パラメータの分母はない。
+
+$\chi=H^3-yH^2+xH-1\ne0$ と仮定して矛盾を導く。
+$f=j=p=0$ なら元のトップは実際の $D(-1)$ の負固有値の固定点であり、
+既証の全平面固定点層の必要性\eqref{QBGITFS1}--\eqref{QBGITFS7}が $\chi=0$ を与える。
+従って奇座標 $(f,j,p)$ は非零である。
+六つの奇二次式 $Q_0,Q_2,Q_4,Q_5,Q_6,Q_{14}$ を、この三座標に関する六行三列行列 $M$ として書く。
+その階数は高々二である。
+$B=H+C$、$T=E+2H^2+HC-Hy=-A/2$ と置くと、二つの実際の小行列式は
+\[
+ \begin{aligned}
+ \det M_{Q_0,Q_2,Q_4}&=4(xy-1)\chi\,(BT+1),\\
+ \det M_{Q_0,Q_2,Q_5}&=8(xy-1)\chi\,\{T+B(B-y)+x\}
+ \end{aligned}
+ \tag{QBGIHM4}\label{QBGIHM4}
+\]
+である。式\eqref{QBGIHM1}と $\chi\ne0$ により、両波括弧は零となる。
+従って $B,T$ は単元、$I=B^{-1}$ として
+\[
+ \begin{gathered}
+ x=I+By-B^2,\quad C=B-H,\quad A=2I,\\
+ D=-I-2HB+Hy,\qquad
+ w=H(2I-2By+y^2)-3
+ \end{gathered}
+ \tag{QBGIHM5}\label{QBGIHM5}
+\]
+を得る。すなわち、余分な枝にも別の標識三次根 $B$ が現れる。
+
+以下の単元を確認する。
+\[
+ \begin{gathered}
+ K=B^4-2B^3y+B^2y^2-4B,\quad
+ R=B^2H+BH^2-BHy+1,\\
+ xy-1=(y-B)(B^2y+1)/B,\qquad
+ \chi=(H-B)R/B,\\
+ \Delta=K(2B^3-B^2y+1)^2/B^4
+ \end{gathered}
+ \tag{QBGIHM6}\label{QBGIHM6}
+\]
+である。従って $B-y,B^2y+1,H-B,R,K$ は全て単元である。
+また $B^3=1$ なら $x=By$ から $x^3=y^3$ となるので、$B^3-1$ も単元である。
+
+式\eqref{QBGIHM5}を元の必要式へ代入する。
+$Q_0,Q_2$ の二行の外積は
+\[
+ \begin{gathered}
+ -2(B-H)(B^2y+1)B^{-2}(N_f,BN_j,-2BN_p),\\
+ N_f=B^2H-BHy+2,\\
+ N_j=B^3+B^2H-2B^2y-BHy+By^2-2,\\
+ N_p=B+2H-y
+ \end{gathered}
+ \tag{QBGIHM7}\label{QBGIHM7}
+\]
+である。$2BN_f-B^2(B-y)N_p=-K$ により、このベクトルは零でない。
+従って二行の階数は正確に二で、元の非零奇座標はある $\rho\ne0$ により
+\[
+                  (f,j,p)=\rho(N_f,BN_j,-2BN_p)
+ \tag{QBGIHM8}\label{QBGIHM8}
+\]
+と書ける。元の全六奇式もこの代入で恒等的に零となる。
+
+この模型を残る元の二次式へ代入すると、$B$ の冪を払った全八つの非零偶式は
+\[
+             G_i(B,H,y)(K\rho^2+1),
+ \qquad i\in\{1,3,7,8,9,11,12,13\}
+ \tag{QBGIHM9}\label{QBGIHM9}
+\]
+となる。全 $G_i$ は元の式から直接割り算して固定する。
+これらと $z(B^3-1)-1$ の計九式に対し、全有理係数で
+\[
+ R=\sum_i U_i(z,B,H,y)G_i+
+ U_*(z,B,H,y)\{z(B^3-1)-1\}
+ \tag{QBGIHM10}\label{QBGIHM10}
+\]
+という所属恒等式がある。全係数三百十七項を、付属表と新規生成した元の式との積で確認する。
+$K\rho^2+1\ne0$ なら全 $G_i=0$ であり、$z=(B^3-1)^{-1}$ を代入すると $R=0$ となる。
+式\eqref{QBGIHM6}の $R$ の単元性に反する。従って $K\rho^2+1=0$ である。
+
+最後に元の $\Phi_7$ を使う。$K^2\Phi_7$ に $\rho^2=-1/K$ を代入した分子は正確に
+\[
+ -8B(B^3-1)R\rho(B-H)^2
+       (B^3-2B^2y+By^2-4)^2(B-y)^3
+ \tag{QBGIHM11}\label{QBGIHM11}
+\]
+である。奇数冪の $\rho$ は残しており、偶式だと仮定していない。
+この置換の商も $a^n-b^n$ の恒等式から作り、
+元の $K^2\Phi_7$ と分子の差が $K\rho^2+1$ の倍数であることを全係数検証する。
+右辺の全因子は単元である。特に括弧は $K/B$ である。
+従って元のPfaffian条件 $\Phi_7=0$ に反し、$\chi\ne0$ の仮定が排除された。
+全計算は共鳴曲線の式を一度も課さず、元の全平面核から行った。
+これで式\eqref{QBGIHM2}を得る。その定数項が $-1$ なので $H\ne0$ も従う。
+\end{proof}

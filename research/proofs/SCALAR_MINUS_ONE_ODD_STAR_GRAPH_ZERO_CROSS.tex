@@ -1,0 +1,69 @@
+\subsection{一交換子の非水平束における交代ブロック間の曲率零}
+\label{subsec:minus-star-graph-zero-cross}
+\begin{theorem}\label{thm:minus-star-graph-zero-cross}
+一交換子・半単純星型の非水平束で、水平鉛筆に非退化な形式があり $F=0$ なら $V=0$。
+従ってこの部分の全対象、全同型と単冪中央化群は定理\ref{thm:minus-star-graph-uncoupled-complete}が与える。
+\end{theorem}
+\begin{proof}
+束の基底を $D_1=Q+j t^2$, $D_2=S+k t^2$ と書く。今回は基底を結合に適応させるので
+標識 $(j,k)\ne(0,0)$ をともに記録する。$V$ の列を $v_1,v_2$ とすると元の曲率式は
+\[
+ F=[v_1]_\times Q+[v_2]_\times S,\qquad
+ G=A_0-(mj+nk)Q-(nj+ok)S.
+\]
+ここで $[v]_\times w=v\times w$ は選んだ体積座標における交積である。
+$Q,S$ は対称なので $\operatorname{tr}F=0$。もし $V$ の列が独立ならその二列を座標軸 $x,y$ に取れる。
+$F$ の第一、第二行は $S,Q$ の第三列の転置とその符号違いであり、$F=0$ は二形式が同じ
+二文字に載ることを強制する。よって非退化な元があるとき $\operatorname{rank}V\le1$。
+
+階数一なら束の基底を取り直して $V=(v x,0)$, $v\ne0$ とできる。
+$[x]_\times Q=0$ より $Q$ の像は $kx$ で、$Q\ne0$ なので $Q=x^2$ と規格化できる。
+水平鉛筆の非退化性より $S$ の階数は二以上である。
+$m,n,o$ はこの基底での $J$ の三係数とする。以下、座標 $x^2$ の行列は $xx^{\mathsf T}$ とも書く。
+
+\paragraph{$o=0$}
+対称射影の五次元性から $n\ne0$。束の第二列は $nD_1$ なので $x^2+j t^2$ 自体が関係である。
+水平曲率 $H$ は $-m\operatorname{adj}(x^2)-n\operatorname{adj}_{\rm mix}(x^2,S)$。
+第一項は零で、混合余因子の第一列も零である。
+従って $x$ 座標に対応する水平交代列は $-\{t,x\}$ そのものである。
+$\lambda^2=j$ と選べば $(x+\lambda t)^2=0$ であり、回文三次の障害
+（命題\ref{prop:minus-star-graph-uncoupled}の証明）に反する。
+
+\paragraph{$o\ne0$、第二の水平形式が非退化な場合}
+$D_2$ を $D_2+(n/o)D_1$ に変えると $V=(v x,0)$ は保たれ、
+$J=\operatorname{diag}(\mu,o)$、$\mu=m-n^2/o$ となる。新しい第二形式と標識を再び $S,k$ と書く。
+$H=-o\operatorname{adj}S$, $A_0=G+\mu j x^2+ok S$。
+$S$ が非退化なら、水平交代三方向と第二の束方向を消せる。
+$G$ は直和因子で、他の残余は
+\[
+ N=\begin{pmatrix}G+\mu j x^2+h S&v x\\ v x^{\mathsf T}&\mu\end{pmatrix},\qquad
+ h=ok+1/(o\det S),\qquad \operatorname{rank}N+\operatorname{rank}G=2 .
+\]
+$G\ne0$ なら $N$ は階数一であり $v\ne0$ なので $\mu\ne0$。
+右下のピボットから $G+h S+(\mu j-v^2/\mu)x^2=0$ を得る。
+$G,x^2$ は階数一なので $h=0$、$G$ の像は $kx$。従って $[t,x]$ が関係である。
+束の第一列 $v\{t,x\}+\mu(x^2+j t^2)$ は積を可換化した二変数の非零二次多項式
+（$x^2$ 係数 $\mu\ne0$）となる。代数閉体上で一次式の積に分かれ、両順序の積が関係になるので矛盾する。
+ここでは二因子の重複も許す。
+
+$G=0$ なら $N$ は階数二である。$\mu\ne0$ なら上の同じピボットの残余は階数一で、
+$hS$ が階数一行列二枚の和になるため $h=0$。$\mu=0$ のときも左上は $hS$ であるため $h=0$。
+すると $N$ の像は $x$ の混合対称方向と第一の束方向の張る二平面である。
+Schur 消去後の列は元の列の組合せで消去方向の成分が零なので、
+$\{t,x\}$ と $D_1$ の両方が関係となる。再び平方零の矛盾を得る。
+
+\paragraph{$o\ne0$、第二の水平形式が特異な場合}
+$S$ は階数二で、$x$ はその支持平面の外にある（そうでなければ水平鉛筆が二元支持となる）。
+そこで $S=yz+zy$ と取り $H=o xx^{\mathsf T}$ と書く。$y,z$ の混合対称二方向と
+対応する水平交代二方向の四次主ブロックは、交差が $-I$、交代同士が零なので可逆である。
+逆の対称側左上が零で、$x$ 方向からこの四方向への結合は対称側にしかないため、
+消去しても $x$ 側の主ブロックは変わらない。さらに第二の束方向 $o$ を数えると、
+$G$ 以外に次の三次行列が残る。
+\[
+ \begin{pmatrix}\mu j+G_{11}&-1&v\\-1&o&0\\v&0&\mu\end{pmatrix}.
+\]
+その最初の二行、最後の二列の行列式は $-ov\ne0$ なので、平坦化の階数は少なくとも七。
+これも不可能で、全ての分岐を尽くした。
+標識付き曲率・混合余因子・Schur 係数と最後の小行列式は
+\path{code/verify_scalar_minus_one_odd_star_graph_zero_cross.py} が元のテンソルから検算する。
+\end{proof}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8082_retry_one_RAW_unit_after_syzygy_zeroing.py", line 28, in <module>
+    if requested==1 or not any(s in log for s in ['GUARD','LIMIT','RESOURCE']):raise RuntimeError('unit producer failed; inspect exact preserved log')
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unit producer failed; inspect exact preserved log

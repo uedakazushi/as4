@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "Complete isomorphism condition within the constructed geometric-generic three-parameter first-form AS family, via a dihedral action of order12. No ambient candidate exhaustion/allclosedAS claim.",
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "family_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_THREE_PARAMETER_AS_FAMILY.tex",
+  "normalizer_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_Q_ATLAS.tex",
+  "torus_order": 6,
+  "torus_latent_weights": {
+    "hh": 4,
+    "y": 4,
+    "t": 3,
+    "v4": 0,
+    "v5": 1
+  },
+  "reflection_latent": "(h,y,t,s,f)->(1/h,x,t,(h*s+t*f)/Z,(-v0/2-v7)/Z)",
+  "reflection_Z": "-x*v1+v3/2+(x^2-y/2)*v4-t*v5+v6",
+  "reflection_generator_permutation": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "exact_seed_Z": "-8*s-1",
+  "complete_invariant": "Coefficients of product over12orbitpoints of (U0+U1*h_g+U2*y_g+U3*t_g+U4*s_g+U5*f_g).",
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "family_proof_sha256": "1fe95d41ff497c2fddfd17346edec6e03e67f3423e419bc8984f70daf834b677",
+  "normalizer_proof_sha256": "22c21272b44afc76d6fdc1d707ad0c76e51571aa917e74a53b4c01357e54db46"
+}

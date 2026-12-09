@@ -1,0 +1,100 @@
+
+Legend for f4 information
+--------------------------------------------------------
+deg       current degree of pairs selected in this round
+sel       number of pairs selected in this round
+pairs     total number of pairs in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current f4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  2       2      12       3 x 38         75.44%        2 new       0 zero         0.00 | 0.00
+  3       2      13      19 x 125        17.52%        0 new       2 zero         0.00 | 0.00
+  4       9      11      92 x 390         6.49%        9 new       0 zero         0.00 | 0.00
+  5      27      29     328 x 1045        7.47%       27 new       0 zero         0.00 | 0.00
+  6     104     119    1009 x 2342        8.31%       48 new      56 zero         0.02 | 0.02
+  6       8     267     782 x 2025       10.08%        4 new       4 zero         0.00 | 0.00
+  7     283     283    2857 x 5810        5.31%      110 new     173 zero         0.14 | 0.14
+  6      32     465     857 x 2078       12.82%        6 new      26 zero         0.01 | 0.01
+  6      23     442     852 x 2075       12.78%        2 new      21 zero         0.01 | 0.01
+  7     331     433    2729 x 5429        7.56%       44 new     287 zero         0.19 | 0.19
+  7      14     370    2074 x 5017        7.24%        4 new      10 zero         0.03 | 0.03
+  8     379     381    7330 x 12536       3.61%       82 new     298 zero         0.72 | 0.72
+  7      34     477    1782 x 4448        8.02%       18 new      16 zero         0.03 | 0.03
+  6      56     536     920 x 2097       13.18%        0 new      56 zero         0.01 | 0.01
+  7      39     480    2389 x 5255        7.08%        5 new      34 zero         0.04 | 0.04
+  8     204     454    6976 x 12252       3.71%       66 new     138 zero         0.40 | 0.40
+  6      87     616    1149 x 2373       11.79%        9 new      78 zero         0.02 | 0.02
+  6       7     583    1086 x 2385       10.63%        1 new       6 zero         0.01 | 0.01
+  7     113     582    2600 x 5516        6.64%       20 new      93 zero         0.07 | 0.07
+  8     228     518    7351 x 12527       3.65%       31 new     197 zero         0.44 | 0.44
+  8      26     476    5850 x 10906       4.01%        5 new      21 zero         0.11 | 0.11
+  8       7     489    7762 x 12971       2.95%        1 new       6 zero         0.09 | 0.09
+  7       7     489    3493 x 6502        4.93%        0 new       7 zero         0.03 | 0.03
+  9     482     482   16726 x 24779       2.06%       26 new     459 zero         2.07 | 2.07
+  9      23     167    9250 x 16032       2.66%        4 new      19 zero         0.16 | 0.16
+ 10     171     171   32508 x 44909       1.04%        6 new     165 zero         1.71 | 1.71
+ 11      37      37   46241 x 62418       0.73%        1 new      36 zero         1.13 | 1.13
+ 12       7       7   64209 x 85394       0.58%        0 new       7 zero         1.15 | 1.15
+------------------------------------------------------------------------------------------------------
+reduce final basis     7297 x 16964       2.28%      332 new       0 zero         0.14 | 0.14
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)        8.74 sec
+overall(cpu)            8.74 sec
+select                  0.20 sec   2.3%
+symbolic prep.          2.52 sec  28.9%
+update                  0.05 sec   0.5%
+convert                 0.14 sec   1.6%
+linear algebra          5.79 sec  66.3%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   332
+#terms in basis              682355
+#pairs reduced                 2742
+#GM criterion                144954
+#redundant elements             212
+#rows reduced                  5824
+#zero reductions               2215
+max. matrix data              64209 x 85394 (0.579%)
+max. symbolic hash table size  2^17
+max. basis hash table size     2^17
+-----------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+[3][10][55][64][95][72][26][6][1]
+#polynomials to lift            332
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+multi-mod overall(elapsed)      1.66 sec
+learning phase                  0.00 Gops/sec
+application phase               0.00 Gops/sec
+-----------------------------------------
+
+multi-modular steps
+------------------------------------------------------------------------------------------------------
+{1}{2}<4.82%><6.63%>{4}<19.58%><29.82%>{8}<48.49%><61.45%><62.95%><65.36%><67.77%><70.48%>{16}<70.78%><78.92%><91.57%><93.67%><97.89%><100.00%>{32}<100.00%>
+------------------------------------------------------------------------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+Max coeff. bitsize              636
+#primes                          37
+#bad primes                       0
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+CRT     (elapsed)               1.99 sec
+ratrecon(elapsed)               1.51 sec
+-----------------------------------------

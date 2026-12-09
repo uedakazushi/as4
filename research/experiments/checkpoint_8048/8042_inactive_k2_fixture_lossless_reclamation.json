@@ -1,0 +1,56 @@
+{
+  "status": "PASS_ALL_FOUR_INACTIVE_FIXTURES_BYTE_EXACT_BACKUPS_INDEPENDENT_RAW_CRC_CHECKED_BEFORE_RECLAMATION",
+  "scope": "Only four listed inactive conditional-k2 replay fixtures; all foundational active parent modules and operators untouched",
+  "utc": "2026-11-07T00:32:40.061156+00:00",
+  "files": [
+    {
+      "old_inactive_fixture": "/tmp/as4-k2-four-A-9lpb8d1b/work/6447_conditional_k2_all_pf_rational_tau_input.bin",
+      "original_bytes": 264293086,
+      "raw_sha256": "8f9051ce869235ba13f5a76c569f9f49eb6dafd7e37282d3a503d5f08116fb24",
+      "complete_byte_backup_gzip": "/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/8f9051ce869235ba13f5a76c569f9f49eb6dafd7e37282d3a503d5f08116fb24.bin.gz",
+      "backup_bytes": 116962732,
+      "backup_compressed_sha256": "95896a44378bba21c8883607d473ba225c85fdcc8275b14e1f58db0186c6da42",
+      "independent_full_decompression_CRC_EOF_RAW_checked": true,
+      "canonical_repository_source_modified": false,
+      "restore_python": "import pathlib,gzip,shutil; p=pathlib.Path('/tmp/as4-k2-four-A-9lpb8d1b/work/6447_conditional_k2_all_pf_rational_tau_input.bin');p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfileobj(gzip.open('/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/8f9051ce869235ba13f5a76c569f9f49eb6dafd7e37282d3a503d5f08116fb24.bin.gz','rb'),p.open('wb'))"
+    },
+    {
+      "old_inactive_fixture": "/tmp/as4-k2-four-A-9lpb8d1b/work/6446_conditional_k2_full_pf_prescribed_prefix_residual.bin",
+      "original_bytes": 264293086,
+      "raw_sha256": "efd253babb61dafb7947b25d64b65e8b9f7a454ce82f503ab900a849adb7890d",
+      "complete_byte_backup_gzip": "/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/efd253babb61dafb7947b25d64b65e8b9f7a454ce82f503ab900a849adb7890d.bin.gz",
+      "backup_bytes": 117345093,
+      "backup_compressed_sha256": "c28a21e487cf00e46081729f4b90f6d7d6c31415d1691a8d963042a6edf48505",
+      "independent_full_decompression_CRC_EOF_RAW_checked": true,
+      "canonical_repository_source_modified": false,
+      "restore_python": "import pathlib,gzip,shutil; p=pathlib.Path('/tmp/as4-k2-four-A-9lpb8d1b/work/6446_conditional_k2_full_pf_prescribed_prefix_residual.bin');p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfileobj(gzip.open('/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/efd253babb61dafb7947b25d64b65e8b9f7a454ce82f503ab900a849adb7890d.bin.gz','rb'),p.open('wb'))"
+    },
+    {
+      "old_inactive_fixture": "/tmp/as4-k2-four-A-9lpb8d1b/work/6433_conditional_k2_rational_tau_input.bin",
+      "original_bytes": 95613852,
+      "raw_sha256": "47bbe40ce4d20bf4d76c10a8a9abf97cc2df56e74d4f1273657450be71cc1454",
+      "complete_byte_backup_gzip": "/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/47bbe40ce4d20bf4d76c10a8a9abf97cc2df56e74d4f1273657450be71cc1454.bin.gz",
+      "backup_bytes": 42072694,
+      "backup_compressed_sha256": "aa4be9bcfdf0bd85012bbacaa7dc8650e825bcaacd26e0cb1062954686d2df17",
+      "independent_full_decompression_CRC_EOF_RAW_checked": true,
+      "canonical_repository_source_modified": false,
+      "restore_python": "import pathlib,gzip,shutil; p=pathlib.Path('/tmp/as4-k2-four-A-9lpb8d1b/work/6433_conditional_k2_rational_tau_input.bin');p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfileobj(gzip.open('/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/47bbe40ce4d20bf4d76c10a8a9abf97cc2df56e74d4f1273657450be71cc1454.bin.gz','rb'),p.open('wb'))"
+    },
+    {
+      "old_inactive_fixture": "/tmp/as4-k2-four-A-9lpb8d1b/work/6431_conditional_k2_known_unit_prefix_residual.bin",
+      "original_bytes": 95613852,
+      "raw_sha256": "5352c7fd7841a3a1835fb69fe1eb5055c0a062e7fef2942b7a38e44da3ed5823",
+      "complete_byte_backup_gzip": "/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/5352c7fd7841a3a1835fb69fe1eb5055c0a062e7fef2942b7a38e44da3ed5823.bin.gz",
+      "backup_bytes": 42220633,
+      "backup_compressed_sha256": "2662516582644cbcc2f977f9389c08298bb301f18ee182c582faefafff9efccc",
+      "independent_full_decompression_CRC_EOF_RAW_checked": true,
+      "canonical_repository_source_modified": false,
+      "restore_python": "import pathlib,gzip,shutil; p=pathlib.Path('/tmp/as4-k2-four-A-9lpb8d1b/work/6431_conditional_k2_known_unit_prefix_residual.bin');p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfileobj(gzip.open('/tmp/as4-research/8042_inactive_verification_fixture_byte_backups/5352c7fd7841a3a1835fb69fe1eb5055c0a062e7fef2942b7a38e44da3ed5823.bin.gz','rb'),p.open('wb'))"
+    }
+  ],
+  "tmp_free_before": 709603328,
+  "reclaimed_bytes": 719813876,
+  "tmp_free_current": 1110818816,
+  "tmp_free_after": 1110818816,
+  "seconds": 69.0418205030146
+}

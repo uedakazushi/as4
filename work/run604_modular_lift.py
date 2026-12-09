@@ -1,0 +1,3 @@
+from pathlib import Path
+text=Path('work/596_full_pfaffians.sing').read_text().split('ideal G=')[0];text+='matrix L=lift(J,ideal(1));\nmatrix JJ[1][ncols(J)]=J;\nmatrix check=JJ*L;\nif(check[1,1]!=1){ERROR("LIFT_WRONG");}\nfor(int j=1;j<=nrows(L);j++){print("COEFF "+string(j));print(string(L[j,1]));}\nprint("LIFT_COMPLETED");quit;\n';Path('work/604_modular_lift.sing').write_text(text)
+exec(Path('work/run596_full_pfaffians.py').read_text().replace('596_full_pfaffians.sing','604_modular_lift.sing').replace('596_full_pfaffian_solve.log','604_modular_lift.log').replace('596_solve_report.json','604_solve_report.json'))

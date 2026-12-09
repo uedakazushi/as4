@@ -1,0 +1,251 @@
+\clearpage
+\section{四単純基点型の一般パラメータ行列式零境界}
+\label{sec:cy-zero-commutators-four-simple-general-boundary-complete}
+本節では(FS1)--(FS2)の規格化された境界
+\[
+ x_0=x_1=x_2=x_5=1,\qquad x_3=x_4=0,\qquad\lambda\ne0,-1
+ \tag{FG1}
+\]
+と、その全monomial軌道を扱う。前節の純虚パラメータ境界も含める。
+これは$x_0x_1x_5\ne0$, $x_3=x_4=0$, $x_0x_2-x_1^2=0$の
+対角規格化である。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-general-boundary-complete}
+(FG1)の全AS正則対象は、前節の$J_{\eta,h}$と、以下の$R^\eta_\lambda$で尽くされる。
+\[
+\begin{gathered}
+ x_0=x_1=x_2=x_5=1,\quad x_9=(\lambda^2-1)/16,\quad g=1/8,\\
+ x_{10}=-\frac{\eta i\lambda^2}{4(\lambda+1)},\quad
+ x_{16}=-\frac{\eta i}{4(\lambda+1)},\quad
+ x_{11}=x_{15}=\frac{\eta i\lambda}{4(\lambda+1)},\\
+ x_{14}=\frac{\lambda^4}{16(\lambda+1)^2},\quad
+ x_{19}=\frac{\lambda^2}{16(\lambda+1)^2},\quad
+ x_{20}=\frac1{16(\lambda+1)^2},\qquad \eta\in\{1,-1\}.
+\end{gathered}
+\tag{FG2}
+\]
+他の$x_j$は零とする。全ての$\lambda\ne0,-1$と両符号について、
+$R^\eta_\lambda$はKoszulな四次元CY型AS正則代数で、Hilbert級数は$(1-z)^{-4}$である。
+その全同型条件は
+\[
+ R^\eta_\lambda\simeq R^{\eta'}_{\lambda'}
+ \quad\Longleftrightarrow\quad
+ \lambda'\in\{\lambda,\lambda^{-1}\},\qquad
+ \bigl(\lambda\ne1\ \text{または}\ \eta'=\eta\bigr).
+ \tag{FG3}
+\]
+従って重複を除くには、$\lambda\ne0,-1,1$における$R^+_\lambda$
+（$\lambda\sim\lambda^{-1}$）と、$R^+_1,R^-_1$を取ればよい。
+全次数付き自己同型群の単位連結成分は$\mathbb G_m$で、成分数は
+$\lambda\ne1$で4、$\lambda=1$で8である。
+$R$族は前節の$J$族、および共有係数零の族・最初と第二開chartの族と重複しない。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全境界の被覆}
+全21混合係数を保持した$D=0$を、$\lambda,\lambda+1$のみの局所化で線型消去する。
+残余式の二つの和は
+\[
+ \frac{\lambda+1}{8}\{16(x_{15}-x_{16})^2+1\}
+\]
+である。従って$x_{15}-x_{16}=\eta i/4$となる。
+$\eta=1$を処理すれば、形式変数$\lambda$を固定した$i\mapsto-i$によって他方も得られる。
+この差を代入して再び単元消去すると、残る変数は$x_{12},x_{14},x_9$であり、残余式に
+\[
+ x_9\{16x_9-\lambda^2+1\}=0
+ \tag{FG4}
+\]
+が単元倍として現れる。
+
+$x_9=(\lambda^2-1)/16$側では、局所化した残余イデアルが
+\[
+ x_{12}=0,\qquad16(\lambda+1)^2x_{14}=\lambda^4
+\]
+のイデアルと一致し、全係数は(FG2)になる。
+$x_9=0$側では、残余イデアルが
+\[
+ (\lambda-1)(\lambda^2+1)=0,\quad
+ x_{12}(\lambda^2+1)=0,\quad
+ 16(\lambda+1)^2(x_{14}-x_{12}^2)=\lambda^2
+ \tag{FG5}
+\]
+のイデアルと一致する。
+これらの一致は、補助変数$u$と$u\lambda(\lambda+1)-1$を加えた
+$\mathbb Q(i)[u,x_{14},x_{12},\lambda]$の辞書式Groebner基底の完全一致で確認した。
+従って$\lambda=1$で$x_{12}=0$となる既出の$R^\eta_1$と、
+$\lambda=\pm i$, $x_{12}=h$, $x_{14}=h^2+\lambda/32$しか残らない。
+後者は前節の$J$表示である。$\lambda=-i$側も$(bc)$と対角規格化によって
+$\lambda=i$側へ移ることを、混合行列全体の一致で確認した。
+$h=0$は前節の五次障害で除外され、$h\ne0$は全て正則である。
+(FG2)を元の$D$へ代入すると全成分が零になるため、存在の逆方向も満たす。
+
+\paragraph{twistによる六関係の簡約}
+以下では$\eta=1$とする。$k=\lambda/(4(\lambda+1))$と置くと
+\[
+ \phi=\begin{pmatrix}
+ 0&0&0&1\\0&0&\lambda k&0\\0&k/\lambda&0&0\\-k^2&0&0&0
+ \end{pmatrix}
+\]
+は関係空間を保つ可逆行列である。
+$(1\otimes\phi)R$で定まるZhang twistを、列が
+$a+ikd,a-ikd,\lambda b+c,-\lambda b+c$である可逆基底変換で書き直す。
+$t=(\lambda-1)/(\lambda+1)$と置くと、得られる代数$A_t$は
+\[
+\begin{aligned}
+ a^2+b^2+\frac{t}{16}(cd+dc)&=0,&
+ ab+ba-\frac{c^2+d^2}{16}&=0,\\
+ ac+ca&=0,&ad-da&=0,\\
+ bc+cb-2t da&=0,&bd+db&=0.
+\end{aligned}
+\tag{FG6}
+\]
+ここで$t\ne1,-1$であり、$t=0$を含む。
+自己同型性、基底変換の可逆性、六次元関係空間の一致を厳密に検算した。
+Zhang twistは本節では正則性を移すために用いており、通常同型の同定には用いない。
+
+\paragraph{有限双対の平坦性と基準ファイバー}
+$D_0=\mathbb Q(i)[t,(1-t^2)^{-1}]$上で$E_t=A_t^!$を作る。
+全関係を使った次数ごとの商計算は、$1-t,1+t$以外の非定数を割らず、
+次数別に自由な階数
+\[
+ 1,4,6,4,1,0
+\]
+を与える。五次の消滅から高次も零である。
+次数$(1,3),(2,2),(3,1)$の積の行列式は、それぞれ
+\[
+ 1,\qquad(t^2-1)^2,\qquad1
+\]
+であり、$E_t$は全許容値でFrobeniusである。
+
+$t=0$では、$E_0$は次の明示的な完全交差表示を持つ。
+$b,c$を中心的とし、$ad+da=0$を課した四生成元の量子多項式環を$W$とする。
+そのHilbert級数は$(1-z)^{-4}$で、$W$は二次PBW、従ってKoszulである。
+\[
+ E_0=W/(a^2-b^2,\ d^2-c^2,\ cd,\ ab+16c^2).
+ \tag{FG7}
+\]
+(FG6) の六関係を列に並べた行列 $R(t)$ の $aa,ab,ac,ad,bc,bd$ 行は単位行列である。
+従って $R(0)$ の列空間は六次元、商 $(A_0)_2$ は十次元である。
+$W$ の六関係と (FG7) の四元を列とする $16\times10$ 行列 $M$ は階数10で、
+$R(0)^{\mathsf T}M=0$ である。ゆえにその列が二次双対の関係空間全体を与える。
+最初の二元は中心的である。第三元は
+$\operatorname{diag}(-1,1,1,1)$で正規化され、最後の元は先行三元の商で
+$\operatorname{diag}(1,1,1,-1)$で正規化される。
+これらの自己同型は各段階の関係と先行理想を保つ。
+各三次の所属を定数単元の消去で検算した。
+
+この四元が正則であることはHilbert級数から従う。
+一般に正規二次列を順に割ったとき、各段階の右零化加群を$Z_j$とすると
+\[
+ H_W(z)=\frac{H_{E_0}(z)}{(1-z^2)^4}
+       -\sum_{j=1}^4\frac{z^2H_{Z_j}(z)}{(1-z^2)^j}.
+ \tag{FG8}
+\]
+左辺と右辺第一項は共に$(1-z)^{-4}$であり、和の各項は係数が非負なので、全ての$Z_j$は零である。
+正規化写像は可逆なので両側正則性を得る。
+補題\ref{lem:koszul-regular-quadric-descent}を四回適用して$E_0$はKoszulとなる。
+
+有限自由な$E_t$に補題\ref{lem:generic-koszul-flat-fiber}を適用する。
+これにより$\mathbb Q(i)(t)$上の$E_t$はKoszulとなり、その双対$A_t$は
+一般点でAS正則、Hilbert級数$(1-z)^{-4}$となる。
+固定した任意の次数の全語関係行列について特殊化で階数は増えないので、
+全許容値に対して
+\[
+ \dim(A_t)_n\ge\binom{n+3}{3}
+ \tag{FG9}
+\]
+が全ての$n$で成り立つ。この段階の変形議論だけで、全特殊値のKoszul性を結論していない。
+
+\paragraph{全ファイバーにおける二つの正規列}
+$A_t$において
+\[
+ q_1=a^2,\quad q_2=d^2,\quad
+ q_3=c^2-16(1+i)ba,\quad q_4=dc+i cd
+ \tag{FG10}
+\]
+を取る。$q_1,q_2$は中心的である。これらで割った商では$q_3,q_4$はそれぞれ
+\[
+ \sigma_3=\operatorname{diag}(i,-i,1,-1),\qquad
+ \sigma_4=\operatorname{diag}(-1,1,i,-i)
+\]
+によって正規化される。ここで$\sigma_4(q_3)=-q_3$なので、四元は順に正規列となる。
+各自己同型が必要な関係空間を保つことと、全三次の正規性の差が零になることを、
+$D_0$上の単元消去で確認した。従って$t=0$を含む全許容値で有効である。
+
+$F_t=A_t/(q_1,q_2,q_3,q_4)$と$S_t=F_t^!$は共に二次PBWである。
+語順$a>c>b>d$の次数辞書式順序を用いると、先頭語はそれぞれ
+\[
+ \begin{array}{c|l}
+ F_t&aa,ac,ab,ad,cc,cb,cd,bb,bd,dd\\
+ S_t&ac,ab,ad,cb,cd,bd
+ \end{array}
+\]
+である。全三次重なりを厳密に解消し、書換え係数の分母が定数のみであることも確認した。
+従って全$t$について
+\[
+ H_{F_t}(z)=(1+z)^4,\qquad H_{S_t}(z)=(1-z)^{-4}
+ \tag{FG11}
+\]
+となり、$S_t$はKoszulである。
+(FG10)に(FG8)と同じ恒等式を適用すると、$H_{A_t}\le(1-z)^{-4}$を係数ごとに得る。
+(FG9)と合わせて等号となり、同時に全零化加群が消えるため、(FG10)は両側正規正則列である。
+
+補題\ref{lem:dual-normal-quadric}を逆順に適用すると、
+$S_t=F_t^!$から$E_t=A_t^!$へ、四つの正規二次元を順に割る全射列が得られる。
+その正規化写像は先ほどの可逆な自己同型の逆双対である。
+$H_{S_t}=(1-z)^{-4}$と$H_{E_t}=(1+z)^4$から、再び(FG8)の非負性により
+この双対側の四元も両側正則列になる。
+従って補題\ref{lem:koszul-regular-quadric-descent}を四回適用して$E_t$は全許容値でKoszulとなる。
+有限Frobenius双対の判定により$A_t$は全許容値で四次元AS正則である。
+可逆twistを戻して$R^+_\lambda$の主張を得る。$i\mapsto-i$で$R^-_\lambda$も同様である。
+元の反巡回トップテンソルからCY性が従う。
+
+\paragraph{通常同型と全自己同型群}
+四単純基点型の内在的な対称射影の安定化群はmonomial群である。
+従って24置換と対角行列を調べれば全ての通常次数付き同型を覆う。
+$g=1/8$を保つ可能性がある置換は、下表の八つだけである。
+残る16置換では$g'-1/8$が$\lambda,\lambda+1$の局所化環の単元なので、特殊値でも復活しない。
+\[
+\begin{array}{c|c|c|c}
+ \sigma(a)\sigma(b)\sigma(c)\sigma(d)&\lambda'&\eta'/\eta&追加条件\\ \hline
+ abcd&\lambda&1&なし\\
+ acbd&\lambda^{-1}&1&なし\\
+ badc&\lambda&-1&\lambda\ne1\\
+ bdac&\lambda^{-1}&-1&\lambda\ne1\\
+ cadb&\lambda^{-1}&-1&\lambda\ne1\\
+ cdab&\lambda&-1&\lambda\ne1\\
+ dbca&\lambda^{-1}&1&なし\\
+ dcba&\lambda&1&なし
+\end{array}
+\tag{FG12}
+\]
+変換後の係数を$x_j^\sigma$とし、$\beta=x_1^\sigma,b_0=x_0^\sigma,b_5=x_5^\sigma$と置く。
+全規格化行列は
+\[
+ u\operatorname{diag}(1,z\beta/b_0,z,\beta)P_\sigma,
+ \qquad z^2=b_0b_5,\qquad u\ne0
+ \tag{FG13}
+\]
+である。$b_0,\beta$は全八行で単元である。
+符号を保つ四行では$b_5$も単元であり、符号を反転する四行では
+$b_5/(\lambda-1)$が単元である。これが表の追加条件の必要十分な理由である。
+二つの$z$の選択について、混合行列全体が表の変換先に一致することを検算した。
+これにより(FG3)の必要性と十分性が同時に従う。
+
+自己同型では$\lambda$と$\eta$を固定する行を選ぶ。
+$\lambda\ne1$では二行、$\lambda=1$では四行が残り、各行に二つの$z$がある。
+各々はスカラー$u$の一つの連結成分で、置換または対角比が異なるため別成分である。
+これが成分数4と8、および単位連結成分$\mathbb G_m$を与える。
+
+最後に、(FG2)の非零共有係数は全許容値でちょうど
+$\{x_1,x_{10},x_{16},x_{19}\}$の四つである。
+共有係数零の族では零個、最初と第二開chartの族では二個、
+前節の$J_{\eta,h}$では七個または八個である。
+monomial作用は共有係数の個々の非零重み空間を置換し、零でないスカラーを掛けるため、
+この個数は同型不変である。従ってこれらとの重複はない。
+\end{proof}
+
+本節の有限検算は対応するPython検証器とJSON証明書に保存した。
+これで $x_0x_1x_5\ne0$, $x_3=x_4=0$ の開部分とその行列式零境界が揃う。
+$x_5=0$ は定理\ref{thm:cy-zero-commutators-four-simple-zero-fifth-open-complete}と
+定理\ref{thm:cy-zero-commutators-four-simple-zero-fifth-boundary-complete}で扱う。

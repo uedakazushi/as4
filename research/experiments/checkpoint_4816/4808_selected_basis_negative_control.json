@@ -1,0 +1,32 @@
+{
+  "status": "PASS_SELECTED_RANK3_BASIS_SPANS_ALL_KNOWN_PRODUCT_BUT_REJECTS_CORRUPTED_RANK4",
+  "records": [
+    {
+      "status": "ALL_SOURCE_COLUMNS_ZERO_EXACT_GENERIC_RANK",
+      "initial_sources": 18,
+      "new_exact_generic_pivots": 3,
+      "nonzero_residual_source_columns": 0,
+      "source_rows_normalized": 10,
+      "source_column_normalizations": 16,
+      "initial_terms": 1194,
+      "remaining_terms": 0,
+      "state_saved": false,
+      "state_bytes": 0,
+      "seconds": 0.123262
+    },
+    {
+      "status": "NO_NONZERO_SOURCE_PIVOT",
+      "initial_sources": 18,
+      "new_exact_generic_pivots": 3,
+      "nonzero_residual_source_columns": 1,
+      "source_rows_normalized": 10,
+      "source_column_normalizations": 17,
+      "initial_terms": 1195,
+      "remaining_terms": 1,
+      "state_saved": true,
+      "state_bytes": 53,
+      "seconds": 0.144469
+    }
+  ],
+  "seconds": 0.3457330440287478
+}

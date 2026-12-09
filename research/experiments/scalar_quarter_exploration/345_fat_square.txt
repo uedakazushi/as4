@@ -1,0 +1,16 @@
+MODEL fat_square_b
+KERNEL 4
+FREE_MINOR (27*t**2*w**2 - 32*t*u**3 - 72*t*u*v*w - 16*u**2*v**2 - 32*v**3*w)**3
+NORMALIZED_DENOM 27*t**2*w**2 - 32*t*u**3 - 72*t*u*v*w - 16*u**2*v**2 - 32*v**3*w
+PRIMITIVE_KMINOR (27*t**2*w**2 - 32*t*u**3 - 72*t*u*v*w - 16*u**2*v**2 - 32*v**3*w)**3
+UNIT_PIVOTS 48 REMAINDER 3
+M_MINOR -8*(27*t**2*w**2 - 32*t*u**3 - 72*t*u*v*w - 16*u**2*v**2 - 32*v**3*w)
+H_NONZERO [1, 2, 5]
+MODEL fat_square_c
+KERNEL 7
+FREE_MINOR t**7*(-162 + 162*I)*(t*w - v**2)
+NORMALIZED_DENOM 12*t**3*(t*w - v**2)
+PRIMITIVE_KMINOR -432*t**7*(t*w - v**2)
+UNIT_PIVOTS 41 REMAINDER 7
+M_MINOR t**3*w**3*(-3 - 3*I)*(t*w - v**2)
+H_NONZERO [0, 1, 2, 3, 4, 5]

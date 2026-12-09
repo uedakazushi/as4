@@ -1,0 +1,54 @@
+\subsection{被約一点の平方ネット射影の全分類}
+\label{subsec:scalar-quarter-onepoint-direct311-fermat-complete}
+スカラー中山 $\pm iI$、実交換子零で、被約一点の対称射影が
+生成元の変更の後に六係数平方ネット
+\[
+ \langle ab+Acd,\ ac+Bbd+Dcd,\ ad+Cbc+Ebd+Fcd,\ b^2,c^2,d^2\rangle
+\]
+であるとする。
+この全領域の AS 正則代数は、六補正係数が全て零のときの
+定理\ref{thm:scalar-quarter-onepoint-monomial-complete}の $A_z$、$z\ne0$ と、
+反対符号についてのその係数共役に尽くされる。
+各符号で同型条件は $z^6=s^6$ であり、全非零値で Koszul AS 正則である。
+次数付き自己同型群は同定理の式 (QO2) により与えられる。
+
+\begin{proof}
+まず残る三混合平方ネットで $xyz\ne0$ とする。
+前節で $F=t^2h^2+t^2+h^2=0$ が必要であった。
+\[
+ H=t^4h^2-t^4+3t^2h^2+2t^2+4h^2
+\]
+とし、$G=2t^2h^2-t^2+h^2$ は前節と同じものとする。
+同じ元の $495$ 式から、前節と別の二百六十三組の係数 $W_{i,e}$ により、
+\[
+ D' q w\widetilde P=\sum_{i,e}W_{i,e}q^e\widetilde Q_i,
+ \qquad D'=\tfrac12(h^2-1)h^6(t^2-1)^4(t^2-h^2)^4 GH
+\]
+が有理多項式環上で成り立つ。各係数を直接比較する。
+既証単元により $GH=0$ であり、生成元 $b,c$ の交換から
+$(GH)(h,t)=0$ でもある。$F$ と $GH$ の $h$ 終結式は
+\[
+ 4t^8(t^4+t^2+1)^2(3t^2+2)^2
+\]
+である。$F$ と $(GH)(h,t)$ の $h$ 終結式とのモニック共通因子は
+$t^8(t^4+t^2+1)^2$ に等しい。従って $t\ne0$ と交換対称性により
+$t^2,h^2$ はともに一でない三乗根である。
+$t^2-h^2$ は単元なのでこの二根は異なり、$t^2/h^2$ も一でない三乗根である。
+$u^4+u^2+1=0$ なら $(u-1/u)^2=-3$ であり、これを $u=t,h,t/h$ に適用すると
+$x^2=y^2=z^2=-3q^2\ne0$ を得る。
+節\ref{subsec:scalar-quarter-onepoint-direct306-symmetric-fermat-empty}がこの全域を排除した。
+よって $xyz\ne0$ の三混合射影には階数六かつ対称ブロック可逆な候補はない。
+
+六係数正規形のうち一方の三係数ブロックが全て零のものは
+定理\ref{thm:scalar-quarter-onepoint-fermat-graph-blocks}による。
+両ブロックが非零のときの被覆は命題\ref{prop:scalar-quarter-onepoint-fermat-remaining-atlas}
+による。一混合部分は定理\ref{thm:scalar-quarter-onepoint-fermat-one-mixed-excluded}、二混合部分は
+節\ref{sec:scalar-quarter-onepoint-fermat-two-mixed-boundary-excluded}と
+節\ref{sec:scalar-quarter-two-mixed-main-excluded}、
+三混合のうち補正の一つが零の部分は
+定理\ref{thm:scalar-quarter-three-mixed-two-active-excluded}で排除されている。
+従って唯一残る射影は六係数の原点である。そこでの族の十分性、同型、自己同型群は
+定理\ref{thm:scalar-quarter-onepoint-monomial-complete}を適用する。
+固定検算は \path{code/verify_scalar_quarter_onepoint_direct311_fermat_complete.py}、
+全係数表は \path{certificates/scalar_quarter_onepoint_direct311_fermat_complete.json.gz} にある。
+\end{proof}

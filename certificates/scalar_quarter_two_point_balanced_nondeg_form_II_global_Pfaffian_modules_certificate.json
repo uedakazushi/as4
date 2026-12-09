@@ -1,0 +1,31 @@
+{
+  "status": "PASS_GLOBAL_ORIGINAL_PFAFFIAN_COEFFICIENT_MODULES_464_16_480",
+  "scope": "All-parameter exact original Pfaffian coefficient row modules over Q[xi^+-1,eta^+-1]: zero restriction free464, full free480, restriction kernel=S times free16 cubic module. No candidate completeness assertion.",
+  "input_sha256": "0cbe36db6aafad78d21b548b70f3b6c3a6f9a9ad2840d3e9311e2ee55c43e401",
+  "original_kernel_descent_identities": 792,
+  "original_Pfaffians_rebuilt": 495,
+  "zero_restriction_module_rank": 464,
+  "full_module_rank": 480,
+  "cubic_restriction_kernel_rank": 16,
+  "all495sources_covered": true,
+  "all54_original_S_times_cubic_Pfaffian_identities": true,
+  "all27_full_syzygy_image_cubics_covered": true,
+  "remaining4_full_source_residuals_covered": true,
+  "basis_pivot_block": "unit upper triangular; the final cubic direction uses a verified parameter-dependent coefficient functional",
+  "only_inverted_parameters": [
+    "xi",
+    "eta"
+  ],
+  "P_or_u11_inverted_in_module_statement": false,
+  "specialization": "Coefficient ranks464,16,480 hold at every characteristic-zero closed base point with xi*eta nonzero.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "These are coefficient row modules in fixed compact degrees, not a claim that the full polynomial ideal has finite rank.",
+    "Only the degree-three module {q:S*q lies in the degree-four Pfaffian coefficient module} is identified; higher saturation and candidate completeness remain open.",
+    "The x=0 and y=0 axes are handled by separate existing classification theorems.",
+    "Original general nonzero-chart coverage and global AS4 classification, independent audit and novelty research remain open."
+  ],
+  "seconds": 46.17200665299606
+}

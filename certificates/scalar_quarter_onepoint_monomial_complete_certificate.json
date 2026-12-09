@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "scope": "Entire scalar +/-i,c0 one-point projection U=<ab,ac,ad,b^2,c^2,d^2>. Every regular algebra is A_z,z!=0, with complete isomorphism z^6 and full Heisenberg Aut from the family theorem.",
+  "exact_necessary_QQ_replay": {
+    "case": "all_rank_six",
+    "singular_version": "4.4.1",
+    "script_sha256": "ed74fe08ec31d121b732e196bb59da3ffef80a5605b250c5bec7d4129231a85c",
+    "script": "certificates/scalar_quarter_onepoint_monomial_complete/all_rank_six.sing",
+    "primitive_quartic_count": 313,
+    "unit": false,
+    "substitutions": {},
+    "necessary_targets": [
+      "v0",
+      "v1",
+      "v3",
+      "v4",
+      "v5",
+      "v6",
+      "v8",
+      "v10",
+      "v11"
+    ]
+  },
+  "necessary_vanishing_indices": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    11
+  ],
+  "remaining_SS_Pfaffian": "-v2*v9*v12",
+  "additional_regularity_condition": "v7!=0",
+  "v7zero_boundary": {
+    "dimensions": [
+      1,
+      4,
+      10,
+      22
+    ],
+    "stages": [
+      {
+        "degree": 2,
+        "shape": [
+          6,
+          16
+        ],
+        "rank": 6,
+        "dimension": 10,
+        "free_columns": [
+          0,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "degree": 3,
+        "shape": [
+          24,
+          40
+        ],
+        "rank": 18,
+        "dimension": 22,
+        "free_columns": [
+          0,
+          4,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          16,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          32,
+          34,
+          35,
+          36,
+          37,
+          39
+        ]
+      }
+    ]
+  },
+  "parameter_invariant": "z^6=-(v2*v9*v12)^2/v7^6",
+  "diagonal_characters": [
+    [
+      2,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      2,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      2
+    ]
+  ],
+  "family_certificate": "certificates/scalar_quarter_onepoint_sklyanin_ore_family_certificate.json",
+  "family_certificate_sha256": "02a6994d0699ffea4c46290e36d257f0ef70d5e7805164ea15a7476e30a94754",
+  "full_isomorphism_condition": "A_z ~= A_s iff s^6=z^6",
+  "full_Aut_group": "Gm x ((Gm x H_3)/mu_3),H_3 order27 Heisenberg;9 components,identity Gm^2",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Other one-point projections, two-point/empty bases, independent audit and global AS4 classification remain incomplete."
+  ]
+}

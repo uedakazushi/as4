@@ -1,0 +1,78 @@
+{
+  "status": "PASS_EXACT_PLANE_RESULTANTS_OF_CONSTRUCTED_FOUR_COVER_BRANCH_MARKERS_NOT_CLOSED_AS_PROOF",
+  "records": {
+    "first_quadratic_ramification": {
+      "exact_resultant": "2*x^4*y + 12*x^3*y^3 - 6*x^3 - 85*x^2*y^2 + 2*x*y^4 + 190*x*y - 6*y^3 - 125",
+      "factorization": {
+        "content": "1",
+        "factors": [
+          {
+            "polynomial": "2*x^4*y + 12*x^3*y^3 - 6*x^3 - 85*x^2*y^2 + 2*x*y^4 + 190*x*y - 6*y^3 - 125",
+            "multiplicity": 1
+          }
+        ]
+      },
+      "diagonal_factorization": {
+        "content": "1",
+        "factors": [
+          {
+            "coefficients": [
+              "-5",
+              "3"
+            ],
+            "multiplicity": 1
+          },
+          {
+            "coefficients": [
+              "1",
+              "1"
+            ],
+            "multiplicity": 1
+          },
+          {
+            "coefficients": [
+              "-5",
+              "1",
+              "2"
+            ],
+            "multiplicity": 2
+          }
+        ]
+      }
+    },
+    "f_zero_symmetry": {
+      "exact_resultant": "64*x^6 - 16*x^5*y^2 + x^4*y^4 - 1120*x^4*y + 268*x^3*y^3 + 5488*x^3 - 16*x^2*y^5 + 4214*x^2*y^2 - 1120*x*y^4 - 48020*x*y + 64*y^6 + 5488*y^3 + 117649",
+      "factorization": {
+        "content": "1",
+        "factors": [
+          {
+            "polynomial": "8*x^3 - x^2*y^2 - 70*x*y + 8*y^3 + 343",
+            "multiplicity": 2
+          }
+        ]
+      },
+      "diagonal_factorization": {
+        "content": "1",
+        "factors": [
+          {
+            "coefficients": [
+              "-7",
+              "-2",
+              "1"
+            ],
+            "multiplicity": 2
+          },
+          {
+            "coefficients": [
+              "-7",
+              "1"
+            ],
+            "multiplicity": 4
+          }
+        ]
+      }
+    }
+  },
+  "closed_AS_sufficiency_exhaustion_or_branch_completeness_proved": false,
+  "seconds": 0.007281543978024274
+}

@@ -1,0 +1,73 @@
+START rank1_Aonly PFCOUNT 447
+START rank2 PFCOUNT 447
+Q10_FRONT_CHART_PASS rank1_Aonly
+SUCCESS rank1_Aonly SEC 0.0855344680021517 DIMENSION
+-1
+BASIS
+G[1]=1
+Q10_FRONT_CHART_PASS
+
+Q10_FRONT_CHART_PASS rank2
+SUCCESS rank2 SEC 0.13673511098022573 DIMENSION
+3
+BASIS
+G[1]=v19
+G[2]=v18
+G[3]=v17-2
+G[4]=v16+2*h
+G[5]=v15-4*h
+G[6]=v14
+G[7]=v13
+G[8]=v4+2*v6+v9
+G[9]=8*h^2+4*h+1
+G[10]=2*v9*h-2*v6-v9
+G[11]=4*v8*h-v3-2*v5
+G[12]=8*v6*h+8*v6+5*v9
+G[13]=2*v3*h+4*v5*h+v3+2*v5+v8
+G[14]=v3*v9-v8*v9+2*v0-4*h
+G[15]=4*v6*v8-2*v5*v9+v8*v9+2*v0-4*h
+G[16]=8*v6^2+12*v6*v9+5*v9^2
+G[17]=8*v5*v6+10*v5*v9+5*v8*v9-8*v0*h-6*v0+4*h-2
+G[18]=4*v3*v6-2*v5*v9+v8*v9+8*v0*h-2*v0+12*h+2
+G[19]=v3^2+4*v3*v5+4*v5^2+2*v3*v8+4*v5*v8+2*v8^2
+G[20]=4*v5^2*v9+8*v5*v8*v9+5*v8^2*v9-2*v0*v3-8*v0*v5-6*v0*v8+8*v5*h+v3+2*v5-2*v8
+Q10_FRONT_CHART_PASS
+
+START rank1_Bonly PFCOUNT 447
+Q10_FRONT_CHART_PASS rank1_Bonly
+SUCCESS rank1_Bonly SEC 0.28375944000435993 DIMENSION
+-1
+BASIS
+G[1]=1
+Q10_FRONT_CHART_PASS
+
+START rank1_both PFCOUNT 447
+Q10_FRONT_CHART_PASS rank1_both
+SUCCESS rank1_both SEC 0.3389439040038269 DIMENSION
+-1
+BASIS
+G[1]=1
+Q10_FRONT_CHART_PASS
+
+START rank0 PFCOUNT 447
+Q10_FRONT_CHART_PASS rank0
+SUCCESS rank0 SEC 0.09361674598767422 DIMENSION
+6
+BASIS
+G[1]=v19
+G[2]=2*v16-v17+2
+G[3]=v13
+G[4]=2*v6+v9
+G[5]=2*v5+v8
+G[6]=v15^2+v17^2-2*v14*v18+2*v15-2*v17
+G[7]=v9*v15+v4*v17-v3*v18-v8*v18
+G[8]=v4*v15-v9*v17-v3*v18+v8*v18+2*v4+2*v9
+G[9]=2*v9*v14-v3*v15-v8*v15+v3*v17-v8*v17-2*v3-2*v8
+G[10]=2*v4*v14-v3*v15+v8*v15-v3*v17-v8*v17+2*v3+2*v8
+G[11]=v4^2*v17+v9^2*v17-v3*v4*v18-v4*v8*v18+v3*v9*v18-v8*v9*v18-2*v4*v9-2*v9^2
+G[12]=v3*v4*v17*h-v4*v8*v17*h+v3*v9*v17*h+v8*v9*v17*h-2*v0*v15*v17*h-v3^2*v18*h-v8^2*v18*h+2*v0*v14*v18*h-2*v3*v9*h-2*v8*v9*h+2
+G[13]=2*v4*v8*v17^2*h-2*v3*v9*v17^2*h+2*v0*v15*v17^2*h-2*v0*v17^3*h+v3^2*v15*v18*h+v8^2*v15*v18*h-2*v0*v14*v15*v18*h-v3^2*v17*v18*h-v8^2*v17*v18*h+2*v0*v14*v17*v18*h-4*v4*v8*v17*h+4*v3*v9*v17*h-4*v0*v15*v17*h+4*v0*v17^2*h+2*v3^2*v18*h+4*v3*v8*v18*h+2*v8^2*v18*h-2*v15-2*v17
+G[14]=v3^2*v15*v17*h+v8^2*v15*v17*h-2*v0*v14*v15*v17*h-v3^2*v14*v18*h-v8^2*v14*v18*h+2*v0*v14^2*v18*h-v3^2*v15*h-2*v3*v8*v15*h-v8^2*v15*h+v3^2*v17*h+2*v3*v8*v17*h+v8^2*v17*h-2*v3^2*h-4*v3*v8*h-2*v8^2*h+2*v14
+G[15]=v4*v8*v9*v17*h-v3*v9^2*v17*h-v0*v4*v17^2*h-v0*v9*v17^2*h-v4*v8^2*v18*h+v3*v8*v9*v18*h-v0*v8*v15*v18*h+v0*v3*v17*v18*h+2*v0*v8*v17*v18*h-2*v4*v8*v9*h+2*v3*v9^2*h+2*v0*v4*v17*h+2*v0*v9*v17*h-2*v0*v3*v18*h-2*v0*v8*v18*h+v4-v9
+G[16]=v4^2*v8^2*v18*h-2*v3*v4*v8*v9*v18*h+v3^2*v9^2*v18*h+2*v0^2*v15*v17*v18*h-2*v0^2*v14*v18^2*h+2*v4^2*v8*v9*h-2*v3*v4*v9^2*h-2*v0*v4*v9*v17*h+2*v0*v9^2*v17*h-2*v0*v4*v8*v18*h+4*v0*v3*v9*v18*h-2*v0*v8*v9*v18*h-4*v0*v4*v9*h-4*v0*v9^2*h-v4^2-v9^2-2*v0*v18
+G[17]=v3^2*v17^3*h+v8^2*v17

@@ -1,0 +1,68 @@
+\section{指定開集合上の四十九本の二回飽和三次必要式}
+\label{sec:quarter-balanced-form-II-second-saturation-49}
+\begin{theorem}
+元のPfaffianイデアル $I$ と $\sigma=Z_{11}$ を用い、
+\[
+ D=\xi^2-4\eta,\qquad L=\eta-\xi+1,\qquad
+ C=9\eta-2\xi^2-\xi+1,\qquad
+ R_*=\mathbf Q[\xi^{\pm1},\eta^{\pm1},D^{-1},L^{-1},C^{-1}]
+ \tag{QBGd134}
+\]
+と置く。$R_*$ 上の明示三次式 $T_1,\ldots,T_{49}$ が存在し、最初の十六本は
+既証の $U=(I:\sigma)_3$ の基底と一致し、
+\[
+ \sigma^2T_j\in I_5\quad(1\le j\le49),\qquad
+ \bigoplus_{j=1}^{49}R_*T_j\ \subseteq\ (I:\sigma^2)_3
+ \tag{QBGd135}
+\]
+を満たす。これら四十九本は任意の標数零の閉値 $\xi\eta DLC\ne0$ でも独立である。
+従って各閉値で
+\[
+ \dim (I:\sigma^2)_3\ge49,\qquad
+ \dim\bigl((I:\sigma^2)_3/(I:\sigma)_3\bigr)\ge33
+ \tag{QBGd136}
+\]
+が成り立つ。元のPfaffianが消える $\sigma\ne0$ の候補では、四十九式全ての消滅が必要である。
+この命題では $P$ を反転しない。二回目のコロンの全階数が四十九であることや、飽和の完了は主張しない。
+\end{theorem}
+
+\begin{proof}
+元の七百九十二核係数から全Pfaffianと既証の四次加群 $M=I_4$、三次加群 $U$ を再構成する。
+さらに、元のPfaffianの多項式線形結合を保持する有限の履歴を七百八十七節点だけ再生し、
+そのうち選択した十三本の四次式 $Q_a$ について
+\[
+ \sigma Q_a\in I_5\quad(1\le a\le13)
+ \tag{QBGd137}
+\]
+を全係数で確認する。この所属は完全なGr\"obner基底計算を仮定しない。
+各節点は元の行、先行二行の多項式線形結合、先行行による減算、非零有理数による正規化だけからなる。
+最後の零制限が厳密に零となり、全持上げが非零有理数と $\eta$ の冪を除いて $\sigma Q_a$ に等しいことを検証する。
+
+$R_*$ 上で
+\[
+ W=M+R_*[\mathbf Z]_1U+\sum_{a=1}^{13}R_*Q_a,
+ \qquad \sigma W\subseteq I_5
+ \tag{QBGd138}
+\]
+と置く。付属履歴に従い、$W$ 内の六百九本の四次行を再構成する。
+その零制限を消去する九十六行の履歴から、四次の全持上げが $\sigma$ で割り切れる三十三本を得る。
+これらを $\sigma C_b$ と書けば、$\sigma^2C_b\in I_5$ が従う。
+$U$ の十六本と $C_b$ の三十三本に、指定した単元だけの可逆行操作を施して $T_j$ を得る。
+従って全ての $\sigma^2T_j$ は $I_5$ に属する。
+
+四十九個の係数汎関数を明示し、行 $T_j$ 上の値が対角成分一の上三角行列になることを確認する。
+汎関数は単項式係数の抽出、またはその有限の $R_*$ 係数線形結合である。
+全ての操作とこの単位ブロックの分母は $\xi,\eta,D,L,C$ の冪と非零有理数だけであり、
+任意の指定閉値で保存される。これにより四十九本の独立性と下界を得る。
+最初の十六本が既証の $U$ の基底なので、商の下界は三十三である。
+最後に候補の閉値では $\sigma^2T_j=0$ と $\sigma\ne0$ から $T_j=0$ が従う。
+\end{proof}
+
+永久検証器は \texttt{code/} の次のファイルである。
+\begin{quote}\small\ttfamily
+verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_\par
+form\_II\_second\_saturation\_49.py
+\end{quote}
+元の核、十三本の所属、六百九行と九十六行の履歴、三十三本の割切れ、四十九行の単位ブロックを
+有理数上で再生し、各結果の正規化した全多項式の指紋も照合する。外部CASや標本補間を検証時に用いない。
+$DLC=0$ の三曲線上の扱い、元の非零chartの全候補被覆、全体分類、独立監査は引き続き未完了である。

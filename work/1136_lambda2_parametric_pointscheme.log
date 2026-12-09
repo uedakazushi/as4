@@ -1,0 +1,51 @@
+sample0 DIM
+0
+SIZE
+3
+DCHART_POINTSCHEME_DONE
+
+sample1 DIM
+0
+SIZE
+3
+DCHART_POINTSCHEME_DONE
+
+sample-1 DIM
+0
+SIZE
+3
+DCHART_POINTSCHEME_DONE
+
+generic    ? only univarite minpoly allowed
+   ? error occurred in or before work/1136_lambda2_parametric_pointscheme/generic.sing line 1: `nn^2/16 + 243*nn/64 - 69/256)*x2^2+(ii*nn^2 - ii*nn/2 + ii/16)*x2*x0^3+(-8*ii*n`
+   ? `number` ^ `number` failed
+   ? expected `number` ^ `int`
+   ? error occurred in or before work/1136_lambda2_parametric_pointscheme/generic.sing line 3: `ointscheme/generic_basis.txt",string(G));print("DCHART_POINTSCHEME_DONE");quit;`
+   ? expected ideal-expression. type 'help ideal;'
+   ? `J` is not defined
+   ? error occurred in or before work/1136_lambda2_parametric_pointscheme/generic.sing line 3: `ointscheme/generic_basis.txt",string(G));print("DCHART_POINTSCHEME_DONE");quit;`
+   ? expected ideal-expression. type 'help ideal;'
+DIM
+   ? `G` is not defined
+   ? error occurred in or before work/1136_lambda2_parametric_pointscheme/generic.sing line 3: `ointscheme/generic_basis.txt",string(G));print("DCHART_POINTSCHEME_DONE");quit;`
+SIZE
+   ? `G` is not defined
+   ? error occurred in or before work/1136_lambda2_parametric_pointscheme/generic.sing line 3: `ointscheme/generic_basis.txt",string(G));print("DCHART_POINTSCHEME_DONE");quit;`
+DCHART_POINTSCHEME_DONE
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/1136_lambda2_parametric_pointscheme.py", line 18, in <module>
+    for f in as_completed([pool.submit(run,N)for N in(0,1,-1,None)]):f.result()
+                                                                     ^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/1136_lambda2_parametric_pointscheme.py", line 16, in run
+    rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','--cpus=1','-q',str(path)],env=env,capture_output=True,text=True,timeout=55,preexec_fn=limit);print(name,rr.stdout,rr.stderr,flush=True);assert rr.returncode==0 and'DCHART_POINTSCHEME_DONE'in rr.stdout and not rr.stderr.strip()and not any(q.lstrip().startswith('?')for q in rr.stdout.splitlines())
+                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

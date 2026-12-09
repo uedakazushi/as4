@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "scope": "Everylambda3lowproductnonzero,PSSnonzero,rank6candidatewithC=DzerohasAactiveandliesinflag010quadraticcover;alllowcoefficientsincluded.",
+  "QQ_flag_identities": [
+    {
+      "flag": "000",
+      "degree": 7,
+      "sources": 2271,
+      "target": "aP"
+    },
+    {
+      "flag": "001",
+      "degree": 7,
+      "sources": 2271,
+      "target": "aP"
+    },
+    {
+      "flag": "011",
+      "degree": 8,
+      "sources": 4041,
+      "target": "P*L2plus"
+    }
+  ],
+  "all_column_zero_QQ_exclusion": {
+    "case": "all_column_zero_lowopen",
+    "singular_version": "4.4.1",
+    "script_sha256": "26c13e0551d9386e7ebbde4cac313b102ac631a6e3de0bab36da40b86acc36a7",
+    "script": "certificates/finite_three_simple_lambda3_axis_cover/all_column_zero_lowopen.sing"
+  },
+  "uses_previously_proved_F_nonzero_on_lowopen": true,
+  "forced_flag010": true,
+  "all_coordinates_covered_by": "scalar_quarter_finite_three_simple_lambda3_axis010_cover_certificate.json",
+  "limitations": [
+    "OffaxisAC!=0onlowexceptioncurvesandlowproductzeroboundariesremainopen.",
+    "Individualfiberregularity/fullisoAut/globalclassificationopen;finite-threecompleted30/31."
+  ]
+}

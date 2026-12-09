@@ -1,0 +1,19 @@
+EXACT_T_AXIS_ORIGINAL_RELATIONS_READY 0.05000575500889681 sample 1009 625 188 93
+EXACT_T_AXIS_NIL_COLON_PLANE_READY 0.34420067799510434
+SEMILOCAL_TARGET 13 (344,)
+SEMILOCAL_ALL_SOURCE_POINT_COEFFICIENTS_REGULAR 0.44558672700077295
+SEMILOCAL_REJECTED_MINOR 1 (32,) 0.7853442299820017
+SEMILOCAL_REJECTED_MINOR 2 (32,) 1.2388118699891493
+SEMILOCAL_REJECTED_MINOR 3 (32,) 1.6922373400011566
+SEMILOCAL_REJECTED_MINOR 4 (32,) 2.1878516959841363
+SEMILOCAL_REJECTED_MINOR 5 (32,) 2.6643489059933927
+Traceback (most recent call last):
+  File "/workspace/as4/work/4125_semilocal_unit_filtration.py", line 33, in <module>
+    result=certify(wd,Q,sampleQ,prime,spaces,points,table,int(ref['full']),unit_callback=unit,unit_pivot_search=True);norms=result.pop('pivot_norms');assert len(norms)==197
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 140, in certify
+    rows=[];B,piv=basis(M,selected_rows=rows)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 123, in basis
+    raise NonUnitPivotError(('NO_GLOBAL_UNIT_PIVOT',M.rows,M.cols,rank,failures[:8]))
+apolar_native_quadratic_filtration.NonUnitPivotError: ('NO_GLOBAL_UNIT_PIVOT', 4, 64, 4, ['NONUNIT_TARGET_DEGREE_(32,)', 'NONUNIT_TARGET_DEGREE_(32,)', 'NONUNIT_TARGET_DEGREE_(32,)', 'NONUNIT_TARGET_DEGREE_(32,)', 'NONUNIT_TARGET_DEGREE_(32,)'])

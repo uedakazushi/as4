@@ -1,0 +1,50 @@
+\subsection{二つの短鎖を同時に動かす単冪と非スカラー中山}
+\begin{proposition}\label{prop:moduli-short-rank-two-nonscalar}
+補題\ref{lem:moduli-short-two-plane-balance}の $(B,D)$ の全てと $s\in k$ にわたる
+$B^{\exp(sD)}$ の通常飽和閉包には、相異なる十六次元の相対成分がちょうど二つある。
+一つは命題\ref{prop:moduli-short-diagonal-nonscalar}の独立二剪断像で
+$Z_{\rm q}$ に入り、他方は (BM) の $(3,1)$ 型で $Y_{956}$ に入る。
+後者の一般全群は $\mathbb G_m^2\times\mathbb G_a$、
+有理商は三次元、$\GL_4$ 商スタックは零次元である。
+$\exp(kD)$ が $B$ の極大単冪部分群であるときは後者だけが現れる。
+\end{proposition}
+\begin{proof}
+各固有面の一様な倍率で CY に戻す。定理\ref{thm:moduli-torus-0011-cy-mobius}の
+$(M,L)$ の両方が両面同時剪断と可換である。$M$ が固有値を二つ以上持てば
+同定理の跡条件から各一般固有空間は次元二以下であり、非退化な各空間の
+直交群には非自明な単冪がない。一固有値ならトップの符号で $M=I+N$ とできる。
+
+$N=0$ では $L=C\otimes E$ の両因子がそれぞれ対応する剪断と可換である。
+$N\ne0$, $N^2=0$ なら、命題\ref{prop:moduli-torus-0011-cy-parabolic}の
+$N=T\otimes F$ で両跡零因子の直線は剪断で保たれ、単冪なので点ごとに固定される。
+各因子は各面の剪断の倍数である。$L$ の因子も各面の剪断と可換なので
+両剪断は個別に $M,L$ を保つ。従ってこの全域は命題\ref{prop:moduli-short-diagonal-nonscalar}
+の像に入る。逆に独立二剪断像の稠密な標識は両係数が非零であり、その和は階数二である。
+$N$ が一つの四段鎖のとき直交中央化群は有限である。
+
+残る三段鎖の場合、同じ命題の表示で $T=E_{12}$, $H=\operatorname{diag}(1,-1)$,
+$U(t)=I+tT$ とおけば
+\[
+ N=T\otimes H+H\otimes T,\quad L=U(p)\otimes U(-1-p),\quad
+ u=U(h)\otimes U(-h).
+\]
+各面の倍率を除く全剪断はここに表示された一変数群である。
+任意の $p,h\in k$ と相対面倍率 $v\in k^\times$ で関係面が定まり、
+$v^4\ne1$ が基底の非スカラー条件である。全係数で AS 正則であり、同命題の
+積補正族への変形から像は $Y_{956}$ に入る。全源は既約で、
+定理\ref{thm:moduli-torus-0011-cy-mobius}より飽和像次元は十六以下である。
+$(p,h,v)=(2,3,2)$ の厳密階数は
+\[
+ (\operatorname{rank}\mu,\operatorname{rank}\Theta,\operatorname{rank}O,
+   \operatorname{rank}P,\operatorname{rank}(O\mid P))=(44,43,13,3,16).
+\]
+\path{code/verify_moduli_short_rank_two_nonscalar.py} が有理数体上でこれを検算する。
+従って次元は十六で、試験点の接次元十七に達する $Y_{956}$ はその点を通る唯一の
+全 AS 成分である。特にこの閉包は $Z_{\rm q}$ に含まれず、等次元の二つの相対閉包は相異なる。
+
+一般に $h\ne0$ なら真の中山は相異なる固有値の二つの長さ二の鎖を持つ。
+全自己同型は各面上でスカラー倍と剪断の積であり、従って標識と可換で CY 基底へ戻る。
+$N$ を保存する必要十分条件は二面の剪断係数の和が零であり、そのとき $L$ も保存される。
+これで全群と商次元が従う。基底 $B$ においても二つの中山固有平面は内在し、
+$(3,1)$ の直交中央化群における全単冪の計算がそのまま適用できる。
+\end{proof}

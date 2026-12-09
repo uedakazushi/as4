@@ -1,0 +1,84 @@
+[
+  {
+    "case": "rank2_scalar",
+    "square_complement6pf_ideal": [
+      "t1*t3*t5",
+      "t1*t3*t6",
+      "t1*t4*t5",
+      "t1*t4*t6",
+      "t1*t5**2",
+      "t1*t5*t6",
+      "t1*t6**2",
+      "t2*t3*t5",
+      "t2*t3*t6",
+      "t2*t4*t5",
+      "t2*t4*t6",
+      "t2*t5**2",
+      "t2*t5*t6",
+      "t2*t6**2",
+      "t3**2*t5",
+      "t3*t4*t5",
+      "t3*t5**2",
+      "t3*t5*t6",
+      "t4**2*t5",
+      "t4*t5**2",
+      "t4*t5*t6",
+      "t5**3",
+      "t5**2*t6",
+      "t5*t6**2"
+    ]
+  },
+  {
+    "case": "rank2_distinct",
+    "square_complement6pf_ideal": []
+  },
+  {
+    "case": "rank2_jordan",
+    "square_complement6pf_ideal": []
+  },
+  {
+    "case": "rank1_align0",
+    "square_complement6pf_ideal": [
+      "t2*t5*t6",
+      "t3*t5*t6",
+      "t4*t5*t6",
+      "t5**2*t6",
+      "t5*t6**2"
+    ]
+  },
+  {
+    "case": "rank1_align1",
+    "square_complement6pf_ideal": []
+  },
+  {
+    "case": "rank1_cross0",
+    "square_complement6pf_ideal": [
+      "t2**2*t6 + 4*I*t2*t4*t6 + 4*t4**2*t6",
+      "t2*t3*t6 - I*t3*t4*t6",
+      "t2*t5*t6",
+      "t2*t6**2",
+      "t3*t4**2*t6",
+      "t3*t5*t6",
+      "t3*t6**2",
+      "t4*t5*t6",
+      "t4*t6**2",
+      "t5**2*t6",
+      "t5*t6**2",
+      "t6**3"
+    ]
+  },
+  {
+    "case": "rank1_cross1",
+    "square_complement6pf_ideal": []
+  },
+  {
+    "case": "rank0",
+    "square_complement6pf_ideal": [
+      "t2*t6**2",
+      "t3*t6**2",
+      "t4*t6**2",
+      "t5*t6**2",
+      "t6**3"
+    ]
+  }
+]

@@ -1,0 +1,132 @@
+\clearpage
+\section{二点支持の第一平面型における横断座標旗の排除}
+\label{sec:scalar-quarter-two-point-first-net-transverse-coordinate-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-first-net-transverse-coordinate-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一で、有限基点の被約支持が $b,c$ の二座標点であるとする。
+平面 $a=0$ への制限が $N_1=\langle bd,cd,bc+d^2\rangle$ で、
+$U\cap aV=\langle ac,ad\rangle$ となる対象は存在しない。
+この主張は非被約な基点成分を含む。
+\end{theorem}
+\begin{proof}[全六係数と有限二点支持条件]
+全対象は
+\[
+ U(t,u,v,w,x,y)=\langle ac,ad,bd+ta^2+uab,cd+va^2+wab,bc+d^2+xa^2+yab\rangle
+ \tag{Q2C1}
+\]
+と表される。
+残余加算 $b\mapsto b+za$ は
+\[
+ (t,v,x)\mapsto(t,v,x)+z(u,w,y)
+ \tag{Q2C2}
+\]
+と作用し、$u,w,y$ は変えない。
+$\alpha=A/D,\beta=B/D$ と置くと、許される対角変換 $BC=D^2$ の係数への作用は
+\[
+ (t,u,v,w,x,y)\mapsto
+ (\alpha^2t/\beta,\alpha u,\alpha^2\beta v,
+  \alpha\beta^2w,\alpha^2x,\alpha\beta y).
+ \tag{Q2C3}
+\]
+平面外で $a=1$ とすると $c=d=0$ となるので、追加基点の条件は
+\[
+ t+us=v+ws=x+ys=0.
+ \tag{Q2C4}
+\]
+また $b$ の点の局所勾配行列式は $w$、$c$ の点では定数 $-1$ である。
+従って $b$ の点が単純である条件は正確に $w\ne0$ であり、$c$ の点は常に単純である。
+\end{proof}
+
+\begin{proof}[七族と六定数型による全被覆]
+$w\ne0$ なら(Q2C2)で $v=0$ とできる。
+(Q2C4)に共通根がない条件は $(t,x)\ne(0,0)$ である。
+$x\ne0$ は $w=x=1$ として三係数 $(t,u,y)$ を残し、
+$x=0,t\ne0$ は $w=t=1$ として二係数 $(u,y)$ を残す。
+(Q2C3)の二倍率によるこれらの正規化は、基礎体の代数閉性から常に可能である。
+
+$w=0,y\ne0$ なら $x=0$ とでき、有限条件は $(t,v)\ne(0,0)$ となる。
+$v\ne0$ は $y=v=1$、$v=0$ は $y=t=1$ に帰着する。
+$w=y=0,u\ne0$ なら $t=0$ とでき、有限条件は $(v,x)\ne(0,0)$ となる。
+$v\ne0$ は $u=v=1$、$v=0$ は $u=1,x\ne0$ に帰着する。
+
+最後に $u=w=y=0$ なら $(t,v,x)\ne(0,0,0)$ が必要十分である。
+$x\ne0$ は $x=1$ とし、$t\ne0$ ならさらに $t=1$ として $v$ を残す。
+$t=0$ なら $v=0,1$ の二代表となる。
+$x=0$ は $(t,v)=(1,0),(0,1),(1,1)$ の三代表に帰着する。
+従って全対象は次の七多項式族と六定数型で覆われる。
+\[
+\begin{array}{c|c|c}
+ \text{族}&(t,u,v,w,x,y)&\text{範囲}\\\hline
+ A&(t,u,0,1,1,y)&t,u,y\in\Bbbk\\
+ B&(1,u,0,1,0,y)&u,y\in\Bbbk\\
+ C&(t,u,1,0,0,1)&t,u\in\Bbbk\\
+ D&(1,u,0,0,0,1)&u\in\Bbbk\\
+ E&(0,1,1,0,x,0)&x\in\Bbbk\\
+ F&(0,1,0,0,x,0)&x\ne0\\
+ G&(1,0,v,0,1,0)&v\ne0
+\end{array}\tag{Q2C5}
+\]
+六定数型では $u=w=y=0$ であり、残る三係数は
+\[
+ (t,v,x)=(0,1,1),(0,0,1),(1,0,0),(0,1,0),(1,1,0),(1,0,1).
+ \tag{Q2C6}
+\]
+最後の型は $G$ の $v=0$ の境界である。
+旗の消滅方向を $b$ に固定した後に $t,v$ を交換するような未許可の対称性は使っていない。
+\end{proof}
+
+\begin{proof}[全七族の巡回核と二つの Pfaffian 障害]
+各族の全巡回核を、全十一方向・五十五交代係数から構成する。
+核小行列式と制約小行列式は
+\[
+\begin{array}{c|c|c|c}
+ &\dim\ker M&\det N_*&\det M_*\\\hline
+ A&3&1&8i\\
+ B&3&8&-16i\\
+ C&4&1&-2i\\
+ D&5&32&(1+i)/2\\
+ E&4&16&-4i\\
+ F&5&32&(1+i)x^3/2\\
+ G&5&32v^5&(1-i)v^4/2
+\end{array}\tag{Q2C7}
+\]
+従って全ての行で(Q2C5)の範囲全体の正確な核を得る。
+小行列式の計算と $MN^{\mathsf T}=0$ は多項式環上で確認する。
+特に $A,B,C,D,E$ に追加の係数非零条件はない。
+
+$A,B,D,F,G$ の全核上で六三次式 $H_j$ は全て恒等的に零である。
+$C,E$ では四つの係数を行列座標に移す変換の行列式が、それぞれ定数一と十六となる。
+この全パラメータに有効な座標で、非零な八次 Pfaffian はそれぞれ百三十五本と百十二本である。
+各々の元イデアル $J$ に対して
+\[
+ H_0=0,\qquad H_1^2,\ldots,H_5^2\in J
+ \tag{Q2C8}
+\]
+が成立する。
+これを合計十本の普遍所属恒等式で検証する。
+よって階数六条件では全 $H_j=0$ となり、対称射影次元五の必要条件に反する。
+七族は全て排除される。
+\end{proof}
+
+\begin{proof}[六定数境界の完全検証]
+(Q2C6)の順で、全巡回核の次元は
+\[
+ 5,7,7,5,5,7
+ \tag{Q2C9}
+\]
+である。
+第一、第二、第四、第五の全核では全 $H_j$ が恒等零となる。
+第三と第六の型の全七次元核には、それぞれ百二十二本と百四十本の非零八次 Pfaffian がある。
+その元イデアル $J$ に対し、両方で
+\[
+ H_j^2\in J\qquad(0\le j\le5)
+ \tag{Q2C10}
+\]
+が成立する。
+これら十二本と(Q2C8)の十本、合計二十二本の明示所属恒等式を検証する。
+従って全六定数型も排除され、非被約成分を含めた(Q2C1)の全対象が存在しないことが従う。
+中山 $-iI$ は係数共役によって従う。
+\end{proof}
+
+検証器は\path{verify_scalar_quarter_two_point_first_net_transverse_coordinate_flag_excluded.py}である。
+独立監査と新規性調査は未了である。
+第一平面型の残る横断方向、第二・第三平面型、平面交差次元一、一点支持および他の大域層は未完了である。

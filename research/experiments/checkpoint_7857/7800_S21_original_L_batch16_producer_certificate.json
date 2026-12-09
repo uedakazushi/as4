@@ -1,0 +1,109 @@
+{
+  "status": "CANDIDATE_S21_BATCH_GAUSSIAN_OUTPUT_AND_LITERAL_TRACE_FULL_INTEGER_REPLAY_PENDING",
+  "input_raw_sha256": "bb064897c80ce7647cc306685f4f1e0aa73d7644883962d20b501662ff622c01",
+  "input_raw_bytes": 511193472,
+  "input_source_count": 714,
+  "output_source_count": 710,
+  "nonzero_output_sources": 689,
+  "targets": 3,
+  "completed_steps": 4,
+  "stop": "time_guard_between_complete_steps",
+  "changed_cells_pending_full_ZZ_replay": 750465,
+  "actual_target_numerator_plusone_rejections": 12,
+  "output_rows": 346,
+  "output_cells": 234435,
+  "output_unknown_numerator_terms": 27224160,
+  "all_targets_zero": false,
+  "target_rows": [
+    346,
+    346,
+    346
+  ],
+  "target_unknown_numerator_terms": [
+    60143,
+    64639,
+    52730
+  ],
+  "output_raw_sha256": "3e27f7bc6cbc4a254b4c0fd77f6883f95955fc94306339cd694d07e733b45d84",
+  "output_raw_bytes": 699976767,
+  "trace_raw_sha256": "cb344c6154e188146f7804a7aead57ece77b32deb108e0dc0ca256188d2b6475",
+  "trace_raw_bytes": 3473751,
+  "peak_RSS_MB": 794.914,
+  "seconds": 63.879,
+  "literal_steps": [
+    {
+      "step": 0,
+      "pivot_source_key": 1064,
+      "pivot_word": 4296016144,
+      "pivot_cells": 300,
+      "selection_score": 169385981,
+      "changed_columns": 674,
+      "changed_cells_pending_full_ZZ_replay": 202200,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 713,
+      "RSS_MB": 644.289,
+      "elapsed_seconds": 17.1227,
+      "target_rows": [
+        349,
+        349,
+        349
+      ]
+    },
+    {
+      "step": 1,
+      "pivot_source_key": 1492,
+      "pivot_word": 4311752704,
+      "pivot_cells": 335,
+      "selection_score": 171233028,
+      "changed_columns": 627,
+      "changed_cells_pending_full_ZZ_replay": 210045,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 712,
+      "RSS_MB": 672.664,
+      "elapsed_seconds": 26.5343,
+      "target_rows": [
+        348,
+        348,
+        348
+      ]
+    },
+    {
+      "step": 2,
+      "pivot_source_key": 1142,
+      "pivot_word": 4596957184,
+      "pivot_cells": 348,
+      "selection_score": 179530032,
+      "changed_columns": 608,
+      "changed_cells_pending_full_ZZ_replay": 211584,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 711,
+      "RSS_MB": 673.914,
+      "elapsed_seconds": 37.0834,
+      "target_rows": [
+        347,
+        347,
+        347
+      ]
+    },
+    {
+      "step": 3,
+      "pivot_source_key": 590,
+      "pivot_word": 17592203935744,
+      "pivot_cells": 183,
+      "selection_score": 199810944,
+      "changed_columns": 692,
+      "changed_cells_pending_full_ZZ_replay": 126636,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 710,
+      "RSS_MB": 794.289,
+      "elapsed_seconds": 50.0265,
+      "target_rows": [
+        346,
+        346,
+        346
+      ]
+    }
+  ],
+  "inverse_formula": "Every changed old column is the new residual plus its literal multiplier times the literal pivot; all untouched cells are copied literally.",
+  "scope": "Candidate matrix and literal operator trace only. No module-equivalence PASS until the separate literal replay verifies every changed cell and the entire actual input/output. Original AS interpretation and full classification remain separate."
+}

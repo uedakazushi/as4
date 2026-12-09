@@ -1,0 +1,13 @@
+{
+  "status": "PASS_S21_UNIT_COEFFICIENT_SCAN_INDEPENDENT_SYMPY_EXACT_FACTORIZATION_AND_FILTER_CONTROLS",
+  "all21_factors_irreducible_distinct_QQ_polynomials": true,
+  "all4_positive_original_coefficients_independently_reconstructed": true,
+  "unknown_kplus7_and_tau_minus7_preserved": true,
+  "tau_minus7_exercises_GF_false_positive_points_and_exact_division_rejection": true,
+  "negative_controls": [
+    "wrong_original_RAW_SHA",
+    "truncated_original_input",
+    "unit_kplus2_changed_to_unknown_kplus3_with_correct_new_RAW_SHA",
+    "partial_scan_is_explicitly_incomplete"
+  ]
+}

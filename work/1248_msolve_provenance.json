@@ -1,0 +1,17 @@
+{
+  "tool": "msolve",
+  "version": "0.7.5",
+  "purpose": "Finite-fieldF4discoveryonly;noQQclassificationclaimfromthisoutput.",
+  "official_base_url": "https://deb.debian.org/debian/pool/main/m/msolve/",
+  "packages": {
+    "msolve.deb": "59376c36dbfbaf155dc2725d49b3d23bb2f3f08d8423c47629466e58caf27d66",
+    "libmsolve.deb": "bb85466f8b42e5de3d944a02309b5ea836908d873c0958997e3d0ff04fb05ecf"
+  },
+  "package_urls": [
+    "https://deb.debian.org/debian/pool/main/m/msolve/msolve_0.7.5-1_amd64.deb",
+    "https://deb.debian.org/debian/pool/main/m/msolve/libmsolve0_0.7.5-1_amd64.deb"
+  ],
+  "installation": "dpkg-deb -x each package into /workspace/as4-msolve/root;no system configuration changed.",
+  "binary": "/workspace/as4-msolve/root/usr/bin/msolve",
+  "library_path": "/workspace/as4-msolve/root/usr/lib/x86_64-linux-gnu:/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu"
+}

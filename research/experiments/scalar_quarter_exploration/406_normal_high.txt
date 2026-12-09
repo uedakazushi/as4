@@ -1,0 +1,4 @@
+BINARY_G c**2*z0/2048 + I*c**2*z0/2048 + c*d*z1/1024 + I*c*d*z1/1024 - c*d*z17/512 - I*c*d*z17/512 - d**2*z18/1024 - I*d**2*z18/1024 + d**2*z2/4096 + I*d**2*z2/4096 c**2*z1/2048 + I*c**2*z1/2048 + c*d*z2/2048 + I*c*d*z2/2048 + d**2*z3/2048 + I*d**2*z3/2048
+HIGH_MATRIX (81, 19) PARAMS 14
+UNIT_KERNEL_REDUCTION 18 RESIDUAL 0 1
+KERNEL 1 F1a2 [0] F2a2 [0] CONSTANT [1]

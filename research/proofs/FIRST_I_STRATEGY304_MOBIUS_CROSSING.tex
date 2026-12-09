@@ -1,0 +1,26 @@
+\subsection{非相反親における二比率の和とメビウス対応の交点}
+\label{subsec:first-i-strategy304-mobius-crossing}
+$Aa\ne1$ の非例外対角域の元 AS に対して、二冪零親の内在比率 $ik,ij$ は
+必ず $k+j=2$ を満たす。そのうち $j=(k+1)/(k-1)$ も満たす点で許される
+$k$ は $1\pm\sqrt{-2}$ の二値に限られる。
+
+節\ref{subsec:first-i-diagonal-direct294-two-ratio-curves}により
+$j=2-k$ または $j=(k+1)/(k-1)$ である。後者を取り、
+$s=u^2$, $r_1=uA$, $r_2=a/u$, $d=D_z/D_v$ とする。
+節\ref{subsec:first-i-strategy294-mobius-parent-chart}の親復元の分母を $D$ とし、
+同節の三つの原始必要式を掲載順に $F_0,F_1,F_2$ とする。
+復元を行う前の共同位相から作ったこれらの間に次の多項式恒等式がある。
+\[
+ (s r_2+r_1)F_0-F_2+
+ 4s k(k+1)(r_1-r_2)(s r_2-r_1)(k^2-2k+3)D=0 .
+\]
+元点では $D$ は同節の単元である。$r_1-r_2$ は
+節\ref{subsec:first-i-unrestricted-distinct-nil-coordinates}の単元であり、
+$s r_2-r_1=u(a-A)$ は
+節\ref{subsec:first-i-unrestricted-transverse-nil-planes}の単元である。
+$s k(k+1)\ne0$ なので $F_0=F_2=0$ から $k^2-2k+3=0$ を得る。
+ところが $(k+1)-(2-k)(k-1)=k^2-2k+3$ であるから、これらの交点でも
+$j=2-k$ となる。検証器
+\path{code/verify_first_I_strategy304_mobius_crossing.py}
+は復元余因子と元の共同位相六組から上式を有理係数でそのまま再生する。
+とくに $Aa\ne1$, $k^2=-1$, $j=-k$ はこの恒等式だけでも空である。

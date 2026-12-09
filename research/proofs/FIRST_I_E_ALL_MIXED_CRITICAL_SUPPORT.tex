@@ -1,0 +1,112 @@
+\input{research/proofs/FIRST_I_LINEAR_SUBRESULTANT_NATIVE32}
+
+\section{全混合三百九十セルの排除と十五critical因子の有限交点}
+\label{sec:first-I-E-all-mixed-critical}
+
+前節までの$C=\bigl(\prod_{j=0}^{13}H_j\bigr)H_{27}$と
+$W=\prod_{j=14}^{26}H_j$を用いる。
+
+\begin{theorem}\label{thm:first-I-E-all-mixed-critical-support}
+選択$S_{21}$・$P$可逆チャートで、
+\[
+ \bigl(V(W,\rho C)\cup V(C,\rho W)\bigr)\cap S_{21}
+\]
+の全三百九十セルの元候補は、全根・両中山符号についてAS排除される。
+従って残る可能なAS係数支持は、明示有限集合
+\[
+ E_{\rm crit}=V(C,\rho C)\cap S_{21}\cap D(W\rho W)             \tag{MC1}
+\]
+に含まれ、その係数対数は高々$13860$である。
+\end{theorem}
+
+\begin{proof}
+十三post因子$H_i$の各行に対し、十五critical因子$H_j$との元交点
+$V(H_i,\rho H_j)$を全て検査する。
+元二式の整数resultantを完全因数分解し、全係数を掛け戻す。
+一次$k$因子を捨てるときは、それが実際の$\tau$非依存$S_{21}$単元を割ることを確認する。
+全ての主要既約体では元二式の最高次係数が単元であり、整数余因子から
+一意な$\tau=A/B$を得る。$B$の単元性と両元式への分母払代入は、全整数係数で検証する。
+
+各行の主要既約体数と証明方法は次の通りである。
+これは各行内の証明対象体の数であり、異なる行の係数対の非交差を仮定しない。
+\[
+\begin{array}{c|rrr|l}
+ i&\text{三核三次}&\text{第二核Pf必要点}&\text{一次subresultant}&\text{実在小fiber}\\\hline
+ 14&15&0&0&--\\
+ 15&15&0&0&--\\
+ 16&15&0&0&--\\
+ 17&15&0&0&k^2+1,\ \tau=-2\\
+ 18&15&0&0&--\\
+ 19&15&0&0&--\\
+ 20&0&16&0&--\\
+ 21&15&0&0&--\\
+ 22&14&0&1&--\\
+ 23&14&0&0&15k^2-19k+2,\ \tau=(68-30k)/9\\
+ 24&15&0&0&--\\
+ 25&15&0&0&--\\
+ 26&15&0&0&--\\\hline
+ \text{計}&178&16&1&\text{二つの実在二次fiber}
+\end{array}.                                                     \tag{MC2}
+\]
+一つのセルが二主要体に分かれる場合と、小fiberだけを持つ場合をともに含め、
+十五列の全てを被覆している。
+
+通常の百七十八体では元$A_0$・sourceの全実ゲートが単元であり、
+元二次・三次の実階数$15,117$と既存の正所属から$A_0=0$を得る。
+三根の内在的核に局所Cramer基底を選び、元三次積の非零minor$9,9,16$を確認する。
+普遍共通点・直線による増大上界も同じなので、全核で$P$が元二次イデアルに属する。
+これで選択$P$可逆条件に反する。
+
+第二核のPf必要点を用いる十六体では、第一・第三核を三次$9,16$で処理する。
+第二核は$m_1=1$に整列し、binary制限の階数上界$2$と非零minorから正の一次関係を作る。
+二つの必要一次関係のCramer minorが非零なので必要点が一意に決まる。
+元九座標へ戻した境界Pfaffianが非零であり、各体の全埋込みで候補を排除する。
+有限体の非零値は全分母が可逆な素点での下界証拠だけに用いる。
+零恒等式・階数上界・正所属は標数零の証明に基づく。
+
+$(i,j)=(22,27)$の六百六十三次体は、
+補題\ref{lem:first-I-linear-subresultant32}の三十一行三十二列表示で復元した。
+命題\ref{prop:first-I-E-22-27-subresultant-non-AS}が元二式と三核の全判定を与える。
+既存nativeの行数・次数・bit・時間上限は変更していない。
+
+小factorも元二式の$\tau$多項式の正確なEuclid除算で判定する。
+$k^2+1,\tau=-2$は式(EW3)--(EW4)の正affine旗と元Pf差で排除済みである。
+残る二次数体は
+\[
+ K=\mathbb Q[k]/(15k^2-19k+2),\qquad
+ \tau=(68-30k)/9=8/(k+1) .                                  \tag{MC3}
+\]
+元二式のmonic $\tau$-gcdは$\tau-68/9+(10/3)k$である。
+元$A_0$の実ゲートは単元であり、pencilの三根と無限遠を$K$上で列挙する。
+全最大minor商のgcdも確認し、他の比率はない。
+各核の次元は$3,3,4,2$である。
+第一根は正のaffine一次関係で必要点へ帰着し、元二次式がそこで非零となる。
+第二・第三根は正のaffine関係による定数矛盾、無限遠は必要標識零で排除される。
+全操作と正関係は$K$で全係数を掛け戻した。
+従ってこの二つの埋込みにも未処理候補はない。
+
+全主要体・小fiberにおいて、全pencil比率と両標識零の固定$G_6$像を覆う。
+元座標への恒等式と全六十五正関係も保持する。
+実生成元反射は全根・両符号とAS性を保つので、反対向きの全百九十五セルも排除される。
+十三行十五列とその転置の添字集合を照合し、全三百九十セルの被覆を確認した。
+
+既証定理\ref{thm:first-I-E-complete-post-grid-non-AS}は$V(W,\rho W)$を排除する。
+これと全混合セル排除を合わせると、AS係数対では$W,\rho W$が共に非零でなければならない。
+元必要支持$V(CW,\rho C\rho W)$から$C=\rho C=0$が従い、式(MC1)を得る。
+二つのcritical積には共通既約因子がなく、双次数はいずれも$(105,66)$である。
+$\mathbb P^1\times\mathbb P^1$のB\'ezout上界より
+$|E_{\rm crit}|\leq2\cdot105\cdot66=13860$となる。
+\end{proof}
+
+\paragraph{再現・検証範囲。}
+\path{code/verify_first_I_E_mixed_critical_row.py}の引数$14,\ldots,26$が、
+各行の元resultant・整数余因子・両元式・実A0ゲート・三核または元Pf必要点を再検証する。
+固定証明書は\path{certificates/first_I_E_mixed_row14.json.gz}等の十三本である。
+\path{code/verify_first_I_E_all_mixed_support.py}は、それらの全入力pinと出力を照合して
+三百九十セル被覆・critical積・双次数と有限上界を確認する。
+この集約コマンド自体は十三行のnative行列式を再実行しないため、十三行の検証コマンドを別々に保持する。
+二次小fiberの全係数再検証は\path{code/first_I_E_B3_critical2_small_field.py}。
+固定集約証明書は\path{certificates/first_I_E_all_mixed_support.json.gz}である。
+各行は全$600$秒、native$120$秒と既存$32$行/$40$次/$512$bit上限を保つ。
+critical/critical有限集合、他チャート、AS十分性、全同型、全AS4分類は未完である。
+この上界は係数対数であり、代数や同型類の個数ではない。

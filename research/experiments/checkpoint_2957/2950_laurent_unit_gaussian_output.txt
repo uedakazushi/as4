@@ -1,0 +1,51 @@
+LAURENT_UNIT_EXACT_NECESSITY 1 74 4 3.3897280100063654
+LAURENT_UNIT_ROW_PROGRESS 25 23 0 62 3.522362431001966
+LAURENT_UNIT_EXACT_NECESSITY 2 182 26 3.583036861004075
+LAURENT_UNIT_EXACT_NECESSITY 3 166 38 3.9594517310033552
+LAURENT_UNIT_EXACT_NECESSITY 4 125 41 4.125363950006431
+LAURENT_UNIT_ROW_PROGRESS 50 45 0 333 4.4374457000085386
+LAURENT_UNIT_EXACT_NECESSITY 5 148 50 4.898124623010517
+LAURENT_UNIT_ROW_PROGRESS 75 67 0 776 7.667242414012435
+LAURENT_UNIT_EXACT_NECESSITY 6 482 80 13.940050514007453
+LAURENT_UNIT_EXACT_NECESSITY 7 418 81 14.490641472002608
+LAURENT_UNIT_EXACT_NECESSITY 8 429 83 15.337318509002216
+LAURENT_UNIT_EXACT_NECESSITY 9 399 84 15.616859714005841
+LAURENT_UNIT_ROW_PROGRESS 100 88 0 1607 18.35760966100497
+LAURENT_UNIT_EXACT_NECESSITY 10 474 88 18.723041504010325
+LAURENT_UNIT_EXACT_NECESSITY 11 474 93 22.07128751500568
+LAURENT_UNIT_EXACT_NECESSITY 12 478 93 22.382991653008503
+LAURENT_UNIT_EXACT_NECESSITY 13 463 97 25.113066600009915
+LAURENT_UNIT_EXACT_NECESSITY 14 448 98 26.17988088801212
+LAURENT_UNIT_EXACT_NECESSITY 15 445 100 27.96010543400189
+LAURENT_UNIT_EXACT_NECESSITY 16 479 102 29.268292566004675
+LAURENT_UNIT_EXACT_NECESSITY 17 478 105 32.49436614400474
+LAURENT_UNIT_EXACT_NECESSITY 18 477 111 43.054753069009166
+LAURENT_UNIT_ROW_PROGRESS 150 129 0 4101 78.82466825201118
+LAURENT_UNIT_ROW_PROGRESS 175 154 0 6016 153.73791076200723
+Traceback (most recent call last):
+  File "/workspace/as4/work/2950_laurent_unit_gaussian.py", line 60, in <module>
+    pending=remaining;stats['deferred']=len(pending);save();print('LAURENT_UNIT_PASS_DONE',passno+1,len(R),len(pending),len(equations),time.monotonic()-start,flush=True)
+                                                     ^^^^^^
+  File "/workspace/as4/work/2950_laurent_unit_gaussian.py", line 38, in save
+    out={'status':'BOUNDED_EXACT_QQ_LAURENT_UNIT_PIVOT_ELIMINATION','scope':'Only xi*eta nonzero; only Laurent monomial units inverted. No P inversion. Original nonzero-chart coverage NOT asserted.','source_common_eta_power':K,'source_normalizations':[[a,str(b)]for a,b in norm],'statistics':stats,'basis_count':len(R),'basis_pivots':[list(m)for m in piv],'basis_DAG':dag,'necessary_equations':equations,'pending_sources':[rec['source']for rec in pending],'seconds':time.monotonic()-start};Path('work/2950_laurent_unit_gaussian.json').write_text(json.dumps(out,indent=2)+'\n')
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

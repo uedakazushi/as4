@@ -1,0 +1,20 @@
+START_TRIPLE_TAU_EXACT_MODULAR_STD
+   ? ERROR opening socket
+   ? error occurred in or before tasks.lib::startTasks_child line 456: `    int port = system("reserve", 1);`
+   ? expected int-expression. type 'help int;'
+   ? leaving tasks.lib::startTasks_child (0)
+   ? error in eval
+// ** right side is not a datum, assignment ignored
+// ** in line >>    int port = read(l(pid));<<
+   ? open: Error for link L(28580) of type: ssi, mode: connect, name: localhost:0
+   ? error occurred in or before tasks.lib::startTasks line 430: `    open(L(pid));`
+   ? leaving tasks.lib::startTasks (423)
+   skipping text from `;` error at token `)`
+   ? leaving modular.lib::primeList (279)
+   ? leaving modular.lib::modular (150)
+   ? leaving modstd.lib::modStd (81)
+SLIM_G_SIZE
+0
+SLIM_G_DIM
+12
+0

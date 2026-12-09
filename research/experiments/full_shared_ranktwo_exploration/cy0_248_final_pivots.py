@@ -1,0 +1,8 @@
+import sys,pickle,sympy as s
+sys.path.insert(0,'code');from verify_cy_zero_commutators_four_simple_inactive_shared_vertex_excluded import isunit
+D,theta,aa,w,NT,LT,es,units=pickle.load(open('work/cy0_248_Fzero_invertible_identity.pkl','rb'));lam,x,g,*_=D;gv,small,ss,rest,tr,F,GG=pickle.load(open('work/cy0_248_Fzero_invertible_split.pkl','rb'));A=2*lam+1-theta;B=(lam+2)*theta-lam;L1=s.cancel(small[1]/A);L2=s.cancel(small[2]/B);assert isunit(s.cancel((L1-L2)/(12*aa+1)),[lam,lam+1,theta-lam]);wv=(lam+1)*B/(12*(lam-theta)**2);assert isunit(s.cancel(L2.subs(aa,-s.Rational(1,12))/(w-wv)),[lam,lam+1,theta-lam]);print('G1_FIXED_PIVOTS_PASS',flush=True)
+D,theta,aa,w,tv,small,u,mat,sol=pickle.load(open('work/cy0_248_Fzero_C3_prepare.pkl','rb'));D3=12800*g**3-3200*g**2*lam-1600*g**2+192*g*lam**2+192*g*lam-8*g+2*lam+1;J2=192*g**2-32*g*lam-16*g-1;L1=s.cancel(small[1]/(8*g-2*lam-1)**2);L2=s.cancel(small[2]/(8*g+1)**2);result=s.resultant(L1,L2,w);target=4*D3*aa+(24*g-2*lam-1)*J2;assert isunit(s.cancel(result/target),u);matrix=s.Matrix([[s.diff(e,v) for v in [aa,w]] for e in [L1,L2]]);assert isunit(s.cancel(matrix.det()/D3),u);print('C3_DENOMINATOR_PIVOTS_PASS',flush=True)
+for v in sol[0].values():assert isunit(s.cancel(v).as_numer_denom()[1],u+[D3])
+for e in small:assert s.cancel(e.subs(sol[0],simultaneous=True))==0
+print('C3_ALL_LINEAR_IDENTITIES_PASS',flush=True)
+ss,es,GB=pickle.load(open('work/cy0_248_Fzero_G1_B.pkl','rb'));sat,tau=s.symbols('sat tau');G=s.groebner(GB,sat,w,aa,lam,order='grevlex',domain=s.QQ);assert G.reduce((lam+2)**2)[1]==0;H=s.groebner(list(G)+[tau*(lam+2)-1],tau,sat,w,aa,lam,order='grevlex',domain=s.QQ);assert list(H)==[s.S.One];print('G1_B_DENOMINATOR_EXCLUDED',flush=True)

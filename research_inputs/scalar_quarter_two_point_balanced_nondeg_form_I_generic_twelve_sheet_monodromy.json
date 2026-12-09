@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "dependencies": [
+    {
+      "path": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+      "sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a"
+    },
+    {
+      "path": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_four_sheet_monodromy.json",
+      "sha256": "c2b78e9b62cea6ec395760802e2d657cb7934bd82996419afda8ec0bd570cb09"
+    },
+    {
+      "path": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_FOUR_SHEET_MONODROMY.tex",
+      "sha256": "e1476c76100713ab7deb87a62dea34d43f28230bb7262a093caaa4e99b63aa44"
+    },
+    {
+      "path": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_COVER_IRREDUCIBILITY.tex",
+      "sha256": "536e0f3b3d30d0ed91e60120cdfd61b0113a6b389ddd33045c47e6ebf9a2950d"
+    }
+  ],
+  "specialization_x_y": [
+    "-7/2",
+    "0"
+  ],
+  "cubic_h_factorization": "(h-2)*(h^2+2*h+1/2)",
+  "quartic_eliminant": "88209*t^8*s^4 + 9504*t^8*s^3 + 5008*t^8*s^2 + 256*t^8*s + 64*t^8 - 2020528*t^6*s^4 - 1152436*t^6*s^3 - 134768*t^6*s^2 - 992*t^6*s - 384*t^6 + 23131620*t^4*s^4 + 11931928*t^4*s^3 + 1182472*t^4*s^2 + 21728*t^4*s + 672*t^4 - 110692928*t^2*s^4 - 42620136*t^2*s^3 - 4236880*t^2*s^2 - 148968*t^2*s - 1440*t^2 + 179399236*s^4 + 50897200*s^3 + 5378008*s^2 + 250800*s + 4356",
+  "quartic_discriminant_scalar": "610923695025433870336",
+  "quartic_discriminant_square_factor": "108*t^10-1272*t^8+5431*t^6-10128*t^4+7215*t^2+144",
+  "other_h_relation": "h^2+2*h+1/2",
+  "claimed_group_order": 82944,
+  "scope": "Full geometric monodromy of constructed degree12 component is S4 wreath S3 in three fourpoint blocks. Not candidate exhaustion or AS regularity at all closed parameters."
+}

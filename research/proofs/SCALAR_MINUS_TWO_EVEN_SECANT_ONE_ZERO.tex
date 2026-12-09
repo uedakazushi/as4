@@ -1,0 +1,149 @@
+\subsection{反転偶の Klein 割線で混合積の核が分解可能な直線となる全対象}
+\label{subsec:scalar-minus-two-even-secant-one-zero}
+第\ref{subsec:scalar-minus-two-even-secant-low-mixed-complete}節の割線のうち
+$\dim UV=3$ で $U\otimes V\to UV$ の核が分解可能な場合を分類する。
+$U=\langle a,b\rangle$, $V=\langle c,d\rangle$ と書き、核を $a\otimes c$ とする。
+
+\begin{theorem}
+この全対象を、以下の十七スカラーと有限個の行列階数条件で与える。
+通常同型および次数付き自己同型は四つの生成元の対角尺度と
+$(a,b)\leftrightarrow(c,d)$ だけで決定できる。許容集合には七次元の同型類の族がある。
+\end{theorem}
+\paragraph{パラメータと許容条件}
+$s,t,\theta,\phi$, $A_1,\ldots,A_4,C_1,\ldots,C_4,F_0,\ldots,F_4\in k$
+を取り、$\theta\phi\ne0$ を課す。
+$q=(A_2,A_1)^t,r=(C_2,C_1)^t,v=(1,0)^t$ とし、
+\[
+ J=\begin{pmatrix}A_4&A_3\\A_3&A_2\end{pmatrix},\qquad
+ K=\begin{pmatrix}C_4&C_3\\C_3&C_2\end{pmatrix}.
+\]
+さらに
+\[
+ M=\begin{pmatrix}
+ J&0&H_a\\0&K&H_c\\H_a^t&H_c^t&(F_{i+j})_{i,j=0}^2
+ \end{pmatrix},
+\quad
+ H_a=(s^2q+\theta v,\ sq,\ q),\quad H_c=(r,\ tr,\ t^2r+\phi v).
+\]
+$M$ の七列、すなわち $k^7/\ker M$ 内の標準ベクトルの像に順に
+\[
+       a^2,\ ad,\ c^2,\ bc,\ b^2,\ bd,\ d^2
+\]
+という名をつける。二次空間はこの商と $k\alpha\oplus k\beta$ の直和である。
+積表で $ac=ca=0$、$ad,bc,bd$ は可換で、残る積は
+\[
+ ab=sad+\alpha,\quad ba=sad-\alpha,\qquad
+ cd=tbc+\beta,\quad dc=tbc-\beta.
+\]
+元の代数は、この積表の核を二次関係とする代数の二次双対である。
+次の四条件をすべて課す。
+\begin{enumerate}
+\item $\operatorname{rank}M=4$。
+\item $ad,bc,bd$ は独立である。
+\item $a^2,ad,bc,b^2,bd$ の張る空間は四次元である。
+\item 二次空間を $\langle a^2,ad,\alpha\rangle$ で割る。
+この商への $y\mapsto by$, $y\in\langle b,c,d\rangle$ の核を $ke$ としたとき、
+同じ商への $y\mapsto ey$ の階数は二である。
+\end{enumerate}
+第三条件と $\theta\ne0$, $ad\ne0$ により第四条件の $e$ は尺度を除いて定まる。
+各閉点で七次以下の行列のみを用いればよい。
+
+\begin{proof}
+まず元 AS 代数から出発し、その二次双対を $E$ とする。
+成長判定により $a,c$ の左右の一次零化空間はそれぞれ $kc,ka$ である。
+完全対合と反転から $aE,cE$ の次数一以降の次元は $(1,3,3,1)$。
+従って $\operatorname{Ann}_r(a)=cE$, $\operatorname{Ann}_r(c)=aE$ が全次数で成り立つ。
+両ブロック間は可換で、$[U,U]V=[V,V]U=0$ であるから、混合語では
+両ブロック内の文字も交換できる。$ac=0$ より $aEc=cEa=0$ である。
+これは $Ec\subset cE$, $Ea\subset aE$ を与え、反転から等号となる。
+従って両方とも正規元である。
+
+$aW$ の対称部分は $\langle a^2,ad\rangle$ である。実際 $a^2,ad$ は一次零化空間から
+独立であり、残る $ab$ の交代部分は非零である。$ba\in aW$ なので
+$\eta(a,b)=(ab+ba)/2\in\langle a^2,ad\rangle$ となる。$a$ の倍数を $b$ から引けば
+$\eta(a,b)=s ad$。同様に $d$ を $c$ の倍数だけ動かして $\eta(c,d)=tbc$ とできる。
+$ac=0$ のため二操作は両立する。この正規化の後の $a,b,c,d$ は各々の尺度を除いて一意である。
+実際 $b$ への $a$ の追加は $a^2$ 成分を非零とし、$d$ への $c$ の追加で相殺できない。
+交代部分を $\alpha=ab-sad$, $\beta=cd-tbc$ とする。
+
+$e_a=b-sd$ は $a$ と反可換、$d$ と可換で、$ae_a d=\alpha d=0$。
+同様に $e_c=d-tb$ は $c$ と反可換、$b$ と可換で、$ce_cb=0$。
+従って四次トレースは次の規則で決まる。$b,d$ のみの語の値は
+$F_i=\operatorname{tr}(b^{4-i}d^i)$。$a,c$ の両方を含む語は零である。
+$a$ を含み $c$ を含まない語は $b=e_a+sd$ で展開する。
+$a,d$ だけなら $A_i=\operatorname{tr}(a^id^{4-i})$、三文字 $a,e_a,d$ を含めば零となる。
+$a,e_a$ をともに含み $d$ がない場合、奇数個ずつなら反可換性と巡回性により零、
+二個ずつなら並べ替えの符号を掛けた $\theta=\operatorname{tr}(a^2e_a^2)$ となる。
+$c$ を含む語も $a,d,e_a,A_i,\theta$ を $c,b,e_c,C_i,\phi$ に替えて同じである。
+$\operatorname{tr}(\alpha^2)=-\theta$, $\operatorname{tr}(\beta^2)=-\phi$ はともに非零である。
+
+逆向きにはこれらの規則により、任意のデータから巡回・反転不変な四次テンソル $\omega$ を作る。
+中央平坦化は、表示した積表への全射の上で、七つの対称積の Gram 行列 $M$ と
+交代部分 $\operatorname{diag}(-\theta,-\phi)$ の直和で与えられる。
+これは $a,e_a,d$ および $c,e_c,b$ の展開を各二次積の対に適用すれば従う。
+例えば $\operatorname{tr}(a^2b^2)=s^2 A_2+\theta$、
+$\operatorname{tr}(adb^2)=s^2 A_1$ であり、$H_a$ の第一列を与える。
+固定検算は \texttt{verify\_scalar\_minus\_two\_even\_secant\_one\_zero.py} である。
+第一条件により中央階数は六で、一次収縮は単射である。後者は $\alpha,\beta$ 方向に対応する
+交代二形式の共通根基が零であることによる。$\omega$ の全収縮が与える
+有限次元のアポーラ代数 $D_\omega$ は、巡回性により両側代数で、完全対合を持ち
+Hilbert 列は $(1,4,6,4,1)$ である。この段階で二次性は仮定しない。
+
+第二条件と $\theta\ne0$ により $a^2,ad$ は独立である。
+実際 $ad\ne0$ かつ $e_a^2$ との対合は $a^2$ で $\theta$, $ad$ で零である。
+同様に $c^2,bc$ は独立。従って $a,c$ の乗法階数は一次で三であり、
+最初の次数比較が $D_\omega$ にも適用される。全四次規則により $a D_\omega c=c D_\omega a=0$。
+ゆえに $a,c$ は再び正規で互いが右零化イデアルを生成する。
+$D'=D_\omega/(a)$ は Hilbert 列 $(1,3,3,1)$ で、次数三の
+$z\mapsto\operatorname{tr}(cz)$ による完全対合を持つ。実際、どの右倍にも値が零なら
+$cz=0$ であり $z\in(a)$ である。$D'$ は反転も持つ。
+
+$D'$ で $b$ は中心である。第三条件は $UW$ が対称部分全体と $k\alpha$ を張ることを表す。
+従って $D'/(b)$ の二つの生成元 $c,d$ の対称積は消え、$\beta$ は生き残る。
+この商は二生成外積代数である。元 AS から出発した場合には同じ条件は既に
+第\ref{subsec:scalar-minus-two-even-secant-low-mixed-complete}節の外積代数商から必要である。
+特に $bD'_1$ の次元は二で、その核は直線 $ke$ となる。
+
+ここで一般に次数付き代数の全射 $B\to C$ があり、右 $B$ 加群 $C$ が線形解消を持てば、
+$B$ が Koszul であることと $C$ が Koszul であることは同値である。
+実際、環変更スペクトル系列の
+$\operatorname{Tor}^C_p(k,\operatorname{Tor}^B_q(C,k))$ において内側は
+内部次数 $q$ のみで、$C$ の正次数部分は自明に作用する。
+$C$ が Koszul なら対角集中が収束先にも従う。逆に最小の $p$ で
+$\operatorname{Tor}^C_p(k,k)$ に対角外があれば、第零行のその成分への流入はなく、
+流出先は第一添字 $p$ 未満で総次数 $p-1$ に集中するので生き残り、矛盾する。
+互いの右零化イデアルを生成する二つの一次元 $x,y$ の場合、$x$ が正規なら
+$B/(x)$ は左からの $x,y$ の交互乗法による線形解消を持つ。
+
+第四条件が成り立てば $eD'$ の次元は次数一から $(1,2,1)$ であり、
+完全対合により $bD'$ と同じ次元を持つ。$be=eb=0$ と次元比較から
+$\operatorname{Ann}_r(b)=eD'$, $\operatorname{Ann}_r(e)=bD'$ となる。
+上の同値をまず $D'\to D'/(b)$、次いで $D_\omega\to D'$ に用いれば
+$D_\omega$ は Koszul である。従って二次であり、その双対は所要の Hilbert 級数の
+AS 正則代数となる。$\omega$ の巡回性が中山 $-I$ を与え、交代二形式の像は
+指定した Klein 割線で、第二条件から混合核はちょうど $ka\otimes c$ である。
+逆に元 AS なら $E=D_\omega$ は Koszul で、上の $a,c$ の解消により $D'$ も Koszul。
+従って $(D')^!$ の Hilbert 級数は $(1-z)^{-3}$ である。第四条件の階数は
+$eb=0$ により高々二であり、一以下なら反転と
+第\ref{subsec:scalar-minus-three-smooth-klein-tangent-empty}節の増大判定で
+$(D')^!$ は指数成長する。これで四条件の必要十分性を得た。
+
+Klein 割線の二端が $U,V$ を、分解可能核が $ka,kc$ を、それぞれ順序を除いて定める。
+正規化した $b,d$ の一意性により、通常同型は指定の四つの尺度および平面交換に尽きる。
+具体的には二組の四次規則がこれらの変数変換で共通の非零定数倍になることが必要十分で、
+自己同型も同じ安定化群である。
+
+実在する族の次元を確認する。$J,K$ が可逆な開集合では
+$\operatorname{rank}M=4$ は $F$ の Hankel 行列を
+$H_a^tJ^{-1}H_a+H_c^tK^{-1}H_c$ に等置する条件である。
+右辺が Hankel となる条件は
+$\theta v^tJ^{-1}q+\phi v^tK^{-1}r=0$ の一式である。
+両係数が非零のとき $\phi$ と五つの $F_i$ は一意で、十一次元のデータを得る。
+$s=t=1$, $(A_1,A_2,A_3,A_4)=(C_1,C_2,C_3,C_4)=(1,1,0,1)$,
+$(\theta,\phi)=(1,-1)$ では $(F_0,\ldots,F_4)=(7,5,4,3,3)$ であり、
+上記固定検算が残る三つの開階数条件も全て確認する。一般点で共通の射影尺度を保つ
+対角変換は全生成元の共通倍率だけである。実際 $A_i,C_i,s$ を非零に取れば
+$A_i$ の比が $a,d$ の倍率を、$C_i$ の比が $c,b$ の倍率を一致させ、
+$s$ の保存が $b,d$ の倍率を一致させる。四次規則の共通定数倍は共通生成元倍率で実現する。
+四次元の一般軌道を除き七次元となる。
+\end{proof}

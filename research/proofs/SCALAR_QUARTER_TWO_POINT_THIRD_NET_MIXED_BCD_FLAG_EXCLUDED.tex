@@ -1,0 +1,127 @@
+\clearpage
+\section{第三平面型の $\langle ab,a(c-d)\rangle$ 混合旗の全排除}
+\label{sec:scalar-quarter-two-point-third-net-mixed-bcd-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-mixed-bcd-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が正確に二点、
+平面 $a=0$ への制限が $N_3=\langle bc,cd,d^2\rangle$、
+かつ $U\cap aV=\langle ab,a(c-d)\rangle$ となる対象は存在しない。
+全グラフ係数と全特殊値を含む。
+\end{theorem}
+\begin{proof}[全グラフの正規化]
+全グラフは
+\[
+ V(t,u,v,w,x,y)=\langle ab,a(c-d),bc+ta^2+uad,cd+va^2+wad,d^2+xa^2+yad\rangle.
+ \tag{Q3MX1}
+\]
+$c\mapsto c+La,d\mapsto d+La$ は
+\[
+ (t,u,v,w,x,y)\mapsto(t+uL,u,v+wL+L^2,w+2L,x+yL+L^2,y+2L)
+ \tag{Q3MX2}
+\]
+と作用する。生成元・関係基底の変換はともに可逆で、関係基底変換の行列式は一である。
+$L=-y/2$ として $y=0$ とでき、以降この末尾の零を省略する。
+$a\mapsto\alpha a,b\mapsto\beta b$ は
+\[
+ (t,u,v,w,x)\mapsto(\alpha^2t/\beta,\alpha u/\beta,\alpha^2v,\alpha w,\alpha^2x)
+ \tag{Q3MX3}
+\]
+と作用する。平面外の追加点は $a=1,b=0,c=d$ であり、その存在は
+\[
+ t+ud=d^2+v+wd=d^2+x=0\quad\text{となる }d\in k\text{ の存在}
+ \tag{Q3MX4}
+\]
+と同値である。
+
+$u,w\ne0$ は $(\alpha,\beta)=(1/w,u/w)$ によって $u=w=1$ にする。
+$u=0,w\ne0$ は $w=1$ とし、$\beta$ で $t$ の非零値を一にする。
+$u\ne0,w=0,t\ne0$ は $(\alpha,\beta)=(u/t,u^2/t)$ で $u=t=1$ にする。
+$u\ne0,w=t=0$ は $u=1$ とし、$v\ne0$ なら $v=1$ とする。
+$v=0$ なら (Q3MX4) より $x\ne0$ なので $x=1$ とする。
+$u=w=0,t\ne0$ は $t=1$ とし、$v\ne0$ なら $v=1$、$v=0$ なら $x=0,1$ とする。
+最後に $u=w=t=0$ では $v=x$ なら追加点がある。
+$\alpha^2(v-x)=1$ として $v=x+1$ に帰着できる。
+必要な根は全て代数閉体に存在する。
+従って次の十族が全体を覆う。
+\[
+\begin{array}{lll}
+ A_{t,v,x}=V(t,1,v,1,x),&B_{v,x}=V(1,0,v,1,x),&C_{v,x}=V(0,0,v,1,x),\\
+ D_{v,x}=V(1,1,v,0,x),&E_x=V(0,1,1,0,x),&F=V(0,1,0,0,1),\\
+ G_x=V(1,0,1,0,x),&H_\epsilon=V(1,0,0,0,\epsilon),&J_x=V(0,0,x+1,0,x),
+\end{array}\tag{Q3MX5}
+\]
+ただし $\epsilon=0,1$ である。
+\end{proof}
+
+\begin{proof}[全ての境界の被覆]
+$A$ について $P=t-v+x,Q=t(x-v)-x$ とおく。
+$PQ\ne0$ の領域と、次の二境界を分ける。
+\[
+ A^0_{t,x}=A_{t,t+x,x},\qquad
+ A^1_{t,r}=A_{t,(t-1)r,tr}.
+ \tag{Q3MX6}
+\]
+第一境界は $P=0$ の全体である。ここでは $Q=-t^2-x$ であり、
+(Q3MX4) より $t^2+x\ne0$ が必要である。
+第二境界は $Q=0$ の全体である。
+実際 $r=x-v$ とすれば $x=tr,v=(t-1)r$ となる。
+この境界で (Q3MX4) の最後の二式に $d=-t$ を代入すると
+$t(t+r),(t-1)(t+r)$ なので、二点支持の必要十分条件は $t+r\ne0$ である。
+従って両境界の交点はこの仮定で除かれ、取り残す値はない。
+
+$B$ は $v\ne x$ と $B_{x,x}$ に分ける。
+$C$ では $d=x-v$ を代入して
+\[
+ \Delta=(v-x)^2+x\ne0
+ \tag{Q3MX7}
+\]
+が二点支持の必要十分条件となる。
+$x(v-x)\ne0$ の領域、$C_{v,0}$ の $v\ne0$、$C_{x,x}$ の $x\ne0$ がこれを覆う。
+$D$ は $v\ne x$ と $D_{x,x}$ に分け、後者では $x\ne-1$ が必要である。
+$E,G$ はそれぞれ $x\ne1$ と $x=1$ に分ける。
+$J_x$ は $x\ne-1$ と $x\ne0$ の二つの開集合で覆う。
+この最後の分割は核の小行列式のためのもので、$J_x$ の除外値はない。
+\end{proof}
+
+\begin{proof}[十九完全核と六十所属恒等式]
+全十一方向の巡回制約 $M$ と核行列 $N$ について、次の値を得る。
+各行は直前に指定した範囲に限る。
+\[
+\begin{array}{c|r|l|l|c}
+ \text{族}&\dim\ker M&\det N_*&\det M_*&\text{排除恒等式}\\\hline
+ A_{t,v,x}&4&8P^2Q^3&8iP^2Q&H_j^2\in I\\
+ A^0_{t,x}&4&8&-8i(t^2+x)^3&H_j^2\in I\\
+ A^1_{t,r}&4&-4&8(t+r)^3&H_j^2\in I\\
+ B_{v,x}&4&-8(x-v)^3&8i(x-v)&H_j^2\in I\\
+ B_{x,x}&4&-4&8&H_j^2\in I\\
+ C_{v,x}&5&-2&-(1+i)x(x-v)\Delta^2/2&H=0\\
+ C_{v,0}&5&-2&-v^6&H=0\\
+ C_{x,x}&5&-2&-x^3&H=0\\
+ D_{v,x}&4&-(x-v)^2&8i(x-v)^3&H_j^2\in I\\
+ D_{x,x}&5&-2&4i(x+1)^3&H=0\\
+ E_x&4&4(x-1)^3&8i(x-1)^4&H_j^2\in I\\
+ E_1&5&2&-4&H=0\\
+ F&4&4&8i&H_j^2\in I\\
+ G_x&4&8(x-1)^2&8i(x-1)^3&H_j^2\in I\\
+ G_1&5&2&2+2i&H=0\\
+ H_0&5&2&4i&H=0\\
+ H_1&4&8&8i&H_j^2\in I\\
+ J_x\ (x\ne-1)&5&-2&-x-1&H=0\\
+ J_x\ (x\ne0)&5&-2&(1+i)x/2&H=0
+\end{array}\tag{Q3MX8}
+\]
+$MN^{\mathsf T}=0$ と両小行列式を全て厳密に検証する。
+従って各行の核はその全領域で完全であり、特に $A^1_{t,0}$ も含む。
+九行で必要な六つの非退化三次式 $H_j$ が恒等的に零となる。
+残る十行では、位相補正した係数行列の全八次 Pfaffian が生成するイデアル $I$ に
+各 $H_j^2$ が属することを、計六十本の明示的な恒等式で検証する。
+使用環は模型パラメータと全核係数を含む有理係数多項式環であり、
+表示した因子以外の値を一般性の仮定で除いていない。
+全八次 Pfaffian の消滅と必要な $H\ne0$ は両立しないので、全対象が排除される。
+係数共役により両符号を扱える。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_}\\
+\texttt{mixed\_bcd\_flag\_excluded.py}。\par
+十九完全核、六十所属恒等式、全グラフ作用と全境界の被覆を確認する。
+独立監査、新規性調査、最後の混合型の平方非包含旗、平面制限四次元の場合と全体分類は未完了である。

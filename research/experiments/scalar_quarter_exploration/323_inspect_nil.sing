@@ -1,0 +1,5 @@
+< "work/323_N2_square_q0u0_data.sing";
+ideal G=std(I);print("CASE q0u0 GBSIZE "+string(size(G)));int j,k;for(j=1;j<=6;j++){for(k=1;k<=4;k++){if(reduce(H[j]^k,G)==0){print("NIL "+string(j)+"|"+string(k));break;}}}
+< "work/323_N2_square_q0su0_data.sing";
+ideal G=std(I);print("CASE q0su0 GBSIZE "+string(size(G)));int j,k;for(j=1;j<=6;j++){for(k=1;k<=4;k++){if(reduce(H[j]^k,G)==0){print("NIL "+string(j)+"|"+string(k));break;}}}
+quit;

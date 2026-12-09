@@ -1,0 +1,208 @@
+\clearpage
+\section{三次元の交換子部分：二つの認識定理と残る退化層}\label{sec:cy-three-reduction}
+本節は$\nu=I$かつ$\dim(R\cap\bigwedge^2V)=3$の場合の構造帰着である。
+各軌道の有限分類は後続の節で行う。
+$S=\operatorname{Sym}^2V$, $K=\bigwedge^2V$、$U=\pi_S(R)$と置くと$\dim U=3$である。
+
+\begin{lemma}\label{lem:three-quadrics-veronese}
+$\operatorname{Sym}^2U\to\operatorname{Sym}^4V$が単射でないことと、
+ある二次元部分空間$L\subset V$について$U=\operatorname{Sym}^2L$となることは同値である。
+後者の場合、核は一次元で、適切な基底では$q_0q_2-q_1^2$で生成される。
+従ってトップの$S\otimes S$成分が非零となり得るのは、この例外に限られる。
+\end{lemma}
+\begin{proof}
+三つの独立な二次形式の間の二次斉次関係を考える。
+関係の階数が1か2なら、代数閉体上で二つの一次式へ分解され、
+多項式環のdomain性により独立性に反する。
+階数3なら基底変換により$q_0q_2=q_1^2$とできる。
+一意分解から$q_0=df^2,q_1=dfg,q_2=dg^2$と書ける。
+各次数が2であることと独立性から、$d$は定数、$f,g$は独立な一次式である。
+逆に$f^2,fg,g^2$の間の積写像の核は表示した一本だけである。
+$\tau w=-w$から完全対称化は零であり、混合部分と$K\otimes K$部分の完全対称化は常に零なので、
+最後の主張も従う。
+\end{proof}
+
+以下では$S\otimes S$成分が零である部分を扱う。
+前節の全巡回核計算により
+\begin{equation}\label{eq:cy-three-mixed}
+ w=\gamma\Omega+\sum_{i=1}^3(q_i\otimes\omega_i+\omega_i\otimes q_i)
+\end{equation}
+と書け、$q_i\in S$と$\omega_i\in K$はそれぞれ独立である。
+$\gamma=0$かどうかは基底によらない。
+
+\begin{proposition}\label{prop:cy-three-five-planes}
+$\gamma\ne0$なら$W=\Span(\omega_1,\omega_2,\omega_3)$は外積対に関して全等方的であり、
+$\operatorname{GL}_4$変換後に次の二型のいずれかとなる。
+\[
+ W_\alpha=a\wedge\Span(b,c,d),\qquad
+ W_\beta=\bigwedge^2\Span(a,b,c).
+\]
+$\gamma=0$の場合には、次の五型が全ての可能性を尽くす。
+ここで$e_{ij}=x_i\wedge x_j$、添字は$0,1,2,3$である。
+\[
+\begin{array}{c|c|c|c}
+ \text{型}&W\text{ の基底}&\text{外積対の制限の階数}&\text{巡回条件の全}q\text{ 空間次元}\\\hline
+ \alpha&e_{01},e_{02},e_{03}&0&19\\
+ \beta&e_{01},e_{02},e_{12}&0&15\\
+ 1&e_{01},e_{02},e_{03}+e_{12}&1&15\\
+ 2&e_{01},e_{02}+e_{13},e_{03}+e_{12}&2&15\\
+ 3&e_{01}+e_{23},e_{02}-e_{13},e_{03}+e_{12}&3&15
+\end{array}
+\]
+$q_i$の独立性をさらに課す。表の全線型核は厳密証明書に保存する。
+\end{proposition}
+\begin{proof}
+$\gamma\ne0$では$K$上の非退化volume行列にSchur補を取り、
+$\operatorname{rank}F=6$と$q_i$の独立性から$\omega_i\wedge\omega_j=0$を得る。
+六次元の非退化二次空間$K$内の全等方三平面は、上の二つの族に分かれる。
+一方、$\gamma=0$では混合行列の階数3から$\operatorname{rank}F=6$が直接従い、
+この等方条件を課すことはできない。
+
+外積表現$\operatorname{SL}_4\to\operatorname{SO}(K)$の微分は単射であり、
+両Lie代数の次元は15で等しい。従って像は連結な$\operatorname{SO}_6$全体である。
+Wittの拡張により、三平面の直交群軌道は制限形式の階数で決まる。
+階数が正なら、その三平面内の非等方ベクトルに関する反射が三平面を保つので、
+同じ軌道は特殊直交群でも一つである。
+階数零の最大等方部分だけが二族に分かれ、外積表現では$W_\alpha,W_\beta$に対応する。
+これで全五型を得る。
+各基底に対して$q_i$の三十係数に全256巡回式を課した定数行列を作り、
+階数11または15と全核を厳密に計算する。
+\end{proof}
+
+\begin{lemma}\label{lem:cubic-finite-fourth-test}
+三生成元の非退化な三次巡回ポテンシャル$f$から得る二次代数$B$について、
+$B$がHilbert級数$(1-t)^{-3}$の三次元AS正則代数であることと、$\dim B_4=15$は同値である。
+この条件は、全ての二次関係の四次への挿入を列とする$81\times81$行列の階数66で判定できる。
+\end{lemma}
+\begin{proof}
+補題\ref{lem:cubic-polynomial-growth}と同じく、
+Hilbert級数を仮定しない全三生成元ポテンシャル分類\cite[Theorems 1.6, 1.7]{ISpotential}を用いる。
+非退化な関係階数3の部分で、KoszulかつHilbert級数$(1-t)^{-3}$となる場合以外の
+三つのHilbert級数は、次数4までそれぞれ
+\[
+ (1,3,6,12,24),\qquad(1,3,6,10,17),\qquad(1,3,6,11,21)
+\]
+である。どれも四次元数15を持たない。
+残るKoszulの場合は非退化トップにより双対がFrobeniusとなり、AS正則である。
+四次関係空間は、三つの挿入位置、三つの二次関係、九つの外側の二文字の組から生成されるので、
+表示した有限行列がその全体を表す。
+これは三生成元の既知分類に依存した判定であり、一般の四生成元Koszul判定ではない。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-three-alpha}
+$W=W_\alpha$の全候補は、三次式
+$H\in k[a,b,c,d]_3/(ka^3)$と$\gamma\in k$から
+\begin{equation}\label{eq:cy-three-alpha-relations}
+ a\text{ は中心的},\qquad
+ \gamma[b,c]=H_d,\quad\gamma[c,d]=H_b,\quad\gamma[d,b]=H_c
+\end{equation}
+として得られる。$H_b,H_c,H_d$は独立とする。
+$\gamma=0$も含め、対象を与える必要十分条件は次である。
+\begin{enumerate}
+\item $a=0$の商の三次巡回ポテンシャル
+\[
+ f=\gamma\varepsilon_{bcd}-\sum_{x=b,c,d}x\otimes H_x|_{a=0}
+\]
+の収縮階数が3である。
+\item その三つの二次収縮から作る前補題の四次行列が階数66である。
+\end{enumerate}
+ここで$\varepsilon_{bcd}$は三文字の符号付き交代和で、二次式の持ち上げは対称化する。
+これらの条件が成立すれば$a$は両側正則中心元である。
+
+全同型の条件は、$r\ne0$, $L\in\operatorname{GL}_3$, $w\in k^3$と共通非零倍率$\kappa$により
+\[
+ \gamma'=\kappa\gamma\det L,\qquad
+ H'\equiv\kappa H(ra,wa+L^{\mathsf T}X)\pmod{ka^3},\quad X=(b,c,d)^{\mathsf T}
+\]
+となることである。全自己同型は、右辺が元のデータに一致する行列
+$\left(\begin{smallmatrix}r&w^{\mathsf T}\\0&L\end{smallmatrix}\right)$で与えられる。
+この有限条件は完全な必要十分条件であり、全十九係数の軌道は後の系\ref{cor:cy-alpha-complete-finite-classification}で有限分類する。
+\end{theorem}
+\begin{proof}
+表の十九次元核はちょうど$H_b,H_c,H_d$である。
+符号を$H$に吸収したトップは
+\[
+ w=\gamma\Omega-\sum_{x=b,c,d}\bigl(H_x\otimes(a\wedge x)+(a\wedge x)\otimes H_x\bigr)
+\]
+となる。$a\wedge b,a\wedge c,a\wedge d$と、
+$\gamma(c\wedge d)-H_b,\gamma(d\wedge b)-H_c,\gamma(b\wedge c)-H_d$
+を六列とする$R$について
+\[
+ F=R\begin{pmatrix}0&I_3\\I_3&0\end{pmatrix}R^{\mathsf T}
+\]
+が全係数で成立する。三つの対称式の独立性により六列は独立であり、
+従って実際の全関係が\eqref{eq:cy-three-alpha-relations}に一致する。
+
+必要性で$B=A/(a)$を考える。
+$\gamma\ne0$なら$f$の交代部分が非退化なので、その収縮階数は3である。
+$\gamma=0$で階数が3未満なら、$H|_{a=0}$は高々二つの一次式だけに依存する。
+従って$B$は一つの自由生成元を持ち、さらに他の一生成元を残す商から
+$k\langle x,y\rangle/(x^2)$または自由二生成元代数に全射する。
+これは指数増大し、$A$の商の多項式増大に反する。
+従ってどちらも$f$は非退化である。
+$B$は多項式増大なので補題\ref{lem:cubic-polynomial-growth}により三次元AS正則であり、
+四次行列の条件も成立する。
+
+逆に二つの有限条件から、前補題により$B$はKoszulな三次元AS正則代数である。
+三つの関係の純粋な$X^2$射影は独立であり、混合関係は中心性のグラフであるから、
+$a$は次数1まで両側正則である。
+構成した$w$は全六関係のKoszul交差に属し、その左$a$収縮の$a=0$への射影は$f$となる。
+従って$W_3(A)\to W_3(B)=kf$は全射である。
+ここで\cite[Theorem 2.6 and Corollary 2.7]{LBSV96}を、
+定理\ref{thm:triple31-eighth-extension}と同じ仮定の確認の下で適用できる。
+$a$の全次数の正則性、$A$のKoszul性と四次元AS正則性、所要のHilbert級数を得る。
+構成した巡回トップにより中山は$I$である。
+$a$の正則性や全対象のdomain性を先に仮定してはいない。
+
+$W_\alpha$の共通直線$ka$は内在的なので、全同型の行列は表示した放物型に限られる。
+三つの交換子の変換は、$L$の余因子行列によって
+$\gamma\mapsto\gamma\det L$となり、勾配は合成$H(ra,wa+L^{\mathsf T}X)$の勾配となる。
+$a^3$以外に勾配零の三次項はない。
+さらに全トップの一意性から、同じ関係空間を与えるデータは共通倍率だけ異なる。
+従って表示した条件は必要十分であり、全自己同型の条件も得る。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-three-beta}
+$W=W_\beta$で$\gamma\ne0$の全対象は、
+\[
+ A_\delta=k[a,b,c][u;\delta],\qquad
+ \delta\text{ は斉次二次導分},\quad
+ \operatorname{div}\delta=0
+\]
+で与えられる。$\delta(a),\delta(b),\delta(c)$の独立性を課す。
+この十五次元の全導分が実際に対象を与える。
+全同型と全自己同型は
+\[
+ x\mapsto L^{\mathsf T}x,\qquad u\mapsto su+h(x),\qquad
+ \delta'(x)=s^{-1}L^{-\mathsf T}\delta(L^{\mathsf T}x),
+ \quad L\in\operatorname{GL}_3,\ s\ne0,\ h\in k[a,b,c]_1
+\]
+で完全に判定できる。本節では構造帰着までを与え、
+全軌道の有限認識・有限比較による記述は、後の系\ref{cor:cy-beta-complete-finite-classification}で完結する。
+$W=W_\beta,\gamma=0$からは対象は生じない。
+\end{theorem}
+\begin{proof}
+表の十五次元核では全$q_i$が$a,b,c$だけに支持され、
+$(q_3,-q_2,q_1)$が全ての発散零二次導分を尽くす。
+$\gamma\ne0$を1に規格化すると、二重縮約から三つの可換関係と
+$[a,u]+\delta(a),[b,u]+\delta(b),[c,u]+\delta(c)$を得る。
+これは実際のOre表示である。全候補がPBWであり、
+volumeの非退化対合からKoszul双対はFrobeniusとなるので、全てが対象となる。
+$W_\beta$から三平面$\Span(a,b,c)$が内在的に復元できる。
+従って全同型はその三平面を保存し、任意の線形式$h$を加える自由と、
+表示した導分共役式だけを持つ。
+
+$\gamma=0$では全六関係が$T(\Span(a,b,c))_2$に含まれる。
+二つの生成元を消した商は$k\langle a,u\rangle/(a^2)$または自由二生成元代数であり、
+指数増大するため対象から排除される。
+\end{proof}
+
+\paragraph{後続結果と残る範囲}
+$S\otimes S$成分が非零のVeronese例外は次節で排除する。
+外積対の制限階数が1、2、3である非等方層は、後続節で正則性と全軌道を扱う。
+階数3の一次低下二族では、定理\ref{thm:cy-rankthree-linear-fiber-finite-classification}の
+三つの有限双対階数条件を省略してはならない。
+またbeta族の全範囲は系\ref{cor:cy-beta-complete-finite-classification}で有限比較へ帰着する。
+alpha十九係数族も系\ref{cor:cy-alpha-complete-finite-classification}で全範囲を有限分類する。
+全体分類の他の範囲はなお残る。
+これらの後続結果も独立監査は未了であり、有限標本だけで全パラメータの正則性やKoszul性を推論してはいない。

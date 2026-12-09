@@ -1,0 +1,31 @@
+{
+  "status": "EXACT_ACTUAL_FINAL_COMPACT_TARGET_METRICS_NOT_LAST_PERIODIC_LOG",
+  "input_sha256": "8ad15066977220f4ddda5fbc76569d52aa61a11fef2a2a6229615e446d81a13b",
+  "source_columns": 766,
+  "targets": [
+    {
+      "key": 6000,
+      "rows": 426,
+      "unknown_numerator_terms": 17518,
+      "unknown_total_degree": 18,
+      "max_abs_unit_power": 7
+    },
+    {
+      "key": 6001,
+      "rows": 426,
+      "unknown_numerator_terms": 20763,
+      "unknown_total_degree": 19,
+      "max_abs_unit_power": 7
+    },
+    {
+      "key": 6002,
+      "rows": 426,
+      "unknown_numerator_terms": 20393,
+      "unknown_total_degree": 19,
+      "max_abs_unit_power": 7
+    }
+  ],
+  "total_target_unknown_terms": 58674,
+  "correction": "54349terms/degree18 were the periodic30pivotlog, not final35pivotstate. Final metrics are these actual serialized values. No mathematical result changes.",
+  "seconds": 3.1697988029918633
+}

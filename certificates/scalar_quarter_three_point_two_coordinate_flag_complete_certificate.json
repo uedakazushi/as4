@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i c1 finite three-point base with U intersect aV=<a^2,a(b+c)>.",
+  "classification": "Exactly two ordinary isomorphism classes Q_h, h=0,1.",
+  "relations": [
+    "bc+cb=0",
+    "a^2+i*bc=0",
+    "a*(b+c)=i*(b+c)*a",
+    "d*a=a*d",
+    "d*b=-i*c*d+h*i*c*a",
+    "d*c=-i*b*d+h*a*c"
+  ],
+  "regularity": "Three-generator base is a Zhang twist of the quadratic dual of a commutative three-quadric complete intersection. The fourth generator is a genuine Ore extension; all sigma/delta identities checked.",
+  "automorphisms": {
+    "h0": "Gm^2 x C4, connected diag(B,B,B,D), generator a->ia,b<->c,d->d",
+    "h1": "Gm x C4, connected scalar matrices, generator a->ia,b<->c,d->i(a-d)"
+  },
+  "identity_count": 50,
+  "coverage": "One full all-parameter four-dimensional kernel excluded by a fourth-power Pfaffian, six constant kernels, all boundary charts covered, two bad polynomial families have A3>=22.",
+  "limitations": [
+    "The other four plane-intersection flags and finite supports of size2 or1 remain open, as do c0 and other global strata.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

@@ -1,0 +1,170 @@
+\subsection{反転偶の Klein 接線で内在可換平面の対称積階数が落ちる全対象}
+\label{subsec:scalar-minus-two-even-tangent-low-plane}
+純交換子二空間が Klein 二次曲面に接し、反転奇トップが零とする。
+分解可能な唯一の二形式の根基を $V\subset W=E_1$ と書く。
+\begin{theorem}
+$V$ は可換二平面で、$\operatorname{Sym}^2 V\to E_2$ の階数は二以上である。
+階数二の全対象は以下の二つの表に尽くされる。核が異なる二因子を持つ場合は
+十一スカラー、重因子の場合は十スカラーの表示で、指定された非消滅だけが正則性条件である。
+通常同型と自己同型は本文の三つの尺度および、異なる因子の場合の交換で決まり、
+一般同型類の次元はそれぞれ六と五である。
+\end{theorem}
+$W$ の基底を $a,b,u,z$, $V=\langle a,b\rangle$ とする。
+$\eta(x,y)=(xy+yx)/2$, $\alpha=[u,z]/2$, $\beta=[a,z]/2=[u,b]/2$ と書く。
+$[a,b]=[a,u]=[b,z]=0$ とする。二つの表とも、七つの対称積の Gram 行列を
+\[
+      M=\begin{pmatrix}S&H\\ H^t&H^t S^{-1}H\end{pmatrix}
+         =\begin{pmatrix}S&H\\H^t&L\end{pmatrix}
+\]
+とし、その商 $D=k^7/\ker M$ に七つの記号を対応させる。
+$L$ の添字は $1,2,3$ とする。二次空間は $D\oplus k\alpha\oplus k\beta$ で、交代部分の
+Gram 行列は $\left(\begin{smallmatrix}L_{22}-L_{13}&\kappa\\
+\kappa&0\end{smallmatrix}\right)$。$\kappa\ne0$ を常に課す。
+元代数は下記積表の核を関係とする代数の二次双対である。
+
+\paragraph{二因子が異なる場合}
+$a b=0$ とする。$s,t,A_1,\ldots,A_4,C_1,\ldots,C_4,\kappa$ を取り、
+\[
+ J=\begin{pmatrix}A_4&A_3\\A_3&A_2\end{pmatrix},\quad
+ K=\begin{pmatrix}C_4&C_3\\C_3&C_2\end{pmatrix},
+ \qquad \det J\det K\ne0.
+\]
+$S=J\oplus K$, $p=(A_2,A_1)^t$, $q=(C_2,C_1)^t$, $v=(0,1)^t$ とし、
+$H$ の上二行を $(p,sp,s^2p-\kappa v)$、下二行を
+$(t^2q-\kappa v,tq,q)$ とする。七記号は
+\[
+       a^2,\ au,\ b^2,\ bz,\ u^2,\ \eta(u,z),\ z^2.
+\]
+残る対称積は $\eta(a,z)=s au$, $\eta(b,u)=t bz$ である。
+
+\paragraph{二因子が一致する場合}
+$a^2=0$ とする。$A,B,C,D_0,F_0,F_1,F_2,F_3,q,\kappa$ を取り
+$AC-B^2\ne0$ を課す。
+\[
+ S=\begin{pmatrix}0&0&A&B\\0&0&B&C\\A&B&F_0&F_1\\B&C&F_1&F_2\end{pmatrix},
+ \qquad
+ H=\begin{pmatrix}C&0&0\\D_0&0&-\kappa\\F_2&q C&0\\F_3&qD_0+\kappa&0\end{pmatrix}.
+\]
+七記号は
+\[
+        ab,\ au,\ b^2,\ \eta(b,u),\ u^2,\ \eta(u,z),\ z^2.
+\]
+残る対称積は $\eta(a,z)=0$, $bz=q au$ である。
+
+\begin{proof}
+接線の標準形では交代積は冒頭の $\alpha,\beta$ と三つの零交換子で表せる。
+$[a,b]=[a,u]=[b,z]=0$ を用いると、四次トレースに関する交換子の Bianchi 恒等式
+（跡の巡回性と Jacobi 恒等式）から $\operatorname{tr}(\beta^2)=0$ が従う。
+反転によって対称・交代ブロックは直交し、交代ブロックの非退化性により
+$\operatorname{tr}(\alpha\beta)=\kappa\ne0$。任意の $x\in V$, $y\in W$ について
+$xy$ の交代部分は $k\beta$ に入るため $\beta V=V\beta=0$ である。
+また反転と巡回により任意の一次元 $x,y,z$ で $xyz=zyx$ なので、
+交代積は一次元と反可換し、対称積は可換する。
+$E/(V)$ は二生成で、二次関係は対称である。実際 $(V)_2$ の交代部分は $k\beta$ で、
+$\alpha$ は残る。有限次元性から第\ref{subsec:scalar-minus-two-even-secant-low-mixed-complete}節の
+二対の交互テンソルによる議論により全対称二次が消え、$E/(V)$ は外積代数である。
+特に $D=\langle\eta(V,W)\rangle$ であり、$V$ を消す $D$ の元は $D$ 全体に直交するので零となる。
+
+もし $\operatorname{Sym}^2 V$ の核が二次元以上なら、共通一次因子を持つ二つの
+独立な二次式があればその因子が平面を消し、成長判定に反する。
+互いに素な二次式二つの場合、二元可換完全交叉商の三次が零なので $V^2V=0$。
+$V^2\subset D$ は零となり、再び成長判定に反する。従って階数は二以上である。
+
+階数二で核を $ac$ とし、異なる場合は $c=b$、同じ場合は $c=a$ とする。
+$\beta V=0$ と反可換性から、$a$ と $c$ が同じ語にあれば他の因子をまたいで
+隣り合わせられ、$aEc=cEa=0$ となる。成長判定と $ac=0$ から
+$a,c$ の一次零化空間はそれぞれ $kc,ka$ である。
+完全対合と反転により $aE,cE$ の次数一以降の次元は $(1,3,3,1)$。
+従って $\operatorname{Ann}_r(a)=cE$, $\operatorname{Ann}_r(c)=aE$ であり、
+$aEc=cEa=0$ より $Ec\subset cE$, $Ea\subset aE$、反転から等号となる。
+特に $a,c$ は正規で、非零交換子 $\beta$ は $(a)$ に入る。
+
+異なる因子の場合、$aW$ の対称部分は $a^2,au$ の張る平面である。
+$\eta(a,z)$ は正規性によりこの平面に属し、$z$ に $a$ の倍数を加えて
+$\eta(a,z)=sau$ とできる。同様に $u$ に $b$ の倍数を加えて $\eta(b,u)=tbz$ とする。
+二操作は $ab=0$ のため両立する。$a^2,au$ の平面と $b^2,bz$ の平面は
+$aEb=0$ により直交し、$D=\langle\eta(V,W)\rangle$ により合わせて $D$ 全体を張る。
+従って双方とも非退化で、Gram 行列は $J,K$ となる。$A_i=\operatorname{tr}(a^iu^{4-i})$,
+$C_i=\operatorname{tr}(b^iz^{4-i})$ である。
+$e=z-su$ とすると $ae=-ea=\beta$, $a^2e=0$。
+$\kappa=\operatorname{tr}(ae[u,e])/2=-\operatorname{tr}(au e^2)$ より
+$au$ と $z^2$ の対合は $s^2 A_1-\kappa$ となる。
+$b$ と $u-tz$ でも二つの符号が同時に変わり同じ式を得る。
+この計算で $H$ が定まり、$D$ が四次元なので下ブロックは表示の $L$ に一致する。
+
+重因子の場合は $aW$ の対称部分が $ab,au$ の平面である。
+$\eta(a,z)$ の $au$ 成分を $z\mapsto z-lu,\ b\mapsto b-la$ で除き、
+次いで $z$ に $b$ の倍数を加えれば $az=-za=\beta$ となる。
+$I=\langle ab,au\rangle$ は $a^2=0$ と $[a,u]=0$ により最大等方平面である。
+$abz=\beta b=0$ と
+$\operatorname{tr}(au\,bz)=0$ が成り立つ。後者は $b,z$ が可換し、
+巡回移動で $ab$ と $z$ を隣り合わせられることによる。
+よって $bz\in I^\perp=I$。$z$ に $a$ の倍数を加えて $bz=qau$ とできる。
+$D=\langle\eta(V,W)\rangle$ により、$b^2,\eta(b,u)$ の $I$ を法とした像は基底であり、
+$I$ との $2\times2$ 対合の行列式が非零となる。
+$A,B,C,D_0$ は順に $ab^3,ab^2u,abu^2,au^3$ のトレース、
+$F_i=\operatorname{tr}(b^{4-i}u^i)$ $(0\le i\le3)$ である。
+$az=\beta$, $bz=qau$ から七記号の上四行は表示の $S,H$ となる。
+特に $\operatorname{tr}(au z^2)=-\kappa$、また
+$\operatorname{tr}(bu\,uz)=\operatorname{tr}(zb u^2)=qD_0$ と
+$bu=\eta(b,u)-\beta$, $uz=\eta(u,z)+\alpha$ から
+$\langle\eta(b,u),\eta(u,z)\rangle=qD_0+\kappa$ を得る。
+
+逆にどちらの表からも、二つずつの積を表示の Gram 行列で対にすることで四次テンソルを作る。
+$\alpha^2$ のトレースが $L_{22}-L_{13}$ であることは
+$\operatorname{tr}(\eta(u,z)^2)-\operatorname{tr}(u^2z^2)
+=\operatorname{tr}([u,z]^2)/4$ から従う。
+固定検算 \texttt{verify\_scalar\_minus\_two\_even\_tangent\_low\_plane.py} は
+$L$ の六成分をなお独立として全 $256$ 語の巡回・反転恒等式を両表で確認する。
+$L=H^tS^{-1}H$ とすると対称階数四、交代階数二である。交代二形式の一つは非退化なので
+一次収縮は単射、従ってアポーラ代数は Hilbert 列 $(1,4,6,4,1)$ の Frobenius 代数となる。
+交代像は指定の Klein 接線である。明示した基底より $a,c$ の乗法階数は三で、
+$ac=0$、$aEc=cEa=0$ から先と同じ正規性と相互零化イデアルを得る。
+
+$E'=E/(a)$ は Hilbert 列 $(1,3,3,1)$ で、$\operatorname{tr}(c\cdot)$ が完全対合を与える。
+$\beta\in(a)$ なので $b$ は $E'$ の中心であり、表から $E'/(b)$ は外積代数である。
+相異なる因子の場合 $b$ の一次零化直線は $e=u-tz$ によって生成される。
+$e^2$ と $bz$ の対合は $-\kappa$ で、$bz$ は $(a)_2$ の全体に直交するので
+$E'$ で $e^2\ne0$ である。さらに $ez$ の交代部分は生き残る $\alpha$ である。
+従って $e$ の乗法階数は二である。重因子の場合は $b$ の一次零化直線は $e=z$ で、
+$z^2$ と $au$ の対合 $-\kappa$ により $z^2\notin(a)_2$ となる。
+$zu$ の交代部分からやはり階数二である。両方で $b,e$ の次数別の像の次元は
+$(1,2,1)$ で、$be=eb=0$ なので各零化イデアルは相手が生成する。
+第\ref{subsec:scalar-minus-two-even-secant-one-zero}節の環変更の証明で
+$E'/(b)$ の Koszul 性を $E'$、次いで $E$ に持ち上げる。
+従ってアポーラ代数は二次であり、各表から得る双対は所要の AS 正則代数となる。
+\end{proof}
+\paragraph{通常同型と全自己同型}
+接線の唯一の根が $V$ を内在化する。$V$ と $W/V$ の交代積の形は
+$(a,b)$ と $(u,z)$ に対して同じ二元交代形式であるから、両平面に誘導される
+二つの射影基底変換は一致する。相異なる因子を順序付きに固定した後、従って
+尺度変換は $(a,b,u,z)\mapsto (Aa,Bb,CAu,CBz)$ $(ABC\ne0)$ である。
+この他に $u,z$ に $V$ の元を加え得るが、二つの正規化した反交換積を保存する
+平行移動は、すべて
+\[
+                 u\mapsto u+i a+t j b,\qquad z\mapsto z+s i a+j b
+\]
+である。この二自由度は $A_4\ne0$ なら $A_3=0$、$A_4=0$ なら $A_2=0$ とすることで
+一つ目が一意に定まり、$C_4,C_3,C_2$ に同じ規則を課すと二つ目も一意に消える。
+実際 $A_4=0$ なら $A_3\ne0$ なので $A_2\mapsto A_2+2iA_3$ であり、$b$ 側も同様である。
+二因子を交換する場合は $(a,b,u,z)\mapsto(b,a,z,u)$ を加える。
+
+重因子では当初 $b$ に $a$ を加え得るが、それと同じ射影基底変換が $z$ に $u$ を加える。
+条件 $\eta(a,z)=0$ と $au,ab$ の独立性から、その $u$ 成分も $z$ への $b$ の追加も消える。
+残る平行移動は
+\[
+                  u\mapsto u+i a+j b,\qquad z\mapsto z+q j a
+\]
+である。$A\ne0$ なら $B=0$、$A=0$ なら $C=0$ とすれば $j$ が一意に除かれる。
+次いで $A\ne0$ なら $F_1=0$、$A=0$ なら $F_2=0$ で $i$ が一意に除かれる。
+実際、後者の $i$ の係数はそれぞれ $A,2B$ で、$A=0$ なら $B\ne0$ である。
+
+この追加正規化をした二組の表が同型となる必要十分条件は、三つの尺度
+$A,B,C$、および相異なる因子で許した交換により四次テンソルが共通の定数倍になることである。
+自己同型は固定データのこの安定化群の全持上げである。
+共通の四次尺度は全生成元の共通倍率で実現する。一般には射影的にデータを固定する
+対角変換は有限である。相異なる因子では $s\ne0$ が $A=B$ を課し、非零な異次数の
+$A_i$ の比が $C$ を有限にする。重因子では $q\ne0$ が $A^2=B^2$ を課し、
+$ab^3,abu^2$ の非零なトレースの比が $C$ を有限にする。
+従って平行移動の二次元と残るデータ軌道の三次元を差し引いた一般同型類の次元は六、五である。
+両表の単元条件は明らかに非空で、上記十分性は全許容値に適用される。

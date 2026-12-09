@@ -1,0 +1,87 @@
+\clearpage
+\section{直線交差次元一の二つの積型候補を全排除}
+\label{sec:scalar-quarter-line-one-products-excluded}
+\begin{theorem}\label{thm:scalar-quarter-line-one-products-excluded}
+中山自己同型が $\pm iI$、実交換子次元が二である対象の対称射影は、
+$P_2=\langle ab,ac,ad+b^2,bc\rangle$ および
+$P_3=\langle ab,ac,bc,(a-b)d\rangle$ のいずれにも同値でない。
+従って二交換子層で係数分類が残る射影は $P_1=\langle ab,ac,ad,bc\rangle$ だけとなる。
+\end{theorem}
+\begin{proof}
+正符号の全五係数核を、既存証明書の $t_0,\ldots,t_4$ で表す。
+それぞれ
+\[
+ E_2=t_0t_4-t_1t_2-2t_2^2,\qquad E_3=t_0t_4+t_1t_3
+ \tag{QY1}
+\]
+と置く。どちらも対称射影四行の全二百十個の四次小行列式が $E_j$ の倍数なので、
+$E_j=0$ は実対称射影次元三以下となり排除される。
+全八次主 Pfaffian のイデアルを $E_j$ で飽和すると、残る必要条件は
+\[
+ P_2:\quad t_1=t_4=0,\quad t_2\ne0;
+ \qquad
+ P_3:\quad t_1=-t_0,\quad t_4=-t_3,\quad t_0t_3\ne0
+ \tag{QY2}
+\]
+となる。このとき $E_2=-2t_2^2$、$E_3=-2t_0t_3$ であり、非零条件も明示されている。
+
+$P_2$ を保つ次の可逆な生成元変換を用いる。
+\[
+ a\mapsto Aa,\quad b\mapsto Bb,\quad c\mapsto Cc,\quad
+ d\mapsto\frac{B^2}{A}d+ub+gc,
+ \qquad ABC\ne0.
+ \tag{QY3}
+\]
+全係数への作用は
+\[
+\begin{aligned}
+t'_0&=A^2C(Bt_0-t_2u),&t'_1&=ABC(Bt_1-t_4u),\\
+t'_2&=AB^2Ct_2,&t'_3&=ABC(Ct_3+gt_4),\qquad
+ t'_4=B^3Ct_4.
+\end{aligned}
+\tag{QY4}
+\]
+(QY2)の下で $A=B=1,u=t_0/t_2,g=0$ とする。
+$t_3=0$ なら $C=1$、$t_3\ne0$ なら $C=t_2/t_3$ と選び、
+射影倍率 $Ct_2$ を除くと、全対象は
+\[
+ (0,0,1,0,0),\qquad (0,0,1,1,0)
+ \tag{QY5}
+\]
+に移る。
+
+$P_3$ には次の可逆変換を用いる。
+\[
+ a\mapsto Aa,\quad b\mapsto Ab,\quad c\mapsto Cc,\quad
+ d\mapsto Dd+gc,
+ \qquad ACD\ne0.
+ \tag{QY6}
+\]
+全係数の変換は
+\[
+ (t'_0,t'_1,t'_2,t'_3,t'_4)
+ =\bigl(A^3Ct_0,A^3Ct_1,A^2C(Ct_2+g(t_3+t_4)),
+ A^2CDt_3,A^2CDt_4\bigr)
+ \tag{QY7}
+\]
+となる。(QY2)の下で $A=1,D=t_0/t_3,g=0$ とし、
+$t_2=0$ なら $C=1$、$t_2\ne0$ なら $C=t_0/t_2$ と選ぶ。
+射影倍率 $Ct_0$ を除くと
+\[
+ (1,-1,0,1,-1),\qquad (1,-1,1,1,-1)
+ \tag{QY8}
+\]
+を得る。
+
+(QY3),(QY6)が各射影を保つことと、(QY4),(QY7)を全係数行列上で直接確認する。
+全ての使用分母は各分岐で非零であり、これらの部分群だけで残る全係数を四代表へ移せる。
+従って排除のために、さらに大きい全安定化群の決定を仮定する必要はない。
+四代表はいずれも平坦化階数六、実対称射影次元四を持つが、
+二次関係からの厳密商計算による三次元数は、表示順に
+\[
+ 22,\quad22,\quad22,\quad21
+ \tag{QY9}
+\]
+である。必要な二十と異なるので全て排除される。
+負符号は係数共役で同様に従う。
+\end{proof}

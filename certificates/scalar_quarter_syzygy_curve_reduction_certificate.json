@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Necessary syzygy-support bounds for scalar +/-i; every c=2 primitive symmetric projection has ideal height exactly2.",
+  "universal_six_quadric_contraction": "sum_j q_j*(O_j-i*sum_k A_jk Q_k)*X=0",
+  "skew_support_dimensions": [
+    {
+      "W_dimension": 0,
+      "skew_image_in_W_dimension": 0
+    },
+    {
+      "W_dimension": 1,
+      "skew_image_in_W_dimension": 0
+    },
+    {
+      "W_dimension": 2,
+      "skew_image_in_W_dimension": 1
+    },
+    {
+      "W_dimension": 3,
+      "skew_image_in_W_dimension": 3
+    },
+    {
+      "W_dimension": 4,
+      "skew_image_in_W_dimension": 6
+    }
+  ],
+  "rank_two_pencil_minor": "A*C*R*t**3 - A*M**2*t**3/4 - B**2*R*t**3/4 + B*L*M*t**3/4 - B*R*t**2/2 - C*L**2*t**3/4 + L*M*t**2/4 - R*t/4",
+  "minimum_ranks": [
+    {
+      "U_dimension": 4,
+      "SS_rank": 2,
+      "minimum_contraction_syzygy_rank": 3
+    },
+    {
+      "U_dimension": 4,
+      "SS_rank": 4,
+      "minimum_contraction_syzygy_rank": 2
+    },
+    {
+      "U_dimension": 5,
+      "SS_rank": 2,
+      "minimum_contraction_syzygy_rank": 3
+    },
+    {
+      "U_dimension": 5,
+      "SS_rank": 4,
+      "minimum_contraction_syzygy_rank": 2
+    },
+    {
+      "U_dimension": 6,
+      "SS_rank": 2,
+      "minimum_contraction_syzygy_rank": 4
+    },
+    {
+      "U_dimension": 6,
+      "SS_rank": 4,
+      "minimum_contraction_syzygy_rank": 3
+    },
+    {
+      "U_dimension": 6,
+      "SS_rank": 6,
+      "minimum_contraction_syzygy_rank": 2
+    }
+  ],
+  "written_arguments": [
+    "Four independent quadrics of height>=3 have at most two independent linear syzygies.",
+    "Choose a regular three-quadric subspace and a regular linear reduction in which the fourth quadric survives; use perfect 1x2 pairing in the Artinian quadratic complete intersection.",
+    "Existence of that reduction follows from the classification of linear spaces of reducible quadrics and the finite two-factor incidence.",
+    "Cubic contraction support and the radical injection exclude height>=3 for c=2."
+  ],
+  "limitations": [
+    "This is a necessary curve reduction, not a list of all height-two four-quadric spaces or a regularity test.",
+    "Other scalar strata, independent audit and novelty remain open."
+  ]
+}

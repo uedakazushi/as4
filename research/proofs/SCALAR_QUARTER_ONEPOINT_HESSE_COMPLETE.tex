@@ -1,0 +1,176 @@
+\clearpage
+\section{Hesse 分裂射影の全分類と二パラメータ同型空間}
+\label{sec:scalar-quarter-onepoint-hesse-complete}
+\begin{theorem}\label{thm:scalar-quarter-onepoint-hesse-complete}
+スカラー中山 $iI$、実交換子零の対象で、対称射影が
+\[
+ U_\lambda=\langle ab,ac,ad,b^2-\lambda cd,c^2-\lambda bd,d^2-\lambda bc\rangle,
+ \qquad \lambda^3\ne1
+ \tag{QH1}
+\]
+に線型同値なものを考える。その全 AS 正則対象は
+\[
+\begin{gathered}
+ ba=-iab,\quad ca=-iac,\quad da=-iad,\\
+ pbc+qcb+d^2=pcd+qdc+b^2=pdb+qbd+c^2=0
+\end{gathered}\tag{QH2}
+\]
+という $A_{p,q}$ に尽くされる。ここで $\lambda=-p-q$ とし、パラメータ領域は
+\[
+ (p+q)^3+1\ne0,\qquad (p,q)\notin
+ \{(0,0),(1,1),(\xi,\xi),(\xi^2,\xi^2)\},
+ \qquad \xi^2+\xi+1=0
+ \tag{QH3}
+\]
+である。基点スキームは被約一点 $[1:0:0:0]$ である。
+全同型条件は、次の二変換が生成する位数二十四の作用の同じ軌道に属することである。
+\[
+ (p,q)\longmapsto(\xi p,\xi q),\qquad
+ (p,q)\longmapsto
+ \left(\frac{\xi p+\xi^2q+1}{p+q+1},
+       \frac{\xi^2p+\xi q+1}{p+q+1}\right).
+ \tag{QH4}
+\]
+この領域では作用に現れる全ての正規化分母が非零である。
+
+自己同型を完全に表示するため、$\Gamma\subset\mathrm{PGL}_3$ を
+$D=\operatorname{diag}(1,1,\xi)$ と Fourier 行列
+\[
+ F=\begin{pmatrix}1&1&1\\1&\xi&\xi^2\\1&\xi^2&\xi\end{pmatrix}
+\]
+が生成する位数二百十六の群とする。
+$\Gamma_{p,q}$ はそのパラメータ作用が $[p:q:1]$ を固定する元の集合とする。
+全次数付き自己同型は
+\[
+ \operatorname{diag}(A,Tg),\qquad AT\ne0,\quad [g]\in\Gamma_{p,q}
+ \tag{QH5}
+\]
+である。射影代表行列の任意の非零倍率は $T$ に吸収する。
+単位成分は $\mathbb G_m^2$、成分群は $(C_3\times C_3)\rtimes C_m$ であり、
+\[
+ m=\begin{cases}
+ 1,&p\ne q,\\
+ 2,&p=q,\ 8p^6+20p^3-1\ne0,\\
+ 4,&p=q,\ 8p^6+20p^3-1=0.
+ \end{cases}\tag{QH6}
+\]
+従って連結成分数は正確に九、十八、三十六である。
+負の中山符号は係数共役で得る。
+本定理は(QH1)の全射影を扱うが、任意の一点基点射影が(QH1)になるとは主張しない。
+\end{theorem}
+\begin{proof}
+\paragraph{族の構成と全値の正則性。}
+三次テンソルを
+\[
+ G=p(bcd+cdb+dbc)+q(bdc+dcb+cbd)+b^3+c^3+d^3
+\]
+とし、$w=\sum_{j=0}^3(-i)^j\tau^j(aG)$ と置く。
+全二百五十六係数で $w+i\tau(w)=0$ が成り立つ。
+その中間像は(QH2)の六次元関係空間に一致し、
+対称・交代フレームの $SS$ 行列式は定数 $8i$ である。
+一対三平坦化にも定数 $i$ の四次小行列式がある。
+この確認は $p,q$ を不定元として行っており、有限標本の確認ではない。
+
+$B_{p,q}=k\langle b,c,d\rangle/(pcd+qdc+b^2,pdb+qbd+c^2,pbc+qcb+d^2)$ と置く。
+一次資料\cite[Theorem~1.1]{ISSklyanin}を $(p,q,r)=(p,q,1)$ に適用すると、
+$B_{p,q}$ は全値で Koszul、Hilbert 級数が $(1-t)^{-3}$ となる条件は
+$(p,q)\ne(0,0)$ および $(p^3,q^3)\ne(1,1)$ である。
+$p^3=q^3=1$ かつ $p\ne q$ なら $(p+q)^3=-1$ なので、(QH1)の領域内の例外は(QH3)の四点に尽くされる。
+$A_{p,q}$ は $B_{p,q}\otimes k[a]$ の右自己同型 twist であり、
+$\phi(a)=-ia$、$\phi|_{B_{p,q}}=I$ である。
+前節と同じ自由シフト加群の明示同型により、線型解消の完全性を移せる。
+従って許容全値で Koszul、解消の階数列は $(1,4,6,4,1)$ となる。
+上記の平坦化の完全対合と Koszul 双対性から AS 正則性を得る。
+noetherian 性を仮定する保存定理や低次数 Hilbert 一致からの推測は使わない。
+四つの例外は下記群作用で $(0,0)$ に移る。この基底代数の関係は $b^2=c^2=d^2=0$ であり、
+同じ文字が隣接しない語が基底をなす。従って基底代数の次数 $0,1,2,3$ の次元は $1,3,6,12$ である。
+$a$ を加えた twist の次数三の次元は $1+3+6+12=22$ となり、所定の $20$ を超える。
+
+\paragraph{基点と全射影の網羅性。}
+$a=1$ のチャートでは最初の三式が $(b,c,d)$ を生成する。
+他のチャートで共通零点があれば $a=0$ かつ
+$b^2=\lambda cd,c^2=\lambda bd,d^2=\lambda bc$ となる。
+一座標が零なら全て零、全座標が非零なら積を取って $\lambda^3=1$ となるため不可能である。
+局所化 $h(\lambda^3-1)-1$ を用いた四チャートのイデアル計算でも、スキームとしてこの被約一点であることを確認した。
+
+まず $\lambda(\lambda^3+8)(\lambda^3-1)\ne0$ を考える。
+全巡回条件の $256\times66$ 有理多項式係数行列を再構成すると、
+十三個の独立解があり、その全分母は $3\lambda(\lambda^3+8)$ の因子である。
+一つの五十三次小行列式は
+\[
+ -\frac{3}{2^{38}}\lambda^6(\lambda^3-1)^5(\lambda^3+8)^2
+\]
+であり、この領域で完全核が十三次元であることを保証する。
+核の全係数で、$a$ が零個、三個、四個の語は消える。
+従って $X=a\langle b,c,d\rangle\oplus\langle b,c,d\rangle a$、
+$Y=\langle b,c,d\rangle^{\otimes2}$ のブロックで中間交代行列は
+\[
+ \begin{pmatrix}K_X&B\\-B^{\mathsf T}&0\end{pmatrix},\qquad
+ K_X=\operatorname{diag}(K,iK),\quad K^{\mathsf T}=-K
+ \tag{QH7}
+\]
+となる。$SS$ 可逆性から $B$ の階数は少なくとも三、全階数六から正確に三となる。
+
+$w$ の $a$ を一つ含む部分の先頭を $a$ にした三次式を $G_0$ とし、
+その左・右部分微分を $L_j,R_j$ と書く。
+$B$ の行空間 $E$ はこれら六式が張る三次元空間である。
+対称射影は $E$ を
+$W_\lambda=\langle b^2-\lambda cd,c^2-\lambda bd,d^2-\lambda bc\rangle$
+に同型に写す。これは $SS$ 可逆性の当該三対三ブロックから従う。
+左・右の可換像を $\ell_j,r_j\in W_\lambda$ とすると、三次式の可換像を二通りに展開して
+$\sum_j x_j(\ell_j-r_j)=0$ となる。
+三二次式の九つの一次倍の係数行列には、小行列式 $-(\lambda^3-1)^2$ がある。
+従って一次係数の syzygy はなく、$\ell_j=r_j$ である。
+$E\to W_\lambda$ は単射なので $L_j=R_j$、すなわち $G_0$ は巡回的である。
+
+このとき $\operatorname{im}B=\langle u_j-iv_j\rangle$
+（$u_j=ax_j,v_j=x_ja$）となる。
+その零化空間 $(it,t)$ 上で $K_X$ は $(i-1)K$ に制限される。
+交代ブロック行列の階数公式と全階数六により、この制限は零であるから $K=0$ である。
+従ってトップは完全に巡回三次式 $G_0$ のみから得られる。
+対称三次式の勾配が $W_\lambda$ に入る条件の九対十行列には
+$-9\lambda^2(\lambda^3+8)^2$ という小行列式があり、
+その核は $b^3+c^3+d^3-3\lambda bcd$ の一次元である。
+従って $G_0$ は三純立方の共通係数 $u$ と二混合巡回係数 $p,q$ を持ち、
+$p+q=-\lambda u$ となる。$SS$ 可逆性から $u\ne0$ なので $u=1$ に正規化でき、(QH2)に帰着する。
+この網羅性の証明は、時間制限に達した全パラメータ Gröbner 計算には依存しない。
+
+残る $\lambda=0$ は前節の平方対角射影の全分類であり、$A_z=A_{1/z,-1/z}$ となる。
+$D$ により $\lambda\mapsto\xi\lambda$ となり、$F$ は $\lambda=-2$ を零へ移す。
+実際、$F$ の三成分を $l_1,l_2,l_3$ とすると
+$\sum l_j^3+6l_1l_2l_3=9(b^3+c^3+d^3)$ であり、勾配空間も同じ可逆変換で移る。
+従って $\lambda^3=-8$ も全て既証部分で被覆される。
+
+\paragraph{全同型と自己同型。}
+一点基点の一意性により、同型は $a\mapsto Aa+t$、$T=\langle b,c,d\rangle$ 上を $g\in\mathrm{GL}_3$ とする。
+$gW_\lambda=W_{\lambda'}$ と $tT\subset W_{\lambda'}$ が必要である。
+$t\ne0$ なら $W_{\lambda'}=tT$ となって平面上に共通零点を持ち、基点計算に反する。
+従って $t=0$、全同型は $B_{p,q}$ の全同型に、独立な $a$ の倍率を加えたものとなる。
+$\dim B_3=10$ より $TR\cap RT$ は一次元であり、$g$ は三次ポテンシャルを非零倍率まで保存する。
+その可換像は滑らかな Hesse 三次式
+$f_\lambda=b^3+c^3+d^3-3\lambda bcd$ である。
+\[
+ \det\operatorname{Hess}(f_\lambda)+54\lambda^2 f_\lambda
+   =216(1-\lambda^3)bcd
+\]
+なので、九変曲点は全ての許容 $\lambda$ で共通の
+$[1:-\xi^j:0],[1:0:-\xi^j],[0:1:-\xi^j]$ である
+（変曲点と Hessian の判定には\cite[Section~2]{ArtebaniDolgachev2009}を用いる）。
+従って全同型はこの九点の射影安定化群に入る。
+
+その全安定化群を $\mathbb Q(\xi)$ 上で列挙した。
+九点の中の固定射影フレームの像を、可能な全千二百九十六個の順序付きフレームに移して調べると、
+九点全体を保つ変換は正確に二百十六個となる。
+$D,F$ の生成群も同じ二百十六個である。
+全二十七テンソル係数の比較により、パラメータ作用は正確に二十四個で、核は $C_3^2$ である。
+$D$ と $F^{-1}$ が(QH4)を実現する。従って必要十分な全同型条件が得られた。
+
+二十四個の全固定点条件を滑らかな領域で厳密消去すると、
+位数三・六の非自明元の固定点は上記四つの非正則点だけである。
+位数二の中心元は $p=q$ を固定し、位数四の元はさらに $8p^6+20p^3-1=0$ を満たす。
+後者の固定点は互いに素な三つの二次式の根で、その積は表示した六次式に比例する。
+これにより特殊値を含む(QH6)が得られる。
+核 $C_3^2$ と位数二・四の補群の射影行列による生成群も全列挙し、
+位数九・十八・三十六の半直積であることを確認した。
+その $\mathrm{GL}_3$ 逆像に独立な $a$ の倍率を掛けた(QH5)が全自己同型群である。
+\end{proof}

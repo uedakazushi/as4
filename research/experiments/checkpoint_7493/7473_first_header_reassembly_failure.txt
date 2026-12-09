@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7473_split_exact_virtual_targetkit.py", line 18, in <module>
+    assert at==len(raw);rebuilt=struct.pack('<4I',0x41533456,15,5,0)+b''.join(chunks);assert rebuilt==raw;temporaryraw=Path('work/7473_reassembled_targets_temporary.bin');temporarygz=Path('work/7473_reassembled_targets_temporary.bin.gz');temporaryraw.write_bytes(rebuilt)
+                                                                                             ^^^^^^^^^^^^
+AssertionError

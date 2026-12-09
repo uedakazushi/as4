@@ -1,0 +1,136 @@
+\clearpage
+\section{alpha族の二次曲線に接する直線}\label{sec:cy-alpha-tangent-conic}
+先頭曲線が滑らかな二次曲線とその接線の和である場合を扱う。
+\[
+ F_0=b^2d+bc^2,\qquad
+ H=F_0+aQ+a^2R,\quad
+ Q=Abd+Bcd+Cd^2,\quad R=Db+Ec+Fd
+\]
+と置く。
+
+\begin{theorem}\label{thm:cy-alpha-tangent-conic}
+この先頭曲線型の全対象は$\gamma=1$と上の六係数で得られる。
+$\gamma=0$は全て除外される。
+全同型類は次表の互いに重複しない九範囲で、各行のパラメータにも重複はない。
+\[
+\begin{array}{c|c|c|c}
+ & (A,B,C;D,E,F)&\text{自由パラメータ}&\operatorname{Aut}_{\rm gr}\\\hline
+ I&(A,0,1;D,E,F)&A,D,E,F\in k&\mathbb G_m\\
+ II&(0,1,0;D,E,F)&D,E,F\in k&\mathbb G_m\\
+ III&(1,0,0;D,0,F)&D\in k,\ F\ne0&\mathbb G_m\\
+ IV&(1,0,0;0,E,0)&E\ne0&\mathbb G_m\\
+ V&(1,0,0;D,0,0)&D\in k&\mathbb G_m\times\mathbb G_a\\
+ VI&(0,0,0;D,0,1)&D\in k&\mathbb G_m\times C_2\\
+ VII&(0,0,0;0,1,0)&\text{なし}&\mathbb G_m\times C_2\\
+ VIII&(0,0,0;1,0,0)&\text{なし}&\mathbb G_m\times\mathbb G_a\times C_2\\
+ IX&(0,0,0;0,0,0)&\text{なし}&\mathbb G_m^2\times\mathbb G_a
+\end{array}
+\]
+全ての実際の同型は、以下の作用式によって得られる。
+\[
+ M(u)=\begin{pmatrix}1&0&0\\u&1&0\\-u^2&-2u&1\end{pmatrix},\qquad
+ v(u)=\begin{pmatrix}2Bu-4Cu^2\\Au+\tfrac32Bu^2-2Cu^3\\Au^2+Bu^3-Cu^4\end{pmatrix}.
+\]
+六係数に対する作用$T_u$を
+\begin{align*}
+ \overline A&=A+5Bu-10Cu^2,&\overline B&=B-4Cu,&\overline C&=C,\\
+ \overline D&=D+Eu-Fu^2-ABu^3+(AC-\tfrac54B^2)u^4+3BCu^5-2C^2u^6,\\
+ \overline E&=E-2Fu-3ABu^2+(4AC-5B^2)u^3+15BCu^4-12C^2u^5,\\
+ \overline F&=F+3ABu+(\tfrac{15}{2}B^2-6AC)u^2-30BCu^3+30C^2u^4
+\end{align*}
+で定める。全同型条件は、ある$u\in k,t\in k^*$に対して
+\[
+ (A',B',C';D',E',F')=(t\overline A,t\overline B,t\overline C;
+ t^2\overline D,t^2\overline E,t^2\overline F)
+\tag{G1}
+\]
+となることである。その全ての生成元行列は
+\[
+ c\begin{pmatrix}t&t(M(u)v(u))^{\mathsf T}\\0&M(u)^{\mathsf T}\end{pmatrix},\qquad c\in k^*.
+\tag{G2}
+\]
+\end{theorem}
+\begin{proof}
+接線を$b=0$、接点を$[0:0:1]$へ送る。
+滑らかな二次曲線の式は、接線の条件から$b$を含む項と非零$c^2$項で構成される。
+$b,c,d$の線形変換で積の先頭式を非零倍の$F_0$へ移せる。
+この曲線の直線成分と接点は内在的なので、その射影安定化群の代表は
+\[
+ M=\begin{pmatrix}r&0&0\\u&s&0\\v&w&1\end{pmatrix}
+\]
+に限られる。$F_0(MX)=\lambda F_0(X)$の係数比較は
+\[
+ r=s^2,\quad v=-u^2/s^2,\quad w=-2u/s,\quad \lambda=s^4
+\]
+を与え、行列式は$s^3$である。
+$\gamma\ne0$を1へ規格化した後の先頭式を$\rho F_0$とすると、
+共通倍率$s^{-3}$とこの変換により$\rho\mapsto\rho s$となる。
+従って$\rho=1$へ送れ、その後の安定化群は$s=1$、すなわち表示した$M(u)$だけである。
+$\gamma=0$でも先頭式自体は$F_0$へ規格化できる。
+
+三つの偏導関数は$2bd+c^2,2bc,b^2$であり、
+$X\mapsto X+wa$で$Q$の$c^2,bc,b^2$係数を一意に除ける。
+残りを$A,B,C$と書けば表示した補空間となる。
+$\gamma=1$で$a=0$の商の関係は
+\[
+ cb=bc-b^2,\quad db=bd+2bc-b^2,\quad
+ dc=cd-2bd-2bc+b^2-c^2.
+\]
+次数辞書式順序$d>c>b$で唯一の重なり$dcb$は、両側で
+\[
+ bcd-3b^2d+bc^2-7b^2c+5b^3
+\]
+へ還元される。従ってPBW基底を持ち、四次次元は15である。
+三つの対称偏導関数も独立であり、定理\ref{thm:cy-three-alpha}により全六係数で正則性を得る。
+$\gamma=0$の定数四次行列は階数57、次元24であり、同定理の必要条件を満たさない。
+従ってこの場合は全低次係数で除外される。
+
+$M(u)$を$Q$へ適用した後、補空間へ戻す一意の平行移動が$v(u)$である。
+前節までのTaylor式を用いると、$Q,R$は正確に表示した$T_u$へ移る。
+これは$T_uT_v=T_{u+v}$を満たし、$Q,R$を重み1,2で変える作用と可換である。
+これらの全係数恒等式は証明書で展開して確認できる。
+先頭安定化群と平行移動の一意性により、それ以外の同型はなく、全式は(G1)--(G2)となる。
+逆に(G1)を満たす(G2)は可逆で、元の全同型式を満たす。
+
+九つの正規形を順に導く。
+$C\ne0$なら$u=B/(4C)$で$\overline B=0$とし、$t=C^{-1}$で$C'=1$とする。
+両条件が$u,t$を一意に決め、残る四係数がIを与える。
+$C=0,B\ne0$なら$u=-A/(5B)$、$t=B^{-1}$でIIを得る。
+これも一意である。
+
+$B=C=0$では$A$は$T_u$で固定され、残る作用は
+\[
+ (D,E,F)\longmapsto(D+Eu-Fu^2,E-2Fu,F).
+\tag{G3}
+\]
+$A\ne0$なら$t=A^{-1}$で$A=1$とできる。
+$F\ne0$では$u=E/(2F)$で$E=0$とし、IIIを得る。
+$F=0,E\ne0$では$u=-D/E$で$D=0$とし、IVを得る。
+$F=E=0$では$D$が不変で、Vとなる。
+各非自明な消去で使った倍率・平行移動は一意なので、残るパラメータには同型による重複がない。
+
+最後に$A=B=C=0$とする。
+$F\ne0$では(G3)で$E=0$とし、$t^2F=1$によりVIを得る。
+残る$D$は一意である。
+$F=0,E\ne0$なら$D=0,E=1$へ送りVIIを得る。
+$F=E=0,D\ne0$なら$D=1$へ送りVIIIとなり、全係数零ならIXとなる。
+各分岐条件は作用で保たれるので、異なる行の間に同型はない。
+
+全自己同型も同じ式から求まる。
+I--IVでは$t=1,u=0$、Vでは$t=1,u$任意である。
+VI--VIIでは$t^2=1,u=0$、VIIIでは$t^2=1,u$任意、IXでは両方任意となる。
+Vの実際の加法群の持ち上げは
+\[
+ P(u)=\begin{pmatrix}
+ 1&0&u&-u^2\\0&1&u&-u^2\\0&0&1&-2u\\0&0&0&1
+ \end{pmatrix},\qquad P(u)P(v)=P(u+v)
+\]
+である。VIII--IXでは$Q=0$なので$v(u)=0$となり、
+相対的な$a$の倍率は$M(u)^{\mathsf T}$と可換である。
+共通スカラーは常に中心的であり、表示した全自己同型群が従う。
+\end{proof}
+
+\texttt{verify\_cy\_alpha\_tangent\_conic.py}は、先頭安定化群の飽和計算、
+PBW重なり、除外境界、六係数上の加法群則、全持ち上げ行列、
+九範囲それぞれの全安定化群を検証する。
+各先頭式の分類を合わせた結果は系\ref{cor:cy-alpha-complete-finite-classification}に示す。

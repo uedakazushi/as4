@@ -1,0 +1,38 @@
+\subsection{三混合平方ネットの四つの分岐平面の全排除}
+\label{subsec:scalar-quarter-onepoint-direct309-fermat-ramification-empty}
+$xyz\ne0$ の三混合平方ネットで、$y=\pm x\pm z$ のいずれかが成り立つ
+全係数に階数六・対称ブロック可逆の候補は存在しない。
+この四平面は節\ref{subsec:scalar-quarter-onepoint-direct308-fermat-top-edges}のトップ二次式の分岐域全体である。
+
+\begin{proof}
+節\ref{subsec:scalar-quarter-onepoint-direct306-symmetric-fermat-empty}と同じ
+積一の対角符号変換が四平面に推移的に作用するため、$y=x+z$ を取れる。
+このときトップ二次式は $xz(t-1)^2=0$ であり、$t=1$ である。
+元の完全核の自由座標を $u_0,\ldots,u_8$ とすると
+最初の二つのトップ係数は $-4u_3,-4u_4$ である。従って $u_3=u_4=w\ne0$ となる。
+元の二列を加えた列と他の七列から八列の枠を作り、$z=y-x$ とすると、全係数は
+$\mathbb Q[x,y]$ の多項式となる。
+
+この枠で主対称 Pfaffian を $P$、全 $495$ 個の八次主 Pfaffian を $Q_\alpha$ とする。
+有理数上で元の全係数を照合した恒等式
+\[
+  wP=\sum_{\alpha,\,r+s\le1} c_{\alpha,r,s}\,x^r y^s Q_\alpha
+\]
+がある。非零係数は $278$ 個で、パラメータ分母を含まない。
+階数六なら全 $Q_\alpha$ は零なので $wP\ne0$ と矛盾する。
+固定検算は \path{code/verify_scalar_quarter_onepoint_direct309_fermat_ramification_empty.py}、
+全係数は \path{certificates/scalar_quarter_onepoint_direct309_fermat_ramification_empty.json.gz} にある。
+\end{proof}
+
+\begin{corollary}
+残る全候補では $t^2\ne1$ であり、$h=(x+zt)/y$, $q=yt/(t^2-1)$ とおくと
+\[
+ (x,y,z)=q\left(t/h-h/t,\ t-1/t,\ h-1/h\right).
+\]
+$t,h,q,t^2-1,h^2-1,t^2-h^2$ はいずれも単元である。
+\end{corollary}
+\begin{proof}
+$U(xt+z)=y^2t$ なので $h$ は単元で $x+z/t=y/h$ である。
+$x+zt=yh$ とこの式の差をとって $z=q(h-1/h)$、元の式に戻し $x=q(t/h-h/t)$ を得る。
+$x,z$ の非零性より最後の二因子も単元である。
+\end{proof}

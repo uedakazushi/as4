@@ -1,0 +1,246 @@
+\section{対角全閉構成schemeの埋込み・主Pf零因子と明示網羅開}
+\label{sec:first-I-diagonal-closed-embedding-P-divisor-coverage-open}
+前節の十二次flat構成被覆について、表示の極による衝突例外を全て除く。
+その後、主Pfaffian零支持を実際の射影resultantで確定し、
+元候補の全閉網羅性を保証する明示minor開集合へ接続する。
+以下で$T=t^2$、$n\ne-1,3$とする。
+長さ十二と、特殊fiberの相異なる幾何学的点の数を区別する。
+
+\begin{theorem}\label{thm:first-I-diagonal-closed-embedding}
+$t\ne0$の全閉係数で、構成有限flat十二次被覆$K_{12}$は元十二頂座標の射影空間へ閉埋込みとなる。
+異なる標識三次根の全射影平面は互いに交わらない。
+$A=n^2-t^2+1=0$、旧$h+y=0$や$T=2$を、埋込みの例外として除く必要はない。
+\end{theorem}
+\begin{proof}
+全標識で同じ内在的な三つの線形座標
+\[
+             S=v_4,\qquad F=v_5,\qquad U=tv_5-v_6
+ \tag{DCP1}
+\]
+を使う。$h=1$でも第三座標の変更の行列式は$1/(2(n+1))$であり単元である。
+元頂平面の正確な恒等式は、標識根$h$に対して
+\[
+ v_3=(n-2h)S-2U,\qquad v_8=hU,\qquad
+ v_1=2h\{(n-2h)S-tF+U\}.
+ \tag{DCP2}
+\]
+前節で得た極のない全十二分子からこれを直接掛け戻す。
+
+二つの根$h,k$の平面の六列を、行
+$(S,F,U,v_3,v_8,v_1)$へ制限すると、行列は
+\[
+ \begin{pmatrix}I_3&I_3\\A(h)&A(k)\end{pmatrix},\qquad
+ A(h)=\begin{pmatrix}
+ n-2h&0&-2\\0&0&h\\2h(n-2h)&-2ht&2h
+ \end{pmatrix}.
+\]
+その行列式は正確に
+\[
+                   \det(A(k)-A(h))=4t(h-k)^3.
+ \tag{DCP3}
+\]
+判別式$(n-3)^3(n+1)$を反転した基底の有限エタール分裂拡大上では、全ての根の差が単元である。
+従って(DCP3)は単元であり、二平面の交わりはschemeとして空である。
+各四次被覆はその平面に閉埋込みされているから、三つの非交和も閉埋込みとなる。
+忠実flatな分裂拡大から閉埋込み性を降下して結論を得る。
+$t=0$では(DCP3)が零になるので、この証明を適用しない。
+その係数面には既に別の全閉分類がある。
+\end{proof}
+
+\begin{theorem}\label{thm:first-I-diagonal-full-P-divisor}
+次の明示式を置く：
+\[
+\begin{aligned}
+ L&=n+1-T, & M&=(n-1)^2-T,\\
+ G&=-T^2+(2n^2-6n+8)T-9n^2+30n-25,\\
+ H&=T^2+(n^2-3n-8)T+n^3-9n^2+15n+25,\\
+ D(n,T)&=(T-4)LMGH.
+\end{aligned}
+ \tag{DCP4}
+\]
+$D$は平方自由で、$n,T$についての双次数は$(8,7)$である。
+構成長さ十二fiberの全幾何学的点で元主Pfaffianが非零となるための必要十分条件は$D(n,T)\ne0$である。
+$D=0$なら少なくとも一つの構成点で主Pfaffianが零になる。
+これは主Pfaffianの正確な閉値判定であり、それだけから非AS性や全閉AS十分性を結論しない。
+第一形式の二被約基点域では$T\ne4$を既に課している。
+\end{theorem}
+
+\begin{proof}[$h=1$の三直線と実resultant]
+前節の共通分母$2(n+1)$を払った元行列の主Pfaffianを$\overline P$とする。
+元$66\times12$核から最初の六行六列を新しく生成してPfaffianを展開すると、
+\[
+ \overline P=8(n+1)\ell_1\ell_2\ell_3,
+ \quad\ell_1=tF+2S,\quad
+ \ell_2=(n-3)tF+2(n-2)S-W,
+\]
+\[
+ \ell_3=-a\ell_2+t(n-3)(n+1)LF,
+ \qquad a=(n-1)T-2(n+1).
+ \tag{DCP5}
+\]
+元の二conicを$q_1,q_2$とする。三つの実射影resultantは
+\[
+\begin{aligned}
+ \operatorname{Res}(q_1,q_2,\ell_1)&=-\tfrac14(n+1)^2(T-4)^2G,\\
+ \operatorname{Res}(q_1,q_2,\ell_2)&=\tfrac14(n+1)^6(n-3)^4L^2,\\
+ \operatorname{Res}(q_1,q_2,\ell_3)&=\tfrac14(n+1)^6(n-3)^4(T-4)^2L^6.
+\end{aligned}
+ \tag{DCP6}
+\]
+線形式の一係数$b$で座標を解き、二つの二次式に$b^2$を掛けて分母を払う。
+その二項Sylvester四行列式を$b^4$で割る全多項式除算が厳密に成立することを確認する。
+この普遍的な射影resultant恒等式を使うので、$\ell_3$の選んだ係数が零となる閉値も含む。
+(DCP5)--(DCP6)の積から
+\[
+ \operatorname{Res}(q_1,q_2,\overline P)
+       =-64(n+1)^{18}(n-3)^8(T-4)^4L^8G.
+ \tag{DCP7}
+\]
+従って$h=1$の主Pf零支持は正確に$(T-4)LG=0$である。
+旧$A=n^2-T+1$とは異なる支持である。
+\end{proof}
+
+\begin{proof}[二次根枝の十五行Macaulay証拠]
+$h+h^{-1}+1=n$の座標と、元頂平面の共通分母$60h^8$を用いる。
+さらに元巡回核の$n$の分母を払う$h^2$を掛けた反対称行列の主Pfaffianは、全係数で
+\[
+           \overline P'=216000h^{25}(h+1)\,\ell Q,
+\quad \ell=(h-1)^2(h+1)S+h^2tF-2h^2U
+ \tag{DCP8}
+\]
+と因数分解する。二次式$Q$の全係数は固定証明書にある。
+極を除いた二conicを$Q_1,Q_2$とする。
+実際の線形式の四行Sylvester行列式と、三二次式の十五行Macaulay行列から
+\[
+\begin{aligned}
+ \operatorname{Res}(Q_1,Q_2,\ell)
+     &=4h^{13}(h+1)^6(h-1)^{10}ML,\\
+ \operatorname{Res}(Q_1,Q_2,Q)
+     &=16h^{40}(h+1)^4(h-1)^{12}(T-4)^4M^3L^3H
+\end{aligned}
+ \tag{DCP9}
+\]
+を得る。右辺の$n=h+1+h^{-1}$はこの被覆上の関数として読む。
+$h$の冪を払えば、両式は整数係数の多項式恒等式である。
+
+ここで使う十五行行列を明示する。
+次数四単項式$m$を、$S^2,F^2,U^2$のうち最初に$m$を割るものへ割り当て、
+$m/S^2\cdot Q_1$、$m/F^2\cdot Q_2$、$m/U^2\cdot Q$を実行とする。
+二つ以上の指定平方で割れる三単項式$S^2F^2,S^2U^2,F^2U^2$の三行三列部分を$E$とする。
+次数四の普遍Koszul複体
+\[
+ 0\longrightarrow k^3\longrightarrow k[S,F,U]_2^{\oplus3}
+                  \longrightarrow k[S,F,U]_4\longrightarrow0
+ \tag{DCP10}
+\]
+の三つのsyzygy補列を消去すると、行列式の余剰因子は$\det E$となる。
+従って普遍係数上で$\det\mathcal M=\det E\operatorname{Res}(Q_1,Q_2,Q)$である。
+この多項式恒等式を先に取り、元係数へ特殊化するため、個々の閉値で$\det E$を反転する条件は加えない。
+
+全実行、記録した$h$単項式内容、十五次・三次行列式とその厳密除算を再構成する。
+最初の通常Bareiss法は十三段の未約分積でparameter次数百に達して停止したので、結果に採用しない。
+別の積前約分法では、計算すべき$(pa-bc)/d$について
+$g=\gcd(pa,bc,d)$を二つの交差gcdから積を作らず求める。
+$g$を各積と$d$から先に割り、四つの因子の掛け戻しと最後の厳密除算を全て確認する。
+これにより同じ次数百・係数四万bit・十万項・百二十秒行列式・全六百秒/二GiBの上限で完走した。
+停止ソース・hash・ログは別のWIPとして保持し、上限を引き上げていない。
+
+$n=h+1+h^{-1}$を使うと、実因子の恒等式は
+\[
+ (h^2-ht+1)(h^2+ht+1)=h^2M,\quad
+ h^2-hT+2h+1=hL,
+\]
+\[
+ h^6+h^5T-6h^5-h^4T+3h^4+h^3T^2-8h^3T+20h^3
+       -h^2T+3h^2+hT-6h+1=h^3H.
+ \tag{DCP11}
+\]
+$h,h\pm1$は許容被覆で単元なので、(DCP8)--(DCP11)から
+二次根側の主Pf零支持は正確に$(T-4)MLH=0$である。
+これは二つの共役根で同じ条件である。
+$h=1$側と合わせて(DCP4)を得る。
+全因子の積、平方自由性と双次数も直接確認する。
+\end{proof}
+
+\paragraph{閉曲線の小さい有理表示。}
+今後の閉値計算に使う恒等式は
+\[
+ \operatorname{disc}_T G=4(n-3)^2(n^2-1),\qquad
+ \operatorname{disc}_T H=(n-3)^2(n^2-4n-4)
+ \tag{DCP12}
+\]
+である。$G=0$には$n=(r^2+1)/(2r),\ T=(r-3)^2/2$という表示があり、
+$n\ne3$では$r=(T-4)/(n-3)$で逆に戻る。
+$H(n,t^2)=0$には
+\[
+ n=-\frac{z^4+1}{z^2+1},\qquad
+ t=\frac{z(z^2+3)}{z^2+1}
+ \tag{DCP13}
+\]
+という有理表示がある。全分母を払った代入を全係数で確認した。
+これは閉AS判定そのものの証明ではない。
+
+\begin{theorem}\label{thm:first-I-diagonal-indexed-closed-coverage}
+元源の固定minorを$\delta_{1132},\delta_{471},\beta_{330}\in\mathbb Q[n,t]$とし、
+\[
+ \mathcal U=D\bigl(t(n+1)(n-3)\delta_{1132}\delta_{471}\beta_{330}D(n,t^2)\bigr)
+ \tag{DCP14}
+\]
+と置く。全索引と行列定義は以下の通りであり、巨大行列式の展開は必要ない。
+$\mathcal U$の全幾何学的閉値で、元主Pf単元候補schemeは構成$K_{12}$に正確に一致する。
+必要係数代数全体は有限flat二十四次で、$K_{12}$と主Pf零・rank四以下の台を持つ有限flat十二次閉包に分解する。
+$\mathcal U$は空でなく、旧$A=0$曲線上の有理点$(n,t)=(3/4,5/4)$も含む。
+この定理は候補の全閉網羅性であり、$\mathcal U$の全閉値でのAS十分性は別に残る。
+\end{theorem}
+
+\begin{proof}
+$\delta_{1132}$は三一次式を課す前の元$1365\times1665$四次行列から取り、
+従来の$828+304$元列・$1132$元単項式行の同じ索引を使う。
+原データの単項式符号化、全行列と索引を
+\path{certificates/first_I_diagonal_indexed_closed_coverage_open.json.gz}に固定する。
+旧の全行正所属恒等式から、二標的$PL_1,PL_2$を加えた全$1133$minorは恒等零である。
+従って$\delta_{1132}\ne0$の全閉値で、両標的が元源の列空間に属する。
+元$P$単元候補では$L_1=L_2=0$、反射を使って$L_0=0$も必要となる。
+
+次に多項式split$B=(I-GL)E$で九変数へ移し、元十五二次式の全四十五二次倍と全四百九十五Pfaffianを取る。
+その$495\times1170$行列の、先の種点に使った固定$471$行列式を$\delta_{471}$とする。
+$v_{11}=0$の$330\times1035$境界行列の固定全行minorを$\beta_{330}$とする。
+旧一般長さ二十四の比較から全$472$minorは恒等零である。
+従って両minorが単元の基底上で、四次余核は局所自由二十四次、境界写像は全射である。
+先のflat性補題から、アフィン必要係数代数$A$は有限flat二十四次となる。
+
+(DCP3)により$K_{12}$はこの必要schemeの有限flat十二次閉部分schemeである。
+境界全射性から$v_{11}\ne0$に含まれる。
+(DCP4)を反転しているので、その全点で$P$は単元である。
+一般体の主Pf零十二次商への$A$の像を$B$とすれば、有限であり、$P=0$と六次Pfaffianの平方零が成立する。
+従って$K_{12}$の台と$B$の台は交わらない。
+任意の整域基底に対する閉包補題により、CRTと一般長さ一致から
+$A\cong\mathcal O(K_{12})\times B$を得る。$B$のflat性もこの直和因子表示から従う。
+ゆえに主Pf単元部分は正確に$K_{12}$である。
+非可換対象にdomain、noetherian、PBWを仮定していない。
+
+空でないことも元行列から独立に確認する。
+$p=1009$での有理係数の正しい還元により、二つの種点での実minorは
+\[
+\begin{array}{c|r|r|r|r}
+ (n,t)&\delta_{1132}&\delta_{471}&\beta_{330}&D(n,t^2)\\\hline
+ (1,3)&81&375&238&163\\
+ (3/4,5/4)&287&48&374&928
+\end{array}
+ \tag{DCP15}
+\]
+と全て非零である。全て元の全核・十五二次式・四百九十五Pfaffianから生成し、三一次式の前後を混同しない。
+従ってこれらは標数零でも非零であり、二有理点とも$\mathcal U$に入る。
+第二点は厳密に$n^2-t^2+1=0$を満たす。
+有限点の観察から全閉結論を推測しているのではなく、非零値は開集合の非空性にだけ使う。
+全閉結論は元多項式上界・正確なminor下界・finiteflat性・CRTから得たものである。
+\end{proof}
+
+固定検証器は
+\path{code/verify_first_I_diagonal_embedded_cover_and_h1_P_divisor.py}、
+\path{code/verify_first_I_diagonal_full_constructed_Punit_divisor.py}、
+\path{code/verify_first_I_diagonal_indexed_closed_coverage_open.py}である。
+最初の二つは元頂平面、普遍分離minor、元主Pfと全射影resultantを新しく再生する。
+最後は元三一次式前後の全源を二種点で新しく生成し、三つの実minorと旧全行証拠のhash結合を確認する。
+旧三係数の数百万係数正所属と一般十二次商は、依然として既証依存であり今回新規再実行していない。
+$\mathcal U$外の閉係数、$\mathcal U$内を含む全閉AS十分性、他形式と完全AS四次元分類は未完である。

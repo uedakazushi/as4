@@ -1,0 +1,9 @@
+ring R=(0,ii),(x,r,z),dp;
+minpoly=ii^2+1;
+poly f=x^2;
+print(f);
+poly g=r^38*(-117/100 - 11*ii/25) + r^37*x*(299/25 + 43*ii/25);
+print(g);
+poly k=x^3*r^2;
+print(k);
+quit;

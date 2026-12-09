@@ -1,0 +1,72 @@
+\clearpage
+\section{平面内の二つの二重点の全排除}
+\begin{proposition}\label{prop:scalar-quarter-planar-double22-excluded}
+中山 $\pm iI$、実交換子次元零で、対称射影の基点が平面内に張る二つの二重点である
+AS正則代数は存在しない。
+\end{proposition}
+\begin{proof}
+$U=\langle ac,b^2,ad,bd,cd,d^2\rangle$ とする。
+前の平面模型と同じ十八自由成分を使い、全巡回制約階数四十八と
+相異なる非零八次主Pfaffian四百四十八本を再構成する。$hP=1$ を加える。
+$\rho=-v_{12}+v_8/2,\sigma=v_{14}/2-v_{16}$ と置く。
+全十八係数を保持した有理消去から、次の必要条件を得る：
+\[
+\begin{gathered}
+v_{11}^2=v_1^2=0,\quad v_0v_4=v_0\rho=0,\quad
+v_2v_6=v_2\sigma=0,\\
+v_4v_6=v_4^2\sigma=v_6^2\rho=0.
+\end{gathered}
+\]
+二つの $KS$ 行は
+\[
+K_{ab}:(0,0,0,-v_4,v_1-v_{11},\rho),\quad
+K_{bc}:(0,0,-v_{11},v_6,0,\sigma)
+\]
+である。体上で $v_1=v_{11}=0$ である。
+$v_0\ne0$ または $v_6\ne0$ なら第一行が零となる。
+$v_2\ne0$ または $v_4\ne0$ なら第二行が零となる。
+どちらも二生成元平方商が指数増大するので、全て除外される。
+従って $v_0=v_1=v_2=v_4=v_6=v_{11}=0$ である。
+
+$\rho=0$ または $\sigma=0$ も同じ理由で除外される。
+全対角トーラスで $\rho=\sigma=1$ とすると、$P=-v_3v_5v_9\ne0$ である。
+$\rho,\sigma,v_3,v_5$ の四指標は独立なので、さらに $v_3=v_5=1$ とできる。
+$d$ 方向のせん断 $b\mapsto b+Fd$ で $v_7=0$ とする。
+この正規chartの厳密な必要式は、$t=v_8,x=v_9,y=v_{13},z=v_{14}$ として
+\[
+\begin{gathered}
+xh+1=0,\quad D(z)y=z,\quad D(z)x=2z(z-1),\\
+(z-2)t=2(z-1),\qquad D(z)=z^2-4z+2
+\end{gathered}
+\]
+である。$D(z)=0$ なら $z=0$、従って $D(0)=2=0$ となり矛盾する。
+$z=2$ も最後の式に反する。$x\ne0$ なので $z\ne0,1$ であり、$t\ne0$ でもある。
+ここで初めて割ると
+\[
+x=\frac{2z(z-1)}{D(z)},\qquad y=\frac z{D(z)},\qquad
+ t=\frac{2(z-1)}{z-2}
+\]
+を得る。
+残る三係数を $u=v_{10},v=v_{15},w=v_{17}$ とすると、
+$a\mapsto a+\delta d,c\mapsto c+\eta d$ は
+\[
+u\mapsto u+(1+x)\eta,\quad v\mapsto v-t\delta+z\eta,\quad
+w\mapsto w+(1-x)\delta
+\]
+を与える。
+
+$E(z)=3z^2-6z+2\ne0$ なら $1+x=E(z)/D(z)\ne0$ なので、$u=v=0,w=\beta$ とできる。
+全 $z(z-1)(z-2)D(z)E(z)\ne0$、全 $\beta$ の実際の三次関係行列は、
+$\mathbb Q(i)(z,\beta)$ 上で四十二行を介する厳密因子分解を持つ。
+従って全特殊化で $\dim A_3\ge22$ である。
+$E(z)=0$ なら $x=-1$ であり、$z\ne0,1-x=2\ne0$ なので
+$w=v=0,u=\beta$ とできる。
+一根 $z=1+\sqrt3/3$ に対し $\mathbb Q(i,\sqrt3)(\beta)$ 上で同じ階数四十二の因子分解を得る。
+$E$ は $\mathbb Q(i)$ 上既約なので、$i$ を固定する共役が他根にも同じ障害を与える。
+よってこの例外二根の全 $\beta$ でも $\dim A_3\ge22$ となる。
+全候補が必要な三次元二十に反し、排除が従う。
+$-i$ は普遍係数の共役による。
+\end{proof}
+二つの有理消去chartは厳密Singular~4.4.1再実行で認証し、
+一般二変数族と例外二根上の族はそれぞれ実際の係数体上の行列恒等式で認証する。
+平面内長さ四の残余模型は四単純点と二重点・二単純点である。

@@ -1,0 +1,14 @@
+EXACT_P_EQUALS_2F_OVER_H True
+u
+numer 2*h^3 - 1/2*h*y^2 + 3/2 den h^2 + h*y
+numer 3/2*h^3*t + 1/2*t den h^3 + h^2*y
+numer 1/2 den h^2 + h*y
+g
+numer 1/2*h^5*t - 3/2*h^4*y*t + h^3*y^2*t + 1/2*h^2*t - 2*h*y*t + 1/2*y^2*t den h^2 + h*y
+numer 1/2*h^5*t^2 - h^5 - 3/2*h^4*y*t^2 + 1/2*h^4*y + h^3*y^2*t^2 + h^3*y^2 - 1/2*h^2*y^3 + 1/2*h^2 - h*y*t^2 + h*y + 1/2*y^2 den h^3 + h^2*y
+numer 1/2*h*t - 1/2*y*t den h + y
+j
+numer 1/2*h^3*t + 1/2*t den h
+numer 1/2*h^3*t^2 + 1 den h^2
+numer 0 den 1
+J_MINUS_F_OVER_H2 ['(h**3*t + t)/(2*h)', 'h*t**2/2', '0']

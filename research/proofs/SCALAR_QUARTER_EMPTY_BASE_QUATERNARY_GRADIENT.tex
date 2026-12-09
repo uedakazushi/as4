@@ -1,0 +1,61 @@
+\subsection{唯一の三次逆系が四変数を含む空基点層の排除}
+\label{subsec:scalar-quarter-empty-base-quaternary-gradient}
+\begin{proposition}\label{prop:scalar-quarter-empty-base-quaternary-gradient}
+スカラー中山 $\pm iI$、純交換子零の六次元対称射影 $U$ について、
+$K=U^\perp\subset\operatorname{Sym}^2T$ と置く。三次逆系
+\[
+ K^{(1)}=\{F\in\operatorname{Sym}^3T:\partial_p F\in K
+                             \text{ for every }p\in T^*\}
+\]
+が一次元で、その生成元が四変数を本質的に含むとき、正則な対象は存在しない。
+\end{proposition}
+\begin{proof}
+$T$ は四次元とし、対称テンソルを標数零でテンソル代数に対称化埋込みする。
+本質変数数四より $K=\langle\partial_p F:p\in T^*\rangle$ の次元は四である。
+このとき、$\operatorname{Sym}^2T/K$ のある非零類は、関係 $K$ だけを課した
+テンソル代数においてすでに中心となることを示す。
+
+$\mathcal B\subset \mathbb P(\operatorname{Sym}^3T)$ を、一次収縮が階数四で
+$\dim K^{(1)}=1$ となる三次式の軌跡とする。これは開集合である。
+実際、前者は開条件で、その上で $K$ は階数四の部分束となる。後者は常に $F\in K^{(1)}$ であることと
+線形核の上半連続性による。自由テンソル代数の次数三における交換子写像を
+\[
+ b:T\otimes\operatorname{Sym}^2T\longrightarrow T^{\otimes3},
+ \qquad t\otimes q\longmapsto tq-qt
+\]
+とする。$\ker(b|_{T\otimes K})=K^{(1)}$ である。
+実際、$T\otimes K$ は最後の二文字の交換で不変なテンソルからなり、
+$b$ の核はさらに三文字の巡回で固定されるので完全対称となる。
+次数三テンソルの第一収縮がすべて $K$ に含まれることは、ちょうど $K^{(1)}$ の条件である。
+ゆえに $b(T\otimes K)$ は $\mathcal B$ 上で階数十五の部分束である。
+次の束写像を考える。
+\[
+ \operatorname{Sym}^2T/K\longrightarrow
+ \operatorname{Hom}\bigl(T,b(T\otimes\operatorname{Sym}^2T)/b(T\otimes K)\bigr),
+ \qquad \bar q\longmapsto(t\mapsto[t,q]).
+\]
+非零核を持つ条件は、六次小行列式の全消滅であるから $\mathcal B$ 内で閉である。
+この核に入る $q$ の交換子はすべて $[T,K]$ に属するので、結論に必要な中心性を満たす。
+
+稠密な集合で $F$ は五つの一般位置の一次式 $l_j$ の立方和である。
+この稠密性には三次曲面の分類を要しない。
+$T^5\to\operatorname{Sym}^3 T$, $(l_j)\mapsto\sum l_j^3$ の微分を
+四座標 $x_j$ と $l_5=x_1+x_2+x_3+x_4$ で取る。$x_j^2T$ は平方を持つ十六単項式を張る。
+残る四つの平方自由三次への $l_5^2 x_j$ の係数行列は、
+欠ける添字で行を並べれば $2(\mathbf1\mathbf1^{\mathsf T}-I_4)$ で可逆である。
+従ってこの写像は優勢で、四つずつが独立かつ五つの $l_j^2$ が独立な
+開集合からの像も稠密である。そこで $\sum d_jl_j=0$ と唯一の依存関係を取り、全 $d_j\ne0$ とする。
+五つの平方の張る空間の中で $K$ は
+$\sum p(l_j)l_j^2$ ($p\in T^*$) が張る超平面である。
+従って商には非零元 $q$ があり、全ての $j$ につき $\overline{l_j^2}=d_jq$ である。
+各 $l_j$ はその平方と可換なので、$[l_j,q]\in[T,K]$ である。
+$l_j$ が $T$ を張ることにより、この $q$ は上の束写像の核を与える。
+稠密な集合と $\mathcal B$ の交わりは $\mathcal B$ に稠密であるから、
+閉性により全ての $F\in\mathcal B$ に非零類 $q$ が存在する。
+
+最後に二次双対 Frobenius 代数を $E$ とすると
+$\ker(\operatorname{Sym}^2T\to E_2)=K$ であり、非零の $q$ は $E_2$ に非零で残る。
+$q$ は $E_1$ の全元と可換なので $E_2$ とも可換である。一方、四次の最高次評価の二文字巡回は
+$(\pm i)^2=-1$ 倍である。従って $\Phi(qz)=-\Phi(zq)=-\Phi(qz)$ がすべての
+$z\in E_2$ について成り立ち、$E_2$ の非退化な中次対合に反する。
+\end{proof}

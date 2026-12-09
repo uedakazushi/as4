@@ -1,0 +1,25 @@
+{
+  "status": "PASS_LOSSLESS_INACTIVE_INPUT_COMPRESSION_SHA_ROUNDTRIP",
+  "records": [
+    {
+      "original_path": "work/4730_global_source_rank_stage1_state.bin",
+      "gzip_path": "work/4730_global_source_rank_stage1_state.bin.gz",
+      "original_sha256": "bbd2c62cd9894ff5fb49e45790757d6673a541cd1c38cfbeceb429fe8461da19",
+      "original_bytes": 350000000,
+      "gzip_bytes": 148409440,
+      "roundtrip_verified": true,
+      "scope": "INCOMPLETE_FAILED_OUTPUT_NOT_PROOF",
+      "restore_command": "gzip -dk work/4730_global_source_rank_stage1_state.bin.gz"
+    },
+    {
+      "original_path": "work/4252_global_witness_coefficients.txt",
+      "gzip_path": "work/4252_global_witness_coefficients.txt.gz",
+      "original_sha256": "5a8a6ce4b0c57da5723b50ef665b390aea8cdedde486469f32330b6e59bc1ee4",
+      "original_bytes": 1716244867,
+      "gzip_bytes": 687514520,
+      "roundtrip_verified": true,
+      "scope": "COMPLETED_GLOBAL_PROPOSAL_INPUT_NOT_CURRENTLY_OPEN",
+      "restore_command": "gzip -dk work/4252_global_witness_coefficients.txt.gz"
+    }
+  ]
+}

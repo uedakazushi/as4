@@ -1,0 +1,37 @@
+\subsection{二つの比率曲線の交点の非相反域での全排除}
+\label{subsec:first-i-strategy305-crossing-empty}
+$Aa\ne1$ の非例外対角域の元 AS では
+\[
+       k+j=2,\qquad (k^2-2k+3)(j^2-2j+3)\ne0.
+\]
+従ってこの全域でメビウス対応 $kj=k+j+1$ は排除される。
+
+前節により検討すべき交点は $k=1+z$, $j=1-z$, $z^2=-2$ で、
+二つの選択を係数体 $\mathbb Q(z)$ 上で同時に扱える。
+節\ref{subsec:first-i-diagonal-direct297-endpoint-parent-graph}の
+$a=d$, $b=Z/r$, $A_0=a+b$, $B_0=ab$, $V,X$ を用いる。
+相反しないので、これらと $k$ から $n,\ell,\ell_z$ を同節の単元分母で復元できる。
+第十元二次式の $Y$ 係数は単元であり、
+元 $Q_1,Q_0,Q_2$ のそれぞれと第十式の二次小行列式を取る。
+これらおよび元の共同位相第 $1,5$ 組を復元式へ戻す。
+各式から生成元反転の偶奇二式を取り、さらに冪零元交換
+\[
+ (A_0,B_0,V,X,z)\longmapsto
+ (A_0/B_0,1/B_0,1/V,X/B_0,-z)
+\]
+の前後を用いると元候補上で消える二十式が得られる。
+
+これらのうち十九式から終値 $1$ を得る係数恒等式を
+\path{certificates/first_I_strategy305_crossing_empty.json.gz} に記録した。
+使用操作は、変数倍二十七、$\mathbb Q(z)$ 上の線形結合五十八、
+下記の単元による余り零の除算五十七である。
+\[
+ B_0,\ V,\ X,\ A_0^2-4B_0,\ X^2+A_0X+B_0,\ X+1,\ X+B_0,\
+ V^2-B_0,\ (k^2-1)X+k^2-2k-1 .
+\]
+最初の単元は端点とそれらの差および元位相グラフによる。
+$X^2+A_0X+B_0=(X+a)(X+b)$ であり、$V^2\ne B_0$ は非相反性に等しい。
+最後の式の非零性は第一親のグラフ上での $X+\alpha_k$ の可逆性による。
+固定器 \path{code/verify_first_I_strategy305_crossing_empty.py} は
+\path{code/first_I_direct297_shift_endpoint_rows.py} の元の行・余因子から
+入力を再構成し、全百六十一節点と最後の定数を二次体上で再生する。

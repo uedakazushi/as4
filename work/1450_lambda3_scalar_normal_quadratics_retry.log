@@ -1,0 +1,27 @@
+SCALAR_NORMAL_QUADRICS known_regular 1 DIM 0 SECONDS 1.6047047750034835
+SCALAR_NORMAL_QUADRICS known_regular -1 DIM 0 SECONDS 1.7857001249940367
+Traceback (most recent call last):
+  File "/workspace/as4/work/1449_lambda3_scalar_normal_quadratics.py", line 12, in <module>
+    B=s.Matrix.vstack(*[s.Matrix(N.rows,16,lambda row,word:N[row,4*word+g]-zeta*N[row,16*g+word])for g in range(4)]);ns=DM.from_Matrix(B).convert_to(K).nullspace().to_Matrix();out=[]
+                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/domainmatrix.py", line 548, in convert_to
+    rep_K = rep.convert_to(K)
+            ^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/sdm.py", line 927, in convert_to
+    Ak = unop_dict(A, lambda e: K.convert_from(e, Kold))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/sdm.py", line 1452, in unop_dict
+    Bij = f(Aij)
+          ^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/matrices/sdm.py", line 927, in <lambda>
+    Ak = unop_dict(A, lambda e: K.convert_from(e, Kold))
+                                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 396, in convert_from
+    result = _convert(element, base)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 664, in from_ExpressionDomain
+    return K1.from_sympy(a.ex)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/gaussiandomains.py", line 272, in from_sympy
+    raise CoercionFailed("{} is not Gaussian".format(a))
+sympy.polys.polyerrors.CoercionFailed: 2869392/7351825 - 3148344*I/7351825 - I*(-6/5 - 18*I/5) is not Gaussian

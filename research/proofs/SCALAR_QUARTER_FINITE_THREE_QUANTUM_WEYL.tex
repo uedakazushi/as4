@@ -1,0 +1,97 @@
+\clearpage
+\section{有限三単純点を持つ二つの量子Weyl型正則族}
+\begin{theorem}\label{thm:scalar-quarter-finite-three-quantum-weyl}
+$p,q\ne0$ に対し、$\mathcal W_{p,q}$ を
+\[
+\begin{aligned}
+ba&=pab+(1-p)d^2,&ca&=qac,&cb&=-q^{-1}bc,\\
+da&=i(pq)^{-1}ad,&db&=-ipqbd,&dc&=-icd
+\end{aligned}
+\]
+で定める。全値で中山 $iI$、大域次元四、$H=(1-t)^{-4}$ のAS正則代数である。
+\[
+D_1=\{(p,q):pq(p-1)(q^2-1)(pq-i)\ne0\}
+\]
+では実交換子次元零で、対称射影は
+$U_1=\langle ab-d^2,ac,bc,ad,bd,cd\rangle$ に等しい。
+$D_1$ 上の通常同型条件は
+\[
+\mathcal W_{p,q}\cong\mathcal W_{p',q'}
+\quad\Longleftrightarrow\quad
+(p',q')=(p,q)\ \text{または}\ (p^{-1},-q^{-1}).
+\]
+次数付き自己同型群は一般に $\mathbb G_m^3$、唯一の例外 $(-1,i)$ で
+$\mathbb G_m^3\rtimes C_2$ である。トーラスは
+$\operatorname{diag}(\alpha,\delta^2/\alpha,\gamma,\delta)$、例外の $C_2$ は $a,b$ の交換である。
+
+また $p\ne0$ に対し、$\mathcal W^{(2)}_p$ を
+\[
+\begin{aligned}
+ba&=pab+(1-p)d^2,&ca&=p^{-1}ac+(1-p^{-1})d^2,&cb&=-pbc,\\
+da&=iad,&db&=-ibd,&dc&=-icd
+\end{aligned}
+\]
+で定める。全値で同じAS正則性を持つ。
+$D_2=\{p:p(p^2-1)\ne0\}$ では実交換子次元零で、対称射影は
+$U_2=\langle ab-d^2,ac-d^2,bc,ad,bd,cd\rangle$ に等しい。
+$D_2$ 上の通常同型条件は $p'=p$ または $p'=p^{-1}$、
+全次数付き自己同型群は
+\[
+\{\operatorname{diag}(\alpha,\delta^2/\alpha,\delta^2/\alpha,\delta)\}
+\cong\mathbb G_m^2
+\]
+である。同型類集合は $p+p^{-1}\in k\setminus\{2,-2\}$ によって表示される。
+$D_1,D_2$ の二族は互いに同型でない。
+\end{theorem}
+\begin{proof}[全値の存在]
+順序 $d<a<b<c$ の六書換え規則は全て先頭語を減少させ、四つの長さ三重なりが恒等的に解消する。
+必要な分母は $p,q$ の冪だけである。従って全非零値でPBW、Koszul、$H=(1-t)^{-4}$ である。
+表示順の六関係を $R_0,\dots,R_5$ とし、右辺を左へ移した形で正規化する。
+$\mathcal W^{(2)}$ では以下の式に $q=p^{-1}$ を代入する。
+交代行列 $S$ の非零上三角成分を
+\[
+S_{05}=1,\qquad S_{14}=q^{-1},\qquad S_{23}=pq
+\]
+と置く。$w=RSR^t$ は全二百五十六係数で $\tau w=iw$ を満たし、
+$\det S=p^2$ である。左一次収縮の小行列式は、列 $bcd,acd,abd,abc$ に対し $-ip^3$ となる。
+巡回性は右収縮も非退化にする。
+PBW双対のHilbert級数 $(1+t)^4$ と、この中間・両端の非退化対合から
+二次双対はFrobeniusとなり、AS正則性が従う。トップの巡回式は原稿の規約で中山 $iI$ を与える。
+
+$U_1,U_2$ のそれぞれの対称六基底と $i\Lambda^2V$ を合わせた十二基底へ $w$ を移す。
+対称ブロックの行列式は、それぞれ
+\[
+-2i\frac{(p-1)^2(q-1)^2(q+1)^2(pq-i)^4}{q^4},
+\qquad 8i(p-1)^4(p+1)^2
+\]
+となる。上記の域では対称射影が六次元で、関係空間と $\Lambda^2V$ の交わりは零である。
+二つの $U$ の基点はいずれも $d=0$ 内の三座標点である。
+例えば $U_1$ では $d\ne0$ なら $ad=bd=cd=0$ が $a=b=c=0$ を強制し、$ab=d^2$ に矛盾する。
+$d=0$ では $ab=ac=bc=0$ で、各座標点の局所イデアルは二つの横断線形元を含み、長さ一である。
+$U_2$ も同様である。
+\end{proof}
+\begin{proof}[全同型と自己同型]
+三単純点の張る平面は内在的なので、その定義直線 $kd$ は任意の同型で保存される。
+さらに $K=U\cap dV=d\langle a,b,c\rangle$ より、$\langle a,b,c\rangle$ も保存され、
+$d$ 方向の加算は存在しない。三座標点の安定化群は $a,b,c$ の単項行列である。
+平面ネット $\langle ab,ac,bc\rangle$ の各辺から $d^2$ への係数を記録すると、
+$U_1$ では唯一の非零辺が $ab$、$U_2$ では非零辺が $ab,ac$ である。
+従って前者では許される置換は恒等と $a,b$ 交換、後者では恒等と $b,c$ 交換だけである。
+非零辺の数は二族を分離する。
+
+置換を伴わない場合、$U_1$ の対角条件は $\alpha\beta=\delta^2$、
+$U_2$ では $\alpha\beta=\alpha\gamma=\delta^2$ である。
+表示した六関係の係数比較で、これらの対角作用はパラメータを変えず、全て自己同型となる。
+$a,b$ 交換は $(p,q)\mapsto(p^{-1},-q^{-1})$、$b,c$ 交換は $p\mapsto p^{-1}$ を与える。
+可逆性と両側の関係空間の次元六も含め、厳密行列比較で空間の一致を確認する。
+前者の対合の固定条件は $p^2=1,q^2=-1$ で、$D_1$ 内では $(-1,i)$ のみである。
+後者の固定点 $p=\pm1$ は $D_2$ に含まれない。
+これで全次数付き同型・自己同型が尽くされる。
+通常の非次数付き同型の存在については、既述のBell--Zhang帰着を使う。
+\end{proof}
+この定理は二族の全値存在と族内・族間同型を扱う。
+有限長三の全巡回階数六候補の網羅性は、ここでは主張しない。
+中山 $-iI$ の対応する二族は係数の共役で得られる。
+有限検証は \texttt{verify\_scalar\_quarter\_}\allowbreak\texttt{finite\_three\_quantum\_weyl.py} により、
+完全巡回核、四重なり、全トップ小行列式、射影行列式、関係空間の同型作用を厳密演算で再実行する。
+独立数学監査と新規性調査は未了である。

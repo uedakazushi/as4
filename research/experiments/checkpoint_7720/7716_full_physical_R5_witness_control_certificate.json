@@ -1,0 +1,28 @@
+{
+  "status": "PASS_FULL_PHYSICAL_R15_FIXED_R5_WITNESS_INDEPENDENT_SYMPY_UNIT_TRANSPORT_AND_NEGATIVES",
+  "specialization_kappa": 5,
+  "rows": 2,
+  "sources": 3,
+  "targets": 3,
+  "exact_QQ_univariate_identities": 6,
+  "actual_target_coordinate_plusone_rejections": 3,
+  "actual_input_cells": 7,
+  "selected_input_cells": 6,
+  "source_products": 7,
+  "full_original_R15_raw_sha256": "64eb1fc0cb6247f2bd3d38361eeddaed5d1f0a44ea3c3cb9c07370913c597ea8",
+  "full_original_R15_raw_bytes": 1126,
+  "all_parent_bytes_hashed_strict_gzip_EOF_CRC_verified": true,
+  "fixed_R5_witness_raw_sha256": "5dd5f097193405f7f8bf7f1d8a24fbbd4565b71c9041ae194ca13f3b3ae48ee3",
+  "seconds": 0.000484432,
+  "scope": "Independent small exact source/target identities and native full-reader controls only. Actual physical261 data still require a full run.",
+  "independent_Sympy_weight_conversions": 9,
+  "negative_controls": [
+    "wrong_witness_raw_sha",
+    "parent_trailer_minus1",
+    "parent_trailer_minus8",
+    "witness_trailer_minus1",
+    "witness_trailer_minus8",
+    "actual_nonzero_weight_coefficient_modified_with_correct_new_hash"
+  ],
+  "column_SF_scales_nontrivial": true
+}

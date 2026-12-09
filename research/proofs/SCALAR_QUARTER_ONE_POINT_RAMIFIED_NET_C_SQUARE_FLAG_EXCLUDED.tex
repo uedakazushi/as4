@@ -1,0 +1,38 @@
+\clearpage
+\section{一点ネット $R_0$ の $c$ 平方旗の全排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-ramified-net-c-square-flag-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$ の目標 AS 正則代数で、
+ある支持平面 $a=0$ の制限が $R_0=\langle c^2,bd,bc+d^2\rangle$、
+かつ $U\cap aV=\langle a^2,ac\rangle$ となるものは存在しない。
+\end{theorem}
+\begin{proof}
+旗の倍数を各持ち上げから引くと、全グラフは
+\[
+ \langle a^2,ac,c^2+uab+vad,bd+wab+xad,bc+d^2+yab+zad\rangle
+\]
+となる。可逆変換 $b\mapsto b-xa,c\mapsto c-ya,d\mapsto d-wa$ は旗を保ち、
+旗の倍数を引けばこれを
+\[
+ U(u,v,z)=\langle a^2,ac,c^2+uab+vad,bd,bc+d^2+zad\rangle
+\]
+へ移す。新しい第三係数は旧 $z-2w$ であり、基底変換の行列式は一である。
+従って $u,v,z$ の全域を処理すればよく、非零条件を課さない。
+
+普遍有理係数化した巡回制約 $R$ と元の制約 $M$ を用いる。
+添付の多項式核 $N$ は $3\times55$ 行列で、$MN^{\mathsf T}=0$、
+列番号 $0,1,10$ の小行列式は定数 $-2$ である。
+一方 $R$ の明示した $52\times52$ 小行列式は定数 $1/32768$ である。
+有理係数化の同値性は全複素特殊化で成立するので、これら二つの非零定数により、
+$N$ は全 $u,v,z$ における完全な核基底となる。
+
+$N$ の三つの行の一般線形結合から得る交代行列を $A$ とし、
+$C=\operatorname{diag}(I_5,-\mathrm iI_6)A\operatorname{diag}(I_5,-\mathrm iI_6)$ とする。
+対称 $5\times5$ ブロックの余因子 Pfaffian ベクトル $r$ に対して、
+六成分 $H_\ell=\sum_{j=0}^4r_jC_{j,5+\ell}$ は全て恒等零となる。
+これはトップ係数と $u,v,z$ における多項式恒等式であり、標本点の検査ではない。
+目標の $c=1$ 候補には $H\ne0$ が必要なので矛盾する。
+$-\mathrm i$ は係数共役により同様である。
+\end{proof}
+核、二つの小行列式、正規化の可逆な空間等式と全 $H$ 恒等式は
+\path{code/verify_scalar_quarter_one_point_ramified_net_c_square_flag_excluded.py}
+で厳密に検証する。他の $R_0$ 旗、$R_1$、全体分類と独立監査は別課題である。

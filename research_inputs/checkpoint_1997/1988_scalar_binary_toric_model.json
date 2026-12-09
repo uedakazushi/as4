@@ -1,0 +1,37 @@
+{
+  "case": "scalar_binary_toric_S0",
+  "singular_version": "4.4.1",
+  "script_sha256": "611c72efcc10db97bf182aac08d6124d3e50c0aa09ab50a2270c63fbd4a597bd",
+  "script": "certificates/scalar_quarter_Kronecker_samples_discovery/scalar_binary_toric_S0.sing",
+  "computed_unit": false,
+  "GB": "\nv9,\nv1,\nv8,\nv7+2*v8,\nv4,\nv3+2*v4,\n2*v0*v2*v11^2*h-v10,\nv6*v10-v2*v11,\nv5*v10^2-v0*v11^2,\nv2*v5*v10-v0*v6*v11,\nv2^2*v5-v0*v6^2,\n2*v0*v6*v11*h-1\n",
+  "primitive_quartic_count": 481,
+  "unit": false,
+  "substitutions": {},
+  "necessary_targets": [],
+  "quadric_projection": [
+    "a**2",
+    "b**2",
+    "a*c",
+    "b*d",
+    "a*d - b*c",
+    "c*d"
+  ],
+  "full_kernel_dimension": 12,
+  "free_rows": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    12,
+    13,
+    14,
+    20,
+    21,
+    23,
+    31
+  ],
+  "SS": "(2*v0*v11*v6 + v0*v7**2 + 2*v0*v7*v8 - 2*v1*v10*v6 - 2*v1*v11*v2 - 2*v1*v3*v8 - 2*v1*v4*v7 + 2*v10*v2*v5 - 2*v2*v7*v9 - v3**2*v5 + 2*v3*v4*v5 + 2*v3*v6*v9)/2",
+  "scope": "FullfixedS0projection(standardbinomialtoriccoordinates);ASclassificationnotyetclaimed."
+}

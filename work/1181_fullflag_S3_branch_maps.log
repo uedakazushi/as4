@@ -1,0 +1,6 @@
+(0, 1, 2) v7 1 v10 1/2 r 2/(z**2 - 2) x -2*(z + 1)/(z*(z + 2)) normalization_off 1
+(0, 2, 1) v7 1 v10 1/2 r -z**2/(z**2 - 2) x -z*(z + 2)/(2*(z + 1)) normalization_off -2*(z + 1)/(z*(z + 2))
+(1, 0, 2) v7 -1 v10 3/2 r -2/z**2 x -2*(z + 1)/(z**2 - 2) normalization_off -(z**2 - 2)/(z*(z + 2))
+(1, 2, 0) v7 -1 v10 3/2 r -z**2/2 x z*(z + 2)/(z**2 - 2) normalization_off -(z**2 - 2)/(z*(z + 2))
+(2, 0, 1) v7 -1 v10 -1/2 r -(z**2 - 2)/z**2 x -(z**2 - 2)/(2*(z + 1)) normalization_off 2*(z + 1)/(z*(z + 2))
+(2, 1, 0) v7 -1 v10 -1/2 r (z**2 - 2)/2 x (z**2 - 2)/(z*(z + 2)) normalization_off -1

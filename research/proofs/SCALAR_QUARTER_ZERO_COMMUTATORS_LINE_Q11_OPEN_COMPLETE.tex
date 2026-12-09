@@ -1,0 +1,129 @@
+\clearpage
+\section{直線射影 $Q_{1,1}$ の一開部分の完全分類}
+\label{sec:scalar-quarter-zero-commutators-line-q11-open-complete}
+\begin{theorem}\label{thm:scalar-quarter-zero-commutators-line-q11-open-complete}
+スカラー中山 $iI$、実交換子零、対称射影
+$Q_{1,1}=\langle ab,b^2,ac,ad,bd,bc-a^2\rangle$ を考える。
+完全十七次元巡回核の座標を前節の検証器で固定する。
+$cd$ への関係の射影を与える混合行は
+\[
+ (v_9,-v_2/2-v_6,0,0,0,0)
+ \tag{QL2}
+\]
+である。その $v_9\ne0$ の部分は全射影安定化群の下で不変であり、
+全対象は以下の $B_0,B_1$ のちょうど一方と同型である。
+\[
+\begin{aligned}
+ ba&=-i ab,&ca&=i ac+\lambda ad,&da&=i ad,\\
+ cb&=-bc+2a^2-i\lambda bd,&db&=-bd,&dc&=cd-i b^2,
+\end{aligned}
+\qquad \lambda\in\{0,1\}.
+\tag{QL3}
+\]
+両者は Koszul AS 正則で、互いに同型でない。
+全次数付き自己同型は
+\[
+ a\mapsto A a,\quad b\mapsto B b,\quad
+ c\mapsto \frac{A^2}{B}c+E d,\quad
+ d\mapsto\frac{B^3}{A^2}d,
+ \tag{QL4}
+\]
+ただし $A,B\ne0$、$E$ は任意で、$\lambda=1$ ではさらに $B^4=A^4$ を満たす。
+従って
+\[
+ \operatorname{Aut}_{\rm gr}(B_0)\simeq\mathbb G_m^2\ltimes\mathbb G_a,
+ \qquad
+ \operatorname{Aut}_{\rm gr}(B_1)\simeq\mathbb G_m\times\mu_4\times\mathbb G_a.
+\]
+最初の半直積のトーラスの指標は $(B/A)^4$ である。
+負の中山符号は係数共役で得る。
+本定理は $v_9=0$ の境界を分類していない。
+\end{theorem}
+\begin{proof}
+一意な基点直線と、その二変数汎関数の根基を保つことから、
+$Q_{1,1}$ の全安定化群は次の行列に尽くされる。
+列は生成元の像である。
+\[
+ P=\begin{pmatrix}
+ A&0&-\beta A/B&0\\
+ \beta&B&V&W\\
+ 0&0&A^2/B&0\\
+ 0&0&E&F
+ \end{pmatrix},\qquad ABF\ne0.
+ \tag{QL5}
+\]
+実際、前節の超平面の汎関数を $\ell(a^2)=\ell(bc)=1$、他を零と取る。
+その二変数対称形式の根基は $b$ 軸なので、$b$ の像は $Bb$、$a$ の像は $Aa+\beta b$ である。
+$\ell(P(bc-a^2))=0$ から $c$ の $c$ 成分が $A^2/B$、
+$\ell(P(ac))=0$ からその $a$ 成分が $-\beta A/B$ と決まる。
+同様に $ad,bd$ の条件は $d$ の $a,c$ 成分を零にする。
+残る四成分は自由なので(QL5)を得る。
+(QL2)の $ab$ 成分はこの変換で $A^3Fv_9$ になるため、非零条件は不変である。
+
+トップ全体の倍率で $v_9=1$ とする。
+全原始八次 Pfaffian と $h\operatorname{Pf}(C_{SS})-1$ からの厳密有理所属計算により、
+全候補の座標は五パラメータ $q_0,q_6,q_7,q_8,q_{14}$ を使って
+\[
+\begin{gathered}
+ v_0=q_0,\quad v_1=v_{12}=v_{16}=0,\quad
+ v_2=-3q_6/2,\quad v_3=q_6^2/8-2q_7q_{14}-2q_8,\\
+ v_4=-2q_7,\quad v_5=-q_6q_7,\quad
+ (v_6,v_7,v_8,v_9)=(q_6,q_7,q_8,1),\\
+ v_{10}=-q_6^2/4-2q_8,\quad
+ v_{11}=q_{14}q_6q_7/2+5q_6^3/32+q_6q_8,\\
+ (v_{13},v_{14},v_{15})=(-2,q_{14},2)
+\end{gathered}
+\tag{QL6}
+\]
+に尽くされる。必要な十一所属式は全原始核から再生成して確認した。
+逆に、この表示では全十五の bordered Pfaffian が恒等的に零であり、
+\[
+ \operatorname{Pf}(C_{SS})=4Q,\qquad
+ Q=q_0-q_{14}q_7^2+\frac38q_6^2q_7
+ \tag{QL7}
+\]
+となる。従って唯一の存在条件は $Q\ne0$ である。
+特に第十一座標の三次条件も必要であり、
+それを省いて六つの自由パラメータを持つとはしていない。
+
+まず $a\mapsto a+(q_6/4)b$、$c\mapsto c-(q_6/4)a$ を同時に行い、
+次に $d\mapsto d+q_7b$ を行う。
+この後の $v_8$ は $q_8+q_6^2/4+q_{14}q_7/2$ なので、
+最後に $c$ にその負の倍数の $b$ を加える。
+これらは全て行列式一で $Q_{1,1}$ を保ち、
+全十七座標の計算で
+\[
+ v_0=Q,\quad v_9=1,\quad v_{13}=-2,\quad
+ v_{14}=q_{14},\quad v_{15}=2
+ \tag{QL8}
+\]
+かつ他は零となる。
+対角変換 $\operatorname{diag}(A,B,A^2/B,F)$ の後に $v_9$ を一へ戻すと、
+$Q,q_{14}$ に対する指標はそれぞれ $B^3/(A^2F),BF/A^2$ となる。
+これらは独立なので、$Q\ne0$ を一へ移し、$q_{14}$ を零か一へ移せる。
+非零の場合に必要な四乗根は代数閉体上で存在する。
+これで(QL3)の候補網羅性を得る。
+
+任意の $\lambda$ に対して、(QL3)は $a<b<c<d$ の次数付き辞書式順序で
+六つの相異なる逆順語を先頭に持つ。
+全四重なりの剰余は $\mathbb Q(i)[\lambda]$ 上で恒等的に零であり、
+先頭係数の行列式は定数単位である。
+従って全 $\lambda$ で二次 PBW、Koszul、Hilbert 級数 $(1-t)^{-4}$ である。
+トップの $SS$ 行列式は十六、一対三平坦化には定数小行列式 $-1$ がある。
+全二百五十六巡回式も恒等的に成り立つので、前節と同じ双対 Frobenius の議論で
+全値の AS 正則性を得る。
+
+最後に全同型を求める。
+任意の同型は(QL5)から来て、トップを非零倍率まで保つ。
+変換後の $v_9$ は $A^3F$ である。
+変換後の $v_6$ は $-4A^2F\beta$ なので、標準形同士なら $\beta=0$ である。
+この後の $v_7$ は $-A^3W$、さらに $W=0$ とした後の $v_8$ は $ABFV$ なので、
+$W=V=0$ が必要である。
+$v_0/v_9=1$ は $F=B^3/A^2$ と同値で、残る全座標の一致は
+\[
+ \lambda'=\lambda(B/A)^4
+\]
+と同値になる。$E$ は自由であり、逆向きの全座標一致も検証済みである。
+これが全同型の必要十分条件なので零と非零は交わらない。
+自己同型の場合は(QL4)となり、群積から表示した二つの群構造を得る。
+\end{proof}

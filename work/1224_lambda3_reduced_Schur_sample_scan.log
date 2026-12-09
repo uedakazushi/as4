@@ -1,0 +1,63 @@
+sample1 PASS LOW {'v0': '1', 'v1': '1', 'v6': '1'} SECONDS 0.04 UNIT
+1
+DIM
+-1
+SIZE
+1
+REDUCED_LAMBDA3_DONE
+
+STDERR
+
+sample2 PASS LOW {'v0': '1', 'v1': '1', 'v6': '2'} SECONDS 0.06 UNIT
+0
+DIM
+0
+SIZE
+11
+REDUCED_LAMBDA3_DONE
+
+STDERR
+
+sample0 PASS LOW {'v0': '1', 'v1': '2', 'v6': '3'} SECONDS 0.08 UNIT
+0
+DIM
+0
+SIZE
+25
+REDUCED_LAMBDA3_DONE
+
+STDERR
+
+sample3 PASS LOW {'v0': '1', 'v1': '2', 'v6': '1'} SECONDS 0.08 UNIT
+1
+DIM
+-1
+SIZE
+1
+REDUCED_LAMBDA3_DONE
+
+STDERR
+
+sample4 PASS LOW {'v0': '1', 'v1': '-1', 'v6': '1'} SECONDS 0.07 UNIT
+1
+DIM
+-1
+SIZE
+1
+REDUCED_LAMBDA3_DONE
+
+STDERR
+
+sample5 PASS LOW {'v0': '1', 'v1': '2', 'v6': '-1'} SECONDS 0.04 UNIT
+0
+DIM
+0
+SIZE
+11
+REDUCED_LAMBDA3_DONE
+
+STDERR
+
+generic_1009_std TIMEOUT 40.07
+generic_1009_slimgb TIMEOUT 40.08
+generic_0_slimgb TIMEOUT 40.05

@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "scope": "The additional L_resonant_line cubic (f_t+X³,0), t²+t+1=0, is empty.",
+  "constraint_matrix": "Matrix([[-I*q1*(t + 1) + q2, -I*q0*t, 0, -q1*(t - 1), I*q0*(t + 1), -2*I*q0*(t + 2)], [0, 0, -q0, -I*q1*(t + 1) + q2, 0, -q0*t], [0, -q1, 0, 0, q2, 0], [0, 0, -q1, 0, 0, q2], [q3, -I*q2*t, 0, 0, -q1, -q1*(t - 1)], [0, 0, -q2, q3, 0, -I*q1*(t + 1)], [0, -q3, 0, 0, q3, 0], [0, 0, -q3, 0, 0, q3]])",
+  "coefficient_map_rank": 16,
+  "constraint_rank": 8,
+  "all_Q_patches": [
+    {
+      "patch": "q3_nonzero",
+      "lex_basis": [
+        "q0**2 - 2*q0*q2**2 + q2**4",
+        "q0*q1 - q0*q2 - q1*q2**2 + q2**3",
+        "q1**2 - 2*q1*q2 + q2**2",
+        "t**2 + t + 1"
+      ],
+      "used_consequences": [
+        "(q1 - q2)**2",
+        "(q0 - q2**2)**2"
+      ]
+    },
+    {
+      "patch": "quantum",
+      "lex_basis": [
+        "q2**6 - 2*I*q2**5*t - 2*I*q2**5 + q2**4*t*(-1 + 2*I) + 2*I*q2**4 + 4*q2**3*t - q2**2*t + 2*I*q2**2 - 2*I*q2 - t - 1",
+        "t**2 + t + 1"
+      ],
+      "used_consequences": [
+        "(q2 + I*t**2)**2*(q2**2 - I*t**2)**2"
+      ]
+    },
+    {
+      "patch": "ZS",
+      "lex_basis": [
+        "1"
+      ],
+      "used_consequences": [
+        "1"
+      ]
+    },
+    {
+      "patch": "Jordan",
+      "lex_basis": [
+        "1"
+      ],
+      "used_consequences": [
+        "1"
+      ]
+    }
+  ],
+  "all_nonzero_residual_kernels": [
+    {
+      "minimal_polynomial": "_x**4 - _x**2 + 1",
+      "i_power": 3,
+      "t_power": 4,
+      "q_power": 5,
+      "q_sign": 1,
+      "q3": 0,
+      "free_columns": [
+        16
+      ],
+      "B_and_Z_basis": [
+        [
+          "0",
+          "0",
+          "x**3 - x",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "case": "AB"
+    },
+    {
+      "minimal_polynomial": "_x**8 - _x**4 + 1",
+      "i_power": 6,
+      "t_power": 8,
+      "q_power": 11,
+      "q_sign": 1,
+      "q3": 0,
+      "free_columns": [
+        20
+      ],
+      "B_and_Z_basis": [
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "x**7 - x**3",
+          "-x**6 + x**2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "x**7 - x**3",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "case": "CD"
+    }
+  ],
+  "obstruction": "Every surviving B has B2=0; the actual YS column of M is -a³ X².",
+  "rank_two_total": "Four copies of Gm (F), eight copies of A1 (G), and 52 points (H4,J16,K8,M8,Q8,V8), as sets of isomorphism classes.",
+  "remaining": "Rank (3,3), other Nakayama spectra, independent audit and global coverage."
+}

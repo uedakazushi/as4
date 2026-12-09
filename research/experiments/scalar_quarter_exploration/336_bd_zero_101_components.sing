@@ -1,0 +1,1 @@
+< "work/336_N3_sf_bd_zero_101_data.sing";list LL=minAssGTZ(I);print("COMPONENTS "+string(size(LL)));int j;for(j=1;j<=size(LL);j++){ideal GG=std(LL[j]);if(reduce(H,GG)!=0){print("GOOD "+string(j));GG;print("HMOD");reduce(H,GG);}}quit;

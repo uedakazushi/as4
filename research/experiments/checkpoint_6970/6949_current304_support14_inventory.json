@@ -1,0 +1,67 @@
+{
+  "status": "FINITE_HIGHER_OBSERVED_RANK_SAMPLE_KERNEL_CANDIDATES_ONLY",
+  "source": "work/6919_actual_unknown_divisor_pivot_factorized.bin.gz",
+  "rows": 304,
+  "source_columns": 645,
+  "prime": 1000000007,
+  "kappa": 5,
+  "tau": 7,
+  "finite_nullity": 150,
+  "support_histogram": {
+    "14": 1,
+    "38": 1,
+    "155": 148
+  },
+  "candidates": [
+    {
+      "rows": [
+        4114,
+        73729,
+        131074,
+        16842754,
+        16846849,
+        268439569,
+        268509184,
+        268566529,
+        285278209,
+        285282304,
+        302055424,
+        536875024,
+        537001984,
+        553713664
+      ],
+      "anchor_source_keys": [
+        55,
+        211,
+        223,
+        232,
+        236,
+        243,
+        256,
+        257,
+        258,
+        260,
+        261,
+        1233,
+        1267
+      ],
+      "finite_coefficients": [
+        333333261,
+        666666802,
+        133333338,
+        4,
+        333333401,
+        333333373,
+        666666606,
+        933333338,
+        1000000005,
+        333333303,
+        666666655,
+        333333317,
+        533333338,
+        1
+      ]
+    }
+  ],
+  "scope": "Observed finite rank173 is NOT a char0 upper bound; all polynomial identities still need exact verification."
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS_INDEPENDENT_PURE_FRACTION_AND_INTEGER_ALL_FULL_BIVARIATE_COMPOSITE_CARRIER_IDENTITIES",
+  "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+  "unit_candidate_file": "work/8428_actual_composite_linear_carrier_unit_candidates.json",
+  "checks": [
+    {
+      "candidate": 0,
+      "full_independent_ZZ_identity": true,
+      "common_denominator_bits": 163,
+      "actual_q_e_N_match": true,
+      "tampered_constant_rejected": true
+    },
+    {
+      "candidate": 1,
+      "full_independent_ZZ_identity": true,
+      "common_denominator_bits": 255,
+      "actual_q_e_N_match": true,
+      "tampered_constant_rejected": true
+    },
+    {
+      "candidate": 2,
+      "full_independent_ZZ_identity": true,
+      "common_denominator_bits": 255,
+      "actual_q_e_N_match": true,
+      "tampered_constant_rejected": true
+    },
+    {
+      "candidate": 3,
+      "full_independent_ZZ_identity": true,
+      "common_denominator_bits": 254,
+      "actual_q_e_N_match": true,
+      "tampered_constant_rejected": true
+    }
+  ],
+  "all_actual_records_matched": true,
+  "unknown_polynomial_inverse_used": false
+}

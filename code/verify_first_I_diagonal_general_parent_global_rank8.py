@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""All-n global free-rank-four original parent kernel with no extra parent poles."""
+import argparse,hashlib,json,resource,signal,time
+from first_I_reflected_regular_points import ROOT,archive
+from fixed_certificate_archive import write_new_archive
+from verify_first_I_diagonal_remaining_finite_pairing_obstruction import clean
+from verify_first_I_diagonal_projective_parent_AD_unit import compute as compute228,CERT as BASE228,SOURCE as SOURCE171
+from first_I_diagonal_generic_parent_regular_tensor_source import run as actual_source
+from first_I_diagonal_general_parent_global_rank8 import INPUT,unit_six_reduction,two_rows_and_positive_unit,global_six_source_projector,global_four_source,positive_global_kernel_row_factorization
+SOURCE150='certificates/first_I_diagonal_general_parent_indexed_rank_open_unique_rank4_ghost_and_Punit_AS_exclusion.json.gz'
+SOURCE146='certificates/first_I_diagonal_minus_i_global_regular_marker_GL4_and_all_closed_six_phase_source_atlas.json.gz'
+CERT='certificates/first_I_diagonal_general_nonexceptional_parent_A_D_unit_all_n_global_rank8_free_four_source_no_unknown_parent_poles_five_positive_minor_weights.json.gz'
+HELPERS=['first_I_diagonal_general_parent_global_rank8','first_I_diagonal_generic_parent_regular_tensor_source','verify_first_I_diagonal_projective_parent_AD_unit']
+
+def compute():
+ st=time.monotonic();resource.setrlimit(resource.RLIMIT_AS,(2*1024**3,2*1024**3));old=compute228();assert old==archive(BASE228),'fresh228 WHOLE differs from frozen gold'
+ for path in[SOURCE150,SOURCE146,SOURCE171]:
+  for p,h in archive(path)['pinned_inputs'].items():assert hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h,p
+ reframe=archive(SOURCE171)['fresh_final_actual_C_to_original_global_phase_unit_change'];assert reframe['all_final_source_poles_and_phase_determinant_are_structural_units_including_n0_n1'];units={'u','u - 1','u + 1','u^2 + 1'};assert{f for f,e in reframe['actual_final_source_denominator_factors']+reframe['actual_determinant_norm_numerator_factors']+reframe['actual_determinant_norm_denominator_factors']}<=units
+ source=json.loads(json.dumps(clean(actual_source())));assert source==archive(SOURCE150)['fresh_actual_regular_tensor_source'],'fresh actual full parent M/frame/C-source reconstruction differs'
+ fixed=archive(INPUT);six=unit_six_reduction(source,fixed);print('PASS229_ALL_N_ORIGINAL_SIX_UNIT_PIVOTS',flush=True);rank=two_rows_and_positive_unit(six,fixed);glob=global_six_source_projector(six,rank);four=global_four_source(six,rank,glob);positive=positive_global_kernel_row_factorization(six,rank,glob,four);assert positive['entire_original_kernel_EQUALS_free_four_image_over_working_ring_not_only_closed_points'];assert four['all_closed_original_parent_kernel_is_global_free_rank_four']
+ assert time.monotonic()-st<600;signal.alarm(0);pins=[BASE228,SOURCE150,SOURCE146,SOURCE171,INPUT]+['code/'+h+'.py'for h in HELPERS]
+ out={'status':'GENERAL_NONEXCEPTIONAL_PARENT_A_D_UNIT_ALL_N_GLOBAL_RANK8_FREE_FOUR_SOURCE_NO_UNKNOWN_PARENT_POLES_COMPLETE','linear_source_scope':'EVERY characteristiczero n, regularu u(u²-1)(u²+1)!=0, D1/Aunit parent e=(A,0,C,1), kappa=i*k,k²!=1, ALLclosedA,C,k. No n/n-1/n+1/n-3 inverse or extra parent minor. Full kernel globally FREE RANK FOUR over the explicit working ring, not ASsufficiency or ASexclusion.',
+ 'AS_application_scope':'For original main-P-unit AS,n!=-1,0,3,regularu,nonexceptional intrinsic ratio,228putsALLprojectiveparentsinD1/Aunit. Thus this ONE global four-source covers ALLremainingoriginalASinthisscope,bothnil/u/negativeNak. Other n ASnormalizations are not reclassified by this linear all-n theorem.',
+ 'fresh228_whole_projective_boundary_and_A_D_unit_sha256':hashlib.sha256(json.dumps(old,sort_keys=True,separators=(',',':')).encode()).hexdigest(),'fresh_original_actual_regular_frame_C_source_and_full_parent_M':source,'fresh_six_known_unit_pivots_and_full_row_column_identity':six,'fresh_two_remaining_rows_and_five_positive_minor_unit_identity':rank,'fresh_global_two_row_right_inverse_and_six_source_projector':glob,'fresh_global_full_original_free_four_source_and_left_inverse':four,'fresh_positive_global_kernel_projector_original_row_factorization':positive,
+ 'original_parent_rank_exactly_eight_every_closed_n_A_C_k_in_scope':True,'entire_linear_kernel_globally_free_rank_four_over_known_unit_ring':True,'no_n_parameter_exclusion_in_linear_rank_or_kernel_theorem':True,'no_unknown_parent_minor_denominators_in_global_source':True,
+ 'logical_bridge':'ActualfullM reconstructedfromoriginalregularF/Csource equals150section;171finalactualframeglobalphaseunitcovervalidALLn. Sixunitpivots usingONLYu,u±1,u²+1,A,k±1, no ninverse. Two-entryBezout row/columnchanges allnative;W*M*T=R all144entries. Twoextra rows are knownunitmultiples ofrows6/9. Knownunitdenominatorclearing/contentremoval givesactual2x6 N. Fiveprimitive2minors m79,m7,11,m89,m8,11,m9,11 satisfy -2*m79+2u(n+1)*m7,11-2*m89+(n+1)*m8,11+(n-1)*m9,11=8A(u²+1)(u²-1)²(k²-1)=U knownunit. HenceallclosedrankM>=8. Weightedembeddedadjugates wi/(U*removedunit*numeric) giveGLOBALrightinverse J ofN, fullNJ=I. E=I-JN,NE=0,trace4, idempotence algebraically fromNJ=I. LiftEtooriginalB6, MB6=0,L6B6=E. Jrows2/4haveGLOBALknownunitdeterminant verifiednative;coordinatecomplement0,1,3,5 givesglobalfourB4=B6[:,complement], exactL4. Full48MB4zero and16L4B4identity,ONLYgloballyknownunitdenominators. ThereforeM rank8 and fullkernelfree4ALLn. Positivefull144G*R=I-reducedKernelProjector andfull36E[:,free]*Lker=E compose withWMT=R toI-B4L4=(T*G*W)*M. ThuskerM=imB4overworkingring/ANYcommutativebasechange preservingunits, notonlypointwise. Noindividualminorlocalized inacceptedfinalsource; fivechart discovery superseded bysingleGLOBALfreefourbasis.',
+ 'verification_scope':'Fresh228WHOLE including227/226/original193/194 fixedmatches. FreshactualfullM/F/C/tensorprojections matchSOURCE150section. Prior171finalreframeALLncoverage and146regularCsource are retainedtheorems/pins, notwholeverifier reruns. AllnewunitGauss/fullWMT/rowratios/fiveQQminorweights/globalrightinverse/projector/globalB4/leftinverse native. E²=E viaexactmatrixidentityfromverifiedNJ=I,notclaimed216expandedproducts. Fiveindividualkernelcharts separatelypasseddiscoverybutnotneededbythisstrongerglobalproof; noSingular/WIP proofinput.',
+ 'resource_controls':'Eachmeaningfulstage120s/whole600s/2GiB/native1mproducts/eachactualparameter100/40000bits/100kterms/2mconstantcells. Originaln,u,A,C,k retained literally. No kapparelabel/chunking, no unknown global unit, no n-normalization. Fixedfiveweightsdiscoveredonoldn-open; literalidentitiesandnewdenominatorauditproveALLn extension.',
+ 'remaining':'Globalfullparentlinearcoverage/free4/noextra-parent-poles COMPLETE. Actual15Q/mainP/rank6Pfaffianconditions in this one global four-source still require ASrecognition/exclusion. Full source theorem doesnot establishASsufficiency. Otherforms/normalizationboundaries/fullglobalAS4remainOPEN.',
+ 'pinned_inputs':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest()for p in pins}}
+ print('PASS_ALL_N_GLOBAL_NONEXCEPTIONAL_PARENT_RANK8_FREE_FOUR_SOURCE_NO_EXTRA_POLES',time.monotonic()-st,flush=True);return json.loads(json.dumps(clean(out)))
+
+if __name__=='__main__':
+ ap=argparse.ArgumentParser();ap.add_argument('--generate',action='store_true');args=ap.parse_args();out=compute()
+ if args.generate:write_new_archive(ROOT/CERT,out)
+ else:assert out==archive(CERT),'global rank8/free-four original source fixed certificate mismatch'

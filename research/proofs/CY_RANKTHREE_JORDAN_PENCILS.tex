@@ -1,0 +1,101 @@
+\clearpage
+\section{非半単純な三つの円錐型の全Koszul性}\label{sec:cy-rankthree-jordan-pencils}
+定数階数鉛筆のうち、相対作用素$T$が非半単純である三型を扱う。
+次の代表を用いる。
+\[
+ B_3=\begin{pmatrix}1&1&0\\0&1&0\\0&0&1\end{pmatrix},\qquad
+ B_{21}=\begin{pmatrix}1&0&1\\0&1&0\\0&0&1\end{pmatrix},\qquad
+ B_{21,\kappa}=\begin{pmatrix}1&\kappa-1&0\\0&\kappa&0\\0&0&\kappa\end{pmatrix}.
+\]
+最後の型では$\kappa\ne0,1$とし、全て$L=L_0B^{-1}$から$D$を作る。
+
+\begin{theorem}\label{thm:cy-rankthree-jordan-pencils}
+定数階数の全非半単純円錐型で、$D$は二次Gr\"obner基底を持ち、Koszulである。
+従って、この三型の元の候補$A$は、七Hankel係数の行列式$\det H_4(b)$が非零である場合、
+かつその場合に限り、本研究のAS正則対象となる。
+\end{theorem}
+\begin{proof}
+列Veronese曲線の対称行列を
+\[
+ J=\begin{pmatrix}0&0&1\\0&-2&0\\1&0&0\end{pmatrix}
+\]
+とすると、相対作用素は$T=J^{-1}B^{-\mathsf T}JB^{-1}$である。
+最初の二代表では、それぞれ
+\[
+ T_3=\begin{pmatrix}1&-1&0\\0&1&1/2\\0&0&1\end{pmatrix},\qquad
+ T_{21}=\begin{pmatrix}1&0&-2\\0&1&0\\0&0&1\end{pmatrix}
+\]
+となる。従って長さ三のJordan鎖と、同じ固有値を持つ長さ二・一の鎖を与える。
+最後の代表では特性多項式は
+\[
+ (X-\kappa^{-1})^2(X-\kappa^{-2})
+\]
+であり、$(T-\kappa^{-1}I)(T-\kappa^{-2}I)$の$(1,3)$成分は
+$-(\kappa-1)^2/(2\kappa^4)\ne0$となる。
+従って重複固有値には長さ二のJordan鎖があり、単純固有値との比は$\kappa^{-1}$である。
+$\kappa$が全ての$k^*\setminus\{1\}$を動くので、三型の全パラメータを覆う。
+
+最初の二型では
+\[
+ (x,y,z,w)=(a,b+c,b-c,d)
+\]
+とし、最後の型では$(x,y,z,w)=(a,d,c,b)$とする。
+いずれも次数辞書式順序$x>y>z>w$を用いる。
+下に八つずつ列挙する書換えは、元の八つの関係の行基本変形そのものである。
+全ての項は順序を狭義に下げ、各型の十二個の重なりは全て解消する。
+最初の二型の係数は有理数、最後の型の全係数は$k[\kappa,\kappa^{-1}]$に属するので、
+未処理の特殊値は残らない。
+
+最初の二型の正規語は
+\[
+ w^i z^\epsilon y^\delta x^j\qquad
+ (i,j\ge0,\ \epsilon,\delta\in\{0,1\})
+\]
+である。最後の型の正規語は$w^i z^\epsilon$の後に、空語、$x$の正の冪、
+または$y$の正の冪を付けたものである。
+いずれもHilbert級数$(1+t)^2/(1-t)^2$を与え、二次Gr\"obner基底からKoszul性が従う。
+元の$A$の必要十分判定は、定理\ref{thm:cy-rankthree-constant-frobenius}を適用すれば得られる。
+\end{proof}
+
+以下は検証器107が全関係空間から復元し、全重なりを解消した規則である。
+
+\paragraph{型1.}
+\begin{align*}
+xy&\longmapsto yx + zy + \frac{wy}{2} + \frac{wz}{2} - 2 wx - 2 zx\\
+xz&\longmapsto zy + \frac{wy}{2} + \frac{wz}{2} - zx - 2 wx\\
+xw&\longmapsto wx - zy - \frac{wy}{2} - \frac{wz}{2}\\
+yy&\longmapsto - 2 zy + 4 wx - \frac{wy}{2} - \frac{wz}{2}\\
+yz&\longmapsto - wy - wz - zy\\
+yw&\longmapsto wy + 2 wz\\
+zz&\longmapsto \frac{wy}{2} + \frac{wz}{2}\\
+zw&\longmapsto - wz
+\end{align*}
+
+\paragraph{型2.}
+\begin{align*}
+xy&\longmapsto yx - wy - wz - 2 zx\\
+xz&\longmapsto - wy - wz - zx\\
+xw&\longmapsto wx - ww - zy\\
+yy&\longmapsto - ww - 2 zy + 4 wx\\
+yz&\longmapsto - zy - 2 ww\\
+yw&\longmapsto wy + 2 wz\\
+zz&\longmapsto ww\\
+zw&\longmapsto - wz
+\end{align*}
+
+\paragraph{型3.}
+\begin{align*}
+xy&\longmapsto - wz + 2 ww\\
+xz&\longmapsto zx\\
+xw&\longmapsto - wx - 2 ww \left(-1 + \kappa\right) + 2 \kappa zx\\
+yx&\longmapsto wz\\
+yz&\longmapsto - zy + 2 wy\\
+yw&\longmapsto wy\\
+zz&\longmapsto \frac{ww}{\kappa} + \frac{wy \left(-1 + \kappa\right)}{\kappa}\\
+zw&\longmapsto - wz + 2 ww
+\end{align*}
+
+\paragraph{検証範囲.}
+検証器107は三代表のJordan型、全八関係の表示、全36個の二次重なり、
+全係数の分母と正規語の形を検証する。独立監査と新規性調査は未了である。
+定数階数の六型のうち、Koszul性が残るのは三つの固有値が相異なる型だけとなった。

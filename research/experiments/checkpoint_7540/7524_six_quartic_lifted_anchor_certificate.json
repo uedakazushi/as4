@@ -1,0 +1,70 @@
+{
+  "status": "PASS_SIX_QUARTIC_QQ_COVECTORS_EXACT_LIFT_AND_ALL15_SOURCE_ANCHOR_ZZ_REAL_PLUSONE_NEGATIVES_FULL634_PLUS3_PENDING",
+  "relations": 6,
+  "all_independent_lifted_B1_pairing_ZZ": 6,
+  "all_original_retained_covector_entries_identical": true,
+  "actual_source_anchor_ZZ": 90,
+  "actual_source_coefficient_plusone_rejections": 6,
+  "native_lift_report": {
+    "status": "EXACT_VIRTUAL_ROW_COVECTOR_LIFT_TO_PHYSICAL_BASE_GLOBAL_IDENTITIES_PENDING",
+    "relations": [
+      {
+        "index": 0,
+        "lifted_support": 152,
+        "lifted_pivot_nonzero": true,
+        "lifted_pivot_unknown_numerator_degree": 3,
+        "known_unit_coefficient_available": true,
+        "chosen_drop": 1118209
+      },
+      {
+        "index": 1,
+        "lifted_support": 152,
+        "lifted_pivot_nonzero": true,
+        "lifted_pivot_unknown_numerator_degree": 2,
+        "known_unit_coefficient_available": true,
+        "chosen_drop": 69904
+      },
+      {
+        "index": 2,
+        "lifted_support": 119,
+        "lifted_pivot_nonzero": true,
+        "lifted_pivot_unknown_numerator_degree": 1,
+        "known_unit_coefficient_available": true,
+        "chosen_drop": 69904
+      },
+      {
+        "index": 3,
+        "lifted_support": 92,
+        "lifted_pivot_nonzero": false,
+        "lifted_pivot_unknown_numerator_degree": -1,
+        "known_unit_coefficient_available": true,
+        "chosen_drop": 69904
+      },
+      {
+        "index": 4,
+        "lifted_support": 115,
+        "lifted_pivot_nonzero": true,
+        "lifted_pivot_unknown_numerator_degree": 1,
+        "known_unit_coefficient_available": true,
+        "chosen_drop": 69904
+      },
+      {
+        "index": 5,
+        "lifted_support": 102,
+        "lifted_pivot_nonzero": true,
+        "lifted_pivot_unknown_numerator_degree": 1,
+        "known_unit_coefficient_available": true,
+        "chosen_drop": 131329
+      }
+    ],
+    "input_covector_raw_sha256": "020f4a65beb840b2038b4574cd21e9f09c769b65c6226721d85af907bd0fa71d",
+    "B_raw_sha256": "e5cfc4a0e5d93f30aa88e19fafc385e003058d46e013249ff353696d0aadc7d6",
+    "lifted_covector_raw_sha256": "5109922161f08bba10caeb16e8d91c595eaa86392c4e6887f8a58382624e0514",
+    "scope": "Exact covector transport only. Every original source and target must still satisfy the lifted relation; no row deletion or classification claim."
+  },
+  "physical_base_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "literal_relation_file": "work/7524_six_lifted_physical261_covectors_literal_relations.txt",
+  "lifted_covector_file": "work/7524_six_lifted_physical261_covectors_lifted_covectors.bin.gz",
+  "seconds": 20.114277694025077,
+  "scope": "All15source-anchor polynomial identities and exact covector transport only. Full actual634sources and3targets still need verification; no row projection or AS classification claim."
+}

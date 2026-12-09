@@ -1,0 +1,31 @@
+\subsection{相反親の跡を与える比率関数の全域正則性}
+\label{subsec:first-i-unrestricted-reciprocal-trace-graph}
+$Aa=1$ の元候補では、節\ref{subsec:first-i-unrestricted-reciprocal-scales-empty}
+の $A_0$ は単元である。よって二対応の全閉値で $\eta=B_0/A_0$ であり、
+$k,D$ から $\eta$ を正則に復元できる。
+さらに $r,n$ を与えれば、同節の式で $s,\ell,\ell_z$ が一意に決まる。
+
+\begin{proof}
+$A_0=0$ なら $B_0=0$ である。
+$j=(k+1)/(k-1)$ 上で $D$ を消去した結果式の素因子は
+$k,k-1,k+1,k^2-2k-1,k^2+2k-1$ のうちにある。
+$k^2-2k-1=0$ なら $j=k$ であり、他も既証単元である。
+$j=2-k$ では $k^2-2k-1=0$ なら $kj=-1$ であるから
+節\ref{subsec:first-i-diagonal-inverse-ratios-empty}が排除する。
+$B_0=-D(k^2-2k-1)((k-2)D-k)$ より、
+この対応で残る場合は $D=k/(k-2)$ である。$A_0,B_0$ の結果式の
+既知単元を除いた因子は $2k^2-4k+3$ だけとなる。
+
+$k=1+\zeta$, $\zeta^2=-1/2$ とおけば $j=1-\zeta$,
+$D=-(1+4\zeta)/3$ である。節\ref{subsec:first-i-unrestricted-symmetric-swap-chart}の
+対称座標で $h=g$, $\lambda=D$ とする。標識交換が $c,g,n-3$ を保ち、
+$(k,D)$ を $(j,1/D)$ に移す。この二組は $\zeta\mapsto-\zeta$ により交換される。
+そこで各元必要式の $1,\zeta$ の係数をそれぞれ零にできる。
+$g$ は単元であり、$c=(b+1)g$, $n-3=m+2b$ と書いて三変数に移る。
+元の単元のノルムは、標識を交換した後も同じ非零条件が成り立つことから単元である。
+これらの既証単元の因子だけを用いて、元二十式の二成分から
+百八十二段の有理数係数の恒等式で定数 $1$ を得る。
+\path{code/verify_first_I_unrestricted_reciprocal_trace_graph.py} は
+両結果式と \path{certificates/first_I_unrestricted_reciprocal_trace_graph.json.gz} の
+全演算を、元の二標識の位相式から再生する。
+\end{proof}

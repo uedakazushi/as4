@@ -1,0 +1,41 @@
+{
+  "status": "PASS_COMPRESSED_WRITER_LOGICAL_PHYSICAL_LIMIT_REJECTIONS_AND_BYTE_EXACT_MATH_CORE_SOURCE_DIFF_AUDIT",
+  "guard_controls": [
+    {
+      "mode": "logical",
+      "exact_guard_rejected": true,
+      "error": "COMPRESSED_CACHE_LOGICAL_RAW_3GiB_LIMIT",
+      "probe_uses_only_counter_or_sparse_extent_no_large_payload": true
+    },
+    {
+      "mode": "physical",
+      "exact_guard_rejected": true,
+      "error": "COMPRESSED_CACHE_PHYSICAL_1536MiB_LIMIT",
+      "probe_uses_only_counter_or_sparse_extent_no_large_payload": true
+    }
+  ],
+  "source_audit": [
+    {
+      "original": "7997_small_pool_Gauss_RAW_output.cpp",
+      "clone": "8083_small_pool_Gauss_compressed_output.cpp",
+      "all_bytes_outside_writer_definition_identical": true,
+      "original_source_sha256": "45cf01058afaafe11bd8e7f9f03b752dbe82c2d93e345650ac8ea59ccb17bca9",
+      "clone_source_sha256": "be73908b1a9076620496a2629e93265da73fa1bb61444c7fd84d3a78e50a1af1"
+    },
+    {
+      "original": "7995_materialize_literal_trace24_to_inherited_RAW.cpp",
+      "clone": "8083_materialize_trace24_compressed.cpp",
+      "all_bytes_outside_writer_definition_identical": true,
+      "original_source_sha256": "24e9a2e96a4ba6c441f1e8282b8782110c2a1316e9fd53a023dadfa6cbaf9fe9",
+      "clone_source_sha256": "e3d09553251f86bab76b8da9ad9494e04bbd87b821b952cb5fdde345c325e693"
+    },
+    {
+      "original": "8006_multi_source_trace27_RAW_restore.cpp",
+      "clone": "8083_materialize_trace27_compressed.cpp",
+      "all_bytes_outside_writer_definition_identical": true,
+      "original_source_sha256": "3f4c179648e175902e08b910710d2ce48f2312719c3d318bac800b6adfa1dc8d",
+      "clone_source_sha256": "45ae2f7f181b8e95aff57605e8e0980e7b98f5c5d7f0b4220bcd59cb17b4954b"
+    }
+  ],
+  "producer_NN_60M_RSS_768MiB_and_time_guard_unchanged": true
+}

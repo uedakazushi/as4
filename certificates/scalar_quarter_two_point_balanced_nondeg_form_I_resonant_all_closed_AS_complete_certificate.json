@@ -1,0 +1,165 @@
+{
+  "status": "PASS_RESONANT_ORIGINAL_GAMMA_ALL_CLOSED_AS_EXHAUSTION_CLASSES_AND_AUT",
+  "input_sha256": "4899ba0356ca7e0af0261dd1e7ce7a25866bb669c2e53f1c233e70fd4ae137f7",
+  "scope": "All geometric original principal-Pfaffian-unit rank-six first-I resonant Gamma candidates at all closed coefficients xy!=17 are Koszul AS and exactly the union of three previously explicit finite families. Full graded class set, four crossfamily gluings and all automorphism groups; xy17 has no target AS. Not a moduli-scheme or full AS4 theorem.",
+  "unconditional_marked_coordinate_necessity": {
+    "status": "PASS_ALL_CLOSED_RESONANT_ORIGINAL_SUNIT_PUNIT_MARKED_ROOT_AND_LAURENT_COORDINATE_NECESSITY",
+    "correct_residual": "A-2H(y-2H-C)",
+    "exact_original_identity": "3Q3-2Q12+(3/2)Q13=correct_residual+2(D+HC)",
+    "A_relation_unconditional_uses_verified_parent_DHC": true,
+    "all_closed_H_cubic_necessary": true,
+    "all_closed_xy_not1_or17_j_f_over_H2_and_p_2f_over_H": true,
+    "only_H_power_parameter_denominators": true,
+    "both_Nakayama_signs": true,
+    "replayed_DHC": {
+      "status": "PASS_ALL_CLOSED_ORIGINAL_SUNIT_PUNIT_D_EQUALS_MINUS_HC",
+      "all30_sources_and_P_fresh_exact_equality": true,
+      "coefficient_monomial_count": 3306,
+      "Gamma_multiple_monomial_count": 792,
+      "seconds": 0.08879449399682926
+    },
+    "replayed_AD_cubic_now_unconditional": {
+      "status": "PASS_AD_CONDITIONAL_PUNIT_H_IS_MARKED_CUBIC_ROOT",
+      "fresh_original_Q15_Phi15_P_and_Q10_w_substitution": true,
+      "assumes_D_equals_minus_HC_and_A_equals_2H_y_minus2H_minusC": true,
+      "coefficient_monomial_count": 1418,
+      "Gamma_multiple_monomial_count": 133,
+      "seconds": 0.056886517002567416
+    },
+    "replayed_odd_now_unconditional_off_xy1_17": {
+      "status": "PASS_AD_CUBIC_CONDITIONAL_XY_NOT1_OR17_J_EQUALS_F_OVER_H2_AND_P_EQUALS_2F_OVER_H",
+      "fresh_original_Q_indices": [
+        0,
+        2,
+        4
+      ],
+      "two_literal_minor_identities_QQ": true,
+      "rank_two_uses_written_case_argument_and_parent_discriminant_exclusion": true,
+      "conditions": [
+        "D=-HC",
+        "A=2H(y-2H-C)",
+        "H^3-yH^2+xH-1=0",
+        "Gamma=0",
+        "xy!=1,17"
+      ],
+      "seconds": 0.022201365001819795
+    },
+    "replayed_Laurent_quadric": {
+      "status": "PASS_AD_CUBIC_ODD_RECOVERY_CONDITIONAL_LAURENT_QUADRIC_NECESSITY",
+      "only_parameter_denominators_are_powers_of_nonzero_H": true,
+      "seconds": 0.02770547099862597
+    },
+    "all_residual_Pfaffian_exhaustion_AS_sufficiency_and_full_AS4": false,
+    "seconds": 0.2276780290012539
+  },
+  "original_Laurent_quartic_flat_model": {
+    "status": "PASS_ORIGINAL_SUNIT_PUNIT_LAURENT_R_NECESSITY_AND_PRIMITIVE_QUARTIC_FLAT_MODEL",
+    "fresh_Q1_and_Phi17_factor_identity": true,
+    "fzero_19_source_QQ_vector_identity_source_bound_to_original_all15Phi": true,
+    "fzero_coefficient_monomial_count": 1095,
+    "Punit_implies_R_zero_also_at_fzero": true,
+    "Gamma_H_exact_factorization": true,
+    "eliminant_D2Q_equals_4H4B0square_J": true,
+    "a_zero_implies_b_minus4_H3_minus1_square": true,
+    "quartic_J_primitive_at_all_Hunit_H3not1_geometric_base_points": true,
+    "geometric_exhaustion_requires_written_flatness_generic_identification_and_proper_closure": true,
+    "seconds": 0.04994725600045058
+  },
+  "generic_rank4_identification_including_nilpotents": {
+    "status": "PASS_ALL_THREE_GENERIC_PRIMITIVE_QUARTICS_EQUAL_ORIGINAL_RANK4_MODELS",
+    "records": [
+      {
+        "marked_root": 0,
+        "all_normalized_parent_coordinates_match_Laurent_model": true,
+        "R_and_J_zero_in_full_rank4_including_dual_nilpotents": true,
+        "power_basis_1_f_f2_f3_exact_K_determinant_norm_nonzero": true
+      },
+      {
+        "marked_root": 1,
+        "all_normalized_parent_coordinates_match_Laurent_model": true,
+        "R_and_J_zero_in_full_rank4_including_dual_nilpotents": true,
+        "power_basis_1_f_f2_f3_exact_K_determinant_norm_nonzero": true
+      },
+      {
+        "marked_root": 2,
+        "all_normalized_parent_coordinates_match_Laurent_model": true,
+        "R_and_J_zero_in_full_rank4_including_dual_nilpotents": true,
+        "power_basis_1_f_f2_f3_exact_K_determinant_norm_nonzero": true
+      }
+    ],
+    "seconds": 0.3068192700011423
+  },
+  "complete_exceptional_fiber_length_covers": {
+    "status": "PASS_DIAGONAL_AND_XY1_RESONANT_ORIGINAL_PUNIT_BOUNDARY_FIBERS_COVERED_BY_GENERIC_MODEL_CLOSURES",
+    "cases": [
+      {
+        "case": "n7",
+        "constant_etale_base_modulus": "x^2 + (-2)",
+        "r_graph": "u",
+        "h_graph": "1",
+        "all_full_rank4_source_models_regular": true,
+        "s_f_generate_full_rank4_source_algebras": true,
+        "three_marked_roots_pairwise_distinct": true,
+        "Punit_lengths_via_rank_P_fourth_power": [
+          4,
+          4,
+          4
+        ],
+        "total_Punit_length_matches_parent_complete_original_fiber": 12
+      },
+      {
+        "case": "n2minus2nminus7",
+        "constant_etale_base_modulus": "x^2 + (-2)",
+        "r_graph": "u",
+        "h_graph": "u-1",
+        "all_full_rank4_source_models_regular": true,
+        "s_f_generate_full_rank4_source_algebras": true,
+        "three_marked_roots_pairwise_distinct": true,
+        "Punit_lengths_via_rank_P_fourth_power": [
+          4,
+          4,
+          4
+        ],
+        "total_Punit_length_matches_parent_complete_original_fiber": 12
+      },
+      {
+        "case": "Gamma_xy1",
+        "constant_etale_base_modulus": "x^6 + 6*x^3 + 1",
+        "r_graph": "(u^3+3)/2",
+        "h_graph": "u",
+        "all_full_rank4_source_models_regular": true,
+        "s_f_generate_full_rank4_source_algebras": true,
+        "three_marked_roots_pairwise_distinct": true,
+        "Punit_lengths_via_rank_P_fourth_power": [
+          2,
+          4,
+          2
+        ],
+        "total_Punit_length_matches_parent_complete_original_fiber": 8
+      }
+    ],
+    "uses_written_parent_lengths_12_12_8_and_closed_embedding_argument": true,
+    "seconds": 0.8610886560018116
+  },
+  "global_exhaustion_uses_written_DVR_flatness_generic_density_and_proper_normalization_image_proof": true,
+  "closed_source_boundary_audit": [
+    "fixed primitive polynomial model at finite nonzero h",
+    "second rational primitive P1_z includes z infinity; all finite Punit AS except xy17",
+    "third raw denominators u*B14, full B14 primitive chart and all finite Pzero exclusions"
+  ],
+  "all_original_Gamma_xy_not17_Punit_rank6_geometric_candidates_Koszul_AS": true,
+  "xy17_has_no_target_AS_uses_parent_discriminant_exclusion": true,
+  "all_classes_three_finite_families_with_exact_four_gluing_pairs": true,
+  "all_automorphism_groups_and_both_separate_Nakayama_signs_use_pinned_parent_classifications": true,
+  "candidate_scheme_nilpotent_classification_moduli_scheme_or_full_AS4": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Geometric candidates and algebra classes only; no full candidate-scheme nilpotent or moduli-scheme classification.",
+    "Finite coefficient resonant Gamma stratum only; other AS4 strata/global classification remain open.",
+    "The global exhaustion step is a written algebraic-geometric flatness/proper-image proof, supported by source-bound exact identities and finite boundary ranks; not Lean.",
+    "Independent critical audit and novelty search pending; not externally peer reviewed."
+  ],
+  "seconds": 10.620085431000916
+}

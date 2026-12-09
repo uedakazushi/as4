@@ -1,0 +1,44 @@
+\section{原始八乗根の重複スペクトル境界の完全分類}\label{sec:repeated22-complete}
+\begin{theorem}\label{thm:repeated22-complete}
+中山行列の半単純部分が$\operatorname{diag}(a,a,-a,-a)$、$a^4=-1$である目標対象全体の
+次数付き代数同型類は、集合として
+\[
+ \coprod_{1}^{4}k^\times\ \sqcup\ \coprod_{1}^{8}k\ \sqcup\ 56\text{点}
+ \ \sqcup\ \coprod_{a^4=-1}
+ \left(\mathbb P^1\setminus\{1,3+2\sqrt2,3-2\sqrt2\}\right)
+\]
+で尽くされる。
+最後の四族は既出の量子比$a^2$族であり、56点のうち追加の四点は
+$\mathcal E_b$、$b^4=-1$である。
+各部分の存在条件、除外値、族内・族間の同型条件は既出の定理で与えたものと一致する。
+\end{theorem}
+\begin{proof}
+定理\ref{thm:repeated22-semisimplicity}の両側および片側Jordanブロックの排除により、この境界の中山行列は半単純である。
+偶射影の階数は二または三であり、少なくとも一方が二の部分は、
+定理\ref{thm:rank-two22-complete}により四つの$k^\times$、八つの$k$、52点へ完全分類した。
+残る階数$(3,3)$では、二次超平面の直交補の標準形は平方型、量子型、Jordan型である。
+交代型およびJordan型は排除済みで、定理\ref{thm:quantum-general33}により
+量子型の比は$\pm a^2$だけである。逆比交換によって$a^2$に統一でき、
+その部分は系\ref{cor:quantum-i33-complete}により、表示した四つの三点除去射影直線になる。
+量子型がない場合は両側平方型であり、定理\ref{thm:square-hyperplanes33}が
+$\mathcal E_b$の四点を与える。
+
+射影階数は同型不変なので、階数二を含む部分と階数$(3,3)$部分は交わらない。
+量子型を含む部分と両側平方型も、直交補の合同型により同型にならない。
+この射影直線の除外理由は二通りある。$\lambda=1$ では
+定理\ref{thm:quantum-i33}の階数三を検出する小行列式 $2v(x-v)$ が
+$v\ne0,\ \lambda=x/v$ で消え、復元された $H$ の階数が下がる。
+$\lambda=3\pm2\sqrt2$ は階数条件を通るが、元の六関係による次数四の次元は
+$36>35$ である（命題\ref{prop:quantum-i33-two-exceptions}）。
+一方、$\lambda=-1,\infty$ の正則性は定理\ref{thm:quantum-i33-last-two}の
+七つ、十四のコロン等式による。定理\ref{thm:t-filtration22}の四対象
+$\mathcal T_a$ は、定理\ref{thm:quantum-i33}の係数変換によって各直線の $\lambda=0$ に位置する。
+
+量子比$a^2$族の添字$a,\lambda$の剛性、および$\mathcal E_b$の添字$b$の剛性は
+既出の同型定理による。従って重複も漏れもない。
+\end{proof}
+\begin{remark}
+この非交和は通常の次数付き同型類の集合を記述する。
+各部分の接着やモジュライ空間の既約成分を決定するには別の議論を要する。
+他の半単純スペクトルとの接続と一般の単冪復元は定理\ref{thm:global-classification-atlas}にある。
+\end{remark}

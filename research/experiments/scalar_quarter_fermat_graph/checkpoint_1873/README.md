@@ -1,0 +1,13 @@
+# One top-K open chart: formal reduction and unresolved elimination
+
+The permanent certificate/proof THREE_MIXED_TOP_K_OPEN_REDUCTION now independently verifies the candidate orbit cover v0=1,v1 nonzero (xyz nonzero),not exclusion of that chart. Original compact top matrix: C_SSupper3=(1+i)K, Kbc=(1-i)v0/2,Kbd=(1-i)v1/2,Kcd=-(1-i)(xv0+zv1)/(2y). Three strictQQ projectiveflags excludeK0;the linearrelation withxyz nonzero forces at least two skewedges,then signedS3/shears puttheircommonvertexatb. Noa³terms ensures top shear covariance. The fixed four-Pfaffian on the column-normalized chart is -y^4/2 (knownunit).
+
+Unsuccessful NEW eliminations are bounded outcomes only: explicit v1 inverse open15Schur240sec timeout;70Pfaffians containing the known top4pivot240sec timeout;thirdKedge zero/nonzero each180sec timeout. The fractionfree primitive-rowGaussian normalized10436rows to25pivots in128sec,then180sec timeout:too costly in this strategy,not an exclusion proof.
+
+Native msolve input adapter incode/exact_msolve_input.py now avoids the slow Sympy Add-tree parser while clearing only constant QQ denominators. Three independent solver controls and80 exactbytecomparisons withthelegacySympy backendPASS,unsafegrammarrejected. Original1867symbolicpreprocessing consumed>5min withoutreaching solver andwasstopped;1869native input completedin<1sec. Do not retry the slow expression parser.
+
+Finite-field msolve (prime469762049,exact sparse linear algebra-l2) foroneopen chart with3explicitinversevariables reachedlarge degree12matrices andtimedout180sec. F4sat avoids the3inversevariables: first15border equations saturatedbyxyz*v1*P,lastpolynomialNOTsetzero;reacheddegree14andtimedout180sec. Neither is QQ evidence. -g2prints firstprime GB even forQQinput,so never inferQQclassification fromthat output.
+
+1873per-coordinate known-unit coordinate-weight optimization made NOimprovement:degree score(13,166,235,0),allweightszero. It independently verifies every inverse monomial transformation,soinput methodisvalid,butdoNOT reruntheidenticalweightedinput. NEWnextpossiblemove: simultaneous blockcoordinateweights ratherthanindividualcoordinates (coordinate descent canstallwhenalltermsneedjointshift),oruseknown4pivot to analyze its8x8 rank2Schur/Pluckerstructure ratherthanraw70equations. Another option is a primary-source theorem aboutsimplecommutativepointandtopK;none has been adopted. ExploratoryFrobenius argument basedonE/(alpha) failed becausemiddleproducts E1*alpha*E1 must be included;do NOTclaimtopKzero universally.
+
+Replay scripts depend on1841primitiveinput andcompactkernel. Full formalproofs andPDFs areoutside thisfolder. Globalclassification remainsOPEN.

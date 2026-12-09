@@ -1,0 +1,9 @@
+In file included from work/7790_twentyone_unit_stream_IO.hpp:2,
+                 from work/7791_S21_one_exact_unit_pivot.cpp:1:
+work/7790_twentyone_unit_arithmetic.hpp:19:16: error: ‘unordered_map’ in namespace ‘std’ does not name a template type
+   19 | using Col=std::unordered_map<uint32_t,Pol>;
+      |                ^~~~~~~~~~~~~
+work/7790_twentyone_unit_arithmetic.hpp:16:1: note: ‘std::unordered_map’ is defined in header ‘<unordered_map>’; this is probably fixable by adding ‘#include <unordered_map>’
+   15 | #include <chrono>
+  +++ |+#include <unordered_map>
+   16 | #include <cstdint>

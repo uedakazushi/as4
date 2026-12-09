@@ -1,0 +1,40 @@
+
+--------------- INPUT DATA ---------------
+#variables                      14
+#equations                      15
+#invalid equations               0
+field characteristic    1073741789
+homogeneous input?               0
+signature-based computation      0
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       2
+generate pbm files               0
+------------------------------------------
+
+Legend for f4 information
+--------------------------------------------------------
+deg       current degree of pairs selected in this round
+sel       number of pairs selected in this round
+pairs     total number of pairs in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current f4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  4       1      33       3 x 114        54.39%        1 new       0 zero         0.00 | 0.00         
+  5      25      38     133 x 2860        1.87%       25 new       0 zero         0.00 | 0.00         
+  6      94     107    1003 x 13281       0.71%       79 new      15 zero         0.02 | 0.02         
+  7     397     421    5348 x 44191       0.45%      256 new     141 zero         0.17 | 0.17         
+  8    1695    1764   24861 x 139043      0.33%      883 new     812 zero         2.24 | 2.24         
+  9    7133    7239   98118 x 391748      0.27%     2938 new    4195 zero

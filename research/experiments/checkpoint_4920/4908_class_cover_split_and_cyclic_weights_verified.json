@@ -1,0 +1,96 @@
+{
+  "status": "PASS_FIRST_TWO_RATIONAL_CLASS_COMPONENTS_AND_ACTUAL_MU3_WEIGHTS",
+  "splits": [
+    {
+      "root_index": 0,
+      "quadratic_etale_algebra_split_over_k_h": true,
+      "discriminant_square_root": [
+        {
+          "real": "-7612*h^15 + 1820*h^12 - 104*h^9 - 280*h^6 + 1956*h^3 + 4220",
+          "imag": "0",
+          "den": "h^3"
+        },
+        {
+          "real": "-5384*h^15 + 1272*h^12 + 112*h^9 + 176*h^6 - 1384*h^3 - 2984",
+          "imag": "0",
+          "den": "h^3"
+        }
+      ],
+      "f_zero_s": [
+        {
+          "real": "8/7*h^9 + 1/14*h^6 - 1/2*h^3",
+          "imag": "0",
+          "den": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+        },
+        {
+          "real": "-11/14*h^9 - 5/14*h^3",
+          "imag": "0",
+          "den": "h^12 + 16/7*h^9 - 443/14*h^6 - h^3 - 1/14"
+        }
+      ],
+      "other_s": [
+        {
+          "real": "3/46*h^15 - 321/92*h^12 + 261/92*h^9 + 385/92*h^6 - 11/92*h^3",
+          "imag": "0",
+          "den": "h^18 + 209/23*h^15 - 6673/92*h^12 - 2882/23*h^9 + 1783/46*h^6 + 129/23*h^3 + 7/92"
+        },
+        {
+          "real": "-2/23*h^15 + 48/23*h^12 + 20/23*h^9 + 64/23*h^6 - 2/23*h^3",
+          "imag": "0",
+          "den": "h^18 + 209/23*h^15 - 6673/92*h^12 - 2882/23*h^9 + 1783/46*h^6 + 129/23*h^3 + 7/92"
+        }
+      ],
+      "reflection_sends_f_zero_point_to_other_marked_branch": true,
+      "other_s_f_square_unit": true
+    },
+    {
+      "root_index": 1,
+      "quadratic_etale_algebra_split_over_k_h": true,
+      "discriminant_square_root": [
+        {
+          "real": "1633476548*h^15 + 81965940*h^12 - 5143144*h^9 - 52360*h^6 + 1956*h^3 + 20",
+          "imag": "0",
+          "den": "h^3"
+        },
+        {
+          "real": "1155042344*h^15 + 57958672*h^12 - 3636752*h^9 - 37024*h^6 + 1384*h^3 + 16",
+          "imag": "0",
+          "den": "h^3"
+        }
+      ],
+      "f_zero_s": [
+        {
+          "real": "22/7*h^9 + 1/14*h^6 + 1/2*h^3",
+          "imag": "0",
+          "den": "h^12 + 44/7*h^9 + 1237/14*h^6 + h^3 - 1/14"
+        },
+        {
+          "real": "-31/14*h^9 + 5/14*h^3",
+          "imag": "0",
+          "den": "h^12 + 44/7*h^9 + 1237/14*h^6 + h^3 - 1/14"
+        }
+      ],
+      "other_s": [
+        {
+          "real": "-263/46*h^15 + 3039/92*h^12 + 79/92*h^9 - 175/92*h^6 + 31/92*h^3",
+          "imag": "0",
+          "den": "h^18 - 1149/23*h^15 - 141073/92*h^12 - 96878/23*h^9 - 8857/46*h^6 + 171/23*h^3 + 7/92"
+        },
+        {
+          "real": "93/23*h^15 - 538/23*h^12 - 75/46*h^9 - 29/23*h^6 + 11/46*h^3",
+          "imag": "0",
+          "den": "h^18 - 1149/23*h^15 - 141073/92*h^12 - 96878/23*h^9 - 8857/46*h^6 + 171/23*h^3 + 7/92"
+        }
+      ],
+      "reflection_sends_f_zero_point_to_other_marked_branch": true,
+      "other_s_f_square_unit": true
+    }
+  ],
+  "global_kernel_all_mu6_monomial_weights": true,
+  "all_original_normalized_V_actual_mu3_weights_verified": true,
+  "z_discriminant_fixed_by_mu3": true,
+  "h_cyclic_action": "h->zeta^2*h",
+  "s_fixed_by_mu3": true,
+  "f_cyclic_action": "f->zeta^2*f",
+  "invariant_of_each_swapped_rational_pair": "u=h^3"
+}

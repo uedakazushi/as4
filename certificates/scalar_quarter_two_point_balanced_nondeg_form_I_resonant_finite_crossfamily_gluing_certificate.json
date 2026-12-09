@@ -1,0 +1,70 @@
+{
+  "status": "PASS_RESONANT_THREE_FINITE_FAMILIES_EXACT_FOUR_CROSSFAMILY_PAIRS",
+  "input_sha256": "0c49a27623601e18e9e0ef2beadc37e0a746c43fcf3fdbd6300e05a8c7540886",
+  "scope": "The set of classes in the union of the three explicit finite-nonzero resonant AS families, fixed scalar Nak sign/r. Exactly four crossfamily pairs; no triples. This is not the closed original candidate exhaustion or a scheme/stack gluing theorem.",
+  "fresh_source_gluing_and_separation_audit": {
+    "status": "PASS_THREE_FINITE_RESONANT_FAMILY_EXACT_GLUING_AND_SEPARATION_AUDIT",
+    "fresh_original_third_source": true,
+    "node_projection_x_y_7_7": true,
+    "all256_third_X25_minus70r_equals_fixed_fzero_u_delta_cubed": true,
+    "all256_third_X25_plus70r_equals_other_s_u_delta_cubed": true,
+    "fixed_and_other_s_homogeneous_S_nonzero_on_all_finite_AS": true,
+    "third_S_zero_support_B4_and_proper_B14_S_unit": true,
+    "three_marked_roots_distinct_off_xy17": true,
+    "all_gluing_parameter_points_distinct_and_allowed": true,
+    "new_exact_crossfamily_pairs": [
+      [
+        "Eprime(25,-70r)",
+        "F(delta^3)"
+      ],
+      [
+        "Eprime(25,70r)",
+        "O(delta^3)"
+      ]
+    ],
+    "parent_fixed_other_s_pairs": [
+      [
+        "F(1)",
+        "O(1)"
+      ],
+      [
+        "F(kappa)",
+        "O(kappa)"
+      ]
+    ],
+    "all_other_crossfamily_identifications_excluded_uses_written_normalization_and_H_recovery_argument": true,
+    "original_closed_candidate_exhaustion_or_u0_infinity_not_claimed": true,
+    "seconds": 10.654009591000431
+  },
+  "exact_four_identifications": [
+    [
+      "F(1)",
+      "R(1)"
+    ],
+    [
+      "F(kappa)",
+      "R(kappa)"
+    ],
+    [
+      "F(delta^3)",
+      "Eprime(25,-70r)"
+    ],
+    [
+      "R(delta^3)",
+      "Eprime(25,70r)"
+    ]
+  ],
+  "no_other_pairwise_or_triple_identifications_in_specified_union": true,
+  "both_Nakayama_signs_separate": true,
+  "original_closed_candidate_exhaustion_u0_infinity_fullAS4": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "The theorem concerns the union of three explicitly constructed finite families; original closed candidate exhaustion remains open.",
+    "No gluing of moduli schemes or stacks is asserted.",
+    "u0/infinity, other coefficient strata, fullAS4 classification, independent audit and novelty remain open.",
+    "Global separation uses the written normalization/marked-root argument and pinned parent closed classifications, in addition to the explicit source-bound tensor/norm identities."
+  ],
+  "seconds": 10.776061382999615
+}

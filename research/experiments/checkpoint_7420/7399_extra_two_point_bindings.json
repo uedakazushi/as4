@@ -1,0 +1,46 @@
+{
+  "status": "PASS_TWO_EXACT_QQ_POINT_MATRICES_CURRENT_PRIMARY_STRICT_RAW_SHA_INDEPENDENT_ALL_ELEVEN_ANCHOR_VALUES",
+  "parent_raw_sha256": "2556a6d9b83842265fdabf92d44b01a9efb0520d7184e9a675dc171e3cc907f1",
+  "points": [
+    {
+      "kappa": 19,
+      "tau": 29,
+      "cache": "work/7398_actual_projected270_extra_two_points_k19_t29.bin.gz",
+      "output_raw_sha256": "738c368e05339a51719a30fb8646b3882cfb66216b1b60339c4d0d019756ad17",
+      "output_raw_bytes": 21885878,
+      "nonzero_entries": 170199,
+      "zero_entries": 0,
+      "compressed_bytes": 10690812,
+      "compressed_sha256": "70b18ff8a5bfad58f1218572e4d01968fc62e67b6e4bce39fc16d0a22d35dba1"
+    },
+    {
+      "kappa": 23,
+      "tau": 31,
+      "cache": "work/7398_actual_projected270_extra_two_points_k23_t31.bin.gz",
+      "output_raw_sha256": "a615474aa5c8a87438944eda3bfd67d0c3c280e3bac843dd79416830aa72a2d1",
+      "output_raw_bytes": 23369288,
+      "nonzero_entries": 170199,
+      "zero_entries": 0,
+      "compressed_bytes": 11566516,
+      "compressed_sha256": "dd749fc01d56cf4a8aed2a36852044036b63b442533799ecaa3c965e90e16193"
+    }
+  ],
+  "independent_anchor_cell_checks": 5940,
+  "source_anchor_keys": [
+    55,
+    211,
+    216,
+    223,
+    232,
+    236,
+    243,
+    256,
+    353,
+    1196,
+    1267
+  ],
+  "all_output_RAW_SHA_independently_verified": true,
+  "small_full_matrix_Sympy_and_IO_control": "work/7397_multiple_exact_point_controls.json",
+  "seconds": 7.51965355098946,
+  "scope": "Complete exact QQ evaluations of all634sources+3targets at two admissible points. Independent eleven-source anchor cell comparisons, not characteristic-zero global identities or membership."
+}

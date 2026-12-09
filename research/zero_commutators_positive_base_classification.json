@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "scope": "All scalar +/-iI,zero actual commutators, positive-dimensional commutative projective base: all values, full coverage, within/between-family isomorphisms and all graded Aut.",
+  "projection_count": 5,
+  "classified_count": 5,
+  "empty_count": 3,
+  "nonempty_count": 2,
+  "projections": [
+    {
+      "projection": "Q2",
+      "empty": true,
+      "proof": "certificates/scalar_quarter_zero_commutators_line_binary_ranktwo_excluded_certificate.json"
+    },
+    {
+      "projection": "Q10",
+      "empty": false,
+      "classes": "Q_r for r(r-1)(r^2+1)!=0 modulo inversion,plus J,K",
+      "proof": "certificates/scalar_quarter_zero_commutators_line_Q10_complete_certificate.json"
+    },
+    {
+      "projection": "Q11",
+      "empty": false,
+      "classes": "B0,B1",
+      "proof": "certificates/scalar_quarter_zero_commutators_line_Q11_complete_certificate.json"
+    },
+    {
+      "projection": "Q01",
+      "empty": true,
+      "proof": "certificates/scalar_quarter_zero_commutators_line_Q01_excluded_certificate.json"
+    },
+    {
+      "projection": "Q02",
+      "empty": true,
+      "proof": "certificates/scalar_quarter_zero_commutators_line_Q02_excluded_certificate.json"
+    }
+  ],
+  "dependencies": {
+    "line_projection_geometry": "certificates/scalar_quarter_zero_commutators_line_projection_geometry_certificate.json",
+    "line_binary_ranktwo_excluded": "certificates/scalar_quarter_zero_commutators_line_binary_ranktwo_excluded_certificate.json",
+    "line_Q11_open_complete": "certificates/scalar_quarter_zero_commutators_line_Q11_open_complete_certificate.json",
+    "line_Q11_boundary_excluded": "certificates/scalar_quarter_zero_commutators_line_Q11_boundary_excluded_certificate.json",
+    "line_Q11_complete": "certificates/scalar_quarter_zero_commutators_line_Q11_complete_certificate.json",
+    "line_Q10_candidate_reduction": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction_certificate.json",
+    "line_Q10_complete": "certificates/scalar_quarter_zero_commutators_line_Q10_complete_certificate.json",
+    "line_Q02_excluded": "certificates/scalar_quarter_zero_commutators_line_Q02_excluded_certificate.json",
+    "line_Q01_excluded": "certificates/scalar_quarter_zero_commutators_line_Q01_excluded_certificate.json"
+  },
+  "active_CAS_input_hashes": {
+    "certificates/scalar_quarter_zero_commutators_line_binary_ranktwo_excluded/all_primitive_Pfaffians.sing": "2708d60a2c80790426e5ec718097f2845695b4b9d469b8c7ec560ea8f4707f67",
+    "certificates/scalar_quarter_zero_commutators_line_Q11_open_complete/v9one_all_primitive.sing": "f7cbd82ab7d8c15e087ab1cbb9e289cb2da1a1d144a27cca686dcc9e734da0dd",
+    "certificates/scalar_quarter_zero_commutators_line_Q11_boundary_excluded/v14one.sing": "68078e7552ab8c9e5b649763d73daa1e5cf69b7c14dc6e30ff8ce90cd4629453",
+    "certificates/scalar_quarter_zero_commutators_line_Q11_boundary_excluded/v14zero.sing": "a4d172606a57a525de5c4245c788002fc71c6384073dd67400d3ed1e0a07e2e6",
+    "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/square_front.sing": "5e231fb6e37b0a709e45895754715832c5a2c876ea70ed0cebb9cc8e3ab94da7",
+    "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/gauged_front.sing": "e6645277f736997d502a77a78428dbdb03e4111096212a109744c8cd9ce51d44",
+    "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank1_Aonly.sing": "340c7fee601e9c7a74dc5f1bf8242f682ab2da327e71a72a20961ad808d9a987",
+    "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank1_Bonly.sing": "8848571dc1a060ec206f416047c2ed94746dc42aa72c3dce286f3cfbec125763",
+    "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank1_both.sing": "266c2e19d828ce4fb461d1d33e640594de218b700807f63332d33ba6bc9615b4",
+    "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank2.sing": "6c9d4eaf4f54f1535616affb9035a896400768c89043825041266afd30b93b48",
+    "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank0.sing": "d205cd9955544af847391631f674e6e4a23327391c5814df44c258bce10cff1b",
+    "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank0_u_minusone.sing": "dcb99925cb1fb26e1dd9172477f0b5bbfa6d22534f9bb6b3f15d76dca3f989c4",
+    "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank0_u_zero_S_zero.sing": "87f57ff9c5806f5f792f6864300bfb47027680e2d80ec03d8d18dcdc14405047",
+    "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction/rank0_u_zero_S_rankone.sing": "d1f00c479c719e2df12267c8612d801818c790f35478310efa1059d7920a450f",
+    "certificates/scalar_quarter_zero_commutators_line_Q02_excluded/rankone_aa.sing": "25ce2cafa7c5fec9238cf2ca0f3d6714d74a20bae649e919f5cfd629aa6761bf",
+    "certificates/scalar_quarter_zero_commutators_line_Q02_excluded/ranktwo_ab.sing": "a6cc21c3d80a8575922e70a78621d7cb1d6444359d7da51563233417f50e416e",
+    "certificates/scalar_quarter_zero_commutators_line_Q01_excluded/abfront.sing": "93d14995e303a93b8fb7a7b6eacdd5b17ecee97dd9249d992c5419f9b213bdd7",
+    "certificates/scalar_quarter_zero_commutators_line_Q01_excluded/aafront.sing": "5bd9d3fdd952306a728db88d43c0786805a3bcde8d2c249b2a8df53eda2fef96",
+    "certificates/scalar_quarter_zero_commutators_line_Q01_excluded/v16one_v15zero.sing": "7d58fececa901b378fe0cc1e55d20573127bfdde32ba267be5fed67970a701b7",
+    "certificates/scalar_quarter_zero_commutators_line_Q01_excluded/v16zero_v15zero.sing": "099d5b08d77d3ab175310d2cb8dc8c26b36931baead83649f96faf460ece078c",
+    "certificates/scalar_quarter_zero_commutators_line_Q01_excluded/v16zero_v15one_PfSSone.sing": "9421ee710650be5d8d2a2c23a12ee51b8332d2924bb2cec3f796a8b2e7d69551"
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Independent audits and novelty searches pending.",
+    "Lowlength/empty base and global AS4 classification remain incomplete."
+  ]
+}

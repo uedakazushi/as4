@@ -1,0 +1,44 @@
+\subsection{自己対合零の四成分で平方係数が消える境界}
+\label{subsec:minus-zero-rank-five-four-zero-square}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-zero-square}
+定理\ref{thm:minus-zero-rank-five-four-zero-cross}の候補で $\beta\gamma=0$ とする。
+$I^2=-1$ を固定する。同定理の二交換のもとで全候補を重複なく
+\[
+ \beta=0,\qquad t=I(R-1)/R,\qquad R(R^2-1)(R^2+1)\zeta\ne0
+\]
+に取れる。このとき AS 正則性は
+\[
+ (R+1)\zeta+I(R-1)\ne0
+\]
+と同値である。除外点では全ての $n\ge1$ で $\dim A_{3n}\ge 2^n$。
+従って各許容 $R$ でちょうど一点を除く全ての $\zeta\in k^\times$ が正則である。
+正則点はこの正規形の $(R,\zeta)$ によって分類され、自己同型群は $k^\times$、
+単冪元は恒等元のみ、中央化群は全群である。
+\end{theorem}
+\begin{proof}
+列交換は二つの平方係数の零条件を交換する。両方が零となる点は対象の
+階数二混合支持の条件に反する。$\beta=0$ のとき
+$t=\pm I(R-1)/R$ であり、行交換はこの符号を交換する。正符号を取れば
+$\gamma=-(R-1)^2(R^2+1)/(2R^2)$。従って表示した比がちょうど候補であり、
+四つの基底交換のうち選んだ配置と符号を保つものは恒等だけである。
+
+$\zeta=-I(R-1)/(R+1)$ では、双対生成元 $P$ から作る
+$O_P,I_P,T_P$ を定理\ref{thm:minus-zero-rank-five-three-generic-regular}と同様に取る。
+$\mathbb Q(I)(R)$ 上で元の六対称評価列から順に核を取ると三空間の次元は $2,2,2$ である。
+$P\otimes T_P$ の自由な連結により各次数 $3n$ の下界を得る。
+元の関係は $R(R^2-1)(R^2+1)\ne0$ で特異性を持たず階数六のため、各次数で
+関係行列の特殊化によりこの下界は全ての許容 $R$ に及ぶ。
+
+補集合では以前の生成元 $x,y,P,Q$ に対し $z=z'=P$、$F$ の追加生成元を $Q$ とする。
+\[
+ w_1=\frac{(R-1)(R-I)}{2R}x-P+Q,\qquad
+ w_2=-\frac{(R-1)(R+I)}{2R}x+\frac{(R-1)(R-I)}{2R}y+Q .
+\]
+$E,F,\langle y,w_1\rangle,\langle P,w_2\rangle$ を四平面に取る。
+純混合関係二本は定理\ref{thm:minus-zero-rank-five-four-zero-cross}の多項式行列のままである。
+再現検証器は $R,\zeta,R\pm1,R\pm I,(R+1)\zeta+I(R-1)$ を反転した環で
+$x,y,P$ の左右乗法の階数三、四平面の右積の階数五を小行列式の分子から確認する。
+$x^2=y^2=P^2=0$ と四コロン包含も同じ評価列で検証できる。
+二つの点が一致する場合を含む定理\ref{thm:minus-zero-rank-five-complement-three-koszul}
+の議論により全点が AS 正則となる。同型と群は上の正規形の一意性と前定理から従う。
+\end{proof}

@@ -1,0 +1,86 @@
+\subsection{二直線に分かれる Klein 層の二つの標準形}
+\label{subsec:scalar-minus-three-reducible-klein-charts}
+
+反転偶、スカラー中山 $-I$、三交換子で、$\mathbb P(P)$ と Klein 二次曲面の交わりが
+異なる二直線の和の場合を扱う。各直線を $x\wedge H_x,y\wedge H_y$ とすると
+二つの旗の共通平面は $\pi=\langle x,y\rangle=H_x\cap H_y$ である。
+実際、頂点か三空間が共通なら $P$ 全体が Klein 二次曲面に含まれてしまう。
+$z\in H_x\setminus\pi$, $d\in H_y\setminus\pi$ で基底を補えば
+$P=\langle x\wedge y,x\wedge z,y\wedge d\rangle$ であり、
+元生成元を $a,b,c,d$ の順に書くと交代関係は
+\[
+                 [a,d]=[b,c]=[c,d]=0
+\]
+となる。以下の両表示で対称関係は、$\eta$ の三成分を対称テンソルにしたものである。
+
+\paragraph{各旗からの直和分解.}
+$B_x=\eta(x,-)$ とおく。二重直線の場合に用いた
+$\eta(\ker B_x,H_x)\subset(\operatorname{im}B_x)^\perp$ と
+$\operatorname{rank}(B_x|_{H_x})\ge2$ は旗 $x\wedge H_x$ だけから従う。
+$B_x$ の階数が三なら、核は $H_x$ 外の直線 $ke$ で、$\eta(e,H_x)=0$ である。
+また $\eta(e,e)\ne0$ であり、そうでなければ $e$ は全行列の共通核になる。
+階数二なら $\ker B_x\cap H_x=ke$ は $kx$ と異なり、
+$\eta(e,e)\ne0$ である。前節の議論通り $\eta(e,W)$ は
+$(\operatorname{im}B_x)^\perp=k\eta(e,e)$ に含まれる。
+従って両方の階数で $e$ は旗から復元され、
+$W=ke\oplus\ker\eta(e,-)$ に関して $\eta$ の交差項が全て消え、$x$ は後者に入る。
+$e$ だけの符号を変える反射は $\eta$、従って曲率と $P$ を保つ。$x$ を固定するので
+もう一つの頂点 $ky$ も保つ。$\operatorname{rank}\eta(y,-)\ge2$ より $ke\ne ky$ なので
+$y\in\ker\eta(e,-)$ である。特に $e\notin\pi$ となる。
+
+階数二なら定義から $e\in H_x\setminus\pi$ である。
+階数三なら $e\in H_y\setminus\pi$ である。実際、$e\notin H_x$ であり、反射は $H_y$ を保つ。
+$e\notin H_y$ なら $H_y$ が反射の正固有空間 $H_x$ に含まれてしまう。
+両頂点がともに階数三なら二つの復元線は反対の三空間に属し異なる。
+各反射は相手の旗とその復元線も保つので、相手の線を固定する。
+すると $B_x$ は二つの復元線を消して階数二以下となり矛盾する。
+
+\paragraph{両頂点が階数二の場合.}
+二つの復元線を順に第三、第四基底に取る。両反射は互いの復元線を固定するので、表示は
+\[
+ \eta=\begin{pmatrix}
+ p&q&0&0\\ q&r&0&0\\0&0&s&0\\0&0&0&t
+ \end{pmatrix},\qquad
+ pr=q^2,\quad ps=qs=qt=rt=0 .
+\]
+内積を並置で表した。残りの交代三方向 $14,23,34$ 上の曲率は、全体符号の選択を除き
+$\operatorname{diag}(pt,rs,st)$ である。よって三成分は全て非零である。
+$p,q$ は独立で、$s\perp p,q$ と $rs\ne0$ より $p,q,r$ は基底となる。
+第三・第四基底のスカラーで $rs=pt=1$ にできる。
+$p,q,r$ の Gram 行列を
+\[
+ M=\begin{pmatrix} A&B&C\\B&C&D\\ C&D&E\end{pmatrix}
+\]
+とすれば、$s=M^{-1}e_3$, $t=M^{-1}e_1$ がこの基底による成分であり、必要な条件は
+\[
+                    \det M\ne0,\qquad BD-C^2\ne0 .
+\]
+後者は $(\det M)st\ne0$ にほかならない。
+
+\paragraph{二頂点が階数三と階数二の場合.}
+$x$ を階数三とし、その復元線を $kd$ とする。$\ker B_x=kd$ であり、
+$s=\eta(d,d)\ne0$ とおくと、$B_x:H_x\to D_0$ は正規空間 $D_0$ への同型である。
+$z=B_x^{-1}s\in H_x$ とする。$y\wedge d\in P$ より
+$s\perp\eta(y,H_x)$ で、$x\wedge y\in P$ より
+$\langle B_x(h),\eta(y,z)\rangle=\langle s,\eta(y,h)\rangle=0$ だから
+$\eta(y,z)=0$ となる。$q=\eta(x,y)$ と $r=\eta(y,y)$ は独立である。
+実際、$\eta(y,d)=0$ かつ $\operatorname{rank}(\eta(y,-)|_{H_y})\ge2$ である。
+よって $z\notin\pi$ となり、残る標準形は
+\[
+ \eta=\begin{pmatrix}
+ p&q&s&0\\ q&r&0&0\\s&0&t&0\\0&0&0&s
+ \end{pmatrix},\qquad
+ pr=q^2,\quad pt=s^2,\quad qs=rs=qt=0 .
+\]
+ここで $p,q,s$ は基底である。その Gram 行列と残る二列の座標は
+\[
+ M=\begin{pmatrix} A&B&C\\B&D&0\\ C&0&E\end{pmatrix},\qquad
+ r=M^{-1}(D,F,0)^{\mathsf T},\qquad t=M^{-1}(E,0,G)^{\mathsf T}.
+\]
+残り三方向上の曲率は
+$\left(\begin{smallmatrix}C&0&E\\0&rt&0\\E&0&G\end{smallmatrix}\right)$ なので必要条件は
+\[
+              (\det M)(CG-E^2)(rt)\ne0 .
+\]
+どちらの表示でも、記した開条件で交代核の次元と対称ブロックの階数はともに三で、
+$\eta$ に共通核はない。

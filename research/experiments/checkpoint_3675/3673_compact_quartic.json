@@ -1,0 +1,10 @@
+{
+  "c": "u-d-1",
+  "rho": "4*c-d^2",
+  "L": "2*c-d*(w-2)",
+  "Gamma": "8*c*(c-d)*(w-4)-L^2",
+  "Sigma": "L^2+8*c*(d-4)*(w-4)",
+  "Pi": "4*c^2*(w-3)-4*c*d*(3*w-10)-8*c*(w-2)*(w-4)+d^2*(3*w^2-12*w+4)",
+  "polynomial": "Gamma*(w-4)^2*l^4+4*w*L*rho*(w-4)^2*l^3+2*w*rho*Pi*(w-4)*l^2-4*w^2*L*rho^2*(w-4)*l-w^2*rho^2*Sigma",
+  "status": "EXACT_MATCH_FRESH_ELIMINANT"
+}

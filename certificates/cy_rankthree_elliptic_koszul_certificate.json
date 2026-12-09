@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "scope": "All constant rank-two pencils are Koszul, including the previously unresolved three-distinct-conic-eigenvalue type.",
+  "universal_curve_equation": "s**2*(alpha1*beta2 - alpha2*beta1) - s*t*(-2*alpha1*gamma2 + 2*alpha2*gamma1) + t**2*(beta1*gamma2 - beta2*gamma1)",
+  "universal_determinant_identity": "2detM=kappa2*s²-2kappa1*s*t+kappa0*t²",
+  "graph_checks": [
+    "Both polar equations on the kernel partner; symmetry gives the inverse map.",
+    "All four universal Segre relations vanish identically.",
+    "The remaining four graph relations are u or v times a polar equation."
+  ],
+  "covering_representatives": {
+    "B": [
+      [
+        "a",
+        "0",
+        "b"
+      ],
+      [
+        "0",
+        "c",
+        "0"
+      ],
+      [
+        "b",
+        "0",
+        "a"
+      ]
+    ],
+    "eigenvalues": [
+      "(a + b)**(-2)",
+      "(a - b)**(-2)",
+      "c**(-2)"
+    ],
+    "domain": "c*(a²-b²)*a*b*(c²-(a+b)²)*(c²-(a-b)²)!=0",
+    "branch_quartic": "-a**2*u**2*v**2 - a*b*u**4 - a*b*v**4 - b**2*u**2*v**2 + c**2*u**2*v**2",
+    "branch_discriminant": "16*a**2*b**2*(a - b - c)**2*(a - b + c)**2*(a + b - c)**2*(a + b + c)**2"
+  },
+  "geometric_proof": "The degree-two projection is branched at the transverse intersection of the two smooth conics, hence has a smooth connected genus-one source; L=O(1,1) hasdegree4.",
+  "primary_source": {
+    "author": "A. Polishchuk",
+    "title": "Noncommutative two-tori with real multiplication as noncommutative projective varieties",
+    "url": "https://arxiv.org/abs/math/0212306v1",
+    "doi": "10.1016/j.geomphys.2003.11.007",
+    "locators": [
+      "Convention before section1: arbitrary field except section2.1.",
+      "Proposition2.3: positive line-bundle degrees verify the hypotheses.",
+      "Theorem2.4(a),(c): M=4,N=2 implies degree-one generation and Koszulity."
+    ],
+    "checked_from_primary_pdf": true
+  },
+  "all_degree_identification": "D surjects onto the twisted homogeneous coordinate ring; both have dimension4n for every n>0, hence are isomorphic.",
+  "original_regularity": "For every constant pencil, A is AS4 iffdetH4(b)!=0.",
+  "limitations": [
+    "The three-distinct-type original coefficient orbits are not yet written here.",
+    "Rank-dropping pencils and the global classification remain.",
+    "Independent audit and novelty search pending."
+  ]
+}

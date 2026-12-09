@@ -1,0 +1,113 @@
+\clearpage
+\section{残余一点層の被約基点・分解可能交換子への帰着}
+\begin{lemma}\label{lem:four-quadrics-quadratic-socle-length}
+四つの独立二次式が張る $K\subset k[x_0,x_1,x_2,x_3]_2$ の基点スキームが非空有限であるとする。
+$q_0\notin K$ は二次式で、$Vq_0\subset(K)_3$ とする。
+このとき基点スキームの長さは三以上である。
+\end{lemma}
+\begin{proof}
+$K$ の三元を二次正則列に選び、第四元を $q$ とする。
+$B$ を三元で割った一次元完全交差、$\ell$ を全支持点で非零となる正則一次式とする。
+補題~\ref{lem:five-quadrics-finite-length-bound} の証明と同じく
+\[
+ A=B/(\ell-1),\quad \dim A=8,\quad
+ \dim(F_0,F_1,F_2,F_3)=(1,4,7,8),\quad
+ D=\operatorname{gr}A=B/(\ell)
+\]
+を得る。$D$ は三変数三二次式の Artin 完全交差である。
+$F_2A$ を零化する非零汎関数 $\lambda$ の乗法対合は非退化であり、
+非零イデアルは $F_2A$ に含まれない。
+
+$\ell q_0\in(K)_3$ なので、$B$ で $\ell q_0=mq$、$m\in B_1$ と書ける。
+脱斉次化後は $q_0=mq$ である。
+$m$ の像が $F_0A$ に入れば $q_0$ は $q$ の定数倍となり、$B_2\to A$ の単射性から $q_0\in K$ に反する。
+従って $\bar m\in D_1$ は非零である。
+任意の $v\in B_1$ に対し同様に $vq_0=m_vq$、$m_v\in B_1$ と書けるので、
+\[
+ mv-m_v\in\operatorname{Ann}_A(q)\cap F_2A.
+\]
+これらの $F_2/F_1=D_2$ への像は $\bar m D_1$ 全体を張る。
+
+非零一次式による $D_1\to D_2$ の乗法階数は二以上である。
+もし核が二次元以上なら、二つの独立一次式 $u,v$ に対して
+$\bar m u,\bar m v$ が三つの定義二次式の空間に属する。
+その二元を第三元 $r$ で基底に拡張すると、定義イデアルは $(\bar m,r)$ に含まれ高さ二以下となり、
+完全交差の高さ三に反する。
+従って $\dim(\operatorname{Ann}_A(q)\cap F_2A)\ge2$ である。
+この零化イデアルは非零なので $F_2A$ の外にも元を持ち、全次元は三以上となる。
+最後に、$q$ の乗法写像の核と余核は同次元であり、
+\[
+ \operatorname{length}Z(K)=\dim A/(q)=\dim\operatorname{Ann}_A(q)\ge3
+\]
+となる。
+\end{proof}
+
+\begin{lemma}\label{lem:five-quadrics-line-pencil-two-syzygies}
+$U\subset\operatorname{Sym}^2V$ は五次元、$S\subset V$ は二次元とする。
+$U$ の直線 $Z(S)$ への制限像が正確に一次元であり、
+全ての $0\ne\ell\in S$ に対し $\dim(U\cap\ell V)\le1$ なら、
+$U$ の一次シジジー空間は正確に二次元である。
+直線上の二次式の被約性を仮定しない。
+\end{lemma}
+\begin{proof}
+$U_0=U\cap SV$ は四次元、$SV$ は七次元なので、各 $\ell$ で交差次元は正確に一である。
+$Q=SV/U_0$ と置くと、乗法は $\mathbb P(S)$ 上の定階数全射
+\[
+ V\otimes\mathcal O\longrightarrow Q\otimes\mathcal O(1)
+\]
+を与える。核は $\mathcal O(-3)$ なので、原始三次の $V$ 値多項式で生成される。
+その四係数は $V$ を張る。
+張る空間が $r<4$ 次元なら、独立な $r-1$ 行の余因子から次数 $r-1\le2$ の非零多項式核を得る。
+他の行も有理関数体上で同じ行空間に入るので、これは全写像の核となり、
+$\mathcal O(-3)$ の最小次数に反する。
+
+従って $S=\langle a,d\rangle$ とし、$V,Q$ の基底を選んで乗法行列を
+\[
+ M_a=\begin{pmatrix}1&0&0&0\\0&1&0&0\\0&0&1&0\end{pmatrix},\qquad
+ M_d=\begin{pmatrix}0&1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix}
+\]
+とできる。これは三次核の係数比較によるもので、二点支持の乗法行列の証明と同じである。
+$e_0,\ldots,e_3$ を $V$ の対応する基底とすると、$B=\operatorname{Sym}(V)/(U_0)$ で
+\[
+ de_0=ae_3=0,\qquad Q_j=ae_j=de_{j+1}\quad(j=0,1,2)
+\]
+となる。可換性を使うと全十二積 $Q_je_i$ が零となる。
+まず $i=0,3$ は最初の二関係から従い、残る六積は隣接する二表示を交換してこれらへ帰着する。
+従って $VU_0=(S)_3$ である。
+両辺の次元は $4\cdot4=20-4=16$ なので、乗法は同型であり $U_0$ の一次シジジーは零である。
+
+$U=U_0+kq$ とし、一次シジジーの $q$ の係数を $h$ とする。
+直線へ制限して $\bar h\bar q=0$、$\bar q\ne0$ より $h\in S$ である。
+逆に任意の $h\in S$ に対し $hq\in(S)_3=VU_0$ は一意に表示される。
+従ってシジジー空間は $S$ と同型で、次元は二である。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-one-point-reduced-decomposable-reduction}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持の目標 AS 正則代数について、
+基点スキームは単純点であり、唯一の交換子関係は分解可能である。
+シジジー支持次元は三または四である。
+\end{theorem}
+\begin{proof}
+定理~\ref{thm:scalar-quarter-one-point-local-length-reduction} により、基点の長さは一または二である。
+まず交換子が非分解可能であると仮定する。
+精密階数定理により $SS$ は階数四で、根基に沿う混合行列 $O_0$ はその非零交換子の倍数となり可逆である。
+$K=\operatorname{im}(w_{SS})$、$U=K\oplus kq_0$ とする。
+一般収縮の四成分における $q_0$ の係数は $O_0x$ であり、これらは $V$ を張る。
+従って $Vq_0\subset(K)_3$ である。
+任意の射影点の近傍で非零一次式を可逆にすれば $q_0\in(K)$ となるので、
+$Z(K)=Z(U)$ がスキームとして成立する。
+前の socle 補題からその長さは三以上となり矛盾する。よって交換子は分解可能である。
+
+長さ二と仮定し、その一意の接線の一次消滅空間を $S$ とする。
+$U$ の直線への制限は平方の倍数なので一次元以下であるが、零なら直線全体が基点となるため、正確に一次元である。
+定理~\ref{thm:scalar-quarter-one-point-plane-net-stratum-complete} により、
+全 $0\ne\ell\in S$ で $\dim(U\cap\ell V)\le1$ となる。
+直前の直線束補題により一次シジジーは二次元である。
+しかし定理~\ref{thm:scalar-quarter-one-point-two-syzygy-support-excluded} は
+一次シジジー次元三以上を要求するので矛盾する。
+従って長さ一、すなわち単純点だけが残る。
+シジジー支持次元の主張も同じ定理から従う。
+\end{proof}
+一点層の全排除はまだ主張しない。
+単純基点と分解可能交換子を持つ三・四次元シジジー支持の全持ち上げ、
+独立監査、新規性と全体分類が残る。

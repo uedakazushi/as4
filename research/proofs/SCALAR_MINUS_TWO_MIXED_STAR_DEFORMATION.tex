@@ -1,0 +1,45 @@
+\subsection{二交換子の混合階数三で対称射影が一点因子をもつ場合}
+\label{subsec:scalar-minus-two-mixed-star-deformation}
+
+$\nu=-I$、二交換子、混合階数三とする。
+反転奇作用素の半単純 $1+3$ 分解を $V=kv\oplus H$ とし、
+対称射影が $v\odot V$ 全体の場合の同型類はただ一つである。
+$H=\langle x,y,z\rangle$ として、その表示は
+\[
+ vx+xv=vy+yv=vz+zv=0,\qquad
+ [x,y]=v^2,\qquad [x,z]=[y,z]=0
+\]
+である。
+
+実際、$M=v\odot H$ とし、対称側を $M,kv^2$、交代側を
+$\bigwedge^2H,v\wedge H$ の順に並べる。$H$ の面積三形式で $M$ と
+$\bigwedge^2H$ を双対にし、全体をスカラー倍すると、二対二行列は
+\[
+ \begin{pmatrix}
+ D&b&I&0\\ b^{\mathsf T}&c&0&0\\ I&0&0&0\\0&0&0&D
+ \end{pmatrix}
+\]
+である。上左は一般対称行列で、右下の $D$ は
+$C_{vi,vj}=S_{vj,iv}-S_{vv,ij}=D_{ij}$ から従う。
+最初と第三の三空間の和に制限すると常に非退化である。
+残る四次 Schur 補行列は $\operatorname{diag}(c,D)$ なので、階数六は $c=D=0$ に等しい。
+四次元の対称射影の条件は $b\ne0$ となる。従って $v$ は全 $H$ と反可換で、
+$H$ 内の交換子は固定の非零交代二形式 $\omega$ の値に $v^2$ を掛けたものとなる。
+これは三次元の階数二形式なので、表示した基底を取れる。
+
+$v^2$ は全生成元と可換である。$v$ を三つの $H$ 文字の左へ動かし、
+$yx$ を $xy-v^2$ にする順序付けでは、$v^2$ の中心性と $v$ の二度の符号交換により
+全三次重なりが解消する。PBW 基底と所定の Hilbert 級数を得る。
+上記の四巡回不変トップは二対二で階数六、一対三で階数四であり、
+Koszul 双対の次元と比較して四次元 AS 正則性、中山 $-I$ が従う。
+
+全自己同型は $v\mapsto\alpha v$ と $H$ 上の $G$ で
+$G^{\mathsf T}\omega G=\alpha^2\omega$ を満たすものである。
+必要性はトップから回収される固有空間分解と六関係から、十分性は同じ関係から従う。
+$H=\langle x,y\rangle\oplus kz$ で
+$G=\left(\begin{smallmatrix}P&0\\ u&d\end{smallmatrix}\right)$
+と書くと、条件は $\det P=\alpha^2$, $d\ne0$ で $u$ は任意である。
+単冪共役類は恒等を含め四つである。$\alpha=d=1$ で、$P=I$ なら
+$u=0$ と非零の二類、$P$ が二次単冪 Jordan ブロックなら
+$u$ の $\operatorname{row}(P-I)$ を法とする像が零か非零かの二類となる。
+後者の商の非零元の倍率は $d$ の共役作用で変えられる。

@@ -1,0 +1,6 @@
+from pathlib import Path
+proof='research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_DOUBLE_CUBIC_KFIVE_ALL_CLOSED_AS_EXCLUSION'
+p=Path(proof+'.tex');s=p.read_text().replace('一般の係数面、他の $P=0$ chart、全AS4の分類は未完であり、独立監査と新規性調査も未了である。','凍結した既存結果は研究主張750（零係数）、777（$\\tau=4$）、780（$\\tau=2$）、785（固定六表示）である。\\par\n一般の係数面、他の $P=0$ chart、全AS4の分類は未完であり、独立監査と新規性調査も未了である。');p.write_text(s)
+p=Path('work/7719_fixed_kappa5_source_membership_proved_methods.tex');s=p.read_text();s=s.replace('係数整域上の一様な行射影と単元消去の全データ逆照合','係数行射影と固定二重根係数の全閉排除');s=s.replace('本資料は分類研究の補助計算である。正式成果は788件のままであり、元の三つの一次条件の全域必要性と完全分類は未完である。','本資料は分類研究の補助計算と固定係数の証明をまとめる。末尾の定理で元の第一形式の固定係数 $\\kappa=5,1/5$ の選択チャートを排除する。一般係数面と完全分類は未完である。');s=s.replace('固定係数のAS排除、他のチャート、全パラメータの必要性と完全分類は未完であり、\n正式AS成果数は七百八十八件のままである。','この段階では固定係数のAS排除はまだ得られていなかった。\n次節では元の式へ直接戻り、この固定係数についての論理を閉じる。');s=s.replace('\\end{document}','\\clearpage\n\\input{'+proof+'}\n\\end{document}');Path('work/7753_fixed_kappa5_original_AS_exclusion.tex').write_text(s)
+p=Path('as4_plan_ja_20261024_v1.tex');s=p.read_text();s=s.replace('元AS問題から物理データまでの全帰着、対象式の定義と必要性の監査を続ける。\n固定係数のAS排除や完全分類は、この係数加群の所属結果だけでは結論しない。','この係数加群の所属結果の後、以下では元の式から出発する別の証明を与え、\n固定係数の選択チャートのAS排除へ進む。');s=s.replace('\\end{document}','\\clearpage\n\\input{'+proof+'}\n\\end{document}');p.write_text(s)
+print('NEW_PDF_SOURCES_PREPARED')

@@ -1,0 +1,795 @@
+{
+  "status": "PASS_ENTIRE_DOUBLE_R2_COEFFICIENT_CURVE_ALL_CLOSED_ORIGINAL_CANDIDATES_NON_AS",
+  "all_T_original_kernel": {
+    "all_t_full_kernel_dimension": 12,
+    "constant_unit_pivots": 54,
+    "global_N_is_full_kernel_at_every_t": true,
+    "free_rows": [
+      26,
+      34,
+      39,
+      43,
+      46,
+      52,
+      54,
+      55,
+      57,
+      60,
+      61,
+      65
+    ],
+    "pivot_columns": [
+      48,
+      5,
+      4,
+      8,
+      38,
+      42,
+      13,
+      23,
+      27,
+      28,
+      22,
+      31,
+      35,
+      37,
+      30,
+      1,
+      53,
+      9,
+      45,
+      7,
+      11,
+      40,
+      33,
+      17,
+      3,
+      20,
+      50,
+      64,
+      21,
+      29,
+      25,
+      49,
+      2,
+      19,
+      12,
+      10,
+      36,
+      62,
+      14,
+      47,
+      24,
+      16,
+      6,
+      51,
+      63,
+      18,
+      59,
+      44,
+      0,
+      15,
+      58,
+      32,
+      41,
+      56
+    ]
+  },
+  "first_original_generic_membership": {
+    "all1365_original_rows_for_five_PL_identities": true,
+    "all1365_original_rows_for_extra_source_identity": true,
+    "first_D_degree": 98,
+    "extra_D_degree": 93,
+    "source_union_generic_rank_at_most1128": true
+  },
+  "first_all_closed_necessity": {
+    "all_old_membership_denominator_factors_except_tau0_2_4_covered_by_positive_rank1128": true,
+    "covered_factor_degrees": [
+      1,
+      2,
+      12,
+      74
+    ],
+    "all_closed_original_Punit_candidates_satisfy_regular_five_rows_for_tau_not0_2_4": true
+  },
+  "global_regular_five_linear_space": true,
+  "second_generic_membership_and_rank_upper": {
+    "four_original_PL_memberships_all210_rows": true,
+    "all435_source_rank_at_most194_by_sixteen_independent_row_kernels": true,
+    "generic_rank194_positive_minor": true,
+    "all195_source_and_augmented_target_minors_vanish": true,
+    "small_D_degree": 99
+  },
+  "second_closed_positive_cover": {
+    "all_finite_second_step_exception_factors_except_tau81over8_covered_by_actual_source_rank194": true,
+    "covered_factor_degrees": [
+      1,
+      2,
+      4,
+      6,
+      6,
+      7,
+      8,
+      9,
+      55,
+      2
+    ],
+    "parameter_content_divisions_not_assumed_at_closed_values": true,
+    "regular_chart_at_H_roots_verified": true
+  },
+  "tau81over8_closed": {
+    "five_linear_ideal_lifts_all155_coefficients_recomputed": true,
+    "all_closed_tau81over8_original_candidates_in_simple_plane": true
+  },
+  "entire_simple_marked_plane_closed": {
+    "all_closed_tauunit_Punit_simple_plane_candidates_satisfy_two_auxiliary_conics": true,
+    "both_P_times_auxiliary_quadric_identities_all21_rows": true,
+    "all195_source_rank_upper17_by_four_independent_row_kernels": true,
+    "quadratic_denominator_roots_covered_by_positive_rank17": true,
+    "conic_pencil_determinant_recomputed": "-21609*tau**2*(tau - 4)*(36*lam - tau + 4)*(576*lam - 8*tau - 17)*(576*lam - 8*tau + 81)/549755813888",
+    "pencil_last_two_roots_separated_by49_over288": true,
+    "auxiliary_complete_intersection_finite_flat_length4_for_tau_not0_4": true,
+    "all_closed_points_in_formal764_simple_marker_image_closure": true,
+    "all_closed_simple_plane_candidates_non_AS_by764": true
+  },
+  "tau2_original_linear_reductions": {
+    "original_three_PL_identities_all1365_rows": true,
+    "two_iterated_stages_each_two_necessary_linear_forms": true,
+    "second_stage_rows": [
+      495,
+      210
+    ],
+    "all_tau2_original_Punit_candidates_in_five_free_model": true
+  },
+  "tau2_all_original_projective_candidates": 6,
+  "tau2_candidate_scheme_six_reduced_points": true,
+  "tau2_all45_GB_critical_pairs_recomputed": true,
+  "tau2_all_degree5_and6_P_times_GB_memberships_recomputed": true,
+  "tau2_four_rational_points_in_764_Z": true,
+  "tau2_extra_quadratic_coefficients": [
+    "800",
+    "-680",
+    "289"
+  ],
+  "tau2_extra_two_growth": {
+    "status": "PASS_BOTH_EXTRA_TAU2_CANDIDATES_NON_AS_A4_37",
+    "field_modulus": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "fixed_Nakayama_sign_plus_i": true,
+    "two_kappa_roots_checked_separately": true,
+    "all495_original8Pfaffians_checked": true,
+    "candidates": [
+      {
+        "kappa_sign": 1,
+        "kappa_coefficients": [
+          "20/17",
+          "0",
+          "20/17"
+        ],
+        "top12_original_V": [
+          [
+            "-1",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "-4/17",
+            "0",
+            "-4/17"
+          ],
+          [
+            "12/17",
+            "0",
+            "-12/17"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "1/2",
+            "0",
+            "1/2"
+          ],
+          [
+            "0",
+            "6/17",
+            "0",
+            "-2/17"
+          ],
+          [
+            "6/17",
+            "0",
+            "2/17"
+          ],
+          [
+            "20/17",
+            "0",
+            "20/17"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "-1"
+          ]
+        ],
+        "original_P": [
+          "0",
+          "0",
+          "0",
+          "1024/4913"
+        ],
+        "relations": [
+          [
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "-1"
+            ],
+            [
+              "0",
+              "-1"
+            ],
+            []
+          ],
+          [
+            [],
+            [
+              "34"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "8"
+            ],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "-34"
+            ],
+            [
+              "8",
+              "0",
+              "8"
+            ],
+            [
+              "0",
+              "8"
+            ],
+            [
+              "0",
+              "0",
+              "40"
+            ],
+            [
+              "89",
+              "0",
+              "89"
+            ],
+            [
+              "0",
+              "40"
+            ],
+            [
+              "40",
+              "0",
+              "40"
+            ],
+            [
+              "0",
+              "34",
+              "0",
+              "34"
+            ]
+          ],
+          [
+            [],
+            [],
+            [
+              "34"
+            ],
+            [],
+            [],
+            [
+              "8"
+            ],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "34"
+            ],
+            [
+              "0",
+              "8",
+              "0",
+              "-8"
+            ],
+            [
+              "8"
+            ],
+            [
+              "0",
+              "40"
+            ],
+            [
+              "0",
+              "-81",
+              "0",
+              "-89"
+            ],
+            [
+              "40"
+            ],
+            [
+              "0",
+              "40",
+              "0",
+              "-40"
+            ],
+            [
+              "0",
+              "0",
+              "-34"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "-1"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "4"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "-4"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "17"
+            ],
+            [
+              "-4"
+            ],
+            [
+              "0",
+              "-4",
+              "0",
+              "8"
+            ],
+            []
+          ]
+        ],
+        "dimensions": {
+          "3": 20,
+          "4": 37
+        },
+        "seconds": 4.259830262992182
+      },
+      {
+        "kappa_sign": -1,
+        "kappa_coefficients": [
+          "20/17",
+          "0",
+          "-20/17"
+        ],
+        "top12_original_V": [
+          [
+            "-1",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "4/17",
+            "0",
+            "4/17"
+          ],
+          [
+            "12/17",
+            "0",
+            "12/17"
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            "1/2",
+            "0",
+            "-1/2"
+          ],
+          [
+            "0",
+            "2/17",
+            "0",
+            "-6/17"
+          ],
+          [
+            "6/17",
+            "0",
+            "-2/17"
+          ],
+          [
+            "20/17",
+            "0",
+            "-20/17"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "-1"
+          ]
+        ],
+        "original_P": [
+          "0",
+          "-1024/4913"
+        ],
+        "relations": [
+          [
+            [
+              "1"
+            ],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "-1"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            [],
+            [],
+            [],
+            []
+          ],
+          [
+            [],
+            [
+              "289"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "-68"
+            ],
+            [
+              "-68",
+              "0",
+              "-68"
+            ],
+            [
+              "0",
+              "-162",
+              "0",
+              "162"
+            ],
+            [
+              "0",
+              "-289"
+            ],
+            [],
+            [
+              "0",
+              "-68"
+            ],
+            [
+              "-486",
+              "0",
+              "178"
+            ],
+            [],
+            [
+              "0",
+              "-178",
+              "0",
+              "-162"
+            ],
+            [
+              "-162",
+              "0",
+              "162"
+            ],
+            []
+          ],
+          [
+            [],
+            [],
+            [
+              "289"
+            ],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "68"
+            ],
+            [
+              "0",
+              "68",
+              "0",
+              "68"
+            ],
+            [
+              "162",
+              "0",
+              "162"
+            ],
+            [
+              "0",
+              "0",
+              "289"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "68"
+            ],
+            [
+              "0",
+              "486",
+              "0",
+              "-178"
+            ],
+            [],
+            [
+              "-162",
+              "0",
+              "178"
+            ],
+            [
+              "0",
+              "162",
+              "0",
+              "-162"
+            ],
+            [
+              "-289"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [
+              "17"
+            ],
+            [],
+            [],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "-4"
+            ],
+            [],
+            [],
+            [],
+            [
+              "8",
+              "0",
+              "-4"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "4"
+            ],
+            [
+              "0",
+              "0",
+              "-4"
+            ],
+            []
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [
+              "289"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-136"
+            ],
+            [
+              "136",
+              "0",
+              "-136"
+            ],
+            [
+              "0",
+              "16",
+              "0",
+              "-324"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-289"
+            ],
+            [],
+            [
+              "0",
+              "0",
+              "0",
+              "-136"
+            ],
+            [
+              "-16",
+              "0",
+              "-292"
+            ],
+            [],
+            [
+              "0",
+              "-16",
+              "0",
+              "-356"
+            ],
+            [
+              "16",
+              "0",
+              "-324"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "-289"
+            ]
+          ],
+          [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [
+              "1"
+            ],
+            [],
+            [],
+            []
+          ]
+        ],
+        "dimensions": {
+          "3": 20,
+          "4": 37
+        },
+        "seconds": 4.297941948010703
+      }
+    ],
+    "seconds": 8.558006487000966
+  },
+  "tau0_excluded_by_pinned_global_tzero_discriminant_theorem": true,
+  "tau4_outside_balanced_nondegenerate_stratum": true,
+  "all_closed_x5_y17over4_curve_AS_absence": true,
+  "actual_normalizer_orbit_six_coefficient_curves_AS_absence": true,
+  "both_Nakayama_signs": true,
+  "candidate_emptiness_claimed": false,
+  "independent_audit": "pending",
+  "novelty": "unsearched",
+  "full_AS4_complete": false,
+  "seconds": 50.902007160009816,
+  "scope": "ENTIRE firstI fixed double-root coefficient curve x=5,y=17/4,t²!=4, all closed t, both Nakayama signs, and its actual normalizer orbit of six coefficient curves xy=85/4,{x³,y³}={125,4913/64}: NO target AS algebras. All original candidates treated; tau2 exactly six reduced projective candidates (four in764Z, two outside eachH4=37). Not candidate emptiness or fullAS4 classification.",
+  "input_sha256": "fbfcd24b6556586c553d3a0f7da8818a2deeaeae3b4667a681f1e09d0445b865",
+  "pinned_files": 439,
+  "limitations": [
+    "The entire specified coefficient curve and its six actual normalizer translates, not the full double-root two-parameter surface.",
+    "At tau2 original candidates exist: exactly six reduced points; four closed-component points and two separate growth checks.",
+    "Generic membership identities and rank-extension proofs cover closed coefficient limits; generic pivot units are not assumed at exceptional roots.",
+    "Independent audit pending, novelty unsearched, formal proof-assistant verification and full AS4 classification remain open."
+  ]
+}

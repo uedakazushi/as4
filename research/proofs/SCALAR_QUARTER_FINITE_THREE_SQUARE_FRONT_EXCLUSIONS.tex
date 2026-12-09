@@ -1,0 +1,57 @@
+\clearpage
+\section{平方商を避ける全非零前面と四射影の排除}
+\begin{lemma}\label{lem:scalar-quarter-square-growth-front}
+$U$ の $c=d=0$ への像が $kb^2$ で、$U$ に $a^2$ と $ab$ の対称成分がないとする。
+原始巡回枠 $Z=(U,i\Lambda^2V)$ の交代行列 $C$ で、$K_{ab}$ 行が零なら、
+所要Hilbert級数のAS正則対象は得られない。
+この行の全係数線形式の行空間基底を $L_0,\dots,L_{r-1}$ とすると、全正則候補は
+\[
+L_0=\cdots=L_{j-1}=0,\qquad L_j=1
+\quad(0\le j<r)
+\]
+のどれかにトップ直線のスカラーで正規化できる。
+\end{lemma}
+\begin{proof}
+$K_{ab}$ 行が零なら、全関係の $c=d=0$ への像は $kb^2$ に含まれる。
+従って $k\langle a,b\rangle/(b^2)$ への全射が存在し、既述の二ブロック標準語から指数増大する。
+行が非零なら、基底線形式の最初の非零成分を一にすればよい。
+座標変数に関する係数行列を $F$、その非零簡約行基底を $B$、指定列を $I$ とすると
+\[
+B_{:,I}=I_r,\qquad F=F_{:,I}B
+\]
+を厳密検査する。従ってこれらの線形式は全行の消滅と正確に同値である。
+原始八次Pfaffianは四次、対称Pfaffian $P$ は三次なので、
+トップを $t$ 倍する際に $h$ を $t^{-3}$ 倍すれば $hP=1$ も保たれる。
+この正規化は代数の関係空間を変えない。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-finite-three-square-front-exclusions}
+中山 $\pm iI$、実交換子次元零の所要AS正則代数の対称射影は、次の四模型に一致しない。
+\[
+\begin{aligned}
+U^{C}_2&=\langle ac-b^2,bc-d^2,c^2,ad,bd,cd\rangle,\\
+U^{C}_3&=\langle ac-b^2,bc,c^2-d^2,ad,bd,cd\rangle,\\
+U^{D}_\epsilon&=\langle b^2-\epsilon ad,bc,ac,bd,(c-a)d,d^2\rangle,
+\qquad\epsilon=0,1.
+\end{aligned}
+\]
+\end{theorem}
+\begin{proof}
+全模型が前補題の対称射影条件を満たす。
+各十五核の自由座標正規化を用い、$K_{ab}$ 行の全係数線形式から取った基底は順に
+\[
+\begin{array}{c|l}
+U^C_2&v_0,\ v_2,\ v_3,\ v_{13}\\
+U^C_3&v_0,\ v_2,\ v_3-2v_{13},\ v_7-2v_{13}\\
+U^D_0&v_1,\ v_3,\ 2v_{10}+v_8,\ v_{11}+2v_{13}\\
+U^D_1&v_0+2v_{10}+v_8,\ v_1,\ v_2-v_{11}-2v_{13},\ v_3
+\end{array}
+\]
+となる。各模型の四つの順序付き非零場合に、原始八次主Pfaffian全体と $hP-1$ を代入する。
+有理数上の全十六回の厳密再実行は基底が正確に $\{1\}$ であること、
+全元入力の全列簡約が零であることを確認する。
+従って全非零前面は存在せず、残る零前面は指数商障害で排除される。
+座標正規化、線形行空間の両等式、零行における全関係の商像も原始行列で別途確認する。
+\end{proof}
+これで曲線的長さ三の三補空間模型は全排除される。
+含 $d$ 旗は次節で扱う。独立数学監査と新規性調査は未了である。

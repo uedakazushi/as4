@@ -1,0 +1,36 @@
+MODEL lambda1
+FULL_LINEAR_NULLITY 6
+SAMPLE_NULLITY 6
+N_MINOR 512
+UNIT_PIVOTS 45 REMAINDER 0
+M_MINOR 128
+SS_PF -8*(2*z0**2 - 2*z0*z2 + z0*z5 + 2*z1**2 + z1*z3 + 2*z2**2 + z2*z4)
+Q [4*z0, 4*z1, 4*z2, 2*z3, 2*z4, 2*z5]
+DISC -16*(4*z0*z2 - z1**2)
+MODEL lambda_minus1
+FULL_LINEAR_NULLITY 6
+SAMPLE_NULLITY 6
+N_MINOR 512
+UNIT_PIVOTS 45 REMAINDER 0
+M_MINOR 128
+SS_PF -8*(2*z0**2 + 2*z0*z2 - z0*z5 - 2*z1**2 + z1*z3 + 2*z2**2 - z2*z4)
+Q [4*z0, 4*z1, 4*z2, 2*z3, 2*z4, 2*z5]
+DISC -16*(4*z0*z2 - z1**2)
+MODEL triple
+FULL_LINEAR_NULLITY 6
+SAMPLE_NULLITY 6
+N_MINOR 512
+UNIT_PIVOTS 45 REMAINDER 0
+M_MINOR 256*I
+SS_PF -8*(z0*z4 - z1*z3 + z2*z5)
+Q [4*z0, 4*z1, 4*z2, 2*z3, 2*z4, 2*z5]
+DISC -16*(4*z0*z2 - z1**2)
+MODEL double_simple
+FULL_LINEAR_NULLITY 6
+SAMPLE_NULLITY 6
+N_MINOR 4096
+UNIT_PIVOTS 45 REMAINDER 0
+M_MINOR -128 - 128*I
+SS_PF 16*(z0**2 + z0*z3 - z0*z5 - z1*z4 + z2*z5 - z3*z5 + z4**2)
+Q [4*z0, 4*z1, 4*z2, 4*z3, 4*z4, 4*z5]
+DISC -16*(4*z0*z2 - z1**2)

@@ -1,0 +1,51 @@
+{
+  "status": "PASS_FOUR_INACTIVE_FIXED_KAPPA_DISCOVERY_CACHES_LOSSLESSLY_PACKED",
+  "files": [
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6383_sorted_original_interreduced_popov_module.bin",
+      "RAW_bytes": 182341110,
+      "raw_sha256": "bc22fbff0199f55a2648b8d4ded1d63b9ce502bd6e2e13d9dc3679c489720b3d",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8359_inactive_formIII_rank_byte_backups/bc22fbff0199f55a2648b8d4ded1d63b9ce502bd6e2e13d9dc3679c489720b3d.bin.zst",
+      "compressed_bytes": 64514492,
+      "compressed_sha256": "b0d26b5e076a2cf94386e870a8e256503d6edb421c08ad7383971a46e32833ac",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8359_inactive_formIII_rank_byte_backups/bc22fbff0199f55a2648b8d4ded1d63b9ce502bd6e2e13d9dc3679c489720b3d.bin.zst'],stdout=open('/workspace/as4/work/6383_sorted_original_interreduced_popov_module.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6427_actual_unselected_target_row_plus_one.bin",
+      "RAW_bytes": 153150146,
+      "raw_sha256": "5d083f1ea26b02ff70ab9fcea9064d56bf096aa60ab3e16eb74c439a2b418b9b",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8359_inactive_formIII_rank_byte_backups/5d083f1ea26b02ff70ab9fcea9064d56bf096aa60ab3e16eb74c439a2b418b9b.bin.zst",
+      "compressed_bytes": 73280476,
+      "compressed_sha256": "402841da34fdfe5d6080b041ad87eb9e43a57f872c5c18efb8547be3111e2fe4",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8359_inactive_formIII_rank_byte_backups/5d083f1ea26b02ff70ab9fcea9064d56bf096aa60ab3e16eb74c439a2b418b9b.bin.zst'],stdout=open('/workspace/as4/work/6427_actual_unselected_target_row_plus_one.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6421_small_univariate_frame.bin",
+      "RAW_bytes": 153150137,
+      "raw_sha256": "330d211693336d84e20612591823c6040e2040ea2d862ea1a64dd4d6a21ab2e4",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8359_inactive_formIII_rank_byte_backups/330d211693336d84e20612591823c6040e2040ea2d862ea1a64dd4d6a21ab2e4.bin.zst",
+      "compressed_bytes": 73280157,
+      "compressed_sha256": "fb90315f5c0af808ca7c8df517c3e2bacf44e86ffc7215402c81548ab959ff31",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8359_inactive_formIII_rank_byte_backups/330d211693336d84e20612591823c6040e2040ea2d862ea1a64dd4d6a21ab2e4.bin.zst'],stdout=open('/workspace/as4/work/6421_small_univariate_frame.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/6397_balanced_surface_selected_sources.bin",
+      "RAW_bytes": 101668729,
+      "raw_sha256": "27797f1a6308494540445fbd3b8ca81b2e9e1e45c6fc7ca238793984d0e0bbdd",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8359_inactive_formIII_rank_byte_backups/27797f1a6308494540445fbd3b8ca81b2e9e1e45c6fc7ca238793984d0e0bbdd.bin.zst",
+      "compressed_bytes": 33836288,
+      "compressed_sha256": "334b750ce5a1b1a3eb8599cabc19a43b60660973b8d7d5e6c9dfdb535c01a1b8",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8359_inactive_formIII_rank_byte_backups/27797f1a6308494540445fbd3b8ca81b2e9e1e45c6fc7ca238793984d0e0bbdd.bin.zst'],stdout=open('/workspace/as4/work/6397_balanced_surface_selected_sources.bin','wb'),check=True)"
+    }
+  ],
+  "scope": "Four inactive fixed-kappa Popov/frame/tamper discovery caches; current full31/root6319/projection/operator images and all active source caches unchanged",
+  "utc": "2026-11-07T15:22:07.907916+00:00",
+  "workspace_free_before": 651223040,
+  "workspace_free_after": 996618240,
+  "net_reclaimed_bytes": 345398709,
+  "seconds": 14.427347908029333
+}

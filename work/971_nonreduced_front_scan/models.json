@@ -1,0 +1,136 @@
+[
+  {
+    "name": "double3_lambda100",
+    "front_rank": 3,
+    "forms": [
+      "v1",
+      "v13 + v7",
+      "-2*v13 + v9"
+    ]
+  },
+  {
+    "name": "double3_lambda101",
+    "front_rank": 4,
+    "forms": [
+      "v1",
+      "v2",
+      "v13 + v3 + v7/2",
+      "v10 + v13"
+    ]
+  },
+  {
+    "name": "double3_lambda110",
+    "front_rank": 4,
+    "forms": [
+      "v1",
+      "v2",
+      "2*v13 + v7",
+      "-2*v13 + v9"
+    ]
+  },
+  {
+    "name": "curv3_lambda010",
+    "front_rank": 4,
+    "forms": [
+      "v0",
+      "v2",
+      "v3",
+      "v13"
+    ]
+  },
+  {
+    "name": "curv3_lambda001",
+    "front_rank": 4,
+    "forms": [
+      "v0",
+      "v2",
+      "-2*v13 + v3",
+      "-2*v13 + v7"
+    ]
+  },
+  {
+    "name": "double3_flag_b_eps0",
+    "front_rank": 3,
+    "forms": [
+      "v1",
+      "v4",
+      "v7"
+    ]
+  },
+  {
+    "name": "double3_flag_b_eps1",
+    "front_rank": 4,
+    "forms": [
+      "v1",
+      "v3",
+      "v5",
+      "v8"
+    ]
+  },
+  {
+    "name": "double3_flag_bc",
+    "front_rank": 4,
+    "forms": [
+      "v1",
+      "v2",
+      "v7 - v9",
+      "v11 + 2*v13"
+    ]
+  },
+  {
+    "name": "double3_flag_a_eps0",
+    "front_rank": 3,
+    "forms": [
+      "v0",
+      "v2 + 2*v4 + 2*v5",
+      "v8"
+    ]
+  },
+  {
+    "name": "double3_flag_a_eps1",
+    "front_rank": 3,
+    "forms": [
+      "v0",
+      "v1 + v2/2 + v4 + v5",
+      "v8"
+    ]
+  },
+  {
+    "name": "double3_flag_c",
+    "front_rank": 3,
+    "forms": [
+      "v0",
+      "v7 + v9/2",
+      "v11 - 2*v13"
+    ]
+  },
+  {
+    "name": "double3_flag_ac_eps0",
+    "front_rank": 4,
+    "forms": [
+      "v1",
+      "v3",
+      "2*v10 + v8",
+      "v11 + 2*v13"
+    ]
+  },
+  {
+    "name": "double3_flag_ac_eps1",
+    "front_rank": 4,
+    "forms": [
+      "v0 + 2*v10 + v8",
+      "v1",
+      "-v11 - 2*v13 + v2",
+      "v3"
+    ]
+  },
+  {
+    "name": "curv3_flag_a",
+    "front_rank": 3,
+    "forms": [
+      "v0",
+      "v3",
+      "v5 + 2*v7 + 2*v8"
+    ]
+  }
+]

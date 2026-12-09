@@ -1,0 +1,2 @@
+< "work/327_N3_cd_0_1_0_data.sing";
+list L=minAssGTZ(I);print("COMPONENTS "+string(size(L)));int j;for(j=1;j<=size(L);j++){ideal G=std(L[j]);print("COMP "+string(j));G;print("H_MOD");reduce(H,G);}quit;

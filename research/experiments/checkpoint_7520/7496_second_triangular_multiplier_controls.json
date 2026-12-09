@@ -1,0 +1,19 @@
+{
+  "status": "PASS_INDEPENDENT_SYMPY_ALL_SECOND_TRIANGULAR_MULTIPLIERS_BOTH_NONUNIT_SOURCE_COMBINATIONS_ZERO_SOURCES_TARGETS_AND_STRICT_SHA_TRAILER_PIVOT_NEGATIVES",
+  "actual_multiplier_identities": 8,
+  "target_plusone_negatives": 2,
+  "negative_controls": [
+    "wrong_parent_SHA",
+    "wrong_B2_SHA",
+    "wrong_B1_SHA",
+    "wrong_first_lambda_SHA",
+    "parent_missing_trailer1",
+    "first_lambda_missing_trailer1",
+    "parent_missing_trailer8",
+    "first_lambda_missing_trailer8",
+    "B2_first_pivot_nonzero_refused",
+    "unknown_nonunit_second_pivot_refused"
+  ],
+  "full_physical_parent_SHA": true,
+  "scope": "Small exact controls for second-block prepass only. Actual634+3 prepass still required."
+}

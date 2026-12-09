@@ -1,0 +1,60 @@
+\section{符号固有二平面の交代語零・二奇関係の全分類}
+\label{sec:direct340-separated-mixed-complete}
+
+\begin{theorem}\label{thm:direct340-separated-mixed-complete}
+中山$(1,1,-1,-1)$で、奇二次関係が二次元、$UVUV$順のトップ係数行列が零である全対象は定理\ref{thm:direct339-separated-mixed-full-planes}の三対象で尽くされる。
+\end{theorem}
+
+\begin{proof}
+片側純四次が零の場合は定理\ref{thm:direct332-one-pure-odd-two-empty}で除外済みなので両純四次は非零とする。
+混合関係を$A\in UV,B\in VU$とし、再配列した$UUVV$行列を$G$、純行列を$F,F_V$とする。
+偶行列は$\left(\begin{smallmatrix}F&G\\G^{\mathsf T}&F_V\end{smallmatrix}\right)$で階数四である。
+純正側$F$は前定理の四係数$a,b,c,d$を持つ反巡回行列で、非零なら階数は二から四である。
+階数二のとき、またそのときだけ$b=0$であり、$F=J\otimes P+P\otimes J$、
+$P=\left(\begin{smallmatrix}a&c/2\\c/2&d\end{smallmatrix}\right)$である（ここでは二次係数の列同士のテンソル積）。
+実際$b\ne0$なら$x^2,y^2$の主ブロックが可逆双曲で、そのSchur補の対角二式、非対角一式を同時に零にできない。
+逆は$J$と対称$P$の独立性から従う。
+
+\paragraph{一方だけ階数一}
+反対代数を取ると$UV,VU$が転置されて交換し、有限増大、AS正則性、符号中山は保存されるので$A$を階数一とする。
+$B=I$として残る相似と相対倍率で$A=\operatorname{diag}(1,0)$または$A_{12}=1$だけが非零とできる。
+どちらも$G$の列像は$\langle xx,yx\rangle$、その転置の核は$\langle (xy)^*,(yy)^*\rangle$である。
+奇関係は$xv$と$zx+wy$という形で、$v$は$z,w$のいずれかである。
+
+$F$が可逆なら$F_V=G^{\mathsf T} F^{-1}G$である。対角型では巡回条件が
+$b(2ad-bc)=bd(b-c)=0$となる。$b\ne0$であり、$d\ne0$なら$c=b,2ad=b^2$から$\det F=0$となる。
+非対角型では巡回条件に$2bd^2=0$がある。従ってどちらも$d=0$である。このとき$F(yy)^*=b x^2$が実純関係となり、平方なので不可能である。
+
+$F$が階数三なら$\operatorname{im}G\subset\operatorname{im}F$でなければならない。
+一般に左上対称ブロックを消去すると全階数は$\operatorname{rank}F+2\operatorname{rank}(G\bmod\operatorname{im}F)$以上だからである。
+しかし$F$の核が$\ker G^{\mathsf T}$に含まれるためにはその二列$F(xy)^*,F(yy)^*$が従属でなければならず、
+対応する二次小行列式のうち$d^2$と$b^2-ad$がともに零となるため$b=0$となって矛盾する。
+階数二なら同じ下界により$\operatorname{im}F=\langle J,P\rangle$が$\operatorname{im}G$と非零交差する。
+$J$単独は右因子$x$だけの行列でないので、その線形結合の$P$係数は非零で、$yy$成分から$d=0$が従う。
+従って$F$と$G$の全ての列で$yy$成分は零である。$x,w$を消すと$y,z$の二文字に混合関係がなく、
+偶関係の像も高々$z^2$のみである。この商の指数増大が矛盾を与える。
+
+\paragraph{双方が階数一}
+$A=xv,B=wy$と書く。同じ平面の$x,y$または$v,w$が従属なら二つの混合関係の連結から
+$wxv$または$xvy$という三次Koszul元が生じる。しかし真正な三次Koszul空間はトップの一次収縮で張られ、
+$UVUV=0$と符号偶奇から、全ての収縮は$UVU,VUV$の交代三文字係数が零である。従って$x,y$および$v,w$はそれぞれ基底である。
+倍率込みで$G=-(yx)\otimes(vw)$となる。以下$P_0=yx,S=vw$と書く。
+
+$F$が可逆なら$F_V$は$S\otimes S$の倍数であり、巡回かつ非零ではありえない。
+階数三なら$P_0\in\operatorname{im}F$である。すなわち$(F\text{の随伴行列})P_0=0$である。
+$b\ne0$で四成分を比較すると$c=b,2ad=b^2$となる。$Fv=P_0$の解はいずれも$v^{\mathsf T}P_0=-1/(2b)$となる。
+従って階数四の条件から
+$F_V=\lambda S\otimes S+T\otimes T$、$\lambda=-1/(2b)\ne0$である。
+$T=\left(\begin{smallmatrix}l&m\\n&o\end{smallmatrix}\right)$とすると巡回式は
+$m^2-n^2+\lambda=0,lo=mn,l(m-n)=o(m-n)=0$である。
+従って$l=o=0$で、$F_V$と$G^{\mathsf T}$の全列は$vw,wv$だけに支持を持つ。
+$x,w$を消した商では$y,v$に混合関係がなく、偶関係も高々$y^2$となるため指数増大する。
+
+最後に$F$が階数二で$P_0\notin\operatorname{im}F$とする。$F$の非退化二次元部を分離した残りは階数二で、
+上左は零、交差ブロックは非零の一列と$S$の外積となる。
+ゆえに$F_V$は$S\otimes D+D\otimes S$の形である（消去で引いた$S\otimes S$もこれに含まれる）。
+$S=vw$が異なる二文字の有向対なので、前定理群と同じく巡回四語の両偶奇の始点に$vw$が必要となり、非零純項は不可能である。
+$P_0\in\operatorname{im}F$なら$\langle J,P\rangle$中の$yx$の対称部分から$P$は$xy+yx$の倍数である。
+従って$F,G$の全列に$y^2$がなく、$x,w$を消すと高々$v^2$が残る指数増大商となる。
+これで全退化を除外した。
+\end{proof}

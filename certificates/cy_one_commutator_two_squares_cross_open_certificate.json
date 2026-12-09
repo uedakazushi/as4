@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "scope": "U=<ac,ad,bc,bd,a²+c²>, actual commutator has s=b_ab, t=b_cd and z=b_bd all nonzero.",
+  "full_rank_equation_groebner_basis": [
+    "x0*x5 + x3**2 - 2*x3",
+    "-x0*x7 + x3*x5",
+    "-x0*x8 + x3/32 + x5**2 - 2*x7",
+    "x0*x8 + x3*x7 - x3/32",
+    "-x3*x8 + x5*x7 - x5/32 + 2*x8",
+    "x5*x8 + x7**2 - x7/32",
+    "u*x3 - 64*x3*z",
+    "u*x5 - 64*x5*z",
+    "u*x7 - 64*x7*z",
+    "u*x8 - 64*x8*z",
+    "z**2 - 1/64",
+    "g - 1/8",
+    "x1 + x3",
+    "x2 + x5",
+    "x4 + x5",
+    "x6 + x7"
+  ],
+  "forced_normalization": "After the complete stabilizer action, beta=ab+8ac+(1/8)bd+cd=(a-d/8) wedge (b+8c), gamma=1/8.",
+  "excluded_bad_line_uniform_certificate": {
+    "coefficient_field": "QQ(aa,u)",
+    "matrix_shape": [
+      48,
+      64
+    ],
+    "generic_rank": 42,
+    "pivot_columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      48,
+      49,
+      50,
+      51,
+      54,
+      56
+    ],
+    "uniform_dimension_lower_bound": 22
+  },
+  "candidate_surface_equations": [
+    "aa*cc + bb**2 - 2*bb",
+    "-aa*dd + bb*cc",
+    "32*aa*ee - bb - 32*cc**2 + 64*dd",
+    "32*aa*ee + 32*bb*dd - bb",
+    "32*bb*ee - 32*cc*dd + cc - 64*ee",
+    "32*cc*ee + 32*dd**2 - dd"
+  ],
+  "complete_remaining_candidate_charts": {
+    "finite": {
+      "aa": "aa",
+      "bb": "aa*v",
+      "cc": "-aa*v**2 + 2*v",
+      "dd": "-aa*v**3 + 2*v**2",
+      "ee": "aa*v**4 - 2*v**3 + v/32"
+    },
+    "finite_domain": "aa arbitrary, v!=0",
+    "infinity": {
+      "aa": "0",
+      "bb": "2",
+      "cc": "0",
+      "dd": "1/32",
+      "ee": "e"
+    },
+    "infinity_domain": "e arbitrary"
+  },
+  "normalized_top_isomorphisms": "finite (aa,v)~(-aa,-v); infinity e~ -e; no cross-chart identification.",
+  "normalized_top_stabilizers": "Scalars only, except the infinity point e=0 where scalar multiples of G0 also stabilize the top; G0²=-I.",
+  "conditional_AS_consequence": "Every AS algebra in this open chart must be one of these candidates; on any regular subset these top-orbit conditions give all graded algebra isomorphisms and automorphisms.",
+  "limitations": [
+    "AS regularity of both remaining candidate charts is not proved. Low-degree Hilbert agreement is not used as a regularity proof.",
+    "The s=0, t=0 or z=0 crossed branches remain.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

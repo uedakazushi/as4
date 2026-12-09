@@ -1,0 +1,5 @@
+from pathlib import Path
+import json,hashlib
+slug='scalar_quarter_two_point_balanced_nondeg_form_II_simultaneous_curve_generic_AS';d=json.loads(Path('work/2717_actual_simultaneous_curve_family.json').read_text());assert d['status']=='ACTUAL_ORIGINAL_ALL15PF_RATIONAL_FAMILY_ALIGNED_WITH_PROVED_AS_POINT';paths={'uniform_kernel_dependency':'certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json','proved_family_input':'research_inputs/scalar_quarter_two_point_balanced_nondeg_form_II_y_generic_extra_AS_family.json','proved_uniform_AS_input':'research_inputs/scalar_quarter_two_point_balanced_nondeg_form_II_y_four_cycle_uniform_AS.json'}
+for key,value in paths.items():d[key]=value;d[key+'_sha256']=hashlib.sha256(Path(value).read_bytes()).hexdigest()
+d['scope']='Actual rational family on Q=b²+bc+x a²+(x²-1)ac/4, all declared P-unit candidate values; geometric-generic Koszul AS4 by written finite-flat-dual/bar-complex proof from x0=B_-1. No all-closed AS or simultaneous-parameter coverage claim.';Path('research_inputs/'+slug+'.json').write_text(json.dumps(d,indent=2)+'\n')

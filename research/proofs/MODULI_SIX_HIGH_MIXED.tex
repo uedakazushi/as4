@@ -1,0 +1,85 @@
+\begin{proposition}\label{prop:moduli-six-high-mixed}
+位数六で重複度 $(2,1,1)$ の真の中山 $\nu$ を持ち、射影自己同型群が有限とする。
+逆 twist 基底 $B=A^{\nu^2}$ の中山は $-I$ である。その反転奇混合階数は四以下である。
+\end{proposition}
+\begin{proof}
+$g$ は位数三でトップを固定し、$\nu=-g^4=-g$ である。
+その固有値は三乗根の三つ全てと重複値 $\xi$ であり、$\det g=\xi$ である。
+$g$ と可換する非スカラー・トーラスが $B$ に作用すれば $B^g$ にも作用する。
+$N$ をトレース零に取った反転奇作用素とし、混合像を
+$I=\{NK-KN^{\mathsf T}:K^{\mathsf T}=-K\}\subset\operatorname{Sym}^2V$ と書く。
+$F=\pi_{\rm sym}R$ は $I$ を含み、$m=\dim I\le6-c$ である。
+反転奇テンソルと作用素の対応は $\mathfrak{sl}(V)\otimes\det V$ 値なので、
+トップを固定する $g$ に対して $gNg^{-1}=(\det g)^{-1}N$ である。
+
+$\xi\ne1$ なら非零固有値は三つずつ巡回するから、$N$ は冪零または $0,\lambda,\omega\lambda,\omega^2\lambda$ の四単根型である。
+分類稿 \texttt{thm:scalar-minus-terminal-cover} のブロック階数公式で後者は $m=6$。
+$m=6$ の冪零型 $J_4$ は同稿の \texttt{SCALAR\_MINUS\_ZERO\_SINGLE\_JORDAN\_BLOCK} で排除されている。
+$m=5$ の冪零型 $(31)$ は $c=1$ なら同稿 \texttt{SCALAR\_MINUS\_ONE\_ODD\_REMAINING\_RANK\_FIVE}
+で空、$c=0$ なら \texttt{thm:minus-zero-rank-five-nil-three} の全群表示で
+スカラーを除く倍率は $(b/a)^4=\pm1$ で決まり、三次標識を持たない。
+
+四単根では $c=0$ であり、$g$ は非零の三固有線を巡回する。
+スペクトルには相補二対の和の一致がない。実際、全和が零なので相補和の一致には零和の対が必要になる。
+二文字交互係数の非零辺は固定点を中心とする星と他三点の三角形の和であり、辺数は零・三・六である。
+三辺では分類稿 \texttt{thm:scalar-minus-zero-simple-three-binary-complete} により
+三文字係数は全て零であるが、星にも三角形にも両辺が消える相補対はない。
+これは同稿 \texttt{thm:scalar-minus-zero-simple-parity} の必要条件に反する。
+六辺では \texttt{thm:scalar-minus-zero-simple-six-binary-cycle} が九矢以下を、
+\texttt{thm:scalar-minus-zero-simple-twelve-complete} が十二矢を排除する。
+三文字係数の非零矢は三巡回の和なので、十矢・十一矢の可能性もない。
+零辺では \texttt{thm:scalar-minus-zero-simple-no-binary} を使う。三文字係数も零ならば
+各非零語は四文字を一回ずつ含み、固定固有線だけを拡大するトーラスが $g$ と可換する。
+残る二同型類の全群は $\mathbb G_m^2\times C_3$ であり、その連結成分が $g$ と可換する。
+いずれも有限開に寄与しない。
+
+以下 $\xi=1$ とし、$g$ の指数を $(0,0,1,-1)$ とする。$N$ は $g$ と可換なので
+非自明指標の二つの文字 $v_+,v_-$ は $N$ の固有直線であり、その余空間も $N$ 不変である。
+従って $I$ のどの行列でも $v_+^2,v_-^2$ の係数は零である。
+一般に両平方が $F$ に現れなければ四次トップの全非零語は両文字を同数含む。
+実際それらの個数差は三の倍数であり、差が $\pm3$ なら巡回列に同字の隣接がある。
+二文字収縮が関係に入り、交代部分には平方がないことに反する。
+ゆえに両文字を $s,s^{-1}$ 倍するトーラスがトップを保つ。これで $F=I$ の
+$m=6$ および $m=5,c=1$ を除いた。
+
+$m=5,c=0$ では $F\simeq R$ は六次元であり、$g$ 固有指標の多重度は $(2,2,2)$ である。
+これは系\ref{cor:moduli-finite-projective-spectra}の三候補の二次指標による。
+同時作用の指標は $g$ の右 twist で変わらず、$\nu=-g$ は二次上で $g$ と同じ作用をする。
+従って $F$ の指標は $\bigwedge^2V$ の指標とも一致する。
+
+$(21)|(1)$ では $Np=x,Nq=q$ のアフィン正規化の下、$N$ の鎖 $p,x$ は重み零、
+$y,q$ を $+1,-1$ と置ける（両符号交換も同じ）。
+\texttt{prop:minus-zero-rank-five-mixed-lifts} より $I$ の基底は
+$x^2,Q_{xy},Q_{xq},Q_{yq},Q_{pq}$ で、$Q_{uv}=uv+vu$ と書く。
+指標差から第六形式は $Q_{yp},q^2$ の線形結合を代表に持たねばならない。
+$Q_{yp}+\epsilon q^2$ と $q^2$ の全表は分類稿の
+\texttt{thm:minus-zero-rank-five-mixed-empty}, \texttt{thm:minus-zero-rank-five-mixed-linear}
+で空である。$(31)$ は既に全群で除いた。
+
+$(11)|(2)$ と $(11)|(1)|(1)$ は反転奇作用素の重複固有平面を $U$、補面を $P$ とする。
+前者で $g$ は補 Jordan 鎖全体でスカラーであり、その二文字は重み零である。
+\texttt{prop:minus-zero-rank-five-complement-lifts} により
+$I=U\odot P+kp^2$、$F/I$ の指標は $\det(g|_U)=1$ となる。
+第六形式の $U^2$ 部分にはしたがって $v_+^2,v_-^2$ が現れず、上のトーラスが得られる。
+
+半単純補面の基底 $p,q$ を固有線に取り、$U$ に $g$ 固有基底 $x,y$ を取る。
+$I=U\odot P+kQ_{pq}$ であり、同じく $F/I$ の指標は $\det(g|_U)$ である。
+$U$ または $P$ が二重重み零平面ならこの指標は一で、
+第六形式にも非自明二文字の平方が現れない。
+残りは交換と $g\leftrightarrow g^{-1}$ を除いて $(x,y,p,q)$ の指数 $(0,1,0,-1)$ のみである。
+第六形式 $S$ は $Q_{xy},q^2$ の線形結合であり、この二次形式の係数を $A,B$ と呼ぶ。
+$A=0$ では分類稿 \texttt{thm:minus-zero-rank-five-complement-pure} の六関係が
+$U$ の符号反転を保つ。$B=0$ でも \texttt{thm:minus-zero-rank-five-complement-u-only} により
+四混合対合は全て零で、同じ符号反転が作用する。
+$AB\ne0$ では $S$ の重み一に対して $xp,xq,yp,yq$ の重みは $0,-1,1,0$。
+四つの混合対合のうち非零になり得るのは $xq$ の一つのみである。
+単一支持表は分類稿で空（定理\ref{thm:moduli-mixed-five-complete}の四支持分岐）なので、
+四対合は零で、源の偶次数表の $U$ 符号反転を得る。どの場合にもこの反転は行列式一で $N$ と可換する。
+非零の反転奇テンソルの倍率が一なので四次トップ全体の倍率も一であり、全語の $U$ 次数は偶数である。
+純 $U$ 語は現れない。重み零の純 $U$ 語は $x^4$ または三個の $y$ を含み、
+$x^2,y^2$ はともに対称射影に現れないからである。
+純 $P$ 語に現れ得るのは三個の $q$ と一個の $p$ だけである（$p^2$ も現れない）。
+残る二対二の語では $y,q$ の個数差は絶対値二以下なので零である。
+かくして全非零語で $2(\#y-\#q)-3\#U=-6$ となる。
+この非スカラー対角トーラスはトップ直線を保ち $g$ と可換するので有限性に矛盾する。
+\end{proof}

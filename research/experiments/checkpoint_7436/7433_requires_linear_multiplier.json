@@ -1,0 +1,103 @@
+{
+  "status": "BOUNDED_EXACT_SOURCE_ROW_IDEAL_UNIT_COMBINATION_DISCOVERY_ONLY",
+  "winner": {
+    "row": 16,
+    "Macaulay_multiplier_degree_bound": 1,
+    "target_known_unit": "1",
+    "target_known_factor_index": null,
+    "weights": [
+      {
+        "source_key": 10,
+        "q": "1",
+        "unknown_numerator": "-tau",
+        "known_factor_powers": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source_key": 11,
+        "q": "1",
+        "unknown_numerator": "1",
+        "known_factor_powers": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "raw_polynomial_weights": [
+      {
+        "source_key": 10,
+        "q": "1",
+        "N": "-tau",
+        "source_unknown_numerator": "k*tau+1"
+      },
+      {
+        "source_key": 11,
+        "q": "1",
+        "N": "1",
+        "source_unknown_numerator": "k*tau^2+tau+1"
+      }
+    ],
+    "exact_QQ_FLINT_integer_cleared_identity": true,
+    "independent_Sympy_QQ_identity": true,
+    "actual_source_numerator_plusone_rejected": true,
+    "requires_complete_actual_source_combination_and_forward_inverse_checks": true,
+    "redundant_source_engine_may_be_required": true
+  },
+  "attempts": [
+    {
+      "row": 16,
+      "degree": 0,
+      "source_count": 2,
+      "unknowns": 2,
+      "coefficient_rows": 6,
+      "rank_A": 2,
+      "known_unit_targets_in_exact_QQ_span": [],
+      "seconds": 0.000497971021104604
+    },
+    {
+      "row": 16,
+      "degree": 1,
+      "source_count": 2,
+      "unknowns": 6,
+      "coefficient_rows": 10,
+      "rank_A": 6,
+      "known_unit_targets_in_exact_QQ_span": [
+        0
+      ],
+      "seconds": 0.0015197580214589834
+    }
+  ],
+  "budget_seconds": 5.0,
+  "seconds": 0.004739377007354051,
+  "input_pool_sha256": "fab4557dd377a5f09a3adaa91e684ebc203098082cf761d21b90fda68d319cc8",
+  "input_primary_raw_sha256": "a2cc59f64a557710a5ba9899102b44dc45d81e02d8d312aa67d5e66f9a01e9a5",
+  "scope": "Exact row-coordinate source combination only. No full source vector, Gaussian pivot, R-module span replacement, AS exclusion or classification claim. If no coefficient weight is a known unit, all original sources must be retained through the proved redundant-source projection lemma. A failed bounded search is not nonexistence."
+}

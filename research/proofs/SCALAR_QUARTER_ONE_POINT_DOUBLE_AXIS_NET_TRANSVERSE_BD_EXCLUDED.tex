@@ -1,0 +1,88 @@
+\clearpage
+\section{一点二重軸ネットの横断旗 $\langle ab,ad\rangle$}
+\begin{theorem}\label{thm:scalar-quarter-one-point-double-axis-net-transverse-bd-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持、
+平面制限 $D_0=\langle c^2,d^2,bc\rangle$ の場合、
+$U\cap aV=\langle ab,ad\rangle$ の全持ち上げは目標の AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+全グラフの三式を $c^2+ta^2+uac,d^2+va^2+wac,bc+xa^2+yac$ とする。
+$c\mapsto c-ua/2$ で
+$(t,v,w,x,y)\mapsto(t-u^2/4,v-wu/2,w,x-yu/2,y)$ とし、
+\[
+ D(t,v,w,x,y)=\langle ab,ad,c^2+ta^2,d^2+va^2+wac,bc+xa^2+yac\rangle
+                                                               \tag{Q1DD-1}
+\]
+へ正規化できる。対角作用は
+\[
+ (t,v,w,x,y)\mapsto(A^2t/C^2,A^2v/D^2,ACw/D^2,A^2x/(BC),Ay/B).
+                                                               \tag{Q1DD-2}
+\]
+$b\mapsto b+Xc$ は $ab$ を $ab+Xac$ に変えるので、この旗の簡約には使わない。
+平面外の基点方程式は $a=1,b=d=0$ として
+\[
+ c^2+t=0,\qquad v+wc=0,\qquad x+yc=0.                     \tag{Q1DD-3}
+\]
+$t\ne0$ では $t=1$ とする。$w\ne0$ なら $w=1$ とし、
+$y\ne0$ で $y=1$、$y=0,x\ne0$ で $x=1$、$x=y=0$ はそのままとする。
+$w=0,v\ne0$ なら $v=1$ として同じ三分岐を使う。
+$w=v=0$ なら一点支持のため $(x,y)\ne(0,0)$ であり、$y\ne0$ で $y=1$、それ以外は $x=1$ とする。
+$t=0$ では一点支持条件は $(v,x)\ne(0,0)$ と同値である。
+$w\ne0,v\ne0$ なら $w=v=1$ として同じ三分岐を使う。
+$w\ne0,v=0$ なら $x\ne0$ なので $w=x=1,y=0,1$ とする。
+$w=0,v\ne0$ なら $v=1,x=0,1,y=0,1$ とする。
+$w=v=0$ なら $x=1,y=0,1$ とする。
+同時に一にする重みは各場合で独立であり、次の十九模型を得る。
+\[
+\begin{array}{c|rrrrr|r|l}
+ &t&v&w&x&y&n&\det M_0\\\hline
+ A_{k,z}&1&k&1&z&1&1&(512+512\mathrm i)(z-k)^2(z^2+1)\\
+ B_k&1&k&1&1&0&1&-256+256\mathrm i\\
+ C_k&1&k&1&0&0&5&16+16\mathrm i\\
+ D_z&1&1&0&z&1&1&(512-512\mathrm i)(z^2+1)\\
+ E&1&1&0&1&0&3&512\\
+ F&1&1&0&0&0&5&-32\mathrm i\\
+ G_z&1&0&0&z&1&3&(256+256\mathrm i)(z^2+1)\\
+ H&1&0&0&1&0&3&256\\
+ J_z&0&1&1&z&1&1&(512+512\mathrm i)z^2(z-1)^2\\
+ K&0&1&1&1&0&1&-512+512\mathrm i\\
+ L&0&1&1&0&0&5&-64\mathrm i\\
+ M_0&0&0&1&1&0&1&1024+1024\mathrm i\\
+ M_1&0&0&1&1&1&1&-1024-1024\mathrm i\\
+ N_{00}&0&1&0&0&0&5&-64\\
+ N_{01}&0&1&0&0&1&2&256-256\mathrm i\\
+ N_{10}&0&1&0&1&0&3&-256\mathrm i\\
+ N_{11}&0&1&0&1&1&1&-1024-1024\mathrm i\\
+ P_0&0&0&0&1&0&3&-128\\
+ P_1&0&0&0&1&1&3&128+128\mathrm i
+\end{array}                                                       \tag{Q1DD-4}
+\]
+核小行列式は $E,N_{10}$ が $2$、他は $1$ である。
+一点支持より $C_k$ は $k^2+1\ne0$、$G_z$ は $z^2+1\ne0$ であり、
+$A_{k,z}$ では $z^2+1=0$ と $k=z$ が同時には起こらない。
+
+全ての残る小行列式の零点を次の七完全核で覆う。
+\[
+\begin{array}{c|r|r|l}
+ &n&\det N_0&\det M_0\\\hline
+ A_{z,z}&3&2&(-256+256\mathrm i)(z^2+1)\\
+ A_{k,\mathrm i}&2&1&(512-512\mathrm i)(k-\mathrm i)^2\\
+ A_{k,-\mathrm i}&2&1&(-512+512\mathrm i)(k+\mathrm i)^2\\
+ D_{\mathrm i},D_{-\mathrm i}&2&1&512-512\mathrm i\\
+ J_0&2&1&-512-512\mathrm i\\
+ J_1&3&2&64-64\mathrm i
+\end{array}                                                       \tag{Q1DD-5}
+\]
+前二種類の交わりは (Q1DD-3) に別の基点を与えるため許されない。
+これで二係数族を含む全係数・全階数境界が二十六完全核で覆われる。
+各核は $MN^{\mathsf T}=0$ と非零の核小行列式を持ち、
+制約小行列式の大きさは核の余次元 $55-n$ と一致するので、各許容係数で核全体である。
+その全二十六核において六成分 $H$ は恒等的に零である。
+従って必要条件 $H\ne0$ が破れ、結論を得る。
+\end{proof}
+検証器は全二十六完全核、係数多項式の小行列式、全グラフ作用と重みを再計算する。
+小行列式では保存した多項式単元の消去順を使い、係数変数は逆元にしない。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_double\_axis\_net\_}
+\newline\texttt{transverse\_bd\_excluded.py}
+\par
+独立監査、新規性と全体分類は未完了である。

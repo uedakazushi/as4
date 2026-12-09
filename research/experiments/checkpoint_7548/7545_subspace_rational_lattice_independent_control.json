@@ -1,0 +1,43 @@
+{
+  "status": "PASS_RATIONAL_SUBSPACE_LATTICE_RECONSTRUCTION_WITH_EXACT_ACCEPTED_QQ_SPAN_CHECKS",
+  "raw_reconstruction_candidates": 2,
+  "exact_QQ_span_accepted_vectors": 2,
+  "rejected_small_fixture_candidates": 0,
+  "control": {
+    "probes": [
+      2,
+      3,
+      4
+    ],
+    "lattice_dimension": 5,
+    "exact_LLL_transform_product_verified": true,
+    "all_reduced_probe_congruences_verified": true,
+    "rows": [
+      {
+        "lattice_row": 0,
+        "failed_full_rational_reconstructions": 0,
+        "nonzero_coefficients": 4
+      },
+      {
+        "lattice_row": 1,
+        "failed_full_rational_reconstructions": 0,
+        "nonzero_coefficients": 5
+      },
+      {
+        "lattice_row": 2,
+        "failed_full_rational_reconstructions": 0,
+        "nonzero_coefficients": 5
+      },
+      {
+        "lattice_row": 3,
+        "failed_full_rational_reconstructions": 0,
+        "nonzero_coefficients": 5
+      },
+      {
+        "lattice_row": 4,
+        "failed_full_rational_reconstructions": 0,
+        "nonzero_coefficients": 5
+      }
+    ]
+  }
+}

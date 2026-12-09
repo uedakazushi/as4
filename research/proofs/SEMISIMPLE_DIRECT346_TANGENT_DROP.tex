@@ -1,0 +1,51 @@
+\section{二奇関係の接線鉛筆の隣接階数低下}
+\label{sec:direct346-tangent-drop}
+
+\begin{theorem}\label{thm:direct346-tangent-drop}
+定理\ref{thm:direct345-mixed-rank-two-pencils}の接線で隣接行列 $G$ が特異な全域を考える。
+符号 $b=\pm1$ ごとに $(A,d)\in k^2/\{(A,d)\sim(-A,-d)\}$ を取り、次の偶・奇関係を用いる。
+$J=xy-yx,\ S=zw+wz,\ P=A x^2+y^2,\ D=d z^2+w^2$ として
+\[
+ J,\quad P-bz^2,\quad S,\quad D-bx^2,\quad xz-bzx,\quad xw+yz+b(wx-zy).          \tag{TD1}
+\]
+補文字 $y,w$ の符号対合と中山で式(TD1)にKleinコサイクルを施し、定理\ref{thm:cy-complete}の許容条件を課す。
+これで全存在係数、全通常同型が決まる。全次数付き自己同型は証明末尾の対角作用で、単冪は自明である。
+従って接線型全体で残る候補は前定理(RP1)の可逆チャート一曲線だけである。
+\end{theorem}
+
+\begin{proof}
+前定理の接線基底 $E,E'$ で $H_{22}=0$、$\det H=-1$ である。二剪断のいずれかで $H_{11}=0$ とできるので
+$H=\left(\begin{smallmatrix}0&b\\1/b&0\end{smallmatrix}\right)$、$b\ne0$ である。従って
+\[
+ G=\begin{pmatrix}0&-b&-1/b&0\\-1/b&0&0&0\\b&0&0&0\\0&0&0&0\end{pmatrix}.
+\]
+純 $U$ 平坦化 $F$ が階数四なら前定理(RP2)で $G^{\mathsf T}\operatorname{adj}(F)G$ の巡回式に $2B^2=0$ がある。
+従って $F(yy)^*=x^2$ が実純関係となり、全次数に平方のKoszul冪が残って矛盾する。
+$F$ が階数三なら同じ四係数式で $\pm1$ の成分は非零に取れる。全階数四のため $\operatorname{im}G\subset\operatorname{im}F$ である。
+従って $\ker F$ は $\ker G^{\mathsf T}$ 内で $(0,b^2,1,r)$ に比例する。
+実際第三成分が零なら $(yy)^*$ だけで、その $F$ 像は $x^2$ 成分が一である。
+この列を掛けると $B(b^2-1)=0,\ (c-1)b^2-c-1=0$ となる。後式から $b^2\ne1$、従って再び $B=0$ で同じ平方矛盾となる。
+
+階数二なら $F=J\odot P,\ P=A x^2+C(xy+yx)+B y^2$ である。
+$B=0$ なら偶関係像に $y^2$ 成分がない。$x=z=0$ とすると全混合関係が消えるので $k\langle y,w\rangle/(w^2)$ への全射となり、指数増大に反する。
+よって $B\ne0$。階数下界 $2+2\operatorname{rank}(G\bmod\operatorname{im}F)\le4$ から
+$\langle J,P\rangle$ と $\langle x^2,-xy/b+b yx\rangle$ の交わりは非零である。
+$B\ne0$ のためその交わりは $kJ$、従って $b^2=1$ である。ここで $G=-b(x^2\otimes S+J\otimes z^2)$ と書ける。
+$J\odot(P-bz^2)$ の非退化対を分離すると、残りの交差項は $-b x^2\odot S$ で、残余階数は二である。
+従って $F_V=S\odot D$ でなければならない。実際残余行列の上左は零、交差は階数一であり、
+下右の $S$ 線による商への両側射影は零である。巡回式は $D=d_0 z^2+d_2 w^2$ を与える。
+$d_2=0$ なら $x=z=0$ から今度は $k\langle y,w\rangle/(y^2)$ が商となるので、$d_2\ne0$ である。
+$y$ に $x$ を加える剪断は他のブロックを保つため、$C=0$ にできる。
+
+このとき全トップの語は $y,w$ の合計が奇数である。実際 $J\odot P,S\odot D$ と $G$ はこの性質を持ち、
+$UVUV$ の成分は $x^2\otimes J+J\otimes z^2$ である。よって定理\ref{thm:direct342-multigraded-cocycle-descent}の符号twistで中山恒等の有限正則性判定となる。
+偶平坦化は $(J)\odot(P-bz^2)+S\odot(D-bx^2)$、奇関係は前定理の二列なので、正規化後は(TD1)そのものである。
+
+接線の平方点は内在的である。$H_{11}=0$ の保存は $b=\pm1$ のとき $w$ に $z$ を加える剪断を禁じ、
+中心化 $C=0$ と $B\ne0$ は $y$ の剪断も禁じる。従って $U$ で $\operatorname{diag}(a,a\rho)$、$V$ で $\operatorname{diag}(e,e\rho)$
+だけが残る。$b$ は不変で、$\eta=a/e$ とすれば
+\[
+ (A,B,d_0,d_2)\longmapsto(\eta^2 A,\ \eta^2\rho^2 B,\ \eta^{-2}d_0,\ \eta^{-2}\rho^2 d_2).
+\]
+$Bd_2\ne0$ なので $B=d_2=1$ にできる。残る $\eta^2=\rho^2=\pm1$ が冒頭の同一視であり、同一点を保つこの対角作用全体が全群である。
+\end{proof}

@@ -1,0 +1,142 @@
+\clearpage
+\section{中心商の双対と二本の二重次数$(1,2)$関係}\label{sec:cy-rankthree-central-pencil}
+本節では列係数階数三、$\operatorname{rank}\mathcal T=4$とする。
+$Z=Z(A)_2^+$を二次中心の対称部分、$B=A/(Z)$、$D=B^!$、$E=A^!$と置く。
+定理\ref{thm:cy-rankthree-central-prolongation}により$\dim Z=2$である。
+
+\begin{theorem}\label{thm:cy-rankthree-central-pencil}
+$\mathcal T$の左核の基底を行とする$2\times6$行列$L$を取る。
+各行$\ell=(\ell_0,\ldots,\ell_5)$に対して
+\[
+ F_\ell=(\ell_0u+\ell_1v)s^2+
+ (\ell_2u+\ell_3v)\frac{st+ts}{2}+
+ (\ell_4u+\ell_5v)t^2
+\]
+と定める。$u,v$を中心変数、$s,t$を自由変数とし、
+それぞれの二重次数を$(1,0),(0,1)$とすると
+\[
+ D\cong\bigoplus_{n\ge0}
+ \left(\frac{k[u,v]\otimes k\langle s,t\rangle}{(F_{\ell_1},F_{\ell_2})}\right)_{(n,n)}.
+\]
+同型は$a=us,b=ut,c=vs,d=vt$で与えられる。
+従って$D$は$\operatorname{im}\mathcal T$だけで決まり、八つの二次関係で表示される。
+四つは
+\[
+ ac-ca,\quad bd-db,\quad ad-cb,\quad da-bc,
+\]
+残る四つは各行 $\ell$ について次の二つである。以下では $m(x,y)=(xy+yx)/2$ とし、
+右辺を非可換代数の積で書く。
+\begin{align*}
+ uF_\ell&=\ell_0a^2+\ell_1ac+\ell_2m(a,b)+
+              \tfrac12\ell_3(ad+bc)+\ell_4b^2+\ell_5bd,\\
+ vF_\ell&=\ell_0ac+\ell_1c^2+
+              \tfrac12\ell_2(ad+bc)+\ell_3m(c,d)+\ell_4bd+\ell_5d^2.
+\end{align*}
+例えば $m(a,b)=u^2(st+ts)/2$ であり、$ad+bc=uv(st+ts)$ である。
+さらに、この$L$を固定した十五係数の線型条件$L\mathcal T=0$の解空間は次元七である。
+階数四・列係数階数三という元の条件は、この線型空間内の開条件として残る。
+\end{theorem}
+\begin{proof}
+交換子部分を$W$、対称関係部分を$U$とする。
+中心の公式により、$B$の関係空間は
+\[
+ R_B=W\oplus\{q(z):LZ(z)=0\},
+\]
+ここで$q(z)$は前節の九係数の対称二次式、$Z(z)$は$6\times2$収縮行列である。
+後者の空間の次元は五なので、$\dim R_B=8$である。
+二次テンソルの標準対合で、表示した四つの対称関係と$q(z)$との対合は
+ちょうど$LZ(z)$の四成分になる。中間係数$1/2$はこの対合に必要である。
+残る四つの関係は、自由Segre表示の核を張り、$W$と直交する。
+従って表示した八元が$R_B^\perp$を張る。
+
+二次関係の一致だけでなく、対角部分の全次数表示も確認する。
+自由Segre代数は命題\ref{prop:cy-rankthree-dual-segre}の表示を持つ。
+二重次数$(n,n)$の理想元を、中心行単項式と、列語の間に挟まれた$F_\ell$との積に展開する。
+$F_\ell$以外の行次数は$n-1$、列次数は$n-2$である。
+行因子を一つ$F_\ell$へ移して$uF_\ell$または$vF_\ell$とし、
+残る行因子を左右の列語の長さに従って分けることができる。
+ゆえに対角理想は、この四つの二次元で生成される。これで全次数の同型を得た。
+
+最後の次元計算では、$L$を$2\times3$の行一次式行列と見る。
+その二行は$k(u,v)$上独立である。実際、従属なら、定数上は独立な二行は
+共通の定数列ベクトルの一次式倍となる。
+すると左核は$k^2\otimes kq$となり、$q$が三つの四次式$f,h,g$の定数係数関係を与え、
+列係数階数三に矛盾する。
+八条件$L\mathcal T=0$の間の線型従属は、二行をそれぞれ三次二変数式で掛けた
+多項式関係に対応する。分数体上の独立性により、この三次式はともに零である。
+従って八条件は独立で、解空間の次元は$15-8=7$となる。
+この議論は任意の二平面$L$の上で所要の開部分が非空であるとは主張しない。
+\end{proof}
+
+\begin{lemma}\label{lem:central-quotient-dual-parameters}
+一般の二次代数$A=T(V)/(R)$と、独立な中心二次元からなる空間$Z\subset A_2$を取る。
+$B=A/(Z)$とし、自然な全射$D=B^!\twoheadrightarrow E=A^!$の
+追加二次関係空間を$J$とする。このとき
+\[
+ J\subset Z(D)\quad\Longleftrightarrow\quad
+ \mu:Z\otimes V\longrightarrow A_3\text{ が単射}
+\]
+である。Koszul性も整域性も仮定しない。
+\end{lemma}
+\begin{proof}
+$R'\subset V^{\otimes2}$を$R$と$Z$の持上げが張る空間とすると、
+$J=R^\perp/R'^\perp\cong Z^*$である。
+また$D_3^*$は
+\[
+ K=(R'\otimes V)\cap(V\otimes R')
+\]
+と同定される。$w\in K$の二つの射影を
+$\alpha(w)\in Z\otimes V$、$\beta(w)\in V\otimes Z$とする。
+$Z$が中心なので、$\mu\alpha(w)=\mu\operatorname{flip}\beta(w)$である。
+$\mu$が単射なら$\alpha(w)=\operatorname{flip}\beta(w)$であり、
+全ての交換子$[J,V^*]$が$K$を消す。すなわち$J$は中心になる。
+
+逆に$J$が中心なら同じ対合から$\alpha=\operatorname{flip}\beta$を得る。
+$k\in\ker\mu$を$R'\otimes V$の元$w_0$へ持ち上げると、
+$w_0\in R\otimes V+V\otimes R$である。
+$R\otimes V$の成分を引けば、ある$w\in K\cap(V\otimes R)$で
+$\alpha(w)=k$、$\beta(w)=0$となる。従って$k=0$である。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-rankthree-pencil-sufficiency}
+本節の仮定に加え、次の三条件を仮定する。
+\begin{enumerate}
+\item $E=A^!$はHilbert級数$(1+t)^4$のFrobenius代数である。
+\item 中心二元と四生成元の八つの三次積は独立である。
+\item $D$はKoszulであり、全Hilbert級数が$(1+t)^2/(1-t)^2$である。
+\end{enumerate}
+このとき$A$は本研究のAS正則対象である。
+\end{proposition}
+\begin{proof}
+前補題により$J=\langle j_1,j_2\rangle$は$D$の中心に入る。
+$M=\operatorname{ann}_D(j_1)$、$N=\operatorname{ann}_{D/(j_1)}(j_2)$とすると、
+乗法の核と余核のHilbert級数から
+\[
+ H_E-(1-t^2)^2H_D=t^2\{(1-t^2)H_M+H_N\}=0
+\]
+を得る。$M$または$N$に非零成分があれば、その最小次数の右辺の係数は正になる。
+従って両者は零で、$j_1,j_2$は中心正則列である。
+補題\ref{lem:koszul-regular-quadric-descent}を二回使うと$E$がKoszulとなる。
+Koszul双対性とFrobenius性から$A$は大域次元四のAS正則代数であり、
+$H_A=(1-t)^{-4}$である。
+\end{proof}
+
+この命題は条件3の全次数検証を残す十分条件であって、全特殊値の有限判定ではない。
+逆方向も、一般の二つの独立な中心元が正則列であると仮定して結論してはならない。
+実際、命題\ref{prop:cy-rankthree-first-jump-nine}の例では条件1と2が成立するが、
+有理数上の厳密商計算で
+\[
+ \begin{array}{c|rrrrrr}
+ n&0&1&2&3&4&5\\\hline
+ \dim B_n&1&4&8&12&16&24\\
+ \dim D_n&1&4&8&12&16&20
+ \end{array}
+\]
+となる。$H_D(-t)H_B(t)$の五次係数は4なので、$D$はKoszulではない。
+$D\twoheadrightarrow E$の追加二次元は中心であるが、この事実だけでは不十分である。
+
+\paragraph{検証範囲.}
+検証器99は、記号係数での対合とSegre写像、四つの有理数標本での双対表示、
+固定$L$の八条件の独立性、中心性と三次積の単射性の対応、および上の六次数を検証する。
+全次数の表示と条件付き十分性は本文の証明による。
+独立監査と新規性調査は未了である。

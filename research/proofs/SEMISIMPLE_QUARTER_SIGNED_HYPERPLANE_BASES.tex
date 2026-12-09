@@ -1,0 +1,206 @@
+\section{四乗根の三重・単純固有空間における基底代数の全分類}
+\label{sec:semisimple-quarter-signed-hyperplane-bases}
+定理\ref{thm:semisimple-quarter-signed-hyperplane}の記号で $u=i$ を扱う。
+$u=-i$ の全表示は $i$ を $-i$ に替えて得られる。$S=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$、
+$D=\operatorname{diag}(1,-1)$、$U=W\oplus kz$、$W=\langle x,y\rangle$ と置く。
+表示は全て元の次数付き代数の同型について取る。
+以下の係数表は、指定したテンソル係数を右巡回（末尾が $U$ なら $-i$、$t$ なら $i$）で延長し、未指定の軌道を零とする。
+例えば $F_{31},F_{13}$ は $[xxxy]=1,[xyyy]=1$ からそれぞれ作る純二元四次テンソルである。
+二次関係は得られた四次テンソルの $2|2$ 行列の列像である。
+
+\begin{theorem}\label{thm:semisimple-quarter-signed-filtered}
+$U/W$ の純トップ次数が高々二である全対象は、次の表示で尽くされる。
+混合係数を $[x_itx_jt]=S_{ij}$、$[x_ix_jtt]=-Q_{ij}$、
+$[x_ix_jzz]=Q_{ij}$、$[x_izx_jz]=(K_z)_{ij}$ と取る。
+$Q=SH^{\mathsf T}$、$K_z=J^{-1}Q^{\mathsf T}$ とし、次の一方を使う。
+\[
+ H=\operatorname{diag}(h,-i/h),\quad J=DH,\quad h\ne0;
+ \qquad
+ H=\begin{pmatrix}0&1\\-i&0\end{pmatrix},\quad J=iDH .
+\]
+対角形の例外と許容する追加係数は下表の通りである。空欄は零とする。孤立形および表外の $h$ は追加係数を持たない。
+\[
+\begin{array}{c|c|c|c|c}
+ h&[W^3z]& W^4& [W^3z]\text{の指標}& W^4\text{の指標}\\\hline
+ 1 & [yyyz]& kF_{31}& B^2/A&A^2\\
+ -1 &       & kF_{31}&       &A^2\\
+ i  & [xxxz]& kF_{13}& A^2/B&B^2\\
+ -i &       & kF_{13}&       &B^2
+\end{array}
+\]
+各欄の独立なスカラーは任意である。対角形では $x,y,z,t$ の倍率は $(a,b,\lambda,\eta\lambda)$、
+$\eta^2=1$、$A=a/\lambda,B=b/\lambda$ とし、同じ $h$ の表中の指標作用で同型を判定する。
+孤立形では同じ表示で $a=b$ とする。任意の係数点の全自己同型群はその安定化群である。
+\end{theorem}
+
+\begin{proof}
+$z,t$ を重さ一、$W$ を重さ零とする。混合 $t$ 部は重さ二である。
+最高成分の $2|2$ 階数は六以下である。$Q_z=([x_ix_jzz])$ が零なら、$W$ で割った商は $z,t$ の二文字で、
+$z^2,zt,tz$ の係数を持つ関係が無い。高々 $t^2$ で割った自由代数の指数増大は許されない。
+$W^2$ と $\langle z^2,t^2\rangle$ の交差ブロックは $2\dim\langle Q_z,Q_t\rangle$ の階数を占め、
+$t$ 混合ブロックは階数二、$z$ 混合ブロックは非零である。従って $Q_z,Q_t$ は比例し、両者が可逆である。
+$z$ の規格化で $Q_z=-Q_t=Q$ と取ると、$z$ 混合ブロックは階数二で
+\[
+ M_z=\begin{pmatrix}K_z&iQ^{\mathsf T}\\-iQ&-iK_z\end{pmatrix},
+ \qquad K_z^{\mathsf T}=-K_z .
+\]
+$K_z=0$ なら階数四なので $K_z$ は可逆である。像は $zx=J(x)z$ のグラフとなり、
+$JK_z=Q^{\mathsf T}$、$JK_zJ^{\mathsf T}=i K_z$ を得る。特に $\det J=i$ で、
+$H^2Q=J^2Q=-i Q^{\mathsf T}$ である。$K_t=S$ とすると $K_z$ は $DS$ の非零倍なので $J$ は $HD$ の定数倍である。
+対角 $H$ では $J=\pm DH$、反対角 $H$ では $J=\pm iDH$ となる。
+$S$ の二等方線の交換で符号を取り、反対角形の $H$ の右上成分は対角倍率により一にできる。
+一定符号を選んだ後は $JH^{-1}$ の異なる二固有値が基底順序を固定し、これより定理の最高成分の全同型を得る。
+
+残る成分を $C_{ijk}=[x_i x_j x_k z]$、$F_0=([x_ix_jx_kx_l])$ とし、
+$T_{ij,k}=C_{ijk}, V_{ij,k}=C_{kij}$ とする。$P$ は $\operatorname{vec}(Q)^{\mathsf T}$ の核の基底列とする。
+偶行列の最後の二列 $Q,-Q$ による双曲平面を除き、残る $M_z$ の可逆な右下主小行列を消去すると、
+元の階数六の必要十分条件は
+\[
+ P^{\mathsf T}(T+iVJ^{\mathsf T})=0,\qquad
+ P^{\mathsf T}\big(F_0-V(-iK_z)^{-1}V^{\mathsf T}\big)P=0 .
+\]
+補直線の変更 $z\mapsto z+v$ は $C$ に $Q_{ij}v_k+(K_z)_{ik}v_j-i v_iQ_{jk}$ を加える。
+この二列は常に独立である。対角形では異なる多重次数に属し、各列の非零係数の分子の最大公約数は一である。
+第一式の同次巡回軌道は $xxx,yyy,xxy,xyy$ で、$j=h,k=i/h$ として各乗数は
+$-ij,-ik,ij^2k,ijk^2$ である。一が含まれないときは $T+iVJ^{\mathsf T}=\operatorname{vec}(Q)v^{\mathsf T}$ の解は高々二次元で、上の二列で尽くされる。
+四つの例外を第一式に代入すると、この二列を除いた核は順に表の三次欄となる。孤立形の核も二列だけである。
+純二元四次の巡回基底は $F_{31},F_{22},F_{13}$ の三本で、中央は $[xxyy]=1$ とする。
+対角形の $P^{\mathsf T}F_0P$ でこれらの列は相異なる非零行に支持を持ち、それぞれの係数の最大公約数は
+$h^2-1,1,h^2+1$ である。孤立形では三列独立である。残した単独の三次成分の $V$ は階数一以下なので、
+交代行列による二次補正は零である。
+
+最高成分の関係は $Q$、$z^2-t^2$、$tx=H(x)t, zx=J(x)z$ $(x\in W)$ である。
+$H,J$ は $Q$ の直線を保ち、$H^2=J^2$ なので、四混合規則の純二次関係との三次重なりが解消する。
+$W$ は標準量子平面（対称形は等方基底を選ぶ）、$z+t,z-t$ は反交換平面である。
+従って二量子平面の順序基底から六先頭語のPBW表示を得る。全階数は最高階数と等しいので全関係をこの六規則に持ち上げられる。
+最高成分の四つの一次収縮は独立であり、全トップでも $W^*,\langle z,t\rangle^*$ の最高重さは二と一で独立性が残る。
+三次次元は $64-48+4=20$ 以上で、規則の二十正規語が張るので三次重なりが全て解消する。
+従ってPBW、Koszulで、階数 $4,6,4$ の四次テンソルによる完全積対合からAS正則となる。
+補直線の変更は正規化した三次係数を相互に写さない。対角群が全トップに掛ける共通倍率は $ab\lambda^2$ であり、表の指標を得る。
+\end{proof}
+\begin{theorem}\label{thm:semisimple-quarter-signed-cubic}
+純トップの $U/W$ 次数が三である全対象は以下の二種類である。
+$[x_i zzz]=a_i$、二つの $z$ を含む純 $U$ 成分は全て零とし、
+$[x_i x_jtt]=-Q_{ij}$、$[x_itx_jt]=(H^{-1}Q^{\mathsf T})_{ij}$ とする。
+$C=([x_ix_jx_k z])$ は $xxx,xxy,xyx,xyy,yxx,yxy,yyx,yyy$ の順で書く。
+\begin{enumerate}
+\item $a=x$、$H=\operatorname{diag}(h,-i/h)$、$Q=SH^{\mathsf T}$、$h\in\{1,-1,i,-i\}$ と取る。
+$C=(0,0,0,-1,0,-i/h^2,1,0)$ とし、純二元四次を $vF_{31}$ $(h^2=1)$ または $vF_{13}$ $(h^2=-1)$ とする。
+前者のパラメータ代表は $v=0,1$、後者は $v\in k/(v\sim -v)$ である。異なる $h$ は同型にならない。
+全同型は $(x,y,z,t)$ の倍率 $(p,b,\lambda,\beta)$ で
+\[
+ b^2=\lambda^2,\qquad \beta^2 b=\lambda^3,\qquad
+ v'=v\,p^{e-1}b^{4-e}/\lambda^3,\qquad
+ e=\begin{cases}3& h^2=1,\\1&h^2=-1\end{cases}
+\]
+を満たすもの全てである。
+\item $Q=\operatorname{diag}(1,-i)$、
+$H=hI$ $(h^2=-i)$ または $H=\left(\begin{smallmatrix}0&1\\-i&0\end{smallmatrix}\right)$ と取る。
+$a=\alpha x+\delta y$ は $a^{\mathsf T}Q^{-1}a=\alpha^2+i\delta^2\ne0$ を満たす任意の非零ベクトルとする。
+\[
+ C=(\delta,i\alpha,-i\alpha,-i\delta,i\alpha,i\delta,-i\delta,\alpha),
+ \qquad F_0=0 .
+\]
+$H$ がスカラーのときは各 $h$ につき一類であり、反対角のときは
+$\mathbf P^1\setminus\{a^{\mathsf T}Q^{-1}a=0\}$ を $[a]\mapsto[Ha]$ で割ったものが同型類である。
+全同型は $(g,z\mapsto\lambda z,t\mapsto\beta t)$ で
+\[
+  gH=Hg,\qquad gQg^{\mathsf T}=\sigma Q,\qquad ga=\rho a',
+  \qquad \lambda^2=\det g,\qquad \beta^2\sigma=\lambda^3\rho
+\]
+を満たすもの全てである。
+\end{enumerate}
+両表示で自分自身への同型が全自己同型群を与える。両定理の自己同型群に非自明な単冪元は無い。
+四個の $z$ の成分は巡回性で零なので、以上で三重固有値 $\pm i$、単純固有値 $\mp i$ の全基底を尽くす。
+\end{theorem}
+
+\begin{proof}
+\paragraph{補直線の一意化}
+$[x_i zzz]=a_i$ とし $L=(a,-ia)^{\mathsf T}$ を $(Wz,zW)$ の二ブロックで読む。
+$z^2,t^2$ の列はそれぞれ $(Q_z,L,0,0)^{\mathsf T}$、$(-Q,0,0,0)^{\mathsf T}$ で、互いの対合は零である。
+階数四の偶交代行列でこれらが独立であるため、その直交補の制限形式は零となる。
+特に $M_z$ は $\ker L^{\mathsf T}$ 上で零である。
+一時的に $a=x$ とすればこの核は $yz,zy,ixz+zx$ によって張られる。三対の積を取ると
+\[
+ K_z=\begin{pmatrix}0&c\\-c&0\end{pmatrix},\qquad
+ Q_z=\begin{pmatrix}b&c\\-ic&0\end{pmatrix}
+\]
+を得る。$z\mapsto z+v$ で $Q_z$ は $av^{\mathsf T}-iv a^{\mathsf T}$ だけ、
+$K_z$ は $av^{\mathsf T}-va^{\mathsf T}$ だけ変化する。従って $b,c$ を消す補直線は一意である。
+この表示では $z^2,t^2$ は互いに独立な $L,-Q$ だけと対を成す。
+$Y$ を $\ker L^{\mathsf T}$ の基底列に取ると、偶階数四の必要十分条件はちょうど
+\[
+   P^{\mathsf T}(T,\,iV)Y=0,\qquad P^{\mathsf T}F_0P=0.        \tag{QH}
+\]
+実際、$L,-Q$ とその双対の二組を取り除くと、残る制限行列はこの二ブロックとその転置だけである。
+特に二組の下位係数の条件は独立である。二次関係は $Q,az-iza,tx-H(x)t,ty-H(y)t$ および
+$z^2+E(W^2),t^2+D(W^2,Wz,zW)$ の形となる。$E$ は $Q$ を、$D$ は $Q,az-iza$ を加える自由度を持つ。
+
+\paragraph{三次係数の全ての核}
+対角 $H$ のとき $S$ の等方線上の $a$ は基底順序を替えて $a=x$ に取れ、
+両成分が非零なら対角倍率により $a=x+y$ に取れる。第一式(QH)は九行八列の線形系である。
+$P,Y$ をそれぞれ $\operatorname{vec}(Q)^{\mathsf T},L^{\mathsf T}$ の核の標準消去基底に取ると、
+八次小行列式の分子の最大公約数は次式である。消去で必要な分母は $h$ の冪と非零定数に限られる。
+\[
+\begin{array}{c|c}a&\gcd\text{（モニック）}\\\hline
+x&(h^4-1)(h^2+i)\\
+x+y&h^2+i
+\end{array}
+\]
+$C=0$ なら $z^2$ が単独関係となり、その全テンソル冪が Koszul 空間に入るため排除される。
+$h^4=1,a=x$ で第一式(QH)の核は定理の $C$ が張る直線である。第二式の核は前定理と同じ $F_{31}$ または $F_{13}$ の直線である。
+$h^2=-i$ は $H=hI$ かつ $Q$ が対称で、$Q$ を $\operatorname{diag}(1,-i)$ にできる。
+反対角の $H$ も二等方線の倍率により定理の形に取ると同じ $Q$ になる。
+この対称形では $a=(1,d)$ と $(0,1)$ の二チャートで第一式の七次小行列式の分子の最大公約数が一となる。
+前者の計算に核基底の分母 $d$ を使う場合は $a=(1,0)$ にも直接代入できる。
+定理の非零ベクトル $C(a)$ は恒等的に核に入るので各点でちょうど一本であり、四次係数の核は零である。
+
+\paragraph{全閉値での正則性}
+三次係数をまず $cC$ と書く。$c\ne0$ は上の平方排除から必要である。
+$2|2$ 行列の列像を $t^2,z^2$ の順に簡約した二関係から、$zW,Wz$ における $az-iza$ と $t^2+D$ の
+それぞれ二列の独立性を調べる。対角 $h^4=1$ の形では $E=-cy^2$ であり、$D$ の $yz,zy$ 成分は双方とも非零である。
+対称形では $E=ic(xy-yx)$、$D$ の $zW,Wz$ での各ベクトルと $a$ の二行列式は、
+それぞれ $c(\alpha^2+i\delta^2)$ の非零定数倍である。
+これらは $Q,L$ の加算に依存しない。$\alpha^2+i\delta^2=0$ なら、$t,a$ による商において $D$ の混合部は消え、
+$Q$ の像も零となる。実際 $(-\delta,\alpha)Q(-\delta,\alpha)^{\mathsf T}=-i(\alpha^2+i\delta^2)$ である。
+$D$ はこの場合 $W^2$ 成分を持たず、$E$ は交換子なので同じ商には $z^2$ だけが残り、指数増大する。
+
+残る全点で次数四テンソルから標準の両側収縮核による Frobenius 代数 $E_\Phi$ を作る。
+一次収縮は $t^*$ について $WWt$ 成分、$W^*$ について独立な $Wtt$ 成分、$z^*$ について $Wzz$ 成分を持つので独立である。
+従って Hilbert ベクトルは $(1,4,6,4,1)$ である。$Z,T$ は $z,t$ の双対生成元とし、
+右イデアル $I_B= B E_\Phi$ を一次部分空間 $B$ に対して書く。$ZT=TZ=0$ である。
+$T$ の左右の一次乗法は $tW,Wt$ の二次元と $t^2$ の独立な成分により階数三である。
+$Z$ でも先ほど示した $zW,Wz$ の二次元と $z^2$ の成分から両階数三である。
+従って $I_T,I_Z$ の正次数次元は共に $(1,3,3,1)$ であり、右零化イデアルは順に $I_Z,I_T$ である。
+ここで三次次元は Frobenius 対合から逆側の一次乗法の階数に等しい。
+
+$B=\langle Z,T\rangle$ と置くと $I_B$ の正次数次元は $(2,5,4,1)$ である。
+二次では $T W^*$ の二成分と $Z W^*,Z^2$ の三成分が独立で、$T^2$ は $Z W^*$ に含まれる。
+これは六関係上の評価ベクトルで見れば、$ZW^*$ の二成分が $L,t^2+D$ の座標を全て張ることによる。
+三次では反対側の $Z,T$ の一次核の共通部分が零である。
+$T B\subset I_Z$ なので $(I_Z:T)=I_B$ が各次数の次元から従う。
+$g\in W^*$ を $Q(g,g)=0$ の非零ベクトルに取り、$B'=B+kg$ と置く。
+$I_B$ が二次で欠く座標は $Q$ の評価だけであり、$Q$ の非退化性から $I_{B'}$ は二次以上を全て含む。
+$(I_B:g)$ の一次部分は $B+\ker Q(g,-)=B'$ で、二次以上は全て入り、これは $I_{B'}$ に等しい。
+$B'$ から全空間へ一次元増やすと最後のコロンは $E_{\Phi,+}$ である。
+従って $0,I_Z,I_T,I_B,I_{B'},E_{\Phi,+}$ は Koszul filtration を成す。
+$E_\Phi$ は Koszul かつ二次的で、その二次双対はまさに上の六関係の代数である。
+Koszul 双対性と Frobenius 対合により四次元AS正則、所要のHilbert級数と指定中山を得る。
+
+\paragraph{同型}
+$W,kt,ka$ と一意な補直線は内在する。
+対角非対称形で $x=a$ の固有値 $h$ は不変で、$H$ の固有線は相異なる。
+従って残る $W$ の変換は対角であり、$a$ の最高係数に対する三次係数の倍率は $b^2/\lambda^2$ となる。
+これで $c=1$ に取れ、$WWtt$ と純四次の比較は定理の二式を与える。
+対称形では $gQg^{\mathsf T}=\sigma Q$ に対して
+$g^{\otimes3}C(a)=(\det g)C(ga)$ である。例えば
+$\left(\begin{smallmatrix}p&q\\iq&p\end{smallmatrix}\right)$ と $\operatorname{diag}(1,-1)$ に直接代入すればよく、
+これらは二元相似群を尽くす。特に $\lambda$ で $c=1$ にでき、その後の係数比較は定理の式になる。
+各射影相似変換は平方根を選んで必ずこれらの式へ持ち上がる。
+$H$ がスカラーのとき射影相似群は非等方線上で推移的である。反対角形では $H$ の二固有線が
+$Q^{-1}$ に関して非等方かつ直交し、固有線ごとの倍率の平方は等しい。従って $H$ と正確に可換な射影相似は $1,[H]$ で尽くされる。
+スカラー形でも非等方線の安定化群は射影的に高々二元で、その非自明元は反射である。
+従って全基底で各自己同型の $W$ 成分は半単純であり、唯一の補直線と $kt$ も保存されるので非自明な単冪元は存在しない。
+\end{proof}
+\path{code/verify_semisimple_quarter_signed_hyperplane_bases.py} は巡回係数から三次・四次の全核、最大小行列式の最大公約数、
+真の二次関係の射影および両側の旗の非退化条件を標数零で検算する。

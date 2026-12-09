@@ -1,0 +1,7 @@
+HIGH_DERIVED 14.9
+ALL_SCHUR_IDENTITIES_PASS 39.0
+Traceback (most recent call last):
+  File "/workspace/as4/work/1320_lambda3_conditional_family_model.py", line 27, in <module>
+    for p in json.loads(Path('certificates/finite_three_simple_lambda3_saturation/'+name+'.json').read_text())['quadratic_polynomials']:assert ev(R.from_expr(s.sympify(p,locals=loc)),parity)==0
+                                                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

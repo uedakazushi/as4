@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "All scalar +/-i,c0 split one-point projections U=aT+W,dimT=dimW=3,with W having empty projective base.",
+  "conclusion": "Every regular algebra is in the previously classified Hesse Sklyanin extension family;the full Hesse isomorphism/Aut classification applies.",
+  "pure_T_cyclic_dimension": 18,
+  "all_syzygy_identities": 54,
+  "last_pair_symmetric_coefficient_map_rank": 18,
+  "structural_lemma": "q_ij in W;sum_j x_j(q_ji+i*q_ij)=0;the complete-intersection net has no linear syzygies,hence q_ji=-i*q_ij;transpose twice gives q_ij=0 and w0=0.",
+  "rank_six_reduction": "SS invertible gives rectangular rank3;left/right partials equal by the same no-linear-syzygy argument;restriction(i-1)K gives K0.",
+  "Hesse_normal_form_source": {
+    "url": "https://arxiv.org/pdf/math/0611590",
+    "version": "v3",
+    "locator": "Section2,Lemma1,PDFpage4;algebraically closed field,char!=3"
+  },
+  "dependency_certificate": "certificates/scalar_quarter_onepoint_hesse_complete_certificate.json",
+  "dependency_sha256": "7f7c512222ff713cde5c376fe8b340f5ede14bd5cd7139d9c67e9ffb85eb037c",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Splitting of an arbitrary reduced-one-point projection is not proved;non-split one-point,two-point/empty bases and global classification remain open."
+  ]
+}

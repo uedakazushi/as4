@@ -1,0 +1,61 @@
+\documentclass[a4paper,10pt]{ltjsarticle}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,luatexja-fontspec,hyperref}
+\setmainjfont{IPAexMincho}
+\newtheorem{lemma}{補題}
+\title{追加有理族のアフィン二周期対に対する障害}
+\author{}
+\date{2026年10月31日}
+\begin{document}
+\maketitle
+このノートは幾何学的一般点でAS正則と証明済みの有理族 $B_r$ に関する
+一つの有限恒等式を記録する。全閉値のAS正則性と候補網羅性は未解決である。
+
+$Q=b^2+bc-(r^2/4)ac$ の元の巡回核から取り出した、対称部分が固定の六二次式と
+一致する六関係基底を $R(r)$ とする。これは本体原稿の追加有理族と同じ基底であり、
+$D=r(r^3-8)(3r^3+8)$ が非零の全域で正則である。
+$p=(1,p_1,p_2,p_3)$、$q=(1,q_1,q_2,q_3)$ とし、
+\[
+ F_j=\sum_{a,b=0}^3q_ap_bR_{4a+b,j},\qquad
+ F_{j+6}=\sum_{a,b=0}^3p_aq_bR_{4a+b,j}\quad(1\le j\le6)
+\]
+と書く。
+\begin{lemma}
+$D(r)(r^3+8)\ne0$ なら、$F_1=\cdots=F_{12}=0$ を満たす $p,q$ は存在しない。
+すなわち、この開部分の $B_r$ の関係式には $p_0q_0\ne0$ の二周期対はない。
+これは境界チャートの二周期対やAS正則性を排除する主張ではない。
+\end{lemma}
+\begin{proof}
+$A=(r^6-64)(3r^3+8)$ とし、
+\begin{align*}
+a_1&=\frac{-2r^8-24r^5+64r^2}{A},&
+a_2&=\frac{2r^9+12r^6+32r^3}{A},&
+a_3&=\frac{-8r^7}{A},\\
+a_4&=\frac{-2r^4}{r^6-64},&
+a_5&=\frac{r^5}{r^6-64},&
+a_6&=\frac{-4r^3}{(3r^3+8)(r^3+8)}
+\end{align*}
+と置く。元の十二式について、次の有理関数係数の多項式恒等式が成り立つ：
+\[
+ \frac{q_3}{2}(F_1+F_7)-\frac12(F_3+F_9)
+ +i q_1\sum_{j=1}^6 a_j(F_j-F_{j+6})=1.
+\]
+この恒等式を $\mathbf Q(i)(r)[p_1,p_2,p_3,q_1,q_2,q_3]$ 上の全係数で確認した。
+全係数の分母の既約因子は $D(r)(r^3+8)$ の因子だけなので、
+指定した全閉値で恒等式は有効である。十二式が零なら右辺が零となるため矛盾する。
+\end{proof}
+
+$r=-2$ では $r^3+8=0$ であり、この例外は実際に必要である。
+そこには $p=(1,i,1,i)$ と $q=(1,-i,1,-i)$ の二周期対が存在し、
+その二点と二つの平方零線形元から九イデアルのKoszulフィルトレーションを得た。
+従って、この二周期対をそのままアフィンの二周期対として一般値へ変形する方針は使えない。
+四周期の点や境界チャート、別のイデアル構成を調べる必要がある。
+
+恒等式はSingularによる発見後、元の関係式を再構成して独立に再生した。
+最終再生にはCASや有限体計算は必要ない。
+コードはリポジトリの\par\noindent
+\texttt{code/verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\par\noindent
+\texttt{form\_II\_y\_affine\_two\_cycle\_obstruction.py}\par\noindent
+にあり、literal係数は同名の\texttt{research\_inputs/}内JSONに保存している。
+この補題は研究上の障害条件であり、全閉値正則性の完了や全体の完全分類ではない。
+\end{document}

@@ -1,0 +1,130 @@
+\clearpage
+\section{一交換子・対称階数四の十六候補}\label{sec:cy-one-commutator-rankfour-projections}
+一交換子層のうち、$SS$成分の階数が4である場合を有限個の線形候補へ帰着する。
+ここで分類するのは、$U=\pi_S(R)$だけでなく$U_0=\operatorname{im}SS$を伴う組である。
+この区別は、$U$内の二次関係が複数ある場合にも必要である。
+
+\begin{theorem}\label{thm:cy-one-commutator-sixteen-projections}
+$\dim U=5$, $\operatorname{rank}SS=4$の場合、組$(U_0,U)$の実$\operatorname{GL}(V)$軌道は、次の十六候補に尽きる。
+各行の$q$を一つずつ選び、$U=U_0\oplus kq$とする。
+表の係数数は、$SS$を規格化した全巡回トップのアフィン係数数である。
+\[
+\begin{array}{c|l|c|c}
+ U_0&q\text{ の候補}&\text{候補数}&\text{巡回係数数}\\\hline
+ \operatorname{Span}(ac,ad,bc,bd)&a^2,\ ab,\ a^2+c^2,\ a^2+cd,\ ab+cd&5&16\\\hline
+ \operatorname{Span}(a^2,ab,ac,bc)&d^2,\ d^2+b^2,\ d^2+b^2+c^2&3&17\\
+ \text{同上}&ad,\ ad+b^2,\ ad+b^2+c^2&3&17\\
+ \text{同上}&bd,\ bd+c^2&2&17\\
+ \text{同上}&(b+c)d&1&17\\
+ \text{同上}&b^2,\ b^2+c^2&2&20
+\end{array}
+\]
+これらは組$(U_0,U)$として互いに異なる軌道である。
+積写像$\operatorname{Sym}^2U\to\operatorname{Sym}^4V$の核は、最後の二候補で順に三次元・二次元、
+他の十四候補で一次元となる。
+この表は候補の完全帰着であり、十六のAS正則族の存在を主張しない。
+\end{theorem}
+
+\begin{proof}
+階数4の二次関係は、四つの独立二次式について$q_0q_3=q_1q_2$と書ける。
+一意分解により、その四次元像は$L_1L_2$、$\dim L_i=2$となる。
+従って$U_0$は非共有Segre型または共有Segre型である。
+$SS$の像は内在的なので、その安定化群を用いて残る$q$を分類すればよい。
+
+非共有型では$V=L_1\oplus L_2$であり、$q$を$U_0$で割った剰余は
+$\operatorname{Sym}^2L_1\oplus\operatorname{Sym}^2L_2$に属する。
+二つの二次形式の階数は各0,1,2であり、同時に零ではない。
+二ブロックの交換を除いて、順序なし階数対は
+$(0,1),(0,2),(1,1),(1,2),(2,2)$の五つとなる。
+二変数合同変換により、表の五代表を得る。
+$q^2$の外側双次数$(4,0)$または$(0,4)$、続いて$qU_0$の双次数$(3,1),(1,3)$を比較すると、
+新たな二次関係は生じない。
+従って積写像核は元のSegre関係の一本だけである。
+
+共有型では$U_0=\operatorname{Span}(a^2,ab,ac,bc)$とする。
+その全安定化群は、$b,c$の交換を加えた
+\[
+ a\mapsto ra,\quad b\mapsto pa+sb,\quad c\mapsto qa+tc,
+ \quad d\mapsto ua+vb+wc+zd,
+ \qquad rstz\ne0
+\]
+である。
+$U_0$を法として、追加の二次式を
+\[
+ q=\delta d^2+d\ell(a,b,c)+\alpha b^2+\beta c^2
+\]
+と書く。
+$\delta\ne0$なら平方完成で$d\ell$を除去でき、$\alpha,\beta$の非零成分数0,1,2により最初の三候補となる。
+$\delta=0$, $\ell\ne0$なら、共有直線$ka$と二平面の旗に関して
+$\ell=a$, $b$, $b+c$の三場合へ移せる。
+$\ell=a$では$\alpha,\beta$の零・非零が残り、三候補となる。
+$\ell=b$では$d$の移動で$\alpha$を除去でき、$\beta$の零・非零による二候補となる。
+$\ell=b+c$では$d$の$b,c$方向への移動で両方を除去でき、一候補となる。
+最後に$\delta=\ell=0$なら$q=b^2$または$b^2+c^2$の二候補である。
+各分類に用いた次数、旗に対する$\ell$の位置、残る二次形式の階数は不変なので、十一候補は相異なる。
+
+$q$が$d$を含む九候補では、関係を$\lambda q^2+qf_2(a,b,c)+f_4(a,b,c)=0$と書き、
+最高$d$次数を比べると$\lambda=f_2=0$となる。
+よって核は元のSegre関係の一本だけである。
+$q=b^2$では核は
+\[
+ q_0q_3-q_1q_2,\quad q_0q_4-q_1^2,\quad q_1q_3-q_2q_4
+\]
+の三本、$q=b^2+c^2$では
+\[
+ q_0q_3-q_1q_2,\qquad q_0q_4-q_1^2-q_2^2
+\]
+の二本である。積の単項式係数を比較して、これらが全核であることを確認できる。
+全巡回係数数は次の線形表示で得られる。
+\end{proof}
+
+\paragraph{全候補の巡回係数と階数六の条件}
+先頭四二次式の関係行列を$A_0$とし、$A=\operatorname{diag}(A_0,0)$とする。
+$A_{03}=A_{30}=1/2$, $A_{12}=A_{21}=-1/2$で規格化する。
+$C_0$は、非共有型では
+\[
+ (E_{14}+E_{41}-E_{23}-E_{32})/8,
+\]
+共有型では$(E_{01}+E_{10})/8$である。
+全トップは、埋め込み$(U_0,q,\omega)$に対し
+\[
+ \begin{pmatrix}A&B\\B^{\mathsf T}&C_0+\gamma J_6\end{pmatrix}
+\]
+と書ける。
+$B$は$5\times6$混合巡回系の全核を動き、その次元は表の順に15、16、19である。
+$\gamma$を加えると表の係数数となる。
+全ての核基底は証明書に保存してある。
+
+$B$の最初の四行を$B_0$、最後の行を$b$と書く。
+対象層の階数条件は、正確に
+\[
+ b\ne0,\qquad
+ \left.(C_0+\gamma J_6-B_0^{\mathsf T}A_0^{-1}B_0)\right|_{\ker b}=0
+\tag{R4}
+\]
+である。
+実際、$A_0$を消した後の行列は$\left(\begin{smallmatrix}0&b\\b^{\mathsf T}&D\end{smallmatrix}\right)$であり、
+$b$の非零方向との二座標を消せば$D|_{\ker b}$が残る。
+必要な階数は$4+2=6$なので、その残余は零でなければならない。
+同値な条件は、ある行ベクトル$\ell$について$D=b^{\mathsf T}\ell+\ell^{\mathsf T}b$と書けることである。
+この有限な式だけでAS正則性を結論してはいけない。
+
+\begin{corollary}\label{cor:five-quadrics-rankfour-no-rankfive}
+四変数の独立な五二次式の空間$U$が階数4の二次関係を持つなら、
+$U$内の全ての二次関係の階数は高々4である。
+従って階数5の$SS$層は、本節のどの$U$とも重ならない。
+\end{corollary}
+\begin{proof}
+前定理の分類は、二次式の一意分解だけから得られており、AS正則性を使わない。
+核が一本の十四候補では明らかである。
+$q=b^2$の三関係は、$2\times3$行列
+$\left(\begin{smallmatrix}q_0&q_1&q_2\\q_1&q_4&q_3\end{smallmatrix}\right)$の二次小行列式である。
+三次元空間の全二ベクトルは分解可能なので、その任意の線形結合も二列を選び直した一つの$2\times2$行列式となり、階数は高々4である。
+$q=b^2+c^2$では任意の関係が
+$q_0(\lambda q_3+\mu q_4)-\mu q_1^2-\lambda q_1q_2-\mu q_2^2$と書け、やはり階数は高々4である。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_rankfour\_projections.py}は、十六候補の全積写像核、
+全巡回核、任意の二次関係の階数上限、および(R4)の双線形表示を検証する。
+各候補で六関係の存在、全許容値の正則性、同型条件を扱う証明先は
+系\ref{cor:cy-one-commutator-rankfour-complete}に候補と同じ順で示す。

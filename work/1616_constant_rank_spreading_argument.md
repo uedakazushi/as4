@@ -1,0 +1,11 @@
+# Conditional all-fiber Koszul-filtration spreading criterion
+
+Let R be an integral domain, E a graded R-algebra, finite free in degrees 0..d and zero above, generated in degree1. Suppose a finite list of degree-one subbundles S_j (including0 andV) has constant-rank generated ideal components I(S_j)_n in every geometric fiber. For each table row require S_j=U+R ell as subbundles with one rank increment. Assume the table is a Koszul filtration over Frac(R).
+
+Then the same table is a Koszul filtration in every geometric fiber.
+
+Reason: constant-rank image presentations are locally split subbundles (generic upper-minor identities hold in R, and a nonzero maximal minor is a local unit). Hence E_(n+1)/I(U)_(n+1) is locally free. The map I(Z)_n -> that quotient, x -> x ell, vanishes generically and thus everywhere: a map to a locally free module over a domain cannot be nonzero torsion. The kernel in each fiber has dimension dim E_n - rank I(S)_(n+1) + rank I(U)_(n+1), since I(S)=I(U)+E ell. The generic colon equality shows this equals rank I(Z)_n, which is constant. Inclusion plus equality of dimensions proves every colon fiber equality. All degrees are finite because E is zero above d. Fixed table/zero/full ideals give the usual Koszul-filtration lemma on each fiber.
+
+APPLICATION IS STILL CONDITIONAL: generic13colons passed1613; all-fiber constant-rank ideals are not yet proved. Need rank-minor unit ideals of REGULAR original presentations, not generic pivot norms. Use mixed symmetric E2 representatives Q and E3 duals from1611 to remove apolar-basis poles. For degree2 ranks use RAW R6 evaluations (W Q^T=R6); for degree3 use Q representatives and left-W coordinates, avoiding B^-1. Degree4 follows Frobenius/nonzeroS. Matrix upper rank bounds follow generic exact identities over the integral quadratic cover; lower bounds require unit-ideal certificates.
+
+Norms of individual minors can miss coverage where opposite quadratic branches have different nonzero minors. Add norms of h1+c*h2 for at least3 distinct constants c: at a fixed base point at most two c make one of two branches vanish, so one sum is nonzero on both whenever two minors cover both branches. Do not use gcd1 of multivariate minors as proof of unit ideal; common zeros can be finite. Primitive QQ/Gaussian saturated unit ideals or explicit Bezout witnesses must be checked.

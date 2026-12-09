@@ -1,0 +1,35 @@
+{
+  "status": "PASS_INACTIVE_UNTRACKED_DISCOVERY_JSONS_LOSSLESS_PACK_AND_EXACT_RESTORE_COMMANDS",
+  "records": [
+    {
+      "original": "work/6037_native_optimized_Q_GB_state.json",
+      "bytes": 42141746,
+      "sha256": "3ffb20b2d532306323960f4efa4c87242fe643efe2cfe702def1985767a81517",
+      "backup": "work/6037_native_optimized_Q_GB_state.json.gz",
+      "backup_bytes": 18121889,
+      "backup_sha256": "3e037d0ce4484de591431ff150a25ffbb4194923f98079d4ab9a88c057af5a42",
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/6037_native_optimized_Q_GB_state.json.gz',\"rb\"),open('work/6037_native_optimized_Q_GB_state.json',\"wb\"))"
+    },
+    {
+      "original": "work/6052_native_compact_GB_degree4_state.json",
+      "bytes": 35181262,
+      "sha256": "51700ba0cc7550bae992eae222b540812ef7d8fda72547f1bcabc8e5f7d48260",
+      "backup": "work/6052_native_compact_GB_degree4_state.json.gz",
+      "backup_bytes": 15630470,
+      "backup_sha256": "2d98426b72ce86b27ca6d79bcdef6e5b5780eb5656abc7031f7da6f6e4ee163b",
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/6052_native_compact_GB_degree4_state.json.gz',\"rb\"),open('work/6052_native_compact_GB_degree4_state.json',\"wb\"))"
+    },
+    {
+      "original": "work/7386_projected270_raw_degree3.json",
+      "bytes": 59033509,
+      "sha256": "d1268c93cdcdf0d93cbc45b0ae5f69402c969f1783fb68c7590612556b5271ee",
+      "backup": "work/7386_projected270_raw_degree3.json.gz",
+      "backup_bytes": 11470448,
+      "backup_sha256": "3b6d5f1d25c75d116d71877d46c08ff5a99dd4a2c9a5e7639e83a681fb58964a",
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/7386_projected270_raw_degree3.json.gz',\"rb\"),open('work/7386_projected270_raw_degree3.json',\"wb\"))"
+    }
+  ],
+  "net_reclaimed_bytes": 91133710,
+  "workspace_free": 216879104,
+  "utc": "2026-11-07T18:03:24.032014+00:00"
+}

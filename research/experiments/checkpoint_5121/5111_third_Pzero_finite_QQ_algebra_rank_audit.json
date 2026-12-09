@@ -1,0 +1,142 @@
+{
+  "status": "PASS_EXACT_FOUR_THIRD_PZERO_CLASS_TOP_RANKS",
+  "cases": [
+    {
+      "name": "X9_Z16r",
+      "eta_zero": false,
+      "top_flattening_ranks": [
+        4,
+        4,
+        4,
+        1
+      ],
+      "pivot_columns": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "compact_C_rank": 4
+    },
+    {
+      "name": "X9_Z-16r",
+      "eta_zero": true,
+      "top_flattening_ranks": [
+        4,
+        4,
+        4,
+        1
+      ],
+      "pivot_columns": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "compact_C_rank": 4
+    },
+    {
+      "name": "X1_Zminus2r",
+      "eta_zero": false,
+      "top_flattening_ranks": [
+        3,
+        4,
+        3,
+        1
+      ],
+      "pivot_columns": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "compact_C_rank": 4
+    },
+    {
+      "name": "X17_Zminus34r",
+      "eta_zero": false,
+      "top_flattening_ranks": [
+        4,
+        6,
+        4,
+        1
+      ],
+      "pivot_columns": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "compact_C_rank": 6
+    }
+  ],
+  "seconds": 3.1027458360003948
+}

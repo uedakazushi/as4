@@ -1,0 +1,59 @@
+\subsection{原始四乗根の接線二点と交換割線}
+\begin{theorem}\label{thm:moduli-quarter-tangent-points}
+定理\ref{thm:moduli-quarter-secants}と同じ中山・混合階数二の全通常像閉包の
+既約成分は $Z_{4,0},Z_{4,+},Z_{4,-}$ と交換割線の軌道閉包であり、
+次元は $16,16,16,14$ である。接線点 $z=\epsilon i$ ($\epsilon=\pm1$) を
+通る全 AS 成分は $Z_{4,\epsilon}$ のみである。
+交換割線点を通る全 AS 成分 $Z_{4,\rm sw}$ も一意であり、その全通常自己同型による
+一段 twist の飽和閉包に一致する。次元は十五、一般群は
+$\mathbb G_m^2\times\mu_2$、有理同型商次元は一、$\GL_4$ 商スタック次元は負一である。
+\end{theorem}
+\begin{proof}
+分類稿の原始四乗二平面の表で $e_1,e_2,e_3,e_4$ は $ac,ad,bc,bd$ に対応する。
+$p=e_1+e_4$, $q=e_2+r^2e_3$ とし、
+\[
+ K=pq^T+qp^T,\qquad C=\epsilon(i p q^T+q p^T),\qquad
+ (A,B,D,F,G,H)=(ir^2,0,1,1,0,ir^2)
+\]
+から元の巡回テンソルを取る。$r=0$ が所定の接線点である。
+$r\ne0$ では $P=\bigl(\begin{smallmatrix}1&1\\r&-r\end{smallmatrix}\bigr)$ とし、
+両固有平面にそれぞれ $P^{-1},\operatorname{diag}(1,-1)P^T$ を作用させ、
+トップを $r$ で割る。すると $p,q$ の二行二列表示はそれぞれ
+$\operatorname{diag}(1,-1), r I$ となり、割線の非交換表 $z=\epsilon$ に移る。
+新しい純係数は
+\[
+ (A',B',D')=\frac{1}{8r^4}\bigl(-i(r^4-1),(1-i)(r^4+1),r^4-1\bigr),\quad
+ (F',G',H')=\frac{2i(D',B',A')}{(B')^2-2A'D'} .
+\]
+分母は $-i/(8r^4)$ である。従って $r(r^8-1)\ne0$ のとき既認定の共鳴族に
+入り、$r=0$ でも平坦化は階数六なので通常関係平面が特殊化する。
+両端点で $(\rank\mu,\rank\Theta,\rank O)=(44,44,15)$ であり、
+通過する十六次元成分と必要条件の接次元が一致するため局所環は正則である。
+
+交換割線点は分類稿の $z=1$, $(A,B,D,F,G,H)=(0,1,0,0,-2i,0)$ である。
+正則性および全自己同型
+$\operatorname{diag}(\alpha,\beta,\delta\beta,\delta\alpha)$,
+$\delta=\pm1$, は同稿の割線表による。$H_t=\operatorname{diag}(t,1,1,t)$ とすれば、
+連結群による右 twist の関係は $R_t=(I\otimes H_t^{-1})R$, $t\ne0$ で尽きる。
+$S=\operatorname{diag}(1,1,-1,-1)$ による twist は四次トップの第二・第四文字に
+$S$ を掛けるので、同じ純係数、同じ $K$ のまま $C$ の符号だけが変わる。
+これは交換表の $z=-1$ であり、分類稿により元代数に同型である。
+連結二トーラスは $S$ と可換でこの twist の自己同型にもなり、
+その次元から単位成分を尽くす。同型で単位成分を移せば、$S H_t$ の枝も同じ飽和像を与える。
+
+$t=1$ における $(\rank\mu,\rank\Theta,\rank O,\rank P,\rank(O\mid P))$ は
+$(44,45,14,1,15)$ である。飽和微分と接空間の一致により成分性とこの点を通る成分の
+一意性が従う。元のトップの全語の $a,d$ の合計次数は二だから、
+右 twist の真の中山は $H_t^4\operatorname{diag}(i,i,-i,-i)/t^2$ である。
+一般に固有値は四単根なので、全自己同型は対角で $H_t$ と可換である。
+逆 twist により元の自己同型に戻り、逆に元の全群は $H_t$ と可換だから一般群が従う。
+同じ十五次元・一般群次元二の既認定成分のうち $Q,V$ と Clifford--Ore 八成分は
+中山行列式が $-1$ または $\pm i$ であり、本族の $1$ と異なる。
+$Z_{\rm dx}, Z_{\mathrm{tor},22}$ は一般中山が重複固有値を持つ。
+以上の基底変換・トップの全係数および三点の階数は
+\path{code/verify_moduli_quarter_tangent_points.py} で検証できる。
+
+分類稿の混合階数二の全表は、前定理の諸層、接線二点、交換割線点で尽きる。
+交換割線点での必要条件の接次元は十五なのでどの十六次元成分にも入らず、
+その十四次元軌道閉包が相対的な第四成分となる。
+\end{proof}

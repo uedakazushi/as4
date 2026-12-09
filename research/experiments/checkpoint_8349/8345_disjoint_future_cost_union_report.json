@@ -1,0 +1,69 @@
+{
+  "status": "PASS_DISJOINT_PROTECTED_SOURCE_E_UNION_FUTURE_GG_COST_SAVINGS_AND_EXACT_PREIMAGE_NN_RAW_SIZE",
+  "input_raw_sha256": "57e9a2c7fef6bdb57abab472f12820f2f221dc2317cc2f1d0d5ff5efafcf7042",
+  "accepted_sources": 136,
+  "source_destination_operations": 136,
+  "source_AXPY_summands": 136,
+  "accepted_ops_raw_sha256": "e973b01781a0bc73b2e27e43412496b6f63944f8a66f87372c0b8c9b9ec91bb1",
+  "input_NN": 17265728,
+  "input_RAW_bytes": 1627072959,
+  "predicted_output_NN": 17349054,
+  "predicted_output_RAW_bytes": 1622993389,
+  "GG_NN_saved_on_selected_columns": 11007689,
+  "GG_RAW_bytes_saved_on_selected_columns": 3569345236,
+  "unit_scalar_raw_sha256": "d0690525e9428706595c8b9874288b67d8aca713d31ed785ed9a888167614cf4",
+  "protected_unit_sources": [
+    178,
+    210,
+    216,
+    1376,
+    1419,
+    1496
+  ],
+  "protected_E_carrier": 178,
+  "all_destinations_disjoint": true,
+  "all_targets_and_unit_construction_sources_unchanged_by_E": true,
+  "pre_E_NN_or_RAW_growth_allowed_if_resource_admission_passes": true,
+  "global_GG_total_cost_not_computed": true,
+  "compressed_size_not_predicted": true,
+  "actual_matrix_operation_applied": false,
+  "source_cost_proofs": [
+    {
+      "report": "work/8344_cost_batch0_report.json",
+      "sha256": "86817cec08bdda0dd4c1a3cddf35f6bbb2f73b5383e3befe41244336e7a39fd0",
+      "accepted_sources": 34,
+      "NN_delta": 26000,
+      "RAW_delta": -1293998,
+      "GG_NN_saved": 3258661,
+      "GG_RAW_saved": 1091866813
+    },
+    {
+      "report": "work/8344_cost_batch1_report.json",
+      "sha256": "b68a47bdbd88dd890890547a5c509649becd0a224deb8da2e5f574a3e97d4f56",
+      "accepted_sources": 34,
+      "NN_delta": 26529,
+      "RAW_delta": -828641,
+      "GG_NN_saved": 3001024,
+      "GG_RAW_saved": 989154934
+    },
+    {
+      "report": "work/8344_cost_batch2_report.json",
+      "sha256": "aef83dee10bbe9ffdb1668c23ed359d757d3eaa21cd5dc7b3450be816c1dfb48",
+      "accepted_sources": 34,
+      "NN_delta": 22643,
+      "RAW_delta": -1033464,
+      "GG_NN_saved": 2836121,
+      "GG_RAW_saved": 921249528
+    },
+    {
+      "report": "work/8344_cost_batch3_report.json",
+      "sha256": "49b1e0a7e46e2ae308da75caf493fbc12dc654194a2deaedd4c451c22daeac2f",
+      "accepted_sources": 34,
+      "NN_delta": 8154,
+      "RAW_delta": -923467,
+      "GG_NN_saved": 1911883,
+      "GG_RAW_saved": 567073961
+    }
+  ],
+  "original_independent_R_scalar_certificate": "work/8340_quadratic_row_division_independent_certificate.json"
+}

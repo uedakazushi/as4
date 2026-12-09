@@ -1,0 +1,184 @@
+\section{中心二平面と$[u,v]=b^2$を持つ基底の全単冪持上げ}
+\label{sec:central-square-unipotent-lifts}
+
+$B_\square=k\langle b,c,u,v\rangle/(b,c\text{ は中心的},[u,v]=b^2)$とする。
+このCY AS正則基底の全自己同型は、定理\ref{thm:scalar-large-commutators}により
+\[
+ K_\square=\left\{P=\begin{pmatrix}A&T\\0&M\end{pmatrix}:
+ A=\begin{pmatrix}a&h\\0&d_0\end{pmatrix},\quad
+ ad_0\ne0,\quad\det M=a^2\right\}.                         \tag{SQ1}
+\]
+$N=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$、$E_{ij}$を二次の行列単位とする。
+
+\begin{theorem}\label{thm:central-square-unipotent-lifts}
+標準半単純基底が$B_\square$となる全対象は
+\[
+ A_G=B_\square^{G^{1/4}},\qquad
+ G=\begin{pmatrix}I_2+fN&C\\0&I_2+eN\end{pmatrix},\qquad f,e\in\{0,1\}
+ \tag{SQ2}
+\]
+から得られる。全同型類、全係数域、中山Jordan型および全自己同型群の次元と成分数は次の通り。
+表中の係数$\theta,\gamma$は非零で、各々について符号だけを同一視する。
+表の異なる行の間に同一視はない。
+\[
+\begin{array}{c|c|c|c|c}
+ f&e&C&\nu_{A_G}\text{のJordan型}&(\dim\Aut_{\gr},|\pi_0|)\\\hline
+ 0&0&0&1^4&(10,1)\\
+ 0&0&E_{11}&211&(8,1)\\
+ 0&0&E_{21}&211&(7,1)\\
+ 0&0&I_2&22&(6,1)\\\hline
+ 0&1&0&211&(6,2)\\
+ 0&1&\theta E_{11},\quad\theta\sim-\theta&31&(6,1)\\
+ 0&1&E_{21}&31&(4,2)\\\hline
+ 1&0&0&211&(7,1)\\
+ 1&0&E_{21}&31&(5,1)\\\hline
+ 1&1&0&22&(5,2)\\
+ 1&1&\theta E_{11},\quad\theta\sim-\theta&31&(5,1)\\
+ 1&1&\gamma E_{21},\quad\gamma\sim-\gamma&4&(4,1)
+\end{array}                                                     \tag{SQ3}
+\]
+全表示は全許容係数でAS正則であり、中山は$G$である。
+全自己同型群は以下の自由変数表示で尽くされる。
+
+まず$f=e=0$では$T$は任意で、$(A,M)$は順に
+\[
+\begin{array}{c|c|c}
+ C&A&M\\\hline
+ 0&\left(\begin{smallmatrix}a&h\\0&d_0\end{smallmatrix}\right)&\det M=a^2\\
+ E_{11}&\left(\begin{smallmatrix}a&h\\0&d_0\end{smallmatrix}\right)&
+             \left(\begin{smallmatrix}a&0\\t&a\end{smallmatrix}\right)\\
+ E_{21}&\operatorname{diag}(a,d_0)&
+             \left(\begin{smallmatrix}d_0&0\\t&a^2/d_0\end{smallmatrix}\right)\\
+ I_2&\left(\begin{smallmatrix}a&h\\0&a\end{smallmatrix}\right)&A
+\end{array}                                                     \tag{SQ4}
+\]
+である。全て$a,d_0\ne0$とする。
+
+$f=0,e=1,C=[\ell,0]$では
+\[
+ M=\begin{pmatrix}\epsilon a&t\\0&\epsilon a\end{pmatrix},\quad
+ T=[t\ell,y],\quad y\in k^2,\quad A\ell=\epsilon a\ell,
+ \qquad\epsilon=\pm1.                                     \tag{SQ5}
+\]
+$\ell=0$では$A$への追加条件はない。
+$\ell=\theta e_1$では$\epsilon=1$、$\ell=e_2$では$h=0,d_0=\epsilon a$である。
+
+$f=1,e=0,C=\left(\begin{smallmatrix}0&0\\r_1&r_2\end{smallmatrix}\right)$では
+\[
+ A=\begin{pmatrix}a&h\\0&a\end{pmatrix},\quad
+ rM=ar,\quad\det M=a^2,\qquad
+ T=\begin{pmatrix}x&y\\hr_1&hr_2\end{pmatrix}.             \tag{SQ6}
+\]
+$r=0$なら$M$はこの行列式条件のみ、$r=(1,0)$なら
+$M=\left(\begin{smallmatrix}a&0\\t&a\end{smallmatrix}\right)$である。
+
+最後に$f=e=1,C=\left(\begin{smallmatrix}t_0&0\\s_0&0\end{smallmatrix}\right)$では
+\[
+\begin{gathered}
+ A=\begin{pmatrix}a&h\\0&a\end{pmatrix},\qquad
+ M=\begin{pmatrix}\epsilon a&t\\0&\epsilon a\end{pmatrix},\qquad
+ T=\begin{pmatrix}w+tt_0&y\\ts_0&w\end{pmatrix},\\
+ (1-\epsilon)as_0=0,\qquad
+ (1-\epsilon)at_0+(h-t)s_0=0.
+\end{gathered}
+\tag{SQ7}
+\]
+従って$C=0$では両符号、$C=\theta E_{11}$では正符号のみ、
+$C=\gamma E_{21}$では正符号かつ$h=t$となる。
+\end{theorem}
+
+\begin{proof}
+$Z=\langle b,c\rangle$は次数一中心、$kb$は中心二次式$b^2$の因子として内在的である。
+従って式(SQ1)は全自己同型群であり、$T$への条件はない。
+単冪元の$Z$作用は上三角単冪、商への作用は二次元単冪なので、
+それぞれ恒等または非自明なJordan型となる。
+上三角対角変換で$Z$の非自明係数を一にできる。
+商の共役行列はスカラー倍しても同じ共役を与えるので、
+その行列式を$a^2$に合わせられる。体は代数閉なので必要な平方根が存在する。
+これにより、二つの作用を同時に式(SQ2)の四場合へ移せる。
+
+固定した$f,e$を保つ$P$による共役は
+\[
+ AfN=fNA,\qquad MeN=eNM,\qquad
+ C'M=AC+eTN-fNT.                                        \tag{SQ8}
+\]
+$f,e$は内在的な中心と商の作用のJordan型なので異なる場合は混同されない。
+
+$f=e=0$では$C'=ACM^{-1}$である。
+階数一の像は$kb$に一致するか、その外にあるかで二軌道になる。
+上三角群は後者の直線に推移的で、右側の行列の残る一行により行列式条件を満たせる。
+階数二は一軌道である。実際$C$が可逆なら、
+$A=\operatorname{diag}(1,(\det C)^{-1})$、$M=AC$を取ると
+$\det M=1=a^2$かつ$ACM^{-1}=I_2$となる。
+階数零を加えて最初の四行を得る。
+
+$f=0,e=1$では$TN$で第二列を消し、$C=[\ell,0]$とできる。
+商の安定化群は$M=\left(\begin{smallmatrix}p&t\\0&p\end{smallmatrix}\right)$で、
+$p^2=a^2$、従って$p=\epsilon a$である。
+第一列は
+\[
+ \ell'=p^{-1}A\ell
+   =\epsilon\begin{pmatrix}1&h/a\\0&d_0/a\end{pmatrix}\ell.
+ \tag{SQ9}
+\]
+第二成分が非零なら$e_2$へ移り、第二成分が零なら
+$\ell=\theta e_1$の$\theta$は符号以外には変わらない。
+$\theta=0$を独立の行にして表の三行を得る。
+
+$f=1,e=0$では$-NT$で第一行を消せるので
+$C=\left(\begin{smallmatrix}0&0\\r_1&r_2\end{smallmatrix}\right)$となる。
+固定$Z$作用の安定化群は$A=\left(\begin{smallmatrix}a&h\\0&a\end{smallmatrix}\right)$である。
+残る行は$r'=arM^{-1}$となり、$M/a\in\operatorname{SL}_2$である。
+$\operatorname{SL}_2$は非零行ベクトルに推移的なので、零と$(1,0)$の二軌道だけである。
+
+$f=e=1$では
+\[
+ TN-NT=\begin{pmatrix}-z&x-w\\0&z\end{pmatrix}
+ \quad\text{for }T=\begin{pmatrix}x&y\\z&w\end{pmatrix}.
+ \tag{SQ10}
+\]
+従って商は$s=C_{21}$と$t_0=\operatorname{tr}C$で尽くされ、
+$C=\left(\begin{smallmatrix}t_0&0\\s&0\end{smallmatrix}\right)$を代表に取れる。
+$A,M$はそれぞれ$aI_2+hN,pI_2+tN$、$p=\epsilon a$であり、商上の作用は
+\[
+ s'=\epsilon s,\qquad
+ t_0'=\epsilon t_0+(h/p-at/p^2)s.                       \tag{SQ11}
+\]
+従って$s\ne0$ならtraceを零にでき、$s$の符号だけが残る。
+$s=0$ならtraceそのものの符号だけが残る。
+これで最後の三行を得る。
+三つの符号反転は全て$P=\operatorname{diag}(I_2,-I_2)\in K_\square$で実現する。
+式(SQ9),(SQ11)はこれ以上の同一視がないことも示す。
+
+全$G$は実際の自己同型群内の単冪元である。
+標準ねじり解除により全表示のAS十分性、中山$G$、全被覆、共役と代数同型の同値を得る。
+四乗根は有限式
+$H=I+(G-I)/4-3(G-I)^2/32+7(G-I)^3/128$であり、
+六関係は$(I\otimes H^{-1})R_{B_\square}$で明示される。
+各べき$(G-I)^j$の階数から表のJordan型を得る。
+
+全自己同型群は$C_{K_\square}(G)$である。
+式(SQ8)で$C'=C$として四成分を比較すると、式(SQ4)--(SQ7)を得る。
+これらは群の必要十分条件そのものであり、候補部分群だけを列挙していない。
+式(SQ5),(SQ7)の符号制約は非零係数から直接従い、零係数でだけ余分の成分が現れる。
+各自由変数表示から表の次元と成分数を得る。
+行列式だけを指定した$M$の部分も、$M=aS$、$S\in\operatorname{SL}_2$と書けるので連結である。
+他の各成分もトーラスとアフィン空間で連結にパラメータ化され、成分の追加はない。
+\end{proof}
+
+\begin{corollary}\label{cor:large-commutator-canonical-bases-complete}
+標準半単純基底$B$がスカラー中山を持ち、
+$\dim(R_B\cap\bigwedge^2B_1)\ge5$を満たす全対象について、
+全特殊値での存在、AS十分性、全同型、全自己同型群が決定された。
+基底は可換多項式環、$[u,v]=bc$、$[u,v]=b^2$の三つであり、
+それぞれ前二節と本節の単冪分類を用いる。
+異なる基底の持上げ同士に同型はない。
+\end{corollary}
+\begin{proof}
+定理\ref{thm:scalar-large-commutators}が基底を相異なる三同型類に尽くす。
+可換基底は量子基底の分割分類、他の二つは対応する全単冪表で処理済みである。
+標準ねじり解除は代数同型から基底同型を回復するので、族間の同型もこれで尽くされる。
+両非可換基底は中山$I$かつ純交換子部分五次元なので、
+前節と同じ理由で量子基底やQ/V基底とも同型にならない。
+一般の四次元以下の純交換子部分を持つ基底は、この系の範囲外である。
+\end{proof}

@@ -1,0 +1,18 @@
+PASS_FULL_NIL_RANK4_ORIGINAL_CANDIDATE_MODEL 0 geom 3 double 1 2.370987957000125
+PASS_FULL_NIL_RANK4_ORIGINAL_CANDIDATE_MODEL 1 geom 3 double 1 4.933601023999927
+PASS_FULL_NIL_RANK4_ORIGINAL_CANDIDATE_MODEL 2 geom 4 double 0 8.795718273000148
+THIRD_COMPONENT_ORIGINAL_MODEL_READY 9.014582513000278
+PASS_EXACT_WHOLE_TENSOR_AND_RELATION_BASIS_U_DESCENT 9.295896513000116
+PASS_FRESH_B14_PRIMITIVE_MODEL_AND_COMPACT_PRINCIPAL_PFAFFIAN_UNIT 12.293640596999921
+PASS_FRESH_B14_ALL_FOUR_PROJECTIVE_POINTS_AND_NEW_AUXILIARY_UNIT 17.274638284000048
+Traceback (most recent call last):
+  File "/workspace/as4/work/5079_pilot_third_degree13_open.py", line 5, in <module>
+    prefix='research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_third_';parent=json.load(gzip.open(prefix+'uniform_Koszul_literals.json.gz','rt'));d40=json.load(gzip.open(prefix+'degree40_open_literals.json.gz','rt'));units=json.load(open('work/5076_third_B14_regular_model_full_rank_covers.json'));out=verify_degree13_open(Path('.').resolve(),parent,d40,units);Path('work/5079_third_degree13_open_pilot_verified.json').write_text(json.dumps(out,indent=2)+'\n');print(out['status'],out['seconds'],flush=True)
+                                                                                                                                                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/first_I_resonant_third_degree13_open.py", line 84, in verify_degree13_open
+    for name,v in [('Y',Qr(Er.square)),('eta',Qr(Fr.square)),('aux',Qr(Qr.square))]:unit(v,units['radicand_units'][name])
+                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/first_I_resonant_third_degree13_open.py", line 83, in unit
+    assert s*n+t*mod==nmod_poly([1],PRIME)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

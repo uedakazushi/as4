@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "simple4_relation_change_det": "(1/64 + I/64)/t**3",
+  "simple4_dual": "Commutative S=QQ[X,Y,C]/(X\u00b2-Y\u00b2,YC,C\u00b2-muXY-nuX\u00b2),then skewD withDX=-XD,DY=-YD,DC=-CD,D\u00b2=-XC.",
+  "CI_units": [
+    "nu+mu=4",
+    "nu-mu=4t\u00b2"
+  ],
+  "planar211_top_pairings": [
+    {
+      "B": 0,
+      "left_top_minor_columns": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "left_top_minor_determinant": "-I/64",
+      "SS_determinant": "1"
+    },
+    {
+      "B": 1,
+      "left_top_minor_columns": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "left_top_minor_determinant": "-I/64",
+      "SS_determinant": "1"
+    }
+  ]
+}

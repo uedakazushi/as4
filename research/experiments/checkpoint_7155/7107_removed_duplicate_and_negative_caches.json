@@ -1,0 +1,42 @@
+{
+  "status": "REMOVED_ONLY_PROVEN_BYTE_IDENTICAL_DUPLICATE_OUTPUTS_AND_REGENERABLE_PASSED_NEGATIVE_INPUT_CACHES",
+  "at_utc": "2026-11-05T22:02:27.475580+00:00",
+  "removed": [
+    {
+      "path": "work/7052_actual_fixed_kappa3_serial_replay_residual.bin.gz",
+      "bytes": 102602588,
+      "compressed_sha256": "7cb8687a6625a3bc5e459a0eb65b2c1cc50c84898401c65efebefbb4c016c0b8",
+      "raw_sha256": "69a62362908927ffe24a83d8e146b153cde63ff0e00d758bc9f0fbb177798855",
+      "byte_identical_retained": "work/7048_actual_fixed_kappa3_unit_prefix_residual.bin.gz",
+      "actual_binding": "work/7052_actual_fixed_kappa3_replay_comparison.json",
+      "regenerate": "Prescribed replay of retained exact native source with saved PV sequence. All original source/native code/PVs and operatortrace retained."
+    },
+    {
+      "path": "work/7088_actual_root_operator_trace_residual.bin.gz",
+      "bytes": 70186179,
+      "compressed_sha256": "1f11751f4fbacb1063d4fa60d3f9aeeecb43ac9175d8ae39a2e8421c4909b829",
+      "raw_sha256": "a8fd7a58801e2b233be7b3b5ca6aefec55f07544fd81ada3a4c9ca11817777fc",
+      "byte_identical_retained": "work/7067_direct_root_fixed_kappa3_unit_prefix_residual.bin.gz",
+      "actual_binding": "work/7091_reverse_lift_and_integer_controls.json",
+      "regenerate": "Prescribed replay of retained exact native source with saved PV sequence. All original source/native code/PVs and operatortrace retained."
+    },
+    {
+      "path": "work/7056_actual_nonminor_target_plus_one.bin",
+      "bytes": 46768351,
+      "sha256": "341bc830d5e2dec47bbdccd7fef08a4e6c12c5058280b60b0d274094e50b187d",
+      "actual_negative_binding": "work/7056_actual_nonminor_target_negative.json",
+      "regenerate": "Retained exact mutation helper on unchanged positive matrix and saved same coefficients; add1 to savedactualtargetcoordinate only. All source/control code and positive/negative reports retained."
+    },
+    {
+      "path": "work/7101_original_root_target_plus_one.bin",
+      "bytes": 45165274,
+      "sha256": "6a825c9f32ac8fe16c6864d21a99cc72999ed6a245464eff184eac02779d58f9",
+      "actual_negative_binding": "work/7101_original_root_target_negative.json",
+      "regenerate": "Retained exact mutation helper on unchanged positive matrix and saved same coefficients; add1 to savedactualtargetcoordinate only. All source/control code and positive/negative reports retained."
+    }
+  ],
+  "bytes_reclaimed": 264722392,
+  "current_primary6985_and_root6886_and_original6319_retained": true,
+  "operator_trace7088_retained": true,
+  "no_frozen_formal_source_or_certificate_changed": true
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS_TWO_INACTIVE_FORMIII_RANK_RAW_CACHES_LOSSLESSLY_PACKED",
+  "files": [
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/5270_formIII_ZZpoly_localized_M5_state.bin",
+      "RAW_bytes": 236716402,
+      "raw_sha256": "9bbed2de8899c93601c2f2d0f9c898a57c5377e50390f044a222e9c43ce9130a",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8166_inactive_formIII_rank_byte_backups/9bbed2de8899c93601c2f2d0f9c898a57c5377e50390f044a222e9c43ce9130a.bin.zst",
+      "compressed_bytes": 57996035,
+      "compressed_sha256": "4c437cd6ae814beedacc07a2f83f9b7ab0fb5fec67222a9db9996d24d1e29d1a",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8166_inactive_formIII_rank_byte_backups/9bbed2de8899c93601c2f2d0f9c898a57c5377e50390f044a222e9c43ce9130a.bin.zst'],stdout=open('/workspace/as4/work/5270_formIII_ZZpoly_localized_M5_state.bin','wb'),check=True)"
+    },
+    {
+      "original_inactive_generated_cache": "/workspace/as4/work/5269_formIII_ZZpoly_localized_M5_state.bin",
+      "RAW_bytes": 131963105,
+      "raw_sha256": "f527ee284615af07b7de6694895bc5f82ec233d766f2168c003e0fae6d664770",
+      "complete_byte_backup_zstd": "/workspace/as4/work/8166_inactive_formIII_rank_byte_backups/f527ee284615af07b7de6694895bc5f82ec233d766f2168c003e0fae6d664770.bin.zst",
+      "compressed_bytes": 30703502,
+      "compressed_sha256": "598d395309107690e8ebf0510147f84e38aa72d51accfaaf8226ddf5552fbd65",
+      "independent_full_decompression_checksum_EOF_RAW_verified": true,
+      "restore_python": "import subprocess; subprocess.run(['zstd','-q','-d','-c','/workspace/as4/work/8166_inactive_formIII_rank_byte_backups/f527ee284615af07b7de6694895bc5f82ec233d766f2168c003e0fae6d664770.bin.zst'],stdout=open('/workspace/as4/work/5269_formIII_ZZpoly_localized_M5_state.bin','wb'),check=True)"
+    }
+  ],
+  "scope": "Only two inactive inactive FormIII rank caches; current full31/root6319/projection/operator images and all active source caches unchanged",
+  "utc": "2026-11-07T04:10:36.839561+00:00",
+  "workspace_free_before": 300867584,
+  "workspace_free_after": 580546560,
+  "net_reclaimed_bytes": 279979970,
+  "seconds": 5.9746167290140875
+}

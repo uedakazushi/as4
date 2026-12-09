@@ -1,0 +1,251 @@
+\section{終端族の共通の係数表示}
+\label{sec:terminal-family-presentations}
+七つのスペクトル型は、六関係の係数族を取り出す索引である。
+同型の重複は主定理の六平面比較で扱えるため、終端の定義に全軌道の標準形を要求する必要はない。
+本節では、多くの軌道表を次の三つの共通式にまとめる。
+これらが終端全体を尽くすという主張ではなく、残る族には各終端定理の全許容条件を用いる。
+
+\subsection{導分と中心拡大による二つの Calabi--Yau 族}
+二次代数 $A=T(V)/(R_A)$ に対し
+$c(A)=\dim(R_A\cap\bigwedge^2V)$ と書く。
+
+\begin{proposition}[発散零導分による一括表示]
+\label{prop:cy-ore-terminal-unified}
+$U=\Span(a,b,c)$ とし、斉次二次導分
+\[
+ \delta=P\partial_a+Q\partial_b+S\partial_c,
+ \qquad P,Q,S\in k[a,b,c]_2,
+ \qquad P_a+Q_b+S_c=0
+\]
+を取る。この十五次元線型空間の全ての点について
+\begin{equation}\label{eq:cy-ore-terminal-unified}
+ \mathcal O(\delta)=k[a,b,c][u;\delta],
+ \qquad [u,a]=P,\quad [u,b]=Q,\quad [u,c]=S
+\end{equation}
+は本稿の分類対象であり、中山自己同型は恒等である。さらに
+\[
+ c\bigl(\mathcal O(\delta)\bigr)
+ =6-\dim_k\Span(P,Q,S).
+\]
+この一表示は、Calabi--Yau 対象の $c\ge4$ の全体と、
+$c=3$ で交換子三平面がある三次元部分空間の外積二乗となる全体を尽くす。
+後者は定理\ref{thm:cy-three-beta}の $\beta$ 型である。
+\end{proposition}
+\begin{proof}
+二次導分の空間は十八次元である。発散は三次元空間 $k[a,b,c]_1$ への全射であり、
+$a,b,c$ はそれぞれ $(a^2/2)\partial_a,(b^2/2)\partial_b,(c^2/2)\partial_c$
+の発散である。従って発散零の条件は独立な三つの線型条件である。
+
+$r=\dim_k\Span(P,Q,S)$ とする。$r=3$ の主張は
+定理\ref{thm:cy-three-beta}そのものである。
+$r=2$ なら、$\delta|_U$ の核にある生成元を $a$ と選べる。
+発散零から $\partial_b\delta(b)+\partial_c\delta(c)=0$ なので、
+斉次三次式 $H\in k[a,b,c]_3/(ka^3)$ を用いて
+$\delta(b)=H_c,\ \delta(c)=-H_b$ と書ける。
+二つの値は独立であり、定理\ref{thm:cy-four-commutators-structure}を適用できる。
+$r=1$ なら座標を選んで $\delta(b)=\delta(c)=0$ とでき、
+発散零より $\delta(a)\in k[b,c]_2$ となる。
+これは定理\ref{thm:scalar-large-commutators}の表示である。
+$r=0$ は可換多項式環である。従って全係数の正則性と中山の主張が従う。
+
+六関係の対称射影は $\Span(P,Q,S)$ であり、その核が純交換子部分である。
+従って次元公式を得る。逆に、$c=6,5,4$ の全対象は上記二定理によりこの表示を持ち、
+$c=3$ の $\beta$ 型については定理\ref{thm:cy-three-beta}の網羅性を用いればよい。
+\end{proof}
+
+\begin{proposition}[三次式による中心拡大の一括表示]
+\label{prop:cy-central-terminal-unified}
+$X=\Span(b,c,d)$、$\gamma\in k$、
+$H\in k[a,b,c,d]_3/(ka^3)$ とし、$H_b,H_c,H_d$ は独立とする。
+二次式を対称テンソルに持ち上げ、六関係
+\begin{equation}\label{eq:cy-central-terminal-unified}
+ \begin{gathered}
+ [a,b]=[a,c]=[a,d]=0,\\
+ \gamma[b,c]=H_d,\qquad
+ \gamma[c,d]=H_b,\qquad
+ \gamma[d,b]=H_c
+ \end{gathered}
+\end{equation}
+で定まる代数を $\mathcal A(\gamma,H)$ とする。
+次の二つの有限階数条件が、その全許容係数を与える。
+\begin{equation}\label{eq:cy-central-terminal-ranks}
+ \operatorname{rank}C_f=3,\qquad \operatorname{rank}M_4(f)=66.
+\end{equation}
+ここで
+\[
+ f=\gamma\varepsilon_{bcd}
+       -\sum_{x=b,c,d}x\otimes H_x|_{a=0}\in X^{\otimes3},
+ \qquad C_f(\ell)=(\ell\otimes\operatorname{id}^{\otimes2})(f),
+\]
+$\varepsilon_{bcd}$ は三文字の符号付き交代和である。
+$M_4(f)$ は次の $81\times81$ 行列を表す。
+\[
+ \bigoplus_{p+q=2}X^{\otimes p}\otimes X^*\otimes X^{\otimes q}
+ \longrightarrow X^{\otimes4},
+ \qquad v\otimes\ell\otimes w\longmapsto v\otimes C_f(\ell)\otimes w.
+\]
+条件\eqref{eq:cy-central-terminal-ranks}の下で
+$\mathcal A(\gamma,H)$ は Calabi--Yau 対象であり、$a$ は正則中心元である。
+この表示は $c=3$ の $\alpha$ 型を全て含み、$\gamma=0$ も許す。
+\end{proposition}
+\begin{proof}
+これは定理\ref{thm:cy-three-alpha}の全許容域を、関係行列の形で記したものである。
+実際、$a=0$ の商は
+$B=T(X)/(\operatorname{im}C_f)$ であり、第一条件が三つの二次関係の独立性を表す。
+その四次関係空間はちょうど $\operatorname{im}M_4(f)$ なので、
+第二条件は $\dim B_4=15$ と同値である。
+補題\ref{lem:cubic-finite-fourth-test}により、両条件はこの三生成元巡回ポテンシャル商の
+三次元 AS 正則性を判定する。
+定理\ref{thm:cy-three-alpha}は、表示した六関係とその巡回トップを用い、
+この有限条件の必要性と中心拡大の正則性を、$\gamma=0$ を含めて証明している。
+従って、三次曲線の各退化型を再び列挙せずに全許容域を記述できる。
+\end{proof}
+
+\subsection{位数四・八・十六の共通Clifford型表示}
+\begin{proposition}[共通のClifford型六関係]\label{prop:clifford-ore-terminal-unified}
+$k$ を標数零の代数閉体とする。係数を
+\[
+ \rho^4=\kappa^4=1,\qquad \lambda\ne0,\qquad
+ e(\lambda^2-1)=e(\kappa^2+\rho^2)=0
+ \tag{CO0}
+\]
+で指定する。このとき
+\[
+\begin{aligned}
+ b^2+d^2+e a^2&=0,&
+ bd+\rho^2db+c^2&=0,&
+ cd+\rho dc&=0,\\
+ ab&=\lambda ba,&
+ ac&=\lambda\kappa ca,&
+ ad&=\lambda\kappa^2da
+\end{aligned}
+\tag{CO}
+\]
+は全許容点で四次元 Koszul AS 正則代数を定め、Hilbert 級数は $(1-t)^{-4}$ である。
+下表の代入と文字変更により、既存の終端表示
+\textup{(OS1), (RO3), (EB1), (FB1)} はこの一式に含まれる。
+\end{proposition}
+
+\begin{proof}
+まず $e=0$ とする。上段の三関係による三生成元代数を $D_\rho$ と書く。
+$D_1$ の二次双対は
+\[
+ k[B,C,D]/(B^2-D^2,\ C^2-BD,\ BC)
+\]
+である。三式に共通射影零点はないので、これは三二次式の可換完全交叉であり、
+Koszul かつ Frobenius である。従って $D_1$ は三次元 AS 正則である。
+$D_1$ の自己同型
+\[
+ (b,c,d)\longmapsto(\rho^2b,\rho^{-1}c,d)
+\]
+による右 twist の生成元を $(b,\rho c,\rho d)$ と取り直すと、ちょうど $D_\rho$ になる。
+したがって $\rho^4=1$ の全点で $D_\rho$ は三次元 AS 正則である。
+
+$\sigma(b,c,d)=(\lambda b,\lambda\kappa c,\lambda\kappa^2d)$ は $D_\rho$ の自己同型である。
+実際、$b^2+d^2$ の両項は $\lambda^2$ 倍され、
+$bd+\rho^2db+c^2$ の三項は $\lambda^2\kappa^2$ 倍される。
+残る二項関係も保存される。従って \textup{(CO)} は
+$D_\rho[a;\sigma]$ であり、自己同型型 Ore 拡大の正則性により主張を得る。
+
+$e\ne0$ では $a$ を $\sqrt e\,a$ に替え、$e=1$ とできる。
+条件 \textup{(CO0)} は $\lambda=\pm1$、$\kappa=\pm i\rho$ である。
+$\alpha=\lambda,\ \beta=\lambda\kappa/\rho$ と置けば
+$\alpha=\pm1,\ \beta=\pm i$ で、
+六関係は \textup{(FB1)} の $j=0,4$ とその円分共役における $e=1$ の表示に一致する。
+同表で証明された全閉点の正則性を適用できる。
+この部分の証明は、既存の正規一次拡大の十分性をそのまま用いている。
+\end{proof}
+
+\paragraph{四つの表からの代入。}
+元表示の四乗根パラメータを $r$ と書き、
+下表の $(b,c,d)$ 欄は新生成元を元の生成元で表す。
+$a$ は変更しない。
+\[
+\begin{array}{c|c|c|c|c|c}
+ \text{元表示}&(b,c,d)&\rho&\lambda&\kappa&e\\ \hline
+ \mathrm{OS1}&(b,c,d)&r&z^5&-z^{-4}r&0\\
+ \mathrm{RO3}&(c,b,d)&r&z^5& z^{-4}r&0\\
+ \mathrm{EB1}&(d,rc,b)&r^{-1}&-u&-\delta/(ur)&0\\
+ \mathrm{FB1}&(b,c,d)&r&\alpha&\beta r/\alpha&e_{\rm old}
+\end{array}
+\tag{CO1}
+\]
+ここで $z$ は原始十六乗根、
+$u$ は原始八乗根、$\delta=u^3$ または $u^7$ である。
+\textup{(FB1)} では
+\[
+ (\alpha,\beta)=(1,i),(i,1),(i,-1),(-1,i)
+\]
+とその円分共役を用いる。$e_{\rm old}=1$ を許すのは第一・第四の組とその共役である。
+各行で $\kappa^4=1$ となり、$e_{\rm old}=1$ の場合は
+$\lambda^2=1,\ \kappa^2=-\rho^2$ も満たす。
+\textup{(OS1)} の残る十二表示には、元表と同じ $z$ の置換と生成元の巡回的置換を施す。
+
+
+原表示はそれぞれ定理\ref{thm:direct323-simple-order16}、
+\ref{thm:direct325-repeated-order16}、
+第\ref{sec:semisimple-eighth-root-binary-plane-complete}節、
+第\ref{sec:semisimple-fourth-root-binary-plane-complete}節による。
+一般の $\lambda\in k^\times$ を持つ本族全体を $\mathcal T$ と同一視せず、
+終端を取り出すときは元表示に指定された係数を用いる。
+
+
+\subsection{中山が恒等または負恒等の基底では足りない例}
+\begin{proposition}[中山が $\pm I$ の基底への twist 帰着の障害]
+\label{prop:scalar-quarter-twist-obstruction}
+定理\ref{thm:scalar-quarter-three-commutators-complete}の代数
+$A=\mathrm{TC}$、すなわち
+\[
+\begin{gathered}
+ ab=ba,\qquad bc=cb,\qquad cd=dc,\\
+ ca=-iac+(1+i)b^2,\qquad
+ db=ibd+(1-i)c^2,\qquad da=-ad+2bc
+\end{gathered}
+\]
+を取る。任意の $g\in\operatorname{Aut}_{\rm gr}(A)$ に対し、
+右 Zhang twist $A^g$ の中山自己同型がスカラーなら、
+その値は $iI$ または $-iI$ である。
+特に $A$ は、中山が $I$ または $-I$ の基底の
+一回の通常自己同型 twist では表せない。
+\end{proposition}
+\begin{proof}
+引用した定理は $\nu_A=iI$ と全自己同型群
+\[
+ \operatorname{Aut}_{\rm gr}(A)
+ =\{\delta(s,r):=s\operatorname{diag}(1,r,r^2,r^3):s,r\in k^\times\}
+       \rtimes\langle\rho\rangle,
+ \qquad \rho(a,b,c,d)=(d,c,b,a)
+\]
+を与える。ここで $\rho$ に符号や追加倍率はなく、$\rho^2=I$ である。
+同定理のトップの対称--対称成分は、非零定数倍を除き
+\[
+ q_0\wedge q_2,\qquad q_0=ac-b^2,\quad q_2=bd-c^2
+\]
+である。二次式は対称テンソルとして読み、
+$q_0\wedge q_2=q_0\otimes q_2-q_2\otimes q_0$ とする。
+$\delta(s,r)$ は $q_0,q_2$ にそれぞれ $s^2r^2,s^2r^4$ を掛け、
+$\rho$ は両者を交換する。従ってトップへの作用の倍率は
+\[
+ \operatorname{hdet}\delta(s,r)=s^4r^6,
+ \qquad\operatorname{hdet}\rho=-1.
+\]
+また $(\delta(s,r)\rho)^2=s^2r^3I$ である。
+右 twist の中山公式
+$\nu_{A^g}=\operatorname{hdet}(g)^{-1}g^4\nu_A$ より
+\[
+\begin{aligned}
+ \nu_{A^{\delta(s,r)}}
+    &=i\operatorname{diag}(r^{-6},r^{-2},r^2,r^6),\\
+ \nu_{A^{\delta(s,r)\rho}}&=-iI.
+\end{aligned}
+\]
+第一式がスカラーであるための必要十分条件は $r^4=1$ であり、
+その値も $\pm iI$ である。
+最後に $A\cong C^h$ なら、$h$ は $C^h$ の自己同型でもあり、
+逆 twist $(C^h)^{h^{-1}}\cong C$ によって
+$A$ の一回の通常 twist として $C$ を得る。
+従って $\nu_C=I,-I$ は上の計算に反する。
+\end{proof}
+
+この例は、中山 $\pm I$ の基底だけでは主定理の一回 twist 表示を尽くせないことを示す。
+七型・三十八参照の最小性や、異なる終端間の twist 非同値性は主張しない。

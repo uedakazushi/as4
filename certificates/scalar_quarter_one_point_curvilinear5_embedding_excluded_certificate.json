@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,and symmetric projection U=<c²-ab,ac-bd,a²-cd,ad,d²>.",
+  "conclusion": "No AS regular algebra has this symmetric projection.",
+  "full_kernel_count": 1,
+  "kernel_dimension": 10,
+  "nonzero_pfaffian_count": {
+    "one_AG_curv5": 164
+  },
+  "polynomial_identity_count": 6,
+  "nilpotence_exponents": [
+    2,
+    2,
+    4,
+    2,
+    2,
+    3
+  ],
+  "limitations": [
+    "Only this specified projective embedding of the length-five curvilinear scheme is excluded.",
+    "Other one-support embeddings and lifts are not classified here.",
+    "Independent audit,novelty search and global classification remain incomplete."
+  ]
+}

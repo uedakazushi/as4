@@ -1,0 +1,28 @@
+{
+  "status": "PASS_INACTIVE_COEFFICIENT_JSON_BYTES_FULLY_BACKED_UP_AND_RESTORABLE",
+  "files": [
+    {
+      "original": "work/8285_primitive_linear_rows_large_numerators.json",
+      "bytes": 56533601,
+      "sha256": "90aab7fbf567f64799ffd1c0877806a7919b5aa909efe2fefde4005c920b9947",
+      "gzip": "work/8285_primitive_linear_rows_large_numerators.json.gz",
+      "gzip_bytes": 26097533,
+      "gzip_sha256": "d69b7d1b78c2a75c8ec09d6f0c002481bcbf0d1e9a96405e73bd7d176c4d922a",
+      "original_retained": true,
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/8285_primitive_linear_rows_large_numerators.json.gz','rb'),open('work/8285_primitive_linear_rows_large_numerators.json','wb'))"
+    },
+    {
+      "original": "work/8289_general_linear_three_source_units.json",
+      "bytes": 26319873,
+      "sha256": "2c5d44af5642df6734767791e2eb635f42e5381a9df806f0278ff96579986ac2",
+      "gzip": "work/8289_general_linear_three_source_units.json.gz",
+      "gzip_bytes": 11685448,
+      "gzip_sha256": "4d2a7c86b839ebe38216196902aaeec676a6f2265a567d58c98e363e1fb90e0c",
+      "original_retained": true,
+      "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/8289_general_linear_three_source_units.json.gz','rb'),open('work/8289_general_linear_three_source_units.json','wb'))"
+    }
+  ],
+  "bytes_reclaimed": 82853474,
+  "all_original_matrix_images_and_Git_bundles_preserved": true,
+  "utc": "2026-11-07T13:56:30.547269+00:00"
+}

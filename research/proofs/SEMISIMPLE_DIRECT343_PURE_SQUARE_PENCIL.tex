@@ -1,0 +1,93 @@
+\section{両純四次を持つ符号二平面の純平方因子と二次形式鉛筆}
+\label{sec:direct343-pure-square-pencil}
+
+\begin{theorem}\label{thm:direct343-pure-square-pencil}
+中山の正負固有平面を $U,V$ とし、両純四次が非零、奇二次関係が四次元である場合を考える。
+純 $U$ 項の対称因子が階数一の全域は、定理\ref{thm:direct341-one-complement-two-planes}および次の互いに異なる二層で尽きる。
+\begin{enumerate}
+\item 接線型は $q\in k$ の全点で正則で、異なる $q$ は通常同型にならない。全次数付き自己同型群は $\mathbb G_m\times\mu_2$ である。
+\item 割線型は $\mathbb P^1$ の相異なる二点 $[k_1:u_1],[k_2:u_2]$ の順序なし対のうち、
+以下の六関係 (SP3) が定理\ref{thm:cy-complete}の正則な三交換子表に属するものである。この条件は各二点に対する有限な必要十分判定である。
+異なる順序なし対は通常同型にならず、全群は $\mathbb G_m\times\mu_2^2$ である。
+\end{enumerate}
+二層には非自明な単冪がない。割線の判定に使う外積制限階数は
+$1+\mathbf 1_{u_1\ne k_1}+\mathbf 1_{u_2\ne k_2}$ である。
+\end{theorem}
+
+\begin{proof}
+純 $U$ 項を $J\odot x^2$ とし、$\odot$ は $A\otimes B+B\otimes A$ とする。
+定理\ref{thm:direct341-one-complement-two-planes}の記号で、偶成分は
+$(J+L)\odot(x^2+K)$、交互に両平面を通る成分は $X\otimes J+J\otimes Y$ である。
+ここで $X,Y$ は対称、$K,L$ は独立である。$U=kx+ky$ と書く。
+$X_{yy}=0$ は同定理に含まれる。$X_{yy}=s\ne0$ なら $y$ の剪断で $X_{xy}=0$ とでき、これで二直線が一意に定まる。
+さらに $y$ の倍率により $s=1$ とできる。$X=\operatorname{diag}(\beta,1)$ と置くと、奇成分は
+\[
+ \begin{pmatrix}F_x&N\\-N^{\mathsf T}&F_y\end{pmatrix},\quad
+ F_x=\begin{pmatrix}\beta J&-L\\L^{\mathsf T}&-\beta J\end{pmatrix},\quad
+ F_y=\operatorname{diag}(J,-J),\quad
+ N=\begin{pmatrix}Y&K\\K^{\mathsf T}&Y\end{pmatrix}.
+\]
+$F_y$ は可逆なので階数四は $F_x+NF_y^{-1}N^{\mathsf T}=0$ と同値である。成分式は
+\[
+             L=KJY-YJK,\qquad \beta=\det Y-\det K.                  \tag{SP1}
+\]
+$K$ の交代部分は $L$ に寄与しないので $L$ は対称である。二文字の四次巡回語は反転しても同じ巡回軌道にある。
+従って純 $V$ 項 $L\odot K$ の巡回条件から $L\odot(K-K^{\mathsf T})=0$、$L\ne0$ より $K$ も対称である。
+逆に $K,Y$ が対称なら (SP1) の $L$ は行列式二次形式で $K$ と直交する。
+これは $K,L$ が対称なときの $L\odot K$ の巡回条件に等しい。特に $K,Y$ は独立である。
+(SP1) と $L\not\in kK$ を満たす各対は元の符号巡回テンソルを与える。純四次は両平面内で二文字を用い、一次収縮は左右とも四次元である。
+
+\paragraph{鉛筆と通常同型}
+旧定理の式 (OC3) で中心化した両基底を比較すると $P=\operatorname{diag}(a,c)$、$B=aT$ である。
+$s=1$ の保存条件は $c/a=(\det T)^{-1}$ となり、残る全条件は
+$K'=TKT^{\mathsf T},\ Y'=TYT^{\mathsf T}$ に等しい。
+実際 (SP1) から $L'=(\det T)TLT^{\mathsf T}$、$\beta'=(\det T)^2\beta$ も従う。
+従って元の全群は次数倍率と二形式の同時等長群の直積である。
+
+$\mathbb P\langle K,Y\rangle$ と平方の滑らかな二次曲線との交わりは二点または二重点である。
+二重点が $z^2$ なら鉛筆は $z^2,zw+wz$ で張られ、$L$ は $z^2$ の非零倍となる。
+$L\notin kK$ なので基底を選び $K=zw+wz,\ Y=q K+z^2$ とできる。
+実際 $w$ に $z$ を加えて $K$ の $z^2$ を消し、$z,w$ の逆倍率で残る $Y-qK$ の非零係数を一にする。
+$q$ は平方線による商での比で一意である。両形式を固定するものは $z^2$ と $zw+wz$ を固定するので $T=\pm I$ である。
+二点ならそれらを $z^2,w^2$ に取り、$K=\operatorname{diag}(k_1,k_2),Y=\operatorname{diag}(u_1,u_2)$ とする。
+$\ell=k_1u_2-u_1k_2\ne0$、$L=\ell(zw+wz)$ なので独立条件は自動である。
+基底線の交換と各平方の独立な非零倍率がちょうど順序なし二点の同一視を与える。固定時は両平方そのものを固定するので $T$ は二つの独立な符号である。
+
+\paragraph{接線の全係数の存在}
+(SP1) では $L=-2z^2$ である。偶関係と奇成分の下四列から得る六関係を次の向きで書ける。
+\[
+\begin{aligned}
+ yx&=xy-2z^2,& zx&=(-qx-y)z,& zy&=((1-q^2)x-qy)z,\\
+ wx&=(y-qx)w-xz,& wy&=((q^2-1)x-qy)w-zx+qxz,& wz&=-zw-x^2 .
+\end{aligned}\tag{SP2}
+\]
+最初の三関係の代数を $D$ とする。文字数・重み・辞書順の順に比べ、重みを $x,y$ で二、$z$ で一、辞書順を $z>y>x$ とする。
+各左辺は右辺より大きく、重複は $zyx$ のみである。
+$zv=H(v)z$、$H(x)=-qx-y,\ H(y)=(1-q^2)x-qy$ とすると $\det H=1$ のため重複は一致する。
+従って $x^i y^j z^l$ が基底である。重み濾過の随伴次数環は $k[x,y][z;H]$ であり、三次元Koszul AS正則である。
+また $w>z>y>x$、重み $(2,2,1,4)$ とすると全六式が減少する。
+$w$ を含む三つの重複 $wyx,wzx,wzy$ の両簡約は全て一致する。これは (SP2) を代入する多項式恒等式で、検証器が $q$ を不定元のまま両簡約を行う。
+従って全基底は $x^i y^j z^l w^m$ で、$w$ の係数の作用は $x,y$ 上で $H^{-1}$、$z$ 上で $-1$ である。
+これは $D$ の可逆自己同型であり、重複の一致から定数項は $D$ の対応する斜導分に降りる。
+従って全体は次数一Ore拡大である。$D$ については $z$ が正規正則で商が可換多項式環なので三次元AS正則で、
+全体も四次元AS正則になる。二次PBW基底はKoszul性を与える。
+
+\paragraph{割線の有限必要十分条件}
+$\tau(x,y,z,w)=(x,-y,z,-w)$ は (SP1) の元トップに $-1$ で作用する。実際、純 $U$ には一つの $y$、
+純 $V$ には奇数の $w$ があり、混合項でも $J\otimes K,x^2\otimes L,X\otimes J,J\otimes Y$ の各項が同じ符号を持つ。
+$\nu,\tau$ の二つの符号ビットで次数付けし、$c(g,h)=(-1)^{g_1h_2}$ で積を移す。
+定理\ref{thm:direct342-multigraded-cocycle-descent}の証明により、この可逆操作で正則性が同値になり、移したトップの中山は恒等になる。
+$[a,b]=ab-ba,\ \{a,b\}=ab+ba$ と書くと移した六関係は
+\[
+\begin{aligned}
+ &[x,y]-\ell[z,w],\quad [y,z]+(u_2-k_2)[x,w],\quad [y,w]+(k_1-u_1)[x,z],\\
+ &x^2+k_1z^2-k_2w^2,\quad \{y,z\}+(u_2+k_2)\{x,w\},\quad
+       \{y,w\}-(k_1+u_1)\{x,z\}.
+\end{aligned}\tag{SP3}
+\]
+例えば奇関係は元の $yv=x(YJv)+(KJv)x,\ vy=-x(KJv)-(YJv)x$ を移したものである。
+先頭三式は交代、後三式は対称で、それぞれ全係数で独立である。
+外積の楔対合は先頭三式上で対角となり、各自己積は非零定数倍を除いて $\ell,u_2-k_2,k_1-u_1$ である。
+$\ell\ne0$ で後二つが同時に零となることもない。よって定理\ref{thm:cy-complete}の外積階数二または三の有限な存在条件を (SP3) に適用できる。
+その条件を通った全てが逆操作で真の元代数を与える。通常同型と全群は元の二形式から既に計算されており、割線基底の非一意性もその比較に含まれる。
+\end{proof}

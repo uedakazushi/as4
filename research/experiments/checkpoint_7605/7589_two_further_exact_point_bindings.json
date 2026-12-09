@@ -1,0 +1,36 @@
+{
+  "status": "PASS_TWO_FURTHER_FULL_ACTUAL_EXACT_QQ_POINT_CACHES_STRICT_PHYSICAL261_PARENT_RAW_OUTPUT_RAW_HASHES_ALL20_SOURCE_ANCHOR_VALUES_AND_ACTUAL_PLUSONE_NEGATIVES",
+  "input_physical_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "rows": 261,
+  "sources": 634,
+  "targets": 3,
+  "points": [
+    {
+      "kappa": 43,
+      "tau": 37,
+      "cache": "/tmp/as4-research/7588_two_further_physical261_exact_points_k43_t37.bin.gz",
+      "raw_sha256": "d4947ab087f793177979dee161dcae1c752c3177d24a78df48d4e9f799d86f1e",
+      "compressed_sha256": "e947ae217c24d5de0bb3f5ce972af8ebffc56c65a1273d0c9439cd26c4972c7c",
+      "all20_anchor_QQ_cells_checked": 5220
+    },
+    {
+      "kappa": 47,
+      "tau": 41,
+      "cache": "/tmp/as4-research/7588_two_further_physical261_exact_points_k47_t41.bin.gz",
+      "raw_sha256": "094f8c595f3fbef348de1da5c6458cf208a479374f619ed5c9fd778254b24360",
+      "compressed_sha256": "42cce73f91d459a3c6e68ac69f9dccac96b3c4918918e9f49b59c8d82f5319f3",
+      "all20_anchor_QQ_cells_checked": 5220
+    }
+  ],
+  "all_independent_source_anchor_QQ_checks": 10440,
+  "actual_source_numerator_plusone_rejections": 2,
+  "full_row_deletion_inverse_ancestry": [
+    "work/7328_full_actual_three_unit_projection_inverse_binding.json",
+    "work/7388_full_actual_seven_unit_projection_inverse_binding.json",
+    "work/7409_full_actual_one_degree3_unit_projection_inverse_binding.json",
+    "work/7423_full_actual_seven_cubic_projection_inverse_binding.json",
+    "work/7438_full_actual_nonunit_domain_projection_inverse_binding.json"
+  ],
+  "seconds": 9.704699249006808,
+  "scope": "Full actual QQ point data and independent20anchor controls. Finite points impose necessary row-covector constraints; no global positive identity or AS classification claim."
+}

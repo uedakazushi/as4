@@ -1,0 +1,10 @@
+{
+  "status": "REJECTED_BEFORE_COMPUTATION_BY_PRIMALITY_ASSERT",
+  "intended_primes": [
+    "2305843009213693951",
+    "2305843009213693921"
+  ],
+  "incorrect_binary64_tool_string": "2305843009213694000",
+  "cause": "JavaScript numeric literals exceed exact binary64 integer range; both calls generated a composite rounded integer. No modular output certificate was created.",
+  "correction": "Pass large primes as decimal strings in tool orchestration."
+}

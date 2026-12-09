@@ -1,0 +1,39 @@
+{
+  "schema": "as4-factorized-virtual-matrix-v1",
+  "kind": "redundant_known_unit_source_projection",
+  "sources_stored": 634,
+  "nonzero_sources": 634,
+  "targets": 3,
+  "logical_rows": 260,
+  "target_rows": [
+    260,
+    260,
+    260
+  ],
+  "all_targets_zero": false,
+  "logical_raw_sha256": "2191359baef7d93e6aad6c026914cfaeee451fe1dfb119170527dc0e61a69d8a",
+  "logical_raw_bytes": 21539729994,
+  "logical_gzip1_sha256": "e3a3e9ca426ed670b43116d0e25d3e9da6ea812a8f577d146d5030d7248ea835",
+  "logical_gzip1_bytes": 10888036381,
+  "physical_child_cache_present": false,
+  "physical_base_file_required": "work/7437_actual_nonunit_domain_row_projection_factorized.bin.gz",
+  "physical_base_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "physical_base_compressed_sha256": "caf0e3512ce879e629857c1aefc7e8251bb886389a7c65740807ea8e83494800",
+  "physical_base_compressed_bytes": 3101487509,
+  "virtual_source_file": "work/7447_actual_delta_squared_virtual_source_virtual_source.bin.gz",
+  "virtual_source_raw_sha256": "e5cfc4a0e5d93f30aa88e19fafc385e003058d46e013249ff353696d0aadc7d6",
+  "multipliers_file": "work/7461_actual_exact_multiplier_prepass_multipliers.bin.gz",
+  "multipliers_raw_sha256": "32a3bb3e1f216cb1b2923edd04d83402edba1f4c91aa050143e4eefac08ebb8f",
+  "pivot_row": 8858374144,
+  "all_original_source_keys_retained": true,
+  "all_values_unscaled": true,
+  "full_stream_inverse_binding": "work/7462_actual_virtual_delta_squared_projection_pipeline_binding.json",
+  "source_membership_certificates": [
+    "work/7451_independent_actual_virtual_source_certificate.json",
+    "work/7443_delta_square_source_weight_classification.json",
+    "work/7450_redundant_source_engine_controls.json",
+    "work/7460_stream_pipeline_controls.json"
+  ],
+  "physical_base_must_not_be_deleted": true,
+  "scope": "Verified virtual matrix, not a materialized .bin.gz. Selected rows/columns or finite points must be computed by applying the saved exact operator to the physical base. No full classification claim."
+}

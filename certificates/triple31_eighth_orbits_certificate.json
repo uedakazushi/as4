@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "scope": "all nonzero curved semisimple triple eighth-root orbits",
+  "base_minors": {
+    "D": "a**2*b**4",
+    "J": "-b**4",
+    "S": "b**4",
+    "H": "-b**2",
+    "X": "-1"
+  },
+  "eigenspaces": [
+    {
+      "base": "J",
+      "b": "a**2",
+      "basis": [
+        "z"
+      ]
+    },
+    {
+      "base": "J",
+      "b": "a**3",
+      "basis": [
+        "x"
+      ]
+    },
+    {
+      "base": "J",
+      "b": "-a**3",
+      "basis": [
+        "x"
+      ]
+    },
+    {
+      "base": "S",
+      "b": "a**2",
+      "basis": [
+        "y",
+        "z"
+      ]
+    },
+    {
+      "base": "S",
+      "b": "a**3",
+      "basis": [
+        "x"
+      ]
+    },
+    {
+      "base": "S",
+      "b": "-a**3",
+      "basis": [
+        "x"
+      ]
+    },
+    {
+      "base": "H",
+      "b": "a**2",
+      "basis": [
+        "x"
+      ]
+    },
+    {
+      "base": "H",
+      "b": "a**3",
+      "basis": [
+        "z"
+      ]
+    },
+    {
+      "base": "X",
+      "b": "b",
+      "basis": [
+        "z"
+      ]
+    }
+  ],
+  "quantum_involutions": [
+    "(p,r)->(a²/p,1/r), top multiplier -r",
+    "p->1/p, top multiplier -p"
+  ],
+  "automorphism_characters": [
+    "D:h³",
+    "J,S:r s²",
+    "H:r²h",
+    "X:r³"
+  ],
+  "quantum_special_groups": [
+    "Gm³ semidirect Ga",
+    "Gm² times SL2",
+    "Gm³ semidirect C2"
+  ],
+  "exceptional_group": "Gm times C8, diagonal (r,omega^-4 r,omega^-2 r,omega r)",
+  "T8_twist": "[[1,0,0],[-1,1,0],[0,0,1]]",
+  "class_set": "two quantum finite quotients, k*, three copies of k, seven points",
+  "limitations": "Completeness uses cited cubic classification and the text normal-element argument; independent audit pending."
+}

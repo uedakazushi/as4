@@ -1,0 +1,35 @@
+{
+  "status": "PASS_ORIGINAL_AS4K_FIXED5_INTEGER_WITNESS_INDEPENDENT_SYMPY_RATIONAL_CLEARING_AND_NEGATIVES",
+  "specialization_kappa": 5,
+  "rows": 2,
+  "sources": 3,
+  "targets": 3,
+  "integer_polynomial_identities": 6,
+  "actual_target_numerator_plusone_rejections": 3,
+  "actual_input_cells": 9,
+  "selected_input_cells": 7,
+  "actual_input_monomials": 16,
+  "source_products": 7,
+  "original_root_raw_sha256": "3f89336e7ccd11d9adca24b1f48218080193a2eeaf7114267c8585dd0de6abb2",
+  "original_root_raw_bytes": 325,
+  "all_original_input_bytes_hashed_EOF_verified": true,
+  "source_witness_raw_sha256": "d1542d0dbb72c956b9f671645dc3f2c4841b85b54d84e8a6167cf3e541108237",
+  "QQ_constant_denominator_LCM_bits": [
+    3,
+    5,
+    5
+  ],
+  "seconds": 0.000316755,
+  "scope": "Direct integer polynomial identities on the original AS4K source data after kappa5 evaluation, clearing only nonzero QQ denominators and powers of tau and tau-2. Original AS source/PL interpretation and additional flat-six constraints remain separate.",
+  "independent_exact_Sympy_identities": 6,
+  "QQ_denominators_7_3_2_exercised": true,
+  "kappa_dependent_original_source_and_target": true,
+  "negative_controls": [
+    "wrong_witness_RAW_SHA",
+    "witness_gzip_trailer_minus1",
+    "witness_gzip_trailer_minus8",
+    "truncated_original_AS4K",
+    "actual_weight_coefficient_changed_correct_new_hash",
+    "wrong_fixed_kappa_context"
+  ]
+}

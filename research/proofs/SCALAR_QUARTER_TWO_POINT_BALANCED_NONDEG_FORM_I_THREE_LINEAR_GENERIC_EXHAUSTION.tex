@@ -1,0 +1,111 @@
+\section{第一形式の三一次条件付き一般候補の十二点網羅}
+\label{sec:quarter-balanced-formI-conditional-generic-exhaustion}
+前節までの上界二十四を、既知十二点と交わらない長さ十二の商を構成して鋭くする。
+以下の結論は三一次条件を仮定する。軸外でのその必要性は、この節では証明しない。
+\begin{theorem}
+$k$ を標数零の代数閉体、$M=k(x,y,t)$ とする。
+第一形式の元核から得る交代行列 $C$ と主Pfaffian $P$ に対し、
+構成族の三一次式 $\ell_1=\ell_2=\ell_3=0$ を満たす
+$P$ 単元・階数六の射影候補スキームは、幾何学的に被約な長さ十二の有限スキームである。
+その全幾何学的点は、既構成の十二個のKoszul AS正則点で尽くされる。
+固定した一般射影・中山符号ごとに、これらは互いに非同型で、自己同型群は $\mathbb G_m$ である。
+無条件の軸外候補被覆、全閉パラメータ値の網羅性、全AS4分類は含まない。
+\end{theorem}
+\begin{proof}
+大域分裂の九座標を
+\[
+ u=(u_0,\ldots,u_8)=(v_0+2v_7,v_1,v_3,v_4,v_5,v_6,v_8,v_9,v_{11})
+ \tag{QBGIT1}
+\]
+とする。入力表に固定した三十三個の元八添字Pfaffianと、十五個の必要二次式が生成する斉次イデアルを $I_c$ とする。
+三十三個が全Pfaffianイデアルを生成するとは仮定しない。
+四次の係数行列と $u_8=0$ の境界行列は、それぞれ
+\[
+ M_c:M^{708}\longrightarrow M^{495},\qquad
+ M_c^\partial:M^{573}\longrightarrow M^{330}.
+ \tag{QBGIT2}
+\]
+元核から作り直し、$p=1009$、$(x,y,t)=(2,3,7)$ で還元した指定小行列式は
+\[
+ \det M_c[\mathcal R,\mathcal C]=550\ne0,\quad |\mathcal R|=|\mathcal C|=471,
+ \qquad \det M_c^\partial[:,\mathcal C_\partial]=311\ne0.
+ \tag{QBGIT3}
+\]
+非零の還元は標数零での行列式の非消滅を証明する。
+境界の全三百三十個の四次単項式は $u_8$ の倍を法として消去できる。
+従って $u_8=1$ としたアフィン代数 $A$ は次数高々三の単項式で張られ、
+四次成分から $A$ への自然な写像は全射である。四次成分の次元は高々二十四なので
+\[
+ \dim_M A\le24,\qquad \operatorname{Proj}(M[u]/I_c)\subset D(u_8).
+ \tag{QBGIT4}
+\]
+ここまでの証明では、有限体での零や点数を一般体へ移していない。
+
+次に $A/(P)$ の長さ十二の商を実際に構成する。
+入力の有限有理関数表に固定した係数により
+\[
+ f(\theta)=\theta^6+\sum_{j=0}^{5}a_j\theta^j,\quad
+ K=M[\theta]/(f),\quad D=K[\epsilon]/(\epsilon^2),\quad
+ u_i\longmapsto A_i(\theta)+\epsilon T_i(\theta)\ (0\le i\le7),\quad u_8\longmapsto1
+ \tag{QBGIT5}
+\]
+と置く。$A_i,T_i$ は次数高々五であり、$\dim_M D=12$ である。
+$K$ が体であることは以下の議論に必要ない。
+表の係数は、補間の成功だけでは採用しない。
+全係数の分母を払い、$\mathbb Q[\theta,x,y,t]$ 上で、六次式の分子による剰余が文字通り零であることを確認する。
+この方法で、元核から新たに作った十五式 $Q_b$ について
+\[
+ Q_b(A)=0,\qquad
+ \sum_{i=0}^{7}\frac{\partial Q_b}{\partial u_i}(A)T_i=0\quad(1\le b\le15)
+ \tag{QBGIT6}
+\]
+を全て証明した。従って十五式は $D$ 上でも零となる。
+
+$C_0=C(A)$、$C_1=\sum_i(\partial C/\partial u_i)T_i$ と書く。
+$R=(0,1,2,6)$、$J=(3,4,5,7,8,9,10,11)$ とし、全二十八対 $i<j$ in $J$ に対し
+\[
+ \operatorname{Pf}(C_0[R\cup\{i,j\}])=0
+ \tag{QBGIT7}
+\]
+を同じ分母払いの全係数恒等式で確認する。
+$K^4$ 上の $C_0[R,R]$ の作用を $M$ 上の二十四次元行列で表したとき、指定還元での行列式は $375\ne0$ である。
+全ての表係数の分母がこの還元で単元であることも確認した。
+従ってこの四行四列ブロックは $K$ 上で可逆であり、PfaffianのSchur補公式と式\textup{(QBGIT7)}から
+$C_0$ は可逆な四次の交代ブロックと零ブロックの直和に合同である。
+特に全ての六添字Pfaffianが零となる。
+八添字Pfaffianの $C_0+\epsilon C_1$ における一次項は、$C_1$ の一成分と $C_0$ の六添字Pfaffianの積の和である。
+従って、全四百九十五個の八添字Pfaffianは $D$ 上で一括して零となる。
+これは有限体で階数が四だったという推測からの帰結ではなく、式\textup{(QBGIT7)}の厳密恒等式と非零のノルム行列式からの帰結である。
+さらに主Pfaffian自体についても
+\[
+ P(C_0)=0,\qquad [\epsilon]P(C_0+\epsilon C_1)=0
+ \tag{QBGIT8}
+\]
+を元の六行六列ブロックから分母払いで直接確認した。
+以上により、$A/(P)$ から $D$ への代数準同型が定まる。
+
+この写像が全射であることも確認する。
+次の十二個の元単項式の像を $1,\theta,\ldots,\theta^5,\epsilon,\epsilon\theta,\ldots,\epsilon\theta^5$ で表す：
+\[
+ u_0u_2,\ u_0u_1,\ u_0^2,\ u_7,\ u_6,\ u_5,\ u_4,\ u_3,\ u_2,\ u_1,\ u_0,\ 1.
+ \tag{QBGIT9}
+\]
+その十二行十二列行列式は、同じ指定還元で $405\ne0$ である。
+実際の有理関数表から評価し、分母の単元性も確認するので、標数零の一般体で十二像は独立である。
+従って $A/(P)\twoheadrightarrow D$ は全射であり、必要な長さ十二の商を得た。
+
+最後に $\overline M$ へ係数拡大する。
+既証の十二個の相異なるAS点は、全て三一次式を満たし、$u_8=1$、$P\ne0$ であり、$A$ の十二点を与える。
+評価写像 $A_{\overline M}\twoheadrightarrow\overline M^{12}$ の核と $(P)$ は互いに素である。
+中国剰余定理から
+\[
+ A_{\overline M}\twoheadrightarrow\overline M^{12}\times D_{\overline M}
+ \tag{QBGIT10}
+\]
+を得る。右辺の次元は二十四、左辺の次元は式\textup{(QBGIT4)}により高々二十四なので、この全射は同型である。
+$P$ を反転すると $D$ 側は消え、$A[P^{-1}]$ は幾何学的に被約な長さ十二の代数となる。
+元の全Pfaffian候補スキームは、その閉部分スキームであり、既知十二点を全て含む。
+従ってそれも同じ十二点に一致する。
+各点のKoszul AS正則性・一般同型条件・自己同型群は、既構成族の証明を適用する。
+三一次式を仮定しない軸外被覆は、この次元比較からは従わない。
+\end{proof}

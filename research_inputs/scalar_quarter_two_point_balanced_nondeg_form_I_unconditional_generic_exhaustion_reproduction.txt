@@ -1,0 +1,68 @@
+Unconditional generic first-I exhaustion: exact replay and optional regeneration
+
+The theorem concerns the geometric generic field only. It does not classify
+all closed coefficients. The diagonal allclosed classification is separate.
+No modular zero or reconstruction success is used as an identity proof.
+
+1. Completed long integer run
+
+The pinned completed_row_certificate.json binds the exact source, proposal,
+executed native verifier, two integer literals and all 494 rows of each of
+the two targets. Its native run took 3562.12 seconds. The permanent composition
+verifier independently rebuilds the original 1665 sources, checks the Laurent
+descent, replays all 828 characteristic-zero pivots, and compares every one of
+4324540 selected integer terms through a canonical digest.
+
+The 1716244867-byte proposal remains outside Git. On 2026-11-03, after all
+reconstruction and proof jobs exited and fuser confirmed no open reader, it
+was compressed losslessly to preserve workspace disk. Its uncompressed SHA256:
+5a8a6ce4b0c57da5723b50ef665b390aea8cdedde486469f32330b6e59bc1ee4
+The streaming SHA256 roundtrip and byte count were checked before removing the
+uncompressed copy. Scratch manifest:
+work/4731_completed_input_compression_manifest.json
+Restore it when disk space permits:
+  gzip -dk work/4252_global_witness_coefficients.txt.gz
+
+2. Reuse only the explicitly pinned completed residual run
+
+Run from the repository root with python-flint and SymPy installed:
+  .venv/bin/python code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_unconditional_generic_exhaustion.py --reuse-pinned-row-certificate
+This still recompiles the native programs, checks positive and corrupted
+nonminor-row controls, regenerates all original sources and replays all 828
+QQ pivots. It requires the exactly matching proposal SHA above. The observed
+composition replay took 249.958464564 seconds.
+
+3. Full fresh exact all-row replay
+
+Omit --reuse-pinned-row-certificate. The native checker clears all rational
+contents and polynomial denominators, then checks both targets in ZZ[s,q,u]
+on every residual row. A literal file exists before verification and its
+header explicitly warns that existence is not proof. Only the completed
+PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS report with two 494-row records
+is success. This mode may accept a differently printed regenerated proposal;
+its actual SHA is bound before and after verification.
+
+4. Regenerate a missing rational proposal (optional, long)
+
+First create the exact selected matrix without requiring a proposal:
+  .venv/bin/python code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_unconditional_generic_exhaustion.py --prepare-only
+The result is work/global_first_I_generic_exact_replay/fresh_selected.bin.
+Build the public FireFly dependency at commit
+4ce258e5ace6361513c4bdaac93a247cc0e3fdbb from
+https://github.com/jklappert/FireFly.git using its CMake build instructions.
+Keep its source and static library in work/FireFly or pass --firefly.
+Then run:
+  .venv/bin/python code/global_first_I_regenerate_rational_proposal.py --jobs 2
+The driver uses four disjoint interleaved groups of 152 functions, at most two
+concurrent groups, and a fresh directory. It refuses to replace existing
+saved states unless --resume is explicitly supplied. It never touches the
+original work/4250 saved states. The original reconstruction took about
+14.6 hours. Reconstruction returns only a proposal; subsequently run the FULL
+exact verifier with --proposal PATH_TO_REGENERATED_PROPOSAL.
+
+Native dependencies: FLINT 3.x, GMP, zlib, OpenMP and a C++17 compiler.
+AS4_FLINT_INCLUDE and AS4_FLINT_LIBRARY can select an installed FLINT prefix.
+The session used FLINT 3.6 and python-flint 0.9. The dependency-independent
+source, selection, pivot and descent data are pinned in research_inputs.
+The 1.6 GB proposal, 156/149 MB integer witnesses and large matrix states are
+scratch artifacts, deliberately excluded from Git.

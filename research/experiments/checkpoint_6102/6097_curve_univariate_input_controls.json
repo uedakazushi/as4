@@ -1,0 +1,36 @@
+{
+  "status": "PASS_ALL494_ROWS_UNIVARIATE_CURVE_INPUT_POINT_CONTROLS_AND_NEGATIVE_INPUT_PREPARED",
+  "controls": [
+    [
+      1000000007,
+      8
+    ],
+    [
+      1000000007,
+      27
+    ],
+    [
+      1013,
+      144
+    ]
+  ],
+  "all_parameter_row_point_equalities": 437190,
+  "positive_selected293_minor_mod1013": 314,
+  "raw_sha256": "d00a6396981f60d4cd4bcb2ef02c8ce488aab60ed5933f8e2d48b989d0a52afa",
+  "univariate_sha256": "bc27d392f86a55eb572ae8e551e3583004eadaecd40f705515f4b7d88d925e89",
+  "negative_control": {
+    "byte_offset": 57590373,
+    "column_index": 293,
+    "column_key": 1666,
+    "monomial_row": 318767104,
+    "k_exponent": 6,
+    "old_coefficient": "-161061273600",
+    "old_digit": 0,
+    "new_digit": 1,
+    "negative_path": "work/6097_kplusone_univariate_corrupted_unselected_target.bin",
+    "negative_sha256": "b655433bc74bff36e81c74ebe51fcefdd3e7c3e5333c5e0cbc01d4516ccdb21d"
+  },
+  "negative_allrow_verifier_result": "PENDING_RECONSTRUCTION_AND_NATIVE_ALLROW_TEST",
+  "scope": "Finitepointinputcontrolonly; nativeproducerformulaexact. NegativechangedONLYunselectedtargetrow, leavesselectedsquareunchanged. Mustpositiveall494nativecheckandrejectbadinputusingSAMEcoefficients. Nochar0membershipyet.",
+  "seconds": 5.771560975001194
+}

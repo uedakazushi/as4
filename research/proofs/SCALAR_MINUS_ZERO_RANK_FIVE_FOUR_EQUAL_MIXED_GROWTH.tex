@@ -1,0 +1,46 @@
+\subsection{自己対合非零・交差対合零の等混合積を指数成長で排除}
+\label{subsec:minus-zero-rank-five-four-equal-mixed-growth}
+\begin{proposition}\label{prop:minus-zero-rank-five-four-equal-mixed-growth}
+命題\ref{prop:minus-zero-rank-five-four-nonzero-self-zero-cross}の $k=1$ の場合に
+AS 正則代数は存在しない。全平坦化候補は $R\ne0,1$, $\lambda(\lambda^2-1)\ne0$ の
+各点で相異なる二つのトップを持ち、その全てで $\dim A_{6n}\ge2^n$ である。
+従って四成分・自己対合非零・交差対合零の正則候補は $k=-1$ に限られる。
+\end{proposition}
+\begin{proof}
+前命題から $\beta=(\lambda^2-1)/2$, $\gamma=R^2\beta$,
+$u=2\lambda(R-1)/(R(\lambda^2-1))$ であり、$\lambda=\pm1$ は $R=1$ を要求して不可能である。
+前命題の $XS=Y$ の最初の二行を使う。$X_1=-X_0/R$, $X_3=-X_2/R$,
+$\det[X_0,X_2]=-\lambda R^2(\lambda^2-1)^2/2\ne0$ である。
+従って対称な $S$ で与えられた作用を持つものは、残る添字 $1,3$ 上の
+部分行列 $\left(\begin{smallmatrix}g&i\\i&p\end{smallmatrix}\right)$ で一意に決まる。
+実際、差の像は $\ker X$ にあり、その平面の添字 $1,3$ への射影は同型である。
+$H=(R+1)(\lambda^2-1)/(2\lambda R)$ と置くと復元は
+\begin{align*}
+ a&=H+g/R^2,& l&=H+p/R^2,\\
+ b&=(\lambda^2-1)/(2\lambda)+g/R,& m&=(\lambda^2-1)/(2\lambda)+p/R,\\
+ c&=-(R+1)(\lambda^2+1)/(2\lambda R)+i/R^2,&
+ d&=-\lambda R+(\lambda^2-1)/(2\lambda)+i/R .
+\end{align*}
+これを $XS=Y$ に代入すれば二行の全成分が一致し、$S_{03}=S_{12}=d$ である。
+
+旗の定理の残差 $(A_0-C)E^{-1}A_0-E^{\mathsf T}$ の $00,22$ 成分はそれぞれ
+$2\lambda(g-1/u)/R^2$, $-2\lambda(p-1/u)/R^2$ となる。
+$g=p=1/u$ を代入し
+\[
+ i_0=\frac{R(2\lambda^2 R^2-2\lambda^2R+\lambda^2-1)}{2\lambda(R-1)},\qquad
+ G=(i-i_0)^2-\frac{R^4(\lambda^2-1)}{(R-1)^2}
+\]
+と置くと、$02$ 成分は $(R-1)G/R^4$。残りの全成分は $G$ で割り切れる。
+従って各許容点にちょうど二つの候補がある。
+$\delta^2=\lambda^2-1$ として $i=i_0+R^2\delta/(R-1)$ と書き、
+$z=\lambda+\delta$ によって $\lambda=(z+z^{-1})/2$, $\delta=(z-z^{-1})/2$
+とすれば二つの選択を $z^4\ne1$, $z\ne0$ の整なパラメータ空間で被覆できる。
+
+双対生成元を $x,y,P,Q$ とし、$a_0=Q-RP$, $a'_0=Q+RP$ と置く。
+元の六対称評価列から $\mathbb Q(R,z)$ 上で $O_{a_0},I_{a_0}$ がともに二次元、
+$T_{a_0}$ が階数二テンソルの張る直線であること、および
+$a_0a'_0=a'_0a_0=0$ を確認する。
+定理\ref{thm:minus-zero-rank-five-three-generic-regular}の長さ六の連結が
+関数体上の下界を与える。全許容係数で元の平坦化は階数六を保つため、
+各次数の関係を特殊化すると下界が全点で従う。特に $R=-1$ も含む。
+\end{proof}

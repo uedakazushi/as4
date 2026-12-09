@@ -1,0 +1,7 @@
+INDEPENDENT_FINITE_PREFIX_REPLAY 100 2.05595167298452
+INDEPENDENT_FINITE_PREFIX_REPLAY 200 2.3349166929838248
+Traceback (most recent call last):
+  File "/workspace/as4/work/6610_independent_H_prefix_finite_audit.py", line 40, in <module>
+    assert scale and{r:v*scale%prime for r,v in actual.items()}==expected,('TARGET_SCALE_OR_ALLROW_MISMATCH',key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('TARGET_SCALE_OR_ALLROW_MISMATCH', 8000)

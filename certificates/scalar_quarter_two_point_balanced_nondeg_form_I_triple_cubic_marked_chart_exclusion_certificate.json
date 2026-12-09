@@ -1,0 +1,31 @@
+{
+  "status": "PASS_TRIPLE_CUBIC_MARKED_POLYNOMIAL_CHART_ALL_CLOSED_PUNIT_RANK6_EMPTY_BY_ORIGINAL_PFAFFIAN_NILPOTENCE",
+  "all12_polynomial_coordinates_from_fresh_generic_auxiliary_cancellation": true,
+  "all256_original_cyclic_components": true,
+  "all15_original_border_Pfaffians_rebuilt": true,
+  "principal_P": "-(2*s-1)^2*(t^2-4)*(f*t+2*s)/8",
+  "key_border_tails": [
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      8
+    ]
+  ],
+  "exact_nilpotence_identity": "P^3+8*(t^2-4)*(f*t+2*s)*(Phi_67+Phi_78)^2=0",
+  "all_closed_polynomial_parameters_s_f_t": true,
+  "extends_polynomial_display_at_t_squared_10": true,
+  "exhausts_all_original_x_y_3_candidates": false,
+  "full_AS4_complete": false,
+  "seconds": 0.10011863799445564,
+  "scope": "Only the explicit h=1,x=y=3 marked polynomial display in twelve original coordinates: allclosed Punit rank6 candidate scheme empty by P^3 in ideal of original border Pfaffians. Does NOT assert exhaustion of original candidates at x=y=3.",
+  "input_sha256": "6d95ed00aa37c1a26aa3532440b47ef240005903c22bb4c568197d50df0aae74",
+  "pinned_files": 328,
+  "limitations": [
+    "Only the stated marked polynomial display is excluded; original candidates outside this display, allclosed three-linear necessity and V11=0 boundary are open.",
+    "The polynomial display extends at t²=10; no claim that the unextended rational auxiliary formula is defined there.",
+    "Independent audit, novelty and formalization remain pending."
+  ]
+}

@@ -1,0 +1,85 @@
+\subsection{自己対合零の四成分の全係数を判定する二次式}
+\label{subsec:minus-zero-rank-five-four-zero-generic}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-zero-generic}
+半単純補面の階数二混合支持で四つの混合対合が全て非零、$u=0$ とする。
+$R=-1$ の全正則点と同型は定理\ref{thm:minus-zero-rank-five-four-zero-opposite}で与えられる。
+他の比では $R\ne0,1,-1$, $\zeta\ne0$ とし
+\[
+ s=\frac{t}{R-1},\qquad q=\frac{R+1}{R-1}\zeta,\qquad
+ D=s(s^2-1)(R-1)^2,\qquad A=R(s^2-1)^2+2(R^2+1)s^2 .
+\]
+命題\ref{prop:minus-zero-rank-five-complement-zero-self}の候補条件
+$(\beta,\gamma)\ne(0,0)$ の下で、AS 正則性の必要十分条件は
+\[
+ \Phi=D(q^2-1)+2Aq\ne0 .
+\]
+各候補の $(R,s)$ で正則点が存在する。$D=0$ では全候補が正則である。
+$D\ne0$ で除かれるのは重複度込みで二点であり、重なる条件は
+$(1+s^2)(1+R^2s^2)(R^2+s^2)=0$。各除外点は指数成長する。
+全正則点の次数付き同型、自己同型群、単冪共役と中央化群は
+定理\ref{thm:minus-zero-rank-five-four-zero-cross}の二交換で決まる。
+\end{theorem}
+\begin{proof}
+平方係数 $\beta,\gamma$ はそれぞれ $1+R^2s^2$, $R^2+s^2$ に同じ非零係数を掛けたものである。
+二交換は $(R,s,q)\mapsto(R,-s,1/q)$ と $(R^{-1},s,q)$ になり、
+$\Phi$ は順に $q^{-2}$ 倍、$R^{-2}$ 倍される。$s=0$ では $\Phi=2Rq$、
+$s^2=1$ では $4(R^2+1)q$ となり、後者で $R^2=-1$ なら候補はない。
+これらの正則性は定理\ref{thm:minus-zero-rank-five-four-zero-cross}、
+\ref{thm:minus-zero-rank-five-four-zero-resonances}による。
+$R^2=-1$ の他の点は交換で $R=I$ とでき、
+$\Phi=2I(s^2-1)(s-q)(sq+1)$ は同じ定理の判定に一致する。
+一平方零の代表 $s=I/R$ では $\Phi=D(q+I)^2$ であり、
+定理\ref{thm:minus-zero-rank-five-four-zero-square}に一致する。
+
+以下 $s(s^2-1)(R^2+1)(1+R^2s^2)(R^2+s^2)\ne0$ とする。
+$E_0=1+R^2s^2$ とし $E_0 h^2=R^2+s^2$ を満たす二重被覆を取る。
+この被覆は整である。実際、$R^2+s^2$ の二つの線形因子は相異なり、いずれも
+$1+R^2s^2$ を割らないため、$h^2$ の右辺は $k(R,s)$ の平方ではない。
+
+\paragraph{除外点での下界}
+$K=E_0 h$ とすると $K^2=E_0(R^2+s^2)$ であり
+\[
+ (1+s^2)^2 K^2=A^2+D^2,\qquad q_h=\frac{-A+(1+s^2)K}{D}.
+\]
+従って $q_h,q_{-h}$ が $\Phi$ の二根で積は $-1$。各根はこの整な被覆上の
+正則関数であり、根の一致する $s^2=-1$ の全点もその像に入る。
+双対生成元を $x,y,P,Q$ として $z=Q+hP$, $z'=Q-hP$ と置く。
+$q=q_h$ において $O_z,I_z$ は関数体上でともに二次元であり、
+$T_z=(O_z\otimes I_z)\cap\mathcal R^\perp$ はテンソル階数二の元が張る直線である。
+再現検証では $a+bK$ の対を $\mathbb Q[R,s]$ 上で乗算し、$q_h$ の分母を払った
+元の六対称評価列を使う。二次小行列式によって左右それぞれの二次元核を構成し、
+その四つの積の六評価から、三次余因子による核ベクトルを得る。
+全六評価での消滅とベクトルの二行二列式が非零であることを恒等式で確かめる。
+$zz'=z'z=0$ なので定理\ref{thm:minus-zero-rank-five-three-generic-regular}の
+二種類の長さ六の連結から $\dim A_{6n}\ge2^n$ が全ての $n$ で従う。
+元の関係空間は全域で階数六であり、各次数の商次元は特殊化で減少しない。
+従って下界は除外曲線の各特殊点でも成立する。
+
+\paragraph{余集合での四平面}
+$E=\langle x,y\rangle$, $F=\langle P,Q\rangle$ のほか
+$E'=\langle y,w_1\rangle$, $F'=\langle z,w_2\rangle$ を取り
+\begin{align*}
+ w_1&=-(R-1)(s-1)x/2-P+Q,\\
+ w_2&=(1-h)E_0(s+1)x-(1+h)E_0(s-1)y+2(R+1)(s^2-1)P
+\end{align*}
+と置く。追加生成元の $Q$ または $P$ の係数から全ての点で平面である。
+元の六対称評価列を $4q(R+1)$ 倍した多項式行列を $C$ とする。
+定理\ref{thm:minus-zero-rank-five-four-zero-cross}の二つの純混合行列は、ここでも
+$ED_1,FD_1$ を消す関係テンソルである。列を一つ付加しても一般階数六のままであることを
+小行列式で検算し、元の列階数が全点で六であることを使う。行列式 $\mp 8R\zeta(R^2-1)$ は単元である。
+$x^2=y^2=zz'=z'z=0$ と、$yE'\subset xD_1$, $w_1 F\subset yD_1$,
+$PF'\subset zD_1$, $w_2 E\subset zD_1$ を同じ六評価で確認する。
+
+階数の全点での検算を述べる。環 $\mathbb Q[h,q,R,s]$ に被覆の方程式を加え、
+$R(R^2-1)(R^2+1)s(s^2-1)qE_0(R^2+s^2)\Phi$ を反転する。
+四点の左右乗法八個に対して三次、四平面の右積に対して五次の小行列式を取る。
+検証器は選んだ小行列式のイデアルに被覆の式を加え、指定した単元因子を除きながら
+Gröbner 基底を求め、必要なとき各因子で順に飽和して単位イデアルを得る。
+上界とコロン包含の検算は、被覆上で非零なピボットを一つ固定し、それを一行一列拡大した
+小行列式が全て被覆の方程式で零に簡約されることによる。従って全局所化点で所要の
+十二階数が成り立つ。定理\ref{thm:minus-zero-rank-five-complement-three-koszul}の
+Koszul filtration により $\Phi\ne0$ の全点が AS 正則である。
+最後に二次式の判別式は $4(1+s^2)^2 E_0(R^2+s^2)$ であり、
+$D\ne0$ のとき定数項も非零なので全ての根は $k^\times$ 内にある。
+各曲線から高々二点を除くことになり、主張した存在と重根条件を得る。
+\end{proof}

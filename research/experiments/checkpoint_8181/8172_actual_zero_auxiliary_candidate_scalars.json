@@ -1,0 +1,22 @@
+[
+  {
+    "file": "work/8172_zero_aux_candidate0_scalars.bin.gz",
+    "raw_sha256": "275b2aeee7f7c2781f5e30d2d54d6bbed68aecb919940e71e58d5f6715062cb4",
+    "input_raw_sha256": "945f7e29b6f964b390a70ce1bc0ec73363720e9d1b2ea6ba196fcf74c2837784",
+    "source_a": 182,
+    "pivot_word": 8606711809,
+    "donors": [
+      1381,
+      55,
+      275,
+      1644
+    ],
+    "source_ops_file": "work/8172_zero_aux_candidate0_source_ops.bin.gz",
+    "source_ops_raw_sha256": "db87f29bfd098689cdea6476aab0535c23dabdc5a4d63dc2bdeaa5d5e930eef1",
+    "source_AXPY_summands": 4,
+    "expected_unit_polynomial": "k**4 - 2*k**3*tau + 4*k**3 + k**2*tau**2 - 4*k**2*tau + 6*k**2 - 2*k*tau + 4*k + 1",
+    "actual_zero_source_certificate": "work/8171_after7_source_mass.json",
+    "actual_source_A_all_rows_zero": true,
+    "unknown_polynomial_inverse_used": false
+  }
+]

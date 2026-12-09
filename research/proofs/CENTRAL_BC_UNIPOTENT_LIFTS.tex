@@ -1,0 +1,160 @@
+\section{中心二平面と$[u,v]=bc$を持つ基底の全単冪持上げ}
+\label{sec:central-bc-unipotent-lifts}
+
+$B=k\langle b,c,u,v\rangle/(b,c\text{ は中心的},[u,v]=bc)$とする。
+定理\ref{thm:scalar-large-commutators}により、$B$はCY AS正則であり、
+次数一の中心は$Z=\langle b,c\rangle$そのものである。
+$W=\langle u,v\rangle$、$q(z_1,z_2)=z_1z_2$、
+$J=\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)$と置く。
+以下の行列は全て列を生成元の像とする。
+
+\begin{theorem}\label{thm:central-bc-unipotent-lifts}
+標準ねじり解除後の基底が$B$となる全対象は
+\[
+ A_G=B^{G^{1/4}},\qquad
+ G=\begin{pmatrix}I_2&C\\0&U\end{pmatrix}
+ \tag{BCU1}
+\]
+から得られる。全同型類は次の表で尽くされ、表に記した同一視以外の重複はない。
+\[
+\begin{array}{c|c|c|c}
+ U&C&\text{係数の同一視}&\nu_{A_G}\text{のJordan型}\\\hline
+ I_2&0&&1^4\\
+ I_2&\left(\begin{smallmatrix}1&0\\0&0\end{smallmatrix}\right)&&211\\
+ I_2&\left(\begin{smallmatrix}1&0\\1&0\end{smallmatrix}\right)&&211\\
+ I_2&\operatorname{diag}(1,d)&d\in k^*,\ d\sim-d&22\\
+ J&0&&211\\
+ J&[e_1,0]&&31\\
+ J&[(1,d)^{\mathsf T},0]&d\in k^*\text{、同一視なし}&31
+\end{array}                                                     \tag{BCU2}
+\]
+各表示は全許容係数でAS正則であり、中山は表示した$G$である。
+この部分にはJordan型4は存在しない。
+
+全次数付き自己同型群は、次の完全な行列条件で与えられる。
+$P=\left(\begin{smallmatrix}L&T\\0&M\end{smallmatrix}\right)$とし、
+$L$は対角または反対角で非零成分の積を$\chi(L)$と書く。
+\[
+\begin{split}
+ &\det M=\chi(L),\qquad MU=UM,\\
+ &LC+T(U-I_2)=CM.
+\end{split}
+\tag{BCU3}
+\]
+より明示的には、表の最初の四行で$T$は任意であり、$(L,M)$は順に
+\[
+\begin{array}{c|c|c}
+ C&L&M\\\hline
+ 0&\text{任意の上記モノミアル行列}&\det M=\chi(L)\\
+ {[e_1,0]}&\operatorname{diag}(a,d_0)&
+                 \left(\begin{smallmatrix}a&0\\t&d_0\end{smallmatrix}\right)\\
+ {[(1,1)^{\mathsf T},0]}&aI_2\text{ または }aS&
+                 \left(\begin{smallmatrix}a&0\\t&a\end{smallmatrix}\right)\\
+ \operatorname{diag}(1,d)&\operatorname{diag}(a,d_0)&\operatorname{diag}(a,d_0)
+\end{array}                                                     \tag{BCU4}
+\]
+である。ただし$a,d_0\ne0$、$S=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$。
+最後の三行で$C=[\ell,0]$と書くと
+\[
+ M=\begin{pmatrix}a&t\\0&a\end{pmatrix},\qquad
+ T=[t\ell,y],\quad y\in k^2,\qquad
+ L\ell=a\ell,\quad\chi(L)=a^2.                         \tag{BCU5}
+\]
+$\ell=e_1$なら$L=aI_2$、$\ell=(1,d)^{\mathsf T}$なら
+$L=aI_2$または$a\left(\begin{smallmatrix}0&d^{-1}\\d&0\end{smallmatrix}\right)$である。
+自己同型群の次元と成分群の位数は、表の行順に
+\[
+ (9,2),\ (7,1),\ (6,2),\ (6,1),\ (5,2),\ (4,1),\ (4,2).
+ \tag{BCU6}
+\]
+\end{theorem}
+
+\begin{proof}
+既存の全自己同型表示を、この基底について書くと
+\[
+ K=\Aut_{\gr}(B)
+ =\left\{\begin{pmatrix}L&T\\0&M\end{pmatrix}:
+ L\text{ は対角または反対角},\ \det M=\chi(L)\right\}.
+ \tag{BCU7}
+\]
+中心$Z$の内在性から全自己同型はこのブロック形となり、
+$[P(u),P(v)]=\det(M)bc$、$P(b)P(c)=\chi(L)bc$から条件を得る。
+$T$には制約がない。
+
+単冪元の$Z$への作用も単冪であるが、モノミアル相似群の恒等成分はトーラスである。
+前節の一変数族の議論より、この作用は恒等である。
+従って全単冪は式(BCU1)で、$U$は二次元単冪となる。
+$K$から$\operatorname{GL}(W)$への射影は全射である。
+実際、任意の$M$に対し$L=\operatorname{diag}(\det M,1)$を選べる。
+従って$U=I_2,J$が全てを覆う。
+
+二つの単冪$G,G'$が$P\in K$で絡み合う条件は
+\[
+ MU=U'M,\qquad C'M=LC+T(U-I_2).                         \tag{BCU8}
+\]
+まず$U=I_2$なら$C'=LCM^{-1}$である。
+階数零は一軌道である。階数一では像の直線が$q=0$上にあるかどうかが不変であり、
+二つの座標軸は$S$で交換できる。
+対角群は両係数非零の直線に推移的で、右側の行列は行ベクトルを自由に正規化できる。
+行列式の指定はその残る一行で満たせるので、表の二つの階数一表示がちょうど全軌道となる。
+
+階数二では
+\[
+ \det C'=\frac{\det L}{\chi(L)}\det C
+       =\begin{cases}\det C&L\text{ 対角},\\-\det C&L\text{ 反対角}\end{cases}
+ \tag{BCU9}
+\]
+である。同じ非零行列式を持つ二行列は右$\operatorname{SL}_2$作用で移り合うため、
+全て$\operatorname{diag}(1,d)$に正規化できる。
+符号反転は、$L=S$と
+$M=\left(\begin{smallmatrix}0&d\\-d^{-1}&0\end{smallmatrix}\right)$、$T=0$で実現する。
+これで最初の四行の必要十分条件を得る。
+
+次に$U=J$とする。$T(J-I_2)$の第二列は任意で、第一列は零なので、
+$C=[\ell,0]$とできる。
+$J$を固定する下側行列は$M=\left(\begin{smallmatrix}a&t\\0&a\end{smallmatrix}\right)$、$a\ne0$である。
+式(BCU8)の第一列から
+\[
+ \ell'=a^{-1}L\ell,\qquad \chi(L)=a^2.                 \tag{BCU10}
+\]
+従って$L/a$は$q=z_1z_2$を保つ全直交群である。
+その作用は、零、非零等方ベクトル、各非零値$q(\ell)=d$の三種で尽くされる。
+非零等方ベクトルは座標軸の交換と対角倍率で$e_1$へ移る。
+$q(\ell)=d\ne0$では$\operatorname{diag}(r,r^{-1})$で$(1,d)^{\mathsf T}$へ移る。
+値$d$そのものは全直交群で不変なので、これ以上の同一視はない。
+これで最後の三行も全て得られる。
+
+全$G$は$K$の単冪元であり、$B$はCYなので標準ねじり解除定理が適用できる。
+これにより$A_G$のAS正則性、$\nu_{A_G}=G$、全被覆、および
+$A_G\simeq A_{G'}$と$K$内共役の同値が従う。
+全行で$(G-I)^3=0$なので四乗根は
+$H=I+(G-I)/4-3(G-I)^2/32$という有限式であり、
+六関係は$(I\otimes H^{-1})R_B$で明示される。
+$U=I_2$では$(G-I)^2=0$、$U=J$では$\ell\ne0$のときだけ二乗が非零となる。
+これから表のJordan型とJordan型4の不在を得る。
+
+自己同型群は標準ねじり解除により$C_K(G)$である。
+式(BCU8)に$C'=C,U'=U$を代入すると式(BCU3)を得る。
+$U=I_2$で各$C$を代入して$LC=CM$を解くと式(BCU4)となる。
+階数二では反対角$L$は行列式の符号を変えるので中央化できない。
+$U=J,C=[\ell,0]$では、第一列が$L\ell=a\ell$、第二列が$T_1=t\ell$となり、
+ちょうど式(BCU5)である。
+零ベクトルの直交安定化群は$\mathbb G_m\rtimes C_2$、
+非零等方ベクトルのそれは自明、非等方ベクトルのそれは表示した二元群である。
+各行の自由な非零変数とアフィン変数を数えると式(BCU6)を得る。
+列挙した各成分はトーラスとアフィン空間の積として連結であり、他の成分はない。
+\end{proof}
+
+\begin{corollary}\label{cor:central-bc-disjoint}
+この族は、標準半単純基底が量子多項式環、$Q_h$または$V_s$である族と交わらない。
+同じ中山Jordan型22に$d\in k^*/\{\pm1\}$、型31には$d\in k^*$の相異なる持上げがある。
+\end{corollary}
+\begin{proof}
+$B$の中山は$I$であり、$Q_h,V_s$の中山は全非零係数で$I$と異なるので、これらの基底とは同型でない。
+また$\dim(R_B\cap\bigwedge^2V)=5$である。
+量子多項式環でこの次元は$q_{ij}=1$となる六組中の個数である。
+ちょうど五個なら残る一組だけが非可換で、その二生成元の中山固有値は互いに逆の非一の数となる。
+従って中山$I$の$B$は量子多項式環とも同型でない。
+標準ねじり解除の自然性から持上げ同士も交わらない。
+パラメータの同一視は既に式(BCU9),(BCU10)で必要十分に決定した。
+\end{proof}

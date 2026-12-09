@@ -1,0 +1,33 @@
+{
+  "status": "NO_GENERIC_H4_POSITIVE_IDENTITY",
+  "error": "finite two-bound H4 polynomial ansatz exhausted",
+  "seconds": 28.00470538100126,
+  "attempts": [
+    {
+      "weight_k_degree": 6,
+      "weight_tau_degree": 2,
+      "D_k_degree": 2,
+      "D_tau_degree": 2,
+      "original_rows": 8120,
+      "projected_rows": 2470,
+      "columns": 2214,
+      "nnz": 2692620,
+      "modular_rank": 2214,
+      "dependent_D_columns": 0
+    },
+    {
+      "weight_k_degree": 10,
+      "weight_tau_degree": 2,
+      "D_k_degree": 5,
+      "D_tau_degree": 2,
+      "original_rows": 9520,
+      "projected_rows": 3739,
+      "columns": 3483,
+      "nnz": 4894380,
+      "modular_rank": 2978,
+      "dependent_D_columns": 0
+    }
+  ],
+  "driver_sha256": "d8705ec759665bad712832dd069d8f9224990eb94633a6763581167a0899e0de",
+  "source_profile_sha256": "0452c5b4a05b29b40ac4537e2ddf08c2926beef7012013829e78eaffef7a4b30"
+}

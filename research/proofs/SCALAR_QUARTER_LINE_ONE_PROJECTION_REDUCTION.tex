@@ -1,0 +1,110 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の直線交差次元一を五射影へ帰着}
+\label{sec:scalar-quarter-line-one-projection-reduction}
+\begin{theorem}\label{thm:scalar-quarter-line-one-projection-reduction}
+中山自己同型が $\pm iI$、実交換子次元が二であり、共通直線の定義空間 $L$ に対して
+$\dim(U\cap\operatorname{Sym}^2L)=1$ となる対象の対称射影は、次のいずれかと同値である。
+\[
+\begin{array}{c|l}
+ S_1&a^2,ac,ad+b^2,bc\\
+ S_2&a^2,ac,bc,bd\\
+ P_1&ab,ac,ad,bc\\
+ P_2&ab,ac,ad+b^2,bc\\
+ P_3&ab,ac,bc,(a-b)d
+\end{array}
+\tag{QU1}
+\]
+これは必要な射影候補への帰着であり、五つの全係数に正則対象が存在することや、
+これらが互いに非同型な代数族を与えることはまだ主張しない。
+\end{theorem}
+\begin{proof}
+$L=\langle a,b\rangle$、$M=\langle c,d\rangle$ とし、
+一次元空間 $K_0=U\cap\operatorname{Sym}^2L$ の生成元を $a^2$ または $ab$ とする。
+$U$ の $L\otimes M$ への三次元像を $P_0$ とする。
+その零化形式は $2\times2$ 行列で、階数二なら $M$ の基底変更だけで
+\[
+ P_0=\langle ac,bd,ad+bc\rangle
+\]
+にできる。
+階数一なら零化形式は $\ell^*\otimes m^*$ である。
+$K_0=\langle a^2\rangle$ の安定化群は $\ell^*(a)=0$ と非零の二軌道を持ち、
+$P_0=\langle ac,ad,bc\rangle$ または $\langle ac,bc,bd\rangle$ となる。
+$K_0=\langle ab\rangle$ の安定化群でも、$\ell^*$ の座標が一方だけ非零か両方非零かの二軌道となり、
+$P_0=\langle ac,ad,bc\rangle$ または $\langle ac,bc,(a-b)d\rangle$ を得る。
+よって六つの組 $(K_0,P_0)$ が尽くされる。
+
+各 $P_0$ の基底を持ち上げる六係数を、
+\[
+ c\mapsto c+ua+vb,\qquad d\mapsto d+wa+xb
+ \tag{QU2}
+\]
+で簡約する。その六係数への写像の階数は、下表の順に $4,3,4,4,3,4$ である。
+全写像行列と定数の非零小行列式を保存し、そのピボット行の係数を零へ移すことで、
+全持上げが次の形になる。
+\[
+\begin{array}{c|llll}
+ SF&a^2&ac+e_0b^2&bd&ad+bc+e_1b^2\\
+ SA&a^2&ac+e_0b^2&ad+e_1b^2&bc+e_2b^2\\
+ SO&a^2&ac+e_0b^2&bc+e_1b^2&bd\\
+ PF&ab&ac+e_0b^2&bd+e_1a^2&ad+bc\\
+ PA&ab&ac+e_0b^2&ad+e_1b^2&bc+e_2a^2\\
+ PO&ab&ac+e_0b^2&bc+e_1a^2&(a-b)d
+\end{array}
+\tag{QU3}
+\]
+これは持上げを一般位置に制限せず、全零係数を含む線形商である。
+
+$a,b,c,d$ の倍率を $A,B,C,D$ とする。
+$SF,PF$ では $D=BC/A$ とすると、パラメータへの乗数はそれぞれ
+\[
+ SF:\ \left(\frac{B^2}{AC},\frac BC\right),\qquad
+ PF:\ \left(\frac{B^2}{AC},\frac{A^3}{B^2C}\right).
+\]
+$SA,PA,SO$ の乗数は
+\[
+ SA:\left(\frac{B^2}{AC},\frac{B^2}{AD},\frac BC\right),\quad
+ PA:\left(\frac{B^2}{AC},\frac{B^2}{AD},\frac{A^2}{BC}\right),\quad
+ SO:\left(\frac{B^2}{AC},\frac BC\right).
+ \tag{QU4}
+\]
+各指数行列は行が独立である。
+従って代数閉体上ではこのトーラス写像は全射であり、
+非零なパラメータを全て同時に一へ正規化できる。
+例えば Smith 標準形を取ると、必要な非零元の有限乗根が全て存在することに帰着する。
+これで最初の五行は、$4+8+4+4+8=28$ 通りの零・一支持に尽くされる。
+
+全二十八代表の四十五巡回係数系を解き、核基底を保存する。
+そのうち二十一代表は、対称射影四行の全二百十個の四次小行列式が恒等的に零である。
+$SO(0,1)$ では $a^2$ を除く九次行列の全六次 Pfaffian の平方が八次 Pfaffian イデアルに属し、
+必要な階数六の下で平方関係障害が生じる。
+$PA(0,1,1)$ では全対称四次小行列式の平方が八次 Pfaffian イデアルに属し、
+実対称射影次元が三以下となる。
+$SA(0,0,0)=\langle a^2,ac,ad,bc\rangle$ は $b,c$ の交換で
+前節までに排除した接線型の $\langle a^2,ab,bc,ad\rangle$ となる。
+従って最初の五行で残るのは
+\[
+ SA(0,1,0),\quad SO(0,0),\quad PA(0,0,0),\quad PA(0,1,0)
+ \tag{QU5}
+\]
+だけである。
+
+最後の $PO$ では $A=B$ として、$e_0,e_1$ の両方に同じ乗数 $A/C$ が作用する。
+したがってその比を勝手に消していない。
+$e_0e_1\ne0$ では、全巡回係数行列に
+\[
+ 32i e_0^2e_1^4
+ \tag{QU6}
+\]
+を行列式に持つ四十四次小行列があり、多項式係数の非零核ベクトルが一本ある。
+このベクトルには係数一の成分があるので、全非零領域で全核を張る。
+対応する対称射影の $ac+e_0b^2$ と $bc+e_1a^2$ の二行は和が恒等的に零であり、
+全ての係数比で実対称次元が三以下になる。
+
+軸上は $(e_0,e_1)=(1,0),(0,1)$ と原点を調べればよい。
+両軸代表の全核は二次元で、全対称四次小行列式の平方が八次 Pfaffian イデアルに属するため排除される。
+原点の核は五次元で、ここでは候補として保持する。
+補助的に $(1,1)$ も再計算した合計三十二代表の核と、(QU6)の全非零領域が、
+六行の全パラメータを覆っている。
+原点 $PO(0,0)$ と(QU5)がちょうど(QU1)である。
+負符号は係数共役で同様に従う。
+\end{proof}

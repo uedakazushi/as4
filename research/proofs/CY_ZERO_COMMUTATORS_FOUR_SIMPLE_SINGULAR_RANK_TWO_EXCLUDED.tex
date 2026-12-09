@@ -1,0 +1,273 @@
+\section{全頂点が階数二となる特異部分の排除}
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-singular-rank-two-excluded}
+十二共有係数が全て非零で、四頂点の主ブロックが全て階数二となる
+$D=0$ の解は存在しない。
+従って、前節および全共有係数非零・可逆主ブロックの結果と合わせると、
+この支持を持つ分類対象は既出の $P_\eta(\lambda,r)$ の許容域に限られる。
+これは同族の全特殊値における正則性の主張を含まない。
+\end{theorem}
+
+\begin{proof}
+以下の消去は全て有理数体上の厳密演算である。
+各計算で非零とした因子を単元と呼び、飽和は
+$\mathbb Q[t,\text{変数}]/(t\prod u-1)$ を用いる。
+単項式順序は、断らない限り表示した変数順の次数逆辞書式とする。
+証明に用いる多項式、単元、基底は付属の検証器と証明書に収録する。
+
+\paragraph{初期被覆。}
+頂点 $a$ の共有係数を一に規格化する。階数二の対称主ブロックは、
+残り三頂点を置換すれば
+\[
+ M=\begin{pmatrix}p&1&1\\1&q&1\\1&1&(p+q-2)/d\end{pmatrix},\quad
+ d=pq-1\ne0,\quad k=(1-q,1-p,d)^t
+\]
+と書ける。実際、三つの主二次小行列式が全て零なら
+$p=q=r=1$ または $p=q=r=-1$ となり、階数はそれぞれ一または三である。
+$B=\left(\begin{smallmatrix}M&L\\N&Q\end{smallmatrix}\right)$、
+$H=A_{\{0,1,2\},\{3,4,5\}}$ と置き、
+\[
+ X=H^{-t}N,\qquad MX=h[k]_\times,\qquad Xk=\alpha k
+\]
+と書く。ここで $[v]_\times w=v\times w$ とする。
+上ブロックの全方程式はこの表示で尽くされる。
+$X$ の第三行を $(z_1,z_2,\alpha-(z_1k_0+z_2k_1)/d)$ とすれば、
+上二行は $M$ の左上二次ブロックを逆にして一意に復元できる。
+
+交差ブロックの右辺を
+\[
+ T=(C+gJ)_{\{0,1,2\},\{3,4,5\}}
+ =\begin{pmatrix}0&0&g\\0&(\lambda+1)/8-g&0\\g-\lambda/8&0&0\end{pmatrix}
+\]
+とする。$\alpha=0$ なら $k^tT=0$ であり、順に
+$g=\lambda/8$, $p=1$, $q=1$ を強制して $d\ne0$ に矛盾する。
+従って $\alpha\ne0$ である。
+$p=1$ の場合、交差整合条件 $k^tL=k^tT/\alpha$ の中央成分は
+$h\lambda(q-1)=0$ である。これより $h=0$、さらに $N$ の第二行が零となり、
+共有係数非零に反する。対角成分のいずれかが一の場合には、
+$\det M=0$ からもう一つが一となるため、この非零小行列式の表示に移せる。
+従って全ての対角成分が一でなく、全ての主二次小行列式も非零である。
+
+$\beta=\lambda(q-1)z_1-(p-1)z_2$ と置く。
+交差整合の二式は $(h,\beta)$ について係数行列式 $(p-1)(q-1)/2$ を持つ。
+それらを解いた残りの条件は
+\[
+ (4\alpha^2+1)F=0,\qquad
+ F=\lambda^2p(q-1)^2-2\lambda(p-1)(q-1)+q(p-1)^2
+\]
+である。また
+\[
+ h=\frac{(4\alpha^2+1)(\lambda pq-\lambda p-p+1)}
+ {8\alpha(p-1)(pq-1)}.
+\]
+以後、$4\alpha^2+1=0$ と $F=0,\ 4\alpha^2+1\ne0$ に分ける。
+
+頂点 $a$ を固定する六置換について、$X$ は相似変換されるので
+$\alpha$ は不変である。$g(8g-\lambda)(8g-\lambda-1)$ は
+$\lambda,\lambda+1$ の単元倍で変換され、その三根は互いに移る。
+従って根の場合は $g=0$ を選べる。非根の場合、必要に応じ
+$\lambda\ne1,-1/2$、または $g\ne-1/8,(2\lambda+1)/8$ を選べる。
+前者の例外軌道は $\{1,-2,-1/2\}$ であり $-2$ を選ぶ。
+後者の二例外は $g'=1/8$ に移り、そこで除外した二因子は $2,-2\lambda'$ となる。
+これらの変換式と共有支持の保存は元の行列表示で検算する。
+
+\paragraph{$4\alpha^2+1=0$。}
+係数共役により $\alpha=i/2$ のみを調べればよい。
+このとき $h=0$, $\beta=\alpha d(8g-\lambda)$ であり、$z_2=\alpha z$ と置く。
+交差式と $Q$ の所定の対称・反対称成分から $Q$ が一意に決まり、
+残る下ブロック式は $g,z$ の三次式となる。
+
+$g=0$ では五つの $z$ 二次式を得る。その係数行列の三次小行列式から
+\[
+ L_0=\lambda pq+\lambda p-2\lambda+p-1=0
+\]
+を得る。具体的には全小行列式を $L_0$ で割った余因子の
+$\lambda(\lambda+1)(p-1)(q-1)d$ 飽和基底が $[1]$ である。
+$p=(2\lambda+1)/(\lambda q+\lambda+1)$ と解く。
+分母が零なら $2\lambda+1=0$ も成り立ち、$q=1$ となるので分母は非零である。
+代入した五式の共通因子 $2\lambda z-1$ を除いた余因子も同様に単位イデアルを生成する。
+従って $z=1/(2\lambda)$ である。このとき頂点 $c,d$ の主行列式はそれぞれ
+\[
+ -\frac{(\lambda+1)\{(2\lambda+1)q+1\}^2}{2048\lambda^2(q-1)},\qquad
+ -\frac{\lambda^2\{(2\lambda+1)q+1\}^2}{2048(\lambda+1)^3(q-1)}.
+\]
+全頂点特異なら $q=-1/(2\lambda+1)$ であり、元の分母非零から
+$2\lambda+1$ と $2\lambda^2+2\lambda+1$ は非零である。
+この値を戻すと $c,d$ の全二次小行列式が零となり、階数二に反する。
+
+次に $g$ が非根とする。三対角式をそれぞれ
+$8g-\lambda$, $8g-\lambda-1$, $g$ で割ると二次式になる。
+これら三式、その $g,z$ 倍、および三つの非対角式の係数行列は $12\times10$ である。
+全最大小行列式の飽和イデアルは
+\begin{align*}
+ H_0={}&\lambda^3p(q-1)^2+\lambda^2(2pq^2-3pq+p-q+1)\\
+ &+\lambda(-2p^2q+3pq+p-q-1)-q(p-1)^2
+\end{align*}
+を含む。$\theta=(p-1)/(q-1)$ と置き、前述の置換で
+$(\lambda-1)(2\lambda+1)\ne0$ としてよい。
+\[
+ A_0=\lambda^2(\lambda+2)-(2\lambda+1)\theta,\qquad
+ L=\lambda^2+2\lambda+(2\lambda+1)\theta
+\]
+とすると $H_0/(q-1)^2=(q-1)\theta A_0+(\lambda-\theta)L$ である。
+$A_0=0$ と定数項零の飽和基底は $[1]$ なので、
+\[
+ p=\frac{\theta\{(2\lambda+1)\theta-\lambda^2-\lambda-1\}}{A_0},\qquad
+ q=\frac{\lambda\{(\lambda^2+\lambda+1)\theta-\lambda(\lambda+2)\}}{\theta A_0}.
+\]
+元の条件から $\theta(\theta-\lambda)A_0L\ne0$ である。
+三つの対角二次式の対ごとの $z$ 終結式は、単元を除き
+$C_1^2G,C_2^2G,(\lambda+\theta)^2G$ となる。ただし
+\begin{align*}
+ C_1&=2\lambda^3+2\lambda^2-2\lambda\theta-\lambda-\theta,\\
+ C_2&=\lambda^3+\lambda^2\theta+2\lambda^2-2\lambda\theta-2\theta,\\
+ c&=\lambda^2+2\lambda\theta+2\lambda+\theta,\\
+ G&=(8g-2\lambda-1)(8g-1)(8g+1)
+       \{8gc-(2\lambda+1)(\lambda+1)\theta\}.
+\end{align*}
+$\theta=-\lambda$ では $C_2=2\lambda(2\lambda+1)\ne0$ だから $G=0$ である。
+四つの $g$ の値を全残余式へ代入する。各々は $z$ 二次式となり、
+その三次係数小行列式の既知単元による飽和基底はいずれも $[1]$ である。
+$g=-1/8$ および最後の線形因子の場合の $\lambda+2\ne0$ は非根条件から従い、
+最後の因子の $c\ne0$ は右辺の非零性から従う。
+これでこの分岐を尽くした。
+
+\paragraph{$F=0$, $4\alpha^2+1\ne0$。}
+同じ $\theta$ を用いると
+\[
+ p=\frac{\theta(2\lambda+1-\theta)}{\lambda^2+\theta},\qquad
+ q=\frac{\lambda\{(\lambda+2)\theta-\lambda\}}{\theta(\lambda^2+\theta)}.
+\]
+ここで $\theta(\theta-\lambda)(\lambda^2+\theta)\ne0$ は元の非零条件と
+$F=0$ から従う。$a=\alpha^2$, $w=\alpha z_2$ と置くと、
+$N=N_T/\alpha$, $L=L_T/\alpha$ を有理式で書ける。
+\[
+ h_T=\alpha h=-\frac{(4a+1)(\lambda^2+\theta)}{8(\lambda+1)(\lambda-\theta)},
+ \qquad \det N_T=\frac{a h_T^2d\lambda(\lambda+1)}8\ne0.
+\]
+交差式から復元した $Q$ と下ブロックの六式は、検証器中で元の全行列式に照合する。
+
+$g=0$ では五式が $(a,w)$ の二次式になる。
+単項式 $(a^2,aw,a,w^2,w,1)$ の係数 $5\times6$ 行列の符号付き五次小行列式を
+$(c_0,\ldots,c_5)$ とすると、必要条件は
+\[
+ c_0c_5-c_2^2=c_3c_5-c_4^2=c_1c_5-c_2c_4=0.
+\]
+これは係数行列の階数が四以下でも、小行列式が全て零なので有効である。
+三式は $R^2=(\theta+2\lambda^2+\lambda)^2$ を因子に持つ。
+$R=0$ を元の五式へ代入し、既知単元および $a(4a+1)$ で飽和すると $[1]$ となる。
+$R\ne0$ の余因子の飽和イデアルは
+\[
+ (\lambda-1)(\lambda+2)(500\lambda^2+500\lambda-91)^2
+\]
+を含む。$\lambda=1,-2$ はそれぞれ元の五式で飽和基底 $[1]$ となる。
+$500\lambda^2+500\lambda-91=0$ の場合、さらに
+\[
+ \theta^2-\frac{388}{285}\lambda\theta-\frac{24832}{45125}\lambda
+       +\frac{182}{1425}\theta+\frac{99736}{1128125}=0
+\]
+を得る。この二つの二次式で元の五式の係数を剰余化し、
+$a(4a+1)$ で飽和すると再び $[1]$ となる。
+
+\paragraph{$F=0$ の非根 $g$。}
+この場合は $N,T$ とも可逆である。
+$Z=N^{-1}Q$, $S=MX=h[k]_\times$, $B_0=T-X^tL$ とすると、
+交差式と下ブロック式は
+\[
+ SZ=B_0,\qquad T^tZ+Z^tT=0.
+\]
+後式から $Z=T^{-t}[s]_\times$ と書ける。
+$[k]_\times[Ts]_\times=(Ts)k^t-(k^tTs)I$ を用いると
+\[
+ V=B_0T^{-1}-\tfrac12\operatorname{tr}(B_0T^{-1})I,
+ \qquad V_{ij}d-V_{i2}k_j=0\quad(i=0,1,2;\ j=0,1)
+\]
+を得る。独立な五式は $(a,w)$ に線形であり、係数行列の非零三次小行列式は全て
+$G_1G_3$ の単元倍となる。ただし
+\begin{align*}
+ G_1={}&8g(\lambda-\theta)+(\lambda+1)\theta,\\
+ G_3={}&2560g^3(\lambda-\theta)-384g^2\lambda^2+768g^2\lambda\theta
+          -192g^2\lambda+576g^2\theta\\
+       &-64g\lambda^2\theta-96g\lambda\theta-8g\lambda-24g\theta
+          -2\lambda^2-\lambda-\theta.
+\end{align*}
+
+$G_1=0$ では $g=-(\lambda+1)\theta/(8(\lambda-\theta))$ とする。
+$A_1=2\lambda+1-\theta$, $B_1=(\lambda+2)\theta-\lambda$ の積が非零なら、
+二線形式の $w$ 終結式から $a=-1/12$、次いで
+$w=(\lambda+1)B_1/(12(\lambda-\theta)^2)$ を得る。
+これを元の六式へ戻すと、既知単元による飽和基底は $[1]$ となる。
+$A_1=0$ と $B_1=0$ も各々元の六式で $[1]$ となる。
+後者では $\theta=\lambda/(\lambda+2)$ なので $\lambda+2$ も必ず単元に含める。
+
+残る $G_3=0$ では、$\theta$ の係数と定数項の同時零を
+$\lambda(\lambda+1)g(8g-\lambda)(8g-\lambda-1)$ で飽和すると $[1]$ となる。
+従って $\theta$ が一意に解ける。次の記号を用いる。
+\begin{align*}
+ E&=2560g^3-768g^2\lambda-576g^2+64g\lambda^2+96g\lambda+24g+1,\\
+ J_2&=192g^2-32g\lambda-16g-1,\\
+ P_3&=2560g^3-768g^2\lambda-192g^2+64g\lambda^2+32g\lambda-8g-1,\\
+ D_3&=12800g^3-3200g^2\lambda-1600g^2+192g\lambda^2+192g\lambda-8g+2\lambda+1.
+\end{align*}
+すると
+\[
+ \theta=\frac{\lambda(2560g^3-384g^2\lambda-192g^2-8g-2\lambda-1)}{E}.
+\]
+$E$ は上の係数、$J_2,P_3$ はそれぞれ $\theta-\lambda,\lambda^2+\theta$ の像により非零である。
+前述の置換で $(8g+1)(8g-2\lambda-1)\ne0$ としてよい。
+変換後に $G_1=0$ となれば既に排除した場合であり、それ以外は再び $G_3=0$ である。
+五線形式のうち二つをこの二因子の平方で割ると、$w$ 終結式は
+\[
+ 4D_3a+(24g-2\lambda-1)J_2
+\]
+の単元倍、$(a,w)$ 係数行列式は $D_3$ の単元倍となる。
+$D_3=24g-2\lambda-1=0$ は非根条件で飽和して $[1]$ なので、$D_3\ne0$ である。
+従って
+\begin{align*}
+ a&=-\frac{(24g-2\lambda-1)J_2}{4D_3},\\
+ w&=\frac{2g(8g+1)(8g-\lambda)E}{\lambda J_2P_3D_3}
+       (320g^2-48g\lambda-16g-2\lambda-3)\\
+   &\hspace{35mm}\cdot(320g^2-80g\lambda-48g+4\lambda^2+6\lambda+1).
+\end{align*}
+この解は全五線形式を満たす。
+
+最後に $V$ から要求される $Q$ を一意に復元する。
+\[
+ b=T^{-1}V_{*,2}/d,\qquad
+ Q_{\rm req}=\frac{\det T}{h_T}N_TT^{-t}[b]_\times,
+ \qquad \det T=\frac{g(8g-\lambda)(8g-\lambda-1)}{64}.
+\]
+この式は元の交差全九式と下ブロック全六式を満たす。
+従って候補に必要なのはさらに
+$(Q_{\rm req})_{01}=(Q_{\rm req})_{10}$、
+$(Q_{\rm req})_{02}=-(Q_{\rm req})_{20}$、
+$(Q_{\rm req})_{12}=(Q_{\rm req})_{21}$ である。
+これら三差から、既に非零の分母と共有成分の分子に含まれる因子だけを除く。
+得られた三多項式の厳密基底を辞書式に変換すると
+\[
+ \lambda^{12}(\lambda-1)^5(\lambda+1)^{12}(\lambda+2)^5(2\lambda+1)^5
+\]
+がイデアルに属する。$\lambda=0,-1$ は禁止されている。
+残る $\lambda=1,-2,-1/2$ で三多項式の $g$ 最大公約因子は、
+非零定数倍を除いてそれぞれ $8g-1,8g+1,g$ である。
+いずれもそのパラメータで非根条件に反する。
+
+この最後の消去は三差の係数だけから短く再検算できる。上の順序で単元を除いた
+原始多項式を $p_1,p_2,p_3\in\mathbb Z[g,\lambda]$ とする。
+$p_1,p_2$ の $g$ に関する終結式は、非零定数倍を除いて
+\[
+ \lambda^{45}(\lambda+1)^{59}(\lambda-1)^{10}
+ (\lambda+2)^5(2\lambda+1)^5
+\]
+である。従って共通零点の $\lambda$ は上と同じ五点に限られる。
+許容される三点では $p_3$ も戻して上記の最大公約因子を取る。
+この計算は途中の有理式を特殊化せず、固定証明書の三多項式から
+\path{code/verify_cy_rank_two_terminal_resultant.py} で再現できる。全分岐が排除された。
+\end{proof}
+
+\begin{remark}
+検証器は探索時の保存データを入力に用いず、元の $A,B,C,J$ と
+上記有理行列から全分岐を再生成する。
+最大小行列式を核の Pl\"ucker 座標で計算する際にも、
+除く因子は各段階で既知の単元に限定する。
+この排除と 定理\ref{thm:cy-zero-commutators-four-simple-full-shared-all-regular} を組み合わせると、十二辺支持は $P$ 族の許容域で尽くされる。
+\end{remark}

@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "scope": "Complete regularity, isomorphism and graded automorphism classification for column rank at most two inside the rank-three mixed CY locus.",
+  "common_column_root": "Free quotient k<a,c>; exponential growth. All column-rank-one candidates excluded.",
+  "normal_form": "Phi=f(s,t)*xi²+g(s,t)*eta², independent quartics, divided-power coefficients f_i,g_i.",
+  "regularity": "det(T)!=0; T rows f0..f3, f1..f4, g0..g3, g1..g4.",
+  "determinant": "f0*f2*g2*g4 - f0*f2*g3**2 - f0*f3*g1*g4 + f0*f3*g2*g3 + f0*f4*g1*g3 - f0*f4*g2**2 - f1**2*g2*g4 + f1**2*g3**2 + f1*f2*g1*g4 - f1*f2*g2*g3 + f1*f3*g0*g4 - 2*f1*f3*g1*g3 + f1*f3*g2**2 - f1*f4*g0*g3 + f1*f4*g1*g2 - f2**2*g0*g4 + f2**2*g1*g3 + f2*f3*g0*g3 - f2*f3*g1*g2 + f2*f4*g0*g2 - f2*f4*g1**2 - f3**2*g0*g2 + f3**2*g1**2",
+  "twist": "sigma=diag(1,-1,1,-1); all twisted relations symmetric. No identification of homological and ordinary determinants is used.",
+  "universal_identity": "T*((-v+u*z)*(r0+r1*z+r2*z²)) = (D*Hf*r,D*Hg*r), D=[[-v,u,0],[0,-v,u]].",
+  "isomorphisms": "Unordered pairs of distinct degree-four effective divisors on P1, with det(T)!=0, modulo simultaneous PGL2.",
+  "finite_comparison_bound": 672,
+  "two_root_cases": [
+    {
+      "exponents": [
+        0,
+        1
+      ],
+      "relation_rank": 5,
+      "determinant": "0"
+    },
+    {
+      "exponents": [
+        0,
+        2
+      ],
+      "relation_rank": 6,
+      "determinant": "0",
+      "web": [
+        "a*c",
+        "-a*d + b*c",
+        "c**2",
+        "a**2/6 + d**2"
+      ],
+      "degree5_rank": 50
+    },
+    {
+      "exponents": [
+        0,
+        3
+      ],
+      "relation_rank": 6,
+      "determinant": "0",
+      "web": [
+        "a*c",
+        "b**2",
+        "-a*d + b*c",
+        "c**2"
+      ],
+      "degree5_rank": 50
+    },
+    {
+      "exponents": [
+        0,
+        4
+      ],
+      "relation_rank": 5,
+      "determinant": "0"
+    },
+    {
+      "exponents": [
+        1,
+        2
+      ],
+      "relation_rank": 6,
+      "determinant": "0",
+      "web": [
+        "-a*d + b*c",
+        "2*a**2/3 + b*d",
+        "c**2",
+        "2*a*c/3 + d**2"
+      ],
+      "degree5_rank": 50
+    },
+    {
+      "exponents": [
+        1,
+        3
+      ],
+      "relation_rank": 6,
+      "determinant": "1/256",
+      "web": [
+        "b**2",
+        "-a*d + b*c",
+        "c**2",
+        "a**2 + d**2"
+      ],
+      "degree5_rank": 56
+    }
+  ],
+  "two_root_automorphisms": "diag(t,z,eps*t²/z,eps*t)*S^j; eps=+/-1, t*z!=0, S(a,b,c,d)=(d,c,b,a).",
+  "generic_aut_witness": {
+    "root_divisors": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        8
+      ]
+    ],
+    "determinant": "42605/576",
+    "row_symmetries": [
+      {
+        "swap": false,
+        "matrix": [
+          "1",
+          "0",
+          "0",
+          "1"
+        ]
+      }
+    ],
+    "graded_aut": "Gm x C2"
+  },
+  "limitations": [
+    "Column rank three remains unresolved.",
+    "Independent mathematical audit and novelty search pending."
+  ]
+}

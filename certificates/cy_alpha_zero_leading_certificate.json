@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "scope": "Every zero-leading alpha Hamiltonian; exactly two algebras; independent audit pending.",
+  "gamma0_contraction_rank": 0,
+  "gamma1_degree4_rank": 66,
+  "universal_gradient_matrix": "[2S | R]",
+  "only_admissible_ranks": "rankQ3; or rankQ2 and R nonzero on the radical",
+  "canonical_algebras": [
+    {
+      "name": "rank3",
+      "Q": "x**2 + y**2 + z**2",
+      "R": "0",
+      "fixed_gradient_minor": 8
+    },
+    {
+      "name": "rank2",
+      "Q": "x*y",
+      "R": "z",
+      "fixed_gradient_minor": -1
+    }
+  ],
+  "universal_Taylor_identity": true,
+  "rank3_full_aut": "Gm x SO3; M=tN, N^T N=I,detN=1, w=0",
+  "rank2_full_aut": "Gm x (Ga^3 semidirect N_SL2(T))",
+  "rank2_actual_full_matrices": [
+    {
+      "C": [
+        [
+          "rr",
+          "0"
+        ],
+        [
+          "0",
+          "1/rr"
+        ]
+      ],
+      "epsilon": 1,
+      "full_actual_matrix": [
+        [
+          "1",
+          "-rr*vy",
+          "-vx/rr",
+          "h"
+        ],
+        [
+          "0",
+          "rr",
+          "0",
+          "vx"
+        ],
+        [
+          "0",
+          "0",
+          "1/rr",
+          "vy"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    {
+      "C": [
+        [
+          "0",
+          "rr"
+        ],
+        [
+          "-1/rr",
+          "0"
+        ]
+      ],
+      "epsilon": -1,
+      "full_actual_matrix": [
+        [
+          "1",
+          "-vx/rr",
+          "rr*vy",
+          "h"
+        ],
+        [
+          "0",
+          "0",
+          "rr",
+          "vx"
+        ],
+        [
+          "0",
+          "-1/rr",
+          "0",
+          "vy"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1"
+        ]
+      ]
+    }
+  ],
+  "Ga3_additive_coordinates": "vx,vy,u=h+vx*vy",
+  "normalizer_action": "(v,u) -> (epsilon*C*v,epsilon*u)",
+  "all_group_laws_and_both_normalizer_components_checked": true
+}

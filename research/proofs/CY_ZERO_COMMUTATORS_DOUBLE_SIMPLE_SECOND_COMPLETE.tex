@@ -1,0 +1,199 @@
+\clearpage
+\section{長さ2・1・1基点型の第二の不変層の完全分類}
+\label{sec:cy-zero-commutators-double-simple-second-complete}
+前節の全係数表示(DS1)--(DS2)を引き続き用いる。
+本節の範囲は$x_0=0,\ x_{15}\ne0$であり、全印付き安定化群の作用で不変である。
+$x_0=x_{15}=0$の層は本節の結論に含めない。
+
+\begin{theorem}\label{thm:cy-zero-commutators-double-simple-second-complete}
+$x_0=0,\ x_{15}\ne0$を満たす零交換子CY型のAS正則対象は、
+次の二パラメータ族$\mathcal A_{l,r}$と一パラメータ族$\mathcal B_r$で尽くされる。
+まず$\mathcal A_{l,r}$は
+\[
+ \begin{gathered}
+ l\ne0,\ \pm1/4,\qquad r\in k,\qquad
+ \delta(l)=l+\frac1{16l},\\
+ x_{15}=-2l,\quad x_{11}=-l,\quad x_9=r,\quad
+ x_{13}=r+\delta(l),\quad g=-2l^2-\frac18
+ \end{gathered}
+ \tag{DT1}
+\]
+で、他の$x_j$は零である。$\mathcal B_r$は(DT1)で$l=i/4$とし、
+$x_{20}=1$へ変更したものである。
+いずれも全許容値で四次元CY型AS正則、Hilbert級数$(1-t)^{-4}$である。
+同型の必要十分条件は
+\[
+ \mathcal A_{l,r}\simeq\mathcal A_{l',r'}
+ \iff (l',r')=(l,r)\ \text{または}\
+ (l',r')=(-l,r+\delta(l)),\qquad
+ \mathcal B_r\simeq\mathcal B_{r'}\iff r=r'.
+ \tag{DT2}
+\]
+二つの族の間に同型はない。全次数付き自己同型群は
+\[
+ \operatorname{Aut}_{\mathrm{gr}}(\mathcal A_{l,r})
+   =\{\lambda N(p)T(u,v)\}\simeq\mathbb G_m^3\times\mathbb G_a,
+ \qquad
+ \operatorname{Aut}_{\mathrm{gr}}(\mathcal B_r)
+   =\{\lambda N(p)T(u,u^{-1})\}\simeq\mathbb G_m^2\times\mathbb G_a.
+ \tag{DT3}
+\]
+ここで$N,T$は(DS6)、$\lambda,u,v\ne0$、$p\in k$である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{最初の係数の消去}
+$t=x_{15}\ne0$と置く。前節の全群作用で$x_0$は非零スカラー倍、
+$t$は恒等または符号反転となるので、指定した層は不変である。
+もし$x_6,x_{10}$の一方が非零なら、$W,T,N$によって$x_6=1,x_1=0$とできる。
+残る対角作用により
+\[
+ (x_{10},x_3)=(0,0),\quad(0,1),\quad
+ x_{10}=1
+ \tag{DT4}
+\]
+の三場合で尽くされる。いずれも$D=C+gJ-B^{\mathsf T}A^{-1}B=0$を
+$k[t,t^{-1},\ldots]$上で消去すると単位イデアルになる。
+この消去では逆元変数$s$と$st-1$を加え、有理数体上の
+次数逆辞書式順序で計算する。全消去式とGr\"obner基底を証明書に記録した。
+従って$x_6=x_{10}=0$である。
+
+この条件の下で$D_{11},D_{12},D_{22}$から
+\[
+ x_4(x_4^2-x_3x_5)=0
+ \tag{DT5}
+\]
+が従う。$x_4\ne0$なら$x_3,x_5\ne0$なので、
+$x_3=1,x_7=0,x_5=x_4^2$へ規格化できる。
+同じ$t$の局所化消去は$x_4^2=0$を与え、矛盾する。
+
+$x_4=0$で$x_3,x_5$の一方が非零なら、$W,T,N$で$x_3=1,x_7=0$とする。
+全残余解は$t=\varepsilon/4,\ \varepsilon=\pm1$について
+\[
+ \begin{gathered}
+ x_3=1,\quad x_{15}=t,\quad x_{13}=-t,\quad x_9=t,\quad
+ g=-1/8,\\
+ x_{16}=p,\quad x_{18}=u,\quad x_{19}=-tp,\quad x_{20}=-p^2,
+ \end{gathered}
+ \tag{DT6}
+\]
+他の係数零となる。各符号の有理関数体$k(p,u)$で$\dim A_3=21$である。
+元の全語関係行列は$p,u$の多項式行列なので、特殊化によって階数は増加せず、
+全特殊値でも$\dim A_3\ge21$となる。従ってこの二族に対象はない。
+
+\paragraph{零上部ブロックの全分岐}
+以後$x_3=x_4=x_5=0$である。$t$を可逆にした全残余式は
+$x_1=x_2=x_7=x_{12}=x_8=x_{14}=0$を強制する。
+\[
+ l=x_{11}-t,\quad r=x_9,\quad d=x_{13}-x_9,\quad
+ (p,q,u,v,z)=(x_{16},x_{17},x_{18},x_{19},x_{20})
+\]
+と書くと、$g=td$であり
+\[
+ ld-l^2=\frac1{16},\qquad (16l^2-1)(2l+t)=0.
+ \tag{DT7}
+\]
+第一式から$l\ne0$であり、$d=\delta(l)$である。
+さらに$D_{15},D_{25},D_{35},D_{45},D_{55}$はそれぞれ
+\[
+ \begin{gathered}
+ (-2l-2t-d)p=0,\qquad(-2l-2t-d)q=0,\\
+ 2(l-r-d)p+(2l-d)u=0,\qquad
+ -2(l+r)q+(2l-d)v=0,\\
+ -dz+2pq-2pv+2qu=0.
+ \end{gathered}
+ \tag{DT8}
+\]
+これらは全残余行列への代入によっても検査した。
+
+$l^2=1/16$の枝では$W$を用い$l=1/4$とでき、$d=1/2$である。
+$t\ne-1/2$なら(DT8)から$p=q=z=0$であり、$N$の作用
+$r\mapsto r+p_0(2l+t)$で$r=0$とできる。
+残る全族は
+\[
+ x_{15}=t,\quad x_{11}=t+1/4,\quad x_{13}=1/2,\quad
+ g=t/2,\quad x_{18}=u,\quad x_{19}=v
+ \tag{DT9}
+\]
+である。ここでは$t\ne0,-1/2$である。
+$t=-1/2$なら
+\[
+ (r+1/4)p=(r+1/4)q=0,\qquad
+ z=4pq-4pv+4qu.
+ \tag{DT10}
+\]
+従って$p=q=0$の族と$r=-1/4$の族の和で全てを覆う。
+(DT9)および(DT10)の二族では、それぞれ一般点で$\dim A_3=22$である。
+全語関係行列の多項式性により、全特殊値も目標の次数3次元20を超える。
+以上で$l=\pm1/4$の枝は全て除外された。
+
+残る場合は$t=-2l,\ l\ne0,\pm1/4$である。(DT8)の係数
+\[
+ 2l-d=\frac{16l^2-1}{16l}
+\]
+が非零なので、順に$p=q=u=v=0$となる。最後の式は
+\[
+ z(16l^2+1)=0
+ \tag{DT11}
+\]
+である。$z=0$が(DT1)の全二パラメータ族である。
+$z\ne0$なら$l=\pm i/4$で、$W$によって$l=i/4$、
+$T$によって$z=1$とできる。これが$\mathcal B_r$である。
+この議論は全21混合係数の残余式を分岐し尽くしている。
+
+\paragraph{全特殊値の正則性}
+両族の双対代数$E=A^!$は、許容値の全域で
+\[
+ \dim E=(1,4,6,4,1,0)
+\]
+である。次の右イデアルの鎖がKoszul filtrationを与える。
+\[
+ 0,\quad (a),\quad(a,c),\quad(a,b,c),\quad E_+.
+ \tag{DT12}
+\]
+順に$a,c,b,d$を加えた各段階で、colonイデアルは加えた後のイデアル自身に等しい。
+$\mathcal A$では$k[l,r,l^{-1},(4l-1)^{-1},(4l+1)^{-1}]$、
+$\mathcal B$では$k[r]$上で、商の基底、イデアルの次数別次元、
+colon包含と次元一致を厳密に確認する。
+この環以外のパラメータを可逆にしていない。
+特に$r$の追加除外値はない。
+
+次数$(1,3),(2,2),(3,1)$のFrobenius積の行列式は、証明書の基底で
+\[
+ \begin{array}{c|ccc}
+ & (1,3)&(2,2)&(3,1)\\ \hline
+ \mathcal A_{l,r}&
+ \displaystyle\frac{16l^2(4l-1)^2}{(4l+1)^2}&
+ \displaystyle-\frac{256l^4(4l-1)^4}{(4l+1)^4}&
+ \displaystyle\frac{16l^2(4l-1)^2}{(4l+1)^2}\\
+ \mathcal B_r&-1/16&-1/256&-1/16
+ \end{array}
+ \tag{DT13}
+\]
+であり、全許容値で非零である。
+従って補題\ref{lem:finite-right-koszul-filtration}とKoszul双対性から
+四次元AS正則性およびHilbert級数$(1-t)^{-4}$が従う。
+全テンソルは元のCY巡回条件を満たしているので、CY性も従う。
+
+\paragraph{全同型と自己同型}
+前節で求めた全印付き安定化群を用いる。
+(DT1)に$x_{20}=z$を加えた表示に対し、
+\[
+ \begin{array}{c|ccc}
+ &l&r&z\\ \hline
+ N(p_0)&l&r&z\\
+ T(u_0,v_0)&l&r&u_0v_0z\\
+ W&-l&r+\delta(l)&-z
+ \end{array}
+ \tag{DT14}
+\]
+であり、関係空間の一致は直接検算できる。
+これが全群なので、$z$の零・非零は族を分離し、
+$\mathcal A$内の同型条件は(DT2)に尽きる。
+$\mathcal B$では$l=i/4$を固定したため$W$を含む成分は同じ表示へ戻らず、
+$r$の一致だけが同型条件となる。
+同様に自己同型は(DT3)に尽きる。
+$N$と$T$は可換で、共通スカラーとの積表示も一意なので、記載した直積型を得る。
+\end{proof}
+
+残る $x_0=x_{15}=0$ の境界は定理\ref{thm:cy-zero-commutators-double-simple-final-exclusion}で排除する。

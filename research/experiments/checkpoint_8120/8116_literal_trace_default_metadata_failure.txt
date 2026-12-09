@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8116_sparse_pool_full_R_circuit_independent_controls.py", line 18, in <module>
+    report=compiler.compile_sparse_pool(base+'_full_ledger.json',base+'_pool_ledger.json',base+'_full_circuit.gz');assert len(report['pool_retired_pivots_retained_as_global_sources'])==2 and report['pooled_multi_pivot_source_flushes']>=1
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8115_sparse_pool_R_circuit_compiler.py", line 64, in compile_sparse_pool
+    full=read_chain(full_ledger);pool=read_chain(pool_ledger)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8115_sparse_pool_R_circuit_compiler.py", line 9, in read_chain
+    path=cycle.get('literal_trace_file',cycle['output_prefix']+'_trace.bin.gz');raw=gzip.open(path,'rb').read()
+                                        ~~~~~^^^^^^^^^^^^^^^^^
+KeyError: 'output_prefix'

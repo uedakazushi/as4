@@ -1,0 +1,89 @@
+\subsection{原始四乗根の非共鳴通常射影を全分類する}
+\label{subsec:minus-zero-rank-five-four-both-balanced-primitive}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-both-balanced-primitive}
+命題\ref{prop:minus-zero-rank-five-four-both-balanced-torus}で $R^2=-1$, $k\ne1$ とする。
+列交換で $R=I$ に固定する。$k=v^2$, $K=v^2+1$, $h=v^2-1$ とし、
+\[
+ \alpha=(v+1)H-v+1,\qquad \beta_0=(v-1)H+v+1 .
+\]
+入力は $vH(v^4-1)(H^4-1)\alpha\beta_0\ne0$, $U\in k_0^\times$ で、
+\begin{align*}
+ q&=\frac{2+h(H-H^{-1})/(2v)}{K},
+ &t&=\frac{2(I-1)K}{h(H+H^{-1})}, &\eta&=v^2q,\\
+ L&=\frac{I-1}{2t},&
+ d&=\frac12+\frac{L}{2}(U-U^{-1}),&
+ i&=\frac{v^2q}{2}+\frac{IvL}{2}(U+U^{-1}).
+\end{align*}
+全ての正則点は次の四因子の積が非零となる点である。
+\begin{align*}
+ F_x&=(H-I)U+H+I,&
+ F_y&=(H+I)U+H-I,\\
+ F_b&=\{(v-1)(H^2-1)+2(v+1)H\}U+(v-1)(H^2+1),\\
+ F_{b'}&=(v+1)(H^2+1)U+(v+1)(H^2-1)-2(v-1)H .
+\end{align*}
+各許容基底に正則点が存在する。正則点の次数付き同型は
+$(v,H,U)\mapsto(-v,H^{-1},-U^{-1})$ と
+$(v,H,U)\mapsto(v^{-1},H^{-1},-U)$ が生成する軌道の一致で判定できる。
+各点の自己同型群は次数倍率 $k_0^\times$、単冪元は恒等元のみで中央化群は全群である。
+\end{theorem}
+\begin{proof}
+$B=Kq-2$ とすると、前命題の $W^2=-k$, $e=0$ であり、
+二つの射影分母は $J=-2kB$, $J'=-2B$。従って非共鳴点は全て通常射影にある。
+$y=(I-1)/t$ と置くと基底の平方条件は
+$K^2y^2=v^2B^2+h^2$ である。$H=(Ky+vB)/h$ とすれば
+$H^{-1}=(Ky-vB)/h$。和と差から定理の式と
+$q=\alpha\beta_0/(2vHK)$ を得る。$H^2=1$ なら $B=0$、
+$H^2=-1$ なら $y=0$ であり、これらがちょうど除くべき値である。
+$W=Iv$ と選ぶ。前命題の積 $P=W^2 L^2$ に対し $Z=WLU$ と置けば
+$d,i$ の式が出る。七つのグラフ式は
+\[
+ p=\tfrac12+I(d-\tfrac12),\quad g=kp,\quad a=1-p,\quad l=a/k,
+ \quad c=q-i/k,\quad m=(1+I)q/2-Ii/k,\quad b=km
+\]
+となる。これらは $t$ で割った係数である。
+平方根 $v$ の変更で $H$ と $W$ は $H^{-1}$ と $-W$ になり、元の $d,i$ を保つ。
+行交換では $q,t,i$ が $kq,-t,i/k$ に移り、$v$ として $1/v$ を選ぶと
+定理の第二の変換となる。$R=I$ を固定した後に列交換は残らない。
+従って前命題の同型と群の完全性が適用できる。
+
+\paragraph{乗法の階数}
+次数一の基底を $x,y_1,P_1,Q_1$ とし $b_1=vP_1+Q_1$, $b'_1=-vP_1+Q_1$ と置く。
+二つの補助ベクトルは
+\begin{align*}
+ w_1&=\left(\frac{2H(1-I)\alpha}{(H+1)(H^2+1)h},0,
+                    \frac{v(H-1)}{H+1},1\right),\\
+ w_2&=\left(\frac{(1-I)\beta_0}{v(H^2+1)h},
+                    \frac{H(1-I)\alpha}{(H^2+1)h},1,0\right).
+\end{align*}
+$E=\langle x,y_1\rangle$, $F=\langle P_1,Q_1\rangle$, $E'=\langle y_1,w_1\rangle$,
+$F'=\langle b_1,w_2\rangle$ は全入力で二次元。
+$ED_1,FD_1$ を消す純混合テンソルはそれぞれ
+\[
+ \begin{pmatrix}U+I&(U-I)/v\\Iv(U-I)&I(U+I)\end{pmatrix},\qquad
+ \begin{pmatrix}U-I&Iv(U+I)\\(U+I)/v&I(U-I)\end{pmatrix}.
+\]
+行列式は $-4U,4U$ で、$U=\pm I$ でも有効である。
+両ブロックの所属を元の六列と関数体 $\mathbb Q(I)(v,H,U)$ で照合し、
+列の一定階数六によって全点に移す。
+$x^2=y_1^2=b_1b'_1=b'_1b_1=0$、四つの包含
+$y_1E'\subset xD_1$, $w_1F\subset y_1D_1$, $P_1F'\subset b_1D_1$,
+$w_2E\subset b_1D_1$ に必要な階数上界を同じ列で確認する。
+四点の左右積の階数三、四平面の右積の階数五の下界は、仮定した基底単元と四因子で
+十二組の指定小行列式イデアルを飽和した結果が単位イデアルとなることによる。
+よって四因子が非零なら定理\ref{thm:minus-zero-rank-five-complement-three-koszul}の
+Koszul filtration が成立する。
+
+\paragraph{各除外グラフ}
+各因子は $U$ について一次以下である。$F_x,F_y$ の先頭係数、
+$F_b$ の定数項、$F_{b'}$ の先頭係数が各々単元であり、
+零集合は各基底上高々一点、全体としては有理関数 $U$ のグラフである。
+$F_x,F_y$ のグラフの一般点ではそれぞれ $a_1=x,y_1$ について
+左右の零積相手 $O_{a_1},I_{a_1}$ が二次元ずつで、交わり
+$(O_{a_1}\otimes I_{a_1})\cap\mathcal R^\perp$ は二次元である。
+二つの独立な連結から $\dim A_{3n}\ge2^n$ となる。
+$F_b,F_{b'}$ ではそれぞれ $a_1=b_1,b'_1$ に対し左右の二空間が二次元で、
+同じ交わりは階数二テンソルが張る直線。両向きの零積より長さ六の連結が使え、
+$\dim A_{6n}\ge2^n$ となる。
+これらを各グラフの関数体 $\mathbb Q(I)(v,H)$ 上で確認し、各次数の
+関係行列の特殊化で全閉点に移す。グラフの交点を含めて全て排除される。
+\end{proof}

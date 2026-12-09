@@ -1,0 +1,68 @@
+\section{元Pfaffianイデアルの二回目の飽和で現れる三次必要式}
+\label{sec:quarter-balanced-form-II-strict-second-saturation}
+\begin{theorem}
+前節の環 $R=\mathbf Q[\xi^{\pm1},\eta^{\pm1}]$ と
+$\sigma=Z_{11}$ を用い、元の全八行Pfaffianが生成する斉次イデアルを
+$I\subset R[\mathbf Z]$ とする。従って $I_4=M$ である。
+付属入力に明示した三次式 $B_{17}$ が存在して
+\[
+ \sigma B_{17}\in M+R[\mathbf Z]_1U,
+ \qquad \sigma^2B_{17}\in I_5,
+ \qquad \sigma B_{17}\notin I_4
+ \tag{QBGd129}
+\]
+を満たす。特に
+\[
+ (I:\sigma)_3\ \varsubsetneqq\ (I:\sigma^2)_3
+ \tag{QBGd130}
+\]
+であり、この真の包含は任意の標数零の閉値 $\xi\eta\ne0$ でも成り立つ。
+前節の十六本と $B_{17}$ は全域で階数十七の自由部分加群を張る。
+従って元のPfaffianが消える $\sigma\ne0$ の候補には、さらに
+$B_{17}=0$ が必要である。ここで $P$ は反転しない。
+\end{theorem}
+
+\begin{proof}
+前節の元の核・全Pfaffian・四次加群基底・三次基底を新たに再構成する。
+四次式の加群
+\[
+ W=M+\sum_{j=1}^{16}\sum_{a=0}^{11}R Z_aB_j
+ \tag{QBGd131}
+\]
+を考える。付属する有限の行操作の履歴は、$W$ 内の三百三十二本の必要な四次行と、
+その $\sigma=0$ 制限の二十二本の必要な行を再生する。
+元のPfaffianの持上げ行は前節の $\widetilde F_i$、追加の始点は $Z_aB_j$ だけであり、
+新しい四次式や標本から得た式を始点には使わない。
+全ての係数は $R$ に属し、正規化で除くのは $R$ の単元だけである。
+最後の四次行 $H$ の零制限は厳密に零となり、
+\[
+ H=\sigma C,\qquad
+ [Z_0Z_1Z_3]C=-\frac{13}{59\xi},\qquad
+ B_{17}=-\frac{59\xi}{13}C
+ \tag{QBGd132}
+\]
+を全係数で検証する。従って $\sigma B_{17}\in W$ である。
+$\sigma M\subset I_5$ と $\sigma Z_aB_j=Z_a(\sigma B_j)\in I_5$ より、
+$\sigma^2B_{17}\in I_5$ が従う。
+
+前節の十六個の係数汎関数を $\ell_1,\ldots,\ell_{16}$ とすると、さらに
+\[
+ \ell_j(B_{17})=0\quad(1\le j\le16),\qquad
+ [Z_0Z_1Z_3]B_{17}=1
+ \tag{QBGd133}
+\]
+を厳密に検証する。前節の十六行の単位上三角ブロックに、この最後の係数列と行を追加すれば、
+十七行の単位上三角ブロックとなる。従って $B_{17}$ は $U$ に属さず、
+$\sigma B_{17}\notin M=I_4$ である。
+このブロックと全所属恒等式は任意の標数零の閉値に保たれるので、
+真の包含と十七本の独立性は全域で成り立つ。
+\end{proof}
+
+永久検証器は \texttt{code/} の次のファイルである。
+\begin{quote}\small\ttfamily
+verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_\par
+form\_II\_strict\_second\_saturation.py
+\end{quote}
+元の核から前節の証明書を再生し、必要な行操作・全係数の割切れ・単位係数ブロックを
+有理数上で検証する。十七は確認した独立部分加群の階数であり、二回目のコロンの全階数や
+飽和の完了を表すものではない。元の非零chartの全候補被覆、全体分類、独立監査は引き続き未完了である。

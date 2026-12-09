@@ -1,0 +1,32 @@
+{
+  "status": "PASS_ORIGINAL_TZERO_SZERO_ALL_GEOMETRIC_CANDIDATES_EXPLICIT_NORMAL_FORM_OFF_XY1_AND_DIAGONALS",
+  "Czero_normalized_original_QQ_unit_sources": 28,
+  "Czero_unit_nonzero_coefficients": 15,
+  "Czero_unit_coefficient_monomials": 245,
+  "fresh_Cunit_jzero_original_Q12_nonzero_constant": -2,
+  "marked_root_cubic_from_exact_linear_resultant": true,
+  "E_two_geometric_branches_and_wrong_branch_excluded": true,
+  "normal_form_parameters": "h!=0, r^2=2, u=h^3; u!=+-1 and u^2-52u+1!=0",
+  "x": "(u+4)/(3*h)",
+  "y": "(4*u+1)/(3*h^2)",
+  "f": "3*r*u/(u+1)",
+  "normalized_coordinates": "S=H=0,C=-1,A=2h,D=h,j=f/h^2,p=2f/h,w=2h(h+y)",
+  "P": "-96*u*(u-1)/(u+1)",
+  "necessary_coefficient_curve": "16(x^3+y^3)-3x^2*y^2-90xy+125=0",
+  "both_r_signs_and_all30_original_Q_Phi_verified_after_only_h_uplus1_denominators": true,
+  "all_geometric_candidates_exhausted_on_stated_coefficient_open": true,
+  "AS_sufficiency_full_isomorphism_moduli_scheme_or_global_AS4_complete": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 0.06822980500146514,
+  "input_sha256": "fece12e67aa2f62655c2d96a7e13de6a88998c53f8983c2c67d3dcf29e3d4a97",
+  "scope": "All original geometric first-I t=0 Punit rank6 v4zero candidates on xy!=1 and x^3!=y^3: complete explicit h,r normal form with necessary coefficient curve K. Both necessity and original candidate sufficiency, but no AS sufficiency or full isomorphism/global AS4 theorem.",
+  "limitations": [
+    "Open coefficients xy!=1 and x^3!=y^3 only; both exceptional coefficient sets have separate prior classifications.",
+    "Geometric rank-six candidates, not the full candidate scheme or AS sufficient locus.",
+    "No full isomorphism or all closed AS classification of the new rational family.",
+    "Independent audit pending, novelty unsearched, global AS4 incomplete."
+  ],
+  "pinned_files": 174
+}

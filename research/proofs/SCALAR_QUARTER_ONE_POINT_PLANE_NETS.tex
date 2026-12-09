@@ -1,0 +1,87 @@
+\clearpage
+\section{有限一点支持を持つ平面二次式ネットの六軌道}
+\begin{theorem}\label{thm:scalar-quarter-one-point-plane-nets}
+三変数の二次式の三次元部分空間 $P\subset k[b,c,d]_2$ の基点スキームが有限で、
+その被約支持が一点であるとする。射影線形変換による同値類は正確に次の六つである。
+\[
+\begin{array}{c|l|c}
+ &P&\text{局所長}\\\hline
+ F&\langle c^2,cd,d^2\rangle&3\\
+ C&\langle c^2,cd,bc+d^2\rangle&3\\
+ D_0&\langle c^2,d^2,bc\rangle&2\\
+ D_1&\langle c^2,d^2,b(c+d)\rangle&2\\
+ R_0&\langle c^2,bd,bc+d^2\rangle&1\\
+ R_1&\langle cd,bc+d^2,bd+c^2\rangle&1
+\end{array}\tag{Q1NT-1}
+\]
+いずれも支持は $[1:0:0]$ である。この分類は平面上の二次式空間についての主張であり、
+四変数への持ち上げの存在や AS 正則性を主張しない。
+\end{theorem}
+\begin{proof}
+支持を $[1:0:0]$ に置き、$T=\langle c,d\rangle$ とする。
+$P\subset bT\oplus\operatorname{Sym}^2T$ なので、$bT$ への射影の階数 $r$ は $0,1,2$ のいずれかである。
+$r=0$ なら $P=\operatorname{Sym}^2T=F$ である。
+
+$r=1$ とする。$K=P\cap\operatorname{Sym}^2T$ は二次元である。
+二変数二次式の二次元空間は、共通因子を持つ場合の $\langle c^2,cd\rangle$ と、
+共通因子を持たない場合の $\langle c^2,d^2\rangle$ に尽きる。
+これは $\operatorname{Sym}^2T$ の双対における零化直線の二次形式の階数を用いても従う。
+後者の場合、第三の式は
+\[
+ q=b(rc+sd)+u cd,\qquad (r,s)\ne(0,0)
+\]
+と書ける。この段落の $r,s$ は係数である。
+$r\ne0$ なら $b\mapsto b-(u/r)d$ によって $cd$ 項を消し、残る $d^2$ 項を $K$ で吸収する。
+$r=0$ なら $b\mapsto b-(u/s)c$ で同じ項が消える。
+$K$ を保つ対角変換と $c,d$ の交換により、$rc+sd$ は $c$ または $c+d$ になる。
+これが $D_0,D_1$ である。
+前者の共通因子の場合は $q=b(rc+sd)+A d^2$ と書ける。
+$s\ne0$ なら $[-A/s:0:1]$ が別の基点となる。
+従って $s=0,r\ne0$ であり、有限性から $A\ne0$ である。
+スカラー変換によって $C$ を得る。
+
+$r=2$ とする。$K=P\cap\operatorname{Sym}^2T$ は直線である。
+その生成元が階数二なら、$K=\langle cd\rangle$ として
+\[
+ P=\langle cd,bc+A c^2+B d^2,bd+C c^2+D d^2\rangle
+\]
+と書ける。$b\mapsto b-Ac-Dd$ により、$cd$ の倍数を除いて $A=D=0$ にできる。
+$B=0$ または $C=0$ ならそれぞれ $[0:0:1]$ または $[0:1:0]$ が別の基点になる。
+従って $BC\ne0$ である。$g^3=B/C$ を選び、$c\mapsto gc$, $b\mapsto Cg^2b$ とすると、
+第二・第三の式をそれぞれ $Cg^3,Cg^2$ で割って $R_1$ を得る。
+
+$K$ の生成元が階数一なら、同様に
+\[
+ P=\langle c^2,bc+Acd+Bd^2,bd+Ccd+Dd^2\rangle
+\]
+から始める。$b\mapsto b-Cc-Ad$ によって
+\[
+ P=\langle c^2,bc+Bd^2,bd+Ed^2\rangle,\qquad E=D-A
+\]
+となる。$B=0$ なら $[-E:0:1]$ が別の基点なので $B\ne0$ である。
+$K_0=2L(E-BL)$ とおき、可逆変換
+\[
+ d\mapsto d+Lc,\qquad b\mapsto b-2BLd-K_0c
+\]
+を施す。第二の式は $c^2$ の倍数を除いて $bc+Bd^2$ となり、
+第三の式から変換後の第二の式の $L$ 倍を引くと、$c^2$ の倍数を除いて
+$bd+(E-3BL)d^2$ となる。$L=E/(3B)$ とし、さらに $b\mapsto Bb$ とすれば $R_0$ となる。
+用いた座標変換は全て可逆であり、式の交換・非零倍・加減も可逆なので、包含だけでなく空間の一致を得ている。
+
+最後に六軌道を分離する。$b=1$ の局所環は順に
+\[
+ k[c,d]/(c,d)^2,\quad k[d]/(d^3),\quad
+ k[d]/(d^2),\quad k[d]/(d^2),\quad k,\quad k.
+\]
+長さ三の二つは埋込次元で分かれる。
+長さ二の二つには平方の一次因子が正確に二本ある。
+支持点での非零一次部分がその一方と一致するか否かが $D_0,D_1$ を分離する。
+長さ一の二つでは、$R_0$ は平方 $c^2$ を含み、$R_1$ は非零の平方を含まない。
+平方の一次因子は $T$ 内にあるので、最後の主張は $(uc+vd)^2\in P$ を直接比較すれば従う。
+これらは全て射影変換で保たれる不変量である。
+\end{proof}
+
+\texttt{verify\_scalar\_quarter\_one\_point\_plane\_nets.py} は、全六空間の次元、
+局所 Gr\"obner 基底、無限遠の基点の不存在、平方軌跡の方程式、
+証明中の座標恒等式と除外点を有理数上で検証する。
+独立監査、新規性確認、持ち上げの分類および全体分類は未完了である。

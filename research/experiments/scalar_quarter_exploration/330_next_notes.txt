@@ -1,0 +1,9 @@
+330正式PASS: scalar±i,c1の第三平面型N3でac平方旗U∩aV=<a²,ac>を完全分類。残る対象は329のOre模型O2(P,Q),O1(h),O0だけ。6完全核、90恒等式slots/79非零恒等式、3多項式族の全特殊値Hilbert下界を検証。全グラフ変換/全rankjump/全係数を含む。独立監査/新規性未了。
+全graphは(a²,ac,bc+Pab+Vad,cd+Sab+Tad,d²+Uab+Zad)。c→c-Pa,d→d-Za/2でG(p,s,t,u)=(a²,ac,bc+pad,cd+sab+tad,d²+uab)、新(p,s,t,u)=(V,S,T-P,U)。b→b+Xd,c→c+sXa,d→d-uXa/2で(p,s,t,u)→(p-Xt-sX²,s,t+2sX,u)。aα,bβ,cγ,d固定で(p,s,t,u)→(αp/(βγ),αβs/γ,αt/γ,αβu)。全作用正式確認済。
+s!=0はu!=0/u0の2完全核でHall0。s0t!=0はX=p/tでp0,t1,u0/1、s=t0ではp,u0/1の4形。E000は329Ore正族、E100は328全排除、残E001/E010/E011/E101は330全排除。
+E001: 5個Hnilと7個(g H2)^eからxi1,3,4,5,6,8,9zero、H2=-xi7³、Fcol2=xi7a²。E010: (gHj)² for g=xi5,xi6,xi3xi4とH3²により二枝でa²/d²実関係。E011: xi5zero,xi6=1、xi1(2xi1-1)H1/H2∈Iでxi1=0or1/2。zeroはxi3xi4zero実a²、halfはxi3=1/2,xi2=3xi4、2変数族A4>=42>35。E101: (xi4/xi6/xi9*Hj)²で3変数zero。xi8!=0を1にし4個gHj恒等式から2変数族A4>=37>35。xi8zeroではH1/H2のxi7因子でxi7=1、xi1(2xi1+1)H1/H2でxi1=0or-1/2、zero枝はxi3xi5zero実a²、half枝はxi2=-xi3、3変数族A3>=22>20。全て正式検証、sat/minAss出力を証明の前提にしていない。
+次331: 残るN3平方旗ell=c+dを処理すると短い見込み。G_cd(s,t,u)=(a²,a(c+d),bc,cd+sab+tad,d²+uab)。generic s(s+u)!=0の完全核n4,Nminor1,Mminor16s³(s+u)、全Hに(s+u)(z2-z3)因子、Fcol2=2(s+u)(z2-z3)a²。これでgenericは実平方排除。
+cd全graph案: a(c+d)modでac=-ad、lift(Pab+Vad,Sab+Tad,Uab+Zad)からc→c-Pa,b→b+Va,d→d-Za/2でG_cd(S,T-P+Z/2,U)。planeX b→b+Xd後graph復元でt→t+(4s+u)X/2、s,u固定。直接合成の変数作用案b→b+Xd-X(t+sX+uX/2)a,c→c+sXa,d→d-uXa/2。すべて未正式確認。torus aα,bβ,c/d固定で(s,t,u)→(αβs,αt,αβu)。
+境界s(s+u)=0は4定数: (s,t,u)=(0,0,1),(1,0,-1),(0,0,0),(0,1,0)。前2はs0u!=0/u=-sで4s+u!=0なのでXkillt、倍率正規化。s=u0はt0/1。
+既存データ327_N3_cd_0_0_1_full/pf.jsonはN7全H²nil（6恒等式lift未作成）。cd_1_0_-1はN5Hall0。cd_0_0_0はa,d交換で330のc010に同値（行列確認を足す）。最後cd_0_1_0はN7/全H部分nil、331_cd010_components.singを開始しlogで探索。正の族が残ると決めつけず/全排除と決めつけずに実関係・Hilbertを解析する。
+残るN3平方旗b,dのデータと境界は327_next_notes参照。bは3定数b000,b010,b100が未処理、b110は全H²nil。dはd000,d010が未処理、d110はxi5^4∈IでFcol2からa²、d001/d011は全Hnil。他genericHall0。まだ全N3平方旗の5軌道分類の完全証明も必要。N3平方非包含5旗、平面交差次元1、一点支持、c0他スペクトルも未完了。

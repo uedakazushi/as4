@@ -1,0 +1,33 @@
+\subsection{閉条件 $H=0$ の三変数表示}
+\label{subsec:qplus-closed-h-three-coordinates}
+第263版の真正な $w$ 座標と前節までの位相一次式を用いる。
+$E=y^2-1$, $c=8-20k$, $A=(11k-5)y+3-5k$, $B=2-2k$ とおく。
+全域で $E,\theta,w$ は単元であり、$c$ の数体ノルムは $-16$ である。
+位相一次式 $c(p+k+2)w+A\theta+BE=0$ を用いて
+\[
+ x=E/\theta,\qquad z=w/\theta,\qquad
+ \theta=E/x,\quad w=Ez/x,\quad p=N/(cz),\quad
+ N=-A-Bx-c(k+2)z
+\]
+を得る。両方向は単元上の代入で互いに逆である。
+特に元の $r,u$ の被覆の選択や $k$ の共役による局所化は生じない。
+
+第263版の五式に既証の小さい二次式を先頭に加える。各源多項式の項を
+$q\theta^iy^jw^lp^mk^h$ と書き、$d=\max(i+l)$、
+$b=\max(0,\max(m-l))$ とする。$m\le3$ であり、
+$x^d z^b c^3$ を掛けた各項の多項式像は
+\[
+ q x^{d-i-l}E^{i+l} y^j z^{b+l-m}N^m c^{3-m}k^h
+\]
+である。全ての項を足し、$k^2+2k-1$ で剰余を取り、
+有理数の内容と $x,x+1,y-1,y+1,z,z+1,z-x$ の因子を除く。
+実際に $x+1=(E+\theta)/\theta$、
+$z+1=(w+\theta)/\theta$、$z-x=(w-E)/\theta$ で、いずれも既証単元である。
+得られる六式の $(x,y,z)$ に関する全次数は順に $5,7,6,9,10,9$、
+二つの $k$ 基底での項数は $70,150,120,220,302,240$ である。
+この単元開集合上では六式と元の位相グラフ上の六式は同値であり、全AS候補を含む。
+
+元の全ゲートの分子と六式の全係数を
+\path{certificates/first_I_qplus_closed_h_three_coordinates.json} に保存した。
+\path{code/verify_first_I_qplus_closed_h_three_coordinates.py} は元の五式と
+二つの固定証明書を読み、変数変換、単元除算、全係数を再生する。

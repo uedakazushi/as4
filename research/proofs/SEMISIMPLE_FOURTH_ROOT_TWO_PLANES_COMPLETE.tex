@@ -1,0 +1,86 @@
+\section{最後の共鳴割線と原始四乗の二重固有平面の完全分類}
+\label{sec:semisimple-fourth-root-two-planes-complete}
+
+\begin{theorem}\label{thm:semisimple-fourth-root-two-planes-complete}
+中山半単純部分の固有値が $(i,i,-i,-i)$ の全通常同型類は、以下の互いに素な諸表が尽くす。
+\begin{enumerate}
+\item 両純四次成分が零なら、定理\ref{thm:direct320-reciprocal-two-planes}の
+CY 基底に対する六平面標識手順。ここでは二重次数 $(2,2)$ が仮定から直接成り立つので、
+同定理の証明の二重次数を得た後の全ての議論を $a=i$ に適用できる。
+純関係階数は系\ref{cor:direct320-balanced-plane-hilbert}の二重 Euler 式から二である。
+\item 純関係階数二で一方の純成分だけ非零なら
+節\ref{sec:semisimple-fourth-root-two-planes-single-pure-complete}。
+両純成分が非零なら
+節\ref{sec:semisimple-fourth-root-two-planes-opposite-flag} と
+節\ref{sec:semisimple-fourth-root-two-planes-diagonal-flag} の二旗。
+\item 混合関係階数二では $K=0$ の一点
+（節\ref{sec:semisimple-fourth-root-two-planes-zero-corner}）と、
+接線型の二点（節\ref{sec:semisimple-fourth-root-two-planes-mixed-pencil}）、
+割線型（節\ref{sec:semisimple-fourth-root-two-planes-secant-curve} および以下）。
+割線の交換対応は一点、非交換非共鳴は $z^8\ne1$、$z\sim i/z$ の一系列である。
+非交換共鳴部の正則値は $z=\pm1$ ごとに前節の二点と、$A=D=1$、
+$B\ne0,B^2\ne2$、$B\sim-B$ の一系列である。
+この最後の二系列の自己同型群は全て $\mathbb G_m\times\mu_2^2$ であり、
+非自明な単冪持上げはない。
+\end{enumerate}
+全特殊値の正則性と通常同型、各群は各表で決まり、全単冪中山持上げはそこで得た群と
+定理\ref{thm:finite-unipotent-atlas}で決まる。
+\end{theorem}
+
+\begin{proof}
+純 $U^4,V^4$ と二重次数 $(2,2)$ 以外の語は中山固有文字の総積から現れない。
+関係文字の Euler 判定（有界参照表の元の正係数判定）で許される
+純・混合関係階数は $(2,4),(4,2)$ に限る。
+これまでに残ったのは $z=\varepsilon=\pm1$, $(A,B,D)=(1,t,1)$、
+$t\ne0,t^2\ne2$ である。$(F,G,H)=2i(1,t,1)/(t^2-2)$ も確定している。
+
+$\xi^2=i$、$\kappa=2\xi/(1+i)$ を選ぶと $\kappa^2=2$。
+元関係を双線形化して、$c=\pm\xi$、$b^2=((1+i)t+2c)/(t^2-2)$、
+$p=(-b/c,b,c,1)$ と置けば、$(-\varepsilon p_a,-\varepsilon p_b,p_c,p_d)$ と $p$
+の順の対で全六関係が消える。$c=\pm\xi$ それぞれの平方根を $b_+,b_-$ とし、
+\[
+ r=b_-/b_+,\qquad r^2=(t-\kappa)/(t+\kappa),\qquad
+ t=\kappa(1+r^2)/(1-r^2).
+\]
+全対象の評価に $r(r^4-1)$ は単元であり、逆にこの開集合は全 $t\ne0,t^2\ne2$ を覆う。
+評価基底に $(-b_+/\xi,b_+,\xi,1)$ の各倍率を掛けると、上の四方向は番号順に
+\[
+ v_4=(1,1,1,1),\ v_5=(-1,-1,1,1),\
+ v_6=(-r,r,-1,1),\ v_7=(r,-r,-1,1)
+\]
+となる。$v_0,\ldots,v_3$ は四座標軸を表す。
+
+前節と同じく元トップの収縮代数 $E$ を使う。方向集合をその番号列で示す。
+$F$ を $0573$ の生成空間とする。以下の各行は $(M,P,\ell,C)$ であり、
+$M=P\cup\{\ell\},\ (I_P:v_\ell)=I_C$ を表す。
+\[
+\begin{array}{c|cccc|cccc}
+ &\multicolumn{4}{c|}{\varepsilon=1}&\multicolumn{4}{c}{\varepsilon=-1}\\\hline
+ &F&057&3&F &F&057&3&F\\
+ &057&57&0&357&057&57&0&346\\
+ &57&7&5&46&57&7&5&57\\
+ &7&\varnothing&7&6&7&\varnothing&7&7\\
+ &6&\varnothing&6&7&346&46&3&057\\
+ &46&6&4&57&46&6&4&46\\
+ &357&57&3&057&6&\varnothing&6&6
+\end{array}
+\]
+\path{code/verify_semisimple_fourth_root_two_planes_last_resonance.py} は純四行と混合二行を
+元巡回行列から生成し、上の有理曲線に引き戻す。各 $M$ の一次次元は添字の数、
+二次イデアル次元は生成数 $1,2,3,4$ に対し $3,5,6,6$ である。
+四つの追加点で右一次零化線は一点であり $\varepsilon=1$ は $4,5$ と $6,7$ を
+それぞれ交換し、$\varepsilon=-1$ は各点を固定する。
+従って前節の Frobenius 対合の議論で各イデアルの三次・四次次元も決まる。
+検証器は各行の $I_Cv_\ell\subset I_P$ を次数二で確認し、これらの次元から完全な
+コロンの等式を得る。一次独立性・二次階数の全検算では
+$\mathbb Q(\xi)[r]$ において真の大小行列式を用い、
+必要な最大階数小行列式のイデアルが $(r(r^4-1))^{64}$ を含むことを示す。
+従って $E$ は全閉値で Koszul であり、$E=A^!$ と Frobenius 性から正則性が従う。
+
+同型は前節の作用から $t\sim-t$ に限る。対角安定化群では
+$L=1,Lr_0^2=1,Lr_0t=t$（$r_0$ は二つの $U$ 文字倍率の比）なので $r_0=1$。
+これはスカラーと $V$ の符号反転を与える。反対角元
+$(a,b,c,d)\mapsto(b,ia,id,c)$ が全巡回係数を固定することも検証器が確認する。
+この元の平方はスカラー $i$ であり、スカラー倍で位数二にできる。$V$ の符号反転と
+可換なので群は冒頭の直積である。
+\end{proof}

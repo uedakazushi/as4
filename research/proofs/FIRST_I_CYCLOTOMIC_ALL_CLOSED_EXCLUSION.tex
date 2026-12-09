@@ -1,0 +1,69 @@
+\section{三乗根枝の元候補を全許容係数でAS排除する}
+\label{sec:first-I-cyclotomic-all-closed-exclusion}
+
+\begin{theorem}\label{thm:first-I-cyclotomic-all-closed-exclusion}
+第一形式の元の大域巡回核・$P$可逆・階数六候補について、
+$\kappa^2+\kappa+1=0$かつ$S_{21}$の非消滅条件を満たすとする。
+全ての許容係数で追加一次式$A_0=0$が必要であり、
+従って全候補は固定六表示$G_6$の像に入り、対象AS代数ではない。
+幾何学的一般値に限らず、全ての標識付き根と両中山符号を含む。
+$S_{21}$外や他の係数曲線の分類を本定理に含めない。
+\end{theorem}
+
+\begin{proof}
+$\omega^2+\omega+1=0$とし、補題\ref{lem:first-I-cyclotomic-S21-unit}の
+$U(\tau)=\tau(\tau-1)(\tau-2)(\tau-4)(7\tau^2+24\tau+36)$を使う。
+係数環を$\mathcal R=\mathbb Q(\omega)[\tau,U^{-1}]$とする。
+全閉三構成一次式の必要性により、元九座標模型を全域で使用できる。
+同補題の五十個の正規化内容も全域で単元である。
+
+元十五二次式を$q_i$、元三十三Pfaffianと追加Pfaffian35、36を
+$\Phi_1,\ldots,\Phi_{35}$とする。追加二本の八添字集合は
+$\{0,1,2,3,5,6,7,8\}$、$\{0,1,2,3,5,6,7,9\}$である。
+源$\Psi_1,\ldots,\Psi_{710}$を、各$q_i$について
+$w_aw_b$、$0\le a\le b\le8$の辞書式順、続いて三十五Pfaffianの順とする。
+全部で$15\cdot45+35=710$本であり、元候補では全て零になる。
+
+各源の全係数の共通多項式内容から、$U$に支えられた部分だけを除く。
+この除数を$f_i\in\mathbb Q[\tau]$、正規化した源を
+$\widetilde\Psi_i=\Psi_i/f_i$と書く。
+全$f_i$は$\mathcal R$の単元であり、正規化後も係数の分母は整数定数だけである。
+固定証明書
+\path{certificates/first_I_cyclotomic_all_closed_A0.json.gz}
+は、全ての$f_i$と次の恒等式の全係数を与える。
+\[
+ \tau^2(\tau-4)^2P A_0
+       =\sum_{i=1}^{710}h_i(\tau)\widetilde\Psi_i,
+ \qquad h_i\in\mathbb Q(\omega)[\tau],\quad\deg h_i\le19.
+ \tag{AC1}\label{eq:first-I-all-closed-A0-identity}
+\]
+各$h_i$は$(u_i+\omega v_i)/d_i$、
+$u_i,v_i\in\mathbb Z[\tau]$、$d_i\in\mathbb Z_{>0}$として格納する。
+その分母は$\tau$に依存しない。
+
+式\eqref{eq:first-I-all-closed-A0-identity}の検証では、
+元の交代行列と九座標模型から二本の追加Pfaffianも含め全源を新しく作り、
+四次の全四百九十五単項式の多項式係数を標数零で再乗算する。
+整数定数の分母のみを払った全係数が厳密に一致する。
+実際の標的係数を一だけ変更すると、同じ照合で拒否される。
+検算器は\path{code/verify_first_I_cyclotomic_all_closed_A0.py}である。
+
+発見時は重みの次数十九の係数比較を用いた。
+元系は$\mathbb Q(\omega)$上12366行14200列、全定数分母のLCMは480である。
+疎消去3860pivotと有限体での行列選択後、9658次の元整数小行列を選び、
+残密5798次を分裂素数1073741719の二埋込みで解いた。
+元の小整数疎行列によるp進残差更新を1024桁まで行って有理復元し、
+選外も含む元12366行の整数照合を行った。
+これは発見方法であり、所属の証明として採用するのは、
+別に再生成した全源による式\eqref{eq:first-I-all-closed-A0-identity}の標数零恒等式である。
+有限体階数の上界や数値標本から所属を推測していない。
+
+$U\ne0$では$f_i$、$\tau^2(\tau-4)^2$は全て単元である。
+元候補では全源が零で$P$は可逆なので、式\eqref{eq:first-I-all-closed-A0-identity}より$A_0=0$。
+定理\ref{thm:first-I-cyclotomic-uniform-kernel}を適用して固定$G_6$包含とAS排除を得る。
+二次体の二埋込み、標識付き根への係数体拡大、既存の中山符号対称性で、
+両$\kappa$、全標識付き根、両符号に成立する。
+異なる係数の代数を同型と認定する議論ではない。
+これにより、この枝では旧証明の$G_{41}$先頭係数、三次階数小行列式、
+四次係数行列式、Pfaffian重み分母の極を新たな例外として残す必要はなくなった。
+\end{proof}

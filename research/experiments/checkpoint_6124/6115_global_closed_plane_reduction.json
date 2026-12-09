@@ -1,0 +1,131 @@
+{
+  "status": "PASS_CLOSED_SUNIT_GLOBAL_PLANE_REDUCTION_CONDITIONAL_ON_CLOSED_FIVE_LINEAR_NECESSITY",
+  "four_to_two_embedding": [
+    "96768*h0*k - 96768*h0 + h1*k - h1",
+    "27869184*h0*k^2 + 3096576*h0*k + 6193152*h0 + 32*h1*k^2 + 224*h1*k - 128*h1",
+    "-20901888*h0*k^2 - 16257024*h0*k - 4644864*h0 - 24*h1*k^2 - 696*h1*k + 384*h1",
+    "-3096576*h0*k^2 - 1548288*h0*k - 176*h1*k + 96*h1"
+  ],
+  "w9_two_space_embedding": [
+    "-222953472*h0*k^3 - 222953472*h0*k^2 + 768*h1*k^3 + 2304*h1*k^2 + 1536*h1*k",
+    "-222953472*h0*k^3 + 111476736*h0*k^2 + 111476736*h0*k - 5760*h1*k^2 - 384*h1*k",
+    "222953472*h0*k^4 - 557383680*h0*k^3 + 445906944*h0*k^2 - 1920*h1*k^3 - 3072*h1*k^2 + 768*h1*k",
+    "-111476736*h0*k^2 - 1152*h1*k^2 - 768*h1*k",
+    "-111476736*h0*k^3 - 111476736*h0*k^2 + 384*h1*k^3 + 1152*h1*k^2 + 768*h1*k",
+    "111476736*h0*k^4 - 278691840*h0*k^3 + 55738368*h0*k^2 + 576*h1*k^3 - 192*h1*k^2 + 768*h1*k",
+    "-111476736*h0*k^3 + 167215104*h0*k^2 - 167215104*h0*k - 192*h1*k^2 + 1344*h1*k",
+    "-167215104*h0*k^4 - 278691840*h0*k^3 - 278691840*h0*k^2 - 278691840*h0*k - 111476736*h0 - 192*h1*k^4 - 192*h1*k^3 - 192*h1*k^2 - 192*h1*k",
+    "-334430208*h0*k^3 + 222953472*h0*k^2 - 111476736*h0*k - 384*h1*k^3 - 3072*h1*k^2 - 2688*h1*k + 2304*h1"
+  ],
+  "descended_original_top12_two_space_embedding": [
+    "-111476736*h0*k^7 - 445906944*h0*k^6 + 557383680*h0*k^5 + 1114767360*h0*k^4 + 222953472*h0*k^3 + 1920*h1*k^7 - 768*h1*k^6 - 3456*h1*k^5 + 768*h1*k^3",
+    "-222953472*h0*k^6 + 111476736*h0*k^5 + 111476736*h0*k^4 - 5760*h1*k^5 - 384*h1*k^4",
+    "-334430208*h0*k^7 + 111476736*h0*k^6 + 557383680*h0*k^5 + 334430208*h0*k^4 + 222953472*h0*k^3 - 384*h1*k^7 - 2688*h1*k^6 - 5760*h1*k^5 - 1920*h1*k^4 + 1536*h1*k^3",
+    "222953472*h0*k^7 - 557383680*h0*k^6 + 445906944*h0*k^5 - 1920*h1*k^6 - 3072*h1*k^5 + 768*h1*k^4",
+    "-111476736*h0*k^5 - 1152*h1*k^5 - 768*h1*k^4",
+    "-111476736*h0*k^6 - 111476736*h0*k^5 + 384*h1*k^6 + 1152*h1*k^5 + 768*h1*k^4",
+    "111476736*h0*k^7 - 278691840*h0*k^6 + 55738368*h0*k^5 + 576*h1*k^6 - 192*h1*k^5 + 768*h1*k^4",
+    "55738368*h0*k^7 + 111476736*h0*k^6 - 390168576*h0*k^5 - 557383680*h0*k^4 - 111476736*h0*k^3 - 960*h1*k^7 + 768*h1*k^6 + 2880*h1*k^5 + 768*h1*k^4 - 384*h1*k^3",
+    "-111476736*h0*k^6 + 167215104*h0*k^5 - 167215104*h0*k^4 - 192*h1*k^5 + 1344*h1*k^4",
+    "-167215104*h0*k^7 - 278691840*h0*k^6 - 278691840*h0*k^5 - 278691840*h0*k^4 - 111476736*h0*k^3 - 192*h1*k^7 - 192*h1*k^6 - 192*h1*k^5 - 192*h1*k^4",
+    "-222953472*h0*k^7 - 557383680*h0*k^6 + 222953472*h0*k^5 + 334430208*h0*k^4 - 222953472*h0*k^3 - 768*h1*k^7 - 5760*h1*k^6 - 4608*h1*k^5 + 1920*h1*k^4 + 1536*h1*k^3",
+    "-334430208*h0*k^6 + 222953472*h0*k^5 - 111476736*h0*k^4 - 384*h1*k^6 - 3072*h1*k^5 - 2688*h1*k^4 + 2304*h1*k^3"
+  ],
+  "all12_plane_containment_identities": [
+    {
+      "row": 0,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 1,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 2,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 3,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 4,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 5,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 6,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 7,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 8,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 9,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 10,
+      "all_binary_coefficients_zero": true
+    },
+    {
+      "row": 11,
+      "all_binary_coefficients_zero": true
+    }
+  ],
+  "same_global_k_clearer_for_all12_top_coordinates": 2,
+  "all_plane_coordinate_denominators_S_units": [
+    "k^3 + k^2",
+    "k^3 + k^2",
+    "k^2 + k",
+    "k^2 + k",
+    "k^2 + k",
+    "k + 1",
+    "k^2",
+    "k^2",
+    "1",
+    "k + 1",
+    "k + 1",
+    "k + 1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "k + 1",
+    "k + 1",
+    "k + 1",
+    "k^3 + k^2",
+    "k^3 + k^2",
+    "k^2 + k",
+    "k^2 + k",
+    "k^2 + k",
+    "k + 1",
+    "k^2",
+    "k^2",
+    "1",
+    "k^3 + k^2",
+    "k^3 + k^2",
+    "k^2 + k",
+    "1",
+    "1",
+    "1"
+  ],
+  "Pcontent_and_all_source_removed_factors_are_S_units": true,
+  "two_additional_linear_three_frame_denominator_gcds": [
+    "k - 1",
+    "k - 1"
+  ],
+  "closed_five_linear_necessity_proved": false,
+  "scope": "ALL closed S!=0 if original fiveB necessities hold: global rank5 andrank2 kernel completions, onlyS-unit source/P contents, three native all35-row identities per target haveS-unit gcds, all12 polynomial topcoordinate planeidentities withS-unit denominators. Parent768 then givesNONAS (tau-4=(k-1)^2/k nonzero). FiveB closed originalmembership certificates stillpending. This is NOT yet allclosedAS theorem.",
+  "seconds": 0.013586315995780751
+}

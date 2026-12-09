@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "scope": "Entire fixed scalar +/-i,c0 projection orbitsU0+<cd+a\u00b2> andU0+<cd+ac>,U0=<ab,ad,b\u00b2-a\u00b2,bc,bd-ac>.",
+  "residual_square_necessity": {
+    "case": "residual_square_necessity",
+    "singular_version": "4.4.1",
+    "script_sha256": "f5947f34c24192f179b163c62b36d4cda4db8863c8e0567acea3870adbd4486f",
+    "script": "certificates/scalar_quarter_two_point_rankone_tracezero_residual_excluded/residual_square_necessity.sing",
+    "primitive_quartic_count": 490,
+    "unit": false,
+    "substitutions": {},
+    "necessary_targets": [
+      "v10",
+      "v5",
+      "v7 - v9",
+      "v6 + v9",
+      "v3 + 2*v9",
+      "2*v1 - v4 - 2*v8",
+      "v4**2 + 4*v8**2",
+      "4*v9**2 + (v0 - 2*v11)**2"
+    ]
+  },
+  "SS_on_necessary_plane": "(v0-2v11)*v4*v8",
+  "all_four_branches": [
+    {
+      "alpha": 1,
+      "beta": 1,
+      "parameters": "z!=0,t arbitrary",
+      "actual_square": "(a+(1)i*b)^2"
+    },
+    {
+      "alpha": 1,
+      "beta": -1,
+      "parameters": "z!=0,t arbitrary",
+      "actual_square": "(a+(-1)i*b)^2"
+    },
+    {
+      "alpha": -1,
+      "beta": 1,
+      "parameters": "z!=0,t arbitrary",
+      "actual_square": "(a+(1)i*b)^2"
+    },
+    {
+      "alpha": -1,
+      "beta": -1,
+      "parameters": "z!=0,t arbitrary",
+      "actual_square": "(a+(-1)i*b)^2"
+    }
+  ],
+  "residual_mixed_unit": {
+    "case": "residual_mixed_unit",
+    "singular_version": "4.4.1",
+    "script_sha256": "f680d40a16a314fa0db2d897c3d7dff94443d3f1776d0aa6aafe6cbc11044d36",
+    "script": "certificates/scalar_quarter_two_point_rankone_tracezero_residual_excluded/residual_mixed_unit.sing",
+    "primitive_quartic_count": 490,
+    "unit": true,
+    "substitutions": {},
+    "necessary_targets": []
+  },
+  "conclusion": "BothentirefixedprojectionorbitshaveNOAS4objects.Noextradomain/noetherianassumptions.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Geometricclaimthatthesetwomodelspluscdcoveralltracelessqisnotyetprovedhere;tracefulq/otherKronecker/globalclassificationremainopen."
+  ]
+}

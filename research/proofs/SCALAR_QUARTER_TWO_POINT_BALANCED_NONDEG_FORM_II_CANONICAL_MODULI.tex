@@ -1,0 +1,85 @@
+\section{二つの同型不変量による有理標準表示}
+\label{sec:quarter-balanced-form-II-canonical-moduli}
+\begin{theorem}
+$\alpha=x/r$、$\beta=r^3$ と置く。
+前節の明示族の同型類は、開集合
+\[
+ \beta(\alpha^2-1)K_1K_2\ne0,\qquad
+ \begin{gathered}
+ K_1=\beta(\alpha+3)(\alpha^2-1)-8,\\
+ K_2=\beta(\alpha+1)(\alpha-1)^2-8
+ \end{gathered}
+ \tag{QBGd64}
+\]
+上の、立方根を含まない六関係行列 $R_{\mathrm{can}}(\alpha,\beta)$ で代表できる。
+その対称部分は順に
+\[
+ \begin{gathered}
+ ab,\quad ad,\quad bd-\beta a^2,\quad cd,\quad d^2-\beta ac,\\
+ b^2+bc+\alpha\beta a^2+\frac{\beta(\alpha^2-1)}4ac.
+ \end{gathered}
+ \tag{QBGd65}
+\]
+全九十六個の関係係数と二百五十六個の最高テンソル係数は
+$\mathbf Q(i)(\alpha,\beta)$ の元として付属入力に指定する。
+全許容閉値でKoszul AS正則、大域次元四、Hilbert級数 $(1-z)^{-4}$ である。
+全同型条件は $\alpha'=\alpha,\ \beta'=\beta$、全次数付き自己同型群は $\mathbf G_m$ である。
+これは前節の明示族の標準表示であり、他の候補を尽くすという主張ではない。
+\end{theorem}
+\begin{proof}
+元の六関係の行列を $R(x,r)$ とし、生成元に作用する行列と関係の列スカラーを
+\[
+ G(r)=\operatorname{diag}(1,r^{-1},r^{-1},r^{-2}),\qquad
+ T(r)=\operatorname{diag}(r,r^2,r^3,r^3,r^4,r^2)
+ \tag{QBGd66}
+\]
+とする。候補域ではいずれも可逆である。
+元の全域巡回核、十二座標、Pfaffian余因子から $C,R,W$ を新たに構成し、
+\[
+ R_{\mathrm{can}}=(G\otimes G)R(x,r)T,\qquad
+ W_{\mathrm{can}}=r^2G^{\otimes4}W(x,r),\qquad x=\alpha r
+ \tag{QBGd67}
+\]
+を計算する。
+全係数の分子の実部・虚部と共通分母を厳密に正規化すると、
+残る全ての $r$ の指数が三の倍数となる。
+これらを $\beta=r^3$ で置き換えた有理式が付属表に一致することを、全九十六・二百五十六成分で確認する。
+従って有限点での補間ではなく、元の関係と最高テンソルの恒等式による降下である。
+元の十五境界Pfaffianと全巡回条件もこの再構成で確認し、
+降下後の最高テンソルの全巡回条件も直接確認する。
+
+(QBGd66) の各列の冪は、変換後の対称部分の係数を一にするように選んでいる。
+実際、例えば
+\[
+ r^3G^{\otimes2}(bd-a^2)=bd-r^3a^2,
+\]
+最後の二次式は $r^2G^{\otimes2}$ により
+\[
+ b^2+bc+x r^2a^2+yrac
+ =b^2+bc+\alpha\beta a^2+\frac{\beta(\alpha^2-1)}4ac
+\]
+となる。全六式の対称部分について同じ係数照合を行う。
+降下後の全関係・最高テンソル係数の分母も (QBGd64) の単元因子だけであることを、直接の最大公約数と完全除算で確認する。
+
+任意の許容閉対 $(\alpha,\beta)$ に対し、代数閉体内で $r^3=\beta$ を選び、$x=\alpha r$ とする。
+このとき
+\[
+ r(x^2-r^2)H_1H_2=\beta(\alpha^2-1)K_1K_2\ne0.
+\]
+(QBGd67) の可逆な生成元・列変換により、標準表示の代数は前節で証明済みの
+$\mathcal B_{x,r}$ に同型である。
+従って全許容閉値のKoszul AS正則性とHilbert級数が従う。
+最終的な関係係数には $r$ がなく、その選択を構成データに含める必要はない。
+基礎体上で立方根を持たない場合にも、忠実な体拡大で同じ性質を判定できる。
+
+二つの許容対の標準表示が同型なら、立方根を選んで前節の全同型条件を適用する。
+$x/r$ と $r^3$ はその必要十分な不変量なので、$\alpha'=\alpha,\beta'=\beta$ が必要である。
+逆は同一の六関係表示であることから明らかである。
+全自己同型群も同じ可逆変換で前節から移る。
+\end{proof}
+
+永久検証器は \texttt{code/} の次のファイルである。\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\par\noindent
+\texttt{form\_II\_canonical\_moduli.py}}\par
+元の核からの再構成、全関係と最高テンソルの降下、指定の対称六式、候補域と不変量を厳密に再生する。
+全候補の網羅性や全体のモジュライの既約成分性は未解決であり、独立監査・新規性調査も未完了である。

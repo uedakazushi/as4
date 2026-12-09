@@ -1,0 +1,98 @@
+\section{第二形式の同じ射影上にある追加AS正則例}
+\label{sec:quarter-balanced-form-II-y-minus-one-extra}
+\begin{theorem}
+$Q=b^2+bc-ac$ 上には、(QBGd7) の $y=-1$ の代数とは非同型な
+別の四次元AS正則代数が存在する。
+各スカラー中山符号についてそのような一例を以下で構成し、
+その全次数付き自己同型群は $\mathbf G_m$ である。
+これはこの固定射影上の全候補の分類ではない。
+\end{theorem}
+\begin{proof}
+一方の符号の代表を六つの明示関係で定める。
+$\operatorname{Sym}(q)$ は可換二次式の対称化とし、交差項 $xy$ を
+$(xy+yx)/2$ に移す。
+\[
+q=(ab,ad,bd-a^2,cd,d^2-ac,b^2+bc-ac)^t,
+\quad
+\kappa=(ab-ba,ac-ca,ad-da,bc-cb,bd-db,cd-dc)^t
+\]
+と置き、関係を
+\[
+ \operatorname{Sym}(q)+\frac{i}{8}M^t\kappa=0,
+ \qquad
+ M=\begin{pmatrix}
+ 1&1&4&-7&-4&-3\\
+ 2&0&-2&-2&6&2\\
+ -3&-1&-2&5&2&1\\
+ -1&1&2&-1&-2&-1\\
+ 2&0&2&-2&2&6\\
+ 1&1&0&1&0&1
+ \end{pmatrix}
+ \tag{QBGd19}
+\]
+とする。
+元の十二次元巡回核のcompact座標は
+\[
+ (3,0,4,-3,0,-1,1,-3,-2,-\tfrac72,1,1)
+ \tag{QBGd20}
+\]
+である。元の巡回制約の階数五十四、八次境界Pfaffian十五個の消滅、
+$P=-64$、交代行列の階数六、二百五十六個の巡回係数と
+(QBGd19) の六関係を直接照合する。
+
+実際の二次双対 $E$ は、元の六関係の直交補空間から計算して
+次数零から五まで次元列 $(1,4,6,4,1,0)$ を持つ。
+一方、元の巡回テンソルのapolar代数の次元列も $(1,4,6,4,1)$ である。
+従って二次双対からapolar代数への全射は同型で、$E$ はFrobeniusである。
+
+Koszul性は成長の低次数一致から推論しない。
+$E_1$ の双対生成元を $\alpha,\beta,\gamma,\delta$ とし、括弧は
+その中の線形元が生成する左イデアルを表すものとする。
+\begin{align*}
+ L_c&=(\gamma),&L_b&=(\beta-\gamma),\\
+ P_+&=(\gamma,\alpha+i\beta+i\delta),&
+ P_-&=(\beta-\gamma,\alpha+(1-i)\gamma-i\delta),\\
+ H_1&=(\alpha+i\delta,\beta,\gamma),&
+ H_2&=(\alpha-\delta,\beta+\delta,\gamma+\delta),\\
+ H_3&=(\alpha-i\delta,\beta,\gamma),&
+ H_4&=(\alpha,\beta+\delta,\gamma).
+\end{align*}
+これらと零イデアル、極大イデアル $\mathfrak m$ に対し、次の表の全行で
+$I=J+Ex$ および $(J:x)=K$ が成り立つ。
+\[
+\begin{array}{c|c|c|c}
+I&J&x&K\\\hline
+L_c&0&\gamma&L_c\\
+L_b&0&\beta-\gamma&L_b\\
+P_+&L_c&\alpha+i\beta+i\delta&P_-\\
+P_-&L_b&\alpha+(1-i)\gamma-i\delta&P_+\\
+H_1&P_+&\alpha+i\delta&H_2\\
+H_2&P_-&\alpha-\delta&H_3\\
+H_3&P_-&\alpha-i\delta&H_4\\
+H_4&P_+&\alpha&H_1\\
+\mathfrak m&H_1&\alpha&\mathfrak m
+\end{array}
+\tag{QBGd21}
+\]
+永久検証器は元のテンソルから全積を再構成し、次数零から四の
+全colonの次元と包含、百五十九個の非零有理数ノルムを厳密照合する。
+有限体は小行列の選択にだけ使い、全等式は $\mathbf Q(i)$ 上で確認する。
+従って (QBGd21) は有限Koszulフィルトレーションであり、
+$E$ と元の代数はKoszulとなる。有限Frobenius双対からAS正則性と
+Hilbert級数 $(1-z)^{-4}$ が従う。
+
+全射影正規化群 (QBN8) では、この射影を保つためには
+$r^3=1$ と $-r=-1$ が必要なので $r=1$ となる。
+向きを交換する元もこの射影を保たない。
+従って射影安定化群は全体スカラーだけであり、全次数付き自己同型群は
+$\mathbf G_m$ である。
+以前の $y=-1$ の六関係空間と (QBGd19) の六関係空間を合わせた階数は
+十一であり、両空間は異なる。射影を固定する同型がスカラーに限られるため、
+両代数は次数付き非同型である。既述のBell--Zhangの結果により通常同型も存在しない。
+反対の中山符号は全係数のGaussian共役で得られる。
+\end{proof}
+
+永久検証器は \texttt{code/} 内の\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\par\noindent\texttt{form\_II\_y\_minus\_one\_extra\_AS4.py}}
+である。これを含む一般有理族の全許容閉値の正則性は後続節で証明する。
+同射影上の全候補と全体分類・独立監査は引き続き未完了である。

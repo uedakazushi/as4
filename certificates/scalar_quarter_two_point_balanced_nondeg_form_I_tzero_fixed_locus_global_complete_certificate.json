@@ -1,0 +1,26 @@
+{
+  "status": "PASS_ORIGINAL_ENTIRE_TZERO_FIXED_SZERO_PUNIT_EMPTY_AND_POSITIVE_EIGENVALUE_EMPTY",
+  "original_Q15_P_and_Phi01234567_rebuilt": true,
+  "no_Gamma_or_coefficient_exception_hypothesis": true,
+  "H_zero_identity_A_square_and_CD_zero_forces_P_zero": true,
+  "H_unit_normalization_then_d_unit_without_extra_poles": true,
+  "H_unit_Q11_factorization": "2*d^2*Q11=-T18*T2; P=-2*T18",
+  "H_unit_final_original_border_Pfaffian": -8,
+  "positive_top_eigenvalue_Pfaffian_weight": -1,
+  "projectively_g_fixed_Punit_original_candidates_must_have_v4_nonzero": true,
+  "all_g_fixed_AS_classes_by_pinned_737": "F_u, u in k* minus {delta,delta^2}, Aut Gm x mu2",
+  "nonfixed_locus_or_global_AS4_classified": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 0.08695856499980437,
+  "input_sha256": "2e090a784e56535d1d42495068ad3fc31c658e1c196bd895ffcbe4e35d80b8f8",
+  "scope": "Entire first-I t=0 xy plane: all projectively g=D(-1) fixed original principal-Pfaffian-unit candidates have negative eigenvalue and v4 nonzero; therefore all AS algebras admitting this actual g are exactly F_u, full class and Aut list. No nonfixed or full AS4 classification.",
+  "limitations": [
+    "Fixed means this actual diagonal generator involution g, not any abstract finite automorphism.",
+    "No classification of the nonfixed first-I locus or full AS4.",
+    "Geometric arguments H0 uses A²0=>A0 at field points; no separate moduli-scheme theorem.",
+    "Independent audit pending, novelty unsearched."
+  ],
+  "pinned_files": 163
+}

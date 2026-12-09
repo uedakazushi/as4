@@ -1,0 +1,36 @@
+\subsection{平方ネットの三混合補正の二乗が等しい場合の全排除}
+\label{subsec:scalar-quarter-onepoint-direct306-symmetric-fermat-empty}
+スカラー中山 $\pm i I$、実交換子零の被約一点射影のうち、
+平方ネットの正規形
+\[
+ U=\langle ab+cd,\ ac+bd+xcd,\ ad+bc+ybd+zcd,\ b^2,c^2,d^2\rangle
+\]
+で $x^2=y^2=z^2\ne0$ となるものを考える。この全一パラメータ域に
+階数六かつ対称ブロック可逆な元候補は存在しない。
+
+\begin{proof}
+$\beta,\gamma,\delta\in\{1,-1\}$、$\beta\gamma\delta=1$ とする。
+$(b,c,d)\mapsto(\beta b,\gamma c,\delta d)$ は各基底二次式の単元倍を除いて
+$(x,y,z)\mapsto(\delta x,\beta y,\gamma z)$ を誘導する。
+$t$ と $-t$ の両方を許せば、$(x,y,z)=(t,t,t)$ が全ての符号を覆う。
+
+節\ref{sec:scalar-quarter-three-mixed-top-K-open-reduction}の九列の完全核を
+$x=y=z=t$ に制限し、残る共通分母 $t$ を全列に掛けて払う。これは $t\ne0$ の全域で正則な枠である。
+$C$ を得られた十二次交代行列、$P$ を六次対称ブロックの Pfaffian、
+$Q_\alpha$ を $495$ 個の八次主 Pfaffian とする。
+それぞれが持つ $t$ の最大の共通冪を除いたものを
+$P',Q'_\alpha$ と書く。九つの核座標は $v_0,\ldots,v_8$ とする。
+元の第一、第二核座標は同節の二つのトップ成分に対応する。
+固定計算は有理多項式環上で
+\[
+  tP'v_j=\sum_{\alpha,\ 0\le e\le2}c_{j,\alpha,e}\,t^e Q'_\alpha
+  \qquad (j=0,1)
+\]
+を全係数で検査する。各式の非零重みは $905$ 個である。
+階数六なら全 $Q'_\alpha=0$、対称ブロック可逆なら $P'\ne0$ なので
+$v_0=v_1=0$ となる。引用節のトップ三辺の関係から $K=0$ であり、
+同節の三つの射影旗の排除に矛盾する。これで $t$ の全ての非零閉値を尽くす。
+
+固定検算は \path{code/verify_scalar_quarter_onepoint_direct306_symmetric_fermat_empty.py}、
+二つの有理係数表は \path{certificates/scalar_quarter_onepoint_direct306_symmetric_fermat_empty.json.gz} である。
+\end{proof}

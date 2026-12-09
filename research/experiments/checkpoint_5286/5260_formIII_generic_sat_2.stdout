@@ -1,0 +1,91 @@
+
+Legend for f4 information
+--------------------------------------------------------
+deg       current degree of pairs selected in this round
+sel       number of pairs selected in this round
+pairs     total number of pairs in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current f4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  4       6      22      13 x 961        47.52%        6 new       0 zero         0.00 | 0.00         
+      0.00 | 0.00         
+  2  compute kernel      21 x 892        49.50%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.00 | 0.00         
+  5      36      36     173 x 3531       15.14%       36 new       0 zero         0.02 | 0.02         
+  3  compute kernel     205 x 4020       22.55%        normal form time           0.00 | 0.00         
+                                                       3 new kernel elements
+                                                       3 new       0 zero         0.02 | 0.02         
+  3       2      54      29 x 312        18.20%        2 new       0 zero         0.00 | 0.00         
+  3  compute kernel     884 x 5001        1.65%        normal form time           0.01 | 0.01         
+                                                       0 new kernel elements      0.03 | 0.03         
+  4      20      58     243 x 1313        8.10%       17 new       3 zero         0.00 | 0.00         
+  5     103     105    1150 x 4174        7.03%       60 new      43 zero         0.04 | 0.04         
+  6     310     311    4294 x 11349       5.30%      154 new     156 zero         0.68 | 0.68         
+  4  compute kernel    3800 x 14669       5.85%        normal form time           0.23 | 0.23         
+                                                      22 new kernel elements
+                                                      22 new       0 zero         0.45 | 0.45         
+  4     109     843     451 x 1262       14.99%      100 new       9 zero         0.02 | 0.02         
+  4  compute kernel    8537 x 15067       2.19%        normal form time           0.33 | 0.33         
+                                                       0 new kernel elements      0.50 | 0.50         
+  5     702     860    2580 x 3803       11.88%      389 new     313 zero         0.62 | 0.62         
+  6    3581    3592   11075 x 10163       6.37%      546 new    3035 zero         6.22 | 6.22         
+  7    5248    5266   25222 x 22948       2.27%      227 new    5021 zero        11.30 | 11.30        
+  8    2167    2172   45436 x 46582       1.02%       85 new    2082 zero         9.84 | 9.84         
+  5  compute kernel   30873 x 36868       1.24%        normal form time           4.96 | 4.96         
+                                                    1087 new kernel elements
+                                                    1087 new       0 zero         7.13 | 7.13         
+  3     144    4815     460 x 356         9.29%        0 new     144 zero         0.00 | 0.00         
+  4    2776    4671    3949 x 1218        2.50%        0 new    2776 zero         0.02 | 0.02         
+  5    1033    1895    3815 x 2809        3.67%        0 new    1033 zero         0.02 | 0.02         
+  6     550     862    2897 x 2363        6.48%        0 new     550 zero         0.02 | 0.02         
+  7     227     312    2649 x 2433        3.48%        0 new     227 zero         0.01 | 0.01         
+  8      85      85    3116 x 3043        1.13%        0 new      85 zero         0.01 | 0.01         
+  8  compute kernel    6910 x 6860        0.08%        normal form time           0.00 | 0.00         
+                                                     162 new kernel elements
+                                                     162 new       0 zero         0.36 | 0.36         
+  2      75     849     151 x 78          9.09%        0 new      75 zero         0.00 | 0.00         
+  3     359     774     661 x 304         1.46%        0 new     359 zero         0.00 | 0.00         
+  4     415     415     785 x 370         0.99%        0 new     417 zero         0.00 | 0.00         
+  8  compute kernel      25 x 26          8.65%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.00 | 0.00         
+  8  compute kernel      12 x 13         15.38%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.00 | 0.00         
+  8  compute kernel      14 x 15         13.33%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.00 | 0.00         
+  8  compute kernel      16 x 17         11.76%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.00 | 0.00         
+------------------------------------------------------------------------------------------------------
+reduce final basis       11 x 14         19.48%                                   0.00 | 0.00         
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)       37.34 sec
+overall(cpu)           37.33 sec
+select                  0.64 sec   1.7%
+symbolic prep.          1.85 sec   5.0%
+update                  2.72 sec   7.3%
+convert                 0.13 sec   0.3%
+linear algebra         31.73 sec  85.0%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                    11
+#terms in basis                  30
+#pairs reduced                17948
+#GM criterion               4217557
+#redundant elements            2900
+#rows reduced                 38379
+#zero reductions              16328
+max. matrix data              45436 x 46582 (1.023%)
+max. symbolic hash table size  2^16
+max. basis hash table size     2^19
+-----------------------------------------
+

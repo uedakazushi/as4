@@ -1,0 +1,689 @@
+{
+  "status": "LOW_DEGREE_FINITE_PROPOSALS_QQ_RECONSTRUCTED_AND_INDEPENDENT_ALL_SOURCE_ANCHOR_ZZ_CHECKED_FULL_AUGMENTED_PENDING",
+  "actual_frame_all_values_independently_match_finite_point": true,
+  "records": [
+    {
+      "candidate_index": 0,
+      "support": 6,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 0
+        },
+        {
+          "degree": 2,
+          "samples": 13,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 0,
+        "rows": [
+          16847104,
+          33620224,
+          34607104,
+          68736323584,
+          1099530502144,
+          17592203870224
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236
+        ],
+        "degree": 2,
+        "coefficients": [
+          "2",
+          "1",
+          "-k",
+          "1",
+          "-2*k*tau",
+          "2"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 5,
+        "all_actual_augmented_columns_checked": false
+      }
+    },
+    {
+      "candidate_index": 1,
+      "support": 8,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 0
+        },
+        {
+          "degree": 2,
+          "samples": 12,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 1,
+        "rows": [
+          17826049,
+          269488384,
+          286261504,
+          68737302529,
+          68988964864,
+          69005737984,
+          1099530502144,
+          17592203870224
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256
+        ],
+        "degree": 2,
+        "coefficients": [
+          "4*tau",
+          "-4*tau",
+          "-2*tau",
+          "2*tau",
+          "-2*tau",
+          "-tau",
+          "4*k*tau",
+          "-4"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 7,
+        "all_actual_augmented_columns_checked": false
+      }
+    },
+    {
+      "candidate_index": 2,
+      "support": 10,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 2,
+        "rows": [
+          16847104,
+          17826049,
+          33620224,
+          34607104,
+          269488384,
+          286261504,
+          68736323584,
+          68737302529,
+          68988964864,
+          69005737984
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256,
+          257,
+          258
+        ],
+        "degree": 1,
+        "coefficients": [
+          "4",
+          "4*tau",
+          "2",
+          "-2*k",
+          "-4*tau",
+          "-2*tau",
+          "2",
+          "2*tau",
+          "-2*tau",
+          "-tau"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 9,
+        "all_actual_augmented_columns_checked": false
+      }
+    },
+    {
+      "candidate_index": 3,
+      "support": 22,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 0
+        },
+        {
+          "degree": 2,
+          "samples": 12,
+          "nullity": 0
+        },
+        {
+          "degree": 3,
+          "samples": 16,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 3,
+        "rows": [
+          4295037184,
+          4295098624,
+          8589934624,
+          8589938704,
+          8590000144,
+          8590004224,
+          8590065664,
+          8590983424,
+          8858370064,
+          8858374144,
+          8858435584,
+          12901679104,
+          73014509584,
+          73014513664,
+          73014575104,
+          73282879504,
+          73282945024,
+          77310459904,
+          17592186175744,
+          17596481081344,
+          17596749512704,
+          17600776044544
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256,
+          257,
+          258,
+          261,
+          267,
+          294,
+          306,
+          333,
+          334,
+          336,
+          341,
+          353,
+          367,
+          384,
+          385
+        ],
+        "degree": 3,
+        "coefficients": [
+          "4*k^2*tau + 2*k*tau",
+          "2*k*tau",
+          "2*k^3 + 8*k^2 + 8*k",
+          "4*k^3 + 10*k^2 + 4*k",
+          "2*k^2 + 4*k",
+          "4*k^2 + 2*k",
+          "2*k",
+          "-2*k^2*tau",
+          "-2*k^2 - 4*k",
+          "-4*k^2 - 2*k",
+          "-2*k",
+          "-k^2",
+          "k^2*tau + 2*k*tau",
+          "2*k^2*tau + k*tau",
+          "k*tau",
+          "-k^2*tau - 2*k*tau",
+          "-k*tau",
+          "-k^2*tau",
+          "4*k*tau + 2*tau",
+          "8*k^2 + 8*k + 2",
+          "-4*k - 2",
+          "2*k^2 + 5*k + 2"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 21,
+        "all_actual_augmented_columns_checked": false
+      }
+    },
+    {
+      "candidate_index": 4,
+      "support": 27,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 0
+        },
+        {
+          "degree": 2,
+          "samples": 12,
+          "nullity": 0
+        },
+        {
+          "degree": 3,
+          "samples": 16,
+          "nullity": 0
+        },
+        {
+          "degree": 4,
+          "samples": 21,
+          "nullity": 0
+        },
+        {
+          "degree": 5,
+          "samples": 27,
+          "nullity": 0
+        },
+        {
+          "degree": 6,
+          "samples": 35,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 4,
+        "rows": [
+          4114,
+          4294967314,
+          4294971409,
+          4295032834,
+          4295036929,
+          4295041024,
+          4296015874,
+          4296019969,
+          8589934609,
+          8589938704,
+          8590004224,
+          8590983169,
+          8590983424,
+          8590987264,
+          8858370064,
+          8858374144,
+          8858435584,
+          12901679104,
+          73014509569,
+          73282879504,
+          73282945024,
+          77310459904,
+          17592187093009,
+          17592455528464,
+          17596481081344,
+          17596749512704,
+          17600776044544
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256,
+          257,
+          258,
+          261,
+          267,
+          294,
+          306,
+          333,
+          334,
+          336,
+          341,
+          353,
+          367,
+          384,
+          385,
+          393,
+          401,
+          402,
+          403,
+          407
+        ],
+        "degree": 6,
+        "coefficients": [
+          "16*k^3*tau^2 + 32*k^2*tau^2",
+          "8*k^4*tau + 48*k^3*tau + 8*k^2*tau^2 + 96*k^2*tau + 64*k*tau",
+          "-8*k^4*tau - 32*k^3*tau - 32*k^2*tau",
+          "8*k^3*tau + 32*k^2*tau + 32*k*tau",
+          "-8*k^3*tau - 16*k^2*tau",
+          "8*k^3*tau",
+          "-8*k^3*tau^2 - 16*k^2*tau^2",
+          "8*k^3*tau^2",
+          "-4*k^3*tau - 8*k^2*tau",
+          "4*k^5 + 24*k^4 + 4*k^3*tau + 48*k^3 + 32*k^2",
+          "4*k^4 + 16*k^3 + 16*k^2",
+          "4*k^4*tau + 16*k^3*tau + 16*k^2*tau",
+          "-4*k^3*tau^2",
+          "-4*k^4*tau - 8*k^3*tau",
+          "-2*k^5 - 16*k^4 + 2*k^3*tau - 48*k^3 + 4*k^2*tau - 64*k^2 - 32*k",
+          "-4*k^5 - 26*k^4 + 4*k^3*tau - 60*k^3 + 2*k^2*tau - 56*k^2 - 16*k",
+          "-2*k^4 - 12*k^3 + 2*k^2*tau - 24*k^2 - 16*k",
+          "2*k^3*tau",
+          "2*k^4*tau + 12*k^3*tau + 2*k^2*tau^2 + 24*k^2*tau + 16*k*tau",
+          "2*k^3*tau^2 + 4*k^2*tau^2",
+          "-k^4*tau - 6*k^3*tau + k^2*tau^2 - 12*k^2*tau - 8*k*tau",
+          "2*k^3*tau^2",
+          "8*k^5*tau + 64*k^4*tau + 8*k^3*tau^2 + 192*k^3*tau + 16*k^2*tau^2 + 256*k^2*tau + 128*k*tau",
+          "-4*k^5*tau - 32*k^4*tau - 4*k^3*tau^2 - 96*k^3*tau - 8*k^2*tau^2 - 128*k^2*tau - 64*k*tau",
+          "8*k^4 + 36*k^3 + 48*k^2 + 16*k",
+          "-4*k^4 - 26*k^3 + 4*k^2*tau - 60*k^2 + 2*k*tau - 56*k - 16",
+          "2*k^4 + 12*k^3 - 2*k^2*tau + 24*k^2 + 16*k"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 26,
+        "all_actual_augmented_columns_checked": false
+      }
+    },
+    {
+      "candidate_index": 5,
+      "support": 30,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 0
+        },
+        {
+          "degree": 2,
+          "samples": 12,
+          "nullity": 0
+        },
+        {
+          "degree": 3,
+          "samples": 16,
+          "nullity": 0
+        },
+        {
+          "degree": 4,
+          "samples": 21,
+          "nullity": 0
+        },
+        {
+          "degree": 5,
+          "samples": 27,
+          "nullity": 0
+        },
+        {
+          "degree": 6,
+          "samples": 34,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 5,
+        "rows": [
+          69889,
+          4294967314,
+          4294971409,
+          4295032834,
+          4295036929,
+          4295041024,
+          4296015874,
+          4296019969,
+          4296020224,
+          4563406849,
+          8589934609,
+          8589938704,
+          8590004224,
+          8590983169,
+          8590983424,
+          8590987264,
+          8858370064,
+          8858374144,
+          8858435584,
+          12901679104,
+          68719546369,
+          73014509569,
+          73015496704,
+          73282945024,
+          77310459904,
+          17592187093009,
+          17592455528464,
+          17596481081344,
+          17596749512704,
+          17600776044544
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256,
+          257,
+          258,
+          261,
+          267,
+          294,
+          306,
+          333,
+          334,
+          336,
+          341,
+          353,
+          367,
+          384,
+          385,
+          393,
+          401,
+          402,
+          403,
+          407,
+          413,
+          414,
+          420
+        ],
+        "degree": 6,
+        "coefficients": [
+          "16*k^3*tau^2 + 32*k^2*tau^2",
+          "16*k^4*tau + 96*k^3*tau + 8*k^2*tau^2 + 192*k^2*tau + 128*k*tau",
+          "-16*k^4*tau - 64*k^3*tau - 64*k^2*tau",
+          "16*k^3*tau + 64*k^2*tau + 64*k*tau",
+          "-16*k^3*tau - 32*k^2*tau",
+          "8*k^3*tau",
+          "-16*k^3*tau^2 - 32*k^2*tau^2",
+          "8*k^3*tau^2",
+          "8*k^4*tau^2 + 16*k^3*tau^2",
+          "-8*k^3*tau^2 - 16*k^2*tau^2",
+          "-8*k^3*tau - 16*k^2*tau",
+          "8*k^5 + 48*k^4 + 4*k^3*tau + 96*k^3 + 64*k^2",
+          "8*k^4 + 32*k^3 + 32*k^2",
+          "8*k^4*tau + 32*k^3*tau + 32*k^2*tau",
+          "-4*k^3*tau^2",
+          "-8*k^4*tau - 16*k^3*tau",
+          "-4*k^5 - 32*k^4 + 2*k^3*tau - 96*k^3 + 4*k^2*tau - 128*k^2 - 64*k",
+          "-8*k^5 - 52*k^4 + 4*k^3*tau - 120*k^3 + 2*k^2*tau - 112*k^2 - 32*k",
+          "-4*k^4 - 24*k^3 + 2*k^2*tau - 48*k^2 - 32*k",
+          "2*k^3*tau",
+          "-8*k^3*tau^2 - 16*k^2*tau^2",
+          "4*k^4*tau + 24*k^3*tau + 2*k^2*tau^2 + 48*k^2*tau + 32*k*tau",
+          "-4*k^4*tau^2 - 8*k^3*tau^2",
+          "-2*k^4*tau - 12*k^3*tau + k^2*tau^2 - 24*k^2*tau - 16*k*tau",
+          "2*k^3*tau^2",
+          "16*k^5*tau + 128*k^4*tau - 8*k^3*tau^2 + 384*k^3*tau - 16*k^2*tau^2 + 512*k^2*tau + 256*k*tau",
+          "-8*k^5*tau - 64*k^4*tau + 4*k^3*tau^2 - 192*k^3*tau + 8*k^2*tau^2 - 256*k^2*tau - 128*k*tau",
+          "16*k^4 + 72*k^3 + 96*k^2 + 32*k",
+          "-8*k^4 - 52*k^3 + 4*k^2*tau - 120*k^2 + 2*k*tau - 112*k - 32",
+          "4*k^4 + 24*k^3 - 2*k^2*tau + 48*k^2 + 32*k"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 29,
+        "all_actual_augmented_columns_checked": false
+      }
+    },
+    {
+      "candidate_index": 6,
+      "support": 31,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 0
+        },
+        {
+          "degree": 2,
+          "samples": 12,
+          "nullity": 0
+        },
+        {
+          "degree": 3,
+          "samples": 16,
+          "nullity": 0
+        },
+        {
+          "degree": 4,
+          "samples": 21,
+          "nullity": 0
+        },
+        {
+          "degree": 5,
+          "samples": 27,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 6,
+        "rows": [
+          73729,
+          4294967314,
+          4294971409,
+          4295032834,
+          4295098624,
+          4296016129,
+          8589934624,
+          8589938704,
+          8590000144,
+          8590004224,
+          8590065664,
+          8590983169,
+          8590983424,
+          8858370064,
+          8858374144,
+          8858435584,
+          12901679104,
+          73014509569,
+          73014509584,
+          73014513664,
+          73014575104,
+          73015492609,
+          73282879504,
+          73282945024,
+          77310459904,
+          17592186175744,
+          17592187093009,
+          17592455528464,
+          17596481081344,
+          17596749512704,
+          17600776044544
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256,
+          257,
+          258,
+          261,
+          267,
+          294,
+          306,
+          333,
+          334,
+          336,
+          341,
+          353,
+          367,
+          384,
+          385,
+          393,
+          401,
+          402,
+          403,
+          407,
+          413,
+          414,
+          420,
+          430
+        ],
+        "degree": 5,
+        "coefficients": [
+          "32*k^3*tau + 16*k^2*tau",
+          "16*k^3*tau + 40*k^2*tau + 16*k*tau",
+          "16*k^3*tau + 8*k^2*tau",
+          "16*k^2*tau + 8*k*tau",
+          "8*k^2*tau",
+          "-16*k^3*tau^2 - 8*k^2*tau^2",
+          "8*k^4 + 32*k^3 + 32*k^2",
+          "24*k^4 + 60*k^3 + 24*k^2",
+          "8*k^3 + 16*k^2",
+          "24*k^3 + 12*k^2",
+          "8*k^2",
+          "8*k^3*tau + 4*k^2*tau",
+          "-8*k^3*tau",
+          "-4*k^4 - 26*k^3 - 40*k^2 - 8*k",
+          "-8*k^4 + 8*k^3*tau - 40*k^3 + 4*k^2*tau - 26*k^2 - 4*k",
+          "-4*k^3 - 18*k^2 - 4*k",
+          "-4*k^3",
+          "4*k^3*tau + 10*k^2*tau + 4*k*tau",
+          "4*k^3*tau + 8*k^2*tau",
+          "16*k^3*tau + 8*k^2*tau",
+          "4*k^2*tau",
+          "8*k^3*tau^2 + 4*k^2*tau^2",
+          "-4*k^3*tau - 8*k^2*tau",
+          "-2*k^3*tau - 9*k^2*tau - 2*k*tau",
+          "-4*k^3*tau",
+          "16*k^2*tau + 8*k*tau",
+          "16*k^4*tau + 72*k^3*tau + 96*k^2*tau + 32*k*tau",
+          "-8*k^4*tau - 36*k^3*tau - 48*k^2*tau - 16*k*tau",
+          "48*k^3 + 48*k^2 + 12*k",
+          "-8*k^3 - 40*k^2 - 26*k - 4",
+          "12*k^3 + 30*k^2 + 12*k"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 30,
+        "all_actual_augmented_columns_checked": false
+      }
+    }
+  ],
+  "seconds": 17.96052587698796,
+  "scope": "Source-anchor proposals only. Need every actual source AND target integer row identity before projection or AS conclusion."
+}

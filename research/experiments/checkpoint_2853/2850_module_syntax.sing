@@ -1,0 +1,8 @@
+ring R=(1009,xi,eta),(t),dp;
+short=0;
+module M=gen(1)+xi*gen(2),eta*gen(1)+gen(2);
+module G=std(M);
+G;
+vector V=gen(1)+2*gen(2);
+reduce(V,G);
+quit;

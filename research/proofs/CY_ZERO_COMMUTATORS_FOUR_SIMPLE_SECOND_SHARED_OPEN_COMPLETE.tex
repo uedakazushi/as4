@@ -1,0 +1,133 @@
+\clearpage
+\section{四単純基点型の第二非零共有係数chartの開部分}
+\label{sec:cy-zero-commutators-four-simple-second-shared-open-complete}
+引き続き(FS1)--(FS2)を用いる。今回は
+\[
+ x_0x_1x_5\ne0,\qquad x_3=x_4=0,\qquad
+ x_0x_2-x_1^2\ne0
+ \tag{FO1}
+\]
+の全chartと、その全monomial軌道を扱う。
+最後の行列式が零の境界、および$x_5=0$は本節の対象に含めない。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-second-shared-open-complete}
+(FO1)の全対象は、次の二パラメータ族$H_{\lambda,p}$で尽くされる。
+\[
+ \begin{gathered}
+ x_0=x_1=x_5=1,\quad x_2=p,\quad x_9=(\lambda^2-1)/16,\\
+ x_{14}=\frac{\lambda^2}{16(p-1)},\qquad
+ x_{19}=-\frac{\lambda}{16(p-1)},\qquad
+ x_{20}=\frac{p}{16(p-1)},\qquad g=1/8,\\
+ \lambda\ne0,-1,\qquad p\ne1,
+ \end{gathered}
+ \tag{FO2}
+\]
+記載のない$x_i$は零である。
+全許容値でKoszulかつ四次元CY型AS正則であり、Hilbert級数は$(1-z)^{-4}$である。
+全同型条件は
+\[
+ H_{\lambda,p}\simeq H_{\lambda',p'}
+ \quad\Longleftrightarrow\quad
+ p'=p,\quad \lambda'\in\{\lambda,\lambda^{-1}\}
+ \tag{FO3}
+\]
+である。
+全次数付き自己同型群の単位連結成分は$\mathbb G_m$であり、成分数は
+\[
+\begin{array}{c|cc}
+ &\lambda\ne1&\lambda=1\\ \hline
+ p\ne0&4&8\\
+ p=0&2&4
+\end{array}
+\tag{FO4}
+\]
+となる。
+前節の一覧との重複は$H_{\lambda,0}\simeq F^1_\lambda$だけであり、
+$p\ne0$では前節の全族と非同型である。
+全群の行列表示は(FO7)で与える。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全係数の消去}
+三つの非零係数$x_0,x_1,x_5$の対角重みは独立であるため、
+代数閉体上で三つとも1に規格化できる。
+このとき$p=x_2$、(FO1)の行列式条件は$p\ne1$となる。
+全残余行列$D$の消去では$\lambda,\lambda+1,p-1$以外の非定数量を割らない。
+$q=x_{10},u=x_6,v=x_7$を残すと、消去式から
+$x_{11}=-\lambda x_{15}$を得て、残余イデアルに
+\[
+ q(u-v),\qquad q(pu-v)
+ \tag{FO5}
+\]
+が含まれる。
+$q\ne0$なら$p\ne1$により$u=v=0$となる。
+これを残余式へ代入し、$q\lambda(\lambda+1)(p-1)$で飽和すると
+単位イデアルになる。従って$q=0$である。
+$q=0$側では残余式が$u=v=0$を強制し、
+残りの全係数がちょうど(FO2)となる。
+検証書には全単元pivot、残余式、(FO5)のイデアル所属、
+飽和による矛盾、および$q=0$側の全消去を保存した。
+(FO2)を元の$D$へ代入すると全成分が零になるため、逆向きの存在条件も満たす。
+
+\paragraph{全許容値の正則性}
+双対$E$の次数別次元は$(1,4,6,4,1,0)$である。
+次の右イデアル族がKoszul filtrationとなる。
+\[
+ 0,\quad (a),\quad(d),\quad(a,b),\quad(b,d),\quad
+ (a,b,c),\quad(b,c,d),\quad E_+.
+ \tag{FO6}
+\]
+具体的には$(0:a)=(a),(0:d)=(d)$、
+$((a):b)=(b,d),\ ((d):b)=(a,b)$、
+$((a,b):c)=(b,c,d),\ ((b,d):c)=(a,b,c)$、
+$((a,b,c):d)=E_+$である。
+この定義ではcolonの参照に循環があってもよい。
+各イデアルの一つ少ない生成元への帰着、colonの一次生成性、
+包含と全次数の次元を確認している。
+全計算は$\lambda,\lambda+1,p-1$だけを反転する局所化環上で行う。
+Frobenius対合の三つの行列式は、選んだ基底で
+\[
+ -1/16,\qquad-\lambda^2/16,\qquad-1/16
+\]
+となり、全許容値で非零である。
+従って有限双対判定からKoszul性、AS正則性と所要Hilbert級数を得る。
+特に$p=0$および$\lambda=1$を一般点の議論から除外していない。
+CY性は元の反巡回テンソルによる。
+
+\paragraph{同型と自己同型の全体}
+共有係数の非零支持は、全許容値でちょうど$\{x_1,x_{19}\}$である。
+従って全monomial同型の置換部分は$1,(bc),(ad),(ad)(bc)$に限られる。
+これらは$p$を固定し、$\lambda$には順に
+$\lambda,1/\lambda,1/\lambda,\lambda$として作用する。
+変換後の係数を$x_i^\sigma$と書き、
+$\beta=x_1^\sigma,b_0=x_0^\sigma,b_5=x_5^\sigma$と置く。
+$b_0\ne0$なら、全規格化は
+\[
+ u\operatorname{diag}\left(1,\frac{z\beta}{b_0},z,\beta\right)P_\sigma,
+ \qquad z^2=b_0b_5,\quad u\ne0
+ \tag{FO7}
+\]
+で与えられる。
+$b_0,b_5,\beta$はいずれも非零なので、$z$にはちょうど二つの選択がある。
+この規格化後に混合行列全体が(FO2)の変換先と一致することを検算した。
+
+$(ad)$では$b_0=-\lambda/(16(p-1))\ne0$であり、
+全域で$\lambda\leftrightarrow1/\lambda$が実現する。
+従って(FO3)は十分でもある。
+$p\ne0$では四置換全てで$b_0\ne0$、
+$p=0$では$(bc),(ad)(bc)$の二つだけが$b_0=0$になる。
+さらに$\lambda$を固定する置換を選ぶと、
+$\lambda\ne1$と$\lambda=1$に応じて(FO4)の個数となる。
+ここで$\lambda=-1$はもともと許容域外である。
+(FO7)で$\lambda$を固定する全ての$\sigma,z$と全ての$u$を取れば、全自己同型群を得る。
+
+$p=0$に$(bc)$を施し、さらに
+$\operatorname{diag}(1,1/\lambda,1/\lambda,1/\lambda)$を施すと、
+前節の$F^1_{1/\lambda}$になる。
+$p\ne0$の場合、許される四置換の全てで$x_0$は非零のままなので、
+前節の$x_0=0$表示へ移ることはない。
+これで重複の必要十分条件も決まる。
+\end{proof}
+
+全有限計算は対応するPython検証器とJSON計算証明書に保存した。
+行列式が消える境界は定理\ref{thm:cy-zero-commutators-four-simple-general-boundary-complete}で扱う。

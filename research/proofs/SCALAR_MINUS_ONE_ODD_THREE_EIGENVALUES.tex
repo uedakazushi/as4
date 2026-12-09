@@ -1,0 +1,160 @@
+\subsection{スカラー中山 $-I$、一交換子、奇作用素の三固有値型の完全分類}
+\label{subsec:scalar-minus-one-odd-three-eigenvalues}
+
+$V=U\oplus kp\oplus kq$、$\dim U=2$ とし、
+反転奇作用素を、スカラー平行移動とトップの正規化によって
+$T|_U=0$, $Tp=\mu p$, $Tq=\nu q$、$\mu\nu(\mu-\nu)\ne0$ とする。
+以下の形と条件が、この型の一交換子の全代数を与える。
+$\Delta=\mu-\nu$、$h,t\in k$、$X,Y,Z\in\mathfrak{sl}(U)$ と取る。
+\[
+ 4h^2\ne\Delta^2,\qquad (4h^2+\Delta^2)t=0 .
+\]
+行列に関する許容値は次の通りである。
+\begin{itemize}
+\item $\mu+\nu\ne0$ なら $X^2=(\mu\nu+h^2)I$、
+$Y=Z=0$ とする。ただし $4h^2=-(\mu+\nu)^2$ のときは
+$XY=dY$, $XZ=dZ$, $d=h(\mu-\nu)/(\mu+\nu)$ とする任意の $Y,Z$ を許す。
+このとき $d\ne0$ で、$Y,Z$ は $X$ の $-d$ 固有線から $d$ 固有線への写像の倍数である。
+\item $\nu=-\mu$, $h\ne0$ なら $X^2=(h^2-\mu^2)I$, $Y=Z=0$ とする。
+\item $\nu=-\mu$, $h=0$ なら $YZ=ZY$, $XY+YX=XZ+ZX=0$,
+$X^2-YZ=-\mu^2I$ とする。
+\end{itemize}
+
+$U$ の基底 $x,y$ および $P=\langle p,q\rangle$ の表示基底に対し、
+$J=\epsilon_U\otimes\epsilon_P$、$\epsilon_{12}=1$, $\epsilon_{21}=-1$、
+$K=I\otimes\operatorname{diag}(\mu,\nu)$ とする。
+$U\otimes P$ 上の作用素 $M$ は、$P$ をブロック番号として
+$\left(\begin{smallmatrix}X&Y\\Z&-X\end{smallmatrix}\right)$ とする。
+$Q_{ab}=ab+ba$, $F_{ab}=ab-ba$ と書き、
+$Q_{UP},F_{UP}$ をそれぞれ $(xp,xq,yp,yq)$ の順に置く。
+生成元は $x,y,p,q$、六次元の関係空間は、次の行列表現の像である。
+行・列の順序は $(F_{xy},Q_{UP},F_{UP},Q_{pq},F_{pq})$ とする。
+\[
+ \mathcal W=
+ \begin{pmatrix}
+ 0&0&0&\Delta&-2h\\
+ 0&J(M+hI)&KJ&0&0\\
+ 0&JK&J(M-hI)&0&0\\
+ \Delta&0&0&t&0\\
+ -2h&0&0&0&t
+ \end{pmatrix}.
+\]
+全許容値で Koszul AS 正則、大域次元四、所定の Hilbert 級数を持つ。
+
+\paragraph{トップの全成分と階数.}
+第\ref{sec:scalar-minus-four-commutators}節の奇成分の表示より、
+交代側から対称側への像は $U\mathbin{\odot} P+kQ_{pq}$ で階数五であり、
+一交換子なのでこれが関係の対称射影全体である。よって偶成分の対称ブロックは
+この五空間の対称平方に入る。混合四空間上の対称形式は $JM+hJ$ と一意に書ける。
+$JM$ は二つの $U$ 添字、二つの $P$ 添字の各組で対称であり、
+これは $M\in\mathfrak{sl}(U)\otimes\mathfrak{sl}(P)$ と同値である。
+残る対称成分を $e\in U\otimes P$ と $t$ とする。偶成分の曲率と奇成分の
+$\operatorname{sgn}(abcd)(T_a-T_b+T_c-T_d)$ を加えると上の行列の形になり、
+$e$ が未消去の段階ではさらに
+$(Q_{UP},Q_{pq})$ 成分が $e$、
+$(F_{UP},F_{pq})$ 成分が $D e$、$D=I\otimes\operatorname{diag}(-1,1)$
+（およびその転置）となる。他の五方向は全て零である。
+
+混合八次ブロックを $N$ とする。$KJ$ は可逆である。
+$F_{xy}$ と最後の二方向との対応でさらに二方向を消去できるので
+$\operatorname{rank}\mathcal W=6$ には $\operatorname{rank}N=4$ が必要である。
+後者は、$\widehat K=J^{-1}KJ=I\otimes\operatorname{diag}(\nu,\mu)$ として
+\[
+ (M-hI)\widehat K^{-1}(M+hI)=K
+\]
+と同値である。対角二式は
+$X^2+(\nu/\mu)YZ-h^2I=\mu\nu I$,
+$X^2+(\mu/\nu)ZY-h^2I=\mu\nu I$ となる。
+$X^2$ はスカラーであり $\operatorname{tr}(YZ)=\operatorname{tr}(ZY)$ なので、
+$YZ=ZY$ はスカラーで、$\mu+\nu\ne0$ では零である。
+非対角二式でトレースを取ると $\operatorname{tr}(XY)=\operatorname{tr}(XZ)=0$ となり、
+これらは $(\mu+\nu)XY=h\Delta Y$、$(\mu+\nu)XZ=h\Delta Z$ に帰着する。
+$Y$ または $Z$ が非零で $\mu+\nu\ne0$ なら
+$h^2\Delta^2=(\mu+\nu)^2(\mu\nu+h^2)$、すなわち上記の共鳴条件を得る。
+逆向きに三種類の表示はすべてこの行列積を満たす。
+
+$N$ の像は二つの四空間の間のグラフ $(v,Gv)$ で
+$G=J(M-hI)(KJ)^{-1}$ である。未消去の最後の方向の条件は
+$2h G e=\Delta De$ となる。$Y=Z=0$ または共鳴条件の場合には
+$X,Y,Z$ を同時に上三角化できる。対応する $U$ の二段階の旗に関し、
+$G$ の対角係数は $(m-h)/\mu_j$、$\mu_j\in\{\mu,\nu\}$、
+$m^2=\mu\nu+h^2$ である（$J$ は双対の旗を与える）。
+$2h(m-h)=\Delta\epsilon_j\mu_j$、$(\epsilon_p,\epsilon_q)=(-1,1)$ を
+平方して $m^2$ を入れると $4h^2=\Delta^2$ となる。
+したがって二側域では $e=0$ である。残る $\mu+\nu=h=0$ の場合も
+$\Delta D$ が可逆なので同様である。最後の二方向で $(2h,\Delta)$ を
+代入した値は $(4h^2+\Delta^2)t$ であり、これで階数六の全条件を得た。
+
+\paragraph{二側域の正則性.}
+$4h^2\ne\Delta^2$ なら $I\pm G$ は可逆である。
+上の三角形の場合、$m-h=\pm\mu_j$ から $2h=\pm\Delta$ が従う。
+$\mu+\nu=h=0$ では $\widehat K=-K$ なので
+$(K^{-1}M)^2=-I$、ゆえに $M\pm\widehat K$ が可逆である。
+従って混合四関係は全て $P U\longmapsto U P$ と整列できる。
+$\Delta Q_{pq}-2hF_{pq}$ は二側なので $qp$ を $pq$ に直せる。
+最後は $yx$ を $xy$ と $P^2$ の項へ直す規則である。
+これらは同一総次数でまず $U$ 個数、次に $P$ が $U$ に先行する対の数、
+最後に各ブロック内の逆順数を用いて降下する。
+混合整列で $U,P$ の添字が変わっても、第二の数が厳密に減る。
+三次では四つの独立なトップの一因子縮約が三次交差
+$(V\otimes R)\cap(R\otimes V)$ に入り、従って三次商の次元は少なくとも二十である。
+独立性は $R$ の対称射影の五形式が四生成元を全て支持することから従う
+（縮約の非零核があれば巡回性からトップは三空間の四乗に入る）。
+三次整列語も二十個なので全重なりが解消する。
+二次 PBW、Koszul 性と所定の Hilbert 級数が従う。
+双対の各次元は $1,4,6,4,1$ であり、
+トップの一対三、二対二平坦化の階数が四と六なので双対は Frobenius、
+巡回符号より中山は $-I$ である。
+
+\paragraph{一側境界の全排除.}
+$p,q$ の交換とトップ正規化で $\mu=1$, $2h=1-\nu$ とする。
+$\nu\ne-1$ では $X=\operatorname{diag}((1+\nu)/2,-(1+\nu)/2)$ にできる。
+$Y=Z=0$、または $\nu^2=-1$ で $Y,Z$ はともに下三角の
+$E_{21}$ の倍数である。全ての場合に
+\[
+ B=k\langle p,q,z\rangle/(p^2,q^2,pz,zq,qp)
+\]
+への全射があり、$p,q$ はそのまま、
+$x\mapsto(e_2p-e_3q)/(1-\nu)$、$y\mapsto z$ で定める
+（$e$ は $e_0,e_1,e_2,e_3$ の順）。
+実際、上の $2hGe=\Delta De$ で $e_0,e_1$ を消し、
+$(2h,\Delta)$ に沿う最後の Schur 補行列で $t$ を消すと、
+$\mathcal W$ の全列がこの商で零になる。$\nu=-i$ は $i$ の共役である。
+$\nu=-1$ では $X^2=0$, $Y=Z=0$。$X=E_{21}$ のとき
+$e_2=e_3=t=0$、同じ商への全射は
+$x\mapsto0$、$y\mapsto z-e_0p/2+e_1q/2$ である。
+$B$ では同じ長さの $zzz,zpq$ の任意の積が互いに異なる整列語なので
+指数成長となる。最後に $X=0$ のとき $t=e_0e_3-e_1e_2$ のみが条件である。
+二行二列に並べた $e$ に対し $G_0\in\operatorname{GL}(U)$ は左から
+$G_0/\det G_0$ として作用する。可逆な $e$ は一軌道で、$e=I$ の三次商次元は
+有理数上の消去で $22$ である。関係行列の列に対する三次関係行列の階数は
+特殊化で増大できないため、全 $e$ で三次元数は少なくとも $22$ となる。
+\path{code/verify_scalar_minus_one_odd_three_eigenvalues.py} は
+元の $16\times16$ テンソルを再構成し、全射の四つの残存二次語係数と
+最後の有理数上の次元を再現する。
+
+\paragraph{同型、単冪共役と中央化群.}
+$\mu=1$, $r=\nu$ に正規化する。固有値重複度から $U$ は内在的で、
+表示間の写像は $G_0\in\operatorname{GL}(U)$、$p\mapsto cp,q\mapsto fq$
+および任意の $p,q$ 交換の合成に限る。$S=G_0^{-\mathsf T}$ として、
+順序を保つ変換は $r,h$ を保ち
+\[
+ (X,Y,Z,t)\longmapsto
+ (SXS^{-1},\ (f/c)SYS^{-1},\ (c/f)SZS^{-1},\ cf\,t/\det G_0).
+\]
+純交換は
+$(r,h,X,Y,Z,t)\mapsto(1/r,h/r,-X/r,Z/r,Y/r,-t/r)$ となる。
+これらで移ることが同型の必要十分条件で、元データを固定するものが全次数付き自己同型群である。
+実際、巡回トップは同型でスカラー倍に移り、奇成分によりこの正規化は強制される。
+偶成分の $J$ の面積指標が行列の同時共役を与える。
+同型判定では $t$ が共に零か共に非零であれば、$f/c$ の指定後に積 $cf$ を自由に取れる。
+一つの非零比率 $f/c$ を変数とする三つの二次行列の intertwiner は $S$ に線型である。
+その核に行列式が恒等的に零でないかを、小行列式による一変数消去で判定できる。
+
+単冪元は交換を伴わず $c=f=1$ である。非自明な単冪行列の無跡中央化空間は
+一つの冪零線なので、上の方程式より存在条件は $h^2=-r$,
+$Y=Z=0$, $X^2=0$ である。この域で $r\ne-1$ なので交換は自己同型に含まれない。
+$X=0$ なら $G_0$ の全共役が可能で、非自明単冪は一共役類、
+その中央化群は上記全群のうち $G_0$ がその Jordan 行列と可換な部分群となる。
+$X\ne0$ なら $S=I+aX$ ($a\in k$) の全てが互いに異なる共役類で、
+中央化群はそれぞれ全群である。その他は恒等のみである。

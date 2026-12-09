@@ -1,0 +1,18 @@
+{
+  "status": "PASS_PURE_PROTECTED_SOURCE_E_ALL_INDEPENDENT_SYMPY_OUTPUT_IDENTITIES_AND_ACTUAL_DELETE_RESTORE",
+  "sympy_identities": 12,
+  "cases": [
+    "good",
+    "fresh_SHA_actual_coefficient_10",
+    "fresh_SHA_actual_coefficient_6000",
+    "ops_changed_new_SHA",
+    "wrong_input_SHA",
+    "missing_zstd_checksum",
+    "existing_restore_forbidden",
+    "actual_deleted_child_restored"
+  ],
+  "sources_unchanged": true,
+  "targets_all_unchanged": true,
+  "unknown_polynomial_inverse_used": false,
+  "gaussian_steps": 0
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "model": "empty_lopsided",
+    "quadrics": [
+      "a**2",
+      "b**2",
+      "c**2",
+      "d**2",
+      "a*b",
+      "a*c"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      1,
+      0,
+      0
+    ],
+    "affine_chart_lengths": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 10,
+    "SSimage_rank": 9,
+    "SS_Pfaffian": "0"
+  },
+  {
+    "model": "empty_crosssum",
+    "quadrics": [
+      "a**2",
+      "b**2",
+      "c**2",
+      "d**2",
+      "a*b + c*d",
+      "a*c + b*d"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      0,
+      0,
+      0
+    ],
+    "affine_chart_lengths": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 7,
+    "SSimage_rank": 6,
+    "SS_Pfaffian": "0"
+  },
+  {
+    "model": "empty_tiltedCI",
+    "quadrics": [
+      "a**2 + b*c",
+      "b**2 + c*d",
+      "a*d + c**2",
+      "a*b + d**2",
+      "a*b",
+      "a*c"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      0,
+      0,
+      0
+    ],
+    "affine_chart_lengths": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 6,
+    "SSimage_rank": 6,
+    "SS_Pfaffian": "0"
+  },
+  {
+    "model": "empty_crossgeneral",
+    "quadrics": [
+      "a**2",
+      "b**2",
+      "c**2",
+      "d**2",
+      "a*b + 2*c*d",
+      "a*c + 3*b*d"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      0,
+      0,
+      0
+    ],
+    "affine_chart_lengths": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 7,
+    "SSimage_rank": 6,
+    "SS_Pfaffian": "0"
+  },
+  {
+    "model": "one_monomial",
+    "quadrics": [
+      "a*b",
+      "a*c",
+      "a*d",
+      "b**2",
+      "c**2",
+      "d**2"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      2,
+      1,
+      1
+    ],
+    "affine_chart_lengths": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 13,
+    "SSimage_rank": 12,
+    "SS_Pfaffian": "v10*v11*v2 - v10*v3*v6 - v11*v4*v5 - v12*v2*v9 + v12*v3*v5 + v4*v6*v9"
+  },
+  {
+    "model": "one_coupled",
+    "quadrics": [
+      "a*b + b*c",
+      "a*c + b*d",
+      "a*d + c*d",
+      "b**2 + c*d",
+      "b*d + c**2",
+      "b*c + d**2"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      1,
+      1,
+      1
+    ],
+    "affine_chart_lengths": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 10,
+    "SSimage_rank": 10,
+    "SS_Pfaffian": "0"
+  },
+  {
+    "model": "one_other",
+    "quadrics": [
+      "a*b + c**2",
+      "a*c + b**2",
+      "a*d + c*d",
+      "b*c",
+      "b*d",
+      "d**2"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      1,
+      1,
+      1
+    ],
+    "affine_chart_lengths": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 10,
+    "SSimage_rank": 9,
+    "SS_Pfaffian": "0"
+  },
+  {
+    "model": "reduced2_A_m",
+    "quadrics": [
+      "a*b + c**2",
+      "a*c",
+      "a*d + c**2",
+      "b*c",
+      "b*d",
+      "d**2"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      2,
+      2,
+      2
+    ],
+    "affine_chart_lengths": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 12,
+    "SSimage_rank": 12,
+    "SS_Pfaffian": "v0*v1*v11 - v0*v10*v2 - v0*v10*v8 + v0*v11*v7 + v1*v3*v6 + v1*v4*v8 - v2*v3*v5 - v2*v4*v7 - v3*v5*v8 + v3*v6*v7"
+  },
+  {
+    "model": "reduced2_A_mp",
+    "quadrics": [
+      "a*b + c**2",
+      "a*c",
+      "a*d + c**2",
+      "b*c",
+      "b*d + c**2",
+      "d**2"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      2,
+      2,
+      2
+    ],
+    "affine_chart_lengths": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 12,
+    "SSimage_rank": 12,
+    "SS_Pfaffian": "-(2*v0**2*v1 - 2*v0**2*v11 + 2*v0**2*v3 - 2*v0*v1*v5 - 3*v0*v1*v7 - 2*v0*v1*v8 - 2*v0*v1*v9 + 2*v0*v10*v4 - 2*v0*v10*v8 - 2*v0*v11*v2 + 2*v0*v11*v4 + 2*v0*v11*v5 + 2*v0*v11*v7 - 2*v0*v3*v4 - 2*v0*v3*v5 - 3*v0*v3*v7 - 2*v0*v3*v8 - 2*v0*v3*v9 - 2*v1*v10*v6 - 2*v1*v11*v6 + v1*v5*v7 + 2*v1*v5*v9 + v1*v7**2 + v1*v7*v8 + 2*v1*v7*v9 + 2*v1*v8*v9 - 2*v10*v2*v8 - 2*v10*v3*v6 + 2*v11*v2*v5 + 2*v11*v2*v7 - 2*v11*v3*v6 + 2*v3*v4*v5 + 2*v3*v4*v7 + 2*v3*v4*v8 + v3*v5*v7 + 2*v3*v5*v9 + v3*v7**2 + v3*v7*v8 + 2*v3*v7*v9 + 2*v3*v8*v9)/2"
+  },
+  {
+    "model": "reduced2_A_nq",
+    "quadrics": [
+      "a*b + c**2",
+      "a*c",
+      "a*d + c*d",
+      "b*c",
+      "b*d + c*d",
+      "d**2"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      2,
+      2,
+      2
+    ],
+    "affine_chart_lengths": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 12,
+    "SSimage_rank": 11,
+    "SS_Pfaffian": "-(2*v0*v11*v4 + v0*v5*v6 + 2*v0*v6*v7 - 2*v1*v4*v9 + v1*v5*v6 + 2*v1*v6*v7 - v2*v3*v5 - 2*v2*v3*v7 + 2*v2*v4*v8 - v2*v5**2 - 2*v2*v5*v7)/2"
+  },
+  {
+    "model": "reduced2_A_mq",
+    "quadrics": [
+      "a*b + c**2",
+      "a*c",
+      "a*d + c**2",
+      "b*c",
+      "b*d + c*d",
+      "d**2"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      2,
+      2,
+      2
+    ],
+    "affine_chart_lengths": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 12,
+    "SSimage_rank": 12,
+    "SS_Pfaffian": "-(2*v0*v1*v11 - v0*v10*v3 - 2*v0*v10*v4 - 2*v0*v10*v5 + 2*v0*v10*v8 + v0*v11*v3 - 2*v0*v11*v5 - 2*v0*v11*v7 - v0*v3*v4 - 2*v0*v4**2 - 2*v0*v4*v5 + 2*v0*v4*v8 - 2*v1*v10*v7 + 2*v1*v11*v6 + v1*v3*v8 + 2*v1*v4*v8 + 2*v1*v5*v8 - 2*v1*v8**2 + 2*v1*v8*v9 + 2*v10*v2*v7 - 2*v10*v3*v6 - 2*v2*v3*v8 + 2*v2*v4*v7 - 2*v2*v8*v9 - v3**2*v8 + v3*v4*v7 + 2*v3*v5*v8 + 2*v3*v7*v8 - 2*v4*v5*v7 + 2*v4*v6*v9 - 2*v4*v7**2)/2"
+  },
+  {
+    "model": "fat2_A_mq",
+    "quadrics": [
+      "b**2 + c**2",
+      "a*c",
+      "a*d + c**2",
+      "b*c",
+      "b*d + c*d",
+      "d**2"
+    ],
+    "commutative_H0through5": [
+      1,
+      4,
+      4,
+      2,
+      2,
+      2
+    ],
+    "affine_chart_lengths": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "full_kernel_dimension": 12,
+    "SSimage_rank": 11,
+    "SS_Pfaffian": "-v0*v1*v11 + v0*v10*v3 - v0*v10*v8 + v0*v11*v7 - v0*v4*v8 - v0*v4*v9 + v1*v10*v7 - v1*v11*v6 - v1*v3*v8 + v1*v4*v7 + v1*v8**2 - v1*v8*v9 - v10*v2*v7 + v10*v3*v6 + v2*v3*v8 - v2*v4*v7 + v2*v8*v9 - v3*v7*v8 - v4*v6*v9 + v4*v7**2"
+  }
+]

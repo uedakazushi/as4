@@ -1,0 +1,354 @@
+{
+  "status": "PASS",
+  "scope": "Existence of one scalar +i,c0 AS-regular algebra with nonreduced length-four base scheme of type2+1+1;the minus sign follows by universal conjugation.",
+  "projection_quadrics": [
+    "b**2",
+    "a*c",
+    "a*d",
+    "b*c",
+    "b*d",
+    "c*d"
+  ],
+  "canonical_free_kernel_coordinates": {
+    "4": "1",
+    "7": "1",
+    "8": "1",
+    "11": "1",
+    "12": "1/2"
+  },
+  "relations": [
+    [
+      "0",
+      "I",
+      "0",
+      "0",
+      "-I",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1/2 - I/2",
+      "I/2",
+      "0",
+      "0",
+      "I",
+      "-I/2",
+      "1/2 + I/2",
+      "-I",
+      "0",
+      "0",
+      "-I/2",
+      "I/2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "I",
+      "1/2 - I/2",
+      "0",
+      "0",
+      "-I",
+      "I",
+      "-I",
+      "I",
+      "0",
+      "0",
+      "1/2 + I/2",
+      "-I",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/2 - I/2",
+      "I/2",
+      "0",
+      "1/2 + I/2",
+      "0",
+      "0",
+      "0",
+      "-I/2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "I",
+      "1/2 - I/2",
+      "0",
+      "-I",
+      "0",
+      "0",
+      "0",
+      "1/2 + I/2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/2",
+      "0",
+      "0",
+      "1/2",
+      "0"
+    ]
+  ],
+  "PBW_order": "b<a<c<d",
+  "rewriting_rules": [
+    {
+      "lead": [
+        3,
+        2
+      ],
+      "rhs": [
+        [
+          [
+            2,
+            3
+          ],
+          "-1"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        3,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            0,
+            2
+          ],
+          "-1 - I"
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          "1 - I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        3,
+        1
+      ],
+      "rhs": [
+        [
+          [
+            1,
+            2
+          ],
+          "-1 - I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        2,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            0,
+            3
+          ],
+          "-1/2 - I/2"
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          "1/2 - I/2"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        2,
+        1
+      ],
+      "rhs": [
+        [
+          [
+            1,
+            3
+          ],
+          "-1/2 - I/2"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        0,
+        1
+      ],
+      "rhs": [
+        [
+          [
+            1,
+            0
+          ],
+          "1"
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          "I"
+        ]
+      ]
+    }
+  ],
+  "all_critical_words": [
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ],
+  "top_pairing_ranks": [
+    1,
+    4,
+    6,
+    4,
+    1
+  ],
+  "Hilbert_series": "(1-t)^(-4)",
+  "quadratic_dual_Hilbert_series": "(1+t)^4",
+  "regularity_reason": "Quadratic PBW implies Koszul. The finite dual has dimension vector14641;the cyclic quartic descends to its top trace and the displayed three flattening ranks prove every pairing nondegenerate. Thus Koszul duality gives AS-regularity of dimension4.",
+  "graded_automorphism_group": "Gm^2 x Ga x C2 over an algebraically closed characteristic-zero field",
+  "explicit_cyclic_seed": [
+    [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      "I/2"
+    ],
+    [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      "I/2"
+    ],
+    [
+      [
+        0,
+        2,
+        3,
+        1
+      ],
+      "1/2"
+    ],
+    [
+      [
+        0,
+        3,
+        2,
+        1
+      ],
+      "1/2"
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        2
+      ],
+      "1/2 + I/2"
+    ],
+    [
+      [
+        0,
+        3,
+        1,
+        3
+      ],
+      "1/4 + I/4"
+    ],
+    [
+      [
+        1,
+        1,
+        2,
+        3
+      ],
+      "1/2"
+    ],
+    [
+      [
+        1,
+        1,
+        3,
+        2
+      ],
+      "1/2"
+    ]
+  ],
+  "limitations": [
+    "The full2+1+1 projection classification is established separately by its complete-coverage verifier.",
+    "Independent audit,novelty search,and global classification remain open."
+  ]
+}

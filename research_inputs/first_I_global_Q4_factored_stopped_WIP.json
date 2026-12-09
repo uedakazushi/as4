@@ -1,0 +1,218 @@
+{
+  "status": "BOUNDED_GLOBAL_FACTORED_Q4_STOP",
+  "positive_quartic_identities": [
+    {
+      "index": 0,
+      "all495_coefficients_exact": true
+    },
+    {
+      "index": 1,
+      "all495_coefficients_exact": true
+    },
+    {
+      "index": 2,
+      "all495_coefficients_exact": true
+    },
+    {
+      "index": 3,
+      "all495_coefficients_exact": true
+    }
+  ],
+  "critical_pairs": [
+    {
+      "pair": [
+        36,
+        5
+      ],
+      "lcm": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "method": "exact_first37_and_four_RREF_rows",
+      "positive_reduction_steps": 76
+    },
+    {
+      "pair": [
+        23,
+        5
+      ],
+      "lcm": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "method": "exact_first37_and_four_RREF_rows",
+      "positive_reduction_steps": 81
+    },
+    {
+      "pair": [
+        29,
+        5
+      ],
+      "lcm": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "method": "exact_first37_and_four_RREF_rows",
+      "positive_reduction_steps": 81
+    },
+    {
+      "pair": [
+        17,
+        5
+      ],
+      "lcm": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "method": "exact_first37_and_four_RREF_rows",
+      "positive_reduction_steps": 81
+    },
+    {
+      "pair": [
+        36,
+        4
+      ],
+      "lcm": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "method": "exact_first37_and_four_RREF_rows",
+      "positive_reduction_steps": 74
+    },
+    {
+      "pair": [
+        36,
+        12
+      ],
+      "lcm": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "method": "exact_first37_and_four_RREF_rows",
+      "positive_reduction_steps": 76
+    },
+    {
+      "pair": [
+        36,
+        3
+      ],
+      "lcm": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "method": "exact_first37_and_four_RREF_rows",
+      "positive_reduction_steps": 76
+    },
+    {
+      "pair": [
+        35,
+        4
+      ],
+      "lcm": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "method": "exact_first37_and_four_RREF_rows",
+      "positive_reduction_steps": 76
+    },
+    {
+      "pair": [
+        36,
+        35
+      ],
+      "lcm": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "method": "acyclic_chain",
+      "via": 4
+    },
+    {
+      "pair": [
+        34,
+        3
+      ],
+      "lcm": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "method": "exact_first37_and_four_RREF_rows",
+      "positive_reduction_steps": 76
+    }
+  ],
+  "seconds": 369.19661619199906,
+  "error": "300-second global factored S stage; original exception recorder had a Path-concatenation bug",
+  "last_progress_is_partial": true,
+  "adopted": false,
+  "forbidden_restart": "Do not rerun this unchanged method; global sharp433 remains unproved."
+}

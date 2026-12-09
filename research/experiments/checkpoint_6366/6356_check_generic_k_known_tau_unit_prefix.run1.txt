@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6356_check_generic_k_known_tau_unit_prefix.py", line 41, in <module>
+    assert 'k + 3' in json.load(open(str(outside)+'_report.json'))['inverted_coefficient_k_polynomials']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,121 @@
+\section{二重根配置のab補正主射影の完全分類}
+\label{sec:quarter-unbalanced-double-main-ab}
+\begin{theorem}
+スカラー中山 $\pm iI$、実交換子次元零、対称射影
+\[
+ U=\langle bc,bd,a^2,ac-b^2,ad,c^2+d^2+ab\rangle
+ \tag{QUA1}
+\]
+の全 $\mathrm{GL}_4$ 軌道には、各中山符号について一つのAS四次元正則同型類がある。
+全次数付き自己同型群はスカラー倍だけ、すなわち $\mathbb G_m$ である。
+
+正符号の代表を次の有理行列で明示できる。
+$q=(bc,bd,a^2,ac-b^2,ad,c^2+d^2+ab)$ とし、
+$\widehat q$ は交差項 $xy$ を $(x\otimes y+y\otimes x)/2$ へ移す対称極化とする。
+$k=(a\wedge b,a\wedge c,a\wedge d,b\wedge c,b\wedge d,c\wedge d)$ とすると、
+六関係は $r_j=\widehat q_j+(i/6)\sum_{\ell=1}^6M_{\ell j}k_\ell$ である。ここで
+\[
+ M=\begin{pmatrix}
+ -3&0&6&6&-3&3\\
+ 0&0&0&0&-3&0\\
+ 2&0&-4&-1&0&4\\
+ -3&0&0&3&-3&6\\
+ 0&-3&-4&1&3&2\\
+ -2&0&0&2&0&-2
+ \end{pmatrix}.
+ \tag{QUA2}
+\]
+\end{theorem}
+\begin{proof}[全候補を六点へ帰着]
+元の全巡回核は十二次元で、自由行は前節と同じ
+$0,2,3,4,8,9,10,11,12,13,15,22$ である。
+元の全Pfaffianと $hP-1$ に $v_{11}=0$ を加えた有理係数イデアルは単位なので、
+トップの倍率で $v_{11}=1$ とできる。
+この開チャートで、元の全式の有理係数還元により
+\[
+\begin{gathered}
+ x=v_4,\quad64x^6=1,\qquad
+ v_0=64x^4,quad v_1=-8x^3,quad v_2=1,quad v_3=16x^5,\\
+ v_5=-24x^4,quad v_6=2x^2,quad v_7=8x^4,quad
+ v_8=-2,quad v_9=0,quad v_{10}=3x^2
+\end{gathered}\tag{QUA3}
+\]
+が必要となることを全標的で検査した。
+
+前の全射影アトラスから(QUA1)の全正規化群は、正確には
+\[
+ g=A\operatorname{diag}(1,r,r^2,\varepsilon r^2),
+ \qquad r^3=1,\quad \varepsilon^2=1
+ \tag{QUA4}
+\]
+である。完全核の全係数を $r^3-1$ の剰余で検査すると、
+$x=v_4/v_{11}$ は $\varepsilon r$ 倍される。
+この文字は六元群上で忠実であり、(QUA3)の全六根を推移的に移す。
+従って代表 $x=-1/2$ だけを扱えばよい。
+その元の交代行列 $C$ は $C=C_{\bullet S}C_{SS}^{-1}C_{S\bullet}$ を満たして階数六であり、
+関係グラフは下六行が $M/6$、上六行が恒等行列となる。
+これで(QUA2)を元の全係数から確認した。
+\end{proof}
+\begin{proof}[双対の九イデアルKoszul濾過]
+元の二次双対 $E=A^!$ の厳密次数計算は
+\[
+ \dim E_0,\ldots,\dim E_5=1,4,6,4,1,0
+ \tag{QUA5}
+\]
+を与える。元の巡回四次テンソルの外平坦化階数は四、中間階数は六であり、
+$E$ はそのapolar代数に一致し、有限Frobeniusである。
+$E_1$ の双対生成元を $\alpha,\beta,\gamma,\delta$ とし、
+\[
+ u_\pm=\gamma\pm i\delta,\qquad
+ g_0=\alpha-\frac i2\delta,\qquad
+ g_1=\alpha-\beta-(3+2i)\delta,\qquad
+ g_2=\alpha-\beta+i\delta
+ \tag{QUA6}
+\]
+と置く。以下は一次部分空間で生成される左イデアルである：
+\[
+\begin{gathered}
+ L_\pm=(u_\pm),\quad C_0=(\gamma,\delta),\quad
+ P_0=(g_0,u_+),\quad P_1=(g_1,u_-),\quad P_2=(g_2,u_-),\\
+ H_0=(\alpha,\gamma,\delta),\quad
+ H_1=(\alpha-\beta,\gamma,\delta),\quad\mathfrak m=E_{\ge1}.
+\end{gathered}\tag{QUA7}
+\]
+次の表の各行で $I=J+Ex$、かつ左コロン $(J:x)=\{a:ax\in J\}$ は最終列のイデアルに等しい。
+\[
+\begin{array}{c|c|c|c}
+ I&J&x&(J:x)\\\hline
+ L_\pm&0&u_\pm&L_\pm\\
+ C_0&L_+&\gamma&P_1\\
+ P_1&L_-&g_1&P_0\\
+ P_0&L_+&g_0&P_2\\
+ P_2&L_-&g_2&C_0\\
+ H_1&C_0&\alpha-\beta&H_0\\
+ H_0&P_0&\alpha&H_1\\
+ \mathfrak m&H_0&\beta&\mathfrak m
+\end{array}\tag{QUA8}
+\]
+これらの等式は、元の四次テンソルの全収縮座標から積を復元し、
+次数零から四の全包含と全次元を検査したものである。
+探索に用いた線形代数とは別の算術実装でも、全コロンと全基底の復元を再生した。
+全ピボットのノルムは非零定数であることを厳密に検査しており、有限体標本を証明の仮定にしていない。
+
+表は零と極大イデアルを含み、各行の $J$ は生成一次部分空間の次元が一だけ小さい。
+従って既証のKoszul濾過補題により $E$ はKoszulである。
+(QUA5)の有限Frobenius性と二次双対性から、$A$ はKoszul AS正則、大域次元四、
+Hilbert級数 $(1-t)^{-4}$ となる。
+\end{proof}
+\begin{proof}[全同型と全次数付き自己同型]
+正則代表が存在するので、(QUA3)の全候補とその全射影軌道は一つの同型類を与える。
+AS正則代数のトップの直線は一意だから、次数付き自己同型は(QUA4)でこの直線を保つものに限る。
+$x\ne0$ と $\varepsilon r x=x$ から $r=\varepsilon=1$、従ってスカラー倍だけが残る。
+逆にスカラー倍は全関係を保つ。
+負符号は係数共役によって同様で、異なるスカラー中山自己同型の正負二対象は同型でない。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_two\_point\_unbalanced\_double\_main\_ab\_complete.py}。
+\par\noindent
+前節と合わせて二つの主固定射影のAS分類が完了した。
+主曲線の零点と境界は後二節で扱う。
+非零主パラメータも節\ref{sec:quarter-unbalanced-double-curve-complete}で全分類する。
+他配置・階数低下束・全体分類と独立監査は未完了である。

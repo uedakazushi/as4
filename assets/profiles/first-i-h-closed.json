@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "description": "External dependency closure of the H-curve verifier and its 914 fixed input hashes.",
+  "assets": [
+    "first-i-h-pins-01",
+    "first-i-h-pins-02",
+    "first-i-h-pins-03",
+    "first-i-h-pins-04"
+  ],
+  "commands": [
+    "python3 code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_H_all_closed_AS_exclusion.py"
+  ]
+}

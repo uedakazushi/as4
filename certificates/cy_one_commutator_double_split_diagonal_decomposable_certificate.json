@@ -1,0 +1,190 @@
+{
+  "status": "PASS",
+  "scope": "S4_22 diagonal crossed b=s[ab]+[ac]-s^2[bd]-s[cd], s!=0, gamma=0.",
+  "shifted_matrix": "Matrix([[aa, bb, dd], [cc, ee, gg], [ff, hh, nn]])",
+  "rank_one_minors": [
+    "aa*ee - bb*cc",
+    "aa*gg - cc*dd",
+    "bb*gg - dd*ee",
+    "aa*hh - bb*ff",
+    "aa*nn - dd*ff",
+    "bb*nn - dd*hh",
+    "cc*hh - ee*ff",
+    "cc*nn - ff*gg",
+    "ee*nn - gg*hh"
+  ],
+  "extra_equation": "-bb*hh - cc*gg + dd*ff + ee**2 - 1/16",
+  "exact_generator_span_equivalence": {
+    "coefficient_ring": "QQ[s,s^-1]",
+    "Schur_pivots": {
+      "shape": [
+        36,
+        22
+      ],
+      "rank": 10,
+      "pivots": [
+        8,
+        4,
+        6,
+        2,
+        0,
+        1,
+        17,
+        12,
+        16,
+        7
+      ],
+      "values": [
+        "4",
+        "4",
+        "2",
+        "2",
+        "-1/8",
+        "4",
+        "4*ss**2",
+        "-2*ss",
+        "-2*ss",
+        "-2*ss"
+      ],
+      "free": [
+        3,
+        5,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    "rank_one_pivots": {
+      "shape": [
+        10,
+        22
+      ],
+      "rank": 10,
+      "pivots": [
+        17,
+        12,
+        8,
+        16,
+        7,
+        6,
+        4,
+        2,
+        1,
+        0
+      ],
+      "values": [
+        "-1",
+        "-1",
+        "-1",
+        "-1",
+        "-1",
+        "-1",
+        "-1",
+        "-1",
+        "-1",
+        "-1/16"
+      ],
+      "free": [
+        3,
+        5,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    "both_inclusions": true
+  },
+  "irreducibility": "Rank-one M=uv^T; (u0*u2-u1^2)*(v0*v2-v1^2)=1/16 is primitive linear in u2 with coprime coefficients. Its surjective image is irreducible.",
+  "dense_chart": {
+    "x0": "aa + 1/ss",
+    "x1": "bb",
+    "x2": "d + bb**2/aa",
+    "x3": "cc",
+    "x4": "1/(16*d) + cc**2/aa",
+    "x5": "ss + bb*cc/aa",
+    "x6": "cc*(d + bb**2/aa)/aa",
+    "x7": "bb*(1/(16*d) + cc**2/aa)/aa",
+    "x8": "-ss**3 + (1/(16*d) + cc**2/aa)*(d + bb**2/aa)/aa",
+    "x9": "ss",
+    "x10": "1",
+    "x11": "0",
+    "x12": "0",
+    "x13": "-ss**2",
+    "x14": "-ss",
+    "g": "0"
+  },
+  "dense_units": "s, a, d; a=M00 and d=D-B^2/a.",
+  "generic_relation_rank": {
+    "coefficient_field": "QQ(ss,aa,bb,cc,d)",
+    "matrix_shape": [
+      48,
+      64
+    ],
+    "generic_rank": 42,
+    "pivot_columns": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      43,
+      45,
+      49,
+      50,
+      51,
+      52,
+      56,
+      57
+    ],
+    "uniform_dimension_lower_bound": 22
+  },
+  "all_specializations": "Every degree-three relation matrix on the entire irreducible variety has rank at most42. Thus dim A3>=22 everywhere, including M00=0.",
+  "gamma_zero_complete": "Together with180, all gamma-zero diagonal support is classified: only the one-parameter nondecomposable family survives.",
+  "limitations": [
+    "The gamma-nonzero diagonal support and supports of sizes three and four remain.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

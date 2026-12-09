@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "scope": "Entire Q10 c0 scalar +/-i projection: Q_r for r(r-1)(r^2+1)!=0 modulo r->1/r, plus two isolated classes J,K.",
+  "candidate_reduction_certificate": "certificates/scalar_quarter_zero_commutators_line_Q10_candidate_reduction_certificate.json",
+  "models": [
+    {
+      "name": "Q_r",
+      "SS_determinant": "(r - 1)**4*(r - I)**2*(r + I)**2/(4*r**4)",
+      "leading_determinant": "(1/8 - I/8)*(r - 1)**2*(r - I)*(r + I)/r**2",
+      "critical_words": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "uniformity": "Known physical units and essential-support lemma."
+    },
+    {
+      "name": "J",
+      "SS_determinant": "16",
+      "leading_determinant": "I*(-1 - I)",
+      "critical_words": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "uniformity": "Known physical units and essential-support lemma."
+    },
+    {
+      "name": "K",
+      "SS_determinant": "1",
+      "leading_determinant": "I*(1 + I)/4",
+      "critical_words": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "uniformity": "Known physical units and essential-support lemma."
+    }
+  ],
+  "family_p": "(1 + I)*(r - 1)*(r + I)/(2*r)",
+  "family_q": "(-1 + I)*(r - 1)*(r - I)/(2*r)",
+  "full_projection_stabilizer": "Matrix([[A, 0, 0, 0], [beta, B, uu, vv], [0, 0, Cc, Dd], [0, 0, Ee, Ff]])",
+  "full_isomorphisms": "Q_r ~= Q_s iff s=r or r^-1; J,K distinct from the family and each other.",
+  "Aut_Q_generic": "Gm^3, diag(A,B,C,B^2/C)",
+  "Aut_Q_minusone": "Gm^2 x SL2, diag(A,B,G),detG=B^2",
+  "Aut_J": "Gm^2 x mu2 x Ga",
+  "Aut_K": "Gm^2 x Ga",
+  "Aut_J_matrix": "a->A a,b->epsilon C b,c->C c,d->D c+C d;epsilon=+/-1",
+  "Aut_K_matrix": "Matrix([[A, 0, 0, 0], [0, Cc, Dd, Dd/2 + Dd**2/(2*Cc)], [0, 0, Cc, Dd], [0, 0, 0, Cc]])",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Two other positive-base projections and global AS4 goal remain incomplete."
+  ]
+}

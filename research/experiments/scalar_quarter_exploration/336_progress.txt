@@ -1,0 +1,11 @@
+336研究進行（まだ正式証明ではない）: W=<b,d>旗全排除の見込み。全graph Vb=(ab,ad,bc+ta²+uac,cd+va²+wac,d²+xa²+yac)。shear b→b+Xd,c→c+Laで(t,u,v,w,x,y)→(t+uL-Xv-XwL,u-Xw,v+wL,w,x+yL,y)。torus(t,u,v,w,x,y)→(α²t/(βγ),αu/β,α²v/γ,αw,α²x,αγy)。平面外a1はb=d0でt+uc=v+wc=x+yc=0、解があれば二点支持外。
+w!=0: u=v0,w1へ。t,yは0/1にでき、x一変数は残る。w1_11(x任意) N4,Kdet-2,Mdet-4i,H0,H2の平方nil。w1_01(t0y1,x!=0)N5Hall0,K2,M(1+i)x³/2。w1_10(t1y0,x!=1)N7,K-32(x-1)^4,M-(x-1)²/4。w1_00(t0y0,x!=0,1)N7,K-4(x-1),Mi x³(x-1)/16。x1境界(両y0族)は新a=e=old a+old d,新d=f=old a-old dによりU=(e²,f²,e c,(e+f)b,bc+(t/2)ef)。planee0でN3（新b=c_old,新c=b_old,新d=f）、squareflag新a*新bなので332で全排除。別核は不要。
+w0y!=0は(v,t,u)=(1,0,0/1),(0,1,0/1)へ。3模型Hall0、y1_101 N4 H0/H2平方nil。w=y0,x0はd²/adを使ってplane d=0へ変更。vnonzeroならN3ad平方旗333、v0なら315pencilへ。したがって10次元定数核は不要。w=y0,x!=0でtorus/shearによりu1_01,u1_11,zero011,zero001,zero101の5定数。zero001 Hall0、u1_11全6H²nil。他3は下。
+336各*_pf.jsonはフルNから定数可逆な位相変換で得た実係数Crを保存。minAss探索でif(reduce(H,GG)!=0)はideal比較なのでzeroでもtrueとなりGOODと表示してしまう。実際のHMODの非零を読むこと。次回はsize(reduce(H,GG))>0を使う。正式証明は所属liftと場合分けで作る。
+残る5模型の全good成分探索とHilbert:
+1)u1_01:xi6=xi2=0,xi1=-xi3,Q=xi3²+xi0xi5=0。H2=4xi0²xi5,H5=-4xi0xi3xi5(0based)。Hnonzero⇒xi0nonnull、xi0=1,xi5=-xi3²でfree xi3,xi4。全多項式族Hilbert[1,4,10,21,47,102]⇒allA3>=21。
+2)zero011:xi6=xi4=xi2=0,Q=xi3²+xi1xi5=0。H0=-4xi1xi3xi5,H2=-4xi1xi5²。Hnonzero⇒xi1nonnull、xi1=1,xi5=-xi3²でfree xi0,xi3。allA3>=21。
+3)zero101:共通xi2=0,xi4xi6=0,Q=xi1²+xi3²-xi4xi5+2xi0xi6=0。xi6zeroの二次錐とxi4zeroの二次錐に分かれる。前者xi4=1,xi5=xi1²+xi3²でfree xi0,xi1,xi3、後者xi0=1,xi6=-(xi1²+xi3²)/2でfree xi1,xi3,xi5。両方Hilbert[1,4,10,20,42,84]。二次錐はrank4quadの既約性から、dense開部分で得たA4>=42は元の全関係行列の閉rank条件で錐全体に延長できる。別途この既約性/密性を正式検証すること。
+4)w1_00:二枝。Aはxi6=xi3=xi2=0,Q=(x-1)xi1xi4+xi0xi5=0、H0=4xi0xi1xi4,H1=-xi0xi4xi5,H5=4xi0xi4xi5。Hnonzero⇒xi0nonnull。xi0=1,xi5=-(x-1)xi1xi4、free x,xi1,xi4でHilbert[1,4,10,20,35,58]⇒全A5>=58。Bはx=-1,xi4=xi3=xi0=0,xi2=-xi6,H3=4xi6³。xi6=1でfree xi1,xi5、Hilbert[1,4,10,22,46,94]。共通forcing候補g=(xi3,xi2+xi6,xi0xi6,xi4xi6,(x+1)xi6,Q)。D=x(x-1)nonnullで(g D H_j)^e∈Iを探す。xi6zeroなら枝A、xi6nonnullなら枝B。
+5)w1_10:唯一goodはx=-1,xi1=xi2=xi3=xi4=xi5=0,xi0=-xi6。H2=H3=4xi6³。xi6=1で唯一候補、Hilbert[1,4,10,22,46,94]。H0,H1,H4,H5は二乗nil。残るH2,H3にg=(x+1,xi0+xi6,xi1,xi2,xi3,xi4,xi5)の(g*(x-1)*H)^eを探す。
+上記Hilbert計算work/cy0_336_good_hilbert.pyと336_good_hilbert.log。全13核、7 Hilbert bounds（2錐を含む）、約98所属slotsで全旗排除を正式化できる見通し。まだlift生成/正式verifier/TEX未作成。次はforcing探索から。

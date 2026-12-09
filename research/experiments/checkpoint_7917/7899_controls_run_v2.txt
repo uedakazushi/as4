@@ -1,0 +1,8 @@
+STREAM_COMPOUND_CANDIDATE_COMPLETE terms 68 seconds 0.00339033
+Traceback (most recent call last):
+  File "/workspace/as4/work/7899_multi_source_AXPY_Gauss_independent_controls.py", line 56, in <module>
+    count=len(weights);cc={key:dict(col)for key,col in C.items()};cc[10]={w:S.expand(P.get(w,0)+sum(v*cc[key].get(w,0)for key,v in weights.items()))for w in[16,256,4096]};inp=base+'_extra'+str(count)+'_input.gz';ih=save(inp,matrix(cc,7));sc=struct.pack('<IIII',0x41533456,21,0,count)
+                                                                                                                                                                                                                                ^^^^^^^^^^^^
+  File "<string>", line 15, in matrix
+  File "<string>", line 8, in item
+TypeError: txt() takes 0 positional arguments but 1 was given

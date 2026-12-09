@@ -1,0 +1,212 @@
+{
+  "status": "PASS_EFFECTIVE_CLOSED_T_AXIS_AS_OPEN_AND_ALL_CLOSED_CONSTRUCTED_GEOMETRY",
+  "scope": "Effective nonempty closed t-axis AS/exhaustion open, plus allclosed constructed candidate normalizer orbits only; no allclosed AS/exhaustion",
+  "input_sha256": "a426a693abebf93f231d30f0cbc2f9cc3e75fc07b4527041b6e9111a348f5a40",
+  "literal_data": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_axis_finite_open_and_closed_constructed_geometry_literal.json.gz",
+  "literal_data_sha256": "36dd163b8082ec3d35c784798e90c66504e5179ba467b110c8d152e64f6b49b6",
+  "characteristic_zero_original_four_cycle": true,
+  "original_256_cyclic_identities": true,
+  "filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "36": [
+        22,
+        3,
+        36
+      ],
+      "22": [
+        8,
+        1,
+        31
+      ],
+      "31": [
+        15,
+        4,
+        23
+      ],
+      "23": [
+        13,
+        0,
+        25
+      ],
+      "25": [
+        8,
+        5,
+        22
+      ],
+      "8": [
+        1,
+        2,
+        13
+      ],
+      "13": [
+        2,
+        3,
+        10
+      ],
+      "10": [
+        1,
+        4,
+        15
+      ],
+      "15": [
+        2,
+        5,
+        8
+      ],
+      "2": [
+        0,
+        1,
+        2
+      ],
+      "1": [
+        0,
+        0,
+        1
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "36": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ],
+      "22": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "31": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "23": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "25": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "8": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "13": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "10": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "15": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "4": [
+        1
+      ]
+    },
+    "uniformity": "Onlygenericfieldidentities"
+  },
+  "norm_count": 197,
+  "n_factor_count": 24,
+  "u_factor_count": 16,
+  "all_u_factors_nonzero_at_u9": true,
+  "parent_positive_minor_values": [
+    564,
+    395,
+    578,
+    922
+  ],
+  "finite_open_D_definition": "t*(t\u00b2-2)*(t\u00b2-4)*Psi(t\u00b2)*product102parentdenominators*det471*det330*numeratorNorm24*numeratorImage12; exact matrices/literals pinned by parent input. D(3) != 0.",
+  "allclosed_constructed_normalizer_orbit_counts": {
+    "u=0": 1,
+    "u=4": 0,
+    "u in {1,7/4} or u\u00b2-8u+25=0": 1,
+    "other u": 2
+  },
+  "allclosed_entire_AS_classification_claim": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 197.80405032201088,
+  "finite_open_additional_restriction": "t\u00b2 != 2 to apply original-candidate 3L necessities; this only shrinks the verified open and has nonzero value at t=3."
+}

@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "scope": "All triple leading lines; four disjoint families; independent audit pending.",
+  "gamma0_contraction_rank": 1,
+  "gamma1_degree4_rank": 66,
+  "gradient_minors": [
+    {
+      "family": "I",
+      "fixed_nonzero_gradient_minor": 3
+    },
+    {
+      "family": "II",
+      "fixed_nonzero_gradient_minor": 6
+    },
+    {
+      "family": "III",
+      "fixed_nonzero_gradient_minor": 6
+    },
+    {
+      "family": "IV",
+      "fixed_nonzero_gradient_minor": 3
+    }
+  ],
+  "isolated_full_stabilizer_ideals": [
+    {
+      "family": "II",
+      "full_stabilizer_equations": [
+        "r**2*t - 1",
+        "r**3 - 1",
+        "2*p*r + u",
+        "p**2 + q",
+        "f",
+        "g"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - r",
+        "g",
+        "f",
+        "q + r*u**2/4",
+        "p + r**2*u/2",
+        "-r + t",
+        "r**3 - 1"
+      ]
+    },
+    {
+      "family": "III",
+      "full_stabilizer_equations": [
+        "r**2*t - 1",
+        "r**5 - 1",
+        "p",
+        "q",
+        "2*f*r**3 + u"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - r",
+        "f + r**2*u/2",
+        "q",
+        "p",
+        "-r**3 + t",
+        "r**5 - 1"
+      ]
+    },
+    {
+      "family": "IV",
+      "full_stabilizer_equations": [
+        "r*t - 1",
+        "r**3 - 1",
+        "p*r - 3*u",
+        "f*r + q"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "f + q*r**2",
+        "p - 3*r**2*u",
+        "-r**2 + t",
+        "r**3 - 1"
+      ]
+    }
+  ],
+  "nondegenerate_family": "Q=y*z,R=E*x; E unique",
+  "nondegenerate_aut": "Gm x N_SL2(T); J^2=D(-1), J D(r) J^-1=D(r^-1)",
+  "additive_group_laws": true,
+  "finite_actions": {
+    "II": "C3 weight -1",
+    "III": "C5 weights2,4",
+    "IV": "C3 weights2,1,0"
+  },
+  "all_actual_unipotent_lifts_checked": true,
+  "normal_form_parameter_set": "A1 disjoint_union 3 points"
+}

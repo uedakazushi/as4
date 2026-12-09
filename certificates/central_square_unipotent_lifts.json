@@ -1,0 +1,241 @@
+{
+  "status": "EXACT_CENTRAL_SQUARE_ALL_UNIPOTENT_LIFTS",
+  "pinned_dependencies": {
+    "research/proofs/SCALAR_LARGE_COMMUTATORS.tex": "3c3a88f190d0ca6ad47e75c7372bb11087b7810731fe2e187a406d54925f1be7",
+    "research/proofs/UNIPOTENT_UNTWIST.tex": "10c530abad4c83dc1bb7efcf50ac6cba129aa30ef14f20c2fad1a62cec97cde5"
+  },
+  "base_top": "alternating0123 -0001 +0010 -0100 +1000; ranks4,6,4",
+  "twelve_normal_form_rows": [
+    {
+      "f": 0,
+      "e": 0,
+      "C": "Matrix([[0, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 10,
+        "constraint_rank": 1,
+        "nonzero_minor": "-2",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "f": 0,
+      "e": 0,
+      "C": "Matrix([[1, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 8,
+        "constraint_rank": 3,
+        "nonzero_minor": "-1",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "f": 0,
+      "e": 0,
+      "C": "Matrix([[0, 0], [1, 0]])",
+      "nilpotent_power_ranks": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 7,
+        "constraint_rank": 4,
+        "nonzero_minor": "-2",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "f": 0,
+      "e": 0,
+      "C": "Matrix([[1, 0], [0, 1]])",
+      "nilpotent_power_ranks": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 6,
+        "constraint_rank": 5,
+        "nonzero_minor": "1",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "f": 0,
+      "e": 1,
+      "C": "Matrix([[0, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 6,
+        "constraint_rank": 5,
+        "nonzero_minor": "-2",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 2
+    },
+    {
+      "f": 0,
+      "e": 1,
+      "C": "Matrix([[d, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 6,
+        "constraint_rank": 5,
+        "nonzero_minor": "d**2",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "f": 0,
+      "e": 1,
+      "C": "Matrix([[0, 0], [1, 0]])",
+      "nilpotent_power_ranks": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 4,
+        "constraint_rank": 7,
+        "nonzero_minor": "-2",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 2
+    },
+    {
+      "f": 1,
+      "e": 0,
+      "C": "Matrix([[0, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 7,
+        "constraint_rank": 4,
+        "nonzero_minor": "-2",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "f": 1,
+      "e": 0,
+      "C": "Matrix([[0, 0], [1, 0]])",
+      "nilpotent_power_ranks": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 5,
+        "constraint_rank": 6,
+        "nonzero_minor": "-1",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "f": 1,
+      "e": 1,
+      "C": "Matrix([[0, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 5,
+        "constraint_rank": 6,
+        "nonzero_minor": "-2",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 2
+    },
+    {
+      "f": 1,
+      "e": 1,
+      "C": "Matrix([[d, 0], [0, 0]])",
+      "nilpotent_power_ranks": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "centralizer": {
+        "dimension": 5,
+        "constraint_rank": 6,
+        "nonzero_minor": "d**2",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    },
+    {
+      "f": 1,
+      "e": 1,
+      "C": "Matrix([[0, 0], [d, 0]])",
+      "nilpotent_power_ranks": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "centralizer": {
+        "dimension": 4,
+        "constraint_rank": 7,
+        "nonzero_minor": "d**3",
+        "all_denominators_supported_at_d0": true
+      },
+      "component_order": 1
+    }
+  ],
+  "all_centralizer_charts_checked": 17,
+  "three_parameter_families": "nonzero d modulo sign, independently in rows5,10,11",
+  "parameter_sign_conjugator": "Matrix([[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, -1, 0], [0, 0, 0, -1]])",
+  "extra_component_at_zero": [
+    4,
+    9
+  ],
+  "Sylvester_cokernel_actions": [
+    "f0e1: first coordinate on b-line modulo sign",
+    "f1e1: lower-left modulo sign; trace shifted by lower-left"
+  ],
+  "limits": [
+    "Orbit exhaustivity and group-component completeness are the written proof.",
+    "Full AS4 coverage and other semisimple bases remain open."
+  ]
+}

@@ -1,0 +1,59 @@
+\subsection{二個の $a$ を含む成分が消える被約一点射影の全分類}
+\label{subsec:scalar-quarter-onepoint-ex329-all-zero-two-a}
+スカラー中山 $\pm iI$、純交換子零、対称射影基点が被約一点 $a^*$ であり、
+最高テンソルの $a$ を二個含む成分 $K$ が零であるとする。
+平面ネット $W$ に基点がない場合は節\ref{subsec:scalar-quarter-onepoint-direct312-ci-zero-top}、
+基点がある場合は節\ref{subsec:scalar-quarter-onepoint-ex323-nodal-ore}の節点型、
+節\ref{subsec:scalar-quarter-onepoint-ex324-cyclic-basepointed}の割線型および三角形型で尽くされる。
+各々の全許容値での正則性、通常同型、自己同型群と単冪部分は同各節のものとなる。
+
+\begin{proof}
+正次元基点は節\ref{subsec:scalar-quarter-onepoint-ex327-line-net-empty}で除かれた。
+平面ネットが三つ以上の相異なる基点を持つなら三つは非共線である。
+三つが同一直線上なら全二次式がその直線を含んでしまう。
+非共線三点を座標点に取るとネットは $bc,bd,cd$ 全体であり、
+節\ref{subsec:scalar-quarter-onepoint-ex326-triangular-complete}が適用できる。
+二支持点の三つのネットは命題\ref{prop:scalar-quarter-two-point-three-nets}、
+一支持点の六つのネットは定理\ref{thm:scalar-quarter-one-point-plane-nets}にある。
+$R_0,R_1$ には一次シジジーがない。
+実際この二つのネットの九つの一次単項式倍の係数行列はともに階数九となる。
+従って節\ref{subsec:scalar-quarter-onepoint-ex323-nodal-ore}を適用できる。
+$N_1,N_2,D_0,D_1$ は節\ref{subsec:scalar-quarter-onepoint-ex328-single-syzygy}で完了した。
+
+残る三つのネットと $\Delta=A-B$ を規定する二つの線形係数 $u,v$ は次の表の通りである。
+列は記載の基底、行は $b,c,d$ の順とし、$A,B$ は左右三次収縮の可換成分である。
+\[
+\begin{array}{c|l|c}
+N_3& bc,cd,d^2 &\left(\begin{smallmatrix}0&u&0\\0&0&v\\-u&-v&0\end{smallmatrix}\right)\\[2pt]
+F&c^2,cd,d^2&\left(\begin{smallmatrix}0&0&0\\0&u&v\\-u&-v&0\end{smallmatrix}\right)\\[2pt]
+C&c^2,cd,bc+d^2&\left(\begin{smallmatrix}u&0&0\\0&v&-u\\-v&u&0\end{smallmatrix}\right).
+\end{array}
+\]
+これは元の $G$ の二十七係数に左右の可換像がネットに入る条件を課した線形核で得る。
+$u=v=0$ なら元の左右収縮も一致して巡回となるが、これらの長さ三の非被約スキームは
+先の三つの巡回型に含まれない。
+他の場合、$G$ の尺度とネットを保つ対角変換により $(u,v)$ は
+$(1,0),(0,1),(1,1)$ とできる。具体的に、二つのシジジーの対角指標の比は
+$N_3$ で $b/d$、$F$ で $c/d$、$C$ で $d/c$ であり、
+最後の型の尺度に課す $bc=d^2$ とも両立する。
+
+各々の規格化で $\Delta$ の独立行・列により $L-R$ の持上げを決め、
+不足する基底の交差三係数を自由変数にする。左・右各三行がこれらの持上げの
+指定した可換係数の和となる条件、および $J_p$ のスキーム上の二次小行列式を課す。
+$N_3$ では $(1,0,\epsilon)$、$\epsilon^2=0$ と点 $(0,1,0)$、
+$F$ では $(1,\epsilon,0),(1,0,\epsilon)$、$\epsilon^2=0$、
+$C$ では $(1,-\epsilon^2,\epsilon)$、$\epsilon^3=0$ を用いる。
+$N_3,F$ の六チャートと $C$ の $(0,1)$ チャートでは、
+真の接空間行列式 $D=\det(A-iB)$ の正整数冪をこれらの式の多項式倍の和として検査した。
+従っていずれも被約一点にならない。
+
+$C$ の $u=1$ の二チャートでは $\Delta$ は可逆で、第一行の持上げが
+$c^2+h_9(cb-bc)+h_{11}(cd-dc)$ となる。
+ある小行列式係数は $h_9^2$ の非零定数倍である。
+さらに $h_9=0$ とした元の条件の定数倍の和が $h_{11}$ になることを両方で検査した。
+従って $c^2\in E$ である。
+$c^3,G$ は $TE\cap ET$ で独立であり、元の最高テンソルの他の三収縮も $T^{\otimes3}$ を法として独立である。
+節\ref{subsec:scalar-quarter-onepoint-ex327-line-net-empty}と同じ次数三の次元矛盾を得る。
+\path{code/verify_scalar_quarter_onepoint_ex329_length_three.py} と
+\path{certificates/scalar_quarter_onepoint_ex329_length_three.json} がこれらの恒等式を再生する。
+\end{proof}

@@ -1,0 +1,3 @@
+2026-11-06T02:13:34.732721+00:00
+WIP789: 第二実batchは十二源組合せ・一PV、170932実係数整数恒等式・三実標的改変拒否をPASS。全親RAW/圧縮バイト逆SHAも約290秒PASS、新primary7262は636源282行gzip6・三標的非零。全逆検証後だけ旧7252cache解放。7270源項数サンプリング改良を実装し独立Sympy自動組合せ・全親RAW逆対照7271PASS、実データ適用は未実行。多項式源シフト補題と重み合算非単元反例7273PASS、探索実装は未完。主計画51頁と補助原稿7272七頁を二回構築、参照/欠字/overfull零、著者空欄。新頁の目視確認は次checkpointで実施（現時点未了）。正式788維持、完全分類・全域必要性・他Pzero・独立監査・新規性OPEN。
+まず7272補助原稿5/6/7頁と主計画50/51頁を表示確認してQA保存。次に7270_sampled_source_fill_R15_batch_prefixへ現primary7262をbudget240,maxPV2で適用。出力prefix7276、compact-only,-,auto,-,-,2。全実整数式・Cp/lambda/oldDest/alloriginalkeys保持。7250全親逆はparent7264のchildRAWを期待しgzip6で復元、親圧縮SHAも照合してから採用/旧cache解放。ディスク空き約978MB、親は全逆照合前に削除禁止。多項式シフト7273は補題のみ未実装、合算destination重みknownunit必須。全分類OPEN、約30分ごとmain通常push。

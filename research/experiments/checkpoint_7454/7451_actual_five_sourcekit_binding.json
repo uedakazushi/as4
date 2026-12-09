@@ -1,0 +1,55 @@
+{
+  "status": "PASS_FIVE_ACTUAL_SOURCE_LITERAL_SNAPSHOTS_FULL_FRAME_RAW_BYTE_REASSEMBLY",
+  "original_frame": "work/7445_actual_five_full_source_frame.bin.gz",
+  "original_frame_raw_sha256": "70e12b5b61ef9dbaa0de0df23718588f0f1dcf8256163d626e96d83477df761d",
+  "original_frame_raw_bytes": 39106571,
+  "original_frame_compressed_sha256": "37297579ce2ab2fd8e51a48c8d361bf654978aa3d5e564192c416527efa639b2",
+  "original_frame_compressed_bytes": 19961077,
+  "sources": [
+    {
+      "source_key": 415,
+      "rows": 261,
+      "file": "work/7451_exact_virtual_source_contributor_415.bin.gz",
+      "compressed_sha256": "b632968fd1b416b28b6af9bea288508d2e762e30d7460ed73e1dca9f917901aa",
+      "compressed_bytes": 3815229,
+      "raw_sha256": "34f05ae7e4c7b631ef633e76b2c4225afcd2c88d660a768815585a1568f9559a"
+    },
+    {
+      "source_key": 528,
+      "rows": 261,
+      "file": "work/7451_exact_virtual_source_contributor_528.bin.gz",
+      "compressed_sha256": "248fe9a2d0d62f3ce5812f3921b4624e7824781aba6fce13db0adefd218ad683",
+      "compressed_bytes": 3704729,
+      "raw_sha256": "6267cfa2f407d0c5135773515970a363353030b5bc2355b08090fc42bec574d0"
+    },
+    {
+      "source_key": 813,
+      "rows": 261,
+      "file": "work/7451_exact_virtual_source_contributor_813.bin.gz",
+      "compressed_sha256": "59c596153e5d9a82774ecf3f7b6d1385d1d168bdf113cd76df8d087112423fd6",
+      "compressed_bytes": 3724070,
+      "raw_sha256": "a74bf9e9b0339221acb27995814040dcf9dc7e87a4309513c9181aee5d73b511"
+    },
+    {
+      "source_key": 1428,
+      "rows": 261,
+      "file": "work/7451_exact_virtual_source_contributor_1428.bin.gz",
+      "compressed_sha256": "e1340edabca91d09ef62026c2c2c8d287504076bba2548c589a7688e49783a97",
+      "compressed_bytes": 3726663,
+      "raw_sha256": "bc1e8ceaa8c667a318f5597b685f080f803a97399db1078e354d3cb0ffc20aa9"
+    },
+    {
+      "source_key": 1655,
+      "rows": 261,
+      "file": "work/7451_exact_virtual_source_contributor_1655.bin.gz",
+      "compressed_sha256": "34b6c6ce0e6ec6b3709ad8e170be4c2e23bfbebf85d05d6989fbca2ba6a5746d",
+      "compressed_bytes": 3807167,
+      "raw_sha256": "77a0c17e2f7dfb88631e18e2a5a280b086163dc84f4536223f77ee56d97d1e1e"
+    }
+  ],
+  "full_literal_RAW_reassembly_equal": true,
+  "reassembled_native_gzip1_bytes_also_equal": true,
+  "recipe": "Concatenate each decompressed single-source snapshot after its16-byte header, in listed source order; prepend <4I (0x41533456,15,5,0). Full RAW equals original7445frame. Native7422gzip1literalcopy recreates the measured compressed stream when equality flag true.",
+  "seconds": 5.305880302999867,
+  "scope": "Canonical verification source kit, no new matrix transformation or classification claim."
+}

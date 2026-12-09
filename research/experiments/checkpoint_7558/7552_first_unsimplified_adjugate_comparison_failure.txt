@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7552_domain_block_minor_independent_control.py", line 3, in <module>
+    k,t=S.symbols('k tau');F=[S.Poly(S.sympify(x,locals={'k':k,'tau':t}),k,t,domain='QQ')for x in json.load(open('work/7172_fifteen_known_AS_unit_inventory.json'))['unit_factors']];g=k+2;h=t+1;D=S.Matrix([[g,1],[0,h]]);H=D.row_join(-S.eye(2));C=S.Matrix([g,0,g*g,0]);T=S.Matrix([1,0,g,0]);assert H*C==S.zeros(2,1)and H*T==S.zeros(2,1);assert D.adjugate()*D==D.det()*S.eye(2);assert S.expand(D.det()-g*h)==0
+                                                                                                                                                                                                                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

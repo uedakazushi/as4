@@ -1,0 +1,9 @@
+SATURATED_FIVE_FRAME_SMITH_START
+SMITH_COMPLETED seconds 0.10623011999996379
+Traceback (most recent call last):
+  File "/workspace/as4/work/6105_explore_saturated_five_linear_frame.py", line 8, in <module>
+    R=[[fmpq_poly(list(reversed(S.Poly(Vinverse[i,j],k).all_coeffs())))for j in range(9)]for i in range(9)];T=[[fmpq_poly(list(reversed(S.Poly(Vm[i,j],k).all_coeffs())))for j in range(9)]for i in range(9)];zero=fmpq_poly([]);one=fmpq_poly([1]);steps=0
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpq_poly.pyx", line 97, in flint.types.fmpq_poly.fmpq_poly.__init__
+  File "flint/types/fmpq_poly.pyx", line 57, in flint.types.fmpq_poly.fmpq_poly_set_list
+TypeError: unsupported coefficient in list

@@ -1,0 +1,54 @@
+\subsection{二固有値混合型の両対合非零で単一平方の全正則点}
+\begin{theorem}\label{thm:minus-zero-rank-five-mixed-quadratic-open-single-square}
+定理\ref{thm:minus-zero-rank-five-mixed-quadratic-open}で
+$utj\ne0$, $j^2\ne1$, $\epsilon=0$ とする。$R=u=t=1$ に一意に正規化できる。
+$z=j$ と置くと、$i^2=(P+1)^2-z^2P^2$ である。このアフィン二次曲線の各ファイバーで
+AS 正則でない点は厳密に
+\[
+                 (P,i)=(-1,Iz),\quad(-1,-Iz),\quad(0,-1)
+\]
+であり、全て指数成長する。他の全点は四次元 Koszul AS 正則である。
+$(j,P,i)$ の一致が通常の次数付き同型の必要十分条件であり、
+自己同型群は次数倍率、単冪元は恒等元のみでその中央化群は全群である。
+\end{theorem}
+\begin{proof}
+$H=R^2$, $H^2u^2=R^2$ より $t=\pm1$。同型公式で $\sigma=t$, $\lambda=1/R$
+を選ぶと $R=u=t=1$ となり、安定化するパラメータ変換は恒等だけである。
+$L=0$ から $g=(1-z^2)(P+1)$、$U=0$ から定理の二次曲線を得る。
+$[W:H_0]\in\mathbb P^1$ とし、
+\[
+ D=z(W^2+H_0^2)-2WH_0,\qquad
+ P=2WH_0/D,\qquad i=z(H_0^2-W^2)/D
+\]
+と置く。$D\ne0$ がアフィン曲線全体を与える。実際、$P+1+i\ne0$ のとき
+$w=W/H_0=zP/(P+1+i)$、残る点は $(P,i)=(0,-1)$ で $w=\infty$ に対応する。
+$w=\pm I$ の像は $P=-1$, $i=\pm Iz$ である。
+
+有限座標で $w\ne\pm I$ とし、定理\ref{thm:minus-zero-rank-five-mixed-quadratic-boundary-final}の
+$X,Y,b,b',E,F$ を $\epsilon=0$ として用いる。追加の二平面には
+\[
+ w_1=(-I/(z+1),I,0,1),\quad w_2=(-1/(z-1),1,0,0),\qquad
+ E'=\langle Y,w_1\rangle,\quad F'=\langle b,w_2\rangle
+\]
+を使う。$M_+=zw+z-2$, $M_-=zw-z-2$ と書くと
+$ED_1,FD_1$ を消す関係線の生成元は、前掲の位置に順に
+\[
+ \begin{pmatrix}(z+1)M_+/z&w+1\\M_-/z&(w-1)/(z-1)\end{pmatrix},\qquad
+ \begin{pmatrix}-(z-1)M_-/z&M_+/z\\-(w-1)&(w+1)/(z+1)\end{pmatrix}
+\]
+を持つ。行列式は $2D/[z(z-1)],2D/[z(z+1)]$（$H_0=1$）。
+元の六列は階数六であり、この所属と四つの零積、四つのコロンの包含に必要な上界は
+関数体での恒等式として検算できる。$pp$ 行の $u=1$ は一文字縮約の核の候補を排除する。
+四点の左右評価と $E',F'$ の右評価には単元小行列式が一つずつある。
+$E,F$ の右評価では二つずつを用い、上記の単元を除いた因子は $w+1$ と $w-1$ である。
+従って全特殊係数で必要な階数と包含が保たれ、同定理の Koszul filtration から十分性が従う。
+
+$w=-I,I,\infty$ の各断面では、それぞれ $X,Y,q$ を点 $v$ とする。
+元の六列から $\mathbb Q(I)(z)$ 上で $v$ の左右の零積相手の空間 $O_v,I_v$ を求めると
+両者は二次元、$(O_v\otimes I_v)\cap\mathcal R^\perp$ も二次元である。
+従って二つの独立な連結を反復して $\dim A_{3n}\ge 2^n$ を得る
+（定理\ref{thm:minus-zero-rank-five-four-both-balanced-equal}の成長の証明）。
+$z(z^2-1)\ne0$ の全点で六列が定義され、次数ごとの関係行列を特殊化しても
+商の次元は下がらない。無限遠では元の表示に $P=0,i=-1$ を入れる。
+三点全てが全許容基底で非正則となり、$z\ne0$ によりこれらは相異なる。
+\end{proof}

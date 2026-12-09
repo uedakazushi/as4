@@ -1,0 +1,151 @@
+\clearpage
+\section{六二次式系の非退化接空間における対称行列表示}
+\label{sec:cy-zero-commutators-nondegenerate-chart}
+滑らかな二次超曲面$Q\subset\mathbb P^5$の点$q$において、
+接空間は$q^\perp/kq$上の非退化四次元二次形式を持つ。
+その三次元部分空間への制限は、退化する場合もある。
+以下では、この制限が非退化となる点が存在する場合を全て扱う。
+
+\begin{theorem}\label{thm:cy-zero-commutators-nondegenerate-chart}
+$U\subset k[V]_2$を六つの独立な二次式の空間とし、階数6の関係$Q$を持つとする。
+写像$\phi:\mathbb P^3\dashrightarrow Q$の微分が階数3となり、
+その像上の接二次形式が非退化となる点が存在すると仮定する。
+生成元と$U$の基底を変えると、ある非スカラー対称$3\times3$行列$M$により
+\[
+ \begin{aligned}
+ B&=b^{\mathsf T}b,&r&=b^{\mathsf T}Mb,&b&=(b_1,b_2,b_3)^{\mathsf T},\\
+ q_0&=a^2+b^{\mathsf T}M^2b,&q&=ab+b\times Mb,&q_4&=r,\quad q_5=B
+ \end{aligned}\tag{NTC1}
+\]
+と書ける。ここで$q=(q_1,q_2,q_3)^{\mathsf T}$である。
+逆に任意の非スカラー対称$M$から得る(NTC1)は仮定を満たす。
+
+像は整な完全交差$CI(2,2)\subset\mathbb P^5$であり、写像は双有理である。
+二次関係は次の二つで生成される。
+\[
+ \begin{aligned}
+ Q&=z_0z_5-z_1^2-z_2^2-z_3^2-z_4^2,\\
+ P_M&=z_0z_4-z^{\mathsf T}Mz-\operatorname{tr}(M)z_4^2
+       +e_2(M)z_4z_5-\det(M)z_5^2,
+ \qquad z=(z_1,z_2,z_3)^{\mathsf T},
+ \end{aligned}\tag{NTC2}
+\]
+ただし$e_2(M)=((\operatorname{tr}M)^2-\operatorname{tr}(M^2))/2$である。
+鉛筆の対称行列を$A(\mu,\lambda)$とすると
+\[
+ \det A(\mu,\lambda)=-\frac14\det(\mu I_3+\lambda M)^2.
+ \tag{NTC3}
+\]
+本定理は$M$の対角化可能性を仮定せず、AS正則性や全同型条件を主張しない。
+\end{theorem}
+
+\begin{proof}
+仮定の点を$p=(1:0:0:0)$、その像を$(1:0:\cdots:0)$に取る。
+標的をWitt分解し、接空間の非退化三平面を直交基底で規格化すると、
+$Q=z_0z_5-\sum_{j=1}^4z_j^2$かつ各式は
+\[
+ q_0=a^2+a\ell+h,\quad q_j=a\ell_j+f_j\ (1\le j\le4),
+ \quad q_5=a\ell_5+f_5
+\]
+となる。ここで$\ell_j$は三変数の一次式、$f_j,h$は二次式である。
+$a^3$係数から$\ell_5=0$、接空間の規格化から
+$\ell_j=b_j$ ($1\le j\le3$)、$\ell_4=0$とできる。
+$a$を平行移動して$q_0$の$a$一次項を消す。
+関係式の$a^2,a^1,a^0$係数はそれぞれ
+\[
+ f_5=B,\qquad b^{\mathsf T}f=0,\qquad
+ f^{\mathsf T}f+f_4^2=hB,
+ \quad f=(f_1,f_2,f_3)^{\mathsf T}
+ \tag{NTC4}
+\]
+である。
+
+$\sum b_jf_j=0$の全二次シジジーは$f=b\times Nb$、$N$定数行列、と書ける。
+実際、三つの二次式から三次式への内積写像は全射で、その核の次元は$18-10=8$である。
+交叉積写像の核はスカラー行列だけなので、その像も八次元であり、両者は等しい。
+$r_N=b^{\mathsf T}Nb$と書くと
+\[
+ (b\times Nb)^{\mathsf T}(b\times Nb)
+ =B(Nb)^{\mathsf T}(Nb)-r_N^2.
+ \tag{NTC5}
+\]
+従って$(r_N-f_4)(r_N+f_4)$は既約二次式$B$で割れる。
+一方の因子が$\lambda B$となるから、$q_4$の符号を選び、
+$N$からスカラー行列を引くことで$f_4=b^{\mathsf T}Nb$、$h=(Nb)^{\mathsf T}(Nb)$にできる。
+これは零因子の場合も含む。
+
+$N=M+K$を対称部分と交代部分に分け、$Kb=w\times b$と書く。
+次の変換は、生成元と標的のいずれでも可逆である。
+\[
+ \begin{aligned}
+ a'&=a-w^{\mathsf T}b,&q'&=q-wq_5,\\
+ q'_0&=q_0-2w^{\mathsf T}q+(w^{\mathsf T}w)q_5,&
+ q'_4&=q_4,\quad q'_5=q_5.
+ \end{aligned}\tag{NTC6}
+\]
+両変換の行列式は1である。
+三重交叉積の恒等式を代入すれば
+$q'=a'b+b\times Mb$および$q'_0=(a')^2+b^{\mathsf T}M^2b$を得る。
+これが(NTC1)である。
+$M$がスカラーなら$q_4\in kq_5$となり、独立性に反する。
+逆に$M$が非スカラーなら、$q_0$の$a^2$項、$q_1,q_2,q_3$の$ab_j$項、および
+独立な$q_4,q_5$により全六式は独立である。
+$p$での微分像は最初の三つの接座標であり、仮定を満たす。
+
+\paragraph{第二関係と鉛筆}
+第一関係は(NTC5)から従う。
+第二関係では$a^2$項は相殺し、$a$一次項は
+$(Mb)^{\mathsf T}(b\times Mb)=0$から消える。
+残る恒等式は
+\[
+ (b\times Mb)^{\mathsf T}M(b\times Mb)
+ =r\,b^{\mathsf T}M^2b-\operatorname{tr}(M)r^2
+   +e_2(M)rB-\det(M)B^2.
+ \tag{NTC7}
+\]
+これは対称行列の全成分に関する多項式恒等式である。
+相異なる固有値を持つ対称行列は直交対角化でき、稠密集合をなす。
+対角の場合、$b_i^4$および$b_i^2b_j^2$の各係数を比較すれば(NTC7)を得る。
+従って恒等式は非半単純な対称行列も含めて成立する。
+検証器は一般の六係数で直接展開し、この恒等式も確認する。
+
+$Q$と$P_M$は、$z_0z_5$および$z_0z_4$の係数により独立である。
+像は三次元であり、定理\ref{thm:cy-zero-commutators-image-reduction}で示した
+滑らかな二次超曲面の錐の一意分解性を適用できる。
+像のイデアルは$Q$と一つの斉次式で生成されるが、独立な第二二次式が存在し、像が非退化なので、
+その次数は正確に2である。よって$I_2(U)=\langle Q,P_M\rangle$、像は整な$CI(2,2)$である。
+
+鉛筆行列は、添字$(1,2,3)$上のブロック$-\mu I_3-\lambda M$と、
+添字$(0,4,5)$上のブロック
+\[
+ \begin{pmatrix}
+ 0&\lambda/2&\mu/2\\
+ \lambda/2&-\mu-\lambda\operatorname{tr}M&\lambda e_2(M)/2\\
+ \mu/2&\lambda e_2(M)/2&-\lambda\det M
+ \end{pmatrix}
+ \tag{NTC8}
+\]
+の直和である。
+後者の行列式は$\det(\mu I_3+\lambda M)/4$なので(NTC3)を得る。
+
+\paragraph{基点と双有理性}
+$M$が非スカラーなので、平面の二次式$B,r$は比例せず、$B$は既約である。
+従って$B=r=0$は非空の有限集合を定める。
+任意の基点では$b\ne0$であり、$q_1=q_2=q_3=0$は$a$を一意に定めるため、基点集合は有限である。
+逆に$B=r=0$の点$b$を一つ取る。
+直交変換とスカラー倍で$b=(1,i,0)$、$i^2=-1$とすれば、
+$r=0$から$Mb=(u,iu,v)$と書ける。
+$a=-iv$を取ると$ab+b\times Mb=0$かつ$a^2+(Mb)^{\mathsf T}(Mb)=0$である。
+従って基点は実際に存在する。
+
+基点集合が有限で像が三次元なので、一般の三つの$U$の式は零次元完全交差を定め、その長さは8である。
+基点集合外には$4\delta$個の相異なる横断的交点がある。
+基点にも正の長さが残るので$4\delta<8$となり、$\delta=1$である。
+\end{proof}
+
+この仮定が全六二次式系を覆うとは限らない。
+例えば$U=\operatorname{Sym}^2\langle a,b\rangle\oplus\operatorname{Sym}^2\langle c,d\rangle$では、
+二つのVeronese二次関係の和は階数6であるが、引き戻した極形式の階数は恒等的に2である。
+アフィンJacobianの階数は4なので、射影微分は階数3でも、その像上の二次形式は常に退化する。
+検証器\texttt{verify\_cy\_zero\_commutators\_nondegenerate\_chart.py}はこの点も確認する。
+常に退化する場合、AS正則性、全同型条件、独立監査および新規性調査は残る。

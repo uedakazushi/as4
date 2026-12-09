@@ -1,0 +1,24 @@
+PASS_FRESH_FIXED_QQ_ORIGINAL_P_L 0 0.3675861689844169
+PASS_FRESH_FIXED_QQ_ORIGINAL_P_L 1 0.45905137300724164
+PASS_FRESH_FIXED_QQ_ORIGINAL_P_L 2 0.5283676679828204
+PASS_INDEPENDENT_LITERAL_UNIT_POLYNOMIAL_IDENTITY 19401 1.6954288790002465
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_n_three_empty.py", line 27, in <module>
+    report={'status':'PASS_ORIGINAL_N3_PUNIT_CANDIDATE_SCHEME_EMPTY_NO_AS','scope':inp['scope'],'input_sha256':hashlib.sha256(ip.read_bytes()).hexdigest(),'point':inp['point'],'fresh_original_PL_identities':pl_records,'unit_generator_order':['fifteen original necessary quadrics','fifteen original border Pfaffians','three derived linear forms','P-1'],'unit_polynomial_count':34,'unit_coefficient_term_counts':counts,'maximum_unit_coefficient_degree':max(degrees),'all_unit_identity_QQ_coefficients_verified':True,'constant_and_existing_generator_coefficient_negative_controls_rejected':True,'only_QQ_constant_denominators':True,'ambient_Pone_unit_identity_by_literal_substitution':True,'Punit_emptiness_by_homogeneous_cube_scaling':True,'both_scalar_Nakayama_signs':True,'full_projection_orbit':'t=0,(x,y)=(3*zeta,3*zeta^2),zeta^3=1','entire_cubic_discriminant_curve_asserted':False,'full_AS4_classification':False,'audit_status':'pending','novelty_status':'unsearched','seconds':time.monotonic()-start};(ROOT/'certificates'/(SLUG+'_certificate.json')).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');print(report['status'],report['seconds'],flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

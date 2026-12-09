@@ -1,0 +1,25 @@
+PRESCRIBED_GLOBAL_APOLAR_BASES_PASS 1
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+NATIVE_APOLAR_IDEAL_PASS 1
+NATIVE_APOLAR_IDEAL_PASS 2
+NATIVE_APOLAR_IDEAL_PASS 3
+NATIVE_APOLAR_IDEAL_PASS 4
+NATIVE_APOLAR_IDEAL_PASS 5
+NATIVE_APOLAR_IDEAL_PASS 6
+NATIVE_APOLAR_IDEAL_PASS 7
+NATIVE_APOLAR_IDEAL_PASS 8
+NATIVE_APOLAR_IDEAL_PASS 9
+NATIVE_APOLAR_COLON_PASS 1
+NATIVE_APOLAR_COLON_PASS 2
+NATIVE_APOLAR_COLON_PASS 3
+Traceback (most recent call last):
+  File "/workspace/as4/work/2218_curve_exception_native_filtration.py", line 16, in <module>
+    res=certify(ww,FF,sample_special,73,ss,pp,filtration,9,unit_callback=constunit,coordinate_data=cd,unit_pivot_search=True);nn=res.pop('pivot_norms');res['constant_norm_count']=len(nn);Path('work/2218_curve_exception_native_filtration.json').write_text(json.dumps(res,indent=2)+'\n');print('SPECIAL_Z_SQUARED_4_OVER_3_KOSZUL_FILTRATION_PASS',len(nn),flush=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 158, in certify
+    assert ideals[target][degree].rows==dims[degree]-rank,(j,degree,'ColonDimension')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (4, 2, 'ColonDimension')

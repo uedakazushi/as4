@@ -1,0 +1,217 @@
+\clearpage
+\section{共有Segre型の\texorpdfstring{$b^2$}{b2}追加射影の完全分類}
+\label{sec:cy-one-commutator-shared-one-square-complete}
+本節では$U_0=\langle a^2,ab,ac,bc\rangle$、$U=U_0+kb^2$、すなわち$S3\_b2$を扱う。
+
+\begin{theorem}\label{thm:cy-one-commutator-shared-one-square-complete}
+この標識付き対称射影のAS正則対象は、次の六関係を持つ唯一の同型類で尽くされる。
+\[
+\begin{aligned}
+ ba&=ab+\tfrac18a^2,&ca&=ac,\\
+ da&=ad-\tfrac18a^2-2ab,&cb&=bc+\tfrac14ac,\\
+ db&=bd+\tfrac1{64}a^2-b^2,&dc&=cd+\tfrac12ac+4bc.
+\end{aligned}\tag{SOS1}
+\]
+これは二次PBW、Koszul、四次元AS正則かつCYであり、Hilbert級数は$(1-t)^{-4}$である。
+全次数付き自己同型は
+\[
+ \operatorname{diag}(r,r,t,r)
+ \begin{pmatrix}1&P&0&-8P^2\\0&1&0&-16P\\0&0&1&0\\0&0&0&1\end{pmatrix},
+ \qquad rt\ne0,\quad P\in k
+ \tag{SOS2}
+\]
+で尽くされる。従って$\operatorname{Aut}_{\rm gr}A\cong\mathbb G_m^2\times\mathbb G_a$である。
+この射影内では連続パラメータは残らない。
+\end{theorem}
+
+\begin{proof}
+152の巡回混合核は19次元で、全行列は
+\[
+ B=\begin{pmatrix}
+ x_0&x_1&x_2&(x_4-x_6)/2&x_5/2&x_8/2\\
+ x_3&x_4&x_5&2x_{14}-x_9&2x_{15}&x_{11}\\
+ x_6&x_7&x_8&x_{10}&x_{11}&0\\
+ x_9&x_{10}&x_{11}&x_{12}&2x_{18}&0\\
+ x_{13}&x_{14}&x_{15}&x_{16}&x_{17}&x_{18}
+ \end{pmatrix}.
+ \tag{SOS3}
+\]
+$A,C_0,J$は先行する共有Segre型のものを用い、
+$D=C_0+\gamma J-B_{0:4}^{\mathsf T}A_4^{-1}B_{0:4}$とする。
+最後の行$b=B_{4,:}$は任意の非零二形式を表す。
+候補条件は$D|_{\ker b}=0$であり、非零の成分を1に規格化した各chartでこの全Schur式を使う。
+
+\paragraph{全標識付き群と十二軌道}
+全標識付き安定化群は
+\[
+ a\mapsto ra,\quad b\mapsto Pa+sb,\quad c\mapsto Qa+tc,\quad
+ d\mapsto Ra+Sb+Tc+\delta d,\qquad rst\delta\ne0
+ \tag{SOS4}
+\]
+である。共有因子$a$と二平面$\langle a,b\rangle,\langle a,c\rangle$の組は対称部分から復元され、
+追加された$b^2$の直線がその順序を決めるので$b,c$交換は許されない。
+他の平行移動には追加の制約がなく、これで全群を尽くす。
+対称部分の規格化係数は$\eta=r^2st$、$U/U_0$の係数は$s^2$なので、
+実交換子二形式$\beta$への作用は
+\[
+ \beta\longmapsto\frac{s}{r^2t}\,\bigwedge\nolimits^2N(\beta).
+ \tag{SOS5}
+\]
+
+$W=\langle a,b,c\rangle$として$\beta=\beta_0+v\wedge d$と書く。
+$v=0$では、$bc$成分が非零なら$P,Q$で$ab,ac$成分を消せる。
+$bc$成分が零なら$ab,ac$の非零支持が三通りあり、対角作用で各非零係数を1にできる。
+$v\ne0$では$W$上の作用から$v$の位置は$a,b,c,b+c$の四つとなる。
+$d$の平行移動で$\beta_0$の$v\wedge W$成分を消し、一次元商$\bigwedge^2W/(v\wedge W)$の成分が零か非零かで分かれる。
+非零の場合も残る対角作用で係数を1にできる。
+従って全軌道は、$uv$を$[u,v]$の略記として
+\[
+\begin{gathered}
+ ab,\ ac,\ ab+ac,\ bc,\\
+ ad,\ bd,\ cd,\ bd+cd,\\
+ ad+bc,\ bd+ac,\ cd+ab,\ bd+cd+ab
+\end{gathered}\tag{SOS6}
+\]
+である。例えば最後の三非零係数の対角重みは、$r=1$として
+$s^2\delta/t,s\delta,s^2/t$であり、独立に規格化できる。
+他の代表はこれより少ない非零係数を規格化するだけである。
+この議論は非分解二形式も含め、全候補を覆う。
+
+\paragraph{自由商と平方関係による除外}
+全巡回行列$F$で、条件
+\[
+ x_{18}=\gamma=x_8=x_{11}=0
+ \tag{SOS7}
+\]
+を代入すると、$cc,cd,dc,dd$に対応する四行は恒等的に零となる。
+従って実関係空間を$a=b=0$で射影すると零になり、代数は自由代数$k\langle c,d\rangle$へ全射する。
+この指数成長は目標のHilbert級数に反する。
+
+$ad,ad+bc,ab+ac,bc$ではSchur成分に$2x_{11}^2$があるため$x_{11}=0$。
+その後の$\mathbb Q$上の全Schur基底はそれぞれ
+\[
+ (\gamma^2,x_8^2),\quad(\gamma^2,x_8),\quad
+ (\gamma^2,x_8^2),\quad(\gamma^2,x_8^3)
+ \tag{SOS8}
+\]
+をイデアルに含む。$bd+ac$では$x_{11}=0$を先に仮定せずに全イデアルを計算し、
+$\gamma^2,x_8^2,x_{11}^2$が含まれることを確認する。
+いずれも体上の点では(SOS7)が従い、全排除される。
+
+$ab$でも$x_{11}=0$と$\gamma^2=0$が従う。
+$x_8=0$なら自由商で排除できる。
+$x_8\ne0$を$Yx_8-1$で飽和した基底は$x_5=x_9=x_{10}=x_{12}=0$を与える。
+この場合、実関係の第一列は正確に$a^2$であるため、補題\ref{lem:no-relation-path}で排除される。
+
+$ac$では$x_{11}=0$と$\gamma^2=16x_8^2$が従うので、$\gamma=0$なら同じ自由商がある。
+$\gamma\ne0$の場合は後で分類する。
+
+\paragraph{$bd$と$d$を含む残りの位置}
+$bd$のSchur行列は212の$bd$の場合と成分ごとに一致する。
+従って$\gamma=0$では$x_8=x_{11}=0$となり自由商で除外できる。
+$\gamma\ne0$では、全候補は$\epsilon=\pm1$、$t,z\in k$により
+\[
+\begin{gathered}
+ x_0=t,\quad x_3=-4\epsilon tz,\quad x_4=\epsilon/4,\quad x_5=-8\gamma t,\\
+ x_6=-\epsilon/4,\quad x_9=z,\quad x_{11}=2\epsilon\gamma,\quad x_{17}=1,
+ \qquad\text{他の }x_j=0
+\end{gathered}\tag{SOS9}
+\]
+で尽くされる。この射影の実六関係を改めて計算すると、両符号とも
+$\mathbb Q(\gamma,t,z)$上で$\dim A_3=21$となる。
+元の三次関係行列のより大きな小行列式は恒等的に零であり、
+全$\gamma\ne0$、全$t,z$で$\dim A_3\ge21$が成立するから全排除される。
+
+$cd,cd+ab$では$b\mapsto b+Pa$、$bd+cd,bd+cd+ab$ではさらに$c\mapsto c-Pa$とする。
+これらは各交換子の規格化を保ち、Schur条件を課す前の全巡回空間で
+\[
+ x_{11}\longmapsto x_{11}+2P
+ \tag{SOS10}
+\]
+と作用する。従って$x_{11}=0$へ全候補を移せる。
+$cd$の$\gamma=0$部分、および他の三位置の全体について、規格化後の全基底から
+\[
+\begin{gathered}
+ x_3=L,\quad x_4=x_6=H,\quad x_7=M,\quad x_{12}=m,\\
+ HL=HM=0,\qquad LM+H^2=-1/16,\\
+ \gamma=x_0=x_1=x_2=x_5=x_8=x_9=x_{10}=x_{11}=0
+\end{gathered}\tag{SOS11}
+\]
+を得る。最後の行は各代表のままである。
+これらの式で$D=0$となることを多項式還元で確認できるので、実関係の最後の列は$b^2$である。
+従って全点が平方関係で排除される。
+
+$cd$で$\gamma\ne0$の残りは、$Y\gamma-1$で飽和すると
+\[
+ x_1=-\gamma/4,\quad x_7=-\gamma^2m,\quad x_8=-2\gamma^2,\quad
+ x_9=-1/(4\gamma),\quad x_{12}=m,\quad x_{18}=1,
+ \qquad\text{他の }x_j=0
+ \tag{SOS12}
+\]
+となる。逆代入も成立するが、実六関係の$\mathbb Q(\gamma,m)$上の三次元成分は22次元である。
+同じ小行列式の議論により全$\gamma\ne0$、全$m$で$\dim A_3\ge22$となり、全排除される。
+以上は有理数体上の多項式イデアルと明示した飽和のみを使い、一般点から未知の例外を省略していない。
+
+\paragraph{唯一残る全候補と軌道}
+$ac$で$x_{11}=0$、$\gamma\ne0$を飽和した基底を計算すると、全候補は
+\[
+\begin{gathered}
+ x_0=ph/4,\quad x_1=u,\quad x_2=\gamma p/16,\quad x_3=p,\quad
+ x_6=h,\quad x_7=v,\\
+ x_8=\gamma/4,\quad x_9=4,\quad x_{14}=1,
+ \qquad\text{他の }x_j=0
+\end{gathered}\tag{SOS13}
+\]
+となる。ここで$\gamma\ne0$、$u,v,p,h$は全て任意であり、全Schur式への逆代入も成立する。
+$ac$の規格化を保つ(SOS4)の対角部分は$s=r$である。
+全単冪部分を
+\[
+ N=\begin{pmatrix}1&P&Q&R\\0&1&0&S\\0&0&1&T\\0&0&0&1\end{pmatrix}
+\]
+と書くと、全係数行列の変換から
+\[
+\begin{aligned}
+ p'&=p+6Q,&h'&=h+4P+\gamma S/4,&v'&=v+\gamma T/4,\\
+ u'&=u-P^2-Ph/2+3\gamma QT/8+Qv-\gamma R/8+\gamma Tp/16,
+ &\gamma'&=\gamma
+\end{aligned}\tag{SOS14}
+\]
+を得る。$Q,T,S,R$を順に選ぶことで$p,v,h,u$を全て零にできる。
+対角行列$\operatorname{diag}(r,r,t,\delta)$は
+\[
+ (\gamma,p,v,u,h)\longmapsto(\delta\gamma/r,rp/t,tv/r,u,h)
+ \tag{SOS15}
+\]
+と作用するため、$\gamma=1$へ規格化できる。
+これで全正則候補が一つの標準形となる。
+
+標準形から自身への変換では、(SOS15)から$\delta=r$が必要である。
+(SOS14)から順に$Q=T=0$、$S=-16P$、$R=-8P^2$となり、まさに(SOS2)を得る。
+この単冪部分は$P$の加法で合成し、$\operatorname{diag}(r,r,t,r)$と可換である。
+(SOS4)が全標識付き群なので、他の自己同型はない。
+
+\paragraph{標準形の正則性}
+(SOS13)で$\gamma=1$、$u=v=p=h=0$を代入した実六関係を(SOS1)に書き直す。
+順序$a<b<c<d$で降順二文字の係数小行列式は4であり、
+四つの三文字重なり$cba,dba,dca,dcb$が全て解決される。
+従って(SOS1)は二次PBW基底を持ち、Koszulかつ所要のHilbert級数を持つ。
+
+全巡回行列について最後の三位置の交代化は$6\gamma$倍の体積形式であり、
+$\gamma=1$なので第一flatteningは階数4である。
+実六関係行列$R$に対し
+\[
+ F=R\operatorname{diag}\!\left(A_4,\begin{pmatrix}0&1\\1&0\end{pmatrix}\right)R^{\mathsf T},
+ \qquad
+ \det\operatorname{diag}\!\left(A_4,\begin{pmatrix}0&1\\1&0\end{pmatrix}\right)=-1/16
+ \tag{SOS16}
+\]
+が成り立つ。従ってPBWから得られたHilbert列$(1,4,6,4,1)$の二次双対は、
+第一および中間の完全対を持つFrobenius代数である。
+Koszul双対の標準判定により大域次元4のAS正則性を得て、巡回条件から中山自己同型は恒等となる。
+これで存在、全候補の除外、全同型類および全自己同型群が証明された。
+\end{proof}
+
+検証器\texttt{verify\_cy\_one\_commutator\_shared\_one\_square\_complete.py}は、
+全混合核、Schur帰着、自由商、平方関係、全パラメータの三次障害、実変換、PBWとFrobenius条件を有理数演算で確認する。
+独立監査と新規性調査は未完了である。本節で標識付き対称階数四の16射影のうち15射影までが完了し、
+残る$S3\_b2\_c2$と他の大域的な層の分類は続く。

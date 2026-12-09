@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "All scalar Nakayama +/-i c1 line projections with U intersect Sym^2(L) spanned by a square.",
+  "projection_orbits": 4,
+  "identity_count": 21,
+  "classification": "One affine-line family, parameter eta is an exact ordinary isomorphism invariant.",
+  "canonical_coefficients": "u4=1,u5=eta,u6=1,u8=1,u10=-2; all others zero",
+  "regularity": "All-parameter quadratic PBW; source pivot determinant -2; top 1|3 flattening determinant1 on columns2,3,11,27; H5=2 ensures middle rank6. Koszul dual is Frobenius with degrees1,4,6,4,1.",
+  "full_normalizer": "a->Aa,b->z*a+B*b,(c,d)->M(c,d); top scaleABdetM; u4,u5 scaleA/B and S->MSM^t/detM",
+  "automorphisms": "a->Aa,b->z*a+A*b,c->x*c+2*y*d,d->y*c+x*d; A*(x^2-2*y^2)!=0. Gm^3 x Ga for every eta.",
+  "limitations": [
+    "Finite base without four independent points, c0 and other global strata remain open.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

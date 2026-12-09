@@ -1,0 +1,15 @@
+{
+  "parent_file": "work/7450_nonunit_weights_parent.bin.gz",
+  "parent_raw_sha256": "f1f908c067d13038c4e6bb6e304a18bb27fd28a0a2c7584288672831b1308944",
+  "parent_raw_bytes": 1704,
+  "parent_compressed_sha256": "7db1c67e3eec2b0bb5c8637b1122be64f419bca808bda32130c3939b15f9d00e",
+  "parent_compressed_bytes": 326,
+  "virtual_source_file": "work/7446_control_virtual_source.bin.gz",
+  "virtual_source_raw_sha256": "6745ed80ea8313b033bd3b2ede257282c96e8c387383effefc0ea1760d04d3ff",
+  "pivot_row": 16,
+  "prepass_prefix": "work/7460_control_prepass",
+  "prefix": "work/7464_small_pipeline",
+  "timeout_seconds": 60,
+  "expected_virtual_child_raw_sha256": "f6187febb2ad7ffc7eb3b5fe16e19697da5b53bb49801fdaf6d1fd073f38a2e1",
+  "producer_executable": "work/7464_stream_redundant_projection_with_small_caches"
+}

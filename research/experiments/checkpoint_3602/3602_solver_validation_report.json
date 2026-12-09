@@ -1,0 +1,87 @@
+{
+  "status": "VALIDATED_EXACT_FIELD_BACKENDS_AND_CRT_PIPELINE_NO_NEW_NECESSITY_THEOREM",
+  "small_matrix_tests": [
+    "PASS_FFLAS_EXTRACTED_RREF_EQUALS_FLINT_81_RECTANGULAR_RANK_DEFICIENT_CASES 46620_ENTRIES",
+    "PASS_FFLAS_EXTRACTED_RREF_EQUALS_FLINT_81_TILE_RECTANGULAR_RANK_DEFICIENT_CASES 46620_ENTRIES"
+  ],
+  "all_three_end_to_end_GF_witness_files_equal_FLINT": [
+    "3593_fflas_S1_T4_weight0",
+    "3595_fflas_tile1_S1_T4_weight0",
+    "3598_compact_S1_T4_w0"
+  ],
+  "three_CRT_QQ_records_equal_prior_exact_certificates": true,
+  "solver_timings_S1_seconds": {
+    "FLINT_smallprime": 20.8207,
+    "FFLAS_slab_threads4": 26.7416,
+    "FFLAS_tile_threads1": 24.8952,
+    "FFLAS_compact_tile_threads1": 16.0541
+  },
+  "S2_results": [
+    {
+      "prefix": "3596_raw_S2_T7_w0_p16777213",
+      "source_rank": 8276,
+      "augmented_rank": 9793,
+      "full_GF_verified_relations": 23,
+      "seconds": 263.851,
+      "GF_point_quadric_ranks": [
+        {
+          "point": [
+            2,
+            3,
+            7
+          ],
+          "known_rank": 15,
+          "combined_rank": 15
+        },
+        {
+          "point": [
+            3,
+            5,
+            11
+          ],
+          "known_rank": 15,
+          "combined_rank": 15
+        }
+      ],
+      "actual_QQ_identities": 3,
+      "RR_failures": 20,
+      "combined_known15_QQpoint_rank": 15
+    },
+    {
+      "prefix": "3600_compact_S2_T7_w1_p1048573",
+      "source_rank": 8303,
+      "augmented_rank": 9854,
+      "full_GF_verified_relations": 29,
+      "seconds": 140.037,
+      "GF_point_quadric_ranks": [
+        {
+          "point": [
+            2,
+            3,
+            7
+          ],
+          "known_rank": 15,
+          "combined_rank": 15
+        },
+        {
+          "point": [
+            3,
+            5,
+            11
+          ],
+          "known_rank": 15,
+          "combined_rank": 15
+        }
+      ],
+      "actual_QQ_identities": 1,
+      "RR_failures": 28,
+      "combined_known15_QQpoint_rank": 15
+    }
+  ],
+  "limitations": [
+    "GFquadricrankatfinitepointsdoesnotproveglobalQQspancompleteness.",
+    "OnlyfourindividualS2QQidentitiesverified; remainingcoefficientsunreconstructed/notadopted.",
+    "No new mathematical theorem beyond637; globalclassificationopen."
+  ],
+  "seconds": 0.05546269300975837
+}

@@ -1,0 +1,7 @@
+import json,sys,sympy as s
+from pathlib import Path
+from itertools import combinations
+sys.path.insert(0,'code')
+from sympy.polys.matrices import DomainMatrix as DM
+from apolar_quadratic_cover_filtration import QuadraticFunctionField
+q,t,A=s.symbols('q s A');loc={'q':q,'s':t};coords=json.loads(Path('work/1594_lambda3_b_stable_native_reconstruction_report.json').read_text())['coordinates'];co={k:s.cancel(s.sympify(v,locals=loc).subs({q:2,t:3},simultaneous=True))for k,v in coords.items()};F=QuadraticFunctionField(s.Poly(A*A+co['a_quadratic_linear']*A+co['a_quadratic_constant'],A,domain=s.QQ_I));aa=F.from_sympy(A);p=[aa,F.from_sympy(co['b_linear'])*aa+F.from_sympy(co['b_constant']),F.from_sympy(co['c']),F.one];rec=json.loads(Path('work/1323_lambda3_rational_parameter_family_report.json').read_text());R=[[F.from_sympy(s.cancel(s.sympify(c,locals=loc).subs({q:2,t:3},simultaneous=True)))for c in row]for row in rec['R']];M=[[sum((p[k]*R[4*i+k][j]for k in range(4)),F.zero)for i in range(4)]for j in range(6)];aug=[row+[sum((p[k]*R[4*k+1][j]for k in range(4)),F.zero)]for j,row in enumerate(M)];E,piv=DM(aug,(6,5),F).rref();assert len(piv)==3;print('QQI_EXACT_SAMPLE_STABLE_QUADRATIC_POINT_PASS',co,flush=True);Path('work/1595_lambda3_b_stable_exact_sample_control_report.json').write_text(json.dumps({'status':'PASS','scope':'OneexactQQIquadraticpointmodelatq2s3;notallparametersorregularity.','coordinates':{k:str(v)for k,v in co.items()},'right_multiplication_plus_pb_rank':3},indent=2)+'\n')

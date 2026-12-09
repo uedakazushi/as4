@@ -1,0 +1,7 @@
+PASS_GAUSSIAN_NATIVE_GB infinity_h3_zero G 6 reduced 6 pairs 15 seconds 0.25136153599305544
+PASS_GAUSSIAN_NATIVE_GB affine_h3_one G 7 reduced 4 pairs 21 seconds 0.2735255809966475
+Traceback (most recent call last):
+  File "/workspace/as4/work/6174_gaussian_finite_candidates.py", line 78, in <module>
+    shapes=[max(g)for g in AR];assert (1,0,0)in shapes and (0,1,0)in shapes
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

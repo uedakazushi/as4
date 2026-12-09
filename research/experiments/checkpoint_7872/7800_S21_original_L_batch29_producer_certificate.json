@@ -1,0 +1,35 @@
+{
+  "status": "CANDIDATE_STREAMED_S21_SMALL_POOL_BATCH_FULL_LITERAL_REPLAY_PENDING",
+  "input_raw_sha256": "6525d7fc321ac0cf7467808237b5d56a3806ea4d0252e4d6377314c13944cd2d",
+  "input_raw_bytes": 1182565632,
+  "input_source_count": 692,
+  "output_source_count": 690,
+  "targets": 3,
+  "source_axpy_operations": 0,
+  "completed_steps": 2,
+  "stop": "max_steps",
+  "requested_pool_size": 32,
+  "initial_known_unit_source_cells": 7,
+  "Gaussian_changed_cells_pending_full_ZZ_replay": 367396,
+  "output_rows": 320,
+  "output_cells": 206222,
+  "output_unknown_numerator_terms": 51905370,
+  "all_targets_zero": false,
+  "target_rows": [
+    320,
+    320,
+    320
+  ],
+  "target_unknown_numerator_terms": [
+    121538,
+    128387,
+    106911
+  ],
+  "output_raw_sha256": "433a813f6d5283a8e06700e25b6262f7900862f9acfeb048d9a146fc74a6fb39",
+  "output_raw_bytes": 1495783645,
+  "trace_raw_sha256": "f4cb696e965561647e9087dec3c69b4b589dafe500a0b31b13c2ad19cd40cb97",
+  "trace_raw_bytes": 2755779,
+  "peak_RSS_MiB": 42.6445,
+  "seconds": 137.001,
+  "scope": "Small source pool chooses actual known-unit pivot frames; entire original matrix streamed through the literal frame sequence once. No equivalence PASS until independent full actual input/output and changed-cell ZZ replay."
+}

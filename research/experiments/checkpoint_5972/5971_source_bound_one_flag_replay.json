@@ -1,0 +1,84 @@
+{
+  "status": "PASS_FRESH_ORIGINAL_SOURCE_SINGLE_ADDITIONAL_A0_IMPLIES_A1_A2_POINTWISE_CHAR0",
+  "scope": "Geometric generic double coefficient base. Original Punit rank6 candidates assuming ONLY explicit additional A0=0 must satisfy A1=A2=0 as POINTS, hence four geometric points all NONAS by769. A0 necessity for all original candidates remains UNPROVEN. No reduced-scheme/all-closed-coefficient claim.",
+  "stages": [
+    {
+      "source": "work/5889_build_double_surface_global_split_model.py",
+      "log": "work/5971_5889_build_double_surface_global_split_model.txt",
+      "log_sha256": "7721fd2a9769c2b2cddb6f96bf750b209f1ab751104756dc255193beb106591f",
+      "elapsed": 1.8413485950004542
+    },
+    {
+      "source": "work/5954_one_flag_eight_Q_export.py",
+      "log": "work/5971_5954_one_flag_eight_Q_export.txt",
+      "log_sha256": "a363a50760913db30b1ecfac25bb4a475750b4d9b165803d75a0e5d234cecdb4",
+      "elapsed": 3.3264905469986843
+    },
+    {
+      "source": "work/5966_eight_one_flag_pencil.py",
+      "log": "work/5971_5966_eight_one_flag_pencil.txt",
+      "log_sha256": "8a1d79f63c67f7ee1c3020611e0a696a14da16e92f7617b903db9f1ae3ce0c79",
+      "elapsed": 4.6957309779973
+    },
+    {
+      "source": "work/5967_eight_ratio_kernel_and_binary_gcd.py",
+      "log": "work/5971_5967_eight_ratio_kernel_and_binary_gcd.txt",
+      "log_sha256": "41448fe0fc189740f5555f6fbdc124bf5a33f88ef791dbf45b5da430b7d57355",
+      "elapsed": 11.72442874200351
+    },
+    {
+      "source": "work/5968_eight_ratio_exception_factors.py",
+      "log": "work/5971_5968_eight_ratio_exception_factors.txt",
+      "log_sha256": "5d2ace29c301d84000e48509b40cc7e82eb7c2291fbbb7c3243a8d1f98e737d9",
+      "elapsed": 12.32307096599834
+    },
+    {
+      "source": "work/5969_eight_exceptions_QQ.py",
+      "log": "work/5971_5969_eight_exceptions_QQ.txt",
+      "log_sha256": "79b9a746b1771397c1702db5caf30774c4f4f8fea4bcb92b84885142854dd93f",
+      "elapsed": 175.67261555300502
+    }
+  ],
+  "source_sha256": {
+    "work/5889_build_double_surface_global_split_model.py": "1797d6ba3dfd890d921c554ad755c0619cdc57fd8c136e6f430a1460b6ee77a8",
+    "work/5900_conditional_parameter_module.json": "6fb0aa65b8afd68e52b84f5e4c84b714ac245e9b9c58f7a48c6b3b685ed991ba",
+    "work/5954_one_flag_eight_Q_export.py": "18014f9d18fde45d2bf7ec04aea9239381f6241db3d0d3f2fa472af78e3be98f",
+    "work/5966_eight_one_flag_pencil.py": "b4c85c3897088bfa7b3302eb012900c44aeb5f4297a9b18cb2bdf8a0f5ba5aa0",
+    "work/5967_eight_ratio_kernel_and_binary_gcd.py": "939df7c04d24657b70297301b16912990c57ac08f44d4972d29ec579ed5bcef6",
+    "work/5968_eight_ratio_exception_factors.py": "94a3be6dba049255b488308530f0fa3faa7c46ddb71fb61f2ba0d10acc736a85",
+    "work/5969_eight_exceptions_QQ.py": "7d1b4e5fc048f871bd33ef4913762a685d4e0ebba924dbb68c1221cbd4131138"
+  },
+  "result_sha256": {
+    "work/5954_one_flag_eight_Q_model.json": "e4631a35c1da40fa614102cd9bba3d2c7a7f4be7bdd46533089c5c42748f36d1",
+    "work/5966_eight_one_flag_pencil.json": "0de7c91794e60b975c6f44444337aab6cadb12188d21f9be8f893a83887da2c2",
+    "work/5967_eight_ratio_kernel_and_binary_gcd.json": "b7169270e33d1a06dea30d6090256f01098e875fc61089377997b5ea8445c80f",
+    "work/5968_eight_ratio_exception_factors.json": "7691a2d549e7b08b5ab961a3973cb14360e99aec6b865cb74809aa5cd7434afd",
+    "work/5969_eight_exceptions_QQ.json": "eed8ac26c0e6d5d812652fa1c805f44e3803df684f1c41bf086b722a72d623ed"
+  },
+  "fresh_one_flag_model_semantically_identical": true,
+  "generic_pencil_kernel_m0_m1_zero": true,
+  "all_six_minors_gcd_three_rational_factors": [
+    {
+      "factor": "k*u + u - 1",
+      "multiplicity": 1,
+      "u_degree": 1
+    },
+    {
+      "factor": "k^3*u - k^2*tau*u + 3*k^2*u - k^2 - k*tau*u + 3*k*tau - k*u - 3*u + 1",
+      "multiplicity": 1,
+      "u_degree": 1
+    },
+    {
+      "factor": "k^2*tau*u - 8*k^2*u + k*tau*u - 4*k*u + 8*k - 2",
+      "multiplicity": 2,
+      "u_degree": 1
+    }
+  ],
+  "all_three_exception_P_m1_identities_checked_all15_15_35_degree4_rows": true,
+  "ratio_infinity_rank6_forces_m0_m1_zero": true,
+  "parent769_540_pins_unchanged": true,
+  "conditional_single_A0_suffices_for_four_point_set_non_AS": true,
+  "A0_necessity_proved": false,
+  "full_AS4_complete": false,
+  "seconds": 176.07875459200295
+}

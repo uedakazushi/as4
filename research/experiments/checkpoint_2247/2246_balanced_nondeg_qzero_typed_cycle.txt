@@ -1,0 +1,22 @@
+EXACT_ORIGINAL_RANK_SIX_CANDIDATE_PASS
+NATIVE DEGREE 2 dimension 10 elapsed 0.01066863801679574
+NATIVE DEGREE 3 dimension 20 elapsed 0.2002201910072472
+NATIVE DEGREE 4 dimension 35 elapsed 1.0998106680053752
+QZERO_CANDIDATE_PRIMAL_H [1, 4, 10, 20, 35]
+NATIVE DEGREE 2 dimension 6 elapsed 0.007866153988288715
+NATIVE DEGREE 3 dimension 4 elapsed 0.0899521560058929
+NATIVE DEGREE 4 dimension 1 elapsed 0.13831754299462773
+NATIVE DEGREE 5 dimension 0 elapsed 0.1422955910093151
+QZERO_CANDIDATE_DUAL_H [1, 4, 6, 4, 1, 0]
+TYPED_QZERO_COORD 1
+TYPED_QZERO_COORD 2
+TYPED_QZERO_COORD 3
+TYPED_QZERO_COORD 4
+CYCLE 0 I [['0', '1', '0', '0'], ['0', '0', '1', '0']] p ['0', '1', '0', '0'] TARGET [['0', '1', '-I', '0']] VALID False
+Traceback (most recent call last):
+  File "/workspace/as4/work/2246_balanced_nondeg_qzero_typed_cycle.py", line 49, in <module>
+    pp=point(current,J);target,valid=colon(J,pp);print('CYCLE',n,'I',fmt(current),'p',[str(K.to_sympy(co))for co in pp],'TARGET',fmt(target),'VALID',valid,flush=True);records.append({'I':fmt(current),'J':fmt(J),'p':[str(K.to_sympy(co))for co in pp],'target':fmt(target),'valid':valid});gens.append(pp)
+       ^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/2246_balanced_nondeg_qzero_typed_cycle.py", line 42, in point
+    raise AssertionError('Noquotientpoint')
+AssertionError: Noquotientpoint

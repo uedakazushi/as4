@@ -1,0 +1,27 @@
+{
+  "status": "PASS_EXACT_DIVISOR_PIVOT_ALL_ZZ_LIFT_AND_ACTUAL_CHANGED_SOURCE_TARGET_REJECTION_WITH_CLOSED_FIBER_CONVERSE_COUNTEREXAMPLE",
+  "cases": [
+    {
+      "case": "positive",
+      "returncode": 0
+    },
+    {
+      "case": "changed_source",
+      "returncode": 1
+    },
+    {
+      "case": "changed_target",
+      "returncode": 1
+    }
+  ],
+  "unknown_factor": "tau+1",
+  "positive_uniform_lift": "T=2*A1+(1/2)*A2",
+  "factor_zero_point_inside_SF13": {
+    "kappa": 3,
+    "tau": -1
+  },
+  "fiberwise_converse_counterexample": "A=(g,1), T=(g,0). Reduced T=-1 with zero source columns. At g=0 original T=0 belongs to image, but reduced T does not.",
+  "unknown_factor_never_inverted": true,
+  "no_additional_AS_unit": true,
+  "scope": "Exact sufficient uniform membership reduction only. Do not use reduced nonmembership to exclude closed fibers at unknown divisor zero."
+}

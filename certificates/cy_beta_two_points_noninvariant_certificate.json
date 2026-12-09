@@ -1,0 +1,394 @@
+{
+  "status": "PASS",
+  "scope": "Complete finite classification of the last beta stratum: two support points with non-invariant joining line.",
+  "normal_form": [
+    "a*x**2 + d*y*z + e*z**2 - 2*f*x*y + x*z*(-n + u)",
+    "-2*a*x*y + f*y**2 + h*x*z + j*z**2 + y*z*(-n - u)",
+    "n*z**2 + x*y"
+  ],
+  "weights": [
+    [
+      0,
+      -1
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      -2,
+      -1
+    ],
+    [
+      -1,
+      -2
+    ]
+  ],
+  "exact_admissibility": "Component rank3 and z^6 in the cubic singular ideal; a28x30 matrix image test.",
+  "comparison_bound": 8,
+  "all_nonzero_pair_lattice_indices": [
+    {
+      "columns": [
+        0,
+        1
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        0,
+        2
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        0,
+        3
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        0,
+        4
+      ],
+      "index": 2
+    },
+    {
+      "columns": [
+        0,
+        6
+      ],
+      "index": 2
+    },
+    {
+      "columns": [
+        0,
+        7
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        1,
+        2
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        1,
+        3
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        1,
+        5
+      ],
+      "index": 2
+    },
+    {
+      "columns": [
+        1,
+        6
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        1,
+        7
+      ],
+      "index": 2
+    },
+    {
+      "columns": [
+        2,
+        4
+      ],
+      "index": 2
+    },
+    {
+      "columns": [
+        2,
+        5
+      ],
+      "index": 2
+    },
+    {
+      "columns": [
+        2,
+        6
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        2,
+        7
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        3,
+        4
+      ],
+      "index": 2
+    },
+    {
+      "columns": [
+        3,
+        5
+      ],
+      "index": 2
+    },
+    {
+      "columns": [
+        3,
+        6
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        3,
+        7
+      ],
+      "index": 1
+    },
+    {
+      "columns": [
+        4,
+        5
+      ],
+      "index": 4
+    },
+    {
+      "columns": [
+        4,
+        6
+      ],
+      "index": 2
+    },
+    {
+      "columns": [
+        4,
+        7
+      ],
+      "index": 4
+    },
+    {
+      "columns": [
+        5,
+        6
+      ],
+      "index": 4
+    },
+    {
+      "columns": [
+        5,
+        7
+      ],
+      "index": 2
+    },
+    {
+      "columns": [
+        6,
+        7
+      ],
+      "index": 3
+    }
+  ],
+  "all_nontrivial_stabilizer_support_candidates": [
+    {
+      "support": [
+        0,
+        6
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        4,
+        6
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        0,
+        4,
+        6
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        5,
+        6
+      ],
+      "index": 4
+    },
+    {
+      "support": [
+        0,
+        5,
+        6
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        4,
+        5,
+        6
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        1,
+        7
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        4,
+        7
+      ],
+      "index": 4
+    },
+    {
+      "support": [
+        1,
+        4,
+        7
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        5,
+        7
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        1,
+        5,
+        7
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        4,
+        5,
+        7
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "index": 2
+    },
+    {
+      "support": [
+        6,
+        7
+      ],
+      "index": 3
+    }
+  ],
+  "rank2_support_index_counts": {
+    "2": 12,
+    "1": 175,
+    "4": 2,
+    "3": 1
+  },
+  "universal_trivial_stabilizer": "Order2 forces an extra affine singularity or component rank2; order3 forces component rank2. Order4 contains order2. The two local lengths sum to7 and prohibit exchange.",
+  "full_automorphism_group": "Gm x Ga^3 for every admissible parameter, without exceptions.",
+  "witness": {
+    "parameters": [
+      "1/4",
+      "1/2",
+      "1/2",
+      "-7/8",
+      "3/4",
+      "3/16",
+      "13/16",
+      "53/32"
+    ],
+    "q": [
+      "x**2/4 - x*y + 11*x*z/8 + 3*y*z/4 + 13*z**2/16",
+      "-x*y/2 + 3*x*z/16 + y**2/2 + 3*y*z/8 + 53*z**2/32",
+      "x*y - 7*z**2/8"
+    ],
+    "membership_matrix_rank": 21,
+    "local_lengths": [
+      4,
+      3
+    ],
+    "local_groebner_bases": [
+      [
+        "y + z**3 - 2*z**2 - z/4",
+        "z**4"
+      ],
+      [
+        "x - z**2 - z/2",
+        "z**3"
+      ]
+    ],
+    "canonical_torus_chart": [
+      "1",
+      "1",
+      "4",
+      "-7",
+      "3",
+      "3",
+      "13",
+      "53"
+    ]
+  },
+  "coverage": "Together with124--131, all fifteen-coefficient beta Ore algebras have finite admissibility and complete finite isomorphism/automorphism descriptions.",
+  "limitations": [
+    "Independent audit is pending; this completes the beta stratum only, not the global AS4 classification.",
+    "Novelty of the new applications and other strata remains unsearched."
+  ]
+}

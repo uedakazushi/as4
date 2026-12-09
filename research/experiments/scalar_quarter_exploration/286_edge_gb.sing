@@ -1,0 +1,8 @@
+< "work/286_edge_data.sing";
+print("START_EDGE_STD");
+ideal G=std(I);
+print("EDGE_STD_DONE");print(size(G));print(dim(G));
+write("work/286_edge_gb.txt",G);
+int j;
+for(j=1;j<=6;j++){print(reduce(H[j]^2,G)==0);}
+quit;

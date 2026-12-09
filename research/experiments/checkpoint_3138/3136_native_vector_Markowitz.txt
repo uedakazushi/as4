@@ -1,0 +1,30 @@
+NATIVE_VECTOR_MARKOWITZ_START 1957 10 9.299823459004983
+NATIVE_VECTOR_UNIT_PIVOT 25 1930 0 27289 23084 [562, 1711, 1203, 1323, 1653, 4020, 2251, 1660, 2056, 1771] 18.21655893100251
+NATIVE_VECTOR_UNIT_PIVOT 50 1895 0 44200 35834 [1646, 3467, 2471, 2795, 3447, 7425, 3813, 3135, 3967, 3307] 49.083369437008514
+NATIVE_VECTOR_UNIT_PIVOT 75 1825 0 65856 40671 [1729, 3974, 3051, 3425, 3948, 7594, 4538, 3185, 4707, 3647] 106.670129421007
+Traceback (most recent call last):
+  File "/workspace/as4/work/3136_native_vector_Markowitz.py", line 42, in <module>
+    summary={'status':'EXACT_QQ_FIXED_DLC_NATIVE_VECTOR_MARKOWITZ_CACHE_NOT_FRESH_ORIGINAL_PROOF','source_descriptors':descriptors,'source_generation_order':['original495Pf','55globalCtimes12','49provedDLCsecondcolonCtimes12','472globalQ'],'basis_count':len(basis),'basis_DAG':nodes,'active_sources':sorted(active),'deferred_sources':sorted(deferred),'target_forms':[str(f)for f in forms],'target_initials':initial_target,'target_residual_terms':[len(q.p)for q in targets],'only_parameter_units':['xi','eta','D','L','C'],'stage_seconds':time.monotonic()-stage,'method':'Native full polynomial vector updates; shortest numerator and small unit coefficient selection. No Python scalar-coefficient inner update loop.'};Path('work/3136_native_vector_Markowitz.json').write_text(json.dumps(summary,indent=2)+'\n');print('NATIVE_VECTOR_MARKOWITZ_STOP',summary['basis_count'],len(active),summary['target_residual_terms'],summary['stage_seconds'],flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

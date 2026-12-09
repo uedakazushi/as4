@@ -1,0 +1,5 @@
+import sys,json,time
+from pathlib import Path
+sys.path.insert(0,'code')
+from scalar_quarter_nonreduced_211_cas import replay
+src=Path('work/1377_lambda3_three_variable_AC_P_469762049.sing').read_text();assert src.startswith('ring R=(469762049,r,s)');script=src.replace('ring R=(469762049,r,s)','ring R=(0,r,s)',1);script=script[:script.index(';ideal G=slimgb(J);')]+''';ideal G=slimgb(J);if(reduce(poly(1),G)!=0){ERROR("Expectedunit");}ideal RED=reduce(J,G);for(int j=1;j<=ncols(RED);j++){if(RED[j]!=0){ERROR("Originalcolumns");}}print("LAMBDA3_GENERIC_OFFAXIS_QQ_PASS");quit;''';start=time.monotonic();report=replay(script,'generic_low_Dzero_AC_nonzero',subdir='finite_three_simple_lambda3_generic_offaxis',marker='LAMBDA3_GENERIC_OFFAXIS_QQ_PASS',timeout=120);Path('work/1379_lambda3_generic_offaxis_QQ_replay_report.json').write_text(json.dumps({'status':'PASS','scope':'QQ(r,s)afterfourlineareliminationonly;alllowpivotboundariesopen','strict_QQ_CAS':report,'elapsed_seconds':time.monotonic()-start},indent=2)+'\n');print('PASS:QQ(r,s)genericlowoffaxisnecessarysystemunit',flush=True)

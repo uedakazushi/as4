@@ -1,0 +1,116 @@
+\section{単冪Jordan211の曲率非零交代層}\label{sec:quadruple211-cy-curved}
+前節で残した$Q_1(-1)$の全軌道を求める。
+最高重みは$c_0=c_{14}=c_{18}=1,c_{13}=-1$であり、その他の最高重み係数は零である。
+下位係数は、二変数三次式と二次形式
+\[
+ G=C b^3+3E b^2c+3Fbc^2+Tc^3,\qquad Q=Ub^2+2Bbc+Vc^2
+\]
+を用いて
+\[
+\begin{gathered}
+ c_{19}=C,\quad c_{20}=c_{21}=c_{24}=E,\quad
+ c_{22}=c_{25}=c_{26}=F,\quad c_{27}=T,\\
+ c_{16}=U,\quad c_{17}=B,\quad c_{23}=V
+\end{gathered}
+\]
+とする。記さない下位係数は零である。
+
+\begin{theorem}\label{thm:quadruple211-cy-curved}
+$Q_1(-1)$の全同型類は次の正規形で尽くされ、表以外の同一視はない。
+\[
+\begin{array}{c|c|c}
+ G&Q&\text{全同一視}\\\hline
+ b^3+Tc^3,\ T\ne0&2Bbc&(T,B)\sim(-T,-B)\\
+ 3b^2c&Vc^2&\text{なし}\\
+ b^3&Vc^2,\ V\ne0&V\sim\omega V,\ \omega^3=1\\
+ b^3&2Bbc,\ B\ne0&\text{なし}\\
+ b^3&0&\text{なし}\\
+ 0&2Bbc,\ B\ne0&B\sim-B\\
+ 0&b^2&\text{なし}\\
+ 0&0&\text{なし}
+\end{array}
+\]
+全代表は所定のAS正則代数を与える。
+
+全自己同型は次の具体的な行列群である。
+$X=(b,c)^{\mathsf T}$、$w=(x,y)^{\mathsf T}$、$L\in\mathrm{SL}_2$とし、
+二次形式$Q$をその対称行列とも同じ記号で表す。
+\[
+ \rho\begin{pmatrix}
+ 1&p&x&y\\0&1&0&0\\0&q&L_{11}&L_{12}\\0&z&L_{21}&L_{22}
+ \end{pmatrix},\qquad \rho\ne0
+\]
+のうち、
+\[
+\begin{gathered}
+ G(L^{\mathsf T}X)=G(X),\qquad
+ L\left(Q+\tfrac13\operatorname{Hess}G(w)\right)L^{\mathsf T}=Q,\\
+ \binom qz=-L\left(Qw+\tfrac13\nabla G(w)\right)
+\end{gathered}
+\]
+を満たすもの全てである。$p$は自由である。
+これは表の各正規形に対する必要十分な有限多項式条件であり、全零境界と離散成分を含む。
+\end{theorem}
+
+\begin{proof}
+全Schur解は九自由係数$c_1,c_2,C,E,F,T,U,B,V$を持つ。
+最高重みを保つ全中心化群は、定理の形の行列で$\det L=1$を満たすものとなる。
+$d=(c_1,c_2)^{\mathsf T}$とすると、全座標作用は
+\begin{align*}
+ G'(X)&=G(L^{\mathsf T}X),\\
+ Q'&=L\left(Q+\tfrac13\operatorname{Hess}G(w)\right)L^{\mathsf T},\\
+ d'&=L\left(d+Qw+\tfrac13\nabla G(w)\right)+\binom qz.
+\end{align*}
+この三式は$\mathrm{SL}_2$の対角・上下単冪生成元・基底交換と全平行移動について、256係数で検証した。
+従って$q,z$で$d=0$へ移せ、残る問題は表示した$(G,Q)$の全軌道である。
+同じ式の固定条件が定理の全自己同型群を与える。
+
+まず$G$の根重複型を分類する。
+三単根の場合、三つの射影根を移し、行列式を1に規格化してから対角行列を使うと、
+$G=b^3+Tc^3,T\ne0$へ移せる。
+二重根と単根の場合は$G=3b^2c$、三重根の場合は$G=b^3$へ移せる。
+係数の規格化は$\operatorname{diag}(r,r^{-1})$で行うため、$\mathrm{SL}_2$の範囲内である。
+残りは$G=0$である。
+
+三単根の場合、$w=(-U/2,-V/(2T))^{\mathsf T}$で$Q$の平方項を消し、$Q=2Bbc$とできる。
+$L=\left(\begin{smallmatrix}a&b_0\\c_0&d\end{smallmatrix}\right)$が
+$b^3+Tc^3$を同じ形の三次式へ移すなら、混合二係数の消滅条件は
+\[
+ a^2c_0+Tb_0^2d=0,\qquad ac_0^2+Tb_0d^2=0
+\]
+である。$ad-b_0c_0=1$を使ってそれぞれを組み合わせると
+$a c_0=b_0d=0$となる。
+従って$L$は対角または反対角である。
+対角では$a^3=1,T'=T,B'=B$となる。
+反対角では$L=\left(\begin{smallmatrix}0&h\\-1/h&0\end{smallmatrix}\right)$、
+$Th^3=1$となり、$(T',B')=(-T,-B)$を与える。
+正規形の平方項を保つ平行移動は零に限られる。
+これで第一行の全同一視を得る。
+
+$G=3b^2c$では
+\[
+ \tfrac13\operatorname{Hess}G(w)=\begin{pmatrix}2y&2x\\2x&0\end{pmatrix}
+\]
+なので、$x=-B/2,y=-U/2$で$Q=Vc^2$へ移せる。
+二重根と単根は個別に保存されるため、$G$の$\mathrm{SL}_2$安定化群は恒等元だけである。
+切断を保つ平行移動も零であり、$V$には同一視がない。
+
+$G=b^3$では$x=-U/2$で$Q=2Bbc+Vc^2$へ移せる。
+全最高次安定化群は
+\[
+ L=\begin{pmatrix}r&h\\0&r^{-1}\end{pmatrix},\qquad r^3=1
+\]
+である。この作用の下で
+\[
+ B'=B+hV/r,\qquad V'=V/r^2
+\]
+となり、平方項は$x$で再び消せる。
+$V\ne0$なら$B=0$へ移せ、残る同一視は$V$の三乗根倍だけである。
+$V=0,B\ne0$なら$B$は不変であり、最後に$B=V=0$を得る。
+これが第三行から第五行である。
+
+$G=0$では平行移動は$Q$に作用せず、$\mathrm{SL}_2$合同による二次形式の三階数を用いる。
+階数2は$Q=2Bbc,B\ne0$で$B\sim-B$、階数1は$b^2$、階数0は零となる。
+これで全根重複型と全下位境界を尽くした。
+全代表の存在は正則性判定から従い、表示した全中心化群を使い尽くしたので、同型条件も必要十分である。
+\end{proof}

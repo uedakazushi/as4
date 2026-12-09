@@ -1,0 +1,24 @@
+up 1 rightmu_rank 3 leftnull 3
+up -1 rightmu_rank 3 leftnull 3
+Traceback (most recent call last):
+  File "/workspace/as4/work/5355_K_point_failure_location.py", line 11, in <module>
+    try:point_quadratic(F,R,chart)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/first_I_resonant_fzero_uniform_Koszul.py", line 75, in point_quadratic
+    q=(-Q(b)+Q.generator)/2 if disc else -b/2;point=[Q.one,Q(ell0)+Q(ell1)*q,q,Q(rho)]
+        ^^^^
+  File "/workspace/as4/code/exact_gaussian_multivariate_function.py", line 133, in __call__
+    assert value.F is self
+           ^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "/workspace/as4/work/5355_K_point_failure_location.py", line 11, in <module>
+    try:point_quadratic(F,R,chart)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/first_I_resonant_fzero_uniform_Koszul.py", line 75, in point_quadratic
+    q=(-Q(b)+Q.generator)/2 if disc else -b/2;point=[Q.one,Q(ell0)+Q(ell1)*q,q,Q(rho)]
+        ^^^^
+  File "/workspace/as4/code/exact_gaussian_multivariate_function.py", line 133, in __call__
+    assert value.F is self
+           ^^^^^^^^^^^^^^^
+AssertionError

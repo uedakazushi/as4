@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/1567_lambda3_onezero_global_canonical_strict.py", line 6, in <module>
+    name=sys.argv[1];stem='work/1566_lambda3_onezero_'+name+'_global_QQ';rec=json.loads(Path(stem+'_data.json').read_text());variables=s.symbols(' '.join(rec['variables']));loc=dict(zip(rec['variables'],variables));src=Path(stem+'.in').read_text().splitlines();target_path=Path('work/1567_lambda3_'+name+'_targets.in');write_msolve_input(target_path,variables,[s.sympify(q,locals=loc)for q in rec['targets']]);target=target_path.read_text().splitlines();script='ring T=0,('+src[0]+'),dp;ideal J='+'\n'.join(src[2:])+';ideal G=slimgb(J);ideal TARGET='+'\n'.join(target[2:])+';ideal RED=reduce(TARGET,G);for(int j=1;j<=ncols(RED);j++){if(RED[j]!=0){ERROR("Targetnotnecessary");}}print("ONEZERO_GLOBAL_CANONICAL_COVER_PASS");quit;';report=replay(script,'global_canonical_'+name,subdir='finite_three_simple_lambda3_onezero_global_curves',marker='ONEZERO_GLOBAL_CANONICAL_COVER_PASS',timeout=90);Path('work/1567_lambda3_'+name+'_global_cover_report.json').write_text(json.dumps(report,indent=2)+'\n');print('WHOLE_PARAMETER_GLOBAL_CANONICAL_COVER_PASS',name,flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/scalar_quarter_nonreduced_211_cas.py", line 16, in replay
+    path=Path(folder)/'input.sing';path.write_text(script);result=subprocess.run([singular,'-q',str(path)],env=env,text=True,capture_output=True,timeout=timeout,preexec_fn=limit)
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-t_g0yx5a/input.sing']' timed out after 90 seconds

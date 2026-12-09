@@ -1,0 +1,46 @@
+F0_GLOBAL_QQ_FINISHED 0 SECONDS 0.46738860799814574 rt                 0.01 sec   4.1%
+linear algebra          0.06 sec  22.8%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                    88
+#terms in basis                2271
+#pairs reduced                 3568
+#GM criterion                451967
+#redundant elements             867
+#rows reduced                  7280
+#zero reductions               2695
+max. matrix data               2629 x 4988 (3.225%)
+max. symbolic hash table size  2^13
+max. basis hash table size     2^16
+-----------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+[2][4][39][40][3]
+#polynomials to lift             88
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+multi-mod overall(elapsed)      0.04 sec
+learning phase                  0.00 Gops/sec
+application phase               0.00 Gops/sec
+-----------------------------------------
+
+multi-modular steps
+------------------------------------------------------------------------------------------------------
+{1}{2}<17.05%><98.86%>{4}<100.00%>
+------------------------------------------------------------------------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+Max coeff. bitsize               52
+#primes                           5
+#bad primes                       0
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+CRT     (elapsed)               0.00 sec
+ratrecon(elapsed)               0.00 sec
+-----------------------------------------

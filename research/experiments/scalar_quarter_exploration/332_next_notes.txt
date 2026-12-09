@@ -1,0 +1,5 @@
+332: N3のab平方旗を全排除。Gb(p,s,u)=(a²,ab,bc+pad,cd+sac,d²+uac)。全graph正規化とトーラスで八bit模型を被覆。八完全核、90所属恒等式、一つの4変数族の全特殊値A4>=36、残り実平方。formal PASS。
+333の次対象はad平方旗。d010の唯一可能なH2(1based)について飽和がxi9,xi8,xi6,xi5,xi3,xi2²+4xi2xi7+2xi7²を与える。代入後Fcol2=-2xi2a²。H2=-2xi2²(2xi2+xi7)なのでHnonzero⇒xi2!=0、全排除見込み。各gH2冪と他五H冪の所属liftで証明化する。
+d000のH別飽和は332_d_000_H{2,3,5,6}_sat.txt。H1²,H4²は既存nil。H2飽和はxi8,xi6,xi2+2xi7,xi0。H3はxi8,xi6,xi5(xi2+2xi7),xi0xi5,(xi2+xi7)(xi2+2xi7),xi0(xi2+xi7)。H5はxi8,xi6,xi5,xi2+xi7。H6はxi6と12個の積・二次条件。minAssまたは場合分けが次。全source10変数・Pfデータ既存327。
+d001/d011全H冪nil、d100/d101/d111 Hall0、d110はxi5^4∈I⇒xi5=0、Hnonzero⇒xi2!=0、Fcol2=-2xi2a²。
+平方旗全五軌道の安定化群証明を合わせればN3の平方包含旗は329Ore族のみに完結する可能性がある。平方非包含旗全五候補は未処理。全体分類/独立監査/新規性調査は未完了。

@@ -1,0 +1,63 @@
+{
+  "status": "COMPLETED_PARTIAL_CACHE_CLEANUP_LEDGER_ALL15_PROOF_ARRAYS_AND_ORIGINAL_SOURCES_RETAINED",
+  "at_utc": "2026-11-05T22:26:55.013165+00:00",
+  "previous_7156_error": "Nine validated removals completed, then overly broad basename guard rejected deleting fresh child copy because same basename is referenced as retained ROOT source by formal code. No protected root was touched. Changed guard for duplicate fresh child to exact fullrelativepath; actualSHA equalsretainedrootandfreshPASSreport. Earlierexactremovedsizes/compressedhashesnotrecoveredandnotfabricated.",
+  "removed": [
+    {
+      "path": "work/7095_original_root_lift_frame0_proposal.txt",
+      "sha256_checked_before_unlink": "7179fb37ffcd27c8b9d4c98b16f8110c196fad16fcaa4bcf1f998afd163e2710",
+      "exact_size_not_recovered_after_ledger_error": true
+    },
+    {
+      "path": "work/7097_original_root_lift_frame1_proposal.txt",
+      "sha256_checked_before_unlink": "ec8b27c90aa79b647375773dfb59a9ce236c5b2054c692686adcfbf0f16dd190",
+      "exact_size_not_recovered_after_ledger_error": true
+    },
+    {
+      "path": "work/7140_old_B_root_lift_frame0_proposal.txt",
+      "sha256_checked_before_unlink": "b5712f761bf9ee60978b097f16f528f87e8fefc098d2a20365e0c22c062aacbb",
+      "exact_size_not_recovered_after_ledger_error": true
+    },
+    {
+      "path": "work/7141_old_B_root_lift_frame1_proposal.txt",
+      "sha256_checked_before_unlink": "cf963d1789b3571175baaf79e86746213ba5c881234c0d583a42024d635819fd",
+      "exact_size_not_recovered_after_ledger_error": true
+    },
+    {
+      "path": "work/7142_full495_B_root_lift_frame2_proposal.txt",
+      "sha256_checked_before_unlink": "6e28b79ca87a3956c50138435d9322ab50f692cbc1aab4f6ee90964f17a62a8c",
+      "exact_size_not_recovered_after_ledger_error": true
+    },
+    {
+      "path": "work/7143_old_B_frame0_embedded_full1203_proposal.txt",
+      "sha256_checked_before_unlink": "93ae9b80816efbb5c1e9a067f4a5188261aff5fd867cb5a9f06eff0e7cd96761",
+      "exact_size_not_recovered_after_ledger_error": true
+    },
+    {
+      "path": "work/7143_old_B_frame1_embedded_full1203_proposal.txt",
+      "sha256_checked_before_unlink": "7b6d8cedee863b89f66f41d3fc8345b1454d9ccbaaad09351024998cd6c1a535",
+      "exact_size_not_recovered_after_ledger_error": true
+    },
+    {
+      "path": "work/7115_conditional_B_operator_trace_residual.bin.gz",
+      "raw_sha256_checked_before_unlink_and_recomputed_on_retained": "c2bacd02f0bd50b6b753e6158c941e4a2a2fbdc1fad2559dce9a77a285d08934",
+      "byte_identical_retained": "work/7079_conditional_B_fixed_kappa3_unit_prefix_residual.bin.gz",
+      "compressed_hash_and_exact_size_not_recovered_after_ledger_error": true
+    },
+    {
+      "path": "work/7138_full495_conditional_B_operator_trace_residual.bin.gz",
+      "raw_sha256_checked_before_unlink_and_recomputed_on_retained": "8eba260c92dd8623c871f70407ed0b6474800c6dec52aa69bd38dc1e9ef055f7",
+      "byte_identical_retained": "work/7122_full495_conditional_B_unit_prefix_residual.bin.gz",
+      "compressed_hash_and_exact_size_not_recovered_after_ledger_error": true
+    },
+    {
+      "path": "work/7128_fresh_original_full_B/work/6602_original_nine_all495_Pf_flat_B_source.bin",
+      "bytes": 26674426,
+      "sha256": "62090e6d2cd2205df3b2798889a21276d4fae3add085642dfba87baa059b908b",
+      "byte_identical_retained": "work/6602_original_nine_all495_Pf_flat_B_source.bin",
+      "full_generated_child_path_absent_from_formal_inputs": true
+    }
+  ],
+  "all15_normalized_original_proofs_still_archived_byte_identical": true,
+  "no_frozen_formal_source_or_certificate_changed": true
+}

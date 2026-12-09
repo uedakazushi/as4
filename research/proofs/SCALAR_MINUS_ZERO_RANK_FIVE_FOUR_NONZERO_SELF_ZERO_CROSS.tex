@@ -1,0 +1,57 @@
+\subsection{自己対合非零・交差対合零の四成分は二つの混合比に限る}
+\label{subsec:minus-zero-rank-five-four-nonzero-self-zero-cross}
+\begin{proposition}\label{prop:minus-zero-rank-five-four-nonzero-self-zero-cross}
+半単純補面の階数二混合支持で四成分が全て非零、$u\ne0$, $t=0$ とする。
+$(f,k,o,r)=(1,k,1,1)$ と正規化すれば、平坦化候補には
+\[
+ k=\pm1,\quad \gamma=R^2\beta\ne0,\qquad
+ \lambda=\frac{R\beta u}{R-1}\ne0,\qquad
+ k=R-\frac{Ru}{2}(\lambda-\lambda^{-1})
+\]
+が必要である。$R=k$ を含み、この場合には $R=k=-1$, $\lambda=\pm1$ となる。
+\end{proposition}
+\begin{proof}
+定理\ref{thm:minus-zero-rank-five-complement-flags}の第一の入力条件は
+\[
+ F=(\gamma u^2+2(R-1)k)\beta-(R-1)^2-2(R-1)\gamma/R=0 .
+\]
+同定理の $E,C,h,s$ から $x_0=e_5$, $x_1=E^{-1}(h^{\mathsf T},s)^{\mathsf T}$,
+$x_{j+2}=E^{-1}E^{\mathsf T}x_j+E^{-1}Cx_{j+1}$ を作る。
+不変等方グラフの二つのベクトルから
+$M_3=x_0^{\mathsf T}E x_4-x_3^{\mathsf T}E x_1=0$。
+これを直接展開すると
+\[
+ M_3\equiv
+ \frac{4(\gamma-R^2\beta)(\gamma-R^2k^2\beta)}{R^3(R-1)}\pmod{F}.
+\]
+二式の差を $F$ で割った係数の分母は $R(R-1)u$ の因子のみである。
+従って $\gamma u^2+2(R-1)k=0$ の場合にも適用できる。
+$F=0$ とこの積から二平方とも非零である。
+固有面の二因子を交換し、四倍率 $(-1,-1,k,1)$ で正規化すると
+$(k,\beta,\gamma,u)\mapsto (k^{-1},k^2\beta,\gamma,-u/k)$
+となる。実際、交換後の混合対合の行を交換し、奇部分の符号 $-1$ と
+四倍率の積でトップを正規化すればよい。二つの因子はこれで交換されるため、
+まず $\gamma=R^2\beta$ としてよい。このとき $F=0$ を $k$ について解くと
+命題の $\lambda$ による式を得る。ここでは $R-k$ や $\lambda^2-1$ で割らない。
+
+$S$ を不変等方旗の定理の四行四列対称行列とする。前三段について
+$X_{j\bullet}=\bar x_j^{\mathsf T}$,
+\[
+ Y_{j\bullet}=\left((Ex_{j+1})_{1:4}
+     +v v^{\mathsf T}\bar x_j/u-h x_{j,5}\right)^{\mathsf T}
+ \qquad(1\le j\le 3)
+\]
+と置く。$XS=Y$ が必要である。零始まりの列を $X_i,Y_i$ と書くと、
+\begin{align*}
+ X_1&=-X_0/R,\\
+ H_0=\det[X_0,X_2,X_3]
+ &=-\frac{2\lambda^5(R-1)^4(k-1)(k+1)^2}{R^2u^4},\\
+ \det[X_0,X_2,Y_0]-\det[X_0,Y_1,X_3]&=H_0(k-1)/u .
+\end{align*}
+これらは上の三段の漸化式に $\beta=\lambda(R-1)/(Ru)$, $\gamma=R^2\beta$ と
+命題の $k$ を代入した有理恒等式である。
+$k\ne\pm1$ なら $H_0\ne0$。Cramer の公式と対称性から
+$S_{03}-S_{12}=(k-1)/u\ne0$ となり、四次係数の一致条件に反する。
+従って $k=\pm1$ であり、先の行交換前にも同じ結論になる。$k^2=1$ なので
+二平方の条件も両分岐で一致する。残る二つの混合比での存在・正則性はこの必要条件には含まれない。
+\end{proof}

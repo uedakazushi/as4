@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "scope": "Three scalar +/-iI,c0,curvilinear-three containing-d flags:the extra U=<ac-b\u00b2,bc,c\u00b2,ad,bd,d\u00b2> is unit;also both projections U=<ac-b\u00b2,bc,c\u00b2-epsilon bd,ad,cd,d\u00b2>,epsilon0/1,excluded.",
+  "exact_replays": [
+    {
+      "case": "global_growth_targets",
+      "singular_version": "4.4.1",
+      "script_sha256": "f39fc449aeae2b69d8087e37c6a23dda3020e26e200cd148a25d0172ad561ff0",
+      "script": "certificates/finite_three_curv_flag_b0_elimination/global_growth_targets.sing"
+    },
+    {
+      "case": "v0one",
+      "singular_version": "4.4.1",
+      "script_sha256": "c897c4227dd7969e22f0cb3ea90d0983a6bb51f09f58facb846fd384b770794f",
+      "script": "certificates/finite_three_curv_flag_b1_elimination/v0one.sing",
+      "substitutions": {
+        "0": "1"
+      }
+    },
+    {
+      "case": "v1one",
+      "singular_version": "4.4.1",
+      "script_sha256": "d647b0128e322311d8273fe3f5449552b1f5b6b857ecc35e595ef64b56f772ea",
+      "script": "certificates/finite_three_curv_flag_b1_elimination/v1one.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "1"
+      }
+    },
+    {
+      "case": "v5one",
+      "singular_version": "4.4.1",
+      "script_sha256": "e47e02f2fc565281f80f6d01065ac269198f8b0201330de7a043b621835ca6d7",
+      "script": "certificates/finite_three_curv_flag_b1_elimination/v5one.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "5": "1"
+      }
+    },
+    {
+      "case": "Lone",
+      "singular_version": "4.4.1",
+      "script_sha256": "3b97ec7216f3cde9ce6f3a4973e348ad286247c69ea1853de1e1b46653ad4f69",
+      "script": "certificates/finite_three_curv_flag_b1_elimination/Lone.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "5": "0",
+        "8": "-1/2*v2 - v4 + 1"
+      }
+    },
+    {
+      "case": "global_unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "4bdf6d5cd77446087ab21697c5e0b91bf7601398288a68e23d50dd73828b6e78",
+      "script": "certificates/finite_three_curv_flag_c_elimination/global_unit.sing"
+    }
+  ],
+  "nonzero_front_coverage": "epsilon1:ordered v0,v1,v5,L=v2/2+v4+v8 nonzero charts normalize byoverall top scaling;allunit.",
+  "growth": "The remaining Kab rowiszero;all relations atc=d0are multiplesofb\u00b2;exponential quotient.",
+  "limitations": [
+    "Other curvilinear projections,independent audit,andglobal classification remain open."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": "ACTUAL_ORIGINAL_ALL15PF_RATIONAL_FAMILY_ALIGNED_WITH_PROVED_AS_POINT",
+  "projection_x": "x",
+  "projection_y": "(x\u00b2-1)/4",
+  "u": [
+    "(3*x**12 + 4*x**11 - 18*x**10 + 20*x**9 + 85*x**8 - 248*x**7 - 732*x**6 + 328*x**5 + 1565*x**4 + 1012*x**3 - 2226*x**2 - 1116*x - 2773)/(32*x**9 + 32*x**8 - 128*x**7 - 128*x**6 + 192*x**5 + 192*x**4 - 128*x**3 - 128*x**2 + 32*x + 32)",
+    "(-3*x**6 + 2*x**5 + 11*x**4 - 4*x**3 + 19*x**2 + 2*x - 91)/(8*x**4 - 16*x**2 + 8)",
+    "(-3*x**7 - x**6 + 13*x**5 + 7*x**4 - 17*x**3 - 11*x**2 - 57*x + 197)/(16*x**4 - 32*x**2 + 16)",
+    "(-3*x**6 - 6*x**5 + 3*x**4 + 28*x**3 + 19*x**2 - 22*x - 83)/(4*x**5 + 4*x**4 - 8*x**3 - 8*x**2 + 4*x + 4)",
+    "(x**6 + 2*x**5 - x**4 + 28*x**3 - x**2 - 30*x - 63)/(16*x**4 - 32*x**2 + 16)",
+    "(-3*x**6 + 5*x**4 + 24*x**3 - 41*x**2 + 8*x - 57)/(8*x**3 - 8*x**2 - 8*x + 8)",
+    "(-3*x**6 - 6*x**5 + 3*x**4 + 28*x**3 - 13*x**2 - 22*x - 51)/(16*x**3 + 16*x**2 - 16*x - 16)",
+    "(-3*x**6 - 2*x**5 + 7*x**4 + 20*x**3 - 53*x**2 - 18*x - 15)/(32*x**2 - 32)",
+    "(-3*x**6 - 6*x**5 + 3*x**4 + 44*x**3 + 3*x**2 - 38*x - 67)/(8*x**4 - 16*x**2 + 8)",
+    "x**3/16 + x**2/16 + 3*x/16 - 21/16",
+    "(x**4 - 2*x**2 - 15)/(4*x**2 - 4)",
+    "1"
+  ],
+  "actual_P": "(x**3 - 3*x**2 - x - 5)*(x**3 + x**2 - x - 9)**4/(32*(x - 1)**5*(x + 1)**6)",
+  "full_original_Pfaffians_verified": 15,
+  "proved_AS_specialization": "x0 equals B_r=-1 in all12 original compact coordinates",
+  "seconds": 5.654397685997537,
+  "scope": "Actual rational family on Q=b\u00b2+bc+x a\u00b2+(x\u00b2-1)ac/4, all declared P-unit candidate values; geometric-generic Koszul AS4 by written finite-flat-dual/bar-complex proof from x0=B_-1. No all-closed AS or simultaneous-parameter coverage claim.",
+  "uniform_kernel_dependency": "certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json",
+  "uniform_kernel_dependency_sha256": "e50c4caf45eda362da8394dee8eec81a8885cba622cb2499807ec62ce27c1f7c",
+  "proved_family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_II_y_generic_extra_AS_family.json",
+  "proved_family_input_sha256": "ecae7ec1a5d70a1f481a0620eca969a942c6258d4b9e8e5063d6106cb7d8cfd8",
+  "proved_uniform_AS_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_II_y_four_cycle_uniform_AS.json",
+  "proved_uniform_AS_input_sha256": "945dc0564e932824d338145c6ec668b8cb5412cb22694a07f35c75cc98168e3d"
+}

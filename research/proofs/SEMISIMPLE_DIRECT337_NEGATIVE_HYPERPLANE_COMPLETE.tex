@@ -1,0 +1,111 @@
+\section{三重負固有値・単純正固有値の全分類}
+\label{sec:direct337-negative-hyperplane-complete}
+
+\begin{theorem}\label{thm:direct337-negative-hyperplane-complete}
+三重負・単純正の真の半単純中山$( -1,-1,-1,1)$の全対象は、
+補方向が高々二次なら定理\ref{thm:direct333-filtered-binary-hyperplanes}、三次なら
+定理\ref{thm:direct334-cubic-normal-hyperplanes}と定理\ref{thm:direct335-cubic-nonnormal-hyperplanes}、
+四次なら表(QH2)の全係数である。全層で非自明な単冪持上げはなく、恒等元の中央化群は各表示の全次数付き自己同型群である。
+
+四次表の第一・二行では一つの$h^2=-1$を固定し、$(a,m)$または$m$への同時符号だけで割る。
+両行の$d,l$は不変で、全自己同型群は$\mathbb G_m\times\mu_2$である。
+第三・四・五行では表の$h$と第五行の$p$を固定して$m=1$とする。
+以下の$\gamma\in\mu_4$の作用で割ると通常同型類となる。
+\[
+\begin{array}{c|c}
+\text{行}&\text{座標とその変換}\\\hline
+3&(a,d,l)\mapsto(\gamma^2a,\gamma^3d,\gamma l)\\
+4&a\mapsto\gamma^2 a\\
+5&d\mapsto\gamma^2 d
+\end{array}                                                       \tag{QH4}
+\]
+各点の全自己同型群は$\mathbb G_m$と、$\eta\in\mu_8$のうち$\gamma=\eta^2$がその点を固定する部分群との直積である。
+\end{theorem}
+
+\begin{proof}
+四次表の十分性を証明する。各環は二文字量子平面$D=k\langle x,y\rangle/(q)$の上に次数二変数$G$を加えた$B$上で、$z$（第二行では$Z=z-my$）と$t$を別々に二次Ore拡大し自由に合併したものである。
+$B=D[G;\omega]$とし、$G w=\omega(w)G$とする。第一から第三行では$G$は中心、第四行では$Gx=-xG,Gy=-yG$、第五行では$Gx=-p xG,Gy=p yG$である。
+従って$H_B=(1-u)^{-2}(1-u^2)^{-1}$である。
+
+以下$Zb=\sigma(b)Z+\partial(b),\ tb=\rho(b)t$とする。$\rho|_W=H$である。
+第一・三行で$T=s$または$f$を表の順に選び、$G=t^2$とする。$e,T,G$は互いに可換で$W,z,t$とも可換である。
+実際$e=-z^2$は下の各関係と可換であり、$\{x,z\}=-ae-mT$の$z$との交換子から$Tz=zT$となる
+（$[z^2,x]=0$）。さらに$\{y,z\}=-(G+D_0)/m$から$Gz=zG$となる。
+$Z=z$、$\sigma(x,y,G)=(-x,-y,G)$、$\partial(x,y,G)=(-ae-mT,-(G+D_0)/m,0)$、
+$Z^2=-e,t^2=G,\rho(G)=G$とする。
+
+第二行では$Z=z-my$、$G=yZ+Zy=-(t^2+D_0)/m+2me$である。
+$e,s,G$は互いに可換で、$G$は$W,Z,t$の全てと可換である。$Z$との可換性は$z^2=e$と$y^2=-e$より従う。
+$Zx=xZ,\ Zy=-yZ+G$であり、
+\[
+ \sigma(x,y,G)=(x,-y,G),\quad\partial(x,y,G)=(0,G,0),\quad
+ Z^2=(1+m^2)e-mG,\quad t^2=-D_0-mG+2m^2e,\quad\rho(G)=G .
+\]
+特に$Zs=-s Z+2Gx$である。$s$は$e,G$で割った後には正規となる。
+
+第四行では$G=t^2$、$Z=z$として、$e,f,G$は互いに可換で正規である。
+$\{x,z\}=-ae-mf$より$f$が$z$と可換で、$G=-m(yz-zy)$は$z^2=-e$より$z$と反交換する。
+\[
+ \sigma(x,y,G)=(-x,y,-G),\quad\partial(x,y,G)=(-ae-mf,G/m,0),\quad
+ Z^2=-e,\quad t^2=G,\quad\rho(G)=G .
+\]
+
+第五行では$G=t^2+dxy=m(yz-pzy)$、$Z=z$とする。$e,f$は全体で正規である。
+$f$は$[z,x]=mf$と$[z^2,x]=0$より$z$と反交換する。
+$G$は$z$と$zG=pGz$を満たし、これは$z^2=e$と$ey=-ye$から従う。
+\[
+ \sigma(x,y,G)=(x,-p y,pG),\quad\partial(x,y,G)=(m f,pG/m,0),\quad
+ Z^2=e,\quad t^2=G-dxy,\quad\rho(G)=G-2dxy .
+\]
+
+各行で$Z^2=A_0,t^2=B_0$と書く。上の写像は$B$上で定義された自己同型$\sigma,\rho$と$\sigma$導分$\partial$であり、
+\[
+ \partial^2=\sigma\partial+\partial\sigma=0,\quad
+ A_0 b=\sigma^2(b)A_0,\quad \sigma A_0=A_0,\quad \partial A_0=0,\quad
+ B_0 b=\rho^2(b)B_0,\quad \rho B_0=B_0.                            \tag{QH5}
+\]
+これらは三生成元$x,y,G$と$B$の三関係で検算できる。
+例えば第五行では$\partial(y^2)=(-p y)(pG/m)+(pG/m)y=0$、
+$\partial(x^2)=m(x f+f x)=0$であり、$xy$と$G$は$x,y$に同じ倍率で交換する。
+そのため$\rho$が$G$に$xy$を加えても関係は保たれ、$G-dxy$について最後の二式が成り立つ。
+他の行も含む全等式の係数環上の積の検算を付属検証器に与える。
+
+従って両方のモニック二次商はそれぞれ左$B$基底$1,Z$および$1,t$を持つ。
+自由合併は定理\ref{thm:direct335-cubic-nonnormal-hyperplanes}と同じ書換えで$Z,t$の交代語の左$B$基底を持つ。
+$G$を上に与えた元の二次式に写せば全ての交換関係は(QH1)から従い、逆に(QH1)はこの自由合併内で成立するから、元の二次表示と同型である。
+よって各行のHilbert級数は$H_B(1+u)/(1-u)=(1-u)^{-4}$である。
+
+\paragraph{Koszul性}
+第一から第四行まで$B$は三つの次数二パラメータの多項式環上に$1,x,y,xy$で自由である。
+その三つはそれぞれ$(e,s,G),(e,G,s),(e,f,G),(e,f,G)$である。各行における二文字平面の通常形
+$x^2=e,y^2=-e,yx=s-xy$または$yx=\pm xy,x^2=e,y^2=f$からこの自由性が分かる。
+自由合併も左$B$自由なのでこの三元は上記の順に正則正規である。
+商は二次PBWである。実際、$x^2,y^2,Z^2,t^2$が零で$yx$は$xy$に比例し、$ZW,tW$は$WZ,Wt$へ動かせる。
+四変数の基底は前段の自由基底を三元で割ったものと一致する。正規二次正則元によるKoszul持上げから各環がKoszulである。
+
+第五行ではまず$e,f$が正則正規である。$B$は$e,f,G$が張る斜多項式環上で$1,x,y,xy$により自由であり、$G$は$e,f$と反交換するので、
+左基底と上記の正規交換からこれが分かる。$d=0$ならさらに$G$は正則正規であり、三元商は同じ二次PBW基底を持つ。
+$d$が任意の場合、$e=f=0$で割った環で$x$の重みを零、$y,z,t$の各重みを一とするフィルトレーションを取る。
+この重みの随伴次数環には$d=0$の同じ二元商から全射がある。実際、消える下位項は$t^2+dxy+m(-yz+pzy)$における$dxy$だけである。
+左自由基底から、両商とも全次数ごとに同じ次元を持つので、この全射は同型である。
+各通常次数の重みフィルトレーションは有限であり、Koszulな随伴次数環からのフィルター付き持上げにより元の二元商もKoszulである。
+$e,f$を戻せば元環もKoszulとなる。
+全五行とも元のテンソルのflattening $4,6,4$からKoszul双対の全相補対合が完全となり、指定中山の四次元AS正則性を得る。
+
+\paragraph{同型、安定化群、三次固有線の単冪}
+四次最高テンソルの規格化から$z\mapsto\lambda z$、$P x=\alpha\lambda x$で$\alpha^2=1$、
+トップ倍率は$\lambda^4$である。第一・二行は$P$が$H=hJ$と可換で$x$直線を保つので$P=\alpha\lambda I$となる。
+$t$倍率は$\pm\lambda$であり、三次係数は$\alpha$倍、四次係数は不変である。$m\ne0$より主張の安定化群を得る。
+第三・五行では$H$の二固有線が$x,y$を固定する。第四行でも正規化された$C$の$xyx$係数零と$m\ne0$が$y$の剪断を消す。
+従って$P=\lambda\operatorname{diag}(\alpha,\gamma)$と書ける。
+$m'=\alpha\gamma^2m$なので$m=1$とすれば$\alpha=\gamma^2,\gamma^4=1$、$t$倍率は$\lambda\eta,\eta^2=\gamma$である。
+$C$と式(QH3)の純係数を移せば(QH4)を得る。$h$の許容値は第三から五行では$x$の固有値により区別され、$p$もその順序を持つ二平面係数である。
+
+三次固有線の式(CH3)についても群を明確にできる。交代$q$では$y\mapsto y+v x$により$b$が$2cv$だけ動き、$c\ne0$なので$b=0$に一意に規格化する。
+対称$q$の固有線の場合は$H$が最初から二線を固定する。いずれでも$x,y,z$の倍率を$u,v,\lambda$とし$A=u/\lambda,B=v/\lambda$と置く。
+(CH3)は$a'=A^2a,c'=B^2c$、$D$の$xx,xy,yy$成分には順に$A^2B,AB^2,B^3$倍を与える。
+$c=1$に取ると$B=\pm1$で、$t$倍率は$\lambda\eta,\eta^2=B$である。
+従ってこの層の全群も$\mathbb G_m^2\times\mu_4$において非零座標の指標を一とする部分群で、単冪元は恒等元のみである。
+この計算は三次固有線の両$\epsilon$に適用される。他の層は既証明の対角化可能な全群を持つ。
+最後に命題\ref{prop:direct328-binary-hyperplane}により三重負の場合は常に$[t^4]w=0$なので、列挙した三つの次数帯で全対象を尽くす。
+\end{proof}

@@ -1,0 +1,43 @@
+
+--------------- INPUT DATA ---------------
+#variables                      16
+#equations                      17
+#invalid equations               0
+field characteristic    1073741789
+homogeneous input?               0
+signature-based computation      0
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       2
+generate pbm files               0
+------------------------------------------
+
+Legend for f4 information
+--------------------------------------------------------
+deg       current degree of pairs selected in this round
+sel       number of pairs selected in this round
+pairs     total number of pairs in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current f4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  4       1      41       3 x 114        54.39%        1 new       0 zero         0.00 | 0.00         
+  5      30      47     146 x 3096        1.67%       30 new       0 zero         0.00 | 0.00         
+  6     117     141    1149 x 15476       0.58%       92 new      25 zero         0.02 | 0.02         
+  7     514     546    6415 x 55801       0.33%      330 new     184 zero         0.22 | 0.22         
+  8    2313    2422   31359 x 182702      0.23%     1161 new    1152 zero         3.11 | 3.11         
+  5     564    3276    1841 x 8353        0.76%      339 new     225 zero         0.37 | 0.37         
+  6    2727    4364   12108 x 31480       0.46%     1547 new    1180 zero         3.42 | 3.42         
+  6      26   16682    3272 x 11164       2.61%       26 new       0 zero         0.14 | 0.14         
+  7   15544   16924   63429 x 99237       0.37%     6982 new    8562 zero

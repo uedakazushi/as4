@@ -1,0 +1,38 @@
+WIP745 — written mathematical route; NOT registered theorem, full AS sufficiency OPEN.
+Actual source calculation5404: on global744Sunit model, all fifteen Phi after f²=-b/a have cleared numerators divisible a common explicit quadratic R2(C,H,y) with 17 terms. Phi2 is a unit times f*R2 offxy1/Delta; Phi7 identically0. All telescope quotients verified in5404 fororiginalPhi andP.
+
+Definitions (NO Gamma):
+a=(H-y)*DH, DH=2H³-H²y+1.
+Q=4H4 C²+(12H5-4H4y)C+10H6-7H5y+H4y²+5H3-H²y+a f².
+R=d C+N0+B f²,
+d=8H4(H³-1), N0=16H8-10H7y+H6y²+6H5-H²,
+B=8H6-10H5y+3H4y²+6H3-4H²y+1=-A*DH,
+A=-4H³+3H²y-1.
+By direct hand expansion (NEEDS NEW NATIVE identity), 2H²R2+A Q=-(H-y)R.
+R2 is the 17-term commonquadratic in5404; deriveitfromthisidentity, no transcription needed.
+On f!=0, oldparent736 code first_I_resonant_Sunit_quartic_flat_model.py::verify_quartic_flat_model checks fresh identity normal(H6Phi2+2f(H²y+1)R)=0 modulo Qmonic/HI, without Gamma in this step. Thus R necessary. On f0 parent737 forces Gamma globally; SAME parent736 function replays19source1095term QQvectorP0R0 identity moduloQ0/HI withGammaH. HencePunit=>R0 alsof0. Can call READONLY verify_quartic_flat_model with quartic_model_literals from research_inputs/...form_I_resonant_all_closed_AS_complete.json; do NOT parentwrapper (rewritespinnedcert). It also verifies the following quartic eliminant identities WITHOUT Gamma already.
+C=N/d with N=-(N0+B f²); q2NN+q1Nd+q0d²=4H4 DH² J.
+J=A²f4+2H² b f²+H4T,
+b=12H6-16H5y+3H4y²+24H3-10H²y-1,
+T=8H6-8H5y+H4y²+40H³-6H²y+1.
+A0 => y=(4H³+1)/(3H²), b=-4(H³-1)² unit offdiag. Thus J primitive/nonzero EVERY basepoint Hunit,H³!=1; degree4 except A0 (newKcurve) degree2.
+Converse to Q/R: a²Phi_i -N_i=Q*quot_i exacttelescope (5404). Each Laurent-cleared N_i divisible R2. Via2H²R2=-(H-y)R-AQ allPhi in ideal(Q,R) aftera/H localized. Need explicitnewsourcebinding and exacthomogeneousideal identities, not just gcd heuristic.
+
+Important P² complete intersection insight (NOT NATIVE-BOUND YET):
+Introduce S=v4, homogeneous coordinates[S:C:f]. Define
+Qh=4H4 C²+(12H5-4H4y)C S+(10H6-7H5y+H4y²+5H3-H²y)S²+a f²,
+Rh=d C S+N0 S²+B f².
+Full V homogeneous linear inS,C,f:
+V4=S,V6=C,V5=f,V1=2H(y-2H)S-2HC,V3=(y-2H)S+2C,V8=-HC,V9=f/H²,V11=(Hy²-4H³-3)S-2H(H+y)C,p=2f/H.
+RecoverV0,V7,V2,V10 fromfullglobal3L constantpivots as739fulloriginalN; buildallglobalQ/Phi/P and compareaffinehomogenization in(C,f) (Qdegree2/Phi4/P3). DoNOT homogenize raw sourcesH variable incorrectly; markedH coefficientunscaled, originalauxH=H*S.
+OnS0: Qh=4H4 C²+a f²; aunit andprojectivity forceC,f nonzero. Rh=B f²=0 =>A0 (DHunit). ThenyK=(4u+1)/(3H²), u=H³, xK=(u+4)/(3H); normalizeC=-1, f²=18u²/(u+1)², so exactlyr±sqrt2 model740/742. Nativecheckfull12coordinates/P precisely. AtSunit recovermarkedH=(yS+2C-V3)/(2S). AtSzero recoverH=-V1/(2C). Thus no duplicateacrossdifferentmarkedcubicHroots, andALLoriginalgeometricPunitcandidates onopen accounted by744+740 iffPunitpointsinQh/Rh.
+Fibers: A!=0 =>Bunit⇒S0impossible, affineJdegree4/leadingA²unit ⇒length4. A0 =>Rh=S(dC+N0S), dunit, Q|S0 has2distinctpoints (aunit), Qonotherline hasf²coeffaunit⇒length2 (couldnonreduced), no commoncomponent. Thus allfibersofintersection2conics zero-dimensionalCIdegree4; projective⇒finite; base(H,y) regular, relativeCI/Koszulresolution⇒finiteflatdegree4. MarkedcubicH³-yH²+xH-1 hasDeltaunit ⇒finiteetaledegree3 overopenxy1/diag/disc. Pushdegree4⇒length12finiteflatMODEL. NOT ORIGINAL SCHEME EQUALITY unless separateideal/saturationproof! OnlygeometricPunitcandidatebijectioncurrentlyplannable; originalnilpotentsmaydiffer. FullASsufficiencyofallPunitYpointsOPEN. Uniform12upperboundgeometric followsmodeldegree12;generic12known.
+
+Potential next AFTER745: full conditional AS isomorphisms ofmainmodel viafinite normalizer; invariants
+u=H³, v=H²y, z=f²/H², c=C/H.
+J/H4=A(u,v)² z²+2b(u,v)z+T(u,v), withA=-4u+3v-1,b=12u²-16uv+3v²+24u-10v-1,T=8u²-8uv+v²+40u-6v+1.
+c=-[16u²-10uv+v²+6u-1+(8u²-10uv+3v²+6u-4v+1)z]/[8u(u-1)].
+D(q):H->q4H,y->q4y,f->q f,C->q4C (S1normalization) ⇒u,v,z invariant, D orbitscomplete sinceq6 covershμ3/f±.
+ExpectedactualJ onS1: Sraw=H S,fraw=-f/H, dividingbyH givesf'=-f/H²,H'=1/H,y'=x. Hence invariantsJ:(u,v,z)->(1/u,(1+v-u)/u,z). NEEDFRESH ACTUAL12/256tensor identity/sourceT toprove, notonlysurfacepreservation.
+Jfixedu²1. u1excludedoffdiag, u=-1 andvfixrequiresv=-1⇒xy1excluded. Dstabilizergexistsiff f0, givingAutGmμ2 forfixedGammaF, otherwiseAutGm. ConditionalASmembercompleteiso maybequotientsurfaceinvolution. NewSzeroK stable separatefamily underD/J; originaltopS1 underJ scaleHunit, so no Sunit/Szeroisomorphism onopen. Still ASparameterlocusmainmodelundetermined.
+Potential Punit positivity: NormP overquarticJ (quadraticF=f²) mightfactoronlyalreadyexcludedxy1/diag/Delta andleadingA artifacts; compute resultants withP(Csol) polynomialF³ andquadraticJ. CouldprovePunitforallYmodelonopen, but NOT TESTED/NOT CLAIMED. EveniftrueKoszul/allASnotautomatic; needfinitefiltrationcovers or explicit recognition.

@@ -1,0 +1,1 @@
+< "work/353_BD_C_x1_data.sing";ideal T=H[1]^2,H[2]^2,H[4]^2,H[5]^2,H[6]^2;matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int j,k;for(j=1;j<=nrows(W);j++){for(k=1;k<=ncols(W);k++){if(W[j,k]!=0){write("work/353_BD_C_x1_lift_witness.txt",string(j)+"|"+string(k)+"|"+string(W[j,k]));}}}quit;

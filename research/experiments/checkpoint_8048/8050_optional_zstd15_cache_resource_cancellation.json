@@ -1,0 +1,12 @@
+{
+  "status": "OPTIONAL_PHYSICAL_ZSTD15_CACHE_CANCELLED_FOR_OBSERVED_COMPRESSION_SPEED_AND_WORKER_TIME_BOUND",
+  "utc": "2026-11-07T00:41:02.434025+00:00",
+  "compression_pid": 154267,
+  "own_bounded_worker_parent_pid": 153015,
+  "partial_compressed_bytes": 172830720,
+  "observed": "138MiB after 141sec; remaining full snapshot cannot finish within the worker 1650sec whole guard",
+  "all_P_V_actual_RAW_delete_W_already_PASS": true,
+  "all_complete_source_image_and_original_parents_retained": true,
+  "mathematical_result_unaffected": true,
+  "next": "Reconstruct exact known RAW from durable complete-source graph in bounded cache-only worker and save zstd9 instead of zstd15, independently full hash/bytes/CRC check; then use physical cache for subsequent cycles."
+}

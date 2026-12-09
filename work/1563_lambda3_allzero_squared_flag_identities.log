@@ -1,0 +1,10 @@
+ALLZERO_SQUARED_FLAG_IDENTITY_INPUT 1890 5
+SPAN_SELECTED 1890 2984 RANK 1532 TARGETS 5
+Traceback (most recent call last):
+  File "/workspace/as4/work/1563_lambda3_allzero_squared_flag_identities.py", line 15, in <module>
+    forms=[v[7],v[9],v[8]-2*v[13],v[4]-2*v[5],v[3]-v[10]+v[13]];targets=[P*R.from_expr(v[2]*q*q)for q in forms];print('ALLZERO_SQUARED_FLAG_IDENTITY_INPUT',len(sources),len(targets),flush=True);report=certify_polynomial_span(sources,targets,max_primes=10);report['scope']='FullQQhomogeneousidentitiesP*v2*Lnecessaryallzero-rank3cross;noCASproperGBassumed';report['forms']=list(map(str,forms));Path('work/1563_lambda3_allzero_squared_flag_identities_report.json').write_text(json.dumps(report,indent=2)+'\n');print('ALLZERO_SQUARED_FLAG_FULL_QQ_IDENTITIES_PASS',flush=True)
+                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_polynomial_span.py", line 51, in certify_polynomial_span
+    assert not any(rem),('Selected rows failed to span target in a new prime',prime,target)
+           ^^^^^^^^^^^^
+AssertionError: ('Selected rows failed to span target in a new prime', 1009, 0)

@@ -1,0 +1,39 @@
+\subsection{自己対合零の四成分における等平方と四乗根の全点}
+\label{subsec:minus-zero-rank-five-four-zero-resonances}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-zero-resonances}
+自己対合零の四成分の非負一比で $s=t/(R-1)$ とする。
+$s^2=1$ では、$R^2=-1$ のとき二平方がともに零で候補はなく、
+$R^2\ne-1$ の全候補は正則である。
+$R^2=-1$ の全域では一つの原始四乗根 $I$ を選び列交換で $R=I$ に固定する。
+$s^2\ne1$ の候補が正則である必要十分条件は
+\[
+ (s+I\zeta)(s\zeta+I)\ne0 .
+\]
+全同型と自己同型群は定理\ref{thm:minus-zero-rank-five-four-zero-cross}の二交換で与えられる。
+\end{theorem}
+\begin{proof}
+$s^2=1$ のとき $\gamma=\beta$ である。行交換で $s=1$ に取れる。
+$R^2=-1$ を除けば平方は非零であり、$z=Q+P$, $z'=Q-P$ として
+\[
+ w_1=-P+Q,\qquad w_2=(R-1)x/2-(R^2+1)y/[2(R+1)]+P
+\]
+を使う。$R^2=-1$ のとき列交換で $R=I$ に固定し、$s^2\ne1$ では $\gamma=-\beta\ne0$。
+二つの点は $z=Q+IP$, $z'=Q-IP$ であり
+\[
+ w_1=(I-1)(1-s)x/2-P+Q,\qquad w_2=I(s+1)x/2+(s-1)y/2+P
+\]
+を使う。いずれも純混合関係は前の交差対合零の二行列と同じである。
+元の六評価列で、前者では $R(R^2-1)(R^2+1)\zeta$ を反転し、
+後者では $(s^2-1)\zeta(s+I\zeta)(s\zeta+I)$ を反転して、
+四点の左右乗法の階数三、四平面の右積の階数五を確かめる。各組について分子が
+局所化で単位イデアルを生成する小行列式を検証器に与えた。
+四つの零積および四コロン包含も直接検算でき、定理
+\ref{thm:minus-zero-rank-five-complement-three-koszul}が正則性を与える。
+
+$R=I$ の第一除外曲線 $\zeta=I s$（$s\ne0$）では $a=z$、
+第二除外曲線 $\zeta=-I/s$ では $a=z'$ を取る。$\mathbb Q(I)(s)$ 上で
+$O_a,I_a$ は二次元、$T_a$ は階数二テンソルが張る直線である。
+$zz'=z'z=0$ と合わせて定理\ref{thm:minus-zero-rank-five-three-generic-regular}により
+$\dim A_{6n}\ge2^n$ である。各曲線上の全点への特殊化により、
+二つの除外点が一致する $s^2=-1$ のときも指数成長する。
+\end{proof}

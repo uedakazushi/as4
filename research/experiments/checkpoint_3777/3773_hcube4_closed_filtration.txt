@@ -1,0 +1,9 @@
+PROJECTIVE_A9_CANDIDATE_PASS {'kind': 'h_cube4', 'V11': 0, 'principal_Pf_norm_nonzero': True, 'all15_border_Pf_zero': True, 'field_degree': 12, 'seconds': 0.45535880100214854}
+A9_CLOSED_NIL_COLON_PLANE h_cube4 a1 0.5042783340031747
+Traceback (most recent call last):
+  File "/workspace/as4/work/3773_hcube4_closed_filtration.py", line 14, in <module>
+    exec(compile(b,'h4_actual_closed_model','exec'))
+  File "h4_actual_closed_model", line 32, in <module>
+  File "h4_point_filtration_functions", line 84, in analyze_model
+  File "h4_point_filtration_functions", line 24, in rref
+AssertionError: NoUnitPivot

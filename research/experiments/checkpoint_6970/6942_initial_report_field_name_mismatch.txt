@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6942_known_factor_engine_and_codec_controls.py", line 19, in <module>
+    op=json.load(open(prefix+'_unitizer_0_applied.json'));assert op['unit_determinant_of_actual_source_column_basis_change']and op['independent_ZZ_full_combined_column_identity']and op['actual_nonpivot_word_plus_one_rejected']
+                                                                 ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'unit_determinant_of_actual_source_column_basis_change'

@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "scope": "All scalar +/-iI,c0 candidates with a finite curvilinear length-three base excluded:three complement models andfour containing-d flags.",
+  "last_model": "U=<ac-b\u00b2,bc,c\u00b2-ad,bd,cd,d\u00b2>",
+  "nonzero_front_forms": [
+    "v0",
+    "v3",
+    "v5 + 2*v7 + 2*v8"
+  ],
+  "last_exact_replays": [
+    {
+      "case": "front0",
+      "singular_version": "4.4.1",
+      "script_sha256": "1bdf37a1fd655a78fcd6962cd8b36094806dbc25bf3c7823fa80cd2103592ccf",
+      "script": "certificates/finite_three_curv_last_flag_elimination/front0.sing",
+      "unit": true,
+      "substitutions": {
+        "0": "1"
+      }
+    },
+    {
+      "case": "front1",
+      "singular_version": "4.4.1",
+      "script_sha256": "5763cc8933fe08a2ea054b37760916c4875aa1e9cdee0682d1fdf1a468032e0e",
+      "script": "certificates/finite_three_curv_last_flag_elimination/front1.sing",
+      "unit": true,
+      "substitutions": {
+        "0": "0",
+        "3": "1"
+      }
+    },
+    {
+      "case": "front2",
+      "singular_version": "4.4.1",
+      "script_sha256": "f3b2a9723d35f8fc2c32dbadea9b1580a33c537d32485e82dc8cfc7923e7ab67",
+      "script": "certificates/finite_three_curv_last_flag_elimination/front2.sing",
+      "unit": false,
+      "substitutions": {
+        "0": "0",
+        "3": "0",
+        "5": "-2*v7 - 2*v8 + 1"
+      }
+    }
+  ],
+  "Pfaffian_inverse_identity": "CSS*Q=P*I6,verified as polynomial identities",
+  "last_relation_obstruction": "Allsix KS*Q*e5 entries vanish;P!=0 gives actual relation d\u00b2;quadraticdual surjects tok[D],contrary tofinite Koszul dual.",
+  "dependencies": [
+    "scalar_quarter_finite_three_projection_geometry_certificate.json",
+    "scalar_quarter_finite_three_complement_kernels_certificate.json",
+    "scalar_quarter_finite_three_square_front_exclusions_certificate.json",
+    "scalar_quarter_finite_three_curv_flags_b_excluded_certificate.json"
+  ],
+  "limitations": [
+    "Independent audit,novelty search,other finite base types,andglobal classification remain open."
+  ]
+}

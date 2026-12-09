@@ -1,0 +1,369 @@
+{
+  "status": "PASS",
+  "scope": "Full original secant-Jordan isomorphism and graded automorphism classification.",
+  "normalization": "r=1,ell=-1,delta!=0",
+  "moduli": "{h in A5:h0*h2-h1^2!=0}/(C2 x C2)",
+  "actions": {
+    "S": "h_i -> -h_i",
+    "T": "h_i -> (-1)^i h_i"
+  },
+  "actual_generator_matrices": {
+    "S": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1
+      ]
+    ],
+    "T": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0
+      ]
+    ]
+  },
+  "full_group": "Gm x C2 if h1=h3=0 or h0=h2=h4=0; Gm otherwise.",
+  "all_admissible_supports": [
+    {
+      "support": [
+        1
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm x C2"
+    },
+    {
+      "support": [
+        0,
+        1
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        0,
+        2
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "full_automorphisms": "Gm x C2"
+    },
+    {
+      "support": [
+        1,
+        2
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        0,
+        1,
+        2
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        1,
+        3
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm x C2"
+    },
+    {
+      "support": [
+        0,
+        1,
+        3
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        0,
+        2,
+        3
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        1,
+        2,
+        3
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        1,
+        4
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        0,
+        1,
+        4
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        0,
+        2,
+        4
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "full_automorphisms": "Gm x C2"
+    },
+    {
+      "support": [
+        1,
+        2,
+        4
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        1,
+        3,
+        4
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "stabilizer_even_odd_signs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_automorphisms": "Gm"
+    }
+  ],
+  "coefficient_line_uniqueness_determinant": "h0*h2 - h1**2",
+  "lift_relations": "S²=T²=I,ST=-TS; every admissible nontrivial stabilizer is cyclic and has an order-two lift.",
+  "limitations": [
+    "Four remaining rank-dropping original ranges and global classification remain.",
+    "Independent audit and novelty search pending."
+  ]
+}

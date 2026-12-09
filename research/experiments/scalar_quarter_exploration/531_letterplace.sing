@@ -1,0 +1,10 @@
+LIB "/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD/freealgebra.so";
+ring r=1009,(a,b,c,d),dp;
+def L=freeAlgebra(r,10);
+setring L;
+ideal I=721*a*b+901*a*d+289*b*a+108*b*c+901*c*b+54*c*d+108*d*a+955*d*c,145*a*b+505*a*c+432*a*d+864*b*a+577*b*c+540*b*d+505*c*a+432*c*b+793*c*d+577*d*a+469*d*b+216*d*c,972*a*b+19*a*d+37*b*a+216*b*c+469*b*d+793*c*b+108*c*d+991*d*a+540*d*b+901*d*c,901*a*b+739*a*c+793*a*d+108*b*a+451*b*c+270*c*a+559*c*b+108*c*d+216*d*a+901*d*c,577*a*b+135*a*c+216*a*d+432*b*a+793*b*c+505*b*d+874*c*a+216*c*b+901*c*d+793*d*a+505*d*b+108*d*c,196*a*b+469*a*c+37*a*d+813*b*a+901*b*c+938*b*d+540*c*a+108*c*b+721*c*d+972*d*a+71*d*b+289*d*c;
+ideal G=twostd(I);
+print("SIZE");size(G);
+for(int j=1;j<=size(G);j++){print(deg(G[j]));}
+write("work/531_letterplace_basis.txt",string(G));
+quit;

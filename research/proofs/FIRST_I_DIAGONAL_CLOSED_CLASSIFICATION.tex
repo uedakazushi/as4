@@ -1,0 +1,84 @@
+\section{第一形式の三つの対角面の全閉分類と自己同型群}
+\label{sec:first-I-diagonal-closed-classification}
+スカラー中山 $\omega I$, $\omega=\pm i$ とし、元関係空間の対称射影が
+$U_{x,y,t}=\langle ab,ad,bd-a^2,cd,d^2-ac,b^2+c^2+xa^2+yac+tbc\rangle$
+である二被約基点の第一形式を考える。許容域は $t^2\ne4$ である。
+$R$ の対称射影がこの六平面に等しければ純交換子次元は零であり、
+定理\ref{thm:first-I-Pzero-intrinsic-bridge}により主 Pfaffian $P$ は可逆である。
+
+\begin{theorem}\label{thm:first-I-diagonal-closed-classification}
+$x^3=y^3$ とする。固定した射影と中山符号のもとで対象代数が存在する必要十分条件は
+\[
+ n\ne-1,3,\qquad
+ n=\begin{cases}x^2/y&xy\ne0,\\0&x=y=0.\end{cases}
+\]
+$t\ne0$ では、対角形に移ったあと、長さ十二の構成被覆 $K_{12}$ の個別に
+$P\ne0$ である相異なる幾何点が表示の全リストである。三つの標識は
+$h=1$ と $h^2-(n-1)h+1=0$ の二根で、各標識の二つの平面二次式は
+節\ref{sec:first-I-diagonal-generic-original-exhaustion}と
+節\ref{sec:first-I-diagonal-closed-embedding-P-divisor-coverage-open}の極のない式を用いる。
+全てが Koszul で、異なる標識、重複点、異なる射影パラメータも含めた通常の同型判定は下の有限式で与えられる。
+この $t\ne0$ 全域で $\operatorname{Aut}_{\rm gr}=\mathbb G_m$、
+単冪元は恒等元一つで、その中央化群は $\mathbb G_m$ である。
+$t=0$ は既証の第一形式 $t=0$ 全閉分類の対角行であり、その特殊値表と群を用いる。
+\end{theorem}
+
+\begin{proof}
+第一形式の射影正規化群 (QBN8) は
+$G(\rho)=\operatorname{diag}(1,\rho^{-1},\rho^2,\rho)$, $\rho^6=1$ と
+$J=(a,d)(b,c)$ で生成され、係数に
+$(x,y,t)\mapsto(\rho^2x,\rho^4y,\rho^3t)$ および $(y,x,t)$ として作用する。
+$xy\ne0$ なら $\rho^2=x/y$ と選んで $(n,n,\rho^3t)$ にできる。
+文字 $\rho^2,\rho^3$ は独立に三乗根と二乗根を取る。
+射影商の座標を $p=xy$, $q=x^3+y^3$, $T=t^2$ とすれば、
+三乗根作用の不変環は $p,X=x^3,Y=y^3$ で生成され、関係は $XY=p^3$ のみである。
+$X,Y$ を交換する対合の不変環は $p,X+Y$ で生成されるため、全不変環は $\Bbbk[p,q,T]$ である。
+三対角面の像は $q^2=4p^3$、正規化は $(p,q)=(n^2,2n^3)$ である。
+判別式は $p^2-4q+18p-27$ で、その引戻しは $(n+1)(n-3)^3$。
+従って定理\ref{thm:first-I-double-discriminant-all-closed}から $n=-1,3$ は全て空である。
+
+$t\ne0$ とする。$n=0$ は定理\ref{thm:first-I-n-zero-allclosed-original-mainPunit-target-AS}であり、
+$n=1$ は定理\ref{thm:first-I-diagonal-n1-all-intrinsic-ratios}の全閉分類に従う。
+その他の $n$ で $\omega=i$ を選ぶ。いずれかの平方零元の内在比率が $+i$ なら、
+系\ref{cor:first-I-diagonal-intrinsic-plus-i-three-parent-allclosed}によって元対象が
+三標識の構成被覆に属し、両比率が $+i$ となる。$-i$ は
+定理\ref{thm:first-I-diagonal-minus-i-parent-allclosed-AS-exclusion}により排除される。
+従って構成被覆外の元対象があれば二つとも非例外比率である。
+節\ref{subsec:first-i-diagonal-reciprocal-parents-empty}により $Aa\ne1$ で、
+節\ref{subsec:first-i-strategy304-mobius-crossing}により必ず $j=2-k$ となる。
+これは節\ref{subsec:first-i-diagonal-direct305-shift-quartic-empty}と矛盾する。
+逆に、個別 $P$ 単元の十分性、Koszul 性、全ての自己同型群は
+定理\ref{thm:first-I-diagonal-all-constructed-AS-iff-Punit}に従う。
+もう一つの符号へは、係数恒等式の $i\mapsto-i$ によって移る。
+
+存在条件の十分性を各係数で確認する。標識 $h=1$ の零因子の支持は
+$LG=0$ であり、$L=n+1-T$,
+$G=-T^2+(2n^2-6n+8)T-9n^2+30n-25$ とする。
+$LG\ne0$ なら四次被覆の全点が単元である。
+$L=0$ では定理\ref{thm:first-I-diagonal-Lzero-all-constructed-Punit-AS}の全点数表より
+どの値にも対象がある。$G=0$, $L\ne0$ では
+定理\ref{thm:first-I-diagonal-h1-all-individual-Punit-closed-AS}により標識 $1$ の単元点があるか、
+$n=1,5/3$ である。$n=1$ では $G=-(T-2)^2$ なので $L=0$ に戻る。
+$n=5/3$ の残点は $T=32/9$ であり、二次標識の結果式 (DCP9) の
+$(T-4)MLH$ はこの点で非零である。従って両二次標識の全点が単元である。
+$t=0$ では既存の全閉分類の存在条件も同じ判別式の非消滅である。
+
+元頂テンソル直線を $[w]$ とする。全ての通常の次数付き同型は、同じ中山符号のもと、
+ある $G(\rho)J^\varepsilon$ が射影係数を指定の係数へ移し、かつ
+$[w']=[(G(\rho)J^\varepsilon)^{\otimes4}w]$ となる場合に限り存在する。
+必要性は射影正規化群の完全性と頂直線の内在性、十分性は平坦化の像が
+元の関係空間であることによる。長さ十二の非被約繊維でもこの判定は幾何点に適用する。
+\path{code/verify_first_I_diagonal_closed_classification.py} は不変量の変換、
+判別式の降下、存在証明で分岐した特殊値の計算を有理係数で照合する。
+\end{proof}
+
+\begin{corollary}
+第一形式の $t(t^2-4)\ne0$ のどの元 AS に対しても
+$\operatorname{Aut}_{\rm gr}=\mathbb G_m$ であり、単冪持上げは自明である。
+\end{corollary}
+\begin{proof}
+$x^3=y^3$ は上の定理を適用する。$x^3\ne y^3$ なら
+$G(\rho)J$ が係数を固定できず、$G(\rho)$ が固定すれば
+$t\ne0$ から $\rho^3=1$、さらに $(x,y)\ne(0,0)$ から $\rho^2=1$ となる。
+したがって射影恒等元だけが残る。
+\end{proof}

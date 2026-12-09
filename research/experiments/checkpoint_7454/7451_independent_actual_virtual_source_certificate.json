@@ -1,0 +1,45 @@
+{
+  "status": "PASS_ACTUAL_ALL261_ROW_FIVE_SOURCE_VIRTUAL_VECTOR_INDEPENDENT_TWO_VARIABLE_ZZ_REAL_NONPIVOT_PLUSONE_AND_DELTA_SQUARED_KNOWN_UNIT",
+  "source_keys": [
+    415,
+    528,
+    813,
+    1428,
+    1655
+  ],
+  "parent_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "input_frame_RAW_verified": true,
+  "B_RAW_verified": true,
+  "logical_rows": 261,
+  "all_independent_row_ZZ_identities": 261,
+  "real_nonpivot_plusone_rejected": true,
+  "negative_word": 34,
+  "unit_pivot_row": 8858374144,
+  "unit_pivot_known_factor_powers": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "all_weights_nonunit": true,
+  "requires_all_original_source_columns_retained": true,
+  "artifact_hashes": {
+    "work/7445_actual_five_full_source_frame.bin.gz": "37297579ce2ab2fd8e51a48c8d361bf654978aa3d5e564192c416527efa639b2",
+    "work/7447_actual_delta_squared_virtual_source_virtual_source.bin.gz": "c333eb726567a9f1aa8f680017bd01113b638ab71f1d09b67413c8abfa0b213b",
+    "work/7443_delta_square_actual_source_weights.txt": "82e50c79ac49d5ba00b106b39b8923f6aad7d5d6fed0b598f34caa7132a2f6c4",
+    "work/7443_delta_square_source_weight_classification.json": "2b1b711b1a4f48c2be7466517532830a9b807d38a2e95a4e0ee49e2c886f835e"
+  },
+  "seconds": 4.068192485981854,
+  "scope": "Exact full actual source-vector membership with a known-unit row. No source replacement determinant assumed. Actual redundant-source Gaussian forward and whole parent byte inverse pending."
+}

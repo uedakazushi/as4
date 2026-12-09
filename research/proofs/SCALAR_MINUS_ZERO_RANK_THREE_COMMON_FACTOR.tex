@@ -1,0 +1,73 @@
+\subsection{共通因子を持つ二次元射影の全排除}
+\label{subsec:minus-one-square-common-factor}
+以下 (SR3-1) の真正な一平方方向の場合を考え、$p=x^2=Z$, $H=kx\oplus W$ とする。
+\begin{lemma}\label{lem:minus-one-square-pencil-ann}
+$\ker(p\cdot -:H\to (A_0)_3)=0$。
+\end{lemma}
+\begin{proof}
+補題\ref{lem:minus-square-linear-annihilator}より $px\ne0$ を示せばよい。
+もし $px=0$ なら $C=A_0/\operatorname{Ann}(p)$ で $x=0$ なので $C$ は $T(W)/(N)$ の商である。
+定理\ref{thm:minus-one-square-square-line}の五型のどれでもこの二文字環は一元上左右いずれかで有限である。
+共通左因子 $yW$ では $z^i,z^i y$ が張り、右因子ではその逆順である。
+二平方零では交互語が $k[yz+zy]$ 上有限、交差積零では $k[y+z]$ 上有限である。
+$y^2=0,yz+\lambda zy=0$ では $y$ を右に移す。
+$p A_0$ が同じ側で有限となり、前節と同じイデアル補題に反する。
+\end{proof}
+
+\begin{theorem}\label{thm:minus-one-square-common-factor}
+二文字射影 $N=yW,Wy$ はともに不可能である。
+\end{theorem}
+\begin{proof}
+反対環も同じ真正性と (SR3-1) の反対表示を持つので $N=yW$ を扱う。
+$yw=x l_w+r_w x+c_w p$ ($w\in W$) と書く。$l,r,c$ は $w$ に線形である。
+$W$ 文字数でろ過すると次数三の先頭の重なりは $yyw$ の二次元である。
+$xN,Nx$ を法として、重なりが与える二文字 $W$ 部分は
+\[
+ T(w)=x l_y w+r_y xw-yx l_w-y r_w x .
+\]
+最後の項は $Nx$ に入る。もし $T$ が単射なら、$W$ 一文字以下で関係がなく、
+$Q_w=[p,w]$ ($w\in W$) は独立な二行である。
+実際三文字部で相殺可能なのはこの二つの重なりだけで、二文字部の $xN,Nx$ も独立である。
+$\delta x=aD+[x,l]$, $D=[y,z]$ とする。$a=0$ では $[\delta x,x]$ の中央 $xlx$ は
+$Q_w$ では消せない（$\delta x\ne0$）。$a\ne0$ でも $a(Dx-xD)$ の右端の $Dx$ は
+$Nx$ と $T(W)$ では消せない。いずれも (OS) の階数二に反する。
+
+従って $T(w)=0$ の非零 $w$ があり、左端と中央の比較から
+$l_y=\alpha y$, $r_y=\rho y$, $l_w=\rho w$ となる。
+$\alpha=\rho$ なら $(y-\rho x)^2$ は $p$ の倍数で平方零または第二の平方方向となる。
+よって $w$ は $y$ と独立で、それを $z$ に選ぶ。$y$ の持ち上げを $y-\rho x$ にすると、水平関係は
+\[
+             y^2=t xy+d p,\qquad yz=A yx+B zx+e p,\qquad t\ne0 .
+\]
+これらを簡約に用いる。$W$ の文字数を減らし、長さ三の重なりは $yyy,yyz$ のみである。
+$yyy$ の二簡約の差は最高部に $t yxy$ を持つ（差の符号を選ぶ）。
+$yyz$ の差は、既約語で次の一行である。
+\[
+ U=d pz+tB xzx-B^2zp-(AB+e)yp+(te-Ad-Be)xp.
+\]
+$U=0$ なら $yyz$ の重なりの解消が $HM\cap MH$ の非零元を与える。
+具体的には二つの最初の簡約と両側の残りの二次関係の倍数を整理すれば、
+左・右の関係倍数の等式の三文字 $W$ 部分はどちらも $yyz$ である。(SR3-1) に反する。
+既約三文字の関係は上の二つの差が張る。
+$Q_y,Q_z$ はここでも独立である。$U$ が両者の張る空間に入るには
+$xzx$ より $B=0$、次に $zp,py$ の係数比較で $d=e=0$ となり、$U=0$ に帰する。
+
+ゆえに $[\delta x,x],\delta M$ は $Q_y,Q_z$ の張る空間に入り、
+$A_0=F/(M,Q_y,Q_z)$。上の右端 $Dx$ の議論は $T$ が単射かどうかによらず、
+今度は $Q_y,Q_z$ の独立性から $a=0$ を与える。
+$A_0/(p,y)$ は $T(x,z)/(x^2,Bzx)$ なので、$B=0$ は指数増大で排除される。
+$l$ の $y$ 係数は零である。実際、$[\delta x,x]=2xlx-pl-lp$ の既約語 $xyx$ は、
+上の重なりのうち一文字 $W$ 以下で使える $U$ にも $Q_y,Q_z$ にも無い。
+従って $\delta x$ は $[x,z]$ の非零倍で、$[\delta x,x]=0$ と $p$ の中心性から
+$xzx=pz$、さらに $p[x,z]=0$ が従う。これを $U$ に使うと
+\[
+       p\big((tB+d-B^2)z-(AB+e)y+(te-Ad-Be)x\big)=0.
+\]
+補題\ref{lem:minus-one-square-pencil-ann}から $d=B^2-tB,\ e=-AB$。
+$z'=z-Ax$ とすると $yz'=Bz'x$, $p[x,z']=0$ である。
+$C=A_0/\operatorname{Ann}(p)$ では $x,z'$ は可換で、
+$Cz'$ は $(z')^i x^j$ ($i\ge1,j\ge0$) で張られる。実際この空間は $x,z',y$ の
+左乗法で安定で、$y(z')^i x^j=B(z')^i x^{j+1}$ である。
+従って非零左イデアル $A_0 pz'$ は実際に可換な $p,z'$ の右作用で有限生成である
+（生成元は $pz',pz'x$）。前節のイデアル補題に反する。
+\end{proof}

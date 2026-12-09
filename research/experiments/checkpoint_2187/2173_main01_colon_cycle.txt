@@ -1,0 +1,8 @@
+FLATS 24
+CYCLE 0 I [['0', '0', '1', '0'], ['0', '0', '0', '1']] p ['0', '0', '1', '0'] TARGET [['1', '1', '0', '0'], ['0', '0', '1', '-I']] VALID True
+CYCLE 1 I [['1', '1', '0', '0'], ['0', '0', '1', '-I']] p ['1', '1', '0', '0'] TARGET [['1', '1/3', '0', '-I/3'], ['0', '0', '1', '-I']] VALID True
+Traceback (most recent call last):
+  File "/workspace/as4/work/2172_main01_colon_cycle.py", line 40, in <module>
+    assert rb(current.vstack(J)).shape[0]==current.shape[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

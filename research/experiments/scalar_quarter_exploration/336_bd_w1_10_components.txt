@@ -1,0 +1,99 @@
+                     SINGULAR                                 /
+ A Computer Algebra System for Polynomial Computations       /   version 4.4.1
+                                                           0<
+ by: W. Decker, G.-M. Greuel, G. Pfister, H. Schoenemann     \   Jan 2025
+FB Mathematik der Universitaet, D-67653 Kaiserslautern        \  Debian 1:4.4.1+ds-2
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/elim.lib (4.3.2.5,Jul_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/ring.lib (4.4.0.6,Sep_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/primdec.lib (4.4.0.8,Dec_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/modfinduni.lib (4.4.0.0,Dec_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/modular.lib (4.2.0.0,Dec_2020)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/resources.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/parallel.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/tasks.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/absfact.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/triang.lib (4.4.0.6,Oct_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/matrix.lib (4.3.2.3,Aug_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/nctools.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/random.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/polylib.lib (4.4.0.0,Nov_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/general.lib (4.4.0.6,Oct_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/inout.lib (4.1.2.0,Feb_2019)
+DATA_READY
+COMPONENTS 4
+GOOD 1
+GG[1]=xi6
+GG[2]=xi4
+GG[3]=xi3
+GG[4]=xi2-xi5
+GG[5]=xi0
+HMOD
+_[1]=0
+_[2]=0
+_[3]=0
+_[4]=0
+_[5]=0
+_[6]=0
+// ** redefining GG ();if(reduce(H,GG)!=0){print("GOOD "+string(j));GG;print("HMOD");reduce(H,GG);}) work/336_bd_w1_10_components.sing:1
+GOOD 2
+GG[1]=xi6
+GG[2]=xi3
+GG[3]=x
+HMOD
+_[1]=0
+_[2]=0
+_[3]=0
+_[4]=0
+_[5]=0
+_[6]=0
+// ** redefining GG ();if(reduce(H,GG)!=0){print("GOOD "+string(j));GG;print("HMOD");reduce(H,GG);}) work/336_bd_w1_10_components.sing:1
+GOOD 3
+GG[1]=x*xi0*xi4-2*xi3*xi4-2*xi1*xi6-2*xi4*xi6
+GG[2]=x*xi0^2+x*xi2*xi4-4*x*xi1*xi5-3*x*xi4*xi5+6*xi1*xi2-2*xi0*xi3+2*xi2*xi4-2*xi1*xi5-2*xi0*xi6+xi6^2
+GG[3]=4*x*xi3*xi4*xi5+x*xi2*xi4*xi6+x*xi4*xi5*xi6-6*xi2*xi3*xi4+2*xi3*xi4*xi5-2*xi0*xi3*xi6-4*xi2*xi4*xi6+2*xi4*xi5*xi6-xi0*xi6^2+xi6^3
+GG[4]=2*x^2*xi4*xi5-3*x*xi2*xi4+x*xi4*xi5-x*xi0*xi6+xi6^2
+GG[5]=x*xi2*xi4^2-4*x*xi1*xi4*xi5-3*x*xi4^2*xi5+6*xi1*xi2*xi4+2*xi2*xi4^2-2*xi1*xi4*xi5+2*xi0*xi1*xi6+xi4*xi6^2
+GG[6]=6*xi0*xi2*xi3*xi4-2*xi0*xi3*xi4*xi5-8*xi3^2*xi4*xi5+2*xi0^2*xi3*xi6+4*xi0*xi2*xi4*xi6-2*xi2*xi3*xi4*xi6-8*xi1*xi3*xi5*xi6-2*xi0*xi4*xi5*xi6-10*xi3*xi4*xi5*xi6+xi0^2*xi6^2-2*xi1*xi2*xi6^2-2*xi2*xi4*xi6^2-2*xi1*xi5*xi6^2-2*xi4*xi5*xi6^2-xi0*xi6^3
+GG[7]=4*x*xi2*xi3*xi4+4*x*xi1*xi2*xi6+5*x*xi2*xi4*xi6-4*x*xi1*xi5*xi6-3*x*xi4*xi5*xi6+2*x*xi0*xi6^2-10*xi2*xi3*xi4+6*xi3*xi4*xi5-4*xi1*xi2*xi6-6*xi0*xi3*xi6-8*xi2*xi4*xi6+4*xi1*xi5*xi6+6*xi4*xi5*xi6-3*xi0*xi6^2+xi6^3
+GG[8]=3*x*xi2^2*xi4-6*x*xi2*xi4*xi5+3*x*xi4*xi5^2+x*xi0*xi2*xi6-x*xi0*xi5*xi6+2*x*xi5*xi6^2-4*xi3*xi5*xi6-xi2*xi6^2-xi5*xi6^2
+GG[9]=6*xi0*xi1*xi2*xi4+2*xi0*xi2*xi4^2+2*xi2*xi3*xi4^2-2*xi0*xi1*xi4*xi5-8*xi1*xi3*xi4*xi5-6*xi3*xi4^2*xi5+2*xi0^2*xi1*xi6+2*xi1*xi2*xi4*xi6+2*xi2*xi4^2*xi6-8*xi1^2*xi5*xi6-14*xi1*xi4*xi5*xi6-6*xi4^2*xi5*xi6+xi0*xi4*xi6^2
+GG[10]=2*x^2*xi2*xi4-5*x*xi2*xi4+3*x*xi4*xi5-x*xi0*xi6+2*x*xi6^2-4*xi3*xi6-xi6^2
+GG[11]=9*x*xi1*xi2^2-3*x*xi0*xi2*xi3-12*x*xi1*xi2*xi5+3*x*xi0*xi3*xi5+3*x*xi2*xi4*xi5+3*x*xi1*xi5^2-3*x*xi4*xi5^2+2*x*xi0*xi2*xi6+x*xi0*xi5*xi6-6*x*xi3*xi5*xi6-5*x*xi5*xi6^2-9*xi1*xi2^2-6*xi0*xi2*xi3-3*xi2^2*xi4+12*xi1*xi2*xi5+12*xi3^2*xi5+3*xi2*xi4*xi5-3*xi1*xi5^2-3*xi0*xi2*xi6+3*xi2*xi3*xi6+13*xi3*xi5*xi6+xi2*xi6^2+4*xi5*xi6^2
+GG[12]=2*x^2*xi1*xi2-2*x^2*xi1*xi5+x^2*xi0*xi6-2*x*xi1*xi2-2*x*xi0*xi3+2*x*xi1*xi5-x*xi0*xi6-2*x*xi3*xi6-2*x*xi6^2+4*xi3^2+6*xi3*xi6+2*xi6^2
+GG[13]=x^2*xi0*xi2-x^2*xi0*xi5+2*x^2*xi5*xi6-x*xi0*xi2+x*xi0*xi5-4*x*xi3*xi5-4*x*xi2*xi6+6*xi2*xi3-2*xi3*xi5+4*xi2*xi6-2*xi5*xi6
+GG[14]=12*x*xi1*xi2*xi5*xi6+6*x*xi2*xi4*xi5*xi6-12*x*xi1*xi5^2*xi6-6*x*xi4*xi5^2*xi6+x*xi0*xi2*xi6^2+5*x*xi0*xi5*xi6^2+2*x*xi5*xi6^3+18*xi2^2*xi3*xi4-36*xi2*xi3*xi4*xi5+18*xi3*xi4*xi5^2+6*xi0*xi2*xi3*xi6+12*xi2^2*xi4*xi6-12*xi1*xi2*xi5*xi6-18*xi0*xi3*xi5*xi6-30*xi2*xi4*xi5*xi6+12*xi1*xi5^2*xi6+18*xi4*xi5^2*xi6+3*xi0*xi2*xi6^2-9*xi0*xi5*xi6^2-4*xi3*xi5*xi6^2-4*xi2*xi6^3+2*xi5*xi6^3
+GG[15]=6*x*xi0*xi1*xi2*xi6-6*x*xi0*xi1*xi5*xi6-3*x*xi2*xi4*xi6^2+12*x*xi1*xi5*xi6^2+9*x*xi4*xi5*xi6^2+12*xi2*xi3^2*xi4+4*xi0*xi3*xi4*xi5-20*xi3^2*xi4*xi5-6*xi0*xi1*xi2*xi6-4*xi0^2*xi3*xi6+12*xi1*xi2*xi3*xi6-2*xi0*xi2*xi4*xi6+22*xi2*xi3*xi4*xi6+6*xi0*xi1*xi5*xi6-20*xi1*xi3*xi5*xi6+4*xi0*xi4*xi5*xi6-34*xi3*xi4*xi5*xi6-2*xi0^2*xi6^2-8*xi1*xi2*xi6^2+6*xi0*xi3*xi6^2+4*xi2*xi4*xi6^2-8*xi1*xi5*xi6^2-14*xi4*xi5*xi6^2+5*xi0*xi6^3-3*xi6^4
+GG[16]=6*x*xi1*xi2*xi4*xi5+6*x*xi1*xi4*xi5^2+6*x*xi4^2*xi5^2+x*xi4*xi5*xi6^2-9*xi1*xi2^2*xi4-3*xi2^2*xi4^2-6*xi1*xi2*xi4*xi5-3*xi2*xi4^2*xi5+3*xi1*xi4*xi5^2-3*xi0*xi1*xi2*xi6+xi2*xi3*xi4*xi6-3*xi0*xi1*xi5*xi6-3*xi3*xi4*xi5*xi6+xi1*xi2*xi6^2-xi2*xi4*xi6^2-xi1*xi5*xi6^2-3*xi4*xi5*xi6^2
+GG[17]=6*xi2*xi3^2*xi4^2+2*xi0*xi3*xi4^2*xi5-10*xi3^2*xi4^2*xi5-2*xi0^2*xi3*xi4*xi6+12*xi1*xi2*xi3*xi4*xi6+12*xi2*xi3*xi4^2*xi6+2*xi0*xi1*xi4*xi5*xi6-20*xi1*xi3*xi4*xi5*xi6+2*xi0*xi4^2*xi5*xi6-20*xi3*xi4^2*xi5*xi6+xi0^2*xi1*xi6^2+6*xi1^2*xi2*xi6^2-xi0^2*xi4*xi6^2+12*xi1*xi2*xi4*xi6^2+3*xi0*xi3*xi4*xi6^2+6*xi2*xi4^2*xi6^2-10*xi1^2*xi5*xi6^2-20*xi1*xi4*xi5*xi6^2-10*xi4^2*xi5*xi6^2+3*xi0*xi1*xi6^3+3*xi0*xi4*xi6^3
+GG[18]=18*xi2^2*xi3*xi4^2-36*xi2*xi3*xi4^2*xi5+18*xi3*xi4^2*xi5^2+18*xi1*xi2^2*xi4*xi6+18*xi2^2*xi4^2*xi6-36*xi1*xi2*xi4*xi5*xi6-16*xi0*xi3*xi4*xi5*xi6+8*xi3^2*xi4*xi5*xi6-36*xi2*xi4^2*xi5*xi6+18*xi1*xi4*xi5^2*xi6+18*xi4^2*xi5^2*xi6+6*xi0*xi1*xi2*xi6^2-2*xi0^2*xi3*xi6^2-xi0*xi2*xi4*xi6^2+2*xi2*xi3*xi4*xi6^2-6*xi0*xi1*xi5*xi6^2+8*xi1*xi3*xi5*xi6^2-7*xi0*xi4*xi5*xi6^2+22*xi3*xi4*xi5*xi6^2-xi0^2*xi6^3+2*xi1*xi2*xi6^3+2*xi2*xi4*xi6^3+14*xi1*xi5*xi6^3+14*xi4*xi5*xi6^3+xi0*xi6^4
+GG[19]=54*xi1*xi2^2*xi3*xi4-6*xi0^2*xi3*xi4*xi5-108*xi1*xi2*xi3*xi4*xi5+24*xi0*xi3^2*xi4*xi5-24*xi3^3*xi4*xi5+54*xi1*xi3*xi4*xi5^2+9*xi0^2*xi1*xi2*xi6+54*xi1^2*xi2^2*xi6+6*xi0^3*xi3*xi6-18*xi0*xi1*xi2*xi3*xi6+6*xi0^2*xi3^2*xi6+3*xi0^2*xi2*xi4*xi6+54*xi1*xi2^2*xi4*xi6-6*xi2*xi3^2*xi4*xi6-9*xi0^2*xi1*xi5*xi6-108*xi1^2*xi2*xi5*xi6-6*xi0*xi1*xi3*xi5*xi6-24*xi1*xi3^2*xi5*xi6-6*xi0^2*xi4*xi5*xi6-108*xi1*xi2*xi4*xi5*xi6+38*xi0*xi3*xi4*xi5*xi6-58*xi3^2*xi4*xi5*xi6+54*xi1^2*xi5^2*xi6+54*xi1*xi4*xi5^2*xi6+3*xi0^3*xi6^2+3*xi0*xi1*xi2*xi6^2+xi0^2*xi3*xi6^2-6*xi1*xi2*xi3*xi6^2+8*xi0*xi2*xi4*xi6^2-4*xi2*xi3*xi4*xi6^2+3*xi0*xi1*xi5*xi6^2-34*xi1*xi3*xi5*xi6^2+14*xi0*xi4*xi5*xi6^2-68*xi3*xi4*xi5*xi6^2-4*xi0^2*xi6^3+2*xi1*xi2*xi6^3-3*xi0*xi3*xi6^3+2*xi2*xi4*xi6^3-34*xi1*xi5*xi6^3-34*xi4*xi5*xi6^3+xi0*xi6^4
+GG[20]=27*xi1*xi2^3*xi4+9*xi2^3*xi4^2-63*xi1*xi2^2*xi4*xi5-12*xi2*xi3^2*xi4*xi5-18*xi2^2*xi4^2*xi5+45*xi1*xi2*xi4*xi5^2-4*xi0*xi3*xi4*xi5^2+20*xi3^2*xi4*xi5^2+9*xi2*xi4^2*xi5^2-9*xi1*xi4*xi5^3+9*xi0*xi1*xi2^2*xi6-3*xi2^2*xi3*xi4*xi6-12*xi0*xi1*xi2*xi5*xi6+4*xi0^2*xi3*xi5*xi6-12*xi1*xi2*xi3*xi5*xi6+2*xi0*xi2*xi4*xi5*xi6-4*xi2*xi3*xi4*xi5*xi6+3*xi0*xi1*xi5^2*xi6-4*xi1*xi3*xi5^2*xi6-4*xi0*xi4*xi5^2*xi6+7*xi3*xi4*xi5^2*xi6-3*xi1*xi2^2*xi6^2+3*xi2^2*xi4*xi6^2+2*xi0^2*xi5*xi6^2+14*xi1*xi2*xi5*xi6^2-6*xi0*xi3*xi5*xi6^2-4*xi2*xi4*xi5*xi6^2-7*xi1*xi5^2*xi6^2+5*xi4*xi5^2*xi6^2-5*xi0*xi5*xi6^3+3*xi5*xi6^4
+GG[21]=9*xi0^2*xi1*xi2^2+54*xi1^2*xi2^3+6*xi0^3*xi2*xi3-36*xi0*xi1*xi2^2*xi3+6*xi0^2*xi2*xi3^2+3*xi0^2*xi2^2*xi4-6*xi2^3*xi4^2-12*xi0^2*xi1*xi2*xi5-126*xi1^2*xi2^2*xi5+24*xi0*xi1*xi2*xi3*xi5-18*xi0^2*xi3^2*xi5-3*xi0^2*xi2*xi4*xi5+6*xi1*xi2^2*xi4*xi5+12*xi2^2*xi4^2*xi5+3*xi0^2*xi1*xi5^2+90*xi1^2*xi2*xi5^2-12*xi0*xi1*xi3*xi5^2+48*xi1*xi3^2*xi5^2-12*xi1*xi2*xi4*xi5^2+4*xi0*xi3*xi4*xi5^2-8*xi3^2*xi4*xi5^2-6*xi2*xi4^2*xi5^2-18*xi1^2*xi5^3+6*xi1*xi4*xi5^3+3*xi0^3*xi2*xi6-15*xi0*xi1*xi2^2*xi6-xi0^2*xi2*xi3*xi6+7*xi0*xi2^2*xi4*xi6+26*xi0*xi1*xi2*xi5*xi6-19*xi0^2*xi3*xi5*xi6-12*xi1*xi2*xi3*xi5*xi6+12*xi0*xi3^2*xi5*xi6-3*xi0*xi2*xi4*xi5*xi6-18*xi2*xi3*xi4*xi5*xi6-11*xi0*xi1*xi5^2*xi6+44*xi1*xi3*xi5^2*xi6+4*xi0*xi4*xi5^2*xi6+2*xi3*xi4*xi5^2*xi6-5*xi0^2*xi2*xi6^2+12*xi1*xi2^2*xi6^2-3*xi0*xi2*xi3*xi6^2-4*xi2^2*xi4*xi6^2-5*xi0^2*xi5*xi6^2-58*xi1*xi2*xi5*xi6^2+31*xi0*xi3*xi5*xi6^2-10*xi2*xi4*xi5*xi6^2+30*xi1*xi5^2*xi6^2-2*xi4*xi5^2*xi6^2+2*xi0*xi2*xi6^3+13*xi0*xi5*xi6^3-6*xi3*xi5*xi6^3-8*xi5*xi6^4
+GG[22]=4*x*xi0*xi2*xi3*xi5*xi6-4*x*xi0*xi3*xi5^2*xi6+x*xi0*xi2^2*xi6^2-x*xi0*xi5^2*xi6^2+8*x*xi3*xi5^2*xi6^2+2*x*xi2*xi5*xi6^3+2*x*xi5^2*xi6^3+18*xi2^3*xi3*xi4-42*xi2^2*xi3*xi4*xi5+30*xi2*xi3*xi4*xi5^2-6*xi3*xi4*xi5^3+6*xi0*xi2^2*xi3*xi6+12*xi2^3*xi4*xi6-12*xi0*xi2*xi3*xi5*xi6-30*xi2^2*xi4*xi5*xi6+6*xi0*xi3*xi5^2*xi6-16*xi3^2*xi5^2*xi6+24*xi2*xi4*xi5^2*xi6-6*xi4*xi5^3*xi6+3*xi0*xi2^2*xi6^2-6*xi0*xi2*xi5*xi6^2-8*xi2*xi3*xi5*xi6^2+3*xi0*xi5^2*xi6^2-8*xi3*xi5^2*xi6^2-4*xi2^2*xi6^3+4*xi2*xi5*xi6^3-4*xi5^2*xi6^3
+GG[23]=48*x*xi1^2*xi4*xi5^2+48*x*xi1*xi4^2*xi5^2+12*x*xi4^3*xi5^2+2*x*xi4^2*xi5*xi6^2-18*xi1*xi2^2*xi4^2-6*xi2^2*xi4^3-72*xi1^2*xi2*xi4*xi5-36*xi1*xi2*xi4^2*xi5-6*xi2*xi4^3*xi5+24*xi1^2*xi4*xi5^2+6*xi1*xi4^2*xi5^2+2*xi0*xi2*xi4^2*xi6+4*xi2*xi3*xi4^2*xi6-24*xi0*xi1^2*xi5*xi6-8*xi0*xi1*xi4*xi5*xi6-8*xi1*xi3*xi4*xi5*xi6-12*xi3*xi4^2*xi5*xi6+2*xi0^2*xi1*xi6^2+4*xi1*xi2*xi4*xi6^2-8*xi1^2*xi5*xi6^2-28*xi1*xi4*xi5*xi6^2-12*xi4^2*xi5*xi6^2+xi0*xi4*xi6^3
+GG[24]=6*xi0^2*xi3*xi4^2*xi5-24*xi0*xi3^2*xi4^2*xi5+24*xi3^3*xi4^2*xi5-6*xi0^3*xi3*xi4*xi6-6*xi0^2*xi3^2*xi4*xi6+6*xi0^2*xi1*xi4*xi5*xi6-48*xi0*xi1*xi3*xi4*xi5*xi6+72*xi1*xi3^2*xi4*xi5*xi6+6*xi0^2*xi4^2*xi5*xi6-48*xi0*xi3*xi4^2*xi5*xi6+72*xi3^2*xi4^2*xi5*xi6+3*xi0^3*xi1*xi6^2+18*xi0*xi1^2*xi2*xi6^2-12*xi0^2*xi1*xi3*xi6^2-3*xi0^3*xi4*xi6^2+6*xi1*xi2*xi3*xi4*xi6^2-2*xi0*xi2*xi4^2*xi6^2-2*xi2*xi3*xi4^2*xi6^2-30*xi0*xi1^2*xi5*xi6^2+48*xi1^2*xi3*xi5*xi6^2-46*xi0*xi1*xi4*xi5*xi6^2+134*xi1*xi3*xi4*xi5*xi6^2-24*xi0*xi4^2*xi5*xi6^2+78*xi3*xi4^2*xi5*xi6^2-2*xi0^2*xi1*xi6^3+6*xi1^2*xi2*xi6^3+6*xi0^2*xi4*xi6^3+4*xi1*xi2*xi4*xi6^3-2*xi2*xi4^2*xi6^3+38*xi1^2*xi5*xi6^3+68*xi1*xi4*xi5*xi6^3+30*xi4^2*xi5*xi6^3+3*xi0*xi1*xi6^4-xi0*xi4*xi6^4
+GG[25]=6*xi0^3*xi3*xi4*xi5-24*xi0^2*xi3^2*xi4*xi5-72*xi1*xi2*xi3^2*xi4*xi5+24*xi0*xi3^3*xi4*xi5-24*xi0*xi1*xi3*xi4*xi5^2+120*xi1*xi3^2*xi4*xi5^2-9*xi0^3*xi1*xi2*xi6-54*xi0*xi1^2*xi2^2*xi6-6*xi0^4*xi3*xi6+36*xi0^2*xi1*xi2*xi3*xi6-6*xi0^3*xi3^2*xi6-3*xi0^3*xi2*xi4*xi6+6*xi0*xi2^2*xi4^2*xi6+9*xi0^3*xi1*xi5*xi6+108*xi0*xi1^2*xi2*xi5*xi6-24*xi0^2*xi1*xi3*xi5*xi6-72*xi1^2*xi2*xi3*xi5*xi6+24*xi0*xi1*xi3^2*xi5*xi6+6*xi0^3*xi4*xi5*xi6-40*xi0^2*xi3*xi4*xi5*xi6-120*xi1*xi2*xi3*xi4*xi5*xi6+68*xi0*xi3^2*xi4*xi5*xi6-8*xi0*xi2*xi4^2*xi5*xi6-14*xi2*xi3*xi4^2*xi5*xi6-54*xi0*xi1^2*xi5^2*xi6+120*xi1^2*xi3*xi5^2*xi6-16*xi0*xi1*xi4*xi5^2*xi6+200*xi1*xi3*xi4*xi5^2*xi6+18*xi3*xi4^2*xi5^2*xi6-3*xi0^4*xi6^2+15*xi0^2*xi1*xi2*xi6^2+xi0^3*xi3*xi6^2-7*xi0^2*xi2*xi4*xi6^2-29*xi0^2*xi1*xi5*xi6^2-48*xi1^2*xi2*xi5*xi6^2+32*xi0*xi1*xi3*xi5*xi6^2-16*xi0^2*xi4*xi5*xi6^2-62*xi1*xi2*xi4*xi5*xi6^2+88*xi0*xi3*xi4*xi5*xi6^2-12*xi3^2*xi4*xi5*xi6^2-14*xi2*xi4^2*xi5*xi6^2+80*xi1^2*xi5^2*xi6^2+98*xi1*xi4*xi5^2*xi6^2+18*xi4^2*xi5^2*xi6^2+5*xi0^3*xi6^3-12*xi0*xi1*xi2*xi6^3+3*xi0^2*xi3*xi6^3+4*xi0*xi2*xi4*xi6^3+52*xi0*xi1*xi5*xi6^3-12*xi1*xi3*xi5*xi6^3+37*xi0*xi4*xi5*xi6^3-28*xi3*xi4*xi5*xi6^3-2*xi0^2*xi6^4-16*xi1*xi5*xi6^4-16*xi4*xi5*xi6^4
+HMOD
+_[1]=0
+_[2]=0
+_[3]=0
+_[4]=0
+_[5]=0
+_[6]=0
+// ** redefining GG ();if(reduce(H,GG)!=0){print("GOOD "+string(j));GG;print("HMOD");reduce(H,GG);}) work/336_bd_w1_10_components.sing:1
+GOOD 4
+GG[1]=xi5
+GG[2]=xi4
+GG[3]=xi3
+GG[4]=xi2
+GG[5]=xi1
+GG[6]=xi0+xi6
+GG[7]=x+1
+HMOD
+_[1]=0
+_[2]=0
+_[3]=4*xi6^3
+_[4]=4*xi6^3
+_[5]=0
+_[6]=0
+Auf Wiedersehen.

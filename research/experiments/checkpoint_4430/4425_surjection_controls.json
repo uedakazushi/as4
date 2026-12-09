@@ -1,0 +1,60 @@
+{
+  "status": "PASS_D_UNIT_FULL_ROW_SURJECTION_AND_MISSING_ROW_NEGATIVE_CONTROLS",
+  "records": [
+    {
+      "name": "unit",
+      "report": {
+        "initial_rows": 1,
+        "source_columns": 1,
+        "status": "ALL_SOURCE_ROWS_SPLIT_BY_EXACT_D_UNIT_PIVOTS",
+        "exact_QQ_pivots": 1,
+        "seconds": 0.00160654,
+        "target_rows": []
+      }
+    },
+    {
+      "name": "forbidden",
+      "report": {
+        "initial_rows": 1,
+        "source_columns": 1,
+        "status": "NO_D_UNIT_PIVOT_OR_UNIT_ROW_GCD_TARGETS_REMAIN_UNPROVED",
+        "exact_QQ_pivots": 0,
+        "seconds": 0.0154883,
+        "target_rows": []
+      }
+    },
+    {
+      "name": "missing_source_row",
+      "report": {
+        "initial_rows": 2,
+        "source_columns": 1,
+        "status": "REPLAY_PREFIX_COMPLETE_NOT_NECESSITY",
+        "exact_QQ_pivots": 1,
+        "seconds": 0.00516997,
+        "target_rows": []
+      }
+    },
+    {
+      "name": "dependent",
+      "report": {
+        "initial_rows": 2,
+        "source_columns": 1,
+        "status": "REPLAY_PREFIX_COMPLETE_NOT_NECESSITY",
+        "exact_QQ_pivots": 1,
+        "seconds": 0.000855742,
+        "target_rows": []
+      }
+    },
+    {
+      "name": "coprime_full",
+      "report": {
+        "initial_rows": 2,
+        "source_columns": 2,
+        "status": "ALL_SOURCE_ROWS_SPLIT_BY_EXACT_D_UNIT_PIVOTS",
+        "exact_QQ_pivots": 2,
+        "seconds": 0.0402766,
+        "target_rows": []
+      }
+    }
+  ]
+}

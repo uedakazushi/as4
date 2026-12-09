@@ -1,0 +1,34 @@
+{
+  "status": "PASS_ACTUAL_UNKNOWN_EXACT_DIVISOR_RECONSTRUCTION_ALL_ORIGINAL6919_RAW_AND_COMPRESSED_BYTES_IDENTICAL",
+  "result": "work/6983_actual_unknown_divisor_restore_factorized.bin.gz",
+  "compressed_sha256": "ac217145892c09e200849d02678a4b7ae1c016cdcc610dbc2365f9ed176d93a2",
+  "uncompressed_sha256": "2ae8b1a537f243d551540bc2ba759b56ea4be7b2618ec061dc4a2f69905af291",
+  "reference": "work/6960_two_pivots_one_completion_independent.json",
+  "all_forward_coordinate_ZZ_checks": 197640,
+  "all_exact_row_quotient_ZZ_checks": 649,
+  "whole_regeneration_chain": [
+    "6886kept ->6977literal7pivots3completions FULLoriginal6902bytesPASS6979",
+    "6977->6981fourinitialrowprojections FULLoriginal6912bytesPASS6982",
+    "6981->6983unknown2k+1exactdivisor FULLoriginal6919bytesPASS6984"
+  ],
+  "all_operators_in_R13_no_unknown_inversion": true,
+  "old_input6919_regeneration_demonstrated_on_actual_data": true,
+  "removed_replayed_exploratory_copies": [
+    {
+      "path": "work/6981_actual_four_row_projection_restore_factorized.bin.gz",
+      "bytes": 694740548,
+      "sha256": "20f2ec6263af912895386aeadcbf238a1b6e135481a1b9699c6cc58221146b75"
+    },
+    {
+      "path": "work/6983_actual_unknown_divisor_restore_factorized.bin.gz",
+      "bytes": 759906528,
+      "sha256": "ac217145892c09e200849d02678a4b7ae1c016cdcc610dbc2365f9ed176d93a2"
+    }
+  ],
+  "retained_original_replay_root": "work/6886_latest_transported_row_reduction_factorized.bin.gz",
+  "retained_current": "work/6954_after_failed_export_retry_factorized.bin.gz",
+  "native_seconds": 75.3953,
+  "seconds_for_integrity_and_SHA": 10.900186677987222,
+  "time_utc": "2026-11-05T19:56:06.558065+00:00",
+  "scope": "Full actual char0 source/target regeneration byte audit, not merely finite tests. Unknown-divisor ancestor restricts descendants to uniform R13 membership lifts. No target-zero or classification conclusion."
+}

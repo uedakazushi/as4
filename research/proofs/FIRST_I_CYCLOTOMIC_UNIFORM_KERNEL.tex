@@ -1,0 +1,109 @@
+\section{三乗根枝の全閉係数における追加一次式の核}
+\label{sec:first-I-cyclotomic-uniform-kernel}
+
+\begin{lemma}\label{lem:first-I-cyclotomic-S21-unit}
+$\kappa^2+\kappa+1=0$上で、$S_{21}$の非消滅条件は
+\[
+ U(\tau)=\tau(\tau-1)(\tau-2)(\tau-4)
+              (7\tau^2+24\tau+36)\ne0                       \tag{UK1}
+\]
+と同値である。元九座標モデルの埋込みと五十個の正規化内容は、
+この全域で単元である。
+\end{lemma}
+\begin{proof}
+$\mathbb Q(\omega)$、$\omega^2+\omega+1=0$で計算する。
+$S_{21}$の二十一因子のうち十五個はこの体の非零定数となり、
+残る六個の積は厳密に$-3\omega^2U$である。
+五十内容それぞれの分子ノルムと分母から$U$との共通因子を反復除去すると、
+非零定数のみが残る。従って全ての許容特殊化で元の正規化は失われない。
+\end{proof}
+
+\begin{theorem}\label{thm:first-I-cyclotomic-uniform-kernel}
+第一形式の元の大域巡回核・$P$可逆・階数六候補について、
+$\kappa^2+\kappa+1=0$かつ$U(\tau)\ne0$とする。
+追加式$A_0=0$を満たす候補は、全て固定六表示$G_6$の像に入り、対象AS代数ではない。
+これは幾何学的一般値だけでなく全許容係数で成立し、全標識付き根と両中山符号を含む。
+本定理自体では$A_0=0$を仮定しており、全許容係数でのその必要性は別の義務である。
+\end{theorem}
+
+\begin{proof}
+全閉三構成一次式の必要性により元九座標を使う。
+$A_0$の$w_7$係数は$12\omega(\omega-1)$という非零定数である。
+従って、これを$w_7$について解いた八座標は、全係数で$A_0$の核全体を覆う。
+この代入には$\tau$依存の分母を導入しない。
+
+元十五二次式を$q_1,\ldots,q_{15}$、
+元三十三Pfaffianと追加Pfaffian35、36の計三十五本を$\Phi_1,\ldots,\Phi_{35}$とする。
+全てを上記核に代入したものに同じ記号を用いる。
+八添字はPfaffian35が$\{0,1,2,3,5,6,7,8\}$、
+Pfaffian36が$\{0,1,2,3,5,6,7,9\}$である。
+源の順序を、各$q_i$について$v_av_b$、$0\le a\le b\le7$の辞書式順、
+続いて三十五Pfaffianとする。全部で$15\cdot36+35=575$源である。
+
+\path{certificates/first_I_cyclotomic_kernel_polynomial.json}に固定した係数により、
+\[
+ \left.PA_j\right|_{A_0=0}
+   =\sum_{i=1}^{15}\sum_{0\le a\le b\le7}
+          h_{j,i,a,b}(\tau)v_av_bq_i
+      +\sum_{\ell=1}^{35}g_{j,\ell}(\tau)\Phi_\ell,
+ \qquad j=1,2.                                            \tag{UK2}
+\]
+各$h,g$は$\mathbb Q(\omega)[\tau]$の次数四以下の多項式であり、
+分母は非零整数定数だけである。
+固定証明書は源ごとに二標的の順で、
+各係数を$(u(\tau)+\omega v(\tau))/d$、$u,v\in\mathbb Z[\tau]$、
+$d\in\mathbb Z_{>0}$として全項与える。
+元の交代行列から両追加Pfaffianも新しく生成し、
+二標的の全三百三十単項式、計六百六十個の多項式係数を標数零で再乗算して照合する。
+
+発見時には未知係数の次数を四に制限した係数行列から、
+有限体を用いて正方小行列を選び、$\mathbb Q$上の3926次正方系を厳密に解いた。
+この選択が与える階数下界だけから所属を結論してはいない。
+採用する証拠は、固定した全係数による式(UK2)の全行恒等式である。
+検算器は整数定数分母のみを払い、二次体の積
+$(u+\omega v)(s+\omega t)=(us-vt)+\omega(ut+vs-vt)$で再乗算する。
+実際の標的の一係数を一だけ変更すると、同じ再乗算で拒否される。
+
+従って式(UK2)は任意の許容$\tau$に特殊化でき、
+元候補では全源が零、$P$は可逆なので$A_1=A_2=0$となる。
+三行の核と固定$G_6$の像の同定は、前節の全係数恒等式そのものを使う。
+自由行は$\omega I_6$で、三行の列$0,1,2$の小行列式は
+$\omega^4H^3$、$H=(\omega+5)\tau-6\omega+6$である。
+$H$のノルムは$U$に支えられた非零因子なので、全許容係数でこの小行列式は単元である。
+従って核と固定像は全閉値で一致する。
+既存の固定六表示の全閉AS排除定理の条件
+$\omega\tau(\omega^2-1)(\tau-4)\ne0$も$U\ne0$から従う。
+これにより全候補は対象AS代数ではない。
+
+\path{code/verify_first_I_cyclotomic_uniform_kernel.py}は、式(UK2)の新しい源生成と全行乗算、
+補題の単元性、固定像の全十八係数と小行列式、実標的改変の拒否を検査する。
+$G_{41}$の先頭係数や三次階数小行列式で割る操作は、本証明には必要ない。
+\end{proof}
+
+\begin{corollary}\label{cor:first-I-cyclotomic-low-poles}
+上記元候補において
+\[
+ \kappa^2+\kappa+1=0,\qquad
+ (\tau-24)(\tau^2-2\tau+4)(\tau^2-8\tau+64)=0             \tag{UK3}
+\]
+ならば、全て対象AS代数ではない。
+これは$S_{21}$内の相異なる十個の係数対であり、前節の百個とは交わらない。
+\end{corollary}
+\begin{proof}
+$\mathbb Q(\omega)$上の五つの値は
+$24,-2\omega,2+2\omega,-8\omega,8+8\omega$である。
+各値で元九座標の675個の二次式倍と三十五Pfaffianの計710源から
+\[
+ U(\tau)^2PA_0=\sum_{i=1}^{710}c_i\Psi_i                 \tag{UK4}
+\]
+という正の所属を、全四百九十五係数で厳密に検査する。
+全係数$c_i\in\mathbb Q(\omega)$は
+\path{certificates/first_I_cyclotomic_low_poles.json}に固定する。
+$U\ne0$と全五十正規化の非消滅も各値で検査するので、$P$可逆性から$A_0=0$となる。
+定理を適用してAS排除を得る。
+証明書には八座標での二標的の独立な正の所属も保存し、
+\path{code/verify_first_I_cyclotomic_low_poles.py}は全5775係数と十個の実標的改変を検査する。
+五次式は平方自由で、旧$F_{18}F_{32}$と互いに素である。
+二つの$\omega$の埋込みで十個の相異なる係数対となる。
+これは同型類数の主張ではない。
+\end{proof}

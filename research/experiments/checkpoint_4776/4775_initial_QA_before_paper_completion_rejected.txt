@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/4775_three_blocks_709_PDF_QA.py", line 9, in <module>
+    txt=subprocess.check_output(['pdftotext','-layout','-f','1170','-l','1200',stem+'.pdf','-'],text=True);pages=txt.split('\f');norm=[re.sub(r'\s+','',p) for p in pages];r['new_proof_tag_pages']={tag:next(j+1170 for j,p in enumerate(norm) if tag in p) for tag in tags};end=next(j+1170 for j,p in enumerate(norm) if '体拡大からFへ戻る' in p);r['proof_final_page']=end
+                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

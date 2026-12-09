@@ -1,0 +1,861 @@
+% !TeX root = ../as4-spectra.tex
+\section{二つの三次元代数を貼り合わせる正則性判定}
+四生成元の六関係の中に、三生成元の代数が二つ見える場合がある。
+共有平方の二族では、それぞれの因子に現れる次数二の元を同定すると六番目の関係が得られる。
+Jun Zhang\cite[Definition 1.2, Theorem 1.3(b)]{JunZhangPushouts}は、二生成元三次代数に沿う type A の
+融合積に対して係数条件のもとで四次元 AS 正則性を示した。以下の判定では底に次数二の生成元を許し、
+左右の自由基底と三者の Gorenstein 指数を用いる。
+以下では次数のシフトを $M(s)_n=M_{n+s}$ とする。
+
+\begin{theorem}\label{thm:as4-rank-two-amalgam}
+$B\subset C,D$ を連結局所有限な次数付き代数の包含とし、三者は有限型の
+三次元 AS 正則代数とする。$B$ の Gorenstein 指数は $4$、Hilbert 級数は
+$((1-t)^2(1-t^2))^{-1}$ とする。$C,D$ は次数一生成で指数 $3$ とする。
+$x\in C_1$, $y\in D_1$ があり、$1,x$ および $1,y$ がそれぞれ左右両方の
+$B$ 自由基底なら、融合積 $A=C*_B D$ は四次元 Koszul AS 正則で、
+$H_A=(1-t)^{-4}$ である。
+\end{theorem}
+\begin{proof}
+$x b=\theta(b)x+\delta(b)$ と左係数で書く。
+$C/B$ は左右とも $\bar x$ を自由基底に持つので $\theta$ は自己同型である。
+$x^2$ も左基底で展開できる。$D$ でも同様である。
+すると $A$ は左 $B$ 上、空語を含む $x,y$ の交互語を基底に持つ。
+実際、係数を左に寄せ、連続する同じ文字を二乗の展開で置き換える。
+文字数、次いで係数を追い越す回数が減る。重なりは一つの因子内の
+$x(bb'),x^2b,x^3$ と $y$ 側の同じ三種だけで、因子の結合則で解消する。
+右基底も同様である。特に $A$ は各因子上でも左右自由で、
+$H_A=H_B(1+t)/(1-t)=(1-t)^{-4}$ である。
+
+空でない交互語を末尾で分けると左 $A$ 加群の短完全列
+\[
+ 0\longrightarrow A\otimes_B k
+ \xrightarrow{(1,-1)} (A\otimes_C k)\oplus(A\otimes_D k)
+ \longrightarrow k\longrightarrow0
+\]
+を得る。最後の写像は増大写像の和である。三者の有限型解消を誘導して
+この列の写像錐を取れば、$k$ は長さ高々四の有限階数自由解消を持つ。
+
+この列の $\underline{\operatorname{Ext}}(-,A)$ で生じる制限写像を求める。
+$C$ の左係数での $x$ の係数を $\lambda:C\to B(-1)$ とすると
+\[
+ C\longrightarrow\underline{\operatorname{Hom}}_B({}_BC,B(-1)),
+ \qquad v\longmapsto \bigl(u\mapsto\lambda(uv)\bigr)
+\]
+は次数零の左 $C$ 加群同型である。実際 $v=v_0+v_1x$ の $v_1$ は $\lambda(v)$ であり、
+$\lambda(xv)$ から既知の $\lambda(xv_1x)$ を引けば $\theta(v_0)$ が得られる。
+従って任意に指定した二つの係数から $v$ が一意に復元できる。
+余誘導の随伴（$1$ での評価）より、
+$\underline{\operatorname{Ext}}^3_C(k,C)\to\underline{\operatorname{Ext}}^3_B(k,C)$
+の後に $\lambda$ を施すと同型となる。ここでは左 $C$ 自由解消が左 $B$ 自由でもある。
+特にこの制限は非零である。始域は $k(3)$、終域は
+$(C/B_+C)(4)$ なので、生成元の像は $\bar x$ の非零倍に限る。
+
+各解消が有限型で $A$ は左 $B,C,D$ 自由だから、係数を $A$ に拡大しても
+この計算を使える。三つの Ext は次数三以外で消え、残る写像は右 $A$ 線形な
+\[
+ (A/C_+A)(3)\oplus(A/D_+A)(3)\longrightarrow (A/B_+A)(4)
+\]
+である。第一成分の基底は空語と $y$ で始まる交互語で、像は非零定数倍を除き
+前に $x$ を付けた語である。第二成分は逆に $y$ で始まる語を与える。
+よって単射で、余核は空語の $k(4)$ となる。長完全列から
+$\underline{\operatorname{Ext}}_A^i(k,A)$ は $i=4$ だけが非零である。
+反対環に同じ議論を適用して右側も得る。
+補題\ref{lem:resolution}の最小解消とその双対の次数比較をこの長さ四の解消に適用すると、
+各段は次数 $i$ に集中し、階数は $1,4,6,4,1$ となる。
+従って $A$ は Koszul であり、長さ四の両側 Koszul 解消を任意の加群と
+テンソルすれば大域次元は高々四、上の Ext からちょうど四である。
+\end{proof}
+
+\begin{lemma}\label{lem:as4-three-symmetric-quadrics}
+三生成元・三二次関係の代数が次数付き自己同型による twist で対称な関係三平面を持ち、
+その平面に非零の $l\otimes l$ がなければ、元の代数は三次元 Koszul AS 正則である。
+\end{lemma}
+\begin{proof}
+twist 後の二次双対は、三変数可換多項式環を独立な三つの二次式で割った環である。
+その共通射影零点 $[l]$ の条件がちょうど $l\otimes l$ の関係平面への所属である。
+従って三式は高さ三の正則列である。この二次完全交差は Hilbert 級数 $(1+t)^3$ の
+Frobenius 代数で、正則二次式による商を順に取ると Koszul である
+（補題\ref{lem:koszul-regular-quadric-descent}）。
+Koszul 双対性から主張を得る。自己同型による twist は線型解消と AS 正則性を保つ。
+\end{proof}
+
+\begin{corollary}\label{cor:as4-shared-square-amalgam}
+$P=k\langle b,c\rangle/(bc+cb)$、$u,w$ を $P_1$ の基底とする。
+$q\in kb^2+kc^2$ とし、$\sigma\in\Aut_{\rm gr}(P)$ は
+$P_1$ 上で $\sigma^2=-I$ を満たすとする。任意の $f\in kbc$ に対し
+\[
+ bc+cb=0,\quad ap=\sigma(p)a\ (p=b,c),\quad
+ [d,w]=0,\quad d^2=-q,\quad [d,u]=a^2+f
+\]
+が四次元 Koszul AS 正則代数を定める必要十分条件は、$q,w^2$ が独立であることである。
+従属なら大域次元は無限である。
+\end{corollary}
+\begin{proof}
+$q=\lambda w^2$ なら $\eta^2=-\lambda$ と置く。$d+\eta w,d-\eta w$ の積は両順序で零である。
+この二元を交互に並べたバー鎖はどの長さでもサイクルで、同じ内部次数に一段長い鎖がなく、
+境界にならない（補題\ref{lem:no-relation-path}）。$q=0$ では $d$ だけを並べればよい。
+
+以下 $q,w^2$ は独立とする。$B=P[T;\epsilon]$ とし、$\deg T=2$、$\epsilon(b,c)=(-b,-c)$ とする。
+重み $1,1,2$ の量子多項式環なので指数四の AS 正則代数である。
+$C=P[a;\sigma]$ は三次元 AS 正則で指数三である。$a^2$ と $f$ はともに
+$b,c$ と反交換する。$T=a^2+f$ と置けば、$a$ の次数の最高項を比較して
+$B$ は $C$ の $a$ に関する偶数部分に同型であり、$1,a$ は左右基底になる。
+
+$D$ を $b,c,d$ 上の三関係 $bc+cb=[d,w]=d^2+q=0$ で定める。
+$d$ の符号を変える自己同型で右 twist すると、関係は
+$bc+cb,\ dw+wd,\ q-d^2$ となる。$(p+s d)^2$ がその張る空間に入るとする。
+$s=0$ なら $P$ で $p^2=0$ より $p=0$。
+$s\ne0$ なら混合係数より $p\in kw$、残りの係数より $p^2=-s^2q$ となり独立性に反する。
+補題\ref{lem:as4-three-symmetric-quadrics}より $D$ は指数三の AS 正則代数で $H_D=(1-t)^{-3}$。
+
+$D$ の中で $T=[d,u]$ と置く。$d$ は $q=-d^2,w^2$ と可換なので、
+その張る平面にある $u^2,uw+wu$ とも可換である。これらとの交換子を展開すれば
+$Tu+uT=Tw+wT=0$、また $dT+Td=[d^2,u]=0$ を得る。
+従って上の抽象的な $B$ から $D$ への写像があり、これらの式と $d^2=-q$ で
+左にも右にも $1,d$ で張られる。$H_B(1+t)=H_D$ より各次数で一意で、
+埋込みと左右の自由性が従う。二つの $T$ を同定して消去するとちょうど系の六関係になる。
+定理\ref{thm:as4-rank-two-amalgam}を適用する。
+\end{proof}
+
+\subsection{三対一の三次・四次終端に共通する融合積}
+
+以下では、四乗根の三対一三次族の全てと、三重負・単純正の四次表の五行に、
+定理\ref{thm:as4-rank-two-amalgam}を共通に適用する。
+既存の四次元代数の正則性から部分代数の正則性を逆算せず、
+二つの三次元因子を別々に構成し、その Hilbert 級数を求めてから埋込みを証明する。
+
+\begin{lemma}\label{lem:as4-rank-two-embedding}
+$P$ は Hilbert 級数 $(1-s)^{-2}$ の連結局所有限次数付き代数、
+$\omega\in\Aut_{\rm gr}(P)$ とし、$B=P[T;\omega]$, $\deg T=2$ と置く。
+$D$ は Hilbert 級数 $(1-s)^{-3}$ の次数付き代数とする。
+次数付き準同型 $\varphi:B\to D$ と $z\in D_1$ があり、
+\[
+ D=\varphi(B)+\varphi(B)z=\varphi(B)+z\varphi(B)
+\]
+なら、$\varphi$ は単射で、両和は自由加群としての直和である。
+
+$H\in\Aut_{\rm gr}(P)$、$\omega=H^2$ とし、$C=P[t;H]$ を取る。
+$c\in k^\times$ と $F\in P_2$ が
+$Fp=\omega(p)F$ $(p\in P)$ を満たせば、
+$T\mapsto ct^2+F$ は $B\to C$ の埋込みを与え、
+$1,t$ はその像上の左右自由基底になる。
+\end{lemma}
+\begin{proof}
+第一の主張では、$B\oplus B(-1)$ から $D$ への二つの自然な全射を使う。
+始域の Hilbert 級数は
+$((1-s)^2(1-s^2))^{-1}(1+s)=(1-s)^{-3}$ なので、
+各次数で全射は同型であり、第一成分への制限も単射である。
+
+第二の写像は $ct^2+F$ の $\omega$ 正規性により定まる。
+Ore 基底で $T^j$ の像の最高 $t$ 次数は $2j$、係数は $c^j$ である。
+従って単射であり、$T^j,T^jt$ の像は $t$ の各冪と単位を対角成分とする
+三角変換で結ばれる。右係数でも同じで、$1,t$ が左右の自由基底となる。
+\end{proof}
+
+\subsubsection{四乗根の三次トップ第一族}
+
+\begin{proposition}\label{prop:as4-quarter-cubic-amalgam}
+標数零の代数閉体 $k$ 上で $i^2=-1$ とする。
+$h\in\{1,-1,i,-i\}$、$\varepsilon=h^2$、$v\in k$ とし、
+\[
+ q_\varepsilon=yz-\varepsilon zy,\qquad
+ F_\varepsilon=
+ \begin{cases}v x^2&\varepsilon=1,\\-v y^2&\varepsilon=-1,\end{cases}
+ \qquad c_h=-\frac{i\varepsilon}{h}
+\]
+と置く。定理\ref{thm:semisimple-quarter-signed-cubic}の第一族の六関係は、
+同型による $v$ の規格化を行う前には
+\begin{equation}\label{eq:as4-quarter-cubic-amalgam-relations}
+\begin{gathered}
+ xy+i\varepsilon yx=0,\qquad xz-i zx=0,\qquad z^2-y^2=0,\\
+ tx=hxt,\qquad ty=-\frac{i}{h}yt,\qquad
+ t^2=c_h(q_\varepsilon+F_\varepsilon)
+\end{gathered}
+\end{equation}
+である。次の三つの三次元 AS 正則代数を取る。
+\[
+\begin{split}
+ P_\varepsilon&=k\langle x,y\rangle/(xy+i\varepsilon yx),\\
+ H_h(x)&=hx,\qquad H_h(y)=-i h^{-1}y,\qquad \omega_h=H_h^2,\\
+ B_h&=P_\varepsilon[T;\omega_h],\quad \deg T=2,\qquad
+ C_h=P_\varepsilon[t;H_h],\\
+ D_\varepsilon&=
+ k\langle x,y,z\rangle/(xy+i\varepsilon yx,\ xz-i zx,\ z^2-y^2).
+\end{split}
+\]
+ここで $\omega_h(x)=\varepsilon x$, $\omega_h(y)=-\varepsilon y$ である。
+写像
+\begin{equation}\label{eq:as4-quarter-cubic-amalgam-embeddings}
+ B_h\longrightarrow C_h,\quad T\longmapsto t^2,\qquad
+ B_h\longrightarrow D_\varepsilon,\quad
+ T\longmapsto T_D=c_h(q_\varepsilon+F_\varepsilon)
+\end{equation}
+は $x,y$ を固定する埋込みであり、
+\[
+ C_h=B_h\oplus B_ht=B_h\oplus tB_h,\qquad
+ D_\varepsilon=B_h\oplus B_hz=B_h\oplus zB_h .
+\]
+六関係の代数は $C_h*_{B_h}D_\varepsilon$ に同型である。
+従って全ての $h$ と全 $v$ で四次元 Koszul AS 正則であり、
+Hilbert 級数は $(1-s)^{-4}$ である。
+\end{proposition}
+
+\begin{proof}
+\paragraph{元のトップとの一致。}
+定理\ref{thm:semisimple-quarter-signed-cubic}の指定係数を右巡回で展開する。
+$2|2$ 行列を $M$、式\eqref{eq:as4-quarter-cubic-amalgam-relations}の関係列を $R$ とする。
+行 $xy,xz,tx,zz,ty,tt$ を取った $R$ の小行列は可逆定数行列であり、
+この行で解いた $M=RN$ は残る全行でも恒等的に成立する。
+同じ六行と列 $tt,yy,yt,xz,xy,xt$ による $M$ の小行列式は
+$\varepsilon=1$ で $-i$、$\varepsilon=-1$ で $i$ である。
+よって全 $v$ で六関係平面は元の列像に一致する。
+
+\paragraph{三次元因子。}
+$B_h,C_h$ はそれぞれ重み $1,1,2$ と $1,1,1$ の量子多項式環である。
+従って三次元 AS 正則で、その Gorenstein 指数と Hilbert 級数は
+\begin{equation}\label{eq:as4-quarter-cubic-amalgam-Hilbert}
+ (\ell_{B_h},H_{B_h})=
+ \left(4,\frac1{(1-s)^2(1-s^2)}\right),\qquad
+ (\ell_{C_h},H_{C_h})=
+ \left(3,\frac1{(1-s)^3}\right).
+\end{equation}
+$D_\varepsilon$ で $u=y+z,w=y-z$ と置くと
+\begin{equation}\label{eq:as4-quarter-cubic-amalgam-D-Ore}
+ D_\varepsilon=
+ \bigl(k\langle u,w\rangle/(uw+wu)\bigr)[x;\rho_\varepsilon],
+ \quad
+ \begin{cases}
+ \rho_1(u)=-iw,\quad \rho_1(w)=-iu,\\
+ \rho_{-1}(u)=iu,\quad \rho_{-1}(w)=iw .
+ \end{cases}
+\end{equation}
+後者は量子多項式環である。前者では
+$\tau(x)=x,\tau(y)=-iy,\tau(z)=iz$ による右 twist の三関係は
+$xy+yx,xz+zx,y^2+z^2$ となる。
+$a=y+iz,b=y-iz$ に替えると、これも三変数量子多項式環である。
+従ってどちらも三次元 AS 正則、指数三、Hilbert 級数 $(1-s)^{-3}$ である。
+
+\paragraph{接合元と左右自由性。}
+$z^2=y^2$ から、$\varepsilon=1$ では $q_\varepsilon$ が $y,z$ と反交換し、
+$\varepsilon=-1$ では可換する。$x$ との交換は表示された二つの倍率関係で計算でき、
+$F_\varepsilon$ も同じ交換則を満たす。従って
+\begin{equation}\label{eq:as4-quarter-cubic-amalgam-normality}
+ T_Dx=\varepsilon xT_D,\qquad
+ T_Dy=-\varepsilon yT_D,\qquad
+ T_Dz=-\varepsilon zT_D .
+\end{equation}
+最初の二式から $B_h\to D_\varepsilon$ の準同型が定まる。
+その像と $z$ について
+\begin{equation}\label{eq:as4-quarter-cubic-amalgam-reductions}
+ zx=-ixz,\qquad
+ zy=\varepsilon yz+\varepsilon F_\varepsilon-ihT_D,\qquad
+ z^2=y^2,\qquad zT_D=-\varepsilon T_Dz
+\end{equation}
+が成立する。これらを使うと $B_h+B_hz$ は $x,y,z$ の右乗法で閉じる。
+全ての倍率が非零なので逆向きにも解け、$B_h+zB_h$ は左乗法で閉じる。
+両方とも $1$ を含むので $D_\varepsilon$ を張る。
+補題\ref{lem:as4-rank-two-embedding}により埋込みと左右の自由性を得る。
+$C_h$ 側も同補題を $F=0,c=1$ に適用すればよい。
+
+融合積の関係は、共通の $x,y$ と二つの $T$ の像を同定した式だけであり、
+これは式\eqref{eq:as4-quarter-cubic-amalgam-relations}そのものである。
+両方向の写像は四生成元を固定するので互いに逆である。
+定理\ref{thm:as4-rank-two-amalgam}を適用して結論を得る。
+証明は $v$ の多項式で一度も除していない。
+\end{proof}
+
+\subsubsection{四乗根の三次トップ第二族}
+
+\begin{proposition}\label{prop:as4-quarter-cubic-second-amalgam}
+定理\ref{thm:semisimple-quarter-signed-cubic}の第二族において
+\[
+ n=\alpha^2+i\delta^2\ne0,\qquad
+ a=\alpha x+\delta y,\qquad b=-i\delta x+\alpha y,\qquad
+ P=k\langle x,y\rangle/(x^2-i y^2)
+\]
+と置く。$H=hI$ $(h^2=-i)$ または
+$H=\left(\begin{smallmatrix}0&1\\-i&0\end{smallmatrix}\right)$ とし、
+行列の列を生成元の像とする。元の六関係は
+\begin{equation}\label{eq:as4-quarter-second-six}
+ x^2-i y^2=0,\quad az-i za=0,\quad z^2+i(xy-yx)=0,\quad
+ tw=H(w)t\ (w=x,y),\quad t^2=i b z-z b .
+\end{equation}
+次の代数を取る。
+\[
+ B=P[T;-iI],\quad \deg T=2,\qquad C=P[t;H],\qquad
+ D=k\langle x,y,z\rangle/(x^2-i y^2,\ az-i za,\ z^2+i(xy-yx)).
+\]
+$T_C=t^2$, $T_D=i b z-z b$ による写像は $B\to C,D$ の埋込みであり、
+$C$ は $1,t$、$D$ は $1,z$ を左右の $B$ 自由基底に持つ。
+式\eqref{eq:as4-quarter-second-six}の代数は $C*_BD$ であり、
+全 $n\ne0$、両スカラー根および反対角 $H$ で四次元 Koszul AS 正則である。
+\end{proposition}
+\begin{proof}
+\paragraph{六関係の取り出し。}
+元の指定された四次係数を右巡回で延長する。
+$\alpha\ne0$ のチャートでは行 $xx,zz,xz,tx,ty,tt$、
+列 $tt,xz,zz,xt,yt,xx$ の小行列式が $i\alpha^2$ となる。
+$\delta\ne0$ のチャートでは、その $xz$ の行・列を $yz$ に替えると $i\delta^2$ となる。
+この二チャートで式\eqref{eq:as4-quarter-second-six}の六列による各列の展開を照合すると
+全ての成分が一致する。スカラー $H$ では $h^2+i=0$ による剰余だけを使う。
+$n\ne0$ なら二チャートが覆うので、例外を取り落とさない。
+
+\paragraph{$D$ の係数を消す。}
+$s^2=n$ を満たす $s\in k^\times$ を取り、
+$u=a,v=b,w=sz$ と置く。この変換の $W$ 上の行列式は $n$ で、
+\[
+ a^2-i b^2=n(x^2-i y^2),\qquad ab-ba=n(xy-yx)
+\]
+である。従って $D$ は
+\[
+ D_*=
+ k\langle u,v,w\rangle/(u^2-i v^2,\ uw-iwu,\ w^2+i(uv-vu))
+\]
+に同型となる。
+$\tau(u)=u,\tau(v)=-v,\tau(w)=iw$ はこの代数の自己同型であり、
+右 twist の関係三平面は
+\[
+ u^2+i v^2,\qquad uw+wu,\qquad w^2+uv+vu
+\]
+で張られる。非零一次式 $\xi u+\eta v+\zeta w$ の平方がこの平面に入るなら
+\[
+ \eta^2=i\xi^2,\qquad \zeta^2=\xi\eta,\qquad \eta\zeta=0 .
+\]
+$\eta=0$ でも $\zeta=0$ でも全て零となり、矛盾する。
+補題\ref{lem:as4-three-symmetric-quadrics}より $D$ は三次元 Koszul AS 正則で、
+指数三、Hilbert 級数 $(1-s)^{-3}$ を持つ。
+
+$P$ は非退化な対称二元関係の代数なので、等方基底で反交換平面となる。
+従って $B$ は重み $1,1,2$ の量子多項式環である。
+$C$ の自己同型 $\eta|_P=H^{-1}$, $\eta(t)=t$ による右 twist では
+$t$ が $P^\eta$ と可換する。
+$P^\eta$ の二次関係は $(1\otimes H)(x^2-i y^2)$ で、
+スカラーの場合は元の対称形の非零倍、反対角の場合は $-i(xy+yx)$ である。
+よって $C^\eta$ は量子多項式環で、$C$ も三次元 AS 正則、指数三である。
+
+\paragraph{共通底の埋込み。}
+$D_*$ で $K=ivw-wv$ と置く。三関係を展開して
+\[
+ Ku=-iuK,\qquad Kv=-ivK,\qquad Kw=iwK
+\]
+を得る。$T_D=K/s$ なので
+$T_Dx=-ixT_D$, $T_Dy=-iyT_D$, $T_Dz=izT_D$ となり、
+$B\to D$ が定まる。
+$a,b$ は $W$ の基底であり、
+\[
+ za=-iaz,\qquad zb=ibz-T_D,\qquad
+ z^2=-\frac{i}{n}(ab-ba),\qquad zT_D=-iT_Dz
+\]
+は左係数表示への還元を与える。逆向きの式も可逆である。
+従って $D$ は左にも右にも $1,z$ で張られ、
+補題\ref{lem:as4-rank-two-embedding}から単射性と左右自由性が従う。
+$H^2=-iI$ により $C$ 側は同補題を直ちに適用できる。
+融合積で $T_C=T_D$ を課すと六関係が復元され、
+定理\ref{thm:as4-rank-two-amalgam}で十分性を得る。
+\end{proof}
+
+\subsubsection{三重負固有値の四次トップ五行}
+
+\begin{proposition}\label{prop:as4-negative-quartic-amalgam}
+命題\ref{prop:direct336-quartic-hyperplane-models}の表(QH2)の五行について、
+$m\ne0$ および同表の $h,p$ の条件以外に制限を加えず、
+その四生成元代数は定理\ref{thm:as4-rank-two-amalgam}の融合積となる。
+特に五行全ての AS 正則性は三次元因子から共通に導かれる。
+\end{proposition}
+\begin{proof}
+記号を自足的に指定する。$e=x^2$, $f=y^2$, $s=xy+yx$, $j=xy-yx$ とし、
+$a,d,l\in k$, $m\in k^\times$ とする。五行の六関係は
+\[
+ q=0,\quad tx=H(x)t,\quad ty=H(y)t,\quad
+ z^2=-\tau e,\quad xz+\tau zx=-E,\quad t^2=-D_0-N
+\]
+で、データは次の通りである。
+\[
+\begin{array}{c|c|c|c|c|c|c}
+ &q&H&\tau&E&N&D_0\\\hline
+ 1&e+f&hJ&1&ae+ms&m(yz+zy)&de+ls\\
+ 2&e+f&hJ&-1&-mj&m(yz+zy)&de+ls\\
+ 3&xy+yx&\operatorname{diag}(-h,h)&1&ae+mf&m(yz+zy)&de+lf\\
+ 4&xy-yx&hI&1&ae+mf&m(yz-zy)&0\\
+ 5&xy-pyx&\operatorname{diag}(ph,h)&-1&mf&m(-yz+pzy)&dxy
+\end{array}
+\]
+ここで $J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$、
+全行で $\det H=-1$、第五行で $p^2=-1$ である。
+従って $h^2$ は順に $-1,-1,1,-1,p$ となる。
+
+\paragraph{二つの因子と共通底。}
+各行で
+\[
+ P=k\langle x,y\rangle/(q),\quad C=P[t;H],\quad
+ D=k\langle x,y,z\rangle/(q,\ z^2+\tau e,\ xz+\tau zx+E)
+\]
+と置く。$B=P[G;\omega]$, $\deg G=2$ のデータと二つの像は
+\begin{equation}\label{eq:as4-negative-quartic-base-table}
+\begin{array}{c|c|c|c}
+ &(\omega(x),\omega(y))&G_C&G_D\\\hline
+ 1&(x,y)&t^2&-D_0-m(yz+zy)\\
+ 2&(x,y)&-(t^2+D_0)/m+2me&yZ+Zy,\quad Z=z-my\\
+ 3&(x,y)&t^2&-D_0-m(yz+zy)\\
+ 4&(-x,-y)&t^2&-m(yz-zy)\\
+ 5&(-px,py)&t^2+dxy&m(yz-pzy)
+\end{array}
+\end{equation}
+である。$P$ は量子平面に同型で、$\omega$ はその等方基底で対角である。
+従って $B$ は三次元 AS 正則で指数四、Hilbert 級数
+$((1-u)^2(1-u^2))^{-1}$ を持つ。
+
+$C$ は三次元 AS 正則、指数三である。
+実際、自己同型 $\eta|_P=H^{-1}$, $\eta(t)=t$ による twist で $t$ は中心となる。
+$P^\eta$ の関係 $(1\otimes H)q$ は、第一・二行で交換子の非零倍、
+第三行でも交換子の非零倍、第四行で交換子の非零倍、
+第五行で $xy+yx$ の非零倍である。
+従って $C^\eta$ は三変数量子多項式環である。
+
+\paragraph{$D$ の正則性を独立に証明する。}
+第一・三行の三関係は既に対称である。
+第二行では $Z=z-my$ に替えると、三関係は
+\[
+ x^2+y^2=0,\qquad xZ-Zx=0,\qquad
+ Z^2+m(yZ+Zy)-(1+m^2)x^2=0.
+\]
+自己同型 $(x,y,Z)\mapsto(x,-y,-Z)$ で右 twist する。
+第四行では $(x,y,z)\mapsto(x,-y,z)$、
+第五行では $(x,y,z)\mapsto(x,py,-z)$ で右 twist する。
+これらの写像が元の関係平面を保つことは三関係に直接代入して分かる。
+twist 後の対称三関係は次表となる。
+\begin{equation}\label{eq:as4-negative-quartic-symmetric-nets}
+\begin{array}{c|l}
+1&x^2+y^2,\quad z^2+x^2,\quad xz+zx+a x^2+m(xy+yx)\\
+2&x^2-y^2,\quad xZ+Zx,\quad Z^2+m(yZ+Zy)+(1+m^2)x^2\\
+3&xy+yx,\quad z^2+x^2,\quad xz+zx+a x^2+m y^2\\
+4&xy+yx,\quad z^2+x^2,\quad xz+zx+a x^2-m y^2\\
+5&xy+yx,\quad z^2+x^2,\quad xz+zx+mp y^2
+\end{array}
+\end{equation}
+どの三平面も非零平方を含まない。以下に全係数での確認を与える。
+
+第一行で $(\xi x+\eta y+\zeta z)^2$ が関係平面に入ると、
+係数比較で
+\[
+ \eta\zeta=0,\qquad \xi\eta=m\xi\zeta,\qquad
+ \xi^2=\eta^2+\zeta^2+a\xi\zeta .
+\]
+$\zeta=0$ なら $\xi\eta=0$ と最後の式から全て零になる。
+$\eta=0,\zeta\ne0$ なら $m\ne0$ から $\xi=0$、
+最後の式から $\zeta=0$ となり矛盾する。
+
+第二行では同様に
+\[
+ \xi\eta=0,\qquad \eta\zeta=m\zeta^2,\qquad
+ \xi^2+\eta^2=(1+m^2)\zeta^2 .
+\]
+$\zeta=0$ なら全て零である。
+$\zeta\ne0$ なら $\eta=m\zeta\ne0$、従って $\xi=0$ で、
+最後の式は $m^2\zeta^2=(1+m^2)\zeta^2$ となって矛盾する。
+この議論で $1+m^2$ を逆にしていない。
+
+第三から第五行を
+$xy+yx,\ z^2+x^2,\ xz+zx+A x^2+M y^2$ $(M\ne0)$
+とまとめると、必要条件は
+\[
+ \eta\zeta=0,\qquad \eta^2=M\xi\zeta,\qquad
+ \xi^2=\zeta^2+A\xi\zeta .
+\]
+$\zeta=0$ でも $\eta=0$ でも全て零となる。
+補題\ref{lem:as4-three-symmetric-quadrics}により五行の $D$ は全係数で
+三次元 Koszul AS 正則、指数三、Hilbert 級数 $(1-u)^{-3}$ である。
+
+\paragraph{共通底から $C$ への写像。}
+全行で $\omega=H^2$ である。
+第一・三・四行は補題\ref{lem:as4-rank-two-embedding}を $G_C=t^2$ に適用する。
+第二行の $e,s$ は $P$ の中心にあり、$\omega=I$ なので
+$G_C=-t^2/m-D_0/m+2me$ にも適用できる。
+第五行では
+$(xy)x=-px(xy)$, $(xy)y=py(xy)$ より、
+$G_C=t^2+dxy$ に同補題を使える。
+従って全行で埋込みと左右基底 $1,t$ を得る。
+
+\paragraph{$D$ 内の接合元の交換則。}
+第一行では $e=-y^2=-z^2$ が中心である。
+$xz+zx=-ae-ms$ の $z$ との交換子より $s$ も $z$ と可換する。
+さらに $g=yz+zy$ は $x,y,z$ の各々と可換する。
+$y,z$ との可換性は $y^2,z^2$ の中心性から、
+$x$ との可換性は $yx=s-xy$, $zx=-xz-ae-ms$ の代入から従う。
+従って $G_D=-D_0-mg$ は中心である。
+第三行でも $e=-z^2$ が中心で、$xz+zx=-ae-mf$ より $f$ が $z$ と可換する。
+同様の展開で $g=yz+zy$、従って $G_D$ が中心となる。
+第四行では $e,f$ が中心であるが、$g=yz-zy$ は $x,y,z$ の全てと反交換する。
+よって表の $\omega$ を得る。
+
+第二行では $e$ が中心で、
+\[
+ xZ=Zx,\qquad Z^2=(1+m^2)e-mG_D,\qquad G_D=yZ+Zy
+\]
+である。$[G_D,y]=[Z,y^2]=0$、
+$[G_D,Z]=[y,Z^2]=-m[y,G_D]=0$ であり、
+$[x,Z^2]=0$ と $m\ne0$ から $[x,G_D]=0$ となる。
+従ってこの行でも $G_D$ は中心である。
+
+第五行では $e y=-y e$, $f x=-x f$ であり、
+$z^2=e$, $[z,x]=mf$ から $zf=-fz$ が従う。
+$G_D=m(yz-pzy)$ を展開すれば
+\[
+ G_Dx=-pxG_D,\qquad G_Dy=pyG_D,\qquad zG_D=pG_Dz .
+\]
+例えば第一式では $yx=p^{-1}xy$ と $zx=xz+mf$、
+第三式では $z^2=e$ と $ey=-ye$ を用いる。
+以上により全行で表の $B\to D$ が定義される。
+
+\paragraph{$D$ の左右自由基底。}
+第一・三・四行では $z$、第二行では $Z$ を用いる。
+上の交換則と六関係のうち $D$ 内の式から
+\[
+\begin{array}{c|c|c|c|c}
+ &zx\text{ または }Zx&zy\text{ または }Zy&zG_D\text{ または }ZG_D&z^2\text{ または }Z^2\\\hline
+1&-xz-ae-ms&-yz-(G_D+D_0)/m&G_Dz&-e\\
+2&xZ&-yZ+G_D&G_DZ&(1+m^2)e-mG_D\\
+3&-xz-ae-mf&-yz-(G_D+D_0)/m&G_Dz&-e\\
+4&-xz-ae-mf&yz+G_D/m&-G_Dz&-e\\
+5&xz+mf&-pyz+pG_D/m&pG_Dz&e
+\end{array}
+\]
+を得る。各行で $B+Bz$ または $B+BZ$ が三生成元の右乗法で閉じ、
+逆向きの係数も全て可逆なので右係数表示も成立する。
+独立に求めた $H_D$ に補題\ref{lem:as4-rank-two-embedding}を適用して、
+単射性と左右の階数二自由性を得る。
+第二行でも $Z=z-my$ だから $1,Z$ と $1,z$ は同じ基底を三角変換したものである。
+
+最後に $G_C=G_D$ は各行でちょうど $t^2=-D_0-N$ となる。
+第二行では $yZ+Zy=yz+zy+2me$ を用いる。
+従って融合積の普遍性で元の六関係を完全に復元する。
+定理\ref{thm:as4-rank-two-amalgam}が全五行へ適用できる。
+この証明には既存四次元分類の十分性、正規二次列によるその Koszul 持上げ、
+全許容値の有限標本による推測のいずれも入力としていない。
+\end{proof}
+
+\paragraph{検算の範囲。}
+\path{code/verify_semisimple_hyperplane_amalgams.py}は、
+二つの三次トップ係数表から六関係を記号的に再構成し、
+第一族の定数小行列式、第二族の二チャートの小行列式、
+四次五行の自己同型と対称関係平面への twist を確認する。
+また接合元の二十七の交換恒等式を、各三生成元因子の三次関係の
+明示的な線形結合として求め直す。係数の分母は $1$ または $m$ だけであり、
+許容域の他の多項式を逆にしていない。
+独立変数を数値点へ特殊化せず、外部資産や既存証明書を使わない。
+埋込み・全次数の自由性・AS 正則性の証明は上の本文であり、
+この有限係数検算だけからそれらを結論しない。
+
+\tableofcontents
+\clearpage
+
+\section{double extensionの二族の分離}
+\subsection{正確な表示}
+以下の表示は\cite[\S4.3.3, Algebra Q; \S4.3.4, Algebra V]{ZZ}のものを、$y_1=x_3$, $y_2=x_4$と書き直したものである。
+$h\in k^\times$に対し$\AQ_h$を
+\begin{align}
+x_2x_1&=-x_1x_2,&x_4x_3&=-x_3x_4,\notag\\
+x_3x_1&=h x_1x_4,&x_3x_2&=h(x_1x_3+x_2x_3+x_1x_4),\label{eq:Q}\\
+x_4x_1&=-h x_1x_3,&x_4x_2&=h(x_1x_3-x_1x_4+x_2x_4)\notag
+\end{align}
+で定める。
+$s\in k^\times$に対し$\AV_s$を
+\begin{align}
+x_2x_1&=x_1x_2,&x_4x_3&=-x_3x_4,\notag\\
+x_3x_1&=s(x_2x_3+x_1x_4),&x_3x_2&=s x_2x_3,\label{eq:V}\\
+x_4x_1&=s(-x_1x_3+x_2x_3),&x_4x_2&=s x_2x_4\notag
+\end{align}
+で定める。
+これらはすべて四次元AS正則代数であり、順序付き単項式
+\begin{equation}\label{eq:PBW}
+x_1^{a_1}x_2^{a_2}x_3^{a_3}x_4^{a_4}\qquad(a_i\geq0)
+\end{equation}
+が基底になる\cite{ZZ}。
+\eqref{eq:Q},\eqref{eq:V}を左辺から右辺への規則とすると、$x_4>x_3>x_2>x_1$とする次数辞書式順序に関して減少する。
+重なりは$321,421,431,432$の四つだけで、それぞれの二つの還元が一致することから、Diamond lemma\cite{Bergman}によって基底\eqref{eq:PBW}を直接確認することもできる。
+
+\begin{proposition}\label{prop:muQV}
+規約\eqref{eq:cyclic}における中山自己同型は
+\begin{equation}\label{eq:muQ}
+[\nu_{\AQ_h}]=
+\begin{pmatrix}
+h^2&0&0&0\\0&-h^2&0&0\\0&0&0&-h^{-2}\\0&0&h^{-2}&0
+\end{pmatrix},
+\end{equation}
+\begin{equation}\label{eq:muV}
+[\nu_{\AV_s}]=
+\begin{pmatrix}
+-s^2&0&0&0\\s^2&s^2&0&0\\0&0&0&-s^{-2}\\0&0&s^{-2}&0
+\end{pmatrix}
+\end{equation}
+である。
+\end{proposition}
+\begin{proof}
+付録\ref{sec:certificate}に、両族の$w$を六つの関係式のテンソル積として与える行列を記す。
+その$w$を\eqref{eq:cyclic}に代入すると上の行列を得る。
+関係式への所属と巡回恒等式はいずれも$k[h,h^{-1}]$または$k[s,s^{-1}]$上の恒等式であり、特殊パラメータへの代入も許される。
+中山自己同型の一意性から結論が従う。
+\end{proof}
+
+Belmans のデータ集\cite{Belmans}の Q, V の六関係は \eqref{eq:Q}, \eqref{eq:V} と一致し、
+掲載された次数一行列はそれぞれ \eqref{eq:muQ}, \eqref{eq:muV} の逆行列である。
+同資料の行列式欄 \texttt{homological\_det} は次数一での通常の行列式を記録し、両族で $-1$ となる。
+本稿で用いるホモロジー行列式は標準トップ直線に作用する倍率であり、
+\eqref{eq:fixed} からどちらの中山自己同型でも $1$ である。
+
+\subsection{積を含むスペクトル不変量}
+\begin{definition}
+$A$が性質$\mathcal P$を持つとは、ある$\lambda\in k^\times$と$0\ne u,v\in A_1$が存在して
+\begin{equation}\label{eq:propertyP}
+\nu(u)=\lambda u,\qquad \nu(v)=-\lambda v,\qquad uv+vu=0
+\end{equation}
+となることをいう。
+\end{definition}
+補題\ref{lem:naturality}により$\mathcal P$は次数付き同型不変量である。
+固有値の組だけでなく、固有空間に制限した乗法を記憶している点が重要である。
+
+次数一中心から区別できる部分もある。
+Rubiano\cite[Theorem 3.7(2), Table 2]{RubianoCenter} は $\AV_1$ の中心部分代数に $x_2$ を挙げている。
+実際、任意の $h\ne0$ で $Z(\AQ_h)_1=0$ である。二重次数で分けると、二つの平面はいずれも
+反交換平面であり、その平面内の両生成元と可換な一次式がないからである。
+$\AV_s$ でも後半の反交換平面からの寄与は零である。前半の $u=A x_1+B x_2$ について
+$[x_3,u]$ の $x_1x_3$ 係数は $-A$、$A=0$ なら $x_2x_3$ 係数は $(s-1)B$ である。
+従って次数一中心は $s=1$ のとき $kx_2$、他では零である。
+以下の積の不変量は、この中心の次元が等しいパラメータも分離する。
+
+\begin{theorem}\label{thm:QV}
+任意の$h,s\in k^\times$に対して
+\[
+\AQ_h\not\simeq\AV_s
+\]
+である。この結論は次数を忘れた$k$代数の同型についても成立する。
+\end{theorem}
+\begin{proof}
+$\AQ_h$では$u=x_1$, $v=x_2$, $\lambda=h^2$が\eqref{eq:propertyP}を満たす。
+以下、すべての$s\ne0$で$\AV_s$が$\mathcal P$を持たないことを示す。
+$i^2=-1$を満たす$i\in k$を固定する。
+
+まず$s^8\ne-1$とする。このとき固有値
+\[
+s^2,\ -s^2,\ -i s^{-2},\ i s^{-2}
+\]
+は相異なり、反対固有値を持つ固有直線の組は
+\[
+(k x_2,\ k(2x_1-x_2)),\qquad
+(k(x_3+i x_4),\ k(x_3-i x_4))
+\]
+の二つだけである。それぞれの反交換子は
+\begin{align*}
+\anti{x_2}{2x_1-x_2}&=4x_1x_2-2x_2^2,\\
+\anti{x_3+i x_4}{x_3-i x_4}&=2(x_3^2+x_4^2).
+\end{align*}
+ここで$\anti{a}{b}=ab+ba$である。
+どちらも\eqref{eq:PBW}により非零なので、この場合は$\mathcal P$が成立しない。
+
+次に$s^8=-1$とする。$\varepsilon\in\{1,-1\}$を$s^4=-\varepsilon i$となるように選び、
+\[
+U=2x_1-x_2,\quad y_+=x_3+\varepsilon i x_4,\quad
+y_-=x_3-\varepsilon i x_4
+\]
+とおく。
+固有値$a=s^2$と$-a$に対する固有空間は
+\[
+E_a=\Span\{x_2,y_+\},\qquad E_{-a}=\Span\{U,y_-\}
+\]
+である。
+反交換子写像
+\[
+F:E_a\otimes E_{-a}\longrightarrow(\AV_s)_2,\qquad
+u\otimes v\longmapsto uv+vu
+\]
+を考える。定義関係から
+\begin{align*}
+F(x_2\otimes U)&=4x_1x_2-2x_2^2,\\
+F(x_2\otimes y_-)&=(1+s)(x_2x_3-\varepsilon i x_2x_4),\\
+F(y_+\otimes U)&=2(1-\varepsilon i s)x_1x_3
++2(s+\varepsilon i)x_1x_4\\
+&\quad +(s+2\varepsilon i s-1)x_2x_3
+-\varepsilon i(s+1)x_2x_4,\\
+F(y_+\otimes y_-)&=2(x_3^2+x_4^2)
+\end{align*}
+となる。
+行を$x_1x_2,x_2x_4,x_1x_3,x_3^2$の順に選ぶと、四次小行列は
+\[
+\begin{pmatrix}
+4&0&0&0\\
+0&-\varepsilon i(s+1)&-\varepsilon i(s+1)&0\\
+0&0&2(1-\varepsilon i s)&0\\
+0&0&0&2
+\end{pmatrix}
+\]
+であり、その行列式は
+\begin{equation}\label{eq:exceptiondet}
+-16(s+1)(s+\varepsilon i)
+\end{equation}
+である。
+$s=-1$または$s=-\varepsilon i$なら$s^4=1$となり、$s^4=-\varepsilon i$に反する。
+したがって\eqref{eq:exceptiondet}は非零であり、$F$は単射である。
+特に非零$u,v$の反交換子は零にならない。
+これですべてのパラメータを覆った。
+
+次数付き非同型が証明されたので、非次数付き非同型はBell--Zhangの定理\cite{BZ}から従う。
+\end{proof}
+
+\begin{remark}
+この定理は、二族の一般点だけでなく、パラメータを任意に対応させたときにも同型が存在しないことを述べる。
+既知の離散不変量が一致することは、積を含むスペクトル不変量の一致を意味しない。
+成分性はこの定理だけからは決まらないが、独立稿\path{papers/as4-moduli.tex}では
+次数三の接空間による成分認定を加え、両飽和閉包が相異なる15次元成分であることを証明する。
+Zhang twistや導来同値で関係するかは別問題である。
+\end{remark}
+
+\section{非共鳴スペクトルによる認識}
+\begin{definition}
+$\nu|_V$の固有値を重複度を込めて$\lambda_1,\ldots,\lambda_4$とする。
+四次非共鳴条件$\NR$とは
+\begin{equation}\label{eq:NR}
+\lambda_1^{\alpha_1}\cdots\lambda_4^{\alpha_4}\ne1
+\quad\left(\alpha\in\N^4,\ |\alpha|=4,
+\ \alpha\ne(1,1,1,1)\right)
+\end{equation}
+をいう。条件は固有値の順序に依存しない。
+\end{definition}
+この条件には34個の不等式がある。あらかじめ半単純性や$\det\nu=1$を仮定する必要はない。
+
+\begin{theorem}\label{thm:NR}
+第\ref{sec:as4-conventions}節の$A$が$\NR$を満たすならば、中山固有ベクトルからなる基底$x_1,\ldots,x_4$と$q_{ij}\in k^\times$が存在して
+\begin{equation}\label{eq:quantum}
+A\simeq A_q:=
+k\langle x_1,x_2,x_3,x_4\rangle/
+(x_ix_j-q_{ij}x_jx_i\mid i<j)
+\end{equation}
+となる。整域性およびnoetherian性は仮定しない。
+\end{theorem}
+\begin{proof}
+\textbf{固有値と支持。}
+\eqref{eq:fixed}より$1$は$\nu^{\otimes4}$の固有値である。
+したがって、ある$|\alpha|=4$について$\lambda^\alpha=1$であり、\eqref{eq:NR}から
+\[
+\lambda_1\lambda_2\lambda_3\lambda_4=1
+\]
+を得る。
+もし$\lambda_i=\lambda_j$、$i\ne j$なら、
+$\alpha=\one+e_i-e_j$は\eqref{eq:NR}に反する。
+よって固有値はすべて相異なり、$\nu$は対角化できる。
+固有ベクトル基底において、\eqref{eq:fixed}と\eqref{eq:NR}は$w$の支持を各文字が一度ずつ現れる語に限定する。
+
+\textbf{関係空間。}
+$R=\partial^2w$から
+\begin{equation}\label{eq:pairrelations}
+R=\bigoplus_{i<j}R_{ij},\qquad
+R_{ij}\subset kx_ix_j\oplus kx_jx_i
+\end{equation}
+となる。
+ある$R_{ij}$が零なら、他の二生成元を零にする商は自由代数$k\langle x_i,x_j\rangle$である。
+これは指数増大し、$A$の多項式増大に反する。
+したがって六つの$R_{ij}$はすべて非零であり、$\dim R=6$から各々一次元である。
+
+\textbf{単項式関係の排除。}
+双対生成元を$u_i$とする。
+\eqref{eq:pairrelations}により$E=A^!$は$\deg u_i=e_i$とする$\N^4$次数を持つ。
+最高成分$E_4$は、多重次数$\one=(1,1,1,1)$に集中して一次元である。
+最高成分以外で零となるFrobenius汎関数$\epsilon:E\to k$を選ぶ。
+その中山自己同型$\eta$は多重次数を保存する。
+実際、完全対合$\epsilon(ab)$は次数$\beta$と$\one-\beta$の間だけ非零であり、
+$\epsilon(ab)=\epsilon(b\eta(a))$の一意性から、斉次$a$の像も同じ次数を持つ。
+従って$\eta(u_i)=c_i u_i$、$c_i\ne0$である。
+
+ある$R_{ij}$が一つの単語だけで生成されると仮定する。
+このとき$E$の$u_iu_j,u_ju_i$に関する関係も単項式である。
+自由テンソル代数の多重次数$\one$の成分を、語の中で$i$が$j$より前に現れる部分$P_+$と、その逆の部分$P_-$に分ける。
+この次数の関係イデアルは分解$P_+\oplus P_-$を保存する。
+実際、別の文字対の二項関係は隣り合う二文字を交換するだけなので$i,j$の相対順序を変えず、単項式関係は一方の部分の語を零にするだけである。
+二乗関係はこのsquarefreeな次数には寄与しない。
+従って$E_{\one}$自体も二つの相対順序成分の直和になる。
+
+ところが$E_{\one}$の非零語$u_{i_1}u_{i_2}u_{i_3}u_{i_4}$を一つ選ぶと、
+\[
+\epsilon(u_i b)=c_i\epsilon(bu_i)
+\]
+により、そのすべての巡回回転も非零である。
+四つの巡回回転の中には$i,j$の両方の相対順序が現れるので、直和の両成分が非零となる。
+これは$\dim E_{\one}=1$に反する。
+したがって各$R_{ij}$は両方の係数が非零の二項式で生成され、\eqref{eq:quantum}を得る。
+\end{proof}
+
+\subsection{基底を選ばない判定}
+\begin{corollary}\label{cor:intrinsic}
+対象の代数$A$について、$\NR$は
+\[
+1\text{ が }\Sym^4(\nu|_V)\text{ の単純固有値である}
+\]
+ことと同値である。35次元の線型写像の特性多項式を$\chi(z)$とすれば、式\eqref{eq:fixed}により、対象の代数では$\chi(1)=0$が常に成り立つ。
+したがって$\chi'(1)\ne0$で判定できる。
+\end{corollary}
+\begin{proof}
+$\Sym^4\nu$の固有値は、重複度を込めて35個の$\lambda^\alpha$、$|\alpha|=4$である。
+$\NR$なら定理の証明から$\lambda^{\one}=1$だけが1である。
+逆に1が単純なら、そのような$\alpha$は一つしかない。
+$\nu$の半単純部分によりテンソルを重み分解すると、$w$はその唯一の多重次数$\alpha$に属する。
+$1|3$ flatteningが階数4なので各変数が$w$に現れ、$\alpha_i\geq1$である。
+$|\alpha|=4$より$\alpha=\one$となる。
+この議論は固有値の重複があるときにも成り立つ。実際、現れる変数と同じ固有値を持つ別の変数があれば、その指数を移すことで別の$\alpha$が生じ、単純性に反する。
+\end{proof}
+
+\section{非共鳴領域の同型類と自己同型群}
+$q_{ii}=1$, $q_{ji}=q_{ij}^{-1}$と拡張する。
+規約\eqref{eq:cyclic}では
+\begin{equation}\label{eq:nuskew}
+\nu(x_i)=\left(\prod_jq_{ji}\right)x_i
+\end{equation}
+である。
+$T=(\Gm)^6$を六つの$q_{ij}$、$i<j$のパラメータ空間とし、
+\[
+U=\left\{q\in T:\left(\prod_jq_{j1},\ldots,\prod_jq_{j4}\right)
+\text{ が }\NR\text{ を満たす}\right\}
+\]
+とおく。
+
+\begin{theorem}\label{thm:moduli}
+非共鳴領域の次数付き同型類の集合は$U(k)/S_4$である。
+具体的には$A_q\simeq A_{q'}$であるための必要十分条件は、ある$\sigma\in S_4$について
+\[
+q_{ij}=q'_{\sigma(i),\sigma(j)}\qquad(i,j=1,\ldots,4)
+\]
+となることである。
+任意の同型は$x_i\mapsto a_i x'_{\sigma(i)}$、$a_i\in k^\times$の形である。
+特に$\Aut_{\gr}(A_q)=(\Gm)^4$である。
+\end{theorem}
+\begin{proof}
+同型は補題\ref{lem:naturality}によって中山自己同型を絡める。
+固有値が相異なるので、固有直線を置換して各々をスカラー倍する形に限られる。
+その式を六つの関係式に代入すると、主張されたパラメータ条件が必要であり、同時に十分である。
+自己同型の場合には、異なる固有値の固有直線を交換できないため、置換は恒等置換である。
+\end{proof}
+
+\begin{proposition}
+$U$は非空の開集合であり、$S_4$は$U$に自由に作用する。
+従って有限商$U/S_4$は滑らかな六次元多様体である。
+\end{proposition}
+\begin{proof}
+開性は定義から従う。
+例えば
+\[
+q_{12}=q_{13}=q_{23}=1,\qquad
+q_{14}=\tfrac12,\quad q_{24}=\tfrac13,\quad q_{34}=\tfrac15
+\]
+とすれば、中山固有値は$(2,3,5,1/30)$である。
+素因数分解から$\lambda^\alpha=1$は$\alpha_1=\alpha_2=\alpha_3=\alpha_4$を意味し、全次数4では$\alpha=\one$しかない。
+また$q$を固定する置換は\eqref{eq:nuskew}の四つの相異なる固有値を固定しなければならず、恒等置換である。
+標数零における有限自由作用の商はエタール局所的に$U$と同型なので滑らかである。
+\end{proof}
+
+\begin{remark}
+ここでの六次元商は同型類をパラメータ化する。
+自己同型を保持する$k$点のgroupoidは、トーラスが$U$に自明に作用する
+$[U/((\Gm)^4\rtimes S_4)]$の$k$点として記述できる。
+任意の基底上の代数族とのモジュライスタック同値を主張するには、相対中山自己同型の構成、固有直線束、基底変換および降下を確認する必要がある。
+本稿の同型類定理はその追加主張を用いない。
+また、この開集合が四次元AS正則代数の全モジュライで稠密であるとは主張しない。
+\end{remark}
+

@@ -1,0 +1,9 @@
+ring R=1009,(tau),dp;
+int k=8;
+poly a=17496*k^9;
+poly kk=8;
+poly b=17496*kk^9;
+print("INT_SPECIALIZATION");a;
+print("POLY_SPECIALIZATION");b;
+print("DIFFERENCE");a-b;
+quit;

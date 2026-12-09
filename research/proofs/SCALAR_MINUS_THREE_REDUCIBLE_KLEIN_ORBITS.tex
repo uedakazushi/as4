@@ -1,0 +1,57 @@
+\subsection{Klein 二直線の同型類と全次数付き自己同型群}
+\label{subsec:scalar-minus-three-reducible-klein-orbits}
+
+前二節の二表示は内在的な二頂点の階数で区別される。
+両階数二の同型類は
+\[
+ [A:B:C:D:E]\in\mathbb P^4,\qquad (\det M)(BD-C^2)\ne0
+\]
+を次の操作で割った軌道と一対一に対応する。
+\[
+ [A:B:C:D:E]\longmapsto[A:\rho B:\rho^2C:\rho^3D:\rho^4E],
+ \qquad [A:B:C:D:E]\longmapsto[E:D:C:B:A] .
+\]
+階数三、二の同型類は
+\[
+ [A:B:C:D:E:F:G]\in\mathbb P^6,\qquad (\det M)(CG-E^2)(rt)\ne0
+\]
+を次の操作で割った軌道と一対一に対応する。
+\[
+ [A:B:C:D:E:F:G]\longmapsto
+ [A:\rho B:\tau C:\rho^2D:\tau^2E:\rho^3F:\tau^3G] .
+\]
+ここで $\rho,\tau\in k^\times$ である。従って一般同型商の次元は順に三、四となる。
+
+\paragraph{群を含む検証.}
+四次トップの線は代数から定まり、全射 $\eta$ の正規空間の変換は
+全体のスカラーを含めた内積の相似変換となる。
+両階数二では二頂点とそれぞれの旗から回収した二つの直線が四基底を与える。
+従って双対生成元上の写像は対角か、二つの旗の交換 $\sigma=(12)(34)$ と対角の合成である。
+対角を $(\alpha,\beta,\gamma,\delta)$ とし、
+$L=\operatorname{diag}(\alpha^2,\alpha\beta,\beta^2)$ とする。
+同一データの全自己同型は、交換をしない場合には
+\[
+ LML=cM,\qquad \beta^2\gamma^2=c=\alpha^2\delta^2
+\]
+を満たす全ての対角である。交換を行う場合は左辺の $M$ を行・列を逆順にした行列に取り替え、
+その対角と $\sigma$ の合成を取る。実際、初めの行列式は $p,q,r$ の全 Gram 成分を、
+後の二式は $rs=pt=1$ の正規化を比較するものなので十分でもある。
+二つの異なるデータの比較でも同じ式の右辺に目標の $M$ を取ればよい。
+正規化に要る $\gamma,\delta$ の平方根は存在するから、$\rho=\beta/\alpha$ が
+上の射影同型条件を与える。
+
+階数三、二では頂点の交換はなく、$kd=\ker B_x$ と
+$kz=kB_x^{-1}\eta(d,d)\subset H_x$ もそれぞれ内在的である。
+従って全自己同型は対角 $(\alpha,\beta,\gamma,\delta)$ で、
+$\delta^2=\alpha\gamma$ が $\eta(x,z)=\eta(d,d)$ から必要である。
+$L=\operatorname{diag}(\alpha^2,\alpha\beta,\alpha\gamma)$ とすると残る条件は
+\[
+ LML=cM,\qquad \alpha\beta^3 F=cF,\qquad \alpha\gamma^3G=cG .
+\]
+実際、最後の二式は $qr=F,st=G$ の比較であり、
+$p,q,s$ は基底なのでこれで二つの残存ベクトル $r,t$ の全成分も回収される。
+目標データに取り替えて全体のスカラーを除けば、$\rho=\beta/\alpha$,
+$\tau=\gamma/\alpha$ に対する上の射影操作となる。以上の行列は双対生成元上で記したので、
+元生成元ではそれらの反傾表現を取る。
+両表示とも有限置換と対角行列の積であり、標数零ではこれらの群に非自明な単冪元はない。
+スカラー中山の中央化群はそれぞれここに与えた全群である。

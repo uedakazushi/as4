@@ -1,0 +1,67 @@
+\subsection{単冪 $211$ の曲率非零族とスカラー Sklyanin--Ore 成分}
+\begin{proposition}\label{prop:moduli-jordan211-curved-sklyanin}
+真の中山が固有値一の Jordan 型 $(2,1,1)$ である曲率非零の全表
+$Q_1(-1)$ の通常像閉包は、十七次元のスカラー Sklyanin--Ore 成分
+$Z_{\rm scOre}$ の十六次元既約閉部分である。$0001$ 被覆の成分のうち
+この族全体を含むものは $Z_{\rm scOre}$ に限る。
+\end{proposition}
+\begin{proof}
+分類稿 \texttt{thm:quadruple211-cy-curved} の九自由係数表示は既約で、
+二元三次が三単根を持つ稠密開は $G=b^3+Tc^3$, $Q=2Bbc$, $T\ne0$ に取れる。
+その全同一視は $(T,B)\sim(-T,-B)$ で、一般の全群は
+$\mathbb G_m\times\mathbb G_a\times\mu_3$ である。実際、$G$ を固定する対角行列は
+三乗根の逆倍率で、$Q$ の平方項を保つ剪断は零になる。残るのは $u\mapsto u+p a$ と次数倍率である。
+よって飽和次元は $16-2+2=16$。元の巡回四次の $2|2$ 列像に単冪標識の右 twist を戻すと
+トーラス極限に用いる六式は
+\[
+\begin{gathered}
+ [b,c]=a^2,\qquad [a,b]=[a,c]=0,\qquad [u,a]=-a^2/4,\\
+ [u,b]=(B-1/4)ab+Tc^2,\qquad [u,c]=-b^2-(B+1/4)ac .
+\end{gathered}
+\]
+
+$S(v,w)=(vw+wv)/2$、$s$ を変形パラメータとする。$a,b,c$ の三関係を
+\[
+ [b,c]=a^2-sB S(b,c),\qquad
+ [c,a]=-s(b^2+B S(c,a)),\qquad [a,b]=-s(Tc^2+B S(a,b))
+\]
+とし、$d=a+s u$ に $dv=hvd$ ($v=a,b,c$), $h=1-s/4$ を課す。
+三関係の巡回二項の係数は $p=1+sB/2$, $q=-1+sB/2$ で、
+平方の係数は $-1,s,sT$。有限体拡大上の文字倍率でこれらを
+$r^3=-s^2T$ を満たす一つの $r$ に揃えられる。
+実際、各文字の倍率の三乗を対応する平方係数の逆数に比例させればよい。
+Sklyanin 判別式
+$(p^3+q^3+r^3)^3-27p^3q^3r^3$ の最低項は $-27Ts^2$ であり
+一般ファイバーは定理\ref{thm:moduli-scalar-sklyanin-ore} の正則係数域に入る。
+
+各基底式の左辺から右辺を引いたものを順に $R_1,R_2,R_3$、
+$D_v=dv-hvd$ とする。$R_1,R_2,R_3$ に
+$D_a/s,(D_b-R_3)/s,(D_c+R_2)/s$ を添えると全係数が $s=0$ で正則となり、
+特殊化は上記の六式を張る。独立な六列が残るので Grassmann 写像も延長する。
+二元三次の重根・零形式は九係数源の同じ階数六の関係写像の特殊化であり、
+全八正規形の包含が従う。
+\path{code/verify_moduli_jordan211_curved_sklyanin.py} は
+元の巡回係数への右 twist、六列の特殊化と判別式を記号的に照合する。
+
+最後に、系\ref{cor:moduli-torus-0001-complete} のうち十六次元以下の成分は、
+次元の一致を仮定すれば稠密な $0001$ トーラス族と本表の稠密族が交わり、
+上で得た一般群に反する。残る $Z_{\rm q},Y_{953}$ は一般群次元が四、三なので
+群次元の上半連続性で除かれる。巡回 Sklyanin--Ore の中山は三元基底への
+制限においてスカラー倍の三巡回またはその逆である（三元基底は CY であり
+Ore 拡大の中山公式を用いる）。従って特性多項式 $P(X)$ と $P(\omega X)$ は
+原始三乗根 $\omega$ に対し共通根を持つ。この終結式の閉条件は
+$P(X)=(X-1)^4$ の本表では成り立たない。これで $0001$ 被覆内の一意性を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:moduli-single-eigenvalue-transvection}
+真の中山がただ一つの固有値を持ち単冪部が $(2,1,1)$ 型である通常像は、
+トーラス六重みと長い鎖の既認定包含先、それに
+$Z_{\mathrm{Ore}}, Z_{\mathrm{Ore},-}, Z_{211,i}, Z_{211,-i}$ で覆われる。
+\end{corollary}
+\begin{proof}
+固有値は $1,-1,i,-i$ のいずれかである。後三者には定理\ref{thm:moduli-short-scalar-spectra}を用いる。
+正符号では外側型を命題\ref{prop:moduli-jordan211-positive-outer}が尽くす。
+内側型の $Q_0(-1)$ は分類稿 \texttt{thm:quadruple211-cy-derivation} の微分 Ore 表示である。
+標準剪断は Ore 変数に可換三変数の一つを加えるので、復元後も微分 Ore 表示を保つ。
+残る $Q_1(-1)$ には命題\ref{prop:moduli-jordan211-curved-sklyanin}を用いる。
+\end{proof}

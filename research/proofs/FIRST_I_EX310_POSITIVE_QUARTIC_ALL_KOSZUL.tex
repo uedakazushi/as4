@@ -1,0 +1,69 @@
+\subsection{平方自由な第一形式の正比率四次被覆上の全閉Koszul AS判定}
+\label{subsec:first-i-ex310-positive-quartic-all-koszul}
+\begin{theorem}\label{thm:first-i-ex310-positive-quartic-all-koszul}
+第一形式で $T^3-yT^2+xT-1$ は平方自由、$t^2\ne4$ とする。根 $h$ と $t=u+u^{-1}$ の向きを一つ固定する。
+定理\ref{thm:first-i-gdim309-positive-quartic}の射影四次被覆の各幾何学的点で、対象AS正則四次元であることと、元主Pfaffian $P$ が非零であることは同値である。
+このときすべてKoszulで、Hilbert級数は $(1-s)^{-4}$ となる。ファイバーの分岐点、$t=0$、$t^2=2$ も含む。両方のスカラー中山符号に成立する。
+\end{theorem}
+
+\begin{proof}[四次被覆の単元座標]
+前節の斉次位相 $[a:c:d]$ において $p=h-y$、$B=hd+2(u^2-1)a$ とし、元主Pfaffianの一次因子を同節の $K$ とする。残りの二根を $g,k$ と順序づけて $k=(hg)^{-1}$ とすると $p=-g-k$ である。
+$X=B$, $Y=gK$, $D=d$ は、$a,c$ の各ピボット $2(u^2-1),-4h^2gu$ が単元なので全射影平面の座標となる。
+二本目の元conicを変換すると基底単元倍を除いて
+\[
+ \tfrac12(u^2-1)^2Y^2+h u^2(h-g)^2(h^2g-1)^2XD=0.
+\]
+$P\ne0$ なら $K\ne0$ であり、上式から $B,d$ とも自動的に単元である。$D=1$ とし、
+\[
+ Y=\frac{hu(h-g)(h^2g-1)}{u^2-1}\,w,\qquad X=-hw^2/2
+\]
+と書くと $w\ne0$ である。$m=h/g,\ n=h^2g$ とすれば $m\ne n$ は $g\ne k$ に同値である。残るconicの代入は単元倍を除き
+\begin{align*}
+ Q(m,n)&=A_0+(m+n)A_1+mnA_2,\\
+ A_0&=(2u^2-2uw+w^2)^2,\qquad A_2=(u^2w^2-2uw+2)^2,\\
+ A_1&=u(2uw-w^2-2)(uw^2+2u-2w).
+\end{align*}
+以下 $\Pi(m,n)$ を、同じ座標で元 $P/K$ を代入し、基底単元と $w$ の冪を除いた式とする。この式も $m,n$ に関して各一次である。
+
+\smallskip
+\noindent\emph{一つの余因子と二平面間の対合。}
+元のapolar代数を $E$、最高テンソルを $W$ とする。$P\ne0$ と元境界Pfaffianの消滅から平坦化は階数六、元対称六枠は四変数を本質的に含むので $E$ のFrobenius次数列は $(1,4,6,4,1)$ である。節\ref{subsec:first-i-gdim308-positive-plane}の適合基底を順に $v,e,z,f$ とし、親平面を $U_+=\langle v,e\rangle$、$U_-=\langle z,f\rangle$ と書く。
+$ve=i ev$, $zf=i fz$, $v^2=z^2=0$ である。
+$W(v,z,v,f)$、$W(z,v,z,e)$、$W(v,e,z,f)$ は、それぞれ基底単元と一定の非零Gaussian有理数を除いて $d,B,K$ である。よって量子積 $ve,zf$ は非零であり、補題\ref{lem:first-I-quantum-parent-nil-rank-three}で $v,z$ の左右乗法はすべて階数三である。
+
+$H_{ij}=W(v,e_j,e_i,e)$ とする。$v$ 行と $v$ 列は零である。$z,f$ を行と列にするブロックでは $H_{zz}=0$, $H_{zf},H_{fz}$ はともに単元倍の $K$ である。この二行の $(e,z,f)$ 列の余因子から $\xi_v=0$ とするベクトル $\xi$ を作る。その $e$ 成分は単元倍の $K^2$、$f$ 成分は単元倍の $KB(h^3+h^2p+1)$ である。括弧内は $h$ における三次式の導関数の $h$ 倍で単元である。
+$\Phi_{ij}=W(v,\xi,e_i,e_j)$ とし、$i\notin U_+$ または $j\notin U_-$ の成分は零である（ここで添字条件は当該基底ベクトルについていう）。残る四成分は
+\[
+ \left.\Phi\right|_{U_+\times U_-}=\begin{pmatrix} A & C \\ -hpA-C & hA\end{pmatrix},\qquad
+ A=\text{(単元)}\,d\xi_f,\qquad C\xi_f=-A\xi_z.
+\]
+これらは元の全語対合から得た式である。余因子と $C\xi_f=-A\xi_z$ は多項式の恒等式であり、ブロック外の消滅および二つのブロック内係数式は両Gaussian成分が上の $Q$ で割り切れることを検証する。$A$ はすべての閉点で単元である。
+
+\smallskip
+\noindent\emph{交差対合の完全性。}
+上の行列式は $(C-hgA)(C-hkA)$ である。第一因子の零は $\xi_z+hg\xi_f=0$ と同値であり、第二因子は $g,k$ の交換による。$\xi_z+hg\xi_f$ の二Gaussian成分を同じ単元で割り $R+iI$ と書く。$R,I$ は $m,n$ に関して各一次である。$v$ を $m,n$ のいずれか、$v'$ を他方とし、
+\[
+ E_{v}(F)=Q_vF-F_vQ,\qquad
+ e(s)=suw-s+u^2-uw,\quad f(s)=su^2w-2su+2u-w
+\]
+と置く。元の三つの二項一次式から、全係数の恒等式
+\begin{align*}
+ E_v(\Pi)&=U_v\,e(v') f(v'),\\
+ E_v(R)^2+E_v(I)^2&=V_v\,Q(v',v')\,\begin{cases}e(v')^2&v=m,\\ f(v')^2&v=n\end{cases}
+\end{align*}
+を得る。$U_v,V_v$ は非零有理数と $w,u-1,u+1$ の冪の積である。これらの非消滅には $Q_v$ に関する仮定はない。
+$Q=R+iI=0$ と仮定すれば二式目の左辺は零である。もし $Q(v',v')=0$ なら $m\ne n$ と $Q(m,n)=0$ より $Q_v=0$ となる。他の場合は $e(v')f(v')=0$ なので一式目から $Q_v\Pi=0$、やはり $Q_v=0$ となる。
+両方向を使えば $Q_m=Q_n=0$、さらに $m\ne n$ より $A_2=A_1=A_0=0$ である。しかし $w$ に関する $\operatorname{Res}(A_0,A_1)$ と $\operatorname{Res}(A_0,A_2)$ のモニック最大公約数は $(u^2-1)^8$ であり、これは単元である。従って交差行列式は零になれない。同じ二乗和恒等式は $R-iI=0$ も排除するので、係数の形式的Gaussian共役 $\overline\Phi$ の交差対合も完全である。この議論は閉点の座標の実性を用いない。
+
+\smallskip
+\noindent\emph{全次数のKoszul family。}
+元の全二百五十六語成分では $\overline W(e_i,e_j,e_k,e_l)=W(e_j,e_i,e_l,e_k)$ が成立し、
+\[
+ W(v,e_j,e_i,\overline\xi)=i\overline\Phi_{ij}
+\]
+も全成分で成立する。$H\xi=0$、$H^{\mathsf T}\overline\xi=0$ がそれぞれ従い、上記単元ブロックと $v,\xi$ の独立性から $\operatorname{rank} H=2$ である。
+$vE_1$ は $E_1v$ と直交し、両者の次元が三なので、$W(v,-,-,-)$ から得る一次汎関数は $E_2/(Ev)_2$ の双対を張る。従って $y\mapsto ye\bmod(Ev)_2$ の核は $\langle v,\overline\xi\rangle$ である。
+$y\mapsto y\overline\xi\bmod(Ev)_2$ の核は上の $i\overline\Phi$ により $U_-$ となる。両写像の階数は二であり、$u$ と $u^{-1}$ の交換で逆側にも同じ二平面が得られる。補題\ref{lem:scalar-Frobenius-nil-planes-hyperplanes}により二nilと四平面のコロン等式は全次数で成り立つ。
+$\Phi$ は $E_2$ の汎関数から来て右核 $U_+$、左核 $U_-$ を持ち、その交差対合は完全である。逆側の汎関数も二標識の交換で得られる。補題\ref{lem:two-perfect-pencils-Koszul}を適用すれば $E$ はKoszulである。その二次双対は元の六関係代数であり、Frobenius自己双対Koszul解消によりAS四次元性と所定のHilbert級数を得る。対象ASにおける $P\ne0$ の必要性は定理\ref{thm:first-I-Pzero-intrinsic-bridge}による。スカラー符号を交換した場合は全係数を形式共役にする。
+元十二位相と全語の生成を\path{code/first_I_ex310_positive_words.py}、二つの終結式恒等式と全閉非消滅・コロン計算を\path{code/verify_first_I_ex310_positive_quartic_all_koszul.py}が再現する。
+\end{proof}

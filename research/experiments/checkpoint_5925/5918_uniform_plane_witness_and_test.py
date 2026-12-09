@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,gzip,sys
+sys.path.insert(0,'code');from first_I_double_cubic_simple_plane_all_closed import verify_uniform_simple_plane
+slug='scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_simple_marked_plane_all_closed_exclusion';d=json.load(open('work/5910_simple_plane_in_global_and_six.json'));m=json.load(open('work/5911_plane_aux17_matrix.json'));lit={'plane12':d['original12_plane'],'normalized_sources':{'Q0':d['plane_Q15'][0],'Phi0':d['plane_Phi33'][0],'Phi2':d['plane_Phi33'][2],'Phi6':d['plane_Phi33'][6],'P':d['plane_P']},'auxiliary_conics':d['auxiliary_conics'],'selected_source_indices':m['selected_sources'],'selected_source_constant_scales':[m['constant_column_scalings'][j]for j in m['selected_sources']],'target_constant_scales':m['constant_column_scalings'][249:251],'integer_identities':[json.load(gzip.open('work/5914_plane_aux_integer_verified.target'+str(j)+'.literal.json.gz','rt'))for j in range(2)]};path=Path('research_inputs/'+slug+'_witness.json.gz')
+with gzip.GzipFile(str(path),'wb',mtime=0)as f:f.write(json.dumps(lit,separators=(',',':')).encode())
+r=verify_uniform_simple_plane('.',lit);Path('work/5918_uniform_plane_full_native.json').write_text(json.dumps(r,indent=2)+'\n');print(r['status'],r['seconds'],'witness_bytes',path.stat().st_size,flush=True)

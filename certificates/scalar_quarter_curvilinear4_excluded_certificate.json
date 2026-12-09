@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "scope": "All scalar +/-iI,c0,nondegenerate curvilinear length4 base candidates excluded.",
+  "primitive_cyclic_kernel_dimension": 18,
+  "distinct_nonzero_pfaffian_generators": 490,
+  "exact_cas_replays": [
+    {
+      "case": "firstflag",
+      "singular_version": "4.4.1",
+      "script_sha256": "0703aa251d51788b309818538e9757c5c41d9bb681449d36367317999a9c0ba8",
+      "script": "certificates/curvilinear4_elimination/firstflag.sing",
+      "substitutions": {
+        "0": "1",
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "4": "0",
+        "6": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "secondflag",
+      "singular_version": "4.4.1",
+      "script_sha256": "a9cee15f2a6250098aa3911dbd99d1b585c60f8f6f51c7f0d0b5c2c64e060964",
+      "script": "certificates/curvilinear4_elimination/secondflag.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "1",
+        "3": "0",
+        "6": "0",
+        "4": "0",
+        "11": "0",
+        "12": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "thirdflag",
+      "singular_version": "4.4.1",
+      "script_sha256": "1a73d4de330701ffef47781a6312d4c6f5f19889757af70e0a39f16da4408f01",
+      "script": "certificates/curvilinear4_elimination/thirdflag.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "2": "1",
+        "3": "0",
+        "11": "0",
+        "14": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "last_ellone",
+      "singular_version": "4.4.1",
+      "script_sha256": "2e7b577ac5f00d8aa0660573ace748f134adb17f5e4f62f524a18611cbdc6f86",
+      "script": "certificates/curvilinear4_elimination/last_ellone.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "2": "0",
+        "5": "-v3/2 - v6 + 1"
+      },
+      "unit": true,
+      "targets": []
+    }
+  ],
+  "normalizations": "Five unipotent parameters checked against the full66-coordinate primitive kernel;four exhaustive unit charts.",
+  "remaining_zero_flag": "v0=v1=v2=ell=0 makes KabSSzero;quotient k<a,b>/(b\u00b2) has exponential growth.",
+  "limitations": [
+    "Exact elimination depends on Singular4.4.1 replay,not expanded multiplier certificates.",
+    "Other two fat4 models,degenerate/empty/positivebase geometries,independent audit,novelty search,and global classification remain open."
+  ]
+}

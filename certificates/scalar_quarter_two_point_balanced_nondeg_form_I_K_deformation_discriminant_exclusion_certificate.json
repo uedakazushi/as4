@@ -1,0 +1,38 @@
+{
+  "status": "PASS_K_DEFORMATION_ALL_CLOSED_DISCRIMINANT_EXCLUSION_BY_EXACT_A4_DIMENSION_37",
+  "source": {
+    "source_vectors": 576,
+    "real_coordinates": 512,
+    "complex_original_A4_relation_vectors": 288,
+    "bytes": 2209840,
+    "sha256": "caf9d3e5973c5c21ab8314baeb27f3251443befa758bfbdecfe6c0da6a0bf15c",
+    "seconds": 0.6149372709987801
+  },
+  "exact_QQ_k_realified_rank": 438,
+  "exact_QQi_k_rank": 219,
+  "generic_A4_dimension": 37,
+  "all_closed_A4_dimension_at_least": 37,
+  "all_closed_non_AS_on_D_model_zero": true,
+  "generic_pivot_units_at_closed_points_assumed": false,
+  "finite_field_zeros_used_for_upper_rank": false,
+  "rank_profile": {
+    "pivots": 438,
+    "remaining_nonzero_source_columns": 0,
+    "remaining_source_entries": 0,
+    "partial_pivot": false,
+    "seconds": 182.423
+  },
+  "rank_transcript_sha256": "14c1f60c894973ff5fe77aabd5553c0ec1bfd095e90302ebecc766cfcfcbaa38",
+  "full_AS4_complete": false,
+  "seconds": 184.65867923600308,
+  "scope": "Allclosed K-deformation candidates on D_model=0 have original A4 dimension >=37, so not target AS4. Exact char0 generic rank219 from full288complex/576realified sources and integral-curve extension of all220minors. Only this explicit family.",
+  "input_sha256": "e7fa52580a23b68283874cd03869c8cf5065780c692d653779d9051c1346b93b",
+  "pinned_files": 295,
+  "limitations": [
+    "Only this K-deformation family, not arbitrary firstI discriminant candidates.",
+    "AS sufficiency on D_model nonzero and fullAS4 remain open.",
+    "Independent audit, novelty and formalization remain pending."
+  ],
+  "elementary_discriminant_cover_identities_replayed": true,
+  "initial_registration_reuses_already_executed_full_native_run_with_identical_fresh_source": true
+}

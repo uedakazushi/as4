@@ -1,0 +1,3 @@
+from pathlib import Path
+import json,time
+ns={};s=Path('work/4074_prepare_M5_plane_quad_witnesses.py').read_text().split('bases=[group')[0];exec(compile(s,'fresh_pure_weight_two','exec'),ns);u=ns['u'];a=ns['a'];z=ns['zero'];sub=[z]*6+list(u[6:])+[a];P=ns['P'].compose(*sub);Q=[q.compose(*sub)for q in ns['Q']];record={'scope':'Exact polynomial restriction to the potential spurious pure weight2 plane','P':str(P),'Q_nonzero':[str(q)for q in Q if q]};Path('work/4091_pure_weight_two_obstruction.json').write_text(json.dumps(record,indent=2)+'\n');print('EXACT_PURE_WEIGHT_TWO_P',P,flush=True);print('QUADRICS',[str(q)for q in Q if q],flush=True)

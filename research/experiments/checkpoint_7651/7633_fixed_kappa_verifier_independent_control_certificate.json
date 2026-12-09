@@ -1,0 +1,33 @@
+{
+  "status": "PASS_FIXED_KAPPA_VERIFIER_INDEPENDENT_ONLY_K5_IDENTITIES_OTHER_K7_COUNTER_SPECIALIZED_ZERO_SOURCE_AND_TARGET_KNOWN_UNIT_ZERO_WRONG_SHA_TRAILERS",
+  "fixtures": [
+    {
+      "fixture": "only_k5",
+      "kappa": 5,
+      "valid": 2,
+      "independent_Sympy_rational_identities_or_counter": true,
+      "full_original_RAW_hash_and_strict_gzip": true
+    },
+    {
+      "fixture": "other_k7",
+      "kappa": 7,
+      "valid": 0,
+      "independent_Sympy_rational_identities_or_counter": true,
+      "full_original_RAW_hash_and_strict_gzip": true
+    },
+    {
+      "fixture": "zero_target_k5",
+      "kappa": 5,
+      "valid": 2,
+      "independent_Sympy_rational_identities_or_counter": true,
+      "full_original_RAW_hash_and_strict_gzip": true
+    }
+  ],
+  "negative_rejections": [
+    "wrong_SHA",
+    "vanishing_known_factor",
+    "missing_trailer1",
+    "missing_trailer8"
+  ],
+  "scope": "Small independent symbolic and role-preserving counter controls only. Full actual fixed-kappa source and target candidate checks pending."
+}

@@ -1,0 +1,43 @@
+{
+  "status": "PASS_UNIVERSAL_TZERO_MU3_ORIGINAL_KERNEL_P_AND_THREE_LINEAR_COVARIANCE",
+  "generator_change": "diag(1,r^2,r^2,r), r^3=1",
+  "parameters": "x maps r^2*x,y maps r*y,t=0",
+  "frame_weights_mod3": [
+    2,
+    1,
+    0,
+    0,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    0,
+    0
+  ],
+  "original_kernel_v_weights_mod3": [
+    0,
+    2,
+    2,
+    1,
+    0,
+    1,
+    1,
+    0,
+    2,
+    2,
+    1,
+    0
+  ],
+  "linear_weights_mod3": [
+    0,
+    2,
+    1
+  ],
+  "all_nonzero_tzero_kernel_coefficients_checked": 174,
+  "P_weight_mod3": 0,
+  "exact_covariance": "N(r^2x,ry,0)diag(r^vw) = diag(r^(wi+wj))N(x,y,0); L_i(r^2x,ry,0)diag(r^vw)=r^lwi L_i(x,y,0)",
+  "diagonal_reduction": "If x^3=y^3 andxy!=0, choose r=x/y (r^3=1), then r^2*x=r*y. OriginalPunit/rank condition andthreeL vanishing are preserved.",
+  "seconds": 0.007100696966517717
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS_ORIGINAL_SUNIT_GLOBAL_MARKED_H_CUBIC_ON_XY_DIAGONAL_AND_DISC_COMPLEMENT",
+  "all_original_sources_rebuilt_without_Gamma": true,
+  "odd_linear_rows": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    14
+  ],
+  "two_original_3minors_exact": true,
+  "alternate_root_and_full_odd_kernel_source_binding": true,
+  "discriminant_unit_implies_odd_kernel_rank_two": true,
+  "eight_original_even_Q_common_factor": "K*t²+1",
+  "QQ_coefficient_identity_sources": 9,
+  "QQ_coefficient_identity_monomials": 317,
+  "Phi7_exact_telescope_and_nonzero_unit_factorization": true,
+  "Phi7_Laurent_clearing_B_power": 0,
+  "independent_audit": "pending",
+  "novelty": "unsearched",
+  "full_AS4_complete": false,
+  "seconds": 0.12667087099907803,
+  "scope": "All original firstI t0 Punit rank6 geometric Sunit candidates with xy!=1, x³!=y³ and Delta!=0 satisfy the marked H cubic WITHOUT Gamma assumption. All remaining Sunit AS candidates can use this necessity; no D=-HC, global Sunit normal form or all-closed AS sufficiency/full AS4 classification claimed.",
+  "input_sha256": "a6fd5764d453d2cab0e4a8c2ab8d8bcf99525619d756e293ca0f03859e3f4783",
+  "limitations": [
+    "Coefficient open excludes already-classified xy1/diagonals and AS-empty cubic discriminant.",
+    "Geometric candidate necessity only; no scheme theoretic relation or D=-HC proved.",
+    "Global Sunit AS sufficiency/exhaustion and full AS4/audit/novelty remain open."
+  ],
+  "pinned_files": 248
+}

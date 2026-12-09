@@ -1,0 +1,38 @@
+{
+  "status": "PASS_EXACT_SYMPY_GLOBAL_LINEAR_CARRIER_UNIT_INVERSE_AND_SATURATION_WITNESS_LIFTS_WITH_KNOWN_DENOMINATORS",
+  "examples": [
+    {
+      "actual_component_input_raw_sha256": "2247e6eb6042ffebdae9cdd408243c7e5fe38a6e4a92608b87820a52f7a995de",
+      "source": 178,
+      "word": 65584,
+      "actual_numerator_rational_scale": "1",
+      "A": "k**2 + k + 1",
+      "B": "13*k**2 - 83*k + 13",
+      "u": "13",
+      "v": "-1",
+      "G": "96*k",
+      "H": "(tau + 13)/(96*k)",
+      "unit_inverse_and_lifts_m1_m2_m3_exact": true
+    },
+    {
+      "actual_component_input_raw_sha256": "2247e6eb6042ffebdae9cdd408243c7e5fe38a6e4a92608b87820a52f7a995de",
+      "source": 178,
+      "word": 16846849,
+      "actual_numerator_rational_scale": "2",
+      "A": "k**2 + k + 1",
+      "B": "-9*k**2/2 + 9*k/2 - 9/2",
+      "u": "9/2",
+      "v": "1",
+      "G": "9*k",
+      "H": "(9/2 - tau)/(9*k)",
+      "unit_inverse_and_lifts_m1_m2_m3_exact": true
+    }
+  ],
+  "nonunit_gcd_negative_closed_point": [
+    -7,
+    11
+  ],
+  "all_S21_factors_nonzero_at_negative_point": true,
+  "new_parameter_exclusions_added": false,
+  "original_full_module_membership_or_classification_claimed": false
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_II_simultaneous_curve_generic_AS.py", line 38, in <module>
+    zeta=s.Symbol('zeta');diff=s.together(y.subs(x,zeta*zeta*x)-zeta*y);assert s.rem(s.Poly(4*diff,zeta),s.Poly(zeta**3-1,zeta))==s.Poly(zeta-1,zeta)
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

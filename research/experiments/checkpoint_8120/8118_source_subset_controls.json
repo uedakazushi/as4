@@ -1,0 +1,25 @@
+{
+  "status": "PASS_ACTUAL_SOURCE_SUBSET_ROOT_ALL_SELECTED_SOURCE_TARGET_RAW_LITERAL_COPY_INDEPENDENT_V_ACTUAL_DELETE_FRESH_W_AND_NEGATIVES",
+  "full_parent_sources": 4,
+  "selected_sources": 3,
+  "targets": 3,
+  "all_selected_parent_word_coordinates_retained": true,
+  "all_matrix_RAW_bytes_equal_independent_parent_column_slices": true,
+  "full_parent_source_and_target_SHA_including_unselected_columns_checked": true,
+  "selected_NN_and_RAW_size_equal_independent_prediction": true,
+  "actual_compressed_child_deleted_then_fresh_whole_subset_restored": true,
+  "negative_controls": [
+    "nonempty_sealed_output_overwrite",
+    "coefficient_new_full_SHA",
+    "source_role_new_full_SHA",
+    "unselected_parent_source_full_RAW_SHA_checked",
+    "target_as_source",
+    "missing_source",
+    "source_order_changed",
+    "duplicate_source",
+    "wrong_parent_source_count",
+    "empty_source_subset"
+  ],
+  "full_source_module_equality_not_claimed": true,
+  "actual_large_source_pool_not_yet_created": true
+}

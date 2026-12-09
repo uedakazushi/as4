@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Every four-generator AS-regular algebra with scalar Nakayama +/-i, for all commutator dimensions.",
+  "statement": "The symmetric projection U is not contained in Sym^2(W) for any proper subspace W of V.",
+  "universal_space": "Sym^2(<a,b,c>) direct sum Lambda^2(V), dimension12",
+  "full_cyclic_constraint_rank": 48,
+  "full_kernel_dimension": 18,
+  "conclusion": "Every allowed cyclic top is supported on <a,b,c>^tensor4; hence first flattening rank at most3, contradicting AS-regular top rank4.",
+  "hand_proof": "Move the fourth variable across three adjacent positions using antisymmetry; the factor -1 disagrees with cyclic eigenvalue +/-i.",
+  "limitations": [
+    "Does not prove that the saturated base ideal has no linear equations.",
+    "Finite-base geometry, remaining scalar/global classification, independent audit and novelty search remain open."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "CHECKED_SUPERSEDED_SEVEN_PIVOT_THREE_COMPLETION_CACHE_REMOVED_AFTER_ALL_ENTRY_BYTES_AND_ALL_FINITE_TRACE_AUDITS",
+  "time_utc": "2026-11-05T18:56:28.775753+00:00",
+  "path": "work/6902_after_row_replay_unit_prefix_factorized.bin.gz",
+  "bytes": 695500918,
+  "sha256": "0d5c95065313b53048339099abf79b094dd8382ce0235ac6758d7bd2fe0444c1",
+  "uncompressed_sha256": "8870b6d35bbe2b9b5ff317c49d987ee899bf740010600893e277fd08f62aa670",
+  "latest_retained": "work/6912_current309_exact_pair_reduction_factorized.bin.gz",
+  "replay_input_retained": "work/6886_latest_transported_row_reduction_factorized.bin.gz",
+  "literal_trace_archive": "research/experiments/checkpoint_6910",
+  "regeneration": "Replay literal three source-column unitizer event files at their before_completed_pivots positions and seven prescribed pivots from retained6886. Existing6798 prescribed CLI forbids combining unitizers: a literal-event replay extension is required, not a plain prescribed CLI invocation. All literal weights/operators, source/header and actual finite replay are preserved. Alternatively reconstruct the four removed rows directly from latest6912 using6912rho=1,1,-1/2,-1/2. Original remaining entries are byte-identical and row weights/coordinate keys retained.",
+  "frozen_formal_witnesses_unchanged": true
+}

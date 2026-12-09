@@ -1,0 +1,50 @@
+\subsection{二つの冪零元で親式がともに退化する場合の全排除}
+\label{subsec:first-i-unrestricted-double-parent-e-empty}
+節\ref{subsec:first-i-unrestricted-final-phase-rank}の非例外親で、
+$e=nA(u-A)+(u^2-1)AC+uA^3-1$ とし、第二の冪零元における同じ式を $e^*$ とする。
+元AS上で $e,e^*$ が同時に零になることはない。
+従って少なくとも一方の冪零元を選び、その位相 $x_2$ を真の主 Pfaffian の一次座標
+$\gamma$ で置き換えられる。開集合 $e\ne0$ とその交換像がこの親域を被覆する。
+
+\begin{proof}
+節\ref{subsec:first-i-strategy279-joint-nil-phase}の $(a,c,j)$ と $\delta=D_z/D_v$ を用いる。
+両方の $e$ が零なら相反式は $B=B^*=0$ を与え、節\ref{subsec:first-i-ex280-intersecting-nil-parents}
+より $a-A\ne0$ である。また $M=nuA-u^2A^2-uA-1$ と $uA-1,u-A$ は第一親の単元である。
+$e=0$ を $C$ について、続いて $B=0$ を $c$ についてそれぞれ解く。
+両一次式の傾きは $A(u^2-1)$ である。代入後は
+\[
+ B^*=\frac{(a-A)(au^2-A)(Au-1)M}{A^2u^2(u^2-1)^2}
+\]
+なので $a=A/u^2$ である。さらに $n_0=(A^2+Au+u^2)(u^4-u^2+1)/(Au^3)$ とすると、
+この親で $e^*=(u-A)A(n-n_0)/u^4$ となる。
+従って $n=n_0$、$C=-(A^3+u^5)/(Au^3)$、$c=-(A^3+u)/(Au)$ である。
+
+$s=u^2$, $p=A/u$, $q=k^2+2k-1$ と置く。$a=A/u^2$ を実第二親の復元式に入れると
+\[
+ x_0/b=\frac{(1+p)(\delta+s)}{2(1-s^2)},\qquad
+ x_1/b=\frac{p\delta-s}{2s}.
+\]
+元十五行のこの位相を、分母を払って
+$X=s(1+p)(\delta+s),Y=(1-s^2)(p\delta-s),b_0=2s(1-s^2)$ と表す。
+$M=-(p+1)(p-s)(s-1)$、$N=(s-1)^2(p^2+p+1)$ である。
+元の $\gamma_2=0$ のため、$\gamma$ はこの時点で評価できる。
+単元の $u,p$ の行共通冪を除いたその値は厳密に
+\[
+ (k^2-1)(p-1)(p^2+p+1)(s+1)p^2(p+1)^2(s-p)^2(sp-1)^2(s-1)^5(2s+q\delta).
+\]
+従ってこの積の各因子は元点で単元である。$s^2-s+1$ は
+$n=n_0=(p^2+p+1)(s^2-s+1)/(ps)\ne0$ により同じく単元である。
+
+各二次式に $(X,Y,x_2,b_0)$ を入れる。$x_2$ の係数と定数項の共通因子が
+既知単元の積であることを調べてから除き、残る二項を $(L_i,F_i)$ とする。
+行 $10$ の $L_{10}$ 自体も単元である。
+十四個の行列式 $L_{10}F_i-L_iF_{10}$ の元点での消滅が必要である。
+\path{code/verify_first_I_unrestricted_double_parent_E_empty.py} は固定した第230版の
+十五式と四つの Pfaffian 係数からこれらの式を再構成する。分母払いで使う親冪は
+$u,p$ の冪に限られ、行内に残る $u$ の冪はすべて偶数になる。
+\path{certificates/first_I_unrestricted_double_parent_E_empty.json.gz} は、
+$\mathbb Q[s,p,k,\delta]$ 上のこの十四式から、座標乗算115回、整数線形結合293回、
+既知単元による整除302回で定数 $1$ を得る全724段の恒等式である。
+各整除で余りが零となることと、各段を原始化して最後に $1$ となることを検算する。
+これで両方が退化する場合を、二つの $u$ の根と両中山符号を含め排除した。
+\end{proof}

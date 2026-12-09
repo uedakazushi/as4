@@ -1,0 +1,134 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の三交換子層の五射影候補}
+\label{sec:scalar-quarter-three-commutators-projections}
+\begin{lemma}\label{lem:nonidentity-scalar-concise-symmetric}
+中山自己同型が $\lambda I$、$\lambda\ne1$ の対象では、
+$U=\pi_S(R)$ は真部分空間 $W\subsetneq V$ の $\operatorname{Sym}^2W$ に含まれない。
+\end{lemma}
+\begin{proof}
+含まれると仮定し、$W$ を三次元まで拡張して $V=W\oplus\Bbbk d$ とする。
+$w$ の二対二平坦化の像は $R$ なので、最初の二位置に $d$ を含む係数は
+その二位置の交換で符号を変える。特に $dd$ で始まる係数は零である。
+巡回条件によって、この反対称性を任意の隣接二位置へ移せる。
+従って $d$ を二個以上含む語は、一つの $d$ を移動して二個を隣接させることで係数零となる。
+$d$ を一個だけ含む語では、これを残る三文字の先へ移動すると符号は $-1$ 倍となる。
+一方、一回の巡回条件は同じ二係数に比 $-\lambda$ を要求する。
+$\lambda\ne1$ よりその係数も零である。
+よって $w\in W^{\otimes4}$ となり、一対三平坦化の階数四に反する。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-three-commutators-projections}
+中山自己同型が $\pm iI$、実交換子次元が三で、$w_{SS}\ne0$ とする。
+生成元の可逆変換の後、三次元の対称射影 $U$ は次の五型の一つである。
+\[
+\begin{array}{c|l}
+\text{型}&U\\\hline
+\mathrm{F}&\langle ab,ac,ad\rangle\\
+\mathrm{TC}&\langle ac-b^2,ad-bc,bd-c^2\rangle\\
+\mathrm{CL}&\langle ac-b^2,ad,bd\rangle\\
+\mathrm{CH}&\langle ab,bc,cd\rangle\\
+\mathrm{DS}&\langle a^2,ab,ad-bc\rangle
+\end{array}\tag{QN1}
+\]
+五射影は互いに同値でない。
+各 $U$ について、全空間 $\bigwedge^2(U\oplus K)$ 内で巡回条件を課した
+線型解空間の次元は、$\mathrm F$ で四、残り四型で三である。
+$SS$ 係数への射影は全て階数三であり、従って後者四型では $SS$ 成分からトップが一意に決まる。
+本定理は五候補の正則性や、その内部の全代数同型類を主張しない。
+\end{theorem}
+\begin{proof}
+正符号を扱う。反対称な $SS$ ブロックは階数二なので、$U$ の基底を選び
+\[
+ w=q_0\wedge q_1+\sum_{j=0}^2q_j\wedge\omega_j+C,
+ \quad C\in\bigwedge^2K
+\]
+とする。ここで二階テンソル間の $\wedge$ は $p\otimes q-q\otimes p$ を表す。
+前節と同じ三次収縮から
+\[
+ q_0(O_0-iQ_1)x+q_1(O_1+iQ_0)x+q_2O_2x=0
+ \tag{QN2}
+\]
+を得る。$\omega_2=0$ なら $w$ は
+$(\langle q_0,q_1\rangle\oplus K)^{\otimes2}$ に入り、実際の対称射影が三次元であることに反する。
+従って $O_2$ は非零交代行列で階数二以上である。
+(QN2)の四成分のうち少なくとも二つは、係数体上独立な一次係数のシジジーとなる。
+
+$q_0,q_1,q_2$ が共通因子を持てば、それは一次式 $\ell$ であり
+$U=\ell W$、$\dim W=3$ である。補題より $\ell\notin W$ が必要なので、これは $\mathrm F$ である。
+以下では三式の最大公約因子を一とする。
+非零一次シジジー $l=(l_0,l_1,l_2)$ の成分には共通一次因子がない。
+もしあれば定数係数の関係が生じ、三式の独立性に反する。
+従って係数体上独立な二つの一次シジジー $l,m$ は分数体上でも独立である。
+実際、原始的な同次数ベクトル同士が分数比例すれば、その比例係数は非零定数となる。
+
+分数体上で $l\times m$ は $(q_0,q_1,q_2)$ に比例する。
+三式が共通因子を持たないので、各素因子の付値を比較すると比例係数は多項式である。
+両辺が二次であるため、それは非零定数である。
+よって三式は一次式を成分とする $2\times3$ 行列 $M$ の最大小行列式である。
+さらに任意の一次シジジー $h$ を分数体上 $h=\alpha l+\beta m$ と書くと、
+$h\times m=\alpha(l\times m)$ と $l\times h=\beta(l\times m)$ から同じ議論で
+$\alpha,\beta$ は定数となる。従って一次シジジー空間はちょうど二次元である。
+この議論は完全交差性や Hilbert--Burch 分解を仮定していない。
+
+補題より $M$ の成分は四変数全てを張る。
+従って係数写像は $V^*$ を六次元の $2\times3$ 定数行列空間の四次元部分空間へ埋め込む。
+その零化空間は二次元であり、双対行列束 $P(u,v)$ を与える。
+生成元変換、シジジー基底変換、三つの二次式の基底変換を許すと、
+分類はこの束の行・列変換および $(u,v)$ の可逆変換による分類と一致する。
+逆に双対二平面から係数四平面を復元し、$M$ の最大小行列式から $U$ を復元できる。
+一次シジジー空間がちょうど二次元であることにより、この対応に余分な選択はない。
+
+束の通常階数が一なら、階数一行列の二平面は共通左因子または共通右因子を持つ。
+これは二つの分解可能テンソルの和が再び分解可能である条件から従う。
+その二標準形と零化四平面の行列は
+\[
+\begin{array}{c|c}
+P&M\\\hline
+\left(\begin{smallmatrix}u&v&0\\0&0&0\end{smallmatrix}\right)&
+\left(\begin{smallmatrix}0&0&a\\b&c&d\end{smallmatrix}\right)\\
+\left(\begin{smallmatrix}u&0&0\\v&0&0\end{smallmatrix}\right)&
+\left(\begin{smallmatrix}0&a&b\\0&c&d\end{smallmatrix}\right)
+\end{array}
+\]
+となる。最大小行列式の張る空間は順に二次元、一次元にしかならず、排除される。
+
+通常階数二の場合、符号付き最大小行列式ベクトルの最大公約因子の次数を $e$ とする。
+$e=0,1,2$ を全て扱う。
+$e=0$ では原始核ベクトルは二次で、その成分は三次元を張る。
+そうでなければ、互いに素な二次式二個の間の一次シジジーが零であることから
+束の階数が一以下となる。従って列変換後の核ベクトルを $(u^2,uv,v^2)$ とできる。
+その一次シジジーは $(-v,u,0),(0,-v,u)$ で生成されるので、束は一型である。
+$e=1$ では原始核ベクトルを $(u,v,0)$ とでき、行変換後に
+\[
+ P=\begin{pmatrix}v&-u&\ell\\0&0&h\end{pmatrix},\qquad h\ne0
+\]
+となる。第三列から第一、第二列の定数倍を引けば $\ell$ を消去できる。
+変数変換と対応する列変換で $h=u$ とできるので、これも一型である。
+$e=2$ では核ベクトルが定数であり、一列を零にした残りは正則な $2\times2$ 束である。
+可逆な成分を選んで $uI+vT$ とする。束の次元が二なので $T$ はスカラーでない。
+従って異なる二固有値または一つの二次 Jordan ブロックの二型となる。
+
+こうして得られる四型を次に示す。各欄の成分の総積和が零であることを用いれば、
+$P$ と $M$ が互いの零化空間であることも直接確認できる。
+\[
+\begin{array}{c|c|c|c}
+ &M&P&\gcd(\text{最大小行列式 of }P)\\\hline
+\mathrm{TC}&\left(\begin{smallmatrix}a&b&c\\b&c&d\end{smallmatrix}\right)&
+ \left(\begin{smallmatrix}0&u&v\\-u&-v&0\end{smallmatrix}\right)&1\\
+\mathrm{CL}&\left(\begin{smallmatrix}a&b&0\\b&c&d\end{smallmatrix}\right)&
+ \left(\begin{smallmatrix}0&u&v\\-u&0&0\end{smallmatrix}\right)&u\\
+\mathrm{CH}&\left(\begin{smallmatrix}b&d&0\\0&a&c\end{smallmatrix}\right)&
+ \left(\begin{smallmatrix}0&0&u\\v&0&0\end{smallmatrix}\right)&uv\\
+\mathrm{DS}&\left(\begin{smallmatrix}a&b&0\\c&d&a\end{smallmatrix}\right)&
+ \left(\begin{smallmatrix}u&0&v\\0&0&-u\end{smallmatrix}\right)&u^2
+\end{array}\tag{QN3}
+\]
+$M$ の最大小行列式は(QN1)の対応する空間を張る。
+共通因子の有無、および双対束の最大小行列式の最大公約因子の次数と重根性は不変量なので、五型は互いに異なる。
+
+最後に各型で $\bigwedge^2U$ の三係数、$U\wedge K$ の十八係数、
+$\bigwedge^2K$ の十五係数を全て保持した三十六未知数の巡回線型系を解く。
+その核の次元は順に $4,3,3,3,3$、最初の三座標への射影階数は全て三となる。
+全核基底を証明書に記録した。
+負符号は係数共役による。必要な平坦化階数や正則性はこの線型計算だけからは結論しない。
+\end{proof}

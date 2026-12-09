@@ -1,0 +1,517 @@
+{
+  "status": "ALL59_H4_F15_CLOSED_COEFFICIENT_PAIRS_NON_AS",
+  "field_degree": 59,
+  "curve": 15,
+  "witness": {
+    "prime": 1009,
+    "reflected_point": [
+      548,
+      410
+    ],
+    "original_point": [
+      116,
+      410
+    ]
+  },
+  "fresh_all70_kernel_membership": true,
+  "fresh_original_quotient_checks": {
+    "fresh15_quotient_identities": true,
+    "fresh6_zero_minor_identities": true,
+    "source_sha256": "1c8724d3e24f5a35d8e08675868f200400ee82aaa7f03b28ec1b9fb685a68d39"
+  },
+  "all15_quotients_vanish_at_third_ratio_mod_H4": true,
+  "unique_common_root_linear_eliminant_index": 1,
+  "third_ratio_mod_prime": 333,
+  "coprime_with_previous_C1_F38_degree59_field": true,
+  "original_A0_regularity": {
+    "all41_leading_coefficients_nonzero": true,
+    "quartic_lower_denominators": 115,
+    "quartic_C_determinant": 650,
+    "original_A0_D_nonzero": true,
+    "Q2_Q3_ranks": [
+      15,
+      117
+    ]
+  },
+  "first_two_old_and_new_five_dimensional_kernel_gates": {
+    "five_relation_scales": [
+      113,
+      904,
+      113,
+      226,
+      452
+    ],
+    "nonzero_minor_columns": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "quotient_pair_integer_combinations": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "quotient_pair_coefficients_modp": [
+      [
+        572,
+        236
+      ],
+      [
+        823,
+        906
+      ]
+    ],
+    "quotient_degree_universal_bound": 2,
+    "sylvester_determinant": 894,
+    "infinity_rank": 6,
+    "rational_exception_roots": [
+      941,
+      166,
+      333
+    ],
+    "exception_records": [
+      {
+        "root": 941,
+        "pencil_rank": 5,
+        "kernel_rank": 3,
+        "used_primitive_Q_indices": [
+          0,
+          1,
+          10,
+          11
+        ],
+        "all_used_normalization_contents_nonzero": true,
+        "weight_denominators_nonzero": 14
+      },
+      {
+        "root": 166,
+        "pencil_rank": 5,
+        "kernel_rank": 3,
+        "used_primitive_Q_indices": [
+          1,
+          2,
+          3,
+          10
+        ],
+        "all_used_normalization_contents_nonzero": true,
+        "weight_denominators_nonzero": 14
+      },
+      {
+        "root": 333,
+        "pencil_rank": 3,
+        "kernel_rank": 5,
+        "new_positive_P_times_m1_certificate": "certificates/first_I_H4_F15_kernel_membership.json.gz",
+        "certificate_sha256": "6de464cd6f0285967cadeccc33ae23e190855252a375299fa2520782a348e76c",
+        "all_used_normalization_contents_nonzero": true
+      }
+    ],
+    "homogeneous_exception_roots": [
+      [
+        1,
+        549
+      ],
+      [
+        602,
+        964
+      ],
+      [
+        663,
+        911
+      ]
+    ],
+    "separately_certified_ratio_factor": {
+      "root": 333,
+      "factor_modp": [
+        676,
+        1
+      ],
+      "quotient_degree_after_deflation": 1
+    }
+  },
+  "fresh_old_all65_char0": {
+    "status": "EXACT_FRESH_SINGLE_FLAG_THREE_EXCEPTION_IDENTITIES_ALL65_ROWS",
+    "records": [
+      {
+        "root_factor": "k*u + u - 1",
+        "kernel_dimension": 3,
+        "char0_kernel_components": 18,
+        "sources": 14,
+        "all_rows": 15,
+        "used_quadric_contents": [
+          {
+            "Q_index": 0,
+            "parameter_content": "k^2 - 2*k + 1",
+            "constant_clear": 121,
+            "integer_content": 4
+          },
+          {
+            "Q_index": 1,
+            "parameter_content": "k^2*tau - 2*k*tau + tau",
+            "constant_clear": 121,
+            "integer_content": 4
+          },
+          {
+            "Q_index": 10,
+            "parameter_content": "k^7*tau^3 + k^7*tau^2 - k^6*tau^3 + 2*k^6*tau - k^5*tau^3 - 6*k^5*tau^2 - 8*k^5*tau + k^4*tau^3 + 8*k^4*tau^2 + 12*k^4*tau - 3*k^3*tau^2 - 8*k^3*tau + 2*k^2*tau",
+            "constant_clear": 121,
+            "integer_content": 4
+          },
+          {
+            "Q_index": 11,
+            "parameter_content": "k^4*tau^2 - k^3*tau^2 + 2*k^3*tau - k^2*tau^2 - 6*k^2*tau + k*tau^2 + 6*k*tau - 2*tau",
+            "constant_clear": 121,
+            "integer_content": 8
+          }
+        ],
+        "raw_P_normalizer": "16/1331*k^4*tau - 48/1331*k^3*tau + 48/1331*k^2*tau - 16/1331*k*tau",
+        "raw_m1_normalizer": "4/11*k^4 - 8/11*k^3 + 8/11*k - 4/11",
+        "positive_identity_all_rows": "EXACT_CHAR0",
+        "target_plus_one_negative": "REJECTED",
+        "kernel_plus_one_negative": "REJECTED_BY_NONZERO_LAST_ROW"
+      },
+      {
+        "root_factor": "k^3*u - k^2*tau*u + 3*k^2*u - k^2 - k*tau*u + 3*k*tau - k*u - 3*u + 1",
+        "kernel_dimension": 3,
+        "char0_kernel_components": 18,
+        "sources": 14,
+        "all_rows": 15,
+        "used_quadric_contents": [
+          {
+            "Q_index": 1,
+            "parameter_content": "k^2*tau - 2*k*tau + tau",
+            "constant_clear": 1,
+            "integer_content": 72
+          },
+          {
+            "Q_index": 2,
+            "parameter_content": "k^3 - 2*k^2 + k",
+            "constant_clear": 1,
+            "integer_content": 36
+          },
+          {
+            "Q_index": 3,
+            "parameter_content": "k^2*tau - 2*k*tau + tau",
+            "constant_clear": 1,
+            "integer_content": 144
+          },
+          {
+            "Q_index": 10,
+            "parameter_content": "k^12*tau^3 + k^12*tau^2 - 5/2*k^11*tau^4 + 15/2*k^11*tau^3 + 27*k^11*tau^2 + 18*k^11*tau - 2*k^10*tau^5 + 55/2*k^10*tau^4 - 67*k^10*tau^3 - 241*k^10*tau^2 - 150*k^10*tau + 3/2*k^9*tau^6 - 33/2*k^9*tau^5 + 47/2*k^9*tau^4 + 135*k^9*tau^3 + 356*k^9*tau^2 + 264*k^9*tau - 3/2*k^8*tau^6 + 26*k^8*tau^5 - 167/2*k^8*tau^4 - 223*k^8*tau^3 + 26*k^8*tau^2 + 72*k^8*tau - 3/2*k^7*tau^6 + 5*k^7*tau^5 + 41/2*k^7*tau^4 + 180*k^7*tau^3 - 254*k^7*tau^2 - 516*k^7*tau + 3/2*k^6*tau^6 - 12*k^6*tau^5 - 23/2*k^6*tau^4 + 75*k^6*tau^3 + 94*k^6*tau^2 + 300*k^6*tau - 1/2*k^5*tau^5 + 61/2*k^5*tau^4 - 131*k^5*tau^3 - 92*k^5*tau^2 + 168*k^5*tau - 9/2*k^4*tau^4 + 22*k^4*tau^3 + 117*k^4*tau^2 - 216*k^4*tau + 1/2*k^3*tau^3 - 37*k^3*tau^2 + 66*k^3*tau + 3*k^2*tau^2 - 6*k^2*tau",
+            "constant_clear": 1,
+            "integer_content": 432
+          }
+        ],
+        "raw_P_normalizer": "3456*k^8*tau^2 - 10368*k^7*tau^3 + 48384*k^7*tau^2 + 62208*k^7*tau + 20736*k^6*tau^3 - 148608*k^6*tau^2 - 207360*k^6*tau + 124416*k^5*tau^2 + 186624*k^5*tau - 20736*k^4*tau^3 - 17280*k^4*tau^2 + 82944*k^4*tau + 10368*k^3*tau^3 - 6912*k^3*tau^2 - 228096*k^3*tau - 3456*k^2*tau^2 + 124416*k^2*tau - 20736*k*tau",
+        "raw_m1_normalizer": "24*k^6 - 48*k^5*tau + 96*k^5 + 24*k^4*tau^2 - 96*k^4*tau + 24*k^4 + 96*k^3*tau - 192*k^3 - 24*k^2*tau^2 + 96*k^2*tau - 120*k^2 - 48*k*tau + 96*k + 72",
+        "positive_identity_all_rows": "EXACT_CHAR0",
+        "target_plus_one_negative": "REJECTED",
+        "kernel_plus_one_negative": "REJECTED_BY_NONZERO_LAST_ROW"
+      },
+      {
+        "root_factor": "k^2*tau*u - 8*k^2*u + k*tau*u - 4*k*u + 8*k - 2",
+        "kernel_dimension": 4,
+        "char0_kernel_components": 24,
+        "sources": 30,
+        "all_rows": 35,
+        "used_quadric_contents": [
+          {
+            "Q_index": 1,
+            "parameter_content": "k^4 - k^3 - k^2 + k",
+            "constant_clear": 1,
+            "integer_content": 8
+          },
+          {
+            "Q_index": 3,
+            "parameter_content": "k^5 - k^4 - k^3 + k^2",
+            "constant_clear": 1,
+            "integer_content": 16
+          },
+          {
+            "Q_index": 5,
+            "parameter_content": "k^5 - k^4 - k^3 + k^2",
+            "constant_clear": 1,
+            "integer_content": 16
+          },
+          {
+            "Q_index": 11,
+            "parameter_content": "k^7*tau - 4*k^7 - k^6*tau + 4*k^6 - 2*k^5*tau + 8*k^5 + 2*k^4*tau - 8*k^4 + k^3*tau - 4*k^3 - k^2*tau + 4*k^2",
+            "constant_clear": 1,
+            "integer_content": 16
+          },
+          {
+            "Q_index": 13,
+            "parameter_content": "k^6 - 2*k^5 + 2*k^3 - k^2",
+            "constant_clear": 1,
+            "integer_content": 8
+          }
+        ],
+        "raw_P_normalizer": "128*k^9*tau - 512*k^9 - 384*k^7*tau + 1536*k^7 + 384*k^5*tau - 1536*k^5 - 128*k^3*tau + 512*k^3",
+        "raw_m1_normalizer": "4*k^6*tau - 32*k^6 + 4*k^5*tau - 16*k^5 - 8*k^4*tau + 64*k^4 - 8*k^3*tau + 32*k^3 + 4*k^2*tau - 32*k^2 + 4*k*tau - 16*k",
+        "positive_identity_all_rows": "EXACT_CHAR0",
+        "target_plus_one_negative": "REJECTED",
+        "kernel_plus_one_negative": "REJECTED_BY_NONZERO_LAST_ROW"
+      }
+    ],
+    "generic_structure": {
+      "five_positive_quadric_identities_char0": 5,
+      "cleared_relation_normalizers": [
+        "1/8",
+        "1",
+        "1/8",
+        "1/4",
+        "1/2"
+      ],
+      "all40_ratio_pencil_entries_from_quadrics": "EXACT_CHAR0",
+      "generic_kernel_components_char0": 12,
+      "generic_kernel_m0_m1_components_zero": true,
+      "generic_E_rank_at_8_9_2_mod1009": 6,
+      "generic_kernel_rank_at_same_point": 2,
+      "consequence": "All7x7 minors of E augmented by either marker row vanish as polynomial identities."
+    },
+    "scope": "Exact source/kernel/positive identities and normalization regularity; combine with the reflected-curve proof for AS exclusion."
+  },
+  "fresh_original_coordinates_and_G6": {
+    "fresh_raw_normalizers": [
+      {
+        "source": "Q0",
+        "normalizer": "81*k^4 - 162*k^3 + 81*k^2"
+      },
+      {
+        "source": "Q1",
+        "normalizer": "324*k^4 - 648*k^3 + 324*k^2"
+      },
+      {
+        "source": "Q2",
+        "normalizer": "324*k^3 - 648*k^2 + 324*k"
+      },
+      {
+        "source": "Q3",
+        "normalizer": "162*k^4 - 324*k^3 + 162*k^2"
+      },
+      {
+        "source": "Q4",
+        "normalizer": "81/2*k^4 - 81*k^3 + 81/2*k^2"
+      },
+      {
+        "source": "Q5",
+        "normalizer": "81*k^4 - 162*k^3 + 81*k^2"
+      },
+      {
+        "source": "Q6",
+        "normalizer": "162/5*k^3 - 324/5*k^2 + 162/5*k"
+      },
+      {
+        "source": "Q7",
+        "normalizer": "54*k^4 - 108*k^3 + 54*k^2"
+      },
+      {
+        "source": "Q8",
+        "normalizer": "81*k^4 - 162*k^3 + 81*k^2"
+      },
+      {
+        "source": "Q9",
+        "normalizer": "81*k^4 - 162*k^3 + 81*k^2"
+      },
+      {
+        "source": "Q10",
+        "normalizer": "1296*k^3 - 2592*k^2 + 1296*k"
+      },
+      {
+        "source": "Q11",
+        "normalizer": "162*k^4 - 324*k^3 + 162*k^2"
+      },
+      {
+        "source": "Q12",
+        "normalizer": "162*k^3 - 324*k^2 + 162*k"
+      },
+      {
+        "source": "Q13",
+        "normalizer": "216*k^3 - 432*k^2 + 216*k"
+      },
+      {
+        "source": "Q14",
+        "normalizer": "162/5*k^3 - 324/5*k^2 + 162/5*k"
+      },
+      {
+        "source": "P",
+        "normalizer": "729*k^5 - 2187*k^4 + 2187*k^3 - 729*k^2"
+      }
+    ],
+    "A0_image_zero": true,
+    "A1_A2_images_only_m0_m1_coefficients": [
+      "36*k^4*tau - 216*k^4 + 144*k^3*tau + 432*k^3 - 180*k^2*tau - 216*k^2",
+      "36*k^4*tau - 216*k^4 + 144*k^3*tau + 432*k^3 - 180*k^2*tau - 216*k^2"
+    ],
+    "adapted_coordinate_determinants_modp": [
+      191
+    ],
+    "fixed_G6_all18_annihilations_char0": true,
+    "fixed_G6_free_rows_k_identity": true,
+    "three_row_minor": "k^4*((k+5)*tau-6*k+6)^3"
+  },
+  "actual_changed_ratio_root_rejected": true,
+  "pinned_inputs": {
+    "certificates/first_I_H4_F15_kernel_membership.json.gz": "6de464cd6f0285967cadeccc33ae23e190855252a375299fa2520782a348e76c",
+    "research_inputs/first_I_pencil_gate_intersections.json": "c16c3d6835afc3c9b7b2fae2c714c3e87ca0f1fbf7fe38584dc21d53953b7f74",
+    "research_inputs/first_I_H4_kernel_preconditioning_discovery.json.gz": "0452c5b4a05b29b40ac4537e2ddf08c2926beef7012013829e78eaffef7a4b30",
+    "research/experiments/checkpoint_5972/5966_eight_one_flag_pencil.json.gz": "1c8724d3e24f5a35d8e08675868f200400ee82aaa7f03b28ec1b9fb685a68d39"
+  },
+  "proof_logic": [
+    "All15 original primitive quotient evaluations vanish at the third old ratio modulo H4. A nonzero linear eliminant and quadratic leading coefficient give exactly that common root and no additional infinity root.",
+    "All30 exact kernel components and a nonzero five-column minor identify the entire rank3 pencil kernel. The independently replayed all70-row positive identity puts P*m1 in the restricted original Q ideal.",
+    "Original A0 regularity and the first two old positive kernel identities hold in the number field. After the separately certified third-root factor is removed,the remaining quotients are coprime.",
+    "Rank6 kernels have both markers zero by the inherited characteristic-zero augmented-minor identities. Infinity has rank6. The original coordinate identities and fixed-G6 theorem complete AS exclusion in all embeddings and both signs."
+  ],
+  "limits": [
+    "The H4/F38 degree154 field and D4 coordinate degeneration remain open.",
+    "The generic-source and fixed-G6 written dependencies retain their previous audit status. Full AS4 classification is incomplete."
+  ]
+}

@@ -1,0 +1,150 @@
+\clearpage
+\section{二点支持の第二平面型における全平方包含旗の排除}
+\label{sec:scalar-quarter-two-point-second-net-square-flags-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-second-net-square-flags-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が二点であるとする。
+平面 $a=0$ への制限が $N_2=\langle bc,d(b-c),d^2\rangle$ なら、$a^2\notin U$ である。
+すなわち第二平面型の平方包含旗は全て存在しない。
+\end{theorem}
+\begin{proof}[安定化群と全グラフ]
+$a^2\in U$ として $U\cap aV=\langle a^2,a\ell\rangle$ と書く。
+$N_2$ の平面安定化群は、$b,c$ の交換と
+\[
+ b\mapsto Bb+Xd,\qquad c\mapsto Bc-Xd,\qquad d\mapsto Dd,
+ \qquad BD\ne0
+ \tag{Q2H1}
+\]
+である。実際、被約二点を個別に固定する変換の一般形を代入すると、
+$d(b-c)$ の保存が二つの対角係数の一致を強制し、$bc$ の保存が二つの加算係数の和を零にする。
+従って $\ell$ は
+\[
+ b+qc\ (q\ne1),\qquad b+c,\qquad b+c+d,\qquad d
+ \tag{Q2H2}
+\]
+のいずれかに帰着する。最初の型で $b$ の係数が零の場合は交換を用いる。
+
+$\ell=b+qc$ の全六グラフを
+\[
+ bc+Pac+Vad,\quad d(b-c)+Sac+Tad,\quad d^2+U_0ac+Zad
+ \tag{Q2H3}
+\]
+とする。$(b,c,d)$ への $(\beta,\gamma,\delta)a$ 加算により、係数は
+\[
+ (P+\beta-q\gamma,V),\quad(S-(q+1)\delta,T+\beta-\gamma),\quad(U_0,Z+2\delta)
+ \tag{Q2H4}
+\]
+となる。$q\ne1$ なら
+$\gamma=(T-P)/(1-q),\beta=\gamma-T,\delta=-Z/2$ として
+\[
+ G_q(p,s,u)=\langle a^2,a(b+qc),bc+pad,d(b-c)+sac,d^2+uac\rangle
+ \tag{Q2H5}
+\]
+を得る。新係数は $(p,s,u)=(V,S+(q+1)Z/2,U_0)$ である。
+残る三旗も同じ加算によって、全係数を保ったまま
+\begin{align*}
+ J(p,s,t,u)&=\langle a^2,a(b+c),bc+pad,d(b-c)+sac+tad,d^2+uac\rangle,\\
+ L(s,t,u)&=\langle a^2,a(b+c+d),bc,d(b-c)+sac+tad,d^2+uac\rangle,\\
+ E(p,q,s)&=\langle a^2,ad,bc,d(b-c)+pac,d^2+qab+sac\rangle
+ \tag{Q2H6}
+\end{align*}
+に帰着する。
+$J$ の係数は $(V,S+Z,T-P,U_0)$、$L$ の係数は $(S+Z,T-P+Z/2,U_0)$ である。
+$E$ では、元のグラフを $(Pab+Vac,Sab+Tac,U_0ab+Zac)$ と書けば新係数は $(S+T,U_0,Z)$ となる。
+全変換の関係基底行列式は一であり、生成元加算も可逆である。
+$a^2\in U$ により全基点は $a=0$ にあるため、これらには追加の有限支持条件はない。
+\end{proof}
+
+\begin{proof}[第一の旗族の全特殊値]
+全十一方向から作る巡回制約行列を $M$ とする。
+$G_q$ の次の十一範囲について、完全な多項式核 $N$ を計算する。
+表の $p$ は常に任意である。
+\[
+\begin{array}{c|l|r|l|l}
+ &\text{条件}&\dim\ker M&\det N_*&\det M_*\\\hline
+ 1&q(q+1)u\ne0&1&q&-512iq^3u(q+1)^4\\
+ 2&u=0,\ q(q+1)s\ne0&2&q^2s^2(q+1)^2&-256q^3s^2(q+1)^2\\
+ 3&s=u=0,\ q(q+1)\ne0&2&q^2&-256iq^4(q+1)^3\\
+ 4&q=0,\ su\ne0&3&1&32su^3\\
+ 5&q=s=0,\ u\ne0&3&1&32iu^3\\
+ 6&q=u=0,\ s=1&4&1&-16i\\
+ 7&q=s=u=0&4&1&16\\
+ 8&q=-1,\ su\ne0&3&1&-32s^2u^2\\
+ 9&q=-1,\ s=0,\ u\ne0&5&32u^5&(4-4i)u^4\\
+ 10&q=-1,\ u=0,\ s\ne0&3&1&64is^4\\
+ 11&q=-1,\ s=u=0&5&1&8+8i
+\end{array}\tag{Q2H7}
+\]
+第六行では $s\ne0$ を $s=1$ に正規化した。
+実際、$a\mapsto\alpha a,d\mapsto\delta d$ は
+$(p,s,u)\mapsto(\alpha\delta p,\alpha s/\delta,\alpha u/\delta^2)$ と作用する。
+最初の三行の計算自体は $q=1$ にも有効であり、後でその特殊化を使う。
+全ての指定核小行列式と制約小行列式が非零なので、表は各範囲での核の完全性を保証する。
+第六・第七行以外では、必要な六三次式 $H_j$ は全核上で恒等的に零となる。
+\end{proof}
+
+\begin{proof}[二つの四次元核の異なる障害]
+第六行 $G_0(p,1,0)$ では、定数可逆変換で核係数を $u_0,u_1,u_2,u_3$ に取る。
+位相補正済み行列の非零八次 Pfaffian は五十六本で、その生成イデアルを $I$ とする。
+非零定数倍を除いた六三次式は
+\[
+ \bigl(-u_2u_3(u_0+u_3),-u_1^2u_3,-pu_1u_2u_3,
+ u_1u_2u_3,pu_2^2u_3,0\bigr).
+ \tag{Q2H8}
+\]
+保存した明示的な多項式係数により、全 $p$ 上で
+\[
+ H_j^2\in I\qquad(0\le j<5)
+ \tag{Q2H9}
+\]
+を検証する。従って必要な対称射影次元を実現できない。
+
+第七行 $G_0(p,0,0)$ は別の理由で排除される。
+核の元の係数を $z_0,z_1,z_2,z_3$ とすると、全 $H_j$ は $z_1$ で割り切れる。
+従って対称射影次元五には $z_1\ne0$ が必要である。
+ところが全十一列の関係行列
+\[
+ F=Z\operatorname{diag}(1,1,1,1,1,i,i,i,i,i,i)C
+ \tag{Q2H10}
+\]
+の列番号三（零始まり）は、全 $p,z$ で正確に $2iz_1d^2$ である。
+従って実際の関係空間に非零平方 $d^2$ が入り、既出の関係経路障害に反する。
+ここで対称射影内の平方を実際の関係と混同せず、全関係行列の列を直接確認している。
+\end{proof}
+
+\begin{proof}[残る三旗とその全境界]
+$J,L$ に対する核データは以下の通りである。
+\[
+\begin{array}{c|l|r|l|l}
+ &\text{条件}&\dim\ker M&\det N_*&\det M_*\\\hline
+ J&u\ne0&1&1&-8192iu\\
+ J&u=0,\ s\ne0&2&4s^2&-1024s^2\\
+ J&s=u=0,\ t\ne0&2&1&(-1024+1024i)t\\
+ L&u\ne0&1&1&8192iu\\
+ L&u=0,\ s\ne0&2&4s^2&1024s^2\\
+ L&s=u=0,\ t\ne0&2&1&(1024-1024i)t\\
+ L&s=t=u=0&2&1&2048
+\end{array}\tag{Q2H11}
+\]
+$J(p,0,0,0)=G_1(p,0,0)$ は(Q2H7)第三行の $q=1$ で既に覆われる。
+以上の全核で $H_j=0$ である。
+
+$E(p,q,s)$ では次の四範囲が全係数を覆う。
+\[
+\begin{array}{l|r|l|l}
+ \text{条件}&\dim\ker M&\det N_*&\det M_*\\\hline
+ q(q+s)\ne0&5&(6(q+s))^5&24iq^3(q+s)\\
+ q=0,\ s\ne0&5&(6s)^5&(12-12i)s^4\\
+ q+s=0,\ q\ne0&5&32&(8+8i)q^6\\
+ q=s=0&7&1&-4i
+\end{array}\tag{Q2H12}
+\]
+最後の七次元核も全 $p$ に有効であり、$p=0$ を未処理の例外としない。
+全四核で $H_j=0$ である。
+合計二十二個の完全核のうち二十個は恒等消滅、
+残り二個は(Q2H9)と(Q2H10)により排除された。
+全旗と全グラフの被覆から結論を得る。中山 $-iI$ は係数共役による。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_second\_net\_square\_flags\_excluded.py}である。
+独立監査と新規性調査は未了である。
+第二平面型の平方非包含旗、第三平面型、平面交差次元一、一点支持および他の大域層は未完了である。

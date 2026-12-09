@@ -1,0 +1,129 @@
+\clearpage
+\section{平方・分裂追加型の上行交差零外側枝の排除}
+\label{sec:cy-one-commutator-square-split-cross-zero}
+前節で残した$s=0$、すなわち
+\[
+ b=u[a,c]+v[a,d]+t[c,d],\qquad (u,v)\ne(0,0)
+\]
+を扱う。
+\begin{theorem}\label{thm:cy-square-split-cross-zero-excluded}
+この範囲では、どの階数六候補も$\dim A_3\ge21$となる。
+従って所要のHilbert級数を持つAS正則代数は存在しない。
+\end{theorem}
+
+\paragraph{三位置と全消去}
+全$U_0,U$安定化群の対角成分は
+\[
+ u'=\frac qb u,\qquad v'=\frac{r^2}{bq}v,\qquad t'=\frac rb t
+\]
+と作用し、反対角成分で二つの交差軸を交換できる。
+よって交差の両成分が非零なら$(u,v)=(1,1)$、$t$は任意となる。
+一方だけ非零なら$(u,v)=(1,0)$、$t=0$または1となる。
+前者の$t$と$-t$は$\operatorname{diag}(1,-1,-1,-1)$で同型となる。
+
+$ab$行は$D_{ab,*}=\gamma e_{cd}^{\mathsf T}$である。
+$ab$成分が零で、交差成分が非零なので、Schur条件は$\ell_{ab}=0$、続いて$\gamma=0$を強制する。
+$u=1$に規格化した後のSchur残余は
+\[
+ D-b^{\mathsf T}D_{ac,*}-D_{*,ac}b+D_{ac,ac}b^{\mathsf T}b=0.
+\tag{CZ1}
+\]
+全式を有理数上の次数逆辞書式順序で計算すると、次の三場合を得る。
+\begin{enumerate}
+ \item $(u,v,t)=(1,0,1)$ではGr\"obner基底が$\{1\}$となり、候補がない。
+ \item $(u,v,t)=(1,0,0)$では
+ \[
+ x_6=x_7=x_8=0,\quad x_5(16x_5^2-1)=0,\quad
+ x_2x_5=x_4x_5=0,\quad x_2x_4+x_5^2=1/16.
+ \]
+ \item $(u,v)=(1,1)$では$t(t^2+1)=0$となる。
+ $t=0$では(CZ1)は正確に
+ \[
+ x_0=x_2,\quad x_3=x_6,\quad x_4=x_7=x_8=0,\quad
+ x_5^2-x_3^2=1/16
+ \]
+ と同値である。
+\end{enumerate}
+従って最後に$t=\pm i$だけを別に処理すればよい。
+
+\paragraph{有理チャートで尽くされる四枝}
+全六関係の基底として
+\[
+ R=\bigl[\,U_0+KB_0^{\mathsf T}A_0^{-1},\ Kb^{\mathsf T},\
+                 a^2+cd+KD_{*,ac}\,\bigr]
+\tag{CZ2}
+\]
+を取る。この基底は$u=1$の全域で独立で、係数基底中の固定小行列式は$-1$である。
+四つの有理チャートと三次全関係行列の一般階数は次の通りである。
+表に記さない$x_0,\ldots,x_8$は零とし、$A,B,C$は任意、$m\ne0$とする。
+\[
+\begin{array}{c|l|c}
+ \text{位置}&\text{係数}&\text{三次階数}\\\hline
+ (1,1,0)&\begin{gathered}x_0=x_2=A,\ x_1=B,\\
+ x_3=x_6=(m-m^{-1})/8,\quad x_5=(m+m^{-1})/8\end{gathered}&43\\
+ (1,0,0)&x_0=A,\ x_1=B,\ x_3=C,\ x_5=1/4&41\\
+ (1,0,0)&x_0=A,\ x_1=B,\ x_3=C,\ x_5=-1/4&41\\
+ (1,0,0)&x_0=A,\ x_1=B,\ x_3=C,\ x_2=m,\ x_4=(16m)^{-1}&42
+\end{array}
+\]
+第一行は双曲線$x_5^2-x_3^2=1/16$の全点を覆う。
+残る三行は前段の$x_5=1/4,-1/4,0$を全て覆う。
+行列の分母は非零条件で単元となる$m$の冪だけである。
+従って一般階数による上界は全特殊値で保たれ、それぞれ
+$\dim A_3\ge21,23,23,22$となる。
+
+\paragraph{二つの虚数位置の既約性と一様排除}
+$t=i$とし、
+\[
+ M=\begin{pmatrix}
+ x_0-i&x_1+i&x_2+i\\x_3&x_5&x_6\\x_4&x_7&x_8
+ \end{pmatrix}
+\]
+と置く。この場合の(CZ1)は、$M$の全二次小行列式と
+\[
+ x_0x_8-x_1x_7-x_3x_6+x_5^2-i(x_7+x_8)=1/16
+\tag{CZ3}
+\]
+の生成するイデアルに等しい。両方向のGr\"obner剰余を$\mathbb Q(i)$上で検証する。
+$M=L R^{\mathsf T}$と因数分解すると、(CZ3)は
+\[
+ (L_0L_2-L_1^2)(R_0R_2-R_1^2)=1/16
+\tag{CZ4}
+\]
+となる。
+この因子多様体は既約である。
+実際、$\Delta=R_0R_2-R_1^2$とすると、定義多項式を$L_0$の一次式として見た係数と定数項は
+$L_2\Delta$と$-L_1^2\Delta-1/16$であり、互いに素である。
+Gaussの補題によりこの原始一次多項式は既約となる。
+全ての非零階数1行列は因数分解できるので、(CZ3)を満たす行列多様体も既約である。
+
+稠密なチャートを、$\Delta=hk-j^2\ne0$、$f=p^2+1/(16\Delta)$として
+\[
+ L=(-if,p,i)^{\mathsf T},\qquad R=(h,j,k)^{\mathsf T}
+\]
+で与える。このとき
+\[
+\begin{gathered}
+ x_0=i(1-fh),\quad x_1=i(-fj-1),\quad x_2=i(-fk-1),\\
+ x_3=ph,\quad x_4=ih,\quad x_5=pj,\quad x_6=pk,\quad x_7=ij,\quad x_8=ik.
+\end{gathered}
+\]
+(CZ2)へ代入した関係行列に、生成元変換$\operatorname{diag}(i,1,1,1)$と
+可逆な列拡大$\operatorname{diag}(-i,-i,1,1,-i,1)$を施すと、係数は全て
+$\mathbb Q(p,h,j,k)$に属する。
+この体上で$48\times64$三次全関係行列の階数は42となる。
+従って全43次小行列式は稠密チャートで零である。
+元の関係行列は$x_i$の多項式であり、行列多様体が既約なので、その消滅は全点へ延びる。
+よってチャート外も含めて$\dim A_3\ge22$となる。
+$t=-i$は上記の符号変換で同型であり、同じ排除が適用される。
+これで全位置を排除した。
+
+\begin{corollary}\label{cor:cy-square-split-cross-top-full-complete}
+$S4_{12}$において交差下行が零、交差上行が非零である全範囲の正則代数は、
+定理\ref{thm:cy-square-split-cross-top-complete}の$C_\theta$, $\theta\ne0$, $\theta\sim-\theta$だけである。
+全自己同型群はスカラー群である。
+\end{corollary}
+
+\texttt{verify\_cy\_one\_commutator\_square\_split\_cross\_zero.py}は、
+三位置の全消去、階数1行列とのイデアル同値、五つの一様三次階数、固定関係基底を検証する。
+下行を含む射影全体の分類は系\ref{cor:cy-square-split-full-projection-complete}に従う。

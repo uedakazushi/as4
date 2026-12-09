@@ -1,0 +1,40 @@
+#include <algorithm>
+#include <chrono>
+#include <cstdint>
+#include <fstream>
+#include <iostream>
+#include <memory>
+#include <queue>
+#include <stdexcept>
+#include <string>
+#include <tuple>
+#include <unordered_map>
+#include <unordered_set>
+#include <vector>
+using Col=std::unordered_map<uint32_t,uint32_t>;
+uint32_t r32(std::istream&f){uint32_t v;f.read((char*)&v,4);if(!f)throw std::runtime_error("short input");return v;}
+uint64_t r64(std::istream&f){uint64_t v;f.read((char*)&v,8);if(!f)throw std::runtime_error("short input");return v;}
+uint64_t power(uint64_t a,uint64_t b,uint64_t p){uint64_t c=1;for(;b;b>>=1,a=a*a%p)if(b&1)c=c*a%p;return c;}
+int main(int argc,char**argv){try{if(argc<4)return 2;auto begin=std::chrono::steady_clock::now();auto seconds=[&](){return std::chrono::duration<double>(std::chrono::steady_clock::now()-begin).count();};std::ifstream f(argv[1],std::ios::binary);if(r32(f)!=0x4153344D)throw std::runtime_error("bad magic");uint32_t p=r32(f),ns0=r32(f),nt=r32(f);int degree=argc>4?std::stoi(argv[4]):0;if(degree<0||degree>1)throw std::runtime_error("degree must be0or1");std::vector<uint32_t> shifts=degree?std::vector<uint32_t>{0,1,256,65536}:std::vector<uint32_t>{0};uint32_t ns=ns0*shifts.size();double budget=std::stod(argv[3]);
+ std::unordered_map<uint64_t,uint32_t> vids,rids;std::vector<uint64_t> vkeys,rowkeys;std::vector<std::unique_ptr<Col>>cols;std::vector<std::unordered_set<uint32_t>>rows;std::vector<uint32_t> sourcekeys;uint64_t entries=0;
+ for(uint32_t j=0;j<ns0+nt;j++){uint32_t source=r32(f),n=r32(f);std::vector<std::tuple<uint32_t,uint32_t,uint32_t>>terms;for(uint32_t k=0;k<n;k++){uint64_t vk=r64(f);auto vi=vids.find(vk);uint32_t vid;if(vi==vids.end()){vid=vkeys.size();vids[vk]=vid;vkeys.push_back(vk);}else vid=vi->second;uint32_t count=r32(f);for(uint32_t t=0;t<count;t++){auto pk=r32(f),co=r32(f);terms.emplace_back(vid,pk,co);}}
+  size_t reps=j<ns0?shifts.size():1;
+  for(size_t si=0;si<reps;si++){auto col=std::make_unique<Col>();col->reserve(terms.size()*2);uint32_t cidx=cols.size();sourcekeys.push_back(j<ns0?source*shifts.size()+si:1000000+j-ns0);for(auto[vid,pk,co]:terms){uint64_t rk=(uint64_t(vid)<<24)|(pk+shifts[si]);auto ri=rids.find(rk);uint32_t r;if(ri==rids.end()){r=rowkeys.size();rowkeys.push_back(rk);rids[rk]=r;rows.emplace_back();}else r=ri->second;(*col)[r]=co;rows[r].insert(cidx);entries++;}cols.push_back(std::move(col));}
+ }
+ std::cout<<"SCALAR_ANSATZ_LOADED degree "<<degree<<" sources "<<ns<<" rows "<<rows.size()<<" entries "<<entries<<" seconds "<<seconds()<<std::endl;
+ std::vector<uint64_t>versions(cols.size(),0);using Item=std::tuple<uint64_t,uint64_t,uint32_t,uint64_t,uint32_t>;std::priority_queue<Item,std::vector<Item>,std::greater<Item>>heap;
+ auto best=[&](uint32_t j){uint64_t score=UINT64_MAX,key=UINT64_MAX;uint32_t rbest=UINT32_MAX;for(auto[r,a]:*cols[j]){uint64_t cost=(cols[j]->size()-1)*(rows[r].size()-1);if(std::tie(cost,rowkeys[r])<std::tie(score,key)){score=cost;key=rowkeys[r];rbest=r;}}return Item(score,versions[j],j,key,rbest);};auto enqueue=[&](uint32_t j){if(j<ns&&cols[j]&&!cols[j]->empty())heap.push(best(j));};for(uint32_t j=0;j<ns;j++)enqueue(j);
+ std::vector<std::tuple<uint32_t,uint64_t,uint32_t>>pivots;uint64_t updates=0,products=0;std::string reason="NO_SOURCE_PIVOTS";double start=seconds();
+ while(!heap.empty()){
+  if(seconds()-start>budget){reason="TIME_BUDGET";break;}
+  auto item=heap.top();heap.pop();auto[cost,ver,j,key,r]=item;if(!cols[j]||versions[j]!=ver)continue;auto fresh=best(j);if(fresh!=item){if(std::get<0>(fresh)!=UINT64_MAX)heap.push(fresh);continue;}
+  auto pivot=std::move(cols[j]);uint32_t co=pivot->at(r);uint64_t iv=power(co,p-2,p);if(co!=1)for(auto&[rr,a]:*pivot)a=uint64_t(a)*iv%p;
+  std::vector<uint32_t>other;for(auto k:rows[r])if(k!=j)other.push_back(k);for(auto[rr,a]:*pivot)rows[rr].erase(j);versions[j]++;
+  for(auto k:other){if(!cols[k])continue;auto&col=*cols[k];uint64_t factor=col.at(r);for(auto[rr,a]:*pivot){uint32_t product=factor*a%p;products++;auto it=col.find(rr);if(it==col.end()){if(product){col[rr]=p-product;rows[rr].insert(k);}}else{uint32_t value=it->second>=product?it->second-product:it->second+p-product;if(value)it->second=value;else{col.erase(it);rows[rr].erase(k);}}}versions[k]++;updates++;enqueue(k);}
+  pivots.emplace_back(sourcekeys[j],rowkeys[r],co);bool zero=true;for(uint32_t k=ns;k<ns+nt;k++)if(!cols[k]->empty())zero=false;if(zero){reason="ALL_TARGETS_ZERO";break;}
+  if(pivots.size()%100==0){std::cout<<"SCALAR_PIVOTS "<<pivots.size()<<" targets";for(uint32_t k=ns;k<ns+nt;k++)std::cout<<" "<<cols[k]->size();std::cout<<" products "<<products<<" seconds "<<seconds()<<std::endl;}
+ }
+ std::ofstream seq(std::string(argv[2])+"_pivots.txt");seq<<p<<" "<<pivots.size()<<"\n";for(auto[c,r,a]:pivots)seq<<c<<" "<<r<<" "<<a<<"\n";std::ofstream vm(std::string(argv[2])+"_vrows.txt");for(size_t i=0;i<vkeys.size();i++)vm<<i<<" "<<vkeys[i]<<"\n";
+ std::ofstream report(std::string(argv[2])+"_report.json");report<<"{\"status\":\"GF_POLYNOMIAL_COEFFICIENT_ANSATZ_DISCOVERY_NOT_QQ_PROOF\",\"degree\":"<<degree<<",\"reason\":\""<<reason<<"\",\"pivots\":"<<pivots.size()<<",\"target_rows\":[";for(uint32_t k=ns;k<ns+nt;k++){if(k>ns)report<<",";report<<cols[k]->size();}report<<"],\"seconds\":"<<seconds()<<"}\n";
+ std::cout<<"SCALAR_ANSATZ_FINAL "<<reason<<" pivots "<<pivots.size()<<" targets";for(uint32_t k=ns;k<ns+nt;k++)std::cout<<" "<<cols[k]->size();std::cout<<" seconds "<<seconds()<<std::endl;
+ return 0;}catch(std::exception&e){std::cerr<<"ERROR "<<e.what()<<std::endl;return 1;}}

@@ -1,0 +1,32 @@
+\clearpage
+\section{二活性混合係数の境界曲線の全排除}
+\label{sec:scalar-quarter-onepoint-fermat-two-mixed-boundary-excluded}
+\begin{theorem}\label{thm:scalar-quarter-onepoint-fermat-two-mixed-boundary-excluded}
+前命題の境界射影
+\[
+ U^{2b}_x=\langle ab+cd,ac+bd+xcd,ad,b^2,c^2,d^2\rangle
+\]
+には、全ての $x\in k$ について、スカラー中山 $\pm iI$、実交換子零の AS 正則対象は存在しない。
+従って平方ネットを持つ一点射影の未解決部分は、前命題の二つの主チャート $U^{2o}$ と $U^3$ だけとなる。
+\end{theorem}
+\begin{proof}
+$x=0$ は既証の $ABC$ ブロックの排除である。
+$x\ne0$ では、前命題の全値核を独立に再構成した。
+巡回条件行列の全ピボットは非零有理数と $x$ の冪の積だけであり、
+全領域で階数五十七、完全核九次元となる。
+全基底の自由行小行列が単位行列で、元の全条件と独立な左巡回条件にも代入して確認した。
+
+核座標の中間交代行列を $C$、$P=\operatorname{Pf}(C_{SS})$ とする。
+$P\ne0$ の下で、全階数六は十五個の $SS$ 添字を含む八次 Pfaffian の零化に同値である。
+これらの分母と $P$ の分母を許容した $x$ の冪だけで払い、
+得た多項式を $F_1,\ldots,F_{15},P_{\mathrm{num}}$ とすると、
+\[
+ (F_1,\ldots,F_{15},h xP_{\mathrm{num}}-1)
+   =\mathbb Q[v_0,\ldots,v_8,x,h]
+\]
+を厳密有理 Gröbner 計算で確認した。
+$x$ は多項式変数として保ち、原始 Pfaffian のパラメータ依存先頭係数を割っていない。
+元の全イデアル列の剰余も零であることを確認した。
+従って全 $x\ne0$ に階数六候補がなく、例外値を残さず排除される。
+零値と係数共役を合わせれば主張を得る。
+\end{proof}

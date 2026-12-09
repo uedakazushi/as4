@@ -1,0 +1,91 @@
+\subsection{被約一点の完全交差ネットと親根基に沿う三次係数の消滅}
+\label{subsec:scalar-quarter-onepoint-radical-cubic}
+
+スカラー中山 $iI$、実交換子零、対称射影 $U$ の基点が被約な一点であるとする。
+その点を $a^*$、$T=\ker a^*=\langle b,c,d\rangle$、
+$W=U\cap\operatorname{Sym}^2 T$ と書く。$W$ は三次元である。本節では
+$W$ が $\mathbb P(T^*)$ に基点を持たない場合を扱う。
+トップの二個の $a$ を含む成分を表す交代形式 $K$ が非零と仮定する。
+$K$ の根基を張る方向を $d^*$ とし、スカラーを調整して $K_{bc}=1$ とする。
+$a$ から始まり $a$ を一個だけ含む成分を $G_{xyz}=w_{axyz}$ とする。
+
+\begin{theorem}\label{thm:scalar-quarter-onepoint-radical-cubic}
+この全域で $G_{ddd}=0$ である。さらに、三次テンソルの左収縮
+$L_d=(G_{dxy})$ と右収縮 $R_d=(G_{xyd})$ の比を $[A:B]$ とすると、
+この比は定義されて $A^2+B^2\ne0$ である。ある非零の二成分
+$(v_b,v_c)$ により
+\[
+ (G_{xdd},G_{dxd},G_{ddx})=(B^2,AB,A^2)v_x\qquad(x=b,c)
+\]
+と書ける。$A=0$ または $B=0$ も式に含む。反対の中山符号も係数共役で従う。
+\end{theorem}
+
+\begin{proof}
+隣接する $aa$ は基点条件と巡回性で消える。二文字ずつの中間行列の
+$(ab,ac,ba,ca)$ の主ブロックは
+$\operatorname{diag}(\omega,i\omega)$、
+$\omega=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ である。
+この四行の $TT$ 部分は順に $L_b,L_c,-iR_b,-iR_c$ である。
+全階数六から主ブロックを消した残りの階数は二である。その $ad,da$ の
+二行は $TT$ 列で $L_d,-iR_d$、他では零なので両収縮は比例する。
+両方が零なら関係の対称像の $ad$ 係数は常に零となり、被約点での
+$U\to aT$ の階数三に反する。従って $L_d=A J,R_d=B J$ となる非零の
+$J$ と比 $[A:B]$ がある。$W$ の基底は
+\[
+  \operatorname{sym}(L_b+R_b),\quad
+  \operatorname{sym}(L_c+R_c),\quad\operatorname{sym}J
+\]
+である。実際、最初の二元は $ax$ 行に $i$ 倍の $xa$ 行を加えて得る。
+二つの行は上記の四列で独立であり、第三行はここで消え $TT$ では非零である。
+実交換子零の仮定によりこれらの可換像は独立のままである。
+
+$G_{ddd}\ne0$ と仮定すると $A=B$ となる。
+$a,d$ の倍率と四次式の倍率で $K_{bc}=G_{ddd}=1$ とし、
+$d\mapsto d+ub+vc$ により $G_{bdd}=G_{cdd}=0$ とする。
+両収縮の一致から二個の $d$ を含む他の混合成分も消える。
+$a$ を $a+\ell$ に変えると $G$ への補正は $b\ell c-c\ell b$ なので、
+$G_{bbc}=G_{bcc}=G_{bdc}=0$ ともできる。四次の $TT$ 部分を $Z$ とすると、
+消去後の階数二条件から、ある $H\in T^{\otimes2}$ について
+\[
+ Z=L_b\wedge L_c+iR_b\wedge R_c+J\wedge H,\qquad J=R_d=L_d
+\]
+となる。実際、消去後の $ad$ 行が $J$ なので、$\ker J$ 上で残りの
+交代形式は零である。$J_{dd}=1$ によって $H_{dd}=0$ と選べる。
+ここで $Z_{yzwx}=iZ_{xyzw}$ を課す。$bdcd$ の式は
+$\det M=0$ を与える。ただし $M=(G_{xyd})_{x,y=b,c}$ である。
+残る $\operatorname{GL}_2$ の基底変換と倍率で $M=0$、$M=e_b e_b^t$、
+$M=e_b e_c^t$ の三場合で尽くされる。具体的に $b,c$ の変換 $P$、$d$ の倍率 $s$、
+$a$ の倍率 $s^3/\det P$ とし、トップの倍率を $\det P/s^6$ に取れば、
+$K_{bc}=G_{ddd}=1$ のまま $M$ は $s^{-2}PMP^t$ へ移る。
+$a$ の平行移動による三つの零条件はこの変換後に取り直せる。
+
+各場合で $W$ の基点を示す。残る二進三次係数を
+\[
+ (p,q,r,s,t,u)=(G_{bbb},G_{bcb},G_{cbb},G_{cbc},G_{ccb},G_{ccc})
+\]
+と書く。$M=0$ のとき $bbbc,bbcc,bccc$ の巡回式は
+$pt-qr=pu-qs=ru-st=0$ を与える。従って
+$(p,q),(r,t),(s,u)$ は同じ方向 $(j,k)$ の倍である。
+各倍率を $l,m,n$ とすれば、$d=0$ 上の最初の二つの基底二次式は
+$(jb+kc)(2lb+mc),(jb+kc)(mb+2nc)$ で、第三式 $d^2$ も消える。
+全係数が零の場合も共通零点を持つ。
+$M=e_be_b^t$ なら $bbcd,bbdc$ および $bccd,bdcc$ に対応する
+巡回式の線形結合から $t=u=0$ となる。三二次式は $[0:1:0]$ で全て零である。
+
+$M=e_be_c^t$ のとき第三式は $d^2+bc$ である。残る二つの二次式を
+$b=X^2,c=-Y^2,d=XY$ で二つの二元四次式にする。その斉次終結式は
+全ての許容係数で零になる。検算は
+\path{code/verify_scalar_quarter_onepoint_radical_cubic.py} の
+\texttt{check\_conic} である。上記の $Z$ の巡回式から単元係数で八個の $H$
+成分と $G_{bdb},G_{cdc}$ を消去し、残る七変数で元の式の
+Gröbner 基底を $\mathbb Q(i)$ 上で計算する。二つの四次式の八次
+Sylvester 行列の先頭 $j$ 行の全ての $j$ 次小行列を順に展開して
+この基底で還元すると、最後の行列式の剰余は零である。
+次数低下を含めて二元四次式は共通射影零点を持つ。
+どの場合も $W$ の基点なしに反した。従って $G_{ddd}=0$ である。
+
+最後に $B L_d=A R_d$ を二個の $d$ を含む成分に適用すると、
+主張した各三つ組の形が従う。$G_{ddd}=0$ から $J_{dd}=0$ であり、
+上記の $W$ の三基底を $d^*$ で評価した値は順に
+$(A^2+B^2)v_b,(A^2+B^2)v_c,0$ である。基点なしから両結論が従う。
+\end{proof}

@@ -1,0 +1,6 @@
+< "work/286_star_data.sing";
+ideal G=std(I);
+print("STAR_STD_DONE");
+int k;
+for(k=2;k<=6;k++){print(k);print(reduce(H[6]^k,G)==0);}
+quit;

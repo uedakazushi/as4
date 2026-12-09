@@ -1,0 +1,55 @@
+{
+  "status": "PASS_LITERAL_BOTH_CONTAINMENTS_JACOBIAN_IDEAL_EXACTLY_THREE_REDUCED_POINTS",
+  "degree_bound_used": 6,
+  "original_generators": [
+    "8*x^3 - x^2*y^2 - 70*x*y + 8*y^3 + 343",
+    "24*x^2 - 2*x*y^2 - 70*y",
+    "-2*x^2*y - 70*x + 24*y^2"
+  ],
+  "singular_point_generators": [
+    "x - 1/7*y^2",
+    "y^3 - 343"
+  ],
+  "forward_memberships": [
+    {
+      "target": "x - 1/7*y^2",
+      "multipliers_against_G_Gx_Gy": [
+        "-3/476*x - 1/1904*y^2",
+        "1/476*x^2 + 1/11424*x*y^2 - 61/3808*y",
+        "1/5712*y^3 - 43/952"
+      ]
+    },
+    {
+      "target": "y^3 - 343",
+      "multipliers_against_G_Gx_Gy": [
+        "5/16*x*y - 1",
+        "-5/48*x^2*y + 1/3*x + 5/8*y^2",
+        "-5/96*x*y^2 + 211/96*y"
+      ]
+    }
+  ],
+  "reverse_memberships": [
+    {
+      "source": "8*x^3 - x^2*y^2 - 70*x*y + 8*y^3 + 343",
+      "multipliers_against_x_minus_y2_over7_and_y3_minus343": [
+        "8*x^2 + 1/7*x*y^2 + 1/49*y^4 - 70*y",
+        "1/343*y^3 - 1"
+      ]
+    },
+    {
+      "source": "24*x^2 - 2*x*y^2 - 70*y",
+      "multipliers_against_x_minus_y2_over7_and_y3_minus343": [
+        "24*x + 10/7*y^2",
+        "10/49*y"
+      ]
+    },
+    {
+      "source": "-2*x^2*y - 70*x + 24*y^2",
+      "multipliers_against_x_minus_y2_over7_and_y3_minus343": [
+        "-2*x*y - 2/7*y^3 - 70",
+        "-2/49*y^2"
+      ]
+    }
+  ],
+  "seconds": 0.004870633012615144
+}

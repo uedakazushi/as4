@@ -1,0 +1,136 @@
+\section{$X$型の独立二立方の全分類と七次の障害}\label{sec:x-full22}
+
+\begin{theorem}\label{thm:x-full22}
+$a^4=-1$の半単純重複境界で、$X=\Span(XY,YX)$型の射影に対応する二立方が独立である対象は、
+前節の四つの$\mathcal H_a$で尽くされる。
+十一標準形でいう$X_{\rm full}$の全係数と全境界を含む。
+同じ射影で二立方が従属する二標準形はこの定理に含めない。
+\end{theorem}
+
+\begin{proof}
+$A_1=XYX$, $A_2=YXY$と正規化し、$j=a^2$とする。
+残差を$QZ_0^{\mathsf T}$と書くと、全十六$B$係数から来るための八条件は
+\[
+C(Q)Z_0=0,\qquad
+C(Q)=\begin{pmatrix}
+0&-q_0&0&q_0&0&0\\
+0&q_2&0&-q_1&0&0\\
+0&q_1&-jq_0&q_2&0&-q_0\\
+-q_1&0&0&0&q_2&0\\
+0&q_3&0&0&-jq_0&-q_1\\
+jq_0&0&-jq_2&q_3&0&0\\
+-q_3&0&0&0&q_3&0\\
+jq_2&0&-jq_3&0&jq_1&q_3
+\end{pmatrix}.
+\]
+残差への線型写像は単射なので、核ベクトルから全ての$B$を一意に復元できる。
+
+\textbf{純粋二次関係の全分岐。}
+$q_0\ne0$なら$q_0=1$とする。
+六次小行列式のイデアルには
+$q_3(q_1-q_2)^2$と$q_3(q_2^2-q_3)^2$が含まれる。
+$q_3\ne0$なら$Q$は平方となるので排除される。
+$q_3=0$では同じ小行列式から
+\[
+(q_1-q_2)(q_1^2+q_2^2)=0,\qquad q_2^3(q_1^2+q_2^2)=0
+\]
+を得る。従って$q_1^2+q_2^2=0$であり、非平方の場合$q_1\ne0$だから$q_2/q_1=\pm j$である。
+
+$q_0=0,q_1\ne0$では$q_1=1$とすると
+\[
+q_2(q_2^2+1)^2=0,\qquad q_3^2(q_2^2+1)=0
+\]
+を得る。従って$q_2=0,q_3=0$、または$q_2=\pm j$である。
+$q_0=q_1=0,q_2\ne0$のパッチは$q_3=0$を強制する。
+最後のパッチ$Q=Z^2$は平方として排除される。
+これらのイデアル包含は$\mathbb Q(i)$上のlex計算で確認され、$a^2=-i$の場合は係数共役で同じである。
+
+同時交換$X\leftrightarrow Y$, $S\leftrightarrow Z$は$A$部分を保存するので、
+残る$Q$は$SZ,ZS$、または
+\[
+Q=cS^2+SZ+\epsilon jZS,\qquad \epsilon=\pm1
+\]
+としてよい。$c\ne0$なら、$\alpha X,\beta Y,\gamma S,\delta Z$への変換で
+$\gamma\alpha=\delta\beta$を保ちながら$c$を$c\beta/\alpha$に移し、$c=1$にできる。
+
+$Q=SZ$では核は$(0,0,r,0,0,0)$、
+$B_1=(0,0,r/2,0,0,0,0,0)$、$B_2=(0,0,0,0,0,jr/2,0,0)$となる。
+$Y=S=0$の商は$X,Z$上の自由代数なので排除される。
+$Q=ZS$も、$X=Z=0$の商が$Y,S$上で自由となり、排除される。
+
+\textbf{$c=0$の正則部分と境界。}
+核は
+$Z_0=(\epsilon jh,-\epsilon jr,0,r,h,0)$であり、
+\begin{align*}
+B_1&=(-\epsilon r,0,0,h,0,\epsilon jh,-h,0),\\
+B_2&=(0,-\epsilon jr,r,0,\epsilon jr,0,0,jh)
+\end{align*}
+となる。$r=0$なら$X=Z=0$で$Y,S$の自由商、
+$h=0$なら$Y=S=0$で$X,Z$の自由商となる。
+従って正則対象では$rh\ne0$である。
+対角変換とトップの倍率の調整により
+\[
+r'=\frac{r\gamma^2}{\alpha\beta},\qquad
+h'=\frac{h\gamma^2\alpha}{\beta^3},\qquad
+\delta=\frac{\gamma\alpha}{\beta}
+\]
+である。$\beta=1$, $\alpha^2=r/h$, $\gamma^2=\alpha/r$と取れば$r'=h'=1$となる。
+正符号は$\mathcal H_a$、負符号も前節末の可逆変換で同じ対象になる。
+
+\textbf{$c=1$の候補と七次の矛盾。}
+核は$Z_0=(-\epsilon r,0,jr,0,jr,r)$の直線であり、$r\ne0$である。
+$S,Z$の共通倍率で$r=1$としてよい。
+復元した係数は
+\begin{align*}
+B_1&=(j,j,(-\epsilon+j)/2,j,-\epsilon,-\epsilon,-j,0),\\
+B_2&=(0,0,0,0,0,(-1+\epsilon j)/2,0,-1).
+\end{align*}
+この六関係代数を$C_a^\epsilon$と呼ぶ。その関係は
+\begin{align*}
+XY+\tfrac a2(\epsilon a^2-1)ZS-aZ^2&=0,& XS+a^3ZY&=0,\\
+XZ-\epsilon a^3SX-\epsilon a^3ZX-\epsilon aZY&=0,\\
+YX-\tfrac a2(\epsilon+a^2)SZ-a^3Z^2&=0,& YZ+a^3SX&=0,\\
+S^2+SZ+\epsilon a^2ZS&=0.
+\end{align*}
+次の厳密次数計算により、七次元数が123となって目標の120に反する。
+
+\textbf{有限次数計算の証明書。}
+任意の二次代数$A=T(V)/(R)$で
+\[
+A_n=(A_{n-1}\otimes V)\big/\operatorname{im}(A_{n-2}\otimes R)
+\]
+である。実際、右辺の分母は末尾二文字にある関係を加え、
+それ以前にある全関係は$A_{n-1}\otimes V$への移行時に既に割られている。
+$A_{n-2}\otimes R$の写像には前段の右乗算座標を用いる。
+この帰納計算を$\mathbb Q[a]/(a^4+1)$で実施すると、両符号で同じ表を得る。
+\[
+\begin{array}{c|r|r|r}
+n&\text{関係行列の大きさ}&\text{階数}&\dim(C_a^\epsilon)_n\\\hline
+2&6\times16&6&10\\
+3&24\times40&20&20\\
+4&60\times80&45&35\\
+5&120\times140&84&56\\
+6&210\times224&140&84\\
+7&336\times336&213&123
+\end{array}
+\]
+計算証明書は各段の厳密行簡約と自由列の恒等行列を保持する商座標を再計算し、
+関係行列と商座標の積が零であることも検証する。
+$a^4+1$は$\mathbb Q$上既約であり、その四つの埋め込みは全ての$a$を覆う。
+従って有限体の標本ではなく、全パラメータでの必要条件違反となる。
+これで全分岐を処理した。
+\end{proof}
+
+\begin{corollary}\label{cor:x-full-nonkoszul}
+$E_a^\epsilon=(C_a^\epsilon)^!$は二次Frobenius代数で、$H_{E_a^\epsilon}(t)=(1+t)^4$を持つが、Koszulではない。
+その双対のHilbert級数は六次まで$(1-t)^{-4}$と一致する。
+\end{corollary}
+\begin{proof}
+同じ帰納計算を十本の直交関係に適用すると、二次から五次の関係行列の大きさ・階数は
+$(10\times16,10)$、$(40\times24,20)$、$(60\times16,15)$、$(40\times4,4)$となる。
+従って双対の次元は$1,4,6,4,1,0$で、五次以降も零である。
+上の実際の巡回テンソルの平坦化階数は$4,6,4$なので、トップの積の対は全次数で非退化である。
+従ってこの二次双対はFrobeniusである。
+もしKoszulなら双対Hilbert恒等式から$H_{C_a^\epsilon}(t)=(1-t)^{-4}$となるが、七次で矛盾する。
+この例は一般の有限Koszul判定の不可能性を主張するものではなく、六次までの一致が十分でないことを具体的に示す。
+\end{proof}

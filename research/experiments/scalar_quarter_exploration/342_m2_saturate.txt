@@ -1,0 +1,34 @@
+                     SINGULAR                                 /
+ A Computer Algebra System for Polynomial Computations       /   version 4.4.1
+                                                           0<
+ by: W. Decker, G.-M. Greuel, G. Pfister, H. Schoenemann     \   Jan 2025
+FB Mathematik der Universitaet, D-67653 Kaiserslautern        \  Debian 1:4.4.1+ds-2
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/elim.lib (4.3.2.5,Jul_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/ring.lib (4.4.0.6,Sep_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/primdec.lib (4.4.0.8,Dec_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/modfinduni.lib (4.4.0.0,Dec_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/modular.lib (4.2.0.0,Dec_2020)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/resources.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/parallel.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/tasks.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/absfact.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/triang.lib (4.4.0.6,Oct_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/matrix.lib (4.3.2.3,Aug_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/nctools.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/random.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/polylib.lib (4.4.0.0,Nov_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/general.lib (4.4.0.6,Oct_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/inout.lib (4.1.2.0,Feb_2019)
+DATA_READY
+GB
+lam^3*z2*z3^2-lam^3*z2*z4*z5+2*lam^2*z1*z2*z3-lam^2*z0*z2*z4-lam^2*z2^2*z5+lam*z1^2*z2-lam*z0*z2^2-lam*z2*z3^2+lam*z2^2*z4+lam*z0*z2*z5+lam*z2*z4*z5+z0^2*z2+z2^3-z1*z2*z3+z0*z2*z4+z2^2*z5,
+lam^3*z1*z3^2-lam^3*z1*z4*z5+2*lam^2*z1^2*z3-lam^2*z0*z1*z4-lam^2*z1*z2*z5+lam*z1^3-lam*z0*z1*z2-lam*z1*z3^2+lam*z1*z2*z4+lam*z0*z1*z5+lam*z1*z4*z5+z0^2*z1+z1*z2^2-z1^2*z3+z0*z1*z4+z1*z2*z5,
+lam^3*z0*z3^2-lam^3*z0*z4*z5+2*lam^2*z0*z1*z3-lam^2*z0^2*z4-lam^2*z0*z2*z5+lam*z0*z1^2-lam*z0^2*z2-lam*z0*z3^2+lam*z0*z2*z4+lam*z0^2*z5+lam*z0*z4*z5+z0^3+z0*z2^2-z0*z1*z3+z0^2*z4+z0*z2*z5,
+lam^6*z3^2*z5-lam^6*z4*z5^2+2*lam^5*z1*z3*z5-lam^5*z0*z4*z5-lam^5*z2*z5^2+lam^4*z1^2*z5-lam^4*z0*z2*z5-2*lam^4*z3^2*z5+lam^4*z2*z4*z5+lam^4*z0*z5^2+2*lam^4*z4*z5^2+lam^3*z0^2*z5+lam^3*z2^2*z5-3*lam^3*z1*z3*z5+2*lam^3*z0*z4*z5+2*lam^3*z2*z5^2-lam^2*z1^2*z5+lam^2*z0*z2*z5+lam^2*z3^2*z5-lam^2*z2*z4*z5-lam^2*z0*z5^2-lam^2*z4*z5^2-lam*z0^2*z5-lam*z2^2*z5+lam*z1*z3*z5-lam*z0*z4*z5-lam*z2*z5^2,
+lam^6*z3^2*z4-lam^6*z4^2*z5+2*lam^5*z1*z3*z4-lam^5*z0*z4^2-lam^5*z2*z4*z5+lam^4*z1^2*z4-lam^4*z0*z2*z4-2*lam^4*z3^2*z4+lam^4*z2*z4^2+lam^4*z0*z4*z5+2*lam^4*z4^2*z5+lam^3*z0^2*z4+lam^3*z2^2*z4-3*lam^3*z1*z3*z4+2*lam^3*z0*z4^2+2*lam^3*z2*z4*z5-lam^2*z1^2*z4+lam^2*z0*z2*z4+lam^2*z3^2*z4-lam^2*z2*z4^2-lam^2*z0*z4*z5-lam^2*z4^2*z5-lam*z0^2*z4-lam*z2^2*z4+lam*z1*z3*z4-lam*z0*z4^2-lam*z2*z4*z5,
+lam^6*z3^3-lam^6*z3*z4*z5-lam^5*z0*z3*z4-lam^5*z2*z3*z5+2*lam^5*z1*z4*z5-3*lam^4*z1^2*z3-lam^4*z0*z2*z3-2*lam^4*z3^3+2*lam^4*z0*z1*z4+lam^4*z2*z3*z4+2*lam^4*z1*z2*z5+lam^4*z0*z3*z5+2*lam^4*z3*z4*z5-2*lam^3*z1^3+2*lam^3*z0*z1*z2+lam^3*z0^2*z3+lam^3*z2^2*z3-2*lam^3*z1*z2*z4+2*lam^3*z0*z3*z4-2*lam^3*z0*z1*z5+2*lam^3*z2*z3*z5-3*lam^3*z1*z4*z5-2*lam^2*z0^2*z1-2*lam^2*z1*z2^2+3*lam^2*z1^2*z3+lam^2*z0*z2*z3+lam^2*z3^3-3*lam^2*z0*z1*z4-lam^2*z2*z3*z4-3*lam^2*z1*z2*z5-lam^2*z0*z3*z5-lam^2*z3*z4*z5+lam*z1^3-lam*z0*z1*z2-lam*z0^2*z3-lam*z2^2*z3+lam*z1*z2*z4-lam*z0*z3*z4+lam*z0*z1*z5-lam*z2*z3*z5+lam*z1*z4*z5+z0^2*z1+z1*z2^2-z1^2*z3+z0*z1*z4+z1*z2*z5
+HMOD
+lam^3*z3^2-lam^3*z4*z5+2*lam^2*z1*z3-lam^2*z0*z4-lam^2*z2*z5+lam*z1^2-lam*z0*z2-lam*z3^2+lam*z2*z4+lam*z0*z5+lam*z4*z5+z0^2+z2^2-z1*z3+z0*z4+z2*z5
+SAT
+1
+Auf Wiedersehen.

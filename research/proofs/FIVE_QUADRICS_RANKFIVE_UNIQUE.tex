@@ -1,0 +1,83 @@
+\clearpage
+\section{五二次式の階数五関係の一意性}\label{sec:five-quadrics-rankfive-unique}
+本節ではAS正則性を使わず、可換多項式環の二次式だけを扱う。
+\begin{theorem}\label{thm:five-quadrics-rankfive-unique}
+$\dim V=4$, $U\subset\operatorname{Sym}^2V$, $\dim U=5$とする。
+積写像の核
+\[
+ I_2(U)=\ker\bigl(\operatorname{Sym}^2U\longrightarrow\operatorname{Sym}^4V\bigr)
+\]
+が階数5の二次関係を含むなら、$\dim I_2(U)=1$である。
+\end{theorem}
+\begin{proof}
+独立二次式の関係には階数1,2は存在しない。
+実際、代数閉体上でその二次形式は二つの一次式の積となり、
+多項式環が整域であることと$U$の一次独立性に反する。
+また系\ref{cor:five-quadrics-rankfour-no-rankfive}より階数4も存在しない。
+
+階数3の関係の像は$\operatorname{Sym}^2L$、$\dim L=2$である。
+これは$q_0q_2=q_1^2$の一意分解と各$q_i$の次数2から従う。
+互いに比例しない二つの階数3関係があれば、対応する$L_1,L_2$は異なる。
+$L_1\cap L_2=0$なら二つの対称二乗の和は六次元なので不可能である。
+従って$L_1=\langle a,b\rangle$, $L_2=\langle a,c\rangle$とでき、
+$U=\langle a^2,ab,b^2,ac,c^2\rangle$となる。
+このとき$q_0q_2-q_1^2$と$q_0q_4-q_3^2$の和は階数4で、矛盾する。
+よって階数3の関係も射影的に高々一つである。
+
+$\dim I_2(U)\ge2$と仮定し、階数5の関係$A_5$を含む鉛筆を取る。
+行列式は射影直線上の正次数斉次式なので零点を持ち、その点の階数は3である。
+その関係を$A_3$と書くと、全鉛筆の唯一の退化点は$[A_3]$である。
+従って$\det(A_5+tA_3)$は非零定数となる。
+$A_3$の像を$\operatorname{Sym}^2L$として、
+\[
+ U=\operatorname{Sym}^2L\oplus kq\oplus kr,\qquad L=\langle a,b\rangle
+\]
+と書く。$A_3$は先頭三座標上で非退化、残りでは零である。
+$A_5$の最後の二座標上の対称ブロックを$D$とすると、
+行列式の$t^3$係数は$\det(A_3|_{\operatorname{Sym}^2L})\det D$である。
+従って$\operatorname{rank}D\le1$となる。
+以下、$V=L\oplus W$を選び、$W$に関する次数を外側次数と呼ぶ。
+
+$D=0$の場合、関係は
+\[
+ q f_2(a,b)+r g_2(a,b)+f_4(a,b)=0
+\]
+となる。$A_5$の非退化性から$f_2,g_2$は独立である。
+$h=\gcd(f_2,g_2)$の次数は0または1である。
+$q,r$の正の外側次数部分を$q_+,r_+$とすると、
+一意分解より
+\[
+ q_+=(g_2/h)z,\qquad r_+=-(f_2/h)z,\qquad \deg z=\deg h.
+\]
+$\deg h=0$では右辺が外側変数を含めず、独立性に反する。
+従って$\deg h=1$で、$z\in W$は非零、$f_2/h,g_2/h$は$L$の基底である。
+よって$U=\operatorname{Sym}^2L+Lz$となる。
+五座標を$(a^2,ab,b^2,az,bz)$とすれば、
+$q_0q_4-q_1q_3$が階数4の関係となり、矛盾する。
+
+$\operatorname{rank}D=1$の場合、$q,r$の基底変換と平方完成により
+\[
+ q^2+r g_2(a,b)+f_4(a,b)=0
+\]
+とできる。$A_5$の非退化性から$g_2\ne0$である。
+外側次数4の項を比較すると$q$に外側次数2の項はない。
+従って$q=q_++h_2(a,b)$で、$q_+$は双次数$(1,1)$で非零である。
+外側次数2の式より$g_2\mid q_+^2$である。
+$g_2$が相異なる二一次因子を持てば、両因子が$q_+$を割り、$L$次数1に反する。
+従って定数倍を吸収して$g_2=\ell^2$, $q_+=\ell z$とできる。
+ここで$\ell\in L$, $z\in W$は非零である。
+外側次数1の式は$\ell^2r_{(1)}=-2\ell z h_2$であり、$\ell\mid h_2$となる。
+$h_2=\ell m$、$z'=z+m$とすれば$q=\ell z'$、
+また$r+(z')^2\in\operatorname{Sym}^2L$となる。
+従って$U=\operatorname{Sym}^2L+\langle\ell z',(z')^2\rangle$である。
+これは$\operatorname{Sym}^2\langle\ell,z'\rangle$を含み、
+最初のものと異なる階数3関係を与える。既に示したように、その存在も矛盾する。
+両場合が排除され、$\dim I_2(U)=1$を得る。
+\end{proof}
+
+一交換子で$SS$階数5の層では、対称射影$U$が$SS$をスカラー倍まで決定する。
+ただし、この一意性だけで全ての$U$が滑らかな円錐曲線基底の型になるとは結論できない。
+その射影系の分類は引き続き残る。
+\texttt{verify\_five\_quadrics\_rankfive\_unique.py}は、鉛筆の最高係数、
+二つの階数3関係の和、および両ブロック場合で生じる階数4関係を厳密検証する。
+一意分解による網羅性は上の証明が担う。独立監査と新規性調査は未了である。

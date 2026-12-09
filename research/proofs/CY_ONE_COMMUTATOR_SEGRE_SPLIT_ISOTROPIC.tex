@@ -1,0 +1,137 @@
+\clearpage
+\section{二直線追加Segre型の全等方枝}\label{sec:cy-one-commutator-segre-split-isotropic}
+前節と同じ$U=\langle ac,ad,bc,bd,ab\rangle$で、
+$k=x_{14}\ne0$、$\gamma=1/8$の場合を扱う。
+ここで$k$は二ブロック安定化群で符号以外は変わらず、一般に$1$へ規格化してはいけない。
+\begin{theorem}\label{thm:cy-segre-split-isotropic-complete}
+この枝の全正則代数は、三つの族$T_j(k)$、$j=0,1,2$で与えられる。
+パラメータ範囲は$k\notin\{0,1/4,-1/4\}$である。
+\[
+ (s_0,s_4)=(0,0),\ (1,0),\ (1,1)
+\]
+をそれぞれ$j=0,1,2$に対応させると、関係式は
+\begin{align*}
+ ba&=\frac{1+4k}{1-4k}ab,& ca&=-ac,& cb&=-bc,& dc&=cd,\\
+ da&=-\frac{1-4k}{1+4k}ad+\frac{8s_4}{1+4k}bc,
+ &db&=-\frac{1+4k}{1-4k}bd-\frac{8s_0}{1-4k}ac.
+\end{align*}
+全許容パラメータでPBW、AS正則かつCYである。
+$j=0,2$では$k\sim-k$だけが同型を与える。
+$j=1$では$k$の厳密な一致が必要十分である。
+異なる$j$の間に同型はない。
+$k=\pm1/4$では、残る係数を任意にしても正則対象は存在しない。
+\end{theorem}
+
+\paragraph{全階数六候補の帰着}
+前節の全$B$に対し、$H=B_0[:,ac,ad,bc,bd]$とする。
+$k\ne0$なら条件(R4)は
+\[
+ D=\frac\gamma k\bigl(b^{\mathsf T}e_{ab}^{\mathsf T}+e_{ab}b\bigr),
+ \qquad H^{\mathsf T}J_4H=\frac{1/8-\gamma}{2}J_4
+\tag{T4}
+\]
+となる。
+本節では右辺が零なので、$\operatorname{im}H$は全等方である。
+一方、
+\[
+ H-H^{\mathsf T}=k(E_{03}-E_{30}+E_{21}-E_{12})
+\]
+は階数4なので、$\operatorname{rank}H=2$である。
+この反対称二ベクトルを$U_0/\operatorname{im}H$へ射影すると零になることから、
+Segre型の二つの極大等方平面族のうち、候補は$aL_2,bL_2,L_1\ell$だけとなる。
+最初の二つでは$\operatorname{tr}(HJ_4)$がそれぞれ$2k,-2k$となるため、
+巡回条件の零トレースに反する。
+従って$\operatorname{im}H=L_1\ell$であり、$Q\in\operatorname{GL}(L_2)$で$\ell=c$とできる。
+このとき
+\[
+ H=\begin{pmatrix}
+ x_0&0&x_3&k\\0&0&0&0\\x_3&k&x_4&0\\0&0&0&0
+ \end{pmatrix}.
+\]
+(T4)の全残余は正確に
+\begin{align*}
+ (16k^2-1)x_{11}&=(16k^2-1)x_{13}=0,\\
+ x_{10}&=16k(x_0x_{13}+x_{11}x_3),\\
+ x_{12}&=16k(x_{11}x_4+x_{13}x_3),\\
+ x_9&=16k(x_{10}x_{13}-x_{11}x_{12})
+\end{align*}
+である。
+従って$k\ne\pm1/4$では実交換子は$k[c,d]$となる。
+
+$P=D(r,t)$、$Q=\left(\begin{smallmatrix}q&v\\0&w\end{smallmatrix}\right)$の作用は
+\[
+ x_0'=\frac{rq}{tw}x_0,\qquad
+ x_4'=\frac{tq}{rw}x_4,\qquad
+ x_3'=\frac qw x_3+\frac kwv.
+\tag{T5}
+\]
+よって$x_3$を消去し、$x_0,x_4$を各$0$または$1$にできる。
+第一ブロック交換は$x_0,x_4$を交換すると同時に$k$の符号を変える。
+両成分零または両成分非零なら、これが$k\sim-k$を与える。
+一方、一成分だけ非零の代表$(1,0)$を再び$(1,0)$へ移す変換は第一ブロックの二直線を交換できない。
+従ってこの型では$k$そのものが不変である。
+これで三族と記載した全同型条件を得る。
+
+\paragraph{境界を全係数で除外する計算証明}
+$k=-1/4$は第一ブロック交換で$k=1/4$へ移せる。
+(T5)で$x_3=0$とし、$(x_0,x_4)=(s_0,s_4)\in\{0,1\}^2$とする。
+$x_{11}=z_1,x_{13}=z_3$は自由で、残余式は
+\[
+ x_{10}=4s_0z_3,\qquad x_{12}=4s_4z_1,\qquad
+ x_9=16(s_0z_3^2-s_4z_1^2)
+\]
+となる。
+全パラメータで使える六本の関係基底を
+\[
+ \left(
+ U_0+KB_0^{\mathsf T}A_0^{-1},\quad Kb^{\mathsf T},\quad
+ q+\frac\gamma kK_{ab}
+ \right),\qquad q=\operatorname{sym}(ab)
+\tag{T6}
+\]
+と取る。
+$(U_0,q,K)$座標で、先頭四対称座標、$q$座標、$K_{cd}$座標を選んだ小行列式は$-k$である。
+従って(T6)は、自由係数の特殊化で基底を失わない。
+
+次数$n$の関係行列の行を$uRv$、$|u|+|v|=n-2$として、
+係数体$\mathbb Q(z_1,z_3)$上で厳密行簡約する。
+結果は次の通りである。
+\[
+\begin{array}{c|c|c|c|c}
+ (s_0,s_4)&n&\text{行列サイズ}&\text{一般階数}&\dim A_n\text{ の一様下界}\\\hline
+ (0,0)&3&48\times64&42&22\\
+ (1,0),(0,1)&3&48\times64&43&21\\
+ (1,1)&4&288\times256&219&37
+\end{array}
+\]
+元の行列の全成分は$z_1,z_3$の多項式である。
+有理関数体上の階数を超える小行列式は恒等的に零なので、どの特殊化でも階数はこの値を超えない。
+従って表の次元下界は、一般点だけでなく全ての自由係数に成立する。
+必要なHilbert級数の係数は$\dim A_3=20$, $\dim A_4=35$であり、全場合で矛盾する。
+行列の構成、使用体、全ピボット列、階数は検証器と証明書に保存した。
+
+\paragraph{正則性と全自己同型}
+非境界の六関係は全て逆順積を書き換え、四つの重なりが恒等的に解消する。
+全トップは符号付き巡回で、中間階数は6である。
+最初の平坦化の列$27,11,7,6$の小行列式は
+\[
+ -\frac{(4k-1)(4k+1)^3}{4096}\ne0
+\]
+となる。従ってPBW・双対Frobeniusにより全許容値でAS正則かつCYである。
+
+自己同型では$k\ne0$が固定されるため、第一ブロックの交換は不可能である。
+像$L_1c$を保存する$Q$は上三角であり、(T5)の$x_3'=0$から$v=0$となる。
+全自己同型群は実際の生成元行列として
+\[
+\begin{array}{c|l}
+ T_0(k)&\operatorname{diag}(r,t,q,w),\quad rtqw\ne0\\
+ T_1(k)&\operatorname{diag}(r,t,q,w),\quad rtqw\ne0,\ rq=tw\\
+ T_2(k)&\operatorname{diag}(\varepsilon t,t,\varepsilon w,w),\quad tw\ne0,\ \varepsilon=\pm1
+\end{array}
+\]
+で尽くされる。
+$T_0$は既に量子族に含まれる表示であり、新たな別の同型類として重複計上しない。
+
+\texttt{verify\_cy\_one\_commutator\_segre\_split\_isotropic.py}は、
+全残余式、全群作用、全正則値、全自己同型、境界の一様階数証明を検証する。
+同射影の$k\ne0$, $\gamma\ne1/8$枝、他の射影、独立監査、全体分類は未完了である。

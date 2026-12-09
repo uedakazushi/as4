@@ -1,0 +1,33 @@
+\subsection{横断する通常親の二つの座標 $uA,a/u$ は常に異なる}
+\label{subsec:first-i-strategy317-equal-scaled-parents-empty}
+第\ref{subsec:first-i-ex311-ordinary-additive-ratio}節の仮定では
+すべての第一形式係数で $a\ne u^2A$ である。
+\begin{proof}
+$s=u^2$, $H=a/A=s$, $b=sd$ と置く。$b=1$ は
+第\ref{subsec:first-i-strategy313-resonant-ordinary-empty}節で排除された。
+$b\ne1$ では第\ref{subsec:first-i-direct316-additive-rank-drop}節より
+三つの一次行の階数は三であり、第\ref{subsec:first-i-ex313-ordinary-parent-curve}節の
+八行表が与える $B(W,R,1)^{\mathsf T}=0$ と $WR\ne0$ が使える。
+最初の二行で後二列は零である。第一列から既知の単元を除くと
+\[
+ \alpha b-\beta=0,\qquad (s+1)(b+1)=0,\qquad
+ \alpha=(3k-5)(k+1),\quad \beta=(3k-1)(k-3).
+\]
+$k+1\ne0$ で、$k=5/3$ では $\beta\ne0$ なので、$\alpha\ne0$ である。
+
+$s=-1$ では $d=-\beta/\alpha$ を戻し、各行の $d$ 次数まで $\alpha$ を掛ける。
+元二次式 $Q_0,Q_1,Q_2$ に対応する三行の行列式は
+\[
+ 12582912\,k(k-2)(k-3)^2(3k-5)^6(k+1)^{11}(k-1)^{14}
+\]
+で、単元となる。ここでは表の各成分に $s=-1$ を代入した後の行次数を使う。
+
+$b=-1$ では $\alpha+\beta=2\phi=0$, $\phi=3(k-1)^2-4$ である。
+$d=-1/s$ を代入し、各行の $d$ 次数まで $s$ を掛ける。
+$Q_0,Q_1$ と $Q_i$ の三行の行列式を $\Delta_i$ とする。
+$\mathbb Q[k]/(\phi)$ 上で $i=2,3$ の二式の $k\mapsto2-k$ に関する
+ノルムを取ると、その最大公約数の因子は $s,s-1$ だけである。
+従って二行列式は同時に零にならない。両場合で三列の非零核に矛盾する。
+\end{proof}
+\path{code/verify_first_I_strategy317_equal_scaled_parents_empty.py} は八行表から
+以上の制限、行列式とノルムを標数零で再構成する。

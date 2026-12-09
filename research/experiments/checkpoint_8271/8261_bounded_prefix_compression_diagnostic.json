@@ -1,0 +1,52 @@
+{
+  "status": "DIAGNOSTIC_COMPRESSION_OF_BOUNDED_CANONICAL_PREFIX_NOT_A_MATRIX_OR_MODULE_PROOF",
+  "input_raw_sha256": "34225f179c18c31e5a75b32583e5bac5532f4032a31292a69c91f45ca6c52830",
+  "source_complete_image": "work/8197_candidate_pool_cycle014_source_preconditioning_E_complete_source_image.json",
+  "literal_trace_raw_sha256": "bc7441f909f73bb37b1e73b0434e5aa244bbbc48229ea379157b037cd1b95775",
+  "prefix_RAW_bytes": 268435456,
+  "prefix_RAW_sha256": "3eb0c22b11db0230bcebd86ff740a2840c2316463b7ae81ac0da4dae796dddda",
+  "generation_seconds": 27.963710782001726,
+  "full_matrix_or_membership_proof_claimed": false,
+  "results": [
+    {
+      "level": 9,
+      "window_log": 27,
+      "compressed_bytes": 119457189,
+      "compressed_sha256": "0fc576e077e1392c50383fd898af96e3c71f48f23bb4b33c8e89eee2c56b5ddf",
+      "encoder_peak_RSS_KiB": 160640,
+      "encoder_seconds": 14.537836167030036,
+      "decode_all_prefix_bytes_and_SHA_verified": true,
+      "wall_seconds_including_decode": 15.656146157009061
+    },
+    {
+      "level": 9,
+      "window_log": 28,
+      "compressed_bytes": 119458579,
+      "compressed_sha256": "59e5d98f85158fbb02a66e3a94a074f2a898142cedd1d6e2cb0cdcadf71462cc",
+      "encoder_peak_RSS_KiB": 308096,
+      "encoder_seconds": 14.031581852992531,
+      "decode_all_prefix_bytes_and_SHA_verified": true,
+      "wall_seconds_including_decode": 15.299110423016828
+    },
+    {
+      "level": 11,
+      "window_log": 27,
+      "compressed_bytes": 117745082,
+      "compressed_sha256": "65e6400f385b647373045837a3b246850adcc47f0796d551911b29e19baf0e84",
+      "encoder_peak_RSS_KiB": 170880,
+      "encoder_seconds": 31.656286464014556,
+      "decode_all_prefix_bytes_and_SHA_verified": true,
+      "wall_seconds_including_decode": 32.94002493500011
+    },
+    {
+      "level": 11,
+      "window_log": 28,
+      "compressed_bytes": 117745799,
+      "compressed_sha256": "30ba0f28d71fee66b210afce739045d0881adfa4e5eaa0a145053f8e00d7b88b",
+      "encoder_peak_RSS_KiB": 318336,
+      "encoder_seconds": 32.56194942997536,
+      "decode_all_prefix_bytes_and_SHA_verified": true,
+      "wall_seconds_including_decode": 33.8430171229993
+    }
+  ]
+}

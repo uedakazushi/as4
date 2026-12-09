@@ -1,0 +1,33 @@
+   ? `number` ^ `number` failed
+   ? expected `number` ^ `int`
+   ? error occurred in or before work/4492_discriminant_curve_QQr.sing line 71: `C[4,8]=(3/4)*(v1)+(-y/4)*(v3)+(-x + y^2/4)*(v4)+(y/2)*(v6)+(-1/2)*(v8);`
+   ? `number` ^ `number` failed
+   ? expected `number` ^ `int`
+   ? error occurred in or before work/4492_discriminant_curve_QQr.sing line 123: `C[8,12]=(-5/8)*(v1)+(y/8)*(v3)+(x/2 - y^2/8)*(v4)+(-y/4)*(v6)+(-1/4)*(v8);`
+   ? `number` ^ `number` failed
+   ? expected `number` ^ `int`
+   ? error occurred in or before work/4492_discriminant_curve_QQr.sing line 353: `_5_8_11,p0_1_2_3_4_5_9_10,p0_1_2_3_4_5_9_11,p0_1_2_3_4_5_10_11,p0_1_2_3_4_5-1;`
+   ? expected ideal-expression. type 'help ideal;'
+   ? `number` ^ `number` failed
+   ? expected `number` ^ `int`
+   ? error occurred in or before work/4492_discriminant_curve_QQr.sing line 357: `/2)*(u3)+(-2*t^2 - x*y + 3)*(u4)+(3*t)*(u5)+(2*t*x)*(u6)+(-2*x)*(u7),(1)*(u8);`
+   ? expected map-expression. type 'help map;'
+   ? `phi` is not defined
+   ? error occurred in or before work/4492_discriminant_curve_QQr.sing line 358: `ideal I=phi(oldI);`
+   ? expected ideal-expression. type 'help ideal;'
+DISCRIMINANT_QQ_R_ORIGINAL_SPLIT_READY
+   ? `I` is not defined
+   ? error occurred in or before work/4492_discriminant_curve_QQr.sing line 360: `ideal GG=std(I);`
+   ? expected ideal-expression. type 'help ideal;'
+DISCRIMINANT_GB_BEGIN
+   ? `GG` is not defined
+   ? error occurred in or before work/4492_discriminant_curve_QQr.sing line 361: `forif (!(jj<=size(GG))) break;`
+DISCRIMINANT_GB_END
+   ? `GG` is not defined
+   ? error occurred in or before work/4492_discriminant_curve_QQr.sing line 364: `print("DISCRIMINANT_DIM="+string(dim(GG)));`
+   ? wrong type declaration. type 'help string;'
+   ? `GG` is not defined
+   ? error occurred in or before work/4492_discriminant_curve_QQr.sing line 365: `print("DISCRIMINANT_VDIM="+string(vdim(GG)));`
+   ? wrong type declaration. type 'help string;'
+   ? `I` is not defined
+   ? error occurred in or before work/4492_discriminant_curve_QQr.sing line 367: `print("DISCRIMINANT_QQ_R_DONE");`

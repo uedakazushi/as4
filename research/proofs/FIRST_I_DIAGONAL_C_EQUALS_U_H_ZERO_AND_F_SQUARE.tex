@@ -1,0 +1,80 @@
+\subsection{閉親 $C=u$ の第二退化の全閉排除と、残余の単元 $F^2$ 行}
+\label{sec:first-I-Cu-H0-F2}
+
+\begin{theorem}\label{thm:first-I-Cu-H0-F2}
+第一形式の元の主Pfaffian非零AS候補について、
+$n\ne-1,0,3$、正則な $u$、中山符号 $+i$、$\kappa=ik$、
+$k^2\ne1$、$A=0,D=1,C=u$ とする。
+$H=u^2-3k-2=0$ を満たす元のAS候補は存在しない。
+従ってこの親のAS候補に残る部分では、
+\[
+ K=u^2k-k^2-k-1,\quad J=u^2-2k-1,\quad H=u^2-3k-2
+\]
+は全て非零である。
+さらに $n\ne1$ および $kJH\ne0$ の域で、元の二次式イデアルは $SF,SG,Sb,F^2$ の四つの単元pivotを持つ正表示枠を含む。
+負の中山符号は $\kappa=-ik$ の共役規約で同じである。
+\end{theorem}
+
+\begin{proof}
+$n=1$ は定理\ref{thm:first-I-diagonal-n1-all-intrinsic-ratios}、
+$k=0$ は定理\ref{thm:first-I-A0-kappa0-allclosed} の全閉排除へ接合する。
+元の全非零比率四核と三つの $S$ 単元二次式は
+定理\ref{thm:first-I-Cu-K0-allclosed} で証明済みである。
+その元必要式を非零対合によって $(S,F,G,b)=(s,uf,g,u)$ とし、
+$r=u^2$ の独立変数源へ、次いで $r=3k+2$ へ Horner 形式で引き戻す。
+全 $u$ 行偶奇を単元で除くので、平方根を選ばず両根を保持する。
+得られる18必要式 $I_j\in\mathbb Q[n,s,f,g,k]$ の正規化で除く内容は
+\[
+ n,n\pm1,n-3,\quad k,k\pm1,\quad 3k+2,3k+1
+\]
+の積だけである。最後の二つはそれぞれ $u^2,u^2-1$ なので正当な単元である。
+
+$\mathbb Q(k)[n,s,f,g]$ 上の固定正表示
+\[
+ \sum_{j=1}^{18}a_j I_j=1
+\]
+を全係数のネイティブ有理多項式積で検査する。
+実共通分母の既定単元以外の因子は
+\[
+ 2k-1,\qquad 3k+7,\qquad F_{48}(k)
+\]
+に厳密に尽くされる。全係数と三つの閉値の正表示は
+\path{research_inputs/first_I_diagonal_C_equals_u_H_zero_allclosed_positive_weights.json.gz}
+に明示する。
+それぞれの係数代数 $\mathbb Q[\alpha]/(F(\alpha))$ 上で、
+同じ18式から標的が一となる別の正表示を作り、
+全 $n,s,f,g,\alpha$ 係数を掛け戻す。
+次数 $1,1,48$ の全50根・全埋込みを覆う。
+特に $H=0$ では $K=(2k-1)(k+1)$ なので、$k=1/2$ の閉 $K$ 交点も含む。
+$2k-1$ を単元として除外していない。
+従って一般域と分母の全閉値で元の必要式の同時消滅は不可能となる。
+上記の境界と共役を接合して $H=0$ のAS排除を得る。
+
+残余について、三つの $S$ 単元pivot後の元十五式への正表示行を $R_j$ とし、
+\[
+ P_{10}=\frac{[F^2]R_{10}}{-16uJ^2},\qquad
+ P_3=\frac{[F^2]R_3}{8u^2J^2}
+\]
+とする。元の全パラメータでの正確な多項式恒等式は
+\[
+ P_3-2kP_{10}=(u^2-1)JH.
+\]
+従って $JH\ne0$ の域では、
+\[
+ \alpha=\frac1{8u^2J^3(u^2-1)H},\qquad
+ \beta=\frac{k}{8uJ^3(u^2-1)H}
+\]
+に対し、$\alpha R_3+\beta R_{10}$ の $F^2$ 係数は一である。
+この行の $S$ を含む係数は全て零である。
+四つの単元pivotを行った全19行を元十五式へ戻す190係数を新しく検証する。
+分母は既定単元と $k,J,H$ のみであり、$k^2+1$ を逆にしない。
+定理\ref{thm:first-I-Cu-K0-allclosed} と
+定理\ref{thm:first-I-Cu-J0-allclosed}、今回の排除を合わせれば、
+残るAS候補はこの枠が有効な $KJH\ne0$ の部分に限られる。
+\end{proof}
+
+検証器は
+\path{code/verify_first_I_diagonal_C_equals_u_H_zero_all_closed_and_JH_unit_F_square.py}
+である。元の全比率四核・十五式・三単元枠と閉 $K,J$ 排除は固定証明書と全hashを保持する依存とし、
+今回の係数準同型、四つの単位正表示、四単元枠への全190正係数を新しく再生する。
+この開部分のAS排除や、他の親・全AS4はまだ主張しない。

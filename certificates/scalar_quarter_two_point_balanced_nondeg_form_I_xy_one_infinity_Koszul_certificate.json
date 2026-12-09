@@ -1,0 +1,406 @@
+{
+  "status": "PASS_BOTH_ORIGINAL_INFINITY_BRANCHES_PUNIT_KOSZUL_AS",
+  "scope": "Allclosed xy1,t0: two constructed Punit KoszulAS points at v11=0 when q=-1/9 or-25, respectively R n³=-3 andB n³=-5. Four constructed classes not asserted; this proves the two infinity points only.",
+  "input_sha256": "1723d424aeaeb922d233045e7a45410441f28a445c82ec61c7db180e5a0a9de3",
+  "branches": [
+    {
+      "status": "PASS_SEMILOCAL_GENERIC_CURVE_CONSTRUCTED_AS_MINOR_CHART",
+      "branch": "rational",
+      "n_factor_count": 1,
+      "n_target_degree": 3,
+      "accepted_norms": 197,
+      "rejected_nonunit_minors": 0,
+      "all_source_and_point_coefficients_regular": true,
+      "all_inverse_norms_unit_at_all_target_roots": true,
+      "filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "36": [
+            22,
+            3,
+            36
+          ],
+          "22": [
+            8,
+            1,
+            31
+          ],
+          "31": [
+            15,
+            4,
+            23
+          ],
+          "23": [
+            13,
+            0,
+            25
+          ],
+          "25": [
+            8,
+            5,
+            22
+          ],
+          "8": [
+            1,
+            2,
+            13
+          ],
+          "13": [
+            2,
+            3,
+            10
+          ],
+          "10": [
+            1,
+            4,
+            15
+          ],
+          "15": [
+            2,
+            5,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            0,
+            0,
+            1
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "36": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ],
+          "22": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "31": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "23": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "25": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "13": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "1": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            1
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "seconds": 57.47684029498487,
+      "all_literal_points_and_norms_match": true,
+      "projective_scale": "n³+3",
+      "original_v11_scaled_to_zero_on_target": true,
+      "infinity_geometric_points_per_fixed_projection": 2
+    },
+    {
+      "status": "PASS_SEMILOCAL_GENERIC_CURVE_CONSTRUCTED_AS_MINOR_CHART",
+      "branch": "quadratic",
+      "n_factor_count": 1,
+      "n_target_degree": 3,
+      "accepted_norms": 197,
+      "rejected_nonunit_minors": 0,
+      "all_source_and_point_coefficients_regular": true,
+      "all_inverse_norms_unit_at_all_target_roots": true,
+      "filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "36": [
+            22,
+            3,
+            36
+          ],
+          "22": [
+            8,
+            1,
+            31
+          ],
+          "31": [
+            15,
+            4,
+            23
+          ],
+          "23": [
+            13,
+            0,
+            25
+          ],
+          "25": [
+            8,
+            5,
+            22
+          ],
+          "8": [
+            1,
+            2,
+            13
+          ],
+          "13": [
+            2,
+            3,
+            10
+          ],
+          "10": [
+            1,
+            4,
+            15
+          ],
+          "15": [
+            2,
+            5,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            0,
+            0,
+            1
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "36": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ],
+          "22": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "31": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "23": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "25": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "13": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "1": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            1
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "seconds": 74.81005196401384,
+      "all_literal_points_and_norms_match": true,
+      "projective_scale": "n³+5",
+      "original_v11_scaled_to_zero_on_target": true,
+      "infinity_geometric_points_per_fixed_projection": 2
+    }
+  ],
+  "all_source_point_coefficients_regular": true,
+  "all_394_inverse_norms_unit": true,
+  "all_literal_points_and_norms_match": true,
+  "full_ambient_exhaustion": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 134.46068339698832
+}

@@ -1,0 +1,97 @@
+\section{対角型の境界二変数族と全同型}
+\label{sec:quarter-rankone-diagonal-boundary}
+対角型 $\mathrm D_0$ の全必要条件は未確定である。
+本節はその中の明示的な部分族について、全値の正則性と通常の対角配置上の全同型を証明する。
+\begin{theorem}
+$\tau,r\in k^*$ に対して、次の六関係で定義される $\mathcal D_{\tau,r}$ は
+Koszul AS四次元正則であり、Hilbert級数は $(1-t)^{-4}$ である：
+\[
+ \begin{gathered}
+ a^2+\frac{i\tau}{2}(cd-dc)=0,\qquad
+ b^2-\frac{i}{2r}(cd-dc)=0,\qquad cd+dc=0,\\
+ ad+i da-ac-i ca=0,\\
+ bd-\tau ac+i\tau da-i\tau cb=0,\\
+ db-i\tau ac-\tau da+i\tau bc=0.
+ \end{gathered}\tag{QDB1}
+\]
+正則性について $\tau=\pm1$ を除く必要はない。
+以下の全同型・全自己同型の記述は $\tau\ne\pm1$ に限定する。
+$\rho=r\tau^2$ と置くと、全通常同型は
+\[
+ (\tau',\rho')\in
+ \{(\tau,\rho),(\tau,\rho^{-1}),
+       (\tau^{-1},\rho),(\tau^{-1},\rho^{-1})\}
+ \tag{QDB2}
+\]
+で正確に与えられる。全次数付き自己同型群は
+\[
+ \begin{array}{c|c|c}
+ \text{条件}&\text{群}&\text{連結成分数}\\\hline
+ \rho\ne\pm1&\mathbb G_m\times C_2&2\\
+ \rho=1&\mathbb G_m\times C_2\times C_2&4\\
+ \rho=-1&\mathbb G_m\times C_4&4
+ \end{array}\tag{QDB3}
+\]
+となる。中山 $-i$ の族は係数の $i$ を $-i$ に変えて得られ、異符号間の同型はない。
+\end{theorem}
+\begin{proof}[全値の正則性]
+疎二項式射影の完全核を $u=\tau-1$ の単元ピボットで再構成する。
+自由行をJordan零残余型と同じものに変えた基底小行列式は $-16384u$。
+そこで次の座標を取る：
+\[
+ v_0=1,\quad v_6=r,\quad v_{10}=\tau,\quad v_{11}=1,
+ \qquad\text{その他の }v_j=0.
+ \tag{QDB4}
+\]
+この指定から得る元の交代行列と四次トップは、全係数が $u,r$ の多項式となる。
+従って元の全巡回恒等式は $u=0$ にも延長される。
+中間行列の階数六の因子分解と、元の関係空間が(QDB1)に一致することを全係数で検査する。
+関係の基底変更の行列式は $\tau$ の非零定数倍であり、$\tau r\ne0$ の全域で有効である。
+
+有限アポーラル代数の全階数は $1,4,6,4,1$。
+ビット $a,b,c,d$ に対応する次の九イデアルがKoszul filtrationを与える：
+\[
+ \begin{array}{c|c|c|c}
+ \text{マスク}&\text{小さいマスク}&\text{加える元}&\text{colonマスク}\\\hline
+ 4&0&c&4\\5&4&a&10\\6&4&b&9\\7&6&a&14\\8&0&d&8\\
+ 9&8&a&6\\10&8&b&5\\14&10&c&7\\15&14&a&15
+ \end{array}\tag{QDB5}
+\]
+全次数の元の積行列とcolonの包含・次元、全逆行列と階数小行列式を検査した。
+全ノルムの非定数因子は $r,\tau$ だけである。
+従って除外されるのは定理に明示した零パラメータだけで、$\tau=1,-1$ や根の単位も含む。
+有限Frobenius双対のKoszul filtrationから、所要のAS正則性が全値で従う。
+有限個のHilbert標本、全体のPBW性やdomain性を用いない。
+\end{proof}
+\begin{proof}[全同型と自己同型]
+$\tau\ne0,\pm1$ では、射影の二被約基点と $S$ 上の二つの平方方向は内在的である。
+混合対 $K_\tau$ の交比から、基点と平方方向を固定する全正規化群は
+$\operatorname{diag}(x,x,y,y)$、交換するもう一つの成分は
+\[
+ J_\tau:a\mapsto b,\ b\mapsto\tau a,\ c\mapsto d,\ d\mapsto\tau c.
+ \tag{QDB6}
+\]
+実際、軸を固定する一般変換の混合三関係から、二つの $S$ 倍率、二つの $T$ 倍率は各々等しい。
+残るshearは $(c,d)\mapsto(c+\ell(a+b),d+\ell(\tau a+b))$ の形であり、
+$cd$ の像の混合残余 $2\ell(\tau+1)ac$ により $\ell=0$。
+単独の軸交換は $\tau$ を $\tau^{-1}$ に変えるので、これで全変換を尽くす。
+
+元のトップの全係数への作用を計算すると、トーラスは $r$ を保ち、
+$J_\tau$ は $r\mapsto1/(r\tau^4)$ を与える。
+また $(a,b,c,d)\mapsto(\sqrt\tau b,\sqrt\tau a,c,\tau d)$ は
+$(\tau,r)\mapsto(\tau^{-1},r^{-1})$ を与える。
+$\rho=r\tau^2$ に直すと、これらは独立な二つの逆数作用を生成し、(QDB2)となる。
+
+固定トップを非零倍で保つトーラスは $y=\pm x$、従って恒等成分はスカラー群で、
+もう一つの成分を $F=\operatorname{diag}(1,1,-1,-1)$ が与える。
+交換成分が自己同型となる条件は $r^2\tau^4=1$、すなわち $\rho=\pm1$。
+$\rho=\epsilon$ では $M=\operatorname{diag}(1,1,\sqrt\epsilon,\sqrt\epsilon)J_\tau$ を取れる。
+$M^2=\tau I$ または $\tau F$ なので、$\sqrt\tau$ で割ればそれぞれ位数二、位数四を得る。
+これらは $F$ と可換で、スカラー群との交わりを持たず、(QDB3)が従う。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_rankone\_diagonal\_boundary\_family.py}。
+\par\noindent
+これは $\mathrm D_0$ の全分類ではなく、他の候補を除外・分類してはいない。
+$\tau=-1$ は既分類トレース零型に属し、$\tau=1$ は束の階数低下配置である。
+本節ではこの二つの配置の全同型・全自己同型を主張しない。

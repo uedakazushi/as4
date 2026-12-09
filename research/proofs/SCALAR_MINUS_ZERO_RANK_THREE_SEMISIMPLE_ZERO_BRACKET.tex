@@ -1,0 +1,50 @@
+\subsection{負恒等・三対一半単純型、水平交代ブロック零の全閉値}
+\label{subsec:scalar-minus-zero-rank-three-semisimple-zero-bracket}
+第\ref{subsec:scalar-minus-zero-rank-three-quaternion-center}節の $a=b=c=0$ とする。
+双対一次空間を $kt\oplus W$, 元の生成空間を $kv\oplus H$ とし $H=W^*$ と書く。
+この層は $W$ 上の巡回三次形式 $f$ と一次形式 $g$ により
+\[
+ \Phi(twww)=f(w,w,w),\qquad \Phi(tttw)=g(w)
+\]
+の多重線形版およびその巡回移動で定まり、他の語では零である。
+正確な必要十分条件は以下となる。
+\begin{enumerate}
+\item $f$ の交代部分は非零。
+\item $h_i\in H$ を生成基底、$\partial_i f$ をその双対基底による第一スロットの収縮とすると、
+$\operatorname{sym}(\partial_i f)+g_i v^2$ の三行は独立である。
+\item $B=T(H)/(\partial_1f,\partial_2f,\partial_3f)$ の第四成分は十五次元である。
+\end{enumerate}
+$t^2\ne0$ はちょうど $g\ne0$ である。
+
+\begin{proof}
+次数二の交換子空間 $D$ の三行の対称出力は $v\odot H$ であり、所与の仮定では
+交代出力が零である。従って $D$ は次数二中心 $C=D^\perp$ に含まれ、次元から一致する。
+$t^2$ と水平反交換子は $C$ に入り、水平交換子もそこに入るので、水平四文字、
+$t$ 二文字、四文字の $t$ の全評価が零となる。
+$tW$ と $D$ は $f$ の交代部分を定める体積で完全に対になる。
+よって残る実関係は $tW$ の三行であり、表示は
+\[
+ vh_i+h_i v=0,\qquad \partial_i f+g_i v^2=0\quad (1\le i\le3).
+\]
+逆に上記トップはこの六行を与え、交代体積ゆえ六行と四つの一次収縮は独立である。
+対称射影の階数六は第二条件と同値である。
+$v$ は正規である。$B=A/(v)$ は左右収縮が全階数の巡回ポテンシャル代数で、
+真正な場合は多項式増大するから補題\ref{lem:cubic-polynomial-growth}により正則となる。
+同補題の完全リストでは第三条件がこの三元正則性と同値である。
+
+逆に $B$ が正則とする。六関係のうち水平部分の三つは独立なので
+$v$ による左右乗法は次数一まで単射である。
+$\Phi$ の $t$ による一次収縮は $A$ の三次 Koszul 交差空間に入り、
+$v=0$ への射影が $B$ の全三次交差空間 $kf$ を張る。
+従って \cite[Theorem~2.6 and Corollary~2.7]{LBSV96} の正規一次元拡大判定を適用でき、
+$v$ は正則、$A$ は Koszul かつ Hilbert 級数 $(1-z)^{-4}$ の四次元 AS 正則環となる。
+巡回四次トップより中山は $-I$ である。
+\end{proof}
+
+\paragraph{通常同型と全群}
+二つの固有空間は重複度が異なり内在的である。従って二データが同型となる必要十分条件は、
+ある $P\in\operatorname{GL}(W)$ と $d,c\in k^\times$ が
+\[
+ d P^*f'=cf,\qquad d^3P^*g'=cg
+\]
+を満たすことである。固定したデータには上の二式の全解 $(d,P)$ が全群となる。

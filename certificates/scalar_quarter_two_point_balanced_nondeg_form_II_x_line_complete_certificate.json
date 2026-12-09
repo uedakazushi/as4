@@ -1,0 +1,36 @@
+{
+  "status": "PASS_ENTIRE_FORM_II_X_LINE_CLASSIFICATION",
+  "scope": "ENTIRE Q=b\u00b2+bc+za\u00b2, y=0. Every nonzero closed z has no P-unit rank6 cyclic candidate and no AS4 for either scalar Nakayama sign. z=0 is the previously proved unique AS4 class per sign with graded Aut Gm\u00d7mu3.",
+  "input_sha256": "01fa7242ef9095c35c13c1d2bd6be7796993b1b200eda94a4164754819279e1b",
+  "first_all_parameter_squares_replayed": true,
+  "quotient_full_coordinates_forced_zero": [
+    7,
+    9
+  ],
+  "quotient_nonzero_parameter_square": "z*P*v8\u00b2",
+  "additional_QQ_identity_terms": [
+    58,
+    1173,
+    109
+  ],
+  "P_on_v6_v7_v9_v11_zero": "v8*v10*(v1-2*v4-3*v10/2)",
+  "inverted_parameters_in_identities": [],
+  "classification_cases": {
+    "z_nonzero": "NO_P_UNIT_RANK6_CANDIDATE",
+    "z_zero": "PREVIOUS_FORM_II_BASE_THEOREM"
+  },
+  "base_classification_evidence": [
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_II_base_complete.py",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_II_BASE_COMPLETE.tex"
+  ],
+  "CAS_required_for_this_replay": false,
+  "finite_field_arithmetic_required_for_this_replay": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Only the canonical II line y=0 is classified here.",
+    "Nonzero-y ambient coverage, general corrections, other strata and global classification remain open."
+  ],
+  "elapsed_seconds_including_first_replay": 3.911895385999969
+}

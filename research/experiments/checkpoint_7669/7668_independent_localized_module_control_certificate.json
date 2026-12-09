@@ -1,0 +1,67 @@
+{
+  "status": "PASS_INDEPENDENT_EXACT_LOCALIZED_MODULE_TOY_AND_UNKNOWN_FACTOR_NOT_INVERTED",
+  "independent_exact_membership": [
+    true,
+    true,
+    false
+  ],
+  "raw_index_degree": 2,
+  "saturated_index_degree": 1,
+  "known_unit_identity_T0": "(s1-s2/x)/(x-2)",
+  "known_unit_identity_T1": "s2/x",
+  "nonmembership_T2": "At x=1 all sources have second coordinate zero, while T2 second coordinate is 1 and all six known factors are nonzero.",
+  "native_report": {
+    "status": "PASS_FIXED_KAPPA5_GF_LOCALIZED_SOURCE_IMAGE_WEAK_POPOV_AND_KNOWN_FACTOR_SATURATION",
+    "prime": 1009,
+    "specialization_kappa": 5,
+    "rows": 2,
+    "sources": 3,
+    "targets": 3,
+    "source_field_rank": 2,
+    "raw_source_index_degree": 2,
+    "saturated_index_degree": 1,
+    "basis_pivot_degrees": [
+      0,
+      1
+    ],
+    "target_membership_over_localized_finite_field": [
+      true,
+      true,
+      false
+    ],
+    "saturation_steps": [
+      {
+        "factor": 0,
+        "pass": 0,
+        "nullity": 1,
+        "old_index_degree": 2,
+        "new_index_degree": 1
+      }
+    ],
+    "reductions": 10,
+    "operation_DAG_nodes": 18,
+    "matrix_raw_sha256": "6795daac4c9ae9f2c764e53b8a6e5d7ec109306216795b62c50077f3ccf7b5b0",
+    "trace_raw_sha256": "8b06b4be7f6040f1585557f0296d66e8fbd690a9628296ec3466f0cb099d4741",
+    "trace_raw_bytes": 1056,
+    "seconds": 0.00192413,
+    "scope": "Finite-field source image only, localized at the six known linear factors. Unknown factors are not inverted. Original source and target unit scales and a source-operation DAG are retained for witness extraction. Characteristic-zero source membership and AS classification remain unproved."
+  },
+  "negative_controls": [
+    {
+      "name": "wrong_sha",
+      "returncode": 1,
+      "error": "ERROR MATRIX_RAW_SHA_MISMATCH"
+    },
+    {
+      "name": "trailer_minus1",
+      "returncode": 1,
+      "error": "ERROR strict gzip read failure or incomplete trailer"
+    },
+    {
+      "name": "trailer_minus8",
+      "returncode": 1,
+      "error": "ERROR strict gzip read failure or incomplete trailer"
+    }
+  ],
+  "scope": "Independent small exact module only; no actual characteristic-zero membership claimed."
+}

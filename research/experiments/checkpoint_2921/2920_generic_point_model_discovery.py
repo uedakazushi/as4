@@ -1,0 +1,7 @@
+from pathlib import Path
+import re,json,time,os,subprocess
+st=time.monotonic();source=Path('work/2899_global_nonzero_low_degree_QQ.sing').read_text();source=source.replace('ring R=0,','ring R=1009,',1).replace(',xi,eta),dp', '),dp',1);source=re.sub(r'\bxi\b','3',source);source=re.sub(r'\beta\b','5',source);path=Path('work/2920_generic_point_model_discovery.sing');path.write_text(source);env=os.environ.copy();env['LD_LIBRARY_PATH']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu';env['SINGULAR_PROCS_DIR']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD'
+try:
+ rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',str(path)],env=env,text=True,capture_output=True,timeout=60);valid=rr.returncode==0 and not any(c.lstrip().startswith('?')for c in rr.stdout.splitlines());good=valid and'GLOBAL_NONZERO_LOW_DEGREE_IDEAL_EQUALITY_PASS'in rr.stdout.splitlines();out={'status':'POINT_GF_MODEL_IDEAL_EQUALITY_ONLY'if good else'POINT_GF_NOT_MODEL_IDEAL_OR_CAS_FAILURE','output':rr.stdout,'stderr':rr.stderr,'seconds':time.monotonic()-st};print('POINT_GF_MODEL_RESULT',good,rr.stdout[-4000:],time.monotonic()-st,flush=True)
+except subprocess.TimeoutExpired as e:out={'status':'TIMEOUT_NO_POINT_GF_MODEL_RESULT','partial_stdout':str(e.stdout),'seconds':time.monotonic()-st};print('POINT_GF_MODEL_TIMEOUT',time.monotonic()-st,flush=True)
+Path('work/2920_generic_point_model_discovery.json').write_text(json.dumps(out,indent=2)+'\n')

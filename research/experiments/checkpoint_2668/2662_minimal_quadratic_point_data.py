@@ -1,0 +1,6 @@
+from pathlib import Path
+import sympy as s,json,ast,time
+start=time.monotonic();r,t=s.symbols('r t');d=json.loads(Path('work/2660_generic_point_quadratic_cover.json').read_text());line=next(x for x in Path('work/2661_extract_point_functions.log').read_text().splitlines()if x.startswith('EXACT_POINT_COORDINATE q1 '));q1=ast.literal_eval(line[len('EXACT_POINT_COORDINATE q1 '):].rsplit(' ',1)[0]);plus=-(r**3+8)/(4*r*r)+s.I*(r**3-8)/(4*r*r)
+cc=[s.factor(s.cancel(s.sympify(c,locals={'r':r,'t':t}).subs(t,plus)),extension=s.I)for c in d['fiber_coefficients']];disc=s.factor(s.cancel(cc[1]**2-4*cc[0]),extension=s.I);q1plus=[s.factor(s.cancel(s.sympify(c,locals={'r':r,'t':t}).subs(t,plus)),extension=s.I)for c in q1]
+print('PLUS_BASE_ROOT',plus,flush=True);print('PLUS_FIBER_COEFFS',cc,flush=True);print('PLUS_FIBER_DISCRIMINANT',disc,flush=True);print('PLUS_Q1',q1plus,flush=True)
+out={'H':d['H'],'fiber_coefficients':d['fiber_coefficients'],'q1':q1,'t_plus':str(plus),'plus_fiber_coefficients':list(map(str,cc)),'plus_fiber_discriminant':str(disc),'plus_q1_coefficients':list(map(str,q1plus)),'seconds':time.monotonic()-start};Path('work/2662_minimal_quadratic_point_data.json').write_text(json.dumps(out,indent=2)+'\n')

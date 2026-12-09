@@ -1,0 +1,487 @@
+{
+  "status": "PASS",
+  "scope": "Entire scalar +/-iI c0 double3_flag_a_eps1 projection excluded.",
+  "front_forms": [
+    "v0",
+    "v1 + v2/2 + v4 + v5",
+    "v8"
+  ],
+  "exact_primitive_replays": [
+    {
+      "case": "first_front",
+      "singular_version": "4.4.1",
+      "script_sha256": "87130d74e0944b86d1ac934f88b7d057fef75147e0a6b36f5115c389a071fd47",
+      "script": "certificates/finite_three_double_flag_a1_elimination/first_front.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "1"
+        ]
+      ],
+      "unit": true,
+      "actual_d2_if_proper": false
+    },
+    {
+      "case": "last_front",
+      "singular_version": "4.4.1",
+      "script_sha256": "36f235ea5667000979813b8240f3c66be436c3d78b7094811a60c9c858dbb1e9",
+      "script": "certificates/finite_three_double_flag_a1_elimination/last_front.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          1,
+          "-v2/2 - v4 - v5"
+        ],
+        [
+          8,
+          "1"
+        ]
+      ],
+      "unit": true,
+      "actual_d2_if_proper": false
+    },
+    {
+      "case": "v9one_generic",
+      "singular_version": "4.4.1",
+      "script_sha256": "c013adc09dcc0b4e7dfcb3b7ee314229650f5b5f47aed48d1ed95fd2359d206e",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v9one_generic.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          1,
+          "-v2/2 - v4 - v5 + 1"
+        ],
+        [
+          9,
+          "1"
+        ],
+        [
+          6,
+          "0"
+        ],
+        [
+          3,
+          "0"
+        ],
+        [
+          12,
+          "0"
+        ]
+      ],
+      "unit": true,
+      "actual_d2_if_proper": false
+    },
+    {
+      "case": "v9zero_generic",
+      "singular_version": "4.4.1",
+      "script_sha256": "a1282a70c7bacfa15a75f484889035be679fa0911d3531e7946e393e711ac169",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v9zero_generic.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          1,
+          "-v2/2 - v4 - v5 + 1"
+        ],
+        [
+          9,
+          "0"
+        ],
+        [
+          3,
+          "0"
+        ],
+        [
+          12,
+          "0"
+        ]
+      ],
+      "unit": false,
+      "actual_d2_if_proper": true
+    },
+    {
+      "case": "v1plusv5zero_v9one",
+      "singular_version": "4.4.1",
+      "script_sha256": "e698a7bb51a369271eb8812a4681c031f1699fd4bfaf5a0588e752aa5afd7c45",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v1plusv5zero_v9one.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          4,
+          "1 - v2/2"
+        ],
+        [
+          5,
+          "-v1"
+        ],
+        [
+          9,
+          "1"
+        ],
+        [
+          6,
+          "0"
+        ],
+        [
+          3,
+          "0"
+        ],
+        [
+          14,
+          "0"
+        ]
+      ],
+      "unit": true,
+      "actual_d2_if_proper": false
+    },
+    {
+      "case": "v1plusv5zero_v9one_Gzero",
+      "singular_version": "4.4.1",
+      "script_sha256": "3e07918e41904fb9f846f364155e10aba3ba65e81eeff46c4cc6eb68533f1245",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v1plusv5zero_v9one_Gzero.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          4,
+          "1 - v2/2"
+        ],
+        [
+          5,
+          "-v1"
+        ],
+        [
+          9,
+          "1"
+        ],
+        [
+          6,
+          "0"
+        ],
+        [
+          3,
+          "0"
+        ],
+        [
+          10,
+          "-v2"
+        ]
+      ],
+      "unit": true,
+      "actual_d2_if_proper": false
+    },
+    {
+      "case": "v1plusv5zero_v9zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "cc971b394b3f9799050608ded07cddc0eb5333c69006da3b4fe8fff16c94a073",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v1plusv5zero_v9zero.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          4,
+          "1 - v2/2"
+        ],
+        [
+          5,
+          "-v1"
+        ],
+        [
+          9,
+          "0"
+        ],
+        [
+          3,
+          "0"
+        ],
+        [
+          7,
+          "0"
+        ],
+        [
+          14,
+          "0"
+        ]
+      ],
+      "unit": false,
+      "actual_d2_if_proper": true
+    },
+    {
+      "case": "v1plusv5zero_Gzero",
+      "singular_version": "4.4.1",
+      "script_sha256": "86775848e587dede4ec6b8515109d5e6732962c7d23311b8f8726d43fb960697",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v1plusv5zero_Gzero.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          4,
+          "1 - v2/2"
+        ],
+        [
+          5,
+          "-v1"
+        ],
+        [
+          9,
+          "0"
+        ],
+        [
+          3,
+          "0"
+        ],
+        [
+          7,
+          "0"
+        ],
+        [
+          10,
+          "-v2 - v6"
+        ]
+      ],
+      "unit": true,
+      "actual_d2_if_proper": false
+    },
+    {
+      "case": "v1plusv5zero_Fzero",
+      "singular_version": "4.4.1",
+      "script_sha256": "24127f8053c3edbf6361b318a234f0d9b5b14be3d26a05bd3a00a6b02a684518",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v1plusv5zero_Fzero.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          4,
+          "1 - v2/2"
+        ],
+        [
+          5,
+          "-v1"
+        ],
+        [
+          9,
+          "0"
+        ],
+        [
+          3,
+          "0"
+        ],
+        [
+          10,
+          "v2 + v6"
+        ],
+        [
+          14,
+          "0"
+        ]
+      ],
+      "unit": true,
+      "actual_d2_if_proper": false
+    },
+    {
+      "case": "v1zero_generic",
+      "singular_version": "4.4.1",
+      "script_sha256": "083c3ae6bb7ebe1a339870a63e04bde6d0ee2e1a38fd650ec5709246f639731d",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v1zero_generic.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          1,
+          "0"
+        ],
+        [
+          4,
+          "-v2/2 - v5 + 1"
+        ],
+        [
+          3,
+          "0"
+        ],
+        [
+          7,
+          "0"
+        ],
+        [
+          12,
+          "0"
+        ]
+      ],
+      "unit": false,
+      "actual_d2_if_proper": true
+    },
+    {
+      "case": "v1zero_v2zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "989fba4cd454848d023bce5a52edf20b85c454516af91a5cef6d56fc0455f4fd",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v1zero_v2zero.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          1,
+          "0"
+        ],
+        [
+          2,
+          "0"
+        ],
+        [
+          4,
+          "1 - v5"
+        ],
+        [
+          7,
+          "0"
+        ],
+        [
+          12,
+          "0"
+        ]
+      ],
+      "unit": true,
+      "actual_d2_if_proper": false
+    },
+    {
+      "case": "v1zero_v5zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "241ae0c9f6d30cb62717d3f777479dd7d1293faf53f0e901d8c1151f0ad01b7e",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v1zero_v5zero.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          1,
+          "0"
+        ],
+        [
+          5,
+          "0"
+        ],
+        [
+          4,
+          "1 - v2/2"
+        ],
+        [
+          3,
+          "0"
+        ],
+        [
+          13,
+          "0"
+        ]
+      ],
+      "unit": true,
+      "actual_d2_if_proper": false
+    },
+    {
+      "case": "v1v2v5zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "f5e524db92a5a73bdb7f0c9c460790cb384e2c689633ca7a75aec9b80540962c",
+      "script": "certificates/finite_three_double_flag_a1_elimination/v1v2v5zero.sing",
+      "ordered_substitutions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          8,
+          "0"
+        ],
+        [
+          1,
+          "0"
+        ],
+        [
+          2,
+          "0"
+        ],
+        [
+          5,
+          "0"
+        ],
+        [
+          4,
+          "1"
+        ]
+      ],
+      "unit": true,
+      "actual_d2_if_proper": false
+    }
+  ],
+  "coverage": "First/lastfrontunit;U transfers anyv8nonzero tolastfront;13totalcharts cover v1zero/nonzero,v1+v5zero/nonzero,v9zero/nonzero,F/Gzero/nonzero.",
+  "additive_actions": "W:a+d;V:b+d;U:a+b,c-d;fullframe andneeded coordinateidentities exact",
+  "coverage_F": "v1*(v10 - v6) + v2*v5",
+  "coverage_G": "v10 + v2 + v6",
+  "degenerate_Fzero_pfaffian": "-v1*(v2+v6)^2 forcesGnonzero",
+  "proper_charts": "Every proper chart forcesKSQe5zero andtherefore actuald\u00b2relation;no high-degreecurveisomorphism/Koszul inference.",
+  "obstruction": "Finite quadraticdual cannot surject onto k[D].ZeroKabfront has exponential squarequotient.",
+  "limitations": [
+    "Independent audit,novelty search,andglobal classification remain open."
+  ]
+}

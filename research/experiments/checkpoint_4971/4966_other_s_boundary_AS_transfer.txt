@@ -1,0 +1,43 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/4966_other_s_boundary_AS_transfer.py", line 20, in <module>
+    record=json.load(open('work/4964_other_s_normalized_primitive_candidate_verified.json'));source=json.load(open('work/4947_other_s_conic_rationalization_verified.json'));scale=expression(record['scale']);W=[scale*decode(v,F)for v in source['W']]
+                                                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/4966_other_s_boundary_AS_transfer.py", line 19, in expression
+    a,b=S.sympify(text).as_numer_denom();return polynomial(a)/polynomial(b)
+                                                ^^^^^^^^^^^^^
+  File "/workspace/as4/work/4966_other_s_boundary_AS_transfer.py", line 14, in polynomial
+    pp=S.Poly(expr,zs,extension=rr);out=F.zero
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 190, in __new__
+    return cls._from_expr(rep, opt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 320, in _from_expr
+    return cls._from_dict(rep, opt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 267, in _from_dict
+    rep[monom] = domain.convert(coeff)
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 456, in convert
+    return self.from_sympy(element)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/algebraicfield.py", line 369, in from_sympy
+    return self(to_number_field(a, self.ext).native_coeffs())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/numberfields/subfield.py", line 510, in to_number_field
+    coeffs = field_isomorphism(root, theta)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/numberfields/subfield.py", line 232, in field_isomorphism
+    result = field_isomorphism_pslq(a, b)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/numberfields/subfield.py", line 124, in field_isomorphism_pslq
+    h = Poly(coeffs, f.gen, domain='QQ')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 183, in __new__
+    return cls._from_list(list(rep), opt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 289, in _from_list
+    rep = list(map(domain.convert, rep))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 415, in convert
+    raise CoercionFailed('%s is not in any domain' % element)
+sympy.polys.polyerrors.CoercionFailed: nan is not in any domain

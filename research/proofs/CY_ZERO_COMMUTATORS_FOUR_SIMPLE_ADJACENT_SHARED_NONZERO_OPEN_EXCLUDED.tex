@@ -1,0 +1,136 @@
+\clearpage
+\section{隣接共有係数の二対角非零・開部分の排除}
+\label{sec:cy-zero-commutators-four-simple-adjacent-shared-nonzero-open-excluded}
+前節までの零対角の範囲に続き、ここでは
+\[
+ x_0=x_1=x_4=1,\quad x_3=0,\quad f=x_5\ne0,\quad
+ d=(p-1)f-1\ne0,\quad p=x_2
+ \tag{AO1}
+\]
+を扱う。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-adjacent-shared-nonzero-open-excluded}
+(AO1)およびその全monomial軌道には、目標とするAS正則代数は存在しない。
+より強く、この範囲の全$D=0$解は、$\sigma=\pm1$に対して
+\[
+\begin{gathered}
+ x_0=x_1=x_2=x_4=x_5=1,\quad
+ x_8=\sigma(\lambda+1)/4,\\
+ x_{10}=-\sigma\lambda/4,\quad x_{12}=\sigma\lambda/4,
+ \quad x_{15}=\sigma/4,\quad g=(\lambda+1)/8
+\end{gathered}
+\tag{AO2}
+\]
+とし、他の$x_j$を零とする二つの一パラメータ族で尽くされる。
+両族とも全許容$\lambda\ne0,-1$で三次次元が21以上となる。
+\end{theorem}
+
+\begin{proof}
+$b=x_{11},u=x_6,c=x_8,v=x_{13}$とする。
+全$D=0$に対し、$\lambda,\lambda+1,d$だけを単元として線型消去すると、
+まず$x_7=u+(p-1)c$、さらに$v$も他の係数によって一意に定まり、
+$p,f,u,c,b$が残る。
+\[
+\begin{aligned}
+ h&=(\lambda+1)^2b,&t&=h-\lambda^2c,\\
+ L&=-(p-1)h+\lambda(\lambda+2)(p-1)c+2\lambda(\lambda+1)u,\\
+ P_1&=\lambda^2(\lambda+1)^2+16dc(h+\lambda^2c),&
+ P_2&=P_1+\lambda(\lambda+1)^2
+\end{aligned}
+\tag{AO3}
+\]
+と置くと、残余式には$f tP_1=0$と$LP_2=0$が単元倍として含まれる。
+$P_2-P_1=\lambda(\lambda+1)^2\ne0$なので、$P_1,P_2$は同時に零にならない。
+従って全解は
+\[
+ A:t=L=0,\qquad B:t=P_2=0,\qquad C:P_1=L=0
+ \tag{AO4}
+\]
+の三つの枝で被覆される。
+
+\paragraph{$A$側の全排除}
+$f\ne0$なので$p=1+(d+1)/f$を新しい座標表示として使う。
+$A$では
+\[
+ b=\lambda^2c/(\lambda+1)^2,\qquad
+ u=-(p-1)c/(\lambda+1).
+\]
+$c=0$を代入した残余式は$-f/(4d)$となり、許容域では零にならない。
+従って$c\ne0$である。別の残余式から
+\[
+ 16dc^2+(\lambda+1)^2=0
+\]
+を得る。これを用いて全残余式を簡約すると、そのうち二つは
+\[
+ -\frac{d+1}{4df(\lambda+1)^2}=0,\qquad
+ -\frac{d\lambda-1}{4d(\lambda+1)^2}=0
+\]
+となる。従って$d=-1$かつ$d\lambda=1$となり、$\lambda=-1$を強制して矛盾する。
+この枝には解がない。
+
+\paragraph{$B$側の全排除}
+$f\ne0$なので$p=1+(d+1)/f$を新しい座標表示として使う。
+$B$では$b=\lambda^2c/(\lambda+1)^2$、および
+\[
+ c^2=-\frac{(\lambda+1)^3}{32d\lambda}
+ \tag{AO5}
+\]
+となる。特に$c\ne0$である。
+この二次式を用いて残余式を簡約すると、単元係数の線型式から順に
+\[
+ u=\frac{(\lambda-1)f-1}{\lambda f}c,
+ \qquad
+ d=\frac{2\{1-(\lambda^2-1)f\}}{\lambda(\lambda+1)}
+ \tag{AO6}
+\]
+を得る。さらに別の残余式は
+\[
+ \frac{(\lambda^2-1)f-1}{8\lambda f}=0
+ \tag{AO7}
+\]
+となる。(AO6)--(AO7)は$d=0$を強制し、(AO1)と矛盾する。
+ここで割った量は$\lambda,\lambda+1,f,d,c$だけであり、いずれもこの枝で非零と証明済みである。
+特別な$\lambda$や$f$を除外していない。
+
+\paragraph{$C$側の全解と次元超過}
+$P_1=0$から$c\ne0$が従う。
+$P_1=L=0$を解くと
+\[
+\begin{aligned}
+ b&=-\frac{\lambda^2c}{(\lambda+1)^2}-\frac{\lambda^2}{16dc},\\
+ u&=\frac{d+1}{2f\lambda(\lambda+1)}
+       \{(\lambda+1)^2b-\lambda(\lambda+2)c\}.
+\end{aligned}
+\tag{AO8}
+\]
+代入後の残余式には
+\[
+ 16d(d+2)c^2+(\lambda+1)^2=0
+\]
+が単元倍として含まれる。従って$d+2\ne0$であり、
+$c^2=-(\lambda+1)^2/(16d(d+2))$を用いて全残余式を簡約できる。
+各簡約式の分子は$c$の一つの単項式と$\mathbb Q[d,f,\lambda]$の多項式との積である。
+$c\ne0$なので、後者の全多項式を取れば同じ解集合となる。
+この全多項式イデアルに
+\[
+ s\lambda(\lambda+1)df(d+2)-1
+\]
+を加えた$\mathbb Q[s,f,d,\lambda]$の辞書式Groebner基底は
+\[
+ \{s\lambda^2+s\lambda+1,\ f-1,\ d+1\}
+\]
+である。従って$d=-1,f=1,p=1$となり、
+$c=\sigma(\lambda+1)/4$、(AO8)から$b=u=0$を得る。
+その後の逆代入は全$D=0$を満たす。
+線型消去した係数も復元すると、正確に(AO2)を得る。
+
+両符号について$\mathbb Q(\lambda)$上の三次全語商を厳密に計算すると、
+次数別次元は$1,4,10,21$である。
+元の全語関係行列は$\lambda\ne0,-1$の全域で定義され、特殊化で階数が増えることはない。
+従って各特殊値の三次次元も21以上となり、目標次元20を持つ対象は存在しない。
+この排除は有限次数の不一致によるもので、正則性の推測ではない。
+\end{proof}
+
+全線型消去、積因子、二次式による剰余、単元係数、逆代入、および三次全語商を
+対応する検証器とJSON証明書に保存した。
+残る $d=0$ の境界は 定理\ref{thm:cy-zero-commutators-four-simple-adjacent-shared-boundary-reduction} で分類する。

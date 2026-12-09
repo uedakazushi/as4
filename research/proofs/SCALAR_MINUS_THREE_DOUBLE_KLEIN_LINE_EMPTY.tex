@@ -1,0 +1,48 @@
+\subsection{三交換子の Klein 二重直線の全排除}
+\label{subsec:scalar-minus-three-double-klein-line-empty}
+
+反転偶、スカラー中山 $-I$、三交換子の場合、
+$\mathbb P(P)$ と Klein 二次曲面の交わりは二重直線にならない。
+
+\paragraph{二重直線の標準形.}
+その台を $\mathbb P(x\wedge H)$ と書く。ここで $kx\subset H\subset W$、
+$\dim H=3$ である。実際、台上の二つの分解可能二ベクトルに対応する平面は
+共通直線 $kx$ で交わり、和が $H$ となる。
+任意の基底 $x,y,z$ の $H$ と $t\notin H$ に対し、残りの方向は $x\wedge H$ を法として
+\[
+        x\wedge t+\lambda\,y\wedge z,\qquad \lambda\ne0
+\]
+と取れる。二重直線の条件からこの方向は $x\wedge y,x\wedge z$ と楔積零なので
+$z\wedge t,y\wedge t$ 成分が消え、その自乗の楔積が非零なので表示の両係数は非零である。
+
+\paragraph{曲率の分解.}
+$B=\eta(x,-):W\to D$、$E=\ker B$ とする。
+全ての $h\in H$ について $x\wedge h\in P$ だから
+\[
+ \langle B(v),\eta(h,w)\rangle=
+ \langle B(w),\eta(h,v)\rangle
+ \qquad(v,w\in W)
+\]
+であり、$\eta(H,E)\subset(\operatorname{im}B)^\perp$ が従う。
+また $B|_H$ の階数は二以上である。実際、核が二次元以上なら $x$ とその核との
+両順序の積は全関係を消し、\ref{subsec:scalar-minus-three-smooth-klein-tangent-empty}節の
+成長判定に反する。従って $B$ の階数は二か三である。
+
+階数三なら $E=kt$ に対し $\eta(t,H)=0$ である。$t\in H$ なら $t=x$ の場合には
+$B|_H=0$、それ以外では $t$ と $\langle x,t\rangle$ の両順序の積が全関係を消すため矛盾する。
+従って $W=H\oplus kt$ であって、$\eta(t,H)=0$ が
+曲率行列を $\bigwedge^2H$ と $t\wedge H$ に関してブロック対角にする。
+上の標準形の二成分は別ブロックなので、$x\wedge t$ と $y\wedge z$ がともに $P$ に入る。
+$\dim P=3$ に反する。
+
+階数二なら $E\cap H=kz$ は直線である。$z=x$ なら、$C(x\wedge h)=0$ を
+$x\wedge h'$ に評価して $\langle B(h),B(h')\rangle=0$ が全ての $h,h'\in H$ で成立する。
+三次元非退化対称空間には二次元の全等方空間がなく、これは不可能である。
+$z$ は $x$ と独立なので $x,y,z$ が $H$ の基底となる $y$ と $t\in E\setminus H$ を取る。
+$p=B(x)$ と $q=B(y)$ は独立で、$\eta(z,H)\subset (kp+kq)^\perp$ である。
+$\eta(z,z)=0$ なら $z$ と $\langle x,z\rangle$ の両順序の積が全関係を消すので、
+$n=\eta(z,z)\ne0$ である。従って $y$ に $z$ の倍を加えて $\eta(z,y)=0$ とできる。
+さらに $C(x\wedge z)=0$ を $x\wedge t,y\wedge t$ に評価すると、$B(t)=0$ より
+$\eta(z,t)\perp p,q$ となる。ゆえに $t$ に $z$ の倍を加えて $\eta(z,t)=0$ とできる。
+今度は $z$ が $\langle x,y,t\rangle$ に対して $\eta$ の交差項をもたず、
+標準形の二成分が再び別ブロックに入る。同じ四つの独立な二ベクトルが $P$ に入る矛盾を得る。

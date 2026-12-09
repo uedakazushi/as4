@@ -1,0 +1,93 @@
+\subsection{n一の全内在比率と反対比率の全閉接合}
+\label{subsec:first-I-diagonal-n1-all-ratios}
+
+\begin{theorem}\label{thm:first-I-diagonal-n1-all-intrinsic-ratios}
+$n=1$、$t=u+u^{-1}$、$u(u^2-1)(u^2+1)\ne0$の元対角第一形式の
+主Pfaffian非零ASを取る。内在比率については仮定しない。
+中山スカラーが$+i$なら両冪零元の内在比率は共に$+i$であり、
+中山スカラーが$-i$なら両方とも$-i$である。
+従ってこの係数直線では反対比率と$\pm1$を含む他の全比率がAS排除される。
+\end{theorem}
+
+\begin{proof}
+中山スカラー$+i$を扱う。
+$t^2\ne2$では、定理\ref{thm:first-I-xy-one-all-closed-original-exhaustion}が
+内在比率を仮定せず、元ASを構成標識$1,i,-i$の個別主Pfaffian非零点として尽くす。
+構成$h=1$および二次標識の元頂平面は、各$u$の値で正$i$の親源に含まれる。
+これは第172版の文字通りの構成平面splitと、第171版までの二次親源の包含で確認済みである。
+元頂写像は$n,t,h$で定義されるため、同じ元点について$u$と$u^{-1}$の両方で適用できる。
+内在比率の一意性により、両冪零元の比率が正$i$となる。
+ここでは、元ASが最初から正$i$親源に属すると仮定していない。
+独立に完成した元全閉分類から構成点への認識を先に使っている。
+
+$t^2=2$では、定理\ref{thm:first-I-simple-tau2-arithmetic-AS-complete}による
+三つのAS代表とその実反射像が元ASを尽くす。
+この特殊値に対しては、元四次テンソルから比率を直接計算した。
+係数体を
+\[
+ K=\mathbb Q(q,i),\qquad q^3-282q^2+811q-257939=0,\quad i^2+1=0
+\]
+とする。既存の算術的AS証明にある十二頂座標の全六係数表をそのまま使い、
+元巡回核と元十二枠から四次テンソル$w$を再構成する。
+生成元変更$(a,b,c,d)=(A,tB,C,tD)$の実際の冪を全係数で払い、$t^2=2$を使う。
+元対称六ブロックの階数が六であり、全256巡回係数が
+\[
+ w_{abcd}=i\,w_{dabc}
+\]
+を満たすことを標数零で確認する。
+この座標で二つの元冪零線は
+\[
+ v_+=(0,1,-1+i,0),\qquad v_-=(0,1,-1-i,0)
+\]
+である。両方について全16個の$v^2$係数を直接確認した。
+
+$v=v_\pm$に対して、次の十六行四列行列を元$w$から作る：
+\[
+ M_v[(c,d),b]=\sum_a v_a\bigl(w_{abcd}-i w_{bacd}\bigr).
+\]
+これは$ve-i ev$の全二次関係係数であり、$\ker M_v$はその関係を満たす$e$の全空間である。
+両$v$で$\operatorname{rank}M_v=2$となった。
+実際の非零二次minorを体の全六係数で固定し、二つの独立な核ベクトルに対する
+全32係数を掛け戻した。
+また、元対合$B_v=(w(v,e_b,v,e_d))$は階数二で、
+その二つの核ベクトルは$B_v$の核にも属することを直接確認した。
+従って
+\[
+ \ker M_v=\ker B_v.
+\]
+対称積$e\mapsto ve+ev$の実十六行四列行列の階数は三である。
+$v^2=0$なのでその核は正確に$Kv$となる。
+従って$e\in\ker B_v\setminus Kv$に対し
+\[
+ ve=i ev,\qquad ve+ev\ne0,
+ \qquad ve-ev=i(ve+ev).
+\]
+内在比率は正確に$i$である。
+
+全計算は三次有理体上のGaussian二次拡大で行い、全三$q$埋込みを含む。
+実反射$J$は次数付き同型で、両内在比率の非順序対を保存するため、
+残る三つの反射像でも同じ結論となる。
+これは有限体で比率を標本評価したものではない。
+中山スカラー$-i$の場合は全係数のGaussian共役により従う。
+\end{proof}
+
+\begin{corollary}\label{cor:first-I-diagonal-opposite-ratio-no-n1-hole}
+$n\ne-1,0,3$、$t(t^2-4)\ne0$の元主Pfaffian非零対角ASで、
+中山スカラー$+i$に対する反対の内在比率$-i$は存在しない。
+中山スカラー$-i$に対する反対比率$+i$も存在しない。
+\end{corollary}
+\begin{proof}
+$n\ne1$は定理\ref{thm:first-I-diagonal-minus-i-parent-allclosed-AS-exclusion}で証明済みである。
+本節の定理で$n=1$の穴が埋まり、Gaussian共役で反対符号にも従う。
+$n=0$の元分類は第124版の独立の定理として保持し、本系の対象には追加しない。
+\end{proof}
+
+固定証明書は
+\path{certificates/first_I_diagonal_n1_all_intrinsic_ratios_and_opposite_ratio_all_closed.json.gz}、
+検証器は
+\path{code/verify_first_I_diagonal_n1_all_intrinsic_ratios_and_opposite_ratio_glue.py}である。
+元内在比率atlasの全係数と、特殊値の元テンソル・二親関係行列・核・非零minor・階数を新再生する。
+特殊値の新計算は13532有理多項式積、還元前最高次数四、係数111bitである。
+元$n=1$全分類、算術的AS十分性、実反射による全点被覆、構成平面包含、
+旧反対比率排除は固定依存として保持し、旧計算全体を今回再実行したとはしない。
+一般$n$のその他の比率、親開$\Omega$の閉補集合、構成外主Pf零、他形式、全AS4は未完である。

@@ -1,0 +1,14 @@
+{
+  "status": "EXACT_QQ_CLEARED_COLUMN_INTEGER_POLYNOMIAL_MATRIX",
+  "normalized_input_sha256": "9edb15b3437fe3927d65f29f82779041b94b2e8e885d1a1d3bc9ed58432d7b6f",
+  "sources": 1608,
+  "targets": 14,
+  "source_key_definition": "normalized_original_Pf[sourcekey//12]*v[sourcekey%12]; sourcekey>=100000 means P*forms[sourcekey-100000]^2",
+  "entries": 616126,
+  "terms": 1396987,
+  "max_input_integer_coefficient_bits": 11,
+  "max_column_LCD_bits": 6,
+  "bytes": 28240288,
+  "scope": "Generic QQ(ell) only; normalized Pfaffians remove ell/ell+-1 units. Final original-frame map/localization still must be checked before theorem.",
+  "seconds": 12.775242938019801
+}

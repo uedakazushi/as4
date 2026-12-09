@@ -1,0 +1,175 @@
+\clearpage
+\section{一辺支持の行列成分：全特殊値と通常同型}
+\label{sec:scalar-quarter-edge-matrix-component-complete}
+一辺支持の全体分類に向け、ここでは明示した一つの成分を完全に扱う。
+射影と十二係数の座標を
+\[
+ U=\langle ac,ad,bc,bd,cd\rangle,\qquad
+ (C_{01},C_{02},C_{03},C_{04},C_{12},C_{13},C_{14},C_{23},C_{24},C_{34},C_{09},C_{18})
+ =(u_0,\ldots,u_{11})
+ \tag{QEM1}
+\]
+とする。$C$ は前節と同じ $D=\operatorname{diag}(I_5,-iI_6)$ による有理数係数表示である。
+対象成分は次の式で定義する。
+\[
+\begin{gathered}
+ u_1=u_3=u_5=u_6=u_8=u_9=0,\\
+ F=2u_0u_7+u_2u_4-2u_4u_{10}-2u_2u_{11}-4u_{10}u_{11}=0,\\
+ H_0=-\tfrac12(u_0u_7+u_2u_4)(u_2+u_4-2u_{10}-2u_{11})\ne0.
+\end{gathered}
+ \tag{QEM2}
+\]
+$W=\langle a,b\rangle$ とし、$M$ の列を $W$ の基底の像と解釈する。
+\begin{theorem}\label{thm:scalar-quarter-edge-matrix-component-complete}
+(QEM2)から生じる中山 $iI$ の正則対象は、正確に
+\[
+ A_M=\Bbbk\langle a,b,c,d\rangle/
+ \bigl([a,b],\ cw-M(w)c,\ dw-iM^{-1}(w)d\ (w\in W),\
+ dc-i\det(M)cd\bigr),
+ \tag{QEM3}
+\]
+ただし
+\[
+ \det M\ne0,\quad \det(I-M)\ne0,\quad
+ \det(M-iI)\ne0,\quad \det M\ne-i
+ \tag{QEM4}
+\]
+という族である。二つの表示が通常同型であるための必要十分条件は
+\[
+ M'\sim M\quad\text{または}\quad M'\sim iM^{-1}
+ \tag{QEM5}
+\]
+であり、$\sim$ は $GL_2$ 共役である。従って標準形は次の二種類となる。
+\begin{enumerate}
+\item 対角型：順序のない固有値組 $\{r,s\}$、$r,s\ne0,1,i$、$rs\ne-i$。
+さらに $\{r,s\}\sim\{i/r,i/s\}$ で割る。
+\item 非対角 Jordan 型：$rI+J$、$J_{12}=1$、$J^2=0$、
+$r\ne0,1,i$、$r^2\ne-i$。さらに $r\sim i/r$ で割る。
+\end{enumerate}
+次数付き自己同型群は、相異なる固有値では $\mathbb G_m^4$、
+スカラー行列では $GL_2\times\mathbb G_m^2$、非対角 Jordan 型では
+$\mathbb G_m^3\times\mathbb G_a$ である。
+それぞれ $rs=i$、$r^2=i$、$r^2=i$ の場合に限り、後述の位数二の成分が加わる。
+$-iI$ の族は係数共役で得られる。
+この定理は一辺支持の他の成分の網羅性を主張しない。
+\end{theorem}
+
+\begin{proof}[係数の全域と特異境界]
+完全巡回核は十二次元であり、(QEM1)の座標変換の行列式は $1048576$ である。
+\[
+ \begin{split}
+ P&=u_2-2u_{11}+i(u_4-2u_{10}),\\
+ Q&=u_2-2u_{11}-i(u_4-2u_{10}),\\
+ A&=u_4+2u_{11},\quad B=u_2+2u_{10},\quad
+ L=u_2+u_4-2u_{10}-2u_{11}
+ \end{split}
+ \tag{QEM6}
+\]
+と置く。$F=0$ 上で $H_0=-ABL/4$ である。
+$L=((1-i)P+(1+i)Q)/2$ なので $P,Q$ は同時には零にならない。
+$c,d$ の交換は成分を保ち、$(P,Q)\mapsto(iQ,-iP)$ と作用する。
+従って全体倍率も用いて、全候補を $Q=1$ に正規化できる。
+そのとき
+\[
+ M=\frac1Q
+ \begin{pmatrix}
+ -2(u_{10}+u_{11})+i(u_2-u_4)&-2iu_0\\
+ 2iu_7&-2(u_{10}+u_{11})-i(u_2-u_4)
+ \end{pmatrix},\qquad \det M=P/Q.
+ \tag{QEM7}
+\]
+これは $u_0=0$ を含む全 chart で有効である。
+
+逆写像を明示する。$M=(m_{jk})$、$\delta=\det M$ とし、
+\[
+ \begin{gathered}
+ S=-\tfrac14\operatorname{tr}M,\quad
+ \Delta=-\tfrac i2(m_{11}-m_{22}),\quad
+ D_0=\tfrac12(\delta+1),\quad E_0=\tfrac1{2i}(\delta-1),\\
+ T=\tfrac12(\Delta-D_0+E_0),\quad
+ u_{10}=\tfrac12(S-T),\quad u_{11}=\tfrac12(S+T),\\
+ u_2=2u_{11}+D_0,\quad u_4=2u_{10}+E_0,\quad
+ u_0=\tfrac i2m_{12},\quad u_7=-\tfrac i2m_{21}
+ \end{gathered}
+ \tag{QEM8}
+\]
+とする。この式は恒等的に $F=0,Q=1,P=\delta$ を満たす。
+(QEM7),(QEM8)が逆であることを、$F$ を法とする多項式恒等式で検証する。
+さらに
+\[
+ H_0=\frac{i(1-i)}{32}(\delta+i)\det(I-M)\det(M-iI).
+ \tag{QEM9}
+\]
+従って $H_0\ne0$ は(QEM4)の最後の三条件と同値である。
+
+$\delta=0$ でも使用できる関係基底は
+\[
+ [a,b],\quad cw-M(w)c,\quad wd+iM(dw)\quad(w=a,b),\quad dc-i\delta cd.
+ \tag{QEM10}
+\]
+ここで $M(dw)$ は列規約に従う $dM(w)$ を表す。
+この六列は行 $ab,ca,cb,ad,bd,dc$ に単位小行列を持つ。
+元の全十一関係列がこの基底で表示される等式を、任意の四行列成分について検証する。
+$H_0\ne0$ は元の交代行列の階数が少なくとも六であることを保証するので、
+この包含は全点で関係空間の一致になる。
+
+$\delta=0$ なら非零 $v\in\ker M$ を選べる。(QEM10)により
+\[
+ dc=cv=vd=0.
+ \tag{QEM11}
+\]
+五つの非零一次式 $d,c,v,d,c$ の隣接四積が関係空間に入るため、
+補題\ref{lem:no-relation-path}に反する。
+これは Jordan 型や行列零の場合も含み、domain 性を使わない全境界排除である。
+\end{proof}
+
+\begin{proof}[全正則値の存在]
+$\delta\ne0$ なら(QEM10)は(QEM3)と同じ関係空間になる。
+まず可換二変数多項式環 $\Bbbk[a,b]$ を $c$ で、自己同型 $M$ により Ore 拡大する。
+次に $W$ 上で $N=iM^{-1}$、$c$ 上で $c\mapsto i\delta c$ とする。
+$MN=NM=iI$ だから、これは先の Ore 拡大の可逆な次数付き自己同型である。
+もう一度 $d$ で Ore 拡大すれば(QEM3)を得る。
+従って全(QEM4)で四次元 AS 正則、Hilbert 級数 $(1-t)^{-4}$、二次 Koszul となる。
+完全巡回核からの非零トップテンソルも元の行列式で検証しており、
+本稿の規約で中山自己同型は $iI$ である。
+
+対称関係像の五方向の係数は $I-M$、$I+iM$、$1-i\delta$ である。
+(QEM4)により全て必要な階数を持つので、実対称次元は五、実交換子次元は一である。
+ここでの Ore 表示はこの族の正則性の証明であり、全分類への PBW 仮定の追加ではない。
+\end{proof}
+
+\begin{proof}[全同型と自己同型の成分]
+対称像の基点スキームは被約な直線 $\mathbb P(W)$ と二つの孤立点 $[c],[d]$ である。
+従って全次数付き同型は $W$ を保ち、$c,d$ を個別に保つか交換する。
+個別に保つ場合、$W$ 上の $G\in GL_2$ は $M\mapsto GMG^{-1}$ と作用し、
+$c,d$ の二つの非零倍率は自由である。
+交換すると $M\mapsto iM^{-1}$ となり、$cd$ の係数も逆数へ正しく移る。
+六関係空間の一致を両操作について普遍的に検証する。
+これで次数付き同型の必要十分条件を得る。
+通常同型の存在も、既述の Bell--Zhang の結果によって同じ条件に帰着する。
+Jordan 標準形から(QEM5)の二種類の表示が従う。
+
+交換しない自己同型群は $Z_{GL_2}(M)\times\mathbb G_m^2$ である。
+相異なる固有値、スカラー、非対角 Jordan 型の中心化群はそれぞれ
+$\mathbb G_m^2,GL_2,\mathbb G_m\times\mathbb G_a$ となる。
+交換する成分の存在条件は $M\sim iM^{-1}$ である。
+相異なる固有値では $rs=i$、または両固有値の二乗が $i$ となるが、
+後者で相異なると $rs=-i$ となって除外済みである。
+$\operatorname{diag}(r,s)$ で $rs=i$ の場合は、$a,b$ と $c,d$ の同時交換が
+位数二の切断を与え、群は $\mathbb G_m^4\rtimes C_2$ となる。
+スカラー型では $r^2=i$ の場合だけ $c,d$ の交換が加わり、
+$GL_2\times(\mathbb G_m^2\rtimes C_2)$ となる。
+Jordan 型では $r^2=i$ の場合だけ、$W$ 上の $\operatorname{diag}(1,-1)$ と
+$c,d$ の交換を組み合わせた位数二の切断がある。
+これは $\mathbb G_a$ の座標を符号反転し、$c,d$ の倍率を交換する。
+従ってこの場合は $(\mathbb G_m^3\times\mathbb G_a)\rtimes C_2$ である。
+\end{proof}
+
+検証器と証明書はそれぞれ
+\begin{quote}\small\ttfamily
+verify\_scalar\_quarter\_edge\_matrix\_component\_complete.py\\
+scalar\_quarter\_edge\_matrix\_component\_complete\_certificate.json
+\end{quote}
+である。有限標本からの一般化は使っていない。
+一辺支持の他成分と一般六辺の残余、他の基点配置は未解決であり、
+独立監査・新規性調査・全体分類も未完である。

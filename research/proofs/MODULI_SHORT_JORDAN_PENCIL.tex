@@ -1,0 +1,126 @@
+\subsection{平方零 Jordan 鉛筆の二つの係数源}
+\begin{theorem}\label{thm:moduli-short-jordan-pencil}
+半単純中山基底の導分に $I=E_{20}+E_{31},\ J=E_{21}$ があるとする。
+その半単純中山がスカラーなら基底は CY に限る。固定した鉛筆での CY 基底には
+六次元の既約係数源が二つあり、それらの全係数と $uI+vJ$ の全標識による
+逆 twist は、それぞれ十七次元成分 $Y_{956}$ と重み $0001$ の通常像閉包に入る。
+従ってこの Jordan 鉛筆を最大単冪 Lie 代数とする表から新成分は生じない。
+\end{theorem}
+\begin{proof}
+文字 $0,1,2,3=x,y,z,t$ の重みを $-1,-1,1,1$ とする。
+四次テンソルを巡回固有値 $q$ と重みで分け、各巡回軌道の辞書順最小語から
+巡回する順に係数 $1,q,\ldots$ を置く。$I,J$ の作用の同時核は、
+重み $0,2,4$ の順に $q=-1,1,\pm i$ でそれぞれ $(4,8,4),(4,6,6),(1,10,3)$、
+他は零である。核の座標は軌道を辞書順に取り、その上に積んだ二作用の行列を
+既約行階段形にして自由変数を順に単位ベクトルに取る。
+以下の縮約・Schur 方程式と六関係の全係数は
+\path{code/verify_moduli_short_jordan_pencil.py} が有理数体または $\mathbf Q(i)$ 上で検証する。
+
+重み零の係数を順に $p_0,p_1,\ldots$ とする。$xy$ 等による二文字縮約は
+重みからこの部分だけを見る。$q=\pm i$ なら $xy$ の縮約は $q p_0 z^2$。
+$q=1$ なら $yy$ の縮約は $-p_3 z^2/2$、これを零とした後 $yx,xy$ の縮約は
+$p_2 z^2,-(p_1+p_2)z^2$、これらを零とした後 $xx$ の縮約は $-p_0 z^2/2$。
+非零の純平方関係は許されず、全て消える。重み零を失うと残る語は $x,y$ を
+高々一文字しか含まず、$z,t$ を零とした商が二文字自由環になり指数成長する。
+$q=-1$ でも $yy,xy+yx,xx$ の順に同じ検査をすると、重み零には
+$-\mathrm{vol}$ だけが残る。自由環商の障害からその係数を一に規格化できる。
+
+正重みの係数を $a,b,c,d,e,f,g,h$ と $j,k,l,m$ とする。
+平坦化の六交代ブロックの行列式は $-4^6$ であり、その Schur 補は成分 $4h^2$ を持つ。
+$h=0$ の下で残る成分のイデアルは
+\[
+ (2c-b-e,\ 2g-f,\ 2k-df,\ af-e(b+e),\ e(2d+3f),\ f(2d+3f)).
+\]
+従って $j,l,m$ を自由として、被約階数六軌跡は
+\[
+ \mathrm{I}:\quad 2d=-3f,\quad af=e(b+e),\qquad
+ \mathrm{II}:\quad f=e=0
+\]
+という二源で尽きる。第一の二次式は座標 $a,f,e,b+e$ における行列式で
+既約、第二は線形であり、両者は相異なる六次元である。
+
+\paragraph{全係数での PBW}
+$P=k[z,t]$ とし、$[x,p]=X(p),\ [y,p]=Y(p)$ を定める二つのベクトル場を
+\[
+\begin{aligned}
+ (Xz,Xt)&=(-fz^2/2,\ ez^2+3fzt/2),\\
+ (Yz,Yt)&=((b+e)z^2/2+(d+f)zt,\ -az^2-(3b+e)zt/2-dt^2)
+\end{aligned}
+\]
+とする。残る関係は $[z,t]=0$ と
+\[
+ [x,y]=\tfrac12\{\operatorname{div}Y,x\}
+       -\tfrac12\{\operatorname{div}X,y\}+H,\qquad H=jz^2+lzt+mt^2.
+ \tag{JP}\label{eq:moduli-short-jordan-pbw}
+\]
+実際これらは交代ブロックを単位化した六列である。
+$L=\operatorname{div}Y,\ M=-\operatorname{div}X$ と置くと
+$[X,Y]=LX+MY$ は両枝の全係数で成立する。式
+\eqref{eq:moduli-short-jordan-pbw} を $[x,y]=Lx+My+H'$ と書けば
+$P[x;X]$ の自己同型 $\sigma|_P=1,\ \sigma(x)=x-M$ と
+$\sigma$-導分 $\delta|_P=Y,\ \delta(x)=-Lx-H'$ が得られる。
+$xp-px-X(p)$ への $\delta$ の作用が上の括弧の恒等式で消えるためである。
+従って全係数で二重の次数付き Ore 拡大となり、全次数で PBW、AS 正則である。
+階数六の反巡回テンソルの収縮が関係を張るのでこれが CY トップを与える。
+
+\paragraph{第一枝の二面への変形}
+$f\ne0$ では $X=zE,\ Y=(t-(b+e)z/f)E$ で、
+$E(z)=-fz/2$, $E(t)=ez+3ft/2$ である。
+$t$ に $z$ の倍数を加えて $E$ を対角化し、$y$ に $x$ の倍数を加えれば
+$X=zE,\ Y=tE$, $E=\alpha z\partial_z-3\alpha t\partial_t$, $\alpha\ne0$ となる。
+これらの基底変換は鉛筆の張る空間を保つ。
+$x,y$ に二つの一次式 $p,r\in P_1$ を加えると、式
+\eqref{eq:moduli-short-jordan-pbw} の $H$ は
+$\operatorname{div}((zr-tp)E)$ だけ変わる。
+$zr-tp$ は全二次式を動き、この発散は $z^2,zt,t^2$ 上で固有値
+$0,-4\alpha,-8\alpha$ を持つ。従って一般点で $H=H_0z^2$, $H_0\ne0$ としてよい。
+
+$E_s=\alpha z\partial_z+(-3\alpha+s)t\partial_t$ に取り換え、同じ発散形の括弧を用いる。
+任意の一次 $E_s$ で $[zE_s,tE_s]=(\operatorname{div}(tE_s))zE_s-
+(\operatorname{div}(zE_s))tE_s$ だから全て Ore 拡大である。
+一般点で $y'=y-H_0z/s$ と置けば、$z^2$ の発散固有値が $s$ なので $H$ は消える。
+$x,z$ の重みを零、$y',t$ の重みを一とするトーラスは全関係を保つ。
+その導分を $D_s$ とすると $I(x)=z,\ I(y')=t$ はなお導分で $D_s$ と可換である
+（$I$ に対応する上記二次式は $zt-tz=0$）。
+したがって $uI-vsD_s/H_0$ は固定基底で正則で特殊値 $uI+vJ$ を持つ。
+この導分の四分の一を指数化して twist すると、一般点は二面トーラスを保つ。
+指数は特殊値が冪零であるため $k[[s]]$ 上で定義できる。
+
+この二面での包含先は積補正成分 $Y_{956}$ 一つに絞れる。
+$X=z,U=x,Y=t,V=-y'$、$\beta=-3\alpha+s$ と置く。
+面倍率を除く前の式は、$a=\alpha,b=-\beta$ として
+\[
+ [U,X]=aX^2,\quad [V,Y]=bY^2,\quad [X,Y]=0,\quad
+ [X,V]=aYX,\quad [U,Y]=-bYX,\quad
+ [U,V]=D VX+F YU+cYX .
+\]
+最後の式で $D=-2\alpha-\beta,F=-\alpha-2\beta$、従って $F-D=a+b$。
+$I$ の指数による twist は $a,b$ に互いに逆の定数を加え、$D,F$ に同じ
+定数を加えるのでこの等式を保つ。二面倍率後は四つの混合式を $U,X$ 面から
+$V,Y$ 面への書換えで読んだとき、各右辺に同じ $q$ が掛かる。
+命題\ref{prop:moduli-torus-0011-cy-parabolic}の積補正族で
+$U'=X+\epsilon U,V'=Y+\epsilon V$, $A=1+a\epsilon$, $B=1+b\epsilon$,
+$r=qA,\ p=q/B,\ m=q(1+(D+a)\epsilon)$,
+$k=r+p-q-m+qc\epsilon^2$ と取る。
+同命題の展開で $(m-r)/(q\epsilon)\to D$, $(m-p)/(q\epsilon)\to D+a+b=F$、
+$(m+k-r-p+q)/(q\epsilon^2)=c$ となり、上の六関係が特殊値で得られる。
+
+\paragraph{第二枝の一文字への変形}
+$X=0$ なので基底は $k[x,z,t][y;\delta]$ である。
+$Y(z)=zL_0(z,t),\ Y(t)=Q(z,t)$ と書けば
+$\operatorname{div}Y=-L_0$、従って $\delta x=xL_0+H_1(z,t)$ である。
+$u\ne0$ とし $\lambda=v/u$ と置く。$\delta_s x=xL_0+H_1$,
+$\delta_s z=zL_0-sH_1$, $\delta_s t=Q$ で新たな多項式環の導分を定める。
+$D_s x=z+sx$, $D_s y=t+\lambda z$, $D_s z=D_s t=0$ はその Ore 拡大の導分である。
+実際 $D_s\delta_s x=(z+sx)L_0=\delta_s(z+sx)$、$z,t$ でも二作用は可換で
+$D_s y$ は多項式環内にある。特殊値が $uI+vJ$ の $uD_s$ によって同じ指数 twist を取る。
+一般点では $z+sx$ が $s$ 固有線で、$y,z,t$ は零の一般化固有空間である。
+この固有線だけを動かすトーラスは関係を保つ。実際 $D_s$ が関係を保つので
+その半単純部も保ち、二次語の固有値はこの一文字の個数を区別する。
+トーラスは twist と可換である。
+
+各既約源と標識平面の積上で六関係と $1-(uI+vJ)/4$ を使う関係射は
+全域で定義される。従って二つの開部での包含は $fH_0=0$ や $u=0$ も含め
+各枝全体に延びる。定理\ref{thm:moduli-torus-0011-complete}と
+系\ref{cor:moduli-torus-0001-complete}の既認定成分で結論を得る。
+\end{proof}

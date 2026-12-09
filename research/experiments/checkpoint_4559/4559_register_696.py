@@ -1,0 +1,22 @@
+from pathlib import Path
+import json,shutil
+slug='scalar_quarter_two_point_balanced_nondeg_form_I_discriminant_all_closed_AS_exclusion'
+cert=json.load(open('certificates/'+slug+'_certificate.json'));assert cert['status']=='PASS_ALLCLOSED_CUBIC_DISCRIMINANT_NO_TARGET_AS_REGULAR_ALGEBRAS'
+p=Path('research/CLAIMS.json');d=json.loads(p.read_text());assert len(d['claims'])==695
+pre='C-SCALAR-QUARTER-TWO-POINT-BALANCED-NONDEG-FORM-I-DISCRIMINANT-'
+deps=[pre+x for x in ['ALL-CLOSED-THREE-LINEAR-NECESSITIES','GENERIC-ORIGINAL-COMPLETE','CONSTRUCTED-NON-AS']]
+assert all(any(c['id']==v for c in d['claims']) for v in deps)
+d['claims'].append(dict(id='C-'+slug.replace('_','-').upper(),title='三次判別式曲線の全閉係数で対象AS正則代数を排除',statement='全閉r!=0,t0,x=r²+2/r,y=2r+r^-2で対象scalarNak±iAS代数なし。元15Q/全495Pfから実際の次数商を新規再現し、全初期・途中除算/pivot/座標分母/十三源正規化/二conic無限遠係数を保護する2829因子D（次数31793）を確定。反射q↦1/qとの共通不良因子Eは32既約因子・次数50、補因子とその逆数反転の非零61bit終結式で全QQ被覆を証明。既知空AS四因子を除く27因子では、非零有限体小行列と形式的Cramer帰納・既知一般階数上界から元九変数次数商が局所自由となり全六P²Li=0を閉共役値へ延長。例外q²−6q+1はQQ二次数体の全係数座標写像と正の階数小行列で実際の次数商1,9,30,48,29,30,32,35と全六P²Li=0を別証明。全28因子で生の三変数次数商1,3,5,7,4,4の局所自由性を同様に証明しP*conic所属を延長。二conicの無限遠係数とEのgcdはq−1のみ。長さ四有限平坦模型における元四次関係行列の220次小行列の一般消滅を全体へ延長し全閉P単元候補dimA4>=37>35。Frobeniusグラフにより全対象ASはP単元なので全排除。有限体零からQQ所属を推論していない。恒久統合native392.890592755秒PASS。',proof_status='proof_written',audit_status='pending',computation_status='passed',novelty_status='unsearched',dependencies=deps,issues=[],evidence=[dict(path='research/proofs/'+slug.upper()+'.tex',locator='QBGIDACX1–8: allclosed cover, formal local Cramer freeness, exact quadratic-field exception and finite-flat growth obstruction'),dict(path='code/verify_'+slug+'.py',locator='Fresh original source, complete unit-operation replay, positive finite minors with formal row labels and literal characteristic-zero quotient maps'),dict(path='research_inputs/'+slug+'.json',locator='Pinned proof/helpers/full factor inventory, all closed-factor minors and complete quotient coordinates'),dict(path='certificates/'+slug+'_certificate.json',locator=cert['status'])],limitations=['No assertion that the original closed candidate schemes are empty or reduced.','Full AS4 classification, other coefficient strata, independent audit and novelty remain open.']))
+p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+for name in ['as4_notes_ja_20261024_v1.tex','as4_paper_ja_20261024_v1.tex']:
+ p=Path(name);s=p.read_text();old='\\input{research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_DISCRIMINANT_ALL_CLOSED_THREE_LINEAR_NECESSITIES}';assert s.count(old)==1;p.write_text(s.replace(old,old+'\n\\input{research/proofs/'+slug.upper()+'}'))
+p=Path('as4_plan_ja_20261024_v1.tex');s=p.read_text();old='この曲線の全閉係数でも三一次必要性を証明し、$r^3=1,-1,-2,-1/2$ のAS対象を全排除した。残る特殊値の追加六一次必要性・網羅性、全閉対角係数、一般三係数と他配置へ進む。';assert old in s;p.write_text(s.replace(old,'この三次判別式曲線は全閉係数でAS対象を排除した。元の次数商の局所自由性、一つの二次数体上の計算、長さ四有限平坦模型での四次成長障害により全特殊値を被覆した。残る平面係数層、全閉対角係数、一般三係数と他配置へ進む。',1))
+msg='Formal696 proof/registration/integrated native COMPLETE (392.890592755s): ALL CLOSED cubic-discriminant curve has NO target scalarNak±i AS algebras. Full original quotient unit replay, 2829-factor/degree31793 D and 32-factor/degree50 reciprocal E cover, 27 positive-minor local Cramer lifts plus exact quadratic-field exception, 28 raw-small local lifts, finite-flat conic growth obstruction dimA4>=37. No closed candidate emptiness/reduced claim. Three matching PDFs pending; included TeX frozen for build4560. FullAS4/audit/noveltyOPEN.'
+p=Path('research/STATE.json');st=json.loads(p.read_text());st['last_checkpoint'].update(kind='formal696_native_complete_matchingPDF_pending',summary=msg,next_action='Finish4560 all3PDF build/QA QBGIDACX1–8 actual pages and continuations; refs stable/authorsblank/hboxes0,3,3. Main native4557 PASS, all696 source pins unchanged. Then complete checkpoint/push and continue independent remaining plane/diagonal/general-three-parameter research. '+st['last_checkpoint']['next_action']);st['migration_status'].update(local_repository='main696_native_complete_PDF_pending',local_exact_verification=msg);p.write_text(json.dumps(st,ensure_ascii=False,indent=2)+'\n')
+for name in ['README.md','research/TASKS.md','research/HANDOFF.md']:
+ p=Path(name);p.write_text('2026-11-02: '+msg+'\n\n'+p.read_text())
+out=Path('research/experiments/checkpoint_4559');out.mkdir(exist_ok=True)
+for idx in [4557,4559]:
+ for f in Path('work').glob(str(idx)+'_*'):
+  if f.is_file() and f.suffix in {'.py','.json','.txt'} and f.stat().st_size<3000000:shutil.copy2(f,out/f.name)
+print(msg)

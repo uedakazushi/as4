@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7306_actual_two_source_polynomial_completion_independent.py", line 6, in <module>
+    start=time.monotonic();ctx=fmpz_mpoly_ctx.get(('k','tau'),ordering='lex');k,t=S.symbols('k tau');pol=lambda text:ctx.from_dict(dict(S.Poly(S.sympify(text,locals={'k':k,'tau':t}),k,t,domain='ZZ').terms()));sf=[pol(x)for x in json.load(open('work/7172_fifteen_known_AS_unit_inventory.json'))['unit_factors']]
+                                                                                                                                                                                                                     ^^^^^^
+  File "/workspace/as4/work/7306_actual_two_source_polynomial_completion_independent.py", line 6, in <lambda>
+    start=time.monotonic();ctx=fmpz_mpoly_ctx.get(('k','tau'),ordering='lex');k,t=S.symbols('k tau');pol=lambda text:ctx.from_dict(dict(S.Poly(S.sympify(text,locals={'k':k,'tau':t}),k,t,domain='ZZ').terms()));sf=[pol(x)for x in json.load(open('work/7172_fifteen_known_AS_unit_inventory.json'))['unit_factors']]
+                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpz_mpoly.pyx", line 201, in flint.types.fmpz_mpoly.fmpz_mpoly_ctx.from_dict
+TypeError: cannot coerce coefficient '1' to fmpz

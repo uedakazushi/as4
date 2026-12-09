@@ -1,0 +1,66 @@
+{
+  "status": "PASS_GLOBAL_REPEATED_MARKED_PROJECTIVE_PLANE_ALL_CLOSED_PUNIT_EMPTY",
+  "projective_plane_extension": {
+    "all_three_homogeneous_coordinates_U_F_W": true,
+    "all_homogeneous_sources_rebuilt": true,
+    "homogeneous_P_and_15Phi_verified": true,
+    "all256_homogeneous_cyclic_coefficients": true,
+    "three_homogeneous_nilpotence_identities": true,
+    "split_linear_plane_embedding_inverse_U_F_W": true,
+    "V11_zero_infinity_fully_included": true,
+    "all_closed_projective_marked_plane_candidates_empty": true
+  },
+  "domain": "r unit, u/f/t arbitrary; V11=1; no D or K inversion",
+  "coefficient_parameterization": "h=r,x=r²+2/r,y=2r+r^-2",
+  "global_S": "3r³/2+(3r³+1)u",
+  "global_Z": "r³/2+(r³+1)u",
+  "all12_global_denominators_divide_r_cubed": true,
+  "closed_image_inverse": "f=V5,u=(6r²V6-3r²tV5-V4)/2",
+  "old_chart_dense_open_agreement": true,
+  "old_D_zero_boundary_entirely_covered": true,
+  "K_zero_entirely_covered": true,
+  "all256_global_original_cyclic_components": true,
+  "all15_global_original_border_Pfaffians_rebuilt": true,
+  "exact_P_factorization_and_ZP_identity": true,
+  "global_cubic_nilpotence_identity": "P³+4(r³+1)(t²-4)(tf+2rS)(Phi67+Phi9,10)²=0",
+  "all_closed_flat_closure_Punit_candidate_scheme_empty": true,
+  "regular_chart_subverification": {
+    "status": "PASS_UNIFORM_DOUBLE_REPEATED_MARKED_CHART_ALL_CLOSED_PUNIT_EMPTY_BY_P_CUBED_NILPOTENCE",
+    "all12_coordinates_from_fresh_original_auxiliary_cancellation": true,
+    "all_coordinate_denominators_divide_rD_cubed": true,
+    "domain": "r*(3r^3+1)!=0; allclosed s,f,t arbitrary",
+    "coefficient_parameterization": "x=r²+2/r,y=2r+r^-2,h=r repeated root",
+    "all256_original_cyclic_components": true,
+    "all15_original_border_Pfaffians_rebuilt": true,
+    "key_Phi_tails": [
+      [
+        6,
+        7
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "exact_BP_identity": "B*P=2r²D*(Phi67+Phi9,10)",
+    "exact_P_cubed_identity": "P³+4(r³+1)(t²-4)*(tf+2rs)*(Phi67+Phi9,10)²=0",
+    "all_closed_literal_marked_chart_candidates_empty": true,
+    "includes_cancelled_auxiliary_zero_xy_minus_t_squared_plus_one": true,
+    "r_cubed_minus_one_assumed_unit": false,
+    "r_cubed_plus_one_assumed_unit": false,
+    "all_original_double_root_candidates_exhausted": false,
+    "full_AS4_complete": false,
+    "seconds": 0.1573152549972292
+  },
+  "all_original_double_root_candidates_exhausted": false,
+  "full_AS4_complete": false,
+  "seconds": 0.554438464998384,
+  "scope": "Entire projective plane closure of literal repeated-root marked display for ALLrunit,t: global affine coordinates S3r³/2+D u,Zr³/2+K u, V12den divide r³, homogenized U,F,W yield split3plane, include D0/K0/oldauxA0 and V11zero infinity. Allclosed original Punit/rank6 candidates in this entire plane are empty, both Nak. Not full original double-root exhaustion.",
+  "input_sha256": "7f09a32268042acfce0adfa57326f6b859654b2f5c2cdd0a6d1c474cd5ab68af",
+  "pinned_files": 359,
+  "limitations": [
+    "Only the entire projective closure of the literal marked repeated-root plane; not all original double-root candidates.",
+    "Simple-root marked planes and candidates outside this closed plane require further analysis.",
+    "Full firstI/fullAS4 classification, independent audit and novelty remain open."
+  ]
+}

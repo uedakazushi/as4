@@ -1,0 +1,34 @@
+{
+  "status": "PASS_EXACT_ALL_TARGET_POLYNOMIALS_UNCHANGED_AND_TWO_INDEPENDENT_FINITE_SOURCE_SPAN_EQUALITIES",
+  "input": "work/6348_conditional_additional_L_module.bin",
+  "snapshot": "work/6363_conditional_exact_tau_weak_popov_module.bin",
+  "target_canonical_sha256": "70911bc276a64510ce8ebddde46f2accb2195a8f8ffdf6cd35c894f5191cda3a",
+  "reports": [
+    {
+      "k": 17,
+      "tau": 5,
+      "all_word_rows": 495,
+      "input_sources": 708,
+      "snapshot_sources": 693,
+      "input_rank": 466,
+      "snapshot_rank": 466,
+      "concatenated_rank": 466,
+      "all_target_polynomials_exactly_unchanged": true,
+      "seconds_total": 1.6832446639891714
+    },
+    {
+      "k": 19,
+      "tau": 7,
+      "all_word_rows": 495,
+      "input_sources": 708,
+      "snapshot_sources": 693,
+      "input_rank": 466,
+      "snapshot_rank": 466,
+      "concatenated_rank": 466,
+      "all_target_polynomials_exactly_unchanged": true,
+      "seconds_total": 3.3371040689817164
+    }
+  ],
+  "scope": "Exact target transport plus finite-point diagnostic for EVERY source column. Not a characteristic-zero membership, source-rank upper bound, or all-closed coefficient proof. Native exact polynomial column operations remain the characteristic-zero construction.",
+  "seconds": 3.3372233209956903
+}

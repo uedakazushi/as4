@@ -1,0 +1,33 @@
+{
+  "status": "PASS_COEFFICIENT_DOMAIN_NONUNIT_ROW_PROJECTION_EXACT_POLYNOMIAL_DIVISION_FULL_PARENT_RAW_BYTES_AND_INDEPENDENT_SYMPY",
+  "controls": [
+    {
+      "fixture": "nonunit_zero_fiber",
+      "full_parent_RAW_bytes_restored": true,
+      "target_plusone_rejections": 1,
+      "all_retained_values_independently_Sympy_equal": true
+    },
+    {
+      "fixture": "known_negative_powers",
+      "full_parent_RAW_bytes_restored": true,
+      "target_plusone_rejections": 1,
+      "all_retained_values_independently_Sympy_equal": true
+    },
+    {
+      "fixture": "zero_targets",
+      "full_parent_RAW_bytes_restored": true,
+      "target_plusone_rejections": 3,
+      "all_retained_values_independently_Sympy_equal": true
+    }
+  ],
+  "negative_controls": [
+    "nonexact_unknown_polynomial_division",
+    "both_directions_missing_trailer_1",
+    "both_directions_missing_trailer_8",
+    "wrong_child_SHA"
+  ],
+  "unknown_kplus2_never_declared_unit": true,
+  "closed_fiber_converse_failure_at_admissible_kminus2_tau7_explicit": true,
+  "uniform_positive_witness_same_coefficients": true,
+  "scope": "Small exact arithmetic and byte controls only. Real153-support nonunit row and whole actual parent byte inverse are separate."
+}

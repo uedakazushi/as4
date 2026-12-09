@@ -1,0 +1,43 @@
+\subsection{横断通常親の加法枝における $k^2-2k-1=0$ の排除}
+\label{subsec:first-i-direct317-additive-quadratic-empty}
+節\ref{subsec:first-i-ex311-ordinary-additive-ratio}の全係数横断チャートで
+$kj(k^2-1)(j^2-1)\ne0$ とする。二つの共役比率
+$k=1\pm\sqrt2$, $j=2-k$ のいずれでも元 AS は存在しない。
+
+\begin{proof}
+$H=a/A$, $s=u^2$ とし、$H=s$ は節\ref{subsec:first-i-strategy317-equal-scaled-parents-empty}
+で排除されている。$H\ne s$ とし、$K=\mathbb Q[k]/(k^2-2k-1)$ で計算する。
+節\ref{subsec:first-i-direct316-additive-rank-drop}の三行を解き、
+その四つの符号付き小行列式からなる方向ベクトルを $v$ とする。
+節\ref{subsec:first-i-direct315-finite-zero-parent}で表示した基準点 $O$ を用い、
+四つのアフィン座標は $O+w v/(uAa)$ と書ける。$w=0$ では
+節\ref{subsec:first-i-ex311-ordinary-additive-ratio}で元の主 Pfaffian が零であるため、
+$w$ は真の対象で非零である。
+
+元の残行 $14,21$ と $Q_0,\ldots,Q_5$ をこの直線に制限する。
+$w$ と既知単元を除き、$a=HA$ を代入して各項を整理すると、
+八行三列行列 $M\in K[s,H,d]^{8\times3}$ に対して
+\[
+                  M(W,R,1)^t=0,\qquad W=uA^2w,\qquad R=(uA)^3
+\]
+が必要である。実際、$u^n A^m a^r w^i$ を $a=HA$ の後
+$(uA^2w)^i(uA)^{m+r-2i}u^{n-i-(m+r-2i)}H^r$ と書ける。
+各行の共通単項因子を除くと、$i=1$ の項、$(uA)^3$ を持つ $i=0$ の項、
+残りの $i=0$ の項に分かれ、$u$ の残指数が偶数なので係数は $s,H,k,d$ の多項式となる。
+\path{code/first_I_ex313_additive_parent_table.py} はこの八行を元の親行と二次式から再構成する。
+係数を $K$ に移した後も $WR\ne0$ である。
+
+$sd\ne1$, $Hd\ne1$ なら三次小行列式は全て零である。
+$s,H,d,s-1,H-1,H-s,sd-1,Hd-1$ の因子だけを除いたこれらの小行列式から
+$1$ を得る百三十九段の $K$ 上の恒等式がある。
+$sd=1$ では $M$ の第一列と第三列の全ての二次小行列式が恒等的に零である。
+$R\ne0$ と行列方程式より第二列も両列の張る空間に属す。従って第一、第二列の二次小行列式は零であるが、
+$s,H,s-1,H-1,H-s$ だけを単元とする十九段の恒等式で $1$ が得られる。
+$Hd=1$ では第一列と第二列の全二次小行列式が恒等的に零となり、第三区分の座標は $1$ であるから
+第一、第三列の二次小行列式も零である。これらから同じ五単元を使う十六段の恒等式で $1$ が得られる。
+従って全閉点に矛盾し、共役な二つの埋め込みの双方で主張が従う。
+\end{proof}
+\path{certificates/first_I_direct317_additive_quadratic_empty.json.gz} は
+三つの計百七十四段を格納する。
+\path{code/verify_first_I_direct317_additive_quadratic_empty.py} は元の八行を再構成し、
+各整除の余り、各 $K$ 係数の一次結合、三つの最終定数を厳密に検証する。

@@ -1,0 +1,28 @@
+{
+  "status": "PASS_PROJECTED261_RAW_TOTAL_COEFFICIENT_DEGREE_AT_MOST_THREE_GLOBAL_COVECTOR_SPACE_ZERO",
+  "parent_rows": 269,
+  "child_rows": 261,
+  "parent_complete_bounded_global_basis_dimension": 8,
+  "deleted_words": [
+    17596749512704,
+    17592454610944,
+    8589934624,
+    16846864,
+    200704,
+    17596497854464,
+    131344,
+    2097169
+  ],
+  "deleted_coefficient_constraint_matrix_shape": [
+    80,
+    8
+  ],
+  "exact_QQ_constraint_rank": 8,
+  "child_characteristic_zero_bounded_dimension": 0,
+  "proof": "Extend any child raw degree<=3 global augmented covector by zero at the eight deleted words. Retained source and target entries are unchanged, so it belongs to the proved complete269row8dimensional QQ basis. Its deleted-coordinate coefficient vector vanishes; the exact80x8 coefficient restriction has rank8, hence the covector is zero. No nonunit inverse, AS domain or closed-fiber converse is used.",
+  "verified_projection_bindings": [
+    "work/7423_full_actual_seven_cubic_projection_inverse_binding.json",
+    "work/7438_full_actual_nonunit_domain_projection_inverse_binding.json"
+  ],
+  "scope": "Only raw total coefficient degree<=3 and current row deletion pipeline. Does not exclude other unit row normalizations, higher degrees, rational row relations, target membership or full classification."
+}

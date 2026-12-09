@@ -1,0 +1,89 @@
+{
+  "status": "FINITE_FIELD_DISCOVERY_ONLY",
+  "records": [
+    {
+      "gate": "H4",
+      "curve": 15,
+      "field_degree": 59,
+      "point": {
+        "prime": 1009,
+        "reflected_point": [
+          548,
+          410
+        ]
+      },
+      "extra_ratio_root": 333,
+      "E_rank": 3,
+      "kernel_dimension": 5,
+      "Q_degree4_rank": 59,
+      "target_augmented_rank": 59,
+      "P_nonzero": true,
+      "m1_nonzero": true,
+      "target_nonzero": true
+    },
+    {
+      "gate": "H4",
+      "curve": 38,
+      "field_degree": 154,
+      "point": {
+        "prime": 1013,
+        "reflected_point": [
+          37,
+          973
+        ]
+      },
+      "extra_ratio_root": 1001,
+      "E_rank": 3,
+      "kernel_dimension": 5,
+      "Q_degree4_rank": 59,
+      "target_augmented_rank": 59,
+      "P_nonzero": true,
+      "m1_nonzero": true,
+      "target_nonzero": true
+    },
+    {
+      "gate": "H6",
+      "curve": 15,
+      "field_degree": 56,
+      "point": {
+        "prime": 1019,
+        "reflected_point": [
+          492,
+          508
+        ]
+      },
+      "extra_ratio_root": 411,
+      "E_rank": 5,
+      "kernel_dimension": 3,
+      "Q_degree4_rank": 12,
+      "target_augmented_rank": 12,
+      "P_nonzero": true,
+      "m1_nonzero": false,
+      "target_nonzero": false
+    },
+    {
+      "gate": "H6",
+      "curve": 38,
+      "field_degree": 141,
+      "point": {
+        "prime": 1019,
+        "reflected_point": [
+          110,
+          803
+        ]
+      },
+      "extra_ratio_root": 732,
+      "E_rank": 5,
+      "kernel_dimension": 3,
+      "Q_degree4_rank": 12,
+      "target_augmented_rank": 12,
+      "P_nonzero": true,
+      "m1_nonzero": false,
+      "target_nonzero": false
+    }
+  ],
+  "limits": [
+    "Finite fields only;no characteristic-zero P*m1 membership or AS exclusion inferred.",
+    "H4 roots coincide with the third old ratio and have five-dimensional kernels;H6 roots differ and have marker-zero three-dimensional kernels."
+  ]
+}

@@ -1,0 +1,10 @@
+LIB "/workspace/as4-cas/root/usr/share/singular/LIB/jacobson.lib";
+ring r=(0,j),(u),dp;
+minpoly=j^2+1;
+matrix M[2][2]=u,j,0,u+1;
+list S=smith(M);
+print("SMITH_CONTROL");
+print(size(S));
+print(S[1]);print(S[2]);print(S[3]);
+print(S[1]*M*S[3]-S[2]);
+quit;

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "/workspace/as4/code/first_I_tzero_global_orbit_surface.py", line 65, in verify_global_orbit_surface
+    st=time.monotonic();actions=verify_full_normalizer(root);surface=verify_Punit_surface_and_invariants(root)
+       ^^^^
+NameError: name 'time' is not defined. Did you forget to import 'time'?

@@ -1,0 +1,167 @@
+\section{曲率零Jordan211と発散零導分}\label{sec:quadruple211-cy-derivation}
+残る$Q_0(-1)$の構造を明らかにし、二つの二次式型の全軌道を求める。
+以下のOre表示は標準的ねじり解除後の代数に対するものであり、元の中山自己同型への復元には既述のねじりを用いる。
+
+\begin{theorem}\label{thm:quadruple211-cy-derivation}
+$Q_0(-1)$の全対象は
+\[
+ k[a,b,c][u;\delta],\qquad uf=fu+\delta(f)
+\]
+であり、$\delta$は$k[a,b,c]$上の任意の斉次二次導分で
+\[
+ \partial_a\delta(a)+\partial_b\delta(b)+\partial_c\delta(c)=0
+\]
+を満たすもの全てである。この15次元の係数空間に追加の条件はない。
+
+全同型は次の作用の軌道である。
+$X=(b,c)^{\mathsf T},w=(x,y)^{\mathsf T},L\in\mathrm{GL}_2$とし、
+$P_K$を$a\mapsto a,X\mapsto wa+L^{\mathsf T}X$という多項式への代入とする。
+$q=\delta(a)$、$d=(\delta(b),\delta(c))^{\mathsf T}$に対して
+\[
+ q'=P_K(q),\qquad d'=L^{-\mathsf T}\bigl(P_K(d)-wq'\bigr)
+\]
+である。全自己同型はこの二式で$(q',d')=(q,d)$となる$L,w$と、任意の$\rho\ne0,p,v_1,v_2$からなる行列
+\[
+ \rho\begin{pmatrix}
+ 1&p&x&y\\0&1&0&0\\0&v_1&L_{11}&L_{12}\\0&v_2&L_{21}&L_{22}
+ \end{pmatrix}
+\]
+で尽くされる。
+
+$q$の全軌道は次の五型である。
+\[
+ bc+\kappa a^2,\qquad ac-b^2,\qquad b^2+\kappa a^2,\qquad ab,\qquad\kappa a^2.
+\]
+各$\kappa\in k$は同型不変であり、異なる型の間に同一視はない。
+\end{theorem}
+
+\begin{proof}
+全Schur解の自由係数は
+$c_1,c_2,c_{10},c_{16},c_{17},c_{19},c_{21},c_{23},c_{24},c_{25},c_{26},c_{27},c_{28},c_{30},c_{31}$である。
+六関係を固定可逆minorで規格化すると、$a,b,c$の可換関係と
+$uf-fu=\delta(f)$、$f=a,b,c$を得る。導分は具体的に
+\begin{align*}
+ \delta(a)&=c_{10}a^2+(c_{21}-c_{24})ab+(c_{26}-c_{25})ac
+             -c_{28}b^2-c_{30}bc-c_{31}c^2,\\
+ \delta(b)&=c_2a^2+(c_{17}-c_{10})ab+c_{23}ac
+             +c_{24}b^2+(c_{25}+c_{26})bc+c_{27}c^2,\\
+ \delta(c)&=-c_1a^2-c_{16}ab-(c_{10}+c_{17})ac
+             -c_{19}b^2-(c_{21}+c_{24})bc-c_{26}c^2
+\end{align*}
+となる。発散は恒等的に零である。
+この係数写像のrankは15であり、全二次導分18次元に対する発散写像のrankは3なので、全発散零導分を得る。
+実際の六関係空間の一致を検証したため、単なるHilbert級数の比較ではない。
+前の正則性定理が全係数での存在を保証する。
+
+全同型は$N$中心化群に限られる。
+全体スカラーを除くと$a$と$u$の対角係数は共に1で、$a,b,c$の変換は$P_K$の形となる。
+$u$に$pa+v_1b+v_2c$を加えても、基底環が可換なので導分は変わらない。
+$[u,P_K(b)]=P_K(\delta(b))$と$c$についての同式を解くと、定理の作用を得る。
+逆にこの作用の一致は全六関係を保ち、行列は可逆なので十分である。
+
+$q$を$a^2$、$a\langle b,c\rangle$、$\operatorname{Sym}^2\langle b,c\rangle$に分ける。
+最後の二次形式のrankが2なら、$w$で一次部を消し、$L$で$bc$へ移す。
+残る$a^2$係数が$\kappa$である。
+rankが1で、その核方向への一次部が非零なら、平方完成と線形変換で$ac-b^2$へ移せる。
+核方向への一次部が零なら$b^2+\kappa a^2$となる。
+rankが0なら、一次部が非零の場合は$ab$、零の場合は$\kappa a^2$となる。
+各正規形の安定化群を調べると$\kappa$は変わらない。
+これで全型とその分離を得る。
+\end{proof}
+
+\begin{theorem}\label{thm:quadruple211-cy-conic-orbits}
+$q=bc+\kappa a^2$の全導分は、一意に
+\[
+ \delta(a)=bc+\kappa a^2,\qquad
+ \delta(b)=-\kappa ab+\partial_c H,\qquad
+ \delta(c)=-\kappa ac-\partial_b H
+\]
+と書ける。ここで
+\[
+\begin{split}
+ H={}&a^2(D_1b+D_2c)+a\left(\tfrac U2b^2+Bbc+\tfrac V2c^2\right)\\
+    &+\tfrac C3b^3+Eb^2c+Fbc^2+\tfrac T3c^3
+\end{split}
+\]
+であり、$a^3$係数は零に取った。
+全同一視は次の二作用で生成される。
+\[
+\begin{array}{c|rrrrrrrrr}
+ &D_1&D_2&E&F&U&V&C&T&B\\\hline
+ \text{重み}&1&-1&1&-1&2&-2&3&-3&0
+\end{array}
+\]
+すなわち$r\in k^*$による各係数の$r^{\text{重み}}$倍と、
+\[
+ \sigma:(D_1,D_2,E,F,U,V,C,T,B)mapsto
+ (-D_2,-D_1,-F,-E,-V,-U,-T,-C,-B)
+\]
+である。
+
+これを有限同一視だけの正規形にするには、順序付きの対
+\[
+ (D_1,D_2),\quad(E,F),\quad(U,V),\quad(C,T)
+\]
+を使う。全対が零なら$B\sim-B$だけが残る。
+そうでなければ、最初の非零対の正重み側を1にする。
+その重みを$d\in\{1,2,3\}$、負重み側の値を$v$とすると、残る全同一視は
+\[
+ r^d=1\text{ を満たす重み作用},\qquad
+ v\ne0\text{ の場合の }r^d=-1/v\text{ を満たす }r\cdot\sigma
+\]
+だけである。従ってこれは有限個の明示的正規形族と有限同一視による完全分類である。
+
+全自己同型は前定理の行列で$w=0$とし、
+$L=\operatorname{diag}(r,r^{-1})$またはその右に交換行列を掛けたもののうち、上の九係数を固定するもの全てである。
+$\rho,p,v_1,v_2$は自由である。
+\end{theorem}
+
+\begin{proof}
+発散条件を満たす基準導分を引けば、$(b,c)$方向の発散零ベクトル場となるため、斉次三次のHamiltonian $H$を持つ。
+$a^3$を除けば一意である。
+$q$の全安定化群は$w=0$、$L=\operatorname{diag}(r,r^{-1})$とその交換との積である。
+導分への作用を代入すると$H'=H(a,L^{\mathsf T}X)/\det L$となる。
+これが表示した重みと対合を与える。
+
+最初の非零対の正側が零なら$\sigma$を用い、正側を非零にする。
+代数閉体上で$r$を選んで正側を1へ移せる。
+対角変換がこの条件を保つには$r^d=1$が必要十分である。
+交換後に正側は$-v$となるので、再び1へ戻せる場合と条件は$v\ne0,r^d=-1/v$である。
+前の対の零条件は両作用で保たれるので、これ以外の同一視はない。
+同じ固定条件が全自己同型を与える。
+\end{proof}
+
+\begin{theorem}\label{thm:quadruple211-cy-parabola-orbits}
+$q=ac-b^2$の全同型類は、次の八パラメータの正規形で尽くされる。
+\begin{align*}
+ \delta(a)&=ac-b^2,\\
+ \delta(b)&=D_2a^2+Bab+Vac+Eb^2+(2F-1)bc+Tc^2,\\
+ \delta(c)&=-D_1a^2-Uab-Bac-Cb^2-2Ebc-Fc^2,\qquad E=2V.
+\end{align*}
+全同一視は$(D_2,U,V,T)$の同時符号反転だけであり、$D_1,B,C,F$は不変である。
+従って軌道集合は$k^8/C_2$である。
+
+全自己同型は前定理の一般行列で$w=0$、$L=\operatorname{diag}(\eta,1)$、$\eta\in\{1,-1\}$とし、
+$\eta=-1$は$D_2=U=V=T=0$の場合だけ許す。
+$\rho,p,v_1,v_2$は自由である。
+\end{theorem}
+
+\begin{proof}
+表示の九係数を自由とすると、発散零条件を満たす全導分を得る。
+$q$の全安定化群は
+\[
+ b\mapsto\eta b+xa,\qquad
+ c\mapsto c+2\eta xb+x^2a,\qquad\eta^2=1
+\]
+である。導分の全作用を計算すると、九係数のうち
+\[
+ E'-2V'=\eta(E-2V+3x)
+\]
+となる。従って$x=(2V-E)/3$により、必ず$E=2V$へ移せる。
+この切断を保つには$x=0$が必要であり、残る$\eta=-1$は
+$D_2,U,V,T$だけを符号反転する。
+全作用とこの大域的な切断の式は厳密に検証した。
+これで全同一視と全安定化群を得る。
+\end{proof}
+
+残る二次式型$b^2+\kappa a^2,ab,\kappa a^2$の全導分軌道は、次の課題である。

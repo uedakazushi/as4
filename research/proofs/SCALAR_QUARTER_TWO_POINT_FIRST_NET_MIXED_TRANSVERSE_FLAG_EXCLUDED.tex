@@ -1,0 +1,136 @@
+\clearpage
+\section{二点支持の第一平面型における二座標横断旗の排除}
+\label{sec:scalar-quarter-two-point-first-net-mixed-transverse-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-first-net-mixed-transverse-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一で、有限基点の被約支持が $b,c$ の二座標点であるとする。
+平面 $a=0$ への制限が $N_1=\langle bd,cd,bc+d^2\rangle$ で、
+$U\cap aV=\langle ac,a(d-b)\rangle$ となる対象は存在しない。
+\end{theorem}
+\begin{proof}[全グラフと二つの判別式]
+全六グラフ係数を
+\[
+ bd+\alpha a^2+\beta ab,\quad cd+\gamma a^2+\delta ab,
+ \quad bc+d^2+\epsilon a^2+\zeta ab
+ \tag{Q2M1}
+\]
+とする。
+$b,d$ への同時 $za$ 加算は係数対を
+\[
+ (\alpha,\beta)\mapsto(\alpha+\beta z+z^2,\beta+2z),\quad
+ (\gamma,\delta)\mapsto(\gamma+\delta z,\delta),\quad
+ (\epsilon,\zeta)\mapsto(\epsilon+\zeta z+z^2,\zeta+2z)
+ \tag{Q2M2}
+\]
+と移す。
+$z=-\beta/2$ により全対象は
+\[
+ U(t,v,w,x,y)=\langle ac,a(d-b),bd+ta^2,cd+va^2+wab,bc+d^2+xa^2+yab\rangle
+ \tag{Q2M3}
+\]
+で表される。
+平面外の $a=1$ では $c=0,d=b=s$ となり、追加基点の条件は
+\[
+ s^2+t=v+ws=s^2+x+ys=0.
+ \tag{Q2M4}
+\]
+以下の二式を置く。
+\[
+ K=tw^2+v^2,\qquad\Delta=w(x-t)-vy.
+ \tag{Q2M5}
+\]
+$w\ne0$ なら(Q2M4)に共通根がある条件は $K=\Delta=0$ である。
+$w=0,v\ne0$ なら追加基点はなく、$K\ne0$ である。
+$w=v=0$ の場合、$y\ne0$ なら共通根がない条件は
+$ty^2+(x-t)^2\ne0$、$y=0$ なら $x\ne t$ である。
+
+残余対角変換は $a$ の相対倍率 $h$ によって
+\[
+ (t,v,w,x,y)\mapsto(h^2t,h^2v,hw,h^2x,hy)
+ \tag{Q2M6}
+\]
+と作用する。
+従って全有限二点支持対象は次の六範囲で覆われる。
+\[
+\begin{array}{c|c|l}
+ \text{範囲}&(t,v,w,x,y)&\text{条件}\\\hline
+ A&(t,v,w,x,y)&K\Delta\ne0\\
+ B&(-v^2,v,1,x,y)&x+v^2-vy\ne0\\
+ C&(t,v,1,t+vy,y)&t+v^2\ne0\\
+ D&(t,1,0,x,0)&t,x\in\Bbbk\\
+ E&(t,0,0,x,1)&L=t+(x-t)^2\ne0\\
+ F&(t,0,0,t+1,0)&t\in\Bbbk
+\end{array}\tag{Q2M7}
+\]
+実際、$K=0,\Delta\ne0$ では必ず $w\ne0$ なので $w=1$ にできて $B$ になる。
+$\Delta=0,K\ne0$ では $w\ne0$ が $C$、$w=0$ が $D$ になる。
+$K=\Delta=0$ の有限対象では $w=v=0$ が必要であり、$y\ne0$ が $E$、$y=0$ が $F$ になる。
+\end{proof}
+
+\begin{proof}[全六核と第一の被覆恒等式]
+全十一方向・五十五交代係数の巡回制約を $M$ とする。
+六範囲に対する多項式核行列 $N$ の行数と指定核小行列式は
+\[
+\begin{array}{c|rrrrrr}
+ &A&B&C&D&E&F\\\hline
+ \dim\ker M&1&2&3&3&5&5\\
+ \det N_*&1&1&8&8&32&32
+\end{array}\tag{Q2M8}
+\]
+となる。
+これらの核の完全性を保証する制約小行列式を以下に示す。
+$A$ の五十四次小行列式は $256K\Delta^2$、
+$B$ の五十三次小行列式は $(32-32i)(x+v^2-vy)^3$ である。
+
+$C$ では $k=t+v^2,\ell=tv+ky$ と置くと、二つの五十二次小行列式は
+\[
+ m_1=-16ik^2(\ell-k),\qquad m_2=(-16-16i)k^2\ell,
+ \qquad\frac{m_1}{16i}+\frac{m_2}{-16-16i}=k^3.
+ \tag{Q2M9}
+\]
+従って $k\ne0$ の全範囲を覆う。
+$D$ の二つの五十二次小行列式は
+\[
+ m_1=-16i(x-1),\qquad m_2=(-16-16i)x,
+ \qquad\frac{m_1}{16i}+\frac{m_2}{-16-16i}=1.
+ \tag{Q2M10}
+\]
+従って全 $t,x$ で核は正確に三次元となる。
+\end{proof}
+
+\begin{proof}[最後の二境界の全値被覆]
+$E$ では
+\[
+ f=x^2-tx+t,\quad g=t(x-t),\quad L=f-g=t+(x-t)^2
+ \tag{Q2M11}
+\]
+と置く。
+二つの五十次小行列式は $m_0=if^3/2$ と $m_1=(1+i)g^3/2$ である。
+二項展開により
+\[
+ \frac{2m_0}{i}(f^2-5fg+10g^2)
+ -\frac{2m_1}{1+i}(10f^2-5fg+g^2)=L^5.
+ \tag{Q2M12}
+\]
+従って有限二点支持条件 $L\ne0$ の全範囲で少なくとも一方が非零であり、
+核は正確に五次元である。
+$f=0$ や $g=0$ の曲線を未処理の例外として残さない。
+
+$F$ では二つの五十次小行列式が $m_0=i(t+1)^3/2$、$m_1=(1+i)t^3/2$ となり、
+\[
+ \frac{2m_0}{i}(1-3t+6t^2)
+ -\frac{2m_1}{1+i}(10+15t+6t^2)=1
+ \tag{Q2M13}
+\]
+を満たす。
+従って $t=0,-1$ を含めた全値で核は正確に五次元である。
+
+以上の小行列式は定数基準行列による三角ブロック分解で再計算し、
+$MN^{\mathsf T}=0$ と(Q2M8)も厳密に検証する。
+全六核上で、正確な対称射影次元五に必要な六三次式 $H_j$ は全て恒等的に零となる。
+従って全六範囲に対象はなく、全グラフの被覆から定理が従う。
+中山 $-iI$ は係数共役で従う。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_first\_net\_mixed\_transverse\_flag\_excluded.py}である。
+独立監査と新規性調査は未了である。
+第一平面型の最後の横断方向族、第二・第三平面型、平面交差次元一、一点支持および他の大域層は未完了である。

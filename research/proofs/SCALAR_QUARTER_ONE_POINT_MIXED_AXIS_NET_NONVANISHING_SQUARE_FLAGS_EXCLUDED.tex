@@ -1,0 +1,69 @@
+\clearpage
+\section{一点混合軸ネットの支持点で消えない平方旗}
+\begin{theorem}\label{thm:scalar-quarter-one-point-mixed-axis-net-nonvanishing-square-flags-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持、
+平面制限 $D_1=\langle c^2,d^2,b(c+d)\rangle$ とする。
+$U\cap aV=\langle a^2,a\ell\rangle$ において $\ell$ が平面の支持点 $[1:0:0]$ で非零となる全持ち上げは、
+目標 AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+$D_1$ を保存する変換として
+$c\mapsto Cc,d\mapsto Cd,b\mapsto Bb+X(c-d)$、$BC\ne0$ を使える。
+$\ell$ の $b$ 係数は非零なので、非零倍で $\ell=b+rc+sd$ とする。
+$b$ の shear で $c-d$ 成分を消すと、$\ell=b+\lambda(c+d)$ となる。
+$\lambda=0$ なら $\ell=b$、非零なら $b$ と $c,d$ の独立な非零倍で $\ell=b+c+d$ となる。
+従ってこの二旗で全てが覆われる。
+
+全グラフの三式は $c^2+uac+vad,d^2+wac+xad,b(c+d)+yac+zad$ と書ける。
+$c\mapsto c-ua/2,d\mapsto d-xa/2$ により $u,x$ を消し、さらに
+$\ell=b$ では $b\mapsto b-ya$、$\ell=b+c+d$ では $b\mapsto b-(y+(u+x)/2)a$ とすると、
+最後の $ad$ 係数を $z-y$ として
+\[
+ B_\ell(v,w,z)=\langle a^2,a\ell,c^2+vad,d^2+wac,b(c+d)+zad\rangle
+                                                               \tag{Q1MN-1}
+\]
+になる。全て基底変換の行列式一で空間の一致を保つ。
+$\ell=b$ では対角変換により $(v,w,z)\mapsto(Av/C,Aw/C,Az/B)$ となる。
+前二係数の同一重みと最後の独立重みから、六模型
+\[
+ (1,t,\epsilon),\quad(0,1,\epsilon),\quad(0,0,\epsilon),
+ \qquad t\in k,\quad\epsilon=0,1                            \tag{Q1MN-2}
+\]
+が全係数を覆う。
+$\ell=b+c+d$ では $b,c,d$ を共通に $C$ 倍し、三係数が共に $A/C$ 倍される。
+従って四模型
+\[
+ (1,t,z),\quad(0,1,z),\quad(0,0,1),\quad(0,0,0)             \tag{Q1MN-3}
+\]
+で全係数を覆う。
+全て $a^2$ を含み、$a=0$ への制限が $D_1$ なので、被約基点は常に一点である。
+
+完全巡回核の次元と非零小行列式は次の通りである。
+\[
+\begin{array}{c|c|r|r|l}
+ \ell&(v,w,z)&n&\det N_0&\det M_0\\\hline
+ b&(1,t,0)&5&8&-256\mathrm i\\
+ b&(1,t,1)&3&1&384\mathrm i\\
+ b&(0,1,0)&5&4&256\\
+ b&(0,1,1)&3&1&-384\mathrm i\\
+ b&(0,0,0)&5&1&256\\
+ b&(0,0,1)&3&1&-256\\
+ b+c+d&(1,t,z),\ z\ne0&1&1&(-8192-8192\mathrm i)z\\
+ b+c+d&(1,t,0)&2&2&-4096-4096\mathrm i\\
+ b+c+d&(0,1,z),\ z\ne0&1&1&(8192+8192\mathrm i)z\\
+ b+c+d&(0,1,0)&2&4&4096-4096\mathrm i\\
+ b+c+d&(0,0,1)&1&1&-16384-16384\mathrm i\\
+ b+c+d&(0,0,0)&2&1&-4096-4096\mathrm i
+\end{array}                                                       \tag{Q1MN-4}
+\]
+表の $t$ は全域で自由である。二つの $z=0$ 境界を別の完全核で扱うので、
+一般係数域だけを確認したものではない。
+全十二完全核で、対称ブロックの Pfaffian 根基からの六成分 $H$ は恒等零となる。
+必要条件 $H\ne0$ に反するため、全グラフが排除される。
+\end{proof}
+検証器は十二完全核、全小行列式、全座標正規化と係数作用を再計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_mixed\_axis\_net\_}
+\newline\texttt{nonvanishing\_square\_flags\_excluded.py}
+\par
+残る平方旗は $\ell=c+kd$（$d$ は $c,d$ の交換で含む）の一係数族である。
+平方なし旗、独立監査、新規性と全体分類も未完了である。

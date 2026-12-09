@@ -1,0 +1,32 @@
+\begin{lemma}\label{lem:moduli-connected-marking}
+$B$ の次数付き自己同型群を $G$ とする。半単純な非スカラー元 $g\in G^\circ$ による
+右 twist $B^g$ は非自明な射影トーラスを持つ。特に $g$ の射影位数が素数
+$p$ で、$B^g$ の射影自己同型群が有限なら、$p$ は $|\pi_0(G)|$ を割る。
+\end{lemma}
+\begin{proof}
+連結線形代数群の半単純元は極大トーラスに属する。このトーラスは一様倍率を含み、
+$g$ がスカラーでなければ射影像が正次元である。
+斉次元 $x$ に対する右 twist の積は $x\,g^{\deg x}(y)$ である。トーラスの各元は $g$ と可換で次数と元の積を保つので、$B^g$ の自己同型となる。
+射影位数が $p$ なら $g^p$ はスカラーであり $G^\circ$ に入る。
+$g$ の成分群での像が自明なら前半に反するので、その位数は $p$ である。
+\end{proof}
+
+\begin{corollary}\label{cor:moduli-three-two-commutators}
+真の中山が位数三で有限射影群を持つ点の逆 twist 基底 $B=A^{\nu^2}$ は、
+CY 二交換子層には存在しない。より一般に、この二交換子層の全係数で、
+射影位数が奇数の自己同型による右 twist の射影群は正次元である。
+\end{corollary}
+\begin{proof}
+$g$ の奇数乗がスカラーなら、標数零で $g$ は半単純である。
+非共有 Segre 表の $Q_q$ は $q\ne-1$ で成分群が $C_4$、$q=-1$ では二平面の交換 $C_2$。
+孤立型 $N_1,N_2$ では、各々二平面の交換または一つの符号が順序二の剰余を与え、
+その核は明示された三角・対角行列の連結群である
+（分類稿 \texttt{CY\_TWO\_COMMUTATORS\_DISJOINT\_SEGRE} の全群表示）。
+Veronese の (VM1) は $\mathbb G_m^2\times\mathbb G_a$。
+混合階数二の全群表 \texttt{prop:cy-veronese-mixed-ranktwo-all-aut} では
+$t=-1,\eta=0$ の反対角成分だけが非連結で、二乗で対角成分に入る。
+他の全行は連結である。よって全表で $\pi_0(G)$ は二群であり、任意の奇数射影位数の元は
+$G^\circ$ に入る。スカラーなら twist の関係は不変で各表の射影群は正次元であり、
+非スカラーなら前補題を適用できる。位数三では定理\ref{thm:moduli-three-central}
+の通り $g=\nu^{-2}$ で復元するので結論を得る。
+\end{proof}

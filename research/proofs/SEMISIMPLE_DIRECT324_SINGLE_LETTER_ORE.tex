@@ -1,0 +1,67 @@
+\section{トップに一度現れる直線と三次元斜多項式基底}
+\label{sec:direct324-single-letter-ore}
+
+\begin{theorem}\label{thm:direct324-single-letter-ore}
+次数一空間の分解 $U\oplus kt$ ($\dim U=3$) を指定する。
+四次トップ $w$ がちょうど一個の $t$ を含む語からなる目標対象は、三生成元二次 AS 正則代数
+$B$（大域次元三）と任意の $\sigma\in\Aut_{\gr} B$ による斜多項式拡大 $B[t;\sigma]$ で尽きる。
+本稿の巡回規約で $B$ の三次トップを $f$、そのねじりを $(\theta_B\otimes 1^2)\tau f=f$ と定めると、
+四次の中山行列は $M\oplus\delta$ であり、
+\[
+ M=\sigma\theta_B,\qquad M^{\otimes3}f=\delta^{-1}f,\qquad
+ A=B[t;M\theta_B^{-1}].                                      \tag{SL1}
+\]
+分解を保つ同型は $M$ を運ぶ $B$ 間の同型と $t$ の非零倍率に一致し、
+分解を保つ自己同型群は $C_{\Aut_{\gr}B}(M)\times\mathbb G_m$ である。
+特に $\delta$ が $M$ の固有値に現れなければ、指定した単純固有値を保つ通常同型についてもこの判定が成り立つ。
+\end{theorem}
+
+\begin{proof}
+$t$ だけを拡大するトーラスはトップ直線を保つので、二次収縮空間を保ち $A$ に作用する。
+中山行列はこの作用と可換し $M\oplus\delta$ の形である。
+$t$ が先頭の項を $tf$ と書く。$-((M\oplus\delta)\otimes1^3)\tau w=w$ により
+$M^{\otimes3}f=\delta^{-1}f$ であり、$w$ は次の和に等しい。
+\[
+ \sum f_{ijk}\bigl(t x_i x_j x_k-M(x_k)t x_i x_j
+       +M(x_j)M(x_k)t x_i-\delta^{-1}x_ix_jx_k t\bigr).
+\]
+$f$ の左・右端一文字による収縮空間を $F_1,F_2\subset U^2$、
+最初・最後の一文字の最小支持を $E_1,E_2\subset U$ とする。$U^2=U^{\otimes2}$ と略記する。
+それぞれ $M^{\otimes2}$、$M$ が保ち、$\dim E_i=\dim F_i$ である。
+$2|2$ 収縮行列は $U^2$ と $Ut+tU$ を結ぶ二ブロックだけを持つ。
+一方の $U^2$ 側の行空間も他方の $U^2$ 側の列空間も $F_1+F_2$ である。
+従って全階数六より $\dim(F_1+F_2)=3$ となる。
+
+片側だけの退化は起こらない（\cite[Lemma~1.10]{IS18} の三次の場合）。
+実際 $\dim F_1=3$, $E_2=W\subsetneq U$ なら $F_2\subset F_1\subset UW$ なので
+$f\in F_2 W\subset UW^2$ となる。再度収縮して $F_2\subset F_1\subset W^2$ より $f\in W^3$ となり矛盾する。
+左右を交換しても同じである。両方とも退化すれば、純関係は $E_1U+UE_2$、
+混合関係は $tE_1+E_2t$ に入る。$E_1+E_2$ が真の部分空間なら、これを含む平面を零にして自由二生成商を得る。
+$E_1+E_2=U$ なら $E_1\subset kx+ky$, $E_2\subset ky+kz$ と取れる。
+$y$ を零にすると、さらに $k\langle x,z,t\rangle/(x^2,xz,z^2,zt,tx)$ へ全射する。
+$ttt,tzx$ の任意の連結は異なる正規語である。いずれも多項式増大に反する。
+
+従って $F_1=F_2$ は三次元であり、$R_{ij,k}=f_{ijk}, L_{ij,k}=f_{kij}$ はともに列階数三を持つ。
+一意の $\theta\in\mathrm{GL}(U)$ で $L=R\theta^{\mathsf T}$、すなわち $(\theta\otimes 1^2)\tau f=f$ である。
+一意性から $M\theta=\theta M$、三回巡回して $\theta^{\otimes3}f=f$ だから $M,\theta$ は $B=T(U)/(F_1)$ の自己同型を定める。
+上の四項の和を右から二文字収縮した混合関係は
+$\sum_k(f_{kij}t x_k-f_{ijk}M(x_k)t)$ であり、ちょうど $t\theta(x_k)-M(x_k)t$ の張る空間を与える。
+従って二次表示が式 (SL1) に一致する。特に $t$ は両側正則・正規である。
+
+Ore 自由基底から $H_B(z)=(1-z)H_A(z)=(1-z)^{-3}$ である。
+$U,t$ の個数で二重次数付けした $A$ の最小 Koszul 解消の $t$ 次数零部分は完全な最小 $B$ 解消である。
+その Betti 数は $1,3,3,1$ となる。実際、三次の純部分は $w$ の $t$ による収縮 $f$ が張り、
+四次には純部分がない。$B^!$ の次数 $(1,2),(2,1)$ の積対合は $f$ の両収縮の階数が三なので完全であり、
+$B^!$ は Frobenius、従って $B$ は三次元 AS 正則である。
+
+逆に三生成元二次 AS 正則基底の斜多項式拡大は Koszul AS 正則で次元が一つ上がる
+（\cite[\S3]{SG}）。そのトップの $t$ 次数は一である。例えば $B$ の線型解消の Ore 拡大の
+mapping cone で、解消の第四項は $B$ の第三項に $t$ の次数を加えて得る。
+上の順方向をこの拡大に適用すれば $f$ は $B$ のトップを張り、$t$ の両側正則性から $M=\sigma\theta_B$ となる。
+
+標識を保つ同型は生成元への制限から $(B,\sigma)$ 間の同型と $t$ の倍率に一致する。
+三次トップの一意性により $B$ の同型は $\theta_B$ を運ぶから、$\sigma$ の比較は $M$ の比較と同値である。
+$\delta$ が $M$ の固有値に現れなければ、$kt$ と $U$ は中山行列の一次分解から復元される。
+各基底の所定の標識は、三行三列の可逆行列 $M$ の共役型、二次関係の保存、三次トップ上の指標で指定できる。
+二代表の比較は $XM=M'X$、関係保存、$\det X\ne0$ の連立条件である。
+\end{proof}

@@ -1,0 +1,45 @@
+\clearpage
+\section{スカラー四分の一巡回型の全変数支持}
+\label{sec:scalar-quarter-full-variable-support}
+\begin{theorem}\label{thm:scalar-quarter-full-variable-support}
+中山自己同型が $\pm iI$ の四生成元 AS 正則対象について、実対称射影 $U$ は
+どの真部分空間 $W\subsetneq V$ に対しても $U\subset\operatorname{Sym}^2W$ を満たさない。
+この必要条件は交換子次元によらず成立する。
+\end{theorem}
+\begin{proof}
+真部分空間を含む三次元空間を取り、$W=\langle a,b,c\rangle$、$V=W\oplus\Bbbk d$ としてよい。
+$U\subset\operatorname{Sym}^2W$ と仮定すると、実関係空間 $R$ は
+\[
+ R\subset\operatorname{Sym}^2W\oplus\bigwedge^2V
+ \tag{QVS1}
+\]
+に含まれる。トップ $w$ は $R\otimes R$ に属するので、その最初の二字に $d$ が現れる係数は
+その二字の交換に関して反対称である。
+巡回式 $\tau w=\zeta w$、$\zeta=i$ または $-i$ によって、
+同じ反対称性は任意の隣接位置に移る。
+任意の $x,y,z\in\{a,b,c,d\}$ について、従って
+\[
+ w_{dxyz}=-w_{xdyz}=w_{xydz}=-w_{xyzd}.
+ \tag{QVS2}
+\]
+ここで添字は対応する語の係数を表し、$x,y,z$ に $d$ が重複していても式は成立する。
+一方、右巡回の規約より $w_{xyzd}=\zeta w_{dxyz}$ である。
+従って $(1+\zeta)w_{dxyz}=0$ となり、$1+\zeta\ne0$ から全て零である。
+巡回によって $d$ を他の位置に持つ係数も全て零となるので、
+\[
+ w\in W^{\otimes4}.
+ \tag{QVS3}
+\]
+これは一対三平坦化の階数が三以下であることを意味する。
+AS 正則トップの同平坦化は階数四でなければならず、矛盾する。
+\end{proof}
+
+検証器は(QVS1)の全十二次元空間の交代二重テンソル六十六係数に対して、
+巡回式の階数が四十八、全核の次元が十八であることを確認する。
+全十八基底テンソルの $d$ を含む係数は零であり、残りは三変数の $i$ 巡回固有空間全体を張る。
+これは特定の五次元射影や一般係数だけの検査ではない。
+検証器は \texttt{verify\_scalar\_quarter\_full\_variable\_support.py} である。
+
+この結論と、共通零点スキームが射影空間全体を張るという条件は別である。
+特に飽和イデアル $J=(U)^{\mathrm{sat}}$ の $J_1=0$ を本定理から推論してはならない。
+有限基点の残る分類、独立監査・新規性調査は引き続き未完である。

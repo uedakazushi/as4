@@ -1,0 +1,30 @@
+[
+  {
+    "case": "unexpanded",
+    "input": "x*(x+1)-2",
+    "returncode": 0,
+    "output": "#Reduced Groebner basis data\n#---\n#field characteristic: 0\n#variable order:       x\n#monomial order:       graded reverse lexicographical\n#length of basis:      1 element\n#---\n[x-2\n]:\n",
+    "stderr": ""
+  },
+  {
+    "case": "expanded",
+    "input": "x^2+x-2",
+    "returncode": 0,
+    "output": "#Reduced Groebner basis data\n#---\n#field characteristic: 0\n#variable order:       x\n#monomial order:       graded reverse lexicographical\n#length of basis:      1 element\n#---\n[x^2+x-2\n]:\n",
+    "stderr": ""
+  },
+  {
+    "case": "sat_unexpanded",
+    "input": "z*(x+1)-1,\nx-1",
+    "returncode": 0,
+    "output": "#Reduced Groebner basis data\n#---\n#field characteristic: 0\n#variable order:       z, x\n#monomial order:       graded reverse lexicographical\n#length of basis:      2 elements sorted by increasing leading monomials\n#---\n[x-1, \nz-1\n]:\n",
+    "stderr": ""
+  },
+  {
+    "case": "sat_expanded",
+    "input": "z*x+z-1,\nx-1",
+    "returncode": 0,
+    "output": "#Reduced Groebner basis data\n#---\n#field characteristic: 0\n#variable order:       z, x\n#monomial order:       graded reverse lexicographical\n#length of basis:      2 elements sorted by increasing leading monomials\n#---\n[x-1, \n2*z-1\n]:\n",
+    "stderr": ""
+  }
+]

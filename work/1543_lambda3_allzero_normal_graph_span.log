@@ -1,0 +1,11 @@
+ALLZERO_NORMAL_GRAPH_SPAN_INPUT 1890 TARGETS 3
+SPAN_SELECTED 1890 2984 RANK 1532 TARGETS 3
+ALLZERO_NORMAL_GRAPH_SPAN_FAILED ('Selected rows failed to span target in a new prime', 1009, 0)
+Traceback (most recent call last):
+  File "/workspace/as4/work/1543_lambda3_allzero_normal_graph_span.py", line 17, in <module>
+    report=certify_polynomial_span(sources,targets,max_primes=6);Path('work/1543_lambda3_allzero_normal_graph_span_report.json').write_text(json.dumps(report,indent=2)+'\n');print('ALLZERO_NORMAL_GRAPH_DEGREE6_IDENTITIES_PASS',flush=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/exact_polynomial_span.py", line 51, in certify_polynomial_span
+    assert not any(rem),('Selected rows failed to span target in a new prime',prime,target)
+           ^^^^^^^^^^^^
+AssertionError: ('Selected rows failed to span target in a new prime', 1009, 0)

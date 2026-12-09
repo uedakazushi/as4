@@ -1,0 +1,155 @@
+{
+  "status": "GF_DISCOVERY_ONLY",
+  "records": [
+    {
+      "boundary_u8_zero": false,
+      "prime": 1009,
+      "q": 2,
+      "degrees": [
+        {
+          "degree": 3,
+          "rows": 165,
+          "sources": 135,
+          "source_rank": 100,
+          "augmented_rank": 101,
+          "necessary_linear_relation_coefficients_GF": []
+        },
+        {
+          "degree": 4,
+          "rows": 495,
+          "sources": 1170,
+          "source_rank": 455,
+          "augmented_rank": 462,
+          "necessary_linear_relation_coefficients_GF": [
+            [
+              0,
+              506,
+              502,
+              757,
+              0,
+              9,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1006,
+              4,
+              0,
+              12,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "boundary_u8_zero": true,
+      "prime": 1009,
+      "q": 2,
+      "degrees": [
+        {
+          "degree": 3,
+          "rows": 120,
+          "sources": 120,
+          "source_rank": 87,
+          "augmented_rank": 88,
+          "necessary_linear_relation_coefficients_GF": []
+        },
+        {
+          "degree": 4,
+          "rows": 330,
+          "sources": 1035,
+          "source_rank": 328,
+          "augmented_rank": 328,
+          "necessary_linear_relation_coefficients_GF": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

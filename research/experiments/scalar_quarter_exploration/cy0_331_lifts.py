@@ -1,0 +1,3 @@
+from pathlib import Path
+for name,targets in [('N3_cd_0_0_1',['H['+str(j)+']^2'for j in range(1,7)]),('N3_cd_0_1_0',['(('+g+')*H['+str(j)+'])^2'for g in['xi6','xi3','xi2+xi4']for j in range(1,7)]+['H[3]^2'])]:
+ out='work/331_'+name+'_witness.txt';Path(out).unlink(missing_ok=True);txt='< "work/327_'+name+'_data.sing";ideal Targets='+','.join(targets)+';matrix W=lift(I,Targets);print(matrix(I)*W-matrix(Targets));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){if(W[aa,bb]!=0){write("'+out+'",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}}quit;\n';Path('work/331_'+name+'_lift.sing').write_text(txt)

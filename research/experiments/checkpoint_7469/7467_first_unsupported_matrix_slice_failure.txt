@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7467_exact_virtual_point_operator_cache.py", line 28, in <module>
+    A=nmod_mat([[mod(values[key].get(w,Fraction(0)))for key in keys]for w in words],P);old_source=A[:,:ns].rank();old_aug=A.rank();F=nmod_mat([[(mod(values[key].get(w,Fraction(0)))-mod(lvalues[key])*mod(bvalues[w]))%P for key in keys]for w in retained],P);new_source=F[:,:ns].rank();new_aug=F.rank();assert new_source==old_source-1 and new_aug==old_aug-1
+                                                                                                  ~^^^^^^^
+  File "flint/types/nmod_mat.pyx", line 200, in flint.types.nmod_mat.nmod_mat.__getitem__
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'slice'

@@ -1,0 +1,24 @@
+{
+  "status": "VERIFIED_SEVEN_CUBIC_UNIT_ROW_PROJECTION_PRIMARY262_ADOPTED_AFTER_FULL_PARENT_RAW_GZIP_BYTE_INVERSE",
+  "time_utc": "2026-11-06T05:45:30.884037+00:00",
+  "primary": "work/7416_actual_seven_cubic_unit_row_projection_factorized.bin.gz",
+  "primary_physical_path": "/tmp/as4-research/7416_actual_seven_cubic_unit_row_projection_factorized.bin.gz",
+  "primary_raw_sha256": "dc1f79d71ad47cbd8ef3ce1b1efbea1a4f4d1a6a1f2848d9e337d955e32dd6f4",
+  "primary_compressed_sha256": "0434e3e6b70ffba50c44b6f95e32ee19afb8522175b89550e3357e27989efcc7",
+  "sources": 634,
+  "rows": 262,
+  "target_rows": [
+    262,
+    262,
+    262
+  ],
+  "gzip_level": 1,
+  "all_targets_nonzero": true,
+  "removed_link": "work/7403_actual_one_degree3_unit_row_projection_factorized.bin.gz",
+  "removed_physical_cache": "/tmp/as4-research/7403_actual_one_degree3_unit_row_projection_factorized.bin.gz",
+  "bytes_reclaimed": 3175078314,
+  "full_inverse_binding": "work/7423_full_actual_seven_cubic_projection_inverse_binding.json",
+  "regeneration": "7382strictinverse(current262,7407literal) restores269 gzip1. Then7382strictinverse7395literal restores270;7382strictinverse7381literal restores277;7212inverse7324literal restores280 and older fixed full-byte chain continues. Keep all literal operators.",
+  "formal_AS_claims_unchanged": 788,
+  "full_classification": "OPEN"
+}

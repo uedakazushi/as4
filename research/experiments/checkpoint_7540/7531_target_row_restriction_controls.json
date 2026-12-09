@@ -1,0 +1,11 @@
+{
+  "status": "PASS_TARGET_ROW_RESTRICTION_EXACT_LITERAL_CELLS_ROLES_ZERO_TARGET_KEY_AND_STRICT_PARENT_SHA_TRAILER_NEGATIVES",
+  "all_retained_literal_values_equal": true,
+  "zero_target_key_retained": true,
+  "negative_controls": [
+    "parent_missing_trailer1",
+    "parent_missing_trailer8",
+    "wrong_parent_SHA",
+    "source_role_requested_as_target_rejected"
+  ]
+}

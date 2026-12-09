@@ -1,0 +1,65 @@
+\subsection{両対合非零で釣り合わない負一固有値比の全排除}
+\label{subsec:minus-zero-rank-five-four-both-unbalanced-opposite}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-both-unbalanced-opposite}
+四成分 $(1,k,1,1)$ で $ut\ne0$, $R=-1$, $tu\ne k+1$ とする。
+この部分には指定された AS 正則代数は存在しない。
+従って両対合非零・負一固有値比の四成分で正則なものはすべて
+定理\ref{thm:minus-zero-rank-five-four-both-balanced-opposite}で分類済みである。
+\end{theorem}
+\begin{proof}
+まず全比に共通な変数を取る。
+$X=\beta u^2$, $Y=\gamma u^2$, $T=tu$, $w=u^2$, $\delta=1-R$ とし、
+$S$ の九文字 $a,b,c,d,g,i,l,m,p$ は元の係数の $u$ 倍とする。
+$S_{03}=S_{12}=d$, $v=(1,k,1,1)^{\mathsf T}$, $j=(1,k,-1,-1)^{\mathsf T}$,
+$H=(kX,Y,X,Y)^{\mathsf T}-Tv$, $e=XY-T^2$ とする。
+$Z_2$ を二行二列の交換行列として
+$N=S-vv^{\mathsf T}$, $M=S-Z_2\otimes(TZ_2+\operatorname{diag}(X,Y))$。
+旗の定理の残差の四ブロックにそれぞれ $u^2,u^3,u,u^2$ を掛けると
+\[
+ MO^{-1}N+jH^{\mathsf T}/\delta-wO^{\mathsf T},\qquad
+ MO^{-1}H+je/\delta,\qquad j^{\mathsf T}O^{-1}N+H^{\mathsf T}/\delta,\qquad
+ j^{\mathsf T}O^{-1}H+e/\delta-w\delta
+\]
+を得る。最後の式の零条件は
+\[
+ w=\frac{XY+2(R-1)(kX-Y/R)-T^2}{(R-1)^2}-\frac{(k+1)T}{R}
+\]
+である。$w\ne0$ と $(X,Y)\ne(0,0)$ が必要である。
+
+\paragraph{混合比が一以外の場合}
+$k=-1$ は命題\ref{prop:minus-zero-rank-five-four-both-negative}で排除済みである。
+$k(k^2-1)\ne0$ とし、$R=-1$ で上式の $w$ を代入した後の残差の成分を $J$ とする。
+$K=k+1$ と書く。次の表は、定数分母を払った $J$ の生成するイデアルへの所属を示す。
+\[
+\begin{array}{c|c|l}
+ \text{係数環の変数}&\text{所属する元}&\text{反転を要する因子}\\ \hline
+ k,T & 1 & k,\ k-1,\ K,\ T,\ T-K,\ T-2K,\ 2T-K\\
+ k\ (T=K/2)&1&k,\ k-1,\ K\\
+ k\ (T=2K)& X,\ Y& k,\ k-1,\ K
+\end{array}
+\]
+付属検証器は各行で元の全残差から右の目標への多項式係数行列を求め、
+積を照合し、各係数の分母が列挙した単元の積であることを確かめる。
+従って $T=K$ を除く全入力が被覆される。第三行も二平方が同時に零となり対象外である。
+
+\paragraph{混合比が一の場合}
+$T(T-2)\ne0$ で、変数 $z$ を加え $zw=1$ とする。
+このイデアルには $T,T-2$ だけを反転して次の条件が所属する。
+\begin{align*}
+ &X=Y=4-T,\qquad w=2(T-2),\\
+ &a=b=g=l=m=p=(4-T)/4,\qquad c=i,\qquad d=(8-T)/2-i,\\
+ &16i^2+(24T-96)i+5T^2-48T+112=0 .
+\end{align*}
+ここでも原残差と $zw-1$ からの係数行列を同じ方法で確認する。
+特に $T=4$ は $(X,Y)=(0,0)$ で除かれる。
+$u=V+V^{-1}$, $T=2+u^2/2$ とし
+$i=3(4-T)/4+u(V-V^{-1})/4$ を取ると、全ての $u$ と二次式の二根を被覆する。
+実際 $(V-V^{-1})^2=u^2-4$ であり、逆にその平方根を選べば $V=(u+\sqrt{u^2-4})/2\ne0$。
+元の候補条件は $uT(4-T)\ne0$ である。上の九係数を代入すると原残差が恒等的に零となる。
+
+元の六関係の評価列を $\mathbb Q(V)$ 上で作り、$b_1=P_1+Q_1$, $b'_1=-P_1+Q_1$ とする。
+$b_1b'_1=b'_1b_1=0$、$O_{b_1},I_{b_1}$ は二次元ずつで、
+$(O_{b_1}\otimes I_{b_1})\cap\mathcal R^\perp$ は階数二テンソルの張る直線である。
+長さ六の連結により $\dim A_{6n}\ge2^n$。各次数の関係行列の特殊化によって
+全ての許容 $V$ にこの下界が保たれるので、AS 正則候補は残らない。
+\end{proof}

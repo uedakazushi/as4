@@ -1,0 +1,26 @@
+GLOBAL_POLYNOMIAL_M5_READY sources 5940 rows 4342 nnz 3998671 Pf_terms 564290 seconds 17.34179127801326
+GLOBAL_UNIT_PIVOT 50 targets [587, 628, 580] target_max_degree 6 updates 225 seconds 21.87187954701949
+GLOBAL_UNIT_PIVOT 100 targets [701, 743, 580] target_max_degree 6 updates 1263 seconds 26.54946111701429
+GLOBAL_UNIT_PIVOT 150 targets [725, 826, 1002] target_max_degree 6 updates 4298 seconds 40.65616827699705
+GLOBAL_UNIT_PIVOT 200 targets [1393, 1492, 1002] target_max_degree 7 updates 8833 seconds 70.7986365740071
+GLOBAL_UNIT_PIVOT 250 targets [1810, 1878, 1002] target_max_degree 7 updates 16196 seconds 101.4596521090134
+Traceback (most recent call last):
+  File "/workspace/as4/work/3525_first_form_global_polynomial_unit_pivots.py", line 78, in <module>
+    report={'status':'GF_GLOBAL_PARAMETER_POLYNOMIAL_UNIT_PIVOT_DISCOVERY_NOT_QQ_PROOF','prime':p,'reason':reason,'pivots':len(pivotseq),'remaining_target_terms':[len(cols[k])for k in targetids],'remaining_target_coefficient_terms':[sum(len(c)for c in cols[k].values())for k in targetids],'maximum_target_parameter_degree':max((c.total_degree()for k in targetids for c in cols[k].values()),default=0),'active_source_columns':sum(c is not None for c in cols[:source_count]),'updates':updates,'polynomial_products':mulcount,'seconds':time.monotonic()-st};Path('work/3525_global_unit_pivot_report.json').write_text(json.dumps(report,indent=2)+'\n');Path('work/3525_global_unit_pivot_sequence.json').write_text(json.dumps({'prime':p,'sequence':pivotseq})+'\n');print('GLOBAL_UNIT_FINAL',report,flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

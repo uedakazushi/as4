@@ -1,0 +1,54 @@
+{
+  "status": "EXACT_NONEMPTY_UNIFORM_FILTRATION_OPEN_FACTOR_INVENTORY",
+  "factor_count_over_Qi": 6,
+  "factors_over_Qi": [
+    "rho + 1/4",
+    "rho - 1/4",
+    "rho - 1/4 + I/4",
+    "rho - 1/4 - I/4",
+    "rho**2 + rho*(-1 + 3*I/4) + 3/16 - 5*I/16",
+    "rho**2 + rho*(-1 - 3*I/4) + 3/16 + 5*I/16"
+  ],
+  "rational_squarefree_exclusion": "(4*rho - 1)*(4*rho + 1)*(8*rho**2 - 4*rho + 1)*(128*rho**4 - 256*rho**3 + 248*rho**2 - 108*rho + 17)/16384",
+  "nonzero_at_rho2": true,
+  "point_vectors_on_z_cover": [
+    [
+      "1",
+      "-(z + 1)/2",
+      "(1 + I)*(z - 1)",
+      "1 + I"
+    ],
+    [
+      "1",
+      "I*(z + I)/2",
+      "(-1 - I)*(z - I)",
+      "1 - I"
+    ],
+    [
+      "1",
+      "-I*(z - I)/2",
+      "(1 + I)*(z + I)",
+      "1 - I"
+    ],
+    [
+      "1",
+      "(z - 1)/2",
+      "(-1 - I)*(z + 1)",
+      "1 + I"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0"
+    ]
+  ],
+  "z_square": "i*(4rho-1)",
+  "seconds": 1.2323176179925213
+}

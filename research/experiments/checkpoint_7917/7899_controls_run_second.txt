@@ -1,0 +1,8 @@
+ERROR fresh matrix output required
+Traceback (most recent call last):
+  File "/workspace/as4/work/7899_multi_source_AXPY_Gauss_independent_controls.py", line 6, in <module>
+    parent=base+'_input.gz';isha=save(parent,matrix(C,7));lit=struct.pack('<IIII',0x41533456,21,0,2)+struct.pack('<II',20,1)+item(0,k+7)+struct.pack('<II',30,1)+item(0,t-2);scalar=base+'_donors.gz';lsha=save(scalar,lit);subprocess.run([prod,parent,scalar,base,isha,lsha,'10','16'],check=True);R=json.load(open(base+'_report.json'));out=base+'_matrix.bin.gz';trace=base+'_trace.bin.gz';osha=R['output_raw_sha256'];tsha=R['trace_raw_sha256'];assert R['source_axpy_operations']==2 and R['output_source_count']==6
+                                                                                                                                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['work/7897_stream_S21_multi_source_AXPY_unit_Gauss', '/tmp/as4-research/7899_multi_source_input.gz', '/tmp/as4-research/7899_multi_source_donors.gz', '/tmp/as4-research/7899_multi_source', 'a0de6d99c5f67b69e90eb51831dfe3e84a7d8663f7cf50ea4f4870508a2ec515', '7180a42284d46d5c3b960593ad73a98ce2b1f6aba3f26aea48f269050cf15780', '10', '16']' returned non-zero exit status 1.

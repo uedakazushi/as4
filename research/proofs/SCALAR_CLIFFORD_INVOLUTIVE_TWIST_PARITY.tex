@@ -1,0 +1,35 @@
+\subsection{対称 Clifford 基底の全対合 twist と交換子次元の偶奇}
+\label{subsec:scalar-clifford-involutive-twist-parity}
+$B=T(V)/(R_0)$ を四生成元で $R_0\subset\operatorname{Sym}^2 V$ である本研究の AS 正則対象とし、
+任意の次数付き対合 $g\in\operatorname{Aut}(B)$ で右 Zhang twist した代数を $A=B^g$ とする。
+$k_0=\dim(R_A\cap\bigwedge^2 V)$ なら
+\[
+                     \nu_A=(-1)^{k_0+1}I .
+\]
+全パラメータと全対合に成立する。従ってスカラー中山 $-I$ で $k_0$ が奇数の正則対象は、
+次数一を保つ対合によって対称 Clifford 表示に移ることがない。
+
+実際、$V=V_+\oplus V_-$、$p=\dim V_+$、$q=\dim V_-$ とする。
+$R_0$ の正固有部分は二つの内部対称空間にあり、$I\otimes g$ で対称なままである。
+負固有部分は $V_+\odot V_-$ にあり、$I\otimes g$ で $V_+\wedge V_-$ に移る。
+したがって $k_0$ は $R_0$ の負固有次元である。
+定理\ref{thm:scalar-clifford-finite}より $E=B^!$ は四つの可換二次式の完全交差で、
+その生成空間 $D\subset\operatorname{Sym}^2 V^*$ は $R_0$ の消滅空間である。
+$D$ の負固有次元は $pq-k_0$ となる。
+完全交差の $g$ 同変 Koszul 解消から
+\[
+ \sum_n\operatorname{tr}(g|E_n)t^n
+       =\frac{\det(I-t^2g|_D)}{\det(I-tg|_{V^*})}
+\]
+を得る。左辺の最高次は四で $E_4$ は一次元なので、トップの符号は
+$\epsilon=\det(g|_D)/\det(g|_{V^*})=(-1)^{pq-k_0-q}=(-1)^{k_0}$ である。
+最後の等式は $p+q=4$ と $q(3-q)$ が偶数であることによる。
+
+$B$ の完全対称トップを $w_0$ とする。$A$ のトップには
+$w=(I\otimes g\otimes I\otimes g)w_0$ が取れる。
+実際、両方の交互配列は $g^{\otimes4}w_0=\epsilon w_0$ によって倍率だけ異なり、
+各隣接関係対は $R_A=(I\otimes g)R_0$ に入る。twist は正則性と Koszul 性を保つので
+この非零テンソルが双対四次の双対空間を生成する。
+四巡回は二つの配列を交換し $\tau w=\epsilon w$ となるため、
+符号付き巡回規約と非退化性から主張が従う。
+逆に対合で対称表示に移るならその表示にも同じ対合が作用し、twist を二度施せば元に戻る。

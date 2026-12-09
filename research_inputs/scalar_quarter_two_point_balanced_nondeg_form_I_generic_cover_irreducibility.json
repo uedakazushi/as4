@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "dependencies": [
+    {
+      "path": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+      "sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a"
+    },
+    {
+      "path": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_THREE_PARAMETER_AS_FAMILY.tex",
+      "sha256": "1fe95d41ff497c2fddfd17346edec6e03e67f3423e419bc8984f70daf834b677"
+    },
+    {
+      "path": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_FAMILY_LOCAL_COMPLETENESS.tex",
+      "sha256": "c32f2f1d4ed2484d26ff7374dbeedfd19f8bb8a1b57de27e658f396ec0916fee"
+    }
+  ],
+  "specialization": {
+    "hh": 1,
+    "t": 0
+  },
+  "A": "y^5-3*y^4-18*y^3+78*y^2-107*y+89",
+  "B": "12*y^2-44*y+40",
+  "C": "5-3*y",
+  "discriminant": "4*(y-3)^2*(y+1)^3*(3*y-5)",
+  "second_squareclass_numerator": "7-y",
+  "second_squareclass_denominator": "3*y-5",
+  "q1_second_coefficient": "y^4-2*y^3-4*y^2+2*y+3",
+  "q2_scalar": "(y-3)*(y+1)",
+  "valuation_points": [
+    -1,
+    7
+  ],
+  "expected_parities": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "scope": "Geometric integrality of the constructed degree12 total space/component. Not geometric integrality of its degree12 geometric generic fiber, not exhaustion."
+}

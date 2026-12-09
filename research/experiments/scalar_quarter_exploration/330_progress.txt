@@ -1,0 +1,10 @@
+330探索（未正式証明）: c001,c010,c011を明示恒等式で排除する手順を構築中。work/330_*_inspect.sing/log参照。
+c001: H2以外nil（H0²,H1⁴,H3²,H4²,H5³）、g=xi1,3,4,5,6,8,9について(g H2)^e∈I、e=(2,2,2,2,2,2,1)が確認できた。good局所条件でH2=-xi7³、Fcol2=xi7 a²。これで全排除にできるがlift証明書/正式検証は未作成。
+c010: g=xi5,xi6,xi3xi4について(gHj)^2∈I（18slots全て、低いpower1でもよいtargetあり）。H3²∈I。Hnonzeroからxi5=xi6=xi3xi4=0。残るHは(-xi1xi2²,xi0xi1xi4,(xi2+2xi4)xi1xi3,-xi1xi2xi4,0,0)。Hnonzero⇒xi1!=0、H3nil⇒xi2xi4=0。xi2!=0ならxi4zeroFcol2=2xi2a²。xi2zeroならxi4!=0、xi3zero、Fcol3=2xi1d²。全排除できる。
+注意Singular size(ideal)は非零項の個数を返し、内部零のあるtargetリストの最後をループし損ねる。全slotsを走査するにはncols(matrix(T))を使う。c010inspectは修正済。正式verifierは保存全targetを再計算するので、この探索側問題は過去正式PASSには影響しない。
+c011: (xi5 Hj)^powers∈I、powers=(1,2,1,1,1,1)。これでxi5=0。残H1,H2はxi6因子⇒xi6=1に正規化可能。330_c011_mid_data.singでxi1(2xi1-1)H1,同H2がそのままI'に属する。よってxi1=0or1/2。xi1=0でxi3,xi4∈I（power1）、Fcol2=a²。xi1=1/2で2xi3-1,xi2-3xi4∈I（power1）。後者2自由変数族の一般Hilbertは[1,4,10,20,42,84]（329_families.log）なのでA4>=42>35で全特殊値も排除。全lift/正式化はまだ。
+c101: 大きなminAssGTZ90秒失敗に代わりH_j飽和を計算したら成功。H0,H4は既に平方nil。H2(index2)/H3(index3)/H5(index5)/H1(index1)のsat出力は330_c101_H3,H4,H6,H2_sat.sing/log/txt。Singular添字は1-based。
+H3またはH5非零の飽和は同一7生成元: xi9,xi7+5xi8,xi6,xi4,3xi2+19xi3,3xi1+2xi8,34xi3²+3xi0xi8-26xi5xi8。xi8!=0で全体xi8=1とすると自由y=xi3,z=xi5、xi0=(26z-34y²)/3,xi2=-19y/3,xi1=-2/3,xi7=-5,その他指定zero。全Pf0、H=[0,-128(2y²-z)/3,256/3,128/3,0,256y/3]。全11列の一般Hilbert[1,4,10,20,37,67]なのでA4>=37>35、全パラメータを排除できる。330_c101_family.jsonとscript/log参照。RREFには1/yがあるがHilbertは全11多項式列で計算しているのでy0も下界で覆う。
+H2非零のsatは11生成元で、上の7条件に加えxi8zeroの枝を含む。xi8zeroではxi1xi4xi6xi9zero、34xi3²=0⇒xi3zero、xi5xi7=xi2xi5=0。H2=-xi7³だからxi7!=0⇒xi5zero。残xi0,xi2,xi7の枝は実a²関係を調べる（未計算）。
+H1非零のsatは24生成元。xi8!=0では上の二変数族に帰着。xi8zeroではxi6²=0,xi4+xi6=0⇒xi6xi4zero;残式から2xi1+xi7=0,xi2+xi3=0,xi9zero。H1=8xi1xi3²。xi1=1に正規化しxi3=y,xi0=x,xi5=z,xi2=-y,xi7=-2,その他zeroという3変数多項式族をcy0_330_c101_closed_family.pyで計算開始。全Pf/全H/一般Hilbertをチェックする。飽和GBの出力自体を証明の代用にせず、必要generator times H powersの明示I-liftsへ変換すること。
+329はformal PASS、PDF3本再生成・paper716–718視覚確認済、新規overflowなし（過去3箇所のみ）。push前状態はSTATE/HANDOFF参照。

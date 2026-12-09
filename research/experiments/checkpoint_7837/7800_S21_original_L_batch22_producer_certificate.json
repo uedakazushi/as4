@@ -1,0 +1,73 @@
+{
+  "status": "CANDIDATE_S21_BATCH_GAUSSIAN_OUTPUT_AND_LITERAL_TRACE_FULL_INTEGER_REPLAY_PENDING",
+  "input_raw_sha256": "571bcdb0a6d620678afd3050ec2c6b9662d297e78f8ea75d9008d2837810ae49",
+  "input_raw_bytes": 788032801,
+  "input_source_count": 701,
+  "output_source_count": 699,
+  "nonzero_output_sources": 675,
+  "targets": 3,
+  "completed_steps": 2,
+  "stop": "max_steps",
+  "changed_cells_pending_full_ZZ_replay": 258818,
+  "actual_target_numerator_plusone_rejections": 6,
+  "output_rows": 333,
+  "output_cells": 219088,
+  "output_unknown_numerator_terms": 35279699,
+  "all_targets_zero": false,
+  "target_rows": [
+    333,
+    333,
+    333
+  ],
+  "target_unknown_numerator_terms": [
+    90041,
+    95885,
+    77778
+  ],
+  "output_raw_sha256": "f8fc9b4fe931d4fa176206f1d28062d877ca3c955157fcfec03d55b11a42d39a",
+  "output_raw_bytes": 883076477,
+  "trace_raw_sha256": "3d264dba7e5e5bc28d3989d350175f0c9d7bc62791d009e3e7d62be7aac893b3",
+  "trace_raw_bytes": 2387255,
+  "peak_RSS_MB": 1145.7,
+  "seconds": 85.9805,
+  "literal_steps": [
+    {
+      "step": 0,
+      "pivot_source_key": 714,
+      "pivot_word": 8589934624,
+      "pivot_cells": 329,
+      "selection_score": 181410288,
+      "changed_columns": 474,
+      "changed_cells_pending_full_ZZ_replay": 155946,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 700,
+      "RSS_MB": 1128.32,
+      "elapsed_seconds": 39.0479,
+      "target_rows": [
+        334,
+        334,
+        334
+      ]
+    },
+    {
+      "step": 1,
+      "pivot_source_key": 1392,
+      "pivot_word": 73031221249,
+      "pivot_cells": 334,
+      "selection_score": 146175947,
+      "changed_columns": 308,
+      "changed_cells_pending_full_ZZ_replay": 102872,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 699,
+      "RSS_MB": 1145.07,
+      "elapsed_seconds": 64.6233,
+      "target_rows": [
+        333,
+        333,
+        333
+      ]
+    }
+  ],
+  "inverse_formula": "Every changed old column is the new residual plus its literal multiplier times the literal pivot; all untouched cells are copied literally.",
+  "scope": "Candidate matrix and literal operator trace only. No module-equivalence PASS until the separate literal replay verifies every changed cell and the entire actual input/output. Original AS interpretation and full classification remain separate."
+}

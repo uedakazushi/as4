@@ -1,0 +1,28 @@
+{
+  "status": "PASS_TWO_PROTECTED_SHEARS_UNIMODULAR_KERNEL_ZERO_SOURCE_FULL_NATIVE_P_V_ACTUAL_DELETE_FRESH_W_AND_INDEPENDENT_SYMPY",
+  "steps": [
+    {
+      "actual_all_sources_and_target_Sympy_checked": true,
+      "actual_child_closed_before_fresh_W": true,
+      "output_raw_sha256": "f8e0d737a9c3e73b0ce4df10d0fdbcd0c6de7c4caced6b79aad747744c218cd5",
+      "source_AXPY_summands": 1
+    },
+    {
+      "actual_all_sources_and_target_Sympy_checked": true,
+      "actual_child_closed_before_fresh_W": true,
+      "output_raw_sha256": "2f79c408e1ebf0f059d8795e7ec05a912fa5a86a83249789addb39985e8da059",
+      "source_AXPY_summands": 2
+    }
+  ],
+  "negative_controls": [
+    "step0_wrong_parent_SHA",
+    "step1_wrong_parent_SHA",
+    "altered_Bezout_identity_rejected"
+  ],
+  "source_relation": "U_B a B + U_C b C + rest=0; u*a+v*b=1 with u a nonzero rational",
+  "first_shear": "Cprime=C-(v/u)*(U_B/U_C)*B",
+  "second_shear": "Bprime=B+(u*U_C/U_B)*b*Cprime+(u/U_B)*rest=0",
+  "unknown_polynomial_inverse_used": false,
+  "actual_research_matrix_operation_applied": false,
+  "seconds": 0.2991120200022124
+}

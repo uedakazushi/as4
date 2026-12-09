@@ -1,0 +1,231 @@
+{
+  "status": "PASS",
+  "scope": "Both exceptional roots, over Q[zeta8]; every embedding covers all four a roots.",
+  "branches": [
+    {
+      "lambda": "-2*a**3 + 2*a + 3",
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        36
+      ],
+      "exact_quotient_steps": [
+        {
+          "degree": 2,
+          "shape": [
+            16,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            64,
+            40
+          ],
+          "rank": 20,
+          "dimension": 20,
+          "free_columns": [
+            12,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            28,
+            30,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "degree": 4,
+          "shape": [
+            160,
+            80
+          ],
+          "rank": 44,
+          "dimension": 36,
+          "free_columns": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            52,
+            54,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            68,
+            70,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "lambda": "2*a**3 - 2*a + 3",
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        36
+      ],
+      "exact_quotient_steps": [
+        {
+          "degree": 2,
+          "shape": [
+            16,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            64,
+            40
+          ],
+          "rank": 20,
+          "dimension": 20,
+          "free_columns": [
+            12,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            28,
+            30,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "degree": 4,
+          "shape": [
+            160,
+            80
+          ],
+          "rank": 44,
+          "dimension": 36,
+          "free_columns": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            52,
+            54,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            68,
+            70,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    }
+  ],
+  "obstruction": "dim A4=36 instead of the required 35.",
+  "dual": "The preceding apolar certificate proves that these quadratic duals are Frobenius with Hilbert (1+t)^4; nevertheless they are not Koszul.",
+  "remaining": "lambda=-1 and infinity are not decided by this obstruction."
+}

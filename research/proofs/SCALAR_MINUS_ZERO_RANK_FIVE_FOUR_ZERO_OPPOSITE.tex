@@ -1,0 +1,59 @@
+\subsection{自己対合が零で固有値比が負一の四成分}
+\label{subsec:minus-zero-rank-five-four-zero-opposite}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-zero-opposite}
+半単純補面の階数二混合支持で四成分が全て非零、$u=0$, $R=-1$ とする。
+命題\ref{prop:minus-zero-rank-five-complement-zero-self}の正規化で
+\[
+ t^2=-4,\qquad B=t(p-a)/2,\qquad X=a+p-t\ne0
+\]
+が AS 正則性に必要十分である。平方係数は $\beta=B+2$, $\gamma=B-2$。
+$I^2=-1$ を一つ固定して $t=2I$ とすれば、全ての同型類が得られ、
+$(X^2,B/X)\in k^\times\times k$ が次数付き同型の完全不変量になる。
+各正則点の次数付き自己同型群は共通倍率 $k^\times$ であり、単冪元は恒等元だけで中央化群は全群である。
+\end{theorem}
+\begin{proof}
+同命題の枝の交わりは $X=0$ であり、そこで元の四次元数は少なくとも $37$ になる。
+許容候補は $a=(X+t+tB/2)/2$, $p=(X+t-tB/2)/2$ で一意に復元される。
+行交換 $(xy)$、列交換 $(pq)$ をそれぞれ行った後の四倍率を順に
+$(-1,-1,-1,1)$、$(-1,1,1,1)$ と取る。平坦化の元の十六行十六列で
+\[
+ (xy):(t,B,X)\longmapsto(-t,B,X),\qquad
+ (pq):(t,B,X)\longmapsto(t,-B,-X)
+\]
+となる。具体的には、添字を置換後、各成分に四つの添字の倍率を掛け、
+四倍率の積と奇部分の符号（順に $-1,+1$）で割れば、変換先のテンソルと一致する。
+従って $t=2I$ としてよく、$\beta=0$ の点は列交換で $\beta\ne0$ の点に移る。
+
+以下 $\beta\ne0$ とする。$h^2=\gamma/\beta$ と置けば $h^2\ne1$ で
+$B=4/(1-h^2)-2$。双対生成元を $x,y,P,Q$ と書き
+\[
+ z=Q+hP,\quad z'=Q-hP,\quad
+ w_1=-(1+I)x-P+Q,\qquad
+ w_2=\frac{-1+I}{h+1}x+\frac{1+I}{h-1}y+P
+\]
+とする。$E=\langle x,y\rangle$, $F=\langle P,Q\rangle$,
+$E'=\langle y,w_1\rangle$, $F'=\langle z,w_2\rangle$ である。
+$X(h^2-1)$ を反転した $\mathbb Q(I)[X,h]$ 上で、定理
+\ref{thm:minus-zero-rank-five-complement-three-koszul}の四平面に対する条件を確かめる。
+二次積を与える行列 $C$ には元の $W$ の六対称評価列を使う。
+これらは既証の階数六と対称射影の全射性により全候補で関係空間の基底になる。
+まず $x^2=y^2=zz'=z'z=0$。四点の左右乗法は全て階数三、四平面の右積は全て階数五である。
+再現検証器はそれぞれ一つまたは二つの指定小行列式の分子が上の局所化で単位イデアルを生成することと、
+関数体での上界を確認する。$ED_1,FD_1$ を消す関係線に含まれる純混合テンソルの
+$F^*\otimes E^*$、$E^*\otimes F^*$ の行列はそれぞれ
+\[
+ \tfrac12\begin{pmatrix}1+I&1-I\\-1-I&1-I\end{pmatrix},\qquad
+ \tfrac12\begin{pmatrix}1-I&-1+I\\1+I&1+I\end{pmatrix}.
+\]
+両者とも行列式は一である。関数体で得たこれら定数テンソルの所属は、列階数が一定のため
+全点に特殊化する（拡大行列の小行列式を取ればよい）。最後に
+$yE'\subset xD_1$, $w_1 F\subset yD_1$, $P F'\subset zD_1$, $w_2 E\subset zD_1$
+を同じ積行列で確認する。従って同定理の Koszul filtration により全候補で AS 正則性が従う。
+$h=0$ もこの局所化の点である。
+
+二対の線は内在的であり、順序を保つ四倍率は $f=o=r=1$ を保つため全て等しい。
+従って既に計算した二交換が全同一視を与える。$t=2I$ に固定すれば同一視は
+$(B,X)\sim(-B,-X)$ だけであり、$X\ne0$ より固定点はない。
+$X^2$ と $B/X$ が等しければこの二点のいずれかであり、任意の指定値は $X$ の平方根の選択で実現される。
+これより同型と群の主張が従う。
+\end{proof}

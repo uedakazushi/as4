@@ -1,0 +1,7 @@
+RAW_S_FULL16_NORM_FACTORS_NUM [('x', 32), ('x^4 + (-120)*x^3 + 270*x^2 + (-120)*x + 1', 4)]
+RAW_S_FULL16_NORM_FACTORS_DEN [('2048*x^14 + (-5760)*x^13 + 988497*x^12 + (-34686040)*x^11 + 271466442*x^10 + (-278853880)*x^9 + (-986217617)*x^8 + (-4932520240)*x^7 + 58247436*x^6 + (-58704560)*x^5 + 10695135*x^4 + (-425080)*x^3 + 2186*x^2 + 40*x + 1', 4)]
+Traceback (most recent call last):
+  File "/workspace/as4/work/5143_Szero_original_source_modular_positive_control.py", line 27, in <module>
+    v=fmpq_mpoly(text.strip(),ctx);value=sum(qm(co)*__import__('functools').reduce(lambda a,b:a*b%pmod,[pow(a,int(e),pmod)for a,e in zip(values,es)],1)for es,co in v.to_dict().items())%pmod;assert not value,('ORIGINAL_SOURCE_POSITIVE_CONTROL_FAIL',at,j,value)
+                                                                                                                                                                                                     ^^^^^^^^^
+AssertionError: ('ORIGINAL_SOURCE_POSITIVE_CONTROL_FAIL', 60707, 31, 7)

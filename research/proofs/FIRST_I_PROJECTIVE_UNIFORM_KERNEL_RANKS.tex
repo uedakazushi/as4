@@ -1,0 +1,84 @@
+\section{最大minorの根の位数による三比率核の全閉次元}
+\label{sec:first-I-projective-uniform-kernel-ranks}
+
+既存の$6\times8$行列pencilを$E(z)=E_0+zE_1$とし、その斉次化を
+$\mathcal E(u,v)=vE_0+uE_1$とする。
+三つの既知根を$f_i=a_i u+b_i v$で表す。具体的には
+\[
+\begin{split}
+(a_1,b_1)&=(k+1,-1),\\
+(a_2,b_2)&=(k^3-k^2\tau+3k^2-k\tau-k-3,-k^2+3k\tau+1),\\
+(a_3,b_3)&=(k((k+1)\tau-8k-4),8k-2).
+\end{split}                                                       \tag{K1}
+\]
+$\delta_{ij}=a_i b_j-a_j b_i$と置く。
+$D_4,H_4,H_6$は前のpencil支持定理の三多項式である。
+
+\begin{theorem}\label{thm:first-I-projective-uniform-kernel-ranks}
+$S_{21}$内で
+\[
+ D_4H_4H_6\delta_{12}\delta_{13}\delta_{23}\ne0                 \tag{K2}
+\]
+を満たす全閉係数対について、$f_i$の射影根$p_i=[-b_i:a_i]$は相異なり、
+\[
+ \operatorname{rank}\mathcal E(p_i)=5,5,4,
+ \qquad \dim\ker\mathcal E(p_i)=3,3,4
+\]
+である。$a_i$は逆にせず、既知根が無限遠になる場合も含む。
+本定理では$19$極の積$T$を反転する必要もない。
+\end{theorem}
+
+\begin{lemma}[根の位数と階数]\label{lem:first-I-minor-order-rank}
+局所座標$z$で正則な$6\times8$行列$A(z)$について、
+$\operatorname{rank}A(0)=r$なら、全$6$次minorの$z$での位数は$6-r$以上である。
+\end{lemma}
+\begin{proof}
+一つの$6$列を固定し、各行を定数項と$z$倍の正則な行の和に書く。
+行列式の多重線型性により、$z$の次数が$j<6-r$の項には
+$6-j>r$本の定数行が現れる。これらは一次従属なのでその項は零である。
+全ての列選択で同じ議論が成り立つ。
+\end{proof}
+
+\begin{proof}[定理の証明]
+全$\delta_{ij}$が非零なので、どの$(a_i,b_i)$も零対ではなく、三根は相異なる。
+まず上界を得る。既存の多項式核$N_i$について、
+\[
+ (a_iE_0-b_iE_1)N_i=0                                      \tag{K3}
+\]
+を全$18,18,24$成分で新しく確認する。
+各$N_i$の列数は$3,3,4$で、非零の一般minorを持つ。
+従って$\mathbb Q(k,\tau)$上のpencil階数は高々$5,5,4$であり、
+それより大きいminorは全て恒等的に零である。
+式(K3)の左の行列はパラメータ多項式なので、このminorの零恒等式は全閉値にも特殊化できる。
+特に$a_i=0$でもよく、上界$5,5,4$は無限遠を含めて保たれる。
+ここで$N_i$自身の特殊化が全核を張るとは仮定していない。
+
+下界には選択した核minorを使わない。
+元の全$15$最大minorについて確認済みの恒等式を斉次化すると、
+\[
+ \det\mathcal E_J(u,v)=c_J(k,\tau)\,f_1f_2f_3^2\,
+                                    q_J(u,v)                  \tag{K4}
+\]
+となる。$q_J$は二次斉次式で、欠標識の他の最大minorは恒等的に零である。
+定数による各行の分母払いは階数を変えない。
+各$c_J$の全因子は$S_{21}$または$D_4$に支持するため、現在の開集合では可逆である。
+式(K4)は次数$6=1+1+2+2$の斉次恒等式であり、無限遠でも有効である。
+
+定理\ref{thm:first-I-pencil-all-closed-exception-support}より、
+$H_4H_6\ne0$では全$q_J$に共通射影根がない。
+従って各$p_i$で非零となる$q_J$が少なくとも一つある。
+三根は相異なるので、その最大minorの$p_i$での位数は正確に$1,1,2$である。
+補題により階数はそれぞれ少なくとも$5,5,4$となり、上界と一致する。
+この局所座標の議論は$u\ne0$、$v\ne0$の両チャートで同じである。
+\end{proof}
+
+\paragraph{証拠と適用限界。}
+\path{code/verify_first_I_three_root_projective_uniform_ranks.py}は
+全$15$元商恒等式、全$14$resultantと$H_8$孤立点消去を再検算した後、
+全$60$核成分と既知因子積の恒等式を確認する。
+二つの無限遠例で全三根の斉次階数も対照するが、全閉下界はminor位数の証明による。
+固定証明書は\path{certificates/first_I_three_root_projective_uniform_ranks.json.gz}である。
+本定理は、核の内在的な次元を確定するものである。
+旧多項式核表示の全閉基底性や四次重み分母の単元性までは主張しない。
+次は、元二次式による標識の冪の正所属を使い、旧表示の極を通ってAS排除を延長する。
+対象二十三数体$4735$対の既証AS排除数は不変であり、全AS4分類は未完である。

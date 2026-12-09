@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6302_two_parameter_source_specialization_controls.py", line 20, in <module>
+    Cratios=[r for r in ratios[:66]if not r.get('both_zero')];assert Cratios and all(r==Cratios[0]for r in Cratios),'C_CONGRUENCE_NOT_ONE_GLOBAL_UNIT_SCALE'
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: C_CONGRUENCE_NOT_ONE_GLOBAL_UNIT_SCALE

@@ -1,0 +1,16 @@
+NONZERO_6PFAFFIANS 915 SMALLEST [1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4]
+BLOCK (0, 1, 2, 6, 7, 9) TERMS 1 FACTOR v0*v1*v6/2
+BLOCK (0, 1, 2, 3, 6, 9) TERMS 3 FACTOR v1*(2*v0*v13 - v1*v7 - v2*v6)/2
+BLOCK (0, 1, 2, 3, 7, 9) TERMS 3 FACTOR v6*(2*v0*v13 - v1*v7 - v2*v6)/2
+BLOCK (0, 1, 3, 4, 6, 7) TERMS 3 FACTOR -v0*(v0*v11 - v2*v8 + v3*v7)/2
+BLOCK (0, 1, 3, 4, 6, 8) TERMS 3 FACTOR -v2*(v0*v11 - v2*v8 + v3*v7)/2
+BLOCK (0, 1, 3, 4, 6, 9) TERMS 3 FACTOR -v3*(2*v0*v13 - v1*v7 - v2*v6)/2
+BLOCK (0, 1, 3, 4, 7, 8) TERMS 3 FACTOR -v7*(v0*v11 - v2*v8 + v3*v7)/2
+BLOCK (0, 1, 3, 5, 6, 7) TERMS 3 FACTOR -v0*(v0*v12 - v2*v9 + v4*v7)/2
+BLOCK (0, 1, 3, 5, 6, 8) TERMS 3 FACTOR -v2*(v0*v12 - v2*v9 + v4*v7)/2
+BLOCK (0, 1, 3, 5, 7, 8) TERMS 3 FACTOR -v7*(v0*v12 - v2*v9 + v4*v7)/2
+BLOCK (0, 1, 3, 5, 7, 9) TERMS 3 FACTOR -v9*(2*v0*v13 - v1*v7 - v2*v6)/2
+BLOCK (0, 1, 3, 6, 7, 9) TERMS 3 FACTOR -v0*(2*v0*v13 - v1*v7 - v2*v6)/4
+BLOCK (0, 1, 3, 6, 8, 9) TERMS 3 FACTOR -v2*(2*v0*v13 - v1*v7 - v2*v6)/4
+BLOCK (0, 1, 3, 7, 8, 9) TERMS 3 FACTOR -v7*(2*v0*v13 - v1*v7 - v2*v6)/4
+BLOCK (0, 3, 4, 6, 8, 10) TERMS 3 FACTOR -v2*v3*(v0 - v1 - v11)/2

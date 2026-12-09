@@ -1,0 +1,6 @@
+ring r=1009,(x),dp;
+matrix A[2][2]=1,2,3,4;
+write("work/4764_matrix_whole.txt",A);
+int i;int j;
+for(i=1;i<=2;i++){for(j=1;j<=2;j++){write("work/4764_matrix_entries.txt",string(A[i,j])+"\n");}}
+quit;

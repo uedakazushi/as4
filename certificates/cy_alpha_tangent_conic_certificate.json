@@ -1,0 +1,224 @@
+{
+  "status": "PASS",
+  "scope": "All tangent conic-plus-line leading cubics, nine disjoint normal-form strata; independent audit pending.",
+  "leading_pair": "gamma=1, F=x^2*z+x*y^2",
+  "gamma0_degree4_rank": 57,
+  "gamma1_degree4_rank": 66,
+  "leading_stabilizer": [
+    "iv - 1",
+    "kap - 1",
+    "r - 1",
+    "s - 1",
+    "u**2 + v",
+    "2*u + w"
+  ],
+  "PBW_overlap": {
+    "(0, 1, 2)": 1,
+    "(0, 0, 2)": -3,
+    "(0, 1, 1)": 1,
+    "(0, 0, 1)": -7,
+    "(0, 0, 0)": 5
+  },
+  "normalized_Ga_action": [
+    "A + 5*B*u - 10*C*u**2",
+    "B - 4*C*u",
+    "C",
+    "-A*B*u**3 + A*C*u**4 - 5*B**2*u**4/4 + 3*B*C*u**5 - 2*C**2*u**6 + D + E*u - F*u**2",
+    "-3*A*B*u**2 + 4*A*C*u**3 - 5*B**2*u**3 + 15*B*C*u**4 - 12*C**2*u**5 + E - 2*F*u",
+    "3*A*B*u - 6*A*C*u**2 + 15*B**2*u**2/2 - 30*B*C*u**3 + 30*C**2*u**4 + F"
+  ],
+  "compensating_translation": [
+    "2*B*u - 4*C*u**2",
+    "A*u + 3*B*u**2/2 - 2*C*u**3",
+    "A*u**2 + B*u**3 - C*u**4"
+  ],
+  "Ga_group_law": true,
+  "weighted_Gm_commutes": true,
+  "full_actual_lift": true,
+  "nine_strata": [
+    {
+      "family": "I",
+      "coefficients": [
+        "A",
+        "0",
+        "1",
+        "D",
+        "E",
+        "F"
+      ],
+      "required_unit": "1",
+      "stabilizer_equations": "t-1,u",
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "u",
+        "tau - 1"
+      ]
+    },
+    {
+      "family": "II",
+      "coefficients": [
+        "0",
+        "1",
+        "0",
+        "D",
+        "E",
+        "F"
+      ],
+      "required_unit": "1",
+      "stabilizer_equations": "t-1,u",
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "u",
+        "tau - 1"
+      ]
+    },
+    {
+      "family": "III",
+      "coefficients": [
+        "1",
+        "0",
+        "0",
+        "D",
+        "0",
+        "F"
+      ],
+      "required_unit": "F",
+      "stabilizer_equations": "t-1,u",
+      "saturated_Groebner_basis": [
+        "F*iv - 1",
+        "u",
+        "tau - 1"
+      ]
+    },
+    {
+      "family": "IV",
+      "coefficients": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "E",
+        "0"
+      ],
+      "required_unit": "E",
+      "stabilizer_equations": "t-1,u",
+      "saturated_Groebner_basis": [
+        "E*iv - 1",
+        "u",
+        "tau - 1"
+      ]
+    },
+    {
+      "family": "V",
+      "coefficients": [
+        "1",
+        "0",
+        "0",
+        "D",
+        "0",
+        "0"
+      ],
+      "required_unit": "1",
+      "stabilizer_equations": "t-1",
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "tau - 1"
+      ]
+    },
+    {
+      "family": "VI",
+      "coefficients": [
+        "0",
+        "0",
+        "0",
+        "D",
+        "0",
+        "1"
+      ],
+      "required_unit": "1",
+      "stabilizer_equations": "t^2-1,u",
+      "saturated_Groebner_basis": [
+        "iv - tau",
+        "u",
+        "tau**2 - 1"
+      ]
+    },
+    {
+      "family": "VII",
+      "coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "required_unit": "1",
+      "stabilizer_equations": "t^2-1,u",
+      "saturated_Groebner_basis": [
+        "iv - tau",
+        "u",
+        "tau**2 - 1"
+      ]
+    },
+    {
+      "family": "VIII",
+      "coefficients": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "required_unit": "1",
+      "stabilizer_equations": "t^2-1",
+      "saturated_Groebner_basis": [
+        "iv - tau",
+        "tau**2 - 1"
+      ]
+    },
+    {
+      "family": "IX",
+      "coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "required_unit": "1",
+      "stabilizer_equations": "none",
+      "saturated_Groebner_basis": [
+        "iv*tau - 1"
+      ]
+    }
+  ],
+  "additive_lift_family_V": [
+    [
+      "1",
+      "0",
+      "u",
+      "-u**2"
+    ],
+    [
+      "0",
+      "1",
+      "u",
+      "-u**2"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "-2*u"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ]
+}

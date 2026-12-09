@@ -1,0 +1,46 @@
+MOD_PARAM minus RETURN 0 SECONDS 0.010302889000740834 BYTES 1 NT_DONE");quit;`
+   ? expected ideal-expression. type 'help ideal;'
+DIM
+   ? `G` is not defined
+   ? error occurred in or before work/1326_lambda3_generic_c0_modular/minus.sing line 1: `eneric_c0_modular/minus.txt",string(G));print("MODULAR_PARAM_POINT_DONE");quit;`
+SIZE
+   ? `G` is not defined
+   ? error occurred in or before work/1326_lambda3_generic_c0_modular/minus.sing line 1: `eneric_c0_modular/minus.txt",string(G));print("MODULAR_PARAM_POINT_DONE");quit;`
+MODULAR_PARAM_POINT_DONE
+
+STDERR
+
+MOD_PARAM plus RETURN 0 SECONDS 0.010820290990523063 BYTES 1 OINT_DONE");quit;`
+   ? expected ideal-expression. type 'help ideal;'
+DIM
+   ? `G` is not defined
+   ? error occurred in or before work/1326_lambda3_generic_c0_modular/plus.sing line 1: `generic_c0_modular/plus.txt",string(G));print("MODULAR_PARAM_POINT_DONE");quit;`
+SIZE
+   ? `G` is not defined
+   ? error occurred in or before work/1326_lambda3_generic_c0_modular/plus.sing line 1: `generic_c0_modular/plus.txt",string(G));print("MODULAR_PARAM_POINT_DONE");quit;`
+MODULAR_PARAM_POINT_DONE
+
+STDERR
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/1326_lambda3_generic_c0_modular_field.py", line 11, in <module>
+    with ThreadPoolExecutor(max_workers=2)as pool:list(pool.map(run,(1,-1)))
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/1326_lambda3_generic_c0_modular_field.py", line 8, in run
+    rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','--cpus=1','-q',str(path)],env=env,capture_output=True,text=True,timeout=90);out=rr.stdout+'\nSTDERR\n'+rr.stderr;print('MOD_PARAM',name,'RETURN',rr.returncode,'SECONDS',time.monotonic()-start,'BYTES',target.stat().st_size if target.exists()else 0,out[-500:],flush=True);assert rr.returncode==0 and'MODULAR_PARAM_POINT_DONE'in rr.stdout and not rr.stderr.strip()and not any(q.lstrip().startswith('?')for q in rr.stdout.splitlines())
+                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

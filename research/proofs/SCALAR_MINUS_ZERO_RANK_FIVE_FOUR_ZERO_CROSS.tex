@@ -1,0 +1,55 @@
+\subsection{自己対合零の四成分における二交換と交差対合零の切片}
+\label{subsec:minus-zero-rank-five-four-zero-cross}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-zero-cross}
+半単純補面の四成分で $u=0$, $R\ne0,1,-1$ とし、命題
+\ref{prop:minus-zero-rank-five-complement-zero-self}の表示 $(R,\zeta,t)$ を用いる。
+$t=0$ の全ての $R$ と $\zeta\ne0$ に対して得られる代数は AS 正則である。
+さらに $t$ は任意として、正則点の次数付き同型は次の二変換による軌道の一致と同値である。
+\[
+ \sigma(R,\zeta,t)=\left(R,\frac{(R-1)^2}{(R+1)^2\zeta},-t\right),\qquad
+ \tau(R,\zeta,t)=(R^{-1},-\zeta,-t/R).
+\]
+$ t=0 $, $\zeta=\pm(R-1)/(R+1)$ の点では自己同型群は
+$k^\times\times\mu_2$、他の正則点では $k^\times$ となる。
+全ての正則点で単冪元は恒等元のみで、中央化群は各点の全群である。
+\end{theorem}
+\begin{proof}
+二対の線は正則代数から復元できる。行交換 $\sigma$ と列交換 $\tau$ の後に、それぞれ
+四倍率 $(-1,-1,-1,1)$ と $(R,-R,1,1)$ を施すと $f=o=r=1$, $k=-1$ を保つ。
+元の四次テンソルを置換し各添字の倍率を掛け、四倍率の積と奇部分の係数（順に $-1,-R$）で割る。
+六対称形式から得る四次テンソルへ戻すと、表示した新しい三つ組の全成分と一致する。
+具体的には対称対の係数から $t,m,p$ を取り、
+$\zeta=2(p+m+(R^2+3)t/(2(R^2-1)))/(R-1)$ を代入する。
+検証器は四添字の全等式を関数体で照合し、分母は $R(R^2-1)\zeta$ の因子に限られる。
+各順序でこれ以外の倍率は共通スカラーしかないので、二変換で同型を尽くす。
+いずれも自己逆であり可換である。$R\ne R^{-1}$ のため列交換を含む元は固定点を持たない。
+行交換の固定条件は定理の二条件である。表示した行交換の持ち上げは二乗が恒等であり、
+次数倍率と可換である。これで群の主張も従う。
+
+$t=0$ とする。$\beta=-(R-1)/(2(R+1))$, $\gamma=R^2\beta$ である。
+$D$ を元の巡回四次形式のアポーラ代数とし、双対生成元を $x,y,P,Q$ とする。
+定理\ref{thm:minus-zero-rank-five-complement-three-koszul}の条件を
+\[
+ z=Q+RP,\quad z'=Q-RP,\quad
+ w_1=(R-1)x/2-P+Q,\quad
+ w_2=(R-1)x/[2(R+1)]-y/2+P
+\]
+で適用する。四平面を $E=\langle x,y\rangle$, $F=\langle P,Q\rangle$,
+$E'=\langle y,w_1\rangle$, $F'=\langle z,w_2\rangle$ とする。
+$H=(R+1)^2\zeta$, $J=(R-1)^2$, $L=R^2-1$ とすると、$ED_1,FD_1$ を消す関係線の
+$F^*\otimes E^*$、$E^*\otimes F^*$ にある生成元は
+\[
+ \begin{pmatrix}-H-J&-L(\zeta+1)\\-H+J&-L(\zeta-1)\end{pmatrix},
+ \qquad
+ \begin{pmatrix}H-J&H+J\\L(\zeta-1)&L(\zeta+1)\end{pmatrix}.
+\]
+行列式は順に $-8R\zeta L$, $8R\zeta L$ である。
+元の六対称評価列は全域で階数六のため、これら多項式テンソルの所属は特殊化で保たれる。
+同じ列に対する計算で $x^2=y^2=zz'=z'z=0$ を得る。
+四点 $x,y,z,z'$ の左右乗法は階数三、四平面の右積は階数五である。
+具体的には $\mathbb Q[R,\zeta]$ で $R(R^2-1)\zeta$ を反転し、再現検証器に列挙した
+各階数につき一個から四個の小行列式の分子が単位イデアルを生成することを確かめる。
+関数体での上界と
+$yE'\subset xD_1$, $w_1F\subset yD_1$, $PF'\subset zD_1$, $w_2E\subset zD_1$
+も同じ積行列で得られる。従って全点で四平面の Koszul filtration が存在する。
+\end{proof}

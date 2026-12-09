@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,D1 plane net,square flag ell=c+kd,k!=0,1.",
+  "new_full_kernel_charts": 11,
+  "membership_identity_count": 12,
+  "geometric_boundary": "L0(t=1) restricts to C net;both hyp curves rescaled by nonzero k;all k=-1 intersections included.",
+  "dependencies": [
+    "scalar_quarter_real_cyclic_constraints",
+    "scalar_quarter_one_point_curvilinear_net_complete"
+  ],
+  "conclusion": "All graph coefficients and every admissible parameter boundary for k!=0,1 are excluded.",
+  "limitations": [
+    "The k=1 square flag and square-free flags require separate results.",
+    "Independent audit,novelty and global classification remain incomplete."
+  ]
+}

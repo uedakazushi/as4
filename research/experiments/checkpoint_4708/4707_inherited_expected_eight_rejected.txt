@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/4707_point_multiplicities.py", line 17, in <module>
+    assert found,('NO_SEPARATING_ELEMENT_YET',value);Path('work/4707_point_multiplicities.json').write_text(json.dumps(reports,indent=2)+'\n')
+           ^^^^^
+AssertionError: ('NO_SEPARATING_ELEMENT_YET', '-3/2')

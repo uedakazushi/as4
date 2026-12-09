@@ -1,0 +1,3 @@
+from pathlib import Path
+text=Path('work/596_full_pfaffians.sing').read_text().split('ideal G=')[0];prefix,body=text.split('ideal J=',1);parts=body.split(';',1)[0].split(',');p=parts[-2];assert p.startswith('h*(')and p.endswith(')-1');p=p[3:-3];text=prefix.replace(',h,g),dp', '),dp')+'ideal J='+','.join(parts[:-2])+';\npoly p='+p+';\nideal Q=quotient(J,ideal(p));\nprint("COUNT");size(Q);\nwrite("work/637_pfaffian_colon_basis.txt",string(Q));\nprint("COMPLETED");quit;\n';Path('work/637_pfaffian_colon.sing').write_text(text)
+exec(Path('work/run596_full_pfaffians.py').read_text().replace('596_full_pfaffians.sing','637_pfaffian_colon.sing').replace('596_full_pfaffian_solve.log','637_pfaffian_colon.log').replace('596_solve_report.json','637_solve_report.json'))

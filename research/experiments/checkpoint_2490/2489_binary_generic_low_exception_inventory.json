@@ -1,0 +1,301 @@
+{
+  "scope": "Exact intrinsic generic tower/f/P/J norms only; candidate residual minor and finiteflag rawrank exceptions still tocheck",
+  "records": [
+    {
+      "name": "f_norm_F4_to_base",
+      "imaginary_numerator_zero": true,
+      "numerator": {
+        "constant": "1/16777216",
+        "factors": [
+          {
+            "polynomial": "625*t**4 - 3074*t**2 + 7921",
+            "degree": 4,
+            "exponent": 3,
+            "coefficients_ascending": [
+              "7921",
+              "0",
+              "-3074",
+              "0",
+              "625"
+            ]
+          },
+          {
+            "polynomial": "t - 2",
+            "degree": 1,
+            "exponent": 6,
+            "coefficients_ascending": [
+              "-2",
+              "1"
+            ]
+          },
+          {
+            "polynomial": "t + 2",
+            "degree": 1,
+            "exponent": 6,
+            "coefficients_ascending": [
+              "2",
+              "1"
+            ]
+          }
+        ]
+      },
+      "denominator": {
+        "constant": "1",
+        "factors": [
+          {
+            "polynomial": "t**4 - 25*t**2 + 36",
+            "degree": 4,
+            "exponent": 6,
+            "coefficients_ascending": [
+              "36",
+              "0",
+              "-25",
+              "0",
+              "1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "P_scaled_norm_F4_to_base",
+      "imaginary_numerator_zero": true,
+      "numerator": {
+        "constant": "6561/68719476736",
+        "factors": [
+          {
+            "polynomial": "t**4 - 8*t**2 + 25",
+            "degree": 4,
+            "exponent": 1,
+            "coefficients_ascending": [
+              "25",
+              "0",
+              "-8",
+              "0",
+              "1"
+            ]
+          },
+          {
+            "polynomial": "625*t**4 - 3074*t**2 + 7921",
+            "degree": 4,
+            "exponent": 3,
+            "coefficients_ascending": [
+              "7921",
+              "0",
+              "-3074",
+              "0",
+              "625"
+            ]
+          },
+          {
+            "polynomial": "t - 1",
+            "degree": 1,
+            "exponent": 8,
+            "coefficients_ascending": [
+              "-1",
+              "1"
+            ]
+          },
+          {
+            "polynomial": "t + 1",
+            "degree": 1,
+            "exponent": 8,
+            "coefficients_ascending": [
+              "1",
+              "1"
+            ]
+          },
+          {
+            "polynomial": "t - 2",
+            "degree": 1,
+            "exponent": 10,
+            "coefficients_ascending": [
+              "-2",
+              "1"
+            ]
+          },
+          {
+            "polynomial": "t + 2",
+            "degree": 1,
+            "exponent": 10,
+            "coefficients_ascending": [
+              "2",
+              "1"
+            ]
+          }
+        ]
+      },
+      "denominator": {
+        "constant": "1",
+        "factors": [
+          {
+            "polynomial": "t**4 - 25*t**2 + 36",
+            "degree": 4,
+            "exponent": 12,
+            "coefficients_ascending": [
+              "36",
+              "0",
+              "-25",
+              "0",
+              "1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "J_cubic_g_norm_F4_to_base",
+      "imaginary_numerator_zero": true,
+      "numerator": {
+        "constant": "1/65536",
+        "factors": [
+          {
+            "polynomial": "625*t**4 - 3074*t**2 + 7921",
+            "degree": 4,
+            "exponent": 2,
+            "coefficients_ascending": [
+              "7921",
+              "0",
+              "-3074",
+              "0",
+              "625"
+            ]
+          },
+          {
+            "polynomial": "t - 2",
+            "degree": 1,
+            "exponent": 4,
+            "coefficients_ascending": [
+              "-2",
+              "1"
+            ]
+          },
+          {
+            "polynomial": "t + 2",
+            "degree": 1,
+            "exponent": 4,
+            "coefficients_ascending": [
+              "2",
+              "1"
+            ]
+          }
+        ]
+      },
+      "denominator": {
+        "constant": "1",
+        "factors": [
+          {
+            "polynomial": "t**4 - 25*t**2 + 36",
+            "degree": 4,
+            "exponent": 4,
+            "coefficients_ascending": [
+              "36",
+              "0",
+              "-25",
+              "0",
+              "1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "r_square_norm_H_to_base",
+      "imaginary_numerator_zero": true,
+      "numerator": {
+        "constant": "1",
+        "factors": [
+          {
+            "polynomial": "t**4 - 8*t**2 + 25",
+            "degree": 4,
+            "exponent": 1,
+            "coefficients_ascending": [
+              "25",
+              "0",
+              "-8",
+              "0",
+              "1"
+            ]
+          },
+          {
+            "polynomial": "t - 2",
+            "degree": 1,
+            "exponent": 2,
+            "coefficients_ascending": [
+              "-2",
+              "1"
+            ]
+          },
+          {
+            "polynomial": "t + 2",
+            "degree": 1,
+            "exponent": 2,
+            "coefficients_ascending": [
+              "2",
+              "1"
+            ]
+          }
+        ]
+      },
+      "denominator": {
+        "constant": "1",
+        "factors": [
+          {
+            "polynomial": "t**4 - 25*t**2 + 36",
+            "degree": 4,
+            "exponent": 2,
+            "coefficients_ascending": [
+              "36",
+              "0",
+              "-25",
+              "0",
+              "1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "eta_square",
+      "imaginary_numerator_zero": true,
+      "numerator": {
+        "constant": "1",
+        "factors": [
+          {
+            "polynomial": "t - 2",
+            "degree": 1,
+            "exponent": 1,
+            "coefficients_ascending": [
+              "-2",
+              "1"
+            ]
+          },
+          {
+            "polynomial": "t + 2",
+            "degree": 1,
+            "exponent": 1,
+            "coefficients_ascending": [
+              "2",
+              "1"
+            ]
+          },
+          {
+            "polynomial": "4*t**2 - 7",
+            "degree": 2,
+            "exponent": 1,
+            "coefficients_ascending": [
+              "-7",
+              "0",
+              "4"
+            ]
+          }
+        ]
+      },
+      "denominator": {
+        "constant": "1",
+        "factors": []
+      }
+    }
+  ],
+  "seconds": 6.023832102015149
+}

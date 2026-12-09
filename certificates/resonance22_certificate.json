@@ -1,0 +1,721 @@
+{
+  "status": "PASS",
+  "scope": "Finite certificates supporting the written exact paired (2,2) wall theorem, not global AS4 coverage.",
+  "coefficient_ring": "Q[a^+-1,b^+-1,u0,...,u5,d,e,p,q]; regular chart additionally inverts c,r,z,eta.",
+  "sign_cases": [
+    {
+      "epsilon": 1,
+      "candidate_dimension": 10,
+      "representatives": [
+        "1234",
+        "1243",
+        "1324",
+        "1342",
+        "1423",
+        "1432",
+        "1122",
+        "3344",
+        "1212",
+        "3434"
+      ],
+      "blocks": [
+        {
+          "rows": [
+            6,
+            9
+          ],
+          "columns": [
+            3,
+            12
+          ],
+          "matrix": [
+            [
+              "b*u4/a",
+              "-u0/a"
+            ],
+            [
+              "b*u5/a",
+              "-u2/a"
+            ]
+          ]
+        },
+        {
+          "rows": [
+            7,
+            13
+          ],
+          "columns": [
+            2,
+            8
+          ],
+          "matrix": [
+            [
+              "u2/(a*b)",
+              "-u1/a"
+            ],
+            [
+              "u3/(a*b)",
+              "-u4/a"
+            ]
+          ]
+        },
+        {
+          "rows": [
+            2,
+            8
+          ],
+          "columns": [
+            7,
+            13
+          ],
+          "matrix": [
+            [
+              "u2",
+              "u3"
+            ],
+            [
+              "-b*u1",
+              "-b*u4"
+            ]
+          ]
+        },
+        {
+          "rows": [
+            3,
+            12
+          ],
+          "columns": [
+            6,
+            9
+          ],
+          "matrix": [
+            [
+              "u4",
+              "u5"
+            ],
+            [
+              "-u0/b",
+              "-u2/b"
+            ]
+          ]
+        },
+        {
+          "rows": [
+            1,
+            4,
+            11,
+            14
+          ],
+          "columns": [
+            1,
+            4,
+            11,
+            14
+          ],
+          "matrix": [
+            [
+              "p",
+              "-d/a",
+              "u0",
+              "u1"
+            ],
+            [
+              "-d/a",
+              "-p/a",
+              "-u3/a",
+              "-u5/a"
+            ],
+            [
+              "u0",
+              "-u3/a",
+              "q",
+              "-e/b"
+            ],
+            [
+              "u1",
+              "-u5/a",
+              "-e/b",
+              "-q/b"
+            ]
+          ]
+        },
+        {
+          "rows": [
+            0,
+            5,
+            10,
+            15
+          ],
+          "columns": [
+            0,
+            5,
+            10,
+            15
+          ],
+          "matrix": [
+            [
+              "0",
+              "d",
+              "0",
+              "0"
+            ],
+            [
+              "d/a**2",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "e"
+            ],
+            [
+              "0",
+              "0",
+              "e/b**2",
+              "0"
+            ]
+          ]
+        }
+      ],
+      "cross_rank_one_equations": [
+        "u0*u5 - u2*u4",
+        "u1*u3 - u2*u4"
+      ],
+      "schur_complement_p_nonzero": [
+        [
+          "(a*p*q - a*u0**2 + u3**2)/(a*p)",
+          "-(a*u0*u1 - u3*u5)/(a*p)"
+        ],
+        [
+          "-(a*u0*u1 - u3*u5)/(a*p)",
+          "-(a*b*u1**2 + a*p*q - b*u5**2)/(a*b*p)"
+        ]
+      ],
+      "four_boundaries": [
+        {
+          "zero_coefficients": [
+            "u0",
+            "u2"
+          ],
+          "forbidden_pairs": [
+            "12",
+            "14",
+            "21",
+            "23",
+            "24",
+            "31",
+            "32",
+            "42",
+            "43"
+          ],
+          "free_degree_four_words": [
+            "1134",
+            "1334"
+          ]
+        },
+        {
+          "zero_coefficients": [
+            "u0",
+            "u4"
+          ],
+          "forbidden_pairs": [
+            "12",
+            "13",
+            "14",
+            "21",
+            "24",
+            "31",
+            "32",
+            "41",
+            "43"
+          ],
+          "free_degree_four_words": [
+            "2234",
+            "2334"
+          ]
+        },
+        {
+          "zero_coefficients": [
+            "u1",
+            "u2"
+          ],
+          "forbidden_pairs": [
+            "12",
+            "13",
+            "14",
+            "21",
+            "23",
+            "31",
+            "34",
+            "41",
+            "42"
+          ],
+          "free_degree_four_words": [
+            "2243",
+            "2443"
+          ]
+        },
+        {
+          "zero_coefficients": [
+            "u1",
+            "u4"
+          ],
+          "forbidden_pairs": [
+            "12",
+            "13",
+            "21",
+            "23",
+            "24",
+            "32",
+            "34",
+            "41",
+            "42"
+          ],
+          "free_degree_four_words": [
+            "1143",
+            "1443"
+          ]
+        }
+      ],
+      "quantum_parameters": {
+        "(0, 1)": "c/a",
+        "(0, 2)": "b*r/z",
+        "(0, 3)": "z/(b*c*r)",
+        "(1, 2)": "-z",
+        "(1, 3)": "-c/z",
+        "(2, 3)": "-r"
+      },
+      "permutation_generators": [
+        {
+          "permutation": [
+            2,
+            1,
+            3,
+            4
+          ],
+          "normalization": "-c/a",
+          "parameters_a_b_r_z_c": [
+            "1/a",
+            "b",
+            "r",
+            "-b*r/z",
+            "1/c"
+          ],
+          "p_q": [
+            "p/c",
+            "-a*q/c"
+          ]
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "normalization": "r",
+          "parameters_a_b_r_z_c": [
+            "a",
+            "1/b",
+            "1/r",
+            "c/z",
+            "c"
+          ],
+          "p_q": [
+            "p/r",
+            "-q/(b*r)"
+          ]
+        },
+        {
+          "permutation": [
+            3,
+            4,
+            1,
+            2
+          ],
+          "normalization": "1",
+          "parameters_a_b_r_z_c": [
+            "b",
+            "a",
+            "-c/a",
+            "-b*c*r/z",
+            "-b*r"
+          ],
+          "p_q": [
+            "q",
+            "p"
+          ]
+        }
+      ],
+      "exact_spectral_example": {
+        "lambdas": [
+          "2",
+          "1/2",
+          "3",
+          "1/3"
+        ],
+        "resonances": [
+          [
+            0,
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "epsilon": -1,
+      "candidate_dimension": 8,
+      "representatives": [
+        "1234",
+        "1243",
+        "1324",
+        "1342",
+        "1423",
+        "1432",
+        "1122",
+        "3344"
+      ],
+      "blocks": [
+        {
+          "rows": [
+            6,
+            9
+          ],
+          "columns": [
+            3,
+            12
+          ],
+          "matrix": [
+            [
+              "-b*u4/a",
+              "-u0/a"
+            ],
+            [
+              "-b*u5/a",
+              "-u2/a"
+            ]
+          ]
+        },
+        {
+          "rows": [
+            7,
+            13
+          ],
+          "columns": [
+            2,
+            8
+          ],
+          "matrix": [
+            [
+              "u2/(a*b)",
+              "-u1/a"
+            ],
+            [
+              "u3/(a*b)",
+              "-u4/a"
+            ]
+          ]
+        },
+        {
+          "rows": [
+            2,
+            8
+          ],
+          "columns": [
+            7,
+            13
+          ],
+          "matrix": [
+            [
+              "u2",
+              "u3"
+            ],
+            [
+              "-b*u1",
+              "-b*u4"
+            ]
+          ]
+        },
+        {
+          "rows": [
+            3,
+            12
+          ],
+          "columns": [
+            6,
+            9
+          ],
+          "matrix": [
+            [
+              "u4",
+              "u5"
+            ],
+            [
+              "u0/b",
+              "u2/b"
+            ]
+          ]
+        },
+        {
+          "rows": [
+            1,
+            4,
+            11,
+            14
+          ],
+          "columns": [
+            1,
+            4,
+            11,
+            14
+          ],
+          "matrix": [
+            [
+              "0",
+              "-d/a",
+              "u0",
+              "u1"
+            ],
+            [
+              "d/a",
+              "0",
+              "u3/a",
+              "u5/a"
+            ],
+            [
+              "-u0",
+              "-u3/a",
+              "0",
+              "-e/b"
+            ],
+            [
+              "-u1",
+              "-u5/a",
+              "e/b",
+              "0"
+            ]
+          ]
+        },
+        {
+          "rows": [
+            0,
+            5,
+            10,
+            15
+          ],
+          "columns": [
+            0,
+            5,
+            10,
+            15
+          ],
+          "matrix": [
+            [
+              "0",
+              "d",
+              "0",
+              "0"
+            ],
+            [
+              "d/a**2",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "e"
+            ],
+            [
+              "0",
+              "0",
+              "e/b**2",
+              "0"
+            ]
+          ]
+        }
+      ],
+      "cross_rank_one_equations": [
+        "u0*u5 - u2*u4",
+        "u1*u3 - u2*u4"
+      ],
+      "quantum_parameters": {
+        "(0, 1)": "-c/a",
+        "(0, 2)": "b*r/z",
+        "(0, 3)": "-z/(b*c*r)",
+        "(1, 2)": "-z",
+        "(1, 3)": "-c/z",
+        "(2, 3)": "-r"
+      },
+      "permutation_generators": [
+        {
+          "permutation": [
+            2,
+            1,
+            3,
+            4
+          ],
+          "normalization": "c/a",
+          "parameters_a_b_r_z_c": [
+            "-1/a",
+            "b",
+            "r",
+            "-b*r/z",
+            "-1/c"
+          ],
+          "p_q": [
+            0,
+            0
+          ]
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "normalization": "r",
+          "parameters_a_b_r_z_c": [
+            "a",
+            "-1/b",
+            "1/r",
+            "c/z",
+            "c"
+          ],
+          "p_q": [
+            0,
+            0
+          ]
+        },
+        {
+          "permutation": [
+            3,
+            4,
+            1,
+            2
+          ],
+          "normalization": "-1",
+          "parameters_a_b_r_z_c": [
+            "b",
+            "a",
+            "c/a",
+            "b*c*r/z",
+            "b*r"
+          ],
+          "p_q": [
+            0,
+            0
+          ]
+        }
+      ],
+      "exact_spectral_example": {
+        "lambdas": [
+          "2",
+          "-1/2",
+          "3",
+          "-1/3"
+        ],
+        "resonances": [
+          [
+            0,
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "deformation_PBW": {
+    "(2, 1, 0)": "zero",
+    "(3, 1, 0)": "zero",
+    "(3, 2, 0)": "zero",
+    "(3, 2, 1)": "zero"
+  },
+  "all_three_relation_memberships": "zero",
+  "deformation_flattening_minors": {
+    "1": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        4,
+        6,
+        7,
+        17
+      ],
+      "determinant": "-eta**2*r/c**2"
+    },
+    "2": {
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "determinant": "-eta**2*r**2/c**4"
+    },
+    "3": {
+      "rows": [
+        4,
+        6,
+        7,
+        17
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "determinant": "-eta**2*r/c**2"
+    }
+  },
+  "minor_note": "Sample only selects indices; displayed Laurent monomial determinants hold for every chart parameter.",
+  "remaining": "Separate-reader audit, novelty, further resonances and global coverage."
+}

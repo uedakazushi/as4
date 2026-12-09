@@ -1,0 +1,110 @@
+\clearpage
+\section{一辺支持の完全分類と自由代数商による境界排除}
+\label{sec:scalar-quarter-edge-complete}
+\begin{theorem}\label{thm:scalar-quarter-edge-complete}
+中山自己同型 $iI$、実交換子次元一、
+$U=\langle ac,ad,bc,bd,cd\rangle$ という一辺支持の全対象は、
+定理\ref{thm:scalar-quarter-edge-matrix-component-complete}の行列族 $A_M$ と、
+定理\ref{thm:scalar-quarter-edge-nonzero-line-chart-complete}の追加対象 $S$ で尽くされる。
+行列族の範囲と通常同型条件は
+\[
+ \begin{gathered}
+ \det M\,\det(I-M)\,\det(M-iI)\,(\det M+i)\ne0,\\
+ A_M\cong A_{M'}\quad\Longleftrightarrow\quad
+ M'\sim M\ \text{または}\ M'\sim iM^{-1}.
+ \end{gathered}
+ \tag{QEC1}
+\]
+$S$ は行列族のどの元とも通常同型でない。
+全次数付き自己同型群は前二節の記載で尽くされる。
+$-iI$ については係数共役による同じ分類が成り立ち、
+異なる中山符号の間には通常同型は存在しない。
+
+追加の domain・PBW 性の仮定は用いない。
+\end{theorem}
+
+\begin{lemma}\label{lem:free-plane-quotient-obstruction}
+二次代数 $A=T(V)/(R)$ に対し、ある二次元空間 $W$ への全射
+$\pi:V\to W$ が $(\pi\otimes\pi)(R)=0$ を満たすなら、
+$A$ は Hilbert 級数 $(1-t)^{-4}$ を持たない。
+\end{lemma}
+\begin{proof}
+商写像によって $A$ は自由代数 $T(W)$ へ全射する。
+従って $\dim A_7\ge2^7=128$ であるが、目標 Hilbert 級数の七次係数は
+$\binom{10}{3}=120$ である。
+\end{proof}
+
+\begin{proof}[残る境界の全係数排除]
+前節によって $H_{ab}\ne0$ の範囲は分類済みである。
+$H_{ab}=0$ と仮定すると、既に直接検証した
+$H_{cd}^4\in I+(H_{ab})$ から $H_{cd}=0$ となる。
+ここで $I$ は全百五十七個の原始化した八次主 Pfaffian のイデアルである。
+対象では $SS$ 階数が四、実対称次元が五なので、六三次式が同時に零にはならない。
+従って交差四成分 $H_{ac},H_{ad},H_{bc},H_{bd}$ の少なくとも一つは非零である。
+
+この非零成分を必ず $H_{ac}$ へ移せることを確認する。
+原始化する前の根基列と交差ブロックの積を $\widehat H$ とする。
+$W=\langle a,b\rangle$ 上の $G\in GL_2$ の誘導行列を
+対称五方向で $P_S$、交換子六方向で $P_K$ とすると、
+\[
+ \widehat H\longmapsto (\det P_S)P_K\widehat H.
+ \tag{QEC2}
+\]
+この恒等式を全十二係数で直接確認する。
+交差四方向は $(ac,bc)$ と $(ad,bd)$ の二列に分かれ、
+それぞれ非零共通因子を除いて $G$ が作用する。
+$c,d$ の交換はこの二列を交換する。
+従って必要なら二列を交換し、適当な $G$ を選べば $H_{ac}\ne0$ となる。
+この変換は一辺支持と $H_{ab}=H_{cd}=0$ を保つ。
+原始化の定数倍は各成分の零・非零を変えない。
+
+完全巡回核の十二座標に関して、元の多項式環で次の二恒等式を検証する。
+\[
+ (u_2-2u_{11})H_{ac}^2\in I+(H_{ab}),\qquad
+ (u_4-2u_{10})H_{ac}^2\in I+(H_{ab}).
+ \tag{QEC3}
+\]
+乗数は全て入力証明書に保存されている。
+従って $H_{ab}=0,H_{ac}\ne0$ の全候補で
+\[
+ u_2=2u_{11},\qquad u_4=2u_{10}
+ \tag{QEC4}
+\]
+となる。標本計算や素分解の結果には依存しない。
+
+$C$ の $K_{ab}$ に対応する行は、全係数で次の二成分だけを持つ。
+\[
+ C_{5,4}=-u_{10}-u_{11}+\tfrac12u_2+\tfrac12u_4,
+ \qquad
+ C_{5,10}=-\tfrac12u_{10}+\tfrac12u_{11}-\tfrac14u_2+\tfrac14u_4.
+ \tag{QEC5}
+\]
+(QEC4)により、この行は全て零となる。
+$V\to\langle a,b\rangle$ を $c,d\mapsto0$ という射影とする。
+対称五方向 $ac,ad,bc,bd,cd$ と、$ab$ 以外の交換子五方向は全て零へ写る。
+残る $ab-ba$ 方向も(QEC5)によって元の関係像に現れない。
+検証器は実際に、元の全十一関係列について
+\[
+ (\pi\otimes\pi)ZB=0
+ \tag{QEC6}
+\]
+を確認する。
+従って $A/(c,d)=\Bbbk\langle a,b\rangle$ であり、
+補題\ref{lem:free-plane-quotient-obstruction}に反する。
+以上で $H_{ab}=0$ の境界を全て排除した。
+
+残る $H_{ab}\ne0$ の全係数被覆、両正則構成、全特殊値、
+族内および族間の通常同型と自己同型群は前二節で証明済みである。
+これらを合わせて定理を得る。
+異なるスカラー中山自己同型は共役にならないため、両符号間の同型もない。
+\end{proof}
+
+検証器と入力証明書は
+\begin{quote}\small\ttfamily
+verify\_scalar\_quarter\_edge\_complete.py\\
+scalar\_quarter\_edge\_complete\_witness.json
+\end{quote}
+である。これで四独立基点に付随する十支持型のうち、
+一般六辺以外の九型の処理が揃った。
+一般六辺の全係数、四独立基点を持たない配置、$c=0$ および他の大域的な層は残る。
+独立監査・新規性調査・全体分類は未完である。

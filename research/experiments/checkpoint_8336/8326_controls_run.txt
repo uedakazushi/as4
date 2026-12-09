@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8326_exact_zero_auxiliary_size_controls.py", line 16, in <module>
+    P=json.load(open('work/8318_quadratic_unit0_full_preview.json'));P['_prefix']='work/8318_quadratic_unit0_full_preview';assert P['input_raw_sha256']==c['active_raw_sha256'];current=measure(P,c['cycles'][-1]['output_RAW_bytes'],P['source_a'])
+                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8326_measure_zero_auxiliary_exact_output_size.py", line 22, in measure
+    assert predicted<=raw_limit
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError

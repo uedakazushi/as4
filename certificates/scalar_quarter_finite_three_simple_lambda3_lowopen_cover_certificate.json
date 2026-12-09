@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scope": "Alllambda3rank6/PSSnonzerocandidateswithv0*v1*v6!=0areS3equivalenttotheexplicitquadratic-coversurface;alllowcoefficientboundariesincluded.",
+  "six_linear_full_QQ_identities": [
+    {
+      "epsilon": -1,
+      "identities": 2,
+      "sources": 2974
+    },
+    {
+      "epsilon": 1,
+      "identities": 4,
+      "sources": 2959
+    }
+  ],
+  "pairproduct_identity_sources": 7865,
+  "pairproduct_identity": "OnDzero,Pnum*Ob*Oc=sumQQReynolds(J,Q5,knownL2,sixnewL3)*monomials",
+  "full_QQ_lifts_verified": true,
+  "column_products_forced_zero": [
+    "Oa*Ob",
+    "Oa*Oc",
+    "Ob*Oc"
+  ],
+  "exactly_one_column_sum_nonzero": true,
+  "parameter_cover": "scalar_quarter_finite_three_simple_lambda3_axis010_cover_certificate.json",
+  "uses_whole_axis_cover_and_all_S3_actions": true,
+  "limitations": [
+    "Lowproductzeroone/allzeroandallindividualfiberregularity/fullisoAutremainopen.",
+    "Finite-threecompletedcount30/31;globalclassification/audit/noveltyopen."
+  ]
+}

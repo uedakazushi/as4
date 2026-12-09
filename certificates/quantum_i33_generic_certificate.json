@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "scope": "Finite free apolar deformation at lambda=0; the all-degree generic Koszul argument is in the proof.",
+  "base": "Q[a]/(a4+1), localized polynomial parameter ring at lambda=0",
+  "flat_graded_ranks": [
+    1,
+    4,
+    6,
+    4,
+    1
+  ],
+  "flattenings": [
+    {
+      "degree": 1,
+      "rank": 4,
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "minor": "a**2",
+      "minor_at_zero": "a**2",
+      "coordinate_matrix": "Matrix([[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]])",
+      "factorization_residual": "zero"
+    },
+    {
+      "degree": 2,
+      "rank": 6,
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "minor": "-(lambda + 1)**2",
+      "minor_at_zero": "-1",
+      "coordinate_matrix": "Matrix([[1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0], [0, -a**2, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 0, a**2*lambda, 0, 0], [0, 0, 0, 0, 0, 1], [0, 0, -a**3*(lambda - 1)/(lambda + 1), 0, 0, -2*a**3*lambda/(lambda + 1)], [0, 0, 0, a**3*lambda, 0, 0], [0, 1 - lambda, 0, 0, 0, 0], [-a**2, 0, 0, 0, a**2, 0], [0, 0, 0, -a, 0, 0], [0, 0, 2*a**3/(lambda + 1), 0, 0, -a**3*(lambda - 1)/(lambda + 1)], [1, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0]])",
+      "factorization_residual": "zero"
+    },
+    {
+      "degree": 3,
+      "rank": 4,
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "minor": "-a**2",
+      "minor_at_zero": "-a**2",
+      "coordinate_matrix": "Matrix([[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1], [0, -a**2, 0, 0], [-lambda, 0, 0, 0], [0, 0, 0, a**2*lambda], [0, 0, -1, 0], [0, 0, a**3, 0], [0, 0, 0, a**3*lambda], [0, 1 - lambda, 0, 0], [-a**2*(lambda + 1), 0, 0, 0], [0, 0, 0, -a], [0, 0, a**3, 0], [1 - lambda, 0, 0, 0], [0, 0, 0, 0], [0, -1, 0, 0], [a**2*lambda, 0, 0, 0], [0, 0, 0, lambda], [0, 0, a**2, 0], [lambda, 0, 0, 0], [0, -1, 0, 0], [0, 0, -lambda, 0], [0, 0, 0, 1], [0, 0, 0, -a**3*lambda], [0, 0, -a*lambda, 0], [-a**2*lambda*(lambda - 1), 0, 0, 0], [0, 0, 0, 0], [0, 0, -a**3, 0], [0, 0, 0, a**3], [0, -2, 0, 0], [0, 0, 0, 0], [0, 0, -a**2, 0], [0, 0, 0, a**2*lambda], [0, a**3*(lambda + 1), 0, 0], [-a*(lambda - 1), 0, 0, 0], [0, 0, 0, lambda], [0, 0, -a**2*lambda, 0], [-a**3*lambda*(lambda - 1), 0, 0, 0], [0, 0, 0, 0], [0, a**2*(lambda - 1), 0, 0], [lambda*(lambda - 1), 0, 0, 0], [0, 0, 0, -a**2*lambda*(lambda - 1)], [0, 0, lambda - 1, 0], [a**2*(lambda - 1), 0, 0, 0], [0, -2*a**2, 0, 0], [0, 0, -a**2*(lambda + 1), 0], [0, 0, 0, 0], [0, 0, 0, a**2], [0, 0, 1, 0], [a*(lambda - 1), 0, 0, 0], [0, 0, 0, 0], [0, 0, -a**2, 0], [0, 0, 0, -a**2], [0, 0, 0, 0], [2*a, 0, 0, 0], [lambda + 1, 0, 0, 0], [0, 0, 0, 0], [0, 0, 1 - lambda, 0], [0, 0, 0, 2], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])",
+      "factorization_residual": "zero"
+    },
+    {
+      "degree": 4,
+      "rank": 1,
+      "rows": [
+        2
+      ],
+      "columns": [
+        0
+      ],
+      "minor": "-a**3",
+      "minor_at_zero": "-a**3",
+      "coordinate_matrix": "Matrix([[0], [0], [1], [0], [0], [0], [0], [-1], [a**3], [0], [0], [0], [0], [a**3], [0], [0], [0], [0], [0], [a**2], [0], [0], [-lambda], [0], [0], [-a*lambda], [0], [0], [-a**3], [0], [0], [0], [-a**2], [0], [0], [0], [0], [-a**2*lambda], [0], [0], [0], [0], [0], [lambda - 1], [0], [0], [-a**2*(lambda + 1)], [0], [0], [1], [0], [0], [-a**2], [0], [0], [0], [0], [0], [1 - lambda], [0], [0], [0], [0], [0], [0], [0], [0], [1], [0], [0], [a**2*lambda], [0], [0], [a**3*lambda], [0], [0], [-a], [0], [0], [0], [0], [0], [lambda], [0], [0], [0], [0], [1], [-a**3*lambda], [0], [0], [0], [0], [a**3], [0], [0], [0], [a**2*lambda], [0], [0], [lambda], [0], [0], [0], [0], [0], [-a**2*lambda*(lambda - 1)], [0], [0], [0], [0], [0], [a**2], [0], [0], [0], [0], [-a**2], [0], [0], [0], [0], [0], [2], [0], [0], [0], [0], [a], [0], [0], [0], [0], [-a*lambda], [0], [0], [0], [0], [0], [-a**3*(lambda + 1)], [0], [0], [-a*(lambda - 1)], [0], [0], [a**3*lambda], [0], [0], [a*lambda], [0], [0], [0], [0], [0], [-a**3*lambda*(lambda - 1)], [0], [0], [0], [0], [0], [0], [0], [0], [-a**2*(lambda - 1)], [0], [0], [lambda*(lambda - 1)], [0], [0], [a*lambda*(lambda - 1)], [0], [0], [a**3*(lambda - 1)], [0], [0], [0], [0], [0], [a**2*(lambda - 1)], [0], [0], [0], [0], [2*a**2], [a*(lambda + 1)], [0], [0], [0], [0], [0], [0], [0], [0], [-a], [0], [0], [a**3], [0], [0], [0], [0], [0], [a*(lambda - 1)], [0], [0], [0], [0], [0], [a], [0], [0], [0], [0], [a], [0], [0], [0], [0], [0], [0], [0], [0], [2*a], [0], [0], [0], [lambda + 1], [0], [0], [0], [0], [0], [-a**3*(lambda - 1)], [0], [0], [0], [0], [2*a**3], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0]])",
+      "factorization_residual": "zero"
+    }
+  ],
+  "cyclic_identity": "all 256 coefficients zero",
+  "special_fiber": "w(0)=a^-1 diag(1,1,a,a)^tensor4 w_T",
+  "generic_consequence": "Over Q(zeta8)(lambda), E is Koszul and E! is AS-regular of global dimension four, H=(1-t)^-4.",
+  "specialization_consequence": "Every lambda transcendental over Q in an algebraically closed characteristic-zero field is regular.",
+  "limits": "No assertion of a single Zariski-open regularity locus, no conclusion for all algebraic lambda or infinity; independent audit pending."
+}

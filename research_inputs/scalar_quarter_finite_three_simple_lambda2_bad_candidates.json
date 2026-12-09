@@ -1,0 +1,246 @@
+[
+  {
+    "name": "low_v11one_1",
+    "coordinates": {
+      "3": "-1 + I",
+      "4": "2*A",
+      "5": "A",
+      "7": "2",
+      "8": "(-1 - I)*(4*A + 4)/2 + 2",
+      "11": "1",
+      "13": "1"
+    },
+    "variable": true,
+    "degree": 3,
+    "expected": 21
+  },
+  {
+    "name": "low_v11one_-1",
+    "coordinates": {
+      "3": "-1 - I",
+      "4": "2*A",
+      "5": "A",
+      "7": "2",
+      "8": "(-1 + I)*(4*A + 4)/2 + 2",
+      "11": "1",
+      "13": "1"
+    },
+    "variable": true,
+    "degree": 3,
+    "expected": 21
+  },
+  {
+    "name": "off1point1",
+    "coordinates": {
+      "1": "1",
+      "3": "-I",
+      "4": "2",
+      "5": "1",
+      "7": "-1 + I",
+      "8": "-1 - I",
+      "9": "1/2",
+      "13": "-1/2 + I/2",
+      "14": "-2"
+    },
+    "variable": false,
+    "degree": 3,
+    "expected": 21
+  },
+  {
+    "name": "off1curve1",
+    "coordinates": {
+      "1": "1",
+      "4": "2",
+      "5": "1",
+      "6": "A/2",
+      "7": "-2",
+      "8": "2*I",
+      "9": "1/2 + I/2",
+      "10": "-A**2*(4 - 4*I)/32",
+      "13": "-1",
+      "14": "A - 2"
+    },
+    "variable": true,
+    "degree": 4,
+    "expected": 37
+  },
+  {
+    "name": "off6point1_1",
+    "coordinates": {
+      "4": "2",
+      "5": "1",
+      "6": "1",
+      "7": "-2",
+      "8": "2*I",
+      "10": "-1/2 + I/2",
+      "13": "-1",
+      "14": "2"
+    },
+    "variable": false,
+    "degree": 4,
+    "expected": 37
+  },
+  {
+    "name": "off6point2_1",
+    "coordinates": {
+      "4": "2*I",
+      "5": "1",
+      "6": "1",
+      "7": "-2 - 2*I",
+      "8": "2",
+      "10": "-1/4 + I/4",
+      "13": "-I",
+      "14": "2"
+    },
+    "variable": false,
+    "degree": 3,
+    "expected": 21
+  },
+  {
+    "name": "singlecurve2_1",
+    "coordinates": {
+      "4": "-2*I",
+      "5": "1",
+      "7": "(1 - I)*(-A - 2)/2",
+      "8": "A",
+      "13": "I"
+    },
+    "variable": true,
+    "degree": 3,
+    "expected": 21
+  },
+  {
+    "name": "singlecurve3_1",
+    "coordinates": {
+      "3": "A*(-1 + I)",
+      "4": "2",
+      "5": "1",
+      "7": "2*A",
+      "8": "-2*I*A - 2 - 2*I",
+      "13": "A"
+    },
+    "variable": true,
+    "degree": 3,
+    "expected": 21
+  },
+  {
+    "name": "off1point-1",
+    "coordinates": {
+      "1": "1",
+      "3": "I",
+      "4": "2",
+      "5": "1",
+      "7": "-1 - I",
+      "8": "-1 + I",
+      "9": "1/2",
+      "13": "-1/2 - I/2",
+      "14": "-2"
+    },
+    "variable": false,
+    "degree": 3,
+    "expected": 21
+  },
+  {
+    "name": "off1curve-1",
+    "coordinates": {
+      "1": "1",
+      "4": "2",
+      "5": "1",
+      "6": "A/2",
+      "7": "-2",
+      "8": "-2*I",
+      "9": "1/2 - I/2",
+      "10": "-A**2*(4 + 4*I)/32",
+      "13": "-1",
+      "14": "A - 2"
+    },
+    "variable": true,
+    "degree": 4,
+    "expected": 37
+  },
+  {
+    "name": "off6point1_-1",
+    "coordinates": {
+      "4": "2",
+      "5": "1",
+      "6": "1",
+      "7": "-2",
+      "8": "-2*I",
+      "10": "-1/2 - I/2",
+      "13": "-1",
+      "14": "2"
+    },
+    "variable": false,
+    "degree": 4,
+    "expected": 37
+  },
+  {
+    "name": "off6point2_-1",
+    "coordinates": {
+      "4": "-2*I",
+      "5": "1",
+      "6": "1",
+      "7": "-2 + 2*I",
+      "8": "2",
+      "10": "-1/4 - I/4",
+      "13": "I",
+      "14": "2"
+    },
+    "variable": false,
+    "degree": 3,
+    "expected": 21
+  },
+  {
+    "name": "singlecurve2_-1",
+    "coordinates": {
+      "4": "2*I",
+      "5": "1",
+      "7": "(1 + I)*(-A - 2)/2",
+      "8": "A",
+      "13": "-I"
+    },
+    "variable": true,
+    "degree": 3,
+    "expected": 21
+  },
+  {
+    "name": "singlecurve3_-1",
+    "coordinates": {
+      "3": "A*(-1 - I)",
+      "4": "2",
+      "5": "1",
+      "7": "2*A",
+      "8": "2*I*A - 2 + 2*I",
+      "13": "A"
+    },
+    "variable": true,
+    "degree": 3,
+    "expected": 21
+  },
+  {
+    "name": "W_boundary_1",
+    "coordinates": {
+      "4": "2",
+      "5": "1",
+      "7": "-2",
+      "8": "2*I",
+      "13": "-1"
+    },
+    "variable": false,
+    "degree": 4,
+    "expected": 38
+  },
+  {
+    "name": "W_boundary_-1",
+    "coordinates": {
+      "4": "2",
+      "5": "1",
+      "7": "-2",
+      "8": "-2*I",
+      "13": "-1"
+    },
+    "variable": false,
+    "degree": 4,
+    "expected": 38
+  }
+]

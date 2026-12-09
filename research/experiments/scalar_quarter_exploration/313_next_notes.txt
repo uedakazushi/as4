@@ -1,0 +1,14 @@
+313正式PASS: scalar±i c1 finite3support U∩aV=<a(b-c),ad>全排除。18普遍originalPf identities,5genericpolyfamilies+13boundarykernels。独立監査pending。
+全6graphcoefからb,c+=za shearでbcのabcoef0。U=(a(b-c),ad,bc+t a²,bd+v a²+w ab,cd+x a²+y ab)。diag(A,B,B,D)とbc交換。outsidea1条件s²+t=v+w s=x+y s0。
+Delta=-v y+w x!=0ならv=y1にnormalize⇒A(t,w,x),wx!=1。kernel4,Nminor-256i(wx-1)^3,Mminor(1+i)(wx-1)^3。Pf155,GCDPはcommonlinearpolynomialf(z0..3)、Pf/GをSingularで使いliftH²/Gを取得するが、formalcheckerは元のPf*W=H²全6本を直接検証（因子の非零仮定なし）。
+Delta0,(w,y)neq0はy1,x=k,v=wk,t+k²!=0。kneq0⇒k1族B(t,w),t!=-1。k0⇒t1族C(w)。w=y0なら(v,x)neq0、v1,t=0/1⇒D0(x),D1(x)。
+B/C generic4,Nminor256w、Mminor(1+i)w³(w-1)(w+1) times(t+1)^3 forB。Dgeneric4,Nminor256x²,Mminor-(1+i)x(x-1)(x+1)。B/C Pf80,D0/1Pf77、H3..5identzero,H0..2²originalIの所属各3本。これらuniversalpolyidentitiesは全params。
+全boundary12+extra1: B/Cw0/1,D0/1x0/1はfull5,H all0。B w0はNminor定数*t,Mminor(t+1)^3/4、t0をextra full5で再計算(Nminor1,Mminor1/4)。B w1Nminorconst,Mminor(-1+i)/2*(t+1)^3。B/C/Dのminus1はfull4、BのMminor6(1+i)(t+1)^3、他const6(1+i)。genericNをminus1specializeしてNminor非零なのでgenericbasisがfullkernelを尽くし、genericHnilidsが適用できる。formal全PASS。
+全three-pointの既済flags: a²-containing 308excluded/309twoASclasses/310excluded; no-a² annsupport1 311+312excluded; annsupport2 313excluded。残りannsupport3が最後。これを排除できれば全3pointは309二classesで完了。
+
+314active: U∩aV=<a(b-c),a(b-d)>。同時shearb,c,d+=zaでbcのabcoefを0にしてU=(a(b-c),a(b-d),bc+t a²,bd+v a²+w ab,cd+x a²+y ab)。outsidea1b=c=d=s条件s²+t=s²+v+w s=s²+x+y s0。差を取ってDelta=(v-t)*y-w*(x-t)。Delta!=0はbinary restrictions span3、Delta0はbasefreepencilの場合などに分岐できる。残余diag(A,B,B,B)はt,v,xを(A/B)²,w,yをA/Bでscale、S3permutationはbcのabcoefを再度shearで消して作用。
+旧cy0_311_otherflags.pyと新cy0_314_sparse.pyはgenerickernel4のprint後に時間切れ。以前のnotesはMminorだと書いたが、ログとコードを再点検するとNの4×4detがSymPy general .detで停滞していた。次にcy0_314_polydet.pyでDomainMatrix over QQ(i)[t,v,x,w,y]の多項式detへ変更し、Nをdet前に314_ann3_raw_kernel.jsonへ保存する。Mのpivotはsparsepoint(t,v,x,w,y)=(0,1,0,0,1)へ変えている。同じ失敗を無制限再試行しない。小行列式がなお重ければM0^-1*MのSCCブロック分割や、Uのq4-q3,q5-q3による単純化を試す。
+
+314追記: numeric-pivot版で全5param kernel4を保存成功。以前の停止はgeneric fraction-field rrefによるpivot選択にもあり、Nを数値点(1,2,3,5,7)で評価してpivot[0,1,2,4]を選び、多項式環detを計算するとNminor=256i*v*(-t*w+t*y-v*y+w*x)*(t*v-t*x-v*x+v*y²-w*x*y+x²)²。Nは314_ann3_raw_kernel.json、minor付は314_ann3_early.json。次はM51minorが重く、cy0_314_minor_blocks.pyで数値M0の逆行列を掛けてSCCブロック分割中。genericrankの完全性はこの時点ではまだ未証明。
+
+314追記2: M0^-1*MのSCCは15次ブロック一つと36個の1次ブロックに分解され、15次det=-(-t*w+t*y-v*y+w*x)^3。他は全1。よって元のM51minor=(1+i)*(-t*w+t*y-v*y+w*x)^3を取得。314_ann3_with_minors.jsonへ保存。Delta!=0の全核を覆うためNの余分なvとQ因子を除く正規化（Mのfree columnsでNを単位化）を次に行う。

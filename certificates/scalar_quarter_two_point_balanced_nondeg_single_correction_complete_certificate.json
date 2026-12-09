@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE canonical balanced nondegenerate formIV fixed projection Q=bc+a\u00b2. Exactly ONE AS4 class per scalar Nakayama sign, full gradedAutGm. Other forms/general/global classification remain open.",
+  "input_sha256": "778d99842583eda800de26dc3d6bcfeca3137f403f0e783e7054d6891e661136",
+  "full_original_cyclic_kernel_rank": 54,
+  "original_QQ_necessary_identities": 11,
+  "original_degree_five_source_count": 5940,
+  "normalized_geometric_candidates_per_sign": 1,
+  "candidate_v": [
+    "0",
+    "-1",
+    "0",
+    "0",
+    "-1/2",
+    "0",
+    "0",
+    "0",
+    "-1",
+    "0",
+    "1",
+    "0"
+  ],
+  "original_P": "1",
+  "final_original_border_after_normalization": "Pf(0,1,2,3,4,5,6,8)=\u2212v0/2",
+  "PBW_order": [
+    "b",
+    "a",
+    "d",
+    "c"
+  ],
+  "PBW_rules": {
+    "(0, 1)": {
+      "(1, 0)": "I"
+    },
+    "(3, 0)": {
+      "(0, 3)": "I"
+    },
+    "(3, 1)": {
+      "(1, 3)": "-I",
+      "(0, 0)": "1 + I"
+    },
+    "(2, 3)": {
+      "(3, 2)": "I"
+    },
+    "(2, 0)": {
+      "(0, 2)": "I",
+      "(3, 3)": "1 - I"
+    },
+    "(2, 1)": {
+      "(1, 2)": "I",
+      "(0, 0)": "-1 + I",
+      "(0, 3)": "2"
+    }
+  },
+  "exact_PBW_overlaps": [
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      3,
+      0,
+      1
+    ]
+  ],
+  "original_flattening_ranks": [
+    1,
+    4,
+    6,
+    4,
+    1
+  ],
+  "original_quadratic_dual_H": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0
+  ],
+  "full_graded_Aut": "Gm",
+  "AS_recognition": "Six original relations equal six ordered quadratic PBW rules; all4 overlaps resolve => Koszul/HS4. Exact dual14641/zero5 equals original apolar Frobenius algebra, yielding AS4 by quadratic duality.",
+  "proved_dependencies": {
+    "certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json": "e50c4caf45eda362da8394dee8eec81a8885cba622cb2499807ec62ce27c1f7c",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_q_atlas_certificate.json": "361527a5882133a3ae94b91ef601f3a6904864e57eab01840dc16f9a49834629"
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Other canonical forms, general corrections, global coverage and independent audits remain open.",
+    "Only graded automorphism group; ordinary isomorphism existence via Bell\u2013Zhang."
+  ],
+  "elapsed_seconds": 22.981736245012144
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "case": "curve_split_q2_QQ",
+    "singular_version": "4.4.1",
+    "script_sha256": "8ae2b1cb6023bbbc95cf8c1b3c7c71519566652ae8491d311048b2b3500ca365",
+    "script": "certificates/scalar_quarter_Kronecker_samples_discovery/curve_split_q2_QQ.sing",
+    "unit": false,
+    "output": "// ** G is no standard basis\n// ** G is no standard basis\nGB_BEGIN\n192*t+125*h,\n20*v3-81*t,\nv2-3,\n14745360962526*v1-5822774050426*v3+8099605893573*t,\n1875*h^2-512\nGB_END\nCURVE_SPLIT_Q_QQ_DISCOVERY_PASS\n",
+    "qbranch": 2
+  },
+  {
+    "case": "curve_split_q1_QQ",
+    "singular_version": "4.4.1",
+    "script_sha256": "ca6dfa0923436748b80a40016140012e094b327066c49c97ea164aab5b4599b2",
+    "script": "certificates/scalar_quarter_Kronecker_samples_discovery/curve_split_q1_QQ.sing",
+    "unit": false,
+    "output": "// ** G is no standard basis\n// ** G is no standard basis\nGB_BEGIN\nv2*t+v1-v3,\n14*v1*v3-6*v3^2+9*v1*t+3*v3*t+2*v2-4,\n7*v2^2-24*v1*v3-8*v3^2-8*v2-12,\n7*v1*v2-3*v2*v3+8*v2*t+14*v1-6*v3,\n7*v1^2-10*v1*v3+3*v3^2-6*v1*t-2*v3*t,\n256*v3^2*t-216*v1*t^2-72*v3*t^2-119*v1*v2-5*v2*v3+68*v2*t-182*v1-66*v3+264*t,\n11718*v1*t^2*h-4158*v3*t^2*h+9072*t^3*h-2*v2*v3*h+42*v1*t+14*v3*t+109*v1*h-113*v3*h-210*t*h-7*v2,\n256*v3^3*h+574182*v1^2*t*h-778140*v1*v3*t*h+203670*v3^2*t*h+444528*v1*t^2*h-444528*v3*t^2*h-2058*v1*v2*t-686*v2*v3*t-5341*v1*v2*h+5601*v2*v3*h+10290*v2*t*h+343*v2^2+264*v3*h,\n16003008*t^4*h-1456*v2*v3^2*h+74088*v1*t^2+24696*v3*t^2+26912*v3^2*h+745956*v1*t*h-591012*v3*t*h-963144*t^2*h+7456*v2*h+14749*v1-13377*v3-32928*t-14912*h,\n4064256*v3*t^3*h-1408*v2*v3^2*h+2057688*v1^2*h-381510*v2^2*h+308622*v1*v3*h+516194*v3^2*h+1374057*v1*t*h-1893981*v3*t*h+2455488*t^2*h+721330*v2*h+21952*v1-9408*v3-9408*t+83380*h\nGB_END\nCURVE_SPLIT_Q_QQ_DISCOVERY_PASS\n",
+    "qbranch": 1
+  }
+]

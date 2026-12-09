@@ -1,0 +1,188 @@
+{
+  "status": "PASS_FIRST_I_STRUCTURAL_DESCENT_INDEPENDENT_FINITE_SCOPE",
+  "resolution": {
+    "status": "PASS_INDEPENDENT_GENERIC_PFAFFIAN_COMPLEX_AND_TENSOR_BETTI",
+    "arithmetic": "exact sparse integer polynomials for complex identities and 4x4 determinants; integer combinatorics for Betti/Hilbert checks",
+    "chain_entries": 10,
+    "principal_determinants": 5,
+    "betti": [
+      {
+        "homological_degree": 0,
+        "shifts": [
+          {
+            "shift": 0,
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "homological_degree": 1,
+        "shifts": [
+          {
+            "shift": 2,
+            "multiplicity": 15
+          }
+        ]
+      },
+      {
+        "homological_degree": 2,
+        "shifts": [
+          {
+            "shift": 3,
+            "multiplicity": 15
+          },
+          {
+            "shift": 4,
+            "multiplicity": 75
+          }
+        ]
+      },
+      {
+        "homological_degree": 3,
+        "shifts": [
+          {
+            "shift": 5,
+            "multiplicity": 153
+          },
+          {
+            "shift": 6,
+            "multiplicity": 125
+          }
+        ]
+      },
+      {
+        "homological_degree": 4,
+        "shifts": [
+          {
+            "shift": 6,
+            "multiplicity": 75
+          },
+          {
+            "shift": 7,
+            "multiplicity": 405
+          }
+        ]
+      },
+      {
+        "homological_degree": 5,
+        "shifts": [
+          {
+            "shift": 8,
+            "multiplicity": 405
+          },
+          {
+            "shift": 9,
+            "multiplicity": 75
+          }
+        ]
+      },
+      {
+        "homological_degree": 6,
+        "shifts": [
+          {
+            "shift": 9,
+            "multiplicity": 125
+          },
+          {
+            "shift": 10,
+            "multiplicity": 153
+          }
+        ]
+      },
+      {
+        "homological_degree": 7,
+        "shifts": [
+          {
+            "shift": 11,
+            "multiplicity": 75
+          },
+          {
+            "shift": 12,
+            "multiplicity": 15
+          }
+        ]
+      },
+      {
+        "homological_degree": 8,
+        "shifts": [
+          {
+            "shift": 13,
+            "multiplicity": 15
+          }
+        ]
+      },
+      {
+        "homological_degree": 9,
+        "shifts": [
+          {
+            "shift": 15,
+            "multiplicity": 1
+          }
+        ]
+      }
+    ],
+    "h_vector": [
+      1,
+      9,
+      30,
+      45,
+      30,
+      9,
+      1
+    ],
+    "degree": 125,
+    "canonical_shift": 3,
+    "twice_Hilbert_polynomial_ascending": [
+      400,
+      -375,
+      125
+    ],
+    "degree_three_dimension": 199,
+    "limitations": [
+      "Exactness uses the written height-three and depth proof; d squared zero alone is insufficient.",
+      "Application to original Q15 depends on the generic three-Pfaffian-block theorem.",
+      "No assertion on discriminant-zero or other exceptional closed fibers, original full Pfaffian necessity, or AS4 classification."
+    ]
+  },
+  "cubic": {
+    "status": "PASS_UNIVERSAL_CUBIC_FROBENIUS_AND_DOUBLE_ROOT_TRACE_OBSTRUCTION",
+    "arithmetic": "exact sparse integer polynomial and Laurent polynomial identities",
+    "cubic": "h^3-y*h^2+x*h-1",
+    "lambda_Gram_determinant": -1,
+    "trace_Gram_determinant": "x^2*y^2-4*x^3-4*y^3+18*x*y-27",
+    "dual_basis": [
+      "h^2-y*h+x",
+      "h-y",
+      "1"
+    ],
+    "identity": "Tr(p)=lambda(f'(h)*p)",
+    "congruence_factor": "2*(h^3-y*h^2/2+1/2)=h*fprime(h) modulo f",
+    "double_root": {
+      "x": "r^2+2/r",
+      "y": "2*r+r^-2",
+      "nilpotent": "(h-r)*(h-r^-2)",
+      "nilpotent_square_zero": true,
+      "all_three_trace_tests_zero": true,
+      "lambda_nilpotent": 1,
+      "trace_rank_two_minor": "2*(r-r^-2)^2"
+    },
+    "limitations": [
+      "This proves a structural algebra lemma, not a new all-parameter AS necessity.",
+      "Applying coefficient extraction to original Pfaffians requires a verified integral membership identity and every denominator to be a declared unit."
+    ]
+  },
+  "membership": {
+    "status": "PASS_INDEPENDENT_ALL_QQ_ORIGINAL_PFAFFIAN_MEMBERSHIP",
+    "identities": 390,
+    "coefficient_ring": "QQ[h,y,t]",
+    "Q_clearing_power": 2,
+    "denominator": "-16/75*h^30*t^3",
+    "max_polynomial_terms": 16,
+    "consequence": "In B=QQ[x,y,t,t^-1][h]/(h^3-y*h^2+x*h-1), every P_j belongs to the extension of the original Q15 ideal. h is a unit with h^-1=h^2-y*h+x. Applying coefficient lambda produces necessary quadrics at every closed coefficient point with t nonzero, including Delta=0.",
+    "limitations": [
+      "This independently verifies the 390 membership identities only, not the parent's full original cyclic/Pfaffian certificate.",
+      "Equality of the coefficient-quadrics ideal and Q15 on every closed fiber is not established.",
+      "Neither candidate exhaustion nor full L/B necessity nor AS sufficiency follows."
+    ]
+  }
+}

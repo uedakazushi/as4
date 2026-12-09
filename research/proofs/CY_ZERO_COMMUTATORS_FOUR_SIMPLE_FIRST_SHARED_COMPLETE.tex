@@ -1,0 +1,189 @@
+\clearpage
+\section{四単純基点型の最初の非零共有係数chartの全分類}
+\label{sec:cy-zero-commutators-four-simple-first-shared-complete}
+(FS1)--(FS2)の全21係数を保持し、今回は
+\[
+ x_1\ne0,\qquad x_0=x_3=x_4=0
+ \tag{FN1}
+\]
+を満たすchartと、その全monomial群による移動を分類する。
+他の共有頂点係数をあらかじめ零と仮定しない。
+共有係数非零の全層が(FN1)へ移る、という主張ではない。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-first-shared-complete}
+(FN1)の対象は次の統一表示を持つ。
+記載のない$x_i$は零とし、
+\[
+ \begin{gathered}
+ x_1=1,\quad x_2=e,\quad x_5=f,\quad x_9=r,\quad
+ x_{11}=-c,\quad x_{15}=c,\\
+ x_{19}=\lambda/16-c^2,\quad x_{20}=-e/16,\quad g=1/8,\\
+ (\lambda-1)c=ce=cr=0,\qquad 16fr=\lambda^2-1,\\
+ \lambda\ne0,-1,\qquad c\ne\pm1/4.
+ \end{gathered}
+ \tag{FN2}
+\]
+これらは全許容値でKoszulかつ四次元CY型AS正則であり、
+Hilbert級数は$(1-z)^{-4}$である。
+重複を除いた一覧と全同型条件は次の通りである。
+\[
+\begin{array}{c|c|c|c|c|l}
+ \text{名称}&\lambda&c&e& (f,r)&\text{パラメータ域と同型条件}\\ \hline
+ L_c&1&c&0&(0,0)&c\ne\pm1/4,\quad c' =\pm c\\
+ M_c&1&c&0&(1,0)&c\ne0,\pm1/4,\quad c'=\pm c\\
+ F^\varepsilon_\lambda&\lambda&0&\varepsilon&(1,(\lambda^2-1)/16)
+   &\lambda\ne0,-1,\quad \lambda'=\lambda^{\pm1}\\
+ G^\varepsilon&1&0&\varepsilon&(0,1)&\varepsilon=0,1\\
+ K&1&0&1&(0,0)&\text{一つの同型類}
+\end{array}
+\tag{FN3}
+\]
+$F$でも$\varepsilon=0,1$とする。
+異なる行、または異なる$\varepsilon$の間に同型はない。
+従って三つの個別表示と四つの一パラメータ族となる。
+ここで「個別表示」はモジュライにおける位相的孤立性を主張しない。
+
+全次数付き自己同型群の単位連結成分と成分数は
+\[
+\begin{array}{c|c|c}
+ \text{族}&\text{単位連結成分}&\text{成分数}\\ \hline
+ L_c&\mathbb G_m^3&2\ (c\ne0),\quad4\ (c=0)\\
+ M_c&\mathbb G_m^2&2\\
+ F^0_\lambda&\mathbb G_m^2&2\ (\lambda\ne1),\quad4\ (\lambda=1)\\
+ F^1_\lambda&\mathbb G_m&2\ (\lambda\ne1),\quad4\ (\lambda=1)\\
+ G^0&\mathbb G_m^2&4\\
+ G^1&\mathbb G_m&4\\
+ K&\mathbb G_m^2&2
+\end{array}
+\tag{FN4}
+\]
+であり、全群そのものの行列表示は(FN8)で与える。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全係数からの被覆}
+対角作用により$x_1=1$とできる。
+残る射影対角群を$\operatorname{diag}(1,t_1,t_2,1)$と書くと、
+$x_2,x_5$の重みはそれぞれ$t_2/t_1,1/(t_1t_2)$である。
+標数零の代数閉体なので、両者を独立に$0$または$1$へ規格化できる。
+以下、$(x_2,x_5)$に応じて四枝を調べる。
+$h=x_{15}$、$s=16h^2-1$と書く。
+消去には$\lambda$と$\lambda+1$以外の量を割らない。
+全消去式と残余式は検証書に記録した。
+
+$(0,0)$では残る変数は$h,x_6,x_7,x_8,x_9$であり、
+残余条件は可逆因子を除いて
+\[
+ hx_9=0,\quad sx_6=sx_7=0,\quad
+ (\lambda-1)s=0,\quad s\{(\lambda-1)h+x_8\}=0.
+ \tag{FN5}
+\]
+$s\ne0$なら$\lambda=1,x_6=x_7=x_8=0,hx_9=0$を得る。
+$s=0$なら$h=\pm1/4,x_9=0$であり、残り三変数を自由にした二つの境界表示となる。
+
+$(0,1)$では$h,x_6,x_{17}$を残す。
+残余式に$hx_6,hx_{17},sx_6,sx_{17}$が含まれるため、
+全ての場合に$x_6=x_{17}=0$である。
+残る条件は$h(\lambda-1)s=0$である。
+従って$h=0$の族、$\lambda=1$の族、および$h=\pm1/4$の二境界表示で尽くされる。
+
+$(1,0)$では$h,x_6,x_7,x_8,x_9$を残す。
+$s\ne0$の局所化では残余式から
+$\lambda=1,h=x_6=x_7=x_8=0$を得て、$x_9$のみ自由である。
+$h=\pm1/4$では、条件は
+\[
+ x_9=x_6^2,\quad
+ x_6(\lambda h+x_8)=0,\quad
+ (\lambda h+x_8)((\lambda+1)h+x_8)=0
+ \tag{FN6}
+\]
+となる。
+従って$x_8=-\lambda h$の枝と、
+$x_8=-(\lambda+1)h,\ x_6=0$の枝があり、$x_7$はいずれも自由である。
+二つの符号を合わせて四境界表示となる。
+
+$(1,1)$では$h,x_6,x_7$を残す。
+$h\ne0$なら残余式から$x_6=x_7=0$、
+$(\lambda-1)s=0$となる。
+$\lambda=1$を代入すると非零定数倍の$h$が残り矛盾する。
+$s=0$を代入しても$\lambda(\lambda+1)\ne0$に反する。
+従って$h=0$であり、さらに$x_6=x_7=0$を得る。
+検証器は$\lambda(\lambda+1)h$による飽和が単位イデアルになることも確認する。
+
+ここまでの八つの境界表示について、元の関係空間から三次の全語行列を計算する。
+$(0,0)$の二表示は$\dim A_3=22$、
+$(0,1)$の二表示は21、
+$(1,0)$の$x_8=-\lambda h$側は21、他方は22である。
+いずれも有理関数体上の厳密階数であり、全語行列の階数半連続性により
+全ての許容特殊値を同時に除外する。
+残る六表示はちょうど(FN2)を対角規格化したものである。
+以上は$D=0$から必要条件を取り出すだけの議論ではなく、
+各表示を元の全残余行列へ代入し$D=0$を確認している。
+
+\paragraph{全許容値の正則性}
+六つの残存表示の全てに対して、双対代数$E$の次数別次元は
+$(1,4,6,4,1,0)$であり、
+\[
+ 0,\quad(b),\quad(a,b),\quad(a,b,d),\quad E_+
+ \tag{FN7}
+\]
+は右Koszul flagとなる。
+各段階のcolonは新しく得たイデアル自身である。
+商空間、積写像、colonの包含と次数別次元を厳密に検算し、
+各行列消去で用いるpivotは$\lambda,\lambda+1,4h-1,4h+1$の積の定数倍に限る。
+従って一般点だけでなく全許容値を覆う。
+$E_i\times E_{4-i}\to E_4$の三つの行列式も同じ局所化環の単元である。
+例えば$(0,1)$の$h=0$族では$(1/\lambda,-1/\lambda^2,1/\lambda)$、
+$(1,1)$族では$(-256/\lambda,-256/\lambda^2,-256/\lambda)$となる。
+Koszul flag、Frobenius性、双対のHilbert多項式から、
+既出の有限双対判定により所要のAS正則性とHilbert級数を得る。
+CY性は元の反巡回テンソル構成による。
+八次までのHilbert一致も探索時に確認したが、正則性の証明にはその有限一致を用いない。
+
+\paragraph{全同型と全自己同型}
+(FN2)では$\lambda/16-c^2\ne0$である。
+実際$c=0$なら$\lambda\ne0$を用い、$c\ne0$なら$\lambda=1,c\ne\pm1/4$を用いればよい。
+従って共有係数の非零支持はちょうど$\{x_1,x_{19}\}$である。
+全基点安定化群はmonomial群なので、同型を与える置換は
+$1,(bc),(ad),(ad)(bc)$の四つだけである。
+$(bc)$を含む二つは$x_2=e$を$x_0$方向へ移すため、$e=0$の場合だけ許される。
+これらの$(\lambda,c)$への作用は順に
+\[
+ (\lambda,c),\quad(1/\lambda,-c/\lambda),\quad
+ (1/\lambda,c/\lambda),\quad(\lambda,-c).
+\]
+対角作用を含めても$e,f,r$の零・非零は変わらず、
+$fr=(\lambda^2-1)/16$以外の連続不変量は残らない。
+$f\ne0$を1に、または$f=0,r\ne0$なら$r$を1に、
+それらとは独立に$e\ne0$を1にできる。
+$c\ne0$なら$\lambda=1,e=r=0$であることも使うと(FN3)を得る。
+$M_0=F^0_1$、$e=f=r=c=0$の表示は$L_0$であり、一覧では重複を除いた。
+これで必要十分性と族間非同型が従う。
+
+全自己同型を明示する。
+許される上記置換$\sigma$のうち$(\lambda,c)$を固定するものを選び、
+(FS11)の規約で変換した混合行列の係数を$x_i^\sigma$、
+$\beta=x_1^\sigma$とする。
+全自己同型はちょうど
+\[
+ \begin{gathered}
+ u\operatorname{diag}(1,t_1,t_2,\beta)P_\sigma,\qquad
+ u,t_1,t_2\ne0,\\
+ x_2^\sigma\frac{t_2}{t_1\beta}=e,\qquad
+ x_5^\sigma\frac{\beta}{t_1t_2}=f,\qquad
+ x_9^\sigma\frac{t_1t_2}{\beta}=r
+ \end{gathered}
+ \tag{FN8}
+\]
+である。$\beta$は全て非零である。
+各置換に対する全係数は検証書に記録し、対角規格化後の行列一致を確認した。
+$e=0$なら残る対角条件は高々一つで連結である。
+$e\ne0$でさらに$f$または$r$が非零なら二つの条件が独立となり、
+非零平方根の二つの選択が残る。
+許容置換数は$c=0$または$\lambda=1$のときだけ増える。
+これを(FN3)の各行へ適用すると(FN4)となる。
+抽象的な有限拡大を未確認の直積として同定する必要はなく、(FN8)が全群を決定する。
+\end{proof}
+
+対応するPython検証器とJSON計算証明書に、全消去表と有限計算を保存した。
+$x_0\ne0$ の場合と重なる $H_{\lambda,0}$ は定理\ref{thm:cy-zero-commutators-four-simple-second-shared-open-complete}で同定する。

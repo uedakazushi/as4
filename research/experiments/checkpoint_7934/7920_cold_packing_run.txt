@@ -1,0 +1,24 @@
+LOSSLESS_COLD_PACK 7632_fixed_kappa5_univariate_p2305843009213693951.json 5547499
+LOSSLESS_COLD_PACK 7632_fixed_kappa5_univariate_p2305843009213693921.json 5547786
+LOSSLESS_COLD_PACK 7636_fixed_kappa5_degree0to4_survey_p1000000007.json 5070989
+LOSSLESS_COLD_PACK 7632_fixed_kappa5_univariate_p1000000009.json 5064950
+LOSSLESS_COLD_PACK 7632_fixed_kappa5_univariate_p1000000007.json 5065157
+LOSSLESS_COLD_PACK 7594_lazy230_rawdegree6_p2305843009213693921.json 3272130
+LOSSLESS_COLD_PACK 7594_lazy230_rawdegree6_p2305843009213693951.json 3271431
+LOSSLESS_COLD_PACK 7592_lazy230_rawdegree6_33points_p1000000007.json 2929277
+LOSSLESS_COLD_PACK 7592_lazy230_rawdegree6_33points_p1000000009.json 2929417
+LOSSLESS_COLD_PACK 7584_lazy230_rawdegree6_25anchors_p1000000007.json 2928625
+LOSSLESS_COLD_PACK 7584_lazy230_rawdegree6_25anchors_p1000000009.json 2928770
+LOSSLESS_COLD_PACK 7582_lazy230_rawdegree6_fresh_p1000000007.json 2927925
+LOSSLESS_COLD_PACK 7582_lazy230_rawdegree6_fresh_p1000000009.json 2928064
+LOSSLESS_COLD_PACK 7637_fixed_kappa5_degree3_p2305843009213693951.json 2178948
+LOSSLESS_COLD_PACK 7637_fixed_kappa5_degree3_p2305843009213693921.json 2178907
+LOSSLESS_COLD_PACK 7637_fixed_kappa5_degree3_p1000000007.json 1956600
+LOSSLESS_COLD_PACK 7637_fixed_kappa5_degree3_p1000000009.json 1956684
+LOSSLESS_COLD_PACK 7530_exact_lazy253_saved_source_pool.json 18952316
+LOSSLESS_COLD_PACK 7554_exact_lazy230_saved_source_pool.json 17900518
+Traceback (most recent call last):
+  File "/workspace/as4/work/7920_pack_inactive_diagnostics_for_full_matrix_repack.py", line 17, in <module>
+    save();assert shutil.disk_usage(active.parent).free>=needed,'No active matrix removed; further lossless capacity alternative required';print('CAPACITY_FOR_FULL_ACTIVE_REPACK_ADMITTED',shutil.disk_usage(active.parent).free,needed,flush=True)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: No active matrix removed; further lossless capacity alternative required

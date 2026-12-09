@@ -1,0 +1,1 @@
+< "work/327_N3_c_100_data.sing";ideal T=(xi6*H[1])^1,(xi6*H[2])^2,(xi6*H[3])^2,(xi6*H[4])^1,(xi6*H[5])^1,(xi6*H[6])^2, (xi6^2+xi2*xi9)^2;matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){if(W[aa,bb]!=0){write("work/328_c100_global_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}}quit;

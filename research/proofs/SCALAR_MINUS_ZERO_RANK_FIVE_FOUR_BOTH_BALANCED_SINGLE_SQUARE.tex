@@ -1,0 +1,90 @@
+\subsection{釣り合う通常射影で一方の平方だけが零の場合}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-both-balanced-single-square}
+命題\ref{prop:minus-zero-rank-five-four-both-balanced-torus}の通常射影で
+$R^2\ne-1$, $k\ne1$, $\beta\gamma=0$, $(\beta,\gamma)\ne(0,0)$ とする。
+$I^2=-1$ を一つ固定する。列と行の順序を選んで $\gamma=0$,
+$t=IR(R-1)$ とできる。次を置く。
+\[
+ s=(V-V^{-1})/2,\quad C_0=(V+V^{-1})/2,\quad W=(R+s)/C_0,\quad
+ \lambda=(R+1)/(R-1),
+\]
+\[
+ L_1=\frac{\lambda V^2-\lambda^{-1}}{V^2+1},\qquad
+ L_2=\frac{\lambda^{-1}V^2-\lambda}{V^2+1}.
+\]
+基底パラメータは $R(R^4-1)V(V^4-1)(R-s)(R+s)L_1L_2\ne0$、
+各基底上の候補パラメータは $U\ne0$ である。候補が AS 正則である必要十分条件は
+\[
+ (U-L_2/V)(U+VL_1)
+ \left(U+1-\frac{(\lambda+\lambda^{-1})V}{V^2+1}\right)\ne0 .
+\]
+特に各許容基底に正則点が存在する。正則点は
+$(R,V,U)\mapsto(R,-V^{-1},L_1L_2/U)$ が生成する同じ軌道に属するとき、
+かつそのときに限り次数付き同型である。自己同型群は次数倍率 $k_0^\times$、
+単冪共役類は恒等元の一つでその中央化群は全群である。
+\end{theorem}
+\begin{proof}
+$\eta=0$ とすると平方条件から
+$q=(R^2+1)K/(2R^2k)$, $t^2=-R^2(R-1)^2$ となり、
+$q\ne0$ である。行交換が $t$ の符号を変える。
+$s=R(k-1)/K$ とおけば $k=(R+s)/(R-s)$。
+$B=Kq-2=(R^2(k-1)^2+K^2)/(2R^2k)$ であるから、
+非共鳴条件は $1+s^2\ne0$ に帰着する（$A=4k$）。
+$C_0^2=1+s^2$ の平方根を選ぶと $V=s+C_0$, $V^{-1}=C_0-s$。
+従って $V^2=1$ は $k=1$、$V^2=-1$ は $C_0=0$ に対応する。
+$r_-=2RV-V^2+1$, $r_+=2RV+V^2-1$ はそれぞれ $2V(R-s),2V(R+s)$ である。
+射影分母は
+\begin{align*}
+ J&=2r_+\{(R+1)V-R+1\}\{(R-1)V+R+1\}/r_-^2,\\
+ J'&=-2\{(R-1)V-R-1\}\{(R+1)V+R-1\}/r_+ .
+\end{align*}
+よって $JJ'\ne0$ と $L_1L_2\ne0$ は同値である。
+
+前命題の $W$ として上式を取ると、$P=-(W/(2R))^2L_1L_2$,
+$e=-V(R^2+1)W/[R(R^2-1)(V^2+1)]$。$Z=WU/(2R)$ とすれば
+\[
+ d=\tfrac12+(U+L_1L_2/U)/(4R),\qquad
+ i=e+W(U-L_1L_2/U)/(4R).
+\]
+残る七係数は命題\ref{prop:minus-zero-rank-five-four-both-balanced-conics}の式で得る。
+$C_0$ の符号を変えると $V$ は $-1/V$、$(L_1,L_2)$ は $(-L_2,-L_1)$ に移る。
+$Z\mapsto P/Z$ が上記の $U$ の変換を与える。
+列交換は零となる平方の位置を変え、行交換は $t$ の符号を変えるので、
+この正規形の同型判定と群の主張が前命題より従う。
+
+\paragraph{三因子の補集合}
+基底を $x,y,P_0,Q_0$ とする。今回は零積対の両点が $Q_0$ に一致する。次を用いる。
+\begin{align*}
+ w_1&=\left(\frac{I(R-1)(R+I)V(R-s)}{(V-I)^2},0,
+             \frac{-2V(R+s)}{(V-I)^2},1\right),\\
+ w_2&=\left(-\frac{I(R-1)(R-I)}{2k},-\frac{I(R-1)(R+I)}2,1,0\right),\\
+ M&=-\frac{R-s}{R+s}\frac{(R-1)V-(R+1)}{(R+1)V-(R-1)} .
+\end{align*}
+$E=\langle x,y\rangle$, $F=\langle P_0,Q_0\rangle$,
+$E'=\langle y,w_1\rangle$, $F'=\langle Q_0,w_2\rangle$ は各点で平面である。
+$ED_1,FD_1$ の消去テンソルの純混合ブロックはそれぞれ
+\[
+ \begin{pmatrix}U-IL_2&M(U-IL_1)\\W(U+IL_2)&WM(U+IL_1)\end{pmatrix},\qquad
+ \begin{pmatrix}U+IL_2&W(U-IL_2)\\M(U+IL_1)&WM(U-IL_1)\end{pmatrix}.
+\]
+行列式は $\pm2IWM(L_1-L_2)U$ で、$L_1-L_2=4R/(R^2-1)$ より単元。
+元の六列との所属を関数体で照合し、列の一定階数六により全点に移す。
+同様に $x^2=y^2=Q_0^2=0$ と、四つの包含
+$yE'\subset xD_1$, $w_1F\subset yD_1$, $P_0F'\subset Q_0D_1$,
+$w_2E\subset Q_0D_1$ に必要な階数上界を六列で確認する。
+四点（重複を含む）の左右積と四平面の右積について、再現検証器で
+三次および五次の指定小行列式を元の六列から作り、
+基底の単元と定理の三因子で局所化する。各イデアルは単位イデアルとなる。
+これで四点の階数三と四平面の階数五が全点で成立する。
+定理\ref{thm:minus-zero-rank-five-complement-three-koszul}により AS 正則性を得る。
+
+\paragraph{三つの除外点}
+三因子の零集合は基底上の関数のグラフと $U\ne0$ との共通部分である。
+三つのグラフの一般点でそれぞれ $v=x,y,Q_0$ と取る。
+六列の左右評価の左核 $O_v,I_v$ を計算するといずれも二次元であり、
+$(O_v\otimes I_v)\cap\mathcal R^\perp$ も二次元である。
+二つの独立なテンソルを $v$ で連結することで $\dim A_{3n}\ge2^n$。
+各グラフは既約で、各次数の関係行列の階数は特殊化で増加しない。
+下界はグラフの交点を含む全点に移り、有限 GK 次元を排除する。
+一方、各基底で除かれる $U$ は高々三点である。
+\end{proof}

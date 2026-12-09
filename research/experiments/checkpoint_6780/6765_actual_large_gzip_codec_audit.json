@@ -1,0 +1,26 @@
+{
+  "status": "PASS_FULL_ACTUAL_LARGE_COMPACT_BYTES_GZIP_CODEC_AND_ALL_TARGET_EXPORT_SCALES",
+  "records": [
+    {
+      "original": "work/6758_completed_global_L_prefix_factorized.bin",
+      "compressed": "work/6762_actual_large_gzip_roundtrip_factorized.bin.gz",
+      "uncompressed_bytes": 1156064971,
+      "compressed_bytes": 563384560,
+      "uncompressed_sha256": "44718b919b8b3877b75bd59e570c1380b7ab2cfdf57e582a1abf596a9deacaeb",
+      "compressed_sha256": "51376b7286ff4b57c307871866cc634d4ec5a87bddbb0e38f2deeb844843cc8a",
+      "all_decompressed_actual_bytes_compared_directly": true
+    },
+    {
+      "original": "work/6750_parallel_global_L_continuation_factorized.bin",
+      "compressed": "work/6750_parallel_global_L_continuation_factorized.bin.gz",
+      "uncompressed_bytes": 879379604,
+      "compressed_bytes": 420006218,
+      "uncompressed_sha256": "25836edefa2ee0dc399fb5c8e06f607a86fe65db6f96f8fe2e8f72625af154b8",
+      "compressed_sha256": "deb6285d801d3fee64f713d30684366d0d9f18897d8981ee1d07dea7cc779d21",
+      "all_decompressed_actual_bytes_compared_directly": true
+    }
+  ],
+  "current_retained_compact": "work/6762_actual_large_gzip_roundtrip_factorized.bin.gz",
+  "seconds": 23.178776408021804,
+  "scope": "Lossless exact stream compression only. Original saved algebraic values unchanged; zero pivot codec run does not mean pivot exhaustion."
+}

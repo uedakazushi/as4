@@ -1,0 +1,229 @@
+{
+  "status": "PASS",
+  "scope": "Finite original 11-ideal Koszul filtration over a finite etale function-field algebra. There exists a COMMON NONEMPTY ZARISKI OPEN of CLOSED t on which all12 binary candidates are AS4; after excluding0 and symmetrizing t->-t, exactly2classes/fixedt, full elliptic invariants and gradedAutGm. Exceptional closed parameters/global classification remain open.",
+  "input_sha256": "41851ed5468b14ab3f4005af1fc95fd9356ed394c7636ffce4dae78f4eabb490",
+  "original_four_cycle_edges": 4,
+  "original_point_rank3_minors": [
+    {
+      "point": 0,
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "point": 1,
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "field": "QQ(i)(t,eta,r,delta)[theta]/(theta\u00b2-(b\u00b2-4c));delta\u00b2=t\u00b2-4; irreducibility of auxiliary quadratic not assumed",
+  "filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "36": [
+        22,
+        3,
+        36
+      ],
+      "22": [
+        8,
+        1,
+        31
+      ],
+      "31": [
+        15,
+        4,
+        23
+      ],
+      "23": [
+        13,
+        0,
+        25
+      ],
+      "25": [
+        8,
+        5,
+        22
+      ],
+      "8": [
+        1,
+        2,
+        13
+      ],
+      "13": [
+        2,
+        3,
+        10
+      ],
+      "10": [
+        1,
+        4,
+        15
+      ],
+      "15": [
+        2,
+        5,
+        8
+      ],
+      "2": [
+        0,
+        1,
+        2
+      ],
+      "1": [
+        0,
+        0,
+        1
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "36": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ],
+      "22": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "31": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "23": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "25": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "8": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "13": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "10": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "15": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "3": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "4": [
+        1
+      ]
+    },
+    "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+  },
+  "verified_nonzero_G8_pivot_norms": 197,
+  "generic_cover_dependency_sha256": "91a80c58dbf0ea1730d6ad2bbb7117c6b38db7739b1c371f55449a2bf0090fb6",
+  "common_open_proof": "Invert coordinate denominators, tower discriminant norms and the base norms of the finite197 nonzero pivot norms. Further shrink by finite original quadratic-dual degree3/4/5 rank/Frobenius conditions and finite generic candidate-cover identities. All are nonzero at the generic point, giving a single nonzero parameter polynomial. This is finite, unlike intersection of infinitely many bar-complex opens. Exact exceptional-factor inventory not completed.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "No classification of the finite exceptional closed parameters.",
+    "Common open proved to exist; minimal exception factors not yet enumerated.",
+    "General xa\u00b2+yac corrections and other global strata/coverage/audits remain open.",
+    "Only graded automorphism group."
+  ],
+  "elapsed_seconds": 834.1275706379965
+}

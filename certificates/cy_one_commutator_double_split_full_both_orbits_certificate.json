@@ -1,0 +1,315 @@
+{
+  "status": "PASS",
+  "scope": "Isomorphism and full graded automorphisms of all AS-regular normalized S4_22 four-cross candidates with s*t*h*k!=0, at every volume and both commutator ranks.",
+  "generators": [
+    {
+      "name": "P",
+      "matrix": "Matrix([[0, 1, 0, 0], [hh*kk, 0, 0, 0], [0, 0, -kk, 0], [0, 0, 0, -hh]])",
+      "top_normalization": "-hh**2*kk**2",
+      "action": {
+        "x0": "-x4/hh**2",
+        "x1": "-x7/(hh*kk)",
+        "x2": "-x8/kk**2",
+        "x3": "-kk*x3/hh",
+        "x4": "-kk**2*x0",
+        "x5": "ss - x5",
+        "x6": "-hh*x6/kk",
+        "x7": "-hh*kk*x1",
+        "x8": "-hh**2*x2",
+        "ss": "ss",
+        "tt": "-tt",
+        "hh": "kk",
+        "kk": "hh",
+        "g": "g"
+      }
+    },
+    {
+      "name": "Q",
+      "matrix": "Matrix([[-1, 0, 0, 0], [0, -1, 0, 0], [0, 0, 0, 1], [0, 0, 1, 0]])",
+      "top_normalization": "-1",
+      "action": {
+        "x0": "-x2",
+        "x1": "-x1",
+        "x2": "-x0",
+        "x3": "-x6",
+        "x4": "-x8",
+        "x5": "-tt - x5",
+        "x6": "-x3",
+        "x7": "-x7",
+        "x8": "-x4",
+        "ss": "-ss",
+        "tt": "tt",
+        "hh": "kk",
+        "kk": "hh",
+        "g": "g"
+      }
+    },
+    {
+      "name": "S",
+      "matrix": "Matrix([[0, 0, 1, 0], [0, 0, 0, hh], [-hh, 0, 0, 0], [0, -1, 0, 0]])",
+      "top_normalization": "hh**2",
+      "action": {
+        "x0": "-x0",
+        "x1": "-x3/hh",
+        "x2": "-x4/hh**2",
+        "x3": "-hh*x1",
+        "x4": "-hh**2*x2",
+        "x5": "-x5",
+        "x6": "-x7/hh",
+        "x7": "-hh*x6",
+        "x8": "-x8",
+        "ss": "tt",
+        "tt": "ss",
+        "hh": "hh",
+        "kk": "kk",
+        "g": "g"
+      }
+    }
+  ],
+  "group_relations": [
+    "P^2=Q^2=S^2=1 on normalized parameters",
+    "PQ=QP",
+    "SPS=Q"
+  ],
+  "eight_actions": [
+    {
+      "word": "1",
+      "action": {
+        "x0": "x0",
+        "x1": "x1",
+        "x2": "x2",
+        "x3": "x3",
+        "x4": "x4",
+        "x5": "x5",
+        "x6": "x6",
+        "x7": "x7",
+        "x8": "x8",
+        "ss": "ss",
+        "tt": "tt",
+        "hh": "hh",
+        "kk": "kk",
+        "g": "g"
+      }
+    },
+    {
+      "word": "S",
+      "action": {
+        "x0": "-x0",
+        "x1": "-x3/hh",
+        "x2": "-x4/hh**2",
+        "x3": "-hh*x1",
+        "x4": "-hh**2*x2",
+        "x5": "-x5",
+        "x6": "-x7/hh",
+        "x7": "-hh*x6",
+        "x8": "-x8",
+        "ss": "tt",
+        "tt": "ss",
+        "hh": "hh",
+        "kk": "kk",
+        "g": "g"
+      }
+    },
+    {
+      "word": "Q",
+      "action": {
+        "x0": "-x2",
+        "x1": "-x1",
+        "x2": "-x0",
+        "x3": "-x6",
+        "x4": "-x8",
+        "x5": "-tt - x5",
+        "x6": "-x3",
+        "x7": "-x7",
+        "x8": "-x4",
+        "ss": "-ss",
+        "tt": "tt",
+        "hh": "kk",
+        "kk": "hh",
+        "g": "g"
+      }
+    },
+    {
+      "word": "QS",
+      "action": {
+        "x0": "x2",
+        "x1": "x6/kk",
+        "x2": "x8/kk**2",
+        "x3": "kk*x1",
+        "x4": "kk**2*x0",
+        "x5": "tt + x5",
+        "x6": "x7/kk",
+        "x7": "kk*x3",
+        "x8": "x4",
+        "ss": "tt",
+        "tt": "-ss",
+        "hh": "kk",
+        "kk": "hh",
+        "g": "g"
+      }
+    },
+    {
+      "word": "P",
+      "action": {
+        "x0": "-x4/hh**2",
+        "x1": "-x7/(hh*kk)",
+        "x2": "-x8/kk**2",
+        "x3": "-kk*x3/hh",
+        "x4": "-kk**2*x0",
+        "x5": "ss - x5",
+        "x6": "-hh*x6/kk",
+        "x7": "-hh*kk*x1",
+        "x8": "-hh**2*x2",
+        "ss": "ss",
+        "tt": "-tt",
+        "hh": "kk",
+        "kk": "hh",
+        "g": "g"
+      }
+    },
+    {
+      "word": "PS",
+      "action": {
+        "x0": "x4/hh**2",
+        "x1": "x3/hh",
+        "x2": "x0",
+        "x3": "x7/hh",
+        "x4": "x8",
+        "x5": "-ss + x5",
+        "x6": "hh*x1",
+        "x7": "hh*x6",
+        "x8": "hh**2*x2",
+        "ss": "-tt",
+        "tt": "ss",
+        "hh": "kk",
+        "kk": "hh",
+        "g": "g"
+      }
+    },
+    {
+      "word": "PQ",
+      "action": {
+        "x0": "x8/kk**2",
+        "x1": "x7/(hh*kk)",
+        "x2": "x4/hh**2",
+        "x3": "hh*x6/kk",
+        "x4": "hh**2*x2",
+        "x5": "-ss + tt + x5",
+        "x6": "kk*x3/hh",
+        "x7": "hh*kk*x1",
+        "x8": "kk**2*x0",
+        "ss": "-ss",
+        "tt": "-tt",
+        "hh": "hh",
+        "kk": "kk",
+        "g": "g"
+      }
+    },
+    {
+      "word": "PQS",
+      "action": {
+        "x0": "-x8/kk**2",
+        "x1": "-x6/kk",
+        "x2": "-x2",
+        "x3": "-x7/kk",
+        "x4": "-x4",
+        "x5": "ss - tt - x5",
+        "x6": "-kk*x1",
+        "x7": "-kk*x3",
+        "x8": "-kk**2*x0",
+        "ss": "-tt",
+        "tt": "-ss",
+        "hh": "hh",
+        "kk": "kk",
+        "g": "g"
+      }
+    }
+  ],
+  "isomorphism_iff": "Two regular normalized points define isomorphic graded algebras iff they are in this explicit eight-element orbit. Marked-stabilizer completeness and scalar residual diagonal subgroup are proved in the manuscript using177.",
+  "external_invariants": [
+    "ss**2 + tt**2",
+    "ss**2*tt**2",
+    "hh + kk",
+    "(hh - kk)/(ss*tt)",
+    "g"
+  ],
+  "external_orbit_separation": "u=s^2+t^2 and v=(st)^2 determine the unordered pair {s^2,t^2}; choose signs and order. h+k and (h-k)/(st) then determine h,k. These choices are exactly the displayed group action.",
+  "base_fixed_equations": [
+    {
+      "word": "1",
+      "s_t_fixed_equations": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "word": "S",
+      "s_t_fixed_equations": [
+        "-ss + tt",
+        "ss - tt"
+      ]
+    },
+    {
+      "word": "Q",
+      "s_t_fixed_equations": [
+        "-2*ss",
+        "0"
+      ]
+    },
+    {
+      "word": "QS",
+      "s_t_fixed_equations": [
+        "-ss + tt",
+        "-ss - tt"
+      ]
+    },
+    {
+      "word": "P",
+      "s_t_fixed_equations": [
+        "0",
+        "-2*tt"
+      ]
+    },
+    {
+      "word": "PS",
+      "s_t_fixed_equations": [
+        "-ss - tt",
+        "ss - tt"
+      ]
+    },
+    {
+      "word": "PQ",
+      "s_t_fixed_equations": [
+        "-2*ss",
+        "-2*tt"
+      ]
+    },
+    {
+      "word": "PQS",
+      "s_t_fixed_equations": [
+        "-ss - tt",
+        "-ss - tt"
+      ]
+    }
+  ],
+  "p_nonzero_coverage": "P sends s+t=0 to s-t=2s!=0.",
+  "full_automorphisms_in_p_nonzero_chart": {
+    "generic": "Gm",
+    "exception": "s=t, x0=x5=x8=0, x3=-h*x1, x4=-h^2*x2, x7=-h*x6: Gm x C2.",
+    "matrix_for_exception": "Matrix([[0, 0, 1, 0], [0, 0, 0, hh], [-hh, 0, 0, 0], [0, -1, 0, 0]])",
+    "square": "-h*I; rescale by a square root to get an involution over the algebraically closed field."
+  },
+  "decomposable_fixed_locus_diagnostic": {
+    "p": "s+t",
+    "m": 0,
+    "v": 0,
+    "z_equation": "zz**2*(pp**2/4 - 1/64) + 1/4096 + zz*(1/1024 - pp**2/64)/pp",
+    "cleared_discriminant": "-16*(4*pp - 1)*(4*pp + 1)",
+    "exact_equivalence": "Every specialized Schur entry is a polynomial in z times this equation with denominator only p, and one quotient is 4096*p^2; hence this is an exact candidate fixed-locus equation.",
+    "note": "Regularity on this locus is not asserted by this orbit computation."
+  },
+  "limitations": [
+    "This identifies orbits and automorphisms only for points which are AS regular; the full regular locus is still unknown.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

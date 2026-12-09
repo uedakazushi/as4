@@ -1,0 +1,34 @@
+{
+  "status": "PASS_INDEPENDENT_FINITE_INITIAL_ROW_PROJECTIONS_COLUMN_COMPLETIONS_PIVOTS_AND_ALL_RESIDUAL_VALUES_DIAGNOSTIC_ONLY",
+  "prime": 1000000007,
+  "kappa": 5,
+  "tau": 7,
+  "finite_source_rank_diagnostic_only": 151,
+  "finite_augmented_rank_diagnostic_only": 151,
+  "finite_word_rows": 299,
+  "rank_is_NOT_a_char0_upper_bound": true,
+  "source": "work/6954_after_failed_export_retry_factorized.bin.gz",
+  "source_file_sha256": "857404db0fbb75040e64b1876ef700258ffb1a8be2e49f2f888ad87bff60fc99",
+  "source_uncompressed_sha256": "e2f8df2ac93f8847e60d419528d7b757f90751591cffb00e18a744f7426c86be",
+  "result": "work/6985_combined_row_projection_one_unit_prefix_factorized.bin.gz",
+  "result_file_sha256": "2e6dd94a39e2a3849387ab2d2426d6902e594186324144542a188ee0ac344200",
+  "result_uncompressed_sha256": "4639143605f26f13d828b3dbec434cecd8fa094c24bbbf3c604eb3c807d5f418",
+  "pivots": 1,
+  "completion_events": 1,
+  "initial_row_projections": 2,
+  "initial_row_relation_files_sha256": {
+    "work/6962_current302_literal_row_relations.txt": "ff498ace186344756bb49202fb4d7102f7464e83a46599f7d62583bb34c2c18c"
+  },
+  "all_residual_columns_checked": 645,
+  "all_source_and_target_values_match_without_projective_rescaling": true,
+  "actual_target_integer_coefficient_plus_one_rejected": {
+    "key": 6000,
+    "word_row": 34,
+    "packed_parameter_exponent": 2573,
+    "original_integer_coefficient": "8914275435201775653338311680",
+    "changed_integer_coefficient": "8914275435201775653338311681",
+    "evaluation_delta": 930582743
+  },
+  "scope": "Independent finite scalar trace diagnostic only, not characteristic-zero membership, necessity, a rank upper bound, or classification.",
+  "seconds": 120.3748006230162
+}

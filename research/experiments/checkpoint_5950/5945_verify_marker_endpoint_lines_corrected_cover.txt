@@ -1,0 +1,7 @@
+ENDPOINT_GF_RANK 1 3
+ENDPOINT_LINE_REBUILT 1 Pterms 96 SEC 0.36071844899561256
+Traceback (most recent call last):
+  File "/workspace/as4/work/5945_verify_marker_endpoint_lines.py", line 79, in <module>
+    phi=primitive(compose_cover(fmpq_mpoly(five['Phi33'][index],old),orig_images));phiC=coeffs(phi,mons4);q0=(phiC[i]*PB[j]-phiC[j]*PB[i])/det;q1=(PA[i]*phiC[j]-PA[j]*phiC[i])/det;assert all(phiC[h]==q0*PA[h]+q1*PB[h]for h in range(5));records.append({'Phi_index':index,'quotient_a':enc(q0),'quotient_b':enc(q1),'all_five_binary_quartic_coefficients_checked':True})
+                                                                                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

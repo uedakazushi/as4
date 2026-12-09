@@ -1,0 +1,51 @@
+{
+  "status": "FINITE_THREE_ROW_SYZYGY_CANDIDATES_ONLY_NOT_CHAR0_IDENTITIES",
+  "prime": 1000000007,
+  "kappa": 3,
+  "tau": 3,
+  "input_finite_matrix": "work/6805_thirteen_unit_redundant_row_candidates_finite_matrix.json.gz",
+  "certified_pair_rows_removed": [
+    268435474,
+    268500994,
+    269484034,
+    536870944,
+    4294971394,
+    4831838209,
+    4831838224,
+    4848615424,
+    9126805504,
+    73047998464,
+    73551314944,
+    17596481011714
+  ],
+  "remaining_rows": 336,
+  "fingerprint_dimension": 4,
+  "deterministic_xorshift_seed": "0x7138AF25",
+  "projected_degenerate_pairs": 0,
+  "projected_candidate_lines": 1,
+  "full_finite_augmented_row_lines": [
+    [
+      73014444034,
+      73014448129,
+      73014452224
+    ]
+  ],
+  "full_finite_triples": [
+    {
+      "rows": [
+        73014444034,
+        73014448129,
+        73014452224
+      ],
+      "anchor_source_keys": [
+        55,
+        223
+      ],
+      "finite_alpha": 600000004,
+      "finite_beta": 160000001
+    }
+  ],
+  "rejected_projected_rows": 0,
+  "seconds": 0.44651047998922877,
+  "scope": "Source-only anchor minors and all augmented finite entries checked; actual rational polynomial syzygies/unit coefficients/negatives must still be verified before row deletion."
+}

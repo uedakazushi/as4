@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/1434_lambda3_onezero_atlas_global_QQ.py", line 15, in <module>
+    Q=[clear(q)for q in qraw if q];P=clear(Praw);print('GLOBAL_ONEZERO_INPUT',name,'NQ',len(Q),'TERMS',sum(map(len,Q)),'SECONDS',time.monotonic()-start,flush=True)
+       ^^^^^^^^
+  File "/workspace/as4/work/1434_lambda3_onezero_atlas_global_QQ.py", line 6, in clear
+    den=K.ring.one
+        ^^^^^^
+AttributeError: 'FractionField' object has no attribute 'ring'

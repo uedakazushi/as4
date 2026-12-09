@@ -1,0 +1,207 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の外側円錐曲線部分の完全分類}
+\label{sec:scalar-quarter-conic-outside-complete}
+\begin{theorem}\label{thm:scalar-quarter-conic-outside-complete}
+$\sigma\in\{i,-i\}$ とする。中山自己同型が $\sigma I$、実交換子次元が二で、
+対称射影が $\langle ab,ac,ad,b^2+cd\rangle$ と同値である全対象は、
+次の一パラメータ族と一つの例外に尽くされる。
+\[
+\begin{aligned}
+D_q:\quad &ab=\sigma ba,\qquad ac=qca,\qquad ad=-q^{-1}da,\\
+ &bc=cb,\qquad bd=db,\\
+ &dc=\sigma q^{-1}cd+(\sigma q^{-1}-1)b^2,
+ \qquad q\in\Bbbk^*\setminus\{1,-1,\sigma\};
+\end{aligned}\tag{QO1}
+\]
+\[
+\begin{aligned}
+J:\quad &bc=cb,\qquad cd=dc,\qquad db=bd+\frac\sigma2(b^2+cd),\\
+ &ab=\sigma ba+\frac12ca,\qquad ac=\sigma ca,\\
+ &ad=\sigma da-ba+\frac\sigma4ca.
+\end{aligned}\tag{QO2}
+\]
+全て Koszul AS 正則で、Hilbert 級数は $(1-t)^{-4}$ である。
+同一符号で $D_q\simeq D_{q'}$ となる必要十分条件は
+$q'=q$ または $q'=-q^{-1}$ であり、$J$ はこの族と同型でない。
+異符号間にも同型はない。
+従って通常の代数同型類の集合は、各符号について
+\[
+ \bigl(\Bbbk\setminus\{0,2\sigma\}\bigr)\ \sqcup\ \{J\},
+ \qquad D_q\longmapsto q-q^{-1}
+ \tag{QO3}
+\]
+と表せる。
+
+$D_q$ の次数付き自己同型は全て
+\[
+ \operatorname{diag}(A,B,C,B^2/C),\qquad ABC\ne0
+ \tag{QO4}
+\]
+であり、$q=-\sigma$ のときに限り $c,d$ の交換が加わる。
+従って群は通常 $(\mathbb G_m)^3$、その一点で $(\mathbb G_m)^3\rtimes C_2$ である。
+$J$ の全次数付き自己同型は
+\[
+ a\mapsto Aa,\quad b\mapsto Bb+Tc,\quad c\mapsto Bc,\quad
+ d\mapsto Bd-2Tb-T^2B^{-1}c,
+ \qquad A,B\ne0
+ \tag{QO5}
+\]
+であり、$\mathbb G_m^2\times\mathbb G_a$ と同型である。
+\end{theorem}
+
+\begin{proof}
+正符号を扱う。$q_0=ab,q_1=ac,q_2=ad,q_3=b^2+cd$ とし、
+前節の全七次元巡回核の座標を $t_0,\ldots,t_6$ とする。
+$SS$ の $q_j\wedge q_3$ 係数は
+\[
+ r=(-2t_3-2t_5,-4t_4,4t_6).
+\]
+$r=0$ なら全係数行列の $q_3$ 行が零となり、対称射影次元四に反する。
+
+基底曲線の唯一の平面 $a=0$ と、
+$W=a^{-1}(U\cap aV)=\langle b,c,d\rangle$ は内在的なので、
+$U$ を保つ全生成元変換は
+\[
+ a\mapsto Aa,\quad y=(b,c,d)^{\mathsf T}\mapsto L^{\mathsf T}y,\qquad
+ Q(L^{\mathsf T}y)=\lambda Q(y),\quad Q=b^2+cd
+ \tag{QO6}
+\]
+の形である。ここでは行列の列を像とする規約で解釈する。
+$r$ はこの三次元相似直交群のベクトルとして変換され、対応する非退化二次形式は
+$r_0^2+4r_1r_2$ である。
+代数閉体上では非零ベクトルは非等方と等方の二軌道に分かれるので、トップの倍率も使い
+$r=(1,0,0)$ または $r=(0,1,0)$ とできる。
+
+非等方領域では $t_4=t_6=0,t_5=-1/2-t_3$、
+等方領域では $t_4=-1/4,t_6=0,t_5=-t_3$ とする。
+全主八次 Pfaffian のイデアルを残る四変数で計算すると、その辞書式 Gr\"obner 基底は
+\[
+\begin{aligned}
+\mathcal I_N={}&(t_0t_1,t_0t_2,t_0t_3,t_1t_2,
+ t_1(t_3+1/2),t_2(t_3^2+t_3/2+1/8)),\\
+\mathcal I_I={}&(t_0t_3^2+t_2t_3,t_1+4t_2t_3,t_2^2t_3,t_2t_3^2)
+\end{aligned}\tag{QO7}
+\]
+となる。これらは全係数を保持した多項式イデアルである。
+
+非等方領域で $t_2\ne0$ なら $t_0=t_1=0$、
+$t_3=(-1\pm i)/4$ となる。
+対角変換 $(a,b,c,d)\mapsto(Aa,Bb,Cc,B^2C^{-1}d)$ の作用は
+\[
+ (t_0,t_1,t_2,t_3)\mapsto
+ (ACB^{-2}t_0,AC^{-1}t_1,AB^{-1}t_2,t_3)
+ \tag{QO8}
+\]
+なので、$t_2=1$ とできる。
+両代表とも三次商の厳密な次元は二十一となり、排除される。
+$t_2=0,t_1\ne0$ なら $t_0=0,t_3=-1/2$、
+$t_2=t_1=0,t_0\ne0$ なら $t_3=0$ となるが、
+これらでは全四次の対称射影小行列式が恒等的に零であり、排除される。
+従って残るのは
+\[
+ N_\eta:\quad t_0=t_1=t_2=0,\quad t_3=\eta
+ \tag{QO9}
+\]
+だけである。
+
+等方領域では(QO7)を体上で解くと $t_1=0,t_2t_3=0,t_0t_3=0$ を得る。
+$t_3\ne0$ なら $t_0=t_2=0$ となる。
+$t_3=0$ なら $t_0,t_2$ は任意だが、$t_2=0$ の場合は対称射影次元が三以下である。
+$t_2\ne0$ の場合、次の相似直交変換を使う。
+\[
+\begin{aligned}
+ a&\mapsto Aa,&b&\mapsto Bb+Tc,&c&\mapsto Cc,\\
+ d&\mapsto B^2C^{-1}d-2BTC^{-1}b-T^2C^{-1}c.
+\end{aligned}\tag{QO10}
+\]
+$t_3=0$ の係数への作用は
+\[
+ (t_0,t_2)\mapsto
+ \left(\frac{A(Ct_0+2Tt_2)}{BC},\frac{At_2}{C}\right).
+\]
+よって $(t_0,t_2)=(0,1)$ にでき、この代表の三次次元は二十二となって排除される。
+残るのは
+\[
+ I_\eta:\quad t_0=t_1=t_2=0,\quad t_3=\eta\ne0
+ \tag{QO11}
+\]
+である。(QO10)は $I_\eta\mapsto I_{B\eta/C}$ を与えるので、全て $I_1$ に同型となる。
+
+$N_\eta,I_\eta$ の全六次 Pfaffian の一変数最大公約因子は非零定数であり、
+全八次 Pfaffian は零なので、平坦化階数は全 $\eta$ で六となる。
+全四次対称射影小行列式の最大公約因子は、非零定数倍を除き、順に
+$\eta(2\eta+1)$、$\eta^2$ である。
+ここは一変数なので、最大公約因子による共通零点判定は全特殊値に有効である。
+従って $N_\eta$ は $\eta=0,-1/2$ で対称射影次元が落ちる。
+さらに $\eta=(-1\pm i)/4$ の二代表は、$t_2=0$ の場合にも三次次元二十一となって排除される。
+これで必要条件として
+\[
+ \eta\notin\{0,-1/2,(-1+i)/4,(-1-i)/4\}
+ \tag{QO12}
+\]
+を得る。
+以上の有限次元排除は全係数の正規化後の代表に対して行っており、一般係数の標本を根拠にしていない。
+
+$L=2(1-i)\eta$、$q=i(L+1)/(L-i)$ と置くと、(QO12)は
+$q\in\Bbbk^*\setminus\{1,-1,i\}$ と同値である。
+$N_\eta$ の関係空間は、平坦化の列空間から(QO1)に一致することを厳密に確認できる。
+逆変換は
+\[
+ \eta=\frac{i(q+1)}{2(1-i)(q-i)}
+\]
+である。$I_1$ の関係空間は(QO2)に一致する。
+関係空間の比較は、六つの順序逆転語の係数小行列を使って全平坦化を復元する恒等式によっており、
+包含だけから同型を結論していない。
+
+これら全候補の正則性を証明する。
+$D_q$ では $\Bbbk[b,c]$ に $d$ を付加する Ore 拡大を
+\[
+ \sigma_d(b)=b,\quad\sigma_d(c)=iq^{-1}c,\qquad
+ \delta_d(b)=0,\quad\delta_d(c)=(iq^{-1}-1)b^2
+\]
+で作れる。$q\ne0$ より $\sigma_d$ は自己同型である。
+さらに $a$ は $(b,c,d)\mapsto(ib,qc,-q^{-1}d)$ という自己同型により付加される。
+この自己同型は $b^2$ と $cd$ の両方を $-1$ 倍するため、基底の関係を保存する。
+
+$J$ では $\Bbbk[b,c]$ に対し
+\[
+ \sigma_d(b)=b+ic/2,\quad\sigma_d(c)=c,\qquad
+ \delta_d(b)=ib^2/2,\quad\delta_d(c)=0
+\]
+とし、さらに $a$ を
+\[
+ b\mapsto ib+c/2,\qquad c\mapsto ic,\qquad
+ d\mapsto id-b+ic/4
+\]
+という自己同型で付加する。
+生成元順序を $b<c<d<a$ とすると、両代数の六つの二次規則は次数辞書式順序を減少させる。
+四つ全ての三文字重なりを、$D_q$ では $q$ を残した有理式恒等式として、$J$ では厳密定数として確認した。
+従って二次 PBW 性、Koszul 性と $(1-t)^{-4}$ を得る。
+トップは巡回条件と平坦化階数六を満たし、実対称射影 $U$ は四変数を必要とするため一対三平坦化の階数も四である。
+有限 apolar 代数の次元 $1,4,6,4,1$ と Koszul 双対の次元の一致により双対は Frobenius であり、
+AS 正則性と中山自己同型 $iI$ が従う。
+
+最後に全同型を決める。
+任意の同型は内在的な $U$ を保存し、従って(QO6)の群から来る。
+非等方と等方の $r$ はこの群で移り合わないので、$D$ 族と $J$ は同型でない。
+非等方の直線 $\Bbbk b$ を保つ相似直交群は、その直交補空間 $\langle c,d\rangle$ 上で
+対角変換と $c,d$ の交換に尽くされる。
+全対角変換は(QO8)により $\eta$ を固定し、交換は
+\[
+ \eta\mapsto-\eta-1/2,\qquad q\mapsto-q^{-1}
+\]
+を与える。これで族内の必要十分条件を得る。
+交換が自己同型となるのは $\eta=-1/4$、すなわち $q=-i$ のときだけであり、(QO4)の全群を得る。
+等方直線 $\Bbbk c$ を保つ相似直交群の全体は(QO10)である。
+$I_1$ を保存する条件は $B/C=1$ なので、(QO5)となる。
+パラメータ $T/B$ を使えば、最後の群は表示した直積となる。
+これらの全群と作用は関係空間の可逆な一致を与えるので、必要性だけでなく十分性も満たす。
+
+$q-q^{-1}$ は上の二元作用の不変量であり、方程式 $q^2-uq-1=0$ の二根は
+$q,-q^{-1}$ である。除外する $q=\pm1,i$ は順に $u=0,2i$ に対応するので(QO3)を得る。
+Bell--Zhang の存在帰着により通常の代数同型にも同じ判定が適用できる。
+負符号は係数共役により得られ、異符号の分離は中山自己同型の自然性による。
+\end{proof}
+
+これでスカラー中山 $\pm iI$ の二交換子層のうち、共通零点に直線を持たない部分の分類が完了した。
+直線を含む四次元二次式空間と、交換子次元一以下の部分は残っている。

@@ -1,0 +1,17 @@
+LIB "elim.lib";
+< "work/286_triangle_data.sing";
+option(redSB);option(redTail);
+list L=sat_with_exp(I,ideal(H[1]));
+ideal J=L[1];int e=L[2];
+print("SATURATION_EXPONENT");print(e);print(size(J));
+int k;string ss;
+for(k=1;k<=size(J);k++){ss=string(k)+"|"+string(J[k]);write("work/287_triangle_saturation_generators.txt",ss);}
+ideal T;
+for(k=1;k<=size(J);k++){T[k]=J[k]*H[1]^e;}
+print("START_SATURATION_LIFT");
+matrix W=lift(I,T);
+print("SATURATION_LIFT_DONE");
+int aa;int bb;
+for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){ss=string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]);write("work/287_triangle_saturation_witness_rows.txt",ss);}}
+print(matrix(I)*W-matrix(T));
+quit;

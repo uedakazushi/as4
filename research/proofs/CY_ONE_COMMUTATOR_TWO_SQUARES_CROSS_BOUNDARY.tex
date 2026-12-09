@@ -1,0 +1,103 @@
+\clearpage
+\section{二平方追加Segre型の交差境界 $z\ne0$, $st=0$}
+\label{sec:cy-one-commutator-two-squares-cross-boundary}
+前節の記号を続ける。本節で抽出する候補曲線は定理\ref{thm:cy-two-squares-boundary-excluded}で次数五の関係により排除する。
+
+\begin{proposition}\label{prop:cy-two-squares-cross-boundary-candidates}
+$U=\langle ac,ad,bc,bd,a^2+c^2\rangle$で、実交換子の係数が
+$z\ne0$, $st=0$を満たすAS正則対象は、次の巡回トップ候補曲線に含まれる。
+\[
+ \gamma=\frac18,\qquad \beta=K_{cd}+\frac18K_{bd},\qquad
+ x_0=1,\quad x_1=-32m,\quad x_2=1024m^2-64m,\quad x_8=m,
+ \qquad m\ne0.
+\]
+ここで$x_3,\ldots,x_7$は零であり、混合係数の残りは
+$x_9=x_{10}=x_{11}=x_{12}=0$, $x_{13}=1/8$, $x_{14}=1$である。
+各点は階数六・実交換子次元一の巡回トップを与える。
+規格化したトップの同型は$m=m'$に限り、その安定化群は全体スカラー群である。
+AS正則となる点では、これらは代数同型と全次数付き自己同型群を与える。
+ただし本命題は、曲線上の正則点の存在やその全範囲を主張しない。
+\end{proposition}
+
+\begin{proof}
+$z\ne0$なので、前節の上三角作用で$v_0=w_0=0$とする。
+ブロック交換を用いると、外側係数は$s=0$、$t=0$または$1$とできる。
+残る対角比により$u=0$または$1$とできる。
+従って$(t,u)=(1,1),(0,1),(0,0),(1,0)$の四位置を尽くせばよい。
+いずれでも$z$の符号を独立に交換できる。
+
+全Schur方程式$D|_{\ker b}=0$を
+$\mathbb Q[i_z,\gamma,x_0,\ldots,x_8,z]$で、
+$i_z z-1$を加えて次数逆辞書式順序により消去する。
+以下はその全Gr\"obner基底からの必要条件であり、排除に用いる枝を省略していない。
+\begin{itemize}
+\item $(t,u)=(1,1)$では$\gamma=1/8$, $z^2=1/64$、
+$x_1=\cdots=x_8=0$となり、$x_0$だけが残る。
+\item $(t,u)=(0,1)$では$\gamma=1/8$, $z^2=1/64$、
+$x_1=\cdots=x_7=0$、$x_0x_8=0$となる。
+基底に現れる$(\gamma-1/8)^2,x_1^2,x_3^2,x_6^2,x_7^2$は、体の点ではそれぞれの変数を零にする。
+\item $(t,u)=(0,0)$では$\gamma=1/8$, $z^2=1/64$、
+$x_1=\cdots=x_5=0$、$x_0x_6=x_0x_7=0$となる。
+\end{itemize}
+$z=1/8$としたこれらの枝に対し、下表は全自由変数の有理関数体上の関係行列の階数である。
+\[
+\begin{array}{c|c|c|c|c}
+(t,u)&\text{残る変数}&n&\operatorname{rank} I_n&\dim A_n\text{ の下界}\\\hline
+(1,1)&x_0&3&42&22\\
+(0,1)&x_0\ (x_8=0)&3&42&22\\
+(0,1)&x_8\ (x_0=0)&4&218&38\\
+(0,0)&x_0,x_8\ (x_6=x_7=0)&4&218&38\\
+(0,0)&x_6,x_7,x_8\ (x_0=0)&3&42&22
+\end{array}
+\]
+ここで$I_n$は全ての$uRv$, $|u|+|v|=n-2$を行とする行列である。
+各行列は表示変数の多項式なので、全特殊化で階数はこの値以下になる。
+要求される$\dim A_3=20$, $\dim A_4=35$に反し、三位置は全て排除される。
+
+残る$(t,u)=(1,0)$では、全消去式から
+\begin{gather*}
+ x_3=x_4=x_5=x_6=0,\qquad x_0(8\gamma-1)=x_0x_7=0,\\
+ \gamma+4x_7=8z^2,\qquad
+ 4\gamma x_1+8\gamma+16x_0x_8-1=0,\\
+ \gamma x_2+4x_1x_8+8x_8=0,\qquad
+ 8\gamma^2-\gamma-4x_7=0
+\end{gather*}
+を得る。
+$x_0=0$なら$\gamma\ne0$であり、$z^2=\gamma^2$となる。
+符号を選んで$z=\gamma$とすると、$x_8=w$を自由変数として
+\[
+ x_1=\frac1{4\gamma}-2,\quad
+ x_2=-\frac{w}{\gamma^2},\quad
+ x_7=\frac{\gamma(8\gamma-1)}4
+\]
+を得る。これらは全Schur式を満たす。
+しかし次数3の全関係行列は$\mathbb Q(\gamma,w)$上で階数43である。
+分母は$\gamma$の冪だけであるから、$\gamma\ne0$の全点で$\dim A_3\ge21$となり排除される。
+
+$x_0\ne0$なら$\gamma=1/8$, $x_7=0$, $z^2=1/64$であり、
+\[
+ x_1=-32x_0x_8,\qquad x_2=1024x_0x_8^2-64x_8.
+\]
+残る対角作用で$z=1/8$, $x_0=1$と規格化し、$m=x_0x_8$と置くと命題の曲線となる。
+全Schur式への代入は恒等的に零である。
+$m=0$では直接に$\dim A_3=22$なので、この一点は除外する。
+
+以上で用いた関係空間は、一様に
+\[
+ R=\left(U_0+KB_0^{\mathsf T}A_0^{-1},\quad Kb^{\mathsf T},\quad
+ q+K D[:,bd]/z\right)
+\]
+と取れる。対称五座標と$K_{bd}$座標の小行列式は$-z$であり、全ての対象点で可逆である。
+残る曲線では全トップの列空間がこの六列に一致することも恒等式で検証した。
+従って階数六と実交換子次元一は全$m$で保証される。
+
+規格化した$b$を保つ変換は$\operatorname{diag}(r,r,r,d)$であり、
+$x_0\mapsto(r/d)x_0$, $x_8\mapsto(d/r)x_8$となる。
+ブロック交換は非零の外側成分の位置を変えるため、規格形を保たない。
+従って$m=x_0x_8$は厳密不変量で、$x_0=1$の保存は$d=r$を強制する。
+これが全同型条件と安定化群である。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_two\_squares\_cross\_boundary.py}は、
+四位置の全消去基底、一様階数による六枝の排除、残る曲線と$m=0$の排除を検証する。
+$z=0$ の交差境界は定理\ref{thm:cy-two-squares-zero-corner-excluded}に従う。

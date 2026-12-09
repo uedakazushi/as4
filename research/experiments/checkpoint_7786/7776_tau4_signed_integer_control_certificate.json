@@ -1,0 +1,35 @@
+{
+  "status": "PASS_TAU_TAU4_INTEGER_WITNESS_INDEPENDENT_SYMPY_AND_RATIONAL_DENOMINATOR_CONTROLS",
+  "specialization_kappa": -5,
+  "rows": 2,
+  "sources": 3,
+  "targets": 3,
+  "integer_polynomial_identities": 6,
+  "actual_target_numerator_plusone_rejections": 3,
+  "actual_input_cells": 9,
+  "selected_input_cells": 7,
+  "actual_input_monomials": 24,
+  "source_products": 7,
+  "original_root_raw_sha256": "c4bfc4ae68be5a236495a98e7504baaa8e114858e31b157954f79c837dda3dc2",
+  "original_root_raw_bytes": 409,
+  "all_original_input_bytes_hashed_EOF_verified": true,
+  "source_witness_raw_sha256": "25888fb2f1c7305e29a6cdd5fb411fb9ed13e16161f8cf82319765363d412b01",
+  "QQ_constant_denominator_LCM_bits": [
+    3,
+    5,
+    5
+  ],
+  "seconds": 6.43e-05,
+  "scope": "Direct integer polynomial identities on the original AS4K source data after kappa5 evaluation, clearing only nonzero QQ denominators and powers of tau and the declared tau-endpoint factor. The declared two-factor domain and original AS interpretation are bound by the outer proof wrapper.",
+  "independent_Sympy_identities": 6,
+  "exercises_tau_and_tau4_poles": true,
+  "exercises_QQ_denominators7and3": true,
+  "kappa_dependent_source_and_target": true,
+  "negative_controls": [
+    "wrong_witness_RAW_SHA",
+    "missing_witness_trailer1",
+    "missing_witness_trailer8",
+    "truncated_original_source_input",
+    "actual_weight_modified_correct_new_RAW_hash"
+  ]
+}

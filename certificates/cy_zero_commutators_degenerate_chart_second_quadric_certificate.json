@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Six independent quadrics with a rank-six relation and a rank-three differential point having degenerate tangent restriction force a second independent quadric.",
+  "syzygy_map_rank": 10,
+  "syzygy_parameter_rank": 8,
+  "both_nondivisible_linear_conditions_rank": 8,
+  "both_nondivisible_normal_forms": [
+    "X**2 + d**2*nu*xi",
+    "X*b + c*d*nu",
+    "X*c + b*d*xi",
+    "X*d",
+    "-b**2*xi - c**2*nu",
+    "b*c"
+  ],
+  "independent_relations": [
+    "z0*z5 - z1*z2 - z3*z4",
+    "-4*nu*xi*z3*z5 + nu*z2**2 + xi*z1**2 + z0*z4"
+  ],
+  "asymmetric_pencil_determinant": "-beta*(-alpha**3*n2 + 2*alpha**2*beta*l2 - alpha**2*beta*n1 + 2*alpha*beta**2*l1 + alpha*beta**2*td + beta**3*tc)",
+  "singular_pencil_change_determinant": "1/n0",
+  "singular_pencil_rank_three_relation": "z0*z5-z1**2",
+  "cyclic_pencil_universal_identity": true,
+  "cyclic_basis_witness": -1,
+  "limitations": [
+    "Tangent normalization, exhaustive integral-domain branch argument and cyclicity from independent minors are proved in the manuscript, not inferred from numerical samples.",
+    "Independent audit and global AS4 classification remain open."
+  ]
+}

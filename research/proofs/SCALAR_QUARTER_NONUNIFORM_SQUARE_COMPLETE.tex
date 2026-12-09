@@ -1,0 +1,57 @@
+\subsection{非一様な二被約点射影の平方包含旗の全分類}
+\label{subsec:scalar-quarter-nonuniform-square-complete}
+
+\begin{theorem}\label{thm:scalar-quarter-nonuniform-square-complete}
+スカラー中山 $\pm iI$、実交換子零で、対称射影の基点が二つの相異なる被約点であるとする。
+二点の消滅一次式 $a$ について $H=\{v:av\in U\}$ が三次元で $a\in H$ と仮定する。
+この全域の AS 正則対象は各符号で定理
+\ref{thm:scalar-quarter-nonuniform-second-net-normal-family} の $A_L$、
+$L\in k^\times$ だけである。パラメータ一致が同型の必要十分条件である。
+\end{theorem}
+
+\begin{proof}
+節\ref{subsec:scalar-quarter-nonuniform-first-net-square} により残る平面ネットは
+$N_2=\langle bc,d(b-c),d^2\rangle$ である。
+$p=(s:t:u)\in\mathbb P^2$ を $H/ka$ の消滅点とする。
+$b,c$ の交換ならびに
+$(b,c,d)\mapsto(Bb+wd,Bc-wd,Dd)$、$BD\ne0$ は $N_2$ を保つ。
+この作用で $u\ne0$ の場合は $(1:1:1),(0:0:1)$ の二点に帰着する。
+$r(p)=1$ のとき補正は $ar$ の係数であり、平面のリフトの変更による増分は
+\[
+ \begin{pmatrix}c&b&0\\d&-d&b-c\\0&0&2d\end{pmatrix}_{p}
+\]
+の像である。$(1:1:1)$ では全補正が消え、その固定フレームでは
+階数六かつ対称可逆な候補がない。$(0:0:1)$ では $bc+\eta ad$ の補正だけが残り、
+定理\ref{thm:scalar-quarter-nonuniform-second-net-normal-family} を得る。
+
+$u=0$ では交換の後 $p=(1:t:0)$ としてよい。$t\ne1$ のときは上記行列の
+最初の二行が独立で、残る補正は $d^2+\eta ab$ にある。$a$ の倍率で $\eta=0,1$ となる。
+$t=1$ では後の二行が零なので、$d(b-c)+h ab,d^2+j ab$ を考える。
+$b\mapsto b+wd,c\mapsto c-wd$ により第二基底に第三基底の任意倍を加えられる。
+$ad\in aH$ なので $ab$ は商で一定である。従って $(h,j)$ は $(0,0),(1,0),(0,1)$ で
+尽くされる。これら三つの固定フレームと、$t=0,\eta=0,1$ を元の巡回核で検査すると、
+全て不可能である。
+
+$t(t-1)\ne0$ でのフレームは
+\[
+ (a^2,ad,a(c-tb),bc,d(b-c),d^2+\eta ab).
+\]
+$\eta=0$ では $t\ne0$ の全核で対称六次 Pfaffian $P$ が恒等的に零である。
+$\eta=1$ の場合、元の $256\times66$ 巡回制約の五十四次小行列式は
+$3t^3(t-1)/67108864$ である。十二自由列を定めて解き、全制約へ戻して
+核の全閉係数での正確さを検査する。
+分母の単元を払った位相座標を $v_0,\ldots,v_{11}$ とすると、
+添字 $(1,2,3,4,5,7,10,11),(1,2,3,5,8,9,10,11)$ の二つの元の八次 Pfaffian は
+\[
+ -128t(t-1)^2v_6^2v_9^2,\qquad
+ -64t(t-1)v_6^3(tv_6+tv_9-v_9)
+\]
+である。前者から $v_6v_9=0$、後者から $v_6=0$ となる。
+このとき添字 $(0,1,2,3,4,6,9,11)$ の式は
+$-64(t-1)^2v_9^3(v_{10}+v_{11}+v_5)$ である。最後の一次因子は
+$P|_{v_6=0}$ を割るので、$P\ne0$ から $v_9=0$ である。
+両座標を零にし、元の十五境界式に $ht(t-1)P-1$ を加えると
+$\mathbb Q[v_0,\ldots,v_{11},t,h]$ 上で単位イデアルである。
+検算は \path{code/verify_scalar_quarter_nonuniform_square_complete.py} が行う。
+これで $N_2$ の全旗と全補正を尽くした。
+\end{proof}

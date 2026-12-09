@@ -1,0 +1,190 @@
+{
+  "status": "PASS",
+  "types": {
+    "jordan": {
+      "elimination": {
+        "c1": "c0*c8 + c2*c4/2 - c2*c6/2",
+        "c10": "-c8",
+        "c12": "c4 + c6 + c8",
+        "c14": "-c2*c4 - c2*c6 - 2*c4*c8 + 2*c6*c8",
+        "c15": "-2*c8",
+        "c17": "2*c4*c8 + 2*c6*c8",
+        "c18": "0",
+        "c19": "0",
+        "c24": "0",
+        "c7": "c4*c8 + c6*c8 - c8**2",
+        "c22": "0"
+      },
+      "action": {
+        "c0": "c0 + 2*c4*r**2 - 2*c4*r + 2*c6*r**2 + 2*c6*r + 4*p*r - 4*q",
+        "c2": "c2",
+        "c4": "-c4*r + c4 - c6*r + h - p - r*z + z",
+        "c6": "c4*r + c6*r + c6 - h + p + r*z + z",
+        "c8": "c8 + z"
+      },
+      "normal_coefficients": {
+        "c1": "-A*B/2",
+        "c2": "B",
+        "c3": "1",
+        "c5": "1",
+        "c6": "A",
+        "c9": "-1",
+        "c12": "A",
+        "c13": "-1",
+        "c14": "-A*B",
+        "c16": "1"
+      },
+      "moduli": "k^2",
+      "automorphisms": "G_m x G_a^2",
+      "stabilizer_matrix": [
+        [
+          "1",
+          "p",
+          "r",
+          "A*(r**2 + r)/2 + p*r"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "r"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "A*r + p"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "quarter": {
+      "elimination": {
+        "c0": "0",
+        "c1": "c15*c6/2 + I*c15*c6/2",
+        "c10": "-c8",
+        "c17": "c15*c22/2 - I*c15*c22/2",
+        "c18": "I*c22",
+        "c19": "-c22 - I*c22",
+        "c2": "0",
+        "c24": "0",
+        "c4": "-I*c6",
+        "c7": "I*c12*c8 + I*c22*c6"
+      },
+      "conditions": [
+        "c15*(c12 + I*c15 + c8)"
+      ],
+      "action": {
+        "c12": "c12",
+        "c8": "c8",
+        "c15": "c15",
+        "c6": "(c6 + q*(1 - I))/r",
+        "c22": "c22*r - z*(1 + I)",
+        "c14": "c14 + 2*c15*(h/r - p) + c22*q*(-2 - 2*I) + c6*z*(-2 + 2*I)/r + 4*I*q*z/r"
+      },
+      "normal_coefficients": {
+        "c8": "b",
+        "c10": "-b",
+        "c12": "a",
+        "c14": "d",
+        "c15": "t",
+        "c16": "1",
+        "c7": "I*a*b",
+        "c13": "-I"
+      },
+      "moduli": "k^3 disjoint union (k x k*)",
+      "automorphisms": [
+        "G_m^2 x G_a^2",
+        "G_m^2 x G_a"
+      ]
+    },
+    "symmetric": {
+      "elimination": {
+        "c1": "-c0*c22/2 - c15*c6/2 + c6*c8",
+        "c10": "-c8",
+        "c17": "-c12*c22 + c15*c22/2 + c24*c6/2",
+        "c18": "-c22",
+        "c19": "0",
+        "c2": "0",
+        "c4": "c6",
+        "c7": "c0*c24 + c12*c8 - c22*c6"
+      },
+      "conditions": [
+        "c12*c24",
+        "c0*c8",
+        "c0*c24 + c15*(c12 - c15 + c8)"
+      ],
+      "action": {
+        "c0": "c0/r**2",
+        "c24": "c24*r**2",
+        "c12": "c12",
+        "c8": "c8",
+        "c15": "c15",
+        "c6": "(c6 - 2*q)/r",
+        "c22": "c22*r - 2*z",
+        "c14": "c14 + 2*c15*(h/r - p)"
+      },
+      "normal_coefficients": {
+        "c8": "b",
+        "c10": "-b",
+        "c12": "a",
+        "c14": "d",
+        "c15": "t",
+        "c16": "1",
+        "c0": "X",
+        "c7": "X*Y + a*b",
+        "c13": "1",
+        "c24": "Y"
+      },
+      "normal_rows": [
+        {
+          "X": "1",
+          "Y": "t**2",
+          "a": "0",
+          "b": "0",
+          "d": "0"
+        },
+        {
+          "X": "1",
+          "Y": "0",
+          "a": "t",
+          "b": "0",
+          "d": "0"
+        },
+        {
+          "X": "0",
+          "Y": "0",
+          "b": "-a + t",
+          "d": "0"
+        },
+        {
+          "t": "0",
+          "X": "1",
+          "Y": "0",
+          "b": "0"
+        },
+        {
+          "t": "0",
+          "X": "0",
+          "Y": "0"
+        }
+      ],
+      "moduli": "2 k* disjoint union (k* x k) disjoint union k^2 disjoint union k^3/C2",
+      "swap": {
+        "c0": "Y",
+        "c24": "X",
+        "c12": "b",
+        "c8": "a",
+        "c15": "t",
+        "c14": "-d"
+      },
+      "full_automorphisms": "rho C(diag(1,r),diag(p,h)), plus rho C(diag(1,r),diag(p,h)) S when displayed stabilizer equations hold"
+    }
+  },
+  "limitations": "Alternating highest-weight CY type and independent audit remain."
+}

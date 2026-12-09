@@ -1,0 +1,133 @@
+\subsection{交差対合が零の偶次数二族の正則性と自己同型群}
+\begin{theorem}\label{thm:minus-zero-rank-five-complement-even-isotropic-final}
+命題\ref{prop:minus-zero-rank-five-complement-even-isotropic}の二行は、許容される全係数で
+四次元 Koszul AS 正則代数を与える。
+第一行の $(r,u)$ の同型類は $(r,u)\mapsto(r,-u),(r^{-1},-u)$ が生成する軌道である。
+第二行では $a\sim -a$ だけを課す。二行は互いに同型を持たない。
+$C_j$ を位数 $j$ の巡回群とすると、次数付き自己同型群は
+\[
+\begin{array}{c|c}
+ r\ne-1,\ u\ne0 & k^\times\times C_2\\
+ r\ne-1,\ u=0 & k^\times\times C_2\times C_2\\
+ r=-1 & k^\times\times C_4
+\end{array}
+\]
+である。単冪元は恒等元だけで、その中央化群は各行の全群である。
+\end{theorem}
+\begin{proof}
+\paragraph{全係数での四平面}
+同命題の巡回四次テンソルの二次縮約空間を $\mathcal R$ とする。
+基底六列 $C$ の最初の四列は混合語 $vw,wv$ の順に $I+G,I-G$、
+末尾二列は $2xy+(p+q)^2,2yx+(p-q)^2$ である。$v=x,y$, $w=p,q$ の
+辞書式順を使う。同じ文字で双対基底を表し、巡回形式に付随する Frobenius 代数の
+次数二の積をこれらの列で評価する。$z=p+q$, $z'=-p+q$ と置くと
+$x^2=y^2=zz'=z'z=0$ である。
+四平面を $E=\langle x,y\rangle,F=\langle p,q\rangle,
+E'=\langle y,z'\rangle,F'=\langle z,x\rangle$ と取る。
+$ED_1,FD_1$ の零化線を与える純混合テンソルのブロックは、
+第一行では順に
+\[
+ 2\begin{pmatrix}-(u+1)&-(u-1)\\-(u-1)&u+1\end{pmatrix},\qquad
+ 2\begin{pmatrix}-(u-1)&u+1\\u+1&u-1\end{pmatrix}
+\]
+である。第二行ではいずれも
+$2\left(\begin{smallmatrix}1&-1\\1&1\end{smallmatrix}\right)$ である。
+支持は順に $F^*\otimes E^*$, $E^*\otimes F^*$。行列式は第一行で
+$-8(1+u^2)$、第二行で $8$ となる。関数体上で示した $\mathcal R$ への所属は
+$C$ が一定階数六なので全点に及ぶ。相補的な二つの支持から一文字縮約は単射となる。
+
+$L(v)=(v^{\mathsf T}\otimes I)C$, $R(v)=(I\otimes v^{\mathsf T})C$ とする。
+検証器には $x,y,z,z'$ の左右評価の各三次小行列式と、四平面の二つの $L$ を
+積み重ねた各五次小行列式の添字を記した。第一行では
+$r,r-1,r+1,1+u^2$、第二行では $a$ を可逆とする。
+八つの点評価と $E',F'$ の小行列式は各一つが単元である。$E,F$ も第二行では
+各一つが単元である。第一行での $E,F$ は各二つの小行列式を使い、
+非単元の既約因子は一方が $u-1$ のみ、他方が $u+1$ のみである。
+従って全点で階数は順に三以上、五以上になる。上界および包含
+\[
+ y E'\subset xD_1,\qquad z' F\subset yD_1,\qquad
+ p F'\subset zD_1,\qquad x E\subset zD_1
+\]
+は各関数体での消去で確認できる。上界の小行列式は恒等的に消え、
+包含の元の空間の階数三が全点で保たれるので包含も特殊化できる。
+以上は定理\ref{thm:minus-zero-rank-five-complement-three-koszul}の証明の
+四平面条件を全て満たす。従って双対 Frobenius 代数に Koszul filtration があり、
+元の六関係の代数は Hilbert 級数 $(1-t)^{-4}$ の四次元 Koszul AS 正則代数である。
+
+\paragraph{係数の復元と交換}
+奇作用素が重複固有面と他の二固有線を定め、第六形式の重複固有面への射影
+$Q_{xy}$ が二因子を定める。従って任意の同型は $x,y$ 内、$p,q$ 内の交換と倍率からなる。
+$S$ を二成分の交換行列、$D=\operatorname{diag}(1,-1)$ とする。
+二つの内部関係を比較すると、全許容線型変換は次数倍率を除き二平面上でそれぞれ
+\[
+ T_E=\operatorname{diag}(h,h^{-1})S^e,\qquad T_F=S^cD^e
+ \quad(e,c\in\{0,1\},\ h\ne0)
+\]
+となる。実際、補固有線の倍率の比は $(p+q)^2$ の像を比較すれば
+$(-1)^e$、$x,y$ の倍率の積は最初の補固有線の倍率の平方である。
+固有値比は $c=0$ なら $r$、$c=1$ なら $1/r$ に移る。残る条件は
+$G'=(T_E\otimes T_F)G(T_E\otimes T_F)^{-1}$ である。
+
+成分を零始まりで添字付けする。第一行で
+$1+G_{01}=2/((1+r)(1+u^2))$ であり、$u=G_{11}/(1+G_{01})$、
+第二行では $a=G_{00}$ である。これらは $h$ の対角共役を受けない。
+$S^e\otimes S^cD^e$ で共役した行列 $H$ から同じ比または成分で読んだ値は
+それぞれ $(-1)^{e+c}u$, $(-1)^e a$ となる。第一行では $H_{02}$、第二行では
+$H_{03}$ が全域で非零で、対応する $G'$ の成分との比較で $h^2=(-1)^c$ を得る。
+逆にこの等式を課すと残る全成分も一致する。これらは命題の $G$ の代入による有理恒等式である。
+自己比較で第一行は $c=0$ を要し、$u=0$ のときだけ $e=1$ も可能である。
+$h=-1$ の対合と $e=1,h=1$ の対合は可換である。
+第二行は $a\ne0$ なので $e=0$ を要し、$c=1,h^2=-1$ の変換の平方が
+$c=0,h=-1$ の対合となる。各有限群は次数倍率と自明に交わり、表示した直積が従う。
+標数零で有限位数の元と次数倍率の積は半単純である。
+\end{proof}
+
+\begin{corollary}\label{cor:minus-zero-rank-five-complement-even-all}
+半単純補面で第六形式の両平面成分が非零のとき、重複固有面の文字数が偶数のトップを持つ
+全ての対象について、正則性・次数付き同型および単冪共役と中央化群が決定した。
+\end{corollary}
+\begin{proof}
+自己対合 $n=0$ なら、四文字全てが重複固有面に属する項は $n A\otimes A$ からしか生じず消える。
+従って重複固有面次数は零または二である。定理\ref{thm:minus-zero-rank-five-complement-even}、
+系\ref{cor:minus-zero-rank-five-complement-opposite-even}、定理\ref{thm:minus-zero-rank-five-complement-fourth}
+がこの全固有値比を扱う。$n\ne0$ なら階数二が必要であり、$m\ne0$ では
+定理\ref{thm:minus-zero-rank-five-complement-even-weyl}、$m=0$ では本定理を適用する。
+零非零の区別は内在的な二平面と補固有線に適合する基底変換の下で保存される。
+実際、第六形式を $A+B$ とし $B$ の $pq$ 成分を零とする代表は倍率を除き一意で、
+$Q_{pq}$ も固有線の交換と倍率の下でその直線を保つ。
+\end{proof}
+
+\begin{corollary}\label{cor:minus-zero-rank-five-complement-nineteen}
+命題\ref{prop:minus-zero-rank-five-complement-lifts}の重複固有面と補面を持つ二型では、
+半単純補面の十一表・Jordan 補面の八表の全てについて、特殊係数を含め
+四次元 AS 正則代数の被覆と次数付き同型判定が得られた。
+\end{corollary}
+\begin{proof}
+$A=0$ の五表は定理\ref{thm:minus-zero-rank-five-complement-pure}、
+$B=0$ の四表は定理\ref{thm:minus-zero-rank-five-complement-u-only}、
+$A,B\ne0$の Jordan 補面の四表は定理\ref{thm:minus-zero-rank-five-complement-jordan-final}による。
+半単純補面の残る六表のうち、階数一の $A$ の三表は
+定理\ref{thm:minus-zero-rank-five-complement-rank-one}で空である。
+
+残る $A=Q_{xy}$ の三表では、第六形式と四つの混合方向との対合
+$v=(f,k,o,r)$ の非零成分の数で分ける。$v=0$ なら、$F_{pq}$ の曲率列の消滅による
+混合方向と $Q_{pq}$ の対合の式 $(\beta k,\gamma f,\beta r,\gamma o)$ も零である。
+これはトップの偶次数条件であり、直前の系を適用できる。
+一成分は命題\ref{prop:minus-zero-rank-five-complement-single-entry}で空、
+二成分は定理\ref{thm:minus-zero-rank-five-diagonal-regular}で決まる。
+三成分の候補を命題\ref{prop:minus-zero-rank-five-complement-three-entry}で取り、
+負一比、原始四乗根、残る比では順に定理\ref{thm:minus-zero-rank-five-complement-three-koszul}、
+\ref{thm:minus-zero-rank-five-complement-three-fourth-regular}、
+\ref{thm:minus-zero-rank-five-three-generic-regular}を適用する。
+四成分のとき自己対合が零なら定理\ref{thm:minus-zero-rank-five-four-zero-generic}と
+\ref{thm:minus-zero-rank-five-four-zero-opposite}、自己対合が非零で交差対合が零なら
+命題\ref{prop:minus-zero-rank-five-four-equal-mixed-growth}と
+定理\ref{thm:minus-zero-rank-five-four-negative-mixed-regular}および同定理末尾の特殊係数の場合分け、
+両対合が非零なら系\ref{cor:minus-zero-rank-five-four-both-all}で尽きる。
+
+補面の Jordan 型、$A,B$ の零非零と $A$ の階数は内在的である。
+最後の三表の間では二つの補固有線の交換が単一平方の二表を交換し得るので、
+各定理の行・列交換を含む判定を用いる。これらの交換と対角倍率は $v$ の
+非零成分の数および二つの内部対合の零非零を保つ。
+他の支持間の比較は冒頭の各定理に含まれる。
+\end{proof}

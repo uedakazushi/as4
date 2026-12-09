@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/1227_lambda3_low_syzygy_Macaulay.py", line 16, in <module>
+    assert p.total_degree()==4
+           ^^^^^^^^^^^^^^
+AttributeError: 'PolyElement' object has no attribute 'total_degree'. Did you mean: 'tail_degree'?

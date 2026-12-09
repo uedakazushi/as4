@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "scope": "Every zero-commutator CY target has a generically finite quadratic map onto an integral threefold CI(2,e) in P5, e=2,3,4. The e2 pencil has no rank5 member.",
+  "geometric_proof": "CY_ZERO_COMMUTATORS_IMAGE_REDUCTION.tex: lower-dimensional images, primitive rank-one UFD reconstruction, factorial cone, isolated Bezout intersections and exhaustive d-degree comparison.",
+  "Veronese_product_rank": 15,
+  "universal_rankone_minors": "all zero",
+  "rank5_extension_pencil": "Matrix([[0, 0, 0, 0, lam/2, mu/2], [0, -lam - m0*mu, -m3*mu, -m4*mu, 0, 0], [0, -m3*mu, -lam - m1*mu, -m5*mu, 0, 0], [0, -m4*mu, -m5*mu, -lam - m2*mu, 0, 0], [lam/2, 0, 0, 0, 0, 0], [mu/2, 0, 0, 0, 0, 0]])",
+  "pencil_null_vector": "Matrix([[0], [0], [0], [0], [mu], [-lam]])",
+  "remaining_image_cases": [
+    {
+      "complete_intersection": [
+        2,
+        2
+      ],
+      "degree": 4,
+      "quadratic_relation_dimension": 2,
+      "possible_generic_map_degrees": [
+        1,
+        2
+      ],
+      "Hilbert_series": "(1 - t**2)**2/(1 - t)**6"
+    },
+    {
+      "complete_intersection": [
+        2,
+        3
+      ],
+      "degree": 6,
+      "quadratic_relation_dimension": 1,
+      "possible_generic_map_degrees": [
+        1
+      ],
+      "Hilbert_series": "(1 - t**2)*(1 - t**3)/(1 - t)**6"
+    },
+    {
+      "complete_intersection": [
+        2,
+        4
+      ],
+      "degree": 8,
+      "quadratic_relation_dimension": 1,
+      "possible_generic_map_degrees": [
+        1
+      ],
+      "Hilbert_series": "(1 - t**2)*(1 - t**4)/(1 - t)**6"
+    }
+  ],
+  "rank5_members": "Impossible in any six-quadric space admitting a rank6 relation, by the full rank5 classification and the two-dimensional singular pencil.",
+  "limitations": [
+    "This is a complete necessary geometric reduction, not classification or regularity of the remaining CI charts.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

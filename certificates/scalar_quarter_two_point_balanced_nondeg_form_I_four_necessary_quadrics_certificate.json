@@ -1,0 +1,39 @@
+{
+  "status": "PASS_FOUR_ORIGINAL_FIRST_FORM_QUADRATIC_NECESSARY_EQUATIONS_ALL_QQ_IDENTITIES",
+  "input_sha256": "dc48cf1bd2c248b70b61e625370dfb364123565e6c34105d005e26598121f3a6",
+  "scope": "Four explicit quadratic necessary equations on the original first-form cyclic kernel, at every parameter for C=Nv with rank<=6 and principalPf P nonzero. Generic AS necessity follows; no exhaustion or AS sufficiency.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "original_rank_condition": "rank(C)<=6 and Pf(C[0:6,0:6]) nonzero",
+  "raw_Pfaffian_family_size": 495,
+  "identities_verified": 5,
+  "source_summand_counts": [
+    83,
+    81,
+    14,
+    49,
+    14
+  ],
+  "all_original_QQ_polynomial_coefficients_zero": true,
+  "all_witness_parameter_degrees_at_most": 1,
+  "all_target_quadric_parameter_degrees_at_most": 2,
+  "generic_independent_quadrics": 4,
+  "independence_exact_QQ_specialization": [
+    2,
+    3,
+    7
+  ],
+  "independent_record_indices": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "auxiliary_relation_verified": true,
+  "limitations": [
+    "Necessary equations only; candidate exhaustion and AS sufficiency are not asserted.",
+    "Global AS4 classification, independent audit and novelty remain open."
+  ],
+  "seconds": 0.06541052600368857
+}

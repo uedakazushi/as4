@@ -1,0 +1,56 @@
+{
+  "status": "PASS_CONDITIONAL_KERNEL_COORDINATE_COMPRESSION_BEZOUT_AND_INDEPENDENT_R_SYMBOLIC_CONTROLS_NO_MATRIX_OPERATION",
+  "requires": "phi(C)=0 for every actual source and every actual target; full input RAW hash binding",
+  "linear_functional_row_B": 68720525344,
+  "linear_functional_row_C": 4296015904,
+  "a": "245*tau - 1406",
+  "b": "3771 - 833*tau",
+  "u": "-17/5047",
+  "v": "-5/5047",
+  "actual_h_scalar": {
+    "q": "-5/34",
+    "e": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "N": [
+      [
+        0,
+        0,
+        "1"
+      ]
+    ]
+  },
+  "projection": "keep all coordinates except B; replace coordinate C by C-h*B, h=(v/u)*(U_B/U_C)",
+  "inverse_B": "B=-(u/U_B)*(U_C*b*Cstar+sum(other f_i x_i))",
+  "inverse_C": "C=Cstar+h*B",
+  "only_known_unit_factors_inverted": true,
+  "source_coefficient_circuit_unchanged_by_R_linear_coordinate_map": true,
+  "source_target_kernel_identities_not_yet_verified_on_future_G11_matrix": true,
+  "native_P_V_W_protocol_not_yet_implemented": true,
+  "actual_module_operation_applied": false,
+  "independent_controls": [
+    "two nontrivial known-unit scaled kernel vectors lift/project exactly",
+    "R-linearity with nontrivial S21 rational scalars",
+    "altered input fails kernel condition"
+  ]
+}

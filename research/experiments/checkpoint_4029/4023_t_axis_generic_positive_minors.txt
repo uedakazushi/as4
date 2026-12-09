@@ -1,0 +1,7 @@
+PASS_ALL_COEFFICIENTS_GLOBAL_SPLIT_KERNEL_FIVE_MATRIX_IDENTITIES 0.034187467012088746
+T_AXIS_COMPACT_M4_RANK 468
+Traceback (most recent call last):
+  File "/workspace/as4/work/4023_probe_t_axis_upper_and_quotient.py", line 9, in <module>
+    ds=[a.to_dict()for a in source];M=nmod_mat([[int(d.get(e,0))for d in ds]for e in mons],p);RR,rank=M.rref();print('T_AXIS_COMPACT_M4_RANK',rank,flush=True);assert rank==471;cols=[next(j for j in range(len(ds))if RR[i,j])for i in range(rank)];MT=nmod_mat([[int(ds[j].get(e,0))for e in mons]for j in cols],p);RT,rt=MT.rref();rows=[next(j for j in range(495)if RT[i,j])for i in range(rt)];det=int(nmod_mat([[int(ds[j].get(mons[i],0))for j in cols]for i in rows],p).det());assert det
+                                                                                                                                                                      ^^^^^^^^^
+AssertionError

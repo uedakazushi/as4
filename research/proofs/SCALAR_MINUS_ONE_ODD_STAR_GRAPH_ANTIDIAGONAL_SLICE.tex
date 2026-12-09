@@ -1,0 +1,50 @@
+\subsection{横断可逆束の反対角表で第二垂直係数が零の全対象}
+\label{subsec:minus-star-graph-antidiagonal-slice}
+\begin{theorem}\label{thm:minus-star-graph-antidiagonal-slice}
+反対角表 (IA) の $k=0$ は $D=0$ に等しい。$B=1$ に正規化すると
+$C\ne0,-1$, $g=1/C$, $j=(C+1)/C^2$ である。
+この全域で所定の四次元 AS 正則性の必要十分条件は
+\[
+             A\ne C+1+3/(4C).                                        \tag{IAB}
+\]
+全正則点は Koszul で、正規化した $(A,C)$ の一致が次数付き同型の必要十分条件である。
+全自己同型群はスカラー群。単冪元は恒等のみでその中央化群は全群である。
+従って定理\ref{thm:minus-star-graph-invertible-binary-slice}と併せて、
+可逆な束係数の二表のうち指定した正規化で第二垂直係数が零の全点が決まる。
+\end{theorem}
+\begin{proof}
+以下 $M=A-3/(4C)$ と書く。
+新しい $x,y$ を旧 $y+x/(2C),x$ に取る。
+定理\ref{thm:minus-star-graph-invertible-orbits}の表のトップの全列は
+\[
+\begin{aligned}
+ xy&=-gzt,&yx&=gtz,&[y,z]&=-g[z,t],\\
+ \{y,t\}&=[z,t],&\{x,t\}&=C[x,z]-[z,t],\\
+ Cx^2+M y^2+z^2+jt^2+C[x,z]-(1+g)[z,t]&=0
+\end{aligned}
+\]
+で張られる。実際、語 $xy,yx,yz,yt,xt,zz$ への制限は単位行列で、
+\path{code/verify_scalar_minus_one_odd_star_graph_antidiagonal_slice.py}
+がこの基底で全列を展開する。$M=C+1$ の関数体 $\mathbb Q(C)$ 上の五次元数は同じ検算で $59$。
+$C\ne0,-1$ の全閉点で五次元数はこれ以上であり、必要な $56$ を超える。
+
+$M\ne C+1$ とし、$u^2=-C$, $v^2=M/j$ を取る。
+apolar 双対の二対の線を $L_\pm=k(x\pm uz)$, $N_\pm=k(y\pm vt)$ として四平面を
+\[
+\begin{array}{ll}
+ P_0=\langle x+uz,z\rangle,&P_1=\langle x-uz,(u-1)x/u^3+t\rangle,\\
+ P_2=\langle y+vt,t\rangle,&P_3=\langle y+vt,x+z-Ct\rangle
+\end{array}
+\]
+とする。前定理の平面と同じ順に、各第一生成線に第二生成元を加える colon は次の平面のイデアルである。
+$L_\pm$ の零化線は自身、$N_\pm$ の零化線は互いであり、
+$P_0\subset H=P_0+ky$, $P_2\subset K=P_2+kz$ の各段の colon は順に $K,H$ のイデアルである。
+上記コードは各線の左右の積の階数三、各平面の積の階数五と共通左一次零化空間の消滅、
+各超平面の積の階数六および一次 colon への包含を確認する。
+前半の二平面では $C=-u^2$ とし $C(C+1)$ を逆元にする。後半は $M=jv^2$ とし
+さらに $C^2-v^2$ を逆元にする。$j C^2=C+1$ だからこれはちょうど $M\ne C+1$ である。
+$M=0$ の重根でも $v$ で割る操作はない。
+(IA) の平坦化と定理\ref{thm:minus-star-graph-invertible-line}の Frobenius 次元計算により
+全次数で colon が等しく、Koszul filtration が得られる。六関係の代数の四次元 Koszul AS 正則性と
+級数は二次双対性から従う。同型と群は (IA) の既証の判定による。
+\end{proof}

@@ -1,0 +1,88 @@
+\section{第三形式の第一親が無限となる全閉枝の空性}
+\label{sec:scalar-quarter-form-iii-infinite-first-parent}
+
+節\ref{sec:scalar-quarter-form-iii-transverse-open-and-axes} の第三形式の元 AS で
+$t=\infty$ または $p=0$ となるものは存在しない。
+以下の証明は全 $\lambda\ne0$ において、両対合非零の階数六・$P\ne0$ 候補を直接排除する。
+
+\begin{proof}
+反射により $t=\infty$ を扱う。横断性から $p$ は有限である。
+第一親は $\langle a,b\rangle$ なので $v_3=0$ で、
+\[
+ D=\lambda v_8+v_1+2v_{10}-2v_{11}-2v_2+2v_4-2v_5-v_7+2v_9
+\]
+は $B_b$ の非零成分の定数倍である。元の第一親行 $1$ と行 $8$ の二倍は
+$D+(k-1)v_0=0$ と $D-(k+1)v_0=0$ である。従って $k=0$, $v_0=D\ne0$ となる。
+$v_0=1$ に正規化し、四本の独立な線形式を解くと、残りは
+\[
+ \begin{gathered}
+ v_1=-2v_{10},\quad v_2=-1,\quad v_3=0,\quad
+ v_4=-\lambda v_8/2+\lambda/2+v_{11}+v_7/2+v_8-v_9,\\
+ v_5=\lambda/2+v_8+1/2 .
+ \end{gathered}
+\]
+第二親の元十二行を $R'_0,\ldots,R'_{11}$ とし、$R'_5/(j+1)$ と
+$R'_0,R'_1,R'_2,R'_8,R'_{10}$ をこの順に並べる。
+最初の行は多項式で、$2R'_9=(j-1)R'_5/(j+1)$ により $j=-1$ でも必要である。
+得た方程式は六未知数 $(v_6,\ldots,v_{11})$ の非斉次六元一次系で、その行列式は
+\[
+  4p(j-1)(p-1)(-2\lambda j+jp-p).
+\]
+任意の $j,p,\lambda$ に対する一つの解は
+\[
+ (p^2(p-\lambda)/2,\ p(p-\lambda)/2,\ -(\lambda+p)/2,\
+  (\lambda^2+p^2)/4,\ p/2,\ 0).
+\]
+行列式が非零ならこの解に限るが、$p\ne0$ では第二親の $a$ 成分より $v_{11}\ne0$ が必要である。
+また $j=1$, $p\ne0$ なら節\ref{sec:scalar-quarter-form-iii-transverse-open-and-axes} の
+第一親の単独行を反射して $p=1$ を得る。以後 $p_{mn}$ は同節の八次 Pfaffian を表す。
+
+$p=0$ なら反射後も第一親は無限で、その比率が零だから $j=0$ である。
+六式のピボット $-3$ より $x=4v_9-\lambda^2$, $y=v_{10}$ を自由に残せる。
+$P=-y^2(x-3\lambda)/3$ で、$f=3\lambda y+xy-2x$ に対して
+\[
+ \frac{p_{7,10}}P=-\frac f{12y},\qquad
+ \frac{p_{89}}P=-\frac{(3\lambda+x)(f+6y^2)}{12y(x-3\lambda)} .
+\]
+よって $f=0$ と $x=-3\lambda$ が必要だが、この値で $f=6\lambda\ne0$ である。
+
+$p=1$, $j\ne\pm1$ のとき五次ピボット $-2\lambda(j-1)^2(j+1)$ があり、
+$v_{11}$ の全値で $P=0$ となる。$j=-1$ でも別の五次ピボット $16$ で同じ結論を得る。
+$j=1$ では四次ピボット $-2$ があり、$y=v_{10},z=v_{11}$ を自由に残す。
+$h=2\lambda y+2y^2+2yz-y-z$, $f=2\lambda y+2y^2-2yz-y+z$ とすれば
+\[
+ P=(2y-1)h/2,\quad p_{79}/P=-zf/(2h),\quad
+ p_{9,10}/P=-\{f-2z(2y-1)\}/(4h).
+\]
+$z\ne0$ と $P\ne0$ により両 Pfaffian は同時には零にならない。
+
+残る $p\ne0,1$ で $j=p/(p-2\lambda)$ である。
+$p=\lambda$ ではピボット $16\lambda^2$ で復元すると $p_{9,10}=3P/4$ で矛盾する。
+$p\ne\lambda$ では五次ピボット
+$-16\lambda^3p^2(p-\lambda)/(p-2\lambda)^3$ を用い、
+$r=p/\lambda$, $u=v_{11}/\lambda^2$ と書く。
+$r(r-2)u(\lambda r-1)\ne0$ であり、
+\[
+ m=\lambda r^3u-\lambda r^3-2\lambda r^2u+2\lambda r^2
+       -2\lambda ru+2\lambda r+4\lambda u-r^2u+2ru
+\]
+について $P=-u^2(r-2)(\lambda r-1)^2m/(4r^3)$ である。
+\[
+ f=\lambda r^3u-\lambda r^3-6\lambda r^2u+6\lambda r^2+
+ 10\lambda ru-10\lambda r-4\lambda u-r^2u+6ru-8u .
+\]
+$p_{79},p_{9,10}$ の消滅はそれぞれ $f=0$,
+$f+4\lambda((r-2)u-r)=0$ を与える。実際に $P$ との比の係数は、
+符号を除き $\lambda u/(2rm),1/(4m)$ で、いずれも単元である。
+従って $u=r/(r-2)$ であり
+\[
+ f=r(2\lambda-1)(r-4),\qquad
+ P=-\frac{r(2\lambda-1)(\lambda r-1)^2}{4(r-2)} .
+\]
+ゆえに $r=4,u=2$ である。この値における $p_{7,10}/P$ は非零で、
+その分子と分母には $\lambda,2\lambda-1,4\lambda-1$ 以外の非定数因子がない。
+三因子はいずれも単元なので矛盾する。反対の中山符号も共役で従う。
+\end{proof}
+
+\path{code/verify_scalar_quarter_form_III_infinite_first_parent.py} が元巡回係数の全親行から
+各ピボットと解を得て、使用した Pfaffian 恒等式を全係数で照合する。

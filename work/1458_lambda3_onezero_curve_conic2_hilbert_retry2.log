@@ -1,0 +1,7 @@
+CURVE_ODD_SCALE conic2 Z2 4*u**3/((u - 1)**2*(u + 1)**8) COEFFS ['-(u - 1)*(u + 1)**4*(u**2 + 2*u + 3)/(4*u**2)', '(u - 1)*(u + 1)**4*(u**2 + 1)**2/(8*u**3)', '-(u - 1)*(u + 1)**4*(u**2 - 2*u - 1)/(8*u**2)', '-(u - 1)*(u + 1)**5/(4*u**2)']
+FAILED_INPUT_EQUATION 2*(u**2 + 1)/u
+Traceback (most recent call last):
+  File "/workspace/as4/work/1456_lambda3_onezero_curve_hilbert.py", line 22, in <module>
+    assert not val
+           ^^^^^^^
+AssertionError

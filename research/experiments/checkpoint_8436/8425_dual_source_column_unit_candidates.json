@@ -1,0 +1,38 @@
+{
+  "status": "CANDIDATE_ACTUAL_COLUMN_NUMERATOR_IDENTITIES_TO_KNOWN_UNITS_REQUIRE_INDEPENDENT_INTEGER_AND_FUNCTIONAL_SCALAR_CHECKS",
+  "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+  "full_native_extraction_backup": "work/8425_three_actual_source_columns.json.gz",
+  "original_sources": [
+    178,
+    216,
+    1419
+  ],
+  "summaries": [
+    {
+      "source": 178,
+      "available_actual_coordinate_numerators": 126,
+      "candidates": 0,
+      "time_guard_reached": true,
+      "seconds": 12.593275032006204
+    },
+    {
+      "source": 216,
+      "available_actual_coordinate_numerators": 126,
+      "candidates": 0,
+      "time_guard_reached": true,
+      "seconds": 12.643146627000533
+    },
+    {
+      "source": 1419,
+      "available_actual_coordinate_numerators": 126,
+      "candidates": 0,
+      "time_guard_reached": true,
+      "seconds": 12.529474554001354
+    }
+  ],
+  "candidates": [],
+  "coordinate_indices_are_not_actual_source_keys": true,
+  "unknown_polynomial_inverse_used": false,
+  "actual_module_operation_applied": false,
+  "seconds": 73.88317409396404
+}

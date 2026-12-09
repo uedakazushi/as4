@@ -1,0 +1,182 @@
+\subsection{横断二方向結合の平坦化と特異な束係数の全対象}
+\label{subsec:minus-star-graph-rank-two-transverse}
+定理\ref{thm:minus-star-graph-rank-two-in-plane}の (RT) において $V=(x,y)$ とし、
+$J=\left(\begin{smallmatrix}m&n\\ n&o\end{smallmatrix}\right)$,
+$(\alpha,\beta)^{\mathsf T}=J(j,k)^{\mathsf T}$, $G=gzz^{\mathsf T}$ とする。
+\begin{proposition}\label{prop:minus-star-graph-rank-two-transverse}
+平坦化が階数六なら $J\ne0$ で、$z^2$ 係数が零の水平形式 $r$ は必ず階数二である。
+$J$ が可逆な全候補の階数六条件は次の二つの表で尽きる。
+$\delta=\det q$, $\eta=\det r$ とし、奇トップの規格化後に $Q$ に $S$ の倍数を加えて $n=0$ または $o=0$ とする。
+\[
+\begin{array}{c|c|c|c|c}
+ &v&\text{条件 }(v\eta\ne0)&\alpha&\beta\\\hline
+ n=0,\ mo\ne0&C+gm\delta&v(m\delta+o\eta)=o\eta&-v/(o\eta)-g&B/(o\eta)\\
+ m=o=0,\ n\ne0&D+gn\eta&v(AD-BC)=-\eta&D/(n\eta)&-C/(n\eta)-g/v
+\end{array}                                                        \tag{TR}
+\]
+さらに $(j,k)=J^{-1}(\alpha,\beta)\ne0$ を課す。この表は正則性に先立つ階数判定である。
+\end{proposition}
+\begin{proof}
+(RT) では $F=-yz^{\mathsf T}$。$L=mq+nr$, $H=-\operatorname{adj}L$,
+$H_0=-m\delta-n(AD-BC)-o\eta$ と置くと、水平交代の曲率は $H,H_0$ の直和である。
+$z$ の混合対称と水平交代のブロックは $E=\left(\begin{smallmatrix}g+\alpha&-1\\-1&H_0\end{smallmatrix}\right)$。
+それ以外の平坦化は混合対称二方向、水平交代二方向、束二方向、最後の垂直方向の順に
+\[
+ W=\begin{pmatrix} \alpha q+\beta r&-I&I&0\\-I&H&0&-y\\ I&0&J&0\\0&-y^{\mathsf T}&0&g\end{pmatrix}.
+\]
+$J$ が可逆ならこれを消した五次行列で混合対称ブロックは
+$P=\alpha q+\beta r-J^{-1}$。この五次行列の階数は三以上である。
+階数二なら混合対称二列が独立で非退化商の基底をなし、その両方と直交する最後の列が零になってしまう。
+よって階数六には $\operatorname{rank}E=1$ と残余五次の階数三が必要十分となる。
+$g\ne0$ なら最後の列も消し、階数二であるための条件は $P^{-1}=H-yy^{\mathsf T}/g$。
+$g=0$ なら水平交代 $y$ と最後の方向を消し、残る三次が階数一なので
+$H_{11}\ne0$, $P=xx^{\mathsf T}/H_{11}$。二式は次にまとまる。
+\[
+ t_1=g\det L+L_{22}\ne0,\quad
+ (t_1\alpha+gm)q+(t_1\beta+gn)r=t_1J^{-1}-xx^{\mathsf T},\qquad
+ (g+\alpha)H_0=1.                                                   \tag{TS}
+\]
+ここで $x,y$ は式中の二元座標である。
+$Q\mapsto Q+aS$ と双対な結合基底変更で $m\ne0$ なら $n=0$、
+$m=0$ なら $n\ne0$ で $o=0$ にできる。
+
+対角の場合 $t_1=mv$。左辺の $q,r$ の係数を $P_1,P_2$ と書く。
+(1,2),(2,2) 成分は $BP_1+CP_2=0$, $CP_1+DP_2=t_1/o$。
+$C\ne0$ なら第二式の非零性から $\eta\ne0$、$C=0$ なら $t_1\ne0$ より $B\ne0$、第二式より $D\ne0$。
+ゆえに $P_1=-Ct_1/(o\eta)$, $P_2=Bt_1/(o\eta)$。
+(1,1) 成分より表の条件を得て、$(g+\alpha)H_0=1$ が $\alpha$ の値を与える。
+逆に表を (TS) に代入すれば全て成り立つ。
+反対角の場合 $t_1=nv$、同じ二成分は右辺 $t_1/n,0$ を持つ。
+$D\ne0$ なら両式から $\eta\ne0$、$D=0$ なら $t_1\ne0$ から同様である。
+$P_1=Dt_1/(n\eta)$, $P_2=-Ct_1/(n\eta)$。
+(1,1) 成分は表の条件に等しく、$g+\alpha=v/(n\eta)$ が残りの条件を満たす。
+
+$J=0$ なら $\alpha=\beta=0$, $H=H_0=0$。
+$E$ は階数二。$W$ の混合対称二方向と束二方向を消した後も $-y$ の交差が残り、全階数は八以上になる。
+$J$ が階数一のときの $z^2$ 係数零の形式の可逆性は以下で示す。
+\end{proof}
+
+\begin{theorem}\label{thm:minus-star-graph-rank-two-transverse-singular}
+横断二方向結合で $J$ が特異な全対象は、次の共通四式に二式を加えた二族に限られる。
+\[
+ [Y,Z]=[Z,T]=\{T,X\},\qquad\{T,Y\}=0,\qquad\{T,Z\}=-[X,Y].
+\]
+\begin{enumerate}
+\item 非等方的な族は $c\ne0$, $(c+1,k)\ne(0,0)$, $k-d-2c^2\ne0$ に対する
+\[
+ X^2+cY^2+c\{T,X\}+c(c+1)T^2=0,\qquad
+ [Z,X]=c\{X,Y\}+dY^2+Z^2+kT^2 .                                      \tag{TN}
+\]
+六関係の八階数が (GQR) を満たすことが正則性の必要十分条件であり、$(c,d,k)=(2,3,1)$ は正則。
+異なる係数は非同型で、全群はスカラーである。
+\item 等方的な族は $(c,k)\ne(0,0)$ に対する
+\[
+ \{X,Y\}=\{T,X\}-c T^2,\qquad
+ [Z,X]=-c\{T,X\}+X^2+dY^2+Z^2+kT^2 .                                  \tag{TI}
+\]
+全係数で二次 PBW かつ Koszul AS 正則である。同型は
+$(c,d,k)\sim(\lambda c,\lambda^2d,\lambda^2 k)$ ($\lambda\in k^\times$) のみ。
+全群は $c\ne0$ でスカラー、$c=0$ で $k^\times\times\mu_2$ である。
+\end{enumerate}
+両族は互いに交わらず、単冪元は恒等のみでその中央化群は全群である。
+\end{theorem}
+\begin{proof}
+束係数を $J=\operatorname{diag}(m,0)$, $m\ne0$ とする。
+二つの二次形式の $z^2$ 係数 $(u,v)$ は $(1,0)$ または $(0,1)$ に取れる。
+実際、(RT) で最初の自己対が非零なら $Q\mapsto Q+aS$ で非対角成分を消せる。
+零なら階数一から非対角成分も零で、二つの束方向と結合二列を交換する。
+第三軸の符号で体積の規格化を保つ。いずれも二元係数は
+$q=\left(\begin{smallmatrix}A&B\\B&C\end{smallmatrix}\right)$,
+$r=\left(\begin{smallmatrix}B&C\\C&D\end{smallmatrix}\right)$。
+ここでは $Q=q+u z^2$, $S=r+v z^2$ と書く。
+$F=(v x-u y)z^{\mathsf T}$。$z$ の独立な二次ブロックは
+$\left(\begin{smallmatrix}g+mju&-1\\-1&-m\delta\end{smallmatrix}\right)$。
+他方で第一束対角 $m$ と、混合対称 $y$・第二束方向の双曲対を消すと残余は
+\[
+ \begin{pmatrix}
+ P&-1&0&0\\-1&-mu C&mu B&v\\0&mu B&-mu A&-u\\0&v&-u&g
+ \end{pmatrix},\qquad P=mjA-1/m .
+\]
+$(u,v)=(1,0)$ では第一・第四列が独立、$(0,1)$ では先頭の二次小行列が可逆。
+従ってこの残余が階数二、独立な二次ブロックが階数一でなければならない。
+
+$(1,0)$ のとき第一・第四列が階数二商の基底となり、対角 $P,g$ は非零。
+その Schur 消去で $B=0$, $P=-1/(mC)$, $g=-1/(mA)$,
+$m^2jA=1-1/C$、$AC\ne0$ を得る。このとき純水平形式 $r$ の行列式は $-C^2\ne0$。
+$A=a^2,C=c^2$ とし $(X,Y,Z,T)=(x,cy/a,z/a,t/(mA))$。
+元の六関係は、ある $d,k'$ に対して
+\[
+\begin{gathered}
+ [Y,Z]=-\{T,X\}/c,\quad\{T,Z\}=-c[X,Y],\quad [Z,X]=-[Z,T],\quad\{T,Y\}=0,\\
+ \{T,X\}+X^2+Y^2+Z^2+(1-1/c^2)T^2=0,\quad [Z,X]=c\{X,Y\}+dY^2+k'T^2 .
+\end{gathered}
+\]
+$\mathbb Q(c,d,k')$ 上の四次元数は $36$ で、全点で必要値 $35$ を超える。
+
+$(0,1)$ では独立ブロックと残余の三次行列式から
+\[
+ \delta\ne0,\qquad g=-1/(m\delta),\qquad m^2jA=1+1/\delta .
+\]
+純水平形式 $q$ は可逆である。第三軸を保ち $x$ に $y$ の倍数を加え、同時に束の補元を変更する。
+$A\ne0$ なら $B=0$ にして $A=1$ に規格化できる。
+$A=0$ なら $C=0$ にでき、上の条件で $B=\pm1$ である。
+ここで $x'=a x,y'=b y,z'=a z$ と体積規格化を使えば
+$S_{zz}=1$ を保って $A$ が $b/a$ 倍され、$B$ は同じである。
+$T=t/(m\delta)$ とし $X=x,Y=y,Z=z$ とする。共通四式は最後の交代列、
+二つの水平交代列、第二束列とその線形結合から得る。
+$A=1$ の行は $c=\delta$, $d=D$, 新しい $k$ は旧係数の $(m\delta)^2$ 倍で (TN) となる。
+$A=0$ では $c=m^2j$, $d=D$ として
+$-\{T,X\}+B\{X,Y\}+cT^2=0$,
+$[Z,X]=-c B\{T,X\}+BX^2+dY^2+Z^2+kT^2$ となる。
+$B=-1$ は関数体上の四次元数 $36$ で全排除され、$B=1$ は (TI) である。
+逆に両表示の係数は $m=1$ として上式で全て実現できる。二次ブロックの逆計算より平坦化の階数は六、
+結合二列が独立なので対称射影の階数は五である。それぞれに課した非零対の条件が非水平性に等しい。
+\path{code/verify_scalar_minus_one_odd_star_graph_rank_two_transverse.py} が
+(TR) の恒等式、四つの元の全列との一致、二つの四次障害および以下の五次障害を検算する。
+
+\paragraph{(TN) の全閉点}
+$k=d+2c^2$ では $\mathbb Q(c,d)$ 上の五次元数が $59$ で全点を排除できる。
+残る全域で $C_0=Y^2+T^2=(Y+T)^2=(Y-T)^2$ は中心である。
+実際 $Z$ は $Y+T$ と可換で、共通四式から $(X+Z)(Y+T)=(Y-T)(X+Z)$ が従う。
+従って $X+Z$ も $C_0$ と可換、$Y,T$ との可換性は反交換による。
+中心係数として $C_0$ を用い、$yy+tt=C_0$ を加える。
+長さ優先、同長で $t<y<x<z$ の辞書順に六関係とこの式を順に消去すると、首項は
+$zy,zt,yt,xy,xx,zz,yy$、首係数は $-1,-1,1,1,1,-1,1$。
+さらに重なり $zyt,xxy,zzz,xxty,xxtz,zzxz,xtzz$ の差を順に簡約してモニックにする。
+新しい首項は $xty,xtz,zxz,xtxt,xtty,zxtt,xttt$、首係数は
+$1,2,2,-4,c^2/2,k-d-2c^2,k-d-2c^2$。
+十四移動に包含はなく全重なり差は零。\path{code/verify_scalar_minus_one_odd_star_graph_rank_two_transverse_regular.py}
+は係数を不定元として検算する。$C_0=1$ として計算しても、固定全次数で残る語の長さから
+$C_0$ の冪が一意に戻る。従って全係数で正規語は $k[C_0]$ 自由基底で $C_0$ は正則である。
+
+禁止語の真の接頭語を状態とした正規語の級数は $(1-s^2)/(1-s)^4$。
+重み二の文字 $C_0$ を左へ動かす四移動を加えた単項環では、末尾の最小零化語による計算で
+最初の五段の Tor 内部次数上限は $2,4,6,8,10$ である（同検算器）。
+定理\ref{thm:minus-star-graph-square-transverse-regular}の bar ろ過と階数論法を使う。
+第四微分は四文字による左乗法の列で、$C_0=Y^2+T^2$ の正則性から単射となる。
+従って新しい十四語基底上でも (GQR) が必要十分であり、$(2,3,1)$ の八階数は
+$4,15,36,70,120,189,280,396$ となる。
+
+\paragraph{(TI) の全係数}
+$X=P+Q',Z=\mathrm i(P-Q')$, $\mathrm i^2=-1$ とする。
+六式から $yt,py,pt,qy,qt,qp$ の係数をこの順に抜いた行列の行列式は
+$-16(1+\mathrm i)$（共通四式の符号順は同検算器の通り）。
+六つの首項を同時に解く。全次数、外側文字 $p,q$ の個数、$t<y<p<q$ の辞書順において
+各右辺は真に小さく、全三次重なりの差は係数環 $\mathbb Q(\mathrm i)[c,d,k]$ 上で零である。
+よって四文字の整列語が基底、二次 PBW なので Koszul である。
+元の巡回トップの一対三の平坦化は全支持、二対二の平坦化は階数六であるため
+Koszul 双対の積対合は完全であり、四次元 AS 正則性が従う。
+
+\paragraph{同型と群}
+結合平面 $U$、単根線 $kT$、曲率の行空間 $kZ$ と純交換子が与える
+$\langle Z,Y+T\rangle$ は内在的である。従って全体スカラーを除く同型は
+$Y,T$ を固定し、$Z\mapsto l Z'$, $X\mapsto aX'+bY'$ と書ける。
+$\{T,X\}=[Z,T]\ne0$ から $a=l$。水平鉛筆の $z^2$ を持たない元の直線も保存される。
+そこで $Y$ が逆二元形式について等方的かが両族を区別する。
+(TN) では対角二形式の保存から $b=0$, $c'=c/l^2$。
+第一追加関係の $\{T,X\}$ の係数より $c'=c/l$、従って $l=1$ で、さらに $d'=d,k'=k$。
+ここで $Y^2,\{T,X\},T^2$ は次数二で独立である。
+(TI) では $\{X,Y\}$ の線の保存からやはり $b=0$。
+代入により $(c',d',k')=(c/l,d/l^2,k/l^2)$ を得る。逆にこの変換は六式を保つ。
+記した安定化群は全て対角的で、単冪と中央化群の主張も従う。
+\end{proof}

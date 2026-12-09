@@ -1,0 +1,94 @@
+\clearpage
+\section{三次元シジジー支持の消滅点と勾配の等方性}
+\begin{theorem}\label{thm:scalar-quarter-three-syzygy-support-point}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$ の目標 AS 正則代数で、
+一般収縮の支持空間 $W$ が三次元であるとする。
+$W$ が消える射影点 $p$ は対称射影 $U$ の基点である。
+さらに $K=\operatorname{im}(w_{SS})$ の $p$ における勾配の像は二次元以下である。
+この主張には基点集合が一点であるとの仮定を要しない。
+\end{theorem}
+\begin{proof}
+精密階数定理~\ref{thm:scalar-quarter-symmetric-rank-exact} により $SS$ 階数は四である。
+$K\subset WV$、$\dim K=4$ とし、$U=K\oplus kq_0$ と書く。
+$p$ が基点でないと仮定すると、$q_0(p)\ne0$ である。
+$W=\langle b,c,d\rangle$、$p=[1:0:0:0]$ と置き、$q_0$ の $a^2$ 係数を一とする。
+$K$ の最低 $W$ 次数項は $a$ と $W$ の積であり、その係数空間を $G\subset W$、$g=\dim G$ とする。
+
+$SS$ の根基に沿う混合行列は $\bigwedge^2W$ の非零元である。
+三次元では非零交代二形式は全て分解可能なので、$W$ の基底を選んで
+$O_0=\mu(b\wedge c)$、$\mu\ne0$ とできる。
+$G$ と平面 $\langle b,c\rangle$ の相対位置により、最低次の配置は次の六つで尽くされる。
+\[
+\begin{array}{c|c|c}
+ g& G&\text{完全巡回核の次元}\\\hline
+3&\langle b,c,d\rangle&28\\
+2&\langle b,c\rangle&30\\
+2&\langle b,d\rangle&29\\
+1&\langle b\rangle&30\\
+1&\langle d\rangle&30\\
+0&0&30
+\end{array}
+\]
+これは平面を保つ $\operatorname{GL}_3$ 作用の通常の部分空間軌道である。
+$K$ の基底を選び、非零の一次部分をそれぞれ $ab,ac,ad$ の該当するものにできる。
+残る二次部分は全て $\operatorname{Sym}^2W$ に属してよい。
+
+$A_{0j}=0$ とし、非退化 $4\times4$ 対称ブロック係数の交代行列を $A_4$、
+その Pfaffian を $s\ne0$ とする。
+$\operatorname{im}(O_j-\mathrm i\sum_kA_{jk}Q_k)\subset W$ により、
+$O_j$ の $a$ 行・列は一意に定まる。
+$O_0$ の自由度は $\mu$ 一つ、残る四行列はそれぞれ $\bigwedge^2W$ の三係数が自由である。
+$SS$ 六係数、これら十三係数、$KK$ 十五係数で、未知数は計三十四個となる。
+
+$W$ 次数二以下では、$q_0$ の $a^2$ 以外の補正、$K$ の二次項の補正は巡回式に寄与しない。
+実際、$q_0$ の補正は最低一次で $O_0$ は二次、他の混合項は最低一次である。
+また $A_{0j}=0$ なので $SS$ 項も同じ次数評価を持つ。
+従って最低二次以下の六制約系は、全補正係数から独立な $67\times34$ 定数行列である。
+表の核次元と、制約小行列式が非零であることを厳密に検証する。
+核の自由列の小行列式は全て一に正規化してあり、これらは完全核である。
+
+前節と同じ分母を払った Schur 行列を
+\[
+ E=sC_{KK}+C_{SK}^{\mathsf T}\operatorname{adj}_{\rm Pf}(A_4)C_{SK}
+\]
+とすると、六核の全域で
+\[
+ 2\mathrm i E_{ab,ac}=s\mu
+\]
+が成立する。
+全トップ階数六と $O_0=\mu(b\wedge c)$ より、$bc$ を除く五交換子方向間の Schur 成分は全て零である。
+特に $E_{ab,ac}=0$ であり、$s\mu\ne0$ と矛盾する。
+従って $p$ は基点である。
+
+勾配の主張を示す。
+$q_1,\ldots,q_4$ を $K$ の基底として、$G_j=\nabla q_j(p)\in W$、
+$G=(G_1\ \cdots\ G_4)$ と置く。
+$\operatorname{im}D_j\subset W$ なので $D_j^{\mathsf T}p=0$ である。
+$D_j$ の対称部分の式から
+\[
+ D_jp=-2\mathrm i\sum_kA_{jk}Q_kp
+      =-\mathrm i\sum_kA_{jk}\nabla q_k(p)
+\]
+を得る。$D_0p=O_0p=0$ でもある。
+収縮恒等式 $\sum_jq_j(x)D_jx=0$ を基点 $p$ で微分すると、$q_j(p)=0$ により
+\[
+ 0=\sum_j(D_jp)(\nabla q_j(p))^{\mathsf T}
+   =\mathrm iG A_4G^{\mathsf T}.
+\]
+従って $G$ の行空間は四次元非退化交代形式について等方的であり、その次元は二以下である。
+負符号も係数共役で従う。
+\end{proof}
+
+\begin{corollary}
+残余一点層でシジジー支持次元が三なら、$W$ はその基点の全一次消滅空間である。
+単純点では $\operatorname{rank}\nabla K=2$ であり、残る $q_0$ の勾配が第三方向を与える。
+長さ二では $\operatorname{rank}\nabla K$ は一または二である。
+\end{corollary}
+\begin{proof}
+基点が唯一なので最初の主張が従う。
+全勾配階数は単純点で三、二重点で二であり、$U=K\oplus kq_0$ の一元を加えて増える階数は高々一である。
+定理の上界と合わせればよい。
+\end{proof}
+六つの完全核と全補正の消失は対応する厳密検証器で再構成する。
+勾配の等方性は上記の一般的な微分・線形代数の証明による。
+残余層の全持ち上げ、独立監査、新規性と全体分類は未完了である。

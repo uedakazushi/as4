@@ -1,0 +1,39 @@
+FULL_EXPANDED_INTEGER_INPUT_PASS grassmann POLYS 11
+EXPANDED_ALLZERO_MSOLVE_FINISHED grassmann 0 SECONDS 0.44709170301212 irs reduced                 2503
+#GM criterion                455900
+#redundant elements             930
+#rows reduced                  5092
+#zero reductions               1585
+max. matrix data               4101 x 4075 (1.186%)
+max. symbolic hash table size  2^13
+max. basis hash table size     2^16
+-----------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+[1][13][14]
+#polynomials to lift             28
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+multi-mod overall(elapsed)      0.05 sec
+learning phase                  0.00 Gops/sec
+application phase               0.00 Gops/sec
+-----------------------------------------
+
+multi-modular steps
+------------------------------------------------------------------------------------------------------
+{1}{2}<100.00%>
+------------------------------------------------------------------------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+Max coeff. bitsize               14
+#primes                           3
+#bad primes                       0
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+CRT     (elapsed)               0.00 sec
+ratrecon(elapsed)               0.00 sec
+-----------------------------------------

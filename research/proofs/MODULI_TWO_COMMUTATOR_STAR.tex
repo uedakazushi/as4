@@ -1,0 +1,105 @@
+\begin{theorem}\label{thm:moduli-two-commutator-star}
+真の中山 $-I$、反転奇混合階数三、純交換子数二の通常像閉包は、十七次元の
+全 AS 成分 $Z_{\mathrm{star},2}$ と、$Z_{xp}$ 内の十五次元の既約閉包の和である。
+前者の一般全群は $\mathbb G_m\times\mu_2$、有理商・$\GL_4$ 商スタック次元は二、一である。
+後者の一般全群は $\mathbb G_m^2\times\mu_2$、有理商・スタック次元は一、零で、
+これを含む全 AS 成分は $Z_{xp}$ だけである。
+\end{theorem}
+\begin{proof}
+分類稿 \texttt{thm:scalar-minus-two-mixed-complete} のうち混合階数三は、
+半単純三対一の三行と冪零の一行である。前者の記号 $v,x,y,z$, $f_i=\{v,i\}$,
+$e_i=[v,i]$、$k=([y,z],[z,x],[x,y])$ を用いる。
+$Q=\alpha v^2+B$ として $Q\otimes Q$ の係数を $c$ とする。
+$c\ne0$、水平 $B$ の階数三では $c=1,B=I,m=hz$ で
+$h\ne0$, $A_2=A_2^{\mathsf T}$, $\det A_2=h^2$ となる。
+六関係は同稿 \path{SCALAR_MINUS_TWO_MIXED_STAR_ANISOTROPIC} の一般表示である。
+係数源は既約三次元で、$A_2=\left(\begin{smallmatrix}d&e\\e&(h^2+e^2)/d\end{smallmatrix}\right)$
+が一つの稠密チャートである。$(h,d,e)=(2,3,5)$ で
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta,\operatorname{rank}O,
+\operatorname{rank}P,\operatorname{rank}(O\mid P))=(44,43,15,3,17)$。
+像次元と接次元の一致より十七次元の全 AS 成分を得る。
+原典の同型表で $v\mapsto t\epsilon v$, $H\mapsto t\operatorname{diag}(O,\epsilon)H$、
+$O\in\mathrm{SO}_2$, $\epsilon=\pm1$ であり、一般の $A_2$ を保つ $O$ は $\pm I$ である。
+共通符号を一様倍率に吸収すると上記の群と商次元となる。
+
+\paragraph{水平階数および平方係数の境界}
+次の非規格化座標が三つの境界を同時に扱う。
+$B=\operatorname{diag}(B_2,b)$, $\det B_2=1$, $m=hz$,
+$D=\operatorname{diag}(D_2,c\alpha b)$ とする。$bc\ne0$ では
+\[
+ h^2=\det(I+cbB_2^{-1}D_2)=1+c^2b\alpha .
+ \tag{*}
+\]
+実際、$B_2$ を行列式一の合同で $I$ に直し、原典の基底変換で
+$G=\operatorname{diag}(1,1,\sqrt b)$、$v$ の倍率 $1/(c\sqrt b)$ を用いれば、
+元の $A_2$ は $I+cbD_2$ となる。この変形は前段の全域 AS 源から来る。
+等式 $(*)$ の中央と右を比較すれば
+$\alpha=\operatorname{tr}(B_2^{-1}D_2)/c+b\det D_2$ である。
+$c=1,B_2=I$ とし $b\to0$ なら $h\to1$,
+$\alpha\to\operatorname{tr}D_2$、$D_{33}\to0$ となるので、
+水平階数二の全表を得る。
+
+$c=0$ の表で $m=z$ とすると $D+LDL^{\mathsf T}=0$, $\det(I+L)\ne0$ である。
+$L$ の固有値は $0,\pm u$、$u^2=-\det B_{xy,xy}$ である。
+$D\ne0$ なら二固有値の積が $-1$ であり、
+$u=\pm1$ は行列式条件が除くので $u^2=-1$、$\det B_{xy,xy}=1$ となる。
+$z$ を固定して $x,y$ にその倍を加え、$B=\operatorname{diag}(B_2,b)$ とできる。
+この基底で $L=\operatorname{diag}(-B_2J,0)$、
+$J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ であり、
+$D$ は $D_2$ のみで $\operatorname{tr}(B_2^{-1}D_2)=0$ である。
+$(*)$ で $c\to0$ とし、$D_2$ を
+$D_2+c(\alpha-b\det D_2)B_2/2$ に置き換えると、指定した $\alpha$ を回収する。
+$b=0$ でも同じ $c=0$ の表内で $b$ を動かせる。
+各端点で原典の平坦化階数は六なので関係射も特殊化する。
+
+$c=D=0$ は $B=B^{\mathsf T}$ と $\alpha$ に関する既約開集合である。
+一般の $B_{xy,xy}$ を等方基底に取り、
+$B=p\{x,y\}+b z^2$ とできる。$u=(1-p)/(1+p)$ とすると六式は
+\[
+ vx=-u xv,\quad vy=-u^{-1}yv,\quad vz=-zv,\quad [y,z]=[z,x]=0,\quad
+ [x,y]+p\{x,y\}+bz^2+\alpha v^2=0 .
+\]
+これは定理\ref{thm:moduli-torus-0112-complete}の (WO)、中央二文字が反交換し
+両端の交換作用が対角で二平方補正を持つ $Z_{xp}$ の表示である。
+原典の全係数表示で関係射が定義されるから全境界が入る。
+一般の数係数 $b,\alpha$ は基底倍率で規格化でき、$v$ の交換固有線と水平 $z$ は
+基底の内在的分解および交換作用の相異なる三固有値で保たれる。
+各倍率を $x,y,z,v$ の順に $r,s,t,w$ とすれば $rs=t^2=w^2$ が全条件である。
+$(p,b,\alpha)=(3,2,5)$ の五階数 $(44,43,14,3,15)$ から十五次元が達成され、
+接次元十七より $Z_{xp}$ が一意の包含成分である。
+
+\paragraph{三重固有空間と単根直線の合流}
+最後の冪零表を
+\[
+ [f,x]=[f,y]=0,\quad vx=i xv,\quad vy=-i yv,\quad
+ v^2=\gamma[x,y],\quad f^2=Q_0(x,y)
+\]
+とする。$Q_0$ は任意の可逆な対称行列、$\gamma\ne0$ である。
+$-b_0Q_0=B_2$, $\det B_2=1$ とし、$(*)$ で
+$c=2\gamma$, $b=b_0/s^2$, $\alpha=b$, $z=v+sf$ とおく。
+$h=-cb+O(s^2)$ は $h^2=1+c^2b^2$ を満たす枝とする。
+$D_*=\left(\begin{smallmatrix}0&-i\\-i&0\end{smallmatrix}\right)$,
+$D_2=r D_*$ とし、
+\[
+ r^2+\frac{r\operatorname{tr}(B_2^{-1}D_*)}{cb}=1,\qquad r(0)=1
+\]
+で $r$ を取る。$r=1+O(s^2)$ で $(*)$ の残る等式も満たす。
+
+原典の $Q,k_3$ の二列は
+$\{v,z\}=c[x,y]$, $h\{v,z\}/c+\alpha v^2+B_2(x,y)+bz^2=0$ を与える。
+$b(v^2+z^2-\{v,z\})=b_0 f^2$ より極限は所要の二平方である。
+$F=(f_x,f_y)^{\mathsf T}, E=(e_x,e_y)^{\mathsf T}$ と書くと、
+残る四列は
+\[
+ \binom{[y,z]}{[z,x]}=-D_2 F,\qquad
+ E=\bigl(B_2^{-1}J/h+cb J D_2/h\bigr)F .
+\]
+後式の極限 $E=-JD_* F=\operatorname{diag}(i,-i)F$ が二つの斜交換式を与える。
+前式の左辺に $JE$ を足すと $s([y,f],[f,x])^{\mathsf T}$ で、
+右辺は $O(s^2)F$ である。$s$ で割って残る二交換子を得る。
+特殊六列は全域で独立で、冪零表の全係数が $Z_{\mathrm{star},2}$ に入る。
+\path{code/verify_moduli_two_commutator_star.py} は二つの試験点の全階数と
+境界・合流の行列恒等式を厳密に確認する。
+$Z_{\mathrm{star},2}$ と $Z_{xp}$ は一般中山・一般群次元が異なるので、
+十五次元閉包の一意な包含先から相対二成分の相異性も従う。
+\end{proof}

@@ -1,0 +1,126 @@
+\clearpage
+\section{共有Segre対称射影の全除外}\label{sec:cy-two-commutators-shared-exclusion}
+前節の非共有型と異なり、共有型$S_3$は対象を一つも与えない。
+まず、実際の積が零になる周期による障害を明記する。
+
+\begin{lemma}\label{lem:actual-relation-directed-cycle}
+二次代数$A=T(V)/(R)$に、非零ベクトル$v_0,\ldots,v_{m-1}$があり、
+全ての添字を$m$を法として$v_i\otimes v_{i+1}\in R$を満たすとする。
+このとき$\operatorname{gldim}A=\infty$である。
+特に、実際の平方関係、二周期、三周期のいずれも対象から除外される。
+\end{lemma}
+\begin{proof}
+正規化bar複体の内部次数$n$、ホモロジー次数$n$の項は$V^{\otimes n}$である。
+その微分は、隣接する二つの因子を掛ける写像の直和なので、その核は
+\[
+ \operatorname{Tor}^A_n(k,k)_n
+ =\bigcap_{i=0}^{n-2}V^{\otimes i}\otimes R\otimes V^{\otimes(n-i-2)}
+\]
+である。次数$n+1$のbar項には内部次数$n$の成分がないため、境界による商は生じない。
+$v_0\otimes v_1\otimes\cdots$という周期列の最初の$n$因子は、各$n$でこの共通部分の非零元となる。
+従って$k$の射影次元は無限である。Koszul性やdomain性は仮定しない。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-two-commutators-shared-exclusion}
+Calabi--Yau対象で実交換子次元が2であるものの対称射影は、
+$U=\operatorname{Span}(a^2,ab,ac,bc)$と同値にはならない。
+\end{theorem}
+\begin{proof}
+前節までと同じ係数表示で$A_{03}=A_{30}=1/2$, $A_{12}=A_{21}=-1/2$とする。
+全巡回解の混合ブロックは
+\[
+ B=\begin{pmatrix}
+ x_0&x_1&x_2&(x_4-x_6)/2&x_5/2&x_8/2\\
+ x_3&x_4&x_5&-x_9&0&x_{11}\\
+ x_6&x_7&x_8&x_{10}&x_{11}&0\\
+ x_9&x_{10}&x_{11}&x_{12}&0&0
+ \end{pmatrix}.
+\]
+$C_0=(E_{01}+E_{10})/8$であり、全階数6の条件は
+\[
+ \operatorname{rank}D=2,\qquad D=C_0+\gamma J_6-B^{\mathsf T}A^{-1}B
+\tag{SH}
+\]
+となる。以下では全ての零・非零の場合を扱う。
+
+\paragraph{$k=x_{11}\ne0$の場合}
+実際の生成元変換
+\[
+ a\mapsto a,\quad b\mapsto b+pa,\quad c\mapsto c+qa,
+ \quad d\mapsto d+ua+vb+wc
+\]
+は$U$を保ち、$k,\gamma,x_{12}$を固定する。
+その作用のうち必要な部分は
+\[
+ x'_5=x_5+2qk,\quad x'_8=x_8+2pk,\quad
+ x'_9=x_9-qx_{12}+vk,\quad x'_{10}=x_{10}+px_{12}+wk.
+\]
+よって$p,q,v,w$を順に選んで$x_5=x_8=x_9=x_{10}=0$とできる。
+$D$の添字4,5のブロックは
+$\left(\begin{smallmatrix}0&2k^2\\2k^2&0\end{smallmatrix}\right)$であり、残るSchur行列$S$は零でなければならない。
+その成分は
+\[
+ S_{22}=-4kx_2,\quad S_{02}=-2kx_0,\quad S_{12}=-2kx_1.
+\]
+従って$x_0=x_1=x_2=0$である。
+次に$S_{23}=0$から$\gamma=k(x_4-x_6)$を得る。
+この式を代入すると
+\[
+ S_{01}=\frac18-\frac{\gamma^2}{2k^2},\quad
+ S_{00}=-\frac{2\gamma x_3}{k},\quad
+ S_{11}=\frac{2\gamma x_7}{k},\quad
+ S_{33}=-\frac{2\gamma x_{12}}{k}.
+\]
+従って$\gamma=\pm k/2\ne0$、$x_3=x_7=x_{12}=0$となる。
+$d$の$a$方向の移動で$x_6=0$とし、$d$の拡大で$k=1$とできる。
+$b,c$の交換は$\gamma$の符号を変えるので、再び$a$方向の移動を使えば
+\[
+ x_{11}=1,\quad x_4=1/2,\quad\gamma=1/2,
+ \qquad\text{他の }x_i=0
+\]
+という一つの代表へ移る。
+この代表の実際の関係空間には$ab,bc,ca$が全て含まれる。
+補題\ref{lem:actual-relation-directed-cycle}の三周期により、大域次元は無限である。
+
+\paragraph{$x_{11}=0$, $\gamma\ne0$の場合}
+$D$の添字4,5のブロックは零である。
+最後の二行と最初の四列からなる$E$を取ると、$\operatorname{rank}D=2$は$\operatorname{rank}E\le1$を必要とする。
+その二次小行列式は
+\[
+ \gamma(\gamma+x_{10}x_5-x_8x_9),\qquad
+ \gamma x_{12}x_5,\qquad\gamma x_{12}x_8.
+\]
+従って$x_5,x_8$が共に零であることはない。
+共に非零なら、$D$の主小行列式
+\[
+ \det D_{\{0,2,4\}}=-4x_5^3x_8x_9^2,\qquad
+ \det D_{\{1,2,5\}}=-4x_{10}^2x_5x_8^3
+\]
+から$x_9=x_{10}=0$となり、最初の二次小行列式が$\gamma^2\ne0$となって矛盾する。
+よって$b,c$の交換後に$x_5\ne0,x_8=0$としてよい。
+上の式から$x_{12}=0$, $x_{10}=-\gamma/x_5$となる。
+このとき$D$の添字0,5のブロックは行列式$-\gamma^2$で可逆であるが、
+それを消したSchur行列の添字2,3の成分は$-\gamma\ne0$である。
+従って$D$の階数は2より大きくなり、(SH)に反する。
+
+\paragraph{$x_{11}=\gamma=0$の場合}
+$x_8=0$なら$F_w$の$c^2,cd,dc,d^2$に対応する全行は零である。
+従って$a,b$を零とする写像は自由代数$k\langle c,d\rangle$への全射を与え、成長条件に反する。
+同様に$x_5=0$なら$k\langle b,d\rangle$への全射で除外される。
+残る$x_5x_8\ne0$の場合、$D_{22}=4x_5x_8\ne0$である。
+$j=0,1,3$について、$y_j=x_9,x_{10},x_{12}$と置くと
+\[
+ \det D_{\{j,2,4\}}=-4x_5^3x_8y_j^2.
+\]
+階数2から$x_9=x_{10}=x_{12}=0$となる。
+このとき$B$の最終行は零なので、関係のグラフ
+$U_0+\omega B^{\mathsf T}A^{-1}$の第一列は正確に$a^2$である。
+これは対称射影だけの平方ではなく、実際の平方関係である。
+補題\ref{lem:actual-relation-directed-cycle}により除外される。
+以上で全ての場合を尽くした。
+\end{proof}
+
+\texttt{verify\_cy\_two\_commutators\_shared\_exclusion.py}は、全巡回式、
+全単冪変換と交換の実際の作用、各Schur式・小行列式、代表の実関係三周期、
+自由代数への射影、および最後の実平方関係を厳密に検証する。
+五つの Veronese 拡大のうち、外側の二次形式が非零となる三型を定理\ref{thm:cy-two-commutators-veronese-positive-excluded}で扱う。

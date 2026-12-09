@@ -1,0 +1,95 @@
+\clearpage
+\section{非被約四基点のJordan平面上Ore族}
+\begin{theorem}\label{thm:scalar-quarter-jordan-ore-family}
+$p\ne0$ と $r\in k$ に対し
+\[
+q=\frac{i}{p},\qquad t=ip^2,\qquad
+s=q\left(2i-\frac rp\right)
+\]
+と置き、代数 $\mathcal O_{p,r}$ を
+\[
+\begin{aligned}
+ab&=ba+ib^2,& cb&=pbc,& db&=qbd,\\
+ca&=pac+rbc,& da&=qad+sbd,& dc&=tcd
+\end{aligned}
+\]
+で定める。全パラメータでこれはAS正則、大域次元四、
+$H=(1-t)^{-4}$、中山行列 $iI$ の代数である。
+さらに
+\[
+p\notin\{0,1,i\},\qquad p^2\ne-i
+\tag{$\mathcal D$}
+\]
+では実交換子次元零で、対称射影の基点は二重点と二つの単純点である。
+この範囲で通常同型が存在する必要十分条件は、パラメータが等しいか、
+\[
+(p',r')=\left(\frac ip,-\frac2p-\frac{ir}{p^2}\right)
+\]
+となることである。
+次数付き自己同型群は一般に $\mathbb G_m^3\times\mathbb G_a$ であり、
+$p^2=i,r=ip$ のときだけ、二つの単純点を交換する $C_2$ が加わる。
+この $C_2$ は $c,d$ の二スカラー因子を交換し、他の因子と可換である。
+\end{theorem}
+\begin{proof}[全値の存在と正則性]
+$b<a<c<d$ の次数辞書式順序で、表示した六関係の左辺を先頭語に取る。
+四つの臨界語 $dca,dcb,dab,cab$ は全て解消する。
+ここでは $p,q,t$ は非零で、$r,s$ に非零条件はない。
+従って標準語は $b^{n_1}a^{n_2}c^{n_3}d^{n_4}$、Hilbert級数は $(1-t)^{-4}$、
+二次PBW性からKoszulである。
+
+関係ベクトルを表示順に
+$R_0=ab-ba-ib^2,R_1=cb-pbc,R_2=db-qbd,
+R_3=ca-pac-rbc,R_4=da-qad-sbd,R_5=dc-tcd$
+と置く。$X\wedge Y=X\otimes Y-Y\otimes X$ として
+\[
+w=R_0\wedge R_5+(ip-r)R_1\wedge R_2
+-pR_1\wedge R_4-pR_2\wedge R_3
+\]
+は厳密に $\tau(w)=iw$ を満たす。
+この式を展開した巡回恒等式を検査するので、
+Ore拡大の中山自己同型に関する別規約を仮定する必要はない。
+関係基底上の六次交代行列の行列式は $p^4$ であり、
+関係行列の六つの先頭語成分は単位行列である。
+従って $(2,2)$ 中間行列の階数は全値で六である。
+$(1,3)$ 中間行列の列 $bcd,acd,abd,abc$ を選ぶと、四次小行列式は $ip^6$ となる。
+巡回恒等式により $(3,1)$ 側も階数四である。
+従って二次双対の次元列 $1,4,6,4,1$ 上で全トレース積対は非退化である。
+Koszul双対性によりAS正則性が従う。
+$\tau(w)=iw$ と本稿の中山規約から $\nu=iI$ である。
+分母および二つの認証小行列式は $p$ しか反転しない。
+
+対称射影を基底 $b^2,ac,ad,bc,bd,cd$ で書いた行列の行列式は、
+非零定数倍を除き $(1-p)^2(1-q)^2(1-t)$ である。
+これが非零となる条件が正確に $(\mathcal D)$ であり、
+この範囲で射影は同じ六次元空間 $U$ に等しく、純交換子は零となる。
+\end{proof}
+\begin{proof}[同型と自己同型]
+$(\mathcal D)$ の二つの対象の同型は、内在的な非被約基点スキームを保つ。
+前節の安定化群の記述により、単純二点を交換しなければ
+\[
+a\mapsto Aa+Bb,\quad b\mapsto Db,\quad c\mapsto Cc,\quad d\mapsto Ed
+\]
+である。Jordan関係と標準語 $b^2\ne0$ から $A=D$ が必要である。
+次に $cb,ca$ の関係とPBW標準語の独立性から $p'=p,r'=r$ が従う。
+この条件で全関係が保存され、$A,C,E$ は任意の非零値、$B$ は任意である。
+従ってこの部分の全自己同型群は $\mathbb G_m^3\times\mathbb G_a$ となる。
+
+単純二点を交換する場合、$c,d$ を交換してから同じ議論を適用すれば
+$(p',r')=(q,s)$ となる。これは表示した変換であり、二回の適用で元へ戻る。
+交換写像は六関係の全空間を可逆に移すので、条件は十分でもある。
+固定点条件は $p^2=i,r=ip$ で、ここでは交換写像自体が自己同型となる。
+非次数付き同型の存在には既述のBell--Zhangの帰着を適用する。
+\end{proof}
+
+\begin{proposition}
+$(\mathcal D)$ 上のどの $\mathcal O_{p,r}$ も前節の $J$ と同型ではない。
+\end{proposition}
+\begin{proof}
+同型は同じ基点スキームを保つため、$b$ を非零倍し、$c,d$ の二直線を
+個別に保つか交換する。$\mathcal O_{p,r}$ では $cb,db$ を $bc,bd$ で表す
+二次作用行列は対角行列である。一方 $J$ では可逆な反対角行列である。
+許される対角基底変換と二直線の交換は、この二つの性質を移し合わない。
+従って同型はない。
+\end{proof}
+非被約 $2+1+1$ 射影の全係数の網羅性は後節で証明する。
+特に $(\mathcal D)$ 外の同型・自己同型の記述は本節の分類主張に含めない。

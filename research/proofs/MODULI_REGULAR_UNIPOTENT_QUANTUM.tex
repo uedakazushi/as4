@@ -1,0 +1,26 @@
+\begin{proposition}\label{prop:moduli-regular-unipotent-third-quantum}
+(UJ) 第三行の真の中山 $\exp(J)$ を持つ全通常像の閉包は、十八次元の通常量子成分
+$Z_{\rm q}$ に含まれる。
+\end{proposition}
+\begin{proof}
+$K=\bigwedge^2 V\subset V^{\otimes2}$ とし、行列に対して
+$X\wedge Y=X\otimes Y-Y\otimes X$ と書く。第三行の CY 関係六平面は
+\[
+ R=(I+P(J))K,\qquad
+ P(X)=-\tfrac12\{c\,X\wedge X^2+u\,X\wedge X^3+l\,X^2\wedge X^3\}.
+\]
+これは (UJ) の平坦化に $ij-ji$ を入れて得られる六列の表示である。
+$T_s=J+s\operatorname{diag}(0,1,2,3)$ とし、
+$p(X)=I-X/4+X^2/32-X^3/384$ と置く。多項式行列で与えた六列
+\[
+  (I\otimes p(T_s))(I+P(T_s))K
+\]
+を取る。$s=0$ では $p(J)=\exp(-J/4)$ であり、目的の右 twist の六関係となる。
+$P(J)$ は総添字を下げる冪零行列であるから、$I+P(T_s)$ と $p(T_s)$ は
+$s=0$ を含む開域で可逆である。$s\ne0$ なら $T_s$ に四つの固有線があり、
+これらの固有基底では全ての写像が二次語ごとに対角である。
+従って六列は各対 $ij,ji$ の両係数が非零な六つの量子関係となる。
+この変形は $l,u,c$ の全ての値で定義されるので、飽和と閉包にも包含が従う。
+\path{code/verify_moduli_regular_unipotent_quantum.py} は最初の六列の恒等式を
+任意の $l,u,c$ について検証する。
+\end{proof}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7063_independent_fixed_kappa3_prefix.py", line 65, in <module>
+    for key,c in cols.items():normalize(c,scales.get(key))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/7063_independent_fixed_kappa3_prefix.py", line 45, in normalize
+    h=next(iter(c.values())).monic()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'flint.types.fmpq_poly.fmpq_poly' object has no attribute 'monic'

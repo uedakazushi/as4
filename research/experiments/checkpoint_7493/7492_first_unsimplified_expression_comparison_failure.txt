@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7492_triangular_lazy_projection_independent_controls.py", line 3, in <module>
+    k,t=S.symbols('k tau');C=[S.Matrix(v)for v in [(k,2,1,0),(k,3,0,1),(0,t-4,1,1),(0,t-4,k,2)]];a1=[k+5,-k-4,0,0];a2=[0,0,k+6,-k-5];B1=sum((a*v for a,v in zip(a1,C)),S.zeros(4,1));B2=sum((a*v for a,v in zip(a2,C)),S.zeros(4,1));assert B1[0]==k and B2[0]==0 and B2[1]==t-4
+                                                                                                                                                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,70 @@
+{
+  "cover": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "records": [
+    {
+      "mode": "global",
+      "previous_zero": [],
+      "unresolved": "TimeoutExpired:Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-5at021mf/input.sing']' timed out after 120 seconds"
+    },
+    {
+      "mode": 0,
+      "previous_zero": [],
+      "unresolved": "TimeoutExpired:Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-6t7sgnsf/input.sing']' timed out after 60 seconds"
+    },
+    {
+      "mode": 1,
+      "previous_zero": [
+        0
+      ],
+      "unresolved": "TimeoutExpired:Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-iy5kkxd7/input.sing']' timed out after 60 seconds"
+    },
+    {
+      "mode": 2,
+      "previous_zero": [
+        0,
+        1
+      ],
+      "QQ_unit": {
+        "case": "primitive_2",
+        "singular_version": "4.4.1",
+        "script_sha256": "c1cfbbe4d2f3aa394fcae26059cd7b732f29accf575a3cf59bfd5c0028bd1034",
+        "script": "certificates/scalar_quarter_three_mixed_primitive_schur_discovery/primitive_2.sing"
+      }
+    },
+    {
+      "mode": 3,
+      "previous_zero": [
+        0,
+        1,
+        2
+      ],
+      "QQ_unit": {
+        "case": "primitive_3",
+        "singular_version": "4.4.1",
+        "script_sha256": "1fe8be0f5ad7dd0343734bf9ca5a2e2337cdb2972f6ba2707cc21064793ee282",
+        "script": "certificates/scalar_quarter_three_mixed_primitive_schur_discovery/primitive_3.sing"
+      }
+    },
+    {
+      "mode": 4,
+      "previous_zero": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "QQ_unit": {
+        "case": "primitive_4",
+        "singular_version": "4.4.1",
+        "script_sha256": "2133e326cdb2ec81f7e24d98b30e6fb3d72ebf98b159dc1e2a65bb2e46adb89a",
+        "script": "certificates/scalar_quarter_three_mixed_primitive_schur_discovery/primitive_4.sing"
+      }
+    }
+  ]
+}

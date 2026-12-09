@@ -1,0 +1,83 @@
+\subsection{閉親 $H=0$ の全閉親ファイバーの長さ二上界}
+\label{subsec:firstI-closed-H-quadbound}
+
+対象を第一形式対角主 $P$ 可逆・一般 $q_+$・位相 $h=1$・閉親 $H=0$ の
+元AS域とする。真正な座標 $\theta,y,w,p$、係数体
+$K=\mathbb Q[k]/(k^2+2k-1)$ と第263版の五必要式
+$F_0,\ldots,F_4$ を用いる。以下の多項式を整数原始化するときは
+正の有理数の内容だけを除く。
+
+\begin{proposition}
+全ての許容される閉親値 $(\theta,y,p,k)$ について、
+全必要式と既知の開条件が定める $w$ ファイバーの長さは高々二である。
+特に第264版の $A=V=0$ 上でも同じ上界を持つ。
+元の $r,s,p,k$ を固定した $n$ の候補数も高々二である。
+\end{proposition}
+
+\begin{proof}
+$y^2-1$ は $w$ の禁止値である。この値で消える二行の結合をとると、
+元の係数で次の厳密な整除が成り立つ。
+\[
+ D=(w-y^2+1)(y+1)(\theta+y^2-1)^2,qquad
+ Q=\operatorname{prim}\frac{yF_3+2(\theta-y^2-1)F_2}{D}.
+\]
+全ての分母因子は既証のAS単元であり、全多項式積で整除を検証した。
+この $Q$ は $w$ 二次で、
+\[
+ [w^2]Q=pL,\qquad
+ L=(6k-4)\theta+(43k-17)p-34k+14.
+\]
+$L\ne0$ では既知単元 $p$ と併せて上界が従う。
+
+$L=0$ 上では $43k-17$ の体ノルムが $-98$ であるから
+\[
+ p=\pi=\frac{5k+11}{7}\theta+\frac{10-12k}{49}.
+\]
+$m=\operatorname{prim}(Q|_{p=\pi})$ は $w$ 一次である。
+定数係数は既知単元 $y-1$ で割れる。明示的な親多項式を
+\[
+ g_0=\operatorname{prim}\frac{[w^0]m}{y-1},\qquad
+ g_1=\operatorname{prim}[w]m
+\]
+と置く。$g_1\ne0$ の閉ファイバーは長さ高々一、
+$g_1=0$, $g_0\ne0$ の閉ファイバーは空である。
+残る $g_1=g_0=0$ 上では、
+$B=\operatorname{prim}(F_0|_{p=\pi})$, $C=\operatorname{prim}(F_1|_{p=\pi})$
+を用いて
+\[
+ N=\operatorname{prim}\bigl(([w^3]C)B-([w^3]B)C\bigr),\qquad
+ h_2=\operatorname{prim}[w^2]N
+\]
+と置く。$N$ は全域で必要な二次式のこの閉チャート上での表示である。
+ここではその最高次係数が零にならないことを示す。
+
+$y$ に関する $g_1,g_0,h_2$ の次数は $2,3,3$ である。
+二つの $5\times5$ Sylvester 行列式を全係数で展開すると
+$R=\operatorname{Res}_y(g_1,g_0)$ と
+$S=\operatorname{Res}_y(g_1,h_2)$ の $\theta$ 次数はそれぞれ $14,22$ で、
+$K[\theta]$ において
+\[
+ \gcd(R,S)_{\mathrm{monic}}
+ =\theta^3\left(\theta+\frac{13k-5}{7}\right)^2.
+\]
+検算では行列式を行ごとの部分小行列式で計算し、
+Euclid 除算では各商・余りを全係数で掛け戻した。
+非零余りの次数は順に $13,12,11,10,9,8,7,6,5$ である。
+結果式の必要性は特殊化で $y$ 次数が下がる値にも成り立つ。
+三式の共通零点では $R,S$ がともに零になるから表示した最大公約数も零になる。
+しかし $\theta$ は既知単元であり、
+\[
+ p=\pi=\frac{5k+11}{7}\left(\theta+\frac{13k-5}{7}\right)
+\]
+も既知単元である。よって共通零点はなく、残る閉チャート全体で $h_2\ne0$。
+そこで $N$ の特殊化が要求される二次式を与える。
+各固定親で既知開条件を課す操作は一変数有限長代数の局所化であり、
+他の必要式を課す操作はその商をとるので、この上界は保たれる。
+元の $n$ が $w$ の単元傾きのアフィン式であることから最後の主張が従う。
+\end{proof}
+
+固定検算は \path{code/verify_first_I_diagonal_qplus_closed_H_quadbound.py}、
+全係数証明書は \path{certificates/first_I_diagonal_qplus_closed_H_quadbound.json.gz}
+にある。真正な $k$ の両共役をそのまま保ち、未知の親ノルムは用いない。
+位相 $p$ を固定しない候補全体、第264版の閉例外の空性、
+元AS存在や同型判定および全分類は引き続き未解決である。

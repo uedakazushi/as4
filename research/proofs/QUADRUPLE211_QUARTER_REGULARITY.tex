@@ -1,0 +1,179 @@
+\section{四重四乗根・Jordan型$(2,1,1)$の全正則部分}\label{sec:quadruple211-quarter-regularity}
+$Nx_1=x_0$、他の像は零とし、$a=x_0,u=x_1,b=x_2,c=x_3$と書く。
+$u$だけに重み1を与え、他の重みを0とする。
+$\lambda=i$の候補空間は30次元で、$\lambda=-i$は以下の全係数の$i$を$-i$へ置き換える。
+座標$c_0,\ldots,c_{29}$は順に語
+\[
+\begin{gathered}
+0001,0002,0003,0012,0013,0021,0022,0023,0031,0032,0033,\\
+0122,0123,0132,0133,0203,0212,0213,0222,0223,0232,0233,\\
+0313,0322,0323,0332,0333,2223,2233,2333
+\end{gathered}
+\]
+の係数である。
+
+\begin{theorem}\label{thm:quadruple211-quarter-regularity}
+四重固有値$\lambda=i$、Jordan型$(2,1,1)$の全対象は、単冪ねじりを解除した後、
+最高重み係数を次のいずれかに正規化し、全flatteningの階数を6とすることで尽くされる。
+表では記さない最高重み係数を零とし、重み0の係数は全て保持する。
+\[
+\begin{array}{c|c|c}
+\text{型}&\text{最高重みの非零係数}&\text{範囲}\\\hline
+ Q(v)&c_{12}=1,\ c_{13}=iv^2,\ c_{17}=v&v\ne0\\
+ J&c_3=-i,\ c_5=c_{12}=1,\ c_{13}=-i,\ c_{17}=i&\\
+ E&c_{12}=c_{13}=c_{16}=1,\ c_{22}=-i&
+\end{array}
+\]
+これら全てで、階数6条件は所定のAS正則性の必要十分条件である。
+$\lambda=-i$についても係数共役の同じ主張が成り立つ。
+これは全正則部分の判定であり、下位係数の全同型軌道を主張するものではない。
+\end{theorem}
+
+\begin{proof}
+全候補の重みは1以下である。
+$K=\langle a,b,c\rangle$とすると、最高重みflatteningの非零ブロックは
+$K^{\otimes2}$と$Ku+uK$の間の$9\times6$行列$H$および$-H^{\mathsf T}$である。
+従って$\operatorname{rank}H\le3$である。
+$Ku+uK$の順を$au,ua,ub,uc,bu,cu$、$K^{\otimes2}$を辞書式とする。
+$H$の列は下位係数を含まない実際の関係である。
+
+\[
+ M=\begin{pmatrix}c_{11}&c_{12}\\c_{13}&c_{14}\end{pmatrix},\qquad
+ S=\begin{pmatrix}c_{16}&c_{17}\\c_{17}&c_{22}\end{pmatrix}
+\]
+と置く。行$ab,ac,ba,ca$、列$ub,uc,bu,cu$の部分行列は
+\[
+ D=\begin{pmatrix}S&-iM\\-iM^{\mathsf T}&-iS\end{pmatrix}
+\]
+である。行$bb,bc,cb,cc$は最初の二列にのみ現れ、順に
+$(-c_{11},c_{11}),(-c_{12},c_{12}),(-c_{13},c_{13}),(-c_{14},c_{14})$である。
+従って$M\ne0$なら$\operatorname{rank}D\le2$、$M=0$なら$\operatorname{rank}S\le1$となる。
+
+$\langle b,c\rangle$の基底変換に対し、$M,S$は同時合同変換を受ける。
+非零二次形式$M$の全合同型は
+\[
+ M_q=\begin{pmatrix}0&1\\q&0\end{pmatrix}\ (q\ne0),\qquad
+ \begin{pmatrix}1&1\\-1&0\end{pmatrix},\qquad
+ \begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad M_0
+\]
+で尽くされる。対称部・交代部を分け、対称部の階数0,1,2を考えればこの一覧を得る。
+$q=1,-1$はそれぞれ非退化対称型、交代型を含む。
+
+$S=\left(\begin{smallmatrix}s&t\\t&r\end{smallmatrix}\right)$として$D$の全三次minorを調べる。
+Jordan型の$M$ではこれらは単位イデアルを生成するので不可能である。
+平方型では$t^2=r^2=0$が従い、従って$t=r=0$である。
+$M=M_q$では
+\[
+ (q+1)st=(q+1)tr=0,\qquad(q^2-1)s=(q^2-1)r=0,
+ \qquad sr+iq^2+qt^2=0
+\]
+が必要である。
+$q\notin\{0,1,-1\}$なら$s=r=0,t^2=-iq$となる。
+$q=1$では$st=tr=0,sr+t^2+i=0$であり、
+$s=r=0,t^2=-i$、または$t=0,sr=-i$の二場合となる。
+後者は$S=\operatorname{diag}(1,-i)$へ正規化できる。
+$q=-1$では条件は$\det S=-i$だけとなり、交代形式の安定化群で
+$S=\left(\begin{smallmatrix}0&v\\v&0\end{smallmatrix}\right)$、$v^2=i$へ移せる。
+$q=0$では$s=r=t=0$が従う。
+従って非退化$M$で残るものは
+\[
+ M=\begin{pmatrix}0&1\\iv^2&0\end{pmatrix},\quad
+ S=\begin{pmatrix}0&v\\v&0\end{pmatrix},\quad v\ne0,
+ \qquad\text{または}\qquad
+ M=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad S=\operatorname{diag}(1,-i)
+\]
+だけである。
+
+退化した$M$を先に全排除する。
+$M=S=0$では$H$の後四列は$a^2$の倍数なので、平方排除から$c_3=c_4=c_5=c_8=0$、続いて$c_0=0$となる。
+全トップから$u$が消えるため、二つの$K$生成元を零にし、残る一生成元の平方も零にする商は
+$k\langle u,b\rangle/(b^2)$となり、指数増大で矛盾する。
+
+$M=0,\operatorname{rank}S=1$なら$S=\operatorname{diag}(1,0)$へ移す。
+列$uc,cu$の平方排除から$c_4=c_8=0$となる。
+$H$の像は$\langle a,b\rangle^{\otimes2}$に含まれ、階数は2以上である。
+階数3なら、その三平面は対称二次式の空間と少なくとも二次元で交わり、
+代数閉体上の二次形式のpencilは平方を含むので排除される。
+階数2の場合は行$ab,ba$、列$ub,bu$のminor$-i$を用い、残るSchur条件から
+\[
+ c_0=c_3^2+(1-i)c_3c_5,\qquad(c_3-ic_5)^2=0
+\]
+を得る。よって実際の関係$a(b+ic_5a),(b+ic_5a)a$が現れ、両向き零積で排除される。
+
+平方型$M=\operatorname{diag}(1,0)$でも$c_4=c_8=0$となり、$S=\operatorname{diag}(s,0)$である。
+$D$の非零候補の二次minorは$1-is^2$である。
+これが非零なら$H$の像は$\langle a,b\rangle^{\otimes2}$内の三平面となり、同様に平方を含む。
+零なら$s^2=-i$である。
+列$bu-s\,ub$が$a^2$の倍数なので$c_5=sc_3$、
+さらに列$au+ua-(c_3/s)ub$から
+\[
+ (1+i)c_0=c_3^2/s
+\]
+を得る。ここで
+\[
+ \alpha=\frac{c_3(1+i-is)}{1-s},\qquad k=ic_3+s\alpha
+\]
+と置くと、$H$の列を関係として読み、
+\[
+ (b+ka)^2=-H_{au}+\frac{\alpha}{s}H_{ub}
+\]
+が$s^2=-i$の下で成り立つ。分母$s,1-s,1+i$は全て非零であり、実際の平方関係となる。
+
+最後の退化型$M=M_0$では$S=0$である。
+行$ab,bc,ca$、列$au,ub,cu$のminorは1なので、$\operatorname{rank}H=3$の条件は
+\[
+ c_4=c_5=0,\qquad c_0=(1+i)c_3c_8
+\]
+へ同値に帰着する。
+$B=b+ic_8a,C=c+ic_3a$とすると実際の三関係$aB,BC,Ca$を得る。
+三つの一次式$a,B,C$は独立であり、これらを順に繰り返すテンソルは任意の長さのKoszul交差に入る。
+従って有限大域次元に反する。
+
+非退化$M$の二場合へ戻る。
+行$ab,ac,bc$、列$au,ub,uc$のminorはそれぞれ$v^2,i$であり、全階数3条件を解くと
+\begin{align*}
+ \text{第一の場合:}\quad&c_3=c_5/v,\quad c_4=ic_8v,\quad c_0=(1+i)c_5c_8/v,\\
+ \text{第二の場合:}\quad&c_3=ic_8,\quad c_4=c_5,\quad
+ c_0=(1+i)(c_5^2+ic_8^2)/2
+\end{align*}
+となる。消去のpivotは非零定数と$v$の冪だけである。
+$b\mapsto b+\alpha a,c\mapsto c+\beta a$の作用は、第一の場合
+\[
+ c_5'=c_5+\beta v(v-i),\qquad c_8'=c_8-i\alpha(v+1)
+\]
+となる。$v\notin\{i,-1\}$なら両方を零にできる。
+$b,c$の交換とトップの再正規化は$v\mapsto-i/v$を与え、$i$と$-1$を交換する。
+従って残る例外は$v=i,c_8=0$のみであり、$c_5$が非零なら対角変換で1へ移せる。
+$c_5=0$は既に$Q(i)$に含まれ、非零の場合が$J$となる。
+第二の場合は
+\[
+ c_5'=c_5-i(\alpha+\beta),\qquad c_8'=c_8-i\alpha-\beta
+\]
+であり、この二変数の係数行列は可逆なので両方を零にでき、$E$を得る。
+
+各正規化された最高重みテンソルのflattening階数は$(4,6,4)$である。
+$Q(v)$の六関係は
+\[
+ ua=au,\quad ba=-ab/v,\quad bu=-ub/v,\quad
+ ca=-iv\,ac,\quad cu=-iv\,uc,\quad cb=i\,bc/v^2.
+\]
+$J$では
+\[
+ ua=au,\quad ba=iab,\quad bu=iub,\quad
+ ca=ac-a^2,\quad cu=uc-au,\quad cb=-ibc+3ab.
+\]
+$E$では
+\[
+ ua=au,\quad ba=-ac,\quad bu=-uc,\quad
+ ca=-iab,\quad cu=-iub,\quad cb=-bc.
+\]
+いずれも$a<u<b<c$の辞書式順序で右辺が小さく、順序付き二文字からなる。
+$v$を含む外側flatteningの非零minorも$v$の冪の非零定数倍であり、全$v\ne0$で階数4を保つ。
+
+全下位係数を戻し、全flatteningの階数を6とする。
+最高重みの関係階数も6なので、関係空間の重み退化は正確に上の六関係である。
+従って順序付き三文字20語が張り、トップの四独立収縮から三次syzygyが少なくとも四つある。
+三次元数は正確に20となり、四つのDiamond重なりが解決する。
+PBW性、Koszul性、双対Frobenius性から所定のAS正則性が従う。
+単冪ねじりを戻すことで元の対象を得る。係数共役が$-i$の場合の全議論を与える。
+\end{proof}

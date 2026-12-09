@@ -1,0 +1,81 @@
+\clearpage
+\section{スカラー中山一交換子層の有限一点支持の全排除}
+\begin{lemma}\label{lem:four-quadrics-small-base-no-linear-syzygy}
+四つの独立二次式が張る $K\subset k[x_0,x_1,x_2,x_3]_2$ の基点スキームが非空有限であるとする。
+一次シジジーが非零なら、その長さは四以上である。
+従って長さ三以下なら一次シジジーは零である。
+\end{lemma}
+\begin{proof}
+$K$ から正則列 $q_1,q_2,q_3$ を選び、第四元を $q$ とする。
+正則列には一次シジジーがないため、非零一次シジジーの $q$ の係数は非零一次式 $\ell$ である。
+従って $B=\operatorname{Sym}(V)/(q_1,q_2,q_3)$ で $\ell q=0$ となる。
+完全交差の全支持点で非零となる正則一次式で脱斉次化し、八次元代数 $A$ を得る。
+$q$ の乗法写像の核と余核は同次元なので、$m=\operatorname{length}Z(K)$ と書くと
+\[
+ \dim\operatorname{Ann}_A(q)=\dim A/(q)=m,\qquad
+ \dim A/\operatorname{Ann}_A(q)=8-m.
+\]
+零化イデアルには $\ell$ が含まれるので、後者のスキームは完全交差と平面 $\ell=0$ の交差に含まれる。
+この平面上の基点は有限であり、制限二次式から一般の二元を共通因子なしに選べる。
+従って二平面二次式の完全交差に含まれ、長さは四以下である。
+よって $8-m\le4$、すなわち $m\ge4$ である。
+この議論は $K$ の飽和性や基点の被約性を用いない。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-one-point-complete}
+中山自己同型が $\pm\mathrm iI$、実交換子次元が一である目標 AS 正則代数の対称射影は、
+有限一点支持の基点スキームを持たない。
+全支持平面の制限次元、全局所長、全交換子方向、全係数と全特殊値を含む結論である。
+\end{theorem}
+\begin{proof}
+定理~\ref{thm:scalar-quarter-one-point-reduced-decomposable-reduction} により、
+残るとすれば基点スキーム $Z$ は一つの単純点で、唯一の交換子は分解可能である。
+精密階数定理により $SS$ 階数は四である。
+$K=\operatorname{im}(w_{SS})$、$U=K\oplus kq_0$ とし、根基に沿う混合行列を $O_0$ とする。
+$O_0$ は唯一の交換子の非零倍数であり、その像は二次元空間 $S$ である。
+一般収縮式の $q_0$ 係数は $O_0x$ なので
+\[
+ S q_0\subset(K)_3.\tag{Q1FIN-1}
+\]
+直線 $\Lambda=Z(S)$ と置く。
+
+まず $Z(K)$ は有限である。
+もし正次元成分が $\Lambda$ の外にあれば、その一般点で $S$ の元が可逆なので、
+(Q1FIN-1) から $q_0\in(K)$ となり、正次元成分が $Z(U)$ にも残って矛盾する。
+従って正次元成分があれば直線 $\Lambda$ そのものである。
+このとき $K$ の全二次式は $\Lambda$ 上で零となり、$Z(U)\cap\Lambda$ は一つの二次式 $q_0|_\Lambda$ の零スキームとなる。
+制限が零なら直線全体、非零なら長さ二のスキームなので、いずれも $Z(U)$ が単純点一つであることに反する。
+これで $Z(K)$ は非空有限と分かる。
+
+$I=(K)$、$J=(I:q_0)$ とする。
+(Q1FIN-1) により $S\subset J$、また $I\subset J$ である。
+従って $Z(J)$ は $Z(K)\cap\Lambda$ に含まれ、有限である。
+$K$ の少なくとも一元は $\Lambda$ 上で非零でなければならないので、
+$Z(J)$ の長さは二以下である。空の場合は長さ零とする。
+多項式環を $P=\operatorname{Sym}(V)$ と書く。$J=(I:q_0)$ の定義により、次数を保つ完全列
+\[
+ 0\longrightarrow (P/J)(-2)
+ \xrightarrow{\ q_0\ }P/I
+ \longrightarrow P/(I,q_0)\longrightarrow0
+\]
+の Hilbert 多項式を取ると
+\[
+ \operatorname{length}Z(K)=\operatorname{length}Z(J)+\operatorname{length}Z(U)
+ \le2+1=3.
+\]
+前補題により $K$ の一次シジジーは零である。
+
+$U$ の一次シジジーから $q_0$ の係数を取る線形写像を考える。
+その核は $K$ の一次シジジーなので、この写像は単射である。
+一般収縮の四成分が張るシジジー空間を $T$ とすると、
+\[
+ \dim T=\dim\sum_j\operatorname{im}D_j=m
+\]
+である。一方、その $q_0$ 係数は $D_0x=O_0x$ の成分であり、張る空間の次元は二である。
+係数を取る写像が $T$ 上でも単射なので $m\le2$ となる。
+しかし定理~\ref{thm:scalar-quarter-one-point-two-syzygy-support-excluded} は $m\ge3$ を要求する。
+矛盾により残余も全て排除される。
+\end{proof}
+本定理は、有限一点支持層の全排除である。
+存在する他の有限支持層・曲線層の統合、全体の網羅性、独立監査、新規性と全体分類は別に管理する。
+\textbf{この定理だけで最終目標の完全分類を達成したとはしない。}

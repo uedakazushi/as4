@@ -1,0 +1,35 @@
+\clearpage
+\section{四変数の多次元二次式空間の有限基点長さ}
+\begin{lemma}\label{lem:quadrics-finite-length-general-bound}
+標数零の代数閉体上、四変数多項式環 $S$ の $d$ 次元部分空間
+$U\subset S_2$、$d\ge4$ の射影的基点スキーム $Z$ が有限かつ非空なら、
+\[
+ \operatorname{length}Z\le10-d.
+\]
+従って零交換子層の対称射影が有限非空基点を持つ場合、その長さは四以下である。
+被約性と $S/(U)$ の Cohen--Macaulay 性は仮定しない。
+\end{lemma}
+\begin{proof}
+高さは三なので、$U$ から正則列となる三二次式 $q_1,q_2,q_3$ を選び、
+$q_4,\ldots,q_d$ で基底に拡張する。
+補題~\ref{lem:five-quadrics-finite-length-bound} のフィルトレーション構成を使う。
+すなわち $B=S/(q_1,q_2,q_3)$ の有限射影完全交差の全支持点で非零な一次式 $\ell$ を選び、
+$A=B/(\ell-1)$ とする。
+$\dim A=8$、$\dim F_2A=7$ であり、$F_2A$ を零化する線形汎関数 $\lambda$ は
+完全な乗法対合 $(x,y)\mapsto\lambda(xy)$ を与える。
+これは随伴次数環がHilbert級数 $(1+t)^3$ の Artin 二次完全交差であることから従う。
+従って非零イデアルは $F_2A=\ker\lambda$ に含まれない。
+
+$\ell$ の正則性によって $B_2\to A$ は単射であるから、
+$q_4,\ldots,q_d$ の像は $F_2A$ 内で独立である。
+これらが生成するイデアル $J$ は非零であり、その像の $d-3$ 次元の張る空間を含む。
+$J\not\subset F_2A$ より、この張る空間の外に更に独立な元が少なくとも一つ存在する。
+従って $\dim J\ge d-2$ である。
+$Z$ の全体は $\ell\ne0$ に入り、その座標代数は $A/J$ なので
+\[
+ \operatorname{length}Z=\dim A/J\le8-(d-2)=10-d.
+\]
+零交換子層では $d=6$ であるため、最後の結論を得る。
+\end{proof}
+この長さ上界は有限非空基点についての必要条件である。
+空基点と正次元基点、長さ四以下の非被約基点の全持ち上げは別途処理を要する。

@@ -1,0 +1,35 @@
+\clearpage
+\section{一点混合軸平面ネット $D_1$ の全排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-mixed-axis-net-complete}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$ の目標 AS 正則代数で、
+対称射影の基点集合が有限一点、かつある支持平面での制限が
+$D_1=\langle c^2,d^2,b(c+d)\rangle$ となるものは存在しない。
+非被約基点を含め、全旗・全グラフ係数・全特殊値についての結論である。
+\end{theorem}
+\begin{proof}
+平面を $a=0$ とすると $\dim(U\cap aV)=2$ である。
+$a^2\in U$ の全場合は定理~\ref{thm:scalar-quarter-one-point-mixed-axis-net-square-flags-complete} で排除済みである。
+$a^2\notin U$ では $U\cap aV=aW$ とし、$b,c,d$ に $a$ の倍数を加える可逆変換で
+$W\subset\langle b,c,d\rangle$ とできる。
+これは $W\to V/ka$ が単射なので、その二次元像における $a$ 係数を消す線形写像を選べばよい。
+この変換は平面制限を変えず、残る全係数は各全グラフに含まれる。
+
+$D_1$ を保つ部分群として
+$c\mapsto Cc,d\mapsto Cd,b\mapsto Bb+X(c-d)$、$BC\ne0$ と $c,d$ の交換を用いる。
+$e=c-d,f=c+d$ とおく。
+$e\in W$ なら $W=\langle c,d\rangle$、または $W=\langle e,b+\lambda f\rangle$ と書ける。
+後者は対角作用で $\lambda=0,1$ とでき、$\lambda=0$ は方向族の $W=\langle b,c-d\rangle$、
+$\lambda=1$ は釣り合い旗 $W=\langle c-d,b+c+d\rangle$ である。
+$e\notin W$ なら $W\cap\langle c,d\rangle$ は $e$ と異なる直線である。
+$W$ のもう一つの基底を $b+v$、$v\in\langle c,d\rangle$ とすると、
+$e$ がこの直線を法とする一次元商を張るので $b$ の shear と基底の加減で $v$ を消せる。
+従って $W=\langle b,c+kd\rangle$ となり、$d$ 軸も $c,d$ 交換で含まれる。
+
+これで全平方なし旗は、横断旗 $\langle c,d\rangle$、釣り合い旗 $\langle c-d,b+c+d\rangle$、
+および全方向族 $\langle b,c+kd\rangle$ で覆われる。
+各全持ち上げはそれぞれ定理~\ref{thm:scalar-quarter-one-point-mixed-axis-net-transverse-cd-excluded}、
+\ref{thm:scalar-quarter-one-point-mixed-axis-net-balanced-squarefree-flag-excluded}、
+\ref{thm:scalar-quarter-one-point-mixed-axis-net-direction-squarefree-flags-excluded} で排除したので、結論が従う。
+\end{proof}
+六種類の一点平面ネットのうち $F,C,D_0,D_1$ の全持ち上げが排除された。
+残る $R_0,R_1$、全支持平面で制限次元四以上の場合、独立監査、新規性と全体分類は未完了である。

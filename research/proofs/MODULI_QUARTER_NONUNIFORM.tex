@@ -1,0 +1,73 @@
+\subsection{原始四乗根の非一様な二被約点を覆う二成分}
+\begin{corollary}\label{cor:moduli-quarter-nonuniform}
+真中山 $\eta I$（$\eta=\pm i$）、純交換子数零、基点が二被約点で、二点の
+消滅一次式の乗法束が階数低下する場合を考える。分類稿
+\texttt{thm:scalar-quarter-nonuniform-two-point-complete} の全通常像は次のように含まれる。
+\[
+\begin{array}{c|c}
+\text{平方包含旗 }A_L,\quad\text{横断旗 }N_2\text{ の曲面全体}&Z_{\eta,\mathrm C}\\
+\text{横断旗 }N_1\text{ の二つの Ore 族}&Z_{\eta,\mathrm W}
+\end{array}
+\]
+$N_1$ の第一族の通常飽和は $Z_{\eta,\mathrm W}$ に稠密である。
+\end{corollary}
+\begin{proof}
+定理\ref{thm:moduli-primitive-double-components}の $\mathrm W(t)$ の二対二縮約の
+列を可換化すると、$t\ne0$ で得る射影は
+\[
+ y\langle x,a,z\rangle+\langle az,\ 2xz+i y^2,\ x^2-ta^2+i z^2\rangle .
+\]
+従って $y$ の横断旗を持つ。平面ネットには平方がない。実際、$(u x+v a+w z)^2$ では
+$uv=0$ と $v^2=-tu^2$ が $u=v=0$ を強制し、$z^2$ はネットにない。
+よって平方を含む $N_2$ は除かれる。$\mathrm W(t)$ の一般点は射影全群有限なので、
+分類稿 \texttt{thm:scalar-quarter-rank-drop-transverse-nets} により $N_1$ の
+第一族に入る。この一径数族は既約で、通常飽和次元十六は $Z_{\eta,\mathrm W}$
+の次元に等しい。従って閉包は一致する。
+
+第一族の表示で $B=b+c,\ C=b-c$ とすると、末尾三関係は
+\[
+\begin{gathered}
+2a^2+(1+i/q)Bd+(1-i/q)dB,\qquad
+-2a^2+(1-i/q)Cd+(1+i/q)dC,\\
+(1+iq)BC/2+(1-iq)CB/2+d^2 .
+\end{gathered}
+\]
+$h\ne0$ で $a,B,C$ をそれぞれ $ha,h^2B,h^{-2}C$ に移し、三関係を
+規格化すると第二式の $-2a^2$ だけが $-2h^4a^2$ に変わる。
+$h=0$ でも六関係は独立であり、第二族の $r=2q$ の表示である。
+$q(q^2+1)\ne0$ は $r(r^2+4)\ne0$ に等しいので境界の許容値も全て得る。
+なお第二族の元の四次トップでは
+\[
+ \ker D_w=
+ \begin{cases}
+ kb^*&r=2,\\kc^*&r=-2,\\0&r\ne\pm2 .
+ \end{cases}
+\]
+実際、交代な $\bigwedge^2R$ の唯一の左 $i$ 巡回直線を取り、語 $0333$
+（$0,1,2,3=a,b,c,d$）の係数を一に取る。得られる $D_w$ の四列の
+非零行の支持は互いに交わらず、各列の係数のモニックな最大公約数は順に
+$1,r-2,r+2,1$ である。
+
+残る二つの係数源は既約である。$A_L$ では明らかで、$N_2$ の場合は
+分類稿の射影曲面式を $k[t,t^{-1}]$ 上の $C,D,K$ の二次式と見る。
+各係数の最大公約数は一で、$k(t)$ 上の
+$D^2=(C+2K/t)(C-2K(t+1)/(t(t-1)))$ は相異なる二根を持つ非退化な円錐曲線である。
+従って全曲面とその $g\ne0$ の開は既約であり、$t=1$ の全許容点も含む。
+階数六の元行列の列空間はその全域で正則に変化する（分類稿同定理）。
+
+二つの源で $L=2$ および $(t,s,K)=(2,3,1)$ を取る。
+$T=\langle a,d\rangle$、$U$ は $A_L$ で $\langle x,y\rangle$、$N_2$ で
+$\langle b,c\rangle$ とする。$U$ の二基点には順に $x^*\pm y^*$ および
+$b^*,c^*$ を用いる。元の六関係から四次トップを復元すると、
+両点とも $U$ が負の対合について奇である。
+定理\ref{thm:moduli-primitive-double-components}の記号で $UU$ ブロックの
+階数は二、$Z_{TT,UT+TU}(K_P)$ を張る対称テンソルはそれぞれ
+$(-2,0,0,1),(1,3,3,1)$ である。この各直線で十六個の $Z$ 係数への
+線形制約は階数十三であり、同定理の既約な核束の開に入る。
+従って両点は $Z_{\eta,\mathrm C}$ に属する。いずれも
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta)=(44,42)$ なので
+十八次元成分は各点を通る唯一の成分である。既約性と関係射の正則性から
+各源の通常飽和全体がここに含まれる。反対符号は係数共役で得る。
+上記の射影、列の公約数、圧縮と接階数は
+\path{code/verify_moduli_quarter_nonuniform.py} が標数零で検算する。
+\end{proof}

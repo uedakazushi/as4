@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "generator_covariance": [
+    {
+      "L": "Matrix([[r, 0], [0, t]])",
+      "G": "C*b**3*r**2/t + 3*E*b**2*c*r + 3*F*b*c**2*t + T*c**3*t**2/r",
+      "Q": "Matrix([[(2*C*r*x + 2*E*r*y + U*r)/t, B + 2*E*x + 2*F*y], [B + 2*E*x + 2*F*y, (2*F*t*x + 2*T*t*y + V*t)/r]])",
+      "D": "Matrix([[(B*y + C*x**2 + D1 + 2*E*x*y + F*y**2 + U*x + 2*k*y)/t], [(B*x + D2 + E*x**2 + 2*F*x*y + T*y**2 + V*y - 2*k*x)/r]])"
+    },
+    {
+      "L": "Matrix([[1, h], [0, 1]])",
+      "G": "C*b**3 + 3*E*b**3*h + 3*E*b**2*c + 3*F*b**3*h**2 + 6*F*b**2*c*h + 3*F*b*c**2 + T*b**3*h**3 + 3*T*b**2*c*h**2 + 3*T*b*c**2*h + T*c**3",
+      "Q": "Matrix([[2*B*h + 2*C*x + 4*E*h*x + 2*E*y + 2*F*h**2*x + 4*F*h*y + 2*T*h**2*y + U + V*h**2, B + 2*E*x + 2*F*h*x + 2*F*y + 2*T*h*y + V*h], [B + 2*E*x + 2*F*h*x + 2*F*y + 2*T*h*y + V*h, 2*F*x + 2*T*y + V]])",
+      "D": "Matrix([[B*h*x + B*y + C*x**2 + D1 + D2*h + E*h*x**2 + 2*E*x*y + 2*F*h*x*y + F*y**2 + T*h*y**2 + U*x + V*h*y - 2*h*k*x + 2*k*y], [B*x + D2 + E*x**2 + 2*F*x*y + T*y**2 + V*y - 2*k*x]])"
+    },
+    {
+      "L": "Matrix([[1, 0], [h, 1]])",
+      "G": "C*b**3 + 3*C*b**2*c*h + 3*C*b*c**2*h**2 + C*c**3*h**3 + 3*E*b**2*c + 6*E*b*c**2*h + 3*E*c**3*h**2 + 3*F*b*c**2 + 3*F*c**3*h + T*c**3",
+      "Q": "Matrix([[2*C*x + 2*E*y + U, B + 2*C*h*x + 2*E*h*y + 2*E*x + 2*F*y + U*h], [B + 2*C*h*x + 2*E*h*y + 2*E*x + 2*F*y + U*h, 2*B*h + 2*C*h**2*x + 2*E*h**2*y + 4*E*h*x + 4*F*h*y + 2*F*x + 2*T*y + U*h**2 + V]])",
+      "D": "Matrix([[B*y + C*x**2 + D1 + 2*E*x*y + F*y**2 + U*x + 2*k*y], [B*h*y + B*x + C*h*x**2 + D1*h + D2 + 2*E*h*x*y + E*x**2 + F*h*y**2 + 2*F*x*y + T*y**2 + U*h*x + V*y + 2*h*k*y - 2*k*x]])"
+    },
+    {
+      "L": "Matrix([[0, 1], [1, 0]])",
+      "G": "-C*c**3 - 3*E*b*c**2 - 3*F*b**2*c - T*b**3",
+      "Q": "Matrix([[-2*F*x - 2*T*y - V, -B - 2*E*x - 2*F*y], [-B - 2*E*x - 2*F*y, -2*C*x - 2*E*y - U]])",
+      "D": "Matrix([[-B*x - D2 - E*x**2 - 2*F*x*y - T*y**2 - V*y + 2*k*x], [-B*y - C*x**2 - D1 - 2*E*x*y - F*y**2 - U*x - 2*k*y]])"
+    }
+  ],
+  "distinct_cubic": "k^3/S3 on (B,D1,D2); generators (B,rD1,r^2D2), r^3=1, and (-B,D2,D1)",
+  "double_cubic": "Q=V c^2; (V,D1)=(1,P),(0,1),(0,0); D2 free",
+  "triple_resonant_action": {
+    "alpha": "B + 2*k",
+    "beta": "B*(B - 2*k)",
+    "D": "Matrix([[(2*B*j**2*k + D1 + D2*j + y*(B + 2*k))/r**2], [(-B*j*(B - 2*k) + D2)/r]])"
+  },
+  "zero_cubic_obstruction_matrix": "Matrix([[U, B + 2*k], [B - 2*k, V]])",
+  "zero_cubic_determinant": "-B**2 + U*V + 4*k**2",
+  "scope": "Completes all q=k a^2, hence all scalar +1 Jordan211 and all quadruple nonsemisimple Jordan types when combined with earlier proofs. Independent audit and the global classification remain."
+}

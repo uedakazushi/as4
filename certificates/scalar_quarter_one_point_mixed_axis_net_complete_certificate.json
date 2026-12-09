@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,finite one-point base support,one supporting plane restriction D1=<c²,d²,b(c+d)>,including nonreduced structures.",
+  "conclusion": "All square-containing and all square-free flags,lift coefficients,and special values are excluded.",
+  "squarefree_flag_cover": [
+    "W=<c,d>",
+    "W=<c-d,b+c+d>",
+    "W=<b,c+kd>,including the d-axis by exchange"
+  ],
+  "dependencies": [
+    "scalar_quarter_one_point_mixed_axis_net_square_flags_complete",
+    "scalar_quarter_one_point_mixed_axis_net_transverse_cd_excluded",
+    "scalar_quarter_one_point_mixed_axis_net_balanced_squarefree_flag_excluded",
+    "scalar_quarter_one_point_mixed_axis_net_direction_squarefree_flags_excluded"
+  ],
+  "limitations": [
+    "R0,R1 and all-plane restriction dimension>=4 remain.",
+    "Independent audit,novelty and global classification remain incomplete."
+  ]
+}

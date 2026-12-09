@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "scope": "All six-dimensional quadric systems with a rank6 relation, integral three-dimensional CI(2,2) image: five curvilinear length-four base schemes, one reduced-line base scheme, one base-free double-cover system.",
+  "projections": [
+    {
+      "name": "1111",
+      "quadrics": [
+        "a*b",
+        "a*c",
+        "a*d",
+        "b*c",
+        "b*d",
+        "c*d"
+      ],
+      "quadratic_relations": [
+        "-z0*z5 + z1*z4",
+        "-z0*z5 + z2*z3"
+      ],
+      "pencil_determinant": "-u**2*v**2*(u + v)**2/64",
+      "generator_ranks": [
+        4,
+        4
+      ],
+      "minimal_polynomial_degree": 3
+    },
+    {
+      "name": "211",
+      "quadrics": [
+        "b**2",
+        "a*c",
+        "a*d",
+        "b*c",
+        "b*d",
+        "c*d"
+      ],
+      "quadratic_relations": [
+        "-z1*z4 + z2*z3",
+        "-z0*z5 + z3*z4"
+      ],
+      "pencil_determinant": "-u**4*v**2/64",
+      "generator_ranks": [
+        4,
+        4
+      ],
+      "minimal_polynomial_degree": 3
+    },
+    {
+      "name": "22",
+      "quadrics": [
+        "b**2",
+        "d**2",
+        "a*c",
+        "a*d",
+        "b*c",
+        "b*d"
+      ],
+      "quadratic_relations": [
+        "-z2*z5 + z3*z4",
+        "-z0*z1 + z5**2"
+      ],
+      "pencil_determinant": "-u**4*v**2/64",
+      "generator_ranks": [
+        4,
+        3
+      ],
+      "minimal_polynomial_degree": 3
+    },
+    {
+      "name": "31",
+      "quadrics": [
+        "a*c - b**2",
+        "b*c",
+        "c**2",
+        "a*d",
+        "b*d",
+        "c*d"
+      ],
+      "quadratic_relations": [
+        "-z0*z5 - z1*z4 + z2*z3",
+        "-z1*z5 + z2*z4"
+      ],
+      "pencil_determinant": "-u**6/64",
+      "generator_ranks": [
+        6,
+        4
+      ],
+      "minimal_polynomial_degree": 3
+    },
+    {
+      "name": "4",
+      "quadrics": [
+        "a*c - b**2",
+        "a*d - b*c",
+        "b*d",
+        "c**2",
+        "c*d",
+        "d**2"
+      ],
+      "quadratic_relations": [
+        "-z0*z5 + z1*z4 - z2**2 + z2*z3",
+        "-z3*z5 + z4**2"
+      ],
+      "pencil_determinant": "-u**6/64",
+      "generator_ranks": [
+        6,
+        3
+      ],
+      "minimal_polynomial_degree": 3
+    },
+    {
+      "name": "line",
+      "quadrics": [
+        "a**2",
+        "a*b",
+        "b**2",
+        "b*c",
+        "a*c - b*d",
+        "a*d"
+      ],
+      "quadratic_relations": [
+        "-z0*z2 + z1**2",
+        "-z0*z3 + z1*z4 + z2*z5"
+      ],
+      "pencil_determinant": "-v**6/64",
+      "generator_ranks": [
+        3,
+        6
+      ],
+      "minimal_polynomial_degree": 2
+    },
+    {
+      "name": "double",
+      "quadrics": [
+        "a**2",
+        "a*b",
+        "b**2",
+        "c**2",
+        "c*d",
+        "d**2"
+      ],
+      "quadratic_relations": [
+        "-z0*z2 + z1**2",
+        "-z3*z5 + z4**2"
+      ],
+      "pencil_determinant": "u**3*v**3/16",
+      "generator_ranks": [
+        3,
+        3
+      ],
+      "minimal_polynomial_degree": 2
+    }
+  ],
+  "finite_base_algebra_kernels": "all five rank4 multiplication maps and six-dimensional kernels verified",
+  "symmetric_matrix_representatives": {
+    "1111": {
+      "M": "Matrix([[0, 0, 0], [0, 1, 0], [0, 0, 2]])",
+      "quartic_on_conic": "-(p**2 - 2*p*q - q**2)*(p**2 + 2*p*q - q**2)"
+    },
+    "211": {
+      "M": "Matrix([[1, I, 0], [I, -1, 0], [0, 0, 1]])",
+      "quartic_on_conic": "4*q**2*(p**2 + q**2)"
+    },
+    "22": {
+      "M": "Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 1]])",
+      "quartic_on_conic": "4*p**2*q**2"
+    },
+    "31": {
+      "M": "Matrix([[0, 0, 1], [0, 0, I], [1, I, 0]])",
+      "quartic_on_conic": "-8*p*q**3"
+    },
+    "4": {
+      "M": "Matrix([[1, I, 0], [I, -1, 0], [0, 0, 0]])",
+      "quartic_on_conic": "4*q**4"
+    }
+  },
+  "null_metric_criterion": "The proof shows everywhere-degenerate tangent metric iff T^2 belongs to span(I,T), T=A^-1P; the two possible minimal polynomials give the double-cover and line-base cases.",
+  "nilpotent_syzygy_ranks": {
+    "product_map": 22,
+    "two_linear_syzygy_generators": 8
+  },
+  "line_base_marked_relations": "All full-rank members equivalent by c,d shifts; displayed universal identity verified.",
+  "limitations": [
+    "Projection classification only; AS regularity and full algebra isomorphisms of the six degree1 projections remain open.",
+    "CI(2,3), CI(2,4), independent audit and full novelty search remain open."
+  ]
+}

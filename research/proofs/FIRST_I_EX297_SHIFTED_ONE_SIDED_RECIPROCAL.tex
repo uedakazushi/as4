@@ -1,0 +1,39 @@
+\subsection{片側比率の加法対応における相反親の排除}
+\label{subsec:first-i-ex297-shifted-one-sided-reciprocal}
+$k^2=-1$, $j=2-k$ なら $Aa=1$ となる元 AS は存在しない。
+
+\begin{proof}
+共役を取れば $k=i$, $j=2-i$ だけを考えればよい。
+$r=uA$, $s=u^2$, $D=(D_z/D_v)/r$, $t=(Ac-uC)/(r+1)$ とする。
+節\ref{subsec:first-i-unrestricted-reciprocal-scales-empty}により
+$r,D,t,r^2-1,D^2-1$ は単元である。同節の $A_0,B_0\in\mathbb Q(i)[D]$
+はこの比率では互いに素なので $A_0$ は元点で零にならない。
+$\eta=B_0/A_0$, $f=f(i,D)$, $g=f(2-i,1/D)$, $W=g-f$ を用いると
+\[
+ s=\frac{r(\eta-r)}{\eta r-1},\qquad
+ n=\frac{r^2+r+1}{r}+\frac{(r+1)^2t}{rW},\qquad
+ \ell=\frac{(r+1)t f}{W},\qquad d=rD,\quad Z=D.
+\]
+$W$ と $f,g$ の分母は単元である。$\eta$ の非零性は
+$X=-D\eta$ の非零性から、$\eta r-1=(1-r^2)/(s-1)$ の非零性は
+$r^2\ne1$ から従う。
+
+共同位相の六組のうち零始まりで第 $1,4$ 組に上式を代入する。
+計算では先に $y=Ac-uC$, $uC=Ly-r-1$,
+$n=(My+r^2+r+1)/r$, $Ac=(L+1)y-r-1$ と置き、
+次に $y=(r+1)t$, $M=(r+1)/W$, $L=f/W$, $u^2=s$, $A=r/u$ を入れる。
+得た二式は単元因子を取り除くといずれも $t$ の一次式であり、
+その定数項・一次項の二次小行列式を $H(r,D)$ とすると次数は $(2,10)$ である。
+
+一方、元の位相行 $Q_{10},Q_0,Q_1,Q_2$ に同じ座標を代入し、
+$Q_{10}$ と各 $Q_j$ の定数項・$Y$ 項の小行列式を取る。
+単元因子を除いた三式 $G_0,G_1,G_2$ も $t$ の一次式となる。
+$H_j$ を $G_0,G_j$ の定数項・$t$ 項の小行列式とすると、元点の
+$D$ は $\operatorname{Res}_r(H,H_1)$, $\operatorname{Res}_r(H,H_2)$ の共通根である。
+分母および $r,D,t,r^2-1,D^2-1,\eta,W,s,s^2-1,s-r$ の単元因子を
+除いた後、両結果式の Gaussian ノルムは互いに素である。第一のノルムは次数 $130$ である。
+ここでは $t$ の係数でも $r$ の最高次係数でも除算していないため、
+特殊な $r,D$ にも同じ排除が及ぶ。
+\path{code/verify_first_I_ex297_shifted_one_sided_reciprocal.py} は元の位相行と
+共同位相からこれらの次数・ノルム・最大公約元を有理係数で検証する。
+\end{proof}

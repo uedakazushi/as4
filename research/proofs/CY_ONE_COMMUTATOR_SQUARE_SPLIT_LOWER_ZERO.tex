@@ -1,0 +1,179 @@
+\clearpage
+\section{平方・分裂追加型の交差下行両成分：$cd$係数零}
+\label{sec:cy-one-commutator-square-split-lower-zero}
+$S4_{12}$で交差係数の下行が両成分とも非零である場合を扱う。
+全安定化群の対角拡大と上三角成分により、実交換子を
+\[
+ b=s[a,b]+v[a,d]+[b,c]+k[b,d]+t[c,d],\qquad k\ne0
+\tag{LZ1}
+\]
+へ正規化できる。本節では$t=0$とする。
+Schur条件の$cd,cd$成分が$-4v$なので、必ず$v=0$である。
+
+\begin{theorem}\label{thm:cy-square-split-lower-zero-complete}
+本節の全AS正則代数は二変数族$Z_{s,h}$に尽くされ、そのパラメータ範囲は
+\[
+ sh(16s^2-1)\ne0
+\tag{LZ2}
+\]
+である。$k=s^2/4-1/64$, $C=h^2+2h/s$, $D=-kC-h/(16s)$と置く。
+標準係数は
+\[
+\begin{array}{lll}
+ x_0=1,&x_1=-k,&x_2=k^2,\\
+ x_3=h,&x_4=C,&x_5=-kh,\\
+ x_6=k^2h,&x_7=D,&x_8=k^2C,\\
+ x_9=s,&x_{10}=x_{11}=0,&x_{12}=1,\\
+ x_{13}=k,&x_{14}=0,&\gamma=1/8.
+\end{array}
+\tag{LZ3}
+\]
+六関係は前節の式(LS4)で与えられる。
+全許容値でKoszul、AS正則かつCYである。
+全同型条件は
+\[
+ Z_{s,h}\cong Z_{s',h'}\iff
+ (s',h')=(s,h)\ \text{または}\ (-s,-h).
+\tag{LZ4}
+\]
+全自己同型群はスカラー群$\mathbb G_m$である。
+\end{theorem}
+
+\paragraph{全候補の帰着}
+$b=(s,0,0,1,k,0)$に対する全Schur式を、有理数上の次数逆辞書式で消去すると
+\[
+ 4\gamma^2+4k-s^2=0,\quad x_1=-kx_0,\quad x_2=k^2x_0,
+ \quad x_0(8\gamma-1)=0
+\tag{LZ5}
+\]
+を得る。同じイデアルは
+\[
+ x_0x_5=x_1x_3,\qquad x_0x_6=x_2x_3,\qquad x_0x_8=x_2x_4
+\tag{LZ6}
+\]
+も含む。以下の全消去と各包含は検証器で再計算する。
+
+まず$x_0=0$とする。さらに
+\[
+ 4\gamma sx_3+8\gamma-1=0,\quad
+ s\bigl((2k-s^2)x_4-2x_7\bigr)=0,\quad
+ s(x_8-k^2x_4)=0,\quad x_6=k^2x_3,\quad
+ 2x_5=(2k-s^2)x_3
+\]
+を得る。従って$\gamma\ne0$である。
+$s\ne0$なら$g=\gamma$, $z=x_4$, $k=s^2/4-g^2$、
+$p=(1-8g)/(4sg)$として、全解は正確に
+\[
+\begin{gathered}
+ x_0=x_1=x_2=0,\quad x_3=p,\quad x_4=z,\quad
+ x_5=-(s^2+4g^2)p/4,\\
+ x_6=k^2p,\quad x_7=-(s^2+4g^2)z/4,\quad x_8=k^2z
+\end{gathered}
+\tag{LZ7}
+\]
+となる。これらは全Schur式を満たす。
+$\mathbb Q(s,g,z)$上の全三次関係行列の階数は43である。
+分母は$s,g$の積の冪だけなので、全許容特殊値で$\dim A_3\ge21$となり、この枝は排除される。
+
+$s=0$の場合は、$x_0$をまだ零と仮定せず全消去すると
+\[
+\begin{gathered}
+ \gamma=1/8,\quad k=-1/64,\quad
+ x_0=4096x_2,\quad x_1=64x_2,\quad x_3=4096x_6,\\
+ x_4=-128x_7-4096x_8,\quad x_5=-64x_6,\quad
+ x_2x_6=x_2(x_7+64x_8)=0
+\end{gathered}
+\tag{LZ8}
+\]
+となる。
+$x_0=0$なら$x_6=p,x_7=q,x_8=z$が自由で、全三次行列の
+$\mathbb Q(p,q,z)$上の階数は42、従って全点で$\dim A_3\ge22$である。
+$x_0\ne0$なら実際の生成元変換で$x_0=1$とでき、
+\[
+ (x_0,\ldots,x_8)=(1,1/64,1/4096,0,4096z,0,0,-64z,z).
+\]
+この全一変数族は$\mathbb Q(z)$上で
+$(\dim A_0,\ldots,\dim A_5)=(1,4,10,20,35,57)$となる。
+全五次行列の階数は967であり、全特殊値でも$\dim A_5\ge57$となるため排除される。
+
+従って残る範囲は$sx_0\ne0$である。(LZ5)より
+$\gamma=1/8$, $k=s^2/4-1/64$となる。
+$\operatorname{diag}(1,x_0,1,1)$は規格化交換子を保ち、$x_0$を1へ移す。
+この変換の全トップに対する共変性を検証した。
+$x_3=h$と置くと(LZ6)から$x_5=-kh,x_6=k^2h,x_8=k^2x_4$となる。
+残るSchur式は
+\[
+ 4h+64s(kx_4+x_7)=0,\qquad
+ 64sh(kx_4+x_7)+(32s^2+2)x_4+128x_7=0
+\]
+を含む。$s\ne0$なので$x_4=h^2+2h/s$, $x_7=-kx_4-h/(16s)$が従い、(LZ3)を得る。
+逆に(LZ3)は全Schur式を満たす。
+
+\paragraph{六次で現れる零境界}
+(LZ3)の$h=0$では、$\mathbb Q(s)$上で
+\[
+ (\dim A_0,\ldots,\dim A_6)=(1,4,10,20,35,56,90)
+\]
+となる。全六次関係行列は$7680\times4096$、一般階数4006である。
+係数の分母は$s$の冪のみなので、$s\ne0$の全特殊値で$\dim A_6\ge90$となる。
+所要値は84であり、この境界を全て排除する。
+五次までのHilbert一致は、ここでも正則性を保証しない。
+
+\paragraph{十二個のイデアルによる全正則性}
+以下では(LZ2)を仮定する。双対代数$E=A^!$の一次形式として
+\[
+ \alpha=a-b/h,\quad
+ u=a+(s/2-1/8)c+\frac{8}{4s-1}d,\quad
+ v=c+\frac{64}{16s^2-1}d,\quad
+ w=a+(s/2+1/8)c+\frac{8}{4s+1}d
+\]
+を使う。係数環は
+$\mathbb Q[s,h,s^{-1},h^{-1},(4s-1)^{-1},(4s+1)^{-1}]$である。
+双対基底$(\alpha,b,c,d)$で、全て単元をpivotとする行簡約により
+\[
+ \dim E=(1,4,6,4,1,0),\qquad
+ \det\langle E_1,E_3\rangle=-\frac{h^3}{2s},\quad
+ \det\langle E_2,E_2\rangle=-h^4,\quad
+ \det\langle E_3,E_1\rangle=-\frac{h^3}{2s}
+\]
+を得る。$I_S=SE$と書くと、次の表の各行で$I=J+xE$, $K=(J:x)$である。
+\[
+\begin{array}{c|c|c|c}
+ I&J&x&K\\\hline
+ I_\alpha&0&\alpha&I_u\\
+ I_u&0&u&I_v\\
+ I_v&0&v&I_w\\
+ I_w&0&w&I_\alpha\\
+ I_{\alpha v}&I_\alpha&v&I_{vw}\\
+ I_{vw}&I_v&w&I_{\alpha v}\\
+ I_{uw}&I_w&u&I_{vw}\\
+ I_{\alpha u}&I_u&\alpha&I_{uw}\\
+ I_{\alpha vw}&I_{\alpha v}&w&I_{\alpha uv}\\
+ I_{\alpha uv}&I_{\alpha u}&v&I_{\alpha vw}\\
+ E_+&I_{\alpha uv}&w&E_+
+\end{array}
+\]
+零イデアルを含めて十二個である。
+各$I=J+xE$、一次次元差1、$xK_1\subset J_2$、および
+$\dim K_n=\dim E_n-\dim I_{n+1}+\dim J_{n+1}$を全次数で厳密に検証する。
+従って補題\ref{lem:finite-right-koszul-filtration}が適用でき、$E$はKoszulかつFrobeniusである。
+よって元の代数は所要Hilbert級数を持つ四次元AS正則代数となる。
+全トップはCY巡回恒等式を満たすので、中山自己同型は恒等写像である。
+
+\paragraph{全同型条件}
+正規化交換子$(s,0,0,1,k,0)$を保つ全安定化群の対角成分は
+\[
+ P=\operatorname{diag}(r,b_0),\qquad Q=rI_2
+\]
+である。$x_0$は$r/b_0$倍、$x_3$は不変となるため、$x_0=1$は$b_0=r$を強制する。
+従って対角成分では$(s,h)$が厳密に一致し、残る変換はスカラーだけである。
+反対角成分では$s'=-s$、$k'=k$であり、$x_0=1$を保つ変換はスカラー倍を除き
+\[
+ G=\operatorname{diag}\left(1,-1,
+ \begin{pmatrix}0&-1/k\\-k&0\end{pmatrix}\right)
+\]
+に限られる。全トップ上の計算で、これは正確に$h'=-h$を与える。
+$s\ne0$なので、この成分は同じパラメータの自己同型を与えない。
+これで(LZ4)と自己同型群が全て確定する。
+
+両下行が非零で $t=1$ の枝を併せた分類は系\ref{cor:cy-square-split-full-projection-complete}に従う。

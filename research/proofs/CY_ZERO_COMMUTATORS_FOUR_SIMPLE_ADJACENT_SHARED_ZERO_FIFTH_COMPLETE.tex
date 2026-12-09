@@ -1,0 +1,126 @@
+\clearpage
+\section{四単純基点型の隣接共有係数・第五対角零の全範囲}
+\label{sec:cy-zero-commutators-four-simple-adjacent-shared-zero-fifth-complete}
+本節では
+\[
+ x_1=x_4=1,\qquad x_3=x_5=0,\qquad x_0,x_2\text{ は任意}
+ \tag{AV1}
+\]
+と、その全monomial軌道を扱う。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-adjacent-shared-zero-fifth-complete}
+(AV1)の全AS正則対象は、二つの$L^\pm_\omega$と全族$J^\eta_h$、
+$\eta=\pm1,h\ne0$で尽くされる。
+$x_0\ne0$の部分だけを取ると、その全対象は$J$族である。
+全てKoszulなCY型四次元AS正則代数で、Hilbert級数は$(1-z)^{-4}$である。
+通常同型の必要十分条件、族間の分離、全次数付き自己同型群は前二節の通りである。
+\end{theorem}
+
+\begin{proof}
+$x_0=0$では、$x_2=0$の角の定理と前節の$f=0$側の排除により、二つの$L$だけが残る。
+$x_0\ne0$は残余対角変換$\operatorname{diag}(1,1,z,1)$で$x_0=1$にできる。
+$x_2=p$は自由なパラメータとして保つ。
+$x_0=x_1=x_4=1,x_3=x_5=0$を全$D=0$へ代入し、$\lambda,\lambda+1$のみを割る
+線型消去を行うと
+\[
+ p=x_2,\quad u=x_6,\quad c=x_8,\quad b=x_{11}
+ \tag{AV2}
+\]
+が残る。残余式の一つは
+\[
+ \{\lambda c-(\lambda+1)b\}
+ \{\lambda^2c-(\lambda^2-1)b\}=0
+ \tag{AV3}
+\]
+の単元倍である。$b=c=0$の全残余式の$\lambda(\lambda+1)$による飽和基底は
+$\{1\}$なので、この点は不可能である。
+
+最初の因子が零なら$b=\lambda c/(\lambda+1)$であり、別の残余式は
+\[
+ c(2\lambda+1)\{16c^2-(\lambda+1)^2\}=0
+ \tag{AV4}
+\]
+となる。$c=0$は除外済みなので、一般の場合は
+\[
+ A_\sigma:\quad c=\sigma(\lambda+1)/4,\quad b=\sigma\lambda/4,
+ \qquad\sigma=\pm1.
+ \tag{AV5}
+\]
+例外$\lambda=-1/2$では$b=-c$を全残余式へ代入したイデアルが
+$(p-1,u,64c^2-1)$に一致するため、この全解も(AV5)に含まれる。
+
+二番目の因子が零なら$c=(\lambda^2-1)b/\lambda^2$であり、別の残余式は
+\[
+ b\{16(\lambda-1)^2b^2-\lambda^4\}=0
+ \tag{AV6}
+\]
+となる。$b=0$は不可能で、$\lambda=1$も(AV6)から不可能なので、
+\[
+ B_\sigma:\quad c=\sigma(\lambda+1)/4,\quad
+ b=\frac{\sigma\lambda^2}{4(\lambda-1)},\qquad\lambda\ne1
+ \tag{AV7}
+\]
+を得る。
+全残余イデアルを、$A_\sigma$では$\lambda(\lambda+1)$、
+$B_\sigma$では$\lambda(\lambda+1)(\lambda-1)$で局所化して比較すると、正確に
+\[
+ \begin{array}{c|c}
+ A_\sigma&(p-1,u)\\
+ B_\sigma&((p-1)(\lambda^2+1),u)
+ \end{array}
+ \tag{AV8}
+\]
+となる。補助変数$s$を用いた飽和と辞書式Groebner基底の一致を確認している。
+
+$A_\sigma$の全族は三次次元21、$B_\sigma$の$p=1$の全族は四次次元37を持つ。
+これは両符号について$\mathbb Q(\lambda)$上の全語商を厳密に計算した結果である。
+元の関係行列の係数の分母は上記の許容単元だけなので、階数の特殊化により
+全許容特殊値でもそれぞれ21以上、37以上となる。
+従ってこれらは目標次元20、35を持つ対象ではない。
+
+残る全候補は
+\[
+ \lambda=\varepsilon i,\quad p\ne1,\quad u=0,\quad
+ c=\sigma(\lambda+1)/4,\quad
+ b=\frac{\sigma\lambda^2}{4(\lambda-1)},\qquad \varepsilon,\sigma=\pm1.
+ \tag{AV9}
+\]
+逆代入で全$D=0$を確認した。
+$\varepsilon=1$では列置換$(1,0,3,2)$、$\varepsilon=-1$では$(2,0,3,1)$を施す。
+置換後の$\beta=x_1^\sigma,b_0=x_0^\sigma,b_5=x_5^\sigma$を用いて
+\[
+ T=\operatorname{diag}(1,z\beta/b_0,z,\beta),\qquad z^2=b_0b_5
+ \tag{AV10}
+\]
+で規格化すると、全混合行列は$\lambda'=i,g'=i/8$かつ
+\[
+ \eta_J=-\varepsilon\sigma,\qquad h_J^2=\frac{\varepsilon i(p-1)}{32}
+ \tag{AV11}
+\]
+の$J^{\eta_J}_{h_J}$と一致する。
+全ての規格化係数は$\mathbb Q(i)[p,(p-1)^{-1}]$の単元であり、追加の例外値はない。
+従って全残存候補の正則性は既出の$J$族から従う。
+逆に$\varepsilon=1,p=1-32ih^2$により、任意の$h\ne0$と任意の$\eta_J$が実現される。
+これで全パラメータの網羅性も得た。
+\end{proof}
+
+\begin{lemma}\label{lem:cy-four-simple-transposed-shared-chart}
+共有係数が$x_1=x_3=1,x_4=0$のchartは、$x_1=x_4=1,x_3=0$のchartへ
+可逆な生成元変換で移る。
+\end{lemma}
+\begin{proof}
+$b,c$を交換する列置換の後、$T=\operatorname{diag}(1,1/\lambda,1,1/\lambda)$を施す。
+すると
+\[
+ \lambda'=1/\lambda,\qquad g'=\frac{-8g+\lambda+1}{8\lambda},\qquad
+ x'_1=x'_4=1,\quad x'_3=0,
+ \tag{AV12}
+\]
+かつ$x'_0=x_2/\lambda,x'_2=\lambda x_0,x'_5=x_5/\lambda$となる。
+全21混合係数、および対称・交代の両対角ブロックを直接比較している。
+$\det T=\lambda^{-2}\ne0$なので、関係空間全体の一致を与える。
+従って二つの配置を別々に分類する必要はない。
+\end{proof}
+
+対応する検証器とJSON証明書に全計算を保存した。
+$x_0x_5\ne0$ のときは 定理\ref{thm:cy-zero-commutators-four-simple-adjacent-shared-nonzero-open-excluded} と 定理\ref{thm:cy-zero-commutators-four-simple-adjacent-shared-boundary-reduction} を適用する。

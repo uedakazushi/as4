@@ -1,0 +1,76 @@
+\subsection{非例外対角域における移動境界因子 $J$ の全排除}
+\label{subsec:first-i-unrestricted-moving-divisor-empty}
+
+非例外対角域の元 AS 親では、第\ref{subsec:first-i-unrestricted-beta-phase-infinity}節の
+移動境界因子 $J$ は単元である。固定境界 $\ell=0$ の排除と合わせると、
+十五二次式の射影位相で $b=0$ にあるのは被約な軸点だけである。
+
+\paragraph{反転不変座標での $J$ のグラフ.}
+$J=0$ と仮定する。節\ref{subsec:first-i-unrestricted-beta-phase-infinity}の表示により、
+ある $z\ne0$ があって $h=uC=z+r/z$, $n=1-z-z^{-1}$ である。
+$M=nr-r^2-r-1$, $\ell=h+r+1$ とすると
+\[
+      \ell=(z+1)(z+r)/z,\qquad M=-(z+r)(rz+1)/z.
+\]
+従って $z(M+r\ell)=-(M+\ell)$ である。もし $M+r\ell=0$ なら
+$M+\ell=0$ となり、単元 $(r-1)\ell$ に矛盾する。
+よって $M+r\ell$ と $M+\ell$ はともに単元である。
+
+節\ref{subsec:first-i-diagonal-direct290-global-phase-graph}の
+$P=T(X+\alpha)$, $W=T(X+1)$,
+$\tau=(s-1)/(s+1)$, $\theta=\tau^2$, $y=\tau(r+1)/(r-1)$ を用いる。
+$\alpha=(k^2-2k-1)/(k^2-1)$ である。
+$M=-rLP$ と
+$\ell=L(2+(y-1)P)/(y-\tau)$ を代入すると
+\[
+ z=-\frac{2-(1+\tau)P}{r(2-(1-\tau)P)}.
+\]
+$M$ と $T$ の単元性から $P,X+\alpha$ は単元である。
+$H=2/P-1$, $v=(X+1)/(X+\alpha)$ と置く。
+第\ref{subsec:first-i-unrestricted-distinct-nil-coordinates}節により $v$ は単元で、
+$v-1=(1-\alpha)/(X+\alpha)$ も単元である。
+$H+1$ と $D=H^2-\theta$ は上記の $P$ と $M+r\ell,M+\ell$ の単元性から従う。
+$\Delta=y^2-\theta$, $S=y^2+2yH+\theta$ とおくと、
+$n=1-z-z^{-1}=1+r+r^{-1}-LP$ より
+\[
+ L=\frac{-2\theta(H+1)S}{\Delta D},\qquad P=\frac{2}{H+1},\qquad
+ W=\frac{2v}{H+1},\qquad
+ X=\frac{(k^2-1)-(k^2-2k-1)v}{(k^2-1)(v-1)}.
+\]
+以上により、元候補の全てを五変数 $(\theta,y,H,v,k)$ の一つの有理表示で覆う。
+
+\paragraph{元二十八式における四つの標数零の恒等式.}
+第\ref{subsec:first-i-unrestricted-fixed-divisor-empty}節と同じく元十五式の第十行で
+最後の位相を消去し、反転の偶部・奇部から二十八式を得る。
+上記を代入し既知単元を除くと二十の相異なる必要式となる。
+$S$ は $L$ の上式で単元である。
+$N=(3y^2+\theta)D+4\theta S$, $D_n=\Delta D$ とすれば
+$n=N/D_n$ なので $N,N-D_n,N+D_n,N-3D_n$ が単元である。
+とくに $N+D_n=4(yH+\theta)^2$, $N-3D_n=4\theta(y+H)^2$ より
+$yH+\theta,y+H$ も単元である。
+
+残りの整除には全域の既証単元 $k,k\pm1,k^2+2k-1,\theta,\theta-1,y-1,\Delta$
+と上で示した単元を用いる。また $d,Z$ の単元性から
+$(W-2)^2-\theta W^2$ は単元である。
+$Z=2x_1+1$ と反対親 $a=uZ/d$ について、二親を交換した
+第\ref{subsec:first-i-diagonal-direct285-r-one-all-ratios-empty}、
+\ref{subsec:first-i-diagonal-direct286-a-equals-u-all-ratios-empty}節は
+$a\ne u,ua\ne1$ を与える。ゆえに $d-Z,d-sZ$ は単元である。
+$d=sB-X$, $Z=r(B-X)$ の復元式を用いると、
+これらは既知単元倍で $(1-y)W-2$, $(1-\theta)W-2(y+1)$ に等しい。
+以上の単元はそれぞれ $H+1$ の分母を払って使う。
+
+二十式から377段の有理数演算で
+\[
+             -y^2(k^2+1)(k^2-2k-1)^2
+\]
+を得る。まず $y=0$ に全二十式を制限すると848段の有理数演算により $1$ を得る。
+従って元候補では $y$ は単元である。残る二つの比率について、全二十式を各二次体の
+基底 $(1,k)$ で表し、$k^2+1=0$ では759段、
+$k^2-2k-1=0$ では659段の演算から、それぞれ二次体の非零定数を得る。
+この二つの単元矛盾で全場合が尽きる。
+
+\path{certificates/first_I_unrestricted_moving_divisor_empty.json.gz} は四つの演算列を収録する。
+\path{code/verify_first_I_unrestricted_moving_divisor_empty.py} は元第230版の十五式から
+二十八式とその代入を再構成し、全ての整数または二次体係数の線形結合、乗算、
+既知単元による整除および終値を厳密に検証する。

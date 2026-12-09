@@ -1,0 +1,52 @@
+{
+  "status": "PASS_GLOBAL_CONSTANT_COVECTOR_DIMENSION_BOUNDS_FROM_ANCHOR_POLYNOMIAL_COEFFICIENTS_PLUS_FULL_FINITE_SOURCE_CONSTRAINTS",
+  "results": [
+    {
+      "strategy": "unscaled_rows",
+      "polynomial_anchor_matrix_modular_rank": 275,
+      "polynomial_anchor_modular_nullity": 2,
+      "finite_all_source_constraints_on_complete_modular_kernel_rank": 2,
+      "combined_constraints_modular_rank": 277,
+      "variables": 277,
+      "characteristic_zero_global_constant_covector_dimension_upper_bound": 0,
+      "first_actual_source_counterexamples_to_each_fixed_candidate": [
+        {
+          "source_key": 1196,
+          "nonzero_modular_value": 332507150
+        },
+        {
+          "source_key": 353,
+          "nonzero_modular_value": 732364162
+        }
+      ],
+      "all_fixed_candidate_scalar_denominators_admissible": true,
+      "all_finite_point_known_units_nonzero": true,
+      "proof": "The exact anchor polynomial coefficient matrix has characteristic-zero nullity at most the modular nullity, since all scalar denominators are admissible. The equally many independently exact QQ reconstructed covectors reduce to an independent GF basis, so they form the entire QQ anchor kernel. Restrict the full actual rational source matrix at the admissible closed point to this QQ basis. Its displayed fixed-covector coefficients and source arithmetic have admissible modular reduction; its modular rank bounds its QQ rank from below. Consequently the QQ dimension of global constant covectors is at most anchor_nullity minus this rank. This argument does not assume a lift of an arbitrary modular witness."
+    },
+    {
+      "strategy": "inverse_first_anchor_known_unit_part",
+      "polynomial_anchor_matrix_modular_rank": 275,
+      "polynomial_anchor_modular_nullity": 2,
+      "finite_all_source_constraints_on_complete_modular_kernel_rank": 2,
+      "combined_constraints_modular_rank": 277,
+      "variables": 277,
+      "characteristic_zero_global_constant_covector_dimension_upper_bound": 0,
+      "first_actual_source_counterexamples_to_each_fixed_candidate": [
+        {
+          "source_key": 1196,
+          "nonzero_modular_value": 684833078
+        },
+        {
+          "source_key": 353,
+          "nonzero_modular_value": 530225753
+        }
+      ],
+      "all_fixed_candidate_scalar_denominators_admissible": true,
+      "all_finite_point_known_units_nonzero": true,
+      "proof": "The exact anchor polynomial coefficient matrix has characteristic-zero nullity at most the modular nullity, since all scalar denominators are admissible. The equally many independently exact QQ reconstructed covectors reduce to an independent GF basis, so they form the entire QQ anchor kernel. Restrict the full actual rational source matrix at the admissible closed point to this QQ basis. Its displayed fixed-covector coefficients and source arithmetic have admissible modular reduction; its modular rank bounds its QQ rank from below. Consequently the QQ dimension of global constant covectors is at most anchor_nullity minus this rank. This argument does not assume a lift of an arbitrary modular witness."
+    }
+  ],
+  "source_anchor_search": "work/7334_global_constant_covector_anchor_search.json",
+  "full_actual_finite_chain": "work/7310_current_candidate_finite_matrix.json",
+  "scope": "Only constant QQ coefficient covectors in each explicitly specified known-unit row normalization. This is NOT nonmembership, not absence of higher-degree/rational covectors, not a field-rank upper bound, and not a classification result."
+}

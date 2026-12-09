@@ -1,0 +1,13 @@
+LIB "primdec.lib";
+ring r=(0,i),(z4,z5,z8,z10,z11,z14,h),dp;
+minpoly=i^2+1;
+poly l=-1;
+ideal J=4*l*z10 - 2*l*z11 + 4*l*z14 + 2*l*z4 - 2*l*z8 - 2*z10*z11^2 - 4*z10*z11*z14 - 2*z10*z11*z4 + 4*z10*z11*z5 + 2*z10*z11 + 4*z10*z14 + 2*z10*z4 - 4*z10*z5 - 4*z10*z8 + z11^3 + z11^2*z4 - 2*z11^2*z5 + z11^2*z8 - z11^2 - 4*z11*z14^2 - 2*z11*z14*z4 + 4*z11*z14*z5 + 2*z11*z14*z8 - z11*z4*z8 - z11*z4 - 2*z11*z5*z8 + 2*z11*z5 + z11*z8 + 4*z14^2 + 2*z14*z4 - 4*z14*z5 - 6*z14*z8 - z4*z8 + 2*z5*z8 + 2*z8^2,4*l*z10^2 - 6*l*z10*z11 + 4*l*z10*z14 + 2*l*z10*z4 + 4*l*z10*z5 + 4*l*z10 + 2*l*z11^2 - 4*l*z11*z14 - l*z11*z4 - 2*l*z11*z5 + l*z11*z8 - 2*l*z11 + 2*l*z14*z4 + 4*l*z14*z5 + 2*l*z14*z8 + 4*l*z14 - l*z4*z8 + 2*l*z4 - 2*l*z5*z8 - l*z8^2 - 2*l*z8 - 4*z10^2*z8 + 2*z10*z11*z8 - 4*z10*z14*z8 - 2*z10*z4*z8 - 4*z10*z5*z8 - z11*z4*z8 + 2*z11*z5*z8 + z11*z8^2 - 2*z14*z4*z8 - 4*z14*z5*z8 - 2*z14*z8^2 + z4*z8^2 + 2*z5*z8^2 + z8^3,2*l*z10*z4 - 4*l*z10*z5 - l*z11*z4 + 2*l*z11*z5 - 2*l*z14*z4 - 4*l*z14*z5 + l*z4*z8 + 2*l*z5*z8 - 2*z10*z11*z4*z8 + 4*z10*z11*z5*z8 + z11^2*z4*z8 - 2*z11^2*z5*z8 + 2*z11*z14*z4*z8 + 4*z11*z14*z5*z8 - z11*z4*z8^2 - 2*z11*z5*z8^2,2*l*z4 - z11^2*z4 - z11*z4^2 + 2*z11*z4*z5 + 4*z14^2*z4 + 2*z14*z4^2 - 4*z14*z4*z5 - 4*z14*z4*z8,4*l*z10*z4 + 4*l*z14*z4 + 2*l*z4^2 - 2*l*z4*z8 - 2*z10*z11^2*z4 - 4*z10*z11*z14*z4 - 2*z10*z11*z4^2 + 4*z10*z11*z4*z5 + z11^2*z4*z8 - 2*z11*z14*z4*z8 - z11*z4^2*z8 - 2*z11*z4*z5*z8,4*l*z10*z4 - 2*l*z11*z4 + 4*l*z14*z4 + 2*l*z4^2 - 2*z10*z11*z4*z8 - 4*z10*z14*z4*z8 - z11*z4^2*z8 + 2*z11*z4*z5*z8 + z11*z4*z8^2 - 2*z14*z4^2*z8 - 4*z14*z4*z5*z8 - 2*z14*z4*z8^2,2*l^2*z4 + 4*l*z10^2*z4 - 4*l*z10*z11*z4 + 2*l*z10*z4^2 + 4*l*z10*z4*z5 - l*z4^2*z8 - 2*l*z4*z5*z8 - l*z4*z8^2,h*(-l*z4 + z11*z4*z8)-1;
+print("START 10");
+ideal G=std(J);
+print("SIZE");size(G);print("DIM");dim(G);
+print("BASIS");print(G);
+list P=minAssGTZ(G);
+print("COMPONENTS");size(P);
+for(int jj=1;jj<=size(P);jj++){write("work/449_10_-1_component_"+string(jj)+".txt",string(P[jj]));}
+quit;

@@ -1,0 +1,26 @@
+{
+  "status": "CHECKED_TWO_SUPERSEDED_REGENERABLE_EXPLORATORY_BRANCH_CACHES_REMOVED",
+  "time_utc": "2026-11-05T18:45:53.347848+00:00",
+  "records": [
+    {
+      "path": "work/6858_after_sparse_rows_unit_prefix_factorized.bin.gz",
+      "bytes": 342316975,
+      "sha256": "be96a8f48238e6a5dda0f76d3a4b14676b437eec47879eac5c763cfc162729ca",
+      "uncompressed_sha256": "bcbd56325b4e8357f3ddb3609a7a789f8a64f2d2cf073700b50488a97d9ea172",
+      "audit": "work/6889_exact_row_drop_serialized_bytes_audit.json",
+      "regeneration": "6858: rerun literal11pivot block from retained6853 using6798; 6883: rerun6852 on retained6853 and6859candidatefile. Exact literal witnesses, all source/header/scripts/reports and independent audits retained. Later row projection6886 is latest retained input."
+    },
+    {
+      "path": "work/6883_higher_sample_actual_sparse_row_reduction_factorized.bin.gz",
+      "bytes": 197804006,
+      "sha256": "755f2d235e1bd5d34b2aebae520580bb3463617c12db5892d6ba56d36aa0f719",
+      "uncompressed_sha256": "8dbf663e828f709b79de6d1c6f2756c7acb9c319f2064a22b18fef79f4b8733c",
+      "audit": "work/6887_exact_row_drop_serialized_bytes_audit.json",
+      "regeneration": "6858: rerun literal11pivot block from retained6853 using6798; 6883: rerun6852 on retained6853 and6859candidatefile. Exact literal witnesses, all source/header/scripts/reports and independent audits retained. Later row projection6886 is latest retained input."
+    }
+  ],
+  "total_bytes": 540120981,
+  "retained_input": "work/6853_actual_large_sparse_row_reduction_factorized.bin.gz",
+  "retained_latest": "work/6886_latest_transported_row_reduction_factorized.bin.gz",
+  "frozen_formal_witnesses_unchanged": true
+}

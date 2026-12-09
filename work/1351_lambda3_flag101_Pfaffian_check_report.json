@@ -1,0 +1,22 @@
+[
+  {
+    "flags": [
+      0,
+      1,
+      0
+    ],
+    "Pfaffian_numerator_remainder": "8*r**2*(r + 1)**2*(r - s - 1)*(8*V*r*s - 8*V*s**2 - 8*V*s + r*s - 3*r - s**2 - s)/(r - s)",
+    "Pfaffian_denominator_remainder": "-r*(r + 1)**2*(r - s)*(s + 1)**2/(2*s**2*(r - s - 1)**2)",
+    "scope": "Genericlowandgenericnonzeroscaledenominators;allboundariesnotcovered."
+  },
+  {
+    "flags": [
+      1,
+      0,
+      1
+    ],
+    "Pfaffian_numerator_remainder": "0",
+    "Pfaffian_denominator_remainder": "r*(s - 1)*(r + 2*s - 1)**3*(4*V*s + r + 2*s)*(4*V*s + 2*s - 1)/(s*(r + 1)**2)",
+    "scope": "Genericlowandgenericnonzeroscaledenominators;allboundariesnotcovered."
+  }
+]

@@ -1,0 +1,1 @@
+< "work/328_c100_xi2_data.sing";ideal G=std(I);ideal T=xi4,xi1,xi7-xi8,xi5+xi0*xi8;int j,e;for(j=1;j<=size(T);j++){for(e=1;e<=5;e++){if(reduce((T[j]*xi8)^e,G)==0){print("OPEN "+string(j)+" "+string(e));break;}}}ideal J=std(I+ideal(xi8));for(j=1;j<=6;j++){for(e=1;e<=4;e++){if(reduce((xi4*H[j])^e,J)==0){print("CLOSED "+string(j)+" "+string(e));break;}}}quit;

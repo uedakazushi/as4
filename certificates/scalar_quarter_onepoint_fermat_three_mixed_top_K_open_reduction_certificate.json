@@ -1,0 +1,205 @@
+{
+  "status": "PASS",
+  "scope": "All six Fermat graph coefficients nonzero,ABC normalized1,DEF=(x,y,z),xyz nonzero. Every rank6/SS-invertible candidate orbit meets normalized compact v0=1,v1 nonzero.",
+  "conclusion": "Necessary open-chart reduction ONLY; existence/exclusion/regularity on that open chart remains unresolved.",
+  "compact_kernel_input": "certificates/scalar_quarter_onepoint_fermat_three_mixed_top_K_kernel.json",
+  "compact_kernel_input_sha256": "8725c129c438976caf18e46e818b486adccb038a2b831522135d2c27cab804af",
+  "parent_uniform_certificate_sha256": "16b3eed4ce103058040ee04ac4d362b8c8090a4c598125494dfd0730f263569e",
+  "uniform_full_kernel_dimension": 9,
+  "unit_column_y_exponents": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1
+  ],
+  "top_K_by_unscaled_basis": [
+    [
+      "1/2 - I/2",
+      "0",
+      "-x*(1 - I)/(2*y)"
+    ],
+    [
+      "0",
+      "1/2 - I/2",
+      "-z*(1 - I)/(2*y)"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "top_mapping": "C_SSupper3=(1+i)K;physical(aT,Ta)block=diag(K,iK);cross0",
+  "top_skew_relation": "x*K_bc+z*K_bd+y*K_cd=0",
+  "K_zero_excluded_by_complete_projective_flags": [
+    {
+      "previous_zero": [
+        0,
+        1
+      ],
+      "one": 2,
+      "inverted_coordinate": null,
+      "declared_parameter_units": [
+        "x",
+        "y",
+        "z"
+      ],
+      "raw_Pfaffian_count": 15,
+      "nonzero_primitive_count": 9,
+      "auxiliary_units_separate": true,
+      "strict_QQ_unit": {
+        "case": "zero_top_flag_2",
+        "singular_version": "4.4.1",
+        "script_sha256": "8acb7ef23991c9aee3085e8a14fa2097ba6a2f31e1eaf655b8caca02ab007ab7",
+        "script": "certificates/scalar_quarter_onepoint_fermat_three_mixed_top_K_open_reduction/zero_top_flag_2.sing"
+      }
+    },
+    {
+      "previous_zero": [
+        0,
+        1,
+        2
+      ],
+      "one": 3,
+      "inverted_coordinate": null,
+      "declared_parameter_units": [
+        "x",
+        "y",
+        "z"
+      ],
+      "raw_Pfaffian_count": 15,
+      "nonzero_primitive_count": 9,
+      "auxiliary_units_separate": true,
+      "strict_QQ_unit": {
+        "case": "zero_top_flag_3",
+        "singular_version": "4.4.1",
+        "script_sha256": "78582188dbe22cd4ae9b5d59fbc838c5448f9cfbc31279bdac24695802d31f46",
+        "script": "certificates/scalar_quarter_onepoint_fermat_three_mixed_top_K_open_reduction/zero_top_flag_3.sing"
+      }
+    },
+    {
+      "previous_zero": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "one": 4,
+      "inverted_coordinate": null,
+      "declared_parameter_units": [
+        "x",
+        "y",
+        "z"
+      ],
+      "raw_Pfaffian_count": 15,
+      "nonzero_primitive_count": 8,
+      "auxiliary_units_separate": true,
+      "strict_QQ_unit": {
+        "case": "zero_top_flag_4",
+        "singular_version": "4.4.1",
+        "script_sha256": "4cdb8391b47425f644a0d1499031dd6b490edbf5cc2babd14e4f4adadc3728f6",
+        "script": "certificates/scalar_quarter_onepoint_fermat_three_mixed_top_K_open_reduction/zero_top_flag_4.sing"
+      }
+    }
+  ],
+  "fixed_four_pivot_on_normalized_chart": {
+    "indices": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "Pfaffian": "-1/2*y^4",
+    "known_unit": true
+  },
+  "finite_edge_support_cover": [
+    {
+      "support": [
+        0,
+        1
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "support": [
+        0,
+        2
+      ],
+      "permutation": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "support": [
+        1,
+        2
+      ],
+      "permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "support": [
+        0,
+        1,
+        2
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "shear_top_invariance": "No a^3/a^4 terms;substitutiona->a+L neverchangesa\u00b2top.",
+  "argument": "Three strict QQ flags excludeK=0. The displayed relation with xyznonzero forces at least two skew edges nonzero. SignedS3/shears preserveparameter scope andtop edge support;puttheircommonvertexatb. Then v0,v1 nonzero;potentialscalarnormalizesv0=1.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "The resulting one open chart,the other one-point projections and global classification remain open."
+  ]
+}

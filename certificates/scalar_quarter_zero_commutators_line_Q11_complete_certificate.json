@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "scope": "Entire scalar +/-iI,c0 Q11 line projection: exactly two regular graded isomorphism classes per Nakayama sign, with complete existence, boundary exclusion, isomorphisms and Aut.",
+  "classes": [
+    "B0",
+    "B1"
+  ],
+  "dependencies": {
+    "scalar_quarter_zero_commutators_line_projection_geometry": {
+      "certificate": "certificates/scalar_quarter_zero_commutators_line_projection_geometry_certificate.json",
+      "sha256": "35b52e159af1c8f1bb22dc401c82f0e66b4d96ad31b5d9939a751e82b4d7f2fc"
+    },
+    "scalar_quarter_zero_commutators_line_Q11_open_complete": {
+      "certificate": "certificates/scalar_quarter_zero_commutators_line_Q11_open_complete_certificate.json",
+      "sha256": "4f514d7b82102ce4255a3eb24a358fecfd16d2faacac1003e788e31254a04819"
+    },
+    "scalar_quarter_zero_commutators_line_Q11_boundary_excluded": {
+      "certificate": "certificates/scalar_quarter_zero_commutators_line_Q11_boundary_excluded_certificate.json",
+      "sha256": "c78163f83281ee7872bcc7e9fa4756bee4bac5cdca6706e6a61bf718112f119f"
+    }
+  },
+  "active_CAS_input_hashes": {
+    "certificates/scalar_quarter_zero_commutators_line_Q11_open_complete/v9one_all_primitive.sing": "f7cbd82ab7d8c15e087ab1cbb9e289cb2da1a1d144a27cca686dcc9e734da0dd",
+    "certificates/scalar_quarter_zero_commutators_line_Q11_boundary_excluded/v14one.sing": "68078e7552ab8c9e5b649763d73daa1e5cf69b7c14dc6e30ff8ce90cd4629453",
+    "certificates/scalar_quarter_zero_commutators_line_Q11_boundary_excluded/v14zero.sing": "a4d172606a57a525de5c4245c788002fc71c6384073dd67400d3ed1e0a07e2e6"
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Three other line projections, lowlength/empty base and global goal remain incomplete."
+  ]
+}

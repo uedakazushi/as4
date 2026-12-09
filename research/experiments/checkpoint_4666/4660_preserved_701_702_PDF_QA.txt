@@ -1,0 +1,6 @@
+[{'document': 'as4_plan_ja_20261024_v1', 'pages': 43, 'overfull_hboxes': 0, 'references_stable': True, 'author_blank': True}, {'document': 'as4_notes_ja_20261024_v1', 'pages': 1248, 'overfull_hboxes': 4, 'references_stable': True, 'author_blank': True, 'proof_pages': {'QBGIDSA1': 1163, 'QBGIDSA2': 1163, 'QBGIDSA3': 1164, 'QBGIDSA4': 1164, 'QBGIDSA5': 1164, 'QBGIDSA6': 1164, 'QBGIDSI1': 1165, 'QBGIDSI2': 1165, 'QBGIDSI3': 1165, 'QBGIDSI4': 1165, 'QBGIDSI5': 1165, 'QBGIDSI6': 1165}}, {'document': 'as4_paper_ja_20261024_v1', 'pages': 1246, 'overfull_hboxes': 4, 'references_stable': True, 'author_blank': True, 'proof_pages': {'QBGIDSA1': 1165, 'QBGIDSA2': 1165, 'QBGIDSA3': 1166, 'QBGIDSA4': 1166, 'QBGIDSA5': 1166, 'QBGIDSA6': 1166, 'QBGIDSI1': 1167, 'QBGIDSI2': 1167, 'QBGIDSI3': 1167, 'QBGIDSI4': 1167, 'QBGIDSI5': 1167, 'QBGIDSI6': 1167}}]
+Traceback (most recent call last):
+  File "/workspace/as4/work/4659_701_702_PDF_QA.py", line 11, in <module>
+    Path('work/4659_701_702_PDF_QA.json').write_text(json.dumps(rows,indent=2)+'\n');print(rows,flush=True);assert [r['overfull_hboxes'] for r in rows]==[0,3,3]
+                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,108 @@
+\clearpage
+\section{三固有値が異なる円錐型の楕円曲線表示とKoszul性}\label{sec:cy-rankthree-elliptic-koszul}
+残る定数階数型は、双次数$(2,2)$の滑らかな曲線上のねじれ斉次座標環として扱える。
+この節では、Polishchukの一次資料\cite[Proposition 2.3, Theorem 2.4(a),(c)]{Polishchuk2004}
+を使う。その定理は平行移動に限らず楕円曲線の自己同型に適用でき、
+同論文のConventionは第2.1節を除き任意の基礎体を許している。
+
+\begin{theorem}\label{thm:cy-rankthree-elliptic-koszul}
+定数階数二の鉛筆$L(u,v)$に対し、二円錐の相対作用素が相異なる三固有値を持つとする。
+その双対中心商$D$は、滑らかな種数一曲線$X$、次数四の直線束$\mathcal L$、
+二重被覆の対合$\sigma$によるねじれ斉次座標環
+\[
+ B(X,\mathcal L,\sigma)=\bigoplus_{n\ge0}H^0(X,\mathcal L_n),\qquad
+ \mathcal L_n=\mathcal L\otimes\sigma^*\mathcal L\otimes\cdots
+ \otimes(\sigma^{n-1})^*\mathcal L
+\]
+と同型であり、Koszulである。
+従って、これまでの五型と合わせて全ての定数階数二の鉛筆で$D$はKoszulとなる。
+この範囲の元の候補$A$は、表示$F_i=B(b_i,b_{i+1},b_{i+2})^{\mathsf T}$において
+\[
+ A\text{が対象のAS正則代数}\quad\Longleftrightarrow\quad\det H_4(b)\ne0
+\]
+を満たす。
+\end{theorem}
+\begin{proof}
+鉛筆の二行を$(\alpha_i,\beta_i,\gamma_i)$、$i=1,2$と書く。
+各成分は$u,v$の一次式であり、列方向の関係は
+$\alpha_i s^2+\beta_i(st+ts)/2+\gamma_i t^2$である。
+符号付き小行列式を
+\[
+ (\kappa_0,\kappa_1,\kappa_2)=
+ (\beta_1\gamma_2-\gamma_1\beta_2,
+  \gamma_1\alpha_2-\alpha_1\gamma_2,
+  \alpha_1\beta_2-\beta_1\alpha_2)
+\]
+と置く。これらは二次式の基底であり、$[\kappa_0:\kappa_1:\kappa_2]$は滑らかな円錐を媒介する。
+次の行列の行列式は
+\[
+ M=\begin{pmatrix}
+ \alpha_1s+\beta_1t/2&\beta_1s/2+\gamma_1t\\
+ \alpha_2s+\beta_2t/2&\beta_2s/2+\gamma_2t
+ \end{pmatrix},\qquad
+ 2\det M=\kappa_2s^2-2\kappa_1st+\kappa_0t^2
+\]
+となる。この右辺の零点を$X\subset\mathbb P^1_{u,v}\times\mathbb P^1_{s,t}$とする。
+第一射影は有限平坦な次数二の射で、その判別式は定数倍を除き
+$\kappa_1^2-\kappa_0\kappa_2$である。
+
+二円錐の相対作用素が相異なる固有値を持つとき、その二円錐は四点で横断的に交わる。
+実際、非退化な第一形式を恒等形式にし、自己共役な相対作用素を対角化すると、
+交点で二つの勾配が比例するためには一つの座標以外が零になる。
+そのような点は第一円錐上にない。
+従って上の判別式は四つの単純零点を持つ。
+各単純分岐点では局所方程式が $y^2=h$ で $h$ は一位の零を持つため、被覆は滑らかである。
+また分岐因子に奇数位の零があるので判別式は関数体の平方にならず、被覆は連結である。
+四つの単純分岐点について Hurwitz 公式を使えば種数一を得る。
+
+$X$上で$M$の階数は常に一である。
+もし階数零なら、同じ非零列ベクトル$(s,t)^{\mathsf T}$が二つの対称二次形式の共通核となる。
+二変数の対称行列でこの核を持つものの空間は一次元なので、鉛筆の二行が従属してしまう。
+これは定数階数二に反する。
+従って$M(s,t)(s',t')^{\mathsf T}=0$は一意な射影点$[s':t']$を定める。
+双線型式の対称性から逆向きにも同じ式が成立し、
+\[
+ \sigma([u:v],[s:t])=([u:v],[s':t'])
+\]
+は$X$の対合となる。第一射影の一般の二点を交換する。
+固定点は$[\kappa_0:\kappa_1:\kappa_2]=[s^2:st:t^2]$に対応し、四分岐点だけである。
+
+$\mathcal L=\mathcal O_X(1,1)$と置けば$\deg\mathcal L=4$である。
+双次数$(2,2)$の制限完全列から
+\[
+ H^0(\mathbb P^1\times\mathbb P^1,\mathcal O(1,1))
+ \xrightarrow{\sim}H^0(X,\mathcal L)
+\]
+を得る。従って$us,ut,vs,vt$がその基底となる。
+二次関係は$\sigma$のグラフ上で消える。
+普遍Segre四関係は両点の第一座標が同じことから消え、
+残りの四関係は$M(s,t)(s',t')^{\mathsf T}=0$に$u$または$v$を掛けたものである。
+よって次数付き準同型$D\to B(X,\mathcal L,\sigma)$が定まる。
+
+ここで\cite{Polishchuk2004}の記号で
+$\mathcal F=\mathcal O_X$、$\mathsf F=(\mathcal L\otimes-)\circ\sigma^*$とする。
+$\mathcal O_X$は安定であり、$\mathsf F^n(\mathcal O_X)=\mathcal L_n$は次数$4n>0$なので、
+$n>0$で$\mathcal O_X$と非同型、かつ$\operatorname{Hom}(\mathcal O_X,\mathcal L_n)\ne0$である。
+従って同論文Proposition 2.3の仮定を満たす。
+次数・階数への作用は
+\[
+ g=\begin{pmatrix}1&4\\0&1\end{pmatrix},\qquad
+ N=\operatorname{tr}g=2,\qquad M=\chi(\mathcal O_X,\mathcal L)=4
+\]
+である。原論文の Theorem 2.4(a) の次数一生成の条件 $M\ge N+1$ を満たし、
+同定理 (c) の Koszul 性の必要十分条件 $M\ge N+2$ では等号が成立する。
+従って $B(X,\mathcal L,\sigma)$ は次数一生成で Koszul である。
+特に先の準同型は全射である。
+Riemann--Rochによりその次数$n>0$の次元は$4n$であり、
+定理\ref{thm:cy-rankthree-dual-clifford}で得た$D$の全次数の次元と一致する。
+よってこの全射は同型である。
+
+他の五型は既に二次PBW表示で処理したので、全定数階数型のKoszul性が従う。
+元の$A$の必要十分条件は、
+定理\ref{thm:cy-rankthree-constant-frobenius}および中間収縮の必要条件を適用すれば得られる。
+\end{proof}
+
+\paragraph{有限検証と文献依存.}
+検証器109は普遍行列式、グラフ上の関係式、三固有値型を覆う表示の判別式を厳密に確認する。
+Koszul性の無限次数の結論は有限標本からの推測ではなく、上記の一次資料の定理と
+全次数Hilbert級数による同型から導く。三固有値型の元の七係数に対する全同型は定理\ref{thm:cy-rankthree-fourpoint-original-orbits}で与える。

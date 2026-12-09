@@ -1,0 +1,131 @@
+\section{元頂三座標による全閉単元五座標と元行列源}
+\label{sec:first-I-diagonal-after-threeL-SFU-unit-coordinates}
+
+\begin{theorem}\label{thm:first-I-diagonal-after-threeL-SFU-unit-coordinates}
+元三一次式を満たす一般二次親の全閉五源で、
+元の頂座標を$v$、適応最後の二位相を$\ell,m$とする。
+\[
+ \eta=(S,F,U,\ell,m)
+       =(v_4,v_5,tv_5-v_6,\ell,m)
+ \tag{SC1}
+\]
+は、全許容閉$r,s$、両$y$符号で単元五座標である。
+$n=1$を追加で除外しない。
+この座標による構成頂平面条件は、依然として$\eta_3=\eta_4=0$である。
+実際の元行列源を、基底単元による列の再尺度だけで多項式化できる。
+実/$y$の両成分の$r,s$次数上界は、列ごとに
+\[
+                       (6,7),(6,9),(4,7),(6,10),(5,9)
+ \tag{SC2}
+\]
+である。これは五源の構造定理であり、元ASが構成平面に属するという含意は前提にも結論にも含めない。
+\end{theorem}
+\begin{proof}
+第163版の定数$48$座標を$\xi$とする。
+元J作用の証明で再生成した実際の元十二頂への行列
+$T(y)=T_0+yT_1$と、既知の元三座標標的を使う。
+(SC1)の変換行列は
+\[
+ M(y)=\begin{pmatrix}A(y)&B(y)\\0&I_2\end{pmatrix},
+ \qquad A\in\operatorname{Mat}_3\bigl(\mathbb Q(r,s)[y]/(y^2-s)\bigr).
+ \tag{SC3}
+\]
+$A$の全成分は、第135版の元二conicを実頂から定義した際の三つの一次式と一致する。
+同じ記号の抽象平面を選ぶのではなく、元頂の実際の三行を使っている。
+
+$A$の六項行列式と全九余因子から逆を作り、(SC3)の全五次元逆を得た。
+両方向の全$25$成分、各成分の二つの$y$係数を厳密に再乗算した。
+さらに$\delta=\det M=\det A$の二次被覆ノルムについて
+\[
+ N_{y^2=s}(\delta)
+   =2^{26}s^4(s+1)^2(r^2s-1)^{14}(s-1)^{26}
+ \tag{SC4}
+\]
+を全係数で確認した。
+右辺は元の基底単元だけの積であり、零でない。
+従って全閉係数で$M$は可逆である。
+係数minorや$n=1$の除外を追加していない。
+
+元の多項式行列五源を$C(\xi)$とする。
+実際の逆$\xi=M^{-1}\eta$を代入し、各列の分母を基底単元だけで払う。
+さらに全行列成分に共通する実際の多項式内容のうち、基底単元だけを除く。
+その列単元を$\lambda_j$とすると、多項式源は
+\[
+ C^{\rm new}(\zeta)=C\bigl(M^{-1}\operatorname{diag}(\lambda_j)\zeta\bigr),
+                  \qquad \eta_j=\lambda_j\zeta_j.
+ \tag{SC5}
+\]
+全$\lambda_j$は単元なので、五源の全閉被覆と最後の二位相の零条件を保つ。
+$C^{\rm new}$から(SC5)を逆に戻し、元の全$12\times12\times5$成分、
+それぞれの実/$y$成分、計$1440$係数を完全に照合した。
+(SC2)も実際の非零係数の次数から得られる。
+計算は$34128$native積、最高$r,s$次数$28,46$であり、従来の上限を保持する。
+\end{proof}
+
+この変換は$y$に依存する。
+旧五座標で必要な三十実二次式を新座標へ移すときは、
+\emph{完全な}$y$依存逆変換を代入する。
+その結果の一つの零式から、根拠なく新しい二つの$y$成分の零を導いてはならない。
+実際の被覆パラメータ$y$を保持するか、新座標での実J作用を使う。
+
+固定検証器は
+\path{code/verify_first_I_diagonal_after_threeL_SFU_all_closed_unit_coordinates.py}、
+固定証明書は
+\path{certificates/first_I_diagonal_after_threeL_SFU_all_closed_unit_coordinates_and_original_C_source.json.gz}である。
+一般係数の元AS構成認識、他親、他比率と全AS4の未証明部分は保持する。
+
+\begin{corollary}\label{cor:first-I-diagonal-SFU-physical-h-u-polynomial-source}
+物理パラメータ$h,u$を直接用いると、同じ元全閉五源を$\mathbb Q[h,u]$上の多項式源へ移せる。
+対象の係数域は
+\[
+ h\,u\,(h^2-1)(u^2-1)(u^2+1)(h^2+h+1)\ne0,
+ \qquad n=h+h^{-1}+1,\quad t=u+u^{-1}.
+ \tag{SC6}
+\]
+列ごとの$h,u$次数上界は
+\[
+                     (5,12),(5,14),(2,12),(6,16),(5,14).
+ \tag{SC7}
+\]
+$n=1$に対応する$h^2+1$は逆にせず、追加の親・位相minorも用いない。
+元ASで構成平面へ属することは、依然として新しい最後の二位相が零であることに等しい。
+その必要性自体は未証明のままである。
+\end{corollary}
+\begin{proof}
+実際の被覆パラメータを
+\[
+ y=\frac{u-1}{u+1},\qquad
+ r=\frac{(h-1)(u+1)}{(h+1)(u-1)},\qquad s=y^2
+ \tag{SC8}
+\]
+と取る。Cayley逆、$n,t$の表示と
+\[
+ s-1=\frac{-4u}{(u+1)^2},\quad
+ s+1=\frac{2(u^2+1)}{(u+1)^2},\quad
+ r^2s-1=\frac{-4h}{(h+1)^2},\quad
+ r^2s+3=\frac{4(h^2+h+1)}{(h+1)^2}
+ \tag{SC9}
+\]
+を厳密に確認した。(SC6)は元の許容係数域と一致する。
+
+(SC5)の各\emph{完全な}$y$依存係数へ(SC8)を代入する。
+単項式は
+\[
+ r^as^b=\frac{(h-1)^a}{(h+1)^a}
+             \frac{(u-1)^{2b-a}}{(u+1)^{2b-a}}
+ \tag{SC10}
+\]
+なので、負指数の可能性も$h+1,u\pm1$という単元分母だけで処理できる。
+実際に共通単元分母を払って多項式を構成し、各列の基底単元内容を除いた。
+許した因子は(SC6)に明示したものだけである。
+全$720$行列・位相成分について列単元を逆に戻し、代入した元源と一致することを確認した。
+従って全閉の被覆と最後の二位相の零条件を保持する。
+(SC7)はその実際の多項式係数の次数である。
+ここでは$y$は実際の有理式であり、新しい形式成分の必要性を仮定していない。
+\end{proof}
+
+この物理被覆の固定検証器は
+\path{code/verify_first_I_diagonal_after_threeL_SFU_h_u_all_closed_source.py}、
+固定証明書は
+\path{certificates/first_I_diagonal_after_threeL_SFU_physical_h_u_all_closed_polynomial_five_source.json.gz}である。
+分子多項式の直接積と有理関数体の積を別々に数え、合計百万積・次数百・40000bitの上限を保持する。

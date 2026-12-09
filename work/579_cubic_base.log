@@ -1,0 +1,5 @@
+INTERSECTION 1
+RANKS 2 2
+NU Matrix([[0, -1/2 + I/2], [-1 + I, 0]]) CHECK True
+COMMUTATIVE [2*x*y*(x + y), -I*x*y*(x + y*(1 + I))]
+RELATIONS Matrix([[0, 0], [1/2 + I/2, 1/2 - I/2], [1, -1/2 - I/2], [1, -I], [1/2 - I/2, 0], [0, 1], [1, 0], [0, 0]])

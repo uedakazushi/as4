@@ -1,0 +1,97 @@
+{
+  "status": "PASS_ACTUAL_TRACED_R15_MULTI_PIVOT_BATCH_ALL_GAUSSIAN_ZZ_AND_SINGLE_CHILD_PASS_ENTIRE_PARENT_RAW_COMPRESSED_BYTE_INVERSE",
+  "parent": "work/7252_actual_first_traced_two_pivot_batch_factorized.bin.gz",
+  "parent_raw_sha256": "9a44f3c5321df141cbe2bca7f661ae128af96246765ef9a3db28721cbf8a69e8",
+  "parent_compressed_sha256": "5ce06009ff085fa213832fd1c1683980edbec79d557c955fb9ea9e7c2ee8a7d0",
+  "parent_compressed_bytes": 1326885221,
+  "parent_gzip_level": 3,
+  "child": "work/7262_actual_second_traced_batch_factorized.bin.gz",
+  "child_compressed_sha256": "2dfee475f42135ca449674a69b0cd0737882caf02ec6dfc16a03ecef00c68779",
+  "child_compressed_bytes": 1720153875,
+  "child_raw_sha256": "797239646453e06b2663057598254e824530822dc0f5466041202f2028e03be1",
+  "child_gzip_level": 6,
+  "batch_unit_pivots": 1,
+  "completion_events": 1,
+  "all_actual_Gaussian_ZZ_identities": 170932,
+  "actual_target_coordinate_plus_one_negatives": 3,
+  "sources": 636,
+  "rows": 282,
+  "all_targets_zero": false,
+  "final_target_statistics": [
+    {
+      "key": 6000,
+      "rows": 281,
+      "unknown_numerator_terms": 129756,
+      "unknown_total_degree": 47,
+      "max_abs_unit_power": 6
+    },
+    {
+      "key": 6001,
+      "rows": 281,
+      "unknown_numerator_terms": 138623,
+      "unknown_total_degree": 48,
+      "max_abs_unit_power": 6
+    },
+    {
+      "key": 6002,
+      "rows": 281,
+      "unknown_numerator_terms": 124190,
+      "unknown_total_degree": 46,
+      "max_abs_unit_power": 6
+    }
+  ],
+  "operator_records": {
+    "work/7262_actual_second_traced_batch_original_keys.txt": {
+      "sha256": "6949870dbcf1879b74b40577cf0af7bddd688cb284ca12a402288a019c8f479d",
+      "bytes": 2996
+    },
+    "work/7262_actual_second_traced_batch_operators.txt": {
+      "sha256": "fe9befa9cddcafde4d0489785a02a784b3a5d7f8f9fce12a97f529cbe547d64b",
+      "bytes": 204
+    },
+    "work/7252_actual_first_traced_two_pivot_batch_op_0_multipliers.bin.gz": {
+      "sha256": "1089f2576b5a5222148e23f00654aa625e55207ac242f68ca59c7628c7b5691e",
+      "bytes": 602402
+    },
+    "work/7252_actual_first_traced_two_pivot_batch_op_0_original_destination.bin.gz": {
+      "sha256": "0ce8cc42f2d5aabbca48db0ec650953d70de4c93a91a3c7d0d532328a4590946",
+      "bytes": 1582951
+    },
+    "work/7252_actual_first_traced_two_pivot_batch_op_0_pivot.bin.gz": {
+      "sha256": "078d7e937a212468535215d4c4392c5d1355a9f8789a6c428856ac2d9c285b15",
+      "bytes": 230018
+    },
+    "work/7252_actual_first_traced_two_pivot_batch_op_1_multipliers.bin.gz": {
+      "sha256": "85d47b578a26f0dc83f51a3e74ea6503badda40be60b9037eaa4c7911ca2a8d3",
+      "bytes": 2774
+    },
+    "work/7252_actual_first_traced_two_pivot_batch_op_1_pivot.bin.gz": {
+      "sha256": "0ba74025e6a41131034fdc254ee6d0bfdb05c410cabaf25d4afc139f92af635b",
+      "bytes": 2374883
+    },
+    "work/7252_actual_first_traced_two_pivot_batch_auto_unitizer_0_weights.txt": {
+      "sha256": "f3789f22ceee55749a1e0d6f0c339fd05e55cf77b8a24c7cb6115ac5c23a828f",
+      "bytes": 215
+    }
+  },
+  "native_inverse_report": {
+    "status": "PASS_SINGLE_PASS_BATCH_INVERSE_ENTIRE_ORIGINAL_PARENT_RAW_SHA256_VERIFIED",
+    "operators": 1,
+    "original_sources": 637,
+    "original_targets": 3,
+    "raw_sha256": "9a44f3c5321df141cbe2bca7f661ae128af96246765ef9a3db28721cbf8a69e8",
+    "raw_bytes": 2766415044,
+    "output_gzip_level": 3,
+    "one_child_matrix_pass": true,
+    "zero_and_removed_source_columns_recovered": true,
+    "all_literals_and_child_EOF_CRC_checked": true,
+    "actual_column_inverse_additions": 604,
+    "no_unknown_inverse": true,
+    "seconds": 287.892
+  },
+  "no_unknown_inverse": true,
+  "uniform_R15_membership_preserved": true,
+  "special_fiber_converse_after_earlier_domain_projection_not_claimed": true,
+  "scope": "Exact bounded multi-pivot known-unit source completion/Gaussian prefix; every actual Gaussian identity checked, all original source/target bytes recovered. Not fullglobalnecessity orclassification.",
+  "seconds": 289.6383698870195
+}

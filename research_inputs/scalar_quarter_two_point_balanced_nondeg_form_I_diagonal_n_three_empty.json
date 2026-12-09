@@ -1,0 +1,40 @@
+{
+  "scope": "All closed first-form t=0,x=y=3: original P-unit rank-six candidate scheme empty and no AS-regular algebra. The homogeneous mu6/reflection orbit has the same conclusion. No claim for the whole cubic discriminant curve.",
+  "point": [
+    3,
+    3,
+    0
+  ],
+  "P_degree": 3,
+  "PL_source_count": 555,
+  "unit_generator_count": 34,
+  "pinned_paths": [
+    "family_input",
+    "quadric_input",
+    "quadric_proof",
+    "source_helper",
+    "PL_literal",
+    "unit_literal",
+    "normalizer_proof",
+    "fixed_kernel_module",
+    "unit_kernel_module"
+  ],
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "quadric_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_fifteen_necessary_quadrics.json",
+  "quadric_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_FIFTEEN_NECESSARY_QUADRICS.tex",
+  "source_helper": "code/formI_fixed_QQ_sources.py",
+  "PL_literal": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_n_three_empty_PL_literal.json.gz",
+  "unit_literal": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_n_three_empty_unit_literal.json.gz",
+  "normalizer_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_Q_ATLAS.tex",
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "quadric_input_sha256": "5f49b4214c114ee0818528d42414e42b91f886318cc34151ea223ce5c424f55b",
+  "quadric_proof_sha256": "419e9254e488a30dba995db8e00a5b3041df74c1115653cc58d681dc134f9841",
+  "source_helper_sha256": "2d2b8790cae46cff0b7d5585573444a6e692729ebeb5bb453809a46fe8879da0",
+  "PL_literal_sha256": "c2754ea3facbfaacfa195abd80b958a33802412724aecafc15fef828759ed212",
+  "unit_literal_sha256": "4f222db76b8f03fe60fa58e500f35f72095ba2d04ef23a2f73ee98956ac61f6c",
+  "normalizer_proof_sha256": "22c21272b44afc76d6fdc1d707ad0c76e51571aa917e74a53b4c01357e54db46",
+  "fixed_kernel_module": "code/scalar_quarter_fixed_projection_kernel.py",
+  "fixed_kernel_module_sha256": "01cc91f75e7024d41e218ae2c929ce0d994a76ea041df7a8f9d4d28db176e59f",
+  "unit_kernel_module": "code/scalar_quarter_parametric_unit_kernel.py",
+  "unit_kernel_module_sha256": "39f0040b555d9b2f3d7c49a7cbbff575f1275122b66e2bdb71ddb5d0a051625a"
+}

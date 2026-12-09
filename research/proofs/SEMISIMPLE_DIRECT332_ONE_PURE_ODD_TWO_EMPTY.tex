@@ -1,0 +1,57 @@
+\section{片側純四次項を欠く符号固有二平面の全分類}
+\label{sec:direct332-one-pure-odd-two-empty}
+
+\begin{theorem}\label{thm:direct332-one-pure-odd-two-empty}
+中山固有値が$(1,1,-1,-1)$で、その二つの固有平面の少なくとも一方に純四次トップ成分がないとする。
+この全対象の通常同型類、AS存在係数、全次数付き自己同型群は定理\ref{thm:direct331-one-pure-involution22}のものに尽きる。
+とくにこの全域で奇二次関係は四次元である。
+\end{theorem}
+
+\begin{proof}
+中山作用の次数付き跡は有限増大のため単位円の内側に極を持たない。一次と三次の跡は零で、トップの跡は一なので、
+Euler分母は$1+ct^2+t^4$で、$c$は偶関係数と奇関係数の差である。根の相反性により$|c|\le2$である。
+奇二次行列は交代で偶数階数、全関係は六なので、その次元は二または四である。四の場合は既に分類済みである。
+
+以下、奇行列$F$の階数を二とし矛盾を示す。式(BI3)の記号を用い、$C$を混合行列の上右、$G$を$UUVV$隣接係数とする。
+均衡トップである必要はなく、$C_{ij,kl}=-G_{ki,jl}$が常に成り立つ。
+偶関係行列の一方の対角ブロックが零なので、$2\operatorname{rank}G\le4$である。
+$V^4$が零なら$\operatorname{im}G$の全部が実純$U$関係となる。$U^4$が零なら$\operatorname{im}G^{\mathsf T}$が実純$V$関係となる。
+また$U^4$が零なら$V$を消した商の全二次関係は$\operatorname{im}G$であり、反対でも同様である。
+
+\paragraph{交代語があるとき}
+$K\ne0$なら$K,K'$はともに階数二である。$T=J\otimes J$が定める非退化対称形式は
+$U\otimes V$上で階数一行列を表すSegre二次曲面の極形式である。
+式(BI4)より$KTK'=0$であるから、奇像の二つの射影平面は$D=\operatorname{im}K$と$D'=\operatorname{im}K'=D^{\perp_T}$である。
+$F$が交代階数二で、両射影が二次元であるため、$C$はこれらの間で階数二となる。従って
+両平面の基底列を$E,E'$として$C=EHE'^{\mathsf T}$、$H=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$は可逆である。
+直線$\mathbb P(D)$のSegre曲面との交わりは相異なる二点、一重接線の重なる二点、または直線全体である。
+
+割線では基底により$D=\langle xv,yw\rangle,D'=\langle xw,yv\rangle$とできる。$x,y$は$U$、$v,w$は$V$の基底である。
+$G$は各行・各列に$H$の四成分の一つずつを持ち、他は零である。従って$\operatorname{rank}G\le2$と$H$の可逆性より、
+$H$は可逆対角または反対角である。それぞれ、$\operatorname{im}G$と$\operatorname{im}G^{\mathsf T}$は
+片側で二つの平方の張る平面、他側で二つの逆向き語$vw,wv$（または$xy,yx$）の張る平面となる。
+一方が実純関係に入る。平方関係なら全次数に冪のKoszul元が生じる。逆向き二語が関係なら四文字の交代単項式が
+四次Koszul空間に入り、非退化トップの張る一線と両立しない。
+
+接線では$D=\langle xv,xw+yv\rangle,D'=\langle xv,xw-yv\rangle$とできる。標準辞書順で
+\[
+ G=\begin{pmatrix}-a&-b&-c&-d\\-c&-d&0&0\\b&0&d&0\\d&0&0&0\end{pmatrix}.
+\]
+三次小行列式に$\pm d^3$があるので$d=0$となり、$bc\ne0$である。
+このとき列像には$x^2$、行像には$v^2$が入るから、どちらの純層が欠けても実平方関係ができる。
+
+曲面の母線の場合、例えば$D=x\otimes V$なら$D'=D$で、$G$は$x^2\otimes S$という形となる。
+$V^4$が零なら$x^2$が実関係である。$U^4$が零なら$V$を消した商で$x^2$が唯一の関係となるので指数増大する。
+もう一方の母線$D=U\otimes v$でも同じである。
+
+\paragraph{交代語がないとき}
+$K=K'=0$なら$C$は階数一である。実奇関係は$UV$内の非零テンソル$A$と$VU$内の非零テンソル$B$であり、$C$はその外積の上右ブロックである。
+$G$に添字を組み直すと二文字行列としての$A,B$のKronecker積に行列転置・置換・全体符号を施したものになる。
+従って$\operatorname{rank}A\operatorname{rank}B=\operatorname{rank}G\le2$である。
+一方だけが階数一なら$\operatorname{im}G$と$\operatorname{im}G^{\mathsf T}$はそれぞれ、先頭または末尾の一次因子が固定された二次元平面である。
+双方に平方があり、一方が実二次関係となる。
+両方が階数一なら$A=xv,B=wy$と書く（同じ平面内で文字の従属性も許す）。$G$は$yx\otimes vw$に比例する。
+$V^4$が零なら$yx$も関係で、$wyxv$が四次Koszul空間に入る。$U^4$が零なら$vw$も関係で、$xvwy$が同空間に入る。
+どちらも純テンソルであり、一次flatteningが階数四の真正トップとは比例できない。
+これで全ての奇階数二が排除される。
+\end{proof}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS_NEW_AND_ADJACENT_PDF_PAGES_VISUALLY_REVIEWED",
+  "documents": [
+    {
+      "document": "work/7272_source_fill_and_polynomial_shift_methods.pdf",
+      "sha256": "1011b49241543d4c79ccf652960a517826f52dce4cba891ff692b66ac45979fa",
+      "pages": 7,
+      "visually_reviewed_pages": [
+        5,
+        6,
+        7
+      ],
+      "overfull_boxes": 0,
+      "author_blank": true
+    },
+    {
+      "document": "as4_plan_ja_20261024_v1.pdf",
+      "sha256": "e3504aa8ff1e7d76112c6f4168fbdf26431b305a9f7568d1251f0bcd52a99b58",
+      "pages": 51,
+      "visually_reviewed_pages": [
+        50,
+        51
+      ],
+      "overfull_boxes": 0,
+      "author_blank": true
+    }
+  ],
+  "observation": "New formulas readable. Historical section9 last paragraph still says actual inverse pending; correct in next revision, while sections10/11 correctly report both completed inverses."
+}

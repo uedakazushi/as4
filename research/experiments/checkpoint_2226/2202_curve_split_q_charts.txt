@@ -1,0 +1,30 @@
+SPLIT_BRANCH_START 2 16949
+CURVE_SPLIT_Q_QQ_DISCOVERY_PASS curve_split_q2_QQ
+SPLIT_BRANCH_RESULT 2 // ** G is no standard basis
+// ** G is no standard basis
+GB_BEGIN
+192*t+125*h,
+20*v3-81*t,
+v2-3,
+14745360962526*v1-5822774050426*v3+8099605893573*t,
+1875*h^2-512
+GB_END
+CURVE_SPLIT_Q_QQ_DISCOVERY_PASS
+
+SPLIT_BRANCH_START 1 13184
+CURVE_SPLIT_Q_QQ_DISCOVERY_PASS curve_split_q1_QQ
+SPLIT_BRANCH_RESULT 1 // ** G is no standard basis
+// ** G is no standard basis
+GB_BEGIN
+v2*t+v1-v3,
+14*v1*v3-6*v3^2+9*v1*t+3*v3*t+2*v2-4,
+7*v2^2-24*v1*v3-8*v3^2-8*v2-12,
+7*v1*v2-3*v2*v3+8*v2*t+14*v1-6*v3,
+7*v1^2-10*v1*v3+3*v3^2-6*v1*t-2*v3*t,
+256*v3^2*t-216*v1*t^2-72*v3*t^2-119*v1*v2-5*v2*v3+68*v2*t-182*v1-66*v3+264*t,
+11718*v1*t^2*h-4158*v3*t^2*h+9072*t^3*h-2*v2*v3*h+42*v1*t+14*v3*t+109*v1*h-113*v3*h-210*t*h-7*v2,
+256*v3^3*h+574182*v1^2*t*h-778140*v1*v3*t*h+203670*v3^2*t*h+444528*v1*t^2*h-444528*v3*t^2*h-2058*v1*v2*t-686*v2*v3*t-5341*v1*v2*h+5601*v2*v3*h+10290*v2*t*h+343*v2^2+264*v3*h,
+16003008*t^4*h-1456*v2*v3^2*h+74088*v1*t^2+24696*v3*t^2+26912*v3^2*h+745956*v1*t*h-591012*v3*t*h-963144*t^2*h+7456*v2*h+14749*v1-13377*v3-32928*t-14912*h,
+4064256*v3*t^3*h-1408*v2*v3^2*h+2057688*v1^2*h-381510*v2^2*h+308622*v1*v3*h+516194*v3^2*h+1374057*v1*t*h-1893981*v3*t*h+2455488*t^2*h+721330*v2*h+21952*v1-9408*v3-9408*t+83380*h
+GB_END
+CURVE_SPLIT_Q_QQ_DISCOVERY_PASS

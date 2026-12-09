@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "All scalar +/-iI,c0 candidates for U=<ac-b\u00b2,bc,c\u00b2,ad,cd,d\u00b2> excluded.",
+  "exact_replay": {
+    "case": "global_growth_targets",
+    "singular_version": "4.4.1",
+    "script_sha256": "f39fc449aeae2b69d8087e37c6a23dda3020e26e200cd148a25d0172ad561ff0",
+    "script": "certificates/finite_three_curv_flag_b0_elimination/global_growth_targets.sing"
+  },
+  "necessary_conditions": [
+    "v4=0",
+    "v0\u00b2=0,hencev0=0 at every field point"
+  ],
+  "quotient_obstruction": "Kab entire rowzero;atc=d0all relations project tokb\u00b2;exponential quotient k<a,b>/(b\u00b2).",
+  "limitations": [
+    "Other curvilinear flags andglobal classification remain open;independent audit pending."
+  ]
+}

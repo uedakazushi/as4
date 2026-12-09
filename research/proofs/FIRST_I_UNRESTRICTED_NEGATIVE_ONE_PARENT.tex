@@ -1,0 +1,70 @@
+\subsection{両方の標識での負一親の全排除}
+\label{subsec:first-i-unrestricted-negative-one-parent}
+
+第230版の非例外対角域の主 Pfaffian 可逆な元 AS では
+\[
+                 (r+1)(r_z+1)\ne0 .
+\]
+第\ref{subsec:first-i-diagonal-direct290-global-phase-graph}節の被覆で
+$r+1=2y/(y-\tau)$ だから、第一の標識では $y=0$ を調べればよい。
+第二の標識では $y_z\ne0$ も従う。
+第\ref{subsec:first-i-diagonal-direct297-endpoint-parent-graph}節の
+$A_0=a+b$, $B_0=ab$ による表示では、これは
+$(2V-A_0)(2B_0-VA_0)\ne0$ を意味する。
+
+\paragraph{元式の閉域への制限.}
+$P=T(X+\alpha_k)$, $W=T(X+1)$,
+$p=LP$, $H=2/P-1$, $v=W/P$ とおく。
+$a_k=k^2-1$, $b_k=k^2-2k-1$, $N_x=a_k-b_kv$, $D_x=a_k(v-1)$ とすれば
+\[
+ P=\frac{2}{H+1},\qquad L=\frac{p(H+1)}2,\qquad
+ W=\frac{2v}{H+1},\qquad X=\frac{N_x}{D_x}.
+\]
+第\ref{subsec:first-i-unrestricted-symmetric-swap-chart}節の $c=1-2/W$ は
+$e=v-H-1$ によって $c=e/v$ と書ける。$y=0$ では $g=-c$ が単元で、
+$S=c+h=-\theta/g$ と $y_z=S=\theta/c$ も単元である。
+特にこの閉域で $g-h=-S\ne0$ となる。
+$D=e^2-\theta v^2$ と置くと、同節の交換公式は
+\[
+ p_z=p-\frac{4\theta v^2}{D},\qquad X_z=\frac{(H+1)^2}{XD}
+\]
+となる。$D/v^2=gh$、両親の $p,p_z,X+1,X_z+1$ は既知単元である。
+$1-y_z$ は交換した親での $1-y$、$H+y$ は
+$\ell=p(H+y)/(y-\tau)$ の各単元性による。
+第\ref{subsec:first-i-unrestricted-moving-divisor-empty}節の必要単元は
+$y=0$ で $-p\theta(H^2-\theta)+4\theta^2$ となる。
+
+第\ref{subsec:first-i-diagonal-direct290-global-phase-graph}節の元十五二次式から得た
+二十八の偶奇式に上の表示を代入する。さらに
+第\ref{subsec:first-i-diagonal-direct294-two-ratio-curves}節の元の第一相反式では、
+反対側の $u c_{\rm opp}$ の係数が $d(k^2-1)r(s-1)/2$ である。
+これで $u c_{\rm opp}$ を消去した第二相反式と
+第\ref{subsec:first-i-strategy279-joint-nil-phase}節の先頭四つの結合条件も使う。
+$\theta=\tau^2$, $b_\pm=(1\pm\tau)v-H-1$ とおくと、これらへの代入は
+\[
+ \begin{aligned}
+ s&=(1+\tau)/(1-\tau),&
+ r&=(y+\tau)/(y-\tau),&
+ s r_z/r&=s b_-/b_+,\\
+ d&=Xb_+/(H+1),&
+ n&=(3y^2+\theta)/(y^2-\theta)-p,&
+ uC&=(p(H+y)-2y)/(y-\tau)
+ \end{aligned}
+\]
+で与えられる。$b_+,b_-$ は $d,Z$ の単元性による。
+反転は $\tau$ の符号を交換し同じ元条件を満たすので、各式の偶奇両成分が消える。
+各々で $y=0$ とし、変数を $(\theta,p,H,v,k)$ とする。
+
+\paragraph{二つの比率曲線上の矛盾.}
+$j=2-k$ および $j=(k+1)/(k-1)$ を順に代入する。
+$k^2-2k-1$ は第\ref{subsec:first-i-diagonal-global-inverse-ratios-empty}節、
+また第一枝で追加する $k-2,k-3,k^2-6k+7$ は $j,j+1,j^2+2j-1$ の可逆性による。
+\path{code/verify_first_I_unrestricted_negative_one_parent.py} は
+これらの元必要式を再生成し、
+\path{certificates/first_I_unrestricted_negative_one_parent.json.gz} の
+二つの恒等式を有理数上で再生する。各段では既出式の整数線型結合、
+変数倍、または既知単元による余り零の除算を行う。
+長い整数重みについては指定された単項式の係数から有理線型方程式を解き、
+分母を払った同じ整数線型結合を全多項式に対して計算する。
+第一枝の1769段、第二枝の1416段の終値はいずれも $-1$ である。
+二曲線は全候補を覆うため $r=-1$ は空であり、標識交換から $r_z=-1$ も空となる。

@@ -1,0 +1,71 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の対称ブロック階数の精密式}
+\label{sec:scalar-quarter-symmetric-rank-exact}
+\begin{lemma}\label{lem:symplectic-projection-rank}
+六次元空間 $R$ 上の非退化交代二重ベクトル $w\in\bigwedge^2R$ と、
+全射 $\pi:R\to U$ を考える。
+$C=\ker\pi$、$c=\dim C$、$\beta=w^{-1}$ を $R$ 上の非退化交代形式とする。
+このとき
+\[
+ \operatorname{rank}\bigl((\bigwedge^2\pi)w\bigr)
+ =6-2c+\operatorname{rank}(\beta|_C).
+ \tag{QR1}
+\]
+\end{lemma}
+\begin{proof}
+$\pi^*(U^*)=\operatorname{Ann}(C)\subset R^*$ であり、
+$w:R^*\to R$ は同型としてこの部分空間を $C^{\perp_\beta}$ に移す。
+従って $\pi w\pi^*$ の核次元は
+\[
+ \dim(C\cap C^{\perp_\beta})=c-\operatorname{rank}(\beta|_C)
+\]
+である。$\dim U=6-c$ から引けば(QR1)を得る。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-symmetric-rank-exact}
+中山自己同型が $\pm iI$ である対象について、$R$ を実二次関係空間、
+$C=R\cap\bigwedge^2V$、$c=\dim C$、$U=\pi_S(R)$ とする。
+トップの対称・対称ブロックの階数 $r$ は(QR1)に従う。
+特に
+\[
+ c=1\ \Longrightarrow\ r=4,\qquad
+ c=0\ \Longrightarrow\ r=6.
+ \tag{QR2}
+\]
+従って一般収縮の弱い必要条件で残していた $c=1,r=2$ および
+$c=0,r=2,4$ の分岐は全て存在しない。
+また $c=1$ で唯一の非零交換子関係が非分解可能な交代二次テンソルなら、
+$\dim\operatorname{Syz}_1(U)\ge4$ となる。
+\end{theorem}
+\begin{proof}
+スカラー中山 $\pm iI$ では二回の巡回が負号になるため、
+中間平坦化は交代的である。
+その像は六次元の $R$ であり、トップは $\bigwedge^2R$ の非退化元となる。
+よって $\pi_S:R\to U$ に前補題を適用できる。
+$c=1$ では一次元部分空間上の交代形式の階数が零なので $r=4$、
+$c=0$ では $r=6$ である。
+
+最後の主張を示す。$c=1$ では $SS$ ブロックの根基は一次元である。
+その根基に沿って $U$ の基底を選ぶと、対応する係数行列の列は交代テンソル部分だけにあり、
+$R\cap\bigwedge^2V=C$ の非零元を与える。
+零列であれば実対称射影の次元が五であることに反するので、この元は非零である。
+一般収縮式のこの位置の行列 $D_j$ は、その交換子の交代行列 $O_j$ そのものである。
+四変数の非零交代テンソルが非分解可能なら行列階数は四であり、
+その像が $V$ 全体となる。
+従って収縮支持空間 $W=\sum_j\operatorname{im}D_j$ も四次元であり、
+収縮による独立一次シジジーが少なくとも四本存在する。
+\end{proof}
+
+一般の線形代数として許される $(c,r)$ は
+\[
+\begin{array}{c|ccccccc}
+c&0&1&2&3&4&5&6\\\hline
+r&6&4&2,4&0,2&0,2&0&0
+\end{array}
+\tag{QR3}
+\]
+である。これは非退化六次交代形式内での部分空間の位置を表す表であり、
+各欄に AS 正則対象が存在するという主張ではない。
+特に以前の高交換子層の排除を変更するものではない。
+高さに関する前節の結論と合わせ、一交換子層は高さ二または三、$SS$ 階数四に限られる。
+零交換子層の $SS$ 階数は六に限られるが、その射影・係数・同型分類はまだ残っている。

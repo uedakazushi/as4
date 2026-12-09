@@ -1,0 +1,11 @@
+{
+  "status": "PASS_PARENT_CACHE_RECLAMATION_AFTER_FULL_SMALL_POOL_BATCH_REPLAY_AND_ACTUAL_RAW_RESTORATION",
+  "path": "/tmp/as4-research/7800_S21_original_L_batch27_matrix.bin.gz",
+  "gzip_bytes": 511086089,
+  "gzip_sha256": "8d2ecc42d946477d4fd9d44b200ad6340de3261355c06e50966fc7311d797787",
+  "raw_sha256": "f6ca94536d72355a4bad721fd2a74467910748530ec02e33851217397cbba1da",
+  "child_verified": "work/7800_S21_original_L_batch28_literal_replay.json",
+  "child_actual_literal_restoration": "work/7800_S21_original_L_batch28_literal_restore.json",
+  "all_literal_operators_and_original_root_retained": true,
+  "restore": "Apply retained source Gauss traces in order. Version21 uses7804; combined version22 uses7840 or7847 restore; plain version23 uses7847 restore; batch version24 uses7859 restore. No unknown coefficient inverse."
+}

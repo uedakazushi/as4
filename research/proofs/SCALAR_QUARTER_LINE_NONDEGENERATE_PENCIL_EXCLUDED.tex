@@ -1,0 +1,93 @@
+\clearpage
+\section{直線上の非退化二次式束を持つ射影の排除}
+\label{sec:scalar-quarter-line-nondegenerate-pencil-excluded}
+\begin{theorem}\label{thm:scalar-quarter-line-nondegenerate-pencil-excluded}
+中山自己同型 $\pm iI$、実交換子次元一の目標 AS 正則代数について、
+$L=\langle a,b\rangle$ に対し $U\subset LV$ かつ
+\[
+ U\cap\operatorname{Sym}^2L=\langle a^2,b^2\rangle
+ \tag{QLN1}
+\]
+となるものは存在しない。
+従って直線基点で交差次元二が残る場合、その二次式束は
+$\langle a^2,ab\rangle$ に線形同値である。
+\end{theorem}
+
+\begin{proof}[全射影の三標準形]
+$W=\langle c,d\rangle$ を $L$ の補空間とする。
+$U$ の $L\otimes W$ への像は三次元超平面 $P$ であり、
+$U$ は(QLN1)に加えて、ある線形写像
+$P\to\operatorname{Sym}^2L/\langle a^2,b^2\rangle$ のグラフで与えられる。
+この商を $ab$ の係数で同定する。
+$c,d$ への $a,b$ の加算で生じる $ab$ 係数は、
+非退化な二次形式の極化により任意の $P^*$ の元を与えるので、グラフを全て消せる。
+
+(QLN1)を保つ $L$ 上の群は対角変換と $a,b$ の交換からなる。
+超平面 $P$ の消滅双対行列の階数二は、$W$ 上の可逆変換で一つの軌道となる。
+階数一では $L^*$ の因子が座標軸上か、両成分非零かの二つに分かれる。
+よって $U$ の三つの代表は
+\[
+\begin{array}{c|l}
+ C&\langle a^2,b^2,ad,bc,bd\rangle\\
+ M&\langle a^2,b^2,(a-b)c,ad,bd\rangle\\
+ R&\langle a^2,b^2,ac-bd,ad,bc\rangle
+\end{array}\tag{QLN2}
+\]
+である。グラフ消去は具体的にも、
+$c\mapsto c+xa+yb,d\mapsto d+za+wb$ に対し、最後の三基底の $ab$ 係数が
+\[
+ (w,x,z),\qquad(y-x,w,z),\qquad(y-z,w,x)
+ \tag{QLN3}
+\]
+となることから確認できる。各線形写像の階数は三である。
+二次式束の消滅双対二次形式は階数一か二であり、階数二が(QLN1)に対応するので、
+これを排除すれば残る二次式束は $\langle a^2,ab\rangle$ だけである。
+\end{proof}
+
+\begin{proof}[全係数と二十一恒等式]
+中山 $iI$ を扱い、負符号は共役する。
+(QLN2)の順序付き基底と交換子六本から $Z$ を作り、
+$D=\operatorname{diag}(I_5,-iI_6)$、トップを $ZD^{-1}CD^{-1}Z^T$ とする。
+全五十五交代係数の巡回制約を解くと、三型の全核の次元は順に九、九、七である。
+証明書に保存した独立成分を $u_0,\ldots,u_8$ または $u_0,\ldots,u_6$ とする。
+全核であることは定数制約行列の階数と自由成分の独立性で確認する。
+非零八次主 Pfaffian の個数はそれぞれ八十七、百五十一、百十三であり、
+非零有理数だけで原始化した全イデアルを $J$ とする。
+六つの実対称次元条件を $H_0,\ldots,H_5$ と書く。
+
+$C$ 型では、次の六恒等式が成立する。
+\[
+ u_6H_j^{e_j}\in J,\qquad(e_j)=(1,1,1,1,2,1).
+ \tag{QLN4}
+\]
+少なくとも一つの $H_j\ne0$ より $u_6=0$ である。
+このとき元の全関係行列 $F=ZD^{-1}CD^{-1}$ の第十列は $iu_5b^2$ となる。
+従って $u_5\ne0$ は実平方関係で排除される。
+$u_5=0$ なら $a,b$ を零に送ると全関係列が零となり、
+自由二生成商 $\Bbbk\langle c,d\rangle$ の次数七の次元
+$128>\binom{10}{3}=120$ により排除される。
+
+$M$ 型では八恒等式
+\[
+ u_3^2H_0,\quad u_6^2H_0^2,\quad u_7^2H_0^2,\quad
+ H_1^2,H_2^2,H_3^2,H_4^2,H_5^2\ \in J
+ \tag{QLN5}
+\]
+を確認する。従って $H_0\ne0$、$u_3=u_6=u_7=0$ となる。
+この全係数族も $a,b$ を零に送る自由二生成商を持つため排除される。
+
+$R$ 型では七恒等式
+\[
+ u_3H_0,\quad u_6H_0,\quad H_1^2,H_2^3,H_3^3,H_4^2,H_5^2\ \in J
+ \tag{QLN6}
+\]
+を確認する。よって $H_0\ne0$、$u_3=u_6=0$ であり、同じ自由二生成商で排除される。
+全二十一所属は元の全 Pfaffian との明示的係数恒等式で検証する。
+商写像も、一般点で選んだ六本だけでなく、全十一関係列に対して全係数で検証する。
+これにより(QLN1)を満たす全射影を排除した。
+\end{proof}
+
+検証器は
+\texttt{verify\_scalar\_quarter\_line\_nondegenerate\_pencil\_excluded.py} である。
+退化二次式束、交差次元一、四独立点を持たない有限基点、$c=0$ と他の大域的な層、
+独立監査・新規性調査は未完である。

@@ -1,0 +1,272 @@
+{
+  "status": "PASS",
+  "scope": "Complete scalar +/-iI c0 double3_flag_b_eps1:one class per u in k minus {-1}.",
+  "exact_necessary_replays": [
+    {
+      "case": "v1one",
+      "singular_version": "4.4.1",
+      "script_sha256": "8a8674eeaad495d8bb99d470232b1dc6717a2cf8852e86784859ea970ec1b636",
+      "script": "certificates/finite_three_double_flag_b1_elimination/v1one.sing",
+      "substitutions": {
+        "1": "1"
+      },
+      "necessary_targets": [
+        "v3",
+        "v5",
+        "v8",
+        "v13",
+        "2*v10 - v11",
+        "v7 + v9",
+        "v2 - 2*v4",
+        "v11*v4 + v14",
+        "-v0*v9 + v6",
+        "v11**2 - 2*v12*v9",
+        "h*v11*v9 + h*v12*v6 - 1"
+      ]
+    },
+    {
+      "case": "front1",
+      "singular_version": "4.4.1",
+      "script_sha256": "8a5ba22614b5ae28a4360a0dc4150fe3f783ef65e9fc4e4111b143170e87677b",
+      "script": "certificates/finite_three_double_flag_b1_elimination/front1.sing",
+      "substitutions": {
+        "1": "0",
+        "3": "1"
+      },
+      "necessary_targets": [
+        "1"
+      ]
+    },
+    {
+      "case": "front2",
+      "singular_version": "4.4.1",
+      "script_sha256": "2269b9b09ab33c06cf9ea16d02a741714c3b471984ddafaabad0993260b19ee9",
+      "script": "certificates/finite_three_double_flag_b1_elimination/front2.sing",
+      "substitutions": {
+        "1": "0",
+        "3": "0",
+        "5": "1"
+      },
+      "necessary_targets": [
+        "1"
+      ]
+    },
+    {
+      "case": "front3",
+      "singular_version": "4.4.1",
+      "script_sha256": "431aa0c2f8813e7f22d1bb8ea0f7b42a06c74429d2c45f5824519690f48cd0d5",
+      "script": "certificates/finite_three_double_flag_b1_elimination/front3.sing",
+      "substitutions": {
+        "1": "0",
+        "3": "0",
+        "5": "0",
+        "8": "1"
+      },
+      "necessary_targets": [
+        "1"
+      ]
+    }
+  ],
+  "free_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "coordinates": {
+    "0": "2*u",
+    "1": "1",
+    "6": "2*u",
+    "7": "-1",
+    "9": "1",
+    "10": "1/2",
+    "11": "1",
+    "12": "1/2"
+  },
+  "pfaffian": "u + 1",
+  "full_stabilizer": "a->alpha*a+A*d,b->beta*b,c->gamma*c,d->delta*d,alpha*gamma=beta*delta",
+  "invariant": "u=v0*v11/(2*v1*v9)",
+  "normalization": "Ga kills v2,v4,v14;torus[v1,v9,v11] determinant8",
+  "regularity": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "unit_minors": [
+      "(-1 + I)**2/16",
+      "(-1 - I)*(1/16 + I/16)",
+      "-1",
+      "-2*I",
+      "-I",
+      "-I/32",
+      "1",
+      "1/2 - I/2",
+      "1/4",
+      "I",
+      "I/2"
+    ],
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        11
+      ],
+      "3": [
+        5,
+        6,
+        11,
+        22
+      ],
+      "4": [
+        22
+      ]
+    },
+    "colon_table": {
+      "1": [
+        0,
+        0,
+        1
+      ],
+      "3": [
+        1,
+        1,
+        9
+      ],
+      "7": [
+        3,
+        2,
+        7
+      ],
+      "9": [
+        1,
+        3,
+        3
+      ],
+      "15": [
+        7,
+        3,
+        15
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "3": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "7": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "9": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "15": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ]
+    },
+    "uniformity": "All chosen minors are nonzero constants in Q(i);all entries and identities polynomial;every parameter value."
+  },
+  "Aut_gr": "Gm x C2,diag(t,t,epsilon*t,epsilon*t)",
+  "limitations": [
+    "Independent audit,novelty search,andglobal classification remain open."
+  ]
+}

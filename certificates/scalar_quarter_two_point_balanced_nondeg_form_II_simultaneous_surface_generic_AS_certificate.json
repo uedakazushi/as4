@@ -1,0 +1,24 @@
+{
+  "status": "PASS_ORIGINAL_SIMULTANEOUS_SURFACE_GENERIC_AS_FINITE_PREMISES",
+  "scope": "Explicit rational two-parameter original cyclic family at Q=b\u00b2+bc+x a\u00b2+(x\u00b2-r\u00b2)ac/4; all declared P-unit candidates, geometric-generic Koszul AS4 by the written finite-flat-dual/bar argument from (0,-1). Whole x0 axis is the proved B_r. No all-closed AS or full simultaneous candidate coverage.",
+  "input_sha256": "3e339b3f286994389bd6840d29eeb24586817e7007c557385a20d321db371bfb",
+  "projection_y": "(x\u00b2-r\u00b2)/4",
+  "original_P": "r\u00b2*((x+3r)*(x\u00b2-r\u00b2)-8)*((x+r)*(x-r)\u00b2-8)^4/[32*(x+r)^5*(x-r)^6]",
+  "all_closed_candidate_open": "r*(x\u00b2-r\u00b2)*((x+3r)*(x\u00b2-r\u00b2)-8)*((x+r)*(x-r)\u00b2-8)!=0",
+  "original_border_Pfaffians_verified": 15,
+  "original_cyclic_coefficients_verified": 256,
+  "regular_relation_basis": "Polynomial Pfaffian cofactor satisfies A*cofactor=Pscaled*I; original borderPf/Punit gives rank6 Schur factorization. Frame graph has symmetric part the prescribed six independent quadrics. All denominators divide declared D and Pscaled, hence regular on the whole candidate open.",
+  "whole_x_zero_axis_alignment": "All12 original coordinates exactly the proved B_r; in particular (0,-1) is a known Koszul AS4 point with finite actual dual146410.",
+  "geometric_generic_AS_reason": "Written finite-flat actual dual open through (0,-1) and each internal-degree bar-complex rank comparison prove Koszul over QQ(i)(x,r), then finite Frobenius dual gives AS4/H=(1-t)^(-4).",
+  "conditional_AS_member_isomorphisms": "Exists zeta\u00b3=1 with (xprime,rprime)=(zeta\u00b2*x,zeta\u00b2*r), equivalently xprime/rprime=x/r and rprime\u00b3=r\u00b3; Aut_gr=Gm.",
+  "intrinsic_parameter_recovery": "r=y*(u10-y) on normalized u11=1",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "All-closed AS regularity off the already proved x0 axis is not claimed.",
+    "No full simultaneous-parameter candidate coverage or irreducible-component assertion.",
+    "Global classification and independent audits remain open."
+  ],
+  "elapsed_seconds": 2.7031095049969736
+}

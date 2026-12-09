@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7348_run_actual_exact_closed_matrix.py", line 6, in <module>
+    h=Path('work/7347_exact_closed_point_independent_control.py').read_text();exec(h[h.index('def decodepoint('):h.index('def encode(')]);K,T,ns,nt,values,words=decodepoint(prefix+'.bin.gz');F=json.load(open('work/7310_current_candidate_finite_matrix.json'));P=F['prime'];assert(K,T,ns,nt)==(5,7,634,3);expected_words=[w for w in F['word_rows']if w not in {73729,4114,536936449}];assert words==expected_words and set(values)==set(F['keys']);rows={w:dict(zip(F['keys'],v))for w,v in zip(F['word_rows'],F['row_values'])};checks=0
+                                                                                                                                                                 ^^^^^^^^^^^
+NameError: name 'decodepoint' is not defined

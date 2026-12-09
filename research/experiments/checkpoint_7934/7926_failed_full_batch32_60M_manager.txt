@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7925_run_verified_60M_gzip3_retained_streamed_batch.py", line 4, in <module>
+    with open('work/'+name+'_produce.txt','w') as f:subprocess.run([producer,parent+'_matrix.bin.gz',prefix,P['output_raw_sha256'],str(maxsteps),str(poolsize),str(budget)],check=True,stdout=f,stderr=subprocess.STDOUT)
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['work/7923_stream_S21_small_pool_batch_Gauss_60M_gzip3', '/tmp/as4-research/7800_S21_original_L_batch31_matrix.bin.gz', '/tmp/as4-research/7800_S21_original_L_batch32', 'f396eec7ad9b6c4a153690bbc83f249337560f99a79de5a23fffc9f3372c4683', '4', '32', '120.0']' returned non-zero exit status 1.

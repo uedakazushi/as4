@@ -1,0 +1,100 @@
+\clearpage
+\section{一点肥厚ネットの横断旗 $\langle c,d\rangle$ の全排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-fat-net-transverse-cd-excluded}
+中山自己同型 $\pm iI$、実交換子次元一、有限一点支持の場合に、
+\[
+ \overline U=\langle c^2,cd,d^2\rangle\quad(a=0),\qquad
+ U\cap aV=\langle ac,ad\rangle
+\]
+を満たす AS 正則代数は存在しない。
+\end{theorem}
+\begin{proof}
+全グラフを
+\[
+ V(t,u,v,w,x,y)=\langle ac,ad,c^2+ta^2+uab,
+ cd+va^2+wab,d^2+xa^2+yab\rangle\tag{Q1FD-1}
+\]
+と書く。$B=(u,w,y)=0$ なら三変数に含まれるので排除される。
+$T=(t,v,x)$ が $B\ne0$ の倍数 $LB$ なら、$[a:b:c:d]=[1:-L:0:0]$ が別の基点になる。
+従って $T,B$ は独立である。
+写像 $\operatorname{Sym}^2\langle c,d\rangle\to\langle a^2,ab\rangle$ の核直線の生成元を $q_0$ とする。
+$q_0$ は平方 $c^2$ または非平方 $cd$ に正規化できる。
+
+$q_0=c^2$ では $t=u=0$ かつ $vy-xw\ne0$ である。
+$d\mapsto d+Xc$ によって $(x,y)\mapsto(x-2Xv,y-2Xw)$ となり、
+$b\mapsto b+La$ によって $(v,x)\mapsto(v+Lw,x+Ly)$ となる。
+$w\ne0$ なら $y,v$ を消し、対角変換で $(v,w,x,y)=(0,1,1,0)$ とする。
+$w=0$ なら $vy\ne0$ であり、$x$ を消して $(v,w,x,y)=(1,0,0,1)$ とする。
+$q_0=cd$ では $v=w=0$ かつ $ty-xu\ne0$ である。
+$B$ の非零成分が一個の場合は $c,d$ を交換して $u\ne0,y=0$ とし、$t$ を消せる。
+両成分が非零の場合は、$c,d$ のスカラー変換で $u=y=1$ とし、$t$ を消す。
+残る非零係数を $a,b$ の互いに逆のスカラー変換で一にする。
+従って全グラフは次の四模型で覆われる。
+\[
+\begin{array}{c|l}
+ S_0&ac,ad,c^2,cd+ab,d^2+a^2\\
+ S_1&ac,ad,c^2,cd+a^2,d^2+ab\\
+ N_0&ac,ad,c^2+ab,cd,d^2+a^2\\
+ N_1&ac,ad,c^2+ab,cd,d^2+a^2+ab
+\end{array}\tag{Q1FD-2}
+\]
+用いた平方根は全て非零量の平方根であり、代数閉性から選べる。
+
+各模型の全巡回核は七次元である。核および制約の小行列式は順に
+\[
+\begin{array}{c|c|c}
+ &\det N_{\rm piv}&\det M_{\rm piv}\\\hline
+ S_0&1&(1+i)/2\\
+ S_1&2&(-1+i)/2\\
+ N_0&2&(1+i)/8\\
+ N_1&4&-(1+i)/16
+\end{array}\tag{Q1FD-3}
+\]
+であり、いずれも非零である。以下の係数 $\xi_0,\ldots,\xi_6$ は模型ごとに証明書で指定する。
+
+$S_1$ では全ての $H_j$ が Pfaffian 理想を法として冪零なので排除される。
+$N_0$ では $(gH_j)^e\in I$ という所属恒等式により
+\[
+ \xi_0=\xi_4=0,\qquad 2\xi_2=\xi_5
+\]
+が必要となる。このとき $H\ne0$ は $\xi_5\ne0$ を含意する。
+実関係行列 $F_R$ の零始まり第二列・第五列は $ad,da$ のみを含み、その係数行列式は
+$2i\xi_5^2\ne0$ である。従って $ad=da=0$ という実二閉路が生じる。
+$N_1$ では同じ方法で $\xi_3=\xi_5=0$ を得る。
+$\ell=\xi_0c+\xi_1d$ と置くと、$H\ne0$ より $\ell\ne0$ であり、
+\[
+ \begin{aligned}
+ (F_R)_4+(F_R)_2&=2(1-i)a\ell+2(1+i)\ell a,\\
+ (F_R)_5&=-(1+i)a\ell-(1-i)\ell a.
+ \end{aligned}
+\]
+係数行列式は $8i$ なので、$a\ell=\ell a=0$ という実二閉路を得る。
+いずれも補題\ref{lem:no-relation-path}に反する。
+
+最後に $S_0$ を扱う。所属恒等式から $\xi_1=\xi_5=0$ となり、この部分空間上で
+\[
+ H=(\xi_3\xi_6^2,-2\xi_0\xi_6^2,-\xi_4\xi_6^2,0,0,-2\xi_3\xi_6^2).
+\]
+従って $\xi_6\ne0$ である。また一つの Pfaffian は
+$2\xi_6^2(\xi_0\xi_6+\xi_2\xi_3)$ なので、$\xi_0\xi_6+\xi_2\xi_3=0$ である。
+トップのスカラー倍によって $\xi_6=1$ とし、
+\[
+ \xi_2=p,\quad\xi_3=q,\quad\xi_4=r,\quad\xi_0=-pq
+\]
+と書ける。全ての $p,q,r$ を残した $F_R$ の十一列は $\mathbb Q(i)[p,q,r]$ 上の二次関係を与える。
+その商の次数別次元を分数体 $\mathbb Q(i)(p,q,r)$ 上で厳密に計算すると
+\[
+ (\dim A_0,\ldots,\dim A_5)=(1,4,10,20,35,62).\tag{Q1FD-4}
+\]
+検証器は各次数の関係行列の消去と商への写像を再計算する。
+元の全関係係数は $p,q,r$ の多項式なので、各特殊値で関係行列の階数は一般値より上がらない。
+従って全特殊値でも $\dim A_5\ge62>56$ であり、必要な Hilbert 級数に反する。
+以上で四模型を全排除した。負符号は係数共役で従う。
+\end{proof}
+
+所属恒等式の総数は $12+6+18+12=48$ である。
+検証器名は
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_}\newline
+\texttt{fat\_net\_transverse\_cd\_excluded.py}
+であり、全四核、全グラフ変換、四十八恒等式と三係数の一般 Hilbert 下界を直接確認する。
+もう一つの平方を含まない旗 $\langle b,c\rangle$、他の平面ネット、独立監査、新規性確認および全体分類は未完了である。

@@ -1,0 +1,8 @@
+BASEPOINT_EXTRA_EQUATIONS linear_zero True constant_zero True q5linear_zero True q5constant_zero True
+FOUR_DISTINCT_INDEPENDENT_BASEPOINTS
+FOURPOINT_HYPERPLANE_SUPPORT [(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)]
+Traceback (most recent call last):
+  File "/workspace/as4/work/5118_X17_matching_obstruction.py", line 3, in <module>
+    omega=(m[0]-m[1]-m[2])*(m[1]-m[0]-m[2])*(m[2]-m[0]-m[1]);norm=full_norm(omega);assert norm
+                                                                                          ^^^^
+AssertionError

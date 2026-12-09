@@ -1,0 +1,47 @@
+{
+  "uniform_kernel_dependency": "certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json",
+  "proved_weak_surface": "certificates/scalar_quarter_two_point_balanced_nondeg_form_II_rational_weak_surface_growth_certificate.json",
+  "proved_Ay_family": "certificates/scalar_quarter_two_point_balanced_nondeg_form_II_y_AS_family_certificate.json",
+  "uniform_kernel_dependency_sha256": "e50c4caf45eda362da8394dee8eec81a8885cba622cb2499807ec62ce27c1f7c",
+  "proved_weak_surface_sha256": "b6b51a96f3e7662649445fb0200fdb0401650dd1a150a2f2932d555fb9e72818",
+  "proved_Ay_family_sha256": "d11e37f81229e08fea7c911292b92a9578fb8d2dba9fa7b786714e64da716fd6",
+  "scope": "Assuming the eight displayed plane relations, classify all original P-nonzero,u11-zero candidates on y nonzero, including u10zero; no assertion that the plane relations are necessary in the whole original zero chart.",
+  "original_coordinate_weights_ell": [
+    -2,
+    0,
+    -1,
+    -2,
+    0,
+    -1,
+    -1,
+    1,
+    0,
+    1,
+    0,
+    2
+  ],
+  "frame_weights": [
+    5,
+    3,
+    4,
+    1,
+    2,
+    3,
+    5,
+    2,
+    3,
+    3,
+    4,
+    1
+  ],
+  "plane_relations": [
+    "V0+xi*V8-xi*V10",
+    "V1-V8-2*V9+2*V10",
+    "V2-V8-V9+V10",
+    "V3+V8+V9-V10",
+    "2*V4-V8",
+    "V5-(xi-1)*(V8+V9)-V10",
+    "V6-V8-V9-(xi-1)*V10",
+    "V7-V8-2*V9"
+  ]
+}

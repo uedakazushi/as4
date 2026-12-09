@@ -1,0 +1,73 @@
+\section{負恒等・零交換子の冪零二ブロック全体の分類}
+\label{sec:scalar-minus-zero-four-nil-complete}
+\begin{theorem}\label{thm:scalar-minus-zero-four-nil-complete}
+$\nu=-I,\ R\cap\bigwedge^2V=0$ で反転奇作用素がスカラー平行移動を除き
+$J_2\oplus J_2$ の場合、通常の同型類空間は $(k^\times)^2\times\mathbb A^1$ である。
+座標を $(q,s,l)$ とすれば全点で正則であり、$l\ne0$ で次数付き自己同型群は
+$\mathbb G_m\times\mu_2$、$l=0$ で $\mathbb G_m\times\mu_4$ である。
+単冪元は恒等のみで、その中央化群は各点の全群である。
+\end{theorem}
+
+節\ref{sec:scalar-minus-zero-four-nil-binary}によって $W^2=Z$ である。
+二元積核が平方自由な場合は節\ref{sec:scalar-minus-zero-four-nil-secant}で全閉値が正則と分かった。
+残りの二重因子の場合を排除する。
+
+\paragraph{二重因子での中心形式}
+$T^*a=c,T^*b=d,\ c^2=[c,d]=0$、$p=cd,q=d^2$ と取る。
+$a,b$ を $W$ 方向に変更し、中心積を
+$r_{11}=Aq,r_{12}=Bq,r_{22}=0$ とできる。
+実際、変更を $a\mapsto a+\alpha c+\beta d,\ b\mapsto b+\gamma c+\delta d$ とすると、
+三中心積の増分は $2\beta p,(\alpha+\delta)p+\beta q,2\gamma p+2\delta q$ である。
+結合則は $pa=Aqd-Bqc,\ qa-pb=Bqd$ を与える。
+$g=\operatorname{tr}(pq),t=\operatorname{tr}(q^2)$ と置く。
+$r_{11}$ と $p,q$ を対合して
+\[
+            Ag=0,\qquad At=2Bg .
+\]
+二つ目には $qc=pd$ と $pa=Aqd-Bqc$ を使った。
+$r_{22}=0$ より $\operatorname{tr}(pbd)=\operatorname{tr}(qbd)=0$。
+従って $\operatorname{tr}(qcb)=0$、
+$r_{12}$ より $\operatorname{tr}(qad)=Bt$ である。
+
+$g=0$ と仮定すると $At=0$。
+$B_p$ の $c$ 行は $pc=0$ で、$d$ 行は
+$\operatorname{tr}(pad)=At-Bg=0,\operatorname{tr}(pbd)=0,\operatorname{tr}(pd^2)=g=0$ で消える。
+$pa=Aqd-Bqc$ より
+$\operatorname{tr}(pa^2)=ABt-BAt/2=0$ および $\operatorname{tr}(pab)=0$。
+すると $B_p$ が階数一以下となり、中心平方障害に反する。
+よって $g\ne0$ で $A=B=0$。
+さらに $pa=0$, $\operatorname{tr}(pbd)=0$ なので、
+$B_p$ は $b,d$ 上の対角行列で、$-h=\operatorname{tr}(pb^2)\ne0$ である。
+
+\paragraph{元の六階数との矛盾}
+反転偶の五十五巡回係数に元の volume の反転奇成分を加え、
+$c^2=cd-dc=ac+ca=bd+db=ad+cb=bc+da=0$ の二次収縮を課す。
+$aa,ab,ba,bb,cd,dd,ac,ad,bc,bd$ で元の全階数を計算できる。
+$cd,dd,ad,bd$ の主行列式は $g^2h^2\ne0$。
+最後の六語への制限では $ac$ と $ad-bc$ が根基に入り、
+最初の四列との対合は、三つの残余係数 $A',B',C'$ で
+\[
+ \begin{pmatrix}
+  0&A'&-A'&2\\
+  2A'&2-B'&-2-B'&-2C'
+ \end{pmatrix}.
+\]
+可逆四行を除いて残りの全階数が二以下なので、この二行の階数は一以下である。
+両端列で $A'=0$、続いて二、四列と三、四列で $B'=2$ かつ $B'=-2$ となり矛盾する。
+\path{code/verify_scalar_minus_zero_four_nil_complete.py} はこれらを元の二ブロック作用素から検算する。
+
+\paragraph{全軌道}
+従って前節の平方自由表示だけが残る。$c^2=P a^2,d^2=Q b^2,
+[a,c]=S b^2,[b,d]=T a^2$ と書き、$P,Q,S,T$ は任意の非零係数である。
+同時交換 $(a,b)(c,d)$ は $\xi\mapsto-\xi,P\leftrightarrow Q,S\leftrightarrow T$ とし
+$L$ を保つので、$\xi=i$ に固定できる。前節の軸の認識から、残る同型は
+$a,b,c,d$ の対角倍率 $\alpha,\alpha r,\tau\alpha,\tau\alpha r$ だけである。
+最後の二倍率の比は混合関係の $ad,cb$ 係数を比較しても従う。係数への作用は
+\[
+    (P,Q,S,T,L)\longmapsto(\tau^2P,\tau^2Q,\tau r^{-2}S,\tau r^2T,\tau L).
+\]
+ゆえに完全不変量は $(q,s,l)=(Q/P,ST/P,L^2/P)$ である。
+実際平方根により $P=S=1$ にでき、残る符号は $L$ の二つの平方根を交換する。
+この正規化は全 $q,s\ne0$ と任意の $l$ を実現する。
+自己に戻る条件は $\tau^2=1,\ r^2=\tau,\ (\tau-1)L=0$。共通スカラー
+$\alpha$ は自由であり、これが主張の全群を与える。

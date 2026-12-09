@@ -1,0 +1,27 @@
+{
+  "status": "PASS_ACTUAL_SECOND_BATCH_OPERATOR_RECORD_PATH_BINDING_ADDENDUM",
+  "correction": "7264 inverse ran with the correct 7262 prefix and passed all parent hashes. Its operator_records comprehension mistakenly listed 7252 gzip files; this addendum binds the actual 7262 operator files. Earlier report retained.",
+  "full_inverse_binding": "work/7264_full_actual_second_batch_inverse_binding.json",
+  "operators": {
+    "work/7262_actual_second_traced_batch_operators.txt": {
+      "sha256": "fe9befa9cddcafde4d0489785a02a784b3a5d7f8f9fce12a97f529cbe547d64b",
+      "bytes": 204
+    },
+    "work/7262_actual_second_traced_batch_original_keys.txt": {
+      "sha256": "6949870dbcf1879b74b40577cf0af7bddd688cb284ca12a402288a019c8f479d",
+      "bytes": 2996
+    },
+    "work/7262_actual_second_traced_batch_op_0_pivot.bin.gz": {
+      "sha256": "d533f5760b7ec7c1cef3ea4facb6e9b9ac5bc3cf2b0c9109b9f4422335f28efe",
+      "bytes": 666849
+    },
+    "work/7262_actual_second_traced_batch_op_0_multipliers.bin.gz": {
+      "sha256": "b0ebb03e0a94dcefc917ee2f6326aee51405370b5afeab20ddddee395f700377",
+      "bytes": 407077
+    },
+    "work/7262_actual_second_traced_batch_op_0_original_destination.bin.gz": {
+      "sha256": "92c4f6af433b2321e45c56485b92b15bb739c756313133b98b4fdeeddb4abd6e",
+      "bytes": 1851062
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS_ACTUAL_THREE_SOURCE_TWO_BLOCK_BATCHED_FORMULA_ALL690_NATIVE_COORDINATES_AND_NONZERO_PERTURBATIONS",
+  "source_keys": [
+    211,
+    216,
+    232
+  ],
+  "retained_words": 230,
+  "all_exact_two_variable_ZZ_coordinate_comparisons": 690,
+  "actual_nonzero_coefficient_plusone_rejections": 3,
+  "native_two_successive_projection_report": {
+    "status": "PASS_REDUNDANT_KNOWN_UNIT_SOURCE_PROJECTION_ALL_ORIGINAL_SOURCES_RETAINED_ACTUAL_GAUSSIAN_ZZ_STRICT_PARENT_RAW_SHA_FULL_INVERSE_PENDING",
+    "sources_stored": 3,
+    "nonzero_sources": 3,
+    "targets": 0,
+    "remaining_rows": 259,
+    "pivot_row": 8590983424,
+    "all_original_source_columns_retained_including_zero": true,
+    "actual_updated_coefficient_ZZ_identities": 260,
+    "actual_target_plusone_rejections": 0,
+    "target_rows": [],
+    "all_targets_zero": true,
+    "parent_input_raw_sha256": "d3d3215f441ed3022a47dc0e19b53f3731b6ad11a07faae754fc9887ee581262",
+    "parent_input_raw_bytes": 39615008,
+    "virtual_source_raw_sha256": "0a115fb2c10dfaee95a234c31d22cc966065f00004d41e88e8396b569faf3679",
+    "multipliers_raw_sha256": "03f18fc3a3d75f2f99c95c53409554dece73a5c0669d15b48c9b9fcd47ced9ed",
+    "multipliers_raw_bytes": 74016,
+    "output_raw_sha256": "45d2614aa15d9235436092dc236360f34f112b4f3fa6278d30a142143819f0b0",
+    "output_raw_bytes": 82977507,
+    "seconds": 5.30188,
+    "scope": "Gaussian arithmetic only. Span equivalence requires separate exact original-source combination certificate for the virtual source. Its known-unit row permits redundant-source projection with every original source retained; no weight is assumed a unit. Retained values are unscaled."
+  },
+  "native_snapshot_RAW_sha256": "45d2614aa15d9235436092dc236360f34f112b4f3fa6278d30a142143819f0b0",
+  "point_operator_preexisting_independent_QQ_checks": "work/7505_exact_lazy259_fifteen_point_rowspace_binding.json",
+  "seconds": 7.624374082981376,
+  "scope": "Actual batched3termphysical-to-lazy230coefficient formula agrees with separate native successive projections at all690coordinates. Missing source cells are actual known zeros from complete source frames. No AS classification conclusion."
+}

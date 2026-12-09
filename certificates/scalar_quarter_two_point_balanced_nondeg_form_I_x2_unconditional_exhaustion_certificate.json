@@ -1,0 +1,27 @@
+{
+  "status": "PASS_FIXED_X2_UNCONDITIONAL_ORIGINAL_PUNIT_CANDIDATES_EXHAUSTED_BY_TWELVE_AS",
+  "input_sha256": "f90e97858bb89e64a1bd6dcf02ad9d21462986522480a34461b79c8eb20f55aa",
+  "scope": "Fixed rational projectionx=2,y=t=0: unconditional ORIGINAL P-unit rank6cycliccandidates are exactlytwelve knownconstructedASpoints, sixclasses/sign/allAutGm. No three-linear assumptions. Fullfixedcyclicspace reconstructed; boundaryP*V identities andP*L*v11 identities exactlyQQverified; conditionalQQGB length12. No generic/off-axis/fullAS4 exhaustion.",
+  "cyclic_constraint_rank": 54,
+  "full_cyclic_kernel_dimension": 12,
+  "global_kernel_exact_span": true,
+  "exact_original_P_L_v11_identity_count": 3,
+  "exact_boundary_P_V_identity_count": 11,
+  "original_degree5_source_count": 5940,
+  "boundary_degree4_source_count": 1485,
+  "conditional_QQ_CAS_source_sha256": "c5e4e70444c8825d87de6fdfd1b3d086c60bbecb3c5729b5111df730ba1424f9",
+  "conditional_QQ_CAS_output": "EXACT_X2_CONDITIONAL_DIM=0\nEXACT_X2_CONDITIONAL_VDIM=12\nEXACT_X2_CONDITIONAL_DONE\n",
+  "normalized_necessary_scheme_length": 12,
+  "original_geometric_candidate_count": 12,
+  "all_geometric_candidates_distinct_and_Koszul_AS": true,
+  "graded_class_count_per_sign": 6,
+  "all_graded_automorphism_groups": "Gm",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Fixed projectionx=2,y=t0 andoriginalP-unitchart only; no generic/off-axis exhaustion.",
+    "Independent audit and full AS4 classification remain open."
+  ],
+  "seconds": 19.251291171007324
+}

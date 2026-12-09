@@ -1,0 +1,138 @@
+\clearpage
+\section{有限長三の全三十一標準射影}
+\begin{theorem}\label{thm:scalar-quarter-finite-three-projection-geometry}
+六次元二次空間 $U\subset\operatorname{Sym}^2V$ の基点スキームが有限長三なら、
+線形座標変換で、命題\ref{prop:scalar-quarter-finite-three-complement-reduction}の十三補空間模型、
+または以下の十八含 $d$ 旗模型のいずれかに、かつ幾何的型として一意に帰着する。
+各型の模型数は
+\[
+\begin{array}{c|r|r|r}
+\text{平面基点型}&d\notin W&d\in W&\text{計}\\\hline
+\text{三単純点}&3&4&7\\
+\text{二重点と単純点}&5&8&13\\
+\text{曲線的三重点}&3&4&7\\
+\text{平方零三重点}&2&2&4\\\hline
+\text{計}&13&18&31
+\end{array}
+\]
+である。全三十一模型の完全巡回交代係数核は十五次元で、線形制約の階数は五十一である。
+各模型で対称ブロックPfaffianは恒等零ではない。
+この定理は二次射影の幾何的網羅性を述べ、全模型に正則代数が存在するとは主張しない。
+\end{theorem}
+
+含 $d$ 旗の表を定める。平面ネット $N=\langle q_1,q_2,q_3\rangle$ は前命題と同じ順序を使う。
+$\ell\in\langle a,b,c\rangle^*\setminus0$ と $e\in\langle a,b,c\rangle$、$\ell(e)=1$ に対し
+\[
+U(N,\ell;\lambda)=d\ker\ell+kd^2+
+\langle q_1-\lambda_1ed,q_2-\lambda_2ed,q_3-\lambda_3ed\rangle
+\]
+と置く。$\epsilon=0,1$ として、全十八模型は次の表である。
+\[
+\begin{array}{c|c|c|c}
+N\text{ の型}&[\ell_a:\ell_b:\ell_c]&e&\lambda\\\hline
+\text{三単純点}&[1:0:0]&a&(0,0,1)\\
+ &[1:1:0]&a&(0,0,\epsilon)\\
+ &[1:1:1]&a&(0,0,0)\\\hline
+\text{二重点と単純点}&[0:1:0]&b&(0,0,\epsilon)\\
+ &[0:1:1]&b&(0,0,0)\\
+ &[1:0:0]&a&(\epsilon,1,0)\\
+ &[0:0:1]&c&(1,0,0)\\
+ &[1:0:1]&a&(\epsilon,0,0)\\\hline
+\text{曲線的三重点}&[0:0:1]&c&(0,0,0)\\
+ &[0:1:0]&b&(0,0,\epsilon)\\
+ &[1:0:0]&a&(0,0,1)\\\hline
+\text{平方零三重点}&[0:1:0]&b&(0,0,\epsilon)
+\end{array}
+\]
+
+\begin{proof}[方向と全持上げ係数の正規化]
+前命題より基点は一意の平面 $d=0$ を張り、$K=U\cap dV=dW$、$\dim W=3$ である。
+$d\notin W$ は既分類なので、$W=kd+W_2$、$\dim W_2=2$ とする。
+$W_2=\ker\ell$ と書き、$e$ を補元に取ると、$dW$ を法とした全持上げは上式の $\lambda$ となる。
+特に $d^2$ が $K$ に属するため、全三せん断 $x_j\mapsto x_j+u_jd$ が $K$ を保つ。
+
+平面ネットの全安定化群は、三単純点では単項行列、二重点と単純点では
+\[
+a\mapsto\alpha a+ub,\quad b\mapsto\beta b,\quad c\mapsto\gamma c,
+\]
+曲線的点では
+\[
+a\mapsto\alpha a+B b+C c,\quad b\mapsto D b+E c,
+\quad c\mapsto D^2c/\alpha,
+\]
+平方零点では $a\mapsto\alpha a+B b+C c$ と $(b,c)$ 上の全 $\operatorname{GL}_2$ である。
+対角係数は非零とする。最初の三群は前命題の通りで、最後は
+$N=\operatorname{Sym}^2\langle b,c\rangle$ の内在的二平面を保つことから従う。
+
+これらの双対作用で $[\ell]$ は、三単純点で非零座標数一・二・三、
+二重点と単純点で表の五方向、曲線的点で三方向、平方零点で $[0:1:0],[1:0:0]$ の二方向に尽くされる。
+例えば二重点型では $\ell_b\ne0$ なら $u$ で $\ell_a$ を消し、$\ell_c$ の零・非零で二方向、
+$\ell_b=0$ なら $\ell_a,\ell_c$ の非空支持三方向を得る。
+曲線的型は最後の非零座標に従う上三角消去、平方零型は $\operatorname{GL}_2$ と $B,C$ の消去である。
+
+せん断が $\lambda$ に加える全係数の像は、三行三列の勾配行列
+\[
+L_N(\ell)=\bigl(\partial q_i/\partial x_j(\ell)\bigr)_{i,j}
+\]
+の像である。実際、$q_i(x+ud)-q_i(x)$ の $d^2$ 部分は $K$ に入り、
+残る $d$ 一次部分を $dW_2$ で割ると $L_N(\ell)u\,ed$ になる。
+各方向における階数と残る係数は次の通りである。
+\[
+\begin{array}{c|c|c|c}
+N\text{型}&[\ell]&\operatorname{rank}L_N&\text{残係数}\\\hline
+\text{三単純点}&100,110,111&2,2,3&\lambda_3;\lambda_3;\varnothing\\
+\text{二重点型}&010,011,100,001,101&2,3,1,2,2&
+\lambda_3;\varnothing;(\lambda_1,\lambda_2);\lambda_1;\lambda_1\\
+\text{曲線的型}&001,010,100&3,2,1&\varnothing;\lambda_3;(\lambda_2,\lambda_3)\\
+\text{平方零型}&010,100&2,0&\lambda_3;(\lambda_1,\lambda_2,\lambda_3)
+\end{array}
+\]
+ここで $110$ 等は同次座標の略記で、残係数以外は全せん断で零にできる。
+各勾配行列と表示した残係数ベクトルを合わせた行列の階数が三であることも厳密検査する。
+一つの残係数は $d$ のスカラーで零または一にできる。
+二重点型の $100$ では二つの対角指標が独立であり、後述の $\lambda_2\ne0$ 条件の下で
+$(\lambda_1,\lambda_2)=(\epsilon,1)$ となる。
+曲線的型の $100$ では、後述の $\lambda_3\ne0$ の下で $E$ が $\lambda_2$ を消し、
+残りを $\lambda_3=1$ とする。これらは全安定化群の作用であり、残係数の零・非零型は混同されない。
+\end{proof}
+\begin{proof}[長さ四へ増える全境界の除去]
+$\ell$ の点が平面基点の支持にない場合、各基点で $W_2$ のある元が単元になるので、
+$dW_2$ から $d=0$ が従う。従って残係数の全値で基点は元の長さ三である。
+支持に一致する場合だけ、以下の局所計算が必要となる。
+
+三単純点型の $\ell=100$ では $a=1$ の局所環で $b=c=0$、
+$\lambda_3d=d^2=0$ となる。$\lambda_3=0$ はこの点を二重化して全長さ四にするので、$\lambda_3=1$ のみ残る。
+二重点型の $\ell=100$ では $a=1$ とし $c=0$ となり、
+$b^2=\lambda_1d,\lambda_2d=bd=d^2=0$ を得る。
+$\lambda_2\ne0$ なら $d=0$ で元の長さ二の点を保つ。
+$\lambda_2=0$ では $\lambda_1$ の零・非零のいずれでも局所長さ三となり、別の単純点と合わせ全長さ四である。
+二重点型の $\ell=001$ では単純点側が $\lambda_1=0$ で二重化するので $\lambda_1=1$ のみ残る。
+
+曲線的型の $\ell=100$ では $a=1$、$c=b^2$ とし
+\[
+b^3=\lambda_2d,\qquad b^4=\lambda_3d,\qquad bd=d^2=0
+\]
+となる。$\lambda_3\ne0$ なら
+$b^3(1-\lambda_2b/\lambda_3)=0$ より $b^3=d=0$ で、元の長さ三を保つ。
+$\lambda_3=0$ では $\lambda_2$ が零でも非零でも局所長さ四となる。
+平方零型の $\ell=100$ では、$a=1$ の局所関係は
+\[
+b^2=\lambda_1d,\quad bc=\lambda_2d,\quad c^2=\lambda_3d,
+\qquad bd=cd=d^2=0.
+\]
+全 $\lambda=0$ なら極大イデアルが三次元平方零で長さ四、
+非零なら $\mathfrak m^2=kd,\mathfrak m^3=0$ でやはり長さ四となる。従ってこの方向は残らない。
+以上により表の全十八模型が正確に残る。
+
+有限検証では、全三十一模型の四つの標準アフィンchartを有理Gr\"obner基底で検査する。
+各表の被約支持は座標点からなり、基点上ではこれらの非空なchartは交わらない。
+また $a+b+c+d=1$ の一つのアフィンchartでも全支持を覆う。
+そこで得る商環の次元は三で、$d$ は零、$a,b,c$ の評価行列が可逆であることを確認する。
+除去した境界は九標準形の各アフィン長さの和が四、$a,b,c,d$ の評価行列が可逆となり、
+既分類の非退化長さ四へ正確に戻ることも検査する。
+最後に全三十一の原始巡回行列の階数五十一と十五完全核、対称Pfaffian非零を厳密演算で認証する。
+\end{proof}
+線形安定化群、方向軌道、残係数の零・非零と局所スキーム型は内在的なので、三十一型は互いに異なる。
+一点支持の二型の排除は定理\ref{thm:scalar-quarter-finite-three-squarezero-complete}と
+定理\ref{thm:scalar-quarter-finite-three-curvilinear-complete}、二重点と単純点は系\ref{cor:scalar-quarter-finite-three-double-simple-complete}で扱う。
+三単純点の最後の補空間模型は定理\ref{thm:scalar-quarter-finite-three-simple-lambda3-complete}に至る。

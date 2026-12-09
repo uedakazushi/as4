@@ -1,0 +1,28 @@
+\section{共鳴非零座標チャートの三次根還元から仮定を除く}
+\label{sec:quarter-balanced-formI-resonant-Sunit-unconditional-marked-root}
+\begin{theorem}
+前節の全閉係数・元の主Pfaffian単元・階数六候補で $v_4\ne0$ とする。
+$v_4=1$ の座標では、式\eqref{QBGIRSN3}、従って式\eqref{QBGIRSN4}も無条件に必要である。
+さらに $xy\ne1,17$ ならば、式\eqref{QBGIRSN5}と前節のLaurent座標表示・二次必要式も無条件に必要である。
+全十二座標の分母は非零な $H$ の冪だけであり、$v_{11}$ は零であってもよい。
+両スカラー中山符号を含む。
+\end{theorem}
+\begin{proof}
+前節と同じ元の二次式の番号付けで、次の短い恒等式が成立する。
+\[
+  3Q_3-2Q_{12}+\frac32Q_{13}
+      =A-2H(y-2H-C)+2(D+HC).
+ \tag{QBGIRSU1}\label{QBGIRSU1}
+\]
+これは補助模型での一致ではなく、元の三一次核を分母なく表示し、
+$H=(y+2C-v_3)/2$ を入れた全有理数多項式の等式である。
+恒久検証器は元の入力から三式を新規再生成して全係数を照合する。
+前節の無条件の式\eqref{QBGIRSN2}と必要条件 $Q_i=0$ により、
+式\eqref{QBGIRSU1}の右辺は $A-2H(y-2H-C)$ に等しく、左辺は零である。
+従って式\eqref{QBGIRSN3}の仮定を外せる。
+残る結論は、前節の有理数恒等式\eqref{QBGIRSN8}、二小行列式による階数論法、
+元の $Q_1$ の直接代入にそのまま従う。
+これら全てを新しい検証器でも元の入力から再検証する。
+$H\ne0$ は三次式の定数項 $-1$ から従い、$xy+1,H+y,v_{11}$ の反転は一切使わない。
+残る十五Pfaffianの全閉解集合とAS十分性は、この必要な座標還元だけからは結論しない。
+\end{proof}

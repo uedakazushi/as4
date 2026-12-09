@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "scope": "Entire invariant Q11 open front v9!=0: two graded isomorphism classes B0,B1, all candidates regular.",
+  "exact_necessary_QQ_replay": {
+    "case": "v9one_all_primitive",
+    "singular_version": "4.4.1",
+    "script_sha256": "f7cbd82ab7d8c15e087ab1cbb9e289cb2da1a1d144a27cca686dcc9e734da0dd",
+    "script": "certificates/scalar_quarter_zero_commutators_line_Q11_open_complete/v9one_all_primitive.sing"
+  },
+  "candidate_parameters": [
+    "q0",
+    "0",
+    "-3*q6/2",
+    "-2*q14*q7 + q6**2/8 - 2*q8",
+    "-2*q7",
+    "-q6*q7",
+    "q6",
+    "q7",
+    "q8",
+    "1",
+    "-q6**2/4 - 2*q8",
+    "q14*q6*q7/2 + 5*q6**3/32 + q6*q8",
+    "0",
+    "-2",
+    "q14",
+    "2",
+    "0"
+  ],
+  "SS_Pfaffian": "(8*q0 - 8*q14*q7**2 + 3*q6**2*q7)/2",
+  "canonical_Q": "q0 - q14*q7**2 + 3*q6**2*q7/8",
+  "diagonal_characters": [
+    [
+      "-2",
+      "3",
+      "-1"
+    ],
+    [
+      "-2",
+      "1",
+      "1"
+    ]
+  ],
+  "PBW_critical_words": [
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ],
+  "uniform_top_first_flattening_minor": "-1",
+  "full_projection_stabilizer": "Matrix([[A, 0, -A*beta/B, 0], [beta, B, vv, ww], [0, 0, A**2/B, 0], [0, 0, E, F]])",
+  "full_isomorphism_condition": "beta=vv=ww=0,F=B^3/A^2,E arbitrary; lamprime=lam*(B/A)^4",
+  "Aut_B0": "Gm^2 semidirect Ga; torus acts on normalized shear with weight (B/A)^4",
+  "Aut_B1": "Gm x mu4 x Ga",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "The v9=0 front of Q11 is not classified by this theorem.",
+    "Other projections and global AS4 goal remain incomplete."
+  ]
+}

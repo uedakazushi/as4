@@ -1,0 +1,3 @@
+import json,sympy as s,itertools
+from pathlib import Path
+x,y=s.symbols('x y');t=s.symbols('t:7');old=s.Matrix(next(q for q in json.load(open('certificates/scalar_quarter_four_point_projection_kernels_certificate.json'))['all10_support_charts']if q['case']=='six')['B']).subs(y,x+1);B=s.Matrix(json.load(open('work/284_six_line_family.json'))['B']);eq=[old[i,j]-B[i,j]for i,j in itertools.combinations(range(5),2)];sol=next(iter(s.linsolve(eq,t)));assert all(s.cancel(q.subs(dict(zip(t,sol)),simultaneous=True))==0 for q in eq);assert (old.subs(dict(zip(t,sol)),simultaneous=True)-B).applyfunc(s.cancel)==s.zeros(11);print('old coefficients',list(sol),flush=True);Path('work/284_six_line_source.json').write_text(json.dumps({'old_coefficients':list(map(str,sol))},indent=2)+'\n')

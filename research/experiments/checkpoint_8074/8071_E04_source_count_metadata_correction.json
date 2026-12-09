@@ -1,0 +1,9 @@
+{
+  "status": "PASS_DESCRIPTOR_SOURCE_COUNT_MATCHES_ACTUAL_PRODUCER_AND_COMPLETE_RAW_RESTORATION",
+  "utc": "2026-11-07T01:28:55.844208+00:00",
+  "descriptor": "work/8070_zero_auxiliary_unit_E04_complete_source_image.json",
+  "old_sources": 680,
+  "correct_sources": 679,
+  "actual_RAW_and_literal_ops_and_P_V_W_unchanged": true,
+  "reason": "Copied source count constant was 680; running producer and verifier/restorer require and actually preserve 679. Source code corrected for later runs; this repairs only the already-loaded worker metadata after it writes the descriptor."
+}

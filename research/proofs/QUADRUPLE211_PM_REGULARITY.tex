@@ -1,0 +1,131 @@
+\section{四重固有値$\pm1$・Jordan211の全正則部分}\label{sec:quadruple211-pm-regularity}
+$Nx_1=x_0$とし、前節と同様に$a=x_0,u=x_1,b=x_2,c=x_3$と書く。
+以下の座標は各固有値の全不変候補を辞書式の独立語で座標化したものである。
+$\lambda=1$では32係数、$\lambda=-1$では34係数を持ち、全語順は検証証明書に保存した。
+両符号で共通の主要座標は
+\[
+ \begin{gathered}
+c_3=[0011],\quad c_4=[0012],\quad c_5=[0013],\\
+c_6=[0021],\quad c_9=[0031],\quad c_{12}=[0122],\quad c_{13}=[0123],\\
+c_{14}=[0132],\quad c_{15}=[0133],\quad c_{18}=[0213]
+\end{gathered}
+\]
+である。$\lambda=1$の場合だけ、$c_0=[0001]$も最高重み係数となる。
+
+\begin{theorem}\label{thm:quadruple211-pm-regularity}
+$\lambda=\pm1$、Jordan型$(2,1,1)$の全対象は、単冪部分をねじり解除した候補$f$について
+\[
+ c_3=0,\qquad c_{18}\ne0,\qquad \operatorname{rank}F(f)=6
+\]
+となるもの全てで尽くされる。この三条件は所定のAS正則性の必要十分条件である。
+従って前二節と合わせ、四重固有値のJordan211全四固有値について全正則部分が判定できる。
+$\lambda=\pm1$での全同型軌道は、さらに中心化群の作用を分類する課題として残る。
+\end{theorem}
+
+\begin{proof}
+$u$だけの重みを1とする。重み2部分は$c_3$だけであり、対応する収縮は$a^2$の倍数となる。
+平方関係の排除から$c_3=0$である。
+残る最高重み1のflatteningは、$K=\langle a,b,c\rangle$として
+$K^{\otimes2}$と$Ku+uK$の間の$9\times6$行列$H$およびその転置からなる。
+従って$\operatorname{rank}H\le3$であり、$H$の列は実際の関係である。
+
+\[
+ M=\begin{pmatrix}c_{12}&c_{13}\\c_{14}&c_{15}\end{pmatrix},\qquad s=c_{18}
+\]
+と置く。行$ab,ac,ba,ca$、列$ub,uc,bu,cu$の部分行列$D$は交代行列で、そのPfaffianは
+\[
+ \operatorname{Pf}(D)=\lambda s^2-\det M
+\]
+となる。
+$M\ne0$なら、行$bb,bc,cb,cc$が最初の二列に非零成分を持つので
+$\operatorname{rank}H\ge\operatorname{rank}D+1$である。
+よって$\operatorname{rank}D\le2$で、$\det M=\lambda s^2$となる。
+$M=0$でも$s\ne0$なら$\operatorname{rank}D=4$となって不可能である。
+
+$s=0$の全場合を排除する。
+$M=0$なら$H$の後四列は$a^2$の倍数であり、
+$c_4=c_5=c_6=c_9=0$、$\lambda=1$ではさらに$c_0=0$が従う。
+トップから$u$が消えるため、$k\langle u,b\rangle/(b^2)$という指数増大商を持つ。
+$M$が非零なら階数1であり、合同変換で平方型$\operatorname{diag}(1,0)$、または積型
+$\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$へ移せる。
+
+平方型では$H$の固定三次minorは1であり、全rank3条件は$c_5=c_9=0$となる。
+その像は$\langle a,b\rangle^{\otimes2}$内の三平面なので、対称二次形式のpencilと交わって平方を含む。
+これも排除される。
+
+積型では固定三次minorが$-1$であり、全rank3条件は$c_5=c_6=0$である。
+\[
+ B=b+\lambda c_9a,\qquad C=c-\lambda c_4a,\qquad
+ \kappa=\begin{cases}c_0+2c_4c_9&\lambda=1,\\0&\lambda=-1\end{cases}
+\]
+とすると、$H$の像は三関係
+\[
+ aB,\qquad Ca,\qquad BC+\kappa a^2
+\]
+の空間となる。$a,B,C$は独立である。
+この関係空間を$R_0\subset K^{\otimes2}$と書くと、その三次交差
+\[
+ W_3(R_0)=(R_0\otimes K)\cap(K\otimes R_0)
+\]
+には、全$\kappa$で独立な二つのテンソル
+\[
+ CaB,\qquad aBC+BCa+\kappa a^3
+\]
+が含まれる。例えば後者は
+$a\otimes(BC+\kappa a^2)+B\otimes(Ca)$と
+$(aB)\otimes C+(BC+\kappa a^2)\otimes a$の両方で書ける。
+
+一方、全トップの$a,b,c$による三つの収縮は、$u$を含む三文字への射影が独立である。
+その独立性は$c_0,c_4,c_9$によらない非零定数minorで確認できる。
+これら三収縮は全関係空間$R$の$W_3(R)$に入り、上の二テンソルは$K^{\otimes3}$にあるので独立に加わる。
+従って$\dim W_3(R)\ge5$となる。
+六関係の四生成元二次代数では
+\[
+ \dim A_3=4^3-2\cdot4\cdot6+\dim W_3(R)=16+\dim W_3(R),
+\]
+ゆえに$\dim A_3\ge21>20$で矛盾する。
+この議論は$T(K)/(R_0)$が$A$へ埋め込まれるという仮定を用いず、実際の関係空間とテンソル交差だけを使う。
+以上で$s=0$を全排除した。
+
+$s\ne0$ならトップをスカラー倍して$s=1$とする。
+$\det M=\lambda$であり、$M$の対称部・交代部を分けると、合同変換とトップの再正規化により
+\[
+ M=\begin{pmatrix}0&m\\-\lambda/m&0\end{pmatrix},\quad m\ne0,
+ \qquad\text{または}\qquad
+ M=\begin{pmatrix}1&z\\-z&0\end{pmatrix},\quad z^2=\lambda
+\]
+のいずれかとなる。
+実際、交代部の係数を$z$とすれば対称部の行列式は$\lambda-z^2$である。
+対称部が非退化または零の場合は第一形、階数1の場合は第二形となる。
+
+第一形では$H$の固定三次minorが$m$で、全rank3条件は
+\[
+ c_4=mc_6,\qquad c_5=\lambda c_9/m
+\]
+となる。第二形では固定minorが1で、条件は
+\[
+ c_4=zc_6-c_9,\qquad c_5=zc_9
+\]
+となる。両方とも$c_6,c_9$、および$\lambda=1$の$c_0$を任意に保持する。
+
+これら全最高重みテンソルはflattening階数$(4,6,4)$を持ち、
+行$01,02,03,12,13,23$から、下降二文字$10,20,21,30,31,32$を解く六次minorは$\lambda$である。
+得られる六書換えは$a<u<b<c$について、全て右辺が辞書式で小さい順序付き二文字となる。
+例えば第一形の最初の五式は
+\begin{align*}
+ ua&=au,\\
+ ba&=-\lambda c_9a^2-mab,&bu&=-\lambda c_9au-mub,\\
+ ca&=\lambda c_6a^2-\lambda ac/m,&cu&=\lambda c_6au-\lambda uc/m.
+\end{align*}
+残る$cb$の式も$a^2,ab,ac,bc$のみを右辺に持つ。
+第二形でも最後の式に$b^2$が加わるだけで、同じ順序が使える。
+全係数の書換えと外側flatteningの非零minorは証明書に列挙した。
+その分母と零点は$m$の冪のみである。
+
+全下位係数を戻し、$\operatorname{rank}F=6$とする。
+最高重みの関係空間も六次元なので、全関係空間は上の書換えへの重み付き変形である。
+順序付き三文字20語が張り、四つの独立なトップ収縮が三次syzygyを与える。
+従って三次元数は正確に20で、四Diamond重なりが解決する。
+PBW性から所定のHilbert級数とKoszul性、三つのflatteningから双対Frobenius性を得る。
+これが全条件の十分性を示し、単冪ねじりを戻して元の対象を得る。
+\end{proof}

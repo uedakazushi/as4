@@ -1,0 +1,7 @@
+PERM (0, 1, 2) LOW ['v0', 'v1', 'v6'] V2 v2
+PERM (0, 2, 1) LOW ['-v0', 'v6', 'v1'] V2 v8
+PERM (1, 0, 2) LOW ['v1', 'v0', '-v6'] V2 -v2 - v3
+PERM (1, 2, 0) LOW ['v6', '-v0', '-v1'] V2 -v7 - v8
+PERM (2, 0, 1) LOW ['-v1', '-v6', 'v0'] V2 -v3/2 + v5 - v8
+PERM (2, 1, 0) LOW ['-v6', '-v1', '-v0'] V2 v10 - v2 - v7/2
+ORBITRANK 6 PIVOT (2, 3, 5, 7, 8, 10)

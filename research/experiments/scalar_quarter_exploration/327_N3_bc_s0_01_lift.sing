@@ -1,0 +1,2 @@
+< "work/327_N3_bc_s0_01_data.sing";
+ideal T=H[1]^2,H[3]^2,H[4]^2,H[5]^2,H[6]^2;matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int a,b;for(a=1;a<=nrows(W);a++){for(b=1;b<=ncols(W);b++){if(W[a,b]!=0){write("work/327_N3_bc_s0_01_witness.txt",string(a)+"|"+string(b)+"|"+string(W[a,b]));}}}quit;

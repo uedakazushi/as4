@@ -1,0 +1,146 @@
+\clearpage
+\section{二平方追加Segre型の有限チャートの全正則分類}
+\label{sec:cy-one-commutator-two-squares-finite-regular}
+有限チャートについても、点の右零化関係に適合した双対基底を選ぶと有限Koszul filtrationが得られる。
+本節では全特殊値を含めて正則性を決定し、この対称射影の分類を完成する。
+
+\begin{theorem}\label{thm:cy-two-squares-finite-regular}
+命題\ref{prop:cy-two-squares-cross-open-candidates}の有限チャートを
+\[
+ p=Av-2,\qquad t=8v,\qquad t\ne0
+\]
+で書き換え、$F_-=p(t-1)^2+2$, $F_+=p(t+1)^2+2$と置く。
+目標とするAS正則性の必要十分条件は$F_-F_+\ne0$である。
+正則域は全てCalabi--Yauであり、全同型条件と全次数付き自己同型群は
+\[
+ (p,t)\sim(p,-t),\qquad \operatorname{Aut}_{\mathrm{gr}}(A)=\mathbb G_m
+\]
+である。
+特に$t=\pm1$も除外せず、これらの切片では$p\ne-1/2$が正則性の必要十分条件となる。
+\end{theorem}
+
+\begin{proof}
+まず$F_-F_+\ne0$, $t\ne0$とする。
+計算では$v=t/8$を用い、$A=(p+2)/v$と置く。
+元の関係行列の二次双対において
+\[
+ \alpha=a-b/v,\qquad \chi=c+d/v,\qquad
+ u=a-8b+c+8d,\qquad w=a+8b-c+8d
+\]
+とする。ここで$a,b,c,d$は双対の生成元である。
+$(\alpha,b,\chi,d)$への基底変換は行列式1であり、$v\ne0$の全域で可逆である。
+新基底での$u,w$は
+\[
+ u=\alpha+(v^{-1}-8)b+\chi+(8-v^{-1})d,
+ \qquad
+ w=\alpha+(8+v^{-1})b-\chi+(8+v^{-1})d
+\]
+となる。
+
+この基底で、環
+\[
+ \mathcal O=\mathbb Q[p,v,v^{-1},
+ (p(8v-1)^2+2)^{-1},(p(8v+1)^2+2)^{-1}]
+\]
+の単元だけをpivotとして双対の商を計算する。
+全域で次元列は$(1,4,6,4,1,0)$となり、三つの相補次数の積対合の行列式は
+\[
+ 1/256,\qquad -1/65536,\qquad 1/256
+\]
+である。従って双対は有限Frobeniusである。
+基底変換、全pivot、全商基底と積対合は検証器に保存している。
+
+単純なpivotの選択で$8v-1$が現れる箇所でも、その逆元を仮定しない。
+必要な二つの行結合は
+\begin{gather*}
+ \frac1{v^2}\frac{4v-1}{4v}-\frac1{4v^2}\frac{8v-1}{v}=-\frac1{v^2},\\
+ (128v^3+48v^2)\frac{1-8v}{16v^2}
+ -8v^2\frac{-32v^2-8v+1}{4v^2}=1
+\end{gather*}
+である。係数は全て$\mathcal O$に属し、右辺は単元である。
+後者は一変数多項式のB\'ezout恒等式であり、行を線形結合して追加するだけなので関係空間を変えない。
+この処理により、$t=\pm1$を含めて全てのイデアルの次元を一様に検証できる。
+
+
+次の13個の右イデアルを取る。
+\[
+ \mathcal F=\{0,I_\alpha,I_u,I_\chi,I_w,I_{\alpha b},I_{\chi d},I_{dw},
+ I_{\alpha b\chi},I_{\chi dw},I_{duw},I_{\chi du},I_{\alpha b\chi d}\}.
+\]
+一次元、二次元、三次元、四次元の生成空間に対応するHilbert級数は、それぞれ全域で
+\[
+ t+3t^2+3t^3+t^4,\quad
+ 2t+5t^2+4t^3+t^4,\quad
+ 3t+6t^2+4t^3+t^4,\quad
+ 4t+6t^2+4t^3+t^4
+\]
+である。
+全colonは次の表で与えられる。
+\[
+\begin{array}{c|c|c|c}
+I&J&x&(J:x)\\\hline
+I_\alpha&0&\alpha&I_u\\
+I_u&0&u&I_\chi\\
+I_\chi&0&\chi&I_w\\
+I_w&0&w&I_\alpha\\
+I_{\alpha b}&I_\alpha&b&I_{\alpha b}\\
+I_{\chi d}&I_\chi&d&I_{\chi d}\\
+I_{dw}&I_w&d&I_{dw}\\
+I_{\alpha b\chi}&I_{\alpha b}&\chi&I_{\chi dw}\\
+I_{\chi dw}&I_{dw}&\chi&I_{duw}\\
+I_{duw}&I_{dw}&u&I_{\chi du}\\
+I_{\chi du}&I_{\chi d}&u&I_{\alpha b\chi}\\
+I_{\alpha b\chi d}&I_{\alpha b\chi}&d&I_{\alpha b\chi d}
+\end{array}
+\]
+各行の$I=J+xE$と一次元の増加は、表示された生成空間から直接確認できる。
+右端を$K$として$xK_1\subset J_2$を恒等式で検証し、
+全次数で$\dim K_n=\dim E_n-\dim I_{n+1}+\dim J_{n+1}$を上の表から確認する。
+従って全包含は正確なcolon等式となる。
+補題\ref{lem:finite-right-koszul-filtration}により双対はKoszulであり、
+Frobenius--AS正則双対性から元の代数は要求されるAS正則代数となる。
+所定の反巡回トップからCalabi--Yau性も従う。
+
+次に$F_-=0$を考える。
+$t=1$では$F_-=2$なので、この枝では$t\ne1$であり、
+\[
+ p=-\frac2{(8v-1)^2}
+\]
+と書ける。$\mathbb Q(v)$上の厳密逐次商による次数0から4の次元は
+\[
+ (1,4,10,20,37)
+\]
+となる。従って$288\times256$の次数4の全関係行列の一般階数は219である。
+その係数の分母はこの枝で可逆な量だけなので、分母を払った220次小行列式の恒等消滅により、
+全特殊化で$\dim A_4\ge37$となる。
+要求される35に反し、$F_-=0$の全枝は除外される。
+$t\mapsto-t$で$F_-$と$F_+$が交換されるので、他方も全て除外される。
+二つの枝は$t\ne0$で交わらない。
+実際、$F_+-F_-=4pt$であるから、両者が零なら$p=0$となり$F_\pm=2$に反する。
+
+最後に、有限チャートの全トップの同型は$(A,v)\sim(-A,-v)$であった。
+これは$(p,t)\sim(p,-t)$に一致し、正則域を保存する。
+固定点は$t=0$以外にないので、全次数付き自己同型群はスカラー群となる。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-two-squares-full-projection-complete}
+$U=\langle ac,ad,bc,bd,a^2+c^2\rangle$を対称射影に持つCY一交換子の対象は、次の全範囲に分類される。
+\begin{itemize}
+\item 定理\ref{thm:cy-segre-two-squares-external-complete}の外側交換子の九標準型。
+\item 有限チャートの$(p,t)$族：$t\ne0$, $F_-F_+\ne0$、同型は$(p,t)\sim(p,-t)$。
+\item 無限遠チャートの$e$族：$128e\ne\pm1$、同型は$e\sim-e$。
+\end{itemize}
+これらの範囲は互いに重ならず、全自己同型群は各定理に与えたものである。
+\end{corollary}
+\begin{proof}
+外側交換子の範囲は既に完全分類されている。
+交差成分が非零で$z=0$なら定理\ref{thm:cy-two-squares-zero-corner-excluded}で全排除される。
+$z\ne0$, $st=0$なら定理\ref{thm:cy-two-squares-boundary-excluded}で全排除される。
+残る$stz\ne0$は命題\ref{prop:cy-two-squares-cross-open-candidates}の二チャートに尽くされる。
+その正則性は本定理と定理\ref{thm:cy-two-squares-infinity-regular}で全て決定した。
+交差成分の有無と$z$の零非零は全安定化群で保たれ、二チャート間の非同型性も候補帰着で証明済みである。
+\end{proof}
+
+検証器\texttt{verify\_cy\_one\_commutator\_two\_squares\_finite\_regular.py}は、
+全域の13イデアル・12colon、二つの単元行結合、全例外曲線の四次排除、パラメータ作用を保存する。
+階数四の他の射影との対応は系\ref{cor:cy-one-commutator-rankfour-complete}の表に示す。

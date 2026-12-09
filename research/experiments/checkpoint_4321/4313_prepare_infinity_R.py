@@ -1,0 +1,2 @@
+from pathlib import Path
+s=Path('work/4271_ad_chart_semilocal_run.py').read_text();s=s.replace('F=NativeQuadraticFunctionField(H,lh(fb2))','projective_scale=nn**3+3\n    F=NativeQuadraticFunctionField(H,lh(projective_scale**2*fb2))');s=s.replace('ff=F.generator;x=','ff=F.generator/lf(lh(projective_scale));x=');s=s.replace('    C=[[zero]*12 for _ in range(12)]','    V=[lf(lh(projective_scale))*v for v in V]\n    C=[[zero]*12 for _ in range(12)]');s=s.replace("'4271_","'4313_");Path('work/4313_R_infinity_semilocal.py').write_text(s)

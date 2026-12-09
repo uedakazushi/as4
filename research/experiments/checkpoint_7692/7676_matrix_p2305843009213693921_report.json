@@ -1,0 +1,24 @@
+{
+  "status": "PASS_FIXED_KAPPA5_FINITE_FIELD_UNIVARIATE_POLYNOMIAL_MATRIX_STRICT_FULL_PARENT_AND_OPERATORS_RAW",
+  "prime": 2305843009213693921,
+  "specialization_kappa": 5,
+  "rows": 142,
+  "sources": 634,
+  "targets": 3,
+  "nonzero_sources_in_this_finite_field": 634,
+  "target_nonzero_rows": [
+    142,
+    142,
+    142
+  ],
+  "input_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "input_raw_bytes": 6085680111,
+  "actual_input_cells": 164567,
+  "selected_input_cells": 89631,
+  "maximum_polynomial_degree": 43,
+  "output_raw_sha256": "55798b20c27bc185da2b752d2736a7e212904019762dcc15a7ce25057a53ffc2",
+  "output_raw_bytes": 27536040,
+  "column_known_unit_scales_recorded": true,
+  "seconds": 87.0258,
+  "scope": "Finite-field matrix only. Each output column is the fixed-kappa two-source expression multiplied by its recorded known-SF unit. No unknown numerator inverted, characteristic-zero source membership or AS classification asserted."
+}

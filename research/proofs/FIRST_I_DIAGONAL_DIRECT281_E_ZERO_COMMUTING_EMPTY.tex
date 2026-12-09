@@ -1,0 +1,38 @@
+\subsection{可換な内在親における閉部分 $E=0$ の全排除}
+\label{subsec:first-i-diagonal-direct281-e-zero-commuting-empty}
+
+節\ref{thm:first-I-global-beta-unit-Q-P-affine-three-phase}の非例外対角親で
+$ve=ev$、従って $k=0$ とする。物理座標を
+$s=u^2$, $r=uA$, $\ell=u(A+C)+1$ とし、
+\[
+ M=nr-r^2-r-1,\qquad B=nsr-s^2-sr-r^2,\qquad
+ E=(s-r)M+r(s-1)\ell
+\]
+とおく。このとき元 AS 点では $E\ne0$ である。
+
+$E=0$ とすれば $r(s-1)$ は単元なので
+$\ell=-(s-r)M/(r(s-1))$ である。
+$A=r/u$, $C=(\ell-r-1)/u$ とこの式を第230版の元十五行と主
+Pfaffian の一次因子へ代入する。行ごとに一つの $u$ の冪を払い、
+残る偶数冪を $s$ によって表す。主 Pfaffian の一次因子の全係数は
+\[
+     (r-1)^2(s-r)M^2 B
+\]
+で割り切れるため、$r-1,s-r,M,B$ は元 AS 上の単元である。
+共通単元を除いた同じ一次因子は
+\[
+ r(s^2-1)x_0+s(r+1)x_1+\tfrac12(4sr+s+r^2-2r)b
+\]
+となる。この計算は $n,u,A,C$ の特殊化を追加しない。
+
+各元二次式についても上記の分母と既証単元だけを除き、物理単元
+$b=1$ に正規化する。$\mathbb Q[n,s,r,x_0,x_1,x_2]$ で
+$s,r,s-1,s+1,n,n-1,n+1,n-3,r-1,s-r,M,B$ を可逆にする。
+\path{certificates/first_I_diagonal_direct281_e_zero_commuting_empty.json.gz}
+はこの環で、元十五式のうち十四個を出発点として
+座標による乗算五十五回、整数線形結合百九回、上記単元による整除百一回を指定する。
+各段で非零有理数による原始化を施したとき、最後の多項式は $-1$ である。
+\path{code/verify_first_I_diagonal_direct281_e_zero_commuting_empty.py}
+は固定された元行と主 Pfaffian から全単元、全親代入と全二百七十九段を
+有理多項式演算で再生する。従って元の必要イデアルは単位イデアルである。
+$s=u^2$ の両根を保持し、負の中山符号は既証の共役で得られる。

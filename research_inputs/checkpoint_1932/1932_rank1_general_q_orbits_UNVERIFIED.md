@@ -1,0 +1,11 @@
+# General q over the balanced rank-one U0: derivation awaiting exact audit
+
+U0=<ab,ad,b²-a²,bc,bd-ac>. Its saturated base is the line a=b=0: on that line the three linear normal constraints ad,bc,bd-ac have rank2 everywhere. Thus q=x a²+y ac+u c²+v cd+w d² gives exactly2reducedbasepoints iff uw-v²/4!=0. The quotient basis is a²,ac,c²,cd,d².
+
+Proposed FULL stabilizer of U0: let T inGO2 for the form a²+b², and let mu!=0,eta arbitrary. Then (a,b)'=T(a,b), (c,d)'=mu*T(c,d)+eta*T(a,b). Necessity: the base line preservesS, U0∩S²S is the trace-zero net, mixedU0 is the kernel of the pairing ac+bd, so T^tV scalarI and T^tL scalarI. Since T is conformalorthogonal this gives the formula. Must audit all coefficients/invertibility, not yet a permanent theorem.
+
+Write trace tau=u+w. Apart from the common GO2 scale rho, the action is x'=x+eta*y+eta²tau, y'=mu*(y+2eta*tau), binaryQ'=mu²*TQT^t/rho. If tau!=0, eta=-y/(2tau) kills y and leaves x-y²/(4tau), which can be normalized0or1. Distinct binary eigenvalues give q=c²+lambda*d²+chi*a² with lambda nonzero andnot+/-1,chi0or1; lambda~inverse. Scalar binaryQ gives q=c²+d²+chi*a². Nonsemisimple nonzero repeated eigenvalue gives q=2c²+2i cd+chi*a². This last case can be represented overQQ after b->i b,d->i d: U0plus=<ab,ad,a²+b²,bc,bd+ac>, q=c²-cd+chi*a² (rescaling forchi1). NEEDaudit coverage and full maps before theorem.
+
+If tau0, Q is nondegenerate traceless symmetric and hence GO2-diagonalizable with eigenvalues+/-nonzero, so normalize qbinary=cd. Then q=cd+x a²+y ac. If y!=0, eta removesx,mu normalizesy ->q=cd+ac. If y0,x!=0,mu² normalizesx ->q=cd+a². Else q=cd. This3case cover should suffice to extend the newrankoneclassification to ALLtraceless q, once audited. qcd is now fullyASclassified. qcd+ac: 1929 freshQQsample fullkernel12 andsaturatedfullquarticidealUNIT. qcd+a²: rank6properbut1931 all4branches containactual(a+/-ib)². Need permanent strict necessity andallbranches proof, thenalltracelessASobjects reduce toqcd.
+
+1929 samples: cd+ac unit; c²+d²+a² unit; c²+2d²+a² timedout60sec (notexclusion). c²+2d² andc²+d² proper complicatedGB; noASclaim yet. Allkernel12. DoNOTrerun identical60s diagonal-square1. Full rank6 graph for genericdiagonal may have actualsquarebadcomponent andgenuineAScomponent; use module/structure, nothugeGBloops. No result yet for Jordan0/1.

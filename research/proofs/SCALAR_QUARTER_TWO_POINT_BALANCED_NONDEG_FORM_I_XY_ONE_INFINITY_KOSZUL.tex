@@ -1,0 +1,37 @@
+\section{構成点が無限遠へ移る二枝のAS正則性}
+\label{sec:quarter-balanced-formI-xyone-infinity-koszul}
+\begin{theorem}
+第一形式の $t=0,xy=1$ において、$q=x^3=-1/9,-25$ の各固定射影上には、
+$v_{11}=0$ に二つの相異なる構成Koszul AS点が存在する。
+それぞれ従来の $R$ 表示の $n^3=-3$、$B$ 表示の $n^3=-5$ から得られる。
+この命題だけでは各係数の元候補全体のAS判定を主張しない。
+\end{theorem}
+\begin{proof}
+従来の構成係数体で $g=n^3+3$（$R$）または $g=n^3+5$（$B$）とし、
+\[
+ \overline V=gV,\qquad \overline f=gf,\qquad
+ \overline f^{\,2}=g^2 f^2
+ \tag{QBGIXU1}\label{QBGIXU1}
+\]
+を新しい表示に用いる。元の行列は $C(\overline V)=gC(V)$、
+四次テンソルも $\overline W=gW$ である。
+各 $g=0$ の全根で、元の行列・Gaussian枠・関係式の係数はこの表示で正則になる。
+\[
+\begin{array}{c|c|c|c}
+ &\overline v_4&\overline f^{\,2}&\overline v_{11}\\\hline
+ R,\ n^3=-3&1/2&-n^4/8&0\\
+ B,\ n^3=-5&-1&n^2/8&0
+\end{array}
+ \tag{QBGIXU2}\label{QBGIXU2}
+\]
+であり、各行は二つの相異なる点を与える。
+主Pfaffianのノルムが各 $g$ と互いに素であることを、再構成した元の行列から直接確認する。
+従って両点とも $P$ 単元・階数六である。
+
+補助点には $a+d=1$ の座標を用い、元の関係式から四周期と補助二次係数代数を作り直す。
+点と全係数は各 $g=0$ の全根で正則である。
+十一イデアルの全コロン等式を検証し、各表示で百九十七個ずつの逆元ノルムが全根で単元であることを確認する。
+今回は非単元小行列式の棄却はどちらも零個である。
+点・ノルムの全係数表と、元の全二百五十六巡回成分も文字通り再検証する。
+有限自由係数代数から剰余体への特殊化により、各幾何学的点のKoszul AS正則性を得る。
+\end{proof}

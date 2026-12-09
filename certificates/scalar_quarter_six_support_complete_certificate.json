@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Complete classification of the full six-edge support for scalar Nakayama +/-i and c1 with four independent base points; all seven coefficients and every parameter value.",
+  "eight_variable_minor": "-2048*x*y**2",
+  "three_constraint_minor": "-I*(y - 1)**3/y",
+  "full_kernel_constraints": [
+    "x*(y - 1)*(x*z5 + y*z6 + z4) + (-x + y)*(x*z2 + y*z3 + z1)",
+    "(-x + y)*(-y*z9 + z2 + z5) + (y - 1)*(-y*z8 + z1 + z4)",
+    "x*z8*(y - 1) + z1*(1 - x) + z3*(-x + y)"
+  ],
+  "pfaffian_count": 165,
+  "identity_count": 15,
+  "linear_annihilators": [
+    "z1",
+    "z2",
+    "z3",
+    "z5",
+    "z9"
+  ],
+  "known_multipliers": [
+    "x**2*y*(x - 1)**4*(x - y)**3*(y - 1)**2*(x - y - 1)*(x + y - 1)",
+    "x**2*y*(x - 1)**3*(x - y)**3*(y - 1)**3*(x - y - 1)*(x + y - 1)/3",
+    "x**2*(x - 1)**3*(x - y)**2*(y - 1)**3*(x - y - 1)*(x + y - 1)/32"
+  ],
+  "extra_factor_degrees": [
+    6,
+    6,
+    20
+  ],
+  "parameter_cover_identity": "P^2 = A1 F1 + A2 F2 + A3 F3, P=x*y*(x-1)*(y-1)*(x-y)",
+  "all_cubic_projection_actions": [
+    {
+      "source_cubic": 0,
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "column_scales": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "target_parameters": [
+        "x",
+        "y"
+      ],
+      "projection_determinant": "1",
+      "open_locus_ratio": "1"
+    },
+    {
+      "source_cubic": 1,
+      "permutation": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "column_scales": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "target_parameters": [
+        "y",
+        "x"
+      ],
+      "projection_determinant": "1",
+      "open_locus_ratio": "-1"
+    },
+    {
+      "source_cubic": 2,
+      "permutation": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "column_scales": [
+        "1",
+        "x",
+        "x",
+        "x"
+      ],
+      "target_parameters": [
+        "y/x",
+        "1/x"
+      ],
+      "projection_determinant": "x**8",
+      "open_locus_ratio": "x**(-9)"
+    },
+    {
+      "source_cubic": 3,
+      "permutation": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "column_scales": [
+        "1",
+        "1",
+        "1",
+        "x"
+      ],
+      "target_parameters": [
+        "y/x",
+        "1/x"
+      ],
+      "projection_determinant": "x**3",
+      "open_locus_ratio": "x**(-9)"
+    },
+    {
+      "source_cubic": 4,
+      "permutation": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "column_scales": [
+        "1/x",
+        "1",
+        "1/x",
+        "1"
+      ],
+      "target_parameters": [
+        "y",
+        "x"
+      ],
+      "projection_determinant": "x**(-5)",
+      "open_locus_ratio": "-1"
+    },
+    {
+      "source_cubic": 5,
+      "permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "column_scales": [
+        "1/y",
+        "1/y",
+        "1",
+        "1"
+      ],
+      "target_parameters": [
+        "x",
+        "y"
+      ],
+      "projection_determinant": "y**(-5)",
+      "open_locus_ratio": "1"
+    }
+  ],
+  "necessary_parameter_locus": "(y-x-1)*(x-y-1)*(x+y-1)=0; matching diagonals excluded separately",
+  "classification": "Exactly A_x from284/293 with x!=0,1,-1, transported across the three additive loci.",
+  "ordinary_isomorphism": "xprime=x or 1/x; u=x+1/x in k minus {-2,2}",
+  "graded_automorphisms": "Identity component Gm and four components for every full-six regular member.",
+  "limitations": [
+    "Other c1 base configurations, c0 and the remaining global spectra remain open.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

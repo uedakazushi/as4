@@ -1,0 +1,15 @@
+{
+  "case": "binary_scalar_square0",
+  "singular_version": "4.4.1",
+  "script_sha256": "9574d33c611fb27afc6f4aa36e95cc739488354508ae75e45f98ef9e25cf951e",
+  "script": "certificates/scalar_quarter_Kronecker_samples_discovery/binary_scalar_square0.sing",
+  "computed_unit": false,
+  "GB": "\nv3+v7+2*v10,\nv0-v1-4*v9,\nv10,\nv7,\nv6,\nv4-v6,\nv1*v2^2*v11*h+4*v1*v2*v5*v11*h+4*v1*v5^2*v11*h+6*v2^2*v9*v11*h+16*v2*v5*v9*v11*h+8*v5^2*v9*v11*h-4*v1*v9^2*v11*h-8*v9^3*v11*h-v2-2*v5,\nv2*v8+2*v5*v8+2*v9*v11,\nv1^2*v2*v11^2*h+2*v1^2*v5*v11^2*h-2*v2^2*v5*v11^2*h-4*v2*v5^2*v11^2*h+8*v1*v2*v9*v11^2*h+16*v1*v5*v9*v11^2*h+16*v2*v9^2*v11^2*h+24*v5*v9^2*v11^2*h-v5*v8-v1*v11-3*v9*v11,\n2*v1*v8*v9*h+4*v8*v9^2*h+v1*v2*v11*h+2*v1*v5*v11*h+6*v2*v9*v11*h+4*v5*v9*v11*h-1,\n4*v5*v8*v9-v2^2*v11-2*v2*v5*v11+4*v1*v9*v11+12*v9^2*v11,\n2*v5*v8^2+2*v1*v8*v11+6*v8*v9*v11+v2*v11^2,\nv2^3+4*v2^2*v5+4*v2*v5^2-4*v1*v2*v9-8*v1*v5*v9-12*v2*v9^2-16*v5*v9^2,\n4*v1^2*v9*v11*h+4*v2^2*v9*v11*h+16*v1*v9^2*v11*h+16*v9^3*v11*h-v2\n",
+  "primitive_quartic_count": 492,
+  "unit": false,
+  "substitutions": {},
+  "necessary_targets": [],
+  "name": "binary_scalar_square0",
+  "extra": "c**2 + d**2",
+  "kernel_dimension": 12
+}

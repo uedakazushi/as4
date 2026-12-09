@@ -1,0 +1,34 @@
+{
+  "status": "PASS_FORM_I_GENERIC_THREE_PARAMETER_CONSTRUCTED_KOSZUL_AS4_FAMILY",
+  "input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "scope": "Constructed Koszul AS4 family at geometric generic first-form projection Q=b²+c²+x*a²+y*ac+t*bc; twelve distinct constructed isomorphism classes per fixed generic projection and Nakayama sign; all graded Aut=Gm. No ambient exhaustion/all closed AS claim.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "search_performed_priority_unconfirmed",
+  "fresh_generic_cyclic_rank": 54,
+  "native_original_cyclic_QQ_identities": 6144,
+  "global_kernel_free_minor": "1",
+  "free_parameters": [
+    "h",
+    "y",
+    "t"
+  ],
+  "cubic_cover_degree": 3,
+  "relative_two_quadric_cover_degree": 4,
+  "full_original_QQ_border_Pfaffians": 15,
+  "all_four_closed_special_fibers_match_known_AS_seeds": true,
+  "finite_flat_etale_near_h1_y0_t0": true,
+  "generic_P_unit_by_exact_special_norm": true,
+  "fixed_generic_projection_constructed_AS_classes_per_sign": 12,
+  "generic_graded_Aut": "Gm",
+  "generic_AS_argument": "FiniteetaleapolarFrobenius14641, all4specialASseeds, degreewisebarsemicontinuity givesallgeometricgenericKoszul branches; cubicbasechange gives12 peroriginalprojection. NoallclosedASclaim.",
+  "limitations": [
+    "No first-form ambient candidate exhaustion.",
+    "No assertion of AS at every closed parameter or a common closed Koszul open.",
+    "Full cross-projection within-family isomorphism formulas not yet derived here.",
+    "Global AS4 classification, independent audit and novelty remain open."
+  ],
+  "strict_Singular_source_sha256": "d359c46448e1c110fd364e737876f0caf3f635510d0e7e3c41e3bebb40f296de",
+  "strict_Singular_stdout_sha256": "38e218214abee4bc0dc810b8fed0674fe49ab7cfe727baf515f4bb70dd4dea81",
+  "seconds": 149.2090459939791
+}

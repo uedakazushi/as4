@@ -1,0 +1,23 @@
+EXACT_TWO_STAGE_PFAFFIAN_HYPERPLANE_PASS
+SIMPLE_FULL_ATLAS_EXACT_PASS lowzero_v2one
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_finite_three_simple_full_flag_reduction.py", line 44, in <module>
+    if j>=2:chart('off'+str(k),{0:1,1:1+sv[6],**{a:0 for a in off[:j]},k:1})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/verify_scalar_quarter_finite_three_simple_full_flag_reduction.py", line 41, in chart
+    pf=sub(P);items=[str(p).replace('**','^')for p in polys.values()]+['h*('+str(pf).replace('**','^')+')-1'];variables=[str(x)for j,x in enumerate(sv)if j not in su]+['h'];script='ring r=0,('+','.join(variables)+'),dp;ideal J='+','.join(items)+';ideal G=slimgb(J);if(reduce(poly(1),G)!=0){ERROR("Unit expected");}ideal RED=reduce(J,G);for(int j=1;j<=ncols(RED);j++){if(RED[j]!=0){ERROR("Original");}}print("SIMPLE_FULL_ATLAS_EXACT_PASS");quit;';r=replay(script,name,subdir='finite_three_simple_full_flag_atlas',marker='SIMPLE_FULL_ATLAS_EXACT_PASS',timeout=30);r['substitutions']={str(j):str(co)for j,co in su.items()};reports.append(r)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/scalar_quarter_nonreduced_211_cas.py", line 16, in replay
+    path=Path(folder)/'input.sing';path.write_text(script);result=subprocess.run([singular,'-q',str(path)],env=env,text=True,capture_output=True,timeout=timeout,preexec_fn=limit)
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-e4pzlqmq/input.sing']' timed out after 30 seconds

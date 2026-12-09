@@ -1,0 +1,100 @@
+\clearpage
+\section{八次まで一致する非Koszul例と列四乗境界}\label{sec:cy-rankthree-late-obstruction}
+二次中心の積に一次係数の関係がないことも、正則性の十分条件にはならない。
+本節では、Hilbert次元が八次まで正則対象と一致する明示例によってこの点を示す。
+
+\begin{proposition}\label{prop:cy-rankthree-column-fourth-power}
+二重斉次式$\Phi$のある列点$(\xi:\eta)\in\mathbb P^1$での評価が、
+零または行の一次式の四乗の定数倍であるとする。
+このとき対応する代数は指数増大し、本研究のAS正則対象ではない。
+\end{proposition}
+\begin{proof}
+列点を$(1:0)$へ移し、行変換によって評価された四次式を$0$または$s^4$とする。
+零の場合は補題\ref{lem:cy-rankthree-common-column-root}の自由代数商を得る。
+非零の場合、五つの行列の左上成分は$(1,0,0,0,0)$に正規化できる。
+そこで$b=d=0$とすると、三つの交換子は全て消え、
+三つの対称関係の像は$a^2,0,0$となる。
+従って
+\[
+ A\twoheadrightarrow k\langle a,c\rangle/(a^2)
+\]
+という全射がある。この単項式代数の基底は連続した$a$を含まない語であり、
+次数$n$の次元$F_n$は$F_0=1,F_1=2,F_n=F_{n-1}+F_{n-2}$を満たす。
+そのHilbert級数は$(1+t)/(1-t-t^2)$なので、指数増大する。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-rankthree-first-jump-nine}
+外積階数三・列係数階数三で、以下を全て満たす非Koszul候補が存在する。
+\begin{enumerate}
+\item $\mathcal T$の階数は四、トップのflattening階数は$4,6,4$である。
+\item 二次双対$E$はHilbert級数$(1+t)^4$のgraded-symmetric Frobenius代数である。
+\item 対称な二次中心の基底と四生成元との八つの積は、三次で独立である。
+\item $0\le n\le8$では$\dim A_n=\binom{n+3}{3}$であるが、
+$\dim A_9=230>220$である。
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+五つの列行列を
+\[
+ M_i=\begin{pmatrix}f_i&h_i\\h_i&g_i\end{pmatrix},\qquad
+ f=(1,0,0,0,0),\quad h=(1,2,3,5,7),\quad g=(2,1,5,3,11)
+\]
+で与える。$f,h,g$の独立性、$\operatorname{rank}\mathcal T=4$、
+および巡回トップの三flattening階数は有理数上で直接検証できる。
+列点$(1:0)$で$\Phi=s^4$となるので、前命題から独立に指数増大が分かる。
+例えば全射先の十三次元数は610であり、
+\[
+ \dim A_{13}\ge610>\binom{16}{3}=560
+\]
+という下界も得られる。
+
+二次双対の十関係を直交補から求め、元の全関係行列で計算すると、
+次数$0,\ldots,5$の次元は$1,4,6,4,1,0$となる。
+次数一生成性により、それ以降も零である。
+得られた基底で、三つの相補次数の積対合の行列式は順に
+\[
+ \frac{2116}{14641},\qquad -\frac{64}{1771561},\qquad
+ \frac{2116}{14641}
+\]
+となる。いずれも非零であり、逆積との符号もgraded-symmetricトレースの条件を満たす。
+
+対称な二次中心の基底は、対称持上げを用いて
+\[
+ z_1=a^2,\qquad
+ z_2=\frac92ab-3(ad+bc)+2cd
+\]
+と取れる。定理\ref{thm:cy-rankthree-central-prolongation}で二次元と分かり、
+この二元の独立性と中心性を元の三次関係行列でも確認した。
+$z_i a,z_i b,z_i c,z_i d$の八列は階数八である。
+
+最後に$A$のHilbert次元を有理数上で厳密に求める。
+各段階で完全な商表示
+\[
+ A_n\cong(A_{n-1}\otimes V)/
+       \operatorname{im}(A_{n-2}\otimes R)
+\]
+を使う。前段階の商基底への乗法座標から全ての関係列を生成し、
+有理数の行基本変形で次の商基底を得る。
+各座標写像が全関係を消すことと、自由列上で恒等行列になることを確認するため、
+これは低次数の近似ではなく、帰納的な厳密商計算である。
+結果は
+\[
+ \begin{array}{c|rrrrrrrrrr}
+ n&0&1&2&3&4&5&6&7&8&9\\\hline
+ \dim A_n&1&4&10&20&35&56&84&120&165&230
+ \end{array}
+\]
+となる。九次の商計算は$720\times660$行列の階数430で証明される。
+別方式の照合として、五次の元の$1536\times1024$関係行列の階数968も確認した。
+全ての商行列の大きさ、階数、自由列、双対の基底と対合は証明書に記録する。
+
+もし$A$または$E$がKoszulなら、双対Hilbert級数の積公式から
+$H_A(t)=(1-t)^{-4}$となるため、九次の値に矛盾する。
+これで全主張を得る。
+\end{proof}
+
+ここで最初に九次で差が出るというのはHilbert次元についての主張であり、
+非対角Torの最初の非零次数を特定したものではない。
+また、八次までの検査が不十分であることは、有限な一般判定が存在しないという証明ではない。
+文献\cite[Question 2.13]{BILN}の有限判定問題も、本節では解決していない。
+独立監査と新規性の調査は未了である。

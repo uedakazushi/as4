@@ -1,0 +1,5 @@
+ring r=0,(v10,v14,v17,h),dp;
+ideal J=1,v14,v14^2 + 4,v10,v10*v14,v14^2,v10*v14^2 + 4*v10,v14^3 + 4*v14,h*(-v14)-1;
+ideal G=slimgb(J);
+if(size(G)!=1){ERROR("Unit basis expected");}if(G[1]!=1){ERROR("Unit polynomial expected");}
+ideal ORIG=reduce(J,G);for(int k=1;k<=ncols(ORIG);k++){if(ORIG[k]!=0){ERROR("Input reduction failed");}}print("PLANAR_SIMPLE4_EXACT_REPLAY_PASS");quit;

@@ -1,0 +1,27 @@
+{
+  "status": "PASS_FRESH_ORIGINAL1665_SOURCES_AND_TARGETS_INVARIANT_DESCENT_AND_LITERAL304_BASIS_BRIDGE",
+  "original_sources": 1665,
+  "all_original_targets_checked": 3,
+  "descended_targets": [
+    1666,
+    1667
+  ],
+  "all_exported_coefficients_checked": 628990,
+  "nonzero_rational_column_scalings": 1667,
+  "all_global_N_mu6_weights_checked": true,
+  "all_source_and_target_Laurent_monomial_descent_checked": true,
+  "actual_selected_basis_columns_literal_equal_reference": 306,
+  "residual_source_columns": 837,
+  "residual_rows": 494,
+  "reflection_P_invariant": true,
+  "reflection_L2_to_L0_half": true,
+  "source_hashes": {
+    "work/3892_global_augmented_M4_data.json.gz": "82df8a8231e31626ff2fb99bc0b35bd6e68602d889bac61abaa73f9d6b846b45",
+    "work/4168_global_invariant_M4_ZZ.bin": "868dab7b6844d6653ec0adf167403d96a88ee0a501aa46028682b6ca06dee95c",
+    "work/4177_global_invariant_primitive_state.bin": "79a6166c81bffb5a799db0884cbaa91a5baffa8ef4f45136f339806ca2fa4549",
+    "work/4179_global_reconstruction_basis.bin": "e5a8087041ce34575493ede9c4fa3382fb3a1b4851248267cf88a10fd16425d5",
+    "work/4186_all828_pivots.txt": "79a25b6ae715c6945ba004653309a4bc5f32b22b0c31c32471fac2c797a0eef8"
+  },
+  "limitations": "Needs the independently fresh828 prefix comparison and all494 residual row identities; not by itself a membership proof.",
+  "seconds": 36.84546754998155
+}

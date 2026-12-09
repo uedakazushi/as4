@@ -1,0 +1,63 @@
+\subsection{差射影の交差する二親における共鳴と片側積の排除}
+\label{subsec:scalar-quarter-b2s-intersecting-one-sided}
+第\ref{subsec:scalar-quarter-b2s-difference-nil-planes}節の差射影で二つの親平面が交わるとする。
+巡回符号を $i$ とし、共通な一次元空間の生成元を $E$ とする。比率を射影的に
+$zE=\rho Ez$, $wE=\sigma Ew$ と書く。両方とも $i$ と異なるなら、任意の対象において
+\[
+                         \rho,\sigma\in k^\times,\qquad \rho\sigma=i .
+\]
+逆符号にはすべての係数を共役する。
+
+\begin{proof}
+各親は二標識の平面と異なり、$H=\langle z,w,E\rangle$ は三次元である。
+共通元の水平成分を $px+qy$ とし、$H$ 上の水平座標を $s$ と取る。
+第\ref{subsec:quarter-two-point-b2s-marked-reduction}節の六つの対称射影を $H$ に制限すると
+最初の五つは $s^2,s(z+w),s(z-w)$ を張る。実際 $pq\ne0$ なら最初、第二、第四の式で足り、
+$p=0$ では第三、第四、第五、$q=0$ では最初、第二、第五を使える。
+最後の式はさらに $-4zw$ の項を持つ。従って二次縮約代数の $HH$ は少なくとも四次元で、
+六次元交代空間の中で全等方でない。よって $\Phi(H^4)\ne0$ である。
+
+$z^2=w^2=0$ および親関係から $zEz=wEw=0$ となる。
+二段巡回が符号を変えるので、二標識だけの四文字語の値は零である。
+$E$ が一個なら巡回して平方または $zEz,wEw$ を含む。四個でも一段巡回により零である。
+$E$ 三個と $z$ 一個なら $\Phi(EzEE)=i^{-1}\Phi(zEEE)$ なので、
+親関係と $\rho\ne i$ により零となる。$w$ も同様である。
+従って二個の $E$ と $z,w$ 一個ずつを持つ非零の語がある。
+$\rho=[b:a],\sigma=[d:c_0]$、すなわち $azE=bEz$, $c_0wE=dEw$ とする。
+この語に対し巡回して一つの $E$ を末尾に置き、他の三文字の左へその $E$ を移すと、
+分母を用いず $iac_0=bd$ を得る。実際二つの親等式を順に掛け、
+分離位置にもう一つある $E$ を通すときには係数は生じない。
+従って一方が零または無限遠なら、他方はそれぞれ無限遠または零である。
+
+標識交換が $z,w$ を入れ替えるので残る片側の場合を $zE=Ew=0$ としてよい。
+$E=px+qy+c z+l w$ と書き、$(p,q)=(1,h),(0,1)$ の二チャートを取る。
+各標識における交代収縮の核条件から十二語座標を
+\[
+                  (v_0,v_1,v_2,v_3)=(q,e q,-p,-e p),\qquad e\ne0
+\]
+と規格化できる。例えば $\Phi(zwzE)=0$ が第一の水平対を定め、
+両水平対が非零であることは第\ref{subsec:scalar-quarter-b2s-difference-nil-planes}節に従う。
+元語から $\Phi(zEab)=\Phi(Ewab)=0$ の三十二行を作る。各行名を先に標識、その後に $ab$ を書いて表す。
+以下の順序で括弧の相を定数ピボットで決定する。
+\[
+\begin{array}{c|lllllll}
+(p,q)&\multicolumn{7}{c}{\text{親行と相番号}}\\ \hline
+(1,h)&wxz(7)&wyw(4)&zzy(5)&wzy(6)&wyz(8)&wxy(10)&wxx(11)\\
+(0,1)&wxz(8)&wyz(9)&wxw(4)&wxy(5)&zzx(7)&wyy(6)&wxx(10)
+\end{array}
+\]
+六つの対称化語 $xx,xz,xw,yy,yz,zw$ は射影六次式への評価で独立である。
+これは六つの二次式の係数行列から従い、$A,B$ に依存しない。
+従って対称射影が単射の対象ではその持ち上げが $E_2$ の基底となり、
+この六語の交代行列の主 Pfaffian $P$ は非零である。
+これに六つの反対称化語 $xy,xz,xw,yz,yw,zw$ の任意の二個を加えた
+十五の八次 Pfaffian はすべて零である。
+
+一方、上表を代入した残余親行と $se-1$ のイデアルを $J$ とし、
+この十五の Pfaffian を加えて $J'$ とすると、両チャートで $P\in J'$ である。
+これは第一冪自体の正の所属である。
+\path{code/scalar_quarter_b2s_intersecting_words.py} は元の二百五十六語から二親行と交代行列を再生成し、
+\path{code/verify_scalar_quarter_b2s_intersecting_one_sided.py} は上表の全ピボットを検査し、
+$\mathbb Q(i)$ 上の標準基底で $P$ の剰余が零であることを直接検証する。
+従って片側の場合は存在しない。
+\end{proof}

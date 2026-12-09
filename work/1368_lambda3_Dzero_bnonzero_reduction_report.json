@@ -1,0 +1,18 @@
+{
+  "scope": "FullQQnewLidentitynowPASS;hsolvesJ3withoutnewboundarybecausebnonzero",
+  "h_solution": "A/2 - C/2 - b*(r - s)/2 + c + 1/b",
+  "constraints_after_h": [
+    "0",
+    "(A**2*b*r + 2*A*C*b*r - A*C*b - 2*A*b**2*r**2 + 2*A*b**2*r*s + 4*A*b*c*r + 6*A*b*p*s - 2*A*b*p - C**2*b*r + C**2*b - 2*C*b**2*r**2 + 2*C*b**2*r*s + 4*C*b*c*r - 2*C*b*p*s + 2*C*b*p + 4*C*r + 16*b*c*p*s + 8*b*r**2*s + 8*p*s)/b",
+    "-(-A**2*b*s + A**2*b - 2*A*C*b*s - A*C*b - 4*A*b*c*s - 6*A*b*k*r + 2*A*b*k + C**2*b*s - 4*C*b*c*s + 2*C*b*k*r - 2*C*b*k - 4*C*s + 8*b**2*k*r**2 - 8*b**2*k*r*s - 16*b*c*k*r - 8*b*r*s**2 - 8*k*r)/b",
+    "0",
+    "(2*A**2*b*r**2 - 2*A*C*b*r**2 - A*C*b*r - 6*A*b**2*r**3 + 6*A*b**2*r**2*s + 12*A*b*c*r**2 - 6*A*b*p*r*s - 2*A*b*p*r + 4*A*r**2 + C**2*b*r - C**2*b + 2*C*b**2*r**3 - 2*C*b**2*r**2*s - 4*C*b*c*r**2 + 2*C*b*p*r*s + 2*C*b*p*r - 4*C*b*p - 4*C*r + 4*b**3*r**4 - 8*b**3*r**3*s + 4*b**3*r**2*s**2 - 16*b**2*c*r**3 + 16*b**2*c*r**2*s + 8*b**2*p*r**2*s - 8*b**2*p*r*s**2 + 16*b*c**2*r**2 - 16*b*c*p*r*s + 4*b*p**2*s**2 - 4*b*p**2 - 8*b*r**3 + 8*b*r**2*s + 16*c*r**2 - 8*p*r*s - 8*p*r)/b",
+    "(2*A**2*b*r*s - 2*A**2*b*r - 2*A*C*b*r*s - A*C*b*s - A*C*b - 2*A*b**2*r**2*s + 2*A*b**2*r**2 + 2*A*b**2*r*s**2 - 2*A*b**2*r*s + 12*A*b*c*r*s - 4*A*b*c*r - 4*A*b*k*r**2 - 4*A*b*k*r - 2*A*b*p*s**2 - 4*A*b*p*s - 2*A*b*p + 4*A*r*s - 4*A*r + C**2*b*s + 2*C*b**2*r**2*s - 2*C*b**2*r*s**2 - 4*C*b*c*r*s - 4*C*b*c*s + 2*C*b*k*r - 2*C*b*k + 2*C*b*p*s**2 + 2*C*b*p*s - 4*C*s - 8*b**2*c*r**2*s + 8*b**2*c*r*s**2 + 4*b**2*k*r**3 - 4*b**2*k*r**2*s + 4*b**2*k*r**2 - 4*b**2*k*r*s + 16*b*c**2*r*s - 8*b*c*k*r**2 - 8*b*c*k*r - 8*b*c*p*s**2 - 8*b*c*p*s + 4*b*k*p*r*s + 4*b*k*p*r - 4*b*k*p*s - 4*b*k*p - 8*b*r**2*s + 16*c*r*s - 8*k*r - 8*p*s**2 - 8*p*s)/b",
+    "0",
+    "-(2*A**2*b*r*s + A**2*b*r - 2*A*C*b*r*s - A*C*b*r + 2*A*C*b*s - A*C*b - 4*A*b**2*r**2*s - 2*A*b**2*r**2 + 4*A*b**2*r*s**2 + 2*A*b**2*r*s + 12*A*b*c*r*s + 4*A*b*c*r - 2*A*b*k*r**2 + 2*A*b*k*r - 4*A*b*p*s**2 + 2*A*b*p*s - 2*A*b*p + 4*A*r*s - 4*C*b*c*r*s + 4*C*b*c*s + 2*C*b*k*r**2 - 2*C*b*k - 8*b**2*c*r**2*s + 8*b**2*c*r*s**2 + 4*b**2*k*r**3 - 4*b**2*k*r**2*s - 4*b**2*k*r**2 + 4*b**2*k*r*s + 16*b*c**2*r*s - 8*b*c*k*r**2 + 8*b*c*k*r - 8*b*c*p*s**2 + 8*b*c*p*s + 4*b*k*p*r*s + 4*b*k*p*r - 4*b*k*p*s - 4*b*k*p + 8*b*r*s**2 + 16*c*r*s - 8*p*s**2)/b",
+    "-(2*A**2*b*s**2 - A**2*b*s - A**2*b - 2*A*C*b*s**2 + A*C*b*s + 12*A*b*c*s**2 - 6*A*b*k*r*s - 2*A*b*k*s - 4*A*b*k + 4*A*s**2 - 4*A*s - 4*C*b*c*s**2 + 2*C*b*k*r*s + 2*C*b*k*s + 16*b*c**2*s**2 - 16*b*c*k*r*s + 4*b*k**2*r**2 - 4*b*k**2 + 16*c*s**2 - 8*k*r*s - 8*k*s)/b",
+    "-(7*A**2*b**2*r - 6*A*C*b**2*r + 3*A*C*b**2 - 14*A*b**3*r**2 + 10*A*b**3*r*s + 28*A*b**2*c*r - 2*A*b**2*p*s + 6*A*b**2*p + 20*A*b*r + C**2*b**2*r - C**2*b**2 + 6*C*b**3*r**2 - 2*C*b**3*r*s - 4*C*b**3*r - 12*C*b**2*c*r + 8*C*b**2*c + 2*C*b**2*p*s - 2*C*b**2*p - 8*C*b*r + 4*C*b + 8*b**4*r**3 - 8*b**4*r**2*s - 32*b**3*c*r**2 + 16*b**3*c*r*s + 8*b**3*p*r*s - 8*b**3*p*r + 32*b**2*c**2*r + 16*b**2*c*p + 8*b**2*r**2*s - 24*b**2*r**2 + 8*b**2*r*s + 48*b*c*r + 8*b*p + 16*r)/b**2",
+    "-(3*A**2*b*s - 3*A**2*b - 2*A*C*b*s + A*C*b - 4*A*b**2*r*s + 4*A*b**2*r + 20*A*b*c*s - 8*A*b*c + 2*A*b*k*r - 6*A*b*k + 4*A*s - 4*A + C**2*b*s + 4*C*b**2*r*s - 4*C*b*c*s - 2*C*b*k*r + 2*C*b*k - 16*b**2*c*r*s + 8*b**2*k*r*s + 8*b**2*k*r + 32*b*c**2*s - 16*b*c*k + 8*b*r*s**2 + 16*c*s - 8*k)/b",
+    "-(A**2*b*r - A*C*b*r + A*C*b*s - 2*A*b**2*r**2*s + 2*A*b**2*r*s**2 + 2*A*b*k*r**2 + 2*A*b*k*r - 2*A*b*p*s**2 - 2*A*b*p*s - C**2*b*s + 2*C*b**2*r**2*s - 2*C*b**2*r*s**2 - 2*C*b*k*r**2 + 2*C*b*k*r + 2*C*b*p*s**2 - 2*C*b*p*s + 8*b*k*p*r - 8*b*k*p*s + 8*k*r**2 - 8*p*s**2)/b"
+  ]
+}

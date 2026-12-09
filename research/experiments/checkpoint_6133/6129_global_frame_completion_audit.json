@@ -1,0 +1,46 @@
+{
+  "status": "PASS_ALL_CLOSED_POLYNOMIAL_UNIMODULAR_COMPLETIONS_BOTH_SIDES_AND_CONSTANT_UNIT_FRAME_KERNEL_IDENTIFICATIONS",
+  "native_inverse_products_checked": 194,
+  "frames": [
+    {
+      "frame": "five",
+      "matrix_size": 9,
+      "number_of_linear_rows": 5,
+      "row_constant_unit_scales": [
+        "4",
+        "4",
+        "2",
+        "6",
+        "1"
+      ],
+      "row_order": [
+        2,
+        3,
+        4,
+        1,
+        0
+      ],
+      "kernel_constant_unit_scale": "24",
+      "all_closed_rank": 5,
+      "all_closed_full_kernel_dimension": 4
+    },
+    {
+      "frame": "two",
+      "matrix_size": 4,
+      "number_of_linear_rows": 2,
+      "row_constant_unit_scales": [
+        "510760155384272658816000/10706596334363603892467",
+        "10706596334363603892467/7150642175379817223424000"
+      ],
+      "row_order": [
+        0,
+        1
+      ],
+      "kernel_constant_unit_scale": "96",
+      "all_closed_rank": 2,
+      "all_closed_full_kernel_dimension": 2
+    }
+  ],
+  "scope": "Untrusted frame arrays certified directly by polynomial inverse identities and nonzero constantunits, no Smith/NF/CAS statuses used. Entireker at everyclosedk. Original source necessity separate and notassertedhere.",
+  "seconds": 0.02209760200639721
+}

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7374_restrict_cached_kernel_at_new_points.py", line 13, in <module>
+    K,T,ns,nt,values,rows=decodepoint(path);assert rows==words and(ns,nt)==(634,3);keys=list(values);mv=[pow(K,a,P)*pow(T,b,P)%P for a,b in base['monomials']];B=nmod_mat(len(keys),nv,P)
+                          ^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in decodepoint
+NameError: name 'gzip' is not defined. Did you mean: 'zip'? Or did you forget to import 'gzip'?

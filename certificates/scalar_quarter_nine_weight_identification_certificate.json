@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "parameter_equation": "8u^4+1=0",
+  "boundary_to_normalized_matrix": [
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-4*u**3"
+    ],
+    [
+      "-4*u**3",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "2*u**2",
+      "0"
+    ]
+  ],
+  "determinant": "-1/2",
+  "top_tensor_scale": "1/2",
+  "all_four_roots_isomorphic": true,
+  "support_permutation_stabilizer": "identity",
+  "graded_automorphism_group": "G_m",
+  "scope": "Quadratic algebra isomorphisms, using the independently proved one-dimensional dual top. AS regularity follows separately from the cubic-extension proof."
+}

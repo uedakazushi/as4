@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,R1=<cd,bc+d²,bd+c²>,every square-free flag and all admissible lift coefficients.",
+  "full_kernel_charts": 35,
+  "all_H_zero_count": 35,
+  "flag_cover": [
+    "W=<c-kb,d-hb>,all k,h; k=h=0 is cd",
+    "W=<b,d-kc>,all k; remaining axis by exchange"
+  ],
+  "conclusion": "Every square-free R1 lift is excluded, including all flags and all boundary parameters.",
+  "limitations": [
+    "All-plane restriction dimensions4,5, independent audit,novelty and global classification remain incomplete."
+  ]
+}

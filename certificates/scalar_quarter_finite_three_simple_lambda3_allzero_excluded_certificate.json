@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "scope": "Everylambda3rank-six/PSSnonzerocandidatewithv0=v1=v6=0isexcludedbyuniformH_A3>=21>20;nondomainassumption.",
+  "full_primitive_kernel_and_S3_actions": true,
+  "all_shared_orbit_rank": 6,
+  "strict_QQ_cases": [
+    {
+      "case": "all_shared_zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "59703ac2a913b8a91040bf2a1bf3d8fd541d9f42ed6832b61cd2400a4518a423",
+      "script": "certificates/finite_three_simple_lambda3_allzero_elimination/all_shared_zero.sing"
+    },
+    {
+      "case": "v2_one",
+      "singular_version": "4.4.1",
+      "script_sha256": "26eedc45def537a11249a7a3c15d3ac5c17836fe4b18d5c8c9613ed93bbb48a7",
+      "script": "certificates/finite_three_simple_lambda3_allzero_elimination/v2_one.sing"
+    }
+  ],
+  "normalized_odd_curves": "j=v13!=0, v10=epsilon*j, epsilon=+/-i, v5=-((epsilon+1)*j+epsilon)/2; remaininglinearsasstated",
+  "PfSS": "2*j*(2*j+1+epsilon)",
+  "high_kernel": "v12=v14=0,v11arbitrary;rank2minorconstant1/4,alldenominatorsunitsonallowedbase",
+  "generic_H_A": [
+    1,
+    4,
+    10,
+    21
+  ],
+  "stages": [
+    {
+      "degree": 2,
+      "shape": [
+        6,
+        16
+      ],
+      "rank": 6,
+      "dimension": 10,
+      "free_columns": [
+        0,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15
+      ]
+    },
+    {
+      "degree": 3,
+      "shape": [
+        24,
+        40
+      ],
+      "rank": 19,
+      "dimension": 21,
+      "free_columns": [
+        0,
+        5,
+        9,
+        10,
+        11,
+        12,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        32,
+        33,
+        34,
+        36,
+        38
+      ]
+    }
+  ],
+  "all_fiber_transfer": "Originalsixrelationcolumnspolynomialinj,h;all44x44cubicrelationminorsvanishidentically,soeveryfiberhasH3>=21.",
+  "negative_epsilon_transfer": "Oppositealgebraandcoefficientconjugation,bothpreserveHilbertdimensions;all96coefficientidentitieschecked.",
+  "limitations": [
+    "Onezerootherchartformalunification,wholelowopenindividualfiberregularityandglobalclassificationremainopen.",
+    "Independent audit pending;novelty unsearched;finite-threecount30/31."
+  ],
+  "elapsed_seconds": 9.311963321000803
+}

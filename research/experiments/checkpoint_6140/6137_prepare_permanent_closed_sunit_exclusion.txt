@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6137_prepare_permanent_closed_sunit_exclusion.py", line 12, in <module>
+    p=Path(name);text=p.read_text();needle='\\input{research/proofs/'+old.upper()+'.tex}';assert text.count(needle)==1 and slug.upper()not in text;p.write_text(text.replace(needle,needle+'\n\\input{research/proofs/'+slug.upper()+'.tex}'))
+                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

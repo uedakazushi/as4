@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "scope": "Complete scalar +/-iI,c0 classification for a planar doublepoint plus two simplepoints.",
+  "exact_cas_replays": [
+    {
+      "case": "v4one",
+      "singular_version": "4.4.1",
+      "script_sha256": "7f1f8824364d2d5213b38851daa7055b177f00ac3da0d20aaf3c22c35d78705b",
+      "script": "certificates/planar_double211_elimination/v4one.sing",
+      "substitutions": {
+        "4": "1",
+        "7": "0",
+        "13": "-v12 + v8/2 + v9/2"
+      },
+      "unit": false,
+      "targets": [
+        "v0",
+        "v8",
+        "v9",
+        "v11",
+        "v14",
+        "v16",
+        "2*v1 + 1",
+        "2*v2 - 1",
+        "2*v12 + v3",
+        "v5 + v6",
+        "v10 + 4*v12**2",
+        "8*v12**2*v6 + v15 - v17",
+        "h*v15 + h*v17 + 2"
+      ]
+    },
+    {
+      "case": "Lone",
+      "singular_version": "4.4.1",
+      "script_sha256": "2f9794bc8fa8a26852a7b803a789d5aee004248acbaa5d76c9bde4c6d283bd0b",
+      "script": "certificates/planar_double211_elimination/Lone.sing",
+      "substitutions": {
+        "4": "0",
+        "11": "-v1 - v2 + 1",
+        "13": "-v12 + v8/2 + v9/2"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "rhoone",
+      "singular_version": "4.4.1",
+      "script_sha256": "235e99fdec2176e28b7934dd68d4cc5d564a2e2c54e90dcb506dbe07a0db113a",
+      "script": "certificates/planar_double211_elimination/rhoone.sing",
+      "substitutions": {
+        "4": "0",
+        "11": "-v1 - v2",
+        "13": "-v12 + v8/2 + v9/2 - 1"
+      },
+      "unit": true,
+      "targets": []
+    }
+  ],
+  "canonical_family": "ab=ca+2beta bc+2i d\u00b2,ac=ba+2beta bc+2i d\u00b2,ad=-i da,bd=i dc,cb=-bc,cd=i db.",
+  "AS_regular_all_beta": true,
+  "PBW_order": "d<b<c<a",
+  "allfour_critical_words": [
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      2,
+      1,
+      3
+    ]
+  ],
+  "top_left_minor": "-i/64",
+  "ordinary_isomorphism_classes": "Exactly beta=0 and beta=1;all nonzero beta equivalent.",
+  "graded_automorphism_groups": {
+    "beta0": "Gm\u00b2 x C2",
+    "beta1": "Gm x C4"
+  },
+  "limitations": [
+    "Exact elimination depends on Singular4.4.1 replay,not expanded multipliers.",
+    "Independent audit,novelty search,and global classification remain open."
+  ]
+}

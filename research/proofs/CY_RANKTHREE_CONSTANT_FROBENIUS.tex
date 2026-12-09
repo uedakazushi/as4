@@ -1,0 +1,120 @@
+\clearpage
+\section{全定数階数鉛筆の双対Frobenius性}\label{sec:cy-rankthree-constant-frobenius}
+スカラー円錐型で用いた七係数のapolar表示は、定数階数の全鉛筆へ拡張できる。
+ここで導入する三次正方行列は係数の表示を与えるものであり、
+その全てを代数同型として許すわけではない。
+
+\begin{theorem}\label{thm:cy-rankthree-constant-frobenius}
+$B\in\operatorname{GL}_3$と七係数$b_0,\ldots,b_6$を用い、
+\[
+ \begin{pmatrix}f_i\\h_i\\g_i\end{pmatrix}
+ =B\begin{pmatrix}b_i\\b_{i+1}\\b_{i+2}\end{pmatrix},
+ \qquad M_i=\begin{pmatrix}f_i&h_i\\h_i&g_i\end{pmatrix}
+ \quad(0\le i\le4)
+\]
+から元の候補$A$を構成する。
+$\det H_4(b)\ne0$と仮定すると、左核の鉛筆は$L=L_0B^{-1}$であり、
+二次双対$E=A^!$は必ずHilbert級数$(1+t)^4$のgraded-symmetric Frobenius代数となる。
+
+逆に、左核が全射影行点で階数二を持ち、$\operatorname{rank}\mathcal T=4$である
+全候補はこの表示に入る。
+固定した鉛筆の$D$がKoszulであれば、この表示の全ての$A$はAS正則である。
+従って半単純二重固有値型とスカラー型では、七係数の正則性は
+$\det H_4(b)\ne0$だけで全判定できる。
+他の鉛筆型のKoszul性は、この定理からは結論しない。
+\end{theorem}
+\begin{proof}
+$\mathcal T$は、Hankel型の六行行列に左から$B\otimes I_2$を掛けたものである。
+従って階数四の条件は$\det H_4(b)\ne0$と同値であり、左核は表示されたものになる。
+逆に任意の定数階数鉛筆は前節により$L_0B^{-1}$と書ける。
+三つの四次式に$B^{-1}$を作用させて$L_0\mathcal T=0$を解けば、
+前節と同じ連続Hankel七係数を得る。これで表示の網羅性が従う。
+
+$R=k[u,v]$、$\kappa=B(u^2,uv,v^2)^{\mathsf T}$とし、$R$上のClifford代数
+\[
+ \mathcal C_R=
+ R\langle s,t\rangle/
+ (s^2-\kappa_0,\ st+ts-2\kappa_1,\ t^2-\kappa_2)
+\]
+を考える。$u,v$は中心であり、全四変数に通常の次数一を与える。
+$\mathcal C_R$は$R$上で$1,s,t,st$を基底とする自由加群である。
+$D$は$a=us,b=ut,c=vs,d=vt$によってこの代数に埋め込まれ、
+その次数$n$は$\mathcal C_R$の次数$2n$へ写る。
+この埋込みと像を全次数で確認する。
+
+定理\ref{thm:cy-rankthree-dual-clifford}の係数環で、$z'=B^{-1}z$と置くと、
+二つの関係は$-vz'_0+uz'_1=-vz'_1+uz'_2=0$となる。
+$z'$を$(u^2,uv,v^2)w$へ写す。
+行次数$n\ge1$、列次数$2m$の成分の次元は
+\[
+ (n+1)\binom{m+2}{2}-2n\binom{m+1}{2}
+        +(n-1)\binom m2=n+2m+1
+\]
+である。一方、その像は$R_{n+2m}w^m$全体であり、同じ次元を持つので同型となる。
+従って正の行次数では核がなく、Clifford基底ごとの写像を合わせれば
+上の埋込みを得る。像の斉次成分は具体的に
+\begin{align*}
+ D_0&=k,\\
+ D_{2m}&=R_{4m}\oplus R_{4m-2}st\qquad(m\ge1),\\
+ D_{2m+1}&=R_{4m+1}s\oplus R_{4m+1}t\qquad(m\ge0)
+\end{align*}
+である。負次数の$R$成分は零とする。
+特に対称二次積の空間は中心の$R_4$と一致し、それが生成する環は$R$の四次Veronese環である。
+
+この同定で$D\twoheadrightarrow E$の追加中心二元は、
+$H_{3,5}(b)$の核である二本の四次式$q_1,q_2\in R_4$に写る。
+これも記号係数での対合恒等式で確認できる。
+生成元$i,j$の行因子の積に、列添字の和に対応する$\kappa$の成分を掛ける写像を$\pi_B$とすると、
+三つの対称関係は$\pi_B^{\mathsf T}H_{3,5}^{\mathsf T}$の列そのものである。
+行の順序は前節の$q_1,q_2,q_3$の規約に応じて$0,2,1$となる。
+従って追加関係の像は厳密に$\ker H_{3,5}$である。
+
+前節の共通零点からHankel核を作る議論により、$q_1,q_2$は互いに素である。
+$G=R/(q_1,q_2)$とすると、これは次数$(4,4)$の完全交差で、
+\[
+ (\dim G_0,\ldots,\dim G_6)=(1,2,3,4,3,2,1)
+\]
+であり、それ以後は零である。socle次数六の完全積対合を持つ。
+表示した各$D_n$で、$q_1,q_2$の作用は$R$の斉次成分への通常の乗法である。
+各直和成分で $q_2 f=q_1 g$ とすると、$q_1,q_2$ の互いに素なことから $f=q_1 h$ である。
+$q_1$ の行次数は4なので、$h$ の行次数は $f$ より4小さい。
+これは同じ Clifford 基底元を持つ二段前の $D$ の成分にちょうど対応し、
+その行次数が負なら $f=0$ となる。
+このことと $q_1$ の単射性から二元は $D$ でも正則列をなし、
+商の全成分は上の式で $R_j$ を $G_j$ に置き換えたものとなる。
+特に
+\[
+ E_0=G_0,\quad E_1=G_1s\oplus G_1t,\quad
+ E_2=G_4\oplus G_2st,\quad E_3=G_5s\oplus G_5t,\quad E_4=G_6st
+\]
+であり、以後は零である。これで14641の次元列を得る。
+
+$G_6$のsocle係数と$st$の係数を取る写像を$E_4\to k$のトレースとする。
+$E_1$と$E_3$の積では、$s^2,t^2,st+ts$の項は$G_8=0$によって消え、
+対合行列は$G_1\times G_5$の完全対合$P$を用いて
+\[
+ \begin{pmatrix}0&P\\-P&0\end{pmatrix}
+\]
+となる。$E_2$同士では、$G_4\times G_2$の完全対合$P'$を用い、
+\[
+ \begin{pmatrix}0&P'\\(P')^{\mathsf T}&Q'\end{pmatrix}
+\]
+となる。ここで$Q'$は
+$(st)^2=2\kappa_1st-\kappa_0\kappa_2$の第一項から来る対称行列である。
+どちらも非退化であり、逆積の符号は次数一・三で負、次数二で正となる。
+従って$E$はgraded-symmetric Frobenius代数である。
+
+最後に、$D$がKoszulなら上の中心二次正則列による下降で$E$もKoszulとなる。
+双対性により$A$はAS正則となる。半単純二重固有値とスカラーの場合には
+定理\ref{thm:cy-rankthree-double-conic-koszul}がこの仮定を保証する。
+$\det H_4=0$である候補は、関係数の不足または収縮階数障害によって正則対象から除かれる。
+これで両型の必要十分判定も得る。
+\end{proof}
+
+\paragraph{検証範囲.}
+検証器105は一般$3\times3$行列$B$と七係数について、Hankel行列の変換とapolar対合を記号計算する。
+全次数の成分次元、Clifford積、正規化したFrobenius対合の行列式も恒等式として確認する。
+スカラー型、半単純二重型、一般型、長さ三Jordan型の四標本では、元の全関係行列から
+二次双対の次元と完全対合を別途計算する。
+一般の$D$のKoszul性、およびその逆向きの中心拡大定理を未確認のまま使うことはしない。
+独立監査と新規性調査は未了である。

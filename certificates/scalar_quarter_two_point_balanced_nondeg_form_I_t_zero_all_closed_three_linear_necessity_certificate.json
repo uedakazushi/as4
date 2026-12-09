@@ -1,0 +1,290 @@
+{
+  "status": "PASS_ALL_CLOSED_FIRST_I_T_ZERO_PLANE_THREE_LINEAR_NECESSITY",
+  "input_sha256": "88d21ddc69006055a32af9cbff458c5b1148400244064ebda72b8d339cb9ebac",
+  "scope": "ALL closed characteristic-zero coefficients t=0 of first-I original Punit/rank-six candidates satisfy L0=L1=L2=0; both scalar Nakayama signs. No AS sufficiency, candidate counts or complete closed plane isomorphism classification.",
+  "original_matrix_canonical_digest": {
+    "canonical_sha256": "8110faf840656be840c566157b80d59de87b481522cfb077e738e8193e58e12d",
+    "source_columns": 344,
+    "all_rows": 167,
+    "integer_terms": 1348150
+  },
+  "fresh_generic_target_memberships": {
+    "exact_generic_target_keys": [
+      1665,
+      1666,
+      1667
+    ],
+    "source_basis_columns": 78,
+    "all_original_residual_rows": 167,
+    "denominator_bidegrees": [
+      52,
+      48
+    ],
+    "all_QQ_polynomial_identities_checked": true,
+    "source_rank_upper_separate_obligation": true,
+    "seconds": 36.174129290971905
+  },
+  "exact_generic_source_rank": 78,
+  "rank_certificate": {
+    "mode": "PINNED_COMPLETED_EXACT_CHAIN_BOUND_TO_FRESH_ORIGINAL_MATRIX",
+    "bound_certificate": {
+      "status": "PASS_BOUND_COMPLETE_ALL344_TZERO_SOURCES_EXACT_GENERIC_RANK78",
+      "original_matrix_canonical_digest": {
+        "canonical_sha256": "8110faf840656be840c566157b80d59de87b481522cfb077e738e8193e58e12d",
+        "source_columns": 344,
+        "all_rows": 167,
+        "integer_terms": 1348150
+      },
+      "original_native_input_sha256": "d13faafa96938ad7b5627a2b193aac9f7a9902fe50319f0b3e85a8fa1495ab13",
+      "flattened_operations_sha256": "ebd380051560f81de9140bd9c7ade676b994f8b6b28f3dc46d1887e4cc19ca64",
+      "total_exact_generic_pivots": 78,
+      "all_residual_source_columns_zero": true,
+      "prefix_replayer_source_sha256": "fcd2d622ae8d50d8ee623a55aadc95fe0eea58b2fa1acea2f918955f94307270",
+      "final_replayer_source_sha256": "d42bf2fa54adf224f4be4c0c796fae42998a710ed55a73e0cf1d89c334b7df9a",
+      "executed_final_replayer_source_sha256": "d42bf2fa54adf224f4be4c0c796fae42998a710ed55a73e0cf1d89c334b7df9a",
+      "executed_and_permanent_CPP_identical_after_trailing_space_normalization": true,
+      "verified_segments": [
+        {
+          "source": "Fresh original344source integer matrix; independent default-polynomial-multiply operation replay",
+          "operations_sha256": "bdb98811b1aa0cf669edca4f1aff53812d39072daa5c8dc3dbcc3b9cdd084b1e",
+          "report": {
+            "status": "PASS_EXACT_PARTIAL_OPERATION_REPLAY_ONLY_NO_FULL_RANK_UPPER",
+            "initial_sources": 344,
+            "exact_generic_pivots": 67,
+            "exact_row_divisions": 1986,
+            "exact_column_divisions": 9895,
+            "exact_duplicate_relations": 18,
+            "nonzero_residual_source_columns": 110,
+            "remaining_integer_terms": 4256248,
+            "seconds": 2178.08
+          }
+        },
+        {
+          "source": "Direct output of the first67 independent operations, not a search cache",
+          "input_gzip_sha256": "82c4e40cf5e07559c1318406d5867625c6f3146fde094209d01b5fc00d62c79c",
+          "operations_sha256": "61d514d9c36a3e69a78358084643eb732a2ee0ec3fad43e7d52f59c30e329da7",
+          "report": {
+            "status": "PASS_EXACT_ALL_SOURCE_COLUMNS_ZERO_OPERATION_CERTIFICATE",
+            "initial_sources": 110,
+            "exact_generic_pivots": 11,
+            "exact_row_divisions": 226,
+            "exact_column_divisions": 975,
+            "exact_duplicate_relations": 99,
+            "nonzero_residual_source_columns": 0,
+            "remaining_integer_terms": 0,
+            "seconds": 1328.71
+          }
+        }
+      ],
+      "verified_boundary_equalities": [
+        {
+          "status": "PASS_LITERAL_ALL4256248_INTEGER_COEFFICIENT_BOUNDARY_EQUALITY_NO_HASH_INFERENCE",
+          "all_integer_coefficients_equal": true,
+          "method": "Exact bytes of every canonical polynomial exponent/coefficient row compared, disregarding column/row iteration order; gzip CRC and full file boundaries checked. No hash equality used to infer coefficient equality.",
+          "search_state": "work/4827_tzero_duplicate_aware_rank_stage9_state.bin.gz",
+          "independent_prefix_output_used_directly_as_suffix_input": "work/4831_exact_prefix67_replayed_state.bin.gz",
+          "search_record": {
+            "columns": 110,
+            "integer_terms": 4256248,
+            "raw_bytes": 172258097,
+            "gzip_sha256": "f5c84f75c8e24ee51ef50af80f12e139b109e1065e11b8378e0fcf62bfa8fc66"
+          },
+          "prefix_record": {
+            "columns": 110,
+            "integer_terms": 4256248,
+            "raw_bytes": 172258097,
+            "gzip_sha256": "82c4e40cf5e07559c1318406d5867625c6f3146fde094209d01b5fc00d62c79c"
+          },
+          "canonical_matrix": {
+            "canonical_matrix_sha256": "59313f723e4aed5dc6a3fa54ad5fa7b0a843f5f762a8e3cf68dd12c5b95ae3a8",
+            "columns": 110,
+            "integer_terms": 4256248,
+            "raw_bytes": 172258097
+          },
+          "seconds": 12.063739879988134
+        }
+      ],
+      "proof_scope": "QQ(x,y) full344source residual rank78. Closed-fiber rank is established separately only on the required finite etale cover by a unit78minor.",
+      "inference_from_GF_zero_used": false,
+      "native_controls": {
+        "status": "PASS_EXACT_RANK_REPLAYER_NONMONOMIAL_RANK2_RANK3_FOUR_FALSE_CERTIFICATES_REJECTED_AND_INCOMPLETE_NOT_FULL_PROOF",
+        "rank_controls": [
+          {
+            "status": "PASS_EXACT_ALL_SOURCE_COLUMNS_ZERO_OPERATION_CERTIFICATE",
+            "initial_sources": 3,
+            "exact_generic_pivots": 2,
+            "exact_row_divisions": 2,
+            "exact_column_divisions": 1,
+            "exact_duplicate_relations": 1,
+            "nonzero_residual_source_columns": 0,
+            "remaining_integer_terms": 0,
+            "seconds": 0.00171118
+          },
+          {
+            "status": "PASS_EXACT_ALL_SOURCE_COLUMNS_ZERO_OPERATION_CERTIFICATE",
+            "initial_sources": 4,
+            "exact_generic_pivots": 3,
+            "exact_row_divisions": 2,
+            "exact_column_divisions": 1,
+            "exact_duplicate_relations": 1,
+            "nonzero_residual_source_columns": 0,
+            "remaining_integer_terms": 0,
+            "seconds": 0.0331503
+          }
+        ],
+        "rejected_controls": 4,
+        "incomplete_control": {
+          "status": "PASS_EXACT_PARTIAL_OPERATION_REPLAY_ONLY_NO_FULL_RANK_UPPER",
+          "initial_sources": 3,
+          "exact_generic_pivots": 0,
+          "exact_row_divisions": 0,
+          "exact_column_divisions": 0,
+          "exact_duplicate_relations": 0,
+          "nonzero_residual_source_columns": 3,
+          "remaining_integer_terms": 11,
+          "seconds": 0.000991271
+        },
+        "seconds": 0.15624672401463613
+      },
+      "high_degree_controls": {
+        "status": "PASS_INDEPENDENT_PARALLEL_COLUMN_REPLAY_HIGH_DEGREE_KNOWN_RANK3_RANK4",
+        "records": [
+          {
+            "status": "PASS_EXACT_ALL_SOURCE_COLUMNS_ZERO_OPERATION_CERTIFICATE",
+            "initial_sources": 18,
+            "exact_generic_pivots": 3,
+            "exact_row_divisions": 10,
+            "exact_column_divisions": 16,
+            "exact_duplicate_relations": 15,
+            "nonzero_residual_source_columns": 0,
+            "remaining_integer_terms": 0,
+            "seconds": 0.496113
+          },
+          {
+            "status": "PASS_EXACT_ALL_SOURCE_COLUMNS_ZERO_OPERATION_CERTIFICATE",
+            "initial_sources": 18,
+            "exact_generic_pivots": 4,
+            "exact_row_divisions": 9,
+            "exact_column_divisions": 17,
+            "exact_duplicate_relations": 14,
+            "nonzero_residual_source_columns": 0,
+            "remaining_integer_terms": 0,
+            "seconds": 0.134086
+          }
+        ],
+        "seconds": 0.6851877219742164
+      },
+      "actual_prefix5_all_term_comparison": {
+        "status": "PASS_PARALLEL_COLUMN_CERTIFICATE_REPLAYER_REAL_PREFIX5_ALL1407348_INTEGER_TERMS_EQUAL",
+        "all_integer_coefficients_equal": true,
+        "matrix": {
+          "canonical_matrix_sha256": "1fd48e78e0af27a757c01095c3f81b483e980af8ccf7da4c71a6d3c3b0c72e2b",
+          "columns": 257,
+          "integer_terms": 1407348,
+          "raw_bytes": 35423799
+        },
+        "parallel_report": {
+          "status": "PASS_EXACT_PARTIAL_OPERATION_REPLAY_ONLY_NO_FULL_RANK_UPPER",
+          "initial_sources": 344,
+          "exact_generic_pivots": 5,
+          "exact_row_divisions": 325,
+          "exact_column_divisions": 99,
+          "exact_duplicate_relations": 0,
+          "nonzero_residual_source_columns": 257,
+          "remaining_integer_terms": 1407348,
+          "seconds": 8.51658
+        }
+      }
+    }
+  },
+  "native_negative_and_incomplete_controls": {
+    "status": "PASS_EXACT_RANK_REPLAYER_NONMONOMIAL_RANK2_RANK3_FOUR_FALSE_CERTIFICATES_REJECTED_AND_INCOMPLETE_NOT_FULL_PROOF",
+    "rank_controls": [
+      {
+        "status": "PASS_EXACT_ALL_SOURCE_COLUMNS_ZERO_OPERATION_CERTIFICATE",
+        "initial_sources": 3,
+        "exact_generic_pivots": 2,
+        "exact_row_divisions": 2,
+        "exact_column_divisions": 1,
+        "exact_duplicate_relations": 1,
+        "nonzero_residual_source_columns": 0,
+        "remaining_integer_terms": 0,
+        "seconds": 0.0016171
+      },
+      {
+        "status": "PASS_EXACT_ALL_SOURCE_COLUMNS_ZERO_OPERATION_CERTIFICATE",
+        "initial_sources": 4,
+        "exact_generic_pivots": 3,
+        "exact_row_divisions": 2,
+        "exact_column_divisions": 1,
+        "exact_duplicate_relations": 1,
+        "nonzero_residual_source_columns": 0,
+        "remaining_integer_terms": 0,
+        "seconds": 0.000603852
+      }
+    ],
+    "rejected_controls": 4,
+    "column_batch_controls_checked": [
+      "three_distinct_columns",
+      "repeated_column_serial_order"
+    ],
+    "incomplete_control": {
+      "status": "PASS_EXACT_PARTIAL_OPERATION_REPLAY_ONLY_NO_FULL_RANK_UPPER",
+      "initial_sources": 3,
+      "exact_generic_pivots": 0,
+      "exact_row_divisions": 0,
+      "exact_column_divisions": 0,
+      "exact_duplicate_relations": 0,
+      "nonzero_residual_source_columns": 3,
+      "remaining_integer_terms": 11,
+      "seconds": 0.000200984
+    },
+    "seconds": 0.07525877305306494
+  },
+  "finite_exception_cover": {
+    "exact_original_H_invariants_reconstructed": true,
+    "exact_resultant_degree": 1582,
+    "rigorous_determinant_coefficient_bound_bits": 5742,
+    "verified_prime_count": 96,
+    "CRT_modulus_bits": 5761,
+    "exact_factorization": "content*s^509*(s-1)^22*(s-9)*F60*F495^2",
+    "QQ_irreducible_factor_degrees": [
+      60,
+      495
+    ],
+    "exact_diagonal_resultant": "constant*s^41*(s-1)^4*(s-9)*F60",
+    "remaining_offdiagonal_base_field_degree": 495,
+    "remaining_etale_cover_degree": 6,
+    "remaining_geometric_coefficient_pairs": 2970,
+    "full_split_local_Cramer_minor_order": 24,
+    "full_split_local_Cramer_minor_value": 195,
+    "full_split_prime": 1117,
+    "full_split_s": 80,
+    "full_source_rank_upper78_proved_by_this_cover_component_alone": false,
+    "allclosed_tzero_threeL_proved_by_this_cover_component_alone": false,
+    "seconds": 18.765817248029634
+  },
+  "six_fiber_minor_norm": {
+    "prime": 1117,
+    "s": 80,
+    "same78_minor_determinants_all_six_embeddings": [
+      981,
+      818,
+      435,
+      763,
+      1083,
+      388
+    ],
+    "full_fiber_norm": 850,
+    "all_six_embeddings_checked": true,
+    "full_source_upper_is_a_separate_component": true,
+    "seconds": 0.9977946319850162
+  },
+  "all_closed_tzero_three_linear_necessity_proved": true,
+  "closed_AS_sufficiency_or_classification_proved": false,
+  "full_AS4_classification": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 85.36016301601194
+}

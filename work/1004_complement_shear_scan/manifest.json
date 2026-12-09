@@ -1,0 +1,63 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 4,
+  "completed": 4,
+  "reports": [
+    {
+      "model": "double3_lambda100",
+      "case": "axis8_0",
+      "source": "/workspace/as4/work/1004_complement_shear_scan/double3_lambda100_axis8_0.sing",
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "8": "0"
+      },
+      "script_sha256": "de78d58d07b38794e70a9a6b9f2f59a6c3a570fd5f69d607d959d2725202de95",
+      "status": "PROPER",
+      "seconds": 0.05,
+      "returncode": 0
+    },
+    {
+      "model": "double3_lambda100",
+      "case": "axis8_1",
+      "source": "/workspace/as4/work/1004_complement_shear_scan/double3_lambda100_axis8_1.sing",
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "8": "1"
+      },
+      "script_sha256": "509235348b542254028ad5c16b2445335de274a0c08b2478f69373926d50c00e",
+      "status": "PROPER",
+      "seconds": 0.06,
+      "returncode": 0
+    },
+    {
+      "model": "double3_lambda101",
+      "case": "axis2_0",
+      "source": "/workspace/as4/work/1004_complement_shear_scan/double3_lambda101_axis2_0.sing",
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "2": "0"
+      },
+      "script_sha256": "8007578d05d2ea46ae975a909dc145c62accf6f73976149550dd339bd944b8bf",
+      "status": "PROPER",
+      "seconds": 0.09,
+      "returncode": 0
+    },
+    {
+      "model": "double3_lambda101",
+      "case": "axis2_1",
+      "source": "/workspace/as4/work/1004_complement_shear_scan/double3_lambda101_axis2_1.sing",
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "2": "1"
+      },
+      "script_sha256": "9273bc285db7c18ec7c80bd3ce79397d26c17e1cca644c7720c4ce22947f2f81",
+      "status": "PROPER",
+      "seconds": 0.13,
+      "returncode": 0
+    }
+  ]
+}

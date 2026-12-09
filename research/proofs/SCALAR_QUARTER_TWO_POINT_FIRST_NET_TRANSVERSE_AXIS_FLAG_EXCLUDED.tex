@@ -1,0 +1,103 @@
+\clearpage
+\section{二点支持の第一平面型における横断軸旗の排除}
+\label{sec:scalar-quarter-two-point-first-net-transverse-axis-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-first-net-transverse-axis-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一で、有限基点の被約支持が $b,c$ の二座標点であるとする。
+平面 $a=0$ への制限が $N_1=\langle bd,cd,bc+d^2\rangle$ で、
+$U\cap aV=\langle ab,ac\rangle$ となる対象は存在しない。
+\end{theorem}
+\begin{proof}[全グラフと追加基点の条件]
+全グラフは最初の二列に
+\[
+ bd+ta^2+uad,\quad cd+va^2+wad,\quad bc+d^2+xa^2+yad
+ \tag{Q2A1}
+\]
+を加えて得られる。
+$d\mapsto d+za$ は、最初の二列の倍数を除いて
+\[
+ (t,v,x,y)\mapsto(t+uz,v+wz,x+yz+z^2,y+2z)
+ \tag{Q2A2}
+\]
+と作用する。
+$z=-y/2$ により、全対象は
+\[
+ U(t,u,v,w,x)=\langle ab,ac,bd+ta^2+uad,cd+va^2+wad,bc+d^2+xa^2\rangle
+ \tag{Q2A3}
+\]
+で表される。
+平面外で $a=1$ とすると、最初の二式から $b=c=0$ であり、追加基点の条件は
+\[
+ t+us=v+ws=s^2+x=0.
+ \tag{Q2A4}
+\]
+従ってこの三式に共通根がない範囲を全て調べればよい。
+\end{proof}
+
+\begin{proof}[五つの正規化族による全被覆]
+許される対角変換 $\operatorname{diag}(A,B,C,D)$、$BC=D^2$ は
+\[
+ (t,u,v,w,x)\mapsto
+ \left(\frac{A^2t}{BD},\frac{Au}{B},\frac{A^2v}{CD},\frac{Aw}{C},\frac{A^2x}{D^2}\right).
+ \tag{Q2A5}
+\]
+また $b,c$ の交換で $(t,u)$ と $(v,w)$ を交換できる。
+$\Delta=tw-uv\ne0$ なら、交換により $uv\ne0$ とできる。
+対角倍率によって $u=v=1$ に正規化できる。
+実際、$B=uA$ を選び、$A/D$ の三乗を $1/(uv)$ に取ればよい。
+従ってこの範囲は $(t,1,1,w,x)$、$tw\ne1$ で覆われる。
+
+$\Delta=0$ かつ $(u,w)\ne(0,0)$ なら、交換後に $u=1$ とでき、
+$t=k,v=kw$ と書ける。
+(Q2A4)に共通根がない条件は $x+k^2\ne0$ である。
+$u=1$ を保つ残余倍率 $s=A/D$ は
+$(k,w,x)\mapsto(sk,s^2w,s^2x)$ と作用する。
+$k\ne0$ は $k=1$ として $(1,1,w,w,x)$、$x\ne-1$ に帰着し、
+$k=0$ は $x=1$ として $(0,1,0,w,1)$ に帰着する。
+
+$u=w=0$ の場合は、(Q2A4)と代数閉性から $(t,v)\ne(0,0)$ が必要である。
+交換と倍率で $t=1$ とし、さらに $x=0,1$ にできる。
+以上により全有限二点支持の対象は
+\[
+\begin{array}{c|c|c}
+ \text{族}&(t,u,v,w,x)&\text{範囲}\\\hline
+ A&(t,1,1,w,x)&tw\ne1\\
+ B&(1,1,w,w,x)&x\ne-1\\
+ C&(0,1,0,w,1)&w\in\Bbbk\\
+ D&(1,0,v,0,0)&v\in\Bbbk\\
+ E&(1,0,v,0,1)&v\in\Bbbk
+\end{array}\tag{Q2A6}
+\]
+で覆われる。表示の各範囲では追加基点がなく、平面上の支持はもとの二点だけである。
+\end{proof}
+
+\begin{proof}[五族の全巡回核]
+各族について、元の全十一方向と五十五交代係数から巡回制約 $M$ と多項式核行列 $N$ を作る。
+核小行列式と制約小行列式は
+\[
+\begin{array}{c|c|c|c}
+ &\dim\ker M&\det N_*&\det M_*\\\hline
+ A&2&1&(-32+32i)(tw-1)^3\\
+ B&5&32&-(1+i)(x+1)^3/2\\
+ C&5&32&-(1+i)/2\\
+ D&5&32&-(1+i)/2\\
+ E&5&32&-i/2
+\end{array}\tag{Q2A7}
+\]
+である。
+第一行は五十三次、他の四行は五十次の制約小行列式を使う。
+全ての行で $MN^{\mathsf T}=0$ を厳密に確認しており、両小行列式から核の完全性が従う。
+制約行列の大きい小行列式は、定数基準行列を用いた三角ブロック分解により計算する。
+
+(Q2A7)で除外した因子は、ちょうど(Q2A6)の有限二点支持条件だけである。
+特に $B$ の $w=0,x=0$、$C$ の $w=0$、$D,E$ の $v=0$ も含めた全値を覆う。
+これらの零境界を一般点の計算から推測したものではない。
+
+五つの全核のいずれにおいても、正確な対称射影次元五に必要な六三次式 $H_j$ は全て恒等的に零である。
+従って各族には対象が存在しない。
+全グラフの被覆と合わせて定理を得る。
+中山 $-iI$ は係数共役で従う。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_first\_net\_transverse\_axis\_flag\_excluded.py}である。
+独立監査と新規性調査は未了である。
+第一平面型の他の平方非包含旗、第二・第三平面型、平面交差次元一、一点支持および他の大域層は未完了である。

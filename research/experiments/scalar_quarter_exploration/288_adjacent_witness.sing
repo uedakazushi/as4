@@ -1,0 +1,17 @@
+LIB "elim.lib";
+< "work/286_adjacent_data.sing";
+option(redSB);option(redTail);
+int k;int aa;int bb;int e;list L;ideal J;ideal T;matrix W;string ss;string fn;
+for(k=1;k<=6;k++){if(k==1 || k==4 || k==6){
+ print("SAT_COMPONENT");print(k-1);L=sat_with_exp(I,ideal(H[k]));J=L[1];e=L[2];print("EXPONENT");print(e);print(size(J));
+ fn="work/288_adjacent_generators"+string(k-1)+".txt";
+ for(aa=1;aa<=size(J);aa++){ss=string(aa)+"|"+string(J[aa]);write(fn,ss);}
+ T=0;for(aa=1;aa<=size(J);aa++){T[aa]=J[aa]*H[k]^e;}
+ W=lift(I,T);print("LIFT_DONE");fn="work/288_adjacent_witness"+string(k-1)+".txt";
+ for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){ss=string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]);write(fn,ss);}}
+ print(matrix(I)*W-matrix(T));
+}}
+T=H[3]^2;W=lift(I,T);
+for(aa=1;aa<=nrows(W);aa++){ss=string(aa)+"|"+string(W[aa,1]);write("work/288_adjacent_zero_witness.txt",ss);}
+print(matrix(I)*W-matrix(T));
+quit;

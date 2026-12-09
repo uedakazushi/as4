@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('code/global_first_I_exact_integer_rows.cpp').read_text();s=s.replace('VN[3]={"s","q","u"}','VN[3]={"k","tau","unused"}').replace('if(packed>>24)throw std::runtime_error("source exponent overflow")','if(packed>>16)throw std::runtime_error("double source must depend only on k,tau")');Path('work/5864_double_surface_integer_rows.cpp').write_text(s)
+s=Path('code/global_first_I_integer_controls.py').read_text().replace("ctx=fmpq_mpoly_ctx.get(('s','q','u'));s,q,u=ctx.gens();","ctx=fmpq_mpoly_ctx.get(('k','tau','unused'));s,q,_=ctx.gens();u=s+q;").replace('(2*s+2)/(3*q+3);','(2*k+2)/(3*tau+3);').replace('(-5*u-5)/(7*q+7);','(-5*k-5*tau-5)/(7*tau+7);');Path('work/5864_double_surface_integer_controls.py').write_text(s)

@@ -1,0 +1,7 @@
+from pathlib import Path
+import json,hashlib
+from flint import fmpq_mpoly_ctx,fmpq_mpoly,fmpq_poly,fmpq
+p=Path('certificates/scalar_quarter_two_point_balanced_nondeg_form_I_x_axis_finite_open_Koszul_filtration_certificate.json');D=json.loads(p.read_text());ctx=fmpq_mpoly_ctx.get(('h',),ordering='lex');M=fmpq_poly([1,0,0,18,0,0,6]);records=[]
+for j,z in enumerate(D['excluded_polynomials']):
+ dc=fmpq_mpoly(z,ctx).to_dict();n=max(m[0]for m in dc);q=fmpq_poly([dc.get((e,),fmpq(0))for e in range(n+1)]);g,a,b=q.xgcd(M);assert g==fmpq_poly([1]);r=q%M;iv=a%M;assert(r*iv)%M==fmpq_poly([1]);records.append({'source_index':j,'source_sha256':hashlib.sha256(z.encode()).hexdigest(),'residue':[str(c)for c in r.coeffs()],'inverse':[str(c)for c in iv.coeffs()]})
+Z=fmpq_poly([0,1]);assert 6*(1-Z)**3+125*Z==-(Z-6)*(6*Z*Z+18*Z+1);assert M.gcd(M.derivative())==fmpq_poly([1]);R={'status':'EXACT_ALL57_H_OPEN_CONDITIONS_UNIT_ON_OTHER_CUBE6_COMPONENT','source_certificate_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'other_h_polynomial_coefficients':[1,0,0,18,0,0,6],'unit_records':records,'meaning':'For q=-125/6, the h³!=6 branches satisfy the prior complete finite Koszul localization certificate. Ramified h³6 branch is separate exact3714 verification; combined formal proof/classification not yet registered.'};Path('work/3717_cube6_open_component_gcd.json').write_text(json.dumps(R,indent=2)+'\n');print(R['status'],len(records),flush=True)

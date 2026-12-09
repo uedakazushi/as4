@@ -1,0 +1,251 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Every P normal form with lambda*(lambda+1)*(r-1)*a*d!=0, including e=0/f=0 boundary values; both signs and every algebraic parameter.",
+  "parameter_units": [
+    "lam",
+    "lam + 1",
+    "r - 1",
+    "2*lam**2 + 2*lam + 1",
+    "2*lam**2 + 2*lam - r*(2*lam + 1) + 1"
+  ],
+  "additional_full_shared_units": [
+    "-2*lam**2 - 2*lam + r*(lam + 1) - 1",
+    "-2*lam*(2*lam**2 + 2*lam + 1) + r*(2*lam**2 + 2*lam + 1) - 1"
+  ],
+  "universal_ranks": {
+    "0True": {
+      "rank": 3,
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "determinant_norm": "(lam**4*r**4/1024 - lam**4*r**3/256 + 3*lam**4*r**2/512 - lam**4*r/256 + lam**4/1024 + lam**3*r**4/512 - lam**3*r**3/128 + 3*lam**3*r**2/256 - lam**3*r/128 + lam**3/512 + lam**2*r**4/512 - lam**2*r**3/128 + 3*lam**2*r**2/256 - lam**2*r/128 + lam**2/512 + lam*r**4/1024 - lam*r**3/256 + 3*lam*r**2/512 - lam*r/256 + lam/1024 + r**4/4096 - r**3/1024 + 3*r**2/2048 - r/1024 + 1/4096)/(lam**8 - 2*lam**7*r + 2*lam**7 + lam**6*r**2 - 3*lam**6*r + 2*lam**6 + lam**5*r**2 - 2*lam**5*r + lam**5 + lam**4*r**2/4 - lam**4*r/2 + lam**4/4)"
+    },
+    "0False": {
+      "rank": 3,
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "determinant_norm": "(lam**4*r**4/1024 - lam**4*r**3/256 + 3*lam**4*r**2/512 - lam**4*r/256 + lam**4/1024 + lam**3*r**4/512 - lam**3*r**3/128 + 3*lam**3*r**2/256 - lam**3*r/128 + lam**3/512 + lam**2*r**4/512 - lam**2*r**3/128 + 3*lam**2*r**2/256 - lam**2*r/128 + lam**2/512 + lam*r**4/1024 - lam*r**3/256 + 3*lam*r**2/512 - lam*r/256 + lam/1024 + r**4/4096 - r**3/1024 + 3*r**2/2048 - r/1024 + 1/4096)/(lam**8 - 2*lam**7*r + 2*lam**7 + lam**6*r**2 - 3*lam**6*r + 2*lam**6 + lam**5*r**2 - 2*lam**5*r + lam**5 + lam**4*r**2/4 - lam**4*r/2 + lam**4/4)"
+    },
+    "1True": {
+      "rank": 3,
+      "rows": [
+        0,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        3
+      ],
+      "determinant_norm": "(lam**4*r**2/16384 - lam**4*r/8192 + lam**4/16384 + lam**3*r**2/8192 - lam**3*r/4096 + lam**3/8192 + lam**2*r**2/8192 - lam**2*r/4096 + lam**2/8192 + lam*r**2/16384 - lam*r/8192 + lam/16384 + r**2/65536 - r/32768 + 1/65536)/(lam**6 + 4*lam**5 + 6*lam**4 + 4*lam**3 + lam**2)"
+    },
+    "1False": {
+      "rank": 3,
+      "rows": [
+        0,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        3
+      ],
+      "determinant_norm": "(lam**4*r**2/16384 - lam**4*r/8192 + lam**4/16384 + lam**3*r**2/8192 - lam**3*r/4096 + lam**3/8192 + lam**2*r**2/8192 - lam**2*r/4096 + lam**2/8192 + lam*r**2/16384 - lam*r/8192 + lam/16384 + r**2/65536 - r/32768 + 1/65536)/(lam**6 + 4*lam**5 + 6*lam**4 + 4*lam**3 + lam**2)"
+    },
+    "2True": {
+      "rank": 3,
+      "rows": [
+        0,
+        1,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "determinant_norm": "(lam**4/131072 + lam**3/65536 + lam**2/65536 + lam/131072 + 1/524288)/(lam**6 - 2*lam**5*r + 4*lam**5 + lam**4*r**2 - 7*lam**4*r + 7*lam**4 + 3*lam**3*r**2 - 10*lam**3*r + 7*lam**3 + 13*lam**2*r**2/4 - 15*lam**2*r/2 + 17*lam**2/4 + 3*lam*r**2/2 - 3*lam*r + 3*lam/2 + r**2/4 - r/2 + 1/4)"
+    },
+    "2False": {
+      "rank": 3,
+      "rows": [
+        0,
+        1,
+        3
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "determinant_norm": "(lam**4/131072 + lam**3/65536 + lam**2/65536 + lam/131072 + 1/524288)/(lam**6 - 2*lam**5*r + 4*lam**5 + lam**4*r**2 - 7*lam**4*r + 7*lam**4 + 3*lam**3*r**2 - 10*lam**3*r + 7*lam**3 + 13*lam**2*r**2/4 - 15*lam**2*r/2 + 17*lam**2/4 + 3*lam*r**2/2 - 3*lam*r + 3*lam/2 + r**2/4 - r/2 + 1/4)"
+    },
+    "3True": {
+      "rank": 3,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "determinant_norm": "(lam**8/131072 - lam**7*r/65536 + lam**7/32768 + lam**6*r**2/131072 - 7*lam**6*r/131072 + lam**6/16384 + 3*lam**5*r**2/131072 - 3*lam**5*r/32768 + 5*lam**5/65536 + 17*lam**4*r**2/524288 - 25*lam**4*r/262144 + 17*lam**4/262144 + 7*lam**3*r**2/262144 - 17*lam**3*r/262144 + 5*lam**3/131072 + 7*lam**2*r**2/524288 - 15*lam**2*r/524288 + lam**2/65536 + lam*r**2/262144 - lam*r/131072 + lam/262144 + r**2/2097152 - r/1048576 + 1/2097152)/(lam**10 + 4*lam**9 + 6*lam**8 + 4*lam**7 + lam**6)"
+    },
+    "3False": {
+      "rank": 3,
+      "rows": [
+        0,
+        1,
+        2
+      ],
+      "columns": [
+        0,
+        1,
+        2
+      ],
+      "determinant_norm": "(lam**8/131072 - lam**7*r/65536 + lam**7/32768 + lam**6*r**2/131072 - 7*lam**6*r/131072 + lam**6/16384 + 3*lam**5*r**2/131072 - 3*lam**5*r/32768 + 5*lam**5/65536 + 17*lam**4*r**2/524288 - 25*lam**4*r/262144 + 17*lam**4/262144 + 7*lam**3*r**2/262144 - 17*lam**3*r/262144 + 5*lam**3/131072 + 7*lam**2*r**2/524288 - 15*lam**2*r/524288 + lam**2/65536 + lam*r**2/262144 - lam*r/131072 + lam/262144 + r**2/2097152 - r/1048576 + 1/2097152)/(lam**10 + 4*lam**9 + 6*lam**8 + 4*lam**7 + lam**6)"
+    },
+    "A": {
+      "rank": 5,
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "determinant_norm": "(r**2/64 - r/32 + 1/64)/lam**4"
+    },
+    "B": {
+      "rank": 5,
+      "rows": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "determinant_norm": "(lam**4/8192 + lam**3/4096 + lam**2/4096 + lam/8192 + 1/32768)/(lam**6 + 4*lam**5 + 6*lam**4 + 4*lam**3 + lam**2)"
+    },
+    "C": {
+      "rank": 5,
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "determinant_norm": "(256*lam**2*r**4 - 1024*lam**2*r**3 + 1536*lam**2*r**2 - 1024*lam**2*r + 256*lam**2 + 512*lam*r**4 - 2048*lam*r**3 + 3072*lam*r**2 - 2048*lam*r + 512*lam + 256*r**4 - 1024*r**3 + 1536*r**2 - 1024*r + 256)/(lam**6 - 2*lam**5*r + 2*lam**5 + lam**4*r**2 - 3*lam**4*r + 2*lam**4 + lam**3*r**2 - 2*lam**3*r + lam**3 + lam**2*r**2/4 - lam**2*r/2 + lam**2/4)"
+    },
+    "D": {
+      "rank": 5,
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "determinant_norm": "(512*lam**2*r**2 - 1024*lam**2*r + 512*lam**2)/(lam**4 + 2*lam**3 + 2*lam**2 + lam + 1/4)"
+    }
+  },
+  "new_linear_generators": {
+    "w": [
+      "1",
+      "0",
+      "8*lambda*(-1+i)/(2*lambda+1+i)",
+      "-8*(1+i)*(lambda+1)/(2*lambda+1+i)"
+    ],
+    "z": [
+      "1",
+      "-8*i*(2*lambda+1+i)/(2*lambda+1-i)",
+      "8*lambda*(1+i)/(2*lambda+1-i)",
+      "0"
+    ]
+  },
+  "plane_colon_cycle": [
+    "(aE:b)=C",
+    "(bE:w)=B",
+    "(cE:d)=D",
+    "(dE:z)=A"
+  ],
+  "rank_two_forms": {
+    "A": "Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [-16*lam*(lam + 1)/(2*lam**2 + 2*lam - r*(2*lam + 1) + 1), 2*I*lam*(lam + 1)/(2*lam**2 + 2*lam - r*(2*lam + 1) + 1), 0, 0], [-8*I, 1, 0, 0]])",
+    "B": "Matrix([[0, 0, 16*lam*(lam + 1)/(2*lam**2 + 2*lam - r*(2*lam + 1) + 1), -8*I], [0, 0, -2*I*lam*(lam + 1)/(2*lam**2 + 2*lam - r*(2*lam + 1) + 1), 1], [0, 0, 0, 0], [0, 0, 0, 0]])"
+  },
+  "rank_two_determinants": [
+    "-32*lam*(lam + 1)/(2*lam**2 + 2*lam - r*(2*lam + 1) + 1)",
+    "32*lam*(lam + 1)/(2*lam**2 + 2*lam - r*(2*lam + 1) + 1)"
+  ],
+  "apolar_algebra": {
+    "two_plus_two_rank": 6,
+    "one_plus_three_rank": 4,
+    "three_plus_one_rank": 4,
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "conciseness_argument": "A first-slot contraction kernel of cyclic W also kills the second slot. Since im(W_22)=im(R), it kills both slots of R, hence Sym(R)=U. The common contraction matrix of U has constant rank4.",
+    "no_quadraticity_assumed": "The full tensor annihilator defines the finite Frobenius apolar algebra. Its bilinear products match R. The verified filtration proves it Koszul, hence quadratic, identifying it with the quadratic dual."
+  },
+  "filtration": "Four coordinate principal ideals; A=ab,B=cd,C=bw,D=dz; all hyperplane ideals containing A1 or B1;0 and E_plus.",
+  "uniform_minor_method": "The displayed symbolic minor has norm under i->-i a unit in the real-coefficient parameter localization. No numerical or finite-field specialization is used by this verifier.",
+  "conclusion": "Every allowed P is Koszul four-dimensional CY AS-regular with Hilbert series(1-t)^-4. Together with244,247,248, this completes the full-shared-support stratum.",
+  "isomorphism_and_automorphisms": "Exactly the four ordinary parameter transformations of244; graded automorphisms are scalars at every allowed value.",
+  "limitations": [
+    "Other supports/geometric/Nakayama strata, independent audit, novelty and complete global classification remain open."
+  ]
+}

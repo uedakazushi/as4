@@ -1,0 +1,106 @@
+{
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "family_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_THREE_PARAMETER_AS_FAMILY.tex",
+  "family_proof_sha256": "1fe95d41ff497c2fddfd17346edec6e03e67f3423e419bc8984f70daf834b677",
+  "seed_filtration_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json",
+  "seed_filtration_input_sha256": "a38fcdc4edb161b9683bcc63119ed7b5d4d0822134f6debe3ff6d41968ed2b18",
+  "scope": "Fixed rational projectionx=2,y=t=0: unconditional ORIGINAL P-unit rank6cycliccandidates are exactlytwelve knownconstructedASpoints, sixclasses/sign/allAutGm. No three-linear assumptions. Fullfixedcyclicspace reconstructed; boundaryP*V identities andP*L*v11 identities exactlyQQverified; conditionalQQGB length12. No generic/off-axis/fullAS4 exhaustion.",
+  "models": [
+    "double_h_line",
+    "double_h_infinity",
+    "h_cube4_four_finite_nonAS"
+  ],
+  "expected_new_degree": 2,
+  "h_open_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_X_AXIS_FINITE_OPEN_KOSZUL_FILTRATION.tex",
+  "h_open_proof_sha256": "157a7647339f9f92a309dbd857df81e219d4c003c2e7409510974d205f33711c",
+  "h_open_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_x_axis_finite_open_Koszul_filtration_certificate.json",
+  "h_open_certificate_sha256": "530fa9cc33c995a5de2dd618577332aefab1b2804fa54fe2b9f2a0f93288e4a3",
+  "prior_open_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_COMPLETE_CLOSED_AXIS_AS_SUBSET.tex",
+  "prior_open_proof_sha256": "28257bc859d1d21da15d4b3d705550bb3bfb9a790cb40a5c5d74d87d76750e21",
+  "prior_open_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_complete_closed_axis_AS_subset_certificate.json",
+  "prior_open_certificate_sha256": "792af1312813f28f43447e54e9333bc886cddfa144b8007e0ca3eb4cb1a03f50",
+  "normalizer_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_Q_ATLAS.tex",
+  "normalizer_proof_sha256": "22c21272b44afc76d6fdc1d707ad0c76e51571aa917e74a53b4c01357e54db46",
+  "homogeneous_V": [
+    [
+      "0",
+      "(2*hh**3 + 1)/hh",
+      "0"
+    ],
+    [
+      "3/hh",
+      "0",
+      "1/hh"
+    ],
+    [
+      "0",
+      "(4*hh**3 + 2)/hh**2",
+      "0"
+    ],
+    [
+      "(-6*hh**3 - 3)/hh**2",
+      "0",
+      "-1/hh**2"
+    ],
+    [
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "(-4*hh**3 - 3)/(2*hh**2)",
+      "0",
+      "-1/(2*hh**2)"
+    ],
+    [
+      "0",
+      "(1 - 2*hh**3)/(2*hh)",
+      "0"
+    ],
+    [
+      "(4*hh**3 + 3)/(2*hh)",
+      "0",
+      "1/(2*hh)"
+    ],
+    [
+      "0",
+      "hh**(-2)",
+      "0"
+    ],
+    [
+      "0",
+      "2*hh**3 + 1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "expected_AS_points": 10,
+  "expected_non_AS_points": 2,
+  "expected_AS_classes": 5,
+  "expected_AS_at_last_q": 0,
+  "necessary_quadrics_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_fifteen_necessary_quadrics.json",
+  "necessary_quadrics_input_sha256": "5f49b4214c114ee0818528d42414e42b91f886318cc34151ea223ce5c424f55b",
+  "necessary_quadrics_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_FIFTEEN_NECESSARY_QUADRICS.tex",
+  "necessary_quadrics_proof_sha256": "419e9254e488a30dba995db8e00a5b3041df74c1115653cc58d681dc134f9841",
+  "linear_identity_weights": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_x2_unconditional_exhaustion_linear_identity_weights.json.gz",
+  "linear_identity_weights_sha256": "50beb2b0be4c60c20270a0efeff77bb560e21c90659c912856d21f53aa3275fd",
+  "boundary_identity_weights": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_x2_unconditional_exhaustion_boundary_identity_weights.json.gz",
+  "boundary_identity_weights_sha256": "bc6ab16c1645bd2151a63c9b3b93c38b3ffae23cfac855943332a11eccaeae9f",
+  "parameter_point": [
+    2,
+    0,
+    0
+  ],
+  "expected_original_candidate_length": 12,
+  "expected_graded_classes_per_sign": 6
+}

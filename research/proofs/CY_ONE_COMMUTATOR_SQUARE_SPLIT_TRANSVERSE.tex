@@ -1,0 +1,186 @@
+\clearpage
+\section{平方・分裂二次式追加型の横断外側交換子}
+\label{sec:cy-one-commutator-square-split-transverse}
+次の対称射影を扱う。
+\[
+ U_0=\langle ac,ad,bc,bd\rangle,\qquad
+ U=U_0+k(a^2+cd),\qquad L_1=\langle a,b\rangle,\quad L_2=\langle c,d\rangle.
+\]
+本節の範囲は、唯一の実交換子が$s[a,b]+t[c,d]$で、$t\ne0$の場合である。
+交差成分を持つ交換子と、$t=0$の場合はまだ含めない。
+可換多項式$cd$をテンソルへ移す際は$(c\otimes d+d\otimes c)/2$を用いる。
+
+\begin{theorem}\label{thm:cy-square-split-transverse-complete}
+本節の全AS正則代数は六つの連続族と一つの孤立型に分類される。
+実交換子は$[c,d]$、$\gamma=1/8$と規格化できる。
+\[
+ H=\begin{pmatrix}
+ x_0&x_1+2&x_3&x_5\\
+ x_1&x_2&x_5&x_6\\
+ x_3&x_5&x_4&x_7\\
+ x_5&x_6&x_7&x_8
+ \end{pmatrix},\qquad B_0=(0,H,0)
+\]
+と置く。六関係は
+\[
+ [c,d]=0,\qquad a^2+cd+\frac18[a,b]=0,\qquad
+ U_0+KB_0^{\mathsf T}A_0^{-1}=0
+\tag{ST1}
+\]
+で与えられる。表にない$x_i$は零とする。
+\[
+\begin{array}{c|l|l}
+ \text{型}&\text{非零を許す係数}&\text{パラメータと同型条件}\\\hline
+ A_0(h)&x_1=h-1&h\in k,\ h\sim-h\\
+ A_1(h)&x_0=1,\ x_1=h-1&h\in k,\ \text{厳密な一致}\\
+ A_2(h,\delta)&x_0=1,\ x_1=h-1,\ x_2=\delta
+   &\delta\ne0,\ (h,\delta)\sim(-h,\delta)\\
+ B_{c2}(\lambda)&x_0=\lambda,\ x_4=1&\lambda\in k,\ \text{厳密な一致}\\
+ B_{c1}&x_3=1&\text{孤立型}\\
+ B_{n2}(\lambda,\mu)&x_0=x_1=\lambda-1,\ x_2=\lambda+1,
+   \ x_4=x_7=x_8=\mu
+   &\mu\ne0,\ (\lambda,\mu)\sim(-\lambda,-\mu)\\
+ B_{n1}(\mu)&x_0=x_1=-1,\ x_2=1,\ x_3=x_5=x_6=\mu
+   &\mu\ne0,\ \mu\sim-\mu
+\end{array}
+\]
+全許容値でPBW、AS正則かつCYである。異なる行間の同型はない。
+各行内の全同型条件は表の通りであり、これ以外の同一視はない。
+\end{theorem}
+
+\paragraph{外側係数と階数条件}
+この射影における全混合係数行列は
+\[
+ B=\begin{pmatrix}
+ -2x_{12}&x_0&x_1+2x_{14}&x_3&x_5-x_9&-x_{10}\\
+ -2x_{13}&x_1&x_2&x_5-x_9&x_6&x_{11}\\
+ 0&x_3&x_5&x_4&x_7&-x_{12}\\
+ 0&x_5&x_6&x_7&x_8&x_{13}\\
+ x_9&x_{10}&x_{11}&x_{12}&x_{13}&x_{14}
+ \end{pmatrix}.
+\]
+外側条件は$x_9=s,x_{14}=t,x_{10}=\cdots=x_{13}=0$である。
+$H=B_0[:,ac,ad,bc,bd]$, $J_4=2A_0$とすると、Schur補行列$D$は
+\[
+ D_{\{ab,cd\}}=\begin{pmatrix}0&\gamma\\\gamma&0\end{pmatrix},
+ \qquad D_{\mathrm{cross}}=(1/8-\gamma)J_4-2H^{\mathsf T}J_4H.
+\]
+外側と交差座標を結ぶ成分は零である。
+$t e_{ab}-s e_{cd}\in\ker b$への制限から$\gamma st=0$となる。
+$a,b$の相対拡大により$t=1$とする。
+$\gamma=0$なら$D_{\mathrm{cross}}=0$の十個の式は矛盾する。
+実際、$\mathbb Q[x_0,\ldots,x_8,s]$上の次数逆辞書式Gr\"obner基底は$\{1\}$であり、
+検証器が全式からこれを再計算する。この計算は$s$による局所化を使わない。
+従って$\gamma\ne0$、$s=0$である。
+残る十式の基底は$\gamma-1/8$を含む。
+よって$\gamma=1/8$で、$\operatorname{im}H$は$J_4$について全等方となる。
+
+$H-H^{\mathsf T}=2(E_{01}-E_{10})$の台は$aL_2$である。
+定理\ref{thm:cy-segre-square-transverse-complete}の等方平面の議論より、
+\[
+ \operatorname{im}H\subset aL_2,
+ \qquad\text{または}\qquad \operatorname{im}H=L_1\ell
+\tag{ST2}
+\]
+となる。後者は階数2の場合だけを採用し、前者との重複を除く。
+追加式$cd$を保つ第二ブロックの群は対角行列と反対角行列である。
+従って直線$k\ell$には、二つの座標軸の軌道と、両係数が非零の軌道があり、
+代表をそれぞれ$\ell=c$, $\ell=c+d$に取れる。
+三つの像位置の行列は
+\[
+ H_A=\begin{pmatrix}x_0&x_1+2&0&0\\x_1&x_2&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},\quad
+ H_c=\begin{pmatrix}x_0&2&x_3&0\\0&0&0&0\\x_3&0&x_4&0\\0&0&0&0\end{pmatrix},
+\]
+\[
+ H_n=\begin{pmatrix}
+ x_0&x_0+2&x_3&x_3\\x_0&x_0+2&x_3&x_3\\
+ x_3&x_3&x_4&x_4\\x_3&x_3&x_4&x_4
+ \end{pmatrix}.
+\]
+$H_c,H_n$には$(x_3,x_4)\ne(0,0)$を課す。
+いずれも任意の残る係数でSchur条件を満たすため、候補の取り落としはない。
+
+\paragraph{全同型作用と七表示}
+二つのブロックは$U_0$から、$ka$と第二ブロックの無順序の二軸は追加式から内在的に定まる。
+追加二次形式のブロック階数は$(1,2)$なので、ブロック交換は不可能である。
+$t=1$に規格化した後の全生成元変換は$\operatorname{diag}(P,Q)$、
+\[
+ P=rN(u),\qquad N(u)=\begin{pmatrix}1&u\\0&1\end{pmatrix},\qquad rq\ne0.
+\]
+\[
+ Q=Q_+(q):=\begin{pmatrix}q&0\\0&r^2/q\end{pmatrix}
+ \quad\text{または}\quad
+ Q=Q_-(q):=\begin{pmatrix}0&q\\r^2/q&0\end{pmatrix},
+\tag{ST3}
+\]
+で尽くされる。作用は
+$H\mapsto(P\otimes Q)H(P\otimes Q)^{\mathsf T}/(\det P\det Q)$である。
+検証器はこの作用を全トップ上の恒等式として両成分で確認する。
+
+$H_A$では$h=x_1+1$, $z=q^2/r^2$とすると、三係数への作用は
+\[
+ (x_0,h,x_2)\mapsto(zx_0,h,z^{-1}x_2),\qquad
+ (x_0,h,x_2)\mapsto(-zx_2,-h,-z^{-1}x_0).
+\]
+$(x_0,x_2)$が両方零、一方だけ非零、両方非零の三場合が
+$A_0,A_1,A_2$を与える。一方だけ非零の場合は非零側を$x_0=1$に固定するため、
+その代表同士を結ぶ変換は対角成分だけであり、$h$と$-h$を同一視しない。
+
+$H_c$の像を保つ$Q$は対角で、
+\[
+ x_4'=zx_4,\qquad x_3'=z(x_3+ux_4),\qquad
+ x_0'=z(x_0+2ux_3+u^2x_4).
+\]
+$x_4\ne0$では$x_4=1,x_3=0$へ移り、
+$\lambda=(x_0x_4-x_3^2)/x_4^2$が不変となる。
+$x_4=0$では$x_3\ne0$なので$x_3=1,x_0=0$へ移る。
+これが$B_{c2},B_{c1}$である。
+
+$H_n$の像を保つ$Q$は$\varepsilon rI$または
+$\varepsilon r\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$、$\varepsilon=\pm1$である。
+$A=x_0+1$, $B=x_3$, $C=x_4$と置くと、作用は
+\[
+ (A,B,C)\mapsto(A+2uB+u^2C,B+uC,C)
+\]
+およびこの三係数全体の符号反転である。
+$C\ne0$では$B=0$とでき、$(\lambda,\mu)=(A-B^2/C,C)$が同時符号まで不変となる。
+$C=0$では$B\ne0$なので$A=0$とでき、$\mu=B$が符号まで不変となる。
+従って$B_{n2},B_{n1}$を得る。
+像の位置、上記の零・非零条件、不変係数により表の非重複と全同型条件が従う。
+
+\paragraph{全自己同型群}
+全群を実際の生成元行列$\operatorname{diag}(P,Q)$で記す。
+以下$r,q\ne0$, $u\in k$, $\varepsilon=\pm1$である。
+\[
+\begin{array}{c|c|l}
+ \text{型}&P&Q\\\hline
+ A_0(h),\ h\ne0&rN(u)&Q_+(q)\\
+ A_0(0)&rN(u)&Q_+(q)\text{ または }Q_-(q)\\
+ A_1(h)&rN(u)&\varepsilon rI\\
+ A_2(h,\delta),\ h\ne0&rN(u)&\varepsilon rI\\
+ A_2(0,\delta)&rN(u)&\varepsilon rI\text{ または }Q_-(q),\ q^2=-r^2/\delta\\
+ B_{c2},B_{c1},B_{n2},B_{n1}&rI&\varepsilon rI
+\end{array}
+\]
+これは(ST3)の係数安定化条件を全て解いた結果である。
+特に$B_n$の符号作用は非零の$\mu$を反転するので自己同型を追加しない。
+全表示の保存性と、$h=0$で増える成分はトップ上で検証した。
+
+\paragraph{全許容値での正則性}
+$A$型と$B_c$型は$a<c<b<d$で六つの逆順積を解き、四つの三次重なりが恒等的に解消する。
+$B_n$型は生成元への可逆変換
+\[
+ a\mapsto a,\quad b\mapsto b,\quad c\mapsto c+d,\quad d\mapsto c-d
+\]
+で関係空間を移した後、$a<c<d<b$で同じ検証を行う。
+全係数は多項式であり、パラメータによる割算や特定値の除外を使わない。
+従って全型が二次Groebner基底を持ち、KoszulかつHilbert級数$(1-t)^{-4}$となる。
+Schur条件より全トップの中間階数は6であり、最初の平坦化の列$2,3,11,27$の
+小行列式は、七表示を通じて定数$1/64$である。
+これにより双対の次数$1$対$3$と$2$対$2$の積対が非退化となり、Frobenius性からAS正則性が従う。
+全トップの符号付き巡回性は中山自己同型が恒等写像であることを与える。
+
+\texttt{verify\_cy\_one\_commutator\_square\_split\_transverse.py}は、
+全混合係数、二つの消去、全群作用、七表示のPBW重なり、定数小行列式、
+全自己同型の両成分を厳密検証する。
+$t=0$ の枝を含む外側の分類は系\ref{cor:cy-square-split-external-complete}に従う。

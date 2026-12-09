@@ -1,0 +1,63 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 3,
+  "completed": 3,
+  "reports": [
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "Fzero_Gzero",
+      "source": "/workspace/as4/work/1025_double_flag_a1_v6zero/double3_flag_a_eps1_Fzero_Gzero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "6": "0",
+        "3": "0",
+        "12": "0"
+      },
+      "script_sha256": "9f9a13856bea2dbd2055f877a4c25626c8d7517da263dd0c4a8f1181f7b47d93",
+      "status": "UNIT",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "v7zero",
+      "source": "/workspace/as4/work/1025_double_flag_a1_v6zero/double3_flag_a_eps1_v7zero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "6": "0",
+        "3": "0",
+        "12": "0",
+        "7": "0"
+      },
+      "script_sha256": "0a84b0fb8b68c7b27cdd648ba1aee185151467a51ddd5e89026bd283b44370a3",
+      "status": "PROPER",
+      "seconds": 0.04,
+      "returncode": 0
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "Fzero_v13zero",
+      "source": "/workspace/as4/work/1025_double_flag_a1_v6zero/double3_flag_a_eps1_Fzero_v13zero.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1",
+        "9": "0",
+        "6": "0",
+        "3": "0",
+        "12": "0",
+        "13": "0"
+      },
+      "script_sha256": "8cdc65f7c4c9066916db250a1058a72d2ffaee9aea31c596bd72baca859b7089",
+      "status": "PROPER",
+      "seconds": 0.06,
+      "returncode": 0
+    }
+  ]
+}

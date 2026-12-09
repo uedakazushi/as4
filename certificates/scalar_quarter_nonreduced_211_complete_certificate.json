@@ -1,0 +1,410 @@
+{
+  "status": "PASS",
+  "scope": "Scalar +/-iI,c0,nondegenerate finite base scheme of type2+1+1. All AS-regular objects are J or the stated Jordan Ore family in its c0 domain.",
+  "primitive_cyclic_kernel_dimension": 18,
+  "principal_8_pfaffians": 495,
+  "exact_cas_steps": [
+    {
+      "case": "one_nonzero",
+      "singular_version": "4.4.1",
+      "script_sha256": "2462f086ad7d2e681fef4784e8f909a61c855d99e8c71a1d9cdfb5d098b95c06",
+      "script": "certificates/nonreduced_211_elimination/one_nonzero.sing",
+      "substitutions": {
+        "0": "1",
+        "1": "0",
+        "2": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "both_v3zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "2de9f9a061640c9898e51e09a3189f3edd69389e1d1374079b7e2551d94ab75f",
+      "script": "certificates/nonreduced_211_elimination/both_v3zero.sing",
+      "substitutions": {
+        "0": "1",
+        "1": "1",
+        "2": "0",
+        "3": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "both_v10one",
+      "singular_version": "4.4.1",
+      "script_sha256": "a96496629799e4ab479d0d3ca881ce783df27f264f85c7fb3d4437215433c4c9",
+      "script": "certificates/nonreduced_211_elimination/both_v10one.sing",
+      "substitutions": {
+        "0": "1",
+        "1": "1",
+        "2": "0",
+        "3": "1",
+        "10": "1"
+      },
+      "unit": false,
+      "targets": [
+        "v4**4",
+        "v5**4",
+        "v6**4",
+        "v7**4 - 8*v7**3 + 24*v7**2 - 32*v7 + 16",
+        "v8**4 - 8*v8**3 + 24*v8**2 - 32*v8 + 16",
+        "v9**4 + 8*v9**3 + 24*v9**2 + 32*v9 + 16",
+        "v11**4",
+        "v12**4",
+        "v13**4 + 8*v13**3 + 24*v13**2 + 32*v13 + 16",
+        "v14**4",
+        "v15**4 - 8*v15**3 + 24*v15**2 - 32*v15 + 16",
+        "v16**4 + 16*v16**3 + 96*v16**2 + 256*v16 + 256",
+        "v17**4 + 8*v17**3 + 24*v17**2 + 32*v17 + 16"
+      ]
+    },
+    {
+      "case": "both_v10zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "324ae85e4c854bbde7a495ef1aef8bc1210d598c4027d0e55f49aa940692f387",
+      "script": "certificates/nonreduced_211_elimination/both_v10zero.sing",
+      "substitutions": {
+        "0": "1",
+        "1": "1",
+        "2": "0",
+        "3": "1",
+        "10": "0"
+      },
+      "unit": false,
+      "targets": [
+        "v4**4",
+        "v5**4",
+        "v6**4",
+        "v7**4",
+        "v8**4",
+        "16*v14**8 + 32*v14**6*v9 + 24*v14**4*v9**2 + 8*v14**2*v9**3 + v9**4",
+        "v11**4 - 8*v11**3*v14 + 24*v11**2*v14**2 - 32*v11*v14**3 + 16*v14**4",
+        "v12**4 - 8*v12**3*v14 + 24*v12**2*v14**2 - 32*v12*v14**3 + 16*v14**4",
+        "v13**4 + 8*v13**3*v14**2 + 24*v13**2*v14**4 + 32*v13*v14**6 + 16*v14**8",
+        "v15**4",
+        "v16**4",
+        "16*v14**8 - 32*v14**6*v17 + 24*v14**4*v17**2 - 8*v14**2*v17**3 + v17**4",
+        "4096*h**4*v14**12 - 2048*h**3*v14**9 + 384*h**2*v14**6 - 32*h*v14**3 + 1"
+      ]
+    },
+    {
+      "case": "r1_base",
+      "singular_version": "4.4.1",
+      "script_sha256": "3fe2296a5d24beb16aae409569e432dfe7df75e1fe98581476b63d36fcd46ce0",
+      "script": "certificates/nonreduced_211_elimination/r1_base.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "8": "2*v10 - v11 + 2*v14 + 2"
+      },
+      "unit": false,
+      "targets": [
+        "v11**2*v6 + 4*v14**2*v6",
+        "2*v12*v7**2 - v7",
+        "2*v12**2*v7 - v12"
+      ]
+    },
+    {
+      "case": "r1_v7one_v4zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "3c007dfdc7d082cf74ee56a7f92e9bf776de3da9046df7c8d133cc4194f3e45e",
+      "script": "certificates/nonreduced_211_elimination/r1_v7one_v4zero.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "8": "2*v10 - v11 + 2*v14 + 2",
+        "6": "0",
+        "7": "1",
+        "4": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "r1_J",
+      "singular_version": "4.4.1",
+      "script_sha256": "7881145c88db3bb375fcb1f0e01ce9cf912e25729f0abf113d97c40bf0f5f199",
+      "script": "certificates/nonreduced_211_elimination/r1_J.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "8": "2*v10 - v11 + 2*v14 + 2",
+        "6": "0",
+        "7": "1",
+        "4": "1"
+      },
+      "unit": false,
+      "targets": [
+        "v2**4",
+        "v3**4",
+        "v5**4",
+        "16*v10**4 - 32*v10**3*v11 + 64*v10**3*v14 + 32*v10**3 + 24*v10**2*v11**2 - 96*v10**2*v11*v14 - 48*v10**2*v11 + 96*v10**2*v14**2 + 96*v10**2*v14 + 24*v10**2 - 8*v10*v11**3 + 48*v10*v11**2*v14 + 24*v10*v11**2 - 96*v10*v11*v14**2 - 96*v10*v11*v14 - 24*v10*v11 + 64*v10*v14**3 + 96*v10*v14**2 + 48*v10*v14 + 8*v10 + v11**4 - 8*v11**3*v14 - 4*v11**3 + 24*v11**2*v14**2 + 24*v11**2*v14 + 6*v11**2 - 32*v11*v14**3 - 48*v11*v14**2 - 24*v11*v14 - 4*v11 + 16*v14**4 + 32*v14**3 + 24*v14**2 + 8*v14 + 1",
+        "v9**4",
+        "v10**4",
+        "v11**4 - 4*v11**3 + 6*v11**2 - 4*v11 + 1",
+        "v12**4 - 2*v12**3 + 3*v12**2/2 - v12/2 + 1/16",
+        "v13**4",
+        "v14**4",
+        "v15**4",
+        "v16**4",
+        "v17**4"
+      ]
+    },
+    {
+      "case": "r1_remaining",
+      "singular_version": "4.4.1",
+      "script_sha256": "50a77a7886fe9a1332b68d53f9c15704680d931506bb2ba0e9b3739bfda04388",
+      "script": "certificates/nonreduced_211_elimination/r1_remaining.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "8": "2*v10 - v11 + 2*v14 + 2",
+        "6": "0",
+        "7": "0",
+        "12": "0"
+      },
+      "unit": false,
+      "targets": [
+        "v2",
+        "v3"
+      ]
+    },
+    {
+      "case": "r1_v9one",
+      "singular_version": "4.4.1",
+      "script_sha256": "47baf222b7880c2d582490e6c95cb4c3e29378d4bd4dff0433260cf8a0bf3d2a",
+      "script": "certificates/nonreduced_211_elimination/r1_v9one.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "8": "2*v10 - v11 + 2*v14 + 2",
+        "6": "0",
+        "7": "0",
+        "12": "0",
+        "2": "0",
+        "3": "0",
+        "4": "1",
+        "9": "1",
+        "16": "0"
+      },
+      "unit": false,
+      "targets": [
+        "v14**4 - 4*v14**3*v5 + 6*v14**2*v5**2 - 4*v14*v5**3 + v5**4",
+        "16*v10**4 - 32*v10**3*v11 + 64*v10**3*v14 + 32*v10**3 + 24*v10**2*v11**2 - 96*v10**2*v11*v14 - 48*v10**2*v11 + 96*v10**2*v14**2 + 96*v10**2*v14 + 24*v10**2 - 8*v10*v11**3 + 48*v10*v11**2*v14 + 24*v10*v11**2 - 96*v10*v11*v14**2 - 96*v10*v11*v14 - 24*v10*v11 + 64*v10*v14**3 + 96*v10*v14**2 + 48*v10*v14 + 8*v10 + v11**4 - 8*v11**3*v14 - 4*v11**3 + 24*v11**2*v14**2 + 24*v11**2*v14 + 6*v11**2 - 32*v11*v14**3 - 48*v11*v14**2 - 24*v11*v14 - 4*v11 + 16*v14**4 + 32*v14**3 + 24*v14**2 + 8*v14 + 1",
+        "v10**4 + 4*v10**3*v14 + 6*v10**2*v14**2 + 4*v10*v14**3 + v14**4",
+        "v11**4 - 4*v11**3 + 6*v11**2 - 4*v11 + 1",
+        "16*v14**4 + 32*v14**3*v15 + 24*v14**2*v15**2 + 8*v14*v15**3 + v15**4",
+        "256*v14**8 + 256*v14**6 + 96*v14**4 + 16*v14**2 + 1",
+        "h**4 - 4*h**3 + 6*h**2 - 4*h + 1"
+      ]
+    },
+    {
+      "case": "r1_pure",
+      "singular_version": "4.4.1",
+      "script_sha256": "76c2d0fca11560f4cfa10d68e58bb597b722e9be77af7596cad5f22b0835e6bb",
+      "script": "certificates/nonreduced_211_elimination/r1_pure.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "8": "2*v10 - v11 + 2*v14 + 2",
+        "6": "0",
+        "7": "0",
+        "12": "0",
+        "2": "0",
+        "3": "0",
+        "4": "1",
+        "9": "0",
+        "13": "0"
+      },
+      "unit": false,
+      "targets": [
+        "8*v10*v14 + v11**2 - 4*v11*v14 - 2*v11 + 4*v14**2 + 4*v14",
+        "2*v10 - v11 + 2*v5 + 1",
+        "2*v10*v11**2 + 8*v10*v14**2 - 2*v11**3 + 2*v11**2*v14 + 2*v11**2 - 8*v11*v14**2 + 8*v14**3 + 8*v14**2",
+        "v11**2*v16 + 4*v14**2*v16",
+        "v11**2*v17 + 4*v14**2*v17"
+      ]
+    }
+  ],
+  "bad_canonical_points": {
+    "v10one": {
+      "realified_integer_relation_rank": 1934,
+      "degree5_dimension": 57,
+      "required_dimension": 56
+    },
+    "v10zero": {
+      "realified_integer_relation_rank": 1934,
+      "degree5_dimension": 57,
+      "required_dimension": 56
+    }
+  },
+  "uniform_cubic_obstructions": [
+    {
+      "family": "v9_plus",
+      "parameters": [
+        "alpha",
+        "beta"
+      ],
+      "generic_cubic_relation_rank": 42,
+      "uniform_cubic_dimension_lower_bound": 22,
+      "exact_rational_factorization_identity": true,
+      "argument": "The exact rational-function factorization proves that every(rank+1)-minor is the zero rational function;after clearing only denominators of the original relation matrix,the polynomial identities persist at every allowed specialization.",
+      "coordinates": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "I/2",
+        "0",
+        "0",
+        "1",
+        "1",
+        "-I/2",
+        "1",
+        "0",
+        "alpha",
+        "I/2",
+        "-I",
+        "0",
+        "beta"
+      ],
+      "original_relation_denominators": [
+        "1",
+        "2"
+      ],
+      "seconds": 1.2076599940046435
+    },
+    {
+      "family": "v9_minus",
+      "parameters": [
+        "alpha",
+        "beta"
+      ],
+      "generic_cubic_relation_rank": 42,
+      "uniform_cubic_dimension_lower_bound": 22,
+      "exact_rational_factorization_identity": true,
+      "argument": "The exact rational-function factorization proves that every(rank+1)-minor is the zero rational function;after clearing only denominators of the original relation matrix,the polynomial identities persist at every allowed specialization.",
+      "coordinates": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-I/2",
+        "0",
+        "0",
+        "1",
+        "1",
+        "I/2",
+        "1",
+        "0",
+        "alpha",
+        "-I/2",
+        "I",
+        "0",
+        "beta"
+      ],
+      "original_relation_denominators": [
+        "1",
+        "2"
+      ],
+      "seconds": 0.452940414994373
+    },
+    {
+      "family": "line_plus",
+      "parameters": [
+        "z",
+        "L",
+        "M",
+        "T"
+      ],
+      "generic_cubic_relation_rank": 42,
+      "uniform_cubic_dimension_lower_bound": 22,
+      "exact_rational_factorization_identity": true,
+      "argument": "The exact rational-function factorization proves that every(rank+1)-minor is the zero rational function;after clearing only denominators of the original relation matrix,the polynomial identities persist at every allowed specialization.",
+      "coordinates": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-I/2",
+        "0",
+        "0",
+        "2*z + 1 + I",
+        "0",
+        "I*z - 1/2 + I/2",
+        "2*I*z",
+        "0",
+        "0",
+        "z",
+        "L",
+        "M",
+        "T"
+      ],
+      "original_relation_denominators": [
+        "(1 + I)*(z*(1 - I) + 1)",
+        "1",
+        "2",
+        "2*I*(z*(1 - I) + 1)",
+        "2*z",
+        "8*z"
+      ],
+      "seconds": 1.3379229670099448
+    },
+    {
+      "family": "line_minus",
+      "parameters": [
+        "z",
+        "L",
+        "M",
+        "T"
+      ],
+      "generic_cubic_relation_rank": 42,
+      "uniform_cubic_dimension_lower_bound": 22,
+      "exact_rational_factorization_identity": true,
+      "argument": "The exact rational-function factorization proves that every(rank+1)-minor is the zero rational function;after clearing only denominators of the original relation matrix,the polynomial identities persist at every allowed specialization.",
+      "coordinates": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "I/2",
+        "0",
+        "0",
+        "2*z + 1 - I",
+        "0",
+        "-I*z - 1/2 - I/2",
+        "-2*I*z",
+        "0",
+        "0",
+        "z",
+        "L",
+        "M",
+        "T"
+      ],
+      "original_relation_denominators": [
+        "(1 + I)*(z*(1 - I) - I)",
+        "1",
+        "2",
+        "2*I*(z*(1 - I) - I)",
+        "2*z",
+        "8*z"
+      ],
+      "seconds": 1.3236997260100907
+    }
+  ],
+  "conic_inverse": {
+    "p": "(1 - I)*(2 - 2*y)/(2*(y - 2*z - 1 - I))",
+    "r": "(1 + I)*(u*((1 - I)**2*(2 - 2*y)**2/(4*(y - 2*z - 1 - I)**2) + I) - I*((1 - I)*(2 - 2*y)/(2*(y - 2*z - 1 - I)) - 1)*((1 - I)*(2 - 2*y)/(2*(y - 2*z - 1 - I)) + I))/2"
+  },
+  "classification": "J,Aut Gm^2 x Ga x C2;O_(p,r) with p!=0,1,i,p^2!=-i and r arbitrary,modulo(p,r)->(i/p,-2/p-i*r/p^2).",
+  "limitations": [
+    "The elimination steps explicitly depend on exact Singular4.4.1 replay.",
+    "Other base geometries,independent audit,novelty search,and global classification remain open."
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "simple3_flag_axis_eps1",
+    "targets": [
+      "v0*v1*v9 - v0*v2*v8/2 - v0*v4*v8 - v0*v5*v8",
+      "v0*v2*v9/2 - v0*v4*v9 - v0*v6*v8",
+      "v0*v3*v9 - v0*v7*v8",
+      "-v0*v8*v9",
+      "-v0*v10*v8 - v0*v11*v8/2 - v0*v13*v8 - v1*v2*v9/2 - v1*v4*v9 + v2**2*v8/2 + v2*v4*v8",
+      "-v0*v11*v9/2 - v0*v13*v9 - v2*v5*v9/2 + v2*v6*v8/2 - v4*v5*v9 + v4*v6*v8"
+    ],
+    "scope": "Guidance membership with stored untrusted GB only;no necessity adopted until primitive replay."
+  },
+  {
+    "name": "simple3_flag_edge_eps0",
+    "targets": [
+      "-v0*v1*v11 - v0*v4*v8/2 + v0*v7*v8 - v0*v8**2 - v1*v2*v4 + v1*v4**2/2 - v1*v4*v7 + v1*v4*v8",
+      "-v0*v11*v3 - v0*v5*v8 + v1*v4*v5 - v2*v3*v4",
+      "-v0*v11*v2 - v0*v11*v4/2 - v0*v11*v7 + v0*v11*v8/2 + v0*v13*v8 - v0*v6*v8 - v1*v11*v4/2 - v1*v13*v4 + v1*v4*v6 - v2**2*v4 - v2*v4**2/2 - v2*v4*v7",
+      "-v0*v8*v9 - v1*v11*v3 + v1*v4*v9 - v2*v3*v8",
+      "-v0*v10*v8 - v0*v11*v8/2 - v0*v13*v8 + v1*v10*v4 - v1*v11*v7 + v1*v13*v4 - v2*v4*v8/2 - v2*v7*v8",
+      "-v0*v11*v9/2 - v0*v13*v9 + v1*v11*v5/2 + v1*v13*v5 + v11*v2*v3/2 - v13*v2*v3 - v2*v4*v9 + v2*v5*v8"
+    ],
+    "scope": "Guidance membership with stored untrusted GB only;no necessity adopted until primitive replay."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "status": "PASS_EXACT_ROW_VERIFIER_FULL_SOURCE_AND_TARGET_COUNTER_SNAPSHOTS_MIXED_VALID_INVALID_EARLY_DRAIN_ZERO_TARGET_NEGATIVE_AND_WRONG_PARENT_SHA_REJECTION",
+  "controls": [
+    {
+      "fixture": "mixed",
+      "valid_relations": 1,
+      "counter_role": "source",
+      "whole_snapshot_bytes_and_parent_SHA_checked": true
+    },
+    {
+      "fixture": "all_invalid",
+      "valid_relations": 0,
+      "counter_role": "source",
+      "whole_snapshot_bytes_and_parent_SHA_checked": true
+    },
+    {
+      "fixture": "target_counter",
+      "valid_relations": 0,
+      "counter_role": "target",
+      "whole_snapshot_bytes_and_parent_SHA_checked": true
+    },
+    {
+      "fixture": "zero_target",
+      "valid_relations": 1,
+      "counter_role": null,
+      "whole_snapshot_bytes_and_parent_SHA_checked": true
+    }
+  ],
+  "scope": "Small independent byte fixtures and symbolic known-row identities; real data verification separate."
+}

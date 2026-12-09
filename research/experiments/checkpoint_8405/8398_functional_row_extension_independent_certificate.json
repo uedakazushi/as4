@@ -1,0 +1,25 @@
+{
+  "status": "PASS_INJECTIVE_FUNCTIONAL_ROW_EXTENSION_FULL_REFERENCE_BYTES_SEALS_NATIVE_ALL_CELL_V_ACTUAL_CLOSE_FRESH_W_AND_SEMANTIC_NEGATIVES",
+  "output_raw_sha256": "87fe86d76c857a6e5b9b85a8463ceacbeb210888ba0d353394e77eaa4051193b",
+  "output_RAW_bytes": 3702,
+  "all_source_target_derived_cells_checked": true,
+  "all_original_coordinates_identical": true,
+  "source_target_roles_preserved": true,
+  "checked_left_inverse_is_deleting_derived_coordinate": true,
+  "actual_P_child_closed_before_fresh_W": true,
+  "compressed_P_W_all_bytes_equal": true,
+  "physical_and_logical_limits_unchanged": true,
+  "negative_controls": [
+    "changed_target_derived_coordinate_with_all_new_hashes",
+    "changed_original_source_coordinate_with_all_new_hashes",
+    "input_sha",
+    "trace_sha",
+    "output_sha",
+    "mode",
+    "restore_nonempty_sealed_child_forbidden",
+    "existing_coordinate",
+    "duplicate_functional_row",
+    "changed_functional_under_fresh_trace_hash"
+  ],
+  "actual_large_module_operation_applied": false
+}

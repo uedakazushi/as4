@@ -1,0 +1,39 @@
+{
+  "status": "PASS_THREE_ACTUAL_VIRTUAL_TARGET_LITERAL_SNAPSHOTS_FULL_RAW_AND_GZIP_BYTE_REASSEMBLY",
+  "original_frame": "work/7462_actual_virtual_delta_squared_projection_targets.bin.gz",
+  "original_frame_raw_sha256": "b0295047cef64655d256695c5677677af36789eebbc893736aad485ebf484d99",
+  "original_frame_raw_bytes": 119559680,
+  "original_frame_compressed_sha256": "d14e1378b3aced76ffe5bde73945f505654991a27aeb1fe951392485c27c4b8f",
+  "original_frame_compressed_bytes": 60450105,
+  "targets": [
+    {
+      "target_key": 6000,
+      "rows": 260,
+      "file": "work/7473_exact_virtual_target_6000.bin.gz",
+      "compressed_sha256": "f28e8dd05d322aeb5e2f496a33bd178165da1a4ac7754b77af64c483faa0fd66",
+      "compressed_bytes": 18993071,
+      "raw_sha256": "671e7455e5f1e09425e5f699193e3587c2a8bb06695af7f4be4eefcae8431d27"
+    },
+    {
+      "target_key": 6001,
+      "rows": 260,
+      "file": "work/7473_exact_virtual_target_6001.bin.gz",
+      "compressed_sha256": "ba72d28b8d249e61dd9a90702bea4cd1f6ddb2aba75e17a1656f7f366dfeecdf",
+      "compressed_bytes": 19898500,
+      "raw_sha256": "6c2953e7fed695eb5eb881d7dc988050d23d7d92a0da2bea2f7e39fdfa458c26"
+    },
+    {
+      "target_key": 6002,
+      "rows": 260,
+      "file": "work/7473_exact_virtual_target_6002.bin.gz",
+      "compressed_sha256": "e2e3e67909360d257dc1cb796e4ffe53dd76b4d8ad2b962a0bb5c7ccc07c5922",
+      "compressed_bytes": 18299410,
+      "raw_sha256": "dbb73abb016007ce1f39ad5dd6380c3c96f90eb412a75d6d0b235dc1c2e13379"
+    }
+  ],
+  "full_literal_RAW_reassembly_equal": true,
+  "reassembled_native_gzip1_bytes_also_equal": true,
+  "recipe": "Concatenate each decompressed single-target snapshot after its16-byte header, in listed target order; prepend <4I (0x41533456,15,0,3). Full RAW equals original7462targets. Native7422gzip1literalcopy recreates the measured compressed stream when equality flag true.",
+  "seconds": 16.154751419991953,
+  "scope": "Canonical verified virtual target kit, no new matrix transformation or classification claim."
+}

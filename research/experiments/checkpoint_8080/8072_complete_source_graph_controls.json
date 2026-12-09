@@ -1,0 +1,21 @@
+{
+  "status": "PASS_BOUNDED_COMPLETE_SOURCE_GRAPH_DEEP_RECOVERY_ALL_RAW_BYTES_ROLE_HEADER_AND_MIXED_LITERAL_RESTORERS",
+  "valid_complete_source_graph_depths": [
+    10,
+    31
+  ],
+  "old_depth10_failure_reproduced": true,
+  "whole_graph_deadline_seconds": 1800,
+  "maximum_depth": 32,
+  "per_native_timeout_at_most_seconds": 300,
+  "negative_controls": [
+    "depth32_bound",
+    "expired_whole_deadline",
+    "self_parent_cycle",
+    "descriptor_source_count_vs_actual_header"
+  ],
+  "negative_failures_no_FD_leak": true,
+  "mixed_E28_G24_and_G27_actual_full_RAW_and_source_headers_verified": true,
+  "RAW_cache_2GiB_and_MemAvailable_admission_unchanged": true,
+  "mathematical_operation_applied": false
+}

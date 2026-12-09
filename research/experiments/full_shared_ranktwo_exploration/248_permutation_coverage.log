@@ -1,0 +1,9 @@
+{'permutation': [0, 1, 2, 3], 'lambda_prime': 'lam', 'g_prime': 'g', 'nonroot_ratio': '1', 'alpha_invariant': True}
+{'permutation': [0, 1, 3, 2], 'lambda_prime': '-lam - 1', 'g_prime': '-g', 'nonroot_ratio': '-1', 'alpha_invariant': True}
+{'permutation': [0, 2, 1, 3], 'lambda_prime': '1/lam', 'g_prime': '-(8*g - lam - 1)/(8*lam)', 'nonroot_ratio': '-1/lam**3', 'alpha_invariant': True}
+{'permutation': [0, 2, 3, 1], 'lambda_prime': '-1/(lam + 1)', 'g_prime': '-(8*g - lam)/(8*(lam + 1))', 'nonroot_ratio': '-1/(lam + 1)**3', 'alpha_invariant': True}
+{'permutation': [0, 3, 1, 2], 'lambda_prime': '-(lam + 1)/lam', 'g_prime': '(8*g - lam - 1)/(8*lam)', 'nonroot_ratio': 'lam**(-3)', 'alpha_invariant': True}
+{'permutation': [0, 3, 2, 1], 'lambda_prime': '-lam/(lam + 1)', 'g_prime': '(8*g - lam)/(8*(lam + 1))', 'nonroot_ratio': '(lam + 1)**(-3)', 'alpha_invariant': True}
+TO_PLUS -1/8 {'permutation': [0, 1, 3, 2], 'lambda_prime': '-lam - 1', 'g_prime': '-g', 'nonroot_ratio': '-1', 'alpha_invariant': True}
+TO_PLUS lam/4 + 1/8 {'permutation': [0, 3, 1, 2], 'lambda_prime': '-(lam + 1)/lam', 'g_prime': '(8*g - lam - 1)/(8*lam)', 'nonroot_ratio': 'lam**(-3)', 'alpha_invariant': True}
+COVERAGE_PASS

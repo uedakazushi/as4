@@ -1,0 +1,69 @@
+{
+  "scope": "Generic xy=1 constructed locus only: eight reduced Punit constructed Koszul AS points, four constructed isomorphism classes per fixed generic net and Nak sign; ambient exhaustion and allclosed AS sufficiency remain open.",
+  "pinned_paths": [
+    "family_input",
+    "family_proof",
+    "old_filtration_input",
+    "filtration_helper",
+    "arithmetic_helper",
+    "normalizer_proof",
+    "plane_necessity_proof",
+    "filtration_table",
+    "rational_literal",
+    "quadratic_literal"
+  ],
+  "parameterizations": [
+    {
+      "branch": "rational",
+      "h": "-n**2",
+      "s": "-1/((n + 1)*(n**3 + 3)*(n**2 - n + 1))",
+      "f_square": "n**4*(n**6 + 6*n**3 + 1)/((n - 1)**2*(n + 1)**2*(n**3 + 3)**2*(n**2 - n + 1)**2*(n**2 + n + 1)**2)"
+    },
+    {
+      "branch": "quadratic",
+      "h": "hh",
+      "s": "-hh**3/((hh + 1)*(2*hh**3 + 1)*(hh**2 - hh + 1))",
+      "f_square": "-hh**8/((hh + 1)**2*(2*hh**3 + 1)**2*(hh**2 - hh + 1)**2)"
+    },
+    {
+      "branch": "quadratic",
+      "h": "hh",
+      "s": "-1/(hh**3 + 5)",
+      "f_square": "-hh**2*(hh**6 + 6*hh**3 + 1)/(2*(hh + 1)**2*(hh**3 + 5)**2*(hh**2 - hh + 1)**2)"
+    }
+  ],
+  "expected_samples": {
+    "rational": [
+      1009,
+      9,
+      439,
+      221
+    ],
+    "quadratic": [
+      1009,
+      2,
+      439,
+      239
+    ]
+  },
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "family_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_GENERIC_THREE_PARAMETER_AS_FAMILY.tex",
+  "family_proof_sha256": "1fe95d41ff497c2fddfd17346edec6e03e67f3423e419bc8984f70daf834b677",
+  "old_filtration_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_axis_finite_open_and_closed_constructed_geometry.json",
+  "old_filtration_input_sha256": "a426a693abebf93f231d30f0cbc2f9cc3e75fc07b4527041b6e9111a348f5a40",
+  "filtration_helper": "code/apolar_native_quadratic_filtration.py",
+  "filtration_helper_sha256": "ce45487591d3b71c30c8bf6bd972cabb941c43d8343bd70b30cdd682132aa044",
+  "arithmetic_helper": "code/exact_gaussian_multivariate_function.py",
+  "arithmetic_helper_sha256": "cf47e1fb2847255a346b516c5070a60f3a67e3c32ce5ccde053172898fadb33b",
+  "normalizer_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_Q_ATLAS.tex",
+  "normalizer_proof_sha256": "22c21272b44afc76d6fdc1d707ad0c76e51571aa917e74a53b4c01357e54db46",
+  "plane_necessity_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_T_ZERO_PLANE_FINITE_NECESSITY_EXCEPTIONS.tex",
+  "plane_necessity_proof_sha256": "46a61656f3ae17564b52d00d0516aeac99d5e5d69e6cd79126d9336a558f9bfc",
+  "filtration_table": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json",
+  "filtration_table_sha256": "a38fcdc4edb161b9683bcc63119ed7b5d4d0822134f6debe3ff6d41968ed2b18",
+  "rational_literal": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_xy_one_generic_constructed_Koszul_rational_literal.json.gz",
+  "rational_literal_sha256": "a3ae55568e94188b4ada50ed1fdd9cbb94c9cd60d45990afaa775d88c0bbe783",
+  "quadratic_literal": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_xy_one_generic_constructed_Koszul_quadratic_literal.json.gz",
+  "quadratic_literal_sha256": "86a48d471a8c8121dee1361b0c5ab21b201ce13793f31a298b3267e18d031ba2"
+}

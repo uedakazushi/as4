@@ -1,0 +1,79 @@
+{
+  "status": "PASS_FIVE_EXACT_QQ_POINT_MATRICES_CURRENT_PRIMARY_STRICT_RAW_SHA_INDEPENDENT_ALL_ELEVEN_ANCHOR_VALUES",
+  "parent_raw_sha256": "b308d4fd7f40914112ae74e1f693a8a1aebe1b749589340cca63dabf28a27dc2",
+  "points": [
+    {
+      "kappa": 5,
+      "tau": 11,
+      "cache": "work/7370_actual_five_exact_points_k5_t11.bin.gz",
+      "output_raw_sha256": "356256227159d8c7410db55e2de647c31c65d48519ef44ac87cda74dc5bc71ba",
+      "output_raw_bytes": 18052339,
+      "nonzero_entries": 174556,
+      "zero_entries": 0,
+      "compressed_bytes": 8639673,
+      "compressed_sha256": "955cf6ff40ff713f7eb24a078efce53b3abf75599eb7f51bf864441c8c85e67b"
+    },
+    {
+      "kappa": 7,
+      "tau": 16,
+      "cache": "work/7370_actual_five_exact_points_k7_t16.bin.gz",
+      "output_raw_sha256": "f233a485297bc858ddaec178a838cce25d125080cce20fb617d11dc09616412c",
+      "output_raw_bytes": 16047349,
+      "nonzero_entries": 174556,
+      "zero_entries": 0,
+      "compressed_bytes": 7608631,
+      "compressed_sha256": "5c1082d3c5468fbd65c6e50dda1de6ea3c5e10bc66b7462e156243076d145a36"
+    },
+    {
+      "kappa": 11,
+      "tau": 19,
+      "cache": "work/7370_actual_five_exact_points_k11_t19.bin.gz",
+      "output_raw_sha256": "03c43e6fd1dff769399e347822b242ca3451606a384c8e8b5f1420b3af16dfc6",
+      "output_raw_bytes": 21792185,
+      "nonzero_entries": 174556,
+      "zero_entries": 0,
+      "compressed_bytes": 10563975,
+      "compressed_sha256": "087d5bc2f6fd69d47f0946a45c39b10eec8d73df164b22df6702e680588f394b"
+    },
+    {
+      "kappa": 13,
+      "tau": 5,
+      "cache": "work/7370_actual_five_exact_points_k13_t5.bin.gz",
+      "output_raw_sha256": "aef0e931d0b51f89b86602c002415072c5ecc0b18a5f96f706354ad9b677e5a5",
+      "output_raw_bytes": 18624508,
+      "nonzero_entries": 174556,
+      "zero_entries": 0,
+      "compressed_bytes": 9005379,
+      "compressed_sha256": "b845944b2286b8aa4ce6a51c1a48fe7ede0631f388bf68220a6290e3238a5226"
+    },
+    {
+      "kappa": 17,
+      "tau": 23,
+      "cache": "work/7370_actual_five_exact_points_k17_t23.bin.gz",
+      "output_raw_sha256": "3e5cb7722bf1992359d57728d28bc059c61f318be6cb07993452fb0747b8f06a",
+      "output_raw_bytes": 23015863,
+      "nonzero_entries": 174556,
+      "zero_entries": 0,
+      "compressed_bytes": 11527117,
+      "compressed_sha256": "3e59ef5a78d476e9cb8d262c3f70d0f0e389fa5cd6eca05fb471e98cd976f0a8"
+    }
+  ],
+  "independent_anchor_cell_checks": 15235,
+  "source_anchor_keys": [
+    55,
+    211,
+    216,
+    223,
+    232,
+    236,
+    243,
+    256,
+    353,
+    1196,
+    1267
+  ],
+  "all_output_RAW_SHA_independently_verified": true,
+  "small_full_matrix_Sympy_and_IO_control": "work/7369_multiple_exact_point_controls.json",
+  "seconds": 15.789855338982306,
+  "scope": "Complete exact QQ evaluations of all634sources+3targets at five admissible points. Independent eleven-source anchor cell comparisons, not characteristic-zero global identities or membership."
+}

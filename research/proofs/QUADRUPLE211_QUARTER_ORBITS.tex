@@ -1,0 +1,202 @@
+\section{四重四乗根・Jordan211の全同型分類}\label{sec:quadruple211-quarter-orbits}
+前節の三最高重み型の下位係数を全て分類する。
+以下では$\lambda=i$とし、$-i$の場合は全係数を共役にする。
+$c_j$の語順は前節と同じで、記さない係数は最高重みの指定を除いて零とする。
+
+\begin{theorem}\label{thm:quadruple211-quarter-orbits}
+四重固有値$i$、Jordan型$(2,1,1)$の全同型類は、次の互いに素な場合で尽くされる。
+
+\textup{(G)} $Q(v)$、$v\ne0,v^4\ne1$の全正規形は
+\[
+ c_7=-iA/v^2,\qquad c_9=A,\qquad c_{15}=B,\qquad (A,B)\in k^2
+\]
+である。全同一視は恒等変換と
+\[
+ (v,A,B)\longmapsto\left(-\frac{i}{v},-\frac{A}{v^4},\frac{iB}{v^2}\right)
+\]
+だけである。
+
+\textup{(O)} $Q(1)$と$Q(-i)$の部分は$Q(1)$を代表に選び、
+\[
+ c_7=-iA,\quad c_9=A,\quad c_{15}=B,\quad
+ c_{26}=\varepsilon,\quad c_{27}=\delta,
+ \qquad\varepsilon,\delta\in\{0,1\}
+\]
+とする。四つの$k^2$が互いに素に残り、追加の同一視はない。
+
+\textup{(I)} $Q(i)$と$Q(-1)$の部分は$Q(i)$を代表に選ぶ。
+下位係数を
+\[
+ c_1=D,\quad c_7=iA,\quad c_9=A,\quad c_{15}=B,\quad
+ c_{21}=-E,\quad c_{24}=C,\quad c_{25}=E,\quad c_{29}=F
+\]
+とし、次の表を用いる。
+\[
+\begin{array}{c|c|c}
+ &\text{条件}&\text{残る同一視}\\\hline
+ I_1&F=1,\ C=0,\ (A,B,E,D)\in k^4&(E,D)\sim(-E,-D)\\
+ I_2&F=0,\ C=1,\ B=-2A,\ (A,E,D)\in k^3&\text{なし}\\
+ I_3&F=C=0,\ E=1,\ A=0,\ (B,D)\in k^2&\text{なし}\\
+ I_4&F=C=E=D=0,\ B\ne2A&\text{なし}\\
+ I_5&F=C=E=0,\ B=2A,\ D=\varepsilon\in\{0,1\}&\text{なし}
+\end{array}
+\]
+
+\textup{(J)} 前節の例外$J$の全同型類は$k^2$であり、一意な代表は
+\[
+ c_1=D,\quad c_7=3iA/2,\quad c_9=-3A/2,\quad
+ c_{21}=-A,\quad c_{24}=-2iA,\quad c_{25}=A
+\]
+である。
+
+\textup{(E)} 前節の例外$E$の全同型類は$k$であり、一意な代表は$c_7=c_9=A$である。
+以上の全正規形は存在し、全特殊値を含む。
+\end{theorem}
+
+全自己同型群を元の順序$(a,u,b,c)$で記す。
+以下で$\rho,r,t$は非零、その他の行列パラメータは任意とする。
+$N$は前節の行列である。
+
+\begin{proposition}\label{prop:quadruple211-quarter-aut}
+\textup{G}の全自己同型は
+\[
+ \rho\begin{pmatrix}1&p&0&0\\0&1&0&0\\0&0&r&0\\0&0&0&t\end{pmatrix}
+\]
+である。$v^2=-i,B=0$の場合に限り、さらに$b,c$の交換との積も全て含む。
+従って通常は$\mathbb G_m^3\times\mathbb G_a$で、上記特殊値では二元群が二つの対角因子を交換する。
+
+\textup{O}では同じ対角行列に
+\[
+ \varepsilon t^2/r=\varepsilon,\qquad \delta r^2=\delta
+\]
+を課したものが全自己同型群である。
+
+\textup{I}では
+\[
+ \rho P,\qquad
+ P=\begin{pmatrix}1&p&0&h\\0&1&0&0\\0&0&r&0\\0&z&0&t\end{pmatrix}
+\]
+のうち、次の六式を全て満たすものが全自己同型群である。
+\begin{align*}
+ A&=A+(E-iC)h+iFh^2,& B&=B-2Eh-iFh^2,\\
+ C&=t(C-Fh),&E&=t(E+iFh),\\
+ F&=t^2F,&D&=\frac{D+(2A-B)h+(2E-iC)h^2+iFh^3}{t}.
+\end{align*}
+これは表の全零境界と離散成分も含む具体的な行列群である。
+
+\textup{J}では全自己同型は
+\[
+ \rho\begin{pmatrix}1&p&0&h\\0&1&0&0\\0&0&r&0\\0&iAh&0&1\end{pmatrix}
+\]
+であり、群は$\mathbb G_m^2\times\mathbb G_a^2$に同型である。
+
+\textup{E}では$\zeta^2=-i$を一つ選び、
+\[
+ T_0=\zeta\begin{pmatrix}0&i\\1&0\end{pmatrix},\qquad T_0^2=I
+\]
+とする。全自己同型は
+\[
+ \rho\operatorname{diag}(I_2,rT_0^\varepsilon)(I+pN),\qquad\varepsilon\in\{0,1\}
+\]
+であり、群は$\mathbb G_m^2\times\mathbb G_a\times C_2$である。
+\end{proposition}
+
+\begin{proof}[定理と命題の証明]
+全$N$中心化群は
+\[
+ \begin{pmatrix}
+ \rho&p&\alpha&\beta\\
+ 0&\rho&0&0\\
+ 0&q&L_{11}&L_{12}\\
+ 0&z&L_{21}&L_{22}
+ \end{pmatrix},\qquad \rho\ne0,\quad\det L\ne0
+\]
+である。まず最高重みを保つ条件を課す。
+$Q(v)$の二次形式対$(M,S)$から、$L$は対角行列、または$v$を$-i/v$へ移す反対角行列に限られる。
+固定点$v^2=-i$では反対角行列も同じ最高重みを保つ。
+$\alpha,\beta$は前節の式から、$v\notin\{i,-1\}$で零となる。
+$v=i$では$\alpha=0$で$\beta$が自由に残る。
+$J$ではさらに$c_5=1$を保つため$c$と$a,u$の対角係数が一致する。
+$E$では$L$はスカラー行列、またはそれと
+$\left(\begin{smallmatrix}0&i\\1&0\end{smallmatrix}\right)$の積である。
+これにより以下の作用が全中心化群の作用を尽くす。
+
+重み0の係数は18個である。
+固定六次minorは$Q(v)$で$v^4$、$J$で1、$E$で$-1$であり、Schur条件はこの18係数の線形方程式となる。
+$Q(v)$の係数行列には、非零定数倍を調整して
+\[
+ v^2(v+1)(v-i)(v^4-1)^2
+\]
+となる十四次minorがある。
+$v^4\ne1$での全解は四自由係数$c_9,c_{15},c_{23},c_{25}$と
+\[
+ c_7=-ic_9/v^2,\quad c_{19}=c_{23}/v,\quad
+ c_{20}=ic_{23}-ic_{23}/v,\quad c_{21}=-ic_{25}/v,\quad
+ c_{24}=-ic_{25}+c_{25}/v
+\]
+であり、他の下位係数は零である。
+この四次元解空間とminorにより、上記領域の解を全て得る。
+$v=1,i$を元の全行列へ代入するとrankはそれぞれ12,11となる。
+残る$-i,-1$は基底交換で移るので、全rank下降がここで処理される。
+$J,E$のrankはそれぞれ14,15である。
+
+$Q(v)$で全体スカラーを分離し、$L=\operatorname{diag}(r,t)$、
+$u\mapsto u+pa+qb+zc$とすると、トップを$rt$で割った座標作用は
+\[
+ c_9'=c_9,\quad c_{15}'=c_{15},\quad
+ c_{23}'=rc_{23}+qv(v+1),\quad
+ c_{25}'=tc_{25}+izv(v-i).
+\]
+通常値では後二つを零にできる。
+$b,c$の交換は正規化後に$(v,A,B)$へ定理の対合を与える。
+その固定条件は$v^2=-i,B=0$であり、これがGの全自己同型の追加成分となる。
+
+$v=1$では自由係数$c_{26},c_{27}$がさらに残り、作用は
+\[
+ c_{26}'=c_{26}t^2/r,\qquad c_{27}'=c_{27}r^2
+\]
+である。$c_{23},c_{25}$は依然として除去できる。
+代数閉体上で各非零係数を1へ移せるので、四つの$k^2$と表示した安定化条件を得る。
+
+$v=i$では$c_{23}$だけを$q$で除去し、残る六自由係数を定理の$A,B,C,D,E,F$とする。
+$L=\operatorname{diag}(r,t)$とし、行列$P$の通り$c\mapsto ha+tc$とする。
+全六座標の作用は命題の右辺そのものである。
+従って$r,p,z$はこれら六座標を変えない。
+
+$F\ne0$なら$h=C/F$で$C'=0$とし、$t^2F=1$とする。
+残る$h=0,t=\pm1$は$(E,D)$を同時に符号反転するので$I_1$となる。
+$F=0,C\ne0$なら$t=1/C$、$h=-i(A+B/2)/C$で$C'=1,B'=-2A'$となり、残る変換は恒等なので$I_2$を得る。
+$F=C=0,E\ne0$なら$t=1/E,h=-A/E$で$E'=1,A'=0$とでき、$I_3$となる。
+このとき$D'=ED+AB$であり、零の場合も含めて自由に残る。
+$F=C=E=0$では$A,B$は不変で、
+\[
+ D'=(D+(2A-B)h)/t
+\]
+だけが動く。
+$2A\ne B$なら$D=0$へ移して$I_4$、$2A=B$なら$D=0$または1へ移して$I_5$を得る。
+これで全境界を使い尽くした。
+全自己同型は同じ作用の固定条件なので、命題の六式が必要十分である。
+
+$J$の全Schur解は$c_1,c_{15},c_{23},c_{25}$を自由係数とする。
+最高重みを保つ行列の作用は
+\[
+ c_1'=c_1,\quad c_{25}'=c_{25},\quad
+ c_{23}'=rc_{23}-(1-i)q,\quad
+ c_{15}'=c_{15}-2c_{25}h-2iz.
+\]
+$c_{23}=c_{15}=0$とすれば定理の$k^2$を得る。
+固定条件は$q=0,z=iAh$であり、$p-iAh^2/2$を新しい座標に取れば、二つの単冪パラメータの群演算は加法となる。
+
+$E$の自由係数は$c_9,c_{24},c_{26}$であり、対角部分の作用は
+\[
+ c_9'=c_9,\quad c_{24}'=rc_{24}-iq+(1-i)z,\quad c_{26}'=rc_{26}-iz.
+\]
+後二つを一意に零にでき、$c_9=A$だけが残る。
+非対角候補$\left(\begin{smallmatrix}0&i\\1&0\end{smallmatrix}\right)$はトップを$i$倍し、正規化後の$A$を固定する。
+その二乗は$iI$なので、$\zeta^2=-i$で規格化すれば位数2となり、命題の群を得る。
+
+全作用は256係数の恒等式として検証した。
+異なる最高重み型は合同不変量で区別され、各型では全中心化群を使い尽くしている。
+従って表の同一視が同型の必要十分条件である。
+前節の正則性判定と単冪ねじりの復元により、全代表の存在も保証される。
+\end{proof}

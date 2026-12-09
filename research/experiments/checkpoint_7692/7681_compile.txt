@@ -1,0 +1,47 @@
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp: In function ‘int main(int, char**)’:
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:25:56: error: reference to ‘kpower’ is ambiguous
+   25 |  using namespace ExactQQ;if(argc!=13)return 2;fmpz_one(kpower[0].z);for(size_t i=1;i<256;i++)fmpz_mul_ui(kpower[i].z,kpower[i-1].z,5);varindex.fill(-1);std::array<int,6>idx{{1,2,3,4,7,8}};std::array<std::array<int64_t,2>,6>sf{{{{0,1}},{{-2,1}},{{-4,1}},{{36,-5}},{{-24,10}},{{24,26}}}};for(size_t f=0;f<6;f++){varindex[idx[f]]=f;Poly p;fmpq_poly_set_coeff_si(p.p,0,sf[f][0]);fmpq_poly_set_coeff_si(p.p,1,sf[f][1]);factors.push_back(std::move(p));}
+      |                                                        ^~~~~~
+In file included from work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:3:
+work/7663_export_fixed_kappa5_GF_univariate_matrix.cpp:18:90: note: candidates are: ‘std::array<long unsigned int, 256> kpower’
+   18 | std::vector<GP>SF6;std::map<std::pair<size_t,uint64_t>,GP>powers;std::array<uint64_t,256>kpower;std::array<int,15>varindex;
+      |                                                                                          ^~~~~~
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:11:96: note:                 ‘std::array<ExactQQ::Z, 256> ExactQQ::kpower’
+   11 | std::vector<Poly>factors;std::map<std::pair<size_t,uint64_t>,Poly>power_cache;std::array<Z,256>kpower;std::array<int,15>varindex;
+      |                                                                                                ^~~~~~
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:25:106: error: reference to ‘kpower’ is ambiguous
+   25 |  using namespace ExactQQ;if(argc!=13)return 2;fmpz_one(kpower[0].z);for(size_t i=1;i<256;i++)fmpz_mul_ui(kpower[i].z,kpower[i-1].z,5);varindex.fill(-1);std::array<int,6>idx{{1,2,3,4,7,8}};std::array<std::array<int64_t,2>,6>sf{{{{0,1}},{{-2,1}},{{-4,1}},{{36,-5}},{{-24,10}},{{24,26}}}};for(size_t f=0;f<6;f++){varindex[idx[f]]=f;Poly p;fmpq_poly_set_coeff_si(p.p,0,sf[f][0]);fmpq_poly_set_coeff_si(p.p,1,sf[f][1]);factors.push_back(std::move(p));}
+      |                                                                                                          ^~~~~~
+work/7663_export_fixed_kappa5_GF_univariate_matrix.cpp:18:90: note: candidates are: ‘std::array<long unsigned int, 256> kpower’
+   18 | std::vector<GP>SF6;std::map<std::pair<size_t,uint64_t>,GP>powers;std::array<uint64_t,256>kpower;std::array<int,15>varindex;
+      |                                                                                          ^~~~~~
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:11:96: note:                 ‘std::array<ExactQQ::Z, 256> ExactQQ::kpower’
+   11 | std::vector<Poly>factors;std::map<std::pair<size_t,uint64_t>,Poly>power_cache;std::array<Z,256>kpower;std::array<int,15>varindex;
+      |                                                                                                ^~~~~~
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:25:118: error: reference to ‘kpower’ is ambiguous
+   25 |  using namespace ExactQQ;if(argc!=13)return 2;fmpz_one(kpower[0].z);for(size_t i=1;i<256;i++)fmpz_mul_ui(kpower[i].z,kpower[i-1].z,5);varindex.fill(-1);std::array<int,6>idx{{1,2,3,4,7,8}};std::array<std::array<int64_t,2>,6>sf{{{{0,1}},{{-2,1}},{{-4,1}},{{36,-5}},{{-24,10}},{{24,26}}}};for(size_t f=0;f<6;f++){varindex[idx[f]]=f;Poly p;fmpq_poly_set_coeff_si(p.p,0,sf[f][0]);fmpq_poly_set_coeff_si(p.p,1,sf[f][1]);factors.push_back(std::move(p));}
+      |                                                                                                                      ^~~~~~
+work/7663_export_fixed_kappa5_GF_univariate_matrix.cpp:18:90: note: candidates are: ‘std::array<long unsigned int, 256> kpower’
+   18 | std::vector<GP>SF6;std::map<std::pair<size_t,uint64_t>,GP>powers;std::array<uint64_t,256>kpower;std::array<int,15>varindex;
+      |                                                                                          ^~~~~~
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:11:96: note:                 ‘std::array<ExactQQ::Z, 256> ExactQQ::kpower’
+   11 | std::vector<Poly>factors;std::map<std::pair<size_t,uint64_t>,Poly>power_cache;std::array<Z,256>kpower;std::array<int,15>varindex;
+      |                                                                                                ^~~~~~
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:25:135: error: reference to ‘varindex’ is ambiguous
+   25 |  using namespace ExactQQ;if(argc!=13)return 2;fmpz_one(kpower[0].z);for(size_t i=1;i<256;i++)fmpz_mul_ui(kpower[i].z,kpower[i-1].z,5);varindex.fill(-1);std::array<int,6>idx{{1,2,3,4,7,8}};std::array<std::array<int64_t,2>,6>sf{{{{0,1}},{{-2,1}},{{-4,1}},{{36,-5}},{{-24,10}},{{24,26}}}};for(size_t f=0;f<6;f++){varindex[idx[f]]=f;Poly p;fmpq_poly_set_coeff_si(p.p,0,sf[f][0]);fmpq_poly_set_coeff_si(p.p,1,sf[f][1]);factors.push_back(std::move(p));}
+      |                                                                                                                                       ^~~~~~~~
+work/7663_export_fixed_kappa5_GF_univariate_matrix.cpp:18:115: note: candidates are: ‘std::array<int, 15> varindex’
+   18 | std::vector<GP>SF6;std::map<std::pair<size_t,uint64_t>,GP>powers;std::array<uint64_t,256>kpower;std::array<int,15>varindex;
+      |                                                                                                                   ^~~~~~~~
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:11:121: note:                 ‘std::array<int, 15> ExactQQ::varindex’
+   11 | std::vector<Poly>factors;std::map<std::pair<size_t,uint64_t>,Poly>power_cache;std::array<Z,256>kpower;std::array<int,15>varindex;
+      |                                                                                                                         ^~~~~~~~
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:25:311: error: reference to ‘varindex’ is ambiguous
+   25 |  using namespace ExactQQ;if(argc!=13)return 2;fmpz_one(kpower[0].z);for(size_t i=1;i<256;i++)fmpz_mul_ui(kpower[i].z,kpower[i-1].z,5);varindex.fill(-1);std::array<int,6>idx{{1,2,3,4,7,8}};std::array<std::array<int64_t,2>,6>sf{{{{0,1}},{{-2,1}},{{-4,1}},{{36,-5}},{{-24,10}},{{24,26}}}};for(size_t f=0;f<6;f++){varindex[idx[f]]=f;Poly p;fmpq_poly_set_coeff_si(p.p,0,sf[f][0]);fmpq_poly_set_coeff_si(p.p,1,sf[f][1]);factors.push_back(std::move(p));}
+      |                                                                                                                                                                                                                                                                                                                       ^~~~~~~~
+work/7663_export_fixed_kappa5_GF_univariate_matrix.cpp:18:115: note: candidates are: ‘std::array<int, 15> varindex’
+   18 | std::vector<GP>SF6;std::map<std::pair<size_t,uint64_t>,GP>powers;std::array<uint64_t,256>kpower;std::array<int,15>varindex;
+      |                                                                                                                   ^~~~~~~~
+work/7681_export_exact_fixed_kappa5_QQ_polynomial_matrix.cpp:11:121: note:                 ‘std::array<int, 15> ExactQQ::varindex’
+   11 | std::vector<Poly>factors;std::map<std::pair<size_t,uint64_t>,Poly>power_cache;std::array<Z,256>kpower;std::array<int,15>varindex;
+      |                                                                                                                         ^~~~~~~~

@@ -1,0 +1,89 @@
+\clearpage
+\section{分解可能四交差族の二つの四次増大境界}
+\label{sec:cy-double-split-full-decomposable-g-exclusion}
+本節では(FRE1)--(FRE3)の延長した族を扱う。特に$f=0$を除外しないが、
+$sthkp ed\ne0$は引き続き仮定する。
+
+\begin{proposition}\label{prop:cy-double-split-full-decomposable-g-exclusion}
+$\mathcal G_+\mathcal G_-=0$の全点で$\dim A_4\ge37$であり、
+所要のHilbert級数$(1-t)^{-4}$を持たない。
+従って延長族内のAS正則性には$\mathcal G_+\mathcal G_-\ne0$が必要である。
+$ed\ne0$ チャートの $\mathcal A\mathcal C=0$ は命題\ref{prop:cy-double-split-full-decomposable-complete}で扱う。
+\end{proposition}
+
+\begin{proof}
+まず$\mathcal G_+=0$を扱う。
+$u=U_+=(4p-1)(4m+1)z+64v$と置くと、その方程式は$v$について一次である。
+従って全候補は
+\[
+ v=\frac{su^2+128k^2u-64t(4m+1)^2k^2}{16t(4m+1)^2},
+ \qquad
+ z=\frac{u-64v}{(4p-1)(4m+1)}
+ \tag{FGE1}
+\]
+で一意に表示される。
+$h,k\ne0$は$4p\ne\pm1$, $4m\ne\pm1$を意味するので、
+ここで基本パラメータの特殊値を余分に除いていない。
+$e,d$はこの表示上で恒等的には零でなく、
+$ed\ne0$となる開集合が対象の境界全体である。
+
+一般Hilbert次元を厳密計算する際には、関係行列の係数次数を低くするため、
+$\widetilde R$と同じ空間を張る
+\[
+ R_{\rm lin}=\widetilde F W^{\mathsf T}
+ \tag{FGE2}
+\]
+を用いる。$W$は命題\ref{prop:cy-double-split-full-decomposable-open-regular}で使った
+定数の六座標行列である。
+$\widetilde F=\widetilde R H\widetilde R^{\mathsf T}$と
+\[
+ \det(W\widetilde R)=-2^{34},\qquad
+ \det(WR_{\rm lin})=-2^{64}
+ \tag{FGE3}
+\]
+により、(FGE2)は可逆な関係基底の変更にすぎない。
+検証器は基底変更行列と全関係空間の一致も直接確認する。
+元の$D$を含む関係基底と異なり、(FGE2)は混合係数に一次である。
+
+(FGE1)を代入した六関係を$\mathbb Q(p,m,u)$上で逐次商に入れると、
+\[
+ (\dim A_0,\ldots,\dim A_4)=(1,4,10,20,37)
+ \tag{FGE4}
+\]
+を得る。各商では元の関係行列と座標写像の積が零であり、
+自由列部分が恒等行列となることを厳密に確認する。
+全四次関係行列の階数は$256-37=219$である。
+ここで入力係数の分母が、基本非消失因子$sthkp ed$だけに由来することを検査している。
+全四次行列の分母を払えば多項式行列になり、
+そのすべての$220\times220$小行列式は関数体上で零、従って恒等的に零である。
+よって全許容特殊値でも階数は219以下で、$\dim A_4\ge37$となる。
+この議論では、途中の行簡約で選んだpivotの非消失を特殊点に仮定しない。
+
+もう一方の境界には反対代数を使う。
+積を逆転した後、$N=\operatorname{diag}(-1,-1,1,1)$で生成元を変換すると、
+規格化された全候補への作用は
+\[
+ (s,t,h,k,\gamma,x_0,\ldots,x_8)
+ \longmapsto(-s,-t,h,k,\gamma,-x_0,\ldots,-x_8)
+ \tag{FGE5}
+\]
+となる。これは全トップの恒等式として確認できる。
+延長族の座標では
+\[
+ (p,m,z,v)\longmapsto(-p,-m,-z,-v),\qquad
+ e\mapsto-e,\quad d\mapsto d,\quad
+ \mathcal A\mapsto\mathcal A,\quad\mathcal C\mapsto\mathcal C,
+\]
+\[
+ \mathcal G_+\mapsto-\mathcal G_-,\qquad
+ \mathcal G_-\mapsto-\mathcal G_+.
+ \tag{FGE6}
+\]
+反対代数は各次数のベクトル空間次元を変えないので、
+$\mathcal G_-=0$も既に排除した$\mathcal G_+=0$に帰着する。
+所要の四次元数は35であるから命題が従う。
+(FGE5)--(FGE6)は通常の代数同型による同一視ではなく、
+前節の八元同型条件には新たな同一視を加えない。
+\end{proof}
+
+残る $\mathcal A\mathcal C=0$ の排除に必要な七次の関係は補題\ref{lem:cy-double-split-universal-seventh-obstruction}に示す。

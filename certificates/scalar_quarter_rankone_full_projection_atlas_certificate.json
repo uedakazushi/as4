@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "scope": "ALL GL4 projection orbitsU=U0+<q> withU0=<ab,ad,b\u00b2-a\u00b2,bc,bd-ac> andbaseexactlytwo reducedpoints. OtherKroneckerembeddings/rankdroppencilsnotcovered.",
+  "full_geometric_coverage": "Complete nine types:two one-parameter families andseven isolated projection orbits. Differenttypesdisjoint;Dchi(lambda)~Dchi(lambda^-1)only.",
+  "intrinsic_U0_argument": "The two basepoints determine the lineL andS=I(L)1;U0=UintersectionSV,soeveryGL4equivalenceisinthefullU0normalizeralreadyproved.",
+  "traceful_invariant": "chi_res=x-y\u00b2/(4(u+w)),transforms bynonzerofactorrho;itszero/nonzerois intrinsic. BinarysymmetricoperatorupGO2conjugationandnonzeroscalehasdistinct/scalar/Jordan form.",
+  "full_families": [
+    {
+      "name": "D0",
+      "type": "distinct traceful binary spectrum",
+      "common_U0": "minus",
+      "extra": "c\u00b2+lambda*d\u00b2+0*a\u00b2",
+      "parameters": "lambda nonzero andlambda!=+/-1",
+      "full_geometric_equivalence": "samechi andlambdaprime=lambda or1/lambda",
+      "AS_status": "complete:mainthreeparameter/boundarytwoparameterfamilies,allvalues/fulliso/Aut;see diagonal_complete certificate"
+    },
+    {
+      "name": "S0",
+      "type": "scalar binary spectrum",
+      "common_U0": "minus",
+      "extra": "c\u00b2+d\u00b2+0*a\u00b2",
+      "parameters": "one orbit",
+      "AS_status": "complete AS4 family S_q,q!=0,fullqiso andAutGm\u00d7C4"
+    },
+    {
+      "name": "J0",
+      "type": "nonsemisimple repeated binary spectrum",
+      "common_U0": "plus",
+      "extra": "c\u00b2-cd+0*a\u00b2",
+      "parameters": "one orbit;transported from2c\u00b2+2i cd+chi*a\u00b2overU0minus",
+      "AS_status": "complete AS4 two-parameter family J_(p,q),pq(p+q+pq)!=0,fulliso andAutGm\u00d7C2"
+    },
+    {
+      "name": "D1",
+      "type": "distinct traceful binary spectrum",
+      "common_U0": "minus",
+      "extra": "c\u00b2+lambda*d\u00b2+1*a\u00b2",
+      "parameters": "lambda nonzero andlambda!=+/-1",
+      "full_geometric_equivalence": "samechi andlambdaprime=lambda or1/lambda",
+      "AS_status": "excluded at all parameters without symmetry hypothesis;see diagonal_one_excluded certificate"
+    },
+    {
+      "name": "S1",
+      "type": "scalar binary spectrum",
+      "common_U0": "minus",
+      "extra": "c\u00b2+d\u00b2+1*a\u00b2",
+      "parameters": "one orbit",
+      "AS_status": "excluded by fresh strict QQ unit,certificateavailable"
+    },
+    {
+      "name": "J1",
+      "type": "nonsemisimple repeated binary spectrum",
+      "common_U0": "plus",
+      "extra": "c\u00b2-cd+1*a\u00b2",
+      "parameters": "one orbit;transported from2c\u00b2+2i cd+chi*a\u00b2overU0minus",
+      "AS_status": "excluded by five originalQQidentities andremainingsevenQQunit"
+    },
+    {
+      "name": "T0",
+      "type": "traceless binary spectrum",
+      "common_U0": "minus",
+      "extra": "cd",
+      "parameters": "one orbit",
+      "AS_status": "complete nonempty B_[p:q:k] family"
+    },
+    {
+      "name": "T1",
+      "type": "traceless binary spectrum",
+      "common_U0": "minus",
+      "extra": "cd+a\u00b2",
+      "parameters": "one orbit",
+      "AS_status": "excluded by all four actual-square branches"
+    },
+    {
+      "name": "T2",
+      "type": "traceless binary spectrum",
+      "common_U0": "minus",
+      "extra": "cd+ac",
+      "parameters": "one orbit",
+      "AS_status": "excluded by strict QQ unit"
+    }
+  ],
+  "all_projections_non_split": true,
+  "non_split_argument": "For anynormalh=alpha*c+beta*d+Sshiftoutsideeitherpoint-hyperplane,(alpha,beta)!=0;ha/hb havemixedresiduealpha*ac/beta*ac inSV/U0,soh*SnotcontainedU. UintersectionSV=U0.",
+  "AS_classification_complete": true,
+  "parent_certificate": "certificates/scalar_quarter_two_point_rankone_projection_atlas_certificate.json",
+  "parent_sha256": "e7e263a182e6419e45f68f3f599d886903b25b8066847e64fca460dee8b11077",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "ASclassificationusesseparateexactcertificatesforallnineprojectiontypes;thisscriptreconstructsthegeometricatlas. Otherpencilmodels/onepoint/fatdouble/empty/globalclassification/auditsremainopen."
+  ]
+}

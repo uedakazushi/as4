@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,R1=<cd,bc+d²,bd+c²>,every flag containing a².",
+  "full_kernel_charts": 5,
+  "all_H_zero_count": 5,
+  "flag_cover": [
+    "b+rc+hd, all r,h",
+    "c+kd, all k; d by exchange"
+  ],
+  "boundary_cover": [
+    "hr=1 parameterized by r nonzero",
+    "r³=-1 reduced to r=-1 by S3",
+    "k=0 separate full kernel"
+  ],
+  "conclusion": "Every square-containing flag and every lift coefficient of R1 is excluded.",
+  "limitations": [
+    "Square-free R0 and R1 flags remain; independent audit and global classification incomplete."
+  ]
+}

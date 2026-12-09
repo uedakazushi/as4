@@ -1,0 +1,16 @@
+ring R=1009,(b0,b1,b2,b3),dp;
+short=0;option(redSB);
+LIB "primdec.lib";
+LIB "elim.lib";
+ideal I=230*b0*b0+818*b0*b1+460*b0*b2+252*b1*b1+209*b1*b2+1*b1*b3,873*b0*b0+332*b0*b1+231*b0*b2+883*b1*b1+894*b1*b2+1*b2*b2,898*b0*b0+622*b0*b1+787*b0*b2+506*b0*b3+414*b1*b1+751*b1*b2+1*b2*b3,504*b0*b0+776*b0*b1+1008*b0*b2+181*b1*b2+1*b3*b3;
+ideal G=std(I);
+print("B_QUAD_IDEAL_DIMENSION");dim(G);
+print("B_QUAD_IDEAL_DEGREE");degree(G);
+G;
+list PP=minAssGTZ(I);
+print("B_MINIMAL_PRIMES");PP;
+ideal H=b1-4*b3-439*(3*b0+2*b2);
+list SS=sat(I,H);
+print("B_OFF_OLD_PLANE_SATURATION");SS[1];
+print("GF_T2_B_QUADRATIC_GEOMETRY_DISCOVERY_ONLY_PASS");
+quit;

@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('work/5445_zminus_third_local_unit_cover.py').read_text().replace('5439_zminus_third_generic_filtration_run.py','5455_zone_curve_generic_filtration_run.py').replace('5439_zminus_third_generic_filtration.json.gz','5455_zone_curve_generic_filtration.json.gz')
+p=p.replace("todo=json.load(open('work/5444_zminus_third_reflection_gcd.json'))['residual_bad_factors']","todo=[(co,1)for co in json.load(open('work/5456_zone_curve_localization.json'))['factors']if len(co)>2]")
+p=p.replace("for im,rm in itertools.product(map(int,sp.sqrt_mod(-1,p,all_roots=True)),map(int,sp.sqrt_mod(3,p,all_roots=True))):","for im in map(int,sp.sqrt_mod(-1,p,all_roots=True)):").replace("ev(Q.square,[im,rm])","ev(Q.square,[im])").replace("[im,rm,qm]for qm in qs","[im,qm]for qm in qs").replace('len(embeddings)==8','len(embeddings)==4').replace('Product(p,8)','Product(p,4)').replace('for j in range(8)','for j in range(4)').replace('5445_zminus_third_local_unit_cover.json','5457_zone_curve_local_unit_cover.json')
+Path('work/5457_zone_curve_local_unit_cover.py').write_text(p)

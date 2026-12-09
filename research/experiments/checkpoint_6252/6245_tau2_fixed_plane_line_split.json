@@ -1,0 +1,81 @@
+{
+  "status": "PASS_FIXED_K2_TAU2_Q8_IDEAL_SPLITS_SIX_CROSS_PRODUCTS_ONE_PLANE_CONIC_AND_ONE_EXTRA_LINE_QUADRIC",
+  "k": "2",
+  "tau": "2",
+  "plane_in_full_five_kernel_all12_rows": true,
+  "plane_plus_complement_GL5": [
+    [
+      "-5",
+      "-2/3",
+      "4/3",
+      "1",
+      "0"
+    ],
+    [
+      "9/4",
+      "-5/12",
+      "1/3",
+      "0",
+      "0"
+    ],
+    [
+      "3",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "9/2",
+      "-7/6",
+      "-2/3",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "graph_consistency": [
+    {
+      "coordinate": 0,
+      "consistent": true
+    },
+    {
+      "coordinate": 1,
+      "consistent": true
+    },
+    {
+      "coordinate": 2,
+      "consistent": true
+    }
+  ],
+  "graph_A_equals_L_B": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "-1/2",
+      "-5/12"
+    ],
+    [
+      "7/8",
+      "35/48"
+    ]
+  ],
+  "plane_conic": "810*h0^2 + 612*h0*h1 - 144*h0*h2 + 138*h1^2 - 336*h1*h2 - 96*h2^2",
+  "extra_line_quadric": "144*h3^2 + 144*h3*h4 + 52*h4^2",
+  "all_six_cross_products_in_original_Q8_span": true,
+  "all_Q8_in_cross_plus_plane_conic_plus_line_quadric_span": true,
+  "plane_and_line_block_ranks": [
+    1,
+    1
+  ],
+  "scope": "Exactfixed\u03ba2structureonly; suggestsnativeQQ\u03balineargraphmethodforglobalopenbaseclassification. Noentirecurveconclusion.",
+  "seconds": 0.02463747200090438
+}

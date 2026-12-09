@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,plane net N3=<bc,cd,d²>,square flag U intersect aV=<a²,ac>.",
+  "classification": "Exactly the Ore-model classes O2(P,Q),O1(h),O0 from329;all other graph coefficients and boundaries excluded.",
+  "full_polynomial_kernel_count": 6,
+  "polynomial_identity_slots": 90,
+  "nonzero_polynomial_identity_count": 79,
+  "hilbert_lower_bounds": {
+    "c011_half": [
+      1,
+      4,
+      10,
+      20,
+      42
+    ],
+    "c101_open": [
+      1,
+      4,
+      10,
+      20,
+      37
+    ],
+    "c101_closed": [
+      1,
+      4,
+      10,
+      22
+    ]
+  },
+  "coverage": "All six original graph coefficients;two s!=0 kernels including u=0;all six s=0 constants,using328 and329 for c100/c000.",
+  "limitations": [
+    "Independent audit and novelty search remain pending.",
+    "The other N3 square flags and square-free flags,plane-intersection dimension1,one-point support,and other global strata remain incomplete."
+  ]
+}

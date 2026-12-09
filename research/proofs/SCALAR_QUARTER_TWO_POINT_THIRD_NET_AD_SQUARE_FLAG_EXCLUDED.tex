@@ -1,0 +1,123 @@
+\clearpage
+\section{第三平面型の $ad$ 平方旗の全排除}
+\label{sec:scalar-quarter-two-point-third-net-ad-square-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-ad-square-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、平面 $a=0$ への制限が
+$N_3=\langle bc,cd,d^2\rangle$、かつ $U\cap aV=\langle a^2,ad\rangle$ となる対象は存在しない。
+全グラフ係数と全退化境界を含む。
+\end{theorem}
+\begin{proof}[八模型と全核]
+全グラフは
+\[
+ \langle a^2,ad,bc+Pab+Qac,cd+Rab+Sac,d^2+Tab+U_cac\rangle
+ \tag{Q3AD1}
+\]
+である。$c\mapsto c-Pa,b\mapsto b-Qa,d\mapsto d-Sa$ により
+\[
+ G_d(p,q,s)=\langle a^2,ad,bc,cd+pab,d^2+qab+sac\rangle,
+ \quad(p,q,s)=(R,T,U_c)
+ \tag{Q3AD2}
+\]
+となり、関係基底変換の行列式は一である。
+$a\mapsto\alpha a,b\mapsto\beta b,c\mapsto\gamma c$ は
+$(p,q,s)\mapsto(\alpha\beta p/\gamma,\alpha\beta q,\alpha\gamma s)$ と作用する。
+各係数が非零ならその係数、零なら一を取ったものを $p_*,q_*,s_*$ とし、
+\[
+ \alpha=\frac{q_*}{p_*s_*},\qquad
+ \beta=\frac{p_*s_*}{q_*^2},\qquad
+ \gamma=\frac{p_*}{q_*}
+ \tag{Q3AD3}
+\]
+とすれば、全係数は $D_{pqs}=G_d(p,q,s)$、$p,q,s\in\{0,1\}$ の八模型へ帰着する。
+
+全十一方向の巡回制約 $M$ と完全核 $N$ について
+\[
+\begin{array}{c|r|r|l|r}
+ \text{模型}&\dim\ker M&\det N_*&\det M_*&\text{非零八次 Pfaffian 数}\\\hline
+ D_{000}&10&1&(1+i)/16&78\\
+ D_{001}&7&128&(1+i)/2&66\\
+ D_{010}&10&60466176&3(1+i)/128&164\\
+ D_{011}&7&279936&-3(1+i)/8&117\\
+ D_{100}&7&128&-8&\text{不要}\\
+ D_{101}&5&32&8-8i&\text{不要}\\
+ D_{110}&7&279936&3i&73\\
+ D_{111}&5&7776&12+12i&\text{不要}
+\end{array}\tag{Q3AD4}
+\]
+を検証する。全て $MN^{\mathsf T}=0$ を満たす。
+$D_{100},D_{101},D_{111}$ では必要な六三次式 $H_j$ が恒等的に零となる。
+他の五模型では定数可逆な変換で実係数の位相補正済み核係数 $\xi_j$ を取り、
+八次 Pfaffian イデアルを $I$ とする。以下は零始まりの添字である。
+\end{proof}
+\begin{proof}[四つの境界]
+$D_{001}$ では $e=(2,2,2,2,1,3)$ として全ての $H_j^{e_j}\in I$ を検証する。
+$D_{011}$ では全六個の $H_j^2\in I$ を検証する。
+よって両方とも必要な非零条件を満たせない。
+
+$D_{010}$ では
+\[
+ H_0^2,H_2^2,H_3^2,H_4^2,H_5^4\in I,\qquad
+ (\xi_kH_1)^2\in I\quad(k=9,8,6,5,3)
+ \tag{Q3AD5}
+\]
+を検証する。従って $H_1\ne0$ が必要であり、表示した五係数は零である。
+その代入後では
+\[
+ H_1=-2\xi_2^2(2\xi_2+\xi_7),\qquad F_{[:,2]}=-2\xi_2a^2
+ \tag{Q3AD6}
+\]
+となるので、実平方関係が生じる。
+$D_{110}$ では $\xi_5^4\in I$ である。
+$\xi_5=0$ の代入後で全 $H_j$ は $\xi_2$ で割り切れ、
+$F_{[:,2]}=-2\xi_2a^2$ となる。従ってこちらも実平方関係で排除される。
+\end{proof}
+\begin{proof}[$D_{000}$ の全境界]
+十変数の核係数について、全 $j$ と次の四個の $g$ に対して
+$(gH_j)^2\in I$ を検証する。
+\[
+ g=\xi_6,\quad\xi_8\xi_9,\quad\xi_8\xi_5,\quad\xi_8\xi_2.
+ \tag{Q3AD7}
+\]
+ある $H_j\ne0$ より、まず $\xi_6=0$ である。
+$\xi_8\ne0$ なら $\xi_9=\xi_5=\xi_2=0$ も従う。
+その代入後で
+\[
+ \begin{aligned}
+ F_{[:,2]}&=\xi_8\bigl((-2+2i)cd+(-2-2i)dc\bigr),\\
+ F_{[:,8]}&=\xi_8\bigl((-1-i)cd+(-1+i)dc\bigr).
+ \end{aligned}\tag{Q3AD8}
+\]
+二係数行列の行列式は $-8i\xi_8^2\ne0$ なので、$cd,dc$ はともに実関係である。
+これによる交互語 $cdcdc$ の関係閉路が、有限 Koszul 双対の次数五消滅に反する。
+ここで一般の AS 正則代数に domain 性を仮定していない。
+
+残る $\xi_6=\xi_8=0$ では、$I'=I+(\xi_6,\xi_8)$ に対する恒等式
+\[
+ (gH_j)^2\in I'\quad\text{for all }j,\qquad
+ g=\xi_0\xi_5,\quad\xi_0(\xi_2+\xi_7),\quad
+ \xi_5(\xi_2+2\xi_7)
+ \tag{Q3AD9}
+\]
+を検証する。従って三つの $g$ は零である。
+$\xi_0=\xi_5=0$ なら全ての $H_j$ が零になるので、この場合は不可能である。
+$\xi_0\ne0$ なら $\xi_5=0,\xi_2=-\xi_7$ となり、
+\[
+ H=(0,0,-\xi_0\xi_7\xi_9,0,-\xi_0\xi_9^2,0).
+ \tag{Q3AD10}
+\]
+$\xi_5\ne0$ なら $\xi_0=0,\xi_2=-2\xi_7$ となり、
+\[
+ H=(0,\xi_5^2\xi_9,-\xi_1\xi_5\xi_9,0,0,-2\xi_5\xi_7\xi_9).
+ \tag{Q3AD11}
+\]
+両方とも $H\ne0$ は $\xi_9\ne0$ を強制し、$F_{[:,2]}=2\xi_9d^2$ である。
+従って最後の境界も実平方関係により排除される。
+係数共役で $-iI$ も同様であり、全八模型の排除が完了する。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_}\\
+\texttt{ad\_square\_flag\_excluded.py}。\par
+八完全核、65 個の多項式所属恒等式、実平方・二閉路関係と
+全グラフの正規化・全八境界の被覆を厳密に確認する。
+独立監査、新規性調査、平方非包含旗と全体分類は未完了である。

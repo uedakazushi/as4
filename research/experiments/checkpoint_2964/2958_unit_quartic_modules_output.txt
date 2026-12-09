@@ -1,0 +1,9 @@
+UNIT_MODULE_PROGRESS cubic 25 8 0 0.14709837999544106
+UNIT_MODULE_PASS_DONE cubic 1 13 20 0.34814703799202107
+UNIT_MODULE_PASS_DONE cubic 2 13 20 0.35009429800265934
+EXACT_CUBIC_UNIT_BASIS_STAGE 13 20 2.3040427069936413
+Traceback (most recent call last):
+  File "/workspace/as4/work/2958_unit_quartic_modules.py", line 84, in <module>
+    if m3['pending_sources']:raise RuntimeError('Cubic unit stage incomplete; no quartic source compression claim.')
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Cubic unit stage incomplete; no quartic source compression claim.

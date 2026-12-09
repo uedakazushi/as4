@@ -1,0 +1,144 @@
+{
+  "status": "PASS_NATIVE_GLOBAL_RANK5_POLYNOMIAL_FRAME_GENERIC_P_LINEAR_MEMBERSHIPS_ONLY",
+  "primitive_five_linear_rows": [
+    [
+      "-k",
+      "0",
+      "0",
+      "0",
+      "2*k + 4",
+      "-4",
+      "-4*k",
+      "0",
+      "0"
+    ],
+    [
+      "-4*k",
+      "4*k + 3",
+      "-4",
+      "-6*k",
+      "6*k + 4",
+      "4",
+      "-4*k + 2",
+      "0",
+      "-2*k"
+    ],
+    [
+      "k",
+      "-2*k",
+      "2",
+      "4*k - 2",
+      "-2*k + 4",
+      "-8",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "13*k^2 - 6*k",
+      "-2*k^2 - 4*k + 6",
+      "4*k^2 + 14*k",
+      "6*k",
+      "6*k^2 - 28*k",
+      "-8*k^2 + 32",
+      "24*k + 4",
+      "0",
+      "-12*k"
+    ],
+    [
+      "24*k^2 - 30*k",
+      "-54*k^2 - 83*k",
+      "8*k^2 + 84*k",
+      "-12*k^3 + 6*k^2",
+      "50*k^2 + 60*k",
+      "-16*k^2 - 180*k + 64",
+      "-200*k^2 - 82*k - 16",
+      "24*k",
+      "58*k^2 - 12*k"
+    ]
+  ],
+  "row_degrees": [
+    1,
+    1,
+    1,
+    2,
+    3
+  ],
+  "row_indices_in_unimodular_completion": [
+    2,
+    3,
+    4,
+    1,
+    0
+  ],
+  "row_rational_unit_scales": [
+    "4",
+    "4",
+    "2",
+    "6",
+    "1"
+  ],
+  "global_four_kernel_matrix": [
+    [
+      "768*k^2 - 4608*k - 1536",
+      "-36*k",
+      "-48*k + 32",
+      "96*k - 144"
+    ],
+    [
+      "3840*k^2 + 5760*k",
+      "6*k^2 - 36*k - 48",
+      "8*k^2 - 64*k - 64",
+      "264*k + 192"
+    ],
+    [
+      "1920*k^2 + 2304*k",
+      "24*k^2 - 36*k - 12",
+      "32*k^2 - 64*k - 16",
+      "-72*k^2 + 240*k + 48"
+    ],
+    [
+      "3072*k",
+      "6*k - 24",
+      "8*k - 32",
+      "96"
+    ],
+    [
+      "-3456*k^2 - 1536*k",
+      "-6*k^2 + 18*k + 6",
+      "-8*k^2 + 40*k + 8",
+      "-144*k - 24"
+    ],
+    [
+      "-1344*k^2 - 1152*k",
+      "6*k^2 - 3*k + 6",
+      "8*k^2 + 4*k + 8",
+      "-36*k^2 - 24*k - 24"
+    ],
+    [
+      "-1920*k^2 - 1728*k",
+      "-3*k^2 + 6*k + 24",
+      "-4*k^2 + 16*k + 32",
+      "-60*k - 96"
+    ],
+    [
+      "1536*k^2 - 384*k",
+      "-6*k^2 - 24*k",
+      "-16*k + 24",
+      "24*k - 96"
+    ],
+    [
+      "-384*k^2 + 768*k",
+      "-18*k",
+      "-24*k",
+      "96*k + 24"
+    ]
+  ],
+  "kernel_rational_unit_clearer": "24",
+  "all_five_times_four_kernel_products_zero": true,
+  "all_five_NF_syzygies_26_coefficients_verified": true,
+  "global_rank5_for_all_closed_k_from_polynomial_inverse_completion": true,
+  "closed_original_P_linear_necessity_proved": false,
+  "scope": "Globalpolynomialframe/fullrank atALLclosedk; nativeNF5relationsproveoriginalP*BmembershipONLYoverQQ(k). Neednewintegercertificates/unitcoversbeforeclosednecessity. Fourspacekernelhasno \u03ba-dependentdenominators.",
+  "seconds": 0.03804173199750949
+}

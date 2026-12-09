@@ -1,0 +1,97 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の四交換子層の排除}
+\label{sec:scalar-quarter-four-commutators-excluded}
+\begin{theorem}\label{thm:scalar-quarter-four-commutators-excluded}
+中山自己同型が $\pm iI$ で、実交換子部分の次元が四である対象は存在しない。
+従って既存の五交換子以上の排除と合わせ、このスカラー中山の全対象は
+\[
+ \dim(R\cap\bigwedge^2V)\le3
+\]
+を満たす。
+\end{theorem}
+
+\begin{proof}
+正符号を扱い、$K=\bigwedge^2 V$ と置く。四交換子なら $U=\pi_S(R)$ は二次元である。
+まず $w_{SS}\ne0$ とする。$w_{SS}=0$ の場合も下で同じ係数空間内で扱う。
+平坦化が反対称であるため、$w_{SS}$ は二次元の $U$ 上の非退化交代形式である。
+$U$ の基底 $q_0,q_1$ を選ぶと、全トップは
+\[
+ w=q_0\otimes q_1-q_1\otimes q_0
+   +\sum_{j=0}^1(q_j\otimes\omega_j-\omega_j\otimes q_j)+C,
+ \qquad \omega_j\in K,\quad C\in\bigwedge^2K
+ \tag{QC1}
+\]
+と書ける。これは $w\in R\otimes R$ と $\pi_S(R)=U$ から従い、混合係数の支持を追加仮定していない。
+
+$q_j$ の対称行列を $Q_j$、$\omega_j$ の交代行列を $O_j$ とし、
+列変数 $x$ を用いて $q_j(x)=x^{\mathsf T}Q_jx$ と書く。
+最後の三位置、最初の三位置を同じ $x$ で収縮したベクトルをそれぞれ $F(x),G(x)$ とすると、
+\[
+\begin{aligned}
+ A(x)&=q_1(x)Q_0x-q_0(x)Q_1x,\\
+ B(x)&=q_0(x)O_0x+q_1(x)O_1x,\\
+ F(x)&=A(x)-B(x),\qquad G(x)=-A(x)-B(x).
+\end{aligned}\tag{QC2}
+\]
+$C$ はどちらの場合も、一つの交代対を同じ $x$ で収縮するため寄与しない。
+巡回条件 $\tau w=iw$ は $G=iF$ を与えるので、
+\[
+ q_0(x)(O_0-iQ_1)x+q_1(x)(O_1+iQ_0)x=0
+ \tag{QC3}
+\]
+となる。検証器は一般の二対称行列と二交代行列について、
+四階テンソルからの全収縮とこの三次恒等式を直接確認する。
+
+$q_0,q_1$ が互いに素なら、(QC3)の各成分で一意分解性を使うと、
+$q_0$ は一次式 $((O_1+iQ_0)x)_j$ を割り、$q_1$ は $((O_0-iQ_1)x)_j$ を割る。
+次数が合わないためこれらの一次式は全て零である。
+従って $O_0=iQ_1$、$O_1=-iQ_0$ となるが、対称行列と交代行列の交わりは零なので
+$Q_0=Q_1=0$ となり矛盾する。
+よって二式は共通一次因子を持つ。
+共通二次因子なら二式が比例するので、独立性から
+\[
+ U=\ell\,\langle m,n\rangle,\qquad m,n\text{ は独立な一次式}
+ \tag{QC4}
+\]
+に限られる。
+
+ここで $SS$ 成分からトップが一意に定まることを示す。
+一般の独立な二次式 $q_0,q_1$ について、同じ $SS$ 成分を持つ二つの巡回解の差を $w'$ とする。
+この差では (QC2) の $A=0$ なので $F=G=-B$ である。
+原始四乗根はいずれも一でないため、巡回条件から
+$q_0 O_0 x+q_1 O_1 x=0$ を得る。互いに素なら上と同じ次数の比較で $O_0=O_1=0$。
+共通因子があるときは (QC4) の $\ell$ を消去して
+$m O_0 x+n O_1 x=0$ を得る。$m,n$ は互いに素な一次式なので、
+各成分の次数より $O_0x=n(x)v$, $O_1x=-m(x)v$ となる定ベクトル $v$ がある。
+交代行列 $O_0$ の階数は偶数である一方、右辺の像は高々一次元なので $v=0$ となる。
+従って $w'$ は $K\otimes K$ に入り、第1・2位置の交換で符号が変わる。
+巡回条件でこの交換を共役すれば、全ての隣接二位置の交換でも符号が変わる。
+完全交代テンソルの四巡回固有値は $-1$ であるから、$w'=0$ である。
+特に $SS$ 成分が零ならトップ自身が零となる。
+
+非零の $SS$ 成分に戻る。(QC4) より $W=\langle\ell,m,n\rangle$ は高々三次元で、
+$U\subset\operatorname{Sym}^2W$ である。$W$ 上恒等な線型射影 $p:V\to W\subset V$ を取る。
+$p^{\otimes4}w$ は巡回条件を保ち、対称・交代射影とも可換なので、
+$w$ と同じ $SS$ 成分を持つ $\bigwedge^2(U\oplus K)$ の元である。
+一意性より $w=p^{\otimes4}w\in W^{\otimes4}$。従って一対三平坦化の階数が
+四に達しない。同じ矛盾は (QC4) に全変数支持定理\ref{thm:scalar-quarter-full-variable-support}を適用しても得られる。
+
+$\ell\in\langle m,n\rangle$ か否かにより、生成元の可逆変換と $U$ の基底変換の後、
+\[
+ U=\langle a^2,ab\rangle\quad\text{または}\quad U=\langle ab,ac\rangle
+ \tag{QC5}
+\]
+の二型だけになる。
+各型で(QC1)の全十二混合係数と十五交代係数に巡回式を課す。
+二つの定数係数線型系はいずれも階数二十七であり、解は一意である。
+その解の二対二平坦化の階数は順に二、四となる。
+従って必要な階数六に達する対象はない。
+全一意解と階数を証明書に記録しており、これは数値標本ではなく(QC5)の全二軌道の計算である。
+負符号は係数共役により同様である。
+五交換子以上は定理\ref{thm:scalar-large-commutators}で既に排除されているので、最後の結論も得る。
+\end{proof}
+
+実交換子次元三、二、一の存在と同型はそれぞれ定理
+\ref{thm:scalar-quarter-three-commutators-complete}、
+\ref{thm:scalar-quarter-two-commutators-complete}、
+\ref{thm:scalar-quarter-one-commutator-complete}で扱う。

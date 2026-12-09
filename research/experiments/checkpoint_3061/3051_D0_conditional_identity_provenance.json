@@ -1,0 +1,115 @@
+{
+  "status": "PASS_EXACT_NATIVE_CONDITIONAL_XI_MINUS2_P_IDENTITY",
+  "scope": "D0 eta=xi\u00b2/4; six ASSUMED modelplanes, S=1. Their necessity is NOT proved. Identity only uses listed originalPf/globalquartic sources after known-unit primitive normalization.",
+  "parts": [
+    {
+      "conditional_row_1based": 327,
+      "source_index": 374,
+      "descriptor": {
+        "source": [
+          "original_Pf",
+          374
+        ],
+        "xi_power_removed": 6,
+        "xi_minus2_power_removed": 0,
+        "xi_plus2_power_removed": 0,
+        "rational_scale": "32768"
+      },
+      "cleared_coefficient": "17/1024*xi^4 + 9/128*xi^3"
+    },
+    {
+      "conditional_row_1based": 368,
+      "source_index": 425,
+      "descriptor": {
+        "source": [
+          "original_Pf",
+          425
+        ],
+        "xi_power_removed": 4,
+        "xi_minus2_power_removed": 0,
+        "xi_plus2_power_removed": 0,
+        "rational_scale": "4096"
+      },
+      "cleared_coefficient": "-1863/148480*xi^7 - 7773/296960*xi^6 + 12323/74240*xi^5 + 1973/89088*xi^4 - 361/928*xi^3"
+    },
+    {
+      "conditional_row_1based": 370,
+      "source_index": 428,
+      "descriptor": {
+        "source": [
+          "original_Pf",
+          428
+        ],
+        "xi_power_removed": 6,
+        "xi_minus2_power_removed": 0,
+        "xi_plus2_power_removed": 0,
+        "rational_scale": "-4096"
+      },
+      "cleared_coefficient": "-1863/74240*xi^8 - 5289/148480*xi^7 + 30457/74240*xi^6 + 1567/55680*xi^5 - 209/232*xi^4"
+    },
+    {
+      "conditional_row_1based": 811,
+      "source_index": 950,
+      "descriptor": {
+        "source": [
+          "global_cubic_times_variable",
+          54,
+          11
+        ],
+        "xi_power_removed": 2,
+        "xi_minus2_power_removed": 0,
+        "xi_plus2_power_removed": 0,
+        "rational_scale": "-5256192/13"
+      },
+      "cleared_coefficient": "1/89088*xi^3"
+    },
+    {
+      "conditional_row_1based": 813,
+      "source_index": 952,
+      "descriptor": {
+        "source": [
+          "proved_extra_quartic_from616",
+          1
+        ],
+        "xi_power_removed": 0,
+        "xi_minus2_power_removed": 0,
+        "xi_plus2_power_removed": 0,
+        "rational_scale": "64"
+      },
+      "cleared_coefficient": "-69/464*xi^4 - 10627/14848*xi^3 + 1675/11136*xi^2 + 323/232*xi"
+    },
+    {
+      "conditional_row_1based": 817,
+      "source_index": 956,
+      "descriptor": {
+        "source": [
+          "proved_extra_quartic_from616",
+          5
+        ],
+        "xi_power_removed": 0,
+        "xi_minus2_power_removed": 0,
+        "xi_plus2_power_removed": 0,
+        "rational_scale": "32"
+      },
+      "cleared_coefficient": "-621/37120*xi^6 - 5811/74240*xi^5 + 1199/74240*xi^4 + 57/464*xi^3"
+    }
+  ],
+  "target": "1/64*v2^2*xi^7 - 1/32*v2^2*xi^6 - 1/64*v2*v5*xi^7 + 1/32*v2*v5*xi^6 + 1/64*v2*v6*xi^7 - 1/32*v2*v6*xi^6 + 1/64*v2*v10*xi^8 - 1/32*v2*v10*xi^7 + 1/128*v2*xi^9 - 1/64*v2*xi^8 - 1/64*v5*v6*xi^7 + 1/32*v5*v6*xi^6 - 1/256*v5*xi^9 + 1/128*v5*xi^8 + 1/64*v6*v10*xi^8 - 1/32*v6*v10*xi^7 + 1/256*v6*xi^9 - 1/128*v6*xi^8 + 1/256*v10*xi^10 - 1/128*v10*xi^9 + 1/1024*xi^11 - 1/512*xi^10",
+  "plane_substitution": [
+    "v0",
+    "v10 - xi^2 - 1/2*xi",
+    "v2",
+    "v5",
+    "v10 - 1/4*xi^2",
+    "v5",
+    "v6",
+    "v10 + 2*xi",
+    "-3/2*xi",
+    "-1/2*xi",
+    "v10",
+    "1",
+    "xi",
+    "eta"
+  ],
+  "seconds": 9.140709108003648
+}

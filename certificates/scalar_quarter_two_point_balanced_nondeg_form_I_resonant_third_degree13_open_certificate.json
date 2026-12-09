@@ -1,0 +1,45 @@
+{
+  "status": "PASS_RESONANT_THIRD_ELLIPTIC_DEGREE13_ALL_CLOSED_AS_OPEN",
+  "input_sha256": "2f26f216435c3df70a21d9207e6d254df9fa2385aa0276cdc90e3e56a1f06981",
+  "scope": "The original third resonant elliptic component interpreted in regular primitive presentations; D13=u*B4*(u²-6u+1)*(u²+6u+1)*(u²-34u+1)*(u²+34u+1) nonzero, all r/Nakayama/geometric branch choices. B14 poles resolved by exact projective top and eta/T generator changes; all53 full32 rank norms unit on all B14 roots.",
+  "fresh_primitive_source_coefficient_and_point_resolution": {
+    "status": "PASS_THIRD_DEGREE13_OPEN_BY_FULL_B14_PRIMITIVE_RESOLUTION",
+    "D13_degree": 13,
+    "D13_factor_count": 6,
+    "D13_squarefree": true,
+    "normalizing_top_word": 1,
+    "new_eta_generator_from_normalized_word": 2,
+    "all256_top_and192_relation_coefficients_and_compact_model_exact_regular_on_B14": true,
+    "compact_principal_P_full16_norm_unit_at_all14_B14_values": true,
+    "point_projective_linear_form": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "new_auxiliary_generator_from_first_point_coordinate": 1,
+    "new_eta_and_auxiliary_radicands_all_coefficients_regular_and_full_norms_unit": true,
+    "all53_fixed_rank_norm_Bezout_covers_full32_conjugates": true,
+    "compressed_minor_count": 0,
+    "generic_projective_tensor_and_both_field_generator_changes_exact": true,
+    "all_closed_D13_nonzero_Koszul_AS_both_r_both_Nak_all_geometric_branches": true,
+    "remaining13_roots_infinity_third_isomorphism_candidate_exhaustion_full_AS4_classification": false,
+    "seconds": 22.14971193999918
+  },
+  "all_closed_D13_nonzero_Koszul_AS": true,
+  "all_r_Nakayama_signs_and_geometric_branches": true,
+  "D13_squarefree_degree": 13,
+  "D13_factor_count": 6,
+  "remaining13_roots_and_infinite_parameter_classified": false,
+  "third_full_closed_isomorphism_and_original_candidate_exhaustion": false,
+  "full_AS4_classification": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "The remaining13 excluded values and infinity are not classified.",
+    "Full16 principal-Pf norms and full32 auxiliary rank norms are distinct; the primitive Pf unit is verified directly in the correct field.",
+    "Third full closed isomorphism, original candidate exhaustion, fullAS4 classification, independent audit and novelty remain open."
+  ],
+  "seconds": 22.271411105999505
+}

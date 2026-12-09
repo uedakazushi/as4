@@ -1,0 +1,19 @@
+{
+  "status": "VERIFIED_ORDINARY_UNIT_PIVOT_CHILD_ADOPTED_AFTER_ENTIRE_PARENT_RAW_GZIP_INVERSE",
+  "time_utc": "2026-11-06T02:27:49.937597+00:00",
+  "primary": "work/7276_sampled_source_actual_batch_factorized.bin.gz",
+  "primary_physical_path": "/tmp/as4-research/7276_sampled_source_actual_batch_factorized.bin.gz",
+  "primary_compressed_sha256": "c81db8aa16723a949840b54e2c4084f7f50807bac937fec2a0893010f97c4897",
+  "removed": "work/7262_actual_second_traced_batch_factorized.bin.gz",
+  "removed_compressed_sha256": "2dfee475f42135ca449674a69b0cd0737882caf02ec6dfc16a03ecef00c68779",
+  "bytes_reclaimed": 1720153875,
+  "full_inverse_binding": "work/7281_full_actual_sampled_batch_inverse_binding.json",
+  "original_sources": 636,
+  "nonzero_sources": 635,
+  "rows": 281,
+  "gzip_level": 6,
+  "three_targets_nonzero_and_unchanged": true,
+  "actual_updated_target_negative_controls": 0,
+  "reason": "The pivot row was absent from every target, so all three targets were unchanged and no updated-target negatives are counted. Every 1128 actual updated source coefficient was checked. Full parent including all targets passed RAW/gzip inverse.",
+  "regeneration": "7250 inverse CHILD PREFIX7276 gzip6 restores7262; then7250 prefix7262 gzip3 restores7252, thenprefix7252 gzip1 restores7241. Keep every actual Cp/lambda/original destination/all original key record, and7277actual7262operator binding addendum."
+}

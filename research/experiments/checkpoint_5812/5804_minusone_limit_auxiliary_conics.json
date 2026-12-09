@@ -1,0 +1,63 @@
+{
+  "status": "PASS_EXACT_TWO_DIMENSIONAL_QUADRIC_FLAT_LIMIT_AT_R_MINUSONE",
+  "r_local_operations": [
+    {
+      "strip_row": 0,
+      "rplus1_power": 2
+    },
+    {
+      "strip_row": 1,
+      "rplus1_power": 1
+    }
+  ],
+  "quadric_limits_original_u_f_t": [
+    "18*u^2 - 72*u*f*t - 6*u + 40*f^2*t^2 + 144*f^2 + 20*f*t + 9/2",
+    "12*u*f*t^3 - 48*u*f*t - 20/3*f^2*t^4 - 56/3*f^2*t^2 + 192*f^2 - 10/3*f*t^3 + 56/3*f*t - 2/3*t^2 + 16/3"
+  ],
+  "weighted_limit_quadrics": [
+    "18*u^2*tau - 72*u*f*tau - 6*u*w*tau + 40*f^2*tau + 144*f^2 + 20*f*w*tau + 9/2*w^2*tau",
+    "12*u*f*tau^2 - 48*u*f*tau - 20/3*f^2*tau^2 - 56/3*f^2*tau + 192*f^2 - 10/3*f*w*tau^2 + 56/3*f*w*tau - 2/3*w^2*tau^2 + 16/3*w^2*tau"
+  ],
+  "removed_tau_contents": [
+    "1",
+    "1"
+  ],
+  "conic_pencil_det": "-24*tau**2*(6*lam - tau)*(tau - 4)*(3*lam - tau + 4)*(6*lam - tau + 8)",
+  "source_conic_matrices": [
+    [
+      [
+        "18*tau",
+        "-36*tau",
+        "-3*tau"
+      ],
+      [
+        "-36*tau",
+        "40*tau + 144",
+        "10*tau"
+      ],
+      [
+        "-3*tau",
+        "10*tau",
+        "9*tau/2"
+      ]
+    ],
+    [
+      [
+        "0",
+        "6*tau**2 - 24*tau",
+        "0"
+      ],
+      [
+        "6*tau**2 - 24*tau",
+        "-20*tau**2/3 - 56*tau/3 + 192",
+        "-5*tau**2/3 + 28*tau/3"
+      ],
+      [
+        "0",
+        "-5*tau**2/3 + 28*tau/3",
+        "-2*tau**2/3 + 16*tau/3"
+      ]
+    ]
+  ],
+  "seconds": 0.1280788010044489
+}

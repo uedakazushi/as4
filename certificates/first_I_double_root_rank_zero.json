@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "status": "PASS_DOUBLE_ROOT_RANK_ZERO_AND_SELECTED_P_CHART_EXCLUSION",
+  "rank_domain": "QQ[r,r^-1,t,((r^3+2)*(2*r^3+1))^-1]",
+  "exclusion_domain": "QQ[r,r^-1,t,((r^3+2)*(2*r^3+1)*(r^3-1)*(t^2-4))^-1]",
+  "parameter_substitution": {
+    "x": "r^2+2/r",
+    "y": "2*r+r^-2",
+    "s": "r^-2",
+    "kappa": "r^3"
+  },
+  "rank_zero": {
+    "upper_triangle_order_zero_based": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "row_normalizers": [
+      "2/3*r^-1 + 1/3*r^2",
+      "4/3*r^-1 + 2/3*r^2",
+      "4/5*r^-3 + 2 + 4/5*r^3",
+      "4/5*r^-1 + 2/5*r^2",
+      "1/3",
+      "1/85*r^-2 + 2/85*r",
+      "1/10",
+      "2/85*r^-2 + 4/85*r",
+      "1/5",
+      "3/425*r^-2 + 6/425*r"
+    ],
+    "normalized_matrix": [
+      [
+        "0",
+        "-2 + 1*r^3",
+        "0",
+        "-1*r",
+        "5*r^-1 + -2*r^2",
+        "-6*r*t",
+        "6*r",
+        "0",
+        "2*r^3",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1*r*t",
+        "1*r^-1 + 2*r^2",
+        "0",
+        "-2",
+        "2*r^-2 + -2*r",
+        "-2*t",
+        "4",
+        "-2*r*t",
+        "2*r^-1 + 4*r^2",
+        "0",
+        "0",
+        "-2*r"
+      ],
+      [
+        "2*r^-1 + 2*r^2",
+        "-1*t",
+        "0",
+        "0",
+        "4*r^-1*t + 2*r^2*t",
+        "-4*r",
+        "0",
+        "4*r^-1 + 4*r^2",
+        "2*t",
+        "-4",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1 + 1*r^3",
+        "0",
+        "-1*r",
+        "3*r^-1 + -2*r^2",
+        "-5*r*t",
+        "6*r",
+        "0",
+        "2*r^3",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-4",
+        "-1*r*t",
+        "0",
+        "0",
+        "-2*t + -2*r^3*t",
+        "4*r^-1",
+        "0",
+        "-8",
+        "-6*r*t",
+        "4*r",
+        "2*r^2",
+        "0"
+      ],
+      [
+        "0",
+        "53*r^-1 + 35*r^2 + -1*r^5",
+        "0",
+        "1 + 1*r^3",
+        "-73*r^-2 + -37*r + 2*r^4",
+        "74*t + 6*r^3*t",
+        "-74 + -6*r^3",
+        "0",
+        "34*r^-1 + 66*r^2 + -2*r^5",
+        "0",
+        "0",
+        "-34*r"
+      ],
+      [
+        "-2*r + -2*r^4",
+        "3*r^2*t",
+        "-1*r^2",
+        "0",
+        "-6*r*t + -4*r^4*t",
+        "-2 + 4*r^3",
+        "0",
+        "-4*r^4",
+        "-2*r^2*t",
+        "2*r^2",
+        "0",
+        "0"
+      ],
+      [
+        "18*t + 1*r^3*t",
+        "-1*r^-2 + 14*r + -2*r^4",
+        "0",
+        "19*r^-1 + 2*r^2",
+        "-19*r^-3 + -34 + 2*r^3",
+        "2*r^-1*t + 2*r^2*t",
+        "-38*r^-1 + -4*r^2",
+        "36*t + 2*r^3*t",
+        "-2*r^-2 + 28*r + -4*r^4",
+        "0",
+        "0",
+        "2 + 2*r^3"
+      ],
+      [
+        "4 + -2*r^3",
+        "2*r*t",
+        "-1*r",
+        "1*r^2*t",
+        "1*t",
+        "-6*r^-1 + 4*r^2",
+        "-2*r^2*t",
+        "8 + -4*r^3",
+        "8*r*t",
+        "-2*r",
+        "-4*r^2",
+        "0"
+      ],
+      [
+        "17*r*t",
+        "-104*r^-1 + -68*r^2 + 2*r^5",
+        "0",
+        "32 + -2*r^3",
+        "108*r^-2 + 70*r + -4*r^4",
+        "-78*t + -10*r^3*t",
+        "12 + 12*r^3",
+        "34*r*t",
+        "-68*r^-1 + -132*r^2 + 4*r^5",
+        "0",
+        "0",
+        "68*r"
+      ]
+    ],
+    "rank": 8,
+    "kernel_rank": 4,
+    "minor_column_operation": "column0 <- column0+(r*t/4)*column6",
+    "minor_rows_zero_based": [
+      1,
+      0,
+      2,
+      3,
+      8,
+      4,
+      7,
+      6
+    ],
+    "minor_columns_zero_based": [
+      3,
+      1,
+      9,
+      8,
+      2,
+      10,
+      11,
+      0
+    ],
+    "minor_determinant": "2176*r^10",
+    "fraction_free_pivots": [
+      "-2",
+      "5",
+      "-20",
+      "8",
+      "-8*r",
+      "-16*r^3",
+      "-1088*r^6",
+      "2176*r^10"
+    ],
+    "kernel_parameter_order": [
+      "a",
+      "b",
+      "c",
+      "z"
+    ],
+    "kernel_matrix": [
+      [
+        "-2*r^3*t",
+        "-1*r^3*t",
+        "-2 + 2*r^3",
+        "-1/2*r^3*t^2"
+      ],
+      [
+        "2*r^-1",
+        "2*r^-1",
+        "0",
+        "-1*r^-1*t + -1*r^2*t"
+      ],
+      [
+        "2*r^-1*t + 1*r^2*t",
+        "1*r^-1*t + -1*r^2*t",
+        "2*r^-1 + -1*r^-1*t^2 + -2*r^2",
+        "-1/2*r^-1*t^2 + -1/2*r^2*t^2"
+      ],
+      [
+        "1*r^-2 + 4*r",
+        "1*r^-2",
+        "-1*r*t",
+        "-1/2*r^-2*t + -1*r*t"
+      ],
+      [
+        "1",
+        "1",
+        "0",
+        "-1/2*t"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1*r"
+      ],
+      [
+        "1*r",
+        "0",
+        "-1/2*r*t",
+        "1/2*r*t"
+      ],
+      [
+        "1*r^3*t",
+        "1/2*r^3*t",
+        "-1*r^3",
+        "1 + 1/4*r^3*t^2"
+      ],
+      [
+        "-1*r^-1",
+        "0",
+        "1*r^-1*t",
+        "1/2*r^2*t"
+      ],
+      [
+        "1/2*r^2*t",
+        "1/2*r^-1*t + 1/2*r^2*t",
+        "-1*r^-1 + 1/2*r^-1*t^2 + -1*r^2",
+        "1*r^-1 + -1/4*r^-1*t^2 + 1/4*r^2*t^2"
+      ],
+      [
+        "-1*r^-2*t",
+        "1*r^-2*t",
+        "-2*r^-2 + 2*r^-2*t^2 + 2*r",
+        "-1/2*r^-2*t^2"
+      ],
+      [
+        "-3",
+        "1*r^-3 + 1",
+        "1*r^-3*t + 3*t",
+        "-1/2*r^-3*t + -1/2*t"
+      ]
+    ],
+    "coordinate_recovery": [
+      [
+        "-1/4*t",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1*r^-1",
+        "-1/2*t",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/4*t",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1/2*r^-1*t",
+        "-1*r^-1",
+        "1/2*t",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/8*t^2",
+        "0",
+        "0",
+        "0",
+        "1/2*t",
+        "1*r^-4 + 1/2*r^-1*t^2",
+        "1/2*r^-1*t",
+        "-1*r^-3 + -1/4*t^2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1*r^-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "extra_parameter_denominators": []
+  },
+  "simple_root": {
+    "unit_diagonal_congruence": "diag(x^-1,1,1,y^-1,1)",
+    "common_factor_removed": "kappa-1",
+    "unit_congruence": [
+      [
+        "1",
+        "-1/8*r^-1*t",
+        "1/2*r^-2*t",
+        "-57/85*r^-1",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "-5/6",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "zero_middle_indices_zero_based": [
+      1,
+      2,
+      3
+    ],
+    "cleared_two_by_three": [
+      [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      [
+        [
+          "0",
+          "0",
+          "-2 + 2*r^3",
+          "0"
+        ],
+        [
+          "0",
+          "-1*t + 1*r^3*t",
+          "4 + -1*t^2",
+          "-2 + 1/2*t^2 + 2*r^3 + -1/2*r^3*t^2"
+        ],
+        [
+          "2 + -2*r^3",
+          "0",
+          "-2*t + 2*r^3*t",
+          "0"
+        ]
+      ]
+    ],
+    "new_coordinate": "d=(4-t^2)*z/4+t*b/2+(4-t^2)*c/(2*(kappa-1))",
+    "canonical_matrix": [
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      [
+        "c",
+        "d",
+        "-a+t*c"
+      ]
+    ],
+    "canonical_ideal": [
+      "a*d-b*c",
+      "a^2-t*a*c+c^2",
+      "a*b-t*b*c+c*d"
+    ],
+    "splitting": "I=(a,c) intersect (c-ell*a,d-ell*b) intersect (c-ell^-1*a,d-ell^-1*b)",
+    "etale_equation": "ell^2-t*ell+1=0"
+  },
+  "original_pfaffians": {
+    "original_matrix": "Phi_ij=sum_k N_(i,j),k*v_k; (i,j) lexicographic, i<j",
+    "P_indices_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "F1_indices_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      10
+    ],
+    "F2_indices_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "central_P_identically_zero": true,
+    "outer_parameters": {
+      "kappa": "r^3",
+      "L": "ell^2-1",
+      "H": "ell^2-kappa",
+      "t": "ell+ell^-1",
+      "a": "(kappa-1)*L*A",
+      "b": "(kappa-1)*L*B",
+      "c": "ell*(kappa-1)*L*A",
+      "z": "-2*ell*L*A-2*ell*(kappa-1)*B"
+    },
+    "P": "r^-3*ell^-2*(kappa-1)^3*L^4*H^3*A^2*(L*A-4*B)",
+    "F1": "-2*r^-4*ell^-1*(kappa-1)^4*L^5*H^3*A^3*(L*A+2*(kappa-1)*B)",
+    "U": "r^-2*ell^-2*(kappa-1)^2*L^5*H^3",
+    "F2": "U*A^2*(-(kappa^2+7)*L^2*A^2/2+(kappa-1)*(kappa-9)*L*A*B-4*(kappa-1)^2*B^2)",
+    "unit_identity": "F2+(r^4/2)*L^2*A*P=-U*A^2*(L*A+2*(kappa-1)*B)*((kappa+7)*L*A/2+2*(kappa-1)*B)",
+    "binary_coefficients_checked": 14,
+    "additional_coefficient_localizations": [],
+    "scheme_conclusion": "(Ar entries,Q15,F1,F2) becomes the unit ideal after inverting P on the stated base; descent/intersection proof is in the manuscript"
+  },
+  "negative_controls": {
+    "kernel_V00_plus_one_rejected": true,
+    "original_N_(0,1),0_plus_one_rejected": true
+  },
+  "limitations": [
+    "The relation of Q15 to the new pencil depends on FINITE_CUBIC_ALTERNATING_DESCENT, whose certificate is an input.",
+    "The original cyclic-kernel derivation and global necessity of Q15 are not replayed here.",
+    "The result excludes rank0 only on the chosen original principal-Pfaffian chart, with xy!=0, kappa!=1, t^2!=4.",
+    "The rank2 stratum is the next task for this route. The loci xy=0, triple roots, t^2=4 and P=0 charts are not covered or re-audited here; consult the existing claims. No AS sufficiency or complete classification follows.",
+    "No expanded global Bezout vector is stored: the manuscript proves unit-ideal descent using explicit identities on the three exact components."
+  ],
+  "inputs": {
+    "source_commit": "8179b63253534d9bd80bb05e00447ebd1de2b05a",
+    "parent_certificate": {
+      "path": "certificates/finite_cubic_descent.json",
+      "sha256": "82fe938aea2fc2ce9f5a9fd14355d6d6fe95160f06d69723f52fb04676a1ea28"
+    },
+    "original_family": {
+      "path": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+      "sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a"
+    }
+  }
+}

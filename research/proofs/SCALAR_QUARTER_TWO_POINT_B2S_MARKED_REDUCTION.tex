@@ -1,0 +1,79 @@
+\subsection{一様二基点配置 $\mathrm B_{2s}$ の全追加式・全正規化群と三重交互語}
+\label{subsec:quarter-two-point-b2s-marked-reduction}
+
+(QUP1)の $\mathrm B_{2s}$ 型で
+$x=b,y=a+d,z=d,w=c$ と置くと、$S=\langle x,y\rangle$ で
+\[
+ U_0=\langle x^2,xz,y^2-yz,yw,yz-xw\rangle.
+\]
+$SV/U_0$ の基底は $P=xy,Q=xw=yz=y^2$ である。
+$\operatorname{Sym}^2S\to SV/U_0$ の核が $kx^2$ なので、正規化群は
+$x\mapsto\alpha x$, $y\mapsto\beta x+\delta y$, $\alpha\delta\ne0$ を満たす。
+$P\mapsto\alpha\delta P$, $Q\mapsto2\beta\delta P+\delta^2Q$ である。
+$Gz,Gw$ の $x,y$ との積は
+$xz=yw=0$, $yz=xw=Q$ から指定され、一様釣り合い型では両乗法の共通核が零なので
+次の全変換が一意に得られる。
+\[
+ Gz=2\beta x+\delta z,\qquad
+ Gw=(-2\beta^2x+2\beta\delta y-3\beta\delta z+\delta^2w)/\alpha.
+\]
+逆にこれらは全て $U_0$ を保つ。
+
+$x=y=0$ 上への追加式の制限は相異なる二根を持つ。その二根で基点スキームは被約である。
+実際 $U_0$ の共通零集合はこの直線であり、その各点で $xz,yw,yz-xw$ の微分が
+$x,y$ の法方向を張る。$G$ は $(z,w)\bmod S$ 上の射影 Borel 群全体を誘導するため、
+非退化二次式の射影軌道は $z$ が因子のもの $zw$ と、そうでないもの $w^2-z^2$ の二つである。
+従って追加式とその全同型条件は
+\[
+ \begin{array}{c|l}
+ zw+Axy+Bxw &(A,B)\sim (u^2A,uB),\ u\ne0\\
+ w^2-z^2+Axy+Bxw &(A,B)\sim (\pm A,B)
+ \end{array}
+\]
+である。実際、どちらの代表でも元の $G$ がその射影二次式を保つには $\beta=0$、
+第二行ではさらに $\alpha=\pm\delta$ を要する。この条件のもとで元の行列 $G$ を取れば、
+表示した作用と各追加式の全正規化群を得る。二基点の結合直線は内在的なので、
+射影を同型にする変換に印付き対を保つ条件を付しても一般性は失われない。
+
+\paragraph{二基点における四次式の必要条件.}
+$I=\pm i$ のうち語の一巡が $i$ の場合を書く。他方は共役である。
+$E$ を四次トップ $\Phi$ の縮約代数とし、二対二階数を六とする。
+二次の対合は非退化交代形である。一つの被約基点 $e$ では $e^2=0$ で、
+$eE_1$ と $E_1e$ は直交する。$E_1/ke$ 上の $\Phi(ea,eb)$ が階数二の場合、
+その根を $K\bmod ke$ とする。$\Phi(ae,be)$ は巡回性によって前者に非零定数を掛けた
+形である。従って $eE_1,E_1e$ の各々の中に非退化二平面があり、
+その直交直和の補空間は二次元シンプレクティック空間である。
+$eK,Ke$ はともにこの補空間に入り、互いに直交するため比例する。
+しかも $eK+Ke\ne0$ である。零なら全射影二次式の $e$ での微分が
+$K\bmod ke$ を消して被約性に反する。
+
+\paragraph{第一行の全親に共通の除外.}
+$zw+Axy+Bxw$ の全 $A,B$ において、二つの三次語 $zwz,wzw$ が縮約代数で同時に
+零になる AS 対象は存在しない。ここから $x,y,z,w$ は座標基底に双対な語をも表す。
+実際、二つの語の消滅は
+\[
+ \Phi(xzwz)=\Phi(xwzw)=\Phi(yzwz)=\Phi(ywzw)=0
+\]
+に等しい。$z^2=w^2=0$ と二対二交代性から、他の四次評価は自動的に零である。
+$v_4=\Phi(xxzw), v_5=\Phi(xxwz), v_6=\Phi(xyzw)$ とすると、$zw,wz$ の
+二次対応はそれぞれ $-v_4x^2-v_6[x,y]$, $-v_5x^2-v_6[x,y]$ である。
+$zw+wz$ は追加式への評価として非零であり、二次関係の対称射影は単射なので
+$v_4+v_5\ne0$ である。$v_6=0$ なら $x\otimes x\in R$ である。このとき全 $n\ge2$ で
+$x^{\otimes n}\in\bigcap_j V^{\otimes j}\otimes R\otimes V^{\otimes(n-2-j)}=(A_n^!)^*$
+となり、二次双対の有限次元性に反する。
+この二対応の対称射影は同一直線にあるので両者は比例し、$v_4=v_5$ となる。
+トップを規格化して $v_4=v_5=1$ とする。
+
+混合八語を $(xz,xw,yz,yw,zx,wx,zy,wy)$ の順に取る。
+$zw$ は全八語と直交し $xx$ と非自明に対合するので、混合八次の交代行列の階数は四以下である。
+$v_8=\Phi(xzyw), v_9=\Phi(yzyw)$ とする。
+$0$ 始まりの添字で $(013456),(023456),(023567)$ の六次 Pfaffian は順に
+\[
+       -i v_6^2-v_8^2,\qquad (1+i)(-v_6v_8+v_9/2),\qquad -v_9^2.
+\]
+従って $v_9=v_8=v_6=0$ となり矛盾する。
+
+元の全巡回核と両親チャートに共通な十二個の自由語は
+\path{code/scalar_quarter_two_point_b2s_word_model.py} で全係数を再現する。
+\path{code/verify_scalar_quarter_two_point_b2s_marked_reduction.py}
+は射影作用と、上の縮約二行・三つの Pfaffian を元語のまま検証する。

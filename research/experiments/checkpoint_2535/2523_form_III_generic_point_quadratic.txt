@@ -1,0 +1,11 @@
+GENERIC_FORM_III_NIL_COLON_PLANE_RHO (1 - I)/(q - I) SECONDS 2.4208764689974487
+FORM_III_ORIGINAL_PLANE_EXTERIOR_READY 1 6 SECONDS 2.4559071760158986
+FORM_III_ORIGINAL_PLANE_EXTERIOR_READY 2 15 SECONDS 2.5870727479923517
+FORM_III_ORIGINAL_PLANE_EXTERIOR_READY 3 19 SECONDS 3.0366499749943614
+FORM_III_ORIGINAL_PLANE_EXTERIOR_READY 4 15 SECONDS 4.4853087319934275
+FORM_III_EXACT_PLANE_MINOR_ROWSPACE_RANK 8 SECONDS 4.860076929995557
+Traceback (most recent call last):
+  File "/tmp/as4-checkpoint-recovery/work/2523_form_III_generic_point_quadratic.py", line 34, in <module>
+    line=next(p for p in es if p.get((1,0))and all(sum(m)<=1 for m in p));ell0=-line.get((0,0),K.zero)/line[(1,0)];ell1=-line.get((0,1),K.zero)/line[(1,0)];quad=next(p for p in es if p.get((0,2))and all(sum(m)<=2 for m in p)and not p.get((2,0))and not p.get((1,1)));lead=quad[(0,2)];bq=(quad.get((0,1),K.zero)+quad.get((1,0),K.zero)*ell1)/lead;cq=(quad.get((0,0),K.zero)+quad.get((1,0),K.zero)*ell0)/lead
+                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

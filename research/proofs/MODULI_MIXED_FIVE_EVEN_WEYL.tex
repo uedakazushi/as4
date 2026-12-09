@@ -1,0 +1,107 @@
+\subsection{二つの内部対合が非零の偶次数表とそのトーラス twist}
+\begin{theorem}\label{thm:moduli-mixed-five-even-weyl}
+負恒等中山・零交換子・混合階数五の半単純補面で、混合四対合は零、
+第六形式の自己対合 $n$ と $Q_{pq}$ との対合 $m$ はともに非零とする。
+この表の全 AS 通常関係像の閉包は既約十六次元であり、
+一般係数の全自己同型による twist 飽和像閉包
+$Z_{5,\mathrm{Weyl}}$ に余次元一で入る。
+$Z_{5,\mathrm{Weyl}}$ は $\XX$ と $\overline\UU$ の十七次元既約成分で、
+通常像を含む成分は一意である。新成分の一般自己同型群は
+$\mathbb G_m^2$、有理同型商次元は三、$\GL_4$ 商スタック次元は一である。
+\end{theorem}
+\begin{proof}
+分類稿の \texttt{thm:minus-zero-rank-five-complement-even-weyl} の
+一般化 Weyl 代数表示を用いる。$r(r-1)n\kappa\ne0$, $\delta=1-r$ とし、
+行列 $X=\left(\begin{smallmatrix}a&b\\c&-a\end{smallmatrix}\right)$,
+$K_0=\operatorname{diag}(1,r)$, $H=\kappa K_0^{-1}X^{\mathsf T}$,
+$T=-(1-H)(1+H)^{-1}$ を用いる。$P=\langle p,q\rangle$,
+$B=\beta p^2+\gamma q^2\ne0$, $z=Q_{pq}$ に対し六関係は
+\[
+ xw=T(w)x,\qquad yw=T^{-1}(w)y\quad(w=p,q),\qquad
+ xy=-B/2-(m+\delta)z/(2n),\quad
+ yx=-B/2-(m-\delta)z/(2n).
+\]
+分類稿の全係数条件は次の二式と三つの復元式に簡約できる。
+\[
+ a=\pm\frac{I r(1-\kappa)}{\kappa\delta},\quad
+ bc=r/\kappa-a^2,\qquad
+ m=(1-\kappa)a,\quad \beta n=-(1-r\kappa)c,\quad
+ \gamma n=(1-\kappa/r)b,\qquad I^2=-1 .
+\]
+実際、$a^2+bc=r/\kappa$ と $m^2-\beta\gamma n^2=-\delta^2$ に復元式を代入すれば、
+$(1-\kappa)^2-(1-\kappa/r)(1-r\kappa)=\kappa\delta^2/r$ を用いて $a^2$ が決まる。
+逆にも二条件を回復する。$m\ne0$ は $\kappa\ne1$ を要求し、以後開条件 $B\ne0$ を課す。
+$x,y$ を交換すると $(X,m,n)\mapsto(-X,-m,-n)$ となって両符号が移り合う。
+一方の符号に固定した $bc=r/\kappa-a^2$ は、右辺が基底上の非零有理関数なので
+既約である。$b=0$ の許容点もこの源の閉包で扱える。
+全域で $1\pm H$ は可逆であり、全次数正則性は引用した分類定理による。
+
+$(x,y,p,q)$ の対角倍率 $(A,D,C,E)$ は
+$(n,b)\mapsto(ADn/(CE),Eb/C)$ を誘導する。
+従って $bn\ne0$ の稠密開部では $b=n=1$ にでき、一般族は $(r,\kappa)$ の二変数である。
+トーラス $\mathcal T=\{(A,D,C,C):AD=C^2\}$ は全係数で作用するので
+通常像次元は高々 $14+2=16$ である。
+$h_v=(v,v^{-1},1,1)$ による右 twist は
+$(1\otimes h_v^{-1})\mathcal R$ を関係空間とする。
+これは全域で AS 正則であり、次数倍率と $h_v$ が $\mathcal T$ を生成する。
+各 twist にも $\mathcal T$ が作用するから飽和像次元は高々十七である。
+
+$(r,\kappa,b,n,v)=(2,3,1,1,1)$、$a=Ir(1-\kappa)/(\kappa\delta)$ で
+\[
+ (\operatorname{rank}\mu,\operatorname{rank}\Theta,\operatorname{rank}O,
+ \operatorname{rank}P_0,\operatorname{rank}(O\mid P_0),
+ \operatorname{rank}(O\mid P_0\mid P_v))=(44,43,14,4,16,17).
+\]
+$P_0$ は元の四係数による偏微分、$P_v$ は twist 微分であり、
+\path{code/verify_moduli_mixed_five_even_weyl.py} は $\mathbb Q(I)$ 上で全階数を検算する。
+従って両像次元の上界は等号である。試験点の三次必要条件の接次元十七から、
+$\XX$ の局所環の正則性、成分性と一意性を得る。
+
+$P$ の任意の可逆行列 $T_0$ と対称二次形式 $F\in\operatorname{Sym}^2 P$ からなる
+七次元既約空間上に、上の四混合関係を $T_0$ で書き、
+$xy=F$, $yx=T_0^{-1}F T_0^{-\mathsf T}$ とした六関係を取る。
+行列は対称テンソルを表す。混合ピボットと $xy,yx$ により全域で関係階数は六である。
+元の二形式 $F,F'$ は表示式から $F=TF'T^{\mathsf T}$ を満たし、
+twist では $(T,F,F')\mapsto (T/v,F/v,vF')$ なのでこの恒等式は保たれる。
+従ってこの七変数族の飽和閉包は $Z_{5,\mathrm{Weyl}}$ を含む。
+逆に $\GL_4$ と係数空間の積上、$x,y$ の独立な倍率と $\GL(P)$ による
+六次元の基底変更が自由に作用し、各軌道は関係写像の一繊維に入る。
+ゆえに像次元は高々 $16+7-6=17$ で、二つの既約閉包は等しい。
+
+一般点の自己同型群の単位成分は軌道階数十四から $\mathcal T$ である。
+全群は二重の重み空間 $P$ と二直線 $kx,ky$ の組を保つ。
+二直線の交換には $T_0$ と $T_0^{-1}$ が共役でなければならず、一般の行列では起こらない。
+二直線を保てば $P$ の変換は $T_0$ と可換なのでその固有基底で対角である。
+$P^{\otimes2}$ に関係はなく、一般の $F$ は両平方項と交差項を持つ。
+これを同じ倍率 $AD$ で保つことから $P$ 上はスカラー $C$ かつ $C^2=AD$ となる。
+通常族でも分類稿の同型判定で $r^2\ne1$ が補固有線交換を、
+$m\ne0$ が $x,y$ 交換を排除し、同じ群を得る。
+
+同次元で一般自己同型次元二の既認定族のうち、$Z_{xp}$ の一般群は非連結である。
+スカラーおよび巡回 Sklyanin--Ore 族の連結トーラスは三次元基礎空間と Ore 直線を
+独立にスカラー倍し、重み多重度は $(3,1)$ である。
+本族の多重度は $(2,1,1)$ であり、これらの一般点と同型にならない。
+位数五・十支持の十七次元族との相違は一般自己同型次元三、
+十六次元族との相違は成分次元による。
+\end{proof}
+
+\begin{corollary}\label{cor:moduli-mixed-five-jordan-complement-weyl}
+重複固有面と Jordan 補面を持つ八表の全 AS 通常像は既約十五次元の閉包を、
+全自己同型による twist 像は既約十六次元の閉包を持ち、両方の含有成分は
+$Z_{5,\mathrm{Weyl}}$ に限られる。
+\end{corollary}
+\begin{proof}
+分類稿の \texttt{thm:minus-zero-rank-five-complement-jordan-final} と
+同定理が用いる空表判定により、許容域 $\eta\ne0,1$ の一族だけが残る。
+前定理の七変数表示で、分類稿の行列 $T$ と
+\[
+ u=\eta^2/(I(1-\eta)),\qquad
+ F=\operatorname{diag}(1/u,-1/2),\qquad F'=\operatorname{diag}(-1/u,-1/2)
+\]
+を取れば $F=TF'T^{\mathsf T}$ である。分類稿の全係数で自己同型群は
+$\mathcal T$ であり、次数倍率は関係空間を変えないので、$h_v$ の twist で全てを尽くす。
+上の包含は全域に及び、次元上界は通常像で $14+1=15$、twist 像で $14+2=16$ である。
+$(\eta,v)=(3,1)$ における $\mu,\Theta,O,P,(O\mid P_{\eta}),(O\mid P)$ の階数は
+$(44,43,14,2,15,16)$ となる。前定理と同じ検証器が二つの行列恒等式とこの階数を検算する。
+両上界の達成と $Z_{5,\mathrm{Weyl}}$ の滑らかな点における一意性から結論を得る。
+\end{proof}

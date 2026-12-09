@@ -1,0 +1,8 @@
+FRESH_GENERIC_K_TENSOR_RELATIONS_READY 0.06802370699733729
+POINT_CHART_FAILURE 0 AssertionError  0.4836084509988723
+POINT_CHART_FAILURE 3 AssertionError  0.941951960001461
+Traceback (most recent call last):
+  File "/workspace/as4/work/5344_Szero_K_generic_tensors.py", line 33, in <module>
+    else:raise AssertionError('NO_POINT_CHART')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: NO_POINT_CHART

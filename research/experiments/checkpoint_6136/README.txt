@@ -1,0 +1,1 @@
+Exact all495 five-target THIRD frame and three-frame Sunit gcdcover complete. Permanent fresh original-source replay and TeX/PDF validation pending; notyetregisteredclaim774. Newnormalizedwitnesses archivedONCE here. Firstframe once6124, secondonce6133; rawmatrices/proposals/oldFFstates remainLOCAL.

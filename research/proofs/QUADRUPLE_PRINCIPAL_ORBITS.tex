@@ -1,0 +1,98 @@
+\section{サイズ4のJordanブロックの全同型類}\label{sec:quadruple-principal-orbits}
+前節の十二係数表示を使う。$c_9\ne0$なので、トップ全体の定数倍で$c_9=1$とする。
+$c_{11}=0$は常に仮定する。
+
+\begin{theorem}\label{thm:quadruple-principal-orbits}
+中山がサイズ4の単一Jordanブロックである対象の全同型類は、集合として
+\[
+ k^\times\ \sqcup\ k^\times\ \sqcup\ k^3\ \sqcup\ (k^\times\times k)
+\]
+である。以下の四行のテンソル$f$から$B=T(V)/(\partial^2 f)$、
+$A=B^{\exp(N/4)}$を作ると、各同型類の代表を一度ずつ得る。
+表にない$c_j$は零、$c_9=1$とする。
+\[
+\begin{array}{c|c|l|c}
+ &\text{パラメータ}&\text{非零になり得る追加係数}&\Aut_{\mathrm{gr}}A\\\hline
+ \mathrm A&t\in k^\times&c_{10}=t,\ c_7=-\tfrac32t^2,\ c_3=-\tfrac92t^2,
+       \ c_1=\tfrac{27}4t^4&\mathbb G_m\times\mathbb G_a\\
+ \mathrm B&r\in k^\times&c_8=r,\ c_7=-\tfrac52r^2,\ c_3=-\tfrac{35}2r^2,
+       \ c_2=\tfrac{50}3r^3&\mathbb G_m\times\mathbb G_a\\
+ &&c_1=\tfrac{125}{12}r^4,\ c_0=-\tfrac{625}{18}r^5&\\
+ \mathrm C&(d,e,h)\in k^3&c_0=d,\ c_4=e,\ c_5=h&\mathbb G_m\times\mathbb G_a^3\\
+ \mathrm D&(p,e)\in k^\times\times k&c_2=p,\ c_5=-2p,\ c_4=e
+       &\mathbb G_m\times\mathbb G_a^2
+\end{array}
+\]
+全パラメータは剛性を持つ、すなわち同じ行の二代表はパラメータが全て一致するときに限り同型であり、
+異なる行は同型ではない。
+\end{theorem}
+
+\begin{proof}
+まず階数6条件を全分岐で解く。
+$V^{\otimes2}$の基底を、先に六つの$x_ix_j-x_jx_i$ $(i<j)$、
+次に十個の$x_ix_j+x_jx_i$ $(i<j)$と$x_i^2$となるように選ぶ。
+この基底変換行列を$P$とし、flatteningを
+\[
+ P^{-1}FP^{-\mathsf T}=\begin{pmatrix}K&L^{\mathsf T}\\L&M\end{pmatrix}
+\]
+と書く。$\det K=-1$が全係数で恒等的に成立するので、
+階数6はSchur補行列$E=M-LK^{-1}L^{\mathsf T}$の消滅と同値である。
+この計算には係数に依存する分母も、消去で失われる特殊値もない。
+
+$E=0$は特に
+\begin{gather*}
+ c_{10}c_8=0,\qquad c_6(3c_{10}+4c_8)=0,\\
+ 36c_{10}^2+144c_{10}c_8+8c_3+3c_6+140c_8^2=0,\\
+ 12c_{10}^2+32c_{10}c_8+c_6+8c_7+20c_8^2=0
+\end{gather*}
+を含む。$c_{10}\ne0$なら$c_8=c_6=0$であり、残る式は順に
+\[
+ c_7=-\tfrac32c_{10}^2,\quad c_3=-\tfrac92c_{10}^2,\quad
+ c_2=c_5,\quad c_1=\tfrac{27}4c_{10}^4-6c_{10}c_5,\quad
+ c_0=c_5^2/c_{10}
+\]
+を与える。$c_4,c_5$は任意で、これを代入すると$E$全体が零になる。
+$c_8\ne0$なら$c_{10}=c_6=0$であり、同様に
+\[
+\begin{split}
+ c_7&=-\tfrac52c_8^2,\qquad c_3=-\tfrac{35}2c_8^2,\qquad c_2=\tfrac{50}3c_8^3,\\
+ c_1&=\tfrac{125}{12}c_8^4-5c_5c_8,\qquad
+ c_0=\tfrac{25}3c_5c_8^2-\tfrac{625}{18}c_8^5
+\end{split}
+\]
+で尽くされ、やはり$c_4,c_5$は任意である。
+
+残る$c_{10}=c_8=0$では$c_3=-3c_6/8,c_7=-c_6/8$を得る。
+このとき$E$の一成分は$-3c_6^2/16$なので$c_6=c_3=c_7=0$となる。
+他の成分は$c_1=0$、$c_2(2c_2+c_5)=0$と同値である。
+従って$c_2=0$の枝Cと、$c_2\ne0,c_5=-2c_2$の枝Dに重複なく分かれる。
+$c_0,c_4$は任意である。これで必要性と十分性の両方を全分岐で確認した。
+前節により全候補はAS正則である。
+
+次に全同型を取る。全対象の中山は固定した$\exp N$なので、同型の一次部分は$N$と可換でなければならない。
+単一Jordanブロックの全可逆中心化群は
+\[
+ Q=\rho\exp(sN+uN^2+vN^3),\qquad \rho\in k^\times,\ s,u,v\in k
+\]
+である。$\exp(sN)$は全候補の$f$を固定する。$\rho$は$f$に$\rho^4$倍として作用し、
+$c_9=1$への再正規化で消える。従って有効な作用は$\exp(uN^2+vN^3)$である。
+この作用で変わり得る座標は、$c_{11}=0$のもとで
+\[
+\begin{split}
+ c_0'&=c_0+4c_{10}u^2+4c_2u-\tfrac32c_6v,\\
+ c_1'&=c_1+(2c_3+c_6+2c_7)u,\qquad c_2'=c_2+2c_{10}u,\\
+ c_4'&=c_4-c_6u+(6c_{10}+12c_8)v,\\
+ c_5'&=c_5+(2c_{10}+8c_8)u
+\end{split}
+\]
+だけである。この式は全四次テンソルで直接検算でき、トップの独立座標だけの必要条件ではない。
+
+枝Aでは$u=-c_5/(2c_{10})$、$v=-c_4/(6c_{10})$で一意に$c_5'=c_4'=0$とできる。
+枝Bでも$u=-c_5/(8c_8)$、$v=-c_4/(12c_8)$で一意に同じ正規化ができる。
+これらが表のA,Bであり、安定化群は$u=v=0$である。
+枝Cでは全ての$u,v$が全係数を固定する。
+枝Dでは$u=-c_0/(4c_2)$によって$c_0'=0$とでき、安定化群は$u=0$、$v$任意である。
+不変な$c_{10},c_8$でA,Bと残りが分離され、残りでは$c_2$の零・非零でC,Dが分離される。
+各行内の表示パラメータも上の作用で不変である。
+全指数行列は互いに可換なので、安定化群に$\rho,s$を戻すと表の直積群を得る。
+\end{proof}

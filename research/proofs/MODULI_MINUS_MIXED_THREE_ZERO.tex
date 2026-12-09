@@ -1,0 +1,95 @@
+\subsection{階数一の冪零奇作用素と混合階数三の零交換子層}
+\begin{theorem}\label{thm:moduli-minus-mixed-three-zero}
+真の中山が $-I$、混合階数三、$c(R)=0$ の全 AS 通常関係像の被約閉包は
+$\mathcal Y\cup Z_{\rm zb}$ で、成分の次元はそれぞれ $21,19$ である。
+反転奇作用素の階数一冪零部分だけの閉包は $\mathcal W_0$ であり、
+$\mathcal Y$ に余次元一で含まれる。この冪零像の一般の全次数付き自己同型群は
+$\mathbb G_m\times\mu_2$、通常有理商の次元は五である。
+\end{theorem}
+\begin{proof}
+分類稿の \texttt{SCALAR\_MINUS\_ZERO\_RANK\_THREE\_CENTRAL\_SQUARE\_ZERO}
+によれば、混合階数三の反転奇作用素はスカラーの加法を除いて $v\otimes t$ と書け、
+双対 $E$ の一次中心は $kt$ である。$T=E_1$ とし、四巡回トップを $\Phi$、
+$E_2$ の完全対を $\langle\ ,\ \rangle$ とする。
+$v(t)\ne0$ の半単純三対一型は定理~\ref{thm:moduli-semisimple-layer-exhaustion}
+によりちょうど $\mathcal Y\cup Z_{\rm zb}$ を与える。
+ここには $t^2\ne0$ で水平平方方向が零個、一個、二個、三個以上の
+全 AS 係数が含まれる。同定は水平平方の個数を仮定せず、中心縮約の階数
+$0,1,2,3$ による被覆を用いる。$t^2=0$ の部分は
+命題~\ref{prop:moduli-central-square-zero-two-images} の
+$\mathcal C_{\rm eig}\subset\mathcal Y$ と
+$\mathcal C_0\subset Z_{\rm scOre}\cap Z_{\rm zb}$ であり、次元は $18,16$ である。
+
+以下 $v(t)=0$ とする。分類稿の
+\texttt{SCALAR\_MINUS\_ZERO\_RANK\_THREE\_NILPOTENT\_COMPLETE}
+の (NR3-1) を使う。$t^2\ne0$ であり、$t$ の一次零化線を $ku$ とすると
+$uT=Tu$, $\operatorname{Ann}_{T,l}(u)=\operatorname{Ann}_{T,r}(u)=kt$ である。
+$V=T/kt$ 上に $xu=u\sigma(x)$ で定まる可逆線形写像 $\sigma$ は $u$ を固定する。
+$\Psi(x,y,z)=\Phi(uxyz)$ は $V$ 上で定義され、
+四巡回性から $\Psi(x,y,z)=\Psi(\sigma z,x,y)$、従って $\sigma$ 不変である。
+また $\ker(\bigwedge^2T\to E_2)=t\wedge T$ なので $\sigma-I$ は階数二である。
+
+\emph{$v(u)=0$ の排除。}
+この場合、同稿の消去線の議論により $u^3=0$、
+$A(x,y)=\Phi(u^2xy)$ は対称で $V/ku$ 上非退化である。
+$K(x,y)=\Phi(uxuy)=A(\sigma x,y)$ は四巡回性により対称である。
+$\sigma$ は $\Psi$ と $u$ を保つので $A$ を保ち、誘導する二次元作用
+$\bar\sigma$ は同時に自己随伴かつ直交である。従って $\bar\sigma^2=I$。
+$\bar\sigma=I$ なら $\operatorname{rank}(\sigma-I)\le1$ である。
+$\bar\sigma=-I$ なら負固有補面 $W$ が取れ、$\Psi$ の不変性から
+$\Phi(uW^3)=0$。$u$ を二回含む語の反転偶性は $A$ の対称性と
+巡回性から、二文字 $W$ のみの四次語の反転偶性は巡回軌道から従う。
+$t$ を含む語は対称三次縮約に由来し、残りの $u$ を三回以上含む語も反転偶なので、
+反転奇部が零になり矛盾する。最後に $+1,-1$ が一つずつなら、
+正固有線の持上げ $x$ に対して $\sigma x=x+cu$、階数二により $c\ne0$。
+二固有線は直交するので $A(x,x)\ne0$ である。一方、
+$\sigma^{2n}x=x+2ncu$ であるから $\Psi$ の不変性を $n$ の一次で比較すると
+\[
+ 0=2A(x,x)+K(x,x)=3A(x,x).
+\]
+標数零に矛盾し、三場合とも排除された。
+
+\emph{$v(u)\ne0$ なら (NZ1) が全係数を表す。}
+$T=kt\oplus ku\oplus W$ を $W\subset\ker v$ として取る。
+同稿により $E_2=C\perp D$, $C=tT$, $D=[T,T]=uT=Tu$ は
+非退化三次元ずつであり、$D$ の対称二次出力は全て $v$ で割れる。
+ゆえに $w,w'\in W$ に対する $ww'$ の $D$ 射影は
+$\epsilon(w,w')d$ と書ける。ここで $\epsilon$ は面積形式であり、
+$\Phi(u^2[x,y])\ne0$ となる $x,y\in W$ があるので $d\ne0$ である。
+$x,y,z\in W$ に対する四巡回性から
+\[
+ \epsilon(y,z)\langle ux,d\rangle=\epsilon(x,y)\langle zu,d\rangle .
+\]
+$y=x$, 次いで $y=z$ と取れば $uW=Wu=d^\perp\cap D$ を得る。
+従って $\sigma$ は $W\subset V$ を保ち、$\sigma-I$ の階数二から
+その $W$ への制限は可逆である。不変線形形式 $\Phi(u^3,-)$ は $W$ 上で零、
+上の巡回式から $\Phi(uW^3)=0$ でもある。
+いま $D=ku^2\perp uW$ なので $h=\Phi(u^4)\ne0$、
+$B=(\Phi(uw_iuw_j))$ は非退化対称である。
+$J=(\Phi(u^2w_iw_j))=a\epsilon$ は $D$ 射影より $a\ne0$ の交代行列である。
+$uW=Wu$ の二つの基底間の Gram 恒等式は
+$J^{\mathsf T}B^{-1}J=B$、従って $\det B=a^2$ である。
+
+$F=\Phi(t,-,-,-)$ は $kt\oplus W$ 上の対称三次形式で、基底
+$(t,x,y)$ で $C_F=F(t,-,-)$ は $tT$ の非退化 Gram 行列である。
+$ww'$ の $C$ 射影と $D$ 射影を完全対で戻せば、純 $W$ 四次の係数は
+(NZ1) の $b_{ij}^{\mathsf T}C_F^{-1}b_{kl}+J_{ij}J_{kl}/h$ に等しい。
+巡回条件から $h d_F=-a^2$、(NR3-1) の正則必要条件により $F$ の
+三本の二次零化式は射影基点を持たない。従って全ての冪零 AS 点が (NZ1) に入る。
+逆に (NZ1) の全点の AS 正則性は定理~\ref{thm:moduli-nil-zero-image} による。
+その $t$ を含む語は対称収縮に由来し、純 $(u,x,y)$ の四次に非零の奇部があるため、
+奇作用素は階数一の冪零型である。従ってその閉包は同定理の $\mathcal W_0$ に等しく、
+定理~\ref{thm:moduli-semisimple-zero-component} により $\mathcal Y$ に含まれる。
+最後に一般の $(F,[t])$ で、三次曲線 $F=0$ の射影安定化群のうち
+$[t]$ を固定する元は恒等だけである。実際、滑らかな平面三次の
+超平面束を保つ射影自己同型群は有限であり（並進の核は三分点）、
+一般の $[t]$ は非恒等元の固定集合を避ける。(NZ1) の $F,[t]$ への条件は開なので
+この一般点が使える。従って自己同型は $T/ku$ にスカラーで作用し、
+$ku$ と $\ker v$ がそれぞれ不変で $u\notin\ker v$ なので、
+全体スカラーを除けば $\ker v$ で恒等、$u$ のみを $\beta$ 倍する。
+$t$ を含む三次縮約よりトップの倍率は一、$J\ne0$ より $\beta^2=1$ であり、
+$u$ の符号反転は (NZ1) 全体を保つ。これで群と商次元 $20-(16-1)=5$ が従う。
+
+\path{code/verify_moduli_minus_mixed_three_zero.py} は二つの非自明な正規化作用に
+対するねじれ三次形式の全線形核、水平巡回式と二次 Gram 恒等式を有理数体上で照合する。
+\end{proof}

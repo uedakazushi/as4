@@ -1,0 +1,32 @@
+{
+  "scope": "ALL CLOSED t=0,x^3=y^3 original Punit rank6 candidates satisfy threeL, both scalarNak\u00b1i; no candidate exhaustion/AS sufficiency assertion",
+  "plane_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_generic_complete.json",
+  "plane_verifier": "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_generic_complete.py",
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "quadric_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_fifteen_necessary_quadrics.json",
+  "old_literal": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_generic_complete_literal.json.gz",
+  "new_literal": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_all_closed_three_linear_necessities_literal.json.gz",
+  "fixed_literals": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_all_closed_three_linear_necessities_fixed_literals.json.gz",
+  "uniform_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json",
+  "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_DIAGONAL_ALL_CLOSED_THREE_LINEAR_NECESSITIES.tex",
+  "pinned_paths": [
+    "plane_input",
+    "plane_verifier",
+    "family_input",
+    "quadric_input",
+    "old_literal",
+    "new_literal",
+    "fixed_literals",
+    "uniform_certificate",
+    "proof"
+  ],
+  "plane_input_sha256": "ecb3ee2a1c5016d5e654e76a2dbb7821295ecde6fed6f8c655f7d127c606ae7a",
+  "plane_verifier_sha256": "d4a07f70546544d4e6965050bf6a6a94b30b440c874068e8d24af7e39fa75167",
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "quadric_input_sha256": "5f49b4214c114ee0818528d42414e42b91f886318cc34151ea223ce5c424f55b",
+  "old_literal_sha256": "3d6b337cfe6aacba307f31117a71aadc3b525ea85d86ac73be4bfb283a5d299d",
+  "new_literal_sha256": "914b53110c8c7d601c92d3888cc2d92a54632cda39007199597021add98b902b",
+  "fixed_literals_sha256": "5fac635b4155d8add1c3789c864921896dc653d0baa46bd62aa01b3043b1a4bf",
+  "uniform_certificate_sha256": "e50c4caf45eda362da8394dee8eec81a8885cba622cb2499807ec62ce27c1f7c",
+  "proof_sha256": "0eab4ba66929272402b5b04717c1b3a9d9588b89461bea831e150a7eeeac78f0"
+}

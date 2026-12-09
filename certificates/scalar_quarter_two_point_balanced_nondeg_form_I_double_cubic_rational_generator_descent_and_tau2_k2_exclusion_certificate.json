@@ -1,0 +1,207 @@
+{
+  "status": "PASS_GLOBAL_DOUBLE_ROOT_RATIONAL_GENERATOR_DESCENT_AND_FIXED_K2_TAU2_EXACT_SIX_NON_AS_POINTS",
+  "scope": "GLOBAL first-I double-root coefficientsrunit:k=r³,oldgenerator(a,b,c,d)->(a,r^-2b,r^-2c,r^-1d) transformsALLsymmetric/alternatingframes tocoefficientsQQ(k,t,i),preservesrelationquotient/HilbertgrowthandPunit(Pnew=k^-5P). GeneratoridentityallTincluding0;CprimeunitformulaTnonzero. Additionallyfixedk2,t²2 originalglobalN/Punit/rank6chart hasEXACTLY6projectivepoints,allNONAS,bothNaks/allr,Trootchoices:4plane+2H4=37. Notentireτ2curve/otherchart/fullAS4classification.",
+  "global_generator_descent": {
+    "status": "PASS_EXACT_ALL_DOUBLE_ROOT_COEFFICIENTS_GENERATOR_DESCENT_REMOVES_CUBE_ROOT_FROM_GROWTH_MODEL",
+    "generator_map": "old(a,b,c,d)=(a,r^-2*b,r^-2*c,r^-1*d)",
+    "generator_r_exponents": [
+      0,
+      -2,
+      -2,
+      -1
+    ],
+    "new_symmetric_frame": [
+      "ab",
+      "ad",
+      "bd-k*aa",
+      "cd",
+      "dd-ac",
+      "bb+cc+k*(k+2)*aa+(2*k+1)*ac+T*bc"
+    ],
+    "old12_frame_unit_scales_r_powers": [
+      -2,
+      -1,
+      -3,
+      -3,
+      -2,
+      -4,
+      -2,
+      -2,
+      -1,
+      -4,
+      -3,
+      -3
+    ],
+    "all96_symmetric_and96_alternating_entries_checked": [
+      96,
+      96
+    ],
+    "Cprime_to_normalized_C_diagonal_k_powers": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -2,
+      -1,
+      -1,
+      -1,
+      -2,
+      -1,
+      -1
+    ],
+    "Cprime_to_normalized_C_diagonal_T_powers": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "Cprime_to_normalized_C_formula": "Cnormalized=diag(k^qk_i*T^beta_i)*Cprime*diag(k^qk_i*T^beta_i); ifCprimealsoscaledk^M thennormalizedCalsoscaledbyk^M,stillunit",
+    "all_coefficients_after_descent_in_QQ_k_T_except_constant_Nak_i": true,
+    "scope": "ExactGLgeneratorchange forALLrunit,k=r³,Tunit; newframe dependsk,T only. SkewC congruence withunitdiagonal transportsselectedP/rankandrelationwordgrowth. BothNaks commute diagonal; no cube-rootfield extension needed to compute growth. Requires freshoriginalCprime source/candidatepointbinding separately.",
+    "seconds": 0.001271054003154859,
+    "selected_original_six_symmetric_P_scale": "k^-5",
+    "generator_change_polynomial_identity_covers_all_T_including_zero": true
+  },
+  "fresh_original228term_source_and_ALL495Pf": true,
+  "three_initial_all1360_integer_identities": {
+    "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+    "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+    "source_functions_per_target": 1135,
+    "targets": 3,
+    "all_rows_checked": 1360,
+    "records": [
+      {
+        "target_key": 3009,
+        "all_rows_checked": 1360,
+        "integer_denominator_degrees": [
+          0,
+          0,
+          0
+        ],
+        "literal_path": "work/fixed_positive.target0.literal.json.gz"
+      },
+      {
+        "target_key": 3010,
+        "all_rows_checked": 1360,
+        "integer_denominator_degrees": [
+          0,
+          0,
+          0
+        ],
+        "literal_path": "work/fixed_positive.target1.literal.json.gz"
+      },
+      {
+        "target_key": 3011,
+        "all_rows_checked": 1360,
+        "integer_denominator_degrees": [
+          0,
+          0,
+          0
+        ],
+        "literal_path": "work/fixed_positive.target2.literal.json.gz"
+      }
+    ],
+    "seconds": 0.258901
+  },
+  "actual_unselected_same_proposal_negative": {
+    "status": "PASS_ACTUAL_AXIS_UNSELECTED_TARGET_ROW_CORRUPTION_REJECTS_SAME_PROPOSALS_AND_INTEGER_LITERAL",
+    "matrix_sha256": "886b378933a988cc989e068a2a4a2f11fa1e1613f5910f115e81da11b8071f03",
+    "negative_sha256": "2134daaf9f87915ecc467c4f669da3e80e449e8b0d286dc604e8a28e1cb3d6e6",
+    "target_key": 3009,
+    "unselected_monomial_row": 536871424,
+    "old_coefficient": "0",
+    "new_coefficient": "1",
+    "same_target0_integer_literal_sha256": "7303b620b9da8fc93ab5ab5ec2bedb05efc169f7c08bf0702df8ad86cf9ab094",
+    "seconds": 0.3806378790031886
+  },
+  "free_Pw_moved_left_not_assumed_zero": true,
+  "native_additional_three_all495_and_one_all126_row_identities": true,
+  "full_five_kernel": true,
+  "six_original_projective_points_exact": true,
+  "four_plane_points_NONAS_by_parent768": true,
+  "two_other_points_both_Naks_A3_A4": [
+    {
+      "3": 20,
+      "4": 37
+    },
+    {
+      "3": 20,
+      "4": 37
+    },
+    {
+      "3": 20,
+      "4": 37
+    },
+    {
+      "3": 20,
+      "4": 37
+    }
+  ],
+  "all_r_roots_and_both_T_roots_covered": true,
+  "CAS_or_FireFly_invoked": false,
+  "entire_tau2_curve_classified": false,
+  "other_chart_coverage_asserted": false,
+  "independent_audit": "pending",
+  "novelty": "unsearched",
+  "full_AS4_complete": false,
+  "stages": [
+    {
+      "stage": "6215_double_root_generator_descent.py",
+      "elapsed": 0.09628958899702411
+    },
+    {
+      "stage": "integer_backend_compile",
+      "elapsed": 2.1817233610054245
+    },
+    {
+      "stage": "fresh_original_fixed_source",
+      "elapsed": 4.233676759002265
+    },
+    {
+      "stage": "fixed_matrix",
+      "elapsed": 12.614809549006168
+    },
+    {
+      "stage": "three_original_all1360_integer_identities",
+      "elapsed": 12.968530924001243
+    },
+    {
+      "stage": "actual_unselected_negative",
+      "elapsed": 13.430781789007597
+    },
+    {
+      "stage": "three_linears_full_nine_kernel",
+      "elapsed": 17.393954334998853
+    },
+    {
+      "stage": "three_more_plus_one_linears",
+      "elapsed": 21.373320701997727
+    },
+    {
+      "stage": "6213_tau2_fixed_six_candidate_RUR.py",
+      "elapsed": 28.884286922009778
+    },
+    {
+      "stage": "6216_tau2_k2_extra_two_growth.py",
+      "elapsed": 39.23376874400128
+    }
+  ],
+  "seconds": 39.633638507002615,
+  "input_sha256": "f023ed1f13694f6d3efb0310aef3d834261fc6369cd1f5eaf1f9dd81ae119a82",
+  "pinned_files": 664,
+  "limitations": [
+    "Globalgeneratorchange gives equivalent presentation, not an ASclassification forarbitraryk,t.",
+    "Fixedk2tau2sixpoint/nonASclassification only in specifiedoriginalPunitrank6chart; othercharts unclassified.",
+    "Entiret²2curve, remainingcoefficientstrata and fullAS4classification remainopen.",
+    "Independent audit, proof-assistant verification and novelty remainopen."
+  ]
+}

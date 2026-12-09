@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/2685_y_line_original_QQ_linear_reduction.py", line 27, in <module>
+    if not rem.is_zero():print('NO_DEGREE_BOUND_LINEAR_WITNESS',char,rank,time.monotonic()-start,flush=True);continue
+           ^^^^^^^^^^^
+AttributeError: 'flint.types.nmod_mat.nmod_mat' object has no attribute 'is_zero'

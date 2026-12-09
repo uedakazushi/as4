@@ -1,0 +1,83 @@
+{
+  "status": "SELECTED_EXACT_ACTUAL_SOURCE_UNITIZER_AFTER_ORDINARY_UNIT_EXHAUSTION",
+  "input": "work/6750_parallel_global_L_continuation_factorized.bin",
+  "input_sha256": "25836edefa2ee0dc399fb5c8e06f607a86fe65db6f96f8fe2e8f72625af154b8",
+  "candidate_index": 1,
+  "witness": {
+    "word_row": 73014444304,
+    "target_parameter_monomial_packed": 0,
+    "nonzero_weights": 3,
+    "all_parameter_coefficients_ZZ_identity_verified": true,
+    "actual_numerator_constant_coefficient_plus_one_rejected": true,
+    "weights": [
+      {
+        "source_key": 1459,
+        "QQ_polynomial_weight": "-613/222138",
+        "normalized_unknown_numerator": "60*tau^2-536*tau+971",
+        "source_column_weight_QQscalar": "613/179132083200",
+        "source_column_weight_known_factor_powers": [
+          -5,
+          -3,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source_key": 1503,
+        "QQ_polynomial_weight": "529/74046",
+        "normalized_unknown_numerator": "86*tau^2-399*tau+885",
+        "source_column_weight_QQscalar": "-529/18390893875200",
+        "source_column_weight_known_factor_powers": [
+          -6,
+          -3,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source_key": 1548,
+        "QQ_polynomial_weight": "-5539/222138",
+        "normalized_unknown_numerator": "18*tau^2-55*tau+106",
+        "source_column_weight_QQscalar": "-5539/5958649615564800",
+        "source_column_weight_known_factor_powers": [
+          -6,
+          -3,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "negative_actual_source_key": 1548
+  },
+  "cost": {
+    "candidate_index": 1,
+    "word_row": 73014444304,
+    "destination_key_if_applied": 1548,
+    "source_weights": 3,
+    "new_source_rows": 333,
+    "new_source_unknown_terms": 46851,
+    "new_pivot_score": 229002800,
+    "less_fill_than_best_existing_unit": true,
+    "all_actual_column_word_rows_ZZ_identity_verified": 333,
+    "actual_new_column_nonpivot_plus_one_rejected": true,
+    "target_unknown_terms_after_single_pivot": 215510,
+    "target_unknown_degree_after_single_pivot": 36,
+    "zero_targets_after_single_pivot": 0
+  },
+  "scope": "Choice only; subsequent full-column reconstruction and independent ZZ checks mandatory before Gaussian use."
+}

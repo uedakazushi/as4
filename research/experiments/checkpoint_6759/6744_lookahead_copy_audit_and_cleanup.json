@@ -1,0 +1,22 @@
+{
+  "status": "PASS_ALL_COMPACT_BYTES_AND_EXPORT_SCALES_SERIAL_BASIC_MATCH_LOOKAHEAD_SAME_12_PIVOTS",
+  "all_saved_matrix_bytes_compared_directly": true,
+  "bytes": 424461031,
+  "sha256": "3a20ea679c5cc591f8c501c845f0c854f97fb69b5ffb35a03dbd880cfc298052",
+  "retained": "work/6738_global_L_target_lookahead_factorized.bin",
+  "duplicate_removed": {
+    "path": "work/6742_basic_replay_of_lookahead_12_factorized.bin",
+    "sha256": "3a20ea679c5cc591f8c501c845f0c854f97fb69b5ffb35a03dbd880cfc298052",
+    "bytes": 424461031
+  },
+  "nonadopted_branch_removed": {
+    "path": "work/6735_global_L_factorized_continuation_factorized.bin",
+    "sha256": "c680ec982c7d66b05fb58145255733b06910516a6e47decc3ee8593bd0f8b4ff",
+    "bytes": 750318922,
+    "reason": "Regenerable completed nonadopted exploratory branch; 24 pivots, 185388 target terms, degrees31/32/30. No frozen input/witness."
+  },
+  "serial_basic_seconds": 125.473,
+  "serial_lookahead_seconds": 95.8331,
+  "seconds": 1.719121289002942,
+  "scope": "Checks lookahead copies do not mutate Gaussian state; not independent coefficient arithmetic or necessity proof."
+}

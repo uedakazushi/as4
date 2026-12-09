@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8145_intermediate_source_subset_controls.py", line 42, in <module>
+    cache.seal_and_check(fd,msha,mn,base+'_nested_final_seal',meta=dict(sources=1,targets=3));os.close(fd)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8144_nested_candidate_pool_compressed_loader.py", line 33, in seal_and_check
+    fcntl.fcntl(fd,1033,15);assert fcntl.fcntl(fd,1034)==15
+    ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted

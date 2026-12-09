@@ -1,0 +1,44 @@
+\subsection{横断する通常親における二つの位相規格化因子の非消滅}
+\label{subsec:first-i-strategy318-phase-coordinate-units}
+第\ref{subsec:first-i-ex311-ordinary-additive-ratio}節の全係数横断チャートで
+\[
+                         (sd-1)(Hd-1)\ne0
+\]
+が必要である。
+\begin{proof}
+第\ref{subsec:first-i-strategy317-equal-scaled-parents-empty}節と
+第\ref{subsec:first-i-direct317-additive-quadratic-empty}節より
+$(H-s)(k^2-2k-1)\ne0$ である。従って第\ref{subsec:first-i-direct316-additive-rank-drop}節により
+第\ref{subsec:first-i-ex313-ordinary-parent-curve}節の八行表 $B$ が使える。
+元の生成元反射では $s'=1/s$, $H'=1/H$, $d'=sHd$ で、$s'd'=Hd$ である。
+よって $sd=1$ を排除すれば十分である。
+
+標識交換は $(s,H,k,d)\mapsto(1/s,1/H,2-k,1/d)$ であり、
+表の核ベクトル $(W,R,1)$ の座標は $W'=H^2d^3W$, $R'=(H/s)^3R$ に移る。
+第一式は次のように元の規格化から直接確認できる。偏差を元の原始接ベクトル $V$ で表示したとき、
+交換後の $V$ に $u^4d^3$ を掛けると $V$ の後二成分を交換したものに等しい。
+各偏差の規格化は $wV_i/(uAa)$ で、$W=uA^2w$ であるから、上記の倍率を得る。
+
+$d=1/s$ と仮定する。八行表に、その第 $3$ 行を標識交換して元の座標に戻した行を第 $8$ 行として付け加える（零始まり）。
+ここには $W'=H^2W/s^3$, $R'=H^3R/s^3$ を用いる。分母は単元である。
+\[
+ (2,3,7),\ (2,3,8),\ (0,2,3),\ (0,1,3),\ (0,1,4),\ (2,3,5)
+\]
+の三行列式をこの順に $a,b,c,e,g,t$ とする。各々から既知の単元を除く。
+いずれも実在点で零で、$a,b$ は $s$ の一次式である。
+以下の終結式でも既知単元を除く。$\operatorname{Res}_s(a,b)$ の因子は二つで、
+$(H,k)$ 次数は $(1,4)$ と $(2,11)$ である。順に $f_1,f_2$ とする。
+各 $f_i$ が零になる可能性について、下表に示す対 $(u,v)$ から追加条件を作る。
+\[
+\begin{array}{c|l}
+ f_1 &(a,e),(a,g)\\
+ f_2 &(a,c),(a,e),(a,t),(b,c)
+\end{array}
+\]
+具体的には各対で $\operatorname{Res}_s(u,v)$ の各既約因子 $p$ を取り、
+$\operatorname{Res}_H(f_i,p)$ の単元を除いた最小公倍式を取る。
+元の共通零点があれば、この $k$ の一変数式も零である。表の各行でこれらの一変数式の
+最大公約数は一である。従ってどちらの $f_i$ についても元の点は存在しない。
+\end{proof}
+\path{code/verify_first_I_strategy318_phase_coordinate_units.py} は元の接ベクトルの
+規格化、六行列式、因子と終結式を標数零で再生する。

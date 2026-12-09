@@ -1,0 +1,136 @@
+\section{$T$族の全パラメータ正則性}
+\begin{lemma}\label{lem:possibly-infinite-koszul-filtration}
+次数一生成の代数 $E$ の右イデアルの族 $\mathcal F$ が、零と $E_+$ を含むとする。
+全てのイデアルは次数一の元で生成され、任意の非零 $I\in\mathcal F$ に対し、
+$J\in\mathcal F$ と $x\in E_1$ が存在して
+\[
+ I=J+xE,\quad \dim I_1=\dim J_1+1,\quad (J:x)\in\mathcal F
+\]
+を満たすなら、$E$ はKoszulである。この族が有限であることは仮定しない。
+\end{lemma}
+\begin{proof}
+全ての $E/I$ が線形解消を持つことを示す。
+Torの次数 $n$ に関する帰納法を行い、各 $n$ でさらに $\dim I_1$ に関して帰納する。
+$n=0$ は商が次数零で生成されること、$I=0$ は $E$ が自由であることから従う。
+$K=(J:x)$ とした完全列
+\[
+ 0\longrightarrow E/K(-1)\xrightarrow{x}E/J\longrightarrow E/I\longrightarrow0
+\]
+のTor長完全列を用いる。$\operatorname{Tor}_n(E/J,k)$ は内側の帰納法により次数 $n$ に、
+$\operatorname{Tor}_{n-1}(E/K(-1),k)$ は外側の帰納法により次数 $n$ に集中する。
+従って $E/I$ でも同じことが成り立つ。
+$E/E_+=k$ に適用すればよい。どの段階でも族の有限性は用いていない。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-adjacent-shared-all-regular}
+既出の族 $T^\eta_\lambda$ は、$\eta=\pm1$、$\lambda\ne0,-1,-2$ の全ての値で
+Koszulな四次元CY型AS正則代数であり、Hilbert級数は $(1-t)^{-4}$ である。
+$\lambda=-2$ は分類対象でない。従ってこの族の全特殊値の正則性判定は完了する。
+通常同型の必要十分条件と次数付き自己同型群は
+\[
+ T^\eta_\lambda\simeq T^{\eta'}_{\lambda'}
+ \iff \eta'=\eta,\quad\lambda'\in\{\lambda,-\lambda/(\lambda+1)\},
+ \qquad\operatorname{Aut}_{\rm gr}(T^\eta_\lambda)=\mathbb G_m
+\]
+である。
+\end{theorem}
+\begin{proof}
+まず $\eta=1$ とし、さらに $\lambda\ne-1\pm i$ とする。
+$E=(T^+_\lambda)^!$ と置く。前節より全てのこの値で
+$E$ は有限次数付きFrobenius代数で、次数別次元は $(1,4,6,4,1)$ である。
+以下では $E_1$ の生成元を $a,b,c,d$ と書く。
+元の関係行列 $R$ の第 $4i+j$ 行は、$E_2$ の六次元の対称基底に関する
+積 $x_ix_j$ の座標を与える。
+
+次の二ベクトルと四つの二次元部分空間を用いる。
+\begin{align*}
+ u&=b-\frac{i\lambda}{\lambda+1-i}c
+       +\frac{i(\lambda+1)(\lambda+1+i)}{\lambda+1-i}d,\\
+ v&=a-\frac8{(\lambda+1)^2+1}c
+       +\frac{8(\lambda+1)}{\lambda(\lambda+1+i)}d,\\
+ A_1&=\langle a,c\rangle,\quad B_1=\langle b,d\rangle,
+ \quad C_1=\langle a,u\rangle,\quad D_1=\langle b,v\rangle.
+\end{align*}
+同じ文字の右イデアルを $A=A_1E$ 等と書く。
+全分母は今の許容域で非零であり、四空間の次元は全て二である。
+元の $R$ から次を全パラメータで確認できる。
+\begin{enumerate}
+ \item $a^2=b^2=c^2=d^2=0$。各生成元の左右の $E_1\to E_2$ 積写像の階数は三である。
+ \item $A_1E_1,B_1E_1,C_1E_1,D_1E_1$ の次元はいずれも五である。
+ \item 次数一の部分について次のcolon包含が成り立つ。
+ \[
+  aC_1\subset cE_1,\qquad uB_1\subset aE_1,\qquad
+  bD_1\subset dE_1,\qquad vA_1\subset bE_1.
+ \]
+\end{enumerate}
+この確認では、$\mathbb Q(i)(\lambda)$ 上の行列の階数から得る恒等的な上界に加え、
+選んだ最大小行列式の分子の最大公約因子が
+\[
+ \lambda,\ \lambda+1,\ \lambda+2,\ \lambda+1-i,\ \lambda+1+i
+\]
+だけの単元積であることを検算する。従って特殊化による階数低下も取りこぼさない。
+包含については、既知の階数三の空間へ候補の積を追加しても階数が三のままであることを
+有理式の恒等式として確認する。各小行列式と最大公約因子を証明書に収録する。
+
+Frobenius性から、これらの一次・二次の確認だけで全次数のcolonを決定できる。
+まず任意の $s\in\{a,b,c,d\}$ の左右の一次零化空間は $ks$ である。
+従って $sE$ のHilbertベクトルは $(0,1,3,3,1)$ である。
+ここで三次成分の次元は、完全対合および次数を保つ中山自己同型により、
+$4-\dim\{y\in E_1:ys=0\}=3$ と求まる。
+また $s$ とそれに独立な $w$ を含む生成空間 $W$ では、共通左零化空間は零である。
+実際、$ys=0$ なら $y\in ks$ であり、$sw=0$ なら $w\in ks$ となるからである。
+従って $\dim(WE)_3=4$ である。
+非零の次数一部分から生成される右イデアルの四次成分は完全対合により一次元である。
+これより四平面の右イデアルのHilbertベクトルは全て $(0,2,5,4,1)$ となる。
+
+$I=J+xE$ のcolonは各次数で
+\[
+ \dim(J:x)_n=\dim E_n-\dim I_{n+1}+\dim J_{n+1}
+\]
+を満たす。上記の一次包含とHilbertベクトルを照合すると、右イデアル全体で
+\[
+ (0:s)=sE,\qquad (cE:a)=C,\quad(aE:u)=B,\quad
+ (dE:b)=D,\quad(bE:v)=A
+\]
+を得る。これで四つの平面イデアルが閉じた循環をなす。
+
+三次元生成空間についても一様な記述がある。
+$E_2$ の座標による線形汎関数を、$E_1\times E_1$ 上の双線形形式として書く。
+$A_1E_1$ と $B_1E_1$ を零にする形式は、それぞれ非零定数倍を除き
+\[
+ Q_A=\begin{pmatrix}
+ 0&0&0&0\\-4&0&\lambda+1&0\\0&0&0&0\\4/(\lambda+1)&0&1&0
+ \end{pmatrix},\qquad
+ Q_B=\begin{pmatrix}
+ 0&4&0&-4/(\lambda+1)\\0&0&0&0\\0&\lambda+1&0&1\\0&0&0&0
+ \end{pmatrix}.
+\]
+これらが実際に $R$ の列空間に属することを全成分で照合する。
+非零の $2\times2$ ブロックの行列式は $-8,8$ なので、全許容値で階数二である。
+従って $Q_A$ の左核は $A_1$、右核は $B_1$、$Q_B$ では逆になる。
+
+$A_1$ を含む任意の三次元空間 $H$ と $x\in H\setminus A_1$ を取る。
+$Q_A$ の左核がちょうど $A_1$ なので、$HE_1=E_2$ である。
+従って $HE$ のHilbertベクトルは $(0,3,6,4,1)$ となる。
+さらに $(A:x)_1$ は $x^tQ_A$ の核であり、$B_1$ を含む三次元空間 $H'$ である。
+同じ議論で $H'E$ もHilbertベクトル $(0,3,6,4,1)$ を持つ。
+一次包含と上記のcolon次元公式から $(A:x)=H'E$ を得る。
+$B_1$ を含む三次元空間からは、同様に $A_1$ を含む三次元空間へ移る。
+
+以上により、零、四つの主イデアル、$A,B,C,D$、
+$A_1$ または $B_1$ を含む全三次元空間から生成される右イデアル、そして $E_+$ の族を取れば、
+補題\ref{lem:possibly-infinite-koszul-filtration}の条件を満たす。
+$E_+$ については $\langle a,b,c\rangle E$ を一つ前のイデアルに選べば、colonは $E_+$ である。
+従って $E$ はKoszulである。
+二次双対性と有限Frobenius性から、$T^+_\lambda$ は
+解消型 $(1,4,6,4,1)$ の四次元AS正則代数であり、
+Hilbert級数は $(1-t)^{-4}$ となる。元のテンソルの巡回条件によりCY型である。
+
+除外した $\lambda=-1\pm i$ は既出の $J$ 族との通常同型により既に正則と分かっている。
+負符号は係数共役で処理できる。$\lambda=-2$ の排除は前節の通りである。
+通常同型と自己同型群は、既に全許容特殊値について証明した $T$ の同型定理を適用する。
+\end{proof}
+
+本節では有限体での標本探索を証明に使用していない。
+四平面の循環と二つの階数二形式を標数零の元の関係行列で再生成し、
+全例外と全階数を検証している。十二共有係数の $P$ 族の許容条件は 定理\ref{thm:cy-zero-commutators-four-simple-full-shared-all-regular} に示す。

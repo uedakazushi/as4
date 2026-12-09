@@ -1,0 +1,247 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE explicit rationalfamily; regular exactly z!=0,3z\u00b2!=1,3z\u00b2!=4. At z\u00b2=1 use the alreadyproved full t0classification.",
+  "quadratic_generation": [
+    {
+      "degree": 3,
+      "shape": [
+        40,
+        24
+      ],
+      "rank": 20,
+      "minor_count": 3,
+      "stripped_minor_norm_gcd": "1"
+    },
+    {
+      "degree": 4,
+      "shape": [
+        60,
+        16
+      ],
+      "rank": 15,
+      "minor_count": 2,
+      "stripped_minor_norm_gcd": "1"
+    },
+    {
+      "degree": 5,
+      "shape": [
+        40,
+        4
+      ],
+      "rank": 4,
+      "minor_count": 1,
+      "stripped_minor_norm_gcd": "1"
+    }
+  ],
+  "quadratic_generation_witness": "research_inputs/scalar_quarter_two_point_unbalanced_double_curve_regular_family_witness.json",
+  "quadratic_generation_witness_sha256": "8fe80804c2bceb9458f1fbc4ba7dc16a36eebc1eae7aaf16f34ee7b72ff58823",
+  "uniform_apolar_Koszul_filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "1": [
+        0,
+        0,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        2
+      ],
+      "3": [
+        1,
+        2,
+        4
+      ],
+      "4": [
+        2,
+        3,
+        5
+      ],
+      "5": [
+        2,
+        4,
+        6
+      ],
+      "6": [
+        1,
+        5,
+        3
+      ],
+      "7": [
+        3,
+        6,
+        8
+      ],
+      "8": [
+        5,
+        7,
+        7
+      ],
+      "9": [
+        8,
+        8,
+        9
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "3": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "4": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "5": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "6": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "7": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "8": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "9": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "2": [
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          0
+        ],
+        [
+          5
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          10
+        ]
+      ],
+      "3": [
+        [
+          42
+        ],
+        [
+          11
+        ],
+        [
+          10
+        ],
+        [
+          40
+        ]
+      ],
+      "4": [
+        [
+          1
+        ]
+      ]
+    },
+    "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion",
+    "verified_localized_norm_count": 153
+  },
+  "filtration_localization": "z*(z\u00b2-1)*(3z\u00b2-1)*(3z\u00b2-4)",
+  "fixed_zero_curve_dependency": "certificates/scalar_quarter_two_point_unbalanced_double_curve_zero_complete_certificate.json",
+  "fixed_zero_curve_dependency_sha256": "ace0d599b8034811a3ee57153cd48f67d06a44e610d62629278c89f8421207e0",
+  "excluded_z_squared_4_over_3_original_H": [
+    1,
+    4,
+    10,
+    20,
+    37
+  ],
+  "regularity_argument": "Originalquadraticdual equalsfiniteapolarFrobeniusalgebra via exactoriginalgeneration ranks20/15/4,eachwithglobalminor-normgcd1.Prescribedglobalapolarbases plus allnineidealcolons withlocalizedunitnorms proveKoszul.Apolarperfectpairings andKoszuldualitygiveAS4/HS4.z\u00b21fromcompletefixedfiber.z\u00b24/3hasH4=37,not35,overallalgebraicembeddings.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Candidatecoverage/fullisomorphismsareseparatecertificates.",
+    "Otherglobalstrataandindependentauditsremainopen."
+  ]
+}

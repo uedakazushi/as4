@@ -1,0 +1,40 @@
+{
+  "status": "PASS_ENTIRE_LAMBDA_PM1_AS_LOCUS_EMPTY",
+  "scope": "ENTIRE canonical formIII closed projections Q=bc+a\u00b2+ac and Q=bc+a\u00b2\u2212ac: direct original QQ P\u00b2-in-Pf8 identities exclude all P-unit rank6 scalarcyclic candidates, hence no AS4 for either Nakayama sign. Other formIII values/global classification remain open.",
+  "input_sha256": "13b1f7768f716f714624919700bca377112480982be19f1d78de5b15b3bc098d",
+  "cases": [
+    {
+      "lambda": 1,
+      "status": "NO_P_UNIT_RANK6_SCALAR_CYCLIC_CANDIDATES",
+      "original_full_cyclic_constraint_rank": 54,
+      "direct_identity": "P\u00b2=sum quadratic(v)*originalPf8",
+      "nonzero_original_Pfaffians_used": 352,
+      "quadratic_coefficient_monomials": 12355,
+      "all_original_QQ_coefficients_verified": true,
+      "P_unit_candidate_contradiction": "AllPf8 vanish forrank6, henceP\u00b20, contradictingPunit.",
+      "AS_classes_per_sign": 0
+    },
+    {
+      "lambda": -1,
+      "status": "NO_P_UNIT_RANK6_SCALAR_CYCLIC_CANDIDATES",
+      "original_full_cyclic_constraint_rank": 54,
+      "direct_identity": "P\u00b2=sum quadratic(v)*originalPf8",
+      "nonzero_original_Pfaffians_used": 346,
+      "quadratic_coefficient_monomials": 12286,
+      "all_original_QQ_coefficients_verified": true,
+      "P_unit_candidate_contradiction": "AllPf8 vanish forrank6, henceP\u00b20, contradictingPunit.",
+      "AS_classes_per_sign": 0
+    }
+  ],
+  "CAS_required_for_this_replay": false,
+  "finite_field_arithmetic_required": false,
+  "opposite_scalar_Nakayama_sign": "Original rational identities and full kernel transfer by Gaussian conjugation",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "No complete formIII parameter classification.",
+    "General forms/other strata, global coverage and independent audits remain open."
+  ],
+  "elapsed_seconds": 5.552073111990467
+}

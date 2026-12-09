@@ -1,0 +1,29 @@
+{
+  "status": "PASS_SYMBOLIC_NONUNIT_TWO_BY_TWO_BLOCK_ADJUGATE_GLOBAL_RELATIONS_POSITIVE_SAME_WITNESS_AND_ALLOWED_CLOSED_FIBER_CONVERSE_COUNTEREXAMPLE",
+  "coefficient_domain": "QQ[k,tau,S15^-1]",
+  "block_D": [
+    [
+      "k+2",
+      "1"
+    ],
+    [
+      "0",
+      "tau+1"
+    ]
+  ],
+  "nonzero_determinant": "(k+2)*(tau+1)",
+  "both_unknown_factors_coprime_to_all15_known_unit_factors": true,
+  "no_unknown_factor_inverted": true,
+  "exact_adjugate_identity": true,
+  "all_source_and_target_global_relation_entries_zero": true,
+  "positive_membership_witness_unchanged": "3",
+  "allowed_bad_fiber": {
+    "kappa": -2,
+    "tau": 7,
+    "all15known_factors_nonzero": true,
+    "original_source_zero": true,
+    "original_target_nonzero": true,
+    "restricted_source_and_target_both_zero": true
+  },
+  "proof_scope": "The nonzero block determinant gives membership equivalence over the coefficient domain. It does not give closed-fiber converse where detDvanishes; global positive same-witness identities still specialize. The classified algebra is not assumed a domain."
+}

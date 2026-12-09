@@ -1,0 +1,12 @@
+MODEL g3 (67, 34) 28
+H z15**2*z2*(12 + 12*I) IDENTITY True
+MODEL g2in (67, 34) 30
+H z17*(3/8 + 3*I/8)*(3*z0*z3 - 3*z1*z2 + 4*z17*z4) IDENTITY True
+MODEL g2out (67, 34) 29
+H 0 IDENTITY True
+MODEL g1in (67, 34) 30
+H 0 IDENTITY True
+MODEL g1out (67, 34) 30
+H 0 IDENTITY True
+MODEL g0 (67, 34) 30
+H 0 IDENTITY True

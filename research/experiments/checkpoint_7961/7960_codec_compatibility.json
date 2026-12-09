@@ -1,0 +1,19 @@
+{
+  "status": "PASS_PHYSICAL_CODEC_ONLY_EXACT_ARITHMETIC_TRACE_AND_TOY_RAW_COMPATIBILITY",
+  "changes": [
+    {
+      "old": "work/7908_stream_S21_multi_source_AXPY_unit_Gauss_60M.cpp",
+      "new": "work/7957_codec_stream_S21_multi_source_AXPY_unit_Gauss_60M.cpp",
+      "exact_body_equality_after_header_and_matrix_suffix_only": true
+    },
+    {
+      "old": "work/7898_replay_restore_S21_multi_source_AXPY_unit_Gauss.cpp",
+      "new": "work/7958_codec_replay_restore_S21_multi_source_AXPY_unit_Gauss.cpp",
+      "exact_body_equality_after_header_and_matrix_suffix_only": true
+    }
+  ],
+  "toy_matrix_raw_sha256": "eeb9c6a020ba20cffb69fdb2affed21addc06bc327fd40d7d86d07ec5397fc43",
+  "toy_trace_raw_sha256": "31a3482ab592851d1cf19099c8e778c06231718aa143f4fbff00307edd00bd4c",
+  "actual_full_matrix_repacked": false,
+  "actual_ten_source_step_completed": false
+}

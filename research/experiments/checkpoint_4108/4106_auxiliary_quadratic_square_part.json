@@ -1,0 +1,41 @@
+{
+  "status": "EXACT_AUXILIARY_QUADRATIC_SCALAR_SQUARE_PART",
+  "scope": "q_old_generator = S(n)*q_new_generator; point coefficients must be transformed and all identities reverified",
+  "S_numerator_coefficients": [
+    "1"
+  ],
+  "S_denominator_coefficients": [
+    "1",
+    "0",
+    "-2",
+    "0",
+    "1"
+  ],
+  "factors": [
+    {
+      "degree": 1,
+      "disc_valuation": 1,
+      "root_rescale_power": 0,
+      "factor": "x"
+    },
+    {
+      "degree": 4,
+      "disc_valuation": 1,
+      "root_rescale_power": 0,
+      "factor": "x^4 + (-5)*x^2 + 1"
+    },
+    {
+      "degree": 1,
+      "disc_valuation": -3,
+      "root_rescale_power": -2,
+      "factor": "x + (-1)"
+    },
+    {
+      "degree": 1,
+      "disc_valuation": -3,
+      "root_rescale_power": -2,
+      "factor": "x + 1"
+    }
+  ],
+  "seconds": 0.002948733017547056
+}

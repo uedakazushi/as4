@@ -1,0 +1,28 @@
+FACTORED_ONEZERO_DONE GF 0 SECONDS 0.46247484600462485 TAIL  2 zero         0.02 | 0.02
+------------------------------------------------------------------------------------------------------
+reduce final basis      209 x 517         7.14%      154 new       0 zero         0.00 | 0.00
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.44 sec
+overall(cpu)            0.44 sec
+select                  0.02 sec   4.5%
+symbolic prep.          0.14 sec  32.8%
+update                  0.17 sec  38.3%
+convert                 0.03 sec   7.7%
+linear algebra          0.06 sec  13.5%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   154
+#terms in basis                6497
+#pairs reduced                 4427
+#GM criterion                601123
+#redundant elements             947
+#rows reduced                  9080
+#zero reductions               3412
+max. matrix data              16769 x 17018 (0.152%)
+max. symbolic hash table size  2^15
+max. basis hash table size     2^16
+-----------------------------------------

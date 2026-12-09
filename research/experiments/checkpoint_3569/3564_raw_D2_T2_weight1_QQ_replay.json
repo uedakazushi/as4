@@ -1,0 +1,114 @@
+{
+  "status": "EXACT_QQ_WITNESS_REPLAY_RESULT",
+  "prefix": "work/3564_raw_D2_T2_weight1",
+  "weight": 1,
+  "identity_count": 1,
+  "failed": [
+    {
+      "number": 67,
+      "stage": "SMALL_RR_BOUND",
+      "detail": "('RR_BOUND', 439648925)"
+    }
+  ],
+  "records": [
+    {
+      "number": 66,
+      "quadric": "v0^2*y + v0*v4*y*t - 2*v0*v5*x*y + 6*v0*v7*y - 2*v1*v3*y - v1*v4*y^2 - 2*v1*v5*y*t + 6*v1*v6*y - v2*v5*y + 2*v3*v4*x*y - 2*v3*v8*y - 4*v4*v6*x*y + 2*v4*v7*y*t + 2*v4*v11*y + 2*v5^2*y^2 - 4*v5*v7*x*y - 4*v5*v8*y*t - 2*v5*v9*y + 8*v6*v8*y + 8*v7^2*y",
+      "source_weights": [
+        {
+          "raw_source_key": 1,
+          "parameter_shift": 2,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 8,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 12,
+          "parameter_shift": 2,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 19,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 24,
+          "parameter_shift": 2,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 31,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 39,
+          "parameter_shift": 2,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 40,
+          "parameter_shift": 6,
+          "coefficient": "2"
+        },
+        {
+          "raw_source_key": 42,
+          "parameter_shift": 2,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 64,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 89,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 113,
+          "parameter_shift": 2,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 145,
+          "parameter_shift": 2,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 148,
+          "parameter_shift": 8,
+          "coefficient": "4"
+        }
+      ]
+    }
+  ],
+  "source_parameter_shifts": [
+    0,
+    65536,
+    256,
+    1,
+    131072,
+    65792,
+    512,
+    65537,
+    257,
+    2
+  ],
+  "combined_with_known_six_point_rank": 6,
+  "independent_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "scope": "Only records with actual QQ identity PASS prove necessity. Finite-field/failed reconstruction records not adopted. No ambient exhaustion yet.",
+  "seconds": 0.04446761999861337
+}

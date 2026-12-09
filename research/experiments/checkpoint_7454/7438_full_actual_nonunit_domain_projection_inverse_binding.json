@@ -1,0 +1,50 @@
+{
+  "status": "PASS_ACTUAL_NONUNIT_COEFFICIENT_DOMAIN_ROW_PROJECTION_ALL637_ZZ_THREE_TARGET_NEGATIVES_STRICT_CHILD_RAW_SHA_AND_ENTIRE_PARENT_RAW_GZIP_BYTE_INVERSE",
+  "parent": "work/7416_actual_seven_cubic_unit_row_projection_factorized.bin.gz",
+  "parent_raw_sha256": "dc1f79d71ad47cbd8ef3ce1b1efbea1a4f4d1a6a1f2848d9e337d955e32dd6f4",
+  "parent_raw_bytes": 6107204856,
+  "parent_compressed_sha256": "0434e3e6b70ffba50c44b6f95e32ee19afb8522175b89550e3357e27989efcc7",
+  "parent_compressed_bytes": 3112429664,
+  "parent_gzip_level": 1,
+  "child": "work/7437_actual_nonunit_domain_row_projection_factorized.bin.gz",
+  "child_physical_path": "/tmp/as4-research/7437_actual_nonunit_domain_row_projection_factorized.bin.gz",
+  "child_compressed_sha256": "caf0e3512ce879e629857c1aefc7e8251bb886389a7c65740807ea8e83494800",
+  "child_compressed_bytes": 3101487509,
+  "child_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "child_raw_bytes": 6085680111,
+  "child_gzip_level": 1,
+  "sources": 634,
+  "rows": 261,
+  "target_rows": [
+    261,
+    261,
+    261
+  ],
+  "all_targets_zero": false,
+  "all_actual_row_ZZ_identities": 637,
+  "actual_target_coordinate_plus_one_negatives": 3,
+  "artifact_hashes": {
+    "work/7417_nonunit_residual_literal_relation.txt": "469880832426babc87586141f66e0a11116004e061df87f37d247e2254b05fb9",
+    "work/7417_nonunit_residual_candidate.json": "f389099f0ed33884d94b7e0b753eae610289c38df12682bd773c466239dc8e75",
+    "work/7417_actual_nonunit_residual_report.json": "5f286e21d9f816476490193590979e392390a2fab46da952179ec96192c745b5",
+    "work/7385_complete_bounded_degree2_covector_space.json": "5ecaa56eed7002b7e08621a02ade3b03c290eb3e1876b3ff606231f4d95a8f95",
+    "work/7383_strict_projection_inverse_controls.json": "36b46f9f146c7cbfff3d260129ba0142ce5ef3f2ceb4a39da678cf4c8855d849"
+  },
+  "native_inverse_report": {
+    "status": "STRICT_INPUT_CHILD_RAW_SHA_EXACT_DOMAIN_DIVISION_PARENT_BYTE_STREAM_RECONSTRUCTED_EXPECTED_HASH_COMPARISON_PENDING",
+    "raw_sha256": "dc1f79d71ad47cbd8ef3ce1b1efbea1a4f4d1a6a1f2848d9e337d955e32dd6f4",
+    "raw_bytes": 6107204856,
+    "restored_entry_records": 620,
+    "unknown_factors_not_declared_units": true,
+    "all_input_CRC_EOF_checked": true,
+    "seconds": 273.098
+  },
+  "unknown_factors_not_declared_units": true,
+  "unknown_numerator_polynomial_division_exact": true,
+  "coefficient_domain_uniform_membership_only": true,
+  "closed_fiber_converse_not_claimed": true,
+  "all_retained_coefficients_unscaled": true,
+  "strict_input_child_CRC_and_missing_trailer_checked": true,
+  "scope": "Exact coefficient-domain projection of one actual nonunit global relation; all unknown-numerator divisions exact. Whole previous primary restored RAW+gzip1 byte for byte; no generic AS or full classification result.",
+  "seconds": 276.0908865100064
+}

@@ -1,0 +1,5 @@
+from pathlib import Path
+import json,subprocess,os
+C=json.load(open('work/7549_twenty_three_quartic_lifted_anchor_certificate.json'));assert C['status'].startswith('PASS_')and C['actual_source_anchor_ZZ']==460 and C['actual_source_coefficient_plusone_rejections']==23;assert json.load(open('work/7410_parallel_shared_read_and_counter_snapshot_controls.json'))['status'].startswith('PASS_');P=json.load(open('work/7438_full_actual_nonunit_domain_projection_inverse_binding.json'));assert P['child_raw_sha256']==C['physical_base_raw_sha256'];prefix='work/7550_twenty_three_quartic_all_actual_physical261_relations'
+with open(prefix+'.txt','w')as f:subprocess.run(['work/7408_parallel_augmented_row_verifier',P['child'],C['literal_relation_file'],prefix,P['child_raw_sha256']],env=dict(os.environ,OMP_NUM_THREADS='4'),stdout=f,stderr=subprocess.STDOUT,check=True,timeout=1800)
+R=json.load(open(prefix+'_report.json'));assert R['input_raw_sha256']==P['child_raw_sha256']and R['input_raw_bytes']==6085680111;print('NEW23_ACTUAL_GLOBAL_CHECK_DONE_VALID',R['valid_relations'],flush=True)

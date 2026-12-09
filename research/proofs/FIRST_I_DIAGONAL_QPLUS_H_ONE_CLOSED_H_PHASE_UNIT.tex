@@ -1,0 +1,111 @@
+\subsection{一般 \texorpdfstring{$q_+$}{qplus} の実反転基準式と閉 \texorpdfstring{$H=0$}{H0} の位相単元}
+\label{subsec:qplus-h-one-closed-H-phase-unit}
+
+第243版と同じ第一形式の元 AS 対象域、すなわち主 $P$ 可逆、
+$n\ne-1,0,1,3$、$u(u^2-1)(u^2+1)\ne0$、$D=1$、$A\ne0$、
+$s=u^2,r=uA,\ell=u(A+C)+1$、実際の内在的比率
+$\kappa=ik$, $f=k^2+2k-1=0$ を扱う。全共役を保持する。
+第243版の $h$ 単元により $h=1$ とし、
+$X=x_1/h,Y=x_2/h,b=\beta/h$ と書く。
+第230版の $b,\ell,J$ と第233版の $r-1$ はこの全域の単元である。
+旧 $h=0$ 上だけの $H,E,Z$ 単元をここへ流用しない。
+
+\paragraph{命題.}
+元の全一般 $q_+$ AS 候補は、以下の二次必要式を満たす。
+\[
+ R=r^2+r+1,\quad T=r(n+\ell)-R,\quad
+ E=r(s-r)n+r(s-1)\ell-(s-r)R,\quad S=s+1,
+\]
+\[
+ a_0=r(s-1)S^2T,\qquad
+ a_1=\frac S2\bigl((r^2+2r-(2r+1)s)T-r(r^2-1)\ell\bigr),
+\]
+\begin{equation}\label{eq:qplus-h-one-J-reference}
+ a_0+a_1b+E\bigl(b^2/2+X(b-S)\bigr)=0.
+\end{equation}
+閉親部分 $H=(s-r)(s-r^2)+sr\ell=0$ では
+$b=S$ の元 AS 候補は存在しない。従ってこの閉親部分の全 AS 対象域で
+$L=S-b$ は単元であり、元の斉次位相では $(s+1)h-\beta$ が単元である。
+これは $H=0$ 全体の AS 排除をまだ意味しない。
+
+\paragraph{実反転からの必要式.}
+第234版の元15式の正の枠へ $x_0=1-\alpha X-\delta b$ を代入する。
+基準式は $N=Y+K(X,b)$、$Y$ 係数は一である。
+第237版の実際の生成元反転 $\mathcal J$ は元の AS 対象域と $n$ を保ち、
+親を $(s,r,\ell)\mapsto(s^{-1},r^{-1},\ell/r)$ へ移す。
+位相の正規化後は、元の十二位相への全48係数戻しから
+\[
+ b^{\mathcal J}=b/s,\qquad
+ X^{\mathcal J}=X/r^2+(s-r^2)b/(2sr^2)+(1-s^2)/(sr),
+ \qquad Y^{\mathcal J}=-(r/s)Y+U(X,b)
+\]
+を得る。$U$ は実輸送行列から求める一次式である。
+反転基準式から $-(r/s)N$ を引くと $Y$ が消える。
+既知単元分母だけを払い、$k-1$ を除くと
+\eqref{eq:qplus-h-one-J-reference} となる。
+$k-1$ の逆は $-(k+3)/2$ modulo $f$ である。
+全五係数を正確に掛け戻しており、未知小行列式や未知位相単元を逆にしない。
+
+\paragraph{閉 $b=S$ の元方程式.}
+この代入で必要式は
+\[
+ \frac12 r(r-1)S^2(nr-R)=0
+\]
+となる。全前因子は単元なので $n=R/r$ が必要である。
+さらに $H=0$ では
+\[
+ \ell=-\frac{(s-r)(s-r^2)}{sr},\quad
+ N_1=nsr-s^2-sr-r^2,\quad
+ N_2=nsr^2-s^2-sr^2-r^4,\quad J=\frac{N_1N_2}{s^2r^2}.
+\]
+$\ell,J$ の大域単元性から $s-r,s-r^2,N_1,N_2$ が単元である。
+真の $n$ グラフでは
+\[
+ N_1=-(s-1)(s-r^2),\qquad N_2=-(s-r)(s-r^3).
+\]
+従って $s-r^3$ も単元になる。
+$n,n-1,n+1,n-3$ の像はそれぞれ
+$R/r,(r^2+1)/r,(r+1)^2/r,(r-1)^2/r$ なので、
+$R,r^2+1,r+1$ も単元である。
+
+元15式をこの $n,\ell,b$ のグラフへ文字通り代入し、
+$Y,XY,X^2$ の三つの既知単元ピボットを取る。
+全75位相係数について元式への正の戻しを確認すると、
+残る十二本は $p_{i0}+p_{i1}X=0$ となる。
+固定入力の十二本の文字通りの $\mathbb Q[s,r,k]$ 重み $w_i$ は
+\[
+ \sum_{i=1}^{12}w_ip_{i0}=B^2+fQ_0,\qquad
+ \sum_{i=1}^{12}w_ip_{i1}=fQ_1,
+\]
+\[
+ B=(s-1)(s+1)r(r-1)(r+1)(r^2+1)R
+       (s-r)(s-r^2)(s-r^3)
+\]
+を満たす。全実 $k^2$ を展開してから $f$ 補正を検査する。
+従って元 AS 候補では単元 $B^2$ が零となり矛盾する。
+この全閉排除の後にだけ $L$ 単元を結論する。
+
+\paragraph{次の一位相への帰着.}
+$H=0$ では $E=(s-r)N_1/s$ も単元である。
+$t=b/L$ と置くと $t,t+1$ は単元であり、逆グラフは $b=St/(1+t)$。
+\eqref{eq:qplus-h-one-J-reference} に $Z=2X+b$ を用いると
+\[
+ Z=\frac{rS}{E}\bigl(2(s-1)T+(r-1)(nr-R)t\bigr)
+\]
+となる。これは既知単元分母だけの真の位相グラフであり、
+元の $Y$ 基準と合わせて残余を一つの位相 $t$ の必要式へ帰着する。
+この必要式の AS 排除・認識は次の課題である。
+
+\paragraph{再現と範囲.}
+\path{code/verify_first_I_diagonal_qplus_h_one_closed_H_phase_unit.py}
+は第243版を全再生成して固定値へ照合し、第234版の元一般枠と
+第237版の実輸送を祖先ハッシュで照合する。その後、元位相代入、
+閉 $n$ グラフ、全75戻し、十二重みの全二係数恒等式を検査する。
+固定入力は
+\path{research_inputs/first_I_diagonal_qplus_h_one_closed_H_zero_b_equals_s_plus_one_twelve_two_phase_QQ_unit_weights.json.gz}。
+固定器に solver・有限体・CRT・有理復元・未知単元のノルム反転はない。
+各段120秒、全600秒、二GiB、百万積、実各変数百次、40000bit、
+位相・参照係数行の総和十万項、二百万定数係数セル、
+各実単項式 $2d_s+d_r+d_\ell\le100$ を保持する。
+全 $H=0$、全一般 $q_+$、他の内在的比率、全被覆、AS 十分性、
+全同型および全 AS4 完全分類は本命題では未完である。

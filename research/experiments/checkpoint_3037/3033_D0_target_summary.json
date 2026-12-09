@@ -1,0 +1,34 @@
+{
+  "status": "EXACT_D0_UNIT_MODULE_P_LINEAR_REDUCTIONS",
+  "base_units": [
+    "xi",
+    "xi-2",
+    "xi+2"
+  ],
+  "omitted_xi_plusminus2_already_excluded_by": "proved three-fiber theorem617",
+  "basis_count": 610,
+  "source_span_complete": false,
+  "original_file_sha256": "974dc8eee3eece4e09880aa4eea582e92273390cae846bd9bfae8cd78214c414",
+  "targets": [
+    {
+      "form": "v3 - v5",
+      "membership": false,
+      "residual_terms": 6832
+    },
+    {
+      "form": "v1 - v9*xi + 3*v9 - v10 + 1/2*v11*xi^2 + 2*v11*xi",
+      "membership": false,
+      "residual_terms": 6832
+    },
+    {
+      "form": "v4 + 2*v9 - v10 + 1/4*v11*xi^2 + v11*xi",
+      "membership": false,
+      "residual_terms": 6832
+    },
+    {
+      "form": "v7 - 2*v9 - v10 - 3*v11*xi",
+      "membership": false,
+      "residual_terms": 6609
+    }
+  ]
+}

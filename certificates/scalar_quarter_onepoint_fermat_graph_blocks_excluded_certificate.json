@@ -1,0 +1,669 @@
+{
+  "status": "PASS",
+  "scope": "Fermat-net one-point graph U=[ab+Acd,ac+Bbd+Dcd,ad+Cbc+Ebd+Fcd,bb,cc,dd].",
+  "conclusion": "No regular targets if (A,B,C)!=0 and D=E=F=0,or if A=B=C=0 and (D,E,F)!=0. Origin is the already classified split projection.",
+  "whole_parameter_coverage": "Independent diagonal characters normalize each active entry to1;all seven supports of both blocks checked.",
+  "ABC_character_determinant": 4,
+  "DEF_character_determinant": 1,
+  "ABC_full_kernels": [
+    {
+      "ABC": [
+        0,
+        0,
+        1
+      ],
+      "kernel_dimension": 10
+    },
+    {
+      "ABC": [
+        0,
+        1,
+        0
+      ],
+      "kernel_dimension": 10
+    },
+    {
+      "ABC": [
+        0,
+        1,
+        1
+      ],
+      "kernel_dimension": 10
+    },
+    {
+      "ABC": [
+        1,
+        0,
+        0
+      ],
+      "kernel_dimension": 10
+    },
+    {
+      "ABC": [
+        1,
+        0,
+        1
+      ],
+      "kernel_dimension": 10
+    },
+    {
+      "ABC": [
+        1,
+        1,
+        0
+      ],
+      "kernel_dimension": 10
+    },
+    {
+      "ABC": [
+        1,
+        1,
+        1
+      ],
+      "kernel_dimension": 10
+    }
+  ],
+  "DEF_strict_QQ_charts": [
+    {
+      "case": "DEF_001",
+      "singular_version": "4.4.1",
+      "script_sha256": "f203fdb7887273202364a2c085b32661db05112cf1ce69dc788c5e4e882a2fd6",
+      "script": "certificates/scalar_quarter_onepoint_fermat_graph_blocks_excluded/DEF_001.sing",
+      "primitive_quartic_count": 118,
+      "unit": false,
+      "substitutions": {},
+      "necessary_targets": [
+        "v0",
+        "v2",
+        "v3",
+        "v4",
+        "v6",
+        "v7"
+      ],
+      "DEF": [
+        0,
+        0,
+        1
+      ],
+      "cubic_dimensions": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            0,
+            4,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            32,
+            34,
+            35,
+            36,
+            37,
+            39
+          ]
+        }
+      ],
+      "necessary_linear_rank": 6
+    },
+    {
+      "case": "DEF_010",
+      "singular_version": "4.4.1",
+      "script_sha256": "4f3be0af31b47d3d12c445b5ebe0804da358fa06f31a9d17c7b6e58bc413f6fd",
+      "script": "certificates/scalar_quarter_onepoint_fermat_graph_blocks_excluded/DEF_010.sing",
+      "primitive_quartic_count": 118,
+      "unit": false,
+      "substitutions": {},
+      "necessary_targets": [
+        "v0",
+        "v1",
+        "v3",
+        "v4",
+        "v5",
+        "v6"
+      ],
+      "DEF": [
+        0,
+        1,
+        0
+      ],
+      "cubic_dimensions": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            0,
+            4,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            32,
+            34,
+            35,
+            36,
+            37,
+            39
+          ]
+        }
+      ],
+      "necessary_linear_rank": 6
+    },
+    {
+      "case": "DEF_011",
+      "singular_version": "4.4.1",
+      "script_sha256": "24d8b7b7d9a795b7a64a35c2c9d68f4cfa05bc4c43aee07c6fff60e3de0567ec",
+      "script": "certificates/scalar_quarter_onepoint_fermat_graph_blocks_excluded/DEF_011.sing",
+      "primitive_quartic_count": 385,
+      "unit": false,
+      "substitutions": {},
+      "necessary_targets": [
+        "v0",
+        "v1",
+        "v3",
+        "v4",
+        "v5",
+        "v6"
+      ],
+      "DEF": [
+        0,
+        1,
+        1
+      ],
+      "cubic_dimensions": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            0,
+            4,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            32,
+            34,
+            35,
+            36,
+            37,
+            39
+          ]
+        }
+      ],
+      "necessary_linear_rank": 6
+    },
+    {
+      "case": "DEF_100",
+      "singular_version": "4.4.1",
+      "script_sha256": "a2e7ae1491988eebee74d25e2763ab00dec1ad26cc20888dcf18c6698400c0e4",
+      "script": "certificates/scalar_quarter_onepoint_fermat_graph_blocks_excluded/DEF_100.sing",
+      "primitive_quartic_count": 118,
+      "unit": false,
+      "substitutions": {},
+      "necessary_targets": [
+        "v0",
+        "v2",
+        "v3",
+        "v4",
+        "v6",
+        "v7"
+      ],
+      "DEF": [
+        1,
+        0,
+        0
+      ],
+      "cubic_dimensions": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            0,
+            4,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            32,
+            34,
+            35,
+            36,
+            37,
+            39
+          ]
+        }
+      ],
+      "necessary_linear_rank": 6
+    },
+    {
+      "case": "DEF_101",
+      "singular_version": "4.4.1",
+      "script_sha256": "b1e6b94519025cc2a9a7759faf6df40232827f1ef1b0217900ab4bf3858aac43",
+      "script": "certificates/scalar_quarter_onepoint_fermat_graph_blocks_excluded/DEF_101.sing",
+      "primitive_quartic_count": 287,
+      "unit": false,
+      "substitutions": {},
+      "necessary_targets": [
+        "v0",
+        "v2",
+        "v3",
+        "v4",
+        "v6",
+        "v7"
+      ],
+      "DEF": [
+        1,
+        0,
+        1
+      ],
+      "cubic_dimensions": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            0,
+            4,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            32,
+            34,
+            35,
+            36,
+            37,
+            39
+          ]
+        }
+      ],
+      "necessary_linear_rank": 6
+    },
+    {
+      "case": "DEF_110",
+      "singular_version": "4.4.1",
+      "script_sha256": "d55ba1eeda36659489a29f922222025305d60825830e7d61274f40e4b25bb1d8",
+      "script": "certificates/scalar_quarter_onepoint_fermat_graph_blocks_excluded/DEF_110.sing",
+      "primitive_quartic_count": 371,
+      "unit": false,
+      "substitutions": {},
+      "necessary_targets": [
+        "v0",
+        "v1",
+        "v3",
+        "v4",
+        "v5",
+        "v6"
+      ],
+      "DEF": [
+        1,
+        1,
+        0
+      ],
+      "cubic_dimensions": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            0,
+            4,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            32,
+            34,
+            35,
+            36,
+            37,
+            39
+          ]
+        }
+      ],
+      "necessary_linear_rank": 6
+    },
+    {
+      "case": "DEF_111",
+      "singular_version": "4.4.1",
+      "script_sha256": "b78b327051183f34009f5dc9156e7e628d650b8d407f1367f40e72fc446cc2e2",
+      "script": "certificates/scalar_quarter_onepoint_fermat_graph_blocks_excluded/DEF_111.sing",
+      "primitive_quartic_count": 491,
+      "unit": false,
+      "substitutions": {},
+      "necessary_targets": [
+        "v0",
+        "v1",
+        "v3",
+        "v4",
+        "v5",
+        "v6"
+      ],
+      "DEF": [
+        1,
+        1,
+        1
+      ],
+      "cubic_dimensions": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            0,
+            4,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            32,
+            34,
+            35,
+            36,
+            37,
+            39
+          ]
+        }
+      ],
+      "necessary_linear_rank": 6
+    }
+  ],
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Mixed ABC/DEF graphs and other non-split one-point projections are not classified by this theorem;global goal/audits remain open."
+  ]
+}

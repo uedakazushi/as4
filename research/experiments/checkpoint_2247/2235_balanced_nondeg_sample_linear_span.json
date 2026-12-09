@@ -1,0 +1,82 @@
+[
+  {
+    "scope": "Fixedsampleonly;GFdiscoveryuntiloriginalQQreplay",
+    "chart": "vzero",
+    "parameters": [
+      0,
+      0
+    ],
+    "GF_source_rank": 480,
+    "linear_relations": [],
+    "source_count": 495
+  },
+  {
+    "scope": "Fixedsampleonly;GFdiscoveryuntiloriginalQQreplay",
+    "chart": "vzero",
+    "parameters": [
+      1,
+      1
+    ],
+    "GF_source_rank": 479,
+    "linear_relations": [],
+    "source_count": 495
+  },
+  {
+    "scope": "Fixedsampleonly;GFdiscoveryuntiloriginalQQreplay",
+    "chart": "vone",
+    "parameters": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "GF_source_rank": 455,
+    "linear_relations": [
+      "v4 - 1/2*v8"
+    ],
+    "source_count": 493,
+    "QQ_witness": {
+      "status": "PASS",
+      "source_count": 493,
+      "target_hashes": [
+        "f40ae01c03f42900e65510803bdf51ad6a99d9fb1b84104176ac6562170e674f"
+      ],
+      "source_hashes": {
+        "7": "393d281da36d62b196b339759805a000eeebb6d2dcb0d54c27527a297ba9f25e"
+      },
+      "identities": [
+        [
+          {
+            "source": 7,
+            "coefficient": "1/4"
+          }
+        ]
+      ],
+      "support_block_decomposition": [
+        {
+          "source_count": 83,
+          "target_indices": [
+            0
+          ],
+          "discovery_primes": [
+            1009
+          ]
+        }
+      ],
+      "modular_rank_not_an_assumption": true
+    }
+  },
+  {
+    "scope": "Fixedsampleonly;GFdiscoveryuntiloriginalQQreplay",
+    "chart": "vone",
+    "parameters": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "GF_source_rank": 480,
+    "linear_relations": [],
+    "source_count": 495
+  }
+]

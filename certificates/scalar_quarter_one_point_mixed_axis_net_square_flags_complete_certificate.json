@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,finite one-point support,D1 supporting plane net,plane equation a with a² in U.",
+  "conclusion": "Every square-containing flag and every graph coefficient/boundary is excluded.",
+  "dependencies": [
+    "C-SCALAR-QUARTER-ONE-POINT-MIXED-AXIS-NET-NONVANISHING-SQUARE-FLAGS-EXCLUDED",
+    "C-SCALAR-QUARTER-ONE-POINT-MIXED-AXIS-NET-AXIS-SQUARE-FLAGS-EXCLUDED",
+    "C-SCALAR-QUARTER-ONE-POINT-MIXED-AXIS-NET-GENERIC-SQUARE-FLAGS-EXCLUDED",
+    "C-SCALAR-QUARTER-ONE-POINT-MIXED-AXIS-NET-SUM-SQUARE-FLAG-EXCLUDED"
+  ],
+  "limitations": [
+    "Square-free D1 flags remain;this is not the full D1 classification.",
+    "Independent audit,novelty and global classification remain incomplete."
+  ]
+}

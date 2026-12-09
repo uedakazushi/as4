@@ -1,0 +1,48 @@
+\subsection{二固有値混合型の交差対合零の残余曲面}
+\begin{theorem}\label{thm:minus-zero-rank-five-mixed-quadratic-axis-final}
+命題\ref{prop:minus-zero-rank-five-mixed-quadratic-axis}の $u\ne0,t=0$ の範囲では
+$\epsilon=0$ の正則対象は空である。$\epsilon=1$ では同命題の正規形のうち
+\[
+ i^2=P^2+(P/u-1)^2,\qquad (u^2+1)(P-u)\ne0
+\]
+を満たす全てが四次元 Koszul AS 正則代数である。
+通常の次数付き同型は $(u,P,i)\sim(u,P,-i)$ だけであり、
+自己同型群は $i\ne0$ で $k^\times$、$i=0$ で $k^\times\times\mu_2$ となる。
+単冪元は恒等元のみで中央化群は全群である。
+\end{theorem}
+\begin{proof}
+必要性と同型判定、群は同命題による。
+$z=u$, $w=(i+P)/(P/u-1)$ とおく。分母は非零で
+$(i+P)(i-P)=(P/u-1)^2$ より $w$ も非零である。
+$A=(w-w^{-1})/2$, $B=(w+w^{-1})/2$ とすれば逆変換は
+\[
+ P=-zA/(z-A),\qquad i=-zB/(z-A).
+\]
+実際 $P=A(P/z-1)$ より $A=z$ は不可能である。従って残る全曲面は
+$wz(z^2+1)(w^2-2zw-1)\ne0$ の開集合に同型である。
+
+前定理の四点 $X,Y,b,b'$ と二平面 $E,F$ を $\epsilon=1$ として取り、
+$E'=\langle Y,w_1\rangle$, $F'=\langle b,w_2\rangle$ には
+\[
+ w_1=(z/(z-I),0,0,1),\qquad w_2=(-Iz/(z+I),1,0,0)
+\]
+を使う。$L=w+I$, $M=w-I$ と書く。
+命題の六列から計算した、$ED_1,FD_1$ を消す関係テンソルのブロックは順に
+\[
+ T_E=\begin{pmatrix}IL&-zM/(z-I)\\IzM/(z-I)&-z^2L/(z^2+1)\end{pmatrix},\quad
+ T_F=\begin{pmatrix}-IM&-IzL/(z+I)\\zL/(z+I)&z^2M/(z^2+1)\end{pmatrix}.
+\]
+支持は前定理と同じである。$U_0=w^2-2zw-1$ としてこれらの行列式はそれぞれ
+$-2z^2 U_0/[(z-I)^2(z+I)]$ と $2z^2 U_0/[(z+I)^2(z-I)]$ である。
+従って各テンソルは全域で階数二で左核・右核を交換する。
+一文字縮約の共通核候補 $kp$ は $pp$ 行の Gram 係数 $u\ne0$ で排除される。
+
+四つの零積および四つのコロンに必要な包含は元の六列の関数体上の恒等式となる。
+四点の左右の積と四平面の右積の下界は指定小行列式で全点に及ぶ。
+$X,Y$ の左右評価と $E,F$ の平面評価には、それぞれ $w+I$ と $w-I$ のみを
+非単元既約因子とする一対の小行列式がある。他の六評価には単元小行列式がある。
+この検証は $i=0$ に当たる $w=\pm I$ も含む。テンソルの六列への所属と包含の
+特殊化、交わる二平面からの Koszul filtration は
+定理\ref{thm:minus-zero-rank-five-mixed-quadratic-boundary-final}の証明を適用できる。
+これで十分性が従う。
+\end{proof}

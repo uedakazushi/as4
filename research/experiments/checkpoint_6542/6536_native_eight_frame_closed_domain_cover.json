@@ -1,0 +1,249 @@
+{
+  "status": "PASS_EIGHT_ACTUAL_INTEGER_FRAMES_COVER_ALL_CLOSED_K_TAU_WITH_K_TAU_KSQUARED_MINUSONE_TAU_MINUSFOUR_UNITS",
+  "declared_base_unit_product": "k^3*tau^2 - 4*k^3*tau - k*tau^2 + 4*k*tau",
+  "cases": [
+    {
+      "factor": "tau",
+      "case": "declared_base_unit"
+    },
+    {
+      "factor": "k - 2",
+      "case": "entire_vertical_k2",
+      "successive_actual_D_restriction_gcd_degrees": [
+        -1,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        3
+      ],
+      "actual_final_gcd_coefficients": [
+        "0",
+        "16",
+        "-8",
+        "1"
+      ],
+      "remaining_bad_degree_outside_declared_base_units": 0,
+      "unit_stripping_rounds": 2
+    },
+    {
+      "factor": "k - 1",
+      "case": "declared_base_unit"
+    },
+    {
+      "factor": "k + 1",
+      "case": "declared_base_unit"
+    },
+    {
+      "factor": "2*k^2 + k + 2",
+      "case": "entire_irreducible_vertical_quadratic_over_exact_QQ_extension",
+      "irreducibility_discriminant": "-15",
+      "successive_actual_D_restriction_gcd_degrees": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        6,
+        5,
+        3
+      ],
+      "remaining_bad_degree_outside_tau_zero_four": 0,
+      "remaining_polynomial_coefficients": [
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "unit_stripping_rounds": 2
+    },
+    {
+      "factor": "5*k^3 - 6*k^2*tau + 6*k^2 + 7*k*tau - 8*k - 7",
+      "case": "primitive_linear_tau_curve",
+      "tau_coefficient": [
+        "0",
+        "7",
+        "-6"
+      ],
+      "constant_coefficient": [
+        "-7",
+        "-8",
+        "6",
+        "5"
+      ],
+      "coefficient_gcd_degree": 0,
+      "successive_actual_D_restriction_gcd_degrees": [
+        -1,
+        -1,
+        36,
+        36,
+        36,
+        36,
+        33,
+        21
+      ],
+      "actual_final_gcd_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "343/125",
+        "-2597/125",
+        "7763/125",
+        "-10016/125",
+        "-869/125",
+        "21237/125",
+        "-30308/125",
+        "18437/125",
+        "-1019/125",
+        "-5936/125",
+        "793/25",
+        "-9",
+        "1"
+      ],
+      "remaining_bad_degree_outside_declared_base_units": 0,
+      "unit_stripping_rounds": 9
+    },
+    {
+      "factor": "4*k^5 - k^4*tau + 4*k^4 - 3*k^3*tau + 7*k^3 - 3*k^2*tau + 6*k^2 - k*tau + 4*k - 1",
+      "case": "primitive_linear_tau_curve",
+      "tau_coefficient": [
+        "0",
+        "-1",
+        "-3",
+        "-3",
+        "-1"
+      ],
+      "constant_coefficient": [
+        "-1",
+        "4",
+        "6",
+        "7",
+        "4",
+        "4"
+      ],
+      "coefficient_gcd_degree": 0,
+      "successive_actual_D_restriction_gcd_degrees": [
+        -1,
+        -1,
+        -1,
+        48,
+        48,
+        48,
+        48,
+        25
+      ],
+      "actual_final_gcd_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/64",
+        "5/64",
+        "-9/64",
+        "23/32",
+        "45/64",
+        "109/64",
+        "121/32",
+        "123/64",
+        "-531/64",
+        "-375/32",
+        "-109/64",
+        "443/64",
+        "415/64",
+        "29/8",
+        "15/16",
+        "-13/4",
+        "-11/4",
+        "0",
+        "1"
+      ],
+      "remaining_bad_degree_outside_declared_base_units": 0,
+      "unit_stripping_rounds": 7
+    },
+    {
+      "factor": "3*k^5*tau - 4*k^5 - 10*k^4*tau + 8*k^4 + 15*k^3*tau - 12*k^3 - 10*k^2*tau + 4*k^2 + 4*k*tau - 4",
+      "case": "primitive_linear_tau_curve",
+      "tau_coefficient": [
+        "0",
+        "4",
+        "-10",
+        "15",
+        "-10",
+        "3"
+      ],
+      "constant_coefficient": [
+        "-4",
+        "0",
+        "4",
+        "-12",
+        "8",
+        "-4"
+      ],
+      "coefficient_gcd_degree": 0,
+      "successive_actual_D_restriction_gcd_degrees": [
+        -1,
+        -1,
+        -1,
+        -1,
+        58,
+        58,
+        58,
+        27
+      ],
+      "actual_final_gcd_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "-3",
+        "71/4",
+        "-269/4",
+        "176",
+        "-1251/4",
+        "597/2",
+        "421/2",
+        "-6079/4",
+        "7041/2",
+        "-22013/4",
+        "26043/4",
+        "-12085/2",
+        "17769/4",
+        "-2575",
+        "1157",
+        "-390",
+        "93",
+        "-14",
+        "1"
+      ],
+      "remaining_bad_degree_outside_declared_base_units": 0,
+      "unit_stripping_rounds": 8
+    },
+    {
+      "factor": "tau - 4",
+      "case": "declared_base_unit"
+    },
+    {
+      "factor": "k",
+      "case": "declared_base_unit"
+    }
+  ],
+  "uncovered_cases": [],
+  "scope": "Cover of the actual denominator domains only. All original/conditional source bindings and K/linear necessities remain separate. No bivariate-gcd inference or CAS.",
+  "seconds": 0.3404025380150415
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,U projectively equivalent to <a²,ac,bc+ad,cd,d²>.",
+  "conclusion": "Every top tensor on this fixed five-quadric space is excluded, including every rank-jump boundary.",
+  "full_kernel_dimension": 10,
+  "pfaffian_count": 141,
+  "polynomial_identity_slots": 32,
+  "nonzero_polynomial_identity_count": 28,
+  "hilbert_obstruction": "An explicit polynomial three-parameter family has generic A5=62>56, giving A5>=62 at every specialization.",
+  "boundary_obstructions": [
+    "Actual a² relation on the xi2!=0,xi8=0 chart.",
+    "A rank-three cross-relation block has a nonzero normal on n0*n3+n1*n2=0; this forces vc and cv in R for nonzero v in span(a,d)."
+  ],
+  "coverage": "Six global H identities force xi6=0; a squared quadratic forces xi2*xi9=0; exact a/d interchange reduces to xi2!=0 or the closed locus.",
+  "limitations": [
+    "This is one N3 square model; the remaining N3 models and global strata are incomplete.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

@@ -1,0 +1,14 @@
+BEGIN_LIFT
+COEF_BEGIN
+-1/64
+COEF_END
+COEF_BEGIN
+(-1/1024*ii)*x^3+(1/1024*ii)*x^2*r+(1/1024*ii)*x*r^2+(-1/1024*ii)*r^3+1/64
+COEF_END
+COEF_BEGIN
+(1/1024*ii)*x^3+(-1/1024*ii)*x^2*r+(-1/1024*ii)*x*r^2+(1/1024*ii)*r^3-1/64
+COEF_END
+COEF_BEGIN
+0
+COEF_END
+END_LIFT

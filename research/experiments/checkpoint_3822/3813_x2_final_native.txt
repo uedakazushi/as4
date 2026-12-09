@@ -1,0 +1,9 @@
+PASS_ACTUAL_ORIGINAL495PF_THREE_P_L_V11_QQ_IDENTITIES 13.349461731995689
+PASS_ALL11_ORIGINAL_BOUNDARY_P_V_QQ_IDENTITIES 14.624057829991216
+PASS_FIXED_X2_ENTIRE_CYCLIC_KERNEL_DIM12_EQUALS_N 17.363708638993558
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_x2_unconditional_exhaustion.py", line 38, in <module>
+    cp=[fmpq_mpoly(str(q),qc).compose(*nv)for q in qq]+[fmpq_mpoly(str(pf(tuple(range(6))+(j,k))),qc).compose(*nv)for j,k in itertools.combinations(range(6,12),2)];pP=fmpq_mpoly(str(P),qc).compose(*nv)
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpq_mpoly.pyx", line 262, in flint.types.fmpq_mpoly.fmpq_mpoly.__init__
+ValueError: unable to parse fmpq_mpoly from string

@@ -1,0 +1,29 @@
+{
+  "status": "DIAGNOSTIC_SAME_MATRIX_RAW_PREFIX_TWO_LOSSLESS_GZIP_LEVELS_NOT_FULL_REPACK_YET",
+  "source": "/tmp/as4-research/7800_S21_original_L_batch31_matrix.bin.gz",
+  "sample_raw_bytes": 67108864,
+  "sample_raw_sha256": "e9bc522776c4c4eabfc81357b950f3563de6a9097402afa4da62c4368c944738",
+  "results": [
+    {
+      "level": 1,
+      "compressed_bytes": 32566079,
+      "seconds": 1.3400158630101942
+    },
+    {
+      "level": 2,
+      "compressed_bytes": 31987978,
+      "seconds": 1.6304705659858882
+    },
+    {
+      "level": 3,
+      "compressed_bytes": 30790017,
+      "seconds": 3.0875066139851697
+    },
+    {
+      "level": 6,
+      "compressed_bytes": 29708603,
+      "seconds": 6.617774946964346
+    }
+  ],
+  "total_seconds": 13.252362668979913
+}

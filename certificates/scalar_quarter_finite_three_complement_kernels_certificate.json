@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "scope": "Thirteen explicit complete cyclic kernels,full double/curvilinear plane-net actions;Both square-zero complement projections and curvilinear lambda100 excluded;rank1 square-zero by exponential square quotient,others by unit ideal. No full finite-three classification.",
+  "kernels": [
+    {
+      "name": "simple3_lambda1",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 490
+    },
+    {
+      "name": "simple3_lambda2",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 495
+    },
+    {
+      "name": "simple3_lambda3",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 495
+    },
+    {
+      "name": "fat3squarezero_lambda_rank1",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 353
+    },
+    {
+      "name": "fat3squarezero_lambda_rank2",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 369
+    },
+    {
+      "name": "double3_lambda100",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 477
+    },
+    {
+      "name": "double3_lambda001",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 446
+    },
+    {
+      "name": "double3_lambda101",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 490
+    },
+    {
+      "name": "double3_lambda010",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 495
+    },
+    {
+      "name": "double3_lambda110",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 495
+    },
+    {
+      "name": "curv3_lambda100",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 431
+    },
+    {
+      "name": "curv3_lambda010",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 485
+    },
+    {
+      "name": "curv3_lambda001",
+      "kernel_dimension": 15,
+      "cyclic_constraint_rank": 51,
+      "distinct_8pfaffians": 493
+    }
+  ],
+  "square_zero_complement_obstructions": [
+    {
+      "case": "fat3_rank1_growth_targets",
+      "singular_version": "4.4.1",
+      "script_sha256": "8d9c3f6646c84389d0c8adc614dda16583adf26740da2f6ad227733f278bf4d4",
+      "script": "certificates/finite_three_complement_elimination/fat3_rank1_growth_targets.sing"
+    },
+    {
+      "case": "fat3_rank2_unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "ca5c27e4e9f41322dec0045927cd771374860c40c02758035c753a209f0f348b",
+      "script": "certificates/finite_three_complement_elimination/fat3_rank2_unit.sing"
+    },
+    {
+      "case": "curv3_lambda100_unit",
+      "singular_version": "4.4.1",
+      "script_sha256": "2ffaa2e57d017819e17e72d14554f62e510615666c55f679aa59684884cab16e",
+      "script": "certificates/finite_three_complement_elimination/curv3_lambda100_unit.sing"
+    }
+  ],
+  "limitations": [
+    "The remaining three-simple projections and other complement/flag geometries are not all classified.",
+    "Independent audit pending."
+  ]
+}

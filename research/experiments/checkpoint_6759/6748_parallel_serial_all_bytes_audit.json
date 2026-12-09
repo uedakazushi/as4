@@ -1,0 +1,16 @@
+{
+  "status": "PASS_PARALLEL_SERIAL_ALL_ACTUAL_COMPACT_BYTES_12_PIVOTS_AND_ALL_TARGET_EXPORT_SCALES",
+  "compared_columns": 690,
+  "all_actual_bytes_compared": true,
+  "retained": "work/6738_global_L_target_lookahead_factorized.bin",
+  "removed_exact_duplicate": {
+    "path": "work/6747_parallel_prescribed_lookahead_12_factorized.bin",
+    "bytes": 424461031,
+    "sha256": "3a20ea679c5cc591f8c501c845f0c854f97fb69b5ffb35a03dbd880cfc298052"
+  },
+  "thread_count": 4,
+  "source_row_adjacency_only_updated_serially": true,
+  "mutable_power_and_filter_caches_thread_local": true,
+  "seconds": 0.8048734580224846,
+  "scope": "Exact serial/parallel agreement on this 12-pivot prefix. No target zero or global necessity claimed. Timings had competing jobs and are not controlled benchmarks."
+}

@@ -1,0 +1,76 @@
+{
+  "status": "PASS_TWO_ACTUAL_SOURCE_FRAME_ALL_CLOSED_SIX_FACTOR_RESIDUAL_MEMBERSHIP_COVER",
+  "records": [
+    {
+      "target_key": 6000,
+      "old_denominator_degree": 54,
+      "new_denominator_degree": 62,
+      "closed_cover_gcd_monic": "1",
+      "declared_six_factor_powers_in_gcd": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unknown_gcd_degree_after_removing_only_six_factors": 0,
+      "unknown_gcd": "1",
+      "bezout_integer_rational_polynomial_identity_checked": true,
+      "bezout_u_degree": 61,
+      "bezout_v_degree": 53,
+      "old_witness": "work/7055_fixed_kappa3_target0_normalized_witness.json.gz",
+      "new_witness": "work/7062_alternate_fixed_kappa3_target0_normalized_witness.json.gz",
+      "bezout_dag": "work/7062_fixed_kappa3_target0_bezout_dag.json.gz"
+    },
+    {
+      "target_key": 6001,
+      "old_denominator_degree": 55,
+      "new_denominator_degree": 63,
+      "closed_cover_gcd_monic": "k - 2",
+      "declared_six_factor_powers_in_gcd": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unknown_gcd_degree_after_removing_only_six_factors": 0,
+      "unknown_gcd": "1",
+      "bezout_integer_rational_polynomial_identity_checked": true,
+      "bezout_u_degree": 61,
+      "bezout_v_degree": 53,
+      "old_witness": "work/7055_fixed_kappa3_target1_normalized_witness.json.gz",
+      "new_witness": "work/7062_alternate_fixed_kappa3_target1_normalized_witness.json.gz",
+      "bezout_dag": "work/7062_fixed_kappa3_target1_bezout_dag.json.gz"
+    },
+    {
+      "target_key": 6002,
+      "old_denominator_degree": 55,
+      "new_denominator_degree": 62,
+      "closed_cover_gcd_monic": "1",
+      "declared_six_factor_powers_in_gcd": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unknown_gcd_degree_after_removing_only_six_factors": 0,
+      "unknown_gcd": "1",
+      "bezout_integer_rational_polynomial_identity_checked": true,
+      "bezout_u_degree": 61,
+      "bezout_v_degree": 54,
+      "old_witness": "work/7055_fixed_kappa3_target2_normalized_witness.json.gz",
+      "new_witness": "work/7062_alternate_fixed_kappa3_target2_normalized_witness.json.gz",
+      "bezout_dag": "work/7062_fixed_kappa3_target2_bezout_dag.json.gz"
+    }
+  ],
+  "only_six_factors_may_be_inverted": true,
+  "original_kappa": 3,
+  "serialized_k_equals_original_tau": true,
+  "scope": "Residual allclosed membership only. Must bind actual frames, exact five-pivot replay/column units, and all original global source ancestors before original PL necessity or AS exclusion. No original L or flat6 assumed in this source.",
+  "seconds": 1.8835334600007627
+}

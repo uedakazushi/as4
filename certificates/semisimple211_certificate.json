@@ -1,0 +1,543 @@
+{
+  "status": "PASS",
+  "scope": "Finite identities for the semisimple part of the exact 2011/1111/0211 stratum; not global AS4 coverage.",
+  "general_candidate_dimension": 12,
+  "blocks": [
+    {
+      "rows": [
+        11,
+        14
+      ],
+      "columns": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "matrix": [
+        [
+          "E0",
+          "E1",
+          "E2",
+          "E3"
+        ],
+        [
+          "-A0/(a**2*b)",
+          "-A1/(a**2*b)",
+          "-A2/(a**2*b)",
+          "-A3/(a**2*b)"
+        ]
+      ]
+    },
+    {
+      "rows": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "columns": [
+        11,
+        14
+      ],
+      "matrix": [
+        [
+          "E0*a**2",
+          "-A0/b"
+        ],
+        [
+          "E1*a**2",
+          "-A1/b"
+        ],
+        [
+          "E2*a**2",
+          "-A2/b"
+        ],
+        [
+          "E3*a**2",
+          "-A3/b"
+        ]
+      ]
+    },
+    {
+      "rows": [
+        3,
+        7,
+        12,
+        13
+      ],
+      "columns": [
+        2,
+        6,
+        8,
+        9
+      ],
+      "matrix": [
+        [
+          "-C0/b",
+          "-C1/b",
+          "A0/(a*b)",
+          "A2/(a*b)"
+        ],
+        [
+          "-C2/b",
+          "-C3/b",
+          "A1/(a*b)",
+          "A3/(a*b)"
+        ],
+        [
+          "-E0/b",
+          "-E1/b",
+          "C0/(a*b)",
+          "C2/(a*b)"
+        ],
+        [
+          "-E2/b",
+          "-E3/b",
+          "C1/(a*b)",
+          "C3/(a*b)"
+        ]
+      ]
+    },
+    {
+      "rows": [
+        2,
+        6,
+        8,
+        9
+      ],
+      "columns": [
+        3,
+        7,
+        12,
+        13
+      ],
+      "matrix": [
+        [
+          "-C0*a",
+          "-C2*a",
+          "-E0*a",
+          "-E2*a"
+        ],
+        [
+          "-C1*a",
+          "-C3*a",
+          "-E1*a",
+          "-E3*a"
+        ],
+        [
+          "A0",
+          "A1",
+          "C0",
+          "C1"
+        ],
+        [
+          "A2",
+          "A3",
+          "C2",
+          "C3"
+        ]
+      ]
+    }
+  ],
+  "growth_boundaries": [
+    {
+      "killed": [],
+      "forbidden": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "freely_concatenable_words": [
+        [
+          0,
+          2,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "killed": [
+        3
+      ],
+      "forbidden": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "freely_concatenable_words": [
+        [
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          1
+        ]
+      ],
+      "face": "r=0"
+    },
+    {
+      "killed": [
+        2
+      ],
+      "forbidden": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "freely_concatenable_words": [
+        [
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          3,
+          3,
+          1
+        ]
+      ],
+      "face": "q=0"
+    }
+  ],
+  "rank_one_A_minors": [
+    "p*(p*t - q*r - v)",
+    "r*(p*t - q*r)",
+    "-p*r",
+    "-q*r",
+    "q*(p*t - q*r)",
+    "t*(p*t - q*r)",
+    "-p*t",
+    "-q*t",
+    "p*q*v",
+    "p*t*v",
+    "-p*(p*t - q*r)",
+    "-q*(p*t - q*r)",
+    "q*r*v",
+    "r*t*v",
+    "-r*(p*t - q*r)",
+    "-t*(p*t - q*r - v)"
+  ],
+  "rank_one_A_ideal": [
+    "p",
+    "t",
+    "q*r"
+  ],
+  "only_unit_in_boundary_elimination": "v",
+  "regular_canonical_charts": [
+    {
+      "name": "quantum_diagonal",
+      "Q": "Matrix([[0, 1], [-alpha, 0]])",
+      "M": "Matrix([[m, 0], [0, n]])",
+      "kappa": "m*n",
+      "L": "Matrix([[a*alpha/m, 0], [0, a/(alpha*n)]])",
+      "PBW": "four zero overlaps",
+      "memberships": "all three zero",
+      "flattening_minors": {
+        "1": {
+          "rows": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "columns": [
+            6,
+            7,
+            11,
+            27
+          ],
+          "determinant": "alpha*m**3*n**3/(a**2*b)"
+        },
+        "2": {
+          "rows": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            11
+          ],
+          "columns": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            11
+          ],
+          "determinant": "-alpha**2*m**4*n**4/(a**4*b**2)"
+        },
+        "3": {
+          "rows": [
+            6,
+            7,
+            11,
+            27
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "determinant": "alpha*m**3*n**3/(a**2*b)"
+        }
+      },
+      "swap_tensor_scalar": "-m*n/(a**2*b)"
+    },
+    {
+      "name": "commutative_Jordan_action",
+      "Q": "Matrix([[0, 1], [-1, 0]])",
+      "M": "Matrix([[m, 1], [0, m]])",
+      "kappa": "m**2",
+      "L": "Matrix([[a/m, -a/m**2], [0, a/m]])",
+      "PBW": "four zero overlaps",
+      "memberships": "all three zero",
+      "flattening_minors": {
+        "1": {
+          "rows": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "columns": [
+            6,
+            7,
+            11,
+            27
+          ],
+          "determinant": "m**6/(a**2*b)"
+        },
+        "2": {
+          "rows": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            11
+          ],
+          "columns": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            11
+          ],
+          "determinant": "-m**8/(a**4*b**2)"
+        },
+        "3": {
+          "rows": [
+            6,
+            7,
+            11,
+            27
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "determinant": "m**6/(a**2*b)"
+        }
+      },
+      "swap_tensor_scalar": "-m**2/(a**2*b)"
+    },
+    {
+      "name": "symmetric_antidiagonal_action",
+      "Q": "Matrix([[0, 1], [1, 0]])",
+      "M": "Matrix([[0, 1], [delta, 0]])",
+      "kappa": "delta",
+      "L": "Matrix([[0, -a/delta], [-a, 0]])",
+      "PBW": "four zero overlaps",
+      "memberships": "all three zero",
+      "flattening_minors": {
+        "1": {
+          "rows": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "columns": [
+            6,
+            7,
+            11,
+            27
+          ],
+          "determinant": "-delta**3/(a**2*b)"
+        },
+        "2": {
+          "rows": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            11
+          ],
+          "columns": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            11
+          ],
+          "determinant": "-delta**4/(a**4*b**2)"
+        },
+        "3": {
+          "rows": [
+            6,
+            7,
+            11,
+            27
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "determinant": "-delta**3/(a**2*b)"
+        }
+      },
+      "swap_tensor_scalar": "-delta/(a**2*b)"
+    },
+    {
+      "name": "Jordan_plane",
+      "Q": "Matrix([[-1, -1], [1, 0]])",
+      "M": "Matrix([[s, 0], [s*u, s]])",
+      "kappa": "s**2",
+      "L": "Matrix([[a/s, 0], [-a*(u - 2)/s, a/s]])",
+      "PBW": "four zero overlaps",
+      "memberships": "all three zero",
+      "flattening_minors": {
+        "1": {
+          "rows": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "columns": [
+            2,
+            3,
+            11,
+            27
+          ],
+          "determinant": "s**6/(a**2*b)"
+        },
+        "2": {
+          "rows": [
+            0,
+            2,
+            3,
+            6,
+            7,
+            11
+          ],
+          "columns": [
+            0,
+            2,
+            3,
+            6,
+            7,
+            11
+          ],
+          "determinant": "-s**8/(a**4*b**2)"
+        },
+        "3": {
+          "rows": [
+            2,
+            3,
+            11,
+            27
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "determinant": "s**6/(a**2*b)"
+        }
+      },
+      "swap_tensor_scalar": "-s**2/(a**2*b)"
+    }
+  ],
+  "minor_note": "Samples choose indices only. Laurent monomial determinants cover all chart values, including scalar actions and u=0.",
+  "written_proof_obligations": [
+    "s=2 rank-one factorization",
+    "A/E nonzero by Frobenius relative order",
+    "all GL2 normal forms and centralizers"
+  ],
+  "remaining": "Separate-reader audit, novelty and all additional-resonance strata."
+}

@@ -1,0 +1,73 @@
+\clearpage
+\section{非分解四交差の八分の一体積候補の全帰着}
+\label{sec:cy-double-split-full-nondecomposable-eighth}
+前節の対称候補が、体積$1/8$では非分解可能層の全候補を尽くすことを示す。
+二通りの変数順序の局所化計算を組み合わせ、消去中の例外比を全て処理する。
+
+\begin{proposition}\label{prop:cy-double-split-full-nondecomposable-eighth}
+$sthk\ne0$, $st+h-k\ne0$, $\gamma=1/8$の全候補は、
+実変換$P,PQ$を用いて(FSC1)--(FSC2)へ移る。
+従ってこの体積の非分解可能候補は$r\ne0,1$, $W\in k$の二パラメータ表示で尽くされる。
+この命題も、表示点のAS正則性は主張しない。
+\end{proposition}
+
+\begin{proof}
+$P$により$p=s+t\ne0$とできる。もし$m=s-t\ne0$なら、
+命題\ref{prop:cy-double-split-full-general-reduction}から$h=k=1/64$である。
+この場合の候補が存在しないことを証明する。
+$\rho=t/s$と置けば、$s\ne0$, $\rho\notin\{0,1,-1\}$である。
+(FGR2)を全十五Schur式へ代入し、各式の共通因子$s$の冪だけを除く。
+$s$は可逆なので、この処理は候補を失わない。得られる式の係数の分母は$\rho+1$の冪だけである。
+
+まず変数順序
+\[
+ x_2,x_4,x_6,x_7,x_8,s
+\]
+の次数逆辞書式で$\mathbb Q(\rho)$上の基底を計算する。
+非零定数倍を省略すると、基底は
+\[
+\begin{gathered}
+ s(x_7-x_8),\quad s^2,\quad
+ x_2-4096x_8-64s,\\
+ x_4-x_8+\rho s/64,\quad x_6-64x_7
+\end{gathered}\tag{FNE1}
+\]
+である。次に変数順序を
+\[
+ s,x_8,x_7,x_6,x_4,x_2
+\]
+へ変える。$A=x_2-4096x_4$と略記すれば、第二の基底は単元倍を除き
+\[
+\begin{gathered}
+ A(x_2-64x_6),\quad A^2,\quad
+ s-\frac{A}{64(\rho+1)},\\
+ x_8-\frac{\rho x_2+4096x_4}{4096(\rho+1)},\quad x_7-x_6/64
+\end{gathered}\tag{FNE2}
+\]
+となる。両基底とも$s^2$を零へ簡約する。
+
+それぞれのBuchberger計算について、全monic化と全除算で使う先頭係数を記録する。
+その分子と分母の非定数既約因子の集合を$\mathcal D_1,\mathcal D_2$とする。
+全係数と因子分解を証明書へ保存し、厳密に
+\[
+ \mathcal D_1\cap\mathcal D_2
+ =\{\rho,\rho-1,\rho+1,\rho-1/3\}
+ \tag{FNE3}
+\]
+を確認する。入力の分母と基底による全剰余も確認しているため、
+各計算はそれぞれの有限因子集合を可逆化した環上で有効である。
+異なる既約一変数多項式は共通根を持たないので、
+$\rho\notin\{0,1,-1,1/3\}$の各点は少なくとも一方の局所化領域に入る。
+したがってそこで$s^2=0$を得る。
+
+残る$\rho=1/3$は、最初から$\mathbb Q$上で別計算する。
+得られる基底は(FNE1)の$\rho=1/3$特殊化そのもので、やはり$s^2=0$を含む。
+よって許容される全比で$s\ne0$と矛盾し、$m\ne0$の場合は存在しない。
+
+従って必ず$m=0$となる。
+命題\ref{prop:cy-double-split-full-symmetric-candidates}の候補網羅性を適用すれば、
+残る候補は実変換$PQ$も用いて(FSC1)--(FSC2)で尽くされる。
+\end{proof}
+
+これで非分解可能・外側両非零・四交差層の体積$1/8$における候補分類は完了した。
+体積の制限は命題\ref{prop:cy-double-split-full-volume-reduction}、この二変数族の全許容係数における正則性は定理\ref{thm:cy-double-split-full-nondecomposable-regular}で証明する。

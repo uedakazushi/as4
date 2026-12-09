@@ -1,0 +1,97 @@
+\section{$6t^2=25$の正$i$二次親における全閉構成認識と分類}
+\label{sec:first-I-diagonal-H-closed-K4-recognition}
+
+\begin{theorem}\label{thm:first-I-diagonal-H-closed-K4-recognition}
+前節と同じ標数零・代数閉体上の元主Pfaffian可逆な対角第一形式で、
+$n\notin\{-1,0,3\}$、$u(u^2-1)(u^2+1)\ne0$、
+中山符号と内在親比率が正$i$、親が二次位置、$6t^2=25$とする。
+元の対象AS代数は、物理標識$h$のpole-free構成四次被覆$K_4$の個別主Pfaffian非零点で尽くされる。
+逆にその各点は対象AS四次元であり、全てKoszulである。
+全閉係数、両二次親、$n=1$を含む。
+構成四次fiberの被約性は仮定しない。
+
+全次数付き同型判定は既証の$G(\rho),J$の必要十分条件へ帰着し、
+全次数付き自己同型群は$\mathbb G_m$で、非自明単冪はない。
+\end{theorem}
+
+前節により、元ASの頂テンソルは実際の構成頂平面に入る。
+定数$48$座標で最後の二位相を零とし、残る三位相を$\eta_0,\eta_1,\eta_2$とする。
+元の頂座標から
+\[
+                  S=v_4,\qquad F=v_5,\qquad U=tv_5-v_6
+ \tag{HC1}
+\]
+を取る。第135版のpole-free頂平面の恒等座標により、
+これは共通単元を除いて構成平面の三つのパラメータそのものである。
+従って既存の二構成conicを$q_1(h,t;S,F,U),q_2(h,t;S,F,U)$とすると、
+元頂が$K_4$に属することは、この二式の零に等しい。
+
+\subsection{実際の元頂座標による二標的}
+元十二頂位相への行列と定数$48$逆行列から、(HC1)を三位相の一次式として新しく生成した。
+二conicを代入した全係数を$\mathbb Q(r,s)[y]/(y^2-s)$で保持し、
+実際の分母$D=r^2s-1$という基底単元だけを払った。
+この二標的は元conicの単元倍なので、零条件は全閉で変わらない。
+計算は$953$native積、最大パラメータ次数$22,27$である。
+固定入力は
+\path{research_inputs/first_I_diagonal_constructed_plane_two_conic_targets_original_coordinates.json.gz}で、
+検証時には元の二conicと元頂変換から全係数を再生成する。
+
+\subsection{三位相の元必要式からの正表示}
+前節と同じ
+\[
+ K=\mathbb Q[s]/(s^2-98s+1),\qquad y=\epsilon(s+1)/10,
+                        \quad\epsilon=1,-1
+ \tag{HC2}
+\]
+を使う。
+実際の元十五二次式と十五Schur Pfaffianを頂平面へ制限し、$Q_i^{\rm pl},F_j^{\rm pl}$とする。
+各源と二標的から、$r,r^2s-1,r^2s+3$の実際の約数と非零の数体定数だけを正確に除く。
+除数が元の単元を割る恒等式、除算の全剰余、数体定数の非零ノルムを確認した。
+従って全閉の必要性と零条件を保持する。
+ここでも元二次式の一つの被覆方程式を、根拠なく両成分に分離しない。
+
+三位相五次は$21$単項式である。
+$15$二次式の位相三次倍$150$源と、$15$Pfaffianの位相一次倍$45$源を合わせる。
+独立な二つの源選択から、各$\epsilon$で
+\[
+ R_k(r)P\widehat q_a
+   =\sum_{i,\,|\mu|=3}A_{kai\mu}(r)\eta^\mu Q_i^{\rm pl}
+       +\sum_{j,\,|\nu|=1}B_{kaj\nu}(r)\eta^\nu F_j^{\rm pl},
+       \quad a=1,2,\quad k=1,2
+ \tag{HC3}
+\]
+を得た。全て$K[r]$上の正恒等式であり、$\deg R_1=21$、$\deg R_2=5$である。
+元の$21$位相、全$r$次数、両体係数を二標的とも整数多項式で完全に再乗算した。
+各符号の積数は$1271,1204$、最高$r$次数は$39,21$、最大係数は$332,292$bitである。
+
+実際の基底単元約数を$R_1,R_2$から除くと、その残余は互いに素である。
+良い有限体還元で実際の多項式Bezout積和が一となり、$r$次数も保つことから、
+標数零のresultantも非零である。
+よって残余に代数閉包上の共通根はない。
+全閉$r$で少なくとも一つの$R_k$が非零となり、(HC3)と$P\ne0$から
+$\widehat q_1=\widehat q_2=0$が従う。
+追加の閉極や$n=1$の除外は残らない。
+両$\epsilon$と$K$の両埋込みを保っているので、(HC2)の全被覆点を含む。
+
+\subsection{構成分類との接続}
+二conicの単元を戻すと$q_1=q_2=0$であり、
+元頂はpole-free平面の閉埋込みを通じて$K_4$の幾何学的点となる。
+二conicの次数三乗法行列の正の$210$minor被覆により、
+$h\ne0,\pm1$の全閉値でこの四次被覆は有限flat階数四である。
+元頂の主Pfaffianは個別に非零なので、その点は構成AS開に属する。
+逆方向は既証の全閉構成$P$単元十分性、
+定理\ref{thm:first-I-diagonal-all-constructed-AS-iff-Punit}を適用する。
+同じ定理の全構成点の同型・自己同型群の結論も適用できる。
+従って本定理の必要十分性と全群論的結論が得られる。
+整域性、noetherian性、PBW性を元対象の仮定に追加していない。
+
+固定検証器は
+\path{code/verify_first_I_diagonal_H_closed_quadratic_parent_constructed_K4_recognition.py}、
+証明書は
+\path{certificates/first_I_diagonal_H_closed_quadratic_parent_original_AS_constructed_K4_all_closed.json.gz}である。
+元頂平面認識は前節の独立固定証明書、
+全閉構成AS十分性と全同型は第134版の固定証明書を保持して用いる。
+今回の新しい全係数証明と、既存の十分性・群論への依存を区別する。
+他の係数、一次親、他比率、構成外$P=0$、他形式と全AS4は引き続き未完である。
+
+\input{research/proofs/FIRST_I_DIAGONAL_GLOBAL_J_CLOSED_REAL_QUADRICS}

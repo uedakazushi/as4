@@ -1,0 +1,73 @@
+\clearpage
+\section{零交換子層の導分を持つ例外Ore代数}
+\begin{theorem}\label{thm:scalar-quarter-zero-commutator-exceptional-ore}
+$\zeta=(1+i)/\sqrt2$ とし、$\zeta^2=i$ とする。
+次の代数は中山 $iI$、実交換子次元零、四独立基点の対象である。
+\[
+\begin{split}
+ D=k\langle a,b,c,d\rangle/(\;&bc+cb,\ ab-\zeta ca,\ ac-\zeta ba,\\
+ &db+\zeta cd-ac,\ dc+\zeta bd+ab,\ da+ad).
+\end{split}
+\]
+全次数付き自己同型群は $(\Gm)^2\times C_2$ であり、明示的に
+\[
+ (a,d)\mapsto\lambda(a,d),\quad(b,c)\mapsto\mu(b,c),\qquad
+ F:(a,b,c,d)\mapsto(a,c,b,-d)
+\]
+で生成される。
+二つの導分項 $ac,-ab$ を $qac,-qab$ に変えた族 $D_q$ は、
+$q=0$ のとき $B_\zeta$ に同型、$q\ne0$ のとき全て $D$ に同型である。
+$D$ は量子環および全 $B_m$ と非同型である。
+$\sqrt2$ の他の選択も同型な表示を与え、中山 $-iI$ の代数は係数共役で得られる。
+\end{theorem}
+\begin{proof}[存在と中山]
+$A_0=k\langle b,c\rangle/(bc+cb)$ とする。
+$\sigma(b)=\zeta c,\sigma(c)=\zeta b$ は自己同型なので
+$A_1=A_0[a;\sigma]$ は三次元の二次AS正則代数である。
+$A_1$ 上に
+\[
+ \tau(b)=-\zeta c,\quad\tau(c)=-\zeta b,\quad\tau(a)=-a,
+ \qquad
+ \delta(b)=ac,\quad\delta(c)=-ab,\quad\delta(a)=0
+\]
+を定める。$\tau$ は可逆な次数付き自己同型であり、
+$\delta(xy)=\delta(x)y+\tau(x)\delta(y)$ は $A_1$ の関係を保つ。
+実際、$bc+cb,ab-\zeta ca,ac-\zeta ba$ の各像を
+$cb=-bc,ab=\zeta ca,ac=\zeta ba$ で整列すると全て零である。
+検証器はこの六つの保存式を厳密に確認する。
+従って $D=A_1[d;\tau,\delta]$ であり、
+次数一の自己同型と次数二の導分項を持つ二次のOre拡大として、
+PBW基底、Koszul性、AS正則性、大域次元四と所要Hilbert級数を得る。
+
+中山の並進成分の見落としを避けるため、スカラートップを直接確認する。
+十八次元完全巡回核の座標で
+\[
+ z_0=z_3=z_9=1,\quad z_{11}=2\sqrt2,\quad
+ z_5=z_{10}=\frac{\sqrt2}{2},\qquad\text{他の座標}=0
+\]
+とすると、全Schur条件が零で $SS$ は可逆である。
+このトップの実関係空間は $D_i$ の関係空間であり、
+$a\mapsto ia$ によって $D$ と同型になることを行列で検証する。
+よって前節と同様に、AS正則トップの巡回条件から中山は $iI$ である。
+対称射影行列は可逆なので、実交換子は零であり、基点は四座標点である。
+
+導分項の係数 $q$ についても全保存式は線形なので成立する。
+$q\ne0$ なら新生成元 $a'=qa,d'=d,b'=b,c'=c$ で係数を一にできる。
+$q=0$ は $B_\zeta$ の基底対 $(a,d)$ を $(b,c)$、
+その正規生成元対 $(b,c)$ を $(a,d)$ に付け替えた表示である。
+$\zeta$ を $-\zeta$ に変えた表示は $a,b$ の符号を共に変えれば元の表示と同型になる。
+\end{proof}
+\begin{proof}[全自己同型と他の一覧からの分離]
+トップの非多重線形部分の支持は、順序対の表現で
+$a\to d,b\to c,c\to b$ の三つであり、各係数は非零である。
+四基点を保つ単項変換のうちこの集合を保つ置換は、恒等置換と $b,c$ の交換だけである。
+対角倍率を $A,B,C,D$ とすると、二つの $a$ 関係から $B=C$、
+二つの導分関係から $A=D$ が必要十分となる。
+$b,c$ を交換する場合は、同じ比較から $B=C,A=-D$ が必要十分である。
+従って表示した二つのトーラス剰余類が全自己同型であり、$F$ はトーラスと可換なので直積を得る。
+
+量子トップの反復支持は零個、$B_m$ の反復支持は二個、本代数は三個である。
+四座標基点の間の同型は単項行列なので、この個数は保存され、三一覧は互いに非同型である。
+通常同型の存在への帰着は既述の通りである。
+\end{proof}
+この存在定理自体は、全三反復支持の網羅性を主張しない。

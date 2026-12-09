@@ -1,0 +1,25 @@
+{
+  "status": "PASS_GLOBAL_CANDIDATE_ACTUAL_12COORDINATE_D_J_ACTIONS_AND_TWO_CONIC_PRESERVATION",
+  "raw_J_S": "H*S",
+  "raw_J_f": "-f/H",
+  "raw_J_C": "-2*S*H^3 + S*H^2*y - S - C*H^2",
+  "normalized_J_C": "-S*I - 2*S*H^2 + S*H*y - C*H",
+  "normalized_J_f": "-f/H\u00b2",
+  "normalized_J_H": "1/H",
+  "normalized_J_y": "x",
+  "normalized_J_tensor_scale_expected": "H",
+  "D_tensor_scale_expected": "q\u00b3",
+  "Q_R_preservation": [
+    {
+      "quadric": "Q",
+      "lambda": "I^4",
+      "mu_times_d": "0"
+    },
+    {
+      "quadric": "R",
+      "lambda": "0",
+      "mu_times_d": "-8*I^4 + 8*I"
+    }
+  ],
+  "seconds": 0.016805351002403768
+}

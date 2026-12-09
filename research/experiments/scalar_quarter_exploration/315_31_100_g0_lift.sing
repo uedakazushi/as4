@@ -1,0 +1,8 @@
+< "work/315_31_100_g0_data.sing";ideal G=std(I);ideal T;int e;poly f;
+for(e=1;e<=6;e++){f=(1)*H[1]^e;if(reduce(f,G)==0){T=T,f;print("POWER|1|1|"+string(e));break;}}if(e==7){ERROR("NO_POWER");}
+for(e=1;e<=6;e++){f=(1)*H[2]^e;if(reduce(f,G)==0){T=T,f;print("POWER|2|1|"+string(e));break;}}if(e==7){ERROR("NO_POWER");}
+for(e=1;e<=6;e++){f=(1)*H[3]^e;if(reduce(f,G)==0){T=T,f;print("POWER|3|1|"+string(e));break;}}if(e==7){ERROR("NO_POWER");}
+for(e=1;e<=6;e++){f=(1)*H[4]^e;if(reduce(f,G)==0){T=T,f;print("POWER|4|1|"+string(e));break;}}if(e==7){ERROR("NO_POWER");}
+for(e=1;e<=6;e++){f=(1)*H[5]^e;if(reduce(f,G)==0){T=T,f;print("POWER|5|1|"+string(e));break;}}if(e==7){ERROR("NO_POWER");}
+for(e=1;e<=6;e++){f=(1)*H[6]^e;if(reduce(f,G)==0){T=T,f;print("POWER|6|1|"+string(e));break;}}if(e==7){ERROR("NO_POWER");}
+T=simplify(T,2);print("COUNT|"+string(size(T)));matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){if(W[aa,bb]!=0){write("work/315_31_100_g0_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}}quit;

@@ -1,0 +1,115 @@
+\section{三重正固有値・単純負固有値の全分類と純反転四次の八対象}
+\label{sec:direct338-positive-hyperplane-complete}
+
+\begin{theorem}\label{thm:direct338-positive-hyperplane-complete}
+真の中山$(1,1,1,-1)$において、$[t^4]w=0$の全対象は定理\ref{thm:direct333-filtered-binary-hyperplanes}、
+\ref{thm:direct334-cubic-normal-hyperplanes}、\ref{thm:direct335-cubic-nonnormal-hyperplanes}で尽くされる。
+$[t^4]w\ne0$には、次の相異なる八対象だけがある。
+\[
+ \zeta^2=p^2=-1,\qquad h^2=p^{-1},\qquad a=-p/\zeta,\qquad
+ H=\operatorname{diag}(ph,h),\quad q=xy-pyx,
+\]
+\[
+ t^2=-q,\qquad tx=phxt,\qquad ty=hyt,\qquad
+ zx=xz-\zeta y^2,\qquad zy=\zeta yz,\qquad z^2=-a x^2 .              \tag{PH1}
+\]
+各対象の全次数付き自己同型群は$\mathbb G_m\times\mu_8$である。
+特に定理\ref{thm:direct337-negative-hyperplane-complete}の三次固有線の安定化群計算も合わせ、
+このスペクトル全体で単冪持上げは恒等元のみであり、その中央化群は全次数付き自己同型群である。
+\end{theorem}
+
+\begin{proof}
+$\epsilon=1$で純$U$テンソルは反巡回するので$[z^4]w=0$である。従って$[t^4]w=0$の主張は既証明の次数二・三の全分類から従う。
+以下$[t^4]w=1$とする。$W$は内在平面、$z$は$U/W$の補文字、$q$は可逆な$WWtt$ブロックである。
+偶行列から$t^2$の対角一を分離すると、$U^2$上の残りは$N=F_U-q\otimes q$で階数三である。
+$U^2$を$W^2,(Wz,zW),z^2$に分け、$z^2$列を$(Q_z,B,0)$とする。
+$B=(\ell,-\ell)$であり、$\ell_i=[x_i zzz]w$である。
+$\ell=0$なら、$W$を消した商の増大から$Q_z\ne0$である。実際$Q_z=0$なら$z$を含む関係が残らず、純平方$t^2$だけの商が指数増大する。
+$Q_z$と$z^2$で双曲平面を分離すると$(Wz,zW)$の主行列
+$F_z=\left(\begin{smallmatrix}K&-Q_z^{\mathsf T}\\-Q_z&-K\end{smallmatrix}\right)$の階数は高々一である。
+$Q_z\ne0$なので階数一である。対称階数一行列を$(u,v)(u,v)^{\mathsf T}$と書けば、
+対角二ブロックから$v v^{\mathsf T}=-u u^{\mathsf T}$となる。交差ブロックが非零なので
+$u\ne0$かつ$v=\pm i u$であり、$Q_z$は一つの一次文字の平方の非零倍である。
+これは$z^2$列にある真の純関係なので有限次元Koszul双対に反する。従って$\ell=x\ne0$とする。
+
+\paragraph{階数三の正規化}
+列$R=(Q_z,B,0)$を用いて
+\[
+ N=R V^{\mathsf T}+V R^{\mathsf T}+S S^{\mathsf T},\qquad
+ V=(E,d,1),\quad S=(P,g,0)                                         \tag{PH2}
+\]
+と書ける。これは$z^2$に対応する汎関数が等方である非退化対称三次元空間の双曲平面分解である。
+$S$は符号と$R$の加算を許し、$S$に$R$を加えれば$V$も取り直す。
+$d=(d_1,d_2),g=(g_1,g_2)$を二つの$W$成分に分けると、対角の反対符号により
+\[
+ x\otimes(d_2-d_1)+(d_2-d_1)\otimes x
+       =g_1\otimes g_1+g_2\otimes g_2 .                              \tag{PH3}
+\]
+$z\mapsto z+v$は三次最高$ xzzz$から$F_z$に$B\otimes(v,v)+(v,v)\otimes B$を加えるので、
+$d_1,d_2$の共通成分は自由に消せる。
+
+まず$g_1,g_2$の$W/kx$成分がともに零とする。その場合$g_1,g_2$は$x$の倍数で、
+(PH3)と補文字の変更から$d_1,d_2$も$x$の倍数にできる。従って$Q_z$も$x^2$の倍数である。
+$C_{ijk}=[x_i x_j x_k z]w$を取ると、(PH2)の$W^2$対混合ブロックより$C_{ijy}=C_{yij}=0$となる。
+従って$C_{yyx}=C_{xyy}=0$である。
+これら二式は$E_{yy}+(g_1)_x P_{yy}=0$、$-E_{yy}+(g_2)_x P_{yy}=0$を与える。
+$(g_1+g_2)_x\ne0$なら$E_{yy}=P_{yy}=0$、零なら$S$に$R$を加えて$g=0$とでき、$E_{yy}=0$となる。
+いずれも$x=0$の商で、$R$と$S$は高々$y^2$関係を与え、$V$は$z^2$を与える。
+残りの$t$関係は$y,t$だけに属する。よってこの商は$k[z]/(z^2)$と、$y,t$が一次独立な二文字環の自由積で、
+$yz,tz$の全語は独立である。これは指数増大なので除かれる。
+
+従って$(g_1,g_2)$の両射影は非零で、(PH3)の$(W/kx)^2$成分から比は$\zeta=\pm i$となる。
+$S$に$R$を加えて$x,-x$の差を調節すると$g_2=\zeta g_1$とできる（$1+\zeta\ne0$）。
+$y=g_1$とすると$ky=k(g_1+g_2)$なのでこの平面内の二本目の線も内在的である。
+今は(PH3)から$d_1=d_2$となる。唯一の補文字の変更で$d=0$に取ると
+$K=y^2,\ Q_z=-\zeta y^2$である。
+隣接ブロックを比較すると$C_{ijx}=C_{xij}$、$C_{ijy}=\zeta C_{yij}$である。
+巡回を三度繰り返すと$y$の個数は四の倍数なので$C=ax^3$、$E=ax^2,P=0$となる。
+
+\paragraph{純四次と八つの表示}
+残る純$W$部は
+$F_0=q\otimes q-\zeta a(y^2\otimes x^2+x^2\otimes y^2)$である。
+$x^4,y^4$の反巡回から$q$の両対角は零で、$xyxy,yxyx$の比較から$q=v(xy-pyx),\ p^2=-1$となる。
+$xxyy,yxxy$の比較で$\zeta a=-pv^2$を得る。
+$Hq$の交代性と$\det H=1$により$H=\operatorname{diag}(ph,h)$である。
+$[t^4]=[xzzz]=[yzyz]=1$を保つ倍率を$x,y,z,t$の順に$u,b,\lambda,\beta$とする。
+$\gamma=\beta/\lambda$とおくと$u=\lambda\gamma^4$、$b=\pm\lambda\gamma^2$である。
+従って$xytt$の係数$v$は$ub\beta^2/\beta^4=\pm\gamma^4$倍される。
+$q$の可逆性より$v\ne0$なので、代数閉体上で$v=1$に取れる。
+これで(PH2)の三列と残りの$t$関係が(PH1)となる。
+逆に上記係数は符号巡回し、$[t^4]$を分離した三列は独立、奇部分は$H$グラフで階数二なので、二次階数六を持つ。
+左右一次階数四は$xzzz,yzyz,t^4$の成分からも分かる。
+
+\paragraph{八点全ての正則性}
+$g=t^2$、$e=x^2,f=y^2$とする。まず環$B$を$x,y,g$により
+\[
+         yx=p^{-1}(xy+g),\qquad gx=pxg,\qquad gy=-pyg
+\]
+で作る。$gyx$の唯一の重なりは両辺が同じになり、$x^i y^j g^k$は基底である。
+$ye=-ey,xf=-fx$が従う。例えば$yx^2=p^{-2}x^2y+(p^{-2}+1)xg=-x^2y$である。
+$z b=\sigma(b)z+\partial(b)$を$B$上のOre拡大として
+\[
+ \sigma(x,y,g)=(x,\zeta y,\zeta g),\qquad
+ \partial(x,y,g)=(-\zeta f,0,(\zeta+p)y^3)
+\]
+で定める。この導分は表示関係に適合する。例えば$g=-xy+pyx$の両辺は
+$\partial(g)=(\zeta+p)y^3$に一致する。$\sigma\partial+\partial\sigma=0$および$\partial^2=0$で、
+$e b=\sigma^2(b)e,\sigma(e)=e,\partial(e)=0$である。そこで$z^2=-a e$の二次モニック商は左$B$基底$1,z$を持つ。
+$t b=\rho(b)t$、$\rho(x,y,g)=(phx,hy,g)$に対し$g b=\rho^2(b)g$なので、$t^2=g$の商も左$B$基底$1,t$を持つ。
+二拡大の$B$上自由合併が(PH1)そのものである。実際、$zg=\zeta gz+(\zeta+p)y^3$は、$g=-xy+pyx$と$zx,zy$の規則から従う。
+従って$B$基底の右に$z,t$の交代語を付けた基底を持ち、Hilbert級数は
+$(1-u)^{-2}(1-u^2)^{-1}(1+u)/(1-u)=(1-u)^{-4}$である。
+
+$e,f$は正規で、この基底を用いると順に正則である。$e,f$を消した後では$g$も正則正規である。
+実際$zg=\zeta gz$となり、$B$の基底における$g$の冪は独立である。
+その三元商は全四平方が零で$yx,zx,zy,tx,ty$を非零倍率で交換できる二次PBW環である。
+従って正規二次正則元の持上げから(PH1)もKoszulとなり、$4,6,4$の巡回テンソルと完全積対合が指定AS正則性を与える。
+
+\paragraph{群}
+$z$の補直線は$d=0$の一意性により固定され、$x,y$の直線も内在的である。
+$x,y,z,t$の倍率を$u,v,\lambda,\beta$とすれば、トップの四規格値は
+$\beta^4=u\lambda^3=v^2\lambda^2=uv\beta^2$を課す。
+よって$\gamma=\beta/\lambda$とすると$\gamma^8=1$、
+$(u,v,\lambda,\beta)=\lambda(\gamma^4,\gamma^{-2},1,\gamma)$である。
+逆に全ての倍率が六関係を保つ。各線が固定されるため$\zeta,p,h$は各点で不変で、八点は互いに同型でない。
+\end{proof}

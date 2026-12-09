@@ -1,0 +1,106 @@
+\section{平方補正対角型D1の全排除}
+\label{sec:quarter-rankone-diagonal-one-excluded}
+\begin{theorem}
+スカラー中山 $\pm iI$、実交換子次元零の対象で、対称射影が
+\[
+ U=\langle ab,ad,b^2-a^2,bc,bd-ac,c^2+t d^2+a^2\rangle,
+ \qquad t\ne0,\pm1
+ \tag{QDO1}
+\]
+の全 $\mathrm{GL}_4$ 軌道に属するAS四次元正則代数は存在しない。
+自然対合の持上がりは仮定しない。
+\end{theorem}
+\begin{proof}[残余パラメータを二値へ制限]
+既証の全域開チャート還元により、全階数六候補は
+$v_5=v_8=0$、$v_1\ne0$ を満たす。
+その完全十二次元核を使い、$u=t-1$ と置く。
+元の多項式係数から $u,u+1,u+2$ の共通因子だけを除いた式を帽子で表す。
+元の四次Pfaffianの一次座標倍とその $u$ 倍、計四千九百四十八式から
+\[
+ (u+2)\widehat{Pv_{11}v_1},\qquad
+ \widehat{Pv_{11}v_4},\qquad
+ (u+2)\widehat{Pv_{11}v_{10}}
+ \tag{QDO2}
+\]
+を表す三つの有理係数恒等式が成立する。
+除いた因子が元の全係数に共通する宣言単元の冪だけであることと、
+恒等式の全有理係数を元の式に戻して検査した。
+$P,v_1,u+2$ は単元なので、最初の式から $v_{11}=0$ となる。
+
+この三零座標の下で、元の一次座標倍Pfaffianとその $u,u^2,u^3$ 倍、
+計八千八百六十八式から
+\[
+ (u^2+8u+8)\widehat{Pv_1^2}
+ \tag{QDO3}
+\]
+を表す有理係数恒等式が成立する。
+これも元の全係数で検査した厳密な所属証人である。
+従って
+\[
+ u^2+8u+8=0,\qquad t^2+6t+1=0.
+ \tag{QDO4}
+\]
+この二次式は宣言単元ではなく、零という必要条件を導いた。
+反転したり一般点だけを扱ったりしていない。
+トップの共通倍率によって $v_1=1$ とする。
+\end{proof}
+\begin{proof}[両特殊値の平方関係障害]
+$C$ をこの制限後の元の交代行列とする。
+節\ref{sec:quarter-rankone-diagonal-complete}と同じPfaffian随伴行列 $B$ により、
+元の多項式環で $C_{SS}B=P I_6$ が成立する。
+元の十五の対称ブロック付き八次主Pfaffianを全て保持し、
+(QDO4)のモニック二次式による多項式剰余を取る。
+この操作は、既に証明した二次式をイデアルへ加えることと同値であり、
+パラメータ因子による除算ではない。
+反転する式も $h u(u+1)(u+2)\widehat P-1$ の剰余だけとする。
+
+この有理数上のイデアルに対し、$C_{KS}B$ の第零・第二列の
+全十二成分は零へ還元される。
+全元式と全標的のスカラー列を検査する厳密なGr\"obner計算で確認した。
+二次式をそのまま含めるので、$t=-3+2\sqrt2$ と $-3-2\sqrt2$ の両方を同時に処理している。
+従って $C_{KS}C_{SS}^{-1}$ の両列は零で、
+対称フレームの $ab$ と $b^2-a^2$ は実際の関係空間に属する。
+よって $(a+ib)^2,(a-ib)^2\in R$ である。
+補題\ref{lem:no-relation-path}の有限二次双対障害により、両特殊値ともAS正則になれない。
+これで全パラメータを排除した。
+\end{proof}
+再現コードは \texttt{code/} 内の次の二つである：\\
+\texttt{verify\_scalar\_quarter\_rankone\_traceful\_squared\_exception\_reduction.py}\\
+\texttt{verify\_scalar\_quarter\_rankone\_diagonal\_one\_excluded.py}。
+\par\noindent
+これは $\mathrm D_1$ 型の全排除であり、他の行列束や研究全体の完全分類を意味しない。
+
+\section{階数一釣り合い配置の全追加二次式のAS分類}
+\label{sec:quarter-rankone-full-q-complete}
+\begin{theorem}
+$U_0=\langle ab,ad,b^2-a^2,bc,bd-ac\rangle$ とし、
+$U=U_0+\langle Q\rangle$ が二被約点を基点に持つ全追加二次式 $Q$ を考える。
+スカラー中山 $\pm iI$、実交換子次元零のAS四次元正則代数は、
+節\ref{sec:quarter-rankone-full-atlas}の全九射影型について次の表で尽くされる。
+\[
+\begin{array}{c|l}
+\text{射影型}&\text{全正則対象}\\\hline
+\mathrm D_0&\text{主開三変数族と境界二変数族}\\
+\mathrm S_0&\text{既証の一変数族}\\
+\mathrm J_0&\text{既証の二変数族}\\
+\mathrm T_0& B_{[p:q:k]},\quad DH\ne0\\
+\mathrm D_1,\mathrm S_1,\mathrm J_1,\mathrm T_1,\mathrm T_2&\text{存在しない}
+\end{array}\tag{QDQ1}
+\]
+各非空型の全許容値、特殊値、全通常同型と全自己同型群は、
+対応する既証分類の通りである。異なる行の射影型を混同する同型はない。
+\end{theorem}
+\begin{proof}
+全追加式の幾何的網羅性と異型間の非同型は、
+節\ref{sec:quarter-rankone-full-atlas}の全射影アトラスによる。
+$\mathrm D_0$ は節\ref{sec:quarter-rankone-diagonal-complete}、
+$\mathrm D_1$ は本節、$\mathrm S_0,\mathrm J_0,\mathrm J_1$ は各既証の全型分類・排除を適用する。
+$\mathrm S_1$ は全巡回核の原始Pfaffianイデアルが単位となる既証の排除による。
+トレース零三型は節\ref{sec:quarter-rankone-tracezero}で全分類済みで、
+非空の $\mathrm T_0$ の全値・全同型・全自己同型は
+節\ref{sec:quarter-balanced-rankone}で与えた。
+各型の正則性に必要な開条件と全特殊値も対応する定理で全て処理されている。
+以上を合わせると表の必要性、十分性、全同型の網羅性が従う。
+\end{proof}
+他のKronecker配置、階数低下束、一般一点・非被約二点・空基点、
+全体分類と独立監査は引き続き未完了である。

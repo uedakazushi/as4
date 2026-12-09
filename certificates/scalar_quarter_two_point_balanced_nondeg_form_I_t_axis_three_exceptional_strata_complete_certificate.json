@@ -1,0 +1,43 @@
+{
+  "status": "PASS_THREE_EXCEPTIONAL_T_AXIS_STRATA_COMPLETE",
+  "scope": "Entire fixed symmetric projection firstI x=y=0 at t\u00b2=1,7/4,4, both scalar Nak signs. All other t not classified here.",
+  "input_sha256": "e253f2d96a412697bd14f2521d19c5e6eb9056a1b742c08ff558194c220c111e",
+  "fresh_component_certificates": [
+    {
+      "path": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_axis_unit_complete_certificate.json",
+      "sha256": "80caef55888baa693c7c24b2a3752cab28e29f7dcdca1442fecdc9938604279f",
+      "status": "PASS_T_AXIS_T_SQUARED_ONE_COMPLETE_SIX_AS_POINTS_ONE_CLASS",
+      "seconds": 20.087744582007872
+    },
+    {
+      "path": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_axis_discriminant_complete_certificate.json",
+      "sha256": "8e5e1cec96b506b5f3ebaffefce9530e34c688c2fb4a26a819053831cd649846",
+      "status": "PASS_T_AXIS_T_SQUARED_SEVEN_QUARTERS_COMPLETE_SIX_AS_DOUBLE_POINTS_ONE_CLASS",
+      "seconds": 23.400693283998407
+    }
+  ],
+  "case_u_one": {
+    "projective_candidate_scheme": "6 reduced points",
+    "all_AS": true,
+    "iso_classes_per_Nak_sign": 1,
+    "Autgr": "Gm"
+  },
+  "case_u_seven_quarters": {
+    "projective_candidate_scheme": "6 local dualnumber points",
+    "all_geometric_points_AS": true,
+    "iso_classes_per_Nak_sign": 1,
+    "Autgr": "Gm",
+    "Pone_length": 36,
+    "Pone_radical_length": 18,
+    "nilradical_square_zero": true
+  },
+  "case_u_four": {
+    "original_Punit_scheme_empty": true,
+    "AS_objects": 0
+  },
+  "t_sign_change_covers_all_six_closed_t_values": true,
+  "all_closed_t_axis_classification_claim": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 43.96897301299032
+}

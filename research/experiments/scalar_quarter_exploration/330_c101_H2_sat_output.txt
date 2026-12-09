@@ -1,0 +1,48 @@
+                     SINGULAR                                 /
+ A Computer Algebra System for Polynomial Computations       /   version 4.4.1
+                                                           0<
+ by: W. Decker, G.-M. Greuel, G. Pfister, H. Schoenemann     \   Jan 2025
+FB Mathematik der Universitaet, D-67653 Kaiserslautern        \  Debian 1:4.4.1+ds-2
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/elim.lib (4.3.2.5,Jul_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/ring.lib (4.4.0.6,Sep_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/primdec.lib (4.4.0.8,Dec_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/modfinduni.lib (4.4.0.0,Dec_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/modular.lib (4.2.0.0,Dec_2020)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/resources.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/parallel.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/tasks.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/absfact.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/triang.lib (4.4.0.6,Oct_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/matrix.lib (4.3.2.3,Aug_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/nctools.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/random.lib (4.1.2.0,Feb_2019)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/polylib.lib (4.4.0.0,Nov_2023)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/general.lib (4.4.0.6,Oct_2024)
+// ** loaded /workspace/as4-tools/singular/usr/share/singular/LIB/inout.lib (4.1.2.0,Feb_2019)
+DATA_READY
+SAT_SIZE 24
+J[1]=xi9
+J[2]=xi4+xi6
+J[3]=xi6*xi8
+J[4]=6*xi1*xi8+3*xi7*xi8+19*xi8^2
+J[5]=6*xi1*xi7+3*xi7^2+3*xi7*xi8-80*xi8^2
+J[6]=xi6^2
+J[7]=2*xi3*xi6-xi7*xi8-5*xi8^2
+J[8]=2*xi2*xi6+xi7*xi8+5*xi8^2
+J[9]=2*xi1*xi6+xi6*xi7
+J[10]=8*xi0*xi6-4*xi2*xi7-4*xi3*xi7-23*xi2*xi8-39*xi3*xi8
+J[11]=2*xi1*xi3+xi3*xi7-xi2*xi8
+J[12]=6*xi1*xi2+3*xi2*xi7+22*xi2*xi8+19*xi3*xi8
+J[13]=36*xi1^2-9*xi7^2-18*xi7*xi8+119*xi8^2
+J[14]=48*xi0*xi1-51*xi2^2-102*xi2*xi3-51*xi3^2-416*xi1*xi5+24*xi0*xi7-208*xi5*xi7+24*xi0*xi8-208*xi5*xi8
+J[15]=xi7*xi8^2+5*xi8^3
+J[16]=3*xi2*xi8^2+19*xi3*xi8^2
+J[17]=3*xi2*xi7*xi8+3*xi3*xi7*xi8-80*xi3*xi8^2
+J[18]=51*xi2*xi3*xi8+51*xi3^2*xi8-24*xi0*xi8^2+208*xi5*xi8^2
+J[19]=153*xi2^2*xi8-153*xi3^2*xi8+528*xi0*xi8^2-4576*xi5*xi8^2
+J[20]=51*xi2*xi3*xi7+51*xi3^2*xi7+204*xi3^2*xi8-51*xi0*xi7*xi8-117*xi0*xi8^2-1196*xi5*xi8^2
+J[21]=153*xi2^2*xi7-153*xi3^2*xi7-1224*xi3^2*xi8+306*xi0*xi7*xi8-1218*xi0*xi8^2+23816*xi5*xi8^2
+J[22]=51*xi2^2*xi3+102*xi2*xi3^2+51*xi3^3-24*xi0*xi2*xi8-24*xi0*xi3*xi8+208*xi2*xi5*xi8+208*xi3*xi5*xi8
+J[23]=153*xi2^3-459*xi2*xi3^2-306*xi3^3+600*xi0*xi2*xi8+600*xi0*xi3*xi8-5200*xi2*xi5*xi8-5200*xi3*xi5*xi8
+J[24]=34*xi3^2*xi8^2+3*xi0*xi8^3-26*xi5*xi8^3
+Auf Wiedersehen.

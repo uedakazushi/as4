@@ -1,0 +1,40 @@
+\section{二重根主曲線上の有理的な階数六候補族}
+\label{sec:quarter-unbalanced-double-curve-rational-candidates}
+\begin{proposition}
+$t=z-z^3$ とし、(QUC2) の七座標に
+\[
+\begin{aligned}
+ p&=1-2z^2,&q&=1,&r&=z(z^2+1)/2,\\
+ A&=2,&B&=-1-4z^2,&C&=z(5-3z^2)/2,\\
+ D&=\frac1{3z}-3z+5z^3-2z^5
+\end{aligned}
+ \tag{QUR1}
+\]
+を代入する。
+$z\ne0$、$3z^2\ne1$ なら、これは射影 $U_t$ 上の
+階数六巡回候補を与える。非零 $t$ に制限するときはさらに $z^2\ne1$ とする。
+ここではAS正則性、全候補の網羅性、族内の全同型条件は主張しない。
+\end{proposition}
+\begin{proof}
+(QUC1) で規格化した元の十二次元核に (QUR1) を代入し、
+全体を非零スカラー $3z$ 倍する。
+得られる六十六成分は $\mathbb Q[z]$ の多項式であり、
+元の巡回方程式を全パラメータで満たす。
+元の全ての八次小交代行列のPfaffianは四百九十五個とも
+$\mathbb Q[z]$ 上で恒等的に零となる。
+同じスカラー倍の下で、最初の六次ブロックのPfaffianは正確に
+\[
+ P=18z^2(3z^2-1)^4
+ \tag{QUR2}
+\]
+である。
+従って指定した開集合でこの六次ブロックは可逆であり、
+全行列の階数は正確に六である。
+これらは有限個の標本による検査ではなく、元の全多項式の係数等式である。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_two\_point\_unbalanced\_double\_curve\_rational\_candidates.py}。
+\par\noindent
+$z^2=1/2$ で $p=0$ となるため、この値を $p\ne0$ の規格化で捨てることはできない。
+候補の階数計算からKoszul性を推論してはならない。
+全AS正則性・残余候補・全同型条件の検討と、研究全体の完全分類・独立監査を続ける。

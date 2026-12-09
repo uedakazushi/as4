@@ -1,0 +1,25 @@
+{
+  "status": "CHECKED_PARKED_REGENERABLE_ONE_PIVOT_EXPLORATORY_BRANCH_CACHE_REMOVED",
+  "time_utc": "2026-11-05T19:31:16.219930+00:00",
+  "path": "work/6703_global_L_forced_first_shear_pivot_residual.bin",
+  "bytes": 415315594,
+  "sha256": "5085b699aa760491b73296607a3232328c7d4ad074c49d89c0bbb8117575f993",
+  "retained_input": "work/6698_global_L_QQ_preconditioned_source.bin",
+  "retained_input_sha256": "fb7375a7db9bfff43e4dd2e598faa3b162e2cfb9ebf4aa17e264bf37f6d9d9c2",
+  "literal_pivots": "work/6703_global_L_forced_first_shear_pivot_pivots.txt",
+  "literal_pivots_sha256": "4eb4eadfb7f767806bc2033dd67fd346a3d3c804cc348b0e050455196797eb55",
+  "report": "work/6703_global_L_forced_first_shear_pivot_report.json",
+  "report_sha256": "37f9d359d864609104fca6eac762baadf243df57f4c64a93aac1239793614ecb",
+  "source_code": "work/6691_global_nine_known_AS_unit_prefix.cpp",
+  "source_code_sha256": "d3f1e412437fe1b5ef06c0f8c60c1db77f0dfde51cccf43296c1255974c62234",
+  "regenerate_argv": [
+    "work/6691_global_nine_known_AS_unit_prefix",
+    "work/6698_global_L_QQ_preconditioned_source.bin",
+    "work/6703_restored",
+    "120",
+    "work/6703_global_L_forced_first_shear_pivot_pivots.txt"
+  ],
+  "previous_actual_seconds": 9.52274,
+  "reason": "Parked older nine-unit branch with exactly one prescribed Gaussian pivot from retained original sheared source. Not the current13unit lineage and no frozen code/input references. All literal operators, source and parent binary retained.",
+  "frozen_formal_witnesses_unchanged": true
+}

@@ -1,0 +1,21 @@
+{
+  "status": "Discovery checkpoint, characteristic-zero membership unresolved",
+  "domain": "First I general qplus, h=1, b=s+1, n=(r^2+r+1)/r; excludes s=r,r^2 by the two exact b=S parent-boundary identities",
+  "coordinates": {
+    "a": "(s-1)/(s+1)",
+    "b0": "(r-1)/(r+1)",
+    "j": "a/b0",
+    "m": "a^2",
+    "v": "(s-r)(s-r^2)/(sr ell)",
+    "T": "(2X+s+1)/r-(s-1/s)"
+  },
+  "coordinate_justification": "The genuine J involution sends (s,r,ell) to (1/s,1/r,ell/r), keeps the phase locus b=s+1, and sends X to X/r^2+(s-r^2)(s+1)/(2sr^2)+(1-s^2)/(sr). Hence v,T are invariant and a,b0 change signs simultaneously. Cleared polynomial rows and their sign transforms vanish; taking their sum/difference makes each total-parity part necessary. On the odd part divide by the known unit b0. The q=b0^2 chart changes to m=j^2 q by a Laurent monomial substitution in the unit j.",
+  "unit_gates_used": "s,r,s±1,r±1,r²+1,r²+r+1,ell,H and (s-r)(s-r²). Thus v and v+1=H/(sr ell) are units. In the j,q=b0² chart j,q, j-1, j(q+1)-2, 1-q and 1-j²q are units: j-1=(a-b0)/b0 and j(q+1)-2=[a(1+b0²)-2b0]/b0 correspond to s-r,s-r²; 1-q=4r/(r+1)², 1-j²q=4s/(s+1)². In the final chart D=v(j²-m) is a unit since j²-m=j²(1-b0²).",
+  "source_selection": "Only the first four of the 13 necessary quadratic rows in verify_first_I_diagonal_b_equals_S_two_parent_boundaries.py, in their canonical order. The substitution and parity split give seven nonzero necessary polynomials with term counts 175,162,174,186,162,568,238.",
+  "export": ".venv/bin/python code/discover_first_I_diagonal_b_equals_S_cayley.py --msolve-input /tmp/as4-bS.ms --rational-input /tmp/as4-bS-K.json",
+  "field_char_zero_relation": "k^2+2k-1=0; the rational JSON preserves both basis coefficients of actual k",
+  "modular_test": "msolve 0.7.5 -f /tmp/as4-bS.ms -o /tmp/as4-bS-gb -t 1 -S -g 2 returns [1] for p=65537 and the smaller root of k^2+2k-1. Singular 4.4.1 over the same prime field using std(I) and reduce(D^i,G) gives nonzero for i=2, zero for i=3. This only tests characteristic 65537.",
+  "msolve_input_sha256": "3af6c82925c09870f47499f4f3e283652700d298b88577edb76ff105681cd9ba",
+  "rational_input_sha256": "6ab9ec0c1f292c8bf647cc816ac69dbcd9747b5d75cd8a99f64d1f7e45251daf",
+  "next_exact_target": "Find literal weights over Q[k]/(k²+2k-1) on the seven exported rows whose sum is [v(j²-m)]³, and check by multiplying all coefficients with the minpoly correction. Characteristic-zero validity of this target is open."
+}

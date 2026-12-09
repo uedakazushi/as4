@@ -1,0 +1,141 @@
+\section{一般十五必要式のGorenstein性と最小自由解消}
+\label{sec:first-I-generic-Gorenstein-resolution}
+$F=\mathbb Q(x,y,t)$、$P=F[v_0,\ldots,v_{11}]$、
+$I=(Q_0,\ldots,Q_{14})$、$R=P/I$ とする。
+本節は一般係数の可換な必要条件環の性質を記述する。
+分類対象の非可換AS代数の最小解消とは区別する。
+
+\begin{lemma}[一般五次交代行列の解消]\label{lem:generic-five-Pf-resolution}
+$S=k[z_{ij}:1\le i<j\le5]$、$T=(z_{ij})$ を一般交代行列とし、
+$q_i=(-1)^{i-1}\operatorname{Pf}(T_{\widehat i})$、$J=(q_1,\ldots,q_5)$ と置く。
+標数零の体上で最小自由解消は
+\[
+ 0\longrightarrow S(-5)\xrightarrow{q}
+ S(-3)^5\xrightarrow{T}S(-2)^5\xrightarrow{q^{\mathsf T}}
+ S\longrightarrow S/J\longrightarrow0.
+ \tag{GR1}\label{eq:generic-five-resolution}
+\]
+である。環 $S/J$ は次元七のGorenstein環である。
+\end{lemma}
+\begin{proof}
+Pfaffianの展開で $Tq=0=q^{\mathsf T}T$ となる。
+主四次小行列式は $q_i^2$ である。
+これらの恒等式は十変数の整数多項式として独立実装で検査したが、
+完全性には別の議論が必要である。
+
+まず $\operatorname{ht}J=3$ を確認する。
+$z_{12}$ を反転すると、$3\le a<b\le5$ に対する三式は
+\[
+ z_{ab}=(z_{1a}z_{2b}-z_{1b}z_{2a})/z_{12}
+\]
+となり、残る二Pfaffianはこれらから従う。
+従ってこのチャートは七変数の多項式環の一変数局所化である。
+他の非零成分のチャートも添字交換で同様であり、
+全ての成分が零の点は原点だけである。代数閉体へ拡大して次元を計算すれば
+$\dim S/J=7$、従って高さ三が得られる。
+
+分数体上で $T$ の階数は四であり、その核は $q$ が張る。
+$S$ はUFDであり、五つの $q_i$ の最大公約因子は一である。
+実際、共通の非単元既約因子があれば $J$ の高さは高々一となる。
+従って分数体の $c$ に対し $cq\in S^5$ なら $c\in S$ である。
+これで $\ker T=Sq$ と、左端の単射性が分かる。
+
+$C=\operatorname{coker}T$ とする。今得た完全性により $C$ は長さ二以下の自由解消を持つ。
+素イデアル $\mathfrak p\not\supset J$ では、ある $q_i$ が単元で、
+対応する四次小行列が可逆なので $C_{\mathfrak p}\simeq S_{\mathfrak p}$ となり、
+$q^{\mathsf T}$ の誘導する $C_{\mathfrak p}\to S_{\mathfrak p}$ は同型である。
+$\mathfrak p\supset J$ なら高さは三以上であり、
+深さ補題を二回使うと
+$\operatorname{depth}C_{\mathfrak p}\ge\operatorname{ht}\mathfrak p-2\ge1$ となる。
+従って零でない素イデアルは $C$ の随伴素イデアルにならず、$C$ は捩れなしである。
+誘導写像 $C\to J$ は分数体上同型で、その核は捩れだから零である。
+これで全ての位置の完全性が従う。
+
+微分の成分は全て正次数なので解消は最小である。
+深さ補題と次元七からCohen--Macaulay性が従い、
+解消の自己双対性から
+$\operatorname{Ext}^3_S(S/J,S)\simeq(S/J)(5)$ が得られる。
+従って標準加群は $(S/J)(-5)$ であり、Gorenstein性が従う。
+\end{proof}
+
+\begin{theorem}[一般必要条件環の最小解消]\label{thm:first-I-generic-Betti}
+$R$ は次元三、余次元九の次数付きGorenstein環であり、
+標準加群は $\omega_R\simeq R(3)$ である。
+$P$ 上の最小解消の第 $i$ 項を $F_i$ とすると次表を得る。
+\[
+\begin{array}{c|l}
+i&F_i\\\hline
+0&P\\
+1&P(-2)^{15}\\
+2&P(-3)^{15}\oplus P(-4)^{75}\\
+3&P(-5)^{153}\oplus P(-6)^{125}\\
+4&P(-6)^{75}\oplus P(-7)^{405}\\
+5&P(-8)^{405}\oplus P(-9)^{75}\\
+6&P(-9)^{125}\oplus P(-10)^{153}\\
+7&P(-11)^{75}\oplus P(-12)^{15}\\
+8&P(-13)^{15}\\
+9&P(-15)
+\end{array}
+ \tag{GR2}\label{eq:first-I-Betti-table}
+\]
+従って $\beta_{i,j}=\beta_{9-i,15-j}$ である。
+$\operatorname{Proj}R$ の双対化層は $\mathcal O(3)$ であり、
+Hilbert多項式は
+\[
+ \frac{125}{2}n^2-\frac{375}{2}n+200.
+ \tag{GR3}\label{eq:first-I-Hilbert-polynomial}
+\]
+\end{theorem}
+\begin{proof}
+既存の三Pfaffianブロック定理のうち、以下の二点を入力とする。
+分裂体 $L/F$ 上で $R_L$ は独立な三つの一般五次Pfaffian環のテンソル積を
+十八本の独立な一次式で割った環であり、この十八式は商環上の正則列である。
+後者は次元三の証明を要する。単なる十八式の一次独立性では代用できない。
+その元の証明は、有限体の次数七Macaulay写像の全射性による非零小行列式と、
+標数零での次元下界を組み合わせている。本節ではその巨大な有限証明書を再実行していない。
+
+三組の変数が独立なので、式\eqref{eq:generic-five-resolution}の三つのテンソル積は、
+三十変数の多項式環 $U$ 上の最小自由解消である。
+十八一次式 $\ell$ は $U$ 上でも正則列で、
+商 $U/(\ell)$ は十二変数の多項式環 $P_L$ になる。
+さらに商環上の正則性から
+$\operatorname{Tor}^U_i(A,U/(\ell))=0$ ($i>0$) が従う。
+これは十八式のKoszul複体、または一式ずつの二項解消から分かる。
+従ってテンソル積の解消を $U/(\ell)$ へ基底変更しても完全である。
+微分の正次数性が保たれるので、この解消も最小である。
+
+Betti多項式は
+\[
+ \sum_{i,j}\beta_{i,j}u^iz^j
+   =(1+5uz^2+5u^2z^3+u^3z^5)^3.
+ \tag{GR4}\label{eq:first-I-Betti-polynomial}
+\]
+展開して式\eqref{eq:first-I-Betti-table}を得る。
+体拡大と $\operatorname{Tor}$ は可換するので、このBetti表は $F$ 上でも同じである。
+テンソル積の解消は全シフト十五で自己双対であり、
+一次式による基底変更でも保たれる。
+従って $\omega_{R_L}\simeq R_L(15-12)=R_L(3)$ である。
+標準加群の次数 $-3$ 部分は体拡大後一次元なので、$F$ 上でも一次元である。
+その非零元からの $R(3)\to\omega_R$ は $L$ 上同型となる。
+体拡大の忠実平坦性により $F$ 上でも同型となり、主張が従う。
+
+Hilbert級数は既存定理と整合して
+\[
+ H_R(z)=\frac{(1+3z+z^2)^3}{(1-z)^3},
+ \qquad (1+3z+z^2)^3=1+9z+30z^2+45z^3+30z^4+9z^5+z^6.
+\]
+分子の係数を $h_j$ とすると
+$\sum h_j=125$、$\sum jh_j=375$、$\sum j^2h_j=1275$ であり、
+$\sum h_j\binom{n-j+2}{2}$ を展開して式\eqref{eq:first-I-Hilbert-polynomial}を得る。
+Cohen--Macaulay性と次元三から定義イデアルは飽和し、
+標準加群の層化が双対化層を与える。
+\end{proof}
+
+\paragraph{確実性と未完了点。}
+上の一般五次複体の恒等式、三重テンソル積の全Betti数、
+自己双対性とHilbert分子の整合は、既存数学ヘルパーを呼ばない整数演算で確認した。
+完全性・正則列による基底変更・体拡大からの降下は本文の証明に依存する。
+これは一般点における既存ブロック定理の帰結であり、
+$\Delta=0$ の層の解消、全閉値の階数一定性、曲面の滑らかさ・既約性、
+分類対象AS代数の存在・網羅性を主張しない。
+独立した全体監査、新規性確認、PDFの再構築は未完了である。

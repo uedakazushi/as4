@@ -1,0 +1,46 @@
+{
+  "status": "CHECKED_TWO_FULL_RAW_SHA_REPLAY_VERIFIED_PARKED_B_CACHES_REMOVED",
+  "time_utc": "2026-11-05T19:45:08.642189+00:00",
+  "records": [
+    {
+      "path": "work/6600_original_nine_flat_B_unit_prefix_residual.bin",
+      "bytes": 394117783,
+      "sha256": "05ca65054e2cc7daccd878312e9dcd1fe9abd38afa7185558b99748c0f761cd1",
+      "retained_parent": "work/6594_original_nine_flat_B_source.bin",
+      "retained_parent_sha256": "9f60be41eb4d633281a7e639f5a944652e2471d48119e0d702315dfbf97d8031",
+      "literal_pivots": "work/6600_original_nine_flat_B_unit_prefix_pivots.txt",
+      "literal_pivots_sha256": "6a33afa00f3cca8be217445a730c26b6117e554c2e934c94e1344ddd4b02212e",
+      "full_raw_exact_replay_proof": "work/6605_exact_replay_match.json",
+      "regenerate_argv": [
+        "work/6600_two_parameter_unit_prefix",
+        "work/6594_original_nine_flat_B_source.bin",
+        "work/6600_original_nine_flat_B_unit_prefix_restored",
+        "240",
+        "work/6600_original_nine_flat_B_unit_prefix_pivots.txt"
+      ],
+      "reason": "Parked superseded conditional-B exploratory branch. Entire original raw byte SHA verified by prescribed exact replay (6605historicalfullbyteequality,6974freshSHAwithoutlargeoutput). Parents and all literal pivots/sourcecode preserved. No frozen code/input reference."
+    },
+    {
+      "path": "work/6693_global_B_nine_unit_prefix_residual.bin",
+      "bytes": 415263464,
+      "sha256": "4c35cc8d7093ecbe6ea653bafc5abbd73b9f2bfbc532dba0e7cb996405455c62",
+      "retained_parent": "work/6601_original_nine_flat_B_known_unit_prefix_residual.bin",
+      "retained_parent_sha256": "9ce9df7fc57d52ca3f92a8590b0d5f04279e97ba1f3d22442045ddab4989ecfd",
+      "literal_pivots": "work/6693_global_B_nine_unit_prefix_pivots.txt",
+      "literal_pivots_sha256": "7ef58f540ce7a41c4d7cc2fb111cc71398934344bb782d7e111c40e815eceac5",
+      "full_raw_exact_replay_proof": "work/6974_old_global_B_exact_SHA_replay_full_raw_sha.json",
+      "regenerate_argv": [
+        "work/6691_global_nine_known_AS_unit_prefix",
+        "work/6601_original_nine_flat_B_known_unit_prefix_residual.bin",
+        "work/6693_global_B_nine_unit_prefix_restored",
+        "240",
+        "work/6693_global_B_nine_unit_prefix_pivots.txt"
+      ],
+      "reason": "Parked superseded conditional-B exploratory branch. Entire original raw byte SHA verified by prescribed exact replay (6605historicalfullbyteequality,6974freshSHAwithoutlargeoutput). Parents and all literal pivots/sourcecode preserved. No frozen code/input reference."
+    }
+  ],
+  "total_bytes": 809381247,
+  "retained_current": "work/6954_after_failed_export_retry_factorized.bin.gz",
+  "retained_current_parent": "work/6919_actual_unknown_divisor_pivot_factorized.bin.gz",
+  "frozen_formal_witnesses_unchanged": true
+}

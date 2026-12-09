@@ -1,0 +1,40 @@
+{
+  "status": "PASS_EXPLICIT_RESONANT_FZERO_AS_FAMILY_ALL_CLOSED_FULL_ISOMORPHISM_AND_AUT",
+  "input_sha256": "02cd8e1ea8079b812309de535c0ee13cfc38f23340dc58b3273d238cf3e76727",
+  "scope": "Every closed member of the explicit primitive resonant fixed-point AS family, for fixed sqrt2 choice r and fixed scalar Nak sign: full graded isomorphism iff hprime^3=h^3, full Aut Gm x mu2 at every allowed h. For both r choices, (rprime,uprime)=(r,u) or (-r,1/u). Does not assert exhaustion of all closed original candidates.",
+  "fresh_actual_whole_tensor_actions_and_nonintersection": {
+    "status": "PASS_ALL_CLOSED_PRIMITIVE_FIXED_FAMILY_COMPLETE_NORMALIZER_ACTION_AND_DISJOINT_COMPONENTS",
+    "H_recovery_from_U4_unit_all_h_nonzero": true,
+    "actual_J_all12_coordinate_identity": "T_J*U_r(h)=h^7*U_{-r}(1/h)",
+    "actual_J_both256_tensor_identities_verified": true,
+    "actual_diagonal_both256_tensor_weight_identities_verified": true,
+    "diagonal_generator_action": "D(q),q^6=1: h->q^4*h,r fixed; W(hnew)=q^(-3)*D(q)^tensor4 W(h)",
+    "primitive_all12_diagonal_coordinate_weights_verified": true,
+    "g_tensor_eigenvalue_at_every_family_point": -1,
+    "opposite_r_families_disjoint_at_all_closed_parameters_proof_identities_verified": true,
+    "coefficient_difference_same_marked_h": [
+      "4*r*(h^3-1)/h",
+      "4*r*(h^3-1)/h^2"
+    ],
+    "U11_difference_when_h3_equals1": "128*r != 0",
+    "unreflected_point_stabilizer_polynomial_gcd": "gcd(q^6-1,q^4-1)=q^2-1",
+    "full_family_classification_requires_written_intrinsic_projection_normalizer_argument": true,
+    "seconds": 0.8305977779673412
+  },
+  "fixed_r_class_parameter": "u=h^3 in k* minus {delta,delta^2}",
+  "fixed_r_all_closed_isomorphism_iff": "uprime=u",
+  "both_r_choices_isomorphism_iff": "(rprime,uprime)=(r,u) or (-r,1/u)",
+  "all_closed_family_members_full_graded_Aut": "Gm x mu2",
+  "opposite_Nakayama_signs_nonisomorphic": true,
+  "all_closed_original_candidate_exhaustion": false,
+  "full_AS4_classification": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Only the explicit primitive fixed-point family and its opposite-r image.",
+    "All closed original candidate exhaustion and other component classification remain open.",
+    "Full AS4 classification, independent audit and novelty remain open."
+  ],
+  "seconds": 0.8367730749887414
+}

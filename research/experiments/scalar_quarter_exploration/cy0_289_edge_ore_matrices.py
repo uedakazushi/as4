@@ -1,0 +1,4 @@
+import json,sympy as s
+from pathlib import Path
+u=s.symbols('u:12');j=json.load(open('work/289_edge_multigraded.json'));eq=s.sympify(j['constraint']);sub={u[7]:s.solve(eq,u[7])[0]};Ac=s.Matrix(j['Ac']);Bc=s.Matrix(j['Bc']);Ad=s.Matrix(j['Ad']);Bd=s.Matrix(j['Bd']);M=(-Ac*Bc.inv()).applyfunc(s.cancel);N=(-Ad*Bd.inv()).applyfunc(s.cancel);prod=(M*N).applyfunc(lambda q:s.factor(q.subs(sub)));print('M*N',prod,flush=True);M=M.applyfunc(lambda q:s.factor(q.subs(sub)));N=N.applyfunc(lambda q:s.factor(q.subs(sub)));print('M',M,'N',N,flush=True)
+Path('work/289_edge_ore_matrices.json').write_text(json.dumps({'M':M.tolist(),'N':N.tolist(),'product':prod.tolist(),'detM':str(s.factor(M.det())),'constraint_chart':'u0!=0 for discovery; final identities must clear denominators and cover u0=0.'},indent=2,default=str)+'\n')

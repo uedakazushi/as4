@@ -1,0 +1,119 @@
+\clearpage
+\section{体積八分の一の非分解対角支持の全正則分類}
+\label{sec:cy-one-commutator-double-split-eighth-nonisotropic}
+残る外側の二点$s=t=\pm i/8$を解く。
+この範囲では全候補が正則であり、一般族の両端点も残る。
+
+\begin{theorem}\label{thm:cy-double-split-eighth-nonisotropic-complete}
+$\gamma=1/8$、非分解の対角支持の全AS正則代数は、一つの一パラメータ族と二つの孤立類である。
+$\sigma=i/8$, $k=1/64$とし、全代表で
+\[
+ \gamma=1/8,\quad x_9=x_{14}=\sigma,\quad x_{10}=1,\quad
+ x_{13}=k,\quad x_{11}=x_{12}=0
+ \tag{EN1}
+\]
+とする。一パラメータ族は、$z\in\Bbbk$の全域で
+\[
+ q=2\sigma+64z,\qquad y=\sigma+64z,\qquad
+ (x_0,\ldots,x_8)=(64y,64q,64q,64z,z,y,q,z,y/64)
+ \tag{EN2}
+\]
+である。二つの孤立類は
+\[
+ x_0=64\sigma,\quad x_4=\varepsilon,\quad x_5=\sigma,
+ \quad x_8=\sigma/64,\quad
+ x_1=x_2=x_3=x_6=x_7=0,\qquad\varepsilon=0,1
+ \tag{EN3}
+\]
+である。全てKoszulかつCYで、所要のHilbert級数と大域次元を持つ。
+族内の同型条件は$z'=z$または$z'=-z-i/256$であり、
+二孤立類は互いにも主族とも同型ではない。
+主族の全自己同型群は通常$\mathbb G_m$で、$z=-i/512$のみ$\mathbb G_m\times C_2$となる。
+孤立類の全自己同型群は、$\varepsilon=0$で$\mathbb G_m^2$、
+$\varepsilon=1$で$\mathbb G_m\times C_2$である。
+\end{theorem}
+
+\begin{proof}
+(EA7)の$H_k$で$s=t=\sigma$へ移す。
+(EA6)を$L=2\sigma$, $\kappa=64$で使い、$Q\ne0$, $B\ne0$なら$w=1$へ規格化する。
+第一チャートから(EN2)を得る。$Q=0$, $C\ne0$なら$G$でこの開集合へ移る。
+$B=C=0$なら$QR=0$であり、$Q\ne0$側では$R=D=0$、$E$だけが自由である。
+その非零係数を対角変換で1へ規格化すれば(EN3)となる。
+$R\ne0$側も$G$で移るので、この列挙は全候補を覆う。
+
+まず主族の$zq\ne0$を扱う。
+$\mathbb Q(i)[z,z^{-1},(256z+i)^{-1}]$の単元だけを用いる厳密消去から、
+二次双対の次元列$(1,4,6,4,1,0)$と相補次数の積対の行列式
+\[
+ \frac{1+i}{4096z^3},\qquad-\frac{i}{2048z^4},\qquad
+ \frac{1+i}{4096z^3}
+ \tag{EN4}
+\]
+を得る。双対生成元を$a,b,c,d$とし、次の二次元部分空間を置く。
+\[
+\begin{aligned}
+ J_0&=\langle a,b+c/8-d/8\rangle,&
+ J_1&=\langle d,a-64b-8ic\rangle,\\
+ J_2&=\langle d,a-64b+8c\rangle,&
+ J_3&=\langle a,b-ic/8+id/8\rangle.
+\end{aligned}
+\tag{EN5}
+\]
+$J_jE$の次元列は全て$(0,2,5,4,1,0)$であり、$aE,dE$は$(0,1,3,3,1,0)$である。
+両軸の右零化イデアルは自身である。
+各$J_jE$から表示した軸イデアルを除き、残る生成元を$x_j$とすると、
+\[
+ (aE:x_0)=J_1E,\quad(dE:x_1)=J_2E,\quad
+ (dE:x_2)=J_3E,\quad(aE:x_3)=J_0E.
+ \tag{EN6}
+\]
+これらの一次包含と全次数の次元等式は、一様な単元消去で確認した。
+
+さらに$J_1$または$J_3$を含む全三平面が生成する右イデアルを加える。
+対応する二つの欠落二次関係は
+\[
+ M_1=\begin{pmatrix}
+ 0&1&-8i&0\\0&0&-i/8&-i/8\\0&-i/8&0&1\\0&0&0&0
+ \end{pmatrix},\qquad
+ M_3=\begin{pmatrix}
+ 0&0&0&0\\1&0&-i/8&0\\-8i&-i/8&0&0\\0&-i/8&1&0
+ \end{pmatrix}.
+ \tag{EN7}
+\]
+両行列は階数二で、左核・右核は順に$(J_1,J_3)$と$(J_3,J_1)$である。
+従って前節と同じ議論で、全三平面イデアルの次元列は$(0,3,6,4,1,0)$となり、
+colonは一方の射影直線の族から他方の族へ移る。
+$0,aE,dE,J_0E,\ldots,J_3E,E_+$とこの二族はKoszul filtrationを成す。
+補題\ref{lem:finite-right-koszul-filtration}により、主族の$zq\ne0$はKoszulかつFrobeniusである。
+
+残る点は直接のPBW計算で扱える。
+主族の$z=0$および孤立類$\varepsilon=0$では$a<d<b<c$、
+孤立類$\varepsilon=1$では$b<c<a<d$がPBW順序を与える。
+六つの二次規則と四つの重なりを全て厳密に検証した。
+各点で双対は次元列$(1,4,6,4,1,0)$のFrobenius代数であり、
+非零積対の行列式も証明書に記録している。
+$q=0$の一点は次の実変換で$z=0$へ移るため、これで全域のAS正則CY性が従う。
+
+$G=\operatorname{diag}(1,-1,1,-1)S$とし、$N=T_{-64}G$と置く。
+全トップの等式は
+\[
+ (N\otimes N)F(z)(N\otimes N)^{\mathsf T}
+ =4096F(-z-i/256),\qquad N^2=-64I
+ \tag{EN8}
+\]
+である。$s=t=\sigma$と交差支持を保つ標識付き群の成分は対角成分と$G$成分のみである。
+主族では$B,C$が同時に零にならないので、対角成分で規格化を保つのは共通スカラーだけである。
+$G$成分の再規格化は$T_{-64}$で一意に決まり、(EN8)が全同型条件となる。
+その唯一の固定点が$z=-i/512$であり、自己同型群の記載を得る。
+孤立類は$B=C=0$という不変条件で主族と分離される。
+(EN3)の非零または零の残存係数も群作用で区別される。
+孤立類の代表では$G$成分が$y=\sigma$を$-\sigma$へ移すので固定しない。
+対角成分では$\varepsilon=0$に追加条件がなく二トーラスとなり、
+$\varepsilon=1$では比$\lambda$が$\lambda^2=1$を満たす。
+これが両孤立類の全自己同型群である。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_eighth\_nonisotropic.py}は、
+一般域の全単元計算、四周期colon、二つの射影直線族、三代表のPBW・Frobenius性、
+全トップの同型対合を厳密に検証する。
+これで対角二交差支持は三つの族と三つの孤立類として全分類された。

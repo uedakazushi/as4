@@ -1,0 +1,173 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Five independent quadrics in four variables whose saturated projective base has no linear equation. General geometry proved in manuscript; exact diagonal rank normal forms checked here.",
+  "three_variable_all_rank_cases": [
+    {
+      "multiplication_rank": 1,
+      "relations": [
+        "x*y",
+        "x*z",
+        "y**2",
+        "y*z",
+        "z**2"
+      ],
+      "groebner_basis": [
+        "x*y",
+        "x*z",
+        "y**2",
+        "y*z",
+        "z**2"
+      ],
+      "hilbert_0_to_6": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "global_conclusion": "all degrees >=2 have basis x^n"
+    },
+    {
+      "multiplication_rank": 2,
+      "relations": [
+        "x*y",
+        "x*z",
+        "y*z",
+        "z**2",
+        "x**2 - y**2"
+      ],
+      "groebner_basis": [
+        "x**2 - y**2",
+        "x*y",
+        "x*z",
+        "y**3",
+        "y*z",
+        "z**2"
+      ],
+      "hilbert_0_to_6": [
+        1,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "global_conclusion": "all cubic monomials vanish, hence all degrees >=3 vanish"
+    },
+    {
+      "multiplication_rank": 3,
+      "relations": [
+        "x*y",
+        "x*z",
+        "y*z",
+        "x**2 - y**2",
+        "x**2 - z**2"
+      ],
+      "groebner_basis": [
+        "x**2 - z**2",
+        "x*y",
+        "x*z",
+        "y**2 - z**2",
+        "y*z",
+        "z**3"
+      ],
+      "hilbert_0_to_6": [
+        1,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "global_conclusion": "all cubic monomials vanish, hence all degrees >=3 vanish"
+    }
+  ],
+  "sharp_examples": [
+    {
+      "name": "line_plus_two_points",
+      "relations": [
+        "a*c",
+        "a*d",
+        "b*c",
+        "b*d",
+        "c*d"
+      ],
+      "hilbert_0_to_6": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "four_points_nonsaturated",
+      "relations": [
+        "a*c",
+        "a*d",
+        "b*c",
+        "b*d",
+        "-a*b + c*d"
+      ],
+      "hilbert_0_to_6": [
+        1,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "five_general_points",
+      "relations": [
+        "-a*b + a*c",
+        "-a*b + a*d",
+        "-a*b + b*c",
+        "-a*b + b*d",
+        "-a*b + c*d"
+      ],
+      "hilbert_0_to_6": [
+        1,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "name": "five_points_four_coplanar",
+      "relations": [
+        "-a*b + a*c",
+        "a*d",
+        "-a*b + b*c",
+        "b*d",
+        "c*d"
+      ],
+      "hilbert_0_to_6": [
+        1,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    }
+  ],
+  "limitations": [
+    "The nondegenerate saturated base hypothesis is essential and is not proved for every scalar quarter-turn c1 target.",
+    "These commutative ideals and Hilbert calculations do not assert existence or regularity of AS algebras.",
+    "Independent audit and global classification remain incomplete."
+  ]
+}

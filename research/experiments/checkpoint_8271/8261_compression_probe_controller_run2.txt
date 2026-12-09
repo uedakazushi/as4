@@ -1,0 +1,9 @@
+BOUNDED_PREFIX_CODEC_MEASURED 9 27 119457189 160640 14.537836167030036
+BOUNDED_PREFIX_CODEC_MEASURED 9 28 119458579 308096 14.031581852992531
+BOUNDED_PREFIX_CODEC_MEASURED 11 27 117745082 170880 31.656286464014556
+BOUNDED_PREFIX_CODEC_MEASURED 11 28 117745799 318336 32.56194942997536
+Traceback (most recent call last):
+  File "/workspace/as4/work/8261_probe_bounded_prefix_compression.py", line 26, in <module>
+    q.kill();os.wait4(q.pid,0);raise RuntimeError('bounded codec probe 100sec')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: bounded codec probe 100sec

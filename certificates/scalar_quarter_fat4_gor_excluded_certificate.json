@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "scope": "Every scalar +/-iI,c0,nondegenerate Gorenstein embeddingdimension2 length4 base candidate excluded.",
+  "primitive_kernel_dimension": 18,
+  "distinct_nonzero_pfaffian_generators": 446,
+  "exact_cas_replays": [
+    {
+      "case": "v0v5one",
+      "singular_version": "4.4.1",
+      "script_sha256": "4fa2c9932a769adece0cddd1fc25f0172058be0c80cf0163962b62a0b93af014",
+      "script": "certificates/fat4_edim2_splitgor_elimination/v0v5one.sing",
+      "substitutions": {
+        "0": "1",
+        "5": "1",
+        "2": "0",
+        "8": "0",
+        "9": "0",
+        "10": "0",
+        "6": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v0v1one",
+      "singular_version": "4.4.1",
+      "script_sha256": "7cda4fb694ab6432770b2b4c76849ca9a970d9a35110acafde89e19bb3d97aa8",
+      "script": "certificates/fat4_edim2_splitgor_elimination/v0v1one.sing",
+      "substitutions": {
+        "0": "1",
+        "5": "0",
+        "1": "1",
+        "2": "0",
+        "8": "0",
+        "9": "0",
+        "10": "0",
+        "3": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v5only",
+      "singular_version": "4.4.1",
+      "script_sha256": "2609d9cd42229a72fb486c10cb4e123a7074c860e2986c1885c7dd8469edb175",
+      "script": "certificates/fat4_edim2_splitgor_elimination/v5only.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "5": "1",
+        "6": "0",
+        "7": "0",
+        "16": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v0only",
+      "singular_version": "4.4.1",
+      "script_sha256": "45257d16f2e3b9fc84fd21fbca62afdc8c456ea1cdaf5663cb78637ef0c5db5d",
+      "script": "certificates/fat4_edim2_splitgor_elimination/v0only.sing",
+      "substitutions": {
+        "0": "1",
+        "5": "0",
+        "1": "0",
+        "2": "0",
+        "8": "0",
+        "9": "0",
+        "10": "0"
+      },
+      "unit": false,
+      "targets": [
+        "v6",
+        "v7",
+        "v3",
+        "v11",
+        "v16",
+        "v14",
+        "v4",
+        "-v12*v17 + v13**2",
+        "h*v12*v15 + 1"
+      ]
+    },
+    {
+      "case": "allzero_base",
+      "singular_version": "4.4.1",
+      "script_sha256": "8b9e998032b462d62ed7a29ce92c8e59422025e46342ba6fe3922d1c5913de66",
+      "script": "certificates/fat4_edim2_splitgor_elimination/allzero_base.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "5": "0",
+        "6": "v2/2 - 1",
+        "7": "v3/2 - 1"
+      },
+      "unit": false,
+      "targets": [
+        "-v11 - v12 + v2",
+        "-v11 - v12 + v3",
+        "-v12 + v8",
+        "-v11 + v9",
+        "v11 - 2*v12**2 + 5*v12 - 2",
+        "2*v12**4 - 8*v12**3 + 8*v12**2 - 1"
+      ]
+    },
+    {
+      "case": "allzero_normal",
+      "singular_version": "4.4.1",
+      "script_sha256": "f6982073bad744ab0de6de4f94c1081b6d4d189547c7b8545616fbccec916e6d",
+      "script": "certificates/fat4_edim2_splitgor_elimination/allzero_normal.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "5": "0",
+        "6": "v2/2 - 1",
+        "7": "v3/2 - 1",
+        "10": "0",
+        "13": "0",
+        "16": "0",
+        "15": "0"
+      },
+      "unit": false,
+      "targets": [
+        "-v11 - v12 + v2",
+        "-v11 - v12 + v3",
+        "-v12 + v8",
+        "-v11 + v9",
+        "v11 - 2*v12**2 + 5*v12 - 2",
+        "2*v12**4 - 8*v12**3 + 8*v12**2 - 1",
+        "v11*v4 + v12*v4 + v14 - v4"
+      ]
+    }
+  ],
+  "cubic_obstructions": [
+    {
+      "point": "v0=v12=v15=1,otherzero",
+      "exact_rank": 42,
+      "degree3_dimension": 22
+    },
+    {
+      "family": "Four roots of2x4-8x3+8x\u00b2-1,arbitrarybeta",
+      "exact_function_field_rank": 42,
+      "uniform_degree3_dimension_lower_bound": 22,
+      "coefficient_field": "QQ(i,x)(beta)",
+      "all_roots": "Irreducibility overQQ(i) supplies allfour embeddings fixing i."
+    }
+  ],
+  "SS_Pfaffian_last_family_factor": "-4*v12**3 + 16*v12**2 - 20*v12 + 6",
+  "limitations": [
+    "Exact elimination depends on Singular4.4.1 replay,not expanded multipliers.",
+    "Degenerate/empty/positivebase geometries,independent audit,novelty search,and global classification remain open."
+  ]
+}

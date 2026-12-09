@@ -1,0 +1,13 @@
+from pathlib import Path
+s=Path('work/4731_source_rank_gzip_unit_engine.cpp').read_text()
+s=s.replace('magic!=0x4153344A&&magic!=0x4153344B','magic!=0x4153344A&&magic!=0x4153344B&&magic!=0x41533458')
+s=s.replace('uint32_t m=r32(f);if(magic==0x4153344A)', 'uint32_t m=r32(f),m1=0,m2=0;if(magic==0x41533458){m1=r32(f);m2=r32(f);}if(magic==0x4153344A)')
+s=s.replace('ulong exp[3]={m&255,(m>>8)&255,(m>>16)&255};','ulong exp[3]={magic==0x41533458?m:m&255,magic==0x41533458?m1:(m>>8)&255,magic==0x41533458?m2:(m>>16)&255};')
+s=s.replace('if(terms>initialterms+initialterms/4)','if(terms>100000000ULL)')
+s=s.replace('bytes>1500000000ULL||gzoffset(state)>350000000','bytes>6000000000ULL||gzoffset(state)>800000000')
+s=s.replace('w32(0x4153344B);w32(0);w32(active);w32(0);','w32(0x41533458);w32(0);w32(active);w32(0);')
+a='if(e[0]>=256||e[1]>=256||e[2]>=256)throw std::runtime_error("source state exponent overflow");w32(e[0]|(e[1]<<8)|(e[2]<<16));';b='if(e[0]>UINT32_MAX||e[1]>UINT32_MAX||e[2]>UINT32_MAX)throw std::runtime_error("full32 source exponent overflow");w32(e[0]);w32(e[1]);w32(e[2]);';assert s.count(a)==1;s=s.replace(a,b)
+s=s.replace('std::cout<<"SOURCE_ONLY_ROW_COLUMN_CONTENTS_READY "','std::cout<<"SOURCE_ONLY_ROW_COLUMN_CONTENTS_READY_FULL32_OUTPUT "')
+Path('work/4733_source_rank_long_unit_engine.cpp').write_text(s)
+p=Path('work/4731_source_rank_controls.py').read_text().replace('4731_source_rank_gzip_unit_engine','4733_source_rank_long_unit_engine').replace('4731_control_','4733_control_').replace('4731_source_rank_controls.json','4733_source_rank_controls.json');Path('work/4733_source_rank_controls.py').write_text(p)
+p=Path('work/4732_gzip_rank_state_restart_control.py').read_text().replace('4731_source_rank_gzip_unit_engine','4733_source_rank_long_unit_engine').replace('4731_control_rank2','4733_control_rank2').replace('4732_resume_control','4733_resume_control').replace('4732_gzip_rank_state_restart_control.json','4733_gzip_rank_state_restart_control.json');Path('work/4733_gzip_rank_state_restart_control.py').write_text(p)

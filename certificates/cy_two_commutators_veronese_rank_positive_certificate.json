@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scope": "All three Veronese extensions with residual C-rank 1 or 2 are excluded.",
+  "binary_cubic_Gram_obstruction": {
+    "identity": "rank(gamma*J4-Y^T*A^-1*Y)<=1 and gamma!=0 imply Y*J4*Y^T=gamma*A.",
+    "contradiction": "First row minors force x1=x2=0; then the (0,2) entry is gamma/8 but must be gamma/2."
+  },
+  "V_rank2": "gamma=0; rank-one Gram in nondegenerate dimension 4 forces column rank <=2, hence an actual binary square.",
+  "V_rank1_zero": "c wedge d branch uses the same Gram proof; c wedge L branch gives a quotient k<c,d>/(c^2).",
+  "V_rank1_nonzero": "rank-one zero-diagonal rows force gamma=x6=x8=x9=x10=0; actual a^2 modulo a wedge c.",
+  "limitations": [
+    "The two residual C-rank-zero Veronese candidates remain.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

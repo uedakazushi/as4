@@ -1,0 +1,171 @@
+{
+  "status": "LOW_DEGREE_FINITE_PROPOSALS_QQ_RECONSTRUCTED_AND_INDEPENDENT_ALL_SOURCE_ANCHOR_ZZ_CHECKED_FULL_AUGMENTED_PENDING",
+  "actual_frame_all_values_independently_match_finite_point": true,
+  "records": [
+    {
+      "candidate_index": 0,
+      "support": 6,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 0
+        },
+        {
+          "degree": 2,
+          "samples": 13,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 0,
+        "rows": [
+          16847104,
+          33620224,
+          34607104,
+          68736323584,
+          1099530502144,
+          17592203870224
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236
+        ],
+        "degree": 2,
+        "coefficients": [
+          "2",
+          "1",
+          "-k",
+          "1",
+          "-2*k*tau",
+          "2"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 5,
+        "all_actual_augmented_columns_checked": false
+      }
+    },
+    {
+      "candidate_index": 1,
+      "support": 8,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 0
+        },
+        {
+          "degree": 2,
+          "samples": 12,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 1,
+        "rows": [
+          17826049,
+          269488384,
+          286261504,
+          68737302529,
+          68988964864,
+          69005737984,
+          1099530502144,
+          17592203870224
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256
+        ],
+        "degree": 2,
+        "coefficients": [
+          "4*tau",
+          "-4*tau",
+          "-2*tau",
+          "2*tau",
+          "-2*tau",
+          "-tau",
+          "4*k*tau",
+          "-4"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 7,
+        "all_actual_augmented_columns_checked": false
+      }
+    },
+    {
+      "candidate_index": 2,
+      "support": 10,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 2,
+        "rows": [
+          16847104,
+          17826049,
+          33620224,
+          34607104,
+          269488384,
+          286261504,
+          68736323584,
+          68737302529,
+          68988964864,
+          69005737984
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256,
+          257,
+          258
+        ],
+        "degree": 1,
+        "coefficients": [
+          "4",
+          "4*tau",
+          "2",
+          "-2*k",
+          "-4*tau",
+          "-2*tau",
+          "2",
+          "2*tau",
+          "-2*tau",
+          "-tau"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 9,
+        "all_actual_augmented_columns_checked": false
+      }
+    }
+  ],
+  "seconds": 0.30800093500874937,
+  "scope": "Source-anchor proposals only. Need every actual source AND target integer row identity before projection or AS conclusion."
+}

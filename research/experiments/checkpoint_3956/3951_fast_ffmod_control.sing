@@ -1,0 +1,28 @@
+LIB "/workspace/as4/work/ff_fast/ffmodstd.lib";
+ring checks=0,(u,v,a,b,c),dp;
+list L=a+b,3,a*b-c,0,a+b;
+ideal old=0;
+for(int j=1;j<=size(L);j++){if(deg(L[j])>0){old=old+L[j];}}
+ideal fresh=ffFast_testlist(L);
+if(ncols(old)!=ncols(fresh)){print("ERROR_LIST_SIZE");quit;}
+for(int j=1;j<=ncols(old);j++){if(old[j]!=fresh[j]){print("ERROR_LIST_ENTRY");quit;}}
+ideal I=(a^2+b)*u+c*v,a*b*u^2+c^2;
+ideal expected=I;
+list values=2,3,5;
+for(int j=1;j<=ncols(expected);j++){for(int k=3;k<=5;k++){expected=subst(expected,var(k),number(values[k-2])^2);}}
+ideal actual=ffFast_evaluate(I,values,2,2);
+for(int j=1;j<=ncols(expected);j++){if(expected[j]!=actual[j]){print("ERROR_EVALUATION");quit;}}
+print("PASS_EXACT_HELPER_EQUIVALENCE");
+ring r=(0,a,b,c),(u,v),dp;
+short=0;
+ideal I=u^2+a*v-b,u*v-c;
+ideal proposed=ffmodStd(I);
+ideal raw=ideal(proposed);
+attrib(raw,"isSB",0);
+ideal H=std(raw);
+ideal RR=reduce(I,H);
+if(size(RR)!=0){print("ERROR_FORWARD_INCLUSION");quit;}
+print("CONTROL_DIM="+string(dim(H)));
+print("CONTROL_LENGTH="+string(vdim(H)));
+print("CONTROL_DONE");
+quit;

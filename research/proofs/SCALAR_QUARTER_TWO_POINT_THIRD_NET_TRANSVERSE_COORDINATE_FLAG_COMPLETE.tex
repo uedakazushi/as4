@@ -1,0 +1,174 @@
+\clearpage
+\section{第三平面型の横断座標旗の完全分類}
+\label{sec:scalar-quarter-two-point-third-net-transverse-coordinate-flag-complete}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-transverse-coordinate-flag-complete}
+中山自己同型が $\pm iI$、実交換子次元が一、基点集合が有限で被約支持が正確に二点であるとする。
+平面 $a=0$ への制限を $N_3=\langle bc,cd,d^2\rangle$、
+$U\cap aV=\langle ac,ad\rangle$ とすると、全グラフは
+\[
+ V(t,u,v,w,x,y)=\langle ac,ad,bc+ta^2+uab,cd+va^2+wab,d^2+xa^2+yab\rangle.
+ \tag{Q3TC1}
+\]
+このグラフから正則な対象が生じ得る必要十分条件は
+\[
+ t=u=v=w=y=0,\qquad x\ne0.
+ \tag{Q3TC2}
+\]
+その全対象は正確に定理\ref{thm:scalar-quarter-two-point-third-net-ore-model-complete}の
+$O^{(2)}_{P,Q},O^{(1)}_h,O^{(0)}$ と係数共役であり、通常同型条件と全次数付き自己同型群も同定理のとおりである。
+条件 (Q3TC2) は対称射影から正則な対象が存在する条件であって、任意のトップ係数が正則であるという意味ではない。
+\end{theorem}
+\begin{proof}[全グラフと正規化]
+$ac,ad$ を使って三つのリフトからこれらの成分を除けば (Q3TC1) となる。
+平面外では $a=1$ として $c=d=0$ が強制されるので、追加の基点が存在する条件は
+\[
+ t+ub=v+wb=x+yb=0\quad\text{となる }b\in k\text{ の存在}
+ \tag{Q3TC3}
+\]
+である。以下では二点支持という仮定によりこの可能性を除く。
+
+$b\mapsto b+Xd+La$ は関係基底を戻すと
+\[
+ (t,u,v,w,x,y)\mapsto
+ (t+uL-Xv-XwL,\ u-Xw,\ v+wL,\ w,\ x+yL,\ y)
+ \tag{Q3TC4}
+\]
+と作用する。関係基底変換の行列式は一である。
+$a\mapsto\alpha a,b\mapsto\beta b,c\mapsto\gamma c$ は
+\[
+ (t,u,v,w,x,y)\mapsto
+ \left(\frac{\alpha^2t}{\beta\gamma},\frac{\alpha u}{\gamma},
+ \frac{\alpha^2v}{\gamma},\frac{\alpha\beta w}{\gamma},
+ \alpha^2x,\alpha\beta y\right).
+ \tag{Q3TC5}
+\]
+
+$w\ne0$ では $X=u/w,L=-v/w$ として $u=v=0$ とし、倍率で $w=1$ とできる。
+このとき (Q3TC3) から $(t,x)\ne(0,0)$ である。
+$x\ne0$ なら $\alpha^2x=1,\beta=1/\alpha,\gamma=1$ により $x=1$ とでき、$t,y$ は任意のままでよい。
+$x=0$ なら $t\ne0$ であり、$y=0$ では $\alpha^3t=1$、
+$y\ne0$ では $\alpha^3ty^2=1,\gamma=1/y,\beta=1/(\alpha y)$ とすればよい。
+従って全体は
+\[
+ V(t,0,0,1,1,y),\quad V(1,0,0,1,0,0),\quad V(1,0,0,1,0,1)
+ \tag{Q3TC6}
+\]
+で覆われる。
+
+$w=0,y\ne0$ では $L=-x/y$ として $x=0$ にする。
+$v\ne0$ ならさらに $X$ で $t=0$ とでき、
+$\alpha=1,\beta=1/y,\gamma=v$ により $V(0,u,1,0,0,1)$ へ帰着する。
+$v=0$ なら (Q3TC3) によって $t\ne0$ である。
+$u=0$ では $\alpha=1,\beta=1/y,\gamma=ty$ とし、
+$u\ne0$ では $\alpha^2=u/(yt),\beta=1/(\alpha y),\gamma=\alpha u$ とすればよい。
+従ってこの全体は
+\[
+ V(0,u,1,0,0,1),\quad V(1,0,0,0,0,1),\quad V(1,1,0,0,0,1)
+ \tag{Q3TC7}
+\]
+で覆われる。必要な二乗根・三乗根は標数零の代数閉体に存在する。
+残る $w=y=0$ は後で平面を変えて処理する。
+\end{proof}
+
+\begin{proof}[残る六族の全係数]
+(Q3TC6),(Q3TC7) の順に全核と小行列式は
+\[
+\begin{array}{c|r|r|l|r}
+ \text{族}&\dim\ker M&\det N_*&\det M_*&\text{非零八次 Pfaffian 数}\\\hline
+ V(t,0,0,1,1,y)&4&1&2i&54\\
+ V(1,0,0,1,0,0)&5&1&2-2i&\text{不要}\\
+ V(1,0,0,1,0,1)&5&2&(1+i)/2&\text{不要}\\
+ V(0,u,1,0,0,1)&7&4&-(1+i)/32&164\\
+ V(1,0,0,0,0,1)&7&8&-(1+i)/32&122\\
+ V(1,1,0,0,0,1)&7&16&-(1+i)/32&140
+\end{array}\tag{Q3TC8}
+\]
+となる。全て $MN^{\mathsf T}=0$ を満たし、小行列式は定数非零である。
+従って一族目は全 $t,y$、四族目は全 $u$ に有効であり、追加の特殊値はない。
+二、三族目では必要な六三次式 $H_j$ が恒等的に零となる。
+一、五、六族目では、全ての $H_j^2$ が八次 Pfaffian イデアル $I$ に属する。
+これで五族が全排除される。
+
+四族目では定数可逆な変換で実係数の位相補正済み核係数
+$\xi_0,\ldots,\xi_6$ を取り、零始まりの添字で
+\[
+ H_0^2,H_1^2,H_2^3,H_3^3,H_4^2\in I
+ \tag{Q3TC9}
+\]
+を検証する。さらに
+\[
+ \begin{aligned}
+ g&=(\xi_0,\xi_1,\xi_2,\xi_3,\xi_4+\xi_5,\xi_6,u),\\
+ e&=(2,2,1,2,2,2,3),\qquad (g_jH_5)^{e_j}\in I
+ \end{aligned}\tag{Q3TC10}
+\]
+である。必要な $H_5\ne0$ は全ての $g_j=0$ を強制する。
+その代入後で $H_5=8\xi_5^3$ なので、全体の定数倍を除いて
+\[
+ u=0,\qquad (\xi_0,\ldots,\xi_6)=(0,0,0,0,-1,1,0)
+ \tag{Q3TC11}
+\]
+とできる。この唯一の候補の全十一関係列による厳密な Hilbert 関数は
+$1,4,10,20,37$ である。従って $\dim A_4=37>35$ となり、最後の族も排除される。
+以上は飽和イデアルの探索出力を前提とせず、30 個の明示的な所属恒等式で検証する。
+\end{proof}
+
+\begin{proof}[$w=y=x=0$ の平面変更]
+残る $V(t,u,v,0,x,0)$ を考える。
+まず $x=0$ とする。生成元を
+$a_{\mathrm{old}}=d,d_{\mathrm{old}}=a,c_{\mathrm{old}}=c-ud$ と置き換えると
+\[
+ U=\langle cd-ud^2,ad,bc+td^2,ac-uad+vd^2,a^2\rangle.
+ \tag{Q3TC12}
+\]
+$v\ne0$ では新しい平面 $a=0$ への制限は $N_3$ そのものであり、
+交差は $\langle a^2,ad\rangle$ である。
+従って定理\ref{thm:scalar-quarter-two-point-third-net-ad-square-flag-excluded}で排除される。
+$v=0$ では新しい平面への制限は二次元であり、交差は三次元となる。
+二点支持の平面二次式束を排除した定理
+\ref{thm:scalar-quarter-two-point-plane-pencil-excluded}を適用できる。
+この帰着でも有限二点支持の仮定を保持している。
+\end{proof}
+
+\begin{proof}[$w=y=0,x\ne0$ の二平方への帰着]
+倍率により $x=1$ とする。この操作は $t,u,v$ の零・非零を変えない。
+新しい生成元を使って
+\[
+ a_{\mathrm{old}}=(a+d)/2,\quad d_{\mathrm{old}}=(a-d)/2,\quad
+ c_{\mathrm{old}}=c+v(a-d)/2
+ \tag{Q3TC13}
+\]
+と置けば、関係基底を変えて
+\[
+ U=\langle a^2,d^2,ac,dc,bc+\lambda ab+\mu bd+pad\rangle,
+ \quad\lambda=(u+v)/2,\quad\mu=(u-v)/2,\quad p=t/2
+ \tag{Q3TC14}
+\]
+となる。全て可逆な生成元・関係基底変換である。
+さらに $c\mapsto c-\mu d$ とすると
+\[
+ U=\langle a^2,d^2,a(c-\mu d),dc,bc+\lambda ab+pad\rangle.
+ \tag{Q3TC15}
+\]
+新平面 $a=0$ への制限は $N_3$ で、平方旗の一次因子は $c-\mu d$ である。
+$\mu\ne0$ は定理\ref{thm:scalar-quarter-two-point-third-net-mixed-cd-square-flag-excluded}で全排除される。
+$\mu=0$ では $c\mapsto c-\lambda a$ により
+\[
+ \langle a^2,ac,bc+pad,cd-\lambda ad,d^2\rangle
+ \tag{Q3TC16}
+\]
+となる。これは定理\ref{thm:scalar-quarter-two-point-third-net-ac-square-flag-complete}の
+$G(p,0,-\lambda,0)$ である。
+同定理の全境界の証明により $\lambda\ne0$、および $\lambda=0,p\ne0$ は排除される。
+残る $\lambda=\mu=p=0$ はちょうど $t=u=v=0$ であり、
+対称射影は $\langle a^2,ac,bc,cd,d^2\rangle$ となる。
+これは既に全存在・通常同型条件・自己同型群まで分類した Ore 模型である。
+係数共役で両符号を扱い、定理を得る。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_}\\
+\texttt{transverse\_coordinate\_flag\_complete.py}。\par
+六完全核、30 所属恒等式、例外候補の $A_4=37$、全グラフ作用と全平面変更を確認する。
+有限二点支持の仮定は不可欠であり、除いたグラフには追加点または直線がある。
+独立監査と新規性調査、他の四つの平方非包含旗と全体分類は未完了である。

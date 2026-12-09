@@ -1,0 +1,99 @@
+{
+  "status": "PASS_COMPLEMENT_198_R_GRAPH_FULL16_UNIT_COVER",
+  "prime": 65537,
+  "graph": "r=(u-99)/70, u\u00b2-198u+1=0; complementary to u=delta\u00b3",
+  "radicand_units": {
+    "Y": {
+      "norm": [
+        3914,
+        18729
+      ],
+      "bezout_norm": [
+        11716,
+        31457
+      ],
+      "bezout_modulus": [
+        19477
+      ]
+    },
+    "eta": {
+      "norm": [
+        28140,
+        41322
+      ],
+      "bezout_norm": [
+        53054,
+        63810
+      ],
+      "bezout_modulus": [
+        58838
+      ]
+    },
+    "aux": {
+      "norm": [
+        14456,
+        48464
+      ],
+      "bezout_norm": [
+        21206,
+        55896
+      ],
+      "bezout_modulus": [
+        28151
+      ]
+    }
+  },
+  "rank_units": {
+    "distinct_points_2_4": {
+      "selected_minor": {
+        "label": "distinct_points_2_4",
+        "rows": [
+          0,
+          1
+        ],
+        "columns": [
+          0,
+          1
+        ],
+        "full32_norm_mod_p": 16775
+      },
+      "norm": [
+        32088,
+        51135
+      ],
+      "bezout_norm": [
+        51868,
+        32043
+      ],
+      "bezout_modulus": [
+        37269
+      ]
+    },
+    "distinct_points_3_5": {
+      "selected_minor": {
+        "label": "distinct_points_3_5",
+        "rows": [
+          0,
+          1
+        ],
+        "columns": [
+          0,
+          1
+        ],
+        "full32_norm_mod_p": 16775
+      },
+      "norm": [
+        32088,
+        51135
+      ],
+      "bezout_norm": [
+        51868,
+        32043
+      ],
+      "bezout_modulus": [
+        37269
+      ]
+    }
+  },
+  "seconds": 0.20999480000000403
+}

@@ -1,0 +1,172 @@
+\clearpage
+\section{三変数二次式束による還元と一点肥厚ネットの完了}
+\begin{lemma}\label{lem:scalar-quarter-basepointfree-ternary-four-quadrics}
+三次元空間 $E=\langle a,c,d\rangle$ 上の四次元二次式空間 $Q$ が
+$\mathbf P(E^*)$ に基点を持たないとする。線形変換によって $Q$ は次のいずれかになる。
+\[
+\begin{array}{c|l}
+ G&ac,ad,cd,a^2+c^2+d^2\\
+ J& a^2,c^2,d^2,a(c+d)\\
+ K& a^2,ac,d^2,ad-c^2\\
+ S& a^2,c^2,cd,d^2
+\end{array}\tag{Q1FC-1}
+\]
+\end{lemma}
+\begin{proof}
+自然な対合での零化空間 $Q^\perp$ は対称 $3\times3$ 行列の二次元束である。
+基点における評価は階数一行列 $vv^t$ に対応する。
+従って仮定は、この束に非零の階数一行列がないことと同値である。
+
+束に可逆行列 $B$ がある場合を考える。他の生成元を $C$ とすれば、
+$B^{-1}C$ は非退化対称形式 $B$ に関して自己共役である。
+異なる固有値の一般固有空間は直交する。
+ある固有値の Jordan ブロックが二個以上なら、その固有値における束の行列の核は二次元以上で、
+非零の階数一行列を与えてしまう。従って固有値ごとにブロックは一個である。
+一つの巡回 Jordan ブロック上では、自己共役性に適合する非退化対称形式は
+反対角の標準形式に可逆な Jordan 多項式を掛けたものである。
+その単元多項式の平方根を $k[N]/(N^m)$ 内で取って基底を変えれば、標準反対角形式にできる。
+平方根は非零定数項の平方根を選び、残る冪零項を有限の二項展開で処理して得られる。
+従って相異なる三固有値、二重固有値の一ブロックと単純固有値、三重固有値の一ブロック、
+という三型に尽きる。
+束の二生成元の変換は固有値に分数線形変換として作用し、高々三つの相異なる固有値の位置を正規化できる。
+これが $G,J,K$ の三型である。
+
+束が恒等的に特異の場合を考える。その一般階数は二である。
+随伴行列は階数一の対称行列であり、$k[s,t]$ 上の原始的な斉次核ベクトル $v$ を用いて
+$\operatorname{adj}(sB+tC)=fvv^t$ と書ける。
+原始性と一意分解性から $f\in k[s,t]$ である。
+随伴行列の次数が二なので $\deg v=0,1$ のいずれかである。
+次数零なら共通核を割った二変数対称行列束を得るが、その行列式の根で階数一の非零行列が生じる。
+従って次数一である。原始性から二つの係数ベクトルは独立なので、$v=(s,t,0)^t$ とできる。
+対称一次行列に $(s,t,0)^t$ を掛けて係数を比較すると、その左上 $2\times2$ 部分は零で、
+残りの二つの非対角成分は $ht,-hs$ となる。ここで $h\ne0$ である。
+右下成分は第三基底ベクトルへの第一・第二基底ベクトルの加算で消せる。
+これが $S$ の型である。
+
+表示した四型の双対行列束は、それぞれ
+\[
+ \operatorname{diag}(s,t,-s-t),\quad
+ \begin{pmatrix}0&s&-s\\s&0&t\\-s&t&0\end{pmatrix},\quad
+ \begin{pmatrix}0&0&s\\0&s&t\\s&t&0\end{pmatrix},\quad
+ \begin{pmatrix}0&s&t\\s&0&0\\t&0&0\end{pmatrix}.
+\]
+行列式は $-st(s+t),-2s^2t,-s^3,0$ であり、いずれにも非零の階数一行列はない。
+前述の分類で各型の代表を与えている。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-one-point-fat-net-complete}
+中山自己同型が $\pm iI$、実交換子次元が一である AS 正則代数の対称射影は
+\[
+ U=k(b\ell)\oplus Q,\qquad
+ 0\ne\ell\in E,\quad \dim E=3,\quad b\notin E,
+\]
+という形にならない。ただし $Q\subset\operatorname{Sym}^2E$ は四次元かつ基点を持たないとする。
+また有限一点支持の平面ネット $\langle c^2,cd,d^2\rangle$ の全持ち上げは排除される。
+\end{theorem}
+\begin{proof}
+$Q$ の基点がないので、$U$ の被約基点は $b$ 点だけである。
+前補題の四型に移す。各型を保つ次の変換だけで、必要な $\ell$ を網羅できる。
+$S$ では $a$ のスカラー変換と $\langle c,d\rangle$ 上の $\mathrm{GL}_2$、
+$K$ では
+\[
+ a\mapsto Aa,\qquad c\mapsto Bc+La,\qquad d\mapsto B^2d/A
+\]
+を使う。$J$ では $a\mapsto Aa,c\mapsto Bc,d\mapsto Bd$ と $c,d$ の交換を使う。
+$G$ では $a,c,d$ の置換と独立な符号変更を使う。
+従って次の表示で全てを覆う。
+\[
+\begin{array}{c|l}
+ S&a,\ c,\ a+c\\
+ K&a,\ d,\ c,\ c+d,\ a+d\\
+ J&a,\ c+td,\ a+c+td\quad(t\in k)\\
+ G&a,\ a+c+d,\ a+pc\ (p\ne0),\
+ a+pc+qd\ (pq(p^2-q^2)\ne0)
+\end{array}\tag{Q1FC-2}
+\]
+最後の行では、三係数が非零でその平方が全て等しい場合は $a+c+d$ に移る。
+それ以外は、平方の異なる二係数を $c,d$ の位置に置ける。
+零係数が一個の場合は $a+pc$、二個の場合は $a$ に移る。
+他の三行は表示した三角変換とスカラー変換から直接従う。
+
+まず既存の排除へ帰着する位置を取り除く。
+\[
+ (S,c),\ (K,a),\ (J,a),\ (J,c+d),\ (G,a)
+\]
+では、支持平面 $\ell=0$ に対して $\dim(U\cap\ell V)\ge3$ であり、
+定理\ref{thm:scalar-quarter-one-point-plane-pencil-excluded}に反する。
+例えば $(J,c+d)$ では $b(c+d),a(c+d),c^2-d^2$ がその交差に入る。
+また
+\[
+ (S,a),\ (K,d),\ (J,c),\ (G,a+c+d)
+\]
+では $b\ell,\ell^2\in U$、$\dim(U\cap\ell V)=2$ であり、
+平面制限は二変数の二次式空間全体である。
+前節までの平方旗の全排除を適用できる。
+
+残りの全巡回核の検証結果を示す。一般の $J$ の二族では $t\notin\{0,1,-1\}$ とする。
+\[
+\begin{array}{c|c|c|c|c}
+ Q&\ell&\dim\ker M&\det N_{\rm piv}&\det M_{\rm piv}\\\hline
+ K&c&5&6&24-24i\\
+ K&c+d&4&12&-192\\
+ K&a+d&4&6&-192i\\
+ S&a+c&4&1&-128\\
+ J&c+td&4&-t^2&128it^2(t-1)^3(t+1)\\
+ J&a+c+td&4&-t^2(t-1)&128t^2(t-1)^3(t+1)\\
+ G&a+pc+qd&4&q(p-q)(p+q)&-4ipq^2(p-q)(p+q)\\
+ J&c-d&5&3&-384i\\
+ J&a+c&4&1&128\\
+ J&a+c+d&5&1&-128\\
+ J&a+c-d&5&9&384\\
+ G&a+pc&5&p^2&(1-i)p^4/2
+\end{array}\tag{Q1FC-3}
+\]
+全ての小行列式は指定領域で非零である。
+五次元核を持つ五行では全核上で $H=0$ となり、非退化条件に反する。
+
+四次元核を持つ七行では、さらに直接の二閉路がある。
+各核の座標を $z_0,\ldots,z_3$ とし、$U$ の第一基底元を $b\ell$ とする。
+$F_R$ の二つの列は
+\[
+ ((F_R)_0\ (F_R)_j)=(\ell\otimes m\quad m\otimes\ell)B
+\tag{Q1FC-4}
+\]
+と書ける。証明書の多項式行列 $B$ とその行列式は次の表に従う。
+ここで $m_t=(t+1)a+(t-1)c+t(1-t)d$ と置く。
+\[
+\begin{array}{c|c|l|c|c|c}
+ Q&\ell&m&j&h&\det B/h^2\\\hline
+ K&c+d&-a+c-d&8&z_3&-8i\\
+ K&a+d&a-d&5&z_3&2i\\
+ S&a+c&a-c&5&z_3&2i\\
+ J&c+td&c-td&8&z_3&-2i\\
+ J&a+c+td&m_t&5&z_3&2i\\
+ G&a+pc+qd&pqa+qc+pd&5&z_3&8i\\
+ J&a+c&a-c&5&z_2&2i
+\end{array}\tag{Q1FC-5}
+\]
+列番号は零から数える。
+$h=0$ とすると、トップの係数行列の $b\ell$ に対応する行が全て零になることも厳密に確認される。
+これは実対称射影が五次元の $U$ 全体であることに反するので、$h\ne0$ である。
+表の $\ell,m$ は指定領域で非零であり、$B$ は可逆だから
+$\ell m=m\ell=0$ という実関係を得る。
+補題\ref{lem:no-relation-path}により全七行が排除される。
+以上で全型・全係数を覆った。負符号は複素共役で従う。
+
+最後に平面ネットの結論を示す。
+$\overline U=\operatorname{Sym}^2\langle c,d\rangle$、$U\cap aV=aW$ とすると、$\dim W=2$ である。
+$a\in W$ の二旗は定理\ref{thm:scalar-quarter-one-point-edim2-length5-excluded}までで排除済みである。
+$a\notin W$ では、平面ネットを保つ群と $a$ 方向への平行移動により
+$W=\langle c,d\rangle$ または $\langle b,c\rangle$ にできる。
+前者は定理\ref{thm:scalar-quarter-one-point-fat-net-transverse-cd-excluded}で排除された。
+後者では $U=kab\oplus Q$、$Q\subset k[a,c,d]_2$ である。
+$Q$ の射影的零点があれば $b=0$ において元の $U$ の追加の基点になるので、$Q$ は基点を持たない。
+従って本定理を適用でき、最後の旗も排除される。
+\end{proof}
+
+検証器は
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_fat\_net\_complete.py}
+である。十二の全核、五つの恒等的退化、七つの一様な実二閉路、
+四つの双対束、安定化変換、既存定理へ帰着する全特殊位置を検証する。
+束の網羅性には前補題の対称 Jordan 形と原始随伴行列の議論を使う。
+残る五つの一点平面ネット、独立監査、新規性確認および全体分類は未完了である。

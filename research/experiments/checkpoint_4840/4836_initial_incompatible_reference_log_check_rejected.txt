@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/4836_dense_source_rank_controls.py", line 26, in <module>
+    data=[Path(out+suffix).read_bytes() for out in paths];assert data[0]==data[1]==data[2],('PARALLEL_SEQUENCE_MISMATCH',rank,suffix)
+                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('PARALLEL_SEQUENCE_MISMATCH', 3, '_operations.txt')

@@ -1,0 +1,49 @@
+{
+  "status": "PASS_ENTIRE_FIRST_I_TZERO_ALL_CLOSED_AS_CLASSIFICATION_AND_EXISTENCE_IFF_DELTA_NONZERO",
+  "compact_D_weights": [
+    0,
+    5,
+    2,
+    1,
+    3,
+    4,
+    1,
+    0,
+    5,
+    2,
+    4,
+    3
+  ],
+  "all792_global_kernel_D_covariances": true,
+  "all_frame_D_covariances": true,
+  "all256_real_and_imag_global_J_tensor_identities": true,
+  "reflection_squared_identity_on_all12_compact_coordinates": true,
+  "reflection_preserves_original_P_exactly": true,
+  "D_transforms_P_by_q_cubed": true,
+  "compact_free_rows_identity_all_closed": true,
+  "marked_cubic_discriminant_equals_Delta": true,
+  "marked_root_alpha_remainder_degree_at_most_two_with_constant_minus5": true,
+  "diagonal_Delta_factorization": "(n-3)^3(n+1)",
+  "xy_one_Delta_factorization": "-4(q+1)^2/q",
+  "Delta_xy_and_diagonal_zero_locus_preserved_by_full_finite_group": true,
+  "full_isomorphism_test": "12 explicit projective actions D(q) or D(q)J, q^6=1",
+  "AS_existence_iff": "Delta(x,y)!=0",
+  "all_Punitrank6_geometric_candidates_on_Delta_unit_are_Koszul_AS": true,
+  "closed_candidate_atlas": [
+    "xy=1 parent finite models",
+    "x³=y³ normalized diagonal parent models",
+    "U Sunit quadratic orbit surface",
+    "U Szero K-family"
+  ],
+  "full_AS4_complete": false,
+  "all_parent_catalogs_recomputed": false,
+  "seconds": 0.10385852600302314,
+  "scope": "Entire firstI t0 coefficient plane for scalar Nak±i: existence iff Delta!=0; all original Punitrank6 candidates on Deltaunit are KoszulAS; exhaustive closed atlas U/xy1/diagonal; explicit12projective D/J actions give complete within/across-family isomorphisms, full AutGm orGmμ2. Only this stratum, not fullAS4.",
+  "input_sha256": "96c2f8e3b8c39d490f95abbec49ba22acbeb672b43761d7d967e31edd6409610",
+  "pinned_files": 286,
+  "limitations": [
+    "This is the entire firstI t0 stratum only; t nonzero and other projection forms remain.",
+    "Parent closed-catalog theorems are reused as pinned results; their expensive full computations are not rerun.",
+    "No original or moduli scheme equality, independent audit, novelty or formalization completion."
+  ]
+}

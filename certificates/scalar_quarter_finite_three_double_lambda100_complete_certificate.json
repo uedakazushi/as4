@@ -1,0 +1,187 @@
+{
+  "status": "PASS",
+  "scope": "Complete scalar +/-iI c0 double3_lambda100:one ASregular class per u in k.",
+  "exact_necessary_replays": [
+    {
+      "case": "core_v8zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "0158035879af5a0fab0b8c48d69cb0edb409816d552a7dbcddb8bb5606003050",
+      "script": "certificates/finite_three_double_lambda100_elimination/core_v8zero.sing",
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "8": "0"
+      },
+      "necessary_targets": [
+        "v6",
+        "v7",
+        "v10",
+        "v11",
+        "v14",
+        "v12 + 2",
+        "-2*v13 + v9",
+        "2*v13 + v4",
+        "2*v2 + v5",
+        "4*h*v5 + 1",
+        "v13**2 - 1"
+      ]
+    },
+    {
+      "case": "core_v8one",
+      "singular_version": "4.4.1",
+      "script_sha256": "5e7e7c848a4b716d9df73fc4a5969ecec9d3d468bcba41a10312b749f6d46833",
+      "script": "certificates/finite_three_double_lambda100_elimination/core_v8one.sing",
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "8": "1"
+      },
+      "necessary_targets": [
+        "v6",
+        "v10",
+        "v11",
+        "v14",
+        "v12 + 2",
+        "-2*v13 + v9",
+        "2*v13 + v4",
+        "-v2**2 + 2*v2 + v5",
+        "4*v13**2 - v2**2 + 4*v2 - 4",
+        "2*v13*v2 + 2*v2*v7 - 4*v7",
+        "2*h*v2*v5 - 4*h*v5 - 1"
+      ]
+    },
+    {
+      "case": "boundary",
+      "singular_version": "4.4.1",
+      "script_sha256": "e3557c95849dfe4bc25bc799a2dda6fd393d1020b009399fc20cac4c553fb161",
+      "script": "certificates/finite_three_double_lambda100_elimination/boundary.sing",
+      "substitutions": {
+        "1": "0",
+        "7": "1 - v13"
+      },
+      "necessary_targets": [
+        "v0",
+        "v3",
+        "v6",
+        "v8",
+        "v10",
+        "v11",
+        "v12",
+        "v14",
+        "v13 - 1",
+        "v9 - 2",
+        "v4 + 2",
+        "4*h*v2 - 1"
+      ]
+    },
+    {
+      "case": "lastunit",
+      "singular_version": "4.4.1",
+      "script_sha256": "fdb84671d47d6d35532c91a31f6d198c5e849cbdc6086bdb29d10dd8fe77652e",
+      "script": "certificates/finite_three_double_lambda100_elimination/lastunit.sing",
+      "substitutions": {
+        "1": "0",
+        "7": "-v13",
+        "9": "2*v13 + 1"
+      },
+      "necessary_targets": [
+        "1"
+      ]
+    }
+  ],
+  "core_exclusions": [
+    {
+      "axis": 0,
+      "sign": 1,
+      "epsilon": 0,
+      "generic_cubic_rank": 41,
+      "all_specializations_A3_at_least": 23
+    },
+    {
+      "axis": 1,
+      "sign": 1,
+      "epsilon": 0,
+      "generic_cubic_rank": 43,
+      "all_specializations_A3_at_least": 21
+    },
+    {
+      "axis": 0,
+      "sign": 1,
+      "epsilon": 1,
+      "generic_cubic_rank": 43,
+      "all_specializations_A3_at_least": 21
+    },
+    {
+      "axis": 1,
+      "sign": 1,
+      "epsilon": 1,
+      "generic_cubic_rank": 43,
+      "all_specializations_A3_at_least": 21
+    },
+    {
+      "axis": 0,
+      "sign": -1,
+      "epsilon": 0,
+      "generic_cubic_rank": 41,
+      "all_specializations_A3_at_least": 23
+    },
+    {
+      "axis": 1,
+      "sign": -1,
+      "epsilon": 0,
+      "generic_cubic_rank": 43,
+      "all_specializations_A3_at_least": 21
+    },
+    {
+      "axis": 0,
+      "sign": -1,
+      "epsilon": 1,
+      "generic_cubic_rank": 43,
+      "all_specializations_A3_at_least": 21
+    },
+    {
+      "axis": 1,
+      "sign": -1,
+      "epsilon": 1,
+      "generic_cubic_rank": 43,
+      "all_specializations_A3_at_least": 21
+    }
+  ],
+  "boundary_coordinates": {
+    "2": "1",
+    "4": "-2",
+    "5": "u",
+    "9": "2",
+    "13": "1"
+  },
+  "PBW_order": "b<c<d<a",
+  "critical_words": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ],
+  "PBW_constant_lead_minor": "1+i",
+  "top_minor": "i/4",
+  "parameter_invariant": "u=v5/v2;fullprojectionstabilizer anddflip preserve it",
+  "Aut_gr": "Gm\u00b2 x Ga x C2:a->t(a+tau*b),b->t*b,c->z*c,d->epsilon*t*d",
+  "limitations": [
+    "Independent audit,novelty search,andglobal classification remain open."
+  ]
+}

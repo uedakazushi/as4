@@ -1,0 +1,124 @@
+\subsection{一般一次親の元ASの全閉K4認識と正i三親分類}
+\label{subsec:first-I-diagonal-linear-global-K4}
+
+\begin{theorem}\label{thm:first-I-diagonal-linear-global-h1-K4}
+$n\ne-1,0,3$、$u(u^2-1)(u^2+1)\ne0$、$t=u+u^{-1}$とする。
+スカラー中山と内在親比率が共に正$i$であり、親位置が
+$(A,C)=(1/u,(1-n)/u)$である元主Pfaffian非零候補は、
+ASであるための必要十分条件が構成$h=1$K4の個別主Pfaffian非零点であることである。
+全閉係数、$n=1$と全特殊値を含む。
+これらの代数はKoszulであり、全次数付き同型は既存$G(\rho),J$の判定で尽くされる。
+自己同型群は$\mathbb G_m$で、非自明な単冪自己同型はない。
+\end{theorem}
+
+\begin{proof}
+必要性には定理\ref{thm:first-I-diagonal-linear-global-plane}を使う。
+元頂テンソルは構成$h=1$三平面に属し、
+第172版の実物理位相を$X=(S,F,W)$とすると元頂三座標は記録した単元倍である。
+その単元列倍を、構成$h=1$の\emph{文字通りの}二conicへ代入した式を$C_0,C_1$とする。
+係数環を
+\[
+ R=\mathbb Q[n,u,(n(n+1)(n-3)u(u^2-1)(u^2+1))^{-1}]
+\]
+とする。$n-1$は逆にしない。
+
+平面上の必要二次式に、$W^2$係数が一の$Q$がある。
+ここでは第173版の$n\ne1$六枠だけにその必要性を依存させない。
+実際、全閉の元十五Qを単元倍正規化した第零式を平面へ制限すると、
+正確に$-3(u^2+1)Q$となることを全六係数で確認した。
+従って$Q=0$は$n=1$でも必要である。
+
+全十二文字通りのconic係数を再生して
+\[
+ C_0=e_0Q,\qquad C_1=e_1T+bQ,
+ \qquad e_0,e_1\in R^\times,quad b\in R
+ \tag{RC1}
+\]
+を得る。$T$は$W^2$除算後の第二conicを正規化した式で、$FW$係数が一である。
+正規化前の実$FW$係数は
+\[
+ -\tfrac12(n+1)^2u^6(u-1)^5(u+1)^5(u^2+1)
+\]
+であり、追加の係数minorを逆にしていない。
+
+元主六Pfaffianの単元倍を$P$、同じ物理$C$からの十五八Pfaffianの単元倍を$T_i$とする。
+本証明の実際の正恒等式は
+\[
+ PT=BQ+\sum_{i=1}^{15}A_iT_i,
+ \qquad B\in R[X]_3,\quad A_i\in R[X]_1.
+ \tag{RC2}
+\]
+元位相五次の全21係数を標数零で再乗算し、最終分母が$R$の単元だけであることを確認した。
+以下にその小さい構成を説明する。
+
+monicな$Q$で全$T_i$を割り、単元$c_i$を除いた剰余を$\overline T_i$とする。
+実二次式$q_i$について
+\[
+ \overline T_i\equiv Tq_i\pmod Q
+\]
+の全$15\times9=135$標準係数を確認した。
+候補は九行五列の乗法行列で求めるが、候補生成の分数体minorを作業単元とはしない。
+最終$q_i$の分母と全係数の掛け戻しが証拠である。
+$q_i$の単元内容を除いた十五式の係数枠から、
+$SW,FW,S^2$が先頭単項式の三monic式を得る。
+$Q$と合わせて$P$を除算した剰余を$r(P)$とする。
+
+ここでは三monic式だけの三次S対の剰余は全て零であり、それだけでは$r(P)$を消せない。
+残る実際の第四の二次式を使う。
+\[
+ K=nu^2-u^4-u^2-1,\qquad g=u^2+1
+\]
+と置くと、実係数枠の第七残余行は
+\[
+ D=(n+1)^2(u-1)(u+1)^3K\left({2SF\over g}+F^2\right).
+\]
+全十五行の正表示、計75係数を元$q_i$へ再生した。
+主Pfaffianの実剰余は
+\[
+ r(P)=2(n+1)^3(u-1)^4(u+1)^4K^2
+        \left({2SF^2\over g^2}+{F^3\over g}\right)
+      ={2(n+1)(u-1)^3(u+1)K\over g}\,F D.
+\]
+従って$K$を逆にせず、$P$を$Q$と元$q_i$の位相一次重みで正表示できる。
+この表示の全十位相三次係数も直接確認した。
+これを$T$倍して元$T_i$へ戻し、差をmonicな$Q$で割ると剰余が正確に零となる。
+商が(RC2)の$B$を与える。さらに(RC2)自体を元十五Pfに対して全21係数で再生した。
+従って$K=0$、$n=1$、q0/H/Lの閉値もそのまま含む。
+
+元ASでは$Q=T_i=0$かつ$P\ne0$なので、(RC2)から$T=0$となる。
+(RC1)から$C_0=C_1=0$である。
+第172版の元頂五源への左逆と構成$h=1$平面のsplitにより、
+元テンソルは同じ頂座標を持つ構成K4点そのものである。
+構成族への所属を仮定せず必要性を得た。
+
+逆に構成K4の個別主Pfaffian非零点は、
+定理\ref{thm:first-I-diagonal-all-constructed-AS-iff-Punit}によって
+全閉でKoszulな四次元AS正則代数を与える。
+同じ既証の全構成点定理から、全同型、自己同型群と単冪の結論が従う。
+\end{proof}
+
+\begin{corollary}[正i内在比率の元三親全体の全閉分類]
+\label{cor:first-I-diagonal-intrinsic-plus-i-three-parent-allclosed}
+上記の係数域で、元主Pfaffian非零ASの一つの内在比率が正$i$であるとする。
+このとき元候補は、物理標識$1$および$h^2-(n-1)h+1=0$の二根に付随する
+三つの構成K4の個別主Pfaffian非零点の和集合に正確に一致する。
+全特殊値でKoszulであり、全同型と$\mathbb G_m$自己同型群は既証の$G(\rho),J$の判定に従う。
+さらに、両冪零元の内在比率は共に正$i$である。
+\end{corollary}
+\begin{proof}
+元親支持の全閉三位置定理と、第156版の$n=1$接合を使う。
+一次位置は本定理、二次位置は定理\ref{thm:first-I-diagonal-all-quadratic-global-K4}で分類済みである。
+十分性と同型判定は全構成点の既証定理を接合する。
+三つの構成平面の元頂写像は$t,n,h$で定義され、
+同じ元点について$u$の二値それぞれで正$i$親源への包含が成り立つ。
+内在比率の一意性により、二つの冪零元の比率は共に正$i$である。
+この系は他の内在比率の元ASを排除する結論ではない。
+\end{proof}
+
+固定証明書は
+\path{certificates/first_I_diagonal_linear_parent_global_original_AS_constructed_h1_K4_all_closed.json.gz}、
+検証器は\path{code/verify_first_I_diagonal_linear_parent_global_h1_K4_all_closed.py}である。
+第173版の元頂平面認識と新しい元conic正表示を新再生する。
+構成点のAS十分性・Koszul性・全同型、元三親支持と内在比率一意性は既存証明を保持して接合し、
+それらの旧全計算を今回再実行したとはしない。
+他の内在比率、構成外主Pf零、他形式、全AS4は別の未完義務である。

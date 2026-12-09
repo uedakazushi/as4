@@ -1,0 +1,15 @@
+{
+  "status": "DIAGNOSTIC_OLD208_CACHE_IS_TARGET_ONLY_NO_FULL_SOURCE_MATERIALIZATION",
+  "target_snapshot": "/tmp/as4-research/7612_actual_three_targets_lazy208.bin.gz",
+  "actual_header": {
+    "magic": "AS4V",
+    "version": 15,
+    "sources": 0,
+    "targets": 3
+  },
+  "coefficient_module_manifest": "work/7613_exact_lazy208_small_coefficient_domain_block_manifest.json",
+  "logical_sources": 634,
+  "logical_rows": 208,
+  "full_source_target_RAW_not_generated": true,
+  "decision": "Retain exact lazy208 representation as secondary. A direct format import of the 96 MiB cache would import only three targets and lose all source columns. No import attempted and no old representation changed."
+}

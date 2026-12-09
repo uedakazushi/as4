@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "scope": "Two uniform AS4 families with finite three-simple-point projections;full within-family graded isomorphism/Aut. No full length-three coverage assertion.",
+  "families": [
+    {
+      "lambda_support": 1,
+      "kernel_dimension": 15,
+      "input_pfaffians": 490,
+      "PBW_order": "d<a<b<c",
+      "critical_words": [
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "middle_det": "p^2",
+      "left_minor": "-i*p^3",
+      "symmetric_det": "-2*I*(p - 1)**2*(q - 1)**2*(q + 1)**2*(p*q - I)**4/q**4",
+      "isomorphism": "(p,q)~(1/p,-1/q)",
+      "Aut": "Gm^3;at(-1,i),Gm^3 semidirect C2"
+    },
+    {
+      "lambda_support": 2,
+      "kernel_dimension": 15,
+      "input_pfaffians": 495,
+      "PBW_order": "d<a<b<c",
+      "critical_words": [
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "middle_det": "p^2",
+      "left_minor": "-i*p^3",
+      "symmetric_det": "8*I*(p - 1)**4*(p + 1)**2",
+      "isomorphism": "p~1/p",
+      "Aut": "Gm^2"
+    }
+  ],
+  "proof_status": "proof_written;independent audit pending;novelty unsearched",
+  "limitations": [
+    "No full historical make verify replay.",
+    "The remaining cyclic rank-six components are not classified here."
+  ]
+}

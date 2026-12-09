@@ -1,0 +1,41 @@
+\subsection{二つの規格化親座標 $r,r_z$ の全域分離}
+\label{subsec:first-i-unrestricted-distinct-nil-coordinates}
+非例外対角域では $r_z=Z/d=a/u$ と $r=uA$ は一致しない。
+従って節\ref{subsec:first-i-diagonal-direct290-global-phase-graph}の
+$X+1$ および $B$ は全域で単元となる。
+
+\begin{proof}
+$r_z=r$ なら $Z=rd$ なので $B=0$ である。$B=tX(X+1)$ の $t,X$ は
+節\ref{subsec:first-i-unrestricted-phase-scale-unit}により単元で、$X=-1$ となる。
+逆に $X=-1$ なら同じグラフで $B=0$,
+$d=sB-X=1$, $Z=r(B-X)=r$ である。
+また $(r-1)M=-Et(X+\alpha)$ と $1-\alpha=2k/(k^2-1)$ から、この場合 $M$ は単元となる。
+従って元十五式に $d=1,Z=r$ を直接代入する。
+元第十行の $Y$ 係数は単元なので、それを用い残りの行から $Y$ を消去する。
+
+前節と同じく $h=\tau^2$, $a_0=\tau(r+1)/(r-1)$ とし、$q=a_0^2-h$ と置く。
+この証明中の $a_0$ は第二親座標 $a$ とは異なる。$q$ は単元である。
+元の各式に $s=(1+\tau)/(1-\tau)$, $r=(a_0+\tau)/(a_0-\tau)$,
+$\ell=2b_0/(a_0-\tau)$ を代入する。反転は $b_0,n,k,h,a_0$ を保つため、
+偶部・奇部はどちらも必要式である。
+\[
+ m=\frac M{(r-1)^2},\qquad
+ n=3+\frac{4h(m+1)}q,\qquad b_0=mb,\qquad
+ b=\frac{2h(w-a_0+1)}q .
+\]
+$m,m+1$ は $M,n-3$ が単元であることからともに非零である。
+ここまでの原式で用いた $E$ の非零条件は $w\ne0$ と同値となる。
+実際に $E$ の分母を払った二次拡大ノルムを最初の二置換で移すと、
+既知単元を除いて $(2h(a_0-1)+qb)^2$ に等しく、その一次因子は最後の置換で $2hw$ である。
+従って各置換はすべての許容閉値で正則である。
+
+$N=3q+4h(m+1)$ とする。閉値全体で除算に用いる因子は
+$h,1-h,q,a_0\pm1,k,k\pm1,k^2+2k-1,m,m+1,N,N-q,N+q,w$ である。
+$a_0\pm1$ は $s-r,sr-1$ を用いて前節と同様に確認し、
+$N,N-q,N+q$ は $n,n-1,n+1$ から得られる。
+十八入力、二百八十七の線形結合、百十八の変数倍、二百六十の完全除法を
+合わせた有理数係数の恒等式は定数一に達する。
+全六百八十三段は \path{certificates/first_I_unrestricted_distinct_nil_coordinates.json.gz}、
+元十五式からの再生は \path{code/verify_first_I_unrestricted_distinct_nil_coordinates.py}
+で与える。従って仮定した $r_z=r$ は不可能である。
+\end{proof}

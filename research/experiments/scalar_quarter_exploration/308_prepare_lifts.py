@@ -1,0 +1,6 @@
+from pathlib import Path
+for name,L,hs,zs in [('both_zero0','u1,u5,u6',[4,5,6],[1,2,3]),('both_zero1','u1,u3,u6+u7',[3,4,5,6],[1,2])]:
+ cmd='< "work/308_'+name+'_data.sing";ideal G=std(I);ideal L='+L+';ideal T;int h,j,k;poly f;intvec hs='+','.join(map(str,hs))+';int z;for(z=1;z<=size(hs);z++){h=hs[z];for(j=1;j<=size(L);j++){for(k=1;k<=5;k++){f=L[j]*H[h]^k;if(reduce(f,G)==0){T=T,f;print("POWER "+string(h)+"|"+string(j)+"|"+string(k));break;}}}}'
+ cmd+='T=T,'+','.join('H['+str(j)+']^2'for j in zs)+';T=simplify(T,2);print("COUNT "+string(size(T)));matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){write("work/308_'+name+'_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}quit;';Path('work/308_'+name+'_lift.sing').write_text(cmd)
+for name in ['one_zero0','one_zero1']:
+ cmd='< "work/308_'+name+'_data.sing";ideal T='+','.join('H['+str(j)+']^2'for j in range(1,7))+';matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){write("work/308_'+name+'_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}quit;';Path('work/308_'+name+'_lift.sing').write_text(cmd)

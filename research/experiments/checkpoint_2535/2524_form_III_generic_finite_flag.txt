@@ -1,0 +1,16 @@
+GENERIC_FORM_III_NIL_COLON_PLANE_RHO (1 - I)/(q - I) SECONDS 2.299048999004299
+FORM_III_ORIGINAL_PLANE_EXTERIOR_READY 1 6 SECONDS 2.3363280649937224
+FORM_III_ORIGINAL_PLANE_EXTERIOR_READY 2 15 SECONDS 2.469058407994453
+FORM_III_ORIGINAL_PLANE_EXTERIOR_READY 3 19 SECONDS 2.891453010000987
+FORM_III_ORIGINAL_PLANE_EXTERIOR_READY 4 15 SECONDS 4.219337953982176
+FORM_III_EXACT_PLANE_MINOR_ROWSPACE_RANK 8 SECONDS 4.528407284989953
+FORM_III_POINT_LINE -I*(1/2 - I/2)*(q - I) 0
+ORIGINAL_FORM_III_NEXT_POINT 0 ['(0 + 0*I)/(1 + 0*I)', '(0 + 0*I)/(1 + 0*I)', '(1 + 0*I)/(1 + 0*I)', '(0 + 0*I)/(1 + 0*I)']
+Traceback (most recent call last):
+  File "/tmp/as4-checkpoint-recovery/work/2524_form_III_generic_finite_flag.py", line 43, in <module>
+    cycle.append(nextpoint(cycle[-1]));print("ORIGINAL_FORM_III_NEXT_POINT",j,list(map(str,cycle[-1])),flush=True)
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/work/2524_form_III_generic_finite_flag.py", line 40, in nextpoint
+    matrix=DM([[sum((raw[4*i+j][k]*point[j]for j in range(4)),K.zero)for k in range(6)]for i in range(4)],(4,6),K);assert matrix.rank()==3;nn=matrix.transpose().nullspace().to_list();assert len(nn)==1;row=nn[0];pivot=next(c for c in row if c);return[c/pivot for c in row]
+                                                                                                                          ^^^^^^^^^^^^^^^^
+AssertionError

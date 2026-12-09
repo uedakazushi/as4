@@ -1,0 +1,27 @@
+{
+  "status": "GF_BOUNDED_SOURCE_WITNESS_EXTRACTED_PENDING_INDEPENDENT_IDENTITY_CHECK",
+  "prime": 1000000007,
+  "specialization_kappa": 5,
+  "rows": 311,
+  "sources": 848,
+  "targets": 3,
+  "total_output_degree_bound": 12,
+  "coefficient_variables": 4717,
+  "coefficient_equations": 4043,
+  "selected_source_variable_basis_size": 2089,
+  "selected_basis_reused": false,
+  "source_supports": [
+    357,
+    357,
+    357
+  ],
+  "maximum_witness_numerator_degree": 8,
+  "nonzero_witness_coefficients": 5217,
+  "matrix_raw_sha256": "96d010a68b04ba379d8d3d29c411212b894425af59f9c4f2b327e2fb23489240",
+  "basis_selection_raw_sha256": "4269bfc973740ad92d6c085b25e2a49a73fd1d3bd0968ff51bdebefa751a9c98",
+  "basis_selection_is_not_an_operation_DAG": true,
+  "witness_raw_sha256": "70c9cabff895c483229f4efe213a1a236ceeb617938dc25c5fae9d382ca93282",
+  "witness_raw_bytes": 181740,
+  "seconds": 33.7326,
+  "scope": "Bounded finite-field source coefficients only. Basis selection can be pinned across primes; independent full polynomial identity checks and characteristic-zero reconstruction remain necessary."
+}

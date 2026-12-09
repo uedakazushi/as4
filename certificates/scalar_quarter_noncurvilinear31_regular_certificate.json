@@ -1,0 +1,179 @@
+{
+  "status": "PASS",
+  "scope": "Existence and full graded automorphisms of the scalar-quarter algebra with noncurvilinear3+1 base.",
+  "canonical_free_kernel_coordinates": {
+    "2": "1",
+    "5": "2",
+    "8": "-2",
+    "9": "-2",
+    "10": "1",
+    "12": "1",
+    "16": "1"
+  },
+  "clean_generator_change": "x=a+2b,y=b,z=c+b,d=d",
+  "relations": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-I",
+      "-1",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "-1",
+      "0",
+      "-I",
+      "0",
+      "0",
+      "-I",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0",
+      "-I",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-I",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "0",
+      "-I",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-I",
+      "0",
+      "0",
+      "0",
+      "4*I",
+      "0",
+      "0",
+      "0",
+      "4",
+      "1",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "PBW_order": "y<z<x<d",
+  "all_critical_words": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      2
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ],
+  "top_pairing_ranks": [
+    1,
+    4,
+    6,
+    4,
+    1
+  ],
+  "symmetric_projection": "y^2,yz,z^2,xd,yd,zd",
+  "normal_generator": "d",
+  "normal_generator_action": [
+    [
+      "I",
+      "0",
+      "0"
+    ],
+    [
+      "-4*I",
+      "I",
+      "-2"
+    ],
+    [
+      "-4",
+      "0",
+      "I"
+    ]
+  ],
+  "graded_automorphism_group": "Gm^2 x Ga",
+  "automorphisms": "(x,y,z,d)->(A*(x+2*f*z+f^2*y),A*y,A*(z+f*y),D*d)",
+  "limitations": [
+    "Full projection coverage is verified separately.",
+    "Independent audit,novelty search,and global classification remain open."
+  ]
+}

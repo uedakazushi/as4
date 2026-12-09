@@ -1,0 +1,172 @@
+\clearpage
+\section{隣接二辺支持の完全分類と二つの正則対象}
+\label{sec:scalar-quarter-adjacent-support-complete}
+隣接二辺支持は
+\[
+ U=\langle ac-ab,\ ad,\ bc,\ bd,\ cd\rangle,
+ \qquad h=(1,1,0,0,0,0)
+ \tag{QAD1}
+\]
+である。$\lambda\in\Bbbk$ に対して次の代数を定める。
+\[
+ J_\lambda=\Bbbk\langle x,y,z,d\rangle/
+ \left(y^2-z^2,\ xy+yx,\ [x+\lambda y,z],\
+ dx-i xd,\ dy-i yd,\ dz+i zd\right).
+ \tag{QAD2}
+\]
+\begin{theorem}\label{thm:scalar-quarter-adjacent-support-complete}
+中山自己同型 $iI$、実交換子次元一、隣接二辺支持の全対象は、
+正確に(QAD2)の族で表される。この族は全 $\lambda\in\Bbbk$ で対象の AS 正則代数であり、
+通常同型類は $J_0$ と $J_1$ の二つである。
+次数付き自己同型群は
+\[
+ \operatorname{Aut}_{\rm gr}J_0\simeq\mathbb G_m^3\times C_2,
+ \qquad
+ \operatorname{Aut}_{\rm gr}J_1\simeq\mathbb G_m^2\times C_2.
+ \tag{QAD3}
+\]
+中山 $-iI$ についても係数共役によって二つの対象を得る。
+\end{theorem}
+
+\begin{proof}[全係数の二分岐]
+完全巡回核の隣接二辺表示は十次元である。
+前節と同様に対称五方向、交換子六方向を取り、
+$D=\operatorname{diag}(I_5,-iI_6)$ および係数の非零定数倍で
+有理数係数の行列 $C$ へ移す。
+\[
+ (C_{01},C_{03},C_{04},C_{12},C_{13},C_{14},C_{23},C_{24},C_{34},C_{18})
+   =(u_0,\ldots,u_9)
+ \tag{QAD4}
+\]
+は全係数への可逆な座標である。
+$SS$ 根基列と交差ブロックから六三次式を作り、その原始化を $H_j$ と書く。
+非零な八次主 Pfaffian は百四十四個であり、原始化したものを $P_J$ とする。
+
+元の多項式環で、次の二十三本の所属を明示的な係数恒等式として検証する。
+\[
+ H_2^2\in(P_J),\quad
+ L_kH_0^2,L_kH_3^2\in(P_J)\ (1\le k\le8),\quad
+ M_kH_5^2\in(P_J)\ (1\le k\le6),
+ \tag{QAD5}
+\]
+ただし線形形式の組は
+\[
+\begin{aligned}
+ L&=(u_9,u_8,u_6+u_7,u_5,u_4,2u_2-u_3,2u_1+u_3,u_0),\\
+ M&=(u_9,u_6-u_7,u_4+u_5,u_3,u_1+u_2,u_0).
+\end{aligned}
+ \tag{QAD6}
+\]
+全乗数は入力証明書に保存されている。$b,c$ の交換による全係数の可逆変換と、
+$H_0\leftrightarrow H_1$、$H_5\leftrightarrow H_4$ の非零定数倍の対応も確認する。
+
+正則候補では $SS$ 階数が四、実対称次元が五なので $H$ は全て零とはならない。
+階数六の条件と(QAD5)から $H_2=0$ である。
+従って必要なら $b,c$ を交換して、$H_0,H_3,H_5$ のいずれかが非零の chart に入る。
+前二者では $L=0$、最後では $M=0$ となるため、係数は次の二空間に限られる。
+\[
+\begin{array}{c|c|c}
+ & (u_0,\ldots,u_9)&H\\\hline
+ P&(0,-p,p,2p,0,0,-q,q,0,0)&(4p^3,4p^3,0,4p^2q,0,0)\\
+ Q&(0,-p,p,0,-q,q,r,r,h,0)&(0,0,0,0,2pqr,-2pqr)
+\end{array}
+ \tag{QAD7}
+\]
+各線形空間の次元と全表示を検証し、全 $P_J$ に代入して恒等的に零となることも確認する。
+実対称次元五に必要な範囲は、$P$ では $p\ne0$、$Q$ では $pqr\ne0$ である。
+\end{proof}
+
+\begin{proof}[第二分岐の全排除]
+$Q$ の範囲 $pqr\ne0$ では $H_5\ne0$ なので、関係像の階数は六である。
+元の行列から六本の関係を取り、そのうち三本は
+\[
+ bd+i dc,\qquad cd+i dc,\qquad db-dc
+ \tag{QAD8}
+\]
+となる。検証器は六関係の単位ピボット行を保存し、
+元の全関係列がこの基底で表示される等式を確認する。
+基底の分母は $p,q$ の単項式だけなので、この範囲の全係数で有効である。
+
+(QAD8)の差と最後の式により
+\[
+ (b-c)d=0,\qquad d(b-c)=0
+ \tag{QAD9}
+\]
+が実際の二次関係となる。二つの非零一次式 $b-c,d$ を交互に五つ並べれば、
+隣接する四積が全て関係空間に入る。
+これは補題\ref{lem:no-relation-path}の有限双対障害に反する。
+従って $Q$ は全係数で非正則である。domain 性を仮定した排除ではない。
+\end{proof}
+
+\begin{proof}[第一分岐の標準形と全値の正則性]
+$P$ では全体倍率によって $p=1$ とし、$q=2\lambda$ と置く。
+新しい生成元を
+\[
+ x=a,\qquad y=b-c,\qquad z=b+c
+ \tag{QAD10}
+\]
+とすると、関係空間は正確に(QAD2)となる。
+元の全関係列の包含を $\lambda$ の多項式恒等式として検証し、
+$H_0=4\ne0$ による全値の階数六と、(QAD2)の六本の独立性から空間の一致を得る。
+従って係数の特異値や分母による除外はない。
+
+三生成元部分の $\rho(x,y,z)=(-x,-y,z)$ による Zhang twist は
+\[
+ y^2+z^2,\qquad xy+yx,\qquad
+ xz+zx+\lambda(yz+zy)
+ \tag{QAD11}
+\]
+を関係空間に持ち、その二次双対は
+\[
+ E_\lambda=\Bbbk[X,Y,Z]/(X^2,\ Y^2-Z^2,\ Z(\lambda X-Y))
+ \tag{QAD12}
+\]
+という可換代数である。
+三二次式の共通零点では $X=0$、$Y^2=Z^2$、$YZ=0$ なので $Y=Z=0$ となる。
+従って全ての有限 $\lambda$ で三二次式は正則列であり、
+$E_\lambda$ は Hilbert 級数 $(1+t)^3$ の二次完全交差である。
+前節と同じ Koszul 双対性と Zhang twist によって三生成元部分は AS 正則である。
+残る三関係は $\sigma(x,y,z)=(ix,iy,-iz)$ による可逆 Ore 拡大であり、
+$J_\lambda$ は全 $\lambda\in\Bbbk$ で対象の AS 正則代数となる。
+中山の符号は、元の完全巡回核から得た非退化トップで $iI$ と確認する。
+\end{proof}
+
+\begin{proof}[同型と自己同型の完全性]
+全パラメータで対称射影は
+\[
+ \langle y^2-z^2,\ xy,\ xd,\ yd,\ zd\rangle
+ \tag{QAD13}
+\]
+である。共通基点スキームは、$(1:0:0:0)$ に長さ二の成分、
+$(0:1:1:0),(0:1:-1:0),(0:0:0:1)$ にそれぞれ単純点を持つ。
+二重点における接方向は $z$ 方向である。
+台の四点は独立であり、接方向は最初の二つの単純点を結ぶ直線上の
+第三の点を指定する。
+従ってスキームを保つ線形変換は最後の単純点を固定し、
+最初の二つの単純点を固定または交換する。
+$x,y,z,d$ 座標では全候補は正確に
+\[
+ G=\operatorname{diag}(A,\epsilon B,B,D),
+ \qquad A,B,D\ne0,\quad\epsilon\in\{1,-1\}.
+ \tag{QAD14}
+\]
+全ての候補について関係空間の変換を直接検証すると
+\[
+ \lambda'=\epsilon\frac BA\lambda
+ \tag{QAD15}
+\]
+を得る。従って零パラメータは他と同型でなく、全ての非零パラメータは $1$ へ移る。
+通常同型の存在についても Bell--Zhang の結果によって同じ必要十分条件が成り立つ。
+
+$\lambda=0$ では $A,B,D$ が全て自由であり、
+有限部分群は $\operatorname{diag}(1,-1,1,1)$ が生成する $C_2$ である。
+$\lambda=1$ の安定化条件は $A=\epsilon B$ で、
+有限部分群は $\operatorname{diag}(-1,-1,1,1)$ が生成する $C_2$ となる。
+いずれも表示されたトーラスと可換で交わりが自明なので、(QAD3)の直積表示を得る。
+\end{proof}
+
+この二対象の非被約基点スキームは、既分類の四閉路・五辺・六辺加法直線族や
+三角形族の被約基点スキームと異なるため、それらとの通常同型はない。
+一辺支持、一般六辺の残余、他の基点配置および全体分類は未完了である。
+独立監査と新規性の調査も未完了である。
+\par

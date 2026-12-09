@@ -1,0 +1,153 @@
+\subsection{二交換子反転偶トップの Klein 包含直線型の完全分類}
+\label{subsec:scalar-minus-two-even-contained-klein-complete}
+中山 $-I$、反転偶トップで、二次の純交換子関係の二空間 $K\subset\bigwedge^2V$ の
+射影直線が Klein 二次曲面に含まれる場合を扱う。$W=V^*$、二次双対を $E$ とする。
+\begin{theorem}
+$E_1$ に一意な中心直線 $kt$ と、一意な可換超平面 $H\supset kt$ がある。
+$r=\dim tE_1$ は三か四である。$r=3$ の全同型類は
+第\ref{subsec:scalar-minus-two-even-clifford-recognition}節の一次元対三次元の表である。
+$r=4$ の全同型類は次のデータで与えられる。
+\begin{enumerate}
+\item 四次元可換 Artin Frobenius 代数 $B$ と、$\ell(1)=0$,
+$(x,y)\mapsto\ell(xy)$ が非退化となる線形汎関数 $\ell$、および $w\in B^\times$ を取る。
+\item $W=B$, $H=\ker\ell$, $t=1_B\in W$ とし、$x*y=xy+\ell(x)\ell(y)w$ と置く。
+次数一空間 $W$ 上の二次代数 $E$ を、$[H,H]=[t,W]=0$ および
+\[
+                     \tfrac12(xy+yx)=t(x*y)\qquad(x,y\in W)
+\]
+で定める。左辺と右辺の $t$ による積は $E$ の積で、括弧内の $x*y$ は一個の次数一元である。
+求める代数は $E^!$ である。全許容値で Koszul AS 正則となる。
+\item 同型の必要十分条件は、単位的代数同型 $\varphi:B\longrightarrow B'$ と $a\in k^\times$ が存在して
+$\ell'\varphi=a\ell$, $\varphi(w)=a^2w'$ を満たすことである。
+$E$ の次数付き同型の一次部分はこうした $\varphi$ の任意の非零定数倍である。
+\end{enumerate}
+$B$ の六つの型は
+\[
+ k^4,\quad k[z]/(z^2)\times k^2,\quad (k[z]/(z^2))^2,\quad
+ k[z]/(z^3)\times k,\quad k[z]/(z^4),\quad k[b,c]/(b^2,c^2)
+\]
+である。$B=k^4$ での同型類の次元は六である。
+\end{theorem}
+
+\paragraph{可換超平面と曲率.}
+$\mathbb P(K)$ が Klein 曲面内の直線であることは、ある独立な三元
+$e,f,g\in V$ で $K=\langle e\wedge f,e\wedge g\rangle$ と書けることと同値である。
+従って $H=e^\perp$, $kt=\langle e,f,g\rangle^\perp$ が上の可換超平面と中心直線である。
+実際 $x\notin H$ に対して $h\mapsto[x,h]$ は $H/kt$ 上単射であり、
+$x$ を含む可換超平面は作れない。反転偶性により $E_2=D\oplus F$ は
+対称積の四空間と交代積の二空間の直和で、トップ積の対称対合について直交し両方とも非退化である。
+$D$ の対合を $\langle\ ,\ \rangle$、対称積を $\eta(x,y)$ とする。
+四巡回不変性による曲率公式を
+\[
+ C(x\wedge y,z\wedge v)=
+ \langle\eta(x,v),\eta(y,z)\rangle-\langle\eta(x,z),\eta(y,v)\rangle
+\]
+と記す。これは交代二空間の対合を $\bigwedge^2W$ に引き戻したもので、階数二である。
+$\bigwedge^2H$ と $t\wedge W$ はその根基に入る。
+節\ref{subsec:scalar-minus-three-smooth-klein-tangent-empty}の増大判定により、
+非零元が双方向に零化する一次部分空間は高々一次元である。特に $r\ge3$ である。
+
+\paragraph{階数三.}
+$0\ne y\in\ker(\eta(t,-))$ とする。$C(t\wedge x,y\wedge v)=0$ より
+$\eta(y,W)\subset(tW)^\perp=kz$ である。
+$y\in H$ なら $H$ 内の二次元以上の部分空間を双方向に零化する。よって $y\notin H$ であり、
+$\eta(y,u)=\rho(u)z$ と書く。$C(\bigwedge^2H)=0$ を $y\wedge v$ に評価すると
+\[
+ \rho(h')\langle z,\eta(h,v)\rangle
+       =\rho(h)\langle z,\eta(h',v)\rangle\qquad(h,h'\in H).
+\]
+$\rho|_H\ne0$ なら、対称性により $h,h'\in H$ で
+$\langle z,\eta(h,h')\rangle=c\rho(h)\rho(h')$ となる。このとき曲率公式により
+$C(y\wedge H,y\wedge H)$ の階数は高々一である。
+しかし $y\wedge H$ は $F$ 全体へ写るから階数は二である。
+従って $\eta(y,H)=0$ である。$W=ky\oplus H$ に符号を与えると、$H$ は可換、
+混合対称積は零なので、対合 twist 後の双対は可換になる。
+これは前節の一次元対三次元である。逆に同表では中心 $t$ は一次元側の元を殺すので $r=3$ となる。
+
+\paragraph{階数四での結合的な積の復元.}
+$\eta(t,-):W\to D$ により $D$ を $W$ と同一視し、対称積を $*$、引き戻し対合を $G$ と書く。
+$t$ は $*$ の単位である。$C(t\wedge x,-)=0$ より左乗法 $L_x$ は $G$ に関して自己随伴で、
+$C(x\wedge y,z\wedge v)=G([L_x,L_y]z,v)$ である。
+$H=\langle t,b,c\rangle$ とし、可換作用素環 $\mathcal B=k[L_b,L_c]$ を取る。
+$\mathcal B t$ は $H$ を含む。もし $\mathcal B t=H$ なら、
+この三空間内に非零の同時固有ベクトル $h$ がある。
+$h*x=L_x h$ は $x\in H$ 全てで $kh$ に入り、$H$ の可換性から
+$h$ が二空間を双方向に零化する。従って $\mathcal B t=W$ である。
+$t$ は可換環の巡回ベクトルなので $P\mapsto Pt$ は $\mathcal B\cong W$ を与える。
+これを $B$ の結合的な積として移すと単位は $t$ で、$h*x=hx$ が $h\in H$ 全体で成り立つ。
+$\mathcal B$ の各作用素は自己随伴だから $G(x,y)=\lambda(xy)$ は Frobenius 対合である。
+
+$H=\ker\ell$ と取る。二つの対称積の差はどちらかが $H$ に入れば零なので
+$x*y=xy+\ell(x)\ell(y)w$ になる。$w=0$ なら曲率が零となる。
+自己随伴性により $G(w,-)$ は $\ell$ の非零定数倍である。
+もし $w$ が非単元なら、$w$ を含む極大イデアルに対応する局所直積因子のソクルから
+非零元 $h$ を取り、$wh=0$, $Bh=kh$ とできる。
+$G(w,h)=\lambda(wh)=0$ より $h\in H$ であり、再び $hH\subset kh$ が増大に反する。
+従って $w$ は単元、$\ell(xy)$ は非退化である。
+$\ell(1)=0$ は $t\in H$ から従う。$E$ の二次関係は
+$\bigwedge^2H+t\wedge W$ の四交換子と、$\eta(t,-)$ の同一視による六つの独立な対称式で尽きる。
+
+\paragraph{全パラメータでの正則性.}
+上記の $(B,\ell,w)$ を取る。$H/kt$ で $\ell(hh')$ は非退化である。
+$z$ を次数一の不定元とし $P=k[zH]\subset B[z]$ と置く。
+$H^2$ は $H$ を含み、$\ell(hh')\ne0$ となる積があるので $B$ を張る。
+従って $P_n=z^nB$ が $n\ge2$ で成り立つ。
+$z\in P$ は正則で、$P/zP$ は次元列 $(1,2,1)$ を持つ。
+$H/kt$ の上の非退化二次対合の二つの等方線を使うと、
+$P/zP\simeq k[u,v]/(u^2,v^2)$ である。
+従って $P$ は三つの一次元と二つの可換二次正則列で表示される。
+実際、$u^2,v^2$ の二次関係を持ち上げると、$z$ とその二つの持ち上げが
+三変数多項式環の正則列になり、Hilbert 級数を比較して余分な関係がない。
+
+$\ell(a)=1$ と取り $\alpha=za\in P[z^{-1}]$ とする。次数符号自己同型を
+$\sigma(p)=(-1)^{\deg p}p$、$\delta(p)=\alpha p-\sigma(p)\alpha$ と置く。
+$\alpha (zH)\subset P_2$ なので $\delta(P)\subset P$ である。
+次数一元 $A$ による Ore 拡大 $P[A;\sigma,\delta]$ は Koszul である。
+$z$ の冪で局所化すると $e=A-\alpha$ は奇次数の係数と反可換し、偶次数の係数と可換する。
+次の二次元をこの順に課す。
+\[
+              e^2-z^2w=A^2-\alpha^2-z^2w,\qquad ze=zA-z^2a .
+\]
+どちらも局所化前の代数に属する。第一式は中心で $A$ のモニック二次式だから正則で、
+その商は $P$ 上 $1,A$ を基底にもち $z$ は引き続き正則である。
+第二式はこの商で全一次元と反可換する正規元である。実際 $ze$ は $zH$ と反可換し、
+$A=\alpha+e$ とも反可換する。その二乗は $-z^4w$ で、
+$w\in B^\times$ より $P$ 上正則、従ってこの商でも正則である。
+得た表示では $z$ は $t$ に対応し $A$ と可換する。$P$ の二式、三つの Ore 関係、
+上記の二式は、$[H,H]=[t,W]=0$ と六つの対称積関係をちょうど与える。
+例えば $zA=z^2a$ は $ha$ が $H$ の積の線形結合になるときの $tA$ の関係であり、
+$A^2=z^2(a^2+w)$ は残りの対称式である。
+正規な二次正則元による Koszul 下降から $E$ は Koszul で、
+\[
+ H_E(q)=(1-q^2)^2H_P(q)/(1-q)=(1+q)^4
+\]
+となる。
+
+$G(x,y)=\ell(w^{-1}xy)$ とし、
+$S(x,y,z,v)=G(x*y,z*v)$ から四巡回不変テンソル
+$\omega(x,y,z,v)=S(x,y,z,v)+S(x,v,y,z)-S(x,z,y,v)$ を作る。
+対称ブロックは $t*x=x$ より階数四である。
+曲率は $\bigwedge^2 H+t\wedge W$ を消し、
+$h,h'\in H$ では $C(a\wedge h,a\wedge h')=-\ell(hh')$ となる。
+よって交代ブロックはちょうど階数二である。第一スロットで $x$ がテンソルを消せば、
+四巡回不変性から他の各スロットでも消し、対称ブロックから $t*x=0$ となる。
+よって一対三の階数も四である。したがって $\omega$ の縮約で得る Frobenius 商は
+次元列 $(1,4,6,4,1)$ で、二次部分の関係は上の $E$ と一致する。
+同じ Hilbert 級数からこの商は $E$ に等しい。Koszul 双対性から $E^!$ は所望の AS 正則代数で、
+$\omega$ の巡回と反転の符号から中山 $-I$、反転偶トップとなる。
+
+\paragraph{同型と離散型.}
+任意の次数付き同型は中心直線と可換超平面を移し、その非零定数倍で $t$ を $t'$ に送れる。
+このように規格化すると $*$ を保ち、$H$ の乗法作用素が生成する上の可換環も保つ。
+従って単位的 $B$ 同型となり、$H$ と補正 $\ell\otimes\ell\otimes w$ の保存が主張の二条件を与える。
+逆は表示から従う。任意の $B$ は局所 Frobenius 環の直積である。
+長さ四以下の局所因子で埋込次元一なら切断多項式環で、埋込次元二は長さ四の
+$(1,2,1)$ のみであり、非退化対合の二等方線によって上記の $k[b,c]/(b^2,c^2)$ となる。
+これで六型を得る。各型で各局所ソクルに非零で $\ell(1)=0$ となる $\ell$ を取れる。
+$B=k^4$ では非零の四成分の和を零とする $\ell$ が三次元、
+$w$ が四次元で、同時尺度が一次元、残りの置換は有限である。
+全自己同型群は上記の $\varphi$ の群と全体スカラーの直積（双対側では反変）であり、
+定理~\ref{thm:finite-unipotent-atlas}を適用できる。
+\path{code/verify_scalar_minus_two_even_contained_klein.py} は六種類の $B$ の各一例について
+トップの両対称性、元六関係と中央元の階数、元二次関係の三・四・五次への持ち上げの
+全階数、および $L(R)=0$ を有理数上で検算する。

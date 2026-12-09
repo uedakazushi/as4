@@ -1,0 +1,87 @@
+\subsection{滑らかな Klein 割線型に属する正則な一径数族}
+\label{subsec:scalar-minus-three-smooth-klein-regular-line}
+
+$\{u,v\}=uv+vu$ とする。任意の $t\in k$ に対して
+$A_t$ を $a,b,c,d$ で生成し、三交換子
+\[
+ [a,b]=[c,d]=[a,d]-[b,c]=0
+\]
+および次の三関係を課す代数とする。
+\[
+ -a^2-b^2-c^2+\{b,d\}=0,\qquad
+ -\{a,c\}+b^2+d^2=0,\qquad
+ tb^2+\{b,c\}=0 .
+\]
+全ての $A_t$ は Hilbert 級数 $(1-z)^{-4}$ の四次元 Koszul AS 正則代数で、
+中山は $-I$ である。同型の必要十分条件は $t'=\pm t$ である。
+$t\ne0$ の次数付き自己同型群は $\mathbb G_m$、
+$t=0$ では $\mathbb G_m\times C_2$ である。従って非自明な単冪元は存在しない。
+
+\paragraph{二次双対の全次数.}
+前節の割線表示で、$p,q,v$ を正規直交基底、$u=-p+q+tv$, $w=-p$ と取る。
+五 Gram 等式が成り立ち、Hankel 行列式は $-1$ である。
+$A,B,C,D$ を $a,b,c,d$ の双対基底とし、同節の行列 $\eta$ から
+\[
+ \Omega_{ijkl}=\eta_{ij}\cdot\eta_{kl}
+       +\eta_{il}\cdot\eta_{jk}-\eta_{ik}\cdot\eta_{jl}
+\]
+を作る。これは四巡回不変であり、その二対二像はちょうど表示の六関係である。
+$\Omega$ の縮約による Frobenius 商の次元列は $(1,4,6,4,1)$ となる。
+この商が二次双対 $E=A_t^!$ そのものであることを $\mathbb Q[t]$ 上で確認する。
+
+$m_0,m_1$ を恒等、$m_2$ を六関係の係数行列、$m_3$ を $\Omega$ の三対一行列、
+$m_4$ を $\Omega$ の係数行とする。基底語を各次数でそれぞれ
+\[
+ 1;\quad A,B,C,D;\quad AA,AB,AC,AD,BC,CD;\quad
+ AAA,AAB,AAC,AAD;\quad AAAA
+\]
+と取ると、各 $m_i$ の対応小行列の行列式は $\pm1$ である。
+$E$ の二次関係 $\ker m_2$ の十本に、左から次数 $n-2$ の基底語を掛け、
+先頭 $n-1$ 文字を $m_{n-1}$ で既知基底に直す。
+$n=3,4,5$ で得る $24\times40,16\times60,4\times40$ 行列には、
+順に次数 $20,15,4$ で行列式 $-2,2,-2$ の小行列がある。
+ゆえに二次双対の次元は同じ Frobenius 商と一致し、五次以上は零である。
+
+\paragraph{有限 Koszul filtration.}
+$X=A+C,Y=A-C$ とし、右イデアルは一次生成空間で表す。$I_X=XE$, $I_Y=YE$ とし、
+\[
+ U=(X,B+D)E,\quad V=(Y,B-D)E,\quad
+ P=(X,D)E,\quad Q=(Y,D)E,\quad H=(X,B+D,C)E,\quad N=E_+
+\]
+とおく。左より $I,J,z,(J:z)$ の列を示す。
+\[
+ \begin{array}{c|c|c|c@{\qquad}c|c|c|c}
+ I_X&0&X&I_Y&I_Y&0&Y&I_X\\
+ U&I_X&B+D&Q&Q&I_Y&D&V\\
+ V&I_Y&B-D&P&P&I_X&D&U\\
+ H&U&C&H&N&H&B&N
+ \end{array}
+\]
+各行で $I=J+zE$、一次元の増加は一である。
+一次生成数一、二、三、四に対する次数一から四の次元は順に
+$(1,3,3,1),(2,5,4,1),(3,6,4,1),(4,6,4,1)$ となる。
+検証器は $m_i$ に各生成元と基底語の積を入れ、
+各階数の小行列式 $\pm1$ と有理関数体上での同じ階数を検査する。
+右端を $K$ として $z K_1\subset J_2$ を同様に確認するので、
+上記の次元と $\dim E_i-\dim I_{i+1}+\dim J_{i+1}$ の一致が全 colon 等式を与える。
+補題\ref{lem:finite-right-koszul-filtration} と Frobenius--Koszul 双対性により
+四次元 AS 正則性と所定の Hilbert 級数が従い、四巡回不変トップは中山 $-I$ を与える。
+\path{code/verify_scalar_minus_three_smooth_klein_regular_line.py} が表示された全定数小行列式を
+パラメータ環上で検証する。
+
+\paragraph{同型と群.}
+滑らかな Klein 円錐曲線は $W=L\otimes J$ 内の平面 $L\otimes j$ の族を復元する。
+従ってその保存群は二つの因子のテンソル積である。
+割線型の内在的な $K$ は $\langle A,D\rangle$ であり、この中の階数一の点は $A,D$ の二点である。
+両点を固定するなら $W$ の四基底は全て固有線となり、両点を交換するなら $B,C$ も交換される。
+従って元生成元の同型は対角か、$a,d$ と $b,c$ の同時交換に対角を合成したものとなる。
+同時交換は第一の対称式を $c^2$ と $\{a,c\}$ が非零で
+$\{b,d\},\{b,c\}$ が零の式へ移すが、像側の関係空間にこの形の式はない。
+対角 $(\alpha,\beta,\gamma,\delta)$ では三つの対称式の非対角項が異なるから、
+第一式より $\alpha^2=\beta^2=\gamma^2=\beta\delta$、第二式より
+$\alpha\gamma=\beta^2=\delta^2$ となる。従って
+$\delta=\beta$, $\gamma=\alpha=\pm\beta$ で、
+第三式が $t'=(\beta/\gamma)t$ を与える。逆の同型もこの対角式で与えられる。
+この族は三交換子をもち、中山符号と
+\ref{subsec:scalar-clifford-general-twist-parity}節の判定より、対称 Clifford 代数の
+次数付き自己同型による twist とは同型にならない。

@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('work/7371_multi_point_global_covector_search.py').read_text().replace("finite=json.load", "projected_drops=set(json.load(open('work/7381_independent_unit_row_relations.json'))['drops']);finite=json.load").replace('if w not in {73729,4114,536936449}', 'if w not in ({73729,4114,536936449}|projected_drops)').replace('assert len(words)==277','assert len(words)==270').replace('point_words==words','[w for w in point_words if w not in projected_drops]==words').replace("degree=degree,strategy=strategy,variables=nv", "projected_drops=sorted(projected_drops),projected_matrix_full_parent_inverse_still_pending=True,degree=degree,strategy=strategy,variables=nv")
+Path('work/7386_projected270_multi_point_covector_search.py').write_text(s)

@@ -1,0 +1,23 @@
+{
+  "root": "-3 + 2*sqrt(2)",
+  "values": {
+    "2": "-2",
+    "3": "2*sqrt(2) + 4",
+    "5": "1",
+    "7": "2 - 2*sqrt(2)",
+    "10": "1"
+  },
+  "full_rank6": true,
+  "actual_squares": [
+    -1,
+    1
+  ],
+  "H": [
+    1,
+    4,
+    10,
+    22,
+    46
+  ],
+  "scope": "OnlyexplicitEoddexceptionalcandidate,notglobalclassification"
+}

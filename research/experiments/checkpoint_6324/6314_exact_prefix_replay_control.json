@@ -1,0 +1,19 @@
+{
+  "status": "PASS_EXACT_PRESCRIBED_711_UNIT_PIVOT_REPLAY_BOTH_BINARY_HASHES_AND_ALL_TARGET_UNIT_SCALES_IDENTICAL",
+  "records": [
+    {
+      "stage": "6308_two_parameter_unit_prefix",
+      "residual_sha256": "fc8cb8daf2884b04cb96d856ef693bc885214727b39110eec5def010aacc0b46",
+      "same_all_target_unit_scales": true,
+      "prescribed_exact_unit_pivots": 455,
+      "replay_seconds": 24.6974
+    },
+    {
+      "stage": "6309_two_parameter_unit_prefix_stage2",
+      "residual_sha256": "7d08011ae7e54619f75937c1ac9574673f856a9aa3bdeeadc094325b150d4f1b",
+      "same_all_target_unit_scales": true,
+      "prescribed_exact_unit_pivots": 256,
+      "replay_seconds": 52.8323
+    }
+  ]
+}

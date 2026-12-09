@@ -1,0 +1,26 @@
+EXACT_AXIS_QUADRICS_AND_ORIGINAL_RELATIONS_READY 0.11875847599003464
+SAMPLE 1013 2 45 4 300
+EXACT_AXIS_NIL_COLON_PLANE_READY 0.32620374398538843
+Traceback (most recent call last):
+  File "/workspace/as4/work/3692_axis_quadratic_h_uniform_filtration.py", line 49, in <module>
+    ref=json.load(open('research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json'));subsets={int(j):v for j,v in ref['ideal_point_subsets'].items()};spaces={j:[points[k]for k in ids]for j,ids in subsets.items()};table={int(j):tuple(v)for j,v in ref['filtration'].items()};result=certify(wd,Q2,sample2,prime,spaces,points,table,int(ref['full']),unit_callback=unit,unit_pivot_search=True)
+                                                                                                                                                                                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 127, in certify
+    rows=[];B,piv=basis(M,selected_rows=rows)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 106, in basis
+    try:BI=inverse(BB)
+           ^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_native_quadratic_filtration.py", line 61, in inverse
+    iv=F.one/pivot;left[col]=[co*iv for co in left[col]];right[col]=[co*iv for co in right[col]]
+       ~~~~~^~~~~~
+  File "/workspace/as4/code/exact_gaussian_multivariate_function.py", line 165, in __truediv__
+    return NativeQuadraticFraction(self.F,self.a/other.a,self.b/other.a)
+                                          ~~~~~~^~~~~~~~
+  File "/workspace/as4/code/exact_gaussian_multivariate_function.py", line 168, in __truediv__
+    result=self*other.conjugate();return NativeQuadraticFraction(self.F,result.a/nn,result.b/nn)
+                                                                        ~~~~~~~~^~~
+  File "/workspace/as4/code/exact_gaussian_multivariate_function.py", line 167, in __truediv__
+    if not nn:raise ZeroDivisionError
+              ^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError

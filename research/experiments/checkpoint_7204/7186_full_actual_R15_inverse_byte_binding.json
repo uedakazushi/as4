@@ -1,0 +1,30 @@
+{
+  "status": "PASS_ENTIRE_ACTUAL_R15_EXTENSION_INDEPENDENT_INVERSE_RECONSTRUCTS_ALL_OLD_R13_RAW_AND_COMPRESSED_BYTES_SHA256_EXACTLY",
+  "old_original_source": "work/6985_combined_row_projection_one_unit_prefix_factorized.bin.gz",
+  "new_R15_source": "work/7184_actual_fifteen_unit_extension_factorized.bin.gz",
+  "all_original_unknown_numerator_ZZ_factor_identities": 190337,
+  "inverse_raw_sha256": "4639143605f26f13d828b3dbec434cecd8fa094c24bbbf3c604eb3c807d5f418",
+  "old_expected_raw_sha256": "4639143605f26f13d828b3dbec434cecd8fa094c24bbbf3c604eb3c807d5f418",
+  "inverse_compressed_sha256": "2e6dd94a39e2a3849387ab2d2426d6902e594186324144542a188ee0ac344200",
+  "old_expected_compressed_sha256": "2e6dd94a39e2a3849387ab2d2426d6902e594186324144542a188ee0ac344200",
+  "entire_compressed_byte_count": 1295155056,
+  "all_keys_source_target_word_rows_rational_scalars_original13_powers_and_original_integer_coefficients_recovered_exactly": true,
+  "new_two_factor_powers_nonnegative_no_unknown_division": true,
+  "input_full_CRC_EOF_checked": true,
+  "new_input_sha256": "2ae8882422697a279f85c197e8bd8c2c03cbc3bf7d8867a30ece437b6d3ce7cc",
+  "native_inverse_report": {
+    "status": "RECONSTRUCTED_ENTIRE_ORIGINAL_R13_BYTE_STREAM_HASH_PENDING_EXPECTED_COMPARISON",
+    "sources": 642,
+    "targets": 3,
+    "entries": 190337,
+    "raw_bytes": 2559774646,
+    "raw_sha256": "4639143605f26f13d828b3dbec434cecd8fa094c24bbbf3c604eb3c807d5f418",
+    "all_input_EOF_CRC_checked": true,
+    "seconds": 84.4056
+  },
+  "actual_target_only_numerator_plus_one_negative": true,
+  "no_additional_gigabyte_intermediate_file_written": true,
+  "known_unit_parent": "formal788/permanent1011pin193.6906sec",
+  "scope": "Exactformat/localizationextensiononly. ZERO Gaussianpivots/current3PLtargetsstillnonzero. Notglobalnecessityorclassification.",
+  "seconds": 85.59986594400834
+}

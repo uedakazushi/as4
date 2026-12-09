@@ -1,0 +1,785 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Complete scalar +/-i c=2 outside smooth-conic projection O0, all regularity boundaries, isomorphisms and graded automorphisms.",
+  "pfaffian_charts": [
+    {
+      "chart": "nonisotropic",
+      "pf8_groebner": [
+        "t0*t1",
+        "t0*t2",
+        "t0*t3",
+        "t1*t2",
+        "t1*t3 + t1/2",
+        "t2*t3**2 + t2*t3/2 + t2/8"
+      ]
+    },
+    {
+      "chart": "isotropic",
+      "pf8_groebner": [
+        "t0*t3**2 + t2*t3",
+        "t1 + 4*t2*t3",
+        "t2**2*t3",
+        "t2*t3**2"
+      ]
+    }
+  ],
+  "symbolic_actions": {
+    "noniso_full_diagonal": {
+      "images": [
+        "A*a",
+        "B*b",
+        "C*c",
+        "B**2*d/C"
+      ],
+      "scale": "A*B**3",
+      "parameter_action": [
+        "A*C*t0/B**2",
+        "A*t1/C",
+        "A*t2/B",
+        "t3",
+        "0",
+        "-t3 - 1/2",
+        "0"
+      ],
+      "determinant": "A*B**3"
+    },
+    "noniso_reverse": {
+      "images": [
+        "a",
+        "b",
+        "d",
+        "c"
+      ],
+      "scale": "1",
+      "parameter_action": [
+        "0",
+        "0",
+        "0",
+        "-e - 1/2",
+        "0",
+        "e",
+        "0"
+      ],
+      "determinant": "-1"
+    },
+    "iso_stabilizer": {
+      "images": [
+        "A*a",
+        "B*b + T*c",
+        "C*c",
+        "B**2*d/C - 2*B*T*b/C - T**2*c/C"
+      ],
+      "scale": "A*B**2*C",
+      "parameter_action": [
+        "0",
+        "0",
+        "0",
+        "B*e/C",
+        "-1/4",
+        "-B*e/C",
+        "0"
+      ],
+      "determinant": "A*B**3"
+    },
+    "iso_boundary": {
+      "images": [
+        "A*a",
+        "B*b + T*c",
+        "C*c",
+        "B**2*d/C - 2*B*T*b/C - T**2*c/C"
+      ],
+      "scale": "A*B**2*C",
+      "parameter_action": [
+        "A*(C*x + 2*T*z)/(B*C)",
+        "0",
+        "A*z/C",
+        "0",
+        "-1/4",
+        "0",
+        "0"
+      ],
+      "determinant": "A*B**3"
+    }
+  },
+  "all_remaining_rank_specializations": [
+    {
+      "family": "D",
+      "all_pf6_gcd": "1",
+      "all_symmetric_rank4_minor_gcd": "e*(2*e + 1)/2"
+    },
+    {
+      "family": "J",
+      "all_pf6_gcd": "1",
+      "all_symmetric_rank4_minor_gcd": "2*e**2"
+    }
+  ],
+  "excluded_representatives": [
+    {
+      "case": "noniso_rank4",
+      "substitution": "{t0: 0, t1: 0, t2: 1, t3: -1/4 + I/4, t4: 0, t5: -1/4 - I/4, t6: 0}",
+      "hilbert": [
+        1,
+        4,
+        10,
+        21
+      ],
+      "quotient_certificate": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 19,
+          "dimension": 21,
+          "free_columns": [
+            0,
+            4,
+            9,
+            10,
+            11,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            28,
+            30,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "case": "noniso_rank4",
+      "substitution": "{t0: 0, t1: 0, t2: 1, t3: -1/4 - I/4, t4: 0, t5: -1/4 + I/4, t6: 0}",
+      "hilbert": [
+        1,
+        4,
+        10,
+        21
+      ],
+      "quotient_certificate": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 19,
+          "dimension": 21,
+          "free_columns": [
+            0,
+            4,
+            9,
+            10,
+            11,
+            16,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27,
+            32,
+            33,
+            34,
+            35,
+            37,
+            38,
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "case": "D_endpoint",
+      "substitution": "{t0: 0, t1: 0, t2: 0, t3: -1/4 + I/4, t4: 0, t5: -1/4 - I/4, t6: 0}",
+      "hilbert": [
+        1,
+        4,
+        10,
+        21
+      ],
+      "quotient_certificate": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            2,
+            4,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 19,
+          "dimension": 21,
+          "free_columns": [
+            0,
+            2,
+            6,
+            7,
+            8,
+            10,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            26,
+            28,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "case": "D_endpoint",
+      "substitution": "{t0: 0, t1: 0, t2: 0, t3: -1/4 - I/4, t4: 0, t5: -1/4 + I/4, t6: 0}",
+      "hilbert": [
+        1,
+        4,
+        10,
+        21
+      ],
+      "quotient_certificate": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            3,
+            4,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 19,
+          "dimension": 21,
+          "free_columns": [
+            0,
+            3,
+            6,
+            7,
+            8,
+            11,
+            12,
+            15,
+            16,
+            20,
+            21,
+            22,
+            25,
+            26,
+            32,
+            33,
+            34,
+            35,
+            37,
+            38,
+            39
+          ]
+        }
+      ]
+    },
+    {
+      "case": "iso_boundary",
+      "substitution": "{t0: 0, t1: 0, t2: 1, t3: 0, t4: -1/4, t5: 0, t6: 0}",
+      "hilbert": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "quotient_certificate": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            0,
+            4,
+            9,
+            10,
+            11,
+            15,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            28,
+            31,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        }
+      ]
+    }
+  ],
+  "survivors": [
+    {
+      "family": "D",
+      "generator_order": [
+        "b",
+        "c",
+        "d",
+        "a"
+      ],
+      "PBW": {
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "1"
+          },
+          "(2, 1)": {
+            "(0, 0)": "-1 + I/q",
+            "(1, 2)": "I/q"
+          },
+          "(3, 0)": {
+            "(0, 3)": "I"
+          },
+          "(3, 1)": {
+            "(1, 3)": "q"
+          },
+          "(3, 2)": {
+            "(2, 3)": "-1/q"
+          }
+        },
+        "four_overlaps": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            3,
+            2,
+            0
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ]
+      },
+      "relations": [
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "-I",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-q",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1/q",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1 - I/q",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-I/q",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    {
+      "family": "J",
+      "generator_order": [
+        "b",
+        "c",
+        "d",
+        "a"
+      ],
+      "PBW": {
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 0)": "I/2",
+            "(0, 2)": "1",
+            "(1, 2)": "I/2"
+          },
+          "(2, 1)": {
+            "(1, 2)": "1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "I",
+            "(1, 3)": "1/2"
+          },
+          "(3, 1)": {
+            "(1, 3)": "I"
+          },
+          "(3, 2)": {
+            "(0, 3)": "-1",
+            "(1, 3)": "I/4",
+            "(2, 3)": "I"
+          }
+        },
+        "four_overlaps": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            3,
+            2,
+            0
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ]
+      },
+      "relations": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-I/2",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "-I/2",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "-I",
+          "0",
+          "0",
+          "0",
+          "-1/2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-I",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "-I/4",
+          "0",
+          "0",
+          "0",
+          "-I",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "D_parameter": "q in k* excluding1,-1,i for positive sign; q identified with -1/q only. Negative sign by coefficient conjugation.",
+  "D_automorphisms": "diag(A,B,C,B^2/C), plus c<->d exactly at q=-i (positive sign).",
+  "J_automorphisms": "a->A*a, b->B*b+T*c, c->B*c, d->B*d-2*T*b-(T^2/B)*c; A,B nonzero.",
+  "limitations": [
+    "All line-containing c=2 projections, c<=1, other global strata, independent audit and novelty remain unresolved."
+  ]
+}

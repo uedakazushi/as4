@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Three-dimensional spaces of plane quadrics whose base scheme is finite with exactly one reduced support point.",
+  "conclusion": "Exactly six projective orbits:fat3,curv3,double_axis,double_balanced,reduced_square,reduced_nonsquare.",
+  "models": {
+    "fat3": [
+      "c**2",
+      "c*d",
+      "d**2"
+    ],
+    "curv3": [
+      "c**2",
+      "c*d",
+      "b*c + d**2"
+    ],
+    "double_axis": [
+      "c**2",
+      "d**2",
+      "b*c"
+    ],
+    "double_balanced": [
+      "c**2",
+      "d**2",
+      "b*(c + d)"
+    ],
+    "reduced_square": [
+      "c**2",
+      "b*d",
+      "b*c + d**2"
+    ],
+    "reduced_nonsquare": [
+      "c*d",
+      "b*c + d**2",
+      "b*d + c**2"
+    ]
+  },
+  "local_lengths": {
+    "fat3": 3,
+    "curv3": 3,
+    "double_axis": 2,
+    "double_balanced": 2,
+    "reduced_square": 1,
+    "reduced_nonsquare": 1
+  },
+  "exact_checks": [
+    "All six local Groebner bases and absence of points at infinity.",
+    "Square loci and the two length-two tangent positions.",
+    "All graph shears,nonzero normalizations and forbidden-extra-point formulas used in the exhaustive rank stratification."
+  ],
+  "limitations": [
+    "This classifies plane nets only,not their four-variable lifts or AS regular algebras.",
+    "Independent audit,novelty search and global classification remain incomplete."
+  ]
+}

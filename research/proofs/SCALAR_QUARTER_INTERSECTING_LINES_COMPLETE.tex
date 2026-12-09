@@ -1,0 +1,167 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の交差二直線射影の完全分類}
+\label{sec:scalar-quarter-intersecting-lines-complete}
+\begin{theorem}\label{thm:scalar-quarter-intersecting-lines-complete}
+$\sigma=\pm i$ とする。中山自己同型が $\sigma I$、実交換子次元が二、
+対称射影が $U=\langle ab,ac,ad,bc\rangle$ と同値である全対象は、次で尽くされる。
+\[
+\begin{aligned}
+ Q_q:\quad&ab=qba,\quad ac=-q^{-1}ca,\quad ad=\sigma da,\\
+           &bc=-\sigma qcb,\quad bd=db,\quad cd=dc,
+ \qquad q\in\Bbbk^*\setminus\{1,-1,\sigma\};
+\end{aligned}
+\tag{QLP1}
+\]
+および $\epsilon=0,1$ に対する
+\[
+\begin{aligned}
+ T_\epsilon:\quad
+ ba&=-\sigma ab,&ca&=-\sigma ac,&cb&=bc,\\
+ da&=-\sigma ad+2ab-2\epsilon ac,&
+ db&=bd+2\epsilon\sigma bc,&dc&=cd-2\sigma bc.
+\end{aligned}
+\tag{QLP2}
+\]
+$Q_q\simeq Q_{q'}$ の必要十分条件は $q'=q$ または $q'=-1/q$ であり、
+$T_0,T_1$ は互いに、また全ての $Q_q$ と非同型である。
+従って各符号の全同型類は $\Bbbk\setminus\{0,2\sigma\}$（座標 $q-q^{-1}$）と二点の非交和である。
+
+$Q_q$ の次数付き自己同型群は対角トーラス $\Gm^4$ であり、
+$q=-\sigma$ の場合だけ $b,c$ の交換が加わる。
+$T_0$ の全次数付き自己同型は
+\[
+ a\mapsto Aa,\quad b\mapsto Bb,\quad c\mapsto Cc,\quad
+ d\mapsto Bd+ub+vc,
+ \qquad ABC\ne0.
+ \tag{QLP3}
+\]
+$T_1$ の全次数付き自己同型は、
+\[
+ a\mapsto Aa,\quad b\mapsto Bb,\quad c\mapsto Bc,\quad
+ d\mapsto Bd+ub+vc,
+ \qquad AB\ne0
+ \tag{QLP4}
+\]
+と $b\leftrightarrow c,d\mapsto-d$ で生成される。
+後者の群は $\Gm^2\times(\mathbb G_a^2\rtimes C_2)$ であり、
+$C_2$ は $(u,v)\mapsto(-v,-u)$ と作用する。
+異なる符号の対象は同型でない。
+\end{theorem}
+\begin{proof}
+正符号で証明する。
+$U$ の共通零点集合は、平面 $a=0$ 内で交わる二直線と、その平面外の孤立点である。
+唯一の曲線成分の張る平面と唯一の孤立点を保存することから、
+$U$ の安定化群は $\langle a\rangle$ と $W=\langle b,c,d\rangle$ を保つ。
+さらに $bc\in\operatorname{Sym}^2W$ を倍率まで保つ必要がある。
+従って全安定化群は
+\[
+ a\mapsto Aa,\quad b\mapsto Bb,\quad c\mapsto Cc,\quad
+ d\mapsto Dd+ub+vc,
+ \qquad ABCD\ne0,
+ \tag{QLP5}
+\]
+と $b,c$ の交換で生成される。
+逆にこれらが $U$ を保つことは直ちに確認できる。
+これにより、指定直線を固定する部分群に同型判定を制限していない。
+
+全七係数核の基底を既存証明書の $t_0,\ldots,t_6$ とする。
+(QLP5)の全作用は
+\[
+\begin{aligned}
+ t'_0&=A^2(BCt_0+Bt_1v-Ct_3u),&t'_1&=A^2BDt_1,\\
+ t'_2&=ABC(Bt_2-(t_5+t_6)u),&t'_3&=A^2CDt_3,\\
+ t'_4&=ABC(Ct_4+(t_5+t_6)v),&
+ (t'_5,t'_6)&=ABCD(t_5,t_6).
+\end{aligned}
+\tag{QLP6}
+\]
+交換の作用は
+\[
+ (t_0,t_1,t_2,t_3,t_4,t_5,t_6)
+ \mapsto(-t_0,t_3,-t_4,t_1,-t_2,t_5+2t_6,-t_6)
+ \tag{QLP7}
+\]
+である。全係数交代行列上で両式を直接確認する。
+
+対称ブロックの $bc$ に向かう三成分は、定数倍を除いて
+$r=(-t_2,t_4,t_5+t_6)$ である。
+$r=0$ なら $bc$ の対称射影行が恒等的に零となるので、$r\ne0$ が必要である。
+(QLP6),(QLP7)と射影倍率により、全係数を次の三つの場合に移せる。
+\[
+\begin{array}{c|ccc}
+ R&t_2=0&t_4=0&t_6=1-t_5\\
+ B&t_2=-1&t_4=1&t_6=-t_5\\
+ L&t_2=-1&t_4=0&t_6=-t_5
+\end{array}
+\tag{QLP8}
+\]
+実際、$r$ の第三成分が非零なら $u,v$ で最初の二成分を消せる。
+第三成分が零なら、残る二成分がともに非零か一方だけ非零かに応じ、
+独立な対角倍率と交換で残る二行を得る。
+
+各場合の全八次主 Pfaffian のイデアルを $t_0,t_1,t_3,t_5$ の順に計算すると、
+\[
+\begin{aligned}
+ I_R={}&(t_0t_1,t_0t_3,t_0(t_5^2-2t_5+2),t_1t_3,t_1(t_5-2),t_3t_5),\\
+ I_B={}&(t_0t_5^2,t_1^2-t_3^2,(t_1+t_3)t_5,t_3t_5^2),\\
+ I_L={}&(t_0t_5^2,t_1t_5^2,t_3^2,t_3t_5)
+\end{aligned}
+\tag{QLP9}
+\]
+となる。以下では全零境界を含めてこれを解く。
+
+$R$ の場合、$t_1\ne0$ は $t_5=2,t_0=t_3=0$ を強制し、$ac$ の射影行が零となる。
+$t_3\ne0$ は $t_5=0,t_0=t_1=0$ を強制し、$ab$ の射影行が零となる。
+$t_0\ne0$ は $t_1=t_3=0,t_5=1\pm i$ を強制する。
+残る対角群の倍率 $A/D$ で $t_0=1$ にでき、この二代表の三次元数は二十二なので排除される。
+残る線を
+\[
+ D_\eta=(0,0,0,0,0,\eta,1-\eta)
+ \tag{QLP10}
+\]
+とする。その全六次 Pfaffian の一変数最大公約数は非零定数で、階数は常に六である。
+全対称四次小行列式の最大公約数の零点は $\eta=0,2$ だけで、両点は実対称次元三以下となる。
+$\eta=1\pm i$ は三次元数二十二で排除される。
+それ以外では実関係空間が(QLP1)と一致し、対応は
+\[
+ q=i\frac{\eta-1+i}{\eta-1-i},\qquad
+ \eta=(1+i)\frac{q-1}{q-i}
+ \tag{QLP11}
+\]
+である。全ての使用分母と除外点を含め、表示範囲は正確に
+$q\in\Bbbk^*\setminus\{1,-1,i\}$ となる。
+量子多項式の既証明結果から、その全範囲で正則性が従う。
+
+$B$ の場合、$t_5\ne0$ なら $t_0=t_1=t_3=0$ である。
+この場合を保つ対角群では $B=C$ とでき、残る倍率 $D/B$ で $t_5=1$ に移せる。
+これは(QLP2)の $T_1$ である。
+$t_5=0$ なら $t_1=\pm t_3$ であり、両方零なら $ad$ の射影行が零となる。
+非零なら、$u,v$ で $t_0$ を消し、対角倍率で $t_1=1$ として
+\[
+ (0,1,-1,1,1,0,0),\qquad(0,1,-1,-1,1,0,0)
+ \tag{QLP12}
+\]
+を得る。その三次元数はそれぞれ二十二・二十一であり、排除される。
+
+$L$ の場合は常に $t_3=0$ であり、$t_5\ne0$ なら $t_0=t_1=0$ も従う。
+残る倍率で $t_5=1$ に移すと(QLP2)の $T_0$ となる。
+$t_5=0$ では $ac,ad$ の対称射影行が従属となり、実対称次元が三以下になる。
+これで全七係数が尽くされた。
+
+$T_0,T_1$ は順序 $a<b<c<d$ で全六つの逆順語を書き換え、四つの三次重なりが全て解消する。
+従って PBW、Koszul、所定の Hilbert 級数を持つ。
+巡回テンソルの一次・中間平坦化階数は四・六であり、
+有限 Koszul 双対の完全対から Frobenius 性と AS 正則性、指定した中山を得る。
+ここで低次数 Hilbert の一致だけから正則性を結論していない。
+
+同型の全ては既に求めた $U$ の全安定化群に属する。
+$R$ の正規化を保つ連続部分では $u=v=0$ で、$\eta$ は不変である。
+交換だけが $\eta\mapsto2-\eta$、すなわち $q\mapsto-1/q$ を与える。
+その固定点は許された範囲では $q=-i$ だけであり、量子部分の全自己同型群を得る。
+$r$ の三型は全安定化群で異なるので、$T_0,T_1$ と量子部分は互いに同型でない。
+$T_0$ の係数を射影的に固定する条件は $D=B$、
+$T_1$ では $B=C=D$ であり、これが(QLP3),(QLP4)を与える。
+$T_0$ は交換を含む成分では固定されず、$T_1$ だけは交換と $d$ の符号反転を組み合わせると固定される。
+全群作用式から、それ以外の成分はない。
+負符号は係数共役であり、異符号の区別と非次数付き同型の存在については既述の結果を用いる。
+\end{proof}

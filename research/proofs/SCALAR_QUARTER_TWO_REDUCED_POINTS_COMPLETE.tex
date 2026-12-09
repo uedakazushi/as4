@@ -1,0 +1,74 @@
+\section{スカラー原始四乗根の二被約基点型の全分類}
+\label{sec:scalar-quarter-two-reduced-points-complete}
+\begin{theorem}\label{thm:scalar-quarter-two-reduced-points-complete}
+スカラー中山 $\nu=\pm iI$、純交換子数零で、対称六関係の基点スキームが
+相異なる二つの被約点からなるとする。この全域で、射影・巡回位相・通常同型・
+全次数付き自己同型群および単冪標識は既述の各表示で尽くされる。
+特に、一様な釣り合い特異型 $\mathrm B_{2s}$ の差射影には正比率の平方自由族だけがある。
+その同型は $(h,\tau)\mapsto(-h,-1/(8\tau))$ が生成し、全群は次数倍率 $\mathbb G_m$ である。
+\end{theorem}
+\begin{proof}
+差射影における両交代収縮の階数は二で、両親平面が存在する。
+第\ref{subsec:scalar-quarter-b2s-ex336-one-positive-rigidity}節と
+第\ref{subsec:scalar-quarter-b2s-ex337-negative-empty}節により、
+一方が例外なら両方正に限る。元位相と正則性、重根境界の排除は
+第\ref{subsec:scalar-quarter-b2s-ex335-positive-graph}節、
+第\ref{subsec:scalar-quarter-b2s-ex335-positive-koszul}節、
+第\ref{subsec:scalar-quarter-b2s-positive-double-growth}節で決まっている。
+両親が通常なら第\ref{subsec:scalar-quarter-b2s-intersecting-open-empty}節で横断し、
+第\ref{subsec:scalar-quarter-b2s-ordinary-transverse-pole}節で水平方向は二つとも有限である。
+一方の親積が片側なら第\ref{subsec:scalar-quarter-b2s-ex338-transverse-one-sided}節で除かれる。
+第\ref{subsec:scalar-quarter-b2s-transverse-rank-three}節と
+第\ref{subsec:scalar-quarter-b2s-transverse-rank-drop}節は
+両側の場合で、両親がともに可換の場合を除いた全閉点を除く。
+
+最後に同二節の中央化した座標 $(U,V,H,D,s,t,e,k,j)$ で $k=j=0$ とする。
+ここで $U$ は一つの欠損係数を表し、射影六平面の記号と区別する。$e(t+1)\ne0$ である。
+親の第10行は単元倍を除き $(e+1)(V+H-D)$。
+$D=V+H$ の場合、第19行の $U$ 係数が単元で、$U$ を解いた後の
+第12,18行はそれぞれ単元倍を除き
+\[
+                 (te+e+1)H(V+H),\qquad (e-1)H(V+H)
+\]
+となる。従って $H=0$, $V+H=0$, または $e=1,t=-2$ の三チャートで足りる。
+各チャートで元の主 Pfaffian は恒等的に零である。
+$e=-1$ では同じ第19行で $U$ を消し、第13行が $(t+2)(V+H-D)$ の単元倍となる。
+残った $t=-2$ では第\ref{subsec:scalar-quarter-b2s-transverse-rank-three}節の番号付けで、
+共通単元を除いた同じ交代行列が $F_{9,11}=16P$ を満たす。
+従ってこの場合も階数六と $P\ne0$ は両立しない。
+\path{code/verify_scalar_quarter_b2s_transverse_both_commuting.py} は
+元行列の同次尺度を各成分で共通に保ってこの四チャートを直接検査する。
+これで差射影が尽き、残る境界射影は定理\ref{thm:quarter-two-point-b2s-zw-complete}である。
+
+全体への被覆を確認する。二点の結合直線の消滅一次形式の空間を $S$ とすると、
+定理\ref{thm:scalar-quarter-nonuniform-two-point-complete}が非一様な全対象を扱う。
+一様なら第\ref{sec:quarter-two-point-uniform-pencil-atlas}節の六配置である。
+$\mathrm B_1$ では、第\ref{sec:quarter-rankone-full-atlas}節が追加二次式を九型に分ける。
+第\ref{sec:quarter-rankone-full-q-complete}節の表 (QDQ1) により
+$\mathrm D_0,\mathrm S_0,\mathrm J_0,\mathrm T_0$ の四型が残り、他の五型は空である。
+第\ref{sec:quarter-balanced-rankone}節の固定射影 $Q=cd$ はこのうち $\mathrm T_0$ に当たる。
+
+$\mathrm B_{2n}$ では追加式を $Q=xa^2+yac+ub^2+vbc+wc^2$ と書く。
+二被約点の条件は $v^2-4uw\ne0$ である。
+第\ref{sec:quarter-balanced-nondeg-q-atlas}節の (QBN7) で、
+$uw\ne0$ が第一形式、$u,w$ の一方だけが非零なら第二形式となる。
+$u=w=0$ では $v\ne0$ であり、$x,y$ の非零成分数が二、一、零の場合が
+それぞれ第三、第四、第五形式である。
+第\ref{sec:scalar-quarter-balanced-nondegenerate-complete}節がこの五形式の全対象と同型を与える。
+第四形式 $Q=bc+a^2$ は各符号で一類（第\ref{sec:quarter-balanced-single-correction-complete}節）、
+第五形式 $Q=bc$ は $r\in k^\times\setminus\{1,-1\}$ を $r\sim r^{-1}$ で割った族
+（第\ref{sec:quarter-balanced-two-point}節）である。
+二進族 $b^2+c^2+tbc$ は第一形式の $x=y=0$ に含まれる。
+
+$\mathrm B_{2s}$ は上で完了した。
+$\mathrm U_{111}$ の主部と境界の全同型は第\ref{sec:scalar-quarter-u111-full-isomorphism}節で扱う。
+$\mathrm U_{21}$ は第\ref{sec:quarter-unbalanced-double-q-atlas}節で追加二次式を決め、
+境界四軌道は第\ref{sec:quarter-unbalanced-double-boundary-complete}節、
+主部の二固定軌道は第\ref{sec:quarter-unbalanced-double-main-zero}節および
+第\ref{sec:quarter-unbalanced-double-main-ab}節、一変数族は第\ref{sec:quarter-unbalanced-double-curve-complete}節に従う。
+
+$\mathrm U_3$ は第\ref{sec:quarter-unbalanced-triple-complete}節である。
+一様性は不変で、六配置は互いに異なる軌道である。同じ配置の中では
+各表の完全な正規化群を使っており、表間の同型が新たに加わることはない。
+逆の巡回符号にはすべての係数の共役で同じ結論を得る。
+\end{proof}

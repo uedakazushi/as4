@@ -1,0 +1,114 @@
+\clearpage
+\section{Hilbert級数$(1+t)^4$の非Koszulな二次Frobenius代数}\label{sec:frobenius-nonkoszul-q212}
+\cite[Question 2.12, p.~11]{BILN}は、Hilbert級数$(1+t)^4$を持つ次数付き結合的Frobenius代数で、
+Koszulでないものが存在するかを問う。
+前節の反例の二次双対は、この質問への肯定例を与える。
+ここでは全関係行列と正規化バー複体による直接計算を示し、前節の逐次商基底計算とは別の方法で確認する。
+この節の構成は代数閉性を必要とせず、任意の標数零の体上で成立する。
+
+\begin{theorem}\label{thm:frobenius-nonkoszul-q212}
+次数一の四生成元$X,Y,Z,T$と、次の十個の二次関係で代数$E$を定める。
+\begin{gather*}
+ X^2=T^2=ZT=TZ=0,\qquad XY+YX=YZ+ZY=0,\\
+ XZ+ZX=Y^2,\qquad TY=YT,\qquad TX-XT+2YZ=0,\\
+ 2Z^2-2XT-2TX+YT=0.
+\end{gather*}
+$E$はHilbert級数$(1+t)^4$を持つ二次Frobenius代数であり、
+次数4のgraded symmetric traceを持つ。
+一方、
+\[
+ \dim_k\operatorname{Tor}^{E}_4(k,k)_5=2
+\]
+なのでKoszulではない。従って\cite[Question 2.12]{BILN}への肯定例となる。
+\end{theorem}
+\begin{proof}
+各次数の基底は次の通りである。
+\[
+\begin{array}{c|l}
+0&1\\
+1&X,Y,Z,T\\
+2&YX,Y^2,ZX,Z^2,TX,TY\\
+3&Y^2X,Z^2X,TYX,TY^2\\
+4&TY^2X
+\end{array}
+\]
+次数5は零である。
+これを、元の全語を行列の列に取り、十個の関係を全ての位置へ挿入する直接行列で確認する。
+次数$n$の行数は$10(n-1)4^{n-2}$、列数は$4^n$である。
+その厳密な階数は
+\[
+\begin{array}{c|r|r|r}
+ n&\text{行数}&\text{列数}&\text{階数}\\\hline
+ 2&10&16&10\\
+ 3&80&64&60\\
+ 4&480&256&255\\
+ 5&2560&1024&1024
+\end{array}
+\]
+となる。行階段形の自由列が表示した語であり、商座標行列との積も零であることを確認する。
+次数5が零で、次数一で生成されるので、それ以降の全次数も零である。
+
+$\lambda:E\to k$を、$TY^2X$の係数を取り、それ以外の次数では零となる線型汎関数とする。
+上の基底順序における積対合$E_1\times E_3\to k$と$E_2\times E_2\to k$は
+\[
+ M_{13}=\begin{pmatrix}
+ 0&0&0&-1\\
+ 0&-1/2&1&0\\
+ 0&1&0&0\\
+ 1&0&0&0
+ \end{pmatrix},\qquad
+ M_{22}=\begin{pmatrix}
+ 0&0&0&-1/2&0&1\\
+ 0&0&0&0&1&0\\
+ 0&0&0&1&1&0\\
+ -1/2&0&1&0&0&0\\
+ 0&1&1&0&0&0\\
+ 1&0&0&0&0&0
+ \end{pmatrix}.
+\]
+また$M_{31}=-M_{13}^{\mathsf T}$である。
+三つの行列式は全て$-1$であり、次数0と4の対合も完全である。
+従って$E$はFrobeniusである。
+さらに斉次元について
+\[
+ \lambda(uv)=(-1)^{\deg u\deg v}\lambda(vu)
+\]
+が成り立つので、表示したtraceはgraded symmetricである。
+これは通常の可換性を意味しない。例えば$YX$は非零の基底元であり、$XY=-YX$である。
+
+非Koszul性を二つの直接計算で確認する。
+まず、十関係の直交補は、系\ref{cor:cy-frobenius-not-koszul-five}の六関係と一致する。
+実際、別々に指定した二つの関係行列の階数は10と6で、転置積は零である。
+その二次双対$E^!$の次数5の全関係行列は$1536\times1024$で階数966なので、
+\[
+ \dim(E^!)_5=1024-966=58.
+\]
+$E$がKoszulなら$H_E(t)H_{E^!}(-t)=1$から、この次元は56でなければならない。
+
+さらに正規化バー複体$(E_+)^{\otimes i}$の内部次数5の部分を直接作る。
+ホモロジー次数2、3、4、5の鎖群の次元は、それぞれ
+\[
+ 56,\quad624,\quad1536,\quad1024
+\]
+である。微分は隣接する二因子の積を交代符号で足す標準微分であり、
+上の商座標行列から全ての積を算出する。
+相続く微分の積が零であることを確認し、その階数を計算すると
+\[
+ \operatorname{rank}d_2=0,\qquad
+ \operatorname{rank}d_3=56,\qquad
+ \operatorname{rank}d_4=568,\qquad
+ \operatorname{rank}d_5=966
+\]
+を得る。よって
+\[
+ \dim\operatorname{Tor}^{E}_4(k,k)_5
+ =1536-568-966=2.
+\]
+この内部次数とホモロジー次数の不一致が、非Koszul性を直接示す。
+\end{proof}
+
+\paragraph{文献との対応と範囲}
+対応する質問は\cite{BILN}のarXiv第1版で確認した。
+本節はその存在質問への明示例であり、同稿Question 2.13の一般の有限Koszul判定や、
+四次元AS正則代数の完全分類を解決するものではない。
+直接計算は別方式でも一致したが、独立した数学的監査と先行結果の優先権確認は残る。

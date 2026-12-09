@@ -1,0 +1,83 @@
+\subsection{三成分で原始四乗根のときに残る有理曲面}
+\label{subsec:minus-zero-rank-five-complement-three-fourth}
+\begin{proposition}\label{prop:minus-zero-rank-five-complement-three-fourth}
+三成分の正規化を命題\ref{prop:minus-zero-rank-five-complement-three-entry}と同じに取り、
+$R^2=-1$ とする。$I=R$, $u_0=(1+I)/2$ と置く。
+$t=1/u$, $u=\pm u_0$, $\gamma=0$ であり、
+AS 正則となり得るのは $\beta=-4I$ の次の曲面だけである。
+$A\in k^\times,D\in k$ を取り、
+\[
+ B=-I(D+1+D^2/A),\qquad M=1-I+(B-1)D/A,\qquad
+ Q=1-I+D(2+I-IB-IM)/A .
+\]
+$u=u_0$ での混合対称係数は
+\[
+ S_*=\begin{pmatrix}
+ 1-A-IB-D&-I(A+D)&-I(B+M+3I)&B\\
+ -I(A+D)&A&B&D\\
+ -I(B+M+3I)&B&Q&M\\
+ B&D&M&I(B+ID-1)
+ \end{pmatrix}.
+\]
+$u=-u_0$ では $-S_*$ を取る。各点で平坦化の必要十分条件が成立する。
+曲面上での AS 正則性は未決である。
+\end{proposition}
+\begin{proof}
+前命題より $tu=1$, $u^2=I/2$, $\gamma=0$。$B$ はここでは行列成分の文字で、
+内部形式は $\operatorname{diag}(\beta,0)\ne0$ である。
+まず $u=u_0$ とする。既知の列を前命題と同じ $\bar x_j,Y_j$ と書く。
+$X=[\bar x_1,\bar x_2]$ の先頭二行の行列式は $-2I(\beta+4I)$ である。
+非零ならその二行を主元に $SX=Y$ を解ける。実際、主元行列を $N$ として
+$Z'=X_{\rm bot}N^{-1}$, $Y'=YN^{-1}$ と置けば、
+下側の自由対称ブロック $K$ に対して左下ブロックは
+$V=Y'_{\rm bot}-KZ'$、左上は $Y'_{\rm top}-V^{\mathsf T}Z'$ である。
+$S_{03}=S_{12}$ により $K_{22}=1-I$（ここで $K$ 内は一始まり）であり、
+残る行列方程式を代入すると次を得る。
+\[
+ S=\begin{pmatrix}
+ 0&0&-I(M-\beta/2)&-I\\
+ 0&0&-I&0\\
+ -I(M-\beta/2)&-I&Q&M\\
+ -I&0&M&1-I
+ \end{pmatrix},\qquad Q=u_0(M^2+\beta)-IM\beta/2 .
+\]
+実際、最後の式を課す前の残差は第 $(2,2)$ 成分（零始まり）
+$2[Q-u_0(M^2+\beta)+IM\beta/2]$ だけである。
+
+$\beta=-4I$ では $\bar x_1=(2,2I,0,2I)^{\mathsf T}$,
+$Y_1=(2,0,6,2)^{\mathsf T}$。この一列と $S_{03}=S_{12}$ を解くと、
+五つの自由変数 $A,B,D,Q,M$ を持つ上記の $S_*$ になる。
+$F=(A_0-C)E^{-1}A_0-E^{\mathsf T}$ をこの行列で計算する。
+その成分が生成するイデアルには次の六多項式が属する。
+\begin{align*}
+ &AB+IAD+IA+ID^2,\\
+ &AM+(-1+I)A-BD+D,\\
+ &AQ+(-1+I)A+IBD+IDM+(-2-I)D,\\
+ &B^2+IBD+(-1+I)B+IDM+(-1-2I)D-I,\\
+ &BM+2IB-DQ+IM-2,\\
+ &BQ+IDQ-Q+IM^2-(2+2I)M+4 .
+\end{align*}
+このイデアル包含は有理 Gauss 数上の辞書式順序 $A,B,D,Q,M$ で $F$ の成分の
+Gröbner 基底を取り、各式の剰余が零であることによる。
+$A\ne0$ なら初めの三式が命題の $B,M,Q$ を一意に定める。
+$A=0$ なら $D=0$, $(B-1)(B+I)=0$。
+$B=1$ では $M=-2I$ で $Q$ は自由、$B=-I$ では $M$ が自由で
+$Q=[IM^2-(2+2I)M+4]/(1+I)$。逆に三つの表示を $F$ 自身に代入すると
+その全成分が零であり、必要な階数は定理\ref{thm:minus-zero-rank-five-complement-flags}から従う。
+
+$u,t,S$ を同時に負にすると $J_0=\operatorname{diag}(1,1,1,1,-1)$ により
+$A_0,C$ はそれぞれ $-J_0A_0J_0,-J_0CJ_0$ となり、$E$ は $J_0$ と可換である。
+従って平坦化の全解は二符号で対応する。ここでは符号間の代数同型は仮定しない。
+また有理 Gauss 数上の各恒等式は $I$ のどちらの選択にも有効である。
+
+最後に元の十六関係列の生成するイデアルの次数別商次元を使う。
+両方の $u$ の符号について、上記の $\beta\ne-4I$ の族では
+$\mathbb Q(I)(\beta,M)$ 上の四次元数が $37$、
+$A=0,B=1$ の族では $\mathbb Q(I)(Q)$ 上の五次元数が $57$、
+$A=0,B=-I$ の族では $\mathbb Q(I)(M)$ 上の四次元数が $37$ である。
+検証では二次列から基底六列を選び、各次数で前次数の語に一文字を付加して、
+末尾二文字に二次関係を適用した行を体上で消去する。
+各次数で商への座標写像が全関係を消し自由列上は恒等であることも確認する。
+元の全列から作る固定次数の関係行列は各族で正則に変化し、その階数は特殊化で上がらない。
+従って全閉点で必要次元 $35$ または $56$ を超える。
+\end{proof}

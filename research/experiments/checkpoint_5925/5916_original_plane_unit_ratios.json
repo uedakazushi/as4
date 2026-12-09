@@ -1,0 +1,89 @@
+{
+  "status": "PASS_FRESH_ORIGINAL_SELECTED_PLANE_SOURCES_MATCH_LITERAL_UP_TO_UNITS_ON_FULL_BASE",
+  "domain": "k*tau*(k\u00b2-1)*(tau-4) unit",
+  "plane_common_denominator": "k^2 + k",
+  "source_ratios": [
+    {
+      "key": "Q0",
+      "raw_equals_unit_times_normalized": true,
+      "ratio_numerator": "3*k^2",
+      "ratio_denominator": "864",
+      "numerator_factors": [
+        {
+          "factor": "k",
+          "multiplicity": 2
+        }
+      ],
+      "denominator_factors": []
+    },
+    {
+      "key": "Phi0",
+      "raw_equals_unit_times_normalized": true,
+      "ratio_numerator": "-9/4*k^3 - 9/4*k^2",
+      "ratio_denominator": "-93312",
+      "numerator_factors": [
+        {
+          "factor": "k + 1",
+          "multiplicity": 1
+        },
+        {
+          "factor": "k",
+          "multiplicity": 2
+        }
+      ],
+      "denominator_factors": []
+    },
+    {
+      "key": "Phi2",
+      "raw_equals_unit_times_normalized": true,
+      "ratio_numerator": "-1/2*k^5 - k^4 - 1/2*k^3",
+      "ratio_denominator": "-10368",
+      "numerator_factors": [
+        {
+          "factor": "k + 1",
+          "multiplicity": 2
+        },
+        {
+          "factor": "k",
+          "multiplicity": 3
+        }
+      ],
+      "denominator_factors": []
+    },
+    {
+      "key": "Phi6",
+      "raw_equals_unit_times_normalized": true,
+      "ratio_numerator": "1/2*k^5 + k^4 + 1/2*k^3",
+      "ratio_denominator": "10368",
+      "numerator_factors": [
+        {
+          "factor": "k + 1",
+          "multiplicity": 2
+        },
+        {
+          "factor": "k",
+          "multiplicity": 3
+        }
+      ],
+      "denominator_factors": []
+    },
+    {
+      "key": "P",
+      "raw_equals_unit_times_normalized": true,
+      "ratio_numerator": "-k^2 - k",
+      "ratio_denominator": "-1728",
+      "numerator_factors": [
+        {
+          "factor": "k",
+          "multiplicity": 1
+        },
+        {
+          "factor": "k + 1",
+          "multiplicity": 1
+        }
+      ],
+      "denominator_factors": []
+    }
+  ],
+  "seconds": 4.279288366000401
+}

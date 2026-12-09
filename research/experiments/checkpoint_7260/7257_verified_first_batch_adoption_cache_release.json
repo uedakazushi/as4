@@ -1,0 +1,21 @@
+{
+  "status": "VERIFIED_FIRST_MULTI_PIVOT_BATCH_CHILD_ADOPTED_PARENT_RELEASED_AFTER_SINGLE_PASS_ENTIRE_RAW_AND_COMPRESSED_BYTES_INVERSE",
+  "time_utc": "2026-11-06T01:19:49.024292+00:00",
+  "primary": "work/7252_actual_first_traced_two_pivot_batch_factorized.bin.gz",
+  "primary_compressed_sha256": "5ce06009ff085fa213832fd1c1683980edbec79d557c955fb9ea9e7c2ee8a7d0",
+  "primary_raw_sha256": "9a44f3c5321df141cbe2bca7f661ae128af96246765ef9a3db28721cbf8a69e8",
+  "primary_gzip_level": 3,
+  "removed": "work/7241_actual_eight_source_completion_one_pivot_factorized.bin.gz",
+  "removed_compressed_sha256": "8303b339c1df33e39933d1efebd25bf9fad0bca62bd918092e2baa8c66fe61a4",
+  "removed_raw_sha256": "b5739dc487fe663def748c474d595b63da119dd26511467d8c7518eac7c7baf6",
+  "removed_gzip_level": 1,
+  "bytes_reclaimed": 1322471877,
+  "inverse_binding": "work/7253_full_actual_traced_batch_inverse_binding.json",
+  "regeneration": "7250singlepassinverse on7252child with7252original_keys/operators andallCp/lambda/oldDest files; expectedoldrawb5739d...,gzipLEVEL1restores7241exactRAW/gzipbytes. Then7237+7241operatorsrestores7232;7227domaininverse+7223triangularrestores7213;7212+7209unitrowsrestores7195;7193+7195opsrestores7184;7182zero-stepinverse restores6985R13. Sixactualfullparentbridgesdemonstratedseparately. Preservealloperators.",
+  "formal_inputs_unchanged": true,
+  "stored_sources": 637,
+  "nonzero_sources": 637,
+  "rows": 283,
+  "three_targets_nonzero": true,
+  "individual_known_source_unit_count_not_yet_counted": true
+}

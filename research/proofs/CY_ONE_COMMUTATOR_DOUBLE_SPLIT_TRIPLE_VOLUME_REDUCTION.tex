@@ -1,0 +1,42 @@
+\clearpage
+\section{三交差支持の全体積を八分の一へ帰着する}
+\label{sec:cy-one-commutator-double-split-triple-volume-reduction}
+一般比だけでなく、元の有理係数の全Schurイデアルを消去して体積を確定する。
+
+\begin{theorem}\label{thm:cy-double-split-triple-volume-reduction}
+(TC1)の三交差支持の全候補は$\gamma=1/8$を満たす。
+外側のパラメータは、次の二つの場合に限られる。
+\begin{enumerate}
+\item 分解交換子の場合は$h=-st$, $s-t=\pm1/4$, $st\ne0$である。
+二符号は実生成元変換で交換されるので、$t=s-1/4$へ移せる。
+\item 非分解交換子の場合は$h=1/64$, $t=-s$, $s^2=-1/64$であり、
+前定理の一パラメータPBW族が全候補かつ全正則代数である。
+\end{enumerate}
+従って三交差支持の残る分類課題は、第一の分解枝だけである。
+\end{theorem}
+
+\begin{proof}
+(TC4)の全十五式を、
+$\mathbb Q[x_0,\ldots,x_8,s,t,\gamma,h]$の次数逆辞書式で消去する。
+元の全イデアルから再計算されるGr\"obner基底は166本であり、
+\[
+ h(8\gamma-1),\qquad st(8\gamma-1),\qquad
+ (h+st)(64h-1),\qquad -4\gamma^2+4h+(s+t)^2
+ \tag{TV1}
+\]
+を含意する。この計算では外側の比を分数体へ移しておらず、特殊比も含まれる。
+$h\ne0$から$\gamma=1/8$である。
+
+$h+st=0$なら最後の式が$(s-t)^2=1/16$となる。
+$st\ne0$は命題\ref{prop:cy-double-split-cross-triple-reduction}で証明した。
+同命題の$N=T_{-1/h}G$は$(s,t)$を交換するので、二符号は同型である。
+
+$h+st\ne0$なら$h=1/64$であり、最後の式から$(s+t)^2=0$、すなわち$t=-s$となる。
+ここは前定理の例外比$r=-1$の非分解部分である。
+その全混合係数の消去により$s^2=-1/64$となり、前定理の族だけが残る。
+これで全場合が尽くされる。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_triple\_volume\_reduction.py}は、
+元の全十五式から166本の基底を再計算し、(TV1)と両分岐を厳密に確認する。
+分解枝の正則域と全同型は定理\ref{thm:cy-double-split-triple-decomposable-complete}に従う。

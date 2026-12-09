@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE fixed canonical formII base Q=b\u00b2+bc, x=y=0. Exactly one AS4 class per scalar Nakayama sign; full gradedAutGm\u00d7mu3. General formII/global classification remain open.",
+  "input_sha256": "73029c36e38badf2fa1530d0ba256205a6696c4e9176022bd0ab7847fcd25ce0",
+  "original_QQ_necessities": 66,
+  "source_counts_by_character": [
+    1980,
+    1980,
+    1980
+  ],
+  "QQ_cover_identities": 12,
+  "cover_coefficient_entries": 314,
+  "full_original_cyclic_kernel_rank": 54,
+  "normalized_geometric_candidates_per_sign": 1,
+  "candidate_v": [
+    "0",
+    "-1",
+    "0",
+    "0",
+    "1/2",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0"
+  ],
+  "original_P": "-1",
+  "PBW_order": [
+    "a",
+    "b",
+    "d",
+    "c"
+  ],
+  "PBW_rules": {
+    "(1, 0)": {
+      "(0, 1)": "I"
+    },
+    "(3, 0)": {
+      "(0, 3)": "-I"
+    },
+    "(3, 1)": {
+      "(1, 3)": "-I",
+      "(0, 0)": "1 + I"
+    },
+    "(2, 0)": {
+      "(0, 2)": "I",
+      "(3, 3)": "1 - I"
+    },
+    "(2, 1)": {
+      "(1, 2)": "-I",
+      "(1, 1)": "-1 - I",
+      "(0, 3)": "2"
+    },
+    "(2, 3)": {
+      "(3, 2)": "-I",
+      "(1, 3)": "-2",
+      "(0, 0)": "2"
+    }
+  },
+  "exact_PBW_overlaps": [
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      3,
+      1,
+      0
+    ]
+  ],
+  "original_flattening_ranks": [
+    1,
+    4,
+    6,
+    4,
+    1
+  ],
+  "original_quadratic_dual_H": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0
+  ],
+  "C3_variable_weights": [
+    0,
+    2,
+    2,
+    1
+  ],
+  "C3_relation_weights": [
+    2,
+    1,
+    0,
+    0,
+    2,
+    1
+  ],
+  "full_graded_Aut": "Gm\u00d7mu3",
+  "proved_dependencies": {
+    "certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json": "e50c4caf45eda362da8394dee8eec81a8885cba622cb2499807ec62ce27c1f7c",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_q_atlas_certificate.json": "361527a5882133a3ae94b91ef601f3a6904864e57eab01840dc16f9a49834629"
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "General formsI/II, genericIII ambient coverage, other strata/global coverage and independent audits remain open.",
+    "Only graded automorphism group; Bell\u2013Zhang only ordinary isomorphism existence."
+  ],
+  "elapsed_seconds": 8.76240373798646
+}

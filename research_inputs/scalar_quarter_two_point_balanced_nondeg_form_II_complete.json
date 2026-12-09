@@ -1,0 +1,61 @@
+{
+  "scope": "Fix scalar Nakayama sign. Whole original second form Q=b^2+bc+x*a^2+y*a*c, all x,y over an algebraically closed field of characteristic zero, no PBW/domain/noetherian extra hypothesis. Exhaustive A_y plus B(x,r), all existence/graded isomorphism/graded automorphism conditions; global AS4 remains open.",
+  "proved_dependencies": [
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_II_generic_all_closed_certificate.json",
+      "certificate_sha256": "d0af3e67eb6c722f7298e5a93f48ca0fcc29729204f7c59b70ec6621e53eaf35",
+      "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_II_GENERIC_ALL_CLOSED.tex",
+      "proof_sha256": "2ad583c21509fd769ce708fc73af965fcda344667974e541dc493f10442c4147",
+      "expected_status": "PASS_ORIGINAL_GENERIC_R_ALL_CLOSED_AS_CLASSIFICATION"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_II_discriminant_curve_complete_certificate.json",
+      "certificate_sha256": "ea9c1d7836bbc7525db3d6a927a4888971cd8bb4296d3cde584c0b0a2e2ba435",
+      "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_II_DISCRIMINANT_CURVE_COMPLETE.tex",
+      "proof_sha256": "9a66fe03800aa2ee41d091745c7fc3e3a33f03f56bda00dab3c83ac2a516c68a",
+      "expected_status": "PASS_COMPLETE_ORIGINAL_FORM_II_DISCRIMINANT_CURVE_AS_CLASSIFICATION"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_II_L_curve_complete_certificate.json",
+      "certificate_sha256": "a1215e8f52d77a49162413ec3d4a165685c104dcee384a07672da522dd3751f3",
+      "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_II_L_CURVE_COMPLETE.tex",
+      "proof_sha256": "523c47ef99f3b499a99dec718fad6155ae4e7a8ebcd7f93578c147903c9663c8",
+      "expected_status": "PASS_COMPLETE_ORIGINAL_FORM_II_L_CURVE_AS_AND_ISOMORPHISM_CLASSIFICATION"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_II_C_curve_complete_certificate.json",
+      "certificate_sha256": "1d8807dadef09e104bab466de41827b7eca0c4203d5067dfc9cd6d49b4d74f56",
+      "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_II_C_CURVE_COMPLETE.tex",
+      "proof_sha256": "d4bb3600b55e327de4ce5cfc76e42f673d72d24bc3d324dc0156d252b7e4b566",
+      "expected_status": "PASS_COMPLETE_ORIGINAL_FORM_II_C_CURVE_AS_AND_ISOMORPHISM_CLASSIFICATION"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_II_x_line_complete_certificate.json",
+      "certificate_sha256": "60efb8d0620ee9e44a5b32cda7c0f7a28b5b487e457cddaee2eb3ef76ced0919",
+      "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_II_X_LINE_COMPLETE.tex",
+      "proof_sha256": "214ed713a74cce4ed3926190804a0390643d0b636734ed77b6755e5c5d48ca31",
+      "expected_status": "PASS_ENTIRE_FORM_II_X_LINE_CLASSIFICATION"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_II_y_line_complete_certificate.json",
+      "certificate_sha256": "bd12b1e0fe3671b1d6543c74e030dfae61bb074fd2472d6e23346ec182a5b4cf",
+      "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_II_Y_LINE_COMPLETE.tex",
+      "proof_sha256": "f1bda9f7a75e26cf155e0c4eecb40100e250b0ce9774363e239417b7cfb03701",
+      "expected_status": "PASS_COMPLETE_AC_CORRECTION_LINE_ALL_CLOSED_AS4_CLASSIFICATION"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_II_simultaneous_surface_uniform_AS_certificate.json",
+      "certificate_sha256": "675d1ad95cc1080e66ed45967b778321f2a17d60a622003dc6d580898eb900d1",
+      "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_II_SIMULTANEOUS_SURFACE_UNIFORM_AS.tex",
+      "proof_sha256": "ac1c40b50c6c090b1b228fda6f15d840480230c85519cc93a03435c4b1e56721",
+      "expected_status": "PASS_ALL_CANDIDATE_CLOSED_SIMULTANEOUS_SURFACE_KOSZUL_AS4"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_II_canonical_moduli_certificate.json",
+      "certificate_sha256": "a4fc7c6db0227918ffb09ce8279012ff6eb4a0aa136ff83f9a37f38398390787",
+      "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_II_CANONICAL_MODULI.tex",
+      "proof_sha256": "11ba4d3d2208624d3300074c31836d8de898a987a95166d969746bf2b701d452",
+      "expected_status": "PASS_EXACT_CANONICAL_TWO_INVARIANT_MODULI_PRESENTATION"
+    }
+  ]
+}

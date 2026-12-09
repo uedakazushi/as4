@@ -1,0 +1,118 @@
+\section{既構成の正則曲面の射影パラメータと特殊繊維}
+\label{sec:quarter-balanced-form-II-constructed-fiber-geometry}
+\begin{theorem}
+節\ref{sec:quarter-balanced-form-II-canonical-moduli}の既構成族だけを考え、巡回符号を固定する。
+その全同型類は、次の開集合の各点で一意に表示できる：
+\[
+ \mathcal U_B=\{(\xi,t):t(t+\xi)(\xi+2t)(2\xi+3t-1)(t+1)\ne0\}.
+ \tag{QBGd112}
+\]
+全許容点でKoszul AS正則、大域次元四、Hilbert級数 $(1-z)^{-4}$、
+全次数付き自己同型群は $\mathbf G_m$ である。
+$\eta=-t(t+\xi)$ と置くと、元の射影パラメータとの関係は $\xi=xy,\eta=y^3$ となる。
+この既構成族の、固定した $(\xi,\eta)$、$\eta\ne0$ 上の同型類の個数は
+\[
+\begin{array}{c|c}
+ \text{条件}&\text{既構成族内の個数}\\ \hline
+ D=0&0\\
+ D\ne0,\ LC=0&1\\
+ DLC\ne0&2
+\end{array}
+\qquad
+\begin{gathered}
+ D=\xi^2-4\eta,\\
+ L=\eta-\xi+1,\\
+ C=9\eta-2\xi^2-\xi+1.
+\end{gathered}
+\tag{QBGd113}
+\]
+従ってその像は $\eta D\ne0$ 全体である。
+この写像は準有限エタールで、一般繊維の次数は二、$(L\cup C)\setminus D$ 上の繊維次数は一である。
+三曲線 $D,L,C$ は $(2,1)$ でのみ交わり、その点で共通の接線を持つ。
+一般の $\xi$ における元の非零chartの全候補がこの族に入ることは主張しない。
+\end{theorem}
+\begin{proof}
+\paragraph{全同型類の可逆な座標変換。}
+既証の二つの完全不変量 $(\alpha,\beta)$ に対し、
+\[
+ \xi=\frac{\alpha\beta(\alpha^2-1)}4,\quad
+ \eta=\frac{\beta^2(\alpha^2-1)^3}{64},\quad
+ t=-\frac{\beta(\alpha-1)^2(\alpha+1)}8
+ \tag{QBGd114}
+\]
+と置く。$\rho=\xi+2t$ とすれば、逆写像は
+\[
+ \alpha=\frac\xi\rho,\qquad
+ \beta=-\frac{\rho^3}{t(t+\xi)}=\frac{\rho^3}\eta.
+ \tag{QBGd115}
+\]
+両向きの合成が恒等写像であり、$t^2+\xi t+\eta=0$ であることを有理式として直接確認する。
+(QBGd64) の $K_1,K_2$ はそれぞれ
+\[
+ K_1=8(2\xi+3t-1),\qquad K_2=-8(t+1),\qquad
+ \beta(\alpha^2-1)K_1K_2=-256\rho(2\xi+3t-1)(t+1)
+ \tag{QBGd116}
+\]
+に一致する。従って (QBGd112) は既証の候補開集合に正確に対応し、両写像の分母はそこで単元である。
+これは一般点だけの双有理対応ではなく、開集合の同型である。
+既証の全閉値正則性、全同型の必要十分性と自己同型群が移る。
+
+元の表示との関係も確認できる。$y^3=\eta$ を一つ選び、
+$x=\xi/y,r=\rho/y$ とすれば $r^2=x^2-4y$ である。
+よって元の既構成族 $\mathcal B_{x,r}$ の射影は $Q=b^2+bc+xa^2+yac$ となる。
+$y$ の立方根の選択による $(x,r)$ の変化は既証の $\mu_3$ 同型条件で吸収される。
+逆に任意の元の族の許容点から (QBGd114) が得られる。
+従って固定した射影を代表する $x,y$ を選んでも、表の個数は変わらない。
+
+\paragraph{除外される根を全特殊値で数える。}
+$\eta\ne0$ の下で、二次式
+\[
+ q(T)=T^2+\xi T+\eta
+ \tag{QBGd117}
+\]
+の根は $T=0,-\xi$ ではない。
+残る除外因子に関する終結式は、係数環全体で
+\[
+ \operatorname{Res}_T(q,2T+\xi)=-D,\quad
+ \operatorname{Res}_T(q,T+1)=L,\quad
+ \operatorname{Res}_T(q,3T+2\xi-1)=C
+ \tag{QBGd118}
+\]
+となる。$D=0$ なら $q=(T+\xi/2)^2$ であり、唯一の根は $\rho=0$ なので除外される。
+$D\ne0$ なら二つの根は異なる。
+$L=0$ と $C=0$ の場合の因数分解はそれぞれ
+\[
+ \begin{aligned}
+ q\big|_{L=0}&=(T+1)(T+\xi-1),\\
+ 9q\big|_{C=0}&=(3T+2\xi-1)(3T+\xi+1).
+ \end{aligned}
+ \tag{QBGd119}
+\]
+$D$ を反転したところで、$T=-1$ と $3T+2\xi-1=0$ が同じ根または別々の二根を除外することはない。
+実際、次の恒等式により、$L,C,D$ のいずれか二つの共通零点は $(2,1)$ だけである：
+\[
+ D\big|_{L=0}=(\xi-2)^2,\quad
+ C\big|_{L=0}=-2(\xi-2)^2,\quad
+ D\big|_{C=0}=\frac{(\xi-2)^2}{9}.
+ \tag{QBGd120}
+\]
+従って $D\ne0$ では $LC=0$ のときちょうど一根が除かれ、それ以外ではどちらも許容される。
+全同型類の座標が $(\xi,t)$ なので、異なる許容根は異なる同型類を与える。
+これで (QBGd113) が従う。
+
+$\eta=-t(t+\xi)$ の $t$ に関する微分は $-\rho$ であり、許容域で非零である。
+従って写像はエタールで、有限個の根しかないから準有限である。
+次数二の有限エタール被覆 $q(T)=0$、$\eta D\ne0$ から二つの除外部分を取り除いた写像なので、
+一根だけを除く $L,C$ 上で有限写像であるとは主張しない。
+$(2,1)$ における $D,L,C$ の勾配はそれぞれ $(4,-4),(-1,1),(-9,9)$ であり、いずれも非零で同じ接線を定める。
+\end{proof}
+
+$\xi=0$ では、既証の単独ac補正直線の完全分類と一致する。
+既構成 $B$ 族は $\eta=-1,-1/9$ で一類、それ以外の非零 $\eta$ で二類であり、
+これと非同型な $A_y$ を加えた全個数はそれぞれ二、三である。
+この直線の網羅性は既証の直線分類によるものであり、一般の $\xi\ne0$ への網羅性をここから推測しない。
+永久検証器は \texttt{code/} の次のファイルである。\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\par\noindent
+\texttt{form\_II\_constructed\_fiber\_geometry.py}}\par
+両向きの座標変換、候補開集合、全終結式、特殊曲線の交点と接線を有理数上で厳密に確認する。
+元の一般非零chartの被覆、全体分類、独立監査と新規性調査は引き続き未完了である。

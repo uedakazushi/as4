@@ -1,0 +1,238 @@
+{
+  "status": "PASS",
+  "projection_count": 31,
+  "classified_projection_count": 31,
+  "excluded_projections": 20,
+  "nonempty_classified_projections": 11,
+  "scope": "ScalarNakayama+/-iI,zeroactualcommutators,finiteplanarlength-threecommutativebase. Each row refers to a complete fixed-projection proof, including all values and iso/Aut.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "active_CAS_hash_audit": {
+    "checked_unique_CAS_scripts": 98,
+    "mismatches": []
+  },
+  "projections": [
+    {
+      "model": "simple3_lambda1",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda1_complete_certificate.json",
+      "certificate_sha256": "76e407ccbaddccd1b24e2d14d90522c4b4351f999c35c622b127b3aded97a976",
+      "scope": "Full scalar +/-iI,c0 classification for projection U=<ab-d\u00b2,ac,bc,ad,bd,cd>. Other length-three projections remain open."
+    },
+    {
+      "model": "simple3_lambda2",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda2_complete_certificate.json",
+      "certificate_sha256": "ec51d83be85b4831116f3ee818125998a4d878e8c90b265f8b9e41dfb0165218",
+      "scope": "Complete simple3_lambda2:W2_p,p!=0,+/-1,p~1/p,AutGm\u00b2;M_n,n!=1/4,1/2,3/4,nunique,AutGm;families separated byv0."
+    },
+    {
+      "model": "simple3_lambda3",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_complete_certificate.json",
+      "certificate_sha256": "9ef204b4233d337f30c9e3a129a614e3956f36becbdf89a2918b36f5433028b9",
+      "scope": "Complete fixed-iI,c0 simple3_lambda3 projection: two disjoint regular strata, whole lowopen surface and whole onezero curve; all candidate exclusions/coverage, all values, all iso/Aut."
+    },
+    {
+      "model": "fat3squarezero_lambda_rank1",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_squarezero_complete_certificate.json",
+      "certificate_sha256": "aa38f108f67631cc7d04244d7b4d19a7d120087ea313544fe3fa698dfd20e2ab",
+      "scope": "All scalar +/-iI,c0 candidates with finite square-zero length-three base excluded:two complements by prior theorem,two containing-d flags by new exact growth obstruction."
+    },
+    {
+      "model": "fat3squarezero_lambda_rank2",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_squarezero_complete_certificate.json",
+      "certificate_sha256": "aa38f108f67631cc7d04244d7b4d19a7d120087ea313544fe3fa698dfd20e2ab",
+      "scope": "All scalar +/-iI,c0 candidates with finite square-zero length-three base excluded:two complements by prior theorem,two containing-d flags by new exact growth obstruction."
+    },
+    {
+      "model": "double3_lambda100",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_double_lambda100_complete_certificate.json",
+      "certificate_sha256": "f0b724b8ac4dc5e723aecbfdae8aad11ca699ac5cf2e1c3fecfcb45b41665fff",
+      "scope": "Complete scalar +/-iI c0 double3_lambda100:one ASregular class per u in k."
+    },
+    {
+      "model": "double3_lambda001",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_double_lambda001_complete_certificate.json",
+      "certificate_sha256": "0e89ff3261d7ede27b6b22fdcb678396bfd7e7c7327ac405f1a0c49447105e2b",
+      "scope": "Complete scalar +/-iI,c0 classification for U=<b\u00b2,bc,ac-d\u00b2,ad,bd,cd>:Exactly the affine family D3_eta,all eta in k;eta is an isomorphism invariant."
+    },
+    {
+      "model": "double3_lambda101",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_double_lambda101_excluded_certificate.json",
+      "certificate_sha256": "23e3767f0a4bb3ac98cd3a71befa8349d3c1d8b5c791ea290e5d11a6bf67feb1",
+      "scope": "Entire scalar +/-iI c0 double3_lambda101 projection excluded."
+    },
+    {
+      "model": "double3_lambda010",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_double_lambda010_complete_certificate.json",
+      "certificate_sha256": "66d124ea50f725156558cdf93703c02b73a643c2e76d85102d52ed829b2db7ca",
+      "scope": "Complete scalar +/-iI,c0,double+simple complement lambda010:one regular isomorphism class per Nakayama sign."
+    },
+    {
+      "model": "double3_lambda110",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_double_lambda110_excluded_certificate.json",
+      "certificate_sha256": "89d44052692422ad2ca179b94836b05ecd91c7a690d31a4b7e607ba69a333218",
+      "scope": "Entire scalar +/-iI c0 double3_lambda110 excluded;last double+simple projection completed."
+    },
+    {
+      "model": "curv3_lambda100",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_curvilinear_complete_certificate.json",
+      "certificate_sha256": "0e9bff083ead0a8a99e3494fa46c13f21176419404342bb29d35f10a3ca58efd",
+      "scope": "All scalar +/-iI,c0 candidates with a finite curvilinear length-three base excluded:three complement models andfour containing-d flags."
+    },
+    {
+      "model": "curv3_lambda010",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_curvilinear_complete_certificate.json",
+      "certificate_sha256": "0e9bff083ead0a8a99e3494fa46c13f21176419404342bb29d35f10a3ca58efd",
+      "scope": "All scalar +/-iI,c0 candidates with a finite curvilinear length-three base excluded:three complement models andfour containing-d flags."
+    },
+    {
+      "model": "curv3_lambda001",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_curvilinear_complete_certificate.json",
+      "certificate_sha256": "0e9bff083ead0a8a99e3494fa46c13f21176419404342bb29d35f10a3ca58efd",
+      "scope": "All scalar +/-iI,c0 candidates with a finite curvilinear length-three base excluded:three complement models andfour containing-d flags."
+    },
+    {
+      "model": "simple3_flag_axis_eps1",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_flag_axis_excluded_certificate.json",
+      "certificate_sha256": "53f4b40984a5a4636feaeb84686191fde3e8fb2ea3c80abcbf3f84bb5b4a84e5",
+      "scope": "Entire scalar +/-iI c0 simple3_flag_axis_eps1 projection excluded."
+    },
+    {
+      "model": "simple3_flag_edge_eps0",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_edge0_complete_certificate.json",
+      "certificate_sha256": "fabf04e1f549735faf66818cffc29a3c6c9b48462a1ef54716c23ba7fecd986e",
+      "scope": "Complete scalar +/-iI c0 simple3_flag_edge_eps0:one family F_u,u!=0,-1,u~1/u,andtwo isolated classes N,Z."
+    },
+    {
+      "model": "simple3_flag_edge_eps1",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_edge1_complete_certificate.json",
+      "certificate_sha256": "46414cb6c02b330addd06d4900c7c8eca36985ee18060e14d1aa6c4509cc3795",
+      "scope": "Complete simple3_flag_edge_eps1,all parameters and all isomorphisms/automorphisms;independent audit pending."
+    },
+    {
+      "model": "simple3_flag_full",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_full_flag_complete_certificate.json",
+      "certificate_sha256": "8947ca48b0f51d56e1e5c5061ca1f9b92723a8dc262ffd382162731d4ca19543",
+      "scope": "Complete fullflagprojectionclassification:one familywithz!=0,-1,-2,+/-sqrt2,isoiffzprime=z or2/z,allAutcommonGm;coarseclassesu=z+2/zwith(u+3)(u\u00b2-8)!=0;allboundariesexcluded."
+    },
+    {
+      "model": "double3_flag_b_eps0",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_double_flag_b0_complete_certificate.json",
+      "certificate_sha256": "d5b3aa214a41b5274a06338be51fc829576165685a27fc35e05f2b1f757094b9",
+      "scope": "Complete scalar +/-iI,c0,double+simple containing-d flag U=<b\u00b2,bc,ac,ad,cd,d\u00b2>:exactlytwo regular isomorphism classes per Nakayama sign."
+    },
+    {
+      "model": "double3_flag_b_eps1",
+      "status": "classified_nonempty",
+      "certificate": "certificates/scalar_quarter_finite_three_double_flag_b1_complete_certificate.json",
+      "certificate_sha256": "74821df8d38b2e797d63235c08d334587867502aa0403eebaf1b51ef22525765",
+      "scope": "Complete scalar +/-iI c0 double3_flag_b_eps1:one class per u in k minus {-1}."
+    },
+    {
+      "model": "double3_flag_bc",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_double_flag_bc_excluded_certificate.json",
+      "certificate_sha256": "5be5f18fc133afdf364b585a1765452d86cb1fd06997e1a3a8747cca877db217",
+      "scope": "Entire scalar +/-iI c0 double3_flag_bc projection excluded."
+    },
+    {
+      "model": "double3_flag_a_eps0",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_double_square_flags_excluded_certificate.json",
+      "certificate_sha256": "8853dfbae78d519bb5a26f83c3562dee9513b7f5f302aa8cf9e4aa37657a06f0",
+      "scope": "Complete scalar +/-iI,c0 exclusion for U=<b\u00b2,bc-ad,ac,bd,cd,d\u00b2> andU=<b\u00b2-cd,bc,ac,ad,bd,d\u00b2>."
+    },
+    {
+      "model": "double3_flag_a_eps1",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_double_flag_a1_excluded_certificate.json",
+      "certificate_sha256": "bd36d507aff39b7547b4b2da10fdc777297f488b65b7d7a4a04a6f467915e683",
+      "scope": "Entire scalar +/-iI c0 double3_flag_a_eps1 projection excluded."
+    },
+    {
+      "model": "double3_flag_c",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_double_square_flags_excluded_certificate.json",
+      "certificate_sha256": "8853dfbae78d519bb5a26f83c3562dee9513b7f5f302aa8cf9e4aa37657a06f0",
+      "scope": "Complete scalar +/-iI,c0 exclusion for U=<b\u00b2,bc-ad,ac,bd,cd,d\u00b2> andU=<b\u00b2-cd,bc,ac,ad,bd,d\u00b2>."
+    },
+    {
+      "model": "double3_flag_ac_eps0",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_square_front_exclusions_certificate.json",
+      "certificate_sha256": "4dcd516105b012bf624e8f3c8f12444fec4e3b5771e4daf179c42dab21de4e00",
+      "scope": "Complete exclusion of both remaining curvilinear-three complement models andboth double+simple containing-d flags at[1:0:1]."
+    },
+    {
+      "model": "double3_flag_ac_eps1",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_square_front_exclusions_certificate.json",
+      "certificate_sha256": "4dcd516105b012bf624e8f3c8f12444fec4e3b5771e4daf179c42dab21de4e00",
+      "scope": "Complete exclusion of both remaining curvilinear-three complement models andboth double+simple containing-d flags at[1:0:1]."
+    },
+    {
+      "model": "curv3_flag_c",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_curvilinear_complete_certificate.json",
+      "certificate_sha256": "0e9bff083ead0a8a99e3494fa46c13f21176419404342bb29d35f10a3ca58efd",
+      "scope": "All scalar +/-iI,c0 candidates with a finite curvilinear length-three base excluded:three complement models andfour containing-d flags."
+    },
+    {
+      "model": "curv3_flag_b_eps0",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_curvilinear_complete_certificate.json",
+      "certificate_sha256": "0e9bff083ead0a8a99e3494fa46c13f21176419404342bb29d35f10a3ca58efd",
+      "scope": "All scalar +/-iI,c0 candidates with a finite curvilinear length-three base excluded:three complement models andfour containing-d flags."
+    },
+    {
+      "model": "curv3_flag_b_eps1",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_curvilinear_complete_certificate.json",
+      "certificate_sha256": "0e9bff083ead0a8a99e3494fa46c13f21176419404342bb29d35f10a3ca58efd",
+      "scope": "All scalar +/-iI,c0 candidates with a finite curvilinear length-three base excluded:three complement models andfour containing-d flags."
+    },
+    {
+      "model": "curv3_flag_a",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_curvilinear_complete_certificate.json",
+      "certificate_sha256": "0e9bff083ead0a8a99e3494fa46c13f21176419404342bb29d35f10a3ca58efd",
+      "scope": "All scalar +/-iI,c0 candidates with a finite curvilinear length-three base excluded:three complement models andfour containing-d flags."
+    },
+    {
+      "model": "fat3_flag_b_eps0",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_squarezero_complete_certificate.json",
+      "certificate_sha256": "aa38f108f67631cc7d04244d7b4d19a7d120087ea313544fe3fa698dfd20e2ab",
+      "scope": "All scalar +/-iI,c0 candidates with finite square-zero length-three base excluded:two complements by prior theorem,two containing-d flags by new exact growth obstruction."
+    },
+    {
+      "model": "fat3_flag_b_eps1",
+      "status": "excluded",
+      "certificate": "certificates/scalar_quarter_finite_three_squarezero_complete_certificate.json",
+      "certificate_sha256": "aa38f108f67631cc7d04244d7b4d19a7d120087ea313544fe3fa698dfd20e2ab",
+      "scope": "All scalar +/-iI,c0 candidates with finite square-zero length-three base excluded:two complements by prior theorem,two containing-d flags by new exact growth obstruction."
+    }
+  ],
+  "limitations": [
+    "Independent mathematical audit andnoveltysearchpending.",
+    "Lowlength,emptyandpositive-dimensionalbase/globalAS4classificationremainopen."
+  ]
+}

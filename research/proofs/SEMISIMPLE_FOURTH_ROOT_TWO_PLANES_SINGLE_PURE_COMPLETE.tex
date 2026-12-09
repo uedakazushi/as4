@@ -1,0 +1,148 @@
+\section{原始四乗固有平面で純四次項が片側だけにある場合の階数二全分類}
+\label{sec:semisimple-fourth-root-two-planes-single-pure-complete}
+
+固有値 $(i,i,-i,-i)$ の二平面で、純ブロックの関係階数を二、両純四次成分のうち
+ちょうど一方を非零とする。非零の側を $U$、その固有値を $i$ と記す。逆の場合は全式の
+$i$ を $-i$ に置換する。この二側は異なるスペクトル付き部分であり、
+通常同型による同一視を生じない。以下は全正則性、通常同型、自己同型群を与える。
+
+\paragraph{真正な四次元代数の判定}
+前節の純成分分類から $[aaab]=1$ にできる。
+$L=ab+i ba$ とし、隣接混合 $UUVV$ ブロックを $G$ と書く。
+偶交代ブロックが階数二で $V^4$ ブロックが零なので、$G$ の左支持は
+$\langle a^2,L\rangle$ に入り、その階数は高々一である。実際、元の交代二形式の
+二次元支持を $V^{\otimes2}$ に射影すると、その外積は $V^4$ ブロックを与える。
+$G=0$ なら $U=0$ を課した商は二生成自由代数。$G$ の左支持が $ka^2$ なら
+$a^2\in R$ より $a^4\in W_4$ となり、元トップから独立である。それ以外では
+$b$ の剪断によって $G=L\otimes Q$ と正規化され、偶関係は
+\[
+                  R_{\rm even}=\langle L,a^2-Q(c,d)\rangle .
+\]
+$Q$ が一文字の平方なら $U=0$ とした商は平方一関係の二生成代数で指数増大する。
+階数一の残りは $Q=cd$。後述の次数検算により全点が除外される。
+
+$Q$ を可逆な二行二列とする。前節と同じ
+$K=\left(\begin{smallmatrix}f&b_1&b_2&g\\b_1&x&h&b_3\\b_2&h&y&b_4\\g&b_3&b_4&t\end{smallmatrix}\right)$、
+$M=\left(\begin{smallmatrix}K&C\\C^T&iK^\Gamma\end{smallmatrix}\right)$
+を使用し、$C$ は $G$ を巡回して得る。このとき
+\[
+   \det C=-(\det Q)^2,\qquad KC^{-T}(iK^\Gamma)=C.                 \tag{SP}
+\]
+後者が六関係を得るための必要十分条件であり、これを満たすすべての $K$ が AS 正則である。
+四つの混合関係で全ての $VU$ を $UV$ で書くことができる。
+$Q_{dd}=0,Q_{dc}\ne0$ となる基底を取れる。実際、二次形式の等方線を一つ選び、
+非退化性から対応する片側線形形式は零でない。順序 $a<b<c<d$ で偶関係の先頭語は $ba,dc$。
+全六先頭語がちょうど降順語となり、三次の重なりは前節と同じ次元等式で解ける。
+ここで四つの一文字収縮は独立である。$U$ 二文字の独立性は純四次項から従い、
+$V$ の二文字については $Q$ の可逆性と $G=L\otimes Q$ における $V$ 先頭の巡回成分から従う。
+従って二次 PBW と Frobenius 収縮代数の一致により結論を得る。
+
+\paragraph{残存作用}
+純項と $L$ が $a$ の直線および $b$ の剪断を固定するので、
+$U$ 上で同型は $\operatorname{diag}(A,B)$ に限る。$Q$ を固定したとき $V$ では
+$A T$、$TQT^T=Q$ であり、$\rho=A/B$ と書く。
+$K$ を $V$ 添字の三つの行列
+\[
+    P=\begin{pmatrix}f&b_1\\ b_1&x\end{pmatrix},\quad
+    Z=\begin{pmatrix}y&b_4\\ b_4&t\end{pmatrix},\quad
+    D=\begin{pmatrix}b_2&g\\h&b_3\end{pmatrix}
+\]
+に分けると、それぞれ $\rho TPT^T,\rho^{-1}TZT^T,TDT^T$ へ移る。
+$A$ は全ての自己同型群の直積因子 $\mathbb G_m$ となる。
+以下、指定しない $K$ 成分は零とする。
+
+\paragraph{量子形 $Q=cd-vdc$, $v\ne0,\pm1$}
+$v$ は $v^{-1}$ との順序なし対ごとに一方を採用し、$\{i,-i\}$ では $i$ を採る。
+これは二次形式の合同標準形であり、固定した $v$ の等距離群は
+$T=\operatorname{diag}(z,z^{-1})$。実際 $Q Q^{-T}$ の相異なる固有直線が
+$c,d$ の順序を定め、逆数表示は二直線の交換で得られる。
+\begin{enumerate}
+\item $h\in k^\times$、$g=v/h$。この本系列の自己同型群は $\mathbb G_m^3$。
+\item 上と同じ $g,h$ に対し、表の一成分だけを $1$ とした追加代表がある。
+\[
+\begin{array}{c|cccc}
+\text{追加成分}&f&x&y&t\\\hline
+h^2&i&-i&iv^2&-iv^2
+\end{array}
+\]
+各代表の自己同型群は $\mathbb G_m^2$。複数の条件が同一の $h$ に成立しても
+異なる追加成分は異なる類を与える。
+\item $v=i$ に限り $f=x=1$、$t=-i,y=i$ の孤立代表がさらにある。
+自己同型群は $\mathbb G_m\times\mu_4$。
+\end{enumerate}
+成分 $f,x,y,t$ の $(\rho,z)$ 重みは順に $(1,2),(1,-2),(-1,2),(-1,-2)$。
+これから各規格化と安定化群が従う。
+
+\paragraph{対称形 $Q=cd+dc$}
+等距離群は上の対角トーラスと $c,d$ の交換で生成される。
+\begin{enumerate}
+\item $gh=-1$、順序なしの $(g,h)$ に一代表。
+$g\ne h$ では $\mathbb G_m^3$、$g=h$ ではこれに $z\mapsto z^{-1}$ の
+位数二元を加えた半直積。
+\item $b_2=1,b_3=-1$ の一点。群は $\mathbb G_m^2\times\mu_2^2$。
+実際、対角 $z=\pm1$ と、交換に $z=\pm i$ を組み合わせた二元が $D$ を保つ。
+\item $h^2=i,g=ih$ とし、$(f,y)=(1,0),(0,1),(1,1)$ とする。
+前二者の群は $\mathbb G_m^2$、後者は $\mathbb G_m\times\mu_4$。
+交換された表示は $h^2=-i$ となるためこの表に重複しない。
+\item $h^2=1/2$ の一根を選ぶ。$g=-h,b_3=b_4=1,t=i/h$ とし、
+$f=1/(2t), x=1/t,y=-1/t,b_1=b_2=-1/2$ の一点。
+他方の根は交換で同じ類を表す。群は $\mathbb G_m\times\mu_2$。
+\end{enumerate}
+
+\paragraph{交代形 $Q=cd-dc$}
+$T\in\operatorname{SL}_2$ であり、(SP) は $\det P=\det Z=0$ を含意する。
+$P\ne0$ なら合同により $P=\operatorname{diag}(1,0)$ とし、
+$P=0,Z\ne0$ なら $Z=\operatorname{diag}(1,0)$ とする。
+\begin{enumerate}
+\item $P\ne0$ では $f=1,h^2=i,g=-ih$、$y=0,1$。
+$y=0$ の群は $\mathbb G_m^2$、$y=1$ では $\mathbb G_m\times\mu_4$。
+$P=0,Z\ne0$ では $y=1,h^2=i,g=-ih$ のみで、群は $\mathbb G_m^2$。
+実際、規格化した (SP) ではこれらに $b_2$ だけが加わる。
+残る三角行列の剪断は $b_2$ に $g+h\ne0$ の倍を加えるので一意に零にできる。
+\item $P=Z=0$ では $\det D=-1$。$D=D_s+\delta J$、
+$J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$、
+$D_s$ 対称とすると $\det D_s=-1-\delta^2$。
+$\delta^2\ne-1$ では $D_s=\operatorname{diag}(1,-1-\delta^2)$ が唯一の代表。
+$\delta^2=-1$ では $D_s=\operatorname{diag}(1,0)$ または零。
+各群は $\mathbb G_m^2$ と、順に
+$\mathbb G_m,\mathbb G_a\times\mu_2,\operatorname{SL}_2$ との直積である。
+これは各階数の二変数対称形式の特殊線形合同による。
+\end{enumerate}
+
+\paragraph{Jordan 形 $Q=c^2+cd-dc$}
+残る非対角標準形であり、$g=-h$、$h=\pm i$、$b_2$ 自由。
+各 $h$ に一本のアフィン直線、全群は
+$\mathbb G_m^2\times\mathbb G_a\times\mu_2$。実際、$Q$ の変換は
+交代部分から行列式一、対称部分から $c\mapsto\pm c$ を満たし、
+$d$ の任意の剪断は $K$ を固定する。可逆二変数形式のリストはここまでで尽きる。
+例えば交代部分が非零ならこれを固定し、対称部分を $\operatorname{SL}_2$ 合同で
+階数二、一、零に分ければ、上の量子、Jordan、交代形が得られる。
+純対称の非退化形式が対称形を与える。
+
+上記軌道中に単冪元が現れるのは、直積に $\mathbb G_a$ または
+$\operatorname{SL}_2$ を持つ場合だけである。前者の各元は中心的なので
+その値自身が共役を区別し、中央化群は全群。
+後者は単位と一つの非自明共役類で、非自明元の中央化群は
+$\mathbb G_m^2\times\mathbb G_a\times\mu_2$ である。
+したがって単冪持上げにも定理\ref{thm:finite-unipotent-atlas}を直接適用できる。
+
+\paragraph{被覆の検証}
+\path{code/verify_semisimple_fourth_root_two_planes_single_pure_orbits.py} は
+$\mathbb Q(i)$ 上の (SP) から量子形の五閉集合、$v=i$ の追加集合、
+対称形の五閉集合、交代形の二つの階数一規格化と零規格化、Jordan 形を照合する。
+各場合、掲げた各イデアルへの包含と、その交差の各生成元の四乗が
+元イデアルに入ることを検証する。量子一般部では $v(v^4-1)$ を可逆にしており、
+その全非零例外が交代形、対称形、$v=i$ とその逆数である。
+
+\path{code/verify_semisimple_fourth_root_two_planes_single_pure.py} は $Q=cd$ の
+元の五次小行列式を同様に八閉集合へ分解する。いずれも巡回語からの元行列を用いる。
+検証器の名称 $A,D,G,H$ の四集合は、二つの自由係数と一つの平方根
+（平方が $i$ または $-i$）を持つ。自由係数を順に
+$(b_1,y),(f,b_4),(t,b_1),(x,b_4)$ とでき、それぞれ $(\rho,z)$ 重みが独立なので
+稠密な両非零軌道で $1,1$ にする。両平方根は $\mathbb Q(i)$ 上の共役であり、
+$\mathbb Q(\zeta_8)$ の六関係の四次次元は四集合とも $37$。
+$B,C$ は自由係数 $(b_1,g)$ または $(b_4,h)$ に対応し、第一係数を $1$ にして
+第二係数の有理関数体上で三次次元 $21$ を得る。$P,Q$ では $b_3,t$ が非零で
+重みが独立なのでそれぞれ一軌道であり、五次次元は $59$。
+後者の期待値は $56$ である。関係による各次数商の次元は上半連続なので、
+これらは全特殊化の除外を与える。

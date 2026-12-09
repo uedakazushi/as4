@@ -1,0 +1,8 @@
+from pathlib import Path
+import subprocess,json,hashlib
+positive=json.load(open('work/7410_actual_projected269_seven_cubic_relations_report.json'));assert positive['valid_relations']==7 and all(x['successful_integer_identities']==637 and x['drop_known_unit']for x in positive['relations']);parent=json.load(open('work/7409_full_actual_one_degree3_unit_projection_inverse_binding.json'));relation='work/7407_remaining_seven_cubic_literal_relations.txt';exe='work/7382_strict_unit_row_projection';control='work/7383_zero_three_targets.bin';sha=hashlib.file_digest(open(control,'rb'),'sha256').hexdigest()
+with open('work/7416_actual_literal_zero_target_control.txt','w')as f:subprocess.run([exe,control,relation,'work/7416_actual_literal_zero_target_control',sha],stdout=f,stderr=subprocess.STDOUT,check=True)
+c=json.load(open('work/7416_actual_literal_zero_target_control_report.json'));assert c['actual_target_plus_one_rejections']==21 and c['all_actual_augmented_row_ZZ_identities']==28
+prefix=Path('work/7416_actual_seven_cubic_unit_row_projection');target=Path('/tmp/as4-research')/(prefix.name+'_factorized.bin.gz');link=Path(str(prefix)+'_factorized.bin.gz');tmp=Path(str(prefix)+'_factorized.bin.gz.incomplete');physicaltmp=Path(str(target)+'.incomplete');assert not target.exists()and not link.exists()and not physicaltmp.exists();tmp.symlink_to(physicaltmp);link.symlink_to(target)
+with open(str(prefix)+'.txt','w')as f:subprocess.run([exe,parent['child'],relation,str(prefix),parent['child_raw_sha256']],stdout=f,stderr=subprocess.STDOUT,check=True,timeout=1400)
+assert link.is_symlink()and link.resolve()==physicaltmp;physicaltmp.rename(target);link.unlink();link.symlink_to(target);print('ACTUAL_SEVEN_CUBIC_FORWARD_DONE_FULL_INVERSE_PENDING',flush=True)

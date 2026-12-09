@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('work/7432_bounded_source_row_ideal_Macaulay_search.py').read_text().replace("poolpath='work/7430_actual262_source_ideal_pool.json';D=json.load(open(poolpath));assert D['input_raw_sha256']=='dc1f79d71ad47cbd8ef3ce1b1efbea1a4f4d1a6a1f2848d9e337d955e32dd6f4'and D['all_source_known_unit_entries']==0;", "poolpath=sys.argv[2]if len(sys.argv)>2 else'work/7430_actual262_source_ideal_pool.json';outprefix=sys.argv[3]if len(sys.argv)>3 else'work/7432_bounded_source_row_ideal_Macaulay_search';D=json.load(open(poolpath));assert D['all_source_known_unit_entries']==0;").replace("Path('work/7432_bounded_source_row_ideal_Macaulay_search.json')", "Path(outprefix+'.json')")
+Path('work/7432_bounded_source_row_ideal_Macaulay_search.py').write_text(s)

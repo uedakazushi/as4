@@ -1,0 +1,197 @@
+{
+  "status": "PASS_DOUBLE_CUBIC_T3_POINT_ALL_CANDIDATES_NON_AS_A4_37",
+  "coefficient_point": [
+    "5",
+    "17/4",
+    "3"
+  ],
+  "full_cyclic_kernel": {
+    "all_t_full_kernel_dimension": 12,
+    "constant_unit_pivots": 54,
+    "global_N_is_full_kernel_at_every_t": true,
+    "free_rows": [
+      26,
+      34,
+      39,
+      43,
+      46,
+      52,
+      54,
+      55,
+      57,
+      60,
+      61,
+      65
+    ],
+    "pivot_columns": [
+      48,
+      5,
+      4,
+      8,
+      38,
+      42,
+      13,
+      23,
+      27,
+      28,
+      22,
+      31,
+      35,
+      37,
+      30,
+      1,
+      53,
+      9,
+      45,
+      7,
+      11,
+      40,
+      33,
+      17,
+      3,
+      20,
+      50,
+      64,
+      21,
+      29,
+      25,
+      49,
+      2,
+      19,
+      12,
+      10,
+      36,
+      62,
+      14,
+      47,
+      24,
+      16,
+      6,
+      51,
+      63,
+      18,
+      59,
+      44,
+      0,
+      15,
+      58,
+      32,
+      41,
+      56
+    ]
+  },
+  "exhaustion": {
+    "all1365_rows_five_original_PL_memberships": true,
+    "seven_necessary_ideal_lifts_exact": true,
+    "original_restricted_source_generators": 510,
+    "saturated_projective_chart_exhaustive": true,
+    "projective_closed_candidate_count": 4,
+    "exact_quartic_Bezout_and_R_polynomial": true,
+    "seconds": 10.558770954005013
+  },
+  "growth": {
+    "status": "PASS_EXACT_FOUR_DOUBLE_ROOT_CANDIDATES_GROWTH_A4_37",
+    "field_modulus": [
+      "6681197390272/123630542887",
+      "-9671792339776/123630542887",
+      "5319146403968/123630542887",
+      "-1316557811864/123630542887",
+      "1"
+    ],
+    "Gaussian_extension_irreducible": true,
+    "x": "5",
+    "y": "17/4",
+    "t": "3",
+    "V_coefficients": [
+      [
+        "1390831762682634844716/3787892249489166665",
+        "-1301955384678986736046/3787892249489166665",
+        "821023911691172722089/7575784498978333330",
+        "-43602558770923604433/3787892249489166665"
+      ],
+      [
+        "-358080279418400071571/22727353496934999990",
+        "723884345901328454077/45454706993869999980",
+        "-308721483429386353127/60606275991826666640",
+        "49186313943094612157/90909413987739999960"
+      ],
+      [
+        "-537439237094914827776/3787892249489166665",
+        "527464867108989130756/3787892249489166665",
+        "-341706750440205596199/7575784498978333330",
+        "18147204309555775103/3787892249489166665"
+      ],
+      [
+        "-398954364645605536928/11363676748467499995",
+        "334187114754149539628/11363676748467499995",
+        "-32985267010819243072/3787892249489166665",
+        "10510597971145426304/11363676748467499995"
+      ],
+      [
+        "-5112755057432629032/541127464212738095",
+        "4897963488549180732/541127464212738095",
+        "-1546184391132152019/541127464212738095",
+        "164228093299147286/541127464212738095"
+      ],
+      [
+        "-1030816209289476986/757578449897833333",
+        "1100804594602955047/757578449897833333",
+        "-1546184391132152019/3030313799591333332",
+        "82114046649573643/1515156899795666666"
+      ],
+      [
+        "-44549181354419464699/11363676748467499995",
+        "47544903545167511213/22727353496934999990",
+        "-15977238708365570863/30303137995913333320",
+        "2545535446136782933/45454706993869999980"
+      ],
+      [
+        "-37685905554058261162/199362749973114035",
+        "35420725485871182577/199362749973114035",
+        "-44839347342832408551/797450999892456140",
+        "2381307352837635647/398725499946228070"
+      ],
+      [
+        "-1837548063606999671/45454706993869999980",
+        "51527509969098443017/90909413987739999960",
+        "-30408293025598989707/121212551983653333280",
+        "4844728752324844937/181818827975479999920"
+      ],
+      [
+        "-122541838335608819629/1515156899795666666",
+        "242548118777043213199/3030313799591333332",
+        "-316967800182091163895/12121255198365333328",
+        "16833379563162596815/6060627599182666664"
+      ],
+      [
+        "0",
+        "1"
+      ],
+      [
+        "3"
+      ]
+    ],
+    "hilbert_dimensions": {
+      "3": 20,
+      "4": 37
+    },
+    "seconds": 94.31630324700382
+  },
+  "original_projective_candidate_count": 4,
+  "all_candidates_have_A4_dimension": 37,
+  "all_candidates_non_AS": true,
+  "both_Nakayama_signs": true,
+  "normalizer_orbit_noAS": "xy85/4,t²9,(x³,y³)=(125,4913/64)or(4913/64,125); twelve coefficient points",
+  "all_double_root_coefficient_values_classified": false,
+  "full_AS4_complete": false,
+  "seconds": 111.27015947499603,
+  "scope": "Fixed original firstI x5,y17/4,t3: exactly four projective Punit/rank6 candidates, all A4=37/nonAS. Both Nak signs and full actual D/J orbit of12coefficient points excluded. Whole double-root coefficient surface and fullAS4 remain open.",
+  "input_sha256": "6627ca5830b6c46233d741105fcb25b53183637a009bbd716c4aab1c6a68ebc7",
+  "pinned_files": 354,
+  "limitations": [
+    "Only the fixed double-cubic coefficient point and its12-point actual normalizer orbit.",
+    "No general double-root or discriminant exclusion is claimed.",
+    "CAS Gröbner output is replaced by seven literal exact original-ideal memberships, exhaustive chart and QQ quartic Bezout; complete QQ(i,kappa) realified relation ranks supply growth obstruction.",
+    "Independent audit, novelty and formalization remain pending."
+  ]
+}

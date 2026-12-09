@@ -1,0 +1,45 @@
+\subsection{両親の相反式を同時に解く四項の対称表示}
+\label{subsec:first-i-unrestricted-symmetric-reciprocal-graph}
+
+前節の $S=2c+g+h$, $m=n-3$, $\theta=c^2-gh$ を用いる。二つの標識での
+$X+\alpha$ の単元性から
+\[
+ K_1=(k^2-1)\lambda(1-c)+(k^2-2k-1)g,\quad
+ K_2=(j^2-1)(1-c)+(j^2-2j-1)h\lambda
+\]
+はそれぞれ単元である。$A_0=kK_2$, $B_0=j\lambda^2K_1$ とすれば、
+元の二つの相反式は、それぞれ既知単元倍を除いて全く同じ一式
+\[
+       A_0(4\theta-mgS)+B_0(4\theta-mhS)=0
+\]
+となる。ここでは二比率を結ぶ曲線式の仮定を必要としない。
+
+$g\ne h$ で $gA_0+hB_0=0$ ならば $A_0+B_0=0$ となり、
+$(g-h)A_0\ne0$ に反する。従ってこの開域では
+\[
+  n=3+\frac{4\theta(A_0+B_0)}{S(gA_0+hB_0)}.
+\]
+$m$ の単元性から分子の $A_0+B_0$ も単元である。
+二つの相反親 $Aa=1$、すなわち $g=h$ では、$4\theta-mgS$ は $gSp$ として単元である。
+ゆえにこの閉域での相反式はちょうど $A_0+B_0=0$ である。
+
+\paragraph{元式との照合.}
+$t=(c+\tau)/g$ とおくと
+$c=(gt^2+h)/(2t)$, $\tau=(gt^2-h)/(2t)$,
+$r=gt(t+1)/(gt+h)$, $r_z=h(t+1)/(t(gt+h))$, $d=\lambda t$ である。
+各標識の第\ref{subsec:first-i-diagonal-direct290-global-phase-graph}節の復元式から
+$uC,uc$ も得られる。具体的に $q=\lambda(1-c)$,
+$a_k=k^2-1$, $b_k=k^2-2k-1$,
+$T_1=a_kq+(c+g-1)b_k+(1-c)a_k$ と書けば
+\[
+ uC=\frac{(4\theta-mgS)T_1-2(c+g)SK_1}{(c+g-\tau)SK_1}.
+\]
+もう一方では $g,h$、$k,j$、$\lambda,1/\lambda$ を交換し $\tau$ の符号を変えて同じ式を使う。
+その値は $c_{\mathrm{opp}}/u$ であり、元の相反式の変数 $u c_{\mathrm{opp}}$ へは $s=u^2$ を掛ける。
+第\ref{subsec:first-i-diagonal-direct294-two-ratio-curves}節の先頭二行のそれぞれに
+これらを代入し、$t$ の分母を払う。上記四項を同じ被覆で表した多項式で整除すると
+余りはいずれも零で、商と元の有理式の分母には既知単元だけが現れる。
+$t,gt+h,gt^2-h,g,h,1-c,1\pm\tau,K_1,K_2,k\pm1,j\pm1$ の単元性は
+前節の復元と $gt+h=t(y-\tau)$ による。
+\path{code/verify_first_I_unrestricted_symmetric_reciprocal_graph.py}
+は符号を含めこの二つの有理恒等式と全整除を再生する。

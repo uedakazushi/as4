@@ -1,0 +1,80 @@
+{
+  "status": "PASS_GENERIC_T_AXIS_COMPLETE_TWELVE_AS_POINTS_TWO_CLASSES",
+  "scope": "Characteristic-zero GEOMETRIC GENERIC t onx=y0: originalPunitrank6candidates exactly12knownASpoints, twoisoclasses perNak sign,AutGm; genericiso invariant curve y²=u(4u-7)(u-4). No allclosed t-axis AS classification.",
+  "input_sha256": "0c18e394d0d38449ffb7cc588a05773a94e91f7f38e92b5d439b035552214203",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "source_identity_base_change": "102 rational coefficient denominators nonzero onx=y0 checked atp1009,t3; parent exactQQidentities specialize, not numericalvanishing inference.",
+  "original_threeL_necessity_dependency": "PASS_ALL_NONZERO_T_AXIS_AS_THREE_LINEAR_NECESSITIES",
+  "full_M4_shape": [
+    495,
+    1170
+  ],
+  "M4_nonzero471minor": 564,
+  "boundary_shape": [
+    330,
+    1035
+  ],
+  "boundary_nonzero330minor": 395,
+  "specialized_rank4_norm_minor": 578,
+  "specialized_quotient_image_minor": 922,
+  "positive_minor_prime": 1009,
+  "positive_minor_point": [
+    0,
+    0,
+    3
+  ],
+  "generic_compact_length_upper": 24,
+  "specialized_Pzero_quotient_dimension": 12,
+  "h1_projective_coordinates": [
+    "-2*s*t - f*t^2 + 3*f - t*r",
+    "3*s + 2*f*t + r",
+    "-f*t^2 + 6*f",
+    "-9*s - 4*f*t - r",
+    "s",
+    "f",
+    "-7/2*s - f*t - 1/2*r",
+    "s*t + 1/2*f*t^2 - 1/2*f + 1/2*t*r",
+    "7/2*s + 2*f*t + 1/2*r",
+    "s*t + 1/2*f*t^2 + f",
+    "-6*s*t - 3*f*t^2 + 3*f - t*r",
+    "r"
+  ],
+  "h1_projective_quadrics": [
+    "11*s^2 + 9*s*f*t + 4*s*r + 3/2*f^2*t^2 + 3/2*f^2 + 3/2*f*t*r + 1/2*r^2",
+    "-3*s^2*t^2 + 21*s^2 + 3*s*f*t^3 - 3*s*f*t + 3*f^2*t^4 - 27/2*f^2*t^2 + 15*f^2 + 3/2*f*t^3*r - 6*f*t*r"
+  ],
+  "allclosed_h1_projective_family_finiteflat_degree": 4,
+  "exact_reflection": [
+    "s+f*t",
+    "-f",
+    "-8*s-4*f*t-r"
+  ],
+  "exact_t_sign_action": "t->-t,(s,f,r)->(-s,f,-r)",
+  "exact_diagonal_conics": [
+    "3/4*U^2 - 1/4*f^2*t^2 + 3/2*f^2 - 1/2*f*w*t + 1/2*w^2",
+    "-3/4*U^2*t^2 + 21/4*U^2 + 3/4*f^2*t^4 - 27/4*f^2*t^2 + 15*f^2 + 3/2*f*w*t^3 - 6*f*w*t"
+  ],
+  "exact_binary_class_quadric": "f^2*t^4 - 7*f^2*t^2 + 9*f^2 + 2*f*w*t^3 - 5*f*w*t + w^2*t^2 - 7*w^2",
+  "exact_P_diagonal": "-2*U*f^2*t^4 + 5*U*f^2*t^2 - U*f*w*t^3 + 7*U*f*w*t + U*w^2*t^2 + 2*U*w^2",
+  "four_AS_seed_points_dependency": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_BINARY_ZERO_COMPLETE.tex",
+  "curve_bar_specialization_argument": "All four reduced seedpoints AS; finiteetale atseed, eachcurve component meetsseed, applyfinitebarcomplexrank semicontinuity degreebydegree to curve, thenmu3conjugates.",
+  "generic_original_candidate_scheme_length": 12,
+  "generic_all_candidates_Koszul_AS": true,
+  "generic_fixed_projection_iso_classes_per_Nak_sign": 2,
+  "generic_automorphism_group": "Gm",
+  "generic_full_iso_invariants": [
+    "u=t^2",
+    "z=t*w/f aftermu3 h1normalization"
+  ],
+  "generic_invariant_curve": "u^3 + 2*u^2*z - 7*u^2 + u*z^2 - 5*u*z + 9*u - 7*z^2",
+  "birational_elliptic_curve": "Y^2=u*(4*u-7)*(u-4)",
+  "allclosed_AS_classification": false,
+  "limitations": [
+    "Only geometric generic t, not allclosed ASregularity or allclosed exhaustion.",
+    "Finiteflat degree4 projective constructed family is an allclosed statement, but its Punit AS locus is not allclosed classified here.",
+    "Full AS4 classification, independent audit and novelty remain open."
+  ],
+  "seconds": 1.0761870110000018
+}

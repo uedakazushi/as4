@@ -1,0 +1,25 @@
+{
+  "status": "PASS_ACTUAL_NONUNIT_POLYNOMIAL_TWO_SOURCE_COMPLETION_ALL275_ROWS_INDEPENDENT_TWO_VARIABLE_INTEGER_POLYNOMIAL_IDENTITIES_AND_ACTUAL_NONPIVOT_PLUS_ONE_REJECTION",
+  "parent_full_compressed_sha256": "c81db8aa16723a949840b54e2c4084f7f50807bac937fec2a0893010f97c4897",
+  "parent_full_compressed_sha256_freshly_checked": true,
+  "extracted_source_parent_prefix_CRC_not_checked": true,
+  "extracted_gzip_and_both_native_snapshot_full_CRC_checked": true,
+  "source_keys": [
+    425,
+    1633
+  ],
+  "replacement_destination": 1633,
+  "actual_all_word_row_identities_checked": 275,
+  "negative_actual_nonpivot_word": 34,
+  "weight425_is_nonunit_polynomial": true,
+  "weight1633_is_known_unit": true,
+  "artifact_hashes": {
+    "work/7305_actual_original_source425.bin.gz": "dbf13c183e3873019d5f21617ed83caa81322e714e3e3da25dec7e4cf70af0e7",
+    "work/7302_actual_polynomial_division_batch_op_0_original_destination.bin.gz": "303f0b8125f63ff8e11f5740da1584ba13d9509b8cf31dea08c585757e456c38",
+    "work/7302_actual_polynomial_division_batch_op_0_pivot.bin.gz": "b7e060709076ced0b53b965e3329f1871f774706bc18f195d008d0f2e3701ef6",
+    "work/7302_actual_polynomial_division_batch_auto_unitizer_0_weights.txt": "570805089a79e3c8813d0a6e8017869650b69ac9b039523bf4219265bca4bb35",
+    "work/7302_actual_polynomial_division_batch_auto_unitizer_0_row_witness.json": "4f7a66e8cf1b584871fd68fa38178a54834095125aa2222771724d7998d4e3af"
+  },
+  "seconds": 2.0362425509956665,
+  "scope": "Independent two-variable polynomial reconstruction of actual full source completion only. Native Gaussian/full parent inverse separate. No fullclassification claim."
+}

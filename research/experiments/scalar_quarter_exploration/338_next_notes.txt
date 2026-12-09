@@ -1,0 +1,5 @@
+338正式verifier PASS。W=<b,c-d>全排除。十九完全核・60H²所属式、九H恒等零核。大きい入力はgzip圧縮し、FLINTの有理多変数多項式で厳密検証。原稿Q3MX。
+339は最後のW=<b-c,d>。全グラフV=(a(b-c),ad,bc+ta²+uab,cd+va²+wab,d²+xa²+yab)。b→b+Xd+La,c→c+Laで(t,u,v,w,x,y)→(t+uL+L²-X(v+wL),u+2L-Xw,v+wL,w,x+yL,y)。トーラスaα,bβ,cβで(t,u,v,w,x,y)→(α²t/β²,αu/β,α²v/β,αw,α²x,αβy)。平面外a1,b=c,d0でb²+t+ub=v+wb=x+yb=0が追加点条件。
+w!=0ではL=-v/w,X=(u+2L)/wでu=v0,w1。y!=0をy1、y0でt0/1。t=x0は二点支持に反する。w0,y!=0ではL=-x/yでx0。v!=0はXでt0、α³vy1でv=y1,u自由。v0ではt!=0、α⁴y²t1,β=1/(αy)でt=y1,u自由。w=y0,v!=0はL=-u/2,Xでt0、v1,x0/1。w=y=v0はL=-u/2でu0、二点支持よりx!=0、x1,t0/1へ。
+339原始九族の核・Pfはcy0_339_bcdiff_normalforms.pyと_pf.py。追加境界五族は_boundary.py。合計14核、五H零・九H²証明で全排除の見通し。全九lift完了、log末尾zero確認が必要。339正式verifier/TEXはこれから。主要族w1y1はt,x自由、Kminor=-2x²(t+x²-x)^3,Mminor4ix²(t+x²-x)。x0はt!=0、J0=t+x²-xはx!=0で完全核あり。w1y0t1ではx0,x1の別核、w1y0t0はx!=0,x1別核。全詳細はwork/339_*log。
+339が完了すればN3全旗が334--339で揃い、正則対象は329Ore三層のみになる。平面制限四次元の場合、基点一点支持、c0その他の全体分類は未完。独立監査、新規性も未完。

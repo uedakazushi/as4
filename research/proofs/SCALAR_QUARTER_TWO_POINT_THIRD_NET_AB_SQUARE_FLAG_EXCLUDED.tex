@@ -1,0 +1,114 @@
+\clearpage
+\section{第三平面型の $ab$ 平方旗の全排除}
+\label{sec:scalar-quarter-two-point-third-net-ab-square-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-ab-square-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、平面 $a=0$ への制限が
+$N_3=\langle bc,cd,d^2\rangle$、かつ $U\cap aV=\langle a^2,ab\rangle$ となる対象は存在しない。
+全グラフ係数と全退化境界を含む。
+\end{theorem}
+\begin{proof}[八模型による被覆]
+全グラフを
+\[
+ \langle a^2,ab,bc+Pac+Vad,cd+Sac+Tad,d^2+U_cac+Z_cad\rangle
+ \tag{Q3AB1}
+\]
+と書く。$b\mapsto b-Pa,c\mapsto c-Ta,d\mapsto d-Z_ca/2$ により
+\[
+ G_b(p,s,u)=\langle a^2,ab,bc+pad,cd+sac,d^2+uac\rangle,
+ \quad(p,s,u)=(V,S-Z_c/2,U_c)
+ \tag{Q3AB2}
+\]
+となる。関係基底変換の行列式は一である。
+$a\mapsto\alpha a,b\mapsto\beta b,c\mapsto\gamma c$ は
+\[
+ (p,s,u)\mapsto(\alpha p/(\beta\gamma),\alpha s,\alpha\gamma u)
+ \tag{Q3AB3}
+\]
+と作用する。$s\ne0$ なら $\alpha=1/s$、そうでなければ $\alpha=1$ とする。
+$u\ne0$ なら $\gamma=1/(\alpha u)$、そうでなければ $\gamma=1$ とする。
+$p\ne0$ なら $\beta=\alpha p/\gamma$、そうでなければ $\beta=1$ とする。
+全倍率は非零なので、全係数は $B_{psu}=G_b(p,s,u)$、$p,s,u\in\{0,1\}$ の八模型で覆われる。
+\end{proof}
+\begin{proof}[八つの完全核]
+全十一方向の巡回制約 $M$ と完全核 $N$ の小行列式は次のとおりである。
+\[
+\begin{array}{c|r|r|l|r}
+ \text{模型}&\dim\ker M&\det N_*&\det M_*&\text{非零八次 Pfaffian 数}\\\hline
+ B_{000}&7&128&i/2&88\\
+ B_{001}&5&32&2+2i&\text{不要}\\
+ B_{010}&7&128&-1/2&135\\
+ B_{011}&5&32&2-2i&\text{不要}\\
+ B_{100}&7&128&i/2&146\\
+ B_{101}&4&16&16&\text{不要}\\
+ B_{110}&7&128&-1/2&157\\
+ B_{111}&4&16&16&\text{不要}
+\end{array}\tag{Q3AB4}
+\]
+全て $MN^{\mathsf T}=0$ を満たす。
+$B_{001},B_{011}$ では必要な六三次式 $H_j$ が恒等的に零となる。
+$B_{101},B_{111}$ の核係数を $z_0,\ldots,z_3$ とすると
+\[
+ H=(128z_2z_3^2,0,-64z_3^3,0,0,0),\qquad F_{[:,4]}=4z_3a^2.
+ \tag{Q3AB5}
+\]
+従って必要な非零条件が実平方関係を強制する。
+残る四模型では定数可逆な変換で実係数の位相補正済み核係数
+$\xi_0,\ldots,\xi_6$ を取り、八次 Pfaffian イデアルを $I$ とする。
+以下の添字は全て零始まりである。
+$B_{110}$ は全六個の $H_j^2\in I$ により排除される。
+\end{proof}
+\begin{proof}[$B_{000}$]
+全 $j$ と次の六個の $g$ に対して $(gH_j)^2\in I$ を検証する。
+\[
+ g=\xi_4,\ \xi_2\xi_3,\ \xi_2\xi_5,\ \xi_2\xi_6,
+ \ \xi_3\xi_6,\ \xi_5\xi_6.
+ \tag{Q3AB6}
+\]
+必要な $H\ne0$ より六個とも零である。
+$\xi_2\ne0$ なら $\xi_3=\xi_4=\xi_5=\xi_6=0$ となり、
+$F_{[:,2]}=-2\xi_2a^2$ によって排除される。
+$\xi_6\ne0$ なら $\xi_2=\xi_3=\xi_4=\xi_5=0$ となり、
+$F_{[:,2]}=2\xi_6d^2$ によって排除される。
+残る全候補は
+\[
+ \xi_2=\xi_4=\xi_6=0,\qquad
+ (\xi_0,\xi_1,\xi_3,\xi_5)\in k^4
+ \tag{Q3AB7}
+\]
+という全多項式族に含まれる。
+その全十一関係列を用いた有理関数体上の厳密な商計算は
+Hilbert 関数 $1,4,10,20,36$ を与える。
+固定次数の関係行列の階数は特殊化で増えないため、全四係数で
+$\dim A_4\ge36>35$ である。従って全特殊値を含め排除される。
+\end{proof}
+\begin{proof}[$B_{010}$ と $B_{100}$]
+$B_{010}$ では全 $j$ と $g\in\{\xi_1,\xi_2,\xi_3,\xi_6\}$ に対して
+$(gH_j)^2\in I$ を検証する。
+従って全四係数は零であり、
+\[
+ H=(0,8\xi_0\xi_4\xi_5,0,0,0,-\xi_0\xi_4\xi_5),\qquad
+ F_{[:,1]}=-2\xi_0a^2.
+ \tag{Q3AB8}
+\]
+必要な非零条件より $\xi_0\ne0$ なので、実平方関係が生じる。
+
+$B_{100}$ では全 $j$ と
+$g\in\{\xi_3,\xi_4,\xi_5,\xi_2\xi_6\}$ に対して
+$(gH_j)^2\in I$ を検証する。
+従って $\xi_3=\xi_4=\xi_5=\xi_2\xi_6=0$ であり、
+\[
+ H=(0,-\xi_1\xi_2^2,0,0,-\xi_0\xi_6^2,0).
+ \tag{Q3AB9}
+\]
+$H\ne0$ なら $\xi_2,\xi_6$ のちょうど一つが非零である。
+前者では $F_{[:,2]}=-2\xi_2a^2$、後者では $F_{[:,2]}=2\xi_6d^2$ となる。
+両方とも実平方関係の障害で排除される。
+これで八模型の全候補が排除された。係数共役で $-iI$ も同様である。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_}\\
+\texttt{ab\_square\_flag\_excluded.py}。\par
+八完全核、90 個の多項式恒等式、全四係数での Hilbert 下界、
+全グラフ変換と全八境界の被覆を確認する。
+独立監査、新規性調査、残る $ad$ 平方旗・平方非包含旗と全体分類は未完了である。

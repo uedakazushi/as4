@@ -1,0 +1,91 @@
+{
+  "status": "EXACT_RESCALE_AND_PIVOT_FACTOR_INVENTORY_PARTIAL_RANK_STAGE_ONLY",
+  "counts": {
+    "ROW": 491,
+    "PIVOT": 52,
+    "COL": 1056
+  },
+  "factors": {
+    "q": {
+      "degrees": [
+        0,
+        1,
+        0
+      ],
+      "terms": 1
+    },
+    "u": {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "terms": 1
+    },
+    "s": {
+      "degrees": [
+        1,
+        0,
+        0
+      ],
+      "terms": 1
+    },
+    "u - 4": {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "terms": 2
+    },
+    "u^2 - 12*u + 16": {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "terms": 3
+    },
+    "u - 8": {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "terms": 2
+    },
+    "u - 12": {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "terms": 2
+    },
+    "u - 2": {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "terms": 2
+    },
+    "u - 6": {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "terms": 2
+    },
+    "u + 4": {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "terms": 2
+    }
+  },
+  "seconds": 0.035729485971387476
+}

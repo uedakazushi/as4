@@ -1,0 +1,121 @@
+{
+  "status": "COMPLETE_BOUNDED_COMPOSITE_UNIT_PREVIEW_RUNS_NO_MATRIX_OPERATION",
+  "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+  "results": [
+    {
+      "candidate_index": 0,
+      "preview_file": "work/8432_composite_unit0_full_preview.json",
+      "status": "EXACT_FULL_SOURCE_MULTI_AXPY_PREVIEW_KNOWN_UNIT_PIVOT_NO_MATRIX_OPERATION_APPLIED",
+      "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+      "scalar_raw_sha256": "3d3ef6344c81a6d14cab21350bc03921950043c670c5b5379776073dec469035",
+      "source_a": 282,
+      "donors": 4,
+      "pivot_word": 4144,
+      "source_A_terms_before": 0,
+      "constructed_source_terms": 164023,
+      "constructed_source_rows": 130,
+      "exact_full_source_combination_ZZ_identities": 130,
+      "literal_pivot_raw_sha256": "406cd912f543dadcc96cd9da1c0a8f8eacc6d12ca3c43f505706e0b99fbb8dcc",
+      "target_previews": [
+        {
+          "key": 6000,
+          "terms_before": 500716,
+          "terms_after": 544637,
+          "rows_after": 129
+        },
+        {
+          "key": 6001,
+          "terms_before": 517544,
+          "terms_after": 561949,
+          "rows_after": 129
+        },
+        {
+          "key": 6002,
+          "terms_before": 480406,
+          "terms_after": 522964,
+          "rows_after": 129
+        }
+      ],
+      "total_target_terms_before": 1498666,
+      "total_target_terms_after": 1629550,
+      "seconds": 38.5236
+    },
+    {
+      "candidate_index": 2,
+      "preview_file": "work/8432_composite_unit2_full_preview.json",
+      "status": "EXACT_FULL_SOURCE_MULTI_AXPY_PREVIEW_KNOWN_UNIT_PIVOT_NO_MATRIX_OPERATION_APPLIED",
+      "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+      "scalar_raw_sha256": "55febde589d9555d1c1cc7a632c2bd04df2e1dc33c8f3e80743273381fa10f2d",
+      "source_a": 1409,
+      "donors": 7,
+      "pivot_word": 4144,
+      "source_A_terms_before": 83623,
+      "constructed_source_terms": 164023,
+      "constructed_source_rows": 130,
+      "exact_full_source_combination_ZZ_identities": 130,
+      "literal_pivot_raw_sha256": "19155bd9b7d26528afd88ffca0ab2c7c683ef3914706ae853f5d8a38f84fbbf5",
+      "target_previews": [
+        {
+          "key": 6000,
+          "terms_before": 500716,
+          "terms_after": 544637,
+          "rows_after": 129
+        },
+        {
+          "key": 6001,
+          "terms_before": 517544,
+          "terms_after": 561949,
+          "rows_after": 129
+        },
+        {
+          "key": 6002,
+          "terms_before": 480406,
+          "terms_after": 522964,
+          "rows_after": 129
+        }
+      ],
+      "total_target_terms_before": 1498666,
+      "total_target_terms_after": 1629550,
+      "seconds": 37.4153
+    },
+    {
+      "candidate_index": 4,
+      "preview_file": "work/8432_composite_unit4_full_preview.json",
+      "status": "EXACT_FULL_SOURCE_MULTI_AXPY_PREVIEW_KNOWN_UNIT_PIVOT_NO_MATRIX_OPERATION_APPLIED",
+      "input_raw_sha256": "f14f64248ebb9e7db172afc59f9e4f6153fbd2ffa133f568e49c5b47b1e9d70b",
+      "scalar_raw_sha256": "9111738df931c6f573b6b3db74d4358fd83d1b88dac08a69d71fbd4b4a0e0878",
+      "source_a": 1409,
+      "donors": 7,
+      "pivot_word": 4144,
+      "source_A_terms_before": 83623,
+      "constructed_source_terms": 162988,
+      "constructed_source_rows": 130,
+      "exact_full_source_combination_ZZ_identities": 130,
+      "literal_pivot_raw_sha256": "99c56032e6754bfb0cf866f36a48fe978adaaa891b15057918dbaf1a571d5032",
+      "target_previews": [
+        {
+          "key": 6000,
+          "terms_before": 500716,
+          "terms_after": 544610,
+          "rows_after": 129
+        },
+        {
+          "key": 6001,
+          "terms_before": 517544,
+          "terms_after": 561922,
+          "rows_after": 129
+        },
+        {
+          "key": 6002,
+          "terms_before": 480406,
+          "terms_after": 522940,
+          "rows_after": 129
+        }
+      ],
+      "total_target_terms_before": 1498666,
+      "total_target_terms_after": 1629472,
+      "seconds": 37.4183
+    }
+  ],
+  "seconds": 113.78426118398784
+}

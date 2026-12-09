@@ -1,0 +1,112 @@
+\section{二被約基点で乗法束の階数が低下する全対象の分類}
+\label{sec:scalar-quarter-nonuniform-two-point-complete}
+\begin{theorem}\label{thm:scalar-quarter-nonuniform-two-point-complete}
+中山が $\pm iI$、純交換子が零、対称射影の基点スキームが正確に二つの被約点であるとする。
+両点で消える一次式の二次元空間 $S$ に対し、ある $0\ne a\in S$ で
+$V\to SV/(U\cap SV),\ h\mapsto ah$ の階数が二未満である全対象は、各符号につき次の三行で尽くされる。
+\begin{enumerate}
+\item 核に $a$ が入る場合は定理\ref{thm:scalar-quarter-nonuniform-square-complete}の
+一径数族 $A_L,\ L\in k^\times$ である。
+\item 横断旗の第一ネットでは定理\ref{thm:scalar-quarter-rank-drop-transverse-nets}の二つの Ore 族である。
+\item 横断旗の第二ネットでは
+\[
+ U=\langle ab,ac,ad,bc,(b-c)d,d^2+a^2\rangle
+\]
+の射影だけに対象がある。次の曲面の全閉点が実在する正則対象を与える。
+位相の表示を $t\in k^\times$ および $[B:K:C:D]\in\mathbb P^3$ とし
+\begin{align*}
+ B&=-C-2K-2K/t,\qquad g=D^2-B^2-2BK\ne0,\\
+ t^2(t-1)(D^2-C^2)+4KtC+4K^2(t+1)&=0 .
+\end{align*}
+全通常同型は次の二変換で生成される有限作用の軌道である。
+\[
+ (t,[B:K:C:D])\longmapsto(t,[B:K:C:-D]),\qquad
+ (t,[B:K:C:D])\longmapsto(t^{-1},[C:K/t:B:-D]).
+\]
+\end{enumerate}
+異なる行・異なる符号の間には同型がない。全て Koszul AS 正則、大域次元四、Hilbert 級数 $(1-z)^{-4}$ である。
+\end{theorem}
+
+\begin{proof}[全射影と位相の復元]
+階数零は定理\ref{thm:scalar-quarter-rank-drop-transverse-nets}の平面上の二次式交叉により不可能である。
+階数一の三次元核が $a$ を含むかどうかで前二定理のいずれかを適用できる。
+横断旗の正則射影には階数低下直線が一つしかないので、平方包含の正則射影との重複もない。
+その二定理から第三行だけを補えばよい。
+
+第三行に掲げた六対称式を表示順に極化し、$i$ 倍した六交代方向を辞書順に加え、既出の元巡回核を取る。
+その自由行座標 $v_0,\ldots,v_{11}$ は付属検証の定数行列で一意に指定する。主 Pfaffian を $P$ とする。
+階数六に必要な全八次 Pfaffian と $hP-1$ のイデアルから次式を得る。
+\[
+\begin{gathered}
+ v_0=v_3=v_6=v_9=v_{10}=0,\qquad 2v_4=-v_{11},\\
+ h v_8(v_{11}^2-v_1^2-2v_1v_5)=1,\qquad
+ v_2(v_1+v_7+2v_5)+2v_8v_5=0 .
+\end{gathered}
+\]
+射影を保つ $b,c$ の交換は、これらの元座標で $v_2,v_8$ を交換する。
+従っていずれも単元であり、$v_8=1$ とする。
+全位相は
+\[
+ (0,B,t,0,-D/2,K,0,C,1,0,0,D).
+\]
+ここで $B,K,C,D$ はまずアフィン座標である。元の Pfaffian に順に代入し、
+$hg-1$ を加えた有理数上のイデアルで還元すると表示の曲面式が従う。
+逆に上の $B$ を代入した全 Pfaffian の分子は、四変数多項式環そのものでこの曲面式の倍数である。
+元 $P$ と $g$ の差についても同じ倍数性が成り立つ。従って $t=1$ の二成分を含め、
+各点で確かに $P\ne0$ かつ元行列の階数は六である。
+元の交代行列を $M$、その対称六枠の部分を $M_{SS}$、十二枠を $F$ とすれば、
+元の関係の六列は $FM_{:,S}M_{SS}^{-1}$ で復元できる。
+
+\end{proof}
+\begin{proof}[全点での正則性]
+$t=1$ では $K(C+2K)=0$ である。$K=0$ なら $B=-C$、
+$D^2\ne C^2$ であり、$C=-2K$ なら $B=-2K,\ D\ne0$ である。
+節\ref{subsec:quarter-rank-drop-n2-ab-regular}の二つの Koszul 旗がこれらの全点に適用される。
+$t\ne1$ では曲面上の恒等式
+\[
+ D^2=(C+2K/t)\left(C-\frac{2K(t+1)}{t(t-1)}\right),\qquad
+ g=-\frac{2K(t+1)}{t-1}(C+2K/t)
+\]
+により $t\ne-1,\ K(C+2K/t)\ne0$ である。
+$s=D/(C+2K/t)$ と置くと
+\[
+ C=\frac{4K}{(t-1)(1-s^2)}-\frac{2K}{t},\qquad
+ D=\frac{4Ks}{(t-1)(1-s^2)},\qquad s^2\ne1 .
+\]
+この開集合の全点で、節\ref{subsec:quarter-rank-drop-n2-surface-regular}の
+Frobenius 代数のコロン等式による Koszul 旗が成立する。
+符号を交換した場合は係数共役で従う。
+\end{proof}
+
+\begin{proof}[通常同型と全群]
+第三行で階数の低下直線 $ka$ は一意であり、その核 $\langle b,c,d\rangle$ が内在的である。
+射影正規化群は全体スカラー倍のほか
+\[
+ M_m=\operatorname{diag}(1,m,m,1),\quad
+ F_a=\operatorname{diag}(-1,1,1,1),\quad J=(b,c)
+\]
+で生成される。これは第二平面ネットの正規化群のうち $e=(0,0,1)$ を保つものを取れば得られる。
+元の十二枠と最高行列上で作用させると、$M_m$ が $(B,K,C,D)$ を $m^{-2}$ 倍する。
+これが射影表示を与える。$F_a$ と $J$ は定理の二変換である。元のテンソルの非零倍が
+元関係を定めるから、必要性と十分性がともに成立する。
+
+$t\ne1$ では位相の射影倍率で $K$ を固定できる。上の二作用は $(t,s)\mapsto(t,-s)$、
+$(t,s)\mapsto(1/t,s)$ となる。従ってこの部分の同型類は独立な二変数
+\[
+ (t+t^{-1},s^2)\in(k\setminus\{-2,2\})\times(k\setminus\{1\})
+\]
+で一意に表される。次数付き自己同型群は $s=0$ のとき $\mathbb G_m\times\mu_4$、
+$s\ne0$ のとき $\mathbb G_m\times\mu_2$ である。実際 $J$ は $t$ を変え、
+$F_a$ を $M_m$ で打ち消せるのは $D=0$ のときで、そのとき $m^2=-1$ である。
+
+$t=1$ の $K=0$ 成分では $[C:D]\in\mathbb P^1\setminus\{[1:1],[1:-1]\}$ を $D\sim-D$
+と同定する。$J$ は正規化アフィン位相を $-1$ 倍し、$m^2=-1$ を合わせれば固定する。
+$CD=0$ の二点では $F_a$ も倍率を合わせて固定するので群は
+$\mathbb G_m\times\mu_4\times\mu_2$、他の点では $\mathbb G_m\times\mu_4$ である。
+もう一方の成分では $K/D$ を符号で割ればよい。その零は第一成分の $C=0$ と同じ一点である。
+他の全点では $F_aJ$ と $m^2=-1$ を合わせたものが位数四で、群は $\mathbb G_m\times\mu_4$ である。
+いずれの行でも非自明な単冪元はなく、恒等元の中央化群は全群である。
+\end{proof}
+
+\path{code/verify_scalar_quarter_rank_drop_transverse_surface.py} は全位相の必要性、全元四次式の
+多項式環上での十分性、主 Pfaffian と群作用の復元を検証する。

@@ -1,0 +1,14 @@
+{
+  "status": "PASS_VIRTUAL_SOURCE_BUILDER_ALL_VECTOR_VALUES_INDEPENDENT_SYMPY_NONUNIT_WEIGHTS_UNIT_ROW_REAL_NONPIVOT_NEGATIVE_AND_STRICT_ROLE_SHA_TRAILER_FAILURES",
+  "source_count": 2,
+  "logical_rows": 3,
+  "unit_row": 16,
+  "all_source_weights_nonconstant": true,
+  "negative_controls": [
+    "wrong_SHA",
+    "target_role",
+    "missing_trailer_1",
+    "missing_trailer_8"
+  ],
+  "scope": "Small exact source-vector and input integrity controls. Actual five-source vector remains separate."
+}

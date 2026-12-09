@@ -1,0 +1,126 @@
+\section{二重根rank2チャートと元Pfaffianへの厳密な帰還}
+\label{sec:first-I-rank-two-chart}
+本節は2026年11月10日の構造帰着である。候補の排除やAS正則性の十分性は未解決である。
+係数環$R$、$\Phi$、$P$は式\eqref{eq:rz-rings}、\eqref{eq:rz-original-Pfaffians}と同じとする。
+$A=\mathcal A(r)$、$\dot A=\partial_h\mathcal A(r)$、$A_s=\mathcal A(r^{-2})$と書く。
+添字は全て零始まりである。
+
+\begin{theorem}[一チャートの全閉値・非被約基底で有効な方程式]
+\label{thm:first-I-rank-two-chart}
+$a=A_{01}$とし、$T=R[\mathbf v,P^{-1},a^{-1}]$と置く。
+$2\le i<j\le4$に対して
+\[
+ E_{ij}=aA_{ij}-A_{0i}A_{1j}+A_{1i}A_{0j},\qquad
+ \dot E_{ij}=\dot A_{01}A_{ij}+a\dot A_{ij}
+ -\dot A_{0i}A_{1j}-A_{0i}\dot A_{1j}
+ +\dot A_{1i}A_{0j}+A_{1i}\dot A_{0j}
+ \tag{RT1}\label{eq:rt-jets}
+\]
+と定義する。元の十五必要式のイデアルは$T$で正確に
+\[
+ (Q_0,\ldots,Q_{14})=
+ (E_{23},E_{24},E_{34},\dot E_{23},\dot E_{24},\dot E_{34},
+     \operatorname{Pf}((A_s)_{\widehat k}):0\le k<5)
+ \tag{RT2}\label{eq:rt-Q}
+\]
+となる。ここで符号付きPfaffianと符号なしPfaffianの生成イデアルは同じである。
+
+さらに$U=\Phi_{[0,1,2,3,4,5]}$とし、$D=P U^{-1}$を多項式行列として
+\[
+ D_{ij}=(-1)^{i+j}\operatorname{Pf}(U_{\widehat i\widehat j})\ (i<j),
+ \quad D_{ji}=-D_{ij},\quad D_{ii}=0
+\]
+で定義する。$b_i=(\Phi_{0i},\ldots,\Phi_{5i})^{\mathsf T}$に対して
+\[
+ Z_{ij}=P\Phi_{ij}+b_i^{\mathsf T}Db_j
+       =\operatorname{Pf}\Phi_{[0,1,2,3,4,5,i,j]}
+       \qquad(6\le i<j<12)
+ \tag{RT3}\label{eq:rt-original}
+\]
+が元の係数環上の恒等式として成立する。
+$P$を反転すると、元の全495本の主八次Pfaffianのイデアルは
+この15本の$Z_{ij}$のイデアルに等しい。
+従って$(\mathbf Q,\operatorname{Pf}_8\Phi)$はこのチャート上で
+式\eqref{eq:rt-Q}の11式と式\eqref{eq:rt-original}の15式、計26式で正確に表示される。
+以上は根基だけの一致ではなく、任意の可換$R$代数への基底変更後にも成立する。
+\end{theorem}
+
+\begin{proof}
+$A$を最初の二添字と残りの三添字で分け、
+\[
+ A=\begin{pmatrix}J&B\\-B^{\mathsf T}&C\end{pmatrix},\quad
+ J=\begin{pmatrix}0&a\\-a&0\end{pmatrix},\quad
+ L=\begin{pmatrix}I_2&-J^{-1}B\\0&I_3\end{pmatrix}
+\]
+と置く。直接乗算により
+\[
+ L^{\mathsf T}AL=J\oplus(C+B^{\mathsf T}J^{-1}B),\qquad
+ (C+B^{\mathsf T}J^{-1}B)_{ij}=E_{ij}/a.
+\]
+主四次Pfaffianの生成イデアルは可逆な合同変換で不変であり、
+右辺では$J$と補行列の一成分の積が全ての生成元を張る。
+従って五つのPfaffianのイデアルは三つの$E_{ij}$のイデアルに一致する。
+合同変換の一般論を使わずにも、残りの二つについて
+\[
+ a\operatorname{Pf}A_{[k,2,3,4]}=
+ A_{k2}E_{34}-A_{k3}E_{24}+A_{k4}E_{23}\quad(k=0,1)
+\]
+を展開して同じ一致を得る。
+
+次に$T[\epsilon]/(\epsilon^2)$で$A$を$A+\epsilon\dot A$に置き換える。
+$a+\epsilon\dot A_{01}$も単元なので、同じ三生成元の表示を使える。
+各$E_{ij}$の像は$E_{ij}+\epsilon\dot E_{ij}$である。
+上の生成元変換とその逆の定数係数・一次係数を比較すると、
+五つのPfaffianの値と一次微分の計十式のイデアルは
+三つの$E$と三つの$\dot E$の計六式のイデアルに等しい。
+これは$\dot a$を反転せず、値の条件を法とする微分だけで済ませる議論でもない。
+二重根と単根の中国剰余表示、および定理\ref{thm:fcd-exact-Q15}により
+式\eqref{eq:rt-Q}を得る。
+
+元の行列にも同じブロック乗算を使う。ただし今回は可逆ブロックが$6\times6$の$U$である。
+$\det U=P^2$、$UD=PI_6$であり、
+Schur補行列は$S=\Phi_{[6,\ldots,11]}+B^{\mathsf T}U^{-1}B$となる。
+八添字$[0,\ldots,5,i,j]$を保つ合同変換の行列式は一だから
+そのPfaffianは$P S_{ij}=Z_{ij}$である。
+この等式は$P$を反転した整域の分数体で得た多項式恒等式なので、
+普遍的な整数係数交代行列の多項式環でも成立し、任意の基底変更後に成立する。
+
+可逆合同変換は全主八次Pfaffianの生成イデアルを保つ。
+$U\oplus S$の八次Pfaffianは、$U$のサイズが六であるため、
+各展開項に少なくとも一つ$S$の成分を含む。
+従って全Pfaffianは$(S_{ij})$に属する。
+逆に上記の15本は$P S_{ij}$であり、$P$が単元なので全$S_{ij}$が元のイデアルに属する。
+これで両包含が得られ、式\eqref{eq:rt-original}と最後の主張が従う。
+\end{proof}
+
+\paragraph{被覆と論理依存。}
+同じ公式を任意の$A_{pq}\ne0$に適用できる。
+これは補助行列の添字を並べ直すだけであり、元AS族の自己同型や
+$\mathrm{GL}_5$作用の存在を主張しない。元の$\Phi$と$P$は固定する。
+幾何学的点で$Q=0$なら$A$の階数は高々二であり、
+定理\ref{thm:rz-selected-P-exclusion}の条件下で元の全Pfaffianを課すと階数零は排除される。
+よってこれら十チャートが残余候補を被覆する。
+ここで主張するのは点の被覆であり、任意の厚み付き基底で階数零層が空であることへの
+移行には既存の単位イデアル定理そのものを用いる。
+
+定理自体は$(Q,\operatorname{Pf}_8\Phi)$についての無条件のイデアル一致である。
+元のAS候補に$Q=0$が必要であることは既存の必要性の証明へ依存する。
+その含意を用いる範囲では、元のPfaffian候補とこの26式は同じ局所軌跡を表す。
+この必要性や巡回核の被覆を本節で再証明したとはしない。
+
+\paragraph{実際の入力と検証範囲。}
+\path{certificates/first_I_rank_two_chart.json}に$A,\dot A,A_s$の全上三角成分、
+六つの展開済み$E,\dot E$、元$\Phi$の全上三角成分と入力SHA--256を収録する。
+検算器\path{code/verify_first_I_rank_two_chart.py}はSymPyの有理数上の多項式演算で、
+普遍六次交代行列の$UD=PI_6$の36成分、普遍八次の式\eqref{eq:rt-original}、
+普遍五次の三式とその微分・二つのシジジー、実際の入力の六式を検査する。
+元$\Phi$に対する15本への適用は普遍恒等式への代入であり、
+15本の巨大な四次式を独立展開したという意味ではない。
+誤ったSchur項の符号は非零多項式となり、拒否される。
+元入力への追加AS族の座標制限は使わない。
+
+分母は$R$、$P$、選択成分$a$だけで、$t$や一般的な小行列式は反転しない。
+従って$t=0$を含み、有限点での数値検査や一般点からの推測を使わない。
+$P=0,xy=0,t^2=4,\kappa=1$および他の射影形式は範囲外である。
+次の未解決命題は、この明示26式から残余必要一次式を導くか、
+残る候補を既知族に認識することである。まだその含意、AS十分性、族間同型は証明していない。

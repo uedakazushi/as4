@@ -1,0 +1,5 @@
+import sys,json,time
+sys.path.insert(0,'code');from first_I_double_cubic_kthree_sources import build_original_B_matrix
+start=time.monotonic();kit='work/7161_hydrated/';fresh='work/7158_fresh_global_original_L/work/'
+r=build_original_B_matrix(fresh+'6300_two_parameter_double_root_original_source.json',fresh+'6702_fresh_three_L_residual_binding.json',kit+'5889_double_surface_conditional_model.json',kit+'5906_conditional_six_free_model.json',kit+'6594_original_nine_flat_B_targets.json',kit+'all495_QQ_k_tau_normalizers.json',kit+'7126_legacy33_to_original495_exact_binding.json',kit+'7153_actual_Q_and_PB_original_form_binding.json','work/7161_fresh_direct_B_source.bin')
+expected=json.load(open('work/7124_full495_conditional_B_unscaled_kappa3_allrows.json'));assert r['matrix_sha256']==expected['output_sha256'];r.update(status='PASS_FRESH_DIRECT_ORIGINAL_N_Q_PF_L_KERNEL_B_KERNEL_SOURCE_CONSTRUCTION_MATCHES_ALL1203_UNSCALED_COLUMNS_BYTES',seconds=time.monotonic()-start);json.dump(r,open('work/7161_fresh_direct_original_B_source.json','w'),indent=2);print(r['status'],r['seconds'])

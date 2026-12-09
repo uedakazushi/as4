@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "ring": "Q[a,u]/(a^4+1)",
+  "scope": "No AS4 target at spectrum (a,a,-a,-a), a^4=-1, has exactly one nontrivial Jordan block.",
+  "candidate_dimension": 14,
+  "dependent_case": {
+    "normalization": "u3=u5=0; includes v=z=0",
+    "zero_pair_rows": [
+      "22",
+      "24",
+      "42"
+    ],
+    "growth_quotient": "k<x2,x4>/(x4^2)",
+    "free_concatenation_words": [
+      "22",
+      "42"
+    ]
+  },
+  "independent_case": {
+    "normalization": "v=(1,0), z=(0,1) by GL(V)",
+    "rank_L": "rank(M)-1=2",
+    "L": "Matrix([[-a**3, 0, -a**2, -a**2], [0, -a**3, a**2, 0], [a**2*u6, a**2*u10, a**3*u6, a**3*u7], [a**2*u7, a**2*u11, a**3*u8, a**3*u9], [a**2*u8, a**2*u12, a**3*u10, a**3*u11], [a**2*u9, a**2*u13, a**3*u12, a**3*u13]])",
+    "linear_residual": "Matrix([[a**3*u6 + a*u10 - a*u6, a**3*u7 - a*u6], [a**3*u8 + a*u11 - a*u7, a**3*u9 - a*u7], [a**3*u10 + a*u12 - a*u8, a**3*u11 - a*u8], [a**3*u12 + a*u13 - a*u9, a**3*u13 - a*u9]])",
+    "determinant": "a**8*(a**4 - a**2 + 1)*(a**12 - a**6 + 1)",
+    "determinant_mod_a4plus1": 1,
+    "consequence": "u6=...=u13=0; k<x3,x4> free quotient"
+  },
+  "conclusion_with_double_Jordan": "Every target in this repeated boundary has semisimple Nakayama automorphism.",
+  "limitations": "Semisimple classification and separate-reader audit remain."
+}

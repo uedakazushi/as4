@@ -1,0 +1,13 @@
+from pathlib import Path
+import sympy as s,itertools,json,time
+st=time.monotonic();pairs=list(itertools.combinations(range(5),2));variables=s.symbols(' '.join('p'+str(i)+str(j) for i,j in pairs));at=dict(zip(pairs,variables));a,b,c,d,e=[at[pair] for pair in [(0,2),(0,3),(1,3),(1,4),(2,4)]];diagonals=[a,b,c,d,e];weights=[2 if v in diagonals else 1 for v in variables];order=lambda mon:(sum(w*k for w,k in zip(weights,mon)),tuple(mon));pf=[]
+for i in range(5):
+ j,k,l,m=[a for a in range(5) if a!=i];pf.append(s.expand((-1)**i*(at[j,k]*at[l,m]-at[j,l]*at[k,m]+at[j,m]*at[k,l])))
+G=s.groebner(pf,*variables,order=order,domain=s.QQ);assert len(G.polys)==5;lead=[s.prod(v**a for v,a in zip(variables,p.LM(order=G.order).exponents)) for p in G.polys];assert set(lead)=={a*c,a*d,b*d,b*e,c*e}
+# Both bases are quadratic, so equality of their QQ spans gives membership without coefficient-localization assumptions.
+mons=list(itertools.combinations_with_replacement(range(10),2));exps=[tuple(w.count(i) for i in range(10)) for w in mons];A=s.Matrix([[s.Poly(q,*variables).coeff_monomial(ex) for q in pf] for ex in exps]);membership=[]
+for q in G.polys:
+ rhs=s.Matrix([q.coeff_monomial(ex) for ex in exps]);sol=A.gauss_jordan_solve(rhs)[0];assert A*sol==rhs;membership.append(list(map(str,sol)))
+for i,j in itertools.combinations(range(5),2):
+ P,Q=G.polys[i],G.polys[j];aa=P.LM(order=G.order).exponents;bb=Q.LM(order=G.order).exponents;ex=[max(a,b) for a,b in zip(aa,bb)];u=s.prod(v**(k-a) for v,k,a in zip(variables,ex,aa));v=s.prod(v**(k-b) for v,k,b in zip(variables,ex,bb));assert G.reduce(s.expand(u*P.as_expr()-v*Q.as_expr()))[1]==0
+report={'status':'PASS_GENERIC_SKEW5_PFAFFIAN_IDEAL_FIVE_CYCLE_INITIAL_IDEAL','variables':list(map(str,variables)),'weights':weights,'order':'weighted degree then lex','signed_Pfaffians':list(map(str,pf)),'Groebner_polynomials':[str(q.as_expr()) for q in G.polys],'quadratic_QQ_membership_coefficients':membership,'leading_monomials':list(map(str,lead)),'cycle_variable_map':dict(zip(['a','b','c','d','e'],map(str,diagonals))),'all10_Buchberger_pairs_zero':True,'dimension':7,'Hilbert_series':'(1+3*t+t^2)/(1-t)^7','Cohen_Macaulay_proof':'Initial ring is five free boundary variables times five-cycle monomial ring. Certificate4765 makes the latter finite free with basis degrees0,1,1,1,2 over two linear parameters. Boundary variables and those homogeneous-weight two linear forms lift a regular sequence of length7 under the positive weight filtration.','seconds':time.monotonic()-st};Path('work/4766_generic_five_Pfaffian_Groebner.json').write_text(json.dumps(report,indent=2)+'\n');print(report['status'],report['seconds'],flush=True)

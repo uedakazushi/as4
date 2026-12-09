@@ -1,0 +1,252 @@
+\clearpage
+\section{退化二次式束を持つ直線基点の完全分類}
+\label{sec:scalar-quarter-line-degenerate-pencil-complete}
+\begin{theorem}\label{thm:scalar-quarter-line-degenerate-pencil-complete}
+中山自己同型 $iI$、実交換子次元一で、ある $L=\langle a,b\rangle$ に対し
+$U\subset LV$、$U\cap\operatorname{Sym}^2L=\langle a^2,ab\rangle$ となる対象は、
+既分類の可約被約二次曲線の二つの通常同型類と、以下の対象に尽くされる。
+
+$Q(t,p,q,r)$ を関係
+\[
+\begin{gathered}
+ ba=iab,\qquad da=ad,\qquad db=-ibd,\\
+ ca=ac+2ipa^2+irad,\qquad cd=dc-ita^2+iqad,\\
+ cb=-ibc-i(4p+q)ab-rbd
+\end{gathered}\tag{QLD1}
+\]
+で定める。全パラメータで四次元 AS 正則であり、この射影型の一交換子層は正確に
+\[
+ \Delta=2pq+rt\ne0
+ \tag{QLD2}
+\]
+である。その実対称射影は
+$U=\langle a^2,ab,ad,bc,bd\rangle$、基点集合は直線 $a=b=0$ と点 $[0:1:0:0]$ の和である。
+全通常同型類の代表と唯一の族内同一視は
+\[
+\begin{array}{c|c|c}
+ \text{名称}&(t,p,q,r)&\text{範囲・同型条件}\\\hline
+ \mathcal I_\lambda&(1,0,\lambda,1)&\lambda\in\Bbbk,\quad\lambda' =\pm\lambda\\
+ \mathcal D_\rho&(0,\tfrac12,\rho,0)&\rho\in\Bbbk^*,\quad\rho'=\rho\\
+ \mathcal J&(1,\tfrac12,1,0)&\text{一つの追加類}
+\end{array}\tag{QLD3}
+\]
+である。三行の間に同型はない。第一行のパラメータは $\theta=\lambda^2\in\Bbbk$ と同一視できる。
+
+各代表の全次数付き自己同型は、列を生成元の像とする行列
+\[
+ G=\begin{pmatrix}
+ A&0&X&Z\\0&B&0&0\\0&0&C&0\\0&0&E&D
+ \end{pmatrix},\qquad ABCD\ne0
+ \tag{QLD4}
+\]
+のうち、次の条件を満たすもの全てである。
+\[
+\begin{array}{c|l}
+ \mathcal I_\lambda,\ \lambda\ne0&A=C=D,\ Z=0\\
+ \mathcal I_0&A=\pm C,\ D=C,\ Z=0\\
+ \mathcal D_\rho,\ \rho\ne1&A=C,\ Z=0\\
+ \mathcal D_1&A=C\\
+ \mathcal J&A=C=D
+\end{array}\tag{QLD5}
+\]
+表で制限しない $B,X,E,Z,D$ は自由である。ただし非零条件は(QLD4)に従う。
+中山 $-iI$ の分類は係数共役で得る。
+\end{theorem}
+
+\begin{proof}[全射影の七標準形]
+$W=\langle c,d\rangle$ とし、$P\subset L\otimes W$ を $U$ の像とする。
+$P$ は三次元超平面で、$U$ は $\langle a^2,ab\rangle$ と、
+$P$ から商 $\operatorname{Sym}^2L/\langle a^2,ab\rangle=\Bbbk b^2$ へのグラフである。
+$c,d$ への $b$ の加算は、$P$ の $b\otimes W$ 成分に任意の線形汎関数を加える。
+従ってグラフの残余は正確に $(P\cap(a\otimes W))^*$ に取れる。
+
+二次式束を保つ $L$ の群は $a\mapsto Aa,b\mapsto sa+Bb$ である。
+$P$ の消滅双対行列が階数二なら、$W$ の基底変換で
+$P=\langle ac-bd,ad,bc\rangle$ とできる。
+この場合の残余は $ad$ 上の一係数であり、零か一に正規化できる。
+階数一なら、$L^*$ の因子が $a$ を消すか否かで二つに分かれる。
+$a$ を消す場合は $P=\langle ac,ad,bd\rangle$ となり、残余は $ac,ad$ 上の二係数である。
+$d$ の直線を保つ $W$ の群により、その代表は $(0,0),(1,0),(0,1)$ となる。
+残る場合は $P=\langle ad,bc,bd\rangle$ で、残余は $ad$ 上の零か一である。
+これにより全射影は次の七つに尽くされる。
+\[
+\begin{array}{c|l|r}
+ \text{型}&U&\text{全巡回核の次元}\\\hline
+ R_0&\langle a^2,ab,ac-bd,ad,bc\rangle&10\\
+ R_1&\langle a^2,ab,ac-bd,ad+b^2,bc\rangle&7\\
+ F_0&\langle a^2,ab,ac,ad,bd\rangle&14\\
+ F_c&\langle a^2,ab,ac+b^2,ad,bd\rangle&12\\
+ F_d&\langle a^2,ab,ac,ad+b^2,bd\rangle&10\\
+ O_0&\langle a^2,ab,ad,bc,bd\rangle&12\\
+ O_1&\langle a^2,ab,ad+b^2,bc,bd\rangle&9
+\end{array}\tag{QLD6}
+\]
+各非零残余を一にする倍率は、対応する $P$ と二次式束を保つ対角変換に含まれる。
+従って射影の一般点だけでなく、零の残余も全て被覆している。
+\end{proof}
+
+\begin{proof}[六型の処理と残る開 chart]
+各型で(QLD6)の基底を使い、交換子六本を後置して $Z$ を作る。
+$D_0=\operatorname{diag}(I_5,-iI_6)$ とし、トップを $ZD_0^{-1}CD_0^{-1}Z^T$ とする。
+全五十五交代係数の巡回行列の階数を計算し、表の全核を検証する。
+独立成分を $u_0,u_1,\ldots$ とする正確な選択と全行列は入力証明書に保存する。
+全 Pfaffian イデアル $J$ と六三次式 $H_j$ は前節までと同じ規約で定める。
+
+$F_0=aV+\Bbbk bd$ は $c,d$ を交換した既分類の可約被約二次曲線である。
+$R_1$ は全係数で $a,b$ を殺す自由二生成商を持ち、成長条件に反する。
+$R_0,F_d$ では
+\[
+ u_9H_j^{e_j}\in J,\qquad(e_j)=(2,1,2,1,1,1)
+ \tag{QLD7}
+\]
+が各六本成立する。従って $u_9=0$ であり、元の関係行列の第十列は $iu_6a^2$ となる。
+$u_6\ne0$ は平方関係、$u_6=0$ は自由二生成商で排除される。
+$O_1$ では $u_7H_j^{e_j}\in J$、$(e_j)=(2,1,1,1,1,1)$ により $u_7=0$ となり、
+同じ自由商で排除される。
+
+$F_c$ では $u_{10}=0$ の場合に同じ平方関係または自由商が現れる。
+$u_{10}\ne0$ はトップの倍率で $u_{10}=1$ にできる。
+この全 chart で六本の $H_j$ が全 Pfaffian イデアルに属する明示的恒等式を得るので、実対称次元五に反する。
+この正規化は非零係数一つだけに依存する。
+
+$O_0$ では $u_8=u_9=0$ の場合は自由二生成商で排除される。
+$u_8=0,u_9\ne0$ なら $u_9=1$ に正規化でき、六本の $H_j$ は全て零となる。
+そのうち一つは恒等的に零で、残る五本は Pfaffian 所属恒等式で確認する。
+従って残る全候補は $u_8=1$ に正規化できる。
+この全十一係数 chart で、さらに三つの所属
+\[
+ u_1,\quad u_{11},\quad 2u_4u_9-u_2u_{10}+u_3-2u_4\ \in J
+ \tag{QLD8}
+\]
+が成立する。以降は $u_1=u_{11}=0$ とする。
+\end{proof}
+
+\begin{proof}[非零係数比の全排除]
+$y=u_9$ とする。$O_0$ を保つ変換
+\[
+ c\mapsto c+ed+xa,\qquad d\mapsto d+za
+ \tag{QLD9}
+\]
+は $u_8=1,y$ を固定し、特に
+\[
+\begin{aligned}
+ u_2'&=u_2+yz,&u_{10}'&=u_{10}+ey,\\
+ u_5'&=u_5-u_{10}z-yx,&
+ u_3'&=u_3+e(u_2+yz)+u_{10}z,\\
+ 2u_4'&=2u_4+e(u_2+yz)+u_{10}z
+\end{aligned}\tag{QLD10}
+\]
+と作用する。全行列の合同変換を確認する。
+$y\ne0$ なら
+\[
+ z=-u_2/y,\qquad e=-u_{10}/y,\qquad
+ x=u_5/y+u_{10}u_2/y^2
+ \tag{QLD11}
+\]
+により $u_2'=u_5'=u_{10}'=0$ とできる。
+以下、変換後の係数を同じ文字で書く。(QLD8)から $u_3=2(1-y)u_4$ となる。
+この全正規形の Pfaffian の中には、非零有理数倍を除いて
+\[
+ u_0y^2,\qquad u_4y(y^2-2y+2),\qquad u_4u_6y^2
+ \tag{QLD12}
+\]
+が含まれる。よって $u_0=0$ である。
+ここで $u_4=0$ なら全 $H_j$ が零になるので、$u_4\ne0$ が必要である。
+従って
+\[
+ y=1+i\quad\text{または}\quad y=1-i,\qquad u_6=0.
+ \tag{QLD13}
+\]
+残る係数は $u_4,u_7$ の二つであり、各根について元の全十一関係列から作る三次関係行列の階数は
+$\Bbbk(u_4,u_7)$ 上で四十二である。
+従って全四十三次小行列式が恒等零で、全特殊値で $\dim A_3\ge22$ となる。
+目標値二十に反するので、$y\ne0$ の全候補を排除した。
+\end{proof}
+
+\begin{proof}[零係数比と反復 Ore 表示]
+$y=0$ では、既に $u_1=u_{11}=0$ である。
+この全 chart で次の九本の所属を確認する。
+\[
+ u_6,\quad u_7,\quad u_3-2u_4,\quad u_2H_2,\quad
+ H_0,H_1,H_3,H_4,H_5\ \in J.
+ \tag{QLD14}
+\]
+従って $H_2\ne0$、$u_2=0$ であり、全候補は
+\[
+ u_0=t,\quad u_3=2p,\quad u_4=p,\quad u_5=q,\quad
+ u_8=1,\quad u_{10}=r,
+ \qquad\text{他の係数は零}
+ \tag{QLD15}
+\]
+に尽くされる。このとき $H_2=2(2pq+rt)$、他の $H_j$ は零である。
+全八次 Pfaffian は恒等零で、添字 $(1,3,4,6,7,10)$ の六次 Pfaffian は定数非零である。
+よって全関係空間の階数六と、(QLD2)が正確な実対称次元五の条件であることを確認する。
+元の全関係空間は(QLD1)に一致する。
+
+まず $a,b,d$ の三つの関係は三次元量子多項式環を与える。
+これに $c$ を加え、
+\[
+\begin{gathered}
+ \sigma(a)=a,\quad\sigma(d)=d,\quad\sigma(b)=-ib,\\
+ \delta(a)=2ipa^2+irad,\qquad
+ \delta(d)=-ita^2+iqad,\\
+ \delta(b)=-i(4p+q)ab-rbd
+\end{gathered}\tag{QLD16}
+\]
+とする。$\sigma$ は可逆な次数付き自己同型、$\delta$ は三つの既存関係を零に送る次数一の $\sigma$ 微分である。
+従って次数付き Ore 拡大の正則性保存により、全 $t,p,q,r$ で AS 正則である。
+検証器は文字順 $a<b<d<c$ で四つの三次重なりも恒等的に解消し、
+Hilbert 級数 $(1-t)^{-4}$ を確認する。
+元の巡回トップから中山は $iI$ である。
+以上の被覆に使った所属恒等式は合計四十一本で、全て元の全 Pfaffian との明示的係数積として検証する。
+\end{proof}
+
+\begin{proof}[通常同型と全自己同型]
+基点集合の直線成分と孤立点は内在的に区別できる。
+その消滅一次式空間はそれぞれ $\langle a,b\rangle$、$\langle a,c,d\rangle$ なので、
+共通直線 $\Bbbk a$ は保存される。
+さらに $U\cap aV=\langle a^2,ab,ad\rangle$ から $d$ の像に $c$ 成分はない。
+$b$ への $a$ の加算は $bc$ の像に $ac$ 成分を生むため許されない。
+従って $U$ の全線形安定化群は正確に(QLD4)である。
+逆に(QLD4)の全行列が $U$ を保つことも直接確認する。
+
+トップを $ABCD$ で割ると、その全作用は
+\[
+\begin{aligned}
+ p'&=(Ap+rZ/2)/C,&q'&=(Aq-rZ)/C,&r'&=Dr/C,\\
+ t'&=\{A^2t+A(2p-q)Z+rZ^2\}/(CD).
+\end{aligned}\tag{QLD17}
+\]
+$X,E$ はパラメータを変えない。
+従って $r=0$ と $r\ne0$ は同型で移らず、
+\[
+ (2p+q)'=(A/C)(2p+q),\qquad
+ \Delta'=(A/C)^2\Delta.
+ \tag{QLD18}
+\]
+
+$r\ne0$ なら $Z/A=-2p/r$ で $p=0$ にでき、残りは
+$q=2p_{\rm old}+q_{\rm old}$、$t=\Delta_{\rm old}/r$ となる。
+対角倍率により $r=t=1$ とでき、その残余作用は $q\mapsto\pm q$ だけである。
+よって第一族 $\mathcal I_\lambda$ と不変量 $\lambda^2=(2p+q)^2/\Delta$ を得る。
+
+$r=0$ なら $2pq\ne0$ である。
+$2p\ne q$ では $Z/A=-t/(2p-q)$ で $t=0$ にでき、
+$2p=1$ に正規化した後の $\rho=q/(2p)\ne1$ は完全不変量である。
+$2p=q$ ではこの加算で $t$ は変わらず、$t=0$ と $t\ne0$ の二軌道となる。
+後者の非零 $t$ を一にできるので、$\mathcal D_1$ と $\mathcal J$ を得る。
+全て可逆な変換と元のトップの合同式で十分性も確認する。
+通常同型の存在から次数付き同型の存在への帰着により、これが通常同型の完全判定である。
+
+(QLD17)に各代表を代入して固定条件を解くと、正確に(QLD5)となる。
+特に $\mathcal I_\lambda$ の一般値では $\mathbb G_m^2\times\mathbb G_a^2$、
+$\lambda=0$ ではさらに $a$ の符号を変える成分が加わる。
+$\mathcal D_1$ では $Z$ の自由度が増え、$\mathcal J$ では
+全自己同型群は $\mathbb G_m^2$ と三行上単位三角群の直積になる。
+表はこれらの群作用も含めた全行列を指定している。
+可約二次曲線の二類とは基点集合の成分次元が異なるので非同型である。
+\end{proof}
+
+検証器は \texttt{verify\_scalar\_quarter\_line\_degenerate\_pencil\_complete.py} である。
+直線基点で残る交差次元一、四独立点を持たない有限基点、$c=0$ と他の大域的な層、
+独立監査・新規性調査は未完である。

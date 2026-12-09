@@ -1,0 +1,8 @@
+< "work/350_C_sb_100_data.sing";ideal T;
+T[1]=H[1]^2;
+T[2]=H[2]^2;
+T[3]=H[3]^2;
+T[4]=H[4]^2;
+T[5]=H[5]^2;
+T[6]=H[6]^2;
+matrix W=lift(I,T);ideal D=matrix(I)*W-matrix(T);if(size(D)>0){print("FAIL");quit;}int j,k;for(j=1;j<=nrows(W);j++){for(k=1;k<=ncols(W);k++){if(W[j,k]!=0){write("work/350_C_sb_100_nil_witness.txt",string(j)+"|"+string(k)+"|"+string(W[j,k]));}}}print("LIFT_PASS");quit;

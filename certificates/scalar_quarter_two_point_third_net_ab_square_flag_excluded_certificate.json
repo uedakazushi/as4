@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,N3=<bc,cd,d²>,square flag U intersect aV=<a²,ab>.",
+  "conclusion": "All graph coefficients and all eight boundary models are excluded.",
+  "full_polynomial_kernel_count": 8,
+  "polynomial_identity_count": 90,
+  "pfaffian_counts": {
+    "N3_b_000": 88,
+    "N3_b_010": 135,
+    "N3_b_100": 146,
+    "N3_b_110": 157
+  },
+  "hilbert_lower_bounds": {
+    "B000_closed": [
+      1,
+      4,
+      10,
+      20,
+      36
+    ]
+  },
+  "coverage": "Two H-zero kernels;two direct actual squares;ninety identities reducing remaining four models to actual squares or a full four-parameter family with all-fiber A4>=36.",
+  "limitations": [
+    "Independent audit and novelty search remain pending.",
+    "The N3 d square flag,all square-free flags,and other global strata remain incomplete."
+  ]
+}

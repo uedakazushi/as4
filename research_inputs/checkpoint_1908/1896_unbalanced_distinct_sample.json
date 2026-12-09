@@ -1,0 +1,40 @@
+{
+  "name": "unbalanced_distinct",
+  "quadrics": [
+    "a*c",
+    "a*d",
+    "-a**2 + b*c",
+    "-a*b + c**2",
+    "c*d",
+    "b*d"
+  ],
+  "kernel_dimension": 13,
+  "free_rows": [
+    0,
+    3,
+    4,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    30,
+    31,
+    38
+  ],
+  "SS": "(v0**2*v11 - v0*v10*v4 + 2*v0*v10*v7 - 2*v0*v11*v8 + v0*v2*v4 - 2*v1*v11*v3 - v1*v4**2 + 2*v1*v4*v7 + 2*v10*v2*v3 - 2*v2*v4*v8)/2",
+  "rank_six_chart": {
+    "case": "unbalanced_distinct",
+    "singular_version": "4.4.1",
+    "script_sha256": "c2761d4fac926130a358fe55b97f31f5e7cf91bb979029aae00f480bf1881d4e",
+    "script": "certificates/scalar_quarter_Kronecker_samples_discovery/unbalanced_distinct.sing",
+    "unit": false,
+    "Groebner_basis_text": "\nv12,\nv11,\nv8,\nv7,\nv6,\nv5,\nv4,\nv3-v10,\nv2+v10,\nv1,\nv0,\nv10^3*h+1\n",
+    "primitive_quartic_count": 318,
+    "substitutions": {},
+    "necessary_targets": [],
+    "computed_unit": false
+  }
+}

@@ -1,0 +1,73 @@
+\section{第一形式の元巡回核からの四つの二次必要式}
+\label{sec:quarter-balanced-formI-four-necessary-quadrics}
+前節までの構成族から、元の候補全体に必要条件を課す問題へ戻る。
+本節の結論は必要条件であり、その十分性や候補の網羅性は主張しない。
+\begin{theorem}
+第一形式 $Q=b^2+c^2+xa^2+yac+tbc$ の明示多項式巡回核を $N(x,y,t)$ とし、
+元の交代行列を $C=C(Nv)$、最初の六添字の主Pfaffianを $P$ とする。
+再現入力に全係数を固定した四つの二次式
+\[
+ F_0,F_1,F_2,F_3\in\mathbb Q[x,y,t][v_0,\ldots,v_{11}]
+ \tag{QBGIn1}
+\]
+が存在し、全ての閉パラメータと全 $v$ について
+\[
+ \operatorname{rank}C\le6,\quad P\ne0
+ \quad\Longrightarrow\quad F_0=F_1=F_2=F_3=0
+ \tag{QBGIn2}
+\]
+となる。各式の $v$ に関する次数は二、パラメータ次数は高々二であり、
+一般パラメータでは四式は線形独立である。
+特に、完全核を用いる一般第一形式のAS候補にはこの四式が必要である。
+\end{theorem}
+\begin{proof}
+一つの式を具体的に記す：
+\[
+\begin{aligned}
+ F_1={}&v_0(v_0+tv_4-2xv_5+6v_7)
+       +v_1(-2v_3-yv_4-2tv_5+6v_6)-v_2v_5\\
+ &+2xv_3v_4-2v_3v_8-4xv_4v_6+2tv_4v_7+2v_4v_{11}\\
+ &+2yv_5^2-4xv_5v_7-4tv_5v_8-2v_5v_9+8v_6v_8+8v_7^2.
+\end{aligned}
+ \tag{QBGIn3}
+\]
+残る三式も同じ入力表の有理数多項式で固定する。
+これらの式を候補点への代入だけで採用するのではなく、元のPfaffianからの
+次の所属恒等式を用いる。八添字集合 $I$ に対する元の四次Pfaffianを $\Phi_I$ と書くと、
+\[
+ P F_j=\sum_{I,k}a^{(j)}_{I,k}(x,y,t)v_k\Phi_I,
+ \qquad a^{(j)}_{I,k}\in\mathbb Q[x,y,t],\quad
+ \deg a^{(j)}_{I,k}\le1
+ \tag{QBGIn4}
+\]
+が成立する。四行の非零源項数は順に $83,14,49,14$ である。
+右辺の全添字と全有理係数を入力表に収め、元の $66\times12$ 核から行列 $C$ を組み立て直し、
+全多項式係数で (QBGIn4) を厳密に確認する。
+パラメータ分母は導入せず、有限体の値を必要性の証明に代用する段階もない。
+
+補助二次式 $G$ に対する八十一項の元恒等式も確認し、
+\[
+ G=4F_0-3tF_1
+ \tag{QBGIn5}
+\]
+を全係数で検証する。$F_1$ 自身には (QBGIn4) の十四項恒等式があるので、
+$t=0$ も含めて四つの必要式を扱える。
+
+$\operatorname{rank}C\le6$ なら全 $\Phi_I$ は零である。
+(QBGIn4) と $P\ne0$ から直ちに (QBGIn2) が従う。
+独立性については、$x=2,y=3,t=7$ における四つの二次係数ベクトルの階数が、
+有理数上で正確に四であることを確認する。
+従って対応する小行列式は恒等的には零でなく、一般点でも独立である。
+これは独立性の証明であり、閉点検査から恒等式の成立を推論していない。
+
+AS候補の中央像は対称射影へ同型に写る六次元空間であり、
+その交代形式の対称部分の主ブロックは非退化となる。
+従って完全巡回核による一般第一形式の認識では $P\ne0$ が必要であり、
+上の四式を適用できる。
+\end{proof}
+
+再現コードは \texttt{code/} 内の\par\noindent
+\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\\
+\texttt{form\_I\_four\_necessary\_quadrics.py} である。
+入力表と証明書は \texttt{research\_inputs/}、\texttt{certificates/} に置く。
+四式からの全候補被覆、AS十分性、全閉特殊値、全AS四次元分類、独立監査と新規性は未完了である。

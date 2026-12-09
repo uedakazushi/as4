@@ -1,0 +1,4 @@
+#include "7235_fifteen_QQ_known_unit_row_span.hpp"
+#include "7278_polynomial_source_shift_completion.hpp"
+#include <iostream>
+int main(){initialize_known_unit_context();std::vector<RowEntry> v,e;for(auto s:{"k+tau","k*tau+1"}){RowEntry a;a.key=e.size();a.value=from_polynomial(parse_polynomial(s));e.push_back(a);for(auto m:{"1","k","tau"}){RowEntry b=a;fmpz_mpoly_mul(b.value.n.p,b.value.n.p,parse_polynomial(m).p,CTX);v.push_back(b);}}auto w=exact_row_monomial_span(v);std::cout<<"virtual "<<w.found<<" weights "<<w.nonzero_weights<<" mon "<<w.monomial<<"\n";for(size_t i=0;i<v.size();i++)if(nonzero(w.source_weights[i]))std::cout<<i<<" "<<unit_qq_string(w.source_weights[i])<<" "<<numerator_string(w.source_weights[i])<<" "<<w.source_weights[i].e[0]<<" "<<w.source_weights[i].e[1]<<"\n";auto a=bounded_polynomial_source_shift(e);std::cout<<"aggregate "<<a.found<<"\n";}

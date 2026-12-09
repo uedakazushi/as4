@@ -1,0 +1,225 @@
+{
+  "status": "PASS",
+  "scope": "Exact dual-pencil presentation and a conditional regularity reduction, without a general Koszulity claim for the pencil algebra.",
+  "diagonal_presentation": "D=direct_sum_n [(k[u,v] tensor k<s,t>)/(L1,L2)]_(n,n), with L_j=(l0*u+l1*v)s²+(l2*u+l3*v)(st+ts)/2+(l4*u+l5*v)t².",
+  "quadratic_generators": "a=u*s,b=u*t,c=v*s,d=v*t; universal Segre4 plus u*L_j,v*L_j.",
+  "general_duality_lemma": "For central Z in A2, the additional quadratic parameters of (A/(Z))! -> A! are central iff Z tensor A1 -> A3 is injective.",
+  "sufficient_regularities": "Assume E=A! is Frobenius14641, the8 central cubic products are independent, and D is Koszul with H=(1+t)^2/(1-t)^2. Then E is a central regular quadratic quotient of D and A is AS4.",
+  "examples": [
+    {
+      "name": "generic_witness",
+      "parameters": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9,
+        -10,
+        11,
+        -12,
+        13,
+        -14,
+        15
+      ],
+      "left_kernel": [
+        [
+          "12/1817",
+          "8797/9085",
+          "10323/9085",
+          "8531/9085",
+          "1",
+          "0"
+        ],
+        [
+          "-9804/9085",
+          "7812/9085",
+          "-3173/1817",
+          "-356/1817",
+          "0",
+          "1"
+        ]
+      ],
+      "four_additional_dual_relations": [
+        "12*a**2/1817 + 10323*a*b/9085 + 8797*a*c/9085 + 8531*a*d/18170 + b**2 + 8531*b*c/18170",
+        "12*a*c/1817 + 10323*a*d/18170 + 10323*b*c/18170 + b*d + 8797*c**2/9085 + 8531*c*d/9085",
+        "-9804*a**2/9085 - 3173*a*b/1817 + 7812*a*c/9085 - 178*a*d/1817 - 178*b*c/1817 + b*d",
+        "-9804*a*c/9085 - 3173*a*d/3634 - 3173*b*c/3634 + 7812*c**2/9085 - 356*c*d/1817 + d**2"
+      ],
+      "center_product_rank": 8,
+      "dual_parameters_central": true,
+      "D_degree3": 12,
+      "fixed_pencil_linear_fiber_dimension": 7
+    },
+    {
+      "name": "failure94",
+      "parameters": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "left_kernel": [
+        [
+          "0",
+          "0",
+          "-1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "four_additional_dual_relations": [
+        "-a*b + a*d/2 + b*c/2",
+        "-a*d/2 - b*c/2 + c*d",
+        "b*d",
+        "d**2"
+      ],
+      "center_product_rank": 7,
+      "dual_parameters_central": false,
+      "D_degree3": 13,
+      "fixed_pencil_linear_fiber_dimension": 7
+    },
+    {
+      "name": "regular_Ore97",
+      "parameters": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "left_kernel": [
+        [
+          "-1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "four_additional_dual_relations": [
+        "-a**2 + a*d/2 + b*c/2",
+        "-a*c + c*d",
+        "-a*b + b*d",
+        "-a*d/2 - b*c/2 + d**2"
+      ],
+      "center_product_rank": 8,
+      "dual_parameters_central": true,
+      "D_degree3": 12,
+      "fixed_pencil_linear_fiber_dimension": 7
+    },
+    {
+      "name": "late_failure98",
+      "parameters": [
+        1,
+        1,
+        2,
+        0,
+        7,
+        11,
+        0,
+        2,
+        0,
+        1,
+        3,
+        5,
+        0,
+        5,
+        3
+      ],
+      "left_kernel": [
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "-3/2",
+          "3/2",
+          "1"
+        ]
+      ],
+      "four_additional_dual_relations": [
+        "a*c",
+        "c**2",
+        "-a*b - 3*a*d/4 + 3*b**2/2 - 3*b*c/4 + b*d",
+        "-a*d/2 - b*c/2 + 3*b*d/2 - 3*c*d/2 + d**2"
+      ],
+      "center_product_rank": 8,
+      "dual_parameters_central": true,
+      "D_degree3": 12,
+      "fixed_pencil_linear_fiber_dimension": 7,
+      "B_dimensions": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        24
+      ],
+      "D_dimensions": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "Hilbert_product_degree5": 4
+    }
+  ],
+  "limitations": [
+    "The sufficient condition still requires all-degree Koszulity and Hilbert series of D.",
+    "No necessity under an unstated domain assumption is used.",
+    "The late example has central dual parameters but D is not Koszul.",
+    "Independent audit and novelty search pending."
+  ]
+}

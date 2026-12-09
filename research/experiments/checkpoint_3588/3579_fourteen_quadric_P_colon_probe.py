@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('work/3561_six_quadric_P_colon_low_degree.py').read_text();s=s.replace("R=[nmod_mpoly(str(q),nc).compose(*ng[:12],nc.constant(2),nc.constant(3),nc.constant(7))for q in six]","pool=json.load(open('work/3576_necessary_quadric_pool.json'));R=[nmod_mpoly(q,nc).compose(*ng[:12],nc.constant(2),nc.constant(3),nc.constant(7))for q in pool['selected_quadrics']]")
+s=s.replace('ns=len(mul)*6','ns=len(mul)*len(R)').replace("'work/3561_six_quadric_P_colon_report.json'","'work/3579_fourteen_quadric_P_colon_report.json'").replace('SIX_QUADRIC_P_COLON','FOURTEEN_QUADRIC_P_COLON');exec(compile(s,'fourteenquadcolon','exec'))

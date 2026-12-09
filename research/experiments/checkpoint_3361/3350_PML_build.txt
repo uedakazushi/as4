@@ -1,0 +1,114 @@
+if [ -d util ]; then cd util/src ; make ; cd ../.. ; fi ;  if [ -d sage_output ]; then cd sage_output/src ; make ; cd ../.. ; fi ;  if [ -d magma_output ]; then cd magma_output/src ; make ; cd ../.. ; fi ;  if [ -d lzz_p_extra ]; then cd lzz_p_extra/src ; make ; cd ../.. ; fi ;  if [ -d vec_lzz_p_extra ]; then cd vec_lzz_p_extra/src ; make ; cd ../.. ; fi ;  if [ -d lzz_pX_extra ]; then cd lzz_pX_extra/src ; make ; cd ../.. ; fi ;  if [ -d lzz_pX_middle_product ]; then cd lzz_pX_middle_product/src ; make ; cd ../.. ; fi ;  if [ -d lzz_pX_CRT ]; then cd lzz_pX_CRT/src ; make ; cd ../.. ; fi ;  if [ -d mat_lzz_p_extra ]; then cd mat_lzz_p_extra/src ; make ; cd ../.. ; fi ;  if [ -d structured_lzz_p ]; then cd structured_lzz_p/src ; make ; cd ../.. ; fi ;  if [ -d mat_lzz_pX_extra ]; then cd mat_lzz_pX_extra/src ; make ; cd ../.. ; fi ;  if [ -d lzz_pXY ]; then cd lzz_pXY/src ; make ; cd ../.. ; fi ;  if [ -d structured_lzz_pX ]; then cd structured_lzz_pX/src ; make ; cd ../.. ; fi ;  if [ -d lzz_pX_seq ]; then cd lzz_pX_seq/src ; make ; cd ../.. ; fi ;
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/util/src'
+cp -f ../*.h ../../include
+g++ -c util.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/util.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/util/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/sage_output/src'
+cp -f ../*.h ../../include
+g++ -c sage_output.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/sage_output.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/sage_output/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/magma_output/src'
+cp -f ../*.h ../../include
+g++ -c magma_output.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/magma_output.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/magma_output/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/lzz_p_extra/src'
+cp -f ../*.h ../../include
+g++ -c lzz_p_extra.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_p_extra.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/lzz_p_extra/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/vec_lzz_p_extra/src'
+cp -f ../*.h ../../include
+g++ -c vec_lzz_p_extra.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/vec_lzz_p_extra.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/vec_lzz_p_extra/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/lzz_pX_extra/src'
+cp -f ../*.h ../../include
+g++ -c lzz_pX_extra.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_extra.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/lzz_pX_extra/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/lzz_pX_middle_product/src'
+cp -f ../*.h ../../include
+g++ -c lzz_pX_middle_product.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_middle_product.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/lzz_pX_middle_product/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/lzz_pX_CRT/src'
+if [ ! -f ../thresholds_geometric_evaluate_FFT.h ]; then cp -f ../thresholds_geometric_evaluate_FFT.orig ../../include/thresholds_geometric_evaluate_FFT.h ; fi
+g++ -c lzz_pX_CRT.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_CRT.o
+g++ -c lzz_pX_Multipoint.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_Multipoint.o
+g++ -c lzz_pX_Multipoint_FFT.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_Multipoint_FFT.o
+if [ ! -f ../thresholds_geometric_interpolate_FFT.h ]; then cp -f ../thresholds_geometric_interpolate_FFT.orig ../../include/thresholds_geometric_interpolate_FFT.h ; fi
+cp -f ../*.h ../../include
+g++ -c lzz_pX_Multipoint_General.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_Multipoint_General.o
+g++ -c lzz_pX_Multipoint_Geometric.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_Multipoint_Geometric.o
+g++ -c lzz_pX_Transform.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_Transform.o
+g++ -c lzz_pX_Transform_montgomery.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_Transform_montgomery.o
+g++ -c lzz_pX_Transform_naive.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_Transform_naive.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/lzz_pX_CRT/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/mat_lzz_p_extra/src'
+cp -f ../*.h ../../include
+g++ -c mat_lzz_p_extra.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_p_extra.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/mat_lzz_p_extra/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/structured_lzz_p/src'
+cp -f ../*.h ../../include
+g++ -c cauchy_geometric_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/cauchy_geometric_lzz_p.o
+g++ -c cauchy_like_geometric_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/cauchy_like_geometric_lzz_p.o
+g++ -c circulant_column_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/circulant_column_lzz_p.o
+g++ -c circulant_row_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/circulant_row_lzz_p.o
+g++ -c hankel_like_minus_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/hankel_like_minus_lzz_p.o
+g++ -c hankel_like_plus_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/hankel_like_plus_lzz_p.o
+g++ -c hankel_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/hankel_lzz_p.o
+g++ -c lower_triangular_toeplitz_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lower_triangular_toeplitz_lzz_p.o
+g++ -c mosaic_hankel_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mosaic_hankel_lzz_p.o
+g++ -c mosaic_toeplitz_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mosaic_toeplitz_lzz_p.o
+g++ -c sylvester_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/sylvester_lzz_p.o
+g++ -c toeplitz_like_minus_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/toeplitz_like_minus_lzz_p.o
+g++ -c toeplitz_like_plus_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/toeplitz_like_plus_lzz_p.o
+g++ -c toeplitz_lzz_p.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/toeplitz_lzz_p.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/structured_lzz_p/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/mat_lzz_pX_extra/src'
+for file in thresholds_waksman_evaluate thresholds_mp_naive_evaluate thresholds_plain_newton_geometric_mp_inv_trunc thresholds_lmultiplier thresholds_solve_lift ; do \
+	if [ ! -f ../$file.h ]; then cp -f ../$file.orig ../../include/$file.h ; fi ; \
+done
+g++ -c mat_lzz_pX_approximant.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_approximant.o
+g++ -c mat_lzz_pX_arith.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_arith.o
+g++ -c mat_lzz_pX_determinant.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_determinant.o
+cp -f ../*.h ../../include
+g++ -c mat_lzz_pX_division.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_division.o
+g++ -c mat_lzz_pX_forms.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_forms.o
+g++ -c mat_lzz_pX_hermite_form.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_hermite_form.o
+g++ -c mat_lzz_pX_interpolant.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_interpolant.o
+g++ -c mat_lzz_pX_inv_trunc.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_inv_trunc.o
+g++ -c mat_lzz_pX_kernel.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_kernel.o
+g++ -c mat_lzz_pX_linearization.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_linearization.o
+g++ -c mat_lzz_pX_linsolve.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_linsolve.o
+g++ -c mat_lzz_pX_lmultiplier.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_lmultiplier.o
+g++ -c mat_lzz_pX_middle_product.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_middle_product.o
+g++ -c mat_lzz_pX_middle_product_evaluate_FFT.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_middle_product_evaluate_FFT.o
+g++ -c mat_lzz_pX_middle_product_evaluate_dense.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_middle_product_evaluate_dense.o
+g++ -c mat_lzz_pX_multiply.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_multiply.o
+g++ -c mat_lzz_pX_multiply_3_primes.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_multiply_3_primes.o
+g++ -c mat_lzz_pX_multiply_evaluate_FFT.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_multiply_evaluate_FFT.o
+g++ -c mat_lzz_pX_multiply_evaluate_dense.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_multiply_evaluate_dense.o
+g++ -c mat_lzz_pX_multiply_evaluate_geometric.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_multiply_evaluate_geometric.o
+g++ -c mat_lzz_pX_multiply_naive.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_multiply_naive.o
+g++ -c mat_lzz_pX_multiply_transform.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_multiply_transform.o
+g++ -c mat_lzz_pX_pmbasis.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_pmbasis.o
+g++ -c mat_lzz_pX_pmbasis_generic.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_pmbasis_generic.o
+g++ -c mat_lzz_pX_reduction.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_reduction.o
+g++ -c mat_lzz_pX_sequence.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_sequence.o
+g++ -c mat_lzz_pX_t_multiply_evaluate.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_t_multiply_evaluate.o
+g++ -c mat_lzz_pX_utils.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/mat_lzz_pX_utils.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/mat_lzz_pX_extra/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/lzz_pXY/src'
+cp -f ../*.h ../../include
+g++ -c lzz_pXY.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pXY.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/lzz_pXY/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/structured_lzz_pX/src'
+cp -f ../*.h ../../include
+g++ -c circulant_row_lzz_pX.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/circulant_row_lzz_pX.o
+g++ -c lower_triangular_toeplitz_lzz_pX.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lower_triangular_toeplitz_lzz_pX.o
+g++ -c structured_lzz_pX.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/structured_lzz_pX.o
+g++ -c sylvester_lzz_pX.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/sylvester_lzz_pX.o
+g++ -c toeplitz_like_minus_lzz_pX.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/toeplitz_like_minus_lzz_pX.o
+g++ -c toeplitz_like_plus_lzz_pX.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/toeplitz_like_plus_lzz_pX.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/structured_lzz_pX/src'
+make[1]: Entering directory '/workspace/as4/work/pml/ntl-extras/lzz_pX_seq/src'
+cp -f ../*.h ../../include
+g++ -c lzz_pX_seq.cpp -Wall -std=c++11 -O3 -march=native -I../../include -I/workspace/as4/work/ntl-dev-root/usr/include -o ../../lib/lzz_pX_seq.o
+make[1]: Leaving directory '/workspace/as4/work/pml/ntl-extras/lzz_pX_seq/src'

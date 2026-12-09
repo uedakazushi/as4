@@ -1,0 +1,8 @@
+from pathlib import Path
+s=Path('work/7191_fifteen_unit_stream_IO.hpp').read_text();s=s[s.index('class StreamWriter'):s.index('bool cleared_zero')].replace('StreamWriter','BatchHashWriter').replace('As4GzipOutput out;','BatchGzipOutput out;').replace('const std::string&p):out(p),','const std::string&p,int level):out(p,level),');Path('work/7249_batch_hash_writer.hpp').write_text('#pragma once\n#include "7247_batch_level_gzip.hpp"\n'+s)
+p=Path('work/7248_traced_R15_batch_completion_prefix.cpp');s=p.read_text().replace('#include "7247_batch_level_gzip.hpp"','#include "7249_batch_hash_writer.hpp"');s=s.replace('if(magic!=0x4153344B&&magic!=0x41533455&&magic!=0x41533456)','if(magic!=0x41533456)').replace('raw or factorized input magic','batch requires compactAS4V15 input');s=s.replace('As4GzipInput input(argv[1]);','if(raw_export)throw std::runtime_error("batch requires compact-only output");As4GzipInput input(argv[1]);',1);s=s.replace('BatchGzipOutput compact(temporary_compact,3);','BatchHashWriter compact(temporary_compact,3);')
+s=s.replace('write32(compact,','compact.u32(')
+a='write64(compact,word);std::string qs=qstring(a.q);compact.u32(qs.size());compact.write(qs.data(),qs.size());compact.write((char*)a.e.data(),SF.size()*sizeof(int64_t));write_polynomial(compact,a.n);';assert s.count(a)==1;s=s.replace(a,'compact.item(word,a);')
+a='compact.close();if(!compact)throw std::runtime_error("compact output failure");';b='auto output_raw_sha256=compact.close();';assert s.count(a)==1;s=s.replace(a,b)
+s=s.replace('report<<"{\\"compact_gzip_level\\":3,','report<<"{\\"output_raw_sha256\\":\\""<<output_raw_sha256<<"\\",\\"output_raw_bytes\\":"<<compact.bytes<<",\\"compact_gzip_level\\":3,')
+p.write_text(s)

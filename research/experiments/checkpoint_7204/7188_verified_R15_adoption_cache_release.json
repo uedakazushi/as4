@@ -1,0 +1,16 @@
+{
+  "status": "VERIFIED_R15_ADOPTED_OLD_R13_CACHE_REMOVED_AFTER_FULL_ACTUAL_RAW_AND_COMPRESSED_BYTE_INVERSE",
+  "time_utc": "2026-11-05T23:35:37.533333+00:00",
+  "primary": "work/7184_actual_fifteen_unit_extension_factorized.bin.gz",
+  "primary_sha256": "2ae8882422697a279f85c197e8bd8c2c03cbc3bf7d8867a30ece437b6d3ce7cc",
+  "old_cache": "work/6985_combined_row_projection_one_unit_prefix_factorized.bin.gz",
+  "old_compressed_sha256": "2e6dd94a39e2a3849387ab2d2426d6902e594186324144542a188ee0ac344200",
+  "old_raw_sha256": "4639143605f26f13d828b3dbec434cecd8fa094c24bbbf3c604eb3c807d5f418",
+  "bytes_reclaimed": 1295155056,
+  "inverse_all_actual_bytes_report": "work/7186_full_actual_R15_inverse_byte_binding.json",
+  "regeneration": "Run work/7182_inverse_r15_zero_step_to_r13 on7184 with outputoldpath andreport; entire actual old RAW and gzip compressed SHA+bytecount already reconstructed throughFIFO in7186. Onlyvalidforzero-stepR15candidate7184, notlaterGaussianchildren. Preserve7184untilreliableinverseoperatortraceexists.",
+  "formal_input_paths_containing_old_cache": [],
+  "gaussian_pivots": 0,
+  "three_targets_still_nonzero": true,
+  "classification_complete": false
+}

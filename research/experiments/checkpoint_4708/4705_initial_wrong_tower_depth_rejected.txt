@@ -1,0 +1,17 @@
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1049, 938, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1153, 321, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1193, 660, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1193, 508, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1237, 124, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1277, 417, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1301, 977, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1301, 645, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1321, 1236, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1481, 1408, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1493, 476, 'AssertionError', '']
+LOCAL_MINOR_ATTEMPT_REJECTED h1 0 10 [1549, 706, 'AssertionError', '']
+Traceback (most recent call last):
+  File "/workspace/as4/work/4705_diagonal_local_unit_minor_cover.py", line 64, in <module>
+    if not success:raise AssertionError(('NO_COMPLETE_SPLIT_UNIT_MINOR_COVER',branch,g,failures))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('NO_COMPLETE_SPLIT_UNIT_MINOR_COVER', 'h1', ['51361/9', '-16144/3', '-45475/9', '75638/9', '-18079/9', '-23962/9', '21631/9', '-8266/9', '1723/9', '-64/3', '1'], [[1049, 938, 'AssertionError', ''], [1153, 321, 'AssertionError', ''], [1193, 660, 'AssertionError', ''], [1193, 508, 'AssertionError', ''], [1237, 124, 'AssertionError', ''], [1277, 417, 'AssertionError', ''], [1301, 977, 'AssertionError', ''], [1301, 645, 'AssertionError', ''], [1321, 1236, 'AssertionError', ''], [1481, 1408, 'AssertionError', ''], [1493, 476, 'AssertionError', ''], [1549, 706, 'AssertionError', '']])

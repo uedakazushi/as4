@@ -1,0 +1,98 @@
+{
+  "status": "PASS_GENERIC_SKEW5_PFAFFIAN_IDEAL_FIVE_CYCLE_INITIAL_IDEAL",
+  "variables": [
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p12",
+    "p13",
+    "p14",
+    "p23",
+    "p24",
+    "p34"
+  ],
+  "weights": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1
+  ],
+  "order": "weighted degree then lex",
+  "signed_Pfaffians": [
+    "p12*p34 - p13*p24 + p14*p23",
+    "-p02*p34 + p03*p24 - p04*p23",
+    "p01*p34 - p03*p14 + p04*p13",
+    "-p01*p24 + p02*p14 - p04*p12",
+    "p01*p23 - p02*p13 + p03*p12"
+  ],
+  "Groebner_polynomials": [
+    "-p01*p23 + p02*p13 - p03*p12",
+    "-p01*p24 + p02*p14 - p04*p12",
+    "-p01*p34 + p03*p14 - p04*p13",
+    "-p02*p34 + p03*p24 - p04*p23",
+    "-p12*p34 + p13*p24 - p14*p23"
+  ],
+  "quadratic_QQ_membership_coefficients": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "leading_monomials": [
+    "p02*p13",
+    "p02*p14",
+    "p03*p14",
+    "p03*p24",
+    "p13*p24"
+  ],
+  "cycle_variable_map": {
+    "a": "p02",
+    "b": "p03",
+    "c": "p13",
+    "d": "p14",
+    "e": "p24"
+  },
+  "all10_Buchberger_pairs_zero": true,
+  "dimension": 7,
+  "Hilbert_series": "(1+3*t+t^2)/(1-t)^7",
+  "Cohen_Macaulay_proof": "Initial ring is five free boundary variables times five-cycle monomial ring. Certificate4765 makes the latter finite free with basis degrees0,1,1,1,2 over two linear parameters. Boundary variables and those homogeneous-weight two linear forms lift a regular sequence of length7 under the positive weight filtration.",
+  "seconds": 0.10347876697778702
+}

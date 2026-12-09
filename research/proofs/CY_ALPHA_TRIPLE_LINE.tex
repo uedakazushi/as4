@@ -1,0 +1,115 @@
+\clearpage
+\section{alpha族の三重直線先頭式}\label{sec:cy-alpha-triple-line}
+$F_0=b^3$と置く。また
+\[
+ \mathcal N=N_{\operatorname{SL}_2}(T)
+ =\left\{\begin{pmatrix}r&0\\0&r^{-1}\end{pmatrix},
+ \begin{pmatrix}0&r\\-r^{-1}&0\end{pmatrix}:r\in k^*\right\}
+\]
+を対角トーラスの正規化群とする。
+これは$J^2=D(-1)$、$JD(r)J^{-1}=D(r^{-1})$という関係を持ち、
+$\mathbb G_m\rtimes C_2$への分裂はしていない。
+
+\begin{theorem}\label{thm:cy-alpha-triple-line}
+三重直線を先頭に持つalpha族の全対象は、$\gamma=1$、$H=b^3+aQ+a^2R$の次の四族である。
+異なる行の間にも、第一行のパラメータにも重複はない。
+\[
+\begin{array}{c|c|c|c}
+ &Q&R&\operatorname{Aut}_{\rm gr}\\\hline
+ I&cd&Eb\ (E\in k)&\mathbb G_m\times\mathcal N\\
+ II&c^2+bd&0&\mathbb G_m\times(\mathbb G_a\rtimes C_3)\\
+ III&c^2&d&\mathbb G_m\times(\mathbb G_a^2\rtimes C_5)\\
+ IV&bc&d&\mathbb G_m\times(\mathbb G_a^3\rtimes C_3)
+\end{array}
+\]
+IIの$C_3$は加法座標へ重み$-1$、IIIの$C_5$は二加法座標へ重み$(2,4)$、
+IVの$C_3$は三加法座標へ重み$(2,1,0)$で作用する。
+代表集合は$\mathbb A^1$と三点の互いに重複しない和である。
+$\gamma=0$は全て除外される。
+\end{theorem}
+\begin{proof}
+$\gamma=0$では商の収縮階数が1なので除外される。
+$\gamma\ne0$を1へ規格化し、$c,d$側の行列式で先頭振幅を消して$F_0=b^3$とする。
+先頭式の三重直線を保つ変換は、共通倍率を除けば
+\[
+ M=\begin{pmatrix}1&0\\v&A_2\end{pmatrix},\qquad
+ A_2\in\operatorname{SL}_2,\quad v\in k^2,\qquad\kappa=1
+\tag{P1}
+\]
+に限られる。実際、除く前の$b$倍率を$r$とすると、先頭式の倍率$r^3$と
+行列式$r\det A_2$の一致が$\det A_2=r^2$を強制する。
+$b$への$a$の加算で$Q$の$b^2$を一意に除き、
+\[
+ Q=b\ell(c,d)+q_2(c,d),\qquad R=Eb+Fc+Gd
+\]
+と書く。$c,d$への$a$の加算は残り、$R$を$Q_c,Q_d$の一次式の方向に動かす。
+
+商は$[b,c]=[b,d]=0$, $[d,c]=-3b^2$というOre表示を持つ。
+従ってPBW基底と四次次元15を持ち、三収縮も独立である。
+定理\ref{thm:cy-three-alpha}から、三つの全偏導関数が独立であることだけが低次データの条件となる。
+
+$q_2$の階数が2なら、$v$を一意に選んで$\ell=0$にできる。
+生じた$b^2$項は$b$への$a$の加算で除く。
+さらに$c,d$への$a$の加算で$R$の二つの成分を除ける。
+$\operatorname{SL}_2$と相対$a$倍率により$q_2=cd$へ移せるので、第一族を得る。
+正規形同士では$\ell=0$から$v=0$、$R$の$c,d$成分が零であることから平行移動全体が零となる。
+残る条件は
+\[
+ \det A_2=1,\qquad t(cd)(A_2(c,d)^{\mathsf T})=cd.
+\]
+従って$t^2=1$で、$A_2$は対角または反対角となる。
+$R$は$t^2Eb=Eb$へ移るので$E$は一意である。
+実際の全行列は$c\operatorname{diag}(t,1,A_2^{\mathsf T})$で、$t$はこの二分岐の符号である。
+これが$\mathbb G_m\times\mathcal N$を与える。
+
+$q_2$の階数が1なら$q_2=c^2$にし、$v$によって$\ell$の$c$成分を除ける。
+$Q=c^2+Bbd$となる。
+$B\ne0$なら$B=1$へ規格化できる。
+$c,d$への$a$の加算で$R$の$b,c$成分を除き、$d$への$b$の加算と補正$b+a$変換で
+残る$d$成分も除ける。具体的に$R=Gd$まで移した後、$d\mapsto d+qb$は
+$G\mapsto G-q/3$と作用する。従って第二族となる。
+$B=0$なら三偏導関数の独立性は$G\ne0$を強制する。
+$d$への$b$の加算で$E=0$にし、$c$への$a$の加算で$F=0$にする。
+$c,d$側の対角変換と相対$a$倍率で$G=1$にでき、第三族を得る。
+
+$q_2=0$, $\ell\ne0$なら$Q=bc$へ規格化できる。
+ここでも三偏導関数の独立性は$G\ne0$を強制する。
+$c$への$b$の加算と補正$b+a$変換で$F=0$にでき、$c$への$a$の加算で$E=0$となる。
+残る対角倍率で$G=1$へ送り、第四族を得る。
+$q_2=\ell=0$なら$H_c,H_d$は共に$a^2$の定数倍で従属するため、対象はない。
+この階数分岐と、階数1の場合の残余$bd$係数の零・非零は全変換で保存される。
+従って四族の間に同型はない。
+
+三つの孤立した族について全自己同型を明示する。
+$c^2$または$bc$の方向を保つため、(P1)の残る行列は
+\[
+ M=\begin{pmatrix}1&0&0\\p&r&0\\q&u&r^{-1}\end{pmatrix}
+\]
+と書ける。実際の全生成元行列は
+$c\left(\begin{smallmatrix}t&w^{\mathsf T}\\0&M^{\mathsf T}\end{smallmatrix}\right)$であり、
+係数比較から正確に次を得る。
+\[
+\begin{array}{c|c|c|c}
+ &t,\ r&p,q&w\\\hline
+ II&t=r^{-2},\ r^3=1&p=-u/(2r),\ q=-u^2/(4r^2)&(0,0,0)\\
+ III&t=r^{-2},\ r^5=1&p=q=0&(0,-u/(2r^3),v)\\
+ IV&t=r^{-1},\ r^3=1&p=3u/r,\ q\text{任意}&(-u/r^2,-q/r,v)
+\end{array}
+\]
+$u,v$のうち表示したものは全て自由である。
+この必要十分な係数計算は、$rt$で飽和した全イデアルとして証明書に記録する。
+
+$r=1$の部分は順に$\mathbb G_a$, $\mathbb G_a^2$, $\mathbb G_a^3$である。
+IIIでは$(u,v)$に対して$(u,v+u^2/4)$を加法座標に取る。
+IVでは$(u,q,v)$に対して
+$(u,q-3u^2/2,v+uq-u^3)$を加法座標に取る。
+実際の行列積を展開すると、これらの座標はそれぞれ加法となる。
+有限対角部分の共役作用は、IIで$u\mapsto r^{-1}u$、
+IIIで重み$(2,4)$、IVで重み$(2,1,0)$となる。
+共通スカラーは$b$の係数によって一意に分離されるので、表の全自己同型群を得る。
+各正規形の三偏導関数は、定数非零の三次小行列式で独立であり、全て実際に対象を与える。
+\end{proof}
+
+\texttt{verify\_cy\_alpha\_triple\_line.py}は、三つの飽和した全自己同型イデアル、
+第一族の全正規化群、加法座標の群則、有限部分の全作用、定数非零の偏導小行列式を検証する。
+各先頭式の分類を合わせた結果は系\ref{cor:cy-alpha-complete-finite-classification}に示す。

@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "All c1 scalar Nakayama +/-i projections U contained in L*V with U intersect Sym^2(L) equivalent to span(a^2,ab).",
+  "projection_orbits": 7,
+  "cyclic_kernel_dimensions": [
+    10,
+    7,
+    14,
+    12,
+    10,
+    12,
+    9
+  ],
+  "membership_identity_count": 41,
+  "exceptional_nonzero_y_roots": "1+i and1-i: full polynomial families have A3>=22",
+  "positive_projections": [
+    "reduced conic, already classified into two classes",
+    "line plus point: the four-parameter Ore family below"
+  ],
+  "Ore_parameters": "(t,p,q,r) with Delta=2*p*q+r*t !=0 for c1; all parameters define regular Ore algebras.",
+  "Ore_relations": [
+    "b*a=i*a*b",
+    "d*a=a*d",
+    "d*b=-i*b*d",
+    "c*a=a*c+2*i*p*a^2+i*r*a*d",
+    "c*d=d*c-i*t*a^2+i*q*a*d",
+    "c*b=-i*b*c-i*(4*p+q)*a*b-r*b*d"
+  ],
+  "ordinary_representatives": {
+    "I_lambda": "(t,p,q,r)=(1,0,lambda,1); lambda modulo sign, invariant theta=lambda^2 in k",
+    "D_rho": "(0,1/2,rho,0); rho in k*, with rho exactly invariant",
+    "J": "(1,1/2,1,0)"
+  },
+  "automorphisms": {
+    "common_matrix": "[[A,0,X,Z],[0,B,0,0],[0,0,C,0],[0,0,E,D]], A*B*C*D !=0",
+    "I_lambda_nonzero": "A=C=D, Z=0; Gm^2 x Ga^2",
+    "I_0": "A=+/-C, D=C, Z=0; (Gm^2 x Ga^2) semidirect C2, negating the a-addition",
+    "D_rho_not1": "A=C, Z=0; B,D arbitrary, X,E arbitrary",
+    "D_1": "A=C; B,D arbitrary, X,E,Z arbitrary",
+    "J": "A=C=D; B arbitrary, X,E,Z arbitrary; Gm^2 x upper-unitriangular3"
+  },
+  "limitations": [
+    "Intersection dimension1, finite base without four independent points, c0 and other global strata remain open.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

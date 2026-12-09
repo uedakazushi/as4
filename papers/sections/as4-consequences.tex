@@ -1,0 +1,523 @@
+% !TeX root = ../as4.tex
+\begin{lemma}[終端の有限位数]
+\label{lem:projective-order-four}
+対象 $C$ が $\nu_C^4\in k^\times I$ を満たせば、
+$\nu_C$ は半単純であり、$\nu_C^{16}=I$ である。
+\end{lemma}
+\begin{proof}
+$\nu_C^4=\alpha I$ と置く。$\alpha\ne0$ であり、標数は零なので、
+$t^4-\alpha$ は重根を持たない。従って $\nu_C$ は半単純である。
+また本稿の右巡回規約
+$(\nu_C\otimes I^{\otimes3})\tau(w)=-w$ を満たす
+非零な四次トップテンソル $w$ について、
+$\nu_C^{\otimes4}w=w$ である。
+この等式を四回適用すると
+\[
+ w=(\nu_C^4)^{\otimes4}w=\alpha^4w.
+\]
+従って $\alpha^4=1$ であり、$\nu_C^{16}=I$ を得る。
+\end{proof}
+
+
+\section{関係平面の可構成性と有限方程式}
+定理\ref{thm:global-classification-atlas}の終端表示に現れる代数的根・射影座標・
+基底変換は、補助変数として保持する。
+各詳論の許容条件は有限個の多項式等式・非消滅条件・固定サイズの階数条件であり、
+補助変数を含む有限型の係数空間を定める。
+これを有限個のアフィン局所閉集合に分け、分母とピボットを非零とすることで、
+局所閉集合 $S_\alpha$ 上の六関係 $R_\alpha(s)$ を得る。
+$S_\alpha$ は必要な代数的被覆も含む表示空間であり、根を元の係数上の一価正則関数として選ばない。
+ここで使うのは各詳論で必要十分性が証明された明示条件であり、
+「AS 正則である」という未判定条件を係数の定義に加えていない。
+
+\paragraph{三次元基底を使う終端の係数空間。}
+一文字 Ore 拡大の定理\ref{thm:direct324-single-letter-ore}で使う
+三次元基底も有限な係数族として扱う。
+Hilbert 級数 $(1-t)^{-3}$ を持つ、次数一生成の三次元 AS 正則基底の最小解消は、
+\cite[Proposition~2.1]{MS}の自動有限性と AS 双対性から
+\[
+ 0\longrightarrow B(-3)\longrightarrow B(-2)^3
+ \longrightarrow B(-1)^3\longrightarrow B\longrightarrow k\longrightarrow0
+\]
+となる。従って\cite[Theorem~11]{DuboisViolette}により非退化な三次
+twisted potential で表示され、\cite[Theorems~1.6 and~1.7]{ISpotential}の
+$H=(1-t)^{-3}$ の行、すなわち $\mathrm P1$--$\mathrm P8$ と
+$\mathrm T1$--$\mathrm T18$ に入る。
+これらの行の許容域は有限個の多項式等式・非消滅条件で与えられる。
+逆に同定理によれば各行は全許容係数で Koszul であり、
+三次テンソルの左右収縮がそれぞれ三次元の関係空間を張る。
+二次双対の Hilbert 級数は $(1+t)^3$ で、次数 $(1,2),(2,1)$ の積対合は完全だから、
+二次双対は Frobenius であり、三次元 AS 正則性が従う。
+この二十六行の係数族に、Ore 自己同型の関係保存式・トップ指標・指定スペクトルの条件を加える。
+従って三次元基底を使う終端も、未判定の正則性条件を残さず有限型の表示空間を持つ。
+
+$V=k^4$ とし、$R\in\operatorname{Gr}(6,V\otimes V)(k)$ に対して
+$A_R=T(V)/(R)$ と置く。
+
+\begin{corollary}[関係平面の可構成集合]
+\label{cor:constructible-as-relation-locus}
+集合
+\[
+ \mathcal U(k)=
+ \{R\in\operatorname{Gr}(6,V\otimes V)(k):
+ A_R\text{ は対象である}\}
+\]
+は $\GL(V)$ 不変な可構成集合の $k$ 点集合である。
+対象の次数付き同型類は軌道集合 $\mathcal U(k)/\GL(V)(k)$ と一致し、
+各二点の間の全次数付き同型は
+\[
+ \operatorname{Isom}_{\mathrm{gr}}(A_R,A_{R'})
+ =\{X\in\GL(V):(X\otimes X)R=R'\}
+\]
+で与えられる。
+\end{corollary}
+
+\begin{proof}
+上の有限係数族を必要な有限個のピボット開集合に分ける。
+各 $S_\alpha$ 上で関係六平面の基底を列とする階数六の
+$16\times6$ 行列 $R_\alpha(s)$ と、その全零化空間の行基底である
+$10\times16$ 行列 $D_\alpha(s)$ を正則に取る。
+有限型の局所閉空間
+\[
+ P_\alpha=
+ \{(s,H)\in S_\alpha\times\GL(V):
+ D_\alpha(s)(H\otimes H)R_\alpha(s)=0\}
+\]
+を定める。$H$ は可逆で両関係空間は六次元なので、この条件は
+$H\in\Aut_{\mathrm{gr}}(C_\alpha(s))$ と同値である。
+従って次は正則写像である。
+\[
+ \begin{split}
+ \Phi_\alpha:\GL(V)\times P_\alpha&\longrightarrow
+      \operatorname{Gr}(6,V\otimes V),\\
+ (X,s,H)&\longmapsto
+ \operatorname{im}\bigl((X\otimes X)(I\otimes H^{-1})R_\alpha(s)\bigr).
+ \end{split}
+\]
+右辺の行列は常に階数六であり、$H^{-1}$ は $\GL(V)$ 上で正則である。
+twist は AS 正則性、大域次元および Hilbert 級数を保ち、
+係数族は全許容点で正則なので、$\Phi_\alpha$ の像の $k$ 点は全て対象を与える。
+逆に有限係数被覆の定理から、全対象の関係平面はこのような像に入る。
+ここで $k$ が代数閉体なので、$\Phi_\alpha$ の像にある $k$ 点の非空な
+有限型ファイバーは $k$ 点を持つ。
+従って
+\[
+ \mathcal U(k)=
+ \left(\bigcup_\alpha\operatorname{im}\Phi_\alpha\right)(k).
+\]
+Chevalley の定理 \cite[Tag~054K]{StacksChevalley} により
+右辺の有限和は可構成である。
+基底変換の因子 $X$ を入れているため $\GL(V)$ 不変でもある。
+最後の同型の式は、次数一で生成される二次代数の写像が、
+次数一の可逆線型写像で関係空間を運ぶことと同値であることから従う。
+\end{proof}
+
+\begin{remark}
+この系が記述するのは $k$ 点上の同型類と全同型である。
+成分の決定に際しては、射影自己同型群が有限の開部分と正次元の閉部分を別に扱える。
+前者で真の中山の特性多項式は局所定数となり、後者は生成空間上の有限個の
+一変数部分群の固定関係平面に帰着する。この帰着と通常関係像の既約分解は
+独立稿 \path{papers/as4-moduli.tex} に置く。
+可構成集合に対する軌道集合の記述から、粗モジュライ空間の存在や、
+任意の基底上の平坦族を分類する代数スタックの構成は結論しない。
+全成分の計算は未完である。
+\end{remark}
+
+
+\paragraph{有限個の代数的存在条件による所属判定。}
+入力として階数六の関係行列 $R$ を与え、その零化行列を $D_R$ とする。
+ある $\alpha,s,H,X$ に対して
+\[
+ \begin{gathered}
+ s\in S_\alpha,\qquad \det H\ne0,\qquad \det X\ne0,\\
+ D_\alpha(s)(H\otimes H)R_\alpha(s)=0,\\
+ D_R(X\otimes X)(I\otimes\operatorname{adj}H)R_\alpha(s)=0
+ \end{gathered}
+\]
+が成立することは、$A_R$ が対象であることと同値である。
+非零条件を逆元変数で表せば有限個の多項式方程式の可解性となる。
+これは低次数の Hilbert 関数だけを調べる判定ではなく、
+全許容係数での正則性と全被覆を用いた判定である。
+この表現の補助変数の数を、固定された二つの表示の同型判定における
+十七変数という上限と混同しない。
+
+\section{二次双対による融合積の認識と正則因子の障害}
+定理\ref{thm:as4-rank-two-amalgam}は、共通部分代数上で左右階数二の
+自由加群となる三生成元因子から、四次元 AS 正則代数を構成する。
+まず通常の融合積を二次双対から認識し、その因子の正則性・自由性とは区別する。
+非共有二平方の有限チャートでは、全ての分解候補に対する障害を示す。
+以下でも $k$ は標数零の代数閉体とする。
+
+\begin{proposition}[二つの超平面による融合積と相互零積対]
+\label{prop:as4-two-hyperplane-pushout-converse}
+$A=T(V)/(R)$を次数一生成の二次$k$代数、$\dim_kV=4$とし、
+$\alpha,\beta\in V^*=(A^!)_1$を一次独立とする。
+$L=\ker\alpha$、$M=\ker\beta$、$S=L\cap M$と置き、
+$C=\langle L\rangle_A$、$D=\langle M\rangle_A$を$A$の実部分代数とする。
+次の条件は同値である。
+\begin{enumerate}
+\item $\alpha\beta=\beta\alpha=0$が$A^!$で成立する。
+\item $R\subset L^{\otimes2}+M^{\otimes2}$。
+\item $S\subset B\subset C\cap D$を満たす次数付き部分代数$B$が存在し、
+包含写像から得る自然写像$C*_B D\longrightarrow A$が同型である。
+\end{enumerate}
+これらが成立するとき、$B=C\cap D$を選べる。
+また$B$を、$S$と
+\[
+ g=\dim R-\dim(R\cap L^{\otimes2})-\dim(R\cap M^{\otimes2})
+       +\dim(R\cap S^{\otimes2})
+\]
+個の次数二元で生成するように選べる。この$g$は、固定した実部分代数$C,D$について、
+$S$を含む共通次数付き部分代数を使って$A$をこの融合積として得るために必要な
+追加二次生成元数の最小値である。
+因子と共通部分代数のAS正則性、埋込みに関する左右自由性・平坦性は主張しない。
+\end{proposition}
+\begin{proof}
+$V=S\oplus kx\oplus ky$を、
+$\alpha(x)=\beta(y)=1$、$\alpha(y)=\beta(x)=0$となるように選ぶ。
+すると$L=S\oplus ky$、$M=S\oplus kx$であり、
+\[
+ (L^{\otimes2}+M^{\otimes2})^\perp
+   =\langle\alpha\otimes\beta,\beta\otimes\alpha\rangle.
+\]
+$A^!=T(V^*)/(R^\perp)$の次数二部分から、第一と第二条件が同値となる。
+
+第二条件を仮定する。各$r\in R$を$r=u_r+v_r$、
+$u_r\in L^{\otimes2}$、$v_r\in M^{\otimes2}$と分解する。
+$A$内では$[u_r]=-[v_r]\in C_2\cap D_2$である。
+$B=C\cap D$なら、この共通元は$C*_B D$で同一視されるため、
+$T(V)\longrightarrow C*_B D$は$R$を零にし、$A\longrightarrow C*_B D$を誘導する。
+ここで$T(V)$からの写像は二つの$S$が$B$で同一視されることによって定まる。
+自然写像との二つの合成は$L$と$M$上で恒等であり、$A$と$C*_B D$の生成性から互いに逆である。
+これは$A$の二次性を用いており、高次関係が別に存在する代数への一般化ではない。
+
+逆に第三条件を仮定する。$C,D$はそれぞれ$L,M$で生成され、$B_1=S$である。
+融合積を$T(L\oplus M)$の商で表示し、まず$S$の二つの像を同一視する。
+残る次数二関係は、$C$内部の二次関係、$D$内部の二次関係、
+$B_2$の二つの像の差によって生成される。
+これらは全て$L^{\otimes2}+M^{\otimes2}$に属する。
+全ての関係は斉次であるため、次数三以上の関係は次数二関係を追加しない。
+従って$A$の二次関係空間$R$もこの和に含まれる。
+
+最後に$Z=(C_2\cap D_2)/\operatorname{im}(S^{\otimes2}\to A_2)$と置く。
+\[
+ R\longrightarrow Z,\qquad r=u_r+v_r\longmapsto [u_r]
+\]
+は分解の選択に依らない全射である。
+二つの分解の差は$L^{\otimes2}\cap M^{\otimes2}=S^{\otimes2}$に属するためである。
+その核は
+$(R\cap L^{\otimes2})+(R\cap M^{\otimes2})$であり、両部分空間の交わりは
+$R\cap S^{\otimes2}$である。従って$\dim Z=g$を得る。
+$Z$の基底の持上げ$b_1,\ldots,b_g\in C_2\cap D_2$を選び、
+$B_0$を$S,b_1,\ldots,b_g$で生成する共通部分代数とする。
+$B_{0,2}=C_2\cap D_2$なので、上の$R$を零にする議論は$B_0$でもそのまま成立する。
+一方、固定した$C,D$の融合積で$A$を得るには、次数二で$Z$の全ての同一視が必要である。
+$S$の積から生じる同一視は$Z$では零であり、次数三以上の生成元も次数二に寄与しないので、
+少なくとも$g$個の独立な追加の次数二の生成元を要する。
+\end{proof}
+
+\begin{corollary}\label{cor:as4-degree-one-base-pushout}
+命題\ref{prop:as4-two-hyperplane-pushout-converse}の記号の下で、
+共通底を次数一の交わりだけで生成する部分代数$\langle S\rangle_A$に選べる必要十分条件は、
+$\alpha\beta=\beta\alpha=0$かつ$g=0$である。
+\end{corollary}
+\begin{proof}
+$g=0$なら命題の$B_0$を$S$だけで生成できる。
+逆にこの底での融合積表示があれば、追加の次数二の同定を要しないので$g=0$である。
+\end{proof}
+
+\subsection{非共有二平方の全有限チャートにおける相互零積対}
+
+以下は定理\ref{thm:cy-two-squares-finite-regular}の有限チャートを扱う。
+元の生成元を $(a_0,b_0,c_0,d_0)=(a,8b,c,8d)$ と書き換え、
+$K_{ij}=ij-ji$、$\operatorname{sym}(ij)=(ij+ji)/2$ とする。
+二つの分解可能な反対称元を
+\[
+ Q=-K_{ac}+tK_{ad}-tK_{bc}+t^2K_{bd}
+   =-(a+tb)\wedge(c-td),\qquad
+ \beta_0=K_{ab}+K_{ac}+K_{bd}+K_{cd}
+\]
+と置く。この座標では六関係は次のように短く書ける。
+\begin{equation}\label{eq:as4-two-squares-scaled-relations}
+\begin{aligned}
+ r_1&=\operatorname{sym}(ac)+\frac{pt}{4}Q+\frac t2K_{bd},\\
+ r_2&=\operatorname{sym}(ad)+\frac p4Q-\frac12(K_{ac}+K_{cd}),\\
+ r_3&=\operatorname{sym}(bc)-\frac p4Q+\frac12(K_{ab}+K_{ac}),\\
+ r_4&=\operatorname{sym}(bd)-\frac p{4t}Q+\frac1{2t}K_{ac},\\
+ r_5&=\beta_0,\qquad
+ r_6=a^2+c^2+\frac p2Q-K_{ac}.
+\end{aligned}
+\end{equation}
+ここで $t\ne0$ とする。
+元の有限チャートの係数 $v=t/8$、$A=(p+2)/v$ を代入し、
+六列を順に $1,1/8,1/8,1/64,1/8,1$ 倍すれば
+\eqref{eq:as4-two-squares-scaled-relations}を得る。
+対称射影の五つの独立な列と非零の純反対称元 $r_5$ により、
+$R=\Span(r_1,\ldots,r_6)$ は全係数で六次元である。
+
+\begin{proposition}[全相互零積対と三生成元因子の二次関係]
+\label{prop:as4-two-squares-mutual-zero-classification}
+\label{prop:as4-two-hyperplane-pushout-obstruction}
+$A_{p,t}=T(k^4)/(R)$、$E_{p,t}=A_{p,t}^!$ とする。
+\begin{enumerate}
+\item $E_{p,t}$ の一次独立な相互零積対の、各元の非零スカラー倍と交換を除いた全体は、
+\[
+ \alpha_s=a^*+sb^*+c^*-s^{-1}d^*,\qquad
+ \beta_s=a^*+sb^*-c^*+s^{-1}d^*
+\]
+のうち
+\begin{equation}\label{eq:as4-two-squares-pair-polynomial}
+ P_{p,t}(s)=pt(s^2+1)+\bigl[p(t^2+1)+2\bigr]s=0,
+ \qquad s\ne0
+\end{equation}
+を満たすものに一致する。
+従って $p=0$ では存在しない。$p\ne0$ では存在し、
+正則域 $F_-F_+\ne0$ では正確に二組ある。
+二つの根は互いに逆数で、
+\[
+ \operatorname{disc}_s P_{p,t}=F_-F_+,
+ \qquad P_{p,t}(1)=F_+,
+ \qquad P_{p,t}(-1)=-F_-.
+\]
+
+\item $p\ne0$ と $F_-F_+\ne0$ を仮定し、根 $s$ を一つ選ぶ。
+\[
+\begin{gathered}
+ u=b-sa,\quad v=d+s^{-1}c,\quad x=a+c,\quad y=a-c,\\
+ L=\ker\beta_s=\Span(u,v,x),\qquad
+ M=\ker\alpha_s=\Span(u,v,y)
+\end{gathered}
+\]
+と置く。このとき
+\begin{equation}\label{eq:as4-two-squares-hyperplane-relations}
+\begin{aligned}
+ R\cap L^{\otimes2}
+ &=k\left(uv-\frac{s+1}{2s}(ux+s vx-xu-s xv)\right),\\
+ R\cap M^{\otimes2}
+ &=k\left(-vu-\frac{s-1}{2s}(uy+s vy-yu-s yv)\right),\\
+ R\cap\Span(u,v)^{\otimes2}&=0.
+\end{aligned}
+\end{equation}
+$C,D\subset A_{p,t}$ をそれぞれ $L,M$ で生成される実際の部分代数とすると、
+\[
+ \dim C_2=\dim D_2=8,\qquad C_2=D_2\subset(A_{p,t})_2.
+\]
+特に、この二因子はいずれも Hilbert 級数 $(1-z)^{-3}$ の三生成元二次 AS 正則代数ではない。
+二つの超平面による通常の融合積を認識する際に、
+共通の次数一部分 $\Span(u,v)$ に加えて必要な二次接合元の最小個数は
+\[
+             6-1-1+0=4
+\]
+である。以上は $t=\pm1$ を含む全正則係数で成立する。
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\paragraph{相互零積対の網羅性。}
+$E_2=R^*$ による積の記述を用いる。
+$\alpha\beta=\beta\alpha=0$ なら、その対称部分は
+\[
+ U=\Span\bigl(\operatorname{sym}(ac),\operatorname{sym}(ad),
+   \operatorname{sym}(bc),\operatorname{sym}(bd),a^2+c^2\bigr)
+\]
+を零化する。二ブロック $\Span(a^*,b^*)\oplus\Span(c^*,d^*)$ に対して
+$\alpha=(q,r)$、$\beta=(q',r')$ と書くと、最初の四条件は
+\[
+                    q\otimes r'+q'\otimes r=0
+\]
+である。
+片方のブロックが零なら両元は同じ二次元ブロックに属する。
+独立ならその外積は $a^*\wedge b^*$ または $c^*\wedge d^*$ の非零倍であり、
+$r_5$ の零化条件に反する。
+両ブロックが非零の場合、階数一テンソルの等号から
+$q'=\lambda q$、$r'=-\lambda r$、$\lambda\ne0$ を得る。
+$\beta$ を非零スカラー倍して
+\[
+ \alpha=(A,B,C,D),\qquad\beta=(A,B,-C,-D)
+\]
+としてよい。追加平方の条件は $A^2=C^2$ である。
+$A=C=0$ なら独立性から $BD\ne0$ となり、やはり $r_5$ の零化条件に反する。
+従って $A\ne0$ で、両元を拡大し必要なら交換して $A=C=1$ とできる。
+$r_5$ の零化条件は $BD=-1$ だから、$B=s\ne0$、$D=-s^{-1}$ となる。
+
+六関係への直接代入は
+\begin{equation}\label{eq:as4-two-squares-pair-evaluation}
+ \bigl((\alpha_s\beta_s)(r_j)\bigr)_{j=1}^6
+ =P_{p,t}(s)
+ \left(\frac{t}{2s},\frac1{2s},-\frac1{2s},-\frac1{2st},0,\frac1s\right),
+ \qquad
+ \bigl((\beta_s\alpha_s)(r_j)\bigr)_{j=1}^6
+ =-\bigl((\alpha_s\beta_s)(r_j)\bigr)_{j=1}^6
+\end{equation}
+を与える。従って表示した二次式は必要十分である。
+$p=0$ なら $P=2s$ なので解はない。
+$p\ne0$ なら最高次係数と定数項はともに $pt\ne0$ なので、
+代数閉体上の二根は非零で互いに逆数である。
+判別式の因数分解と $s=\pm1$ での値は直接計算による。
+正則域では二根は相異なり、異なる根は異なる非順序対を与える。
+
+\paragraph{全正則係数での二次関係。}
+$P=0$ は $p(s+t)(st+1)+2s=0$ と書ける。従って
+\begin{equation}\label{eq:as4-two-squares-root-chart}
+ p=-\frac{2s}{(s+t)(st+1)},\qquad
+ F_-=\frac{2t(s+1)^2}{(s+t)(st+1)},\qquad
+ F_+=\frac{2t(s-1)^2}{(s+t)(st+1)}.
+\end{equation}
+特に正則域では $s,t,s+t,st+1,s-1,s+1$ は全て非零である。
+元の基底に対する新基底 $(u,v,x,y)$ の行列は
+\[
+ G=\begin{pmatrix}
+ -s&0&1&1\\1&0&0&0\\0&s^{-1}&1&-1\\0&1&0&0
+ \end{pmatrix},\qquad\det G=2.
+\]
+六関係の座標行列を同じ記号 $R$ で表し、
+$\widetilde R=(G^{-1}\otimes G^{-1})R$ に
+\eqref{eq:as4-two-squares-root-chart}を代入する。
+$y$ を含む行への射影の核には
+\[
+ c_L=(-1,-s,s^{-1},1,1/2,0)^{\mathsf T}
+\]
+があり、その像 $\widetilde R c_L$ は
+\eqref{eq:as4-two-squares-hyperplane-relations}の第一行の生成元である。
+同様に $x$ を含む行への射影の核には
+\[
+ c_M=(1,s,-s^{-1},-1,1/2,0)^{\mathsf T}
+\]
+があり、像は第二行の生成元である。
+
+これらが核の全体であることを、分母と例外を残した次の小行列式で確認できる。
+どちらも列 $1,2,3,4,6$ を選ぶ。$L$ に対して行 $uy,vy,yu,yv,yy$、
+$M$ に対して行 $ux,vx,xu,xv,xx$ をこの順に選んだ行列式はそれぞれ
+\[
+ \frac{t^2(s-1)^3(s+1)}{128s(s+t)(st+1)},\qquad
+ \frac{t^2(s-1)(s+1)^3}{128s(s+t)(st+1)}
+\]
+である。正則域の全点で非零なので各射影の階数はちょうど五である。
+さらに行 $ux,uy,vx,vy,xu,xv$、全六列の行列式は
+\[
+                 \frac{t^2(s-1)^2(s+1)^2}{64s(s+t)(st+1)}\ne0.
+\]
+これにより $R\cap\Span(u,v)^{\otimes2}=0$ も直接得られる。
+これらの恒等式では $t-1$、$t+1$ を逆にしていない。
+
+\paragraph{因子の共有する二次部分。}
+$C_2=L^{\otimes2}/(R\cap L^{\otimes2})$、
+$D_2=M^{\otimes2}/(R\cap M^{\otimes2})$ なので、双方の次元は八である。
+相互零積から $R\subset L^{\otimes2}+M^{\otimes2}$ が従い、
+$L\cap M=\Span(u,v)$ であるから
+\[
+ \dim(C_2+D_2)=\dim(L^{\otimes2}+M^{\otimes2})-\dim R
+             =9+9-4-6=8.
+\]
+従って $C_2=D_2$ である。共通一次部分の二次語の像は四次元なので、
+共有二次部分にはちょうど四つの追加生成元が必要である。
+例えば $x^2,xu,xv,ux$ の類はその補空間の基底となる。
+第一行の関係で $vx$ の係数が非零であることから、この独立性が従う。
+二つの三生成元部分代数の二次関係を全て示したが、これらの代数が一関係代数だとは主張しない。
+高次の定義関係の決定はこの二次計算と区別する。
+\end{proof}
+
+\begin{corollary}[通常融合積と左右階数二構成の区別]
+\label{cor:as4-two-squares-ordinary-not-ranktwo}
+命題\ref{prop:as4-two-hyperplane-pushout-converse}を適用すると、有限チャートの正則域では、
+そのような融合積表示が存在することと $p\ne0$ は同値である。
+$p\ne0$ では上で得た $C,D$ と、$u,v$ および
+$x^2,xu,xv,ux\in C_2=D_2$ から生成される共通部分代数を用いてよい。
+しかし $p=0$ を含む有限チャートの全正則域で、
+定理\ref{thm:as4-rank-two-amalgam}の三生成元 AS 正則因子による表示は存在しない。
+\end{corollary}
+\begin{proof}
+存在と不存在は、相互零積対の必要十分な認識と上の全対分類による。
+任意の次数一基底変換を許しても、その二超平面は上の二組のいずれかである。
+$p\ne0$ の各因子の二次元数は八であり、
+定理\ref{thm:as4-rank-two-amalgam}が要求する三生成元因子の二次元数六に反する。
+$p=0$ では通常の二超平面融合積自体が存在しない。
+従って、正則性の既存の十三イデアルによる証明を、
+この左右階数二定理で有限チャートの一部でも置き換えることはできない。
+\end{proof}
+
+\begin{corollary}[全ての共通底に対する二次の非平坦性]
+\label{cor:as4-two-squares-amalgam-nonflat}
+命題\ref{prop:as4-two-squares-mutual-zero-classification}の正則域で$p\ne0$とし、
+相互零積対の一つから得る三生成元部分代数を$C,D\subset A_{p,t}$、
+共通一次部分を$S=C_1\cap D_1$とする。
+$S\subset B\subset C\cap D$を満たす次数付き部分代数$B$について、
+自然写像$C*_B D\longrightarrow A_{p,t}$が同型なら、
+\[
+ B_1=S,\qquad B_2=C_2=D_2,\qquad
+ \dim_k B_1=2,\quad\dim_k B_2=8.
+\]
+さらに
+\[
+\begin{aligned}
+ \dim_k\operatorname{Tor}_1^B(k,C)_2
+ &=\dim_k\operatorname{Tor}_1^B(C,k)_2\\
+ &=\dim_k\operatorname{Tor}_1^B(k,D)_2
+ =\dim_k\operatorname{Tor}_1^B(D,k)_2=2.
+\end{aligned}
+\]
+従って$C,D$はいずれも左右の$B$加群として平坦でない。
+この結論は$B,C,D$のAS正則性や、$C,D$の$B$加群としての有限生成性を仮定しない。
+\end{corollary}
+\begin{proof}
+$B_1=S$は包含から従う。
+命題\ref{prop:as4-two-squares-mutual-zero-classification}より、
+各因子の二次関係空間は一次元、その交わりは零であり、
+$S^{\otimes2}\to(A_{p,t})_2$は単射である。
+融合積の次数二関係は、両因子の内部の二次関係と、
+$B_2$の二つの像を同定する関係で生成される。
+$S^{\otimes2}$の四次元の像の同定は、既に次数一の$S$の同定から従う。
+従って融合積が持つ独立な二次関係の個数は高々
+\[
+             1+1+(\dim_kB_2-4)
+\]
+である。$A_{p,t}$の二次関係は六次元なので$\dim_kB_2\ge8$となる。
+一方、$B_2\subset C_2\cap D_2=C_2=D_2$で右辺は八次元だから、
+主張した次数二の等号と次元を得る。
+
+$C$を左$B$加群として考え、$B_+=\bigoplus_{n>0}B_n$と置く。
+$C/B_+C$の次数零、一次、二次の次元は順に$1,1,0$である。
+実際、$C_1/B_1$は一次元であり、$C_2=B_2\subset B_+C$である。
+$C/B_+C$の斉次基底を持ち上げて、最小次数付き自由被覆
+\[
+ F\longrightarrow C,\qquad
+ F=B\oplus B(-1)\oplus\bigoplus_{j\in J}B(-d_j),\quad d_j\ge3
+\]
+を取る。$C$は非負次数に集中するので、次数に関する帰納によりこの写像は全射である。
+高次の生成元集合$J$の有限性は不要である。
+$K$を核とすると、次数零と一次の写像は同型だから$K_0=K_1=0$であり、
+\[
+ \dim_kK_2=\dim_kF_2-\dim_kC_2=(8+2)-8=2.
+\]
+最小性から$k\otimes_BF\to k\otimes_BC$は同型であり、Torの長完全列は
+\[
+ \operatorname{Tor}_1^B(k,C)\cong k\otimes_BK=K/B_+K
+\]
+を与える。$K$は次数二以上に集中するため$(B_+K)_2=0$であり、
+所要の二次部分の次元は二である。
+右$B$加群としても$C_2=B_2\subset CB_+$を用いて同じ証明が成立する。
+$D$についても全く同じ次数と次元で議論でき、四つの等式を得る。
+Torの非消滅により左右の非平坦性が従う。
+\end{proof}
+
+\begin{remark}[二重被覆と $p=0$ での対の退化]
+$p\ne0$ の正則係数の上では、二つの非順序超平面対を選ぶ空間は
+\eqref{eq:as4-two-squares-pair-polynomial}で与えられる二重被覆であり、
+二つの選択を交換する対合は $s\mapsto s^{-1}$ である。
+判別式は $F_-F_+$ なので、正則域では非分岐である。
+$t\ne0$ を固定して $p\to0$ とすると、二つの根は $s\to0$ と $s\to\infty$ に向かう。
+このとき射影双対における $([\alpha_s],[\beta_s])$ は、それぞれ
+$([d^*],[d^*])$ と $([b^*],[b^*])$ に退化し、独立性を失う。
+従って $p=0$ における融合積の障害は、正則代数の族の中で、
+貼合せを指定する二つの異なる超平面が一致する現象としても読める。
+これは補助データの退化であり、$p=0$ における AS 正則性の失敗を意味しない。
+\end{remark}
+
+\paragraph{検算と範囲。}
+\texttt{verify\_two\_squares\_amalgam\_geometry.py} は元の係数行列からの六関係の復元、
+相互零積の必要十分な式、判別式、二つの五次小行列式と共通部分の六次小行列式を
+記号係数のまま独立に再生する。これは上の有限な線型・多項式恒等式の検算であり、
+既存の全正則性証明や全分類の再検証ではない。
+通常融合積と正則因子による構成を区別するための結果であり、
+ここで扱った認識命題と全域障害の先行研究上の新規性は未確認である。
+

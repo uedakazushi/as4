@@ -1,0 +1,520 @@
+{
+  "status": "PASS",
+  "scope": "Every L_line chart with t(t-i)(t^2+i) nonzero is F, Q, V, J or K; every pure relation patch is covered.",
+  "four_supports": [
+    {
+      "support": "A",
+      "B": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "condition": "{q: -I/t}"
+    },
+    {
+      "support": "B",
+      "B": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "condition": "{q: -I*t**2}"
+    },
+    {
+      "support": "C",
+      "B": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "q",
+        "q**2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "condition": "{t: I/q**2}"
+    },
+    {
+      "support": "D",
+      "B": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "q",
+        "q**2",
+        "0"
+      ],
+      "condition": "q**2 - I*t**2"
+    }
+  ],
+  "pairwise_resultants": {
+    "(0, 1)": "I*(t**3 - 1)/t",
+    "(0, 2)": "-I*(t - I)/t**2",
+    "(0, 3)": "-I*(t**4 - I)/t**2",
+    "(1, 2)": "(-t**5 - I)/t",
+    "(1, 3)": "-t**2*(t**2 + I)",
+    "(2, 3)": "-(t**3 - 1)**2/t**2"
+  },
+  "AB": "Actual SH and HS relations, H=rX+hY; all amplitudes excluded.",
+  "C": "Actual YS column is -a^3 X^2.",
+  "D": "Existing F identification from L-GENERIC22, valid for all t nonzero.",
+  "CD": "Primitive cube roots shear to D; at t=1 both nonzero amplitudes give K, axes are D or square.",
+  "BC_exclusions": [
+    {
+      "case": "t=-i",
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        35,
+        62
+      ],
+      "ranks": [
+        {
+          "degree": 2,
+          "shape": [
+            16,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            64,
+            40
+          ],
+          "rank": 20,
+          "dimension": 20,
+          "free_columns": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            11,
+            17,
+            19,
+            20,
+            22,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "degree": 4,
+          "shape": [
+            160,
+            80
+          ],
+          "rank": 45,
+          "dimension": 35,
+          "free_columns": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            11,
+            16,
+            17,
+            19,
+            20,
+            21,
+            23,
+            25,
+            27,
+            29,
+            36,
+            38,
+            44,
+            45,
+            47,
+            48,
+            49,
+            51,
+            57,
+            59,
+            60,
+            62,
+            68,
+            69,
+            71,
+            73,
+            76,
+            77,
+            78,
+            79
+          ]
+        },
+        {
+          "degree": 5,
+          "shape": [
+            320,
+            140
+          ],
+          "rank": 78,
+          "dimension": 62,
+          "free_columns": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            11,
+            16,
+            17,
+            19,
+            20,
+            21,
+            23,
+            28,
+            29,
+            31,
+            32,
+            33,
+            35,
+            40,
+            41,
+            43,
+            44,
+            45,
+            47,
+            49,
+            51,
+            53,
+            57,
+            59,
+            64,
+            66,
+            72,
+            73,
+            75,
+            76,
+            77,
+            79,
+            84,
+            85,
+            87,
+            88,
+            89,
+            91,
+            93,
+            95,
+            97,
+            104,
+            106,
+            112,
+            113,
+            115,
+            116,
+            117,
+            119,
+            121,
+            128,
+            129,
+            131,
+            133,
+            136,
+            137,
+            139
+          ]
+        }
+      ]
+    },
+    {
+      "case": "primitive twentieth roots",
+      "field_polynomial": "x**16 - x**12 + x**8 - x**4 + 1",
+      "a": "x^5",
+      "t": "x^6",
+      "q": "x^2",
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "ranks": [
+        {
+          "degree": 2,
+          "shape": [
+            16,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            64,
+            40
+          ],
+          "rank": 20,
+          "dimension": 20,
+          "free_columns": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            11,
+            17,
+            19,
+            20,
+            22,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "degree": 4,
+          "shape": [
+            160,
+            80
+          ],
+          "rank": 43,
+          "dimension": 37,
+          "free_columns": [
+            4,
+            5,
+            7,
+            8,
+            9,
+            11,
+            16,
+            17,
+            19,
+            20,
+            21,
+            23,
+            25,
+            27,
+            29,
+            36,
+            38,
+            44,
+            45,
+            47,
+            48,
+            49,
+            51,
+            57,
+            59,
+            60,
+            62,
+            68,
+            69,
+            71,
+            72,
+            73,
+            74,
+            76,
+            77,
+            78,
+            79
+          ]
+        }
+      ],
+      "coverage": "All sixteen pairs (a,t) satisfying a^4=-1,t^5=-a^2 and t primitive of order 20 are Galois conjugate."
+    }
+  ],
+  "AD_QV_identifications": [
+    {
+      "family": "Q",
+      "a": "-t**2",
+      "parameter": "-t",
+      "matrix": "Matrix([[0, 0, 1, 0], [0, t*(t**4 - 1)/2, 0, 0], [t**4, 0, 0, -t], [-1, 0, 0, t**5]])",
+      "determinant": "t**6 - t**2",
+      "rank_six_minor": "t**4",
+      "rows": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        11
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        11
+      ]
+    },
+    {
+      "family": "V",
+      "a": "t**2",
+      "parameter": "-t**5",
+      "matrix": "Matrix([[0, t**5*(1 - t**4), 0, 0], [0, -t**5*(1 - t**4)/2, t**4, 0], [t**4, 0, 0, -t**5], [-1, 0, 0, -t]])",
+      "determinant": "2*t**6 + 2*t**2",
+      "rank_six_minor": "t**4",
+      "rows": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        11
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        11
+      ]
+    }
+  ],
+  "diagonal_Q": {
+    "monomial_Q_minors": [
+      "I*t**3",
+      "I*t"
+    ],
+    "necessary_parameters": "(t^2+1)(t^4+1)=0; after deleting Smith roots, t=-i or t^2=i.",
+    "minus_i_B": [
+      "0",
+      "1",
+      "-1",
+      "0",
+      "1",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "minus_i_exclusion": "X^2 relation",
+    "t_squared_i_B": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "-1",
+      "0",
+      "1",
+      "0",
+      "0",
+      "1"
+    ],
+    "J_identifications": [
+      {
+        "a": "t",
+        "J_a": "-t",
+        "J_q": "-t**3",
+        "J_kappa": -1,
+        "J_to_chart_matrix": "Matrix([[0, 0, 0, 1], [0, 0, 1, 0], [1, -1, 0, 0], [t**2, t**2, 0, 0]])"
+      },
+      {
+        "a": "-t",
+        "J_a": "t",
+        "J_q": "-t**3",
+        "J_kappa": -1,
+        "J_to_chart_matrix": "Matrix([[0, 0, 0, 1], [0, 0, 1, 0], [1, -1, 0, 0], [t**2, t**2, 0, 0]])"
+      }
+    ]
+  },
+  "remaining": "The three Smith roots, primitive-cube extra line, rank (3,3), independent audit and global coverage."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://deb.debian.org/debian/pool/main/f/flint/libflint-dev_3.1.3-2_amd64.deb",
+    "sha256": "484b6507b41a1669c8d58562eb53afeeb3955dbdf8e47d3ba4ba63aa14109928",
+    "extract_to": "work/native_deps (dpkg-deb -x), no global installation"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/m/mpfr4/libmpfr-dev_4.2.2-1_amd64.deb",
+    "sha256": "43cbe73a48cce65232ad5d4219a67dfdd0974f45aa88d381ae051d64052b996a",
+    "extract_to": "work/native_deps (dpkg-deb -x), no global installation"
+  },
+  {
+    "runtime_path": "/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/libflint.so.19.0.0",
+    "version": "Debian libflint19 3.1.3-2",
+    "sha256": "755316507aa3e311d42b8ed441fc4b0e3321a135692962980e2504b22fe3aaa6",
+    "runtime_deb_url": "https://deb.debian.org/debian/pool/main/f/flint/libflint19_3.1.3-2_amd64.deb"
+  }
+]

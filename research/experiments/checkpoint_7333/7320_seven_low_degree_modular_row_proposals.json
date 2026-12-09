@@ -1,0 +1,203 @@
+{
+  "status": "LOW_DEGREE_FINITE_PROPOSALS_QQ_RECONSTRUCTED_AND_INDEPENDENT_ALL_SOURCE_ANCHOR_ZZ_CHECKED_FULL_AUGMENTED_PENDING",
+  "actual_frame_all_values_independently_match_finite_point": true,
+  "records": [
+    {
+      "candidate_index": 0,
+      "support": 8,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 0,
+        "rows": [
+          73729,
+          16846849,
+          268509184,
+          285282304,
+          302055424,
+          4295032834,
+          4563468289,
+          4831903744
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256
+        ],
+        "degree": 1,
+        "coefficients": [
+          "8*k",
+          "4*k",
+          "-4*k",
+          "-2*k",
+          "-k",
+          "8",
+          "-4",
+          "2"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 7,
+        "all_actual_augmented_columns_checked": false
+      }
+    },
+    {
+      "candidate_index": 1,
+      "support": 11,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 0
+        },
+        {
+          "degree": 2,
+          "samples": 12,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 1,
+        "rows": [
+          4114,
+          73729,
+          131074,
+          16846849,
+          268439569,
+          268509184,
+          268566529,
+          285282304,
+          302055424,
+          536875024,
+          537001984
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256,
+          257,
+          258,
+          1267
+        ],
+        "degree": 2,
+        "coefficients": [
+          "8*k",
+          "-8*k^2 - 16*k",
+          "-8",
+          "-4*k^2 - 8*k",
+          "-4*k",
+          "4*k^2 + 8*k",
+          "4",
+          "2*k^2 + 4*k",
+          "k^2 + 2*k",
+          "2*k",
+          "-2"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 10,
+        "all_actual_augmented_columns_checked": false
+      }
+    },
+    {
+      "candidate_index": 2,
+      "support": 14,
+      "trace": [
+        {
+          "degree": 0,
+          "samples": 7,
+          "nullity": 0
+        },
+        {
+          "degree": 1,
+          "samples": 9,
+          "nullity": 0
+        },
+        {
+          "degree": 2,
+          "samples": 12,
+          "nullity": 0
+        },
+        {
+          "degree": 3,
+          "samples": 16,
+          "nullity": 1
+        }
+      ],
+      "exact_source_anchor_proposal": {
+        "candidate_index": 2,
+        "rows": [
+          4114,
+          268439569,
+          536875024,
+          536936449,
+          4295032834,
+          4295036929,
+          4296015874,
+          4311810049,
+          4563468289,
+          4563472384,
+          4564451329,
+          4580245504,
+          4831903744,
+          4832886784
+        ],
+        "anchor_source_keys": [
+          55,
+          211,
+          223,
+          232,
+          236,
+          243,
+          256,
+          257,
+          258,
+          261,
+          267,
+          294,
+          1267
+        ],
+        "degree": 3,
+        "coefficients": [
+          "8*k^2*tau + 16*k*tau + 8*tau",
+          "-4*k^2*tau - 8*k*tau - 4*tau",
+          "2*k^2*tau + 4*k*tau + 2*tau",
+          "-2*tau",
+          "-4*k - 8",
+          "4*k",
+          "4*k*tau",
+          "2*k",
+          "2*k + 4",
+          "-2*k",
+          "-2*k*tau",
+          "-k",
+          "-k - 2",
+          "k*tau"
+        ],
+        "all_source_anchor_ZZ_identities_checked": 13,
+        "all_actual_augmented_columns_checked": false
+      }
+    }
+  ],
+  "seconds": 1.654675201018108,
+  "scope": "Source-anchor proposals only. Need every actual source AND target integer row identity before projection or AS conclusion."
+}

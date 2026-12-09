@@ -1,0 +1,119 @@
+\section{共鳴零座標チャートの全閉AS候補と唯一の同型類}
+\label{sec:quarter-balanced-formI-resonant-Szero-all-closed-classification}
+\begin{theorem}
+第一形式 $t=0$、共鳴曲線 $\Gamma$ の元の主Pfaffian単元・階数六候補のうち
+$v_4=0$ の対象AS正則代数を考える。
+係数対は式\eqref{QBGIRSC2}の六点だけであり、各点で $v_{11}=1$ と正規化すると
+ちょうど二つの相異なる候補がある。これらは全てKoszul AS正則である。
+各スカラー中山符号について、この十二候補は第三楕円族の一つの次数付き同型類
+\[
+             (X,Z)=(17,34r)\in E',\qquad r^2=2
+ \tag{QBGIRSA1}\label{QBGIRSA1}
+\]
+を表し、その次数付き自己同型群は $\mathbb G_m$ である。
+反対の中山符号は別の同型類である。
+これは $v_4=0$ チャートの全閉分類であり、$v_4\ne0$ の元候補の網羅性は別に残る。
+\end{theorem}
+\begin{proof}
+前節により係数対は $xy=33$ の六点に限られ、$w=v_{11}\ne0$ である。
+$w=1$ と正規化する。六係数点を一括して扱うため
+\[
+ K=\mathbb Q[a]/(F),\quad F=a^6-382a^3+35937,\quad
+ x=a,\quad y=\frac{-a^5+382a^2}{1089}
+ \tag{QBGIRSA2}\label{QBGIRSA2}
+\]
+を用いる。$F$ は $23$ を法として既約である。
+実際 $T^{23^6}=T\pmod{\overline F}$ であり、
+$\gcd(\overline F,T^{23^3}-T)=\gcd(\overline F,T^{23^2}-T)=1$
+を厳密有限体演算で確認する。次数六のRabin条件なので既約性を与え、
+$F$ は有理数上でも既約である。従って $K$ は体で、標数零の六埋込みが六係数点を覆う。
+
+以下は全て $K$ での等式である。
+\[
+ H=\frac{y^2-7x}{x^2-7y},\quad
+ d_0=\frac1{2(H+y)},\quad c_0=-\frac1{2H(H+y)},\quad
+ q=\frac{H}{16(H+y)^2}.
+ \tag{QBGIRSA3}\label{QBGIRSA3}
+\]
+分母は全て非零である。検証器は各量を次数六未満の有理数多項式として固定し、
+分母との積が所定の分子になることを $F$ を法として全係数確認する。
+特に $H$ と $q$ は非零である。
+
+式\eqref{QBGIRSC3}の七自由座標 $A,B,C,D,j,p,f$ について、
+元の十五二次式・十五境界Pfaffianと $8zP-1$ を生成元とする
+$K[z,A,B,C,D,j,p,f]$ のイデアルを $I$ とする。
+その座標環は次の明示的な二次模型と同型である。
+\[
+ \begin{gathered}
+ A=2d_0,\quad B=2c_0,\quad C=c_0,\quad D=d_0,\\
+ j=f/H^2,\quad p=2f/H,\quad f^2=q,\qquad
+ z=\left(\frac{14513-71a^3}{6750}\right)^{-1}.
+ \end{gathered}
+ \tag{QBGIRSA4}\label{QBGIRSA4}
+\]
+ここで括弧内は模型へ代入した $8P$ である。
+この同型は単なる標本計算や有限体での上界ではなく、二方向の明示的恒等式で確認する。
+まず式\eqref{QBGIRSA4}の最初の七関係を $J_1,\ldots,J_7$ とする。
+固定された $7\times31$ 個の係数多項式 $M_{ki}$ に対して
+\[
+             J_k=\sum_{i=1}^{31}M_{ki}I_i
+                  \quad\pmod F\qquad(1\le k\le7)
+ \tag{QBGIRSA5}\label{QBGIRSA5}
+\]
+が成立する。元の三一次核・全二次式・全Pfaffian・$P$ を再生成して源を結合し、
+全積を別実装の有理数多項式として展開してから $F$ で除算すると、
+七つの余りは厳密に零である。
+逆に式\eqref{QBGIRSA4}を全三十一式へ代入し、$f^2-q$ と $F$ で除算すると全て零になる。
+$8P$ の模型値は上記の非零元であり、逆元との積も一である。
+最初の七関係の後では $8zP-1$ が $z$ を一意に決めるので、二方向の包含から
+\[
+       K[z,A,B,C,D,j,p,f]/I\simeq K[f]/(f^2-q)
+ \tag{QBGIRSA6}\label{QBGIRSA6}
+\]
+を得る。$q\ne0$ と標数零により、各幾何学的係数点の候補は相異なる二点である。
+
+次に、この全候補を既に全有限主Pfaffian単元域でAS十分性を証明した第三族と同定する。
+$r$ を固定し、$\delta=3-2r$、$\alpha=3+2r$、$L=1+\alpha$、
+$b=\delta^3$、$c=25-35r/2$ と置く。第三族の源で
+\[
+ u^2-\frac{12c}{5}u+b=0,\qquad
+ Y=\frac{68\delta^2}{1-b/u^2},\qquad
+ \eta^2=\frac{\delta}{16(Lu+2\delta)^2}
+ \tag{QBGIRSA7}\label{QBGIRSA7}
+\]
+を取る。全分母、$u$、主Pfaffian、$\eta^2$ はこの有限代数の全成分で単元である。
+元の第三テンソルを新規に作り直して得たコンパクト行列 $C_U$ では
+\[
+ \begin{gathered}
+ u(C_U)_{14}=1,\quad (C_U)_{05}=0,\\
+ (C_U)_{02}=\frac1{u(Lu+2\delta)},\quad
+ (C_U)_{04}=-\frac1{\delta(Lu+2\delta)},\\
+ (C_U)_{07}=-\frac1{2\delta(Lu+2\delta)},\quad
+ (C_U)_{0,10}=\frac1{2u(Lu+2\delta)},\\
+ (C_U)_{06}=\eta/u,\quad (C_U)_{0,11}=\eta/\delta^2,\quad
+ (C_U)_{01}+2(C_U)_{08}=2\eta/\delta.
+ \end{gathered}
+ \tag{QBGIRSA8}\label{QBGIRSA8}
+\]
+これらは $u^4-120u^3+270u^2-120u+1$ の有限自由代数で、
+$r$ の既証のグラフと式\eqref{QBGIRSA7}を代入して全係数確認する。
+非零性は全有理数ノルムで確認するため、分裂成分を落とさない。
+
+$h^3=u$ とし、元の係数を
+$x=\alpha h^2+(1+\delta)/h$、$y=Lh+\delta/h^2$ に戻す。
+このとき $xy=33$、$H=\delta/h^2$、$f=h\eta$ である。
+元の自由座標は、順にコンパクト行列の対応成分へ
+$h^3,h^5,h^5,h^4,h^6,h^4,h^4,h^3,h^5,h^5,h^4,h^3$ を掛けたものであり、
+式\eqref{QBGIRSA8}は式\eqref{QBGIRSA4}の全自由座標と一致する。
+残る $v_2,v_{10}$ は三一次核で一意なので全座標が一致する。
+$u$ の二根は相異なり非零であり、それぞれの三乗根で六つの $h$ を得る。
+$\Gamma$ の正規化は三節点以外で単射で、節点では $xy=49$ である。
+従って今の六つは相異なる係数対であり、六点を全て覆う。
+$\eta$ の二符号は $f$ の二値を全て覆う。
+
+全候補が第三族の主Pfaffian単元域に入ったので、既証の全有限AS十分性を適用できる。
+第三族の全閉同型類の座標へ代入すると $X=17,Z=34r$ となる。
+従って十二点は一つの次数付き同型類であり、この点は唯一の例外自己同型点
+$(25,-70r)$ とは異なるから自己同型群は $\mathbb G_m$ である。
+両中山符号の非同型性も既証の内在的中山作用から従う。
+\end{proof}

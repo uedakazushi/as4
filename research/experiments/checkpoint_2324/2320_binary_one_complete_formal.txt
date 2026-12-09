@@ -1,0 +1,16 @@
+BINARY_ONE_ALL_24_ORIGINAL_QQ_IDENTITIES_PASS
+BINARY_ONE_WHOLE_V11_UNIT_QQ_PASS whole_v11_unit
+BINARY_ONE_NORMALIZED_SIX_CANDIDATES_QQ_PASS normalized_six_candidates
+NATIVE DEGREE 2 dimension 6 elapsed 0.006029451993526891
+NATIVE DEGREE 3 dimension 4 elapsed 0.07944579698960297
+NATIVE DEGREE 4 dimension 1 elapsed 0.12704522197600454
+NATIVE DEGREE 5 dimension 0 elapsed 0.13255423700320534
+Traceback (most recent call last):
+  File "/tmp/as4-checkpoint-recovery/code/verify_scalar_quarter_two_point_balanced_nondeg_binary_one_complete.py", line 53, in <module>
+    assert s.kronecker_product(J,J)*frame0==frame0*H;HH=DM.from_Matrix(H).convert_to(K);CJ=HH*CC*HH.transpose();jraw=CJ.to_list();upper=DM([[jraw[i][j]]for i,j in PAIRS],(66,1),K);NK=DM.from_Matrix(N).convert_to(K);jv=NK.extract(free,range(12)).inv()*upper.extract(free,[0]);assert NK*jv==upper;scale=jv.to_list()[11][0];assert scale;jv=jv.scalarmul(K.one/scale);assert jv.sub(DM.from_Matrix(v.subs(s.sqrt(6),-s.sqrt(6))).convert_to(K)).is_zero_matrix
+                                                                                                                                                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/.venv/lib/python3.12/site-packages/sympy/polys/matrices/domainmatrix.py", line 1487, in sub
+    A._check('-', B, A.shape, B.shape)
+  File "/tmp/as4-checkpoint-recovery/.venv/lib/python3.12/site-packages/sympy/polys/matrices/domainmatrix.py", line 1386, in _check
+    raise DMFormatError(msg)
+sympy.polys.matrices.exceptions.DMFormatError: Format mismatch: dense - sparse

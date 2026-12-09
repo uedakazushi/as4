@@ -1,0 +1,4 @@
+333: N3のad平方旗を全排除。8完全核、65所属恒等式、実平方とcd/dc閉路。formal PASS。D000はglobal g=(xi6,xi8xi9,xi8xi5,xi8xi2)の全(gH)²∈Iから開xi8!=0をcd/dc閉路で排除。閉xi6xi8zeroはg=(xi0xi5,xi0(xi2+xi7),xi5(xi2+2xi7))の(gH)²∈I+(xi6,xi8)。Hnonzeroならxi0またはxi5nonzero、二枝ともxi9nonnull、Fcol2=2xi9d²。D010は五Hの冪と五gH1²でactuala²。D110xi5^4∈Iからactuala²。
+重要: SingularでI=I+ideal(xi6,xi8)は既存の重複Pf生成元を取り除き順番が変わるため、formalでの係数照合が失敗した。int np=ncols(matrix(I));I[np+1]=xi6;I[np+2]=xi8;として順番を維持してliftを再計算し、全65恒等式PASS。元の失敗は記録し、修正済生成script保存。minAss/SAT出力自体を証明には使用しない。
+334: N3の全安定化群b→Bb+Xd,c→Cc,d→Dd、BCD!=0を証明し、平方旗全五軌道b,b+c,c,c+d,dを被覆。個別定理と合わせ全平方旗を329Ore族のみへ分類。平方非包含全五旗<b,c>,<b,c-d>,<c,d>,<b,d>,<b-c,d>も双対群作用で被覆。formal334 PASS、原稿作成済み。
+335: 平方非包含五旗の一般全6係数核を探索中。work/cy0_335_generics.pyと335_generics_ring.log。最初のW=<b,c>は核4,Nminor1、Mminor=-4i(tw-uv)^2(2tv-twy-uvy+2uwx)。H計算を最初SymPy展開/因数分解で試したが遅かったため、行別primitive化とQQ_I多項式環の直接積へ変更。原始化前の巨大共通因子は不要。work335raw/logは探索でformal未済。

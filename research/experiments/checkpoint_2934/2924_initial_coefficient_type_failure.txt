@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/2924_generic_homogeneous_truncated.py", line 19, in <module>
+    L=g[j]-param(a)*g[9]-param(b)*g[11];targets.append(nn['SS']*g[11]*L);labels.append(j)
+           ^^^^^^^^
+  File "/workspace/as4/work/2924_generic_homogeneous_truncated.py", line 18, in param
+    def param(p):return ctx.from_dict({(0,)*12+m:s.Rational(c)for m,c in s.Poly(p,xi,eta,domain=s.QQ).terms()})
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpq_mpoly.pyx", line 200, in flint.types.fmpq_mpoly.fmpq_mpoly_ctx.from_dict
+TypeError: cannot coerce coefficient '3/2' to fmpq

@@ -1,0 +1,40 @@
+{
+  "status": "PASS_ACTUAL_EXACT_FIXED_QQ_MATRIX_FOUR_INDEPENDENT_DIRECT_GF_FULL_RAW_BINDINGS",
+  "QQ_matrix_raw_sha256": "02739b975a0750e947dd81673c101777a19adf0a84c9ed4b0194d36fc9179402",
+  "QQ_matrix_raw_bytes": 785685450,
+  "QQ_rows": 142,
+  "QQ_sources": 634,
+  "QQ_targets": 3,
+  "bindings": [
+    {
+      "prime": 1000000007,
+      "all_GF_RAW_bytes_equal": true,
+      "output_raw_sha256": "846e06613edce82f97bdf914a80880a311c8901d52e75c89d51beb26178996bb",
+      "bytes": 27536040,
+      "seconds": 9.95667
+    },
+    {
+      "prime": 1000000009,
+      "all_GF_RAW_bytes_equal": true,
+      "output_raw_sha256": "fec1f38821dd16947ccf4acd97217ab3bc4b6234389df463171292b2d360217a",
+      "bytes": 27536040,
+      "seconds": 8.4582
+    },
+    {
+      "prime": 2305843009213693951,
+      "all_GF_RAW_bytes_equal": true,
+      "output_raw_sha256": "0552f7744eacdd7518b4cee1405a7c82a8a0bdf9a29fc202a8bfd46cfc9f767c",
+      "bytes": 27536040,
+      "seconds": 11.0021
+    },
+    {
+      "prime": 2305843009213693921,
+      "all_GF_RAW_bytes_equal": true,
+      "output_raw_sha256": "55798b20c27bc185da2b752d2736a7e212904019762dcc15a7ce25057a53ffc2",
+      "bytes": 27536040,
+      "seconds": 8.5507
+    }
+  ],
+  "seconds": 38.074203568015946,
+  "scope": "All actual exact QQ presentation coefficients reduce to four independently exported direct GF matrices. Combined with exact small controls and full original RAW/CRC validation this binds the new fixed-kappa presentation; no characteristic-zero target membership or AS exclusion asserted."
+}

@@ -1,0 +1,18 @@
+{
+  "expected": "Bothidealsare<x-2,y>,nonunitoverGF1009;fractionandintegerinputsaremathematicallyidentical.",
+  "results": [
+    {
+      "case": "fraction",
+      "returncode": 0,
+      "output": "#Reduced Groebner basis data\n#---\n#field characteristic: 1009\n#variable order:       x, y\n#monomial order:       graded reverse lexicographical\n#length of basis:      1 element\n#---\n[1*x^1+1008]:\n",
+      "stdout_tail": "---\n\n---------- COMPUTATIONAL DATA -----------\nsize of basis                     1\n#terms in basis                   2\n#pairs reduced                    0\n#GM criterion                     0\n#redundant elements               0\n#rows reduced                     1\n#zero reductions                  0\nmax. matrix data                  1 x 2 (100.000%)\nmax. symbolic hash table size  2^11\nmax. basis hash table size     2^16\n-----------------------------------------\n\nGrobner basis has a single element\n"
+    },
+    {
+      "case": "integer",
+      "returncode": 0,
+      "output": "#Reduced Groebner basis data\n#---\n#field characteristic: 1009\n#variable order:       x, y\n#monomial order:       graded reverse lexicographical\n#length of basis:      1 element\n#---\n[1*x^1+1007]:\n",
+      "stdout_tail": "---\n\n---------- COMPUTATIONAL DATA -----------\nsize of basis                     1\n#terms in basis                   2\n#pairs reduced                    0\n#GM criterion                     0\n#redundant elements               0\n#rows reduced                     1\n#zero reductions                  0\nmax. matrix data                  1 x 2 (100.000%)\nmax. symbolic hash table size  2^11\nmax. basis hash table size     2^16\n-----------------------------------------\n\nGrobner basis has a single element\n"
+    }
+  ],
+  "rule": "AllfuturemsolveGFinputsmustclearconstantrationaldenominatorstointegers;QQformaltheoremsnotaffected."
+}

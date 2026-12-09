@@ -1,0 +1,1 @@
+< "work/337_N3_sf_bc_u0w1_11_x_data.sing";ideal G=std(I);print("GB_SIZE "+string(size(G)));int j,e;for(j=1;j<=6;j++){for(e=1;e<=3;e++){if(reduce(H[j]^e,G)==0){print("NIL "+string(j)+"|"+string(e));break;}}}quit;

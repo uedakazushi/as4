@@ -1,0 +1,67 @@
+\subsection{全水平階数の半単純混合星型における非等方域の全正則性}
+\label{subsec:scalar-minus-two-mixed-star-anisotropic}
+
+前節末の $B=I$, $c\ne0$、$e=0$, $\operatorname{rank}(A+iK)=1$ の表示を用いる。
+$m=0$ は全て除外される。$m^{\mathsf T}m\ne0$ なら全ての許容値で四次元 Koszul AS 正則となる。
+
+$m=0$ の場合は $K=0$, $A$ が階数一の対称行列である。その像を $ku$ とする。
+トップの $k_i$ 列から $f_i-c k_i=0$、$f_i$ 列から $k_i+\sum_j D_{ji}f_j=0$ を得る。
+$A=D+I/c$ なのでこの二組は $f_u=0$ を与える。また $e_i$ 列は $e_u=0$ を与える。
+従って $vu,uv$ の両方が元関係に属し、交互語の双対によって $(A^!)_5\ne0$ となる。
+
+\paragraph{二直線を巡る有限 filtration.}
+$m$ が非等方なら、$H$ の直交変換と $v$ の倍率を用い、$m=h z$, $c=1$, $h\neq0$ とできる。
+ここで $H$ の倍率 $t$ と $v$ の倍率 $u$ は、奇トップを $ut^3$ 倍し、
+$B=I$ を正規化し直した後の $c$ を $ct/u$ とする。
+$m$ の向きは直交変換の行列式による符号を含めて選ぶ。
+$A$ は $z$ を消し、$P=\langle x,y\rangle$ 上の対称二次行列 $A_2$ は
+$\det A_2=h^2$ を満たす。$\Phi=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)A_2$
+とおけば $\Phi^2=-h^2 I$ で、$\mathbb P(P)$ 上の誘導写像は二乗が恒等である。
+一般の方向 $kx\subset P$ とその像方向はともに非等方であり、双方の代表ベクトルについて
+$u^{\mathsf T}A_2u\ne0$ である。実際、それぞれ固定された非退化二元二次式と
+その可逆な一次変換による引戻しの零点だけを避ければよい。
+
+まずこの方向の単位代表を $x$、向きを合わせた直交単位代表を $y$ として
+\[
+ A_2=\begin{pmatrix}d&e_0\\ e_0&(h^2+e_0^2)/d\end{pmatrix},\qquad d\ne0
+\]
+と書く。以下のイデアルは、四次トップによる次数付き Frobenius 縮約代数 $E'$ 内で考える。
+$x,y,z,v$ を同じ座標の双対基底として使い、
+\[
+ \begin{gathered}
+ u=x+iz,\quad r=x-iz,\quad w=v-iy-hz,\\
+ T=(u,r)E',\quad K_0=(r,w)E',\quad
+ T'=(z,e_0x-dy)E',\quad H_0=(x,y,z)E'
+ \end{gathered}
+\]
+とおく。$T'$ は新しい方向 $\Phi x=e_0x-dy$ に対する $T$ である。
+次の表は $I=J+aE'$ と $(J:a)$ の全段を与える。
+\[
+ \begin{array}{c|c|c|c}
+ I&J&a&(J:a)\\\hline
+ uE'&0&u&uE'\\
+ rE'&0&r&rE'\\
+ T&uE'&r&K_0\\
+ K_0&rE'&w&T'\\
+ H_0&T&y&H_0\\
+ E'_+&H_0&v&E'_+
+ \end{array}
+\]
+$T'$ に対しては同じ計算をその単位代表と直交補で繰り返す。
+向きを保つ直交変換は面積行列を保つので、次の方向は $\Phi^2 x$、すなわち元の $T$ である。
+従って有限個のイデアルで閉じる。
+
+縮約代数の次元列は $(1,4,6,4,1)$ である。
+一次生成数一、二、三の各イデアルの次元はそれぞれ
+$(1,3,3,1),(2,5,4,1),(3,6,4,1)$ である。
+具体的に一次元 $a$ の左積の二次行列を六関係の $a\otimes-$ への評価で作る。
+三次のイデアル次元は、Frobenius 対合と巡回性により $-\otimes a$ の全行列を
+一次生成元について縦に積んだ階数に等しい。
+\path{code/verify_scalar_minus_two_mixed_star_anisotropic.py} は
+$u,r,T,K_0,H_0$ の各二階数と上表の生成元包含を
+$\mathbb Q(i)[h,e_0,d,h^{-1},d^{-1}]$ 上で確認する。
+使用する全階数の小行列式は数の倍の $h^j d^k$ であり $e_0=0$ も含む。
+次元差から生成元包含が全次数の colon 等式になる。
+よってこの有限 Koszul filtration により $E'$ は Koszul、特に二次である。
+$E'$ の二次関係は元の $R^\perp$ であるから $E'=A^!$ が従い、
+Frobenius--Koszul 双対性と四巡回トップにより主張を得る。

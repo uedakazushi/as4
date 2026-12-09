@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7973_hold_immutable_full_matrix_in_memfd.py", line 28, in <module>
+    server=socket.socket(socket.AF_UNIX,socket.SOCK_STREAM);server.bind(sockpath);os.chmod(sockpath,0o600);server.listen(4)
+                                                            ^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted

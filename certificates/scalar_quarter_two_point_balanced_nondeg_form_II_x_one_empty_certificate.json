@@ -1,0 +1,30 @@
+{
+  "status": "PASS_ENTIRE_FORM_II_X_ONE_AS_LOCUS_EMPTY",
+  "scope": "ENTIRE fixed canonical formII projection Q=b\u00b2+bc+a\u00b2 (x=1,y=0): direct original QQ P\u00b2-in-Pf8 identities exclude all P-unit rank6 scalarcyclic candidates, hence no AS4 for either Nakayama sign. Other formII values/global classification remain open.",
+  "input_sha256": "683c091cea4f5c71ca218fb107a13a374ff6afe53de47b1181600bb3a9daf5e2",
+  "cases": [
+    {
+      "x": 1,
+      "y": 0,
+      "status": "NO_P_UNIT_RANK6_SCALAR_CYCLIC_CANDIDATES",
+      "original_full_cyclic_constraint_rank": 54,
+      "direct_identity": "P\u00b2=sum quadratic(v)*originalPf8",
+      "nonzero_original_Pfaffians_used": 395,
+      "quadratic_coefficient_monomials": 8878,
+      "all_original_QQ_coefficients_verified": true,
+      "P_unit_candidate_contradiction": "AllPf8 vanish forrank6, henceP\u00b20, contradictingPunit.",
+      "AS_classes_per_sign": 0
+    }
+  ],
+  "CAS_required_for_this_replay": false,
+  "finite_field_arithmetic_required": false,
+  "opposite_scalar_Nakayama_sign": "Original rational identities and full kernel transfer by Gaussian conjugation",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "No complete formII parameter classification.",
+    "General forms/other strata, global coverage and independent audits remain open."
+  ],
+  "elapsed_seconds": 2.234461313986685
+}

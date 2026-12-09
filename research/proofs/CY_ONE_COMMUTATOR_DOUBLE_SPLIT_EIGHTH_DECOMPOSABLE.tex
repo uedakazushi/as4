@@ -1,0 +1,150 @@
+\clearpage
+\section{体積八分の一の分解対角支持の全正則分類}
+\label{sec:cy-one-commutator-double-split-eighth-decomposable}
+前節の分解枝は、二つの射影直線で添字付ける右イデアル族によって正則性を証明できる。
+有限個の座標イデアルだけでは閉じないcolonを、この族が全て含む。
+
+\begin{theorem}\label{thm:cy-double-split-eighth-decomposable-complete}
+$\gamma=1/8$、$k=st\ne0$の対角支持の全AS正則代数は、次の二パラメータ族である。
+\[
+ t=1/4-s,\qquad k=st,\qquad q=1/4+kz,\qquad stkzq\ne0,
+ \tag{EB1}
+\]
+\[
+\begin{gathered}
+ \gamma=1/8,\quad x_9=s,\quad x_{10}=1,\quad x_{13}=k,\quad x_{14}=t,\\
+ (x_0,\ldots,x_8)=
+ (s^{-1}+z,q,kq,z,z,s+kz,kq,kz,k(s+kz)),
+ \qquad x_{11}=x_{12}=0.
+\end{gathered}
+\tag{EB2}
+\]
+全てKoszulかつCYであり、所要のHilbert級数と大域次元を持つ。
+同型の必要十分条件は、パラメータが等しいか、または
+\[
+ (s,z)\longmapsto\left(1/4-s,-z-\frac1{4s(1/4-s)}\right)
+ \tag{EB3}
+\]
+で結ばれることである。全次数付き自己同型群は通常$\mathbb G_m$であり、
+唯一の固定点$(s,z)=(1/8,-8)$では$\mathbb G_m\times C_2$となる。
+\end{theorem}
+
+\begin{proof}
+(EA7)の$H_k$で$s+t=1/4$へ移す。
+まず$Q\ne0$, $B\ne0$なら(EA6)の第一チャートで$w\ne0$である。
+$T_\lambda$は$w\mapsto\lambda w$, $z\mapsto z/\lambda^2$と作用するので、
+$w=1$へ規格化できる。これが(EB2)であり、チャート境界$q=0$でも式自体は全Schur条件を満たす。
+$Q=0$, $C\ne0$なら$G$で$Q'=-R\ne0$, $B'=C\ne0$へ移せる。
+残る$B=C=0$では$QR=0$である。
+$Q\ne0$なら$R=D=0$で$E$だけが自由となり、$T_\lambda$によって$E=0$または$1$へ移る。
+$R\ne0$の残りも$G$でこの二場合へ移る。
+従って全候補は主族と次の二境界で覆われる。
+\[
+ x_0=s^{-1},\quad x_4=\varepsilon,\quad x_5=s,\quad x_8=ks,
+ \quad x_1=x_2=x_3=x_6=x_7=0,\qquad\varepsilon=0,1.
+ \tag{EB4}
+\]
+外側の係数は(EB2)と同じである。
+
+先に境界を排除する。$\mathbb Q(s)$上で元の代数の全関係商を厳密に計算すると、
+(EB4)の$\varepsilon=0$では$\dim A_4=37$、$\varepsilon=1$では$\dim A_5=57$となる。
+また主族の$z=0$では$\dim A_4=37$である。
+各族の全次数$n$関係行列は$s,t$を単元とした既約なパラメータ直線上で定義される。
+一般点の階数を超える小行列式は恒等的に零なので、全特殊値でもそれぞれ
+$\dim A_4\ge37$、$\dim A_5\ge57$、$\dim A_4\ge37$である。
+従って全て目標の成長から外れる。$q=0$は後述の実変換により$z=0$へ移るため、同様に排除される。
+
+残る$stzq\ne0$では、環
+\[
+ \mathcal O=\mathbb Q[s,z,s^{-1},t^{-1},z^{-1},q^{-1}]
+\]
+の単元だけを使う消去と必要な行結合により、双対$E$の次元列
+$(1,4,6,4,1,0)$とFrobenius積対の行列式
+\[
+ 2k^2/z^2,\qquad-k^2/(16z^4),\qquad2k^2/z^2
+ \tag{EB5}
+\]
+を得る。補助的な非零条件は加えていない。
+以下、$a,b,c,d$は双対生成元とし、$I_M=\sum_{x\in M}xE$と書く。
+四つの軸イデアルのHilbert次元列は$(0,1,3,3,1,0)$、
+$I_{ab},I_{bc},I_{cd},I_{ad}$は$(0,2,5,4,1,0)$である。
+軸では$(0:x)=I_x$であり、二生成イデアルのcolonは
+\[
+\begin{array}{c|c|c|c}
+ I&J&x&(J:x)\\\hline
+ I_{ab}&I_b&a&I_{ad}\\
+ I_{bc}&I_c&b&I_{ab}\\
+ I_{cd}&I_d&c&I_{bc}\\
+ I_{ad}&I_a&d&I_{cd}
+\end{array}
+\tag{EB6}
+\]
+である。全行の包含と全次数の次元等式を$\mathcal O$上で検証した。
+
+ここに全ての三次元生成空間
+\[
+ H_{ab}(\ell)=\langle a,b\rangle+\ell,\quad\ell\in\mathbb P\langle c,d\rangle,
+ \qquad
+ H_{cd}(m)=\langle c,d\rangle+m,\quad m\in\mathbb P\langle a,b\rangle
+ \tag{EB7}
+\]
+が生成する右イデアルを加える。
+$I_{ab,2}$と$I_{cd,2}$が$E_2$で余次元一となるとき、その欠けた方向を検出する二次関係は、
+それぞれ次の行列で与えられる。
+\[
+ M_{ab}=\begin{pmatrix}0&0&0&0\\0&0&0&0\\z&z&0&0\\q&kz&0&0\end{pmatrix},
+ \qquad
+ M_{cd}=\begin{pmatrix}0&0&q&kq\\0&0&kz&kq\\0&0&0&0\\0&0&0&0\end{pmatrix}.
+ \tag{EB8}
+\]
+表示した二行二列ブロックの行列式は$-z/4$、$kq/4$であり、いずれも単元である。
+従って、例えば$0\ne x\in\ell$による乗法は、欠けた方向で
+$\langle a,b\rangle$上の非零線型形式を与える。
+このことから$H_{ab}(\ell)E$の次数二部分は全$E_2$であり、
+次数三以上は既に$I_{ab}$が全てを含む。
+全ての(EB7)のHilbert次元列は$(0,3,6,4,1,0)$となる。
+
+同じ非零線型形式の核は$\langle c,d\rangle$を含む三平面なので、
+$(I_{ab}:x)$の一次部分はある$H_{cd}(m)$となる。
+候補イデアルを$K=H_{cd}(m)E$とすれば、$xK_1\subset I_{ab,2}$と
+\[
+ \dim K_n=\dim E_n-\dim(H_{ab}(\ell)E)_{n+1}+\dim I_{ab,n+1}
+\]
+が全次数で成立し、これが正確なcolon等式を与える。
+逆方向も$M_{cd}$から同様である。
+最後に$E_+$を加えれば、任意の(EB7)とその補元を使ってcolonが$E_+$自身となる。
+
+実際には (EB7) から四つの超平面を選べば足りる。
+$ab$ 平面と $cd$ 平面に交互に加える直線は、次の順序で一周する。
+\[
+ \langle c\rangle\to\langle a-b\rangle\to\langle d\rangle\to\langle kz a-qb\rangle\to\langle c\rangle .
+\]
+(EB8) の非零ブロックで各生成元に対応する行は、順に
+$z(1,1),(1/4,0),(q,kz),(0,-kq/4)$ であり、それぞれ次の直線を核とする。
+ここでは $q-kz=1/4$ と $kzq\ne0$ を用いた。
+(EB6) の四軸・四平面、これらの四超平面、$0,E_+$ の十四イデアルが全許容点で同じ順に使える。
+
+以上の族は$0,E_+$を含み、全非零イデアルで生成元数を一つ減らせてcolonも同族に属する。
+補題\ref{lem:finite-right-koszul-filtration}の仮定およびTorによる二重帰納法は、
+族の要素数の有限性を要求していない。従って射影直線で添字付けられた上記の族にも適用でき、
+$E$はKoszulとなる。Frobenius性とトップの巡回性から所要のAS正則CY性が従う。
+
+最後に同型を決める。正の和の枝と交差支持を保つ標識付き群の成分は、
+対角成分および$G$を含む成分だけである。
+$T_\lambda$は$w=1$の規格化を保つなら$\lambda=1$であり、残る自由度は共通スカラーである。
+$G$の後に$T_{-k}$を施すと、(EB3)を実現する。
+実際、$N=T_{-k}G$に対し全トップの等式と平方は
+\[
+ (N\otimes N)F(s,z)(N\otimes N)^{\mathsf T}
+ =k^2F\left(t,-z-\frac1{4k}\right),\qquad N^2=-kI
+ \tag{EB9}
+\]
+である。従ってこれは十分な同型条件であり、全成分の列挙から必要でもある。
+(EB3)の固定点は$s=t=1/8$, $z=-8$だけである。
+そこで$N$をスカラー倍して平方を1にすれば、自己同型群の記載も従う。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_eighth\_decomposable.py}は、
+全単元消去、二つの射影直線族のcolonを保証する可逆ブロック、全境界の成長障害、
+実生成元による同型対合を厳密検証する。
+同じ体積の非分解な対角支持は定理\ref{thm:cy-double-split-eighth-nonisotropic-complete}で扱う。

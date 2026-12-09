@@ -1,0 +1,19 @@
+from pathlib import Path
+import json,shutil,datetime,subprocess,re,os
+root=Path('.');out=Path('research/experiments/checkpoint_4189');out.mkdir(exist_ok=True)
+control=json.load(open('work/4185_global_verifier_controls.json'));assert control['status'].startswith('PASS_')
+r=json.load(open('work/4188_compare_QQ_prefix_states.json'));assert r['status'].startswith('PASS_ALL828_')
+os.kill(149682,0)
+log=Path('work/4181_global_reconstruction.txt').read_text();clean=re.sub(r'\x1b\[[0-9;]*m','',log.replace('\r','\n'));probes=[int(x)for x in re.findall(r'GLOBAL_INVARIANT_WITNESS_PROBE (\d+)',clean)]
+ps=subprocess.check_output(['ps','-p','149682','-o','pid,etime,rss,%cpu,args'],text=True)
+summary='WIP4189: global first-I three-variable necessity remains UNVERIFIED. Exact QQ monomial elimination was independently rerun from the original integer export: all 828 prescribed pivots succeeded in 167.962 sec, and all 837 residual source columns plus two targets matched the staged replay literally (32.15 sec). Targets remain nonzero on 477/485 rows. A verifier for all 494 residual rows is ready; its positive control passes and corruption confined to a nonminor row is rejected. The 608-function FireFly reconstruction is still running; finite-field agreement is not a QQ proof. Last completed mathematical claim remains 673 with all three PDFs.'
+next_action='CONTINUE active global reconstruction PID 149682, tool session 54156, CWD work/4181_global_reconstruction_state; log work/4181_global_reconstruction.txt; input work/4179_global_reconstruction_basis.bin; output work/4181_global_witness_coefficients.txt. Do not read partial coefficient output or stop the job at a checkpoint. When the process completes successfully, run .venv/bin/python work/4184_verify_global_residual_witness.py work/4179_global_reconstruction_basis.bin work/4181_global_witness_coefficients.txt work/4190_global_residual_verified (redirect log), then independently connect the literal all-row identities to the original source/descent/828-pivot replay. Only after this is global generic necessity available; reflection gives L0 from L2 and parent663 gives exhaustion. Monitor RAM/disk. For independent work, investigate generic t=0 curve xy=1: all three plane witness denominators equal x^3*y^3*(xy-1)*H up to scalar, with irreducible H of bidegree (48,44), 561 terms; H and H(y,x) are coprime. Existing identities thus cover the complement of coordinate axes, xy=1 and a finite intersection, not all closed points. work/4183 proves explicit mixed-axis parameter-curve isomorphism to y^2+xy=x^3-4x-1 (LMFDB21.a5, external X0(21) identification) and its puncture stabilizer C2; no algebra equivalence or universal moduli assertion follows. These side results are archived experiments, not new CLAIMS. No parent certificate rewrites. Checkpoint/push within 30 min, then continue.'
+p=Path('research/STATE.json');d=json.loads(p.read_text());d['last_checkpoint']['kind']='WIP_global_reconstruction_and_exact_prefix_audit';d['last_checkpoint']['summary']=summary;d['last_checkpoint']['next_action']=next_action;d['last_checkpoint']['verification'].append(summary);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+p=Path('research/HANDOFF.md');p.write_text('## WIP4189: exact replay audit complete; global reconstruction still running\n\n'+summary+'\n\n'+next_action+'\n\n'+p.read_text())
+for ix in range(4183,4190):
+ for f in Path('work').glob(str(ix)+'*'):
+  if f.is_file()and f.suffix in ['.py','.json','.txt','.gz']and f.stat().st_size<2000000:shutil.copyfile(f,out/f.name)
+shutil.copyfile('work/4181_global_reconstruction.txt',out/'4181_global_reconstruction_progress_at_checkpoint.txt')
+(out/'live_process.txt').write_text(datetime.datetime.now(datetime.timezone.utc).isoformat()+'\n'+ps+'\nlast logged probes '+str(probes[-1])+'\n')
+(out/'README.txt').write_text(summary+'\n\n'+next_action+'\n')
+print(summary);print(ps)

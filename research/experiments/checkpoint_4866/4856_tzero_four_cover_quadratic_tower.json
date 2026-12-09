@@ -1,0 +1,70 @@
+{
+  "status": "PASS_EXACT_BIRATIONAL_QUADRATIC_TOWER_OF_CONSTRUCTED_TZERO_FOUR_COVER_NOT_CLOSED_AS_PROOF",
+  "first_quadratic_radicand_R4": "h^4 - 4*h^3*y + 3*h^2*y^2 - 6*h + 2*y",
+  "first_radical_z_definition": "z=(2*A*s+B)/T",
+  "T": "4*h^10 + 4*h^9*y - 3*h^8*y^2 - 2*h^7*y^3 + 4*h^7 + h^6*y^4 + 6*h^6*y - 2*h^4*y^3 + h^4 + 2*h^3*y + h^2*y^2",
+  "second_radical_relation": "f^2=(N0+N1*z)/Den",
+  "N0": "-48*h^14 + 160*h^13*y - 188*h^12*y^2 + 108*h^11*y^3 - 320*h^11 - 40*h^10*y^4 + 784*h^10*y + 12*h^9*y^5 - 496*h^9*y^2 - 2*h^8*y^6 + 100*h^8*y^3 - 476*h^8 - 20*h^7*y^4 + 956*h^7*y + 8*h^6*y^5 - 350*h^6*y^2 - 12*h^5*y^3 - 168*h^5 + 6*h^4*y^4 + 328*h^4*y - 76*h^3*y^2 + 4*h^2*y^3 + 18*h^2",
+  "N1": "16*h^12 - 44*h^10*y^2 + 36*h^9*y^3 + 112*h^9 - 8*h^8*y^4 + 16*h^8*y - 124*h^7*y^2 + 44*h^6*y^3 + 148*h^6 + 4*h^5*y - 64*h^4*y^2 + 8*h^3*y^3 + 60*h^3 - 12*h^2*y",
+  "Den": "128*h^18 - 768*h^17*y + 1984*h^16*y^2 - 2752*h^15*y^3 + 1152*h^15 + 2056*h^14*y^4 - 5184*h^14*y - 608*h^13*y^5 + 10144*h^13*y^2 - 176*h^12*y^6 - 10672*h^12*y^3 + 3744*h^12 + 168*h^11*y^7 + 6128*h^11*y^4 - 12160*h^11*y - 24*h^10*y^8 - 1376*h^10*y^5 + 18280*h^10*y^2 - 8*h^9*y^9 - 368*h^9*y^6 - 14936*h^9*y^3 + 5472*h^9 + 2*h^8*y^10 + 248*h^8*y^7 + 6760*h^8*y^4 - 12816*h^8*y - 24*h^7*y^8 - 1280*h^7*y^5 + 14688*h^7*y^2 - 4*h^6*y^9 - 188*h^6*y^6 - 9160*h^6*y^3 + 3888*h^6 + 104*h^5*y^7 + 3272*h^5*y^4 - 6120*h^5*y - 6*h^4*y^8 - 600*h^4*y^5 + 5066*h^4*y^2 + 8*h^3*y^6 - 2200*h^3*y^3 + 1296*h^3 + 8*h^2*y^7 + 588*h^2*y^4 - 1044*h^2*y - 112*h*y^5 + 504*h*y^2 + 8*y^6 - 72*y^3 + 162",
+  "factorizations": {
+    "N0": {
+      "content": "-2",
+      "factors": [
+        {
+          "polynomial": "24*h^12 - 80*h^11*y + 94*h^10*y^2 - 54*h^9*y^3 + 160*h^9 + 20*h^8*y^4 - 392*h^8*y - 6*h^7*y^5 + 248*h^7*y^2 + h^6*y^6 - 50*h^6*y^3 + 238*h^6 + 10*h^5*y^4 - 478*h^5*y - 4*h^4*y^5 + 175*h^4*y^2 + 6*h^3*y^3 + 84*h^3 - 3*h^2*y^4 - 164*h^2*y + 38*h*y^2 - 2*y^3 - 9",
+          "multiplicity": 1
+        },
+        {
+          "polynomial": "h",
+          "multiplicity": 2
+        }
+      ]
+    },
+    "N1": {
+      "content": "4",
+      "factors": [
+        {
+          "polynomial": "4*h^10 - 11*h^8*y^2 + 9*h^7*y^3 + 28*h^7 - 2*h^6*y^4 + 4*h^6*y - 31*h^5*y^2 + 11*h^4*y^3 + 37*h^4 + h^3*y - 16*h^2*y^2 + 2*h*y^3 + 15*h - 3*y",
+          "multiplicity": 1
+        },
+        {
+          "polynomial": "h",
+          "multiplicity": 2
+        }
+      ]
+    },
+    "Den": {
+      "content": "2",
+      "factors": [
+        {
+          "polynomial": "8*h^9 - 24*h^8*y + 26*h^7*y^2 - 8*h^6*y^3 + 36*h^6 - 2*h^5*y^4 - 54*h^5*y + h^4*y^5 + 38*h^4*y^2 - 8*h^3*y^3 + 36*h^3 - h^2*y^4 - 29*h^2*y + 14*h*y^2 - 2*y^3 + 9",
+          "multiplicity": 2
+        }
+      ]
+    },
+    "norm_numerator": {
+      "content": "4",
+      "factors": [
+        {
+          "polynomial": "8*h^6 - 8*h^5*y + h^4*y^2 + 40*h^3 - 6*h^2*y + 1",
+          "multiplicity": 1
+        },
+        {
+          "polynomial": "8*h^9 - 24*h^8*y + 26*h^7*y^2 - 8*h^6*y^3 + 36*h^6 - 2*h^5*y^4 - 54*h^5*y + h^4*y^5 + 38*h^4*y^2 - 8*h^3*y^3 + 36*h^3 - h^2*y^4 - 29*h^2*y + 14*h*y^2 - 2*y^3 + 9",
+          "multiplicity": 2
+        },
+        {
+          "polynomial": "h",
+          "multiplicity": 4
+        }
+      ]
+    }
+  },
+  "F6": "8*h^6 - 8*h^5*y + h^4*y^2 + 40*h^3 - 6*h^2*y + 1",
+  "F6_rational_curve_identity": "F6=(h^2*y-4*h^3-3)^2-8*(h^3-1)^2",
+  "F6_rational_curve_identity_verified": true,
+  "closed_AS_sufficiency_proved": false,
+  "closed_exhaustion_proved": false,
+  "seconds": 0.019065038999542594
+}

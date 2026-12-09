@@ -1,0 +1,30 @@
+In file included from work/7191_fifteen_unit_stream_IO.hpp:2,
+                 from work/7663_export_fixed_kappa5_GF_univariate_matrix.cpp:1,
+                 from work/7667_fixed_GF_source_image_weak_popov.cpp:2:
+work/7190_fifteen_known_unit_arithmetic.hpp:3:9: warning: "main" redefined
+    3 | #define main old_expanded_unit_prefix_main_not_called
+      |         ^~~~
+work/7667_fixed_GF_source_image_weak_popov.cpp:1:9: note: this is the location of the previous definition
+    1 | #define main old_fixed_GF_export_not_called
+      |         ^~~~
+work/7667_fixed_GF_source_image_weak_popov.cpp: In function ‘void subtract(Vec&, const Vec&, uint64_t, size_t)’:
+work/7667_fixed_GF_source_image_weak_popov.cpp:15:408: error: ‘nmod_mul’ was not declared in this scope; did you mean ‘BN_mod_mul’?
+   15 | void subtract(Vec&v,const Vec&b,uint64_t c,size_t shift){if(!c)return;for(size_t i=0;i<dimension;i++){auto x=v.a[i].p;auto y=b.a[i].p;slong ny=nmod_poly_length(y);if(!ny)continue;slong old=nmod_poly_length(x),length=std::max(old,slong(shift)+ny);nmod_poly_fit_length(x,length);for(slong k=old;k<length;k++)x->coeffs[k]=0;for(slong k=0;k<ny;k++)if(y->coeffs[k])x->coeffs[shift+k]=nmod_sub(x->coeffs[shift+k],nmod_mul(c,y->coeffs[k],module_mod),module_mod);x->length=length;_nmod_poly_normalise(x);}v.id=node(3,v.id,b.id,shift,c);reductions++;if(reductions%1000000==0)std::cout<<"GF_MODULE_REDUCTIONS "<<reductions<<" trace "<<nodes.size()<<std::endl;}
+      |                                                                                                                                                                                                                                                                                                                                                                                                                        ^~~~~~~~
+      |                                                                                                                                                                                                                                                                                                                                                                                                                        BN_mod_mul
+work/7667_fixed_GF_source_image_weak_popov.cpp:15:380: error: ‘nmod_sub’ was not declared in this scope; did you mean ‘BN_mod_sub’?
+   15 | void subtract(Vec&v,const Vec&b,uint64_t c,size_t shift){if(!c)return;for(size_t i=0;i<dimension;i++){auto x=v.a[i].p;auto y=b.a[i].p;slong ny=nmod_poly_length(y);if(!ny)continue;slong old=nmod_poly_length(x),length=std::max(old,slong(shift)+ny);nmod_poly_fit_length(x,length);for(slong k=old;k<length;k++)x->coeffs[k]=0;for(slong k=0;k<ny;k++)if(y->coeffs[k])x->coeffs[shift+k]=nmod_sub(x->coeffs[shift+k],nmod_mul(c,y->coeffs[k],module_mod),module_mod);x->length=length;_nmod_poly_normalise(x);}v.id=node(3,v.id,b.id,shift,c);reductions++;if(reductions%1000000==0)std::cout<<"GF_MODULE_REDUCTIONS "<<reductions<<" trace "<<nodes.size()<<std::endl;}
+      |                                                                                                                                                                                                                                                                                                                                                                                            ^~~~~~~~
+      |                                                                                                                                                                                                                                                                                                                                                                                            BN_mod_sub
+work/7667_fixed_GF_source_image_weak_popov.cpp: At global scope:
+work/7667_fixed_GF_source_image_weak_popov.cpp:21:5: error: redefinition of ‘int main(int, char**)’
+   21 | int main(int argc,char**argv){try{
+      |     ^~~~
+work/7663_export_fixed_kappa5_GF_univariate_matrix.cpp:31:5: note: ‘int main(int, char**)’ previously defined here
+   31 | int main(int argc,char**argv){try{
+      |     ^~~~
+work/7667_fixed_GF_source_image_weak_popov.cpp: In function ‘int main(int, char**)’:
+work/7667_fixed_GF_source_image_weak_popov.cpp:22:317: error: ‘nmod_init’ was not declared in this scope; did you mean ‘nmod_t’?
+   22 |  if(argc!=4)return 2;As4StrictGzipInput gz(argv[1]);DigestInput in(gz);if(r32(in)!=0x41533455||r32(in)!=2)throw std::runtime_error("AS4U_v2 required");PRIME=r64(in);KAPPA=int64_t(r64(in));dimension=r32(in);auto ns=r32(in),nt=r32(in);if(!dimension||KAPPA!=5||!n_is_prime(PRIME))throw std::runtime_error("GF context");nmod_init(&module_mod,PRIME);std::vector<uint64_t>words;for(size_t i=0;i<dimension;i++)words.push_back(r64(in));std::array<std::array<uint64_t,2>,6>factors;std::array<uint64_t,6>roots;std::vector<GP>monic;
+      |                                                                                                                                                                                                                                                                                                                             ^~~~~~~~~
+      |                                                                                                                                                                                                                                                                                                                             nmod_t

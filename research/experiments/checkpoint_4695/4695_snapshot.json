@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-11-03T00:03:21.538481+00:00",
+  "previous_successful_push": "a744d4d98fb2fd9ead20a7761b97a8420c239cca",
+  "formal_claim_count": 705,
+  "message": "WIP: 全係数必要条件の厳密整数検証4690で、対象1666=P L1の全494残余行PASS、1667=P L2は進行中。両対象完了まで一般係数の必要性・網羅性は未登録。対角曲線両枝4693の原式・有限Koszul濾過（各11 ideals/197 unit norms）は関数体上でPASS；局所化因子はh1:15因子/次数98、quadratic:23因子/次数299。射影V4=1と判別式平方因子抽出による別検証4694を開始。形式主張705、対応PDF44/1252/1250は既存のまま。完全AS4分類・独立監査・新規性確認は未完了。",
+  "target_progress": {
+    "status": "PARTIAL_EXACT_INTEGER_RESIDUAL_TARGETS_ONLY_NOT_ORIGINAL_SOURCE_PROOF",
+    "records": [
+      {
+        "target_key": 1666,
+        "all_rows_checked": 494,
+        "integer_denominator_degrees": [
+          40,
+          26,
+          57
+        ],
+        "literal_path": "work/4690_global_integer_residual_verified.target0.literal.json.gz"
+      }
+    ],
+    "seconds": 1450.45
+  }
+}

@@ -1,0 +1,134 @@
+\section{全平面非零座標候補の補助座標消滅とLaurent標準形}
+\label{sec:quarter-balanced-formI-tzero-Sunit-global-Laurent}
+\begin{theorem}
+前節と同じ係数範囲 $xy\ne1,x^3\ne y^3,\Delta\ne0$ の、元の $P$ 単元・階数六幾何候補を考える。
+$v_4=1$ と規格化した全候補には、共鳴曲線を仮定せず
+\[
+ \begin{gathered}
+ H\ne0,\quad x=H^{-1}+yH-H^2,\\
+ D=-HC,\quad A=2H(y-2H-C),\\
+ w=Hy^2-4H^3-2H(H+y)C-3,\quad
+ j=f/H^2,\quad p=2f/H
+ \end{gathered}
+ \tag{QBGISLN1}\label{QBGISLN1}
+\]
+が必要である。この表示上で、元の十五必要二次式は一つの式
+\[
+ \begin{aligned}
+ \mathcal Q={}&4H^4C^2+(12H^5-4H^4y)C
+ +10H^6-7H^5y+H^4y^2\\
+ &+5H^3-H^2y+(H-y)(2H^3-H^2y+1)f^2=0
+ \end{aligned}
+ \tag{QBGISLN2}\label{QBGISLN2}
+\]
+と同値である。$H$ は単元なので、これは $C$ についてモニック二次式にできる。
+残る元の十五境界Pfaffianと $P\ne0$ は引き続き課す必要があり、
+この二次式だけから候補の十分性やAS正則性を結論しない。
+全閉AS十分性、全同型類、全AS四次元分類は含まない。
+\end{theorem}
+\begin{proof}
+前節により $H$ は標識三次根である。$I=H^{-1}$、$E=D+HC$ とし、
+$A,w$ は式\eqref{QBGIHM3}で消去する。以下も元の全平面核から必要式を新規生成する。
+$D_H=2H^3-H^2y+1$、$K_0=H^3-2H^2y+Hy^2-4$ と書くと
+\[
+ \Delta=K_0D_H^2/H^3,\qquad
+ xy-1=(y-H)(H^2y+1)/H
+ \tag{QBGISLN3}\label{QBGISLN3}
+\]
+である。従って $H-y,H^2y+1,D_H,K_0$ は単元である。
+$H^3=1$ なら $x=Hy$ となるので、$H^3-1$ も単元である。
+
+前節の六行三列の奇式行列 $M$ は、全 $E$ で
+\[
+                    M(1,I^2,2I)^{\mathsf T}=0
+ \tag{QBGISLN4}\label{QBGISLN4}
+\]
+を満たす。従って階数は高々二である。まず階数が二未満の場合を排除する。
+$Q_0,Q_2,Q_4,Q_5$ の行の外積から、単元 $H$ と $H-y$ の因子を除くと
+\[
+ \begin{gathered}
+ F=2EH^2+4H^4+2H^3C-2H^3y-H^2Cy+2H+C=0,\\
+ U=(H+C)(E+2H^2+HC-Hy)+1=0,\\
+ C(4H^3+2H^2C-H^2y-1)=0
+ \end{gathered}
+ \tag{QBGISLN5}\label{QBGISLN5}
+\]
+が必要となる。外積全十五組が式\eqref{QBGISLN4}のベクトルに比例することも全係数で確認する。
+
+$C\ne0$ なら第三式から $C=(-4H^3+H^2y+1)/(2H^2)$、第一式から
+$E=-I^4/4-I/2-Hy/2+y^2/4$ を得る。この代入で第二式は正確に
+\[
+ H^6U=(H^2y+1)D_H(4H^3-H^2y-1)/8
+ \tag{QBGISLN6}\label{QBGISLN6}
+\]
+となる。最初の二因子は単元なので $4H^3-H^2y-1=0$ となり、$C=0$ に反する。
+従って $C=0$ である。第一式により $E=-I-2H^2+Hy$ となる。
+元の $Q_0$ を $j$ について解くと
+\[
+ \begin{gathered}
+ A=2I,\quad D=-I-2H^2+Hy,\quad w=Hy^2-2H^2y-1,\\
+ j=(H-y)f/2+(Hx+1)p/(4H)
+ \end{gathered}
+ \tag{QBGISLN7}\label{QBGISLN7}
+\]
+を得る。この境界で元の主Pfaffianを直接計算すると
+\[
+ H^3P=D_H S^2/4,\qquad
+ S=2H(3H-y)f+(H^3-H^2y+2)p
+ \tag{QBGISLN8}\label{QBGISLN8}
+\]
+である。
+
+元の $HQ_1,HQ_3,H^2Q_7$ を、$(f^2,fp,p^2,1)$ に関する三行四列の係数行列とする。
+最初の三列を $B$、最後の列を $b$ とすれば
+\[
+ \det B=\frac23(H^3-1)K_0D_HH^2(H-y)^2
+ \tag{QBGISLN9}\label{QBGISLN9}
+\]
+であり、全因子が単元である。$B$ の第 $i$ 列を $-b$ に置き換えた行列式を $N_i$ とすると、
+$s_f=2H(3H-y)$、$s_p=H^3-H^2y+2$ に対して
+\[
+                       s_f^2N_1+2s_fs_pN_2+s_p^2N_3=0
+ \tag{QBGISLN10}\label{QBGISLN10}
+\]
+が多項式恒等式として成立する。
+全係数行列は元の三二次式から生成し、行列式とこの恒等式を厳密に確認する。
+Cramerの公式により $f^2=N_1/\det B,fp=N_2/\det B,p^2=N_3/\det B$ なので $S^2=0$ となる。
+式\eqref{QBGISLN8}により $P=0$ となり、仮定に反する。
+従って $M$ の階数は正確に二である。式\eqref{QBGISLN4}から、零奇座標の場合も含めて
+$j=f/H^2,p=2f/H$ を得る。
+
+この奇座標表示のもとで $E=0$ を示す。
+元の二次式の差には正確に
+\[
+ Q_3-H^2Q_1=-4E(2EH+5H^3+4H^2C-2H^2y+1)
+ \tag{QBGISLN11}\label{QBGISLN11}
+\]
+が成り立つ。$E\ne0$ とすると、第二因子は零であり、
+$E=-(5H^3+4H^2C-2H^2y+1)/(2H)$ と書ける。
+これを元の式へ代入し、$Q_1$ の $H$ の分母を払うと
+\[
+ \begin{gathered}
+ af^2=b,\qquad a=-2(H-y)D_H,\\
+ b=2H^3(4H^2C+2H^2y+4HC^2-Hy^2+3)
+ \end{gathered}
+ \tag{QBGISLN12}\label{QBGISLN12}
+\]
+となる。$a$ は単元である。
+元の $aQ_{11}$ に $f^2=b/a$ を代入した分子は
+\[
+ 4(H-y)K_0D_H(5H^3+4H^2C-2H^2y+1)
+ \tag{QBGISLN13}\label{QBGISLN13}
+\]
+である。置換の商も作り、元の $aQ_{11}$ と分子の差が $af^2-b$ の倍数であることを全係数検証する。
+最後の因子は $-2EH$ なので、右辺は全因子が単元である。従って元の $Q_{11}=0$ に反する。
+これで $E=0$、すなわち $D=-HC$ が得られ、式\eqref{QBGISLN1}の全座標が従う。
+
+最後に十五二次条件をまとめる。式\eqref{QBGISLN1}を元の全十五式へ代入すると
+$H^3Q_1=-2\mathcal Q$ となる。
+$I=H^{-1}$ を使い $\mathcal Q I^4/4$ を $C$ のモニック二次式とし、
+全十五式をこれと $HI-1$ で順に割ると、全剰余が零となる。
+$C^2$ と $HI$ の先頭単項式は互いに素なので、この二段の剰余計算は当該イデアルでの正当な簡約である。
+従って十五必要二次式と式\eqref{QBGISLN2}の同値が成立する。
+元のPfaffian条件とAS十分性は別に残っており、二次式だけによる十分性は主張しない。
+\end{proof}

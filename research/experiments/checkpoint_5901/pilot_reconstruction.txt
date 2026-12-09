@@ -1,0 +1,72 @@
+GLOBAL_DATA_READY 472 3 terms=218877 maxdegrees=9,7,0
+
+Fire[1;32mFly[0m 2.0.3
+
+[1;34mFireFly info: [0mLaunching 2 thread(s) with maximum bunch size 1
+[1;34mFireFly info: [0mUsing seed 1793799997 for random numbers
+[0;31mFireFly warning: [0mFireFly is not compiled with FLINT. No polynomial factoring possible!
+
+[1;34mFireFly info: [0mPromote to new prime field: F(9223372036854775783)
+[1;34mFireFly info: [0mScanning for a sparse shift
+GLOBAL_INVARIANT_WITNESS_PROBE 1 n=472 nt=3 seconds=0.10768
+[1;34mFireFly info: [0mTime for the first black-box probe: 0.107726 s
+GLOBAL_INVARIANT_WITNESS_PROBE 2 n=472 nt=3 seconds=0.111313
+[1;34mFireFly info: [0m18 function(s) will be interpolated
+[1;34mFireFly info: [0mStarting ones: 2
+GLOBAL_INVARIANT_WITNESS_PROBE 3 n=472 nt=3 seconds=0.0392389
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 2
+[1;34mFireFly info: [0mMaximum degree of numerator: 4 | Maximum degree of denominator: 4
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mFound a sparse shift after 3 scans
+[1;34mFireFly info: [0mShift the variable tuple (0, 1)
+[1;34mFireFly info: [0mCompleted scan in 0.769922 s | 33 probes in total
+[1;34mFireFly info: [0mAverage time of the black-box probe: 0.043201 s
+
+[1;34mFireFly info: [0mProceeding with interpolation over prime field F(9223372036854775783)
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting ones: 1
+[1;34mFireFly info: [0mStarting zi_order (2) 4 time(s)
+[1;34mFireFly info: [0mStarting zi_order (2) 1 time(s) 
+[1;34mFireFly info: [0mStarting zi_order (2) 1 time(s) 
+[1;34mFireFly info: [0mStarting ones: 2
+[1;34mFireFly info: [0mStarting zi_order (3) 1 time(s)
+[1;34mFireFly info: [0mStarting zi_order (3) 1 time(s) 
+[1;34mFireFly info: [0mStarting zi_order (3) 1 time(s) 
+[1;34mFireFly info: [0mStarting zi_order (3) 1 time(s) 
+[1;34mFireFly info: [0mProbe: 17 | Done: 0 / 18 | Requires new prime field: 9 / 18
+[1;34mFireFly info: [0mProbe: 18 | Done: 0 / 18 | Requires new prime field: 13 / 18
+[1;34mFireFly info: [0mProbe: 18 | Done: 0 / 18 | Requires new prime field: 18 / 18
+[1;34mFireFly info: [0mCompleted current prime field in 0.366144 s | 51 probes in total
+[1;34mFireFly info: [0mAverage time of the black-box probe: 0.041738 s
+
+[1;34mFireFly info: [0mPromote to new prime field: F(9223372036854775643)
+[1;34mFireFly info: [0mDisable shift
+[1;34mFireFly info: [0mStarting 2 jobs now, the remaining 5 jobs will be started later
+[1;34mFireFly info: [0mProbe: 2 | Done: 4 / 18 | Requires new prime field: 0 / 14
+[1;34mFireFly info: [0mCompleted reconstruction in 1.247317 s | 53 probes in total
+[1;34mFireFly info: [0mRequired prime fields: 1 + 1
+[1;34mFireFly info: [0mAverage time of the black-box probe: 0.044158 s
+GLOBAL_THREE_VARIABLE_WITNESS_PROPOSAL_RETURNED 472 3

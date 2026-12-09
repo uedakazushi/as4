@@ -1,0 +1,39 @@
+{
+  "status": "PASS_ACTUAL_ONE_KNOWN15_UNIT_PIVOT_ALL_GAUSSIAN_ZZ_IDENTITIES_AND_ENTIRE_ORIGINAL_PARENT_RAW_COMPRESSED_BYTES_INVERSE",
+  "parent": "work/7184_actual_fifteen_unit_extension_factorized.bin.gz",
+  "parent_raw_sha256": "2ed654bcf0280a74db125cf17490e6a19f405e2a05c4d9d77d5d6966c204bfe2",
+  "parent_compressed_sha256": "2ae8882422697a279f85c197e8bd8c2c03cbc3bf7d8867a30ece437b6d3ce7cc",
+  "entire_parent_compressed_bytes": 1295317443,
+  "child": "work/7195_actual_new_unit_one_pivot_factorized.bin.gz",
+  "child_compressed_sha256": "d5d2fd82c68f1e451134761169aaa65e5abdc86eca641fdd0810105e117fbc42",
+  "child_compressed_bytes": 1296959078,
+  "child_raw_sha256": "464d97a9b3a3c81b7d7e54d4e74d249220e41abff9289b956b4b03e37bd01b62",
+  "all_actual_Gaussian_ZZ_identities": 190168,
+  "actual_target_integer_plus_one_negative_count": 3,
+  "literal_pivot": "work/7195_actual_new_unit_one_pivot_literal_pivot.bin.gz",
+  "literal_multipliers": "work/7195_actual_new_unit_one_pivot_literal_multipliers.bin.gz",
+  "inverse_manifest": "work/7195_actual_new_unit_one_pivot_inverse_manifest.txt",
+  "native_inverse_report": {
+    "status": "ENTIRE_PARENT_R15_BYTE_STREAM_RECONSTRUCTED_EXPECTED_HASH_COMPARISON_PENDING",
+    "raw_sha256": "2ed654bcf0280a74db125cf17490e6a19f405e2a05c4d9d77d5d6966c204bfe2",
+    "raw_bytes": 2562819998,
+    "all_input_CRC_EOF_checked": true,
+    "inverse_gaussian_columns": 644,
+    "sources_reconstructed": 642,
+    "targets_reconstructed": 3,
+    "no_unknown_polynomial_inverse": true,
+    "seconds": 163.895,
+    "child_known_unit_candidate_count": 0,
+    "child_known_unit_best_candidates": []
+  },
+  "child_nonzero_sources": 640,
+  "child_stored_sources": 641,
+  "child_rows": 298,
+  "child_target_unknown_terms": [
+    103989,
+    112919,
+    98814
+  ],
+  "scope": "One exact known-unit Gaussian prefix only. Three targets remain NONZERO; no global necessity or completeclassification.",
+  "seconds": 165.06480931001715
+}

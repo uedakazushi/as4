@@ -1,0 +1,36 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 2,
+  "completed": 2,
+  "reports": [
+    {
+      "model": "simple3_flag_edge_eps1",
+      "case": "xone",
+      "source": "/workspace/as4/work/1074_simple_edge1_AS_core/simple3_flag_edge_eps1_xone.sing",
+      "substitutions": {
+        "1": "1",
+        "8": "0",
+        "11": "1 - 2*v13"
+      },
+      "script_sha256": "03a940bf11f6ddda363ae58151e6f6abb18217612e8b9cd443167768f5d49178",
+      "status": "PROPER",
+      "seconds": 0.18,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_flag_edge_eps1",
+      "case": "bothzero_gauge",
+      "source": "/workspace/as4/work/1074_simple_edge1_AS_core/simple3_flag_edge_eps1_bothzero_gauge.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "2": "1",
+        "6": "0"
+      },
+      "script_sha256": "7846c94820f1548136eced19a30bfe033c8add8eb2c8bae9ece9067ee89cb7a9",
+      "status": "UNIT",
+      "seconds": 0.64,
+      "returncode": 0
+    }
+  ]
+}

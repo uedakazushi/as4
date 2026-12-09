@@ -1,0 +1,14 @@
+{
+  "status": "EXACT_VARIABLE_RENAMING_ONLY_ALL_COEFFICIENT_TEXT_AND_WORD_RECORDS_UNCHANGED",
+  "input": "work/6430_cold_known_stage2_residual.bin",
+  "output": "work/6430_cold_rational_tau_input.bin",
+  "input_sha256": "9aaa68d06d2466e4fa23d0d3fcff4f2dee03ad75e297416fdba77ad208e080d6",
+  "output_sha256": "bcc33e0992db84e07f007afb114436d6af9094eb74ed860ff1d92ceadfd0dce6",
+  "sources": 678,
+  "targets": 3,
+  "terms": 2851109,
+  "inverse": false,
+  "map": "old original_tau -> serialized k; serialized tau is unused",
+  "scope": "Fixed original parameter k=2. Ring isomorphism only. New k-field poles are original tau poles and MUST be recorded/covered.",
+  "seconds": 2.2624514820054173
+}

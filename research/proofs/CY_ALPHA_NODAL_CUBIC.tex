@@ -1,0 +1,148 @@
+\clearpage
+\section{alpha族の節点三次曲線の全分類}\label{sec:cy-alpha-nodal-cubic}
+次に$H|_{a=0}$が既約な節点三次曲線を定める場合を扱う。
+$X=(b,c,d)^{\mathsf T}$とし、
+\[
+ F_0=b^3+c^3+bcd,\qquad
+ H=\rho F_0+aQ+a^2R,
+\quad Q=u_1b^2+u_2c^2+u_3d^2,\quad R=v_1b+v_2c+v_3d
+\]
+と置く。$\zeta$は原始三乗根とし、
+\[
+ D=\operatorname{diag}(\zeta,\zeta^2,1),\qquad
+ S=\begin{pmatrix}0&1&0\\1&0&0\\0&0&1\end{pmatrix},\qquad
+ \Gamma=\langle D,S\rangle\simeq S_3
+\]
+とする。
+
+\begin{theorem}\label{thm:cy-alpha-nodal-cubic}
+既約な節点三次曲線を持つalpha族は、次の二範囲で尽くされる。
+\[
+ \gamma=0,\ \rho=1;
+ \qquad\text{または}\qquad
+ \gamma=1,\ \rho\in k\setminus\{0,2,-2\}.
+\]
+各範囲で$u_i,v_i$は任意である。
+$Q\ne0$なら最初の非零$u_i$を1とし、
+$Q=0,R\ne0$なら最初の非零$v_i$を1としてよい。
+$Q=R=0$も許す。
+
+全同型は、$M\in\Gamma$, $t\in k^*$と次の式で決定される。
+\begin{itemize}
+\item $\gamma=0$では$\rho=\rho'=1$、$\kappa=1$。
+\item $\gamma=1$では$\kappa=\det M\in\{1,-1\}$、$\rho'=\kappa\rho$。
+\end{itemize}
+両範囲間の同型はなく、同じ範囲内の残る条件は
+\[
+ Q'=\kappa tQ(MX),\qquad R'=\kappa t^2R(MX).
+\tag{N1}
+\]
+その全ての実際の生成元行列は
+\[
+ c\operatorname{diag}(t,M^{\mathsf T}),\qquad c\in k^*.
+\tag{N2}
+\]
+非零低次データでは、$M$一つにつき$t$は高々二つなので、最大十二候補で全同型を比較できる。
+低次データが零の場合は$t$を自由とする六候補族でよい。
+
+全自己同型群は明示的に
+\[
+ \operatorname{Aut}_{\rm gr}(A)\simeq\mathbb G_m\times K_{Q,R},\qquad
+ K_{Q,R}=\{\operatorname{diag}(t,N):N\in\Gamma_\gamma,
+ \ tQ(N^{\mathsf T}X)=Q,\ t^2R(N^{\mathsf T}X)=R\},
+\]
+ただし$\Gamma_0=\Gamma$, $\Gamma_1=\langle D\rangle$である。
+この条件は全係数の零・非零境界を含む。
+$Q=R=0$なら$K_{Q,R}=\mathbb G_m\times\Gamma_\gamma$であり、
+それ以外では$K_{Q,R}$は位数12以下の有限群である。
+特に$\gamma=1$で$Q\ne0$なら$K$は$1$または$C_3$、
+$Q=0,R\ne0$なら$C_2$または$C_6$である。
+\end{theorem}
+\begin{proof}
+節点を$[0:0:1]$へ送り、その二接線を$b=0,c=0$へ送ると、
+先頭式は$\alpha b^3+\beta b^2c+\delta bc^2+\epsilon c^3+\eta bcd$となる。
+節点が通常二重点なので$\eta\ne0$である。
+$d$への$b,c$の加算で二つの混合三次項を除ける。
+既約性から$\alpha\epsilon\ne0$であり、対角変換で$\rho F_0$へ移せる。
+$\gamma\ne0$なら共通倍率で$\gamma=1$とし、残る非零振幅を$\rho$と書く。
+$\gamma=0$なら$\rho=1$としてよい。
+
+$F_0$の三つの偏導関数は
+$3b^2+cd,3c^2+bd,bc$である。
+従って$X\mapsto X+wa$によって$Q$の$bc,bd,cd$成分を一意に除ける。
+例えば規格化前のそれらの係数を$q_{bc},q_{bd},q_{cd}$とすると
+\[
+ w=-\rho^{-1}(q_{cd},q_{bd},q_{bc})^{\mathsf T}.
+\]
+$R$も前節のTaylor式に従って変わるが、三つの自由係数として保持する。
+残る$a$の倍率は$Q,R$に重み1,2で作用し、表示した規格化を与える。
+
+正則性を全パラメータで確認する。
+$\alpha_0=\gamma-\rho/2$, $\beta_0=\gamma+\rho/2$と置く。
+両者が非零なら、$a=0$の商の三関係は
+\[
+ cb=\frac{\alpha_0}{\beta_0}bc,\qquad
+ dc=\frac{\alpha_0}{\beta_0}cd-\frac{3\rho}{\beta_0}b^2,\qquad
+ db=\frac{\beta_0}{\alpha_0}bd+\frac{3\rho}{\alpha_0}c^2
+\]
+と書ける。次数辞書式順序$d>c>b$で右辺は小さく、唯一の重なり$dcb$は
+両側から
+\[
+ \frac{\alpha_0}{\beta_0}bcd+
+ \frac{3\rho}{\beta_0}(c^3-b^3)
+\]
+へ還元される。従ってPBW基底$b^ic^jd^k$を持ち、次数4の次元は15である。
+商の収縮階数は、独立な三つの対称偏導関数から3である。
+定理\ref{thm:cy-three-alpha}の有限判定により、全ての$Q,R$で対象を得る。
+一方、$\alpha_0\beta_0=0$なら$\gamma\ne0$であり、規格化後は$\rho=\pm2$である。
+この二つの定数関係行列の四次階数はどちらも64で、次元は17となる。
+したがって必要な階数66を満たさない。
+この次元は二項関係からも読める。$\rho=2$ では $d$ を $-d/3$ に取り直すと
+$dc=b^2,\ bd=c^2,\ cb=0$ となる。四文字の全81語を頂点とし、前二式の
+いずれかを一箇所で適用して得る語を辺で結ぶ。各成分は商の中で一つの元を与え、
+$cb$ を含む語の属する成分は零になる。四次関係はこの辺の差と零語が張るので、
+残った成分の代表は線形独立である。三つの隣接位置を順に調べると31成分のうち、
+大きさ1の成分が9個、2が4個、3が4個残り、計17個となる。
+$\rho=-2$ の三関係は $\rho=2$ の関係の語順を逆にしたものと同じ空間を張るので、
+同じ計数が使える。
+以上から正確な条件は$\rho^2\ne4\gamma^2$である。
+
+全同型のため、先頭曲線の全射影安定化群を求める。
+唯一の節点を固定し、その二接線を保存する変換は、接線交換$S$を除けば
+\[
+ M=\begin{pmatrix}r&0&0\\0&s&0\\u&v&1\end{pmatrix}
+\]
+と書ける。$F_0(MX)=\lambda F_0(X)$を係数比較すると
+$u=v=0$, $r^3=s^3=rs=\lambda$である。
+従って$s=r^2$, $r^3=1$, $\lambda=1$となり、残る行列は$D^j$だけである。
+接線交換を含めると正確に$\Gamma$を得る。
+各代表は$F_0$を正確に固定し、行列式はその置換符号である。
+元の全同型式$\gamma'=\kappa\gamma\det M$, $\rho'=\kappa\rho$から、表示した二場合が従う。
+また$\Gamma$は対角二次式の補空間を保存するので、
+一意な混合項除去から同型の平行移動部分は零となる。
+残る全条件が(N1)であり、逆にその解の(N2)は元の全同型式を満たす可逆行列である。
+これで全同型の必要十分性を得る。
+
+自己同型では、$\gamma=1$, $\rho\ne0$から$\det M=1$が必要となり、$\Gamma_1=\langle D\rangle$を得る。
+$\gamma=0$では$\Gamma$全体を許す。
+どちらの場合も$\kappa=1$であり、表示した$K_{Q,R}$となる。
+全代表は第三対角成分が1なので、共通倍率$c$との積は直積で、重複もない。
+$\gamma=1$の場合、$N=D^j$上で$K$は次の六つの指標のうち、非零係数に対応するものの核である。
+\[
+\begin{array}{c|rrrrrr}
+\text{係数}&u_1&u_2&u_3&v_1&v_2&v_3\\\hline
+(t,\zeta^j)\text{ の指数}&(1,2)&(1,1)&(1,0)&(2,1)&(2,2)&(2,0)
+\end{array}
+\]
+$Q\ne0$なら$K$は$C_3$へ単射であり、$Q=0,R\ne0$なら核が$\mu_2$で、
+可換群$\mathbb G_m\times C_3$の中の位数2または6の部分群である。
+これで全自己同型の主張も従う。
+\end{proof}
+
+\paragraph{非自明な境界自己同型}
+$\gamma=0$, $Q=0$, $R=b-c$では、$\operatorname{diag}(i,S)$が$K$の位数4の生成元となり、
+$K\simeq C_4$である。$R=d$なら$K\simeq C_2\times S_3$となる。
+従って低次データが零でない場合も、離散部分を一律に自明とはしていない。
+\texttt{verify\_cy\_alpha\_nodal\_cubic.py}は、全係数のPBW重なり、二つの不正則境界、
+先頭安定化群の飽和Gr\"obner計算、一意な平行移動と全生成元行列を検証する。
+各先頭式の分類を合わせた結果は系\ref{cor:cy-alpha-complete-finite-classification}に示す。

@@ -1,0 +1,45 @@
+{
+  "status": "PASS_COMPLETE_SOURCE_IMAGE_LOGICAL_RAW_AND_ALL_SOURCE_ROLE_CONTROLS",
+  "cases": [
+    {
+      "label": "all_sources_and_targets_2",
+      "returncode": 0
+    },
+    {
+      "label": "independent_retained_canonical_bytes_2",
+      "returncode": 0
+    },
+    {
+      "label": "all_sources_and_targets_4",
+      "returncode": 0
+    },
+    {
+      "label": "wrong_full_base_RAW",
+      "returncode": 2
+    },
+    {
+      "label": "wrong_logical_RAW",
+      "returncode": 2
+    },
+    {
+      "label": "descriptor_trailing",
+      "returncode": 2
+    },
+    {
+      "label": "descriptor_truncated",
+      "returncode": 2
+    },
+    {
+      "label": "source_only_multiplier_omission_targets_unchanged",
+      "returncode": 2
+    },
+    {
+      "label": "target_removed_as_source_forbidden",
+      "returncode": 2
+    }
+  ],
+  "all_source_columns_including_nonzero_sources_checked": true,
+  "source_only_error_rejected_even_when_target_coefficients_unchanged": true,
+  "reference_independent_sympy_controls": "work/7860_streamed_batch_independent_control_certificate.json",
+  "actual_research_matrix_checked": false
+}

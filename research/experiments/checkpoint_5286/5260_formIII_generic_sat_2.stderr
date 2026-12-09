@@ -1,0 +1,48 @@
+
+--------------- INPUT DATA ---------------
+#variables                      12
+#equations                      15
+#invalid equations               0
+field characteristic         65537
+homogeneous input?               1
+signature-based computation      0
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       2
+generate pbm files               0
+------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)       37.34 sec
+overall(cpu)           37.33 sec
+select                  0.64 sec   1.7%
+symbolic prep.          1.85 sec   5.0%
+update                  2.72 sec   7.3%
+convert                 0.13 sec   0.3%
+linear algebra         31.73 sec  85.0%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                    11
+#terms in basis                  30
+#pairs reduced                17948
+#GM criterion               4217557
+#redundant elements            2900
+#rows reduced                 38379
+#zero reductions              16328
+max. matrix data              45436 x 46582 (1.023%)
+max. symbolic hash table size  2^16
+max. basis hash table size     2^19
+-----------------------------------------
+
+
+
+------------------------------------------------------------------------------------
+msolve overall time          37.34 sec (elapsed) / 37.34 sec (cpu)
+------------------------------------------------------------------------------------

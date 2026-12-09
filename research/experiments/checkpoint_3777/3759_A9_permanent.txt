@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_projective_boundary_degree2_open.py", line 175, in <module>
+    BA=Adapter();data=json.loads((ROOT/inp['family_input']).read_text());lin={'V':inp['homogeneous_V']};pc=fmpq_mpoly_ctx.get(('x','y','t'));records=[]
+                                                                                                           ^^^^^^^^^^^^^^
+NameError: name 'fmpq_mpoly_ctx' is not defined

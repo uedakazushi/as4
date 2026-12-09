@@ -1,0 +1,27 @@
+{
+  "status": "PASS_STRICT_HASHED_GZIP_GOOD_INPUT_AND_WRONG_CRC_SAME_PAYLOAD_AND_TRUNCATION_REJECTION",
+  "controls": [
+    {
+      "fixture": "good",
+      "expected_success": true,
+      "exit": 0,
+      "stdout": "PASS_FULL_RAW_SHA_AND_STRICT_GZIP_READ\n",
+      "stderr": ""
+    },
+    {
+      "fixture": "wrong_crc_same_payload",
+      "expected_success": false,
+      "exit": 1,
+      "stdout": "",
+      "stderr": "ERROR gzip input failure\n"
+    },
+    {
+      "fixture": "truncated",
+      "expected_success": false,
+      "exit": 1,
+      "stdout": "",
+      "stderr": "ERROR SHA\n"
+    }
+  ],
+  "correction": "Nested digest streams must propagate badbit exceptions. Future tools include7346 strict header. Earlier actual primary bytes remain independently protected by direct-As4GzipInput inverse CRC checks and exact full reconstructed gzip-byte SHA comparisons; no new data corruption found."
+}

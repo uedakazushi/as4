@@ -1,0 +1,59 @@
+{
+  "scope": "ExactlinearrelationsWITHINconstructedfamily;ambientnecessitynotyetproved",
+  "blocks": [
+    {
+      "block": "A",
+      "indices": [
+        0,
+        4,
+        7,
+        11
+      ],
+      "rank": 3,
+      "relations": [
+        [
+          "t**2 - 2",
+          "8*t",
+          "2*t**2 - 12",
+          "4*t"
+        ]
+      ]
+    },
+    {
+      "block": "B",
+      "indices": [
+        1,
+        2,
+        8,
+        9
+      ],
+      "rank": 3,
+      "relations": [
+        [
+          "3*t**3 - 18*t",
+          "4",
+          "2*t**3 - 12*t",
+          "4*t**2 - 24"
+        ]
+      ]
+    },
+    {
+      "block": "D",
+      "indices": [
+        3,
+        5,
+        6,
+        10
+      ],
+      "rank": 3,
+      "relations": [
+        [
+          "t",
+          "-2*t**2 - 6",
+          "-6*t",
+          "2"
+        ]
+      ]
+    }
+  ]
+}

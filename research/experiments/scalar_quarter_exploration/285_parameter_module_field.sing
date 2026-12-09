@@ -1,0 +1,11 @@
+< "work/285_parameter_module_data.sing";
+ring f=(0,x,y),(z),dp;
+short=0;
+module MM=imap(r,M);
+module NN=imap(r,N);
+print("START_FIELD_LIFT");
+matrix W=lift(MM,NN);
+print("FIELD_LIFT_DONE");
+write("work/285_parameter_module_field_witness.txt",W);
+print(MM*W-NN);
+quit;

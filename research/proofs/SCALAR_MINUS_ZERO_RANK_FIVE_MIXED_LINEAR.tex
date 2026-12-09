@@ -1,0 +1,82 @@
+\subsection{二固有値混合型でトップが鎖の最上位文字に線形な三表}
+\label{subsec:minus-zero-rank-five-mixed-linear}
+\begin{theorem}\label{thm:minus-zero-rank-five-mixed-linear}
+第六形式が $q^2,y^2,y^2+q^2$ の三表では、$q^2$ の表は空であり、
+残る二表はそれぞれちょうど一つの同型類を与える。$\epsilon=0,1$ の代表は
+\begin{align*}
+ Q_{xq}&=0,& [x,y]&=x^2,& Q_{yq}&=2xq,\\
+ [x,p]&=-Q_{xy},& [y,p]&=x^2-y^2-\epsilon q^2,& Q_{pq}&=-2[y,q].
+\end{align*}
+双方とも四次元 Koszul AS 正則である。自己同型群は $\epsilon=0$ で
+$\mathbb G_m^2\times\mathbb G_a$、$\epsilon=1$ で
+$\mathbb G_m\times\mu_2\times\mathbb G_a$。
+各単冪共役類は一点、その中央化群は全群である。
+\end{theorem}
+\begin{proof}
+第六形式を $\beta y^2+\epsilon q^2$、$(\beta,\epsilon)\ne(0,0)$ とする。
+$G$ の係数名は前二節と同じで、混合写像の核 $p^*\wedge q^*$ の全列が零であるため
+$n=q_0=s=0$。$p$ を含む対称方向は $Q_{pq}$ のみで、その自己対合が $s=0$ なので
+偶トップに $p$ 二回以上の単語はない。奇トップにもそのような項はない。
+$H=\langle x,y,q\rangle$ とするとトップは $H^{\otimes4}$ の元と
+$pF$ の巡回和の和である。
+$F=\iota_{p^*}w\in H^{\otimes3}$ の左一文字縮約を $H^2$ の関係として書くと、
+$L=(x,y)^{\mathsf T}$,
+$A=\left(\begin{smallmatrix} e&j-1\\j+1&\beta t\end{smallmatrix}\right)$ として
+\[
+ A L q-A^{\mathsf T} q L=0,\qquad
+ L^{\mathsf T}A L+\epsilon t q^2=0 .
+\]
+右縮約は最初の二行がこれらの負、最後の行は同符号である。
+$\det A=1+\beta et-j^2$ は必ず非零である。
+実際、特異なら $A=ab^{\mathsf T}$ と書け、$A-A^{\mathsf T}$ は可逆なので
+$a,b$ は独立である。従って $(b^{\mathsf T}L)q$ と $q(a^{\mathsf T}L)$ がともに関係になり、
+定理\ref{thm:minus-zero-rank-five-mixed-empty}の三次縮約の障害に反する。
+
+これで三つの縮約が独立である。$T_F$ をその $3\times9$ 係数行列、
+$P_F$ を $\ker T_F$ の基底列行列、$W_H$ を元の平坦化の水平な九行九列とする。
+平坦化の階数六は
+\[
+                       P_F^{\mathsf T}W_H P_F=0                 \tag{HL}
+\]
+と同値である。実際 $p$ を含む列の像は上記三縮約で、縦縦ブロックは零である。
+非退化な横縦三対を消去すると残るのは (HL) だけである。
+$e,j,t$ を固定すれば (HL) は他の十五係数に関する非斉次一次方程式となる。
+
+旗変換の倍率 $A_0,C_0,L_0$ と $y\mapsto Bx+C_0y$ を用いる。
+二元対称行列 $\left(\begin{smallmatrix}e&j\\j&\beta t\end{smallmatrix}\right)$ は
+$\left(\begin{smallmatrix}A_0&B\\0&C_0\end{smallmatrix}\right)$ による合同変換を
+$A_0C_0$ で割ったものに移り、$\epsilon t$ は $L_0^2/(A_0C_0)$ 倍される。
+$\beta=\epsilon=1$ では $C_0^2=L_0^2$ を要求する。
+
+$\beta t=0$, $j\ne0$ では $e=0$、$\epsilon t$ は零か一にできる。
+(HL) の二成分は $2(dj+2)/(j-1)$ と $-4(dj+j^2+1)/(j^2-1)$。
+$j^2\ne1$ なので両立しない。
+$\beta t\ne0$ では $\beta=t=1$, $j=0$ にできる。$z=e$ と置くと $z\ne-1$。
+$z\ne0$ で (HL) の四成分のうち初めの三式を
+$c-oz,h,i$ について解くと $c-oz=1-z$, $h=0$, $i=1/z$。
+分母を払った係数行列の行列式は $-16z(z+1)^2$（行の定数倍を含む）。
+しかし別の二成分は $c-d-oz+rz-2=0$, $-c-dz+oz+rz^2+2=0$ を与え、
+$z\ne-1$ より $c-oz=2$ となり矛盾する。$z=0$ では (HL) に定数 $4$ が出る。
+
+残る $\beta t=j=0$ の正規化では $e=0,1$ である。$q^2$ 表の場合はさらに $t=0,1$ にできる
+（$C_0/A_0$ と $L_0^2/(A_0C_0)$ は独立）。
+$e=0$ は (HL) の非零定数で排除される。$e=1$ の $q^2$ 表では $t=0,1$ とも
+係数行列と拡大行列の階数が $12,13$ である。
+$y^2+\epsilon q^2$ 表の $e=1,j=t=0$ では唯一の解族が
+\[
+ e=i=1,\quad o=-1,\quad c,d\in k
+\]
+であり、列挙したもの以外の $G$ の成分は零となる。
+これらの行計算は元の十六語から (HL) を構成する検証器で再現できる。
+$G$ は可逆で、定理の表示に対し $[x,p]$ の右辺に $-d x^2$、
+$[y,p]$ に $c x^2$、$Q_{pq}$ に $-dQ_{yq}$ を加えた六関係を得る。
+順序 $x<y<q<p$ で六逆順積は整列可能で、三次の整列語の独立性は前の交差四表と同じく
+巡回トップの四つの独立な一因子縮約から従う。これで全点で二次 PBW と AS 正則性が得られる。
+
+$e=1$ の比較では $C_0=A_0$。$p\mapsto D x+K y+A_0 p$ と書くと
+$d'=d+(2B+K)/A_0$, $c'=c+Bd/A_0+D/A_0+B^2/A_0^2$。
+よって両方を零にできる。二つの表は第六対称形式の軌道が異なる。
+代表の自己比較では $K=-2B$, $D=-B^2/A_0$ となる。$L_0$ は自由で、
+$\epsilon=1$ のときだけ $L_0^2=A_0^2$ とする。
+$B/A_0$ が加法群の座標で対角部は中心なので、記載の群と中央化群を得る。
+\end{proof}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS_SEQUENTIAL_AND_BATCHED_EXACT_SUM_RECONSTRUCT_SAME_ENTIRE_ACTUAL_PARENT_RAW_GZIP1_BYTES",
+  "sequential_seconds": 715.806933734013,
+  "batched_seconds": 561.8464680220059,
+  "parent_raw_bytes": 6230285032,
+  "parent_compressed_bytes": 3175078314,
+  "parent_raw_sha256": "f6044de3ee5ceba969d7d422d76c0b43c4290540580dfd4340e1879ade3f1503",
+  "parent_compressed_sha256": "69abc0980b1fbd3cf968d09364919a4a4da50b406c586c00ef4e1dbae355e932",
+  "both_child_full_RAW_SHA_strict_gzip_verified": true,
+  "input_hashes": {
+    "work/7423_full_actual_seven_cubic_projection_inverse_binding.json": "efcf22a2124403d3edd0a8660ebd55983951898a57401786c84635ce1a9e2099",
+    "work/7427_full_actual_seven_cubic_projection_inverse_binding.json": "d272f726405867bf4c301b692986078fcd00de16503af4466ea5a72996631b68"
+  },
+  "timing_scope": "Observed overlapping wall times with other research jobs, not a controlled performance benchmark.",
+  "scope": "Exact full-data arithmetic agreement only; no classification claim."
+}

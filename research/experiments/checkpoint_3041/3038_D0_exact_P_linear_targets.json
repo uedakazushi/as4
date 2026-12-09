@@ -1,0 +1,49 @@
+{
+  "status": "EXACT_D0_UNIT_MODULE_P_LINEAR_REDUCTIONS",
+  "base_units": [
+    "xi",
+    "xi-2",
+    "xi+2"
+  ],
+  "basis_count": 632,
+  "source_span_complete": false,
+  "targets": [
+    {
+      "form": "v3 - v5",
+      "membership": false,
+      "residual_terms": 6865,
+      "residual_binary_index": 0
+    },
+    {
+      "form": "v1 - v9*xi + 3*v9 - v10 + 1/2*v11*xi^2 + 2*v11*xi",
+      "membership": false,
+      "residual_terms": 6865,
+      "residual_binary_index": 1
+    },
+    {
+      "form": "v4 + 2*v9 - v10 + 1/4*v11*xi^2 + v11*xi",
+      "membership": false,
+      "residual_terms": 6865,
+      "residual_binary_index": 2
+    },
+    {
+      "form": "v7 - 2*v9 - v10 - 3*v11*xi",
+      "membership": false,
+      "residual_terms": 6696,
+      "residual_binary_index": 3
+    },
+    {
+      "form": "v8 - v9*xi + 3*v9 - 1/2*v11*xi^2 + 3*v11*xi",
+      "membership": false,
+      "residual_terms": 6865,
+      "residual_binary_index": 4
+    },
+    {
+      "form": "2*v9 + v11*xi",
+      "membership": false,
+      "residual_terms": 6865,
+      "residual_binary_index": 5
+    }
+  ],
+  "note": "Nonzero residuals stored in trusted scratch binary; only zero-target full traces retained."
+}

@@ -1,0 +1,225 @@
+\clearpage
+\section{直線と孤立点を基点に持つ零交換子射影の完全分類}
+\label{sec:scalar-quarter-zero-commutators-line-q10-complete}
+\begin{theorem}\label{thm:scalar-quarter-zero-commutators-line-q10-complete}
+スカラー中山 $iI$、実交換子零、対称射影
+$Q_{1,0}=\langle ab,b^2,ac,ad,bc,bd\rangle$ の全 AS 正則対象は、
+次の一変数族 $Q_r$ と二つの孤立型 $J,K$ に尽くされる。
+族の許容値と全同型条件は
+\[
+ r(r-1)(r^2+1)\ne0,\qquad Q_r\simeq Q_s
+ \ \Longleftrightarrow\ s=r\ \text{または}\ s=r^{-1}.
+ \tag{QM1}
+\]
+$J,K$ は互いに、かつ族の全元と非同型である。
+三表示は全て $a<b<c<d$ の次数付き辞書式順序で二次 PBW である。
+\[
+\begin{array}{c|lll}
+&Q_r&J&K\\\hline
+ba&-iab&-iab&-iab\\
+ca&-ir^{-1}ac&iac&-iac-ab\\
+da&-irad&iad-ac&-iad-ac+(-1+i)ab/2\\
+cb&rbc&-bc&bc+ib^2\\
+db&r^{-1}bd&-bd+ibc&bd+ibc+(-1+i)b^2/2\\
+dc&cd-ib^2&cd-ib^2&cd+ibd-(1+i)bc/2
+\end{array}
+\tag{QM2}
+\]
+全次数付き自己同型群は
+\[
+\begin{aligned}
+ \operatorname{Aut}_{\rm gr}(Q_r)&\simeq\mathbb G_m^3 &&(r\ne-1),\\
+ \operatorname{Aut}_{\rm gr}(Q_{-1})&\simeq\mathbb G_m^2\times\mathrm{SL}_2,\\
+ \operatorname{Aut}_{\rm gr}(J)&\simeq\mathbb G_m^2\times\mu_2\times\mathbb G_a,\\
+ \operatorname{Aut}_{\rm gr}(K)&\simeq\mathbb G_m^2\times\mathbb G_a.
+\end{aligned}\tag{QM3}
+\]
+負の中山符号は係数共役で得る。
+\end{theorem}
+\begin{proof}
+この射影の被約基点は直線 $a=b=0$ と一点 $[1:0:0:0]$ の和である。
+前節の超平面汎関数は $\ell(a^2)=1$、他を零と取れるので、全安定化群は
+\[
+ P=\begin{pmatrix}
+ A&0&0&0\\
+ \beta&B&U&V\\
+ 0&0&C&D\\
+ 0&0&E&F
+ \end{pmatrix},\qquad AB(CF-DE)\ne0
+ \tag{QM4}
+\]
+に尽くされる。完全二十次元巡回核の自由座標を検証器の順に $v_0,\ldots,v_{19}$ とする。
+$cd$ への関係の制限は $(v_7,v_{12},0,0,0,0)$ である。
+両方零なら二生成元自由代数への商が生じるため排除される。
+$v_7=0,v_{12}\ne0$ の正規化チャートは、全原始 Pfaffian と $SS$ 可逆条件の
+有理イデアルが単位である。
+残る $v_7\ne0$ ではトップの倍率で $v_7=1$ とし、
+$a\mapsto a+\beta b$ が $v_{12}$ を $v_{12}+\beta v_7$ に移すことから $v_{12}=0$ とできる。
+
+\paragraph{二つのベクトルによる全候補帰着。}
+全原始有理所属計算は、上記チャートで $v_{13}=v_{19}=0$ を与える。
+\[
+ X=(v_1,v_2)^{\mathsf T},\qquad Y=(v_{10},v_{11})^{\mathsf T},\qquad
+ G=\begin{pmatrix}C&D\\E&F\end{pmatrix}
+\]
+とする。
+$\beta=0$ の変換後に $v_7=1$ へ戻すと、
+\[
+ X\longmapsto\frac A{\det G}GX,\qquad
+ Y\longmapsto\frac{B^2}{A\det G}GY.
+ \tag{QM5}
+\]
+$c,d$ に $b$ の倍数を加える変換は、この二ベクトルを変えない。
+従って二ベクトルの全軌道は、階数二で $(X,Y)=((1,0),(0,1))$、
+階数一で $(X,Y)=((1,0),0),(0,(1,0)),((1,0),(1,0))$、
+および階数零の五つに尽くされる。
+必要な独立倍率は(QM5)の二つの指標と $G$ の基底変更で取れる。
+両方非零で比例する場合の倍率調整には、代数閉体上の平方根だけを用いる。
+
+階数一の三チャートの原始有理イデアルは全て単位である。
+階数二では、$h\operatorname{Pf}(C_{SS})=1$ とすると
+\[
+\begin{gathered}
+ 8h^2+4h+1=0,\quad
+ v_{13}=v_{14}=v_{18}=v_{19}=0,\quad
+ v_{15}=4h,\quad v_{16}=-2h,\quad v_{17}=2,\\
+ v_6=(h-1/2)v_9,\quad v_4=-2hv_9,\quad v_3=4hv_8-2v_5,\\
+ v_0=2h-\bigl((4h-1)v_8-2v_5\bigr)v_9/2
+\end{gathered}
+\tag{QM6}
+\]
+となる。
+二値 $h=(-1\pm i)/4$ のそれぞれで、全三パラメータ $v_5,v_8,v_9$ を保った
+厳密有理関数体上の三次商次元は二十一である。
+元の全行を零化する商写像と自由座標の単位行列を検証したため、
+元の多項式三次行列の階数は全特殊化で四十三以下となる。
+従って全値で $\dim A_3\ge21>20$ となり、この場合も排除される。
+これらの必要性と単位判定は、元の全八次 Pfaffian から十の厳密有理チャートとして再生成した。
+
+\paragraph{階数零の対称形式と全境界。}
+以降 $X=Y=0$ とする。原始有理所属計算により
+\[
+ v_{13}=v_{19}=0,\quad v_{12}=0,\quad
+ 2v_{16}=v_{17}-2,\quad 2v_6=-v_9,\quad 2v_5=-v_8
+ \tag{QM7}
+\]
+および次の式を得る。
+\[
+\begin{gathered}
+ v_{15}^2+v_{17}^2-2v_{14}v_{18}+2v_{15}-2v_{17}=0,\\
+ v_9v_{15}+v_4v_{17}-(v_3+v_8)v_{18}=0,\\
+ v_4(v_{15}+2)+v_9(2-v_{17})+(v_8-v_3)v_{18}=0,\\
+ 2v_9v_{14}+v_3(v_{17}-v_{15}-2)-v_8(v_{15}+v_{17}+2)=0,\\
+ 2v_4v_{14}+v_3(2-v_{15}-v_{17})+v_8(v_{15}-v_{17}+2)=0.
+\end{gathered}\tag{QM8}
+\]
+\[
+ H=\begin{pmatrix}v_{14}&v_{15}\\v_{17}&v_{18}\end{pmatrix},\quad
+ u=(v_{15}-v_{17})/2,\quad S=(H+H^{\mathsf T})/2
+\]
+と置く。$G$ による変換は $H\mapsto GHG^{\mathsf T}/\det G$ である。
+従って $u$ と $\operatorname{rank}S$ は不変であり、(QM8)の第一式から
+\[
+ \det S=u(u+2),\qquad \det H=2u(u+1)
+\tag{QM9}
+\]
+となる。$u=-1$ の原始局所化イデアルは単位である。
+
+$u\ne0,-1$ なら $H$ は可逆である。
+$c\mapsto c+t b,d\mapsto d+s b$ により
+\[
+ (v_8,v_9)^{\mathsf T}\longmapsto
+ (v_8,v_9)^{\mathsf T}-H(t,s)^{\mathsf T}
+\]
+なので、両成分を零にできる。
+この後の(QM8)から $v_3=v_4=0$、さらに(QM7)から $v_5=v_6=0$ となる。
+残る $SS$ Pfaffian は $-2u(u+1)v_0$ なので $v_0\ne0$ である。
+$b$ の倍率により $v_0=1$ とできる。
+二変数対称形式 $S$ の全軌道を取ると、$u\ne-2$ では
+$S=\left(\begin{smallmatrix}0&m\\m&0\end{smallmatrix}\right)$、$m^2=-u(u+2)$ とできる。
+$u=-2$ では $S=0$ または $S=\operatorname{diag}(1,0)$ の二通りである。
+前者は以下の族の $r=-1$、後者は $J$ を与える。
+
+非退化対称形式の場合は、符号交換も含む有理パラメータを
+\[
+ p=\frac{(1+i)(r-1)(r+i)}{2r},\quad
+ q=\frac{(-1+i)(r-1)(r-i)}{2r}
+\tag{QM10}
+\]
+と取り、
+\[
+ v_0=v_7=1,\quad v_{15}=p,\quad
+ v_{16}=(q-2)/2,\quad v_{17}=q
+\tag{QM11}
+\]
+かつ他を零とする。
+ここでは $u=(r-1)^2/(2r)$、$m=i(r-1)(r+1)/(2r)$ であり、
+$u\ne0,-1$ は(QM1)の条件になる。
+逆向きは円錐曲線 $m^2+u(u+2)=0$ の通常の有理表示であり、
+$r=-1$ の $m=0,u=-2$ も含む。
+
+残る $u=0$ では $S$ の階数は零か一である。
+$S=0$ の原始局所化イデアルは単位である。
+階数一では $S=\operatorname{diag}(1,0)$ とでき、原始所属計算から
+\[
+\begin{gathered}
+ v_0=q_0,\quad v_3=q_9-q_8,\quad v_4=-q_9,\quad
+ v_5=-q_8/2,\quad v_6=-q_9/2,\\
+ v_7=1,\quad v_8=q_8,\quad v_9=q_9,\quad
+ v_{14}=1,\quad v_{16}=-1
+\end{gathered}\tag{QM12}
+\]
+で、他は零、$SS$ Pfaffian は $q_9^2\ne0$ となる。
+$c\mapsto c+q_8b$ で $q_8$ を零にした後の $v_0$ は $q_0+q_8q_9-q_8^2$ である。
+$d$ にその $1/(2q_9)$ 倍の $b$ を加えると $v_0=0$ となる。
+最後に対角倍率で $q_9=1$ とできる。これが $K$ の座標
+\[
+ v_3=1,\quad v_4=-1,\quad v_6=-1/2,\quad
+ v_7=v_9=v_{14}=1,\quad v_{16}=-1
+\tag{QM13}
+\]
+である。$J$ の座標は $v_0=v_7=v_{14}=1,v_{15}=-2,v_{17}=2$、他は零である。
+これで全候補を(QM2)の三表示に尽くした。
+
+\paragraph{全値の正則性。}
+各座標表示から原始六関係の空間が(QM2)に等しいことを、先頭六語の行列式とともに確認した。
+行列式の全因子は、族では $r(r-1)(r^2+1)$ の因子、孤立型では定数単位だけである。
+全四重なりの剰余は許容領域の係数環で恒等的に零であり、二次 PBW と全次数の所要 Hilbert 級数を得る。
+全 Schur 条件と全二百五十六巡回式も恒等的に成り立つ。
+一対三平坦化の階数四には次の一様な理由がある。
+もしその像が真部分空間 $W\subset V$ なら、スカラー巡回性によりトップの全位置が $W$ に入り、
+全関係の対称射影も $\operatorname{Sym}^2W$ に入る。
+しかし固定した $Q_{1,0}$ の二次式の対称行列の像は $V$ 全体を張るため、これは不可能である。
+二対二平坦化は可逆な $SS$ ブロックと全 Schur 条件から階数六である。
+従って二次双対の次元列 $(1,4,6,4,1)$ の全相補次数対合が完全となり、
+Koszul 双対性から全許容値の AS 正則性を得る。
+
+\paragraph{全同型と全自己同型。}
+標準形同士の同型は(QM4)から来る。
+混合行の比較で $\beta=0$ となり、$u$ と $\operatorname{rank}S$ は不変である。
+族では $u=(r+r^{-1}-2)/2$ なので、同型には $s=r$ または $r^{-1}$ が必要である。
+後者は $b\mapsto ib,c\leftrightarrow d,a\mapsto a$ により実現する。
+$J$ は $u=-2,\operatorname{rank}S=1$、$K$ は $u=0$ なので、族とも互いにも交わらない。
+
+族と $J$ では $H$ 可逆のため、零にした中間成分の比較から $U=V=0$ となる。
+$v_0=v_7=1$ の比較は $\det G=B^2$ を与える。
+$r\ne-1$ では $S$ の安定化条件が $G$ を対角に限定し、
+全自己同型は $\operatorname{diag}(A,B,C,B^2/C)$ である。
+$r=-1$ では $S=0$ なので、任意の $G$ で $\det G=B^2$ を満たせばよい。
+$G=B G_0$、$G_0\in\mathrm{SL}_2$ と一意に書けるので、群は $\mathbb G_m^2\times\mathrm{SL}_2$ となる。
+$J$ では $S=\operatorname{diag}(1,0)$ の安定化条件が
+$G=\left(\begin{smallmatrix}C&D\\0&C\end{smallmatrix}\right)$、$B=\epsilon C$、$\epsilon^2=1$ を与える。
+従って全自己同型は $a\mapsto Aa,b\mapsto\epsilon Cb,c\mapsto Cc,d\mapsto Dc+Cd$ である。
+
+$K$ でも $G$ は同じ上三角型であり、$v_9=1$ の比較から $B=C$ となる。
+残る $v_8=v_0=0$ の比較は $U=D$、$V=D/2+D^2/(2C)$ と同値である。
+従って全自己同型は
+\[
+ a\mapsto Aa,\quad b\mapsto Cb,\quad
+ c\mapsto Cc+Db,\quad
+ d\mapsto Cd+Dc+\left(\frac D2+\frac{D^2}{2C}\right)b.
+\]
+$D/C$ をパラメータとする部分の群積は加法であり、二つの独立な倍率と可換する。
+以上の全表示が原始トップを非零倍率まで保つことも全成分で検証済みである。
+これで(QM3)と全同型の必要十分性を得る。
+\end{proof}

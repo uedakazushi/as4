@@ -1,0 +1,15 @@
+   ? characteristic is too large(max is 2^29)
+Singular : signal 11 (v: 44100):
+current line:>>number cc=(k^2+3)/(2*k+1);<<
+Segment fault/Bus error occurred at 7f8d47204198 because of 10246 (r:1793812128)
+please inform the authors
+trying to restart...
+   ? error occurred in or before work/5991_parameter_coefficient_export_probe.sing line 4: `print("NUM="+string(numerator(cc)));`
+   ? `cc` is not defined
+   ? error occurred in or before work/5991_parameter_coefficient_export_probe.sing line 5: `print("DEN="+string(denominator(cc)));`
+   ? wrong type declaration. type 'help string;'
+   ? `cc` is not defined
+   ? error occurred in or before work/5991_parameter_coefficient_export_probe.sing line 6: `poly pp=cc*tau^2+(k-1)/(k+3);`
+   ? expected poly-expression. type 'help poly;'
+   ? `pp` is not defined
+   ? error occurred in or before work/5991_parameter_coefficient_export_probe.sing line 7: `whileif (!(pp!=0)) break;`

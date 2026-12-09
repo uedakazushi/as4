@@ -1,0 +1,106 @@
+\section{原始八乗根の三重固有値境界の非退化性}\label{sec:triple31-eighth-reduction}
+この節は半単純中山$\operatorname{diag}(a,a,a,-a)$、$a^4=-1$を扱う。
+二重固有値が二組ある既出の境界とは異なる。
+
+\begin{proposition}\label{prop:triple31-eighth-reduction}
+この境界の全対象には、三次テンソル$f\in U^{\otimes3}$と$g\in U$が存在して
+\begin{align*}
+ w={}&\sum f_{ijk}(tx_ix_jx_k-a x_ktx_ix_j+a^2x_jx_ktx_i-a^3x_ix_jx_kt)\\
+ &+g t^3+a t g t^2+a^2t^2g t+a^3t^3g
+\end{align*}
+と書ける。$f$の左右収縮はともに階数3である。
+その右巡回ねじりを$\theta$とすると
+\[
+ (\theta\otimes\id^2)\tau f=f,\qquad \theta g=-a^2g.
+\]
+右収縮$r_k=\sum_{i,j}f_{ijk}x_ix_j$を使えば、全関係は
+\begin{equation}\label{eq:triple31-eighth-presentation}
+ r_k=a^{-1}g_k t^2\quad(k=1,2,3),\qquad
+ tu=a\theta^{-1}(u)t\quad(u\in U)
+\end{equation}
+である。特に$t$は正規元である。
+$g=0$の部分では$t$は両側正則であり、前節までの三次元AS正則代数への帰着が成立する。
+$g\ne0$の部分について、この命題だけから$t$の正則性や$A/(t)$のAS正則性は結論しない。
+\end{proposition}
+
+\begin{proof}
+重みと巡回式から候補は表示した27個の$f$係数と3個の$g$係数で尽くされる。
+$R_{ij,k}=f_{ijk}$、$L_{ij,k}=f_{kij}$とし、偶空間を$U^2\oplus kt^2$、
+奇空間を$Ut\oplus tU$とする。flatteningの非零ブロックは
+\[
+ M=\begin{pmatrix}-a^3R&a^2L\\a^2g^T&a^3g^T\end{pmatrix},
+ \qquad M'=a^{-2}M^T.
+\]
+従って目標では$\operatorname{rank}M=3$である。
+$r=\operatorname{rank}[R\ L]\le3$と置く。
+$A/(t)$は三生成元、$r$個の二次関係で表示される。
+もし$r\le2$なら、表示から得る自由複体の初めの三項のHilbert恒等式から
+\[
+ (1-3s+rs^2)H_{A/(t)}(s)\ge1
+\]
+に$s=2/3$を代入すると、多項式増大の仮定に反する。
+左辺は1に二次関係間のsyzygy加群のHilbert級数を足したものである。
+実際、級数はこの点で収束する一方、左辺の第一因子は負である。
+従って$r=3$である。
+$M$の最終行は先行九行の線型結合なので、ある線型汎関数$q$が存在して
+\[
+ qR=a^3g^T,\qquad qL=ag^T
+\]
+となる。特に$g$は$f$の左右の外側支持空間$E_1,E_2$の両方に属する。
+
+$g=0$なら前節の指数増大商による議論がそのまま適用でき、両収縮は階数3である。
+以下では$g\ne0$とする。
+一方だけが階数3という場合は、前節の収縮補題で不可能である。
+両方不足し、$E_1+E_2\ne U$なら、それを含む平面を零にする商から
+$k\langle z,t\rangle/(t^2)$へ全射がある。
+この代数は二語$zzz,ztz$の任意の連結を異なる正規語として持つので、指数増大し矛盾する。
+
+残る退化は$\dim E_1=\dim E_2=2$、$E_1+E_2=U$だけである。
+基底を$E_1=kx+ky$、$E_2=ky+kz$、$g=y$と選ぶ。
+混合関係空間$T$は$\Span(yt,zt,tx,ty)$の三次元超平面であり、$yt+a ty$を含む。
+その定義汎関数を$\lambda(yt-a^{-1}ty)+\mu zt+\xi tx$と書く。
+$\lambda=0$なら、両射影が階数2であることから$\mu\xi\ne0$で、$yt,ty$が実際の関係となる。
+これは二つの文字の関係閉路を生み、有限Koszul双対に反する。
+$\lambda\ne0$なら$x,z$へ$y$の倍を足すことで$\mu=\xi=0$とでき、
+\[
+ T=\Span(zt,tx,yt+a ty)
+\]
+となる。
+
+このとき$f\in\Span(x,y)\otimes U\otimes\Span(y,z)$と混合関係の係数を比較すると
+\[
+ f=Axxz+Bxzz+Cxyz+D xzy-a^2D yxz
+\]
+で尽くされ、射影階数2から$D\ne0$である。
+ところが$ztx\in(R_A\otimes A_1)\cap(A_1\otimes R_A)=W_3(A)$である。
+さらに$w$の四つの左一次収縮も$W_3(A)$に入る。
+この四ベクトルと$ztx$について、語
+\[
+ zty,\quad ttt,\quad ytx,\quad yxz,\quad ztx
+\]
+を選んだ五次小行列式は$\pm D^3$である。
+従って$\dim W_3(A)\ge5$となり、目標の次元4に反する。
+これで退化の場合は全て排除された。
+
+両収縮が階数3なので$L=R\theta^T$となる一意的な$\theta$が存在し、
+巡回式と$\theta^{\otimes3}f=f$を得る。
+$qL=qR\theta^T$と上の二式から$\theta g=a^{-2}g=-a^2g$である。
+$M$の最初の三列から$r_k=a^{-1}g_k t^2$を得る。
+残る三列は、$\theta g=-a^2g$によりその同じ関係空間を張る。
+混合関係は$t\theta(u)-au t$であり、追加の$gt+a tg$はこの空間に既に含まれる。
+従って式\eqref{eq:triple31-eighth-presentation}が全六関係を与える。
+
+$\sigma=a\theta^{-1}$は純粋関係空間を保ち、$\sigma(g)=a^3g$である。
+$\kappa(r_k)=a^{-1}g_k$と置くと、$\sigma^{\otimes3}f=a^3f$から
+$\kappa\sigma^{\otimes2}=\kappa$が従う。
+よって$\sigma(t)=t$と拡張すれば、$\sigma$は表示した代数の自己同型となる。
+関係$tu=\sigma(u)t$により$tA=At$である。
+$g=0$ならこれは通常のskew polynomial拡大であり、前節と同じ自由基底と
+二重次数解消の議論から$t$の正則性と三次元基底代数のAS正則性を得る。
+\end{proof}
+
+\begin{remark}
+この命題は追加項$g\ne0$の正則部分と全同型をまだ分類していない。
+正規元を正則元と読み替えたり、$A/(t)$のHilbert級数を未証明のまま$(1-z)^{-3}$と置いたりしない。
+非半単純な中山行列を持つこの境界も別途必要である。
+\end{remark}

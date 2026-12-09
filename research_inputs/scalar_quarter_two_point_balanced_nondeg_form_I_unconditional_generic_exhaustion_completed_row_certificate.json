@@ -1,0 +1,112 @@
+{
+  "status": "PASS_BOUND_COMPLETE_GLOBAL_INTEGER_TWO_TARGET_ALL494_ROWS",
+  "timestamp": "2026-11-03T00:37:21.860788+00:00",
+  "native_report": {
+    "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+    "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+    "source_functions_per_target": 304,
+    "targets": 2,
+    "all_rows_checked": 494,
+    "records": [
+      {
+        "target_key": 1666,
+        "all_rows_checked": 494,
+        "integer_denominator_degrees": [
+          40,
+          26,
+          57
+        ],
+        "literal_path": "work/4690_global_integer_residual_verified.target0.literal.json.gz"
+      },
+      {
+        "target_key": 1667,
+        "all_rows_checked": 494,
+        "integer_denominator_degrees": [
+          40,
+          26,
+          55
+        ],
+        "literal_path": "work/4690_global_integer_residual_verified.target1.literal.json.gz"
+      }
+    ],
+    "seconds": 3562.12
+  },
+  "rational_proposal_sha256": "5a8a6ce4b0c57da5723b50ef665b390aea8cdedde486469f32330b6e59bc1ee4",
+  "selected_matrix_raw_sha256": "e5a8087041ce34575493ede9c4fa3382fb3a1b4851248267cf88a10fd16425d5",
+  "selected_matrix_canonical_digest": {
+    "canonical_sha256": "dbb6133c6ff9e6164d988e649f5111f3d74b40e7336d6054250ce459c4355391",
+    "sources": 304,
+    "targets": 2,
+    "all_rows": 494,
+    "target_keys": [
+      1666,
+      1667
+    ],
+    "integer_terms": 4324540
+  },
+  "integer_verifier_source_sha256": "614bbf292eeed3efbd0bf63caa1ce5f40f0be89755c2388ad38c6de422e058f2",
+  "executed_native_binary_sha256": "eb0ca8978b464c34d00f5f59aea403ea31357ef278d7a92f271d70544a1c6891",
+  "integer_literal_sha256": {
+    "work/4690_global_integer_residual_verified.target0.literal.json.gz": "2a0235f16329f3677469f14f5c977b7bb6f1c3fc76a6b0f37a0155c87450858f",
+    "work/4690_global_integer_residual_verified.target1.literal.json.gz": "dad4c4e038ae4f51f22d7e956cf22a9fb0dafbf8ee11622f723b740b8cd2be9a"
+  },
+  "fresh_source_audit": {
+    "status": "PASS_FRESH_ORIGINAL1665_SOURCES_AND_TARGETS_INVARIANT_DESCENT_AND_LITERAL304_BASIS_BRIDGE",
+    "original_sources": 1665,
+    "all_original_targets_checked": 3,
+    "descended_targets": [
+      1666,
+      1667
+    ],
+    "all_exported_coefficients_checked": 628990,
+    "nonzero_rational_column_scalings": 1667,
+    "all_global_N_mu6_weights_checked": true,
+    "all_source_and_target_Laurent_monomial_descent_checked": true,
+    "actual_selected_basis_columns_literal_equal_reference": 306,
+    "residual_source_columns": 837,
+    "residual_rows": 494,
+    "reflection_P_invariant": true,
+    "reflection_L2_to_L0_half": true,
+    "source_hashes": {
+      "work/3892_global_augmented_M4_data.json.gz": "82df8a8231e31626ff2fb99bc0b35bd6e68602d889bac61abaa73f9d6b846b45",
+      "work/4168_global_invariant_M4_ZZ.bin": "868dab7b6844d6653ec0adf167403d96a88ee0a501aa46028682b6ca06dee95c",
+      "work/4177_global_invariant_primitive_state.bin": "79a6166c81bffb5a799db0884cbaa91a5baffa8ef4f45136f339806ca2fa4549",
+      "work/4179_global_reconstruction_basis.bin": "e5a8087041ce34575493ede9c4fa3382fb3a1b4851248267cf88a10fd16425d5",
+      "work/4186_all828_pivots.txt": "79a25b6ae715c6945ba004653309a4bc5f32b22b0c31c32471fac2c797a0eef8"
+    },
+    "limitations": "Needs the independently fresh828 prefix comparison and all494 residual row identities; not by itself a membership proof.",
+    "seconds": 36.84546754998155
+  },
+  "fresh_all828_audit": {
+    "status": "PASS_FRESH_ALL828_QQ_PREFIX_EQUALS_REFERENCE_ALL837_SOURCES_AND_TWO_TARGETS",
+    "initial_sources": 1665,
+    "exact_QQ_monomial_pivots": 828,
+    "residual_sources": 837,
+    "targets": 2,
+    "residual_rows": 494,
+    "seconds": 268.401
+  },
+  "new_cache_free_export_comparison": {
+    "status": "PASS_FRESH_INTEGER_MATRIX_ALL_COEFFICIENTS_EQUAL_ORIGINAL_INPUT",
+    "kind": "original",
+    "paths": [
+      "work/4168_global_invariant_M4_ZZ.bin",
+      "work/4697_fresh_original_invariant_ZZ.bin"
+    ],
+    "columns": 1667,
+    "column_rows": 382875,
+    "terms": 628990,
+    "seconds": 3.4161345020402223
+  },
+  "new_direct_selected_export": {
+    "status": "PASS_FRESH_ALL828_QQ_PREFIX_EXPORTED_SELECTED304_SOURCES_AND_TWO_TARGETS",
+    "initial_sources": 1665,
+    "exact_QQ_monomial_pivots": 828,
+    "residual_sources": 837,
+    "selected_sources": 304,
+    "targets": 2,
+    "residual_rows": 494,
+    "seconds": 337.59
+  },
+  "scope": "This record binds a completed long exact integer residual run. Generic original membership additionally needs fresh original sources, invertible Laurent descent and characteristic-zero prefix replay; permanent composition verifier performs those."
+}

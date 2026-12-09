@@ -1,0 +1,36 @@
+{
+  "status": "EXPLICIT_RESOURCE_BUDGET_CHANGE_FOR_MEASURED_COMPRESSION_COST_NOT_MATH_CHANGE",
+  "previous_verified_input_raw_sha256": "31da5af7a6183b482335ad7746c2b6eb59f829ac37ba7cd16dfded021d76e18f",
+  "previous_failure": "WIP_STREAM_BATCH_TIME_GUARD after at least 500/682 columns, old budget60+180sec",
+  "measured_progress": [
+    {
+      "columns": 100,
+      "seconds": 75.5557
+    },
+    {
+      "columns": 200,
+      "seconds": 100.552
+    },
+    {
+      "columns": 300,
+      "seconds": 132.184
+    },
+    {
+      "columns": 400,
+      "seconds": 181.245
+    },
+    {
+      "columns": 500,
+      "seconds": 224.757
+    }
+  ],
+  "previous_partial_compressed_bytes": 899392548,
+  "new_explicit_pool_budget_seconds": 180,
+  "new_native_stream_budget_seconds": 360,
+  "new_external_per_call_timeout_seconds": 450,
+  "physical_compressed_limit_bytes": 1610612736,
+  "logical_RAW_limit_bytes": 3221225472,
+  "NN_60M_RSS_768MiB_unchanged": true,
+  "parent_unchanged": true,
+  "utc": "2026-11-07T02:15:49.119434+00:00"
+}

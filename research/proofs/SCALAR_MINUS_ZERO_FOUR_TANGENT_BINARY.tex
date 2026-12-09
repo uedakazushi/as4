@@ -1,0 +1,98 @@
+\section{負恒等・混合階数四の半単純型で二元積核に重根のある全対象}
+\label{sec:scalar-minus-zero-four-tangent-binary}
+$\nu=-I, R\cap\bigwedge^2V=0$ で反転奇作用素が二平面 $U,W$ の直和とする。
+$U^2=W^2=Z$ は二次元とし、少なくとも一方の積核は二重因子とする。
+この全体の通常同型類は二つの交わらない $k\setminus\{0,1,-1\}$ である。
+一方だけが重根の曲線で全自己同型群は $\mathbb G_m\times\mu_4$、
+両方が重根の曲線で $\mathbb G_m^2$ であり、各々の単冪元は恒等のみである。
+
+\paragraph{二元積とトップ}
+$U=(a,b),W=(c,d)$ とし、平面内の積は可換である。二曲線の係数を次で定める。
+一重根と重根の組 $(\mathrm t,\mathrm s)$ では
+\[
+ a^2=cd=0,\quad ab=c^2+d^2,\quad b^2=c^2-d^2 .
+\]
+$g$ を $(c^2,d^2)$ 上の $\operatorname{diag}(1,-1)$ とする。
+両重根の組 $(\mathrm t,\mathrm t)$ では
+\[
+      a^2=c^2=0,\qquad ab=d^2=p,\qquad cd=b^2=q ,
+\]
+$g$ を $(p,q)$ 上の隣接行列 $\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ とする。
+内部の四次はこれらの積と $g$ で定め、三対一の係数は全て零。
+$u,v$ を各平面の文字とし、$C_{ij,kl}=g(u_i u_k,v_j v_l)$ を隣接係数とする。
+混合交互語の行列 $K_{ij,kl}=\Phi(u_i v_j u_k v_l)$ は、
+$e=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right),J=e\otimes e$ として
+$K=H+\lambda J$ である。$r\notin\{0,1,-1\}$、$\lambda^2=r^2-1$ とし、順に
+\[
+ H_{\mathrm{ts}}=\begin{pmatrix}0&0&-r&0\\0&0&0&r\\-r&0&-1/r&0\\0&r&0&-1/r\end{pmatrix},
+ \qquad H_{\mathrm{tt}}=\begin{pmatrix}0&0&0&r\\0&0&r&0\\0&r&0&0\\r&0&0&1/r\end{pmatrix}.
+\]
+元代数の六関係はこの四次の収縮行空間である。
+
+\paragraph{中心配置の必要性}
+まず $a^2=0, p=ab, q=b^2$ とする。$pa=0,qa=pb$。
+他方が平方自由で、その因子平方軸の一本が $kp$ なら、尺度変更と $b$ の $a$ 方向への変更により
+$c^2=p,d^2=q,cd=0$ とできる。このとき $p^2=pq=0$、$pd=0$、
+$\operatorname{tr}(pbc)=\operatorname{tr}(qac)=0$ から $p$ が全二次積に直交する。
+従って二軸とも $kp$ と異なり、$c,d$ の拡縮と $a,b$ の三角変更で
+$ab=c^2+d^2,b^2=c^2-d^2$ とできる。
+$pa=0,qa=pb,cd=0$ を $a,b$ と $c,d$ の混合積のトレースに順に用いると
+$Z$ は全混合積に直交する。具体的に $pa=0$ を $c,d$ と対合して
+$\operatorname{tr}(ac^3)=\operatorname{tr}(ad^3)=0$、
+$qa=pb$ を同様に対合して $b$ でも同じ消滅を得る。
+$c^2\perp d^2$ と $p^2=0$ より $g$ は $\operatorname{diag}(z,-z)$、
+完全対合により $z\ne0$。トップの尺度で $z=1$ にできる。
+
+他方も重根で $c^2=0$ とする。$kab\ne kcd$ なら $b,d$ にそれぞれ $a,c$ を加え
+尺度を選んで $(\mathrm t,\mathrm t)$ の表示にできる。
+ここでは $pa=qc=0,qa=pb,pc=qd$ である。従って $p,q$ と三対一を作る対合は全て零である。
+例えば $\operatorname{tr}(pbd)=\operatorname{tr}(qad)=\operatorname{tr}(pca)=0$。
+$p^2=q^2=0$ と完全対合により $g(p,q)\ne0$ を一とする。
+残る一致 $kab=kcd$ は節\ref{sec:scalar-minus-zero-four-double-axes}で全排除する。
+
+\paragraph{Schur 方程式}
+$C$ はそれぞれ
+\[
+ \begin{pmatrix}0&0&1&0\\0&0&0&-1\\1&0&1&0\\0&-1&0&1\end{pmatrix},
+ \quad \begin{pmatrix}0&0&0&1\\0&0&1&0\\0&1&0&0\\1&0&0&1\end{pmatrix}
+\]
+である。既出の $L=JH,N=JC$ の条件は $[L,N]=0,L^2=N^2+\lambda^2 I$。
+$N^2-I$ は $(\mathrm t,\mathrm s)$ で $2E_{12}\otimes D$、
+$(\mathrm t,\mathrm t)$ で $2E_{12}\otimes E_{12}$、$D=\operatorname{diag}(1,-1)$。
+$L$ の二次小行列式と Lie 括弧の恒等式から、最初の因子では $D,E_{12}$、
+第二因子では順に $E_{12},E_{21}$ と $D,E_{12}$ の二基底だけが残る。
+実際各括弧の一方向を定める二平面は
+$\bigwedge^2\mathfrak{sl}_2\simeq\mathfrak{sl}_2$ から一意である。
+$L$ の各二行二列の係数を順に $r,s,t,u$ とすると、
+一つ目では $s=r,u=-t,r^2=1+\lambda^2,rt=-1$。
+二つ目では $s=t=0,r^2=1+\lambda^2,ru=1$ で上の $H$ を得る。
+奇成分により $\lambda\ne0$。
+
+\paragraph{全閉値の Koszul 性}
+$x=r+\lambda$ とすれば $r=(x+x^{-1})/2,\ \lambda=(x-x^{-1})/2$。
+\path{code/verify_scalar_minus_zero_four_tangent_binary.py} は各曲線の全収縮を作り、
+$E$ の Hilbert 関数 $(1,4,6,4,1)$ と対称収縮階数六を検算する。
+直前各節の生成左イデアルとコロンの記法 $(m,m',j,n)$ で、$(\mathrm t,\mathrm s)$ の全閉値では
+\[
+ (1,0,a,1),(4,0,c,8),(8,0,d,4),(5,1,c,9),(9,1,d,5),
+ (13,5,d,13),(15,13,b,15)
+\]
+が成立する。$(\mathrm t,\mathrm t)$ の全閉値では
+$(1,0,a,1),(5,1,c,5),(7,5,b,7),(15,7,d,15)$ だけで足りる。
+元四次の指定した終文字での収縮により各イデアルの全次数の次元と
+全一次コロン包含を検査し、その次元差で等号を得る。使った全ピボットの分子と分母は
+定数と $x,x-1,x+1,x^2+1$ の積であり、除いた値はちょうど $r\lambda=0$ である。
+従って全表示で Koszul filtration を持つ二次 Frobenius 双対を得て、正則性が従う。
+
+\paragraph{通常同型と全群}
+平面と各二元積核は内在的である。$(\mathrm t,\mathrm s)$ では平面の交換はなく、
+$c,d$ の順序を保つ変換は $(a,b)\mapsto\beta(a,b),\ c\mapsto\epsilon\beta c,d\mapsto\eta\beta d$
+で尽きる（$\epsilon^2=\eta^2=1$）。実際 $kp=k(c^2+d^2)$ の保存が二つの平方尺度を等しくし、
+$b^2=c^2-d^2$ の比較が三角ずれを消す。$r$ は固定され、$\lambda\mapsto\epsilon\eta\lambda$。
+軸交換を伴う $\sigma:(a,b,c,d)\mapsto(-ia,ib,d,c)$ は全トップを $-1$ 倍し、全係数で自己同型となる。
+従って二つの $\lambda$ は同型で、自己同型群は共通スカラーと位数四の $\sigma$ が生成する直積である。
+$(\mathrm t,\mathrm t)$ の平面順序を保つものは
+$(a,b,c,d)\mapsto(\delta^2\beta^{-1}a,\beta b,\beta^2\delta^{-1}c,\delta d)$ だけで、
+$ab=d^2,cd=b^2$ により三角ずれは消える。これらは全 $r,\lambda$ を保つ。
+同時交換 $(a,c)(b,d)$ は $r$ を保ち $\lambda$ を反転する。従ってここでも $r$ のみが完全不変量で、
+全自己同型は二次元トーラスである。

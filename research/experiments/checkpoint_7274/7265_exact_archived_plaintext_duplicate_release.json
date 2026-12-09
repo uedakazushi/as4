@@ -1,0 +1,33 @@
+{
+  "status": "EXACT_DUPLICATE_UNPINNED_PLAINTEXT_COPIES_REMOVED_AFTER_FULL_ARCHIVE_DECOMPRESSION_SHA_MATCH",
+  "time_utc": "2026-11-06T01:53:16.919476+00:00",
+  "records": [
+    {
+      "original": "work/7218_actual_seven_source_frame.json",
+      "canonical_archive": "research/experiments/checkpoint_7231/7218_actual_seven_source_frame.json.gz",
+      "bytes": 13357455,
+      "raw_sha256": "b0da2711e5e2453805258ec09e07c10ae96b446567d9810b3fa9fb061e35206e",
+      "archive_compressed_sha256": "915c5a145bf65de8d69d7533b605173cfbf65bf7752d7ebe22873a293f7958fa",
+      "regeneration": "gzip-decompress canonical archive byte-for-byte into original path"
+    },
+    {
+      "original": "work/7258_onboarding_export_regeneration_manifest.json",
+      "canonical_archive": "research/experiments/checkpoint_7260/7258_onboarding_export_regeneration_manifest.json.gz",
+      "bytes": 6275339,
+      "raw_sha256": "bb8846b3640351ff05839bc1c59fb593b53aee7a9d223a149f4021f6af2afc5e",
+      "archive_compressed_sha256": "8c07a232e4c2bfcc7c9a0fb35eb9d3d5a4ae03ec14da72d5b20d85e3791c14df",
+      "regeneration": "gzip-decompress canonical archive byte-for-byte into original path"
+    },
+    {
+      "original": "work/7200_actual_R15_child_finite_matrix.json",
+      "canonical_archive": "research/experiments/checkpoint_7204/7200_actual_R15_child_finite_matrix.json.gz",
+      "bytes": 1884814,
+      "raw_sha256": "ff829c362978b110aceb2c3735800a776ec221c6e27ffe025362dfc7198d2a3b",
+      "archive_compressed_sha256": "2ea1a205f4942ac72ce608b2e13d807c7c12e57a4557c60cde12800fb0066717",
+      "regeneration": "gzip-decompress canonical archive byte-for-byte into original path"
+    }
+  ],
+  "total_bytes_unlinked": 21517608,
+  "formal_fixed_inputs_unchanged": true,
+  "current_primary_and_candidate_matrices_retained": true
+}

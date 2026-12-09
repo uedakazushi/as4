@@ -1,0 +1,284 @@
+\section{二重根の階数零層と元の二つのPfaffianによる排除}
+\label{sec:first-I-double-root-rank-zero}
+本節は、有限三次被覆による十五必要式の表示から、二重根側の階数零層を完全に切り出す。
+この層では十本の一次条件の階数は八であり、残る十五必要式は四変数の三つの小行列式になる。
+さらに元の主Pfaffianを反転したチャートでは、元の二つの $8\times8$ 主小行列のPfaffianだけでこの層を排除できる。
+全体分類や、二重根側の階数二層の排除を述べる結果ではない。
+
+\subsection{係数域と元のPfaffianの指定}
+\[
+ \kappa=r^3,\quad x=r^2+2r^{-1},\quad y=2r+r^{-2},\quad s=r^{-2},
+ \qquad f=(h-r)^2(h-s)
+\]
+と置く。階数計算の係数環と、排除の係数環を区別して
+\[
+ R_0=\mathbb Q[r,r^{-1},t,((\kappa+2)(2\kappa+1))^{-1}],\qquad
+ R=R_0[((\kappa-1)(t^2-4))^{-1}]
+ \tag{RZ1}\label{eq:rz-rings}
+\]
+とする。$xy\ne0$ は既存の有限三次降下の係数域であり、
+$\kappa\ne1$ は二つの根 $r,s$ の分離、$t^2\ne4$ は第一形式の条件に対応する。
+$t$ 自身は反転しない。
+
+$\mathcal A(h,\mathbf v)$ は定理\ref{thm:fcd-exact-Q15}の五次交代行列とする。
+元の巡回核の $66\times12$ 係数行列を $N$ とし、十二次交代行列を
+\[
+ \Phi_{ij}=\sum_{q=0}^{11}N_{(i,j),q}v_q\quad(i<j),\qquad
+ \Phi_{ji}=-\Phi_{ij}
+\]
+で定義する。行 $(i,j)$ は $0\le i<j\le11$ の辞書式順序である。
+$N$ は既存の入力の \texttt{global\_kernel\_numerator} をそのまま用いる。
+その入力に併記された構成済みAS族の追加方程式や座標制限は用いない。
+以下の添字は全て \textbf{$0$ 始まり} であり、指定した順にPfaffianを取る。
+\[
+ \begin{aligned}
+ P&=\operatorname{Pf}\Phi_{[0,1,2,3,4,5]},\\
+ F_1&=\operatorname{Pf}\Phi_{[0,1,2,3,4,5,7,10]},\\
+ F_2&=\operatorname{Pf}\Phi_{[0,1,2,3,4,5,6,7]}.
+ \end{aligned}
+ \tag{RZ2}\label{eq:rz-original-Pfaffians}
+\]
+通常の $1$ 始まりの添字なら、それぞれ
+$[1,2,3,4,5,6]$、$[1,2,3,4,5,6,8,11]$、$[1,2,3,4,5,6,7,8]$ である。
+
+\begin{theorem}[階数零層の局所イデアルは単位イデアル]
+\label{thm:rz-selected-P-exclusion}
+$R[\mathbf v,P^{-1}]$ において
+\[
+ \bigl(\mathcal A(r,\mathbf v)_{ij}\ (i<j),\ Q_0,\ldots,Q_{14},\ F_1,F_2\bigr)=(1).
+ \tag{RZ3}\label{eq:rz-unit-ideal}
+\]
+従って、式\eqref{eq:rz-rings}の係数域の全ての幾何学的閉値で、
+元の全ての $8\times8$ 主小行列のPfaffianが零かつ $P\ne0$ である候補の二重根側行列は、階数零にならない。
+既存の元必要式の必要性と組み合わせると、その階数は正確に二である。
+\end{theorem}
+証明は以下の明示的な核表示、三成分への分解、二つの元Pfaffian恒等式による。
+式\eqref{eq:rz-unit-ideal}は閉点での非存在より強いスキーム的主張である。
+その証明に用いる有限恒等式と、成分の交わり・忠実平坦降下の議論を区別する。
+
+\subsection{十本の一次式の階数八と自由四次元の核}
+\begin{proposition}[階数零の全座標]
+\label{prop:rz-free-kernel}
+$R_0$ 上で、$\mathcal A(r,\mathbf v)=0$ の十本の一次式の係数行列は階数八である。
+その核は、四つの自由座標 $a,b,c,z$ による次の表示で与えられる。
+\[
+\begin{aligned}
+ v_0={}&-2\kappa t a-\kappa t b+2(\kappa-1)c-\tfrac12\kappa t^2z,\\
+ rv_1={}&2a+2b-(\kappa+1)tz,\\
+ rv_2={}&(\kappa+2)ta+(1-\kappa)tb+(2-2\kappa-t^2)c-\tfrac12(\kappa+1)t^2z,\\
+ r^2v_3={}&(1+4\kappa)a+b-\kappa tc-\tfrac12(1+2\kappa)tz,\\
+ v_4={}&a+b-\tfrac12tz,\qquad v_5=rz,\\
+ v_6={}&r\bigl(a-\tfrac12tc+\tfrac12tz\bigr),\\
+ v_7={}&\kappa ta+\tfrac12\kappa tb-\kappa c+\bigl(1+\tfrac14\kappa t^2\bigr)z,\\
+ rv_8={}&-a+tc+\tfrac12\kappa tz,\\
+ rv_9={}&\tfrac12\kappa ta+\tfrac12(\kappa+1)tb+
+            \bigl(-1-\kappa+\tfrac12t^2\bigr)c+
+            \bigl(1+\tfrac14(\kappa-1)t^2\bigr)z,\\
+ r^2v_{10}={}&-ta+tb+2(\kappa-1+t^2)c-\tfrac12t^2z,\\
+ \kappa v_{11}={}&-3\kappa a+(1+\kappa)b+(1+3\kappa)tc-\tfrac12(1+\kappa)tz.
+\end{aligned}
+ \tag{RZ4}\label{eq:rz-kernel}
+\]
+核表示には $r$ 以外の変数分母がない。特に $t=0$ や $\kappa=1$ を除いていない。
+\end{proposition}
+\begin{proof}
+上三角成分を $(01,02,03,04,12,13,14,23,24,34)$ の順に並べ、各行を順に
+\[
+ x/3,\ 2x/3,\ 2xy/5,\ 2x/5,\ 1/3,\ y/85,\ 1/10,\ 2y/85,\ 1/5,\ 3y/425
+\]
+で割った行列を $M$ とする。これらは $R_0$ の単元である。
+列 $0$ を「列 $0+(rt/4)$ 列 $6$」へ変える単元列操作の後、行
+$[1,0,2,3,8,4,7,6]$、列 $[3,1,9,8,2,10,11,0]$ が作る小行列式は
+\[
+ \det M_{\mathrm{sel}}=2176r^{10}\in R_0^\times.
+ \tag{RZ5}\label{eq:rz-minor}
+\]
+式\eqref{eq:rz-kernel}の係数行列を $V$ とすると、$MV=0$ が正確に成立する。
+さらに核の座標は
+\[
+ \begin{aligned}
+ z&=v_5/r,\qquad a=v_6/r-tv_0/4-tv_7/2,\\
+ b&=v_4+tz/2-a,\\
+ c&=-v_7/\kappa+ta+tb/2+(\kappa^{-1}+t^2/4)z
+ \end{aligned}
+ \tag{RZ6}\label{eq:rz-recovery}
+\]
+により回復できる。対応する行列 $L$ について $LV=I_4$ も直接確認する。
+
+単元小行列から階数は少なくとも八であり、四本の独立な核ベクトルから高々八である。
+$V$ の像は直和因子である。
+$\ker M$ の元から $VL$ による成分を引いた差は、$\ker L$ に属する階数零の部分加群に入る。
+$R_0$ は整域であり、この部分加群は自由加群の部分加群なので零である。
+従って表示した四本が核全体を張る。
+また選択した八行以外の行は、単元小行列を用いてその八行の線形結合となる。
+よってこの行簡約と核表示は任意の基底変更後にも成立する。
+
+ここで用いた小行列式、$MV=0$、$LV=I_4$ は全て
+$\mathbb Q[r^{\pm1},t]$ の正確演算で検算する。有限点の階数比較ではない。
+\end{proof}
+
+\subsection{単根側は三本の直線の鎖になる}
+\begin{proposition}[階数零層の十五必要式の正規形]
+\label{prop:rz-three-lines}
+$R$ 上で、式\eqref{eq:rz-kernel}の核上に十五必要式を制限する。
+\[
+ d=\frac{4-t^2}{4}z+\frac t2b+\frac{4-t^2}{2(\kappa-1)}c
+ \tag{RZ7}\label{eq:rz-new-d}
+\]
+と置くと、$a,b,c,d$ は核の座標系であり、制限イデアルは
+\[
+ J=(ad-bc,\ a^2-tac+c^2,\ ab-tbc+cd)
+   =I_2\begin{pmatrix}a&b&c\\c&d&-a+tc\end{pmatrix}
+ \tag{RZ8}\label{eq:rz-canonical-ideal}
+\]
+となる。
+\end{proposition}
+\begin{proof}
+二重根の係数降下により、核上では $Q_i$ のイデアルは
+$\mathcal A(s,\mathbf v)$ の五つのPfaffianのイデアルと一致する。
+実際、$\mathcal A(r)=0$ なら二重根側の値と一次微分のPfaffian条件は自動的に零である。
+
+$D_0=\operatorname{diag}(x^{-1},1,1,y^{-1},1)$ と置き、核に制限した行列
+$(\kappa-1)^{-1}D_0^{\mathsf T}\mathcal A(s)D_0$ に
+\[
+ G=I-\frac{t}{8r}E_{01}+\frac{t}{2r^2}E_{02}
+       -\frac{57}{85r}E_{03}-\frac56E_{41},\qquad\det G=1
+\]
+で合同変換を施す。その $[1,2,3]\times[1,2,3]$ ブロックは恒等的に零になる。
+従って五つのPfaffianのイデアルは、行 $[0,4]$、列 $[1,2,3]$ の
+ $2\times3$ 行列の三つの小行列式で生成される。
+
+この $2\times3$ 行列の三列を $3r/2,3r^2/8,5r^4/4$ 倍し、第二行を
+$(20r/3)$ 第二行 $+3t$ 第一行へ変える。
+さらに第一列から第二列を引き、第三列を $2\kappa$ で割り、第二行を $\kappa/2$ 倍すると
+\[
+ \begin{pmatrix}
+ a&b&c\\
+ 2(\kappa-1)c&
+ (\kappa-1)tb+(4-t^2)c+\tfrac12(\kappa-1)(4-t^2)z&
+ 2(\kappa-1)(-a+tc)
+ \end{pmatrix}
+\]
+を得る。全行列成分の恒等式を直接検算する。
+これらは全て単元による行・列操作である。
+第二行を $2(\kappa-1)$ で割り式\eqref{eq:rz-new-d}を用いると式\eqref{eq:rz-canonical-ideal}になる。
+$z\mapsto d$ の係数 $(4-t^2)/4$ は単元なので、座標変更も可逆である。
+\end{proof}
+
+$R'=R[\ell]/(\ell^2-t\ell+1)$ と置く。
+これは階数二の有限自由、従って忠実平坦な $R$ 代数である。
+判別式 $t^2-4$ を反転しているのでエタールでもあり、
+$\ell$、$\ell-\ell^{-1}$、$\ell^2-1$ は全て単元である。
+$\mu=\ell^{-1}$ とすると、$R'[a,b,c,d]$ において
+\[
+ J=(a,c)\ \cap\ (c-\ell a,d-\ell b)\ \cap\ (c-\mu a,d-\mu b).
+ \tag{RZ9}\label{eq:rz-three-components}
+\]
+これは根基を取った一致ではなく、イデアルそのものの一致である。
+実際
+$F=c-\ell a$、$G_1=c-\mu a$、$M_1=d-\ell b$、$N_1=d-\mu b$
+は可逆な線形座標系であり、三つの生成元は
+\[
+ J=(FG_1,FN_1,G_1M_1)
+   =(F,G_1)\cap(F,M_1)\cap(G_1,N_1)
+\]
+に変わる。後者は単項式イデアルの直接計算である。
+各幾何学的閉ファイバーでは、射影化は中央直線と二本の外側直線の鎖である。
+中央直線は二本の外側直線と別々の一点で交わり、外側二本は交わらない。
+
+\subsection{元の主Pfaffianと二つの主小行列のPfaffian}
+中央成分 $a=c=0$ では、式\eqref{eq:rz-kernel}へ代入した元の $P$ は恒等的に零である。
+従ってこの成分は $P$ の反転により消える。
+
+外側成分 $c=\ell a,d=\ell b$ では、
+\[
+ K=\kappa=r^3,\qquad \Lambda=\ell^2-1,\qquad H=\ell^2-K,
+ \qquad \rho=(K-1)\Lambda
+\]
+と置き、自由な斉次座標 $A,B$ によって
+\[
+ \begin{aligned}
+ a&=\rho A,& b&=\rho B,& c&=\ell\rho A,\\
+ z&=-2\ell \Lambda A-2\ell(K-1)B,& t&=\ell+\ell^{-1}
+ \end{aligned}
+ \tag{RZ10}\label{eq:rz-outer-parameterization}
+\]
+と表す。$\rho$ は単元であり、これは成分全体の座標表示である。
+元の $\Phi$ から直接Pfaffianを展開すると
+\[
+ \begin{aligned}
+ P={}&r^{-3}\ell^{-2}(K-1)^3\Lambda^4H^3A^2(\Lambda A-4B),\\
+ F_1={}&-2r^{-4}\ell^{-1}(K-1)^4\Lambda^5H^3A^3
+                 \bigl(\Lambda A+2(K-1)B\bigr)
+ \end{aligned}
+ \tag{RZ11}\label{eq:rz-P-F1}
+\]
+を得る。さらに
+\[
+ U=r^{-2}\ell^{-2}(K-1)^2\Lambda^5H^3
+\]
+とすると、二つ目の元Pfaffianは
+\[
+ F_2=UA^2\left\{-\frac{K^2+7}{2}\Lambda^2A^2
+                +(K-1)(K-9)\Lambda AB-4(K-1)^2B^2\right\}
+ \tag{RZ12}\label{eq:rz-F2}
+\]
+である。従って短い恒等式
+\[
+ \boxed{
+ F_2+\frac{r^4}{2}\Lambda^2AP
+ =-UA^2\bigl(\Lambda A+2(K-1)B\bigr)
+         \left(\frac{K+7}{2}\Lambda A+2(K-1)B\right)
+ }
+ \tag{RZ13}\label{eq:rz-unit-identity}
+\]
+が成立する。式\eqref{eq:rz-P-F1}--\eqref{eq:rz-F2}は、元の $N$ の成分から独立に計算し、
+斉次二変数の全係数、計十四個の $\mathbb Q[r^{\pm1},\ell^{\pm1}]$ 恒等式として検査する。
+式\eqref{eq:rz-unit-identity}はその展開の一致として検査する。
+
+\begin{proof}[定理\ref{thm:rz-selected-P-exclusion}の証明]
+まず忠実平坦な $R'$ 上で考える。
+中央成分では $P=0$ なので、$P$ を反転した環は零環になる。
+外側成分では、$r,\ell,K-1,\Lambda$ は既に係数環の単元である。
+$P$ が単元なら、式\eqref{eq:rz-P-F1}の積の各因子から
+$A$、$H$、$\Lambda A-4B$ も単元となる。
+従って $F_1$ の式の括弧以外の因子は単元であり、$F_1=0$ は
+$\Lambda A+2(K-1)B=0$ を与える。
+これと $F_2=0$ を式\eqref{eq:rz-unit-identity}へ入れると
+$(r^4/2)\Lambda^2AP=0$ となる。しかし左辺の全因子は単元である。
+従って外側成分でも局所イデアルは単位イデアルである。
+もう一方の外側成分については、$R'/R$ の自己同型 $\ell\mapsto\ell^{-1}$ を適用すればよい。
+$H$ や $K+1$ を新たに係数域から除く必要はない。
+
+最後に三成分を合わせる。
+式\eqref{eq:rz-three-components}を $J=I_0\cap I_+\cap I_-$ と書く。
+三つの成分のそれぞれで追加条件が単位イデアルとなるなら、
+各 $I_i$ から取った元で追加条件を法として一になるものが存在する。
+それら三元の積は $I_0I_+I_-\subset J$ に属し、なお追加条件を法として一である。
+従って成分の交わりについても単位イデアルとなる。
+これは閉点だけの議論ではなく、任意の可換係数環におけるイデアルの議論である。
+$R'$ は $R$ 上忠実平坦なので、この単位イデアル性は $R$ へ降下する。
+
+元の全ての $8\times8$ 主小行列のPfaffianが零かつ $P$ が単元である候補では、既存の必要性定理から $Q_i=0$ となる。
+本定理により二重根側の階数は零ではない。
+また係数Pfaffian表示によりその階数は高々二だから、幾何学的点で正確に二である。
+\end{proof}
+
+\paragraph{再現性と残る課題。}
+検算器は \path{code/verify_first_I_double_root_rank_zero.py}、
+証明書は \path{certificates/first_I_double_root_rank_zero.json} である。
+Python標準ライブラリのみを使用し、既存の数学ヘルパーを呼ばない。
+入力は先の有限三次降下の証明書と、元の $N$ を含む固定入力であり、全パスとSHA--256を証明書に記す。
+核の一成分と元の $N_{(0,1),0}$ を故意に変更した負例も拒否する。
+
+全閉点排除は式\eqref{eq:rz-unit-ideal}の帰結である。
+検算したのは明示的な行列・Pfaffian恒等式であり、単位イデアルの成分結合と忠実平坦降下は本文の証明に依存する。
+全成分を一度に扱う展開済みの巨大なB\'ezout係数ベクトルは作成していない。
+元の巡回核の完全性や $Q_i$ の全域必要性の古い証明書を、この検算で再実行したとは主張しない。
+
+本節の新しい経路で次に扱う課題は、二重根側の階数二層である。
+$xy=0$、三重根、$t^2=4$、$P=0$ の他チャートは本節の適用範囲外であり、
+既存の主張台帳・証明を参照する。本節で再監査していないことを、研究全体で未処理であることと同一視しない。
+本節の係数域の選択 $P\ne0$ チャートでは、残る候補を階数二層に限定できる。
+既存の一般点での排除から全閉値へ移る際にも、この階数零層を再度調べる必要はない。
+文献上の新規性と外部監査は未確認である。

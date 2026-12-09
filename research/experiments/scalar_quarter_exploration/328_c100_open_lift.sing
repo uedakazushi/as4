@@ -1,0 +1,1 @@
+< "work/328_c100_xi2_data.sing";ideal T=xi8*xi4,xi8*xi1,xi8*(xi7-xi8),xi8*(xi5+xi0*xi8);matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){if(W[aa,bb]!=0){write("work/328_c100_open_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}}quit;

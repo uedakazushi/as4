@@ -1,0 +1,133 @@
+\clearpage
+\section{直線に沿う対称平方を含まない二交換子射影の四候補}
+\label{sec:scalar-quarter-line-transverse-projections}
+\begin{theorem}\label{thm:scalar-quarter-line-transverse-projections}
+中山自己同型が $\pm iI$、実交換子次元が二であり、共通零点に直線を持つとする。
+その直線の定義一次式の二次元空間を $L$ とし、
+$U\cap\operatorname{Sym}^2L=0$ が成立すると仮定する。
+適当な生成元 $L=\langle a,b\rangle$ を選ぶと、対称射影 $U$ は次の四候補のいずれかになる。
+\[
+\begin{array}{c|l|c|c}
+ &U&\dim\operatorname{Syz}_1(U)&\text{全巡回核の次元}\\\hline
+\mathrm S&\langle ac,ad,bc,bd\rangle&4&7\\
+\mathrm T_3&\langle ac,ad,bc-a^2,bd\rangle&3&5\\
+\mathrm T_{21}&\langle ac,ad,bc-ab,bd\rangle&3&5\\
+\mathrm T_{111}&\langle ac,ad,bc-ab+b^2,bd\rangle&3&5
+\end{array}\tag{QL1}
+\]
+この表は必要な射影候補と全巡回解空間を与えるものであり、
+各候補内の全正則係数や代数同型類はまだ分類していない。
+$U\cap\operatorname{Sym}^2L\ne0$ の場合も本節には含めない。
+\end{theorem}
+
+\begin{proof}
+$V=L\oplus\langle c,d\rangle$ とする。
+仮定より $U$ の $L\otimes\langle c,d\rangle$ への射影は同型なので、
+一意な基底を
+\[
+ q_0=ac+f_0(a,b),\quad q_1=ad+f_1(a,b),\quad
+ q_2=bc+f_2(a,b),\quad q_3=bd+f_3(a,b)
+ \tag{QL2}
+\]
+と選べる。二つの二変数三次式を
+\[
+ F=bf_0-af_2,\qquad G=bf_1-af_3
+ \tag{QL3}
+\]
+と定める。$c,d$ への $a,b$ の一次式の加算は $F,G$ を変えない。
+逆に、同じ $F$ を持つ二組の差は $b\Delta f_0=a\Delta f_2$ を満たし、
+一意分解性から $\Delta f_0=a\ell,\Delta f_2=b\ell$ となる。
+$G$ についても同様なので、$F,G$ はこの加算変換を法とした完全な座標である。
+$L$ の基底変換は三次式の変数変換を与え、$\langle c,d\rangle$ の基底変換は二式の可逆な線型結合を与える。
+前者に伴う行列式の共通倍率は後者に吸収できる。
+
+次の等式が重要である。
+\[
+ \dim\operatorname{Syz}_1(U)=
+ \begin{cases}
+ 4,&F=G=0,\\
+ \deg\gcd(F,G),&(F,G)\ne(0,0).
+ \end{cases}\tag{QL4}
+\]
+これを全特殊値を含めて証明する。
+後者では、二式の基底と変数を選び、$F$ の $a^3$ 係数を一、$G$ の $a^3$ 係数を零にできる。
+$F$ が非零なので、$b=0$ をその零点から避けて選べることを使っている。
+加算変換後に
+\[
+\begin{aligned}
+ F&=a^3+f_1a^2b+f_2ab^2+f_3b^3,\\
+ G&=g_1a^2b+g_2ab^2+g_3b^3,\\
+ q_0&=ac+f_3b^2,&q_1&=ad+g_3b^2,\\
+ q_2&=bc-a^2-f_1ab-f_2b^2,&q_3&=bd-g_1ab-g_2b^2
+\end{aligned}\tag{QL5}
+\]
+と書く。ここでは $f_j,g_j$ は係数であり、(QL2)の二次式とは区別する。
+一般の一次シジジー $\sum l_jq_j=0$ の $c^2,cd,d^2$ 係数、続いて $c,d$ 係数を比較し、
+残る $a^3$ 係数を比較すると、全候補は三定数 $u,v,\beta$ により
+\[
+\begin{aligned}
+ l_0&=-vg_1b+ud,\\
+ l_1&=va+vf_1b+\beta b-uc,\\
+ l_2&=(ug_3-vg_2)b+vd,\\
+ l_3&=(vf_2-uf_3)b-\beta a-vc
+\end{aligned}\tag{QL6}
+\]
+と書ける。
+$X=a/b$、$\widehat F=X^3+f_1X^2+f_2X+f_3$、
+$\widehat G=g_1X^2+g_2X+g_3$ と置くと、残る条件は
+\[
+ \widehat F\mid
+ \bigl(-u(X^2+f_1X+f_2)+v(X+f_1)+\beta\bigr)\widehat G
+ \tag{QL7}
+\]
+である。検証器は(QL5)--(QL6)からの全三次式を直接展開し、
+(QL7)の剰余との一致を確認する。
+三つの多項式 $-(X^2+f_1X+f_2),X+f_1,1$ は、次数二以下の空間の基底をなす。
+よってシジジー空間は、三次元代数 $\Bbbk[X]/(\widehat F)$ での
+$\widehat G$ の乗法の核に同型である。
+$H=\gcd(\widehat F,\widehat G)$ とすると、核の元はちょうど
+$\widehat F/H$ の次数二以下の倍数なので、その次元は $\deg H$ である。
+$b=0$ は $F$ の零点でないため、斉次最大公約因子の次数とも一致する。
+$G=0$ もこの議論に含まれ、核の次元は三となる。
+$F=G=0$ では $U=\langle ac,ad,bc,bd\rangle$ となり、
+全一次シジジーは四次元であることを同じ係数比較で得る。
+これで(QL4)を証明した。
+
+スカラー中山の収縮シジジー制約から、二交換子層では少なくとも二本の独立な一次シジジーが必要である。
+従って、非零の $F,G$ は次数二以上の共通因子を持つ。
+二式が独立なら $F=H\ell_1,G=H\ell_2$、$\deg H=2$、$\ell_1,\ell_2$ は独立である。
+二式の可逆な線型結合と変数変換により、$H=a^2$ または $H=ab$、
+$(\ell_1,\ell_2)=(a,b)$ とできる。
+二式が従属なら $(F,G)=(F,0)$ とでき、二変数三次式の根重複型により
+$F=a^3,a^2b,ab(a-b)$ の三型に尽くされる。
+両方零の場合と合わせ、巡回条件の前の全六候補は(QL1)の四型と
+\[
+\begin{aligned}
+ \mathrm Q_2&:\ \langle ac,ad,bc-a^2,bd-ab\rangle,\\
+ \mathrm Q_{11}&:\ \langle ac,ad,bc-ab,bd-b^2\rangle
+\end{aligned}\tag{QL8}
+\]
+である。
+この帰着は直線を指定した対 $(U,L)$ の全体を扱っている。
+一般の連続する二変数三次式束を標本だけで有限型へ置き換えたのではなく、
+(QL4)と必須のシジジー本数により共通因子を強制している。
+
+最後に(QL8)を排除する。
+六候補それぞれで $\bigwedge^2(U\oplus K)$ の全四十五係数に巡回条件を課す。
+全核の次元は順に $7,5,5,5,2,2$ となる。
+最後の二型では二係数を $t_0,t_1$ とすると、全主八次 Pfaffian のイデアルと $SS$ Pfaffian は
+\[
+\begin{array}{c|c|c}
+ &\text{八次 Pfaffian イデアル}&SS\text{ Pfaffian}\\\hline
+ \mathrm Q_2&(t_1^4)&-16t_1^2\\
+ \mathrm Q_{11}&(t_0^2t_1^2)&16t_0t_1
+\end{array}\tag{QL9}
+\]
+となる。従って階数六を課すと、両型で $SS$ の階数は二以下となる。
+一方、(QL4)より一次シジジー空間の次元はちょうど二である。
+収縮シジジーの支持次元を $m$ とすると $m\le2$ なので、
+既存の不等式 $4-\operatorname{rank}(SS)\le\binom m2$ は $SS$ の階数四を要求する。
+これは矛盾であり、全係数が排除される。
+残る四型の核基底を証明書に保存した。
+負符号は係数共役で同様である。
+\end{proof}

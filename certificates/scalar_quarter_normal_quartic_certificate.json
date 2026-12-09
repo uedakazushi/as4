@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "scope": "Every u withu(1+4u^4)!=0,including the nine-weight boundary.",
+  "quartic": "Q=b*a*a*b-a*b*b*a",
+  "normality": "Q*x=i*x*Q for each degree-one generator x",
+  "nonzero_witness": "The truncated Diamond normal form has leading word b*a*a*b with coefficient1.",
+  "Hilbert_dimensions_through5": [
+    1,
+    4,
+    10,
+    20,
+    35,
+    56
+  ],
+  "critical_ambiguities_checked": 13,
+  "basis_leading_words": [
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "quartic_normal_form": [
+    [
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      "(1 + 0*I)/(1 + 0*I)"
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      "(1 + 0*I)/((1 + 1*I)*u)"
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      "(1 + 0*I)/(1 + 0*I)"
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      "(1 + 0*I)/u"
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      "(0 + 1*I)/((1 + 1*I)*u)"
+    ]
+  ],
+  "method": "Independent expansion of each derivation in the free associative algebra;all divisions are units in Q(i)[u,1/(u(1+4u^4))].",
+  "limitations": [
+    "Regularity of Q as a nonzerodivisor is not asserted.",
+    "Koszulity and AS regularity are not inferred from these finite degree checks."
+  ]
+}

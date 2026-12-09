@@ -1,0 +1,31 @@
+{
+  "status": "PASS_REDUNDANT_KNOWN_UNIT_SOURCE_PROJECTION_ALL_ORIGINAL_SOURCES_INDEPENDENT_SYMPY_GAUSSIAN_WITNESS_LIFT_FULL_PARENT_RAW_GZIP_BYTES_AND_STRICT_FAILURES",
+  "controls": [
+    {
+      "fixture": "nonunit_weights",
+      "all_independent_Sympy_transformed_values": true,
+      "all_original_keys_retained": true,
+      "whole_parent_RAW_gzip1_bytes_equal": true,
+      "explicit_reduced_witness_lift_same_ring": true
+    },
+    {
+      "fixture": "retain_zero_source",
+      "all_independent_Sympy_transformed_values": true,
+      "all_original_keys_retained": true,
+      "whole_parent_RAW_gzip1_bytes_equal": true,
+      "explicit_reduced_witness_lift_same_ring": true
+    }
+  ],
+  "negative_controls": [
+    "wrong_parent_SHA",
+    "wrong_B_SHA",
+    "wrong_child_SHA",
+    "wrong_multiplier_SHA",
+    "strict_parent_and_multiplier_trailer_1",
+    "strict_parent_and_multiplier_trailer_8",
+    "unknown_nonunit_source_pivot_refused"
+  ],
+  "all_source_combination_weights_may_be_nonunit": true,
+  "zero_source_columns_kept": true,
+  "scope": "Small exact source-module and byte controls only. Actual5source virtual vector and actual full primary forward/inverse separate."
+}

@@ -1,0 +1,90 @@
+\clearpage
+\section{外側両非零・四交差候補の一様な三次制約}
+\label{sec:cy-double-split-full-general-reduction}
+ここから分解可能性を仮定せず、$b=(s,1,1,h,k,t)$, $sthk\ne0$を扱う。
+$p=s+t=0$は実変換$P$により回避できるため、$p\ne0$の表示を選ぶ。
+
+\begin{proposition}\label{prop:cy-double-split-full-general-reduction}
+全候補において
+\[
+ p=s+t,\quad m=s-t,\quad
+ \tau=1-\frac{st+h-k}{st}
+\]
+と置けば、外側係数は
+\[
+ s=(p+m)/2,\quad t=(p-m)/2,\qquad
+ h=\frac\gamma8-\frac{\tau p^2}4,\quad
+ k=\frac\gamma8-\frac{\tau m^2}4
+ \tag{FGR1}
+\]
+と書ける。$L=m/(kp)$として、四つの混合係数は必ず
+\[
+\begin{aligned}
+ x_5&=L(x_7-hx_6)+x_8/k+m(1-\tau),\\
+ x_1&=L(x_5-hx_2-s)+x_6/k+m(1-\tau)/k,\\
+ x_3&=L(x_4-hx_5-ht)+x_7/k+hm(1-\tau)/k,\\
+ x_0&=L(x_3-hx_1)+(x_5-m\tau)/k
+\end{aligned}\tag{FGR2}
+\]
+を満たす。従って自由な五係数$x_2,x_4,x_6,x_7,x_8$に(FGR2)を用い、
+元の全十五Schur式を残した系は、全候補と必要十分に同値である。
+
+さらに、全候補で次の外側三次制約が成立する。
+\[
+ \gamma(8\gamma-1)=32m^2p^2\tau(\tau-1)^2.
+ \tag{FGR3}
+\]
+全候補で$\gamma\ne0$であり、$m=0$なら$\gamma=1/8$である。
+非分解可能な$\gamma=1/8$候補で$m\ne0$なら、必ず
+$\tau=0$, $h=k=1/64$となる。
+この最後の必要条件を満たす点の存在や正則性は本命題では主張しない。
+\end{proposition}
+
+\begin{proof}
+正規化済みSchur行列を$Q$とする。元の多項式行列で
+\[
+ t^2Q_{00}+s^2Q_{55}-2stQ_{05}
+ =-2\{\gamma st+2h(s-t)^2-2k(s+t)^2\}
+ \tag{FGR4}
+\]
+が成立する。従って全候補で中括弧は零であり、$\tau$の定義と合わせて(FGR1)を得る。
+
+(FGR4)によって$\gamma$を消去した後、次の四つの線形結合を考える。
+\[
+\begin{aligned}
+ tQ_{04}-(kt/s)Q_{00}-sQ_{45}+kQ_{05},\\
+ -(t/s)Q_{00}+tQ_{02}+Q_{05}-sQ_{25},\\
+ tQ_{03}-(ht/s)Q_{00}-sQ_{35}+hQ_{05},\\
+ -(t/s)Q_{00}+Q_{05}.
+\end{aligned}\tag{FGR5}
+\]
+これらはそれぞれ、(FGR2)の四式を左辺へ移したものの$2kp$倍に等しい。
+検証器はこの四恒等式を全変数の有理式として確認する。
+$2kp$は基本領域の単元なので、すべての候補で四式が必要となる。
+逆に四式で消去した後も全十五式を課すので十分性も直ちに従う。
+ここでは$m$, $\tau$, $\tau-1$の逆元を取っていない。
+
+次に(FGR2)を代入した$Q$に対し、列ベクトル$c=(hm,-m,-p)^{\mathsf T}$を用いると
+\[
+ c^{\mathsf T}Q_{\{2,3,4\},\{2,3,4\}}c
+ =\frac{st}{8}\{\gamma(8\gamma-1)-32m^2p^2\tau(\tau-1)^2\}
+ \tag{FGR6}
+\]
+が恒等的に成立する。
+これは独立な九変数$p,m,\tau,\gamma,x_2,x_4,x_6,x_7,x_8$の有理式体で厳密に確認する。
+分母は(FGR2)の基本単元だけであり、特殊値$m=0$や$\gamma=0$も保持される。
+$st\ne0$なので(FGR3)が従う。
+
+$\gamma=0$を仮定する。$m=0$なら(FGR1)は$k=0$を与えて矛盾する。
+$m\ne0$なら(FGR3)により$\tau=0$または$1$である。
+前者では$h=k=0$、後者では$st+h-k=0$となる。
+後者も分解可能層の体積帰着により$\gamma=1/8$を要するので矛盾する。
+よって$\gamma\ne0$である。
+$m=0$では(FGR3)から$\gamma=1/8$を得る。
+この場合には直接$Q_{24}=(8\gamma-1)/8$も成立し、独立に確認できる。
+最後に$\gamma=1/8$, $m\ne0$、非分解可能すなわち$\tau\ne1$を(FGR3)へ代入すると
+$\tau=0$となり、(FGR1)から$h=k=1/64$が従う。
+\end{proof}
+
+三次制約(FGR3)だけは候補存在の十分条件ではない。
+四交差・両外側で残る候補は命題\ref{prop:cy-double-split-full-volume-reduction}、非分解可能層の全正則性は定理\ref{thm:cy-double-split-full-nondecomposable-regular}に従う。

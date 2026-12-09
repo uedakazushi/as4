@@ -1,0 +1,13 @@
+{
+  "status": "PASS_SOURCE_E_COMPRESSED_IO_IDENTICAL_PLAIN_RAW_COUNTS_HASH_AND_ALL_NATIVE_V_ACTUAL_CHILD_DELETE_W",
+  "arithmetic_and_roles_source_identical_to_8014": true,
+  "actual_large_source_E_not_yet_run": true,
+  "logical_limit_existing": 4294967296,
+  "physical_limit_existing": 1610612736,
+  "NN_limit_unchanged": 60000000,
+  "RSS_limit_unchanged_MiB": 768,
+  "source_E_native_time_seconds": 300,
+  "previous_plain_time_seconds": 180,
+  "time_admission_reason": "Measured 3.599GB logical input exceeds former plain2GB path; align with existing independent E replay/restoration 300sec bound",
+  "filled_output_FD_rejected": true
+}

@@ -1,0 +1,49 @@
+{
+  "dimensions": [
+    1,
+    4,
+    10,
+    20,
+    35,
+    59
+  ],
+  "stages": [
+    {
+      "degree": 2,
+      "dimension": 10,
+      "expected": 10,
+      "shape": [
+        6,
+        16
+      ]
+    },
+    {
+      "degree": 3,
+      "dimension": 20,
+      "expected": 20,
+      "shape": [
+        24,
+        40
+      ]
+    },
+    {
+      "degree": 4,
+      "dimension": 35,
+      "expected": 35,
+      "shape": [
+        60,
+        80
+      ]
+    },
+    {
+      "degree": 5,
+      "dimension": 59,
+      "expected": 56,
+      "shape": [
+        120,
+        140
+      ]
+    }
+  ],
+  "scope": "Finite-degree Hilbert computation only;not Koszul/AS proof."
+}

@@ -1,0 +1,32 @@
+{
+  "status": "EXACT_D0_UNIT_MODULE_P_LINEAR_REDUCTIONS",
+  "base_units": [
+    "xi",
+    "xi-2"
+  ],
+  "basis_count": 609,
+  "source_span_complete": false,
+  "original_file_sha256": "e2dedfd69b9684800b284d2a675c29de9607a9a575c53dbfa95092041d7047a8",
+  "targets": [
+    {
+      "form": "v3 - v5",
+      "membership": false,
+      "residual_terms": 5381
+    },
+    {
+      "form": "v1 - v9*xi + 3*v9 - v10 + 1/2*v11*xi^2 + 2*v11*xi",
+      "membership": false,
+      "residual_terms": 5381
+    },
+    {
+      "form": "v4 + 2*v9 - v10 + 1/4*v11*xi^2 + v11*xi",
+      "membership": false,
+      "residual_terms": 5381
+    },
+    {
+      "form": "v7 - 2*v9 - v10 - 3*v11*xi",
+      "membership": false,
+      "residual_terms": 5153
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "scope": "Every normalized four-cross candidate b=(s,1,1,h,k,t), s*t*h*k!=0; p=s+t!=0 chosen using the actual P action.",
+  "coordinates": "p=s+t, m=s-t, tau=1-(s*t+h-k)/(s*t); h=gamma/8-tau*p^2/4, k=gamma/8-tau*m^2/4.",
+  "base_identity": "gamma*s*t+2*h*(s-t)^2-2*k*(s+t)^2=0",
+  "linear_targets": [
+    "x5 - (ss - tt)*(hh - kk + ss*tt)/(ss*tt) - x8/kk - (ss - tt)*(-hh*x6 + x7)/(kk*(ss + tt))",
+    "x1 - x6/kk - (ss - tt)*(-hh*x2 - ss + x5)/(kk*(ss + tt)) - (ss - tt)*(hh - kk + ss*tt)/(kk*ss*tt)",
+    "-hh*(ss - tt)*(hh - kk + ss*tt)/(kk*ss*tt) + x3 - x7/kk - (ss - tt)*(-hh*tt - hh*x5 + x4)/(kk*(ss + tt))",
+    "x0 - (ss - tt)*(-hh*x1 + x3)/(kk*(ss + tt)) - (-ss + tt + x5)/kk - (ss - tt)*(hh - kk + ss*tt)/(kk*ss*tt)"
+  ],
+  "linear_witnesses": "The four combinations from194 equal 2*k*p times the four corrected targets, identically after the base identity.",
+  "recursive_five_coordinate_chart": {
+    "x5": "(-p^2*m*tau*q6 - p*m^3*tau^2 + p*m^3*tau + 1/2*p*m*tau*volume - 1/2*p*m*volume - 4*p*q8 + 1/2*m*volume*q6 - 4*m*q7)/(p*m^2*tau - 1/2*p*volume)",
+    "x1": "(-p^3*m^3*tau^2*q2 + 1/2*p^3*m*tau*volume*q2 + 4*p^2*m^3*tau^2 - 2*p^2*m^3*tau - 2*p^2*m*tau*volume + p^2*m*volume + 2*p^2*volume*q6 + 4*p*m^4*tau^2 - 2*p*m^4*tau + 1/2*p*m^3*tau*volume*q2 - 2*p*m^2*tau*volume + p*m^2*volume - 1/4*p*m*volume^2*q2 + 16*p*m*q8 - 2*m^2*volume*q6 + 16*m^2*q7)/(p^2*m^4*tau^2 - p^2*m^2*tau*volume + 1/4*p^2*volume^2)",
+    "x3": "(-p^4*m^3*tau^3 + 1/2*p^4*m^3*tau^2 + p^4*m^2*tau^2*q6 + 1/2*p^4*m*tau^2*volume - 1/4*p^4*m*tau*volume + p^3*m^4*tau^3 - 1/2*p^3*m^4*tau^2 - 1/2*p^3*m^2*tau^2*volume + 1/4*p^3*m^2*tau*volume + 4*p^3*m*tau*q8 + 1/2*p^2*m^3*tau^2*volume - 1/4*p^2*m^3*tau*volume - p^2*m^2*tau*volume*q6 - 1/4*p^2*m*tau*volume^2 + 1/8*p^2*m*volume^2 + 2*p^2*volume*q7 - 1/2*p*m^4*tau^2*volume + 1/4*p*m^4*tau*volume - 4*p*m^3*tau*q4 + 1/4*p*m^2*tau*volume^2 - 1/8*p*m^2*volume^2 + 2*p*m*volume*q4 - 2*p*m*volume*q8 + 1/4*m^2*volume^2*q6 - 2*m^2*volume*q7)/(p^2*m^4*tau^2 - p^2*m^2*tau*volume + 1/4*p^2*volume^2)",
+    "x0": "(p^5*m^4*tau^3*q2 - 1/2*p^5*m^2*tau^2*volume*q2 - 4*p^4*m*tau*volume*q6 - p^3*m^4*tau^2*volume*q2 - 4*p^3*m^3*tau^2*volume + 2*p^3*m^3*tau*volume + 1/2*p^3*m^2*tau*volume^2*q2 - 16*p^3*m^2*tau*q8 + 2*p^3*m*tau*volume^2 - p^3*m*volume^2 - 8*p^3*volume*q8 + 4*p^2*m^3*tau*volume*q6 + 2*p^2*m*volume^2*q6 - 16*p^2*m*volume*q7 + 4*p*m^5*tau^2*volume - 2*p*m^5*tau*volume + 1/4*p*m^4*tau*volume^2*q2 + 16*p*m^4*tau*q4 - 2*p*m^3*tau*volume^2 + p*m^3*volume^2 - 1/8*p*m^2*volume^3*q2 - 8*p*m^2*volume*q4 + 16*p*m^2*volume*q8 - 2*m^3*volume^2*q6 + 16*m^3*volume*q7)/(p^3*m^6*tau^3 - 3/2*p^3*m^4*tau^2*volume + 3/4*p^3*m^2*tau*volume^2 - 1/8*p^3*volume^3)"
+  },
+  "complete_candidate_system": "Keep all15 entries Qij=0 with i,j in {0,2,3,4,5}, i<=j after the four substitutions. This is necessary and sufficient; no boundary equation is discarded.",
+  "external_obstruction": "gamma*(8*gamma-1)=32*m^2*p^2*tau*(tau-1)^2",
+  "uniform_witness": "(h*m,-m,-p) Q[2:5,2:5] (h*m,-m,-p)^T = s*t/8 * (gamma*(8*gamma-1)-32*m^2*p^2*tau*(tau-1)^2), after the recursive substitutions.",
+  "consequences": [
+    "Every candidate has gamma!=0: at gamma=0, m=0 forces k=0; otherwise the cubic forces tau=0 or1. tau=0 forces h=k=0; tau=1 is decomposable and contradicts194.",
+    "m=0 forces gamma=1/8, also directly by Q24=(8*gamma-1)/8.",
+    "In the nondecomposable gamma=1/8 part with m!=0, tau=0 and h=k=1/64 are necessary. Existence is not asserted."
+  ],
+  "denominators": "Only s,t,h,k,p are inverted for the complete chart; no inversion of m,tau,tau-1 or gamma is used for the scalar identity.",
+  "elapsed_seconds": 0.230936802981887,
+  "limitations": [
+    "The external cubic is necessary only. No regularity or complete nondecomposable classification is claimed.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

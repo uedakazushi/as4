@@ -1,0 +1,12 @@
+WEIGHTS [(0, 4, 0), (1, 3, 0), (1, 2, 1), (0, 3, 1), (0, 2, 2), (0, 3, 1), (1, 3, 0), (1, 2, 1), (2, 1, 1), (1, 2, 1), (1, 1, 2), (1, 1, 2), (1, 0, 3), (1, 1, 2), (0, 1, 3)]
+DET012 -4
+SSDET 16
+A3 20
+Traceback (most recent call last):
+  File "/workspace/as4/work/996_double_flag_bc_candidate.py", line 9, in <module>
+    W=(D['frame']*C*D['frame'].T).applyfunc(s.expand);a=s.Symbol('a');f={1:(0,0,1),3:(1,1,9),7:(3,2,7),9:(1,3,3),15:(7,3,15)};rr=certify_apolar_filtration(s.Matrix(list(W)).xreplace({s.I:a*a}),a,f);print('FILTRATION_PASS',rr['ideal_dimensions'],flush=True)
+                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_filtration.py", line 86, in certify_apolar_filtration
+    assert ideals[target][n].rows == dimensions[n]-rank
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

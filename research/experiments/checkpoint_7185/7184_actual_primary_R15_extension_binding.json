@@ -1,0 +1,36 @@
+{
+  "status": "PASS_ACTUAL_PRIMARY_R15_EXTENSION_ALL_NUMERATOR_IDENTITIES_BOUND_TO_FORMAL788_UNITS_INDEPENDENT_FULL_INVERSE_PENDING",
+  "source": "work/6985_combined_row_projection_one_unit_prefix_factorized.bin.gz",
+  "source_compressed_sha256": "2e6dd94a39e2a3849387ab2d2426d6902e594186324144542a188ee0ac344200",
+  "source_compressed_bytes": 1295155056,
+  "source_uncompressed_sha256": "4639143605f26f13d828b3dbec434cecd8fa094c24bbbf3c604eb3c807d5f418",
+  "output": "work/7184_actual_fifteen_unit_extension_factorized.bin.gz",
+  "output_compressed_sha256": "2ae8882422697a279f85c197e8bd8c2c03cbc3bf7d8867a30ece437b6d3ce7cc",
+  "output_compressed_bytes": 1295317443,
+  "native_all_actual_integer_factor_report": {
+    "status": "PASS_STREAM_EXACT_R13_TO_R15_FACTOR_EXTENSION_ALL_ACTUAL_NUMERATOR_ZZ_IDENTITIES_NOT_MEMBERSHIP",
+    "sources": 642,
+    "targets": 3,
+    "word_rows": 299,
+    "all_entry_integer_factor_identities": 190337,
+    "changed_entry_records": 2,
+    "new_unknown_numerator_one_entries": 2,
+    "new_factor_extraction_counts": [
+      2,
+      2
+    ],
+    "safe_modular_nondivision_skips": 380670,
+    "exact_division_attempts": 6,
+    "actual_target_unknown_numerator_constant_plus_one_rejected": true,
+    "q_and_first13_powers_and_all_keys_word_support_unchanged": true,
+    "all_new_powers_nonnegative": true,
+    "unit_pivots": 0,
+    "input_full_EOF_CRC_checked": true,
+    "output_raw_bytes": 2562819998,
+    "output_raw_sha256": "2ed654bcf0280a74db125cf17490e6a19f405e2a05c4d9d77d5d6966c204bfe2",
+    "seconds": 94.5346
+  },
+  "known_AS_unit_inventory_sha256": "da2103e59a4f5e9a5c3d42faabb65763276bce06e8852ffe578d2e4e9a34796f",
+  "scope": "Exact coefficient format/localization extension only, no Gaussian pivot or source/targetchange; not global necessity/fullclassification. Old primary still retained until inverse allbytes check.",
+  "seconds": 97.01617572500254
+}

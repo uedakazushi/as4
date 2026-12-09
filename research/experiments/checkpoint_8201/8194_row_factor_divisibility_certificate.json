@@ -1,0 +1,22 @@
+{
+  "status": "PASS_FULL_ROW_FACTOR_PREVIEW_ALL_SOURCE_TARGET_DIVISIBILITY_NN_UNITS_AND_SUBSET_ROW_OBSTRUCTION_CONTROLS",
+  "cases": [
+    {
+      "case": "all_divisible",
+      "all_exact_divisibility_flags_match_independent_Sympy": true
+    },
+    {
+      "case": "bad_source",
+      "all_exact_divisibility_flags_match_independent_Sympy": true
+    },
+    {
+      "case": "bad_target",
+      "all_exact_divisibility_flags_match_independent_Sympy": true
+    }
+  ],
+  "source_failure_target_not_claimed_checked": true,
+  "whole_input_SHA_required": true,
+  "declared_known_factor_coprimality_required": true,
+  "unknown_factor_zero_parameter_point_not_excluded": true,
+  "large_matrix_row_transform_not_applied": true
+}

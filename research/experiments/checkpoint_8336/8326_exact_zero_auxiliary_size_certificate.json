@@ -1,0 +1,45 @@
+{
+  "status": "PASS_EXACT_CANONICAL_EMPTY_SOURCE_BYTE_DELTA_AGREES_WITH_TWO_ACTUAL_P_V_W_MATRICES_AND_NINE_REJECTIONS",
+  "verified_actual_controls": [
+    {
+      "preview": "work/8265_pair_unit_preview0",
+      "actual_verified_output_raw_sha256": "edd4d696e5439d92bb57905ec327dc80ec854ffdad784e3fe2df07b7244fc504",
+      "actual_verified_output_RAW_bytes": 1347642413,
+      "exact_prediction": {
+        "predicted_output_RAW_bytes": 1347642413,
+        "literal_RAW_bytes": 2777389,
+        "delta_RAW_bytes": 2777365,
+        "NN_added": 46853,
+        "rows_added": 132,
+        "empty_source_canonical_bytes": 8,
+        "literal_header_bytes": 16
+      }
+    },
+    {
+      "preview": "work/8221_quotient_unit_preview1",
+      "actual_verified_output_raw_sha256": "15a977ae65eafa5dd2cd34912edb8b584312d682ebe8e984916a31e64cf2e86f",
+      "actual_verified_output_RAW_bytes": 1351187436,
+      "exact_prediction": {
+        "predicted_output_RAW_bytes": 1351187436,
+        "literal_RAW_bytes": 17593089,
+        "delta_RAW_bytes": 17593065,
+        "NN_added": 137544,
+        "rows_added": 132,
+        "empty_source_canonical_bytes": 8,
+        "literal_header_bytes": 16
+      }
+    }
+  ],
+  "negative_rejections": 9,
+  "future_E_success_conditional_quadratic_unit_size_prediction": {
+    "predicted_output_RAW_bytes": 1635365942,
+    "literal_RAW_bytes": 8293007,
+    "delta_RAW_bytes": 8292983,
+    "NN_added": 32707,
+    "rows_added": 127,
+    "empty_source_canonical_bytes": 8,
+    "literal_header_bytes": 16
+  },
+  "future_E_source_parent_not_yet_promoted": true,
+  "controller_arithmetic_kernels_unchanged": true
+}

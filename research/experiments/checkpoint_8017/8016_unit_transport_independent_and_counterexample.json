@@ -1,0 +1,43 @@
+{
+  "status": "PASS_COEFFICIENT_TRANSPORT_INDEPENDENT_SYMPY_AND_OLD_UNIT_LOSS_COUNTEREXAMPLE",
+  "actual_scalar_transport_identities": 2,
+  "coefficient_anchor404_is_known_S21_unit": true,
+  "counterexample_A": [
+    "-2*k - 13",
+    "1"
+  ],
+  "counterexample_B": [
+    "-k - 7",
+    "0"
+  ],
+  "counterexample_transported": [
+    "0",
+    "k + 7"
+  ],
+  "S21_all_factors_at_kminus7_tau7": [
+    "-7",
+    "7",
+    "5",
+    "3",
+    "85",
+    "-8",
+    "-6",
+    "34",
+    "-286",
+    "-9",
+    "-15",
+    "-15",
+    "-57",
+    "-10",
+    "-22",
+    "-12",
+    "-36",
+    "-5",
+    "-13",
+    "-2",
+    "-34"
+  ],
+  "kplus7_maps_to_zero_at_valid_S21_point_so_not_a_unit": true,
+  "actual_transported_literal_known_units": 0,
+  "no_second_operation_applied": true
+}

@@ -1,0 +1,77 @@
+{
+  "scope": "ConditionalonF-oddpotential/fivecoordinateszero;onlyGFunlessQQidentityverified",
+  "members": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ]
+  ],
+  "blocks": [
+    {
+      "sources": 130,
+      "monomials": 151,
+      "modular_rank": 33
+    }
+  ],
+  "QQ_certificate": {
+    "status": "PASS",
+    "source_count": 322,
+    "target_hashes": [
+      "8754ce1ed64b822127a85e2621a96936a4c478802d6ee97664cfdf3183e07c01"
+    ],
+    "source_hashes": {
+      "1": "cbe6280369ac5449fb41f0aa5b920bb8e29b758ffda531f19713a88cc15a1941",
+      "164": "e89de6c53a6efe2e2a30309eba54a0b204fd3507152aba1165a2d8cc2749a212",
+      "3": "04a9a7fc1bed9fc0d8c327f2d6d824ba01b8857599dc875b2607939b95ec89cc"
+    },
+    "identities": [
+      [
+        {
+          "source": 1,
+          "coefficient": "-1"
+        },
+        {
+          "source": 3,
+          "coefficient": "-1"
+        },
+        {
+          "source": 164,
+          "coefficient": "-1"
+        }
+      ]
+    ],
+    "support_block_decomposition": [
+      {
+        "source_count": 130,
+        "target_indices": [
+          0
+        ],
+        "discovery_primes": [
+          1009
+        ]
+      }
+    ],
+    "modular_rank_not_an_assumption": true
+  },
+  "QQ_target_label": [
+    0,
+    0,
+    0
+  ]
+}

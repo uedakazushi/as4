@@ -1,0 +1,70 @@
+{
+  "scope": "ALL CLOSED r!=0, t0,x=r\u00b2+2/r,y=2r+r^-2: every ORIGINAL Punit/rank6 candidate satisfies all three original linear conditions. At q=r\u00b3 in1,-1,-2,-1/2 no target scalarNak\u00b1i AS. Extra sixL/allclosed remaining AS classification not asserted.",
+  "family_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json",
+  "uniform_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json",
+  "uniform_verifier": "code/verify_scalar_quarter_two_point_balanced_nondeg_uniform_kernels.py",
+  "plane_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_generic_complete.json",
+  "plane_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_T_ZERO_PLANE_GENERIC_COMPLETE.tex",
+  "reflection_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_reflected_necessary_quadrics.json",
+  "reflection_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_REFLECTED_NECESSARY_QUADRICS.tex",
+  "axis_necessity_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_X_AXIS_ALL_CLOSED_THREE_LINEAR_NECESSITIES.tex",
+  "axis_complete_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_ALL_CLOSED_AXIS_COMPLETE.tex",
+  "xy_one_complete_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_XY_ONE_ALL_CLOSED_COMPLETE.tex",
+  "triple_root_proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_DIAGONAL_N_THREE_EMPTY.tex",
+  "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_DISCRIMINANT_ALL_CLOSED_THREE_LINEAR_NECESSITIES.tex",
+  "plane_literal": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_zero_plane_generic_complete_literal.json.gz",
+  "expected_critical_geometry": [
+    {
+      "q": "1",
+      "x_cube": "27",
+      "y_cube": "27",
+      "xy": "9"
+    },
+    {
+      "q": "-1",
+      "x_cube": "-1",
+      "y_cube": "-1",
+      "xy": "1"
+    },
+    {
+      "q": "-2",
+      "x_cube": "0",
+      "y_cube": "-27/4",
+      "xy": "0"
+    },
+    {
+      "q": "-1/2",
+      "x_cube": "-27/4",
+      "y_cube": "0",
+      "xy": "0"
+    }
+  ],
+  "pinned_paths": [
+    "family_input",
+    "uniform_certificate",
+    "uniform_verifier",
+    "plane_input",
+    "plane_proof",
+    "reflection_input",
+    "reflection_proof",
+    "axis_necessity_proof",
+    "axis_complete_proof",
+    "xy_one_complete_proof",
+    "triple_root_proof",
+    "proof",
+    "plane_literal"
+  ],
+  "family_input_sha256": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+  "uniform_certificate_sha256": "e50c4caf45eda362da8394dee8eec81a8885cba622cb2499807ec62ce27c1f7c",
+  "uniform_verifier_sha256": "9b64a4e87aeb3d61f2625bc8519eab3c8cb40700ed2574ddcc6199d693ca1d0a",
+  "plane_input_sha256": "ecb3ee2a1c5016d5e654e76a2dbb7821295ecde6fed6f8c655f7d127c606ae7a",
+  "plane_proof_sha256": "1f08194df297ca0a9324d71d3caeed631e45ae65356aaf459bc3e432a8f7850f",
+  "reflection_input_sha256": "4051b5db8ac70438b70302352a6606ebd914a0efd3d60008449c58a91f0ab165",
+  "reflection_proof_sha256": "ca139b83ae7dea54834774b9a2aa2254923fde67683869cc84f3db8c3391ab0f",
+  "axis_necessity_proof_sha256": "34ed417b3f0410051df4e4b25aee3f98284d277e54842ae72589ce8d8440981b",
+  "axis_complete_proof_sha256": "f31f88596297d40313e7ab6d8f3d24b8c5110e808387204e7e272335d177f161",
+  "xy_one_complete_proof_sha256": "ae351b56ba2a4318d8df2a80716c483080f9a9ae68c6a6d691f27ccb0e16d70a",
+  "triple_root_proof_sha256": "5ce0f041d6fc0437c4a974c0fea119f6f31337d50675263caa1da5a1b06fe25d",
+  "proof_sha256": "355078118a09c10a8f06cffd8edf3847f063fd1fb3bbd5ba9c133958b321d915",
+  "plane_literal_sha256": "3d6b337cfe6aacba307f31117a71aadc3b525ea85d86ac73be4bfb283a5d299d"
+}

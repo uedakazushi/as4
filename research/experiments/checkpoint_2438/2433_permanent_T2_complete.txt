@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/tmp/as4-checkpoint-recovery/code/verify_scalar_quarter_two_point_balanced_nondeg_binary_exception_T2_complete.py", line 11, in <module>
+    start=time.monotonic();exception_report=verify_T2_necessities(ROOT);ns=runpy.run_path(str(ROOT/'code/verify_scalar_quarter_two_point_balanced_nondeg_binary_generic_family.py'),init_globals={'AS4_WRITE_CERTIFICATE':False})
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/code/scalar_quarter_binary_T2_necessities.py", line 157, in verify
+    path=ROOT/'research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_exception_T2_witnesses.json.gz';literal=json.loads(gzip.decompress(path.read_bytes()));return {'B':verify_B(ROOT,literal['B']),'extra_AD':verify_extra_AD(ROOT,literal),'extra_growth':verify_extra_growth(ROOT),'literal_witness_input_sha256':hashlib.sha256(path.read_bytes()).hexdigest()}
+                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/code/scalar_quarter_binary_T2_necessities.py", line 42, in verify_B
+    assert all(GB.reduce(s.expand(q.subs({D:1,l:4*m+t})))[1]==0 for q in qq)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/code/scalar_quarter_binary_T2_necessities.py", line 42, in <genexpr>
+    assert all(GB.reduce(s.expand(q.subs({D:1,l:4*m+t})))[1]==0 for q in qq)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 7784, in reduce
+    poly = Poly._from_expr(expr, self._options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 320, in _from_expr
+    return cls._from_dict(rep, opt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 267, in _from_dict
+    rep[monom] = domain.convert(coeff)
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 456, in convert
+    return self.from_sympy(element)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/as4-checkpoint-recovery/.venv/lib/python3.12/site-packages/sympy/polys/domains/integerring.py", line 76, in from_sympy
+    raise CoercionFailed("expected an integer, got %s" % a)
+sympy.polys.polyerrors.CoercionFailed: expected an integer, got 1/12

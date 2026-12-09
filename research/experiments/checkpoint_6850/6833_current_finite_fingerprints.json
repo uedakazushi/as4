@@ -1,0 +1,29 @@
+{
+  "status": "FINITE_FINGERPRINTS_ONLY_AFTER_EXACT_RETAINED_ROW_PROJECTIONS",
+  "source": "work/6832_rebased_actual_exact_three_row_reduction_factorized.bin.gz",
+  "source_compressed_sha256": "b7700d4f979408a2e7157be36982a2123df4d86282b82702f1cd364d3fb895b8",
+  "words": 335,
+  "source_columns": 676,
+  "target_columns": 3,
+  "prime": 1000000007,
+  "kappa": 3,
+  "tau": 3,
+  "removed_certified_rows": [
+    268435474,
+    268500994,
+    269484034,
+    536870944,
+    4294971394,
+    4831838209,
+    4831838224,
+    4848615424,
+    9126805504,
+    73014448129,
+    73047998464,
+    73551314944,
+    17596481011714
+  ],
+  "seed": "0x7138AF25",
+  "fingerprint_dimension": 4,
+  "scope": "Candidate discovery only. Actual polynomial row syzygies and unit deleted coefficients still required."
+}

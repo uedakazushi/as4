@@ -1,0 +1,185 @@
+{
+  "status": "PASS_SZERO_K_GEOMETRIC_GENERIC_KOSZUL_AS_NORMALIZATION_AND_COMPLETE_WITHIN_AS_FAMILY_ISOMORPHISMS",
+  "scope": "Szero K-family geometric generic AS regularity from certified closed n5 AS seed and local apolar/free bar argument; rational quartic normalization; complete graded isomorphism and automorphisms WITHIN THE AS SUBSET at all model parameters. No all-closed AS sufficiency or full AS4 classification.",
+  "original_necessary_and_converse": {
+    "status": "PASS_ORIGINAL_TZERO_SZERO_ALL_GEOMETRIC_CANDIDATES_EXPLICIT_NORMAL_FORM_OFF_XY1_AND_DIAGONALS",
+    "Czero_normalized_original_QQ_unit_sources": 28,
+    "Czero_unit_nonzero_coefficients": 15,
+    "Czero_unit_coefficient_monomials": 245,
+    "fresh_Cunit_jzero_original_Q12_nonzero_constant": -2,
+    "marked_root_cubic_from_exact_linear_resultant": true,
+    "E_two_geometric_branches_and_wrong_branch_excluded": true,
+    "normal_form_parameters": "h!=0, r^2=2, u=h^3; u!=+-1 and u^2-52u+1!=0",
+    "x": "(u+4)/(3*h)",
+    "y": "(4*u+1)/(3*h^2)",
+    "f": "3*r*u/(u+1)",
+    "normalized_coordinates": "S=H=0,C=-1,A=2h,D=h,j=f/h^2,p=2f/h,w=2h(h+y)",
+    "P": "-96*u*(u-1)/(u+1)",
+    "necessary_coefficient_curve": "16(x^3+y^3)-3x^2*y^2-90xy+125=0",
+    "both_r_signs_and_all30_original_Q_Phi_verified_after_only_h_uplus1_denominators": true,
+    "all_geometric_candidates_exhausted_on_stated_coefficient_open": true,
+    "AS_sufficiency_full_isomorphism_moduli_scheme_or_global_AS4_complete": false,
+    "proof_status": "proof_written",
+    "audit_status": "pending",
+    "novelty_status": "unsearched",
+    "seconds": 0.045427223998558475
+  },
+  "closed_AS_seed": {
+    "status": "PASS_FRESH_ORIGINAL_KFAMILY_N5_AS_SEED_COORDINATES_AND_PUNIT",
+    "h": "2+s",
+    "s_square": 3,
+    "r_square": 2,
+    "x": "5",
+    "y": "5",
+    "normalized_V_model": [
+      "2*s + 4",
+      "0",
+      "-1",
+      "s + 2",
+      "5/6*r*s + 3/2*r",
+      "-1/6*r*s + 1/2*r",
+      "1/3*r*s + r",
+      "18*s + 34",
+      "5",
+      "5"
+    ],
+    "P": "-4160/3*s - 2400",
+    "P_full_QQ_rank4_algebra_norm": "655360000/9",
+    "all30_original_Q_Phi_zero": true,
+    "all_r_and_s_conjugates_simultaneously_verified": true,
+    "AS_uses_pinned_entire_original_n5_all8_candidate_AS_theorem": true,
+    "seconds": 0.018990221000422025
+  },
+  "local_free_apolar_seed_minors": {
+    "status": "PASS_ALL_GENERIC_FLATTENINGS_14641_WITH_SEED_UNIT_MINORS_AND_TWISTED_CYCLICITY",
+    "twisted_cycle_phase": "i",
+    "opposite_Gaussian_phase": "-i",
+    "opposite_sign_from_exact_Gaussian_conjugation": true,
+    "flattenings": [
+      {
+        "rank": 1,
+        "row_indices": [
+          0
+        ],
+        "column_indices": [
+          1
+        ],
+        "all_conjugate_seed_minor_norm": "16"
+      },
+      {
+        "rank": 4,
+        "row_indices": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "column_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all_conjugate_seed_minor_norm": "34022618305475371296481/2821109907456"
+      },
+      {
+        "rank": 6,
+        "row_indices": [
+          1,
+          0,
+          3,
+          2,
+          5,
+          4
+        ],
+        "column_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "all_conjugate_seed_minor_norm": "18186468040873371095706721/43046721"
+      },
+      {
+        "rank": 4,
+        "row_indices": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "column_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all_conjugate_seed_minor_norm": "34022618305475371296481/2821109907456"
+      },
+      {
+        "rank": 1,
+        "row_indices": [
+          1
+        ],
+        "column_indices": [
+          0
+        ],
+        "all_conjugate_seed_minor_norm": "16"
+      }
+    ],
+    "seconds": 0.12321075599902542
+  },
+  "actual_all_parameter_tensor_actions": {
+    "status": "PASS_ACTUAL_ALL_PARAMETER_KFAMILY_D_AND_J_TENSOR_ACTIONS",
+    "J_r_sign": 1,
+    "J_scalar_minus_h_squared": true,
+    "J_full_12_coordinate_and_256_tensor_identities": true,
+    "D_q6_full_12_coordinate_and_256_tensor_weights": true,
+    "D_compact_weights": [
+      0,
+      5,
+      2,
+      1,
+      3,
+      4,
+      1,
+      0,
+      5,
+      2,
+      4,
+      3
+    ],
+    "C_weight": 1,
+    "D_tensor_scale": "q",
+    "parameter_actions": "D(q):h->q4h,r->q3r; J:h->1/h,r->1*r",
+    "all_closed_action_scalars_units_on_h_nonzero": true,
+    "seconds": 0.120171742997627
+  },
+  "coefficient_normalization": {
+    "K_substitution_zero": true,
+    "rational_inverse_identity": true,
+    "inverse_denominator_Laurent": "-4/9*h - 4/9*I^5 + 208/9*I^2",
+    "degree_four_basepoint_free_map": "[H(H^3+4Z^3):Z(4H^3+Z^3):3H^2Z^2]",
+    "irreducibility_uses_written_birational_degree_proof": true,
+    "seconds": 0.0001178679995064158
+  },
+  "generic_AS_uses_written_local_quadratic_and_degreewise_bar_proof": true,
+  "complete_invariant_for_AS_members": "u+1/u",
+  "Aut_gr_for_AS_members": "Gm",
+  "both_Nak_signs_distinct": true,
+  "all_closed_AS_sufficiency": false,
+  "full_AS4_classification": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Generic AS only; no common finite open for infinitely many Tor vanishings asserted.",
+    "All-closed isomorphism theorem is conditional on both members being AS regular; the AS parameter subset is not fully determined.",
+    "Geometric candidate points only; no reduced candidate scheme or moduli scheme claim.",
+    "Cross-family duplicates and full AS4 classification remain open; audit pending and novelty unsearched."
+  ],
+  "input_sha256": "54661d5c456b6b1895a291f72ee96e9ff15b37d21f1ff04ef02ab60998d6c78f",
+  "pinned_files": 196,
+  "seconds": 0.41760809399784193
+}

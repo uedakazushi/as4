@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 411, in from_expr
+    poly = self._rebuild_expr(expr, mapping)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 405, in _rebuild_expr
+    return _rebuild(sympify(expr))
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 393, in _rebuild
+    return reduce(add, list(map(_rebuild, expr.args)))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 395, in _rebuild
+    return reduce(mul, list(map(_rebuild, expr.args)))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 403, in _rebuild
+    return self.ground_new(domain.convert(expr))
+                           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 456, in convert
+    return self.from_sympy(element)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/finitefield.py", line 273, in from_sympy
+    raise CoercionFailed("expected an integer, got %s" % a)
+sympy.polys.polyerrors.CoercionFailed: expected an integer, got -2048/5
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/1426_lambda3_new_module_small_span.py", line 6, in <module>
+    r,t,A,C,b,h=s.symbols('r s A C b h');K=s.QQ.frac_field(r,t);R,*rv=ring([A,C,b,h],s.GF(1009));loc={str(q):q for q in(r,t,A,C,b,h)};data=json.loads(Path('work/1424_lambda3_new_module_relative_quadrics_report.json').read_text());Q=[R.from_expr(s.cancel(s.sympify(q,locals=loc).subs({r:2,t:4})))for q in data['constraints']];P=R.from_expr(s.cancel(s.sympify(data['Pnum'],locals=loc).subs({r:2,t:4})));AC=rv[0]*rv[1]
+                                                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/rings.py", line 413, in from_expr
+    raise ValueError("expected an expression convertible to a polynomial in %s, got %s" % (self, expr))
+ValueError: expected an expression convertible to a polynomial in Polynomial ring in A, C, b, h over GF(1009) with lex order, got 2*A**2/5 + 4*A*C/5 + 32*A*b - 16*A*h/5 - 216*C**2/5 - 1696*C*b/5 - 96*C*h - 2048*b**2/5 - 2304*b*h/5 - 256*h**2/5 + 128

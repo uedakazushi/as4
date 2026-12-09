@@ -1,0 +1,52 @@
+\clearpage
+\section{残る一点平面ネットの安定化群と旗}
+\begin{proposition}\label{prop:scalar-quarter-one-point-remaining-net-stabilizers}
+$R_0=\langle c^2,bd,bc+d^2\rangle$ の全線形安定化群は
+\[
+ b\longmapsto D^2b/C,\quad c\longmapsto Cc,\quad d\longmapsto Dd,
+ \qquad CD\ne0
+\]
+であり、$\mathbb G_m^2$ である。射影安定化群の作用を
+$\operatorname{diag}(\rho^2,1,\rho)$ と書くと、直線の軌道代表は
+\[
+ b+c+\lambda d\quad(\lambda\sim-\lambda),\qquad b+d, b, c+d, c, d.
+\]
+二平面の消滅子にも同じ係数代表 $(1,1,\lambda)$ と
+$(1,0,1),(1,0,0),(0,1,1),(0,1,0),(0,0,1)$ を使える。
+
+$R_1=\langle cd,bc+d^2,bd+c^2\rangle$ の全線形安定化群は
+$\mathbb G_m\times S_3$ である。原始三乗根 $\zeta$ に対し射影部分は
+$\operatorname{diag}(1,\zeta,\zeta^2)$ と $c,d$ 交換で生成される。
+従って直線 $b+rc+sd$ には
+$(r,s)\mapsto(\zeta r,\zeta^2s)$ と $(r,s)\mapsto(s,r)$ が作用し、
+$b$ 係数零の直線 $c+kd$ には $k\mapsto\zeta k,1/k$ が作用する。
+\end{proposition}
+\begin{proof}
+両ネットの基点の集合は $[b:c:d]=[1:0:0]$ であるから、
+$T=\langle c,d\rangle$ は内在的である。
+$R_0\cap\operatorname{Sym}^2T=\langle c^2\rangle$ より $c$ の直線も保存される。
+全候補を
+$b\mapsto Bb+Xc+Yd,c\mapsto Cc,d\mapsto Dd+Zc$ と書き、$BCD\ne0$ とする。
+ネット所属の必要条件は
+\[
+ e_1=BC-D^2=0,\quad e_2=YC+2DZ=0,\quad
+ e_3=BZ-YD=0,\quad e_4=XD+YZ=0.
+\]
+$Ce_3+De_2+2Ze_1=3BCZ$ より $Z=0$、次いで $Y=X=0$、$B=D^2/C$ を得る。
+逆にこの対角変換はネットの基底に
+$\operatorname{diag}(C^2,D^3/C,D^2)$ として作用するため十分である。
+$b,c$ 係数がともに非零の直線では全体スカラーと $\rho^2$ で両係数を一にでき、
+残る選択は $\rho\mapsto-\rho$ のみなので $\lambda$ は符号を除いて定まる。
+他の零係数パターンは列挙した五代表となる。
+消滅子への反変作用は全体スカラーを除き $\operatorname{diag}(1,\rho^2,\rho)$ であり、
+同じ議論が適用できる。
+
+$R_1\cap\operatorname{Sym}^2T=\langle cd\rangle$ より二つの因子直線は固定または交換される。
+交換後は $c\mapsto Cc,d\mapsto Dd,b\mapsto Bb+Xc+Yd$ と書ける。
+第二式の $c^2$、第三式の $d^2$ 係数の比較から $X=Y=0$ となり、
+残る必要十分条件は $D^2=BC,C^2=BD$ である。
+$u=C/B$ とすると $u^3=1,D/B=u^2$、従って対角部分は記した三元巡回群と全体スカラーで尽きる。
+交換 $S$ と対角生成元 $R$ は $R^3=S^2=1,SRS=R^{-1}$ を満たし、
+六個の異なる行列がネットを可逆に保つ。これで全群と旗への作用が従う。
+\end{proof}
+これは平面ネットの群であり、持ち上げた AS 代数の自己同型群を主張するものではない。

@@ -1,0 +1,23 @@
+{
+  "status": "PASS_ORIGINAL_TZERO_SZERO_HUNIT_EMPTY_OFF_XY1_AND_CUBIC_DIAGONALS",
+  "fresh_full_Szero_original_3L_kernel_Q15_Phi15_and_P": true,
+  "all_closed_open_conditions": [
+    "xy!=1",
+    "x^3!=y^3"
+  ],
+  "H=(2v6-v3)/2_on_v4_zero": true,
+  "H_unit_forces_A0_CminusH": true,
+  "f_zero_reduced_to_pinned_fixed_Szero_empty": true,
+  "h_t_both_units_derived_without_other_coefficient_exceptions": true,
+  "quadric_f_squared_relation": "(4-h*t^2)*f^2=h*t^2",
+  "P_after_relation": "4*t^3",
+  "cleared_Phi12": "4*h*t^4*(2*h+t)*(4-h*t^2)",
+  "cleared_Phi0_at_t_minus2h": "512*h^3*(h^3-1)^2",
+  "telescope_quotients_verified_for_P_and_both_Phi": true,
+  "remaining_unclassified_Szero_candidates_H_zero": true,
+  "AS_sufficiency_or_global_AS4_completion": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 0.025426726999285165
+}

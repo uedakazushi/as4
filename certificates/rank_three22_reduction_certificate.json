@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "scope": "Necessary normal forms for rank-three projections and exclusion of Sym²(U).",
+  "hyperplane_normal_forms": [
+    "x²",
+    "xy-p yx, p!=1 (p=0 included)",
+    "x²+xy-yx"
+  ],
+  "parameter_equivalence": "For nonzero p, p and p^-1 describe the same hyperplane orbit; p=0 is the nonsymmetric rank-one orbit.",
+  "cubic_intersections": [
+    {
+      "quadratic_type": "square",
+      "Q": "Matrix([[1, 0], [0, 0]])",
+      "cubic_constraint_matrix": "Matrix([[1, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0]])",
+      "cubic_basis": "Matrix([[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [1, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 1]])",
+      "dimension": 5,
+      "unit_minor": "1"
+    },
+    {
+      "quadratic_type": "quantum",
+      "Q": "Matrix([[0, 1], [-p, 0]])",
+      "cubic_constraint_matrix": "Matrix([[0, 0, 1, 0, -p, 0, 0, 0], [0, 1, -p, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, -p, 0, 0], [0, 0, 0, 0, 0, 1, -p, 0]])",
+      "cubic_basis": "Matrix([[1, 0, 0, 0], [0, p**2, 0, 0], [0, p, 0, 0], [0, 0, p**2, 0], [0, 1, 0, 0], [0, 0, p, 0], [0, 0, 1, 0], [0, 0, 0, 1]])",
+      "dimension": 4,
+      "unit_minor": "-1"
+    },
+    {
+      "quadratic_type": "Jordan",
+      "Q": "Matrix([[1, 1], [-1, 0]])",
+      "cubic_constraint_matrix": "Matrix([[1, 0, 1, 0, -1, 0, 0, 0], [1, 1, -1, 0, 0, 0, 0, 0], [0, 1, 0, 1, 0, -1, 0, 0], [0, 0, 0, 0, 1, 1, -1, 0]])",
+      "cubic_basis": "Matrix([[1, -1, 1, 0], [-2, 1, 0, 0], [-1, 0, 1, 0], [2, 0, 0, 0], [0, -1, 2, 0], [0, 1, 0, 0], [0, 0, 2, 0], [0, 0, 0, 1]])",
+      "dimension": 4,
+      "unit_minor": "2"
+    }
+  ],
+  "symmetric_plane_top_identity": "M_U[:,(4,6,5,7)] = a³ M_U[:,(0,1,2,3)]",
+  "all_B_coefficient_matrix": "Matrix([[a**3 + a, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, a**3, 0, 0, a, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, a**3 + a, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, a**3, 0, 0, a, 0, 0, 0], [0, a, a**3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, a**3, 0, a, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, a, a**3, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, a**3, 0, a, 0, 0], [0, 0, a, 0, a**3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, a**3, a, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, a, 0, a**3, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, a**3, a, 0], [0, 0, 0, a, 0, 0, a**3, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, a**3 + a, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, a, 0, 0, a**3, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, a**3 + a]])",
+  "determinant": "a**16*(a**2 + 1)**8*(a**4 - a**2 + 1)**4",
+  "determinant_mod_a4_plus1": 16,
+  "obstruction": "Rank(M_U)=rank(M)=3 forces the same column identity on every B row, hence B=0, contradicting the other projection rank.",
+  "remaining": "All rank-three orbit compatibility, regularity and global coverage; this is not a rank-(3,3) classification."
+}

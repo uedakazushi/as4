@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "scope": "Exactlyonezeroamonglowv0,v1,v6:allASregularcandidatesarethealreadyprovedcornerfamilyu*(4u\u00b2+1)!=0;allfibersKoszulAS4,fullisouprime=+-u,allgradedAutGm.",
+  "bc_action_all_primitive_coefficients_checked": [
+    "-v0",
+    "v6",
+    "v7",
+    "v9",
+    "v8",
+    "v10",
+    "v1",
+    "v2",
+    "v4",
+    "v3",
+    "v5",
+    "v12",
+    "v11",
+    "-v13",
+    "-v14"
+  ],
+  "pointwise_cross_slope_action": "rprime=1/r,ellprime=1/ell,verifiedallsixtwo-rowidentitieswithoutdividinganycrossentry",
+  "second_conic_exchange_all_parameters": true,
+  "coverage_argument": "FourunitcasesleaveFnonzerofinitethreecurvesandFzerofinite/infinity/corner.Lineandconic1fullcoverandgrowth;ell!=0onallthreecurvesallowsbcconicexchange.FzerootherchartsallH5>=59.TheonlyremainingrankdropcornerisfullyregularwithcompleteisoAut.",
+  "dependencies": [
+    {
+      "case": "atlas",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_atlas_certificate.json",
+      "sha256": "fc6b57af63dfa7d2fc231f340e2e572d31af81ddbcce1085a7c82bef7606f96f"
+    },
+    {
+      "case": "unit_charts",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_unit_charts_certificate.json",
+      "sha256": "2edfd2c793164782010d7bad5c96ec0d7feffc11b8d221c46d7f1c13c14acf7d"
+    },
+    {
+      "case": "finite_eliminant",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_finite_eliminant_certificate.json",
+      "sha256": "b7267a11ec73d4c72917db687405548bd894186cacd95fee64dbfdf41979a22b"
+    },
+    {
+      "case": "curve_cover",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_curve_cover_certificate.json",
+      "sha256": "35ac1fbfcb4de942674ac15cb1bfd14c80ca02cd86fb9619a239d2f913a650da"
+    },
+    {
+      "case": "curve_growth",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_curve_growth_certificate.json",
+      "sha256": "6d58608150508305f1941c5777d3e4764c261fe1585c74a7a31167f418d9cea4"
+    },
+    {
+      "case": "Fzero_cover",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_Fzero_cover_certificate.json",
+      "sha256": "6df92969c6465d09a5f1a3c6365b1a1e774650c152c36fb155b369369dbe0ff1"
+    },
+    {
+      "case": "Fzero_growth",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_Fzero_growth_certificate.json",
+      "sha256": "3b0f9f1fe647402651fb446c99b7a5a225a74233e35edce642b59fd48533f7dc"
+    },
+    {
+      "case": "corner_cover",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_corner_cover_certificate.json",
+      "sha256": "5be987ce92bf7b538bd33dc58bfa8a2c49bd4809b379827be6843f3f6a477465"
+    },
+    {
+      "case": "corner_regular",
+      "certificate": "certificates/scalar_quarter_finite_three_simple_lambda3_onezero_corner_regular_certificate.json",
+      "sha256": "553a4f852b6eed9610bca6dce372c5a5f03237101031634dfb7fcacc1dfbda59"
+    }
+  ],
+  "limitations": [
+    "Lowopeneveryfiberregularityandglobalclassificationremainopen.",
+    "Independent audit pending;novelty unsearched;finite-three30/31."
+  ],
+  "elapsed_seconds": 2.52047707400925
+}

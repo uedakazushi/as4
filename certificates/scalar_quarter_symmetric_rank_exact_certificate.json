@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "For scalar +/-i, rSS=6-2c+rank(beta restricted to C), with C=R intersection wedge²V. In particular c1 has rSS4 and c0 has rSS6. A nondecomposable unique commutator in c1 forces at least four linear syzygies.",
+  "all10_canonical_symplectic_positions": [
+    {
+      "commutator_dimension": 0,
+      "restricted_symplectic_rank": 0,
+      "symmetric_block_rank": 6,
+      "canonical_C_basis_indices": []
+    },
+    {
+      "commutator_dimension": 1,
+      "restricted_symplectic_rank": 0,
+      "symmetric_block_rank": 4,
+      "canonical_C_basis_indices": [
+        0
+      ]
+    },
+    {
+      "commutator_dimension": 2,
+      "restricted_symplectic_rank": 0,
+      "symmetric_block_rank": 2,
+      "canonical_C_basis_indices": [
+        0,
+        2
+      ]
+    },
+    {
+      "commutator_dimension": 2,
+      "restricted_symplectic_rank": 2,
+      "symmetric_block_rank": 4,
+      "canonical_C_basis_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "commutator_dimension": 3,
+      "restricted_symplectic_rank": 0,
+      "symmetric_block_rank": 0,
+      "canonical_C_basis_indices": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "commutator_dimension": 3,
+      "restricted_symplectic_rank": 2,
+      "symmetric_block_rank": 2,
+      "canonical_C_basis_indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "commutator_dimension": 4,
+      "restricted_symplectic_rank": 2,
+      "symmetric_block_rank": 0,
+      "canonical_C_basis_indices": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "commutator_dimension": 4,
+      "restricted_symplectic_rank": 4,
+      "symmetric_block_rank": 2,
+      "canonical_C_basis_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "commutator_dimension": 5,
+      "restricted_symplectic_rank": 4,
+      "symmetric_block_rank": 0,
+      "canonical_C_basis_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "commutator_dimension": 6,
+      "restricted_symplectic_rank": 6,
+      "symmetric_block_rank": 0,
+      "canonical_C_basis_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "allowed_symmetric_ranks": {
+    "0": [
+      6
+    ],
+    "1": [
+      4
+    ],
+    "2": [
+      2,
+      4
+    ],
+    "3": [
+      0,
+      2
+    ],
+    "4": [
+      0,
+      2
+    ],
+    "5": [
+      0
+    ],
+    "6": [
+      0
+    ]
+  },
+  "unique_commutator_full_support_test": {
+    "Pfaffian": "p0*p5 - p1*p4 + p2*p3",
+    "determinant_equals_pfaffian_square": true
+  },
+  "limitations": [
+    "The general formula is proved by symplectic orthogonals in the manuscript; canonical finite checks are not an independent audit.",
+    "The rank table gives linear-algebra possibilities, not existence in every commutator stratum.",
+    "c1 height2/3, c0, other global strata, independent audit and novelty remain open."
+  ]
+}

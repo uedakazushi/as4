@@ -1,0 +1,3 @@
+from pathlib import Path
+import sympy as S,time,json,sys
+kind=sys.argv[1];st=time.monotonic();h=S.Symbol('h');A=8*h**9+36*h**6+36*h**3+9;a=S.CRootOf(A,0);z=a**3;b=6*z*z+11*z+3;s=-(4*z+1)/(2*b);gamma=-(2*z*z+11*z+9)/(a*(2*z+1))if kind=='infinity'else-((2*z*z+11*z+9)*s*s+2*(z+3)*s+1)/(a*(2*z+1));print('FIELD_MODEL',kind,'START',time.monotonic()-st,flush=True);K=S.QQ.algebraic_field(S.I,a,S.sqrt(gamma));print('FIELD_DONE',K.mod.degree(),time.monotonic()-st,flush=True);aa=K.from_sympy(a);ff=K.from_sympy(S.sqrt(gamma));print('VALUES_CONVERTED',time.monotonic()-st,flush=True);Path('work/3755_'+kind+'_field_probe.json').write_text(json.dumps({'status':'PASS_PROJECTIVE_F_FIELD_SETUP','kind':kind,'degree':int(K.mod.degree()),'seconds':time.monotonic()-st},indent=2)+'\n')

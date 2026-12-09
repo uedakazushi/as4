@@ -1,0 +1,29 @@
+
+Legend for f4 information
+--------------------------------------------------------
+deg       current degree of pairs selected in this round
+sel       number of pairs selected in this round
+pairs     total number of pairs in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current f4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  4       3      18       7 x 146        33.56%        3 new       0 zero         0.00 | 0.00
+  5      25      25     105 x 976         5.60%       25 new       0 zero         0.00 | 0.00
+  6     101     104     530 x 3551        5.20%       79 new      22 zero         0.01 | 0.01
+  6      71     377     701 x 5143        5.46%       67 new       4 zero         0.02 | 0.02
+  7     713     722    3936 x 16596       3.42%      413 new     300 zero         0.70 | 0.70
+  7    1399    2144    6516 x 21166       5.91%     1053 new     346 zero         4.95 | 4.95
+  7    3097    5815   10036 x 22882       9.66%     1920 new    1177 zero        32.14 | 32.14
+  7    2887   14445   11717 x 22748      11.58%      232 new    2714 zero        18.88 | 18.88
+  7    1028   10894    9675 x 22266      11.43%       81 new     989 zero         5.86 | 5.86
+  7     292   10001    8123 x 21113      11.00%       24 new     268 zero         2.34 | 2.34
+  7      11    9912    6526 x 19012      11.70%        1 new      10 zero         0.55 | 0.55
+  8    9909    9911   37810 x 54736       5.99%
+TIMEOUT

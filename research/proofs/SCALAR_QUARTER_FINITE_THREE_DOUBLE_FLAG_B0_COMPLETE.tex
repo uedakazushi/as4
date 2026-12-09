@@ -1,0 +1,167 @@
+\clearpage
+\section{二重点型の零持上げ旗における二正則類}
+\begin{theorem}\label{thm:scalar-quarter-finite-three-double-flag-b0-complete}
+中山 $iI$、実交換子次元零で、対称射影が
+$U=\langle b^2,bc,ac,ad,cd,d^2\rangle$ と線形同値な所要対象は、
+以下の互いに非同型な二代数 $\mathcal B_0,\mathcal B_2$ で尽くされる。
+\[
+\begin{array}{ll}
+\mathcal B_0:&[a,b]=-id^2/2,\quad cb=-ibc,\quad ca=iac+2ibc,\\
+&da=-iad-2iac-2ibc,\quad cd+dc=-d^2,\quad cd-dc=2ib^2;\\[2pt]
+\mathcal B_2:&[b,d]=id^2,\quad[d,a]=ib^2,\quad[a,b]=i(ad+da),\\
+&ca=iac,\quad cb=ibc,\quad cd=idc.
+\end{array}
+\]
+両者はAS正則、大域次元四、Hilbert級数 $(1-t)^{-4}$ であり、全次数付き自己同型群は
+\[
+\begin{aligned}
+\operatorname{Aut}_{\rm gr}\mathcal B_0
+ &=\{\operatorname{diag}(t,t,\epsilon t,\epsilon t):t\ne0,\ \epsilon^2=1\}
+ \cong\mathbb G_m\times C_2,\\
+\operatorname{Aut}_{\rm gr}\mathcal B_2
+ &=\{\operatorname{diag}(t,t,z,t):tz\ne0\}\cong\mathbb G_m^2.
+\end{aligned}
+\]
+中山 $-iI$ の二類は係数共役で得られる。
+\end{theorem}
+\begin{proof}[全候補の帰着]
+対称基底を $q=(b^2,bc,ac,ad,cd,d^2)$ とし、積は対称テンソルで持ち上げる。
+交代基底は $i(a\wedge b,a\wedge c,a\wedge d,b\wedge c,b\wedge d,c\wedge d)$ とする。
+この十二列の枠を $Z$ と書く。完全巡回核は十五次元である。
+交代行列 $C$ の自由成分 $v_0,\ldots,v_{14}$ は、零始まりの添字で順に
+\[
+\begin{gathered}
+(0,1),(0,2),(0,4),(1,2),(1,3),(1,4),(1,5),(1,8),\\
+(2,3),(2,4),(2,5),(3,4),(3,5),(3,11),(4,5)
+\end{gathered}
+\]
+とする。他の成分は全巡回線形方程式から一意に決まる。
+$P=\operatorname{Pf}(C_{SS})\ne0$ とし、原始八次主Pfaffianと $hP-1$ を課す。
+$K_{ab}$ 行の係数行空間の基底は $(v_1,v_4,v_7)$ である。
+全零行は $k\langle a,b\rangle/(b^2)$ への指数商で排除されるため、
+トップ直線の倍率で最初の非零成分を一とする三場合を考えればよい。
+各場合で以下の必要条件を、原始イデアルから厳密有理所属として全列再実行する。
+
+第一の場合 $v_1=1$ では
+\[
+\begin{gathered}
+v_3=v_4=v_6=v_7=v_8=v_{13}=0,\quad v_{10}=v_{11}/2,\quad v_5=v_0v_9,\\
+v_{11}^2=2v_9v_{12},\quad v_{14}=-v_2v_{11}/2,\quad v_5v_{12}h=1.
+\end{gathered}
+\]
+従って $v_0v_9v_{11}\ne0$ である。
+この射影の全安定化群は
+\[
+a\mapsto\alpha a+A d,\quad b\mapsto\beta b,\quad c\mapsto\gamma c,
+\quad d\mapsto\delta d,\qquad\alpha\beta\gamma\delta\ne0.
+\]
+実際、二重点と単純点、接方向および旗の保存により平面上の群は対角になり、
+$d$ の加算は $a$ にのみ許される。
+単位対角の加算 $a\mapsto a+A d$ は
+\[
+\begin{aligned}
+v'_2&=v_2+Av_1,&v'_5&=v_5+Av_3,&v'_6&=v_6+Av_4,\\
+v'_{10}&=v_{10}+Av_8,&v'_{11}&=v_{11}-Av_8,
+&v'_{13}&=v_{13}-Av_8/2,\\
+v'_{14}&=v_{14}+A(v_{10}-v_{11})+A^2v_8
+\end{aligned}
+\]
+と作用し、他は不変である。$A=-v_2$ で $v_2,v_{14}$ を消す。
+四成分 $(v_1,v_0,v_9,v_{11})$ のトーラス指標行列式は八なので、代数閉体上で全て一にできる。
+唯一の候補の非零成分は
+\[
+(v_0,v_1,v_5,v_9,v_{10},v_{11},v_{12})=(1,1,1,1,1/2,1,1/2).
+\tag{$B_0$}
+\]
+
+第二の場合 $v_1=0,v_4=1$ では
+\[
+\begin{gathered}
+v_2=v_3=v_5=v_8=v_{12}=0,\quad4v_7^2+1=0,\quad v_{10}=-2v_{13},\\
+v_{11}=4v_7v_{13},\quad v_{14}=-v_6(v_{11}+2v_{13}),\quad
+2v_0v_{13}^2h=v_7.
+\end{gathered}
+\]
+$v_9$ は自由である。$A=-v_6$ で $v_6,v_{14}$ を消す。
+$(v_4,v_0,v_{13})$ の指標階数は三で、$v_0=v_{13}=1$ にできる。
+$v_9\ne0$ では追加指標を含む行列式が $-4$ なので $v_9=1$ にもできる。
+従って $v_7=\pm i/2,v_9=0,1$ の四点で覆われる。
+四点全ての三次関係行列の階数は四十三であり、$\dim A_3=64-43=21$ となって排除される。
+この階数は原始行列の厳密因子分解で認証する。
+
+第三の場合 $v_1=v_4=0,v_7=1$ では
+\[
+v_2=v_3=v_5=v_6=v_8=v_9=v_{12}=0,\quad v_{10}=-v_{13},\quad
+v_{11}=2v_{13},\quad2v_0v_{13}^2h+1=0.
+\]
+$v_{14}$ は自由で、$A=v_{14}/(3v_{13})$ により消える。
+$(v_7,v_0,v_{13})$ の独立指標により、唯一の候補は
+\[
+(v_0,v_7,v_{10},v_{11},v_{13})=(1,1,-1,2,1),\qquad v_j=0\text{（他）}.
+\tag{$B_2$}
+\]
+これで全候補を尽くす。
+\end{proof}
+\begin{proof}[二点の存在と全次数の正則性]
+両点のSchur条件は零で、$\det C_{SS}$ は順に $1/4,4$ である。
+関係空間 $\operatorname{im}(ZC_{:,S})$ は定理の六関係と一致する。
+$B_2$ では $d<b<a<c$ の六下降対を書き換える四重なりが全て解消する。
+従ってPBWかつKoszulで所要Hilbert級数を持つ。
+巡回トップ $ZCZ^t$ の左収縮は列 $abc,abd,acd,bcd$ で小行列式 $i/4$ を持つ。
+中間階数六と巡回性を合わせ、二次双対FrobeniusからAS正則性が従う。
+
+$B_0$ は次の有限アポーラル証明を使う。
+$S=C_{SS}$ の非零上三角成分は
+\[
+S_{01}=S_{02}=S_{14}=S_{24}=S_{34}=1,\qquad S_{25}=S_{35}=1/2
+\]
+で、$C_{KS}S^{-1}$ は
+\[
+\begin{pmatrix}
+0&0&0&0&1&-2\\
+0&0&-1/2&1&0&0\\
+0&0&0&1/2&0&0\\
+0&1/2&-1&1&0&0\\
+0&0&0&0&0&0\\
+1/2&0&0&0&0&0
+\end{pmatrix}.
+\]
+これらでトップ $w=ZCZ^t$ を明示する。全二百五十六係数で巡回等式を満たす。
+左収縮核によるアポーラル商 $E$ を、次数四より上は零として定める。
+スカラー巡回性により収縮核は両側イデアルであり、相補収縮の完全対により $E$ はFrobeniusである。
+全平坦化の階数は $(1,4,6,4,1)$ である。
+この段階では $E$ が二次生成関係を持つとは仮定しない。
+
+双対文字を $A,B,C,D$、$I_T=E\langle T\rangle$ と書く。
+以下がKoszul filtrationである。表のcolonは $(J:x)=\{e:ex\in J\}$ である。
+\[
+\begin{array}{c|c|c|c|c}
+I&J&x&(J:x)&(\dim I_n)_{n=0}^4\\\hline
+I_A&0&A&I_A&(0,1,3,3,1)\\
+I_{AB}&I_A&B&I_{AD}&(0,2,5,4,1)\\
+I_{ABC}&I_{AB}&C&I_{ABC}&(0,3,6,4,1)\\
+I_{AD}&I_A&D&I_{AB}&(0,2,5,4,1)\\
+I_{ABCD}&I_{ABC}&D&I_{ABCD}&(0,4,6,4,1)
+\end{array}
+\]
+各等式は全次数零から四で厳密線形代数により確認し、それより上は両辺零である。
+計算は $\mathbb Q(\zeta_8)$、$i=\zeta_8^2$ 上で再実行し、使用する全小行列式の可逆性も検査する。
+完全列 $I/J\cong E/(J:x)(-1)$ を用いるKoszul filtrationの帰納法により $E$ はKoszulとなる。
+特に $E$ は二次代数であり、その次数二の消滅空間は元の関係空間の直交補である。
+従って $E=A^!$ で、双対性から $A$ もKoszul、Hilbert級数 $(1-t)^{-4}$、AS正則四次元となる。
+巡回トップは両点の中山を $iI$ と定める。
+有限次数のHilbert級数一致だけからKoszul性を結論していない。
+\end{proof}
+\begin{proof}[全同型と自己同型]
+全同型は一意のトップ直線と対称射影を保ち、上記の全安定化群に属する。
+$v_1$ の零・非零は不変なので二点は同型でない。
+$B_0$ では $v'_2=Av_1$、$B_2$ では $v'_{14}=-3Av_{13}$ により加算は必ず零である。
+残る対角指標の比較は、順に
+\[
+\alpha=\beta,\quad\delta^2=\beta^2,\quad\gamma\delta=\beta^2;
+\qquad \alpha=\beta=\delta
+\]
+を与える。これらは十分でもあり、定理の全群となる。
+通常同型の存在も既述の次数付き帰着で同じ二類へ帰着する。
+\end{proof}
+独立数学監査と新規性調査は未了である。他の射影型と全体分類は継続課題である。

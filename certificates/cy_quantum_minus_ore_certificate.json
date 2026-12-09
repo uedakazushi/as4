@@ -1,0 +1,385 @@
+{
+  "status": "PASS",
+  "scope": "Complete isomorphism and graded automorphism classification of quadratic derivation Ore extensions of the minus-one quantum3-plane.",
+  "derivation_equation_shape": [
+    30,
+    18
+  ],
+  "equation_rank": 12,
+  "derivation_dimension": 6,
+  "derivations": "ad(linear form)+delta; delta x=alpha*y*z, delta y=beta*z*x, delta z=gamma*x*y.",
+  "PBW_overlaps": [
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ],
+  "outer_flattening_minor": "-1",
+  "relation_minor": "-1",
+  "wedge_pairing": "diag(alpha,beta,gamma)",
+  "normal_forms": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "full_isomorphism_condition": "x_i -> s_i*x_pi(i), f -> t*f; t*s_i*beta_pi(i)=sgn(pi)*alpha_i*s_j*s_k. No residual linear addition to f in the outer normal forms.",
+  "full_nonzero_aut": "Gm x S4",
+  "finite_aut_matrices": [
+    {
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "signs": [
+        1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "signs": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "signs": [
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "signs": [
+        1,
+        1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "signs": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "signs": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "signs": [
+        1,
+        1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "signs": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "signs": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "signs": [
+        1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "signs": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "signs": [
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "signs": [
+        1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "signs": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "signs": [
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "signs": [
+        1,
+        1,
+        -1
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "signs": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "signs": [
+        -1,
+        -1,
+        -1
+      ]
+    }
+  ],
+  "S4_witness": "Faithful permutation action on the four lines (1,+/-1,+/-1).",
+  "full_column_rank_three_point": {
+    "parameters": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "change": "x=b+i*c, y=b-i*c, z=a+d, f=a-d",
+    "outer_coefficients": [
+      "2",
+      "-2",
+      "2*i"
+    ]
+  },
+  "central_regular_sequence_at_normalized_point": [
+    "x²-y²",
+    "y²-z²"
+  ],
+  "generic_central_sequence_argument": "The center bundle from96 has rank2 near this point. Every graded component of A has the same dimension at this regular point and at the generic regular point95. Injectivity of multiplication by the first central element, and then the second modulo the first, follows in every degree from nonzero specialization minors. Thus the geometric generic quadratic center is a regular sequence; its quotient is Koszul with dimensions4n for n>=1.",
+  "limitations": [
+    "Only the stated Ore subclass is classified; the generic rank-three family has no such AS3 subalgebra.",
+    "Independent audit and novelty search pending."
+  ]
+}

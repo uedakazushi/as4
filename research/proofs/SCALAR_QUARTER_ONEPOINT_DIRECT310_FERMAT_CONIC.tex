@@ -1,0 +1,42 @@
+\subsection{残る三混合平方ネットのトップ方向を含む一円錐曲線}
+\label{subsec:scalar-quarter-onepoint-direct310-fermat-conic}
+節\ref{subsec:scalar-quarter-onepoint-direct309-fermat-ramification-empty}の
+$(t,h,q)$ を使うと、残る全ての候補に
+\[
+ F=t^2h^2+t^2+h^2=0
+\]
+が必要である。すなわち $(1/t,1/h)$ は一つの非特異円錐曲線上にある。
+
+\begin{proof}
+節\ref{sec:scalar-quarter-onepoint-fermat-remaining-atlas}の三混合完全核の
+自由位相を $u_0,\ldots,u_8$ とし、その最初の二つのトップ成分を
+$-4u_3,-4u_4$ と書く。$u_3=w\ne0$, $u_4=tw$ と置く。
+$(x,y,z)=q(t/h-h/t,t-1/t,h-1/h)$ を、
+主対称 Pfaffian $P$ と全ての八次主 Pfaffian $Q_i$ に代入する。
+各々の $t,h$ の単項式分母を払った式を $\widetilde P,\widetilde Q_i$ とする。
+$t,h$ は既証単元である。
+
+次の $G$ と $D$ を使う。
+\[
+ G=2t^2h^2-t^2+h^2,\qquad
+ D=\tfrac12(h^2-1)h^4(t^2-1)^4(t^2-h^2)^4 FG .
+\]
+固定計算は $i$ と $e\in\{0,1\}$ の二百一組に対して、
+二変数有理係数多項式 $W_{i,e}\in\mathbb Q[t,h]$ による
+\[
+  D q w\,\widetilde P=\sum_{i,e} W_{i,e}\,q^e\widetilde Q_i
+\]
+を検査する。両辺を八位相と $q$ について展開し、全係数を
+$\mathbb Q[t,h]$ 上で比較するため、$t,h$ の特殊化に制限を加えない。
+元候補では $qw\widetilde P\ne0$、全 $\widetilde Q_i=0$ である。
+既知単元を除くと $FG=0$ となる。
+
+生成元 $b,c$ の交換と $a$ の平行移動は同じ正規形で
+$(x,y,z)\mapsto(-x,z,y)$ と作用する。トップ三辺の比
+$(1,t,-h)$ はこの交換で $(-1,-h,t)$ となり、再規格化すれば
+$(t,h)\mapsto(h,t)$ である。ここでは二個の $a$ を含むトップ成分を使うため
+$a$ の平行移動は影響しない。$F$ は対称であり、
+$G(t,h)-G(h,t)=2(h^2-t^2)$ は単元であるから $F=0$ が従う。
+固定検算は \path{code/verify_scalar_quarter_onepoint_direct310_fermat_conic.py}、
+全重みは \path{certificates/scalar_quarter_onepoint_direct310_fermat_conic.json.gz} にある。
+\end{proof}

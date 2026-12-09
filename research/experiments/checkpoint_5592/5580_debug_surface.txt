@@ -1,0 +1,41 @@
+ALL256_W_GAUSSIAN_TWO_PARAMETER_READY 0.41776303500228096
+UNIFORM_APOLAR_B2_READY 0.5072334940050496
+UNIFORM_ALL_DEGREES_APOLAR_COORDINATES_READY 0.530327340005897
+GENERIC_POINT_QUADRATIC_READY False 2.0942732350013102
+GENERIC_SIX_POINTS_FOUR_CYCLE_EXACT 3.381590552002308
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+NATIVE_APOLAR_IDEAL_PASS 36
+NATIVE_APOLAR_IDEAL_PASS 22
+NATIVE_APOLAR_IDEAL_PASS 31
+NATIVE_APOLAR_IDEAL_PASS 23
+NATIVE_APOLAR_IDEAL_PASS 25
+NATIVE_APOLAR_IDEAL_PASS 8
+NATIVE_APOLAR_IDEAL_PASS 13
+NATIVE_APOLAR_IDEAL_PASS 10
+NATIVE_APOLAR_IDEAL_PASS 15
+NATIVE_APOLAR_IDEAL_PASS 2
+NATIVE_APOLAR_IDEAL_PASS 1
+NATIVE_APOLAR_COLON_PASS 36
+NATIVE_APOLAR_COLON_PASS 22
+NATIVE_APOLAR_COLON_PASS 31
+NATIVE_APOLAR_COLON_PASS 23
+NATIVE_APOLAR_COLON_PASS 25
+NATIVE_APOLAR_COLON_PASS 8
+NATIVE_APOLAR_COLON_PASS 13
+NATIVE_APOLAR_COLON_PASS 10
+NATIVE_APOLAR_COLON_PASS 15
+NATIVE_APOLAR_COLON_PASS 2
+NATIVE_APOLAR_COLON_PASS 1
+Traceback (most recent call last):
+  File "/workspace/as4/work/5580_debug_surface.py", line 103, in <module>
+    out=certify(ww,Bp,lambda v:v.v[0],p,spaces,pts,table,int(ref['full']),coordinate_data=dd,unit_callback=unit,unit_pivot_search=True);ns=out.pop('pivot_norms');assert len(ns)==189 and all(ns);assert out['basis_trace']==generic['basis_trace']and out['ideal_dimensions']==generic['ideal_dimensions']
+                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "/workspace/as4/work/5580_debug_surface.py", line 103, in <module>
+    out=certify(ww,Bp,lambda v:v.v[0],p,spaces,pts,table,int(ref['full']),coordinate_data=dd,unit_callback=unit,unit_pivot_search=True);ns=out.pop('pivot_norms');assert len(ns)==189 and all(ns);assert out['basis_trace']==generic['basis_trace']and out['ideal_dimensions']==generic['ideal_dimensions']
+                                                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,44 @@
+{
+  "status": "PASS_EXACT_CURVE_IDENTITIES_AND_DELETION_DIVISOR_STABILIZER",
+  "source": "completed claim672 mixed-axis isomorphism-class parameter curve, one Nakayama sign",
+  "minimal_model": "y^2+x*y=x^3-4*x-1",
+  "forward": {
+    "x": "u-2",
+    "y": "(Y-u+2)/2"
+  },
+  "inverse": {
+    "u": "x+2",
+    "Y": "2*y+x"
+  },
+  "c4": 193,
+  "c6": 575,
+  "discriminant": 3969,
+  "j": "7189057/3969",
+  "external_identification": {
+    "source": "https://www.lmfdb.org/EllipticCurve/Q/21/a/5",
+    "retrieved_UTC": "2026-11-02",
+    "LMFDB_label": "21.a5",
+    "Cremona_label": "21a1",
+    "modular_curve_model": "X_0(21)",
+    "scope": "external identification of the explicitly verified Weierstrass model"
+  },
+  "deleted_points": [
+    "O",
+    "(1,3)",
+    "(4,0)",
+    "(4+3i,15i)",
+    "(4-3i,-15i)"
+  ],
+  "geometric_automorphism_group_of_punctured_parameter_curve": "C2",
+  "nontrivial_involution": [
+    "(4u-7)/(u-4)",
+    "9Y/(u-4)^2"
+  ],
+  "ten_possible_maps_checked": 10,
+  "limitations": [
+    "No universal moduli property asserted.",
+    "No algebra isomorphism, Zhang twist equivalence, or derived equivalence follows from this curve automorphism.",
+    "No new AS-existence or global-exhaustion claim.",
+    "Mordell-Weil rank and rational-point exhaustion are not independently proved here."
+  ]
+}

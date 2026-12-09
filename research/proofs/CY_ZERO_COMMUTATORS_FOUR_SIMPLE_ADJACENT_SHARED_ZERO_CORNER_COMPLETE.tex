@@ -1,0 +1,188 @@
+\clearpage
+\section{四単純基点型の隣接共有係数・二対角零の角}
+\label{sec:cy-zero-commutators-four-simple-adjacent-shared-zero-corner-complete}
+本節の範囲は
+\[
+ x_1=x_4=1,\qquad x_0=x_2=x_3=0,\qquad x_5\text{ は任意}
+ \tag{AZ1}
+\]
+およびその全monomial軌道である。前節までの$x_3=x_4=0$とは異なる共有支持を許す。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-adjacent-shared-zero-corner-complete}
+(AZ1)の全AS正則対象は、次の六つの相異なる通常同型類で尽くされる。
+まず$\omega^2+\omega+1=0$を満たす一つの原始三乗根を固定する。
+二つの新しい類$L^\eta_\omega$は$\eta=\pm1$に対して
+\[
+\begin{gathered}
+ \lambda=\omega,\quad g=(2\omega+1)/24,\quad x_1=x_4=1,\\
+ x_6=x_{17}=\eta(\omega+2)/6,\quad
+ x_{11}=\eta(\omega+2)/12,\quad x_8=\eta(\omega+1)/4,\\
+ x_{15}=\eta/4,\quad x_{13}=-1/12,\quad x_{19}=\omega/12
+\end{gathered}
+\tag{AZ2}
+\]
+とし、他の$x_j$を零として定義される。
+残る四つは定理\ref{thm:cy-zero-commutators-four-simple-imaginary-boundary-complete}の
+$J^\eta_h$のうち
+\[
+ \eta=\pm1,\qquad h^2=i/32\text{ または }-i/32
+ \tag{AZ3}
+\]
+である。
+全てKoszulな四次元CY型AS正則代数で、Hilbert級数は$(1-z)^{-4}$となる。
+
+両方の三乗根を用いた表示では、全同型条件は
+\[
+ L^\eta_\lambda\simeq L^{\eta'}_{\lambda'}
+ \quad\Longleftrightarrow\quad
+ (\lambda',\eta')=(\lambda,\eta)\text{ または }(\lambda^2,-\eta)
+ \tag{AZ4}
+\]
+である。各$L$の次数付き自己同型群の単位連結成分は$\mathbb G_m^2$、成分数は三である。
+四つの$J$の自己同型群は既出の通りスカラー$\mathbb G_m$である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{被覆と第五係数非零側}
+(AZ1)を保つ残余対角変換は、全体スカラーを除けば
+$\operatorname{diag}(1,1,z,1)$であり、$x_5$を$x_5/z$へ写す。
+従って$x_5=0,1$の二つで全範囲を被覆する。
+全$D=0$に対し、$\lambda,\lambda+1$だけを単元として線型消去する。
+$x_5=1$では$b=x_{11},c=x_8,w=x_7$が残り、残余式の一つは
+\[
+ c\{(\lambda+1)^2b+\lambda^2c\}=0
+ \tag{AZ5}
+\]
+の単元倍である。$c=0$を代入し、$s\lambda(\lambda+1)-1$を加えた
+$\mathbb Q[s,w,b,\lambda]$の辞書式Groebner基底は$\{1\}$である。
+$c\ne0$側では$b=-\lambda^2c/(\lambda+1)^2$を代入する。
+$s c\lambda(\lambda+1)-1$で飽和した残余イデアルは
+\[
+ \bigl(64c^2-1,\ 2\lambda^2+2\lambda+1,\
+ w+2(\lambda+1)c,\ s c\lambda(\lambda+1)-1\bigr)
+ \tag{AZ6}
+\]
+と完全に一致する。従って四点
+\[
+ \lambda=(-1+\varepsilon i)/2,\quad c=\sigma/8,\quad
+ b=c,\quad w=-2(\lambda+1)c,\qquad \varepsilon,\sigma=\pm1
+ \tag{AZ7}
+\]
+だけが残る。逆代入で全$D=0$を確認した。
+
+これらは全て既出の$J$に一致する。生成元の添字を$0,1,2,3$とし、
+$\varepsilon=-1$では列置換$(1,2,3,0)$、$\varepsilon=1$では$(2,1,3,0)$を使う。
+置換後の係数を$\beta=x_1^\sigma,b_0=x_0^\sigma,b_5=x_5^\sigma$とすると、
+いずれも$\beta b_0b_5\ne0$であり、
+\[
+ \operatorname{diag}(1,z\beta/b_0,z,\beta),\qquad z^2=b_0b_5
+ \tag{AZ8}
+\]
+による再規格化は$\lambda'=i,g'=i/8$および
+\[
+ \eta_J=-\varepsilon\sigma,\qquad h_J^2=\varepsilon i/32
+ \tag{AZ9}
+\]
+を与える。全混合行列の一致を$z^2-b_0b_5$を法として確認したので、
+これは通常の可逆線型変換による同型である。
+$J$の同型条件は$\eta_J$と$h_J^2$が一致することなので、四点は相異なる。
+
+\paragraph{第五係数零側の全解}
+$x_5=0$では$b=x_{11},u=x_6,c=x_8,w=x_7,r=x_9$を残す。
+まず$w,r$を含まない残余式を調べる。
+$u=0$側の$\lambda(\lambda+1)$で飽和したイデアルは
+\[
+ 16b^2-\lambda^2,\qquad\{\lambda c-(\lambda+1)b\}^2
+ \tag{AZ10}
+\]
+を含む。平方の所属から体上の点について
+$\lambda c=(\lambda+1)b$が従うので、
+$b=\sigma\lambda/4,c=\sigma(\lambda+1)/4$となる。
+全残余式を戻すと$r=0$であり、$w$は任意である。
+この全族は
+\[
+ x_1=x_4=1,\quad x_7=w,\quad x_{16}=w/(\lambda+1),\quad
+ x_{15}=-\sigma/4,\quad x_{11}=\sigma\lambda/4,\quad
+ x_8=\sigma(\lambda+1)/4,\quad g=-1/8
+ \tag{AZ11}
+\]
+で、他の$x_j$は零となる。
+両符号について$\mathbb Q(\lambda,w)$上の三次全語商の次元は22である。
+元の関係行列の係数の分母は許容単元だけであり、その階数は特殊化で増えない。
+従って全許容特殊値でも三次次元は22以上となり、目標値20を超えるため全て除外される。
+
+$u\ne0$側では$s u\lambda(\lambda+1)-1$による飽和を使う。
+$w,r$を含まない残余イデアルは
+\[
+ \bigl(\lambda^2+\lambda+1,\ 2b-u,\ 2c-(\lambda+2)u,\
+ 12u^2-\lambda-1,\ s u\lambda(\lambda+1)-1\bigr)
+ \tag{AZ12}
+\]
+と一致する。さらに全残余式を加えたイデアルは、(AZ12)に$w,r$を加えたものと一致する。
+これは$\mathbb Q[s,c,b,u,\lambda]$、および消去後の
+$\mathbb Q[s,w,r,u,\lambda]$の辞書式基底の一致として検証した。
+$(\lambda+2)^2=3(\lambda+1)$なので
+$u=\eta(\lambda+2)/6$と書け、逆代入はちょうど(AZ2)を与える。
+ここでも全$D=0$を逆代入で確認している。
+
+\paragraph{正則性の有限証明}
+$\lambda=\omega$に対し$\mathbb Q(\sqrt{-3})$上で有限双対$E$を計算する。
+両符号とも次数別次元は$1,4,6,4,1,0$で、次数一から三までの相補的次数との
+積のFrobenius対合は全て非退化である。
+次の右イデアルの集合はKoszul filtrationを与える。
+\[
+ 0,(a),(b),(d),(a,b),(a,d),(b,d),(a,b,d),E_+.
+ \tag{AZ13}
+\]
+ここで右イデアル$J$と生成元$v$について$(J:v)=\{e\in E:ve\in J\}$とする。
+両符号に共通して
+\[
+ (0:a)=(a),\quad(0:b)=(b),\quad(0:d)=(d),\quad
+ ((a,b):d)=(a,b,d),\quad((a,b,d):c)=E_+
+\]
+である。残る三つは次の通りとなる。
+\[
+\begin{array}{c|ccc}
+ \eta&\multicolumn{3}{c}{\text{colon の等式}}\\ \hline
+ +1&((b):a)=(a,d)&((a):d)=(b,d)&((d):b)=(a,b)\\
+ -1&((a):b)=(b,d)&((b):d)=(a,d)&((d):a)=(a,b)
+\end{array}
+\tag{AZ14}
+\]
+各等式は全次数で検査した。五次が零なので、これは有限次数だけの予想ではなく
+イデアル全体の等式である。Koszul filtrationとFrobenius性から
+$E$はKoszulであり、その二次双対は所要の四次元AS正則代数となる。
+反巡回テンソルからCY性も従う。代数体の他の埋め込みにも同じ証明が適用される。
+
+\paragraph{全同型と自己同型}
+射影対称関係空間の全安定化群はmonomial群なので、その全24置換を調べればよい。
+(AZ2)の共有係数の支持は
+\[
+ \{x_1,x_4,x_6,x_{13},x_{17},x_{19}\}
+\]
+であり、有向グラフでは$a,b,d$上の全双方向三角形と孤立頂点$c$を与える。
+従って$c$を固定する六置換だけが候補となる。
+置換後の係数$\alpha=x_4^\sigma,\beta=x_1^\sigma$を使うと、全対角規格化は
+\[
+ T=\operatorname{diag}(1,\alpha,z,\beta),\qquad z\ne0
+ \tag{AZ15}
+\]
+である。六置換の全混合行列を比較すると、三つの偶置換は
+$(\lambda,\eta)$を保ち、三つの奇置換は$(\lambda^2,-\eta)$へ写す。
+これが(AZ4)の必要十分条件である。
+全自己同型は
+\[
+ u\operatorname{diag}(1,\alpha,z,\beta)P_\sigma,
+ \qquad u,z\ne0,\quad \sigma\in\{1,(a\ b\ d),(a\ d\ b)\}
+ \tag{AZ16}
+\]
+で尽くされる。各置換に二次元トーラスが一つ対応するので、単位成分と三成分の主張を得る。
+共有係数の非零支持数六はmonomial作用で不変である。
+既出の$x_3=x_4=0$の正則族ではこの数は$0,2,4,7,8$のいずれかであり、
+特に(AZ3)の四つの$J$では八なので、二つの新しい類と重複しない。
+これで六類の存在・網羅性・全重複判定が完了する。
+\end{proof}
+
+対応する検証器とJSON証明書は、全消去・飽和、有限双対の全colon、
+Frobenius対合および全monomial作用を記録する。
+この角の二つの新しい類と四つの既出の類は 定理\ref{thm:cy-zero-commutators-ci22-complete} の一覧に対応する。

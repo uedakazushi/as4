@@ -1,0 +1,38 @@
+{
+  "status": "ALL708_AND_PA0_DUAL_VERIFICATION_INPUT_PREPARED_POINT_SNAPSHOT_ONLY",
+  "rows_checked_per_annihilator": 709,
+  "annihilators": 29,
+  "coefficients": 13514,
+  "point": [
+    8,
+    9
+  ],
+  "positive_rank_minor_prime": 1009,
+  "rank_lower_bound": 466,
+  "corrupted_unselected_source": 35,
+  "source_sha256": "3881e13c619cae4186dcb86d8aab082e1983289668050da83959e22348325232",
+  "files": [
+    {
+      "path": "work/5997_all708_PA0_annihilator.bin",
+      "bytes": 3416658,
+      "sha256": "d636455e61bfbd283f67e912dadc26ab3b380837d60804e058e89549b13404d0"
+    },
+    {
+      "path": "work/5997_point_all708_PA0.bin",
+      "bytes": 1073982,
+      "sha256": "fde1567a51ab9467f60a52f3a8a77072d9b6e27237f9661f80c87110629ca612"
+    },
+    {
+      "path": "work/5997_point_corrupt_unselected_source.bin",
+      "bytes": 1074003,
+      "sha256": "de3c2bc93957d2cf63a5c64e54e9b9ec33229a1acc6f1fb2d4dc4d068c963906"
+    },
+    {
+      "path": "work/5997_point_corrupt_PA0.bin",
+      "bytes": 1073982,
+      "sha256": "483f82cfae5fbfe6d593655bae5722f39d16a6b4c2685bbaeeba9b4bf81a4778"
+    }
+  ],
+  "generic_membership_proved": false,
+  "seconds": 5.404179395001847
+}

@@ -1,0 +1,16 @@
+RAW_S_FULL16_NORM_FACTORS_NUM [('x', 32), ('x^4 + (-120)*x^3 + 270*x^2 + (-120)*x + 1', 4)]
+RAW_S_FULL16_NORM_FACTORS_DEN [('2048*x^14 + (-5760)*x^13 + 988497*x^12 + (-34686040)*x^11 + 271466442*x^10 + (-278853880)*x^9 + (-986217617)*x^8 + (-4932520240)*x^7 + 58247436*x^6 + (-58704560)*x^5 + 10695135*x^4 + (-425080)*x^3 + 2186*x^2 + 40*x + 1', 4)]
+Traceback (most recent call last):
+  File "/workspace/as4/work/5110_third_Pzero_finite_QQ_algebra_rank_audit.py", line 47, in <module>
+    for sign in[1,-1]:out.append(run('X9_Z'+str(sign)+'6r',p2,rg,delta,qqpoly(str(sign*6)+'*u')))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/5110_third_Pzero_finite_QQ_algebra_rank_audit.py", line 20, in run
+    assert YY*YY==kv(E.square);sq=ev(F.square)
+                  ^^^^^^^^^^^^
+  File "/workspace/as4/work/5110_third_Pzero_finite_QQ_algebra_rank_audit.py", line 18, in kv
+    def kv(v):return leaf(v.a)+rr*leaf(v.b)
+                     ^^^^^^^^^
+  File "/workspace/as4/work/5110_third_Pzero_finite_QQ_algebra_rank_audit.py", line 16, in leaf
+    if key not in cache:cache[key]=(vp(leafpoly(v.real),at)+im*vp(leafpoly(v.imag),at))/vp(leafpoly(v.den),at)
+                                       ^^^^^^^^
+NameError: name 'leafpoly' is not defined

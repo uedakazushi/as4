@@ -1,0 +1,273 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i with zero Sym2V tensor Sym2V block only",
+  "ambient_dimension": 75,
+  "cyclic_equation_rank": 60,
+  "endomorphism_image_dimension": 15,
+  "semisimple_complementary_block_determinants": [
+    {
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "determinant": "-2*I*(z0 - z1)*(z2 - z3)"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "determinant": "-2*I*(z0 - z2)*(z1 - z3)"
+    },
+    {
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "determinant": "-2*I*(z0 - z3)*(z1 - z2)"
+    }
+  ],
+  "Jordan_cases": [
+    {
+      "type": "semisimple31",
+      "matrix": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "flat_rank": 6,
+      "first_contraction_rank": 4
+    },
+    {
+      "type": "Jordan21_on_triple",
+      "matrix": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "flat_rank": 10,
+      "first_contraction_rank": 4
+    },
+    {
+      "type": "Jordan3_on_triple",
+      "matrix": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "flat_rank": 12,
+      "first_contraction_rank": 4
+    },
+    {
+      "type": "nilpotent4",
+      "matrix": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "flat_rank": 12,
+      "first_contraction_rank": 4
+    },
+    {
+      "type": "nilpotent31",
+      "matrix": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "flat_rank": 10,
+      "first_contraction_rank": 4
+    },
+    {
+      "type": "nilpotent22",
+      "matrix": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "flat_rank": 8,
+      "first_contraction_rank": 4
+    },
+    {
+      "type": "nilpotent211",
+      "matrix": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "flat_rank": 6,
+      "first_contraction_rank": 3
+    }
+  ],
+  "surviving_relations": "a,b,c commute; d*x=i*x*d for x=a,b,c (negative sign by coefficient conjugation)",
+  "automorphisms": "GL3 on span(a,b,c) times Gm on d; no shear",
+  "limitations": [
+    "Nonzero symmetric-symmetric block, other scalar and non-scalar Nakayama strata, independent audit and novelty remain open."
+  ]
+}

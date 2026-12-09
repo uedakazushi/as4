@@ -1,0 +1,36 @@
+\subsection{閉親 \texorpdfstring{$C=u$}{C=u} のもう一つの二次係数式の排除}
+\begin{theorem}\label{thm:first-I-Cu-k2plus2kminus1-allclosed}
+第184版の第1形式・実主 Pfaffian 単元の領域において、
+$C=u$ かつ $q_+=k^2+2k-1=0$ となる元の AS 対象は存在しない。
+これは二つの共役と全正則 $u$ を保持する全閉排除である。
+\end{theorem}
+
+\begin{proof}
+第187版と同じ実主 Pfaffian 消去橋を用い、今回も全係数を新規再生する。
+小さい実必要式 $a+bz$ の係数 $b=-rM/2$ は第185版の排除により単元である。
+実主 Pfaffian の単元倍を $P_0+P_1z$ とし、
+$T=s(bP_0-aP_1)$ の単元正規化 $s$ を確認する。
+元の AS 必要条件のもとでは $T=sb(P_0+P_1z)$ は単元である。
+
+実ノルムと十六小行列式の17必要式、および $T$ を $q_+$ で除算し、
+商・剰余を全係数再乗算して閉像 $I_j,\overline T$ を得る。
+既約かつ可分な二次係数環 $\mathbb Q[k]/(q_+)$ で、固定重みの正表示
+\[
+ \overline T=\sum_{j=0}^{16}W_j I_j\pmod{q_+}
+\]
+を全 $n,r,k$ 係数で確認した。
+17重みのうち非零は六つであり、各重みの $k$ 次数は一以下、
+係数分母は数値有理数のみである。各積の $q_+$ 除算も再乗算した。
+従って両共役のいずれでも、必要式は $T=0$ を強制し、主 Pfaffian 単元条件に矛盾する。
+$M=0$ と他の既証ゲートを接合し、負の中山符号には Gaussian 共役を適用する。
+\end{proof}
+
+検証器は
+\path{code/verify_first_I_diagonal_C_equals_u_k_square_plus_two_k_minus_one_zero_all_closed_AS_exclusion.py}、
+固定証明書は
+\path{certificates/first_I_diagonal_C_equals_u_k_square_plus_two_k_minus_one_zero_original_AS_exclusion_all_closed.json.gz}
+である。第184版の元源と第185版の排除を証明書・全ハッシュで保持し、
+今回ノルム・小行列式222積、実消去橋・閉像・全正表示68積を新規再生した。
+後者の最高 $(n,r,k)$ 次数は $(16,25,22)$、最大4616bitであり、
+各段120秒・全600秒・二GiB・各段百万積・次数百・40000bit・十万項の上限内である。
+残る $C=u$ の一般支持、他の親・他形式および全 AS4 分類は未証明である。

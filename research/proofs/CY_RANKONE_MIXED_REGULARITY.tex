@@ -1,0 +1,196 @@
+\clearpage
+\section{零volume・外積階数一の正則性判定}\label{sec:cy-rankone-mixed}
+本節では、交換子部分三次元の残る非等方層のうち、外積対の制限階数が1の場合を扱う。
+ここでは正則性の境界を全て決める。全軌道は定理\ref{thm:cy-rankone-mixed-all-orbits}で求める。
+
+\begin{theorem}\label{thm:cy-rankone-mixed-regularity}
+$\nu=I$、零volume、かつ実際の交換子関係の三平面が
+\[
+ W=\Span(a\wedge b,a\wedge c,a\wedge d+b\wedge c)
+\]
+である候補を考える。
+全巡回核の第三の対称式を$Q_0(a,b,c)$とすると、
+候補が本研究の対象を与えることと、二変数二次式$Q_0(0,b,c)$が非退化であることは同値である。
+
+全ての正則な候補は、適切な生成元の下で次の十係数表示を持つ。
+\begin{align*}
+ [a,b]=[a,c]&=0,&cb&=-bc-2\mu a^2,\\
+ da&=ad+2bc+2\mu a^2,&db&=-bd-2Q,&dc&=-cd-2P,\\
+ P&=Aa^2+Bab+(C-2\mu)ac+Db^2+Ec^2,\\
+ Q&=Fa^2+Cab+Gac+Hb^2+Ic^2.
+\end{align*}
+$\mu,A,B,C,D,E,F,G,H,I\in k$は任意であり、全ての値が対象を与える。
+順序付き単項式$a^i b^j c^k d^\ell$が基底である。
+さらに
+\[
+ z_1=b^2-Ga^2,\qquad z_2=c^2+Ba^2
+\]
+は、代数的に独立な中心的正則列をなす。
+\end{theorem}
+\begin{proof}
+前節までの巡回核計算より、第三式$Q_0$は$a,b,c$だけに依存する。
+第一式、第二式の$d$を含む部分はそれぞれ$d(Q_0)_b,d(Q_0)_c$の対称持ち上げである。
+$Q_0$は零ではない。零なら三つの対称列が独立でなく、flatteningの階数6に反する。
+
+$Q_0(0,b,c)$が非退化なら、$a$の直線を保つ基底変換と式の倍率により
+$Q_0=bc+\mu a^2$とできる。
+$b,c$への$a$の加算で混合項を除去し、非退化な二変数二次形式を$bc$へ移す。
+この$a,b,c$の変換は、$d$の係数を調整すれば$W$を保存する変換へ延長できる。
+
+一般の巡回解をこの座標で書き、第一式、第二式から$Q_0$の倍数を引くと、定理の表示を得る。
+より具体的には、対称式を
+\[
+ q_1=cd+P+2H Q_0,\qquad q_2=bd+Q+2E Q_0,\qquad q_3=Q_0
+\]
+と置く。ここでは各二次式を対称テンソルへ持ち上げる。
+全十係数で
+\[
+ w=\sum_{i=1}^3(q_i\otimes\omega_i+\omega_i\otimes q_i),
+ \qquad(\omega_1,\omega_2,\omega_3)=(a\wedge b,a\wedge c,a\wedge d+b\wedge c)
+\]
+は$\tau w=-w$を満たす。
+六つの独立な列$(\omega_1,\omega_2,\omega_3,q_1,q_2,q_3)$による双曲型分解から、
+これが実際の全関係空間を与える。
+
+三生成元部分を
+\[
+ B_0=k\langle a,b,c\rangle/([a,b],[a,c],cb+bc+2\mu a^2)
+\]
+と置く。これは$k[a,b]$の次数付きOre拡大であり、Koszulな三次元AS正則代数である。
+$\sigma(a)=a,\sigma(b)=-b,\sigma(c)=-c$は$B_0$の自己同型で、
+\[
+ \delta(a)=2bc+2\mu a^2,\qquad\delta(b)=-2Q,\qquad\delta(c)=-2P
+\]
+は$\sigma$導分として$B_0$の三関係を保つ。
+例えば$\delta(cb+bc+2\mu a^2)$は
+$2([c,Q]+[b,P])+4\mu a\delta(a)=0$である。
+他の二関係は$[b^2,c]=[c^2,b]=0$から従う。
+従って全代数は$B_0[d;\sigma,\delta]$であり、次数付きOre拡大の標準結果\cite{SG}から
+Koszulな四次元AS正則代数である。
+同じ事実は、降順の二文字を置換する六規則の四つの三文字重なりが、
+全十係数で一致することによってもPBWの面から確認できる。
+表示した巡回トップにより中山自己同型は$I$である。
+
+$B_0$では$a^2,b^2,c^2$が中心的であり、$\sigma$はそれらを固定する。
+直接計算すると
+\[
+ \delta(a^2)=2a\delta(a),\quad
+ \delta(b^2)=2G a\delta(a),\quad
+ \delta(c^2)=-2B a\delta(a).
+\]
+従って$z_1,z_2$は全代数で中心的である。
+PBW基底から、全代数は$k[z_1,z_2]$上で
+\[
+ a^i b^\varepsilon c^\eta d^\ell,
+ \qquad i,\ell\ge0,\quad\varepsilon,\eta\in\{0,1\}
+\]
+を基底とする自由加群である。
+これは$z_1,z_2$の代数的独立性と正則列の主張を同時に示す。
+
+残る退化境界を調べる。
+$Q_0(0,b,c)$が階数1なら、$b,c$の基底変換後に
+$Q_0=b^2+a(\alpha a+\beta b+\gamma c)$とできる。
+$\gamma=0$なら$Q_0$は可換な二生成元$a,b$だけの二次式である。
+代数閉体上で$Q_0=uv$と因数分解すると、$u,v\in\Span(a,b)$は互いに可換であり、
+実際の関係空間に$u\otimes v$と$v\otimes u$が入る。
+従って補題\ref{lem:no-relation-path}に反する。
+$Q_0(0,b,c)$が零の場合も、$Q_0=a(\alpha a+\beta b+\gamma c)$から同じ二閉路を得る。
+
+階数1で$\gamma\ne0$の残りは、$a$の直線を保つ変換と倍率で
+$Q_0=b^2+ac$へ正規化できる。
+この場合の全九係数は
+\begin{align*}
+ q_1={}&2bd+h_0a^2+2h_1ab+2h_4ac+h_2b^2+2h_6bc+(h_7-\tfrac12)c^2,\\
+ q_2={}&ad+h_3a^2+2h_4ab+2h_5ac+h_6b^2+2h_7bc+h_8c^2,\\
+ q_3={}&b^2+ac
+\end{align*}
+である。対称持ち上げの規約は同じである。
+$d\mapsto d+ua+vb+wc$と関係の基底変換は、係数を
+\[
+ (h_1,h_2,h_3,h_4,h_5,h_6)\mapsto
+ (h_1+u,h_2+3v,h_3+u,h_4+v/2,h_5+w,h_6+w)
+\]
+へ移す。他の三係数は固定される。
+従って分母を導入せず$h_3=h_4=h_5=0$とできる。
+さらに$h_8\ne0$の稠密開部分を正規化する。
+$Q_0$を保つ変換
+\[
+ b\mapsto b+ta,\qquad c\mapsto c-2tb-t^2a,\qquad a\mapsto a,\quad d\mapsto d
+\]
+は$h_7\mapsto h_7-2th_8$, $h_8\mapsto h_8$を与える。
+続く対角変換$\operatorname{diag}(1,s,s^2,s^3)$とトップの倍率調整は
+$h_7$を固定して$h_8\mapsto sh_8$を与える。
+従って$t=h_7/(2h_8),s=1/h_8$を取り、最後に前述の$d$の加算を行えば
+\[
+ h_3=h_4=h_5=h_7=0,\qquad h_8=1
+\]
+とできる。これらの係数変換は全て明示的な多項式または有理式の恒等式で確認する。
+残る四係数$h_0,h_1,h_2,h_6$の上で、全二次関係から逐次作る正確な商基底は
+\[
+ \dim A_n=(1,4,10,20,35,58)\qquad(0\le n\le5)
+\]
+を与える。消去に使うピボットは全て非零有理数であり、パラメータを割らない。
+次数2、3、4、5の行列サイズと階数はそれぞれ
+\[
+ (6\times16,6),\quad(24\times40,20),\quad(60\times80,45),\quad(120\times140,82)
+\]
+である。各段階で全関係行列と商座標行列の積が零であること、
+自由列上の単位行列、および全有理数ピボットを確認する。
+従ってこの四係数族の全ての値で五次元数は58である。
+上の変換により、元の九係数族の$h_8\ne0$の全体も$\dim A_5=58$となる。
+元の次数5関係行列は九係数の多項式行列であるから、その階数上限は閉境界へも延びる。
+従って$h_8=0$も含め、\emph{全ての}九係数で$\dim A_5\ge58>56$である。
+これで非退化条件の必要性も示された。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-rankone-mixed-isomorphism}
+この正則層の全同型は、三次元の対称関係空間を$U,U'$として、
+\[
+ P=\begin{pmatrix}
+ r&w_1&w_2&h_0\\
+ 0&\ell_{11}&\ell_{12}&h_1\\
+ 0&\ell_{21}&\ell_{22}&h_2\\
+ 0&0&0&s
+ \end{pmatrix},\qquad r,s\ne0,\quad L=(\ell_{ij})\in\operatorname{GL}_2,
+ \quad rs=\det L,
+ \qquad P^{\otimes2}U=U'
+\]
+で完全に判定できる。全自己同型は$U'=U$とした行列群である。
+この行列条件から得られる七係数の作用と全支持の比較は、命題\ref{prop:cy-rankone-finite-normal-forms}に示す。
+\end{proposition}
+\begin{proof}
+外積対の根基は$\Span(a\wedge b,a\wedge c)$なので、
+そこから直線$ka$と三平面$\Span(a,b,c)$を内在的に復元できる。
+従って全同型は表示した旗を保つ行列に限られる。
+$P(a\wedge d+b\wedge c)$を$W$の根基で割ると、
+$a\wedge d$と$b\wedge c$の係数はそれぞれ$rs$と$\det L$である。
+よって$P^{\otimes2}W=W$は$rs=\det L$と同値である。
+実際の全関係が$R=W\oplus U$であり、対称・交代分解は全基底変換で保存されるので、
+残りの必要十分条件は$P^{\otimes2}U=U'$だけである。
+\end{proof}
+
+
+\begin{corollary}\label{cor:cy-frobenius-not-koszul-five}
+三つの交換子関係
+\[
+ [a,b]=[a,c]=0,\qquad[a,d]+[b,c]=0
+\]
+と三つの対称関係
+\[
+ bd+db-\tfrac12c^2=0,\qquad
+ \tfrac12(ad+da)+c^2=0,\qquad
+ b^2+\tfrac12(ac+ca)=0
+\]
+で定める二次代数は、$\tau w=-w$となる四次トップと、
+Hilbert級数$(1+t)^4$のFrobenius二次双対を持つが、Koszulではない。
+その次数0から5のHilbert次元は$(1,4,10,20,35,58)$である。
+\end{corollary}
+\begin{proof}
+上の四係数を全て零とした点である。
+表示した対称式と$\omega_i$から構成する$w$の三つのflattening階数は$4,6,4$である。
+二次双対の厳密な商計算は次数0から5に$(1,4,6,4,1,0)$を与える。
+$w$が全ての相補次数の完全対合を与えるので、双対はFrobeniusである。
+KoszulならHilbert級数の積公式から元の代数の五次元数は56でなければならず、58と矛盾する。
+従って四次までの所要Hilbert次元、巡回性、有限Frobenius双対を同時に満たしても、
+四生成元の場合の正則性判定にはならない。
+\end{proof}

@@ -1,0 +1,413 @@
+{
+  "status": "PASS",
+  "scope": "S4_12, external b=s[ab], s!=0, delta=1/16-gamma/2!=0.",
+  "commutant_forced_zero": [
+    "x0",
+    "x2",
+    "x3",
+    "x4",
+    "x6",
+    "x8"
+  ],
+  "Schur_constraint": "p*r=q*(q-s)-delta",
+  "normal_forms": [
+    {
+      "name": "C",
+      "parameters": {
+        "p": "zz",
+        "q": "ss/2",
+        "r": "1"
+      },
+      "gamma": "(4*ss**2 + 16*zz + 1)/8"
+    },
+    {
+      "name": "L",
+      "parameters": {
+        "p": "0",
+        "q": "hh + ss/2",
+        "r": "0"
+      },
+      "gamma": "-(16*hh**2 - 4*ss**2 - 1)/8"
+    },
+    {
+      "name": "N",
+      "parameters": {
+        "p": "1",
+        "q": "ss/2",
+        "r": "0"
+      },
+      "gamma": "(4*ss**2 + 1)/8"
+    },
+    {
+      "name": "Z",
+      "parameters": {
+        "p": "0",
+        "q": "ss/2",
+        "r": "0"
+      },
+      "gamma": "(4*ss**2 + 1)/8"
+    }
+  ],
+  "regularity_iff": "kappa^2!=s^2, where kappa=2*gamma",
+  "universal_PBW": {
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "rules": {
+      "(1, 0)": {
+        "(0, 1)": "1"
+      },
+      "(2, 0)": {
+        "(0, 2)": "-(-16*p*r + 16*q**2 - 16*q*ss + 8*q - 4*ss + 1)/(16*p*r - 16*q**2 + 16*q*ss - 4*ss + 1)",
+        "(1, 2)": "-8*r/(16*p*r - 16*q**2 + 16*q*ss - 4*ss + 1)"
+      },
+      "(3, 0)": {
+        "(0, 3)": "-(-16*p*r + 16*q**2 - 16*q*ss - 8*q + 4*ss + 1)/(16*p*r - 16*q**2 + 16*q*ss + 4*ss + 1)",
+        "(1, 3)": "8*r/(16*p*r - 16*q**2 + 16*q*ss + 4*ss + 1)"
+      },
+      "(2, 1)": {
+        "(0, 2)": "8*p/(16*p*r - 16*q**2 + 16*q*ss - 4*ss + 1)",
+        "(1, 2)": "-(-16*p*r + 16*q**2 - 16*q*ss - 8*q + 4*ss + 1)/(16*p*r - 16*q**2 + 16*q*ss - 4*ss + 1)"
+      },
+      "(3, 1)": {
+        "(0, 3)": "-8*p/(16*p*r - 16*q**2 + 16*q*ss + 4*ss + 1)",
+        "(1, 3)": "-(-16*p*r + 16*q**2 - 16*q*ss + 8*q - 4*ss + 1)/(16*p*r - 16*q**2 + 16*q*ss + 4*ss + 1)"
+      },
+      "(3, 2)": {
+        "(0, 0)": "8*ss/(16*p*r - 16*q**2 + 16*q*ss - 4*ss + 1)",
+        "(2, 3)": "-(-16*p*r + 16*q**2 - 16*q*ss - 4*ss - 1)/(16*p*r - 16*q**2 + 16*q*ss - 4*ss + 1)"
+      }
+    },
+    "resolved_ambiguities": [
+      "(2, 1, 0)",
+      "(3, 1, 0)",
+      "(3, 2, 0)",
+      "(3, 2, 1)"
+    ]
+  },
+  "leading_minor": "(kappa-s)^2*(kappa+s)/(2*s)",
+  "first_flattening_minor": "s^2*(kappa^2-s^2)/4",
+  "Ore_matrices": [
+    "Matrix([[(4*p*r - 4*q*(q - ss) - 2*q + ss - 1/4)/(4*p*r - 4*q*(q - ss) - ss + 1/4), -2*r/(4*p*r - 4*q*(q - ss) - ss + 1/4)], [2*p/(4*p*r - 4*q*(q - ss) - ss + 1/4), (4*p*r - 4*q*(q - ss) + 2*q - ss - 1/4)/(4*p*r - 4*q*(q - ss) - ss + 1/4)]])",
+    "Matrix([[(4*p*r - 4*q*(q - ss) + 2*q - ss - 1/4)/(4*p*r - 4*q*(q - ss) + ss + 1/4), 2*r/(4*p*r - 4*q*(q - ss) + ss + 1/4)], [-2*p/(4*p*r - 4*q*(q - ss) + ss + 1/4), (4*p*r - 4*q*(q - ss) - 2*q + ss - 1/4)/(4*p*r - 4*q*(q - ss) + ss + 1/4)]])"
+  ],
+  "full_group_actions": [
+    {
+      "p": "(aa**2*p + 2*aa*bb*q - aa*bb*ss + bb**2*r)/(aa*dd)",
+      "q": "(aa*q + bb*r)/aa",
+      "r": "dd*r/aa",
+      "ss": "ss"
+    },
+    {
+      "p": "(-aa**2*p - 2*aa*bb*q + aa*bb*ss - bb**2*r)/(aa*dd)",
+      "q": "(-aa*q - bb*r)/aa",
+      "r": "-dd*r/aa",
+      "ss": "-ss"
+    }
+  ],
+  "excluded_resonances": [
+    {
+      "name": "C",
+      "boundary": {
+        "zz": "-(ss - 1/2)**2/4"
+      },
+      "coefficient_field": "QQ(ss)",
+      "matrix_shape": [
+        48,
+        64
+      ],
+      "generic_rank": 43,
+      "pivot_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        32,
+        33,
+        34,
+        35,
+        36,
+        38,
+        44,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        60
+      ],
+      "uniform_dimension_lower_bound": 21
+    },
+    {
+      "name": "L",
+      "boundary": {
+        "hh": "ss/2 - 1/4"
+      },
+      "coefficient_field": "QQ(ss)",
+      "matrix_shape": [
+        48,
+        64
+      ],
+      "generic_rank": 43,
+      "pivot_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        22,
+        24,
+        25,
+        26,
+        27,
+        29,
+        32,
+        33,
+        34,
+        35,
+        38,
+        43,
+        45,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        61
+      ],
+      "uniform_dimension_lower_bound": 21
+    },
+    {
+      "name": "L",
+      "boundary": {
+        "hh": "1/4 - ss/2"
+      },
+      "coefficient_field": "QQ(ss)",
+      "matrix_shape": [
+        48,
+        64
+      ],
+      "generic_rank": 43,
+      "pivot_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        38,
+        39,
+        44,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        54,
+        55,
+        59,
+        60
+      ],
+      "uniform_dimension_lower_bound": 21
+    },
+    {
+      "name": "N",
+      "boundary": {
+        "ss": "1/2"
+      },
+      "coefficient_field": "QQ()",
+      "matrix_shape": [
+        48,
+        64
+      ],
+      "generic_rank": 43,
+      "pivot_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        32,
+        33,
+        34,
+        35,
+        38,
+        44,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        54,
+        59,
+        60,
+        61
+      ],
+      "uniform_dimension_lower_bound": 21
+    },
+    {
+      "name": "Z",
+      "boundary": {
+        "ss": "1/2"
+      },
+      "coefficient_field": "QQ()",
+      "matrix_shape": [
+        48,
+        64
+      ],
+      "generic_rank": 42,
+      "pivot_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        32,
+        33,
+        34,
+        38,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        59,
+        60,
+        61
+      ],
+      "uniform_dimension_lower_bound": 22
+    }
+  ],
+  "isomorphisms": {
+    "C": "(s,z)~(-s,z)",
+    "L": "(s,h)~(-s,-h)",
+    "N": "s~-s",
+    "Z": "s~-s"
+  },
+  "automorphisms": "Exactly the four Borel stabilizers displayed in the theorem; verified on the full top.",
+  "limitations": [
+    "The delta=0 external stratum and all crossed-commutator strata remain.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

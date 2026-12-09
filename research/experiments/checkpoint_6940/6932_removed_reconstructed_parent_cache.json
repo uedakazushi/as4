@@ -1,0 +1,15 @@
+{
+  "status": "CHECKED_REGENERABLE_PARENT_CACHE_REMOVED_AFTER_FULL_ORIGINAL_RAW_BYTE_SHA_RECONSTRUCTION_FROM_RETAINED_CHILD",
+  "time_utc": "2026-11-05T19:08:30.528528+00:00",
+  "path": "work/6912_current309_exact_pair_reduction_factorized.bin.gz",
+  "bytes": 694740548,
+  "sha256": "20f2ec6263af912895386aeadcbf238a1b6e135481a1b9699c6cc58221146b75",
+  "original_uncompressed_sha256": "c091a5982091b1d93db654d234c4fb1412344f08c01da76368633128cd673e15",
+  "original_uncompressed_bytes": 1405189043,
+  "retained_child": "work/6919_actual_unknown_divisor_pivot_factorized.bin.gz",
+  "retained_literal_trace": "work/6919_actual_unknown_divisor_pivot_literal_pivot_and_multipliers.json.gz",
+  "retained_inverse_manifest": "work/6924_divisor_inverse_literal_manifest.txt",
+  "all_original_values_reconstruction_SHA_verified": true,
+  "regeneration": "Use6923inverse source to serialize reconstructed columns instead of SHA-only output; same w32/w64/write_n and order. Full original raw SHA c091a5982091b1d93db654d234c4fb1412344f08c01da76368633128cd673e15 already verified. No unknown inverse needed. 6902canalso be reconstructed by reinsertingfourrowrelations from6912.",
+  "frozen_formal_witnesses_unchanged": true
+}

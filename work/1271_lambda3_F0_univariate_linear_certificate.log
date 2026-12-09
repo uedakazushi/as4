@@ -1,0 +1,17 @@
+F0_UNIVARIATE_SOURCE 122 128 RANK 101
+F0_FIELD_ELIMINATION 0 SECONDS 0.0
+F0_FIELD_ELIMINATION 10 SECONDS 0.04
+F0_FIELD_ELIMINATION 20 SECONDS 0.16
+F0_FIELD_ELIMINATION 30 SECONDS 0.8
+F0_FIELD_ELIMINATION 40 SECONDS 3.0
+F0_FIELD_ELIMINATION 50 SECONDS 5.76
+F0_FIELD_ELIMINATION 60 SECONDS 11.6
+F0_FIELD_ELIMINATION 70 SECONDS 13.61
+F0_FIELD_ELIMINATION 80 SECONDS 15.29
+F0_FIELD_ELIMINATION 90 SECONDS 17.02
+F0_FIELD_ELIMINATION 100 SECONDS 17.2
+Traceback (most recent call last):
+  File "/workspace/as4/work/1271_lambda3_F0_univariate_linear_certificate.py", line 55, in <module>
+    for col in range(len(mons)):assert sum((rows[j].get(col,K.zero)*solution[k]for k,j in enumerate(rr)),K.zero)==target.get(col,K.zero),('QQfieldidentityfailed',col)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('QQfieldidentityfailed', 86)

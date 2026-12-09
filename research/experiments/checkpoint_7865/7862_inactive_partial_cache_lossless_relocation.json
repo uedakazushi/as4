@@ -1,0 +1,21 @@
+{
+  "status": "PASS_BYTE_IDENTICAL_LOSSLESS_PACKED_INACTIVE_CACHE_RELOCATION_STABLE_OLD_ALIAS",
+  "original_packed_alias": "/tmp/as4-research/7814_lossless_6369_original_exact_tau_weak_popov_resume_module.bin.gz",
+  "new_actual_packed_path": "/workspace/as4/work/7862_lossless_6369_inactive_partial_module.bin.gz",
+  "gzip_bytes": 251300431,
+  "gzip_sha256": "10d6ee2164f8cc88274da033ce0233626ec7c2981f12955d1112ee11db9831b5",
+  "preserved_raw_bytes": 587479530,
+  "preserved_raw_sha256": "1808c02c704c271fc8459c3355b0a81b876589bf5de2bf255a1c901305a682c5",
+  "raw_restoration_command_unchanged": "gzip -dc /tmp/as4-research/7814_lossless_6369_original_exact_tau_weak_popov_resume_module.bin.gz > /tmp/as4-research/6369_original_exact_tau_weak_popov_resume_module.bin",
+  "original_lossless_manifest": "work/7814_inactive_partial_module_lossless_cache_manifest.json",
+  "before_free_bytes": {
+    "tmp_free": 260521984,
+    "workspace_free": 381632512
+  },
+  "after_free_bytes": {
+    "tmp_free": 508678144,
+    "workspace_free": 130330624
+  },
+  "scope": "Only the inactive failed old partial search cache is moved byte-identically. The old packed filename remains a symlink, so its existing raw-restoration command is unchanged. No physical261, active S21 matrix, original source root or literal operator removed.",
+  "utc": "2026-11-06T19:28:18.086670+00:00"
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/5945_verify_marker_endpoint_lines.py", line 34, in <module>
+    original=[row[:]for row in EE];mod=[[ev(c)for c in row]for row in EE];R,rank=nmod_mat(mod,1009).rref();assert rank==3;pv=[next(j for j in range(5)if R[i,j])for i in range(3)];free=[j for j in range(5)if j not in pv]
+                                                                                                                  ^^^^^^^
+AssertionError

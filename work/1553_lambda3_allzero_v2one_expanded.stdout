@@ -1,0 +1,95 @@
+
+Legend for f4 information
+--------------------------------------------------------
+deg       current degree of pairs selected in this round
+sel       number of pairs selected in this round
+pairs     total number of pairs in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current f4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  2       2      12       3 x 38         75.44%        2 new       0 zero         0.00 | 0.00
+  3       2      12      19 x 125        17.52%        0 new       2 zero         0.00 | 0.00
+  4      10      10     100 x 487         5.11%       10 new       0 zero         0.00 | 0.00
+  5      30      30     390 x 1369        5.54%       30 new       0 zero         0.00 | 0.00
+  6     128     128    1238 x 3089        6.01%       63 new      65 zero         0.03 | 0.03
+  6       9     355     824 x 2683        7.89%        5 new       4 zero         0.01 | 0.01
+  7     378     378    3344 x 6328        4.99%      144 new     234 zero         0.16 | 0.16
+  4     121     358     378 x 589        14.85%       48 new      73 zero         0.01 | 0.01
+  4     105     339     346 x 505        16.41%       29 new      76 zero         0.00 | 0.00
+  4      62     346     255 x 391        19.55%        5 new      57 zero         0.00 | 0.00
+  5     132     318    1147 x 1339        7.99%       13 new     120 zero         0.01 | 0.01
+  2       3     258      27 x 38         12.48%        3 new       0 zero         0.00 | 0.00
+  3      53     263     170 x 138        20.46%        5 new      48 zero         0.00 | 0.00
+  3       7     219      71 x 70          4.91%        0 new       7 zero         0.00 | 0.00
+  4      20     212     216 x 222         5.09%        3 new      17 zero         0.00 | 0.00
+  4       4     199      17 x 21         18.49%        2 new       2 zero         0.00 | 0.00
+  2       3     200      10 x 12         22.50%        1 new       2 zero         0.00 | 0.00
+  3       2     198       9 x 14         19.05%        1 new       1 zero         0.00 | 0.00
+  4       6     198      30 x 33         10.51%        1 new       5 zero         0.00 | 0.00
+  3       2     194      15 x 19         16.84%        0 new       2 zero         0.00 | 0.00
+  5       6     192     225 x 233         2.47%        0 new       6 zero         0.00 | 0.00
+  6     120     186    2400 x 2298        2.59%        0 new     120 zero         0.01 | 0.01
+  7      66      66    4213 x 4167        0.77%        0 new      66 zero         0.01 | 0.01
+------------------------------------------------------------------------------------------------------
+reduce final basis       13 x 21         14.65%       11 new       0 zero         0.00 | 0.00
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.23 sec
+overall(cpu)            0.23 sec
+select                  0.03 sec  12.2%
+symbolic prep.          0.03 sec  12.1%
+update                  0.02 sec   8.2%
+convert                 0.01 sec   2.4%
+linear algebra          0.15 sec  64.4%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                    11
+#terms in basis                  34
+#pairs reduced                 1271
+#GM criterion                 69982
+#redundant elements             367
+#rows reduced                  2555
+#zero reductions                907
+max. matrix data               3344 x 6328 (4.992%)
+max. symbolic hash table size  2^13
+max. basis hash table size     2^16
+-----------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+[5][4][2]
+#polynomials to lift             11
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+multi-mod overall(elapsed)      0.07 sec
+learning phase                  0.00 Gops/sec
+application phase               0.00 Gops/sec
+-----------------------------------------
+
+multi-modular steps
+------------------------------------------------------------------------------------------------------
+{1}{2}<100.00%>
+------------------------------------------------------------------------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+Max coeff. bitsize                3
+#primes                           3
+#bad primes                       0
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+CRT     (elapsed)               0.00 sec
+ratrecon(elapsed)               0.00 sec
+-----------------------------------------

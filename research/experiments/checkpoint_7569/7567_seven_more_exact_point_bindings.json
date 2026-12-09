@@ -1,0 +1,76 @@
+{
+  "status": "PASS_SEVEN_MORE_FULL_ACTUAL_EXACT_QQ_POINT_CACHES_STRICT_PHYSICAL261_PARENT_RAW_OUTPUT_RAW_HASHES_ALL20_SOURCE_ANCHOR_VALUES_AND_ACTUAL_PLUSONE_NEGATIVES",
+  "input_physical_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "rows": 261,
+  "sources": 634,
+  "targets": 3,
+  "points": [
+    {
+      "kappa": 5,
+      "tau": 23,
+      "cache": "/tmp/as4-research/7565_seven_more_physical261_exact_points_k5_t23.bin.gz",
+      "raw_sha256": "6dbcc90c9ef1e6e6b5695ea86e1cee1f4f8463f9277ef9246e1c918375393d8a",
+      "compressed_sha256": "3405b22ce649f5ed0d41935e4cb0e21d1735931f47468a9e1ca50c349cb0f471",
+      "all20_anchor_QQ_cells_checked": 5220
+    },
+    {
+      "kappa": 5,
+      "tau": 29,
+      "cache": "/tmp/as4-research/7565_seven_more_physical261_exact_points_k5_t29.bin.gz",
+      "raw_sha256": "dbbaf0cf16116c7218abed6f0365259a26942710446e907e9efa729a80171ea9",
+      "compressed_sha256": "980da26feae5b8598e7f0cbd7392b0b11f10a2f42bda20a974c893de74ce6980",
+      "all20_anchor_QQ_cells_checked": 5220
+    },
+    {
+      "kappa": 7,
+      "tau": 19,
+      "cache": "/tmp/as4-research/7565_seven_more_physical261_exact_points_k7_t19.bin.gz",
+      "raw_sha256": "2c3094dd755d75149675d634d827158bc41e5e10aa2d8a2ace80c5566d7c8a76",
+      "compressed_sha256": "4ef983a6167e336ebee33494d328f626ab174dd600c2e11144ee1badda4c113d",
+      "all20_anchor_QQ_cells_checked": 5220
+    },
+    {
+      "kappa": 7,
+      "tau": 23,
+      "cache": "/tmp/as4-research/7565_seven_more_physical261_exact_points_k7_t23.bin.gz",
+      "raw_sha256": "a4d8f1a70c55686af949fd89c6d309aee4310831f79bf9869c1bb5afa3a802b4",
+      "compressed_sha256": "0689dab3b19834a8df98a55b8f04b8e30b906101c12b7465c56b1206af87210d",
+      "all20_anchor_QQ_cells_checked": 5220
+    },
+    {
+      "kappa": 11,
+      "tau": 11,
+      "cache": "/tmp/as4-research/7565_seven_more_physical261_exact_points_k11_t11.bin.gz",
+      "raw_sha256": "1bdb460054e6037492dfdb2c389304650fb5e3f8579fcb513a1b03ff3b8567ec",
+      "compressed_sha256": "69424a1dc5ba5d30be8e7a15f076505d5c068715116eabfb35f8e479e871b9a7",
+      "all20_anchor_QQ_cells_checked": 5220
+    },
+    {
+      "kappa": 13,
+      "tau": 13,
+      "cache": "/tmp/as4-research/7565_seven_more_physical261_exact_points_k13_t13.bin.gz",
+      "raw_sha256": "0d3cc1eb074c5d9acdbfb6e8a3556d6e7d2b08e700522eaf090cc3f88d34f4b3",
+      "compressed_sha256": "f5a2f590a78a8aa990459161065388bd19e7cd118f5f4153242f767a645c04f2",
+      "all20_anchor_QQ_cells_checked": 5220
+    },
+    {
+      "kappa": 17,
+      "tau": 7,
+      "cache": "/tmp/as4-research/7565_seven_more_physical261_exact_points_k17_t7.bin.gz",
+      "raw_sha256": "aee8df6065eb0f9cb4c53920113a33b639776b51fe2dd3e9a5a6cdbcc8461b9e",
+      "compressed_sha256": "ef31efe52755a316e31747a0799fb08d75823459208381a45fda1f3174676e44",
+      "all20_anchor_QQ_cells_checked": 5220
+    }
+  ],
+  "all_independent_source_anchor_QQ_checks": 36540,
+  "actual_source_numerator_plusone_rejections": 7,
+  "full_row_deletion_inverse_ancestry": [
+    "work/7328_full_actual_three_unit_projection_inverse_binding.json",
+    "work/7388_full_actual_seven_unit_projection_inverse_binding.json",
+    "work/7409_full_actual_one_degree3_unit_projection_inverse_binding.json",
+    "work/7423_full_actual_seven_cubic_projection_inverse_binding.json",
+    "work/7438_full_actual_nonunit_domain_projection_inverse_binding.json"
+  ],
+  "seconds": 16.556237017997773,
+  "scope": "Full actual QQ point data and independent20anchor controls. Finite points impose necessary row-covector constraints; no global positive identity or AS classification claim."
+}

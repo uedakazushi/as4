@@ -1,0 +1,39 @@
+{
+  "status": "GF_DISCOVERY_PROFILE_ONLY_NO_QQ_SOURCE_UPPER",
+  "history": [
+    {
+      "degree": 0,
+      "unknowns": 1665,
+      "remaining_variables": 643,
+      "equations": 5206,
+      "entries": 132654,
+      "reduction": {
+        "passes": 8,
+        "binomial_unions": 502,
+        "zero_components": 520,
+        "forced_zero_original_variables": 972,
+        "remaining_root_variables": 643,
+        "remaining_equations": 5206
+      },
+      "GF_polynomial_kernel_dimension": 0,
+      "GF_evaluated_field_syzygy_rank": 0
+    },
+    {
+      "degree": 1,
+      "unknowns": 6660,
+      "remaining_variables": 5414,
+      "equations": 21820,
+      "entries": 1556336,
+      "reduction": {
+        "passes": 11,
+        "binomial_unions": 681,
+        "zero_components": 565,
+        "forced_zero_original_variables": 1106,
+        "remaining_root_variables": 5414,
+        "remaining_equations": 21820
+      },
+      "dense_skipped_resource_guard": true
+    }
+  ],
+  "seconds": 95.55171624402283
+}

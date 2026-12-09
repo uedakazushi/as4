@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "Complete GL4 stabilizer and quotient coefficient action for U0=<ab,ad,b\u00b2-a\u00b2,bc,bd-ac>;fulltracelessqcover. ThisisNOTyetall6Kroneckermodelcoverage.",
+  "base_scheme": "Exactly the reduced line a=b=0,all4affinecharts verified.",
+  "general_extra_quadric": "q=x a\u00b2+y ac+u c\u00b2+v cd+w d\u00b2 moduloU0;two reduced points iff v\u00b2-4uw!=0.",
+  "full_stabilizer": "(a\u2032,b\u2032)=(a,b)T,(c\u2032,d\u2032)=mu*(c,d)T+eta*(a,b)T,T inGO2,mu!=0,eta arbitrary;T=[[A,B],[-sign B,sign A]],sign\u00b11,rho=A\u00b2+B\u00b2!=0.",
+  "coefficient_action": "x\u2032=rho*(x+eta*y+eta\u00b2(u+w)),y\u2032=rho*mu*(y+2eta(u+w)),binarytrace\u2032=rho*mu\u00b2*(u+w),binarydisc\u2032=rho\u00b2*mu\u2074*(v\u00b2-4uw).",
+  "traceless_complete_orbit_cover": [
+    "cd",
+    "cd+a\u00b2",
+    "cd+ac"
+  ],
+  "traceless_normalization_argument": "Nondegenerate traceless symmetric binary matrix hasdistinct eigenvalues+/-s;orthogonal diagonalization,thenorthogonal pi/4rotation givescd. Residualq=cd+x a\u00b2+y ac;ifyunit shearkillsx andmu=y normalizesy;ify0/xunit square-rootmu normalizesx;elsecd.",
+  "traceful_status": "Completing-square identity verified,butfullspectralorbitatlas andASclassificationnotclaimedhere.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Tracefulqfamilies,otherKroneckerembeddings/rankdroppencils,globalclassification/auditsremainopen."
+  ]
+}

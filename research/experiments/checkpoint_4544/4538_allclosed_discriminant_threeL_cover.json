@@ -1,0 +1,58 @@
+{
+  "status": "PASS_ALLCLOSED_DISCRIMINANT_THREE_LINEAR_RECIPROCAL_COVER_WITH_KNOWN_CRITICAL_STRATA",
+  "records": [
+    {
+      "target_key": 1665,
+      "D_degree": 219,
+      "gcd_degree": 48,
+      "Bezout_u_degree": 168,
+      "Bezout_v_degree": 168,
+      "all_QQ_coefficients_zero": true
+    },
+    {
+      "target_key": 1666,
+      "D_degree": 219,
+      "gcd_degree": 48,
+      "Bezout_u_degree": 168,
+      "Bezout_v_degree": 168,
+      "all_QQ_coefficients_zero": true
+    },
+    {
+      "target_key": 1667,
+      "D_degree": 219,
+      "gcd_degree": 48,
+      "Bezout_u_degree": 168,
+      "Bezout_v_degree": 168,
+      "all_QQ_coefficients_zero": true
+    }
+  ],
+  "gcd_factorization": "(r\u00b3\u22121)\u00b2(2r\u00b3+1)\u00b3(r\u00b3+2)\u00b3(r\u00b3+1)^8 up to QQ unit",
+  "critical_strata": [
+    {
+      "q": "1",
+      "x_cubed": "27",
+      "y_cubed": "27",
+      "xy": "9"
+    },
+    {
+      "q": "-1",
+      "x_cubed": "-1",
+      "y_cubed": "-1",
+      "xy": "1"
+    },
+    {
+      "q": "-2",
+      "x_cubed": "0",
+      "y_cubed": "-27/4",
+      "xy": "0"
+    },
+    {
+      "q": "-1/2",
+      "x_cubed": "-27/4",
+      "y_cubed": "0",
+      "xy": "0"
+    }
+  ],
+  "requires_prior_axis_and_qpmone_proofs": true,
+  "seconds": 1.2610825849988032
+}

@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "scope": "Entire uniform unbalanced triple-root marked U0=<ac,ad,bd-a\u00b2,cd-ab,d\u00b2>,S=<a,d>, all q with two reduced basepoints. Scalar +/-i,c0.",
+  "conclusion": "No AS4 objects exist at ANY extra quadric. ModU0 q=x*a\u00b2+y*ab+u*b\u00b2+v*bc+w*c\u00b2, v\u00b2-4uw!=0. Verified determinant1 normalizer shears kill x,y using a coefficient determinant4uw-v\u00b2; Borel shear/torus reduce the binary form to bc or b\u00b2+c\u00b2. Both full rank-six candidate ideals are strict QQ units.",
+  "global_normalizer_shear": "a->a+B*d,b->b-2B*a+gamma*d,c->c-B*b+B\u00b2*a+kappa*d,d->d",
+  "coefficient_elimination_determinant": "4*u*w - v**2",
+  "case_w_zero": "vunit,B=u/v gives bc after eliminatingx/y",
+  "case_w_nonzero": "B=v/(2w) gives diagonal nondegenerate binary form, torus/overallscale normalize b\u00b2+c\u00b2",
+  "original_full_QQ_units": [
+    {
+      "case": "bc",
+      "singular_version": "4.4.1",
+      "script_sha256": "289960810a017d37ae0a88bb3cb499816961631c64eb64fc9895da9d750aeef3",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_triple_complete/bc.sing",
+      "primitive_quartic_count": 431,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": []
+    },
+    {
+      "case": "square_sum",
+      "singular_version": "4.4.1",
+      "script_sha256": "bd393c14980a893285644c9ae6cd113dfddf9e2ecf6f601947d4a99ab38e1018",
+      "script": "certificates/scalar_quarter_two_point_unbalanced_triple_complete/square_sum.sing",
+      "primitive_quartic_count": 471,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": []
+    }
+  ],
+  "both_kernel_dimensions": 12,
+  "base_scheme": "Both representatives exactlytwo reducedpoints;nondegeneratebinaryrestrictionandoriginallinearizationsalsoensurefullqdomain.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Only one of six uniform marked configurations. Four other unclassified extraQ configurations and rank-dropping pencils remain.",
+    "General onepoint/fatdouble/empty/global AS4 classification and independent audits remain open."
+  ]
+}

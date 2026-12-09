@@ -1,0 +1,16 @@
+from pathlib import Path
+import json,os,threading,hashlib,subprocess,time
+start=time.monotonic();parent=json.load(open('work/7315_full_actual_streamed_division_inverse_binding.json'));prefix='work/7327_retry_actual_three_independent_unit_row_projection';native=json.load(open(prefix+'_report.json'));assert native['remaining_rows']==277 and native['all_actual_augmented_row_ZZ_identities']==1911 and native['actual_target_plus_one_rejections']==9 and native['input_raw_sha256']==parent['child_raw_sha256'];child=Path(prefix+'_factorized.bin.gz');child_sha=hashlib.file_digest(child.open('rb'),'sha256').hexdigest();fifo=Path('/tmp/as4-research/7328_unit_projection_parent_inverse_fifo.gz');assert not fifo.exists();os.mkfifo(fifo,0o600);digest={}
+def readhash():
+ try:
+  h=hashlib.sha256();n=0
+  with fifo.open('rb')as f:
+   while b:=f.read(1<<20):h.update(b);n+=len(b)
+  digest.update(sha256=h.hexdigest(),bytes=n)
+ except BaseException as e:digest['error']=repr(e)
+thread=threading.Thread(target=readhash,daemon=True);thread.start()
+try:
+ with open('work/7328_full_actual_three_unit_projection_inverse_native.txt','w')as log:p=subprocess.run(['work/7212_inverse_R15_unit_row_projection',str(child),'work/7324_three_independent_literal_unit_row_relations.txt',str(fifo),'work/7328_full_actual_three_unit_projection_inverse_native.json'],stdout=log,stderr=subprocess.STDOUT,timeout=1100)
+ thread.join(15);assert p.returncode==0 and not thread.is_alive()and'error'not in digest,(p.returncode,digest);inverse=json.load(open('work/7328_full_actual_three_unit_projection_inverse_native.json'));assert inverse['raw_sha256']==parent['child_raw_sha256']and inverse['raw_bytes']==6404789784;assert digest['sha256']==parent['child_compressed_sha256']and digest['bytes']==parent['child_compressed_bytes'];paths=['work/7324_three_independent_literal_unit_row_relations.txt','work/7324_three_independent_unit_row_relations.json','work/7323_parent_lifted_actual_all_column_check_report.json','work/7322_parent_lifted_three_row_relations.json'];r=dict(status='PASS_ACTUAL_THREE_INDEPENDENT_UNIT_ROW_PROJECTION_ALL1911_ZZ_NINE_TARGET_NEGATIVES_AND_ENTIRE_PARENT_RAW_GZIP_BYTE_INVERSE',parent=parent['child'],parent_raw_sha256=inverse['raw_sha256'],parent_compressed_sha256=digest['sha256'],parent_compressed_bytes=digest['bytes'],parent_gzip_level=1,child=str(child),child_physical_path=str(child.resolve()),child_compressed_sha256=child_sha,child_compressed_bytes=child.stat().st_size,child_raw_sha256=native['output_raw_sha256'],child_raw_bytes=native['output_raw_bytes'],child_gzip_level=1,sources=634,rows=277,target_rows=native['target_rows'],all_targets_zero=False,all_actual_row_ZZ_identities=1911,actual_target_coordinate_plus_one_negatives=9,artifact_hashes={p:hashlib.file_digest(open(p,'rb'),'sha256').hexdigest()for p in paths},native_inverse_report=inverse,no_unknown_inverse=True,all_retained_coefficients_unscaled=True,scope='Exact known-unit row projection of three actual relations, full original parent reconstructed byte forbyte. No generic or fullclassification result.',seconds=time.monotonic()-start);Path('work/7328_full_actual_three_unit_projection_inverse_binding.json').write_text(json.dumps(r,indent=2)+'\n');print(r['status'],r['seconds'],flush=True)
+finally:
+ if fifo.exists():fifo.unlink()

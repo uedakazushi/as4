@@ -1,0 +1,62 @@
+\subsection{横断階数低下 $N_2$、補正 $(0,0,1)$ の一般曲面上の全正則性}
+\label{subsec:quarter-rank-drop-n2-surface-regular}
+
+\begin{theorem}\label{thm:quarter-rank-drop-n2-surface-regular}
+固定ネット $(ab,ac,ad,bc,(b-c)d,d^2+a^2)$ の四次トップにおいて、位相の
+非零となり得る座標を
+$(v_1,v_2,v_4,v_5,v_7,v_8,v_{11})=(B,t,-D/2,k,C,1,D)$ とする。
+$t(t-1)\ne0$, $B=-C-2k-2k/t$, $g=D^2-B^2-2Bk\ne0$ のもとで
+\[
+ t^2(t-1)(D^2-C^2)+4kt C+4k^2(t+1)=0
+\]
+を満たす全点は四次元 Koszul AS 正則である。
+\end{theorem}
+
+曲面式は $D^2=(C+2k/t)(C-2k(t+1)/(t(t-1)))$ で、
+その上で $g=-2k(t+1)(C+2k/t)/(t-1)$ である。
+従って $s=D/(C+2k/t)$ とおくと
+\[
+ Y=\frac{4k}{(t-1)(1-s^2)},\qquad C=Y-2k/t,\qquad D=sY.
+\]
+実際 $Y(1-s^2)=4k/(t-1)$ となり、これらは
+$tk(t^2-1)(s^2-1)\ne0$ の全域との互いに逆の式である。
+
+$h=it(t-1)/(4k(t+1))$ とおく。次の六行は元の二次関係の標準列である。
+\[
+\begin{aligned}
+ R_1&=\{a,b\}/2+i[a,c]/(2t),&
+ R_2&=\{a,c\}/2+it[a,b]/2,\\
+ R_3&=\{a,d\}/2+h[b,c],&
+ R_4&=\{b,c\}/2+ik[a,d]/t,\\
+ R_5&=\tfrac{i}{2}s(t-1)([a,b]+[a,c]/t)
+       +\tfrac{1+i}{2}(b-c)d+\tfrac{1-i}{2}d(b-c),&
+ R_6&=a^2+d^2-2sh[b,c].
+\end{aligned}
+\]
+実際、ネットの元フレームでこれらを列とする $12\times6$ 行列 $G$ は上半分が恒等行列で、
+四次平坦化は $G S G^{\mathsf T}$ である。元平坦化の先頭 $6\times6$ ブロック $S$ には
+$\det S=64k^4(t+1)^2/((s^2-1)^2(t-1)^4)$ が成り立つ。
+関係の対称射影の支持は四なので、縮約の Frobenius 代数 $E'$ の次元列は $(1,4,6,4,1)$ となる。
+
+$b,c,d$ の双対元を $u,r,e$ とし、右イデアル $U=uE'$, $P=rE'$, $T=(u,r)E'$, $L=(r,e)E'$ を取る。
+次数一から四の次元は順に $(1,3,3,1),(1,3,3,1),(2,5,4,1),(2,5,4,1)$ である。
+二次は $v^{\mathsf T}R_j$ の行列、三次はスカラー付き巡回性と Frobenius 対合で
+$v^{\mathsf T}R_j^{\mathsf T}$ の行列から求める。
+\path{code/verify_scalar_quarter_rank_drop_n2_surface_regular.py} は上の元フレーム等式とともに、
+各階数を達成する小行列式が $k,t,t-1,t+1$ の整数冪の非零定数倍であることを検証する。
+同じ二次行列で
+$u^2=r^2=0$, $r\langle r,e\rangle\subset U_2$,
+$e\langle u,r\rangle\subset P_2$ が成り立つ。
+
+$T_2$ の消去形式 $R_6+2sR_3=a^2+d^2+s\{a,d\}$ は $u,r$ を両側から消し、
+残る二平面上の行列式は $1-s^2\ne0$ である。その平面の非零等方元を $Z$ とすると、
+$H=T+ZE'$ は次元 $(3,6,4,1)$ を持ち、$W\notin H_1$ を取れる。
+以上から
+\[
+ (0:u)=U,\quad(0:r)=P,\quad(U:r)=L,\quad(P:e)=T,\quad(T:Z)=H,\quad(H:W)=E'_+
+\]
+を得る。右辺の生成元の包含に加えて、
+$\dim (J:v)_n=\dim E'_n-\dim (J+vE')_{n+1}+\dim J_{n+1}$
+が全次数で等式を与える。これで有限 Koszul filtration が閉じる。
+補題\ref{lem:finite-right-koszul-filtration} より $E'$ は Koszul で二次、従って元関係の
+二次双対 $A^!$ に一致する。Frobenius--Koszul 双対性が所望の正則性を与える。

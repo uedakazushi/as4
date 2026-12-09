@@ -1,0 +1,7 @@
+W3_cd PAIR 8 COEFF [[z3*(-2 + 2*I), z3*(-1 - I)], [z3*(-2 - 2*I), z3*(-1 + I)]] DET -8*I*z3**2
+W3_ad PAIR 5 COEFF [[z3*(1 - I), -I*z3*(1 - I)/2], [z3*(1 + I), z3*(-1/2 + I/2)]] DET 2*I*z3**2
+WS_ac PAIR 5 COEFF [[z3*(1 - I), -I*z3*(1 - I)/2], [z3*(1 + I), z3*(-1/2 + I/2)]] DET 2*I*z3**2
+W21_ct PAIR 8 COEFF [[z3*(-1 + I), -I*z3*(1 - I)/2], [z3*(-1 - I), z3*(-1/2 + I/2)]] DET -2*I*z3**2
+W21_act PAIR 5 COEFF [[z3*(-1 + I), I*z3*(1 - I)/2], [z3*(-1 - I), z3*(1/2 - I/2)]] DET 2*I*z3**2
+WG_apcq PAIR 5 COEFF [[z3*(2 - 2*I), z3*(-1 - I)], [z3*(2 + 2*I), z3*(-1 + I)]] DET 8*I*z3**2
+W21_act_0 PAIR 5 COEFF [[z2*(1 - I), -I*z2*(1 - I)/2], [z2*(1 + I), z2*(-1/2 + I/2)]] DET 2*I*z2**2

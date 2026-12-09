@@ -1,0 +1,30 @@
+{
+  "status": "EXACT_PARTIAL_ELIMINATION_CHECKPOINT_NOT_III_NECESSITY_PROOF",
+  "total_completed_pivots": 884,
+  "target_zero_count": 0,
+  "phase2_max_parameter_degree": 54,
+  "phase2_max_coefficient_bits": 108,
+  "scratch_binary_manifest": [
+    {
+      "path": "work/3603_III_exact_integer_M5.bin",
+      "bytes": 28240288,
+      "sha256": "8824b8488ca5f57e3fa18c2a7ad7c75725455fd1676e3fc824284bf673173076",
+      "committed": false
+    },
+    {
+      "path": "work/3605_III_parallel_exact_state.bin",
+      "bytes": 187605559,
+      "sha256": "962e6e397189a3190b79aac2f94e90e4c622b5423867dbca87eaee858662c034",
+      "committed": false
+    },
+    {
+      "path": "work/3606_III_exact_phase2_state.bin",
+      "bytes": 586504444,
+      "sha256": "a329c7122612d6d07ecc73cce5d3aab751852fb831b15e6db91c1f780ddf3dd5",
+      "committed": false
+    }
+  ],
+  "unique_inverted_parameter_factors": 131,
+  "half_root_factor_occurrences": 38,
+  "factor_scope": "GenericQQ(ell)only; invertednonconstantfactorscanvanishatclosedvalues. Notallclosednecessity."
+}

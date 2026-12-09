@@ -1,0 +1,72 @@
+\clearpage
+\section{対角二交差成分の例外体積における一孤立類}
+\label{sec:cy-one-commutator-double-split-diagonal-exceptional-volume}
+前節の$\gamma=1/12$, $k=1/108$を全て解く。
+
+\begin{theorem}\label{thm:cy-double-split-diagonal-exceptional-volume-complete}
+この範囲の全AS正則代数は、一つの孤立同型類である。
+$a=i\sqrt3/18$と置き、その代表は
+\[
+\begin{gathered}
+ \gamma=1/12,\quad x_9=a,\quad x_{10}=1,\quad x_{13}=1/108,\quad x_{14}=2a,\\
+ x_0=-108a,\quad x_5=-a/2,\quad x_8=a/108,
+ \qquad\text{他の }x_j=0
+\end{gathered}
+\tag{DX1}
+\]
+で与えられる。混合行列は(DE1)、六関係は(DA2)を用いる。
+これはKoszul、四次元AS正則、CYで、所要のHilbert級数を持つ。
+全次数付き自己同型は
+$\operatorname{diag}(p,b,b,p)$、$pb\ne0$、すなわち$\mathbb G_m^2$である。
+\end{theorem}
+
+\begin{proof}
+前定理で零となる六係数を全Schur式に代入し、
+$s^2+t^2=-5/108$, $st=-1/54$を加える。
+残るGr\"obner基底は
+\[
+ x_0=108(s-t),\qquad x_5=(s-t)/2,\qquad x_8=-(s-t)/108
+\tag{DX2}
+\]
+を含み、逆に四つの$(s,t)$とこれらの係数は全Schur式を満たす。
+従って各基底点には候補が一つずつしかない。
+
+$k=1/108$とし、$W=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$、
+$S$を二ブロック交換とする。
+\[
+ \operatorname{diag}\left(W,\begin{pmatrix}0&1/k\\k&0\end{pmatrix}\right),
+ \qquad\operatorname{diag}(1,-1,1,-1)S
+\]
+は、それぞれ$(s,t)\mapsto(-s,-t)$と$(s,t)\mapsto(t,s)$を実現する。
+両変換の全トップの規格化係数は1である。
+従って四候補は同型であり、(DX1)を代表に取れる。
+
+標識付き射影と交差支持を保つ群は、前節と同じ四成分である。
+代表では$s,t$が非零で$s\ne t$かつ$s\ne-t$なので、
+両軸交換、ブロック交換、それらの合成のいずれも$(s,t)$を固定しない。
+対角成分では$x_{10}=1$の保存が
+$P=\operatorname{diag}(p,b)$、$Q=\operatorname{diag}(b,p)$を与える。
+(DX2)の非零係数は全てこの二トーラスで保存され、全トップは$p^2b^2$倍となる。
+よって記載した自己同型群が全群である。
+
+正則性は$K=\mathbb Q(i\sqrt3)$上の厳密計算で示す。
+二次双対$E$の次元は$(1,4,6,4,1,0)$で、積対の行列式は
+\[
+ \frac{3(-1+i\sqrt3)}{16},\qquad-\frac9{64},\qquad
+ \frac{3(-1+i\sqrt3)}{16}
+\]
+であり、いずれも非零である。
+双対生成元を$a,b,c,d$と書くと、次の五イデアルがKoszul filtrationを与える。
+\[
+ I_0=0,\quad I_1=bE,\quad I_2=\langle b,c\rangle E,\quad
+ I_3=\langle a,b,c\rangle E,\quad I_4=E_+.
+\]
+隣接二項の追加生成元を順に$b,c,a,d$とすると、各行のcolonは$I_i$自身である。
+全行の$I_i=I_{i-1}+x_iE$、colon包含と全次数の次元等式を厳密に確認した。
+従って補題\ref{lem:finite-right-koszul-filtration}によりKoszul性が従う。
+双対Frobenius性とトップの巡回性を合わせると、所要のAS正則CY性を得る。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_diagonal\_exceptional\_volume.py}は、
+四点の全係数、二生成元変換、五イデアルと双対Frobenius性、全自己同型を厳密検証する。
+$\gamma=1/8$ は定理\ref{thm:cy-double-split-eighth-decomposable-complete}、\ref{thm:cy-double-split-eighth-nonisotropic-complete}で扱う。

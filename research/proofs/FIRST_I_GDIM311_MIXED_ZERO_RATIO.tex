@@ -1,0 +1,23 @@
+\subsection{第一の親が正比率で第二の比率が零となる交叉の排除}
+\label{subsec:first-i-gdim311-mixed-zero-ratio}
+\begin{corollary}
+第一形式で第一の標識の比率が $i$、第二の比率が $ij$, $j^2\ne1$ であれば
+二つの親平面は横断的である。第二親が $e_z=(A,0,C,1)$, $A\ne0$ であるとき、
+全ての AS 候補で $j(h-uA)(h^2A+hC+u)\ne0$ である。
+\end{corollary}
+\begin{proof}
+前節により、交わる場合の未決部分は $A=h/u$, $j=0$ のみである。
+この四単元ピボットの核の座標を $[a:b:d]=[\psi_2:\psi_4:d]$ とする。
+$s=u^2$, $X=h^3$, $Y=h^2p$, $Z=huC$, $G=X+Z+s$,
+$H=hd+2(s-1)a$ と置くと、第二の対合は基底単元倍の $H$ である。
+消去後の元の第 $3$ 行、ならびに元の必要二次式 $Q_{10}$ は、それぞれ
+基底単元倍の $R$ と $dQ$ で、分母なしの式は
+\[
+ R=hdG+H\{s(X-Y+Z+1)+Z\},\qquad
+ Q=hdG+H(-sY+Z-s^2+s)
+\]
+である。$dH\ne0$ と $R-Q=sHG$ から $G=0$ となるが、このグラフは
+前節の元主 Pfaffian 消滅で除かれている。
+\path{code/verify_first_I_gdim311_mixed_zero_ratio.py} は元十二位相への逆代入と
+二つの冪零縮約からこれら三つの比例式を検算する。
+\end{proof}

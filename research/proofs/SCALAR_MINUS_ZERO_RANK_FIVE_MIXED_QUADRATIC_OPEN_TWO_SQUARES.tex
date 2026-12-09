@@ -1,0 +1,101 @@
+\subsection{二つの平方を持つ残余の全二次曲線と混合階数五の完結}
+\begin{theorem}\label{thm:minus-zero-rank-five-mixed-quadratic-open-two-squares}
+定理\ref{thm:minus-zero-rank-five-mixed-quadratic-open}で
+$\epsilon=1,utj\ne0,j^2\ne1$ とする。$z=j$, $H=R^2-1$, $S=uH$,
+$v=(R+S)/z$ と書く。基底は
+\[
+ z(z^2-1)v(v^4-1)(z(v^2+1)-2v)(z(v^2+1)+2v)\ne0.
+\]
+ファイバーを $[W:L]\in\mathbb P^1$、$w=W/L$ とし、
+$D=z(W^2+L^2)-2WL$ と置く。$D\ne0$ の範囲が元のアフィン候補曲線である。
+この曲線で AS 正則でない点は各基底で厳密に $w=I,-I,v,-v$ の四点で、全て指数成長する。
+他の全係数は四次元 Koszul AS 正則である。同型は $z$ を保ち
+\[
+     (v,w)\longmapsto(-v,w),\qquad (v,w)\longmapsto(1/v,1/w)
+\]
+が生成する軌道の一致と同値である。全自己同型群は次数倍率、
+単冪元は恒等元だけで、その中央化群は全群である。
+\end{theorem}
+\begin{proof}
+$H=0$ は上記の定理により $j^2=1$ を強制する。
+$W$ と記されていた基底方程式は $S^2+z^2=R^2$ なので
+$R=z(v+v^{-1})/2$, $S=z(v-v^{-1})/2$, $u=S/H$, $t=Ru$ が逆変換である。
+$R,S,H\ne0$ は定理の開条件に等しい。$B=(z/u)^2-H$ とすると
+$1/S^2+B/(R^2H)=z^2/S^2$ であり、ファイバーの二次方程式は
+$i^2=(1+P/S)^2-z^2(P/S)^2$ となる。よって
+\[
+       P=2SWL/D,\qquad i=z(L^2-W^2)/D .
+\]
+逆写像は前定理で $P$ を $P/S$ に置換したもの。他の係数は上記の定理の一次式と三角式で一意に復元される。
+同型公式で $\sigma,\lambda\in\{1,-1\}$ は
+$R\mapsto\lambda R$, $S\mapsto\sigma\lambda S$, $P/S\mapsto P/S$, $i\mapsto\sigma i$
+と作用する。従って表示した二交換を得る。$R,S\ne0$ のため自己比較では
+$\lambda=\sigma=1$ となる。特に無限遠は別の許容基底における $w=0$ と同型である。
+
+\paragraph{四点を除く全基底での十分性}
+以下 $L=1$。定理\ref{thm:minus-zero-rank-five-mixed-quadratic-boundary-final}の
+$X,Y,b,b',E,F$ を $\epsilon=1$ として用いる。追加の二平面は
+\[
+ E'=\langle Y,w_1\rangle,\quad F'=\langle b,w_2\rangle,\qquad
+ w_1=(-IS/(z+1),IR,0,1),\quad w_2=(-S/((z-1)(R+1)),1,0,0).
+\]
+$A_+=(w+1)R-v-w/v$, $A_-=(w-1)R-v+w/v$ と置く。
+$ED_1,FD_1$ を消す関係線の生成元のブロックはそれぞれ
+\[
+ \begin{pmatrix}(z+1)A_+/S&w+1\\A_-&S(w-1)/(z-1)\end{pmatrix},\qquad
+ \begin{pmatrix}(z-1)A_-/S&-A_+\\w-1&-S(w+1)/(z+1)\end{pmatrix}
+\]
+となる。その行列式は $2SD/[z(z-1)]$, $2SD/[z(z+1)]$ であり全域で非零。
+$pp$ 行の自己対合 $u\ne0$ は共通左核の候補 $kp$ を排除する。
+
+検証器は全ての係数を元の六列に代入する。四零積、四包含の階数上界および
+二つのテンソルの所属は $\mathbb Q(I)(z,v,w)$ 上の恒等式である。階数の下界には
+基底の単元に加えて $D,(w^2+1),(w^2-v^2)$ のみを可逆とする。
+$b,b'$ の左右積および $E',F'$ の右積は単元小行列式を一つずつ持つ。
+$E,F$ の右積では、さらに $w+1$ または $w-1$ を反転すればそれぞれ単元となる
+一対の小行列式がある。$X,Y$ の左右積も $w+1$ または $w-1$ の追加反転で
+単元小行列式を持ち、残る $w=-1$ または $1$ では別の小行列式が基底単元になる。
+従って四点の左右階数三と四平面の右階数五が全点で保たれる。
+前掲の交わる二平面の Koszul filtration により十分性を得る。
+
+\paragraph{指数成長の四断面}
+$w=-I,I$ では順に $X,Y$ の左右零積相手が二次元ずつであり、それらを結ぶ
+$\mathcal R^\perp$ のテンソル空間も二次元である。
+$w=v,-v$ では順に $b,b'$ の左右零積相手が二次元ずつで、
+結ぶテンソル空間は階数二の生成元を持つ直線となる。
+後者では $bb'=b'b=0$ を併用する。
+これらは基底関数体上の六列で確認したので、
+定理\ref{thm:minus-zero-rank-five-four-both-balanced-equal}の連結と特殊化により、
+前者で $\dim A_{3n}\ge2^n$、後者で $\dim A_{6n}\ge2^n$ が全基底で成り立つ。
+四断面は $v(v^2+1)\ne0$ により相異なる。また $D(\pm I)=\mp2I$,
+$D(v)=2v(R-1)$, $D(-v)=2v(R+1)$ なので全てアフィン候補の実際の点である。
+\end{proof}
+
+\begin{corollary}\label{cor:minus-zero-rank-five-all}
+中山作用素が負恒等で、零交換子・反転奇成分の混合階数五となる全対象について、
+特殊係数を含む存在と AS 正則性、通常の次数付き同型、単冪共役と中央化群が決定した。
+\end{corollary}
+\begin{proof}
+混合ブロックの核次元は、第\ref{subsec:scalar-minus-two-rank-four-mixed}節の公式により
+固有値ごとに Jordan ブロックの大きさ $d_a$ の $\sum_{a<b}\min(d_a,d_b)$ を加えた数である。
+今はこの値が一であり、一つの固有値だけに二ブロックがあり小さい方が一、
+他の各固有値は一ブロックである。全次元が四なので次の四型が尽くす。
+一固有値の $(3,1)$ 型は定理\ref{thm:minus-zero-rank-five-nil-three}。
+重複固有面に二本の単独固有線または長さ二の補 Jordan ブロックを伴う二型は
+系\ref{cor:minus-zero-rank-five-complement-nineteen}と同系の各表の群判定による。
+
+残る $(2,1)$ と別の単根の型は命題\ref{prop:minus-zero-rank-five-mixed-lifts}の十三表である。
+$Q_{xp}$ を主項とする四表、空の四表、線形の三表は順に定理
+\ref{thm:minus-zero-rank-five-mixed-xp},\ref{thm:minus-zero-rank-five-mixed-empty},
+\ref{thm:minus-zero-rank-five-mixed-linear}に従う。
+残る二次二表の係数と同型は命題\ref{prop:minus-zero-rank-five-mixed-quadratic-boundary},
+\ref{prop:minus-zero-rank-five-mixed-quadratic-axis}、定理\ref{thm:minus-zero-rank-five-mixed-quadratic-open}
+により尽きる。正則性は $u=0$、$u\ne0,t=0$、$ut\ne0,j=0$、
+$utj\ne0$ の単一平方・両平方の順に
+定理\ref{thm:minus-zero-rank-five-mixed-quadratic-boundary-final},
+\ref{thm:minus-zero-rank-five-mixed-quadratic-axis-final},
+\ref{thm:minus-zero-rank-five-mixed-quadratic-open-zero-j},
+\ref{thm:minus-zero-rank-five-mixed-quadratic-open-single-square}と本定理による。
+奇作用素の型とその固有空間の旗、第六形式のその旗での軌道が異なる場合は同型を持たない。
+許される交換を含む各表の同型判定と全群の計算により、同じ型の比較も含めて結論を得る。
+\end{proof}

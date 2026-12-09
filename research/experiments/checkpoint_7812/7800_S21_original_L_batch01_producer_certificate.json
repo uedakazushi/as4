@@ -1,0 +1,253 @@
+{
+  "status": "PASS_EXACT_S21_BATCH_SOURCE_UNIT_GAUSSIAN_ALL_CHANGED_CELL_INTEGER_IDENTITIES",
+  "input_raw_sha256": "55c4a55a9a41b59a2758517d909e85456dd32357b266455f56cf83ffa90c3efe",
+  "input_raw_bytes": 292784224,
+  "input_source_count": 837,
+  "output_source_count": 825,
+  "nonzero_output_sources": 823,
+  "targets": 3,
+  "completed_steps": 12,
+  "stop": "time_guard_between_complete_steps",
+  "all_changed_actual_cell_ZZ_identities": 1562447,
+  "actual_target_numerator_plusone_rejections": 34,
+  "output_rows": 485,
+  "output_cells": 359632,
+  "output_unknown_numerator_terms": 11621476,
+  "all_targets_zero": false,
+  "target_rows": [
+    485,
+    485,
+    485
+  ],
+  "target_unknown_numerator_terms": [
+    21225,
+    24336,
+    23465
+  ],
+  "output_raw_sha256": "59f1276af5009d541384ff15c54c45ac3d1fb65c21bea4c9660c2eccf2e100a1",
+  "output_raw_bytes": 279504799,
+  "trace_raw_sha256": "dfe4331ec128a1818d95c537cfc1c30f1012adca88ff50ea303b405bc0c22b27",
+  "trace_raw_bytes": 3631156,
+  "peak_RSS_MB": 385.758,
+  "seconds": 51.0075,
+  "literal_steps": [
+    {
+      "step": 0,
+      "pivot_source_key": 843,
+      "pivot_word": 68987912224,
+      "pivot_cells": 126,
+      "selection_score": 8734624,
+      "changed_columns": 725,
+      "all_changed_cell_ZZ_identities": 91350,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 836,
+      "RSS_MB": 384.883,
+      "elapsed_seconds": 6.67823,
+      "target_rows": [
+        496,
+        496,
+        500
+      ]
+    },
+    {
+      "step": 1,
+      "pivot_source_key": 682,
+      "pivot_word": 1099781111809,
+      "pivot_cells": 146,
+      "selection_score": 8341860,
+      "changed_columns": 675,
+      "all_changed_cell_ZZ_identities": 98550,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 835,
+      "RSS_MB": 385.133,
+      "elapsed_seconds": 9.29797,
+      "target_rows": [
+        495,
+        495,
+        499
+      ]
+    },
+    {
+      "step": 2,
+      "pivot_source_key": 550,
+      "pivot_word": 17592202887169,
+      "pivot_cells": 184,
+      "selection_score": 10480347,
+      "changed_columns": 756,
+      "all_changed_cell_ZZ_identities": 139104,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 834,
+      "RSS_MB": 385.258,
+      "elapsed_seconds": 13.4268,
+      "target_rows": [
+        494,
+        494,
+        498
+      ]
+    },
+    {
+      "step": 3,
+      "pivot_source_key": 1537,
+      "pivot_word": 1168516317184,
+      "pivot_cells": 498,
+      "selection_score": 11464200,
+      "changed_columns": 50,
+      "all_changed_cell_ZZ_identities": 24900,
+      "actual_target_numerator_plusone_rejections": 1,
+      "source_count_after": 833,
+      "RSS_MB": 385.258,
+      "elapsed_seconds": 14.3233,
+      "target_rows": [
+        494,
+        494,
+        494
+      ]
+    },
+    {
+      "step": 4,
+      "pivot_source_key": 390,
+      "pivot_word": 1099511627779,
+      "pivot_cells": 381,
+      "selection_score": 10104364,
+      "changed_columns": 394,
+      "all_changed_cell_ZZ_identities": 150114,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 832,
+      "RSS_MB": 385.258,
+      "elapsed_seconds": 17.8995,
+      "target_rows": [
+        492,
+        492,
+        492
+      ]
+    },
+    {
+      "step": 5,
+      "pivot_source_key": 636,
+      "pivot_word": 68719477024,
+      "pivot_cells": 357,
+      "selection_score": 10837068,
+      "changed_columns": 378,
+      "all_changed_cell_ZZ_identities": 134946,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 831,
+      "RSS_MB": 385.258,
+      "elapsed_seconds": 21.5305,
+      "target_rows": [
+        491,
+        491,
+        491
+      ]
+    },
+    {
+      "step": 6,
+      "pivot_source_key": 641,
+      "pivot_word": 17592202825744,
+      "pivot_cells": 293,
+      "selection_score": 10883385,
+      "changed_columns": 501,
+      "all_changed_cell_ZZ_identities": 146793,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 830,
+      "RSS_MB": 385.258,
+      "elapsed_seconds": 25.5223,
+      "target_rows": [
+        490,
+        490,
+        490
+      ]
+    },
+    {
+      "step": 7,
+      "pivot_source_key": 326,
+      "pivot_word": 17660905525264,
+      "pivot_cells": 384,
+      "selection_score": 11225934,
+      "changed_columns": 397,
+      "all_changed_cell_ZZ_identities": 152448,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 829,
+      "RSS_MB": 385.258,
+      "elapsed_seconds": 29.3963,
+      "target_rows": [
+        489,
+        489,
+        489
+      ]
+    },
+    {
+      "step": 8,
+      "pivot_source_key": 284,
+      "pivot_word": 1099514773504,
+      "pivot_cells": 281,
+      "selection_score": 11637809,
+      "changed_columns": 541,
+      "all_changed_cell_ZZ_identities": 152021,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 828,
+      "RSS_MB": 385.383,
+      "elapsed_seconds": 34.2971,
+      "target_rows": [
+        488,
+        488,
+        488
+      ]
+    },
+    {
+      "step": 9,
+      "pivot_source_key": 908,
+      "pivot_word": 1099513725184,
+      "pivot_cells": 329,
+      "selection_score": 11664468,
+      "changed_columns": 433,
+      "all_changed_cell_ZZ_identities": 142457,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 827,
+      "RSS_MB": 385.383,
+      "elapsed_seconds": 37.9811,
+      "target_rows": [
+        487,
+        487,
+        487
+      ]
+    },
+    {
+      "step": 10,
+      "pivot_source_key": 288,
+      "pivot_word": 1168233201664,
+      "pivot_cells": 328,
+      "selection_score": 8382192,
+      "changed_columns": 418,
+      "all_changed_cell_ZZ_identities": 137104,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 826,
+      "RSS_MB": 385.383,
+      "elapsed_seconds": 41.4054,
+      "target_rows": [
+        486,
+        486,
+        486
+      ]
+    },
+    {
+      "step": 11,
+      "pivot_source_key": 560,
+      "pivot_word": 17592219598864,
+      "pivot_cells": 390,
+      "selection_score": 11749942,
+      "changed_columns": 494,
+      "all_changed_cell_ZZ_identities": 192660,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 825,
+      "RSS_MB": 385.383,
+      "elapsed_seconds": 46.0423,
+      "target_rows": [
+        485,
+        485,
+        485
+      ]
+    }
+  ],
+  "inverse_formula": "Every changed old column is the new residual plus its literal multiplier times the literal pivot; all untouched cells are copied literally.",
+  "scope": "Exact coefficient-module equivalence on the declared S21 ring only. Original AS interpretation requires the original prefix and frozen AS coefficient-domain bindings; full AS4 classification remains separate."
+}

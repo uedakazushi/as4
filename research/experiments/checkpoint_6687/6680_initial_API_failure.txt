@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6680_original_reflection_full_transport.py", line 22, in <module>
+    assert fmpq_mat([[int(c.constant_coefficient())for c in row[:6]]for row in D[:6]]).det()==1
+                          ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'flint.types.fmpq_mpoly.fmpq_mpoly' object has no attribute 'constant_coefficient'. Did you mean: 'leading_coefficient'?

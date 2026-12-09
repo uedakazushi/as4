@@ -1,0 +1,122 @@
+\clearpage
+\section{曲線状平面ネットの横断旗 $\langle ac,ad\rangle$}
+\begin{theorem}\label{thm:scalar-quarter-one-point-curvilinear-net-transverse-cd-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、
+対称射影の基点集合が有限一点で、平面制限が $\langle c^2,cd,bc+d^2\rangle$ の場合、
+$U\cap aV=\langle ac,ad\rangle$ の全グラフは目標の AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+全グラフを
+\[
+ U(T,B)=\langle ac,ad,c^2+ta^2+uab,cd+va^2+wab,bc+d^2+xa^2+yab\rangle,
+ \quad T=(t,v,x)^t,\ B=(u,w,y)^t                              \tag{Q1CT-1}
+\]
+と書く。$a\ne0$ に基点があるための条件は $T+(b/a)B=0$ である。
+従って一点支持の必要十分条件は、$B=0,T\ne0$、または $T,B$ が独立、である。
+$a=0$ 上の支持は元の平面ネットの唯一の点なので、他の可能性はない。
+
+$c\mapsto c,d\mapsto d+Xc,b\mapsto b+(L-2X)d+(M-X^2)c$ は
+$T,B$ の双方に
+\[
+ R=\begin{pmatrix}1&0&0\\-X&1&0\\LX-M&-L&1\end{pmatrix}       \tag{Q1CT-2}
+\]
+を作用させる。$b\mapsto b+ra$ は $T\mapsto T+rB$ を与える。
+$a\mapsto\alpha a,c\mapsto Cc,d\mapsto Dd,b\mapsto D^2b/C$ の作用は
+\[
+ T\mapsto\left(\frac{\alpha^2t}{C^2},\frac{\alpha^2v}{CD},
+ \frac{\alpha^2x}{D^2}\right)^t,\qquad
+ B\mapsto\left(\frac{\alpha D^2u}{C^3},\frac{\alpha Dw}{C^2},
+ \frac{\alpha y}{C}\right)^t.                                \tag{Q1CT-3}
+\]
+いずれも関係空間の等号と可逆性を厳密に検証した。
+
+$u\ne0$ では $X=w/u,M=y/u,r=-t/u$ として
+$B=(u,0,0)^t$、$T=(0,v-tw/u,x-ty/u-L(v-tw/u))^t$ にできる。
+第二成分が非零なら第三成分を消し、そうでなければ第三成分が非零である。
+$u=0,w\ne0$ では $L=y/w$ で $B$ の第三成分を消し、$r$ で $T$ の第二成分を消す。
+$t\ne0$ なら $M$ で第三成分も消せ、$t=0$ なら第三成分が非零である。
+$u=w=0,y\ne0$ では $t\ne0$ なら $X$ で第二成分を、$r$ で第三成分を消す。
+この場合のみ $t/y^2$ が重み不変量として残る。
+$t=0$ なら独立性から第二成分が非零であり、第三成分を $r$ で消す。
+他の各場合の二つの非零成分の重みは独立なので一に正規化できる。
+$B=0$ では $T$ の最初の非零成分の位置だけが残る。
+従って全九模型は、標準基底 $e_1,e_2,e_3$ を用いて
+\[
+\begin{array}{c|c|c}
+\text{記号}&B&T\\\hline
+ A&e_1&e_2\\ B&e_1&e_3\\ C&e_2&e_1\\ D&e_2&e_3\\
+ E_\kappa&e_3&\kappa e_1\ (\kappa\ne0)\\ F&e_3&e_2\\
+ G&0&e_1\\ H&0&e_2\\ J&0&e_3
+\end{array}                                                     \tag{Q1CT-4}
+\]
+で覆われる。
+
+まず五模型を既証の層へ移す。
+$G,H$ は $c=0$ への制限が $\langle a^2,ad,d^2\rangle$ なので、肥厚ネットの全排除が適用できる。
+$J$ は $ac,c^2,cd\in U\cap cV$ なので一点平面束の排除が適用できる。
+$F$ は $c^2\in U$ で、$c=0$ への制限が
+$\langle a^2,ad,ab+d^2\rangle$ だから平方旗の定理
+\ref{thm:scalar-quarter-one-point-curvilinear-net-square-flags-excluded} が適用できる。
+
+$E_\kappa$ には $\lambda^2=\kappa$ かつ $\lambda\ne1$ となる平方根を選ぶ。
+$\kappa\ne0$ なので $\lambda\ne0$ でもあり、標数零では二根の少なくとも一つが一と異なる。
+$\ell=c+\lambda a$ とおくと
+\[
+ \ell^2=(c^2+\kappa a^2)+2\lambda ac\in U,
+ \qquad U\big|_{\ell=0}
+ =\langle a^2,ad,(1-\lambda)ab+d^2\rangle.                     \tag{Q1CT-5}
+\]
+最後のネットは $b$ の非零定数倍によって曲線状ネットとなり、次元は三である。
+従って同じ平方旗の定理により、$E_\kappa$ は全 $\kappa\ne0$ で排除される。
+この議論は特殊値を除かない。
+
+残る四定数模型の完全トップテンソル核と独立性小行列式は
+\[
+\begin{array}{c|r|l|l}
+ &n&\det N_0&\det M_0\\\hline
+ A&4&2&-4\mathrm i\\
+ B&5&2&-(1+\mathrm i)/2\\
+ C&7&3&-3\mathrm i/32\\
+ D&7&1&1/4
+\end{array}                                                     \tag{Q1CT-6}
+\]
+である。$M$ は $\tau^{-1}+\mathrm i$ の制約行列である。
+$B$ は完全核上で $H=0$ である。
+$A$ では $H=(0,\xi_1^2\xi_3,-\xi_1^2\xi_2,0,0,0)$ であり、
+$H_2^2,H_3^2\in I$ の二恒等式で排除される。
+$D$ は全六成分について $H_j^2\in I$ となる。
+ここで $I$ は八次主小行列の Pfaffian 全体のイデアルである。
+
+$C$ については、さらに九恒等式
+\[
+\begin{gathered}
+ H_1^2,H_3^2,H_4^2,H_5^2,H_6^2\in I,\\
+ (\xi_2H_2)^2,(\xi_4H_2)^2,\xi_6H_2,
+ ((2\xi_1+\xi_5)H_2)^2\in I
+\end{gathered}                                                    \tag{Q1CT-7}
+\]
+を得た。$H\ne0$ より $H_2\ne0$ であり、
+$\xi_2=\xi_4=\xi_6=0,\xi_5=-2\xi_1$ が従う。
+この制限上で
+\[
+ H_2=-36\xi_1\xi_3^2,\quad
+ F_3=(-2+2\mathrm i)\xi_3(a\otimes c)+(-2-2\mathrm i)\xi_3(c\otimes a),
+\]
+\[
+ F_5=(1+\mathrm i)\xi_3(a\otimes c)+(1-\mathrm i)\xi_3(c\otimes a).
+                                                                    \tag{Q1CT-8}
+\]
+$F=Z\operatorname{diag}(1^5,\mathrm i^6)C$ の列番号は零から数えた。
+係数行列の行列式は $8\mathrm i\xi_3^2\ne0$ なので、
+実関係空間に $a\otimes c,c\otimes a$ の双方が含まれる。
+補題~\ref{lem:no-relation-path} の二閉路障害で排除される。
+これで九模型全て、従って全係数グラフが排除された。
+\end{proof}
+
+四完全核、十七本の明示的イデアル包含恒等式、全グラフ変換と五つの幾何的還元は
+次の検証器で厳密に再計算する。
+\par\noindent\texttt{code/verify\_scalar\_quarter\_one\_point\_}
+\newline\texttt{curvilinear\_net\_transverse\_cd\_excluded.py}
+\par
+この曲線状ネットでは平方三旗と本横断旗の排除が完了した。
+残る二横断旗、他の一点支持層、独立監査と全体分類は未了である。

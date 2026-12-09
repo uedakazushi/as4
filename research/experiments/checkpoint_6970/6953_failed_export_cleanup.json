@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_TIMEOUT_INCOMPLETE_GZIP_REMOVED_NOT_A_RESEARCH_CHECKPOINT",
+  "time_utc": "2026-11-05T19:23:34.925561+00:00",
+  "path": "work/6943_after_unknown_divisor_known_factor_prefix_factorized.bin.gz",
+  "bytes": 834142208,
+  "sha256": "2713d66ccbf5f2ed44310a8ca44858c32cfe6d308c2616a654b148791ed25668",
+  "wrapper_exit_code": 124,
+  "gzip_integrity": "unexpected end of file",
+  "missing_final_report_and_pivot_trace": true,
+  "retained_last_valid_input": "work/6919_actual_unknown_divisor_pivot_factorized.bin.gz",
+  "retained_completed_source_unitizer": "work/6943_after_unknown_divisor_known_factor_prefix_unitizer_0_applied.json",
+  "cause": "Output compression6 outlasted original240s wrapper; native killed during serialization. No PASS claimed for matrix. Watchdog-pause attempt found no remaining watchdog and changed no processes. New6951savesoperatorsBEFOREexport/writestemporarysuffixuntilclose; retryusesoriginalcompression1andlongerwrapper.",
+  "scope": "Failure/resource record only. Frozen mathematics and validated input unaffected."
+}

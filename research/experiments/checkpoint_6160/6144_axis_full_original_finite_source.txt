@@ -1,0 +1,9 @@
+PASS_FIXED_ORIGINAL_N_C_Q15_P_PF33_VS_UNCONDITIONAL_R_DESCENT seconds 0.3826312479941407
+Traceback (most recent call last):
+  File "/workspace/as4/work/6144_axis_full_original_finite_source.py", line 39, in <module>
+    co=[modq(fmpq_mpoly(t['n'],pc)(-2,S.Rational(-1,2))/fmpq_mpoly(t['d'],pc)(-2,S.Rational(-1,2)))for t in row]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpq_mpoly.pyx", line 519, in flint.types.fmpq_mpoly.fmpq_mpoly.__call__
+  File "flint/types/fmpq_vec.pyx", line 31, in flint.types.fmpq_vec.fmpq_vec.__init__
+  File "flint/types/fmpq_vec.pyx", line 58, in flint.types.fmpq_vec.fmpq_vec.__setitem__
+TypeError: argument is not coercible to fmpq

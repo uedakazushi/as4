@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "scope": "Geometric reparametrization of D0,D1,J0,J1 and T0/T1; not their AS classification.",
+  "quadrics": [
+    "a\u00b2",
+    "b\u00b2",
+    "ac-ad",
+    "ac-bc",
+    "tau ac-bd",
+    "cd+chi ab"
+  ],
+  "domain": "chi=0 or1,tau!=1",
+  "GL4_change": "a->a+i b,b->a-i b,c->c,d->((1+tau)c+i(tau-1)d)/2;det=tau-1",
+  "mixed_pairing": "K=[[1,1],[1,tau]], det=tau-1",
+  "binary_matrix": [
+    [
+      "tau/2 + 1/2",
+      "I*(tau - 1)/4"
+    ],
+    [
+      "I*(tau - 1)/4",
+      "0"
+    ]
+  ],
+  "type_dictionary": {
+    "tau!=0,+/-1": "D_chi(lambda),lambda=((sqrt(tau)-1)/(sqrt(tau)+1))\u00b2",
+    "tau=0": "J_chi (nonsemisimple, not scalar)",
+    "tau=-1": "T_chi",
+    "tau=1": "Excluded rank drop of the change; no conclusion",
+    "two nonzero entries in K": "S_chi, separate already classified/excluded scalar type"
+  },
+  "geometric_isomorphisms": "For nonzero tau,tauprime!=1: samechi and tauprime=tau or1/tau. tau0 is the separate J_chi orbit.",
+  "explicit_inversion": "diag/block monomial a->sqrt(tau)b,b->sqrt(tau)a,c->c,d->tau d;det=-tau\u00b2",
+  "coverage_argument": "After the traceful shear, S\u00b2 kernel has two square axes and the nondegenerate binary top factors cd. Mixed pairing K is invertible. Independent row/column scalings and permutations reduce its 4/3/2 nonzero entries to K_tau(tau!=0,1)/K_0/diagonal. The residual S\u00b2 term is chi ab, with chi=0 or1. Thus all remaining D/J types are covered; scalar types are separate.",
+  "kernel_checks": [
+    {
+      "chi": 0,
+      "five_space_change_determinant": "-4*I*(tau - 1)**2",
+      "uniform_kernel_dimension": 12,
+      "free_rows": [
+        6,
+        7,
+        18,
+        19,
+        42,
+        45,
+        54,
+        55,
+        57,
+        61,
+        64,
+        65
+      ],
+      "constraint_rank": 54,
+      "inverted_parameter": "u=tau-1 only",
+      "full_original_right_and_independent_left_cycles": true
+    },
+    {
+      "chi": 1,
+      "five_space_change_determinant": "-4*I*(tau - 1)**2",
+      "uniform_kernel_dimension": 12,
+      "free_rows": [
+        6,
+        7,
+        15,
+        19,
+        42,
+        52,
+        54,
+        55,
+        57,
+        63,
+        64,
+        65
+      ],
+      "constraint_rank": 54,
+      "inverted_parameter": "u=tau-1 only",
+      "full_original_right_and_independent_left_cycles": true
+    }
+  ],
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "No AS4 regularity/exclusion assertion for D0,D1,J0,J1.",
+    "No coverage of other U0 pencils or the global classification."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c0,four independent base points,tops with at most two repeated-letter multidegrees.",
+  "support_pairs": 66,
+  "orbit_sizes": [
+    12,
+    12,
+    12,
+    24,
+    6
+  ],
+  "exact_boundary_witnesses": 10,
+  "nonopposite_cases": {
+    "1": "Two conjugate branches; actual triangle through ell=eps*c-delta*d.",
+    "2": "Two conjugate branches; actual coordinate triangle.",
+    "3": "Two conjugate branches; actual four-letter pure relation path.",
+    "12": "Unit ideal after inverse Pfaffian."
+  },
+  "classification": "Only the scalar quantum subclass and the full opposite-pair Ore family B_m.",
+  "limitations": [
+    "Three or more repeated weights,other c0 base geometries,independent audit and global classification remain open."
+  ]
+}

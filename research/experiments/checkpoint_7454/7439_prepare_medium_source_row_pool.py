@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('work/7429_stream_small_source_row_ideal_pools.cpp').read_text().replace('count>128','count>512').replace('degree>12','degree>24').replace('\\"max_unknown_degree\\":12','\\"max_unknown_degree\\":24').replace('\\"max_unknown_terms\\":128','\\"max_unknown_terms\\":512');Path('work/7439_stream_medium_source_row_ideal_pools.cpp').write_text(s)
+s=Path('work/7429_source_row_pool_independent_control.py').read_text().replace('work/7429_stream_small_source_row_ideal_pools','work/7439_stream_medium_source_row_ideal_pools').replace('7429_control','7439_control').replace('7429_source_pool_control','7439_source_pool_control');Path('work/7439_medium_source_pool_independent_control.py').write_text(s)

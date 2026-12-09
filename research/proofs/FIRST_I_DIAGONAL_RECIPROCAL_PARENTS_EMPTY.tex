@@ -1,0 +1,41 @@
+\subsection{第一形式の非例外対角域からの相反親の全排除}
+\label{subsec:first-i-diagonal-reciprocal-parents-empty}
+第一形式の非例外対角域では、二つの平方零元が与える親の規格化座標は
+$Aa\ne1$ を満たす。
+
+\begin{proof}
+$Aa=1$ と仮定する。節\ref{subsec:first-i-diagonal-direct294-two-ratio-curves}の二対応のうち
+$j=2-k$ は節\ref{subsec:first-i-diagonal-shifted-reciprocal-parents-empty}で排除した。
+従って $j=(k+1)/(k-1)$ かつ $k^2-2k+3\ne0$ である。
+この対応の相反親では節\ref{subsec:first-i-strategy299-opposite-onesided-reciprocal}により
+$k^2+1\ne0$ でもある。
+節\ref{subsec:first-i-diagonal-mobius-reciprocal-closed-trace-empty}により
+$z=r+r^{-1}=N/H$ の分母は零にならない。
+
+元の共同行 $1,5$ の小行列式から得た三次式に対し、
+節\ref{subsec:first-i-unrestricted-reciprocal-ratio-finite}と同じ相反の和・差を取る。
+$z=N/H$ を戻すと、一方は恒等的に消え、他方は既知単元を除いて
+$(k,D)$ の双次数 $(18,10)$ の必要式 $F=0$ となる。
+元位相の行 $10$ により最後の成分を除いた行 $0,1$ は $t$ に一次である。
+この二行の係数行列式から得た相反の和・差に同じ値を戻すと、
+双次数 $(48,26),(48,25)$ の必要式 $U=W=0$ が得られる。
+$\operatorname{Res}_D(F,U)$ と $\operatorname{Res}_D(F,W)$ の最大公約式から
+既知単元を除くと、$k$ の既約因子の次数は $4,10,34$ に限られる。
+有限の共通根に対する結果式の消滅は最高係数が退化する場合にも必要である。
+
+各因子 $q$ の剰余体 $L=\mathbf Q[k]/(q)$ 上で $F$ の $D$ 多項式を飽和する。
+四次体では単元 $(k^2-1)D^2+2k$、十次体・三十四次体では $H$ を用いる。
+前者が既知単元のリストに出ることも元式から照合する。
+得られる多項式の次数は順に $7,9,9$ である。
+これらを $(p,k\bmod p)=(109,87),(109,98),(107,88)$ で還元する。
+各組で $q(k)=0$、全係数の分母の可逆性、飽和後の最高係数の非消滅を確認し、
+$U,W$ の両還元との三式の最大公約式が $1$ であることを得る。
+
+この有限体検査が標数零での排除を与えることを確かめる。
+剰余写像の核で係数環を局所化すると、飽和後の多項式をモニックにできる。
+それで割った $D$ の代数は係数局所環上で有限自由である。
+さらに $U,W$ で割った有限加群は上の最大公約式の計算により剰余体上で零なので、
+中山の補題により元の局所環上で零となる。従って分数体 $L$ 上で共通根は存在しない。
+\path{code/verify_first_I_diagonal_reciprocal_parents_empty.py} は全三式を元二体系から作り、
+標数零の結果式・飽和と還元写像の全条件を検算する。
+\end{proof}

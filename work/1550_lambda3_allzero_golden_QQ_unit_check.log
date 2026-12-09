@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/1550_lambda3_allzero_golden_QQ_unit_check.py", line 6, in <module>
+    rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',base+'.sing'],env=env,capture_output=True,text=True,timeout=120,preexec_fn=limit);Path(base+'.out').write_text(rr.stdout);Path(base+'.err').write_text(rr.stderr);assert rr.returncode==0 and not rr.stderr and not any(q.lstrip().startswith('?')for q in rr.stdout.splitlines())and'ALLZERO_GOLDEN_NECESSARY_QQ_PASS'in rr.stdout;print('GOLDEN_NECESSARY_QQ_PASS','SECONDS',time.monotonic()-start,flush=True)
+                                                                                                                                                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

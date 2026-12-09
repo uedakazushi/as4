@@ -1,0 +1,24 @@
+{
+  "status": "FINITE_PROJECTIVE_ROW_GROUP_CANDIDATES_ONLY_NOT_CHAR0_IDENTITIES",
+  "input": "work/6919_actual_unknown_divisor_pivot_factorized.bin.gz",
+  "input_sha256": "ac217145892c09e200849d02678a4b7ae1c016cdcc610dbc2365f9ed176d93a2",
+  "input_uncompressed_sha256": "2ae8b1a537f243d551540bc2ba759b56ea4be7b2618ec061dc4a2f69905af291",
+  "prime": 1000000007,
+  "kappa": 5,
+  "tau": 7,
+  "source_columns": 645,
+  "target_columns": 3,
+  "word_rows": 304,
+  "finite_source_rank_diagnostic_only": 154,
+  "finite_augmented_rank_diagnostic_only": 154,
+  "proportional_row_groups": [
+    [
+      12884905984,
+      17600776044544
+    ]
+  ],
+  "total_candidate_rows": 2,
+  "all_zero_evaluated_rows": [],
+  "seconds": 57.8562368840212,
+  "scope": "Candidate discovery only. Each actual row identity must be checked in QQ[k,tau,SF^-1], and a unit coefficient on a deleted row must be proved. Finite ranks are not char0 upper bounds."
+}

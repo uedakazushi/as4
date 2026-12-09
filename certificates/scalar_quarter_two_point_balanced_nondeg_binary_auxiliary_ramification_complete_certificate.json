@@ -1,0 +1,459 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE fixed closed binary projection t\u00b2=7, scalar Nakayama +/-i: exactly12 normalized rank6 candidates, ALL AS4/HS4, TWO full isomorphism classes per sign, full gradedAutGm. tflip identifies +/-sqrt7. Not global classification.",
+  "parameter": "t=+sqrt7; -sqrt7 by full tflip",
+  "numberfield": "QQ(i,sqrt2,sqrt3,sqrt7), degree16",
+  "cases": [
+    {
+      "case": "eta_positive",
+      "status": "PASS",
+      "eta_over_t": 3,
+      "mu_over_t": "-1/4",
+      "elliptic_Y": 21,
+      "r_square": "-1/6",
+      "auxiliary_discriminant_zero": false,
+      "selected_annihilator_point_period": 4,
+      "filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "36": [
+            22,
+            3,
+            36
+          ],
+          "22": [
+            8,
+            1,
+            31
+          ],
+          "31": [
+            15,
+            4,
+            23
+          ],
+          "23": [
+            13,
+            0,
+            25
+          ],
+          "25": [
+            8,
+            5,
+            22
+          ],
+          "8": [
+            1,
+            2,
+            13
+          ],
+          "13": [
+            2,
+            3,
+            10
+          ],
+          "10": [
+            1,
+            4,
+            15
+          ],
+          "15": [
+            2,
+            5,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            0,
+            0,
+            1
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "36": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ],
+          "22": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "31": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "23": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "25": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "13": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "1": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            1
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "verified_nonzero_numberfield_pivot_norms": 197,
+      "normalized_closed_candidates": 6,
+      "original_A_necessary_identities": 3,
+      "D_linears_by_original_J": true,
+      "two_variable_exact_functional": true,
+      "two_variable_fixed_matrix_rank": 9,
+      "two_variable_monomials": 10,
+      "original_constructed_SS_P_nonzero": true,
+      "embedding_for_pivots_only": [
+        1000609,
+        436244,
+        449081,
+        280936,
+        360945,
+        526597,
+        149719
+      ]
+    },
+    {
+      "case": "eta_negative",
+      "status": "PASS",
+      "eta_over_t": -3,
+      "mu_over_t": "-3/20",
+      "elliptic_Y": -21,
+      "r_square": "-3/25",
+      "auxiliary_discriminant_zero": true,
+      "selected_annihilator_point_period": 2,
+      "filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "36": [
+            22,
+            3,
+            36
+          ],
+          "22": [
+            8,
+            1,
+            31
+          ],
+          "31": [
+            15,
+            4,
+            23
+          ],
+          "23": [
+            13,
+            0,
+            25
+          ],
+          "25": [
+            8,
+            5,
+            22
+          ],
+          "8": [
+            1,
+            2,
+            13
+          ],
+          "13": [
+            2,
+            3,
+            10
+          ],
+          "10": [
+            1,
+            4,
+            15
+          ],
+          "15": [
+            2,
+            5,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            0,
+            0,
+            1
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "36": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ],
+          "22": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "31": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "23": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "25": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "13": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "1": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            1
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "verified_nonzero_numberfield_pivot_norms": 197,
+      "normalized_closed_candidates": 6,
+      "original_A_necessary_identities": 3,
+      "D_linears_by_original_J": true,
+      "two_variable_exact_functional": true,
+      "two_variable_fixed_matrix_rank": 9,
+      "two_variable_monomials": 10,
+      "original_constructed_SS_P_nonzero": true,
+      "embedding_for_pivots_only": [
+        1000273,
+        407900,
+        94236,
+        291788,
+        28883,
+        822807,
+        1
+      ]
+    }
+  ],
+  "normalized_closed_candidates": 12,
+  "AS_classes_per_fixed_t_and_sign": 2,
+  "full_graded_Aut": "Gm",
+  "full_elliptic_invariants": [
+    [
+      7,
+      21
+    ],
+    [
+      7,
+      -21
+    ]
+  ],
+  "AS_recognition": "Scalar-cyclic apolar annihilator is two-sided/Frobenius. Exact finite Koszul filtration proves apolar E quadratic=A!, so original A AS4/HS4. No finite Hilbert shortcut.",
+  "collapsed_auxiliary_case": "eta=-3t: auxiliary theta\u00b20 specialized at theta0; all numeric point and flag arithmetic is in the numberfield, using only constant entries in a quadratic adapter. Duplicate P0=P2/P1=P3 allowed; all eleven labelled colon rows remain true.",
+  "full_normalizer": "All-parameter full binary normalizer S3 modulo scalars for t!=0. Acts freely on six points for each mu; two distinct mu values invariant, hence precisely two classes; top tensor recovered from E4 line.",
+  "necessary_B_dependency_sha256": "a65cdfe305a56d92949f466e7ed447ee53a29f97a53e1b0e0404a924334c7c9e",
+  "input_dependencies": {
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_family.json": "b1be4f1f4193fd2c5557d54c655eeda0df9b65e496d257ce152cd04327e2954e",
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_complete.json.gz": "6789f8da2e586995418366c02ed85de8f52511680f2a97fec523b3c265517f88",
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_koszul_open.json.gz": "41851ed5468b14ab3f4005af1fc95fd9356ed394c7636ffce4dae78f4eabb490"
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Other closed exceptional binary parameters remain open.",
+    "General xa\u00b2+yac corrections, other strata/globalcoverage/audits remain open.",
+    "Only graded automorphism groups."
+  ],
+  "elapsed_seconds": 43.57115084500401,
+  "explicit_seed_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_auxiliary_ramification_seeds.json",
+  "explicit_seed_input_sha256": "1fac6ea30c793dbffc4f9201e8a65dfd898e35672032cf0b20607b0a19bfbe84",
+  "explicit_seed_original_border_Pfaffians_each": 15,
+  "explicit_seed_original_GL_coefficients_each": 256
+}

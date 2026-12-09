@@ -1,0 +1,9 @@
+from pathlib import Path
+import sys,json,sympy as S,time
+from sympy.polys.matrices import DomainMatrix
+from flint import fmpq_mpoly_ctx,fmpq_mpoly
+sys.path.insert(0,'code');from discriminant_curve_small_model import small_model_sources,verify_small_model
+st=time.monotonic();raw=json.load(open('work/4528_fresh_discriminant_sources.json'));src=fmpq_mpoly_ctx.get(('qq',)+tuple('w'+str(j)for j in range(9)));d={'context':src,'Q':[fmpq_mpoly(s,src)for s in raw['Q']],'P':fmpq_mpoly(raw['P'],src),'Pf':[fmpq_mpoly(s,src)for s in raw['Pf']]};old=json.load(open('work/4527_discriminant_small_model_M5.json'));data=small_model_sources(d,old['conics']);pairs=[list(map(int,r.split()))for r in Path('work/4527_discriminant_small_model_PQ_pivots.txt').read_text().splitlines()[1:]];keys=[r[0]for r in pairs];rows=[tuple((r[1]>>(4*j))&15 for j in range(3))for r in pairs];qq=S.Symbol('qq');R=S.QQ.poly_ring(qq)
+def coeff(poly,mon):
+ return S.Add(*(S.Rational(str(c))*qq**int(m[0])for m,c in poly.to_dict().items()if m[1:]==mon))
+A=DomainMatrix([[R.from_sympy(coeff(data['sources'][j],row))for j in keys]for row in rows],(len(keys),len(keys)),R);B=DomainMatrix([[R.from_sympy(coeff(p,row))for p in data['targets']]for row in rows],(len(keys),2),R);print('SMALL_LITERAL_SOLVE_READY',len(keys),time.monotonic()-st,flush=True);N,den=A.solve_den(B);values=N.to_list();record={'conics':old['conics'],'source_basis_keys':keys,'identities':[{'target_index':j,'common_denominator':str(R.to_sympy(den)).replace('**','^'),'source_numerators':[str(R.to_sympy(values[i][j])).replace('**','^')for i in range(len(keys))]}for j in range(2)]};result=verify_small_model(d,record);Path('work/4531_small_model_literal.json').write_text(json.dumps(record,indent=2)+'\n');Path('work/4531_small_model_report.json').write_text(json.dumps(dict(result,seconds=time.monotonic()-st),indent=2)+'\n');print(result['status'],time.monotonic()-st,flush=True)

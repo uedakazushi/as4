@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "scope": "All six-dimensional rational normal-form quadratic projections with positive-dimensional projective base; five GL4 orbits and their full scalar-i cyclic kernels.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "models": [
+    {
+      "name": "binary_ranktwo",
+      "signature": [
+        2,
+        2,
+        null
+      ],
+      "full_cyclic_kernel_dimension": 17,
+      "cyclic_constraint_rank": 49,
+      "outside_line_charts": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "fixture": "research_inputs/scalar_quarter_zero_commutators_line_projection_geometry_binary_ranktwo.json",
+      "fixture_sha256": "f258ebc6b451546f98941eb55fa299a8a63f9895ea07845c4e6fe619e5799afd"
+    },
+    {
+      "name": "binary_rankone_zero",
+      "signature": [
+        2,
+        1,
+        0
+      ],
+      "full_cyclic_kernel_dimension": 20,
+      "cyclic_constraint_rank": 46,
+      "outside_line_charts": [
+        [
+          "b",
+          "c",
+          "d"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "fixture": "research_inputs/scalar_quarter_zero_commutators_line_projection_geometry_binary_rankone_zero.json",
+      "fixture_sha256": "c972afcbffc54f1593032b1320de9df466f15ff6b0baf07c4d72703311a1d5de"
+    },
+    {
+      "name": "binary_rankone_nonzero",
+      "signature": [
+        2,
+        1,
+        1
+      ],
+      "full_cyclic_kernel_dimension": 17,
+      "cyclic_constraint_rank": 49,
+      "outside_line_charts": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "fixture": "research_inputs/scalar_quarter_zero_commutators_line_projection_geometry_binary_rankone_nonzero.json",
+      "fixture_sha256": "55acd0fac87e823ed6097b95834f33d18f1ab32cc6815e728af626fadad51035"
+    },
+    {
+      "name": "binary_full_mixed_rankone",
+      "signature": [
+        3,
+        0,
+        1
+      ],
+      "full_cyclic_kernel_dimension": 20,
+      "cyclic_constraint_rank": 46,
+      "outside_line_charts": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "fixture": "research_inputs/scalar_quarter_zero_commutators_line_projection_geometry_binary_full_mixed_rankone.json",
+      "fixture_sha256": "c985ed87e4c81a16e3e004e3eb4568959128eac0828092a1d158809c00c7dbd1"
+    },
+    {
+      "name": "binary_full_mixed_ranktwo",
+      "signature": [
+        3,
+        0,
+        2
+      ],
+      "full_cyclic_kernel_dimension": 18,
+      "cyclic_constraint_rank": 48,
+      "outside_line_charts": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "fixture": "research_inputs/scalar_quarter_zero_commutators_line_projection_geometry_binary_full_mixed_ranktwo.json",
+      "fixture_sha256": "bfb5291db6a104ac9792059dde213f5d1140e6580b735086d088d83c1a9c213d"
+    }
+  ],
+  "limitations": [
+    "Rank-six candidate equations are recorded but not solved.",
+    "No AS-regularity or algebra-isomorphism classification follows.",
+    "Global AS4 classification remains incomplete."
+  ]
+}

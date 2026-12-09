@@ -1,0 +1,23 @@
+{
+  "status": "PASS_FULL_KNOWN_FACTOR_COMPLETION_TO_ZERO_CHANGED_ACTUAL_TARGET_NONZERO_AND_COMPRESSION6_ALL_BYTES_CRC_CONTROLS",
+  "cases": [
+    {
+      "case": "positive",
+      "all_targets_zero": true,
+      "known_factor_index": 5,
+      "completion_events": 1,
+      "pivots": 1
+    },
+    {
+      "case": "changed_target",
+      "all_targets_zero": false,
+      "known_factor_index": 5,
+      "completion_events": 1,
+      "pivots": 1
+    }
+  ],
+  "compression_only_zero_step_all_uncompressed_bytes_equal": true,
+  "compact_raw_sha256": "7f48505dc27ddadc51d9905c38e57ba3ffac3b4fe50a469b2091857246aa151c",
+  "corrupt_crc_rejected": true,
+  "scope": "End-to-end small exact module controls, not real AS classification. New codec changes output compression level only; old codec and frozen artifacts unchanged."
+}

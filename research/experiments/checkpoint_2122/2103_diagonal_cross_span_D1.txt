@@ -1,0 +1,13 @@
+CROSS_INPUT 1 2146 84 [3, 3, 3, 2, 2, 3, 2, 2, 1, 3, 2, 1] [1, 1, -1, -1, 1, -1, 1, -1, -1, 1, -1, 1]
+SUPPORT_BLOCK_GF {'sources': 1046, 'monomials': 558, 'modular_rank': 382}
+SUPPORT_BLOCK_GF {'sources': 1100, 'monomials': 781, 'modular_rank': 524}
+CROSS_GF_MEMBERS [[9, 3, 0, 0, 0], [9, 3, 0, 0, 1], [9, 3, 0, 1, 0], [9, 3, 0, 1, 1], [9, 3, 1, 0, 0], [9, 3, 1, 0, 1], [9, 3, 1, 1, 0], [9, 7, 0, 0, 1], [9, 10, 0, 0, 0], [9, 10, 0, 0, 1], [9, 10, 0, 1, 0], [9, 10, 1, 0, 0], [11, 3, 0, 0, 0], [11, 3, 0, 0, 1], [11, 3, 0, 1, 0], [11, 3, 0, 1, 1], [11, 3, 1, 0, 0], [11, 3, 1, 0, 1], [11, 3, 1, 1, 0], [11, 7, 0, 0, 1], [11, 10, 0, 0, 0], [11, 10, 0, 0, 1], [11, 10, 0, 1, 0], [11, 10, 1, 0, 0]]
+EXACT_SUPPORT_BLOCK 1046 sources 3 targets
+SPAN_SELECTED 1046 558 RANK 382 TARGETS 3
+SPAN_CRT 1 BITS 10 RECONSTRUCTION_PENDING
+SPAN_CRT 2 BITS 40 EXACT_VERIFIED 3 OF 3
+EXACT_SUPPORT_BLOCK 1100 sources 3 targets
+SPAN_SELECTED 1100 781 RANK 524 TARGETS 3
+SPAN_CRT 1 BITS 10 RECONSTRUCTION_PENDING
+SPAN_CRT 2 BITS 40 EXACT_VERIFIED 3 OF 3
+CROSS_QQ_PASS [[9, 3, 0, 0, 0], [9, 7, 0, 0, 1], [9, 10, 0, 0, 0], [11, 3, 0, 0, 0], [11, 7, 0, 0, 1], [11, 10, 0, 0, 0]]

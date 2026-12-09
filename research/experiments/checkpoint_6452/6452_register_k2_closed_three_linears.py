@@ -1,0 +1,20 @@
+from pathlib import Path
+import json,hashlib,shutil,gzip,datetime
+slug='scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_ktwo_closed_three_linear_necessity';ip=Path('research_inputs/'+slug+'.json');inp=json.load(open(ip));cp='certificates/'+slug+'_certificate.json';cert=json.load(open(cp));dest=Path('research/experiments/checkpoint_6452');dest.mkdir(exist_ok=True)
+assert cert['status']=='PASS_FIXED_KAPPA2_ALL_CLOSED_NONZERO_TAU_AS_CANDIDATES_REQUIRE_ORIGINAL_THREE_CONSTRUCTION_LINEARS'and cert['input_sha256']==hashlib.sha256(ip.read_bytes()).hexdigest()
+for p,h in inp['pinned_sha256'].items():
+ with open(p,'rb')as f:assert hashlib.file_digest(f,'sha256').hexdigest()==h,p
+qa=json.load(open('work/6451_k2_closed_linears_PDF_QA.json'));visual=json.load(open('work/6451_k2_closed_linears_visual_QA.json'));assert visual['status']=='PASS_ACTUALLY_VIEWED_ALL_NEW_PROOF_AND_ADJACENT_NOTES_AND_PLAN_PAGES'
+for r in qa:
+ assert r['references_stable']and r['author_blank']and r['pdf_sha256']==hashlib.sha256(Path(r['document']+'.pdf').read_bytes()).hexdigest();assert visual['pdf_sha256'][r['document']]==r['pdf_sha256']
+assert [r['overfull_hboxes']for r in qa]==[0,3,3]
+p=Path('research/CLAIMS.json');claims=json.load(open(p));assert len(claims['claims'])==780;deps=['C-'+Path(p).stem.removesuffix('_certificate').upper().replace('_','-')for p in inp['parents']];assert set(deps)<={c['id']for c in claims['claims']}
+claims['updated_date']=datetime.datetime.now(datetime.timezone.utc).date().isoformat();claims['claims'].append({'id':'C-'+slug.upper().replace('_','-'),'title':'固定二重根係数κ2での元構成三一次式の全閉τにおけるAS必要性','statement':inp['scope']+' OriginalC66all228phasechecks,Q15,all495Pf,PandoriginalL3fresh;1665sources+3actualPLtargets beforeanygenericprefix. All1668QQ/tauunitnormalizersbound. KnownSunit947+QQtau97 prescribed exactcolumnoperations, allresidualbytes/targetRFunits/inversepoles reproduced. Fixedactual84sources, all238wordrows3integeridentities degreeD46, actualexistingnonminorword+1 SAMEproposal rejects withallsourcesbyteunchanged. New82poles(includingallactualD)coprimeold78exceptionpoly, withold767Dspecializations43/41/41 atκ2,κhalf ands10,q32/125over4,tauunit; oldsource+828monomialprefix rebuilt, completedall494integeridentities pinnedandbound, originalJ Pfixed/L2reflectedL0half. Thusclosedtauoutside0/2/4/9over2 originalrank6schemeL3necessary; τ2/4/9over2ASexclusions780/777/776handle remainingnonzeroτ. Fresh '+str(cert['seconds'])+'s/'+str(cert['pinned_files'])+'pins; noCAS/FireFly. AdditionalA0necessity/fixedκ2ASabsence/otherchartcoverage/fullAS4 remainOPEN.','proof_status':'proof_written','audit_status':'pending','computation_status':'passed','novelty_status':'unsearched','dependencies':deps,'issues':[],'evidence':[{'path':'research/proofs/'+slug.upper()+'.tex','locator':'QBDK21–25; rank6scheme outsideS versus ASnecessity at excludedvalues distinguished'},{'path':'code/first_I_double_cubic_ktwo_closed_linears.py','locator':'freshsource1044pivots/fixedactualsubset/all238rows/negative/closedtaucover'},{'path':'code/verify_'+slug+'.py','locator':str(cert['seconds'])+'s isolated fresh verification'},{'path':str(ip),'locator':str(cert['pinned_files'])+'pins'},{'path':cp,'locator':cert['status']},{'path':str(dest/'6451_k2_closed_linears_PDF_QA.json'),'locator':'allthreeupdatedPDF andactualvisualQA'}],'limitations':inp['limitations']});p.write_text(json.dumps(claims,ensure_ascii=False,indent=2)+'\n')
+for i in [6435,6440,6441,6443,6444,6445,6446,6447,6448,6449,6450,6451,6452]:
+ for p in Path('work').glob(str(i)+'_*'):
+  if not p.is_file()or p.suffix not in ['.py','.cpp','.json','.txt','.tex','.gz']:continue
+  target=dest/p.name
+  if p.stat().st_size>100000 and p.suffix!='.gz':
+   with gzip.GzipFile(str(target)+'.gz','wb',mtime=0)as f:f.write(p.read_bytes())
+  else:shutil.copy2(p,target)
+print('REGISTERED_FORMAL781_K2_CLOSED_CONSTRUCTION_L3',str(cert['seconds'])+'sec',str(cert['pinned_files'])+'pins','PDFpages',[r['pages']for r in qa],flush=True)

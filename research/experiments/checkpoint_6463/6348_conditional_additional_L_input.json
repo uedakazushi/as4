@@ -1,0 +1,70 @@
+{
+  "status": "EXACT_CONDITIONAL_ADDITIONAL_A0_A1_A2_P_MULTIPLES_PREPARED_NOT_NECESSITY",
+  "source_count": 708,
+  "target_keys": [
+    6003,
+    6004,
+    6005
+  ],
+  "conditional_on": "original three construction L vanish; nine-space map only divides k and tau units",
+  "source_parent_sha256": "3881e13c619cae4186dcb86d8aab082e1983289668050da83959e22348325232",
+  "new_raw_sha256": "a9ef084366d59ccbc8329113a89ec60db95e8efc87a596a0550f6e24beb369de",
+  "new_raw_bytes": 3601537,
+  "target_word_rows": [
+    468,
+    468,
+    468
+  ],
+  "target_terms": [
+    6261,
+    6004,
+    8080
+  ],
+  "all_model_removed_contents_and_embedding_D_are_only_k_tau_monomials": true,
+  "no_pilot_denominator_assumed_nonzero": true,
+  "forms": [
+    {
+      "denominator": "k^3*tau - 6*k^3 + 5*k^2*tau + 6*k^2",
+      "linear_coefficients": [
+        "k^3*tau - 6*k^3 + 5*k^2*tau + 6*k^2",
+        "0",
+        "0",
+        "-8*k^3*tau + 8*k*tau",
+        "-20*k^2*tau - 16*k*tau - 24*k + 24",
+        "8*k^2*tau + 16*k*tau + 24*k - 24",
+        "16*k^2*tau + 24*k^2 + 8*k*tau - 24*k",
+        "12*k^2 - 12*k",
+        "2*k^3*tau - 2*k^2*tau"
+      ]
+    },
+    {
+      "denominator": "k^2*tau - 6*k^2 + 5*k*tau + 6*k",
+      "linear_coefficients": [
+        "0",
+        "k^2*tau - 6*k^2 + 5*k*tau + 6*k",
+        "0",
+        "-2*k^3*tau - 4*k^3 - 14*k^2*tau + 12*k^2 - 20*k*tau - 8*k",
+        "-40*k^2 - 40*k - 40",
+        "16*k^2 + 40*k + 40",
+        "-2*k^2*tau + 52*k^2 - 10*k*tau + 44*k",
+        "4*k^2 + 20*k",
+        "4*k^3 - 4*k^2"
+      ]
+    },
+    {
+      "denominator": "k^2*tau - 6*k^2 + 5*k*tau + 6*k",
+      "linear_coefficients": [
+        "0",
+        "0",
+        "k^2*tau - 6*k^2 + 5*k*tau + 6*k",
+        "-2*k^4*tau - 4*k^4 - 12*k^3*tau - 27*k^2*tau + 10*k^2 - 21*k*tau - 6*k",
+        "-40*k^3 + 8*k^2*tau - 88*k^2 + 12*k*tau - 64*k - 48",
+        "16*k^3 - 6*k^2*tau + 76*k^2 - 22*k*tau + 52*k + 48",
+        "-4*k^3*tau + 64*k^3 - 28*k^2*tau + 80*k^2 - 16*k*tau + 48*k",
+        "4*k^3 + 20*k^2 + 24*k",
+        "4*k^4 - 4*k^3 + 4*k^2*tau"
+      ]
+    }
+  ],
+  "seconds": 0.2465931179758627
+}

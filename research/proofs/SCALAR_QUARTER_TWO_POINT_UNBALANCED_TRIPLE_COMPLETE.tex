@@ -1,0 +1,69 @@
+\section{非釣り合い三重根配置の全追加二次式の排除}
+\label{sec:quarter-unbalanced-triple-complete}
+\begin{theorem}
+スカラー中山 $\pm iI$、実交換子次元零の対象について、
+前節の印付き配置 $\mathrm U_3$ 上には、どの追加二次式でもAS四次元正則代数は存在しない。
+\end{theorem}
+\begin{proof}[全追加式の二つの標準形への帰着]
+$S=\langle a,d\rangle$、$U_0=\langle ac,ad,bd-a^2,cd-ab,d^2\rangle$ とする。
+商 $\operatorname{Sym}^2V/U_0$ の任意の元は一意に
+\[
+ Q=xa^2+yab+ub^2+vbc+wc^2\pmod{U_0}
+ \tag{QUT1}
+\]
+と書ける。基点の支持は $d^2=0,bd-a^2=0$ から $a=d=0$ にあり、
+その直線上で $U_0$ の一次微分は法方向に階数二を持つ。
+従って基点が二被約点であることは、ちょうど
+$\delta=v^2-4uw\ne0$ と同値である。
+
+次の線形変換は行列式一で、全ての $B,\gamma,\kappa$ に対して $S,U_0$ を保つ：
+\[
+ \begin{aligned}
+ a'&=a+Bd,& b'&=b-2Ba+\gamma d,\\
+ c'&=c-Bb+B^2a+\kappa d,&d'&=d.
+ \end{aligned}\tag{QUT2}
+\]
+(QUT1)の像の二変数部分の係数は
+\[
+ u'=u-Bv+B^2w,\qquad v'=v-2Bw,\qquad w'=w.
+ \tag{QUT3}
+\]
+残る二係数 $x',y'$ の $\gamma,\kappa$ に関する係数行列は
+\[
+ J=\begin{pmatrix}2u-Bv&v-2Bw\\v&2w\end{pmatrix},
+ \qquad \det J=4uw-v^2=-\delta\ne0.
+ \tag{QUT4}
+\]
+全五係数の変換公式と(QUT4)を元の多項式環で検査した。
+よって任意の $B$ の選択後に $\gamma,\kappa$ を一意に選び、$x'=y'=0$ とできる。
+
+$w=0$ なら $v\ne0$ なので、$B=u/v$ により $u'=0$ とし、
+追加式の非零倍率を除いて $Q=bc$ となる。
+$w\ne0$ なら $B=v/(2w)$ により $v'=0$ とし、
+$u'=(4uw-v^2)/(4w)\ne0$ となる。
+さらに $S,U_0$ を保つトーラス
+\[
+ (a,b,c,d)\longmapsto
+ (Aa,A^2D^{-1}b,A^3D^{-2}c,Dd),\qquad AD\ne0
+ \tag{QUT5}
+\]
+の下で $w'/u'$ は $A^2/D^2$ 倍される。
+代数閉体上で非零平方根を選び、追加式の非零倍率も使えば $Q=b^2+c^2$ とできる。
+これで全 $x,y,u,v,w$ と全境界を二つの標準形で覆った。
+\end{proof}
+\begin{proof}[両標準形の全排除]
+$U_0+\langle bc\rangle$ と $U_0+\langle b^2+c^2\rangle$ は、
+四アフィン基点チャートでちょうど二被約点を持つ。
+それぞれの全巡回式と独立左巡回式の核は十二次元である。
+元の全四次Pfaffianと対称Pfaffianの可逆化 $hP-1$ の
+厳密有理係数イデアルは、どちらも単位である。
+元の全スカラー列を還元して単位条件を再生したので、
+両標準形は階数六候補そのものを持たない。
+前段の全値正規化により、どの追加式でも正則対象は存在しない。
+負符号は係数共役による。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_two\_point\_unbalanced\_triple\_complete.py}。
+\par\noindent
+一様六配置のうち、$\mathrm B_1$ の全分類と $\mathrm U_3$ の全排除が完了した。
+残る四配置上の全追加式、階数低下束、他の基点層と全体分類・独立監査は未完了である。

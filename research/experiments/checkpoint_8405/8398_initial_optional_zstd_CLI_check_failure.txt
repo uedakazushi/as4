@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8398_functional_extension_independent_controls.py", line 15, in <module>
+    data=run(['zstd','-q','-d','-c',actual],[fd]).stdout # Text output is not a binary oracle; decode the already-independent reference instead.
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8398_functional_extension_independent_controls.py", line 7, in run
+    r=subprocess.run(args,pass_fds=fds,capture_output=True,text=True,timeout=60);assert(r.returncode==0)==okay,(args,r.stdout,r.stderr);return r
+                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (['zstd', '-q', '-d', '-c', '/tmp/as4-research/as4_owned_compressed_input_1jeggjgm/matrix.bin.zst'], '', '')

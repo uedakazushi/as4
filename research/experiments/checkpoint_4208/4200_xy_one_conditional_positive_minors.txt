@@ -1,0 +1,9 @@
+PASS_ALL_COEFFICIENTS_GLOBAL_SPLIT_KERNEL_FIVE_MATRIX_IDENTITIES 0.018894473992986605
+T_ZERO_PLANE_FULL_M4_RANK 455
+T_ZERO_PLANE_BOUNDARY_RANK 328
+Traceback (most recent call last):
+  File "/workspace/as4/work/4200_xy_one_conditional_positive_minors.py", line 15, in <module>
+    bd=[q.to_dict()for q in bs];MB=nmod_mat([[int(d.get(e,0))for d in bd]for e in bm],p);RB,rk=MB.rref();print('T_ZERO_PLANE_BOUNDARY_RANK',rk,flush=True);bc=[next(j for j in range(len(bs))if RB[i,j])for i in range(rk)];bdet=int(nmod_mat([[int(bd[j].get(e,0))for j in bc]for e in bm],p).det());assert bdet
+                                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/nmod_mat.pyx", line 370, in flint.types.nmod_mat.nmod_mat.det
+ValueError: matrix must be square

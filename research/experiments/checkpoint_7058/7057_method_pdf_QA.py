@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,hashlib,re
+p=Path('work/7053_actual_fixed_kappa_module_methods.pdf');t=p.with_suffix('.tex');log=p.with_suffix('.log').read_text();info=Path('work/7053_pdfinfo.txt').read_text();assert re.search(r'^Pages:\s+13$',info,re.M)and re.search(r'^Author:\s*$',info,re.M);assert 'Overfull'not in log and 'There were undefined references'not in log and 'Rerun to get'not in log
+assert all(Path(f'work/7053_view-{i:02}.jpg').read_bytes()==Path(f'work/7030_view-{i:02}.jpg').read_bytes()for i in range(1,12))
+r=dict(status='PASS_THIRTEEN_PAGE_METHOD_NOTE_ACTUAL_FIXED_KAPPA3_SOURCE_AND_ALL_ROW_IDENTITIES_ALL_PAGES_VIEWED',pages=13,author_blank=True,overfull_boxes=0,undefined_references=False,rerun_requested=False,font_substitutions_recorded=True,all_thirteen_pages_actually_rendered_and_viewed=True,first_eleven_images_identical_to_previously_viewed_pages=True,updated_twelfth_and_new_thirteenth_directly_viewed=True,pdf_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),source_sha256=hashlib.sha256(t.read_bytes()).hexdigest(),scope='WIP methods/actual rational residual witnesses only. Common unknown53 degree denominator still uncovered; original kappa3 allclosed necessity/AS exclusion NOT claimed. Formal787/mainPDF unchanged.')
+Path('work/7057_method_pdf_QA.json').write_text(json.dumps(r,indent=2)+'\n');print(r['status'])

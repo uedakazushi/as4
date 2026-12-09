@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Complete classification for scalar Nakayama +/-i, c1, when the symmetric base locus contains four distinct projectively independent reduced points.",
+  "all_support_orbits": {
+    "edge": 6,
+    "adjacent": 12,
+    "matching": 3,
+    "triangle": 4,
+    "star": 4,
+    "path": 12,
+    "cycle": 3,
+    "paw": 12,
+    "five": 6,
+    "six": 1
+  },
+  "positive_support_dependencies": {
+    "edge": "edge_complete",
+    "adjacent": "adjacent_support_complete",
+    "triangle": "triangle_support_complete",
+    "cycle": "cycle_complete",
+    "five": "five_edge_complete",
+    "six": "six_support_complete"
+  },
+  "excluded_support_dependencies": {
+    "matching": "matching_path_excluded",
+    "path": "matching_path_excluded",
+    "star": "star_support_exclusion",
+    "paw": "paw_excluded"
+  },
+  "noncoordinate_point_clique_types": {
+    "2": [
+      "edge"
+    ],
+    "3": [
+      "triangle"
+    ],
+    "4": [
+      "six"
+    ]
+  },
+  "base_set_separation": {
+    "edge": "One projective line and two isolated points.",
+    "triangle": "Exactly five points, four in a plane and one outside.",
+    "adjacent_cycle_five_six": "Exactly four coordinate points; any projective equivalence is monomial, so distinct edge counts2,4,5,6 separate these supports."
+  },
+  "within_support_separation": "Complete ordinary isomorphism and automorphism theorems279-294 apply; matrix vs exchange edge class and exceptional cycle point are separated there.",
+  "merged_five_six_family": "A_u, u in k minus {2}, with u=-2 the unique five-edge member and all other values full-six.",
+  "limitations": [
+    "No assertion that every c1 symmetric base locus contains four independent reduced points.",
+    "Other c1 base configurations, c0 and the remaining global spectra remain open.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

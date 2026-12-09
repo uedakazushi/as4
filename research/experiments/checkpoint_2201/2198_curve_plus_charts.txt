@@ -1,0 +1,23 @@
+PLUS_CHART_START 0 8626 native tscale [1]
+CURVE_PLUS_CHART_QQ_DISCOVERY_PASS curve_plus_p0_QQ
+PLUS_CHART_RESULT 0 GB_BEGIN
+49*v3^2-128*v4^2,
+49*v2^2-9*v4^2,
+14*v1*v2-3*v3*v4,
+7*v3*t-4*v4,
+4*v2*v4^2*h+147*t^2,
+12*v4^4*h+2401*v2*t^2,
+7*v2*v3-6*v1*v4,
+32*v4*t-7*v3,
+2*v1*v4^2*h+49*t,
+3*v3*v4^3*h+343*v2*t,
+21*v1*v3-64*v2*v4,
+8*t^2-1,
+16*v2*t-3*v1,
+3*v1*t-2*v2,
+49*v1^2-32*v4^2
+GB_END
+CURVE_PLUS_CHART_QQ_DISCOVERY_PASS
+
+PLUS_CHART_START 1 19695 native tscale [1]
+{'status': 'UNRESOLVED', 'reason': "TimeoutExpired:Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-g06sr80s/input.sing']' timed out after 45 seconds"}

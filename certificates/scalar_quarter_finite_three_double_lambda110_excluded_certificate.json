@@ -1,0 +1,686 @@
+{
+  "status": "PASS",
+  "scope": "Entire scalar +/-iI c0 double3_lambda110 excluded;last double+simple projection completed.",
+  "exact_primitive_replays": [
+    {
+      "case": "off0",
+      "singular_version": "4.4.1",
+      "algorithm": "modGB(slimgb,J,1): deterministic exactness, one CPU",
+      "script_sha256": "1a5f68e5abaa730c50da795721cb84d094b3da265ff052e4e81d4eae36a2f51f",
+      "script": "certificates/finite_three_double_lambda110_elimination/off0.sing",
+      "local_TCP_worker": true,
+      "unit": false,
+      "modular_exactness": 1,
+      "substitutions": {
+        "1": "1",
+        "0": "1"
+      },
+      "necessary_power_targets": [
+        "v4 - 2*v5",
+        "v11**4 - 14*v11**3 + 73*v11**2 - 168*v11 + 144",
+        "v11**2 + 2*v11*v8**2 - 8*v11 + v8**4 - 8*v8**2 + 16",
+        "v11**2 - 2*v11*v3*v8 - 8*v11 + v3**2*v8**2 + 8*v3*v8 + 16",
+        "v8**2*v9**2",
+        "v13**2*v8**2",
+        "v10**2*v8**2",
+        "v14**2*v8**2 + 4*v14*v8**2 + 4*v8**2",
+        "v12**2*v8**2 + 4*v12*v8**2 + 4*v8**2",
+        "v11**2 + 4*v11*v5*v8 - 8*v11 + 4*v5**2*v8**2 - 16*v5*v8 + 16",
+        "9*v13**2 - 6*v13*v2 - 12*v13*v8 - 6*v13*v9 + v2**2 + 4*v2*v8 + 2*v2*v9 + 4*v8**2 + 4*v8*v9 + v9**2",
+        "4*v13**2 + 4*v13*v7 - 8*v13*v8 + v7**2 - 4*v7*v8 + 4*v8**2",
+        "v12**2 - 4*v12*v14 - 4*v12*v6 - 4*v12 + 4*v14**2 + 8*v14*v6 + 8*v14 + 4*v6**2 + 8*v6 + 4",
+        "4*v11**2 - 4*v11*v12 - 8*v11*v13**2 + 8*v11*v14 - 16*v11 + v12**2 + 4*v12*v13**2 - 4*v12*v14 + 8*v12 + 4*v13**4 - 8*v13**2*v14 + 16*v13**2 + 4*v14**2 - 16*v14 + 16",
+        "16*v11**2 - 40*v11*v12 + 48*v11*v14 - 8*v11*v9**2 - 80*v11 + 25*v12**2 - 60*v12*v14 + 10*v12*v9**2 + 100*v12 + 36*v14**2 - 12*v14*v9**2 - 120*v14 + v9**4 + 20*v9**2 + 100",
+        "16*v11**2 - 24*v11*v12 - 16*v11*v13*v9 + 48*v11*v14 - 48*v11 + 9*v12**2 + 12*v12*v13*v9 - 36*v12*v14 + 36*v12 + 4*v13**2*v9**2 - 24*v13*v14*v9 + 24*v13*v9 + 36*v14**2 - 72*v14 + 36",
+        "4*v10**2*v3**2 - 4*v10*v12*v3 - 8*v10*v3 + v12**2 + 4*v12 + 4",
+        "9*v10**2 - 6*v10*v12*v13 - 6*v10*v9 + v12**2*v13**2 + 2*v12*v13*v9 + v9**2",
+        "16*v11**2 - 48*v11*v12 - 48*v11*v13*v3 + 32*v11*v13*v5 + 32*v11*v14 + 16*v11*v3*v9 - 8*v11*v9**2 - 128*v11 + 36*v12**2 + 72*v12*v13*v3 - 48*v12*v13*v5 - 48*v12*v14 - 24*v12*v3*v9 + 12*v12*v9**2 + 192*v12 + 36*v13**2*v3**2 - 48*v13**2*v3*v5 + 16*v13**2*v5**2 - 48*v13*v14*v3 + 32*v13*v14*v5 - 24*v13*v3**2*v9 + 16*v13*v3*v5*v9 + 12*v13*v3*v9**2 + 192*v13*v3 - 8*v13*v5*v9**2 - 128*v13*v5 + 16*v14**2 + 16*v14*v3*v9 - 8*v14*v9**2 - 128*v14 + 4*v3**2*v9**2 - 4*v3*v9**3 - 64*v3*v9 + v9**4 + 32*v9**2 + 256"
+      ]
+    },
+    {
+      "case": "off3",
+      "singular_version": "4.4.1",
+      "algorithm": "modGB(slimgb,J,1): deterministic exactness, one CPU",
+      "script_sha256": "92b3846902d1a72230a6cac7b54d36bbb8c86c7598f93e739f53a4a1a5440691",
+      "script": "certificates/finite_three_double_lambda110_elimination/off3.sing",
+      "local_TCP_worker": true,
+      "unit": false,
+      "modular_exactness": 1,
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "3": "1"
+      },
+      "necessary_power_targets": [
+        "h**2 - h/4 + 1/64",
+        "v11**2 - 8*v11 + 16",
+        "v2**4 - 2*v2**2 + 1",
+        "v13**2 - 2*v13*v2 + v2**2",
+        "4*v2**2 + 4*v2*v7 + v7**2",
+        "4*v2**2 - 4*v2*v9 + v9**2",
+        "v12**2 + 4*v12 + 4",
+        "v4**2 - 2*v4 + 1",
+        "v5**2 - v5 + 1/4",
+        "v6**2",
+        "v8**2",
+        "v10",
+        "v14"
+      ]
+    },
+    {
+      "case": "off4",
+      "singular_version": "4.4.1",
+      "algorithm": "modGB(slimgb,J,1): deterministic exactness, one CPU",
+      "script_sha256": "c368bef4606f20d113a5003416a1bf326da09634182d7b811d4e07db0aa50ebd",
+      "script": "certificates/finite_three_double_lambda110_elimination/off4.sing",
+      "local_TCP_worker": true,
+      "unit": true,
+      "modular_exactness": 1,
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "3": "0",
+        "4": "1"
+      },
+      "necessary_power_targets": []
+    },
+    {
+      "case": "off5",
+      "singular_version": "4.4.1",
+      "script_sha256": "d573ee132b147901318b07efd6f6fe1d27040503c8ab2919cac4c83fa99997b7",
+      "script": "certificates/finite_three_double_lambda110_elimination/off5.sing",
+      "unit": true,
+      "modular_exactness": null,
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "3": "0",
+        "4": "0",
+        "5": "1"
+      },
+      "necessary_power_targets": []
+    },
+    {
+      "case": "off14",
+      "singular_version": "4.4.1",
+      "script_sha256": "8512c723c403f0d3e2685cd8735f3231a6a6791bac64a29459d40667e214af3e",
+      "script": "certificates/finite_three_double_lambda110_elimination/off14.sing",
+      "unit": true,
+      "modular_exactness": null,
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "3": "0",
+        "4": "0",
+        "5": "0",
+        "14": "1"
+      },
+      "necessary_power_targets": []
+    },
+    {
+      "case": "off8",
+      "singular_version": "4.4.1",
+      "script_sha256": "b45f04d556069de4da0a4f40cbb7ade746d56e90442892905216c45e492e5ec9",
+      "script": "certificates/finite_three_double_lambda110_elimination/off8.sing",
+      "unit": true,
+      "modular_exactness": null,
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "3": "0",
+        "4": "0",
+        "5": "0",
+        "14": "0",
+        "8": "1"
+      },
+      "necessary_power_targets": []
+    },
+    {
+      "case": "single_weight",
+      "singular_version": "4.4.1",
+      "script_sha256": "06cbcc3836a3e368e9e628311bec6b8cbd861330793f28bfd18ab9c988860d68",
+      "script": "certificates/finite_three_double_lambda110_elimination/single_weight.sing",
+      "unit": true,
+      "modular_exactness": null,
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "3": "0",
+        "4": "0",
+        "5": "0",
+        "14": "0",
+        "8": "0"
+      },
+      "necessary_power_targets": []
+    },
+    {
+      "case": "front1",
+      "singular_version": "4.4.1",
+      "script_sha256": "b0ee1ad60648b4288e2e2e5111fe41691d05bb516de5fc23cfe6e605cdca4236",
+      "script": "certificates/finite_three_double_lambda110_elimination/front1.sing",
+      "unit": true,
+      "modular_exactness": null,
+      "substitutions": {
+        "1": "0",
+        "2": "1"
+      },
+      "necessary_power_targets": []
+    },
+    {
+      "case": "front3",
+      "singular_version": "4.4.1",
+      "script_sha256": "1d46471a42c00a9c22ff136230b74aff14adc03e6da2a6824d975ba1f75e5ea7",
+      "script": "certificates/finite_three_double_lambda110_elimination/front3.sing",
+      "unit": true,
+      "modular_exactness": null,
+      "substitutions": {
+        "1": "0",
+        "2": "0",
+        "7": "-2*v13",
+        "9": "2*v13 + 1"
+      },
+      "necessary_power_targets": []
+    },
+    {
+      "case": "front2_radical",
+      "singular_version": "4.4.1",
+      "script_sha256": "fa7bd38935d74d821ef1e790e97870c41a8bd3a0cf5c1c2b62f63fbd2abdcdcd",
+      "script": "certificates/finite_three_double_lambda110_elimination/front2_radical.sing",
+      "unit": false,
+      "modular_exactness": null,
+      "substitutions": {
+        "1": "0",
+        "2": "0",
+        "7": "1 - 2*v13"
+      },
+      "necessary_power_targets": [
+        "v8**2",
+        "v10**2",
+        "v12**2"
+      ]
+    },
+    {
+      "case": "front2_reduced",
+      "singular_version": "4.4.1",
+      "script_sha256": "c64e8817ba088db0fa1bd2c1dcb54fe53e4071a518a771ab36f9089f0dbcc751",
+      "script": "certificates/finite_three_double_lambda110_elimination/front2_reduced.sing",
+      "unit": false,
+      "modular_exactness": null,
+      "substitutions": {
+        "1": "0",
+        "2": "0",
+        "7": "1 - 2*v13",
+        "8": "0",
+        "10": "0",
+        "12": "0"
+      },
+      "necessary_power_targets": [
+        "v0",
+        "v3",
+        "v6",
+        "v11",
+        "-4*v13 + v9 + 1",
+        "8*v13**2 - 4*v13 + 1",
+        "h*v5 - 2*v13",
+        "v13*v4 - 2*v13*v5 + v5"
+      ]
+    }
+  ],
+  "necessary_equation_source": "Only explicit QQ powers are proved;finite-field reconstruction andradical algorithms are not assumptions.",
+  "cubic_and_isolated_exclusions": [
+    {
+      "case": "front2_1",
+      "generic_cubic_rank": 43,
+      "all_specializations_A3_at_least": 21
+    },
+    {
+      "case": "off3_1",
+      "generic_cubic_rank": 42,
+      "all_specializations_A3_at_least": 22
+    },
+    {
+      "case": "exception_line_1",
+      "generic_cubic_rank": 42,
+      "all_specializations_A3_at_least": 22
+    },
+    {
+      "case": "isolated_1",
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 20,
+          "dimension": 20,
+          "free_columns": [
+            0,
+            4,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            28,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "degree": 4,
+          "shape": [
+            60,
+            80
+          ],
+          "rank": 43,
+          "dimension": 37,
+          "free_columns": [
+            0,
+            4,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            28,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            44,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            68,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "case": "front2_-1",
+      "generic_cubic_rank": 43,
+      "all_specializations_A3_at_least": 21
+    },
+    {
+      "case": "off3_-1",
+      "generic_cubic_rank": 42,
+      "all_specializations_A3_at_least": 22
+    },
+    {
+      "case": "exception_line_-1",
+      "generic_cubic_rank": 42,
+      "all_specializations_A3_at_least": 22
+    },
+    {
+      "case": "isolated_-1",
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 20,
+          "dimension": 20,
+          "free_columns": [
+            0,
+            4,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            28,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "degree": 4,
+          "shape": [
+            60,
+            80
+          ],
+          "rank": 43,
+          "dimension": 37,
+          "free_columns": [
+            0,
+            4,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            28,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            44,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            68,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    }
+  ],
+  "curve": {
+    "coordinates": {
+      "0": "1",
+      "1": "1",
+      "2": "1/x",
+      "3": "(3*x**2 - 1)/(2*x*(x**2 - 1))",
+      "4": "x*(3 - x**2)/(2*x**2 - 2)",
+      "5": "x*(3 - x**2)/(4*x**2 - 4)",
+      "6": "1 - x**2",
+      "7": "-2*x",
+      "9": "(3*x**2 - 1)/x",
+      "10": "-(x**2 - 1)**2/(2*x)",
+      "11": "4",
+      "12": "(-3*x**4 - 1)/(2*x**2)",
+      "13": "x",
+      "14": "(x**4 - 8*x**2 - 1)/(4*x**2)"
+    },
+    "domain": "x*(x\u00b2-1)*(x\u00b2+1) !=0",
+    "pfaffian": "(x**2 + 1)**4/(2*x**3*(x - 1)*(x + 1))",
+    "function_field_dimensions": [
+      1,
+      4,
+      10,
+      20,
+      35,
+      57
+    ],
+    "exact_stages": [
+      {
+        "degree": 2,
+        "shape": [
+          6,
+          16
+        ],
+        "rank": 6,
+        "dimension": 10,
+        "free_columns": [
+          0,
+          3,
+          4,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "degree": 3,
+        "shape": [
+          24,
+          40
+        ],
+        "rank": 20,
+        "dimension": 20,
+        "free_columns": [
+          0,
+          3,
+          4,
+          7,
+          8,
+          11,
+          18,
+          20,
+          22,
+          23,
+          24,
+          27,
+          28,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      },
+      {
+        "degree": 4,
+        "shape": [
+          60,
+          80
+        ],
+        "rank": 45,
+        "dimension": 35,
+        "free_columns": [
+          0,
+          3,
+          4,
+          7,
+          8,
+          11,
+          15,
+          16,
+          19,
+          20,
+          23,
+          26,
+          28,
+          31,
+          36,
+          40,
+          43,
+          44,
+          47,
+          48,
+          51,
+          58,
+          60,
+          62,
+          63,
+          64,
+          67,
+          68,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ]
+      },
+      {
+        "degree": 5,
+        "shape": [
+          120,
+          140
+        ],
+        "rank": 83,
+        "dimension": 57,
+        "free_columns": [
+          0,
+          3,
+          4,
+          7,
+          8,
+          11,
+          15,
+          16,
+          19,
+          20,
+          23,
+          24,
+          28,
+          31,
+          32,
+          35,
+          36,
+          39,
+          46,
+          48,
+          51,
+          52,
+          55,
+          56,
+          59,
+          60,
+          63,
+          64,
+          67,
+          68,
+          71,
+          75,
+          76,
+          79,
+          80,
+          83,
+          86,
+          88,
+          91,
+          100,
+          103,
+          104,
+          107,
+          108,
+          111,
+          120,
+          123,
+          124,
+          127,
+          128,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139
+        ]
+      }
+    ],
+    "all_specializations": "Clear4*x\u00b2*(x\u00b2-1) fromR;thefull degree5 relationmatrix ispolynomial.Itsgeneric rankupperbound applies everywhere,henceA5>=57atall admissiblevalues."
+  },
+  "limitations": [
+    "Independent audit,novelty search,andglobal classification remain open."
+  ]
+}

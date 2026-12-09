@@ -1,0 +1,145 @@
+\clearpage
+\section{外積階数二の全同型類と全自己同型群}\label{sec:cy-ranktwo-all-orbits}
+前節の全正則性判定に、残る二層の全軌道を加える。
+これにより、零volume・外積階数二の混合Calabi--Yau層は全て分類される。
+三つの正則部分が同型不変であることを、まず二つの内在的な旗から示す。
+
+\begin{lemma}\label{lem:cy-ranktwo-intrinsic-strata}
+全正則部分において、$U=\pi_S(R)$の
+$\operatorname{Sym}^2\Span(a,b,c)$との交わりは$kq_2$、
+$\operatorname{Sym}^2\Span(a,b,d)$との交わりは$kq_3$である。
+従って$h_8,h_{14}$のうち零であるものの個数は同型不変であり、
+前節の三層の間には同型はない。
+\end{lemma}
+\begin{proof}
+$q_1,q_3$の$d^2,ad$係数の小行列式は、非零定数を除いて$\Delta_R$である。
+$q_1,q_2$の$c^2,bc$係数では同様に$-\Delta_L$を得る。
+従って表示した交わりはそれぞれ一次元である。
+定理\ref{thm:cy-ranktwo-double-zero-orbits}で復元した二つの内在的な旗は、
+交換を除いて全同型で保たれる。
+その三平面を共通二平面$\Span(a,b)$で割った一次元商上の二次係数が
+$h_8,h_{14}$なので、その消滅条件も交換を除いて保たれる。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-ranktwo-both-nonzero-orbits}
+$h_8h_{14}\ne0$の全正則部分では、前節の第一表示をさらに$w=x=1$とできる。
+七係数を
+\[
+ p=(H_0,H_1,H_2,U,V,Y,Z)\in k^7
+\]
+と書けば、三つの対称関係は
+\begin{align*}
+ q_1&=H+2Vac+(bc+cb)-(ad+da)-2Ybd,\\
+ q_2&=c^2+Ua^2+2Vab+b^2,\\
+ q_3&=d^2+a^2+2Yab+Zb^2,
+ \qquad H=H_0a^2+2H_1ab+H_2b^2.
+\end{align*}
+全同型類は、次の明示的な16元の群$G$による$k^7/G$である。
+$\epsilon=\pm1,\zeta^4=1$に対して
+\begin{align*}
+ F_{\epsilon,\zeta}(p)
+  =(&\epsilon H_0,\epsilon\zeta H_1,\epsilon\zeta^2H_2,
+       \zeta^2U,\zeta^3V,\zeta Y,\zeta^2Z),\\
+ S(p)=(&-H_2,-H_1,-H_0,Z,Y,V,U).
+\end{align*}
+全16元は$F_{\epsilon,\zeta}S^j$、$j=0,1$であり、
+\[
+ S F_{\epsilon,\zeta}S=F_{\epsilon\zeta^2,\zeta^{-1}}.
+\]
+全次数付き自己同型は、係数を固定する全ての行列
+\[
+ \kappa\operatorname{diag}(\epsilon\zeta,\epsilon\zeta^2,1,\zeta)P_S^j,
+ \qquad\kappa\in k^\times
+\]
+で尽くされる。ここでもスカラー拡大の全層での分裂は仮定しない。
+\end{theorem}
+\begin{proof}
+前節の四つの平方完成の加算は一意であるため、正規表示間の全旗変換では加算部分が消える。
+残る対角行列を、全体倍率で$c$の倍率が1となるよう
+$\operatorname{diag}(r,s,1,\ell)$と書く。
+二つの正規化された係数$h_8=h_{14}=1$を保つ条件は$r=s\ell^3$である。
+そのとき$w'=ws^2,x'=xr^2/\ell^2$となる。
+$w,x\ne0$なので
+\[
+ \ell^4=w/x,\qquad r^2=\ell^2/x,\qquad s=r/\ell^3
+\]
+を選んで$w'=x'=1$とできる。
+正規化後の残る対角変換は
+$\ell^4=1,r=\epsilon\ell,s=\epsilon\ell^2$の八つだけである。
+直接の係数比較から$F$の式を得る。
+旗交換$a\leftrightarrow b,c\leftrightarrow d$は$S$を与える。
+全16作用は相異なり、表示した共役式で閉じる。
+全ての変換は六関係の空間を一致させるため、必要性だけでなく十分性も成立する。
+
+実際の行列の共役では、係数作用の共役式に加えて共通倍率$\zeta$が現れる。
+従って自己同型群は上の全行列で記述し、固定群との直積と無条件には同一視しない。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-ranktwo-both-nonzero-full-support}
+全七係数が非零なら、自己同型群は通常$\Gm$である。
+ちょうど、ある$\eta\in\{1,-1\}$について
+\[
+ U=Z,\qquad H_2=\eta H_0,\qquad V=\eta Y
+\]
+となるとき$\Gm\times C_2$となる。この二つの追加対称性の部分は交わらない。
+\end{corollary}
+\begin{proof}
+対角安定化条件の$H_0,H_1$成分から$\epsilon=\zeta=1$となる。
+$F_{\epsilon,\zeta}S$の固定条件では、非零の$H_0,H_1$から
+$\zeta^2=1,\epsilon=-\zeta$を得て、残りが表示した三式となる。
+対応する生成元行列の二乗は$\eta I$であり、代数閉体上で倍率を調整して位数2にできる。
+$H_0\ne0$なので二つの部分は交わらない。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-ranktwo-single-nonzero-orbits}
+ちょうど一方の指定係数が非零の層では、旗を交換して$h_8\ne0,h_{14}=0$とし、
+前節の第二表示を$w=1$に正規化する。
+七係数$p=(H_0,H_1,H_2,U,V,C,D)\in k^7$に対して、三つの対称関係は
+\begin{align*}
+ q_1&=H+2Vac+(bc+cb)-d^2,\\
+ q_2&=c^2+Ua^2+2Vab+b^2,\\
+ q_3&=ad+da+2Dbd+Cb^2.
+\end{align*}
+全同型は、$r\in k^\times,\zeta^4=1$による次の作用の軌道と一致する。
+\[
+ p\longmapsto
+ (\zeta^2r^2H_0,rH_1,\zeta^2H_2,r^2U,\zeta^2rV,
+   \zeta^3r^{-1}C,\zeta^2r^{-1}D).
+\]
+全自己同型はこの係数固定条件を満たす
+$\kappa\operatorname{diag}(r,\zeta^2,1,\zeta)$であり、
+この層では$\Gm$と$\Gm\times\mu_4$内の安定化群の直積である。
+\end{theorem}
+\begin{proof}
+加算部分は前節のゲージの一意性により消える。
+対角行列$\operatorname{diag}(r,s,1,\ell)$に対して、
+$h_8=h_{11}=1$の条件は$s\ell^2=1$、$w'=ws^2$である。
+$\ell^4=w,s=\ell^{-2}$とすれば$w'=1$となる。
+正規化後は$\ell^4=1,s=\ell^2$であり、係数比較から表示した作用を得る。
+この向きを固定した層の間では、旗交換は非零の指定係数を反対側へ移すため許されない。
+全体倍率を除いた行列は通常の対角部分群なので、ここではスカラーの直積分解が成立する。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-ranktwo-single-finite-charts}
+前定理の全特殊値を含む正規形は、次の有限手順で得られる。
+トーラスが固定する直線では$H_2$だけを許し、同型類は$k/(\pm1)$である。
+残る126支持型では、トーラス重みが非零の最初の非零座標を1に正規化する。
+その後の同型判定は高々8候補の比較で終わる。
+自己同型群の次元は固定直線上で2、それ以外で1である。
+全支持の場合は$H_1=1$と一意に正規化でき、
+$(k^\times)^6$の重み$(2,2,0,2,3,2)$の$\mu_4$商となる。
+全支持上の自己同型群は、全て$\Gm$である。
+\end{proposition}
+\begin{proof}
+七座標のトーラス重みは$(2,1,0,2,1,-1,-1)$である。
+固定直線以外では、指定した正規化に残るトーラス核は位数1または2であり、
+四つの$\mu_4$作用を含めて高々8候補となる。
+零係数は作用で保たれるので、全128支持から固定直線の二支持を除いた126型を尽くす。
+固定直線では$H_2\mapsto\zeta^2H_2$である。
+全支持で$H_1=1$とした後は$C$の有限重みが3なので、$\mu_4$作用は自由である。
+これが最後の自己同型の主張を与える。
+\end{proof}
+
+定理\ref{thm:cy-ranktwo-double-zero-orbits}と本節の二定理を合わせると、
+外積階数二の全正則対象の存在、全特殊値、族内・族間の全同型条件、全自己同型行列が揃う。
+外積階数三や他の未被覆層を含む全体分類とは区別する。

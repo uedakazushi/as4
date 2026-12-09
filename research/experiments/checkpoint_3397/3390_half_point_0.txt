@@ -1,0 +1,11 @@
+DIM 0
+VDIM 16
+GB (8*rho-4)*u*w+(4*rho-1)*v*w+(4*rho-2)*w^2+(-16*rho+4)*u+(-4*rho)*v+(-8*rho)
+GB (8*rho-4)*u*v+(8*rho^2-4*rho)*v^2+(8*rho^2-8*rho+1)*v*w+(16*rho^2-16*rho+4)*w^2+(32*rho^2-4)*u+(16*rho^2-2)*v+(8*rho-4)*w+(64*rho^3-32*rho^2+8*rho)
+GB (16*rho-8)*u^2+(2*rho)*v^2+(-8*rho^2+8*rho-1)*w^2+(32*rho-8)*u+(8*rho)*v+(16*rho^2+16*rho-2)
+GB ii^2+1
+GB (2*rho-1)*v*w^2+(-8*rho^2+8*rho-2)*w^3+(8*rho^2-4*rho)*v^2+(8*rho^2-4*rho+1)*v*w+(32*rho^2-24*rho+4)*w^2+(32*rho^2-32*rho+4)*u+(16*rho^2-12*rho)*v+(-32*rho^2+24*rho-4)*w+(64*rho^3-32*rho+4)
+GB (2*rho-1)*v^2*w+(8*rho^2-8*rho+2)*w^3+(-8*rho^2+4*rho)*v^2+(-8*rho^2+4*rho-1)*v*w+(-32*rho^2+28*rho-6)*w^2+(-32*rho^2+48*rho-12)*u+(-16*rho^2+16*rho-2)*v+(48*rho^2-40*rho+8)*w+(-64*rho^3+48*rho-12)
+GB (2*rho)*v^3+(8*rho^2-4*rho+1)*w^3+(-16*rho^2+8*rho)*v^2+(-16*rho^2+8*rho)*v*w+(-48*rho^2+16*rho-2)*w^2+(-64*rho^2-16*rho)*u+(-16*rho^2)*v+(16*rho^2-8*rho+2)*w+(-128*rho^3-16*rho)
+GB (8*rho^2-6*rho+1)*w^4+(-48*rho^2+28*rho-2)*w^3+(16*rho^2-4*rho)*v^2+(16*rho^2+4*rho)*v*w+(128*rho^2-64*rho+2)*w^2+(64*rho^2-48*rho)*u+(32*rho^2-24*rho)*v+(-128*rho^2+64*rho)*w+(128*rho^3+64*rho^2-72*rho)
+

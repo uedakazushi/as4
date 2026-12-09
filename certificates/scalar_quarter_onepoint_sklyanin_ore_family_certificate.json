@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "scope": "One explicit scalar+i,c0 AS4 family with exactly one reduced commutative base point; all z!=0 regular, full within-family isomorphisms and Aut. Not an exhaustive one-point classification.",
+  "parameter_domain": "z!=0; no extra elliptic-discriminant exclusions",
+  "projection": [
+    "ab",
+    "ac",
+    "ad",
+    "b^2",
+    "c^2",
+    "d^2"
+  ],
+  "full_fixed_projection_kernel_dimension": 13,
+  "coordinates": {
+    "2": "z - I*z",
+    "7": "-1 - I",
+    "9": "z - I*z",
+    "12": "z - I*z"
+  },
+  "SS_determinant": "8*i*z^6",
+  "first_flattening_constant_minor": "-I",
+  "Ore_relations": "ba=-iab,ca=-iac,da=-iad;bc-cb+zd^2=cd-dc+zb^2=db-bd+zc^2=0",
+  "twist": "A_z=(B_z tensor k[a])^phi,phi(a)=-i*a,phi fixes B_z;right twist.",
+  "primary_source": {
+    "url": "https://arxiv.org/pdf/1601.00564",
+    "version": "v2",
+    "locators": [
+      "Theorem1.1,p4 of PDF: Koszul and PHS criterion",
+      "Corollary6.1,Section6: CY criterion"
+    ],
+    "application": "p=1,q=-1,r=z, so 1^3!=(-1)^3 for all z."
+  },
+  "full_isomorphism_condition": "A_z ~= A_s iff s^6=z^6",
+  "full_Aut_matrices": "a->aa*a; (b,c,d)->scale*diag(1,xi^j,xi^-j)*P^k(b,c,d),j,k=0,1,2,xi^3=1 primitive.",
+  "full_Aut_group": "Gm x ((Gm x H_3)/mu_3),H_3 order27 Heisenberg;9 components,identity Gm^2",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Full one-point projection, other lowlength/empty bases, independent audit and global goal remain incomplete."
+  ]
+}

@@ -1,0 +1,115 @@
+\clearpage
+\section{三点が共線な四点支持の三交換子Ore族}\label{sec:cy-beta-four-collinear}
+本節では有限特異スキームの台が四点で、そのうち三点が共線である場合を完結する。
+共線な三点を$e_1,e_2,[1:1:0]$、残りを$e_3$へ送る。
+この配置の三点の直線とその外の一点は内在的に区別される。
+\[
+ A=(p,q,r),\quad B=(h,k,\ell,m)
+\]
+に対して発散零二次ベクトル場$Q_{A,B}$を
+\begin{equation}\label{eq:cy-beta-four-collinear-field}
+\begin{aligned}
+ Q_1&=-\frac{q+r}{2}x^2+pxy+hxz+\ell yz,\\
+ Q_2&=\left(p-\frac{r+3q}{2}\right)y^2+qxy+kyz+mxz,\\
+ Q_3&=-\frac{h+k}{2}z^2+rxz+(r+3q-3p)yz
+\end{aligned}
+\end{equation}
+と定め、$I_{A,B}=(X\times Q_{A,B})$と置く。
+
+\begin{theorem}\label{thm:cy-beta-four-collinear}
+この支持型の全対象は、$A\ne0$である上の七係数族のうち
+\[
+ \operatorname{rank}\{Q_1,Q_2,Q_3\}=3,\qquad
+ (xz)^7,(yz)^7,\bigl(xy(x-y)\bigr)^7\in I_{A,B}
+\tag{F}
+\]
+を満たすものから得られる。
+条件(F)は次数14と21の有限な関係行列で正確に判定できる。
+全同型類は、条件(F)を満たす部分の
+\[
+ \bigl(\mathbb P^2_A\times\mathbb P^3_B\bigr)/S_3
+ \quad\text{と}\quad
+ \mathbb P^2_A/S_3\quad(B=0)
+\]
+の非交和である。二つの部分の間に同型はない。
+ここで$S_3$の全作用は次の二つの生成変換で明示される。
+\[
+\begin{array}{c|l|l}
+ & A& B\\\hline
+S&(q,p,r+3q-3p)&(k,h,m,\ell)\\
+U&(p,-p+2q+r,3p-3q-2r)&(h+\ell,k-\ell,-\ell,h-k+\ell-m)
+\end{array}
+\]
+従って任意の二データの全同型判定は、高々六つの射影係数比較で行える。
+\end{theorem}
+\begin{proof}
+三座標点での特異条件から前節の九係数表示を使える。
+$[1:1:0]$での特異条件は$c_3=0$と
+$b_{32}=b_{31}+3b_{21}-3b_{12}$なので、表示した七係数族を得る。
+四点の被約イデアルの零点集合は
+\[
+ V(xz,yz,xy(x-y))
+\]
+である。前節と同様、条件(F)は特異スキームの台を正確にこの四点へ制限する。
+逆向きは長さ7の各局所Artin環の根基の七乗が零であることと、特異イデアルの飽和性から従う。
+したがって有限のイデアル包含は必要十分である。
+$A=0$なら$Q$の全成分が$z$で割り切れ、特異集合が曲線を含むため除外される。
+条件(F)を満たす全データは定理\ref{thm:cy-three-beta}により対象を与える。
+
+支持配置を保つ全射影変換は、共線三点を置換する二次行列と、
+直線の外の一点の相対倍率からなる。
+三点の置換の代表には
+\[
+ S_2=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+ U_2=\begin{pmatrix}-1&0\\-1&1\end{pmatrix}
+\]
+を使える。$S_2^2=U_2^2=(S_2U_2)^3=I_2$なので、これらは実際の六元群を生成する。
+$P=\operatorname{diag}(P_2,1)$による$Q\mapsto P^{-1}Q(PX)$を計算すると表の変換を得る。
+さらに$D=\operatorname{diag}(t,t,1)$と$u$の倍率$s$によって
+\[
+ Q\longmapsto s^{-1}D^{-1}Q(DX),\qquad
+ (A,B)\longmapsto\bigl((t/s)A,\ B/s\bigr)
+\]
+となる。従って$B\ne0$では$A,B$の独立な射影化、$B=0$では$A$の射影化が正確な連続軌道商である。
+残る六つの置換は全て表に含まれ、他の同型はない。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-beta-four-collinear-aut}
+表の六変換のうち$[A]$を保ち、$B\ne0$なら$[B]$も保つ部分群を$\Gamma\subset S_3$とする。
+全次数付き自己同型は$\mathbb G_m\times(\mathbb G_a^3\rtimes H)$であり、
+\[
+ H\simeq\begin{cases}
+ \Gamma,&B\ne0,\\
+ \mathbb G_m\times\Gamma,&B=0.
+ \end{cases}
+\]
+実際の作用行列も次の通り一意に計算できる。
+対応する$P_2$について係数変換が$A\mapsto\lambda_A A$、
+$B\mapsto\lambda_B B$となるとき、$B\ne0$では
+\[
+ N_P=\operatorname{diag}\bigl(\lambda_A^{-1}P_2^{\mathsf T},\lambda_B^{-1}\bigr).
+\]
+$B=0$では$N_P=\operatorname{diag}(\lambda_A^{-1}P_2^{\mathsf T},1)$と
+任意の$\operatorname{diag}(1,1,t)$を掛けた行列が全てである。
+この有限比較は全ての特殊な安定化群を含む。
+\end{proposition}
+\begin{proof}
+$B\ne0$では対角倍率の自己同型条件が$t\lambda_A/s=1$、$\lambda_B/s=1$なので、
+$s=\lambda_B,t=\lambda_B/\lambda_A$と一意に決まる。
+実際の行列$(PD)^{\mathsf T}/s$は表示した$N_P$である。
+従って対角核は自明で、$H$は$\Gamma$へ同型である。
+$B=0$では$t\lambda_A=s$だけとなり、対角核が一つの$\mathbb G_m$として残る。
+表示した$N_P$は有限部分群をなし、この対角核と可換なので直積となる。
+いずれも命題\ref{prop:cy-beta-aut-splitting}から四生成元の全群を得る。
+\end{proof}
+
+\paragraph{二つの部分の厳密な証人}
+$A=(0,0,1),B=0$は条件(F)を満たし、$\Gamma=\langle S\rangle\simeq C_2$である。
+一方、$A=(0,1,1),B=(0,0,1,0)$は
+\[
+ Q=(-x^2+yz,\ xy-2y^2,\ z(x+4y))^{\mathsf T}
+\]
+を与え、条件(F)を満たすが$\Gamma$は自明である。
+検証器は二例の全七乗包含、全六比較、規格化行列の共変式を確認する。
+四点支持の型はこれで尽くされ、beta族に残る有限特異スキームの台は、
+二点または三共線点の場合だけとなる。独立監査と新規性確認は未了である。

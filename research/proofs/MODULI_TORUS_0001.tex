@@ -1,0 +1,118 @@
+\begin{corollary}\label{cor:moduli-torus-0001-ore}
+重み $0001$ の固定 AS 関係像は、三生成元二次三次元 AS 正則代数 $B$ と
+全ての次数付き自己同型 $\sigma$ に対する $B[t;\sigma]$ の像に一致する。
+特に $0013,0125$ の全点もこの像に入る。
+\end{corollary}
+\begin{proof}
+$0001$ のトップの重みは $0+0+0+1=1$ であり、第四文字をちょうど一個含む。
+スペクトル詳論の一文字定理 \texttt{thm:direct324-single-letter-ore} より、
+純三関係は三次元 AS 正則基底を与え、混合三関係は可逆自己同型のグラフになる。
+逆にこのような拡大では $t$ のみを拡大するトーラスが作用する。
+最後の包含は系\ref{cor:moduli-positive-stabilizer-grassmann}による。
+Noetherian の仮定の下で $(3,1)$ 型のこの Ore 表示は Zhang--Zhang \cite[Theorem~0.2(a)]{ZZ} による。ここでは一文字定理により同仮定を使わず表示と中山を復元する。
+三次元基底は主論文の三次ポテンシャルの二十六行で与えられるため、
+基底の各許容点において二次関係を保存する全可逆行列を取ればよい。
+\end{proof}
+
+\begin{proposition}\label{prop:moduli-torus-0001-maximum}
+重み $0001$ の全通常像の被約閉包の次元は十八であり、十八次元の既約成分は
+通常量子成分 $Z_{\rm q}$ だけである。
+\end{proposition}
+\begin{proof}
+三次元基底の通常同型代表の各係数源を $S$ とする。
+Iyudu--Shkarin\cite[出版版 Theorems~1.7--1.8]{IS2020}
+（arXiv 版 Theorems~1.6--1.7）の表 P1--P8, T1--T18 のうち、
+三係数を持つ唯一の行は量子三空間 T1 で、他はすべて高々二係数である。
+各 $s\in S$ に対して $G_s=\Aut_{\rm gr}(B_s)$ を $\GL_3$ の閉部分群とする。
+基底関係の保存により $(s,\sigma)$, $\sigma\in G_s$ の全体は有限型であり、
+$\dim G_s=h$ 一定の局所閉部分では次元が $\dim S+h$ 以下である。
+指定した三平面の埋め込み基底を動かし、$(s,\sigma,g)$, $g\in\GL_3$ を
+$g$ で移した基底関係と $g\sigma g^{-1}$ に写す。各繊維には
+$(\sigma,g)\mapsto (b\sigma b^{-1},gb^{-1})$, $b\in G_s$ の自由な $h$ 次元軌道が入る。
+従って埋め込んだ全組の次元は $9+\dim S$ 以下である。さらに四次元空間で
+補い合う三平面と直線の選択は六次元なので、各行の飽和像次元は $15+\dim S$ 以下となる。
+この評価は群の跳ぶ係数に対しても、その係数層の次元を $\dim S$ として適用できる。
+
+量子三空間 T1 では命題\ref{prop:moduli-quantum-base-ore}により十八次元の $Z_{\rm q}$
+と二つの十六次元閉包で全自己同型の像を尽くす。
+他の二十五行には上の評価 $15+\dim S\le17$ が適用される。有限和の閉包を取れば主張を得る。
+\end{proof}
+
+\begin{lemma}\label{lem:moduli-binary-derivation-smoothing}
+$U=\langle y,z\rangle$、$\delta:U\to\operatorname{Sym}^2U$ を任意の二次導分、
+$h\ne0$, $L\in U$ とする。$k[y,z][x;\delta]$ を
+$t u=h u t$ ($u\in U$), $t x=h(x+L)t$ で拡大した全通常像は、量子成分
+$Z_{\rm q}$ 内の十七次元既約閉包を持つ。この閉包を含む全 AS 成分は $Z_{\rm q}$ に限る。
+\end{lemma}
+\begin{proof}
+$x\mapsto h(x+L),u\mapsto hu$ は基底の自己同型なので、全域が二段の次数付き Ore 拡大で AS 正則である。
+一次式 $u$ に対する条件 $u\mid\delta(u)$ は $\mathbb P(U)$ 上の三次方程式である。
+実際、$u=A y+B z$ なら $\delta(u)(-B,A)=0$ と書ける。一般には三単根を持つ
+（$\delta(y)=y^2,\delta(z)=z^2$ が一例）。その三直線が $u,v,u+v$ となるよう基底を取ると
+\[
+ \delta(u)=d u^2+(d-c)uv,\qquad \delta(v)=f v^2+(f+c)uv .
+\]
+最後の二係数の和が $d+f$ となることが $u+v\mid\delta(u+v)$ の条件である。
+$L=ju+kv$ とし、変数 $s\ne0$ 上で $w=u+v+sx$ と取る。四文字 $u,v,w,t$ の量子関係を
+\[
+\begin{aligned}
+ vu&=(1+sc)uv,& wu&=(1+sd)uw,& wv&=(1+sf)vw,\\
+ tu&=h(1-sj)ut,& tv&=h(1-sk)vt,& tw&=hwt
+\end{aligned}
+\]
+とする。$u,v,x,t$ に戻して最初の関係を使い、$wu,wv$ の関係を $s$ で割ると、
+$s=0$ で $[x,u]=\delta(u),[x,v]=\delta(v)$ となる。$tw$ の関係から $tu,tv$ の関係を引いて
+$s$ で割れば $tx=h(x+L)t$ を得る。これらの六関係は特殊点でも独立なので、関係射はそこまで延長される。
+元の九係数源は既約で、三直線が合流する点でも表示は Ore 型で定義される。
+従って全係数の像が $Z_{\rm q}$ に入る。
+
+$\mathrm{GL}(U)$、$x$ の倍率と $U$ による平行移動、$t$ の倍率からなる八次元群は
+表示の全体を保つ。基底変換と係数の対に対するこの作用は自由であるから、飽和次元は $16+9-8=17$ 以下である。
+T7 の導分 $\delta(y)=a y^2+z^2$, $\delta(z)=-b y^2+(1-2a)yz$ を用い、
+$(a,b,h,j,k)=(2,3,5,7,11)$、$L=jy+kz$ での
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta,\operatorname{rank}O,\operatorname{rank}P,
+\operatorname{rank}(O\mid P))$ は $(44,42,12,5,17)$。
+従って十七は達成され、十八次元の $Z_{\rm q}$ が接次元に達するので、この試験点を通る全 AS 成分は一つである。
+\path{code/verify_moduli_binary_derivation_smoothing.py} は変形の六式と有理数上の五階数を検算する。
+\end{proof}
+
+\begin{theorem}\label{thm:moduli-torus-0001-seventeen}
+重み $0001$ の通常像閉包の十七次元既約成分は、スカラー・巡回 Sklyanin--Ore 成分と単一平方成分
+$Y_{953}$ の三つで尽くされる。十八次元量子成分とこの三成分の和を除けば、
+残る閉包の次元は高々十六である。
+\end{theorem}
+\begin{proof}
+命題\ref{prop:moduli-torus-0001-maximum}の評価 $15+\dim S$ により、
+三次元基底の係数域が一次元以下の行と、二係数行の任意の真閉部分の寄与は十六次元以下である。
+二係数行は P1,T2,T5,T7 のみである。T1 の全係数については前命題の証明で述べた三閉包で尽くした。
+
+P1 の一般基底では前述の Sklyanin 群の射影像は $C_3^2$ である。
+その非零の八元は、三文字の Fourier 変換と $\operatorname{diag}(1,1,\omega)$
+が誘導する $\mathrm{SL}_2(\mathbb F_3)$ 作用で移り合う
+（定理\ref{thm:moduli-order-twelve-hesse}の (QH4)--(QH5) の計算）。
+これらは Hesse 三次鉛筆と交代体積直線を保ち、基底係数を動かして P1 の稠密開を P1 に戻す。
+従って一般係数上の全 Ore 拡大は、スカラーと巡回の二成分で尽きる。
+
+T2 の三式は $xy=b yx+z^2$, $zx=a xz$, $yz=a zy$ で、
+一般には三次トップの巡回ねじりの三固有値 $a/b,b/a,1$ が相異なる。
+全自己同型は対角で $\sigma_x\sigma_y=\sigma_z^2$。
+定理\ref{thm:moduli-mixed-five-xp-single-tail}の文字 $(x,w,q,p_0)$ をこちらの $(z,y,t,x)$ とすると
+$(\ell,v,d,u)=(a,\sigma_y,b,\sigma_z)$ となり、$Y_{953}$ の稠密開を得る。
+
+T5 では一般に $b^3\ne1$ で、巡回ねじりの二固有空間（一般化固有空間を取る）は
+$kx$ と $\langle y,z\rangle$ である。実際、同表の三次テンソルは $x$ を一個だけ含むから
+$x$ の独立倍率とねじりは可換であり、同表のねじりは長さ二と一のブロックに分かれる。
+従って全自己同型はこの二面・直線を保つ。一般の $a\ne0$ では $yz-zy=a z^2$ が Jordan 面であり、
+$zx=b xz$, $yx=bxy+(1-ab)xz-azx$ は $x$ による可逆な交換作用を与える。
+拡大後も $x,t$ は別々に拡大できるので $0013$ 型であり、
+定理\ref{thm:moduli-torus-0013}の Jordan 面の変形により全て $Z_{\rm q}$ に入る。
+
+T7 は前補題の導分の表示である。$b\ne0$ なら $\delta|_U$ は単射であり、
+別の可換二平面があれば、その $U$ との交線は $x+u$ と可換して矛盾する。
+従って全自己同型は $U$ を保つ。一様倍率を除くと $x\mapsto x+L$ で、
+$U$ の作用は $\delta$ と可換する。二次ベクトル場の発散 $\operatorname{div}\delta=y$
+は線形座標変換に共変なので $y$ は固定される。$\delta(y)=ay^2+z^2$ より
+$z\mapsto\pm z$ だが、$\delta(z)$ の $-b y^2$ により符号は正である。
+よって全拡大が補題の族に入り、$Z_{\rm q}$ に含まれる。
+以上で十七次元以上になり得る全源を処理した。挙げた三つは既に相異なる全 AS 成分として認定されている。
+\end{proof}

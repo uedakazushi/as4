@@ -1,0 +1,5 @@
+SCALE A*C**3
+PNEW A**2*p/C**2
+QNEW A*(C*q + 2*X*p)/C**2
+HNEW (A*h + R)/A
+UNIT_SHEAR [p, 2*X*p + q, R + h]

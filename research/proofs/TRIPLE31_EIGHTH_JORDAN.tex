@@ -1,0 +1,108 @@
+\section{非半単純三重八乗根境界の明示分類}\label{sec:triple31-eighth-jordan}
+$a^4=-1$、$\nu_U=aG$、$\nu_t=-a$とし、$G$は非自明な単冪行列とする。
+次の定理では、既に求めた三次元代数と単冪自己同型の組の正規形をそのまま使用する。
+
+\begin{theorem}\label{thm:triple31-eighth-jordan}
+この境界の全対象は、三次元AS正則代数$B=T(U)/(\partial f)$と単冪自己同型$G$、および
+\[
+ Gg=g,\qquad \theta_fg=-a^2g
+\]
+を満たす$g\in U$により
+\[
+ r_j=a^{-1}g_jt^2,\qquad tu=aG\theta_f^{-1}(u)t
+\]
+と表示される。全てのこのデータが存在し、$t$は両側正則正規元である。
+全同型は前節の条件に$PG=G'P$を加えたものに一致する。
+
+$g=0$では、定理\ref{thm:triple31-principal}と定理\ref{thm:triple31-subregular}の全正規形、
+パラメータの同一視、自己同型群が、この$a$でもそのまま成立する。
+$g\ne0$では、サイズ3のJordan型は存在しない。
+Jordan型$(2,1)$では、$G(y)=y+x$、$G(x)=x$、$G(z)=z$として、次の三族だけが追加される。
+各族の$A,E\in k$は任意で同型不変である。
+\[
+\begin{array}{c|c|c|c}
+ q&g&\text{変形される純粋関係}&\Aut_{\mathrm{gr}}A_4\\\hline
+ -a^2&x&yz=q^{-1}zy+E xz-q a^{-1}t^2&\mathbb G_m^2\times\mathbb G_a\\
+ a&z&yx=xy+A x^2+a^{-1}t^2&\mathbb G_m^2\times\mathbb G_a\times C_2\\
+ -a&z&yx=xy+A x^2+a^{-1}t^2&\mathbb G_m^2\times\mathbb G_a\times C_2
+\end{array}
+\]
+ここで、変形されない純粋関係は
+\[
+ zx=q xz,\qquad yx=xy+A x^2,\qquad yz=q^{-1}zy+E xz
+\]
+の該当する二本であり、混合関係は全三族で
+\[
+ tx=\frac aq xt,\quad
+ ty=\frac aq\bigl(y+(2A+E+1)x\bigr)t,\quad
+ tz=a q^2zt
+\]
+である。三族は互いに非同型で、$g=0$の対象とも非同型である。
+\end{theorem}
+
+\begin{proof}
+$T=(\nu\otimes\id^3)\tau$とすると全候補は
+\[
+ w=(1-T+T^2-T^3)(tf)+gt^3+a tgt^2+a^2t^2gt+a^3t^3g,
+ \quad G^{\otimes3}f=f,\quad Gg=g
+\]
+で尽くされる。$D=aG$と置けば、偶空間$U^2\oplus kt^2$と奇空間$Ut\oplus tU$の間のブロックは
+\[
+ M=\begin{pmatrix}-a^3R&a^3LD^{-T}\\a^2g^T&a^3g^T\end{pmatrix},
+ \qquad M'=a^{-3}\operatorname{diag}(D,D)M^T.
+\]
+前節までと同じHilbert不等式から$\operatorname{rank}[R\ L]=3$、
+最終行の従属性から$g\in E_1\cap E_2$を得る。
+支持$E_1,E_2$は$G$不変であり、$g=0$、片側収縮が充満、支持和が真の部分空間、
+および混合超平面の係数$\lambda=0$の場合は既出の排除が適用できる。
+
+残る退化は$g=y$、$E_1=kx+ky$、$E_2=ky+kz$、
+混合関係$\Span(zt,tx,yt+a ty)$の場合である。
+$G$は両平面と$y$を保つ単冪行列なので
+\[
+ Gx=x+\rho y,\qquad Gy=y,\qquad Gz=z+\eta y.
+\]
+混合関係の係数を比較すると
+$f_{yij}=-a^2(f_{ijy}+\eta f_{ijz})$であり、全解は
+\begin{align*}
+f={}&A_0xx(z-\eta y)+B_0xz(z-\eta y)+C_0xy(z-\eta y)\\
+ &+H\bigl(a^2xzy-a^2\eta xyy+yxz-\eta yxy\bigr).
+\end{align*}
+左外側支持が二次元なので$H\ne0$である。
+$N=G-I$では$N^2=0$であり、$G^{\otimes3}f=f$は
+$N_{\mathrm{tot}}f=0$と同値である。
+その係数を$[u]N_{\mathrm{tot}}f$と書くと
+\[
+ [yxy]N_{\mathrm{tot}}f+\eta[yxz]N_{\mathrm{tot}}f=\eta H,
+ \quad [yzy]N_{\mathrm{tot}}f+\rho[xzy]N_{\mathrm{tot}}f=a^2\rho H.
+\]
+従って$\rho=\eta=0$、すなわち$G=I$となり非自明性に反する。
+これで両収縮は階数3となる。
+
+一意的な巡回ねじり$\theta_f$は$G$と可換であり、最終行の等式から
+$\theta_fg=-a^2g$を得る。全関係は定理の表示となる。
+$\sigma=aG\theta_f^{-1}$は$f$を$a^3$倍、$g$を$a^3$倍にし、曲率汎関数を保存する。
+従って$t$は正規元である。商$B$は非退化三次ねじれポテンシャルかつ多項式増大なので
+補題\ref{lem:cubic-polynomial-growth}からAS正則である。
+前節と同じ1-regular性と三次syzygy全射により正規拡大定理を適用でき、
+$t$の全正則性と全候補の十分性を得る。同型の議論も$PG=G'P$を加えるだけである。
+
+サイズ3のJordan型では、既出の三次元の組の分類により$\theta_f$の固有値は全て1である。
+従って$\theta_fg=-a^2g$は$g=0$を強制する。
+型$(2,1)$では、既出九場合のうちJordan平面と可換平面の場合の$\theta_f$も単冪である。
+量子の場合、$\ker(G-I)=kx+kz$上の$\theta_f$は$\operatorname{diag}(q,q^{-2})$である。
+従って$g\ne0$が可能なのは$q=-a^2$で$g\in kx$、または$q=\pm a$で$g\in kz$だけである。
+これらの$q$は相異なり、いずれも$0,1,-1$ではないので、既出の量子例外項は零である。
+$t$の拡大縮小で$g=x$または$z$に正規化し、右収縮へ代入すれば表の関係を得る。
+
+これらの三次元の組の全自己同型は
+\[
+ x\mapsto r x,\quad y\mapsto s x+r y,\quad z\mapsto h z,
+ \qquad rh\ne0,
+\]
+で、$f$の倍率は$r^2h$である。
+$g=x$の場合の追加条件は$c^2=rh$、$g=z$では$c^2=r^2$である。
+前者は二つの独立な乗法変数、後者はそれらと$c/r=\pm1$を与える。
+$s/r$が加法変数であり、表示した直積群を得る。
+既出の$q,A,E$の剛性と、同型条件が$g=0$を保存することにより全非同型主張も従う。
+\end{proof}

@@ -1,0 +1,57 @@
+\subsection{非水平束で二つの束方向と混合対称方向の結合が消える場合}
+\label{subsec:minus-star-graph-uncoupled}
+\begin{proposition}\label{prop:minus-star-graph-uncoupled}
+定理\ref{thm:minus-star-graph-singular-pencil}の記法で $V=0$ とする。
+真正なら $G$ は階数一、$Q_0$ は階数二である。さらに
+$\operatorname{im}G=Q_1(\ker Q_0)$、$H$ は可逆、$A_0=H^{-1}$ が必要で、
+純交換子の線は $[t,Q_1\eta]$ で張られる（$\eta$ は $\ker Q_0\subset L^*$ の基底）。
+\end{proposition}
+\begin{proof}
+$V=0$ なら $F=0$ で、平坦化は $K,J,G$ の直和である。
+対称射影の階数から $\det J\ne0$。とくに $Q_0,Q_1+t^2$ の二式そのものが関係であり、
+$Q_0$ が階数一なら非零の一次平方零元を得て不可能である。
+以下では二つの非零な次数一の元 $a,b$ の積が両順序で関係なら矛盾することも使う。
+実際 $aba$ は $R\otimes L'$ と $L'\otimes R$ の交差にあり、$L'=L+kt$ 上の三次テンソルの全反転に固定される。
+Koszul AS 正則性からこの非零テンソルは巡回トップの一因子縮約であり、同じ汎関数による
+反転奇部分の縮約は零になる。一方、奇部分の対称像 $t\mathbin\odot L$ は四次元全体を支持するので、
+その巡回テンソルの一因子縮約に核はない。これは
+第\ref{subsec:scalar-minus-one-odd-rank-four-semisimple}節の回文三次の議論で、$a=b$ にも適用できる。
+
+$P=nQ_0+oQ_1$ とし、
+$\det(sQ_0+uQ_1)=\sum_{i=0}^3 D_i s^{3-i}u^i$、$c=-mnD_0-n^2D_1-noD_2-o^2D_3$ とおくと、
+\[
+ H P=cI-(\det J)\operatorname{adj}(Q_0)Q_1.                 \tag{GU}
+\]
+実際 $H=-m\operatorname{adj}Q_0-n(\operatorname{adj}(Q_0+Q_1)-
+\operatorname{adj}Q_0-\operatorname{adj}Q_1)-o\operatorname{adj}Q_1$。
+したがって (GU) は多項式恒等式である。係数比較は
+\path{code/verify_scalar_minus_one_odd_star_graph_uncoupled.py} で対称行列の十二成分を独立な不定元として行える。
+別の確認として二形式が対角のとき、対角の行 $q_i=((Q_0)_{ii},(Q_1)_{ii})^{\mathsf T}$ を使えば
+$H_{ii}=-q_j^{\mathsf T}Jq_k$ で、積の展開から直ちに従う。
+一般の非退化形式に対して三固有値相異の開稠密域で同時対角化でき、合同変換の下で
+両辺は同じ行列共役と行列式平方の倍率を受けるので、恒等式は全対に及ぶ。
+
+$K$ の階数は $3+\operatorname{rank}(I-HA_0)$。$G=0$ のとき $K$ は階数四で $A_0=P$、
+従って $I-HP$ は階数一である。$G\ne0$ のとき $K$ は階数三で $HA_0=I$、
+$A_0=P+G$ より $I-HP=HG$ も階数一。この二場合で
+\[
+ M_1=I-HP=(1-c)I+(\det J)\operatorname{adj}(Q_0)Q_1
+\]
+の像を使う。$G=0$ なら $K$ に列対 $(s,A_0s)$、$(Hs,s)$ を入れることで、
+$\operatorname{im}M_1$ が水平純交代方向、$\operatorname{im}M_1^{\mathsf T}$ が
+純混合対称方向 $\{t,-\}$ を与える。
+水平交代座標は $[y,z],[z,x],[x,y]$、すなわち体積で $L^*$ と同一視する。
+$G\ne0$ なら $M_1^{\mathsf T}=GH$ なのでその像は $G$ の像で、対応する $[t,-]$ が純交換子である。
+
+$Q_0$ が可逆なら $M_1$ の階数一と (GU) から、ある $\lambda$ に対し
+$Q_1-\lambda Q_0$ は階数一である。これを $w^2$ と書けば $\operatorname{im}M_1^{\mathsf T}=kw$。
+$D$ の二関係から $t^2+w^2=0$。$G=0$ なら $\{t,w\}=0$ も成り立つため $(t+w)^2=0$、
+$G\ne0$ なら $[t,w]=0$ なので $(t+iw)(t-iw)$ と逆順の積が零（$i^2=-1$）である。ともに矛盾する。
+
+残る $Q_0$ 階数二では $\operatorname{adj}(Q_0)$ の像は $k\eta=\ker Q_0$。
+単位行列の非零倍に階数一以下の行列を足しても階数一にはならないので $c=1$。
+従って $\operatorname{im}M_1=k\eta$, $\operatorname{im}M_1^{\mathsf T}=kQ_1\eta\ne0$ である。
+$G=0$ なら水平純交換子は $Q_0$ の支持平面の外積である。この平面の独立な二因子
+$x,y$ を選び、$Q_0=xy+yx$ とすれば $[x,y]=0$ でもある。両順序の積が関係となり矛盾する。
+従って $G\ne0$ で、先の階数・像の式が結論を与える。
+\end{proof}

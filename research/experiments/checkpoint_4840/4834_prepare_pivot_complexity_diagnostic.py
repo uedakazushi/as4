@@ -1,0 +1,9 @@
+from pathlib import Path
+s=Path('work/4818_max_support_cached_factor_rank_engine.cpp').read_text();s=s[:s.index(' std::ofstream operations(')];s=s.replace('double budget=std::stod(argv[3]);','');s+='''
+ struct Entry{uint32_t key;uint64_t row;uint64_t weight;slong terms;slong degree;flint_bitcnt_t bits;};std::vector<Entry>entries;std::vector<uint64_t>rowterms(rows.size(),0);
+ for(auto&c:cols)if(c)for(auto&[r,a]:*c)rowterms[r]+=fmpz_mpoly_length(a.p,CTX);
+ for(uint32_t j=0;j<ns;j++)if(cols[j]&&!cols[j]->empty()){uint64_t ct=0;for(auto&[r,a]:*cols[j])ct+=fmpz_mpoly_length(a.p,CTX);for(auto&[r,a]:*cols[j]){slong n=fmpz_mpoly_length(a.p,CTX);slong degree=fmpz_mpoly_total_degree_si(a.p,CTX);flint_bitcnt_t bits=0;for(slong k=0;k<n;k++){fmpz_mpoly_get_term_coeff_fmpz(tmp,a.p,k,CTX);bits=std::max(bits,fmpz_bits(tmp));}entries.push_back({keys[j],vkeys[r],(rowterms[r]-1)*(ct-1)*(uint64_t)n,n,degree,bits});}}
+ auto show=[&](const char*label){for(size_t i=0;i<std::min((size_t)12,entries.size());i++){auto&a=entries[i];std::cout<<label<<" key "<<a.key<<" row "<<a.row<<" weight "<<a.weight<<" terms "<<a.terms<<" degree "<<a.degree<<" coefficient_bits "<<a.bits<<std::endl;}};
+ std::sort(entries.begin(),entries.end(),[](const Entry&a,const Entry&b){return std::tie(a.weight,a.key,a.row)<std::tie(b.weight,b.key,b.row);});show("CURRENT_WEIGHT");std::sort(entries.begin(),entries.end(),[](const Entry&a,const Entry&b){return std::tie(a.degree,a.terms,a.bits,a.weight)<std::tie(b.degree,b.terms,b.bits,b.weight);});show("MINIMUM_DEGREE");std::sort(entries.begin(),entries.end(),[](const Entry&a,const Entry&b){return std::tie(a.terms,a.degree,a.bits,a.weight)<std::tie(b.terms,b.degree,b.bits,b.weight);});show("MINIMUM_TERMS");std::cout<<"COMPLETED_PIVOT_COMPLEXITY_PROFILE "<<seconds()<<std::endl;return 0;
+ }catch(std::exception&e){std::cerr<<"ERROR "<<e.what()<<std::endl;return 1;}}
+''';Path('work/4834_pivot_complexity_diagnostic.cpp').write_text(s)

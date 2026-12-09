@@ -1,0 +1,370 @@
+\documentclass[a4paper,11pt]{ltjsarticle}
+\newcommand{\DocShort}{非Koszul二次Frobenius代数}
+\input{common.tex}
+\newcommand{\Lam}{\mathbb Z[1/2]}
+\newcommand{\barw}[1]{[\, #1 \,]}
+\newcommand{\NF}{\operatorname{NF}}
+\title{Hilbert級数$(1+t)^4$を持つ\\非Koszul二次Frobenius代数}
+\author{}
+\date{2026年11月7日\quad 第1.0版（公表前原稿）}
+\begin{document}
+\maketitle
+\begin{abstract}
+標数が$2$でない任意の体上で、Hilbert級数$(1+t)^4$を持つ、
+非Koszulな二次次数付きFrobenius代数の明示例を与える。
+この代数は次数$4$のgraded symmetric traceを持つ。
+$12$本の完備な書換え規則から基底と積対合を求め、
+正規化バー複体の内部次数$5$、ホモロジー次数$4$に、
+整数係数$41$項のサイクルと整数係数$52$項の双対コサイクルを表示する。
+両者の値は$-32$であり、非Koszul性が従う。
+すべての恒等式は$\mathbb Z[1/2]$上で成立する。
+標数零では、別途行う有理数上の階数計算により
+$\dim\Tor^E_4(k,k)_5=2$も確認する。
+\end{abstract}
+
+\section{問題と主結果}
+Bhatoy--Ingalls--LaRoche--Nookalaは、四次元のKoszulな
+Artin--Schelter正則代数の双対側を調べるため、Hilbert級数$(1+t)^4$を持つ
+次数付きFrobenius代数のモジュライを考察している。
+同論文のQuestion~2.12は、このHilbert級数を持つ結合的な次数付き
+Frobenius代数で、Koszulでないものが存在するかを問う\cite{BILN}。
+本稿では四生成元・十個の二次関係による例を直接検証する。
+
+次数付き代数はconnectedで、各生成元の次数を$1$とする。
+$\Tor^E_i(k,k)_j$の添字$i$はホモロジー次数、$j$は内部次数を表す。
+Koszulとは、$k$の次数付き自由分解が線型であること、同値に
+$\Tor^E_i(k,k)_j=0$が$i\ne j$で成立することをいう。
+
+\begin{theorem}\label{thm:main}
+$k$を$\operatorname{char}k\ne2$である体とする。
+次の十個の二次関係で定まる代数を$E$とする。
+\begin{gather}
+X^2=T^2=ZT=TZ=0,\qquad XY+YX=YZ+ZY=0,\label{eq:rels1}\\
+XZ+ZX=Y^2,\qquad TY=YT,\qquad TX-XT+2YZ=0,\label{eq:rels2}\\
+2Z^2-2XT-2TX+YT=0.\label{eq:rels3}
+\end{gather}
+このとき$E$のHilbert級数は$(1+t)^4$であり、$E$は二次Frobenius代数である。
+また次数$4$のtrace $\tau$で
+\[
+\tau(uv)=(-1)^{\deg u\deg v}\tau(vu)
+\]
+を斉次元$u,v$について満たすものが存在する。
+さらに$\Tor^E_4(k,k)_5\ne0$であり、$E$はKoszulではない。
+\end{theorem}
+
+従って本例は\cite[Question~2.12]{BILN}の存在質問に対する肯定例となる。
+本稿の証明は代数閉性を必要としない。
+同じ表示で定まる$\Lam$代数を$E_\Lam$と書く。
+以下ではまず$\Lam$上で基底と有限個の恒等式を構成し、その後$k$へ係数を移す。
+本例の新規性・優先権についての確認状態は\S\ref{sec:scope}に記す。
+
+\section{有限の完備書換え系}\label{sec:rewriting}
+語の順序は$X>Y>Z>T$を用いる次数付き辞書式順序とする。
+次の規則では、右辺の各語は左辺の語より真に小さい。
+\begin{equation}\label{eq:rules}
+\begin{array}{rcl@{\qquad}rcl}
+XX&\longmapsto&0&XY&\longmapsto&-YX\\
+XZ&\longmapsto&Y^2-ZX&XT&\longmapsto&Z^2-TX+\tfrac12 TY\\
+YZ&\longmapsto&\tfrac12 Z^2-TX+\tfrac14 TY&YT&\longmapsto&TY\\
+ZY&\longmapsto&-\tfrac12 Z^2+TX-\tfrac14 TY&ZT&\longmapsto&0\\
+TZ&\longmapsto&0&TT&\longmapsto&0\\
+YYY&\longmapsto&Z^2X+\tfrac12 TYX&ZZZ&\longmapsto&TY^2.
+\end{array}
+\end{equation}
+ここで$YY$と$Y^2$、$ZZ$と$Z^2$は同じ語である。
+
+\begin{lemma}\label{lem:diamond}
+規則\eqref{eq:rules}は、\eqref{eq:rels1}--\eqref{eq:rels3}と同じ両側イデアルを定め、
+$\Lam$上で完備である。標準語は
+\begin{equation}\label{eq:basis}
+\begin{array}{c|l}
+0&1\\
+1&X,Y,Z,T\\
+2&YX,Y^2,ZX,Z^2,TX,TY\\
+3&Y^2X,Z^2X,TYX,TY^2\\
+4&TY^2X
+\end{array}
+\end{equation}
+であり、次数$5$以上の標準語は存在しない。
+\end{lemma}
+\begin{proof}
+最初の十本の規則は、元の十関係の線型結合である。
+例えば$r_8=TY-YT$、$r_9=TX-XT+2YZ$、
+$r_{10}=2Z^2-2XT-2TX+YT$と書けば、
+\[
+YZ-\tfrac12 Z^2+TX-\tfrac14 TY
+=-\tfrac14(r_{10}-2r_9+r_8),\qquad
+XT+TX-Z^2-\tfrac12 TY=-\tfrac12(r_{10}+r_8).
+\]
+$ZY$の規則は$YZ+ZY=0$から、残りは元の関係から直ちに得る。
+先頭語が異なる十本の単首な三角形の関係なので、関係空間は一致する。
+
+まず二次規則だけで簡約する。語$XZT$の二つの簡約結果の差
+$\NF((XZ)T)-\NF(X(ZT))$は$TY^2-Z^3$である。
+従って$Z^3=TY^2$が元のイデアル内で成り立つ。
+同様に、語$XZY$の二つの簡約結果の差は
+\[
+Y^3-Z^2X-\tfrac12 TYX-\tfrac18(Z^3-TY^2)
+\]
+である。従って$Y^3=Z^2X+\tfrac12 TYX$も従う。
+
+包含曖昧性は存在しない。重なり曖昧性はちょうど$35$個である。
+二つの簡約を最後まで行った共通値が零でないものを次に示す。
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule 語&両簡約の共通値\\\midrule
+$XYZ$&$-\tfrac12 Z^2X-\tfrac14 TYX$\\
+$XYT$&$TYX$\\
+$YZY$&$TYX$\\
+$XZY$&$\tfrac12 Z^2X+\tfrac14 TYX$\\
+$XZZZ$&$-TY^2X$\\
+$ZYZ$&$\tfrac12 TY^2$\\
+$ZYYY$&$TY^2X$\\
+$YYYZ$&$-TY^2X$\\\bottomrule
+\end{tabular}
+\end{center}
+残りの$27$個は次の語であり、いずれも両方の簡約結果は零である。
+\[
+\begin{gathered}
+XXX,\ XXY,\ XXZ,\ XXT,\ TTT,\ TTZ,\ ZTT,\ ZTZ,\ TZT,\ TZY,\ TZZZ,\\
+XYYY,\ YZT,\ YZZZ,\ XZT,\ YTT,\ YTZ,\ XTT,\ XTZ,\ ZYT,\\
+ZZZT,\ ZZZY,\ ZZZZ,\ ZZZZZ,\ YYYT,\ YYYY,\ YYYYY.
+\end{gathered}
+\]
+例えば$ZZZZ$と$ZZZZZ$は$ZZZ$と$ZZZ$の、それぞれ長さ$2$と長さ$1$の
+重なりに対応する。以上で全曖昧性が解消するので、
+単首のDiamond Lemma\cite{Bergman}から標準語は基底になる。
+左辺の語を部分語として含まない語を数えると\eqref{eq:basis}を得る。
+長さ$5$の標準語はなく、さらに長い標準語があればその長さ$5$の接頭語も
+標準語となるため、次数$5$以上はすべて零である。
+\end{proof}
+
+ここまでの操作には$2$の冪による除算しか現れない。
+従って$E_\Lam$は階数$16$の自由$\Lam$加群であり、
+任意の$\operatorname{char}k\ne2$の体への係数変換後も同じ基底を持つ。
+特に$H_E(t)=1+4t+6t^2+4t^3+t^4$である。
+
+\section{Frobenius対合とgraded symmetry}\label{sec:frobenius}
+$\tau$を標準基底の語$TY^2X$の係数を取り出す線型汎関数とし、
+他の次数では零とする。\eqref{eq:basis}の順序を使う。
+$\tau(uv)$による$E_1\times E_3$および$E_2\times E_2$の対合行列は
+\begin{equation}\label{eq:pairings}
+M_{13}=\begin{pmatrix}
+0&0&0&-1\\
+0&-1/2&1&0\\
+0&1&0&0\\
+1&0&0&0
+\end{pmatrix},\qquad
+M_{22}=\begin{pmatrix}
+0&0&0&-1/2&0&1\\
+0&0&0&0&1&0\\
+0&0&0&1&1&0\\
+-1/2&0&1&0&0&0\\
+0&1&1&0&0&0\\
+1&0&0&0&0&0
+\end{pmatrix}
+\end{equation}
+である。また$M_{31}=-M_{13}^{\mathsf T}$である。
+三行列の行列式はすべて$-1$で、次数$0$と$4$の対合は$(1)$である。
+従って各対合は$\Lam$上でも完全である。
+結合性は代数の積から従うので、$E$はFrobenius代数である。
+
+$M_{22}$は対称で、$M_{31}=-M_{13}^{\mathsf T}$であるから、
+次数の和が$4$である斉次元について
+$\tau(uv)=(-1)^{\deg u\deg v}\tau(vu)$が成立する。
+他の次数の和では両辺とも零なので、この等式はすべての斉次元に成立する。
+これはtraceのgraded symmetryであって、代数のgraded commutativityを主張するものではない。
+
+\section{非Koszul性の有限証明書}\label{sec:witness}
+$E_+=\bigoplus_{j\ge1}E_j$とし、正規化バー複体を
+$B_n=(E_+)^{\otimes n}$と書く。記法
+$\barw{a_1\mid\cdots\mid a_n}=a_1\otimes\cdots\otimes a_n$を使い、
+微分を
+\begin{equation}\label{eq:bar}
+d\barw{a_1\mid\cdots\mid a_n}
+=\sum_{i=1}^{n-1}(-1)^{i-1}
+ \barw{a_1\mid\cdots\mid a_ia_{i+1}\mid\cdots\mid a_n}
+\end{equation}
+とする。積は\eqref{eq:rules}で標準形に展開する。
+この複体のホモロジーが$\Tor^E_*(k,k)$である。
+
+内部次数$5$では
+\[
+\dim(B_2)_5=56,\qquad \dim(B_3)_5=624,\qquad
+\dim(B_4)_5=1536,\qquad \dim(B_5)_5=1024.
+\]
+例えば$(B_4)_5$では四因子のうち一つの次数が$2$、他が$1$なので、
+次元は$4\cdot6\cdot4^3=1536$となる。
+
+\begin{lemma}\label{lem:witness}
+付録\ref{app:cycle}の表の係数を使って$z\in(B_4)_5$を定める。
+付録\ref{app:cocycle}の表の値を取り、表にない標準テンソルでは零となる
+線型汎関数$\phi:(B_4)_5\to\Lam$を定める。
+このとき
+\begin{equation}\label{eq:witness}
+dz=0,\qquad \phi\circ d|_{(B_5)_5}=0,\qquad \phi(z)=-32.
+\end{equation}
+\end{lemma}
+\begin{proof}
+表の全係数は整数である。第一の等式は、表の$41$項に\eqref{eq:bar}を適用し、
+隣接積を\eqref{eq:rules}で展開して得られる係数恒等式である。
+第二の等式は$(B_5)_5$の基底
+$\barw{a\mid b\mid c\mid d\mid e}$、$a,b,c,d,e\in\{X,Y,Z,T\}$に対する
+\[
+\phi\barw{ab\mid c\mid d\mid e}
+-\phi\barw{a\mid bc\mid d\mid e}
++\phi\barw{a\mid b\mid cd\mid e}
+-\phi\barw{a\mid b\mid c\mid de}=0
+\]
+という$1024$個の明示的恒等式である。
+各隣接積には二次規則だけを用い、両表に従って係数を足すと零になる。
+最後の等式で両表の共通支持は
+$\barw{TY\mid X\mid X\mid T}$だけであり、
+その係数と値はそれぞれ$-4$と$8$である。従って$\phi(z)=-32$を得る。
+
+これらは有限個の有理数演算であり、
+同梱の独立検証器\texttt{code/verify\_frobenius\_witness.py}は、
+基底からこの微分を再構成し、三恒等式をすべて厳密に検証する。
+検証用の係数は\texttt{certificates/frobenius\_witness.json}にも収録した。
+検証器はサイクル探索も階数計算も必要としない。
+\end{proof}
+
+$\operatorname{char}k\ne2$では$-32$は非零である。
+もし$z$が境界なら、$\phi\circ d=0$より$\phi(z)=0$となり矛盾する。
+従って$[z]\ne0\in\Tor^E_4(k,k)_5$である。
+内部次数$5$とホモロジー次数$4$が異なるので、$E$はKoszulではない。
+これで定理\ref{thm:main}の証明が完了する。
+
+\section{標数零での次元と再現方法}\label{sec:verification}
+非Koszul性の証明とは別に、同じ標準基底から微分行列を生成し、
+有理数上の疎なGauss消去を行うと
+\[
+\rank d_2=0,\qquad \rank d_3=56,\qquad
+\rank d_4=568,\qquad \rank d_5=966
+\]
+を得る。従って標数零で
+\begin{equation}\label{eq:exacttor}
+\dim\Tor^E_4(k,k)_5=1536-568-966=2.
+\end{equation}
+この等式は有理数上の直接再計算で確認したものである。
+正標数における次元が常に$2$であるとは主張しない。
+
+検証器はPython~3の標準ライブラリだけを使い、浮動小数点演算を用いない。
+リポジトリの最上位で次を実行する。
+\begin{verbatim}
+python3 code/verify_frobenius_witness.py
+python3 code/verify_frobenius_witness.py --full-tor
+\end{verbatim}
+第一のコマンドは元の十関係と書換え規則の同値性、全曖昧性、基底、対合、
+および\eqref{eq:witness}を検証する。
+第二のコマンドはさらに全微分を構成し、$d_{i-1}d_i=0$と四つの階数を再計算する。
+全微分の各列は\eqref{eq:bar}から一意に生成されるため、大量の行列出力は不要である。
+既存の計算結果や外部の数式処理システムは検証の前提としない。
+
+\section{文献との対応と確認状態}\label{sec:scope}
+非Koszulな二次Gorenstein代数一般には先行例があり、
+McCullough--Seceleanu \cite[Theorem 5.1]{McCulloughSeceleanu} は
+標数零で、剰余体の解消が指定した有限段階まで線形である例を構成する。
+その構成は余次元十四・regularity三であり、本稿のHilbert級数 $(1+t)^4$ とは異なる。
+従って一般的な非Koszul例の存在を本稿の新規性とせず、固定したHilbert級数と明示的な証明書を中心に置く。
+
+存在質問は\cite[Question~2.12]{BILN}のarXiv第1版を一次資料として確認した。
+本例は二次性とgraded symmetric traceをさらに備えている。
+同稿Question~2.13の一般的な有限Koszul判定条件や、四次元AS正則代数の網羅的分類は
+本稿の結論に含まれない。
+
+元の例と標数零での\eqref{eq:exacttor}は、研究リポジトリの既存原稿に記載されていた。
+本稿ではそこに掲げられた関係式から書換え系とバー複体を独立に再構成した。
+$\Lam$上の有限証明書と、そこから従う$\operatorname{char}k\ne2$への拡張を明示した。
+本例と既存の非Koszul Frobenius代数との同型関係、ならびにQuestion~2.12の
+独立した先行解答の有無については、なお網羅的な確認を終えていない。
+従って本版では最初の解答であるという優先権の主張は行わない。
+
+\clearpage
+\appendix
+\section{整数係数のバーサイクル}\label{app:cycle}
+次の表の各行について、左欄の整数を右欄の標準テンソルに掛けて足したものを$z$とする。
+四つの因子は縦線で区切ってあり、$TX$などは一つの因子を表す。
+\begin{center}
+\small
+\begin{tabular}{@{}rl@{\qquad}rl@{}}
+\toprule
+係数&テンソル&係数&テンソル\\\midrule
+-4 & $\barw{TX\mid X\mid Y\mid T}$ & 4 & $\barw{TY\mid X\mid Z\mid Z}$\\
+4 & $\barw{TX\mid X\mid T\mid Y}$ & -4 & $\barw{TY\mid X\mid T\mid X}$\\
+4 & $\barw{TX\mid X\mid T\mid Z}$ & 2 & $\barw{TY\mid X\mid T\mid Y}$\\
+-4 & $\barw{TX\mid Y\mid X\mid T}$ & -5 & $\barw{TY\mid X\mid T\mid Z}$\\
+4 & $\barw{TX\mid Y\mid Z\mid Z}$ & -4 & $\barw{TY\mid Y\mid Y\mid Z}$\\
+-4 & $\barw{TX\mid Y\mid T\mid X}$ & 4 & $\barw{TY\mid Y\mid Z\mid Y}$\\
+2 & $\barw{TX\mid Y\mid T\mid Y}$ & 4 & $\barw{TY\mid Y\mid Z\mid Z}$\\
+-5 & $\barw{TX\mid Y\mid T\mid Z}$ & -8 & $\barw{TY\mid Y\mid T\mid X}$\\
+4 & $\barw{TX\mid Z\mid Y\mid Z}$ & 2 & $\barw{TY\mid Y\mid T\mid Y}$\\
+-4 & $\barw{TX\mid Z\mid Z\mid Y}$ & 4 & $\barw{TY\mid Z\mid X\mid Z}$\\
+-4 & $\barw{TX\mid Z\mid Z\mid Z}$ & -4 & $\barw{TY\mid Z\mid Y\mid Y}$\\
+8 & $\barw{TX\mid Z\mid T\mid X}$ & -6 & $\barw{TY\mid Z\mid Y\mid Z}$\\
+-2 & $\barw{TX\mid Z\mid T\mid Y}$ & 4 & $\barw{TY\mid Z\mid Z\mid X}$\\
+4 & $\barw{TX\mid T\mid X\mid Y}$ & -6 & $\barw{TY\mid Z\mid Z\mid Y}$\\
+4 & $\barw{TX\mid T\mid X\mid Z}$ & -4 & $\barw{TY\mid T\mid X\mid X}$\\
+4 & $\barw{TX\mid T\mid Y\mid X}$ & 10 & $\barw{TY\mid T\mid X\mid Y}$\\
+-4 & $\barw{TX\mid T\mid Y\mid Y}$ & 5 & $\barw{TY\mid T\mid X\mid Z}$\\
+3 & $\barw{TX\mid T\mid Y\mid Z}$ & 10 & $\barw{TY\mid T\mid Y\mid X}$\\
+4 & $\barw{TX\mid T\mid Z\mid X}$ & -5 & $\barw{TY\mid T\mid Y\mid Y}$\\
+3 & $\barw{TX\mid T\mid Z\mid Y}$ & 5 & $\barw{TY\mid T\mid Z\mid X}$\\
+-4 & $\barw{TY\mid X\mid X\mid T}$ &  & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+\section{境界を消す整数係数の汎関数}\label{app:cocycle}
+次の表は$\phi$の非零値をすべて列挙している。表にない標準テンソルでの値は零とする。
+\begin{center}
+\small
+\begin{tabular}{@{}rl@{\qquad}rl@{}}
+\toprule
+$\phi$の値&テンソル&$\phi$の値&テンソル\\\midrule
+-2 & $\barw{X\mid X\mid TX\mid T}$ & -1 & $\barw{T\mid X\mid YX\mid Z}$\\
+-4 & $\barw{X\mid X\mid TY\mid T}$ & -4 & $\barw{T\mid X\mid YX\mid T}$\\
+-3 & $\barw{X\mid Y\mid Y^2\mid T}$ & -1 & $\barw{T\mid X\mid Y^2\mid Y}$\\
+-2 & $\barw{X\mid Y\mid ZX\mid T}$ & 4 & $\barw{T\mid X\mid Z^2\mid Y}$\\
+2 & $\barw{X\mid Z\mid YX\mid T}$ & 4 & $\barw{T\mid Y\mid X\mid Z^2}$\\
+-1 & $\barw{X\mid YX\mid Z\mid T}$ & -2 & $\barw{T\mid Y\mid Y\mid Y^2}$\\
+4 & $\barw{X\mid YX\mid T\mid T}$ & -2 & $\barw{T\mid Y\mid YX\mid Z}$\\
+-3 & $\barw{X\mid Y^2\mid Y\mid T}$ & -4 & $\barw{T\mid Y\mid Y^2\mid Y}$\\
+-2 & $\barw{X\mid ZX\mid Y\mid T}$ & 4 & $\barw{T\mid Y\mid Y^2\mid Z}$\\
+-4 & $\barw{X\mid Z^2\mid Y\mid T}$ & -4 & $\barw{T\mid Z\mid Y\mid Y^2}$\\
+2 & $\barw{X\mid TX\mid X\mid T}$ & -4 & $\barw{T\mid Z\mid YX\mid Z}$\\
+-4 & $\barw{Y\mid X\mid Z^2\mid T}$ & -4 & $\barw{T\mid Z\mid Y^2\mid Y}$\\
+-8 & $\barw{Y\mid X\mid TX\mid T}$ & 4 & $\barw{T\mid YX\mid X\mid T}$\\
+-14 & $\barw{Y\mid Y\mid Y^2\mid T}$ & -2 & $\barw{T\mid YX\mid Z\mid Y}$\\
+-8 & $\barw{Y\mid Y\mid ZX\mid T}$ & -2 & $\barw{T\mid Y^2\mid Y\mid Y}$\\
+8 & $\barw{Y\mid Z\mid YX\mid T}$ & 4 & $\barw{T\mid Y^2\mid Y\mid Z}$\\
+-6 & $\barw{Y\mid YX\mid Z\mid T}$ & 4 & $\barw{T\mid ZX\mid Y\mid Z}$\\
+-12 & $\barw{Y\mid Y^2\mid Y\mid T}$ & -4 & $\barw{T\mid ZX\mid Z\mid Y}$\\
+-4 & $\barw{Y\mid Y^2\mid Z\mid T}$ & -4 & $\barw{YX\mid X\mid T\mid T}$\\
+-8 & $\barw{Y\mid ZX\mid Y\mid T}$ & 2 & $\barw{YX\mid Z\mid Y\mid T}$\\
+8 & $\barw{Y\mid TX\mid X\mid T}$ & 2 & $\barw{Y^2\mid Y\mid Y\mid T}$\\
+4 & $\barw{Z\mid Y\mid Y^2\mid T}$ & -4 & $\barw{Y^2\mid Y\mid Z\mid T}$\\
+4 & $\barw{Z\mid YX\mid Z\mid T}$ & -4 & $\barw{ZX\mid Y\mid Z\mid T}$\\
+4 & $\barw{Z\mid Y^2\mid Y\mid T}$ & 4 & $\barw{ZX\mid Z\mid Y\mid T}$\\
+4 & $\barw{T\mid X\mid X\mid TY}$ & 2 & $\barw{TX\mid X\mid X\mid T}$\\
+-1 & $\barw{T\mid X\mid Y\mid Y^2}$ & 8 & $\barw{TY\mid X\mid X\mid T}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{thebibliography}{9}
+\bibitem{BILN}
+V.~Bhatoy, C.~Ingalls, F.~LaRoche and R.~Nookala,
+\emph{Some components of the moduli space of Koszul Artin--Schelter regular algebras of dimension four},
+\href{https://arxiv.org/abs/2511.08390v1}{arXiv:2511.08390v1} (2025), Question~2.12.
+一次資料：\url{https://arxiv.org/html/2511.08390v1}、2026年11月7日確認。
+\bibitem{Bergman}
+G.~M.~Bergman, The diamond lemma for ring theory,
+\emph{Advances in Mathematics} \textbf{29} (1978), 178--218.
+\bibitem{McCulloughSeceleanu}
+J. McCullough and A. Seceleanu,
+\emph{Quadratic Gorenstein algebras with many surprising properties},
+\href{https://arxiv.org/abs/2004.10237v2}{arXiv:2004.10237v2} (2020), Theorem 5.1.
+\end{thebibliography}
+\end{document}

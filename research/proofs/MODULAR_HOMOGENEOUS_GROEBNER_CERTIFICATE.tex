@@ -1,0 +1,40 @@
+\section{斉次系の厳密な法素数証明書}
+\begin{lemma}\label{lem:homogeneous-modular-certificate}
+$F_1,\ldots,F_m\in\mathbb Q[X]$ は斉次式で、素数 $p$ はその全係数の分母を割らないとする。
+$I_{\mathbb Q}=(F_i)$、$I_p=(\overline F_i)$ と置き、一つの次数整合的単項式順序を固定する。
+斉次式の有限集合 $G\subset\mathbb Q[X]$ が次を満たすとする。
+\begin{enumerate}
+\item $G$ の全Buchberger対が有理数上で零剰余となる。
+\item 各 $F_i$ が $G$ で零剰余となる。
+\item 有理数上の $G$ の先頭単項式が生成する単項式イデアルは、
+有限体上で厳密計算した $I_p$ の先頭イデアルに等しい。
+\end{enumerate}
+このとき $(G)=I_{\mathbb Q}$ である。
+特に $t^N$ が $G$ で零剰余なら、$t=1$ で非斉次化した元の系は単位イデアルとなる。
+この主張に $G$ の各元を $F_i$ の和へ展開する所属係数は必要ない。
+\end{lemma}
+\begin{proof}
+$J=(G)$ とする。第一条件で $G$ は $J$ のGr\"obner基底、
+第二条件で $I_{\mathbb Q}\subset J$ である。
+第三条件と標準単項式の計数から、各次数 $n$ について
+\[
+H_{\mathbb Q[X]/J}(n)=H_{\mathbb F_p[X]/I_p}(n)
+\]
+となる。
+
+一方、次数 $n$ の $I_{\mathbb Q}$ は、$F_i$ の適切な次数の全単項式倍を
+列に並べた有限Macaulay行列の像である。
+この行列は $\mathbb Z_{(p)}$ 上で定義され、法 $p$ の階数は有理数上の階数以下である。
+従って
+\[
+H_{\mathbb Q[X]/J}(n)
+\le H_{\mathbb Q[X]/I_{\mathbb Q}}(n)
+\le H_{\mathbb F_p[X]/I_p}(n)
+=H_{\mathbb Q[X]/J}(n).
+\]
+全て等号なので、包含した両斉次イデアルは各次数で等しく、主張を得る。
+最後の結論は $t^N\mapsto1$ による。
+\end{proof}
+斉次性はこの証明で本質的である。
+非斉次系で有限体の単位出力と有理数候補 $G=\{1\}$ を確認するだけでは、
+このHilbert関数の比較を使うことはできない。

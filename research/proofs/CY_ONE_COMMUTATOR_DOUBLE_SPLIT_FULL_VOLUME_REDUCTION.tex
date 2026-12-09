@@ -1,0 +1,107 @@
+\clearpage
+\section{外側両非零・四交差候補の体積の完全決定}
+\label{sec:cy-double-split-full-volume-reduction}
+\begin{proposition}\label{prop:cy-double-split-full-volume-reduction}
+$sthk\ne0$を満たす全ての四交差候補は$\gamma=1/8$である。
+従って候補は、分解可能層の既出のアトラスと、非分解可能層の
+(FSC1)--(FSC2)の二パラメータ族で尽くされる。
+後者のAS正則性は、この命題では主張しない。
+\end{proposition}
+
+\begin{proof}
+$\gamma\ne1/8$の候補があると仮定する。既出の分解可能層の体積帰着から
+$st+h-k\ne0$である。実変換$P$を用いて$p=s+t\ne0$とする。
+命題\ref{prop:cy-double-split-full-general-reduction}から$\gamma\ne0$であり、
+$m=s-t=0$なら$\gamma=1/8$となるので$m\ne0$である。
+以下の座標を導入する。
+\[
+ \rho=t/s\notin\{0,1,-1\},\qquad a=s^2,\qquad
+ b=a(\tau-1)=-\frac{st+h-k}{\rho},\qquad c=\rho^2-1.
+\]
+ここで(FGR2)の$\tau$を用いている。
+同命題の外側三次条件を代入すると
+\[
+ \gamma(8\gamma-1)=32c^2b^2\frac{a+b}{a}.
+\]
+従って次の表示を得る。
+\[
+\begin{gathered}
+ D=32c^2b^2-\gamma(8\gamma-1),\qquad a=-\frac{32c^2b^3}{D},\\
+ H=D+2b(\rho+1)^2(8\gamma-1),\quad
+ K=D+2b(\rho-1)^2(8\gamma-1),\\
+ h=\frac{\gamma H}{8D},\qquad k=\frac{\gamma K}{8D}.
+\end{gathered}\tag{FVR1}
+\]
+$Da=-32c^2b^3\ne0$なので$D\ne0$であり、$hk\ne0$から$HK\ne0$である。
+従って全反例候補は、漏れなく次の局所化領域に入る。
+\[
+ \gamma b\rho(\rho-1)(\rho+1)(8\gamma-1)DHK\ne0.\tag{FVR2}
+\]
+
+$y_j=sx_j$と置く。(FGR2)で$y_0,y_1,y_3,y_5$を消去する。
+$i,j\in\{0,2,3,4,5\}$の各Schur式$Q_{ij}$に$s^{2-\epsilon}$を掛ける。
+ここで$\epsilon=1$は$i,j$のちょうど一方が$\{0,5\}$に属するときで、
+他の場合は$0$である。$t=\rho s$, $s^2=a$を代入すれば、
+残る五変数$y_2,y_4,y_6,y_7,y_8$の二次以下の十五多項式になる。
+この操作は全て単元によるので、解集合を変えない。
+
+この十五式の線形結合として次の三式を得る。
+\[
+\begin{aligned}
+ y_2&=\frac{h(1-\rho)+k(1+\rho)}{hk}y_6
+       -\frac{y_8}{hk}-\frac{\rho a}{h},\\
+ y_4&=\frac{k(1+\rho)-h(1-\rho)}{k\rho}y_7
+       -\frac{h}{k}y_8+ha,\\
+ (1+\rho)y_8&=\rho y_7+hy_6+L_0,\\
+ L_0&=\frac{(1-\rho^2)(a+b)k\{\gamma+2(1+\rho)^2b\}}{2\gamma}.
+\end{aligned}\tag{FVR3}
+\]
+この必要性の有限証明書は、五変数の単項式係数を並べた$17\times15$行列と
+三つの目標列を使って与える。係数体$\mathbb Q(\gamma,b,\rho)$上で求めた
+三つの結合係数について、元の行列との積を厳密に再確認する。
+さらに各分母を(FVR2)の積との最大公約数で繰り返し割ると非零定数になり、
+全分母がこの領域の単元であることを検証する。
+従って一般点だけの消去ではなく、(FVR2)全体で(FVR3)が必要である。
+
+$z=y_6$, $q=y_7$とし、(FVR3)を全十五式へ代入する。
+単項式順$1,z,q,z^2,zq,q^2$の係数行列を$B$とする。
+二次項に対応する三列の階数は関数体上で$1$である。
+全成分の分母が(FVR2)の単元であるため、全ての二次小行列式が恒等的に零となり、
+領域内の各点でもこの三列の階数は高々$1$である。
+
+行を
+\[
+ 00,02,03,04,05,22,23,24,25,33,34,35,44,45,55
+\]
+と並べる。列$1,z,q,q^2$、行$(00,02,22,23)$の小行列式は$u_1N$、
+同じ列、行$(02,03,22,23)$の小行列式は$u_2M$である。ただし
+\[
+\begin{aligned}
+ M&=2cb+\gamma,\\
+ N&=64\rho^2c^2b^2+2c^2(8\gamma-1)b
+       -(\rho^2+1)\gamma(8\gamma-1),\\
+ u_1&=\frac{2^{38}b^{10}\rho^2(8\gamma-1)(\rho-1)^4(\rho+1)^2D^4}
+ {\gamma^6K^6H^2},\\
+ u_2&=\frac{2^{36}b^9\rho^3(8\gamma-1)^2(\rho-1)^4(\rho+1)^3D^4}
+ {\gamma^5K^6H^2}.
+\end{aligned}\tag{FVR4}
+\]
+両係数$u_1,u_2$は全領域で単元である。
+共通零点では、この二つの小行列式は必ず零になる。
+実際、$q^2$列が零なら直ちにそうであり、零でなければ二次項の三列を張る。
+この場合、共通零点での式$B(1,z,q,z^2,zq,q^2)^T=0$により
+定数列は$z,q,q^2$列の線形結合となる。
+従って階数降下点を含めて$M=N=0$が必要である。
+
+しかし厳密な恒等式
+\[
+ N=16\rho^2M^2+\bigl(c(8\gamma-1)-32\rho^2\gamma\bigr)M
+       +2\rho^2\gamma\tag{FVR5}
+\]
+から$2\rho^2\gamma=0$となり、(FVR2)に矛盾する。
+従って全候補で$\gamma=1/8$である。
+分解可能層のアトラスと命題\ref{prop:cy-double-split-full-nondecomposable-eighth}を
+適用すれば、主張した候補の網羅性も従う。
+\end{proof}
+
+(FSC1)--(FSC2) の全点の正則性と全同型は定理\ref{thm:cy-double-split-full-nondecomposable-regular}に従う。

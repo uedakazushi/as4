@@ -1,0 +1,55 @@
+{
+  "status": "CANDIDATE_S21_BATCH_GAUSSIAN_OUTPUT_AND_LITERAL_TRACE_FULL_INTEGER_REPLAY_PENDING",
+  "input_raw_sha256": "23d0e0f179cc093d12ed1a0621db3df8d0364e3ab2e795351d978f54e2f56781",
+  "input_raw_bytes": 825257672,
+  "input_source_count": 702,
+  "output_source_count": 701,
+  "nonzero_output_sources": 678,
+  "targets": 3,
+  "completed_steps": 1,
+  "stop": "max_steps",
+  "changed_cells_pending_full_ZZ_replay": 160075,
+  "actual_target_numerator_plusone_rejections": 3,
+  "output_rows": 335,
+  "output_cells": 221280,
+  "output_unknown_numerator_terms": 31298155,
+  "all_targets_zero": false,
+  "target_rows": [
+    335,
+    335,
+    335
+  ],
+  "target_unknown_numerator_terms": [
+    70155,
+    75024,
+    62063
+  ],
+  "output_raw_sha256": "571bcdb0a6d620678afd3050ec2c6b9662d297e78f8ea75d9008d2837810ae49",
+  "output_raw_bytes": 788032801,
+  "trace_raw_sha256": "e423ef62a3daf6fab65954f1536b5eefeca71c07d5a10e803832a69486f5684a",
+  "trace_raw_bytes": 935356,
+  "peak_RSS_MB": 1210.18,
+  "seconds": 53.3337,
+  "literal_steps": [
+    {
+      "step": 0,
+      "pivot_source_key": 1375,
+      "pivot_word": 4328525824,
+      "pivot_cells": 337,
+      "selection_score": 567274122,
+      "changed_columns": 475,
+      "changed_cells_pending_full_ZZ_replay": 160075,
+      "actual_target_numerator_plusone_rejections": 3,
+      "source_count_after": 701,
+      "RSS_MB": 1209.55,
+      "elapsed_seconds": 37.9913,
+      "target_rows": [
+        335,
+        335,
+        335
+      ]
+    }
+  ],
+  "inverse_formula": "Every changed old column is the new residual plus its literal multiplier times the literal pivot; all untouched cells are copied literally.",
+  "scope": "Candidate matrix and literal operator trace only. No module-equivalence PASS until the separate literal replay verifies every changed cell and the entire actual input/output. Original AS interpretation and full classification remain separate."
+}

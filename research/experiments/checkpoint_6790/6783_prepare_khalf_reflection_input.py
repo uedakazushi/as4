@@ -1,0 +1,11 @@
+from pathlib import Path
+import json,hashlib
+def sha(p):
+ with Path(p).open('rb')as f:return hashlib.file_digest(f,'sha256').hexdigest()
+base='scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_ktwo_all_closed_AS_exclusion';slug='scalar_quarter_two_point_balanced_nondeg_form_I_double_cubic_ktwo_reflection_transport';ip='research_inputs/'+base+'.json';cp='certificates/'+base+'_certificate.json';parent=json.load(open(ip));certificate=json.load(open(cp));assert len(parent['pinned_sha256'])==814 and certificate['input_sha256']==sha(ip)
+pins=dict(parent['pinned_sha256']);source='research/experiments/checkpoint_6683/6680_original_reflection_full_transport.py'
+paths=[ip,cp,source,'code/verify_'+slug+'.py','research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json','research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_reflected_necessary_quadrics.json','code/scalar_quarter_fixed_projection_kernel.py','code/verify_cy_three_commutators_reduction.py','code/verify_scalar_large_commutators.py']
+for p in paths:pins[p]=sha(p)
+for p,h in pins.items():assert sha(p)==h,('PARENT_PIN_CHANGED',p)
+r=dict(schema_version=1,scope='All original first-I double-root globalN/selectedPunit/rank6 candidates with kappa=r^3=1/2 are NON-AS, for every closed T including zero, all r/T root choices and both Nakayama signs, with no assumed original L or fixed-flat-six containment. Transport of the frozen all-closed kappa=2 theorem by actual generator reversal. Consequently k-2 and2*k-1 are invertible under a hypothetical AS candidate in this same chart.',parent_input=ip,parent_certificate=cp,transport_source=source,pinned_sha256=pins,limitations=['Only kappa=1/2 in the specified original selected-Punit/rank6 chart is newly excluded; kappa=2 is the frozen parent theorem.','Other coefficients, nonzero-T Pzero charts and full AS4 classification remain open.','Independent audit pending and novelty unsearched.','The frozen parent proof is hash-bound and read, not rerun or overwritten. Actual global generator transport is rerun in isolated scratch with a real nonselected-C-component negative.'])
+Path('research_inputs/'+slug+'.json').write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n');print('PREPARED_NEW_KHALF_REFLECTION_INPUT',len(pins))

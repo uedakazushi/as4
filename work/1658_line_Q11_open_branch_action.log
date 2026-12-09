@@ -1,0 +1,17 @@
+SIX_PARAMETER_REMAINDERS [0, q6*q7*(-32*q11 + 16*q14*q6*q7 + 5*q6**3 + 32*q6*q8)/64, -q6*(-32*q11 + 16*q14*q6*q7 + 5*q6**3 + 32*q6*q8)/64, -q7*(-32*q11 + 16*q14*q6*q7 + 5*q6**3 + 32*q6*q8)/16, (-32*q11 + 16*q14*q6*q7 + 5*q6**3 + 32*q6*q8)/16]
+ACTION beta {'0': 'q0 + 3*q6*q7*t - 6*q7*t**2', '6': 'q6 - 4*t', '7': 'q7', '8': '(7*q6*t + 4*q8 - 12*t**2)/4', '11': '-(-8*q11 + 16*q14*q7*t + q6**2*t + 20*q6*t**2 + 32*q8*t - 16*t**3)/8', '14': 'q14'}
+ACTION cb {'0': 'q0', '6': 'q6', '7': 'q7', '8': 'q8 + t', '11': 'q11 + q6*t', '14': 'q14'}
+ACTION db {'0': '(8*q0 - 16*q14*q7*t + 8*q14*t**2 + 3*q6**2*t)/8', '6': 'q6', '7': 'q7 - t', '8': '(q14*t + 2*q8)/2', '11': 'q11', '14': 'q14'}
+ACTION cd {'0': 'q0', '6': 'q6', '7': 'q7', '8': 'q7*t + q8', '11': 'q11 + q6*q7*t', '14': 'q14'}
+NATIVE DEGREE 2 dimension 10 elapsed 0.00046408697380684316
+NATIVE DEGREE 3 dimension 20 elapsed 0.0012197219766676426
+NATIVE DEGREE 4 dimension 35 elapsed 0.0036810049787163734
+NATIVE DEGREE 5 dimension 56 elapsed 0.012046702002407983
+NATIVE DEGREE 6 dimension 84 elapsed 0.028734537976561114
+EPSILON 0 DIMS [1, 4, 10, 20, 35, 56, 84]
+NATIVE DEGREE 2 dimension 10 elapsed 0.0001973189937416464
+NATIVE DEGREE 3 dimension 20 elapsed 0.001288430008571595
+NATIVE DEGREE 4 dimension 35 elapsed 0.004639835009584203
+NATIVE DEGREE 5 dimension 56 elapsed 0.014982883993070573
+NATIVE DEGREE 6 dimension 84 elapsed 0.0510157470125705
+EPSILON 1 DIMS [1, 4, 10, 20, 35, 56, 84]

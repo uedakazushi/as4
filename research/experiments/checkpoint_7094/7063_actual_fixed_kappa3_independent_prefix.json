@@ -1,0 +1,96 @@
+{
+  "status": "PASS_INDEPENDENT_EXACT_QQ_UNIVARIATE_ALL_SOURCE_AND_TARGET_FIVE_PIVOT_REPLAY_USING_DIFFERENT_UPDATES_AND_NORMALIZATION",
+  "input_raw_sha256": "70463bf6594d84657b283dcdd1b4bd45d4134bd25902dd6f03c6356e9ce08d4a",
+  "output_raw_sha256": "69a62362908927ffe24a83d8e146b153cde63ff0e00d758bc9f0fbb177798855",
+  "pivots": 5,
+  "all_source_keys": 617,
+  "targets": 3,
+  "all_nonzero_output_coordinates_checked": 182178,
+  "fraction_free_update_coordinates": 783185,
+  "only_six_declared_factors_and_QQ_constants_removed": true,
+  "every_source_comparison_ratio_is_a_declared_unit": true,
+  "targets_compared_with_exact_accumulated_unit_scales": true,
+  "actual_output_target_plus_one_rejected": true,
+  "target_scale_comparison": [
+    {
+      "key": 6000,
+      "independent_target_scale": {
+        "QQscalar": "-1/28887005968040761666345036123618602516480",
+        "factor_powers": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_target_scale": {
+        "key": 6000,
+        "QQscalar": "2275",
+        "factor_powers": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": 6001,
+      "independent_target_scale": {
+        "QQscalar": "-1/2324944444107321198634000732884172800",
+        "factor_powers": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_target_scale": {
+        "key": 6001,
+        "QQscalar": "455",
+        "factor_powers": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": 6002,
+      "independent_target_scale": {
+        "QQscalar": "-1/2583271604563690220704445258760192000",
+        "factor_powers": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_target_scale": {
+        "key": 6002,
+        "QQscalar": "-1365",
+        "factor_powers": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "uses_native_p_over_gcd_update_or_primitive_algorithm": false,
+  "seconds": 46.00456500001019
+}

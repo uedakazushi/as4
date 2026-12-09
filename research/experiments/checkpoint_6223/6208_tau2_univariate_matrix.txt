@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6208_tau2_univariate_combined_matrix.py", line 4, in <module>
+    st=time.monotonic();s=json.load(open('work/6207_tau2_univariate_source.json'));fixed=json.load(open('work/6183_k2_tau2_matrix.json'));ctx=fmpq_mpoly_ctx.get(tuple('z'+str(i)for i in range(12))+('k',));Z=ctx.gens()[:12];Q=[fmpq_mpoly(t,ctx)for t in s['quadrics']];Phi=[fmpq_mpoly(t,ctx)for t in s['original_all495_Pf8']];P=fmpq_mpoly(s['P'],ctx);source=[q*Z[i]*Z[j]for q in Q for i in range(12)for j in range(i,12)]+Phi;targets=[P*z for z in Z]
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'work/6207_tau2_univariate_source.json'

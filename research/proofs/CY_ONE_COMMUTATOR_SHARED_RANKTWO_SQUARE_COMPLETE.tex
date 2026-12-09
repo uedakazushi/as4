@@ -1,0 +1,199 @@
+\clearpage
+\section{共有Segre型の階数二平方追加射影の完全分類}
+\label{sec:cy-one-commutator-shared-ranktwo-square-complete}
+本節では$U_0=\langle a^2,ab,ac,bc\rangle$,
+$U=U_0+k(d^2+b^2)$、すなわち$S3\_d2\_b2$を扱う。
+
+\begin{theorem}\label{thm:cy-one-commutator-shared-ranktwo-square-complete}
+この射影の全AS正則対象は、次の六関係を持つ代数で尽くされる。
+\[
+\begin{aligned}
+ &a^2+2z[b,c]+4[b,d]=0,\\
+ &ab+ba-4h[a,b]-4m[a,c]=0,\\
+ &ac+ca-4\ell[a,b]-4h[a,c]=0,\\
+ &bc+cb=0,\qquad\beta[b,d]+[c,d]=0,\qquad d^2+b^2=0.
+\end{aligned}\tag{SRT1}
+\]
+パラメータの必要十分条件は
+\[
+ \beta\in\{0,1\},\qquad h\ell=hm=0,\qquad
+ \ell m+h^2=-1/16,
+ \qquad z\in k.
+ \tag{SRT2}
+\]
+全ての表示点はKoszul、四次元AS正則かつCYで、Hilbert級数は$(1-t)^{-4}$である。
+全同型条件は、ある$\zeta^4=1$, $\lambda\ne0$について
+\[
+ \beta'=\beta,\quad h'=h,\quad
+ \ell'=\ell/\lambda,\quad m'=\lambda m,\quad z'=\lambda z/\zeta^2,
+ \qquad \beta=1\Longrightarrow\lambda=1
+ \tag{SRT3}
+\]
+である。対応する全次数付き同型行列は、共通の非零スカラー倍を除いて
+\[
+ \operatorname{diag}(\zeta,1,\lambda,\zeta^2)
+ \tag{SRT4}
+\]
+となる。
+\end{theorem}
+
+\paragraph{重複を除いた一覧と自己同型群}
+$z$と$-z$を同一視する一変数表示を用いれば、連続族は次の四つである。
+\[
+\begin{array}{c|c|c|c|c|c}
+ &\beta&h&\ell&m&\text{自由パラメータ}\\\hline
+ C_0&0&0&1&-1/16&z\sim-z\\
+ C_1&1&0&\ell\ne0&-1/(16\ell)&(\ell,z)\sim(\ell,-z)\\
+ P_+&1&i/4&0&0&z\sim-z\\
+ P_-&1&-i/4&0&0&z\sim-z
+\end{array}\tag{SRT5}
+\]
+各族の全自己同型群は$z\ne0$で$\mathbb G_m\times C_2$、
+$z=0$で$\mathbb G_m\times C_4$である。
+さらに
+\[
+ \beta=0,\quad h=\pm i/4,\quad\ell=m=0,\quad z=0\text{ または }1
+ \tag{SRT6}
+\]
+の四孤立類がある。自己同型群は$z=0$で$\mathbb G_m^2\times C_4$、
+$z=1$で$\mathbb G_m\times C_4$である。
+これら八区分の間に同型はない。
+
+\begin{proof}
+まず全候補を帰着する。(SSE1)の混合行列において
+\[
+ B_{1,4}=2x_{13},\qquad B_{3,4}=2x_{15}
+ \tag{SRT7}
+\]
+の二成分だけを変更する。$C_0$は同じであり、この十六係数が全巡回混合核である。
+最終行は引き続き$\beta_B=(0,0,x_{13},0,x_{14},x_{15})$である。
+
+標識付き射影の全安定化群は
+\[
+ a\mapsto ra,\quad b\mapsto pa+sb,\quad
+ c\mapsto qa+tc,\quad d\mapsto\epsilon sd,
+ \qquad rst\ne0,\quad\epsilon=\pm1.
+ \tag{SRT8}
+\]
+実際、$d$の他方向への移動は$d$一次項を作るため禁止され、
+$d^2+b^2$の二係数の一致から$d$の倍率は$\pm s$となる。
+$b,c$の交換は追加の$b^2$を$c^2$へ移すので、この射影を保たない。
+最終混合行の変換には、対称成分の規格化倍率$r^2st$を除くことも含める。
+非零係数の対角規格化と$p,q$の平行移動から、実交換子は
+\[
+ [a,d],\quad[b,d],\quad[c,d],\quad[b,d]+[c,d]
+ \tag{SRT9}
+\]
+の四軌道に尽くされる。
+
+\paragraph{最初の二軌道の全排除}
+$[a,d]$では全Schur式の$\mathbb Q$上の次数逆辞書式基底が42本となる。
+この基底は
+\[
+ \gamma^2, x_7^2, x_8^2, x_{10}^2, x_{12}^2, x_{11},
+ \quad x_4+x_6,\quad4x_0-x_3x_5,\quad x_5x_9-4x_6
+\]
+を含意する。従って最初の六係数は零であり、残る定数式は
+$x_1x_9+x_6^2=1/16$となる。$x_9=0$なら$x_6=0$となって矛盾するため、
+全候補は$z\ne0$, $u,p,t$任意として
+\[
+\begin{gathered}
+ x_0=up,\quad x_1=1/(16z)-u^2z,\quad x_2=t,\quad
+ x_3=p,\quad x_4=-uz,\quad x_5=4u,\quad x_6=uz,\quad x_9=z,\\
+ \gamma=x_7=x_8=x_{10}=x_{11}=x_{12}=0,\qquad
+ (x_{13},x_{14},x_{15})=(1,0,0)
+\end{gathered}\tag{SRT10}
+\]
+となる。逆代入で全Schur式を満たすことも確認する。
+この実関係行列を$\mathbb Q(u,z,p,t)$上で計算すると$\dim A_3=21$であり、
+元の全三次行列の階数から、全$z\ne0$で$\dim A_3\ge21$となる。
+従って全排除される。
+
+$[b,d]$では(SRT7)の追加成分が零なので、Schur式は前節と完全に同一である。
+ただし実関係の第六列には$b^2$が加わるので、非正則性を改めて検証する。
+前節の$x_5=0$境界は、今度は$[b,d]$と$d^2+b^2$から二周期のrank-one関係を与える。
+残る(SSE8)の候補は、変更後の六関係で$\mathbb Q(u,z,p,t)$上の$\dim A_4=41$、
+(SSE9)の両符号は$\mathbb Q(\gamma,t,z)$上の$\dim A_3=21$である。
+いずれも元の全行列の小行列式の恒等消滅により全特殊値へ延長でき、全排除される。
+
+\paragraph{残る二軌道の候補網羅性}
+実交換子を$\beta[b,d]+[c,d]$、$\beta=0,1$とする。
+実変換
+\[
+ b\mapsto b+va,\qquad c\mapsto c-\beta va
+ \tag{SRT11}
+\]
+は射影とこの交換子の規格化を保ち、混合係数を$x_{11}\mapsto x_{11}+2v$と変える。
+これはSchur条件を課す前の全巡回係数で成立する恒等式である。
+従って常に$x_{11}=0$へ正規化できる。
+
+$\beta=1$の規格化後の全Schur基底は14本であり、その零点条件はちょうど
+\[
+\begin{gathered}
+ \gamma=x_0=x_1=x_2=x_5=x_8=x_9=x_{10}=0,\qquad x_4=x_6,\\
+ x_3x_6=x_6x_7=0,\qquad x_3x_7+x_6^2=-1/16.
+\end{gathered}\tag{SRT12}
+\]
+$\beta=0$では基底は23本で、$\gamma=0$を加えた基底が同じ零点条件を与える。
+$\gamma\ne0$を$Y\gamma-1$で飽和すると、残る全候補は
+\[
+\begin{gathered}
+ x_1=-\gamma/4,\quad x_7=-\gamma^2z,\quad x_8=-2\gamma^2,\quad
+ x_9=-1/(4\gamma),\quad x_{12}=z,\\
+ x_0=x_2=x_3=x_4=x_5=x_6=x_{10}=x_{11}=0,\qquad
+ (x_{13},x_{14},x_{15})=(0,0,1)
+\end{gathered}\tag{SRT13}
+\]
+と一意に書ける。逆代入も成立するが、$\mathbb Q(\gamma,z)$上で$\dim A_3=21$となり、
+全$\gamma\ne0$で排除される。
+全ての消去はパラメータを多項式変数として$\mathbb Q$上で行い、
+一般係数体での未監査の除算や例外値は使っていない。
+
+従って正則であり得る候補は(SRT12)だけである。
+$\ell=x_3$, $m=x_7$, $h=x_6$, $z=x_{12}$と置けば、これが(SRT1)--(SRT2)を与える。
+逆代入の全Schur成分は
+$2\ell m+2h^2+1/8$, $4h\ell$, $4hm$と零だけなので、候補表示は必要十分である。
+
+\paragraph{六関係からの正則性}
+$p=(b,c)^{\mathsf T}$、$M=\left(\begin{smallmatrix}h&m\\\ell&h\end{smallmatrix}\right)$ と置く。
+(SRT2) は $M^2=-I/16$ を与えるので、
+$(I-4M)ap=-(I+4M)pa$ は $ap=(-4M)p a$ と同値である。
+$h=0$ なら $-4M$ は二文字を倍率付きで交換し、$h\ne0$ ならスカラーである。
+従ってどちらも反交換平面の自己同型で、その平方は $-I$ である。
+系\ref{cor:as4-shared-square-amalgam}で
+\[
+ u=4b,\quad w=\beta b+c,\quad q=b^2,\quad f=2z[b,c]
+\]
+とすれば、$[d,u]=a^2+f$ は (SRT1) の第一式である。
+$u,w$ は基底で、$w^2=\beta^2 b^2+c^2$ は $q$ と独立である。
+これで $\beta=0,1$ の各々、全ての $z$ で四次元 Koszul AS 正則性を得る。
+元の反巡回トップは (SRT12) の構成で非零であり、六関係の $W_4$ に属する。
+いま $W_4$ は一次元なので、これがその生成元であり $\nu=I$ である。
+
+\paragraph{全同型と特殊自己同型}
+正則性が分かったので、トップの一意性により全同型は(SRT8)から得られる。
+規格化された交換子を保つ条件は
+\[
+ q=-\beta p,\qquad r/s=\zeta,\quad\zeta^4=1,\quad
+ d\text{ の倍率}=\zeta^2s,\qquad \beta=1\Longrightarrow t=s.
+\]
+対角変換と(SRT11)に分解したとき、始点・終点が共に$x_{11}=0$であることから$p=0$となる。
+共通スカラー$s$を除けば(SRT4)であり、$\lambda=t/s$である。
+全トップの変換は厳密に
+\[
+ (N\otimes N)F(\ell,m,h,z)(N\otimes N)^T
+ =\zeta^2\lambda F(\ell/\lambda,\lambda m,h,\lambda z/\zeta^2)
+\]
+となるので、(SRT3)は必要十分である。
+
+$\beta=0$, $h=0$では$\ell\ne0$なので$\lambda=\ell$により$\ell=1$とでき、
+残る$z$の符号だけを同定する。$\beta=0$, $h=\pm i/4$では$z=0,1$の二場合になる。
+$\beta=1$では$\lambda=1$なので、$\ell,h$を保ち、$z$の符号だけを同定する。
+これで(SRT5)--(SRT6)を尽くす。
+各点の安定化群を(SRT4)で取ると、連続四族では$z\ne0$で$\zeta^2=1$、
+$z=0$で全$\mu_4$が許される。
+孤立四類では$z=0$で$\lambda$が自由、$z=1$で$\lambda=\zeta^2$となる。
+すべて対角群であり、共通スカラーとの交わりも自明に分離できるので、表示した直積の自己同型群を得る。
+\end{proof}
+
+全十六射影との対応は系\ref{cor:cy-one-commutator-rankfour-complete}の表に示す。

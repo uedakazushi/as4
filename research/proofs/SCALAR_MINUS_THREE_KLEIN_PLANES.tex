@@ -1,0 +1,52 @@
+\subsection{スカラー中山 $-I$ の三交換子層における二種類の Klein 平面}
+\label{subsec:scalar-minus-three-klein-planes}
+スカラー中山 $-I$ の三交換子層で、交換子関係空間
+$K_0=R\cap\bigwedge^2 V$ の消滅空間
+$P=K_0^\perp\subset\bigwedge^2 W$, $W=V^*$ を取る。
+$\mathbb P(P)$ が Klein 二次曲面に含まれる全対象は、
+第\ref{subsec:scalar-minus-three-mixed}節の量子星型の一類だけである。
+
+\paragraph{中心の固定性.}
+対象の中山自己同型は中心の各元を固定する。
+実際、$z\in Z(A)$ に対し $z\otimes1$ と $1\otimes z^{\rm op}$ は $A^e$ の中心元で、
+$A$ に同じ作用をもつ。従って $A^e$ 上の射影解消への二つの乗法は鎖ホモトピックである。
+$\operatorname{Hom}_{A^e}(-,A^e)$ に移すと、各中心元の前合成は値域でのその乗法に等しい。
+ゆえに $\operatorname{Ext}^4_{A^e}(A,A^e)$ 上で二つの中心作用は一致する。
+対象の双対化双加群は内部次数移動を除き中山でひねった正則双加群であるため、
+$z=\nu(z)$ となる。特に $\nu=-I$ の中心に非零の次数一元はない。
+
+\paragraph{二つの平面.}
+三次元の $P$ の各非零二ベクトルが分解可能であれば、
+$P=e\wedge W$ または $P=\bigwedge^2 H$（$\dim H=3$）である。
+実際、二つの対応二平面は、和の二ベクトルも分解可能なので直線で交わる。
+その共通直線を $L$、和を $H$ とすると、これら二平面と交わる第三の二平面は
+$L$ を含むか $H$ に含まれる。第三が $H$ の外に出れば残りも $L$ を通り、
+そうでなければ全て $H$ 内にある。
+$P=\bigwedge^2 H$ の場合、$K_0=H^\perp\wedge V$ だから非零の次数一中心元が生じて排除される。
+
+残る $P=e\wedge W$ では $K_0=\bigwedge^2(e^\perp)$ で三つの生成元が可換となる。
+奇成分が非零なら前節の分類が適用できるので、奇成分が零とする。
+このとき対称ブロックは階数三、像を $U\subset\operatorname{Sym}^2V$ とする。
+$D=U^*$ 上にその非退化対称双線型形式を $\langle-,-\rangle$ と書き、
+評価を $\eta:\operatorname{Sym}^2W\twoheadrightarrow D$ とすれば
+$S_{ij,kl}=\langle\eta(i,j),\eta(k,l)\rangle$ である。
+$B:W\to D$, $u\mapsto\eta(e,u)$ とおく。
+第\ref{sec:scalar-minus-four-commutators}節の交代ブロックの式から
+$C(e\wedge W)=0$ は
+\[
+ \langle B(z),\eta(u,w)\rangle=\langle B(w),\eta(u,z)\rangle
+                    \quad(u,w,z\in W)
+\]
+を与える。従って $z\in\ker B$ なら $\eta(z,W)\subset(\operatorname{im} B)^\perp$ である。
+$r=\operatorname{rank} B$ とすると、$b\in\operatorname{im} B$ に対する
+$q_b(u,w)=\langle b,\eta(u,w)\rangle$ は全て $\ker B$ を根基に含む。
+$D\to U$, $b\mapsto q_b$ は同型なので、これらは $r$ 次元の二次形式空間を与え、
+その支持は $r$ 次元の $(\ker B)^\perp\subset V$ に含まれる。
+
+$r=1$ ならば $U\subset R$ に非零平方がある。
+$r=2$ なら二元形式の束の射影直線が平方の円錐曲線と交わるため、やはり非零平方がある。
+いずれも平方の五次反復が $(A^!_5)^*$ に入り矛盾する。
+$r=3$ なら $U$ の全形式に共通核 $\ker B\ne0$ があり、
+$r=0$ なら $e$ が全形式の共通核になる。
+共通核は上の $S$ とそれから定まる $C$ の双方で第一縮約を消してしまい、
+第一 flattening の階数四に反する。これで偶成分だけの候補は尽きる。

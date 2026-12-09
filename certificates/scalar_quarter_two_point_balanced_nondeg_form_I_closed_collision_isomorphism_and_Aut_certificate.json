@@ -1,0 +1,202 @@
+{
+  "status": "PASS_CONSTRUCTED_AXIS_CLOSED_OPEN_ONE_CLASS_AT_ZERO_SIX_NONZERO_AND_AUT_JUMPS",
+  "input_sha256": "491292950e7f699876a8fa3b86eaf968256589cbf9fd25697744e9392115610c",
+  "scope": "All constructed closed axis fibers y=t=0 on common open Delta(x\u00b3)!=0, with degree97 polynomial Delta andDelta(0)!=0. Fixed sign: one class atx0/AutGm, six at every nonzero x; allAutGm except two f0 classes atx\u00b3=-343/8 withAutGm\u00d7mu2. Complete nonzero within-family invariants(x\u00b3,h/x\u00b2,s). No ambient exhaustion.",
+  "exact_original_C_conjugation_components": 144,
+  "exact_original_tensor_conjugation_components": 256,
+  "normalized_coordinate_components": 12,
+  "full_mu6_kernel_weight_covariance": true,
+  "h_recovered_from_original_coordinates": true,
+  "fixed_locus": "f=0 from free v5; converse from regular exact covariance",
+  "complete_nonzero_invariants": [
+    "x\u00b3",
+    "h/x\u00b2",
+    "s"
+  ],
+  "invariant_exclusion_factor_coefficients": [
+    [
+      125,
+      6
+    ],
+    [
+      704969,
+      224784,
+      21744,
+      576
+    ],
+    [
+      27,
+      2
+    ],
+    [
+      125,
+      16
+    ],
+    [
+      27,
+      4
+    ],
+    [
+      135487869158881,
+      166498858712984,
+      92323417409694,
+      30393617826308,
+      6566610768982,
+      969949418576,
+      98759737274,
+      6802908114,
+      300917092,
+      7632000,
+      82944
+    ],
+    [
+      267201978369929,
+      449695501140888,
+      291656128151796,
+      94910674599896,
+      17644842020592,
+      1987466538624,
+      136340016016,
+      5328076800,
+      92160000
+    ],
+    [
+      2744,
+      736,
+      49
+    ],
+    [
+      97399493801,
+      47837754906,
+      8846372521,
+      752070500,
+      28970089,
+      471072,
+      2304
+    ],
+    [
+      39616946929,
+      25777160830,
+      6688254765,
+      872166384,
+      58829905,
+      1870560,
+      20736
+    ],
+    [
+      158340421,
+      -379481728,
+      212509664,
+      58436864,
+      5637376,
+      102400
+    ],
+    [
+      768778219347997717665384365022318721,
+      1796105456801141188506763047233817144,
+      1986051849017164337952875225554953840,
+      1379013633235322534885301690875941600,
+      672796783996452439507852642999221888,
+      244582235114470883767853470738471680,
+      68571703133121535231066919921888464,
+      15143557559110944713591468167781024,
+      2668391493653075399742060684783528,
+      377808566386934216034069302107360,
+      43094638775747107566777815351872,
+      3955430052180413674869850327936,
+      290764297002520748891901319168,
+      16976206148174994286058149632,
+      777415440344532291598499648,
+      27429216193452323146223488,
+      726770505631771475638416,
+      13918492181512120648704,
+      181102105937784561664,
+      1427005206243311616,
+      5121154193817600
+    ],
+    [
+      147708716353381,
+      134386024204356,
+      52036729724912,
+      11505360623084,
+      1752093253468,
+      229918962344,
+      28627473260,
+      2839244104,
+      181222756,
+      6217344,
+      82944
+    ],
+    [
+      556593030746890062661,
+      1027229482499615915344,
+      659170496625566118544,
+      172156359021144450048,
+      19081002340446640128,
+      793958389784248320,
+      17935875747938304,
+      227529751265280,
+      1223059046400
+    ],
+    [
+      181262781083962480869,
+      363371586753707097660,
+      319650606728940353562,
+      160984413041280629328,
+      51606570710448748999,
+      11093833455536916528,
+      1637761921363078122,
+      166742299740168140,
+      11563638551962009,
+      531363719101280,
+      15584905100800,
+      283579904000,
+      2959360000
+    ],
+    [
+      158340421,
+      75781696,
+      12072000,
+      640000
+    ]
+  ],
+  "invariant_exclusion_degree": 97,
+  "class_count_at_origin": 1,
+  "class_count_at_nonzero_open_points": 6,
+  "collision_orbit_profiles": [
+    {
+      "h_type": "rational_h2",
+      "s_branches": 2,
+      "fixed_points": 0,
+      "free_sign_pairs": 2
+    },
+    {
+      "h_type": "quadratic_h_root1",
+      "s_branches": 2,
+      "fixed_points": 1,
+      "free_sign_pairs": 1
+    },
+    {
+      "h_type": "quadratic_h_root2",
+      "s_branches": 2,
+      "fixed_points": 1,
+      "free_sign_pairs": 1
+    }
+  ],
+  "graded_nonzero_class_count": 6,
+  "collision_automorphism_class_counts": {
+    "Gm": 4,
+    "Gm_times_mu2": 2
+  },
+  "other_nonzero_automorphism_group": "Gm",
+  "origin_automorphism_group": "Gm",
+  "collision_invariant_h_cubic": "117649a\u00b3-2744a-64=(49a-8)(2401a\u00b2+392a+8)",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Constructed closed family only; no ambient candidate exhaustion.",
+    "Only graded automorphism groups claimed."
+  ],
+  "seconds": 0.17891020700335503
+}

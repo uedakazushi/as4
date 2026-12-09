@@ -1,0 +1,7 @@
+from pathlib import Path
+s=Path('work/4730_source_rank_unit_engine.cpp').read_text().replace('#include <flint/fmpz.h>','#include <flint/fmpz.h>\n#include <zlib.h>')
+s=s.replace('std::string statepath=std::string(argv[2])+"_state.bin";','std::string statepath=std::string(argv[2])+"_state.bin.gz";')
+a='std::ofstream state(statepath,std::ios::binary);auto raw=[&](const char*p,size_t n){bytes+=n;if(bytes>350000000)throw std::runtime_error("output state byte budget exceeded; partial new state only");state.write(p,n);if(!state)throw std::runtime_error("state write failed");};'
+b='gzFile state=gzopen(statepath.c_str(),"wb1");if(!state)throw std::runtime_error("cannot open compressed state");auto raw=[&](const char*p,size_t n){bytes+=n;if(bytes>1500000000ULL||gzoffset(state)>350000000)throw std::runtime_error("compressed state resource budget exceeded; partial output only");if(gzwrite(state,p,n)!=(int)n)throw std::runtime_error("compressed state write failed");};'
+assert s.count(a)==1;s=s.replace(a,b).replace('state.close();saved=true;','if(gzclose(state)!=Z_OK)throw std::runtime_error("compressed state close failed");saved=true;');Path('work/4731_source_rank_gzip_unit_engine.cpp').write_text(s)
+s=Path('work/4730_source_rank_controls.py').read_text().replace('work/4730_source_rank_unit_engine','work/4731_source_rank_gzip_unit_engine').replace('work/4730_control_','work/4731_control_').replace('4730_source_rank_controls.json','4731_source_rank_controls.json');Path('work/4731_source_rank_controls.py').write_text(s)

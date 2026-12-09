@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polyutils.py", line 231, in _parallel_dict_from_expr_if_gens
+    monom[indices[base]] = exp
+          ~~~~~~~^^^^^^
+KeyError: 1/(k**2 - k)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/7347_exact_closed_point_independent_control.py", line 20, in <module>
+    cols=[(10,{16:(k*k+t)/(k*(k-1)),256:(k-3)*(3*k-1)*(k+t)/t**2,4096:S.Rational(-3,7)}),(6000,{16:(k-5)*(k+t),256:(k*t+1)/(t-2)**2})];raw=encode(cols,1);Path('work/7347_exact_control_input.bin').write_bytes(raw);expected=hashlib.sha256(raw).hexdigest();prefix='work/7347_exact_control'
+                                                                                                                                           ^^^^^^^^^^^^^^
+  File "<string>", line 6, in encode
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 190, in __new__
+    return cls._from_expr(rep, opt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 319, in _from_expr
+    rep, opt = _dict_from_expr(rep, opt)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polyutils.py", line 388, in _dict_from_expr
+    rep, gens = _dict_from_expr_if_gens(expr, opt)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polyutils.py", line 327, in _dict_from_expr_if_gens
+    (poly,), gens = _parallel_dict_from_expr_if_gens((expr,), opt)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polyutils.py", line 236, in _parallel_dict_from_expr_if_gens
+    raise PolynomialError("%s contains an element of "
+sympy.polys.polyerrors.PolynomialError: 1/(k**2 - k) contains an element of the set of generators.

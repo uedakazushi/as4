@@ -1,0 +1,85 @@
+\subsection{三成分での零交差対合の排除と二次曲線}
+\label{subsec:minus-zero-rank-five-complement-three-entry}
+定理\ref{thm:minus-zero-rank-five-complement-flags}の記号を使う。
+ちょうど三つの混合対合が非零のとき、二対の線の順序と倍率を選び
+$(f,k,o,r)=(1,0,1,1)$ としてよい。自己対合零は既に排除したので $u\ne0$ とする。
+\begin{proposition}\label{prop:minus-zero-rank-five-complement-three-entry}
+この支持では $t=0$ の平坦化候補は存在しない。$R\ne-1$ では必ず $tu=1$ である。
+$tu=1$ のとき $H=R^2+1$, $L=(R-1)^2u^2-1$ と置けば $2\gamma u^2=H$ である。
+$H\ne0$ では
+\[
+ \beta=\frac{2(R-1)}{Ru^2}+
+ \frac{(R-1)^2+(R^2-R+1)/(Ru^2)}{\gamma u^2}
+\]
+となり、各 $R,u$ における全候補が次のアフィン曲線の点 $(b,g)$ と一対一に対応する。
+\[
+ q=u(R^2-1)(H^2b^2+4Lg^2)+H^3b+2H^2g=0.
+\]
+$R\ne-1$ ならその射影閉包は滑らかな二次曲線、$R=-1$ なら $b+g=0$ である。
+$H=0$ では $u^2=R/2$, $\gamma=0$ が必要である。ここで判定したのは平坦化であり、
+曲線上の全点の正則性は未決である。
+\end{proposition}
+\begin{proof}
+定理の二つの入力条件は
+\[
+ \gamma\bigl(\beta u^2-2(R-1)/R\bigr)=(R-1)^2+t^2+(R-1)^2t/(Ru),\qquad
+ t(R+1)(1-tu)=0 .
+\]
+$x_0=e_5$, $x_1=E^{-1}(h^{\mathsf T},s)^{\mathsf T}$,
+$x_{j+2}=E^{-1}E^{\mathsf T}x_j+E^{-1}Cx_{j+1}$ とし、
+$w_j=(x_j,x_{j+1})$ とする。不変等方グラフは全ての $w_j$ を含む。
+従って $M_3=x_0^{\mathsf T}E x_4-x_3^{\mathsf T}E x_1=0$。
+$\bar x_j$ を前四成分とし、$Y_j=(E x_{j+1})_{1:4}+vv^{\mathsf T}\bar x_j/u-hx_{j,5}$
+と書くと $S\bar x_j=Y_j$ である。
+
+$t=0$ では入力の第一式から $\gamma\ne0$。この式で $\beta$ を消し上の漸化式に入れると
+\[
+ M_3=4\frac{(\gamma u)^2-2R(R-1)\gamma-R^2(R-1)^2}{R^3u^2(R-1)}.
+\]
+$\lambda=\gamma u/[R(R-1)]$ と置けば
+$\gamma=R(R-1)(\lambda^2-1)/2$, $u=2\lambda/(\lambda^2-1)$,
+$\lambda\ne0,1,-1$。
+行 $(\bar x_j^{\mathsf T},Y_j^{\mathsf T})$, $j=1,2,3$ をこの順に並べ、
+零始まりの第 $0,2,3$ 列を主元とする。主元が零なら下で最初の非零行と交換し、
+主元を一にして同じ列の他行を消す。このとき各段の主元は順に
+\[
+ (R-1)(\lambda^2-1)/2,\quad
+ -\lambda(R-1)(\lambda^2-1)/2,\quad
+ -(R-1)^2(\lambda^2-1)^2/(2R^2).
+\]
+得た三行を $(e_j+\eta_j e_1,d_j)$ と書く（両部分を転置して表した）。
+$g=S_{11}$ とすれば $S_{1j}=d_{j,1}-\eta_jg$,
+$S_{ij}=d_{j,i}-\eta_j S_{i1}$。
+上の漸化式で得る $d_j,\eta_j$ を代入すると $S_{03}-S_{12}=-1/u$ となり矛盾する。
+
+$tu=1$ では第一式を使うと $M_3=(2\gamma u^2-H)^2/[R^3u^4(R-1)]$。
+$\gamma\ne0$ のときは $\beta$ を代入すればよい。$\gamma=0$ のときは
+$R(R-1)^2u^2+R^2-R+1=0$ であり、漸化式による $M_3$ と表示式の差の分子を
+この多項式で $u$ について割ると余りは零である。従って $H=0$ の場合の必要条件も従う。
+
+以下 $H\ne0$ とする。$X=[\bar x_1,\bar x_2]$, $Y=[Y_1,Y_2]$ とする。
+$X$ の下二行 $N$ は $\det N=-(R-1)H/(2R^2u^3)$ により可逆である。
+$Z'=X_{\rm top}N^{-1}$, $B'=YN^{-1}$ とすると、$SX=Y$ を満たす対称行列は
+\[
+ K=\begin{pmatrix}a&b\\b&g\end{pmatrix},\qquad
+ V=B'_{\rm top}-KZ',\qquad J'=B'_{\rm bot}-V^{\mathsf T}Z',\qquad
+ S=\begin{pmatrix}K&V\\V^{\mathsf T}&J'\end{pmatrix}.
+\]
+実際 $J'=J'^{\mathsf T}$ であり、$S_{03}-S_{12}=R(a-1/u+4gL/H^2)$。
+よって $a=1/u-4gL/H^2$ と定める。
+
+$U=[x_0,x_1,x_2]$, $U'=[x_1,x_2,x_3]$ と書く。
+末尾三行を添字 $*$ で表せば $c=U_*^{-1}x_{3,*}$ は $Uc=x_3$, $U'c=x_4$ を満たす。
+これは上の漸化式で両辺を順に展開して確認でき、$\det U_*=\det N$ である。
+従って $w_0,w_1,w_2$ は三次元不変空間 $W$ を張る。
+復元した対称行列 $A_0$ による $E^{-1}A_0$ のグラフ $\Lambda$ は等方で $W$ を含む。
+$P$ は可逆で反シンプレクティックだから $\Omega(\Lambda,P\Lambda)$ は
+$W$ 上の行と列で消える。残る二方向には前半の第 $0,1$ 標準ベクトルを持つ列を使える。
+$(A_0-C)E^{-1}A_0-E^{\mathsf T}$ のこの二行二列は代入により
+\[
+ \operatorname{diag}\left(\frac{4Lq}{u(R-1)H^4},\frac{q}{u(R-1)H^2}\right).
+\]
+これが零となる必要十分条件は $q=0$ であり、逆に各解は定理の不変等方グラフを与える。
+$b,g$ は $S$ の成分そのものなので復元は単射である。斉次化した $q$ の対称行列式は
+$-u^3(R-1)^3(R+1)H^6$。また $R=-1$ のときは直接 $q=8(b+g)$ となる。
+\end{proof}

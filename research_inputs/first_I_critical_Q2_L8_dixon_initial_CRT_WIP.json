@@ -1,0 +1,17 @@
+{
+  "status": "BOUNDED_CRITICAL_DIXON_STOP",
+  "error": "no native all-row success certificate within unchanged bounds",
+  "controls": [
+    {
+      "case": "positive_nonmonic_zero_theta",
+      "actual_returncode": 0,
+      "exact_expected_outcome": true
+    },
+    {
+      "case": "outside_original_row_changed",
+      "actual_returncode": 2,
+      "exact_expected_outcome": true
+    }
+  ],
+  "seconds": 4.124701587003074
+}

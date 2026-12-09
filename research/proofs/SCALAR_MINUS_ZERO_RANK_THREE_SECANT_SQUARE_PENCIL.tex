@@ -1,0 +1,46 @@
+\subsection{二平方の射影鉛筆の三次条件}
+\label{subsec:minus-one-square-secant-square-pencil}
+\begin{proposition}\label{prop:minus-one-square-secant-square-pencil}
+一平方方向で $N=\langle y^2,z^2\rangle$ とする。真正なら持ち上げを変えて
+\[
+ y^2=b[x,z]+d p,\qquad z^2=e[x,y]+f p,\quad be\ne0,\qquad
+ D_0=\begin{pmatrix}a&0&0\\0&B&-abe\\0&-abe&C\end{pmatrix},\quad a\ne0
+\]
+とできる。$D_0$ は $\delta$ の水平対称行列である。
+逆にこの表示では (OS) の三次階数は正確に二である。
+\end{proposition}
+\begin{proof}
+平方の持ち上げを $w^2=x l_w+r_w x+d_w p$ ($w=y,z$) とし、
+$l_y=\alpha y+b z$, $r_y=\beta y+b' z$, $l_z=e y+\gamma z$, $r_z=e' y+\eta z$ とする。
+三文字の重なりは $yyy,zzz$ で、その次の二文字 $W$ 成分は $xN,Nx$ を法として
+\[
+\begin{aligned}
+ T_y&=b xzy+(\beta-\alpha)yxy+b'zxy-b yxz-b'yzx,\\
+ T_z&=e xyz+(\eta-\gamma)zxz+e'yxz-e zxy-e'zyx .
+\end{aligned}
+\]
+$T_y=0$ または $T_z=0$ なら平方を持ち上げて第二の平方方向または平方零となる。
+また両者が非零で比例することはない。実際両端の四成分は相異なるのでその場合は
+$b,b',e,e'$ がすべて零となり、残る中央の二語も相異なる。
+従って $W$ 一文字以下の関係はなく、$Q_y,Q_z$ は独立である。
+$\delta x=a[y,z]+[x,l]$ で $a=0$ なら、中央 $xlx$ を消せない。
+$a\ne0$ として $Dx-xD$ の両端を $T_y,T_z$ の一次結合で消すには
+$b'=-b,e'=-e$, $be\ne0$ が必要であり、その結合は $T_y/b-T_z/e$ に決まる。
+中央 $yxy,zxz$ の比較で $\beta=\alpha,\eta=\gamma$ となる。
+$y,z$ にそれぞれ $-\alpha x,-\gamma x$ を足せば命題の二つの平方表示を得る。
+
+$Q_y,Q_z$ を課した環で $[x,D]=[[x,y],z]+[y,[x,z]]=0$ である。
+ゆえに $[\delta x,x]=0$ には $l=0$ が必要である。実際、一文字以下では
+$2xlx-pl-lp$ を $Q_y,Q_z$ は消せない。
+$D_0$ の残る二行二列を $\left(\begin{smallmatrix}B&J\\J&C\end{smallmatrix}\right)$ とし、
+$Y=y^2-dp$, $U=z^2-fp$ とおく。$Y=b[x,z],U=e[x,y]$ は $x$ と反交換する。
+平方を与える二関係の $\delta$ 像は順に
+\[
+             (J/e+ab)[U,y],\qquad (-J/b-ae)[Y,z].
+\]
+これは $\{D,z\}=[y,z^2]$, $\{D,y\}=[y^2,z]$ から従う。
+ここで $[U,y]=e(2yxy-xy^2-y^2x)$ は零でない。
+実際 $W$ 二文字で中央の $yxy$ は、規格化後の $T_y,T_z$ にも $xN,Nx$ にも無い。
+従って $J=-abe$ である。逆にその値ではこの二行と $[\delta x,x]$ は $Q_y,Q_z$ を課せば消え、
+$T_y,T_z$ の独立性から $Q_y,Q_z$ は独立のままである。よって三次条件の逆向きも従う。
+\end{proof}

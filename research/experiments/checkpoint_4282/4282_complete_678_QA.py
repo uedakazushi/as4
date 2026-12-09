@@ -1,0 +1,7 @@
+from pathlib import Path
+import json,datetime,shutil
+p=Path('research/STATE.json');d=json.loads(p.read_text());line=Path('.git/logs/refs/remotes/origin/main').read_text().splitlines()[-1].split('\t')[0];sha=line.split()[1];stamp=int(line.rsplit(' ',2)[1]);utc=datetime.datetime.fromtimestamp(stamp,datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ');d['last_checkpoint']['last_successful_push_at_utc']=utc;d['migration_status']['remote_push']='success_main_'+sha[:8]+'_verified_'+utc;d['last_checkpoint']['kind']='formal678_complete_all_PDFs';qa=' All3PDFs QA PASS:43/1221/1219 pages, refs/rerun0, authorsblank,hboxes0/3/3; newproofnotes1137/1138 visuallyinspected.'
+for key in ['summary']:d['last_checkpoint'][key]=d['last_checkpoint'][key].replace('PDF QA running.',qa)
+d['migration_status']['local_exact_verification']=d['migration_status']['local_exact_verification'].replace('PDF QA running.',qa);d['last_checkpoint']['next_action']=d['last_checkpoint']['next_action'].replace('Finish4278PDFQA/visual inspection ifpending. ','');p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n');out=Path('research/experiments/checkpoint_4282');out.mkdir(exist_ok=True)
+for name in ['4278_two_curve_values_PDF_QA.json','4278_two_curve_values_page_1137.png','4278_two_curve_values_page_1138.png','4282_complete_678_QA.py']:shutil.copy2(Path('work')/name,out/name)
+p=Path('research/HANDOFF.md');p.write_text(qa+'\n\n'+p.read_text())

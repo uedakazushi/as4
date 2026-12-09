@@ -1,0 +1,57 @@
+\begin{theorem}\label{thm:moduli-regular-unipotent-top}
+$J e_j=e_{j-1}$ ($0\le j\le3$, $e_{-1}=0$) を正則冪零導分とする。
+$J$ を持つ標準型 AS 代数の中山がスカラー $\eta I$ なら $\eta=1$ であり、
+四次トップの添字和最大の部分は $\bigwedge^4 V$ の生成元である。
+従って真の中山の単冪部が正則な全 AS 点は、この CY 源から
+命題\ref{prop:moduli-unipotent-regular-sources}の右 twist で復元される。
+\end{theorem}
+\begin{proof}
+トップを $w=\sum_{h}w_h$ と添字和で分ける。$\exp(tJ)$ はトップ直線上で自明に作用し、
+巡回固有値 $\epsilon$ は回転の向きに従って $-\eta$ またはその逆数である。
+各 $w_h$ は $J^{(4)}$ の核に入る。前命題の $\mathfrak{sl}_2$ 表示で、
+添字和 $h$ のウェイトは $12-2h$ である。最高ウェイトは非負なので $h\le6$。
+$w_6=0$ と仮定する。対 $23$ または $32$ が現れれば、巡回してこれを先頭に置く。
+残りの添字和は零なので、その二枠の縮約は $e_0^2$ を張り、$e_0^2\in R$ となる。
+すると $e_0^{\otimes5}$ は次数五の Koszul 空間に入り、大域次元四に反する。
+この二対が現れなければ $33$ も添字和から現れず、$e_0,e_1$ を消した後、
+全二次関係は $e_2^2$ の倍数となる。したがって $k\langle e_2,e_3\rangle/(e_2^2)$ が商となり、
+$e_3^2,e_2e_3$ の全ての積が線形独立なので多項式成長に反する。
+
+\paragraph{添字和六の決定}
+従って $w_6\ne0$ である。対角基底倍率とスカラー倍による極限なので、その平坦化は階数六以下である。その係数 $(w_6)_{0033}$ が非零なら、$00$ の縮約は $e_3\otimes e_3$ を張る。
+$w_6$ の像は $J\otimes I+I\otimes J$ で保たれ、この元が生成する Jordan 鎖は長さ七である。
+従って係数は零で、次の表から $\epsilon=-1$ の直線だけが残る。
+交代体積は $J$ で消え、この直線に入るのでこれが $w_6$ である。
+
+\[
+\begin{array}{c|ccc}
+\epsilon&1&-1&\pm i\\\hline
+\dim\{w_6\}&2&2&0\\
+(w_6)_{0033}=0\text{ を課した非零直線の平坦化階数}&9&6&-
+\end{array}
+\]
+表は添字和六の巡回軌道に $1,\epsilon,\epsilon^2,\ldots$ の係数を置き、
+一添字を一つ下げた語の係数和を零として得る。
+\path{code/verify_moduli_regular_unipotent_top.py} はこの線形計算を
+$\mathbb Q(i)$ 上で再現する。
+\end{proof}
+
+\begin{lemma}\label{lem:moduli-torus-minimal-polynomial-boundary}
+相異なる生成元重みが $r$ 個の非スカラートーラスによる固定 AS 通常像の飽和閉包を $X$ とする。
+任意の $R\in X$ に対し、射影安定化 Lie 環には、跡零の代表の最小多項式が
+次数 $r$ 以下となる非零元が存在する。
+特に射影安定化 Lie 環が正則冪零元 $J$ の張る直線ならば、その点は $r\le3$ の
+どの $X$ にも属さない。
+\end{lemma}
+\begin{proof}
+$\mathbb P(\mathfrak{sl}(V))$ と関係 Grassmann 多様体の積の中で
+\[
+ (D\otimes I+I\otimes D)R\subset R,\qquad
+ I\wedge D\wedge D^2\wedge\cdots\wedge D^r=0
+       \quad\text{in }\bigwedge^{r+1}\operatorname{End}(V)
+\]
+を課す。ともに $[D]$ について斉次な閉条件で、第二式は最小多項式の次数条件である。
+トーラスの無限小生成元から跡の四分の一のスカラーを引けば、異なる固有値は $r$ 個であり、
+その全共役もこの入射に入る。射影空間からの射影は固有なので像は $X$ を含む。
+正則冪零元の最小多項式は次数四なので最後の主張が従う。
+\end{proof}

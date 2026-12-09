@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "scope": "Every scalar +/-iI,c0 algebra with planar curvilinear length4 base excluded.",
+  "primitive_kernel_dimension": 18,
+  "distinct_nonzero_pfaffian_generators": 451,
+  "exact_cas_replays": [
+    {
+      "case": "v0v4one",
+      "singular_version": "4.4.1",
+      "script_sha256": "2e18bd0f97121c8201a78105052152cb05e50294e4100c09770e03b0202c88bd",
+      "script": "certificates/planar_curvilinear4_elimination/v0v4one.sing",
+      "substitutions": {
+        "0": "1",
+        "4": "1",
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "8": "0",
+        "9": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v0v11one",
+      "singular_version": "4.4.1",
+      "script_sha256": "005e1f722575c262e4d718d131cc153efb5346d305f18e2fb11f1f5da5049a41",
+      "script": "certificates/planar_curvilinear4_elimination/v0v11one.sing",
+      "substitutions": {
+        "0": "1",
+        "11": "1",
+        "4": "0",
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "8": "0",
+        "12": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v0only",
+      "singular_version": "4.4.1",
+      "script_sha256": "78469cbdd91cc0ad4df8110feadd05941a39ef6ab66d81b4a3367e16f4ed4d55",
+      "script": "certificates/planar_curvilinear4_elimination/v0only.sing",
+      "substitutions": {
+        "0": "1",
+        "4": "0",
+        "11": "0",
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "8": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v0zero_v1one",
+      "singular_version": "4.4.1",
+      "script_sha256": "0436655b18735a822109cb03ed0e5e6cc42d33102f2bfeef624898edf968febe",
+      "script": "certificates/planar_curvilinear4_elimination/v0zero_v1one.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "1",
+        "2": "0",
+        "5": "0",
+        "3": "0",
+        "8": "0",
+        "14": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v0v1zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "7d39c10300823ea422f6f259b0aab61542838ea10ad53d7b591a9cb698213883",
+      "script": "certificates/planar_curvilinear4_elimination/v0v1zero.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0"
+      },
+      "unit": false,
+      "targets": [
+        "v11",
+        "v2**2 - 4*v2*v4 + 4*v4**2"
+      ]
+    },
+    {
+      "case": "v4one_base",
+      "singular_version": "4.4.1",
+      "script_sha256": "b16c76ee323f84ed9257c66819a1ee87b647d2851098cdc00c98d251524a47d4",
+      "script": "certificates/planar_curvilinear4_elimination/v4one_base.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "11": "0",
+        "4": "1",
+        "2": "2",
+        "5": "0",
+        "6": "0"
+      },
+      "unit": false,
+      "targets": [
+        "2*v13 + v3"
+      ]
+    },
+    {
+      "case": "v4one_normal",
+      "singular_version": "4.4.1",
+      "script_sha256": "61281adbc30599c1a55847f915ac0739ccccd292ee88833d9802ce0e6b585b72",
+      "script": "certificates/planar_curvilinear4_elimination/v4one_normal.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "11": "0",
+        "4": "1",
+        "2": "2",
+        "5": "0",
+        "6": "0",
+        "13": "0",
+        "3": "0",
+        "7": "0",
+        "14": "0"
+      },
+      "unit": false,
+      "targets": [
+        "v8",
+        "v9",
+        "v10",
+        "v12",
+        "v16",
+        "v17",
+        "2*h*v15 + 1"
+      ]
+    },
+    {
+      "case": "zero_rhoone",
+      "singular_version": "4.4.1",
+      "script_sha256": "6f639ba6898b243fbfca59a5e55654e6c4ac9d20fc6c4481db98dbc686c2c504",
+      "script": "certificates/planar_curvilinear4_elimination/zero_rhoone.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "2": "0",
+        "4": "0",
+        "11": "0",
+        "12": "v8/2 - 1"
+      },
+      "unit": false,
+      "targets": [
+        "v5",
+        "v8**2 - 4*v8 + 2"
+      ]
+    },
+    {
+      "case": "zero_final",
+      "singular_version": "4.4.1",
+      "script_sha256": "aaa4a3d8a6300ae23f6b3d33892d9100a15ff3d775aa1238c6f144538acf9926",
+      "script": "certificates/planar_curvilinear4_elimination/zero_final.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "2": "0",
+        "4": "0",
+        "11": "0",
+        "12": "v8/2 - 1",
+        "5": "0",
+        "3": "1",
+        "6": "1",
+        "9": "0",
+        "10": "0",
+        "14": "0",
+        "15": "0",
+        "7": "0"
+      },
+      "unit": false,
+      "targets": [
+        "v13",
+        "v16",
+        "2*h + v8 - 4",
+        "v8**2 - 4*v8 + 2"
+      ]
+    }
+  ],
+  "cubic_obstructions": [
+    "Canonicalpoint v2=2,v4=v15=1,otherzero hasA3=22.",
+    "Both roots x=2+/-sqrt2 and allbeta have functionfieldrank42,soA3>=22."
+  ],
+  "limitations": [
+    "Exact elimination depends on Singular4.4.1 replay,not expanded multipliers.",
+    "Other degeneratefinite,empty,andpositivebase geometries,independent audit,novelty search,andglobal classification remain open."
+  ]
+}

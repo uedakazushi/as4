@@ -1,0 +1,29 @@
+{
+  "status": "PASS_POLYNOMIAL_SOURCE_MONOMIAL_SHIFT_ACTUAL_AUTOMATIC_COMPLETION_ALL_VALUES_SYMPY_ENTIRE_PARENT_RAW_INVERSE_AND_NONUNIT_DESTINATION_REJECTION",
+  "fixtures": [
+    {
+      "fixture": "unit_product",
+      "all_values_Sympy_verified": true,
+      "full_parent_raw_bytes_restored": true,
+      "weights": {
+        "10": "k/((k - 1)*(k + 1))",
+        "11": "-1/((k - 1)*(k + 1))"
+      },
+      "nonunit_other_used": false,
+      "source_span_destination_known_unit": true
+    },
+    {
+      "fixture": "nonunit_other",
+      "all_values_Sympy_verified": true,
+      "full_parent_raw_bytes_restored": true,
+      "weights": {
+        "11": "-k - tau",
+        "10": "1"
+      },
+      "nonunit_other_used": true,
+      "source_span_destination_known_unit": true
+    }
+  ],
+  "nonunit_destination_rejected_despite_actual_unit_row_combination": true,
+  "scope": "Small independent controls. Real large matrix execution not yet run."
+}

@@ -1,0 +1,93 @@
+{
+  "status": "PASS_OTHER_S_PZERO_MINUSDELTA_DEGENERATE_TOP_AND_COMPLETE_FINITE_PROJECTION_CURVE_AS_CRITERION",
+  "input_sha256": "bba65cdfc1526cee5c90f0c4fddae62bddd7a3d22d0b4fbfface72414254ae40",
+  "scope": "The explicit primitive other-s candidate curve over all finite coefficient projections u in k*: AS iff u not in {delta,-delta,delta^2}. At u=-delta the two candidate tops have exact ranks (3,4,3,1), with explicit first-flattening kernel. This excludes only these candidate tops, not all AS candidates at that projection.",
+  "fresh_boundary_rank_verification": {
+    "status": "PASS_OTHER_S_PZERO_MINUSDELTA_TOP_DEGENERATE_EXACT_RANKS_3_4_3_1",
+    "both_z_branches": [
+      {
+        "z_sign": 1,
+        "exact_flattening_ranks": [
+          3,
+          4,
+          3,
+          1
+        ],
+        "first_flattening_kernel": [
+          "-sign*i",
+          "-delta",
+          "-sign*i",
+          "1"
+        ],
+        "first_pivot_columns": [
+          0,
+          1,
+          2
+        ],
+        "second_pivot_columns": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "third_pivot_columns": [
+          0,
+          1,
+          2
+        ],
+        "all256_primitive_coefficients_regular_and_specialized_exactly": true,
+        "all_r_and_Gaussian_conjugates_follow_from_exact_field_identities": true
+      },
+      {
+        "z_sign": -1,
+        "exact_flattening_ranks": [
+          3,
+          4,
+          3,
+          1
+        ],
+        "first_flattening_kernel": [
+          "-sign*i",
+          "-delta",
+          "-sign*i",
+          "1"
+        ],
+        "first_pivot_columns": [
+          0,
+          1,
+          2
+        ],
+        "second_pivot_columns": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "third_pivot_columns": [
+          0,
+          1,
+          2
+        ],
+        "all256_primitive_coefficients_regular_and_specialized_exactly": true,
+        "all_r_and_Gaussian_conjugates_follow_from_exact_field_identities": true
+      }
+    ],
+    "scope": "Only this explicit candidate top tensor; the same projection has other AS candidates.",
+    "seconds": 7.944486305001192
+  },
+  "finite_projection_domain": "u in k*",
+  "AS_iff": "u not in {delta,-delta,delta^2}",
+  "Pzero_u_minusdelta_has_AS_candidates_from_other_families": true,
+  "all_closed_original_candidate_exhaustion": false,
+  "infinite_projection_boundaries_classified": false,
+  "full_AS4_classification": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Infinite coefficient-projection boundaries u=0,infinity are not classified.",
+    "Full closed original candidate exhaustion and third component remain open.",
+    "Full AS4 classification, independent audit and novelty remain open."
+  ],
+  "seconds": 44.28959304798627
+}

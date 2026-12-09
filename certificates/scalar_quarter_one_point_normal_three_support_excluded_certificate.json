@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Reduced one-point,c1 scalar Nakayama +/-i,syzygy support dimension3,commutator plane equal to gradient plane of im(SS).",
+  "low_affine_shape": [
+    175,
+    39
+  ],
+  "low_affine_dimension": 19,
+  "necessary_linear_Schur_constraints": 4,
+  "high_affine_shape": [
+    81,
+    18
+  ],
+  "high_constraint_minor": "16 + 16*I",
+  "high_solution_unique_for_all_15_parameters": true,
+  "forced_coefficients": [
+    "[a²]F1=0",
+    "[a²]F2=0"
+  ],
+  "conclusion": "A second distinct base point is forced, so the entire normal configuration is excluded.",
+  "limitations": [
+    "The contains/general configurations and support dimension4 remain; independent audit,novelty and global classification incomplete."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "status": "PASS_POINT_CHART_EXCEPTION_COMPLETE_ALL_T_ROOTS_BOTH_NAK_SIGNS",
+  "scope": "Entire firstI x=y=0,t4\u22124t2+9=0 both scalarNak signs, allfourparameterroots, twoASclasses/fixedu/sign",
+  "input_sha256": "b665032835773dc33b4448577a6d860d5cc415a730ad39a2d92917e210b72209",
+  "fresh_exact_closed_branch_certificates": [
+    {
+      "branch": 0,
+      "status": "PASS_EXACT_POINT_CHART_EXCEPTION_FIXED_BRANCH_KOSZUL",
+      "norm_count": 197,
+      "original_cyclic256": true,
+      "opposite_R_wordtranspose": true,
+      "Pfactor_identity": true,
+      "completeclass_z": "1-2*i*sqrt5/5",
+      "literal_data": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_axis_point_chart_exception_complete_branch0_literal.json.gz",
+      "literal_sha256": "2b4b25cf43c66ccb589e16ebd359cecb4db81d2eaca6202c2032fb4bb80da34d",
+      "seconds": 9.391479158977745
+    },
+    {
+      "branch": 1,
+      "status": "PASS_EXACT_POINT_CHART_EXCEPTION_FIXED_BRANCH_KOSZUL",
+      "norm_count": 197,
+      "original_cyclic256": true,
+      "opposite_R_wordtranspose": true,
+      "Pfactor_identity": true,
+      "completeclass_z": "(-7+i*sqrt5)/2",
+      "literal_data": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_t_axis_point_chart_exception_complete_branch1_literal.json.gz",
+      "literal_sha256": "0be7d87ee0aee86967ba459cfbca0f337ff2e9706ed3cde8a891d87f3ddaf0a5",
+      "seconds": 24.91292152099777
+    }
+  ],
+  "strict_QQquartic_Pone_length": 36,
+  "projective_original_candidates": 12,
+  "projective_candidate_scheme_reduced": true,
+  "all_twelve_Koszul_AS": true,
+  "iso_classes_per_u_per_Nak_sign": 2,
+  "total_stratum_AS_iso_classes": 8,
+  "graded_automorphism_group": "Gm",
+  "u_sign_covered_by_sqrt5_Galois_at_fixed_i": true,
+  "t_sign_covered_by_sqrt2_Galois": true,
+  "both_U_signs_by_reflection": true,
+  "both_Nak_signs_by_opposite_at_fixed_parameters": true,
+  "all_closed_t_axis_AS_classification_complete": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 37.499754182994366
+}

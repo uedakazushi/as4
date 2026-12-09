@@ -1,0 +1,89 @@
+\clearpage
+\section{星型対称射影の全係数排除}
+\label{sec:scalar-quarter-star-support-exclusion}
+\begin{theorem}\label{thm:scalar-quarter-star-support-exclusion}
+中山自己同型が $\nu=\pm iI$、実交換子次元が一である対象において、
+五次元対称射影が次の星型表示となることはない。
+\[
+ U=\langle ac-ab,\ ad-ab,\ bc,\ bd,\ cd\rangle,
+ \qquad h=(1,1,1,0,0,0).
+ \tag{QST1}
+\]
+従って四独立共通点による十支持のうち、星型支持は全係数で排除される。
+\end{theorem}
+
+\begin{proof}
+$\nu=iI$ を扱えば、負符号は係数共役で従う。
+完全な巡回核の表示で、(QST1)の係数空間は十次元である。
+対称五方向と交換子六方向の順でトップ行列を $B_0(t)$ とし、
+$D=\operatorname{diag}(I_5,-iI_6)$ による合同変換を施す。
+各係数 $t_j$ を必要に応じて非零定数 $i$ で換えれば、
+$DB_0D$ の全成分を有理数係数にできる。
+この実係数表示から対称ブロックの上三角十成分への線形写像の行列式は
+\[
+ -\frac{1048576}{3}\ne0
+ \tag{QST2}
+\]
+である。従って全解を一意に $C(u)$ と書き直し、その対称ブロック $S$ を
+\[
+ (S_{01},S_{02},S_{03},S_{04},S_{12},S_{13},S_{14},S_{23},S_{24},S_{34})
+  =(u_0,u_1,\ldots,u_9)
+ \tag{QST3}
+\]
+とできる。検証器は既述の完全な十係数核からこの変換を再構成し、
+可逆性と全巡回式を確認する。係数の特殊値は除外していない。
+
+$T=C[0{:}5,5{:}11]$ とし、$S$ の四次主 Pfaffian に交代符号を付けた
+根基列を $r$、六つの三次式を $H=r^TT$ とする。
+全八次主 Pfaffian と $H_j$ を非零有理定数で原始化したものを
+$P_J,\widehat H_j$ と記す。
+特に
+\[
+ \widehat H_5=-u_0u_8u_9+u_2u_6u_8-u_3u_4u_9-u_3u_6u_7.
+ \tag{QST4}
+\]
+次の二つの普遍恒等式を用いる。
+\[
+ \widehat H_0^{\,2}=\sum_{|J|=8}q_J P_J,
+ \qquad
+ \widehat H_5^{\,3}=\sum_{|J|=8}v_J P_J,
+ \quad
+ q_J\in\mathbb Q[u]_2,\quad v_J\in\mathbb Q[u]_5.
+ \tag{QST5}
+\]
+全 $165$ 個ずつの係数は入力証明書に保存されている。
+検証器は $C$、全 Pfaffian、全三次式を再生成し、(QST5)を
+多項式環 $\mathbb Q[u_0,\ldots,u_9]$ の等式として直接確認する。
+二乗だけで全成分の消滅を主張するのではなく、第二式では三乗を用いる。
+
+$a$ を固定し $b,c,d$ を置換する群 $S_3$ は(QST1)を保つ。
+対応する可逆係数変換を $u\mapsto\kappa u$ と書くと、
+以下の等式が成り立つ。置換欄は $(a,b,c,d)$ の像を表す。
+\[
+\begin{array}{c|cc}
+ \kappa & \widehat H_0(\kappa u)&\widehat H_5(\kappa u)\\\hline
+ (a,b,c,d)&\widehat H_0&\widehat H_5\\
+ (a,c,b,d)&\widehat H_1&\widehat H_4\\
+ (a,c,d,b)&\widehat H_2&\widehat H_3
+\end{array}
+ \tag{QST6}
+\]
+各変換で $C(\kappa u)=PC(u)P^T$ と(QST6)を直接検証する。
+従って $\operatorname{rank}C\le6$ なら全 $P_J=0$ となり、
+(QST5)から $\widehat H_0=\widehat H_5=0$、(QST6)から全 $H_j=0$ を得る。
+
+正則な $c=1$ の対象では対称ブロックの階数は四である。
+よって $r\ne0$ であり、$r^TS=0$ と $r^TT=0$ は
+$C$ の最初の五行が線形従属であることを意味する。
+これは実際の対称射影が五次元であることに反する。
+以上により星型支持の全係数が排除される。
+\end{proof}
+
+検証器と恒等式の入力証明書は次である。
+\begin{quote}\small\ttfamily
+verify\_scalar\_quarter\_star\_support\_exclusion.py\par
+scalar\_quarter\_star\_support\_witness.json
+\end{quote}
+星型以外の未分類支持、一般六辺の残余係数、他の基点配置および全体分類は残る。
+本節の独立監査と新規性の調査も未完了である。
+\par

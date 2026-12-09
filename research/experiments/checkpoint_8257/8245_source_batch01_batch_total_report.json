@@ -1,0 +1,21 @@
+{
+  "status": "PASS_SUMMED_PROTECTED_BATCH_COST_FROM_ALL_EXACT_CANONICAL_SOURCE_COLUMN_PREVIEWS_NO_ACTUAL_MATRIX_OPERATION",
+  "input_raw_sha256": "15a977ae65eafa5dd2cd34912edb8b584312d682ebe8e984916a31e64cf2e86f",
+  "input_ops_raw_sha256": "a53d2a52c48b251974b9726cb60cc2e6f1c2ef74185a79b644a8cf5c23c5887c",
+  "accepted_ops_raw_sha256": "a53d2a52c48b251974b9726cb60cc2e6f1c2ef74185a79b644a8cf5c23c5887c",
+  "candidate_sources": 4,
+  "accepted_sources": 4,
+  "input_NN": 16802681,
+  "predicted_output_NN": 16717423,
+  "input_RAW_bytes": 1351187436,
+  "predicted_output_RAW_bytes": 1344865048,
+  "all_changed_actual_source_ZZ": 528,
+  "targets_unchanged": true,
+  "all_input_bytes_reencoded_canonically_and_SHA_compared": true,
+  "seconds": 37.0704,
+  "selection_rule": "Batch total NN and RAW decrease; individual columns may grow",
+  "all_columns_evaluated_by_original_preview": true,
+  "original_individual_preview": "work/8245_source_batch01_individual_preview_report.json",
+  "original_literal_subset_certificate": "work/8245_source_batch01_independent_certificate.json",
+  "combined_G_cost_uses_partial_heuristic_only": true
+}

@@ -1,0 +1,69 @@
+RAW_D0_MODULE_RESUME 632 43 964 12.814452138001798
+PENDING_FULLY_REDUCED 408 6865 12.885740720012109
+PENDING_FULLY_REDUCED 451 6865 12.92960615400807
+PENDING_FULLY_REDUCED 18 6865 12.971089408005355
+PENDING_FULLY_REDUCED 177 6865 13.008770797008765
+PENDING_FULLY_REDUCED 420 6865 13.046330476005096
+PENDING_FULLY_REDUCED 240 6865 13.085801339999307
+PENDING_FULLY_REDUCED 155 6865 13.123737801011885
+PENDING_FULLY_REDUCED 313 6865 13.163829189012176
+PENDING_FULLY_REDUCED 23 6865 13.205632534998585
+PENDING_FULLY_REDUCED 317 6865 13.245599159010453
+PENDING_FULLY_REDUCED 449 6865 13.282834680998349
+PENDING_FULLY_REDUCED 237 6865 13.320555334008532
+PENDING_FULLY_REDUCED 156 6865 13.363549660003628
+PENDING_FULLY_REDUCED 286 6865 13.405783381007495
+PENDING_FULLY_REDUCED 403 6865 13.45969806201174
+PENDING_FULLY_REDUCED 404 6865 13.499015818000771
+PENDING_FULLY_REDUCED 151 6865 13.53516963700531
+PENDING_FULLY_REDUCED 405 6865 13.576418170006946
+PENDING_FULLY_REDUCED 365 6865 13.61479589001101
+PENDING_FULLY_REDUCED 311 6865 13.656601218011929
+PENDING_FULLY_REDUCED 484 6865 13.696275567010161
+PENDING_FULLY_REDUCED 59 6865 13.743782053003088
+PENDING_FULLY_REDUCED 382 6865 13.790118101009284
+PENDING_FULLY_REDUCED 261 6865 13.826666726003168
+PENDING_FULLY_REDUCED 946 7034 13.861590744010755
+PENDING_FULLY_REDUCED 947 7034 13.901849508009036
+PENDING_FULLY_REDUCED 949 6865 13.938417652010685
+PENDING_FULLY_REDUCED 950 6865 13.98609647800913
+PENDING_FULLY_REDUCED 60 6865 14.026668634003727
+PENDING_FULLY_REDUCED 97 7034 14.065436942008091
+PENDING_FULLY_REDUCED 465 6865 14.099177112002508
+PENDING_FULLY_REDUCED 262 6865 14.140909196008579
+PENDING_FULLY_REDUCED 179 6865 14.17867374701018
+PENDING_FULLY_REDUCED 293 6865 14.217745843008743
+PENDING_FULLY_REDUCED 321 6865 14.254022793000331
+PENDING_FULLY_REDUCED 448 6865 14.289745736008626
+PENDING_FULLY_REDUCED 120 6865 14.329638914001407
+PENDING_FULLY_REDUCED 429 6865 14.364941639010794
+PENDING_FULLY_REDUCED 260 6865 14.407712017011363
+PENDING_FULLY_REDUCED 960 7034 14.454035108006792
+PENDING_FULLY_REDUCED 961 7034 14.499694534009905
+PENDING_FULLY_REDUCED 962 7034 14.539548213011585
+PENDING_FULLY_REDUCED 963 7034 14.58262719400227
+SMALL_FIELD_GF_SELECTION 14 [0, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] 25.75873401699937
+Traceback (most recent call last):
+  File "/workspace/as4/work/3054_D0_small_field_solve.py", line 29, in <module>
+    lines=['ring r=(0,xi),(z),(c,dp);','option(noredSB);option(noredTail);short=0;','module M='+',\n'.join(smallvector(p)for p,den in ss)+';','module T='+',\n'.join(smallvector(p)for p,den in tt)+';','print("SMALL14_INPUT");matrix U;module G=liftstd(M,U);print("SMALL14_LIFTSTD");matrix V=lift(G,T);matrix W=U*V;module CHECK=M*W-T;print("PROJECTED_IDENTITY");print(size(CHECK));','for(int i=1;i<=nrows(W);i++){for(int j=1;j<=ncols(W);j++){print("WEIGHT_"+string(i)+"_"+string(j));print(W[i,j]);}}','quit;'];out=Path('work/3054_D0_small_field_solve.sing');out.write_text('\n'.join(lines)+'\n');metadata={'status':'GF_SELECTED_EXACT_14x14_FIELD_SYSTEM_NOT_FULL_TARGET_PROOF','rank':rank,'row_indices':inds,'compact_monomial_indices':cols,'compact_monomials':[list(m)for m in cmons],'source_integer_denominators':[str(den)for _,den in ss],'target_integer_denominators':[str(den)for _,den in tt],'input_bytes':out.stat().st_size,'basis632':True};Path('work/3054_D0_small_field_solve.json').write_text(json.dumps(metadata,indent=2)+'\n')
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

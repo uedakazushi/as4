@@ -1,0 +1,23 @@
+COVER_FLAT 1 4
+COVER_FLAT 2 6
+COVER_FLAT 3 4
+COVER_FLAT 4 1
+COVER_IDEAL 58
+COVER_IDEAL 30
+COVER_IDEAL 46
+COVER_IDEAL 31
+COVER_IDEAL 39
+Traceback (most recent call last):
+  File "/workspace/as4/work/1141_lambda2_quadratic_cover_filtration.py", line 7, in <module>
+    ell=lambda tt:s.Matrix([h+tt,(1+s.I)*(-4*n+2*tt+2-s.I)/(4*n-3),-1+s.I,1]);mm=lambda tt:s.Matrix([h-s.I*tt,(-1-s.I)*(-4*s.I*n+2*tt-1+2*s.I)/(4*n-3),-1-s.I,1]);points=[s.eye(4)[:,j]for j in range(3)]+[ell(-t),mm(-t),mm(t),ell(t)];subsets={1:(0,),2:(1,),39:(0,5,6),10:(0,3),13:(0,6),46:(1,4,6),16:(1,4),17:(1,5),58:(0,1,2,3),30:(0,1,3),31:(0,1,4)};spaces={0:s.zeros(0,4)}|{j:s.Matrix.vstack(*[points[k].T for k in subset])for j,subset in subsets.items()};r=json.loads(Path('work/1132_lambda2_general_linear_filtration_report.json').read_text());table={int(j):tuple(e)for j,e in r['filtration'].items()};vals={int(j):s.sympify(co,locals={'n':n})for j,co in json.loads(Path('research_inputs/scalar_quarter_finite_three_simple_lambda2_main_candidates.json').read_text())[0].items()};C=D['matrix'].subs({var:vals.get(j,0)for j,var in enumerate(D['symbols'])});W=(D['frame']*C*D['frame'].T).applyfunc(s.expand);report=certify_quadratic_cover_filtration(list(W),n,t,L,spaces,points,table,r['full'],G);Path('work/1141_lambda2_quadratic_cover_filtration_report.json').write_text(json.dumps(report,indent=2,default=str)+'\n');print('ALL_M_PARAMETER_COVER_FILTRATION_PASS',flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_quadratic_cover_filtration.py", line 70, in certify_quadratic_cover_filtration
+    S=SS[j];assert basis(S)[0].shape[0]==S.shape[0];ideal={0:DM.zeros((0,1),F)}
+                   ^^^^^^^^
+  File "/workspace/as4/code/apolar_quadratic_cover_filtration.py", line 51, in basis
+    pivot=extract(B,range(B.shape[0]),cols);check_unit(pivot.det());assert(M-extract(M,range(M.shape[0]),cols)*inv(pivot)*B).is_zero_matrix
+                                            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/apolar_quadratic_cover_filtration.py", line 36, in check_unit
+    nn=norm(co);assert nn and unit_poly(nn.numer)and unit_poly(nn.denom),('Nonunit pivot norm',str(s.factor(K.to_sympy(nn))));norms.append(nn)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('Nonunit pivot norm', '2*I*(n*(4 - 4*I) - 1 + 2*I)/(4*n - 3)')

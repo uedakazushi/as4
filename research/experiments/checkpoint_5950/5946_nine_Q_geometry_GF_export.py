@@ -1,0 +1,4 @@
+from pathlib import Path
+import json
+from flint import fmpq_mpoly_ctx,fmpq_mpoly
+m=json.load(open('work/5889_double_surface_conditional_model.json'));ctx=fmpq_mpoly_ctx.get(tuple('w'+str(i)for i in range(9))+('k','tau'));sc=fmpq_mpoly_ctx.get(tuple('w'+str(i)for i in range(9)));W=list(sc.gens());ss=W+[sc.constant(8),sc.constant(9)];Q=[fmpq_mpoly(p,ctx).compose(*ss)for p in m['quadrics']];P=fmpq_mpoly(m['P'],ctx).compose(*ss);text='ring R=1009,(zz,'+','.join('w'+str(i)for i in range(9))+'),dp;\noption(redSB);\nideal I='+',\n'.join(str(p)for p in Q)+';\npoly P='+str(P)+';\nideal J=I,1-zz*P;\nprint("NINE_Q_LOADED");\nideal G=slimgb(J);\nprint("NINE_Q_PUNIT_GB");size(G);dim(G);\nideal H=eliminate(G,zz);\nprint("NINE_Q_HOMOGENEOUS");size(H);H;\nLIB "primdec.lib";\nlist A=minAssGTZ(H);\nprint("NINE_Q_PRIMES");size(A);A;\nquit;\n';Path('work/5946_nine_Q_geometry_GF.sing').write_text(text)

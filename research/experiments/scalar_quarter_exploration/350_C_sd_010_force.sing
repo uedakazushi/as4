@@ -1,0 +1,3 @@
+< "work/350_C_sd_010_data.sing";
+ideal G=std(I);ideal T=H[1],H[4],H[5],H[6],H[3],xi2*H[2],xi4*H[2],xi6*H[2];int j,e;poly h;ideal Pow;for(j=1;j<=8;j++){h=T[j];for(e=1;e<=6;e++){if(reduce(h,G)==0){print("NIL "+string(j)+" "+string(e));Pow[j]=T[j]^e;break;}h=reduce(h*T[j],G);}if(e==7){print("FAIL");quit;}}
+matrix W=lift(I,Pow);ideal D=matrix(I)*W-matrix(Pow);if(size(D)>0){print("FAIL_ID");quit;}int k;for(j=1;j<=nrows(W);j++){for(k=1;k<=ncols(W);k++){if(W[j,k]!=0){write("work/350_C_sd_010_force_witness.txt",string(j)+"|"+string(k)+"|"+string(W[j,k]));}}}print("LIFT_PASS");quit;

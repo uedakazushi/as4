@@ -1,0 +1,39 @@
+{
+  "case": "binomial_chi0_tau0",
+  "singular_version": "4.4.1",
+  "script_sha256": "ae39346f12a62dc5b2b5bd2917399f237121c8453cfd8b7b1e07c8d6bfca3383",
+  "script": "certificates/scalar_quarter_Kronecker_samples_discovery/binomial_chi0_tau0.sing",
+  "computed_unit": false,
+  "GB": "\nv5*v10-v1*v11,\nv9,\nv8,\nv7,\nv4,\n66532133*v3-16826758*v4,\nv2,\n2*v1^2*v6*v11^2*h-v6*v10+v1*v11+v5*v11,\n2*v1^2*v5*v6*v11*h+v1*v5+v5^2-v1*v6,\nv0*v6*v10-v0*v1*v11-v0*v5*v11-v1*v5*v11,\nv0*v1*v5+v0*v5^2+v1*v5^2-v0*v1*v6,\n2*v0*v1*v11*h+2*v0*v5*v11*h+2*v1*v5*v11*h-1,\n2*v0*v5*v6*v11*h+2*v1*v5*v6*v11*h+v5-v6\n",
+  "primitive_quartic_count": 493,
+  "unit": false,
+  "substitutions": {},
+  "necessary_targets": [],
+  "chi": 0,
+  "tau": 0,
+  "quadrics": [
+    "a**2",
+    "b**2",
+    "a*c - a*d",
+    "a*c - b*c",
+    "-b*d",
+    "c*d"
+  ],
+  "kernel_dimension": 12,
+  "free_rows": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    13,
+    14,
+    20,
+    30,
+    31,
+    38
+  ],
+  "SS": "(2*v0*v1*v11 + 2*v0*v10*v6 + 2*v0*v11*v2 + 2*v0*v11*v5 - 2*v0*v7*v9 + 2*v1*v11*v5 + v1*v3**2 + 2*v1*v3*v4 + 2*v1*v3*v7 + 2*v1*v3*v8 + 2*v1*v4*v7 + v1*v7**2 + 2*v1*v7*v8 - 2*v10*v2*v5 + v2*v3**2 + 2*v2*v3*v4 + 2*v2*v3*v8 + 2*v2*v4*v7 + v3**2*v5 + v3**2*v6 + 2*v3*v4*v5 - 2*v3*v4*v6 + v3*v5*v7 + 2*v3*v5*v8 + 2*v3*v5*v9)/2",
+  "scope": "Onlythisfixedbinomialprojectionorbit;globalparameterconclusionnotyetclaimed."
+}

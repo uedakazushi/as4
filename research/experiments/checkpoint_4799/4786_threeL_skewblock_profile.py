@@ -1,0 +1,7 @@
+from pathlib import Path
+import json,itertools
+from flint import fmpq_mpoly_ctx,fmpq_mpoly,nmod_mat
+src=Path('work/4774_actual_three_linear_section_probe.py').read_text().split("inp=json.load")[0];env={'__file__':str(Path('work/4774_actual_three_linear_section_probe.py').resolve())};exec(compile(src,'true_B_profile','exec'),env);BB=env['B'];p=env['p'];r=json.load(open('work/4755_universal_skew_block.json'));ctx=fmpq_mpoly_ctx.get(('h','y','t'));root=450;assert (root**3-3*root**2+2*root-1)%p==0
+def ev(s):return sum(int(c.numerator)*pow(int(c.denominator),-1,p)*pow(root,e[0],p)*3**e[1]*7**e[2] for e,c in fmpq_mpoly(s,ctx).to_dict().items())%p
+pairs=list(itertools.combinations(range(5),2));A=nmod_mat([[ev(r['coefficient_matrices'][k][i][j]) for k in range(12)] for i,j in pairs],p);T=A*BB;print('TRUE_3L_SINGLE_CUBIC_BLOCK_SUPPORT_RANK',int(T.rank()),'original',int(A.rank()),flush=True);R,rk=T.transpose().rref();pick=[next(j for j in range(10) if R[i,j]) for i in range(int(rk))];print('INDEPENDENT_ENTRY_PAIRS',[pairs[j] for j in pick]);print('ENTRY_FORMS',[[int(T[i,j]) for j in range(9)] for i in range(10)])
+Path('work/4786_threeL_skewblock_profile.json').write_text(json.dumps({'status':'GF_ONLY_TRUE_THREEL_SINGLE_SKEW5_SUPPORT_PROFILE','prime':p,'point':[2,3,7],'h':root,'entry_pair_order':pairs,'rank':int(T.rank()),'coefficient_rows':[[int(T[i,j]) for j in range(9)] for i in range(10)]},indent=2)+'\n')

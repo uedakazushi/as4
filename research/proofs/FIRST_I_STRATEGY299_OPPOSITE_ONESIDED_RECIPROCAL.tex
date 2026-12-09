@@ -1,0 +1,44 @@
+\subsection{相反親での反対向き片側零積の排除と片側全域の次元}
+\label{subsec:first-i-strategy299-opposite-onesided-reciprocal}
+$k^2=-1$, $j=-k$ なら $Aa=1$ は元 AS 上で起こらない。
+従って一方の積が零となる冪零親を持つ非例外対角域では $Aa\ne1$ であり、
+両親と全位相を含む標識つき候補の次元は高々一である。
+
+共役により $k=i$, $j=-i$ とする。$Aa=1$ の下で
+節\ref{subsec:first-i-unrestricted-reciprocal-scales-empty}の
+$r,s,D,\eta,f,g,W=g-f,t=(Ac-uC)/(r+1)$ を使う。
+$s=r(\eta-r)/(r\eta-1)$ で、
+\[
+ \eta=\frac{(1+i)D^2+(-1+i)D}{D^3-1},\qquad
+ f=-1-\frac{\beta_k\eta}{D\eta+\beta_k-1},
+ \qquad g=-1-\frac{\beta_j\eta}{\eta/D+\beta_j-1},
+ \qquad \beta_z=\frac{2z}{z^2-1}.
+\]
+$\eta$ の分子・分母は互いに素であり、相反式より分母は元点で単元である。
+残りの復元、単元、二行小行列式の取り方は
+節\ref{subsec:first-i-ex297-shifted-one-sided-reciprocal}と同じである。
+共同位相の第 $1,4$ 組から $t$ を消去した式を $H$ とする。
+元 $Q_{10}$ と $Q_0,Q_1,Q_2$ から $Y$ を消去した三式はすべて $t$ の一次である。
+第一式と第二、第三式のそれぞれで $t$ を消去した式を $H_1,H_2$ とする。
+いずれも $r,D$ の Gaussian 係数多項式で、$H$ の二次数は $(5,11)$ である。
+
+$R_j=\operatorname{Res}_r(H,H_j)$ から既知の単元因子を除く。
+その二つの Gaussian ノルムの次数は $214,300$ で、最大公約元は
+$(C\bar C)^4$ と等しい。ただし
+\[
+  C=D^3-(1+i)D^2+(1-i)D-1 .
+\]
+$R_1$ の $\bar C$ での剰余のノルムと $C\bar C$ は互いに素なので、
+$C=0$ が必要である。ここで $H,H_1$ を $C$ で還元すると、両者は
+$(r-1)^2$ で割り切れる。元点では $r-1$ は単元である。
+割った二式の $r$ 結果式を $C$ で還元すると、そのノルムは
+$C\bar C$ と互いに素である。従って $C$ の根にも元点はない。
+\path{code/verify_first_I_strategy299_opposite_onesided_reciprocal.py}
+が元の共同位相と $Q$ 行からこの全係数計算を再生する。
+
+最後に節\ref{subsec:first-i-diagonal-direct294-two-ratio-curves}によれば
+$k^2=-1$ の第二比率は $j=2-k$ または $j=-k$ である。
+前者は節\ref{subsec:first-i-ex296-shifted-one-sided-open-curve}と
+節\ref{subsec:first-i-ex297-shifted-one-sided-reciprocal}、
+後者は節\ref{subsec:first-i-strategy298-opposite-onesided-curve}と上記により、
+どちらも相反親が空で残る候補は高々一次元である。

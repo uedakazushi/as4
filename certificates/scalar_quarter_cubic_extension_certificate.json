@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "parameter_domain": "u(1+4u^4)!=0",
+  "basis_size": 13,
+  "maximum_relation_degree": 6,
+  "all_critical_overlaps": 58,
+  "leading_words": [
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  ],
+  "base_T31_relation_change": [
+    [
+      "1",
+      "-I"
+    ],
+    [
+      "0",
+      "I"
+    ]
+  ],
+  "base_Hilbert_series": "-1/((t - 1)**3*(t + 1))",
+  "left_and_right_base_module_basis": "1,c^n,d^n for n>=1",
+  "quotient": "k<c,d>/(cd,dc)",
+  "full_Hilbert_series": "(1-t)^(-4)",
+  "limitations": [
+    "Koszulity requires the separate change-of-rings argument; the Diamond basis is not quadratic.",
+    "AS regularity of the cubic base uses the explicitly identified primary T31 exact potential complex."
+  ]
+}

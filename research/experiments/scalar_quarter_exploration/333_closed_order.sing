@@ -1,0 +1,1 @@
+< "work/327_N3_d_000_data.sing";print("OLD "+string(ncols(matrix(I))));I=I+ideal(xi6,xi8);print("NEW "+string(ncols(matrix(I))));write("work/333_closed_generators.txt",I);quit;

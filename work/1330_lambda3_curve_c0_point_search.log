@@ -1,0 +1,29 @@
+INPUT_READY 3748
+RETURN 0 SECONDS 0.010561917995801196    ? `number` ^ `number` failed
+   ? expected `number` ^ `int`
+   ? error occurred in or before work/1330_lambda3_generic_c0_points/input.sing line 1: `a3_generic_c0_points/basis.txt",string(G));print("GENERIC_C0_POINT_DONE");quit;`
+   ? expected matrix-expression. type 'help matrix;'
+   ? `M` is undefined
+   ? error occurred in or before work/1330_lambda3_generic_c0_points/input.sing line 1: `a3_generic_c0_points/basis.txt",string(G));print("GENERIC_C0_POINT_DONE");quit;`
+   ? expected ideal-expression. type 'help ideal;'
+   ? `Q` is undefined
+   ? error occurred in or before work/1330_lambda3_generic_c0_points/input.sing line 1: `a3_generic_c0_points/basis.txt",string(G));print("GENERIC_C0_POINT_DONE");quit;`
+   ? can not convert $INVALID$(Q) -> matrix
+   ? error occurred in or before work/1330_lambda3_generic_c0_points/input.sing line 1: `a3_generic_c0_points/basis.txt",string(G));print("GENERIC_C0_POINT_DONE");quit;`
+   ? expected ideal-expression. type 'help ideal;'
+   ? `J` is not defined
+   ? error occurred in or before work/1330_lambda3_generic_c0_points/input.sing line 1: `a3_generic_c0_points/basis.txt",string(G));print("GENERIC_C0_POINT_DONE");quit;`
+   ? expected ideal-expression. type 'help ideal;'
+DIM
+   ? `G` is not defined
+   ? error occurred in or before work/1330_lambda3_generic_c0_points/input.sing line 1: `a3_generic_c0_points/basis.txt",string(G));print("GENERIC_C0_POINT_DONE");quit;`
+SIZE
+   ? `G` is not defined
+   ? error occurred in or before work/1330_lambda3_generic_c0_points/input.sing line 1: `a3_generic_c0_points/basis.txt",string(G));print("GENERIC_C0_POINT_DONE");quit;`
+GENERIC_C0_POINT_DONE
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/1330_lambda3_curve_c0_point_search.py", line 16, in <module>
+    result=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','--cpus=1','-q',str(path)],env=env,capture_output=True,text=True,timeout=90);print('RETURN',result.returncode,'SECONDS',time.monotonic()-start,result.stdout,result.stderr,flush=True);assert result.returncode==0 and'GENERIC_C0_POINT_DONE'in result.stdout and not result.stderr.strip()and not any(a.lstrip().startswith('?')for a in result.stdout.splitlines())
+                                                                                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

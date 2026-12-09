@@ -1,0 +1,110 @@
+\section{二重根係数曲面の一般点における元の三一次条件}
+\label{sec:double-generic-three-linear-necessity}
+
+\begin{theorem}
+$r,T$ を代数的独立とし、第一形式の係数を
+\begin{equation}
+ x=r^2+2/r,\qquad y=2r+r^{-2},\qquad t=T
+ \tag{QBDG1}\label{eq:QBDG1}
+\end{equation}
+とする。元の巡回核から作る $P$ 可逆・階数六候補スキーム上で、
+構成族の入力表の三一次式 $L_0,L_1,L_2$ は全て零である。
+これは二重根係数曲面の幾何学的一般点での無条件の必要性である。
+元候補の全網羅性や、この曲面の全閉係数での AS 排除までは含まない。
+また、この三式の必要性を元候補の全閉値へそのまま延ばすことはできない。
+$x=y=-1$、$t^2=2$ の元候補には $L_1\ne0$ の二点がある。
+これらの二点が対象 AS 代数でないことは既証である。
+\end{theorem}
+
+\begin{proof}
+元の大域巡回核 $N$、十五二次必要式 $Q_a$ と全四百九十五個の八添字 Pfaffian を使う。
+次数四の $15\cdot78+495=1665$ 源と二標的 $PL_1,PL_2$ を元の式から再構成する。
+一般三係数の計算で使った重み
+\[
+ a=(0,1,1,2,0,2,2,0,1,1,2,0),\qquad
+ b=(0,1,0,1,1,0,1,0,1,0,0,1)
+\]
+により $v_j=x^{a_j}T^{b_j}z_j$ とする。
+各列の文字と Laurent 単項式を全係数で確認すると、
+不変量 $s=xy,q=x^3,u=T^2$ に関する整数係数の列を得る。
+再構成する係数は計六十二万八千九百九十個である。
+二重根係数においては、$\kappa=r^3,\tau=T^2$ と置くと
+\begin{equation}
+ s=\frac{(\kappa+2)(2\kappa+1)}{\kappa},\qquad
+ q=\frac{(\kappa+2)^3}{\kappa},\qquad u=\tau
+ \tag{QBDG2}\label{eq:QBDG2}
+\end{equation}
+となる。$\kappa,\tau$ は代数的独立であり、
+$\mathbb Q(\kappa,\tau)\longrightarrow\mathbb Q(r,T)$ は単射である。
+一方、三変数 $s,q,u$ の有理関数体の一般結論をこの曲面へ特殊化する議論は使わない。
+そこで反転した多項式が曲面全体で零になる可能性があるためである。
+
+代わりに、既存の八百二十八個の指定した消去を全て厳密に再実行する。
+各ピボット $p$ は非零の Laurent 単項式であり、
+ピボット行の係数を $c$、$g=\gcd(p,c)$ として
+\begin{equation}
+ C\longmapsto (p/g)C-(c/g)C_{\mathrm{pivot}}
+ \tag{QBDG3}\label{eq:QBDG3}
+\end{equation}
+を行う。除いた単項式内容の除算も厳密除算である。
+式 \eqref{eq:QBDG2} の下で $s,q,u$ は全て非零の有理関数であるから、
+これらの操作は二重根の一般係数体でも列空間への所属を保つ。
+残る八百三十七源のうち、指定した三百四源を取り出し、
+さらに三百源を選ぶ。二標的と合わせた全四百九十四行を保持する。
+
+その全ての係数に式 \eqref{eq:QBDG2} を入れる。
+元の一項 $c s^\alpha q^\beta u^\gamma$ は、全列・両標的に共通な
+$\kappa^{32}$ を掛けると
+\begin{equation}
+ c\kappa^{32-\alpha-\beta}
+ (\kappa+2)^{\alpha+3\beta}(2\kappa+1)^\alpha\tau^\gamma
+ \tag{QBDG4}\label{eq:QBDG4}
+\end{equation}
+となる。元の全項で $\alpha+\beta\le14$ を確認するので、これは整数多項式である。
+同じ非零因子を全列に掛けたため、解くべき所属式を変えない。
+三百源を $A_j$、二標的を $B_1,B_2$ とする。
+二変数の復元結果を証明とみなさず、分母と有理数内容を払った整数多項式を用いて
+\begin{equation}
+ \begin{gathered}
+ D_\ell B_\ell=\sum_{j=1}^{300}N_{\ell j}A_j,\quad \ell=1,2,\\
+ (\deg_\kappa D_1,\deg_\tau D_1)=(46,43),\qquad
+ (\deg_\kappa D_2,\deg_\tau D_2)=(46,41)
+ \end{gathered}
+ \tag{QBDG5}\label{eq:QBDG5}
+\end{equation}
+を全四百九十四行で再乗算する。両 $D_\ell$ は非零である。
+有理数内容を持つ正例と、選択小行列外の一行だけを壊した負例も検査する。
+この整数多項式恒等式、式 \eqref{eq:QBDG4}、逆向きの全消去から、
+元の一般二重根係数体上で $PL_1,PL_2$ が元の次数四源の像に属する。
+全 $Q_a$ は $P$ 可逆候補の必要式であり、八添字 Pfaffian は零なので、
+$L_1=L_2=0$ が局所化した候補スキーム上で従う。
+
+実際の反射 $J$ は係数 $(x,y)$ を交換し、二重根の標識を $r\mapsto r^{-1}$ とする。
+元核で確認した恒等式は
+\begin{equation}
+ P(y,x,T,Jv)=P(x,y,T,v),\qquad
+ L_2(y,x,T,Jv)=\tfrac12L_0(x,y,T,v)
+ \tag{QBDG6}\label{eq:QBDG6}
+\end{equation}
+である。反射後の元候補へ同じ一般係数体上の議論を適用できるため、
+$L_0=0$ も従う。
+
+全閉値への延長に関する反例も、既証の元候補から確認する。
+第\ref{sec:double-minusone-all-closed}節の $x=y=-1$、$T^2=2$ の
+平面外二候補を使い、固定した中山符号 $+i$ のもとで元の十二座標を代入すると、
+選んだ射影代表について
+\begin{equation}
+ (L_0,L_1,L_2)=
+ \left(0,\frac23(\epsilon i-1),0\right),\qquad \epsilon=\pm1
+ \tag{QBDG7}\label{eq:QBDG7}
+\end{equation}
+となる。両者は $P$ 可逆・階数六の元候補であり、$L_1\ne0$ である。
+計算は $\mathbb Q(\zeta)$、$\zeta^4+1=0$、$i=\zeta^2$、
+$T=\zeta-\zeta^3$ 上で厳密に行う。
+同節で両者の $\dim A_4=37$ は既に確認されている。
+従って反例は元候補全体への閉値延長を否定し、AS 対象についての追加分類は要求しない。
+\end{proof}
+
+この補題により二重根曲面の一般点でも三一次条件の仮定を外せた。
+その条件下での全候補の絞り込み、分母が消える閉係数、特に $t^2=2$ の追加候補の
+曲面全体での排除、独立監査・新規性確認、全 AS 四次元分類は引き続き未完了である。

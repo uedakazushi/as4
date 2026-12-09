@@ -1,0 +1,152 @@
+\clearpage
+\section{alpha族の二重直線と別の直線}\label{sec:cy-alpha-double-line}
+先頭式が二重直線と相異なる直線の積である場合を扱う。
+\[
+ F_0=b^2c,\qquad H=F_0+aQ+a^2R,
+\quad Q=Ac^2+Bbd+Ccd+Dd^2,\quad R=Eb+Fc+Gd
+\]
+と置く。
+
+\begin{theorem}\label{thm:cy-alpha-double-line}
+この先頭型の全対象は$\gamma=1$で得られ、$\gamma=0$は全て除外される。
+全同型類は次の十三正規形で尽くされ、異なる行の間にも、各行のパラメータにも重複はない。
+\[
+\begin{array}{c|c|c|c|c}
+ &Q&R&\text{パラメータ}&\operatorname{Aut}_{\rm gr}\\\hline
+ I&Ac^2+d^2&b+Fc&A,F\in k&\mathbb G_m\\
+ II&c^2+d^2&Fc&F\in k&\mathbb G_m\times C_2\\
+ III&d^2&c&-&\mathbb G_m\times C_2\\
+ IV&d^2&0&-&\mathbb G_m^2\\
+ V&d(b+c)&Jc&J\in k&\mathbb G_m\\
+ VI&cd&d&-&\mathbb G_m\\
+ VII&cd&b&-&\mathbb G_m\times\mathbb G_a\\
+ VIII&cd&0&-&\mathbb G_m^2\times\mathbb G_a\\
+ IX&c^2+bd&0&-&\mathbb G_m\times C_2\\
+ X&bd&c&-&\mathbb G_m\times\mathbb G_a\times C_2\\
+ XI&bd&0&-&\mathbb G_m^2\times\mathbb G_a\\
+ XII&c^2&d&-&\mathbb G_m\times(\mathbb G_a\rtimes C_3)\\
+ XIII&0&d&-&\mathbb G_m\times(\mathbb G_a\rtimes\mathbb G_m)
+\end{array}
+\]
+最後の二行で、乗法群の元$t$は加法群へ$v\mapsto tv$で作用する。
+従って代表集合は$\mathbb A^2\sqcup\mathbb A^1\sqcup\mathbb A^1$と十点の互いに重複しない和である。
+
+規格化前の全同型も次の式で復元できる。
+$t,s\in k^*$, $p,q,v\in k$に対して
+\[
+ M=\begin{pmatrix}1&0&0\\0&s&0\\p&q&1\end{pmatrix},\quad
+ w=\begin{pmatrix}
+ -t(Bq+Csp+2Dpq)/(2s)\\-t(Bp+Dp^2)\\v
+ \end{pmatrix},\qquad \kappa=s^{-1}
+\]
+と置く。全ての実際の同型行列は
+\[
+ c\begin{pmatrix}t&w^{\mathsf T}\\0&M^{\mathsf T}\end{pmatrix},\qquad c\in k^*
+\tag{D1}
+\]
+のうち、次の係数条件を満たすものである。
+\begin{align*}
+ A'&=t(As^2+Csq+Dq^2)/s,&B'&=t(B+2Dp)/s,\\
+ C'&=t(Cs+2Dq)/s,&D'&=tD/s,\\
+ R'&=s^{-1}\left(t^2R(MX)+t\nabla Q(MX)\cdot w+\tfrac12w^{\mathsf T}\operatorname{Hess}(F_0)(MX)w\right).
+\end{align*}
+\end{theorem}
+\begin{proof}
+重複度によって二直線は区別されるので、先頭式を非零倍の$b^2c$へ移せる。
+$\gamma=0$では商の収縮階数が2であり、定理\ref{thm:cy-three-alpha}により除外される。
+$\gamma\ne0$を1へ規格化した後、$d$の倍率により先頭振幅を消して$F_0$とする。
+
+二直線とその交点を保つ先頭変換は
+$\left(\begin{smallmatrix}r&0&0\\0&s_0&0\\p_0&q_0&t_0\end{smallmatrix}\right)$である。
+$F_0$の倍率は$r^2s_0$、行列式は$rs_0t_0$である。
+先頭対$(1,F_0)$を保つため$t_0=r$となり、共通倍率を除けば表示した$M$だけが残る。
+共通ポテンシャル倍率は$\kappa=s^{-1}$である。
+$F_{0,b}=2bc,F_{0,c}=b^2$なので、$b,c$への$a$の加算で$Q$の$bc,b^2$成分を一意に除ける。
+残る補空間は表示した四係数で、$d$への$a$の加算は保持する。
+三つの全偏導関数の独立性は
+\[
+ (B,C,D,G)\ne(0,0,0,0)
+\tag{D2}
+\]
+と同値である。
+
+商は$[b,c]=0$, $[d,b]=b^2$, $[d,c]=-2bc$というHamiltonian Ore表示を持ち、PBW基底を持つ。
+商の三収縮は独立で、四次次元は15となる。
+従って定理\ref{thm:cy-three-alpha}から、(D2)を満たす全ての低次係数が対象を与える。
+一般の同型式で$Q'$の$b^2,bc$を零とする条件を解くと、$w_b,w_c$は定理の値に一意に決まる。
+残る$w_d=v$を自由に置き、Taylor展開すると表示した全変換式を得る。
+逆にその式を満たす(D1)は可逆で、全同型条件を満たす。
+
+十三分岐の網羅性を示す。
+$D\ne0$なら、$d$への$b,c$の加算で$B=C=0$にでき、
+$b,c$への$a$の加算で補空間へ戻すと、$c^2$係数は$A-C^2/(4D)$となる。
+$d$への$a$の加算で$G=0$にし、$D=1$へ規格化する。
+残る一変数トーラスは$(A,E,F)$に重み$(2,1,2)$で作用する。
+$E\ne0$なら$E=1$としてI、$E=0,A\ne0$なら$A=1$としてII、
+$E=A=0,F\ne0$なら$F=1$としてIII、全零ならIVとなる。
+規格化後の重み2の符号選択は残る係数を変えないため、パラメータに重複はない。
+
+次に$D=0,C\ne0$とする。
+$d$への$c$の加算で$A=0$にできる。
+その後、$d\mapsto d+pb$に対する$G$の変換は
+$G\mapsto G-3BCp/2$である。
+$B\ne0$ならこの変換で$G=0$にし、$d$への$a$の加算で$E=0$にする。
+二つのトーラス倍率で$B=C=1$にでき、Vを得る。
+$B=0$なら$C=1$へ規格化した後、残余変換は
+\[
+ (E,F,G)\longmapsto(E+Gp,F+p^2/4+v,G)
+\]
+であり、さらに$E,G$に共通の非零倍率を作用させられる。
+$G\ne0$なら$E=F=0,G=1$としてVI、
+$G=0,E\ne0$なら$F=0,E=1$としてVII、
+$G=E=0$なら$F=0$としてVIIIを得る。
+
+$D=C=0,B\ne0$なら$B=1$へ規格化する。
+$d$への$c$の加算で$G=0$にでき、続いて$d$への$a$の加算で$E=0$とする。
+この後$d\mapsto d+pb$は$F\mapsto F-2Ap$と作用し、
+残るトーラスは$A,F$を共に重み2で変える。
+$A\ne0$なら$A=1,F=0$としてIX、
+$A=0,F\ne0$なら$F=1$としてX、両零ならXIとなる。
+最後に$B=C=D=0$では(D2)より$G\ne0$である。
+$d$への$b,c$の加算で$E=F=0$とし、$G=1$へ規格化する。
+残余の条件は$s=t^2$であり、$A$は$t^3A$へ移る。
+$A\ne0$なら$A=1$としてXII、$A=0$ならXIIIとなる。
+分岐に用いた零条件は、それ以前の規格化を保つ全作用で保存される。
+従って行の間に同型はない。
+
+パラメータの一意性と全自己同型を確認するため、正規形同士に(D1)を適用する。
+残る条件は次の通りであり、未指定の$p$または$v$は任意である。
+\[
+\begin{array}{c|l}
+ I,V,VI&t=s=1,\ p=q=v=0\\
+ II,III,IX&t=s,\ s^2=1,\ p=q=v=0\\
+ IV&t=s,\ p=q=v=0\\
+ VII&t=s=1,\ q=0,\ v=-p^2/4\\
+ VIII&t=1,\ q=0,\ v=-p^2/4\\
+ X&t=s,\ s^2=1,\ q=v=0\\
+ XI&t=s,\ q=v=0\\
+ XII&s=t^2,\ t^3=1,\ p=q=0\\
+ XIII&s=t^2,\ p=q=0
+\end{array}
+\]
+I,II,Vではこれらに加えて、対応する自由パラメータが両側で一致することが強制される。
+この係数比較は全自由パラメータを多項式変数として保持した飽和Gr\"obner基底でも確認できる。
+
+VII--VIIIで残る正規化行列は
+\[
+ T(s,p)=\begin{pmatrix}1&-p/2&0&-p^2/4\\0&1&0&p\\0&0&s&0\\0&0&0&1\end{pmatrix},
+\]
+X--XIでは
+\[
+ V(s,p)=\begin{pmatrix}s&0&-sp&0\\0&1&0&p\\0&0&s&0\\0&0&0&1\end{pmatrix}
+\]
+であり、いずれも$(s,p)(s',p')=(ss',p+p')$を満たす。
+XII--XIIIでは$\operatorname{diag}(t,1,t^2,1)$と$I+vE_{14}$が残り、
+共役は$v\mapsto tv$である。ここで行列添字は1から数える。
+共通スカラーは最後の対角成分で一意に分離されるので、全行の自己同型群は表の通りとなる。
+\end{proof}
+
+\texttt{verify\_cy\_alpha\_double\_line.py}は、全七係数の変換、各消去の全零境界、
+十三範囲の全同型イデアルを非零行列式で飽和して検証する。
+三つの連続族の自由パラメータも特殊化せず、全自己同型の群演算を確認する。
+各先頭式の分類を合わせた結果は系\ref{cor:cy-alpha-complete-finite-classification}に示す。

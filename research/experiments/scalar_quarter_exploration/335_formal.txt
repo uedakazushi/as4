@@ -1,0 +1,17 @@
+FULL_KERNEL_AND_PFAFFIAN_PASS N3_sf_cd_w1x1 54
+ALL_H_ZERO_PASS N3_sf_cd_w1_100
+ALL_H_ZERO_PASS N3_sf_cd_w1_101
+NATIVE DEGREE 2 dimension 10 elapsed 0.0012422000290825963
+NATIVE DEGREE 3 dimension 20 elapsed 0.008316552033647895
+NATIVE DEGREE 4 dimension 37 elapsed 0.028212480014190078
+FULL_KERNEL_AND_PFAFFIAN_PASS N3_sf_cd_v1 164
+FULL_KERNEL_AND_PFAFFIAN_PASS N3_sf_cd_v0t1_u0 122
+FULL_KERNEL_AND_PFAFFIAN_PASS N3_sf_cd_v0t1_u1 140
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_third_net_transverse_coordinate_flag_complete.py", line 73, in <module>
+    assert tor(t,0,0,w,x,y,1,1/w,1)==[t*w,0,0,1,x,y/w]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+ in zip(newpars,[t-u*v/w,0,0,w,x-v*y/w,y]))
+                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

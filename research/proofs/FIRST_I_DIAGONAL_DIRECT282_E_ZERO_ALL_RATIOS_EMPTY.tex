@@ -1,0 +1,65 @@
+\subsection{非例外内在親における $E=0$ の全排除}
+\label{subsec:first-i-diagonal-direct282-e-zero-all-ratios-empty}
+
+節\ref{thm:first-I-global-beta-unit-Q-P-affine-three-phase}の第一形式対角の
+元主 $P$ 単元 AS 対象において、
+$n\notin\{-1,0,1,3\}$、$u(u^2-1)(u^2+1)\ne0$、
+$A\ne0$、$k^2\ne1$ とする。次で定める親係数 $E$ は単元である。
+\[
+ \begin{gathered}
+ s=u^2,\quad r=uA,\quad \ell=u(A+C)+1,\quad
+ M=nr-r^2-r-1,\quad B=nsr-s^2-sr-r^2,\\
+ E=(s-r)M+r(s-1)\ell.
+ \end{gathered}
+\]
+従って、同じ係数を元の親で表した
+$E/s=nA(u-A)+(u^2-1)AC+uA^3-1$ も単元である。
+
+\paragraph{閉部分の実位相と単元.}
+$F=k^2+2k-1=0$ は節\ref{subsec:first-i-qplus-structural-four-invariant-empty}で
+排除したので $F\ne0$ とできる。$E=0$ とすれば
+$\ell=-(s-r)M/(r(s-1))$ となる。
+この式と $A=r/u$, $C=(\ell-r-1)/u$ を第230版の元十五式と実主
+Pfaffian の一次因子へ一行ずつ戻す。通分後の各行は共通の $u$ の冪を除くと
+$s$ の多項式となる。主 Pfaffian の一次因子の全係数は
+$(r-1)^2(s-r)M^2B$ で割り切れるため、$r-1,s-r,M,B$ はここでの AS 単元である。
+共通単元を除いた同じ位相は $b=1$ の正規化で
+\[
+ \Gamma=F\left(r(s^2-1)x_0+s(r+1)x_1+sr+\frac{s+r^2}{2}\right)+r(1-s).
+\]
+この $\Gamma$ も元 AS 上で単元である。以下の親・位相計算は
+$s,r,s-1,s+1,n,n-1,n+1,n-3,r-1,s-r,M,B,\Gamma$ を用いる。
+
+\paragraph{比率を変数とする単位恒等式.}
+元十五式から得た位相二次式を
+$\mathbb Q[n,s,r,x_0,x_1,x_2,k]$ に取る。次の十一因子を $f_i$ と書く。
+\[
+\begin{gathered}
+ 2k+1,\quad 2k-3,\quad k^2-2k+2,\quad k^2-2k+3,\quad
+ k^2+3,\quad k^2-k+1,\quad 2k^2-4k+1,\\
+ k^3-k^2-k+3,\quad 2k^3+2k-1,\quad k^4-k^3-k^2+k-4,\\
+ 3k^6-14k^5+32k^4-38k^3+18k^2+7k-10.
+\end{gathered}
+\]
+$D=k(k^2-1)F\prod_i f_i$ とする。
+$D\ne0$ での証明書は三百九十八段で、元行の座標倍と $\mathbb Q[k]$ 係数の
+線形結合を取り、上の実単元による剰余零の整除を行う。
+一変数の共通因子を除くたびに、そのすべての零点が $D$ の零点であることを
+有理多項式の最大公約数で確認する。最後の式は非零有理定数である。
+
+\paragraph{全閉係数の補充.}
+$k=0$ は節\ref{subsec:first-i-diagonal-direct281-e-zero-commuting-empty}による。
+各 $f_i=0$ に対して、$\mathbb Q[k]/(f_i)$ 上の元十五式からそれぞれ新たな正の
+単位恒等式を与える。$\Gamma$ による整除では、その基底・位相に関する
+先頭係数 $F$ の逆元を $f_i$ との拡張 Euclid 恒等式で得る。
+各商に実際の $\Gamma$ を掛け戻し、元との差が $f_i$ の倍数であることを確かめる。
+最後の式は $k$ だけの多項式で $f_i$ と互いに素なので、その閉部分で単元である。
+これで $D=0$ の全許容値を覆う。
+
+\path{certificates/first_I_diagonal_direct282_e_zero_all_ratios_empty.json.gz} に
+開部分と十一の閉部分の演算を収録した。
+\path{code/verify_first_I_diagonal_direct282_e_zero_all_ratios_empty.py} は
+固定した第230版の元十五行と実主 Pfaffian から全必要式を再構成し、
+計四千九百四十八段を標数零で再生したうえで可換部分の二百七十九段も再検査する。
+従って $E=0$ に元 AS 点は存在しない。$s=u^2$ の両根を保ち、
+負の中山符号には既証の Gaussian 共役が適用される。

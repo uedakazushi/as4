@@ -1,0 +1,21 @@
+{
+  "status": "PASS_FIXED_KAPPA5_ACTUAL_THREE_TARGETS142_CONTEXTUAL_AS4U_STRICT_PARENT_RAW_CRC_AND_INDEPENDENT_ORIGINAL_QQ_POINT_CHECKS",
+  "specialization_kappa": 5,
+  "source_columns_in_snapshot": 0,
+  "targets": 3,
+  "target_nonzero_rows": [
+    142,
+    142,
+    142
+  ],
+  "all_targets_zero": false,
+  "target_snapshot": "/tmp/as4-research/7653_actual_fixed_kappa5_three_targets142.bin.gz",
+  "target_snapshot_raw_sha256": "82d0766a042e7853d181f7ac055a855cbeed438a6e11c31457428c23df2f7994",
+  "target_snapshot_compressed_sha256": "129186e76805e7fd525e93573c1b7ba12b10a50d7024b0430a65bc03b409e2dd",
+  "target_snapshot_compressed_bytes": 1997340,
+  "independent_original_QQ_point_checks": 1278,
+  "actual_target_numerator_plusone_rejections": 3,
+  "generic_R15_decoder_rejected_fixed_header": true,
+  "format": "AS4U_v1_fixed_kappa_QQ_R15_column_bodies",
+  "scope": "Fixed kappa5 actual targets only. All15 known factors interpreted after specializing kappa from the explicit header. No generic all-kappa target matrix or source membership claim."
+}

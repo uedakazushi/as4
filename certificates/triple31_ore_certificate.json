@@ -1,0 +1,18 @@
+{
+  "scope": "Semisimple diag(a,a,a,a^-3), a != 0, a^8 != 1",
+  "status": "PASS",
+  "twisted_cyclic_equations": 256,
+  "cubic_coefficients": 27,
+  "flattening_identity": "rank F = 2 rank [R L] + rank(c)",
+  "exceptional_pure_tensor": "(1+a^-3)c=0; rank-six parity forces c=0",
+  "growth_quotient": "k<x,z,t>/(x^2,xz,z^2,zt,tx)",
+  "normal_word_code": [
+    "ttt",
+    "tzx"
+  ],
+  "growth_lower_bound": "dim D_(3n) >= 2^n for every n; internal and boundary pairs checked",
+  "ore_convention": "theta cubic right-cyclic twist; sigma = a theta^-1",
+  "symbolic_nonscalar_test": "quantum three-space p,q,r != 0; determinant -p*q*r",
+  "bigraded_denominator": "(1-u)^3(1-v)",
+  "limitations": "Homological, all-isomorphism and support-subspace proofs are in TRIPLE31_ORE.tex; independent audit pending."
+}

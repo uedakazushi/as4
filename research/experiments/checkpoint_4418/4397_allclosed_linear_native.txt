@@ -1,0 +1,6 @@
+PASS_ALL_COEFFICIENTS_GLOBAL_SPLIT_KERNEL_FIVE_MATRIX_IDENTITIES 0.03656986798159778
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_xy_one_all_closed_linear_necessity.py", line 40, in <module>
+    actual=next(cols[selected[next(i for i,c in enumerate(coeffs)if c)]%ns].values());assert actual
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'dict_values' object is not an iterator

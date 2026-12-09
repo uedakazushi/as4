@@ -1,0 +1,72 @@
+{
+  "1858_primitive_fractionfree_full_three.log": {
+    "last_lines": [
+      "three_mixed NATIVE_PF 300",
+      "three_mixed NATIVE_PF 400",
+      "three_mixed START 495 489 den_clear [0, 2, 0]",
+      "three_mixed UNIT_RANK 25 seconds 128.22 primitive_normalizations 10436",
+      "Traceback (most recent call last):",
+      "  File \"/workspace/as4/work/1855_primitive_fractionfree_gaussian.py\", line 96, in <module>",
+      "    if time.monotonic()-start>180:raise TimeoutError('Bounded primitive fractionfree coefficient Gaussian')",
+      "                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "TimeoutError: Bounded primitive fractionfree coefficient Gaussian"
+    ],
+    "scope": "Bounded unsuccessful computation,no exclusion conclusion."
+  },
+  "1860_top_K_open_unit.log": {
+    "last_lines": [
+      "                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 1209, in communicate",
+      "    stdout, stderr = self._communicate(input, endtime, timeout)",
+      "                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 2116, in _communicate",
+      "    self._check_timeout(endtime, orig_timeout, stdout, stderr)",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 1253, in _check_timeout",
+      "    raise TimeoutExpired(",
+      "subprocess.TimeoutExpired: Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-fc6n9oy3/input.sing']' timed out after 240 seconds"
+    ],
+    "scope": "Bounded unsuccessful computation,no exclusion conclusion."
+  },
+  "1861_top_K_pivot70_unit.log": {
+    "last_lines": [
+      "                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 1209, in communicate",
+      "    stdout, stderr = self._communicate(input, endtime, timeout)",
+      "                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 2116, in _communicate",
+      "    self._check_timeout(endtime, orig_timeout, stdout, stderr)",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 1253, in _check_timeout",
+      "    raise TimeoutExpired(",
+      "subprocess.TimeoutExpired: Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-1ix0_fls/input.sing']' timed out after 240 seconds"
+    ],
+    "scope": "Bounded unsuccessful computation,no exclusion conclusion."
+  },
+  "1863_top_K_third_zero.log": {
+    "last_lines": [
+      "                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 1209, in communicate",
+      "    stdout, stderr = self._communicate(input, endtime, timeout)",
+      "                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 2116, in _communicate",
+      "    self._check_timeout(endtime, orig_timeout, stdout, stderr)",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 1253, in _check_timeout",
+      "    raise TimeoutExpired(",
+      "subprocess.TimeoutExpired: Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-u4d3erxf/input.sing']' timed out after 180 seconds"
+    ],
+    "scope": "Bounded unsuccessful computation,no exclusion conclusion."
+  },
+  "1863_top_K_third_nonzero.log": {
+    "last_lines": [
+      "                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 1209, in communicate",
+      "    stdout, stderr = self._communicate(input, endtime, timeout)",
+      "                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 2116, in _communicate",
+      "    self._check_timeout(endtime, orig_timeout, stdout, stderr)",
+      "  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 1253, in _check_timeout",
+      "    raise TimeoutExpired(",
+      "subprocess.TimeoutExpired: Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-e1lv3k47/input.sing']' timed out after 180 seconds"
+    ],
+    "scope": "Bounded unsuccessful computation,no exclusion conclusion."
+  }
+}

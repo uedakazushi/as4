@@ -1,0 +1,56 @@
+{
+  "status": "PASS_EXACT_QQ_S_Q_U_RESIDUAL_MEMBERSHIPS_STREAMED",
+  "scope": "All original residual rows exact over QQ[s,q,u]. Fresh source export, invariant descent and original prefix replay still required before original-ideal membership.",
+  "source_basis_keys": [
+    0,
+    1
+  ],
+  "target_keys": [
+    2,
+    3
+  ],
+  "minor_rows": [
+    10,
+    11
+  ],
+  "all_rows_checked": 3,
+  "records": [
+    {
+      "target_key": 2,
+      "all_rows_checked": 3,
+      "common_denominator_degrees": [
+        1,
+        0,
+        0
+      ],
+      "common_denominator_terms": 1,
+      "cleared_numerator_term_counts": [
+        2,
+        1
+      ],
+      "literal_path": "work/4683_positive.target0.literal.json.gz",
+      "literal_bytes": 116,
+      "literal_sha256": "ee71dc4c72f5fd699a7bdc836a2a0e501ec65dfd7d2193cd38fc69ec81141f78"
+    },
+    {
+      "target_key": 3,
+      "all_rows_checked": 3,
+      "common_denominator_degrees": [
+        0,
+        0,
+        0
+      ],
+      "common_denominator_terms": 1,
+      "cleared_numerator_term_counts": [
+        1,
+        0
+      ],
+      "literal_path": "work/4683_positive.target1.literal.json.gz",
+      "literal_bytes": 113,
+      "literal_sha256": "7f08de57e32284663ce7fbf24d656ca367b0d7d894a551c013a899ac23443fde"
+    }
+  ],
+  "binary_sha256": "b0d6eb8b2ed4e0e16af5b2f8f6449896cfb0df7ec4d6e690a838da190b835fe2",
+  "proposal_sha256": "5b4742eebdb748bb3942c9c33ccd330610af7b590e2724faf756768ba573d64d",
+  "seconds": 0.03328896500170231
+}

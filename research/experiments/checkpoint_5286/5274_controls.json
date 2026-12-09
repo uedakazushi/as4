@@ -1,0 +1,62 @@
+[
+  {
+    "name": "unit_const",
+    "expected_membership": true,
+    "status": "ALL_TARGETS_ZERO_EXACT_QQ_LOCALIZED_D_MEMBERSHIP",
+    "exact_QQ_pivots": 1,
+    "seconds": 0.000281928,
+    "target_rows": [
+      0
+    ]
+  },
+  {
+    "name": "unit_q",
+    "expected_membership": true,
+    "status": "ALL_TARGETS_ZERO_EXACT_QQ_LOCALIZED_D_MEMBERSHIP",
+    "exact_QQ_pivots": 1,
+    "seconds": 0.000313112,
+    "target_rows": [
+      0
+    ]
+  },
+  {
+    "name": "unit_half",
+    "expected_membership": true,
+    "status": "ALL_TARGETS_ZERO_EXACT_QQ_LOCALIZED_D_MEMBERSHIP",
+    "exact_QQ_pivots": 1,
+    "seconds": 0.000280468,
+    "target_rows": [
+      0
+    ]
+  },
+  {
+    "name": "unit_pm1",
+    "expected_membership": true,
+    "status": "ALL_TARGETS_ZERO_EXACT_QQ_LOCALIZED_D_MEMBERSHIP",
+    "exact_QQ_pivots": 1,
+    "seconds": 0.000266854,
+    "target_rows": [
+      0
+    ]
+  },
+  {
+    "name": "nonunit_two",
+    "expected_membership": false,
+    "status": "NO_SOURCE_PIVOT_TARGETS_REMAIN_UNPROVED",
+    "exact_QQ_pivots": 0,
+    "seconds": 0.000277369,
+    "target_rows": [
+      1
+    ]
+  },
+  {
+    "name": "nonunit_negative_half",
+    "expected_membership": false,
+    "status": "NO_SOURCE_PIVOT_TARGETS_REMAIN_UNPROVED",
+    "exact_QQ_pivots": 0,
+    "seconds": 0.000614581,
+    "target_rows": [
+      1
+    ]
+  }
+]

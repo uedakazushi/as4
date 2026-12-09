@@ -1,0 +1,104 @@
+{
+  "status": "PASS_K_DEFORMATION_Z_SQUARED_PLUS_ONE_ALL_CLOSED_AS_CRITERION_AND_COMPLETE_CLASSES",
+  "base_DVR_field": "QQ(i)",
+  "generic_norms": 189,
+  "generic_rank_checks": 150,
+  "Gaussian_localization_degree": 128,
+  "Gaussian_localization_factor_count": 31,
+  "Gaussian_reciprocal_residual_count": 6,
+  "Gaussian_local_case_count": 3,
+  "local_units": [
+    {
+      "q_Gaussian": {
+        "real": [
+          "-3/17",
+          "-66/25",
+          "1"
+        ],
+        "imag": [
+          "-12/17",
+          "-12/25"
+        ]
+      },
+      "prime": 193,
+      "Gaussian_reduction_of_i": 112,
+      "u": 69,
+      "all_two_eta_roots": [
+        75,
+        118
+      ],
+      "all189_complete_Gaussian_base_norms_positive": true,
+      "char0_edge_quotient_ranks_verified": true,
+      "all150_generic_rank_bounds_matched": true
+    },
+    {
+      "q_Gaussian": {
+        "real": [
+          "3/17",
+          "12/25",
+          "1"
+        ],
+        "imag": [
+          "12/17",
+          "84/25"
+        ]
+      },
+      "prime": 193,
+      "Gaussian_reduction_of_i": 112,
+      "u": 180,
+      "all_two_eta_roots": [
+        49,
+        144
+      ],
+      "all189_complete_Gaussian_base_norms_positive": true,
+      "char0_edge_quotient_ranks_verified": true,
+      "all150_generic_rank_bounds_matched": true
+    },
+    {
+      "q_Gaussian": {
+        "real": [
+          "-329/1489",
+          "122888/37225",
+          "1"
+        ],
+        "imag": [
+          "1914/1489",
+          "-54534/37225"
+        ]
+      },
+      "prime": 193,
+      "Gaussian_reduction_of_i": 112,
+      "u": 66,
+      "all_two_eta_roots": [
+        61,
+        132
+      ],
+      "all189_complete_Gaussian_base_norms_positive": true,
+      "char0_edge_quotient_ranks_verified": true,
+      "all150_generic_rank_bounds_matched": true
+    }
+  ],
+  "opposite_conjugate_transfer": {
+    "all256_generic_formal_opposite_tensor_identities": true,
+    "all256_specialized_signed_reversal_conjugation_identities_between_Z_minus_i_and_plus_i": true,
+    "D_factorization_mod_Z_squared_plus_one": true,
+    "lambda_formula": "(4382+14976 Z)/625",
+    "lambda_not_plus_or_minus_2": true,
+    "transfer_is_AS_and_Koszul_preservation_not_k_linear_isomorphism": true
+  },
+  "AS_iff_on_allowed_h_unit_u_not_plus_minus_one": "u+1/u != (4382+14976 Z)/625",
+  "all_AS_members_Koszul": true,
+  "complete_classes": "u+1/u in A1 minus {-2,2,(4382+14976 Z)/625}, for each fixed Z²=-1 and Nak sign",
+  "automorphisms": "Gm",
+  "Z_values_and_opposite_Nak_signs_not_k_linearly_isomorphic": true,
+  "full_AS4_complete": false,
+  "seconds": 15.240337060000456,
+  "scope": "Allclosed allowed K-deformation Z²=-1 members AS iff u+1/u!=(4382+14976Z)/625; all AS Koszul and complete three-punctured-line classes/AutGm per Z and Nak. Exact QQ(i) DVR norms, full2eta embeddings and signed reversal/conjugate transfer, not k-linear identification. Not fullAS4.",
+  "input_sha256": "424be9016b47272105c1e29ac1b0432765e16e9e33b7e22b4c3448c9a3cc72b4",
+  "pinned_files": 316,
+  "limitations": [
+    "Only Gaussian vertical K subfamilies; full2parameter sufficiency and firstI exhaustion remain open.",
+    "Opposite/conjugate transfer preserves regularity and Koszulness; different Z and opposite Nak signs remain nonisomorphic as k-algebras.",
+    "Independent audit, novelty and formalization remain pending."
+  ]
+}

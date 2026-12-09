@@ -1,0 +1,26 @@
+{
+  "status": "EXACT_ROTATION_QUOTIENT_CONIC_AND_AUXILIARY_DISCOVERY",
+  "variables": [
+    "H",
+    "k",
+    "w",
+    "s",
+    "z"
+  ],
+  "meaning": "H=h^3,k=y/h-1,w=t^2,z=t*f/h",
+  "quadrics": [
+    "1/2*H^2*k^4*z^2 - 1/2*H^2*k^3*w*s^2 - 3/2*H^2*k^3*w*s*z - H^2*k^3*w*z^2 + 3/2*H^2*k^3*z^2 - 1/2*H^2*k^2*w*s*z - 1/2*H^2*k^2*w*z^2 + H^2*k*w*s*z + H^2*k*w*z^2 - 2*H^2*k*z^2 + 1/2*H^2*w*s^2 + H^2*w*s*z + 1/2*H^2*w*z^2 - 1/2*H*k^3*w*s^2 - 1/2*H*k^3*w*s*z - 1/2*H*k^3*z^2 + 3/2*H*k^2*w*s*z + H*k^2*w*z^2 + 1/2*H*k^2*w*z - 2*H*k^2*z^2 + H*k*w*s*z - 2*H*k*w*s + H*k*w*z^2 - H*k*w*z - 2*H*k*z^2 + 5*H*w*s^2 + 4*H*w*s*z - H*w*s + H*w*z^2 - H*w*z + 9/2*w*s^2 + 3*w*s*z + 3*w*s + 1/2*w*z^2 + w*z + 1/2*w",
+    "H^2*k^3*w*s^2 + H^2*k^3*w*s*z - 1/2*H^2*k^3*w*z^2 + 3*H^2*k^3*z^2 + 1/2*H^2*k^2*w^2*s^2 + 3/2*H^2*k^2*w^2*s*z + H^2*k^2*w^2*z^2 - 2*H^2*k^2*w*s^2 - 6*H^2*k^2*w*s*z - 9/2*H^2*k^2*w*z^2 + 2*H^2*k^2*z^2 - 1/2*H^2*k*w^2*s^2 - 3/2*H^2*k*w^2*s*z - H^2*k*w^2*z^2 - H^2*k*w*s^2 + 3*H^2*k*w*s*z + 5*H^2*k*w*z^2 - 7*H^2*k*z^2 + 2*H^2*w*s^2 + 2*H^2*w*s*z + 2*H^2*z^2 + 1/2*H*k^2*w^2*s^2 + 1/2*H*k^2*w^2*s*z - 4*H*k^2*w*s^2 - 4*H*k^2*w*s*z + 1/2*H*k^2*w*z^2 - 4*H*k^2*z^2 - 3/2*H*k*w^2*s*z - H*k*w^2*z^2 - 1/2*H*k*w^2*z - 2*H*k*w*s^2 + 4*H*k*w*s*z + 5*H*k*w*z^2 + 2*H*k*w*z - 6*H*k*z^2 - 2*H*w^2*s^2 - H*w^2*s*z + H*w^2*s + H*w^2*z + 12*H*w*s^2 + 8*H*w*s*z - 4*H*w*s - 4*H*w*z + 4*H*z^2 + 1/2*k*w^2*s^2 - k*w*s^2 + k*w*s*z + k*z^2 - 2*w^2*s^2 - w^2*s*z - w^2*s + 10*w*s^2 + 6*w*s*z + 4*w*s + 2*z^2"
+  ],
+  "quadric_terms": [
+    36,
+    55
+  ],
+  "Delta_over_h": "-1/30*H^2*k^3 - 1/10*H^2*k^2 - 1/15*H^2*k - 1/30*H*k^2 + 1/30*H*k*w - 2/15*H*k + 1/15*H*w - 2/15*H",
+  "U_numerator": "1/60*H^2*k^4*s + 1/20*H^2*k^3*s - 1/60*H^2*k^2*s - 1/20*H^2*k^2*z - 1/20*H^2*k*s - 1/20*H^2*k*z + 1/60*H*k^3*s - 1/60*H*k^2*w*s + 1/60*H*k^2*s - 1/60*H*k^2*z - 1/60*H*k^2 - 1/30*H*k*w*s - 1/30*H*k*s - 1/15*H*k*z - 1/60*H*k + 1/20*H*w*s + 1/20*H*w*z - 1/10*H*s - 1/10*H*z - 1/20*k*s - 1/60*k*z - 1/60*k + 1/20*w*s + 1/60*w*z + 1/60*w - 1/10*s - 1/30*z - 1/30",
+  "U_extra_monomial_denominator": "1",
+  "G_numerator": "1/60*H^3*k^5*z - 1/30*H^3*k^4*w*s - 1/30*H^3*k^4*w*z + 1/30*H^3*k^4*z - 1/20*H^3*k^3*w*s - 1/20*H^3*k^3*w*z - 1/60*H^3*k^3*z - 1/60*H^3*k^2*w*s - 1/60*H^3*k^2*w*z - 1/30*H^3*k^2*z - 1/60*H^2*k^4*w*s - 1/60*H^2*k^3*w*s - 1/60*H^2*k^3*w*z + 1/60*H^2*k^3*w - 1/30*H^2*k^3*z + 1/30*H^2*k^2*w^2*s + 1/30*H^2*k^2*w^2*z - 1/60*H^2*k^2*w*s - 1/30*H^2*k^2*w*z + 1/60*H^2*k^2*w - 2/15*H^2*k^2*z + 1/60*H^2*k*w^2*s + 1/60*H^2*k*w^2*z + 1/30*H^2*k*w*z - 2/15*H^2*k*z - 1/60*H*k^3*w*s - 1/60*H*k^3*z + 1/60*H*k^2*w^2*s + 1/20*H*k^2*w*z + 1/60*H*k^2*w - 1/10*H*k^2*z - 1/30*H*k*w^2*s - 1/30*H*k*w^2*z - 1/60*H*k*w^2 + 1/10*H*k*w*s + 1/6*H*k*w*z + 1/30*H*k*w - 1/5*H*k*z - 1/30*H*w^2*s - 1/30*H*w^2*z + 1/15*H*w*s + 2/15*H*w*z - 2/15*H*z",
+  "G_extra_monomial_denominator": "1",
+  "auxiliary_meaning": "U=uu/h=U_numerator/(U_extra_monomial_denominator*Delta_over_h); G=t*v7=G_numerator/(G_extra_monomial_denominator*Delta_over_h)",
+  "seconds": 0.019454489985946566
+}

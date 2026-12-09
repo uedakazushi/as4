@@ -1,0 +1,1 @@
+< "work/329_c000_xi2_data.sing";ideal G=std(I);int j,k,e;for(j=1;j<=size(L);j++){for(k=1;k<=6;k++){for(e=1;e<=4;e++){if(reduce((L[j]*H[k])^e,G)==0){print("PRODUCT "+string(j)+" "+string(k)+" "+string(e));break;}}}}quit;

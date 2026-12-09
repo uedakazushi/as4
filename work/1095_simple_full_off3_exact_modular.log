@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/workspace/as4/code/scalar_quarter_modular_cas.py", line 48, in replay_modular
+    stdout, stderr = process.communicate(timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/workspace/as4-cas/root/usr/bin/Singular', '--cpus=1', '--threads=1', '--flint-threads=1', '-q', '/tmp/as4-exact-modular-0g2s4k78/input.sing']' timed out after 180 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/1095_simple_full_off3_exact_modular.py", line 7, in <module>
+    report=replay_modular(script,'off3_WIP',subdir='finite_three_simple_full_WIP',marker='SIMPLE_FULL_OFF3_MODULAR_PASS',timeout=180);(folder/'report.json').write_text(json.dumps(report,indent=2)+'\n');print('EXACT_BASIS_GENERATED',target.stat().st_size,flush=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/scalar_quarter_modular_cas.py", line 52, in replay_modular
+    raise AssertionError(name+': modular exact replay timed out')
+AssertionError: off3_WIP: modular exact replay timed out

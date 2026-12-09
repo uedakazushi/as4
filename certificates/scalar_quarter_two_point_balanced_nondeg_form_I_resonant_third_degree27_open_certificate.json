@@ -1,0 +1,45 @@
+{
+  "status": "PASS_RESONANT_THIRD_ELLIPTIC_DEGREE27_ALL_CLOSED_AS_OPEN",
+  "input_sha256": "51fe16a0b046413e09b2ef10a34c9b66a890a152e048c8a137b6527544bb6909",
+  "scope": "Pinned original third resonant elliptic component with regular closed presentations: D27=u*B4*B14*(u²-6u+1)*(u²+6u+1)*(u²-34u+1)*(u²+34u+1) nonzero. All r/Nakayama/geometric branches; sufficient open only. Explicit compact recovery handles the q-normalization zero, finite-free monic specialization handles Y ramification, projective point/auxiliary generator change handles both point-pole quadratics.",
+  "fresh_compact_source_point_pole_resolution_and_ramification": {
+    "status": "PASS_THIRD_DEGREE27_OPEN_BY_POINT_POLE_RESOLUTION_AND_FINITE_FREE_RAMIFICATION",
+    "D27_degree": 27,
+    "D27_factor_count": 7,
+    "D27_squarefree": true,
+    "exact_compact_HL_I_W_LCLtranspose_C_skew_and_R_LCdiag_identity": true,
+    "compact_principal_P_full16_norm_unit_on_all10_new_values": true,
+    "four_projective_point_scales": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "new_auxiliary_generator": "Tnew=b*T; b=T-coefficient of coordinate1 of first normalized fourcycle point",
+    "all_exact_new_point_and_auxiliary_coefficients_regular_on_two_point_pole_quadratics": true,
+    "all106_fixed_rank_norm_Bezout_covers_full32_conjugates": true,
+    "compressed_minor_count": 39,
+    "all53_exact_parent_norms_unit_on_qplus_and_Y_branch_quartic": true,
+    "finite_free_monic_extension_used_at_Y_zero_without_etale_assumption": true,
+    "all_closed_D27_nonzero_Koszul_AS_both_r_both_Nak_all_branches": true,
+    "remaining27_roots_infinity_third_isomorphism_candidate_exhaustion_full_AS4_classification": false,
+    "seconds": 33.16080969599989
+  },
+  "all_closed_D27_nonzero_Koszul_AS": true,
+  "all_r_Nakayama_signs_and_geometric_branches": true,
+  "D27_squarefree_degree": 27,
+  "D27_factor_count": 7,
+  "remaining27_roots_and_infinite_parameter_classified": false,
+  "third_full_closed_isomorphism_and_original_candidate_exhaustion": false,
+  "full_AS4_classification": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "The remaining27 excluded values and infinity are not classified.",
+    "The original compact model is recovered exactly rather than assuming the original q-based square-root normalization remains invertible.",
+    "At Y=0 the finite-free monic coefficient algebra may be nonreduced; unit minors and generic zero identities, followed by geometric residue fields, are used without an etale assumption.",
+    "Third full closed isomorphism, original candidate exhaustion, fullAS4 classification, independent audit and novelty remain open."
+  ],
+  "seconds": 33.323804006000046
+}

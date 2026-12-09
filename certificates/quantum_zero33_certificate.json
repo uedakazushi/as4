@@ -1,0 +1,674 @@
+{
+  "status": "PASS",
+  "scope": "Every rank-(3,3) target with a hyperplane annihilator congruent to xy is excluded.",
+  "coefficient_ring": "Q(i), followed by Q[a]/(a4+1) for every residual field and every embedding.",
+  "charts": [
+    {
+      "chart": "01_z0",
+      "A_coefficients": [
+        "1",
+        "0",
+        "x",
+        "y",
+        "0",
+        "1",
+        "0",
+        "v"
+      ],
+      "constant_pivots": [
+        "-1 + I",
+        "-I",
+        "-I",
+        "-1",
+        "-1",
+        "-I",
+        "-1",
+        "-1"
+      ],
+      "residual_shape": [
+        8,
+        4
+      ],
+      "necessary_equations": [
+        "x**5",
+        "y**4",
+        "v**4 + v*x**3*(-5 + 5*I)/4 + x**4*(1 - 5*I)/4"
+      ],
+      "lex_basis": [
+        "v**4 + v*x**3*(-5/4 + 5*I/4) + x**4*(1/4 - 5*I/4)",
+        "v**3*x + v*x**3*(-3/2 + I) + x**4*(1/2 - I)",
+        "v**3*y",
+        "v**2*x**2 + v*x**3*(-3/2 + I/2) + x**4*(1/2 - I/2)",
+        "v**2*x*y",
+        "v**2*y**2",
+        "v*x**4",
+        "v*x**2*y",
+        "v*x*y**2",
+        "v*y**3",
+        "x**5",
+        "x**3*y",
+        "x**2*y**2",
+        "x*y**3",
+        "y**4"
+      ]
+    },
+    {
+      "chart": "01_z1",
+      "A_coefficients": [
+        "1",
+        "0",
+        "x",
+        "y",
+        "0",
+        "1",
+        "1",
+        "v"
+      ],
+      "constant_pivots": [
+        "-1 + I",
+        "-I",
+        "-1",
+        "-I",
+        "-1",
+        "I",
+        "-I",
+        "-1"
+      ],
+      "residual_shape": [
+        8,
+        4
+      ],
+      "necessary_equations": [
+        "y**2*(y - I)*(y**2 + y*(-1 + I) + I/2)"
+      ],
+      "lex_basis": [
+        "v + y**4*(31/17 + 5*I/17) + y**3*(-36/17 + 9*I/17) + y**2*(23/17 + 41*I/17) + y*(-1/2 + I/2) - 1/2 + I/2",
+        "x + y**4*(24/17 + 28*I/17) + y**3*(-35/17 - 21*I/17) + y**2*(-14/17 + 63*I/17) - y",
+        "y**5 - y**4 + y**3*(1 + 3*I/2) + y**2/2"
+      ]
+    },
+    {
+      "chart": "02",
+      "A_coefficients": [
+        "1",
+        "x",
+        "0",
+        "y",
+        "0",
+        "0",
+        "1",
+        "z"
+      ],
+      "constant_pivots": [
+        "-1 + I",
+        "-I",
+        "-1",
+        "-I",
+        "-1",
+        "-1",
+        "I",
+        "-I",
+        "-1",
+        "-1",
+        "-1",
+        "I"
+      ],
+      "residual_shape": [
+        4,
+        0
+      ]
+    },
+    {
+      "chart": "03",
+      "A_coefficients": [
+        "1",
+        "x",
+        "y",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "constant_pivots": [
+        "-1 + I",
+        "-I",
+        "-1",
+        "-I",
+        "-1",
+        "-I",
+        "-I",
+        "-1 + I"
+      ],
+      "residual_shape": [
+        8,
+        4
+      ],
+      "necessary_equations": [
+        "x**6 + 2*I*x**2*y**2",
+        "x**4*y + x**2*y**2*(-1 + I)",
+        "x**2*y**3 + y**4*(-1 + I)"
+      ],
+      "lex_basis": [
+        "x**6 + 2*I*x**2*y**2",
+        "x**4*y + x**2*y**2*(-1 + I)",
+        "x**3*y**2 + x*y**3*(-1 + I)",
+        "x**2*y**3 + y**4*(-1 + I)"
+      ]
+    },
+    {
+      "chart": "12",
+      "A_coefficients": [
+        "0",
+        "1",
+        "0",
+        "x",
+        "0",
+        "0",
+        "1",
+        "y"
+      ],
+      "constant_pivots": [
+        "-1",
+        "I",
+        "-I",
+        "-I",
+        "-1",
+        "-1",
+        "I",
+        "-1",
+        "-I",
+        "-1",
+        "I",
+        "-1"
+      ],
+      "residual_shape": [
+        4,
+        0
+      ]
+    },
+    {
+      "chart": "13",
+      "A_coefficients": [
+        "0",
+        "1",
+        "x",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "constant_pivots": [
+        "-1",
+        "I",
+        "-I",
+        "-1",
+        "-I",
+        "-1",
+        "I",
+        "-1",
+        "-I",
+        "-I",
+        "I",
+        "-1 + I"
+      ],
+      "residual_shape": [
+        4,
+        0
+      ]
+    },
+    {
+      "chart": "23",
+      "A_coefficients": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "constant_pivots": [
+        "-1",
+        "I",
+        "-I",
+        "-I",
+        "-1",
+        "I",
+        "-I",
+        "I"
+      ],
+      "residual_shape": [
+        8,
+        4
+      ]
+    }
+  ],
+  "full_kernel_cases": [
+    {
+      "case": "01_origin",
+      "A_coefficients": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "kernel_dimension": 4,
+      "full_kernel_H": "Matrix([[0, 0, t0], [0, 0, t1], [0, 0, t2], [0, 0, t3]])",
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "03_origin",
+      "A_coefficients": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "kernel_dimension": 4,
+      "full_kernel_H": "Matrix([[0, t0, 0], [0, t1, 0], [0, t2, 0], [0, t3, 0]])",
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "03_nonzero",
+      "A_coefficients": [
+        "1",
+        "1",
+        "a**2/2 + 1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "kernel_dimension": 1,
+      "full_kernel_H": "Matrix([[t0, t0*(a**2 - 1), 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]])",
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "23",
+      "A_coefficients": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "kernel_dimension": 4,
+      "full_kernel_H": "Matrix([[t0, 0, 0], [t1, 0, 0], [t2, 0, 0], [t3, 0, 0]])",
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "01_z1_y_0",
+      "A_coefficients": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "-(a - 1)*(a + 1)/2"
+      ],
+      "kernel_dimension": 1,
+      "full_kernel_H": "Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, t0, -t0]])",
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "01_z1_y_i",
+      "A_coefficients": [
+        "1",
+        "0",
+        "(a - 1)*(a + 1)",
+        "a**2",
+        "0",
+        "1",
+        "1",
+        "0"
+      ],
+      "kernel_dimension": 1,
+      "full_kernel_H": "Matrix([[t0, -t0, t0], [0, 0, 0], [0, 0, 0], [0, 0, 0]])",
+      "rank_three_minors": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "case": "01_z1_y_plus",
+      "A_coefficients": [
+        "1",
+        "0",
+        "(a - 1)*(a**2 + 1)/2",
+        "a**3 - a**2/2 + 1/2",
+        "0",
+        "1",
+        "1",
+        "-a*(a - 1)/2"
+      ],
+      "kernel_dimension": 1,
+      "full_kernel_H": "Matrix([[t0, -2*t0, t0*(-a**3 - a**2 + a + 1)], [t0*(a**3 - a), t0*(-a**3 + a**2 + a + 1), t0*(a**3 - a**2 - a - 1)], [t0*(-a**3 + a**2 - a - 1), t0*(a + 1), t0*(a**3 + a**2 - a - 1)], [t0*(a + 1), t0*(-a**2 - 2*a - 1), t0*(a**2 + 2*a + 1)]])",
+      "rank_three_minors": [
+        "-2*a**2*t0**3 + 2*a*t0**3 - 2*t0**3",
+        "0",
+        "a**3*t0**3 - a**2*t0**3 - a*t0**3 + t0**3",
+        "0"
+      ],
+      "B1_B2": [
+        "-a**3",
+        "0",
+        "(a - 1)*(a + 1)",
+        "0",
+        "(a - 1)*(a**2 + 1)",
+        "0",
+        "-(a - 1)*(a**2 + a + 1)",
+        "0",
+        "-a*(a - 1)",
+        "a**2*(a - 1)",
+        "a*(a - 1)",
+        "a",
+        "-1",
+        "a",
+        "1",
+        "-(a + 1)*(a**2 + 1)/2"
+      ],
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        36
+      ],
+      "exact_quotient_steps": [
+        {
+          "degree": 2,
+          "shape": [
+            16,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            1,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            64,
+            40
+          ],
+          "rank": 20,
+          "dimension": 20,
+          "free_columns": [
+            3,
+            7,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "degree": 4,
+          "shape": [
+            160,
+            80
+          ],
+          "rank": 44,
+          "dimension": 36,
+          "free_columns": [
+            3,
+            4,
+            20,
+            21,
+            22,
+            23,
+            25,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            43,
+            47,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            65,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "case": "01_z1_y_minus",
+      "A_coefficients": [
+        "1",
+        "0",
+        "-(a + 1)*(a**2 + 1)/2",
+        "-a**3 - a**2/2 + 1/2",
+        "0",
+        "1",
+        "1",
+        "-a*(a + 1)/2"
+      ],
+      "kernel_dimension": 1,
+      "full_kernel_H": "Matrix([[t0, -2*t0, t0*(a**3 - a**2 - a + 1)], [t0*(-a**3 + a), t0*(a**3 + a**2 - a + 1), t0*(-a**3 - a**2 + a - 1)], [t0*(a**3 + a**2 + a - 1), t0*(1 - a), t0*(-a**3 + a**2 + a - 1)], [t0*(1 - a), t0*(-a**2 + 2*a - 1), t0*(a**2 - 2*a + 1)]])",
+      "rank_three_minors": [
+        "-2*a**2*t0**3 - 2*a*t0**3 - 2*t0**3",
+        "0",
+        "-a**3*t0**3 - a**2*t0**3 + a*t0**3 + t0**3",
+        "0"
+      ],
+      "B1_B2": [
+        "-a**3",
+        "0",
+        "-(a - 1)*(a + 1)",
+        "0",
+        "(a + 1)*(a**2 + 1)",
+        "0",
+        "-(a + 1)*(a**2 - a + 1)",
+        "0",
+        "a*(a + 1)",
+        "a**2*(a + 1)",
+        "-a*(a + 1)",
+        "a",
+        "1",
+        "a",
+        "-1",
+        "-(a - 1)*(a**2 + 1)/2"
+      ],
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        36
+      ],
+      "exact_quotient_steps": [
+        {
+          "degree": 2,
+          "shape": [
+            16,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            1,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            64,
+            40
+          ],
+          "rank": 20,
+          "dimension": 20,
+          "free_columns": [
+            3,
+            7,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "degree": 4,
+          "shape": [
+            160,
+            80
+          ],
+          "rank": 44,
+          "dimension": 36,
+          "free_columns": [
+            3,
+            4,
+            20,
+            21,
+            22,
+            23,
+            25,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            43,
+            47,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            65,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    }
+  ],
+  "normalizations": "In01, z!=0 is normalized to1 by diagonal U scaling; in03, x!=0 is normalized to1. A nonzero scalar H is absorbed by V and the top scalar.",
+  "obstruction": "All kernels have H-rank at most two, except two branches whose exact quartic dimension is36.",
+  "remaining": "Nonzero quantum ratios other than +/-i, square/Jordan hyperplanes, independent audit and global coverage."
+}

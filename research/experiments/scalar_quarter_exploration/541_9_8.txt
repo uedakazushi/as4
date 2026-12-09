@@ -1,0 +1,70 @@
+
+--------------- INPUT DATA ---------------
+#variables                      11
+#equations                      15
+#invalid equations               0
+field characteristic    1073741789
+homogeneous input?               0
+signature-based computation      0
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       2
+generate pbm files               0
+------------------------------------------
+
+Legend for f4 information
+--------------------------------------------------------
+deg       current degree of pairs selected in this round
+sel       number of pairs selected in this round
+pairs     total number of pairs in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current f4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  4      11      18      39 x 337         5.31%       11 new       0 zero         0.00 | 0.00         
+  5      41      48     270 x 1577        1.83%       40 new       1 zero         0.00 | 0.00         
+  5       6     201      81 x 681         5.57%        6 new       0 zero         0.00 | 0.00         
+  6     228     235    1503 x 5864        1.10%      168 new      60 zero         0.02 | 0.02         
+  5       3    1050      58 x 613         7.08%        3 new       0 zero         0.00 | 0.00         
+  6      61    1033    1363 x 5916        1.64%       58 new       3 zero         0.01 | 0.01         
+  6      86    1271    1947 x 7862        1.41%       78 new       8 zero         0.03 | 0.03         
+  6       9    1784     545 x 3212        3.27%        9 new       0 zero         0.01 | 0.01         
+  6      59    1692    1597 x 7005        1.96%       53 new       6 zero         0.02 | 0.02         
+  5      34    1868     377 x 2450        3.13%       34 new       0 zero         0.01 | 0.01         
+  5       7    1498     180 x 1187        7.63%        7 new       0 zero         0.00 | 0.00         
+  6     427    1457    2606 x 8211        1.85%      105 new     323 zero         0.05 | 0.05         
+  5     135     993     534 x 2397        3.50%       16 new     119 zero         0.01 | 0.01         
+  5      20     791     295 x 1920        3.73%        4 new      16 zero         0.00 | 0.00         
+  5      15     793     360 x 2170        3.34%        2 new      13 zero         0.00 | 0.00         
+  6     440     771    2411 x 7346        1.46%       10 new     430 zero         0.02 | 0.02         
+  6      36     390    1685 x 5764        1.47%        4 new      32 zero         0.01 | 0.01         
+  7     375     382    8712 x 21481       0.54%       22 new     355 zero         0.09 | 0.09         
+  8     130     132   20269 x 44595       0.24%        5 new     125 zero         0.14 | 0.14         
+  5  compute kernel    1971 x 5396        1.88%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.01 | 0.01         
+  5  compute kernel     207 x 1440        5.64%        normal form time           0.00 | 0.00         
+                                                       8 new kernel elements
+                                                       8 new       0 zero         0.00 | 0.00         
+  3       4     205      66 x 68          3.41%        2 new       2 zero         0.00 | 0.00         
+  5  compute kernel     140 x 144         1.05%        normal form time           0.00 | 0.00         
+                                                       0 new kernel elements      0.00 | 0.00         
+      0.00 | 0.00         
+  5  compute kernel      16 x 12         16.67%        normal form time           0.00 | 0.00         
+                                                       4 new kernel elements
+                                                       4 new       0 zero         0.00 | 0.00         
+  3       5     206      11 x 12         16.67%        2 new       3 zero         0.00 | 0.00         
+  5  compute kernel      12 x 10         20.00%        normal form time           0.00 | 0.00         
+                                                       2 new kernel elements
+                                                       2 new       0 zero         0.00 | 0.00         
+  3       7     208      18 x 15         13.33%        0 new       7 zerodouble free or corruption (out)

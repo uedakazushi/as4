@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "scope": "all nonsemisimple triple eighth-root boundary",
+  "invariant_tensor_dimensions": [
+    13,
+    7
+  ],
+  "cyclic_equations": 512,
+  "degenerate_kernel_minor": "a**8*(a**2 + 1)",
+  "shear_obstructions": [
+    "eta*H",
+    "a²*rho*H"
+  ],
+  "necessary_unit": "H != 0 from outer rank2",
+  "curved_families": [
+    {
+      "q": "-a**2",
+      "g": "x",
+      "overlaps": 4,
+      "automorphism_condition": "c²=rh"
+    },
+    {
+      "q": "a",
+      "g": "z",
+      "overlaps": 4,
+      "automorphism_condition": "c²=r²"
+    },
+    {
+      "q": "-a",
+      "g": "z",
+      "overlaps": 4,
+      "automorphism_condition": "c²=r²"
+    }
+  ],
+  "denominators": "only powers of a and rational constants",
+  "limitations": "Homological input and exhaustiveness proofs in the text; independent audit pending."
+}

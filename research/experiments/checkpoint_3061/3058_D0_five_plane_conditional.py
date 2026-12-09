@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('work/3043_D0_conditional_planes.py').read_text();p=p.replace('subs[9]=-g[-2]/2','subs[9]=g[9]');p=p.replace("subs[8]=ctx.from_dict({(0,)*12+(int(m[0]),0):fmpq(str(c))for m,c in s.Poly(z8,xi,domain=s.QQ).terms()})","subs[8]=(g[-2]-3)*g[9]+g[-2]**2/2-3*g[-2]");p=p.replace('1,3,4,7,8,9,11','1,3,4,7,8,11');p=p.replace('z6,z10,h','z6,z8,z9,z10,h');p=p.replace(".replace('v10','z10')",".replace('v10','z10').replace('v9','z9')");p=p.replace('3043','3058');exec(compile(p,'five_plane_conditional','exec'))

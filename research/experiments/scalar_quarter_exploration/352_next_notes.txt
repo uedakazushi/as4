@@ -1,0 +1,10 @@
+352 Wbc normalization (not yet formal): Ubc(t,u,v,w,x)=(ab,ac,c²+t a²+uad,cd+v a²+wad,bc+d²+x a²). Full graph last has y ad; d→d-y a/2 yields t-u y/2,v-w y/2,x-y²/4 and y0. StabilizerY=0 with X,Z; h=u(X²-Z)-2Xw; (t,u,v,w,x)→(t-u h/2,u,v-Xt-(w-Xu)h/2,w-Xu,x-2Xv+(X²-Z)t-h²/4). Real coordinate restoration d-shift -h/2 after plane change. Torus weights t α²/C²,u αD/C²,v α²/(CD),w α/C,x α²/D².
+u!=0 chooseX=w/u,Z=-(w²+2t)/u², resultingt=w0,vbar=v-wt/u,xbar=x-2wv/u+(2w²t+t²)/u². vbar!=0 normalizeu=v1,leave x parameter. vbar0 onepoint requiresxbar!=0,normalizeu=x1.
+u0:t!=0,w²!=t chooseX=-v/(w²-t),Z to killx; ifw!=0normalizew1,t=kappa!=0,1; ifw0 t1. t=w²!=0: v unchanged byX,killxviaZ,normalizew1,v0/1. t0w!=0: X=-v/w², resultingx+v²/w²; onepointforcesnonzero,normalizew=x1. t=w0,v!=0: X=x/(2v), normalizev1. t=w=v0 alwaysoff-plane basepoint,exclude.
+Eight covering models (two continuous): G(z)=Ubc(0,1,1,0,z); H=Ubc(0,1,0,0,1); J(k)=Ubc(k,0,0,1,0),k!=0,1; K=Ubc(1,0,0,0,0); L0/L1=Ubc(1,0,0 or1,1,0); M=Ubc(0,0,0,1,1); N=Ubc(0,0,1,0,0).
+General full kernel alreadycomputed352_C_free_bc_full.json n4, Nminor81u5(tw-uv)6,Mminor18i u²(tw-uv)³. Newnormalizedmodels willavoidfactorstrata.
+353 future Wbd: Ubd(t,v,w,x,y)=(ab,ad,c²+t a²,cd+v a²+wac,bc+d²+x a²+yac). Fullgraphq1+uac killedbyc→c-u a/2 changingt-u²/4,v-wu/2,x-yu/2. Stabilizerb→b+Yd maps(x,y)→(x-Yv,y-Yw). Torus effective r=α/C,s=C/D weights(t,v,w,x,y)=(r²,r²s,rs,r²s²,rs²). Off-planebase iff z²+t=0,v+wz=0,x+yz=0.
+Ifw!=0: kill y,normalizew1. v!=0normalizev1→A(t,x),onepointiff(t+1,x)!=(0,0); v0,t!=0normalize t1→B(x)allx; v=t0→C(x),x!=0.
+Ifw0v!=0 killx,normalizev1. y!=0normalizey1→D(t)all; y0→E(t=0/1).
+Ifw=v0:y!=0,x!=0normalizey=x1→F(t),t!=-1; x0 requires t!=0normalizey=t1→G. y0,x!=0normalizex1,t0/1→H. y=x0 alwaysextra point.
+General kernel352_C_free_bd_full.json n4,Nminor-81(tw²+v²)^5(wx-vy),Mminor-18i(tw²+v²)²(wx-vy). Rationalfullbasisandcolumnexplorationwork352_cycles files. AllWbc/Wbdnormalizationshere still to verify.

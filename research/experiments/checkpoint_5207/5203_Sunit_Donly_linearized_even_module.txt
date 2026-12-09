@@ -1,0 +1,12 @@
+DONLY_LINEARIZED_EVEN_MODULE_EXIT 0 2.756816932998845 LINEARIZED_EVEN_Q_TARGET_BEGIN
+   ? 2nd module does not lie in the first
+   ? error occurred in or before work/5203_Sunit_AD_even_Hcubic_lift.sing line 31: `matrix TT=lift(II,TARGET);`
+   ? expected matrix-expression. type 'help matrix;'
+   ? `TT` is not defined
+   ? error occurred in or before work/5203_Sunit_AD_even_Hcubic_lift.sing line 33: `ck=ck+II[row,col]*TT[col,1];`
+// ** redefining ck (ncols(II);col++){ck=ck+II[row,col]*TT[col,1];}if(ck==TARGET[row,1]){passes++;}) work/5203_Sunit_AD_even_Hcubic_lift.sing:33
+// ** redefining col (int col=1;) work/5203_Sunit_AD_even_Hcubic_lift.sing:32
+   ? `TT` is not defined
+   ? error occurred in or before work/5203_Sunit_AD_even_Hcubic_lift.sing line 33: `ck=ck+II[row,col]*TT[col,1];`
+// ** redefining ck (ncols(II);col++){ck=ck+II[row,col]*TT[col,1];}if(ck==TARGET[row,1]){passes++;}) work/5203_Sunit_AD_even_Hcubic_lift.sing:33
+// ** redefining 

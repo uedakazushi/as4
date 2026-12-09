@@ -1,0 +1,103 @@
+\section{元Pfaffianの四次係数加群と三次核の全域基底}
+\label{sec:quarter-balanced-form-II-global-pfaffian-modules}
+\begin{theorem}
+前節の元の降下核と行列式一の座標変換を用い、
+\[
+ R=\mathbf Q[\xi^{\pm1},\eta^{\pm1}],\qquad
+ \mathbf Z=(Z_0,\ldots,Z_{11}),\qquad \sigma=Z_{11}
+ \tag{QBGd124}
+\]
+と置く。$\widehat C=\eta C$ の八行八列のPfaffian $p_I$ はcompact次数四の多項式である。
+その $R$ 線形包と零制限の線形包を
+\[
+ M=\langle p_I\rangle_R\subset R[\mathbf Z]_4,\qquad
+ M^0=\langle p_I|_{\sigma=0}\rangle_R
+       \subset R[Z_0,\ldots,Z_{10}]_4
+\]
+とする。さらに $U=\{q\in R[\mathbf Z]_3:\sigma q\in M\}$ と置く。
+全域で、それぞれ階数 $480,464,16$ の自由加群である。
+具体的に、元のPfaffianのLaurent係数線形結合 $\widetilde F_i$ と三次式 $B_j$ により
+\[
+ \begin{aligned}
+ M^0&=\bigoplus_{i=1}^{464}R E_i,
+       &\widetilde F_i|_{\sigma=0}&=E_i,\\
+ M&=\bigoplus_{i=1}^{464}R\widetilde F_i
+       \ \oplus\ \bigoplus_{j=1}^{16}R(\sigma B_j),
+       &U&=\bigoplus_{j=1}^{16}R B_j
+ \end{aligned}
+ \tag{QBGd125}
+\]
+となる。前節の五十四本の三次式の $R$ 線形包も $U$ に等しい。
+全ての基底と所属証明書は付属入力に指定する。
+この加群定理では $P$ も $\sigma$ も反転しない。
+\end{theorem}
+\begin{proof}
+\paragraph{元の四百九十五式から零制限の基底を作る。}
+全域巡回核の全七百九十二係数を新たに降下し、座標行列の多項式性、行列式一、最終座標の保存を確認する。
+その元の行列から全四百九十五Pfaffianを再構成する。
+零制限の共通 $\eta$ 冪と非零有理数倍を除いた行について、
+$\xi,\eta$ のLaurent単項式だけを単元として行消去する。
+四百六十四本 $E_i$ の選んだcompact単項式係数の小行列は、対角成分が一の上三角行列となる。
+同時に全ての行操作を元の全Pfaffianにも作用させ、$F_i|_{\sigma=0}=\eta^K E_i$ を保つ。
+$\widetilde F_i=\eta^{-K}F_i$ とすれば前半の表示を得る。
+四百九十五式全ての零制限がこの基底に属することを、各元の行の所属恒等式で確認する。
+
+\paragraph{三次核の十五方向と最後の一方向。}
+前節の五十四本の三次式から、同じ単元だけを用いて十五本の基底を取り出す。
+残る二十本の剰余は、一つのパラメータ係数原始三次式 $B_{16}$ の倍数
+$r_i=f_iB_{16}$ として、全係数で正確に分解される。
+$f_i$ を個別に反転することはしない。
+付属する有限B\'ezout証明書は、$R$ 内で
+\[
+ \sum_i a_i f_i=1,\qquad
+ B_{16}=\sum_i a_i r_i
+ \tag{QBGd126}
+\]
+を満たす。従って $B_{16}$ 自身が元の五十四式の $R$ 線形包に属する。
+これらの式に現れる分母は $\xi,\eta$ の冪と非零有理数だけである。
+
+最後の方向について、個別の単項式係数をピボットにする必要はない。
+付属するもう一つのB\'ezout恒等式により
+\[
+ \ell(B_{16})=1,\qquad
+ \ell(q)=\sum_m b_m[\mathbf Z^m]q,\qquad b_m\in R
+ \tag{QBGd127}
+\]
+という係数線形汎関数が得られる。
+先の十五個の係数ピボットと合わせた十六次係数小行列は、対角が一の上三角行列である。
+その独立性を全係数で確認し、元の五十四本全てがこの十六本で表されることも直接再生する。
+
+\paragraph{全ての元の行を被覆する。}
+最初の零制限消去で生じる三十一本の元の行の剰余は、$\sigma$ の倍数である。
+非零三次像の二十七本の表と残り四つの元の行を全て再生し、
+$\sigma$ で割った三次像が $B_1,\ldots,B_{16}$ に属することを確認する。
+これで全四百九十五個の $p_I$ が (QBGd125) の右辺に属する。
+逆向きの所属では、$F_i$ は元のPfaffianの行操作から得られ、
+$\sigma B_j$ は前節の五十四個の所属恒等式と (QBGd126) から元のPfaffianの線形包に属する。
+ここでも $\sigma$ の反転は用いない。
+
+零制限の係数ブロックの階数は四百六十四で、残る $\sigma B_j$ のブロックは (QBGd127) を含む十六次の単位上三角ブロックである。
+従って和は直和であり、全体は階数四百八十となる。
+$\sigma q\in M$ を零制限すれば $\widetilde F_i$ の係数は全て零となり、
+多項式環で $\sigma$ を消去して $q\in\langle B_j\rangle_R$ を得る。
+これで $U$ の表示も証明される。
+\end{proof}
+
+全変換の分母は指定した単元だけなので、任意の標数零の閉値 $\xi\eta\ne0$ で
+\[
+ \operatorname{rank}\langle p_I^0\rangle=464,\qquad
+ \operatorname{rank}\langle p_I\rangle=480,\qquad
+ \dim U_{\xi,\eta}=16
+ \tag{QBGd128}
+\]
+が成り立つ。これは有限体標本からの一般化ではなく、全域で可逆な係数ブロックによる結論である。
+原稿で扱うのは固定compact次数内の係数加群であり、生成イデアル全体が階数四百八十の加群であるという意味ではない。
+また、同定した $U$ は $\sigma q\in M$ を満たす三次部分であり、高い冪の飽和や全候補被覆を含めない。
+
+永久検証器は \texttt{code/} の次のファイルである。\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_}\par\noindent
+\texttt{form\_II\_global\_Pfaffian\_modules.py}}\par
+元の全核・Pfaffian、全行操作、二つの有限B\'ezout恒等式、全所属と係数ブロックを有理数上で再生する。
+検証時に外部の計算代数系や標本補間は使用しない。
+$\xi=0$ と $y=0$ の軸は既証の別の分類で扱っている。
+元の一般非零chartの被覆、全体分類、独立監査と新規性調査は引き続き未完了である。

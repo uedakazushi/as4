@@ -1,0 +1,192 @@
+{
+  "status": "PASS",
+  "scope": "Entire scalar +/-i,c0 GL4 orbit of U=<ab,ad,bd-a\u00b2,cd,d\u00b2-ac,bc>,baseP_b/P_c bothreduced. Thisprojection isNON-split at eitherpoint.",
+  "relations": "da=r ad,ba=r^-1ab,bd=i db+(1-i)a\u00b2,ca=i ac+(1-i)d\u00b2,cd=r dc,cb=-r^-1bc+2ad",
+  "parameters": "r nonzero andr!=+/-1;equivalentlyt!=0,+/-i withr=(t+i)/(t-i)",
+  "full_isomorphism_condition": "rprime=r orr^-1;equivalentlytprime=+/-t;quotientr+r^-1 inA1minus{+/-2}",
+  "full_Aut_group": "Gm\u00b2,connected,all mapsdiag(A,A\u00b2/D,D\u00b2/A,D);noextraallowedparametervalues",
+  "full_projection_kernel_dimension": 12,
+  "necessary_strict_QQ": {
+    "case": "all_rank_six",
+    "singular_version": "4.4.1",
+    "script_sha256": "086a3b04ddd5c5af30b921466fa7294d93cc56f067c68b3870a16941bc51941c",
+    "script": "certificates/scalar_quarter_two_point_balanced_model_complete/all_rank_six.sing",
+    "primitive_quartic_count": 493,
+    "unit": false,
+    "substitutions": {},
+    "necessary_targets": [
+      "v0",
+      "v2",
+      "v3",
+      "v5",
+      "v6",
+      "v7",
+      "v9",
+      "v11",
+      "2*v4 - v8",
+      "v1**2 + 2*v1*v10 + v8**2"
+    ]
+  },
+  "necessary_zero_indices": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11
+  ],
+  "additional_necessary": [
+    "2v4=v8",
+    "v1\u00b2+v8\u00b2+2v1v10=0"
+  ],
+  "SS_on_necessary_conic": "v1*v8*v10",
+  "PBW_order": "a<d<b<c,degreelex",
+  "critical_words": [
+    [
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      3
+    ],
+    [
+      2,
+      3,
+      0
+    ]
+  ],
+  "rules": [
+    {
+      "lead": [
+        3,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            0,
+            3
+          ],
+          "r"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        1,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            0,
+            1
+          ],
+          "1/r"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        1,
+        3
+      ],
+      "rhs": [
+        [
+          [
+            3,
+            1
+          ],
+          "I"
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          "1 - I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        2,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            0,
+            2
+          ],
+          "I"
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          "1 - I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        2,
+        3
+      ],
+      "rhs": [
+        [
+          [
+            3,
+            2
+          ],
+          "r"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        2,
+        1
+      ],
+      "rhs": [
+        [
+          [
+            1,
+            2
+          ],
+          "-1/r"
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          "2"
+        ]
+      ]
+    }
+  ],
+  "SS_determinant": "t\u00b2(t\u00b2+1)\u00b2/4",
+  "outer_flattening_minor": "-I*(t**2 + 1)**4/64",
+  "regularity_argument": "Full4overlapquadraticDiamond givesPBW/Koszul/HS4. Dual14641;quarticcyclicW middlepairrank6andouterminorunitonallallowedt\u21d2finiteFrobeniusdual,AS4,mu+i. No sample-onlyregularityoradditionalglobaldomain/noetherianhypothesis.",
+  "normalizer_argument": "BasepointsPb/PcforcepreservationS=<a,d>;UintersectionSym\u00b2S=<ad>forcesa,dmonomial. Pointfix+Sdiagforcesallshears0andBD=A\u00b2,AC=D\u00b2;either singleswapimpossible,combinedswapsendsr->r^-1. Sincefixedpointsofinversionr=+/-1areoutsidec0projection,AutisexactGm\u00b2.",
+  "excluded_parameter_scope": "r=+/-1 may migrate toothercommutatorstrata;not claimed nonregular here. Theyareoutside this fixedc0projection because symmetricprojectiondropsrank. r0/infareoutside displayed relations.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Onlythisfixedprojectionorbit;fullKroneckermodelatlas/othernonsplittwopoint/onepoint/fatdouble/empty/globalclassificationremainopen."
+  ]
+}

@@ -1,0 +1,28 @@
+ACTUAL_P -(r - 2)**4*(3*r**3 + 8)*(r**2 + 2*r + 4)**4/(32*r**9)
+ACTUAL_ORIGINAL_FAMILY_ALL15PF_RANK6_256CYCLIC_PASS 4.075990815000068
+Traceback (most recent call last):
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/fields.py", line 280, in from_expr
+    frac = self._rebuild_expr(sympify(expr), mapping)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/fields.py", line 274, in _rebuild_expr
+    return _rebuild(expr)
+           ^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/fields.py", line 267, in _rebuild
+    return domain.convert(expr)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/domain.py", line 415, in convert
+    raise CoercionFailed('%s is not in any domain' % element)
+sympy.polys.polyerrors.CoercionFailed: zoo is not in any domain
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/2626_y_line_actual_extra_family.py", line 35, in <module>
+    if mode=='sample':raw=[[K.from_sympy(K.to_sympy(co).subs(r,2))for co in row]for row in raw]
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/fractionfield.py", line 74, in from_sympy
+    return self.field.from_expr(a)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/fields.py", line 282, in from_expr
+    raise ValueError("expected an expression convertible to a rational function in %s, got %s" % (self, expr))
+ValueError: expected an expression convertible to a rational function in Rational function field in r over QQ_I with lex order, got zoo

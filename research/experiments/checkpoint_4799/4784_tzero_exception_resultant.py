@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,time
+from flint import fmpq_mpoly_ctx,fmpq_mpoly,fmpq_poly
+st=time.monotonic();r=json.load(open('work/4783_tzero_exception_invariant_pair.json'));ctx=fmpq_mpoly_ctx.get(('s','q'));s,q=ctx.gens();A=fmpq_mpoly(r['H_invariant'],ctx);B=fmpq_mpoly(r['H_reflected_invariant'],ctx);print('START_EXACT_RESULTANT',time.monotonic()-st,flush=True);R=A.resultant(B,'q');assert R and all(e[1]==0 for e in R.to_dict());degree=int(R.degrees()[0]);coeff=[0]*(degree+1)
+for (a,b),c in R.to_dict().items():coeff[int(a)]=c
+u=fmpq_poly(coeff);Path('work/4784_tzero_exception_resultant_polynomial.json').write_text(json.dumps({'coefficients':list(map(str,u.coeffs())),'degree':degree,'seconds':time.monotonic()-st})+'\n');print('PASS_EXACT_RESULTANT_COMPUTED',degree,time.monotonic()-st,flush=True);content,factors=u.factor();report={'status':'PASS_EXACT_TZERO_FINITE_EXCEPTION_RESULTANT_FACTORIZATION','degree':degree,'content':str(content),'factors':[{'degree':int(f.degree()),'multiplicity':int(e),'coefficients':list(map(str,f.coeffs()))} for f,e in factors],'seconds':time.monotonic()-st};Path('work/4784_tzero_exception_resultant_factorization.json').write_text(json.dumps(report,indent=2)+'\n');print(report['status'],[(v['degree'],v['multiplicity']) for v in report['factors']],report['seconds'],flush=True)

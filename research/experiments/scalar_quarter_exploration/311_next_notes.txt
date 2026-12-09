@@ -1,0 +1,26 @@
+311正式:被約3点かつU∩aV=<ac,ad>を排除。全6coef U=(ac,ad,bc+t a²+u ab,bd+v a²+w ab,cd+x a²+y ab)。被約性iff y!=0。b+=zaでx0、有限3pointは(t,v)neq(0,0)、cdswapでvneq0、diagでv=y1。全3coef y1_v1 kernel4, Mminor-(1+i)(tw-u)^3,Nminor-256i、Ccoordinate minor-256、66Pf H1²,H2²所属。Δ0再計算kernel5、t!=0 Mminor t²/4,Nminor(4+4i)t²,H all0。t0はw0/1で各kernel5,H0、Mminor-1/4,Nminor1/1024。証明とformalverifier完成、auditpending。
+
+312探索中（全annsupport1の非被約境界y0、証明未完了）:
+U=(ac,ad,bc+t a²+u ab,bd+v a²+w ab,cd+x a²)。diag(t,u,v,w,x)→(A²/BC t,A/C u,A²/BD v,A/D w,A²/CD x), b+=z a adds z(u,w) to(t,v)。
+x!=0 normalize x1。
+(u,w)neq0はcdswapでu!=0、u1にし、bshift t0。x1,u1を保つ残余diag C=D=Aにより v→(A/B)v,w fixed。v=0or1、w=lambda任意の2族:
+x1_e0 U=(ac,ad,bc+ab,bd+l ab,cd+a²);
+x1_e1 U=(ac,ad,bc+ab,bd+a²+l ab,cd+a²)。
+(u,w)=0は(t,v)=(0,0),(1,0),(1,1)の3const x1_zero,x1_one,x1_two。
+x=0: 全a!=0基点は t+u b=v+w b=0。
+Δ=tw-uv!=0ならcdswapでu!=0、shift t0, vneq0、diag u=v1, w0or1。2const x0_delta_w0/1 U=(ac,ad,bc+ab,bd+a²+h ab,cd)。
+Δ0で(u,w)neq0なら共通affine根がありoutside4thpoint⇒現在の3point対象外。
+Δ0でu=w0なら(t,v)neq0が必要（両0はline）。2const(t,v)=(1,0),(1,1):x0_zero_one/two。
+つまり2oneparam+7constで被覆（y0）。cy0_311_remaining.pyのfullkerneldataでx1_zero7/Hall0、x1one/two7、x0delta2つ7、x0zero2つ10。
+x1_e0generic7 Mminor lambda³(-1+i)/128,Nminor (1+i)(lambda+1)²/33554432。lambda0と-1でfullkernel別計算必要（Nminor-1はbasisdegenerationで真のrankjumpとは限らない）。
+x1_e1generic7 Mminor lambda³(1-i)/128,Nminor -i lambda(1-i)/33554432。lambda0別計算必要。
+work/cy0_312_pf.pyが全2generic+6constのCを実係数化・Pf計算中。coordinate変換の追加除外因子/分母を必ず確認。まだ正則性・orbit・排除は未証明。
+
+他の平方非包含2旗の探索（未証明）:
+ann2 W2=<b-c,d>, shear b,c+=z aでu_ab(bc)を0にして
+U=(a(b-c),ad,bc+t a²,bd+v a²+w ab,cd+x a²+y ab)。残余diag(A,B,B,D)。
+a!=0基点条件s²+t=v+w s=x+y s=0。
+全5param generic kernel4、Mminor(1+i)(-v y+w x)^3,Nminor-256i v y²(-v y+w x)^3。全H非零の大きな式。work/311_ann2.jsonあり。
+Δ=-v y+w x!=0ならcdではなくb/cswapで(v,w)↔(x,y)、v y!=0chartへ移せる。diagでv=y1⇒3param(t,w,x),Δ=w x-1。
+Δ0かつ(w,y)neq0ならswapでy!=0を選べる。y1としてx=k,v=w k。有限3点条件t+k²!=0。残余A/Bでk!=0を1にでき、t,w2params(t!=-1)。k0はt1,wparam。w=y0なら(v,x)neq0必要、swapでv1、t0or1,xparam。これらでann2被覆見込み、未実装未証明。
+ann3 W2=<b-c,b-d>は同時shearでbcのab係数0にしてU=(a(b-c),a(b-d),bc+t a²,bd+v a²+w ab,cd+x a²+y ab)。a!=0基点条件s²+t=s²+v+w s=s²+x+y s=0。fullgeneric kernel4まで計算したがminorが90sec timeout、未完了。work/cy0_311_otherflags.py。大きい5paramminor再試行を無制限にしない。別chart正規化、kernel制約minorの疎構造・小ブロック化を試す。

@@ -1,0 +1,128 @@
+\subsection{一交換子・冪零旗における縦方向の二つの必要条件}
+\label{subsec:minus-one-nil-flag-vertical}
+$V=\langle x,y,z,t\rangle$, $Tt=x$, $H=\ker T=\langle x,y,z\rangle$,
+$\tau=t^*$ とする。$Q_{uv}=u\otimes v+v\otimes u$ と書く。
+一交換子の場合、六次元の二次関係空間 $R$ の対称射影は五平面 $D$ である。
+反転奇成分の混合像は $I=\langle x^2,Q_{xy},Q_{xz}\rangle\subset D$ である。
+\begin{proposition}\label{prop:minus-one-nil-flag-vertical}
+中山 $-I$ のこの冪零型で所定の Hilbert 級数を持つ AS 正則代数なら、
+$D$ のある元は $\tau^2$ での評価が非零であり、
+$D\to\operatorname{Sym}^2(V/kx)$ は階数二である。
+従って旗に適合する基底で
+\[
+ D=I+\langle t^2+q,\ r+Q_{tu}\rangle,\qquad
+ q,r\in\operatorname{Sym}^2\langle y,z\rangle,\quad 0\ne u\in H,\quad
+ (r,u\bmod kx)\ne(0,0).
+\]
+\end{proposition}
+\begin{proof}
+$D$ の基底の対称行列を $P_1,\ldots,P_5$、対応する係数の対称行列を $G$ とし、
+$S_{ab,cd}=\sum G_{ij}(P_i)_{ab}(P_j)_{cd}$ とおく。
+平坦化の交代ブロックは $K_{ab,cd}=S_{ad,bc}-S_{ac,bd}$ である。
+交代の基底を $(yz,zx,xy,xt,yt,zt)$ と取ると、奇成分の混合列は最初の三列にのみあり、
+順に $-2x^2,-Q_{xy},-Q_{xz}$ である（奇 volume のスカラーを固定した）。
+従って最後の三列の全像は $R\cap\bigwedge^2V$ に入り、その階数は高々一である。
+これらの $K$ の列による写像を
+$L\colon H^*\to\bigwedge^2V$, $L\xi=K_{*,\xi\wedge\tau}$ と書く。
+
+$0\ne\xi\in H^*$ は $\xi(t)=0$ として延長する。
+$L\xi=0$ のとき、$\xi,\tau$ を座標とする二生成元商では、関係の交代射影は消える。
+これは平坦化の対称性と混合側の縦三列の消滅から従う。
+対称関係の制限まで一つの平方の張る空間に入れば、代数は
+$k\langle s,d\rangle/(s^2)$ に全射する。$dd,sd$ を任意に連結した長さ $2n$ の
+$2^n$ 語が一次独立であり、所定の多項式増大と矛盾する。
+
+まず $D$ の全元の $tt$ 成分が零と仮定する。$I$ に追加した二形式の
+$\tau$ での縮約を $u_1,u_2\in H$ とし、$U=\langle u_1,u_2\rangle$ とする。
+$\dim U\le1$ なら $\operatorname{Ann}(U)$ と $\ker L$ は $H^*$ で非自明に交わる。
+その方向では対称制限の交差項も $tt$ 項も消えて平方一つしか残らない。
+よって $u_1,u_2$ は独立である。
+$G$ の末尾 $2\times2$ を $J$、$u_i$ を並べた行列を $U_0$ とすると、
+$L$ の縦三行は $U_0JU_0^{\mathsf T}$ である。
+$J\ne0$ ならこの行列と $L$ は共に階数一で核が一致する。
+従って $\operatorname{Ann}(U)\subset\ker L$ となり、再び平方商を得る。
+
+残る $J=0$ では $G$ の末尾二行と最初の三列の交差部分は階数二である。
+実際その二行には奇成分もなく、従属なら対称射影は五次元にならない。
+この二方向の $I$ の行列を $Q_{xv_1},Q_{xv_2}$ と書くと $v_1,v_2\in H$ は独立であり、
+曲率式は
+\[
+ L\xi=\sum_{i=1}^2 u_i\wedge\bigl(\xi(v_i)x+\xi(x)v_i\bigr)
+ \quad\text{in }\bigwedge^2H
+\]
+を与える。$x\notin U$ なら、$U$ 上の $u\mapsto u\wedge x$ は単射なので、
+$\xi(x)=0$ への制限の階数が高々一であるためには $x\in\langle v_1,v_2\rangle$ が必要である。
+総和を保つ双対な基底変換で $v_1=x,v_2=v\notin kx$ とする。
+$\xi(x),\xi(v)$ の係数は $2u_1\wedge x+u_2\wedge v,\ u_2\wedge x$ で、
+$u_2$ と外積を取ると前者だけが非零になる。これは階数一以下に反する。
+$x\in U$ なら $u_1=x,u_2=u$ とする。このとき
+\[
+ L\xi=\xi(v_2)u\wedge x+\xi(x)(x\wedge v_1+u\wedge v_2).
+\]
+$v_2\in kx$ なら $L$ は $\operatorname{Ann}(U)$ で消える。
+それ以外は二つの係数汎関数が独立であり、後の括弧は $u\wedge x$ の倍である。
+$H/U$ 方向との外積成分を比較すると $v_1,v_2\in U$ なので同じ消滅を得る。
+いずれも平方商に矛盾し、第一の主張が出た。
+
+射影の核は $x\odot V$ との交わりであり、$I$ を含み次元は高々四である。
+階数一なら $D$ は $x\odot V$ と一形式 $P$ で生成される。
+その $tt$ 係数は非零なので、$t$ に水平ベクトルを加えて平方完成し、
+$y,z$ の基底を変えると $P=t^2+\alpha y^2+\beta z^2$ とできる。
+$(\alpha,\beta)=(0,0),(1,0),(1,1)$ で尽きる。
+基底 $(x^2,Q_{xy},Q_{xz},Q_{xt},P)$ で $G$ の上三角を行順に $a,\dots,o$ とすると
+\[
+ L=\begin{pmatrix}
+ 0&0&0\\-k&0&-n\beta\\h&n\alpha&0\\
+ m-e&-i&-l\\-i&-o\alpha&0\\-l&0&-o\beta
+ \end{pmatrix}.
+\]
+$\beta=0$ なら第4,6行と第1,3列の小行列式 $-l^2$ より $l=0$ で、
+最終列は消える。$z,t$ への制限は平方 $t^2$ のみとなる。
+$\alpha=\beta=1$ なら第2,3行および第5,6行を最後の二列で測り $n=o=0$ を得る。
+最後の三行の主小行列式から $i=l=0$ となり、最後の二列は消える。
+$y^2+z^2$ の非零等方汎関数を取り $x$ で零とすると、対称制限はやはり $t^2$ のみである。
+以上で階数一も排除した。最後に一般の $D$ で $tt$ 係数を一とした形式を平方完成し、
+他方の形式から $tt$ 項を除く。両形式の水平な $x$ 項は $I$ で消え、
+階数二条件が表示の最終条件を与える。
+
+さらに $u=0$ と仮定して、$t$ の符号のみを変える対合 $g$ を取る。
+全 $P_i$ が $g$ 不変なので $S$ とその曲率から得られる偶トップは不変である。
+奇トップは $x,x,y,z$ の置換だけを支持するため同様に不変である。
+よって $g$ はトップ $w$ を固定し、代数の次数付き自己同型となる。
+$R$ の負固有空間の次元を $b$ とすると、対称射影は全て正なので
+負固有空間は $R\cap\bigwedge^2V$ に含まれ、$b\in\{0,1\}$ である。
+対象の二次 Koszul 解消の係数空間は順に
+$k,V,R,V^*\otimes kw,kw$ である（第三項の同一視はトップの一文字縮約）。
+従って同変 Euler 等式から $g$ の次数別トレース級数は
+\[
+ \sum_{j\ge0}\operatorname{tr}(g\mid A_j)s^j
+ =\frac{1}{1-2s+(6-2b)s^2-2s^3+s^4}.
+\]
+各係数は正負固有空間の次元の差なので、その絶対値は $\binom{j+3}{3}$ 以下である。
+一方、分母を $s^2$ で割り $Y=s+s^{-1}$ とすると
+$(Y-1)^2+3-2b$ である。いずれの $b$ でも $Y$ の根は非実であるから、
+対応する相反根 $s,s^{-1}$ は単位円外と内に一つずつある。
+分子が一なのでトレース級数の収束半径は一未満となり、矛盾する。
+\end{proof}
+
+\begin{corollary}\label{cor:minus-one-nil-flag-changes}
+$W=H/kx$ と書き $q,r$ を $W$ の対称二形式とみなす。
+上の五平面を別の $(q',r',u')$ の五平面に運ぶ旗の基底変換は次式で尽きる。
+$A\in\mathrm{GL}(H)$ は $kx$ を保ち、$t\mapsto d t+h$、
+$d\lambda\ne0$, $b\in k$ として
+\[
+ dAu=\lambda u',\qquad dh=b u',\qquad
+ \lambda r'=\bar A r+Q_{\bar h,\overline{Au}},\qquad
+ d^2q'=\bar A q+\bar h^2-b r'.
+\]
+バーは $W$ での像または誘導作用とする。特に $u\notin kx$ なら
+$r$ の $\bar u^2$ 方向の係数を消すことができる。
+\end{corollary}
+\begin{proof}
+$P=t^2+q$, $S=r+Q_{tu}$ とし、両辺を $I$ で割る。
+縦平方係数の比較から像は順に $d^2P'+bS',\lambda S'$ でなければならない。
+$Q_{tH}$ と $\operatorname{Sym}^2 W$ の係数比較がちょうど四等式であり、
+これらは逆に二つの像を定める。最後は $A=1$, $d=\lambda=1$, $h=bu$ とすると
+$r'=r+2b\bar u^2$ となることによる。この判定は五平面の同値を扱う。
+代数同型の判定には残る平坦化の係数も必要である。
+\end{proof}

@@ -1,0 +1,9 @@
+CURVE_ODD_SCALE conic1 Z2 -u*(u**2 + 1)**6/(16*(u - 1)**8*(u + 1)**2) COEFFS ['4*(u - 1)**4*(u + 1)*(u**2 + 2*u - 1)/(u*(u**2 + 1)**4)', '8*(u - 1)**4*(u + 1)/(u**2 + 1)**4', '2*(u - 1)**4*(u + 1)*(u**2 + 2*u - 1)/(u*(u**2 + 1)**4)', '-4*(u - 1)**5*(u + 1)/(u**2 + 1)**4']
+Traceback (most recent call last):
+  File "/workspace/as4/work/1456_lambda3_onezero_curve_hilbert.py", line 19, in <module>
+    if qq:assert eval4(qq,max(map(sum,qq.monoms()))%2)==K.zero
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/1456_lambda3_onezero_curve_hilbert.py", line 12, in eval4
+    deg=sum(mon);assert deg%2==parity;term=co*Z2**((deg-parity)//2)
+                                           ~~^~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for *: 'FracElement' and 'Mul'

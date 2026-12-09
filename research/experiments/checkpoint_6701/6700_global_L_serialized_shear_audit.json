@@ -1,0 +1,19 @@
+{
+  "status": "PASS_ACTUAL_SERIALIZED_ALL_COLUMN_IDENTITIES_UNCHANGED_SOURCE_AND_TARGET_RECORDS_AND_REAL_NONPIVOT_NEGATIVE",
+  "source_sha256": "c7d0b567d297dbb6d11810ae85420f34e96c86c3d1915fcc01a611484d1073bb",
+  "transformed_sha256": "fb7375a7db9bfff43e4dd2e598faa3b162e2cfb9ebf4aa17e264bf37f6d9d9c2",
+  "constant_QQ_source_column_changes_checked": 24,
+  "source_columns": 812,
+  "targets": 3,
+  "all_unmodified_source_record_hashes_equal": true,
+  "all_target_record_hashes_equal": true,
+  "new_column_negative": {
+    "actual_source_key": 26,
+    "actual_nonpivot_word_row": 34,
+    "constant_coefficient_plus_one": true,
+    "same_original_columns_and_shear_coefficients": true,
+    "rejected_at_exact_mutated_row": true
+  },
+  "seconds": 6.218926025991095,
+  "scope": "Only supplied residual source-basis equivalence, no fresh original binding or global necessity."
+}

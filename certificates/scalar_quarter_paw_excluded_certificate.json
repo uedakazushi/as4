@@ -1,0 +1,203 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "All scalar +/-i c1 targets with paw marked four-independent-point projection are excluded.",
+  "full_pf8_groebner_basis": [
+    "t0**2*t2*t4",
+    "t0**2*t2*t5",
+    "t0**2*t2*t6 + t0*t2**2*t3/2 - t0*t2*t3**2",
+    "t0**2*t3*t4",
+    "t0**2*t3*t5",
+    "t0**2*t3*t6 + t0*t2*t3**2/2 - t0*t3**3",
+    "t0**2*t4**2",
+    "t0**2*t4*t5",
+    "t0**2*t4*t6",
+    "t0**2*t5**2",
+    "t0**2*t5*t6",
+    "t0**2*t6**2 - t2**2*t3**2/4 + t2*t3**3 - t3**4",
+    "t0*t1*t2*t4",
+    "t0*t1*t2*t5",
+    "t0*t1*t2*t6 + t1*t2**2*t3/2 - t1*t2*t3**2",
+    "t0*t1*t3*t4",
+    "t0*t1*t3*t5",
+    "t0*t1*t4**2",
+    "t0*t1*t4*t5",
+    "t0*t1*t4*t6 - t1*t3**2*t5",
+    "t0*t1*t5**2 + t0*t5**3",
+    "t0*t1*t5*t6 + t0*t5**2*t6 - t1*t3**2*t4",
+    "t0*t2**2*t4",
+    "t0*t2**2*t5",
+    "t0*t2**2*t6 + t2**3*t3/2 - t2**2*t3**2",
+    "t0*t2*t3*t4",
+    "t0*t2*t3*t5",
+    "t0*t2*t3*t6 + t2**2*t3**2/2 - t2*t3**3",
+    "t0*t2*t4**2",
+    "t0*t2*t4*t5",
+    "t0*t2*t4*t6",
+    "t0*t2*t5**2",
+    "t0*t2*t5*t6",
+    "t0*t2*t6**2 + t2**2*t3*t6/2 - t2*t3**2*t6",
+    "t0*t3**2*t4",
+    "t0*t3**2*t5",
+    "t0*t3**2*t6 + t1*t3**2*t4 - t1*t3**2*t5 + t2*t3**3/2 - t3**4",
+    "t0*t3*t4**2",
+    "t0*t3*t4*t5",
+    "t0*t3*t4*t6",
+    "t0*t3*t5**2",
+    "t0*t3*t5*t6",
+    "t0*t4**2*t5",
+    "t0*t4*t5**2",
+    "t0*t4*t5*t6",
+    "t1**2*t2*t4 - t1**2*t2*t5 + t1*t2**2*t5/2 - t1*t2*t5**2",
+    "t1**2*t4**2 - t1**2*t5**2 + t1*t2*t5**2 - 2*t1*t5**3 - t2**2*t5**2/4 + t2*t5**3 - t5**4",
+    "t1**2*t4*t5 - t1**2*t5**2 + t1*t2*t5**2/2 + t1*t3**2*t4 - t1*t3**2*t5 + t1*t4*t5**2 - 2*t1*t5**3 + t2*t5**3/2 - t5**4",
+    "t1*t2**2*t4 - t1*t2**2*t5 + t2**3*t5/2 - t2**2*t5**2",
+    "t1*t2*t3*t4",
+    "t1*t2*t3*t5",
+    "t1*t2*t4**2 - t1*t2*t5**2 + t2**2*t4*t5/2 + t2**2*t5**2/2 - t2*t4*t5**2 - t2*t5**3",
+    "t1*t2*t4*t5 - t1*t2*t5**2 + t2**2*t5**2/2 - t2*t5**3",
+    "t1*t2*t4*t6 - t1*t2*t5*t6 + t2**2*t5*t6/2 - t2*t5**2*t6",
+    "t1*t3*t4**2",
+    "t1*t3*t4*t5",
+    "t1*t3*t5**2 + t3*t5**3",
+    "t1*t4**2*t5 - t1*t4*t5**2 + t2*t4*t5**2/2 - t4*t5**3",
+    "t2**2*t3*t4",
+    "t2**2*t3*t5",
+    "t2*t3**2*t4",
+    "t2*t3**2*t5",
+    "t2*t3*t4**2",
+    "t2*t3*t4*t5",
+    "t2*t3*t4*t6",
+    "t2*t3*t5**2",
+    "t2*t3*t5*t6",
+    "t3**3*t4",
+    "t3**3*t5",
+    "t3**2*t4**2",
+    "t3**2*t4*t5",
+    "t3**2*t5**2",
+    "t3*t4**2*t5",
+    "t3*t4*t5**2"
+  ],
+  "two_exhaustive_irreducible_components": [
+    {
+      "component": "X",
+      "zero_coordinates": [
+        "t4",
+        "t5"
+      ],
+      "irreducible_quadric": "2*t0*t6 + t2*t3 - 2*t3**2",
+      "pfaffian_ideal_after_substitution": [
+        "t0**2*t2*t6 + t0*t2**2*t3/2 - t0*t2*t3**2",
+        "t0**2*t3*t6 + t0*t2*t3**2/2 - t0*t3**3",
+        "t0**2*t6**2 - t2**2*t3**2/4 + t2*t3**3 - t3**4",
+        "t0*t1*t2*t6 + t1*t2**2*t3/2 - t1*t2*t3**2",
+        "t0*t2**2*t6 + t2**3*t3/2 - t2**2*t3**2",
+        "t0*t2*t3*t6 + t2**2*t3**2/2 - t2*t3**3",
+        "t0*t2*t6**2 + t2**2*t3*t6/2 - t2*t3**2*t6",
+        "t0*t3**2*t6 + t2*t3**3/2 - t3**4"
+      ],
+      "quadric_square_in_ideal": true,
+      "all_original_pfaffians_divisible_by_quadric": true,
+      "hessian_rank": 4,
+      "nonzero_hessian_4_minor": {
+        "indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "determinant": "4"
+      },
+      "dense_open_nonzero_coordinate": "t0",
+      "solved_coordinate": "t6",
+      "solution": "t3*(-t2 + 2*t3)/(2*t0)",
+      "symmetric_block_generic_rank": 3,
+      "rational_row_kernel": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-32*I*t1*t2*t3 + 64*I*t1*t3**2 + 16*I*t2**2*t3 - 32*I*t2*t3**2"
+        ],
+        [
+          "-64*I*t0*t1*t3 + 32*I*t0*t2*t3",
+          "0"
+        ],
+        [
+          "0",
+          "-64*I*t0*t1*t3 + 32*I*t0*t2*t3"
+        ],
+        [
+          "0",
+          "-64*I*t0*t1*t3 + 32*I*t0*t2*t3"
+        ]
+      ],
+      "all_specializations_symmetric_rank_at_most": 3
+    },
+    {
+      "component": "Y",
+      "zero_coordinates": [
+        "t0",
+        "t3"
+      ],
+      "irreducible_quadric": "2*t1*t4 - 2*t1*t5 + t2*t5 - 2*t5**2",
+      "pfaffian_ideal_after_substitution": [
+        "t1**2*t2*t4 - t1**2*t2*t5 + t1*t2**2*t5/2 - t1*t2*t5**2",
+        "t1**2*t4**2 - t1**2*t5**2 + t1*t2*t5**2 - 2*t1*t5**3 - t2**2*t5**2/4 + t2*t5**3 - t5**4",
+        "t1**2*t4*t5 - t1**2*t5**2 + t1*t2*t5**2/2 + t1*t4*t5**2 - 2*t1*t5**3 + t2*t5**3/2 - t5**4",
+        "t1*t2**2*t4 - t1*t2**2*t5 + t2**3*t5/2 - t2**2*t5**2",
+        "t1*t2*t4**2 - t1*t2*t5**2 + t2**2*t4*t5/2 + t2**2*t5**2/2 - t2*t4*t5**2 - t2*t5**3",
+        "t1*t2*t4*t5 - t1*t2*t5**2 + t2**2*t5**2/2 - t2*t5**3",
+        "t1*t2*t4*t6 - t1*t2*t5*t6 + t2**2*t5*t6/2 - t2*t5**2*t6",
+        "t1*t4**2*t5 - t1*t4*t5**2 + t2*t4*t5**2/2 - t4*t5**3"
+      ],
+      "quadric_square_in_ideal": true,
+      "all_original_pfaffians_divisible_by_quadric": true,
+      "hessian_rank": 4,
+      "nonzero_hessian_4_minor": {
+        "indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "determinant": "4"
+      },
+      "dense_open_nonzero_coordinate": "t1",
+      "solved_coordinate": "t4",
+      "solution": "t5*(2*t1 - t2 + 2*t5)/(2*t1)",
+      "symmetric_block_generic_rank": 3,
+      "rational_row_kernel": [
+        [
+          "0",
+          "(64*I*t1*t5*t6**2 - 32*I*t2*t5*t6**2 + 64*I*t5**2*t6**2)/t1"
+        ],
+        [
+          "-64*I*t1*t6**2 + 32*I*t2*t6**2 - 64*I*t5*t6**2",
+          "0"
+        ],
+        [
+          "0",
+          "-64*I*t1*t6**2 + 32*I*t2*t6**2 - 64*I*t5*t6**2"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "all_specializations_symmetric_rank_at_most": 3
+    }
+  ],
+  "boundary_argument": "Each homogeneous quadric has rank4, hence is irreducible. The chosen nonzero-coordinate open is dense. Polynomial fourth minors vanish on it, hence on the entire irreducible quadric, including all parameter boundaries.",
+  "limitations": [
+    "Remaining seven marked graph supports, other base schemes, c0 and global strata remain open.",
+    "This is an exclusion by actual symmetric rank, not an AS regularity classification of lower-rank projections.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

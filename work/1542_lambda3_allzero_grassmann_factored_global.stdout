@@ -1,0 +1,105 @@
+
+Legend for f4 information
+--------------------------------------------------------
+deg       current degree of pairs selected in this round
+sel       number of pairs selected in this round
+pairs     total number of pairs in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current f4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  3       1      10       5 x 30         41.33%        1 new       0 zero         0.00 | 0.00
+  4       1      10       8 x 62         27.42%        1 new       0 zero         0.00 | 0.00
+  4       1      10      28 x 128        12.05%        0 new       1 zero         0.00 | 0.00
+  7       3       9     204 x 537         3.42%        3 new       0 zero         0.00 | 0.00
+  6       5      14     216 x 777         3.88%        5 new       0 zero         0.00 | 0.00
+  6       5      29     396 x 1562        2.91%        3 new       2 zero         0.00 | 0.00
+  7      27      33    1109 x 3441        2.11%       19 new       8 zero         0.00 | 0.00
+  6      10      47     430 x 1616        4.82%        9 new       1 zero         0.00 | 0.00
+  7      70      79    1327 x 3640        4.22%       31 new      39 zero         0.01 | 0.01
+  7      44     124    1461 x 4161        4.31%       26 new      18 zero         0.02 | 0.02
+  7      13     195    1443 x 4150        4.74%        9 new       4 zero         0.01 | 0.01
+  8     223     226    4061 x 9063        3.88%       63 new     160 zero         0.17 | 0.17
+  6      17     263     264 x 1129        6.76%       17 new       0 zero         0.00 | 0.00
+  6      52     306     544 x 1833        8.97%       40 new      12 zero         0.01 | 0.01
+  6      46     332     645 x 2086        9.06%       36 new      10 zero         0.01 | 0.01
+  6      50     412     715 x 2113       10.60%       43 new       7 zero         0.02 | 0.02
+  6      14     559     695 x 2083       12.23%       12 new       2 zero         0.01 | 0.01
+  7     574     613    2796 x 5079        9.71%      213 new     366 zero         0.36 | 0.36
+  6     135     843    1064 x 2588       15.26%       61 new      75 zero         0.05 | 0.05
+  6     134     880    1094 x 2515       15.55%       48 new      95 zero         0.05 | 0.05
+  6     179     919    1131 x 2409       14.84%       17 new     167 zero         0.04 | 0.04
+  6      50     804    1104 x 2560       13.45%       15 new      36 zero         0.02 | 0.02
+  6      32     807     639 x 1627       14.02%        3 new      30 zero         0.01 | 0.01
+  6      15     780     696 x 1946       13.88%        1 new      14 zero         0.01 | 0.01
+  7     684     771    3753 x 5520        8.74%       57 new     639 zero         0.44 | 0.44
+  7     117     344    3104 x 5357        7.64%       21 new      96 zero         0.12 | 0.12
+  7      35     309    2944 x 5248        7.41%       10 new      25 zero         0.06 | 0.06
+  7       7     332    1658 x 3515        9.70%        2 new       5 zero         0.02 | 0.02
+  8     339     339    7763 x 10977       4.21%       15 new     326 zero         0.70 | 0.70
+  8      24      86    6414 x 9757        4.05%        1 new      23 zero         0.11 | 0.11
+  9      68      68   12040 x 16486       2.37%        2 new      66 zero         0.35 | 0.35
+  9       5      10   15220 x 20143       1.93%        0 new       5 zero         0.17 | 0.17
+ 10       5       5   20852 x 26758       1.37%        0 new       5 zero         0.23 | 0.23
+------------------------------------------------------------------------------------------------------
+reduce final basis     3062 x 6864        4.67%      310 new       0 zero         0.04 | 0.04
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)        3.05 sec
+overall(cpu)            3.05 sec
+select                  0.11 sec   3.7%
+symbolic prep.          0.69 sec  22.5%
+update                  0.09 sec   3.0%
+convert                 0.05 sec   1.7%
+linear algebra          2.09 sec  68.6%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   310
+#terms in basis              287355
+#pairs reduced                 2985
+#GM criterion                312630
+#redundant elements             492
+#rows reduced                  6352
+#zero reductions               2237
+max. matrix data              20852 x 26758 (1.373%)
+max. symbolic hash table size  2^15
+max. basis hash table size     2^16
+-----------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+[1][2][110][134][49][13][1]
+#polynomials to lift            310
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+multi-mod overall(elapsed)      0.67 sec
+learning phase                  0.00 Gops/sec
+application phase               0.00 Gops/sec
+-----------------------------------------
+
+multi-modular steps
+------------------------------------------------------------------------------------------------------
+{1}{2}<1.29%><12.90%>{4}<31.29%><61.94%><64.84%><65.81%>{8}{16}<70.97%><71.29%><72.26%><75.81%><78.06%><85.48%>{32}<94.84%>{64}<98.39%><99.35%><100.00%>
+------------------------------------------------------------------------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+Max coeff. bitsize             1316
+#primes                          94
+#bad primes                       0
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+CRT     (elapsed)               0.42 sec
+ratrecon(elapsed)               0.32 sec
+-----------------------------------------

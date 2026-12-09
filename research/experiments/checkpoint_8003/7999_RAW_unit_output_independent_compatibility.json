@@ -1,0 +1,25 @@
+{
+  "status": "PASS_RAW_MEMORY_OUTPUT_BYTE_IDENTICAL_ARITHMETIC_TRACE_AND_FULL_NATIVE_REPLAY_ACTUAL_DELETE_RESTORE",
+  "cases": [
+    {
+      "steps": 2,
+      "matrix_RAW_identical_to_legacy": true,
+      "trace_RAW_identical_to_legacy": true,
+      "all_actual_RAW_output_native_replay": true,
+      "actual_RAW_child_deleted_and_restored": true
+    },
+    {
+      "steps": 4,
+      "matrix_RAW_identical_to_legacy": true,
+      "trace_RAW_identical_to_legacy": true,
+      "all_actual_RAW_output_native_replay": true,
+      "actual_RAW_child_deleted_and_restored": true
+    }
+  ],
+  "fresh_three_hash_wrong_actual_RAW_output_rejected": true,
+  "reference_sympy_checks": [
+    82,
+    68
+  ],
+  "actual_research_RAW_unit_not_yet_run": true
+}

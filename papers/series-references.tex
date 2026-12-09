@@ -1,0 +1,18 @@
+% Shared cross-document references. Build the series with code/build_pdfs.py.
+% ASFourDocument is the basename of the current main TeX source.
+% Every paper has its own bibliography; import theorem labels, not bibcite keys.
+% ltjsarticle's default subsection counters omit a custom section prefix.
+% Keep these definitions dynamic: each paper sets \thesection after this input.
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\newcommand{\ASFourExternal}[1]{%
+  \edef\ASFourTarget{#1}%
+  \ifx\ASFourDocument\ASFourTarget\else
+    \externaldocument[][nocite]{build/#1}[#1.pdf]%
+  \fi}
+\ASFourExternal{as4}
+\ASFourExternal{as4-spectra}
+\ASFourExternal{as4-calabi-yau}
+\ASFourExternal{as4-scalar-minus}
+\ASFourExternal{as4-scalar-quarter}
+\ASFourExternal{finite_cubic_pfaffian_ja}

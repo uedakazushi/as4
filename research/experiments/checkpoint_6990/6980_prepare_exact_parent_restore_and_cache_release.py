@@ -1,0 +1,12 @@
+from pathlib import Path
+import json,hashlib,subprocess,datetime
+root=json.load(open('work/6979_actual_root_literal_replay_full_bytes_binding.json'));assert root['pivots']==7 and root['completion_events']==3
+r=json.load(open('work/6912_current309_exact_pair_reduction_report.json'));rels=r['relations'];assert len(rels)==4 and all(q['valid']for q in rels);lines=[str(len(rels))]
+for q in rels:lines +=['2',str(q['deleted_row']),str(q['retained_row']),q['rho_QQscalar'],q['rho_unknown_numerator'],' '.join(map(str,q['rho_known_factor_powers']))]
+Path('work/6980_restore_four_row_relations.txt').write_text('\n'.join(lines)+'\n')
+p=Path('work/6919_actual_unknown_divisor_pivot_factorized.bin.gz');binding=json.load(open('work/6926_divisor_inverse_all_bytes_binding.json'));finite=json.load(open('work/6960_two_pivots_one_completion_independent.json'));h=hashlib.file_digest(p.open('rb'),'sha256').hexdigest();assert h==binding['input_compressed_sha256']==finite['source_file_sha256']
+assert not subprocess.check_output(['git','ls-files',str(p)])and subprocess.run(['git','check-ignore','-q',str(p)]).returncode==0
+for folder in ['research_inputs','code']:
+ q=subprocess.run(['rg','-l','-F',p.name,folder],capture_output=True,text=True);assert q.returncode==1
+out=dict(status='REGENERABLE_OLD_INPUT_CACHE_REMOVED_AFTER_CURRENT_CHILD_TRACE_AND_EXACT_ROOT_REPLAY_PARENT_RESTORE_IN_PROGRESS',time_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),path=str(p),bytes=p.stat().st_size,sha256=h,uncompressed_sha256=finite['source_uncompressed_sha256'],last_verified_current='work/6954_after_failed_export_retry_factorized.bin.gz',actual_verified_root_replay='work/6977_actual_root_literal_replay_factorized.bin.gz',root_full_bytes_binding='work/6979_actual_root_literal_replay_full_bytes_binding.json',regeneration=['6972:initialfourrowprojectionzero-pivots fromroot6977 using6980literalfile ->original6912; match6915outputfullrawSHA','6916:exactdivisoronepivot using6919choice fromrestored6912 ->original6919; match6960sourcefullrawSHA'],literal_unknown_pivot_and_all_multipliers='work/6919_actual_unknown_divisor_pivot_literal_pivot_and_multipliers.json.gz',formal_inputs_unchanged=True,reason='Space for exact regeneration audit and next row-projected prefix. Current child and source6886 remain; all recorded operators and exact hash bindings retained.')
+Path('work/6980_removed_regenerable_old_input_cache.json').write_text(json.dumps(out,indent=2)+'\n');p.unlink();print(out['status'],out['bytes'])

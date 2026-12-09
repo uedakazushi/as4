@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "mathematical_revision": 477,
+  "papers": [
+    {
+      "id": "M",
+      "path": "papers/as4.tex",
+      "section_prefix": "",
+      "role": "中山自己同型の簡約・有限係数分類・全同型・可構成性"
+    },
+    {
+      "id": "S",
+      "path": "papers/as4-spectra.tex",
+      "section_prefix": "S",
+      "role": "スペクトル下降、単冪解除、共通の正則性補題と個別同型"
+    },
+    {
+      "id": "C",
+      "path": "papers/as4-calabi-yau.tex",
+      "section_prefix": "C",
+      "role": "中山が恒等となる代数の全許容係数分類"
+    },
+    {
+      "id": "N",
+      "path": "papers/as4-scalar-minus.tex",
+      "section_prefix": "N",
+      "role": "中山が負恒等となる代数の全許容係数分類"
+    },
+    {
+      "id": "Q",
+      "path": "papers/as4-scalar-quarter.tex",
+      "section_prefix": "Q",
+      "role": "中山が原始四乗根スカラーとなる代数の幾何と全被覆"
+    },
+    {
+      "id": "F",
+      "path": "papers/finite_cubic_pfaffian_ja.tex",
+      "section_prefix": "F",
+      "role": "第一形式の有限三次被覆・Pfaffian降下・全閉係数分類"
+    }
+  ],
+  "proof_input_count": 1563,
+  "proof_sources_sha256": "1cbb99234b6e3d1e4f145b6d555cf8fe7c00e305cf00557bbbe17b836aead968",
+  "proof_input_scope": "Entry inputs from outside research/proofs; recursive inputs are counted separately.",
+  "recursive_proof_input_count": 1570,
+  "recursive_proof_sources_sha256": "06f3adf83acce83628f9a38b65d96adc56c9ad286c8aabb22a783ebd94a9d517",
+  "proof_digest_encoding": "SHA256 of sorted repository-relative paths encoded as UTF-8, each followed by NUL and the 32 raw SHA256 bytes of that source.",
+  "independent_papers": [
+    {
+      "path": "papers/nonkoszul_frobenius_ja.tex",
+      "role": "二次 Frobenius 性が Koszul 性を保証しない具体的反例"
+    }
+  ],
+  "editorial_revision": 21
+}

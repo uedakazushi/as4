@@ -1,0 +1,175 @@
+{
+  "status": "PASS",
+  "scope": "Symmetric quadratic relations only; scalar Nakayama -I.",
+  "universal_clifford_PBW": {
+    "overlap_count": 20,
+    "coefficient_ring": "Q[h00,h01,...,h33]",
+    "basis": "sixteen square-free strictly increasing words over the central ring"
+  },
+  "finite_regularity_matrix_shape": [
+    56,
+    80
+  ],
+  "cyclic_family": {
+    "quadrics": [
+      "-t*y1*y2 + y0**2",
+      "-t*y2*y3 + y1**2",
+      "-t*y0*y3 + y2**2",
+      "-t*y0*y1 + y3**2"
+    ],
+    "maximal_minor_columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      45,
+      46,
+      47,
+      48,
+      49,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      65,
+      66,
+      68,
+      69,
+      74,
+      75,
+      78,
+      79
+    ],
+    "maximal_minor": "-(t - 1)**5*(t + 1)**5*(t**2 + 1)**5",
+    "regular_iff": "t^4 != 1",
+    "all_boundary_roots": [
+      {
+        "parameter": "1",
+        "dual_dimensions_through_five": [
+          1,
+          4,
+          6,
+          5,
+          5,
+          5
+        ],
+        "primal_degree_three": 21
+      },
+      {
+        "parameter": "-1",
+        "dual_dimensions_through_five": [
+          1,
+          4,
+          6,
+          5,
+          5,
+          5
+        ],
+        "primal_degree_three": 21
+      },
+      {
+        "parameter": "I",
+        "dual_dimensions_through_five": [
+          1,
+          4,
+          6,
+          5,
+          5,
+          5
+        ],
+        "primal_degree_three": 21
+      },
+      {
+        "parameter": "-I",
+        "dual_dimensions_through_five": [
+          1,
+          4,
+          6,
+          5,
+          5,
+          5
+        ],
+        "primal_degree_three": 21
+      }
+    ],
+    "top_tensor": "coefficients depend only on the four multiplicities; see code and proof",
+    "flattening_minor_indices": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      11
+    ],
+    "flattening_minor": "t^4-1"
+  },
+  "generic_orbit_dimension": {
+    "Lie_matrix_shape": [
+      24,
+      16
+    ],
+    "minor_rows_and_columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "minor": "-360*t**10*(t**2 - 2*t + 2)*(t**2 + 2*t + 2)",
+    "scalar_kernel_at_t_two": true,
+    "Grassmann_open_dimension": 24,
+    "generic_PGL4_orbit_dimension": 15,
+    "generic_quotient_dimension": 9
+  },
+  "limitations": [
+    "General equivalence uses the written complete-intersection proof.",
+    "No full GL4 orbit normal forms for quadric webs are claimed.",
+    "The general scalar Nakayama loci and independent audit remain open.",
+    "The graded Clifford regularity criterion is classical, not claimed as new."
+  ]
+}

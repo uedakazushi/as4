@@ -1,0 +1,25 @@
+POINT_READY 1.2146530610007176
+CYCLE_STEP 0 1.3457393479984603
+CYCLE_STEP 1 1.4765013430005638
+CYCLE_STEP 2 1.5996084559992596
+CYCLE_STEP 3 1.7282966999991913
+SIX_POINTS_PASS embedding 1009 469 439 3 31 1.7298212579989922
+{
+  "model_den_factors": [
+    "x",
+    "x + 1",
+    "x^2 + (-1)*x + 1"
+  ],
+  "points_den_factors": [
+    "x"
+  ],
+  "disc_den_factors": [
+    "x"
+  ],
+  "disc_norm_numerator_factors": [
+    "x + (-1)",
+    "x + 1",
+    "x^2 + (-1)*x + 1",
+    "x^2 + x + 1"
+  ]
+}

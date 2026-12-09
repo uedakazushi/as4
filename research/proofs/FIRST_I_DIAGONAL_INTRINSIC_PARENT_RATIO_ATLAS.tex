@@ -1,0 +1,130 @@
+\section{元対象ASの内在的親比率による有限幾何学的atlas}
+\label{sec:first-I-intrinsic-parent-ratio}
+
+\begin{theorem}[内在平面の親比率と左右階数の三分岐]
+\label{thm:first-I-diagonal-intrinsic-parent-ratio-atlas}
+前節の全対角元主Pfaffian可逆対象ASを取る。
+二次双対を $E$、いずれかの冪零元を $v$ とし、
+$K_v=\ker B_v$ とする。
+任意の $e\in K_v\setminus kv$ に対し、唯一のscalar $\kappa_v$ が存在して
+\[
+ ve-ev=\kappa_v(ve+ev),\qquad ve+ev\ne0
+\]
+となる。$\kappa_v$ は $e$ の選択と $v$ の非零scalar倍に依存しない。
+左右乗法の階数を $r_L=\dim vE_1,r_R=\dim E_1v$ とすると、
+\[
+\begin{array}{c|c|c}
+ \kappa_v& (r_L,r_R)&\text{親関係}\\\hline
+ -1&(2,3)&ve=0,\ ev\ne0\\
+ 1&(3,2)&ev=0,\ ve\ne0\\
+ \kappa_v\ne\pm1&(3,3)&ve=qev,\quad q=(1+\kappa_v)/(1-\kappa_v)\ne0,-1
+\end{array}
+\]
+が必要十分である。
+両nilに付随する比率の非順序対は次数付き代数同型の不変量となる。
+構成族の $\kappa_v=i$ を元全ASへ仮定するものではない。
+\end{theorem}
+
+\begin{proof}
+まず、対称積の微分
+\[
+ S_v:E_1\longrightarrow E_2,\qquad x\longmapsto vx+xv
+\]
+の核が $kv$ であることを示す。
+$t=u+u^{-1}$、$z=-u^{-1}$、$v=(0,1,z,0)$ とする。
+元の対称六枠への収縮は、列順序 $a,b,c,d$ で
+\[
+\begin{pmatrix}
+1&0&0&0\\
+0&0&0&0\\
+0&0&0&1\\
+0&0&0&z\\
+-z&0&0&0\\
+nz&2+tz&2z+t&0
+\end{pmatrix}
+\]
+である。
+行 $0,2,5$、列 $a,d,c$ の実小行列式は
+$2z+t=u-u^{-1}$ であり、許容領域で可逆である。
+また $z^2+tz+1=0$ より上の行列は $v$ を殺すので、核は正確に $kv$ である。
+主Pfaffian可逆の $C_{SS}$ は非退化であるため、
+この収縮の核と $E_2$ における対称積の核は一致する。
+もう一方のnilには $u\mapsto u^{-1}$ を用いる。
+
+$E_2$ の対合 $B(x,y)=\lambda(xy)$ は非退化交代的である。
+$L=vE_1,R=E_1v$ と置く。
+$v^2=0$ と巡回性から $B(L,R)=0$、また
+\[
+ B(xv,zv)=iB(vx,vz)
+\]
+となる。元十二位相の全係数でこの恒等式を確認している。
+反対の中山符号では係数 $i$ を $-i$ に変えるだけで、核は同じである。
+前節で $B_v$ の階数は二と分かったから、$r_L,r_R\ge2$。
+$v^2=0$ より両方とも三以下である。
+
+もし両方が二なら、二つの乗法の核は共に二次元の $K_v$ に一致する。
+従って $e\in K_v\setminus kv$ に対し $ve=ev=0$ となり、
+上記の対称積核 $kv$ に反する。よって同時に二とはならない。
+一方が二で他方が三の場合には、その二次元核が $K_v$、三次元側の核が $kv$ なので、
+表の片側零積が従う。
+
+両方が三の場合、非退化性と直交性から $R=L^\perp$。
+$B|_L$ の階数は二なので、そのradical $L\cap R$ は一次元である。
+$e$ の両像 $ve,ev$ は共にこの直線に属し、いずれも非零である。
+従って比例する。
+どの場合も対称積 $ve+ev$ は非零なので、両積の差をそのscalar倍として表せる。
+$e$ を $ce+dv$ に変えれば両積は同じ $c$ 倍、$v$ の再正規化でも同じ倍となり、
+$\kappa_v$ は変わらない。
+表の必要十分性と $q\ne-1$ は、この非零対称積から直ちに従う。
+次数付き同型は二nilの集合とradical平面を保ち、積の比率を保つので不変量の主張も従う。
+\end{proof}
+
+\begin{corollary}[元対象ASの親比率incidence被覆]
+\label{cor:first-I-parent-incidence-geometric-cover}
+冪零根の二重被覆を選び、$v=(0,1,-u^{-1},0)$ とする。
+$e$ を $e_1=0$ で正規化すると
+\[
+ [e_0:e_2:e_3]\in\mathbb P^2,
+ \qquad \kappa\in\mathbb A^1
+\]
+は元対象ASから一意に定まる。
+この三標準射影chart、二冪零根の選択、および元必要式と
+\[
+ Cg=0,\quad
+ g=F^{\mathsf T}\bigl((1-\kappa)v\otimes e-(1+\kappa)e\otimes v\bigr)
+\]
+による有限incidence atlasが、元対象ASの全幾何点を被覆する。
+固定した $n,u,e,\kappa$ では、この追加条件は元十二位相の十二一次式である。
+ここで主Pfaffian可逆性、元階数六条件、$B_v\ne0$ を保持する。
+この被覆は必要な幾何点被覆であり、AS十分性や非被約基底上のscheme同型を主張しない。
+\end{corollary}
+
+\begin{proof}
+$v_1=1$ なので、$K_v/kv$ の非零元には $e_1=0$ の代表が一意に存在し、
+その非零scalar倍を除く自由度は上の射影点だけである。
+元の $F$ は、対称六方向と $i$ 倍交代六方向を並べた単射行列である。
+対称側では $ab+ba,ad+da,bd+db,cd+dc,d^2,b^2$ の収縮、
+交代側では $(ab-ba)/(2i)$ 型の収縮を使うと、
+パラメータに依存しない左逆が得られる。
+全百四十四成分を厳密に検査する。
+
+主Pfaffian可逆の元候補では、$E_2$ の零関係は $FCF^{\mathsf T}$ の核で判定できる。
+$F$ が単射なので、親関係は正確に $Cg=0$ と同値である。
+この $g$ の対称六成分は $-\kappa S_v(e)$、
+交代六成分は $2i(v\wedge e)$ である。
+元全成分でこの表示を確認する。
+前定理が各対象ASに親関係を与えるため、被覆が従う。
+どの比率や射影chartが実際の対象ASを許すかは、残る分類命題である。
+\end{proof}
+
+\paragraph{証拠と未解決部分}
+\path{code/verify_first_I_diagonal_intrinsic_parent_ratio_atlas.py}
+は元六対称枠、一定左逆、両nil平方、実三minor、
+元十二位相の全左右対合と直交性、親ベクトルの全対称・交代成分を新しく作る。
+\path{certificates/first_I_diagonal_intrinsic_parent_ratio_geometric_atlas.json.gz}
+に固定する。
+有限体で $\kappa=i,-i,\pm1$ や一般値を比較した観察は、
+この比率分類の証明には用いていない。
+構成ASは元中山符号 $i$ で $\kappa_+=\kappa_-=i$ を持つが、
+元全ASで同じ値になることは依然未証明である。
+他の親比率、射影境界、元三一次式必要性、全候補網羅性と全AS4は未完である。

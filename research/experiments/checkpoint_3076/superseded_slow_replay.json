@@ -1,0 +1,5 @@
+{
+  "script": "work/3064_fresh_original_D0_five_planes.py",
+  "status": "MANUALLY_TERMINATED_SUPERSEDED_NOT_PASS",
+  "reason": "Per-Laurent constructor dummy-eta guard enumerated all compact monomials; replaced equivalent check by native p.degrees()[-1]==0, plus scalar memoization. Slow run hadreached400rows; optimized3067freshPASS204.02s andpermanent3069PASS193.97s fullyreplay632plus121."
+}

@@ -1,0 +1,100 @@
+\clearpage
+\section{直線の消滅一次式の全二次式を含む射影の排除}
+\label{sec:scalar-quarter-line-full-binary-excluded}
+\begin{theorem}\label{thm:scalar-quarter-line-full-binary-excluded}
+中山自己同型 $\pm iI$、実交換子次元一の目標 AS 正則代数について、
+二次元部分空間 $L\subset V$ が
+\[
+ \operatorname{Sym}^2L\subset U\subset LV
+ \tag{QLB1}
+\]
+を満たすことはない。
+従って直線を基点に含む未分類の対象では、
+その消滅一次式空間 $L$ に対して
+$\dim(U\cap\operatorname{Sym}^2L)=1$ または $2$ である。
+\end{theorem}
+
+\begin{proof}[四つの行列束標準形による被覆]
+$L=\langle a,b\rangle$、その補空間を $W=\langle c,d\rangle$ とする。
+$LV=\operatorname{Sym}^2L\oplus(L\otimes W)$ なので、(QLB1)と $\dim U=5$ から
+\[
+ U=\operatorname{Sym}^2L\oplus P,\qquad
+ P\subset L\otimes W,\quad\dim P=2
+ \tag{QLB2}
+\]
+である。$P$ を二行二列行列の二次元束とみなす。
+その行列式の制限が恒等零の場合、束の全行列は階数一であり、
+共通の左因子または共通の右因子を持つ。
+実際、二本の階数一行列の左右両因子がそれぞれ独立なら、その和は階数二となる。
+これにより二つの ruling 型を得る。
+
+行列式の制限が非零なら、代数閉体上の二変数二次形式の根は、
+相異なる二つか二重根のいずれかである。
+相異なる根の場合、対応する二本の階数一行列の左右因子がそれぞれ独立なので、
+対角行列束に移せる。
+二重根の場合、その階数一行列を $\operatorname{diag}(1,0)$ とする。
+補う行列から左上成分を引き、二重根条件を使うと右下成分も零であり、
+残る非対角二成分は非零である。左右の倍率により両方を一にできる。
+従って四つの代表は
+\[
+\begin{array}{c|c|c}
+ \text{型}&P&\det|_P\\\hline
+ \text{左 ruling}&\langle ac,ad\rangle&0\\
+ \text{右 ruling}&\langle ac,bc\rangle&0\\
+ \text{secant}&\langle ac,bd\rangle&xy\\
+ \text{tangent}&\langle ac,ad+bc\rangle&-y^2
+\end{array}\tag{QLB3}
+\]
+となる。左 ruling は前節の二重直線射影そのものなので排除済みである。
+\end{proof}
+
+\begin{proof}[残る三型の全係数排除]
+中山 $iI$ を扱う。三型それぞれで $U$ の基底を
+$(a^2,ab,b^2)$ に(QLB3)の二本を続けた順に取り、
+交換子六本を後置した行列を $Z$ とする。
+$D=\operatorname{diag}(I_5,-iI_6)$ とし、トップを $ZD^{-1}CD^{-1}Z^T$ で書く。
+全五十五交代係数の巡回制約は三型とも階数四十三で、全核は十二次元である。
+各型の独立成分と全行列を入力証明書に保存し、
+自由係数 $u_0,\ldots,u_{11}$ が全核を与えることを検証する。
+以下の関係列・商の計算には、元の全十一列
+$F=ZD^{-1}CD^{-1}$ を用いる。
+
+右 ruling 型では $C$ の $[c,d]$ に対応する行が恒等的に零であり、
+$a,b$ を零に送ると $F$ の全列が零になる。
+従って全係数で商 $\Bbbk\langle c,d\rangle$ を持ち、
+次数七の次元 $128>\binom{10}{3}=120$ により排除する。
+ここでは階数条件で係数を制限する必要すらない。
+
+Tangent 型では $C$ の同じ行は
+\[
+ C[10,:]=(-u_6,0,0,0,0,0,0,0,0,0,0)
+ \tag{QLB4}
+\]
+である。従って $u_6\ne0$ なら $F$ の第十列は $iu_6a^2$ であり、
+実平方関係の障害に反する。
+$u_6=0$ なら全係数で $a,b$ を殺す自由二生成商があり、同じ成長矛盾を得る。
+
+Secant 型では
+\[
+ C[10,:]=(0,-u_{10},0,0,0,0,0,0,0,0,0).
+ \tag{QLB5}
+\]
+全百十本の非零八次主 Pfaffian を有理数単元だけで原始化したイデアルを $J$ とし、
+六つの実対称次元条件を $H_0,\ldots,H_5$ とする。
+次の六本を明示的な多項式係数恒等式として確認する。
+\[
+ u_{10}^{e_j}H_j\in J\quad(0\le j\le5),\qquad
+ (e_j)=(3,2,2,2,2,1).
+ \tag{QLB6}
+\]
+実対称次元五には少なくとも一つの $H_j\ne0$ が必要なので、$u_{10}=0$ となる。
+この場合も元の全関係列は $a,b$ を殺すと零になり、自由二生成商の成長で排除される。
+$u_{10}\ne0$ で現れる対称関係 $ab+ba$ 自体を平方関係と取り違えることなく、
+(QLB6)による対称次元条件を用いている。
+これで全四型の排除が完了した。負の中山符号は係数共役で得る。
+\end{proof}
+
+検証器は \texttt{verify\_scalar\_quarter\_line\_full\_binary\_excluded.py} である。
+$U\subset LV$ では次元公式から $\dim(U\cap\operatorname{Sym}^2L)\ge1$ なので、
+直線基点で残る交差次元は一と二だけである。
+全体分類、独立監査、新規性調査は未完である。

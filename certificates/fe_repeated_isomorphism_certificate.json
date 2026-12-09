@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "scope": "F/E all-parameter isomorphisms and automorphisms, completing only these constructed families.",
+  "exceptional_presentations": [
+    {
+      "sign_a2_over_i": 1,
+      "family": "F",
+      "presentation_change": "all six relations vanish; both ranks six",
+      "projection_ranks": [
+        2,
+        2
+      ],
+      "nonzero_projection_minors": [
+        "I*a*d",
+        "1/d"
+      ],
+      "automorphisms": "both components preserve all six relations"
+    },
+    {
+      "sign_a2_over_i": 1,
+      "family": "E",
+      "presentation_change": "all six relations vanish; both ranks six",
+      "projection_ranks": [
+        3,
+        3
+      ],
+      "nonzero_projection_minors": [
+        "a",
+        "1"
+      ],
+      "automorphisms": "both components preserve all six relations"
+    },
+    {
+      "sign_a2_over_i": -1,
+      "family": "F",
+      "presentation_change": "all six relations vanish; both ranks six",
+      "projection_ranks": [
+        2,
+        2
+      ],
+      "nonzero_projection_minors": [
+        "-I*a*d",
+        "1/d"
+      ],
+      "automorphisms": "both components preserve all six relations"
+    },
+    {
+      "sign_a2_over_i": -1,
+      "family": "E",
+      "presentation_change": "all six relations vanish; both ranks six",
+      "projection_ranks": [
+        3,
+        3
+      ],
+      "nonzero_projection_minors": [
+        "I*a",
+        "I"
+      ],
+      "automorphisms": "both components preserve all six relations"
+    }
+  ],
+  "F_shear_elimination": "two exact Bezout identities with constant 2",
+  "E_shear_elimination": "(1-rho) is a unit, rho=i*a^3 and rho^4=-1",
+  "Q_V_projection_checks": [
+    {
+      "sign": 1,
+      "c": 1,
+      "ranks": [
+        3,
+        2
+      ],
+      "unit_minors": [
+        "-d**2",
+        "-I*d**3"
+      ]
+    },
+    {
+      "sign": 1,
+      "c": -1,
+      "ranks": [
+        3,
+        2
+      ],
+      "unit_minors": [
+        "-d**2",
+        "I*d**3"
+      ]
+    },
+    {
+      "sign": -1,
+      "c": 1,
+      "ranks": [
+        3,
+        2
+      ],
+      "unit_minors": [
+        "-I*d**2",
+        "I*d**3"
+      ]
+    },
+    {
+      "sign": -1,
+      "c": -1,
+      "ranks": [
+        3,
+        2
+      ],
+      "unit_minors": [
+        "-I*d**2",
+        "I*d**3"
+      ]
+    }
+  ],
+  "remaining": "Completeness of the semisimple repeated boundary; separate-reader audit and novelty."
+}

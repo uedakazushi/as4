@@ -1,0 +1,3 @@
+from pathlib import Path
+import sympy as S,time,json
+st=time.monotonic();h=S.Symbol('h');A=8*h**9+36*h**6+36*h**3+9;alpha=S.CRootOf(A,0);print('ROOT_CREATED',time.monotonic()-st,flush=True);K=S.QQ.algebraic_field(S.I,alpha);print('FIELD_CREATED',K.mod.degree(),time.monotonic()-st,flush=True);a=K.from_sympy(alpha);ii=K.from_sympy(S.I);assert 8*a**9+36*a**6+36*a**3+K.convert(9)==K.zero and ii*ii==-K.one;d={'status':'PASS_A9_GAUSSIAN_NUMBER_FIELD_SETUP','degree':int(K.mod.degree()),'minpoly':[str(c)for c in K.mod.to_list()],'seconds':time.monotonic()-st};Path('work/3754_A9_number_field_probe.json').write_text(json.dumps(d,indent=2)+'\n');print(d['status'],d['seconds'],flush=True)

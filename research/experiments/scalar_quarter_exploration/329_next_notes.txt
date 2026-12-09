@@ -1,0 +1,9 @@
+329正式PASS: scalar±i,c1で固定U=(a²,ac,bc,cd,d²)（c000模型）を完全分類。正の4係数Ore族A(p,q,r,s),K=pq-rs!=0のみ。六関係/全正規形/Aut_grは正式TEXと証明書を参照。全10次元核(Nminor1,Mminor-1/32)、114非零Pf、47多項式恒等式slots（零を含む）、全境界/全族/通常同型の必要十分条件まで検証済。独立監査/新規性未了。
+正の族: ba=ab+i r a²-i q d²; bd=db-i p a²+i s d²; ac=-i ca;ad=da;cd=i dc;bc=-i cb-2i(r a+s d)c。B=k[a,d][c;tau],tau(a,d)=i(a,d)。sigma(a,d,c)=(a,d,-ic)、delta(a)=i(ra²-qd²),delta(d)=i(-pa²+sd²),delta(c)=-2i(ra+sd)c。全sigma微分を量子PBW正規形で検証、真のOre拡大でAS4。sourceC全Pf0,H2=K、nu iI、-iは係数共役。K0はc1層外。
+全安定化群a→A a,d→D d,c→C c,b→B b+u a+v d、またはa,d交換。ABCD!=0。パラメータ作用l=A/B,m=D/Bで(p,q,r,s)→(l²p/m,m²q/l,lr,ms)、交換(p,q,r,s)→(q,p,s,r)。全安定化はUの平方がa²,d²のみという事実から証明。四係数は正規化関係基底から一意に復元できる。
+最終名称: O^(2)_(P,Q)=(P,Q,1,1),PQ!=1、同型 iff 順序を忘れた対(P,Q)一致。O^(1)_h=(1,h,1,0),h!=0、同型 iff h一致。O^(0)=(1,1,0,0)一類。三型間は非同型。Aut_grはO2P!=Q/O1がGa²×Gm²、O2P=Qが(Ga²⋊C2)×Gm²、O0が(Ga²⋊S3)×Gm²。Ga²はb→b+ua+vd、中心Gm²はabd共通倍率/c倍率、S3生成はa,d交換とdiag(omega,1,1,omega²)。通常同型はBell-Zhangの存在同値のみを使い、全通常自己同型写像の次数保存は主張しない。
+330次課題: ell=c平方旗の残りc001,c010,c011,c101。genericG_c=(a²,ac,bc+p ad,cd+s ab+t ad,d²+u ab)のs!=0は327generic/u0全核でHall0。s=t0のc000正族329/c100全排除328は完了。他3定数c001,c010,c011は下の簡単な境界障害で排除できる見込み、c101は未処理。
+c001 good唯一成分: xi1,3,4,5,6,8,9=0、H2=-xi7³、Fcol2=xi7a²。元HはH2以外nil（exponents: H0²,H1⁴,H3²,H4²,H5³）。H2openで7個linear条件をH2の冪倍恒等式にする。c010 good2成分: (a)xi4,5,6zero、H0/H2非零⇒xi2!=0,Fcol2=2xi2a²;(b)xi2,3,5,6zero、H1=xi0xi1xi4、Fcol3=2xi1d²。c010とcd000はa,d交換同値（要正式確認）。c011 good2成分: (a)xi1,3,4,5zero、H2=-xi6³,Fcol2=xi6a²;(b)xi5=0,xi1=xi3=xi6/2,xi2=3xi4、H1=2xi4xi6²,H2=-4xi6³、genericHilbert[1,4,10,20,42,84]、次数4で全族排除可能（特殊化階数）。いずれも成分出力のままでは証明にならないため、明示Pfaffian ideal membershipsへ変換する。
+c101: minAssGTZ(I)を90秒timeout（329_N3_c_101_components.logはDATA_READYまで）。同じ大きな分解の再試行はしない。Hの因子/局所化/saturation、必要Hごとの小さいchartで条件を抽出する。A3/A4/A5下界やOre構成を併用し、排除と決めつけない。
+ellc全グラフのa方向加算とX群作用の完全確認も残る。329_progressには手計算の全平方旗概況、327_next_notes/328_next_notesにも詳細がある。
+全N3平方旗、平方非包含旗、平面交差次元1、一点支持、c0他スペクトルは未完了。第一第二平面型N1,N2は全排除済。支持3点以上と正次元基点のc1層は以前の結果で完了。全体分類を完成と呼ばない。

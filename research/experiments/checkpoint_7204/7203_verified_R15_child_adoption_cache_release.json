@@ -1,0 +1,18 @@
+{
+  "status": "VERIFIED_ONE_PIVOT_R15_CHILD_ADOPTED_OLD_R15_CACHE_RELEASED_AFTER_FULL_ACTUAL_RAW_AND_COMPRESSED_INVERSE",
+  "time_utc": "2026-11-05T23:49:51.392327+00:00",
+  "primary": "work/7195_actual_new_unit_one_pivot_factorized.bin.gz",
+  "primary_compressed_sha256": "d5d2fd82c68f1e451134761169aaa65e5abdc86eca641fdd0810105e117fbc42",
+  "removed": "work/7184_actual_fifteen_unit_extension_factorized.bin.gz",
+  "removed_compressed_sha256": "2ae8882422697a279f85c197e8bd8c2c03cbc3bf7d8867a30ece437b6d3ce7cc",
+  "removed_raw_sha256": "2ed654bcf0280a74db125cf17490e6a19f405e2a05c4d9d77d5d6966c204bfe2",
+  "bytes_reclaimed": 1295317443,
+  "inverse_binding": "work/7199_full_actual_one_pivot_inverse_binding.json",
+  "regeneration": "Use7193inverse on7195child withliteral7195pivot+allmultipliers+manifest torestore7184wholeparentbytes; then7182inversezero-stepR15extension restores6985old13bytes. BOTH directions demonstratedonentireactualmatrices, notonlysmallfixtures. Preserve7195child andliteraloperators.",
+  "formal_inputs_unchanged": true,
+  "individual_known_unit_entries_remaining": 0,
+  "stored_sources": 641,
+  "nonzero_sources": 640,
+  "rows": 298,
+  "three_targets_nonzero": true
+}

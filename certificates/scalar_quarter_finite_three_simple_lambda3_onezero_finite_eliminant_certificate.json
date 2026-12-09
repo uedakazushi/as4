@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "scope": "Allnormalizedonezerocandidateswithr!=0,1,ell!=rinthefinitecrosschartlieonthreeexplicitcurveimages;regularityorcanonicalcurvecoverageisseparate.",
+  "base": "r*(r-1)*(ell-r)!=0",
+  "eliminant": "(ell + 1)*(ell**2 + r**2*(2*ell + 1))*(ell**2 + 2*ell + r**2)",
+  "strict_QQ_replay": {
+    "case": "whole_parameter_finite_eliminant",
+    "singular_version": "4.4.1",
+    "script_sha256": "c32350a426676da370bd8e4847bee8e6b4ca4e59ed95dda40067d27443b29375",
+    "script": "certificates/finite_three_simple_lambda3_onezero_finite_eliminant/whole_parameter_finite_eliminant.sing"
+  },
+  "Pfaffian_factors": [
+    [
+      "3*r*v8 - 2*r*v10 - 4*r*v13 - ell*v8 + 2*ell*v10 - 2*v9",
+      1
+    ],
+    [
+      "8*r^6 - 24*r^5*ell - 8*r^5 + 24*r^4*ell^2 - 12*r^4*ell*v8*v10 - 12*r^4*ell*v8*v13 + 8*r^4*ell*v10^2 + 24*r^4*ell*v10*v13 + 16*r^4*ell*v13^2 + 24*r^4*ell + 2*r^4*v8^2 - 4*r^4*v8*v10 - 12*r^4*v8*v13 + 8*r^4*v9*v10 + 8*r^4*v9*v13 + 8*r^4*v10*v13 + 16*r^4*v13^2 - 8*r^3*ell^3 + 9*r^3*ell^2*v8^2 + 4*r^3*ell^2*v8*v10 - 8*r^3*ell^2*v8*v13 - 12*r^3*ell^2*v10^2 - 16*r^3*ell^2*v10*v13 - 24*r^3*ell^2 + 5*r^3*ell*v8^2 - 12*r^3*ell*v8*v9 + 8*r^3*ell*v8*v10 - 8*r^3*ell*v8*v13 - 8*r^3*ell*v9*v10 - 4*r^3*ell*v10^2 - 16*r^3*ell*v10*v13 - 2*r^3*v8*v9 + 4*r^3*v9^2 - 4*r^3*v9*v10 - 6*r^2*ell^3*v8^2 + 12*r^2*ell^3*v8*v10 + 4*r^2*ell^3*v8*v13 - 8*r^2*ell^3*v10*v13 + 8*r^2*ell^3 - 6*r^2*ell^2*v8^2 + 10*r^2*ell^2*v8*v9 + 4*r^2*ell^2*v8*v13 + 4*r^2*ell^2*v9*v10 + 8*r^2*ell^2*v9*v13 + 8*r^2*ell^2*v10^2 + 8*r^2*ell^2*v10*v13 + 4*r^2*ell*v8*v9 - 4*r^2*ell*v9^2 + 8*r^2*ell*v9*v10 + 16*r^2*ell*v9*v13 - 4*r^2*v9^2 + r*ell^4*v8^2 - 4*r*ell^4*v8*v10 + 4*r*ell^4*v10^2 + 5*r*ell^3*v8^2 - 8*r*ell^3*v8*v9 - 8*r*ell^3*v8*v10 - 4*r*ell^3*v10^2 - 18*r*ell^2*v8*v9 + 4*r*ell^2*v9^2 - 4*r*ell^2*v9*v10 + 8*r*ell*v9^2 - 2*ell^4*v8^2 + 2*ell^4*v8*v9 + 4*ell^4*v8*v10 - 4*ell^4*v9*v10 + 8*ell^3*v8*v9",
+      1
+    ]
+  ],
+  "Pfaffian_coefficient": "-1/8",
+  "Pfaffian_base_divisor_removed": "1",
+  "all_constraint_divisor_identities_checked": true,
+  "removed_constraint_divisors": [
+    "r*v8 - 2/3*r*v10 - 4/3*r*v13 - 1/3*ell*v8 + 2/3*ell*v10 - 2/3*v9",
+    "1",
+    "1",
+    "1",
+    "1",
+    "r*v8 - 2/3*r*v10 - 4/3*r*v13 - 1/3*ell*v8 + 2/3*ell*v10 - 2/3*v9",
+    "r*v8 - 2/3*r*v10 - 4/3*r*v13 - 1/3*ell*v8 + 2/3*ell*v10 - 2/3*v9",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "r*v8 - 2/3*r*v10 - 4/3*r*v13 - 1/3*ell*v8 + 2/3*ell*v10 - 2/3*v9",
+    "r*v8 - 2/3*r*v10 - 4/3*r*v13 - 1/3*ell*v8 + 2/3*ell*v10 - 2/3*v9",
+    "1",
+    "1",
+    "1",
+    "1",
+    "r*v8 - 2/3*r*v10 - 4/3*r*v13 - 1/3*ell*v8 + 2/3*ell*v10 - 2/3*v9",
+    "r*v8 - 2/3*r*v10 - 4/3*r*v13 - 1/3*ell*v8 + 2/3*ell*v10 - 2/3*v9",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "r*v8 - 2/3*r*v10 - 4/3*r*v13 - 1/3*ell*v8 + 2/3*ell*v10 - 2/3*v9",
+    "r^7*v8 - 2/3*r^7*v10 - 4/3*r^7*v13 - 10/3*r^6*ell*v8 + 8/3*r^6*ell*v10 + 4*r^6*ell*v13 - r^6*v8 - 2/3*r^6*v9 + 2/3*r^6*v10 + 4/3*r^6*v13 + 4*r^5*ell^2*v8 - 4*r^5*ell^2*v10 - 4*r^5*ell^2*v13 - 3/2*r^5*ell*v8^2*v10 - 3/2*r^5*ell*v8^2*v13 + 2*r^5*ell*v8*v10^2 + 6*r^5*ell*v8*v10*v13 + 4*r^5*ell*v8*v13^2 + 10/3*r^5*ell*v8 + 2*r^5*ell*v9 - 2/3*r^5*ell*v10^3 - 10/3*r^5*ell*v10^2*v13 - 16/3*r^5*ell*v10*v13^2 - 8/3*r^5*ell*v10 - 8/3*r^5*ell*v13^3 - 4*r^5*ell*v13 + 1/4*r^5*v8^3 - 2/3*r^5*v8^2*v10 - 11/6*r^5*v8^2*v13 + r^5*v8*v9*v10 + r^5*v8*v9*v13 + 1/3*r^5*v8*v10^2 + 8/3*r^5*v8*v10*v13 + 4*r^5*v8*v13^2 - 2/3*r^5*v9*v10^2 - 2*r^5*v9*v10*v13 - 4/3*r^5*v9*v13^2 + 2/3*r^5*v9 - 2/3*r^5*v10^2*v13 - 8/3*r^5*v10*v13^2 - 8/3*r^5*v13^3 - 2*r^4*ell^3*v8 + 8/3*r^4*ell^3*v10 + 4/3*r^4*ell^3*v13 + 9/8*r^4*ell^2*v8^3 + 1/4*r^4*ell^2*v8^2*v10 - 2*r^4*ell^2*v8^2*v13 - 19/6*r^4*ell^2*v8*v10^2 - 4*r^4*ell^2*v8*v10*v13 + 2/3*r^4*ell^2*v8*v13^2 - 4*r^4*ell^2*v8 - 2*r^4*ell^2*v9 + 5/3*r^4*ell^2*v10^3 + 16/3*r^4*ell^2*v10^2*v13 + 4*r^4*ell^2*v10*v13^2 + 4*r^4*ell^2*v10 + 4*r^4*ell^2*v13 + 13/24*r^4*ell*v8^3 - 3/2*r^4*ell*v8^2*v9 + 11/12*r^4*ell*v8^2*v10 - 4/3*r^4*ell*v8^2*v13 + 2/3*r^4*ell*v8*v9*v10 + 8/3*r^4*ell*v8*v9*v13 - 3/2*r^4*ell*v8*v10^2 - 4*r^4*ell*v8*v10*v13 + 2/3*r^4*ell*v8*v13^2 + 2/3*r^4*ell*v9*v10^2 - 4/3*r^4*ell*v9*v13^2 - 2*r^4*ell*v9 + 1/3*r^4*ell*v10^3 + 8/3*r^4*ell*v10^2*v13 + 4*r^4*ell*v10*v13^2 - 5/12*r^4*v8^2*v9 + 1/2*r^4*v8*v9^2 + 4/3*r^4*v8*v9*v13 - r^4*v9^2*v10 - 4/3*r^4*v9^2*v13 + 1/3*r^4*v9*v10^2 - 4/3*r^4*v9*v13^2 + 1/3*r^3*ell^4*v8 - 2/3*r^3*ell^4*v10 - 9/8*r^3*ell^3*v8^3 + 31/12*r^3*ell^3*v8^2*v10 + 11/6*r^3*ell^3*v8^2*v13 - 1/6*r^3*ell^3*v8*v10^2 - 10/3*r^3*ell^3*v8*v10*v13 - 2/3*r^3*ell^3*v8*v13^2 + 2*r^3*ell^3*v8 + 2/3*r^3*ell^3*v9 - r^3*ell^3*v10^3 - 2/3*r^3*ell^3*v10^2*v13 + 4/3*r^3*ell^3*v10*v13^2 - 8/3*r^3*ell^3*v10 - 4/3*r^3*ell^3*v13 - 23/24*r^3*ell^2*v8^3 + r^3*ell^2*v8^2*v9 + 7/12*r^3*ell^2*v8^2*v10 + 11/6*r^3*ell^2*v8^2*v13 - 4/3*r^3*ell^2*v8*v9*v10 + 11/6*r^3*ell^2*v8*v10^2 + 2/3*r^3*ell^2*v8*v10*v13 - 2/3*r^3*ell^2*v8*v13^2 - 4/3*r^3*ell^2*v9*v13^2 + 2*r^3*ell^2*v9 - r^3*ell^2*v10^3 - 10/3*r^3*ell^2*v10^2*v13 - 4/3*r^3*ell^2*v10*v13^2 + 1/6*r^3*ell*v8^2*v9 + 1/3*r^3*ell*v8*v9^2 + 2*r^3*ell*v8*v9*v13 + 4/3*r^3*ell*v9^2*v10 + 2/3*r^3*ell*v9^2*v13 - 2/3*r^3*ell*v9*v10^2 - 4/3*r^3*ell*v9*v10*v13 - 8/3*r^3*ell*v9*v13^2 - 1/3*r^3*v8*v9^2 - 1/3*r^3*v9^3 + 2/3*r^3*v9^2*v10 + 2/3*r^3*v9^2*v13 + 3/8*r^2*ell^4*v8^3 - 19/12*r^2*ell^4*v8^2*v10 - 1/3*r^2*ell^4*v8^2*v13 + 11/6*r^2*ell^4*v8*v10^2 + 4/3*r^2*ell^4*v8*v10*v13 - 1/3*r^2*ell^4*v8 - 1/3*r^2*ell^4*v10^3 - 4/3*r^2*ell^4*v10^2*v13 + 2/3*r^2*ell^4*v10 + 7/8*r^2*ell^3*v8^3 - 11/12*r^2*ell^3*v8^2*v9 - 23/12*r^2*ell^3*v8^2*v10 - r^2*ell^3*v8^2*v13 + 1/3*r^2*ell^3*v8*v9*v10 + 2/3*r^2*ell^3*v8*v9*v13 - 1/6*r^2*ell^3*v8*v10^2 + 4/3*r^2*ell^3*v8*v10*v13 + 1/3*r^2*ell^3*v9*v10^2 + 4/3*r^2*ell^3*v9*v10*v13 - 2/3*r^2*ell^3*v9 + r^2*ell^3*v10^3 + 4/3*r^2*ell^3*v10^2*v13 - 23/12*r^2*ell^2*v8^2*v9 - 1/6*r^2*ell^2*v8*v9^2 + r^2*ell^2*v8*v9*v10 + 2*r^2*ell^2*v8*v9*v13 - r^2*ell^2*v9^2*v10 - 4/3*r^2*ell^2*v9^2*v13 + 1/3*r^2*ell^2*v9*v10^2 + 4/3*r^2*ell^2*v9*v10*v13 + 5/6*r^2*ell*v8*v9^2 + 1/3*r^2*ell*v9^3 - 5/3*r^2*ell*v9^2*v10 - 8/3*r^2*ell*v9^2*v13 + 1/3*r^2*v9^3 - 1/24*r*ell^5*v8^3 + 1/4*r*ell^5*v8^2*v10 - 1/2*r*ell^5*v8*v10^2 + 1/3*r*ell^5*v10^3 - 11/24*r*ell^4*v8^3 + 1/2*r*ell^4*v8^2*v9 + 17/12*r*ell^4*v8^2*v10 + 1/3*r*ell^4*v8^2*v13 - r*ell^4*v8*v9*v10 - 1/3*r*ell^4*v8*v9*v13 - 5/6*r*ell^4*v8*v10^2 - 2/3*r*ell^4*v8*v10*v13 + 2/3*r*ell^4*v9*v10*v13 - 1/3*r*ell^4*v10^3 + 4/3*r*ell^3*v8^2*v9 + 1/2*r*ell^3*v8*v9^2 - 4/3*r*ell^3*v8*v9*v10 - 4/3*r*ell^3*v8*v9*v13 + 1/3*r*ell^3*v9^2*v10 + 7/6*r*ell^2*v8*v9^2 - 1/3*r*ell^2*v9^3 + r*ell^2*v9^2*v10 - 2/3*r*ell*v9^3 + 1/12*ell^5*v8^3 - 1/12*ell^5*v8^2*v9 - 1/3*ell^5*v8^2*v10 + 1/3*ell^5*v8*v9*v10 + 1/3*ell^5*v8*v10^2 - 1/3*ell^5*v9*v10^2 - 1/6*ell^4*v8^2*v9 - 1/6*ell^4*v8*v9^2 + 1/3*ell^4*v8*v9*v10 + 1/3*ell^4*v9^2*v10 - 2/3*ell^3*v8*v9^2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "r*v8 - 2/3*r*v10 - 4/3*r*v13 - 1/3*ell*v8 + 2/3*ell*v10 - 2/3*v9",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "denominator_localization_checked": true,
+  "limitations": [
+    "Canonicalcurvefullcoverage,F0chartsandwholeonezerointegrationremainseparate.",
+    "Independent audit pending;novelty unsearched;globalclassificationincomplete;finite-three30/31."
+  ],
+  "elapsed_seconds": 63.551339452009415
+}

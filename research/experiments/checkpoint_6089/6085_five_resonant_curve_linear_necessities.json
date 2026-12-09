@@ -1,0 +1,562 @@
+{
+  "status": "PASS_NATIVE_FIVE_P_LINEAR_NECESSITIES_ON_ORIGINAL_RESONANT_DOUBLE_CURVE",
+  "coefficient_field": "QQ(k), tau=(k+1)^2/k",
+  "generator_state_sha256": "9089db4e68357e81578e9578e45430683d9089f413a5c5e5d365261ceddef951",
+  "NF_source_files": [
+    {
+      "path": "work/6083_Pw_normal_forms/0.json",
+      "sha256": "2abfca7c8c80cffd5a54414f640fab6cf515971033376951851f439fca0288a3"
+    },
+    {
+      "path": "work/6083_Pw_normal_forms/1.json",
+      "sha256": "da4f58de730d232de95636017ed88c2f0f9402549174275f8a94f34b4d5a5228"
+    },
+    {
+      "path": "work/6083_Pw_normal_forms/2.json",
+      "sha256": "7906912df7c9fd26408738f98dbda4319550d78658fb5a496756e526a11b8a69"
+    },
+    {
+      "path": "work/6083_Pw_normal_forms/3.json",
+      "sha256": "9836e922aeac4d01d12d8febbd1ff642925c9c1f8d309859dcbed722600ab76b"
+    },
+    {
+      "path": "work/6083_Pw_normal_forms/4.json",
+      "sha256": "2df1f5e545435062156b001da0f0db9f234c04b149e9fafac15784b27c3b33d8"
+    },
+    {
+      "path": "work/6083_Pw_normal_forms/5.json",
+      "sha256": "b5ccbc216ba68bdf1d26e5082c5963f61a815d201313e830ea0b6a1de1fd2bdf"
+    },
+    {
+      "path": "work/6083_Pw_normal_forms/6.json",
+      "sha256": "51b858520f64b59771b5eb0d914de96f5fc617d6ec7f15cddaa4a39ffca71c30"
+    },
+    {
+      "path": "work/6083_Pw_normal_forms/7.json",
+      "sha256": "42f25b38c6efc0e2b81596519e2b8c67a0c7c5b80aaa9d6cf25b11a6572aab1f"
+    },
+    {
+      "path": "work/6083_Pw_normal_forms/8.json",
+      "sha256": "9d513dcefc0dcd45b62b2be1fd9e1350b62f5191c3c304144edf4a212968d778"
+    }
+  ],
+  "positive_independence_point_k": 8,
+  "prime": 1009,
+  "free_w_indices": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "dependent_w_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "five_linear_forms": [
+    {
+      "dependent_w_index": 0,
+      "free_w_indices": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "solved_coefficients": [
+        [
+          "-8*k^5 - 48*k^4 - 120*k^3 - 128*k^2 - 144*k - 64",
+          "k^6 + 4*k^5 + 10*k^4 - 10*k^3 - 39*k^2 - 30*k"
+        ],
+        [
+          "8*k^5 + 40*k^4 + 112*k^3 + 56*k^2 + 24*k + 16",
+          "k^6 + 4*k^5 + 10*k^4 - 10*k^3 - 39*k^2 - 30*k"
+        ],
+        [
+          "4*k^3 + 16*k^2 + 4*k - 24",
+          "k^5 + 4*k^4 + 10*k^3 - 10*k^2 - 39*k - 30"
+        ],
+        [
+          "-2*k^5 - 12*k^4 - 20*k^3 + 22*k + 12",
+          "k^5 + 4*k^4 + 10*k^3 - 10*k^2 - 39*k - 30"
+        ]
+      ],
+      "primitive_polynomial_linear_coefficients": [
+        "k^6 + 4*k^5 + 10*k^4 - 10*k^3 - 39*k^2 - 30*k",
+        "0",
+        "0",
+        "0",
+        "0",
+        "8*k^5 + 48*k^4 + 120*k^3 + 128*k^2 + 144*k + 64",
+        "-8*k^5 - 40*k^4 - 112*k^3 - 56*k^2 - 24*k - 16",
+        "-4*k^4 - 16*k^3 - 4*k^2 + 24*k",
+        "2*k^6 + 12*k^5 + 20*k^4 - 22*k^2 - 12*k"
+      ],
+      "all_NF_monomial_coefficients_verified": 26
+    },
+    {
+      "dependent_w_index": 1,
+      "free_w_indices": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "solved_coefficients": [
+        [
+          "-4*k^6 + 16*k^4 + 36*k^2 + 48*k + 96",
+          "k^7 + 6*k^6 + 19*k^5 + 14*k^4 - 49*k^3 - 118*k^2 - 99*k - 30"
+        ],
+        [
+          "-2*k^7 - 12*k^6 - 42*k^5 - 52*k^4 + 114*k^3 + 236*k^2 + 234*k + 36",
+          "k^7 + 6*k^6 + 19*k^5 + 14*k^4 - 49*k^3 - 118*k^2 - 99*k - 30"
+        ],
+        [
+          "4*k^4 - 8*k^3 + 12*k^2 - 24*k",
+          "k^6 + 5*k^5 + 14*k^4 - 49*k^2 - 69*k - 30"
+        ],
+        [
+          "8*k^5 + 20*k^4 - 16*k^3 - 60*k^2 - 48*k",
+          "k^6 + 5*k^5 + 14*k^4 - 49*k^2 - 69*k - 30"
+        ]
+      ],
+      "primitive_polynomial_linear_coefficients": [
+        "0",
+        "k^7 + 6*k^6 + 19*k^5 + 14*k^4 - 49*k^3 - 118*k^2 - 99*k - 30",
+        "0",
+        "0",
+        "0",
+        "4*k^6 - 16*k^4 - 36*k^2 - 48*k - 96",
+        "2*k^7 + 12*k^6 + 42*k^5 + 52*k^4 - 114*k^3 - 236*k^2 - 234*k - 36",
+        "-4*k^5 + 4*k^4 - 4*k^3 + 12*k^2 + 24*k",
+        "-8*k^6 - 28*k^5 - 4*k^4 + 76*k^3 + 108*k^2 + 48*k"
+      ],
+      "all_NF_monomial_coefficients_verified": 26
+    },
+    {
+      "dependent_w_index": 2,
+      "free_w_indices": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "solved_coefficients": [
+        [
+          "2*k^7 + 32*k^6 + 120*k^5 + 148*k^4 + 54*k^3 - 8*k^2 + 8*k + 60",
+          "k^7 + 6*k^6 + 19*k^5 + 14*k^4 - 49*k^3 - 118*k^2 - 99*k - 30"
+        ],
+        [
+          "-4*k^7 - 30*k^6 - 108*k^5 - 112*k^4 + 36*k^3 + 118*k^2 + 100*k",
+          "k^7 + 6*k^6 + 19*k^5 + 14*k^4 - 49*k^3 - 118*k^2 - 99*k - 30"
+        ],
+        [
+          "-14*k^4 - 8*k^3 + 30*k^2",
+          "k^6 + 5*k^5 + 14*k^4 - 49*k^2 - 69*k - 30"
+        ],
+        [
+          "8*k^6 + 22*k^5 + 10*k^4 - 36*k^3 - 54*k^2 - 30*k",
+          "k^6 + 5*k^5 + 14*k^4 - 49*k^2 - 69*k - 30"
+        ]
+      ],
+      "primitive_polynomial_linear_coefficients": [
+        "0",
+        "0",
+        "k^7 + 6*k^6 + 19*k^5 + 14*k^4 - 49*k^3 - 118*k^2 - 99*k - 30",
+        "0",
+        "0",
+        "-2*k^7 - 32*k^6 - 120*k^5 - 148*k^4 - 54*k^3 + 8*k^2 - 8*k - 60",
+        "4*k^7 + 30*k^6 + 108*k^5 + 112*k^4 - 36*k^3 - 118*k^2 - 100*k",
+        "14*k^5 + 22*k^4 - 22*k^3 - 30*k^2",
+        "-8*k^7 - 30*k^6 - 32*k^5 + 26*k^4 + 90*k^3 + 84*k^2 + 30*k"
+      ],
+      "all_NF_monomial_coefficients_verified": 26
+    },
+    {
+      "dependent_w_index": 3,
+      "free_w_indices": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "solved_coefficients": [
+        [
+          "6*k^5 + 40*k^4 + 72*k^3 + 72*k^2 + 42*k + 56",
+          "k^7 + 6*k^6 + 19*k^5 + 14*k^4 - 49*k^3 - 118*k^2 - 99*k - 30"
+        ],
+        [
+          "-2*k^6 - 12*k^5 - 48*k^4 - 48*k^3 + 10*k^2 + 84*k + 16",
+          "k^7 + 6*k^6 + 19*k^5 + 14*k^4 - 49*k^3 - 118*k^2 - 99*k - 30"
+        ],
+        [
+          "2*k^4 - 2*k^2 - 24*k",
+          "k^6 + 5*k^5 + 14*k^4 - 49*k^2 - 69*k - 30"
+        ],
+        [
+          "2*k^5 + 10*k^4 + 4*k^3 - 14*k^2 - 18*k",
+          "k^6 + 5*k^5 + 14*k^4 - 49*k^2 - 69*k - 30"
+        ]
+      ],
+      "primitive_polynomial_linear_coefficients": [
+        "0",
+        "0",
+        "0",
+        "k^7 + 6*k^6 + 19*k^5 + 14*k^4 - 49*k^3 - 118*k^2 - 99*k - 30",
+        "0",
+        "-6*k^5 - 40*k^4 - 72*k^3 - 72*k^2 - 42*k - 56",
+        "2*k^6 + 12*k^5 + 48*k^4 + 48*k^3 - 10*k^2 - 84*k - 16",
+        "-2*k^5 - 2*k^4 + 2*k^3 + 26*k^2 + 24*k",
+        "-2*k^6 - 12*k^5 - 14*k^4 + 10*k^3 + 32*k^2 + 18*k"
+      ],
+      "all_NF_monomial_coefficients_verified": 26
+    },
+    {
+      "dependent_w_index": 4,
+      "free_w_indices": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "solved_coefficients": [
+        [
+          "-2*k^4 - 12*k^3 - 16*k^2 - 52*k - 46",
+          "k^5 + 4*k^4 + 10*k^3 - 10*k^2 - 39*k - 30"
+        ],
+        [
+          "2*k^5 + 8*k^4 + 24*k^3 - 12*k^2 - 26*k + 4",
+          "k^5 + 4*k^4 + 10*k^3 - 10*k^2 - 39*k - 30"
+        ],
+        [
+          "2*k^3 + 4*k^2 - 6*k",
+          "k^5 + 4*k^4 + 10*k^3 - 10*k^2 - 39*k - 30"
+        ],
+        [
+          "-k^5 - 4*k^4 - 2*k^3 + 4*k^2 + 3*k",
+          "k^5 + 4*k^4 + 10*k^3 - 10*k^2 - 39*k - 30"
+        ]
+      ],
+      "primitive_polynomial_linear_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "k^5 + 4*k^4 + 10*k^3 - 10*k^2 - 39*k - 30",
+        "2*k^4 + 12*k^3 + 16*k^2 + 52*k + 46",
+        "-2*k^5 - 8*k^4 - 24*k^3 + 12*k^2 + 26*k - 4",
+        "-2*k^3 - 4*k^2 + 6*k",
+        "k^5 + 4*k^4 + 2*k^3 - 4*k^2 - 3*k"
+      ],
+      "all_NF_monomial_coefficients_verified": 26
+    }
+  ],
+  "all_NF_monomial_exponents": [
+    [
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "original_A0_A1_A2_native_remainder_combinations_zero": [
+    {
+      "A_index": 0,
+      "all_NF_coefficients_checked": 26
+    },
+    {
+      "A_index": 1,
+      "all_NF_coefficients_checked": 26
+    },
+    {
+      "A_index": 2,
+      "all_NF_coefficients_checked": 26
+    }
+  ],
+  "NF_coefficient_span_exact_rank": 4,
+  "corrupted_solved_coefficient_has_nonzero_remainder": true,
+  "proof": "Each Pw\u2212NF belongsoriginalQ+Pf33ideal bynativesource-bounddivision. All5NFlinearcombinationszero ineverycoefficient \u21d2 P*linearbelongsoriginalideal. Punitforcesfiveprimitiveforms. NofullGB4confluence/rankupperneeded. Positive4minor givesindependence; alloriginalA0A1A2combinationscheckednatively.",
+  "scope": "Genericpointof\u03b4curveonly; noallclosed, nofulloriginalcandidateexhaustion orASexclusionyet.",
+  "seconds": 0.09572531400772277
+}

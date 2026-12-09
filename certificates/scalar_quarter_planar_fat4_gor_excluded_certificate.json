@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "scope": "Every scalar +/-iI,c0 algebra with planar embeddingdimension2 Gorenstein length4 base excluded.",
+  "primitive_kernel_dimension": 18,
+  "distinct_nonzero_pfaffian_generators": 356,
+  "exact_cas_replays": [
+    {
+      "case": "v0v4one",
+      "singular_version": "4.4.1",
+      "script_sha256": "35f078850738c8df478d5eb093d56bba3a2998769fda015b19ad02ba84a17013",
+      "script": "certificates/planar_fat4_gor_elimination/v0v4one.sing",
+      "substitutions": {
+        "0": "1",
+        "4": "1",
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "8": "0",
+        "9": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v0v11one",
+      "singular_version": "4.4.1",
+      "script_sha256": "d0224035d41d17a89e331553fea1226f1b6b6fcd976caf2792f877d3400fb8e4",
+      "script": "certificates/planar_fat4_gor_elimination/v0v11one.sing",
+      "substitutions": {
+        "0": "1",
+        "11": "1",
+        "4": "0",
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "8": "0",
+        "12": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v0only",
+      "singular_version": "4.4.1",
+      "script_sha256": "daa6f2d9749156b7054436451bc34e86af8b7648974b8ab2f61c7672b003e33c",
+      "script": "certificates/planar_fat4_gor_elimination/v0only.sing",
+      "substitutions": {
+        "0": "1",
+        "4": "0",
+        "11": "0",
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "8": "0",
+        "13": "v9/2 - 1"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v11only",
+      "singular_version": "4.4.1",
+      "script_sha256": "45f960d2e56865bbf9feaba1c7af0dbfe3f29db7284f7652b204c7778b54f0b2",
+      "script": "certificates/planar_fat4_gor_elimination/v11only.sing",
+      "substitutions": {
+        "0": "0",
+        "4": "0",
+        "11": "1",
+        "12": "0",
+        "13": "0",
+        "16": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "allzero",
+      "singular_version": "4.4.1",
+      "script_sha256": "c28805ec786f713e31f5eb9c0baf6b6caa2bf3318c1911dc7989a899610f4960",
+      "script": "certificates/planar_fat4_gor_elimination/allzero.sing",
+      "substitutions": {
+        "0": "0",
+        "4": "0",
+        "11": "0",
+        "12": "v8/2 - 1",
+        "13": "v9/2 - 1"
+      },
+      "unit": false,
+      "targets": [
+        "v2",
+        "v5",
+        "v8 - v9",
+        "v9**2 - 4*v9 + 2",
+        "v1*v6",
+        "2*h*v1*v7 + 2*h*v3*v6 + v9 - 4"
+      ]
+    },
+    {
+      "case": "allzero_v1one",
+      "singular_version": "4.4.1",
+      "script_sha256": "877e79a03814954256db7093cd8ab8f05b271edabdf202c832c452cae65d89c2",
+      "script": "certificates/planar_fat4_gor_elimination/allzero_v1one.sing",
+      "substitutions": {
+        "0": "0",
+        "4": "0",
+        "11": "0",
+        "12": "v8/2 - 1",
+        "13": "v9/2 - 1",
+        "1": "1",
+        "6": "0",
+        "2": "0",
+        "5": "0",
+        "3": "0",
+        "10": "0",
+        "14": "0",
+        "15": "0"
+      },
+      "unit": false,
+      "targets": [
+        "-v16 + v7",
+        "v8 - v9",
+        "v9**2 - 4*v9 + 2",
+        "2*h*v16 + v9 - 4"
+      ]
+    },
+    {
+      "case": "allzero_final",
+      "singular_version": "4.4.1",
+      "script_sha256": "79a95e68c2b40c1eda839b4873cafc2cdaba9cba3a76c8f68e00ea53a2e4ee09",
+      "script": "certificates/planar_fat4_gor_elimination/allzero_final.sing",
+      "substitutions": {
+        "0": "0",
+        "4": "0",
+        "11": "0",
+        "12": "v8/2 - 1",
+        "13": "v9/2 - 1",
+        "1": "1",
+        "6": "0",
+        "2": "0",
+        "5": "0",
+        "3": "0",
+        "10": "0",
+        "14": "0",
+        "15": "0",
+        "7": "1"
+      },
+      "unit": false,
+      "targets": [
+        "v16 - 1",
+        "v8 - v9",
+        "v9**2 - 4*v9 + 2",
+        "2*h + v9 - 4"
+      ]
+    }
+  ],
+  "all_fiber_cubic_obstruction": {
+    "field": "QQ(i,sqrt2)(beta)",
+    "rank": 42,
+    "degree3_dimension_lower_bound": 22,
+    "other_branch": "Irreducibility ofx\u00b2-4x+2 overQQ(i) supplies the embedding fixing i."
+  },
+  "limitations": [
+    "Exact elimination depends on Singular4.4.1 replay,not expanded multipliers.",
+    "Other degeneratefinite,empty,andpositivebase geometries,independent audit,novelty search,andglobal classification remain open."
+  ]
+}

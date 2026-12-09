@@ -1,0 +1,23 @@
+{
+  "packages": [
+    {
+      "name": "libflint19_3.1.3-2_amd64.deb",
+      "sha256": "81ac3b20d8a1f125100c84b10b3825a9344080575f88769b553dfe5b008b9e4a",
+      "bytes": 3791156
+    },
+    {
+      "name": "libmsolve0_0.7.5-1_amd64.deb",
+      "sha256": "bb85466f8b42e5de3d944a02309b5ea836908d873c0958997e3d0ff04fb05ecf",
+      "bytes": 204988
+    },
+    {
+      "name": "msolve_0.7.5-1_amd64.deb",
+      "sha256": "59376c36dbfbaf155dc2725d49b3d23bb2f3f08d8423c47629466e58caf27d66",
+      "bytes": 603832
+    }
+  ],
+  "source": "Debian trixie main configured apt index; local extraction only",
+  "local_path": "work/msolve_runtime/root",
+  "version": "msolve0.7.5",
+  "no_host_install_or_global_settings_changed": true
+}

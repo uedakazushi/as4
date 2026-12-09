@@ -1,0 +1,7 @@
+from pathlib import Path
+import json,hashlib,gzip
+slug='scalar_quarter_two_point_balanced_nondeg_form_II_nonzero_cubic_necessities';j=json.loads(Path('work/2897_exact_quadratic_parameter_Pf_lifts.json').read_text());T=json.loads(Path('work/2885_reduced_nonzero_kernel.json').read_text())['compact_change'];old=Path('certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json');stream=Path('research_inputs/'+slug+'_witnesses.jsonl.gz')
+with gzip.open(stream,'wt')as f:
+ for r in j['nonzero_chart_equations']:f.write(json.dumps(r)+'\n')
+d={'scope':'54 generated homogeneous cubic necessary equations for ALL original u11-nonzero/y-nonzero rank-at-most-six candidates of form II, no P inversion or xi inversion; no completeness claim.','uniform_kernel_dependency':str(old),'uniform_kernel_dependency_sha256':hashlib.sha256(old.read_bytes()).hexdigest(),'witness_stream':str(stream),'witness_stream_sha256':hashlib.sha256(stream.read_bytes()).hexdigest(),'original_coordinate_weights_ell':[-2,0,-1,-2,0,-1,-1,1,0,1,0,2],'frame_weights':[5,3,4,1,2,3,5,2,3,3,4,1],'compact_change':T,'source_parameter_multipliers':[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]],'source_order':'495 lexicographically ordered 8-subsets, each followed by the six multipliers; native eta clearing as prescribed by scalar_quarter_native_pfaffians','equation_count':54}
+Path('research_inputs/'+slug+'.json').write_text(json.dumps(d,indent=2)+'\n')

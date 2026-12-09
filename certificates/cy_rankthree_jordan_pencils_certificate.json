@@ -1,0 +1,390 @@
+{
+  "status": "PASS",
+  "scope": "All nonsemisimple constant conic pencils are quadratic PBW and Koszul; their original candidates are AS4 exactly when the middle sextic Hankel determinant is nonzero.",
+  "parameter_domain": "For Jordan21_distinct,kappa!=0,1; repeated eigenvalue1/kappa and simple eigenvalue1/kappa², ratio1/kappa.",
+  "models": [
+    {
+      "name": "Jordan3",
+      "B": [
+        [
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "T": [
+        [
+          "1",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "1/2"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "basis_change_columns": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "rules": {
+        "xy": {
+          "yx": "1",
+          "zx": "-2",
+          "zy": "1",
+          "wx": "-2",
+          "wy": "1/2",
+          "wz": "1/2"
+        },
+        "xz": {
+          "zx": "-1",
+          "zy": "1",
+          "wx": "-2",
+          "wy": "1/2",
+          "wz": "1/2"
+        },
+        "xw": {
+          "zy": "-1",
+          "wx": "1",
+          "wy": "-1/2",
+          "wz": "-1/2"
+        },
+        "yy": {
+          "zy": "-2",
+          "wx": "4",
+          "wy": "-1/2",
+          "wz": "-1/2"
+        },
+        "yz": {
+          "zy": "-1",
+          "wy": "-1",
+          "wz": "-1"
+        },
+        "yw": {
+          "wy": "1",
+          "wz": "2"
+        },
+        "zz": {
+          "wy": "1/2",
+          "wz": "1/2"
+        },
+        "zw": {
+          "wz": "-1"
+        }
+      },
+      "overlaps": [
+        "xyy",
+        "xyz",
+        "xyw",
+        "xzz",
+        "xzw",
+        "yyy",
+        "yyz",
+        "yyw",
+        "yzz",
+        "yzw",
+        "zzz",
+        "zzw"
+      ],
+      "normal_word_dimensions": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24
+      ]
+    },
+    {
+      "name": "Jordan21_equal",
+      "B": [
+        [
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "T": [
+        [
+          "1",
+          "0",
+          "-2"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "basis_change_columns": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "rules": {
+        "xy": {
+          "yx": "1",
+          "zx": "-2",
+          "wy": "-1",
+          "wz": "-1"
+        },
+        "xz": {
+          "zx": "-1",
+          "wy": "-1",
+          "wz": "-1"
+        },
+        "xw": {
+          "zy": "-1",
+          "wx": "1",
+          "ww": "-1"
+        },
+        "yy": {
+          "zy": "-2",
+          "wx": "4",
+          "ww": "-1"
+        },
+        "yz": {
+          "zy": "-1",
+          "ww": "-2"
+        },
+        "yw": {
+          "wy": "1",
+          "wz": "2"
+        },
+        "zz": {
+          "ww": "1"
+        },
+        "zw": {
+          "wz": "-1"
+        }
+      },
+      "overlaps": [
+        "xyy",
+        "xyz",
+        "xyw",
+        "xzz",
+        "xzw",
+        "yyy",
+        "yyz",
+        "yyw",
+        "yzz",
+        "yzw",
+        "zzz",
+        "zzw"
+      ],
+      "normal_word_dimensions": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24
+      ]
+    },
+    {
+      "name": "Jordan21_distinct",
+      "B": [
+        [
+          "1",
+          "kappa - 1",
+          "0"
+        ],
+        [
+          "0",
+          "kappa",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "kappa"
+        ]
+      ],
+      "T": [
+        [
+          "1/kappa",
+          "-(kappa - 1)/kappa**2",
+          "0"
+        ],
+        [
+          "0",
+          "kappa**(-2)",
+          "(kappa - 1)/(2*kappa**2)"
+        ],
+        [
+          "0",
+          "0",
+          "1/kappa"
+        ]
+      ],
+      "basis_change_columns": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      "rules": {
+        "xy": {
+          "wz": "-1",
+          "ww": "2"
+        },
+        "xz": {
+          "zx": "1"
+        },
+        "xw": {
+          "zx": "2*kappa",
+          "wx": "-1",
+          "ww": "-2*(kappa - 1)"
+        },
+        "yx": {
+          "wz": "1"
+        },
+        "yz": {
+          "zy": "-1",
+          "wy": "2"
+        },
+        "yw": {
+          "wy": "1"
+        },
+        "zz": {
+          "wy": "(kappa - 1)/kappa",
+          "ww": "1/kappa"
+        },
+        "zw": {
+          "wz": "-1",
+          "ww": "2"
+        }
+      },
+      "overlaps": [
+        "xyx",
+        "xyz",
+        "xyw",
+        "xzz",
+        "xzw",
+        "yxy",
+        "yxz",
+        "yxw",
+        "yzz",
+        "yzw",
+        "zzz",
+        "zzw"
+      ],
+      "normal_word_dimensions": [
+        1,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24
+      ]
+    }
+  ],
+  "total_symbolic_overlaps": 36,
+  "normal_words": {
+    "Jordan3_and_Jordan21_equal": "w^i z^epsilon y^delta x^j, i,j>=0, epsilon,delta in{0,1}",
+    "Jordan21_distinct": "w^i z^epsilon followed by the empty word or a positive power ofx or ofy"
+  },
+  "consequence": "Combined with103, all constant-conic types except three distinct eigenvalues have a full regularity criterion.",
+  "limitations": [
+    "The three-distinct-eigenvalue Koszul problem remains.",
+    "Original coefficient orbits for the nonsemisimple types are not classified in this verifier.",
+    "Independent audit and novelty search pending."
+  ]
+}

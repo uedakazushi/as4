@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "scope": "Entire scalar +/-i,c0 GL4 orbitU=<ab,ad,b\u00b2-a\u00b2,bc,bd-ac,c\u00b2+d\u00b2+a\u00b2>.",
+  "conclusion": "No rank6 candidates with invertible symmetric block,hence noAS4objects.",
+  "full_kernel_dimension": 12,
+  "strict_QQ_unit": {
+    "case": "full_projection_unit",
+    "singular_version": "4.4.1",
+    "script_sha256": "409d210e9921ffdffc344779c2536c2061b53df52190e9759951ab62d57de575",
+    "script": "certificates/scalar_quarter_rankone_traceful_scalar_squared_excluded/full_projection_unit.sing",
+    "primitive_quartic_count": 492,
+    "unit": true,
+    "substitutions": {},
+    "necessary_targets": []
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Generaltracefuldiagonal/Jordan/otherKroneckermodels/globalclassificationremainopen."
+  ]
+}

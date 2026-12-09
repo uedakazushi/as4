@@ -1,0 +1,49 @@
+\subsection{第一形式の二つの冪零親に正負の例外比率が混在しないこと}
+\label{subsec:first-i-gdim314-opposite-pair-empty}
+\begin{theorem}
+第一形式 $t^2\ne4$ の全ての AS 対象について、正の中山符号を固定する。
+一方の標識が内在比率 $i$ を持つなら、二つの冪零親はともに内在比率 $i$ を持ち、
+$f(Z)=Z^3-yZ^2+xZ-1$ の同じ根を選ぶ。この結論は $f$ に重根がある場合も含む。
+\end{theorem}
+\begin{proof}
+第\ref{subsec:first-i-gdim313-mixed-boundary-empty}節より、排除すべき組は
+第一標識 $v$ が比率 $i$、第二標識 $z$ が比率 $-i$ の組である。
+$s=u^2$, $p=h-y$ とし、正標識が選ぶ $f$ の根を $h$ とする。
+第\ref{subsec:first-i-opposite-parent-curve}節の負比率の二枚のうち、
+第一の被覆および二枚の重なりは元主 Pfaffian が消える。
+残る負被覆を $z$ に適用するには $u$ を $1/u$ とする。従って負標識は
+ある根 $g$ に対し
+\[
+  A=g/u,\qquad C=-(g^3+s)/(gu),\qquad f(g/s)\ne0
+\]
+を必要とする。
+
+$g\ne h$ なら、第三根は $1/(hg)$ である。元七位相に負親の四単元ピボットを
+課した後の $Q_{10}$ は、基底単元倍の $d\beta_z(hg^2-s)$ となる。
+両対合は非零なので $hg^2=s$ が従い、$g/s=1/(hg)$ が根となって矛盾する。
+
+$g=h$ とし、$X=h^3$, $M=X+h^2ps+s^2$ と置く。負被覆が第一被覆に含まれない条件は
+$M\ne0$ である。実際に $s^3 f(h/s)=(1-s)M$ である。
+両親の元一次行から三単元ピボットを消すと、残る位相は
+$[\psi_2:\psi_3:\psi_4:d]$ で、非零の残余行が一本 $R_0$ 存在する。
+$d=1$ と正規化して
+\[
+ \psi_2=\frac{h(T-1)}{2(s-1)},\qquad
+ \psi_3=hu b,\qquad\psi_4=sb-c
+\]
+と置く。第二の対合は単元倍の $hT$ なので $T\ne0$ である。
+$h^2p=(M-X-s^2)/s$ を代入すると、$R_0,Q_1,Q_2,Q_3$ はいずれも
+$b$ に依存せず $c$ の一次式になる。各 $Q_i$ と $R_0$ の二行から $c$ を消す
+行列式は、$X,s,s-1,T,M$ の単元を除くと順に
+\[
+ W+M(sT-1),\qquad W+M(sT-T),\qquad W+M(1-T),
+ \qquad W=X(s+1)(T-1)-s(s+1)(sT-1)
+\]
+に一致する。各行列式は $c$ の係数を割らずに取っており、$s=-1$ でも有効である。
+隣接する二つの差により $M(T-1)=M(sT-1)=0$ となる。
+$M\ne0$ より $T=sT=1$ となり、$s\ne1$ に矛盾する。
+従って両比率は $i$ で、第\ref{subsec:first-i-gdim307-positive-distinct-roots-empty}節により
+同じ根を選ぶ。
+\path{code/verify_first_I_gdim314_opposite_pair_empty.py} は元位相の行と元必要二次式から、
+相異なる根での $Q_{10}$ の積と、等根での三行列式を係数恒等式として計算する。
+\end{proof}

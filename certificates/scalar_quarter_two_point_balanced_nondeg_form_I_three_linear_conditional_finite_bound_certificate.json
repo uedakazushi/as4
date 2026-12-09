@@ -1,0 +1,45 @@
+{
+  "status": "PASS_FIRST_FORM_THREE_LINEAR_CONDITIONAL_GENERIC_FINITE_BOUND24_NO_V11_BOUNDARY",
+  "input_sha256": "5626d64c8f084f97bc18590c33a5cc961d9c43d81ac60c4ec2e75ed75fb151e3",
+  "computation_status": "passed",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "original_kernel_and_all495_Pf_rebuilt": true,
+  "rational_coefficients_specialized_before_modular_reduction": true,
+  "linear_pivots_mod_prime": [
+    967,
+    337,
+    1
+  ],
+  "nonzero_minors": [
+    {
+      "boundary_v11_zero": false,
+      "full_matrix_shape": [
+        495,
+        1170
+      ],
+      "nonzero_minor_order": 471,
+      "nonzero_minor_determinant_mod_prime": 448
+    },
+    {
+      "boundary_v11_zero": true,
+      "full_matrix_shape": [
+        330,
+        1035
+      ],
+      "nonzero_minor_order": 330,
+      "nonzero_minor_determinant_mod_prime": 109
+    }
+  ],
+  "generic_degree4_quotient_upper_bound": 24,
+  "generic_degree4_v11_boundary_quotient_upper_bound": 0,
+  "generic_conditional_candidate_length_upper_bound": 24,
+  "known_constructed_reduced_AS_points": 12,
+  "argument": "Each nonzero modular minor is reduction of a well-defined rational-function minor; hence generic characteristic-zero rank is at least the stated order. Degree4 quotient <=24; boundary quotient degree4=0, so v11 is nonzero everywhere and multiplication by v11 is surjective in all higher degrees. Projective scheme is finite with length<=24. Known12 points included.",
+  "limitations": [
+    "Conditional on three constructed-family linear equations; their necessity is not proved.",
+    "No exact count24 and no exclusion of additional candidates among the remaining length<=12.",
+    "Generic parameters only; all-closed AS classification, independent audit and novelty remain open."
+  ],
+  "seconds": 1.730588815989904
+}

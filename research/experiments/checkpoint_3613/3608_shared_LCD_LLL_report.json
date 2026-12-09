@@ -1,0 +1,154 @@
+{
+  "status": "SHARED_LCD_LLL_PROPOSALS_AND_ACTUAL_QQ_IDENTITY_CHECKS",
+  "primes": [
+    998244353,
+    1004535809,
+    576460753024843777
+  ],
+  "modulus_bits": 119,
+  "reports": [
+    {
+      "row": 225,
+      "coefficient_count": 6,
+      "modulus_bits": 119,
+      "LLL_runs": [
+        {
+          "dimension": 5,
+          "seconds": 0.004709811008069664
+        },
+        {
+          "dimension": 5,
+          "seconds": 0.0013547379930969328
+        }
+      ],
+      "distinct_denominators": 6,
+      "best_candidate_profiles": [
+        {
+          "max_integer_bits": 4,
+          "sum_integer_bits": 20,
+          "denominator_bits": 4
+        },
+        {
+          "max_integer_bits": 117,
+          "sum_integer_bits": 697,
+          "denominator_bits": 115
+        },
+        {
+          "max_integer_bits": 118,
+          "sum_integer_bits": 470,
+          "denominator_bits": 1
+        },
+        {
+          "max_integer_bits": 118,
+          "sum_integer_bits": 700,
+          "denominator_bits": 117
+        },
+        {
+          "max_integer_bits": 118,
+          "sum_integer_bits": 701,
+          "denominator_bits": 117
+        }
+      ],
+      "exact_QQ_identity": true,
+      "chosen_candidate": 0,
+      "denominator": "9",
+      "max_integer_bits": 4
+    },
+    {
+      "row": 60,
+      "coefficient_count": 6497,
+      "modulus_bits": 119,
+      "LLL_runs": [
+        {
+          "dimension": 13,
+          "seconds": 0.0018125200003851205
+        },
+        {
+          "dimension": 13,
+          "seconds": 0.0017135689849965274
+        },
+        {
+          "dimension": 21,
+          "seconds": 0.008507553982781246
+        },
+        {
+          "dimension": 21,
+          "seconds": 0.009923434001393616
+        },
+        {
+          "dimension": 29,
+          "seconds": 0.025534356012940407
+        },
+        {
+          "dimension": 29,
+          "seconds": 0.025113565003266558
+        },
+        {
+          "dimension": 37,
+          "seconds": 0.05529734800802544
+        },
+        {
+          "dimension": 37,
+          "seconds": 0.050795782008208334
+        },
+        {
+          "dimension": 45,
+          "seconds": 0.11091410601511598
+        },
+        {
+          "dimension": 45,
+          "seconds": 0.10682144301244989
+        }
+      ],
+      "distinct_denominators": 61,
+      "best_candidate_profiles": [
+        {
+          "max_integer_bits": 118,
+          "sum_integer_bits": 758708,
+          "denominator_bits": 108
+        },
+        {
+          "max_integer_bits": 118,
+          "sum_integer_bits": 758825,
+          "denominator_bits": 104
+        },
+        {
+          "max_integer_bits": 118,
+          "sum_integer_bits": 758830,
+          "denominator_bits": 113
+        },
+        {
+          "max_integer_bits": 118,
+          "sum_integer_bits": 758842,
+          "denominator_bits": 112
+        },
+        {
+          "max_integer_bits": 118,
+          "sum_integer_bits": 758857,
+          "denominator_bits": 108
+        }
+      ],
+      "exact_QQ_identity": false
+    }
+  ],
+  "verified_rows": [
+    {
+      "row": 225,
+      "denominator": "9",
+      "weights": {
+        "1673": {
+          "0": "1",
+          "1": "-4",
+          "2": "10",
+          "3": "-12",
+          "4": "9"
+        },
+        "1677": {
+          "0": "-9"
+        }
+      }
+    }
+  ],
+  "scope": "Only actual QQ zero polynomial identities are adopted. A small LLL vector alone is not a proof. Generic normalized original Pf sources; original-frame mapping still required before new classification theorem.",
+  "seconds": 9.571157154015964
+}

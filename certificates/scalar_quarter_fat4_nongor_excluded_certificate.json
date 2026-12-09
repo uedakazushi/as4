@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "Every scalar +/-iI,c0,nondegenerate nonGorenstein embeddingdimension2 length4 base candidate excluded.",
+  "primitive_kernel_dimension": 18,
+  "distinct_nonzero_pfaffian_generators": 373,
+  "exact_cas_replays": [
+    {
+      "case": "v6one",
+      "singular_version": "4.4.1",
+      "script_sha256": "f971975929191ed2313ed0637f9215554440372f0cdfd7769559035d1bca0a29",
+      "script": "certificates/fat4_edim2_nongor_elimination/v6one.sing",
+      "substitutions": {
+        "6": "1",
+        "1": "0",
+        "12": "0",
+        "11": "0",
+        "8": "0",
+        "7": "0",
+        "9": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v6zero_v1one",
+      "singular_version": "4.4.1",
+      "script_sha256": "3df7bd8ed897cc3b42857f4530aea58cd5076d206cea694ce115f15b95208e8e",
+      "script": "certificates/fat4_edim2_nongor_elimination/v6zero_v1one.sing",
+      "substitutions": {
+        "6": "0",
+        "1": "1",
+        "0": "0",
+        "10": "0",
+        "3": "0",
+        "2": "0",
+        "4": "0"
+      },
+      "unit": false,
+      "targets": [
+        "v12",
+        "v8",
+        "v13",
+        "v17",
+        "v16",
+        "v11",
+        "v7",
+        "-v14 + 2*v9",
+        "h*v14**2 + 2"
+      ]
+    }
+  ],
+  "last_family": {
+    "canonical_coordinates": {
+      "1": "1",
+      "9": "1/2",
+      "14": "1",
+      "15": "beta"
+    },
+    "exact_function_field_cubic_rank": 42,
+    "uniform_degree3_dimension_lower_bound": 22,
+    "coefficient_field": "QQ(i)(beta)"
+  },
+  "zero_flag": "v1=v6=0:if v12zero,KacSSzero;otherwise shearE killsKabSSrho.Both give exponential squarequotients.",
+  "limitations": [
+    "Exact elimination depends on Singular4.4.1 replay,not expanded multipliers.",
+    "Gorenstein fat4,degenerate/empty/positivebase geometries,independent audit,novelty search,and global classification remain open."
+  ]
+}

@@ -1,0 +1,113 @@
+\clearpage
+\section{分解可能四交差の全境界候補と主チャートへの帰着}
+\label{sec:cy-double-split-full-decomposable-boundary-atlas}
+$sthkp\ne0$と(FD2)を仮定する。主チャートは$ed\ne0$の全候補表示(FEA1)--(FEA2)を指す。
+ここでは$ed=0$も含めた候補の網羅性を完成するが、残る七次境界の正則性はまだ結論しない。
+
+\begin{proposition}\label{prop:cy-double-split-full-decomposable-boundary-atlas}
+$e=0$の全候補は、次の二枝で尽くされる。いずれも残る係数は(FD3)で定める。
+\[
+\begin{array}{c|ccccc}
+ &x_2&x_6&x_7&x_8&x_4\\\hline
+ E_-&X&-k/s&-hk/s&-k^2/s&-h^2/s\\[1mm]
+ E_+&X&k/s&Y&-k^2/s&-(stY^2+h^2k^2)/(k^2p)
+\end{array}\tag{FBA1}
+\]
+$E_-$では$X$は任意である。
+$E_+$の必要十分条件は
+\[
+ (spX-p-2m)(Y+hk/s)+k/8=0.
+ \tag{FBA2}
+\]
+従って$\delta=Y+hk/s\ne0$であり、$E_+$は
+\[
+ Y=\delta-hk/s,\qquad
+ X=\frac{p+2m}{sp}-\frac{k}{8sp\delta},\qquad\delta\ne0
+ \tag{FBA3}
+\]
+と一意に表示される。
+
+$E_+$のすべての候補は、ブロック交換$S$で主チャートの$f=0$部分へ移る。
+また、全候補は$1$または$S$の作用によって、主チャートまたは$E_-$のいずれかへ移る。
+すなわち、主チャートと一本のアフィン直線境界$E_-$が、基本点ごとに全候補の代表を与える。
+重複する代表を同一視する全条件は命題\ref{prop:cy-double-split-full-both-orbits}の八作用に従う。
+\end{proposition}
+
+\begin{proof}
+$e=0$なら$v=-k^2/s$で、(FD11)の第一式は$z^2=k^2/s^2$となる。
+標数零かつ$sk\ne0$なので、$z=\pm k/s$の二つの場合に分かれる。
+また$f=-k^2p/(st)\ne0$であるから、(FD11)の第二式は
+\[
+ x_4=-\frac{stx_7^2+h^2k^2}{k^2p}
+ \tag{FBA4}
+\]
+を与える。
+
+負符号では$d=-2pk^2/s\ne0$であり、第三式から$x_7=-hk/s$が従う。
+すると$x_4=-h^2/s$となり、(FBA1)の$E_-$を得る。
+この表示では全Schur式が任意の$X$について恒等的に零である。
+したがって必要性と十分性がともに成り立つ。
+
+正符号では$d=0$であり、第三式も恒等的に零となる。
+$x_2=X,x_7=Y$として(FBA4)と(FD3)を代入する。
+(FBA2)の左辺を$L$とすると、全Schur成分は$L$の倍であり、
+その商の分母は基本単元$sthkp$だけの積に限られる。
+よって$L=0$は全点で十分である。
+
+必要性のため、まず$\delta=Y+hk/s=0$を排す。
+全Schur行列にこの値を代入すると
+\[
+ Q_{44}=-\frac{tm^2h^2}{sp^4}.
+ \tag{FBA5}
+\]
+$m\ne0$ならこれは非零である。
+$m=0$の場合も、同じ代入後に$Q_{02}=-1/(4p)\ne0$となる。
+従って全候補で$\delta\ne0$である。
+
+このとき$S$の像では
+\[
+ p'=p,\quad m'=-m,\quad
+ e'=\frac{k^2p}{st},\quad f'=0,\quad
+ d'=-\frac{kp\delta}{h},\quad
+ \mathcal C'=2k-32m\delta.
+ \tag{FBA6}
+\]
+従って像は主チャートに入る。
+その$x'_4=-h^2X$と(FEA2)が与える一意の係数との差は
+\[
+ x'_4-x_4^{\rm ext}(p',m',z',v')
+ =-\frac{h^2L}{sp\delta}.
+ \tag{FBA7}
+\]
+命題\ref{prop:cy-double-split-full-decomposable-ed-atlas}の一意性から$L=0$を得る。
+これで(FBA2)の必要十分性、(FBA3)、および$E_+$の主チャートへの帰着が従う。
+
+残る$d=0,e\ne0$を考える。基本恒等式(FEA1)と$J=-\mathcal C/32$から
+\[
+ N=d\left(\frac{hk}{t}+\frac{mhf}{pk}\right)
+       -\frac{stef}{16pk}.
+ \tag{FBA8}
+\]
+(FD11)の第三式は$d x_7+N=0$なので、$d=0$では$N=0$である。
+$st e pk\ne0$より$f=0$が従う。
+一般候補への$S$作用は$v'=-v,s'=t$なので、$e'=-f=0$となる。
+従って$S$の像は先の二枝のいずれかである。
+$E_+$なら再び$S$で主チャートに入り、$S^2=1$である。
+よって全候補は、主チャートまたは$E_-$の代表を持つ。
+\end{proof}
+
+\begin{lemma}\label{lem:cy-double-split-minus-to-axis}
+$E_-$の$m(X-1/s)\ne0$部分は、変換$P$によって主チャートの$\mathcal A'=0$へ移る。
+\end{lemma}
+\begin{proof}
+(FBO1)--(FBO2)を(FBA1)の負枝へ代入すると
+\[
+ p'=m,\quad m'=p,\quad z'=h/s,\quad v'=-h^2X,
+ \qquad e'=h^2(1/s-X),\quad d'=-p e',\quad\mathcal A'=0.
+ \tag{FBA9}
+\]
+仮定の下では$p'e'd'\ne0$であり、他の基本非消失条件も保たれる。
+従って主張が従う。
+\end{proof}
+
+$m=0$ や $X=1/s$ を含む $E_-$ 全体への七次元数の下界の延長は、命題\ref{prop:cy-double-split-full-decomposable-complete}で示す。

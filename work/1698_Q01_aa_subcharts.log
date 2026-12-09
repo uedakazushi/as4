@@ -1,0 +1,65 @@
+STARTSTART  Q01_v16zero_v15one PFCOUNT 296
+Q01_v16one_v15zero PFCOUNT 327
+NEXT_LINE_FRONT_DISCOVERY_PASS Q01_v16one_v15zero
+NEXT_LINE_FRONT_DISCOVERY_PASS Q01_v16zero_v15one
+SUCCESS Q01_v16one_v15zeroSUCCESS Q01_v16zero_v15one SEC SEC 0.04500450598425232 DIMENSION
+5
+BASIS
+G[1]=v19
+G[2]=v13
+G[3]=v12
+G[4]=v11+2*v12
+G[5]=v10
+G[6]=v4
+G[7]=v1
+G[8]=v17^2+4*v17+2
+G[9]=v9*v17+v4+2*v5+4*v9
+G[10]=v5*v17-v9
+G[11]=2*v5^2+4*v5*v9+v9^2
+G[12]=v3*v9*h+v0*v17*h-1
+G[13]=2*v3*v5*h+2*v0*h+v17+4
+NEXT_LINE_FRONT_DISCOVERY_PASS
+
+ 0.04477667697938159 DIMENSION
+6
+BASIS
+G[1]=v19
+G[2]=v13
+G[3]=v11+2*v12+v17+4
+G[4]=v10
+G[5]=v8
+G[6]=v17^2+4*v17+2
+G[7]=4*v12^2+4*v12-v17-3
+G[8]=4*v4*v12-v4*v17-2*v5*v17-2*v9*v17-4*v5-6*v9
+G[9]=v3*v17*h+2*v12*v17-2*v1*h+4*v3*h+4*v12-2
+G[10]=v1*v17*h-v3*v17*h+2*v1*h-3*v3*h-2*v12+v17+2
+G[11]=2*v9*v12*v17+2*v4*v11-v9*v11+6*v4*v12+4*v5*v12+6*v9*v12+3*v4+2*v5
+G[12]=4*v5*v12*v17-v4*v11+v9*v11-2*v4*v12-2*v9*v12-v4-2*v5
+G[13]=2*v1*v12*v17-2*v3*v12*v17-2*v1^2*h+4*v1*v3*h-v3^2*h+4*v1*v12-2*v3*v12-v3*v17-2*v1
+G[14]=8*v4*v5*v17+8*v5^2*v17+2*v4*v9*v17+4*v5*v9*v17+v4^2+4*v4*v5+4*v5^2-2*v9^2
+G[15]=v4^2*v17-12*v4*v5*v17-12*v5^2*v17-4*v4*v9*v17-8*v5*v9*v17-2*v9^2*v17+2*v4^2-8*v4*v5-8*v5^2-4*v4*v9-8*v5*v9-4*v9^2
+G[16]=8*v5^2*v12+16*v5*v9*v12+4*v9^2*v12-3*v4*v5*v17+2*v5^2*v17-v4*v9*v17+4*v5*v9*v17+v9^2*v17-10*v4*v5+8*v5^2-3*v4*v9+16*v5*v9+4*v9^2
+G[17]=2*v1^2*h^2-4*v1*v3*h^2+v3^2*h^2-4*v3*v12*h+4*v1*h-4*v3*h+4*v12-v17-1
+G[18]=4*v3*v5*v12*h+4*v1*v9*v12*h-v1*v4*v17*h+2*v3*v5*v17*h+v1*v9*v17*h-3*v1*v4*h-2*v1*v5*h+8*v3*v5*h+4*v1*v9*h-2*v5
+G[19]=8*v1*v5*v12*h+16*v1*v9*v12*h-4*v3*v9*v12*h-3*v1*v4*v17*h+2*v1*v5*v17*h+4*v1*v9*v17*h-2*v3*v9*v17*h-10*v1*v4*h+8*v1*v5*h+18*v1*v9*h-8*v3*v9*h+2*v9
+G[20]=4*v1^2*v12*h-8*v1*v3*v12*h+2*v3^2*v12*h+2*v3*v12*v17+4*v1^2*h-8*v1*v3*h+2*v3^2*h+4*v1*v12-v1*v17+2*v3*v17+v3
+G[21]=4*v1^2*v9*h-8*v1*v3*v9*h+2*v3^2*v9*h+8*v1*v5*v12-8*v3*v5*v12+8*v1*v9*v12-12*v3*v9*v12-3*v1*v4*v17+3*v3*v4*v17+2*v1*v5*v17-2*v3*v5*v17+4*v1*v9*v17-2*v3*v9*v17-10*v1*v4+10*v3*v4+8*v1*v5-8*v3*v5+18*v1*v9-14*v3*v9
+G[22]=4*v1^2*v5*h-8*v1*v3*v5*h+2*v3^2*v5*h-8*v1*v5*v12+4*v3*v5*v12-4*v1*v9*v12+4*v3*v9*v12+v1*v4*v17-v3*v4*v
+START Q01_v16zero_v15zero PFCOUNT 291
+NEXT_LINE_FRONT_DISCOVERY_PASS Q01_v16zero_v15zero
+SUCCESS Q01_v16zero_v15zero SEC 0.04075306101003662 DIMENSION
+7
+BASIS
+G[1]=v19
+G[2]=v13
+G[3]=v12
+G[4]=v11
+G[5]=v10
+G[6]=v17^2+4*v17+2
+G[7]=v9*v17-v4+2*v5+4*v9
+G[8]=v4*v17-2*v5*v17+2*v9
+G[9]=v4^2-4*v4*v5+4*v5^2-4*v4*v9+8*v5*v9+2*v9^2
+G[10]=2*v4*v8*h+v17+4
+G[11]=4*v5*v8*v17*h-4*v8*v9*h+v17^2+4*v17
+G[12]=8*v5^2*v8*h+16*v5*v8*v9*h+4*v8*v9^2*h-v4*v17+4*v5*v17+4*v9*v17-4*v4+16*v5+16*v9
+NEXT_LINE_FRONT_DISCOVERY_PASS

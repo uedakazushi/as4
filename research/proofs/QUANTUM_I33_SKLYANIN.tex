@@ -1,0 +1,79 @@
+\clearpage
+\section{有限個の例外を除くSklyanin双対商}\label{sec:quantum-i33-sklyanin}
+次の結果は、元の候補の正則性を商から持ち上げるための具体的な材料である。
+この節だけでは、持ち上げに必要な正規性・非零因子性の全証明を完了したとはしない。
+\begin{theorem}\label{thm:quantum-i33-sklyanin}
+定理\ref{thm:quantum-i33}の有限候補を$A_{a,\lambda}$と書き、
+\[
+ a^4=-1,\qquad \lambda(\lambda-1)(\lambda+1)(\lambda^2-6\lambda+1)\ne0
+\]
+と仮定する。$i=a^2$とし、四つの二次式を
+\begin{align*}
+ q_1&=2\lambda YX-i\lambda(\lambda-1)S^2+i(\lambda-1)Z^2,\\
+ q_2&=(\lambda+1)YS+a(\lambda-1)SY+2a^3ZX,\\
+ q_3&=SZ+ZS,& q_4&=\lambda S^2-iZ^2
+\end{align*}
+と置く。両側イデアルによる商$B=A_{a,\lambda}/(q_1,q_2,q_3,q_4)$の二次双対は、
+非退化な4次元Sklyanin代数と同型である。
+特に$B$はKoszulかつFrobeniusで、$H_B(t)=(1+t)^4$を持つ。
+\end{theorem}
+\begin{proof}
+$r^2=\lambda$を取り、$\delta=a-a^3$と置く。$\delta^2=2$である。
+$B_1$の新基底を
+\[
+ e_0=X+a^3Y,\quad e_1=X-a^3Y,\quad
+ e_2=S+(a^3/r)Z,\quad e_3=S-(a^3/r)Z
+\]
+とする。$r\ne0$なので変換は可逆である。
+$D_+=r^2+2r-1$, $D_-=r^2-2r-1$と置くと、
+$D_+D_-=\lambda^2-6\lambda+1\ne0$である。
+この基底の双対生成元を$z_0,z_1,z_2,z_3$とすると、$B^!$の六関係は
+$(j,k,l)=(1,2,3),(2,3,1),(3,1,2)$に対し
+\[
+ [z_0,z_j]=u_j\{z_k,z_l\},\qquad
+ \{z_0,z_j\}=v_j[z_k,z_l]
+\]
+と書ける。ここで$[b,c]=bc-cb$, $\{b,c\}=bc+cb$とし、係数は
+\begin{align*}
+ u_1&=-\frac{i\delta}{r^2-1},&v_1&=\frac{i\delta}{2r},\\
+ u_2&=\frac{i\{\delta(r^2+1)-r^2+2r+1\}}{D_+},&
+ v_2&=\frac{i\{\delta(r^2+1)+r^2-2r-1\}}{D_+},\\
+ u_3&=\frac{i\{\delta(r^2+1)-r^2-2r+1\}}{D_-},&
+ v_3&=-\frac{i\{\delta(r^2+1)+r^2+2r-1\}}{D_-}
+\end{align*}
+である。この六ベクトルが、元の六関係と$q_1,\ldots,q_4$の全てに直交することを直接検証する。
+三つの互いに素な四単語ブロック内で、左二単語の係数行列の行列式は2であり、六ベクトルは独立である。
+逆に元の商関係空間の$10\times10$小行列式は、仮定した域で非零であることを検証する。
+従って包含だけでなく、二次関係空間の一致を得る。
+
+全ての$u_j,v_j$は非零である。例えば$\delta\mapsto-\delta$に関するノルムを取ると
+\[
+ \bigl(r^2-2r-1\bigr)^2-2(r^2+1)^2=-D_+^2
+\]
+であり、$u_2,v_2$の分子は零にならない。他の二係数も同様である。
+$c_0=1$, $c_1^2=v_2v_3$, $c_2^2=v_1v_3$, $c_3=v_1c_1/c_2$と選ぶと
+\[
+ \frac{c_0c_j}{c_kc_l}=\frac1{v_j}
+\]
+となる。代数閉性によりこの選択ができ、$z_j\mapsto c_jz_j$は可逆である。
+したがって六関係はSklyaninの標準表示\cite[(0.2.1)--(0.2.2)]{SS92}になり、
+その三パラメータは
+\[
+ \alpha=\frac{u_1}{v_1}=-\frac{2r}{r^2-1},\qquad
+ \beta=\frac{u_2}{v_2},\qquad\gamma=\frac{u_3}{v_3}
+\]
+である。直接計算により
+\[
+ \alpha+\beta+\gamma+\alpha\beta\gamma=0,
+ \qquad \alpha,\beta,\gamma\notin\{0,1,-1\}
+\]
+が成立する。例えば$\beta-1$の分子は$-2D_-$、$\beta+1$の分子は
+$2\delta(r^2+1)$であり、他の値も同じ除外因子で処理される。
+証明書は全ての分母と小行列式を含め、除外因子以外の零点がないことを多項式の最大公約数で確認する。
+
+Smith--Staffordの定理0.3\cite{SS92}により、このSklyanin代数は大域次元4のAS正則代数で、
+Hilbert級数$(1-t)^{-4}$を持つ。そのKoszul複体の完全性は同論文\S5.4で証明されている。
+従って二次双対$B$はKoszulかつ有限Frobeniusであり、主張のHilbert級数を得る。
+これは$B$についての結論であり、元の$A_{a,\lambda}$については、
+四つの二次式を通じた正則性とKoszul性の持ち上げをさらに確認する必要がある。
+\end{proof}

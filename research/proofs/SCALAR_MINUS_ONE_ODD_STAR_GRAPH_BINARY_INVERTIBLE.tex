@@ -1,0 +1,139 @@
+\subsection{非平方の一方向結合の最終分岐}
+\label{subsec:minus-star-graph-binary-invertible}
+命題\ref{prop:minus-star-graph-binary-invertible-first}の (BR) を用い
+$o g\mu t_0\ne0$ とする。以下の $a,b,h$ は最終表示の係数で、
+これまでの結合ベクトルは $v y$ と書く。
+\begin{theorem}\label{thm:minus-star-graph-binary-invertible}
+$s=S_{zz}=0$ の全域および $s\ne0$ での等方的結合に真正な対象はない。
+残る全対象は $N=1+a$, $p=1+ab$, $r=ab-1/a$ として
+$a Npr h(h-1)(b-1)\ne0$ の次の六関係で八階数条件 (GQR) を満たすものに一致する。
+\[
+\begin{gathered}
+ X^2+Y^2+b T^2+\{T,Y\}/a=0,\quad
+ Z^2=h\big(N(pX^2+rY^2)+pr T^2\big),\\
+ [X,Y]=[X,T],\qquad \{T,Z\}=-N[X,T],\qquad
+ [Y,Z]=p\{T,X\},\qquad [Z,X]=r\{T,Y\}.
+\end{gathered}                                                       \tag{BI}
+\]
+$(a,b,h)=(1,0,2)$ は正則。二つの正則な表示が同型となるのは三係数が全て等しいときに限る。
+全群は $k^\times\times\mu_2$、単冪元は恒等のみで中央化群は全群である。
+これで階数一結合の非平方の全域が分類される。
+\end{theorem}
+\begin{proof}
+\paragraph{$s=0$ の三候補}
+(BR) で $P$ は階数一、$w=Sz$ は $U$ に入りその像を張る。
+等方的な行では
+$P=\mu j Q+(g-v^2/\mu)y^2$ の行列式が $-(\mu j)^2$ なので $j=0$, $w\parallel y$。
+非等方的な行では $P=(g+\mu j)x^2+(\mu j-v^2/\mu)y^2$ で、
+$t_0\ne0$ より二つの係数は同時には零にならない。
+$w$ が $y$ または $x$ に平行である三候補を表の順に扱う。
+$w\parallel y$ なら $S_{xz}=S_{zz}=0$, $S_{yz}\ne0$ より $z$ の変更と再尺度化で
+$S=A x^2+yz+zy$、$w\parallel x$ なら $S=A y^2+xz+zx$ にできる。いずれも $A\ne0$。
+$\det S=-A$, $k=1/(o^2 A)$。$P$ の非零成分に (BR) を適用すると
+$w\parallel y$ の二行では $g=-\mu/(oA)^2$、$w\parallel x$ の行では $g=\mu/(oA)^2$ である。
+$X=x,Y=y,Z=z/A,T=t/(oA)$, $l=g o A/v$ と置く。$u$ と $j$ は次表に示す。
+\[
+\begin{array}{c|c|c|c|c|c}
+ &Q&w&j&u&\text{商次元の下界}\\\hline
+ 1&xy+yx&y&0&v(1+l^2)/A&\dim A_3\ge21\\
+ 2&x^2+y^2&y&-g/\mu&v(1-l^2)/A&\dim A_5\ge59\\
+ 3&x^2+y^2&x&v^2/\mu^2&v(1+l^2)/A&\dim A_4\ge36
+\end{array}
+\]
+関係を明記する。第一・二行に共通の三式は
+$[X,Y]=\{T,Y\}$, $[Y,Z]=\{T,X\}$, $\{Y,Z\}=-X^2-T^2$。
+第一行の残りは $\{T,Y\}=l[Y,T]$, $\{X,Y\}=[Y,T]$, $[Z,X]=\{T,Z\}+u[Y,T]$。
+第二行では $\{T,Y\}=l[X,T]$, $[X,T]=X^2+Y^2+T^2$, $[Z,X]=\{T,Z\}+u[X,T]$。
+第三行の六式は
+\[
+\begin{gathered}
+ [X,Y]=\{T,X\}=l[X,T],\quad \{T,Y\}=-l(X^2+Y^2)-T^2/l,\\
+ [Z,X]=\{T,Y\},\quad \{X,Z\}=-Y^2-T^2,\quad [Y,Z]=\{T,Z\}+u[X,T].
+\end{gathered}
+\]
+これらは束列二つ、水平交代三列と $[x,y]=(g/v)[\ell,t]$ から得る。
+表の下界は $\mathbb Q(l,u)$ 上の六関係の両側倍による商次元であり、
+$l\ne0$ で全特殊値に及ぶ。必要値 $20,56,35$ をそれぞれ超える。
+
+\paragraph{$s\ne0$ の二候補}
+第三軸を $S(\operatorname{Ann}U)$ に取り直し $S=R+z^2$ とする。
+$D=\det R\ne0$, $\det P_U\ne0$ である。(BR) より $R=cP_U$ と書け、
+$\alpha=(oD+t_0)/t_0$ とすると
+\[
+ \alpha\ne0,1,\qquad c=-\alpha t_0(\alpha-1),\qquad
+ o=(\alpha-1)t_0/(c^2\det P_U),\qquad k=-\alpha(\alpha-1)\det P_U .
+\]
+$\alpha P_U=-R/(oD)=H_U^{-1}$。係数と座標を
+\[
+ \begin{gathered}
+ a=\mu g/v^2,\quad b=jv^2/g^2,\quad h=(\alpha-1)/\alpha,\\
+ N=1+a\delta,\quad M=\ell^2+abq-y^2/a,\qquad
+ (X,Y,Z,T)=(x,y,z/(\alpha v),gt/v)
+ \end{gathered}
+\]
+とする。$P_U=gM$, $t_0=v^2 N/g$ である。束列、水平交代の最初の二列、
+最後の垂直列、水平交代の第三列の順に
+\[
+\begin{gathered}
+ Q+bT^2+\{T,Y\}/a=0,\quad Z^2=h\big(N M(X,Y)+(\det M)T^2\big),\\
+ \binom{[Y,Z]}{[Z,X]}=M\binom{\{T,X\}}{\{T,Y\}},\quad
+ [X,Y]=[\ell,T],\qquad \{T,Z\}=-N[X,Y]
+\end{gathered}
+\]
+を得る。逆に $aN(\det M)h(h-1)\ne0$ の任意の係数から $g=v=1,\mu=a,j=b$,
+$\alpha=1/(1-h)$ とすれば上式が元の係数を与える。これは (BR) を満たし、
+平坦化の階数は六、対称射影の階数は五である。
+等方的な行では $Q=XY+YX,\ell=Y$, $\det M=-a^2 b^2$。
+$\mathbb Q(a,b,h)$ での五次元数 $57$ により全点を排除する。
+非等方的な行では $M=\operatorname{diag}(p,r)$ で (BI) となり、
+曲面 $b=1$ は $\mathbb Q(a,h)$ 上で五次元数 $59$ となるため全排除される。
+\path{code/verify_scalar_minus_one_odd_star_graph_binary_invertible.py} は
+五つの表示の元の全列との一致と境界の商次元を検算する。いずれの表示でも六式は独立である。
+例えば先の三行では $yz,zy$（第三行では $xz,zx$）の対称・交代成分、
+残る横断交換子、および $xy,yx$, $t$ を含む係数を順に比較すればよい。
+ここで $(1+l,1-l)$ は同時に零にならない。
+
+\paragraph{(BI) の全特殊係数}
+$e=1/N$, $f=a/(hN^2)$, $L_0=ar(b-1)/N^2$ とする。
+$C$ をまず語 $zz$ と読んで、(BI) を以下の六移動に書き直す。
+\[
+\begin{aligned}
+ xt&\to tx-e(tz+zt),& yx&\to xy+e(tz+zt),&
+ yz&\to zy+2p\,tx-pe(tz+zt),\\
+ yt&\to-ty+(zx-xz)/r,& xx&\to e(zx-xz)+L_0tt+fC,&
+ yy&\to-(e+1/(ar))(zx-xz)-(b+L_0)tt-fC .
+\end{aligned}
+\]
+$E_{uvw}$ を三次の重なり差の簡約、$B_i$ を $zzi-izz$ の簡約値とする。
+$E_{yxt}$ の首成分 $xzx$、次に $E_{xxt}$ の成分 $txz$ を用いて、
+他の全ての重なり差と $B_x,B_y,B_t$ からその成分を消す。
+ピボットは $2/r,2/N$ である。消去後の行にチルダを付けると
+\[
+ r\widetilde E_{yyx}+(ab+a+2)\widetilde E_{xxx}=(zzx-xzz)/h,\qquad
+ \widetilde E_{yyt}=-(h-1)(zzt-tzz)/(hNr).
+\]
+これら二行で残る三つの $\widetilde B_i$ が零に消去される。分母と二つの係数は全て許容域の単元である。
+これで $C=Z^2$ は中心と分かった。$k[C]$ 上で $zz\to C$ を加え、
+重なり $yxx,yxt,yxzx,yztx,xxzx$ の差から $ztx,xzx,zttt,ztzt,xztt$ の移動を順に加える。
+首項係数は順に
+\[
+ -2a(b-1)/N^2,\quad 2/r,\quad -(b-1)par/N^3,\quad -2p/N^2,\quad -ar(b-1)/N^2 .
+\]
+最終表に包含はなく全重なり差は零である。
+\path{code/verify_scalar_minus_one_odd_star_graph_binary_invertible_regular.py} が
+中心性と十二移動を不定元上で検算する。よって全許容係数で $C$ は正則であり、
+定理\ref{thm:minus-star-graph-square-transverse-regular}と同じ自由基底と Tor 上限を持つ。
+巡回トップの平坦化の階数が六なので (BI) の六関係による (GQR) が必要十分である。
+$(1,0,2)$ の八階数は有理数上で同検算器により確認できる。
+
+\paragraph{同型と全域の接合}
+結合の二因子から $kY,kD_1$ が定まり、$Q$ の支持と $Y$ の直交線から $kX$ が定まる。
+$S(\operatorname{Ann}U)$ と奇トップの単根線は $kZ,kT$ を定める。
+同型の四倍率を $A,B,E,D_0$ とすると $[X,Y]=[X,T]\ne0$ より $B=D_0$。
+$D_1$ の水平部より $A^2=B^2$、その $T^2$ の係数より $b'=b$ が従う（$b=0$ も含む）。
+第一関係と $\{T,Y\}\ne0$ から $a'=a$、$\{T,Z\}=-N[X,T]$ より $E=A$。
+$Z^2\ne0$ であるから第二関係で $h'=h$。$A=E=\pm D_0$, $B=D_0$ は全て自己同型となる。
+分岐の区別に使った $Q$ の階数、$o=0$、$G=0$、および $o\ne0$ の場合の
+$\mu=0$（$\det J=0$）は奇トップの分解、結合因子、束係数から内在的である。
+従って前の三つの生存族 (BN), (BV), (BF) および平方結合の域との重複はない。
+\end{proof}

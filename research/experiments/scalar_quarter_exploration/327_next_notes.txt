@@ -1,0 +1,17 @@
+327正式PASS: 第三平面型N3=<bc,cd,d²>の混合平方旗<a²,a(b+c)>を全グラフで排除。B(p,s,u)=(a²,a(b+c),bc+p ad,cd+s ac,d²+u ac)。s1全p,uのn4核+ s0のp,u∈{0,1}四核、計5完全核。s1の実係数xi0..xi3、L=p xi2+xi0-xi1、H4²∈I,p L xi2³∈I,u L xi1³∈(I,xi3)からHnonzero⇒xi3=p=u=0,xi1xi2L!=0。Fcol1=-2L a²。s0u1二核は5+6個H²恒等式、s0u0二核は全Hがxi0倍でFcol1=-2xi0a²。計14多項式恒等式。正式verifier327はPASS。独立監査pending、全N3排除ではない。
+328継続: 残るN3平方旗b,c,c+d,d。全探索ファイルはresearch/experiments/scalar_quarter_explorationにも保存。327 prefixファイルのうちmixed以外は探索段階、正式証明と混同しない。
+全平方旗はN3安定化群b→Bb+Xd,c→Cc,d→Ddでell=b,b+c,c,c+d,dの5型のはず。全旗分類/一部graph作用は未正式検証。
+G_b=(a²,ab,bc+p ad,cd+s ac,d²+u ac)。genericN4,Mminor16pu³、非零H0,H2だけ。Fcol4=4p z3a²なのでp u!=0は排除できる。トーラス3独立weightにより(p,s,u)bits8定数に帰着。b001,b011はH0、b101,b111は上のsquare。b110全H²nil。b000,b010,b100のPfaffian探索は一部Hのみnil、未処理。
+G_c=(a²,ac,bc+p ad,cd+s ab+t ad,d²+u ab)。s!=0ではu!=0 genericN5,Mminor(-2+2i)s^5u、u0別核Mminor-4i s^6、全H0。b→b+Xdとgraph復元でt→t+2sX,p→p-Xt-sX²（未正式検証）。s0ではt!=0ならp0,t1,u0/1、t0ならp,u0/1。定数名N3_c_ptu。c010,c011,c000,c001,c100,c101の6個、各Pf保存。c100は全H非nil、正の候補を含む可能性。
+G_cd=(a²,a(c+d),bc,cd+s ab+t ad,d²+u ab)。genericN4,Mminor16s³(s+u)、Fcol2=2(s+u)(z2-z3)a²。s(s+u)!=0除外可能。X作用t→t+(4s+u)X/2（未正式検証）。境界4定数cd_0_0_1,cd_1_0_-1,cd_0_0_0,cd_0_1_0。cd_1_0_-1はHall0、cd_0_0_1は全H²nil。残り未処理。
+G_d=(a²,ad,bc,cd+p ab,d²+q ab+s ac)。genericN5,Mminor(12+12i)p²q²s³、全H0。トーラス3独立weightでp,q,sbits8定数。d100,d101,d111Hall0、d001,d011全Hnil（d001H5は3乗）、d000,d010未処理。d110はxi5^4∈I、xi5=0でHnonzero⇒xi2!=0、Fcol2=-2xi2a²、よって1恒等式で排除できるはず。327_d_patchの45-minorは核10点のものでgenericN5証明には使えない。
+各定数の完全核: work/327_<name>_full.json、Pfaffian:同_pf.json、Singular入力同_data.sing。実係数はxi変数（graph u0と衝突回避）。各inspect/pf6ログは探索結果。全Pf6 excludingindex0nilだったのはd110、他は一部のみ。これは一般にa²の実関係包含をまだ示さない。
+重要な次候補: U_c100=(a²,ac,bc+ad,cd,d²)。局所基点はb長さ4CIfat、c単点。generic線形切断のArtin型(1,3,1)積形式rank3。c000はrank2。一般にbaseがAG必要という定理は未証明なので使わない。先の非退化basegeometry定理もJ1=0仮定付き。
+327_c100_components.singでminAssGTZ(I)を探索すると9成分。これは正式証明書でない。logに各GB/Hmod、txtにlist保存。成分2,4,6,7はH=0。成分3はxi4..9=0、Hnonzero⇒xi1xi2!=0、Fcol2=2xi2a²。成分8はxi2,3,4,5,6,8=0、Hnonzero⇒xi0xi9!=0、Fcol2=2xi9d²。
+成分1はxi2=xi6=xi9=0とquartic系。Fの列0,2,4,7,8はac,ca,cd,dcだけ。4×5blockのrankはcomponentquarticsで3以下、H1/H5だけ残る。3×3cofactor法で同一v∈<a,d>に対しvc,cv∈Rを示せる可能性（未検証）。例xi3=-1,xi4=xi7=1,他0ではac,caが実関係。
+成分5はxi1=xi4=xi6=xi9=0,xi7=xi8,xi2xi5+xi0xi8=0。Hnonzero⇒xi8!=0。例xi2=xi7=xi8=1,他0はrank条件を満たし、関係式: a²-2i dc=0, ab-ba+2i d²=0, ac-i ca=0, ad+bc=0, cb+da=0, cd+dc=0。これを新たな正則性候補として調査する。存在証明未了、全体の排除と決めつけない。
+成分9はxi0=xi2=xi6=xi8=0,xi3=-xi4,xi1xi4+xi5xi9=0。成分5とa,d交換で対応する可能性。U_c100はa,d交換で保存される。未確認。
+328_c100_F.json,cy0_328_c100_sources.py,328_c100_sources.log,cy0_328_c100_block.py,328_c100_block.log,cy0_328_sample*.pyが次の解析入口。
+全体分類は未完了。第一・第二平面型N1,N2は全排除済。N3平方非包含5旗、平面交差次元1、1支持、c0、他スペクトルが残る。次の節目またはpushから約30分で必ず保存する。
+
+328追加探索: component5でxi8=xi7=1,xi2=x,xi3=y,xi5=z,xi0=-xz,xi1=xi4=xi6=xi9=0の全11関係列を用い、QQ(i)(x,y,z)上で厳密Hilbert計算。次数0..5は[1,4,10,20,35,62]。期待次数5は56なので、この多項式族は一般階数の上半連続性から全特殊値でもA5>=62となる。正式定理化/全c100被覆はまだ未了。代表x=1,y=z=0もA5=62、dualは[1,4,6,4,1,0]で、低次数/dualの一致だけでは正則と判定できない。cy0_328_component5_hilbert.pyと328_component5_hilbert.json参照。

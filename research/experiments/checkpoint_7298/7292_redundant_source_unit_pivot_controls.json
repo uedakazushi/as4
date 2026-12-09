@@ -1,0 +1,27 @@
+{
+  "status": "PASS_REDUNDANT_SOURCE_UNIT_PIVOT_WITHOUT_UNIT_COMBINATION_WEIGHTS_INDEPENDENT_SYMBOLIC_POSITIVE_WITNESS_LIFT_AND_SPECIAL_FIBER_CONTROL",
+  "known_unit_pivot_value": "1",
+  "both_combination_weights_nonunits": [
+    "k+tau",
+    "1-k-tau"
+  ],
+  "source_combination": [
+    "1",
+    "(k + 7)*(k + tau) + (tau + 9)*(-k - tau + 1)",
+    "(k + tau)*(k*tau + 2) + (-k - tau + 1)*(k**2 + tau + 3)"
+  ],
+  "all_original_sources_kept_after_projection": true,
+  "positive_witness_lift": [
+    "F0 + L*k + L*tau",
+    "F1 - L*k - L*tau + L"
+  ],
+  "all_generic_symbolic_vector_identities_checked": true,
+  "special_fiber_point": {
+    "k": 5,
+    "tau": -5
+  },
+  "original_rank": 2,
+  "projected_rank": 1,
+  "original_first_source_must_be_kept_at_this_point": true,
+  "scope": "General module lemma controls. Redundant source mode not implemented in current native batch/inverse; current replacement determinant guard remains mandatory. No ASclassification claim."
+}

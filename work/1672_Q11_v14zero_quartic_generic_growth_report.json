@@ -1,0 +1,71 @@
+{
+  "dimensions": [
+    1,
+    4,
+    10,
+    22
+  ],
+  "stages": [
+    {
+      "degree": 2,
+      "shape": [
+        6,
+        16
+      ],
+      "rank": 6,
+      "dimension": 10,
+      "free_columns": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "degree": 3,
+      "shape": [
+        24,
+        40
+      ],
+      "rank": 18,
+      "dimension": 22,
+      "free_columns": [
+        6,
+        7,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "field": "QQ(i)(q0,q5,q8,q10,q11)[u,v]/(u\u00b2-2,v\u00b2-4+2u)",
+  "t": "(-2+u+v)/2",
+  "k": "(-2+u-v)/2",
+  "minimal_polynomial_t": "4t^4+16t^3+12t\u00b2-1",
+  "PSS": 1,
+  "full_Schur_zero": true,
+  "scope": "All four embeddings of a genuine quartic number field, not numerical samples."
+}

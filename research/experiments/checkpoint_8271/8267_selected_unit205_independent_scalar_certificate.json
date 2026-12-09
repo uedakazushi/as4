@@ -1,0 +1,47 @@
+{
+  "status": "PASS_LITERAL_KNOWN_R_UNIT_SCALAR_AND_VERIFIED_UNIT_SOURCE_CONSTRUCTION_ZERO_AUXILIARY_SCOPE",
+  "input_raw_sha256": "edd4d696e5439d92bb57905ec327dc80ec854ffdad784e3fe2df07b7244fc504",
+  "source_a": 205,
+  "donor": 210,
+  "scalar": "1",
+  "scalar_q": "1",
+  "scalar_known_factor_powers": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "scalar_unknown_N": [
+    [
+      0,
+      0,
+      "1"
+    ]
+  ],
+  "verified_actual_source_E": "work/8266_candidate_pool_cycle015_zero_aux_E_literal_RAW_replay.json",
+  "verified_actual_source_E_fresh_W": "work/8266_candidate_pool_cycle015_zero_aux_E_literal_RAW_restore.json",
+  "known_unit_identity": "(k+2)(2*k+1)",
+  "independent_unit_identity": "work/8264_actual_zero_auxiliary_independent_certificate.json",
+  "zero_donor_original_full_scope_scan": "work/8263_current_source_mass.json",
+  "donor_unchanged_in_last_source_E": true,
+  "donor_zero_claim_only_current_projected_pool": true,
+  "original_omitted_coordinates_not_assumed_zero": true,
+  "no_new_parameter_exclusion": true
+}

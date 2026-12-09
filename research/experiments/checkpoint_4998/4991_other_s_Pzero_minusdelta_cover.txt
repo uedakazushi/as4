@@ -1,0 +1,6 @@
+CERT_KEYS dict_keys(['status', 'input_sha256', 'scope', 'fresh_original_rationalized_candidate_finite_filtration_and_localization', 'all_closed_D_nonzero_Koszul_AS', 'D_squarefree_degree', 'both_sqrt2_choices_and_both_scalar_Nakayama_signs', 'auxiliary_elliptic_curve_j', 'excluded_roots_classified', 'all_closed_original_candidate_exhaustion', 'full_AS4_classification', 'proof_status', 'audit_status', 'novelty_status', 'limitations', 'seconds'])
+Traceback (most recent call last):
+  File "/workspace/as4/work/4991_other_s_Pzero_minusdelta_cover.py", line 45, in <module>
+    assert len({tuple(v.v[0]for v in row)for row in points})==6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

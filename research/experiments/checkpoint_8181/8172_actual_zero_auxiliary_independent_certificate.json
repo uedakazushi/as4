@@ -1,0 +1,30 @@
+{
+  "status": "PASS_ACTUAL_MULTI_SOURCE_POLYNOMIAL_UNIT_IDENTITIES_AND_LITERAL_R_SCALARS_WITH_ZERO_AUXILIARY",
+  "input_raw_sha256": "945f7e29b6f964b390a70ce1bc0ec73363720e9d1b2ea6ba196fcf74c2837784",
+  "source_a": 182,
+  "candidates": 1,
+  "independent_Sympy_donor_terms": 4,
+  "actual_source_A_zero_by_full_RAW_pinned_scan": true,
+  "no_coefficient_polynomial_inverted": true,
+  "actual_module_operation_applied": false,
+  "all_four_selected_polynomial_weights_nonunits_in_S21_localization": true,
+  "S21_factors_exactly_checked_irreducible_over_QQ": true,
+  "weight_factor_stripping_remainders": [
+    {
+      "source": 1381,
+      "nonconstant_remainder": "7*k*tau**2/287624520 - 23*k*tau/95874840 + 11*k/47937420 + 7*tau**2/143812260 + 53*tau/287624520"
+    },
+    {
+      "source": 55,
+      "nonconstant_remainder": "-140987*k**3*tau/949659465168 + 190513*k**3/474829732584 + k**2*tau**2/19174968 - 1157017*k**2*tau/2374148662920 + 430673*k**2/1187074331460 + 19*k*tau**2/143812260 - 1987997*k*tau/3798637860672 - 14468251*k/9496594651680 + 7*tau**2/287624520 + 6839509*tau/7122445988760 - 181339/211035436704"
+    },
+    {
+      "source": 275,
+      "nonconstant_remainder": "986909*k**3*tau/4748297325840 - 1333591*k**3/2374148662920 - 7*k**2*tau**2/95874840 + 653569*k**2*tau/949659465168 - 5339*k**2/10189479240 - 11*k*tau**2/57524904 + 15728333*k*tau/18993189303360 + 18552803*k/9496594651680 - 7*tau**2/143812260 - 19953469*tau/14244891977520 + 11062643/9496594651680"
+    },
+    {
+      "source": 1644,
+      "nonconstant_remainder": "-k*tau/31958280 - 19*k/47937420 - tau/15979140 - 23/47937420"
+    }
+  ]
+}

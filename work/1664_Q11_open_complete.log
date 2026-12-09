@@ -1,0 +1,6 @@
+Q11_OPEN_COMPLETE_EXACT_PASS v9one_all_primitive
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_zero_commutators_line_Q11_open_complete.py", line 105, in <module>
+    assert s.simplify(R[leadrows, :].det()) == 1-s.I
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

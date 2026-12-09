@@ -1,0 +1,88 @@
+\subsection{接線射影の全排除と一平方方向の分類}
+\label{subsec:minus-one-square-tangent-pencil}
+\begin{theorem}\label{thm:minus-one-square-tangent-pencil}
+(SR3-1) の真正な一平方方向の対象に $N=\langle y^2,zy-\alpha yz\rangle$, $\alpha\ne0$ はない。
+従って一平方方向の全対象は定理\ref{thm:minus-one-square-secant-square-regular}の五係数表示と
+その必要十分条件で尽きる。同定と単冪中央化群も同定理のものである。
+\end{theorem}
+\begin{proof}
+\paragraph{平方関係に横断文字が入らない場合}
+$y^2$ を持ち上げた関係の $zx,xz$ 係数がともに零とする。
+$y$ に $x$ の倍数を加え $y^2=txy+hp$ と書ける。
+$t=0$ なら平方零か第二の平方方向である。$t\ne0$ とし、
+第二の関係は $z$ の持ち上げを変え $zy=\alpha yz+Axy+B xz+D zx+kp$ とする。
+$W$ 文字数優先、次いで $z>y$ の辞書順で $yy,zy$ を右辺に移す。
+三文字の重なり $yyy$ の差は最高の二文字 $W$ 部に $-t yxy$ を持つ。
+$zyy$ の差の同じ部は
+\[
+  \alpha(B+\alpha t)xyz+\alpha A yxy+\alpha B yxz+\alpha D yzx+(D-t)zxy.
+\]
+両行は独立である。比例のためには $yxz,yzx,zxy$ から $B=D=0,D=t$ が必要で矛盾する。
+従って三文字の既約語の間に $W$ 一文字以下の関係は無く、$[p,y],[p,z]$ が独立である。
+(OS) より全ての三次関係がこの二行で張られる。
+$A_0/(p)$ にさらに $U^2=0$ ($U=kx+ky$) を課すと
+\[
+              T(U,z)/(U^2,\ z(y-Dx)-(\alpha y+B x)z)
+\]
+となる。二つの括弧の一次方向が比例すればその方向を消した商は
+$T(u,z)/(u^2)$ である。独立なら $X=y-Dx,Y=\alpha y+B x$ として移動は $zX=Yz$ だけである。
+単項零関係 $U^2=0$ を課す前の語の同値類で、
+左から $i$ 番目の $X,Y$ の位置に $Y$ のときだけ一を足した数は不変である。
+$Yz^3,Yz^4$ の連結語はそれぞれ別の同値類に属し、同値類中で二つの $U$ 文字は隣接できない。
+従って零にもならず独立で指数増大する。いずれも真正性に反する。
+
+\paragraph{平方関係に横断文字が入る場合}
+反対環への移行で $\alpha$ は必要なら逆数になり、$y^2$ を持ち上げた右辺の $zx$ 係数を非零にできる。
+拡大縮小でこれを一にし、さらに $y,z$ に $x$ の倍数を加える。
+$zy-\alpha yz$ の持ち上げで $zx,yx$ の二係数が消えるように選ぶと次になる。
+\[
+    zy=\alpha yz+A xz+Bxy+hp,\qquad
+    yy=zx+q yx+C xz+d xy+kp.                                  \tag{TP}
+\]
+以下の四次計算は \cite[補題8.3の証明、(8.2),(8.3)]{IS18} の $(x,y,z)$ を $(z,y,x)$ と読み替える。
+そこでの $p=x^2=0$ の計算で $yyy,zyy$ の重なりは、二文字 $W$ を持つ先頭語 $yzx,zzx$ を持つ。
+係数は非零定数であり、$h,k$ の項はこの部に寄与しない。
+従って $T_1,T_2$ は独立で $W$ 一文字以下の三次関係は無い。ここでも $[p,y],[p,z]$ が独立で
+$A_0/(p)$ は (TP) の二式と $x^2=0$ だけを関係に持つ。
+前節と同じくその四次元数は十五以上である。
+同文献の四次正規語は十六あり、その二行 $r_1,r_2$ のうち $r_1$ に固有の係数一の語がある。
+従って次元下界から $r_2=0$ であり、同文献が係数比較で示した通り
+\[
+ C=\alpha^2,\quad A=\alpha(d-q),\quad B=d(d-q)/\alpha,\quad
+ (\alpha+1)((2-\alpha)d-(\alpha^2-\alpha+1)q)=0 .
+\]
+独立の検算では $zxyx$ の係数一の行で別の行を消し、$zxzx,yxzx,yxyx$ の係数から順に
+$C,A,B$ を求める。代入後の $xzxy$ の係数は最後の条件の左辺の $\alpha^2$ 倍となる。
+この計算には四次元数の下界だけを用いた。
+
+前節と同じく水平対称導分行列の上三角を $(a,m,n,b,j,c)$ とする。
+$[p,y],[p,z]$ を課した三次で (TP) の簡約、$yxx,zxx\to xxy,xxz$、
+二つの重なりによる $yzx,zzx$ の簡約を用いる。
+$[\delta x,x]$ の $zxy$ 係数は $-a(\alpha-1)$ である。
+実際 $[y,z]x-x[y,z]$ の $yzx$ を $yyy$ の重なりで消したときの成分であり、
+$[[z,x],x],[[x,y],x]$ は $W$ 一文字部だけにある。
+$\alpha\ne1$ なら $a=0$、さらに $xzx,xyx$ の係数で $m=n=0$。
+平方方向で $\delta x=0$ となり不可能である。
+$\alpha=1$ なら $C=1,A=B=0,d=q$ であり、
+$[\delta x,x]$ の同じ二つの一文字成分から $m=n=0$。
+平方関係の導分を簡約した $yxz,yxy,xyx$ の係数が順に $2b,-2j,-2c$ なので、
+残る行列は $\operatorname{diag}(a,0,0)$ である。
+以上の三次係数は \path{code/verify_scalar_minus_ternary_tangent_pencil.py} でも多項式として検証する。
+余因子行列が零なので $v^2=p$、また $zy=yz+hp$ より $\{v,x\}=-ahp$。
+前節と同じ平方零となる非零な次数一の元を得て矛盾する。
+
+定理\ref{thm:minus-one-square-square-line}と\ref{thm:minus-one-square-common-factor}による三つの残余のうち
+交差積を定理\ref{thm:minus-one-square-crossed-pencil}、接線を上で排除した。
+二平方射影の必要十分判定と合わせれば結論を得る。
+\end{proof}
+
+\begin{corollary}\label{cor:minus-ternary-chief-coverage}
+半単純三対一・双対中心平方非零の (SR3-1) は全ての水平関係で真正性を判定できる。
+水平平方方向が無いときは定理\ref{thm:scalar-minus-ternary-nonsquare}、一つなら上の定理、
+二つなら定理\ref{thm:minus-two-square-linear-window}と\ref{thm:minus-two-square-transverse}、
+三つなら定理\ref{thm:scalar-minus-ternary-three-squares}の条件である。
+\end{corollary}
+\begin{proof}
+方向数の上限は定理\ref{thm:scalar-minus-ternary-three-squares}。
+各方向は共通の中心平方の線の持ち上げによって定まり、各場合の引用した定理が必要性と十分性を与える。
+\end{proof}

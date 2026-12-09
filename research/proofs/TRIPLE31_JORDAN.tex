@@ -1,0 +1,85 @@
+\section{三重固有空間のJordan成分と単冪自己同型}\label{sec:triple31-jordan}
+\begin{theorem}\label{thm:triple31-jordan}
+$a\in k^\times$、$a^8\ne1$とする。
+中山行列の半単純部分が$\operatorname{diag}(a,a,a,a^{-3})$となる全目標対象は
+\[
+ A_a(B,G)=B[t;\sigma],\qquad
+ \sigma|_{B_1}=aG\theta_B^{-1}
+\]
+で尽くされる。ここで$B$はHilbert級数$(1-z)^{-3}$の三次元AS正則代数、
+$G\in\operatorname{Aut}_{\mathrm{gr}}B$は$B_1$上単冪な自己同型である。
+中山行列は$\operatorname{diag}(aG,a^{-3})$であり、
+\[
+ A_a(B,G)\cong_{\mathrm{gr}}A_b(C,H)
+ \quad\Longleftrightarrow\quad
+ a=b\ \text{かつ、ある }\phi:B\xrightarrow{\sim}C\text{ が }\phi G=H\phi\text{ を満たす}.
+\]
+さらに
+\[
+ \operatorname{Aut}_{\mathrm{gr}}A_a(B,G)
+ \cong C_{\operatorname{Aut}_{\mathrm{gr}}B}(G)\times k^\times.
+\]
+従って非半単純部分を排除するのではなく、三次元AS正則代数の単冪自己同型の共役問題へ正確に帰着する。
+\end{theorem}
+\begin{proof}
+一般固有空間を$U$と$kt$とし、$D=\nu|_U=aG$、$\nu(t)=a^{-3}t$と書く。
+ここで$G$は最初は$U$上の単冪線型変換である。
+$T=(\nu\otimes\id^3)\tau$と置くと、$Tw=-w$から$\nu^{\otimes4}w=w$である。
+従って半単純部分の重みによる制限は前節と同じであり、
+\begin{equation}\label{eq:triple31-jordan-w}
+ w=(1-T+T^2-T^3)(t\otimes f)+c t^4,
+ \qquad G^{\otimes3}f=f,\qquad (1+a^{-3})c=0
+\end{equation}
+となる。三次テンソル$f$は、$t$で始まる部分から一意に復元される。
+前節と同じ$R_{ij,k}=f_{ijk}$、$L_{ij,k}=f_{kij}$を用いると、
+\[
+ F=\begin{pmatrix}
+ 0&[-a^3R\ \ a^3LD^{-T}]&0\\
+ [-DR^T;\ L^T]&0&0\\
+ 0&0&c
+ \end{pmatrix}.
+\]
+実際、末尾が$t$の部分は$-D^{\otimes3}f=-a^3f$であり、
+第三位置が$t$の部分は$D$を二因子に作用させた$f$である。
+$D^{\otimes3}f=a^3f$を用いて残る因子へ$D^{-1}$を移すと表示の右上ブロックを得る。
+よって再び$\operatorname{rank}F=2\operatorname{rank}[R\ L]+\operatorname{rank}(c)$であり、
+$c=0$、$\dim R_U=3$となる。
+
+外側支持空間$E_1,E_2$は$G^{\otimes3}f=f$により$G$で不変である。
+混合関係は
+\[
+ -\sum_{k,l}D_{kl}f_{ijl}x_kt+\sum_kf_{kij}tx_k
+\]
+で、その支持は$DE_2t+tE_1=E_2t+tE_1$に入る。
+従って前節の収縮補題と指数増大商の議論は、そのまま適用できる。
+両収縮は階数3となり、同じ$\theta_B$と純粋関係空間$R_U$を得る。
+$G$は$f$を保つので$R_U$を保ち、$B=T(U)/(R_U)$の自己同型を定める。
+また$f$の巡回ねじりの一意性から$G\theta_B=\theta_BG$である。
+混合関係は$t\theta_B(x)-D(x)t$となるので、
+$A=B[t;D\theta_B^{-1}]$である。
+二重次数解消の第二次数零部分と左右の完全な積から$B$が三次元AS正則であることも、前節と同じである。
+
+逆に$B$と単冪$G\in\operatorname{Aut}_{\mathrm{gr}}B$を与える。
+$G^{\otimes3}$は一次元トップ空間$kf$を保存し、全空間上単冪なので、その直線上では恒等である。
+従って$G^{\otimes3}f=f$であり、$G$は$\theta_B$と可換する。
+可逆なskew polynomial拡大のKoszul性と双対Frobenius性により$A_a(B,G)$は目標対象となる。
+式\eqref{eq:triple31-jordan-w}の$c=0$のテンソルは、表示した六関係と巡回式を持つのでそのトップを張り、
+中山行列は$\operatorname{diag}(aG,a^{-3})$となる。
+
+同型は半単純部分の固有値と重複度を保存するから$a=b$であり、$U$と$kt$を保存する。
+$U$への制限$\phi$は$B\cong C$を与え、中山行列全体の共役条件は$\phi G=H\phi$である。
+逆にそのような$\phi$は$\theta_B,\theta_C$も共役するため、$t\mapsto ct$、$c\ne0$によって拡大の同型を与える。
+自己同型群の表示も従う。
+\end{proof}
+
+\begin{example}
+$B=k[x,y,z]$では$\theta_B=\id$であり、$\mathrm{GL}_3(k)$の任意の単冪$G$を使える。
+従ってJordan型$(2,1)$と$(3)$の非半単純中山を持つ目標対象が、全ての$a^8\ne1$について実際に存在する。
+この例は「重複境界で非半単純中山を排除できた」ことを他スペクトルへ一般化できないことも示す。
+\end{example}
+
+\begin{remark}
+ここで得たのは全対象・全同型の構造帰着である。
+全ての三次元$B$について単冪自己同型の共役代表を列挙したとは主張しない。
+$a^4=-1$の三重固有値境界と四重固有値は、この定理に含まれない。
+\end{remark}

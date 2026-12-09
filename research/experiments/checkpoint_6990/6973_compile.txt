@@ -1,0 +1,30 @@
+In file included from work/6973_old_global_B_prefix_SHA_replay.cpp:1:
+work/6973_sha256_stream.hpp: In constructor ‘As4Sha256Buffer::As4Sha256Buffer()’:
+work/6973_sha256_stream.hpp:5:100: warning: ‘int SHA256_Init(SHA256_CTX*)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+    5 | struct As4Sha256Buffer:std::streambuf{SHA256_CTX ctx;uint64_t bytes=0;As4Sha256Buffer(){SHA256_Init(&ctx);}std::streamsize xsputn(const char*s,std::streamsize n)override{SHA256_Update(&ctx,s,n);bytes+=n;return n;}int overflow(int ch)override{if(ch!=traits_type::eof()){char c=ch;SHA256_Update(&ctx,&c,1);bytes++;}return ch;}std::string finish(){unsigned char out[32];SHA256_Final(out,&ctx);static const char*hex="0123456789abcdef";std::string s;for(auto c:out){s+=hex[c>>4];s+=hex[c&15];}return s;}};
+      |                                                                                         ~~~~~~~~~~~^~~~~~
+In file included from work/6973_sha256_stream.hpp:3:
+/usr/include/openssl/sha.h:73:27: note: declared here
+   73 | OSSL_DEPRECATEDIN_3_0 int SHA256_Init(SHA256_CTX *c);
+      |                           ^~~~~~~~~~~
+work/6973_sha256_stream.hpp: In member function ‘virtual std::streamsize As4Sha256Buffer::xsputn(const char*, std::streamsize)’:
+work/6973_sha256_stream.hpp:5:184: warning: ‘int SHA256_Update(SHA256_CTX*, const void*, size_t)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+    5 | struct As4Sha256Buffer:std::streambuf{SHA256_CTX ctx;uint64_t bytes=0;As4Sha256Buffer(){SHA256_Init(&ctx);}std::streamsize xsputn(const char*s,std::streamsize n)override{SHA256_Update(&ctx,s,n);bytes+=n;return n;}int overflow(int ch)override{if(ch!=traits_type::eof()){char c=ch;SHA256_Update(&ctx,&c,1);bytes++;}return ch;}std::string finish(){unsigned char out[32];SHA256_Final(out,&ctx);static const char*hex="0123456789abcdef";std::string s;for(auto c:out){s+=hex[c>>4];s+=hex[c&15];}return s;}};
+      |                                                                                                                                                                           ~~~~~~~~~~~~~^~~~~~~~~~
+/usr/include/openssl/sha.h:74:27: note: declared here
+   74 | OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+      |                           ^~~~~~~~~~~~~
+work/6973_sha256_stream.hpp: In member function ‘virtual int As4Sha256Buffer::overflow(int)’:
+work/6973_sha256_stream.hpp:5:293: warning: ‘int SHA256_Update(SHA256_CTX*, const void*, size_t)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+    5 | struct As4Sha256Buffer:std::streambuf{SHA256_CTX ctx;uint64_t bytes=0;As4Sha256Buffer(){SHA256_Init(&ctx);}std::streamsize xsputn(const char*s,std::streamsize n)override{SHA256_Update(&ctx,s,n);bytes+=n;return n;}int overflow(int ch)override{if(ch!=traits_type::eof()){char c=ch;SHA256_Update(&ctx,&c,1);bytes++;}return ch;}std::string finish(){unsigned char out[32];SHA256_Final(out,&ctx);static const char*hex="0123456789abcdef";std::string s;for(auto c:out){s+=hex[c>>4];s+=hex[c&15];}return s;}};
+      |                                                                                                                                                                                                                                                                                        ~~~~~~~~~~~~~^~~~~~~~~~~
+/usr/include/openssl/sha.h:74:27: note: declared here
+   74 | OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+      |                           ^~~~~~~~~~~~~
+work/6973_sha256_stream.hpp: In member function ‘std::string As4Sha256Buffer::finish()’:
+work/6973_sha256_stream.hpp:5:380: warning: ‘int SHA256_Final(unsigned char*, SHA256_CTX*)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+    5 | struct As4Sha256Buffer:std::streambuf{SHA256_CTX ctx;uint64_t bytes=0;As4Sha256Buffer(){SHA256_Init(&ctx);}std::streamsize xsputn(const char*s,std::streamsize n)override{SHA256_Update(&ctx,s,n);bytes+=n;return n;}int overflow(int ch)override{if(ch!=traits_type::eof()){char c=ch;SHA256_Update(&ctx,&c,1);bytes++;}return ch;}std::string finish(){unsigned char out[32];SHA256_Final(out,&ctx);static const char*hex="0123456789abcdef";std::string s;for(auto c:out){s+=hex[c>>4];s+=hex[c&15];}return s;}};
+      |                                                                                                                                                                                                                                                                                                                                                                                ~~~~~~~~~~~~^~~~~~~~~~
+/usr/include/openssl/sha.h:76:27: note: declared here
+   76 | OSSL_DEPRECATEDIN_3_0 int SHA256_Final(unsigned char *md, SHA256_CTX *c);
+      |                           ^~~~~~~~~~~~

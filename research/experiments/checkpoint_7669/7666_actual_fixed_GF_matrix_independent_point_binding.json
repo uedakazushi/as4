@@ -1,0 +1,30 @@
+{
+  "status": "PASS_ALL_ACTUAL_FIXED_KAPPA5_GF_POLYNOMIAL_MATRIX_COLUMNS_INDEPENDENT_ORIGINAL_QQ_POINT_BINDINGS_AND_UNIT_SCALES",
+  "prime": 1000000007,
+  "specialization_kappa": 5,
+  "source_keys": 634,
+  "targets": 3,
+  "rows": 142,
+  "all_independent_cell_evaluations": 271362,
+  "points": [
+    {
+      "tau": 7,
+      "source_rank": 142,
+      "augmented_rank": 142
+    },
+    {
+      "tau": 11,
+      "source_rank": 142,
+      "augmented_rank": 142
+    },
+    {
+      "tau": 13,
+      "source_rank": 142,
+      "augmented_rank": 142
+    }
+  ],
+  "matrix_raw_sha256": "846e06613edce82f97bdf914a80880a311c8901d52e75c89d51beb26178996bb",
+  "native_export": "work/7665_actual_fixed_kappa5_GF_matrix_export_native.json",
+  "seconds": 7.172790567012271,
+  "scope": "All actual GF matrix columns at3 exact original QQ points and recorded unit scales only; finite-field polynomial data for module-image exploration. No characteristic-zero target membership or AS exclusion."
+}

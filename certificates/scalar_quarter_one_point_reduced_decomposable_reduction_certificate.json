@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,finite one-point base.",
+  "finite_checks": [
+    "Constant-rank3x4 pencil and full cubic kernel",
+    "All12 universal quotient products vanish",
+    "Dimension arithmetic and precise dependency statuses"
+  ],
+  "written_structural_proofs": [
+    "A quadratic socle outside four independent quadrics forces finite base length>=3 via filtered CI Frobenius pairing.",
+    "The point-free line-pencil lemma gives exactly two linear syzygies.",
+    "Nondecomposable commutator and length-two base are both impossible."
+  ],
+  "conclusion": "Only a reduced point with decomposable commutator and syzygy support dimension3 or4 remains.",
+  "limitations": [
+    "Finite checks support but do not replace the structural commutative-algebra and vector-bundle proofs.",
+    "Residual reduced-point strata, independent audit,novelty and global classification remain incomplete."
+  ]
+}

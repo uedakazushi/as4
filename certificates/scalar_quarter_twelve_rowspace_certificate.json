@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "method": "Exact QQ factorization M=A*B;B identity pivot columns;A determinant nonzero modulo a prime;only known nonzero monomials are divided.",
+  "verified_blocks": [
+    {
+      "artifact": "research_inputs/scalar_quarter_twelve_rowspaces/stage0_charge0.json.gz",
+      "rank": 1352,
+      "prime": 2147483647,
+      "pivot_determinant_mod_prime": 1218096127,
+      "rational_factorization_rows_checked": 1352,
+      "localized_necessary_rows": 227
+    },
+    {
+      "artifact": "research_inputs/scalar_quarter_twelve_rowspaces/stage0_charge1.json.gz",
+      "rank": 1328,
+      "prime": 2147483647,
+      "pivot_determinant_mod_prime": 1179648000,
+      "rational_factorization_rows_checked": 1328,
+      "localized_necessary_rows": 299
+    },
+    {
+      "artifact": "research_inputs/scalar_quarter_twelve_rowspaces/stage0_charge2.json.gz",
+      "rank": 1352,
+      "prime": 2147483647,
+      "pivot_determinant_mod_prime": 268435547,
+      "rational_factorization_rows_checked": 1352,
+      "localized_necessary_rows": 280
+    },
+    {
+      "artifact": "research_inputs/scalar_quarter_twelve_rowspaces/stage0_charge3.json.gz",
+      "rank": 1330,
+      "prime": 2147483647,
+      "pivot_determinant_mod_prime": 5308416,
+      "rational_factorization_rows_checked": 1330,
+      "localized_necessary_rows": 234
+    },
+    {
+      "artifact": "research_inputs/scalar_quarter_twelve_rowspaces/stage1_charge0.json.gz",
+      "rank": 1672,
+      "prime": 2147483647,
+      "pivot_determinant_mod_prime": 2096615133,
+      "rational_factorization_rows_checked": 1672,
+      "localized_necessary_rows": 249
+    },
+    {
+      "artifact": "research_inputs/scalar_quarter_twelve_rowspaces/stage1_charge1.json.gz",
+      "rank": 1624,
+      "prime": 2147483647,
+      "pivot_determinant_mod_prime": 1859056733,
+      "rational_factorization_rows_checked": 1624,
+      "localized_necessary_rows": 323
+    },
+    {
+      "artifact": "research_inputs/scalar_quarter_twelve_rowspaces/stage1_charge2.json.gz",
+      "rank": 1771,
+      "prime": 2147483647,
+      "pivot_determinant_mod_prime": 441602688,
+      "rational_factorization_rows_checked": 1771,
+      "localized_necessary_rows": 472
+    },
+    {
+      "artifact": "research_inputs/scalar_quarter_twelve_rowspaces/stage1_charge3.json.gz",
+      "rank": 1742,
+      "prime": 2147483647,
+      "pivot_determinant_mod_prime": 505909566,
+      "rational_factorization_rows_checked": 1742,
+      "localized_necessary_rows": 283
+    },
+    {
+      "artifact": "research_inputs/scalar_quarter_twelve_rowspaces/stage2_charge2.json.gz",
+      "rank": 2325,
+      "prime": 2147483647,
+      "pivot_determinant_mod_prime": 1354692188,
+      "rational_factorization_rows_checked": 2325,
+      "localized_necessary_rows": 677
+    },
+    {
+      "artifact": "research_inputs/scalar_quarter_twelve_rowspaces/stage2_charge3.json.gz",
+      "rank": 2362,
+      "prime": 2147483647,
+      "pivot_determinant_mod_prime": 682824170,
+      "rational_factorization_rows_checked": 2362,
+      "localized_necessary_rows": 471
+    }
+  ],
+  "final_saturation": {
+    "status": "PASS",
+    "singular_version": "4.4.1",
+    "script_sha256": "01dbe814f66e706be1552d87f9fc00c9097dcae742189f369710a6b50c2c0c44",
+    "low_degree_equations": 107,
+    "original_equations": 496,
+    "inverted_variables": [
+      "z0",
+      "z1",
+      "z12",
+      "z16"
+    ],
+    "ring": "QQ with global degree-reverse-lexicographic order",
+    "method": "Exact Singular4.4.1 slimgb unit basis replay;original Pfaffians plus certified necessary equations and a proven support-unit inverse.",
+    "output": "TWELVE_EXACT_UNIT_REPLAY_PASS"
+  },
+  "stage_summaries": [
+    {
+      "basis_size": 790,
+      "degrees": {
+        "4": 784,
+        "3": 6
+      },
+      "blocks": [
+        "stage0_charge0.json.gz",
+        "stage0_charge1.json.gz",
+        "stage0_charge2.json.gz",
+        "stage0_charge3.json.gz"
+      ]
+    },
+    {
+      "basis_size": 1520,
+      "degrees": {
+        "4": 1512,
+        "3": 8
+      },
+      "blocks": [
+        "stage1_charge0.json.gz",
+        "stage1_charge1.json.gz",
+        "stage1_charge2.json.gz",
+        "stage1_charge3.json.gz"
+      ]
+    },
+    {
+      "basis_size": 2018,
+      "degrees": {
+        "4": 1911,
+        "3": 103,
+        "2": 4
+      },
+      "blocks": [
+        "stage2_charge2.json.gz",
+        "stage2_charge3.json.gz"
+      ]
+    }
+  ],
+  "final_necessary_basis_size": 2018,
+  "final_degrees": {
+    "4": 1911,
+    "3": 103,
+    "2": 4
+  },
+  "characteristic_zero_full_support_contradiction": true,
+  "limitations": [
+    "Final saturation is an explicit exact Singular4.4.1 replay, not an expanded rational multiplier certificate.",
+    "Independent audit and other base geometries remain open."
+  ]
+}

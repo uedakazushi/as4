@@ -1,0 +1,3 @@
+from pathlib import Path
+import json
+r=json.load(open('work/7417_actual_nonunit_residual_report.json'));assert r['valid_relations']==1 and r['relations'][0]['successful_integer_identities']==637 and r['relations'][0]['actual_target_plusone_negatives']==3 and not r['relations'][0]['drop_known_unit'];p=Path('work/7418_verified269_and_further_cubic_methods.tex');s=p.read_text();a='この候補は\\texttt{7417}で全実列を検査中である。全域関係が成立すれば、補題';b='\\texttt{7417}ではこの候補も全637整数恒等式、三標的改変拒否、全入力RAWのSHA256と厳密gzip検査を通り、全域関係と確認できた。従って補題';assert a in s;s=s.replace(a,b).replace('データの逆復元を行う場合にも、未知分子による多項式除算が正確に割り切れることを要求する。','非単元係数に対応する新しい射影と逆復元の実装は未完である。逆復元には未知分子による多項式除算が正確に割り切れることを要求する。');p.write_text(s)

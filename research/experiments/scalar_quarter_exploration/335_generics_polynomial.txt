@@ -1,0 +1,88 @@
+MODEL N3_sf_bc
+KERNEL 4
+FREE_MINOR 2*(t*w - u*v)**2*(2*t*v - t*w*y - u*v*y + 2*u*w*x)**3
+NORMALIZED_DENOM 2*(t*w - u*v)*(2*t*v - t*w*y - u*v*y + 2*u*w*x)
+PRIMITIVE_KMINOR 2*(t*w - u*v)**2*(2*t*v - t*w*y - u*v*y + 2*u*w*x)**3
+UNIT_PIVOTS 45 REMAINDER 6
+M_MINOR -4*I*(t*w - u*v)**2*(2*t*v - t*w*y - u*v*y + 2*u*w*x)
+H_NONZERO [0, 1, 2, 3, 4, 5]
+MODEL N3_sf_cd
+KERNEL 4
+FREE_MINOR -(-t*y + u*x)*(-v*y + w*x)
+NORMALIZED_DENOM (-t*y + u*x)*(-v*y + w*x)
+PRIMITIVE_KMINOR -(-t*y + u*x)*(-v*y + w*x)
+UNIT_PIVOTS 43 REMAINDER 8
+M_MINOR 2*I*w**3*(-t*y + u*x)*(-v*y + w*x)**2
+H_NONZERO [1, 2]
+MODEL N3_sf_bd
+KERNEL 4
+FREE_MINOR -2*(t*w - u*v)*(-t*y + u*x)
+NORMALIZED_DENOM 2*(t*w - u*v)*(-t*y + u*x)
+PRIMITIVE_KMINOR -2*(t*w - u*v)*(-t*y + u*x)
+UNIT_PIVOTS 43 REMAINDER 8
+M_MINOR 4*I*y**3*(t*w - u*v)**2*(-t*y + u*x)
+H_NONZERO [0, 2]
+MODEL N3_sf_b_cm_d
+Traceback (most recent call last):
+  File "/workspace/as4/work/cy0_335_generics.py", line 17, in <module>
+    Z=s.Matrix.hstack(*map(tensor_quad,U),*K);M=s.Matrix.hstack(*[cyclic(s.kronecker_product(Z[:,j],Z[:,k])-s.kronecker_product(Z[:,k],Z[:,j]),s.I)for j,k in ij]);N=DomainMatrix.from_Matrix(M).convert_to(dom).nullspace().to_Matrix();N=s.Matrix.vstack(*[(N.row(j)/s.gcd_list(list(N.row(j)))).applyfunc(s.cancel)for j in range(N.rows)]);n=N.rows;print('KERNEL',n,flush=True)
+                                                                                                                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 5613, in gcd_list
+    result = result.gcd(poly)
+             ^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 2924, in gcd
+    result = F.gcd(G)
+             ^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polyclasses.py", line 832, in gcd
+    return F._gcd(G)
+           ^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polyclasses.py", line 1541, in _gcd
+    return f.per(dmp_gcd(f._rep, g._rep, f.lev, f.dom))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/euclidtools.py", line 1639, in dmp_gcd
+    return dmp_inner_gcd(f, g, u, K)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/euclidtools.py", line 1598, in dmp_inner_gcd
+    h, cff, cfg = _dmp_inner_gcd(f, g, u, K)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/euclidtools.py", line 1571, in _dmp_inner_gcd
+    return dmp_rr_prs_gcd(f, g, u, K)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/euclidtools.py", line 1068, in dmp_rr_prs_gcd
+    h = dmp_subresultants(F, G, u, K)[-1]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/euclidtools.py", line 549, in dmp_subresultants
+    return dmp_inner_subresultants(f, g, u, K)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/euclidtools.py", line 512, in dmp_inner_subresultants
+    h = dmp_prem(f, g, u, K)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/densearith.py", line 1237, in dmp_prem
+    R = dmp_mul_term(r, lc_g, 0, u, K)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/densearith.py", line 184, in dmp_mul_term
+    return [ dmp_mul(cf, c, v, K) for cf in f ] + dmp_zeros(i, v, K)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/densearith.py", line 828, in dmp_mul
+    coeff = dmp_add(coeff, dmp_mul(f[j], g[i - j], v, K), v, K)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/densearith.py", line 828, in dmp_mul
+    coeff = dmp_add(coeff, dmp_mul(f[j], g[i - j], v, K), v, K)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/densearith.py", line 828, in dmp_mul
+    coeff = dmp_add(coeff, dmp_mul(f[j], g[i - j], v, K), v, K)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/densearith.py", line 807, in dmp_mul
+    return dup_mul(f, g, K)
+           ^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/densearith.py", line 767, in dup_mul
+    coeff += f[j]*g[i - j]
+             ~~~~^~~~~~~~~
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/gaussiandomains.py", line 100, in __mul__
+    return self.new(self.x*x - self.y*y, self.x*y + self.y*x)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/gaussiandomains.py", line 27, in new
+    @classmethod
+
+KeyboardInterrupt

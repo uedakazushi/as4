@@ -1,0 +1,78 @@
+\subsection{和が二の枝における負一位相尺度の全排除}
+\label{subsec:first-i-unrestricted-shifted-negative-scale}
+
+$j=2-k$ の非例外対角域の元 AS では
+\[
+              V=d\frac{r_z-1}{r-1}\ne-1 .
+\]
+第\ref{subsec:first-i-diagonal-shifted-scale-one-empty}節と合わせて
+$V^2-1$ が全域で単元となる。
+第\ref{subsec:first-i-diagonal-shifted-reciprocal-parents-empty}節より $Aa\ne1$ であり、
+$V=-1$ では第\ref{subsec:first-i-diagonal-direct297-endpoint-parent-graph}節の
+$B_0\ne V^2=1$ が成り立つ。
+
+\paragraph{三つの平面必要式.}
+同節の端点和 $A_0$、積 $B_0$ および $X$ を使い、
+\[
+ z=k-1,\qquad G=z^2,\qquad
+ a=\frac{A_0}{z(B_0-1)},\quad h=\frac{B_0+1}{z(B_0-1)},\quad
+ x=\frac{X}{z(B_0-1)}
+\]
+とおく。標識交換は $z$ の符号を変え、$(a,h,x,G)$ を固定する。
+$G,x,G-1,G-2,G-4$ は単元である。
+実際 $G-2=k^2-2k-1$ は第\ref{subsec:first-i-diagonal-global-inverse-ratios-empty}節、
+$G-1=k(k-2)$、$G-4=(k+1)(k-3)$ は二比率の可逆条件による。
+端点式から得られる他の単元には、両親の $X+\alpha$、
+$n,n\pm1,n-3$、第\ref{subsec:first-i-unrestricted-negative-one-parent}節の
+$2V-A_0,2B_0-VA_0$ の各分子を使う。
+
+元の結合二次式の第二行と、元十五二次式の番号 $0,1$ から、
+\path{code/first_I_direct297_shift_endpoint_rows.py} が端点反転で作った各奇成分を取る。
+$V=-1$ でそれぞれの $z$ 偶奇成分が消える。
+結合式の二成分 $f_0,f_1$ は $a$ について一次であり、
+元二次式から番号 $0$ の偶成分と番号 $1$ の両成分、計三成分を使う。
+$f=f_0,f_1,f_0+f_1$ の各々を $f=La-C$ と書き、
+$E_f=\operatorname{Res}_h(L,C)$ の既知単元因子を除く。
+三つの $E_f$ の $(x,G)$ に関する二次数は $(6,10),(6,6),(6,12)$ である。
+全三組の $x$ 終結式の $G$ に関する最大公約数は、既知単元を除いて $1$ となる。
+従って各候補で少なくとも一つの $E_f$ が非零である。
+その場合は $f=0$ より $L\ne0$ であり、$a=C/L$ を使える。
+
+$Q=\operatorname{Res}_a(f_0,f_1)$ の既知単元を除いた式と、
+$a=C/L$ を代入した元二次式の各成分について $h$ 終結式を取る。
+三つの選択のいずれにおいても、結果は既知単元因子を除けば
+\[
+            E_f^3 H_0,\qquad E_f^2 H_1,\qquad E_f^2 H_2
+\]
+となり、最高係数を揃えた $H_i\in\mathbb Q[x,G]$ は三つの選択で一致する。
+従って $H_0,H_1,H_2$ は全候補で消える。
+その二次数は順に $(31,62),(23,50),(23,47)$ である。
+
+\paragraph{すべての閉比率.}
+$H_i$ を原始整数係数に揃え、$P=\operatorname{Res}_x(H_1,H_2)$ の
+整数コンテントを除く。$P$ は $G$ について2103次で、次の積と1480次式 $W$ に分かれる。
+\[
+ G^{337}(G-1)^6(G-2)^{237}(G-4)^{32}
+ (3G-4)^6(3G^2+5G-4)(2G^3-17G^2+20G-4) .
+\]
+この整数終結式は、両入力の係数絶対値和を $L_1,L_2$ として、
+Sylvester 行列式の全係数の絶対値和が $L_1^{23}L_2^{23}$ 以下となることを使って
+中国剰余で一意に再構成する。
+素数 $65537$ で $W$ の次数は1480のままであり、
+$\operatorname{Res}_x(H_1,H_0)$ の剰余との最大公約数は $1$ である。
+$W$ の原始整数既約因子の次数もこの素数で下がらないため、
+標数零においても $W$ は共通根を与えない。
+
+残る一次、二次、三次の三因子に対し、それぞれの有理係数体で
+$H_0,H_1,H_2$ の $x$ 最大公約数を取る。
+一次と三次では $1$、二次 $3G^2+5G-4=0$ では $x-(4-G)/16$ を得る。
+その $x$ を $Q$ および $f_i$ と元番号 $1$ の偶成分との $a$ 終結式へ入れると、
+$h$ 最大公約数は $h-(8+5G)/8$ である。
+この点で次の元端点単元の因子が零になる。
+\[
+ h^2G^2-2h^2G-2hxG^2-2xG^2+4xG-G+2 .
+\]
+これは $u_k-Vu_j$ の分子の標識交換ノルムに現れる因子であり、
+第\ref{subsec:first-i-diagonal-direct297-endpoint-parent-graph}節でその可逆性を得ている。
+\path{code/verify_first_I_unrestricted_shifted_negative_scale.py} は元式の代入から
+三つの終結式の一致、全係数復元、各数体での剰余と最後の単元矛盾までを検証する。

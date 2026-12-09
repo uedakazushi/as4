@@ -1,0 +1,184 @@
+\clearpage
+\section{外積階数二の全正則性：二つの三次元代数の融合}\label{sec:cy-ranktwo-regularity}
+本節では前二節の必要条件と部分分類を進め、外積階数二の全係数の正則性を判定する。
+中心二次元による商のKoszul性を仮定するのではなく、重み付き可換部分代数に沿った融合積の
+基底とTorの完全列を直接用いる。
+
+\begin{lemma}\label{lem:ranktwo-quadratic-reflection}
+$R=k[X,Y,Z]$を可換多項式環とし、$\deg X=\deg Y=1,\deg Z=2$とする。
+次数付き自己同型$\sigma$と次数1の$\sigma$導分$\delta$が
+\[
+ \sigma^2=1,\quad\delta\sigma+\sigma\delta=0,\quad\delta^2=0
+\]
+を満たし、$F\in R_2$について$\sigma(F)=F,\delta(F)=0$とする。
+このとき$R[s;\sigma,\delta]/(s^2-F)$は左右とも$R$上自由で基底$1,s$を持つ。
+二つのこのような拡大$C,D$を同じ$R$に沿って融合すると、
+$C*_R D$は左右とも$R$上、$c,d$の交互語を基底に持ち、左右の$C,D$加群としても自由である。
+\end{lemma}
+\begin{proof}
+$sr=\sigma(r)s+\delta(r)$から
+$s^2r=rs^2$を得る。$F$も$s$と可換なので$s^2-F$は中心的であり、
+モニックな除法から左基底$1,s$を得る。$\sigma$が可逆なので右基底も同様である。
+融合積では、係数を左へ移し、$cc,dd$をそれぞれ$F_C,F_D$へ置き換える。
+係数積との重なりはOreの導分則、$ccr,ddr$の重なりは上の三恒等式、
+$ccc,ddd$は$\sigma(F)=F,\delta(F)=0$で解消する。
+$c,d$の間には他の関係を課さないので、交互語が一意な基底となる。
+右への係数移動も同様である。
+右$C$基底は空語と$d$で終わる交互語、右$D$基底は空語と$c$で終わる交互語である。
+左側も同様に得られる。
+\end{proof}
+
+\begin{lemma}\label{lem:ranktwo-amalgam-koszul}
+前補題の融合積$A=C*_R D$を考える。
+$C,D$は次数1の三生成元で生成されるKoszul代数で、そのTorが
+\[
+ \dim\operatorname{Tor}_n^{C}(k,k)_n
+ =\dim\operatorname{Tor}_n^{D}(k,k)_n=\binom3n
+\]
+であり、その他の二重次数では零であるとする。
+$R_1=\Span(a,b)$が両因子の独立な次数一元へ移り、$Z$は次数二へ移るとする。
+このとき$A$はKoszulで、Torの全非零部分は
+\[
+ \dim\operatorname{Tor}_n^A(k,k)_n=\binom4n\qquad(0\le n\le4)
+\]
+である。
+\end{lemma}
+\begin{proof}
+左$A$加群の次の列を用いる。
+\[
+ 0\longrightarrow A\otimes_R k
+ \longrightarrow(A\otimes_C k)\oplus(A\otimes_D k)
+ \longrightarrow k\longrightarrow0.
+\]
+最初の写像は二つの商への写像の差、最後はaugmentationの和である。
+右$R$基底を用いると、非空の交互語は末尾が$c$なら第二成分だけに、
+末尾が$d$なら第一成分だけに残る。空語は$(1,-1)$へ移る。
+従って列は完全である。
+前補題の自由性から誘導関手は平坦であり、Shapiroの同型と長完全列により
+\[
+ \cdots\to\operatorname{Tor}_n^R(k,k)
+ \to\operatorname{Tor}_n^C(k,k)\oplus\operatorname{Tor}_n^D(k,k)
+ \to\operatorname{Tor}_n^A(k,k)
+ \to\operatorname{Tor}_{n-1}^R(k,k)\to\cdots
+\]
+を、内部次数を保って得る。
+
+$R$のTorは内部次数$1,1,2$の三元に関する外積代数である。
+正の次数における上の最初の写像の非零階数は、
+$(n,\text{内部次数})=(1,1)$で2、$(2,2)$で1だけである。
+前者は$a,b$の独立性による。後者はバーサイクル
+$a\mid b-b\mid a$による。このサイクルは内部次数2では境界にならず、
+両因子の非零な交換子関係を表す。
+その他は内部次数だけから零となる。
+具体的に内部次数を変数 $t$ で数えると、$n=2$ の余核は $(6-1)t^2$、
+一段前の核は $Z$ の類による $t^2$ である。
+$n=3$ では余核 $2t^3$ に $a\wedge Z,b\wedge Z$ の核 $2t^3$ が加わり、
+$n=4$ では $a\wedge b\wedge Z$ の核 $t^4$ だけとなる。
+$n>4$ では核も余核も零である。
+従って長完全列から順に $1,4,6,4,1$ を得て、
+それぞれの内部次数はホモロジー次数に一致する。
+これは低次数Hilbert値からの推論ではなく、全Torを与える計算である。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-ranktwo-full-regularity}
+命題\ref{prop:cy-ranktwo-path-presentation}の全十五係数について、
+対象を与える必要十分条件は
+\[
+ (h_6h_8-h_7^2)(h_9h_{14}-h_{11}^2)\ne0
+\]
+である。全正則対象は以下の三表示のいずれかへ変換できる。
+$H=H_0a^2+2H_1ab+H_2b^2$とし、全ての表示で
+$[a,b]=[a,c]=[b,d]=0$を課す。
+\begin{enumerate}
+\item $h_8h_{14}\ne0$の場合、$wx\ne0$として
+\begin{align*}
+ c^2+ua^2+2vab+wb^2&=0,\\
+ d^2+xa^2+2yab+zb^2&=0,\\
+ H+2vac+w(bc+cb)-x(ad+da)-2ybd&=0.
+\end{align*}
+\item ちょうど一方が零の場合、旗を交換して$h_{14}=0$とし、$w\ne0$として
+\begin{align*}
+ c^2+ua^2+2vab+wb^2&=0,\\
+ ad+da+2Dbd+Cb^2&=0,\\
+ H+2vac+w(bc+cb)-d^2&=0.
+\end{align*}
+\item $h_8=h_{14}=0$の場合は定理\ref{thm:cy-ranktwo-double-zero-regularity}の七係数表示。
+\end{enumerate}
+指定した非零条件以外に除外係数はない。
+\end{theorem}
+\begin{proof}
+必要性は定理\ref{thm:cy-ranktwo-degenerate-exponential}で証明した。
+まず三つの表示が全非退化部分を覆うことを確認する。
+両係数が非零の場合、$c,d$への$a,b$の加算により
+$h_5=h_7=h_{11}=h_{13}=0$とする。具体的な加算係数は
+\[
+ -h_5/h_8,\quad-h_7/h_8,\quad-h_{11}/h_{14},\quad-h_{13}/h_{14}
+\]
+である。その後の$h_6,h_9$は、それぞれ$\Delta_L/h_8,\Delta_R/h_{14}$となる。
+$c,d$の倍率で$h_8=h_{14}=1$とすれば第一表示となる。
+ちょうど一方が零の場合は$c$の同じ二加算と、
+$d$の二加算で$h_9=h_{10}=0$とし、$h_8=h_{11}=1$へ倍率を取る。
+全加算恒等式と非零分母は証明書に記録した。
+二つとも零の場合は前節で処理済みである。
+
+三表示を同じ構成で証明する。
+$C$を$a,b,c$上の最初の二次式と$[a,b],[a,c]$で定める代数、
+$D$を$a,b,d$上の第二の二次式と$[a,b],[b,d]$で定める代数とする。
+両者は三次元Koszul AS正則代数である。
+実際、中心元$a$または$b$を除いた二変数二次式は非退化な対称形式であり、
+中心元を用いた加算と二変数の線型変換で
+\[
+ [r,e]=[r,f]=0,\qquad fe=-ef-\mu r^2
+\]
+へ移る。これは三変数の反復Ore拡大であり、唯一のPBW重なりも全$\mu$で解消する。
+従ってHilbert級数$(1-t)^{-3}$と所定のTorを持つ。
+
+$R=k[a,b,Z]$、$\deg Z=2$とし、$K=Z+H$を別の第三座標とする。
+$C$側では$Z$を、$D$側では$K$を固定する反射型Ore拡大を使う。
+その全データは次の四行で尽くされる。表で記していない二座標は$\sigma$で固定し、
+$\delta$を零とする。
+\[
+\begin{array}{c|c|c|c|c}
+\text{因子の型}&\text{固定座標}&\sigma\text{ の非自明像}&\delta\text{ の非零像}&\text{二乗}\\\hline
+C,\ h_8\ne0&a,Z&b\mapsto-b-2va/w&b\mapsto Z/w&c^2=-ua^2-2vab-wb^2\\
+C,\ h_8=0&a,Z&b\mapsto-b-2Ba&b\mapsto-Aa^2&c^2=Z\\
+D,\ h_{14}\ne0&b,K&a\mapsto-a-2yb/x&a\mapsto K/x&d^2=-xa^2-2yab-zb^2\\
+D,\ h_{14}=0&b,K&a\mapsto-a-2Db&a\mapsto-Cb^2&d^2=K
+\end{array}
+\]
+各行は補題\ref{lem:ranktwo-quadratic-reflection}の全恒等式を満たす。
+例えば反射する変数を$X$、その像を$X'$とすると
+\[
+ \delta(f)=\delta(X)\frac{f(X)-f(X')}{X-X'}
+\]
+であり、$\delta(X)$と二乗の右辺が反射不変であることから直接確認できる。
+
+このOre商における$Z$の像は、$C$側でそれぞれ
+\[
+ Z=w(bc+cb)+2vac\quad\text{または}\quad Z=c^2
+\]
+となる。$D$側ではそれぞれ
+\[
+ K=x(ad+da)+2ybd\quad\text{または}\quad K=d^2
+\]
+である。従って各Ore商は三つの次数一元で生成され、元の三つの二次関係を満たす。
+$R$上階数2の自由性から、そのHilbert級数は
+\[
+ \frac{1+t}{(1-t)^2(1-t^2)}=(1-t)^{-3}
+\]
+であり、既に示した三次元代数からの全射は同型である。
+これで共通部分代数$R$の埋込みも証明される。
+
+融合積$C*_R D$の表示で$Z$を消去すると、追加関係は$K=Z+H$の一本であり、
+ちょうど上の六つの二次関係が得られる。従ってこれは対象の候補$A$そのものである。
+$R$ の指数は $1+1+2=4$、二つの三元 Ore 代数の指数は三である。
+従って定理\ref{thm:as4-rank-two-amalgam}より全三表示で $A$ は四次元 Koszul AS 正則となる。
+元の非零反巡回トップは六関係の $W_4$ に属し、いまこの空間は一次元なので
+その生成元である。従って $\nu=I$ となる。
+
+\end{proof}
+
+共通部分代数の$Z$は、融合積全体で中心的であるとは限らない。
+定理\ref{thm:as4-rank-two-amalgam}で使うのは左右の自由性である。
+補題\ref{lem:ranktwo-amalgam-koszul}は因子の Tor だけを既知とした場合の線型性の別証明を与える。
+第一・第二表示の全軌道は定理\ref{thm:cy-ranktwo-both-nonzero-orbits}、\ref{thm:cy-ranktwo-single-nonzero-orbits}で求める。

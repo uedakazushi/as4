@@ -1,0 +1,224 @@
+{
+  "status": "PASS",
+  "scope": "Finite sufficient criterion for the full Hilbert series and centrality of all symmetric quadratic products of D; no Koszulity conclusion.",
+  "condition": "The4x2 commutator matrix has rank2 at every point ofP1, equivalently its six2x2 minors generate all binary cubics after multiplication byu,v.",
+  "annihilation": "Each maximal minor annihilates both[s²,t] and[t²,s]; all row cubics do so. Hence the entire diagonal agrees with the two-generator Clifford quotient.",
+  "Clifford_base": "S=k[u,v,z0,z1,z2]/(L1(u,v) dot z,L2(u,v) dot z), deg u,v=(1,0), deg z=(0,2).",
+  "Clifford_basis": [
+    "1",
+    "s",
+    "t",
+    "st"
+  ],
+  "bigraded_Hilbert_series": "(1-x*y²)^2*(1+y)^2/((1-x)^2*(1-y²)^3)",
+  "all_degree_diagonal_Hilbert_series": "(1+t)^2/(1-t)^2",
+  "examples": [
+    {
+      "name": "generic_witness",
+      "commutator_matrix": [
+        [
+          "10323*u/18170 + 8531*v/18170",
+          "-u"
+        ],
+        [
+          "-12*u/1817 - 8797*v/9085",
+          "10323*u/18170 + 8531*v/18170"
+        ],
+        [
+          "-3173*u/3634 - 178*v/1817",
+          "-v"
+        ],
+        [
+          "9804*u/9085 - 7812*v/9085",
+          "-3173*u/3634 - 178*v/1817"
+        ]
+      ],
+      "minor_cubic_matrix_rank": 4,
+      "D3_dimension": 12,
+      "symmetric_commutator_rank": 0,
+      "cubic_minor_columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cubic_minor_determinant": "828271119842241704221/3960998082861771400000",
+      "cubic_identity_coefficients": [
+        [
+          "274103196129500/268946176691831",
+          "-394155517910700/268946176691831",
+          "49445202986600/268946176691831",
+          "297623263152970300/120756833334632119"
+        ],
+        [
+          "211947098852580/268946176691831",
+          "-26587899570040/268946176691831",
+          "-356435045692180/268946176691831",
+          "249250020246902060/120756833334632119"
+        ],
+        [
+          "-208765850382688/268946176691831",
+          "-142727035908366/268946176691831",
+          "17904524842308/268946176691831",
+          "107771892658935414/120756833334632119"
+        ],
+        [
+          "5237437940826/14155061931149",
+          "-657015239788/14155061931149",
+          "-8807888580946/14155061931149",
+          "-140172053014551272/120756833334632119"
+        ]
+      ],
+      "all_degree_Hilbert_series": "(1+t)^2/(1-t)^2",
+      "symmetric_quadratic_center_dimension": 5
+    },
+    {
+      "name": "failure94",
+      "commutator_matrix": [
+        [
+          "-u/2 + v/2",
+          "0"
+        ],
+        [
+          "0",
+          "-u/2 + v/2"
+        ],
+        [
+          "0",
+          "-v"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "minor_cubic_matrix_rank": 3,
+      "D3_dimension": 13,
+      "symmetric_commutator_rank": 2
+    },
+    {
+      "name": "regular_Ore97",
+      "commutator_matrix": [
+        [
+          "v/2",
+          "0"
+        ],
+        [
+          "u",
+          "v/2"
+        ],
+        [
+          "-u/2",
+          "-v"
+        ],
+        [
+          "0",
+          "-u/2"
+        ]
+      ],
+      "minor_cubic_matrix_rank": 4,
+      "D3_dimension": 12,
+      "symmetric_commutator_rank": 0,
+      "cubic_minor_columns": [
+        0,
+        1,
+        4,
+        8
+      ],
+      "cubic_minor_determinant": "-1/128",
+      "cubic_identity_coefficients": [
+        [
+          "0",
+          "0",
+          "4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "4"
+        ],
+        [
+          "0",
+          "-4",
+          "0",
+          "0"
+        ],
+        [
+          "-2",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "all_degree_Hilbert_series": "(1+t)^2/(1-t)^2",
+      "symmetric_quadratic_center_dimension": 5
+    },
+    {
+      "name": "late_failure98",
+      "commutator_matrix": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "-v",
+          "0"
+        ],
+        [
+          "-u/2 - 3*v/4",
+          "-3*u/2 - v"
+        ],
+        [
+          "0",
+          "-u/2 - 3*v/4"
+        ]
+      ],
+      "minor_cubic_matrix_rank": 4,
+      "D3_dimension": 12,
+      "symmetric_commutator_rank": 0,
+      "cubic_minor_columns": [
+        6,
+        7,
+        8,
+        10
+      ],
+      "cubic_minor_determinant": "5/32",
+      "cubic_identity_coefficients": [
+        [
+          "-9/5",
+          "6/5",
+          "-4/5",
+          "6/5"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "-3/5",
+          "-8/5",
+          "12/5",
+          "-18/5"
+        ],
+        [
+          "4",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "all_degree_Hilbert_series": "(1+t)^2/(1-t)^2",
+      "symmetric_quadratic_center_dimension": 5
+    }
+  ],
+  "late_counterexample": "Example98 satisfies the finite criterion and has the exact full Hilbert series, but is not Koszul by verifier99.",
+  "limitations": [
+    "Criterion is stated as sufficient; necessity is not asserted.",
+    "Koszulity remains a separate problem.",
+    "Independent audit and novelty search pending."
+  ]
+}

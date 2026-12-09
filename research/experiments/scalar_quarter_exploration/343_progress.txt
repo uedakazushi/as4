@@ -1,0 +1,5 @@
+343次課題:一点支持で、ある支持平面a=0への制限が二次元(交差U∩aV次元3)となる部分を先に分類する案。二つのplane quadricsはCI長さ4で支持一点b。勾配両zeroなら局所Hilbert(1,2,1)でP_C=<c²,d²>、勾配rank1ならcurvilinear4でP_T=<c²,bc+d²>が全型の見通し。正式証明は未作成。Cはbinarypencilの無共通因子⇒二つの平方、Tはc²とbc+d²に帰着。
+a²∉UならU∩aV=<ab,ac,ad>、U=(ab,ac,ad,q1+t a²,q2+s a²)、(t,s)!=(0,0)は余分なa点を避ける条件。Cは(1,0),(1,1)(交換込み)、Tは(1,0),(0,1)へ正規化できる見通し。Tでt!=0ならb→b+Zcによりs消去。
+a²∈UならU∩aV=<a²,aW2>。C安定群はb→Bb+Xc+Yd,c→Cc,d→Ddとc,d交換。W2軌道は<c,d>,<b,c>,<b,c+d>。T安定群c→Cc,d→Dd+Xc,b→(D²/C)b−(2DX/C)d+Zc。W2軌道は<c,d>,<b,c>,<b,d>。係数作用と軌道被覆を正式チェックすること。
+C_cd:U=(a²,ac,ad,c²+uab,d²+vab)は(u,v)=(0,0),(1,0),(1,1)へ。C_bc:(a²,ab,ac,c²+uad,d²+vad)はd→d−va/2でv0,u0/1。C_bcd:(a²,ab,a(c+d),c²+uad,d²+vad)はc→c+ua/2,d→d−va/2でu=v0。T_cd:(a²,ac,ad,c²+uab,bc+d²+vab)はc→c−vaでv0,u0/1。T_bc:(a²,ab,ac,c²+uad,bc+d²+vad)はd→d−va/2でv0,u0/1。T_bd:(a²,ab,ad,c²+uac,bc+d²+vac)はc→c−ua/2,b→b−vaでu=v0。全15固定モデルの完全核を探索してから証明する。
+他の一点支持部分は平面制限次元3,4,5(交差2,1,0)が残る。J1=0なら既存NONDEGENERATE_BASE_GEOMETRYでscheme長さ4/5だが、J1=0を全対象へ仮定してはいけない。一般の有限baseでもgeneric hyperplane restrictionが単射かは未証明。

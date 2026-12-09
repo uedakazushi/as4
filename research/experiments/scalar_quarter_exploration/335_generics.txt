@@ -1,0 +1,69 @@
+MODEL N3_sf_bc
+KERNEL 4
+FREE_MINOR 2*(t*w - u*v)**2*(2*t*v - t*w*y - u*v*y + 2*u*w*x)**3
+NORMALIZED_DENOM 2*(t*w - u*v)*(2*t*v - t*w*y - u*v*y + 2*u*w*x)
+UNIT_PIVOTS 45 REMAINDER 6
+M_MINOR -4*I*(t*w - u*v)**2*(2*t*v - t*w*y - u*v*y + 2*u*w*x)
+Traceback (most recent call last):
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py", line 499, in getit
+    return self._assumptions[fact]
+           ~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'zero'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/as4/work/cy0_335_generics.py", line 29, in <module>
+    j,k,l,m=ix;return s.expand(C[j,k]*C[l,m]-C[j,l]*C[k,m]+C[j,m]*C[k,l])
+
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 6735, in factor
+    return _generic_factor(f, gens, args, method='factor')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 6416, in _generic_factor
+    return _symbolic_factor(sympify(expr), opt, method)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 6356, in _symbolic_factor
+    coeff, factors = _symbolic_factor_list(together(expr, fraction=opt['fraction']), opt, method)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 6312, in _symbolic_factor_list
+    poly, _ = _poly_from_expr(base, opt)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py", line 4660, in _poly_from_expr
+    expr = expr.expand()
+           ^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/cache.py", line 72, in wrapper
+    retval = cfunc(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/expr.py", line 3704, in expand
+    expr, hit = Expr._expand_hint(expr, hint, deep=deep, **hints)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/expr.py", line 3635, in _expand_hint
+    arg, arghit = Expr._expand_hint(arg, hint, **hints)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/expr.py", line 3643, in _expand_hint
+    newexpr = getattr(expr, hint)(**hints)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/mul.py", line 966, in _eval_expand_mul
+    terms = self.func._expandsums(sums)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/mul.py", line 930, in _expandsums
+    terms = [Mul(a, b) for a in left for b in right]
+             ^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/cache.py", line 72, in wrapper
+    retval = cfunc(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/operations.py", line 108, in __new__
+    c_part, nc_part, order_symbols = cls.flatten(args)
+                                     ^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/mul.py", line 703, in flatten
+    elif coeff.is_zero:
+         ^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py", line 503, in getit
+    return _ask(fact, self)
+           ^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py", line 566, in _ask
+    assumptions.deduce_all_facts(((fact_i, fact_i_value),))
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/facts.py", line 633, in deduce_all_facts
+    if all(self.get(k) is v for k, v in bcond):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

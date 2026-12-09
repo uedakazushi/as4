@@ -1,0 +1,138 @@
+\section{三次被覆の係数対合と重根での必要式の降下}
+\label{sec:first-I-coefficient-Frobenius}
+本節は第一形式の元の十五必要二次式 $Q_0,\ldots,Q_{14}$ を扱う。
+原稿の一般点での三Pfaffianブロック定理を、重根へそのまま延長することはしない。
+独立実装で元の所属恒等式を確認し、その恒等式から特殊化できる部分を取り出す。
+
+\begin{lemma}[三次商の普遍係数対合]\label{lem:cubic-coefficient-pairing}
+$R$ を可換環、$x,y\in R$ とし、
+$E=R[h]/(h^3-yh^2+xh-1)$ と置く。
+$\lambda:E\to R$ を基底 $1,h,h^2$ における $h^2$ の係数とする。
+対合 $(a,b)\mapsto\lambda(ab)$ は完全で、その行列と双対基底は
+\[
+ H_\lambda=
+ \begin{pmatrix}0&0&1\\0&1&y\\1&y&y^2-x\end{pmatrix},
+ \qquad \det H_\lambda=-1,\qquad
+ (h^2-yh+x,\ h-y,\ 1)
+\]
+である。通常の有限自由加群トレースを $\operatorname{Tr}$ とすると
+\[
+ \operatorname{Tr}(p)=\lambda(f'(h)p),\qquad
+ f'(h)=3h^2-2yh+x.
+\]
+トレース対合の行列式は
+$\Delta=x^2y^2-4x^3-4y^3+18xy-27$ である。
+任意の $p_j\in E\otimes_R R[\mathbf v]$ の係数が生成するイデアルを
+$J_{\rm coeff}$、全 $\operatorname{Tr}(h^r p_j)$
+($r=0,1,2$) のイデアルを $J_{\rm tr}$ とすれば
+\[
+ \Delta J_{\rm coeff}\subset J_{\rm tr}\subset J_{\rm coeff}.
+\]
+一方、全 $\lambda(h^r p_j)$ は局所化なしに $J_{\rm coeff}$ を生成する。
+\end{lemma}
+\begin{proof}
+$h^3=yh^2-xh+1$ と
+$h^4=(y^2-x)h^2+(1-xy)h+y$ を使えば行列と双対基底が得られる。
+$p=a+bh+ch^2$ の係数は、全ての $R$ 上で
+\[
+ c=\lambda(p),\quad b=\lambda(hp)-y\lambda(p),\quad
+ a=\lambda(h^2p)-y\lambda(hp)+x\lambda(p)
+\]
+により戻る。特に判別式の逆元を用いていない。
+トレースは $1,h,h^2$ 上で順に $3,y,y^2-2x$ であり、
+上の $\lambda(f'p)$ と一致する。
+トレース対合はこの列とNewton漸化式から求まり、その行列式を展開すると $\Delta$ になる。
+従って係数ベクトルからトレース三つへの行列の随伴行列を掛ければ、
+$\Delta$ 倍の全係数を回復できる。これで二つの包含が従う。
+\end{proof}
+
+\begin{proposition}[重根でトレースが失う成分]\label{prop:cubic-trace-radical}
+標数零の体上で $r\ne0$、$s=r^{-2}$、
+$x=r^2+2/r$、$y=2r+r^{-2}$ とする。
+$f=(h-r)^2(h-s)$ であり、
+$n=(h-r)(h-s)\in E$ は
+\[
+ n\ne0,\qquad n^2=0,\qquad
+ \operatorname{Tr}(h^j n)=0\ (j=0,1,2),\qquad \lambda(n)=1
+\]
+を満たす。$r^3\ne1$ ならトレース対合の階数は二である。
+$r^3=1$ では $f=(h-r)^3$ となり、階数は一である。
+\end{proposition}
+\begin{proof}
+$n$ の $h^2$ 係数は一であり、$n^2=f(h)(h-s)$ は零である。
+三つのトレースは上の公式へ代入して零と分かる。
+トレース行列の左上二次小行列式は
+$2(y^2-3x)=2(r-s)^2$ であり、$r^3\ne1$ では非零である。
+全行列式は零なので階数は二である。
+三重根の場合は $E=k[\epsilon]/(\epsilon^3)$ であり、
+$a+b\epsilon+c\epsilon^2$ のトレースは $3a$ なので階数は一である。
+係数対合の行列式はこの場合も $-1$ のままである。
+\end{proof}
+
+\begin{theorem}[元のPfaffian所属式からの係数降下]\label{thm:first-I-coefficient-descent}
+既存の三ブロックのリテラルに記された五つの正規化Pfaffian二次式を
+$P_j(h,\mathbf v)$ ($0\le j<5$) とする。
+$R_0=\mathbb Q[x,y,t]$、$E_0=R_0[h]/(f)$ と置き、元の $P_j$ を $E_0[\mathbf v]$ で読み、
+\[
+ G_{j,r}=\lambda(h^rP_j)\in R_0[\mathbf v]_2
+ \qquad(0\le j<5,\ 0\le r<3)
+\]
+と定義する。この十五式は
+\[
+ t^3G_{j,r}\in(Q_0,\ldots,Q_{14})\subset R_0[\mathbf v]
+ \tag{CF1}\label{eq:coefficient-descent-membership}
+\]
+を満たす。従って $t\ne0$ の全閉係数で元の十五必要式から従い、重根でも有効である。
+一般係数体 $\mathbb Q(x,y,t)$ 上では、十五 $G_{j,r}$ と十五 $Q_i$ の線形包は一致する。
+
+具体的な二重根点 $(x,y,t)=(5,17/4,7)$ では十五 $G_{j,r}$ は一次独立である。
+同じ点で十五のトレース式 $\operatorname{Tr}(h^rP_j)$ の階数は十である。
+\end{theorem}
+\begin{proof}
+元の所属リテラルをそのまま使い、既存FLINT実装を呼ばない有理数多項式実装により
+五式の各七十八二次係数、計三百九十恒等式を確認した。
+$X=yh^2-h^3+1$ と書くと、検査した恒等式は
+\[
+ D P_j=\sum_i n_{ij}(h,y,t)\,h^2 Q_i(X/h,y,t),
+ \qquad D=-\frac{16}{75}h^{30}t^3.
+ \tag{CF2}\label{eq:original-Pfaffian-membership}
+\]
+$Q_i$ の $x$ 次数は二以下なので、右辺は実際に
+$\mathbb Q[h,y,t,\mathbf v]$ の多項式であり、
+有理関数の有限点比較ではない。
+
+$E_0$ では $h^{-1}=h^2-yh+x$ が全域で成立し、$X/h=x$ である。
+従って式\eqref{eq:original-Pfaffian-membership}は
+\[
+ t^3P_j=-\frac{75}{16}h^{-28}\sum_i n_{ij}Q_i
+ \quad\hbox{in }E_0[\mathbf v]
+\]
+を与える。$h^{-28}$ は上の多項式逆元の二十八乗であり、
+未知因子や判別式を反転していない。
+$h^r$ を掛け $\lambda$ を取れば式\eqref{eq:coefficient-descent-membership}となる。
+
+一般点では既存の三ブロック定理により十五トレース式が $Q_i$ の空間の基底である。
+各トレース式は係数抽出三式の線形結合であり、逆に上の所属から
+全 $G_{j,r}$ は $Q_i$ の線形包に入る。両空間は一致する。
+
+二重根点については、生成した七十八行十五列係数行列の先頭十五行小行列式が、
+素数 $1000000007$ における還元で $191748200\ne0$ となる。
+全有理係数の分母はこの素数で可逆であることも検査した。
+従って同じ有理点での小行列式は標数零で非零であり、十五式は独立である。
+これは当該点についての厳密な非零証明であり、全閉値の階数一定性ではない。
+この点では $r=2,s=1/4$ である。係数抽出三式からトレース三式への線形変換は、
+各 $j$ で階数二であり、五つの組を合わせて階数十である。
+十五の係数抽出式が独立なので、トレース式の階数も正確に十である。
+\end{proof}
+
+生成した十五式の係数多項式の項数総計は \textbf{5191} である。全係数と上記小行列式は別のJSONリテラルに保存する。
+これは三百九座標の巨大な源行列を扱う計算ではない。
+
+\paragraph{適用範囲の監査。}
+元の十五 $Q_i$ 自体が必要であることは、既存の元巡回核・主Pfaffian非零・階数六以下の
+証明に依存する。本監査はその全証明書を再実行していない。
+本節の新しい直接検証は式\eqref{eq:original-Pfaffian-membership}と係数抽出である。
+$t=0$ での $G$ の必要性、全閉値での二つのイデアルの一致、
+元の全Pfaffianの十分性、L/B全域必要性、AS正則性、完全分類はここから結論しない。
+合同変換に現れる共通因子 $h^3-yh^2/2+1/2$ は $E_0$ では $hf'(h)/2$ であり、
+重根で単元ではない。これを割った一般点のブロック同定を閉値へ持ち込むこともしていない。

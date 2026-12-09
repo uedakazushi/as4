@@ -1,0 +1,32 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 2,
+  "completed": 2,
+  "reports": [
+    {
+      "model": "double3_lambda110",
+      "case": "fzero",
+      "source": "/workspace/as4/work/1028_double110_linear_reduction/double3_lambda110_fzero.sing",
+      "substitutions": {
+        "1": "1",
+        "4": "2*v5"
+      },
+      "script_sha256": "623e3ebf84ca0baff0446ce483d9115b93215814a81cc4119388ac8422b91a26",
+      "status": "TIMEOUT",
+      "seconds": 55.02,
+      "returncode": 124
+    },
+    {
+      "model": "double3_lambda110",
+      "case": "fnonzero",
+      "source": "/workspace/as4/work/1028_double110_linear_reduction/double3_lambda110_fnonzero.sing",
+      "substitutions": {
+        "1": "1"
+      },
+      "script_sha256": "1be25c2746043d5492f4620e0f87a49f8c74644f2ae6b082efaac9dd0e72ce22",
+      "status": "TIMEOUT",
+      "seconds": 55.07,
+      "returncode": 124
+    }
+  ]
+}

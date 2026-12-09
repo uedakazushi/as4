@@ -1,0 +1,59 @@
+{
+  "status": "PREPARED_INDEPENDENT_EXACT_SUFFIX_REPLAY_7_PIVOTS_NOT_FULL_RANK_UPPER",
+  "anchor": "work/4842_prefix67_independent_replay_equivalence.json",
+  "stages": [
+    {
+      "prefix": "4830_tzero_duplicate_aware_rank_stage10",
+      "report": {
+        "status": "TIME_BUDGET_INCONCLUSIVE",
+        "initial_sources": 110,
+        "new_exact_generic_pivots": 3,
+        "nonzero_residual_source_columns": 107,
+        "source_rows_normalized": 78,
+        "source_column_normalizations": 324,
+        "initial_terms": 4256248,
+        "remaining_terms": 5457760,
+        "state_saved": true,
+        "state_bytes": 246094970,
+        "seconds": 398.558
+      },
+      "operation_sha256": "72c199a12378a391660b5d9eb50ea1765333bcad12fab6b0e535b51d4fa4194a"
+    },
+    {
+      "prefix": "4833_tzero_duplicate_aware_rank_stage11",
+      "report": {
+        "status": "TIME_BUDGET_INCONCLUSIVE",
+        "initial_sources": 107,
+        "new_exact_generic_pivots": 2,
+        "nonzero_residual_source_columns": 103,
+        "source_rows_normalized": 70,
+        "source_column_normalizations": 211,
+        "initial_terms": 5457760,
+        "remaining_terms": 5982151,
+        "state_saved": true,
+        "state_bytes": 277754629,
+        "seconds": 551.27
+      },
+      "operation_sha256": "2a540b7606214cc0f3ea3a9cbce64f406e653c27511b9dca788fa9204b160617"
+    },
+    {
+      "prefix": "4837_tzero_dense_source_rank_stage12",
+      "report": {
+        "status": "TIME_BUDGET_INCONCLUSIVE",
+        "initial_sources": 103,
+        "new_exact_generic_pivots": 2,
+        "nonzero_residual_source_columns": 101,
+        "source_rows_normalized": 3,
+        "source_column_normalizations": 203,
+        "initial_terms": 5982151,
+        "remaining_terms": 5896333,
+        "state_saved": true,
+        "state_bytes": 283322673,
+        "seconds": 499.272
+      },
+      "operation_sha256": "dff4bdc71d0b021cee30433b7f132327e4dd092f74249b7010b1cf04c1b3e519"
+    }
+  ],
+  "operation_sha256": "2c84af182001873953d819a6b1ca132bf11ed074f4dfc1f5a15dbf80148182a4",
+  "expected_final_search_state": "work/4837_tzero_dense_source_rank_stage12_state.bin.gz"
+}

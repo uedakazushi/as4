@@ -1,0 +1,64 @@
+\subsection{半単純混合階数三の非零自乗係数と水平階数二の全正則性}
+\label{subsec:scalar-minus-two-mixed-star-nonzero-square}
+
+前節の $M+kQ$, $Q=\alpha v^2+B$ と同じ表示で、
+対称ブロックに $cQ\otimes Q$、$c\ne0$ がある場合を扱う。
+$B$ の階数一以下は不可能で、階数二では以下の全許容値が AS 正則代数となる。
+階数三の場合の必要な六階数条件も二次行列の階数一に帰着する。
+
+$H$ 内の面積基底を $k_1=[y,z],k_2=[z,x],k_3=[x,y]$ とし、
+$L_{i,j}=m_l B_{ik}-m_k B_{il}$ とする。ここで $(j,k,l)$ は $(1,2,3)$ の巡回である。
+$B^\#=\operatorname{adj} B$ とおく。
+順序 $f_i=vh_i+h_iv$, $Q$, $k_i$, $e_i=[v,h_i]$ で二対二行列は
+\[
+ \begin{pmatrix}
+ D&m&I&0\\m^{\mathsf T}&c&0&0\\I&0&-cB^\#&L^{\mathsf T}\\
+ 0&0&L&D-\alpha cB
+ \end{pmatrix}.
+\]
+$c$ を消去して $D_0=D-mm^{\mathsf T}/c$ とし、$f,k$ 間の可逆な $I$ を使って
+さらに三方向を消去すると、階数六は
+\[
+ \operatorname{rank}\begin{pmatrix}
+ I+cD_0 B^\#&-D_0L^{\mathsf T}\\ L&D-\alpha cB
+ \end{pmatrix}=2
+\]
+と同値である。$\operatorname{rank} B\le1$ なら左上が $I$ なので不可能である。
+
+\paragraph{水平階数二.}
+$B=\operatorname{diag}(1,1,0)$ とし、$m=(p,q,h)^{\mathsf T}$ と書く。
+$L=\left(\begin{smallmatrix}0&-h&q\\h&0&-p\\0&0&0\end{smallmatrix}\right)$ である。
+六次行列の初めの二行二列は $I_2$ で、残りの Schur 補行列の最終行から
+$D_{31}=D_{32}=D_{33}=0$ が従う。次に $1-h^2=0$、残る条件は
+$D_{11}+D_{22}=\alpha c$ だけである。
+\path{code/verify_scalar_minus_two_mixed_star_rank_two.py} は
+補行列を $p,q$ を消す前に計算して両符号でこれを検証する。
+$z$ を $z+p x/h+q y/h$ に取り替えれば $B$ を保ち、$m=hz$ となる。
+必要なら $z$ の符号と奇トップの正規化を揃えればよい。
+
+この基底で $f_x,f_y$ に関する二関係は
+$f_i+\sum L_{ji}e_j=0$ で、$L$ の水平二次部分の自乗は $-I$ なので
+$v$ と $x,y$ の可逆な交換則となる。残る四関係は、
+$(Q,k_3)$ 列より $h f_z+cQ=0$, $f_z-c k_3=0$、
+$(f_x,f_y)$ 列より $[y,z]+\sum D_{j1}f_j=0$, $[z,x]+\sum D_{j2}f_j=0$ と取れる。
+特に $h[x,y]+x^2+y^2+\alpha v^2=0$ である。
+この二元式を $v=0$ にして得る係数行列の行列式は $1+h^2=2$ であるから、
+二元基底を選んで $yx$ に関して解ける。
+$z$ の重みを四、$x,y$ を二、$v$ を一とし、重みの次に $z>v>y>x$ の辞書式順序を取れば全規則は降下する。
+こうして六つの逆順対を整列でき、前節と同様にトップの四つの独立三次縮約が
+三次整列語の独立性を与える。全重なりが解消し、PBW と所定の Koszul AS 正則性が従う。
+
+\paragraph{水平階数三の階数一条件.}
+$B=I$ とする。$c$ と交代ブロック $-cI$ を消去した対称六次行列は
+\[
+ \begin{pmatrix}A&K\\-K&A+eI\end{pmatrix},\qquad
+ A=D+(I-mm^{\mathsf T})/c,\quad K=L^{\mathsf T}/c,\quad
+ e=(m^{\mathsf T}m-1)/c-\alpha c .
+\]
+ここで $L$ は三次の交代行列で、$LL^{\mathsf T}=(m^{\mathsf T}m)I-mm^{\mathsf T}$ である。
+$m=0$ で $e\ne0$ なら $A,A+eI$ の核は不交で階数和は三以上となる。
+$m\ne0$ なら $K$ は階数二であり、全行列の階数が二になるにはその両対角ブロックがともに
+$\ker K=km$ を消す必要がある。従っていずれも $e=0$ となる。
+複素構造の二固有空間に分けると全階数は $2\operatorname{rank}(A+iK)$ である。
+ゆえに $e=0$, $\operatorname{rank}(A+iK)=1$ が階数六の必要十分条件である。
+この最後の階数三水平表示については、ここでは AS 正則性を主張しない。

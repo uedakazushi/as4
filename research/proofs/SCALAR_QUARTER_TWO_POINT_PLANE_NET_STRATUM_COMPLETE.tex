@@ -1,0 +1,73 @@
+\clearpage
+\section{二点支持・平面三次元制限の完全分類と残余の分離}
+\label{sec:scalar-quarter-two-point-plane-net-stratum-complete}
+\begin{theorem}\label{thm:scalar-quarter-two-point-plane-net-stratum-complete}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が正確に二点であるとする。
+その二点を含む平面の少なくとも一つで、対称射影 $U$ の制限が三次元となる対象は、
+正確に定理\ref{thm:scalar-quarter-two-point-third-net-ore-model-complete}の
+\[
+ O^{(2)}_{P,Q}\ (PQ\ne1),\qquad O^{(1)}_h\ (h\ne0),\qquad O^{(0)}
+ \tag{Q2NS1}
+\]
+とその係数共役である。
+第一族の通常同型条件は $\{P,Q\}=\{P',Q'\}$、第二族では $h=h'$、第三型は一同型類であり、
+異なる型・異なる中山符号の間に同型はない。
+全次数付き自己同型群も同定理のとおりである。
+
+この全対象の対称射影は $\langle a^2,ac,bc,cd,d^2\rangle$ と射影同値である。
+基点スキームは局所環 $k[a,d]/(a^2,d^2)$ を持つ長さ四の点と単純点の和で、全長は五である。
+二支持点を含む\emph{全ての}平面で、制限次元は三、交差次元は二となる。
+
+従って残る未分類対象は、二支持点を含む\emph{全ての}平面に対し
+\[
+ \dim(U\cap\ell V)=1,\qquad \dim(U|_{\ell=0})=4
+ \tag{Q2NS2}
+\]
+を満たす場合だけである。この残余が空であるとはまだ主張しない。
+\end{theorem}
+\begin{proof}[全三平面型と全旗の統合]
+命題\ref{prop:scalar-quarter-two-point-three-nets}より、三次元平面制限は $N_1,N_2,N_3$ の三型に尽くされる。
+第一型・第二型はそれぞれ
+定理\ref{thm:scalar-quarter-two-point-first-net-complete}、
+定理\ref{thm:scalar-quarter-two-point-second-net-complete}で全排除されている。
+第三型の平方包含旗は
+定理\ref{thm:scalar-quarter-two-point-third-net-square-flags-complete}で全分類され、残る対象は Ore 模型だけである。
+平方非包含旗は命題\ref{prop:scalar-quarter-two-point-third-net-square-free-five-flags}の五型に尽くされる。
+\[
+\begin{array}{c|c|l}
+ W\text{ in }U\cap aV=aW&\text{結論}&\text{適用する定理}\\\hline
+ \langle b,c\rangle&\text{全排除}&\ref{thm:scalar-quarter-two-point-third-net-transverse-bc-flag-excluded}\\
+ \langle b,c-d\rangle&\text{全排除}&\ref{thm:scalar-quarter-two-point-third-net-mixed-bcd-flag-excluded}\\
+ \langle c,d\rangle&\text{同じ Ore 模型}&\ref{thm:scalar-quarter-two-point-third-net-transverse-coordinate-flag-complete}\\
+ \langle b,d\rangle&\text{全排除}&\ref{thm:scalar-quarter-two-point-third-net-transverse-bd-flag-excluded}\\
+ \langle b-c,d\rangle&\text{全排除}&\ref{thm:scalar-quarter-two-point-third-net-mixed-bcdiff-flag-excluded}
+\end{array}\tag{Q2NS3}
+\]
+各結果は全グラフ係数と全特殊値を含むので、これで全対象が覆われる。
+存在・通常同型条件・次数付き自己同型群は、既に全関係空間の正規化群まで求めた Ore 模型の定理による。
+平面や旗の選び方の違いによる追加の重複は生じない。
+通常同型の存在から次数付き同型の存在への帰着を使っており、全同型写像が次数を保つと仮定していない。
+\end{proof}
+\begin{proof}[全平面と基点スキーム]
+標準射影 $U=\langle a^2,ac,bc,cd,d^2\rangle$ の根基は $a=d=bc=0$ であり、支持は $b,c$ の座標点である。
+$b=1$ のアフィン局所環は $k[a,c,d]/(a^2,c,d^2)$、$c=1$ の局所環は $k[a,b,d]/(a,b,d)$ となる。
+前者の基底は $1,a,d,ad$ なので、記載した長さと局所構造を得る。
+
+両点を含む平面の式は $a+zd$ または $d$ と書ける。
+$a=-zd$ を代入すると制限は正確に $\langle bc,cd,d^2\rangle$ であり、
+\[
+ U\cap(a+zd)V=\langle a^2-z^2d^2,\ ac+zcd\rangle.
+ \tag{Q2NS4}
+\]
+$d=0$ の場合の制限は $\langle a^2,ac,bc\rangle$、交差は $\langle cd,d^2\rangle$ である。
+従って全平面で交差次元は二となる。
+一般の二点支持対象では、定理\ref{thm:scalar-quarter-two-point-plane-pencil-excluded}により
+各平面で交差次元は一または二である。
+一つでも二となる平面があれば既に分類した対象なので、残余は全平面で一となる場合に限られる。
+\end{proof}
+
+検証器は既存の依存証明書の記録を確認し、加えて全平面の交差と基点局所環を厳密に再計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_}\break
+\texttt{plane\_net\_stratum\_complete.py}。\par
+依存先の全検証器をここで再実行したという意味ではない。
+独立監査、新規性調査、(Q2NS2) の残余、他の大域層と全体分類は未完了である。

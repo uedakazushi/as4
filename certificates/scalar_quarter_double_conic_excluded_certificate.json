@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "All coefficients of scalar Nakayama +/-i c1 with symmetric projection GL-equivalent to span(a^2,ab,ac,ad,b^2).",
+  "full_cyclic_kernel_dimension": 14,
+  "selected_coordinates": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "beta": [
+    "u9",
+    "u10",
+    "u11"
+  ],
+  "pfaffian_count": 142,
+  "normalized_chart_identity_counts": [
+    6,
+    6
+  ],
+  "identities": "u12 H_j^e_j in I for all six j; exponents T=(1,1,2,1,1,1), A=(3,2,2,1,1,1)",
+  "consequence": "Some H_j nonzero forces u12=0. If u6 is nonzero the actual relation space contains a^2; otherwise all relations vanish after killing a,b.",
+  "quotient": "free<c,d>, degree7 dimension128 > target120",
+  "conclusion": "No target AS-regular algebra exists with this symmetric projection.",
+  "corollary": "Every c1 projection containing aV is one of the smooth/reduced conic cases already classified; each has two ordinary classes per scalar Nakayama sign.",
+  "limitations": [
+    "This is not the classification of all projections whose reduced base is a line.",
+    "General line-supported projections, finite base without four independent points, c0, other global strata, independent audit and novelty search remain open."
+  ]
+}

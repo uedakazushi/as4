@@ -1,0 +1,53 @@
+{
+  "status": "PASS_EXACT_COLUMN_REORDERING_ONLY_ALL_SOURCE_AND_TARGET_RECORDS_BYTE_PRESERVED",
+  "input": "work/6315_three_L_residual_source.bin",
+  "source_count": 954,
+  "target_count": 3,
+  "input_sha256": "6dd99dc3d7f8f68e71286a4301650f1c3f9dc4b9d1e982d42ec8f2dc76848450",
+  "output_sha256": "999ecf5aa707152d5961793200fb95e0fba438ce9721ba6c509d1dacc2af8608",
+  "source_sort_key": [
+    "max_tau_degree",
+    "parameter_term_count",
+    "word_row_count",
+    "max_k_degree",
+    "source_key"
+  ],
+  "tau_degree_counts": {
+    "2": 3,
+    "3": 34,
+    "4": 143,
+    "5": 296,
+    "6": 356,
+    "7": 103,
+    "8": 19
+  },
+  "first_25_sorted_keys": [
+    1028,
+    434,
+    531,
+    987,
+    43,
+    1073,
+    219,
+    826,
+    589,
+    156,
+    745,
+    440,
+    639,
+    717,
+    1060,
+    297,
+    1077,
+    752,
+    518,
+    830,
+    668,
+    271,
+    973,
+    670,
+    748
+  ],
+  "target_records_sha256": "efe34085fabfa361a76b9be6eaec17f4eb5cd5d4b29db61e77ce568257902902",
+  "seconds": 6.938132383977063
+}

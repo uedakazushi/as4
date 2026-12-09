@@ -1,0 +1,20 @@
+{
+ "status":"PLAN_AFTER_CHECKPOINT7895_NO_MULTI_SOURCE_OPERATION_APPLIED",
+ "input_prefix":"/tmp/as4-research/7800_S21_original_L_batch30",
+ "input_raw_sha256":"05113525ef3c14024958a31aded028af4c448fbae10e0aa9cdb89bcd816db09e",
+ "parent_proof":"work/7800_S21_original_L_batch30_literal_replay.json",
+ "next_Gauss_cycle":31,
+ "source_a":439,
+ "pivot_word":17596481081344,
+ "operation":"D = C439 - lambda165*C165 - lambda216*C216",
+ "lambda165":"(-42392/387)*(2*k+1)/(k*tau)",
+ "lambda216":"3017/516",
+ "predicted_known_unit_pivot":"(-351633408/43)*k^5*tau^3*(2*k+1)",
+ "candidate_proof":"work/7891_batch30_exact_multi_source_unit_combinations.json",
+ "independent_candidate_proof":"work/7892_independent_multi_source_unit_synthesis_certificate.json",
+ "full_column_preconditioner_applied":false,
+ "required":"Implement trace27 general elementary source AXPY plus known-unit Gauss, keep matrix AS4V21. Read actual donors from current parent, check distinct actual source roles, require target unchanged, construct full pivot D with complete ZZ checks and known unit, preserve both literal donor coefficients and all pivot and Gauss multipliers, separate independent verifier/restore all actual cells and all hashes/strict EOFCRC. Small independent Sympy multi-donor and role/coefficient/pivot/actual-output all-new-hash tampering controls, then first actual complete delete/recovery before promote. Two nontrivial donor AXPY operations count separately; if success Gauss159to160, sources689to688, totalsourceAXPY1to3. Preserve row-projection protocols25/26 and chronological mixed chain. Unknown numerator never inverted.",
+ "fallback":"If Gauss output55M/time/disk guard reached, retain parent and all partial logs. Preview all eleven hash-bound synthesized source combinations for actual whole-column mass and smaller Gaussian fill; choose current coefficient candidate, not stale removed source/pivot. Alternatively extend exact small-numerator constant synthesis or search polynomial multiplier combinations without unknown inverses. Small-pool no-unit is not a global no-unit proof.",
+ "preserve":"root c9c, physical261, B1/B2/L1/L2, oldlazy208, all traces and cold lossless caches; never commit 251MB work7862 packed cache",
+ "save_policy":"At20min from last successful push prepare;25to30min normal main push even if prototype incomplete"
+}

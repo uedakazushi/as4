@@ -1,0 +1,1 @@
+Exploratory source snapshot for task244. Run from repository root in the listed dependency order (top block, minors, gzero, kernel branches, candidate). Some scripts read/write ignored work/*.pkl and are not registered formal verifiers. The parent JSON preserves formulas and completed outputs. All-parameter regularity and singular-top-block coverage are unfinished.

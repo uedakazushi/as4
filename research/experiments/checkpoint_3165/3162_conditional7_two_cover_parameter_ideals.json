@@ -1,0 +1,119 @@
+{
+  "status": "EXACT_QQ_COVER_IDEAL_DIAGNOSTIC",
+  "results": [
+    {
+      "target": 0,
+      "first_degree": 8,
+      "lex_degree": 9,
+      "gcd_degree": 6,
+      "gcd": "xi^5*eta + 2*xi^5 - 2*xi^4*eta^2 - 21/2*xi^4*eta - 4*xi^4 + 3/4*xi^3*eta^3 + 23/2*xi^3*eta^2 + 41/4*xi^3*eta + 3*xi^3 - 9/8*xi^2*eta^3 + 6*xi^2*eta^2 - 7/8*xi^2*eta - xi^2 - 117/8*xi*eta^3 - 109/8*xi*eta^2 - 15/8*xi*eta + 1/8*xi + 15/2*eta^3 + 4*eta^2 + 1/2*eta",
+      "lex_factors": [
+        {
+          "factor": "2*xi - 3*eta - 1",
+          "power": 1
+        },
+        {
+          "factor": "xi*eta + 2*xi - 5*eta - 1",
+          "power": 1
+        },
+        {
+          "factor": "3*xi*eta + 2*xi - 3*eta - 1",
+          "power": 1
+        },
+        {
+          "factor": "2*xi^2 - xi*eta - xi - 4*eta",
+          "power": 1
+        },
+        {
+          "factor": "2*xi - 1",
+          "power": 2
+        }
+      ],
+      "status": "COMMON_NONUNIT_CURVE_NOT_COVERED"
+    },
+    {
+      "target": 1,
+      "first_degree": 6,
+      "lex_degree": 5,
+      "gcd_degree": 4,
+      "gcd": "xi^4 - 2*xi^3*eta - 3/2*xi^3 + 3/4*xi^2*eta^2 + 3/4*xi^2 + 21/8*xi*eta^2 + 3/2*xi*eta - 1/8*xi - 3/2*eta^2 - 1/2*eta",
+      "lex_factors": [
+        {
+          "factor": "2*xi - 1",
+          "power": 1
+        },
+        {
+          "factor": "2*xi - 3*eta - 1",
+          "power": 1
+        },
+        {
+          "factor": "1233*xi + 3668",
+          "power": 1
+        },
+        {
+          "factor": "2*xi^2 - xi*eta - xi - 4*eta",
+          "power": 1
+        }
+      ],
+      "status": "COMMON_NONUNIT_CURVE_NOT_COVERED"
+    },
+    {
+      "target": 2,
+      "first_degree": 8,
+      "lex_degree": 13,
+      "gcd_degree": 6,
+      "gcd": "xi^5*eta + 2*xi^5 - 2*xi^4*eta^2 - 21/2*xi^4*eta - 4*xi^4 + 3/4*xi^3*eta^3 + 23/2*xi^3*eta^2 + 41/4*xi^3*eta + 3*xi^3 - 9/8*xi^2*eta^3 + 6*xi^2*eta^2 - 7/8*xi^2*eta - xi^2 - 117/8*xi*eta^3 - 109/8*xi*eta^2 - 15/8*xi*eta + 1/8*xi + 15/2*eta^3 + 4*eta^2 + 1/2*eta",
+      "lex_factors": [
+        {
+          "factor": "xi - 2",
+          "power": 1
+        },
+        {
+          "factor": "2*xi - 3*eta - 1",
+          "power": 1
+        },
+        {
+          "factor": "1233*xi + 3668",
+          "power": 1
+        },
+        {
+          "factor": "xi*eta + 2*xi - 5*eta - 1",
+          "power": 1
+        },
+        {
+          "factor": "2*xi^2 - xi*eta - xi - 4*eta",
+          "power": 1
+        },
+        {
+          "factor": "2*xi - 1",
+          "power": 2
+        },
+        {
+          "factor": "3*xi*eta + 2*xi - 3*eta - 1",
+          "power": 2
+        }
+      ],
+      "status": "COMMON_NONUNIT_CURVE_NOT_COVERED"
+    },
+    {
+      "target": 3,
+      "first_degree": 6,
+      "lex_degree": 2,
+      "gcd_degree": 2,
+      "gcd": "xi^2 - 3/2*xi*eta - xi + 3/4*eta + 1/4",
+      "lex_factors": [
+        {
+          "factor": "2*xi - 1",
+          "power": 1
+        },
+        {
+          "factor": "2*xi - 3*eta - 1",
+          "power": 1
+        }
+      ],
+      "status": "COMMON_NONUNIT_CURVE_NOT_COVERED"
+    }
+  ],
+  "all4covered": false,
+  "seconds": 0.013532349010347389
+}

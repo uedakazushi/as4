@@ -1,0 +1,83 @@
+\section{三重符号固有空間の補方向三次における非固有線の全対象}
+\label{sec:direct335-cubic-nonnormal-hyperplanes}
+
+\begin{theorem}\label{thm:direct335-cubic-nonnormal-hyperplanes}
+定理\ref{thm:direct334-cubic-normal-hyperplanes}の三次境界で$k\ell$が$H$の固有線でないとする。
+各$\epsilon$について$h^2=\epsilon$の一方の根を固定する。
+全対象は次の六関係で与えられる。
+\[
+\begin{gathered}
+ x^2+y^2=0,\quad xz=\epsilon zx,\quad z^2+a x^2+m(xy+yx)=0,\\
+ tx=-hyt,\qquad ty=hxt,\qquad t^2+D+m(yz-\epsilon zy)=0,               \tag{CN1}\\
+ a\in k,\quad m\in k^\times,\quad
+ D\in\begin{cases}
+ k(xy-yx)&\epsilon=1,\\
+ k(x^2-y^2)\oplus k(xy+yx)&\epsilon=-1 .
+ \end{cases}
+\end{gathered}
+\]
+すべての表示がAS正則である。$m=1$に規格化すると通常同型類は
+$\mathbb A^1\times(\mathbb A^d/\{\pm1\})$であり、$d=1,2$は順に$\epsilon=1,-1$に対応する。
+符号は$D$の各成分を同時に反転する。次数付き自己同型群は$D\ne0$で$\mathbb G_m\times\mu_2$、$D=0$で$\mathbb G_m\times\mu_4$である。
+特にこの層には非自明な単冪持上げはない。前定理の固有線層と合わせ、$[t^4]w=0$で補方向次数がちょうど三の全境界を尽くす。
+\end{theorem}
+
+\begin{proof}
+$q$は対称非退化である。$x=\ell$とし、$q$の$W/kx$への射影は非零である。実際、$q_{22}=0$は$Hq$が交代であることから$x$が$H$の固有線であることを意味する。
+従って補ベクトル$y$の選択と$W,t$の倍率により$q=x^2+y^2$、$[xzzz]w=1$、$H=h\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$とできる。
+$h$のもう一方の根は$y$の符号で移る。
+式(CH4)の$C$は完全対称で、$C_{ijy}=m q_{ij}$である。従って
+\[
+ C=a x^3+m(xxy+xyx+yxx+y^3),\qquad E=a x^2+m(xy+yx),\qquad u=v=my.
+\]
+$F_0=q\otimes D+D\otimes q$の巡回条件は$\epsilon=1$で交代$D$、$\epsilon=-1$で対称な跡零$D$である。後者は例えば$[xxyy]=[yxxy]$を比較すれば分かる。
+偶関係のグラフから(CN1)を得る。$m=0$なら$xz=\epsilon zx, z^2+a x^2=0$が作る平方または逆向き二語の関係により、前定理と同じKoszul空間の矛盾が起きる。
+
+\paragraph{三つの二次正規元と基底}
+$m\ne0$とし、$e=x^2,\ s=xy+yx,\ g=yz-\epsilon zy,\ \kappa=-\epsilon$と置く。
+$e=-y^2$より$e$は$x,y,z$と可換で、$s=-(z^2+a e)/m$も$x,y,z$と可換である。
+$t e=\kappa e t,\ t s=\kappa s t$が成り立つ。
+また$g$は$x,y,z$の各々と倍率$\kappa$で交換する。$x$との交換では$xz=\epsilon zx$と$s$が$z$と可換なこと、$y,z$との交換では$e,z^2$が$y,z$と可換なことを使う。
+$tD=Dt$は両符号の表から従うので$g=-(t^2+D)/m$は$t$と可換である。
+従って$e,s,g$は互いに可換な正規元である。
+
+これらの間の独立性も含めて基底を示す。まず独立な三変数の可換多項式環$S=k[e,s,g]$を次数二に置き、
+$x,y$が$e,s$と可換、$g$と倍率$\kappa$で交換し、
+$x^2=e,y^2=-e,yx=s-xy$を持つ環$B$を作る。$B$は左$S$上で$1,x,y,xy$を基底に持つ。
+実際、$x^2,y^2,yx$を向けた二次書換えで$yxx,yyx$は$e,s$の可換性により解消し、$g$を動かす符号は二文字の積で一である。
+
+$B$上で次の二つの拡大を別々に作る。第一は$z b=\sigma_z(b)z+\partial(b)$というOre拡大に
+$z^2=-ae-ms$を課す。$\sigma_z$は$(e,s,g,x,y)$に倍率$(1,1,\kappa,\epsilon,\epsilon)$を与え、
+$\sigma_z$導分$\partial$は$\partial(y)=-\epsilon g$、他の四生成元上は零である。
+$y^2=-e$への導分は$-yg-\epsilon gy=0$であり、$yx+xy=s$、$yg=\kappa gy$に対する適合も同じ符号で従う。
+$\sigma_z\partial+\partial\sigma_z=0$、$\partial^2=0$である（前者は生成元上で確認でき、後者は前者より通常導分になる）。
+従って$z^2$は$B$と可換で、$-ae-ms$は中心かつ$z$とも可換である。モニックな二次式で割るので得た環は左$B$上で$1,z$を基底に持つ。
+
+第二は$t b=\sigma_t(b)t$と$t^2=-D-mg$を課す拡大である。
+$\sigma_t$は$(e,s,g,x,y)\mapsto(\kappa e,\kappa s,g,-hy,hx)$を与え、$B$の自己同型である。
+$\sigma_t^2$は$x,y$に$\kappa$倍として作用する。$G=-D-mg$は$G b=\sigma_t^2(b)G$、$\sigma_t(G)=G$を満たす。
+実際、$\epsilon=1$での$xy-yx$は$x,y$と反交換し、$\epsilon=-1$での$D$は$2e,s$の線形結合である。
+よって$t^2-G$で割った環も左$B$上で$1,t$を基底に持つ。
+
+これら二つを共通環$B$上で自由に合併する。左$B$基底は単位と$z,t$が交代する全語である。
+実際、$B$係数を左に送り$z^2,t^2$を書き換えればよい。係数と一文字または同種二文字の重なりは個々の拡大内で解消し、
+$z,t$の異種二文字は書き換えないので他の重なりはない。この環は(CN1)と同型である。
+上で(CN1)から導いた$e,s,g$の全交換関係が一方向を、自由合併の生成元のうち$e,s,g$がそれぞれ$x^2,xy+yx,yz-\epsilon zy$であることが逆方向を与える。
+特に左$S$上で自由で、Hilbert級数は
+\[
+ (1-u^2)^{-3}(1+u)^2\left(1+\frac{2u}{1-u}\right)=(1-u)^{-4}
+\]
+となる。$e,s,g$はこの順に全て両側正則正規元である。
+
+三つで割った商は二次PBWである。上記の基底を$e=s=g=0$で取ると、同じ左寄せ規則、$x^2=y^2=z^2=0$、$t^2=-D$が二次規則になり、
+$y x$と$zW,tW$を向けた先頭語を持つ。三つの正規二次正則元によるKoszul持上げから(CN1)はKoszulである
+（例えば各段で次数二の正規正則元とその商に対するchange-of-ringsスペクトル系列を使う）。
+元の巡回トップは偶奇を合わせた二次階数六と左右一次階数四を持ち、Koszul双対次元列$1,4,6,4,1$の全相補対合を完全にする。従って指定中山のAS正則性を得る。
+
+\paragraph{軌道と安定化群}
+前定理の一意な補直線、$k\ell$、$H$を保つ写像は$W$上で$uI$となる。実際、$hJ$を可換化し$x$直線を保つ行列はスカラーである。
+$z,t$の倍率を$\lambda,\beta$と書くと$[xzzz]$と$q$から$\chi=\lambda^3u=\beta^2u^2$がトップ倍率である。
+従って$\gamma=u/\lambda$と置けば$(a',m',D')=(\gamma^2a,\gamma^2m,\gamma^3D)$となる。
+逆に各$\gamma\ne0$で$\beta^2=\lambda^2/\gamma$を解けるので、$m=1$で残るのは$\gamma=\pm1$である。
+$D\ne0$の安定化では$\gamma=1$で$\beta/\lambda\in\mu_2$、$D=0$では$\beta/\lambda\in\mu_4$で$\gamma=(\beta/\lambda)^{-2}$である。
+\end{proof}

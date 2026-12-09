@@ -1,0 +1,127 @@
+\subsection{半単純補面の偶次数トップと二つの非零対合}
+\label{subsec:minus-zero-rank-five-complement-even-weyl}
+命題\ref{prop:minus-zero-rank-five-complement-lifts}の半単純補面で、
+第六形式を $L=A+B$, $B=\beta p^2+\gamma q^2$ と書き、$A,B\ne0$ とする。
+$z=Q_{pq}$, $\delta=1-r$, $K_0=\operatorname{diag}(1,r)$ と置く。
+トップが $U$ の文字を偶数個持つ語だけからなる場合を考え、
+対称係数行列の $(z,L),(L,L)$ 成分をそれぞれ $m,n$ とする。
+\begin{theorem}\label{thm:minus-zero-rank-five-complement-even-weyl}
+$n\ne0$ なら $A$ は階数二である。$A=Q_{xy}$ として、さらに $m\ne0$ のとき
+次の係数でこの範囲の四次元 AS 正則代数を尽くす。
+\[
+ m^2-\beta\gamma n^2=-\delta^2,\quad
+ \kappa\ne0,\qquad
+ (1-\kappa)a=m,\quad(1-\kappa/r)b=\gamma n,\quad
+ (1-r\kappa)c=-\beta n,\qquad a^2+bc=r/\kappa .
+\]
+$X=\left(\begin{smallmatrix}a&b\\c&-a\end{smallmatrix}\right)$,
+$H=\kappa K_0^{-1}X^{\mathsf T}$,
+$T=-(I-H)(I+H)^{-1}$ とする。全許容係数で $I\pm H$ は可逆で、
+六関係は次で与えられる。
+\[
+ xw=T(w)x,\quad yw=T^{-1}(w)y\quad(w=p,q),\qquad
+ xy=-\tfrac12 B-\tfrac{m+\delta}{2n}z,\quad
+ yx=-\tfrac12 B-\tfrac{m-\delta}{2n}z .
+\]
+最初の式を満たす全ての $m,n,\beta,\gamma,r$ に対し、この表示は少なくとも一つ存在する。
+全て四次元 Koszul AS 正則である。$r$ を保つか補固有線の交換で $1/r$ に移し、
+$x,y$ の交換も許し、四文字の対角倍率で六関係の空間が一致することが
+次数付き同型の必要十分条件である。自己比較の解が自己同型群を与える。
+唯一の単冪元は恒等元で、その中央化群は全群である。
+\end{theorem}
+\begin{proof}
+偶数条件は混合四方向と $z,L$ の対合が全て零であることに等しい。
+$F_{pq}$ の零列から混合の交代係数 $h=0$, $(z,z)=\beta\gamma n$ となる。
+$(F_{xy},z,L)$ 上の内部行列と混合八方向の行列は直和である。前者は
+\[
+ \begin{pmatrix}-n\det A&\delta&0\\\delta&\beta\gamma n&m\\0&m&n\end{pmatrix}.
+\]
+混合は可逆な奇ブロックのため階数四以上、内部は $n\delta\ne0$ のため階数二以上。
+従って内部行列式は零、すなわち $\det A(m^2-\beta\gamma n^2)=\delta^2$。
+階数二の $A$ を $Q_{xy}$ にすれば内部二関係は定理の $xy,yx$ になる。
+
+$D=\operatorname{diag}(1,-1)$, $J=\epsilon\otimes\epsilon$ とし、
+$W=\left(\begin{smallmatrix}m&\gamma n\\-\beta n&-m\end{smallmatrix}\right)$ と置く。
+混合の対角両ブロックは $JM,J(M-D\otimes W)$、
+非対角上側は $(I\otimes K_0)J$。実際、下側の対角ブロックに加わる曲率は
+$-A\otimes(mz+nB)$ である。混合の対称係数で $h=0$ は
+$M\in\mathfrak{sl}(U)\otimes\mathfrak{sl}(P)$ に等しい。
+ここでは $U$ の順でブロックを取り、
+$M=\left(\begin{smallmatrix}X&Y\\ Z&-X\end{smallmatrix}\right)$ とする。
+可逆な非対角ブロックで消去すると階数四の条件は
+$(M-D\otimes W)(I\otimes K_0)M=r(I\otimes K_0)$、すなわち
+\begin{align*}
+ (X-W)K_0X+YK_0Z&=rK_0,& YK_0Z&=ZK_0Y,\\
+ (X-W)K_0N&=NK_0X &&(N=Y,Z).
+\end{align*}
+
+$m\ne0$ のとき $Y=Z=0$ を示す。任意の $N\in\langle Y,Z\rangle$ に対し
+$K_0N$ は $K_0(X-W)$ と $K_0X$ を絡め、両者のトレース差は $-m\delta\ne0$。
+従って全ての $N$ は特異である。$K_0Y,K_0Z$ は可換で、
+非零な方は特異かつ非スカラー。その中央化空間は単位行列と自身で張られるので、
+特異行列ばかりの部分空間 $\langle K_0Y,K_0Z\rangle$ は一次元以下。
+零でなければ $Y,Z$ は一つの無跡冪零行列 $N$ の倍数となる。
+
+$N=E_{12}$ の方向なら絡作用式は $c=\beta n=0$, $(1+r)a=m$、
+$N=E_{21}$ の方向なら $b=\gamma n=0$, $(1+r)a=rm$ を与える。
+いずれも対角式の左上から $a(a-m)=r$。
+$r=-1$ は $m\ne0$ に反し、それ以外は $m^2=-(1+r)^2=-\delta^2$ が矛盾する。
+他の方向は $N=\left(\begin{smallmatrix}-s&1\\-s^2&s\end{smallmatrix}\right)$,
+$s\ne0$ と書ける。$f=\beta n$, $g=\gamma n$ と略記する。
+$r=-1$ なら絡作用式の右上・左下成分から $m=sg,f=s^2g$ となり $m^2-fg=0$ は不可能。
+$r\ne-1$ のとき同式の左上・右上・右下は
+\[
+ a=-sb+(sgr+m)/(r+1),\quad
+ c=-s^2 b+s^2g+sm/r,\quad f=-s^2g-sm(r^2+1)/r .
+\]
+$YK_0Z=dNK_0N$ と書き、対角式の右上成分で $d$ を消す
+（その係数は $s(r-1)$）。残る左上は
+$-r(m^2-fg+(1+r)^2)/(1+r)^2=0$ を要し、再び矛盾する。
+
+これで $(X-W)K_0X=rK_0$ となり $X$ は可逆。
+無跡なので $X^2=(r/\kappa)I$ と置くと $X-W=\kappa K_0XK_0^{-1}$。
+成分比較が定理のスカラー式であり、この式系は逆にも全ての階数条件を与える。
+内部の対称射影は独立な $z,L$ の二方向で、混合の四方向と合わせ六次元である。
+この係数に対応する偶トップは対称係数 $S_{ij,kl}$ から
+$S_{ij,kl}+S_{il,jk}-S_{ik,jl}$ として復元し、固定した奇トップを加えればよい。
+混合グラフは $D\otimes H$ で、
+$H=(X-W)^{\mathsf T}K_0^{-1}=\kappa K_0^{-1}X^{\mathsf T}$。
+分母の例外も含め、$(1-\kappa/r)(1-r\kappa)bc=-fg$ と
+$(1-\kappa)a=m$, $a^2+bc=r/\kappa$ を代入して
+\[
+ (1-\kappa)^4+(\kappa m\delta/r)^2=0 .
+\]
+ここで $1-\kappa\ne0$。$\det H=-\kappa$, $\operatorname{tr}H=-\kappa a\delta/r$
+なので $\det(I+H)\det(I-H)=2(1-\kappa)^2\ne0$。六関係への変形は全点で可逆である。
+実際に各内部係数で解がある。$\kappa$ の四次式は
+$(1-\kappa)^2\pm\sqrt{-1}\,\kappa m\delta/r$ の積であり、二因子は共通根を持たず
+$0,1$ は根でない。$fg\ne0$ なら $r,1/r$ も根でない。
+$fg=0$ なら一因子が $(\kappa-r)(\kappa-1/r)$ で、他方の根を選べる。
+こうして $1,r,1/r$ を避けた根では三つの線形式を割って $a,b,c$ が決まり、
+四次式を逆に辿って $a^2+bc=r/\kappa$ が成り立つ。
+$\kappa=r,1/r$ の解については定理の除算のない四式に全て含まれている。
+
+$xy=a_0,yx=b_0$ と書く。混合関係から $a_0,b_0$ は $p,q$ と可換であり、
+差を取ると $z$ が可換になる。$[z,p]=[q,p^2]$, $[z,q]=[p,q^2]$ より、
+補面が生成する部分代数は前節の $B_0$ の商である。
+$T$ の $B_0$ に誘導する自己同型を $\sigma$ とする。$\sigma(b_0)=a_0$ を
+三次で確かめる。関係を用いると商の三次は
+$(B_0)_3$, $(B_0)_2x,(B_0)_2y$, $(B_0)_1x^2,(B_0)_1y^2$, $kx^3,ky^3$
+の像で張られ、次元の上界は $6+8+4+2=20$。
+四つの一文字トップ縮約は $V\otimes R\cap R\otimes V$ で独立である。
+実際、非零汎関数で縮約した三次の反転奇成分は
+第\ref{subsec:minus-zero-rank-five-complement-even}節の奇縮約小行列で非零となる。
+従って次元は $4^3-2\cdot4\cdot6+4=20$ 以上で、上の各成分は独立。
+$x(yx)=(xy)x$ より $(\sigma(b_0)-a_0)x=0$、よって主張を得る。
+次数二の中心元 $b_0$ は $B\ne0$ のため中心多項式環の非零元である。
+従って六関係は一般化 Weyl 代数 $B_0(\sigma,b_0)$ を与える。
+定理\ref{thm:minus-zero-rank-five-complement-jordan-final}の自由基底、
+$T$ の固有ベクトルの平方で割る議論、左右ポテンシャル複体の完全性は
+$T$ の可逆性と $b_0$ の中心非零因子性だけを使い、ここでも全係数に適用される。
+
+奇作用素の重複固有面と二本の補固有線、第六形式の $U$ 成分の二因子が
+同型の許される四本の線を決める。逆に六平面を移す線型変換は二次表示の同型である。
+各交換後の対角倍率の存在は、六平面の Pl\"ucker 座標の支持と
+指数の整数関係を比較して判定できる。交換を含む単項行列は交換された二直線上に
+反対の二固有値を持ち、交換のない単冪対角行列は恒等元である。
+\end{proof}

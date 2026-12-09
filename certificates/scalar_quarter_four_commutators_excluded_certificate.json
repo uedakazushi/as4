@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i with actual commutator dimension4 excluded; with previous >=5 exclusion, all c>=4 excluded.",
+  "universal_contraction_syzygy": "q0*(O0-i*Q1)*x + q1*(O1+i*Q0)*x = 0",
+  "common_factor_cases": [
+    {
+      "case": "factor_inside",
+      "quadrics": [
+        "a**2",
+        "a*b"
+      ],
+      "linear_rank": 27,
+      "unique_solution": [
+        "-I/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flattening_rank": 2
+    },
+    {
+      "case": "factor_outside",
+      "quadrics": [
+        "a*b",
+        "a*c"
+      ],
+      "linear_rank": 27,
+      "unique_solution": [
+        "0",
+        "-I/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "I/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flattening_rank": 4
+    }
+  ],
+  "limitations": [
+    "The common-factor necessity uses the written coprime divisibility argument, not enumeration of sampled pencils.",
+    "c<=3 with nonzero SS, other global strata and independent audit remain open."
+  ]
+}

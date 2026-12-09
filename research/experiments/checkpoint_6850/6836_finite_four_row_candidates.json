@@ -1,0 +1,67 @@
+{
+  "status": "FINITE_FULL_AUGMENTED_FOUR_ROW_CANDIDATES_ONLY_NOT_CHAR0_IDENTITIES",
+  "prime": 1000000007,
+  "kappa": 3,
+  "tau": 3,
+  "projected_plane_groups": 4,
+  "candidates": [
+    {
+      "rows": [
+        4311748609,
+        4328521729,
+        4580184064,
+        4596957184
+      ],
+      "anchor_source_keys": [
+        55,
+        223,
+        232
+      ],
+      "finite_coefficients": [
+        4,
+        2,
+        1000000005
+      ]
+    },
+    {
+      "rows": [
+        4311752704,
+        4328525824,
+        73014444304,
+        141733920784
+      ],
+      "anchor_source_keys": [
+        55,
+        223,
+        232
+      ],
+      "finite_coefficients": [
+        1000000005,
+        1000000006,
+        1000000005
+      ]
+    }
+  ],
+  "rejected_projected_candidates": [
+    {
+      "rows": [
+        1052689,
+        285278464,
+        4295098369,
+        12901679104
+      ],
+      "reason": "FOUR_FINGERPRINT_COLLISION_FAILS_FULL_AUGMENTED_FINITE_ROWS"
+    },
+    {
+      "rows": [
+        2101264,
+        4295032834,
+        68988960769,
+        17596482125824
+      ],
+      "reason": "FOUR_FINGERPRINT_COLLISION_FAILS_FULL_AUGMENTED_FINITE_ROWS"
+    }
+  ],
+  "seconds": 0.07249435700941831,
+  "scope": "All finite source and target entries verified using source-only three-column anchors. Exact polynomial cofactor identities and known-unit row coefficient remain mandatory."
+}

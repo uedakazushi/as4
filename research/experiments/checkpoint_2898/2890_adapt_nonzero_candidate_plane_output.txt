@@ -1,0 +1,24 @@
+B_PARTIAL_MODEL_DEFECT_BASIS_DEGREES [0, 0, 0, 1, 0, 1, 0, 0, 0, 2, 1, 2] SHIFT_STEPS [] DENOMINATORS ['1', '2', '2*eta', '4', '4*eta', '8', '8*eta', 'eta'] 1.3788045170003898
+NEW_FREE_U0_MODEL -(10*eta**3 + 7*eta**2*t*xi + 12*eta**2*t - eta**2*xi**2 + 6*eta**2*xi + 8*eta**2 - eta*t*xi**3 - 6*eta*t*xi - 4*eta*t - 4*eta*xi**2 - 6*eta*xi + 2*eta + 2*t*xi**2 - t*xi + 2*xi**3 - xi**2)/(4*eta)
+Traceback (most recent call last):
+  File "/workspace/as4/work/2890_adapt_nonzero_candidate_plane.py", line 17, in <module>
+    out={'status':'EXACT_INVERTIBLE_NONZERO_CANDIDATE_DEFECT_COORDINATES','scope':'Nine candidate plane equations become coordinate defects, but their necessity is NOT assumed or yet proved.','canonical_kernel':[[str(c)for c in row]for row in N.tolist()],'compact_change_from_reduced':[[str(c)for c in row]for row in T.tolist()],'determinant':'1','preserved_coordinates':[9,11],'defect_indices':[1,2,3,4,5,6,7,8,10],'candidate_remaining_U0':str(new_model[0]),'candidate_t_quadratic':'t^2+xi*t+eta','xi_degrees':degrees,'column0_shift_steps':steps,'seconds':time.monotonic()-start};Path('work/2890_adapted_nonzero_candidate_kernel.json').write_text(json.dumps(out,indent=2)+'\n')
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type Zero is not JSON serializable

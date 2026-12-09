@@ -1,0 +1,88 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 6,
+  "completed": 6,
+  "reports": [
+    {
+      "model": "simple3_flag_full",
+      "case": "off3",
+      "source": "/workspace/as4/work/1101_bordered_chart_scan/simple3_flag_full_off3.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0",
+        "3": "1"
+      },
+      "script_sha256": "d68a4a59720d73d346fe142e90a77d95be05c6c0a9c587caacf40eefb3396b6b",
+      "status": "TIMEOUT",
+      "seconds": 55.06,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_flag_full",
+      "case": "off2",
+      "source": "/workspace/as4/work/1101_bordered_chart_scan/simple3_flag_full_off2.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "1"
+      },
+      "script_sha256": "4a2be1fe68b234a5b554815b33fc7b66780622ec6dfab717d4a3a904a088d6de",
+      "status": "TIMEOUT",
+      "seconds": 55.09,
+      "returncode": 124
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "v0zero_v11one",
+      "source": "/workspace/as4/work/1101_bordered_chart_scan/simple3_lambda2_v0zero_v11one.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "1"
+      },
+      "script_sha256": "fdbda4ecd9b0620a4745f90143fef2009be6783ed5bcd3fef431672bf22e2bd1",
+      "status": "PROPER",
+      "seconds": 4.19,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "lowzero_v2zero_v5one",
+      "source": "/workspace/as4/work/1101_bordered_chart_scan/simple3_lambda2_lowzero_v2zero_v5one.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "0",
+        "5": "1"
+      },
+      "script_sha256": "71a29a6ae78ea794d8d95de35709144fcd2ba511709a512c00b82ee65ac02fd6",
+      "status": "PROPER",
+      "seconds": 0.19,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "v0one_v2one",
+      "source": "/workspace/as4/work/1101_bordered_chart_scan/simple3_lambda2_v0one_v2one.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "1"
+      },
+      "script_sha256": "c0b90bd453e6c1d1d4901f109c445264488caa1158bfb049871eba32aa88565e",
+      "status": "PROPER",
+      "seconds": 6.45,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda3",
+      "case": "v0one",
+      "source": "/workspace/as4/work/1101_bordered_chart_scan/simple3_lambda3_v0one.sing",
+      "substitutions": {
+        "0": "1"
+      },
+      "script_sha256": "befc0effca100f88f94d65b8297d1856ae589697c061440c5edefb95b1497294",
+      "status": "TIMEOUT",
+      "seconds": 55.08,
+      "returncode": 124
+    }
+  ]
+}

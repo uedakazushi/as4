@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "pdfs": [
+    {
+      "name": "as4_plan_ja_20261024_v1",
+      "overfull": 0,
+      "warnings": 3,
+      "bad": []
+    },
+    {
+      "name": "as4_notes_ja_20261024_v1",
+      "overfull": 3,
+      "warnings": 244,
+      "bad": []
+    },
+    {
+      "name": "as4_paper_ja_20261024_v1",
+      "overfull": 3,
+      "warnings": 244,
+      "bad": []
+    }
+  ],
+  "checked_new_CAS_hashes": [
+    "certificates/scalar_quarter_rankone_jordan_zero_complete/full_rank6_necessary.sing",
+    "certificates/scalar_quarter_rankone_jordan_one_excluded/restricted_seven_QQ_unit.sing",
+    "certificates/scalar_quarter_rankone_traceful_squared_involution_excluded/all_t_nonzero_Fodd_QQ_unit.sing",
+    "certificates/scalar_quarter_rankone_diagonal_complete/residual_flag_0.sing",
+    "certificates/scalar_quarter_rankone_diagonal_complete/residual_flag_1.sing",
+    "certificates/scalar_quarter_rankone_diagonal_complete/residual_flag_2.sing",
+    "certificates/scalar_quarter_rankone_diagonal_one_excluded/both_exceptional_roots_actual_squares_QQ.sing",
+    "certificates/scalar_quarter_two_point_unbalanced_triple_complete/bc.sing",
+    "certificates/scalar_quarter_two_point_unbalanced_triple_complete/square_sum.sing",
+    "certificates/scalar_quarter_two_point_unbalanced_double_main_zero_complete/all_rank6_necessary.sing"
+  ],
+  "claim_dependency_DAG_count": 558,
+  "formal_verifiers": "2105entireD0/2117D1annihilator/2118entireD1excluded/2120atlas/2121ninecompletePASS;2124uniform6atlas/2128allU3empty/2142U21fullQatlas/2143mainzeroAS4fullisoAutGmC4PASS",
+  "filtration_helper_regressions": "2007S0 and2015balancedrankoneall3chartsPASS",
+  "global_classification": "OPEN;balancedrankoneextraQcomplete,otherpencils/rankdrops/generalbase/auditsremain"
+}

@@ -1,0 +1,113 @@
+\section{二頂点で階数一となる主ブロックの全排除}
+頂点 $a,b,c,d$ の主ブロックとは、それぞれ添字集合
+$\{0,1,2\},\{0,3,4\},\{1,3,5\},\{2,4,5\}$ による $B$ の主部分行列をいう。
+頂点置換と対角変換は、対応する部分行列の左右に可逆な単項行列を掛けるため、
+各頂点の階数を保つ。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-two-rank-one-blocks-excluded}
+十二共有係数が全て非零で、少なくとも二頂点の主ブロックが階数一であるとする。
+この範囲の全ての $D=0$ 候補は、単項変換を除いて前節の
+$\mathcal B^\eta_\lambda$ である。従って分類対象の代数は存在しない。
+残りの頂点の主ブロックが特異である、という仮定は不要である。
+\end{theorem}
+
+\begin{proof}
+二頂点を $a,b$ へ移し、$x_1=x_3=x_4=1$ と規格化する。
+頂点 $a$ の階数一条件から $x_0=x_2=x_5=1$ である。
+$u=x_6$, $v=x_{10}$ は非零であり、頂点 $b$ の階数一条件は
+\[
+ x_9=-u^2,\qquad x_{13}=-uv,\qquad x_{14}=-v^2
+ \tag{TR1}
+\]
+となる。全 $D$ 方程式の単元係数による線形消去で、
+$x_{15},x_{16},x_{17},x_{18},x_{19},g,x_{20}$ を復元する。
+残る六係数を
+\[
+ (x_6,x_7,x_8,x_{10},x_{11},x_{12})
+ =\left(u,uV,uW,\frac{\lambda^2ut}{(\lambda+1)^2},
+ \frac{\lambda^2utb}{(\lambda+1)^2},
+ \frac{\lambda^2utc}{(\lambda+1)^2}\right)
+ \tag{TR2}
+\]
+と書く。$utVc\ne0$ である。残余方程式のうち二つは、単元因子を除いて
+\begin{align*}
+ E_1&=tb(V+2\lambda+1)-Vt(\lambda+2)-V(\lambda+1)-\lambda t+\lambda+1,\\
+ E_2&=c(W+\lambda t+\lambda-1)-W(2\lambda+1)-\lambda t+\lambda+1
+\end{align*}
+である。以下の消去は常に $\mathbb Q$ 上で $\lambda$ も変数に含め、
+明記した単元のみで飽和する。従って $\lambda$ の特殊値を捨てない。
+
+\paragraph{$t=-1$ の四分岐}
+$\beta=2\lambda+1$ と書くと、上の二式は
+$(b-1)(V+\beta)=0$, $(W-1)(c-\beta)=0$ となる。
+全残余式に戻して四分岐を調べると、全て
+\[
+ b=W=1,\quad V=-\beta,\quad c=\beta,\qquad
+ 64\lambda^2u^2+(\lambda+1)^2=0
+ \tag{TR3}
+\]
+を強制する。具体的には、$b=W=1$ では単元消去から $V=-c$、
+次いで $c(c-\beta)=0$ を得るので $c\ne0$ を使う。
+$b=1,c=\beta$ と $V=-\beta,W=1$ では振幅式を先に得て、
+$q=u^2=-(\lambda+1)^2/(64\lambda^2)$ を代入する。
+残る飽和基底はそれぞれ $W-1$、および $b-1,c-\beta$ を含む。
+$V=-\beta,c=\beta$ では、$q$ を残した飽和基底が
+$W-1,b-1,64\lambda^2q+(\lambda+1)^2$ を含む。
+後三分岐で使う飽和因子は $\lambda(\lambda+1)\beta$ であり、
+$\beta\ne0$ は $Vc\ne0$ から従う。
+(TR3) の二根を全復元係数へ代入すると、全二十一係数と $g$ が
+$\mathcal B^\eta_\lambda$ の係数に一致する。
+
+\paragraph{$t\ne-1$ の分岐}
+$E_1|_{V=-\beta}=2(\lambda+1)^2(t+1)$ および
+$E_2|_{c=\beta}=2\lambda^2(t+1)$ より、$V+\beta,c-\beta$ は非零である。
+従って
+\[
+ b=\frac{Vt(\lambda+2)+V(\lambda+1)+\lambda t-\lambda-1}{t(V+\beta)},
+ \qquad W=\frac{c(\lambda t+\lambda-1)-\lambda t+\lambda+1}{\beta-c}
+ \tag{TR4}
+\]
+と解く。単元因子を除き $q=u^2$ と置くと、四つの $q$ 非依存式と
+二つの $q$ 線形式になる。後二式の終結式を加えた必要条件系を用いる。
+零の終結式は条件を加えないものとし、非零定数と混同しない。
+
+$F=Vc-(\lambda+1)V+\lambda c$, $G=V+c$ で分ける。
+$F=0$ では $V=-\lambda$ が不可能なので
+$c=(\lambda+1)V/(V+\lambda)$ と解ける。
+必要条件系を $\lambda(\lambda+1)Vt(t+1)(V+\beta)(V+\lambda)$ で
+飽和した基底は $\{1\}$ である。
+
+$G=0$ では $c=-V$ と置き、
+$\lambda(\lambda+1)Vt(t+1)(V+\beta)$ で飽和する。
+得られる基底は
+\[
+ K(\lambda)^2,\qquad K(\lambda)=2\lambda^4+4\lambda^3+6\lambda^2+4\lambda+1
+\]
+を含む。体上の点では $K=0$ であり、これを加えた基底から
+\[
+ V=4\lambda^3+6\lambda^2+8\lambda+3,\qquad t=-V
+\]
+を得る。元の $q$ 線形式は $q=1/32$ を強制する。
+ところが全係数の復元後、$K=0,u^2=1/32$ を法として
+$x_{16}=x_{17}=x_{18}=x_{19}=0$ となる。これは共有係数非零に反する。
+
+最後に $FG\ne0$ とする。必要条件の一つは
+$t(c-\beta)^2V+N(c,t,\lambda)=0$ という $V$ 線形式であり、
+その係数は単元なので $V$ を消去できる。
+$F,G$ の像も単元として除くと、四つの多項式
+$P_0,P_1,P_2,P_3\in\mathbb Q[c,t,\lambda]$ が残る。
+そのうち二つの非定数最大公約因子を $H$ と書く。
+$H$ は $c$ について三次である。
+$H=0$ では $\{P_j,H\}$、$H\ne0$ では
+$\{P_j,P_1/H,P_2/H\}$ を用い、いずれも
+$\lambda(\lambda+1)t(t+1)c(c-\beta)$ で飽和した基底は $\{1\}$ となる。
+ここで割る二多項式は、実際に $H$ を因子に持つものを選ぶ。
+従って最後の分岐も不存在である。
+
+上記の線形消去の各ピボット、元の残余式、終結式、四多項式と $H$、
+および各飽和基底は、対応する検証器と証明書にすべて記録される。
+検証器は飽和基底の計算では $\lambda$ も多項式変数として残し、各包含・基底を厳密演算で確認する。
+以上で全候補が (TR3) に尽くされ、前節の全パラメータでの五次成分の次元による除外が適用できる。
+\end{proof}
+
+階数一の頂点が一つだけの場合は 定理\ref{thm:cy-zero-commutators-four-simple-singular-rank-one-excluded} に続く。

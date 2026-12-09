@@ -1,0 +1,28 @@
+{
+  "status": "SMALL_THREE_COORDINATE_MODEL_EXPORTED",
+  "simple_model_field_coordinates": [
+    "qq**2*(11*qq**4 - 14*qq**3 + 18*qq**2 - 6*qq - 1)/(16*qq**7 - 25*qq**6 + 78*qq**5 - 99*qq**4 + 60*qq**3 - 11*qq**2 - 2*qq - 1)",
+    "-4*qq**2*(qq - 1)**2*(qq + 1)**2/(16*qq**7 - 25*qq**6 + 78*qq**5 - 99*qq**4 + 60*qq**3 - 11*qq**2 - 2*qq - 1)",
+    "-256",
+    "4*qq**3*(qq - 1)*(qq**2 - 2*qq + 3)/(16*qq**7 - 25*qq**6 + 78*qq**5 - 99*qq**4 + 60*qq**3 - 11*qq**2 - 2*qq - 1)"
+  ],
+  "conics": [
+    "16*qq^7*ss^2 - 25*qq^6*ss^2 - 22*qq^6*ss*zz - qq^6*zz^2 + 78*qq^5*ss^2 + 28*qq^5*ss*zz + 6*qq^5*zz^2 - 99*qq^4*ss^2 - 36*qq^4*ss*zz - qq^4*zz^2 + 60*qq^3*ss^2 + 12*qq^3*ss*zz - 11*qq^2*ss^2 + 2*qq^2*ss*zz - 2*qq*ss^2 - ss^2",
+    "16*qq^8*ff^2 + 10*qq^7*ss*zz - 41*qq^7*ff^2 - qq^7*zz^2 - 28*qq^6*ss*zz + 103*qq^6*ff^2 - 3*qq^6*zz^2 + 48*qq^5*ss*zz - 177*qq^5*ff^2 + qq^5*zz^2 - 28*qq^4*ss*zz + 159*qq^4*ff^2 - qq^4*zz^2 + 6*qq^3*ss*zz - 71*qq^3*ff^2 + 9*qq^2*ff^2 + qq*ff^2 + ff^2"
+  ],
+  "P": "-1024*qq^6*ss*ff^2 + 2560*qq^5*ss^3 - 512*qq^5*ss^2*zz + 3584*qq^5*ss*ff^2 + 512*qq^5*ff^2*zz - 3328*qq^4*ss^3 - 1024*qq^4*ss^2*zz - 5632*qq^4*ss*ff^2 + 256*qq^4*ss*zz^2 - 1536*qq^4*ff^2*zz + 4096*qq^3*ss^3 + 512*qq^3*ss^2*zz + 6144*qq^3*ss*ff^2 + 1536*qq^3*ff^2*zz - 3584*qq^2*ss^3 - 5120*qq^2*ss*ff^2 - 512*qq^2*ff^2*zz + 1536*qq*ss^3 + 2560*qq*ss*ff^2 - 256*ss^3 - 512*ss*ff^2",
+  "substitution_W": [
+    "8*qq^2*ff + 8*qq*ff",
+    "14*qq^2*ss + 2*qq^2*zz - 2*ss",
+    "10*qq^3*ss - 2*qq^3*zz + 12*qq^2*ss - 10*qq*ss",
+    "4*qq^2*ss + 4*qq*ss",
+    "4*qq^2*ff + 4*qq*ff",
+    "qq^3*ss - qq^3*zz + 4*qq^2*ss - 3*qq*ss",
+    "-qq^2*ss + qq^2*zz - 4*qq*ss + 3*ss",
+    "4*qq^3*ff + 4*qq^2*ff",
+    "4*qq^2*zz + 4*qq*zz"
+  ],
+  "source_count": 1635,
+  "target_count": 2,
+  "seconds": 2.6686316310078837
+}

@@ -1,0 +1,41 @@
+{
+  "status": "VERIFIED_REGENERABLE_IGNORED_GF_CACHE_RECLAIMED_WITNESS_RETAINED",
+  "exact_QQ_input_raw_sha256": "866a1caad9092b70ec7ae3895b3b8c2edb2834891709f85a95c442d77fd2ff73",
+  "commands": [
+    [
+      "work/7684_reduce_exact_fixed_QQ_matrix_to_GF",
+      "/tmp/as4-research/7694_exact_QQ_unprojected144_matrix.bin.gz",
+      "2305843009213692409",
+      "/tmp/as4-research/7696_unprojected144_p2305843009213692409",
+      "866a1caad9092b70ec7ae3895b3b8c2edb2834891709f85a95c442d77fd2ff73"
+    ],
+    [
+      "work/7667_fixed_GF_source_image_weak_popov",
+      "/tmp/as4-research/7696_unprojected144_p2305843009213692409_matrix.bin.gz",
+      "/tmp/as4-research/7696_unprojected144_p2305843009213692409_module",
+      "7d094a9299ec0979d66ff0c83e707738183b53ccd4e4c9100b0430edd59d04e2"
+    ],
+    [
+      "work/7672_extract_fixed_GF_known_unit_witness",
+      "/tmp/as4-research/7696_unprojected144_p2305843009213692409_module_trace.bin.gz",
+      "/tmp/as4-research/7696_unprojected144_p2305843009213692409_extraction",
+      "77e3cfa47faee666853604a74e1b42a8825881cdf23af86e308c30995c3ec12e",
+      "7d094a9299ec0979d66ff0c83e707738183b53ccd4e4c9100b0430edd59d04e2"
+    ]
+  ],
+  "removed_intermediates": [
+    {
+      "path": "/tmp/as4-research/7696_unprojected144_p2305843009213692409_matrix.bin.gz",
+      "gzip_bytes": 19242517,
+      "gzip_sha256": "766baf93ba999b0d1d685ec56c6abff82d4fdad745824a6f9970ad19a4a400a7",
+      "raw_sha256": "7d094a9299ec0979d66ff0c83e707738183b53ccd4e4c9100b0430edd59d04e2"
+    },
+    {
+      "path": "/tmp/as4-research/7696_unprojected144_p2305843009213692409_module_trace.bin.gz",
+      "gzip_bytes": 8202161,
+      "gzip_sha256": "afe0554443f2d7d1a42ff4f302d13a5470bdd2dd6d6579631e613822fa4bbd70",
+      "raw_sha256": "77e3cfa47faee666853604a74e1b42a8825881cdf23af86e308c30995c3ec12e"
+    }
+  ],
+  "retained_verified_witness": "/tmp/as4-research/7696_unprojected144_p2305843009213692409_extraction_witness.bin.gz"
+}

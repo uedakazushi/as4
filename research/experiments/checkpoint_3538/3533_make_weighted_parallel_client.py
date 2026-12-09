@@ -1,0 +1,11 @@
+from pathlib import Path
+s=Path('work/3532_global_polynomial_unit_parallel.cpp').read_text().replace('num_threads(3)','num_threads(2)')
+anchor='std::vector<uint64_t>versions(cols.size(),0);';s=s.replace(anchor,'std::vector<uint64_t> rowweight(rows.size(),0),colweight(cols.size(),0);for(uint32_t j=0;j<cols.size();j++)for(auto&entry:*cols[j]){auto w=nmod_mpoly_length(entry.second.a,CTX);rowweight[entry.first]+=w;colweight[j]+=w;}\n '+anchor)
+s=s.replace('(cols[j]->size()-1)*(rows[r].size()-1)','(colweight[j]-1)*(rowweight[r]-1)')
+s=s.replace('for(auto&entry:*pivot)rows[entry.first].erase(j);','for(auto&entry:*pivot){rows[entry.first].erase(j);rowweight[entry.first]-=nmod_mpoly_length(entry.second.a,CTX);}colweight[j]=0;')
+s=s.replace('std::vector<std::vector<uint32_t>> added(others.size()),removed(others.size());','std::vector<std::vector<uint32_t>> added(others.size()),removed(others.size());std::vector<std::vector<std::pair<uint32_t,int64_t>>> weightchanges(others.size());')
+s=s.replace('auto it=col.find(rr);if(it==col.end())','auto it=col.find(rr);int64_t before=it==col.end()?0:nmod_mpoly_length(it->second.a,CTX);if(it==col.end())')
+s=s.replace('removed[oi].push_back(rr);}}}versions[k]++;','removed[oi].push_back(rr);}}auto afterit=col.find(rr);int64_t after=afterit==col.end()?0:nmod_mpoly_length(afterit->second.a,CTX);if(after!=before){weightchanges[oi].emplace_back(rr,after-before);colweight[k]+=after-before;}}versions[k]++;')
+s=s.replace('for(auto rr:removed[oi])rows[rr].erase(k);','for(auto rr:removed[oi])rows[rr].erase(k);for(auto [rr,delta]:weightchanges[oi])rowweight[rr]+=delta;')
+Path('work/3533_global_polynomial_weighted_parallel.cpp').write_text(s)
+s=Path('work/3532_global_polynomial_unit_parallel.cpp').read_text().replace('num_threads(3)','num_threads(2)');Path('work/3532_global_polynomial_unit_parallel.cpp').write_text(s)

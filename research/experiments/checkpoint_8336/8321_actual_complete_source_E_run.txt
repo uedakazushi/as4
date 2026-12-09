@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8291_run_verified_compressed_source_preconditioner.py", line 12, in <module>
+    parent=Path(c['active_matrix_file']);image=c['active_durable_image_file'];full=Path(c['full_parent_matrix_file']);assert full.is_file()and parent.suffix=='.zst'and parent.is_file();assert shutil.disk_usage(str(parent.parent)).free+parent.stat().st_size>=cache.PHYSICAL_LIMIT+64*1024**2
+                                                                                                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

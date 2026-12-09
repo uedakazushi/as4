@@ -1,0 +1,124 @@
+\clearpage
+\section{対称外側・非分解四交差候補と反交換する二次式}
+\label{sec:cy-double-split-full-symmetric-candidates}
+本節は$s=t\ne0$、$hk\ne0$、$st+h-k\ne0$の全候補を決定する。
+AS正則性はまだ主張せず、候補網羅性と追加の二次構造を確定する。
+基礎体で$i^2=-1$を一つ選ぶ。
+
+\begin{proposition}\label{prop:cy-double-split-full-symmetric-candidates}
+実変換$PQ$を必要に応じて用いると、この層の全候補は
+$r\in k\setminus\{0,1\}$, $W\in k$, $w=iW$により次の形で表示される。
+\[
+ \gamma=1/8,\qquad s=t=-i(r-1)/8,\qquad
+ h=r^2/64,\quad k=1/64,
+ \tag{FSC1}
+\]
+\[
+\begin{aligned}
+ x_0&=8(w-i),&x_1&=8w/r,&x_2&=8(w+ir)/r^2,\\
+ x_3&=r(w-2i)/8,&x_4&=r^2\{w-i(r+2)\}/512,&x_5&=(w-i)/8,\\
+ x_6&=w/(8r),&x_7&=r(w-2i)/512,&x_8&=(w-i)/512.
+\end{aligned}\tag{FSC2}
+\]
+全ての表示点は元の全Schur式を満たし、$st+h-k=(r-1)/32\ne0$である。
+
+これらがAS正則である点に限れば、全同型の必要十分条件は
+\[
+ r'=r,\qquad W'=W\ \text{または}\ W'=2-W
+ \tag{FSC3}
+\]
+である。同じ正則性の前提の下で、全次数付き自己同型群は$W\ne1$で$\mathbb G_m$、
+$W=1$で$\mathbb G_m\times C_2$となる。
+\end{proposition}
+
+\begin{proof}
+命題\ref{prop:cy-double-split-full-general-reduction}により、$m=0$では$\gamma=1/8$、
+$k=1/64$であり、$p=2s\ne0$である。(FGR2)は
+\[
+ x_0=4096x_8,\quad x_1=64x_6,\quad x_3=64x_7,\quad x_5=64x_8
+ \tag{FSC4}
+\]
+となる。$\delta=h+p^2/4-1/64$と置く。
+残る全Schur式に$Y\delta-1$を加え、
+$\mathbb Q(p)[Y,x_2,x_4,x_6,x_7,x_8,h]$の次数逆辞書式で基底を計算すると8本になる。
+Buchberger計算中の全monic化と除算で用いる先頭係数を記録し、
+その分子・分母の因子が$p$と$16p^2+1$だけであることを監査する。
+従ってこの計算は、それら二因子を可逆化した環上で全特殊値を含めて有効である。
+入力の全剰余も零であり、同じ局所環上で両イデアルが一致する。
+
+この基底は
+\[
+ (64h+16p^2-1)^2+64p^2=0
+ \tag{FSC5}
+\]
+を含意する。よって$h=(1\pm4ip)^2/64$である。
+$PQ$は$p$を$-p$へ移し$h$を保つ実変換なので、二符号を交換する。
+正符号を選び$r=1+4ip$と置く。
+監査済み基底から、まず
+\[
+ x_7=(1+4ip)x_8+(4p-i)/512
+ \tag{FSC6}
+\]
+を得て、次いで$x_6,x_2,x_4$がこの順に一意となる。
+最初の一次係数は$i(p+i/4)/8$、残り三つの係数は1なので、
+ここでも監査した開領域以外の逆元を取らない。
+$x_8=i(W-1)/512$と書けば、これらの解が正確に(FSC2)である。
+逆に(FSC1)--(FSC2)を全Schur式へ直接代入すると恒等的に零となる。
+表示の分母は$r$だけであり、$r=2$へも延長している。
+
+まだ除外した$p=\pm i/4$を別に確認する。
+各点で$Yh\delta-1$を加えた$\mathbb Q(i)$上の基底は
+\[
+\begin{gathered}
+ h=1/16,\quad Y=512,\quad
+ x_7=2x_8+p/64,\quad x_6=32x_8-p/4,\\
+ x_2=1024x_8-24p,\qquad x_4=4x_8+3p/32
+\end{gathered}\tag{FSC7}
+\]
+を与え、$x_8$は自由である。
+$PQ$で$p=-i/4$を選べば$r=2$となり、(FSC2)の同じ直線に一致する。
+従って特殊値でも追加成分はなく、候補の網羅性が証明された。
+
+AS正則点では命題\ref{prop:cy-double-split-full-both-orbits}を適用できる。
+八作用のうち$P,Q,PS,QS$は$p'=0$へ移り、選んだ表示へは戻らない。
+$PQ,PQS$は$p'=-p$かつ$h'=h$であり、正符号表示へ戻るには
+$(1+4ip)^2=(1-4ip)^2$を要するが、これは$p\ne0$に反する。
+残る$1,S$のうち$S$は係数ごとに$(r,W)\mapsto(r,2-W)$である。
+これで(FSC3)と自己同型群の主張が従う。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-double-split-symmetric-anticommuting-quadratic}
+(FSC1)--(FSC2)の二次代数において
+\[
+ u=64a/r+b,\qquad v=rc+d,\qquad q=uv
+ \tag{FSC8}
+\]
+と置くと、全パラメータで
+\[
+ uv+vu=0,\qquad q\ne0,\qquad
+ qa=-aq,\quad qb=-bq,\quad qc=-cq,\quad qd=-dq
+ \tag{FSC9}
+\]
+が成立する。特に$q$は非零の正規元である。
+$q$が零因子でないことやAS正則性は、この命題には含まれない。
+\end{proposition}
+
+\begin{proof}
+検証器はまず関係行列$R$に対する定数の可逆座標小行列を取り、
+$uv+vu$を六関係の一次結合として表す。
+係数の分母は$r$の冪だけであり、全$r\ne0$で関係空間への所属が成り立つ。
+
+三次では、六関係の左または右に四生成元を掛けた48列を並べる。
+各$qa+aq,qb+bq,qc+cq,qd+dq$について、この48列の結合係数を厳密に復元する。
+元の64次元テンソル座標で等式を再検査し、全結合係数の分母が$r$の冪だけであることを確認する。
+したがって一般分数体での所属だけでなく、全$r\ne0$で四つの三次恒等式が成立する。
+この有限証明書はパラメータ$W$の特殊化による例外を持たない。
+
+もし$q=uv=0$なら、$uv+vu=0$から$vu=0$も従い、
+非零の分解可能な交換子$u\wedge v$が実交換子直線に属する。
+一方、その直線の係数は$b=(s,1,1,h,k,t)$で、
+$st+h-k=(r-1)/32\ne0$により非分解可能である。これは矛盾するので$q\ne0$である。
+四つの反交換式から$qA=Aq$となり、正規性も従う。
+\end{proof}
+
+この非分解候補の全正則性は定理\ref{thm:cy-double-split-full-nondecomposable-regular}で証明する。

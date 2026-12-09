@@ -1,0 +1,192 @@
+\clearpage
+\section{最後の二重点補空間模型の全排除}
+\begin{theorem}\label{thm:scalar-quarter-finite-three-double-lambda110-excluded}
+中山 $\pm iI$、実交換子次元零の所要AS正則対象の対称射影は
+\[
+U=\langle b^2-d^2,bc-d^2,ac,ad,bd,cd\rangle
+\]
+と線形同値にならない。
+\end{theorem}
+\begin{proof}[全前面と対角正規化]
+対称基底は表示の順とし、完全巡回核十五次元の自由成分を順に
+\[
+\begin{gathered}
+(0,1),(0,2),(0,3),(0,4),(0,5),(0,11),(1,2),(1,3),\\
+(2,3),(2,4),(2,5),(3,4),(3,5),(3,9),(4,5)
+\end{gathered}
+\]
+とする。$P=\operatorname{Pf}(C_{SS})\ne0$ を局所化する。
+$K_{ab}$ 行の係数基底は $(v_1,v_2,2v_{13}+v_7,v_9-2v_{13})$ である。
+全零行は指数商で排除される。最初の非零を一にする第二・第四前面は原始単位イデアルとなる。
+
+第三前面 $v_1=v_2=0,v_7=1-2v_{13}$ では、原始所属で
+$v_8^2=v_{10}^2=v_{12}^2=0$ を得る。
+体上で三係数を零にし、再度原始所属を検査すると、$n=v_{13}$ として
+\[
+\begin{gathered}
+v_0=v_3=v_6=v_{11}=0,\quad v_9=4n-1,\quad8n^2-4n+1=0,\\
+v_5h=2n,\qquad nv_4=(2n-1)v_5
+\end{gathered}
+\]
+となる。従って $n=(1+\sigma i)/4$、$\sigma=\pm1$、$v_5=A\ne0,v_{14}=B$ と置けば、
+\[
+v_4=2\sigma iA,\quad v_7=1-2n,\quad v_9=\sigma i,
+\quad v_{13}=n
+\]
+で、他は零である。二つの全 $A\ne0,B$ 族の三次関係階数は関数体上で四十三となる。
+元行列は $A,B$ の多項式で、全四十四次小行列式が恒等零なので、
+全特殊化で $\dim A_3\ge21$ となり、第三前面も全排除される。
+
+第一前面 $v_1=1$ に移る。
+射影を保つ対角部分群 $\operatorname{diag}(\alpha,\beta,\beta,\beta)$ を使う。
+$v_1$ と、順序付き列
+\[
+(v_0,v_3,v_4,v_5,v_{14},v_8)
+\]
+の各成分との指標行列式は絶対値四である。
+従って、この列の最初の非零成分を一にする六場合と、全零の場合が全域を覆う。
+第三成分 $v_4$ 以降が最初の非零となる四場合、および全零の場合は原始単位イデアルとなる。
+残る二場合を次に尽くす。
+\end{proof}
+\begin{proof}[$v_0=0,v_3=1$ の全排除]
+原始局所化イデアルから、以下の各式の一乗または二乗が属することを有理数上で厳密認証する。
+\[
+\begin{gathered}
+h-1/8,\quad v_{11}-4,\quad v_2^2-1,\quad v_{13}-v_2,
+\quad v_7+2v_2,\quad v_9-2v_2,\\
+v_{12}+2,\quad v_4-1,\quad v_5-1/2,\quad v_6,\quad v_8,\quad v_{10},\quad v_{14}.
+\end{gathered}
+\]
+従って体上の全点は、$v_2=\sigma=\pm1$ に対する二点
+\[
+v_1=1,\ v_2=\sigma,\ v_3=v_4=1,\ v_5=1/2,\ v_7=-2\sigma,
+\ v_9=2\sigma,\ v_{11}=4,\ v_{12}=-2,\ v_{13}=\sigma
+\]
+で、他の成分は零となる。両点の三次関係階数は四十二なので、$\dim A_3=22$ により排除される。
+\end{proof}
+\begin{proof}[$v_0=v_1=1$ の全候補]
+原始イデアルから、次の十九式の一乗または二乗の所属を厳密有理計算で認証する。
+\[
+\begin{gathered}
+v_4-2v_5,\quad(v_{11}-3)(v_{11}-4),\quad v_8^2+v_{11}-4,\quad v_3v_8-v_{11}+4,\\
+v_8v_9,\quad v_8v_{13},\quad v_8v_{10},\quad v_8(v_{14}+2),\quad v_8(v_{12}+2),\\
+2v_5v_8+v_{11}-4,\quad v_2+2v_8+v_9-3v_{13},\quad v_7-2v_8+2v_{13},\\
+2v_6-v_{12}+2v_{14}+2,\quad2v_{13}^2-2v_{11}+v_{12}-2v_{14}+4,\\
+v_9^2-4v_{11}+5v_{12}-6v_{14}+10,\quad
+2v_9v_{13}-4v_{11}+3v_{12}-6v_{14}+6,\\
+2v_3v_{10}-v_{12}-2,\quad v_{12}v_{13}+v_9-3v_{10},\\
+2v_3v_9-v_9^2-6v_3v_{13}+4v_5v_{13}+4v_{11}-6v_{12}+4v_{14}-16.
+\end{gathered}
+\]
+有限体上の復元は発見にだけ用い、これらの必要性は全て原始有理イデアルから再実行する。
+特に有限体の根基計算を標数零へ外挿していない。
+
+$v_{11}=3$ なら $v_8=\sigma=\pm1$ であり、上式は全成分を
+\[
+\begin{gathered}
+v_0=v_1=1,\quad v_2=-2\sigma,\quad v_3=-\sigma,\quad
+v_4=\sigma,\quad v_5=\sigma/2,\quad v_7=2\sigma,\\
+v_8=\sigma,\quad v_{11}=3,\quad v_{12}=v_{14}=-2,
+\qquad v_j=0\text{（他）}
+\end{gathered}
+\]
+と決める。両点で $\det C_{SS}=4$ だが、原始関係による厳密商次元は
+$(1,4,10,20,37)$ であり、四次成長障害で排除される。
+
+$v_{11}=4$ なら $v_8=0$ である。$n=v_{13},m=v_9$ と置くと、上式から
+\[
+mn=3n^2-1,\qquad n\ne0
+\]
+となる。さらに
+\[
+\begin{gathered}
+v_2=1/n,\quad v_7=-2n,\quad v_6=1-n^2,\quad
+v_{12}=-(3n^4+1)/(2n^2),\\
+v_{14}=(n^4-8n^2-1)/(4n^2),\qquad
+v_{10}=-(n^2-1)^2/(2n)
+\end{gathered}
+\]
+を得る。
+$n^2=1$ なら $v_3=2v_5$ であり、$\sigma=n=\pm1,A=v_3$ として
+\[
+\begin{gathered}
+v_0=v_1=1,\quad v_2=\sigma,\quad v_3=v_4=A,\quad v_5=A/2,
+\quad v_7=-2\sigma,\\
+v_9=2\sigma,\quad v_{11}=4,\quad v_{12}=v_{14}=-2,
+\quad v_{13}=\sigma,\qquad v_j=0\text{（他）}
+\end{gathered}
+\]
+の二直線となる。$\det C_{SS}=64A^2$ なので $A\ne0$ であり、両直線の多項式三次行列の
+関数体階数は四十二となる。従って全値で $\dim A_3\ge22$ となり排除される。
+
+$n^2\ne1$ では $x=n$ と書けば全成分が
+\[
+\begin{gathered}
+v_0=v_1=1,\quad v_2=1/x,\quad
+v_3=\frac{3x^2-1}{2x(x^2-1)},\quad
+v_4=\frac{x(3-x^2)}{2(x^2-1)},\quad v_5=v_4/2,\\
+v_6=1-x^2,\quad v_7=-2x,\quad v_8=0,\quad v_9=\frac{3x^2-1}{x},\quad
+v_{10}=-\frac{(x^2-1)^2}{2x},\quad v_{11}=4,\\
+v_{12}=-\frac{3x^4+1}{2x^2},\quad v_{13}=x,\quad
+v_{14}=\frac{x^4-8x^2-1}{4x^2}
+\end{gathered}
+\]
+と決まる。この有理曲線で全Schur条件は恒等零、
+\[
+P=\frac{(x^2+1)^4}{2x^3(x^2-1)}
+\]
+なので許容域は $x(x^2-1)(x^2+1)\ne0$ である。
+これで十九必要式の全点を二孤立点、二直線、一有理曲線へ帰着した。
+\end{proof}
+\begin{proof}[有理曲線の全特殊化での五次障害]
+曲線の六関係空間 $R=ZC_{:,S}$ を $\mathbb Q(i)(x)$ 上で扱う。
+原始関係の厳密商基底を五次まで計算すると
+\[
+(\dim A_0,\ldots,\dim A_5)=(1,4,10,20,35,57)
+\]
+となる。各段階で全元関係行列と商座標の積が零、自由座標が恒等行列であることを検査する。
+演算はFLINTによる厳密な $\mathbb Q(i)(x)$ 演算であり、別実装の同体演算とも照合する。
+
+この関数体の結論から全特殊化での不正則性を導く理由を明示する。
+$4x^2(x^2-1)R$ の全成分は多項式であり、許容域でこの倍率は非零である。
+この六関係の全五次配置を並べた $1536\times1024$ 行列は $x$ の多項式行列となる。
+関数体上の商次元五十七は、この行列の階数が $967$ であることを意味する。
+全 $968$ 次小行列式が恒等零なので、特殊化で階数がこの上限を超えることはない。
+従って全許容値で $\dim A_5\ge57>56$ となる。
+正則性を一般値から推測するのではなく、多項式階数の上限による全点の成長障害である。
+
+以上で全十一原始場合を尽くす。うち三場合はSingularの
+\texttt{modGB(slimgb,J,1)} による厳密モジュラー標準基底を使い、
+確率的な非厳密モードは使わない。全原始生成元列と必要式の冪を有理数上で簡約検査する。
+中山 $-iI$ は係数共役で同様である。
+\end{proof}
+
+\begin{corollary}\label{cor:scalar-quarter-finite-three-double-simple-complete}
+中山 $iI$、実交換子次元零で、有限長三の基点が二重点と単純点で支持される全所要対象は、
+互いに混ざらない次の三つの一変数族と三孤立類で尽くされる。
+\[
+\mathcal D^{b^2}_{3,u}\ (u\in k),\qquad
+\mathcal D_{3,\eta}\ (\eta\in k),\qquad
+\mathcal B_{1,u}\ (u\in k\setminus\{-1\});
+\qquad \mathcal D^{bc}_3,\ \mathcal B_0,\ \mathcal B_2.
+\]
+各族の表示パラメータは全同型不変量であり、全次数付き自己同型群は既述の通りである。
+\[
+\begin{array}{c|c}
+\text{対象}&\operatorname{Aut}_{\rm gr}\\\hline
+\mathcal D^{b^2}_{3,u}&\mathbb G_m^2\times\mathbb G_a\times C_2\\
+\mathcal D_{3,\eta}&\mathbb G_m^2\times\mathbb G_a\\
+\mathcal B_{1,u}&\mathbb G_m\times C_2\\
+\mathcal D^{bc}_3&\mathbb G_m^2\\
+\mathcal B_0&\mathbb G_m\times C_2\\
+\mathcal B_2&\mathbb G_m^2
+\end{array}
+\]
+中山 $-iI$ は対応する共役の三族・三孤立類となる。
+\end{corollary}
+\begin{proof}
+定理\ref{thm:scalar-quarter-finite-three-projection-geometry}の二重点・単純点型十三模型に、
+既述の五つの正則射影の全分類と、残る八模型の全排除を適用する。
+幾何的型の一意性と $\mathcal B_0,\mathcal B_2$ の非同型性により重複はない。
+\end{proof}
+独立数学監査と新規性調査、残る三単純点型と低長さ・空・正次元基点を含む全体分類は未了である。

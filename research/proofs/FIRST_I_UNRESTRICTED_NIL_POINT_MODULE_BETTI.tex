@@ -1,0 +1,56 @@
+\subsection{片側零積をもつ冪零親と元代数の点加群の全 Betti 数}
+\label{subsec:first-i-unrestricted-nil-point-module-betti}
+元の AS 正則代数を $S$、その二次双対を $E=S^!$ と書く。
+節\ref{thm:first-I-diagonal-intrinsic-parent-ratio-atlas}の二つの冪零元の各々について、
+$v\in E_1=S_1^*$ が定める代数準同型 $\chi_v:S\to\mathbb K[T]$,
+$x\mapsto v(x)T$ と、その右点加群 $M=\mathbb K[T]$ を用いる。
+$v^2=0$ は $v\otimes v$ が $S$ の全二次関係を零にすることなので、この写像は全射である。
+$r_L=\dim vE_1,r_R=\dim E_1v$ とする。$\beta_{i,m}=\dim\operatorname{Tor}^{S}_i(M,\mathbb K)_m$
+の全非零候補は $\beta_{0,0}=1$ および次表である。
+\[
+\begin{array}{c|cc}
+ i& m=i& m>i\text{ の各次数}\\\hline
+ 1&3&3-r_L\\
+ 2&6-r_L&6-r_L-r_R\\
+ 3&4-r_R&3-r_R
+\end{array}
+\]
+左点加群では $r_L,r_R$ を交換する。従って比率 $\kappa\ne\pm1$ の場合、
+左右の点加群は線形解消をもち、その自由階数は $(1,3,3,1)$ である。
+$\kappa=\pm1$ の場合、点加群の第二 Betti 数は左右ともすべての次数 $m\ge3$ で一である。
+この片側零積の元 AS 代数が存在すれば、左右いずれも次数付き Noetherian ではない。
+$r_L=3$ 側では次数付き右 coherent 性まで失い、$r_R=3$ 側では次数付き左 coherent 性を失う。
+
+\begin{proof}
+元 AS の有限型最小解消と Hilbert 級数から $S$ は Koszul であり、
+自明左加群の解消の第 $i$ 項は $S\otimes E_i^*$ である。
+その微分は関係テンソルの最初の文字を左の $S$ に掛ける。
+$M$ を右からテンソルするとこれは $T$ と
+$(L_v:E_{i-1}\to E_i)^*$ の積となる。次数 $i=1,2,3,4$ の四つの定数行列の階数は
+$1,r_L,r_R,1$ である。第三の階数には Frobenius 対合を用いる。
+$\lambda(vxy)$ は $\lambda(xyv)$ の非零定数倍であるから、$E_2\to E_3$ の左 $v$ 乗法は
+対合を通して $E_1\to E_2$ の右 $v$ 乗法に対応する。
+$\dim E_i=1,4,6,4,1$ および微分の合成零から直ちに表を得る。
+$m=i$ では次の項からの像がなく、$m>i$ では像の階数も引く。左の場合も同様である。
+
+$r_L=2$ なら右点加群は一元生成だが、各次数 $m\ge2$ で新しい関係を一本要する。
+$r_L=3,r_R=2$ なら右点加群は三つの一次関係で有限表示される一方、
+第二 syzygy は各次数 $m\ge3$ に新しい生成元を要する。
+右次数付き coherent 環では有限表示加群の有限自由表示の関係加群も有限生成であり、
+この挙動は起こらない。左右を交換した同じ結論と合わせる。
+これらは実際の片側零積分岐に課す必要条件であり、分類の仮定に Noetherian 性を加えない。
+\end{proof}
+
+片側零積分岐ではさらに、任意の正次数斉次元 $g$ で
+$g a=\sigma(a)g$ ($a\in S$) を満たす次数付き自己同型 $\sigma$ があれば
+$\chi_v(g)=0$ である。特に全ての正次数斉次中心元がその点で零になる。
+実際、$\chi_v(g)\ne0$ なら $\mathbb K[T]$ での消去により $\chi_v\sigma=\chi_v$ となる。
+自明加群の左自由解消を $P_\bullet$ とすると、各項で $p\mapsto gp$ は
+$P_\bullet\to {}_\sigma P_\bullet$ の $S$ 線形鎖写像である。
+標的では左作用を $a\cdot p=\sigma(a)p$ とした。自明加群への誘導写像は零なので
+この鎖写像は零ホモトピックである。$M\otimes_S-$ を適用すると
+$M\otimes_S {}_\sigma P_\bullet$ は $\chi_v\sigma=\chi_v$ により
+$M\otimes_S P_\bullet$ と自然に同一視できる。
+この同一視で誘導写像は $\chi_v(g)$ 倍となるが、$\operatorname{Tor}_2$ の
+全ての次数 $m\ge3$ で $T$ は同じ定数ベクトル空間の恒等同型を与える。
+従って $\chi_v(g)$ 倍は零にならず、矛盾する。

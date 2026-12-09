@@ -1,0 +1,413 @@
+{
+  "status": "PASS",
+  "scope": "Entire scalar +/-i,c0 GL4 orbit of U=<ab,ac,ad,b\u00b2+cd,c\u00b2+bd,bc>,whose base is two reduced points.",
+  "relations": "ba=-iab,ca=-iac,da=-iad; b\u00b2+p cd+(1-p)dc=0,c\u00b2+p db+(1-p)bd=0,pbc+(1-p)cb=0",
+  "parameters": "p in k minus {0,1};all p allowed otherwise",
+  "full_isomorphism_condition": "pprime=p or1-p;oppositeNakayamasignsneverisomorphic",
+  "full_Aut_group": "Gm(a) x Gm(b,c,d) x C3 forp!=1/2; Gm\u00b2 x S3 forp=1/2;all maps blockdiagonal,node-point exchange impossible",
+  "full_projection_kernel_dimension": 13,
+  "necessary_strict_QQ": {
+    "case": "all_rank_six",
+    "singular_version": "4.4.1",
+    "script_sha256": "2dfa3b549cf78556a8135ecbc21511d014e5bf5f4437f0e3c9548c94bc16f849",
+    "script": "certificates/scalar_quarter_nodal_split_complete/all_rank_six.sing",
+    "primitive_quartic_count": 318,
+    "unit": false,
+    "substitutions": {},
+    "necessary_targets": [
+      "v0",
+      "v1",
+      "v3",
+      "v4",
+      "v5",
+      "v6",
+      "v8",
+      "v10",
+      "v12",
+      "-v2 + v9",
+      "v11 + v7"
+    ]
+  },
+  "necessary_zero_indices": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12
+  ],
+  "additional_linear_conditions": [
+    "v9=v2",
+    "v11=-v7"
+  ],
+  "necessary_SS": "-u^3",
+  "family_parameter_from_plane": "p=1/2+i*t/u",
+  "PBW_order": "a<b<c<d,degree-lex;all4criticalwordsstrictlyzero",
+  "critical_words": [
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ],
+  "rules": [
+    {
+      "lead": [
+        1,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            0,
+            1
+          ],
+          "-I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        2,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            0,
+            2
+          ],
+          "-I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        3,
+        0
+      ],
+      "rhs": [
+        [
+          [
+            0,
+            3
+          ],
+          "-I"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        2,
+        1
+      ],
+      "rhs": [
+        [
+          [
+            1,
+            2
+          ],
+          "-p/(1 - p)"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        3,
+        1
+      ],
+      "rhs": [
+        [
+          [
+            1,
+            3
+          ],
+          "(p - 1)/p"
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          "-1/p"
+        ]
+      ]
+    },
+    {
+      "lead": [
+        3,
+        2
+      ],
+      "rhs": [
+        [
+          [
+            2,
+            3
+          ],
+          "-p/(1 - p)"
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          "-1/(1 - p)"
+        ]
+      ]
+    }
+  ],
+  "regularity_argument": "Full quadratic Diamond basis givesKoszulandHS(1-t)^-4. Its dualhasdimensions1,4,6,4,1. Quartic cyclic tensor givesperfect pairings:middleSSdet8i andouterminor nonzero whenp!=0. HencefiniteFrobeniusdual,ASGorenstein,globaldim4;no globaldomain/noetherianassumption.",
+  "SS_determinant": "8*i",
+  "outer_flattening_minor": "I*p",
+  "excluded_boundaries": [
+    {
+      "p": 0,
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            6,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 20,
+          "dimension": 20,
+          "free_columns": [
+            0,
+            4,
+            8,
+            11,
+            12,
+            16,
+            19,
+            20,
+            21,
+            23,
+            24,
+            28,
+            30,
+            32,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "degree": 4,
+          "shape": [
+            60,
+            80
+          ],
+          "rank": 43,
+          "dimension": 37,
+          "free_columns": [
+            0,
+            4,
+            8,
+            12,
+            13,
+            15,
+            16,
+            20,
+            24,
+            25,
+            27,
+            28,
+            32,
+            34,
+            36,
+            37,
+            38,
+            39,
+            40,
+            44,
+            48,
+            51,
+            52,
+            56,
+            59,
+            60,
+            63,
+            64,
+            68,
+            70,
+            72,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "p": 1,
+      "dimensions": [
+        1,
+        4,
+        10,
+        20,
+        37
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            0,
+            4,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 20,
+          "dimension": 20,
+          "free_columns": [
+            0,
+            4,
+            8,
+            10,
+            11,
+            12,
+            16,
+            19,
+            20,
+            23,
+            24,
+            28,
+            31,
+            32,
+            33,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "degree": 4,
+          "shape": [
+            60,
+            80
+          ],
+          "rank": 43,
+          "dimension": 37,
+          "free_columns": [
+            0,
+            4,
+            8,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            24,
+            28,
+            30,
+            31,
+            32,
+            36,
+            38,
+            39,
+            40,
+            44,
+            48,
+            51,
+            52,
+            56,
+            59,
+            60,
+            63,
+            64,
+            68,
+            71,
+            72,
+            73,
+            75,
+            76,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    }
+  ],
+  "normalizer_argument": "Two reduced basepoints forceblockfix/swap. Fixcase diag(l,m)T=0impliesl=m0;bcimpliesTmonomial;remainingequationsn=o0,r\u00b2=uD,u\u00b2=rDgive(r/u)^3=1. Swapcase[[l,-A],[-A,m]]T=0forcesA0contradiction. ThusonlyGm\u00b2timesnodalS3,reflectionp->1-p.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Other length-two projections,one-pointall-activeopen/othernet/emptybaseandglobalclassificationremainopen."
+  ]
+}

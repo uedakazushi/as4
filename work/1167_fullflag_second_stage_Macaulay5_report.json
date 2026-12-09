@@ -1,0 +1,45 @@
+{
+  "status": "GF_DISCOVERY_ONLY",
+  "prime": 1009,
+  "rank": 751,
+  "shape": [
+    1168,
+    1088
+  ],
+  "labels": [
+    "v0**2",
+    "v0*v1",
+    "v0*v6",
+    "v1**2",
+    "v1*v6",
+    "v6**2"
+  ],
+  "vectors": [
+    [
+      1,
+      1008,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1008,
+      1,
+      0
+    ],
+    [
+      1008,
+      2,
+      0,
+      1008,
+      0,
+      1
+    ]
+  ],
+  "F_squared_P_member": true,
+  "assumption": "The five earlier quadratic candidates are treated as input constraints;their QQ membership is unproved."
+}

@@ -1,0 +1,88 @@
+\section{負恒等の二固有平面で二つの中心二元束が横断する全閉層}
+\label{sec:scalar-minus-zero-four-transverse-secant}
+
+$\nu=-I,\ R\cap\bigwedge^2 V=0$ で、反転奇作用素が相異なる二固有平面
+$U,W\subset E_1$ を持つとする。$U^2=W^2=Z(E)_2=Z$ は二次元とする。
+両二元積 $\operatorname{Sym}^2U,\operatorname{Sym}^2W\to Z$ の核が相異なる
+一次因子の積で、各平面の二つの因子の平方が定める $\mathbf P Z$ の二点対が
+互いに交わらないとする。この層の全閉値の存在と通常同型は次で判定できる。
+
+\paragraph{正規化された係数}
+順に $U=(x,y),W=(z,w)$ と置く。二次元空間 $Z$ に非退化対称対合 $g$ と、
+各々直交基底である二組 $p_1,p_2$ と $q_1,q_2$ を取り、四射影点は相異なるとする。
+$c_{ij}=g(p_i,q_j)$ と置き、辞書順に $a,b,c,d$ と書く。全係数は非零で $ad-bc\ne0$。
+$\lambda\ne0$ と $t_1,t_2$ を取り
+\[
+   ad(t_1^2-1)=bc(t_2^2-1)=\lambda^2 .
+\]
+$C=\operatorname{diag}(a,b,c,d)$、
+$e=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right),J=e\otimes e$、
+$H=\operatorname{diag}(t_1a,t_2b,t_2c,t_1d),\ K=H+\lambda J$ とする。
+トップの全支持を、巡回を除いて
+\[
+ \Phi(u_i^4)=g(p_i,p_i),\quad \Phi(v_j^4)=g(q_j,q_j),\quad
+ \Phi(u_i u_k v_j v_l)=C_{ij,kl},\quad \Phi(u_i v_j u_k v_l)=K_{ij,kl}
+\]
+で与える。
+$G=(\mathbb Z/2)^2$ の次数を $x,y,z,w$ の順に $00,10,01,11$ とする。
+各四文字の係数に $\prod_{h<l}(-1)^{(d_h)_1(d_l)_2}$ を掛けたトップを $\Psi$ とする。
+採用する係数は $\Psi$ が節\ref{subsec:scalar-minus-two-even-secant-full-mixed-empty}
+の三つの既分類表のいずれかに入るものすべてである。
+これは有限な正則性判定である。実際、後述の二交代形式の束の Pfaffian 二根から固有平面を求め、
+混合積階数二なら同節の低階数表、三なら一元核の分解可能性に応じて
+節\ref{subsec:scalar-minus-two-even-secant-one-zero}または
+節\ref{subsec:scalar-minus-two-even-secant-cyclic-complete}の全閉条件を適用し、他の階数を排除する。
+採用した係数ごとに、元の $\Phi$ の $2|2$ 収縮行空間を六関係としたものが求める代数となる。
+
+\paragraph{元トップからの必要性}
+前節までの中心の計算で $U,W$ は各々可換である。
+$xy=zw=0$ となる基底を取り、$p_1=x^2,p_2=y^2,q_1=z^2,q_2=w^2$。
+$g$ を $Z$ 上のトレース対合とする。$p_1y=p_2x=q_1w=q_2z=0$。
+$\operatorname{tr}(p_i u_k v_l)$ は $k=i$ にのみ支持できる。
+$q_1,q_2$ は $p$ の両基底係数が非零で、それぞれ $w,z$ を消すので
+$\operatorname{tr}(p_i u_k v_l)=0$ が全て従う。従って三対一の全成分が消える。
+$g(p_1,p_2)=g(q_1,q_2)=0$。$g$ が退化なら、$q_1,q_2$ の全基底係数が非零なので
+二つの直交式から $g=0$ となり、$Z$ が全二次積に直交して矛盾する。
+従って上記の $C$ は必ず得られる。
+
+内部積部分は $Z$ で階数二、残る混合部分は階数四である。順序 $uv,vu$ を並べた混合行列は
+$\left(\begin{smallmatrix}K&C\\ C&K^\Gamma\end{smallmatrix}\right)$。
+$K=H+\lambda J$ で $H^\Gamma=H$、奇作用素の非零性により $\lambda\ne0$。
+$L=JH,\ N=JC$ として和差基底での可逆コーナー $\lambda J$ を用いると、
+節\ref{sec:scalar-minus-zero-four-central-binary}と同じ Schur 計算により
+\[
+       [L,N]=0,\qquad L^2=N^2+\lambda^2I,\qquad
+       N^2=\tfrac{ad+bc}{2}I+\tfrac{ad-bc}{2}D\otimes D,\quad D=\operatorname{diag}(1,-1).
+\]
+$L\in\mathfrak{sl}_2\otimes\mathfrak{sl}_2$ の $D,E_{12},E_{21}$ 基底の全二次小行列式は、
+スカラーを除く $L^2$ の括弧積展開から決まる。$[E_{12},E_{21}]=D$ より
+最後の二行と二列に関する小行列式だけが非零である。従って $L$ の係数行列は階数二で、
+最初の行と列は零である。このため $H=JL$ は対角。
+$[L,N]=0$ は $H_{11}/a=H_{44}/d$ と $H_{22}/b=H_{33}/c$ を与え、
+二乗式は表示した $t_1,t_2$ の二条件となる。逆にこれらで全 Schur 式が成立する。
+内部階数二と混合階数四が復元され、内部の対称二方向と混合の可逆奇ブロックから元の
+六行の対称射影も単射である。一対三収縮は各純四乗係数が非零で独立となる。
+
+\paragraph{割線への可逆移送}
+四文字が全て異なる成分は交互順の $\lambda J$ だけで反転奇、残りは各文字の個数が偶数で反転偶である。
+上の二コサイクルは前者の反転符号だけを変える。各非零成分は $G$ 全次数が零で、巡回性は保たれる。
+よって $\Psi$ は反転偶の真の負恒等トップである。コサイクルは次数二収縮行空間の各語 $ij$ の
+係数に $(-1)^{(d_i)_1(d_j)_2}$ を掛け、正則性は両方向で同値である
+（定理\ref{thm:direct342-multigraded-cocycle-descent}の証明）。
+内部行は全て平方の線形結合のままである。
+混合行空間は $vu$ 側を独立座標とすると元は $KC^{-1}$ のグラフである。
+変換後はその左に $\operatorname{diag}(1,1,-1,-1)$ を掛けたグラフとなる。
+組 $\{xz,yw\}$ と $\{xw,yz\}$ のそれぞれでこの二行列は無跡、行列式 $-1$ となり、
+二つの非対角係数は非零である。従って純交換子は各組に一方向ずつ、
+$\alpha[x,z]+\beta[y,w],\ \gamma[x,w]+\delta[y,z]$ の形で係数は全て非零である。
+その束の Pfaffian は非零倍の二乗二項式で二つの単根を持つ。これで割線型の全閉定理を適用できる。
+\path{code/verify_scalar_minus_zero_four_transverse_secant.py} は全単語での符号と二グラフを検算する。
+
+\paragraph{同型と自己同型}
+奇作用素の二固有平面と二つの平方自由核の因子軸は内在的なので、
+同型は両平面を入れ替え得る単項変換だけである。
+各平面内の二置換と平面交換を試し、元の $\Phi$ の非零語係数をその文字個数を重みとする
+四文字トーラスとトップの共通倍率で比較する。
+拡大重み $(n_x,n_y,n_z,n_w,1)$ の整数関係ごとに対応係数比の積が一となることが必要十分で、
+Smith 標準形から実際の対角倍率も得る。自己に移す置換と同じトーラスの核が全自己同型を与える。
+標数零の単項群に非自明な単冪元はなく、単冪軌道は恒等一つである。

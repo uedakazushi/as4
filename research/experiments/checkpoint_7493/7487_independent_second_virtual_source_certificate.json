@@ -1,0 +1,64 @@
+{
+  "status": "PASS_ALL260_ACTUAL_SECOND_VIRTUAL_SOURCE_ROWS_INDEPENDENT_ZZ_NONPIVOT_PLUSONE_KNOWN_UNIT_TAU_SQUARED_TAU_MINUSFOUR",
+  "parent_verified_virtual_manifest": "work/7462_actual_virtual_delta_squared_projection_verified_virtual_matrix.json",
+  "parent_logical_raw_sha256": "2191359baef7d93e6aad6c026914cfaeee451fe1dfb119170527dc0e61a69d8a",
+  "physical_base_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "source_keys": [
+    402,
+    425,
+    444,
+    477
+  ],
+  "source_frame_raw_sha256": "7f6c780aba486c1bfab3d5bd06a0bf90aef8315caf32b8756c1ae01c8aa53e2f",
+  "B_raw_sha256": "0a115fb2c10dfaee95a234c31d22cc966065f00004d41e88e8396b569faf3679",
+  "logical_rows": 260,
+  "all_independent_ZZ_rows": 260,
+  "real_nonpivot_plusone_rejected": true,
+  "pivot_row": 8590983424,
+  "pivot_known_factor_powers": [
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "weight_classes": [
+    {
+      "source_key": 425,
+      "weight_known_unit": false
+    },
+    {
+      "source_key": 444,
+      "weight_known_unit": false
+    },
+    {
+      "source_key": 477,
+      "weight_known_unit": false
+    },
+    {
+      "source_key": 402,
+      "weight_known_unit": false
+    }
+  ],
+  "all_original_sources_must_be_retained": true,
+  "all_four_contributors_unchanged_by_first_projection": true,
+  "all_four_contributors_zero_at_first_pivot": true,
+  "source_vector_zero_at_first_pivot": true,
+  "artifact_hashes": {
+    "work/7487_exact_four_source_contributor_frame.bin.gz": "a945e75824b0d2715fa8ae74f8d2c1072ee2b205bc16566c049b42387e549f68",
+    "work/7487_exact_second_virtual_source.bin.gz": "cee041f8c212ce2a1315ae6ae4c3ede67f680468075014726ae1a86b9fe78911",
+    "work/7484_tau_square_tau_minusfour_source_weights.txt": "62873e83a596b8327773c8fa86e963752fe55a8f64d6a3bcc7746c1c9f68edea"
+  },
+  "seconds": 1.208399705006741,
+  "scope": "Full exact source-vector membership and known-unit pivot. No global second child RAW/gzip stream has been generated. Further projection may be defined lazily by the proved arbitrary-commutative-ring lemma; no physical child or full byte-inverse claim."
+}

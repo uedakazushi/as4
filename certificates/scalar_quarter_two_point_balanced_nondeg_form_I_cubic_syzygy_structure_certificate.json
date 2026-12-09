@@ -1,0 +1,97 @@
+{
+  "status": "PASS_UNIVERSAL_FIRST_I_CUBIC_SYZYGY_STRUCTURE_AND_GENERIC_Q3_Q4_EXACT_RANKS",
+  "input_sha256": "0fda9f43d478bbe9ca629edc83bedf6fdcb13cedd388c301f4861f9b37403abc",
+  "scope": "Original first-I fifteen necessary quadrics over F=QQ(x,y,t), universal identities over QQ[x,y,t] and inverse over QQ[x,y,t,1/(xy)]",
+  "replay": {
+    "all15_original_QQ_polynomial_syzygies_zero": true,
+    "all3_pairings_and12_coefficient_matrices_self_dual": true,
+    "two_sided_inverse_denominator": "-1679616/244140625*x*y",
+    "all225_cubic_and_product_identities_zero": true,
+    "cubic": "h^3-y*h^2+x*h-1",
+    "trace_h": "5*y",
+    "trace_h_squared": "5*(y^2-2*x)",
+    "generic_cubic_eigenvalue_multiplicities": [
+      5,
+      5,
+      5
+    ],
+    "generic_M3_rank": 165,
+    "generic_linear_syzygy_dimension": 15,
+    "generic_self_dual_pairing_dimension": 3,
+    "generic_M4_rank": 915,
+    "generic_M4_kernel_dimension": 255,
+    "positive_minors": {
+      "syzygy_independence": {
+        "order": 15,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 892581007
+      },
+      "pairing_independence": {
+        "order": 3,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 999999991
+      },
+      "M3_rank_lower": {
+        "order": 165,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 349301255
+      },
+      "pairing_rank_lower": {
+        "order": 222,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 788766003
+      },
+      "M4_kernel_independence": {
+        "order": 255,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 124251466
+      },
+      "M4_rank_lower": {
+        "order": 915,
+        "prime": 1000000007,
+        "point": [
+          2,
+          3,
+          7
+        ],
+        "determinant": 395133065
+      }
+    },
+    "seconds": 17.092543884005863
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "full_AS4_classification": false,
+  "limitations": [
+    "Generic ranks do not imply identical ranks at all closed parameters.",
+    "Three skew five-by-five blocks are linear-algebra decomposition only; no grade or Pfaffian ideal equality asserted.",
+    "Full M4 source rank1132, allclosed three-linear necessities, full AS4 classification and independent audit/novelty remain open."
+  ],
+  "seconds": 17.507523752981797
+}

@@ -1,0 +1,52 @@
+{
+  "status": "PASS_COMPLETE_ORIGINAL_FIXED_X1_Y1_U11_NONZERO_CANDIDATE_CHART",
+  "scope": "Complete original rank6/cyclic candidate chart at x=y=1 with P*u11 nonzero, for a fixed cyclic sign. No u11-zero chart or all-parameter candidate completeness.",
+  "input_sha256": "58c9ccf644b1bdfd16118385e8bedcfc7ede6c9420c7faeb2ee5d5959ba18070",
+  "original_QQ_membership_identities": 9,
+  "nonzero_witness_coefficients": [
+    2803,
+    2803,
+    2803,
+    2803,
+    2803,
+    2803,
+    2803,
+    2803,
+    2803
+  ],
+  "all_source_terms_are_original_8Pf_times_one_compact_variable": true,
+  "normalization": "u11=1 by nonzero highest-tensor scalar; P remains nonzero",
+  "remaining_original_ideal_basis": [
+    "t**2 - 2*t + 4",
+    "h - 2*t/21 + 2/7",
+    "9*t/8 + z + 7/4"
+  ],
+  "parameter_polynomial": "t**2 - 2*t + 4",
+  "original_P_on_candidates": "-3*t/2 - 3/2",
+  "all12_coordinates": [
+    "-9*t/8 - 7/4",
+    "-5*t/4 - 3/2",
+    "t/4 - 2",
+    "t/2 - 1/2",
+    "1/4 - t/8",
+    "t",
+    "t - 5/2",
+    "7*t/4 - 5/2",
+    "3*t/4 + 1/2",
+    "t - 3/2",
+    "t",
+    "1"
+  ],
+  "proved_AS_family_alignment": "x=1,r=t-1,r\u00b2=-3; all12 compact coordinates and projection match; candidate divisor is coprime to t\u00b2-2t+4",
+  "closed_candidates": 2,
+  "full_isomorphisms": "Two distinct graded isomorphism classes for the fixed cyclic sign; x=y=1 forces zeta=1 in the full normalizer",
+  "Aut_gr": "Gm",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Only the P*u11-nonzero chart at x=y=1; the u11-zero chart and all-parameter candidate coverage remain open.",
+    "Global classification, independent audit and novelty research remain open."
+  ],
+  "elapsed_seconds": 12.500473582993436
+}

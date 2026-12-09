@@ -1,0 +1,76 @@
+\section{第三射影形式の全閉パラメータにわたる AS 正則代数の完全分類}
+\label{sec:scalar-quarter-form-iii-complete}
+\begin{theorem}
+\label{thm:scalar-quarter-form-iii-complete}
+標数零の代数閉体 $K$ 上、釣り合い非退化な二基点を持ち、
+対称射影が
+\[
+ U=\langle ab,ad,bd-a^2,cd,d^2-ac,bc+a^2+\lambda ac\rangle,
+ \qquad \lambda\in K^\times
+\]
+である第三形式を取る。スカラー中山の両符号 $\pm iI$ のいずれについても、
+四次元 AS 正則代数が存在するのは $\lambda=1/2$ のときに限る。
+この値では節\ref{sec:quarter-balanced-formIII-half-AS-open} の (QBGIII9) の
+$A_\rho$, $\rho\ne1/4$、および反対符号の共役により全対象が尽くされる。
+同一符号での同型条件は $(4\rho-1)^2=(4\rho'-1)^2$ であり、
+相異なる符号の間に次数付き同型はない。従って各符号の同型類は
+$\gamma=(4\rho-1)^2\in K^\times$ で一意に指定される。
+全対象は Koszul で Hilbert 級数 $(1-t)^{-4}$、次数付き自己同型群 $\mathbb G_m$ を持つ。
+この半単純基底から得られる非自明な単冪持上げは存在しない。
+\end{theorem}
+
+\begin{proof}
+節\ref{sec:scalar-quarter-form-iii-one-nil-complete} により、実 AS では
+二つの冪零対合がともに階数二である。その親平面の直和分解は
+節\ref{sec:scalar-quarter-form-iii-transverse-parents} による。
+従って $(t,p)\in\mathbb P^1\times\mathbb P^1$, $t\ne p$ と有限な二つの比率 $k,j$ が定義される。
+真の反射は $(t,p,k,j)\mapsto(\lambda/p,\lambda/t,j,k)$ である。
+節\ref{sec:scalar-quarter-form-iii-transverse-open-and-axes} により、
+任意の対象は元の向きまたは反射後の向きで
+\[
+                         t=0,\qquad t=\infty,\qquad t=\lambda
+\]
+のいずれかを満たす。
+
+$t=0$ なら節\ref{sec:scalar-quarter-form-iii-direct313-zero-parent} と
+節\ref{sec:scalar-quarter-form-iii-transverse-open-and-axes} により $p=\infty$, $\lambda=1/2$ が
+必要十分である。$t=\infty$ は節\ref{sec:scalar-quarter-form-iii-infinite-first-parent} で排除された。
+$t=\lambda$ では $p=\lambda$ は横断性に反し、$p=0$ は無限第一親の場合へ反射される。
+$p=\infty$ は $t=0,p=1$ へ反射されて排除される。
+$p=1$ の場合は節\ref{sec:scalar-quarter-form-iii-direct314-finite-corner} による。
+以下、$t=\lambda$, $p\notin\{0,1,\lambda,\infty\}$ を直接排除する。
+
+前節までの二十四行の元の親行列 $R$ と、列
+$(v_2,v_3,v_4,v_5,v_8,v_9,v_{10},v_{11})$ の十行八列の行列 $T$ を用いる。
+二つの対合は非零で、$t,p$ はともに有限かつ $p\ne0$ なので $v_3v_{11}\ne0$ である。
+$t=\lambda$ では $T$ は常に
+$(0,2,0,0,-2\lambda^2,\lambda^3,0,0)^t$ を零に送る。
+このベクトルの最終成分が零であるから真の位相とは独立で、
+$pT$ の $v_3$ 列を除いた行列の七次小行列式は零となる。
+行 $(0,1,2,5,7,8,9)$ のものから $p,\lambda,p-\lambda,p-1$ の単元因子を除くと
+$j(k-1)^2$ を得る。$k=1$ における行 $(2,3,4,5,6,7,9)$ のものは同様に
+$j^2(j-1)$ を与える。単独の親行の反射により $j=1$, $p\ne0$ は $p=1$ を要するので、
+ここでは $j=0$ が必要である。
+
+$R$ の列 $(3,11)$ 以外の十列を取る。次の表には、各場合に用いる十行と
+それらのピボット行列式を示す。
+\[
+\begin{array}{c|l|l}
+ k & \text{行番号} & \text{行列式}\\ \hline
+ k^2\ne1 &1,2,3,4,7,8,11,12,13,14&
+ -2\lambda^2p(p-\lambda)(k-1)^2(k+1)^2\\
+ 1 &1,2,7,8,11,12,13,14,17,20&-8\lambda^2p^2(p-\lambda)^2\\
+ -1&1,3,4,7,8,9,12,13,14,17&-16\lambda^2p(p-\lambda)
+\end{array}
+\]
+$v_3=1$ とし $v_{11}$ を自由に残す。表の第一行で得る解は $k$ に依存せず、
+全ての分母には $\lambda,p,p-\lambda$ の因子しかない。
+この解は $j=0$ の元の二十四行を全 $k$ で満たし、元の主 Pfaffian は恒等的に零となる。
+後二行のピボットにより $k=\pm1$ でも真の位相は同じ解に限られ、矛盾する。
+\path{code/verify_scalar_quarter_form_III_lambda_parent.py} はこれらの核・小行列式・Pfaffian を
+元の全係数から再現する。
+
+以上で全方向が尽くされた。$\lambda=1/2$ での全閉値の実現、Koszul 性、
+同型の必要十分条件は節\ref{sec:quarter-balanced-formIII-half-projection-complete} による。
+自己同型群と単冪持上げは節\ref{sec:scalar-quarter-form-iii-reflection-free} からも従う。
+\end{proof}

@@ -1,0 +1,159 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "All c1 scalar Nakayama +/-i projections U of dimension5 contained in L*V with U intersect Sym^2(L) a binary-quadratic pencil with nondegenerate annihilator (equivalent to span(a^2,b^2)).",
+  "projection_orbits": [
+    "coordinate rank-one mixed annihilator",
+    "noncoordinate rank-one mixed annihilator",
+    "rank-two mixed annihilator"
+  ],
+  "cases": [
+    {
+      "name": "coordinate",
+      "kernel_dimension": 9,
+      "pfaffian_count": 87,
+      "identity_count": 6,
+      "selected_coordinates": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "shear_ab_coefficients": [
+        "yb",
+        "xa",
+        "ya"
+      ],
+      "result": "excluded"
+    },
+    {
+      "name": "mixed",
+      "kernel_dimension": 9,
+      "pfaffian_count": 151,
+      "identity_count": 8,
+      "selected_coordinates": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "shear_ab_coefficients": [
+        "-xa + xb",
+        "yb",
+        "ya"
+      ],
+      "result": "excluded"
+    },
+    {
+      "name": "invertible",
+      "kernel_dimension": 7,
+      "pfaffian_count": 113,
+      "identity_count": 7,
+      "selected_coordinates": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "shear_ab_coefficients": [
+        "xb - ya",
+        "yb",
+        "xa"
+      ],
+      "result": "excluded"
+    }
+  ],
+  "growth_obstruction": "free<c,d> in degree7 has dimension128 > target120",
+  "limitations": [
+    "The degenerate binary pencil, intersection dimension1, finite base without four independent points, c0 and other global strata remain.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

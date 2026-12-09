@@ -1,0 +1,410 @@
+\section{対角面の明示開集合上の全閉AS分類と全同型}
+\label{sec:first-I-diagonal-indexed-closed-AS-classification}
+前節の$h=1$に加え、残る二つの標識根でも全閉十分性を証明する。
+これを元候補網羅開へ接続し、全特殊値を含む同型・自己同型の有限判定を与える。
+本節の結論は明示した開集合上の完全分類であり、補集合や研究全体の完成ではない。
+
+最初の補題は、PiontkovskiのKoszul filtrationによる判定
+\cite[Definition~4 and Proposition~2.1]{PiontkovskiKF}の左加群版を、
+本稿で用いる形に記したものである。集合の有限性に依存しない証明も併記する。
+
+\begin{lemma}\label{lem:Koszul-family-without-finite-cardinality}
+$E$をconnected graded $k$-代数とし、$\dim_kE_1<\infty$とする。
+$\mathcal F$を、一次部分で生成される次数付き左イデアルの集合とする。
+$0,E_+\in\mathcal F$であり、各非零$I\in\mathcal F$について、
+ある$J\in\mathcal F$と$x\in I_1\setminus J_1$が存在して
+\[
+ I=J+Ex,\qquad \dim_kJ_1=\dim_kI_1-1,\qquad
+ (J:x):=\{a\in E:ax\in J\}\in\mathcal F
+\]
+を満たすなら、$E$はKoszulである。集合$\mathcal F$の有限性は仮定しない。
+\end{lemma}
+\begin{proof}
+$k$を右$E$-加群、$E/I$を左$E$-加群とする。
+全ての$I\in\mathcal F$について$\operatorname{Tor}_s^E(k,E/I)$が内部次数$s$に集中することを、
+$s$についての帰納法で同時に示す。
+$s=0$の場合は、$E/I$が次数零で生成されることから従う。
+
+$s-1$までの主張を全$I$について仮定する。
+固定した$s>0$では、さらに$\dim_kI_1$について帰納する。
+$I=0$なら$E/I=E$は自由なのでよい。
+それ以外の場合、仮定の$J,x$を取り、$K=(J:x)$と置くと、
+右から$x$を掛ける写像による次数付き左加群の完全列
+\[
+ 0\longrightarrow E/K(-1)
+ \xrightarrow{\,a\mapsto ax\,}E/J
+ \longrightarrow E/I\longrightarrow0
+\]
+がある。Torの長完全列の部分
+\[
+ \operatorname{Tor}_s^E(k,E/J)
+ \longrightarrow\operatorname{Tor}_s^E(k,E/I)
+ \longrightarrow\operatorname{Tor}_{s-1}^E(k,E/K)(-1)
+\]
+において、左項は内側の帰納法、右項は外側の帰納法により、
+ともに内部次数$s$に集中する。従って中央項もそうである。
+$I=E_+$に適用すると$k$の線型自由解消を得る。
+二重帰納法の添字は$s$と$\dim_kI_1$であり、$\mathcal F$の要素数を用いていない。
+\end{proof}
+
+\begin{lemma}\label{lem:two-perfect-pencils-Koszul}
+$E$を次数一生成のconnected graded $k$-代数とし、$H_E(z)=(1+z)^4$とする。
+非零元$v_\pm\in E_1$および$e_\pm,a_\pm\in E_1$を取り、次数付き左イデアル
+\[
+ J_\pm=Ev_\pm,\qquad
+ P_\pm=J_\pm+Ee_\pm,\qquad Q_\pm=J_\pm+Ea_\pm
+\]
+を定める。次の六つの全次数左コロン等式を仮定する：
+\begin{equation}\label{eq:two-perfect-pencils-colons}
+ \begin{gathered}
+ (0:v_\pm)=J_\pm,\\
+ (J_+:e_+)=Q_+,\qquad (J_+:a_+)=P_-,\\
+ (J_-:e_-)=Q_-,\qquad (J_-:a_-)=P_+.
+ \end{gathered}
+\end{equation}
+$V_\pm=(P_\pm)_1$と置き、$E_1=V_+\oplus V_-$とする。
+さらに、$(P_\pm)_2$を消す非零汎関数$q_\pm\in E_2^*$が存在し、
+$L_\pm(u,v)=q_\pm(uv)$の右核は$V_\pm$、左核は$V_\mp$であり、
+誘導される対合$V_\pm\otimes V_\mp\longrightarrow k$は完全であると仮定する。
+このとき$E$はKoszulである。
+この判定自体には、$E$のFrobenius性、中山自己同型のスカラー性、
+超平面コロンの有限周期を仮定する必要はない。
+\end{lemma}
+\begin{proof}
+まず式\eqref{eq:two-perfect-pencils-colons}から各イデアルのHilbert級数を求める。
+$(0:v_\pm)=J_\pm$より
+\[
+ H_{J_\pm}(z)=z\bigl(H_E(z)-H_{J_\pm}(z)\bigr),\qquad
+ H_{J_\pm}(z)=z(1+z)^3.
+\]
+この共通多項式を$j(z)$と置く。
+一般に$I=J+Ex$、$K=(J:x)$なら、右から$x$を掛ける短完全列から
+\begin{equation}\label{eq:two-perfect-pencils-Hilbert-exact}
+ H_I(z)=H_J(z)+z\bigl(H_E(z)-H_K(z)\bigr)
+\end{equation}
+を得る。
+
+$p_1,p_2,p_3,p_4$を順に$P_+,Q_+,P_-,Q_-$のHilbert級数とし、$p_5=p_1$と置く。
+残る四つのコロン等式は
+\[
+ p_i+zp_{i+1}=j+zH_E\qquad(1\le i\le4)
+\]
+を与える。これらを一周代入すると
+\[
+ (1-z^4)p_i=(1-z+z^2-z^3)(j+zH_E)
+\]
+となるので、全ての$i$について
+\begin{equation}\label{eq:two-perfect-pencils-plane-Hilbert}
+ p_i=\frac{j+zH_E}{1+z}
+     =z(1+z)^2(2+z)=2z+5z^2+4z^3+z^4.
+\end{equation}
+特に$P_\pm,Q_\pm$の一次部分は二次元、二次部分は$E_2$の超平面である。
+
+次に二つの集合
+\begin{equation}\label{eq:two-perfect-pencils-hyperplane-families}
+ \mathcal H_+=\{P_++Ex:0\ne x\in V_-\},\qquad
+ \mathcal H_-=\{P_-+Ey:0\ne y\in V_+\}
+ \tag{DAS1}
+\end{equation}
+を考える。$H=P_++Ex\in\mathcal H_+$を取る。
+完全対合の仮定より、ある$u\in V_+$について$q_+(ux)\ne0$である。
+$(P_+)_2$は余次元一で$q_+$に消されるから、
+\[
+ H_2=(P_+)_2+E_1x=E_2.
+\]
+$E$は次数一生成で$H$は左イデアルなので、$H_d=E_d$が全$d\ge2$で成り立つ。
+また$E_1=V_+\oplus V_-$より$\dim_kH_1=3$である。従って
+\begin{equation}\label{eq:two-perfect-pencils-hyperplane-Hilbert}
+ H_H(z)=3z+6z^2+4z^3+z^4.
+\end{equation}
+同じ議論を逆符号にも適用できる。
+
+$K=(P_+:x)$と置く。その一次部分は$L_+(-,x)$の核であり、
+左核と完全対合の仮定から$K_1=V_-\oplus\ell$となる。
+ここで$\ell\subset V_+$は一次元部分空間である。
+$0\ne y\in\ell$を取ると、$H':=P_-+Ey\subseteq K$であり、$H'\in\mathcal H_-$である。
+一方、式\eqref{eq:two-perfect-pencils-Hilbert-exact}--\eqref{eq:two-perfect-pencils-hyperplane-Hilbert}から
+\[
+ z\bigl(H_E-H_K\bigr)=H_H-H_{P_+}=z+z^2.
+\]
+従って$H_K=3z+6z^2+4z^3+z^4=H_{H'}$である。
+包含と各次数の次元一致により$K=H'$を得る。すなわち
+\[
+ (P_+:x)\in\mathcal H_-\qquad(0\ne x\in V_-).
+\]
+逆符号についても$(P_-:y)\in\mathcal H_+$が成り立つ。
+これらは一次部分だけでなく全次数のコロン等式である。
+
+ここで
+\[
+ \mathcal F=\{0,J_+,J_-,P_+,P_-,Q_+,Q_-,E_+\}
+ \cup\mathcal H_+\cup\mathcal H_-
+\]
+を取る。$J_\pm,P_\pm,Q_\pm$については式\eqref{eq:two-perfect-pencils-colons}が
+補題\ref{lem:Koszul-family-without-finite-cardinality}の条件を与え、
+$\mathcal H_\pm$については直前のコロン計算が同条件を与える。
+最後に$H\in\mathcal H_+$と$x\in E_1\setminus H_1$を取れば、
+\[
+ E_+=H+Ex,\qquad (H:x)=E_+
+\]
+である。実際、$H_d=E_d$が$d\ge2$で成り立つ一方、$x\notin H_1$だからである。
+従って$\mathcal F$は同補題の条件を満たし、$E$はKoszulとなる。
+集合$\mathcal H_\pm$の有限性やコロンの有限周期は使用しない。
+\end{proof}
+
+六つの全次数コロン等式と二つの完全対合は、この補題の追加仮定であり、
+具体的な係数表示ごとに別途確認する必要がある。
+元の六関係代数$A$のAS正則性を得る段階では、$E$の有限Frobenius性と
+$A\simeq E^!$を別途確認し、本補題で得るKoszul性と合わせて用いる。
+
+\subsection{残る四次係数商と元核の正の証拠}
+$h\ne0,\pm1$、$n=h+1+h^{-1}$、$T=t^2$とする。
+極を除いた元の二conicを$Q_1,Q_2$とし、まず$F=1$とする。
+両式を$S$の二次式として
+\[
+ Q_1=aS^2+b(U)S+c(U),\qquad Q_2=dS^2+e(U)S+f(U)
+\]
+と書き、$L=db-ae$、$M=dc-af$と置く。
+$L$は$U$の一次、$M$は二次であり、$LS+M=0$である。
+元の$S$消去式を先頭係数で割った四次式を$p(U)$とする。
+具体的には$(aM^2-bML+cL^2)/a$を多項式として厳密に割り、これをモニック化する。
+$L^{-1}\bmod p$を一次式の斉次評価から明示して
+\[
+ C=\mathbb Q(i)(h,t)[U]/(p),\qquad S=-M L^{-1}
+ \tag{DAS2}
+\]
+を得る。両元conicをこの商で零へ戻した。
+次に基底を$1,U,U^2,S$へ変更し、全十六積を元のモニック四次商へ掛け戻す。
+基底変更行列式と全実分母は、下で定義する開集合で単元にする。
+この有限自由四次商は、射影四次被覆の全体を表す。
+実際、$U$が商代数を生成するので、その射影conic交差への写像は$F\ne0$のchartで閉埋込みとなる。
+元の射影被覆とこの商は共に有限flat四次であるから、有限性による大域閉埋込みと長さ一致で同型となる。
+この論法は前節と同じく、chart外の点を無断で捨てていない。
+
+$\widetilde C=C[\xi]/(\xi^2-T+4)$を八次係数代数とする。
+元の全十二頂座標、全テンソル係数、全巡回式を新しく構成した。
+$E$の二次積の六座標には、元の関係基底$R_k$をそのまま使い、主Pfaffian逆数による基底変更を強要しない。
+以下の証拠は全て、元の乗法へ戻して検証する。
+\[
+ v_\pm=(0,1,(-t\pm\xi)/2,0),\qquad
+ e_\pm=(1,0,h-n,(t\pm\xi)/(2h)).
+ \tag{DAS3}
+\]
+入力\path{research_inputs/first_I_diagonal_quadratic_nil_plane_candidate_input.json.gz}
+には、第二平面生成元$a_+$と、$E v_+$の二次像を消す三汎関数$A_+$の全八座標を記す。
+これは証明として採用する前の係数候補であり、検証器は元テンソルを新しく作り、
+$A_+R(-,v_+)=0$と選択された自由三成分を全て確認する。
+$a_-,A_-$は$\xi$共役で得る。
+
+$P$を元の主Pfaffianとする。元の四行乗法系による厳密Cramer除算を使い、
+\[
+ A_+R(-,e_+)/P\quad\text{の核に }v_+,a_+,
+ \tag{DAS4}
+\]
+\[
+ (A_+R(v_-,-)/P)a_+=0,\qquad
+ (A_+R(e_-,-)/P)a_+=0
+ \tag{DAS5}
+\]
+を全成分で確認する。
+(DAS5)では、既知の左標的を先に縮約してから$a_+$を掛ける。
+未使用の全商行列を作る旧試行とは異なる演算であり、実際に94秒で全必要核包含を得た。
+除算結果は元の四行乗法行列へ必ず掛け戻す。
+$P$で割ったnil minorがより小さい二次基底へ降下するという旧提案は実際に偽であり、使用しない。
+全次数Frobenius補題に必要なのは、これらの元核包含と次の実階数下界である。
+
+\subsection{内在的な二対合と七つの実ノルム}
+元のテンソルから
+\[
+ K_{aj}=w(v_+,e_j,e_a,e_+)
+ \tag{DAS6}
+\]
+という四行列を作る。二行の余因子で$x$を取り、$Kx=0$を全四行で検証する。
+すると
+\[
+ L_+(a,b)=w(v_+,x,a,b),\qquad L_-=\overline{L_+}^{\,\xi}
+ \tag{DAS7}
+\]
+は$E_2$上のFrobenius汎関数に由来する。
+元の全係数で、$L_+$の右核への$\langle v_+,e_+\rangle$の包含と、
+左核への$\langle v_-,e_-\rangle$の包含を確認する。
+$A_+=L_+|_{P_+\times P_-}$、$A_-=\overline{A_+}^{\,\xi}$を交差対合の実二行列とする。
+ここだけの$A_\pm$は対合行列であり、先ほどの三行余核との混同はない。
+
+次の七つの実行列を固定証明書の行列索引で取る。
+\begin{enumerate}
+\item $v_+$の右乗法の選択三行三列行列。
+\item 同じ左乗法の選択三行三列行列。
+\item 三余核の共通自由成分を成分とする一行列。
+\item $a_+$の第一成分を成分とする一行列。
+\item $[R(-,v_+)_{0,2,3}\mid R(-,e_+)]$の選択五行五列行列。
+\item $[R(-,v_+)_{0,2,3}\mid R(-,a_+)]$の選択五行五列行列。
+\item 交差対合$A_+$。
+\end{enumerate}
+八次係数代数上の各行列の実乗法作用を基底
+\[
+ 1,U,U^2,S,\quad \xi,U\xi,U^2\xi,S\xi
+ \tag{DAS8}
+\]
+で表し、その行列式を$N_j$とする。大きさは順に
+\[
+                    24,24,8,8,40,40,16
+ \tag{DAS9}
+\]
+である。ここで五次minorを係数体の一元として巨大展開しない。
+$N_j$が単元なら元の行列が$\widetilde C$上で可逆であり、全幾何学的点で必要な階数下界を得る。
+$\xi$共役で負側も同時に覆う。
+
+元四次商、基底変更、最終テンソル・生成元・全必要核積・上の実行列の全スカラー分母の積を$P_0$とする。
+基底変更行列式の分子、$h(h-1)(h+1)t$、および$D(n,t^2)$の分子を含め、
+全$N_j\overline{N_j}$を単元にする開集合を$\mathcal V$と定める。
+全三十五の異なる実分母、行列の全係数、全行・列の索引は固定証明書にある。
+この開集合は索引で明示されており、行列式の展開や因数分解を完了したとの主張はしない。
+
+\begin{proposition}\label{prop:first-I-diagonal-other-indexed-Koszul-open}
+$\mathcal V$の全幾何学的閉係数で、その標識根の四点は全てKoszul AS正則四次元である。
+$\mathcal V$は空でなく、$(h,t)=(2,3)$を含む。両スカラー中山符号に成立する。
+\end{proposition}
+\begin{proof}
+$D$可逆なので、元の射影resultantにより全四点で$P$は単元である。
+従って元平坦化の階数は六、外側は四であり、apolar代数は次数列$(1,4,6,4,1)$のスカラーFrobenius代数となる。
+最初の二つのノルムから二nilの左右階数三を得る。三余核の自由三成分が単元なので、
+その三行は閉値でも$E v_+$の二次像の全余核を与える。
+第四の単元条件から$a_+$は$v_+$から独立である。
+(DAS4)--(DAS5)の正確な等式と五次実minorの単元性から、
+二つの商写像は正確に階数二で、一次核はそれぞれ
+$\langle v_+,a_+\rangle$、$\langle v_-,e_-\rangle$である。
+共役を加えて四平面コロン周期を得る。
+全次数Frobenius補題により、これらは全次数のコロン等式となる。
+
+(DAS3)の二平面は直和である。実際、二つのnilの差が$\xi$倍の第三座標を、
+二つの$e$の差が$\xi/h$倍の第四座標を与え、第一・第二座標も独立である。
+最後の十六行ノルムが単元なので、(DAS7)の両対合は完全であり、左右核は指定した二平面に一致する。
+補題\ref{lem:two-perfect-pencils-Koszul}を適用すると$E$はKoszul、従って二次となる。
+二次双対のFrobenius自己双対解消から、元六関係代数はAS正則四次元で、Hilbert級数は$(1-z)^{-4}$である。
+低次数Hilbert一致、有限点一致、または一般点のbar持上げからの一様性推測は使っていない。
+
+全最終座標は有限自由な係数代数上で正則であり、全元恒等式が閉値へ特殊化する。
+$p=1009,h=2,t=3,i=469,540$で、七つの実乗法行列を全て生成し、全行列式と全分母が単元であることを確認する。
+従って有理閉値$(2,3)$でも全ノルムは非零である。
+有限検算はこの非空性の証拠であり、全次数証明の代用ではない。
+\end{proof}
+
+\subsection{全閉反射と対角基底への降下}
+実生成元反射を$J=(a,d)(b,c)$とする。
+元のGaussianフレームの全192成分、元全核の合同変換792成分、頂座標の反射二乗144成分を新しく再検証した。
+さらに極のない全十二頂平面の恒等式から、閉値でも
+\[
+             J:K_h\longrightarrow K_{h^{-1}},\qquad J:K_1\longrightarrow K_1
+ \tag{DAS10}
+\]
+を得る。
+conic被覆自体の保存は、一般元候補網羅性と有限flatな埋込みからも厳密に延長できる。
+すなわち、有限flat閉部分schemeのイデアルは基底の非零元で飽和しており、
+一般fiberのscheme的閉包に一致する。$J$の像も同様なので、一般一致は全閉一致になる。
+これは部分族へ一般点のAS性を移す論法ではなく、flatな二つの係数schemeの一致である。
+(DAS10)は実際の生成元変換なのでAS性を保存する。
+
+$\pi:(h,t)\mapsto(h+1+h^{-1},t)$を有限エタール二重被覆とし、
+$\mathcal O=\pi(\mathcal V)$と置く。ある標識根が$\mathcal V$に入れば、
+その四点と$J$で移した他根の四点が全てASとなる。
+従って$\mathcal O$の全閉係数で残る八点全体がASである。
+この開集合も有限索引で明示できる。
+各乗法行列を$P_0^2$倍して分母を払い、実行列式とGaussian共役、全基底単元分子、$P_0$の積を$f(h,t)$とする。
+(DAS8)の乗法表によれば各作用行列の成分の分母は$P_0^2$を割るので、$f$は有理係数多項式である。
+その巨大な積は展開せず、各行列と積の定義で保持する。
+\[
+ f\bmod\{h^2+(1-n)h+1\}=\alpha(n,t)+\beta(n,t)h
+ \tag{DAS11}
+\]
+と定義すれば、根の差が単元であるため
+\[
+                  \mathcal O=D(\alpha)\cup D(\beta).
+ \tag{DAS12}
+\]
+両根で$f$が零となる必要十分条件が$\alpha=\beta=0$だからである。
+$\alpha,\beta$も演算索引による定義であり、展開を計算済みとはしない。
+
+\begin{theorem}\label{thm:first-I-diagonal-indexed-closed-AS-classification}
+第109版の元候補網羅開を$\mathcal U$、第110版の$h=1$十分開を$\mathcal K_1$とし、
+\[
+                     \mathcal C=\mathcal U\cap\mathcal K_1\cap\mathcal O
+ \tag{DAS13}
+\]
+と置く。この非空な明示開集合の全幾何学的閉係数で、
+零交換子次元の対象AS代数は、構成十二次被覆の幾何学的点に正確に一致する。
+全点がKoszul AS正則四次元である。長さ十二と相異なる点数は区別し、非被約係数基底上のAS性を主張しない。
+両中山符号で成立し、全同型・全自己同型は次の有限式で決まる。
+\end{theorem}
+\begin{proof}
+$\mathcal U$では元の$P$単元候補schemeが構成有限flat十二次被覆に一致する。
+$\mathcal K_1$と$\mathcal O$の全閉十分性から、全幾何学的点が対象AS代数を与える。
+逆に零交換子次元の対象AS代数は既証の内在的橋渡しにより$P$単元で、元の必要式を満たすのでこの被覆に入る。
+各開集合の定義は独立した有限の元行列によるもので、必要条件と十分条件を混同していない。
+非空性は次の具体的共通閉値でも確かめる。
+\end{proof}
+
+\subsection{通常同型、全Aut、単冪と具体的共通閉値}
+\[
+ G(r)=\operatorname{diag}(1,r^{-1},r^2,r),\qquad r^6=1
+ \tag{DAS14}
+\]
+と置く。二候補の同型の必要十分条件は、中山符号が同じで、ある$r^6=1$、$\varepsilon\in\{0,1\}$について
+\[
+ n'=r^2n=r^4n,\quad t'=r^3t,\qquad
+ [w']=[(G(r)J^\varepsilon)^{\otimes4}w]
+ \tag{DAS15}
+\]
+となることである。これは既知の十二行列による有限個の明示的なテンソル直線比較である。
+\begin{proof}
+AS最上段の一次元性と元関係空間からの対称射影の復元により、同型は元頂テンソルの直線と対称射影を移す。
+射影全域の完全正規化群(QBN2),(QBN8)から、全ての写像はスカラー倍の(DAS14)と$J$の積である。
+逆に(DAS15)は元平坦化の像、従って元六関係空間を移すので実際の代数同型である。
+異符号はスカラー中山の共役不変性から分離される。
+$r^6=1$と$n(r^2-r^4)=0$から$n'=n$が従い、$T'=T$である。
+この$n$保存の正のBezout等式も検証器に収める。
+したがって、隠れた射影変換やtwist同値を通常同型へ追加していない。
+\end{proof}
+
+全次数付き自己同型群は、(DAS15)で固定パラメータと固定頂直線を保つ全ての
+$cG(r)J^\varepsilon$、$c\ne0$の集合そのものである。
+$n\ne0,t\ne0$では$r=1$なので、$Jw\notin kw$なら$\mathbb G_m$、
+$Jw\in kw$なら$\mathbb G_m\times C_2$である。
+$n=0$を含めても十二行列の有限判定式は全域で有効であり、未指定の$GL_4$安定化群を残していない。
+\[
+ JG(r)J=rG(r^{-1}),\qquad (G(r)J)^2=rI,
+ \tag{DAS16}
+\]
+かつ$G(r)J$のtraceは零である。
+対角成分の単冪は恒等元のみで、他成分のtraceは四次元単冪のtrace四と異なる。
+従って全域で非自明単冪はなく、恒等元の中央化群は表示した全Autである。
+
+具体的に
+\[
+                         (n,t)=(7/2,3)
+ \tag{DAS17}
+\]
+は$\mathcal C$に入る。
+残る枝の$(h,t)=(2,3)$は全七ノルム開に入り、$J$により$h=1/2$もASとなる。
+$h=1$の全十二ノルムと全分母も同じ有理閉値で単元である。
+元の全$1665$源から新しく取った$1132/471/330$minorは、$1009$進で
+\[
+                            481,650,716
+ \tag{DAS18}
+\]
+となり、元網羅開に入る。
+$h=2$の四次式は同じplaceで既約四次となり、明示Rabin等式により分離している。
+$h=1$の二次塔もエタールで、三平面は既証の全閉六minorにより交わらないので、十二点は相異なる。
+$h=1$の元頂座標の$(0,1)$成分の$J$とのwedgeのノルムも同placeの両Gaussian符号で単元である。
+残る二標識根は$J$で交換されるから、全十二点に$J$固定点はない。
+従って(DAS17)では各中山符号に正確に六同型類、全Autは$\mathbb G_m$で、非自明単冪はない。
+
+検証器は\path{code/verify_first_I_diagonal_indexed_closed_AS_classification.py}と
+\path{code/verify_first_I_diagonal_closed_reflection_and_iso_group.py}である。
+前者は元全テンソル、正候補の全必要核積、内在的対合、全七実ノルムと全35分母を再生し、
+さらに$1009^4$元の明示既約四次体で、元apolar代数の全乗法・結合則・二次性・Frobenius対合と十一全次数コロンを独立に確認する。
+実際には対合のtrace零も厳密に成り立つため、この独立検証には四周期を使える。
+上の二pencilによる十分性の証明はそのtrace条件を必要としない。
+後者は全閉反射と全生成元群を元の全成分で再生する。
+本節の開集合の補集合、他射影形式、全半単純中山の接合と研究全体の完全分類は、
+本節の局所結果だけでは結論せず、後続の各被覆・分類定理を用いる。

@@ -1,0 +1,122 @@
+\section{両純四次を持つ符号二平面の非退化純因子と奇階数四の完結}
+\label{sec:direct344-both-pure-nondegenerate-factor}
+
+\begin{theorem}\label{thm:direct344-both-pure-nondegenerate-factor}
+正負二次元の中山固有平面 $U,V$ に両純四次があるとする。奇二次関係が四次元で、純 $U$ 反巡回項の対称因子が可逆な全対象は
+下記の二形式 $K,L$、二対称形式 $X,Y$ と判定表 (NP3) で分類される。表は全特殊値を含み、許容条件は六関係の二次PBW表示または
+定理\ref{thm:cy-complete}の有限な存在条件である。通常同型と全次数付き自己同型群は (NP4) で決まり、非自明な単冪持上げはない。
+定理\ref{thm:direct341-one-complement-two-planes}、\ref{thm:direct343-pure-square-pencil}と合わせ、両純四次・奇階数四が全て決まる。
+\end{theorem}
+
+\begin{proof}
+$U$ の純成分を $J\odot P$、$P=xy+yx=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$、
+$J=xy-yx$ と規格化する。偶関係を $J+L,P+K$、すなわち
+$xy=p=-(K+L)/2,\ yx=q=-(K-L)/2$ とする。独立な $K,L$ の $K\odot L$ が巡回であり、
+$UVUV$ の係数は引き続き $X\otimes J+J\otimes Y$ である。以下
+\[
+ X=\begin{pmatrix}u&t\\t&v\end{pmatrix},\quad
+ Y=\begin{pmatrix}z&h\\h&w\end{pmatrix},\quad
+ Q=X\otimes J+J\otimes Y,\quad R=-X\otimes J+J\otimes Y,\quad C=J\otimes K-P\otimes L.
+\]
+$z,w$ は行列成分として用い、$V$ の文字を同じ箇所では $e,f$ と書く。
+符号巡回により実際の奇平坦化は順序 $(UV,VU)$ で
+\[
+       F=\begin{pmatrix}Q&C\\-C^{\mathsf T}&R\end{pmatrix}.              \tag{NP1}
+\]
+全候補に $\operatorname{rank}F=4$ を課す。偶階数は二であり、両純成分だけでも両平面の一次収縮は退化しない。
+
+巡回な $K\odot L$ は同時転置で固定される。独立二因子の直線を転置が保存すると両方対称となり、
+行列式二次形式の極化で直交する。両方特異なら二次曲線内に直線が入るので不可能である。両方可逆の場合、$K=I$ の下で $L$ は跡零で相異なる固有値を持ち、
+直交固有基底で対角化できる。一方だけ特異ならその平方線と直交性から接線鉛筆になる。
+転置が二直線を交換すると $K=S+bJ,\ L\parallel K^{\mathsf T}$、$b\ne0$、$\det S=b^2$ である
+（定理\ref{thm:direct341-one-complement-two-planes}の証明）。従って同時合同で次の四行に尽きる。
+$D=\operatorname{diag}(1,-1), Z=\operatorname{diag}(1,0)$ として
+\[
+ (K,L)=(I,aD),\quad (P,Z),\quad (Z,P),\quad (I+J,a(I-J)),\qquad a\ne0.      \tag{NP2}
+\]
+全て $d=\det(K+L)=\det(K-L)$ を満たす。
+
+\paragraph{六つの逆順対による判定}
+$d\ne0$ で $v=0$ とする。順序を $(xV,Vx,yV,Vy)$ として $F$ を $\left(\begin{smallmatrix}F_x&N\\-N^{\mathsf T}&0\end{smallmatrix}\right)$ と書く。
+$N$ の右上・左下の $2\times2$ 小ブロックは $K-L,(K+L)^{\mathsf T}$ で可逆である。
+全階数が四だから $N$ は階数二で、$\operatorname{im} N,\operatorname{im} N^{\mathsf T}$ はそれぞれ両射影が同型のグラフである。
+従って混合関係は $Vx$ を $xV$ に、$yV$ を $Vy$ と $xV,Vx$ の項に移す四規則を与える。
+$p$ は可逆な二形式なので、$V$ の基底 $e,f$ を $p_{ff}=0,\ p_{fe}\ne0$ と取れる。実際、二次式が恒等的に零でも任意の直線が等方で、可逆性が非対角係数を保証する。
+$xy=p$ で $fe$ を、$yx=q$ で $yx$ を移す。文字数、重み $(1,2,2,3)$、文字順 $x<e<f<y$ の辞書順で比較すると、
+六つの左辺はちょうど全逆順対であり、規則は全て減少する。
+純項を含む元トップの独立な四つの一次収縮は三次関係挿入の共通部分にあるから、三次商次元は少なくとも $64-48+4=20$ である。
+一方三次正規単項式は二十個である。従って長さ三の全重複の二簡約が一致する。二次規則には他の最小重複がないので二次PBW基底を得る。
+Hilbert級数とKoszul性により双対の次元は $1,4,6,4,1$ で、元トップの階数 $4,6,4$ から双対はFrobeniusである。
+$u=0$ なら二つの $U$ 文字を交換した同じ証明が使える。以下この判定を「PBW」と記す。
+この議論は平面を交換しても、外側二文字の積が独立な可逆二形式、片側の対角混合ブロックが零なら同様である。
+
+\paragraph{存在条件表}
+$uv\ne0$ かつ $d\ne0$ の場合と $d=0$ の場合を合わせ、全表は
+\[
+\begin{array}{c|c|c|c}
+(K,L)& d\ne0,\ uv=0&d\ne0,\ uv\ne0&d=0\\\hline
+(I,aD)&\text{PBW}&\text{Klein判定}&uv\ne0\text{ はKlein判定、他は排除}\\
+(P,Z)&\text{PBW}&\text{一補文字PBW}&\text{該当なし}\\
+(Z,P)&\text{PBW}&\text{Klein判定}&\text{該当なし}\\
+(I+J,a(I-J))&\text{PBW}&\text{逆向きPBW}&\text{排除}
+\end{array}                                                               \tag{NP3}
+\]
+Klein判定は以下の指定作用で元六関係を符号変換し、定理\ref{thm:cy-complete}の全表を一度適用する操作である。
+
+$\Delta=\det X-\det Y,\ T=J\otimes J$ とすると
+$QT RT=\Delta I$ および $\det Q=\det R=\Delta^2$ である。$d\ne0$ なら $C$ は可逆である。
+階数四で $C$ が可逆なら、例えば上半分の四列を $C$ で消去することで $Q,R$ も可逆になり、
+Schur条件は $\Delta R+C^{\mathsf T}TRTC=0$ となる。その $(1,2),(3,4)$ 成分は $-u(\Delta+d),-v(\Delta+d)$ である。
+以下 $uv\ne0$ では $\Delta=-d$ を代入する。
+\begin{itemize}
+\item $(I,aD)$ は $d=1-a^2$ で、残る式に $d(w-z)=0$ と $-2(a+1)(h+at)=0$ がある。従って $w=z$。
+$U$ では $x\mapsto c y,y\mapsto c^{-1}x$ を $c^2=v/u$ で取り、$V$ では $e,f$ を交換する。両作用を合わせた対合 $\tau$ は
+$P,K$ を固定し $J,L$ の符号を変え、$X,Y$ はそれぞれ保存する。行列 $J$ の符号も両平面で反転するので全トップに $-1$ で作用する。
+定理\ref{thm:direct342-multigraded-cocycle-descent}の $\nu,\tau$ に対する $C_2^2$ コサイクルで真のCY判定となる。
+\item $(Z,P)$ では残る式から $w=-2t,\ h=0$ となる。$V$ の作用を $\operatorname{diag}(1,-1)$ に取れば $K,Y$ を固定し $L$ の符号を変えるので、同じ対合が使える。
+\item $(P,Z)$ では $w=0,\ z=t$ となる。全トップ中の $f$ は高々一つである。$fU$ 側対角が零であり、$UUef$ の係数は可逆な $J$ である。
+従って先の $N$ の階数二と両グラフの議論を $e,f$ に適用できる。重みを $x,y$ で二、$e$ で一、$f$ で四、文字順を $x<y<e<f$ とする。
+混合規則は $eU$ を $Ue$、$fU$ を $Uf$ と $eU,Ue$ の項に移す。$J+e^2$ で $yx$ を、$P+ef+fe$ で $fe$ を移す。
+六つの逆順対と三次次元の同じ議論により全係数で二次PBWとなる。
+\item 非対称行では $d=2(1+a^2)$ で、Schur式の $(1,3),(1,4),(2,3),(2,4)$ 成分は $(z,h,w,t)$ の斉次一次系で、
+行列式は $-256a^2(1+a^2)^3$ である。従って $Y=0,t=0$。
+$V$ の等方基底で $K=Aef+Bfe,\ L=a(Bef+Afe)$、$A,B\ne0,\ A^2=-B^2$ である。
+従って二偶関係を $ef,fe$ について解くと、$J,P$ の二一次結合となる。それらの行列式が零になるのは
+$B^2=a^2 A^2$ または $A^2=a^2B^2$ のときに限り、いずれも $a^2=-1$ に相当する。
+ゆえに $d\ne0$ で両者可逆である。$Y=0$ により $ff$ 側の全混合ブロックが零なので、平面を逆にした最初のPBW判定が適用される。
+\end{itemize}
+
+\paragraph{特異な交差行列}
+対称行では二固有線を交換して $a=1$ としてよい。
+(NP1)の六次Pfaffianに、非零定数倍を除いて $(h+t)^2,\ uv-z^2,\ uv-w^2,\ u(z-w),\ v(z-w)$ がある。
+従って $h=-t,\ z=w,\ uv=z^2$ である。$uv\ne0$ なら先の対合をそのまま使う。
+$uv=0$ なら $z=w=0$ で、$U,V$ をそれぞれ同時に座標交換して $v=0$ としてよい。
+$(xV,Vx,yV,Vy)$ 順で $F_y=0$、$N$ の第零・三行および第一・二列が零である（添字零始まり）。
+従って $x=0$ とした関係の混合像は $ye,fy$ の包に入り、偶関係は $e^2,f^2$ となる。
+よって $k\langle y,e,f\rangle/(e^2,f^2,ye,fy)$ がさらに商となる。この単項式代数では
+$y$ と $yfe$ の全連接が相異なる非零語なので指数成長する。
+
+非対称行は $a^2=-1$ である。$U$ の交換および $V$ の等方基底の倍率で、$K=i ef+fe,\ L=i ef-fe$ と取れる。
+六次Pfaffianには、符号を除き $(h\pm t)\Delta,(h\pm t)(\Delta-4i)$ が含まれる。
+さらに $iuv+wz,-iuv+wz,uz,vw$ も非零定数倍を除いて含まれる。よって
+$h=t=0,\ uv=wz=uz=vw=0$ であり、$v=z=0$ または $u=w=0$ となる。
+前者では $F_y=0$、$N$ の第二・四行だけが非零で両行は独立であり、その像は $xf,fx$ の両方を含む。
+後者では $F_x=0$ で $N^{\mathsf T}$ の像が $ye,ey$ の両方を含む。
+二方向とも関係に入る二文字を交互に並べればどの長さでも二次双対のその次数の双対に非零元が残る。
+従ってKoszul AS四次元にはならない。検証器は元の符号巡回、Schur成分、Pfaffianと上記の行列零位置を記号的に照合する。
+
+\paragraph{通常同型、全群}
+$U$ の純因子から $x,y$ の順序なし二直線が内在的に決まる。
+$S$ をこの二直線のモノミアル変換とし、$SPS^{\mathsf T}=mP,\ \det S=\epsilon m$ と置く。$\epsilon$ は交換時に $-1$、それ以外では一である。
+$B\in\GL(V)$ として必要十分な比較は
+\[
+ K'=m^{-1}BKB^{\mathsf T},\quad L'=\epsilon m^{-1}BLB^{\mathsf T},\quad
+ X'={\det B\over\epsilon m^2}SXS^{\mathsf T},\quad Y'=m^{-1}BYB^{\mathsf T}.          \tag{NP4}
+\]
+純 $U$ 項の倍率は $\epsilon m^2$ であり、$UUVV,UVUV$ を比較すればこの全式が得られる。
+逆に式は全トップを運ぶ。従って同一点での (NP4) の全解が全群であり、異なる行も同式で比較できる。
+固定点で $B/\sqrt m$ は、対称な二形式のうち可逆なものを符号まで保つ。
+非対称行でも $K$ の可逆な対称部分を保つ。従ってその作用は二つの等方直線を置換し、対角トーラスの正規化群に入る。
+$U$ の作用もモノミアルなので非自明な単冪はない。比較式を具体的に解くときは両平面の二直線の置換を有限列挙し、
+残る対角倍率の単項式等式を解けばよい。
+\end{proof}

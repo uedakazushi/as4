@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+"""Fixed h-zero A=+/-1 AS exclusion and global h-zero s-r² unit."""
+import argparse,hashlib,json,resource,signal,time
+from first_I_reflected_regular_points import ROOT,archive
+from fixed_certificate_archive import write_new_archive
+from verify_first_I_diagonal_remaining_finite_pairing_obstruction import clean
+from verify_first_I_diagonal_qplus_h_zero_reference_Z_constant_unit import compute as compute239,CERT as BASE239
+from first_I_diagonal_qplus_h_zero_A_pm_one_exclusion import BASE238,INPUT,closed_A_pm_one_original_all15,original_true_X_cubic_source,sixteen_positive_unit_and_global_s_minus_r_squared
+CERT='certificates/first_I_diagonal_qplus_h_zero_closed_A_pm_one_s_equals_r_squared_all_AS_empty_all15_original_true_X_sixteen_QQ_cubic_unit_weights_global_s_minus_r_squared_unit.json.gz'
+HELPERS=['first_I_diagonal_qplus_h_zero_A_pm_one_exclusion','verify_first_I_diagonal_qplus_h_zero_reference_Z_constant_unit','first_I_diagonal_qplus_h_zero_reference_Z_constant_unit','first_I_diagonal_qplus_h_zero_r_equals_s_and_monic_n','first_I_diagonal_qplus_r1_h0_finite_two_phase','first_I_diagonal_A_zero_V_zero_global_two_annihilators','first_I_diagonal_h_u_split_quadric_frame']
+
+
+def compute():
+ st=time.monotonic();resource.setrlimit(resource.RLIMIT_AS,(2*1024**3,2*1024**3));previous=compute239();assert previous==archive(BASE239),'fresh239 WHOLE differs from fixed global E ASunit/Zinverse source';fixed=archive(INPUT);source=closed_A_pm_one_original_all15(previous);cubics=original_true_X_cubic_source(source,fixed);unit=sixteen_positive_unit_and_global_s_minus_r_squared(source,cubics,fixed);assert unit['all_closed_original_h_zero_s_equals_r_squared_AS_empty'];assert time.monotonic()-st<600;signal.alarm(0);pins=[BASE239,BASE238,INPUT]+['code/'+h+'.py'for h in HELPERS]
+ out={'status':'QPLUS_ENTIRE_H_ZERO_CLOSED_A_PM_ONE_S_EQUALS_R_SQUARED_ALL_ORIGINAL_AS_EMPTY_ALL15_TRUE_X_CUBICS_SIXTEEN_QQ_POSITIVE_UNIT_WEIGHTS_GLOBAL_H_ZERO_S_MINUS_R_SQUARED_UNIT_COMPLETE','scope':'OriginalFirstI diagonal mainPunitAS,n!=-1,0,1,3,regularu,D1/Aunit,actualkappa=i*k,f=k²+2k-1allconjugates. Wholeh0withH/r-s/Z/EASunits234/236/238/239. PhysicalclosedA=±1equivalenttos=r², originalu=±rretained. AllclosedASempty=>s-r²andA±1ASunitsonh0ONLY. NOTentireh0empty/generalhunit/ASsufficiency/fullAS4.','fresh239_whole_reference_constant_E_unit_and_explicit_Z_inverse_sha256':hashlib.sha256(json.dumps(previous,sort_keys=True,separators=(',',':')).encode()).hexdigest(),'fresh_closed_A_pm_one_all15_original_graphs_and_all75_positive_X_unit_pivots':source,'fresh_original_common_cubic_true_X_actions_all84_and_all112_column_backmaps':cubics,'fresh_sixteen_full_QQ_all4_positive_original_cubic_unit_identities':unit,'all_closed_original_h_zero_A_pm_one_AS_empty':True,'s_minus_r_squared_is_AS_unit_on_entire_original_qplus_h_zero_AS_domain':True,'s_minus_r_squared_AS_unit_NOT_claimed_outside_h_zero':True,'resource_controls':'Eachstage120s/whole600s/2GiB/1mproducts/actualvariables100/physical2ds+dr+dl<=100anddr+dl<=100/40000bit/100ktermsincludingphasecoefficientrowtotal/2Mconstantcells. Actuals=r²monomialcollisionsSUMMEDandall150graphmapsnative. Sourcek1timesliteralWk1keptfullactualk²throughall4fcorrections. TRUEphaseXaction, commonHOMOGENEOUScubicbasisbyb*quadraticrows. Noκstoragealias/unknownminororNorminverse. FixedliteralweightsnoGF/CRT/LLL/solver. Discoveryboundn/ell2/r64, actualcanonicalr8; source228x192QQ[r]/792072cells; finite41primes1230bits982coeff/78.566s followednative68products948bit1.662s; primesLLLaloneNOASinference.','remaining':'Wholeh0ASsupport/exclusion/recognition stillOPEN. Newh0s-r²unithelpsinverseellgraphonreferenceinverse-phase-n-leading-zero branch. Generalh/h!=0/qplus/otherintrinsicratios/normalizationboundaries/fullcoverage/ASsufficiency/Koszulity/isomorphisms/otherforms/fullAS4OPEN. Old341requiredcommandsretainedwithfiveoldbroadresourcefailuresdocumented; not342fullPASS.','pinned_inputs':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest()for p in pins}}
+ print('PASS_QPLUS_H_ZERO_CLOSED_A_PM_ONE_ALL_AS_EMPTY_SIXTEEN_QQ_TRUE_X_CUBIC_UNIT_GLOBAL_S_MINUS_R_SQUARED_UNIT',time.monotonic()-st,flush=True);return json.loads(json.dumps(clean(out)))
+
+
+if __name__=='__main__':
+ ap=argparse.ArgumentParser();ap.add_argument('--generate',action='store_true');args=ap.parse_args();out=compute()
+ if args.generate:write_new_archive(ROOT/CERT,out)
+ else:assert out==archive(CERT),'closed A±1/h0 ASempty/s-r² ASunit fixed certificate mismatch'

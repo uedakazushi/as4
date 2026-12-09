@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "Five independent quadrics in four variables with a rank-five quadratic relation have exactly one quadratic relation, up to scalar.",
+  "identities": {
+    "two_rank_three_relations_sum_rank": 4,
+    "pencil_t3_coefficient": "det(A3_nonzero_block)*det(D2)",
+    "rank_zero_lower_block_forced_relation_rank": 4,
+    "rank_one_lower_block_forced_second_relation_rank": 3,
+    "last_sum_rank": 4
+  },
+  "proof_dependencies": [
+    "The sixteen rank-four marked projection classification excludes coexistence of ranks four and five.",
+    "Rank-three relations have image Sym²(L) for a two-plane L, by UFD.",
+    "Polynomial pencil root existence and the two UFD cases are proved in the text."
+  ],
+  "limitations": [
+    "Does not classify five-dimensional systems with a unique rank-five relation.",
+    "No additional AS existence or regularity conclusion.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

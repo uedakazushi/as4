@@ -1,0 +1,2 @@
+< "work/299_secant_data.sing";
+ideal J=I,u10-1;ideal G=std(J);print("GB");print(G);print("H");print(reduce(H,G));write("work/299_secant_u10one_gb.txt",G);quit;

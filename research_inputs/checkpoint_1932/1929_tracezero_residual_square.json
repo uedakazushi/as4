@@ -1,0 +1,15 @@
+{
+  "case": "tracezero_residual_square",
+  "singular_version": "4.4.1",
+  "script_sha256": "816a71f2985797d020bc3d2e99a86cdc71fff7862876952afc4536f1406f69ef",
+  "script": "certificates/scalar_quarter_Kronecker_samples_discovery/tracezero_residual_square.sing",
+  "computed_unit": false,
+  "GB": "\nv6+3*v7-2*v9,\nv5-2*v10,\n2*v1-v4-2*v8,\nv10,\nv7-v9,\nv3+4*v7-2*v9,\n4*v0*v8^3*h-8*v8^3*v11*h+v4,\nv4^2+4*v8^2,\nv0*v4*v8*h-2*v4*v8*v11*h-1,\n4*v4*v8*v9^2*h+v0-2*v11,\nv0^2+4*v9^2-4*v0*v11+4*v11^2,\n16*v8^3*v9^2*h-v0*v4+2*v4*v11\n",
+  "primitive_quartic_count": 490,
+  "unit": false,
+  "substitutions": {},
+  "necessary_targets": [],
+  "name": "tracezero_residual_square",
+  "extra": "a**2 + c*d",
+  "kernel_dimension": 12
+}

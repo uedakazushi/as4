@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "scope": "All Fermat-net graphs with exactly one of A,B,C nonzero,arbitrary D,E,F.",
+  "conclusion": "No scalar +/-i,c0 AS-regular objects.",
+  "normalization": "Permutation moves the active mixed coefficient to A;torus makes A=1. Six finite DEF supports with1/2active plus curve A=D=E=1,F=x!=0 cover all mixed cases;DEF0 is the earlier ABC block.",
+  "finite_strict_QQ_unit_charts": [
+    {
+      "case": "finite_001",
+      "singular_version": "4.4.1",
+      "script_sha256": "9d0d4828cf3b585c6821c7973782ac2b738a48f24f16de15f5c13f3b44f68738",
+      "script": "certificates/scalar_quarter_onepoint_fermat_one_mixed_excluded/finite_001.sing",
+      "primitive_quartic_count": 324,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": [],
+      "DEF_support": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "case": "finite_010",
+      "singular_version": "4.4.1",
+      "script_sha256": "bf15546622930d7c16e04bacef09fc02c14eca5d1fd7210c76b4da8dd923e223",
+      "script": "certificates/scalar_quarter_onepoint_fermat_one_mixed_excluded/finite_010.sing",
+      "primitive_quartic_count": 491,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": [],
+      "DEF_support": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "case": "finite_011",
+      "singular_version": "4.4.1",
+      "script_sha256": "c585292acb74a623c9e8d5d6ae43f6eaa44af0d80d83d81c00341147848fa849",
+      "script": "certificates/scalar_quarter_onepoint_fermat_one_mixed_excluded/finite_011.sing",
+      "primitive_quartic_count": 493,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": [],
+      "DEF_support": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "finite_100",
+      "singular_version": "4.4.1",
+      "script_sha256": "6757adcfef34ebd3fef294b21992f339ad51ca275f6b4a4c644d48ec986aa096",
+      "script": "certificates/scalar_quarter_onepoint_fermat_one_mixed_excluded/finite_100.sing",
+      "primitive_quartic_count": 324,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": [],
+      "DEF_support": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "finite_101",
+      "singular_version": "4.4.1",
+      "script_sha256": "d20ce63b47fbd5edb07f030d115fcf835690dff0bca823dd9298a119738252b8",
+      "script": "certificates/scalar_quarter_onepoint_fermat_one_mixed_excluded/finite_101.sing",
+      "primitive_quartic_count": 423,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": [],
+      "DEF_support": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "case": "finite_110",
+      "singular_version": "4.4.1",
+      "script_sha256": "dfe066131ca6c9819e8e6ca5e7183a9fd3b3ce2002efc761ee1a429aa61d1303",
+      "script": "certificates/scalar_quarter_onepoint_fermat_one_mixed_excluded/finite_110.sing",
+      "primitive_quartic_count": 493,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": [],
+      "DEF_support": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "whole_parameter_curve_strict_QQ_unit": {
+    "case": "whole_curve",
+    "singular_version": "4.4.1",
+    "script_sha256": "ceffc03ed4b87915d9de7fca618155eb5e3a54cc2d43f618aa1a4c4baaa651cd",
+    "script": "certificates/scalar_quarter_onepoint_fermat_one_mixed_excluded/whole_curve.sing"
+  },
+  "uniform_curve_kernel_dimension": 9,
+  "uniform_curve_constraint_rank": 57,
+  "allowed_curve_units": [
+    "x"
+  ],
+  "curve_rank_six_constraints": "15 raw bordered8Pfaffians+h*x*SSnum-1 in QQ[v0..v8,x,h],globalunit;no exceptional parameter values omitted.",
+  "dependency_certificate": "certificates/scalar_quarter_onepoint_fermat_graph_blocks_excluded_certificate.json",
+  "dependency_sha256": "b407a0f513d97f570e229283fab49c1b3f4c3a42b7c004e39a7f9878045d8e78",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Two or three mixed ABC coefficients active,other one-point projections and global classification remain open."
+  ]
+}

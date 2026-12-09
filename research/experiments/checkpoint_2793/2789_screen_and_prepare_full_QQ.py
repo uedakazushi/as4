@@ -1,0 +1,13 @@
+from pathlib import Path
+import json,sympy as s
+from flint import fmpq_mat
+p=json.loads(Path('work/2711_closed_fiber_quadratic_proposals.json').read_text());v=s.symbols('v0:12');t=s.Symbol('t');u=json.loads(Path('work/2788_actual_closed_chart_linear_coordinates.json').read_text())['u_t'];values={vv:s.sympify(co,locals={'t':t})for vv,co in zip(v,u)};quad=s.Poly(t*t-2*t+4,t,domain=s.QQ);polys=[s.Poly(s.sympify(q.replace('^','**'),locals={str(x):x for x in v}),*v,domain=s.QQ)for q in p['quadrics']];assert len(polys)==67
+bad=[]
+for j,q in enumerate(polys):
+ rem=s.Poly(q.as_expr().subs(values,simultaneous=True),t,domain=s.QQ).rem(quad)
+ if not rem.is_zero:bad.append([j,str(rem.as_expr())])
+mon=[v[i]*v[j]for i in range(11)for j in range(i,11)];matrix=fmpq_mat([[str(q.coeff_monomial(m))for m in mon]for q in polys]);rank=matrix.rank();print('ALL67_KNOWN_AS_POINT_CHECK',bad,'ZERO_U11_QUADRIC_RANK',rank,flush=True);assert not bad
+Path('work/2789_quadrics_known_point_screen.json').write_text(json.dumps({'status':'EXACT_QQ_SCREEN_OF_CANDIDATE_PROPOSALS_ONLY','known_AS_counterexamples':bad,'zero_u11_quadratic_coefficient_rank':rank,'necessity':'Not yet proved for all67; long original QQ identity replay next.'},indent=2)+'\n')
+src=Path('work/2713_closed_fiber_all_quadratic_QQ.py').read_text();src=src.replace('import sys,json,time,itertools','import sys,json,time,itertools,gzip');src=src.replace("X=AA.solve(BB,algorithm='dixon')","print('ALL67_EXACT_DIXON_START',rank,len(proposals),time.monotonic()-start,flush=True);X=AA.solve(BB,algorithm='dixon');print('ALL67_EXACT_DIXON_DONE',time.monotonic()-start,flush=True)")
+src=src.replace('assert answer==P*q;witnesses.append(terms);print(',"assert answer==P*q;witnesses.append(terms)\n  with gzip.open('work/2789_all67_verified_witnesses.jsonl.gz','ab',compresslevel=3)as stream:stream.write((json.dumps({'index':j,'target':str(q),'witness':terms},separators=(',',':'))+'\\n').encode())\n  Path('work/2789_verified_progress.json').write_text(json.dumps({'verified':j+1,'total':len(proposals),'seconds':time.monotonic()-start})+'\\n')\n  print(")
+a=src.index("Path('work/2713_closed_fiber_all_quadratic_QQ.json')");src=src[:a]+"Path('work/2789_all67_metadata.json').write_text(json.dumps({'status':'PASS67_ORIGINAL_QQ_QUADRATIC_IDENTITIES_AT_FIXED_X1_Y1_ONLY','source_descriptors':descriptors,'quadratic_targets':[str(q)for q in proposals],'witness_stream':'work/2789_all67_verified_witnesses.jsonl.gz','seconds':time.monotonic()-start},separators=(',',':'))+'\\n')\nprint('ALL67_ORIGINAL_QQ_IDENTITIES_PASS',time.monotonic()-start,flush=True)\n";Path('work/2789_all67_original_QQ_identities.py').write_text(src)

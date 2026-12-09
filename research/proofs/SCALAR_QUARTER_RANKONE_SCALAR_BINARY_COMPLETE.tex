@@ -1,0 +1,124 @@
+\section{スカラー二変数型の全正則代数と全同型}
+\label{sec:quarter-rankone-scalar-binary}
+九型のうち $\mathrm S_0$ を全分類する。
+$(a,b,c,d)\mapsto((a+b)/2,(a-b)/(2i),(c+d)/2,(c-d)/(2i))$ によって、
+その射影は
+\[
+ U_{\mathrm S}=\langle a^2,b^2,ac,bd,ad-bc,cd\rangle
+ \tag{QSC1}
+\]
+に移る。以下ではこの有理係数の座標を使う。
+\begin{theorem}
+スカラー中山 $+i$、零交換子層で(QSC1)の全射影軌道に属する正則代数は、
+次の $\mathcal S_q$、$q\in k^*$ に尽くされる：
+\[
+ \begin{gathered}
+ a^2+\frac{iq}{2}(cd-dc)=0,\qquad
+ b^2-\frac{iq^2}{2}(cd-dc)=0,\\
+ ca+\frac{i}{q}bd=0,\qquad db+iqac=0,\\
+ ad-bc+i da-i cb+ac+q^{-1}bd=0,\\
+ cd+dc+\frac{2i}{q}(ab-ba)=0.
+ \end{gathered}\tag{QSC2}
+\]
+全 $q\ne0$ でKoszul AS正則、大域次元四、Hilbert級数 $(1-t)^{-4}$ である。
+全通常同型の存在条件は正確に $q'=q$。
+$J:a\leftrightarrow b,c\leftrightarrow d$、
+$S_q=\operatorname{diag}(1,-q^{-1},i,-iq^{-1})J$ と置くと、
+全次数付き自己同型は
+\[
+ \{sS_q^j:s\in k^*,\ j=0,1,2,3\}.
+ \tag{QSC3}
+\]
+この群は全値で $\mathbb G_m\times C_4$、四連結成分であり、追加の例外値はない。
+中山 $-i$ は係数の $i$ を $-i$ に置き換えて得られ、異符号の両族は同型でない。
+\end{theorem}
+\begin{proof}[全候補の帰着]
+元の全巡回式と独立な左巡回式の核は十二次元である。
+交代行列の上三角を辞書式に並べた自由行は
+$1,2,3,4,10,12,13,14,20,21,23,31$ で、座標を $v_0,\ldots,v_{11}$ とする。
+全原始有理四次Pfaffianと対称Pfaffian $P$ の可逆化から、厳密有理計算で
+\[
+ \begin{gathered}
+ v_1=v_3=v_4=v_7=v_8=v_9=0,\qquad P=2v_0v_6v_{11},\\
+ v_6v_{10}=v_2v_{11},\quad v_5v_{10}^2=v_0v_{11}^2,\quad
+ v_2^2v_5=v_0v_6^2
+ \end{gathered}\tag{QSC4}
+\]
+を得る。元の全式と全必要条件を全スカラー列で検査した。
+$P\ne0$ だから $v_0,v_6,v_{11}\ne0$、第二の積等式から $v_5,v_{10}\ne0$、
+最初の積等式から $v_2\ne0$ となる。
+従って全候補は四つの非零係数
+\[
+ A=v_0,\quad B=v_6,\quad C=v_{11},\quad D=v_2,
+ \qquad v_{10}=DC/B,\quad v_5=AB^2/D^2
+ \tag{QSC5}
+\]
+で記述され、境界の零係数を取り落としていない。
+射影を保存するトーラスは
+$\operatorname{diag}(\alpha,\beta,\mu\alpha,\mu\beta)$ である。
+$A,D,C$ の文字行列は
+\[
+ \begin{pmatrix}4&0&1\\3&1&1\\1&3&3\end{pmatrix},\qquad\det=8.
+\]
+基礎体の代数閉性からこの単項式写像は全射であり、$A=D=C=1$ とできる。
+トーラス不変量 $q=D^3/(A^2B)$ を使うと
+\[
+ v_0=v_2=v_{11}=1,\quad v_6=q^{-1},\quad
+ v_5=q^{-2},\quad v_{10}=q
+ \tag{QSC6}
+\]
+となる。元の全十六行の関係空間は(QSC2)と一致する。
+六関係を対称化して得る基底変更の行列式は一定の $4(1+i)$ であるため、
+全 $q\ne0$ で同じ六次元関係空間を与える。
+\end{proof}
+\begin{proof}[全パラメータの正則性]
+(QSC6)を元の完全核へ戻した四次トップは指定の捩れ巡回恒等式を満たす。
+対称ブロックPfaffianは $2/q$ であり、元の中間行列の階数が正確に六であることを
+関係行列による全係数の因子分解で確認した。
+有限アポーラル代数の平坦化階数は全 $q\ne0$ で $1,4,6,4,1$。
+ビット $a,b,c,d$ に対応する左イデアルのマスクで、次の八イデアルのKoszul filtrationを用いる：
+\[
+ \begin{array}{c|c|c|c}
+ \text{マスク}&\text{一つ小さいマスク}&\text{加える元}&\text{colonマスク}\\ \hline
+ 4&0&c&4\\6&4&b&12\\7&6&a&11\\8&0&d&8\\
+ 9&8&a&12\\11&9&b&7\\12&4&d&9\\15&7&d&15
+ \end{array}\tag{QSC7}
+\]
+全次数の元の積行列とcolonの包含・次元を、$\mathbb Q(i)[q,q^{-1}]$ 上で検査した。
+全逆行列と全階数小行列式のノルムに現れる非定数因子は $q$ だけである。
+従って根の単位や他の有限値を除外していない。
+巡回アポーラル代数のFrobenius性とこのfiltrationにより、双対は二次かつKoszul。
+その二次双対は(QSC2)であり、有限Frobenius双対の判定からAS四次元正則性と所要のHilbert級数が従う。
+有限個のHilbert標本や元の生成元の二次PBW性を仮定していない。
+\end{proof}
+\begin{proof}[全正規化群と全同型・全自己同型]
+基点は $P_c,P_d$ の二被約点で、$S=\langle a,b\rangle$ は内在的である。
+$U_{\mathrm S}\cap\operatorname{Sym}^2S=\langle a^2,b^2\rangle$ の平方方向は正確に二つの軸なので、
+$S$ の作用は単項式行列となる。
+二基点を固定し両軸も固定する場合、
+$a'=\alpha a,b'=\beta b,c'=Cc+\ell a+mb,d'=Dd+na+ob$ と書く。
+$ac,bd$ の像から $m=n=0$。
+$ad-bc$ の像から $\alpha D=\beta C,\alpha o=\beta\ell$、
+$cd$ の像から $D\ell+Co=0$ なので、標数零と可逆性により $o=\ell=0$ となる。
+軸または基点の一対だけを交換する場合は $ac$ の混合像が(QSC1)に入らず不可能。
+両方を交換する場合が $J$ であり、全正規化群はトーラスと $J$ に尽くされる。
+
+トーラスは $q=D^3/(A^2B)$ を保存する。
+$J$ は(QSC5)の $(A,B,C,D)$ を $(AB^2/D^2,-D,DC/B,-B)$ に移すので、やはり $q$ を保存する。
+正則代数の四次トップは一次元であるため、全同型がこの不変量を保存し、$q'=q$ が必要十分となる。
+通常同型の存在は既述の次数付き同型の存在への帰着を用いる。
+
+全六係数が非零なので、トーラスの射影的なトップ安定化条件は
+$\alpha=\beta,\mu^2=1$ である。
+$J$ の側の一安定化写像は $S_q$ で、元の全トップを $i/q^2$ 倍に移す。
+従って全安定化群は(QSC3)で尽くされる。
+$F=\operatorname{diag}(1,1,-1,-1)$ とすると $S_q^2=-q^{-1}F,S_q^4=q^{-2}I$。
+$\eta^2=q$ を選べば $\eta S_q$ は位数四で、その非自明な冪はスカラーでない。
+従って群は $\mathbb G_m\times C_4$ で、全値で四成分となる。
+\end{proof}
+\noindent
+検証器は \texttt{code/} 内の\\
+\texttt{verify\_scalar\_quarter\_rankone\_scalar\_binary\_complete.py}。
+全原始有理必要条件、全核・全関係、全八colonと全正規化群作用を証明書に保存した。
+後続節のJordan型分類と合わせた残余は $\mathrm D_0,\mathrm D_1$、
+他の射影配置と全体分類・独立監査である。

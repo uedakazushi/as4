@@ -1,0 +1,122 @@
+\clearpage
+\section{二重分裂追加型の対角交差・非分解零体積枝}
+\label{sec:cy-one-commutator-double-split-diagonal-nonisotropic}
+対角位置の二交差成分を持つ場合、実交換子は
+\[
+ b=s[a,b]+[a,c]+k[b,d]+t[c,d],\qquad k\ne0
+\]
+と書ける。$k$は全交差積の不変量であり、一般に1へ規格化できない。
+本節では$\gamma=0$、かつ$b$が非分解、すなわち$st-k\ne0$の場合を扱う。
+
+\begin{theorem}\label{thm:cy-double-split-diagonal-nonisotropic-complete}
+本節の全AS正則代数は、次の一変数族$D(s)$である。
+\[
+\begin{gathered}
+ s\ne0,i/4,\qquad k=-s^2+is/4,\qquad
+ \gamma=0,\quad x_9=s,\quad x_{10}=1,\quad x_{13}=k,\quad x_{14}=-s,\\
+ x_0=1/s,\quad x_2=1,\quad x_4=1/16,\quad x_5=s,\quad x_8=-k^2/s,
+ \qquad\text{他の }x_j=0.
+\end{gathered}
+\tag{DD1}
+\]
+全混合行列は(DE1)、関係空間は(DA2)で与える。
+全許容値でKoszul、四次元AS正則、CYであり、$D(s)\simeq D(s')$は$s=s'$と同値である。
+$E=\operatorname{diag}(-1,1,1,-1)$、
+\[
+ M=\begin{pmatrix}0&0&0&-1\\0&0&ik&0\\0&-i&0&0\\k&0&0&0\end{pmatrix}
+\]
+とすると、全次数付き自己同型はスカラー倍の$I,E,M,EM$で尽くされる。
+従って$\operatorname{Aut}_{\rm gr}D(s)\simeq\mathbb G_m\times C_4$である。
+\end{theorem}
+
+\begin{proof}
+全Schur行列を(DC2)の$Q$とする。直接の多項式恒等式
+\[
+ t^2Q_{00}+s^2Q_{55}-2stQ_{05}=-2\gamma st+4k(s+t)^2
+\tag{DD2}
+\]
+が成り立つ。また$s=0$なら$Q_{00}=4k$、$t=0$なら$Q_{55}=4k$である。
+従って$s,t\ne0$であり、$\gamma=0$では$t=-s$となる。
+非分解条件は$k+s^2\ne0$である。
+
+$t=-s,\gamma=0$を全式へ代入した次数逆辞書式Gr\"obner基底は112本となり、
+$(k+s^2)x_j=0$、$j=1,3,6,7$を含意する。
+よってこれら四係数は零である。その後の全式は
+\[
+\begin{gathered}
+ (k+s^2)(sx_0-1)=0,\quad (k+s^2)(k^2+sx_8)=0,\\
+ (x_5-s)((x_5-s)^2-1/16)=0,\quad
+ x_2(x_5-s)=x_4(x_5-s)=0,\\
+ x_2x_4+(x_5-s)^2=1/16
+\end{gathered}
+\tag{DD3}
+\]
+を含意する。最初の二式から$x_0=1/s$, $x_8=-k^2/s$を得る。
+$x_5=s\pm1/4$なら$x_2=x_4=0$となり、全式への代入は
+$2(k+s^2)^2/s=0$を強制するので矛盾する。
+従って$x_5=s$, $x_2x_4=1/16$である。
+残る全式は正確に
+\[
+ 16(k+s^2)^2+s^2=0
+\tag{DD4}
+\]
+と同値である。よって$k=-s^2+\epsilon is/4$、$\epsilon=\pm1$となる。
+残余変換$\operatorname{diag}(\lambda,1,1,\lambda)$により
+$x_2\mapsto\lambda^2x_2$, $x_4\mapsto\lambda^{-2}x_4$となるので、
+$x_2=1,x_4=1/16$とできる。全Schur式への代入により十分性も確認した。
+
+二符号の対応を明記する。$S$を二ブロック交換とし、
+\[
+ H=\operatorname{diag}\left(
+ \begin{pmatrix}0&4/k\\1&0\end{pmatrix},
+ \begin{pmatrix}0&1/k\\4&0\end{pmatrix}\right),\qquad
+ G=\operatorname{diag}(4i,-1,1,-4i)S
+\tag{DD5}
+\]
+と置く。両行列とも$(s,\epsilon)\mapsto(-s,-\epsilon)$を実現する。
+トップの規格化係数はそれぞれ$16/k^2$と$-16$である。
+従って$\epsilon=1$を選べ、$k\ne0$の条件は$s\ne i/4$となる。
+
+正規支持を保つ全群は、両ブロックとも対角または両方とも反対角である成分に、
+ブロック交換を加えた四成分からなる。
+対角成分では$x_{10}=1$の保存により$P=\operatorname{diag}(p,b)$、
+$Q=\operatorname{diag}(b,p)$となり、$x_2=1$の保存は$(p/b)^2=1$を与える。
+両反対角の成分とブロック交換の成分は、いずれも$s,\epsilon$を同時に反転する。
+その合成だけが正符号代表を保ち、$H^{-1}G=M$である。
+これで全同型条件と四自己同型成分を尽くした。
+さらに$M^2=kE$, $ME=EM$なので、$M/\sqrt{k}$は位数4で、
+その生成する群とスカラー群の交わりは自明である。
+各行列のトップ保存も直接検証しており、所要の直積表示が従う。
+
+正則性は有限Koszul filtrationによって全パラメータで証明する。
+係数環は$\mathbb Q(i)[s,s^{-1},(4s-i)^{-1}]$である。
+二次双対$E^!$の次元は$(1,4,6,4,1,0)$、積対の行列式は
+\[
+ \frac{i}{16s^2},\qquad-\frac1{256s^4},\qquad\frac{i}{16s^2}
+\]
+である。以下、右イデアルの生成元は双対生成元を表す。
+\[
+\begin{array}{c|c|c|c|c}
+ i&I_i&J&x&(J:x)\\\hline
+0&0&-&-&-\\
+1&\langle a\rangle E^!&I_0&a&I_1\\
+2&\langle b\rangle E^!&I_0&b&I_2\\
+3&\langle d\rangle E^!&I_0&d&I_3\\
+4&\langle a,b\rangle E^!&I_1&b&I_5\\
+5&\langle b,c\rangle E^!&I_2&c&I_6\\
+6&\langle c,d\rangle E^!&I_3&c&I_5\\
+7&\langle a,b,d\rangle E^!&I_4&d&I_8\\
+8&\langle b,c,d\rangle E^!&I_6&b&I_7\\
+9&E^!_+&I_8&a&I_9
+\end{array}
+\tag{DD6}
+\]
+全行で$I_i=J+xE^!$、一次元数の差1、colon包含と全次数のcolon次元等式を確認した。
+行簡約の全ピボットは上の環の単元である。
+補題\ref{lem:finite-right-koszul-filtration}により双対はKoszulであり、
+Frobenius性と全トップの巡回性から、(DD1)はAS正則CYで所要のHilbert級数を持つ。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_diagonal\_nonisotropic.py}は、
+全Schur恒等式、二消去、曲線の全規格化、十イデアル、全同型と自己同型群を厳密検証する。
+同じ零体積の分解境界は定理\ref{thm:cy-double-split-diagonal-decomposable-excluded}で排除する。

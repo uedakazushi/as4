@@ -1,0 +1,549 @@
+\documentclass[11pt,a4paper]{ltjsarticle}
+\input{common.tex}
+\title{四次元二次AS正則\texorpdfstring{$\ZZ$}{Z}-代数の周期性\\最小周期\texorpdfstring{$1,2,4$}{1,2,4}と非1周期的な平坦族}
+\author{}
+\date{2026年11月12日\quad 第2版\\\small 研究原稿：先行研究上の新規性と第三者査読は未確認}
+\begin{document}
+\maketitle
+\begin{abstract}
+標数零の代数閉体上で、四次元二次AS正則$\ZZ$-代数が常に1周期的であるという命題は偽である。
+全生成空間の次元を4、各行のHilbert級数を$(1-t)^{-4}$、単純加群の最小解消を14641型に固定しても反例が存在する。
+本稿は左右noetherianかつKoszulな二周期PBW族を明示し、ある非空開集合で最小周期が2であることを証明する。
+特殊点は通常の次数付きClifford代数に由来するため、1周期性は平坦変形で保存されず、一般に開条件でもない。
+さらに、標準14641型の有限線型解消と左右AS双対性から4周期性を導き、最小周期が4の明示例も構成する。
+後者の非2周期性は七点配置の共平面性の相違で示す。両例の正則性は二次PBW性とKoszul双対の完全対合で証明し、
+有限恒等式を有理数係数または$\QQ(\sqrt{-1})$上の再現可能なコードで検証する。
+\end{abstract}
+
+\section{問題、規約、主結果}\label{sec:intro}
+本稿では局所有限な正の連結$\ZZ$-代数$C$を考える。すなわち
+\[
+ C_{ii}=k,\qquad C_{ij}=0\ (j<i),\qquad C_{ij}C_{j\ell}\subset C_{i\ell}.
+\]
+同型は添字を保つ。$C(r)_{ij}=C_{i+r,j+r}$と置き、$C\simeq C(r)$であるとき$r$周期的という。
+通常の次数付き代数$B$に対し$\check B_{ij}=B_{j-i}$と置くと、$C\simeq\check B$と書けることは1周期性と同値である
+\cite[Lemma 2.20]{MN}。これは単にある表示の係数が同じという意味ではなく、各添字で独立な基底変換を許した後の同型条件である。
+
+$P_i=e_iC$、$S_i=P_i/(P_i)_{\ge i+1}$とする。本稿の\emph{標準14641型}は、左右のAS双対性と有限最小線型解消
+\begin{equation}\label{eq:res}
+0\longrightarrow P_{i+4}\longrightarrow P_{i+3}^{4}\longrightarrow P_{i+2}^{6}
+\longrightarrow P_{i+1}^{4}\longrightarrow P_i\longrightarrow S_i\longrightarrow0
+\end{equation}
+を持つものとする。特に
+\begin{equation}\label{eq:as}
+ \Ext_C^q(S_i,P_j)=\begin{cases}k&q=4,\ j=i+4,\\0&\text{それ以外}\end{cases}
+\end{equation}
+および対応する左条件を課す。単にHilbert級数が一致するだけの代数に、この線型解消を無条件で仮定してはいない。
+以下の反例はこの強い数値型を満たすので、より広い意味の四次元二次AS正則$\ZZ$-代数の普遍的1周期性も否定する。
+
+\Needspace{12\baselineskip}
+\begin{theorem}\label{thm:main}
+標数零の代数閉体上で次が成立する。
+\begin{enumerate}
+\item 標準14641型のAS正則$\ZZ$-代数は4周期的である。従って最小正周期は$1,2,4$のいずれかである。
+\item 各行のHilbert級数が$(1-t)^{-4}$である、左右noetherian、二次、KoszulなAS正則$\ZZ$-代数で、最小周期が2のものが存在する。
+\item 同じ正則性と数値型を持ち、最小周期が4のものも存在する。
+\item 全ファイバーが上の正則性を持つ成分ごとに平坦な一変数族で、ある特殊点は1周期的、非空Zariski開部分では最小周期が2となるものが存在する。
+\end{enumerate}
+\end{theorem}
+最小周期1は可換多項式環の付随$\ZZ$-代数で実現する。本稿の結論は添字付き$\ZZ$-代数についてのものであり、
+別のhelixを選び直した後の$\qgr$圏や、任意の導来同値を排除する主張ではない。
+
+\paragraph{先行研究との関係。}
+三次元二次AS正則$\ZZ$-代数は、代数閉体かつ標数が3でなければ1周期的である\cite[Theorem 4.2.2]{VdB}。
+同論文の三次元\emph{三次}の場合には非1周期的な対象が現れるが、これは本稿の四次元\emph{二次}14641型とは別の数値型である。
+Mori--Nyman\cite{MN}は周期性と非可換射影$\ZZ$-空間の枠組みを整備している。
+特に、弱いAS条件と双対化複体の強い双加群条件との区別が必要であり、本稿では後者を一般論として仮定せず、有限Koszul解消から直接議論する。
+Hu--Mori\cite[Lemma 3.4]{HM}はconnected gradedの場合のKoszul--Frobenius対応を述べる。
+本稿は添字を保持した両側Koszul解消を明示し、その対応を直接使用可能な形で証明する。
+明示族とその周期性障害の先行研究上の新規性は未確定であり、公表前に追加の文献照合を要する。
+以下の数学的証明の完結性と、この優先権・査読上の状態とは区別する。
+
+\section{Koszul双対性と4周期性}\label{sec:general}
+\subsection{完全対合による正則性の判定}
+二次$\ZZ$-代数の双対は、隣接因子を同じ順に評価する前向きの規約を使う。
+$E=C^!$と書くと、$E_{i,i+1}=C_{i,i+1}^*$、二次関係は全直交補である。
+Yoneda代数の積を逆向きの規約で記す場合には対応するoppositeを取る。
+
+\begin{lemma}\label{lem:frob-as}
+$C$を二次Koszulな$\ZZ$-代数とする。$E=C^!$の各行の次数別次元が$(1,4,6,4,1)$で、次数5以上が零と仮定する。
+また、各$i$において積
+\begin{equation}\label{eq:pair}
+ E_{i,i+p}\otimes E_{i+p,i+4}\longrightarrow E_{i,i+4}\simeq k
+ \qquad(0\le p\le4)
+\end{equation}
+が完全対合であるとする。このとき$C$は左右AS条件\eqref{eq:as}と解消\eqref{eq:res}を持ち、大域次元は4である。
+各行が多項式成長ならAS正則である。
+\end{lemma}
+\begin{proof}
+$D=\Hom_k(-,k)$とする。Koszul性により右単純加群の解消の第$p$項は
+$D E_{i,i+p}\otimes P_{i+p}$である。双対の次元と消滅から\eqref{eq:res}となる。
+微分は次数一なので最小であり、最後の項は零でない。
+この解消に$\Hom_C(-,P_j)$を作用させると第$p$項は
+\[
+ C_{j,i+p}\otimes E_{i,i+p}
+ \simeq C_{j,i+p}\otimes D E_{i+p,i+4}.
+\]
+右辺は終点$i+4$の左Koszul解消の項で、次数が逆転している。
+同定が微分と可換であることは、$E$の積の結合律と完全対合の定義から従う。
+従って唯一のコホモロジーは$p=4$で、$j=i+4$のときのみ$k$となる。
+左についても同じ議論が成立する。
+
+またKoszul双加群解消の長さは4である。その項は、有限次元の各$D E_{i,i+p}$を挟む
+誘導双加群$C e_i\otimes D E_{i,i+p}\otimes e_{i+p}C$の直和である。
+左加群としては増大された完全複体が分裂するので、任意の右加群をテンソルしても完全であり、
+長さ4の射影解消を得る。従って大域次元は高々4である。
+一方、$S_i$の最小解消が長さ4なので、大域次元はちょうど4となる。
+\end{proof}
+
+\subsection{標準型の局所Frobenius性}
+\begin{lemma}\label{lem:local-frob}
+標準14641型の$C$について、$E=C^!$の積\eqref{eq:pair}は完全対合である。
+\end{lemma}
+\begin{proof}
+有限生成射影加群の有限複体$P$に対し、評価写像は
+\begin{equation}\label{eq:serre}
+ D\RHom_C(P,N)\simeq
+ \RHom_C\bigl(N,D\RHom_C(P,C)\bigr)
+\end{equation}
+を与える。ここで右辺の$\RHom_C(P,C)$は頂点成分を保持する左加群値Homである。
+$P=P_j$では通常のtensor--Hom同型であり、有限複体に延ばせばよい。
+$N$を単純加群とすると、使用する双対は有限次元成分ごとに取れる。
+AS条件より$D\RHom_C(S_i,C)\simeq S_{i+4}[4]$である。
+従って\eqref{eq:serre}により
+\[
+ D\Ext_C^p(S_i,S_j)\simeq\Ext_C^{4-p}(S_j,S_{i+4}).
+\]
+同型はYoneda積の後に$\Ext_C^4(S_i,S_{i+4})\simeq k$の非零traceを取る対合である。
+線型解消からKoszul双対とYoneda代数を同定すると、これが\eqref{eq:pair}になる。
+\end{proof}
+
+\begin{proposition}\label{prop:period4}
+標準14641型の$C$は$C\simeq C(4)$を満たす。この主張にはnoetherian性を要しない。
+\end{proposition}
+\begin{proof}
+各$i$で非零trace $\tau_i:E_{i,i+4}\to k$を選ぶ。$a\in E_{ij}$に対し、
+補題\ref{lem:local-frob}の完全対合を使って、一意な$\nu_{ij}(a)\in E_{i+4,j+4}$を
+\begin{equation}\label{eq:nu}
+ \tau_i(ab)=\tau_j(b\nu_{ij}(a))\qquad (b\in E_{j,i+4})
+\end{equation}
+で定める。両側の対合が完全なので$\nu_{ij}$は同型である。
+$a\in E_{ij},c\in E_{j\ell},b\in E_{\ell,i+4}$について
+\begin{align*}
+\tau_i((ac)b)&=\tau_i(a(cb))=\tau_j((cb)\nu(a))\\
+ &=\tau_j(c(b\nu(a)))=\tau_\ell((b\nu(a))\nu(c))
+ =\tau_\ell(b\nu(a)\nu(c)).
+\end{align*}
+完全性から$\nu(ac)=\nu(a)\nu(c)$である。総次数が4を超える積は両辺とも零であり、単位も保つ。
+従って$\nu:E\xrightarrow{\sim}E(4)$となる。
+次数一同型の逆双対
+\[
+ (\nu_{i,i+1}^{-1})^*:C_{i,i+1}\xrightarrow{\sim}C_{i+4,i+5}
+\]
+は、$\nu$が二次双対の関係を保つので元の二次関係を保ち、$C\xrightarrow{\sim}C(4)$へ延びる。
+\end{proof}
+周期の集合は$\ZZ$の部分群である。命題\ref{prop:period4}から最小正周期は4の約数である。
+この主張は、元の表示の係数が文字どおり4個ごとに反復するという意味ではなく、位置ごとの基底変換後の同型である。
+特に4周期性から1周期性は導かれない。
+
+\section{最小周期2を持つ平坦族}\label{sec:two}
+\subsection{関係式とPBW性}
+各$i\in\ZZ$に$X_i,Y_i,Z_i,W_i:i\to i+1$を置き、$\ep_i=(-1)^i$とする。
+二次語では出発点を省略し、次の六関係で$A(\lambda)$を定める。
+\begin{equation}\label{eq:two}
+\begin{aligned}
+ XY+YX&=Z^2+W^2,& XZ+ZX&=\ep_i\lambda WY,\\
+ XW+WX&=Z^2,& YZ+ZY&=W^2,\\
+ YW+WY&=0,& ZW+WZ&=0.
+\end{aligned}
+\end{equation}
+ここで例えば$XZ=X_iZ_{i+1}$であり、後半の二次語を還元する際は出発点が変わる。
+関係が$i$の偶奇のみに依存するので、2周期性は直ちに従う。
+
+$W<Y<Z<X$の長さ優先辞書式順序で降順対を書き換える。全右辺は左辺より小さい。
+包含曖昧性はなく、重なりは$XYW,XZY,XZW,ZYW$だけである。
+$\ep=(-1)^i$とすると、それぞれの二経路の共通標準形は
+\[
+\begin{array}{c|l}
+XYW&-WYX-YZ^2+WZ^2+W^3\\
+XZY&-YZX+W^2X-Z^3-W^2Z+\ep\lambda WY^2\\
+XZW&-WZX-Z^3-\ep\lambda W^2Y\\
+ZYW&-WYZ+W^3
+\end{array}
+\]
+である。両始点の偶奇でこれらは$\QQ[\lambda]$上の恒等式になる。
+Diamond lemmaにより各行の基底は
+\begin{equation}\label{eq:pbw}
+ W^aY^bZ^cX^d\qquad(a,b,c,d\ge0).
+\end{equation}
+従って$\dim A(\lambda)_{i,i+n}=\binom{n+3}{3}$であり、$k[\lambda]$上で各成分は自由である。
+二次収束書換え系によるPBW--Koszul原理からKoszul性が従う。
+この原理は二頂点へ折り畳んだ半単純次数零環$k^2$上で適用し、解消を再展開してもよい。
+
+\subsection{双対の完全対合とAS正則性}
+対応する小文字を双対生成元とすると、$E(\lambda)=A(\lambda)^!$は
+\begin{equation}\label{eq:two-dual}
+\begin{gathered}
+ x^2=y^2=0,\quad z^2=-xw-xy,\quad w^2=-yz-xy,\\
+ yx=xy,\quad zx=xz,\quad wx=xw,\quad zy=yz,\quad wz=zw,\\
+ wy=yw-\ep_i\lambda xz
+\end{gathered}
+\end{equation}
+を関係とする。六関係と十関係の評価は零で、各関係の主項は独立なので全直交補である。
+$x<y<z<w$の順序で降順対と平方を還元する。重なりとなる三文字語は
+\[
+\begin{gathered}
+xxx,yxx,yyx,yyy,zxx,zyx,zyy,zzx,zzy,zzz,\\
+wxx,wyx,wyy,wzx,wzy,wzz,wwx,wwy,wwz,www.
+\end{gathered}
+\]
+両始点の全40重なりを\eqref{eq:two-dual}で還元すると二経路は一致する。
+この有限多項式恒等式の検証手順は\path{code/verify_periodicity.py}と
+\path{code/nc_rewrite.py}に完全に記載している。
+よって各行の基底は$x^ay^bz^cw^d$（各指数は0または1）であり、次元は$(1,4,6,4,1)$となる。
+
+$\tau_i$を$xyzw$の係数とする。
+次数一基底$(x,y,z,w)$と次数三基底$(xyz,xyw,xzw,yzw)$では、1・3と3・1の対合は反対角単位行列$J_4$である。
+次数二基底$(xy,xz,xw,yz,yw,zw)$では
+\begin{equation}\label{eq:two-pair}
+G_i=J_6+\ep_i\lambda E_{55}+E_{66}
+=\begin{pmatrix}
+0&0&0&0&0&1\\0&0&0&0&1&0\\0&0&0&1&0&0\\
+0&0&1&0&0&0\\0&1&0&0&\ep_i\lambda&0\\1&0&0&0&0&1
+\end{pmatrix},\qquad\det G_i=-1.
+\end{equation}
+0・4と4・0の対合は$(1)$である。従って任意の$\lambda$で全相補次数の対合が完全である。
+補題\ref{lem:frob-as}から、左右AS条件、14641解消、大域次元4が成立する。
+PBW基底から多項式成長も得ている。Frobenius性や低次数のHilbert一致だけでKoszul性を推論したのではない。
+
+\subsection{左右noetherian性}\label{sec:noeth2}
+二頂点への折り畳みを$\widetilde A(\lambda)$とし、$u=e_0-e_1$と置く。
+$u^2=1$、$uT=-Tu$（$T=X,Y,Z,W$）で、\eqref{eq:two}の$\ep_i$は左側の$u$に置き換わる。
+$S=k[u]/(u^2-1)$から$W,Y,Z,X$の順で反復Ore拡大を作る。
+\[
+\begin{array}{c|l|l}
+\text{追加元}&\sigma\text{ の作用}&\delta\text{ の非零値}\\\hline
+W&u\mapsto-u&\text{なし}\\
+Y&u,W\mapsto-u,-W&\text{なし}\\
+Z&u,W,Y\mapsto-u,-W,-Y&\delta_Z(Y)=W^2\\
+X&u,W,Y,Z\mapsto-u,-W,-Y,-Z&
+\begin{gathered}\delta_X(W)=Z^2,\\\delta_X(Y)=Z^2+W^2,\\\delta_X(Z)=\lambda uWY\end{gathered}
+\end{array}
+\]
+全て$\delta(u)=0$とする。$\sigma$は既存の関係を保つ位数2の自己同型である。
+skew derivationの関係保存は上の重なり計算と$u$の反交換から確かめられる。
+例えば$\delta_X(ZW+WZ)=0$は$YW=-WY$と$Wu=-uW$を使って得られ、
+$\delta_X(ZY+YZ-W^2)=0$には$Z$と$W^2$、$Z^2$と$W,Y$が可換であることを使う。
+従って折り畳みはこのOre拡大と一致する。
+$S$は半単純noetherianで、自己同型型Ore拡大は左右noetherian性を保つ。
+$\ZZ$-加群の部分加群列は折り畳み後の斉次部分加群列になるので、各行と各列もnoetherianである。
+
+\section{二周期族の非1周期性}\label{sec:nonone}
+\subsection{関係スキームからの必要条件}
+$V_i=A_{i,i+1}$、$R_i\subset V_i\otimes V_{i+1}$とし、
+\[
+\Gamma_i=Z(R_i)\subset\PP(V_i^*)\times\PP(V_{i+1}^*)
+\]
+の第一射影の被約像を$Q_i$とする。
+$A\simeq A(1)$なら、可逆写像$g_i:V_i\to V_{i+1}$で
+$(g_i\otimes g_{i+1})R_i=R_{i+1}$を満たすものがある。
+従って$Q_i$と$Q_{i+1}$は射影線形同型でなければならない。
+完全な無限point moduleのスキームを同定する必要はない。
+
+偶数位置で$p=(a:b:c:d)$、$q=(a':b':c':d')$と書くと六式は
+\begin{equation}\label{eq:bilin2}
+\begin{gathered}
+ab'+ba'-cc'-dd'=0,\qquad ac'+ca'-\lambda db'=0,\\
+ad'+da'-cc'=0,\qquad bc'+cb'-dd'=0,\\
+bd'+db'=0,\qquad cd'+dc'=0.
+\end{gathered}
+\end{equation}
+$d\ne0$なら後二式と第三式から$d'\ne0$であり、$d=d'=1$と規格化できる。
+このとき$b'=-b,c'=-c,a'=-a-c^2,2bc=-1$である。
+従って$c=t\ne0$と置いて
+\begin{equation}\label{eq:points2}
+ p(t)=\left(t-\frac12t^2-t^3:-\frac1{2t}:t:1\right),\quad
+ q=p(-t),\quad f_\lambda(t)=4t^5-4t^3-\lambda=0.
+\end{equation}
+代入すると第二式だけが$f_\lambda(t)/(2t)$となり、残りは恒等的に零である。
+$d=0$なら$d'=0$、さらに$c=c'=0$となり、直線$L=\{c=d=0\}$と
+その上の$(a:b)\mapsto(a:-b)$のグラフを得る。
+従って$\lambda\ne0$で$f_\lambda$が単根なら、根集合$T_\lambda$を使って
+\begin{equation}\label{eq:config2}
+ Q_+=L\cup\{p(t):t\in T_\lambda\},\qquad
+ Q_-=L\cup\{p(-t):t\in T_\lambda\}.
+\end{equation}
+奇数位置の関係空間は偶数位置の転置である。
+実際、第二関係の転置と奇数位置の第二関係との差は$-\lambda(YW+WY)$である。
+よって\eqref{eq:config2}が隣接する左射影像である。$L$は唯一の正次元既約成分である。
+
+\subsection{五根の射影安定化群}
+\begin{lemma}\label{lem:galois}
+$f_1(t)=4t^5-4t^3-1$の$\QQ$上のGalois群は$S_5$であり、五根の集合を保つ$\PGL_2(k)$の元は恒等のみである。
+\end{lemma}
+\begin{proof}
+判別式は$357632=2^8\cdot11\cdot127$である。素数3では
+\[
+ f_1(t)=(t^2+t-1)(t^3-t^2+t+1)\pmod3
+\]
+で、各因子は$\mathbb F_3$に根がないので既約である。従ってGalois群はcycle type $(2)(3)$の元を含み、
+その三乗は互換である。素数7でモニック化すると$g=t^5-t^3-2$となる。
+$t^7-t,t^{49}-t$の$g$による剰余は
+\[
+ r_1=t^3+2t^2-t+2,\qquad r_2=3t^2+t+3.
+\]
+$\mathbb F_7[t]$で
+\begin{align*}
+(-t^2+2t+2)g+(t^4+3t^3-t^2-2t-1)r_1&=1,\\
+3tg+(-t^4-2t^3-2t^2-2t-2)r_2&=1.
+\end{align*}
+従って次数1または2の因子を持たず、次数5なので既約である。
+Galois群は素数次数の推移群なのでprimitiveである。
+群中の互換の全共役を辺とする五頂点のグラフの連結成分はblockになる。
+辺があるためグラフは連結であり、その辺の互換が$S_5$を生成する。よってGalois群は$S_5$である。
+
+五根の射影安定化群を$H$とする。射影変換は三点の像で決まるので、
+$H\subset S_5$、$|H|\le5\cdot4\cdot3=60$である。
+各射影変換の行列係数は三根とその像から有理式で求まり、分解体に属する。
+Galois作用は根への作用を通じて$h\mapsto ghg^{-1}$となるので$H$は$S_5$の正規部分群である。
+候補は$1,A_5,S_5$であり、位数から$S_5$は除かれる。
+$H=A_5$なら一根の安定化群は$A_4$である。
+しかし標数零で$\PP^1$の一点を固定する有限射影変換群は巡回群である。
+実際、その点を無限遠へ移し、有限affine群の一軌道の平均を取ると第二の共通固定点が得られ、
+群は$t\mapsto at$の有限部分群に共役になる。$A_4$は巡回でないので矛盾する。
+\end{proof}
+
+\begin{proposition}\label{prop:nonone}
+$f_\lambda$が相異なる非零五根を持ち、その根集合の$\PGL_2(k)$安定化群が自明なら、$A(\lambda)$の最小周期は2である。
+特に$\lambda=1$および全ての整数$\lambda\equiv1\pmod{21}$で成立する。
+\end{proposition}
+\begin{proof}
+射影同型$G:Q_+\to Q_-$があると仮定する。
+唯一の正次元成分$L$を保つので、$L$からの射影$(a:b:c:d)\mapsto(c:d)$に射影変換$\theta$を誘導する。
+$\theta(T_\lambda)=-T_\lambda$であり、$t\mapsto-t$と合成した変換は$T_\lambda$を保つ。
+仮定より$\theta(t)=-t$となる。
+
+$G$の行列は$(a,b)\mid(c,d)$の分割でブロック上三角であり、スカラー倍して右下を$\operatorname{diag}(-1,1)$とできる。
+従って各$p(t)$は、最後の座標が1のまま$p(-t)$へ移る。
+$a(t)=t-\tfrac12t^2-t^3$、$b(t)=-1/(2t)$と置くと、$a(-t)=-a(t)-t^2$であるから、
+第一座標の線型性は
+\[
+ t^2=\alpha\left(t-\tfrac12t^2-t^3\right)-\frac{\beta}{2t}+\gamma t+\delta
+ \qquad(t\in T_\lambda)
+\]
+を要求する。$2t$を掛けて移項すれば
+\begin{equation}\label{eq:quartic}
+2\alpha t^4+(2+\alpha)t^3-2(\alpha+\gamma)t^2-2\delta t+\beta
+\end{equation}
+が相異なる五根で消える。次数が高々4なので恒等的に零でなければならない。
+$t^4$の係数から$\alpha=0$だが、そのとき$t^3$の係数は2で矛盾する。
+従って隣接する射影像は同型でなく、1周期性はない。2周期性は既に得ている。
+$\lambda=1$は補題\ref{lem:galois}を適用する。
+整数$\lambda\equiv1\pmod{21}$でも素数3と7で同じ還元になるので、同じ証明が成立する。
+\end{proof}
+
+\subsection{一般ファイバーと1周期性の変形}
+\begin{corollary}\label{cor:deform}
+$1$を含む非空Zariski開集合$U\subset\AA^1_k$があり、$\lambda\in U$で$A(\lambda)$の最小周期は2である。
+一方、$A(0)$は1周期的である。従って1周期性はこの正則な平坦族において開条件でも変形不変量でもない。
+\end{corollary}
+\begin{proof}
+\[
+\disc_t(f_\lambda)=256\lambda^2(3125\lambda^2-1728).
+\]
+$B=\AA^1_k\setminus V(\lambda(3125\lambda^2-1728))$上で、根に順序を付けるスキームは有限エタールである。
+非自明な置換$\pi\in S_5$が射影変換で実現される条件はこの被覆上で閉条件である。
+最初の三根の像から変換は一意に決まり、第四・第五根についての交比一致を課せばよい。
+有限射は閉であるため、非自明な射影対称性を持つパラメータ集合は$B$で閉じている。
+$\lambda=1$はそこに属さないので、補集合$U$は非空開集合である。
+命題\ref{prop:nonone}を適用する。
+
+$\lambda=0$では\eqref{eq:two}の位置依存が消えるので$A(0)=\check A_0$である。
+双対は可換二次完全交差
+\[
+ A_0^!=k[x,y,z,w]/(x^2,y^2,z^2+xw+xy,w^2+yz+xy)
+\]
+であり、Clifford型と整合する\cite{HM}。
+全族は\eqref{eq:pbw}により成分ごとに平坦である。
+$U$は$\AA^1$で稠密なので、$0$のどのZariski近傍にも非1周期的な点が存在する。
+\end{proof}
+この特殊点は可換多項式環ではない。従って可換$\PP^3$の形式近傍についての別の持上げ主張と混同してはならない。
+また、非1周期的な対象の存在から、1周期的な対象と別の既約成分に属すると推論することはできない。
+
+\section{最小周期4の明示例}\label{sec:four}
+\subsection{関係、PBW基底、双対}
+$\zeta^2=-1$、$\eta_n=\zeta^n$とする。四生成元$W_n,Y_n,Z_n,X_n:n\to n+1$を置き、
+次の六関係で$B$を定める。
+\begin{equation}\label{eq:four}
+\begin{gathered}
+YW=-\zeta WY,\qquad ZW=\zeta WZ,\qquad ZY=-\zeta YZ,\\
+\begin{aligned}
+XW-WX&=2\zeta\eta_n^{-1}Y^2-3\eta_n^2YZ+\eta_n Z^2,\\
+XY-YX&=-2\zeta\eta_n W^2-3\eta_n^2WZ+\eta_n^{-1}Z^2,\\
+XZ-ZX&=2\zeta\eta_n^{-1}W^2-3\eta_n^2WY+\eta_n Y^2.
+\end{aligned}
+\end{gathered}
+\end{equation}
+$\eta_{n+4}=\eta_n$なので4周期性は厳密に成立する。
+$W<Y<Z<X$の順序で降順対を書き換える。$\eta=\eta_n$として、四重なりの共通標準形は
+\begin{align*}
+ZYW\ &\longmapsto-\zeta WYZ,\\
+XYW\ &\longmapsto-\zeta WYX+2\eta^{-1}Y^3+3\eta^2Y^2Z+\zeta\eta YZ^2\\
+ &\hspace{20mm}-2\zeta\eta W^3-3\zeta\eta^2W^2Z-\eta^{-1}WZ^2,\\
+XZW\ &\longmapsto\zeta WZX-2\eta^{-1}Y^2Z-3\zeta\eta^2YZ^2+\zeta\eta Z^3\\
+ &\hspace{20mm}+2\zeta\eta^{-1}W^3+3\zeta\eta^2W^2Y-\eta WY^2,\\
+XZY\ &\longmapsto-\zeta YZX-2\eta W^2Z+3\zeta\eta^2WZ^2-\zeta\eta^{-1}Z^3\\
+ &\hspace{20mm}+2\zeta\eta^{-1}W^2Y-3\eta^2WY^2+\eta Y^3.
+\end{align*}
+後半の対では$\eta_{n+1}=\zeta\eta_n$を使う。
+よって全行に\eqref{eq:pbw}の基底があり、Hilbert級数は$(1-t)^{-4}$で、Koszulである。
+
+前向き双対の関係は
+\begin{equation}\label{eq:four-dual}
+\begin{aligned}
+x^2&=0,&w^2&=2\zeta\eta_nxy-2\zeta\eta_n^{-1}xz,\\
+y^2&=-2\zeta\eta_n^{-1}xw-\eta_nxz,&z^2&=-\eta_nxw-\eta_n^{-1}xy,\\
+wy&=\zeta yw+3\eta_n^2xz,&wz&=-\zeta zw+3\eta_n^2xy,\\
+yz&=\zeta zy+3\eta_n^2xw,&wx&=-xw,\quad yx=-xy,\quad zx=-xz.
+\end{aligned}
+\end{equation}
+元の六関係に直交し、全直交補である。$x<z<y<w$の順序で降順対と平方を還元する。
+各始点の弱降順三文字語20個、計80個の曖昧性が解消する。
+検証の全手順は\path{code/verify_period4.py}にある。
+平方因子なしの16語が基底なので、次数別次元は$(1,4,6,4,1)$である。
+
+\subsection{完全対合とnoetherian性}
+$\tau_n$を最高語$xzyw$の係数とする。
+次数一基底$(w,y,z,x)$、次数三基底$(zyw,xyw,xzw,xzy)$を使うと
+\[
+G_{1,3}=\begin{pmatrix}0&0&0&-1\\0&0&-\zeta&0\\0&-1&0&0\\1&0&0&0\end{pmatrix},\qquad
+G_{3,1}=\begin{pmatrix}0&0&0&-1\\0&0&1&0\\0&\zeta&0&0\\1&0&0&0\end{pmatrix}.
+\]
+両行列式は$-\zeta$である。
+次数二基底$(yw,zw,xw,zy,xy,xz)$と$\ep_n=\eta_n^2$を使うと
+\[
+G_{2,2}^{(n)}=\begin{pmatrix}
+3\zeta\ep_n&0&0&0&0&1\\0&3\ep_n&0&0&\zeta&0\\
+0&0&0&1&0&0\\0&0&1&3\zeta\ep_n&0&0\\
+0&\zeta&0&0&0&0\\1&0&0&0&0&0
+\end{pmatrix},\qquad\det G_{2,2}^{(n)}=1.
+\]
+0・4、4・0は$(1)$である。補題\ref{lem:frob-as}から左右AS正則性と14641型が従う。
+
+四頂点に折り畳み、$u=\sum_{r=0}^3\zeta^re_r$とすると$u^4=1$、$Tu=\zeta uT$である。
+$k[u]/(u^4-1)$から$W,Y,Z$の順に加える自己同型型Ore拡大を取る。
+\[
+\begin{array}{c|ccc}
+ &u&W&Y\\\hline
+\sigma_W&\zeta u&&\\\sigma_Y&\zeta u&-\zeta W&\\
+\sigma_Z&\zeta u&\zeta W&-\zeta Y
+\end{array}
+\]
+導分は零である。最後に$\sigma_X(u)=\zeta u$、$\sigma_X$は$W,Y,Z$を固定し、
+$\delta_X(u)=0$、残る導分値は\eqref{eq:four}の各右辺で$\eta_n$を左側の$u$に置き換えたものとする。
+量子交換関係との整合性は三重なり計算で、$Tu=\zeta uT$との整合性は導分値の次数が2であることから従う。
+全自己同型は可逆であり、\S\ref{sec:noeth2}と同じ議論で左右noetherianである。
+
+\subsection{点配置の全被覆}\label{sec:points4}
+$R_n$の二重線型零点集合の第一射影の被約像を$Q_n$とする。
+$B\simeq B(2)$なら$Q_n$と$Q_{n+2}$は射影線形同型である。
+座標を$(w:y:z:x)$、相手の点を$(w':y':z':x')$とすると、最初の三式は
+\[
+ yw'+\zeta wy'=0,\qquad zw'-\zeta wz'=0,\qquad zy'+\zeta yz'=0.
+\]
+$(w,y,z)=0$なら相手も$(w',y',z')=0$となり、$O=(0:0:0:1)$を得る。
+そうでなければ相手の三座標も零ではなく、両者の非零成分の添字集合は一致する。
+三成分が全て非零なら、$w=w'=1$として$y'=\zeta y,z'=-\zeta z$となり、第三式が$(\zeta+1)yz=0$を強制して矛盾する。
+一成分だけが非零の場合も、残る関係の非零平方項により排除される。
+従って残りは$WY,WZ,YZ$の三辺で尽くされる。
+
+$n=0,2$では$\eta=\eta_n=\pm1$である。
+$WY$辺で$w=w'=1,y=t,y'=\zeta t$と置くと
+\[
+2\zeta\eta^{-1}-3\zeta\eta^2t+\zeta\eta t^2=0,\qquad
+x=\frac{-2\zeta\eta+2\eta^{-1}t^3}{(\zeta-1)t}.
+\]
+$WZ$辺で$w=w'=1,z=t,z'=-\zeta t$と置くと
+\[
+-2\zeta\eta+3\zeta\eta^2t-\zeta\eta^{-1}t^2=0,\qquad
+x=-\frac{2\zeta\eta^{-1}+\zeta\eta t^3}{(1+\zeta)t}.
+\]
+$YZ$辺で$y=y'=1,z=t,z'=\zeta t$と置くと
+\[
+2\zeta\eta^{-1}-3\zeta\eta^2t+\zeta\eta t^2=0,\qquad
+x=\frac{\eta-\zeta\eta^{-1}t^3}{(\zeta-1)t}.
+\]
+各二次式の根は$t=\eta,2\eta$であり、相異なる非零根である。
+$x'$は一意に決まり、元の六式への代入で十分性も確認できる。
+従って全被約像は次の七点からなる。
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{c cc}\toprule
+ & $Q_0$ & $Q_2$\\\midrule
+$O$&$(0:0:0:1)$&$(0:0:0:1)$\\
+$A_1$&$(1:1:0:-2)$&$(1:-1:0:2\zeta)$\\
+$A_2$&$(1:2:0:-\frac{9+7\zeta}{2})$&$(1:-2:0:\frac{7+9\zeta}{2})$\\
+$B_1$&$(1:0:1:-\frac{3(1+\zeta)}2)$&$(1:0:-1:-\frac{1+\zeta}{2})$\\
+$B_2$&$(1:0:2:-\frac{5(1+\zeta)}2)$&$(1:0:-2:\frac{3(1+\zeta)}2)$\\
+$C_1$&$(0:1:1:-1)$&$(0:1:-1:-\zeta)$\\
+$C_2$&$(0:1:2:\frac{-9+7\zeta}{4})$&$(0:1:-2:\frac{7-9\zeta}{4})$\\\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{共平面性の障害}
+$Q_2$の$O,A_1,B_1,C_1$は$W+Y+Z=0$の平面上にある。
+これに対し$Q_0$には共平面な四点がない。
+$O$を含む場合、同じ辺から二点、別の辺から一点なら、根1と2が異なることから三座標の行列式は非零である。
+各辺から一つずつ$A_r,B_s,C_t$を取る場合の行列式は符号を除いて$s+rt$で、$r,s,t\in\{1,2\}$なので非零である。
+これで$O$を含む20組を尽くす。
+
+$O$を含まない15組では$A_1,A_2,B_1,B_2,C_1,C_2$を順に$1,\dots,6$とする。
+四列の行列式を$\Delta_J$とすると、$4\Delta_J$の$\zeta$係数は
+\begin{center}
+\begin{tabular}{cr cr cr}\toprule
+$J$&係数&$J$&係数&$J$&係数\\\midrule
+1234&16&1235&34&1236&61\\
+1245&52&1246&90&1256&$-7$\\
+1345&$-2$&1346&$-13$&1356&$-20$\\
+1456&$-31$&2345&$-20$&2346&$-42$\\
+2356&$-13$&2456&$-24$&3456&$-11$\\\bottomrule
+\end{tabular}
+\end{center}
+となり全て非零である。$1,\zeta$は$\QQ$上一次独立なので全行列式が非零である。
+従って$Q_0$と$Q_2$は射影線形同型でなく、$B\not\simeq B(2)$である。
+4周期性はあるので、最小周期は4である。これで定理\ref{thm:main}の全主張が証明された。
+
+\section{検証と結論の範囲}\label{sec:verification}
+二周期族では$\QQ[\lambda]$上で元の8重なり、双対の40重なり、全関係の直交性、10個のFrobenius対合を検証する。
+有限双対の全8192基底三元積も結合律を満たす。
+点配置の代入、判別式、素数3・7の因数分解、四次障害も厳密計算で確認する。
+四周期例では$\QQ(\zeta)$上で元の16重なり、双対の80重なり、関係の直交性、20個の完全対合、
+総次数4以下の3176基底三元積、14点と相手の代入、全辺の二次式、両配置の35個ずつの四点小行列式を検証する。
+全て整数・有理数・有理多項式または$\QQ(\zeta)$の厳密計算であり、浮動小数点や有限標本を一般性の根拠にしていない。
+
+\paragraph{証明と計算の役割。}
+二次収束性の有限確認はPBW性を全次数へ導く。完全対合は補題\ref{lem:frob-as}に接続してAS正則性を与える。
+一般4周期性、noetherian性のOre解釈、点配置の全被覆、Galois群と射影群の議論、一般ファイバーへの拡張は本文の論証である。
+コードのPASSはこれら全ての形式検証や第三者査読を意味しない。
+本版では有限計算を独立に書き直して実行し、本文の接続論理を再点検した。
+
+\paragraph{未主張の事項。}
+全例外パラメータの周期性、族内の全同型条件、全自己同型群、全モジュライの既約成分はまだ決定していない。
+また、別のhelixを許した圏同値は扱っていない。
+本結果から確実に従うのは、通常のgraded algebraから周期構造を忘れる写像は、この標準数値型でも全射でないこと、
+および非1周期的な対象を含む分類が本質的に必要であることである。
+
+\begin{thebibliography}{9}
+\bibitem{MN} I. Mori and A. Nyman,
+\emph{A categorical characterization of quantum projective $\ZZ$-spaces},
+arXiv:2307.15253v1 (2023). Lemma 2.20、Section 4。
+\url{https://arxiv.org/abs/2307.15253}
+\bibitem{VdB} M. Van den Bergh, \emph{Non-commutative quadrics},
+International Mathematics Research Notices 2011 (2011), 3983--4026.
+arXiv:0807.3753v3. Theorem 4.2.2、Section 5.6。
+\url{https://arxiv.org/abs/0807.3753}
+\bibitem{HM} H. Hu and I. Mori, \emph{Clifford quadratic complete intersections},
+arXiv:2302.04446v3 (2023). Lemma 3.4、Theorem 1.1。
+\url{https://arxiv.org/abs/2302.04446}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,127 @@
+\clearpage
+\section{三点基点の三座標一次式旗型の全排除}
+\label{sec:scalar-quarter-three-point-full-coordinate-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-three-point-full-coordinate-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一で、有限基点の被約支持が平面 $a=0$ の
+$b,c,d$ の三座標点となる対象を考える。
+$U\cap aV=\langle a^2,a(b+c+d)\rangle$ である対象は存在しない。
+従って $a^2\in U$ となる三点支持の三つの旗型は全て処理され、
+正則対象は定理\ref{thm:scalar-quarter-three-point-two-coordinate-flag-complete}の二同型類に尽くされる。
+\end{theorem}
+
+\begin{proof}[全射影を三係数へ帰着する]
+中山 $iI$ を扱う。反対符号は係数共役で従う。
+平面への射影は $\langle bc,bd,cd\rangle$ であり、全グラフは
+\[
+\begin{gathered}
+ a^2,\quad a(b+c+d),\quad bc+\alpha ab+\beta ac,\\
+ bd+\gamma ab+\delta ac,\quad cd+\epsilon ab+\zeta ac
+\end{gathered}\tag{QFF1}
+\]
+で表される。
+$b\mapsto b+ta,c\mapsto c+va,d\mapsto d+wa$ の作用は、最初の二列を法として
+\[
+ (\alpha,\beta,\gamma,\delta,\epsilon,\zeta)\mapsto
+ (\alpha+v,\beta+t,\gamma+w-t,\delta-t,\epsilon-v,\zeta+w-v).
+ \tag{QFF2}
+\]
+$t=-\beta,v=-\alpha,w=-\gamma-\beta$ とすると、全対象を
+\[
+ U_{p,q,r}=\langle a^2,a(b+c+d),bc,bd+pac,cd+qab+rac\rangle,
+ \qquad(p,q,r)\in\Bbbk^3
+ \tag{QFF3}
+\]
+で被覆できる。
+ここで $p=\delta+\beta,q=\epsilon+\alpha,r=\zeta-\gamma-\beta+\alpha$ である。
+分母を導入しない正規化なので、係数零の境界を失っていない。
+検証器は元の全五列に対する可逆な列変換も確認する。
+\end{proof}
+
+\begin{proof}[全三係数上の巡回核と階数条件]
+$Z$ を(QFF3)の対称五列と標準交代六列を並べた $16\times11$ 行列とする。
+交代行列 $B$ の五十五係数に対する巡回条件の制約行列を $M$ とする。
+入力証明書に保存した五十一次小行列式は、全 $p,q,r$ で定数 $-2+2i$ である。
+さらに多項式核行列 $N$ は
+\[
+ MN^{\mathsf T}=0,\qquad N_{\text{指定四列}}=I_4
+ \tag{QFF4}
+\]
+を満たす。従って全三係数の全特殊化で巡回核は正確に四次元であり、
+証明書の四係数 $u_0,u_1,u_2,u_3$ が核全体を表す。
+
+$D=\operatorname{diag}(1,1,1,1,1,-i,-i,-i,-i,-i,-i)$、$C=DBD$ とする。
+さらに
+\[
+\begin{split}
+ f={}&2p^2qu_1+2p^2qu_3-2pq^2u_2-2pq^2u_3+2pqru_3,\\
+ u_0={}&i(v_0-f)
+\end{split}\tag{QFF5}
+\]
+で座標を変える。これは全係数で可逆で、$C$ の成分は
+$\mathbb Q[p,q,r,v_0,u_1,u_2,u_3]$ に属する。
+非零な八次 Pfaffian は百二十本あり、その生成イデアルを $J$ とする。
+対称五次部分の Pfaffian 根基ベクトルから得る六三次式は、非零定数倍を除いて
+\[
+\begin{aligned}
+ H_0&=pu_1(u_1+u_3)v_0,\\
+ H_1&=-u_2(qu_2+qu_3-ru_3)v_0,\\
+ H_2&=-u_3(pu_1+pu_3-qu_2-qu_3+ru_3)v_0,\\
+ H_3&=-u_1u_2v_0,\qquad H_4=u_1u_3v_0,\qquad H_5=-u_2u_3v_0.
+\end{aligned}\tag{QFF6}
+\]
+必要な階数条件は $J=0$ かつ少なくとも一つの $H_j\ne0$ である。
+元の百二十本の Pfaffian に対する明示的所属恒等式により
+\[
+ H_0^2,H_2^2\in J
+ \tag{QFF7}
+\]
+を得る。また、次の各行で $L_jH_k^{e_j}\in J$ が成立する。
+\[
+\begin{array}{c|c|c}
+ k&L&(e_1,e_2,e_3)\\\hline
+ 1,5&(u_1,q,p+r)&(1,2,2)\\
+ 3&(u_3,q,p)&(1,2,2)\\
+ 4&(u_2,q-r,p)&(1,2,2)
+\end{array}\tag{QFF8}
+\]
+(QFF7)の二本と(QFF8)の十二本、合計十四本の恒等式を全七変数上で検証する。
+従って全候補は、次の三つの多項式族の和集合に含まれる。
+\[
+\begin{array}{c|c|c}
+ \text{族}&\text{代入}&\text{残る独立変数}\\\hline
+ A&u_1=0,\ q=0,\ p=-r&r,v_0,u_2,u_3\\
+ B&u_3=0,\ q=0,\ p=0&r,v_0,u_1,u_2\\
+ C&u_2=0,\ q=r,\ p=0&r,v_0,u_1,u_3
+\end{array}\tag{QFF9}
+\]
+この段階で、非零とする係数による除算や有限標本からの推論は使っていない。
+\end{proof}
+
+\begin{proof}[全残余族の三次障害]
+$F=ZD^{-1}CD^{-1}$ は元の全十一関係列である。
+各(QFF9)を代入した多項式行列を $F_A,F_B,F_C$ とし、三次関係行列
+\[
+ T_X=[\,I_4\otimes F_X\mid F_X\otimes I_4\,],\qquad X=A,B,C
+ \tag{QFF10}
+\]
+を作る。各行列は六十四行を持ち、それぞれ表の四変数の有理関数体上で階数四十二である。
+この厳密な行基本変形は検証器が再計算する。
+従って全四十三次小行列式が恒等零であり、四変数の全特殊化でも階数は四十二以下である。
+その結果
+\[
+ \dim A_3=64-\operatorname{rank}T_X\ge22>20
+ \tag{QFF11}
+\]
+となり、Hilbert 級数 $(1-t)^{-4}$ に反する。
+一般点で選んだ六関係への置換を行わず、全十一列を使うので、関係階数が落ちる境界も含む。
+これで三座標一次式旗型の全係数が排除された。
+
+$a^2\in U$ のときの残る二つの旗型は、定理
+\ref{thm:scalar-quarter-three-point-coordinate-flag-excluded}と
+\ref{thm:scalar-quarter-three-point-two-coordinate-flag-complete}で処理済みである。
+以上で主張を得る。平方を含まない三つの旗型と、二点以下の有限支持はこの定理の範囲外である。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_three\_point\_full\_coordinate\_flag\_excluded.py}である。
+全核の二方向の階数保証、十四本の元イデアル所属恒等式、三つの全多項式族の三次障害を再計算する。
+独立監査と新規性の調査は未了であり、本節は全体の完全分類完了を意味しない。

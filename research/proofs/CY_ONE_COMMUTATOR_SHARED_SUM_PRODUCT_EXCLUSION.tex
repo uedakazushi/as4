@@ -1,0 +1,130 @@
+\clearpage
+\section{共有Segre型の\texorpdfstring{$(b+c)d$}{(b+c)d}追加射影の全排除}
+\label{sec:cy-one-commutator-shared-sum-product-exclusion}
+本節では$U_0=\langle a^2,ab,ac,bc\rangle$、$U=U_0+k(b+c)d$、すなわち$S3\_bcd$を扱う。
+
+\begin{theorem}\label{thm:cy-one-commutator-shared-sum-product-exclusion}
+この標識付き対称射影を持つAS正則対象は存在しない。
+全交換子軌道を含む候補が、候補不存在、実rank-one二周期、
+または全パラメータに及ぶ三次・五次Hilbert障害によって排除される。
+\end{theorem}
+
+\begin{proof}
+$\ell=b+c$と置く。全混合核は212のものから
+\[
+\begin{gathered}
+ B_{1,5}=B_{2,4}=x_{11}-x_{13},\quad B_{2,5}=-x_{13},\quad B_{3,5}=-x_{14},\\
+ B_{4,*}=(x_{13},x_{13},0,x_{14},x_{15},x_{15})
+\end{gathered}\tag{SSP1}
+\]
+を変更して得られる。152の全混合核との一致を確認する。
+従って実交換子は
+$\alpha[a,\ell]+\beta[b,c]+\chi[\ell,d]$、
+$(\alpha,\beta,\chi)=(x_{13},x_{14},x_{15})\ne0$である。
+
+全標識付き安定化群は
+\[
+ a\mapsto ra,\quad b\mapsto pa+sb,\quad
+ c\mapsto-pa+sc,\quad d\mapsto Va+\delta d,
+ \qquad rs\delta\ne0
+ \tag{SSP2}
+\]
+と、その$b,c$交換との合成である。
+実際、追加積$\ell d$の二つの$d$係数を一致させるため$b,c$の倍率は同じであり、
+禁止された$ad$項を消すため両者の$a$平行移動の和は零となる。
+$d$への$b,c$平行移動は、それぞれ$b^2,c^2$を作るため禁止される。
+$SS$の規格化倍率$r^2s^2$も含めた最終混合行の変換は
+\[
+ (\alpha,\beta,\chi)\longmapsto
+ \left(\frac{\delta(r\alpha+p\beta-V\chi)}{r^2},
+       \frac{s\delta\beta}{r^2},\frac{\delta^2\chi}{r^2}\right).
+ \tag{SSP3}
+\]
+この式を実生成元行列の二重テンソル積で確認する。
+$\chi\ne0$では$V$で$\alpha=0$にし、非零対角倍率によって
+$(\beta,\chi)=(0,1)$または$(1,1)$とできる。
+$\chi=0$, $\beta\ne0$では$p$で$\alpha=0$にでき、残りは$\alpha\ne0$だけである。
+従って四軌道
+\[
+ [a,\ell],\qquad[\ell,d],\qquad[b,c],\qquad[b,c]+[\ell,d]
+ \tag{SSP4}
+\]
+を尽くせば十分である。
+
+\paragraph{$[a,\ell]$と$[\ell,d]$}
+最初の軌道ではSchur成分に
+$4-4x_{11}$と$2x_{11}^2-4x_{11}+4$が現れる。
+前者は$x_{11}=1$を強制し、後者の値が2となるため候補自体がない。
+
+$[\ell,d]$では$-4x_{11}^2=0$より$x_{11}=0$である。
+このとき$x_5x_8=0$であり、$x_5\ne0$と$x_8\ne0$は各々矛盾する。
+実際、$x_5\ne0$なら$x_8=x_{12}=0$となり、
+二つの体積式から$\gamma=-x_{10}x_5=-x_9x_5$、別の成分から$\gamma+2x_{10}x_5=0$を得る。
+従って$x_{10}=x_9=\gamma=0$となり、続いて$x_6=x_7=0$となるが、
+残る定数式は$1/8=0$となって矛盾する。
+$x_8\ne0$なら同様に$x_5=x_{12}=0$、
+$\gamma=x_{10}x_8=x_9x_8$、$\gamma-2x_8x_9=0$から$x_{10}=x_9=\gamma=0$、
+次に$x_3=x_4=0$となり、同じ矛盾を得る。
+検証器も$Yx_5-1$と$Yx_8-1$の両飽和基底が$\{1\}$であることを$\mathbb Q$上で確認する。
+
+よって$x_5=x_8=x_{11}=\gamma=0$である。
+このとき実関係に$[\ell,d]$と$(\ell d+d\ell)/2$が含まれるので、
+$\ell d,d\ell$の二周期となり、補題\ref{lem:no-relation-path}で全排除される。
+
+\paragraph{$[b,c]$の全候補}
+この場合の全Schur基底は29本であり、
+$\gamma^2,x_1^2,x_{11}^2,x_0-x_1,x_2,x_5,x_8$を含意する。
+従ってこれらの係数は全て零となり、残る条件は
+\[
+ x_3x_6=0,\qquad x_4x_7=0,\qquad x_3x_7+x_4x_6=-1/16.
+ \tag{SSP5}
+\]
+従って全候補は、$r\ne0$として
+\[
+ (x_3,x_7,x_4,x_6)=(r,-1/(16r),0,0)
+ \quad\text{または}\quad(0,0,r,-1/(16r)),
+ \tag{SSP6}
+\]
+$x_9=z$, $x_{10}=t$, $x_{12}=w$任意、$x_{14}=1$、他の係数零で尽くされる。
+逆代入も成立するが、変更後の実六関係を$\mathbb Q(r,z,t,w)$上で計算すると、
+両chartとも$\dim A_3=22$である。
+元の三次関係行列のより大きな小行列式が恒等的に零であるため、
+全$r\ne0$、全$z,t,w$で$\dim A_3\ge22$となり、全排除される。
+
+\paragraph{$[b,c]+[\ell,d]$の全候補と五次障害}
+実変換
+\[
+ b\mapsto b+pa,\qquad c\mapsto c-pa,\qquad d\mapsto d+pa
+ \tag{SSP7}
+\]
+は射影とこの交換子の規格化を保ち、全巡回係数に対して$x_{11}\mapsto x_{11}+2p$と作用する。
+従ってSchur条件を課す前に、全点を$x_{11}=0$へ移せる。
+規格化後の全Schur基底は15本であり、正確に
+\[
+\begin{gathered}
+ x_3=L,\quad x_4=x_6=H,\quad x_7=M,\quad x_{12}=m,\quad x_{14}=x_{15}=1,\\
+ HL=HM=0,\qquad LM+H^2=-1/16,
+ \qquad\text{他の }x_j,\gamma\text{ は零}
+\end{gathered}\tag{SSP8}
+\]
+を与える。全式への逆代入も成立する。
+$H=0$, $L\ne0$, $M=-1/(16L)$と、$H=\pm i/4$, $L=M=0$の三chartに分ける。
+それぞれの実関係を厳密係数体で計算すると
+\[
+\begin{array}{c|c|c}
+ \text{chart}&\text{係数体}&(\dim A_0,\ldots,\dim A_5)\\\hline
+ H=0&\mathbb Q(L,m)&(1,4,10,20,35,57)\\
+ H=i/4&\mathbb Q(i)(m)&(1,4,10,20,35,60)\\
+ H=-i/4&\mathbb Q(i)(m)&(1,4,10,20,35,60)
+\end{array}\tag{SSP9}
+\]
+となる。四次まで一致することでは正則性を結論できず、五次元成分が必要な56を超える。
+元の五次関係行列のより大きな全小行列式の恒等消滅により、
+全許容値でこれらの五次元成分の下限が成立する。従って三chartは特殊値を含めて全排除される。
+
+全四交換子軌道を尽くしたので、所要のAS正則対象は存在しない。
+全消去は$\mathbb Q$上の多項式変数と明示した飽和で行い、
+Hilbert障害も一般点の階数をそのまま特殊点へ仮定する方法ではなく、元の行列の階数上限によって延長した。
+\end{proof}
+
+この射影と他の階数四射影との対応は系\ref{cor:cy-one-commutator-rankfour-complete}の表に示す。

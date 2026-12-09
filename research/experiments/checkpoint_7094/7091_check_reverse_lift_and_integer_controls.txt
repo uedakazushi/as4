@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7091_check_reverse_lift_and_integer_controls.py", line 14, in <module>
+    a,b=line[:-1].split('/');assert fmpq_mpoly(a[1:-1],pc)==v*fmpq_mpoly(b[1:-1],pc)
+    ^^^
+ValueError: too many values to unpack (expected 2)

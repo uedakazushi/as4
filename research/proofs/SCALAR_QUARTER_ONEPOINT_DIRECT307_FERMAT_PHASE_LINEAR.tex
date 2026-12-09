@@ -1,0 +1,36 @@
+\subsection{三混合平方ネットの全非零チャートでの位相の一次復元}
+\label{subsec:scalar-quarter-onepoint-direct307-fermat-phase-linear}
+節\ref{sec:scalar-quarter-three-mixed-top-K-open-reduction}の残余
+$v_0=1$, $t=v_1$, $txyz\ne0$ を扱う。このチャート全体で
+$v_2,v_6,v_7$ のうち任意の一つは他の座標から一意に復元される。
+
+\begin{proof}
+同節の九列の完全核の全列に $y^2$ を掛け、対応する元十二次交代行列を $C$ とする。
+$I=(0,1,6,7)$ とおくと $\operatorname{Pf}(C_I)=-y^4/2$ である。
+$T=(2,8)$, $J=(3,4,5,9,10,11)$ とし、順序付き Pfaffian から
+\[
+  S_{ij}=\operatorname{Pf}(C_{I,T_i,J_j})\qquad(i=0,1,\ j=0,\ldots,5)
+\]
+を作る。$\operatorname{Pf}(C_{I,2,8})=0$ なので
+$S$ の全十五の二次小行列式は、
+符号付きの $\operatorname{Pf}(C_I)\operatorname{Pf}(C_{I,2,8,J_j,J_k})$ である。
+元階数六なら $S$ の階数は一以下である。
+
+$e=(-y(x+zt),-y^2t,y^2,0,\ldots,0)$ とする。
+$eC$ の成分 $0,1,2,6,7,8$ は零、成分 $J_j$ は $-2S_{0j}/y^2$ である。
+$S$ の第一行が零なら $e$ は対称座標のみを使う非零の左核ベクトルになり、
+必須の六次対称ブロックの Pfaffian が零になる。
+従って $S$ の第二行は第一行のスカラー倍である。
+
+一方、$L=(1,1,1,x,z,y)^\top$ に対して $S_0L=0$ は完全核上の恒等式である。
+よって $S_1L=0$ であり、$H=(S_1L)/y^5$ は十七項の必要多項式となる。
+計算すると
+\[
+ \frac{\partial H}{\partial v_2}=\frac{zt}{2},\qquad
+ \frac{\partial H}{\partial v_6}=-\frac{xz}{2},\qquad
+ \frac{\partial H}{\partial v_7}=\frac{yt}{2}.
+\]
+三係数はすべてこの全チャートの単元であり、復元が従う。
+固定検算 \path{code/verify_scalar_quarter_onepoint_direct307_fermat_phase_linear.py} は
+元の九列から順序付き Pfaffian を生成し、十五の小行列式の符号を含む全恒等式を検証する。
+\end{proof}

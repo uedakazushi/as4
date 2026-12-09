@@ -1,0 +1,20 @@
+[
+  {
+    "truncated_bytes": 1,
+    "exit": 0,
+    "stdout": "PASS_FULL_RAW_SHA_AND_STRICT_GZIP_READ\n",
+    "stderr": ""
+  },
+  {
+    "truncated_bytes": 8,
+    "exit": 0,
+    "stdout": "PASS_FULL_RAW_SHA_AND_STRICT_GZIP_READ\n",
+    "stderr": ""
+  },
+  {
+    "truncated_bytes": 10,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "ERROR SHA\n"
+  }
+]

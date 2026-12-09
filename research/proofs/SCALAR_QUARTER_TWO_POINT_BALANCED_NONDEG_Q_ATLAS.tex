@@ -1,0 +1,192 @@
+\section{非退化釣り合い配置の全追加二次式と全域巡回核}
+\label{sec:quarter-balanced-nondeg-q-atlas}
+$S=\langle a,d\rangle$、$U_0=\langle ab,ad,bd-a^2,cd,d^2-ac\rangle$ とする。
+\begin{proposition}
+$U=U_0+\langle Q\rangle$ が二被約基点を持つ全射影は
+\[
+ Q=xa^2+yac+ub^2+vbc+wc^2,\qquad v^2-4uw\ne0
+ \tag{QBN1}
+\]
+で表される。その全同型は、追加式の非零倍率と
+\[
+ G=\operatorname{diag}(A,A^2/D,D^2/A,D),\quad AD\ne0,
+ \qquad J=(a,d)(b,c)
+ \tag{QBN2}
+\]
+から得られ、これ以外にはない。
+従って全射影は次の互いに交わらない二チャートで尽くされる：
+\[
+\begin{array}{c|l|l}
+ &Q&\text{全パラメータ作用}\\\hline
+ v\ne0&xa^2+yac+ub^2+bc+wc^2&
+ (x,y,u,w)\mapsto(x/r,ry,u/r^3,r^3w),\quad r\ne0\\
+ v=0&xa^2+yac+b^2+c^2&
+ (x,y)\mapsto(\zeta x,\zeta^2y),\quad \zeta^3=1
+\end{array}
+ \tag{QBN3}
+\]
+第一チャートでは $1-4uw\ne0$ とし、さらに $(x,y,u,w)\mapsto(y,x,w,u)$ を許す。
+第二チャートではさらに $(x,y)\mapsto(y,x)$ を許す。
+これらの作用による同値が、それぞれ射影同型の必要十分条件である。
+\end{proposition}
+\begin{proof}
+$U_0$ の基点は $a=d=0$ の直線だけである。
+実際、$a\ne0$ なら $ab=ad=0$ と $bd-a^2=0$ が矛盾し、
+$d\ne0$ なら $ad=cd=0$ と $d^2-ac=0$ が矛盾する。
+$b=1$ 上では $ab=a$、$(bd-a^2)+a(ab)=d$ であり、
+$c=1$ 上では $cd=d$、$d(cd)-(d^2-ac)=a$ である。
+従って直線上の全点で $U_0$ の局所イデアルは正確に $(a,d)$ である。
+追加式は直線上の二次式 $ub^2+vbc+wc^2$ を与えるから、
+二被約基点の必要十分条件は判別式の非零性となる。
+商の五基底は $a^2,ac,b^2,bc,c^2$ である。
+
+二基点から $S$ を復元でき、$U_0=U\cap SV$ も内在的である。
+また $U_0\cap\operatorname{Sym}^2 S=\langle ad\rangle$ なので、
+$S$ 上の全作用は二直線 $\langle a\rangle,\langle d\rangle$ を保つか交換する。
+$J$ 自体が $U_0$ を保つため、$a'=Aa,d'=Dd$ の場合だけ調べればよい。
+一般に
+\[
+ b'=Bb+Lc+\ell a+md,\qquad c'=Nb+Cc+na+od
+ \tag{QBN4}
+\]
+と書くと、$a'b'$ と $c'd'$ の商成分から $\ell=L=N=o=0$ となる。
+さらに $b'd'-a'^2$ の商成分は
+$(BD-A^2)a^2+mDac$、$d'^2-a'c'$ の商成分は
+$-Ana^2+(D^2-AC)ac$ である。
+可逆性より $m=n=0,B=A^2/D,C=D^2/A$ となり、(QBN2) を得る。
+逆方向の保存も全生成式で検証した。
+
+全商作用は
+\[
+ (x,y,u,v,w)\mapsto(A^2x,D^2y,A^4u/D^2,ADv,D^4w/A^2)
+ \tag{QBN5}
+\]
+と $J:(x,y,u,v,w)\mapsto(y,x,w,v,u)$ である。
+$v\ne0$ を倍率で一にし、$r=D/A$ と置くと第一行の作用となる。
+$v=0$ では $uw\ne0$ であり、代数閉体上で $r^6=u/w$ を解き、
+倍率を合わせると $u=w=1$ にできる。
+これを保つ残りの作用は $r^6=1$、追加式の倍率 $r^2$ であり、
+$\zeta=r^2$ と書けば第二行となる。
+$v$ の零・非零は全正規化群で保たれるので、二チャート間に同型はない。
+\end{proof}
+
+\begin{proposition}[巡回核の分裂と係数拡大]
+\label{prop:quarter-balanced-split-cyclic-kernel}
+$R_1=\mathbb Q[x,y,u,w]$、$R_2=\mathbb Q[x,y]$、
+$\widetilde R_j=R_j[i]$、$i^2=-1$ とする。
+(QBN3) の第 $j$ 行の十二元フレームに対し、元のスカラー中山 $iI$ の
+二百五十六巡回成分を六十六の交代係数で表す行列を $L_j$ とする。
+その核は $\widetilde R_j^{66}$ の階数十二の自由直和因子であり、
+$R_j$ 係数の多項式基底を持つ。任意の可換 $\widetilde R_j$ 代数 $B$ に対し
+\[
+ (\ker L_j)\otimes_{\widetilde R_j}B
+       \xrightarrow{\ \simeq\ }\ker(L_j\otimes_{\widetilde R_j}B)
+\]
+である。係数共役によって $-iI$ に対しても同じ結論を得る。
+構成にはパラメータを一つも反転しない。
+従って各幾何点の核は十二次元であり、判別式零の値でも線形主張は成立する。
+これはその値を二被約基点の分類に含めるという意味ではない。
+\end{proposition}
+\begin{proof}
+元の二百五十六巡回成分を有理係数へ分離し、六十六未知成分を消去する。
+この分離は実数値への制限ではない。実際、有理多項式行列 $L_{j,0}$ と
+語の反転・巡回から定まる行置換 $P$ に対して
+\[
+ L_j=(I-iP)L_{j,0},\qquad P^2=I,\qquad
+ (I-iP)^{-1}=(I+iP)/2
+\]
+である。従って両行列の核は $\widetilde R_j$ 上で一致する。
+第二行では定数ピボットだけで階数五十四となる。
+第一行では定数消去で一旦階数五十二に達する。
+残る二方向には、それぞれ $wR$ と $(uw-1)R$ という二行があり、
+\[
+ \begin{pmatrix}u&-1\\1&0\end{pmatrix}
+ \begin{pmatrix}wR\\(uw-1)R\end{pmatrix}
+ =\begin{pmatrix}R\\wR\end{pmatrix},
+ \qquad \det\begin{pmatrix}u&-1\\1&0\end{pmatrix}=1
+ \tag{QBN6}
+\]
+という二回の可逆行操作によって定数ピボットを得る。
+具体的には上三角成分の座標番号四十六、五十をピボットとする方向でこの操作を行う。
+従って全域で階数五十四、核次元十二となる。
+得られた基底に元の全巡回行列と独立左巡回行列を掛け、両方が零であることを確認する。
+より正確には、割ったピボットは非零有理定数だけであり、残余行は恒等的に零である。
+従って行・列の可逆操作で $L_{j,0}$ は階数五十四の単位ブロックと零ブロックへ移る。
+この分裂した形から核の自由性・直和因子性が従い、同じ可逆操作は任意の $B$ 上でも有効なので、
+平坦性を仮定しない係数拡大との可換性も従う。
+
+第一チャートの小行列式は、上三角行
+$(0,2,3,4,10,11,12,13,14,16,17,31)$ 上で $32768$、
+第二チャートは $(0,1,2,3,4,5,6,7,9,10,12,13)$ 上で $-524288$ となる。
+これらの行を単位行列に規格化しても分母は非零有理定数だけであり、
+基底のパラメータ次数はそれぞれ高々四、二である。
+\end{proof}
+第一形式 $Q=b^2+c^2+xa^2+yac+tbc$ では、$t$ が可逆な部分で $Q/t$ を取り、
+第一チャートに $(x/t,y/t,1/t,1/t)$ を代入する。
+$t=0$ への特殊化には第二チャートを用いる。
+これで第一形式の全幾何点の線形巡回核を扱える。
+この二つの記述だけから、$t=0$ をまたぐ任意の非被約係数環上の一つの基底を主張しない。
+巡回核の計算はAS十分性や候補の全被覆を前提としない。
+再現コードは \texttt{code/} 内の次の二ファイルである：\\
+\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_q\_atlas.py}。\par\noindent
+\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_uniform\_kernels.py}。\par\noindent
+本節は射影の全幾何と全域の線形巡回核を扱った。
+追加のPfaffian条件、各射影上のAS正則性、代数の全同型条件は別に必要である。
+$Q=bc$ および $Q=b^2+c^2$ の固定射影の分類と、追加式全域のAS分類は後続の別結果を用いる。
+
+
+\begin{proposition}
+上の全射影は、さらに次の互いに交わらない五形式で表せる。
+\[
+\begin{array}{c|l|l}
+ &Q&\text{条件}\\\hline
+ \mathrm I&b^2+c^2+xa^2+yac+tbc&t^2-4\ne0\\
+ \mathrm {II}&b^2+bc+xa^2+yac&x,y\in k\\
+ \mathrm {III}&bc+a^2+\lambda ac&\lambda\ne0\\
+ \mathrm {IV}&bc+a^2&\text{一点}\\
+ \mathrm V&bc&\text{一点}
+\end{array}
+\tag{QBN7}
+\]
+第一形式は $uw\ne0$、第二形式は $u,w$ の一方のみ非零の場合である。
+後三形式は $u=w=0$ であり、第三形式は $xy\ne0$、第四形式は一方のみ非零、
+第五形式は $x=y=0$ に対応する。第一・第二形式の全パラメータ作用は
+\[
+\begin{aligned}
+ \mathrm I:\quad &(x,y,t)\mapsto(r^2x,r^4y,r^3t),\quad r^6=1,
+ \qquad (x,y,t)\mapsto(y,x,t),\\
+ \mathrm {II}:\quad &(x,y)\mapsto(x/r,ry),\quad r^3=1.
+\end{aligned}
+\tag{QBN8}
+\]
+表示した有限群の軌道が射影同型の必要十分条件である。
+第二形式は $u\ne0,w=0$ に向きを選んだ表示であり、その中では交換作用を追加しない。
+第三形式の $\lambda$ は不変であり、$\lambda$ と $\lambda^{-1}$ を同一視しない。
+\end{proposition}
+\begin{proof}
+(QBN5) で $A=1,D=r$ とする。$uw\ne0$ なら $r^6=u/w$ を選び、
+追加式全体に $r^2/u$ を掛けると、$b^2,c^2$ の係数がともに一となる。
+他の三係数は $(r^2x/u,r^4y/u,r^3v/u)$ であり、判別式は
+$(v^2-4uw)/(uw)$ となる。正規化後の二係数をともに一に保つ条件は
+$r^6=1$ であり、残りの作用が第一行である。
+
+一方のみ非零の場合は $J$ で $u\ne0,w=0$ としてよい。
+判別式条件から $v\ne0$ であり、まず $v=1$ とする。
+(QBN3) の第一行で $r^3=u$ を選べば $u=1$ となる。
+残余条件は $r^3=1$ である。$J$ を含む作用は $u=0,w\ne0$ に移すため、
+選んだ向きの代表間の同型には現れない。
+
+$u=w=0$ の場合も $v=1$ とでき、全作用は
+$(x,y)\mapsto(x/r,ry)$ と交換である。
+$xy\ne0$ では $r=x$ により $(1,xy)$ とでき、積 $\lambda=xy$ は両作用で不変である。
+一方のみ非零なら交換と倍率で $(1,0)$、双方零なら $(0,0)$ になる。
+$(u,w)$ の非零成分数と、最後の三場合の $(x,y)$ の非零成分数は
+全作用で保たれるので、異なる行に同型はない。
+\end{proof}
+最後の三形式の射影安定化群は、全体スカラーを除くと、それぞれ
+$C_2$、自明群、$\mathbf G_m\rtimes C_2$ である。
+第三行の非自明元は交換の後に $r=\lambda$ を施すものである。
+ここで述べた群は射影を保つ群であり、その上の個々の代数の自己同型群を
+そのまま与えるという主張ではない。
+五形式は射影の分類である。全形式上のAS正則代数の存在条件は各形式の正則性定理で扱い、
+この射影分類や線形巡回核だけから十分性を結論しない。

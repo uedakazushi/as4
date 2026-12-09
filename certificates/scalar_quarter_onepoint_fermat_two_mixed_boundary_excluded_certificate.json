@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "scope": "Entire two-mixed boundary U=[ab+cd,ac+bd+xcd,ad,bb,cc,dd],all x.",
+  "conclusion": "No scalar +/-i,c0 AS-regular targets; x=0 is the already excluded ABC-only block.",
+  "uniform_full_kernel_dimension": 9,
+  "uniform_constraint_rank": 57,
+  "kernel_domain": "x!=0,unit pivots use only constants and x powers",
+  "all_nonzero_parameter_values_strict_QQ_unit": {
+    "case": "whole_boundary",
+    "singular_version": "4.4.1",
+    "script_sha256": "2ff07c3e5dedf9e6a77890117648a264e2ce5d9b8a2b58f8cdf59005539cb6f9",
+    "script": "certificates/scalar_quarter_onepoint_fermat_two_mixed_boundary_excluded/whole_boundary.sing",
+    "coordinate_substitutions": {},
+    "parameter_units": [
+      "x"
+    ],
+    "raw_border_count": 15
+  },
+  "argument": "15 raw bordered8Pfaffians+h*x*SSnum-1 form the unit ideal in QQ[v0..v8,x,h];only x-power denominators cleared,no parameter-leading division.",
+  "certificate_dependencies": {
+    "certificates/scalar_quarter_onepoint_fermat_graph_blocks_excluded_certificate.json": "b407a0f513d97f570e229283fab49c1b3f4c3a42b7c004e39a7f9878045d8e78",
+    "certificates/scalar_quarter_onepoint_fermat_remaining_atlas_certificate.json": "16b3eed4ce103058040ee04ac4d362b8c8090a4c598125494dfd0730f263569e"
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Two-mixed main chart,three-mixed chart,other one-point projections and global classification remain open."
+  ]
+}

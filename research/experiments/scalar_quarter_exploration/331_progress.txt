@@ -1,0 +1,6 @@
+331進行（未正式検証）: N3のell=c+d平方旗は全排除できる見込み。全graph/作用案は330_next_notes参照。genericG_cd(s,t,u)完全核N4,Nminor1,Mminor16s³(s+u)、H=(0,-16z2(s+u)(z2-z3)²,-8(s+u)(z2-z3)²(3z2-z3),0,0,0)、Fcol2=2(s+u)(z2-z3)a²。generic s(s+u)!=0は非零平方。
+4境界：(0,0,1)N7,Nminor128,Mminor(1-i)/4、Pf/Hファイル327_N3_cd_0_0_1_pf.json、6個全H²∈I liftが331_N3_cd_0_0_1_witness.txtにできた。(1,0,-1)N5,Nminor32,Mminor4+4i、Hall0。(0,0,0)はa,d交換で330のc010=(a²,ac,bc,cd+ad,d²)に一致するので全排除済。(0,1,0)は下で全排除。
+cd010=(a²,a(c+d),bc,cd+ad,d²)、N7,Nminor1,Mminor(1-i)/2、Pf122。good2成分は共通xi6=xi3=0,xi2=-xi4、さらにxi0=0またはxi1=-xi4。探索minAssは331_cd010_components.log。
+明示証明へ変換済み: g=xi6,xi3,xi2+xi4の各々について(g H_j)²∈I（18slots）、さらにH2²∈I、計19targetのliftが331_N3_cd_0_1_0_witness.txt。これでHnonzero⇒shared3conditions。代入するとH0,H3,H4zero、H1=H5=-xi5*(xi0xi1+xi1xi4+xi4²)、H2=-2xi0(xi1+xi4)xi5。H2nilかつHnonzero⇒H1nonzero⇒xi5!=0、従ってxi0(xi1+xi4)=0。2分岐が全てを覆う。
+分岐A:xi0=0,xi6xi3zero,xi2=-xi4、free xi1,xi4,xi5。分岐B:xi1=-xi4,xi6xi3zero,xi2=-xi4、free xi0,xi4,xi5。全11多項式関係列による一般Hilbertは両方[1,4,10,22,46,95]、A3>=22>20で全特殊値も排除可能。331_cd010_hilbert.log/生成script参照。RREFではAにd²、Bにa²が出るが、全特殊値の証明には3次下界を使う方が容易。
+331には4完全核、6+19=25多項式恒等式、2族A3下界、cd000/c010同値、全グラフ変換を検証する新verifier/TEXを作ればよい。まだ未作成。330はformal PASS、PDF3本再構築、paper719–721視覚確認、新規overflowなし。

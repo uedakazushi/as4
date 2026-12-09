@@ -1,0 +1,18 @@
+{
+  "scope": "Untrustedfinite-fielddiscoveryoutputsfrommsolveinputscontainingrationalconstantcoefficients",
+  "positive_control": "1454_msolve_GF_rational_positive_control_report.json:equivalentfraction/integerinputsgivedifferentideals",
+  "rule": "ClearallconstantdenominatorstointegersBEFOREmsolveGF;allnewinputsroundtripandpositivecontrol.",
+  "formal_QQ_theorems": "Notinvalidated;theirproofsusefullQQidentities/QQCASandnoGFassumption.",
+  "flagged_input_paths": [
+    "work/1448_lambda3_onezero_factored_GF.in",
+    "work/1304_lambda3_allzero_crossrank/nativeSat.in",
+    "work/1304_lambda3_allzero_crossrank/aux.in",
+    "work/1280_lambda3_lowzero_msolve/onezero.in",
+    "work/1280_lambda3_lowzero_msolve/allzero.in",
+    "work/1280_lambda3_lowzero_msolve/twozero.in",
+    "work/1298_lambda3_F0_lowzero_reduced/onezero1.in",
+    "work/1298_lambda3_F0_lowzero_reduced/onezero0.in",
+    "work/1298_lambda3_F0_lowzero_reduced/onezero6.in",
+    "work/1298_lambda3_F0_lowzero_reduced/allzero.in"
+  ]
+}

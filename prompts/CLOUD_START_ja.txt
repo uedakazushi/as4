@@ -1,0 +1,7 @@
+Cloudでの開始指示の正本は、リポジトリ直下の START_CODEX_ja.txt です。
+このファイルに版別の数学課題を蓄積しません。
+
+現在のエージェント自身が START_CODEX_ja.txt を読み、research/plan_ja.tex、AGENTS.md、research/HANDOFF.md、
+scripts/cloud_research_start.py が示す現在のtask promptから、具体的な未解決命題を進めてください。
+別のCodexを起動せず、選んだ入力profileと必要検証を確認し、通常main保存と共有research-hub-okawa更新まで行います。
+入力・Release認証・組版の未確認をPASSにせず、既存の予算・停滞gate・全validation_commandsを保持してください。

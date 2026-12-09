@@ -1,0 +1,1 @@
+< "work/327_N3_d_001_data.sing";ideal G=std(I);print("MODEL N3_d_001 GBSIZE "+string(size(G)));int j,k;for(j=1;j<=6;j++){for(k=1;k<=4;k++){if(reduce(H[j]^k,G)==0){print("NIL "+string(j)+"|"+string(k));break;}}}quit;

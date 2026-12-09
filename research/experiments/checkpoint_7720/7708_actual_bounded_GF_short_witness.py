@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,subprocess,runpy,time
+assert json.load(open('work/7707_short_GF_witness_control_certificate.json'))['status'].startswith('PASS_');R=json.load(open('work/7691_unprojected144_GF_export_report.json'));prefix='/tmp/as4-research/7708_actual_short_GF_witness_p1000000007';start=time.monotonic()
+with open('work/7708_actual_short_GF_witness.txt','w')as f:subprocess.run(['work/7706_bounded_GF_short_source_witness','/tmp/as4-research/7691_fixed_kappa5_unprojected144_p1000000007_matrix.bin.gz',prefix,'35',R['output_raw_sha256']],stdout=f,stderr=subprocess.STDOUT,check=True)
+N=json.load(open(prefix+'_report.json'));Path('work/7708_actual_short_GF_witness_extraction_report.json').write_text(json.dumps(N,indent=2)+'\n');print('ACTUAL_SHORT_GF_EXTRACTED',N,flush=True)
+verify=runpy.run_path('work/7673_check_fixed_GF_source_witnesses.py')['verify'];checked=verify('/tmp/as4-research/7691_fixed_kappa5_unprojected144_p1000000007_matrix.bin.gz',prefix+'_witness.bin.gz');checked['wall_seconds']=time.monotonic()-start;Path('work/7708_actual_short_GF_witness_identity_certificate.json').write_text(json.dumps(checked,indent=2)+'\n');print(checked['status'],checked['identities'],checked['wall_seconds'],flush=True)

@@ -1,0 +1,43 @@
+{
+  "status": "EXACT_CCURVE_UNIT_MODULE_P_LINEAR_REDUCTIONS",
+  "base_units": [
+    "xi",
+    "2xi-1",
+    "xi+1",
+    "xi-2"
+  ],
+  "basis_count": 617,
+  "source_span_complete": false,
+  "targets": [
+    {
+      "form": "v3 - v5",
+      "membership": false,
+      "residual_terms": 4760
+    },
+    {
+      "form": "v1 - v9*xi + 3*v9 - v10 + 4/9*v11*xi^2 + 20/9*v11*xi - 2/9*v11",
+      "membership": false,
+      "residual_terms": 4760
+    },
+    {
+      "form": "v4 + 2*v9 - v10 + 2/9*v11*xi^2 + 10/9*v11*xi - 1/9*v11",
+      "membership": false,
+      "residual_terms": 4760
+    },
+    {
+      "form": "v7 - 2*v9 - v10 - 3*v11*xi",
+      "membership": false,
+      "residual_terms": 4760
+    },
+    {
+      "form": "v8 - v9*xi + 3*v9 - 4/9*v11*xi^2 + 25/9*v11*xi + 2/9*v11",
+      "membership": false,
+      "residual_terms": 4760
+    },
+    {
+      "form": "v9 + 1/3*v11*xi + 1/3*v11",
+      "membership": false,
+      "residual_terms": 4537
+    }
+  ]
+}

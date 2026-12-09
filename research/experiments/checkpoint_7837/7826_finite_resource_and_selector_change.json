@@ -1,0 +1,14 @@
+{
+  "status": "EXPLICIT_BOUNDED_RESOURCE_AND_SELECTOR_CHANGE_PENDING_ACTUAL_VALIDATION",
+  "old_term_guard": 30000000,
+  "new_term_guard": 33000000,
+  "reason": "Verified batch19 output 30,325,002 terms exceeds the former guard by about one percent, while actual producer RSS stayed below 929 MiB; 1,800 MiB admission guard and 2,400 MiB within-step hard failure remain. Current /tmp available about 756 MiB, active compressed matrix about 320 MiB. Limit first actual batch to one pivot and require separate full replay.",
+  "new_candidate_frontier": 32,
+  "max_candidates_per_source": 1,
+  "source_samples": 16,
+  "target_samples": "all actual targets",
+  "prior_frontier": 12,
+  "prior_max_per_source": 2,
+  "new_producer_source_sha256": "62f4bf14c67b876091358340a6910935b54ffa1513141b34cca6a0701d131d07",
+  "no_new_coefficient_inversion": true
+}

@@ -1,0 +1,140 @@
+\section{可逆割線鉛筆の全閉点と自己同型群}
+\label{sec:direct345-secant-surface}
+\begin{theorem}\label{thm:direct345-secant-surface}
+(RP1) の可逆割線の四次元 AS 正則代数は
+\[
+ \kappa(\kappa+1)\bigl(2(\kappa+1)a^2+\kappa\bigr)(a^2-1)\ne0
+\]
+の各点につきちょうど一つの次数付き同型類である。いずれも Koszul である。
+(RP2) の $c^2=(2\kappa+1)(2a^2-1/(\kappa+1))$ を用いると、
+全次数付き自己同型群は $c\ne0$ で $\mathbb G_m\times\mu_2$、$c=0$ で
+$\mathbb G_m\times\mu_4$ である。両場合とも単冪共役類は恒等の一つで、その中央化群は全群である。
+\end{theorem}
+\begin{proof}
+$h=(\kappa+1)a^2$ とする。$a^2=1$ は定理\ref{thm:direct345-secant-special}で除外済みである。
+割線軸、$\kappa=-1/2$、$(2h-1)(h+\kappa)(h-1)=0$ は
+系\ref{cor:direct345-secant-axis}、定理\ref{thm:direct345-secant-special}、定理\ref{thm:direct345-secant-three-curves}による。
+以下、これらを除く候補域にいるとする。双対 $E$ は Frobenius 次元 $(1,4,6,4,1)$ を持つ。
+
+\paragraph{八方向の二つの核}
+命題\ref{prop:direct345-eight-split-directions}の被約八点を用いる。
+$F=(\kappa+1)u^2-1$ の枝を $0$、$J=c(\kappa v^2+1)-2a(2\kappa+1)v$ の枝を $1$ とする。
+方向対を $(l,m)=((x,y),(z,w))$ とし、その二平面を $W$ と書く。
+全八点で $xy\ne0$ である。枝 $0$ では $F=0$ から従う。
+枝 $1$ では $D=D_L$ を $u$ の二次式として $D_0,D_2$ を定数項と最高次係数とすると、
+$N=-\kappa(2\kappa+1)^2(h-1)(2h+\kappa)$ に対して
+\[
+ \operatorname{Res}_v(J,D_0)=N/(\kappa+1)^2,\qquad
+ \operatorname{Res}_v(J,D_2)=N
+\]
+であり、ともに非零である。$z,w$ について非消滅を仮定しない。
+
+(RP2) の六関係行列の第一枠に $(l,m)$ を代入した偶四行を $M$、奇二行を $B$ とする。
+同様に転置行列から $\widetilde M,\widetilde B$ を得る。$M,\widetilde M$ の階数は三である。
+その核ベクトルを $n=(n_U,n_V)$、$\widetilde n=(\widetilde n_U,\widetilde n_V)$ とする。
+各核の両ブロックは非零である。例えば純 $U$ の核ベクトルがあれば、可逆な (RP2) の純 $U$ 行列より
+全二行二列行列が $l$ とそのベクトルの組で消え、矛盾する。$V$ 側は $G$ の可逆性、転置側も同様である。
+
+$B=(B_U\ B_V)$、$A_0=B_U n_U,\ A_1=B_V n_V$ とし、転置側も同じ記号にチルダを付ける。
+次の恒等式を使う。
+\begin{enumerate}
+\item $(n_U,n_V)$ と $(\widetilde n_U,\widetilde n_V)$ の方向対は相手の枝の因子を消す。
+\item $A_0\wedge A_1=\widetilde A_0\wedge\widetilde A_1=0$。
+第一行を添字 $1$ で表すと
+$A_{0,1}\widetilde A_{1,1}-A_{1,1}\widetilde A_{0,1}=0$。
+\end{enumerate}
+ここで各方向対の $D_R=0$ または $D_L=0$ は偶四式そのものから従う。
+従って第一の恒等式と $D_L-D_R=FJ$ により、両核の方向対は八点のうち相手の枝に属する。
+
+\paragraph{平方係数と零化直線}
+第一の恒等式により $n_U$ の二座標 $X,Y$ はともに非零で、転置側でも同様である。
+$A_0=(-wX-zY,-\kappa wX-(\kappa+1)zY)$ は $(wX,zY)$ の可逆線形像だから非零。
+$\widetilde A_0=(-w\widetilde Y,z\widetilde X)$ も非零である。
+$B_V$ と $\widetilde B_V$ は $xy\ne0$ の下で可逆なので $A_1,\widetilde A_1$ も非零である。
+従って $S A_0+A_1=0$ を満たす非零の $S$ が一意に存在する。
+転置側にも同様の平方係数があり、第二の恒等式で稠密開上同じ値となる。
+各点で非零ベクトル間の比例係数として局所的に正則であるため、両者は全点で一致する。
+$l,m$ の基底を変えるときは同じ基底を両側で使う。従ってこの一致は方向対の斉次表示に依存しない。
+
+$s^2=S$ と取る。$p_\pm=l\pm s m$ に対し右零化直線は
+$(n_U,\pm n_V/s)$ で張られ、左側はチルダ付きの式で張られる。
+実際、偶四行の核を代入して残る条件は $S A_0+A_1=0$ である。
+左右階数は三で、符号対の左零化直線は相異なる。
+右零化元 $q$ の方向対は八点に属し、$pq=0$ であるから、その方向対では
+$q$ の係数比の平方が左側の一意な平方係数となる。
+それは同じ点の右側の平方係数でもある。よって $q$ は次の符号対のどちらかで、右零化元の集合は閉じる。
+
+\paragraph{共通の次数二の元}
+$T=E_1$ とする。$p_+T+p_-T=WT$ の次元は五で、各 $p_\pm T$ は三次元なので交わりは直線である。
+$e=(e_U,e_V)\in\ker B$ から
+\[
+ f(e)=M_Ue_U+S M_V e_V
+\]
+という共通の偶二次式を得る（$M_U,M_V$ は $M$ の二列ずつ）。
+実際 $p_+(e_U,s e_V)=p_-(e_U,-s e_V)$ である。
+$\ker B$ は二次元で、$\operatorname{rank}(M_U\ S M_V)=3$ よりこの写像の像は非零。
+したがって像は交わりの直線全体で、全点で $f$ を局所的に生成元として選べる。
+前節と同様に $r_f=(\langle f e_i e_j\rangle)_{ij}$ は偶関係である。
+その二つの対角ブロックを $P,Q$ とすると、両者の行列式は零で、
+その左核の方向対は元の枝の因子を消す。これらの恒等式の検算は次段に示す。
+両ブロックは非零である。実際、(RP2) の $F,G$ と偶トップ対合が可逆で $f\ne0$ だからである。
+従って $r_f$ の階数は二。左核には $D_L=0$ も成り立つので左核は同じ枝の八点の一つである。
+
+\paragraph{二変数恒等式の検証と特殊化}
+上記の恒等式は $\mathbb Z[u,v,c,a,\kappa]$ で検算する。手順は
+\path{code/verify_semisimple_direct345_secant_surface.py} に示した。
+$x=z=1$ の座標で $M,\widetilde M$ の最初の三行の符号付き三次小行列式を核の代表に使う。
+交わりには $e=(0,u,(\kappa+1)u,-1)\in\ker B$ を使い、
+$f$ に $A_{0,1}$ を掛けて分母を払う。純 $U$ 行列を $F_U$ と書くと、
+偶関係係数は $\operatorname{adj}(F_U)^{\mathsf T} f$ で与えられる（非零の共通倍率を除く）。
+$P,Q$ の行列式と、それぞれの第一列に直交する方向対の枝因子を検証する。
+枝 $0$ ではまず $v$ で $D$、次に $u$ で $F$ を用い、枝 $1$ ではまず $u$ で $D$、
+次に $v$ で $J$ を用いて擬除算する。最後に $c$ について
+$(\kappa+1)c^2-(2\kappa+1)(2h-1)$ で擬除算し、記載の全恒等式の剰余が零になる。
+
+$\kappa=1,a=5/2,c=6$ で全八点がこのアフィン座標に入り、各除算の先頭係数は非零である。
+また核の代表、左右の第一行の平方係数の分子・分母、および $P,Q$ の第一列が各点で消えないことを
+同じ検算で単位イデアル判定する。命題\ref{prop:direct345-eight-split-directions}の有限エタール被覆の
+各成分がこのファイバーを通るため、恒等式は各成分の稠密開集合で成立する。
+全域への延長には順に、一定階数の偶評価核の射、非零な比例係数、
+交わりの直線を使う。各ブロックの行列式の消滅はその直線上の閉条件であり、
+階数一と分かった後は左核の枝条件も閉である。このため選択した列や第一行が特殊点で消えても結論が従う。
+なお上の検査点は $\kappa=1$ を除かない開集合を取っている。
+
+八方向について、符号対、$\ker r_W$ の置換（命題\ref{prop:direct345-eight-split-directions}）、
+交わりの左核という定理\ref{thm:direct345-secant-split-pair}の証明の三条件が全て揃った。
+同じ完全列と超平面の補題から $E$ は Koszul となり、Frobenius 双対性で元代数は四次元 AS 正則である。
+通常同型の一意性は (RP1) による。
+
+\paragraph{復元に用いる群}
+中山の二つの固有平面と内在する Segre 二点を用いると、(RP1) の計算により各自己同型は
+二点を保つか同時交換する。保つとき奇二関係により各平面上で一様な倍率 $\lambda,\mu$ を持ち、
+偶関係が可逆行列間のグラフであるため $\lambda^2=\mu^2$。
+従ってこの部分はスカラーと $N=\operatorname{diag}(1,1,-1,-1)$ が生成する。
+同時交換の場合、(RP1) の規格化は $c\mapsto-c$ である。具体的に
+$p^2=-(\kappa+1),q^2=\kappa$ として $x\mapsto p y,\ y\mapsto x/p,\ z\mapsto q w,\ w\mapsto-z/q$
+は六関係を $-c$ 側の関係空間へ運び、平方が $N$ となる。検算でもこの包含を全係数で確認する。
+$c=0$ のときだけ同時交換が自己同型となり、その生成する位数四の群とスカラー群の交わりは自明である。
+これで表示の二つの群を得る。標数零ではこれらの群の元は全て半単純であり、単冪についての結論が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:semisimple-minus-only}
+半単純基底の分類には、以下に引用する各層の分類と、
+負恒等 $(-1,-1,-1,-1)$ の層の分類を用いれば十分である。
+\end{corollary}
+\begin{proof}
+系\ref{cor:semisimple-two-base-spectra}で残る二対二符号対合を確認する。
+定理\ref{thm:direct332-one-pure-odd-two-empty}の跡の議論により、
+奇二次関係数は二または四である。少なくとも一方の純四次項が零の全域は同定理で尽きる。
+両純項がある場合、四奇関係は定理\ref{thm:direct344-both-pure-nondegenerate-factor}と
+そこで引用する純平方因子の分類、二奇関係で交代語係数が零の部分は定理\ref{thm:direct340-separated-mixed-complete}による。
+残る二奇関係を定理\ref{thm:direct345-mixed-rank-two-pencils}の内在鉛筆で分けると母線は排除される。
+特異な隣接行列について、接線は定理\ref{thm:direct346-tangent-drop}と定理\ref{thm:direct349-tangent-filtration}、
+割線の三成分と反対角は定理\ref{thm:direct347-sparse-secants}、対角は定理\ref{thm:direct348-diagonal-secant-filtration}で尽きる。
+可逆な隣接行列については、接線の全閉点が定理\ref{thm:direct345-tangent-open}、
+割線の全閉点が本定理で判定された。これで二対二符号対合の全分岐が閉じる。
+\end{proof}
+
+負恒等の全係数分類は定理\ref{thm:scalar-minus-terminal-cover}で与えられる。
+これらの終端分類と有限下降を接合した全対象の分類は、
+主論文の定理\ref{thm:global-classification-atlas}にまとめる。

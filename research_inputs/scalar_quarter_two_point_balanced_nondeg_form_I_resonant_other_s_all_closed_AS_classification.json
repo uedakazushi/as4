@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "scope": "Every closed member of the explicit primitive other-s family on Punit domain T_r: Koszul AS4 iff u!=(3-2r)^2. Exact full graded class parameter u in k* minus {delta,-delta,delta^2}; full Aut Gm x mu2 at u=kappa,1 and Gm elsewhere. Both r and scalar Nakayama signs.",
+  "limitations": [
+    "The theorem classifies this explicit other-s family on its principal-Pfaffian nonzero domain T_r.",
+    "Pzero points in other charts and the third generic class component remain unclassified here.",
+    "Full closed original candidate exhaustion, full AS4 classification, independent audit and novelty remain open."
+  ],
+  "proof": "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_OTHER_S_ALL_CLOSED_AS_CLASSIFICATION.tex",
+  "uniform_literals": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_uniform_Koszul_literals.json",
+  "projective_literals": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_projective_classification_literals.json",
+  "local_literals": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_all_closed_AS_classification_literals.json",
+  "generic_certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_uniform_Koszul_certificate.json",
+  "filtration_reference": "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json",
+  "parents": [
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_uniform_Koszul_certificate.json",
+      "status": "PASS_RESONANT_OTHER_S_EXPLICIT_D221_OPEN_ALL_CLOSED_KOSZUL_AS"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_all_closed_AS_existence_certificate.json",
+      "status": "PASS_ALLCLOSED_RESONANT_CURVE_AS_EXISTS_IFF_XY_NOT17"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_fzero_all_closed_isomorphism_and_Aut_certificate.json",
+      "status": "PASS_EXPLICIT_RESONANT_FZERO_AS_FAMILY_ALL_CLOSED_FULL_ISOMORPHISM_AND_AUT"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_q_atlas_certificate.json",
+      "status": "PASS"
+    },
+    {
+      "certificate": "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_projective_AS_classification_certificate.json",
+      "status": "PASS_OTHER_S_PRIMITIVE_CLOSED_BOUNDARY_AS_E77_OPEN_AND_COMPLETE_AS_ORBIT_CLASSIFICATION"
+    }
+  ],
+  "pinned_sha256": {
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_all_closed_AS_existence_certificate.json": "a14a155b5358ff2ba1f759c2d0e0cdbb2e03e1056427aebff346fbe807219555",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_generic_complete_certificate.json": "9fc3a2d1e2296889e5006fd05cb880823e16dc23c1cb8370f1230a0f8ed38bde",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_fzero_all_closed_isomorphism_and_Aut_certificate.json": "e75d866c7a700c8b5b58a00dc41cf6ffe332916e2961357680f251c6e16ea05d",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_projective_AS_classification_certificate.json": "9b5f8e8a8e8dff8c63120f1b0b73bc737f61e72aec4b0e50d39bdd13aae927c3",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_uniform_Koszul_certificate.json": "b68728878d2d3dc04c4680d4ff12f37699a752a7df94918ca67c4f4ca073e8fa",
+    "certificates/scalar_quarter_two_point_balanced_nondeg_q_atlas_certificate.json": "361527a5882133a3ae94b91ef601f3a6904864e57eab01840dc16f9a49834629",
+    "code/apolar_finite_filtration_basis_trace.py": "94e26e9335729396037acc375177fe32ee7673bd44d7b6598faa59e7db9c1eee",
+    "code/exact_etale_matrix_inverse.py": "b59e878b479d094a9d6dcc9f71a77b73de66295972f9c55d7df45dce566b7104",
+    "code/exact_gaussian_multivariate_function.py": "cf47e1fb2847255a346b516c5070a60f3a67e3c32ce5ccde053172898fadb33b",
+    "code/exact_iterated_quadratic_algebra.py": "7c3f43a15b3d1213e7c752c7b06d8fc6e40a98baa6b12c8f8c1979c609ca479f",
+    "code/finite_split_fiber_product.py": "9ad78e637292b54bd827ac6d7b3e06f39490eb5f339c720d10cf8f8085da9379",
+    "code/first_I_resonant_full_candidates.py": "2d8180ba7e945d0940721fb43793985e6f39200fb6b432703e2737ee7ce22889",
+    "code/first_I_resonant_fzero_uniform_Koszul.py": "d0eabe523f4a0346c5153a8519f6b3410be9420f4f71a226bb3ae2c56f5a31c2",
+    "code/first_I_resonant_other_s_all_closed.py": "037fa9567253a757f983cbf49b19d2fd9f82cabdf0c1071397fb8bd1f0d79330",
+    "code/first_I_resonant_other_s_projective_classification.py": "b94d9c741941cf12702849d891bb392952b4aee60890709e9bc60126e4519705",
+    "code/first_I_resonant_other_s_rational_model.py": "79a29ebb975ce5a6e7fc6eaf1645ea2068f0f59f7c2eeefad3814d8ec82a4996",
+    "code/first_I_resonant_other_s_uniform_Koszul.py": "dc340e8f2696e89c62047b80d73b755aa4a275192d5972d242b7ea3ce871b510",
+    "code/first_I_tzero_resonant_quartic.py": "ea8456d577b5f6a133206323ad3ff3921c77f3b595f6ca9217210a492e56c575",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_all_closed_AS_existence.py": "e6297fb4edfe85c042b69e4509be9f2e4a8d5ac88aec55b329494cdf20ece069",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_resonant_fzero_all_closed_isomorphism_and_Aut.py": "c7a648b5ba3fbe204e2841da28c4b0c625952454e2ead3d855efdf8873566775",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_all_closed_AS_classification.py": "e2da797e44979371d61c11de3aa5f9857e44093d6c3d8175ccdf752501094b55",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_projective_AS_classification.py": "57a598ae1dda1050f7ea63e4eeb96a919d85648311a311a65f26073ad54d9845",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_uniform_Koszul.py": "b6b09f5ec2044f268540ed5e3aa2db93b13d46417421fab4ff584e8e062af8fd",
+    "code/verify_scalar_quarter_two_point_balanced_nondeg_q_atlas.py": "563349d1014893be7c850dd1cbb21f6891f96e1ee540868ccdc92a30d717d394",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_CURVE_ALL_CLOSED_AS_EXISTENCE.tex": "432be50b4b3fb0ef9ca9ef158daa41aaea082602fa61f6d7323f9bbd14703b4f",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_CURVE_GENERIC_COMPLETE.tex": "9fbde54d6ebc3d0ad63ea6761a7547c1753caaa6fda3a0ecb8f1841ea88e2dbb",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_FZERO_ALL_CLOSED_ISOMORPHISM_AND_AUT.tex": "e5d261397ad93bfb525c6f7c8823fcacf1f9e7dbca612ca98018a3eb24dfedc3",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_OTHER_S_ALL_CLOSED_AS_CLASSIFICATION.tex": "a1893f13ec21ac2505fa068b25322e44159782fb5bd6b5135ea5d468b4b02a13",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_OTHER_S_PROJECTIVE_AS_CLASSIFICATION.tex": "f5fa6f5fada7ed3f485ccfb2ec3abe8f53ca097913b2316ff48b16806bb7ce85",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_RESONANT_OTHER_S_UNIFORM_KOSZUL.tex": "0f070cd635a9e0e46c26b5bf7db30cc11c93d8f74e359d90336a476d20ec6450",
+    "research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_Q_ATLAS.tex": "22c21272b44afc76d6fdc1d707ad0c76e51571aa917e74a53b4c01357e54db46",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_binary_zero_filtration.json": "a38fcdc4edb161b9683bcc63119ed7b5d4d0822134f6debe3ff6d41968ed2b18",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_fifteen_necessary_quadrics.json": "5f49b4214c114ee0818528d42414e42b91f886318cc34151ea223ce5c424f55b",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_generic_three_parameter_AS_family.json": "fcb3467c0462d9d5b36b721e06ebe862591d37518926d9f009137577f5b0377a",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_all_closed_AS_existence.json": "b19919a59ad2770798ee136e44f4a914e9c1220eeb29ce5018f50afdb83cb42a",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_curve_generic_complete.json": "bb364294a2ce948f1fc846bc5df60fc588b1bac522235dbc19f0a5ba3e55a1bb",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_fzero_all_closed_isomorphism_and_Aut.json": "02cd8e1ea8079b812309de535c0ee13cfc38f23340dc58b3273d238cf3e76727",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_all_closed_AS_classification_literals.json": "92dc899e604ab05bf38c2344975d8c4b9af52bea5db3ac7eb2ba0a0403c2358b",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_projective_AS_classification.json": "8754923474f0d045d62c018210a75df9517f6f38b72a8f030e46342646d146d3",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_projective_classification_literals.json": "b0cdf3e7167d203f15d0a350cb056607580eb32e46ccc4d3bbe0c7fad4271785",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_uniform_Koszul.json": "ef90bbadab2fa909b212ae15210b4bcba13b91b7165e4dedfacd8ca736f32096",
+    "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_I_resonant_other_s_uniform_Koszul_literals.json": "61dc233b392f910a7bacae8592c813c3bb535dd7a917356986f68aa79d7e4897"
+  }
+}

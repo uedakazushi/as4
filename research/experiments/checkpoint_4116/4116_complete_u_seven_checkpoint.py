@@ -1,0 +1,11 @@
+from pathlib import Path
+import json,shutil
+qa=json.load(open('work/4114_infinite_class_PDF_diagnostics.json'));assert len(qa)==3
+summary='Formal671 COMPLETE/native90.3182sec/all3matchingPDF'+ '/'.join(str(x['pages'])for x in qa)+'. Entireu7 inclf0infinity andfiniteclass: originalPunit12reducedKoszulASpoints,2iso/sign,AutgrGm,total4classes;class[f:tw]=[0:1],[1:-1]. Exact3towerfield sqrt7/3/2, Pf9U/-432U7, each11ideal197norms; finitebranchauxQsquareEXACT0, directeps0coefficientfield replay197normsPASS. QQsqrt7P1len36 fillsby12AS*3reps. PDFrefs/rerun0authorsblankhboxes0/3/3;proofactualpagesvisualPASS. makecheck/diffcheckPASS. OtherfiniteASsufficiency/offaxis/fullAS4/audit/noveltyOPEN.'
+nextact='CONTINUE: work4115 alternateREVERSEpivotgenericfiltration running, sameexactoriginaltensor/6points and11idealcolons, differentminors mayremoveartificialnormexclusions. Compareactualnormfactorinventorywith666, takegcdofopencomplements; doNOTassertallASuntilQQnormidentities/factorcoprimalityandregularpointcoords verified. Remaining10UF degrees8aux,14,4,8,6,6,8,10,24,8. GFrootgrowth/filtration probes alternative. Failed4109degree8shortcutREJECTED (removedonlyu7/4). Genericnewdchart4100same24factors,scalarQQnQrescale4106onlyphysicalu4. DoNOTrerunparentcertificatewritingtails(hashespinned). Noagents/nofinal.'
+p=Path('research/STATE.json');d=json.loads(p.read_text());d['migration_status']['local_repository']='main671_complete_all_PDFs';d['migration_status']['local_exact_verification']=summary;d['last_checkpoint']['kind']='formal671_complete_all_PDFs';d['last_checkpoint']['summary']=summary;d['last_checkpoint']['next_action']=nextact;d['last_checkpoint']['verification'].append(summary);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n');p=Path('research/HANDOFF.md');p.write_text('## Formal671 COMPLETE/all3PDFs; alternatepivotASopen next\n\n'+summary+'\n\n'+nextact+'\n\n'+p.read_text())
+out=Path('research/experiments/checkpoint_4116');out.mkdir(exist_ok=True)
+for ix in range(4109,4117):
+ for f in Path('work').glob(str(ix)+'*'):
+  if f.is_file()and f.suffix in ['.py','.txt','.json','.png']and f.stat().st_size<3000000:shutil.copyfile(f,out/f.name)
+(out/'README.txt').write_text(summary+'\n\n'+nextact+'\n');print(summary)

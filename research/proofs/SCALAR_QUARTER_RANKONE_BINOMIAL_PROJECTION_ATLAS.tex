@@ -1,0 +1,62 @@
+\section{残余対角型・Jordan型の共通疎座標}
+\label{sec:quarter-rankone-binomial-atlas}
+前節の四つの残余型を同じ疎な射影で扱える。
+これは幾何的座標の帰着であり、以下の定理だけではAS正則性を主張しない。
+\begin{proposition}
+$\chi=0,1$、$\tau\ne1$ に対して
+\[
+ U_{\tau,\chi}=\langle a^2,b^2,ac-ad,ac-bc,\tau ac-bd,cd+\chi ab\rangle
+ \tag{QBA1}
+\]
+と置く。$\tau\ne0,\pm1$ は $\mathrm D_\chi$ の全型を被覆し、
+$\tau=0$ は $\mathrm J_\chi$、$\tau=-1$ は $\mathrm T_\chi$ に属する。
+非零パラメータ間の全幾何的同型は、同じ $\chi$ で
+$\tau'=\tau$ または $\tau'=\tau^{-1}$ に限る。
+全 $\tau\ne1$ で元の完全巡回線形核は十二次元である。
+\end{proposition}
+\begin{proof}
+最初の五式の混合対は $K_\tau=\left(\begin{smallmatrix}1&1\\1&\tau\end{smallmatrix}\right)$
+で、その行列式は $\tau-1$。
+\[
+ a\mapsto a+ib,\quad b\mapsto a-ib,\quad c\mapsto c,\quad
+ d\mapsto\frac{1+\tau}{2}c+\frac{i(\tau-1)}2d
+ \tag{QBA2}
+\]
+は行列式 $\tau-1$ の変換であり、最初の五次元空間を標準の $U_0$ に移す。
+第六式の像は
+$\chi(a^2+b^2)+(1+\tau)c^2/2+i(\tau-1)cd/2$ である。
+対応する二変数対称行列は
+\[
+ M_\tau=\begin{pmatrix}(1+\tau)/2&i(\tau-1)/4\\i(\tau-1)/4&0\end{pmatrix},
+ \quad \det M_\tau=(\tau-1)^2/16,\quad
+ (\operatorname{tr}M_\tau)^2-4\det M_\tau=\tau.
+ \tag{QBA3}
+\]
+$\tau=0$ では $M_0-I/4$ は非零で平方零なので、スカラー型を混入しない。
+$\tau=-1$ はトレース零である。
+その他では $z^2=\tau$ とすると固有値は $(z+1)^2/4,(z-1)^2/4$ であり、
+旧パラメータは $\lambda=((z-1)/(z+1))^2$ となる。
+逆に許された任意の $\lambda$ についてその平方根から $\tau$ を構成できる。
+全幾何的不変量 $4(\tau+1)^2/(\tau-1)^2$ の差は
+\[
+ \frac{-16(\tau-\tau')(\tau\tau'-1)}{(\tau-1)^2(\tau'-1)^2}.
+\]
+逆数への同型は $(a,b,c,d)\mapsto(\sqrt\tau b,\sqrt\tau a,c,\tau d)$ で明示される。
+
+被覆は次の基底選択でも直接確認できる。
+トレース非零で混合残余をshearで消した後、$S$ の二つの平方方向を $a^2,b^2$、
+非退化二変数式の二因子を $c,d$ に取る。
+可逆な混合対 $K$ は、行・列の倍率と交換によって、非零成分が四つ、三つ、二つの場合に
+それぞれ $K_\tau$、$K_0$、対角行列へ移る。
+前二者が全対角型・Jordan型、後者が別に扱ったスカラー型である。
+$S^2$ の残余は $\chi ab$ に正規化できる。
+
+完全核の検査では $u=\tau-1$ と置き、$u$ の単項式のみを可逆化する。
+全二百五十六巡回式の消去の全ピボットはこの環の単元であり、階数五十四、自由座標十二を得る。
+元の全式への代入、自由座標上の単位行列、独立な左巡回式も検査した。
+従って一般値から特殊値への階数推測を使っていない。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_rankone\_binomial\_projection\_atlas.py}。
+\par\noindent
+$\tau=1$ はこの座標変換の階数低下点であり、ここから他配置について結論しない。

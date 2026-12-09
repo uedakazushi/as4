@@ -1,0 +1,65 @@
+\subsection{横断可逆束の反対角表の完成}
+\label{subsec:minus-star-graph-antidiagonal-nonzero}
+\begin{theorem}\label{thm:minus-star-graph-antidiagonal-nonzero}
+反対角表 (IA) で $D=1$ とする。第二垂直係数を $k$ とし、$e=g+k$, $n=e/k$,
+$v^2=k(k-g)/(k+g)$ と置く。このとき $k(k+v^2)\ne0$。
+\[
+ F(v)=v\bigl(v^4-(1+8C)k^2\bigr)+4k(v^2-k).
+\]
+所定の四次元 AS 正則性の必要十分条件は $F(v)F(-v)\ne0$ である。
+全許容点で代数は Koszul であり、正規化した $(A,B,C)$ が完全同型不変量である。
+自己同型群はスカラー群で、ただ一つの単冪元の中央化群は全群である。
+定理\ref{thm:minus-star-graph-antidiagonal-slice}と併せ反対角表の全点を分類する。
+\end{theorem}
+\begin{proof}
+$k=1/(B-C^2)$ と $e=-1/(A-BC)$ は単元であり、
+$k+v^2=2k^2/e$。逆に独立な $k,v,C$ から
+\[
+ g=k(k-v^2)/(k+v^2),\quad B=C^2+1/k,\quad A=BC-1/e,\quad
+ j=-(C+1)k+k^2/e
+\]
+で全候補を得る。$v$ の符号が変わっても係数は同じである。
+新しい $y$ を旧 $y+Cx$ に取ると六関係は
+\[
+\begin{gathered}
+ [z,x]=g[z,t],\qquad  [x,y]=e\{t,z\},\\
+ \{t,x\}=-[y,z],\qquad \{t,y\}=-n[z,t],\\
+ (x+kt)^2/k+y^2=0,\\
+ -x^2/e+\{x,y\}/k+2Cy^2+z^2+(-k+k^2/e)t^2-n[z,t]=0 .
+\end{gathered}
+\]
+係数の消去を直接行うには、最初の四式から最後の二式の混合部分を消し、
+六式の $zx,xy,tx,ty,yy,zz$ 成分を使えばよい。その小行列の行列式は一である。
+\path{code/verify_scalar_minus_one_odd_star_graph_antidiagonal_nonzero.py}
+は生成元を変えた元の全トップの全列が六式の線形結合であることを確認する。
+
+$F(v)=0$ なら $v\ne0$ で、$C$ は $k,v$ の有理関数として一意に決まる。
+六式による $\mathbb Q(k,v)$ 上の五次元数は $59$（同コード）。
+分母は $k v(k+v^2)\ne0$ 上で定義され、全特殊化で少なくとも $59$ 次元ある。
+$F(-v)=0$ は平方根の符号を逆にして同じである。
+
+積 $F(v)F(-v)$ が非零の場合、apolar 双対 $E$ の一次空間で
+\[
+ p_\pm=t+gx\pm nv y,\qquad q_\pm=t-kx\pm v z,\qquad
+ b=nv x+n y+z,\qquad d=nv x-n y+z
+\]
+と置く。右一次零化線は
+$p_+\to q_+\to p_-\to q_-\to p_+$ の順であり、
+各線の左右の一次乗法はともに階数三である。四平面を
+\[
+ P_0=\langle p_+,y\rangle,\quad P_1=\langle q_-,b\rangle,\quad
+ P_2=\langle q_+,z\rangle,\quad P_3=\langle p_+,d\rangle
+\]
+とする。各平面の第一生成線に第二生成元を加えた右 colon は、次の平面が生成する右イデアルである。
+$P_0$ に $z$ を加えた $H$ の段の colon は $H$ 自身の生成イデアルとなる。
+実際、$P_0$ は交換子 $[z,x-gt]$ の支持の零化平面であり、この交換子の $z$ での縮約は $H$ を消す。
+
+検算では $\mathbb Q[k,v,C]$ で $k(k+v^2)F(v)F(-v)$ を逆元にする。
+各 $P_iE_1$ の次元五、各平面の共通左一次零化空間の消滅、$H E_1=E_2$、
+および表示した一次 colon の積の包含を単元を用いる行列消去で確かめる。
+$v=0$ をこの環から除かない。定理\ref{thm:minus-star-graph-invertible-line}と同じ
+Frobenius 次元計算により、上記の等式は全次数で成立する。
+最後に $H$ から $E_1$ へ進む段の colon は極大同次イデアルである。
+よって双対に Koszul filtration を得て、六関係が所定の四次元 Koszul AS 正則代数を与える。
+同型と群は定理\ref{thm:minus-star-graph-invertible-orbits}による。
+\end{proof}

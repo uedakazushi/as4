@@ -1,0 +1,25 @@
+{
+  "status": "VERIFIED_THREE_INDEPENDENT_UNIT_ROW_PROJECTION_PRIMARY_ADOPTED_AFTER_ENTIRE_PARENT_RAW_GZIP_BYTE_INVERSE",
+  "time_utc": "2026-11-06T03:26:59.874163+00:00",
+  "primary": "work/7327_retry_actual_three_independent_unit_row_projection_factorized.bin.gz",
+  "primary_physical_path": "/tmp/as4-research/7327_retry_actual_three_independent_unit_row_projection_factorized.bin.gz",
+  "primary_compressed_sha256": "ecd7fbf015aeea8c9cb744a57742318270a17cfdd755ccc31e5462c7b968970d",
+  "primary_raw_sha256": "b308d4fd7f40914112ae74e1f693a8a1aebe1b749589340cca63dabf28a27dc2",
+  "removed_link": "work/7314_actual_streamed_division_recovery_factorized.bin.gz",
+  "removed_physical_cache": "/tmp/as4-research/7314_actual_streamed_division_recovery_factorized.bin.gz",
+  "bytes_reclaimed": 3264303435,
+  "full_inverse_binding": "work/7328_full_actual_three_unit_projection_inverse_binding.json",
+  "sources": 634,
+  "rows": 277,
+  "gzip_level": 1,
+  "target_rows": [
+    277,
+    277,
+    277
+  ],
+  "all_targets_nonzero": true,
+  "all_actual_row_ZZ_identities": 1911,
+  "actual_target_plusone_negatives": 9,
+  "regeneration": "7212 inverse child7327_retry with7324literal reconstructs7314entireRAW/gzip1. Then7250prefix7314 and parentgzip6 reconstructs7276; keepactual7302Cp/lambda/oldDest referencedby7314operators.txt. No sourcevalue scaling.",
+  "next_method": "Global polynomial coefficient ansatz on full277logicalrows with eightfullsourceanchors. Constants under both raw and first-knownunit-normalizedrows are ruled out by combined exact modular polynomial-coefficient ranks + actualfinitefullsource constraints (7334/7335), only this bounded coefficientspace is exhausted, not allpolynomial/rationalcovectors ormembership. Addcounterexample sources353/1196 asfullanchors beforedegree1/2 search."
+}

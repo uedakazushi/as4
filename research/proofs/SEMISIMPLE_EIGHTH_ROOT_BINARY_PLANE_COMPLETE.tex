@@ -1,0 +1,127 @@
+\section{位数八の二重固有平面を持つ十二参照スペクトルの全分類}
+\label{sec:semisimple-eighth-root-binary-plane-complete}
+
+$u$ は原始八乗根とする。$U=\langle a,b\rangle$ を指数 $1$ の重複固有平面とし、
+残る二指数の対を $(3,5),(3,7),(5,7)$ としたものを $\mathrm A,\mathrm B,\mathrm C$ と呼ぶ。
+各々に四つの異なる円分共役があり、これらが七十四参照表の該当する十二スペクトルである。
+
+$\mathrm A,\mathrm C$ では表記を統一して $d$ の固有値を $-u$ とし、
+$c$ の固有値 $\delta$ をそれぞれ $u^3,u^7$ とする。各固定スペクトルの通常同型類は
+$\rho\in\mu_4$ ごとに一つ、計四つで、真正な代表は
+\[
+\begin{split}
+ bd+\rho^2 db+c^2=0,\qquad bc+\rho cb=0,\qquad b^2+d^2=0,\\
+ ab=u\rho^2ba,\qquad ac=(\delta/\rho)ca,\qquad ad=-u da .
+\end{split}                                                     \tag{EB1}
+\]
+各々の全次数付き自己同型群は $\mathbb G_m^2\times\mu_4$ である。
+
+$\mathrm B$ の通常同型類集合は $k^\times\sqcup\{*\}$ である。定理
+\ref{thm:direct329-balanced-binary-planes} の $\epsilon=1$ の全表示を取る。
+その記号で二平面を $W$、他の二直線を $kz,kt$ とし、$s^4=u$ の一根を固定して
+\[
+     g|_W=sI,\qquad g(z)=s^{-1}z,\qquad g(t)=s^{-1}t
+\]
+と置く。各表示の右 twist $B^g$ が求める代表である。異なるパラメータは非同型で、
+全次数付き自己同型群は曲線上で $\mathbb G_m^3\times\mu_2$、孤立点で
+$\mathbb G_m^2\times\mu_2$ となる。三つの型の全十二スペクトルに非自明な単冪持上げはない。
+
+\begin{proof}
+二十四次までの指標条件から二次関係の分布は各々一通りである。
+非零の（指標, 次元）の組と、四次トップに許される $(U,c,d)$ の多重次数は次の通りである。
+この表と検証器では $\mathrm C$ のみ、$c,d$ を指数 $5,7$ の順にしている。
+\[
+\begin{array}{c|l|l}
+ &\text{関係指標}&\text{トップの候補多重次数}\\\hline
+\mathrm A&(2,2),(4,2),(6,2)&(1,0,3),(2,2,0),(3,0,1)\\
+\mathrm B&(0,2),(2,1),(4,2),(6,1)&(0,1,3),(0,3,1),(2,0,2),(2,2,0)\\
+\mathrm C&(0,2),(2,2),(6,2)&(1,3,0),(2,0,2),(3,1,0)
+\end{array}
+\]
+式(BS2)から $(2,1,1)$ は実支持多重次数の有理線型包に入る。$\mathrm A,\mathrm C$ では各三次数が
+全て必要であり、$\mathrm B$ の階数二以下は $\{(2,0,2),(2,2,0)\}$ に限られる。
+
+\paragraph{全階数三支持}
+$\mathrm A,\mathrm C$ で $U$ が一回だけ出る項の非零ベクトルを $a$ に沿わせる。
+$z=c$（$\mathrm A$）、$z=d$（表の順の $\mathrm C$）とし、$bbzz$ の係数が
+非零なら $b\mapsto b+ha$ で $abzz$ の係数を零にする。
+この剪断では $bbzz$ の係数は不変である。各行のビット順に用いる巡回語は
+\[
+\begin{array}{c|l}
+\mathrm A&aaad,aabd,aacc,aadb,abad,abbd,abcc,abdb,acbc,accb,adbb,addd,bbbd,bbcc,bddd\\
+\mathrm B&aacc,aadd,abcc,abdd,acbc,accb,adad,adbd,addb,bbcc,bbdd,bdbd,cccd,cddd\\
+\mathrm C&aaac,aabc,aacb,aadd,abac,abbc,abcb,abdd,acbb,accc,adad,adbd,addb,bbbc,bbdd,bccc,bdbd .
+\end{array}
+\]
+真の多重次数階数が三である支持を調べる。各指標行列 $F$ とその支持二部グラフ $\Gamma$ について
+$\operatorname{rank}F\le\operatorname{match}(\Gamma)$ である。
+実際、非零小行列式の展開には行と列を重複なく結ぶ非零項がある。
+従って最大マッチング数が指定階数 $r$ 未満ならその支持を除く。
+さらに一行を削除した支持の最大マッチング数が $r$ 未満なら、
+階数 $r$ の列空間からその座標を落とす射影の核が非零となる。
+この核は該当する一つの二文字が張る直線なので、その二文字自体が関係に入る。
+これらの強制関係の有向閉路の禁止と、全出現二文字を零とした商の増大も用いる。
+指定階数より一つ大きい全小行列式を各マスクに制限し、一項の残るものを棄却し、
+二項で巡回根の位相比が定まるものに対して整数 Hermite 変換を行う。
+この時点のマスクは $\mathrm A$ が $4064,4095$、$\mathrm B$ は空、
+$\mathrm C$ は $7136,8191,73727$ となる。
+\path{code/verify_semisimple_eighth_root_binary_plane.py} が全候補・全マスクを再生成する。
+
+支持内の文字数が独立な係数を規格化し、残りの非零係数を反転して
+元小行列式を $\mathbb Q[u]/(u^4+1)$ 上で課す。$73727$ のイデアルは単位となる。
+$4095,8191$ では、$aabd$（表の $\mathrm C$ では $aabc$）の係数は
+$b\mapsto b+ha$ により $h(c_5-uc_i)$ だけ変わる。ここで $i=7,6$ の順であり
+$c_j$ は添字零始まりの係数である。三つの $b$ を含む項が無いので $h^2$ 以上の項はない。
+元イデアルに $c_5-uc_i$ を加えると単位になるため、全係数でこの剪断が可能である。
+ここでは $bbzz$ が不在なので、一段前の規格化を破らない。従って $aabd,aabc$ を消した後の
+支持は、それぞれ $4064,7136$ に限られる。
+
+式(EB1)の文字順に戻すと、いずれの支持でも $abbd,abcc,addd$ の各係数を一に規格化できる。
+他の四係数は $[abdb]w=[accb]w=\rho^2$、$[acbc]w=\rho$、$[adbb]w=1$ で
+$\rho^4=1$ となる。これらの方程式と元の全小行列式のイデアルが、反転した環で一致する。
+四つの根の全てにおいて元の六独立な二次収縮が式(EB1)の行空間と厳密に一致する。
+
+\paragraph{Clifford--Ore 表示の正則性と同型}
+$\rho=1$ の三生成元 $b,c,d$ の代数 $D_1$ は、六関係の上段のうち三つで定まる。
+二次双対は可換であり、$k[B,C,D]/(B^2-D^2,C^2-BD,CD)$ である。
+射影共通零点はなく、これは三二次式の可換完全交叉である。従って $D_1$ は三次元 AS 正則である。
+$D_1$ を自己同型 $(b,c,d)\mapsto(b,\rho c,\rho^2d)$ で右 twist し、旧変数 $d$ を
+$\rho d$ と書けば、式(EB1)の上段そのものが得られる。下段の三つの係数が作る対角写像は
+上段の各関係直線を保つ（$\delta^2=u^6=-u^2$）。よって $a$ を加える操作は自己同型型の
+斜多項式拡大で、全十二重み共役の該当する各表示は正則となる。元のねじれ巡回トップは
+線型解消のトップを張り、指定した中山を与える。
+
+基底変換は $ad^3$ の係数が定める固有直線 $ka$ を保つ。残る $b$ の剪断については
+$aabd$ に対する変化率が規格化後 $1-u\rho^2\ne0$ であるから、標準形間では剪断は零である。
+$\rho$ は同じ文字数の $acbc$ と $abcc$ の比であり、対角作用で不変である。
+$a,b,c,d$ の倍率を $A,B,C,D$ とすれば、トップ直線を保つ条件は
+$B^2D=BC^2=D^3$、すなわち $B=\chi^2D,C=\chi D,\chi^4=1$ である。
+これが主張した全自己同型群を与える。
+
+\paragraph{均衡した二平面への可逆 twist}
+残る $\mathrm B$ の支持は $U^2c^2,U^2d^2$ の二多重次数に限られる。
+$g|_U=sI,\ g(c)=s^{-1}c,\ g(d)=s^{-1}d$ はトップを固定する。
+元対象 $A$ の逆 twist $B=A^{g^{-1}}$ は、$\nu_B=\nu_Ag^{-4}$ により
+$U\oplus kd$ 上中山 $+1$、$kc$ 上 $-1$ を持つ。
+命題\ref{prop:direct328-binary-hyperplane}の内在的平面 $W$ は $cc$ の連続する
+係数行列の像である。その階数は二、その支持は $U^{\otimes2}$ なので $W=U$ である。
+$z=d,t=c$ とすると定理\ref{thm:direct329-balanced-binary-planes} の均衡条件が成り立つ。
+逆に同定理の全表示ではこの $g$ がトップを固定し、$B^g$ の中山は $U,c,d$ 上で
+それぞれ $u,u^3,u^7$ となる。二多重次数は共に現れる。
+$W,kz,kt$ は均衡基底上で内在的なので同型は常に $g$ を運び、逆 twist 後も全ての
+通常同型および全自己同型がそのまま保たれる。
+\end{proof}
+
+\begin{corollary}\label{cor:all-two-primary-reference-order-eight}
+七十四参照スペクトルに含まれる位数八の二十七個は、全て通常同型まで分類されている。
+\end{corollary}
+\begin{proof}
+重複度 $(3,1)$ の四スペクトルは定理\ref{thm:triple31-eighth-extension}、
+\ref{thm:triple31-eighth-orbits} と単冪部分の定理\ref{thm:triple31-eighth-jordan}、
+$(2,2)$ の二スペクトルは定理\ref{thm:repeated22-complete} による。
+$(2,1,1)$ の十二スペクトルは本節、残る四単純九スペクトルは節
+\ref{sec:semisimple-eighth-root-mixed-complete} および
+\ref{sec:semisimple-eighth-root-odd-complete} による。
+位数十六の二十六参照スペクトルと合わせ、七十四参照表でなお個別の検討を要し得る
+四次元基底スペクトルは位数一・二・四の高々二十一個である。
+\end{proof}

@@ -1,0 +1,286 @@
+{
+  "status": "PASS",
+  "scope": "Complete three-class beta Ore classification for zero-dimensional singular schemes supported at one point.",
+  "primary_source": {
+    "authors": "Cerveau, Deserti, Garba Belko, Meziani",
+    "arxiv": "0902.0877v6",
+    "used": "Theorem1 for the four complex foliation orbits; Proposition2.1 checked against independently solved automorphism equations."
+  },
+  "models": [
+    {
+      "primary_model": 1,
+      "affine_form": [
+        "x**2 - y**3",
+        "x*y**2"
+      ],
+      "homogeneous_cubic_form": [
+        "x**2*z - y**3",
+        "x*y**2",
+        "-x**3"
+      ],
+      "divergence_free_q": [
+        "0",
+        "-4*x**2",
+        "-4*y**2"
+      ],
+      "component_rank": 2,
+      "local_groebner_basis": [
+        "x**2 - y**3",
+        "x*y**2",
+        "y**5"
+      ],
+      "standard_monomial_exponents": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "length": 7,
+      "no_infinite_singularities": true,
+      "linear_jet_rank": 0,
+      "quadratic_jet_rank": 1
+    },
+    {
+      "primary_model": 2,
+      "affine_form": [
+        "x**2 - x*y - y**3",
+        "x**2 + x*y**2"
+      ],
+      "homogeneous_cubic_form": [
+        "x**2*z - x*y*z - y**3",
+        "x**2*z + x*y**2",
+        "-x**3"
+      ],
+      "divergence_free_q": [
+        "x**2",
+        "-4*x**2 + x*y",
+        "-3*x*z - 4*y**2"
+      ],
+      "component_rank": 3,
+      "local_groebner_basis": [
+        "x**2 + y**5 - y**4",
+        "x*y + y**5 - y**4 + y**3",
+        "y**6"
+      ],
+      "standard_monomial_exponents": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "length": 7,
+      "no_infinite_singularities": true,
+      "linear_jet_rank": 0,
+      "quadratic_jet_rank": 2
+    },
+    {
+      "primary_model": 3,
+      "affine_form": [
+        "-x**2*y + x*y - y**3",
+        "x**3 + x*y**2"
+      ],
+      "homogeneous_cubic_form": [
+        "-x**2*y + x*y*z - y**3",
+        "x**3 + x*y**2",
+        "-x**2*y"
+      ],
+      "divergence_free_q": [
+        "x**2",
+        "-3*x*y",
+        "-4*x**2 + x*z - 4*y**2"
+      ],
+      "component_rank": 3,
+      "local_groebner_basis": [
+        "x**3 + y**4",
+        "x*y - y**3",
+        "y**5"
+      ],
+      "standard_monomial_exponents": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "length": 7,
+      "no_infinite_singularities": true,
+      "linear_jet_rank": 0,
+      "quadratic_jet_rank": 1
+    },
+    {
+      "primary_model": 4,
+      "affine_form": [
+        "x**2 + x*y**2",
+        "-x**2*y + x + y**2"
+      ],
+      "homogeneous_cubic_form": [
+        "x**2*z + x*y**2",
+        "-x**2*y + x*z**2 + y**2*z",
+        "-x**3 - x*y*z - y**3"
+      ],
+      "divergence_free_q": [
+        "3*x*z + 4*y**2",
+        "-4*x**2 - y*z",
+        "4*x*y - z**2"
+      ],
+      "component_rank": 3,
+      "local_groebner_basis": [
+        "x - y**5 + y**2",
+        "y**7"
+      ],
+      "standard_monomial_exponents": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "length": 7,
+      "no_infinite_singularities": true,
+      "linear_jet_rank": 1,
+      "quadratic_jet_rank": 3
+    }
+  ],
+  "all_three_full_automorphism_equations": [
+    {
+      "exact_localized_groebner_basis": [
+        "inv - 1",
+        "h - 1",
+        "2*c + f",
+        "c**2 + 2*c + e",
+        "d - 1",
+        "b",
+        "a - 1"
+      ],
+      "invertibility_equation": "inv*(a*d-b*c)*h-1",
+      "all_solutions_complete": true
+    },
+    {
+      "exact_localized_groebner_basis": [
+        "-d + inv",
+        "h - 1",
+        "f",
+        "d**2 - 1",
+        "c",
+        "b",
+        "a - 1"
+      ],
+      "invertibility_equation": "inv*(a*d-b*c)*h-1",
+      "all_solutions_complete": true
+    },
+    {
+      "exact_localized_groebner_basis": [
+        "inv - 1",
+        "h - 1",
+        "f",
+        "e",
+        "-a**2 + d",
+        "c",
+        "b",
+        "a**3 - 1"
+      ],
+      "invertibility_equation": "inv*(a*d-b*c)*h-1",
+      "all_solutions_complete": true
+    }
+  ],
+  "full_groups": "Gm x (Ga^3 semidirect Hi), H2=Ga, H3=Ga x C2, H4=C3, with actual matrices in the proof.",
+  "field_transfer": "Finite-generation embedding into C and Nullstellensatz descent of the polynomial conjugacy system; geometric support and component rank are base-change invariant.",
+  "limitations": [
+    "Known foliation classification is explicitly credited; novelty of the Ore application is not claimed.",
+    "Nonreduced schemes with at least two support points, independent audit and global classification remain."
+  ]
+}

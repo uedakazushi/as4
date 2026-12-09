@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "a8!=1, rank(G-I)=1, (G-I)^2=0",
+  "invariant_cubic_dimension": 13,
+  "base_plane_cases": [
+    "quantum q!=1",
+    "Jordan",
+    "commutative"
+  ],
+  "families": [
+    {
+      "name": "quantum_0",
+      "overlap": "yzx",
+      "outer_minors": "q**(-2)",
+      "theta": "Matrix([[q, -q*(2*A + E), 0], [0, q, 0], [0, 0, q**(-2)]])"
+    },
+    {
+      "name": "quantum_1",
+      "overlap": "yzx",
+      "outer_minors": "1",
+      "theta": "Matrix([[-1, 2*A + E, 0], [0, -1, 0], [0, 0, 1]])"
+    },
+    {
+      "name": "Jordan",
+      "overlap": "yzx",
+      "outer_minors": "1",
+      "theta": "Matrix([[1, 6*B, -3], [0, 1, 0], [0, -3*B, 1]])"
+    },
+    {
+      "name": "commutative_all",
+      "overlap": "yzx",
+      "outer_minors": "1",
+      "theta": "Matrix([[1, -2*A - E, 0], [0, 1, 0], [0, -B - 2*F, 1]])"
+    }
+  ],
+  "commutative_affine_stabilizer_equations": {
+    "quadratic": [
+      "-(w - 1)*(w + 1)/w**2",
+      "-2*u/w**2",
+      "u**2/w**2",
+      "(w - 1)*(w + 1)/w**2",
+      "-(q2*w**2 - q2*w - 3*u)/w**2",
+      "-u*(2*q2*w + 3*u)/w**2",
+      "(q0*w**3 - q0*w**2 - q1*u*w**2 + q2*u**2*w + u**3)/w**2"
+    ],
+    "linear": [
+      "-(w - 1)/w",
+      "-u/w",
+      "-q2*(w - 1)/w",
+      "-2*q2*u/w",
+      "(q0*w**2 - q0*w - q1*u*w + q2*u**2)/w"
+    ],
+    "constant_quadratic": [
+      "-(w - 1)/w",
+      "-2*u/w",
+      "(delta*w**2 - delta*w + u**2)/w"
+    ],
+    "constant_linear": [
+      "-ell*u"
+    ],
+    "constant_nonzero": [
+      "w - 1"
+    ],
+    "constant_zero": []
+  },
+  "all_orbit_cases": "quantum eta0/eta1, Jordan, and six commutative cases",
+  "limitations": "Orbit exhaustiveness and automorphism groups are also proved in TRIPLE31_SUBREGULAR.tex; independent audit pending."
+}

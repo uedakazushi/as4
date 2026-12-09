@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,one-support plane R0=<c²,bd,bc+d²>,all flags containing a².",
+  "new_full_kernel_charts": 8,
+  "new_all_H_zero_count": 8,
+  "generic_direction_exceptions": [
+    "k=0",
+    "k=i",
+    "k=-i"
+  ],
+  "square_flag_orbit_cover": [
+    "b+c+kd",
+    "b+d",
+    "b",
+    "c+d",
+    "c",
+    "d"
+  ],
+  "conclusion": "Every square-containing flag and every lift coefficient of R0 is excluded.",
+  "limitations": [
+    "Square-free R0 flags and all R1 lifts remain; independent audit and global classification incomplete."
+  ]
+}

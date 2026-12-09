@@ -1,0 +1,74 @@
+\subsection{釣り合い特異型の差射影における正比率二標識の全位相}
+\label{subsec:scalar-quarter-b2s-ex335-positive-graph}
+節\ref{subsec:quarter-two-point-b2s-marked-reduction}の $w^2-z^2+Axy+Bxw$ を取る。
+同節の座標変換の後に二つの基点を $z,w$ と書き、巡回符号を $i$ とする。
+両標識の親積が $zL=iLz$, $wM=iMw$ である場合を扱う。
+主 Pfaffian $P\ne0$、平坦化階数六の全位相は次の通りである。
+$h,\tau$ を二変数とし
+\[
+ \delta=8\tau^2-4i\tau-1,\quad
+ N=6h(8\tau^2+1)-4(8\tau^2+4i\tau-1),\quad
+ \psi=24h\tau^2-18ih\tau-3h-16\tau^2-2 .
+\]
+$\delta\ne0$ のとき $\tau N\psi\ne0$ とし、
+\[
+ B=3h^2-N/\delta,\qquad A=Bh-h^3,\qquad
+ Y=128\tau^4N\psi/\delta^3 .
+\]
+$\delta=0$ のときは $\tau=(\epsilon+i)/4$, $h=4\epsilon i/3$, $\epsilon=\pm1$、
+$B=-4/3$, $A=Bh-h^3$ で、$Y$ は任意の非零値である。
+いずれの場合も $h$ は $T^3-BT+A$ の単根である。
+負の巡回符号では全係数を形式共役する。
+
+\begin{proof}
+十二相 $v_0,\ldots,v_{11}$ を節\ref{subsec:quarter-two-point-b2s-marked-reduction}の元巡回語とする。
+両交代収縮は階数二で、どちらの核平面も二標識の平面と一致しない
+（節\ref{subsec:scalar-quarter-b2s-difference-nil-planes}）。
+特に $(v_0,v_2)$ と $(v_1,v_3)$ はともに非零である。
+実際たとえば前者が零なら $zwz=0$ で根基方向は $w$ となり、
+$zw=iwz$ より $wzw=0$、次いで正比率を二回使うと $zw=wz=0$ となる。
+これは第六対称式の $zw$ 係数に反する。
+
+$z$ の親を $px+qy+rw\bmod z$ とすれば $pv_0+qv_2=0$ である。
+親とトップの倍率を取り $(v_0,v_2)=(q,-p)$ とする。
+$m=iv_4+v_5$ として親積関係を十個の対称二次語と対合させる。
+$p=0,q=1$ のイデアルは $1$ を含む。$p=1$ のイデアルは、
+$h=q-1$ として $m=h q^2$, $2r=B-h^2$, $A=Bh-h^3$ のイデアルに等しい。
+$w$ 側も $m'=v_4+iv_5$, $g=q+1$ で $m'=-gq^2$, $2r=g^2-B$, $A=Bg-g^3$ となる。
+従って $v_2=-1$, $v_3=-e$ と規格化すると $e\ne0$ で、二組の親は
+\[
+ (z,L)=\bigl(z,x+(h+1)y+(B-h^2)w/2\bigr),\qquad
+ (w,M)=\bigl(w,x+(g-1)y+(g^2-B)z/2\bigr).
+\]
+$v_0=h+1$, $v_1=e(g-1)$ と上記二本の $m,m'$ の式（後者を $e$ 倍する）で
+最初の六相が決まる。元の二つの親積関係の全成分から四つの定数ピボットで
+$v_6,v_7,v_8,v_{10}$ を消す。$h\ne g$ なら $B=h^2+hg+g^2$ であり、
+残余式が $v_9(g-h)(g-h-2)^2=0$ となる。
+一方、六対称語 $(xx,xz,xw,yy,yz,zw)$ の対称化は射影六枠の基底であり、
+元主 Pfaffian は $v_9(g-h-2)$ で割り切れるから矛盾である。
+$h=g$ の場合に残余一次関係はない。
+
+ここから適合基底を $(u,v,s,t)=(z,L,w,M)$ とする。$L,M$ の $x,y$ 成分の行列式は $-2$ である。
+$D=3h^2-B$, $X=v_9-iD(e-1)/4$ とする。
+$P$ は $X$ で割り切れ、$\Phi(uv,st)=2(1-i)X$ である。
+また $\Phi(us,ut)=2i$, $\Phi(su,sv)=-2ei$ となる。
+六語 $(us,ut,su,sv,uv,st)$ の Pfaffian は $8(1-i)eX$ で単元だから、
+残る六語 $(vs,tu,vt,tv,vv,tt)$ の対から得る十五個の境界 Pfaffian の消滅が
+全階数六と同値である。最初の一個は $-8e(eD^2-8X^2)$ で、$D\ne0$ となる。
+$\tau=X/D$, $e=8\tau^2$, $Y=\Phi(u,v,v,v)$ とし、$v_{11}$ は $Y$ の単元係数 $-i$ により回収する。
+
+残る境界式を上記順の二語について辞書式に $F_0,\ldots,F_{14}$ とすると
+\[
+ F_1-F_2=128(i-1)D^2\tau^4(D\delta-N),\qquad
+ \partial_Y F_1=64(i+1)D\tau^3\delta.
+\]
+$\delta\ne0$ では定理の $B,Y$ を代入すると全式が零である。
+元の $P$ を代入して各単項式の分母を共通の $\delta^6$ で払うと
+$512(1+i)N^2\tau^4\psi\delta^2$ である。
+$\delta=0$ では第一式が表示の $h$ を強制し、$F_1$ は
+非零定数倍の $(3B+4)(3B+16)^2$ となる。$D\ne0$ が第二因子を除く。
+$B=-4/3$ で全十五式は恒等的に零、$P=-16(1+i)Y$ である。
+\path{code/scalar_quarter_b2s_ex335_positive_words.py} と
+\path{code/scalar_quarter_b2s_ex335_positive_graph.py} が全語を元巡回核から再構成し、
+\path{code/verify_scalar_quarter_b2s_ex335_positive_graph.py} が対称消去と上の全境界式を検算する。
+\end{proof}

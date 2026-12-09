@@ -1,0 +1,74 @@
+{
+  "status": "PASS_INDEPENDENT_SYMPY_TWO_LINEAR_TAU_NUMERATORS_DIFFER_BY_28_AND_LITERAL_R_SOURCE_COMBINATION_CANDIDATE",
+  "input_raw_sha256": "a49669ad04f0f0a186927d4792999e6a92324699142e11a3ad9c1e5aff936111",
+  "source_a": 1180,
+  "donors": [
+    1201
+  ],
+  "pivot_word": 8858370064,
+  "file": "work/8102_two_source_low_height_scalars.bin.gz",
+  "raw_sha256": "9795fa1c42ec1c98e935efbf8ce581884565c129ccea8f389fb5276c48babb2e",
+  "source_AXPY_summands": 1,
+  "literal_known_unit_coefficient": {
+    "q": "-1/10164",
+    "e": [
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "N": [
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "expected_pivot_QQ_factor": "-963379200",
+  "expected_pivot_known_S21_powers": [
+    5,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "coefficient_polynomial_degree": 0,
+  "coefficient_height_small_QQ_and_known_factors_only": true,
+  "unknown_polynomial_inverse_used": false,
+  "actual_D_NN_and_target_after_G_still_require_full_native_preview": true,
+  "matrix_operation_applied": false
+}

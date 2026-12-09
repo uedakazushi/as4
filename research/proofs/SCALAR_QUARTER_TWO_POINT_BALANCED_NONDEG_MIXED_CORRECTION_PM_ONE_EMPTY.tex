@@ -1,0 +1,55 @@
+\section{第三形式の閉値 \texorpdfstring{$\lambda=\pm1$}{lambda=+-1} における候補の空性}
+\label{sec:quarter-balanced-mixed-pmone-empty}
+\begin{theorem}
+二つの固定射影
+\[
+ U_\varepsilon=\langle ab,ad,bd-a^2,cd,d^2-ac,bc+a^2+\varepsilon ac\rangle,
+ \qquad\varepsilon\in\{1,-1\}
+ \tag{QBGp1}
+\]
+では、各スカラー中山符号 $\pm iI$ について、$P$ が可逆な巡回・階数六の候補は
+存在しない。従って、これらの射影を持つ四次元AS正則代数も存在しない。
+\end{theorem}
+\begin{proof}
+元の全域巡回核の第一チャートに $(x,y,u,w)=(1,\varepsilon,0,0)$ を代入し、
+その十二次元の基底を $N_\varepsilon$ とする。
+閉点で元の巡回条件を再構成し、階数五十四と、この基底による全核の被覆を確認する。
+$v=(v_0,\ldots,v_{11})$ に対する元の交代行列を $C_\varepsilon(v)$、
+その先頭六行のPfaffianを $P_\varepsilon(v)$ とする。
+両方の場合について、元の多項式環 $\mathbf Q[v_0,\ldots,v_{11}]$ で
+\[
+ P_\varepsilon(v)^2
+ =\sum_{\substack{I\subset\{0,\ldots,11\}\\|I|=8}}
+ Q_{\varepsilon,I}(v)\operatorname{Pf}(C_\varepsilon(v)_I),
+ \qquad Q_{\varepsilon,I}\in\mathbf Q[v]_2
+ \tag{QBGp2}
+\]
+という恒等式が成立する。
+全有理係数を付属入力に保存した。
+$\varepsilon=1$ では三百五十二個、$\varepsilon=-1$ では三百四十六個の
+元の八行Pfaffianが非零係数を持つ。
+
+保存用の再現検証は、$N_\varepsilon$ から元の全Pfaffianを新たに生成し、
+(QBGp2) の右辺を有理数上で展開して左辺の全係数と直接照合する。
+したがって、消去計算ソフトや有限体での復元値を検証の仮定としない。
+発見時には必要二次式を介して恒等式を構成したが、最終証明は (QBGp2) 自身である。
+
+階数が六の候補では右辺の全ての八行Pfaffianが零であるから、
+$P_\varepsilon^2=0$、従って $P_\varepsilon=0$ となる。
+これは $P$ が可逆という必要条件に反する。
+
+ここで、この条件がAS候補全体に必要であることも確認する。
+中間収縮の像 $L$ は六次元であり、その対称成分への射影は
+六次元の $U_\varepsilon$ 上への同型である。
+$L$ の基底行列を $T$ とすれば、その対称部分 $T_S$ は可逆であり、
+元の階数六の交代行列は、可逆な交代行列 $B$ を用いて
+$C=TBT^{\mathsf t}$ と書ける。
+従って $C_{SS}=T_SBT_S^{\mathsf t}$ は可逆であり、$P\ne0$ が必要である。
+よってAS候補を取り落としていない。
+元の有理数恒等式と係数共役により、反対のスカラー中山符号にも同じ結論が成立する。
+\end{proof}
+
+再現コードは \texttt{code/} 内の\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_mixed\_correction\_pm\_one\_empty.py}}
+にある。第三形式の残りのパラメータにおける全候補の被覆、他の正規形・配置と
+全研究の完全分類は引き続き未完了である。

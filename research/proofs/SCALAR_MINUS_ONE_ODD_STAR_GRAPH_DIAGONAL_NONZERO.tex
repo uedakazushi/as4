@@ -1,0 +1,116 @@
+\subsection{対角表の完成と一交換子・混合階数三の半単純星型の被覆}
+\label{subsec:minus-star-graph-diagonal-nonzero}
+\begin{theorem}\label{thm:minus-star-graph-diagonal-nonzero}
+対角表 (ID) で $B\ne0$ とする。次の条件が所定の四次元 AS 正則性の必要十分条件である。
+\begin{enumerate}
+\item $C\ne0$ のとき $a=C$, $b=B/C$, $d=(AC-B^2)/C$, $\mu=C/(BD-C^2)$,
+$L=1+d\mu$, $G=g/\mu$, $N=1+d g$ とし、$\ell^2=\mu L$, $w^2=-1-G$ と取る。
+$\rho=b\mu/(N\ell)$, $\sigma=DN\ell$ と置くと判定は
+\[
+ f(w)f(-w)\ne0,\qquad f(w)=2G-w\bigl((1-G)\rho+\sigma\bigr).       \tag{IDC}
+\]
+\item $C=0$ のとき $\lambda=D/B$, $h=D(j-Ag^2)/(2Bg)$, $K=B D g^2$ とする。判定は
+\[
+                         K+h^2\ne1 .                                  \tag{IDZ}
+\]
+\end{enumerate}
+許容される全点は Koszul である。次数付き同型は (ID) の係数の一致と $(B,D,k)$ の同時符号だけで決定され、
+全群と恒等単冪の中央化群はスカラー群である。
+\end{theorem}
+\begin{proof}
+(ID) により得る六関係を、まず
+\[
+\begin{gathered}
+ [z,x]=g[z,t],\qquad [x,y]=(g+j)\{t,z\},\\
+ \{t,x\}=-C[y,z]+Bg[z,t],\qquad \{t,y\}=B[y,z]-(1+Ag)[z,t],\\
+ 0=Ax^2+B\{x,y\}+Cy^2+z^2+jt^2+\{t,x\},\\
+ 0=Bx^2+C\{x,y\}+Dy^2+kt^2+\{t,y\}
+\end{gathered}
+\]
+と書く。最後の二つの束列、$z\wedge t$ の列、混合対称 $z$ の列、初めの二つの水平交代列から得られる。
+以下で独立性も確認するので、平坦化の階数六により六式が全関係である。
+
+\paragraph{$C\ne0$ の変数と六関係}
+$H=(AC-B^2)+(BD-C^2)$, $\eta=BD-C^2$ とすると $L=H/\eta\ne0$。
+(ID) より $aNL=1$, $N=1+(L-1)G$, $g+j=-\mu N$。
+従って $N\ne0$, $\ell\ne0$, $\rho\ne0$, $\rho\sigma-1=\mu a\ne0$。
+$\ell$ の符号変更は $\rho,\sigma$ を同時に反転し、(IDC) に影響しない。
+旧生成元を $x=\mu X$, $y=N\ell Y-b\mu X$, $z=\ell Z$, $t=T$ と書く。
+得られる六式は
+\[
+\begin{gathered}
+ [Z,X]=G[Z,T],\qquad [X,Y]=-\{T,Z\},\\
+ \{T,X\}=-[Y,Z],\qquad \{T,Y\}=-[Z,T],\\
+ 0=(L-1)X^2+NY^2+LZ^2-(N+G)T^2+\{T,X\},\\
+ 0=\rho(X-T)^2-\{X-T,Y\}+\sigma Y^2 .
+\end{gathered}
+\]
+平方根を選んだ全点を恒等式の検算に入れるため、独立変数 $w,L,\rho,\ell$ で
+$\mu=\ell^2/L$, $b=\rho N\ell/\mu$, $d=(L-1)/\mu$,
+$C=a=1/(NL)$, $B=ab$, $A=d+ab^2$, $D=(a+1/\mu)/b$,
+$j=-\mu(N+G)$, $k=b\mu$ と戻せる。
+これらは $d=0$ と $w=0$ を含む。
+
+\paragraph{$C=0$ の変数と六関係}
+$BD(B-D)\ne0$, $j=1/B^2$, $k=1/D$, $g=-\lambda/(B^2(\lambda-1))$ だから
+$K\lambda(\lambda-1)\ne0$。今度は $x=gX$, $y=kY$, $z=Z/B$, $t=T$ と置くと
+\[
+\begin{gathered}
+ [Z,X]=[Z,T],\qquad [X,Y]=\{T,Z\},\\
+ \{T,X\}=[Z,T],\qquad \{T,Y\}=[Y,Z]-(1-2h)[Z,T],\\
+ 0=(\lambda-1+2h)X^2-\{X,Y\}+(\lambda-1)(Z^2+T^2)-\lambda\{T,X\},\\
+ 0=K X^2+(Y+T)^2 .
+\end{gathered}
+\]
+\path{code/verify_scalar_minus_one_odd_star_graph_diagonal_nonzero.py}
+は両チャートで元の六列との基底変換を検算する。
+新しい六式の $zx,xy,tx,ty,zz,xx$ 成分の行列式は順に $L\rho$, $(\lambda-1)K$。
+変換後の元の六式をこの基底で展開した行列式は $\ell^{12}N^3/L^4$, $-1/(B^{12}(\lambda-1)^4)$ である。
+全て対象域の単元なので元の全関係を保持する。
+
+\paragraph{境界と全許容点}
+(IDC) の $f(w)=0$ は $w\ne0$ を要し、$\sigma=2G/w-(1-G)\rho$ に等しい。
+$\mathbb Q(w,L,\rho)$ 上の商の五次元数は $59$。$f(-w)=0$ は符号選択で同じである。
+(IDZ) の $K=1-h^2$ も $\mathbb Q(h,\lambda)$ 上で五次元数は $59$。
+どちらも上半連続性により全特殊化で必要値 $56$ を超える。
+
+双対文字を小文字で書き、許容点について次の表を用いる。
+\[
+\begin{array}{c|cccccc}
+ &p&r&q&u& b_1& d_1\\\hline
+ C\ne0&t+Gx+wy&t+Gx-wy&t+x+wz&t+x-wz&wx+y+z&wx-y+z\\
+ C=0&t+x+hy&y&t-y-z&t-y+z&y&x+(h-1)y+z
+\end{array}
+\]
+右一次零化線は $p\to q\to r\to u\to p$。両側の一次積の階数は三である。
+四平面を順に $\langle p,y\rangle$、$\langle u,b_1\rangle$、$\langle q,z\rangle$、$\langle p,d_1\rangle$ とする。
+第一生成線に第二生成元を加える colon は次の平面の右イデアルであり、
+最初の平面に $z$ を加える colon は $\langle p,y,z\rangle$ の右イデアルである。
+上記コードは前定理の行列計算を用い、各平面の積の階数五、共通左一次零化空間の消滅、
+超平面の積の階数六、一次 colon の包含を確かめる。
+逆元にするのは第一表で $LN\rho(\rho\sigma-1)f(w)f(-w)$、第二表で
+$K\lambda(\lambda-1)(K+h^2-1)$ の因子だけである。
+これで $w=0$ を含め全点の証明になる。前出の次数別比較を適用して
+双対の Koszul filtration と元の代数の四次元 Koszul AS 正則性を得る。
+同型と群は定理\ref{thm:minus-star-graph-invertible-orbits}による。
+\end{proof}
+
+\begin{corollary}\label{cor:minus-star-semisimple-rank-three-coverage}
+負恒等中山・一交換子・反転奇の混合階数三における半単純星型の全対象に、
+全閉点の正則性判定と次数付き同型の有限判定がある。
+\end{corollary}
+\begin{proof}
+対称像の余分な二平面が単根固有線の平方を含む場合と水平な場合は、
+第\ref{subsec:scalar-minus-one-odd-star-square-pencil}節と水平鉛筆の分類による。
+他は非水平な graph 束であり、水平鉛筆が恒等的に特異な場合は定理\ref{thm:minus-star-graph-singular-pencil}、
+非特異元がある場合は結合の階数 $0,1,2$ に分かれる。
+階数零は定理\ref{thm:minus-star-graph-uncoupled-complete}、
+階数一は平方結合の判定および定理\ref{thm:minus-star-graph-binary-invertible}までの四つの非平方分岐で尽きる。
+階数二は定理\ref{thm:minus-star-graph-rank-two-in-plane}により曲率線が横断する。
+特異な束係数は定理\ref{thm:minus-star-graph-rank-two-transverse-singular}で完了し、
+可逆な束係数の二表はそれぞれ第二垂直係数が零と非零の場合で尽きる。
+その四つの判定は定理\ref{thm:minus-star-graph-invertible-binary-slice}、
+\ref{thm:minus-star-graph-diagonal-nonzero}、\ref{thm:minus-star-graph-antidiagonal-slice}、
+\ref{thm:minus-star-graph-antidiagonal-nonzero}である。
+いずれの正則な最終六関係も生成元の可逆な一次変換により比較でき、各分岐の個別同型式とも整合する。
+\end{proof}

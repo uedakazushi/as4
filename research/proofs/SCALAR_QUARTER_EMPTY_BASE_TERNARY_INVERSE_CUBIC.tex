@@ -1,0 +1,43 @@
+\subsection{空基点で逆三次式が三変数となる場合の全排除}
+\label{subsec:scalar-quarter-empty-base-ternary-inverse-cubic}
+節\ref{subsec:scalar-quarter-empty-base-cyclic-rank-jump}の空基点、
+$\dim B_3=1$ の場合、唯一の逆三次式 $G$ がちょうど三変数に依存する対象は存在しない。
+\begin{proof}
+$T=E_1=W\oplus kz$ とし、$G\in\operatorname{Sym}^3W$, $\dim W=3$ とする。
+$K=U^\perp\subset\operatorname{Sym}^2T$ は $E$ における全ての対称二次関係である。
+$K_0$ を $G$ の三つの独立な偏導関数の張る空間とする。
+$K_0\subset K\cap\operatorname{Sym}^2W$ であり、ここは等しい。
+実際 $\mathbb P(\operatorname{Sym}^2 W)=\mathbb P^5$ の三次元線形部分空間は
+階数一の Veronese 曲面と交わるので、空基点で四本目の純二次関係はない。
+
+三次の自由テンソルで $[x,c]=xc-cx$ とする。
+$W\otimes\operatorname{Sym}^2W\to W^{\otimes3}$ の括弧写像の核は
+$\operatorname{Sym}^3W$ である。実際、後二位置の交換で不変なテンソルに
+三巡回の不変性を加えれば完全対称である。従って像は $18-10=8$ 次元である。
+$W\otimes K_0$ に制限した核は $\operatorname{Sym}^3 W\cap(W\otimes K_0)$ であり、
+$\operatorname{Sym}^3 T\cap(T\otimes K)=B_3^*$ と $G$ の存在からちょうど一次元である。
+よって制限の像も $9-1=8$ 次元であり、全括弧が $K_0$ による関係の中で消える。
+$C$ を $E_2$ における $\operatorname{Sym}^2W$ の像とすると、
+$\dim C=3$ であり、全ての $c\in C$ は $W$ の各元と可換である。
+
+$E_2$ 上の Frobenius トップ評価 $\omega$ は非退化交代形式である。
+$c\in C$, $u,v\in W$ に対し $cuv=uvc$ であるから
+$\omega(c,uv)=\omega(uv,c)=-\omega(c,uv)$ を得る。
+従って $C$ は Lagrange 部分空間で、$W\,W\subset C^\perp=C$ である。
+$E$ の中心に属する次数二の元は零である。実際、任意の次数二の元と可換であることと
+交代性から全ての次数二の元に直交する。
+
+$K/K_0$ の生成元で $z^2$ の係数が非零なら平方完成により
+$z'=z+v$, $v\in W$ と置いて $(z')^2\in C$ を得る。
+この平方は $W$ と $z'$ の両方と可換なので中心に属し、零となる。空基点に反する。
+残る場合の関係は
+\[
+  zl+lz+q=0,\qquad 0\ne l\in W,\quad q\in\operatorname{Sym}^2W
+\]
+と書ける。$c\in C$ に対して $\omega(c,zl)+\omega(c,lz)=0$ である。
+一方、$cl=lc$ と一回の四文字巡回から、二項は原始四乗根倍の関係にある。
+従ってそれぞれ零であり、$zl,lz\in C$ を得る。
+さらに $cl$ は $W$ と $z$ の両方とのトップ評価が零なので次数三・一の完全対合から $cl=0$ である。
+ゆえに $l^2z=l(lz)=0$ かつ $zl^2=(zl)l=0$ である。
+$l^2\in C$ は $W$ とも可換なので中心に属し、$l^2=0$ となる。これも基点を与える。
+\end{proof}

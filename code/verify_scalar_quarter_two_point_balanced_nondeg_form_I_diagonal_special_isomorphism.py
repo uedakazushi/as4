@@ -1,0 +1,10 @@
+"""Complete closed diagonal graded isomorphism classes and full automorphism groups."""
+from pathlib import Path
+import sys,json,gzip,hashlib,time
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'code'))
+from diagonal_closed_orbit_maps import verify_closed_diagonal_orbit_maps
+SLUG='scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_special_isomorphism';st=time.monotonic();ip=ROOT/'research_inputs'/(SLUG+'.json');inp=json.loads(ip.read_text())
+for k in inp['pinned_paths']:assert hashlib.sha256((ROOT/inp[k]).read_bytes()).hexdigest()==inp[k+'_sha256']
+parent=json.loads((ROOT/inp['AS_certificate']).read_text());assert parent['status']=='PASS_FIVE_CLOSED_DIAGONAL_ALL_GEOMETRIC_CANDIDATES_KOSZUL_AS_BY_FINITE_FILTRATION';assert parent['certified_AS_geometric_candidates']=={'0':12,'2':12,'-2':12,'5/3':8,'7':8}
+asinput=json.loads((ROOT/inp['AS_input']).read_text());reduced=json.loads(gzip.decompress((ROOT/asinput['reduced_coordinates']).read_bytes()));seps=asinput['separating_elements'];records=verify_closed_diagonal_orbit_maps(ROOT,reduced,seps);assert [r['isomorphism_classes'] for r in records]==[3,3,2,3]
+report={'status':'PASS_FULL_CLOSED_DIAGONAL_GRADED_ISOMORPHISM_AND_AUTOMORPHISM_CLASSIFICATION_AT_2_MINUS2_FIVE_THIRDS_SEVEN','scope':inp['scope'],'input_sha256':hashlib.sha256(ip.read_bytes()).hexdigest(),'records':records,'full_projective_normalizer_required':'QBN2 and QBN8, n!=0 implies r²=r⁴=1','different_listed_n_not_isomorphic':True,'opposite_scalar_Nak_signs_not_isomorphic':True,'all_tensor_generator_maps_verified_in_original_256_coefficients':True,'necessary_and_sufficient_isomorphism':'same n and same Klein-four orbit under the four explicitly reconstructed polynomial maps','n7_Aut_Gm_times_mu2_isomorphism_classes':2,'n7_Aut_Gm_isomorphism_classes':1,'full_AS4_classification':False,'audit_status':'pending','novelty_status':'unsearched','seconds':time.monotonic()-st};(ROOT/'certificates'/(SLUG+'_certificate.json')).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');print(report['status'],report['seconds'],flush=True)

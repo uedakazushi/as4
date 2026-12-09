@@ -1,0 +1,208 @@
+{
+  "status": "PASS",
+  "scope": "Complete five-orbit classification of beta Ore algebras whose projective singular equations have a quadratic gcd.",
+  "universal_reduction": "q=g*r-div(g*r)*X/4, r linear for gcd degree1 and constant for degree2.",
+  "quadratic_admissibility": "v is outside the radical of g; equivalently directional derivative v.grad(g) is nonzero.",
+  "orbit_invariants": "rank(g) and whether g(v)=0; precisely five admissible pairs.",
+  "full_automorphisms": "Gm x (Ga^3 semidirect H), H consists of transposes M with M*v=t*v and g(MX)=t*g(X).",
+  "models": [
+    {
+      "name": "rank1_off",
+      "g": "z**2",
+      "q": [
+        "-2*x*z",
+        "-2*y*z",
+        "2*z**2"
+      ],
+      "quadratic_rank": 1,
+      "distinguished_point_is_isotropic": false,
+      "component_rank": 3,
+      "gcd": "4*z**2",
+      "all_normalized_lifts_are_transposes_of": [
+        [
+          [
+            "a",
+            "b",
+            "0"
+          ],
+          [
+            "c",
+            "d",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "rank2_off",
+      "g": "x**2 + z**2",
+      "q": [
+        "-2*x*z",
+        "-2*y*z",
+        "4*x**2 + 2*z**2"
+      ],
+      "quadratic_rank": 2,
+      "distinguished_point_is_isotropic": false,
+      "component_rank": 3,
+      "gcd": "4*x**2 + 4*z**2",
+      "all_normalized_lifts_are_transposes_of": [
+        [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "c",
+            "d",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        [
+          [
+            "-1",
+            "0",
+            "0"
+          ],
+          [
+            "c",
+            "d",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "rank2_on",
+      "g": "x*z",
+      "q": [
+        "-x**2",
+        "-x*y",
+        "3*x*z"
+      ],
+      "quadratic_rank": 2,
+      "distinguished_point_is_isotropic": true,
+      "component_rank": 3,
+      "gcd": "4*x*z",
+      "all_normalized_lifts_are_transposes_of": [
+        [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "c",
+            "d",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "t"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "rank3_off",
+      "g": "x**2 + y**2 + z**2",
+      "q": [
+        "-2*x*z",
+        "-2*y*z",
+        "4*x**2 + 4*y**2 + 2*z**2"
+      ],
+      "quadratic_rank": 3,
+      "distinguished_point_is_isotropic": false,
+      "component_rank": 3,
+      "gcd": "4*x**2 + 4*y**2 + 4*z**2",
+      "all_normalized_lifts_are_transposes_of": [
+        [
+          [
+            "r/2 + 1/(2*r)",
+            "-I*(r - 1/r)/2",
+            "0"
+          ],
+          [
+            "I*(r - 1/r)/2",
+            "r/2 + 1/(2*r)",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        [
+          [
+            "r/2 + 1/(2*r)",
+            "I*(r - 1/r)/2",
+            "0"
+          ],
+          [
+            "I*(r - 1/r)/2",
+            "-r/2 - 1/(2*r)",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "rank3_on",
+      "g": "2*x*z + y**2",
+      "q": [
+        "-2*x**2",
+        "-2*x*y",
+        "6*x*z + 4*y**2"
+      ],
+      "quadratic_rank": 3,
+      "distinguished_point_is_isotropic": true,
+      "component_rank": 3,
+      "gcd": "8*x*z + 4*y**2",
+      "all_normalized_lifts_are_transposes_of": [
+        [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "c",
+            "d",
+            "0"
+          ],
+          [
+            "-c**2/2",
+            "-c*d",
+            "d**2"
+          ]
+        ]
+      ]
+    }
+  ],
+  "limitations": [
+    "Linear common factor and nonreduced isolated singularities remain.",
+    "Independent audit and novelty search pending."
+  ]
+}

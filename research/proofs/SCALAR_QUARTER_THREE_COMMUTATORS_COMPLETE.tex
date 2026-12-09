@@ -1,0 +1,189 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の三交換子層の完全分類}
+\label{sec:scalar-quarter-three-commutators-complete}
+\begin{theorem}\label{thm:scalar-quarter-three-commutators-complete}
+中山自己同型が $iI$ で、実交換子次元が三である対象は、次の四同型類に限られる。
+\begin{enumerate}
+\item $\mathrm F$: $a,b,c$ は互いに可換で、$du=iud$（$u=a,b,c$）。
+\item $\mathrm{TC}$:
+\[
+\begin{gathered}
+ ab=ba,\quad bc=cb,\quad cd=dc,\\
+ ca=-iac+(1+i)b^2,\quad
+ db=ibd+(1-i)c^2,\quad da=-ad+2bc.
+\end{gathered}\tag{QR1}
+\]
+\item $\mathrm{CL}$:
+\[
+\begin{gathered}
+ ab=ba,\quad bc=cb,\quad cd=dc,\\
+ ca=-iac+(1+i)b^2,\quad db=ibd,\quad da=-ad.
+\end{gathered}\tag{QR2}
+\]
+\item $\mathrm{CH}$:
+\[
+ ab=-iba,\quad ac=ca,\quad ad=da,\quad
+ bc=-cb,\quad bd=db,\quad cd=idc.
+ \tag{QR3}
+\]
+\end{enumerate}
+全て Koszul AS 正則であり、Hilbert 級数は $(1-t)^{-4}$ である。
+中山自己同型が $-iI$ の場合は全係数の $i$ を $-i$ に置き換えた四類となる。
+同一符号内の四類は互いに同型でなく、異符号間にも同型はない。
+これは通常の代数同型の存在についての分類である。
+
+次数付き自己同型群は、上の表示で
+\[
+\begin{array}{c|l}
+\mathrm F&\mathrm{GL}(\langle a,b,c\rangle)\times\mathbb G_m\\
+\mathrm{TC}&
+ \{\operatorname{diag}(A,D,D^2/A,D^3/A^2):A,D\ne0\}\rtimes\langle\rho\rangle\\
+\mathrm{CL}&
+ \{\operatorname{diag}(A,D,D^2/A,H):A,D,H\ne0\}\\
+\mathrm{CH}&(\mathbb G_m)^4\rtimes\langle\rho\rangle
+\end{array}\tag{QR4}
+\]
+である。ここで $\rho(a,b,c,d)=(d,c,b,a)$、$\rho^2=1$ であり、
+負符号にも同じ群の表示が使える。
+\end{theorem}
+
+\begin{proof}
+$SS=0$ の場合は定理\ref{thm:scalar-quarter-zero-symmetric-block}により $\mathrm F$ である。
+以下、前節の五射影候補で $SS\ne0$ を扱う。
+各候補の順序付き基底を $(q_0,q_1,q_2)$ とし
+\[
+ w_{SS}=xq_0\wedge q_1+yq_0\wedge q_2+zq_1\wedge q_2
+ \tag{QR5}
+\]
+と書く。$\mathrm F$ では前節の一次元の同次解の係数をさらに $h$ とする。
+$U\oplus K$ の九基底に関する交代係数行列を $B$ とすると、
+実平坦化は $ZBZ^{\mathsf T}$ であり、$Z$ は列独立なので両者の階数は一致する。
+
+全ての主八次 Pfaffian と主六次 Pfaffian を多項式として計算する。
+$\mathrm F$ の八次 Pfaffian が生成するイデアルは
+$(h^3x,h^3y,h^3z)$ である。$(x,y,z)\ne0$ と階数六から $h=0$ が必要となるが、
+このとき全六次 Pfaffian が零となり、階数は四以下となる。従ってこの型は排除される。
+残る四型では全八次 Pfaffian が恒等的に零である。
+六次 Pfaffian のイデアルを $\Bbb Q(i)[x,y,z]$ の辞書式順序で計算すると、
+その被約 Gr\"obner 基底は以下の単項式生成系となる。
+\[
+\begin{array}{c|l|l}
+ &\text{六次 Pfaffian のイデアル}&\operatorname{rank}B=6\\\hline
+\mathrm{TC}&(x,y,z)^3&(x,y,z)\ne0\\
+\mathrm{CL}&(x^3,x^2y,x^2z,xy^2,xyz,y^3,y^2z,yz^2)&(x,y)\ne(0,0)\\
+\mathrm{CH}&(x^2y,xy^2,xyz,y^3,y^2z,yz^2)&y\ne0\\
+\mathrm{DS}&(y^2z,yz^2,z^3)&z\ne0
+\end{array}\tag{QR6}
+\]
+この計算には局所化も一般値への特殊化も使っていない。
+特に最大公約因子が一という条件だけで共通零点を排除しているのではない。
+
+次に全係数を正規化する。
+$\mathrm{TC}$ の射影は三次有理正規曲線
+$[s:t]\mapsto[s^3:s^2t:st^2:t^3]$ の二次イデアルである。
+この曲線の自己同型は $\mathrm{PGL}_2$ であり、全線型安定化群はその三次表現とスカラーからなる。
+実際、曲線を保存する射影線型変換は曲線上で $\mathbb P^1$ の自己同型を与え、
+対応する三次表現の逆を合成すると曲線上の各点を固定する。
+従って曲線は線型代表の固有空間の射影化の和集合に含まれる。曲線は既約なので
+一つの固有空間に含まれ、しかも $\mathbb P^3$ を張るので、線型代表はスカラーである。
+変換
+\[
+(a,b,c,d)\longmapsto
+(a,b+ta,c+2tb+t^2a,d+3tc+3t^2b+t^3a)
+\]
+は $(x,y,z)\mapsto(x+ty+t^2z,y+2tz,z)$ を与え、
+$\rho$ は $(x,y,z)\mapsto(-z,-y,-x)$ を与える。
+従って(QR5)は二変数二次形式の通常の作用となり、
+判別式 $y^2-4xz$ の零・非零によって、非零点は
+$(1,0,0)$ または $(0,1,0)$ の二代表に尽くされる。
+これは代数閉体上で二次形式の根が一点または異なる二点となることからも従う。
+
+$\mathrm{CL}$ では、$A,D,H\ne0$、$C,J$ 任意に対して
+\[
+\begin{aligned}
+ a&\mapsto Aa,& b&\mapsto Ca+Db,\\
+ c&\mapsto C^2A^{-1}a+2CDA^{-1}b+D^2A^{-1}c+Jd,
+ &d&\mapsto Hd
+\end{aligned}\tag{QR7}
+\]
+が射影を保存する。誘導作用は
+\[
+\begin{aligned}
+ x'&=AD^2Hx+CD^2Hy,\\
+ y'&=D^3Hy,\\
+ z'&=AJDHy+ADH^2z.
+\end{aligned}
+\]
+$y\ne0$ なら $C,J$ で $x,z$ を消し、$(0,1,0)$ にできる。
+$y=0$ なら(QR6)より $x\ne0$ なので、対角係数で
+$(1,0,0)$ または $(1,0,1)$ にできる。
+
+$\mathrm{CH}$ では
+\[
+(a,b,c,d)\mapsto(Aa+Cc,Hb,Lc,Dd+Eb),\qquad ADHL\ne0
+\]
+が、
+\[
+(x,y,z)\mapsto
+(AH^2Lx+AHLEy,\ AHL Dy,\ CHLDy+HL^2Dz)
+\]
+を与える。$y\ne0$ より $C,E$ で両端係数を消し、$(0,1,0)$ にできる。
+$\mathrm{DS}$ では
+$(a,b,c,d)\mapsto(a,b+ta,c,d+tc)$ が $y\mapsto y+tz$、
+$(a,b,c,d)\mapsto(a,b,c,d+ta)$ が $x\mapsto x-tz$ を与える。
+$z\ne0$ より $(0,0,1)$ にできる。
+いずれも変換の行列式は明示した非零対角係数の積であり、
+前節の巡回解の一意性により $SS$ の一致がトップ全体の一致を与える。
+従って平坦化の像である六次元関係空間も一致する。
+
+こうして七代表を全て調べればよい。
+関係空間を平坦化の列空間から復元し、二次イデアルの各次数の商を厳密演算で取ると、
+次の四代表は必要な Hilbert 級数に反する。
+\[
+\begin{array}{c|c|c|c}
+\text{型}&(x,y,z)&\text{矛盾する次数}&\text{実際の次元（必要な次元）}\\\hline
+\mathrm{TC}&(1,0,0)&4&37\ (35)\\
+\mathrm{CL}&(1,0,0)&3&22\ (20)\\
+\mathrm{CL}&(1,0,1)&3&22\ (20)\\
+\mathrm{DS}&(0,0,1)&3&23\ (20)
+\end{array}\tag{QR8}
+\]
+検証器は $\Bbb Q(i)$ 上で各商の自由列、関係行列の階数、
+関係行列が商座標へ零写像となることを保存する。
+この四計算は全係数正規化後の代表を対象にしているので、一般係数の標本検査ではない。
+
+残る三代表の関係は(QR1)--(QR3)である。
+逆順の積を $a<b<c<d$ の順に直す六規則を用いると、各右辺の語は次数辞書式順序で小さい。
+四つの語 $cba,dba,dca,dcb$ の左右の書き換えは全て一致する。
+従って Diamond lemma により $a^rb^sc^td^u$ が基底となり、二次 PBW 性、Koszul 性と必要な Hilbert 級数を得る。
+これらのトップは巡回条件を満たし、一対三平坦化の階数四、二対二平坦化の階数六を持つ。
+対応する有限 apolar 代数の次元は $1,4,6,4,1$、乗法対は非退化である。
+一方、Koszul 双対の Hilbert 級数は $(1+t)^4$ なので、この apolar 代数への全射は同型である。
+従って双対は Frobenius であり、既存の Koszul--Frobenius 判定から AS 正則性と中山自己同型 $iI$ を得る。
+ここでは低次数 Hilbert 一致だけから Koszul 性を推論していない。
+
+四正則代表の対称射影は前節の異なる四型であり、同一符号内で互いに同型でない。
+中山自己同型の自然性により異符号の対象も同型でない。
+Bell--Zhang の同型存在帰着により、これらは通常の代数同型の存在についても必要十分である。
+
+最後に自己同型群を決める。$\mathrm F$ は既存定理による。
+$\mathrm{TC}$ では判別式非零の二次形式の二根を保存する $\mathrm{PGL}_2$ の部分群は、
+対角部分群と二根の交換である。その三次表現とスカラーから(QR4)の群を得る。
+$\mathrm{CL}$ の曲線は滑らかな平面二次曲線と直線の和であり、両成分は次数が異なるためそれぞれ保存される。
+二次曲線上の交点を固定する作用を三次元の二次表現で書き、付随する直線を保存する条件を課すと、
+全安定化群は(QR7)となる。
+$(0,1,0)$ を射影的に保存する条件は $C=J=0$ なので、表示した三次元トーラスだけが残る。
+
+$\mathrm{CH}$ の射影内の分解可能二次式は、
+$b\langle a,c\rangle$ と $c\langle b,d\rangle$ という二つの二平面の和集合である。
+これらの交換は $\rho$ で実現される。
+両方を固定する変換は、共通因子 $b,c$ をそれぞれ固定するため、上で用いた
+$(Aa+Cc,Hb,Lc,Dd+Eb)$ に限られる。
+$(0,1,0)$ を保存する条件は $C=E=0$ であり、全対角トーラスと $\rho$ を得る。
+各群の行列は関係空間を保存する可逆行列であることを上記作用が直接確認している。
+係数共役により負符号の全結論も従う。
+\end{proof}
+
+二次元の対称射影では定理\ref{thm:scalar-quarter-four-commutators-excluded}のように
+共通一次因子が必須になる。ここでは三つの対称二次式の一次シジジーが
+(QN1) の五射影を与え、(QR6) と (QR8) がその正則域を決める。

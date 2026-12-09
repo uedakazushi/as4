@@ -1,0 +1,96 @@
+\section{$\mu=0$ を含む閉値 $T^2-20T+28=0$ の完全分類}
+\label{sec:quarter-balanced-binary-mu-zero-complete}
+候補の一般点での被覆には $C_\mu=(T-1)(T^2-20T+28)\ne0$ を使った。
+その追加の四次因子の零点では、$\mu=0$ の枝も含めた必要条件を直接検証する。
+\begin{theorem}
+$Q=b^2+c^2+tbc$、$T=t^2$、$T^2-20T+28=0$ とする。
+各固定 $t$ と各スカラー中山符号について、$D=1$ と規格化した非退化巡回候補は十二点あり、
+全て四次元AS正則かつHilbert級数 $(1-u)^{-4}$ である。
+全同型類は二つで、各々の全次数付き自己同型群は $\mathbf G_m$ である。
+全同型不変量は
+\[
+ T=10\pm6\sqrt2,\qquad Y=\pm(8T-14)
+ \tag{QBGm1}
+\]
+である。
+\end{theorem}
+\begin{proof}
+この閉値では
+\[
+ A=8-5T,\qquad B=-3(T-4),\qquad K_0=9426T-9579
+ \tag{QBGm2}
+\]
+であり、$t$、$T-2$、$T-4$、$A$、$B$、$K_0$ は非零である。
+従来の必要二次式から、$D=0$ なら順に
+$\mu=0$、$\lambda=0$、$e=0$ となる。
+これは全パラメータでの $B$ 零境界排除に反するので、$D=1$ と規格化できる。
+
+\subsection*{$\mu=0$ でも使える元の必要条件}
+$\mu=0$ の場合、従来の $L_B\lambda=L_B\mu=0$ だけでは $L_B=0$ が従わない。
+従って環 $\mathbf Q[t,v_0,\ldots,v_{11}]/(t^4-20t^2+28)$ で
+\[
+ P L_B D=\sum_I h_I\operatorname{Pf}_I,\qquad
+ L_B=4\lambda+4(T-6)\mu+t(T-6)D
+ \tag{QBGm3}
+\]
+を直接検証する。
+$h_I$ は $t^jv_k$ の有理係数線形結合であり、$T^2-20T+28$ を乗数としていない。
+保存した有理数係数を元の全Pfaffianへ戻し、全単項式の係数を比較する。
+主Pfaffian非零かつ $D=1$ なので、これにより全候補で $L_B=0$ が従う。
+
+従って必要な $B$ 座標は次の二つの場合に尽くされる。
+\[
+\begin{array}{c|c|c}
+ \mu&\eta&r^2=e^2\\\hline
+ 0&-t(T-4)/2&1-T\\[2pt]
+ t(T-19)/2&t(T-4)/2&59T-1091
+\end{array}
+\qquad
+ \lambda=-(T-6)(\mu+t/4).
+ \tag{QBGm4}
+\]
+各平方の右辺は非零であり、各行に二つの $r$、合計四つの $B$ 点がある。
+これらの式は $T^2-20T+28$ を法とする厳密な有理数剰余計算でも確認する。
+
+\subsection*{全十二候補の被覆と正則性}
+$t=\sqrt{10+6\sqrt2}$ とし、$K_b=\mathbf Q(t)$ を用いる。
+各行で $r^2$ の二次代数を添え、元の七十二Pfaffian組合せと
+三本の必要 $\mathcal A$ 恒等式を再検証する。
+乗数 $(T-4)K_0$ は非零であり、$1,\eta,r,\eta r$ の全四成分を保って照合する。
+全 $J$ 作用と可逆な交換ブロックから必要 $\mathcal D$ 線形式も得る。
+二変数への元の全Pfaffianの代入では、厳密な汎関数と固定行列の階数九により
+$UV=1$、$U^3=f\ne0$ を得る。
+主Pfaffianの評価の非零ノルムを確認し、各行が六点、全体が十二点で尽くされる。
+
+AS正則性には $K_a=\mathbf Q(i,t)$ と $r$、$\delta$、補助点の三つの二次代数を用いる。
+元の十二座標を三次代数の中で構成し、
+元の十五境界Pfaffianの消滅と、主Pfaffianによる乗法の非零行列式を直接検証する。
+また $\widetilde W=U^2G(1/U)^{\otimes4}W(v)$ の全二百五十六係数を計算し、
+三次生成元の非定数成分が全て零であることを確認する。
+従って全三根の実際の候補へ同じ有限旗を移せる。
+
+一般の有限点表の分母はこの閉値でも非零であり、元の消滅関係と点行列の階数三を直接確認できる。
+収縮階数 $(1,4,6,4,1)$、十一行の全イデアルと全colon写像を厳密に再構成し、
+各行の $I=J+Ex$ と一次元の増分も確認する。
+各場合で百九十七個のピボットノルムを補助二次代数、$\delta$、$r$ の順に取り、
+最後に数体の非零元であることを検証する。
+これにより各共役成分で実際のapolar代数がKoszulとなり、
+補題\ref{lem:scalar-cyclic-apolar-koszul-recognition}から全十二点がAS正則となる。
+有限体埋込みは行列のピボットを選ぶためだけに使い、各元の写像と恒等式は標数零で確認する。
+
+$K_a$ の $\mathbf Q(i)$ 上の各埋込みにより他方の $T$ と $t$ の符号を覆う。
+各 $\mu$ の六点では $r$ と $U$ が非零であり、
+全正規化群をスカラーで割った $S_3$ の作用は自由かつ推移的である。
+二つの $\mu$ は不変で異なるため、全同型類は二つとなる。
+四次トップ直線の復元から全次数付き自己同型群は $\mathbf G_m$ である。
+$Y=t\eta=\pm T(T-4)/2=\pm(8T-14)$ を計算すれば (QBGm1) を得る。
+自己同型群の表示は次数付き群に限る。
+\end{proof}
+
+再現コードは \texttt{code/} 内の\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_mu\_zero\_complete.py}}、\par\noindent
+必要条件の照合は同じディレクトリの
+\texttt{scalar\_quarter\_binary\_mu\_zero\_necessities.py} にある。
+元の全必要恒等式の係数は \texttt{research\_inputs/} 内の\par\noindent
+{\small\texttt{scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_mu\_zero\_witness.json.gz}} に収録する。
+残る高次数のピボット・階数小行列式の因子、一般補正と全体の網羅性、独立監査は未完了である。

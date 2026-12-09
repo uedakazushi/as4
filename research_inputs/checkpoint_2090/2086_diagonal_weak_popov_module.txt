@@ -1,0 +1,10 @@
+WEAK_POPOV_EXACT_CONTROLS_PASS
+D0_WEAK_POPOV_START 865 447 [3, 4, 6, 7, 10]
+WEAK_POPOV_SOURCE 50 basis 50 reductions 39 seconds 0.02 maxdegree 4
+WEAK_POPOV_SOURCE 100 basis 100 reductions 186 seconds 0.06 maxdegree 5
+WEAK_POPOV_SOURCE 150 basis 149 reductions 984 seconds 0.3 maxdegree 5
+WEAK_POPOV_SOURCE 200 basis 193 reductions 4667 seconds 1.81 maxdegree 5
+WEAK_POPOV_SOURCE 250 basis 241 reductions 11157 seconds 5.29 maxdegree 5
+WEAK_POPOV_SOURCE 300 basis 288 reductions 23033 seconds 14.66 maxdegree 5
+WEAK_POPOV_SOURCE 350 basis 329 reductions 47928 seconds 88.22 maxdegree 4
+D0_WEAK_POPOV_UNRESOLVED {'status': 'UNRESOLVED', 'reason': "TimeoutError:('WeakPopovbounded', 350, 329, 48239)", 'seconds': 92.76854505797382}

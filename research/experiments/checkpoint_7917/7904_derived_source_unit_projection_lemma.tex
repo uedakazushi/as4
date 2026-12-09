@@ -1,0 +1,32 @@
+\clearpage
+\section{源の加群内で合成した単元列による縮約}
+\label{sec:derived-source-unit-projection}
+\begin{lemma}
+$R$ を可換環とし、$M=\sum_{s=1}^n RC_s\subset R^m$ とする。
+既知の $b_s\in R$ により $D=\sum_s b_sC_s$ が与えられ、ある座標 $d$ の成分
+$p=D_d$ が単元であるとする。$G(v)=v-v_dp^{-1}D$ とし、座標 $d$ を除く射影を
+$\pi$ と書けば
+\[
+ T\in M\quad\Longleftrightarrow\quad
+ \pi G(T)\in\sum_s R\,\pi G(C_s).
+\]
+この主張には、いずれかの $b_s$ が単元であるという仮定を要しない。
+\end{lemma}
+\begin{proof}
+順方向は線形性による。逆に $\pi G(T)=\sum_s f_s\pi G(C_s)$ と置く。
+$G(v)_d=0$ なので、射影前にも $G(T-\sum_s f_sC_s)=0$ である。
+$E=T-\sum_s f_sC_s$、$\delta=E_d/p$ とすれば $E=\delta D$ であり、
+\[
+ T=\sum_s(f_s+\delta b_s)C_s\in M
+\]
+を得る。逆元は既知単元 $p$ にしか使っていない。\qedhere
+\end{proof}
+
+これは源の線形結合 $D$ を補助的に一列追加し、その単元成分で消去する操作に等しい。
+元の $n$ 列を全て $\pi G(C_s)$ として残してよい。
+従って実装する場合は、行の消去回数と元の源を除いた回数を分け、
+源の本数を従来の Gauss 段数だけから推定してはならない。
+例えば $\sum_s a_sN_s=1$ を多項式係数 $a_s\in\mathbf Q[\kappa,\tau]$ で構成できれば、
+実成分 $q_sS^{e_s}N_s$ に対して $b_s=a_s/(q_sS^{e_s})\in R$ を使える。
+いずれかの $a_s$ を逆元にする必要はない。
+保存時点では、この補題を使う複数の合成列の一括縮約は未実装である。

@@ -1,0 +1,93 @@
+\section{第三形式の閉値 \texorpdfstring{$\lambda=2$}{lambda=2} におけるAS空性}
+\label{sec:quarter-balanced-mixed-two-empty}
+\begin{theorem}
+固定射影
+\[
+ U=\langle ab,ad,bd-a^2,cd,d^2-ac,bc+a^2+2ac\rangle
+ \tag{QBGt1}
+\]
+を持つスカラー中山作用素 $\pm iI$ の四次元AS正則代数は存在しない。
+$P$ が可逆な巡回・階数六の幾何的候補は、各符号について
+$v_{10}=1$ の規格化で二点だけであり、両方とも六次の次元が八十八である。
+\end{theorem}
+\begin{proof}
+元の全域巡回核の第一チャートに $(x,y,u,w)=(1,2,0,0)$ を代入する。
+閉点で元の巡回条件の階数五十四と十二次元の核を再構成し、
+定数規格化した基底 $N$ がその全てを張ることを確認する。
+$C=Nv$、$P=\operatorname{Pf}C_{SS}$ とする。
+
+元の全八行Pfaffianの一次倍から得られる五千九百四十式を用いて、
+六十六個の必要二次式 $q_\alpha$ に対する
+\[
+ Pq_\alpha=\sum_{I,j}c_{\alpha,I,j}v_j\operatorname{Pf}C_I,
+ \qquad c_{\alpha,I,j}\in\mathbf Q
+ \tag{QBGt2}
+\]
+を、元の全係数で厳密に証明した。
+全係数は付属入力に収録する。従って $P\ne0$ の全候補で
+$q_\alpha=0$ が必要である。
+
+さらに元の十五個の境界Pfaffian、六十六個の $q_\alpha$、$hP-1$ を
+$F_1,\ldots,F_{82}$ とする。
+次に使用する十三個の条件 $g_\beta$ について
+\[
+ g_\beta=\sum_{\gamma=1}^{82}B_{\beta,\gamma}(v,h)F_\gamma,
+ \qquad B_{\beta,\gamma}\in\mathbf Q[v,h]
+ \tag{QBGt3}
+\]
+を厳密に検証した。非零の多項式係数は合計四百九十六個である。
+この恒等式は発見時の消去計算を信用するだけのものではなく、
+保存した有理多項式を元の $F_\gamma$ に掛けて、全単項式で直接照合する。
+再現検証に外部の消去計算ソフトは必要ない。
+
+十三条件には
+\[
+ v_{11}(2v_{10}+v_{11})=0,\qquad
+ 12v_{10}^3h+3v_{11}^3h+32=0
+ \tag{QBGt4}
+\]
+が含まれる。もし $v_{10}=0$ なら最初の式から $v_{11}=0$ となり、
+次の式が $32=0$ を与えるので矛盾する。
+従って $v_{10}=1$ と規格化できる。
+残りの十個の一次条件を解くと、全候補は
+\[
+\begin{split}
+ v(t)=\big(&(104+27t)/64,\ -7/4,\ (-8+t)/8,\ (2+t)/4,\\
+           &(-9-t)/8,\ -5t/4,\ (50-27t)/16,\ (1-4t)/2,\\
+           &-9(1+t)/4,\ (10+5t)/4,\ 1,\ t\big),
+ \qquad t\in\{0,-2\}
+\end{split}
+\tag{QBGt5}
+\]
+で尽くされる。
+両点を元の行列に直接代入すると、階数は六であり、
+$P$ はそれぞれ $-3/8,3/8$ となる。
+元の十五個の境界Pfaffianと全巡回条件も満たすので、
+二点は実際に存在し、被覆は十分性も含めて完了する。
+ここで数えているのは幾何的候補であり、非被約なスキーム構造は主張しない。
+
+$t=0$ は第\ref{sec:quarter-balanced-mixed-nonas-family}節の明示族の
+$\lambda=2$ への代入である。
+二点の元の六関係空間は、変数変換
+\[
+ a\longmapsto2d,\qquad b\longmapsto4c,\qquad
+ c\longmapsto b/2,\qquad d\longmapsto a
+ \tag{QBGt6}
+\]
+によって互いに移ることを、実際の十六行・六列行列の列空間で確認した。
+この変換の平方は全体スカラー $2I$ であり、射影の全安定化群の非自明元に当たる。
+従って二候補は次数付き同型である。
+実際の両関係空間で独立に計算した次数零から六までの次元は、いずれも
+\[
+ (1,4,10,20,35,56,88)
+ \tag{QBGt7}
+\]
+である。四生成・六二次関係のAS正則四次元代数で必要となる六次の次元八十四と異なるため、
+両方ともAS正則ではない。
+有理数恒等式と係数共役により、反対のスカラー中山符号の全候補にも同じ結論が成立する。
+\end{proof}
+
+再現コードは \texttt{code/} 内の\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_mixed\_correction\_two\_empty.py}}
+にある。これは $\lambda=2$ の全候補に関する結論であり、第三形式の全パラメータの
+網羅性や全研究の完全分類を意味しない。

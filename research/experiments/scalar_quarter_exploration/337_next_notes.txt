@@ -1,0 +1,8 @@
+337進行: N3 W=<b,c>（U∩aV=<ab,ac>）は全排除できる見通し。336_next_notesの20族正規化案を完全核とHで計算した。20族のうち8族はHall0、他12族は全H_j²∈PfイデアルがSingularのliftで恒等的に確認できた（72slots）。正式verifier/TEX/全正規化チェックが次。
+work/cy0_337_bc_normalforms.pyは全20族、337_bc_normalforms.log。3族の元のminorにあった不要な因子を別ピボットで除いた。正式にはu0w1_01_xの代わりにu0w1_01_patchを使い、Kminor2,Mminor=-(x+1)^3、全x!=-1を被覆。u1w0_01_xの代わりにu1w0_01_patch、Kminor-2,Mminor4i(x+1)^3。uw1_J0の代わりにuw1_J0_patch、Kminor-4,Mminor8で全vを被覆。全て337_*_full.json保存済み。
+12のPf/Hデータは337_*_pf.jsonと*_data.sing。uwnonzero差分族uw1_diffは(t,u,v,w,x)=(v+1,1,v,1,x)、J=v²+v+x!=0、N4 K8J³ M-8iJ。J0は上記patchで全v。equalは(t,u,v,w)=(1,1,1,1),x!=-1、N4 K4 M8i(x+1)^3。zeroはt=v0,u=w1,x1、N4 K4 M8i。
+その他u0w1/u1w0_11_xはN4定数非零minorで全x。10_0,10_1もN4定数minor。uw0_110/111 N4。全12核のH²liftはwork/337_bc_*_witness.txt、生成cy0_337_lifts.py。全生成logにエラーなし。Pf純多項式、係数環はモデルパラメータとxiを全てQQ上の変数に取っている。全6係数の旧generic係数体上の探索とは別に、全有限値の恒等式が得られた。
+正規化は336_next_notesの通りだが、正式証明で根と非零条件を明記すること。yをd→d-ya/2で消去。u,wnonnull→u=w1、残る重み(t,v,x)=(1,1,2)、t-v!=0なら差を1へ、J0分岐とJnonnull分岐。t=vnonnullなら両1,x!=-1、両zeroならx1。u0w1とu1w0は各5族。u=w0は(t,v)!=(0,0)の6bit。平面外a1,b=c0でt+ud=v+wd=d²+x=0があれば追加点なので二点支持の仮定で除外。
+残る他の平方非包含旗はW=<b,c-d>,<b-c,d>の二つ。全体分類、独立監査、新規性確認は未完了。
+
+337正式verifier PASS。原稿の二十完全核と72所属式の証明を追加。次は338としてW=<b,c-d>を処理する。全グラフ(ab,a(c-d),bc+ta²+uad,cd+va²+wad,d²+xa²+yad)。c,dを同時にLa移すことでy=0へ。残るトーラスaα,bβで(t,u,v,w,x)=(α²t/β,αu/β,α²v,αw,α²x)。u,wの非零正規化を先に使う。平面外a1,b0,c=dではt+ud=d²+v+wd=d²+x=0が追加点の条件。続く339はW=<b-c,d>。全体分類、監査、新規性は未完。

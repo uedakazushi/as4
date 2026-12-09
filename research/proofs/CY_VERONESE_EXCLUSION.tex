@@ -1,0 +1,111 @@
+\clearpage
+\section{Calabi--YauのVeronese例外の排除}\label{sec:cy-veronese-exclusion}
+前節で残した非零$S\otimes S$成分の例外は、階数条件と実際の平方関係から全て排除できる。
+以下の議論はdomain性を仮定しない。
+
+\begin{theorem}\label{thm:cy-veronese-exclusion}
+$\nu=I$かつ$\dim(R\cap\bigwedge^2V)\ge3$である本研究の対象では、
+トップテンソルの$\operatorname{Sym}^2V\otimes\operatorname{Sym}^2V$成分は零である。
+特に交換子部分が三次元の場合、前節の五つの混合型が全候補を尽くし、
+Veronese例外から新たな対象は生じない。
+\end{theorem}
+\begin{proof}
+対称射影の次元が高々2の場合は前二節で示したので、次元3の場合を扱う。
+補題\ref{lem:three-quadrics-veronese}により、非零成分があれば
+\[
+ U=\Span(a^2,ab,b^2)=\operatorname{Sym}^2\Span(a,b)
+\]
+とできる。ここでテンソル$ab$は$(a\otimes b+b\otimes a)/2$を表す。
+トップの共通倍率で$S\otimes S$成分を
+\[
+ a^2\otimes b^2+b^2\otimes a^2-2ab\otimes ab
+\]
+に規格化する。
+$K$の基底を$(e_{01},e_{02},e_{03},e_{12},e_{13},e_{23})$とし、
+$U\oplus K$上のflattening行列を
+\[
+ F_0=\begin{pmatrix}A&B\\B^{\mathsf T}&C\end{pmatrix},\qquad
+ A=\begin{pmatrix}0&0&1\\0&-2&0\\1&0&0\end{pmatrix}
+\]
+と書く。全巡回条件の解は、次の十二係数を自由に動かすものと一致する。
+\begin{equation}\label{eq:cy-veronese-all}
+ B=\begin{pmatrix}
+ t_0&p&q&r/2&u/2&0\\
+ t_1&r&u&2v&2w&0\\
+ t_2&v&w&m&n&0
+ \end{pmatrix},\qquad
+ C=\gamma J_6+\tfrac12 E_{00}.
+\end{equation}
+ここで$J_6$はvolumeの行列で、非零成分は
+$(J_6)_{05}=(J_6)_{50}=1$、
+$(J_6)_{14}=(J_6)_{41}=-1$、
+$(J_6)_{23}=(J_6)_{32}=1$である。
+この全解は、混合十八係数と対称$K\otimes K$二十一係数に対する
+$256\times39$巡回行列の階数27、表示した十二方向の独立性、
+および全係数恒等式により確認する。
+$U\oplus K\hookrightarrow V^{\otimes2}$は単射なので、$\operatorname{rank}F_0=6$でなければならない。
+
+まず$\gamma\ne0$とする。
+$A$のSchur補を$D=C-B^{\mathsf T}A^{-1}B$と置く。
+$K$の添字0、5に対応する$D$の部分は
+$\left(\begin{smallmatrix}d&\gamma\\\gamma&0\end{smallmatrix}\right)$であり、
+その二行と残る四行の交差のうち、添字5の側は零である。
+従ってこの二次Schur補による補正は零で、
+\[
+ \operatorname{rank}F_0=5+\operatorname{rank}
+ (\gamma J-Z^{\mathsf T}A^{-1}Z),\quad
+ Z=\begin{pmatrix}p&q&r/2&u/2\\r&u&2v&2w\\v&w&m&n\end{pmatrix},\quad
+ J=\begin{pmatrix}0&0&0&-1\\0&0&1&0\\0&1&0&0\\-1&0&0&0\end{pmatrix}.
+\]
+従って括弧内は階数1である。$J^2=I$であり、$Z$は階数3を持つ。
+代数閉体上でその階数1行列を$zz^{\mathsf T}$と書くと、
+$\gamma J-zz^{\mathsf T}=Z^{\mathsf T}A^{-1}Z$の階数が3であることから
+$z^{\mathsf T}Jz=\gamma$を得る。
+両辺の間に$J$を入れて二乗し、$Z$の全行階数を使うと
+\begin{equation}\label{eq:cy-veronese-pluecker-target}
+ ZJZ^{\mathsf T}=\gamma A
+\end{equation}
+が従う。
+
+ところが、四成分ベクトル$(p,r,v,m)$と$(q,u,w,n)$のPl\"ucker座標を
+\[
+ P_{01}=pu-qr,\quad P_{02}=pw-qv,\quad P_{03}=pn-qm,\qquad
+ P_{12}=rw-uv,\quad P_{13}=rn-um,\quad P_{23}=vn-wm
+\]
+と置くと、\eqref{eq:cy-veronese-pluecker-target}は
+\[
+ P_{01}=P_{02}=P_{13}=P_{23}=0,\qquad
+ P_{12}=\gamma/2,\quad P_{03}=-3\gamma/4
+\]
+を要求する。恒等式
+$P_{01}P_{23}-P_{02}P_{13}+P_{03}P_{12}=0$に代入すると
+$-3\gamma^2/8=0$となり、矛盾する。
+
+次に$\gamma=0$とする。
+$e_0^{\mathsf T}=(1,0,0,0,0,0)$を用いて
+\[
+ D=\begin{pmatrix}B\\e_0^{\mathsf T}\end{pmatrix}^{\mathsf T}
+ \begin{pmatrix}-A^{-1}&0\\0&1/2\end{pmatrix}
+ \begin{pmatrix}B\\e_0^{\mathsf T}\end{pmatrix}
+\]
+と分解できる。
+右端の行列の階数は$1+\operatorname{rank}Z$なので、
+\[
+ 6=\operatorname{rank}F_0=3+\operatorname{rank}D
+ \le4+\operatorname{rank}Z.
+\]
+従って$\operatorname{rank}Z\ge2$である。
+一方、$F_0$の$e_{02},e_{03},e_{12},e_{13}$に対応する四列は
+$\left(\begin{smallmatrix}Z\\0\end{smallmatrix}\right)$である。
+よって\emph{実際の関係空間}$R=\operatorname{im}F$は、
+$\operatorname{Sym}^2\Span(a,b)$内に少なくとも二次元の部分空間を含む。
+二変数二次形式の射影平面で、任意の射影直線は平方のVeronese二次曲線と交わる。
+従って$R$は非零の$\ell\otimes\ell$を含み、
+補題\ref{lem:no-relation-path}に反する。これで両場合を排除した。
+\end{proof}
+
+\paragraph{残る範囲の更新}
+前節の未処理範囲からVeronese例外を取り除けた。
+零volumeで外積対の制限階数が1、2、3となる三層の正則性・全軌道、
+および中心拡大と三変数Ore拡大の残る全軌道正規形は、引き続き未解決である。
+本定理だけで交換子部分三次元の完全分類を主張するものではない。

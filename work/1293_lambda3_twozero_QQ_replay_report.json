@@ -1,0 +1,20 @@
+{
+  "scope": "WIPreducedQQcoverageonly;mustintegrateexactfullkernel/highsolutions/S3normalizationandregularity.",
+  "targets": [
+    "v2",
+    "v3",
+    "v7",
+    "v4+2*v13",
+    "v5-v13",
+    "v8-2*v10",
+    "v9-v10-v13",
+    "2*v13^2-1",
+    "2*v10^2+1"
+  ],
+  "replay": {
+    "case": "twozero_targets_slimgb",
+    "singular_version": "4.4.1",
+    "script_sha256": "f109db6c7e824ecd092cccd1c55ae991ede5341c71efe53e408b8d4b4948231a",
+    "script": "certificates/finite_three_simple_lambda3_twozero_WIP/twozero_targets_slimgb.sing"
+  }
+}

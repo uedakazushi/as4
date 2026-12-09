@@ -1,0 +1,51 @@
+CASE d_000 A
+0 [('ad', '1 - I'), ('da', '1 + I'), ('dd', 'xi1')]
+2 [('cd', 'xi8*(-2 + 2*I)'), ('dc', 'xi8*(-2 - 2*I)')]
+5 []
+6 []
+8 [('cd', 'xi8*(-1 - I)'), ('dc', 'xi8*(-1 + I)')]
+9 []
+NATIVE DEGREE 2 dimension 10 elapsed 0.0014531289925798774
+NATIVE DEGREE 3 dimension 22 elapsed 0.0074253230122849345
+NATIVE DEGREE 4 dimension 49 elapsed 0.02719606802565977
+DIMS [1, 4, 10, 22, 49]
+REL [('aa', '1'), ('da', 'xi1*(1/2 - I/2)'), ('dd', '-I*xi1**2/4')]
+REL [('ad', '1'), ('da', 'I'), ('dd', 'xi1*(1/2 + I/2)')]
+REL [('bc', '1'), ('da', 'I*xi7/xi8'), ('dd', '-I*xi4/(2*xi8)')]
+REL [('cb', '1'), ('da', '-xi7/xi8'), ('dd', '-(xi1*xi7*(1 - I) - I*xi4)/(2*xi8)')]
+REL [('cd', '1')]
+REL [('dc', '1')]
+CASE d_000 B
+0 [('ad', 'xi0*(1 - I)'), ('da', 'xi0*(1 + I)'), ('dd', 'xi1')]
+2 [('dd', '2*xi9')]
+5 []
+6 [('dd', '-xi7')]
+8 [('dd', '-xi9')]
+9 [('cd', 'xi9*(1 - I)'), ('dc', 'xi9*(1 + I)')]
+NATIVE DEGREE 2 dimension 10 elapsed 0.0014075799845159054
+NATIVE DEGREE 3 dimension 22 elapsed 0.008821184979751706
+NATIVE DEGREE 4 dimension 47 elapsed 0.033501503989100456
+DIMS [1, 4, 10, 22, 47]
+REL [('aa', '1'), ('da', 'xi1*(1/2 - I/2)/xi0'), ('dc', 'xi7*(-1/2 + I/2)/xi0')]
+REL [('ac', '1'), ('bc', 'xi9*(1 + I)/xi7'), ('ca', '-1'), ('cb', 'xi9*(-1 + I)/xi7'), ('da', 'I*(1 - I)*(4*xi0*xi3 - xi1**2)/(2*xi0*xi7)'), ('dc', 'I*(1 - I)*(4*xi0*xi4 + xi1*xi7)/(2*xi0*xi7)')]
+REL [('ad', '1'), ('da', 'I')]
+REL [('bd', '1'), ('da', '-I*xi7*(1 - I)/(2*xi9)'), ('db', '-1')]
+REL [('cd', '1'), ('dc', 'I')]
+REL [('dd', '1')]
+CASE d_000 C
+0 [('cd', 'xi5*(-1 + I)'), ('dc', 'xi5*(-1 - I)'), ('dd', 'xi1')]
+2 [('dd', '2*xi9')]
+5 []
+6 [('ad', 'xi5*(-1 - I)'), ('da', 'xi5*(-1 + I)'), ('dd', '-2*xi7')]
+8 [('dd', '-xi9')]
+9 [('cd', 'xi9*(1 - I)'), ('dc', 'xi9*(1 + I)')]
+NATIVE DEGREE 2 dimension 10 elapsed 0.0016045759548433125
+NATIVE DEGREE 3 dimension 22 elapsed 0.00991288898512721
+NATIVE DEGREE 4 dimension 46 elapsed 0.03981180698610842
+DIMS [1, 4, 10, 22, 46]
+REL [('aa', '1'), ('bd', '-I*xi9/xi5'), ('da', 'xi7*(1 + I)/xi5'), ('db', 'I*xi9/xi5')]
+REL [('ac', '1'), ('ca', '-1'), ('da', 'xi1*(1/2 - I/2)/xi5'), ('dc', 'xi7*(1 + I)/xi5')]
+REL [('ad', '1'), ('da', '-I')]
+REL [('bc', '1'), ('bd', 'xi1*(-1/2 + I/2)/xi5'), ('cb', 'I'), ('db', 'xi1*(1/2 - I/2)/xi5'), ('dc', '2*(xi4*xi5 - xi7**2)/(xi5*xi9)')]
+REL [('cd', '1'), ('dc', 'I')]
+REL [('dd', '1')]

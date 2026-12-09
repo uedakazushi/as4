@@ -1,0 +1,184 @@
+\section{非分裂二被約点の階数一釣り合い模型}
+\label{sec:quarter-balanced-rankone}
+引き続きスカラー中山 $+i$、零交換子層を扱う。共役により $-i$ も同様である。
+この節の固定射影は
+\[
+ U_1=\langle ab,ad,b^2-a^2,bc,bd-ac,cd\rangle.
+ \tag{QBR1}
+\]
+\begin{theorem}
+$D=p^2-2kp+4q^2$、$H=(p-2k)^2+4q^2$ と置く。
+(QBR1)の全 $\mathrm{GL}_4$ 軌道に属する正則対象は、次の代数
+$B_{[p:q:k]}$ に尽くされる：
+\[
+ \begin{gathered}
+ a^2-b^2+\frac{2iq}{D}(cd-dc)=0,\\
+ ab+ba+\frac{i(p-2k)}{D}(cd-dc)=0,\\
+ cd+dc-2ik(ab-ba)=0,\\
+ ad+i cb=0,\qquad da-i bc=0,\\
+ ac+i ca-bd-i db=0,
+ \qquad [p:q:k]\in\mathbb P^2,\quad DH\ne0.
+ \end{gathered}\tag{QBR2}
+\]
+表示は射影パラメータの代表によって変わるが、その同型類は変わらない。
+全許容値でKoszul AS正則、大域次元四、Hilbert級数 $(1-t)^{-4}$ となり、
+同符号の中山に対する全通常同型の存在条件は
+\[
+ B_{[p:q:k]}\cong B_{[p':q':k']}
+ \quad\Longleftrightarrow\quad
+ [p':q':k']=[p:q:k]\ \text{または}\ [p:-q:k].
+ \tag{QBR3}
+\]
+従って同型類のパラメータ空間は、重み付き射影平面
+$\mathbb P(1,2,1)$ の座標 $[p:q^2:k]$ における $DH\ne0$ の開部分である。
+射影の基点は二被約点 $P_c,P_d$ で、どちらの基点でも分裂しない。
+\end{theorem}
+\begin{proof}[候補の網羅性と平方関係による全成分の処理]
+四つのアフィン座標イデアルから基点の被約性を確認する。
+全巡回制約と独立な左巡回制約の有理係数核は十二次元であり、
+自由変数を $v_0,\ldots,v_{11}$ とする。
+$\Delta=v_0-2v_9$、$H_0=\Delta^2+4v_5^2$ と置く。
+対称Pfaffian $P$ の可逆化と全四百八十八個の原始四次Pfaffianから、
+元の有理多項式環における厳密計算で
+\[
+ \begin{gathered}
+ v_7=v_{10}=0,\qquad 2v_4=v_6,\qquad v_2=-2v_5,\\
+ H_0v_3=H_0(v_8+v_{11})=0,\\
+ v_3^2+v_6^2+2v_0v_8-2v_1v_8-4v_8v_9-4v_9v_{11}=0
+ \end{gathered}\tag{QBR4}
+\]
+を得る。全必要式と元の全式の還元を全スカラー列で確認した。
+素分解の出力や有限体計算に網羅性を依存させていない。
+
+$H_0=0$ の両枝 $\Delta=\pm2iv_5$ では、
+実際の関係空間に $(a\pm ib)^2$ が入る。
+これは可換像に平方があるという弱い条件ではない。
+中間交代行列を $C$、対称六方向のブロックを $C_{SS}$ とすると、
+$u=(\pm2i,0,-1,0,0,0)^\mathsf t$ に対し
+\[
+ C_{AS}C_{SS}^{-1}u=0
+ \tag{QBR5}
+\]
+を全六係数で恒等的に確認した。
+対称枠の $u$ はちょうど $(a\pm ib)^2$ である。
+分母は $C_{SS}$ の行列式で払えるので、その可逆域の全値で有効である。
+既述の実際の平方関係によるKoszul AS四次元の障害から、この両枝は全排除される。
+
+従って正則対象では $H_0\ne0$。
+(QBR4)から $v_3=0,v_8=-v_{11}$、
+$v_6^2=2(v_0-v_1)v_{11}$ となる。
+この上で $P\ne0$ は $v_{11}\ne0$ を強制するので、トップの非零倍により
+$v_{11}=1$ とする。
+$v_1=p_0,v_5=q,v_6=h,v_9=k_0$ と置けば $v_0=p_0+h^2/2$。
+変換 $c\mapsto c+(h/2)a,d\mapsto d+(h/2)b$ は射影を保存し、
+\[
+ v_0=v_1=p_0+h^2/4=:p,\quad v_6=0,\quad
+ v_5=q,\quad v_9=k_0-h^2/8=:k,\quad v_8=-v_{11}=-1
+ \tag{QBR6}
+\]
+へ移す。この標準形で厳密に $P=D$、$H_0=H$ である。
+元の関係空間は(QBR2)と一致する。
+対称化した六関係の行列はパラメータに依存せず階数六なので、
+一定の左逆行列を用いて包含と次元を全値で検査できる。
+\end{proof}
+\begin{proof}[全値のKoszul性とAS正則性]
+(QBR6)の四次テンソル $w$ は指定の捩れ巡回恒等式を満たす。
+その有限アポーラル代数を $E$ とする。
+以下の三チャートは許容域全体を覆う：
+\[
+ \begin{array}{c|c|c}
+ \text{標準化}&\text{追加する単位}&\text{反転する全因子}\\ \hline
+ p=1,\ q=u,\ k=z&u\ne0&(1-2z+4u^2)((1-2z)^2+4u^2)u\\
+ p=1,\ q=u,\ k=z&1-2z\ne0&(1-2z+4u^2)((1-2z)^2+4u^2)(1-2z)\\
+ p=0,\ q=1,\ k=z&\text{不要}&z^2+1
+ \end{array}\tag{QBR7}
+\]
+最初の二チャートが $p\ne0$ を覆うのは、$u=1-2z=0$ が $H=0$ を意味するため。
+$p=0$ では $D=4q^2\ne0$ なので三番目へ入る。
+スカラー標準化に必要な平方根は基礎体の代数閉性により存在する。
+
+各チャートの全値で、四次トップの平坦化階数列は $1,4,6,4,1$。
+巡回性による左右のアポーラル構成は同じ両側Frobenius代数を与える。
+$I_M$ を、ビット $0,1,2,3$ がそれぞれ $a,b,c,d$ を表すマスク $M$ の
+次数一の生成部分空間で生成される左イデアルとする。
+八つのイデアル $I_4,I_5,I_7,I_8,I_{10},I_{11},I_{12},I_{15}$ は、
+次のKoszul filtrationをなす：
+\[
+ \begin{array}{c|c|c|c}
+ M&\text{一つ小さいマスク}&\text{加える生成元}&\text{左colonのマスク}\\ \hline
+ 4&0&c&4\\5&4&a&12\\7&5&b&11\\8&0&d&8\\
+ 10&8&b&12\\11&10&a&7\\12&4&d&10\\15&7&d&15
+ \end{array}\tag{QBR8}
+\]
+全イデアルの各次数の元の乗法行列、colonの包含と次元、逆行列の恒等式を
+各有理関数体で検査し、使った全行列式のノルムの分子・分母が
+(QBR7)に記した因子だけからなることも確認した。
+有限体値は小行列式の選択だけに用い、元の標数零恒等式の検査を省略していない。
+四次の平坦化には係数が一定な語 $adcd$ を選び、不要な特殊値の除外を避けた。
+
+従って全許容値で $E$ はKoszulであり、特に二次生成関係だけで定まる。
+その二次双対はまさに(QBR2)なので、有限Frobenius双対の判定により
+Koszul AS正則性、大域次元四、所要のHilbert級数と中山 $+i$ が従う。
+元の生成元で二次PBW表示を仮定していない。
+\end{proof}
+\begin{theorem}[全自己同型群]
+$T(A,D)=\operatorname{diag}(A,A,D,D)$、
+$\epsilon=\operatorname{diag}(1,-1,-1,1)$、
+$J:a\leftrightarrow b,c\leftrightarrow d$ とする。
+全次数付き自己同型群は正確に
+\[
+ \left\{T(A,D)\epsilon^eJ^j:\ 
+ \begin{array}{l}
+ A,D\ne0,\ e,j\in\{0,1\},\ \lambda=A^2/D^2,\\
+ (-1)^j\lambda p=p,\quad(-1)^e\lambda q=q,\quad(-1)^j\lambda k=k
+ \end{array}\right\}.
+ \tag{QBR9}
+\]
+恒等成分はスカラー $\mathbb G_m$。
+$q\ne0$ かつ $(p,k)\ne(0,0)$ では $\mathbb G_m\times C_4$ で四成分、
+$q=0$ または $[p:q:k]=[0:1:0]$ では八成分であり、群全体は(QBR9)が与える。
+\end{theorem}
+\begin{proof}[全正規化群と同型・自己同型]
+基点を固定する正規化写像は、$S=\langle a,b\rangle$ を保存し、
+$c'=Cc+\ell a+mb,d'=Dd+na+ob$ と書ける。
+商 $\operatorname{Sym}^2V/U_1$ の基底を $a^2,ac,c^2,d^2$ とすると、
+$b^2=a^2,bd=ac$、$ab=ad=bc=cd=0$ である。
+$ad,bc$ の像は、$S$ の一般二行二列行列の非対角項を零にする。
+$b^2-a^2$ の像から $a'=Aa,b'=\varepsilon Aa$、$\varepsilon=\pm1$。
+再び $ad,bc,bd-ac$ の像から
+$n=m=0,C=\varepsilon D,\ell=\varepsilon o$ を得る。
+従って基点固定部分は $T(A,D)$、同時shear $c\mapsto c+sa,d\mapsto d+sb$、$\epsilon$ が生成する。
+基点交換部分はこれに $J$ を掛けたものに尽くされる。
+元の全テンソルの作用から、標準形を保つ写像のshearは零であり、
+\[
+ \begin{split}
+ T(A,D)&:(p,q,k)\mapsto\lambda(p,q,k),\\
+ \epsilon&:(p,q,k)\mapsto(p,-q,k),\\
+ J&:(p,q,k)\mapsto(-p,q,-k)
+ \end{split}\tag{QBR10}
+\]
+となる。Koszul正則代数の四次トップ空間は一次元なので、
+この全作用が全同型の必要条件を与え、全六関係の一致から十分でもある。
+これで(QBR3)と(QBR9)が従う。
+通常同型の存在は既述の次数付き同型の存在への帰着を用いる。
+異符号のスカラー中山同士は共役できない。
+
+一般域では $e=j$、$\lambda=(-1)^j$ なので四成分。
+$g=T(i,1)\epsilon J$ は位数四、$g^2=-\operatorname{diag}(-1,-1,1,1)$ であり、
+その非自明な冪はスカラーでない。従って群は $\mathbb G_m\times C_4$。
+$q=0$ では $e$ の制約がなくなり八成分、
+$[0:1:0]$ では $j$ の制約がなくなり八成分となる。
+この全場合が(QBR9)の式に含まれ、他の例外値はない。
+
+最後に $P_c$ の分裂を仮定すれば $c+\ell a+mb+nd$ の $a$ との積は、
+商に必ず $ac$ を残す。
+$P_d$ でも $d+\ell a+mb+nc$ の $b$ との積が $ac$ を残す。
+従って両基点とも分裂しない。
+また $\dim(U_1\cap\operatorname{Sym}^2S)=2$ であり、前節の釣り合い模型の値一と異なるので、
+両非分裂族の間にも同型はない。
+\end{proof}
+\noindent
+再現コードは \texttt{code/verify\_scalar\_quarter\_two\_point\_balanced\_rankone\_complete.py}。
+全値証明書、三つの完全colon表および全必要条件の元の有理係数スクリプトを保存した。
+他の行列束配置・一般の追加二次式・階数低下束、残余一点・非被約二重点・空基点と
+全体分類・独立監査は未完了である。

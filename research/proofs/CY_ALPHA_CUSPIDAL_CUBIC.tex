@@ -1,0 +1,119 @@
+\clearpage
+\section{alpha族の尖点三次曲線と既約先頭式の網羅}\label{sec:cy-alpha-cuspidal-cubic}
+\begin{theorem}\label{thm:cy-alpha-cuspidal-cubic}
+既約な尖点三次曲線を先頭に持つalpha族は、正確に
+\[
+ \gamma=1,\qquad
+ H=b^3+c^2d+a(u_1bc+u_2bd+u_3d^2)+a^2(v_1b+v_2c+v_3d)
+\tag{C1}
+\]
+の全六係数で与えられる。$Q=u_1bc+u_2bd+u_3d^2$, $R=v_1b+v_2c+v_3d$と書くと、
+全同型の必要十分条件は
+\[
+ Q'=tQ,\qquad R'=t^2R\qquad(t\in k^*)
+\tag{C2}
+\]
+だけであり、実際の全同型は$c\operatorname{diag}(t,1,1,1)$, $c\in k^*$である。
+従って$Q\ne0$では最初の非零$u_i$を1、
+$Q=0,R\ne0$では最初の非零$v_j$を1とする表示が、それぞれ一意な同型類代表となる。
+代表の集合は、重複なく
+\[
+ \mathbb A^5\sqcup\mathbb A^4\sqcup\mathbb A^3
+ \sqcup\mathbb A^2\sqcup\mathbb A^1\sqcup\{\mathrm{pt}\}\sqcup\{\mathrm{pt}\}
+\]
+とパラメータ化される。これは代表集合の分割を述べるもので、モジュライ空間の位相的直和は主張しない。
+全自己同型は
+\[
+ \operatorname{Aut}_{\rm gr}(A)\simeq
+ \begin{cases}
+ \mathbb G_m,&Q\ne0,\\
+ \mathbb G_m\times C_2,&Q=0,R\ne0,\\
+ \mathbb G_m^2,&Q=R=0.
+ \end{cases}
+\]
+$\gamma=0$の尖点先頭式は、低次係数によらず全て除外される。
+\end{theorem}
+\begin{proof}
+尖点を$[0:0:1]$、その重接線を$c=0$へ送ると、先頭三次式は
+$c^2d+\alpha b^3+\beta b^2c+\delta bc^2+\epsilon c^3$に移せる。
+既約性から$\alpha\ne0$である。
+$b$への$c$の加算で$b^2c$項を除き、$d$への$b,c$の加算で$bc^2,c^3$項を除ける。
+対角変換により先頭式は非零倍の$F_0=b^3+c^2d$となる。
+
+先頭曲線の全射影安定化群を確認する。
+唯一の尖点と重接線を保つ行列の代表は
+\[
+ M=\begin{pmatrix}r&s&0\\0&t&0\\u&v&1\end{pmatrix},\qquad rt\ne0
+\]
+である。$F_0(MX)=\lambda F_0(X)$の$b^2c,bc^2,c^3$係数を順に比較すると、
+$s=u=v=0$となり、$r^3=t^2=\lambda$を得る。
+従ってある一意な$\eta\in k^*$を用いて
+\[
+ M=\operatorname{diag}(\eta^2,\eta^3,1),\qquad
+ F_0(MX)=\eta^6F_0(X),\qquad\det M=\eta^5
+\]
+と書ける。
+$\gamma\ne0$なら先に$\gamma=1$とし、先頭式を$\rho F_0$と書く。
+この行列の作用と共通倍率$\kappa=\eta^{-5}$は$\gamma=1$を保ちつつ、$\rho$を$\rho\eta$へ送る。
+$\eta=\rho^{-1}$で$\rho=1$となる。
+その後の先頭対$(\gamma,F)=(1,F_0)$の射影安定化群は、$\eta=1$だけである。
+一方$\gamma=0$では先頭式を$F_0$と規格化できる。
+
+$F_0$の三つの偏導関数は$3b^2,2cd,c^2$である。
+従って$X\mapsto X+wa$によって、$Q$の$b^2,cd,c^2$係数を一意に除ける。
+例えばそれらの元の係数が$q_{b^2},q_{cd},q_{c^2}$なら
+$w=(-q_{b^2}/3,-q_{cd}/2,-q_{c^2})^{\mathsf T}$である。
+Taylor式により$R$も変わるが、その三係数を自由に保持すれば(C1)を得る。
+
+正則性を確認する。$\gamma=1$で$a=0$の商の関係は
+\[
+ bc=cb+c^2,\qquad
+ db=bd+2cd-3b^2,\qquad
+ dc=cd-3b^2.
+\]
+次数辞書式順序$d>b>c$で右辺は小さい。
+唯一の重なり$dbc$は両側から
+\[
+ cbd+3c^2d-3b^3-9cb^2-6c^2b-6c^3
+\]
+へ還元される。従って$c^ib^jd^k$がPBW基底となり、次数4の次元は15である。
+三つの対称偏導関数は独立なので商の収縮階数は3である。
+定理\ref{thm:cy-three-alpha}により、全ての$Q,R$に対し所要の四次元AS正則代数を得る。
+$\gamma=0$では、先頭関係$3b^2,cd+dc,c^2$から作る四次行列の階数は57で、
+次数4の次元は24である。これは同定理の必要条件を満たさず、全て除外される。
+実際、この商は $k[b]/(b^2)$ と $k\langle c,d\rangle/(c^2,dc+cd)$ の自由積である。
+後者の既約語は $c^i d^j$（$0\le i\le1$）で、級数は $(1+t)/(1-t)$ となる。
+自由積の基底は両因子の正次数の基底元を交互に並べた語なので、
+商の Hilbert 級数の逆数は
+$1/(1+t)+(1-t)/(1+t)-1=(1-2t)/(1+t)$ である。
+従って次数4は24となり、行列計算と一致する。
+
+全同型について、先頭対の射影安定化群が自明であることを既に証明した。
+共通倍率を除けば$L=I_3$であり、混合項を除いた補空間の一意性から平行移動も零である。
+従って残るのは$a$の倍率$t$だけであり、元の全同型式から(C2)を得る。
+逆にその条件は可逆な表示行列で実現される。
+$Q\ne0$なら最初の非零係数によって$t$は一意に決まり、
+$Q=0,R\ne0$なら$t^2$が一意に決まるので、規格化後の係数は一意である。
+先頭非零$u_i$が$i=1,2,3$の場合の自由係数数は5,4,3であり、
+$Q=0$で先頭非零$v_j$が$j=1,2,3$の場合は2,1,0となる。
+原点を加えれば表示した代表集合を得る。
+同じ条件を自己同型に適用し、$t=1$, $t^2=1$, または$t$任意という三場合から全自己同型群が従う。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-alpha-irreducible-complete}
+alpha十九係数中心拡大族のうち、先頭三次式が既約な曲線を定める全範囲は、
+定理\ref{thm:cy-alpha-smooth-cubic}, \ref{thm:cy-alpha-nodal-cubic}, \ref{thm:cy-alpha-cuspidal-cubic}
+により、存在条件、全同型の有限比較、全自己同型まで覆われる。
+\end{corollary}
+\begin{proof}
+既約三次曲線が特異なら、その特異点は一つしかない。
+二つあればそれらを通る直線の交点重複度の和が少なくとも4となり、B\'ezoutに反する。
+重複度3の点なら、その点を$[0:0:1]$へ送った式は$b,c$だけの三次式となり、代数閉体上で可約である。
+従って特異点の重複度は2である。
+接線錐が二直線なら前節の節点形、重直線なら本節の尖点形となる。
+滑らか・節点・尖点は座標変換で区別されるため、三範囲間の同型はない。
+\end{proof}
+
+\texttt{verify\_cy\_alpha\_cuspidal\_cubic.py}は、正確な先頭安定化群、振幅除去、
+全係数の平行移動、PBW重なり、二つの四次階数、残余重み作用を検証する。
+各先頭式の分類を合わせた結果は系\ref{cor:cy-alpha-complete-finite-classification}に示す。

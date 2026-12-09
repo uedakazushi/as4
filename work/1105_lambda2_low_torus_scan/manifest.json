@@ -1,0 +1,168 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 9,
+  "completed": 9,
+  "reports": [
+    {
+      "model": "simple3_lambda2",
+      "case": "low_v5one_off14",
+      "source": "/workspace/as4/work/1105_lambda2_low_torus_scan/simple3_lambda2_low_v5one_off14.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "0",
+        "5": "1",
+        "1": "0",
+        "6": "0",
+        "14": "1"
+      },
+      "script_sha256": "59fb44bba272eb37a8b41ae24e59f93c7945496eaa8f1716d06036108039bf97",
+      "status": "UNIT",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "low_v5one_off6",
+      "source": "/workspace/as4/work/1105_lambda2_low_torus_scan/simple3_lambda2_low_v5one_off6.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "0",
+        "5": "1",
+        "1": "0",
+        "6": "1"
+      },
+      "script_sha256": "75617b8812d0d92ab7706cc9c186ab4c81a158723e39f853c2d00fa9b46e1a00",
+      "status": "PROPER",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "low_v5one_off10",
+      "source": "/workspace/as4/work/1105_lambda2_low_torus_scan/simple3_lambda2_low_v5one_off10.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "0",
+        "5": "1",
+        "1": "0",
+        "6": "0",
+        "14": "0",
+        "9": "0",
+        "10": "1"
+      },
+      "script_sha256": "5493bc431045a139384fcf77f0bfbd08d32ba787d42e7b370c3a7167a85de1bc",
+      "status": "UNIT",
+      "seconds": 0.02,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "low_v5one_off9",
+      "source": "/workspace/as4/work/1105_lambda2_low_torus_scan/simple3_lambda2_low_v5one_off9.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "0",
+        "5": "1",
+        "1": "0",
+        "6": "0",
+        "14": "0",
+        "9": "1"
+      },
+      "script_sha256": "0f85c760fd33ce328a5016f6a90dc30d6e06a99876124171e8eac3137af1dc0d",
+      "status": "UNIT",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "low_doublezero",
+      "source": "/workspace/as4/work/1105_lambda2_low_torus_scan/simple3_lambda2_low_doublezero.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "0",
+        "5": "0",
+        "3": "-v7/2"
+      },
+      "script_sha256": "0090cbca59df0a1444e69fa59ce560014de23f66c55f26cf8d6de70ea17b3876",
+      "status": "UNIT",
+      "seconds": 0.02,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "low_v5one_single",
+      "source": "/workspace/as4/work/1105_lambda2_low_torus_scan/simple3_lambda2_low_v5one_single.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "0",
+        "5": "1",
+        "1": "0",
+        "6": "0",
+        "14": "0",
+        "9": "0",
+        "10": "0"
+      },
+      "script_sha256": "5ab62795c45f30c755bd2b36ae46c680193abacdbed3afb7701adf912a9dd251",
+      "status": "PROPER",
+      "seconds": 0.02,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "low_v5one_off1",
+      "source": "/workspace/as4/work/1105_lambda2_low_torus_scan/simple3_lambda2_low_v5one_off1.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "0",
+        "5": "1",
+        "1": "1"
+      },
+      "script_sha256": "ba064fbaa0898a19ffa6d2a065b81e6ed91e8b498c9ba01bd05995792bf69e07",
+      "status": "PROPER",
+      "seconds": 0.1,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "lowzero_v2one",
+      "source": "/workspace/as4/work/1105_lambda2_low_torus_scan/simple3_lambda2_lowzero_v2one.sing",
+      "substitutions": {
+        "0": "0",
+        "11": "0",
+        "12": "0",
+        "2": "1"
+      },
+      "script_sha256": "b43667be7b8845bea33f404548412ccf2f5be86388fcb5dd1e99eabfd555c72a",
+      "status": "UNIT",
+      "seconds": 0.06,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_lambda2",
+      "case": "v0one_v2zero",
+      "source": "/workspace/as4/work/1105_lambda2_low_torus_scan/simple3_lambda2_v0one_v2zero.sing",
+      "substitutions": {
+        "0": "1",
+        "2": "0"
+      },
+      "script_sha256": "935ec14024fe00e910269882b3a78d3604e7fe7bff37474a2045c981d27b068e",
+      "status": "UNIT",
+      "seconds": 0.13,
+      "returncode": 0
+    }
+  ]
+}

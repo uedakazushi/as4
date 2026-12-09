@@ -1,0 +1,11 @@
+LIB "primdec.lib";
+< "work/286_edge_data.sing";
+option(redSB);option(redTail);
+ideal GB=std(I);
+ideal F=u0*u1,u1*u3,u1*u6,u1*u7,u1*u8,u1*u9,u1*u10,u1*u11,u1*u2 - u1*u4,-2*u1^2*u5 + u1*u4^2,u0*u5,u3*u5,u5*u6,u5*u7,u5*u8,u5*u9,u10*u5,u11*u5,u2*u5 - u4*u5,-2*u1*u5^2 + u4^2*u5,2*u0*u7 - 2*u1*u5 - 4*u10*u11 - 2*u10*u4 - 2*u11*u2 + u2*u4,-u10*u3*u9 + u10*u6*u8 - u11*u3*u9 + u11*u6*u8,-u3*u7*u9 + u6*u7*u8,-u2*u3*u9 + u2*u6*u8 + u3*u4*u9 - u4*u6*u8,u0*u8^2 - u2*u3*u8 + u3^2*u7 + u3*u4*u8,-2*u0*u7*u8 + 4*u11^2*u8 - 4*u11*u3*u7 + 2*u2*u3*u7 + u4^2*u8;
+int a;int b;int e;poly p;ideal T;string ss;
+for(a=1;a<=size(F);a++){for(e=1;e<=4;e++){p=F[a]*H[1]^e;if(reduce(p,GB)==0){break;}};print("POWER "+string(a)+" "+string(e));T[a]=p;ss=string(a)+"|"+string(e);write("work/290_edge_coverage_powers.txt",ss);}
+matrix W=lift(I,T);
+print(matrix(I)*W-matrix(T));
+for(a=1;a<=nrows(W);a++){for(b=1;b<=ncols(W);b++){ss=string(a)+"|"+string(b)+"|"+string(W[a,b]);write("work/290_edge_coverage_witness.txt",ss);}}
+quit;

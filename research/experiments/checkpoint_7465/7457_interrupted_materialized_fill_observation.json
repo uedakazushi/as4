@@ -1,0 +1,9 @@
+{
+  "status": "UNVERIFIED_MATERIALIZED_REDUNDANT_SOURCE_FORWARD_INTERRUPTED_FOR_OBSERVED_COEFFICIENT_FILL_AND_STORAGE_LIMIT",
+  "time_utc": "2026-11-06T06:29:48.375131+00:00",
+  "pids": [],
+  "partial_compressed_bytes_before_stop": 5137416192,
+  "progress": "REDUNDANT_SOURCE_COLUMNS 40 ZZ 8352\nREDUNDANT_SOURCE_COLUMNS 80 ZZ 17487\nREDUNDANT_SOURCE_COLUMNS 120 ZZ 26622\nREDUNDANT_SOURCE_COLUMNS 160 ZZ 34974\nREDUNDANT_SOURCE_COLUMNS 200 ZZ 44892\nREDUNDANT_SOURCE_COLUMNS 240 ZZ 53766\nREDUNDANT_SOURCE_COLUMNS 280 ZZ 64206\nERROR output/hash\n",
+  "reason": "Observed about2GiB after120of637columns, projected full child exceeds available /tmp. Preserve verified261row primary and fixed B/weights. No adopted candidate, no full forward certificate.",
+  "next": "Record partial SHA/integrity then remove only this reproducible partial cache. Precompute all pivot multipliers in one strict parent pass, then stream forward child through inverse using complete operator file and full parent byte hashes; retain physical parent as virtual-view base."
+}

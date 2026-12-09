@@ -1,0 +1,3 @@
+from pathlib import Path
+text=Path('work/601_proper_pfaffians.sing').read_text().split('ideal G=')[0];text+='matrix U;matrix L=lift(J,ideal(z8),U,"slimgb");\nmatrix JJ[1][ncols(J)]=J;matrix check=JJ*L;\nif(check[1,1]==z8){print("LOW_TARGET_PASS");for(int j=1;j<=nrows(L);j++){if(L[j,1]!=0){print("COEFF "+string(j));print(string(L[j,1]));}}}else{print("LOW_TARGET_FAIL");}\nquit;\n';Path('work/627_low_target.sing').write_text(text)
+exec(Path('work/run596_full_pfaffians.py').read_text().replace('596_full_pfaffians.sing','627_low_target.sing').replace('596_full_pfaffian_solve.log','627_low_target.log').replace('596_solve_report.json','627_solve_report.json').replace("'field_characteristic':1009","'field_characteristic':0"))

@@ -1,0 +1,496 @@
+{
+  "status": "PASS",
+  "scope": "Every double-line plus simple-line leading cubic; thirteen disjoint families; independent audit pending.",
+  "leading_pair": "gamma=1,F=x^2*y",
+  "gamma0_contraction_rank": 2,
+  "gamma1_degree4_rank": 66,
+  "gradient_independence": "(B,C,D,G) !=0",
+  "universal_action": [
+    "(A*s**2*t + C*q*s*t + D*q**2*t)/s",
+    "(B*t + 2*D*p*t)/s",
+    "(C*s*t + 2*D*q*t)/s",
+    "D*t/s",
+    "(B**2*p*q*t**2 - B*C*p**2*s*t**2 + 4*B*D*p**2*q*t**2 + 2*B*s*t*v + 4*D**2*p**3*q*t**2 + 4*D*p*s*t*v + 2*E*s*t**2 + 2*G*p*s*t**2)/(2*s**2)",
+    "(-8*A*B*p*s**2*t**2 - 8*A*D*p**2*s**2*t**2 - B**2*q**2*t**2 - 4*B*C*p*q*s*t**2 + C**2*p**2*s**2*t**2 + 4*C*s**2*t*v + 4*D**2*p**2*q**2*t**2 + 8*D*q*s*t*v + 4*F*s**2*t**2 + 4*G*q*s*t**2)/(4*s**2)",
+    "(-B**2*q*t**2 - 3*B*C*p*s*t**2 - 2*B*D*p*q*t**2 - 2*C*D*p**2*s*t**2 + 4*D*s*t*v + 2*G*s*t**2)/(2*s**2)"
+  ],
+  "universal_actual_translation": [
+    "-t*(B*q + C*p*s + 2*D*p*q)/(2*s)",
+    "-t*(B*p + D*p**2)",
+    "v"
+  ],
+  "all_thirteen_full_isomorphism_ideals": [
+    {
+      "family": "I",
+      "source": [
+        "A",
+        "0",
+        "0",
+        "1",
+        "1",
+        "F",
+        "0"
+      ],
+      "target": [
+        "Ap",
+        "0",
+        "0",
+        "1",
+        "1",
+        "Fp",
+        "0"
+      ],
+      "full_isomorphism_equations": [
+        "t - 1",
+        "s - 1",
+        "p",
+        "q",
+        "v",
+        "-A + Ap",
+        "-F + Fp"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "v",
+        "q",
+        "p",
+        "s - 1",
+        "t - 1",
+        "-A + Ap",
+        "-F + Fp"
+      ],
+      "automorphism_group": "Gm"
+    },
+    {
+      "family": "II",
+      "source": [
+        "1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "F",
+        "0"
+      ],
+      "target": [
+        "1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "Fp",
+        "0"
+      ],
+      "full_isomorphism_equations": [
+        "-s + t",
+        "s**2 - 1",
+        "p",
+        "q",
+        "v",
+        "-F + Fp"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "v",
+        "q",
+        "p",
+        "s - t",
+        "t**2 - 1",
+        "-F + Fp"
+      ],
+      "automorphism_group": "Gm x C2"
+    },
+    {
+      "family": "III",
+      "source": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0"
+      ],
+      "target": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0"
+      ],
+      "full_isomorphism_equations": [
+        "-s + t",
+        "s**2 - 1",
+        "p",
+        "q",
+        "v"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "v",
+        "q",
+        "p",
+        "s - t",
+        "t**2 - 1"
+      ],
+      "automorphism_group": "Gm x C2"
+    },
+    {
+      "family": "IV",
+      "source": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "target": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_isomorphism_equations": [
+        "-s + t",
+        "p",
+        "q",
+        "v"
+      ],
+      "saturated_Groebner_basis": [
+        "iv*t**2 - 1",
+        "v",
+        "q",
+        "p",
+        "s - t"
+      ],
+      "automorphism_group": "Gm^2"
+    },
+    {
+      "family": "V",
+      "source": [
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "J",
+        "0"
+      ],
+      "target": [
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "Jp",
+        "0"
+      ],
+      "full_isomorphism_equations": [
+        "t - 1",
+        "s - 1",
+        "p",
+        "q",
+        "v",
+        "-J + Jp"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "v",
+        "q",
+        "p",
+        "s - 1",
+        "t - 1",
+        "-J + Jp"
+      ],
+      "automorphism_group": "Gm"
+    },
+    {
+      "family": "VI",
+      "source": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "target": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "full_isomorphism_equations": [
+        "t - 1",
+        "s - 1",
+        "p",
+        "q",
+        "v"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "v",
+        "q",
+        "p",
+        "s - 1",
+        "t - 1"
+      ],
+      "automorphism_group": "Gm"
+    },
+    {
+      "family": "VII",
+      "source": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "target": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "full_isomorphism_equations": [
+        "t - 1",
+        "s - 1",
+        "q",
+        "p**2/4 + v"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "p**2/4 + v",
+        "q",
+        "s - 1",
+        "t - 1"
+      ],
+      "automorphism_group": "Gm x Ga"
+    },
+    {
+      "family": "VIII",
+      "source": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "target": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_isomorphism_equations": [
+        "t - 1",
+        "q",
+        "p**2/4 + v"
+      ],
+      "saturated_Groebner_basis": [
+        "iv*s - 1",
+        "p**2/4 + v",
+        "q",
+        "t - 1"
+      ],
+      "automorphism_group": "Gm^2 x Ga"
+    },
+    {
+      "family": "IX",
+      "source": [
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "target": [
+        "1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_isomorphism_equations": [
+        "-s + t",
+        "s**2 - 1",
+        "p",
+        "q",
+        "v"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "v",
+        "q",
+        "p",
+        "s - t",
+        "t**2 - 1"
+      ],
+      "automorphism_group": "Gm x C2"
+    },
+    {
+      "family": "X",
+      "source": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "target": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "full_isomorphism_equations": [
+        "-s + t",
+        "s**2 - 1",
+        "q",
+        "v"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "v",
+        "q",
+        "s - t",
+        "t**2 - 1"
+      ],
+      "automorphism_group": "Gm x Ga x C2"
+    },
+    {
+      "family": "XI",
+      "source": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "target": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "full_isomorphism_equations": [
+        "-s + t",
+        "q",
+        "v"
+      ],
+      "saturated_Groebner_basis": [
+        "iv*t**2 - 1",
+        "v",
+        "q",
+        "s - t"
+      ],
+      "automorphism_group": "Gm^2 x Ga"
+    },
+    {
+      "family": "XII",
+      "source": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "target": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "full_isomorphism_equations": [
+        "s - t**2",
+        "t**3 - 1",
+        "p",
+        "q"
+      ],
+      "saturated_Groebner_basis": [
+        "iv - 1",
+        "q",
+        "p",
+        "s - t**2",
+        "t**3 - 1"
+      ],
+      "automorphism_group": "Gm x (Ga semidirect C3)"
+    },
+    {
+      "family": "XIII",
+      "source": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "target": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "full_isomorphism_equations": [
+        "s - t**2",
+        "p",
+        "q"
+      ],
+      "saturated_Groebner_basis": [
+        "iv*t**3 - 1",
+        "q",
+        "p",
+        "s - t**2"
+      ],
+      "automorphism_group": "Gm x (Ga semidirect Gm)"
+    }
+  ],
+  "normal_form_parameter_sets": "A2 disjoint_union A1 disjoint_union A1 disjoint_union 10 points",
+  "surviving_additive_group_laws_checked": true,
+  "last_two_Ga_torus_character": "t"
+}

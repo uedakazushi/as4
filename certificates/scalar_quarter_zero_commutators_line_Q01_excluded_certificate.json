@@ -1,0 +1,374 @@
+{
+  "status": "PASS",
+  "scope": "Entire Q01 c0 scalar +/-i line projection excluded.",
+  "exact_QQ_replays": [
+    {
+      "case": "abfront",
+      "singular_version": "4.4.1",
+      "script_sha256": "93d14995e303a93b8fb7a7b6eacdd5b17ecee97dd9249d992c5419f9b213bdd7",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q01_excluded/abfront.sing",
+      "primitive_quartic_count": 406,
+      "unit": true,
+      "substitutions": {
+        "14": "1",
+        "7": "0"
+      },
+      "necessary_targets": []
+    },
+    {
+      "case": "aafront",
+      "singular_version": "4.4.1",
+      "script_sha256": "5bd9d3fdd952306a728db88d43c0786805a3bcde8d2c249b2a8df53eda2fef96",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q01_excluded/aafront.sing",
+      "primitive_quartic_count": 364,
+      "unit": false,
+      "substitutions": {
+        "14": "0",
+        "7": "1"
+      },
+      "necessary_targets": [
+        "v13",
+        "v19",
+        "v18**2",
+        "v17**2 + 4*v17 + 2",
+        "v10 - v17*v6",
+        "v16*(v12 + v15)",
+        "v16*(v11 + 2*v12)",
+        "v16*(v15**2 - v16*v4)"
+      ]
+    },
+    {
+      "case": "v16one_v15zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "7d58fececa901b378fe0cc1e55d20573127bfdde32ba267be5fed67970a701b7",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q01_excluded/v16one_v15zero.sing",
+      "primitive_quartic_count": 327,
+      "unit": false,
+      "substitutions": {
+        "7": "1",
+        "14": "0",
+        "18": "0",
+        "6": "0",
+        "16": "1",
+        "15": "0"
+      },
+      "necessary_targets": [
+        "v13",
+        "v19",
+        "v12",
+        "v11",
+        "v10",
+        "v4",
+        "v1",
+        "v17**2 + 4*v17 + 2",
+        "-v17*v5 + v9",
+        "h*v17*(v0 + v3*v5) - 1"
+      ]
+    },
+    {
+      "case": "v16zero_v15zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "099d5b08d77d3ab175310d2cb8dc8c26b36931baead83649f96faf460ece078c",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q01_excluded/v16zero_v15zero.sing",
+      "primitive_quartic_count": 291,
+      "unit": false,
+      "substitutions": {
+        "7": "1",
+        "14": "0",
+        "18": "0",
+        "6": "0",
+        "16": "0",
+        "15": "0"
+      },
+      "necessary_targets": [
+        "v13",
+        "v19",
+        "v12",
+        "v11",
+        "v10",
+        "v17**2 + 4*v17 + 2",
+        "v4 - 2*v5 - v9*(v17 + 4)"
+      ]
+    },
+    {
+      "case": "v16zero_v15one_PfSSone",
+      "singular_version": "4.4.1",
+      "script_sha256": "9421ee710650be5d8d2a2c23a12ee51b8332d2924bb2cec3f796a8b2e7d69551",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q01_excluded/v16zero_v15one_PfSSone.sing",
+      "primitive_quartic_count": 296,
+      "unit": false,
+      "substitutions": {
+        "7": "1",
+        "14": "0",
+        "18": "0",
+        "6": "0",
+        "16": "0",
+        "15": "1"
+      },
+      "necessary_targets": [
+        "v13",
+        "v19",
+        "v10",
+        "v8",
+        "v17**2 + 4*v17 + 2",
+        "v11 + 2*v12 + v17 + 4",
+        "4*v12**2 + 4*v12 - v17 - 3",
+        "2*v1 - 2*v12*(v17 + 2) - v3*(v17 + 4) + 2",
+        "v4*(4*v12 - v17) - v5*(2*v17 + 4) - v9*(2*v17 + 6)"
+      ]
+    }
+  ],
+  "normalizing_additive_actions": {
+    "beta": {
+      "4": "tt**2*v16 + tt*v11 + v4",
+      "6": "v6",
+      "11": "2*tt*v16 + v11",
+      "12": "-tt*v16 + v12",
+      "15": "tt*v16 + v15",
+      "16": "v16"
+    },
+    "cb": {
+      "4": "v4",
+      "6": "tt + v6",
+      "11": "v11",
+      "12": "v12",
+      "15": "v15",
+      "16": "v16"
+    }
+  },
+  "uniform_growth": [
+    {
+      "model": "v16one",
+      "parameters": [
+        "q0",
+        "q2",
+        "q3",
+        "q5",
+        "q8"
+      ],
+      "field": "quadratic",
+      "generic_dimensions": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            5,
+            6,
+            7,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        }
+      ],
+      "all_original_Schur_conditions": true
+    },
+    {
+      "model": "v16zero_v15zero",
+      "parameters": [
+        "q0",
+        "q1",
+        "q2",
+        "q3",
+        "q5",
+        "q8",
+        "q9"
+      ],
+      "field": "quadratic",
+      "generic_dimensions": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            5,
+            6,
+            7,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        }
+      ],
+      "all_original_Schur_conditions": true
+    },
+    {
+      "model": "v16zero_v15one",
+      "parameters": [
+        "q0",
+        "q2",
+        "q3",
+        "q5",
+        "q9"
+      ],
+      "field": "quartic",
+      "generic_dimensions": [
+        1,
+        4,
+        10,
+        22
+      ],
+      "stages": [
+        {
+          "degree": 2,
+          "shape": [
+            6,
+            16
+          ],
+          "rank": 6,
+          "dimension": 10,
+          "free_columns": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "degree": 3,
+          "shape": [
+            24,
+            40
+          ],
+          "rank": 18,
+          "dimension": 22,
+          "free_columns": [
+            5,
+            6,
+            7,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        }
+      ],
+      "all_original_Schur_conditions": true
+    }
+  ],
+  "quartic_arithmetic_independent_controls": 16,
+  "coverage": "ab front empty; aa front has v18^2=0 and t^2+4t+2=0. Field-valued points have v18=0. Additive and diagonal normalizations give the three displayed models, including all two/four field embeddings.",
+  "uniformity": "Generic cubic rank42 of original polynomial relation presentations bounds every special fiber rank from above, so A3>=22 everywhere.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Lowlength/empty base, independent audit and global AS4 goal remain incomplete."
+  ]
+}

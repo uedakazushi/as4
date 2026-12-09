@@ -1,0 +1,65 @@
+\section{混合階数四の半単純型で中心の二重因子軸が一致する場合の全排除}
+\label{sec:scalar-minus-zero-four-double-axes}
+直前節\ref{sec:scalar-minus-zero-four-tangent-binary}の
+両平面の積核が重根で、$kab=kcd$ の場合を扱う。各因子軸とその補元を変更すれば
+\[
+  a^2=c^2=0,\quad ab=ba=cd=dc=p,\qquad b^2=d^2=q
+\]
+とできる。実際 $d^2$ の $p$ 成分は $d$ に $c$ を加えて除ける。
+$P=\operatorname{tr}(pq),Q=\operatorname{tr}(q^2),m=\operatorname{tr}(pbd),n=\operatorname{tr}(qbd)$。
+$pa=pc=0,qa=pb,qc=pd$ より $B_p$ は $b,d$ 平面の
+$\left(\begin{smallmatrix}P&m\\m&P\end{smallmatrix}\right)$ だけなので
+$P^2-m^2\ne0$ が必要である。
+
+\paragraph{中心対合が非退化な場合}
+$P\ne0$ なら $Z$ の Gram 行列 $g=\left(\begin{smallmatrix}0&P\\P&Q\end{smallmatrix}\right)$ は可逆。
+混合語 $ac,ad,bc,bd$ と $p,q$ の対合二行はそれぞれ $(0,0,0,m),(0,m,m,n)$ であり、
+逆順でも同じである。これを $S$ と書く。
+中心の二行を除去した八行の階数は四であり、元の交互 $K$ と隣接 $C$ 双方から
+$S^tg^{-1}S$ が引かれる。この補正は部分転置で不変である。
+補正後の $C'$ は $C'_{24}=C'_{34}=C'_{42}=C'_{43}=h=(P^2-m^2)/P\ne0$、
+$C'_{44}=z$ 以外の成分が零である。
+$N=JC'$ とすると $N^2=-2h^2 E_{12}\otimes E_{12}$。
+従って $L^2=N^2+\lambda^2 I$ の小行列式条件は
+$L\in\langle D,E_{12}\rangle\otimes\langle D,E_{12}\rangle$ を強制する。
+$D\otimes D$ 係数を $r$ とすれば $[L,N]=0$ の成分に $2hr=0$、
+二乗の $(1,1)$ 成分に $r^2=\lambda^2$ があり、奇成分 $\lambda\ne0$ と矛盾する。
+
+\paragraph{中心対合が退化する場合}
+$P=0$ なら $m\ne0$。体積からの奇係数を正規化した上で $m=1$ にできる。
+実際 $a,c$ を $s$ 倍、$b,d$ を $t$ 倍すると奇成分は $s^2t^2$ 倍、$m$ は $st^3$ 倍である。
+以降は $T=\operatorname{diag}(1,1,0,0)$ の奇係数を用いる。
+五十五反転偶係数に奇 volume を加え、冒頭の六つの線形な二次関係を全二次語と対合する。
+順序 $p,q,ac,ca,ad,da,bc,cb,bd,db$ の十行で全階数を与える。
+$p,q,ad,bd$ 行と $db,da,p,q$ 列の行列式は $-1$。
+これを消した六行 Schur 補の行順を $ac,ca,bc,cb,da,db$、
+列順を $ac,ca,bc,cb,ad,bd$ とする。その一、三行と二、四列の交点は零で、
+一、三行の残り四列と二、四列の残り四行の転置は
+\[
+ A=\begin{pmatrix}x&f&e&j-2\\f-e&v-j-2&j-u+2&h-k\end{pmatrix},\qquad
+ B=\begin{pmatrix}x&f&e&j+2\\f-e&v-j+2&j-u-2&h-k\end{pmatrix}.
+\]
+従って $\operatorname{rk} A+\operatorname{rk} B\le2$。
+$A-B$ の階数は二なので両行空間の和は
+$\langle(0,0,0,1),(0,1,-1,0)\rangle$ に等しい。これで $x=e=f=0,u=v$。
+双方が階数一なら $(j-2)(u-j-2)=(j+2)(u-j+2)=0$ から
+$(j,u)=(2,0),(-2,0)$。片側が零なら $(j,u)=(2,4),(-2,-4)$ のいずれかで $h=k$。
+四つの各代入において六行 Schur 補に定数 $64$ または $-64$ の三次小行列式がある。
+よって全てで六行 Schur 補の階数が三以上となり矛盾する。
+\path{code/verify_scalar_minus_zero_four_double_axes.py} は元の全体積からこの四小行列式を検算する。
+
+\begin{corollary}\label{cor:scalar-minus-zero-four-full}
+中山が負恒等、純交換子数が零で、反転奇作用素の混合階数が四である全閉対象について、
+存在、通常同型、自己同型と単冪軌道が決定する。冪零型は
+定理\ref{thm:scalar-minus-zero-four-nil-complete}に尽きる。半単純型では、
+一方の平面内積が $U^2=kp$ なら $pU=0$ なので、
+中心元の対称関係 $B_p(x,y)=\operatorname{tr}(pxy)$ は他方の平面のブロック $Q_W$ だけを持つ。
+第\ref{sec:scalar-minus-zero-four-nil-binary}節の平方障害から $B_p$ の階数は二以上であり、
+二元形式 $Q_W$ は非退化である。従って第\ref{sec:scalar-minus-zero-four-central-binary}節がこの全域に適用できる。
+双方二次元の場合、二元積核がともに平方自由なら節\ref{sec:scalar-minus-zero-four-transverse-secant}
+と節\ref{sec:scalar-minus-zero-four-matching-axes}、少なくとも一方が重根なら
+節\ref{sec:scalar-minus-zero-four-tangent-binary}が尽くす。
+半単純型の中心二元積が零なら二元自由商に反する。混合階数四の Jordan 型は
+節\ref{subsec:scalar-minus-two-rank-four-mixed}の二型のみである。
+全層で非自明な単冪元は存在しない。
+\end{corollary}

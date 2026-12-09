@@ -1,0 +1,2 @@
+< "work/327_N3_c_100_data.sing";
+list L=minAssGTZ(I);print("COMPONENTS "+string(size(L)));write("work/327_c100_components.txt",L);int j;for(j=1;j<=size(L);j++){ideal G=std(L[j]);print("COMP "+string(j)+" SIZE "+string(size(G)));G;print("H_MOD");reduce(H,G);}quit;

@@ -1,0 +1,22 @@
+{
+  "r": "r",
+  "projection_y": "-r²/4",
+  "u": [
+    "(-5*r**12 - 48*r**9 + 256*r**6 - 1024*r**3 - 4096)/(32*r**8)",
+    "(5*r**6 + 32*r**3 - 64)/(8*r**4)",
+    "(-5*r**6 - 192)/(16*r**3)",
+    "(3*r**6 - 16*r**3 + 64)/(4*r**5)",
+    "(r**6 - 64)/(16*r**4)",
+    "(r**6 + 8*r**3 + 64)/(8*r**3)",
+    "(-3*r**6 - 16*r**3 - 64)/(16*r**3)",
+    "(-r**6 + 48*r**3 + 64)/(32*r**2)",
+    "(-3*r**6 - 64)/(8*r**4)",
+    "-r**4/16 + 5*r/4",
+    "(-r**3 - 16)/(4*r)",
+    "1"
+  ],
+  "uniform_kernel_dependency": "certificates/scalar_quarter_two_point_balanced_nondeg_uniform_kernels_certificate.json",
+  "uniform_kernel_dependency_sha256": "e50c4caf45eda362da8394dee8eec81a8885cba622cb2499807ec62ce27c1f7c",
+  "closed_AS_input": "research_inputs/scalar_quarter_two_point_balanced_nondeg_form_II_y_minus_one_extra_AS4.json.gz",
+  "closed_AS_input_sha256": "466d413afee4140161aca981955d8719a2406bad471bbc65333dfc0927b2ee93"
+}

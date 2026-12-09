@@ -1,0 +1,5 @@
+< "work/293_additive_data.sing";
+degBound=4;ideal T=(z1)*H[1],(z2)*H[1],(z3)*H[1],(z5)*H[1],(z9)*H[1],(-x^2*z9 + x*z3 + z1 + z3)*H[2],(z2)*H[2],(z5 - z9)*H[2],(z7 + z9)*H[2],(-x*z7 + z1)*H[3],(z2)*H[3],(x*z7 + z3)*H[3],(-x*z7 - x*z9 + z5 - z9)*H[3];print("LIFT_START");
+matrix W=lift(I,T);print("LIFT_READY");print(matrix(I)*W-matrix(T));int a;int b;string ss;
+for(a=1;a<=nrows(W);a++){for(b=1;b<=ncols(W);b++){ss=string(a)+"|"+string(b)+"|"+string(W[a,b]);write("work/293_additive_ann_witness.txt",ss);}}
+quit;

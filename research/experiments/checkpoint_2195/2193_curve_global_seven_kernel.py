@@ -1,0 +1,5 @@
+import json
+from pathlib import Path
+import sympy as s
+t=s.Symbol('t',real=True);old=json.load(open('work/2133_unbalanced_double_main_compact.json'));N=s.Matrix([[s.sympify(co,locals={'t':t})for co in row]for row in old['kernel']]);B=s.zeros(12,7);B[0,3]=6*t;B[0,5]=-8;B[1,0]=1;B[2,3]=s.Rational(3,4);B[2,4]=-s.Rational(1,2);B[3,1]=1;B[4,2]=1;B[5,3]=s.Rational(1,8);B[5,4]=s.Rational(1,4);B[6,5]=3;B[6,3]=-s.Rational(9,4)*t;B[7,3]=(6*t*t+1)/8;B[7,4]=s.Rational(1,4);B[7,5]=-t;B[8,4]=1;B[10,5]=1;B[11,6]=1
+NN=(N*B).applyfunc(s.expand);assert B.rank()==7;degree=max(s.Poly(co,t).degree()for co in NN if co);print('GLOBAL_NONZERO_CURVE_COMPLETE_SEVEN_CANDIDATE_COVER',degree,flush=True);Path('work/2193_curve_global_seven_kernel.json').write_text(json.dumps({'kernel':NN.tolist(),'basis_to_original':B.tolist(),'old_compact_free_rows':old['free_rows'],'domain':'Allnonzerot,allrank6candidates,byfiveoriginalQQlinearlaws;remainingPfaffiansstillrequired.','max_degree':int(degree),'coordinate_characters':[1,1,1,-1,-1,-1,-1]},indent=2,default=str)+'\n')

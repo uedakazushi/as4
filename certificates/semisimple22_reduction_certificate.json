@@ -1,0 +1,481 @@
+{
+  "status": "PASS",
+  "scope": "Necessary projection ranks and exhaustive cubic normalization when a projection has rank two.",
+  "intersection_spaces": [
+    {
+      "type": "D",
+      "I_dimension": 2,
+      "constraint_rank_minor": {
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "columns": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "determinant": "1"
+      },
+      "parameter_domain": "all t, including zero"
+    },
+    {
+      "type": "X",
+      "I_dimension": 2,
+      "constraint_rank_minor": {
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "columns": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "determinant": "1"
+      },
+      "parameter_domain": "all t, including zero"
+    },
+    {
+      "type": "L_t",
+      "I_dimension": 2,
+      "constraint_rank_minor": {
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "determinant": "1"
+      },
+      "parameter_domain": "all t, including zero"
+    },
+    {
+      "type": "L_infinity",
+      "I_dimension": 2,
+      "constraint_rank_minor": {
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "columns": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "determinant": "1"
+      },
+      "parameter_domain": "all t, including zero"
+    },
+    {
+      "type": "P",
+      "I_dimension": 1,
+      "constraint_rank_minor": {
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "determinant": "-1"
+      },
+      "parameter_domain": "all t, including zero"
+    },
+    {
+      "type": "nonsquare_tangent",
+      "I_dimension": 0,
+      "constraint_rank_minor": {
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "determinant": "t**2"
+      },
+      "parameter_domain": "t nonzero"
+    }
+  ],
+  "normalized_cubic_charts": [
+    {
+      "name": "D_full",
+      "contraction_rank": 2,
+      "constant_minor": "1",
+      "restriction": "none"
+    },
+    {
+      "name": "D_line",
+      "contraction_rank": 2,
+      "constant_minor": "1",
+      "restriction": "none"
+    },
+    {
+      "name": "X_full",
+      "contraction_rank": 2,
+      "constant_minor": "-1",
+      "restriction": "none"
+    },
+    {
+      "name": "X_line_two_terms",
+      "contraction_rank": 2,
+      "constant_minor": "-1",
+      "restriction": "none"
+    },
+    {
+      "name": "X_line_one_term",
+      "contraction_rank": 2,
+      "constant_minor": "-1",
+      "restriction": "none"
+    },
+    {
+      "name": "L_full",
+      "contraction_rank": 2,
+      "constant_minor": "1",
+      "restriction": "none"
+    },
+    {
+      "name": "L_line",
+      "contraction_rank": 2,
+      "constant_minor": "-1",
+      "restriction": "none"
+    },
+    {
+      "name": "L_resonant_line",
+      "contraction_rank": 2,
+      "constant_minor": "-1",
+      "restriction": "t^2+t+1=0 for the extra orbit"
+    },
+    {
+      "name": "L_infinity_full",
+      "contraction_rank": 2,
+      "constant_minor": "1",
+      "restriction": "none"
+    },
+    {
+      "name": "L_infinity_line",
+      "contraction_rank": 2,
+      "constant_minor": "1",
+      "restriction": "none"
+    },
+    {
+      "name": "P_line",
+      "contraction_rank": 2,
+      "constant_minor": "-1",
+      "restriction": "none"
+    }
+  ],
+  "all_sixteen_B_coefficients_retained": [
+    {
+      "name": "D_full",
+      "pivot_rows": [
+        0,
+        3
+      ],
+      "pivot_columns": [
+        0,
+        3
+      ],
+      "pivot_determinant": "a**6",
+      "remaining_columns": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rank_one_residual": "Matrix([[b4, b8, b0*(1 - I), b8, b1, -I*b12 + b9], [b5, b9, -I*b1 + b2, b10, b3, b11 - I*b13], [b6, b10, -I*b2 + b4, b12, b5, b13 - I*b14], [b7, b11, -I*b3 + b6, b14, b7, b15*(1 - I)]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    },
+    {
+      "name": "D_line",
+      "pivot_rows": [
+        0,
+        3
+      ],
+      "pivot_columns": [
+        0,
+        2
+      ],
+      "pivot_determinant": "a**6",
+      "remaining_columns": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rank_one_residual": "Matrix([[b4, b12, b0*(1 - I), b8*(1 - I), b1, b9], [b5, b13, -I*b1 + b2, b10 - I*b9, b3, b11], [b6, b14, -I*b2 + b4, -I*b10 + b12, b5, b13], [b7, b15, -I*b3 + b6, -I*b11 + b14, b7, b15]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    },
+    {
+      "name": "X_full",
+      "pivot_rows": [
+        1,
+        2
+      ],
+      "pivot_columns": [
+        0,
+        3
+      ],
+      "pivot_determinant": "a**6",
+      "remaining_columns": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rank_one_residual": "Matrix([[b4, b8, b0 - I*b12, b8, b1, -I*b0 + b9], [b5, b9, -I*b13 + b2, b10, b3, -I*b1 + b11], [b6, b10, -I*b14 + b4, b12, b5, b13 - I*b2], [b7, b11, -I*b15 + b6, b14, b7, b15 - I*b3]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    },
+    {
+      "name": "X_line_two_terms",
+      "pivot_rows": [
+        1,
+        2
+      ],
+      "pivot_columns": [
+        0,
+        2
+      ],
+      "pivot_determinant": "a**6",
+      "remaining_columns": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rank_one_residual": "Matrix([[b4, b12, b0 - I*b8, -I*b0 + b8, b1, b9], [b5, b13, b2 - I*b9, -I*b1 + b10, b3, b11], [b6, b14, -I*b10 + b4, b12 - I*b2, b5, b13], [b7, b15, -I*b11 + b6, b14 - I*b3, b7, b15]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    },
+    {
+      "name": "X_line_one_term",
+      "pivot_rows": [
+        1,
+        2
+      ],
+      "pivot_columns": [
+        0,
+        4
+      ],
+      "pivot_determinant": "-a**5",
+      "remaining_columns": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "rank_one_residual": "Matrix([[b4, b8, b12, b8, b1, b9], [b5, b9, b13, b10, b3, b11], [b6, b10, b14, b12, b5, b13], [b7, b11, b15, b14, b7, b15]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    },
+    {
+      "name": "L_full",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "pivot_columns": [
+        0,
+        6
+      ],
+      "pivot_determinant": "-a**5",
+      "remaining_columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "rank_one_residual": "Matrix([[I*b1*t + b4, b8, -b0 + b12, b0*(1 - I), b8, -I*b0*t**2 + b9], [I*b3*t + b5, b9, -b1 + b13, -I*b1 + b2, b10, -I*b1*t**2 + b11], [I*b5*t + b6, b10, b14 - b2, -I*b2 + b4, b12, b13 - I*b2*t**2], [I*b7*t + b7, b11, b15 - b3, -I*b3 + b6, b14, b15 - I*b3*t**2]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    },
+    {
+      "name": "L_line",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "pivot_columns": [
+        2,
+        4
+      ],
+      "pivot_determinant": "-a**5",
+      "remaining_columns": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "rank_one_residual": "Matrix([[I*b0*t + b0, b4, b12, -I*b8*t**2 + b8, b1, b9], [b1 + I*b2*t, b5, b13, b10 - I*b9*t**2, b3, b11], [b2 + I*b4*t, b6, b14, -I*b10*t**2 + b12, b5, b13], [b3 + I*b6*t, b7, b15, -I*b11*t**2 + b14, b7, b15]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    },
+    {
+      "name": "L_resonant_line",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "pivot_columns": [
+        2,
+        4
+      ],
+      "pivot_determinant": "-a**5",
+      "remaining_columns": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "rank_one_residual": "Matrix([[I*b0*t + b0 + b8*t - b8, b4, b12, -I*b8*t**2 + b8, b1, b9], [b1 + I*b2*t + b9*t - b9, b5, b13, b10 - I*b9*t**2, b3, b11], [b10*t - b10 + b2 + I*b4*t, b6, b14, -I*b10*t**2 + b12, b5, b13], [b11*t - b11 + b3 + I*b6*t, b7, b15, -I*b11*t**2 + b14, b7, b15]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    },
+    {
+      "name": "L_infinity_full",
+      "pivot_rows": [
+        0,
+        2
+      ],
+      "pivot_columns": [
+        0,
+        1
+      ],
+      "pivot_determinant": "a**6",
+      "remaining_columns": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rank_one_residual": "Matrix([[b8, b12, b0*(1 - I), b8, b1, -I*b0 + b9], [b9, b13, -I*b1 + b2, b10, b3, -I*b1 + b11], [b10, b14, -I*b2 + b4, b12, b5, b13 - I*b2], [b11, b15, -I*b3 + b6, b14, b7, b15 - I*b3]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    },
+    {
+      "name": "L_infinity_line",
+      "pivot_rows": [
+        0,
+        2
+      ],
+      "pivot_columns": [
+        0,
+        5
+      ],
+      "pivot_determinant": "a**5",
+      "remaining_columns": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "rank_one_residual": "Matrix([[b4, b8, b12, b0, b1, b9], [b5, b9, b13, b2, b3, b11], [b6, b10, b14, b4, b5, b13], [b7, b11, b15, b6, b7, b15]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    },
+    {
+      "name": "P_line",
+      "pivot_rows": [
+        1,
+        2
+      ],
+      "pivot_columns": [
+        0,
+        4
+      ],
+      "pivot_determinant": "-a**5",
+      "remaining_columns": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "rank_one_residual": "Matrix([[b4, -b0 + b8, b12, b8, b1, b9], [b5, -b1 + b9, b13, b10, b3, b11], [b6, b10 - b2, b14, b12, b5, b13], [b7, b11 - b3, b15, b14, b7, b15]])",
+      "identity": "rank(M)=2+rank(residual)",
+      "field": "a^2=i; conjugate i for a^2=-i"
+    }
+  ],
+  "shear_resonance": "1+t+t^2; its two roots add a rank-one cubic orbit",
+  "remaining": "Rank-three/rank-three case, B tensor rank condition, regularity and full isomorphism orbits; independent audit."
+}

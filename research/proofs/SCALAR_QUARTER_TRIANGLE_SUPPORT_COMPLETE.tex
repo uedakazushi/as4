@@ -1,0 +1,261 @@
+\clearpage
+\section{三角形支持の完全分類と可換完全交差双対}
+\label{sec:scalar-quarter-triangle-support-complete}
+三角形支持の対称射影は
+\[
+ U=\langle ac-ab,\ ad,\ bc-ab,\ bd,\ cd\rangle,
+ \qquad h=(1,1,0,1,0,0)
+ \tag{QTR1}
+\]
+である。本節ではこの支持の全係数、正則性、通常同型および次数付き自己同型群を扱う。
+
+$[\alpha:\beta]\in\mathbb P^1$ に対して、四生成元 $x,y,z,d$ の代数
+$T_{[\alpha:\beta]}$ を次の六関係で定める。
+\[
+\begin{gathered}
+ x^2+y^2-z^2=0,\qquad xy+yx=0,\\
+ \alpha(xz-zx)+\beta(yz-zy)=0,\\
+ dx=i xd,\qquad dy=i yd,\qquad dz=-i zd.
+\end{gathered}
+ \tag{QTR2}
+\]
+\begin{theorem}\label{thm:scalar-quarter-triangle-support-complete}
+中山自己同型が $iI$、実交換子次元が一で、対称射影が三角形支持となる対象は、
+正確に(QTR2)の
+\[
+ \alpha^2\ne\beta^2
+ \tag{QTR3}
+\]
+を満たす元である。これらは全て対象の四次元 AS 正則代数である。
+$[\alpha:\beta]=[1:\pm1]$ の表示は次数三の成分の次元が二十一であり、対象ではない。
+
+$\lambda=\beta/\alpha\in\mathbb P^1\setminus\{1,-1\}$ と書けば、通常同型の必要十分条件は
+\[
+ \lambda'\in\{\lambda,-\lambda,\lambda^{-1},-\lambda^{-1}\}.
+ \tag{QTR4}
+\]
+従って通常同型類は
+\[
+ \theta=\frac{\alpha^2\beta^2}{(\alpha^2-\beta^2)^2}\in\Bbbk
+ \tag{QTR5}
+\]
+の一族となる。次数付き自己同型群は
+\[
+ \operatorname{Aut}_{\rm gr}T\simeq
+ \begin{cases}
+  \mathbb G_m^2\times C_2,&\theta\notin\{0,-1/4\},\\
+  \mathbb G_m^2\times(C_2\times C_2),&\theta=0,\\
+  \mathbb G_m^2\times C_4,&\theta=-1/4.
+ \end{cases}
+ \tag{QTR6}
+\]
+中山 $-iI$ については係数共役により同じ一族の分類を得る。
+\end{theorem}
+
+\begin{proof}[全係数の有限分岐]
+既述の完全な巡回核において、(QTR1)の核次元は十である。
+対称五方向、交換子六方向の順で行列を取り、
+$D=\operatorname{diag}(I_5,-iI_6)$ と係数ごとの非零定数による変換で
+全成分を有理数係数にする。
+この行列 $C$ の次の十成分を順に $u_0,\ldots,u_9$ とする。
+\[
+ (C_{01},C_{03},C_{04},C_{12},C_{13},C_{14},C_{23},C_{24},C_{34},C_{18}).
+ \tag{QTR7}
+\]
+元の十係数から(QTR7)への線形写像は可逆である。
+検証器はその行列式が非零であること、全巡回式、および完全核との一致を確認する。
+
+対称ブロックの四次主 Pfaffian の根基列を $r$、交差ブロックを $T$ とし、
+$H=r^TT$ と置く。非零定数で原始化した六三次式を $\widehat H_j$、
+非零な八次主 Pfaffian を $P_J$ とする。後者は百四十四個である。
+次の十七本の恒等式を元の多項式環で直接検証する。
+\[
+ \widehat H_5^{\,2}\in(P_J),\qquad
+ F_\ell\widehat H_0^{\,2}\in(P_J)\quad(1\le\ell\le16).
+ \tag{QTR8}
+\]
+各所属は保存された明示的多項式係数の線形結合であり、
+数値標本や飽和計算の出力だけを根拠にしていない。
+全 $F_\ell$ と全乗数は入力証明書に保存されている。
+
+$a,b,c$ の置換は(QTR1)を保ち、交換子の三成分
+$\{ab,ac,bc\}$ と $\{ad,bd,cd\}$ の各々に推移的に作用する。
+誘導する十係数の可逆変換、合同変換、および六三次式の対応を全て検証する。
+従って階数六の候補では $H_2=H_4=H_5=0$ である。
+実対称次元が五、対称ブロック階数が四なら $H$ の少なくとも一成分は非零なので、
+置換により $\widehat H_0\ne0$ としてよい。
+(QTR8)から、この chart では全 $F_\ell=0$ が必要である。
+
+$v=u_9$ と置く。この十六条件には
+\[
+\begin{gathered}
+ u_8=u_5=u_4=0,\qquad u_1=-u_2-u_7+2v,\\
+ u_6^2=u_7^2=4v^2,\qquad
+ (u_7-2v)(u_6+2v)=0,\\
+ (u_7-2v)(u_3+2v)=0,\qquad
+ (u_6+2v)(u_3-2v)=0,\\
+ u_2u_7=2u_0v,\qquad
+ u_2u_6-2u_0v+2u_3v-2u_7v=0,\\
+ 2u_2u_3-u_3^2-4u_0v+4u_3v-4u_7v+4v^2=0,\\
+ 2u_0u_3-u_3^2-4u_2v+4u_3v-4u_7v+4v^2=0
+\end{gathered}
+ \tag{QTR9}
+\]
+が含まれる。
+$v=0$ なら $u_6=u_7=0$ であり、$\widehat H_0=u_2u_3^2\ne0$ である。
+最後の二式から $u_3=2u_2$、$u_0=u_2$ となり、全体倍率を除く唯一の点を得る。
+$v\ne0$ なら全体倍率で $v=1$ とする。
+$(u_7,u_6)=(2,2),(2,-2),(-2,-2)$ の三場合が全てであり、
+(QTR9)は次の表へ帰着する。
+\[
+\begin{array}{c|c|c}
+ \text{枝}&(u_0,\ldots,u_9)&\widehat H_0\\\hline
+ A&(t,-t,t,2,0,0,2,2,0,1)&8t(t-2)\\
+ B&(t,-t,t,2t+2,0,0,-2,2,0,1)&4t(t+2)^2\\
+ C&(-t,4-t,t,-2,0,0,-2,-2,0,1)&8(t-2)^2\\
+ B_\infty&(1,-1,1,2,0,0,0,0,0,0)&4
+\end{array}
+ \tag{QTR10}
+\]
+各行では右欄が非零である範囲を取る。
+全十六式と全八次主 Pfaffian にこの表を代入すると恒等的に零となる。
+従って点集合として必要な全分岐を落としていない。
+\end{proof}
+
+\begin{proof}[標準形への全値での変換]
+次の三行三列行列の列を新しい三生成元の像とし、$d$ は固定する。
+\[
+ G_A=\begin{pmatrix}-1&0&-1\\1&0&-1\\0&1&1\end{pmatrix},\quad
+ G_B=\begin{pmatrix}1&0&-1\\0&-1&1\\0&1&1\end{pmatrix},\quad
+ G_C=\begin{pmatrix}0&-1&1\\1&0&-1\\0&1&1\end{pmatrix}.
+ \tag{QTR11}
+\]
+各々は可逆であり、対応する枝を(QTR2)へ移す。
+パラメータの対応は
+\[
+\begin{array}{c|c}
+ A &[\alpha:\beta]=[t-2:-t-2]\\
+ B &[\alpha:\beta]=[t+1:-1]\\
+ C &[\alpha:\beta]=[t-4:-t]\\
+ B_\infty &[\alpha:\beta]=[1:0]\quad(G_B\text{ を使用})
+\end{array}
+ \tag{QTR12}
+\]
+である。右辺は射影比であり、第一成分が零となる値も含む。
+検証器は分母のある簡約行列だけを比較するのではなく、
+変換後の元の全関係列が(QTR2)の空間に入ることを多項式恒等式で確認する。
+(QTR10)の非零三次式は六次主 Pfaffian でもあるため、関係像の階数は六である。
+(QTR2)も $[\alpha:\beta]\in\mathbb P^1$ で六本独立なので、包含は空間の一致である。
+
+存在する全パラメータを一様に扱うには、$B$ 枝を斉次化して
+\[
+ (u_0,\ldots,u_9)=
+ (-\alpha-\beta,\alpha+\beta,-\alpha-\beta,-2\alpha,0,0,-2\beta,2\beta,0,\beta)
+ \tag{QTR13}
+\]
+とし、$G_B$ を適用すればよい。
+この場合
+\[
+ \widehat H_0=-4(\alpha+\beta)(\alpha-\beta)^2
+ \tag{QTR14}
+\]
+である。従って(QTR3)の全域で階数六、実対称次元五であり、
+巡回式を満たすトップの関係像は正確に(QTR2)となる。
+この計算は $\beta=0$ や $\alpha=0$ も含む。
+\end{proof}
+
+\begin{proof}[全パラメータの正則性]
+(QTR2)の最初の三関係の代数を $B$ とする。
+$\rho(x,y,z)=(-x,-y,z)$ は $B$ の次数付き自己同型である。
+$\rho$ による Zhang twist の二次関係空間は、定数倍を除いて
+\[
+ x^2+y^2+z^2,\qquad xy+yx,\qquad
+ \alpha(xz+zx)+\beta(yz+zy)
+ \tag{QTR15}
+\]
+である。その二次双対は可換代数
+\[
+ E=\Bbbk[X,Y,Z]/(X^2-Z^2,\ Y^2-Z^2,\ Z(\beta X-\alpha Y))
+ \tag{QTR16}
+\]
+となる。二次空間の直交性と次元を検証器でも確認する。
+この三二次式の非零共通点があれば $Z\ne0$ であり、
+$X=\epsilon Z,Y=\delta Z$、$\epsilon,\delta\in\{1,-1\}$ となる。
+第三式は $\beta\epsilon=\alpha\delta$ を要求するので、
+(QTR3)では非零共通点はない。
+従って三二次式は正則列であり、$E$ は Hilbert 級数 $(1+t)^3$ の二次完全交差である。
+線形 Tate 解消による Koszul 性と完全交差の Gorenstein 性から、
+その二次双対は Hilbert 級数 $(1-t)^{-3}$ の三次元 AS 正則代数となる。
+Zhang twist を戻して $B$ も同じ性質を持つ。
+
+$\sigma(x,y,z)=(ix,iy,-iz)$ は $B$ の自己同型であり、
+残る三関係は正確に $B[d;\sigma]$ を定める。
+可逆自己同型による Ore 拡大は大域次元と AS Gorenstein 次元を一つ増やし、
+Hilbert 級数を $(1-t)^{-1}$ 倍する。ゆえに(QTR2)は対象の AS 正則代数である。
+中山の符号は Ore 拡大の文献上の規約を流用せず、
+(QTR13)から得た非退化トップが本稿の $iI$ の巡回式を満たすことで固定する。
+
+二つの除外比 $[1:\pm1]$ では六関係をそのまま使って
+$[V\otimes R\mid R\otimes V]$ の階数を計算すると四十三である。
+従って次数三の成分は $64-43=21$ 次元であり、対象の二十次元に一致しない。
+\end{proof}
+
+\begin{proof}[通常同型と自己同型群の完全性]
+全ての正則パラメータで対称射影は
+\[
+ \langle x^2+y^2-z^2,\ xy,\ xd,\ yd,\ zd\rangle
+ \tag{QTR17}
+\]
+である。その共通零点は四つの平面内の点
+\[
+ (1:0:1:0),\ (1:0:-1:0),\ (0:1:1:0),\ (0:1:-1:0)
+ \tag{QTR18}
+\]
+と $(0:0:0:1)$ であり、全て被約である。
+この五点は四点が同一平面にある配置であり、五点射影枠ではない。
+平面内の三点はどれも独立なので、四点を含む平面と残る一点は内在的に区別される。
+従って次数付き同型は三生成元部分と $d$ の直線をそれぞれ保つ。
+$d$ との三関係から、三生成元上の変換は $\sigma$ と可換であり、
+$\langle x,y\rangle$ と $\langle z\rangle$ を保つ。
+
+三生成元の共通倍率を除き $z\mapsto z$ と正規化する。
+$xy$ の像が $\langle x^2+y^2-z^2,xy\rangle$ に入ることから、
+$x,y$ の二行二列行列は対角または反対角である。
+第一の二次式の保存からその二つの非零成分はそれぞれ $\pm1$ となる。
+従って全候補は八つの符号付き置換である。
+交換子関係への作用は
+\[
+ [\alpha:\beta]\longmapsto
+ [\epsilon_1\alpha:\epsilon_2\beta]
+ \quad\text{または}\quad
+ [\epsilon_2\beta:\epsilon_1\alpha],
+ \qquad\epsilon_1,\epsilon_2\in\{1,-1\}.
+ \tag{QTR19}
+\]
+全八変換が関係空間を保存することを直接検証したので、必要性と十分性が揃う。
+Bell--Zhang の結果により、通常同型の存在にも同じ条件が適用される。
+通常同型写像そのものが常に次数を保つという主張ではない。
+
+(QTR19)の商は(QTR5)で正確に記述される。
+実際、二つの $\theta$ の差の分子は、非零定数倍を除き
+\[
+ (\alpha\beta'-\alpha'\beta)(\alpha\beta'+\alpha'\beta)
+ (\alpha\alpha'-\beta\beta')(\alpha\alpha'+\beta\beta')
+ \tag{QTR20}
+\]
+へ分解する。代数閉体上、全ての有限 $\theta$ が現れる。
+
+三生成元の共通倍率と $d$ の倍率は独立なので恒等成分は $\mathbb G_m^2$ である。
+八つの正規化行列のうち一般の比を固定するのは恒等変換と
+$\operatorname{diag}(-1,-1,1)$ の二つだけである。
+$\lambda=0,\infty$ では独立な二符号による $C_2^2$ が残り、
+$\lambda=\pm i$ では $xy$ 平面の四分回転が生成する $C_4$ が残る。
+これらは $z$ と $d$ を固定する有限部分群として実現し、
+二つのスカラー群との交わりは自明である。従って(QTR6)の直積表示も従う。
+\end{proof}
+
+この族の基点は五つの被約点であり、既分類の四閉路・五辺・六辺加法直線族の
+四つの被約基点とは異なる。従ってそれらとの通常同型はない。
+残る支持と他の基点配置、一般六辺の残余、零交換子層および全体分類は未完了である。
+本節の独立監査と新規性の調査も未完了である。
+\par

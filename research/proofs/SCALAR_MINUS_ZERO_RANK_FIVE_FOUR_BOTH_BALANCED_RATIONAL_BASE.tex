@@ -1,0 +1,93 @@
+\subsection{通常射影の有理基底と全基底に共通する二つの指数成長点}
+\begin{proposition}\label{prop:minus-zero-rank-five-four-both-balanced-rational-base}
+命題\ref{prop:minus-zero-rank-five-four-both-balanced-torus}の通常射影で
+$R(R^4-1)k(k^2-1)\beta\gamma\ne0$ とする。
+傾きの選択を含む全候補は四つの有理座標 $(R,V,H,U)$ の開集合で表せる。
+以下の式では $V=W$ である。
+\begin{gather*}
+ s=\frac{2H}{1+H^2},\quad C=\frac{1-H^2}{1+H^2},\quad
+ T=(R^2+1)V,\quad n=2V^2s-T,\quad b=2R^2s-T,\quad D=(R^2+V^2)s-T,\\
+ L_\pm=R^2+1\pm2Rs,\qquad P_0=(Vs-1)^2+R^2 C^2,\qquad
+ Q_0=R^2(V-s)^2+V^2 C^2.
+\end{gather*}
+基底条件は $R(R^4-1)V(R^2-V^2)H(H^4-1)nbD L_+L_-P_0Q_0\ne0$。復元式は
+\begin{align*}
+ k&=n/b, & q&=-Q_0/(VD), & \eta&=-VP_0/D,\\
+ t&=-\frac{(R-1)D}{Cs(R^2-V^2)},&
+ \zeta&=\frac{V(R^2-V^2)C}{2(R^2-1)D}, & Z&=\zeta U,\qquad U\ne0 .
+\end{align*}
+前命題の $e=-\zeta(R^2+1)C$, $P=\zeta^2L_+L_-$。
+$R,H$ を固定して $V$ を動かすと、零積対を順序付ける
+$y^2=\eta/q=V^2P_0/Q_0$ の滑らかな射影モデルは、全許容 $(R,H)$ で種数一である。
+\end{proposition}
+\begin{proof}
+$A=2R^2kB-(R^2+1)(k-1)^2$, $V^2=A/(2B)$ より
+\[
+ B=\frac{(R^2+1)(k-1)^2}{2(R^2k-V^2)}.
+\]
+この分母は非零であり、$Kq=2+B$ である。
+$s=(R^2+1)V(k-1)/(2(R^2k-V^2))$ とおくと、
+元の平方条件 $t^2D_{\rm old}=(R-1)^2$ の代入整理により
+$C=(R-1)K/((k-1)t)$ は $C^2=1-s^2$ を満たす。
+$V^2=R^2$ なら $J'=0$ なので $R^2-V^2\ne0$。
+$sC\ne0$ より $H=s/(1+C)$ が定まり、円の有理表示は全入力で可逆である。
+$s$ の式を $k$ について解くと $k=n/b$ を得る。同時に $n=b=0$ なら
+$2s(R^2-V^2)=0$ となるため、有限の $k$ で $b=0$ は起こらない。
+$K=2D/b$ である。代入により
+\[
+ J=2Vs(R^2-V^2)L_+L_-/b^2,\qquad J'=-2s(R^2-V^2)/V
+\]
+を得る。従って基底条件は必要十分であり、表示した式を代入すれば
+$A/(2B)=V^2$ と元の平方条件・中心・積を逆方向にも回復する。
+$Z\mapsto U$ は乗法群の座標変換で、特定の平方比を除く必要はない。
+
+$sC\ne0$ の下で $V$ の二次式 $P_0,Q_0$ の判別式は、ともに
+$-4R^2s^2C^2$、両者の終結式は $(R^2+1)^2 C^4 L_+L_-$。
+斉次化した二式はそれぞれ異なる二根をもち、四根は相異なる。
+先頭係数が零のときの無限遠点もこの判定に含まれる。
+従って $y/V$ が定める二重被覆の分岐数は四で、Hurwitz 公式より種数一となる。
+各許容 $R,H$ では残りの非消滅条件はいずれも $V$ の非零多項式であり、
+基底の開集合は空でない。
+\end{proof}
+
+\begin{proposition}\label{prop:minus-zero-rank-five-four-both-balanced-first-two-flags}
+この有理表示で
+\[
+ F_x=(H+1)U+(H-1)L_-,\qquad F_y=(H-1)U+(H+1)L_+ .
+\]
+$F_x,F_y$ の各根は各基底上の乗法群の相異なる二点である。
+それぞれ $x,y$ の左右の一次乗法の階数が三未満となる必要十分条件を与え、
+どちらの根でも $\dim A_{3j}\ge2^j$。従って正則なら $F_xF_y\ne0$。
+\end{proposition}
+\begin{proof}
+$\ell=-b$ と置く。左評価行列を基底 $x,y,P_1,Q_1$ と、対称成分
+$xP_1,xQ_1,yP_1,yQ_1,P_1Q_1,xy$ に対応する元の六列で書く。
+添字を零から数えると、$x$ の行 $123$・列 $015$、
+$y$ の行 $023$・列 $235$ の小行列式は左右いずれの評価でも順に
+\[
+ 8T_0\frac{V^2L_-L_+^2 F_x^2}{\ell^3},\qquad
+ 8T_0\frac{\ell F_y^2}{V^2L_+},\qquad
+ T_0=-\frac{R^2-V^2}{4HU(R-1)(R+1)^2}.
+\]
+$x^2=y^2=0$ より階数は三以下である。一方、各グラフの関数体で
+$a=x,y$ の対応する左右の零積相手 $O_a,I_a$ は二次元で、
+$(O_a\otimes I_a)\cap\mathcal R^\perp$ も二次元である。
+再現検証では元の六列の評価とこの交わりの基底計算に有理関数体を用いた。
+各グラフは非空な基底の開集合と同型であり既約だから、階数の上界も
+独立な二つの連結による成長下界もそれぞれの全閉点に移る。
+終結式 $(H+1)^2L_+-(H-1)^2L_-=4H(R+1)^2$ は単元である。
+
+残りの乗法の検証のため、$E=\langle x,y\rangle,F=\langle P_1,Q_1\rangle$
+に対する純混合ブロックも記す。$m=-\ell/(V L_+)$ と置けば
+\[
+ \begin{pmatrix}U-L_-&m(U-L_+)\\ V(U+L_-)&mV(U+L_+)\end{pmatrix},\qquad
+ \begin{pmatrix}U+L_-&V(U-L_-)\\m(U+L_+)&mV(U-L_+)\end{pmatrix}
+\]
+がそれぞれ $ED_1,FD_1$ を消す関係テンソルを与える。
+各行列式は $\pm2mVU(L_+-L_-)$ で零にならない。
+$w=((R-1)(HV-1)\ell/(2sC(R^2-V^2)),0,-HV,1)$ と置くと、
+$E'=\langle y,w\rangle$ に対する $yE'\subset xD_1$, $wF\subset yD_1$ の
+階数上界も関数体上で元の六列から確認できる。一定階数六によるブロックの所属と
+小行列式の上界は各閉点へ移る。この段階では他方の零積対における
+階数低下や正則性の十分条件は結論していない。
+\end{proof}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,exact symmetric projection U=<a²,a(c+d),c²,d²,b(c+d)+ad>.",
+  "full_kernel_count": 1,
+  "pfaffian_count": 142,
+  "membership_identity_count": 5,
+  "quartic_membership_terms": 31,
+  "orbit_reduction": "Every rank-six,H!=0 candidate reduces to (p,q,h)=(0,1,0) or(1,0,0).",
+  "hilbert_obstructions": {
+    "p_zero": [
+      1,
+      4,
+      10,
+      21
+    ],
+    "p_nonzero": [
+      1,
+      4,
+      10,
+      20,
+      35,
+      62
+    ]
+  },
+  "conclusion": "All candidate tensors for this exact U are excluded.",
+  "limitations": [
+    "Other D1 square-flag boundary models and square-free flags remain.",
+    "Independent audit,novelty and global classification remain incomplete."
+  ]
+}

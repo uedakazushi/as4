@@ -1,0 +1,45 @@
+\subsection{横断二親の六座標における位相尺度の全域単元性}
+\label{subsec:first-i-unrestricted-phase-scale-unit}
+節\ref{subsec:first-i-diagonal-direct290-global-phase-graph}の全非例外対角域で
+$t$ と $T=(s+1)t$ は単元である。とくに
+\[
+ n-1-r-r^{-1}=-LT(X+\alpha)
+\]
+の左辺が消えるのは $X=-\alpha$ の場合に限る。
+
+\begin{proof}
+$t=0$ なら同節の式で $B=M=0$ である。ゆえに
+$n=(r^2+r+1)/r$, $Z=rd$, $r_z=Z/d=r$ を満たす。
+$d$ は単元である。第\ref{subsec:first-i-diagonal-direct286-a-equals-u-all-ratios-empty}節の
+結論を二つの平方零元に適用すれば $s-r,sr-1$ はともに単元である。
+$E=r(s-1)\ell$ より $\ell$ も単元となる。
+また $n,n+1,n-1$ から順に $r^2+r+1,r+1,r^2+1$ は単元である。
+
+既知の元十五行に上の $n,Z$ を代入する。
+$Y$ に関する二係数に共通な $r$ 冪で分母を払い、第十行の
+$Y$ 係数が単元であることを全係数で確認する。この一行で $Y$ を消去する。
+反転は $(s,r,\ell,d,k)$ を $(1/s,1/r,\ell/r,d,k)$ に移す。
+ここで $d'=Z/r=d$ が $Z=rd$ を用いている。そこで
+\[
+ \tau=(s-1)/(s+1),\quad h=\tau^2,\quad a=\tau(r+1)/(r-1),
+ \quad H=\tau\ell/(r-1)
+\]
+を用いる。$d,h,a,H,k$ が不変で $\tau$ のみが符号を変える。
+各式で $s=(1+\tau)/(1-\tau)$, $r=(a+\tau)/(a-\tau)$,
+$\ell=2H/(a-\tau)$ として分母を払う。反転前後の式から
+$\tau^2=h$ における偶部と奇部がそれぞれ零である。
+この五変数で除く因子は
+\[
+ h,1-h,a^2-h,a-1,a+1,k,k-1,k+1,k^2+2k-1,
+ d,H,a,3a^2+h,a^2+h
+\]
+である。実際に $a^2-h=4hr/(r-1)^2$、$a\pm1$ は
+$sr-1,s-r$ の単元倍、$a$ は $r+1$ の単元倍である。
+また $3a^2+h$ と $a^2+h$ はそれぞれ $r^2+r+1,r^2+1$ の単元倍である。
+元行から得た必要式に対する百四回の線形結合、三十一回の変数倍、
+百二十八回の既証単元による完全除法および十七の入力から、定数 $-1$ を得る
+（定数の符号は原始化に依存する）。この恒等式は
+\path{certificates/first_I_unrestricted_phase_scale_unit.json.gz} に格納し、
+\path{code/verify_first_I_unrestricted_phase_scale_unit.py} が
+元十五式から有理数上で再構成する。従って $M=B=0$ は不可能である。
+\end{proof}

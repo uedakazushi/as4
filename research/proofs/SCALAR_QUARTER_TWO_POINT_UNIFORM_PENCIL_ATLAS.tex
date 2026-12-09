@@ -1,0 +1,134 @@
+\section{二被約点射影の一様乗法束の六配置}
+\label{sec:quarter-two-point-uniform-pencil-atlas}
+二被約基点を持つ六次元射影 $U\subset\operatorname{Sym}^2V$ を考える。
+両点を結ぶ直線の消滅一次式の空間を $S$ とする。直線上で二点に消える二次式は一次元で、
+制限像が零なら直線全体が基点となる。従って制限の階数は一で、
+$U_0=U\cap SV$ は五次元である。また $\dim S=2$、$\dim SV=10-3=7$ なので $Q=SV/U_0$ は二次元となる。
+乗法の商を $\mu_\ell:V\longrightarrow Q$、$v\longmapsto\ell v\bmod U_0$ と書く。
+以下では、全ての $0\ne\ell\in S$ で $\operatorname{rank}\mu_\ell=2$ となる
+\emph{一様性}を明示的に仮定する。
+この仮説を全AS対象から導いたという主張ではない。
+\begin{theorem}
+$\dim V=4$ とし、上の一様性を満たす印付き対 $(S,U_0)$ の
+全 $\operatorname{GL}(V)$ 軌道は、次の六つで尽くされる。
+互いに異なる行は同じ印付き対の軌道に入らない。
+\[
+\begin{array}{c|c|l}
+\text{型}&S&U_0\\\hline
+\mathrm B_1&\langle a,b\rangle&
+ \langle ab,ad,b^2-a^2,bc,bd-ac\rangle\\
+\mathrm B_{2n}&\langle a,d\rangle&
+ \langle ab,ad,bd-a^2,cd,d^2-ac\rangle\\
+\mathrm B_{2s}&\langle b,a+d\rangle&
+ \langle b^2,bd,a^2+ad,ac+cd,ad-bc+d^2\rangle\\
+\mathrm U_{111}&\langle a,c\rangle&
+ \langle ac,ad,bc-a^2,c^2-ab,cd\rangle\\
+\mathrm U_{21}&\langle b,a\rangle&
+ \langle bc,bd,a^2,ac-b^2,ad\rangle\\
+\mathrm U_3&\langle a,d\rangle&
+ \langle ac,ad,bd-a^2,cd-ab,d^2\rangle
+\end{array}\tag{QUP1}
+\]
+これは五次元部分空間とその印 $S$ の分類であり、
+追加二次式、階数低下束、全AS正則対象の分類を同時に主張するものではない。
+\end{theorem}
+\begin{proof}[乗法束の二標準形への初等的還元]
+$S$ の基底を $(\ell_0,\ell_1)$、対応する二行四列行列を $M_0,M_1$ とする。
+一様性から両行列は全射である。
+共通核 $K=\ker M_0\cap\ker M_1$ が零なら、
+$v\mapsto(M_0v,M_1v)$ は $V\simeq Q\oplus Q$ を与える。
+従って $M_0,M_1$ は二つの射影へ同時に移る。
+これを釣り合い標準形と呼ぶ。
+
+$\dim K\ge2$ なら、二行列は $V/K$ を経由する。
+その次元が二未満なら全射性に反し、二なら二行二列の斉次行列式は
+代数閉体上の射影直線に零点を持つ。これは一様性に反する。
+従って残る可能性は $\dim K=1$ だけである。
+$V/K$ で $M_0=(I_2\ 0)$、$M_1=(A\ b)$ と書くと $b\ne0$ である。
+$b,Ab$ が従属なら、$b$ の張る直線は $A$ に不変である。
+その商上の固有値を $\lambda$ とすると $(-\lambda M_0+M_1)$ の階数が下がり、矛盾する。
+従って $(b,Ab)$ は $Q$ の基底である。
+この基底で
+\[
+ A=\begin{pmatrix}0&\alpha\\1&\beta\end{pmatrix},\qquad b=\binom10.
+\]
+$M_0$ を保つ第三座標のshearによって、$A$ に $b(-\beta,-\alpha-\beta^2)$ を加える。
+新しい $A'$ は平方零であり、$(A'b,b)$ の行列式は $-1$ である。
+この基底へ移れば $A'=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$、$b=(0,1)^{\mathsf T}$ となる。
+従って全四次元で
+\[
+ M_0=\begin{pmatrix}1&0&0&0\\0&1&0&0\end{pmatrix},\qquad
+ M_1=\begin{pmatrix}0&1&0&0\\0&0&1&0\end{pmatrix}.
+ \tag{QUP2}
+\]
+これを非釣り合い標準形と呼ぶ。以上は全 $\alpha,\beta$ で成立し、例外値を除いていない。
+\end{proof}
+\begin{proof}[釣り合い束の全印付き埋込み]
+$V=W\otimes L$、$\dim W=\dim L=2$ と書く。
+$M_0,M_1$ は $L$ の二座標への収縮である。
+可換乗法による必要十分条件 $M_0\ell_1=M_1\ell_0$ は
+\[
+ \ell_0=(p,q),\qquad \ell_1=(q,s),\qquad p,q,s\in W
+ \tag{QUP3}
+\]
+である。従って埋込みは $W$ に値を持つ二変数二次形式で表される。
+全束の正規化群は、$W$ の基底変更と $L$ の基底変更からなる。
+実際、束の基底を固定した等式 $M_jG=HM_j$ の全解は
+$G=H\otimes I_2$ であり、任意の束の二次元基底変更もテンソル因子上で実現する。
+(QUP3)は $\operatorname{GL}(W)$ と二変数合同変換に従って移る。
+
+写像 $\operatorname{Sym}^2L^*\to W$ の階数が一なら、対応する単一二次形式は
+非退化でなければならない。階数一形式なら $\ell_0,\ell_1$ が従属となるためである。
+代数閉体上の非退化二変数形式は一軌道なので、$\mathrm B_1$ が得られる。
+写像の階数が二なら、その核は二変数二次式の直線であり、
+階数二と階数一の二場合が全てである。
+同じ核を持つ二つの全射は $\operatorname{GL}(W)$ で移り、
+核の各階数では二変数合同群が推移的なので、$\mathrm B_{2n},\mathrm B_{2s}$ が得られる。
+これらの不変量は全正規化群に保たれ、三軌道は異なる。
+\end{proof}
+\begin{proof}[非釣り合い束の全印付き埋込み]
+(QUP2)の共通核を $K$、残りの三座標空間を $W$ とする。
+可換性条件の全解は
+\[
+ \ell_0=(p,q,r,s),\qquad \ell_1=(q,r,t,u).
+ \tag{QUP4}
+\]
+最初の三座標の対は、二変数三次式
+\[
+ f(X,Y)=pX^3+3qX^2Y+3rXY^2+tY^3
+ \tag{QUP5}
+\]
+を表す。束の基底変更は (QUP5) の通常の三次変換を誘導する。
+束の基底を固定した全正規化群は、$W$ 上の共通スカラー、
+$K$ の非零倍率、および任意の線形写像 $W\to K$ によるshearである。
+この完全性は $M_jG=HM_j$ の全線形解を取れば直ちに従う。
+
+$f=0$ なら両印ベクトルは $K$ に入り、独立性に反する。
+$f$ が純三乗でない場合、三座標部分の二ベクトルは独立なので、
+任意のshearにより $s=u=0$ とできる。
+二変数三次式の根の重複は、三単純根と二重根・単純根の二場合であり、
+射影直線の三重推移性によりそれぞれ一軌道となる。
+これが $\mathrm U_{111},\mathrm U_{21}$ である。
+$f$ が純三乗なら $f=X^3$ に標準化できる。
+そのとき $\ell_1=uK$ で、独立性から $u\ne0$。
+shearで $s=0$、$K$ の倍率で $u=1$ とすれば $\mathrm U_3$ となる。
+根の重複型は全正規化群の不変量なので、この三軌道も異なる。
+\end{proof}
+\begin{proof}[五次元空間の復元と表の検査]
+対称乗法 $m:S\otimes V\to SV$ の核は
+$\ell_0\otimes\ell_1-\ell_1\otimes\ell_0$ の一次元である。
+(QUP3)、(QUP4)の可換性条件は、この核が $(M_0\ M_1)$ の核に含まれることと同値である。
+従って
+\[
+ U_0=m\bigl(\ker(M_0\ M_1)\bigr)
+ \tag{QUP6}
+\]
+は五次元で、印付き乗法束を正確に復元する。
+六つの標準印ベクトルから(QUP6)を全係数で計算すると(QUP1)になる。
+各束の全二次主小行列式の最大公約因子は一であり、
+射影直線上の全値で階数二となることも確認した。
+\end{proof}
+(QUP1) の六つの復元と小行列式は
+\path{code/verify_scalar_quarter_two_point_uniform_pencil_atlas.py} で確認できる。
+各行に追加二次式を戻した後の分類先は定理\ref{thm:scalar-quarter-two-reduced-points-complete}の証明にまとめた。
+乗法の階数が落ちる場合は定理\ref{thm:scalar-quarter-nonuniform-two-point-complete}に従う。

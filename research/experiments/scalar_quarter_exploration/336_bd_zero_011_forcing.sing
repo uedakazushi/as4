@@ -1,0 +1,1 @@
+< "work/336_N3_sf_bd_zero_011_data.sing";ideal G=std(I);ideal Targets=(1)*(xi6)*H[1],(1)*(xi6)*H[3],(1)*(xi4)*H[1],(1)*(xi4)*H[3],(1)*(xi2)*H[1],(1)*(xi2)*H[3],(1)*(xi3^2+xi1*xi5)*H[1],(1)*(xi3^2+xi1*xi5)*H[3];int j,e;for(j=1;j<=ncols(matrix(Targets));j++){for(e=1;e<=5;e++){if(reduce(Targets[j]^e,G)==0){print("POWER "+string(j)+"|"+string(e));break;}}}quit;

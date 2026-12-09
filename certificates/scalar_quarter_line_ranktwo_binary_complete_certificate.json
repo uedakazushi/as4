@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "All scalar Nakayama +/-i c1 line projections with U intersect Sym^2(L) spanned by a rank-two binary quadratic.",
+  "projection_orbits": [
+    "zero graph: edge, already classified",
+    "one nonzero graph row: the family below",
+    "proportional nonzero graph rows: all H identically zero, excluded",
+    "invertible graph: one regular class"
+  ],
+  "identity_count": 36,
+  "excluded_roots": "lambda=(-1+i)/2,(-1-i)/2: full two-parameter polynomial families have A3>=21",
+  "regular_family": "lambda in k excluding0 and(-1+/-i)/2, all h; M=lambda(1+i)+1,N=lambda(1+i)+i,k=M/N",
+  "family_relations": [
+    "b*a=k*a*b",
+    "d*a=-a*d",
+    "d*b=i*b*d",
+    "c*a=-(i/k)*a*c-(2*i*lambda/M)*b^2+(2*h/M)*a*d",
+    "c*b=k*b*c+(2*h/N)*b*d",
+    "c*d=d*c"
+  ],
+  "ordinary_isomorphisms": "lambda is exact; for lambda!=-1 all h reduce to0; for lambda=-1 there are h=0 and h=1.",
+  "family_automorphisms": {
+    "normalizer": "a->A*a,b->B*b,c->(B^2/A)*c+E*d,d->D*d; A*B*D!=0",
+    "lambda_not_minus1_h0": "E=0: Gm^3",
+    "lambda_minus1_h0": "E arbitrary: Gm^3 semidirect Ga",
+    "lambda_minus1_h1": "D=B^2/A,E arbitrary: Gm^2 x Ga"
+  },
+  "full_graph_relations": [
+    "b*a=-a*b",
+    "d*a=-a*d",
+    "d*b=i*b*d+(i-1)*a^2",
+    "c*a=i*a*c+(i-1)*b^2",
+    "c*b=-b*c",
+    "c*d=d*c+2*a*b"
+  ],
+  "full_graph_automorphisms": "diag(A,B,B^2/A,A^2/B) and simultaneous swap(a,b),swap(c,d): Gm^2 semidirect C2",
+  "limitations": [
+    "Rank-one binary quadratic line projections, finite base without four independent points, c0 and other global strata remain open.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

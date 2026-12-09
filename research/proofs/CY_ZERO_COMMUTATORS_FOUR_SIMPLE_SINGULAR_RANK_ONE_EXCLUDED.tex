@@ -1,0 +1,103 @@
+\section{全頂点特異部分における階数一の全排除}
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-singular-rank-one-excluded}
+十二共有係数が全て非零で、四頂点の主ブロックが全て特異であるとする。
+いずれかの頂点の主ブロックが階数一なら、分類対象の代数は存在しない。
+従って、この支持部分で残る候補は四頂点とも階数二の場合に限られる。
+\end{theorem}
+
+\begin{proof}
+階数一の頂点を $a$ へ移し、$x_1=x_3=x_4=1$ とすると
+$x_0=x_2=x_5=1$ である。$u=x_6$, $v=x_{10}$ とし、
+\[
+ Y=x_9+u^2,\qquad Z=x_{14}+v^2,\qquad W=x_{13}+uv
+\]
+と置く。頂点 $b$ の行列式が零である条件は $YZ=W^2$ である。
+以下では $D=0$ の全式と、残り三頂点の主行列式が零という式を併用する。
+線形消去では、その時点で既知の非零係数が零と強制されたら直ちに矛盾として止める。
+その後に零分母を含む式へ代入することはない。
+
+$Y=0$ なら $W=0$ である。$Z=0$ では頂点 $b$ も階数一なので前節を使う。
+$Z\ne0$ では $x_9=-u^2,x_{13}=-uv,x_{14}=Z-v^2$ と置き、
+$\lambda,\lambda+1,Z$ と共有係数を単元として線形消去すると、
+非零の単元が零となる残余式を得る。
+
+次に $Y\ne0$ とし、$Z=W^2/Y$ と解く。
+$W=0$ の分岐では順に
+\[
+ x_{10}=-x_{12},\qquad
+ x_{19}=\frac{\lambda x_{12}^2+\lambda x_{12}u+x_{12}^2}
+ {\lambda(\lambda+1)},\qquad -\frac{\lambda+1}{8}x_{12}=0
+\]
+を得る。第三式は $x_{12}\ne0$ に矛盾する。
+
+残る $YW\ne0$ では、単元消去後の二残余式が
+$A_1A_2=0$, $B_1B_2=0$ と因数分解される。ただし
+\begin{align*}
+ A_1&=v+x_{12},\\
+ A_2&=W\{(\lambda+1)^2v+\lambda^2u\}
+       -Y\{(2\lambda^2+\lambda)v-\lambda x_{12}\},\\
+ B_1&=\lambda(\lambda+1)x_{11}+\lambda^2u+(\lambda+1)v,\\
+ B_2&=2W(\lambda+1)^2u-Y\lambda^2(v+u)-3Y\lambda v
+       +Y(\lambda+1)x_{11}-2Yv.
+\end{align*}
+$A_1=B_1=0$ と $A_2=B_2=0$ の二分岐は、それぞれ全残余式に戻すと単元矛盾になる。
+$A_1=B_2=0$ は置換 $(cd)$ により $A_2=B_1=0$ へ移る。
+この変換では $\lambda'=-\lambda-1$, $Y'=W^2/Y$, $W'=W$ であり、
+追加の対角規格化は不要である。従って非零条件も保たれる。
+
+最後の $A_2=B_1=0$ の分岐を調べる。単元係数で $x_{12},x_{11}$ を解き、
+\[
+ Y=u^2y,\qquad W=u^2z,\qquad v=ut,\qquad q=u^2
+\]
+と置く。$uyzt(z-t)\ne0$ である。
+残余式の一つは $qP+Q=0$ で、$Q$ は
+$\lambda,\lambda+1,y,z$ の積の非零定数倍である。
+従って $P$ も非零であり、他の式との $q$ 終結式を用いて必要条件を得る。
+そのうち二式は共通因子
+\[
+ F=2\lambda^3ty-\lambda^3tz-\lambda^3z-\lambda^2tz
+       +\lambda^2z+\lambda tz+tz
+\]
+を持つ。
+
+$F=0$ では
+\[
+ y=\frac{z(\lambda-1)\{(\lambda+1)^2t+\lambda^2\}}{2\lambda^3t}.
+\]
+従って $\lambda-1$ と $a_t=(\lambda+1)^2t+\lambda^2$ も非零である。
+単元を除いた残余式の一つは
+\[
+ \{(\lambda-1)z-2\lambda t\}
+ \{(\lambda^2-1)t-\lambda^2\}
+ \{(\lambda+1)^3t-\lambda^2(\lambda-1)\}=0
+\]
+となる。中央因子が零なら残余式から $z=t$ となり、$x_{13}\ne0$ に反する。
+最後の因子が零なら $z=\lambda^2/(\lambda+1)^2$, $y=1$ となり、
+元の振幅式は $\lambda^4=0$ という矛盾になる。
+最初の因子が零なら、残余式は
+\[
+ \{(\lambda+1)(\lambda^2+1)t-\lambda^2(\lambda-1)\}^2=0
+\]
+を強制する。右辺を体上で解くと $\lambda^2+1\ne0$ であり、
+\[
+ t=\frac{\lambda^2(\lambda-1)}{(\lambda+1)(\lambda^2+1)},\quad
+ z=\frac{2\lambda^3}{(\lambda+1)(\lambda^2+1)},\quad
+ y=\frac{2\lambda^2}{\lambda^2+1},\quad
+ u^2=-\frac{(\lambda+1)^2(\lambda^2+1)^2}{64\lambda^2}.
+\]
+二根を全係数へ戻すと $D=0$ であり、
+置換 $(bd)$ の後に
+$\operatorname{diag}(1,-1/(\lambda+1),-1/(\lambda+1),-1/(\lambda+1))$
+を施すことで、全係数が
+$\mathcal B^\eta_{-\lambda/(\lambda+1)}$ に一致する。
+従って既に証明した境界族の全排除が適用される。
+
+$F\ne0$ では二終結式の共通因子を除いて $z$ を単元係数で解く。
+代入後の $F$ の各因子も非零なので、これらを単元として取り除く。
+得た残余式を $\lambda(\lambda+1)y$ で飽和した基底は $t$ を含むので、
+$t\ne0$ に反する。この計算でも $\lambda$ は多項式変数に残し、特殊値を除かない。
+以上で全分岐が尽くされた。
+各消去のピボット、終結式、飽和基底、置換による全係数照合は付属検証器と証明書に記録する。
+\end{proof}
+
+全頂点が階数二の場合は 定理\ref{thm:cy-zero-commutators-four-simple-singular-rank-two-excluded} で排除する。

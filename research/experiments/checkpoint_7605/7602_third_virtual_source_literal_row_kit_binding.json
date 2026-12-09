@@ -1,0 +1,36 @@
+{
+  "status": "PASS_THIRD_VIRTUAL_SOURCE_THREE_LITERAL_ROW_PIECES_FULL_RAW_AND_NATIVE_GZIP1_BYTE_REASSEMBLY",
+  "original_source": "/tmp/as4-research/7596_actual_third_virtual_source_virtual_source.bin.gz",
+  "original_raw_sha256": "b19695b464de710b99ed2d35f54ff22ef82432c9b12bba2c2e5d2e9de5b538ae",
+  "original_raw_bytes": 68043237,
+  "original_compressed_sha256": "094ce953660d00039fa04496ddc50755fcde49c275050e43393c927984c0d459",
+  "original_compressed_bytes": 34181558,
+  "pieces": [
+    {
+      "file": "work/7602_third_virtual_source_row_piece_0.bin.gz",
+      "first_row_index": 0,
+      "rows": 80,
+      "raw_sha256": "b5e01a6a6c7f2ee303e3ff94460088278ad6b51f4cadf48dd33b24c308e5e667",
+      "compressed_sha256": "65e6dc9ed1dc1abf756ec1d7a4470fa3937ec51052a6ba0df48f178b9bfea11e",
+      "compressed_bytes": 11948890
+    },
+    {
+      "file": "work/7602_third_virtual_source_row_piece_1.bin.gz",
+      "first_row_index": 80,
+      "rows": 80,
+      "raw_sha256": "a12f472e73f902ea0a1e1b32c565a807112269d881503b83e5e6d8724fa67f59",
+      "compressed_sha256": "bc03f032b38f18a89e3a01698767aa3665486a78c2ffdb7b9de723453d5aaf56",
+      "compressed_bytes": 11257495
+    },
+    {
+      "file": "work/7602_third_virtual_source_row_piece_2.bin.gz",
+      "first_row_index": 160,
+      "rows": 70,
+      "raw_sha256": "130a3f419ae0ac12d691771747c638999c60750d7f42b6a3e09c646b3a0b8546",
+      "compressed_sha256": "8e39215e9c487dc23a0bd05c94bf588d9c00ccaf0f73230fdd17ca832e3e46df",
+      "compressed_bytes": 9070480
+    }
+  ],
+  "recipe": "Decompress each piece, remove24-byte <6I header, concatenate row payloads in listed order; prepend <6I (0x41533456,15,1,0,4000000000,230). Entire RAW and native gzip1 byte equality verified.",
+  "seconds": 11.69376023299992
+}

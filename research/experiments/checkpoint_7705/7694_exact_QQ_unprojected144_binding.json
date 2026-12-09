@@ -1,0 +1,37 @@
+{
+  "status": "PASS_ACTUAL_EXACT_QQ_UNPROJECTED144_TO_DIRECT_GF_ALL_RAW_BYTE_EQUALITY",
+  "QQ_input": {
+    "status": "EXACT_FIXED_KAPPA5_QQ_POLYNOMIAL_MATRIX_EXPORTED_PENDING_INDEPENDENT_CHECKS",
+    "specialization_kappa": 5,
+    "rows": 144,
+    "sources": 634,
+    "targets": 3,
+    "input_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+    "input_raw_bytes": 6085680111,
+    "actual_input_cells": 164567,
+    "selected_input_cells": 90854,
+    "maximum_polynomial_degree": 34,
+    "polynomial_coefficients": 2631773,
+    "output_raw_sha256": "866a1caad9092b70ec7ae3895b3b8c2edb2834891709f85a95c442d77fd2ff73",
+    "output_raw_bytes": 163794095,
+    "seconds": 125.509,
+    "scope": "Exact QQ polynomial presentation at fixed kappa5 with recorded known-SF column scales. Requires independent exact controls and actual point/modular binding; no target membership or AS exclusion."
+  },
+  "GF_output": {
+    "status": "PASS_EXACT_QQ_TO_GF_REDUCTION_STRICT_RAW_AND_RATIONAL_DENOMINATORS",
+    "prime": 1000000007,
+    "rows": 144,
+    "sources": 634,
+    "targets": 3,
+    "input_raw_sha256": "866a1caad9092b70ec7ae3895b3b8c2edb2834891709f85a95c442d77fd2ff73",
+    "input_raw_bytes": 163794095,
+    "output_raw_sha256": "a319b3184b96ccbaf89116242700b7531a0a542308b7ac74000defe2f35bd3b0",
+    "output_raw_bytes": 21455504,
+    "QQ_polynomial_coefficients_reduced": 2631773,
+    "seconds": 1.84839,
+    "scope": "Literal modular reduction of exact fixed-kappa QQ polynomial matrix only. No characteristic-zero source membership."
+  },
+  "independent_point_binding": "work/7693_unprojected144_independent_point_binding.json",
+  "wall_seconds": 127.8106840160035,
+  "scope": "Literal C0 at144 selected physical coordinates with source/T column known-unit scales. No fixed144 row restriction equivalence, characteristic-zero membership or AS exclusion asserted."
+}

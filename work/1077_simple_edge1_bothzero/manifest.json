@@ -1,0 +1,78 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 4,
+  "completed": 4,
+  "reports": [
+    {
+      "model": "simple3_flag_edge_eps1",
+      "case": "v2one_last_v10zero",
+      "source": "/workspace/as4/work/1077_simple_edge1_bothzero/simple3_flag_edge_eps1_v2one_last_v10zero.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "2": "1",
+        "4": "1/2",
+        "6": "1",
+        "5": "0",
+        "8": "-1",
+        "10": "0"
+      },
+      "script_sha256": "3394092aa73a5c84198c5a357e6955b6d51271bd5f3605a9e7203f57ea8b156b",
+      "status": "UNIT",
+      "seconds": 0.03,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_flag_edge_eps1",
+      "case": "v2one_coefficientzero_v7zero",
+      "source": "/workspace/as4/work/1077_simple_edge1_bothzero/simple3_flag_edge_eps1_v2one_coefficientzero_v7zero.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "2": "1",
+        "4": "1/2",
+        "6": "1",
+        "8": "v5 - 1",
+        "7": "0"
+      },
+      "script_sha256": "ee1cd6d79c7804c61f908a0e2f807e7a701c889965f9512beff9094b8f9bf28c",
+      "status": "UNIT",
+      "seconds": 0.05,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_flag_edge_eps1",
+      "case": "v2one_v11zero",
+      "source": "/workspace/as4/work/1077_simple_edge1_bothzero/simple3_flag_edge_eps1_v2one_v11zero.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "2": "1",
+        "4": "1/2",
+        "6": "1",
+        "11": "0"
+      },
+      "script_sha256": "a22a5ba8d781309437177f776d3809158dfbd64a35e5a46a88e58639014aa98a",
+      "status": "UNIT",
+      "seconds": 0.06,
+      "returncode": 0
+    },
+    {
+      "model": "simple3_flag_edge_eps1",
+      "case": "v2zero",
+      "source": "/workspace/as4/work/1077_simple_edge1_bothzero/simple3_flag_edge_eps1_v2zero.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0",
+        "2": "0",
+        "4": "1",
+        "6": "0",
+        "11": "v5*v9 + 1"
+      },
+      "script_sha256": "4099e1ca4935585af0599080064e90842d4360f5bef174d8120e2b87b5da40a3",
+      "status": "UNIT",
+      "seconds": 0.06,
+      "returncode": 0
+    }
+  ]
+}

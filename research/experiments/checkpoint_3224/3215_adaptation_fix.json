@@ -1,0 +1,4 @@
+{
+  "initial_failure": "The first adaptation of the prior four-variable fiber verifier retained ring variables hh,v0,v2,v5,v9 and did not declare v6/v10; Singular rejected undefined variables. No mathematical result was claimed.",
+  "fix": "Add v6,v10 to the ring. Both exact rational fibers then passed all native QQ target identities, VDIM2, in0.31s."
+}

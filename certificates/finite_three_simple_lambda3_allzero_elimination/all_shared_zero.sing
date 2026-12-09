@@ -1,0 +1,1 @@
+ring T=0,(v8,v13,z),dp;ideal J=2*v13*v8^2 + 2*v13*v8 - v8^3 - v8^2,-2*v13*v8^2 - 2*v13*v8 - v8^2 - v8,v13*v8^2 + v13*v8,-2*v13 + v8,v13*v8 + v13,4*v13^2 - 3*v13*v8 - v13,z*(-v8^2 - v8)-1;ideal G=slimgb(J);if(reduce(poly(1),G)!=0){ERROR("Unitexpected");}print("ALLZERO_EXACT_QQ_COVER_PASS");quit;

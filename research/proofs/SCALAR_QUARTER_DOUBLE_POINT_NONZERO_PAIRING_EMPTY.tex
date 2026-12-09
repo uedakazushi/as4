@@ -1,0 +1,94 @@
+\subsection{局所二重点で交代収縮が非零である全域の排除}
+\label{subsec:scalar-quarter-double-point-nonzero-pairing-empty}
+中山 $\pm iI$、純交換子零で対称射影の基点スキームが長さ二の一点であれば、
+平方零標識 $a$ の交代収縮 $K=(\Phi(axay))_{x,y\in T}$ は零である。
+ここで $T$ は生成元の双対空間で $a$ に補な三空間とし、同じ文字を座標基底にも用いる。
+\begin{proof}
+巡回符号は一文字左へ移した係数が $i$ 倍の方を扱う。
+接方向 $d$ を取ると、縮約代数で $ad+da=0$ である。$ad=0$ ならば、
+$a^2,ad,da$ の三評価は全て零である。従って元の代数から他の二生成元で割った二文字の商には、
+高々 $d^2$ 一つの関係しかなく指数増大に反する。ゆえに $ad=-da\ne0$ である。
+$a^2=0$ と $ada=0$ から $d$ は $K$ の根基に入る。$K\ne0$ と仮定すると、
+$T=\langle b,c,d\rangle$ で $K_{bc}=1$ に取れる。
+
+$G_{xyz}=\Phi(axyz)$、$L_j=G_{j--}$、$R_j=G_{--j}$ と書く。
+接方向の式から $L_d=iR_d$、$G_{ddd}=0$、$J=R_d\ne0$ となる。
+$Z$ を純三空間 $T$ 上の四次部とする。
+$(ab,ac,ba,ca)$ の可逆四主ブロックを消去すると、残る $ad$ の非零行は $J$ の倍である。
+従って節\ref{subsec:scalar-quarter-onepoint-ex332-radical-pairing-units}と同じ元行列の計算が
+被約性を用いず成立し、ある二次テンソル $H$ により
+\[
+ Z=L_b\wedge L_c+iR_b\wedge R_c+J\wedge H .
+\]
+六つの対称射影は二次式の評価として
+\[
+ L_b+R_b,\ L_c+R_c,\ J,\ ac+L_b,\ -ab+L_c,\ H                   \tag{DP}
+\]
+である。$x=b,c$ に対して $(G_{xdd},G_{dxd},G_{ddx})=(1,i,-1)v_x$ と書けるので、
+最初の三式は $d^*$ で零となる。$a=1$ に脱斉次化すると、第四・五式の一次項 $c,-b$ は独立である。
+形式局所環で両式により $b,c$ を消すとともに $O(d^2)$ となり、残る四式の $d^2$ 係数は $0,0,0,H_{dd}$ である。
+長さが二であるため
+\[
+                     H_{dd}\ne0 .                                 \tag{DJ}
+\]
+
+\paragraph{$(v_b,v_c)\ne0$ の場合}
+二元基底と倍率で $(v_b,v_c)=(1,0)$ にする。
+節\ref{subsec:scalar-quarter-onepoint-finite-radical-ratios}の、被約性を用いない基底操作を比 $t=i$ で適用する。
+$b,c,d$ を順に $0,1,2$ と記す。$a$ の平行移動で $G_{001}=G_{011}=G_{021}=0$ とし、
+$J_{02}=1$ により $H_{02}=0$ とする。
+$M_{uv}=G_{uv2}$ $(u,v=0,1)$ と書くと、$d$ の補正で $M_{00}=M_{01}=0$ に取れる。
+$M_{11}\ne0$ のときは $M_{11}=1,M_{10}=0,G_{120}=0,1$ とし、
+$M_{11}=0$ のときは $M_{10}=0,1$ に取る。これらの消去に $1\pm i$ のほかの比率因子は要らない。
+
+この四チャートで $Z_{yzwx}=i Z_{xyzw}$ を全て課し、定数単元係数の変数を逐次代入する。
+$M_{11}=1,G_{120}=0$ ならば $H_{22}=0$ となり (DJ) に反する。
+$M_{11}=G_{120}=1$ では $G_{110}=i/2,3i/8$ の二値だけが残る。順に
+\[
+ (a,b,c,d)=\bigl(1/4,1,(1-i)/2,(1+i)/4\bigr),\qquad
+ \bigl(27/32,1,3(1-i)/4,9(1+i)/16\bigr)
+\]
+が (DP) の第二基点である。
+$M_{11}=M_{10}=0$ では全残存係数で $(0,0,1,0)$ が第二基点となる。
+
+$M_{11}=0,M_{10}=1$ とし $s=G_{120}$、$x=G_{000},y=G_{010},z=G_{020}$ とする。
+$H_{22}=-i(s+i)/2$ であり、元巡回式に $iG_{101}(s+i)$ があるので $G_{101}=0$ となる。
+さらに $(s-i)(x+iyz-z^2/2)=0$ である。$b=1,d=-(1-i)c/2$ と置き、
+(DP)第五式で $a$ を解く。$s\ne i$ のとき $x=z^2/2-iyz,\ c=z-2iy$ により残る式は全て零となる。
+$s=i$ のとき残る式は全て
+$c^2+2icy-(1+i)cz+2ix$ の倍数である。代数閉性で有限根があるので、ここでも $b=1$ の第二基点を得る。
+
+\paragraph{$v_b=v_c=0$ の場合}
+$W=\langle b,c\rangle,N=\langle a,d\rangle$ とする。$G$ の二個以上の $d$ を持つ成分が全て消え、
+$J$ は $W^2$ のみに支持を持つ。上の外積表示の $Z_{dd,dx}$ は全て零となるので、
+トップの $N$ 次数は高々二である。$W^2$ と $N^2$ の主交差ブロックは $Q\otimes P$ であり
+\[
+    P=\begin{pmatrix}0&1\\-1&\gamma\end{pmatrix},\qquad \gamma\ne0 .
+\]
+実際、$aa$ 列は零、$ad,da$ 列は $-iJ,iJ$ で、$dd$ 列は $-H_{dd}J$ である。
+従って $Q=-iJ\ne0$ は元の純 $W$ 関係であり、(DJ)が $\gamma\ne0$ を与える。
+
+ここで $[baca]$ が一となるよう $W$ の基底を再規格化する。この係数は $K_{bc}$ の非零定数倍である。
+最高 $N$ 次数の四次成分の階数は六以下で、純二組は階数二を使う。
+混合部分を $WN,NW$ の順（両組とも添字は $W,N$ 順）にすると、
+$\Omega=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$ と対称行列
+$P_0=\left(\begin{smallmatrix}1&k\\k&z\end{smallmatrix}\right)$、
+$S_0=\left(\begin{smallmatrix}l&m\\m&n\end{smallmatrix}\right)$ により次式となる。
+\[
+ \begin{pmatrix}
+ \Omega\otimes P_0+S_0\otimes\Omega&iQ^{\mathsf T}\otimes P\\
+ -i Q\otimes P^{\mathsf T}&-i(\Omega\otimes P_0-S_0\otimes\Omega)
+ \end{pmatrix}.
+\]
+これは $WN$ の交代形式の二つの直和成分に分けて一巡回した式で、$P_{0,11}=1$ は今選んだ二元基底の規格化である。
+$a$ を含む四行列の可逆主ブロックを消すと、階数が四以下なので Schur 補は零である。
+$Q=\left(\begin{smallmatrix}p&q\\s&t\end{smallmatrix}\right)$ と書くと二つの成分の差は $i\gamma(s-q)$ である。
+従って $s=q$。三つの成分を $i$ で割ると
+\[
+ (\gamma+2m)p-2lq=0,\quad \gamma q-lt+np=0,\quad
+ (\gamma-2m)t+2nq=0 .
+\]
+順に $t,-2q,p$ 倍して加えると $2\gamma(pt-q^2)=0$ となる。よって $Q$ は非零の対称階数一関係である。
+この平方関係の全テンソル冪は全次数の Koszul 空間に入るため矛盾する。
+\end{proof}
+\path{code/verify_scalar_quarter_double_point_nonzero_pairing.py} が四チャートの全元巡回式、提示した第二基点、および最高成分の Schur 補を検算する。

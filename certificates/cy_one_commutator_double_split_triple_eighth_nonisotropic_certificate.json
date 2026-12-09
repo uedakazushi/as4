@@ -1,0 +1,392 @@
+{
+  "status": "PASS",
+  "scope": "All nondecomposable triple-cross support at gamma=1/8.",
+  "localized_ratio_elimination": {
+    "ring": "QQ[r,r^-1,(r-1)^-1,(r+1)^-1][x0,...,x8,s]",
+    "monomial_order": "grevlex",
+    "algorithm": "SymPy improved Buchberger; every monic normalization and every divisor leading coefficient is audited as a unit in the stated ring.",
+    "input_denominators_are_units": true,
+    "all_divided_leading_coefficients": [
+      "(-16*rr**2 + 32*rr - 16)/rr",
+      "(-256*rr**4 + 1024*rr**3 - 1536*rr**2 + 1024*rr - 256)/rr",
+      "(-256*rr**4 + 1024*rr**3 - 1536*rr**2 + 1024*rr - 256)/rr**2",
+      "(-32*rr**2 + 64*rr - 32)/rr",
+      "(-32*rr**3 + 32*rr**2 + 32*rr - 32)/rr",
+      "(-512*rr**4 + 2048*rr**3 - 3072*rr**2 + 2048*rr - 512)/rr**2",
+      "(-rr**2 - rr)/(32*rr - 32)",
+      "(256*rr**4 - 1024*rr**3 + 1536*rr**2 - 1024*rr + 256)/rr",
+      "(32*rr**2 - 64*rr + 32)/rr",
+      "(rr**2 + rr)/(16*rr**2 - 32*rr + 16)",
+      "(rr**2 + rr)/(32*rr - 32)",
+      "(rr**4 + 2*rr**3 + rr**2)/(256*rr**4 - 1024*rr**3 + 1536*rr**2 - 1024*rr + 256)",
+      "-1",
+      "-1/(rr**2 + rr)",
+      "-16*rr**3 + 32*rr**2 - 16*rr",
+      "-16*rr**4 + 32*rr**3 - 16*rr**2",
+      "-2",
+      "-2*rr",
+      "-256*rr**4 + 1024*rr**3 - 1536*rr**2 + 1024*rr - 256",
+      "-32*rr**3 + 64*rr**2 - 32*rr",
+      "-rr",
+      "-rr/(16*rr**2 - 32*rr + 16)",
+      "-rr/(256*rr**3 - 768*rr**2 + 768*rr - 256)",
+      "1",
+      "1/(16*rr - 16)",
+      "1/(16*rr**2 - 32*rr + 16)",
+      "1/(rr**2 + rr)",
+      "1/64",
+      "16*rr**2 - 32*rr + 16",
+      "16*rr**3 - 32*rr**2 + 16*rr",
+      "16*rr**4 - 32*rr**3 + 16*rr**2",
+      "2",
+      "256*rr**4 - 1024*rr**3 + 1536*rr**2 - 1024*rr + 256",
+      "32*rr**2 - 64*rr + 32",
+      "32*rr**3 - 64*rr**2 + 32*rr",
+      "4",
+      "rr - 1",
+      "rr**2",
+      "rr**2 - rr",
+      "rr**2/2",
+      "rr**3 - rr**2",
+      "rr/(16*rr**2 - 32*rr + 16)"
+    ],
+    "basis": [
+      "-rr**2/(16*rr**2 - 32*rr + 16) - rr*ss*x5 + rr*x0*x5/(16*rr**2 - 32*rr + 16) + ss*x7*(16*rr**2 - 16) + x0*x7*(-rr - 1)/(rr - 1) + x3**2",
+      "-rr*ss*x5 - rr/(16*rr - 16) + ss*x3*(rr - 1) + ss*x7*(16*rr**2 - 32*rr + 16) - x0*x7 + x3*x5",
+      "ss*x5*(rr - 1) - x0*x8 + x5**2 + ss*x7*(16*rr**3 - 48*rr**2 + 48*rr - 16)/rr + ss*x8*(-16*rr**2 + 32*rr - 16)/rr",
+      "-rr*ss*x7 + 2*rr*ss*x8/(rr - 1) + rr*x0*x8/(16*rr**2 - 32*rr + 16) + x3*x7 + x3*x8*(-rr - 1)/(rr - 1)",
+      "ss*x8 - x3*x8 + x5*x7",
+      "rr*ss*x8/(16*rr - 16) + rr*x5*x8/(16*rr**2 - 32*rr + 16) + x7**2 + x7*x8*(-rr - 1)/(rr - 1)",
+      "ss**2 - 1/(16*rr**2 - 32*rr + 16)",
+      "x1 + ss*(-16*rr**3 + 16*rr**2 + 16*rr - 16)/rr + x3*(16*rr**2 - 32*rr + 16)/rr + x5*(16 - 16*rr**2)/rr",
+      "x2 + ss*(-16*rr**2 + 32*rr - 16)/rr + x5*(16*rr**2 - 32*rr + 16)/rr + x7*(256*rr**4 - 512*rr**3 + 512*rr - 256)/rr**2 + x8*(-256*rr**4 + 512*rr**2 - 256)/rr**2",
+      "rr**2*ss/(16*rr**2 - 32*rr + 16) + rr*x5/(16*rr**2 - 32*rr + 16) + x4 + x7*(-rr - 1)/(rr - 1)",
+      "x6 + x7*(16*rr**2 - 32*rr + 16)/rr + x8*(16 - 16*rr**2)/rr"
+    ],
+    "necessary_consequence": "ss**2 - 1/(16*(rr - 1)**2)",
+    "geometric_consequence": "If r!=0,1,-1 then h+s*t=0. All nondecomposable candidates therefore have r=-1."
+  },
+  "exceptional_ratio_minus_one_basis": [
+    "ss**4*x0 - 2*ss**3 - 2*ss**2*x3 + 64*ss**2*x7 + ss/32 - x0/4096 + x3/32 - x7",
+    "ss**4*x3 - ss**2*x7 - x3/4096 + x7/64",
+    "ss**5 + ss**2*x7 - ss/4096 - x7/64",
+    "ss**4 + 2*ss**3*x3 + ss**2*x0*x7 - ss**2/32 - ss*x3/32 - x0*x7/64 + 1/4096",
+    "-ss**4/64 + ss**3*x7 - ss*x7/64 + 1/262144",
+    "ss**2*x5 - 64*ss**2*x7 - x5/64 + x7",
+    "ss**2*x8 - x8/64",
+    "-ss**2 + ss*x5 - x0*x5/64 + x3**2",
+    "-2*ss**2 - 2*ss*x3 + ss*x5 + 64*ss*x7 - x0*x7 + x3*x5",
+    "-2*ss*x5 + 128*ss*x7 + 64*ss*x8 - x0*x8 + x5**2",
+    "ss*x7 + ss*x8 - x0*x8/64 + x3*x7",
+    "ss*x8 - x3*x8 + x5*x7",
+    "ss*x8/32 - x5*x8/64 + x7**2",
+    "x1 - 64*x3",
+    "64*ss + x2 - 64*x5",
+    "ss/64 + x4 - x5/64",
+    "x6 - 64*x7",
+    "g - 1/8"
+  ],
+  "nondecomposable_factor": "ss**2 - 1/64",
+  "forced_external_equation": "ss**2 + 1/64",
+  "remaining_basis": [
+    "ss**2 + 1/64",
+    "64*ss + x1",
+    "64*ss + x2",
+    "ss + x3",
+    "ss/64 + x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "g - 1/8"
+  ],
+  "normal_form": {
+    "x0": "param",
+    "x1": "-8*I",
+    "x2": "-8*I",
+    "x3": "-I/8",
+    "x4": "-I/512",
+    "x5": "0",
+    "x6": "0",
+    "x7": "0",
+    "x8": "0",
+    "x9": "I/8",
+    "x10": "1",
+    "x11": "1",
+    "x12": "1/64",
+    "x13": "0",
+    "x14": "-I/8",
+    "g": "1/8"
+  },
+  "parameter_domain": "all param in the algebraically closed ground field",
+  "PBW": {
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "rules": {
+      "(2, 0)": {
+        "(0, 2)": "-1"
+      },
+      "(1, 0)": {
+        "(0, 1)": "1/2 - I/2",
+        "(0, 2)": "4 - 4*I",
+        "(0, 3)": "4 - 4*I",
+        "(2, 1)": "-1/16 + I/16",
+        "(2, 3)": "-1/2 - I/2"
+      },
+      "(3, 0)": {
+        "(0, 1)": "-1/16 - I/16",
+        "(0, 2)": "1/2 - I/2",
+        "(0, 3)": "-1/2 - I/2",
+        "(2, 1)": "-1/128 + I/128",
+        "(2, 3)": "-1/16 - I/16"
+      },
+      "(1, 2)": {
+        "(0, 1)": "4 - 4*I",
+        "(0, 2)": "-32 - 32*I",
+        "(0, 3)": "-32 - 32*I",
+        "(2, 1)": "-1/2 + I/2",
+        "(2, 3)": "4 - 4*I"
+      },
+      "(3, 2)": {
+        "(0, 1)": "-1/2 + I/2",
+        "(0, 2)": "4 + 4*I",
+        "(0, 3)": "4 + 4*I",
+        "(2, 1)": "-1/16 - I/16",
+        "(2, 3)": "1/2 + I/2"
+      },
+      "(3, 1)": {
+        "(0, 2)": "-param*(4 - 4*I) - 32 - 32*I",
+        "(1, 3)": "I"
+      }
+    },
+    "resolved_ambiguities": [
+      "(1, 2, 0)",
+      "(3, 2, 0)",
+      "(3, 1, 0)",
+      "(3, 1, 2)"
+    ]
+  },
+  "Frobenius_dual": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1,
+      0
+    ],
+    "Frobenius_pairing_determinants": [
+      "2*I",
+      "-4",
+      "2*I"
+    ],
+    "orthogonal_relations": {
+      "shape": [
+        6,
+        16
+      ],
+      "rank": 6,
+      "pivots": [
+        2,
+        1,
+        3,
+        6,
+        7,
+        4
+      ],
+      "values": [
+        "1/2",
+        "1/32",
+        "32 + 32*I",
+        "I/32",
+        "1/2 - I/2",
+        "1"
+      ],
+      "free": [
+        0,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "degree_quotients": [
+      {
+        "shape": [
+          10,
+          16
+        ],
+        "rank": 10,
+        "pivots": [
+          0,
+          5,
+          10,
+          15,
+          7,
+          3,
+          1,
+          4,
+          6,
+          2
+        ],
+        "values": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "-I",
+          "-1/8",
+          "-8",
+          "-1/8",
+          "-8*I",
+          "-1"
+        ],
+        "free": [
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "shape": [
+          40,
+          24
+        ],
+        "rank": 20,
+        "pivots": [
+          17,
+          19,
+          0,
+          5,
+          11,
+          12,
+          22,
+          13,
+          4,
+          6,
+          7,
+          2,
+          15,
+          9,
+          16,
+          18,
+          3,
+          1,
+          14,
+          8
+        ],
+        "values": [
+          "-I",
+          "-I",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1/8",
+          "-64",
+          "64*I",
+          "-I",
+          "1",
+          "-I/8",
+          "64 + 64*I",
+          "-I",
+          "-I",
+          "-1/8",
+          "-8",
+          "1",
+          "I*(4 - 4*I)/32"
+        ],
+        "free": [
+          10,
+          20,
+          21,
+          23
+        ]
+      },
+      {
+        "shape": [
+          60,
+          16
+        ],
+        "rank": 15,
+        "pivots": [
+          2,
+          9,
+          13,
+          11,
+          7,
+          15,
+          4,
+          1,
+          0,
+          3,
+          10,
+          8,
+          5,
+          6,
+          12
+        ],
+        "values": [
+          "-8 - 8*I",
+          "-8",
+          "-I/8",
+          "8*I",
+          "-I",
+          "-I/8",
+          "1",
+          "1 + I",
+          "-8 + 8*I",
+          "1 - I",
+          "-1",
+          "-64",
+          "-1",
+          "I/8",
+          "1/8"
+        ],
+        "free": [
+          14
+        ]
+      },
+      {
+        "shape": [
+          40,
+          4
+        ],
+        "rank": 4,
+        "pivots": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "values": [
+          "8*I",
+          "I/8",
+          "-8",
+          "-8*I"
+        ],
+        "free": []
+      }
+    ]
+  },
+  "opposite_external_sign_transformation": "Matrix([[0, 0, -64, 0], [0, 0, 0, -1], [1, 0, 0, 0], [0, 64, 0, 0]])",
+  "isomorphism_iff": "With s=i/8 fixed, the amplitude param is an exact invariant. The other external sign is identified by (s,param)->(-s,-param).",
+  "full_automorphisms": "Gm, by187 and s!=t.",
+  "limitations": [
+    "The decomposable gamma1/8 triple-cross component and a global nonzero-volume reduction remain to be completed.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

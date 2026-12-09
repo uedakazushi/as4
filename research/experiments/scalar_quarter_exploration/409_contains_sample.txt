@@ -1,0 +1,5 @@
+U [a*b, b*c, b*d, -I*a**2 + 2*c*d, c**2]
+RELATIONS Matrix([[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, I, 0, 0, I, 0], [0, 1, 0, 0, -I, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 0, -I, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, -I, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]])
+A3 22
+LOCAL_GB [Poly(a, a, c, d, domain='ZZ_I'), Poly(c, a, c, d, domain='ZZ_I'), Poly(d, a, c, d, domain='ZZ_I')]
+INFINITY_GB [Poly(a**2 + 2*I*c*d, a, c, d, domain='ZZ_I'), Poly(c**2, a, c, d, domain='ZZ_I')]

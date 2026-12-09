@@ -1,0 +1,94 @@
+\section{第三形式の横断親座標における共鳴 AS 族の特徴付けと一般開集合の排除}
+\label{sec:scalar-quarter-form-iii-transverse-open-and-axes}
+
+節\ref{sec:scalar-quarter-form-iii-transverse-parents} の二つの根基を
+\[
+ K_b=\langle b,t a+d-c\rangle,\qquad
+ K_c=\langle c,p(a-\lambda b)+d\rangle,\qquad (t,p)\in(\mathbb P^1)^2
+\]
+と書く。無限ではそれぞれ $a,a-\lambda b$ を使う。前節から $t\ne p$ である。
+第三形式全体の AS 代数のうち $(t,p)=(0,\infty)$ となるものは、両符号を含め、
+共鳴射影 $\lambda=1/2$ の既分類の全 AS 族で正確に尽くされる。
+
+さらに有限な $t,p$ に対して、$k,j$ をそれぞれ $b,c$ の前節の真の比率とする。
+次の開集合の全閉点には AS が存在しない。
+\[
+       tp(t-\lambda)(p-1)\ne0 .
+\]
+従って共鳴族以外を含み得るのは、親の座標が零・無限、
+$t=\lambda$ または $p=1$ となる層に限られる。比率に例外はない。
+
+\begin{proof}
+$R$ を前節と同じ親方程式の行列とし、それぞれの行では独立な親座標 $t,p$ を使う。
+まず $(t,p)=(0,\infty)$ とする。$B_b,B_c$ から $v_3,v_{11}$ は単元である。
+$v_3=1$, $z=v_{10}$ とすると両対合の残りの成分が決める二つの式は
+\[
+ v_7=\lambda v_8-2v_{11}+2v_9,\qquad
+ v_1=-2\lambda-2z+2v_2-2v_4+2v_5 .
+\]
+この二式の代入後に $Rv=0$ と $h\lambda v_{11}=1$ の Gröbner 基底を用いると
+\[
+ \begin{gathered}
+ k=j,\quad j^2=1,\quad z(j-1)=0,\quad v_{11}=-j\lambda^2,\\
+ v_8=\lambda(1-j),\quad v_2=\lambda(1+j),\quad v_4=\lambda(1-j)/2,
+ \quad v_5=z+\lambda(1-j),\quad 2v_9=\lambda z-(1+j)\lambda^2 .
+ \end{gathered}
+\]
+$j=-1$ では主 Pfaffian $P$ が恒等的に零となる。
+$j=1$ とし、$x=v_0,y=v_6$ と置く。$P=z(\lambda^2x-y)$ であり、
+$p_{mn}=\operatorname{Pf} C_{(0,1,2,3,4,5,m,n)}$ と書くと
+$2p_{6,11}=-(z^2-2\lambda^3)(\lambda^2x-y)$ となる。
+従って $z^2=2\lambda^3$ で、$p_{69}=0$ は
+$y=2\lambda z-2\lambda^3+2\lambda^2-\lambda^2x$ を与える。
+この代入後、$g=-\lambda^2+\lambda x+\lambda z-\lambda+xz-2z$ とすると
+\[
+ p_{68}=2\lambda^3 g,\qquad (\lambda+z)P=2\lambda^2zg
+ \qquad \pmod{z^2-2\lambda^3}.
+\]
+よって $z=-\lambda$ が必要で、$\lambda=1/2$ が従う。
+逆に節\ref{sec:quarter-balanced-formIII-half-projection-complete} の全 AS 族の親は、
+前節で確かめたとおり $G=H=0,AJ\ne0$ で、ちょうど $(0,\infty)$ の組になる。
+従ってその同型パラメータ $\gamma=(4\rho-1)^2\in\Bbbk^\times$ と実現がこの枝全体を与える。
+
+次に表示した開集合を取る。行消去は前節と同じで、
+$R_2/(k+1),R_{17}/(j+1)$ の列 $(1,7)$ のピボットが $p/4$ になる。
+十行八列の残行列 $T$ は列順 $(2,3,4,5,8,9,10,11)$ である。
+その行 $1$ は $(k-1)(tv_2+v_{10})-2t(t-\lambda)v_3=0$ を与えるので
+$k=1$ はあり得ない。反射 $(t,p,k,j)\mapsto(\lambda/p,\lambda/t,j,k)$ は
+表示した開集合を保つので $j=1$ も除かれる。
+\[
+ S=jk+j+k-1,\qquad D=jp-j-kp,\qquad f=(S-2k)p-S
+\]
+とおく。$pT$ の八次小行列式のうち行
+$(0,1,3,4,5,6,7,8)$ と $(0,1,2,4,5,7,8,9)$ のものは、それぞれ
+\[
+        j(k-1)(f+2kt),\qquad (j-1)(k-1)(\lambda D+kpt)
+\]
+に、$p,t,\lambda,p-1,p-t,t-\lambda$ の冪および非零有理定数を掛けたものである。
+$j=0$ なら後者は符号を除き $kp(t-\lambda)(k-1)$ となり、$k=0$ が必要である。
+一方、$j=k=0$ のとき行 $(0,1,4,5,6,7,8,9)$ の八次小行列式には上記の単元因子しかないので矛盾する。
+反射で $k=0$ も除かれる。以上から $jk(j-1)(k-1)\ne0$ が従い、
+$f=-2kt\ne0$, $D=-kpt/\lambda\ne0$ である。
+$S(p-1)+2k(t-p)=0$ と $t\ne p$ により $S\ne0$ でもある。従って全ての対象は
+三変数 $(j,k,p)$ の有理グラフ $t=-f/(2k),\lambda=pf/(2D)$ に属する。
+
+$T$ の先頭七行から $v_3$ 列を除いた行列式はこのグラフ上で
+$-4j(k-1)(p-1)^2 S^2 f/(k^2p)$ である。$v_3=1$ と正規化すれば全位相が決まる。
+$v_1,v_7$ を先のピボットで、$v_0,v_6$ を元の行 $1,13$ で復元する。
+得た元の交代行列の三つの Pfaffian は
+\[
+ \begin{aligned}
+ P&=\frac{j^2(j-k)(p-1)^4(jk-1)(jp-j-p)f^4}
+                {4k^3(k-1)^3D^3S},\\
+ p_{69}/P&=-\frac{j+k-2}{2(j-k)},&
+ p_{6,11}/P&=-\frac{p(j+k)(jp-j-p)f}{2(k-1)DS}.
+ \end{aligned}
+\]
+$P\ne0$ から $j-k$ と $jp-j-p$ はともに非零である。
+階数六で後二式の分子は零となり、$j+k=2$ と $j+k=0$ が矛盾する。
+Gaussian 共役により結論は反対の符号でも成立する。
+\end{proof}
+
+\path{code/verify_scalar_quarter_form_III_transverse_open_and_axes.py} は
+元の全座標で親行列を構成し、二つの小行列式、七次ピボット、復元した位相の二十四行、
+各 Pfaffian 恒等式を係数体上で厳密に照合する。

@@ -1,0 +1,150 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/4707_finite_filtration.py", line 160, in <module>
+    try:r=run(value,fi,source,family,rec,fac)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/4707_finite_filtration.py", line 135, in run
+    st=time.monotonic();K,W,data=simplify(rec,fac);F=Wrapped(K);C,frame,R0=original_setup(rec,K,W,source,family);R=[[F(c) for c in row] for row in R0];print('FILTRATION_ORIGINAL_READY',value,fi,K.m,time.monotonic()-st,flush=True)
+                                 ^^^^^^^^^^^^^^^^^
+  File "exact_candidate_field_setup", line 30, in simplify
+    def __repr__(self):return str(self.p)
+                 ^^^^^^^^
+  File "exact_candidate_field_setup", line 14, in vec
+    __radd__=__add__
+
+AssertionError
+FILTRATION_RESULT -3/2 0 FAILED_NO_AS_CONCLUSION
+Traceback (most recent call last):
+  File "/workspace/as4/work/4707_finite_filtration.py", line 160, in <module>
+    try:r=run(value,fi,source,family,rec,fac)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/4707_finite_filtration.py", line 135, in run
+    st=time.monotonic();K,W,data=simplify(rec,fac);F=Wrapped(K);C,frame,R0=original_setup(rec,K,W,source,family);R=[[F(c) for c in row] for row in R0];print('FILTRATION_ORIGINAL_READY',value,fi,K.m,time.monotonic()-st,flush=True)
+                                 ^^^^^^^^^^^^^^^^^
+  File "exact_candidate_field_setup", line 30, in simplify
+    def __repr__(self):return str(self.p)
+                 ^^^^^^^^
+  File "exact_candidate_field_setup", line 14, in vec
+    __radd__=__add__
+
+AssertionError
+FILTRATION_RESULT -3/2 1 FAILED_NO_AS_CONCLUSION
+Traceback (most recent call last):
+  File "/workspace/as4/work/4707_finite_filtration.py", line 160, in <module>
+    try:r=run(value,fi,source,family,rec,fac)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/4707_finite_filtration.py", line 135, in run
+    st=time.monotonic();K,W,data=simplify(rec,fac);F=Wrapped(K);C,frame,R0=original_setup(rec,K,W,source,family);R=[[F(c) for c in row] for row in R0];print('FILTRATION_ORIGINAL_READY',value,fi,K.m,time.monotonic()-st,flush=True)
+                                 ^^^^^^^^^^^^^^^^^
+  File "exact_candidate_field_setup", line 30, in simplify
+    def __repr__(self):return str(self.p)
+                 ^^^^^^^^
+  File "exact_candidate_field_setup", line 14, in vec
+    __radd__=__add__
+
+AssertionError
+FILTRATION_RESULT -3/2 2 FAILED_NO_AS_CONCLUSION
+Traceback (most recent call last):
+  File "/workspace/as4/work/4707_finite_filtration.py", line 160, in <module>
+    try:r=run(value,fi,source,family,rec,fac)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/4707_finite_filtration.py", line 135, in run
+    st=time.monotonic();K,W,data=simplify(rec,fac);F=Wrapped(K);C,frame,R0=original_setup(rec,K,W,source,family);R=[[F(c) for c in row] for row in R0];print('FILTRATION_ORIGINAL_READY',value,fi,K.m,time.monotonic()-st,flush=True)
+                                 ^^^^^^^^^^^^^^^^^
+  File "exact_candidate_field_setup", line 30, in simplify
+    def __repr__(self):return str(self.p)
+                 ^^^^^^^^
+  File "exact_candidate_field_setup", line 14, in vec
+    __radd__=__add__
+
+AssertionError
+FILTRATION_RESULT -3/2 3 FAILED_NO_AS_CONCLUSION
+FILTRATION_ORIGINAL_READY -3/2 4 2 0.02126095799030736
+POINT_QUADRATIC_READY -3/2 4 0 [1000000009, 430477711, 808661152, 74977129] 0.9490429029683582
+POINT_CYCLE_READY -3/2 4 1.1179380730027333
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+NATIVE_APOLAR_IDEAL_PASS 36
+NATIVE_APOLAR_IDEAL_PASS 22
+NATIVE_APOLAR_IDEAL_PASS 31
+NATIVE_APOLAR_IDEAL_PASS 23
+NATIVE_APOLAR_IDEAL_PASS 25
+NATIVE_APOLAR_IDEAL_PASS 8
+NATIVE_APOLAR_IDEAL_PASS 13
+NATIVE_APOLAR_IDEAL_PASS 10
+NATIVE_APOLAR_IDEAL_PASS 15
+NATIVE_APOLAR_IDEAL_PASS 2
+NATIVE_APOLAR_IDEAL_PASS 1
+NATIVE_APOLAR_COLON_PASS 36
+NATIVE_APOLAR_COLON_PASS 22
+NATIVE_APOLAR_COLON_PASS 31
+NATIVE_APOLAR_COLON_PASS 23
+NATIVE_APOLAR_COLON_PASS 25
+NATIVE_APOLAR_COLON_PASS 8
+NATIVE_APOLAR_COLON_PASS 13
+NATIVE_APOLAR_COLON_PASS 10
+NATIVE_APOLAR_COLON_PASS 15
+NATIVE_APOLAR_COLON_PASS 2
+NATIVE_APOLAR_COLON_PASS 1
+FILTRATION_RESULT -3/2 4 EXACT_CLOSED_CANDIDATE_FINITE_KOSZUL_FILTRATION
+FILTRATION_ORIGINAL_READY -3/2 5 2 0.01749181904597208
+POINT_QUADRATIC_READY -3/2 5 0 [1000000009, 430477711, 838272818, 70033668] 0.41701459704199806
+POINT_CYCLE_READY -3/2 5 0.493791435030289
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+NATIVE_APOLAR_IDEAL_PASS 36
+NATIVE_APOLAR_IDEAL_PASS 22
+NATIVE_APOLAR_IDEAL_PASS 31
+NATIVE_APOLAR_IDEAL_PASS 23
+NATIVE_APOLAR_IDEAL_PASS 25
+NATIVE_APOLAR_IDEAL_PASS 8
+NATIVE_APOLAR_IDEAL_PASS 13
+NATIVE_APOLAR_IDEAL_PASS 10
+NATIVE_APOLAR_IDEAL_PASS 15
+NATIVE_APOLAR_IDEAL_PASS 2
+NATIVE_APOLAR_IDEAL_PASS 1
+NATIVE_APOLAR_COLON_PASS 36
+NATIVE_APOLAR_COLON_PASS 22
+NATIVE_APOLAR_COLON_PASS 31
+NATIVE_APOLAR_COLON_PASS 23
+NATIVE_APOLAR_COLON_PASS 25
+NATIVE_APOLAR_COLON_PASS 8
+NATIVE_APOLAR_COLON_PASS 13
+NATIVE_APOLAR_COLON_PASS 10
+NATIVE_APOLAR_COLON_PASS 15
+NATIVE_APOLAR_COLON_PASS 2
+NATIVE_APOLAR_COLON_PASS 1
+FILTRATION_RESULT -3/2 5 EXACT_CLOSED_CANDIDATE_FINITE_KOSZUL_FILTRATION
+FILTRATION_ORIGINAL_READY -3/2 6 4 0.023911983997095376
+POINT_QUADRATIC_READY -3/2 6 0 [1000000349, 337449341, 941716808, 434940] 0.4179994209553115
+POINT_CYCLE_READY -3/2 6 0.5222038759966381
+NATIVE_APOLAR_FLAT_PASS 1 4
+NATIVE_APOLAR_FLAT_PASS 2 6
+NATIVE_APOLAR_FLAT_PASS 3 4
+NATIVE_APOLAR_FLAT_PASS 4 1
+NATIVE_APOLAR_IDEAL_PASS 36
+NATIVE_APOLAR_IDEAL_PASS 22
+NATIVE_APOLAR_IDEAL_PASS 31
+NATIVE_APOLAR_IDEAL_PASS 23
+NATIVE_APOLAR_IDEAL_PASS 25
+NATIVE_APOLAR_IDEAL_PASS 8
+NATIVE_APOLAR_IDEAL_PASS 13
+NATIVE_APOLAR_IDEAL_PASS 10
+NATIVE_APOLAR_IDEAL_PASS 15
+NATIVE_APOLAR_IDEAL_PASS 2
+NATIVE_APOLAR_IDEAL_PASS 1
+NATIVE_APOLAR_COLON_PASS 36
+NATIVE_APOLAR_COLON_PASS 22
+NATIVE_APOLAR_COLON_PASS 31
+NATIVE_APOLAR_COLON_PASS 23
+NATIVE_APOLAR_COLON_PASS 25
+NATIVE_APOLAR_COLON_PASS 8
+NATIVE_APOLAR_COLON_PASS 13
+NATIVE_APOLAR_COLON_PASS 10
+NATIVE_APOLAR_COLON_PASS 15
+NATIVE_APOLAR_COLON_PASS 2
+NATIVE_APOLAR_COLON_PASS 1
+FILTRATION_RESULT -3/2 6 EXACT_CLOSED_CANDIDATE_FINITE_KOSZUL_FILTRATION

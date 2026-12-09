@@ -1,0 +1,14 @@
+double3_flag_b_eps0 DIM 15 PF v0*v10*v11 - v0*v12*v9 + v0*v14*v8 - v1*v11*v6 + v1*v12*v5 - v1*v14*v4 + v10*v2*v4 - v12*v2*v3 - v2*v6*v8 SECONDS 0.25
+double3_flag_b_eps1 DIM 15 PF v0*v10*v11 - v0*v12*v9 + v0*v14*v8 - v1*v11*v7 + v1*v12*v6 - v1*v14*v5 + v10*v2*v5 - v11*v2*v3/2 + v11*v3*v4 + v12*v2**2/2 - v12*v2*v4 - v2*v7*v8 - v3*v5*v9 + v3*v6*v8 SECONDS 0.24
+double3_flag_bc DIM 15 PF v0*v10*v11 - v0*v12*v9 + v0*v14*v8 + v1*v11*v4 - v1*v12*v3/2 + v1*v12*v5 - v1*v14*v7 + v10*v2*v3/2 - v10*v2*v5 + v10*v3*v7 + v11*v4*v6 - v12*v3*v6 + v14*v2*v6 - v2*v4*v9 + v3*v4*v8/2 + v4*v5*v8 - v4*v7*v9 SECONDS 0.24
+double3_flag_a_eps0 DIM 15 PF v0*v10*v11 - v0*v12*v9 + v0*v14*v8 - v1*v10*v6 + v1*v7*v9 + v10*v2*v5 - v2*v7*v8 - v3*v5*v9 + v3*v6*v8 SECONDS 0.24
+double3_flag_a_eps1 DIM 15 PF v0*v10*v11 - v0*v12*v9 + v0*v14*v8 - v1*v10*v6 + v1*v7*v9 + v10*v2*v5 - v2*v7*v8 - v3*v5*v9 + v3*v6*v8 SECONDS 0.25
+double3_flag_c DIM 15 PF -v0*v10*v5 + v0*v14*v3 + v0*v6*v9 + v1*v10*v4 - v1*v12*v3 - v1*v6*v8 + v11*v2*v3 - v2*v4*v9 + v2*v5*v8 SECONDS 0.25
+double3_flag_ac_eps0 DIM 15 PF -v0*v10*v14 + v0*v14*v8/2 - v1*v11*v9 + v1*v12*v8 - v1*v14*v7 + v10*v3*v9 - v10*v4*v8 + v11*v4*v6 - v12*v3*v6 + v14*v2*v6 - v3*v8*v9/2 + v4*v8**2/2 SECONDS 0.25
+double3_flag_ac_eps1 DIM 15 PF v0**2*v14/2 - v0*v10*v14 + v0*v11*v3/2 + v0*v11*v5 + v0*v14*v8/2 - v0*v3*v9/2 + v0*v4*v8/2 - v1*v11*v9 + v1*v12*v8 - v1*v14*v7 + v10*v3*v9 - v10*v4*v8 + v11*v4*v6 - v12*v3*v6 + v14*v2*v6 - v2*v3*v8/2 - v2*v5*v8 + v3**2*v7/2 + v3*v5*v7 - v3*v8*v9/2 + v4*v8**2/2 SECONDS 0.26
+curv3_flag_c DIM 15 PF v0*v10*v12 - v0*v14*v5 - v1*v11*v9 + v1*v12*v8 - v1*v14*v7 - v10*v2*v9 + v10*v4*v7 + v11*v4*v6 - v12*v3*v6 + v14*v2*v6 + v3*v5*v9 - v4*v5*v8 SECONDS 0.25
+curv3_flag_b_eps0 DIM 15 PF v0*v10*v11 - v0*v12*v9 + v0*v14*v8 - v1*v11*v6 + v1*v12*v5 - v1*v14*v4 + v10*v2*v4 - v12*v2*v3 - v2*v6*v8 SECONDS 0.24
+curv3_flag_b_eps1 DIM 15 PF v0*v10*v11 + v0*v10*v6 - v0*v12*v9 - v0*v14*v2/2 + v0*v14*v4 + v0*v14*v8 - v0*v7*v9 - v1*v11*v7 + v1*v12*v6 - v1*v14*v5 + v10*v2*v5 + v11*v2*v3/2 - v11*v3*v4 - v12*v2**2/2 + v12*v2*v4 - v2*v7*v8 - v3*v5*v9 + v3*v6*v8 SECONDS 0.28
+curv3_flag_a DIM 15 PF -v0*v10*v5 + v0*v14*v3 + v0*v6*v9 + v1*v10*v4 - v1*v12*v3 - v1*v6*v8 + v11*v2*v3 - v2*v4*v9 + v2*v5*v8 SECONDS 0.25
+fat3_flag_b_eps0 DIM 15 PF v0*v10*v11 - v0*v12*v9 + v0*v14*v8 - v1*v11*v6 + v1*v12*v5 - v1*v14*v4 + v10*v2*v4 - v12*v2*v3 - v2*v6*v8 SECONDS 0.24
+fat3_flag_b_eps1 DIM 15 PF v0*v10*v11 - v0*v12*v9 + v0*v14*v8 - v1*v11*v7 + v1*v12*v6 - v1*v14*v5 + v10*v2*v5 - v11*v2*v3/2 + v11*v3*v4 + v12*v2**2/2 - v12*v2*v4 - v2*v7*v8 - v3*v5*v9 + v3*v6*v8 SECONDS 0.24

@@ -1,0 +1,55 @@
+\section{第三形式で第一親の座標が零となる全対象}
+\label{sec:scalar-quarter-form-iii-direct313-zero-parent}
+節\ref{sec:scalar-quarter-form-iii-transverse-open-and-axes} の座標で $t=0$ とする。
+このとき AS 代数は $p=\infty$, $\lambda=1/2$ の既分類の $A_\rho$ に尽きる。
+また反射で $p=\infty$ の全対象もこの族に尽きる。両方の中山符号を含む。
+
+\begin{proof}
+$t\ne p$ により $p=0$ は除かれ、$p=\infty$ の場合は上記の節で分類済みである。
+$0\ne p\ne\infty$ とする。第二親の $a-\lambda b$ の係数が非零なので $v_{11}\ne0$ である。
+$v_3=1$ と正規化し、$g=v_{11}/p$, $w=v_8$, $u=v_{10}$ と置く。
+前節の元の二十四行を $R$ と書く。
+二つの根基の行 $R_2/(k+1),R_{17}/(j+1)$ は全比率で必要であり、
+列 $(1,7)$ の行列式は $p/4$ である。この二行から
+\[
+ v_1=2(-\lambda-u+v_2-v_4+v_5+g),\qquad
+ v_7=\lambda w-2pg+2v_9+2g
+\]
+を得る。$r_i$ をこの代入後の $(Rv)_i$ とする。
+$r_4,2r_7-r_4,r_1+2r_8,2r_8-r_4,r_3-2r_{11}$ を順に用いると
+\[
+ (k-1)u=0,\quad 2v_4=w+g,\quad v_5=u+w,\quad v_2=2\lambda-w-g,
+ \quad 2v_9=\lambda^2-\lambda(w+g)+\lambda u+(k+2)(p-1)g .
+\]
+$r_{13}-2r_{20}$ は $v_6=\lambda^2p+\lambda g(p-2)+gkp(p-1)$ を与える。
+$z=w+g-\lambda$ とすると、$r_{14}\mp2r_{22},r_{12}\pm2r_{18},r_{13}$ から
+\[
+ \begin{gathered}
+ (k-1)(p-1)=0,\quad
+ u=\lambda j(p-1)+(p+1)z=(p-1)(\lambda+jz),\\
+ p(j-1)u=(k+1)jg(p-1),\qquad \lambda z=g(p-1).
+ \end{gathered}
+\]
+$p=1$ では $z=u=0$ である。元の交代行列の主 Pfaffian $P$ は、
+全ての $\lambda,g,v_0$ で零となる。
+
+$p\ne1$ では $k=1$ である。$D=p+1-j(p-1)$, $T=(p-1)j^2-p-1$ と置く。
+二つの $u$ の式および $\lambda z=g(p-1)$ から $Dg=\lambda^2(1-j)$ を得る。
+$D=0$ なら $j=1$, $D=2$ となるので、$D(j-1)\ne0$ である。
+残りの $p(j-1)u=2jg(p-1)$ に代入すると $2j\lambda=pT$ が得られる。
+$j=0$ なら $p=-1$ となり $D=0$ に矛盾する。従って $jT\ne0$ であり、
+$\lambda=pT/(2j)$ と $g=\lambda^2(1-j)/D$ を用いると、
+自由に残る位相は $v_0$ のみとなる。
+$p_{ab}=\operatorname{Pf}C_{(0,1,2,3,4,5,a,b)}$ と書く。
+復元した元の交代行列では $v_0$ の値によらず
+\[
+ P=\frac{4}{j-1}p_{69}
+   -\frac{8j^2(j+1)D}{p^2(j-1)^2 T^2}p_{79}.
+\]
+右辺は階数六により零で、主 Pfaffian が可逆であることに矛盾する。
+反射は $(t,p)\mapsto(\lambda/p,\lambda/t)$ を与え、Gaussian 共役で反対の中山符号にも従う。
+\end{proof}
+
+\path{code/verify_scalar_quarter_form_III_direct313_zero_parent.py} は
+元の親行列から各行の恒等式を再構成し、$p=1$ の $P$ と
+$p\ne1$ の三つの Pfaffian の恒等式を係数体上で厳密に検証する。

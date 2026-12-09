@@ -1,0 +1,100 @@
+\section{二つの実分母にある四数体・全107係数対}
+\label{sec:first-I-L8-Q2-scalar-poles}
+
+\begin{theorem}\label{thm:first-I-L8-Q2-scalar-poles}
+$d=15,38$について、$S_{21}$内の元係数が
+\[
+ \begin{split}
+ F_d(\kappa,\tau)=0,\quad (1+\kappa)\tau=8,
+ \qquad\text{または}\\
+ F_d(\kappa,\tau)=0,\quad
+ (1+2\kappa)\tau=6+4\kappa+2\kappa^2
+ \end{split}                                               \tag{SP1}
+\]
+を満たすなら、元候補は対象AS代数ではない。
+三乗根既証と$S_{21}$外を除くと、四つの集合はそれぞれ次数15、39、15、38の
+単一数体の全埋込みで尽くされ、相異なる全107係数対となる。
+全標識付き根と両中山符号を含む。
+\end{theorem}
+
+\begin{proof}
+反射後を$k=\kappa^{-1}$とする。二条件はそれぞれ
+\[
+ \begin{array}{c|c|c|c}
+ \text{記号}&\text{消える実分母}&A(k)&B(k)\\\hline
+ L8&(k+1)\tau-8k&8k&k+1\\
+ Q2&k(k+2)\tau-6k^2-4k-2&6k^2+4k+2&k(k+2)
+ \end{array}\qquad \tau=A/B.                              \tag{SP2}
+\]
+両組で$\gcd(A,B)=1$であり、$B=0$の有限点は元の線型条件を満たさないか$S_{21}$外である。
+元$F_d$に$\kappa=k^{-1}$、$\tau=A/B$を代入して分母を払い、
+元$S_{21}$の引き戻しと三乗根の支持を除いて原始化すると、各行に一つずつの既約平方自由因子が残る。
+全係数と元の分母払多項式は
+\path{research_inputs/first_I_linear_scalar_pole_intersections.json}に固定する。
+検算器はこの全因数分解を毎回再計算する。
+\[
+\begin{array}{c|c|c|c|c|c|c}
+\text{分母}&d&\text{既約次数}&p&\text{反射点}&\text{商Sylvester}&\text{復元桁}\\\hline
+L8&15&15&1013&(521,563)&723&512\\
+L8&38&39&1009&(958,775)&414&1024\\
+Q2&15&15&1009&(385,587)&439&512\\
+Q2&38&38&1009&(377,688)&666&2048
+\end{array}                                                 \tag{SP3}
+\]
+同じ分母の二数体は異なる既約次数なので共通の$k$を持たない。
+異なる分母で同じ元係数対を得るなら
+$\kappa=1$または$\kappa^2+4\kappa+1=0$となる。
+前者は$S_{21}$外、後者は次数二以下なので表の既約次数と両立しない。
+従って107係数対は相異なる。
+
+各数体$K=\mathbb Q[k]/(g)$で元710源と$PA_0$を考える。
+$B$を払った各源について、係数多項式の共通内容$c_j(k)$を計算し、
+$\gcd(c_j,g)=1$のものだけを除く。標的の内容$c_T$も同じ単元条件で除く。
+これらは各数体での単元であり、係数曲線全域での単元とは主張しない。
+整数多項式源と標的は
+\[
+ S_j=B^{D_j}R_j/c_j,\qquad T=B^{D_T}PA_0/c_T.             \tag{SP4}
+\]
+先のfactored-prime Dixon法で$\sum y_j S_j=T$を復元し、
+元495行を整数多項式として再乗算して$g$による正確な整除を確認する。
+復元から全行一致までは表の順に約24.111、197.257、22.444、199.324秒であり、全て有限予算内である。
+
+採用前に、数体で
+\[
+ \widetilde y_j=y_j\frac{c_T}{c_j}B^{D_j-D_T}              \tag{SP5}
+\]
+へ戻す。独立検算器は発見用の源$S_j$を使わず、元binaryの係数を
+$\tau=A/B$で直接評価して、元の全495四次成分について
+\[
+ PA_0=\sum_j\widetilde y_j R_j\quad\text{in }K[w_0,\ldots,w_8]
+                                                               \tag{SP6}
+\]
+を新しく再乗算する。追加二本の元Pfaffianも再生成する。
+全重みは$\deg g$未満の有理係数多項式であり、分母は整数定数だけである。
+従って式(SP6)は全数体埋込みに同時に適用でき、元の必要式と$P$可逆性から
+反射後の元$A_0=0$が必要となる。
+
+表の各点では元と反射後の全$S_{21}$因子、元埋込み分母と原正規化内容が非零である。
+既約性とGaussの補題によりこれらは$K$の単元であり、実際の元生成元反射を適用できる。
+元の$F_d(k^{-1},A/B)=0$も数体で直接確認する。
+旧分母chartは表の点を拒否するため、旧先頭係数の非消滅を仮定していない。
+
+単一$A_0$以降の斉次比率pencilでは、三根が相異なり、多項式frameが各全核を覆う。
+商二次式二本のSylvester行列式は表の通り非零であり、他のrank落ち比率はない。
+使用する原始二次式内容と重み分母は単元である。
+全65係数の旧正所属と両標識への多項式倍を再検査すると、$m_0=m_1=0$が必要となる。
+原座標の全16正規化、追加三行の固定$G_6$への全18包含係数と非零小行列式を照合する。
+既存の全閉固定六表示排除と元反射により、全107元候補がASではない。
+標識付き根への拡大と両中山符号を含む。
+\end{proof}
+
+\paragraph{検証と残余。}
+\path{code/verify_first_I_linear_scalar_poles.py}のL8/Q2・各curve引数が、
+全因数分解、元binaryの直接評価による全495成分、旧65成分と元座標・固定像を毎回再検査する。
+証明書は\path{certificates/first_I_L8_F15_closed_points.json.gz}、
+\path{certificates/first_I_L8_F38_closed_points.json.gz}、
+\path{certificates/first_I_Q2_F15_closed_points.json.gz}、
+\path{certificates/first_I_Q2_F38_closed_points.json.gz}である。
+実重み・標的の一変更と旧分母chartを拒否する。
+107は係数対の数であり同型類数ではない。
+残る二次scalar条件、大きい実分母やrank条件の閉残余、全半単純AS被覆は未完である。

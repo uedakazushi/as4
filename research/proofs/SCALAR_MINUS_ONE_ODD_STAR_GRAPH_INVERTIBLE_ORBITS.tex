@@ -1,0 +1,124 @@
+\subsection{横断束の可逆係数における全同型と対角分岐の例外直線}
+\label{subsec:minus-star-graph-invertible-orbits}
+命題\ref{prop:minus-star-graph-rank-two-transverse}の (TR) を用いる。
+$\delta=AC-B^2$, $\eta=BD-C^2$, $H=\delta+\eta$, $\chi=AD-BC$ とする。
+次の表はまず平坦化の階数六を課す。いずれも $(j,k)\ne(0,0)$ とする。
+\begin{theorem}\label{thm:minus-star-graph-invertible-orbits}
+対角分岐では $J=I$ とでき、全候補は
+\[
+ H\eta\ne0,\qquad C-1=\delta j,\qquad
+ k=B/\eta,\qquad g=-1/H-j .                                      \tag{ID}
+\]
+正則な点の間の同型は $(B,D,k)\mapsto(-B,-D,-k)$ のみを同一視に加えれば尽くされる。
+他の係数は不変である。全自己同型群は $B=D=0$ なら
+$k^\times\times\mu_2$、それ以外ではスカラー群である（群式の $k$ は基礎体）。
+
+反対角分岐では $m=o=0,n=1$ とでき、全候補は
+\[
+ \eta\chi\ne0,\qquad k=D/\eta,\qquad
+ j=-(C+1)/\eta-D\chi/\eta^2,\qquad g=-1/\chi-D/\eta .              \tag{IA}
+\]
+$D\ne0$ なら $D=1$、$D=0$ なら $B=1$ に正規化する。
+後者は $C\ne0,-1$, $A$ 任意で、$g=1/C$, $j=(C+1)/C^2$, $k=0$ となる。
+いずれも正規化した係数の一致が正則な点の同型の必要十分条件で、全群はスカラーである。
+二分岐間の同型はない。いずれの群でも単冪元は恒等のみで、その中央化群は全群である。
+\end{theorem}
+\begin{proof}
+正則対象では四次の Koszul 空間が一次元なので、同型は巡回トップの直線を保存する。
+奇トップから三重固有空間 $L$ と単根線 $kt$、結合から $U=\langle x,y\rangle$、
+曲率ブロックから $kz=\operatorname{im} F^{\mathsf T}$ が定まる。
+従って水平変換は $U$ と $kz$ の直和を保つ。混合対称と束の間のテンソルの $z^2$ 係数を
+取ると $x$ の線が定まり、$U$ 上の行列は上三角である。
+また旧 $x\mapsto p_0 x$, $y\mapsto b_0x+u y$, $z\mapsto w z$, $t\mapsto h_0t$
+で奇体積を $p_0uwh_0$ で割ると、この $z^2$ 係数は $w/u$ となる。
+よって $w=u$。全体スカラーを除けば $z$ は固定され、$U$ と $t$ での変換は
+\[
+ M=\begin{pmatrix}p&b\\0&1\end{pmatrix},\qquad t\mapsto h t,\qquad ph\ne0 .
+\]
+$V=(x,y)$ に戻すため、変換後の二つの束生成元の列に右から $M^{\mathsf T}/p$ を掛ける。
+その結果
+\[
+ J'=(p/h)M^{-\mathsf T}JM^{-1},\quad g'=hg/p,\quad
+ (j',k')=h^2(j+bk/p,k/p).
+\]
+従って $m'=m/(ph)$ は零性を保ち、二分岐を分ける。
+対角同士なら $n'=-mb/(ph)=0$、反対角同士なら $o'=-2bn/h=0$ なので共に $b=0$。
+残りの水平係数は $(p^2 A,p B,C,D/p)$ である。
+これらは全トップを運ぶため十分でもある。
+\path{code/verify_scalar_minus_one_odd_star_graph_invertible_orbits.py}
+はせん断 $b$ も不定元として四重テンソルの全成分で変換を検算する。
+
+対角の場合 $p^2=m/o$, $h=m/p$ として $J=I$ を得る。その後の自由度は
+$p=h=\pm1$ であり、負号は $x,t$ だけの符号を変える。
+(TR) で $v=\eta/H$、$j=-1/H-g$ とすれば $C+g\delta=v$ が $C-1=\delta j$ に等しい。
+$\delta=0$ も含め (ID) は必要十分である。
+反対角では $h=n$ とし、以後 $h=1$。$v=-\eta/\chi$ から (IA) を得る。
+$D=0$ なら $\chi=-BC\ne0$ だから $p$ は $B=1$ で一意に決まる。
+$D\ne0$ も $D/p=1$ で一意である。
+前節の特異 $J$ および他の結合階数とは内在的な階数で区別される。
+\end{proof}
+
+\begin{theorem}\label{thm:minus-star-graph-invertible-line}
+(ID) で $A=B=D=0$ の直線は $C=1$, $j=1-g$, $k=0$ となる。
+非水平性は $g\ne1$。この直線で所定の四次元 AS 正則性の必要十分条件は $g\ne0,1$ である。
+異なる $g$ は非同型で、全群は $k^\times\times\mu_2$ である。
+\end{theorem}
+\begin{proof}
+トップの六関係は次の通りとなる。
+\[
+\begin{aligned}
+ xy&=zt,& yx&=-tz,&[x,z]&=-g[z,t],\\
+ \{x,t\}&=-[y,z],&\{y,t\}&=-[z,t],&
+ y^2-[y,z]+z^2+(1-g)t^2&=0 .
+\end{aligned}
+\]
+六式は $xy,xz,xt,yx,yy,yt$ で単位小行列を持つ。元の全列との一致と
+$g=0$ での四次元数 $36$ は
+\path{code/verify_scalar_minus_one_odd_star_graph_invertible_line.py} で検算する。
+
+以下 $g\ne0,1$、$a^2(1-g)=1$ と取る。$a(a^2-1)\ne0$。
+巡回トップの apolar 代数を $E$ とする。一対三縮約は奇体積の全支持により階数四
+（縮約が零なら巡回性と反転から奇部の同じ縮約も零）、二対二は (ID) で階数六。
+$E$ は次数一生成の Frobenius 代数で次元列は $(1,4,6,4,1)$。
+双対文字を再び $x,y,z,t$ と書き、$S\subset E_1$ の生成する右イデアルを $I(S)$ とする。
+$u_\pm=y\pm at$ とし四平面を順に
+\[
+ P_0=\langle x,z\rangle,\quad P_1=\langle x,y-z\rangle,\quad
+ P_2=\langle u_+,t\rangle,\quad P_3=\langle u_+,x/a+y+z\rangle
+\]
+とする。$H=\langle x,z,y\rangle$, $K=\langle u_+,t,z\rangle$ と置く。
+次の表で各段 $S=S_0+kb$ における右 colon
+$\{d\in E:bd\in I(S_0)\}$ は最終列の空間の生成する右イデアルである。
+\[
+\begin{array}{c|c|c|c}
+ S&S_0&b&\text{colon の生成空間}\\\hline
+ kx&0&x&kx\\
+ ku_\pm&0&u_\pm&ku_\mp\\
+ P_i\ (0\le i\le3)&\text{表示の第一生成線}&\text{第二生成元}&P_{i+1\bmod 4}\\
+ H&P_0&y&K\\
+ K&P_2&z&H\\
+ E_1&H&t&E_1
+\end{array}
+\]
+
+検算の詳細を述べる。六関係の係数行列を $R_i$ とすれば、$b E_1$ は
+各行が $b^{\mathsf T}R_i$ の $6\times4$ 行列の像である。
+各線の左右乗法の階数は三で、表示の線の積は零。
+各 $P_i E_1$ は五次元、各 $P_i$ の共通左零化線形空間は零、
+$H E_1=K E_1=E_2$ である。各表の一次 colon への包含はその候補基底の右積の列を
+$S_0 E_1$ に加えても階数が増えないことで検算する。
+上記コードは全ての必要な階数の下界を、非零小行列式の最大公約数が
+$\mathbb Q[a,1/(a(a^2-1))]$ の単元になるまで求めて証明する。
+従って分母を持つ一般点だけでなく全許容閉点に通用する。
+
+Frobenius 対合と巡回性から $\dim S E_2$ は $S$ の共通左一次零化空間の余次元であり、
+$S\ne0$ なら $S E_3=E_4$。従って線、平面、超平面の右イデアルの次数一から四の次元は
+それぞれ $(1,3,3,1),(2,5,4,1),(3,6,4,1)$ である。
+colon の次数 $d$ の余次元は $\dim I(S)_{d+1}-\dim I(S_0)_{d+1}$。
+これと一次の包含で、表の全等式を得る。
+零および極大同次イデアルを含むこの表は Koszul filtration を与える。
+具体的には $E/I(S_0)\to E/I(S)$ の核が colon の商を次数一ずらしたものであり、
+Tor の長完全列についてホモロジー次数、次いで生成元数で帰納すると全商が線形解消を持つ。
+よって $E$ は Koszul、特に二次である。その二次双対は六関係の代数であり、
+Frobenius 双対性から四次元 Koszul AS 正則、級数 $(1-s)^{-4}$ を得る。
+\end{proof}

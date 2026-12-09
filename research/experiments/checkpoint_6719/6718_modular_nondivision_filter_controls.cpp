@@ -1,0 +1,6 @@
+#include "6709_factorized_known_unit_arithmetic.hpp"
+int main(){try{
+ initialize_known_unit_context();Pol trap=parse_polynomial("tau-2+1000000007");uint64_t before=filter_exact_division_attempts;RatUnit a=from_polynomial(trap);if(filter_evaluate(trap,0)!=0||known_unit(a)||a.e[2]!=0||filter_exact_division_attempts==before)throw std::runtime_error("modular zero falsely used as positive divisibility");Pol onep;fmpz_mpoly_one(onep.p,CTX);if(!independent_cleared_identity(a,trap,onep))throw std::runtime_error("false-positive fallback changed value");
+ RatUnit b=from_polynomial(parse_polynomial("(tau-2)^3*(k^2-k*tau+2*k+1)^2*((k+5)*tau-6*k+6)*((5*k+1)*tau+6*k-6)*(k+5)"));Powers expected{};expected[2]=3;expected[4]=2;expected[7]=expected[8]=1;Pol unknown=parse_polynomial("k+5");if(b.e!=expected||known_unit(b)||!fmpz_mpoly_equal(b.n.p,unknown.p,CTX))throw std::runtime_error("true factor multiplicity or cross-evaluation update failed");
+ std::cout<<"PASS_MODULAR_NONZERO_IMPLIES_NONDIVISIBILITY_ZERO_USES_EXACT_FALLBACK_ALL_TRUE_MULTIPLICITIES_AND_UNKNOWN_KPLUS5_RETAINED shortcuts "<<filter_nondivision_shortcuts<<" exact_attempts "<<filter_exact_division_attempts<<std::endl;return 0;
+ }catch(const std::exception&e){std::cerr<<"ERROR "<<e.what()<<std::endl;return 1;}}

@@ -1,0 +1,110 @@
+\clearpage
+\section{接線Jordan鉛筆の元の七係数の正則性}\label{sec:cy-rankthree-tangent-jordan-regular}
+前節の$\mathrm J_{\rm tan}$では、二次書換えに現れる平方零正規元が、
+元の全係数の正則性を証明する。
+以下で$D$内の平方零元を使うことは、元の代数内に平方零元があるという主張ではない。
+
+\begin{theorem}\label{thm:cy-rankthree-tangent-jordan-regular}
+鉛筆$F_1=us^2+v(st+ts)/2,F_2=u(st+ts)/2$を固定する。
+元の係数は七係数$h,f,g_0,\ldots,g_4$を用いて
+\[
+ (f_0,\ldots,f_4)=(0,0,0,-h,f),\qquad
+ (h_0,\ldots,h_4)=(0,0,0,0,h),\qquad(g_0,\ldots,g_4)
+\]
+と表される。この全ファイバーにおいて
+\[
+ A\text{が対象のAS正則代数}
+ \quad\Longleftrightarrow\quad
+ h\ne0\ \text{かつ}\ \delta=g_0g_2-g_1^2\ne0
+\]
+である。この範囲の二次双対$E$はFrobenius、Koszulで、Hilbert級数は$(1+t)^4$である。
+\end{theorem}
+\begin{proof}
+$L\mathcal T=0$を解くと表示した七係数を得る。
+$\mathcal T$の$f$の二行と$g$の二行からなる四次小行列式は
+符号を除き$h^2\delta$であり、残る$h$の二行はこれらの一次結合である。
+従って$\operatorname{rank}\mathcal T=4$の必要十分条件が$h\delta\ne0$である。
+収縮の必要条件から、正則性にはこれが必要である。
+以下ではこの条件を仮定する。
+
+前節の基底$(x,y,z,w)=(b,c,a,d)$と全書換え規則を使う。
+$z^2=0$であり、$z$は正規元である。
+正規語$w^iz^\epsilon$に空語または$x,y$の一方の正の冪を続ける表示から
+\[
+ \operatorname{ann}_{\rm left}(z)=\operatorname{ann}_{\rm right}(z)=zD=Dz
+\]
+が全次数で従う。実際、$z$を既に含む正規語との積は零であり、含まない正規語との積は
+非零スカラー倍の相異なる$z$を含む正規語となる。
+\[
+ Q=D/(z)=k\langle x,y,w\rangle/(xy,yx,xw-wx,yw+wy)
+\]
+と置くと、$D$には$Q$とその正規作用でねじれた$Q(-1)$を商と部分加群に持つ短完全列がある。
+$Q$は可換環$Q_0=k[x,y,w]/(xy)$を
+$\sigma(x,y,w)=(x,-y,w)$でZhang twistしたものである。
+
+$D$の対称二次中心は、次の五元を基底とする。
+\[
+ (X,Y,W,U,Z)=(x^2,y^2,w^2,wx,zy).
+\]
+全規則による中心性と独立性は直接確認でき、定理\ref{thm:cy-rankthree-dual-clifford}の次元五とも一致する。
+$D\to E=A^!$の追加二関係$J$は、この五次元空間に対する三汎関数
+\[
+ M=\begin{pmatrix}
+ g_0&0&g_2&g_1&0\\
+ g_1&-h&g_3&g_2&0\\
+ g_2&f&g_4&g_3&-h
+ \end{pmatrix}
+\]
+の核である。これは元の三対称関係とのテンソル対合で得られる。
+$h\ne0$と$\delta\ne0$から$M$は階数三であり、$J$は二次元である。
+
+$Q$への射影は上の五元のうち$Z$だけを消す。
+$M$の最終列が非零なので$J$は単射で二次元部分空間$\overline J\subset Q_2$へ移り、
+その像は
+\[
+ \begin{pmatrix}g_0&0&g_2&g_1\\g_1&-h&g_3&g_2\end{pmatrix}
+\]
+の核である。$Q_0$へねじれを戻すと、$(X,Y,W,U)$は$(x^2,-y^2,w^2,xw)$に対応する。
+この二次式対が射影曲線$xy=0$に共通零点を持たないことを示す。
+
+共通零点があれば、評価ベクトル$(x^2,-y^2,w^2,xw)$は、上の二行を$v_0,v_1$として
+$\alpha v_0+\beta v_1$と書ける。
+$y=0$の成分上では第二成分から$\beta=0$であり、
+$(x^2,w^2,xw)=\alpha(g_0,g_2,g_1)$となる。
+これは$\delta\ne0$に反する。
+$x=0$の成分上では第一・第四成分から
+\[
+ \alpha g_0+\beta g_1=0,\qquad\alpha g_1+\beta g_2=0
+\]
+となり、$\delta\ne0$から$\alpha=\beta=0$で、射影点であることに反する。
+従って共通零点はない。
+
+$Q_0$は二次元Cohen--Macaulay環なので、$\overline J$の任意の基底は正則二列となる。
+その商は可換多項式環三変数の完全交差$(2,2,2)$であり、FrobeniusでHilbert級数は$(1+t)^3$である。
+二関係は$\sigma$で固定されるので、ねじれた$Q$でも同じ正則性が成立し、
+$\overline Q=Q/(\overline J)$はその完全交差のZhang twistである。
+従って$\overline Q$もFrobeniusである。
+
+$D$の短完全列を使うと、$J$の二元は順に$D$でも非零因子となる。
+実際、各元は中心にあり、商$Q$と部分加群$zD\cong Q(-1)$の双方で非零因子なので、
+$D$でも非零因子である。最初の元で割った後も短完全列は保たれるため、同じ議論を第二元に適用できる。
+従って$J$は$D$の中央正則二列であり、商$E=D/(J)$は
+\[
+ 0\longrightarrow zE\longrightarrow E\longrightarrow\overline Q\longrightarrow0,
+ \qquad zE\cong\overline Q(-1)
+\]
+という正規作用でねじれた短完全列を持つ。
+特に$H_E(t)=(1+t)^4$で、$\operatorname{ann}(z)=zE$も保たれる。
+
+$\overline Q$の三次socleを$\omega$とし、$z\omega$の係数を$E$のトレースとする。
+$zE$内の任意の非零斉次元は$\overline Q$のFrobenius対合を使って$z\omega$へ右から掛けられる。
+$zE$外の非零斉次元は、まず右から$z$を掛けても零にならず、同じ議論を適用できる。
+従って全相補次数の対合は非退化であり、$E$はFrobeniusとなる。
+最後に$D$は前節でKoszulと証明済みなので、中央正則二次商によるKoszul性の下降を二回適用できる。
+よって$E$はKoszulであり、二次双対のFrobenius--AS正則対応から元の$A$が対象の正則代数となる。
+\end{proof}
+
+\paragraph{範囲.}
+この証明は全七係数と$g_0=0$などの特殊値を含む。
+正則性を低次数のHilbert一致から結論したものではなく、逆向きの中央拡大Koszul定理も使っていない。
+元の全同型軌道は次の課題であり、全体分類、独立監査、新規性調査は未了である。

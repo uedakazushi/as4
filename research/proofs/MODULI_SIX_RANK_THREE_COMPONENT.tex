@@ -1,0 +1,74 @@
+\begin{theorem}\label{thm:moduli-six-rank-three-component}
+命題\ref{prop:moduli-six-nil-three}の二閉包は、同じ十七次元の全 AS 成分
+$Z_{6,3}$ に余次元一で含まれる。各閉包を含む全成分はこれに限る。
+$Z_{6,3}$ の一般自己同型群は $\mathbb G_m\times\mu_3$、
+通常有理商次元は二、商スタック次元は一である。
+\end{theorem}
+\begin{proof}
+負恒等基底の双対文字に重み $(0,0,1,-1)$ を持つ $t,u,x,y$ を取り、
+$t$ が中心となる巡回四次形式を用いる。すなわち $t$ を含む語では $t$ を
+他文字の間で自由に移せる。重み零以外の係数は零とする。
+二次の重み零の行を $(tt,tu,uu,xy,yx)$、非自明二重みを前命題と同順に取る。
+全巡回四次係数を与える平坦化は、重複行を除き左ブロックと右ブロックおよびその転置である。
+\[
+ \begin{pmatrix}
+ A&0&k&B&B\\0&k&z&d&-d\\ k&z&E&v+f&v-f\\
+ B&d&v+f&s&r\\ B&-d&v-f&r&s
+ \end{pmatrix},\qquad
+ \begin{pmatrix}
+ B&-d&d&C\\ d&h&v+f&P\\-d&v-f&h&P\\D&Q&Q&r
+ \end{pmatrix}.
+\]
+ここで $A,B,e,f,C$ を非零、$z$ を任意として
+\[
+ k=z^2/e,\quad d=zf/e,\quad E=e+k^2/A,\quad v=kB/A,\quad
+ s=B^2/A+f^2/e,\quad r=B^2/A-f^2/e
+\]
+と取る。左ブロックは $tt,uu$ での Schur 補が零で階数二である。
+$\beta=v+f-d^2/B,\ \gamma=v-f-d^2/B$ とし、$\alpha^2=\beta\gamma$ を課す。
+右ブロックで最初の $B$ を消した左上二次行列は $h=\alpha-d^2/B$ と置けば
+$\left(\begin{smallmatrix}\alpha&\beta\\\gamma&\alpha\end{smallmatrix}\right)$ である。
+\[
+ p=-\frac{\alpha+\gamma}{\alpha-\gamma}\frac dB,\qquad
+ q=\frac{\alpha+\beta}{\alpha-\beta}\frac dB,\qquad
+ L=\frac1B+\frac{(q+d/B)(p-d/B)}{\alpha}
+\]
+と置き、$P=pC,\ D=r/(CL),\ Q=qD$ とすれば、残る行と列もこの階数一行列に従属する。
+全分母と $r$ が非零の開を取る。
+この六次元係数源は既約である。実際 $K=B/(Ae)-f^2/(Be^2)$ とすると
+$\beta\gamma=K^2z^4-f^2$ であり、$K\ne0$ の一般係数において $z$ の四根は単純である。
+$z=0$ では $\alpha=\pm\sqrt{-1}f$ のどちらでも全分母は非零で、
+$CD=Br$ であるから前命題の二族の $CD\ne0$ の全点が得られる。
+
+特殊点で一対三縮約の階数は四で、開を縮めれば全縮約階数は $1,4,6,4,1$ である。
+前命題の AS 点と命題\ref{prop:moduli-apolar-open}によりこの既約係数源の AS 開は稠密であり、
+その $g$ による twist も AS である。
+各点の関係平面は $tt,uu,tx,ux,ty,uy$ の六列に右 twist を施して与える
+（これらが基底となる開を使う）。
+
+$t$ と一次で交換することは表示から従う。逆に中心線は一般点で正確に $kt$ である。
+特殊点で中心がこの直線に限られ、中心次元は上半連続だからである。
+$g$ は最終代数から復元されるので、$x,y$ の二線と $t$ が保たれる。
+重み零平面では $\Phi(t^3,-)=0$ の核が $ku$ を与える。ゆえに許容される比較は
+四文字倍率のみであり、それらはこの係数空間に作用する。例えば全ての独立座標は
+$A=\Phi(t^4),B=\Phi(t^2xy),C=\Phi(tx^3),z=\Phi(tu^3)$ と、
+表示行列から復元する $e,f,\alpha$ で与えられ、各々は四文字倍率の固有量である。
+一般の $zCD\ne0$ では $t^4,t^2xy,tx^3,ty^3,u^2xy,tuxy$ の共通倍率から、
+自己同型はスカラーを除いて $(1,1,\zeta,\zeta^{-1})$、$\zeta^3=1$ である。
+これらは実際に全語を保つ。係数の全体倍率は共通文字倍率の四乗で実現されるから、
+六次元の係数源での比較軌道は四次元、通常商次元二、飽和像次元十七を得る。
+
+$z=0$, $(A,B,C,D,e,f)=(1,1,1,2,-1,1)$ のいずれの符号でも
+三次乗法の接写像は階数 $43$ 以上である。
+\path{code/verify_moduli_six_nil_three.py} は $97$ での簡約、$i\mapsto22$、
+$\omega\mapsto35$ と逆向きの標識で $(\operatorname{rk}\mu,\operatorname{rk}\Theta)=(44,43)$
+を得る。$44$ 次ピボットと $43$ 次小行列式はこの素点で単元で、上記 AS 証明により
+標数零でも $\operatorname{rk}\mu=44$ なので接次元は高々十七である。
+二符号で $x,y$ を交換すると $f$ と $j=-f$ が入れ替わり、$x,y$ の倍率と $t,u$ の倍率で
+同じ試験点の係数に戻せる。あるいは同検算で $i\mapsto-22$ の素点を用いればよい。
+局所次元は構成した十七次元像以上なので、必要条件スキームはこの点で正則である。
+これで成分性と各冪零閉包に沿う成分の一意性を得た。
+既認定の同次元成分とは一般射影群の正次元性または真の中山で区別される。
+有限射影群の従来行の一般真中山はスカラーまたは符号の二固有値であり、
+本成分では $-1,-1,-\omega,-\omega^2$ である。
+\end{proof}

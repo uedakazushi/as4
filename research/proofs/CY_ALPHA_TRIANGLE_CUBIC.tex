@@ -1,0 +1,110 @@
+\clearpage
+\section{alpha族の三角形先頭三次式}\label{sec:cy-alpha-triangle-cubic}
+先頭曲線が非共点の三直線である場合を扱う。
+\[
+ H=\rho bcd+aQ+a^2R,\quad
+ Q=u_1b^2+u_2c^2+u_3d^2,\quad R=v_1b+v_2c+v_3d
+\]
+と置く。
+
+\begin{theorem}\label{thm:cy-alpha-triangle-cubic}
+三角形を先頭に持つalpha族の全対象は、
+$\gamma=0,\rho=1$、または$\gamma=1,\rho\notin\{0,2,-2\}$の表示データで得られる。
+六つの低次係数は全て任意である。
+全同型は、$\sigma\in S_3$, $r,s,t\in k^*$に対し
+\[
+ M=P_\sigma\operatorname{diag}(r,s,1),\qquad
+ (r_1,r_2,r_3)=(r,s,1),\qquad
+ \eta=\begin{cases}1,&\gamma=0,\\\operatorname{sgn}(\sigma),&\gamma=1\end{cases}
+\]
+と置いた、次の変換だけである。
+\[
+ \rho'=\eta\rho,\qquad
+ u'_j=\frac{\eta t r_j^2}{rs}u_{\sigma(j)},\qquad
+ v'_j=\frac{\eta t^2 r_j}{rs}v_{\sigma(j)}.
+\tag{T1}
+\]
+$\gamma=0$の両側では$\rho=\rho'=1$であり、二つの$\gamma$範囲間に同型はない。
+全ての実際の同型行列は$c\operatorname{diag}(t,M^{\mathsf T})$, $c\in k^*$である。
+
+トーラス$(r,s,t)$の六係数に対する重みは
+\[
+\begin{array}{c|rrrrrr}
+ &u_1&u_2&u_3&v_1&v_2&v_3\\\hline
+ & (1,-1,1)&(-1,1,1)&(-1,-1,1)&(0,-1,2)&(-1,0,2)&(-1,-1,2)
+\end{array}
+\tag{T2}
+\]
+である。非零係数の支持を$I$とし、重みが生成する格子を$L_I\subset\mathbb Z^3$、その階数を$d_I$とする。
+固定した順序で最初の独立な$d_I$個を選び、それらが生成する格子を$L_{I,0}$と書く。
+その係数を全て1へ規格化した後の残余は
+$\operatorname{Hom}(L_I/L_{I,0},k^*)$で、位数は高々4である。
+したがって全支持を含め、六置換と合わせた最大24個の係数比較が同型を決定する。
+
+全自己同型は(T1)で元のデータを保つ実際の行列全体である。
+その対角部分は
+\[
+ \mathbb G_m\times\operatorname{Hom}(\mathbb Z^3/L_I,k^*)
+\tag{T3}
+\]
+であり、残りは成功する置換ごとのこの群の剰余類で尽くされる。
+$\gamma=1$で成功し得るのは偶置換だけである。
+特に恒等成分は$\mathbb G_m^{4-d_I}$である。
+有限置換部分との分裂は仮定しない。
+
+\end{theorem}
+\begin{proof}
+三直線が非共点なので、それぞれを座標直線へ移せる。
+先頭式は$\rho bcd$となり、$\gamma$と共通倍率を規格化して表示した二範囲を得る。
+三偏導関数は$\rho cd,\rho bd,\rho bc$であり、
+$X\mapsto X+wa$によって$Q$の三つの混合項を一意に除去できる。
+従って$Q$を対角式とした表示に欠落はない。
+
+$\alpha=\gamma-\rho/2$, $\beta=\gamma+\rho/2$と置く。
+$\alpha\beta\ne0$なら、商の三関係は
+\[
+ cb=qbc,\qquad dc=qcd,\qquad db=q^{-1}bd,\qquad q=\alpha/\beta
+\]
+となる。唯一の重なり$dcb$は両側で$q bcd$となり、量子多項式のPBW基底を持つ。
+三偏導関数が独立なので、定理\ref{thm:cy-three-alpha}から全低次係数で正則性を得る。
+$\alpha\beta=0$の場合は規格化後$\gamma=1,\rho=\pm2$であり、
+三つの巡回的な単項式関係を持つ。
+各文字の後に続けられる文字は二つなので、次数4の次元は$3\cdot2^3=24$となる。
+従って四次行列の階数は57で、必要条件66に反する。
+以上から正確な正則性条件は$\rho^2\ne4\gamma^2$である。
+
+先頭曲線の全射影変換は三成分を置換する単項行列であり、
+共通倍率を除けば$M=P_\sigma\operatorname{diag}(r,s,1)$と一意に書ける。
+このとき$bcd$の倍率は$rs$、行列式は$\operatorname{sgn}(\sigma)rs$である。
+元の全同型条件から共通倍率は$\kappa=\eta/(rs)$となり、(T1)が従う。
+単項行列は対角二次式の補空間を保つため、残余の平行移動は一意性から零である。
+逆に表示した条件は、可逆な実際の生成元行列で全関係を保存する。
+従って全同型を尽くす。
+
+最後にトーラス軌道の有限化を、低階数の支持も含め確認する。
+独立な$d_I$個の文字指標は、代数閉体上のトーラスから$(k^*)^{d_I}$への全射を与える。
+従って選んだ係数を全て1にできる。
+その後の変換の連結核は$L_I$上でも自明に作用し、
+残る作用は正確に$\operatorname{Hom}(L_I/L_{I,0},k^*)$となる。
+(T2)から、独立な1行、2行、3行の生成格子の飽和指数はそれぞれ
+\[
+ \{1\},\qquad\{1,2\},\qquad\{1,2,3,4\}
+\]
+の中にある。これは全ての小行列式の最大公約数で直接計算できる。
+従って$[L_I:L_{I,0}]\le4$であり、24という比較上界を得る。
+$I=\varnothing$の場合も、両格子を零とすれば残余作用は自明である。
+
+固定係数を保つ対角トーラスは$\operatorname{Hom}(\mathbb Z^3/L_I,k^*)$である。
+共通スカラーとは独立なので(T3)を得る。
+非対角自己同型は三成分の置換へ射影され、同じ置換を持つ二つの元の商は対角である。
+従って成功した各置換に一つの剰余類を付ければ全群となる。
+$\gamma=1$では$\rho'=\rho\ne0$が置換符号1を強制する。
+恒等成分の次元は$1+3-d_I$であり、対角トーラスそのものなので表示した形となる。
+\end{proof}
+
+\paragraph{全支持の証明書}
+\texttt{verify\_cy\_alpha\_triangle\_cubic.py}は、全六置換の変換式、平行移動、
+正則境界の厳密階数、および全64支持の格子とSmith標準形を検証する。
+支持の階数0,1,2,3の個数はそれぞれ1,6,15,42である。
+係数が零になる境界を一般点からの推測で処理してはいない。
+各先頭式の分類を合わせた結果は系\ref{cor:cy-alpha-complete-finite-classification}に示す。

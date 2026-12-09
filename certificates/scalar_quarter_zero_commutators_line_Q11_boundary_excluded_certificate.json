@@ -1,0 +1,144 @@
+{
+  "status": "PASS",
+  "scope": "Entire v9=0 Q11 front excluded for c0 scalar +/-i AS4.",
+  "exact_necessary_QQ_replays": [
+    {
+      "case": "v14one",
+      "singular_version": "4.4.1",
+      "script_sha256": "68078e7552ab8c9e5b649763d73daa1e5cf69b7c14dc6e30ff8ce90cd4629453",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q11_boundary_excluded/v14one.sing"
+    },
+    {
+      "case": "v14zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "a4d172606a57a525de5c4245c788002fc71c6384073dd67400d3ed1e0a07e2e6",
+      "script": "certificates/scalar_quarter_zero_commutators_line_Q11_boundary_excluded/v14zero.sing"
+    }
+  ],
+  "v14one_cubic_lower_bound": 23,
+  "v14zero_cubic_lower_bound": 22,
+  "quartic_model": "u^2=2,z^2=4-2u,t=(-2+u+z)/2,k=(-2+u-z)/2",
+  "quartic_polynomial": "4t^4+16t^3+12t^2-1",
+  "independent_quartic_arithmetic_controls": 16,
+  "v14one_generic_quotient": [
+    {
+      "degree": 2,
+      "shape": [
+        6,
+        16
+      ],
+      "rank": 6,
+      "dimension": 10,
+      "free_columns": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "degree": 3,
+      "shape": [
+        24,
+        40
+      ],
+      "rank": 17,
+      "dimension": 23,
+      "free_columns": [
+        4,
+        6,
+        7,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "v14zero_generic_quotient": [
+    {
+      "degree": 2,
+      "shape": [
+        6,
+        16
+      ],
+      "rank": 6,
+      "dimension": 10,
+      "free_columns": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "degree": 3,
+      "shape": [
+        24,
+        40
+      ],
+      "rank": 18,
+      "dimension": 22,
+      "free_columns": [
+        6,
+        7,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "uniformity": "Exact generic ranks of original polynomial cubic presentations bound every fiber rank from above. The constant quartic field includes all four embeddings; no numerical samples prove exclusion.",
+  "front_coverage": "If v9=f=0, restriction to c,d is free on two generators; otherwise normalize f=1. After that v14 scales by F/A; if v14=0 the SS Pfaffian scales by A/F, allowing PfSS=1.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Other line projections and global AS4 classification remain incomplete."
+  ]
+}

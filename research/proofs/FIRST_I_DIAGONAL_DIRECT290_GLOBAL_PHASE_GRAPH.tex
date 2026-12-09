@@ -1,0 +1,69 @@
+\subsection{非例外対角域全体の六つの反転不変座標による復元}
+\label{subsec:first-i-diagonal-direct290-global-phase-graph}
+定理\ref{thm:first-I-global-beta-unit-Q-P-affine-three-phase}の非例外親で
+主 Pfaffian が単元の元 AS 候補を取る。元の四位相を $b=1$ と規格化する。
+$u$ の符号と実生成元反転 $\mathcal J$ を除き、親と位相は以下の六座標
+$(\theta,y,L,X,T,k)$ から正則に復元される。
+
+\paragraph{第一親と反対親を結ぶ元必要式.}
+$s=u^2$, $r=uA$, $\ell=u(A+C)+1$, $M=nr-r^2-r-1$,
+$V=r(s-1)$, $E=(s-r)M+V\ell$ とする。
+節\ref{subsec:first-i-strategy279-joint-nil-phase}の反対親座標は
+\[
+ d=D_z/D_v=-2(s^2-1)x_0-2s x_1-(2s+r),\qquad Z=2x_1+1,
+ \qquad a= uZ/d .
+\]
+従って $Q=rd-sZ=ud(A-a)$ は
+節\ref{subsec:first-i-unrestricted-transverse-nil-planes}から単元である。
+$r-1,s-r,E,k,k\pm1$ も既証単元である。
+$R=rd-Z$, $c=k^2-1$, $\alpha=(c-2k)/c$ とする。
+元十五式の行番号 $3,10,12,13$ から既証単元による割算、整数線形結合、
+$r$ 倍だけから成る十八段の恒等式により
+\[
+  cM(d-Z)(Q+V)+2kM(r-s)R+\ell R(cQ+(c-2k)V)=0
+\]
+を得る。左辺に $V$ を掛け、$V(d-Z)+(r-s)R=(r-1)Q$ を使う。
+$X=Q/V$, $B=R/V$ として
+\[
+ (r-1)M X(X+1)+E B(X+\alpha)=0 .
+\]
+$X(1-\alpha)=2kX/c$ は単元であるから、
+\[
+ t=\frac{B+(r-1)MX/E}{X(1-\alpha)},\qquad
+ (r-1)M=-Et(X+\alpha),\qquad B=tX(X+1) .
+\]
+後二式は必要式を代入して両辺を掛け戻すことで従う。
+$X=-1$ または $X=-\alpha$ の値もこの式に含まれる。
+$d=sB-X$, $Z=r(B-X)$ である。
+
+\paragraph{反転と復元.}
+節\ref{subsec:first-i-diagonal-direct286-a-equals-u-all-ratios-empty}で用いた根基と余因子の計算は
+$A=u$ を仮定せず、一般の $r$ でも $d'=Z/r$, $Z'=d/r$ を与える。
+実反転は $s'=1/s$, $r'=1/r$, $\ell'=\ell/r$, $n'=n$, $k'=k$ を満たす。
+ゆえに $X'=X$, $B'=sB$, $M'=M/r^2$, $E'=-E/(sr^3)$, $t'=st$ である。
+従って
+\[
+ \tau=\frac{s-1}{s+1},\quad \theta=\tau^2,\quad y=\tau\frac{r+1}{r-1},
+ \quad L=\frac{E}{r(r-1)(s+1)},\quad T=(s+1)t
+\]
+では $\tau'=-\tau$ で、六座標は反転不変である。
+$\tau$, $1\pm\tau$, $y\pm\tau$, $y-1$, $L$ は単元である。
+実際 $y\pm\tau$ は $2\tau r/(r-1),2\tau/(r-1)$ であり、
+$y-1=2(s-r)/((s+1)(r-1))$ である。復元式は
+\begin{align*}
+ s&=(1+\tau)/(1-\tau), & r&=(y+\tau)/(y-\tau),\\
+ n&=1+r+r^{-1}-LT(X+\alpha), &
+ \ell&=L\,\frac{2+(y-1)T(X+\alpha)}{y-\tau},\\
+ d&=\frac X2\bigl((1+\tau)T(X+1)-2\bigr), &
+ Z&=\frac{rX}2\bigl((1-\tau)T(X+1)-2\bigr).
+\end{align*}
+$u^2=s$, $A=r/u$, $C=(\ell-r-1)/u$ および
+$x_1=(Z-1)/2$, $x_0=-(d+sZ+s+r)/(2(s^2-1))$ で元座標へ戻る。
+残る $Y=x_2$ は全十五行で一次以下である。検査器の正規化で第十行の
+$Y$ 係数は $c(s+1)(sZ-rd)r^2(s-1)^2$ に等しく、既証単元である。
+従って $Y$ を第十行から一意に復元し、他の十四式に代入できる。
+残った各式に関する $\tau^2=\theta$ での偶部と奇部は、実反転と
+$\tau$ の可逆性によりいずれも元候補の必要式を与える。
+二つの平方根 $\tau$ は反転で関係し、その各々に対し二つの $u$ で復元が尽きる。
+\path{code/verify_first_I_diagonal_direct290_global_phase_graph.py} は元の十五行から
+十八段の有理数恒等式、最後の係数、全位相に関する次数を再生する。

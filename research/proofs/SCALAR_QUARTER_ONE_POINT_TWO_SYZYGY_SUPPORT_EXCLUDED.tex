@@ -1,0 +1,91 @@
+\clearpage
+\section{残余一点層の二次元シジジー支持の全排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-two-syzygy-support-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持の目標 AS 正則代数について、
+一般収縮定理~\ref{thm:scalar-quarter-syzygy-curve-reduction} のシジジー支持空間 $W$ は
+$\dim W\ge3$ を満たす。従って一次シジジーの次元も三以上である。
+\end{theorem}
+\begin{proof}
+$m=\dim W=2$ と仮定する。一般収縮定理の不等式から $SS$ 階数二は不可能なので、階数四である。
+その像 $K\subset U$ は四次元で $K\subset WV$ を満たす。
+$U=K\oplus kq_0$ と書き、$W$ が消える射影直線を $\Lambda$ とする。
+$q_0|_\Lambda$ は非零でなければならない。零なら $\Lambda$ が基点となり有限性に反する。
+従って $Z(U)\cap\Lambda$ は一つの二次式の零スキームであり、長さ二である。
+定理~\ref{thm:scalar-quarter-one-point-local-length-reduction} により $Z(U)$ 自体の長さも二であり、
+この交差は $Z(U)$ 全体に等しい。ゆえに $\Lambda$ は二重点の一意の接線である。
+特に単純点の場合はこの段階で不可能となる。
+
+$W=\langle c,d\rangle$、$\Lambda$ の座標を $(a,b)$、支持点を $a=0$ に置き、
+$q_0|_\Lambda=a^2$ と正規化する。
+$K\subset WV$ の $\langle a,b\rangle\otimes W$ への射影階数を $s$ とする。
+$s\le2$ は全平面制限次元四以上に反する。
+実際、$s\le1$ なら $K\cap\operatorname{Sym}^2W$ は全三次元の二変数二次式空間であり、
+ある一次式の倍数を二つ含む。
+$s=2$ なら、二次元の交差 $B=K\cap\operatorname{Sym}^2W$ と、
+二次元のクロス項空間 $P$ を持つ。
+$P$ を $2\times2$ 行列の束と見ると、代数閉性により非零階数一元 $\ell v$ が存在する。
+その $K$ への持ち上げを $\ell v+r(c,d)$ とする。
+$B$ の全元が $\ell$ の倍数なら既に二つある。
+そうでなければ $B$ から適当な元を引き、$r$ の $\ell$ を法とする係数を消せる。
+$B\cap\ell W$ の非零元と合わせて、$K\cap\ell V$ は二次元以上となる。
+どちらも定理~\ref{thm:scalar-quarter-one-point-plane-net-stratum-complete} に反する。
+従って $s=3$ または四である。
+
+$s=4$ では $K$ の最低 $W$ 次数項を $ac,ad,bc,bd$ とできる。
+$s=3$ では射影の像はクロス項空間の超平面である。
+その零化行列の階数が二なら $W$ 側の $\operatorname{GL}_2$ で標準化できる。
+階数一なら、$a^2$ を保つ $\langle a,b\rangle$ 側の放物型部分群に二軌道がある。
+従って最低次の標準配置は正確に次の三つで全て覆われる。
+\[
+\begin{array}{c|c|c}
+\text{配置}&K\text{ のクロス項}&\text{零化行列}\\\hline
+\mathrm{II}&ac,ad+bc,bd&\begin{pmatrix}0&1\\-1&0\end{pmatrix}\\
+\mathrm{I}_a&ad,bc,bd&\begin{pmatrix}1&0\\0&0\end{pmatrix}\\
+\mathrm{I}_b&ac,ad,bd&\begin{pmatrix}0&0\\1&0\end{pmatrix}
+\end{array}
+\]
+残る第四元は $\operatorname{Sym}^2W$ の任意の非零元でよく、以下の最低次計算はその選択に依存しない。
+
+$A$ を $SS$ 係数の交代行列とし、$A_{0j}=0$、残る $4\times4$ ブロックを $A_4$ と書く。
+$p=\operatorname{Pf}(A_4)\ne0$ である。
+混合係数の交代行列を $O_j$ とすると、収縮行列は
+\[
+ D_j=O_j-\mathrm i\sum_k A_{jk}Q_k
+\]
+であり、$\operatorname{im}D_j\subset W$ である。
+従って $O_j$ の $a,b$ 行は右辺の対称部分から一意に定まり、残る自由度は各々の $cd$ 成分一つである。
+特に $O_0=\mu(c\wedge d)$、$\mu\ne0$ となる。
+最後の非零条件は、実際の対称射影が五次元であることによる。
+$KK$ ブロックの十五自由係数と合わせて未知数は
+$SS$ 六個、混合五個、$KK$ 十五個の計二十六個となる。
+
+$c,d$ の出現数を $W$ 次数とする。
+$q_0$ の $a^2$ 以外の項は最低一次、各クロス項への補正は最低二次である。
+$O_0$ は二次、他の $O_j$ は最低一次なので、これらの補正が巡回式に寄与するのは三次以上である。
+$A_{0j}=0$ も用いて、$W$ 次数二以下の全巡回制約は上記四配置の定数行列で与えられる。
+この次数の語は百七十六個であり、制約は $176\times26$ 行列である。
+全核次元は順に $12,12,12,13$ で、添付の二つの非零定数小行列式が各核の完全性を証明する。
+
+生の交代トップ係数行列を $C$ とし、位相を掛ける前の行列を用いる。
+これは位相の可逆な合同変換と同じ階数を持つ。
+$SS$ の非退化四行を取り除く Schur 計算を、分母を払って
+\[
+ E=pC_{KK}+C_{SK}^{\mathsf T}\operatorname{adj}_{\rm Pf}(A_4)C_{SK},
+ \qquad A_4\operatorname{adj}_{\rm Pf}(A_4)=pI_4
+\]
+と書く。ここで $C_{SK}$ は非退化な四対称行に制限した混合ブロックである。
+四配置の全核で、同じ厳密恒等式
+\[
+ 2\mathrm i E_{ac,ad}=p\mu\tag{Q1SY2}
+\]
+が成立する。
+一方、目標の全トップ階数は六なので、四行を除いた七次交代行列の階数は二である。
+その $q_0$ 行は $cd$ 成分 $\mu$ 以外が零であり、$\mu\ne0$ なので、
+$ac,ad$ の間の Schur 成分は零でなければならない。
+従って $E_{ac,ad}=0$ となり、(Q1SY2) は $p\mu\ne0$ と矛盾する。
+これで $s=3,4$ も排除され、$m=2$ は全て不可能となる。
+負符号は係数共役で同様である。
+\end{proof}
+検証器は、全四核、二小行列式、全補正項の最低次数での消失、Schur 恒等式、
+標準超平面の零化行列を厳密に再構成する。
+シジジー支持次元三・四の長さ一・二層と、独立監査および全体分類は未完了である。

@@ -1,0 +1,1 @@
+Four n=-3/2 Gaussian factors are linear. The old primitive helper tried to vectorize unreduced T, violating degree<1. New child exact_gaussian_closed_primitive reduces T before the full QQ Krylov basis. Parent pinned helper is unchanged. Higher three fields had passed; no AS claim for failed four fields until fresh replay.

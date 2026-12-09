@@ -1,0 +1,60 @@
+\subsection{元位相の二点を用いた両親の対称な復元}
+\label{subsec:first-i-diagonal-direct297-endpoint-parent-graph}
+節\ref{subsec:first-i-diagonal-direct290-global-phase-graph}の非例外域で、
+$r_z$ を第二親の規格化座標とし、次の二つの元位相と対称式を取る。
+\[
+ a=d,\quad b=Z/r,\quad A_0=a+b,\quad B_0=ab,\quad
+ V=d\frac{r_z-1}{r-1},\qquad Y=X/B_0 .
+\]
+ここで $a,b$ はこの節の位相で、親の成分とは区別する。
+$X=(rd-sZ)/(r(s-1))$ と $r_z=Z/d$ を解けば
+\[
+ s=\frac{X+a}{X+b},\qquad r=\frac{V-a}{V-b},\qquad
+ r_z=\frac{b}{a}r,\qquad X_z=Y .
+\]
+実際 $X+b=B$ は節\ref{subsec:first-i-unrestricted-distinct-nil-coordinates}の単元である。
+$r_z\ne r$ から $a-b\ne0$ であり、$V-b=(b-a)/(r-1)$ も単元である。
+$V-a$, $X+a$ も第一、第二の復元式から単元である。
+実反転 $\mathcal J$ は $a,b$ を交換して $(A_0,B_0,V,X)$ を固定し、
+冪零元の交換は
+\[
+ (a,b,V,X,k,j)\longmapsto(1/a,1/b,1/V,Y,j,k)
+\]
+を与える。従って $(A_0,B_0,V,X,k,j)$ からは
+$z^2-A_0z+B_0=0$ の異なる二根を取るだけで元の $s,r,r_z,d,Z$ が得られる。
+
+\paragraph{二つの親の可逆量の比較.}
+$p=r_z$, $m=n-1-r-1/r$, $m_2=n-1-p-1/p$, $\beta_i=2i/(i^2-1)$,
+$\alpha_i=1-\beta_i$ と書く。節\ref{subsec:first-i-diagonal-direct292-m-zero-all-ratios-empty}と
+位相グラフにより $m,m_2$ および
+$u_k=\beta_k/(X+\alpha_k)$, $u_j=\beta_j/(Y+\alpha_j)$ は単元である。
+元の二つの親グラフは次の形になる。
+\[
+ \ell=m\frac{rb-a-X(r-1)u_k}{a-b},\qquad
+ \ell_z=m_2\frac{p/b-1/a-Y(p-1)u_j}{1/a-1/b} .
+\]
+前者は $E=(s-r)rm+r(s-1)\ell$ と $B=X+b$ を先の位相グラフに代入して
+$\ell$ を解いた式であり、後者はその冪零元交換である。
+節\ref{subsec:first-i-strategy279-joint-nil-phase}の第一の相反式をこの両式に制限する。
+原規格化の $u^2$ を掛けた親因子を $E$ としたとき、$d B_{\rm rec}+\beta_kE$ は
+\[
+ -\frac{r}{1+b/X}\bigl((r-1)u_km-d(p-1)u_jm_2\bigr)
+\]
+に等しい。従って $u_k m=V u_j m_2$ を得る。
+
+$\Delta=A_0^2-4B_0$, $D=V^2-VA_0+B_0$ はそれぞれ $(a-b)^2$, $(V-a)(V-b)$ で、
+どちらも単元である。上記の分数式から
+\[
+ r+1/r=2+\Delta/D,\qquad p+1/p=2+V^2\Delta/(B_0D).
+\]
+特に $m_2-m=(1-V^2/B_0)\Delta/D$ であり、異なる $r,p$ について
+$rp=1$ と $V^2=B_0$ は同値である。$rp\ne1$ では $m_2-m\ne0$ より
+$u_k-Vu_j\ne0$ で、
+\[
+ n=3+\frac{\Delta}{D}\frac{u_k-V^3u_j/B_0}{u_k-Vu_j}.
+\]
+$n-3$ の可逆性から右辺の最後の分子も単元である。これで $n,\ell,\ell_z$ が
+五座標 $(A_0,B_0,V,X,k)$ と節\ref{subsec:first-i-diagonal-direct294-two-ratio-curves}の
+二つの比率曲線の選択から正則に復元される。$rp=1$ では $m_2=m$ なので $u_k=Vu_j$ が必要である。
+\path{code/verify_first_I_diagonal_direct297_endpoint_parent_graph.py} は
+元の相反式、二つの根への作用、親の復元式を有理関数体で検算する。

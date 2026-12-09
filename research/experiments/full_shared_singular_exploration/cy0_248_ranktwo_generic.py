@@ -1,0 +1,3 @@
+import sys,pickle
+sys.path.insert(0,'code');import sympy as s
+D=pickle.load(open('work/cy0_248_ranktwo_blocks.pkl','rb'));lam,x,g,U,Km,A,B,C,J,DF,R,p,q,h,z1,z2,alpha,d,M,k,H,X,N,L,v,eq,MM=D;beta=s.symbols('beta');ss={z1:(beta+(p-1)*z2)/(lam*(q-1))};ee=eq.subs(ss,simultaneous=True).applyfunc(s.cancel);assert all(not e.has(z2) for e in ee);rows=s.Matrix([ee[1]-ee[0],ee[2]]);vars=[h,beta];mat=rows.jacobian(vars);const=rows.subs({h:0,beta:0});print('PIVOT_DET',s.factor(mat.det()),flush=True);sol=-mat.inv()*const;sub=dict(zip(vars,[s.factor(e) for e in sol]));print('H_BETA',sub,flush=True);left=[s.factor(s.cancel(e.subs(sub,simultaneous=True))) for e in ee];print('LEFT',left,flush=True);pickle.dump((D,beta,ss,ee,mat,sub,left),open('work/cy0_248_ranktwo_generic.pkl','wb'))

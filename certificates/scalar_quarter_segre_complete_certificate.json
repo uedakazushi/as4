@@ -1,0 +1,342 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Complete scalar +/-i c=2 Segre projection, full coefficient and Jordan boundaries, regularity, isomorphism and automorphisms.",
+  "full_actions": [
+    {
+      "case": "L",
+      "parameter_action": [
+        "A*E*t0 - C*D*t0",
+        "A**2*t1 + A*C*t3 - A*C*t4 + C**2*t6",
+        "A*E*t2 - C*D*t2",
+        "A*D*t1 + A*E*t3 - C*D*t4 + C*E*t6",
+        "-A*D*t1 + A*E*t4 - C*D*t3 - C*E*t6",
+        "A*E*t5 - C*D*t5",
+        "D**2*t1 + D*E*t3 - D*E*t4 + E**2*t6"
+      ]
+    },
+    {
+      "case": "M",
+      "parameter_action": [
+        "A*E*t0 - C*D*t0",
+        "A*E*t1 - C*D*t1",
+        "A**2*t2 + A*C*t3 + A*C*t4 + C**2*t5",
+        "A*D*t2 + A*E*t3 + C*D*t4 + C*E*t5",
+        "A*D*t2 + A*E*t4 + C*D*t3 + C*E*t5",
+        "D**2*t2 + D*E*t3 + D*E*t4 + E**2*t5",
+        "A*E*t6 - C*D*t6"
+      ]
+    },
+    {
+      "case": "swap",
+      "parameter_action": [
+        "-t0",
+        "t2",
+        "t1",
+        "t3",
+        "-t4",
+        "t6",
+        "t5"
+      ]
+    }
+  ],
+  "all_nine_Jordan_cases": [
+    {
+      "case": "00",
+      "pf8": [
+        "h**4"
+      ],
+      "pf6": [
+        "h**3"
+      ],
+      "h_zero_rank6_impossible": true,
+      "h_nonzero_rank6_iff": "h**2"
+    },
+    {
+      "case": "0N",
+      "pf8": [
+        "h**3"
+      ],
+      "pf6": [
+        "h"
+      ],
+      "h_zero_rank6_impossible": true,
+      "h_nonzero_rank6_iff": "h**2"
+    },
+    {
+      "case": "0S",
+      "pf8": [
+        "h**4 - 4*y**4",
+        "h**3*y - 2*h*y**3",
+        "h**2*y**2 - 2*y**4"
+      ],
+      "pf6": [
+        "h**3",
+        "h**2*y",
+        "h*y**2",
+        "y**3"
+      ],
+      "h_zero_rank6_impossible": true,
+      "h_nonzero_rank6_iff": "h**2 - 2*y**2"
+    },
+    {
+      "case": "N0",
+      "pf8": [
+        "h**3"
+      ],
+      "pf6": [
+        "h"
+      ],
+      "h_zero_rank6_impossible": true,
+      "h_nonzero_rank6_iff": "h**2"
+    },
+    {
+      "case": "NN",
+      "pf8": [
+        "h**3"
+      ],
+      "pf6": [
+        "h"
+      ],
+      "h_zero_rank6_impossible": true,
+      "h_nonzero_rank6_iff": "h**2"
+    },
+    {
+      "case": "NS",
+      "pf8": [
+        "h**3 - 2*h*y**2",
+        "h**2*y**2 - 2*y**4"
+      ],
+      "pf6": [
+        "h",
+        "y**2"
+      ],
+      "h_zero_rank6_impossible": true,
+      "h_nonzero_rank6_iff": "h**2 - 2*y**2"
+    },
+    {
+      "case": "S0",
+      "pf8": [
+        "h**4 - 4*x**4",
+        "h**3*x - 2*h*x**3",
+        "h**2*x**2 - 2*x**4"
+      ],
+      "pf6": [
+        "h**3",
+        "h**2*x",
+        "h*x**2",
+        "x**3"
+      ],
+      "h_zero_rank6_impossible": true,
+      "h_nonzero_rank6_iff": "h**2 - 2*x**2"
+    },
+    {
+      "case": "SN",
+      "pf8": [
+        "h**3 - 2*h*x**2",
+        "h**2*x**2 - 2*x**4"
+      ],
+      "pf6": [
+        "h",
+        "x**2"
+      ],
+      "h_zero_rank6_impossible": true,
+      "h_nonzero_rank6_iff": "h**2 - 2*x**2"
+    },
+    {
+      "case": "SS",
+      "pf8": [
+        "h**4 - 4*x**4 - 8*x**2*y**2 - 4*y**4",
+        "h**3*x - 2*h*x**3 - 2*h*x*y**2",
+        "h**3*y - 2*h*x**2*y - 2*h*y**3",
+        "h**2*x**2 + h**2*y**2 - 2*x**4 - 4*x**2*y**2 - 2*y**4"
+      ],
+      "pf6": [
+        "h**3",
+        "h**2*x",
+        "h**2*y",
+        "h*x**2",
+        "h*x*y",
+        "h*y**2",
+        "x**3 + x*y**2",
+        "x**2*y + y**3"
+      ],
+      "h_zero_rank6_impossible": true,
+      "h_nonzero_rank6_iff": "h**2 - 2*x**2 - 2*y**2"
+    }
+  ],
+  "quantum_parameter": "q nonzero, q^4!=1; orbit under q->i*q and q->1/q; invariant q^4+q^-4 !=2",
+  "quantum_eight_transforms": [
+    "q",
+    "-I/q",
+    "I/q",
+    "-q",
+    "1/q",
+    "-I*q",
+    "I*q",
+    "-1/q"
+  ],
+  "nilpotent_survivor": {
+    "q_squared": "i for positive sign",
+    "relations": [
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-sqrt(2)*(-1 - I)/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(2)*(-1 - I)/2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-sqrt(2)*(-1 - I)/2",
+        "-sqrt(2)*(-1 - I)/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-sqrt(2)*(-1 - I)/2",
+        "sqrt(2)*(-1 - I)/2",
+        "0",
+        "0"
+      ]
+    ],
+    "PBW": {
+      "rules": {
+        "(1, 0)": {
+          "(0, 1)": "1"
+        },
+        "(2, 0)": {
+          "(0, 2)": "sqrt(2)*(-1 - I)/2"
+        },
+        "(2, 1)": {
+          "(1, 2)": "-sqrt(2)*(-1 - I)/2"
+        },
+        "(3, 0)": {
+          "(0, 2)": "sqrt(2)*(-1 - I)/2",
+          "(0, 3)": "sqrt(2)*(-1 - I)/2"
+        },
+        "(3, 1)": {
+          "(1, 2)": "sqrt(2)*(-1 - I)/2",
+          "(1, 3)": "-sqrt(2)*(-1 - I)/2"
+        },
+        "(3, 2)": {
+          "(2, 3)": "1"
+        }
+      },
+      "four_overlaps": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    "automorphisms": "a->A*a, b->A*b+T*a, c->C*c, d->D*d; A*C*D nonzero"
+  },
+  "limitations": [
+    "Line intersections of dimensions1/2, c<=1, other global strata, independent audit and novelty remain open."
+  ]
+}

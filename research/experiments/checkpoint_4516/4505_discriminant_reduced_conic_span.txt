@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/4505_discriminant_reduced_conic_span.py", line 6, in <module>
+    sel=next((a,b)for a,b in itertools.combinations(range(15),2)if S.cancel(S.Matrix([co[a],co[b]]).det()));det=S.factor(S.Matrix([co[j]for j in sel]).det());inf=S.factor(S.Matrix([[S.Poly(z,sv,fv).coeff_monomial(m)for m in [sv**2,fv**2]]for z in q]).det());assert inf;result={'status':'PASS_ORIGINAL_FIFTEEN_QUADRICS_RESTRICT_TO_EXACTLY_TWO_CONICS','two_original_Q_indices':sel,'span_minor_determinant':str(det),'infinity_square_coefficient_determinant':str(inf),'all_original_Q_in_two_conic_span':True,'span_coefficients':[[str(v)for v in row]for row in co],'seconds':time.monotonic()-st};Path('work/4505_discriminant_reduced_conic_span.json').write_text(json.dumps(result,indent=2)+'\n');print(result['status'],sel,'inf',inf,'seconds',time.monotonic()-st,flush=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

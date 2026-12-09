@@ -1,0 +1,574 @@
+{
+  "status": "PASS",
+  "scope": "S4_22 diagonal support, gamma=1/12,k=1/108, the four possible external parameter points.",
+  "remaining_groebner_basis": [
+    "-ss/54 + tt**3 + 5*tt/108",
+    "ss**2 + tt**2 + 5/108",
+    "ss*tt + 1/54",
+    "-108*ss + 108*tt + x0",
+    "-ss/2 + tt/2 + x5",
+    "ss/108 - tt/108 + x8"
+  ],
+  "unique_mixed_coefficients": [
+    "-108*ss + 108*tt + x0",
+    "-ss/2 + tt/2 + x5",
+    "ss/108 - tt/108 + x8"
+  ],
+  "normal_form": {
+    "x0": "-6*sqrt(3)*I",
+    "x1": "0",
+    "x2": "0",
+    "x3": "0",
+    "x4": "0",
+    "x5": "-sqrt(3)*I/36",
+    "x6": "0",
+    "x7": "0",
+    "x8": "sqrt(3)*I/1944",
+    "x9": "sqrt(3)*I/18",
+    "x10": "1",
+    "x11": "0",
+    "x12": "0",
+    "x13": "1/108",
+    "x14": "sqrt(3)*I/9",
+    "g": "1/12"
+  },
+  "five_ideal_Koszul_filtration": {
+    "localization_units": [],
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1,
+      0
+    ],
+    "degree_quotients": [
+      {
+        "shape": [
+          10,
+          16
+        ],
+        "rank": 10,
+        "pivots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          15
+        ],
+        "free": [
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "shape": [
+          40,
+          24
+        ],
+        "rank": 20,
+        "pivots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          22
+        ],
+        "free": [
+          10,
+          20,
+          21,
+          23
+        ]
+      },
+      {
+        "shape": [
+          60,
+          16
+        ],
+        "rank": 15,
+        "pivots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "free": [
+          14
+        ]
+      },
+      {
+        "shape": [
+          40,
+          4
+        ],
+        "rank": 4,
+        "pivots": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "free": []
+      }
+    ],
+    "Frobenius_pairing_determinants": [
+      "3*(sqrt(3) + 3*I)/(8*(sqrt(3) - 3*I))",
+      "-9/64",
+      "3*(sqrt(3) + 3*I)/(8*(sqrt(3) - 3*I))"
+    ],
+    "lines": [
+      [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "family": [
+      [],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "live": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ideal_Hilbert_vectors": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        3,
+        1,
+        0
+      ],
+      "2": [
+        0,
+        2,
+        5,
+        4,
+        1,
+        0
+      ],
+      "3": [
+        0,
+        3,
+        6,
+        4,
+        1,
+        0
+      ],
+      "4": [
+        0,
+        4,
+        6,
+        4,
+        1,
+        0
+      ]
+    },
+    "ideal_component_pivots": {
+      "0": [
+        {
+          "shape": [
+            0,
+            4
+          ],
+          "rank": 0,
+          "pivots": [],
+          "free": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "shape": [
+            0,
+            6
+          ],
+          "rank": 0,
+          "pivots": [],
+          "free": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "shape": [
+            0,
+            4
+          ],
+          "rank": 0,
+          "pivots": [],
+          "free": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "shape": [
+            0,
+            1
+          ],
+          "rank": 0,
+          "pivots": [],
+          "free": [
+            0
+          ]
+        }
+      ],
+      "1": [
+        {
+          "shape": [
+            1,
+            4
+          ],
+          "rank": 1,
+          "pivots": [
+            1
+          ],
+          "free": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "shape": [
+            4,
+            6
+          ],
+          "rank": 3,
+          "pivots": [
+            0,
+            1,
+            2
+          ],
+          "free": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "shape": [
+            6,
+            4
+          ],
+          "rank": 3,
+          "pivots": [
+            0,
+            1,
+            2
+          ],
+          "free": [
+            3
+          ]
+        },
+        {
+          "shape": [
+            4,
+            1
+          ],
+          "rank": 1,
+          "pivots": [
+            0
+          ],
+          "free": []
+        }
+      ],
+      "2": [
+        {
+          "shape": [
+            2,
+            4
+          ],
+          "rank": 2,
+          "pivots": [
+            1,
+            2
+          ],
+          "free": [
+            0,
+            3
+          ]
+        },
+        {
+          "shape": [
+            8,
+            6
+          ],
+          "rank": 5,
+          "pivots": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "free": [
+            3
+          ]
+        },
+        {
+          "shape": [
+            12,
+            4
+          ],
+          "rank": 4,
+          "pivots": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "free": []
+        },
+        {
+          "shape": [
+            8,
+            1
+          ],
+          "rank": 1,
+          "pivots": [
+            0
+          ],
+          "free": []
+        }
+      ],
+      "3": [
+        {
+          "shape": [
+            3,
+            4
+          ],
+          "rank": 3,
+          "pivots": [
+            0,
+            1,
+            2
+          ],
+          "free": [
+            3
+          ]
+        },
+        {
+          "shape": [
+            12,
+            6
+          ],
+          "rank": 6,
+          "pivots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "free": []
+        },
+        {
+          "shape": [
+            18,
+            4
+          ],
+          "rank": 4,
+          "pivots": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "free": []
+        },
+        {
+          "shape": [
+            12,
+            1
+          ],
+          "rank": 1,
+          "pivots": [
+            0
+          ],
+          "free": []
+        }
+      ],
+      "4": [
+        {
+          "shape": [
+            4,
+            4
+          ],
+          "rank": 4,
+          "pivots": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "free": []
+        },
+        {
+          "shape": [
+            16,
+            6
+          ],
+          "rank": 6,
+          "pivots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "free": []
+        },
+        {
+          "shape": [
+            24,
+            4
+          ],
+          "rank": 4,
+          "pivots": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "free": []
+        },
+        {
+          "shape": [
+            16,
+            1
+          ],
+          "rank": 1,
+          "pivots": [
+            0
+          ],
+          "free": []
+        }
+      ]
+    },
+    "colon_edges": {
+      "1": [
+        0,
+        1,
+        1
+      ],
+      "2": [
+        1,
+        2,
+        2
+      ],
+      "3": [
+        2,
+        3,
+        0
+      ],
+      "4": [
+        3,
+        4,
+        3
+      ]
+    },
+    "row_combinations": []
+  },
+  "all_isomorphisms": "The four parameter points are one isolated class, by explicit full-top block/axis swaps.",
+  "full_graded_automorphisms": "diag(p,b,b,p), p*b!=0; exactly Gm^2.",
+  "limitations": [
+    "The gamma1/8 diagonal charts and crossed support sizes three and four remain.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

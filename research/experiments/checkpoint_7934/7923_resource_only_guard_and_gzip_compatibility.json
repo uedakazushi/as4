@@ -1,0 +1,28 @@
+{
+  "status": "PASS_RESOURCE_ONLY_GZIP3_AND_60M_GUARD_EXACT_ARITHMETIC_TRACE_RAW_COMPATIBILITY_AND_INDEPENDENT_CONTROLS",
+  "old_producer_source_sha256": "4538fb85db778259f2c6827476d1e6633003c5f314748b21acf3f0b0b4056908",
+  "new_producer_source_sha256": "a3db44f3708b4a1ae293b92cb8abc3195f60afcce42bd878223b88644397105d",
+  "same_verifier_source_sha256": "71a9f21eabc5dacac156fa64d3be58b3c3753b5618398db5c368e09b68dd9ce6",
+  "old_output_NN_guard": 55000000,
+  "new_output_NN_guard": 60000000,
+  "old_gzip_level": 1,
+  "new_gzip_level": 3,
+  "actual_free_space_guard_MiB_unchanged": 32,
+  "actual_RSS_guard_MiB_unchanged": 768,
+  "actual_time_admission_unchanged": "pool_budget plus180seconds",
+  "exact_old_source_recovered_after_removing_codec_wrapper_and_resource_literals": true,
+  "matrix_RAW_serialization_unchanged": true,
+  "literal_trace_version_unchanged": 24,
+  "scope": "The wrapper changes gzopen wb1 to wb3 only; all read modes are forwarded unchanged. Arithmetic, pivots, multipliers, role validation and trace RAW are exact unchanged source. Independent controls and all actual input/output proofs remain required.",
+  "old_and_new_small4_small2_complete_matrix_and_trace_RAW_identical": {
+    "small4": {
+      "output_raw_sha256": "2276ae06ff09e5112f85ec31181b2481747372398c0dd4e1f3b1590c52bfaca3",
+      "literal_trace_raw_sha256": "26036e62d1d230289849deb8bb8768eafc06e3c33f20812a74c11faae5ac99bd"
+    },
+    "small2": {
+      "output_raw_sha256": "899c6aed66f52d29c53b04c6bf97edd1b2b467516d752e8b9ec30ae650355f98",
+      "literal_trace_raw_sha256": "8e08694ae9db9301a2633c8952e35c1f39c5a65befc73d0a7434a7cf3a764893"
+    }
+  },
+  "independent_control_certificate": "work/7924_streamed_batch_independent_control_certificate.json"
+}

@@ -1,0 +1,131 @@
+\clearpage
+\section{平方追加Segre型の内部交換子枝}\label{sec:cy-one-commutator-segre-square-internal}
+前節と同じ射影のうち、実交換子の$cd$成分が零の枝を扱う。
+\begin{theorem}\label{thm:cy-segre-square-internal-complete}
+この枝の正則代数は、以下の二つの族と七つの孤立型に尽きる。
+$J_4$の非零成分を$J_{03}=J_{30}=1$, $J_{12}=J_{21}=-1$とし、
+\[
+ H_s(h)=h(E_{03}+E_{30}+E_{12}+E_{21}),\quad
+ H_1=E_{00},\quad H_L=E_{01}+E_{10},\quad H_R=E_{02}+E_{20}
+\]
+と置く。添字は零始まりである。
+\[
+\begin{array}{c|c|c|c}
+ \text{型}&H&\ell&\gamma\\\hline
+ S_a(h)&H_s(h)&a&1/8-2h^2\\
+ S_{a+b}(h)&H_s(h)&a+b&1/8-2h^2\\\hline
+ Z&0&a&1/8\\
+ R_{1a},R_{1b}&H_1&a,\ b&1/8\\
+ R_{La},R_{Lb}&H_L&a,\ b&1/8\\
+ R_{Ra},R_{R,a+b}&H_R&a,\ a+b&1/8
+\end{array}
+\]
+二つの族では$h\notin\{0,1/4,-1/4\}$とする。
+各族内の同型条件は$h'=\pm h$で、族間および孤立型間に重複はない。
+$h=0$の共通境界は$Z$である。
+
+関係式は、既出の$U_0=(ac,ad,bc,bd)$の対称テンソル埋め込みと
+$K=(ab-ba,ac-ca,ad-da,bc-cb,bd-db,cd-dc)$を使って
+\[
+ [a,b]=0,\qquad \ell^2+\gamma[c,d]=0,\qquad
+ U_0+K B_0^{\mathsf T}A_0^{-1}=0,
+ \quad B_0=(0,H,0),\quad A_0=J_4/2
+\tag{I1}
+\]
+と与える。最後の等式は四本の列関係であり、$\ell^2$は実際のテンソル平方である。
+全候補がPBW、AS正則かつCYである。
+\end{theorem}
+
+\begin{proof}
+前節の係数で$x_{14}=0$とする。
+$\gamma=0$なら全トップの$K_{cd}$行・列が零であり、$c,d$への商は自由代数となる。
+これは必要なHilbert級数と両立しない。
+従って$\gamma\ne0$である。
+$D_{cd,*}=\gamma e_{ab}^{\mathsf T}$と$D|_{\ker b}=0$から、
+非零の$b$は$e_{ab}^{\mathsf T}$の倍数でなければならない。
+よって$x_9\ne0$, $x_{10}=\cdots=x_{14}=0$で、$x_9=1$と規格化する。
+残る混合ブロックは$B_0=(0,H,0)$で、$H$は対称、$\operatorname{tr}(HJ_4)=0$である。
+階数六の条件はちょうど
+\[
+ T^2=(1/16-\gamma/2)I_4,\qquad T=HJ_4,
+ \qquad T^{\mathsf T}J_4=J_4T
+\tag{I2}
+\]
+となる。
+
+この行列方程式自体は定理\ref{thm:cy-two-commutators-disjoint-segre}と同じである。
+ただし追加平方の直線を記録する必要があり、二ブロックの交換は許されない。
+$\operatorname{GL}(L_1)\times\operatorname{GL}(L_2)$で$T$を標準化した後、
+追加平方を$\ell^2$と書き、その直線を中央化群で分類する。
+非零半単純型は$H_s(h)$で、その中央化群の$L_1$上の作用は対角トーラスと交換からなる。
+従って$k\ell$は座標直線または二座標が非零の直線の二型で、$a,a+b$に帰着する。
+$H=0$では全$\operatorname{GL}(L_1)$が作用し、一型だけである。
+
+非零冪零型の階数は1または2である。
+階数1では$H_1$が唯一の行列軌道で、その$L_1$上の中央化群は上三角群として作用する。
+従って固定直線$a$と、それ以外の$b$の二型となる。
+階数2では像が$aL_2$側または$L_1c$側の二つの極大等方平面の族に属する。
+ブロック交換を許さないため、この二軌道$H_L,H_R$を区別する。
+$H_L$の$L_1$作用は平行移動と符号からなり、$a,b$の二型を持つ。
+$H_R$の$L_1$作用は対角トーラスの正規化群で、$a,a+b$の二型を持つ。
+これで表を尽くす。
+係数の大きさは残るスカラー拡大で規格化できる。
+非零半単純パラメータの符号反転は、$Q=i\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$で実現し、
+$\det Q=1$なので追加平方の係数も保存する。
+他の同型は、$T$の半単純・冪零型、像の平面の族、追加直線の位置により排除される。
+
+(I1)の関係を$a<b<c<d$の順序で解くと、六つの逆順積を全て書き換えられる。
+四つの重なりは全パラメータで恒等的に解消する。
+分母は$1\pm4h$だけであり、これらが零となる値は既に$\gamma=0$として除外した。
+全トップの中間階数は6で、最初の平坦化の列$27,11,7,6$の小行列式は$\gamma^4$である。
+従って前節と同じPBW・Frobeniusの議論が全候補に適用され、AS正則かつCYとなる。
+\end{proof}
+
+\paragraph{全自己同型群の具体表示}
+全自己同型はブロック対角行列$\operatorname{diag}(P,Q)$である。
+一般の必要十分条件は
+\[
+ (P\otimes Q)T=T(P\otimes Q),\qquad
+ P\ell=\alpha\ell,\qquad \det Q=\alpha^2.
+\tag{I3}
+\]
+実際、交差$SS$成分の倍率は$\det P\det Q$、
+追加混合成分は$(P\ell)^2\otimes(\det P)[a,b]$となるため、最後の条件が必要かつ十分である。
+中央化群を明示して(I3)を解くと、以下の全成分を得る。
+$D(r,t)=\operatorname{diag}(r,t)$、
+$O(r,t)=\left(\begin{smallmatrix}0&r\\t&0\end{smallmatrix}\right)$、
+$V(r,p,t)=\left(\begin{smallmatrix}r&p\\0&t\end{smallmatrix}\right)$、$S=O(1,1)$とする。
+$r,t,q$は非零、$p,v$は任意、$\zeta=\pm1$である。
+\[
+\begin{array}{c|l}
+ \text{型}&(P,Q)\\\hline
+ S_a(h)&(D(r,t),D(q,r^2/q))\\
+ S_{a+b}(h)&(rI,D(q,r^2/q)),\quad(rS,O(q,-r^2/q))\\
+ Z&(V(r,p,t),Q),\quad \det Q=r^2\\
+ R_{1a}&(V(r,p,q^2/r),V(q,v,r^2/q))\\
+ R_{1b}&(D(t^3/q^2,t),V(q,v,t^2/q))\\
+ R_{La}&(V(r,p,r),D(q,r^2/q)),\quad(V(-r,p,r),O(q,-r^2/q))\\
+ R_{Lb}&\text{直前の二表示で }p=0\\
+ R_{Ra}&(D(r,t),V(\zeta r,v,\zeta r))\\
+ R_{R,a+b}&(rI,V(\zeta r,v,\zeta r)),\quad(rS,V(-\zeta ir,v,\zeta ir))
+\end{array}
+\]
+これらは全トップ上で検証済みである。
+成分を持つ群について、未証明の半直積分解は主張しない。
+
+\begin{corollary}\label{cor:cy-segre-square-full-projection-complete}
+十六候補中の$U_0=\langle ac,ad,bc,bd\rangle$, $U=U_0+ka^2$について、
+全正則存在条件、全特殊値、族内・族間同型、および全自己同型群は、
+定理\ref{thm:cy-segre-square-transverse-complete}と本節により完全に与えられる。
+両節の型の間には同型はない。
+\end{corollary}
+\begin{proof}
+$\gamma=0$の不適合枝を含め、実交換子の$\Lambda^2L_2$成分の零・非零を尽くした。
+追加平方が$L_1$を指定するため、この区別は全同型で保存される。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_segre\_square\_internal.py}は、
+除外境界、全階数式、全候補の巡回性、全PBW重なり、非零小行列式、全自己同型成分を検証する。
+七孤立型と各族の一点では双対積も直接検証した。
+同じ十六候補中、既解決の共有型$U=dV+k(ab)$を除く十四候補と、階数5の層は残る。
+独立監査・新規性調査・全体分類は未完了である。

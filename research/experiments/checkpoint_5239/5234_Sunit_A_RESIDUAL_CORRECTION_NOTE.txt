@@ -1,0 +1,10 @@
+The failed A-necessity exploration used the WRONG target:
+old T2=A-2Hy+4H^2+2D, which becomes A-2Hy+4H^2-2HC under D=-HC.
+The desired residual is A-2H(y-2H-C)=A-2Hy+4H^2+2HC.
+The initial GF target2 was correct and its NF was -2(HC+D), but the subsequent target incorrectly dropped the additional 4HC when adding 2(HC+D).
+Exact source identity: 3Q3-2Q12+(3/2)Q13 = desired_residual + 2(D+HC).
+This immediately proves the desired relation once formal734 DHC is applied.
+The failed bounded spans / QQ lifts (5195/5196,5197 second target,5203/5206/5208 D,5215/5217/5219,5222/5223/5224,5231) do NOT establish an obstruction to the desired relation. They tested a different expression. All failure logs are preserved rather than erased.
+5233 shifted unit used the CORRECT A=E+2H(y-2H-C), so it found in0.124552s the trivial 33-source unit identity 3tQ3-2tQ12+(3/2)tQ13-(tE-1)=1. Independent full QQ source check gives the shorter 3Q identity directly; no CAS is required for replay.
+Formal734 is UNAFFECTED: its hypothesis A=2H(y-2H-C) and its fresh 1418-term AD cubic identity, odd-recovery minors, Laurent Q1 identity are all correct and used the desired A substitution. Formal734 deliberately did NOT assert global A necessity. The 3306-term DHC identity is also correct and independently replayed.
+New child735 removes the explicit hypothesis using the exact 3Q identity, leaving immutable734 parents untouched. Full Sunit original-candidate exhaustion and AS4 classification remain OPEN.

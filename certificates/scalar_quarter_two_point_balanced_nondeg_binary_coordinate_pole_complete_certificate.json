@@ -1,0 +1,435 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE closed binary projection fibers M=T\u00b2\u22124T+9=0: exactly12 normalized P-unit rank6 scalar-cyclic tops per fixed t, ALL AS4/HS4, TWO full isomorphism classes per sign, full gradedAutGm. Not global classification.",
+  "representative_parameter": "T=2+i sqrt5, t=(sqrt10+i sqrt2)/2; other roots by QQ(i)-conjugation and tflip",
+  "field": "QQ(i,sqrt2,sqrt5),degree8; auxiliary quadratic etale algebra",
+  "normalized_closed_candidates": 12,
+  "AS_classes_per_fixed_t_and_sign": 2,
+  "full_graded_Aut": "Gm",
+  "full_elliptic_invariants": [
+    "T=2\u00b1i\u221a5, Y=\u00b1(6\u22133i\u221a5)"
+  ],
+  "cases": [
+    {
+      "case": "eta_positive",
+      "status": "PASS",
+      "eta_sign": 1,
+      "normalized_closed_candidates": 6,
+      "finite_filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "36": [
+            22,
+            3,
+            36
+          ],
+          "22": [
+            8,
+            1,
+            31
+          ],
+          "31": [
+            15,
+            4,
+            23
+          ],
+          "23": [
+            13,
+            0,
+            25
+          ],
+          "25": [
+            8,
+            5,
+            22
+          ],
+          "8": [
+            1,
+            2,
+            13
+          ],
+          "13": [
+            2,
+            3,
+            10
+          ],
+          "10": [
+            1,
+            4,
+            15
+          ],
+          "15": [
+            2,
+            5,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            0,
+            0,
+            1
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "36": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ],
+          "22": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "31": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "23": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "25": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "13": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "1": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            1
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "verified_nonzero_numberfield_pivot_norms": 197,
+      "original_A_necessary_identities": 3,
+      "D_by_full_J": true,
+      "residual_rank": 9,
+      "original_cubic_seed_border_Pfaffians": 15,
+      "original_cubic_seed_GL_coefficients": 256,
+      "cubic_P_unit_all_roots": true,
+      "embedding_for_pivots_only": [
+        40241,
+        10311,
+        16453,
+        14179,
+        40943,
+        7220
+      ]
+    },
+    {
+      "case": "eta_negative",
+      "status": "PASS",
+      "eta_sign": -1,
+      "normalized_closed_candidates": 6,
+      "finite_filtration": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "colon_table": {
+          "36": [
+            22,
+            3,
+            36
+          ],
+          "22": [
+            8,
+            1,
+            31
+          ],
+          "31": [
+            15,
+            4,
+            23
+          ],
+          "23": [
+            13,
+            0,
+            25
+          ],
+          "25": [
+            8,
+            5,
+            22
+          ],
+          "8": [
+            1,
+            2,
+            13
+          ],
+          "13": [
+            2,
+            3,
+            10
+          ],
+          "10": [
+            1,
+            4,
+            15
+          ],
+          "15": [
+            2,
+            5,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "1": [
+            0,
+            0,
+            1
+          ]
+        },
+        "ideal_dimensions": {
+          "0": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "36": [
+            0,
+            4,
+            6,
+            4,
+            1
+          ],
+          "22": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "31": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "23": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "25": [
+            0,
+            3,
+            6,
+            4,
+            1
+          ],
+          "8": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "13": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "10": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "15": [
+            0,
+            2,
+            5,
+            4,
+            1
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "1": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ]
+        },
+        "basis_words": {
+          "0": [
+            0
+          ],
+          "1": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "2": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "4": [
+            1
+          ]
+        },
+        "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+      },
+      "verified_nonzero_numberfield_pivot_norms": 197,
+      "original_A_necessary_identities": 3,
+      "D_by_full_J": true,
+      "residual_rank": 9,
+      "original_cubic_seed_border_Pfaffians": 15,
+      "original_cubic_seed_GL_coefficients": 256,
+      "cubic_P_unit_all_roots": true,
+      "embedding_for_pivots_only": [
+        40241,
+        10311,
+        16453,
+        14179,
+        40943,
+        302
+      ]
+    }
+  ],
+  "point_input_sha256": "0ac3dfa95bc6d4a5b2f6ac00a9e67f32afa1c136ab39ed95d11fe13d02de365d",
+  "AS_recognition": "Actual scalar-cyclic apolar finite Koszul filtration => E quadratic=A! => original A AS4/HS4. No finite Hilbert shortcut.",
+  "coordinate_pole_resolution": "Literal exact closed point coordinates independently satisfy all actual tensor/edge/colon identities; construction by finite Laurent jets is not used as a proof premise.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "input_dependencies": {
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_family.json": "b1be4f1f4193fd2c5557d54c655eeda0df9b65e496d257ce152cd04327e2954e",
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_complete.json.gz": "6789f8da2e586995418366c02ed85de8f52511680f2a97fec523b3c265517f88",
+    "scalar_quarter_two_point_balanced_nondeg_binary_generic_koszul_open.json.gz": "41851ed5468b14ab3f4005af1fc95fd9356ed394c7636ffce4dae78f4eabb490",
+    "scalar_quarter_two_point_balanced_nondeg_binary_coordinate_pole_points.json.gz": "0ac3dfa95bc6d4a5b2f6ac00a9e67f32afa1c136ab39ed95d11fe13d02de365d"
+  },
+  "limitations": [
+    "Other exceptional closed binary parameters, general xa\u00b2+yac corrections and global coverage/audits remain open.",
+    "Only graded automorphism groups."
+  ],
+  "elapsed_seconds": 31.81862463100697
+}

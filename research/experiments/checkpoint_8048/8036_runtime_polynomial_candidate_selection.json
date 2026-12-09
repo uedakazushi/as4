@@ -1,0 +1,24 @@
+{
+  "status": "RUNTIME_CANDIDATE_SELECTION_UPDATED_BEFORE_PARENT_RECONSTRUCTION_COMPLETES_OR_ANY_PREVIEW_OR_P",
+  "utc": "2026-11-07T00:25:01.522691+00:00",
+  "worker": "work/8032_run_current_known_unit_multi_source_cycle.py",
+  "runtime_manifest": "work/8030_unit7_candidate_scalars.json",
+  "old_seven_QQ_manifest_backup": "work/8036_original_QQ_unit7_candidate_scalars.json",
+  "old_manifest_sha256": "74968aa92113a67c7a919aa92bdcdc9977c4fd12cdcfebabe890c789dfcdab91",
+  "new_manifest_sha256": "8447ddad26d4fa55b07e20eaffa9dcc6d1e1daa2f0387e3023c7a86c4e70765e",
+  "new_polynomial_manifest": "work/8035_unit7_polynomial_candidate_scalars.json",
+  "independent_certificate": "work/8035_polynomial_weight_independent_certificate.json",
+  "selected_candidates": 7,
+  "source_support": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "input_raw_sha256": "b870d483367d490d780a52e9564f27ab23c28a0286445210604cf5939f9d651d",
+  "reason": "Degree2 polynomial weights yield six 3-source and one 4-source candidates on exactly the current verified input. All source identities independently checked, nonunit-donor toy passes actual native P/V/actual-delete-W and full original R circuit. Only known-unit anchor inverted. Worker P/V/W are unchanged and final actual coefficients are still independently verified.",
+  "matrix_operation_applied": false
+}

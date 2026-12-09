@@ -1,0 +1,47 @@
+\subsection{全水平階数の半単純混合星型における非零等方境界の全排除}
+\label{subsec:scalar-minus-two-mixed-star-isotropic-empty}
+
+$B=I,c\ne0$ の六階数表示で $m\ne0$, $m^{\mathsf T}m=0$ とする。
+全てのこのような候補は元代数の五次元数が $59$ 以上となり、
+所定値 $56$ と一致しない。
+
+前節と同じスカラーで $c=1$ とし、直交変換で $m=(1,i,0)^{\mathsf T}$ とする。
+$e=(0,0,1)^{\mathsf T}$ とおけば $m^\perp=\langle m,e\rangle$ である。
+$\alpha=-1$, $K=L^{\mathsf T}$、
+$iK=me^{\mathsf T}-em^{\mathsf T}$ であり、$A$ は $m$ を消す対称行列なので
+\[
+ A=u mm^{\mathsf T}+s(me^{\mathsf T}+em^{\mathsf T})+t ee^{\mathsf T}
+\]
+と書ける。$A+iK$ の階数一は $ut=s^2-1$ と同値で、これは既約曲面である。
+$e\mapsto e+\beta m$ は $m$ を固定する行列式一の直交変換に延びる。
+実際、$m$ と相補な等方ベクトル $n$ を $mn=1$, $en=0$ として
+$n\mapsto n-\beta e-\beta^2m/2$ と取ればよい。
+従って稠密開部 $t\ne0$ の全代表は $s=0$ として
+\[
+                A=t ee^{\mathsf T}-t^{-1}mm^{\mathsf T}
+\]
+に取れる。
+
+この一径数表示の元代数を $\mathbb Q(i)(t)$ 上で計算する。
+元の四生成元を $v,x,y,z$ とし、$v,x+iy,iz,(x-iy)/2$ の基底に取れば
+各関係行の一定スカラー倍が $\mathbb Q(t)$ に属する。
+次数 $n-1$ までの商の基底と右から一文字を掛けた像を既知として、
+$A_{n-2}\otimes R$ を $A_{n-1}\otimes V$ へ写す。この行列の余核が正確に $A_n$ である。
+各段で有理関数体上の行消去を行うと
+\[
+ \begin{array}{c|rrrr}
+ n&2&3&4&5\\\hline
+ \dim(A_{n-1}\otimes V)&16&40&80&140\\
+ \text{延長関係の階数}&6&20&45&81\\
+ \dim A_n&10&20&35&59
+ \end{array}
+\]
+となる。\path{code/verify_scalar_minus_two_mixed_star_isotropic.py} は
+元の十列の全二次空間、一径数基底変換、各段の商写像を厳密に検証する。
+元の五次の全関係行列は曲面全体で多項式係数をもつ。
+従って一般点の階数は全閉点の階数の上界であり、$t=0$ の二直線を含む
+曲面全体で $\dim A_5\ge59$ が得られる。
+
+以上によって、二交換子、混合階数三、半単純 $1+3$ の AS 存在判定は全ての閉点で定まる。
+$Q\otimes Q$ 係数が零なら \ref{subsec:scalar-minus-two-mixed-star-zero-square}節、
+非零なら水平形式の階数二の全六階数点と、階数三で $m$ が非等方の六階数点がちょうど正則である。

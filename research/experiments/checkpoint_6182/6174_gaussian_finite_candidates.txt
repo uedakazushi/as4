@@ -1,0 +1,6 @@
+PASS_GAUSSIAN_NATIVE_GB infinity_h3_zero G 4 reduced 4 pairs 6 seconds 0.16913002399087418
+Traceback (most recent call last):
+  File "/workspace/as4/work/6174_gaussian_finite_candidates.py", line 65, in <module>
+    ex=next((max(g)for g in IG if max(g)[j]>0 and sum(max(g))==max(g)[j]),None);assert ex is not None,('NO_INFINITY_NILPOTENCE',j);pure.append(ex[j])
+                                                                                       ^^^^^^^^^^^^^^
+AssertionError: ('NO_INFINITY_NILPOTENCE', 2)

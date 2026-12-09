@@ -1,0 +1,23 @@
+\clearpage
+\section{有限一点支持の全平面ネット層の排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-plane-net-stratum-complete}
+中山自己同型が $\pm\mathrm iI$、実交換子次元が一、対称射影 $U$ の基点集合が
+有限一点である目標 AS 正則代数を考える。
+その点を通る任意の平面の方程式 $a$ に対し
+\[
+ \dim(U\cap aV)\le1,\qquad \dim(U|_{a=0})\ge4
+\]
+である。従って、ある支持平面で制限次元三の二次式ネットを持つ層は全て空である。
+\end{theorem}
+\begin{proof}
+平面制限の基点集合は元の基点集合と平面の集合論的交差なので、同じ一点である。
+制限が三次元なら、定理~\ref{thm:scalar-quarter-one-point-plane-nets} により
+$F,C,D_0,D_1,R_0,R_1$ の正確に六種類で尽くされる。
+これらの四変数への全持ち上げは、それぞれの全排除定理で排除済みである。
+特に $R_0,R_1$ は定理~\ref{thm:scalar-quarter-one-point-ramified-net-complete}、
+\ref{thm:scalar-quarter-one-point-cubic-net-complete} による。
+制限次元二以下も定理~\ref{thm:scalar-quarter-one-point-plane-pencil-excluded} により排除済みである。
+従って制限次元は四以上であり、$\dim U=5$ と制限写像の核 $U\cap aV$ から不等式が従う。
+\end{proof}
+これは有限一点支持の全体排除ではない。
+全ての支持平面で制限次元が四または五となる層、独立監査、新規性と全体分類は残る。

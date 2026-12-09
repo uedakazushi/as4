@@ -1,0 +1,315 @@
+{
+  "status": "PASS",
+  "scope": "Finite identities for the exact 2011/1111/0211 resonance stratum with a nontrivial 2x2 Jordan block only.",
+  "ring": "Q[a^+-1,b^+-1,A,B,C,D,E,F]; regular chart Q[a^+-1,b^+-1,d^+-1,h,j].",
+  "candidate_dimension": 6,
+  "cyclic_equation": "verified for all six coefficients",
+  "blocks": [
+    {
+      "rows": [
+        11,
+        14
+      ],
+      "columns": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "matrix": [
+        [
+          "(4*E - F)/4",
+          "F",
+          "-F",
+          "0"
+        ],
+        [
+          "-(4*A - B)/(4*a**2*b)",
+          "-B/(a**2*b)",
+          "B/(a**2*b)",
+          "0"
+        ]
+      ]
+    },
+    {
+      "rows": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "columns": [
+        11,
+        14
+      ],
+      "matrix": [
+        [
+          "a**2*(4*E - F)/4",
+          "-(4*A - B)/(4*b)"
+        ],
+        [
+          "F*a**2",
+          "-B/b"
+        ],
+        [
+          "-F*a**2",
+          "B/b"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "rows": [
+        3,
+        7,
+        12,
+        13
+      ],
+      "columns": [
+        2,
+        6,
+        8,
+        9
+      ],
+      "matrix": [
+        [
+          "-(2*C - D)/(2*b)",
+          "-D/b",
+          "(4*A + 3*B)/(4*a*b)",
+          "-B/(a*b)"
+        ],
+        [
+          "D/b",
+          "0",
+          "B/(a*b)",
+          "0"
+        ],
+        [
+          "-(4*E - F)/(4*b)",
+          "-F/b",
+          "(2*C + D)/(2*a*b)",
+          "-D/(a*b)"
+        ],
+        [
+          "F/b",
+          "0",
+          "D/(a*b)",
+          "0"
+        ]
+      ]
+    },
+    {
+      "rows": [
+        2,
+        6,
+        8,
+        9
+      ],
+      "columns": [
+        3,
+        7,
+        12,
+        13
+      ],
+      "matrix": [
+        [
+          "-a*(2*C + D)/2",
+          "D*a",
+          "-a*(4*E + 3*F)/4",
+          "F*a"
+        ],
+        [
+          "-D*a",
+          "0",
+          "-F*a",
+          "0"
+        ],
+        [
+          "(4*A - B)/4",
+          "B",
+          "(2*C - D)/2",
+          "D"
+        ],
+        [
+          "-B",
+          "0",
+          "-D",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "rank_equations": [
+    "A*F=B*E",
+    "B*F=D^2"
+  ],
+  "nonzero_chart": {
+    "A": "h",
+    "B": "1",
+    "C": "j",
+    "D": "d",
+    "E": "d**2*h",
+    "F": "d**2"
+  },
+  "boundary_quotients": [
+    {
+      "face": "B nonzero, F=0",
+      "kill": "x1",
+      "forbidden_pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "free_degree_four_words": [
+        [
+          1,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "face": "B=0, F nonzero",
+      "kill": "x1",
+      "forbidden_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "free_degree_four_words": [
+        [
+          1,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          3,
+          3,
+          2
+        ]
+      ]
+    }
+  ],
+  "both_B_F_zero": "U quotient has at most x1^2 relation; exponential growth",
+  "PBW_overlaps": {
+    "(2, 1, 0)": "zero",
+    "(3, 1, 0)": "zero",
+    "(3, 2, 0)": "zero",
+    "(3, 2, 1)": "zero"
+  },
+  "all_three_relation_memberships": "zero",
+  "flattening_minors": {
+    "1": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        6,
+        7,
+        11,
+        27
+      ],
+      "determinant": "a**4*d**6/b"
+    },
+    "2": {
+      "rows": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        11
+      ],
+      "columns": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        11
+      ],
+      "determinant": "-a**4*d**8/b**2"
+    },
+    "3": {
+      "rows": [
+        6,
+        7,
+        11,
+        27
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "determinant": "a**4*d**6/b"
+    }
+  },
+  "minor_note": "Sample h=1/4 chooses indices only; displayed Laurent monomials prove all h,j.",
+  "swap": "(a,b,h,j,d)->(a,1/(a^2*b),h,-j/(a*d^2),1/(a*d))",
+  "swap_tensor_scalar": "-d^2/b",
+  "centralizer_sufficiency": "all six relations preserved symbolically",
+  "exact_spectral_example": {
+    "eigenvalues": [
+      "2",
+      "2",
+      "3",
+      "1/12"
+    ],
+    "resonances": [
+      [
+        0,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "remaining": "Separate-reader audit, novelty, semisimple repeated stratum and global coverage."
+}

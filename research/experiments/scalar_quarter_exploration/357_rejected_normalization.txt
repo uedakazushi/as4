@@ -1,0 +1,7 @@
+2026-10-28: rejected exploratory normalization, not a theorem.
+For D0=<c²,d²,bc>, the flag W=<b,d> is NOT preserved by b->b+Xc.
+It sends ab to ab+Xac, and ac does not lie in <ab,ad> for X!=0.
+Thus the early fourteen/sixteen-model proposed covers in work/cy0_357_bd_models.py and work/cy0_357_transform.py are invalid as covers of this fixed flag, even though their individual computed kernels remain exact on their minor charts.
+Do not promote these restricted model computations to an all-graph result.
+The corrected 357v2 uses only c->c-u a/2 (which preserves ab,ad) and diagonal transformations; its nineteen-model torus cover keeps both x and y when t!=0. The candidate b->b+Xc was rejected by exact relation-space equality, before any 357 theorem was integrated.
+The multivariate determinant factorization with Gaussian coefficients also stalled; rect_minor chooses sparse unit pivots and ordered_det normalizes a common Gaussian scalar before factoring a real polynomial. Neither computational stall is a mathematical obstruction.

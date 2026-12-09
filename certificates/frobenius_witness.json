@@ -1,0 +1,1124 @@
+{
+  "schema": "as4-frobenius-witness-v1",
+  "version": "1.0",
+  "date": "2026-11-07",
+  "source": {
+    "repository": "https://github.com/uedakazushi/as4",
+    "commit": "8179b63253534d9bd80bb05e00447ebd1de2b05a",
+    "path": "research/proofs/FROBENIUS_NONKOSZUL_Q212.tex",
+    "sha256": "b44fb2fd4106eb1dcf951e71f803889cec5896cb85b428e8da6da3414926baa7"
+  },
+  "claims": {
+    "nonkoszul_frobenius_characteristic": "not 2",
+    "exact_tor_dimension_characteristic": "0",
+    "priority": "not established by this audit"
+  },
+  "alphabet": [
+    "X",
+    "Y",
+    "Z",
+    "T"
+  ],
+  "order": "degree lexicographic, X > Y > Z > T",
+  "defining_relations": [
+    {
+      "XX": 1
+    },
+    {
+      "TT": 1
+    },
+    {
+      "ZT": 1
+    },
+    {
+      "TZ": 1
+    },
+    {
+      "XY": 1,
+      "YX": 1
+    },
+    {
+      "YZ": 1,
+      "ZY": 1
+    },
+    {
+      "XZ": 1,
+      "ZX": 1,
+      "YY": -1
+    },
+    {
+      "TY": 1,
+      "YT": -1
+    },
+    {
+      "TX": 1,
+      "XT": -1,
+      "YZ": 2
+    },
+    {
+      "ZZ": 2,
+      "XT": -2,
+      "TX": -2,
+      "YT": 1
+    }
+  ],
+  "rewrite_rules": {
+    "XX": {},
+    "TT": {},
+    "ZT": {},
+    "TZ": {},
+    "XY": {
+      "YX": "-1"
+    },
+    "YZ": {
+      "ZZ": "1/2",
+      "TX": "-1",
+      "TY": "1/4"
+    },
+    "XZ": {
+      "ZX": "-1",
+      "YY": "1"
+    },
+    "YT": {
+      "TY": "1"
+    },
+    "XT": {
+      "TX": "-1",
+      "ZZ": "1",
+      "TY": "1/2"
+    },
+    "ZY": {
+      "ZZ": "-1/2",
+      "TX": "1",
+      "TY": "-1/4"
+    },
+    "ZZZ": {
+      "TYY": "1"
+    },
+    "YYY": {
+      "ZZX": "1",
+      "TYX": "1/2"
+    }
+  },
+  "quadratic_rule_derivations": {
+    "XX": {
+      "0": "1"
+    },
+    "TT": {
+      "1": "1"
+    },
+    "ZT": {
+      "2": "1"
+    },
+    "TZ": {
+      "3": "1"
+    },
+    "XY": {
+      "4": "1"
+    },
+    "XZ": {
+      "6": "1"
+    },
+    "YT": {
+      "7": "-1"
+    },
+    "YZ": {
+      "7": "-1/4",
+      "8": "1/2",
+      "9": "-1/4"
+    },
+    "ZY": {
+      "5": "1",
+      "7": "1/4",
+      "8": "-1/2",
+      "9": "1/4"
+    },
+    "XT": {
+      "7": "-1/2",
+      "9": "-1/2"
+    }
+  },
+  "cubic_derivations": {
+    "ZZZ": "negative quadratic overlap obstruction at XZT",
+    "YYY": "quadratic overlap obstruction at XZY plus (ZZZ-TYY)/8"
+  },
+  "expected_overlap_count": 35,
+  "basis": {
+    "0": [
+      ""
+    ],
+    "1": [
+      "X",
+      "Y",
+      "Z",
+      "T"
+    ],
+    "2": [
+      "YX",
+      "YY",
+      "ZX",
+      "ZZ",
+      "TX",
+      "TY"
+    ],
+    "3": [
+      "YYX",
+      "ZZX",
+      "TYX",
+      "TYY"
+    ],
+    "4": [
+      "TYYX"
+    ],
+    "5": []
+  },
+  "trace_word": "TYYX",
+  "pairing_13": [
+    [
+      "0",
+      "0",
+      "0",
+      "-1"
+    ],
+    [
+      "0",
+      "-1/2",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "pairing_22": [
+    [
+      "0",
+      "0",
+      "0",
+      "-1/2",
+      "0",
+      "1"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "-1/2",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "expected_pairing_determinants": {
+    "13": "-1",
+    "22": "-1",
+    "31": "-1"
+  },
+  "bar_convention": "d[a1|...|an] = sum_i (-1)^(i-1) [a1|...|ai ai+1|...|an], i=1,...,n-1",
+  "witness_internal_degree": 5,
+  "witness_homological_degree": 4,
+  "cycle": [
+    {
+      "bar": [
+        "TX",
+        "X",
+        "Y",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TX",
+        "X",
+        "T",
+        "Y"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TX",
+        "X",
+        "T",
+        "Z"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TX",
+        "Y",
+        "X",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TX",
+        "Y",
+        "Z",
+        "Z"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TX",
+        "Y",
+        "T",
+        "X"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TX",
+        "Y",
+        "T",
+        "Y"
+      ],
+      "coefficient": 2
+    },
+    {
+      "bar": [
+        "TX",
+        "Y",
+        "T",
+        "Z"
+      ],
+      "coefficient": -5
+    },
+    {
+      "bar": [
+        "TX",
+        "Z",
+        "Y",
+        "Z"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TX",
+        "Z",
+        "Z",
+        "Y"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TX",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TX",
+        "Z",
+        "T",
+        "X"
+      ],
+      "coefficient": 8
+    },
+    {
+      "bar": [
+        "TX",
+        "Z",
+        "T",
+        "Y"
+      ],
+      "coefficient": -2
+    },
+    {
+      "bar": [
+        "TX",
+        "T",
+        "X",
+        "Y"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TX",
+        "T",
+        "X",
+        "Z"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TX",
+        "T",
+        "Y",
+        "X"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TX",
+        "T",
+        "Y",
+        "Y"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TX",
+        "T",
+        "Y",
+        "Z"
+      ],
+      "coefficient": 3
+    },
+    {
+      "bar": [
+        "TX",
+        "T",
+        "Z",
+        "X"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TX",
+        "T",
+        "Z",
+        "Y"
+      ],
+      "coefficient": 3
+    },
+    {
+      "bar": [
+        "TY",
+        "X",
+        "X",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TY",
+        "X",
+        "Z",
+        "Z"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TY",
+        "X",
+        "T",
+        "X"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TY",
+        "X",
+        "T",
+        "Y"
+      ],
+      "coefficient": 2
+    },
+    {
+      "bar": [
+        "TY",
+        "X",
+        "T",
+        "Z"
+      ],
+      "coefficient": -5
+    },
+    {
+      "bar": [
+        "TY",
+        "Y",
+        "Y",
+        "Z"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TY",
+        "Y",
+        "Z",
+        "Y"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TY",
+        "Y",
+        "Z",
+        "Z"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TY",
+        "Y",
+        "T",
+        "X"
+      ],
+      "coefficient": -8
+    },
+    {
+      "bar": [
+        "TY",
+        "Y",
+        "T",
+        "Y"
+      ],
+      "coefficient": 2
+    },
+    {
+      "bar": [
+        "TY",
+        "Z",
+        "X",
+        "Z"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TY",
+        "Z",
+        "Y",
+        "Y"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TY",
+        "Z",
+        "Y",
+        "Z"
+      ],
+      "coefficient": -6
+    },
+    {
+      "bar": [
+        "TY",
+        "Z",
+        "Z",
+        "X"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TY",
+        "Z",
+        "Z",
+        "Y"
+      ],
+      "coefficient": -6
+    },
+    {
+      "bar": [
+        "TY",
+        "T",
+        "X",
+        "X"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "TY",
+        "T",
+        "X",
+        "Y"
+      ],
+      "coefficient": 10
+    },
+    {
+      "bar": [
+        "TY",
+        "T",
+        "X",
+        "Z"
+      ],
+      "coefficient": 5
+    },
+    {
+      "bar": [
+        "TY",
+        "T",
+        "Y",
+        "X"
+      ],
+      "coefficient": 10
+    },
+    {
+      "bar": [
+        "TY",
+        "T",
+        "Y",
+        "Y"
+      ],
+      "coefficient": -5
+    },
+    {
+      "bar": [
+        "TY",
+        "T",
+        "Z",
+        "X"
+      ],
+      "coefficient": 5
+    }
+  ],
+  "cocycle": [
+    {
+      "bar": [
+        "X",
+        "X",
+        "TX",
+        "T"
+      ],
+      "coefficient": -2
+    },
+    {
+      "bar": [
+        "X",
+        "X",
+        "TY",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "X",
+        "Y",
+        "YY",
+        "T"
+      ],
+      "coefficient": -3
+    },
+    {
+      "bar": [
+        "X",
+        "Y",
+        "ZX",
+        "T"
+      ],
+      "coefficient": -2
+    },
+    {
+      "bar": [
+        "X",
+        "Z",
+        "YX",
+        "T"
+      ],
+      "coefficient": 2
+    },
+    {
+      "bar": [
+        "X",
+        "YX",
+        "Z",
+        "T"
+      ],
+      "coefficient": -1
+    },
+    {
+      "bar": [
+        "X",
+        "YX",
+        "T",
+        "T"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "X",
+        "YY",
+        "Y",
+        "T"
+      ],
+      "coefficient": -3
+    },
+    {
+      "bar": [
+        "X",
+        "ZX",
+        "Y",
+        "T"
+      ],
+      "coefficient": -2
+    },
+    {
+      "bar": [
+        "X",
+        "ZZ",
+        "Y",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "X",
+        "TX",
+        "X",
+        "T"
+      ],
+      "coefficient": 2
+    },
+    {
+      "bar": [
+        "Y",
+        "X",
+        "ZZ",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "Y",
+        "X",
+        "TX",
+        "T"
+      ],
+      "coefficient": -8
+    },
+    {
+      "bar": [
+        "Y",
+        "Y",
+        "YY",
+        "T"
+      ],
+      "coefficient": -14
+    },
+    {
+      "bar": [
+        "Y",
+        "Y",
+        "ZX",
+        "T"
+      ],
+      "coefficient": -8
+    },
+    {
+      "bar": [
+        "Y",
+        "Z",
+        "YX",
+        "T"
+      ],
+      "coefficient": 8
+    },
+    {
+      "bar": [
+        "Y",
+        "YX",
+        "Z",
+        "T"
+      ],
+      "coefficient": -6
+    },
+    {
+      "bar": [
+        "Y",
+        "YY",
+        "Y",
+        "T"
+      ],
+      "coefficient": -12
+    },
+    {
+      "bar": [
+        "Y",
+        "YY",
+        "Z",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "Y",
+        "ZX",
+        "Y",
+        "T"
+      ],
+      "coefficient": -8
+    },
+    {
+      "bar": [
+        "Y",
+        "TX",
+        "X",
+        "T"
+      ],
+      "coefficient": 8
+    },
+    {
+      "bar": [
+        "Z",
+        "Y",
+        "YY",
+        "T"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "Z",
+        "YX",
+        "Z",
+        "T"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "Z",
+        "YY",
+        "Y",
+        "T"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "T",
+        "X",
+        "X",
+        "TY"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "T",
+        "X",
+        "Y",
+        "YY"
+      ],
+      "coefficient": -1
+    },
+    {
+      "bar": [
+        "T",
+        "X",
+        "YX",
+        "Z"
+      ],
+      "coefficient": -1
+    },
+    {
+      "bar": [
+        "T",
+        "X",
+        "YX",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "T",
+        "X",
+        "YY",
+        "Y"
+      ],
+      "coefficient": -1
+    },
+    {
+      "bar": [
+        "T",
+        "X",
+        "ZZ",
+        "Y"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "T",
+        "Y",
+        "X",
+        "ZZ"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "T",
+        "Y",
+        "Y",
+        "YY"
+      ],
+      "coefficient": -2
+    },
+    {
+      "bar": [
+        "T",
+        "Y",
+        "YX",
+        "Z"
+      ],
+      "coefficient": -2
+    },
+    {
+      "bar": [
+        "T",
+        "Y",
+        "YY",
+        "Y"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "T",
+        "Y",
+        "YY",
+        "Z"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "T",
+        "Z",
+        "Y",
+        "YY"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "T",
+        "Z",
+        "YX",
+        "Z"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "T",
+        "Z",
+        "YY",
+        "Y"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "T",
+        "YX",
+        "X",
+        "T"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "T",
+        "YX",
+        "Z",
+        "Y"
+      ],
+      "coefficient": -2
+    },
+    {
+      "bar": [
+        "T",
+        "YY",
+        "Y",
+        "Y"
+      ],
+      "coefficient": -2
+    },
+    {
+      "bar": [
+        "T",
+        "YY",
+        "Y",
+        "Z"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "T",
+        "ZX",
+        "Y",
+        "Z"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "T",
+        "ZX",
+        "Z",
+        "Y"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "YX",
+        "X",
+        "T",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "YX",
+        "Z",
+        "Y",
+        "T"
+      ],
+      "coefficient": 2
+    },
+    {
+      "bar": [
+        "YY",
+        "Y",
+        "Y",
+        "T"
+      ],
+      "coefficient": 2
+    },
+    {
+      "bar": [
+        "YY",
+        "Y",
+        "Z",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "ZX",
+        "Y",
+        "Z",
+        "T"
+      ],
+      "coefficient": -4
+    },
+    {
+      "bar": [
+        "ZX",
+        "Z",
+        "Y",
+        "T"
+      ],
+      "coefficient": 4
+    },
+    {
+      "bar": [
+        "TX",
+        "X",
+        "X",
+        "T"
+      ],
+      "coefficient": 2
+    },
+    {
+      "bar": [
+        "TY",
+        "X",
+        "X",
+        "T"
+      ],
+      "coefficient": 8
+    }
+  ],
+  "expected_evaluation": -32,
+  "bar_dimensions": {
+    "2": 56,
+    "3": 624,
+    "4": 1536,
+    "5": 1024
+  },
+  "rational_bar_ranks": {
+    "2": 0,
+    "3": 56,
+    "4": 568,
+    "5": 966
+  },
+  "rational_tor_4_5_dimension": 2,
+  "references": [
+    {
+      "key": "BILN",
+      "url": "https://arxiv.org/html/2511.08390v1",
+      "location": "Question 2.12",
+      "checked": "2026-11-07",
+      "scope": "existence of a non-Koszul graded associative Frobenius algebra with Hilbert series (1+t)^4; Question 2.13 remains separate"
+    }
+  ]
+}

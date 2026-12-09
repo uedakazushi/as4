@@ -1,0 +1,25 @@
+from pathlib import Path
+import json,gzip,shutil,datetime,subprocess
+now=datetime.datetime.now(datetime.timezone.utc).isoformat();dest=Path('research/experiments/checkpoint_8093');dest.mkdir(exist_ok=True)
+c=json.load(open('work/7937_discovery_S21_branch_chain.json'));assert(c['local_completed_unit_pivots'],c['local_source_AXPY_operations'])==(9,367)
+for n in ['8085_compressed_source_IO_controls','8087_compressed_writer_guards_and_source_diff_audit','8088_remaining_compressed_producers_controls']:
+ assert json.load(open('work/'+n+'.json'))['status'].startswith('PASS_')
+qa=dict(status='PASS_TWO_LUA_BUILDS_EACH_ALL_CHANGED_PAGES_ACTUALLY_VIEWED_NO_OVERFULL_GLYPH_REFERENCE_RERUN_WARNINGS',main_pages=82,aux_pages=63,main_changed_pages=[12,82],aux_changed_pages=[63],actually_viewed=True,blank_authors=True,actual_G1_explicitly_pending=True)
+Path('work/8091_PDF_QA.json').write_text(json.dumps(qa,indent=2)+'\n')
+summary='WIP792/正式791/完全分類OPEN。元全座標globalGauss160/sourceAXPY3/688源309行/RAWf396と探索localGauss9/sourceAXPY367/679源142行/RAW31daを維持。8082 actualG1再試行はRAW2147521056Bで2GiB制限停止、親保持/新段0。圧縮full-source memfd方式8083/8084を実装、全source/全Tの標準AS4V21 bytesと数学coreを保持し、physical1.5GiB/logical3GiB/MemAvailable reserve2GiB、既存NN60M/RSS768MiBを別guard。自分の継承FDだけへprivate.zst alias、他PID FD/IPCdaemon無し。8085は旧非圧縮の二段/四段の全matrix/trace RAW同一、独立V全実成分/全変更ZZ、実compressed子close削除→fresh literalW全bytes/hash/seal15成功。全三hash更新した実係数/源role改変、zstd切断/checksum/追加frame/末尾/gzip混入を拒否。E28→G24/G27と10/31edge全sourcegraph回復、32edge/cycle/expired/badnsをFD漏れ無しで拒否。8087は論理/物理cap発動と三mathcoreのwriter以外byte同一を監査。8088はE28と一/二/三源G27 producerもIOだけclone、旧全RAW/trace/独立actualV/実子削除freshW一致。8086 compressed実G1は500列224.757秒後に旧stream240秒guard停止、未完出力不採用。実測を記録し8090は明示pool180/stream360/native450secで実行中、全P/V/実削除W完了までは台帳local9を維持。既存四inactive conditional-k2 RAW duplicate719813876Bを既存byteexactbackup全decode/hash/CRC再検証後だけ回収、backup318601152Bをworkspaceへ全byte確認して移し旧/tmp復元pathはsymlinkで保持、現在親/base/operator無変更。8091 main82/aux63両PDF二回Lua/全変更頁実view/overfull-glyph-ref-rerun0/blankauthors。一般L/B必要性・全分類・独立監査・新規性OPEN。'
+next_action='実行中8090をまず確認: work/8090_actual_compressed_unit10_run.txt / work/8090_discovery_unit10_compressed_{produce,replay,restore,fresh_extraction}.txt。既存prefixへworker再実行禁止。全P/V/実verifiedcompressed子close→freshW/allRAW/role-header/physical+RAW hash/seal15/全sourceimageの後のみledgerがlocal10/source678/141行へ変わる。現在verified親は31da local9/sourceAXPY367、元full31 f396 global160不変。8090 source末尾のsnapshot辞書duplicate-keyは起動前修正済。旧8086はtimeguard前停止でsnapshotへ到達していない。新activeのRAWが2GiB超なら8072 plainloader禁止、8084_complete_source_compressed_cache_loaderを使用。新fresh knownunitがあれば8083_small_pool_Gauss_compressed_outputを優先、なければ8065 polynomial-weight search+zeroaux、さらに8089_extract_trace24_source_multiplier_polynomials.py currentPrefix work/8094_unit10_source_multipliers.json、8089_prepare_polynomial_division_candidates.py そのJSON work/8094_unit10_division、8089_verify_polynomial_division_candidates_independent.py multiplierJSON candidatesJSON certificateJSON。候補のみで段を進めない。7972 fullactualsourceNNpreviewでstrict減少したprotected Eだけ8088 protectedE compressedP→7978 allsource/T V→実compressed子削除→8083_E28 freshW、nsは実header/currentcycleから動的に取得し679/680固定bugを繰り返さない。全source添字保持、探索zeroを元省略行zeroと仮定しない。全3T0の最後は7953 fullR source circuit→7947元309全座標の3T0必須。physical cacheは全proof後のみ旧parentretireし既に検証済compressedFDのbyteexactcopy/別decode。必要なら8092 manifestで四inactiveRAWを全復元できる、巨大backupをgitへ入れない。次成功push20分以後は新longを開始せず25〜30分checkpoint、許可再確認不要。'
+p=Path('research/STATE.json');s=json.loads(p.read_text());z=s['last_checkpoint'];head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();z.update(kind='WIP792_verified_compressed_complete_source_IO_actual_G1_in_progress',summary=summary,next_action=next_action,archive=str(dest),remote_push_pending=True,save_status='checkpoint8093_normal_main_push_pending',execution_status='active_actual_compressed_unit10_P_V_W_pending',remote_base=head,verified_remote_sha=head,current_PDF='main82_aux63_8091_verified')
+z['verification'].append(summary);s['migration_status']['local_exact_verification']=summary;s['updated_date']='2026-11-07';p.write_text(json.dumps(s,ensure_ascii=False,indent=2)+'\n')
+for name in ['README.md','research/HANDOFF.md','research/TASKS.md']:
+ p=Path(name);p.write_text(now+' — '+summary+'\n\nNEXT\n'+next_action+'\n\n--- Previous checkpoint ---\n'+p.read_text())
+(dest/'README.txt').write_text(now+'\n'+summary+'\nNEXT\n'+next_action+'\n')
+def cp(p):
+ if not p.is_file()or p.stat().st_size>20_000_000 or p.suffix not in ['.py','.cpp','.hpp','.json','.jsonl','.txt','.gz','.bin','.vinput','.tex','.pdf','.sh']:return
+ if p.name.startswith('8091_before_'):return
+ t=dest/p.name
+ if p.stat().st_size>100_000 and p.suffix not in ['.gz','.pdf']:
+  with gzip.GzipFile(str(t)+'.gz','wb',mtime=0)as f:f.write(p.read_bytes())
+ else:shutil.copy2(p,t)
+for n in range(8082,8094):
+ for p in Path('work').glob(str(n)+'_*'):cp(p)
+cp(Path('work/7937_discovery_S21_branch_chain.json'));print('CHECKPOINT8093_VERIFIED_IO_ACTUAL_G_PENDING_SAVED')

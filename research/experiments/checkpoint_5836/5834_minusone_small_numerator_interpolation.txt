@@ -1,0 +1,6 @@
+NUMERATOR_INTERPOLATION_SETUP msmall Ddegree 43 nodes 53 sec 0.06130030899657868
+Traceback (most recent call last):
+  File "/workspace/as4/work/5743_integer_numerator_reconstruction.py", line 23, in <module>
+    q=fmpq_poly(pol)/fmpq(common*vden);assert all(q(d['tau'])==fmpq(d['Y'][i][j])*Di(d['tau'])for d in held),('HELDOUT_FAIL',i,j,q.degree(),n);maxdeg=max(maxdeg,q.degree());row.append(list(map(str,q.coeffs())))
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('HELDOUT_FAIL', 7, 0, 52, 53)

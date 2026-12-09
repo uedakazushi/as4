@@ -1,0 +1,70 @@
+{
+  "status": "BIVARIATE_JET_DISCOVERY_ONLY",
+  "plane_data": [
+    {
+      "index": 0,
+      "coefficients": [
+        "-x/y",
+        "0",
+        "x/y"
+      ]
+    },
+    {
+      "index": 1,
+      "coefficients": [
+        "1",
+        "2/y",
+        "-2"
+      ]
+    },
+    {
+      "index": 2,
+      "coefficients": [
+        "1/y",
+        "y**(-2)",
+        "-1/y"
+      ]
+    },
+    {
+      "index": 3,
+      "coefficients": [
+        "-1/y**2",
+        "-1/y**3",
+        "y**(-2)"
+      ]
+    },
+    {
+      "index": 4,
+      "coefficients": [
+        "1/2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "index": 5,
+      "coefficients": [
+        "(x*y - 1)/y",
+        "(x*y - 1)/y**2",
+        "1/y"
+      ]
+    },
+    {
+      "index": 6,
+      "coefficients": [
+        "1/y",
+        "y**(-2)",
+        "(x*y - 1)/y"
+      ]
+    },
+    {
+      "index": 7,
+      "coefficients": [
+        "y",
+        "2",
+        "0"
+      ]
+    }
+  ],
+  "seconds": 0.2814799280022271
+}

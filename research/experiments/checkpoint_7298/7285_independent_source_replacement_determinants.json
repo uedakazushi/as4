@@ -1,0 +1,30 @@
+{
+  "status": "PASS_INDEPENDENT_SYMPY_UNIMODULAR_SOURCE_REPLACEMENT_MATRICES_AND_ACTUAL_UNIT_ROW_NONUNIT_DETERMINANT_SPECIAL_FIBER_SPAN_LOSS",
+  "positive_controls": [
+    {
+      "fixture": "unit_product",
+      "determinant": "-1/((k - 1)*(k + 1))",
+      "determinant_independently_known_R15_unit": true,
+      "explicit_inverse_matrix_has_only_declared_unit_denominators": true
+    },
+    {
+      "fixture": "nonunit_other",
+      "determinant": "1",
+      "determinant_independently_known_R15_unit": true,
+      "explicit_inverse_matrix_has_only_declared_unit_denominators": true
+    }
+  ],
+  "counterexample": {
+    "original_columns": "Matrix([[1, 1], [k + 7, tau + 9]])",
+    "replacement": "Matrix([[k + tau, 0], [-k - tau + 1, 1]])",
+    "point": {
+      "k": 5,
+      "tau": -5
+    },
+    "all15_units_nonzero": true,
+    "pivot_row_value": 1,
+    "original_span_rank": 2,
+    "replacement_span_rank": 1
+  },
+  "scope": "General exact coefficient-ring/source-span controls, no new ASclassification claim."
+}

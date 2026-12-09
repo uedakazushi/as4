@@ -1,0 +1,44 @@
+{
+  "status": "PASS_INDEPENDENT_ACTUAL_SOURCE_TARGET_FIRST_JET_SAMPLES_BY_DUAL_NUMBER_ARITHMETIC_AND_SECOND_PRIME_RANK_PATTERN_DIAGNOSTIC_ONLY",
+  "input": "work/6985_combined_row_projection_one_unit_prefix_factorized.bin.gz",
+  "input_compressed_sha256": "2e6dd94a39e2a3849387ab2d2426d6902e594186324144542a188ee0ac344200",
+  "samples_checked": [
+    {
+      "name": "k3_tau3",
+      "key": 55,
+      "word_row": 34,
+      "value_and_both_derivatives_match": true
+    },
+    {
+      "name": "k5_tau7",
+      "key": 55,
+      "word_row": 34,
+      "value_and_both_derivatives_match": true
+    },
+    {
+      "name": "k3_tau3",
+      "key": 6000,
+      "word_row": 34,
+      "value_and_both_derivatives_match": true
+    },
+    {
+      "name": "k5_tau7",
+      "key": 6000,
+      "word_row": 34,
+      "value_and_both_derivatives_match": true
+    }
+  ],
+  "all_four_actual_values_and_eight_derivatives_match": true,
+  "second_prime_point_and_jet_rank_pattern_matches_first_prime": true,
+  "gzip_integrity_to_EOF_verified": true,
+  "actual_integer_coefficient_plus_one_rejected_by_fixed_sample_certificate": {
+    "key": 55,
+    "word_row": 34,
+    "parameter_exponent_packed": 2059,
+    "original_integer_coefficient": "1036506570942212116680960",
+    "changed_integer_coefficient": "1036506570942212116680961",
+    "value_delta": 227093221
+  },
+  "seconds": 16.368613047001418,
+  "scope": "Independent actual sampled jet implementation check and two-prime finite rank diagnostics only. No char0 rank upper bound, uniform membership/nonmembership, AS exclusion or classification result."
+}

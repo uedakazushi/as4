@@ -1,0 +1,166 @@
+{
+  "status": "FINITE_THREE_ROW_SYZYGY_CANDIDATES_ONLY_NOT_CHAR0_IDENTITIES",
+  "prime": 1000000007,
+  "kappa": 3,
+  "tau": 3,
+  "input_finite_matrix": "work/6805_thirteen_unit_redundant_row_candidates_finite_matrix.json.gz",
+  "certified_pair_rows_removed": [
+    268435474,
+    268500994,
+    269484034,
+    4831838209,
+    17596481011714
+  ],
+  "remaining_rows": 343,
+  "fingerprint_dimension": 4,
+  "deterministic_xorshift_seed": "0x7138AF25",
+  "projected_degenerate_pairs": 0,
+  "projected_candidate_lines": 7,
+  "full_finite_augmented_row_lines": [
+    [
+      34,
+      268435489,
+      536870944
+    ],
+    [
+      4294967314,
+      4563402769,
+      4831838224
+    ],
+    [
+      4294971394,
+      73014444034,
+      73014448129,
+      73014452224
+    ],
+    [
+      4848615424,
+      73047998464,
+      73299656704
+    ],
+    [
+      8589934594,
+      8858370049,
+      9126805504
+    ],
+    [
+      73014444034,
+      73282879489,
+      73551314944
+    ],
+    [
+      73014452224,
+      73031225344,
+      73047998464
+    ]
+  ],
+  "full_finite_triples": [
+    {
+      "rows": [
+        34,
+        268435489,
+        536870944
+      ],
+      "anchor_source_keys": [
+        55,
+        158
+      ],
+      "finite_alpha": 1000000003,
+      "finite_beta": 2
+    },
+    {
+      "rows": [
+        4294967314,
+        4563402769,
+        4831838224
+      ],
+      "anchor_source_keys": [
+        55,
+        158
+      ],
+      "finite_alpha": 1000000003,
+      "finite_beta": 2
+    },
+    {
+      "rows": [
+        4294971394,
+        73014444034,
+        73014448129
+      ],
+      "anchor_source_keys": [
+        55,
+        223
+      ],
+      "finite_alpha": 17241379,
+      "finite_beta": 94827587
+    },
+    {
+      "rows": [
+        4294971394,
+        73014444034,
+        73014452224
+      ],
+      "anchor_source_keys": [
+        55,
+        223
+      ],
+      "finite_alpha": 637931039,
+      "finite_beta": 508620693
+    },
+    {
+      "rows": [
+        4848615424,
+        73047998464,
+        73299656704
+      ],
+      "anchor_source_keys": [
+        55,
+        223
+      ],
+      "finite_alpha": 300000002,
+      "finite_beta": 200000002
+    },
+    {
+      "rows": [
+        8589934594,
+        8858370049,
+        9126805504
+      ],
+      "anchor_source_keys": [
+        55,
+        223
+      ],
+      "finite_alpha": 1000000003,
+      "finite_beta": 2
+    },
+    {
+      "rows": [
+        73014444034,
+        73282879489,
+        73551314944
+      ],
+      "anchor_source_keys": [
+        55,
+        223
+      ],
+      "finite_alpha": 1000000003,
+      "finite_beta": 2
+    },
+    {
+      "rows": [
+        73014452224,
+        73031225344,
+        73047998464
+      ],
+      "anchor_source_keys": [
+        55,
+        223
+      ],
+      "finite_alpha": 1000000003,
+      "finite_beta": 1000000005
+    }
+  ],
+  "rejected_projected_rows": 0,
+  "seconds": 0.40327887298190035,
+  "scope": "Source-only anchor minors and all augmented finite entries checked; actual rational polynomial syzygies/unit coefficients/negatives must still be verified before row deletion."
+}

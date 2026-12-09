@@ -1,0 +1,355 @@
+{
+  "status": "PASS_FRESH_ORIGINAL_SOURCES_TWO_BIVARIATE_FIVE_MARKER_ALL70_INTEGER_FRAMES_AND_TWO_ACTUAL_NEGATIVES_CONDITIONAL_ONLY",
+  "fresh_original_source_replay": {
+    "status": "PASS_CONDITIONAL_GENERIC_DOUBLE_THREE_ADDITIONAL_LINEAR_FOUR_POINT_SET_NON_AS",
+    "scope": "Geometric generic double-root first-I coefficients x=r\u00b2+2/r,y=2r+r^-2,t=T over char0 algebraic closure, k=r\u00b3,tau=T\u00b2. Original Punit rank6 candidates satisfying the EXPLICIT ADDITIONAL THREE LINEARS A0,A1,A2 are exactly four geometric points AS A SET, all in the simple-marker plane and NON-AS by768. Both Nakayama signs. Additional linear necessity is NOT proved.",
+    "additional_three_linear_forms_assumed": true,
+    "their_necessity_for_original_candidates_proved": false,
+    "fresh_original_N_C_and_six_space_reconstructed": true,
+    "quadric_rank_one_marker_K_and_all_five_lifts_verified": true,
+    "pencil_cofactor_kernel_is_Pzero_middle_line": true,
+    "all_twenty_five_four_minors_gcd_factored": true,
+    "rank_drop_quadratic": "9*k^2*(k*(k-2)*tau+4)*u^2+6*k*(k-1)*tau*u+tau",
+    "rank_drop_discriminant": "36*k^2*tau*(tau-4)",
+    "both_endpoint_lines_checked_over_rational_cover": true,
+    "both_binary_Phi0_Phi2_gcds_divide_P_fourth_power": true,
+    "all_projective_candidate_infinity_cases_checked": true,
+    "fresh_simple_marker_plane_equals_marker_kernel": true,
+    "generic_candidate_point_set_has_exactly_four_points": true,
+    "all_four_non_AS_by_pinned768": true,
+    "reduced_candidate_scheme_asserted": false,
+    "full_original_double_candidate_exhaustion": false,
+    "all_closed_coefficient_classification": false,
+    "both_Nakayama_signs_by_pinned_conjugation": true,
+    "external_CAS_or_FireFly_used": false,
+    "fresh_native_replay": {
+      "status": "PASS_FRESH_ORIGINAL_N_C_CONDITIONAL_SIX_SPACE_FULL_MARKER_EXCLUSION_CHAR0",
+      "scope": "Geometric generic double coefficient base. Assuming the three additional pilot linears, original Punit rank6 candidates lie in SIMPLEmarker plane and hence are exactly four geometric points as a SET, all NONAS by768. Full original necessity of the pilot three linears remains UNPROVEN. No reduced candidate-scheme assertion.",
+      "stages": [
+        {
+          "source": "work/5894_double_surface_global_33Pf_export.py",
+          "log": "work/5947_5894_double_surface_global_33Pf_export.txt",
+          "log_sha256": "6df31903edad3e7ba59de10bfea3225c0163f6c92366a42d5e3e5df0b6688ec3",
+          "elapsed": 5.540743666992057
+        },
+        {
+          "source": "work/5906_conditional_six_laurent_model.py",
+          "log": "work/5947_5906_conditional_six_laurent_model.txt",
+          "log_sha256": "fa3875b165a49bd8a886913540d8d856a47c8deecb404eb7c0cb20860a43372e",
+          "elapsed": 10.29848209299962
+        },
+        {
+          "source": "work/5907_six_free_marker_tests.py",
+          "log": "work/5947_5907_six_free_marker_tests.txt",
+          "log_sha256": "5fbb3c21ba1f7a35243cf6520627455c8093b50e090e9cd95872601bae1f03e5",
+          "elapsed": 16.174961324984906
+        },
+        {
+          "source": "work/5935_six_marker_rank_one_pencil.py",
+          "log": "work/5947_5935_six_marker_rank_one_pencil.txt",
+          "log_sha256": "41e414c8f964cdac4334690b0485ebb134ec2ef582cb776fbfb12382453bb333",
+          "elapsed": 18.14312966397847
+        },
+        {
+          "source": "work/5936_five_after_quadric_K_model.py",
+          "log": "work/5947_5936_five_after_quadric_K_model.txt",
+          "log_sha256": "ceb3dac5eb28b5b7cd368db423a57adbb7b92010f890f847e960a7445a51733d",
+          "elapsed": 20.68510321699432
+        },
+        {
+          "source": "work/5940_export_five_membership.py",
+          "log": "work/5947_5940_export_five_membership.txt",
+          "log_sha256": "c67a7c4c1040c1d39424e5c9affcf52ee90e6b43aa2c8bb868c11d585edb7f91",
+          "elapsed": 22.08700982297887
+        },
+        {
+          "source": "work/5943_five_marker_pencil_geometry.py",
+          "log": "work/5947_5943_five_marker_pencil_geometry.txt",
+          "log_sha256": "4f806a5a07503648d8cc6c0a0f1a14c7f241398aa9049d73ef784fe73da4d5f6",
+          "elapsed": 22.365577658987604
+        },
+        {
+          "source": "work/5944_marker_pencil_rank_drop_factors.py",
+          "log": "work/5947_5944_marker_pencil_rank_drop_factors.txt",
+          "log_sha256": "8fd781f00011bab8c9ad26315dad688bbab326eb9f2421ca2af19bd7ab88d4d8",
+          "elapsed": 22.438153576978948
+        },
+        {
+          "source": "work/5945_verify_marker_endpoint_lines.py",
+          "log": "work/5947_5945_verify_marker_endpoint_lines.txt",
+          "log_sha256": "6a9b6fe2a1192bf3b92ad5fe14b7ae916200e75f399d7254f73af6c22f7020de",
+          "elapsed": 25.382103908981662
+        },
+        {
+          "source": "work/5948_verify_simple_plane_matches_six_kernel.py",
+          "log": "work/5947_5948_verify_simple_plane_matches_six_kernel.txt",
+          "log_sha256": "ed0b049705d01912bfcc98efb1aa6d1318090582f59c23ee4cb7b77fcfda9c81",
+          "elapsed": 25.836535088979872
+        }
+      ],
+      "source_sha256": {
+        "work/5894_double_surface_global_33Pf_export.py": "7c30919eb32feb7720f718f2d3aed9a242b871293cddc0268c4aad248ba23601",
+        "work/5889_build_double_surface_global_split_model.py": "1797d6ba3dfd890d921c554ad755c0619cdc57fd8c136e6f430a1460b6ee77a8",
+        "work/5906_conditional_six_laurent_model.py": "9d6171da0596e8180a001d52566ea293e37ff0f8f3a9718ebee533aa2d3f9ac3",
+        "work/5900_conditional_parameter_module.json": "6fb0aa65b8afd68e52b84f5e4c84b714ac245e9b9c58f7a48c6b3b685ed991ba",
+        "work/5907_six_free_marker_tests.py": "d3d5675e97c86a5ecbbfe337c0d5a5470f24aeb851058dc375d6c9ac9fc9702e",
+        "work/5935_six_marker_rank_one_pencil.py": "e603e987f31bab60c36c2bc6117ce98494a5443894e02270a94da885016e8493",
+        "work/5936_five_after_quadric_K_model.py": "3856922e901020215f761d274c8ab57f42ff8b89b714c29079de43728442526c",
+        "work/5940_export_five_membership.py": "83f15e587337913626ca351a95ecdeffc1ab5649b9d74d1ded67cb8c97b00335",
+        "work/5943_five_marker_pencil_geometry.py": "494224894a3ebbd03996b0c5b987d3dac31ba901ce8f569c42782833b55745dc",
+        "work/5944_marker_pencil_rank_drop_factors.py": "4f8f72d78652e1bb2033a1c508c93431dc8641c78556a1689b0a09547f177a36",
+        "work/5945_verify_marker_endpoint_lines.py": "52f990d2fc81492ba5c8c42ae4bba856d7dc8aee2ade2a2fdb0fb9e0322d51c3",
+        "work/5948_verify_simple_plane_matches_six_kernel.py": "08b0f628d251aabe02de57b79b94af680632f19f0ad28185baee84b668031aa3"
+      },
+      "fresh_model_semantically_identical_to_model_used_by_native_proofs": true,
+      "result_sha256": {
+        "work/5906_conditional_six_free_model.json": "8b70d08eaf00c8ff290ec7e2aeba1abdb0b18044fa70543f9f5b743358f7c31c",
+        "work/5935_six_marker_rank_one_pencil.json": "6382889f7e4cc93fcf84d880f57e4c2e1306787019b25f471a58c3e2a87fbe45",
+        "work/5936_five_after_quadric_K_model.json": "b03ee69b9e3f595951fdcf5a9f8b1a3e372166aae7832754e305ae05f4f39a1c",
+        "work/5943_five_marker_pencil_geometry.json": "1a25e7b85aa9fc31a26ebfe1c62bc6eea696c6ae02101991b5fd7f3816e434b8",
+        "work/5944_marker_pencil_rank_drop_factors.json": "e96e162d5c0a2bbd2b762812c99c315b32e2920d73c96538facab2382a11dced",
+        "work/5945_verify_marker_endpoint_lines.json": "2d75fcb0882c5eaa3ccaacedcaf3f61e42852d8d54993511af6db7a3c8dce3ab",
+        "work/5948_verify_simple_plane_matches_six_kernel.json": "db585855384b3aabcd0890cd3858315a48360ce1082589d3f1bc3a2bfe1f7041"
+      },
+      "parent768_all493_hashes_unchanged": true,
+      "all_closed_coefficient_theorem": false,
+      "full_original_double_surface_exhaustion": false,
+      "full_AS4_complete": false,
+      "seconds": 26.14108193598804
+    },
+    "independent_audit": "pending",
+    "novelty": "unsearched",
+    "full_AS4_complete": false,
+    "seconds": 26.232573022978613
+  },
+  "positive_reports": [
+    {
+      "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+      "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+      "source_functions_per_target": 59,
+      "targets": 2,
+      "all_rows_checked": 70,
+      "records": [
+        {
+          "target_key": 100000,
+          "all_rows_checked": 70,
+          "integer_denominator_degrees": [
+            21,
+            5,
+            0
+          ],
+          "literal_path": "work/6503_general_five_two_marker_integer_rows.target0.literal.json.gz"
+        },
+        {
+          "target_key": 100001,
+          "all_rows_checked": 70,
+          "integer_denominator_degrees": [
+            20,
+            6,
+            0
+          ],
+          "literal_path": "work/6503_general_five_two_marker_integer_rows.target1.literal.json.gz"
+        }
+      ],
+      "seconds": 0.140691
+    },
+    {
+      "status": "PASS_EXACT_ZZ_CLEARED_GLOBAL_ALL_RESIDUAL_ROWS",
+      "scope": "Residual identities only; fresh original source, descent and828 prefix audit required",
+      "source_functions_per_target": 59,
+      "targets": 2,
+      "all_rows_checked": 70,
+      "records": [
+        {
+          "target_key": 100000,
+          "all_rows_checked": 70,
+          "integer_denominator_degrees": [
+            23,
+            6,
+            0
+          ],
+          "literal_path": "work/6509_general_five_two_marker_integer_rows.target0.literal.json.gz"
+        },
+        {
+          "target_key": 100001,
+          "all_rows_checked": 70,
+          "integer_denominator_degrees": [
+            22,
+            7,
+            0
+          ],
+          "literal_path": "work/6509_general_five_two_marker_integer_rows.target1.literal.json.gz"
+        }
+      ],
+      "seconds": 0.118278
+    }
+  ],
+  "negative_reports": [
+    {
+      "status": "ACTUAL_EXISTING_NONMINOR_FIRST_TARGET_ROW_PLUS_ONE_INPUT_ALL_SOURCE_BYTES_IDENTICAL",
+      "row": 16384,
+      "all_source_bytes_unchanged": true,
+      "source_block_sha256": "3f686e367c57b0b4ec78766e3522596b5b56e43ddeb6192cd1f2a75a2c90aef5",
+      "positive_sha256": "5b29fe06d0434abc60689e208fc63673463b4d57991c66c1a05d002de0620f11",
+      "negative_sha256": "b488e56c75e1c3fa635a40dad6df9a1df33b31a85a75283138deeabde5161798"
+    },
+    {
+      "status": "ACTUAL_EXISTING_NONMINOR_FIRST_TARGET_ROW_PLUS_ONE_INPUT_ALL_SOURCE_BYTES_IDENTICAL",
+      "row": 16384,
+      "all_source_bytes_unchanged": true,
+      "source_block_sha256": "997c6e29a766e902fd4497ee356d879986ea742dc72cf19ce96e206849cab7dd",
+      "positive_sha256": "5805803070a15ccaba911231d59a32e82dc6ae76fce6cdbaceb0530fbe754bec",
+      "negative_sha256": "18bf88584b1fcbdb4fc701e09d5661386982c4d5d52e756f9ece1f03450209c9"
+    }
+  ],
+  "parameter_normalizers_not_automatically_units": {
+    "5906_conditional_six_free_model.json": {
+      "D": "k",
+      "parameter_contents": [
+        "k",
+        "k",
+        "k",
+        "1",
+        "1",
+        "k^2",
+        "1",
+        "k",
+        "k",
+        "k",
+        "k",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "k",
+        "1",
+        "k",
+        "1",
+        "1",
+        "1",
+        "k",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "k",
+        "1",
+        "k",
+        "k",
+        "1",
+        "1",
+        "1",
+        "k",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "5936_five_after_quadric_K_model.json": {
+      "D": "k^2 + 1/2*k",
+      "parameter_contents": [
+        "k^2",
+        "k^2",
+        "k",
+        "k^2",
+        "k^2",
+        "k",
+        "k^2",
+        "k^2",
+        "k^2",
+        "k^2",
+        "k",
+        "k^2",
+        "k^2",
+        "k^2",
+        "k^2",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^5",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4*tau",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^4",
+        "k^3"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "label": "compile_checker",
+      "seconds": 28.189526868023677
+    },
+    {
+      "label": "6501_general_five_marker_degree4_probe.py",
+      "seconds": 30.53263720101677
+    },
+    {
+      "label": "6503_general_five_two_marker_integer_rows",
+      "seconds": 30.691775949002476
+    },
+    {
+      "label": "6503_general_five_two_marker_integer_rows_negative_actual_mutation",
+      "seconds": 30.78393184900051
+    },
+    {
+      "label": "6503_general_five_two_marker_integer_rows_negative_reject",
+      "seconds": 30.84925962201669
+    },
+    {
+      "label": "6507_general_five_marker_k2_regular_frame.py",
+      "seconds": 33.11559407602181
+    },
+    {
+      "label": "6509_general_five_two_marker_integer_rows",
+      "seconds": 33.246102261997294
+    },
+    {
+      "label": "6509_general_five_two_marker_integer_rows_negative_actual_mutation",
+      "seconds": 33.30874611600302
+    },
+    {
+      "label": "6509_general_five_two_marker_integer_rows_negative_reject",
+      "seconds": 33.37698496400844
+    }
+  ],
+  "seconds": 33.39934934102348,
+  "scope": "Conditional on the six-space and K; all parameter contents and true integer denominator domains must be made units. No all-closed bivariate cover, full original linear necessity or full classification claimed."
+}

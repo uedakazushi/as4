@@ -1,0 +1,135 @@
+
+Legend for f4 information
+--------------------------------------------------------
+deg       current degree of pairs selected in this round
+sel       number of pairs selected in this round
+pairs     total number of pairs in pair list
+mat       matrix dimensions (# rows x # columns)
+density   density of the matrix
+new data  # new elements for basis in this round
+          # zero reductions during linear algebra
+time(rd)  time of the current f4 round in seconds given
+          for real and cpu time
+--------------------------------------------------------
+
+deg     sel   pairs        mat          density            new data         time(rd) in sec (real|cpu)
+------------------------------------------------------------------------------------------------------
+  6       5      48       6 x 74         71.62%        2 new       3 zero         0.00 | 0.00
+  7      26      48      41 x 317        20.77%       10 new      16 zero         0.00 | 0.00
+  7       9      42      35 x 315        21.86%        8 new       1 zero         0.00 | 0.00
+  7       7      58      55 x 405        20.90%        5 new       2 zero         0.00 | 0.00
+  7       4      62      52 x 399        23.95%        3 new       1 zero         0.00 | 0.00
+  8      43      67     213 x 984        10.92%       28 new      15 zero         0.00 | 0.00
+  7      14      92      80 x 506        20.87%       10 new       5 zero         0.00 | 0.00
+  7       6     108      91 x 546        21.44%        2 new       4 zero         0.00 | 0.00
+  8      75     107     384 x 1484        8.30%       33 new      42 zero         0.01 | 0.01
+  7       5     128     103 x 543        23.89%        0 new       5 zero         0.00 | 0.00
+  8      88     123     486 x 1878        6.98%       39 new      49 zero         0.01 | 0.01
+  7      15     178      46 x 317        13.73%       11 new       4 zero         0.00 | 0.00
+  7      25     201     173 x 1112        9.30%       21 new       4 zero         0.00 | 0.00
+  7      53     210     204 x 810         9.07%       38 new      15 zero         0.00 | 0.00
+  6      10     270      27 x 172        15.33%        8 new       2 zero         0.00 | 0.00
+  5       5     241      15 x 66         17.47%        3 new       2 zero         0.00 | 0.00
+  4       5     209      16 x 39         23.24%        3 new       2 zero         0.00 | 0.00
+  3       5     205      16 x 26         22.36%        0 new       5 zero         0.00 | 0.00
+  5       1     200      25 x 51         11.84%        1 new       0 zero         0.00 | 0.00
+  6      47     202     341 x 468         3.61%       31 new      17 zero         0.00 | 0.00
+  5      13     206      96 x 162         7.86%        3 new      10 zero         0.00 | 0.00
+  6      72     203     368 x 473         3.01%       21 new      51 zero         0.00 | 0.00
+  5      33     190     150 x 222         8.67%       17 new      16 zero         0.00 | 0.00
+  4       6     213      62 x 133        11.64%        3 new       3 zero         0.00 | 0.00
+  4      11     215      77 x 141        10.34%        5 new       6 zero         0.00 | 0.00
+  4       6     216      71 x 135        10.32%        6 new       0 zero         0.00 | 0.00
+  4       6     226      73 x 131        11.05%        2 new       4 zero         0.00 | 0.00
+  4       6     220      72 x 128        11.37%        1 new       5 zero         0.00 | 0.00
+  4       6     215      64 x 117        11.89%        5 new       1 zero         0.00 | 0.00
+  4      11     223      73 x 116        11.56%        3 new       8 zero         0.00 | 0.00
+  4      11     218      71 x 110        12.09%        6 new       5 zero         0.00 | 0.00
+  4       6     223      65 x 103        12.68%        1 new       5 zero         0.00 | 0.00
+  4       6     216      61 x 98         12.81%        3 new       3 zero         0.00 | 0.00
+  4      12     206      56 x 77         13.73%        4 new       8 zero         0.00 | 0.00
+  3      10     204      36 x 48         21.06%        2 new       8 zero         0.00 | 0.00
+  4      21     197      83 x 93          9.15%        1 new      20 zero         0.00 | 0.00
+  3       5     179      14 x 21         22.11%        0 new       5 zero         0.00 | 0.00
+  5      47     174     274 x 269         5.23%        1 new      47 zero         0.00 | 0.00
+  5       4     131     153 x 190         5.01%        0 new       4 zero         0.00 | 0.00
+  6       7     127     361 x 404         2.71%        0 new       7 zero         0.00 | 0.00
+  7      79     120    1597 x 1636        0.98%       10 new      69 zero         0.00 | 0.00
+  5      27      82     219 x 258         4.00%        6 new      21 zero         0.00 | 0.00
+  4       6      75      83 x 126         7.13%        5 new       1 zero         0.00 | 0.00
+  4      23      86     162 x 201         4.73%        6 new      17 zero         0.00 | 0.00
+  4      29      92     156 x 180         4.79%        3 new      26 zero         0.00 | 0.00
+  4      11      78      99 x 123         6.51%        1 new      10 zero         0.00 | 0.00
+  4       7      68     122 x 164         5.41%        2 new       5 zero         0.00 | 0.00
+  5      27      73     261 x 301         3.11%        1 new      26 zero         0.00 | 0.00
+  6      10      51     292 x 351         2.66%        2 new       8 zero         0.00 | 0.00
+  5       5      51      91 x 125         6.36%        1 new       4 zero         0.00 | 0.00
+  4       5      51      54 x 81         10.52%        1 new       4 zero         0.00 | 0.00
+  3       7      53      49 x 82         10.15%        3 new       4 zero         0.00 | 0.00
+  3       7      66      56 x 88          9.35%        3 new       4 zero         0.00 | 0.00
+  3      14      80      61 x 87          9.61%        4 new      10 zero         0.00 | 0.00
+  3       6      91      40 x 63         12.82%        1 new       5 zero         0.00 | 0.00
+  4      43      91     190 x 200         4.79%        3 new      40 zero         0.00 | 0.00
+  5      19      65     178 x 212         4.40%        2 new      17 zero         0.00 | 0.00
+  5       6      48     165 x 218         4.38%        1 new       5 zero         0.00 | 0.00
+  6       7      48     245 x 307         3.16%        1 new       6 zero         0.00 | 0.00
+  7       6      47     366 x 440         2.18%        1 new       5 zero         0.00 | 0.00
+  8      32      46    2349 x 2417        0.41%        0 new      32 zero         0.00 | 0.00
+  9      12      14     677 x 708         1.41%        0 new      12 zero         0.00 | 0.00
+ 10       2       2     760 x 802         0.94%        0 new       2 zero         0.00 | 0.00
+------------------------------------------------------------------------------------------------------
+reduce final basis       41 x 111        10.61%       31 new       0 zero         0.00 | 0.00
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.07 sec
+overall(cpu)            0.07 sec
+select                  0.01 sec  13.0%
+symbolic prep.          0.01 sec  15.7%
+update                  0.03 sec  44.8%
+convert                 0.00 sec   6.8%
+linear algebra          0.01 sec  14.2%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                    31
+#terms in basis                 394
+#pairs reduced                 1137
+#GM criterion                 98098
+#redundant elements             415
+#rows reduced                  2311
+#zero reductions                743
+max. matrix data               2349 x 2417 (0.409%)
+max. symbolic hash table size  2^12
+max. basis hash table size     2^16
+-----------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+[11][13][4][1][1][1]
+#polynomials to lift             31
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+multi-mod overall(elapsed)      0.01 sec
+learning phase                  0.00 Gops/sec
+application phase               0.00 Gops/sec
+-----------------------------------------
+
+multi-modular steps
+------------------------------------------------------------------------------------------------------
+{1}{2}<90.32%><100.00%>{4}<100.00%>
+------------------------------------------------------------------------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+Max coeff. bitsize               50
+#primes                           5
+#bad primes                       0
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+CRT     (elapsed)               0.00 sec
+ratrecon(elapsed)               0.00 sec
+-----------------------------------------

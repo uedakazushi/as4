@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "scope": "ENTIRE J1 projection orbit U=<a\u00b2,b\u00b2,ac-ad,ac-bc,bd,cd+ab>,scalar Nakayama +/-i,c0.",
+  "conclusion": "No rank-six cyclic candidates, hence no AS4 objects anywhere in this GL4 projection orbit.",
+  "full_kernel_dimension": 12,
+  "kernel_free_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    10,
+    11,
+    13,
+    14,
+    17,
+    20
+  ],
+  "all66nativecoefficients_independently_verified": true,
+  "original_QQ_identities": "P*vi\u00b2 belongs to original Pf8 ideal for i=0,4,6,9,11;full exact source coefficients verified. Since P is a unit these five coordinates vanish.",
+  "original_source_count": 5940,
+  "remaining_seven_QQ_unit": {
+    "case": "restricted_seven_QQ_unit",
+    "singular_version": "4.4.1",
+    "script_sha256": "e8db60aaa8b35b3e5834c490ddc7c4386a87c89cf2e85565a87308b966ef6d13",
+    "script": "certificates/scalar_quarter_rankone_jordan_one_excluded/restricted_seven_QQ_unit.sing",
+    "primitive_quartic_count": 134,
+    "unit": true,
+    "substitutions": {
+      "0": "0",
+      "4": "0",
+      "6": "0",
+      "9": "0",
+      "11": "0"
+    },
+    "necessary_targets": []
+  },
+  "QQ_witness": "research_inputs/scalar_quarter_rankone_jordan_one_span_witness.json",
+  "QQ_witness_sha256": "1958cf9d80b1da61b700eebc082929b48fc730655655907feec848a1404196eb",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "D0,D1 and other projection pencils/rank drops/onepoint/fatdouble/empty/globalclassification/audits remain open."
+  ]
+}

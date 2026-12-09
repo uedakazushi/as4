@@ -1,0 +1,49 @@
+\subsection{単一の負または原始四乗根固有値を持つ非半単純中山}
+\begin{theorem}\label{thm:moduli-short-scalar-spectra}
+真の中山が非半単純で単一固有値 $\lambda\in\{-1,i,-i\}$ を持つ通常関係点は、
+非スカラートーラスの成分、型 $(4),(3,1)$ の既認定包含先、
+$Z_{\mathrm{Ore},-}$、および次の二つの十六次元全体成分で覆われる。
+$Z_{211,\lambda}$ ($\lambda=\pm i$) はスペクトル稿の
+\texttt{thm:quadruple211-quarter-orbits} の (O) において
+$\varepsilon=\delta=1$ とした二係数族の通常飽和閉包である。
+各一般全群は $\mathbb G_m\times\mathbb G_a\times\mu_4$、有理同型商次元は二、
+$\GL_4$ 商スタック次元は零である。
+\end{theorem}
+\begin{proof}
+スペクトル稿の同型分類は単冪 twist を復元した真の中山の Jordan 型を指定し、
+例外の正規形も全自己同型群も与える。従ってこの問題では、
+半単純基底の安定化群から全 twist を再び列挙する必要がない。
+型 $(2,2)$ で $\lambda=\pm i$ は同稿 \texttt{thm:quadruple22-quarter} により空である。
+$\lambda=-1$ の二行 $Q_0,Q_1$ はともに全群に二次元トーラスを含む
+（\texttt{thm:quadruple22-three-orbits}）。
+
+型 $(2,1,1)$、$\lambda=-1$ では \texttt{prop:quadruple211-minus-aut} の
+G,R,I,J および H の $\varepsilon=0$ は非スカラートーラスを持ち、
+O の全七行は定理\ref{thm:moduli-common-kernel-pencil}により $Z_{\mathrm{Ore},-}$ に入る。
+H の $\varepsilon=1$ で自由係数を $A,D$ とする。$A\ne0$ なら
+$E_{03}+A E_{31}$ が自己同型群の Lie 代数に属し、二乗は $A E_{01}$ である。
+この導分は標準単冪標識 $\exp(E_{01}/4)$ と可換なので解除後の基底にも作用し、
+命題\ref{prop:moduli-unipotent-fibres}の長い鎖が得られる。
+$A=0$ も同じ既約な二係数源上で平坦化の階数六が一定であり、
+復元 twist が固定なので長い鎖の包含先の閉和に入る。
+
+型 $(2,1,1)$、$\lambda=i$ の G,I,J,E には $r$ による非スカラートーラスがある。
+O の全群は同稿 \texttt{prop:quadruple211-quarter-aut} により、次数倍率と剪断
+$I+pE_{01}$ のほか、$(b,c)$ の倍率 $(r,t)$ で
+$\varepsilon t^2/r=\varepsilon$, $\delta r^2=\delta$ を満たすものからなる。
+$\varepsilon\delta=0$ ならトーラスが残る。両者が一なら $r=t^2$, $t^4=1$ で
+全群は主張の直積となる。自由係数 $(A,B)$ の異なる二点に同型はないから、
+軌道次元十四を加え、既約な通常飽和閉包の次元は十六である。
+
+具体的に、同稿の三十座標で $c_{12}=c_{17}=c_{26}=c_{27}=1$,
+$c_{13}=i$, $c_7=-iA$, $c_9=A$, $c_{15}=B$ とし、他を零とする。
+この解除後のトップの平坦化の列像に $I\otimes(I-E_{01}/4)$ を施したものが通常関係面である。
+$(A,B)=(2,3)$ で
+\path{code/verify_moduli_short_scalar_spectra.py} は $\mathbf Q(i)$ 上で
+$(\operatorname{rank}\mu,\operatorname{rank}\Theta)=(44,44)$ を与える。
+従って六十次元の Grassmann チャートでの接次元上界は十六であり、
+この閉包は全体成分である。$-i$ では全式を共役にする。
+二成分は一般点の真の中山の特性多項式で分かれる。
+従来の一般射影群有限の成分とトーラス成分とは一般全群が異なり、
+既認定の非トーラス単冪成分の各一般点とも中山固有値または次元が異なる。
+\end{proof}

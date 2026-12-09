@@ -1,0 +1,72 @@
+\subsection{横断可逆束の対角表で第二垂直係数が零の全対象}
+\label{subsec:minus-star-graph-invertible-binary-slice}
+\begin{theorem}\label{thm:minus-star-graph-invertible-binary-slice}
+対角表 (ID) の $k=0$、すなわち $B=0$ の全候補を考える。
+ここで $Cj(A-C)\ne0$, $C-1=ACj$, $s=1/(C(A-C))$, $g=-s-j$ である。
+$f=D/(2C)$, $M=C+Af^2$ と置く。所定の四次元 AS 正則性の必要十分条件は
+\[
+              \Delta=j f^2-g^2M\ne0 .                                \tag{IB}
+\]
+正則な二点の次数付き同型は $(A,C,j)$ の一致および $f'=\pm f$ に等しい。
+全群は $f\ne0$ でスカラー、$f=0$ で $k^\times\times\mu_2$、単冪元は恒等のみである。
+\end{theorem}
+\begin{proof}
+$k=B/\eta$ と (ID) から係数条件を得る。元の $x$ を新しい $x-fy$ で表すと六関係は
+\[
+\begin{aligned}
+ xy&=-szt,&yx&=s tz,&[x,z]-f[y,z]&=-g[z,t],\\
+ \{x,t\}&=-C[y,z]+fCs[z,t],&\{y,t\}&=Cs[z,t],\\
+ A x^2+M y^2-C[y,z]+z^2+jt^2+Afs[z,t]&=0 .
+\end{aligned}
+\]
+語 $xy,yx,xz,xt,yt,zz$ に単位小行列を持つ。$C=1/(1-Aj)$ を代入して
+\path{code/verify_scalar_minus_one_odd_star_graph_invertible_binary_slice.py} は
+基底変換を施した巡回トップの全列をこの六式で再現する。
+
+\paragraph{五次の境界}
+$A f\ne0$ かつ $\Delta=0$ なら $(j-Ag^2)f^2=Cg^2$。
+$j$ は単元なので $j-Ag^2$ と $g$ はどちらも非零である。
+$x,t$ をともに $f$ 倍し、順に六式を $f,f,f,1,f,1$ で割ると
+全係数は $f^2$ だけに依存する。$j=(C-1)/(AC)$ と
+$f^2=Cg^2/(j-Ag^2)$ を用いると、検算コードは
+$\mathbb Q(A,C)$ 上の次元列 $(1,4,10,20,35,59)$ を与える。
+この代入の分母は対象域で非零で、上半連続性によって全点で次数五が少なくとも $59$ となる。
+$A=0$ なら $C=1$、$j=1/v^2$ とし $g=1-1/v^2$ と取る。
+$\Delta=0$ の両符号は $v$ 全体で $f=v-1/v$ に含まれる。
+元の六式を $\mathbb Q(v)$ 上で計算しても五次元数は $59$ であり、$v\ne0$ の全点へ特殊化できる。
+$f=0$ の除外は定理\ref{thm:minus-star-graph-invertible-fixed}でも与えられている。
+いずれも必要な五次元数 $56$ または四次元数 $35$ を満たさない。
+
+\paragraph{全正則点の双対 filtration}
+$\Delta\ne0$ で $u^2=-A$, $v^2=M/j$ と取り、apolar 双対の生成元で
+$L_\pm=k(x\pm uz)$, $N_\pm=k(y\pm vt)$ とする。四平面を
+\[
+\begin{aligned}
+ P_0&=\langle x+uz,z\rangle,&
+ P_1&=\langle x-uz,-y+(C-fu)z+Cut\rangle,\\
+ P_2&=\langle y+vt,t\rangle,&
+ P_3&=\langle y+vt,(f+jv)x+z-(Af+v)t\rangle
+\end{aligned}
+\]
+と置く。$u=0$ または $v=0$ で線が重なる場合もこれらは二次元である。
+$L_\pm$ は自己零化線、$N_\pm$ は互いに零化線をなし、
+各第一生成線から第二生成元を加える colon は順に $P_1,P_2,P_3,P_0$ の生成するイデアルである。
+超平面 $H=P_0+ky$ と $K=P_2+kz$ の段の colon は順に $K,H$ である。
+
+階数の全係数検算では、$A\ne0$ の最初の二平面に独立変数 $u,C,f$ と $A=-u^2$ を使う。
+後の二平面は $v,C,d=Af$ で記述でき、$A=(v^2(C-1)-Cd^2)/C^2$,
+$f=d/A$ である。この検算では $v$ を逆元にしない。
+$A=0$ の二組は $u=0$, $C=1$, $j=1/v^2$ とし $v,f$ を独立変数に取る。
+各チャートで $C,j,A-C,\Delta$ を逆元にし、$A\ne0$ のチャートに限り $A,C-1$ も逆元とする。
+$A=0$ では $v\ne0$ である。
+
+六関係の一次積行列により、線の左右階数三と指定した零積、
+四平面の積の次元五と共通左一次零化空間の消滅、超平面の積の次元六を検算する。
+各一次 colon の候補の積を加えても小さい側の像の次元は変わらない。
+検算で残余が階数一の場合には、その成分の分子から単元因子を除き、
+残る多項式が生成するイデアルに逆元指定の因子が属することでも下界一を証明できる。
+これは全成分の同時消滅を全閉点で排除する。その他の消去は単元ピボットのみである。
+定理\ref{thm:minus-star-graph-invertible-line}の Frobenius 次元比較により全次数の colon が従う。
+よって双対は Koszul filtration を持ち、六関係は全許容係数で四次元 Koszul AS 正則代数を与える。
+同型と群は定理\ref{thm:minus-star-graph-invertible-orbits}を適用する。
+\end{proof}

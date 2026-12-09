@@ -1,0 +1,110 @@
+\clearpage
+\section{零volume・外積階数二：二つの退化境界の全排除}\label{sec:cy-ranktwo-boundary}
+本節では$\nu=I$、$\gamma=0$、$\dim(R\cap\bigwedge^2V)=3$で、
+その外積対の階数が2の場合を扱う。ここでは正則部分の十分条件や全軌道はまだ主張しない。
+
+\begin{proposition}\label{prop:cy-ranktwo-path-presentation}
+適切な基底$a,b,c,d$を選ぶと、全候補の六関係は
+\[
+ [a,b]=[a,c]=[b,d]=0,\qquad q_1=q_2=q_3=0
+\]
+であり、十五係数$h_0,\ldots,h_{14}$を用いて次のように書ける。
+\begin{align*}
+ q_1={}&h_0a^2+2h_1ab+2h_4ac-2h_9ad+h_2b^2
+          +2h_6bc-2h_{10}bd+h_7c^2-h_{11}d^2,\\
+ q_2={}&h_3a^2+2h_4ab+2h_5ac+h_6b^2+2h_7bc+h_8c^2,\\
+ q_3={}&h_9a^2+2h_{10}ab+2h_{11}ad+h_{12}b^2+2h_{13}bd+h_{14}d^2.
+\end{align*}
+この表示の二次式は対称テンソルとして持ち上げる。例えば$2h_6bc$は
+$h_6(bc+cb)$を意味する。$q_1,q_2,q_3$は独立とする。
+\end{proposition}
+\begin{proof}
+命題\ref{prop:cy-three-five-planes}の階数二の代表に対して、
+新基底を$a+b,a-b,c+d,c-d$と取ると、その外積部分は
+\[
+ W=\Span(a\wedge b,a\wedge c,b\wedge d)
+\]
+となる。この基底で混合トップ
+$w=\sum_i(q_i\otimes\omega_i+\omega_i\otimes q_i)$の全巡回条件を課すと、
+三十係数に対する階数十五の定数行列を得る。表示した十五係数は全核を与える。
+厳密証明書は非零十五次小行列式と全恒等式を記録する。
+さらに、六関係を列に持つ行列を$\mathcal R$とすると
+\[
+ F=\mathcal R\begin{pmatrix}0&I_3\\I_3&0\end{pmatrix}\mathcal R^{\mathsf T}
+\]
+である。対称部と交代部の独立性から、これは実際の関係空間全体である。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-ranktwo-degenerate-exponential}
+前命題の二つの式
+\[
+ \Delta_L=h_6h_8-h_7^2,\qquad \Delta_R=h_9h_{14}-h_{11}^2
+\]
+のどちらかが零なら、得られる代数は指数増大する。
+従って対象となるためには$\Delta_L\Delta_R\ne0$が必要である。
+より具体的に、その境界上の全係数で
+\[
+ \dim A_n\ \ge\ [t^n]\frac{(1+2t)(1+t)}{1-2t^2}
+\]
+が成立し、特に$\dim A_{20}\ge2048>1771=\binom{23}{3}$である。
+この主張には$q_i$の独立性も不要である。
+\end{theorem}
+\begin{proof}
+まず$\Delta_L=0,h_8\ne0$とする。
+次の明示的な単項式代数を考える。
+\[
+ D=k\langle b,C,d\rangle/(b^2,bd,db,d^2,C^2).
+\]
+写像
+\[
+ a\longmapsto0,\qquad b\longmapsto b,\qquad
+ c\longmapsto C-\frac{h_7}{h_8}b,\qquad d\longmapsto d
+\]
+は$A\twoheadrightarrow D$を与える。
+実際、三つの交換子関係は零に移り、対称二次関係の像は
+\begin{align*}
+ q_1&\longmapsto h_7C^2+
+   \left(h_2-\frac{h_7^3}{h_8^2}\right)b^2
+   -h_{10}(bd+db)-h_{11}d^2,\\
+ q_2&\longmapsto h_8C^2,\\
+ q_3&\longmapsto h_{12}b^2+h_{13}(bd+db)+h_{14}d^2.
+\end{align*}
+いずれも$D$で零であり、像は三生成元を生成する。
+これは可換化後だけの計算ではなく、元のテンソル関係の像についての恒等式である。
+
+$D$は平方零な二生成元代数$k\oplus(kb\oplus kd)$と
+$k[C]/(C^2)$の自由積である。
+単項式基底は、$C$と集合$\{b,d\}$の文字を交互に並べた語からなる。
+従って
+\[
+ H_D(t)=\frac{(1+2t)(1+t)}{1-2t^2},\quad
+ \dim D_{2m}=2^{m+1}\ (m\ge1),\quad
+ \dim D_{2m+1}=3\cdot2^m\ (m\ge0).
+\]
+これで表示した稠密開集合上の次数ごとの下界を得る。
+
+残りの$h_8=0$を除外せずに扱う。
+超曲面$X=\{h_6h_8-h_7^2=0\}\subset\mathbb A^{15}$は既約であり、
+上の開集合は稠密である。
+各次数$n$について、六つの\emph{元の}二次関係を全ての語の間に挿入して得る
+関係行列$M_n(h)$を、全$4^n$語の空間で作る。
+その全成分は$h_i$の多項式であり、
+$\dim A_n=4^n-\operatorname{rank}M_n(h)$である。
+上の下界は$M_n$の階数の上界であり、対応する全小行列式の消滅という閉条件である。
+稠密開集合上で成立するので、$X$全体で成立する。
+これを各$n$に適用すれば、境界の全点で指数増大の下界が得られる。
+閉部分そのものからも指数増大を確かめられる。
+$h_8=0$ かつ $\Delta_L=0$ なら $h_7=0$ である。
+$a,b$ を零に送ると三つの対称関係の像は $-h_{11}d^2,0,h_{14}d^2$ となる。
+従って $k\langle c,d\rangle/(d^2)$ への全射があり、連続した $dd$ を含まない語が商の基底となる。
+長さ $n$ の基底語数は $u_0=1,u_1=2,\ u_n=u_{n-1}+u_{n-2}$ を満たす。
+この計算は閉部分の全係数に直接適用でき、先の閉性の議論は開部分と同じ次数別下界をさらに与える。
+
+最後に基底の交換$(a,b,c,d)\mapsto(b,a,d,c)$を考える。
+混合トップの係数は$(q_1,q_2,q_3)\mapsto(-q_1',q_3',q_2')$と変わり、
+新しい左判別式は元の$\Delta_R$に等しい。
+従って同じ結論が右境界にも成り立つ。
+次数20の数値は上の閉じたHilbert級数から直接従う。
+\end{proof}
+
+両判別式が非零の場合の十分性は定理\ref{thm:cy-ranktwo-full-regularity}で示す。

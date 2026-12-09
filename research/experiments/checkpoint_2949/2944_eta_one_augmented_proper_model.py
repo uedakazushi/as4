@@ -1,0 +1,7 @@
+from pathlib import Path
+import re,json,time,os,subprocess
+st=time.monotonic();source=Path('work/2942_augmented_global_proper_model.sing').read_text().replace('(hh,ee,','(hh,',1).replace(',xi,eta),dp',',xi),dp',1).replace(',ee*eta-1','');source=re.sub(r'\beta\b','1',source);path=Path('work/2944_eta_one_augmented_proper_model.sing');path.write_text(source);env=os.environ.copy();env['LD_LIBRARY_PATH']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu';env['SINGULAR_PROCS_DIR']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD'
+try:
+ rr=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',str(path)],env=env,text=True,capture_output=True,timeout=90);valid=rr.returncode==0 and not any(c.lstrip().startswith('?')for c in rr.stdout.splitlines());good=valid and'GLOBAL_AUGMENTED_MODEL_IDEAL_EQUALITY_PASS'in rr.stdout.splitlines();out={'status':'PASS_ETA_ONE_ALL_XI_ORIGINAL_NONZERO_MODEL_IDEAL_EQUALITY'if good else'NOT_MODEL_EQUALITY_OR_CAS_FAILURE','output':rr.stdout,'stderr':rr.stderr,'seconds':time.monotonic()-st};print('ETA_ONE_AUGMENTED_PROPER_RESULT',good,rr.stdout[-3000:],time.monotonic()-st,flush=True)
+except subprocess.TimeoutExpired as e:out={'status':'TIMEOUT_NO_ETA_ONE_AUGMENTED_MODEL_RESULT','partial_stdout':str(e.stdout),'seconds':time.monotonic()-st};print('ETA_ONE_AUGMENTED_PROPER_TIMEOUT',time.monotonic()-st,flush=True)
+Path('work/2944_eta_one_augmented_proper_model.json').write_text(json.dumps(out,indent=2)+'\n')

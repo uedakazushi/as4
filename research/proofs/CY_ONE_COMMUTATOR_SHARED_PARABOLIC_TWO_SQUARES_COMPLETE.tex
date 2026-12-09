@@ -1,0 +1,183 @@
+\clearpage
+\section{共有Segre型の放物型二平方追加射影の完全分類}
+\label{sec:cy-one-commutator-shared-parabolic-two-squares-complete}
+本節では$U_0=\langle a^2,ab,ac,bc\rangle$、
+$U=U_0+k(ad+b^2+c^2)$、すなわち$S3\_ad\_b2\_c2$を分類する。
+
+\begin{theorem}\label{thm:cy-one-commutator-shared-parabolic-two-squares-complete}
+$\widetilde C(t,u,v)$を、(SPQ2)の第六関係だけに$2c^2$を加えた代数とする。
+$t\ne0,1,-1$とし、他の五関係は同じである。
+この射影の全AS正則対象は、以下の互いに同型を持たない三連続族で尽くされる。
+\[
+\begin{array}{c|c|c}
+\text{族}&\text{表示}&\text{パラメータと全同型条件}\\\hline
+ \widetilde T_t&\widetilde C(t,0,0)&t\notin\{0,1,-1,1/3,3\},\quad t'=t\\
+ \widetilde U_u&\widetilde C(1/3,u,0)&u\in k,\quad u'=\pm u\\
+ \widetilde V_v&\widetilde C(3,0,v)&v\in k,\quad v'=v
+\end{array}\tag{SPT1}
+\]
+全ての表示点は二次PBW、Koszul、四次元AS正則かつCYであり、Hilbert級数は$(1-t)^{-4}$である。
+全次数付き自己同型群は
+\[
+\begin{array}{c|c}
+ \widetilde T_t&\mathbb G_m\times\mathbb G_a\times C_2\\
+ \widetilde U_u,\ u\ne0&\mathbb G_m\times\mathbb G_a^2\\
+ \widetilde U_0&\mathbb G_m\times(\mathbb G_a^2\rtimes C_2)\\
+ \widetilde V_v&\mathbb G_m\times\mathbb G_a^2\times C_2
+\end{array}\tag{SPT2}
+\]
+である。第三行の$C_2$は、後述の加法座標$P$を固定し、$Q$の符号を変える。
+\end{theorem}
+
+\paragraph{全自己同型の具体的表示}
+(SPQ4)の$N$を使い、全自己同型は共通の非零スカラー倍を除いて
+\[
+ \operatorname{diag}(1,1,\epsilon,1)
+ N\left(P,Q,R,-\frac{4P}{t+1},-\frac{2Q}{t+1}\right),\qquad\epsilon=\pm1
+ \tag{SPT3}
+\]
+である。各族での必要十分条件は
+\[
+\begin{array}{c|c}
+ \widetilde T_t&Q=0,\quad R=-2P^2/(t+1)\\
+ \widetilde U_u&R=-3P^2/2-3Q^2/4+9uQ/8,\quad\epsilon u=u\\
+ \widetilde V_v&Q=0,\quad R\text{ は任意}
+\end{array}\tag{SPT4}
+\]
+となる。
+
+\begin{proof}
+(SPQ9)の混合核の二成分を
+\[
+ B_{2,3}=x_{10}-2x_{13},\qquad B_{2,5}=2x_{15}
+ \tag{SPT5}
+\]
+と変更する。他の成分と$C_0$は変わらない。
+152の全核との比較によって、これが全巡回候補であることを確認する。
+全標識付き安定化群は(SPQ10)の$\tau$を$\epsilon s$、$\epsilon=\pm1$に制限したものと、
+その$b,c$交換との合成である。
+従って実交換子は$[a,d]$、または$\kappa[a,b]+[a,c]$へ帰着できる。
+$[a,b]$だけの場合は$b,c$交換によって$\kappa=0$に含まれる。
+
+\paragraph{交換子比の全排除}
+$[a,d]$ではSchur成分に$8x_{11}$と$2x_{11}^2+8$が現れるので候補自体がない。
+比の表示では、最終行の成分1を固定pivotとし、
+\[
+ T=(e_0-\kappa e_1,e_2,e_3,e_4,e_5),\qquad Q=T^TDT
+\]
+を用いる。これは$\kappa=0$を含む全域で有効である。
+まず$Q$には$2x_{11}^2$が現れるので$x_{11}=0$である。
+ここから$\kappa\ne0$を仮定する。三つの成分は
+\[
+ x_5x_8=0,\qquad x_{12}(\kappa-x_5)=0,\qquad x_{12}(1-x_8)=0
+ \tag{SPT6}
+\]
+を与える。$x_{12}\ne0$なら$x_5=\kappa$, $x_8=1$となって矛盾するから$x_{12}=0$である。
+$Z=\kappa x_{10}-x_9$と置けば、さらに
+\[
+ \kappa\gamma+(x_5-\kappa)Z=0,\qquad
+ \gamma+(x_8-1)Z=0
+ \tag{SPT7}
+\]
+を得る。$Z\ne0$なら二式から$x_5=\kappa x_8$となるため、(SPT6)より$x_5=x_8=0$である。
+しかしこの場合、成分$Q_{12}=0$は$\gamma=0$を与え、(SPT7)の第二式と矛盾する。
+従って$Z=\gamma=0$である。
+
+$A=x_3-\kappa x_4$, $B=x_6-\kappa x_7$と置くと、残る三成分は正確に
+\[
+ AB=\kappa/16,\qquad
+ (x_{10}-2\kappa)A+(2-\kappa x_{10})B=0,\qquad
+ (x_{10}-2\kappa)(\kappa x_{10}-2)=0.
+ \tag{SPT8}
+\]
+最初の式より$A,B$は共に非零である。第三式のどちらの因子が零でも、第二式は他方の因子も零にする。
+従って$x_{10}=2\kappa$, $x_9=\kappa x_{10}=2$、特に$\kappa^2=1$となる。
+しかしこの二比では実関係のグラフ第一列と交換子列が
+\[
+ R_0=a^2+4[a,b]+4\kappa[a,c],\qquad
+ R_4=\kappa[a,b]+[a,c],\qquad R_0-4\kappa R_4=a^2
+ \tag{SPT9}
+\]
+を満たす。補題\ref{lem:no-relation-path}の実平方障害により、全点が非正則である。
+この比の全帰着は表示した多項式恒等式だけで行われ、一般係数体のGr\"obner基底から特殊値を推定していない。
+
+\paragraph{零比の全候補}
+残る$\kappa=0$では、Schur行列が210の$[a,c]$の場合と完全に一致する。
+従って$\gamma=0$は$x_8=0,1$に分かれ、$x_8=0$では引き続き実$a^2$関係が生じる。
+$x_8=1$で$a,b$を零にした商は、今度は
+\[
+ k\langle c,d\rangle/(c^2)
+ \tag{SPT10}
+\]
+に一致する。実六関係行列の$c^2,cd,dc,d^2$への射影は、$c^2$だけを張ることを確認する。
+$d^2,cd$の二語を任意に$n$個連結した$2^n$語は全て$c^2$を含まず相異なるため、
+この商は指数成長する。従って所要のHilbert級数に反し、この境界も全排除される。
+
+$\gamma\ne0$の全候補は(SPQ14)と同じ係数表示であり、$t\ne0,1,-1$である。
+ただし実関係と実変換には$c^2$追加の影響があるため、両方を改めて検証する。
+全単冪作用は210のものから$x_1'$に$Q^2$、$x_7'$に$2Q$が加わる。
+$p,z$を零にした後、この規格化を保つ行列は
+\[
+ N\left(P,Q,R,-4P/(t+1),-2Q/(t+1)\right)
+\]
+であり、残る係数への作用は
+\[
+\begin{split}
+ u'&=u+(3t-1)Q/2,\\
+ v'&=v+(3-t)\left(P^2/(t+1)+R/2\right)
+       +\frac{2(1-t)}{t+1}Q^2-\frac{2u}{t+1}Q.
+\end{split}\tag{SPT11}
+\]
+全トップを変換して係数比較することにより、この二式を確認する。
+残る対角作用は$\operatorname{diag}(1,1,\epsilon,1)$、$\epsilon=\pm1$であり、
+$t$と$v$を保ち、$u$を$\epsilon u$へ移す。
+210にあった自由な$\lambda$は、$b^2,c^2$の係数の一致によってここでは許されない。
+
+$t\ne1/3,3$では$Q$で$u=0$、続いて$R$で$v=0$にできる。
+$t=1/3$では$u$が単冪作用で固定され、$R$で$v=0$にできるので$u\sim-u$の一族となる。
+$t=3$では$Q$で$u=0$にでき、規格化前の不変量は
+\[
+ v+u^2/16
+ \tag{SPT12}
+\]
+である。実際、(SPT11)で$t=3$と置いた変換はこの式を保つ。
+従って規格化後の$v$は自由な絶対不変量であり、(SPT1)を得る。
+
+\paragraph{全域の正則性と全同型}
+$\widetilde C(t,u,v)$の六関係が、変更後の実グラフ行列と可逆な列変換で一致することを確認する。
+$a<b<c<d$に対する六逆順語の行列式は引き続き
+$256t^3(t-1)^3/(t+1)^3$である。
+210の$C(t,u,v)$のPBW規則から変わるのは$\,db\,$の右辺だけで、
+\[
+ -\frac{t+1}{4t(t-1)}c^2
+ \tag{SPT13}
+\]
+が加わる。全右辺は左辺より小さく、四つの重なり$cba,dba,dca,dcb$の両還元の差は、
+変更後も$\mathbb Q(t,u,v)$で恒等的に零となる。
+全分母因子は$t,t-1,t+1$だけであるため、$u,v$の全特殊値と$t=1/3,3$を含む全域でPBW性が従う。
+
+さらに全トップの反巡回性、$\operatorname{Alt}_{234}F=6\gamma\,\mathrm{vol}$、
+$F=R\operatorname{diag}(A_0,\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right))R^T$、
+中央の行列式$-1/16$も変更後の行列で確認する。
+従って210と同じく、PBW双対のHilbertベクトル$(1,4,6,4,1)$と非退化トップ対合から、
+全点の四次元AS正則性とCY性を得る。
+
+正則性が分かったので、トップの一意性により、全同型は既述の全標識付き安定化群から得られる。
+$[a,c]$を$[a,c]$へ戻す同型に$b,c$交換は含まれない。
+交換子係数の規格化は$r=s$を強制し、残る対角行列は上記の符号作用だけである。
+従って(SPT11)と符号作用が全同型を尽くし、(SPT1)の必要性も成立する。
+検証器は全ての変換について規格化倍率を含めたトップの等式を確認するので、
+可逆性と関係空間の一致による十分性も保証される。
+
+\paragraph{自己同型群}
+標準形を(SPT11)で固定すれば、通常は$Q=0$, $R=-2P^2/(t+1)$となる。
+$t=3$では$Q=0$だけが必要で、$R+P^2/2$を第二加法座標に取ると二加法群が可換する。
+両場合の符号行列はこの加法部分と可換する。
+$t=1/3$では$Q$も自由で、$v'=0$の条件は
+$R=-3P^2/2-3Q^2/4+9uQ/8$となる。
+この二変数単冪群は直接行列積で$\mathbb G_a^2$に一致する。
+符号作用は$\epsilon u=u$を満たすときだけ残り、$P$を固定して$Q$の符号を変える。
+共通スカラーは中心的で、これらの行列群との交わりは自明なので、(SPT2)--(SPT4)を得る。
+\end{proof}
+
+この射影と他の階数四射影との対応は系\ref{cor:cy-one-commutator-rankfour-complete}の表に示す。

@@ -1,0 +1,123 @@
+\clearpage
+\section{Calabi--Yau層全体の分類の統合}
+\label{sec:cy-complete}
+\begin{theorem}\label{thm:cy-complete}
+本稿の分類対象のうち中山自己同型が恒等である全ての代数は、以下の互いに重ならない層で尽くされる。
+各層の引用定理は、全存在条件、全特殊値、通常同型の必要十分条件、
+全次数付き自己同型群を与える。
+\[
+ c(A)=\dim\bigl(R\cap\bigwedge^2 A_1\bigr),\qquad 0\le c(A)\le6
+\]
+とすると、分類の所在は次表の通りである。
+\begin{center}
+\begin{tabular}{c|p{12cm}}
+$c(A)$&全分類\\\hline
+$5,6$&定理\ref{thm:scalar-large-commutators}の三同型類。
+可換多項式環は $c=6$、残る二類は $c=5$。\\
+$4$&定理\ref{thm:cy-four-commutators-structure}、\ref{thm:cy-four-commutators-orbits}。
+同型類集合は $k^2\sqcup\mathbb P^1\sqcup k\sqcup\{13\text{点}\}$。\\
+$3$&下記の五つの外積型と全列係数・鉛筆型。\\
+$2$&系\ref{cor:cy-two-commutators-complete}とその三つの正則射影型。\\
+$1$&系\ref{cor:cy-one-commutator-rankfour-complete}の十六標識付き射影。
+対称階数五は系\ref{cor:cy-one-commutator-rankfive-excluded}で全排除。\\
+$0$&系\ref{cor:cy-zero-commutators-complete}および
+定理\ref{thm:cy-zero-commutators-ci22-complete}。\\
+\end{tabular}
+\end{center}
+ここでの分類は、明示的代表または有限個の厳密な許容条件と同型比較による分類である。
+例えば後述の一次低下二族の三つの有限階数条件を、単一のHankel条件だけに置き換えてはいない。
+同型類が有限個であることや、全対象に同じPBW基底があることを意味しない。
+
+\end{theorem}
+
+\begin{proof}
+$c(A)$ は生成元を線型変換しても不変であり、通常同型の存在は次数付き同型の存在と同値なので、
+表の異なる $c$ の行の間に同型はない。
+六次元関係空間から $0\le c\le6$ であり、この整数の可能性に漏れはない。
+$c\ge5$ と $c=4$ は引用した定理が既に全軌道を与えている。
+以下では、その後に細分された層の被覆を明記する。
+
+\paragraph{三交換子：五つの外積型}
+対称射影は三次元であり、対称成分非零のVeronese例外は
+定理\ref{thm:cy-veronese-exclusion}で排除される。
+残る全トップは式\eqref{eq:cy-three-mixed}の表示を持ち、
+命題\ref{prop:cy-three-five-planes}の五つの $W$ に尽きる。
+体積係数非零では最大等方型 $\alpha,\beta$ だけであり、
+体積係数零ではさらに外積制限階数 $1,2,3$ を許す。
+これらの型は全線型変換で互いに異なる。
+\begin{itemize}
+ \item $\alpha$ は系\ref{cor:cy-alpha-complete-finite-classification}で完結する。
+ 先頭三次式の滑らか・特異・可約・非被約・零の全型を含む。
+ 滑らかな先頭式の場合には、元の定理の四次行列の階数条件をそのまま保持する。
+ \item $\beta$ の体積係数零は排除済みであり、非零の場合は
+ 系\ref{cor:cy-beta-complete-finite-classification}で全支持型を尽くす。
+ 有限特異スキームの非被約な場合と、正次元の特異集合も含まれる。
+ \item 外積階数一は定理\ref{thm:cy-rankone-mixed-all-orbits}、
+ 外積階数二は定理\ref{thm:cy-ranktwo-double-zero-orbits}、
+ \ref{thm:cy-ranktwo-both-nonzero-orbits}、\ref{thm:cy-ranktwo-single-nonzero-orbits}
+ で、全係数の零境界を含めて分類される。
+\end{itemize}
+
+外積階数三では、列係数階数が一以下なら共通列零点による指数成長で排除される。
+階数二の全範囲は定理\ref{thm:cy-rankthree-column-two-regularity}、
+\ref{thm:cy-rankthree-column-two-orbits}が処理する。
+列係数階数三では、第三収縮行列の階数四が必要であり、
+定理\ref{thm:cy-rankthree-central-pencil}の $2\times3$ 一次式行列鉛筆を得る。
+その二行は分数体上独立なので、二次の最大小行列式は全て零ではない。
+その最大公約因子の次数は零、一、二のいずれかである。
+
+次数零では定数階数の六型を全て処理している。
+スカラー型は定理\ref{thm:cy-rankthree-binary-sextic}、
+半単純二重型は定理\ref{thm:cy-rankthree-double-conic-orbits}、
+三つの非半単純型は定理\ref{thm:cy-rankthree-jordan-orbits}、
+三単純固有値型は定理\ref{thm:cy-rankthree-fourpoint-original-orbits}である。
+各場合の正則性定理はそれぞれの引用先に含まれ、全特殊値を扱う。
+
+次数一では一次低下鉛筆の排除定理で五孤立型を除き、
+残存二範囲の全係数は定理\ref{thm:cy-rankthree-linear-fiber-finite-classification}で判定する。
+ここでは必ず
+\[
+ \Delta\ne0,\qquad \dim E_3=4,\quad \dim E_4=1,\quad E_5=0
+\]
+を課す。後ろ三条件は次数三・四・五の全関係行列の有限階数条件であり、
+その十分性は双対中心商のKoszul性と中心正則列から証明されている。
+Hankel行列式の非消滅だけによる簡約は、この分類の成立に必要なく、主張もしない。
+
+次数二では、定数核鉛筆の全帰着と排除の後に四範囲が残る。
+二低下点の共通根型・非交差根族は、
+定理\ref{thm:cy-rankthree-two-drop-shared-orbits}、
+\ref{thm:cy-rankthree-two-drop-disjoint-orbits}、
+Jordan型の割線・接線は
+定理\ref{thm:cy-rankthree-secant-jordan-orbits}、
+\ref{thm:cy-rankthree-tangent-jordan-orbits}で、元の全正則性と全軌道を決定している。
+従って鉛筆の階数低下を未処理のまま残してはいない。
+
+これらの分岐に使った $W$、列係数階数、第三収縮の像から得る鉛筆は、各同型定理で内在的に復元されている。
+従ってそれぞれの全同型条件が、分岐をまたぐ同型の不存在または既述の有限同一視も含めて与える。
+これで三交換子の全体が尽くされる。
+
+\paragraph{二交換子以下}
+二交換子の対称射影の七候補は、四つの排除と三つの正則部分の完全分類によって閉じている。
+これが系\ref{cor:cy-two-commutators-complete}の内容である。
+
+一交換子では一般ブロック階数制約により対称成分の階数は四または五に限られる。
+階数五の五二次式系は滑らかな円錐曲線基点型に限ることが証明され、その全CY候補は排除されている。
+階数四の標識付き射影 $(\operatorname{im}SS,U)$ は互いに異なる十六型に尽きる。
+五つの非共有Segre型と十一の共有Segre型は、
+系\ref{cor:cy-one-commutator-rankfour-complete}にまとめた全分類・排除で全て処理される。
+標識はトップテンソルから内在的に決まるので、追加の族間同型を見落とすこともない。
+
+零交換子では前節の系が像を $CI(2,2)$ に限定し、その七射影型は全て分類されている。
+従って表の全行について存在条件、特殊値、全同型、次数付き自己同型が揃う。
+\end{proof}
+
+検証器は七つの交換子次元、十六の標識付き射影とその終端定理、
+五外積型と鉛筆の最大公約因子の全次数を照合する。
+また依存証明書のPASS状態とハッシュを記録する。
+これは被覆と来歴の検証であり、先行証明の独立監査の代わりではない。
+
+本定理は中山が恒等である層の分類を与える。
+スカラー中山 $-I,\pm iI$ の層は、それぞれ
+定理\ref{thm:scalar-minus-terminal-cover}、\ref{thm:scalar-quarter-all-bases-complete}で扱う。
+これらと非スカラー終端および標準単冪解除を合わせた全対象の分類は、
+主論文の定理\ref{thm:global-classification-atlas}で与えられる。

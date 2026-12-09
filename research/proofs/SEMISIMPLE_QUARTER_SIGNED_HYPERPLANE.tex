@@ -1,0 +1,55 @@
+\section{三重・単純の四乗根符号分解における二元相似変換}
+\label{sec:semisimple-quarter-signed-hyperplane}
+\begin{theorem}\label{thm:semisimple-quarter-signed-hyperplane}
+$u^2=-1$、$\nu|_U=uI$, $\dim U=3$, $\nu(t)=-ut$ とする。全対象に内在的二平面
+$W\subset U$ と $H\in\operatorname{GL}(W)$ があって、$t$ を奇、$U$ を偶とした奇二次関係は
+$tx=H(x)t$ $(x\in W)$ の二つで尽くされる。混合トップから得る非退化対称行列 $K$ は
+\[
+ H K H^{\mathsf T}=u^{-1}K
+\]
+を満たす。$K$ を $\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ とした二元基底で、
+$H$ は $\operatorname{diag}(a,u^{-1}/a)$ または
+$\left(\begin{smallmatrix}0&a\\u^{-1}/a&0\end{smallmatrix}\right)$、$a\ne0$ である。
+$Q=-K H^{\mathsf T}$ は $W$ 上の非退化な純二次関係である。
+
+純 $U$ 四次成分の $2|2$ 行列 $F$ は交代で階数四、$Q$ はその像に属する。
+逆に、この条件を満たす $u$ 巡回の純 $U$ テンソルと上の $K,H$ は、外側の一次収縮の独立性を
+別にして、実際の二対二階数六のトップを与える。これにより全対象の存在検査を
+三元交代階数四のテンソルと二元相似変換の表示へ移せる。
+\end{theorem}
+\begin{proof}
+$U\oplus kt$ の符号分解でトップの $t$ 次数は偶数であり、$t^4$ は一巡の係数から零である。
+指標のEuler漸化式によって、偶二次関係（中山指標 $u^2=-1$）は四、奇二次関係
+（指標 $1$）は二である。$Q_{ij}=[x_ix_jtt]\Phi$, $K_{ij}=[x_itx_jt]\Phi$ と取る。
+右巡回より $K$ は対称で、$(Ut,tU)$ の順の奇行列および $(U^2,kt^2)$ 順の偶行列は
+\[
+ O=\begin{pmatrix}K&u Q^{\mathsf T}\\ u Q&u K\end{pmatrix},\qquad
+ E=\begin{pmatrix}F&Q\\-Q^{\mathsf T}&0\end{pmatrix}.
+\]
+後者で $Q$ は九成分の列とする。$O$ は階数二の対称行列である。
+
+$K=0$ なら $Q$ は階数一である。非零な単純テンソル $Q=x\otimes y$ と書けば、
+奇関係には $yt,tx$ が入り、$ytx$ が三次Koszul空間に入る。そこで $t$ が奇数回現れる成分は
+一次元で、$t^*$ による元四次テンソルの一文字収縮が張る。この収縮には先頭が $t$ で
+後続が $U^2$ となる成分 $-Q$ があるので、$ytx$ とは比例し得ない。
+$K$ の階数が一の場合、$O$ を $L J L^{\mathsf T}$ と書き、$J$ を可逆対称二行列に取る。
+$L$ の上三行・下三行は、それぞれ階数一である。実際どちらかが階数二なら、
+対応する主ブロックは階数二になる。それぞれの列像は $K$ の同一の像直線である。
+その生成元を $x$ とすれば $O$ の階数二の像は $xt,tx$ の両方を含む。
+これら二関係から交互語 $xtxt\cdots$ が任意の次数のKoszul空間に入って矛盾する。
+
+ゆえに $\operatorname{rank}K=2$、$W=\operatorname{im}K$ であり、$O$ の像の両射影は
+$W$ 上階数二である。像を $\binom{-H}{1}W$ と書けば、$O$ 自体は
+$\binom{-H}{1}uK(-H^{\mathsf T},1)$ である。従って $Q=-KH^{\mathsf T}$ および相似性を得る。
+非退化な対称二元形式には二本の等方直線があり、相似変換はそれを保つか交換する。
+これから表示の二行列を得る。偶行列の最終列より $Q$ 自体が二次関係に属する。
+$t^2$ 単独は関係に入らない。入れば全次数の $t$ の純冪がKoszul空間に入るからである。
+従って $E$ の像は $U^2$ への射影で単射である。$Q\notin\operatorname{im}F$ なら、
+交代性から $Q^{\mathsf T}$ が $\ker F$ を消さず、行列の像に $t^2$ が入って矛盾する。
+よって $Q\in\operatorname{im}F$ かつ $\operatorname{rank}F=4$。
+逆に $Fv=Q$ とすれば $Q^{\mathsf T}v=0$ なので、最後の列行を消去した $E$ の階数は
+$\operatorname{rank}F$ である。混合係数は二巡回軌道群の $K,Q$ だけで定まり、
+表示の相似性で奇階数二が成立する。これで各主張を得る。
+\end{proof}
+\path{code/verify_semisimple_quarter_signed_hyperplane.py} は両符号の元巡回、二つの主ブロック、
+関係指標および二種類の相似変換のグラフを検証する。

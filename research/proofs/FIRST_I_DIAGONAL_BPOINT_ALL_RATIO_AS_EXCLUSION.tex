@@ -1,0 +1,118 @@
+\section{親境界B点の全比率AS排除と、二冪零親平面の相異性}
+\label{sec:first-I-diagonal-Bpoint-all-ratio-AS-exclusion}
+
+前節の三比率排除を、元の十五二次式を使って全比率へ拡張する。
+一般の有理関数表示の極を除去し、比率に多項式な正表示を用いるため、
+結論は全閉係数と全内在比率で成立する。
+
+\subsection{全閉・全比率に正則な元六列源}
+引き続き
+\[
+ n\ne-1,0,1,3,\qquad u(u^2-1)(u^2+1)\ne0,\qquad
+ t=u+u^{-1},\qquad\kappa=ik
+ \tag{BA1}
+\]
+とし、$v=b-u^{-1}c$, $z=b-uc$は二次双対$E$の冪零次数一元とする。
+親$[A:C:D]=[0:1:0]$, $e=c$の元条件は
+$M_B(k)\theta=(M_{B,0}+kM_{B,1})\theta=0$である。
+この元行列に対して、$k$次数二以下の実六列$B(k)$を構成した。
+元十二位相の添字は零始まりで、自由行は
+\[
+                    (4,6,7,8,9,10).
+ \tag{BA2}
+\]
+その行への定数射影を$R$とすると
+\[
+       M_BB=0,\qquad RB=I_6,\qquad I_{12}-BR=L(k)M_B(k)
+ \tag{BA3}
+\]
+を厳密に満たす。最後の行重みは$k$次数二以下であり、全五百七十六個の
+元位相・比率係数を再乗算した。$B$の分母は$u,u^2+1$だけ、
+$L$の分母は$u,u^2+1,u-1,u+1$だけである。
+従って(BA3)は(BA1)の全閉値で評価でき、
+\[
+                 \ker M_B(k)=\operatorname{im}B(k),\qquad
+                 \operatorname{rank}M_B(k)=6
+ \tag{BA4}
+\]
+が全ての$k$で成立する。関数体で選んだ小行列式の非零を追加仮定にしていない。
+
+六位相を$\psi_0,\ldots,\psi_5$とし、正則な枠$(v,z,d,a)$の対合係数を
+$\beta_+=w(v,d,v,a)$, $\beta_-=w(z,d,z,a)$とする。
+元テンソルから直接
+\[
+ \begin{split}
+ \eta&=-\frac{(u^2-1)^3}{(1+i)u^3(u^2+1)},\\
+ \beta_+&=\eta k(k-1)(\psi_3-\psi_4),\\
+ \beta_-&=\eta u^2 k(k+1)(\psi_3-\psi_4)
+ \end{split}
+ \tag{BA5}
+\]
+を得た。全十二係数を厳密に比較している。
+
+\subsection{元十五二次式による対合積の正表示}
+元の十二位相から六位相への実変換を使い、十五必要二次式を
+元の順序のまま$Q_1,\ldots,Q_{15}$と書く。
+内容を割り去らず、$x=y=n$, $t=u+u^{-1}$を代入した式そのものである。
+次の短い恒等式が成立する。
+\[
+\begin{split}
+ \beta_+\beta_- =i\bigg(&-\frac{nu}{2(u^2+1)}Q_1
+       +\frac{3n}{8}Q_2
+       +\left(-\frac{u^2+1}{4u}+\frac{k(u^2-1)}{2u}\right)Q_3\\
+       &+\frac{u^2+1}{4u}Q_6
+       +\frac{3k(u^2-1)}{4(u^2+1)}Q_8
+       -\frac{k(u^2-1)}{u^2+1}Q_9\bigg).
+\end{split}
+ \tag{BA6}
+\]
+二次位相単項式二十一個、比率次数零から五までの全百二十六係数を、
+元入力から新しく生成した十五式で厳密に再乗算した。
+実重みの分母は$u,u^2+1$だけである。
+比率に有理関数な九行解で現れた二つの混合極は(BA6)に残らない。
+従って元必要式$Q_i=0$から、全閉係数・全比率で
+\[
+                         \beta_+\beta_-=0
+ \tag{BA7}
+\]
+が従う。
+
+\begin{theorem}\label{thm:first-I-diagonal-Bpoint-all-ratio-AS-exclusion}
+(BA1)上の元主Pfaffian可逆対象ASでは、内在比率によらず親がB点となることはない。
+二冪零元の内在親平面$K_v,K_z$は相異なり、いずれも
+$\langle v,z\rangle$と異なる。逆スカラー中山符号にも成立する。
+\end{theorem}
+
+\begin{proof}
+親が$c$なら、$z=v+(u^{-1}-u)c$と$v^2=0$から親条件は
+\[
+                    (1-\kappa)vz=(1+\kappa)zv
+ \tag{BA8}
+\]
+となる。二係数は同時には零でない。$v^2=z^2=0$と合わせて
+$vzv=zvz=0$が従う。$\kappa=\pm1$では一方の二次積が零になり、
+同じ三次零式が成立するので、この二比率を除く必要もない。
+
+従って$v,z$は双方の冪零対合のradicalに属する。
+既証の元全閉正規冪零排除定理により、元主Pf単元ASでは双方の対合階数が二であり、
+そのradicalは正確に$\langle v,z\rangle$となる。
+枠$(v,z,d,a)$は行列式$u-u^{-1}$を持つため正則であり、
+その補二方向の対合$\beta_+,\beta_-$は共に非零でなければならない。
+一方、元親条件により(BA4)の全六列源を使え、元十五必要二次式により
+(BA7)を得る。これは両対合非零に矛盾する。
+
+もし$K_v=K_z$なら、その共通平面は$v,z$を含むので
+$\langle v,z\rangle$に等しく、今排除したB点である。
+いずれか一方だけがこの平面に等しい場合も、その冪零元を選べば同じB点排除が適用される。
+ここで二冪零元の交換は$u\mapsto u^{-1}$で実現され、$t$と基底の許容条件を保つ。
+従って三平面の相異性が従う。
+形式的Gaussian係数共役は元テンソルと全恒等式を逆符号へ移し、
+全比率の集合も保つので、逆スカラー中山符号にも成立する。
+\end{proof}
+
+固定証明書は
+\path{certificates/first_I_diagonal_Bpoint_all_closed_all_ratio_AS_exclusion_and_distinct_intrinsic_nil_parent_planes.json.gz}、
+検証器は\path{code/verify_first_I_diagonal_Bpoint_all_ratio_AS_exclusion.py}である。
+有限体は小系の選択にだけ使い、全恒等式は標数零で再乗算している。
+他の親位置、正$i$六・七源上の元三一次式と構成族認識、
+一般比率の親閉補集合、$n=0,1$接合、構成外主Pf零・他形式・全AS4は未完である。

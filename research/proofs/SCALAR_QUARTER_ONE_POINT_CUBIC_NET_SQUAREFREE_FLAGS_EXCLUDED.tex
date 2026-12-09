@@ -1,0 +1,158 @@
+\clearpage
+\section{一点ネット $R_1$ の全平方なし旗の排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-cubic-net-squarefree-flags-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$ の目標 AS 正則代数で、
+ある支持平面の制限が $R_1=\langle cd,bc+d^2,bd+c^2\rangle$、
+基点集合が有限一点、かつ $a^2\notin U$ であるものは存在しない。
+全旗、全係数および全特殊値についての結論である。
+\end{theorem}
+\begin{proof}
+$U\cap aV=aW$ とし、$a$ の成分を消して $W\subset\langle b,c,d\rangle$ とする。
+二平面の消滅子の $b$ 係数が非零なら $W=\langle c-kb,d-hb\rangle$、
+零なら $W=\langle b,d-kc\rangle$ と書け、残る軸も $c,d$ の交換で覆える。
+前者を $b$-chart、後者を $c$-chart と呼び、$b$-chart の $k=h=0$ を $cd$ 旗として別に処理する。
+
+$P=(cd,bc+d^2,bd+c^2)$ と書き、各全グラフを
+\[
+ F_W(T,B)=\langle aW,P_j+T_ja^2+B_jae\ (j=1,2,3)\rangle,
+ \quad T=(t,v,x),\quad B=(u,w,y)
+\]
+とする。$e$ は $b$-chart と $cd$ 旗では $b$、$c$-chart では $c$ である。
+平面外直線の方向 $\delta$ と二次係数 $\alpha=P(\delta)$ は
+\[
+\begin{array}{c|c|c}
+ &\delta&\alpha\\\hline
+b\text{-chart}&(1,k,h)&(kh,k+h^2,h+k^2)\\
+c\text{-chart}&(0,1,k)&(k,k^2,1)\\
+cd&(1,0,0)&(0,0,0)
+\end{array}
+\]
+である。$\alpha\ne0$ は $b$-chart の $(k,h)\ne(0,0)$ および $c$-chart の全域で成立する。
+平面外の三式は $\alpha_jz^2+B_jz+T_j$ であり、共通零点を持たない。
+$\delta$ 方向の $a$-shear と $a$ の拡大縮小は
+\[
+(T,B)\mapsto(T+LB+L^2\alpha,B+2L\alpha),\qquad
+(T,B)\mapsto(A^2T,AB)
+\]
+として全持ち上げに可逆に作用する。全空間等式は検証器で確認する。
+よって補題~\ref{lem:scalar-quarter-point-line-boundary} により、
+$D=\det(\alpha,B,T)\ne0$ の一般部分と、二つの境界模型
+\[
+ \mathcal A_W(p,q,r)=F_W(\alpha,(p,q,r)),\qquad
+ \mathcal B_W(p,q,r)=F_W((p,q,r),0)
+\]
+を処理すればよい。両境界模型では $(p,q,r)$ と $\alpha$ の独立性だけを要する。
+
+\emph{一般部分。}
+$c$-chart の完全巡回核は一次元で、制約行列 $R$ の小行列式は $-D^2/16384$ である。
+$b$-chart も一次元核を持ち、小行列式は
+\[
+ -\ell(T)D^2/32768,\qquad \ell(T)=ht-kv+x
+\]
+である。$(k,h)\ne(0,0)$ では交換により $h\ne0$ としてよい。
+上記 shear に対し $D$ は不変であり、
+\[
+ \ell(T+LB+L^2\alpha)=\ell(T)+L\ell(B)+hL^2.
+\]
+$L=0,1,-1$ における値は同時には零でない。
+実際、後二値の和から第一値の二倍を引くと $2h\ne0$ である。
+従って三つの可逆変換で、小行列式非零の領域が $D\ne0$ の全域を覆う。
+両一般核の $H$ は恒等零であり、一般部分は排除される。
+
+\emph{$c$-chart の境界。}
+$\alpha=(k,k^2,1)$ とし、$f=p-kr,g=q-k^2r$ と置く。
+独立性は $(f,g)\ne(0,0)$ と同値である。
+$\mathcal A$ の小行列式の因子は $(kp-q)g$、$\mathcal B$ は $fg$ である。
+$\mathcal A$ の $g=0$ では因子 $f^2$ の完全核、$kp-q=0$ でも因子 $f^2$ の完全核がある。
+$\mathcal B$ の $g=0$ では因子 $f^2$、$f=0$ では因子 $kg^2$ の核がある。
+後者の $k=0$ は $p=0,q\ne0$ となり、別核の小行列式は $q^2/524288$ である。
+これら七境界核は全て三次元で、全 $H$ が恒等零となる。
+
+\emph{$b$-chart の $\mathcal A$。}
+以下 $h\ne0$ とし、
+\[
+ a_1=kh,\quad V=k+h^2,\quad W=h+k^2,\qquad
+ L_1=Vp-a_1q,\quad L_2=Wq-Vr,\quad L_3=Wp-a_1r
+\]
+と書く。独立性は $(L_1,L_2,L_3)\ne0$ であり、$VL_3=WL_1+a_1L_2$ である。
+一般核の小行列式の因子は $h^2L_1L_2$ である。
+$V\ne0$ なら、残る二曲面を
+\[
+ \mathcal A( a_1s,Vs,r),\qquad
+ \mathcal A(p,Vs,Ws)
+\]
+で全て覆える。対応する小行列式の因子は順に
+\[
+ h^3kV(Ws-r)^2,\qquad h^2V^2(p-a_1s)^2.
+\]
+括弧内は独立性により非零である。第一模型の $k=0$ は
+$B=(0,h^2s,r)$ となり、別核の因子 $h^4(hs-r)^2$ により処理される。
+
+$V=0$、すなわち $k=-h^2$ の場合、$a_1=-h^3\ne0$ である。
+$W\ne0,q\ne0$ なら一般核が適用できる。
+$q=0$ では $B=(p,0,r)$、独立性は
+$J=(1+h^3)p+h^2r\ne0$ である。
+対応する核の因子は $h^3(hp+r)J^2$ であり、残る $r=-hp$ では $J=p$、
+別核の因子 $h^2p^2$ が非零となる。
+$V=W=0$ では $h^3=-1$ であり、三乗根作用で $(k,h)=(-1,-1)$ に移せる。
+この作用は $k\mapsto\zeta^2k,h\mapsto\zeta h$ で、三つの根は一軌道である。
+この旗では $\alpha=(1,0,0)$、独立性は $(q,r)\ne(0,0)$ となる。
+小行列式の因子 $qr$ の核と、$q=0$ の因子 $r^2$、$r=0$ の因子 $q^2$ の二核で全て覆われる。
+以上の九境界核は全て三次元で、全 $H$ が恒等零である。
+
+\emph{$b$-chart の $\mathcal B$。}
+一般核の因子は $pL_3^2$ である。
+$p\ne0,L_3=0$ なら $k\ne0$ であり、
+\[
+ T=(kh s,q,(h+k^2)s),\qquad s\ne0,\quad q-(k+h^2)s\ne0
+\]
+と書ける。この模型の因子は $h^3k^3s((k+h^2)s-q)^2$ であり、非零である。
+$p=0$ では、$a$ の拡大縮小により $T=(0,1,r)$ または $(0,0,1)$ とできる。
+前者の因子は $h^3k(r-k)(hr-1)$、後者は $hk(k+h^2)$ である。
+
+$T=(0,1,r),k\ne0$ において $r=k$ では因子 $h^3k(hk-1)^2$ の別核がある。
+$hr=1$ も $c,d$ の交換と $a$ の拡大縮小によって同じ模型に帰着する。
+$hk=1$ の全残余は、$k\ne0$ を用いて旗の第二基底を $k$ 倍した
+\[
+ \langle a(c-kb),a(kd-b),cd,bc+d^2+a^2,bd+c^2+ka^2\rangle
+\]
+に帰着し、小行列式 $k^6/32768$ の完全核で排除される。
+$k=0$ では独立性は $hr\ne1$ であり、因子 $h^3r^2(hr-1)^2$ の核と、
+$r=0$ における小行列式 $h^2/65536$ の核が全域を覆う。
+$T=(0,0,1)$ の $k=0$ には因子 $h^4$、$k=-h^2$ には因子 $h^6$ の核があり、残余も尽くされる。
+以上、$b$-chart の $\mathcal B$ は一般核を含め十の三次元核で覆われ、全 $H$ は恒等零である。
+
+\emph{$cd$ 旗。}
+この場合 $\alpha=0$ であり、共通零点がない条件は
+$\operatorname{rank}(T,B)=2$ または $B=0,T\ne0$ である。
+$D_{12}=tw-uv,D_{13}=ty-ux,D_{23}=vy-wx$ と書く。
+一般核は三次元で、小行列式の因子は $D_{12}D_{13}$ である。
+$B\ne0,D_{12}=0,D_{13}\ne0$ では、$u\ne0$ なら $b$ の shear と $a$ の拡大縮小で
+\[
+ T=(0,0,p),\quad B=(1,q,r),\quad p\ne0
+\]
+となる。$u=0$ なら $t\ne0$ であり、
+$T=(1,q,r),B=(0,0,p),p\ne0$ となる。
+両模型には因子 $p^2$ の三次元核がある。
+$D_{13}=0,D_{12}\ne0$ は $c,d$ 交換で同様である。
+両小行列式が零で階数二なら $t=u=0$ なので、
+$T=(0,v,x),B=(0,w,y)$ の模型と因子 $D_{23}^2$ の三次元核が適用できる。
+$B=0$ の全域には五次元核があり、小行列式の因子は $tx$ である。
+$T\ne0$ の残余は交換と拡大縮小により $T=(0,p,1)$ または $(1,0,0)$ に移り、
+両模型の小行列式は定数 $-1/262144$ である。
+この七核でも全 $H$ は恒等零である。
+
+以上、一般二核、$c$-chart の境界七核、$b$-chart の $\mathcal A$ 九核、
+$\mathcal B$ 十核、$cd$ 旗の七核、計三十五の完全核で全域を覆う。
+添付検証器は各模型の名前と全リストを照合し、全三十五核について
+$MN^{\mathsf T}=0$、制約と核の小行列式、全 $H$ 恒等式を厳密に再計算する。
+核の小行列式は対応する制約小行列式の非零領域で必ず非零である。
+上記の逐次場合分けが全旗・全境界を覆い、全て目標の必要条件 $H\ne0$ に反する。
+$-\mathrm i$ は係数共役により同様である。
+\end{proof}
+全係数と全方向の行列データは次のファイルに収録する。
+\par\noindent\path{research_inputs/}\newline
+\texttt{scalar\_quarter\_one\_point\_cubic\_net\_}\newline
+\texttt{squarefree\_flags\_excluded\_witness.json}
+\par
+独立監査と全体分類は未完了である。

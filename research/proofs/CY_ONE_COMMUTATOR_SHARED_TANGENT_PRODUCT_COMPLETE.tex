@@ -1,0 +1,190 @@
+\clearpage
+\section{共有Segre型の積\texorpdfstring{$bd$}{bd}追加射影の完全分類}
+\label{sec:cy-one-commutator-shared-tangent-product-complete}
+本節では$U_0=\langle a^2,ab,ac,bc\rangle$、$U=U_0+kbd$、すなわち$S3\_bd$を分類する。
+
+\begin{theorem}\label{thm:cy-one-commutator-shared-tangent-product-complete}
+この射影の全AS正則対象は、$\lambda\in k$に対し次の六関係を持つ一族$P_\lambda$で尽くされる。
+\[
+\begin{gathered}
+ [a,b]=0,\qquad a^2+[b,c]=0,\qquad ab+ba+2[a,c]=0,\\
+ ac+ca+4[b,d]=0,\qquad bc+cb+4[a,d]=0,\\
+ bd+db+\tfrac14[a,c]-2\lambda[b,c]+2[c,d]=0.
+\end{gathered}\tag{STP1}
+\]
+全点が二次PBW、Koszul、四次元AS正則かつCYで、Hilbert級数は$(1-t)^{-4}$である。
+全同型条件は$\lambda'=\pm\lambda$である。
+全次数付き自己同型は、共通の非零スカラー倍を除いて
+\[
+ \operatorname{diag}(\epsilon,1,1,\epsilon)
+ \begin{pmatrix}
+ 1&0&q&q^2/4\\0&1&0&0\\0&0&1&q/2\\0&0&0&1
+ \end{pmatrix},\qquad
+ \epsilon=\pm1,\quad\epsilon\lambda=\lambda
+ \tag{STP2}
+\]
+で尽くされる。従って$\lambda\ne0$では$\mathbb G_m\times\mathbb G_a$、
+$\lambda=0$では$\mathbb G_m\times(\mathbb G_a\rtimes C_2)$であり、$C_2$は加法座標の符号を変える。
+\end{theorem}
+
+\begin{proof}
+全巡回混合核は(SSE1)から
+\[
+ B_{1,4}=-x_{13},\qquad B_{3,4}=x_{14},\qquad
+ B_{4,*}=(x_{13},0,0,x_{14},x_{15},0)
+ \tag{STP3}
+\]
+だけを変更して得られる。$C_0$は同じである。
+152の全核との比較も行い、この表示の網羅性を確認する。
+全標識付き安定化群は
+\[
+ a\mapsto ra,\quad b\mapsto sb,\quad c\mapsto qa+tc,\quad
+ d\mapsto va+zc+\delta d,\qquad rst\delta\ne0.
+ \tag{STP4}
+\]
+実際、$U_0$の標識を保つ群から出発すると、$b$への$a$平行移動は$bd$から$ad$を作るため禁止され、
+$d$への$b$平行移動は$b^2$を作るため禁止される。
+$b,c$交換も$bd$を$cd$へ移すため許されない。
+従って実交換子$x_{13}[a,b]+x_{14}[b,c]+x_{15}[b,d]$は、
+$[b,d]$、$[b,c]$、$[a,b]$の三軌道に帰着する。
+
+\paragraph{実交換子が$[b,d]$の全排除}
+全Schur式の$\mathbb Q$上の次数逆辞書式基底は141本である。その中の必要な帰結は
+\[
+\begin{gathered}
+ x_8^2=0,\quad x_{11}^2=4\gamma^2,\quad
+ \gamma x_2=\gamma x_7=\gamma x_{10}=\gamma x_1x_{11}=\gamma x_{11}x_{12}=0,\\
+ x_{11}(-\gamma+2x_{11}x_4)=x_{11}(\gamma+2x_{11}x_6)=0,\\
+ \gamma x_5+2x_0x_{11}^2=0,\quad
+ \gamma x_3+2x_0x_{11}x_9=0,\quad x_{12}^2x_5^2=0.
+\end{gathered}\tag{STP5}
+\]
+これらのイデアル所属は検証器が基底による厳密還元で確認する。
+
+$\gamma=0$では$x_8=x_{11}=0$となる。
+$x_5=0$なら実関係に$[b,d]$と$(bd+db)/2$が含まれ、$bd,db$の二周期で排除される。
+$x_5\ne0$なら(STP5)から$x_{12}=0$となり、残るSchur成分は順に
+$x_{10}=x_7=0$、$x_9\ne0$、$x_4=-x_6$を与える。
+全候補は$zt\ne0$、$u,p$任意として
+\[
+\begin{gathered}
+ x_0=up,\quad x_1=1/(16z)-u^2z,\quad x_2=ut,\quad x_3=p,\\
+ x_4=-uz,\quad x_5=t,\quad x_6=uz,\quad x_9=z,\quad x_{15}=1,\\
+ \text{他の }x_j,\gamma\text{ は零}
+\end{gathered}\tag{STP6}
+\]
+となる。逆代入も成立する。
+実六関係について$\mathbb Q(u,z,p,t)$上で$\dim A_3=21$となり、
+元の三次行列の階数の上限から、全許容値で$\dim A_3\ge21$である。従って全排除される。
+
+$\gamma\ne0$では$x_{11}=2\epsilon\gamma$、$\epsilon=\pm1$であり、(STP5)から全候補は
+\[
+\begin{gathered}
+ x_0=t,\quad x_3=-4\epsilon tz,\quad x_4=\epsilon/4,\quad
+ x_5=-8\gamma t,\quad x_6=-\epsilon/4,\quad x_9=z,\quad
+ x_{11}=2\epsilon\gamma,\quad x_{15}=1,\\
+ \text{他の }x_j\text{ は零}
+\end{gathered}\tag{STP7}
+\]
+となる。ここで$t,z$は任意である。
+両符号の実六関係をそれぞれ$\mathbb Q(\gamma,t,z)$上で計算すると、$\dim A_3=21$である。
+同じ小行列式の恒等消滅により、全$\gamma\ne0$、全$t,z$に下限が及び、全排除される。
+
+\paragraph{実交換子が$[b,c]$の全排除}
+この場合の基底は41本であり、
+\[
+ x_8^2=0,\quad 8\gamma^2+x_8=0,\quad8x_1^2+x_8=0,\quad
+ 2x_{11}^2-x_8=0,\quad x_0=x_2=x_5=0
+\]
+を含意する。従ってこれらの係数は全て零となる。
+残る条件は
+\[
+ x_3x_6=0,\qquad x_4x_7=0,\qquad x_3x_7+x_4x_6=-1/16.
+ \tag{STP8}
+\]
+$x_3\ne0$なら$x_6=0$、次に$x_7\ne0$, $x_4=0$であり、
+$x_3=0$なら$x_4x_6\ne0$、次に$x_7=0$である。
+従って全候補は$r\ne0$として
+\[
+ (x_3,x_7,x_4,x_6)=(r,-1/(16r),0,0)
+ \quad\text{または}\quad(0,0,r,-1/(16r))
+ \tag{STP9}
+\]
+となる。$x_9=z$, $x_{10}=t$, $x_{12}=w$は自由、$x_{14}=1$で、他の係数は零である。
+両chartの実六関係を$\mathbb Q(r,z,t,w)$上で計算すると、いずれも$\dim A_3=22$である。
+元の三次行列の階数から、全$r\ne0$、全$z,t,w$で同じ下限が成立し、全排除される。
+以上の五有理chartでは、一般点の階数を特殊点にそのまま仮定するのではなく、
+より大きな全小行列式が恒等的に零であることを用いている。
+
+\paragraph{残る全候補と一族への帰着}
+実交換子が$[a,b]$の場合、全基底は$x_8=x_{11}=0$を含意する。
+$\gamma=0$では全トップの$c^2,cd,dc,d^2$の四行が零となるため、
+$a,b$を零にした商は自由代数$k\langle c,d\rangle$であり、成長条件に反する。
+$\gamma\ne0$を$Y\gamma-1$で飽和すると、全候補は
+\[
+\begin{gathered}
+ x_0=u,\quad x_1=pz,\quad x_2=p,\quad x_3=v,\quad
+ x_7=-\gamma/2,\quad x_9=z,\quad x_{12}=\gamma/(2p),\quad x_{13}=1,\\
+ \gamma p\ne0,\qquad\text{他の }x_j\text{ は零}
+\end{gathered}\tag{STP10}
+\]
+となる。全Schur式への逆代入も成立する。
+
+規格化された交換子を保つ条件は$\delta=rt/s$である。
+共通スカラー$s$を除き、対角群を$\operatorname{diag}(\rho,1,\theta,\rho\theta)$と書けば
+\[
+ (\gamma,p,u,v,z)\longmapsto
+ (\theta\gamma,\rho^2p,\rho u/\theta,v/\theta,z/\rho)
+ \tag{STP11}
+\]
+となる。従って$\gamma=p=1$へ正規化できる。
+残る全単冪変換は
+\[
+ N(q,V,Z)=\begin{pmatrix}1&0&q&V\\0&1&0&0\\0&0&1&Z\\0&0&0&1\end{pmatrix}
+\]
+であり、その係数作用は
+\[
+ u'=u,\quad p'=p,\quad\gamma'=\gamma,\quad
+ v'=v+2V+2qz-\frac{\gamma q^2}{2p},\quad
+ z'=z+Z-\frac{\gamma q}{2p}.
+ \tag{STP12}
+\]
+従って$v,z$を常に零にでき、残る$u=\lambda$だけがパラメータである。
+$\gamma=p=1$を保つ対角条件は$\theta=1$, $\rho=\pm1$なので、全同型条件は$\lambda'=\pm\lambda$となる。
+この正規化された係数は
+\[
+ \gamma=1,\quad x_0=\lambda,\quad x_2=1,\quad
+ x_7=-1/2,\quad x_{12}=1/2,\quad x_{13}=1,
+ \qquad\text{他の }x_j\text{ は零}
+ \tag{STP13}
+\]
+であり、実六関係を可逆に組み替えると(STP1)を得る。
+
+\paragraph{全域の正則性と全自己同型}
+$a<b<c<d$の次数辞書式順序で、規則は
+\[
+\begin{array}{lll}
+ ba=ab,&ca=ac+ab,&da=ad+a^2/4+bc/2,\\
+ cb=bc+a^2,&db=bd+ab/4+ac/2,&dc=cd+\lambda a^2+ac/4+bd.
+\end{array}\tag{STP14}
+\]
+四重なり$cba,dba,dca,dcb$は全$\lambda$で解消し、パラメータを含む分母はない。
+六逆順語の係数行列の行列式は、グラフ基底の規格化で$-4$である。
+従ってPBW基底$a^ib^jc^kd^\ell$が全点で存在し、Koszul性と所要のHilbert級数を得る。
+全トップは反巡回的で、$\operatorname{Alt}_{234}F=6\gamma\,\mathrm{vol}$である。
+$\gamma=1$なので一次flatteningは階数4であり、
+$F=R\operatorname{diag}(A_0,\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right))R^T$、
+中央の行列式$-1/16$から二次flatteningは階数6である。
+PBW双対のHilbertベクトル$(1,4,6,4,1)$とこのトップ対合によりFrobenius性が成立し、
+四次元AS正則性とCY性が従う。
+
+正則性からトップの一意性を使えば、全同型は(STP4)を尽くす既述の変換から得られる。
+全トップの変換等式には規格化倍率も含めて直接検証しているため、
+可逆性と関係空間の一致による十分性も成立する。
+標準形を(STP12)で保つ条件は$Z=q/2$, $V=q^2/4$であり、
+対角部分も合わせて(STP2)を得る。
+この一変数単冪群は加法群であり、対角の符号行列は$q$を$-q$へ移す。
+共通スカラーは中心的で交わりが自明なので、定理に記した全自己同型群が従う。
+\end{proof}
+
+この射影と他の階数四射影との対応は系\ref{cor:cy-one-commutator-rankfour-complete}の表に示す。

@@ -1,0 +1,81 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の一交換子層における高さ四の排除}
+\label{sec:scalar-quarter-one-commutator-height}
+\begin{lemma}\label{lem:five-quadrics-height4-syzygies}
+四変数多項式環 $S=\Bbbk[x_0,x_1,x_2,x_3]$ の独立な五二次式が張る空間 $U$ について、
+$(U)$ の高さが四なら $\dim\operatorname{Syz}_1(U)\le2$ である。
+\end{lemma}
+\begin{proof}
+高さ四と無限体上の素イデアル回避により、$U$ から正則列となる四元 $f_0,\ldots,f_3$ を選べる。
+これらを $q$ で $U$ の基底に拡張し、
+$B=S/(f_0,\ldots,f_3)$ と置く。
+$B$ は二次完全交差の Artin Gorenstein 環で、Hilbert 級数は $(1+t)^4$、socle 次数は四である。
+$q$ の像 $\bar q\in B_2$ は、五元の独立性から非零である。
+
+非零線形写像 $\varphi:B_4\to\Bbbk$ を選び、$B_1$ 上の対称双線形形式を
+\[
+ \beta(v,w)=\varphi(\bar qvw)
+ \tag{QH1}
+\]
+で定める。$B_2$ は $B_1$ の積で生成され、$B_2\times B_2\to B_4$ は完全対なので、
+$\beta$ は非零である。
+さらに $B_3\times B_1\to B_4$ の完全性により
+\[
+ \ker\beta=\{v\in B_1:v\bar q=0\}.
+ \tag{QH2}
+\]
+
+$\beta$ の階数が一であると仮定する。
+対称階数一形式なので、ある非零の $\ell\in B_1^*$ と $\alpha\ne0$ について
+$\beta(v,w)=\alpha\ell(v)\ell(w)$ と書ける。
+$z_j=\ell(x_j)$ とし、$f\in\langle f_0,\ldots,f_3\rangle$ の係数で(QH1)を縮約すると
+\[
+ 0=\varphi(\bar q f)=\alpha f(z_0,z_1,z_2,z_3).
+ \tag{QH3}
+\]
+従って非零点 $[z_0:z_1:z_2:z_3]$ が全四二次式の共通零点となる。
+これは高さ四、すなわち Artin 商であることに反する。
+ゆえに $\operatorname{rank}\beta\ge2$ であり、(QH2)の次元は二以下となる。
+この議論は完全交差に Lefschetz 性を仮定していない。
+
+最後に、一次シジジーの $q$ の係数を取ることで
+\[
+ \operatorname{Syz}_1(U)\simeq\{v\in B_1:v\bar q=0\}
+ \tag{QH4}
+\]
+を得る。四元の二次正則列には一次係数シジジーがないため単射であり、
+逆向きは $vq\in(f_0,\ldots,f_3)_3$ を一次係数で表示すればよい。
+以上から補題が従う。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-one-commutator-height}
+中山自己同型が $\pm iI$、実交換子次元が一である対象の対称射影 $U$ は五次元であり、
+その生成する可換イデアルの高さは二または三である。
+特に射影的共通零点集合は空でない。
+この段階では、高さ三の有限な共通零点スキームを排除していない。
+\end{theorem}
+\begin{proof}
+五つの独立な二次式に共通の一次因子があれば、それらは四次元以下の空間 $\ell V$ に含まれて矛盾する。
+共通二次因子なら張る空間は一次元以下となる。
+従って高さは少なくとも二である。
+
+高さ四と仮定すると前補題から一次シジジーは二次元以下である。
+スカラー中山の一般収縮定理\ref{thm:scalar-quarter-syzygy-curve-reduction}を適用し、
+$SS$ 階数を $r$、そのシジジー支持空間を $W$、$m=\dim W$ とすると
+\[
+ 2\le m\le2,\qquad 5-r\le\binom m2,\qquad
+ \operatorname{im}(w_{SS})\subset WV.
+ \tag{QH5}
+\]
+$SS$ ブロックは零でなく、五次交代行列なので $r=2$ または四である。
+$r=2$ は $3\le\binom22=1$ となり矛盾する。
+$r=4$ なら $m=2$ であり、$U$ 内の四次元空間 $\operatorname{im}(w_{SS})$ は
+二つの一次式が生成するイデアル $(W)$ に含まれる。
+$U$ の残る一基底元を $q$ とすれば
+\[
+ (U)\subset(W,q),\qquad\operatorname{ht}(U)\le\operatorname{ht}(W,q)\le3
+ \tag{QH6}
+\]
+となり、高さ四に反する。
+従って高さ二または三だけが残る。
+\end{proof}

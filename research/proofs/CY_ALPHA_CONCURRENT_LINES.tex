@@ -1,0 +1,211 @@
+\clearpage
+\section{alpha族の共点三直線と被約先頭式の網羅}\label{sec:cy-alpha-concurrent-lines}
+\[
+ F_0=bc(b-c),\qquad h=b^2-bc+c^2,
+\quad S=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+ U=\begin{pmatrix}-1&0\\-1&1\end{pmatrix},\quad
+ \Gamma=\langle S,U\rangle\simeq S_3
+\]
+と置く。$P\in\Gamma$について$\epsilon_P=\det P$と書けば
+$F_0(P(b,c)^{\mathsf T})=\epsilon_PF_0$、$h(P(b,c)^{\mathsf T})=h$である。
+
+\begin{theorem}\label{thm:cy-alpha-concurrent-lines}
+先頭曲線が相異なる共点三直線であるalpha族は、$\gamma=1$、$H=F_0+aQ+a^2R$の次の五族で尽くされる。
+異なる族の間には同型がない。
+\begin{enumerate}
+\item $Q=Ah+d^2$, $R=Eb+Fc$。$A,E,F\in k$とし、全同型は
+\[
+ A'=A,\qquad R'=\epsilon_P R(P(b,c)^{\mathsf T}),\quad P\in\Gamma
+\]
+である。全自己同型は$\mathbb G_m\times\operatorname{Stab}_\Gamma(R)$であり、
+この有限群は$R=0$なら$S_3$、$R\ne0$かつ$EF(E+F)=0$なら$C_2$、それ以外は自明である。
+\item $Q=d(b+\lambda c)$, $R=Jc$。
+$\lambda\in k\setminus\{0,-1\}$, $J\in k$とする。
+全同型は、次の二変換が生成する六比較だけである。
+\[
+ (\lambda,J)\longmapsto(\lambda^{-1},J/\lambda^3),\qquad
+ (\lambda,J)\longmapsto\left(-\frac{\lambda}{1+\lambda},-\frac{J}{(1+\lambda)^3}\right).
+\]
+全自己同型は$\mathbb G_m\times H_\lambda$であり、
+\[
+ H_\lambda=\begin{cases}
+ C_2,&\lambda\in\{1,-2,-1/2\},\\
+ C_3,&\lambda^2+\lambda+1=0,\\
+ 1,&\text{その他}.
+ \end{cases}
+\]
+この群は$J$によらない。
+\item $Q=bd$, $R=Gd$。$G\ne0$とし、$G'\sim G$の全条件は$G'=\pm G$である。
+全自己同型は$\mathbb G_m$である。
+\item $Q=bd$, $R=Fc$。$F\in k$とし、全同型条件は$F'=\pm F$である。
+$F\ne0$での全自己同型は$\mathbb G_m\times\mathbb G_a$、
+$F=0$では$\mathbb G_m\times\mathbb G_a\times C_2$である。
+\item $Q=Ah$, $R=d$。$A\in k$とし、全同型条件は$A'\in\mu_4A$である。
+$A\ne0$では全自己同型は$\mathbb G_m\times\mathbb G_a\times C_3$となる。
+$A=0$では
+\[
+ \operatorname{Aut}_{\rm gr}(A)\simeq
+ \mathbb G_m\times(\mathbb G_a\rtimes_\chi\widetilde\Gamma),\qquad
+ \widetilde\Gamma=\{(t,P)\in k^*\times\Gamma:t^2=\det P\},\quad\chi(t,P)=t.
+\]
+この有限群$\widetilde\Gamma$の位数は12であり、奇置換の持ち上げは位数4を持つ。
+\end{enumerate}
+$\gamma=0$の共点三直線先頭式は全て除外される。
+上の全ての表示は実際に対象を与える。
+\end{theorem}
+\begin{proof}
+共点を$[0:0:1]$へ送ると先頭式は相異なる三一次式の積で、$b,c$だけに依存する。
+三根の射影正規化により非零倍の$F_0$となる。
+$\gamma=0$では商の巡回ポテンシャルの収縮階数が2なので、定理\ref{thm:cy-three-alpha}の必要条件に反する。
+$\gamma\ne0$を1にした後、$d$の倍率を変えれば先頭振幅を消せる。
+
+先頭対$(1,F_0)$の全射影変換を確認する。
+共点は内在的であり、$b,c$上では三根を置換するため、
+一般の行列は共通倍率を除く前には
+$\left(\begin{smallmatrix}\lambda P&0\\(p,q)&r\end{smallmatrix}\right)$、$P\in\Gamma$と書ける。
+先頭式の倍率は$\lambda^3\det P$、行列式は$\lambda^2r\det P$である。
+元の二つの全同型条件から$r=\lambda$が強制される。
+従って共通倍率を除けば全候補は
+\[
+ M=\begin{pmatrix}P&0\\(p,q)&1\end{pmatrix},\qquad \kappa=\det P
+\tag{L1}
+\]
+となる。
+
+$F_{0,b},F_{0,c}$は独立で、$F_{0,d}=0$である。
+$h$はその二偏導関数の補空間を張るため、$b,c$への$a$の加算で
+\[
+ Q=Ah+Bbd+Ccd+Dd^2,\qquad R=Eb+Fc+Gd
+\tag{L2}
+\]
+へ一意に規格化できる。
+このとき全三偏導関数の独立性は
+\[
+ (B,C,D,G)\ne(0,0,0,0)
+\tag{L3}
+\]
+と同値である。実際、先頭の二偏導関数が独立なので、従属があれば$H_d=0$でなければならず、
+$H_d=a(Bb+Cc+2Dd)+a^2G$である。
+$\gamma=1$で$a=0$の商は
+\[
+ [b,c]=0,\qquad [d,b]=b^2-2bc,\qquad [d,c]=c^2-2bc
+\]
+となる。可換環$k[b,c]$の通常の導分で与えられるOre表示であり、
+唯一の重なりは導分の積則により解消する。
+従ってPBW基底と四次次元15を持つ。
+商の三収縮も交代部分から独立なので、定理\ref{thm:cy-three-alpha}により(L3)を満たす全低次係数が対象を与える。
+
+$D\ne0$の場合を先に扱う。
+$d\mapsto d-(Bb+Cc)/(2D)$で二つの混合項を除き、$b,c$への$a$の加算で再び$h$補空間へ戻す。
+得られる$h$係数は$A-(B^2+BC+C^2)/(6D)$である。
+$d$への$a$の加算で$R$の$d$成分を一意に除き、相対$a$倍率で$D=1$とする。
+これが第一族である。正規形同士では混合項を零に保つ条件が$p=q=0$を強制し、
+$D=1$が$a$倍率$t=\det P$を強制する。
+従って残る作用は定理の六比較であり、その実際の行列は
+$c\operatorname{diag}(\det P,P^{\mathsf T},1)$である。
+二つの三巡回は非零の$R$を固定せず、三つの反射の固定直線は
+$E=0,F=0,E+F=0$なので、全自己同型の記述も従う。
+
+次に$D=0$, $\ell=Bb+Cc\ne0$とする。
+$d\mapsto d+pb+qc$で$Q$に$\ell(pb+qc)$が加わる。
+その$h$補空間への射影係数は
+$((2B+C)p+(B+2C)q)/3$である。
+二つの係数$2B+C,B+2C$は同時には零でないので、$A=0$にできる。
+この後の全残余shearと補正平行移動は
+\[
+ p=(B+2C)u,\quad q=-(2B+C)u,\qquad
+ w_b=-C(2B+C)u,\quad w_c=-B(B+2C)u,\quad w_d=v
+\tag{L4}
+\]
+である。$w$はshearを適用した後の座標に加える$a$の係数である。
+$K=BC(B+C)$、$H_2=B^2+BC+C^2$、$\Delta=BF-CE$と置くと、Taylor展開から
+\[
+ G'=G-3Ku,\qquad
+ \Delta'=\Delta-2H_2Gu+3KH_2u^2
+\tag{L5}
+\]
+となる。$d$への$a$の加算$v$は$R$に$v\ell$を加える。
+
+$K\ne0$なら$u=G/(3K)$で$G=0$へ送り、$v$で$R$の$b$成分を除ける。
+さらに$a$倍率で$B=1$とすれば、第二族を得る。
+その残る係数は
+\[
+ \lambda=C/B,\qquad
+ J=B^{-3}\left(\Delta-\frac{H_2G^2}{3K}\right)
+\]
+である。正規形同士では(L5)が$u=0$を強制するので、連続shearは残らない。
+$P=(p_{ij})\in\Gamma$に対し
+\[
+ \beta=p_{11}+\lambda p_{21},\qquad
+ \lambda'=\frac{p_{12}+\lambda p_{22}}{\beta},\qquad J'=\frac{J}{\beta^3}
+\tag{L6}
+\]
+となる。ここで$\beta\ne0$である。
+全ての実際の持ち上げは共通スカラー$c$を除けば
+\[
+ \begin{pmatrix}
+ \epsilon_P/\beta&0&0&-\epsilon_PJp_{21}/\beta^2\\
+ 0&p_{11}&p_{21}&0\\0&p_{12}&p_{22}&0\\0&0&0&1
+ \end{pmatrix}.
+\tag{L7}
+\]
+$S,U$を代入すれば定理の二変換を得る。
+六候補の固定方程式は、除外点$0,-1$を除くと
+$\lambda=1,-2,-1/2$または$\lambda^2+\lambda+1=0$だけである。
+それぞれの固定方程式上で$\beta^3=1$となるため、$J$も自動的に固定される。
+固定群は順に$C_2,C_3$であり、これ以外は自明である。
+(L7)は最後の対角成分が1なので、共通スカラーとの積は直積となる。
+
+$K=0$なら$\ell$は三根のいずれかの方向であり、$\Gamma$と$a$倍率で$\ell=b$とできる。
+その方向の安定化群は$\{I,U\}$である。
+(L4)の作用は、この座標では正確に
+\[
+ (E,F,G)\longmapsto(E+Gu+u^2+v,F-2Gu,G)
+\tag{L8}
+\]
+となる。$G\ne0$なら$F=E=0$に一意にでき、第三族を得る。
+$G=0$なら$E=0$にでき、第四族を得る。
+$U$の作用は$(F,G)\mapsto(-F,-G)$で、それ以外の有限比較はない。
+第四族の全残余加法群は
+\[
+ P(u)=\begin{pmatrix}
+ 1&0&-u&u^2\\0&1&0&u\\0&0&1&-2u\\0&0&0&1
+ \end{pmatrix}
+\]
+である。これは$P(u)P(v)=P(u+v)$を満たす。
+符号交換の持ち上げは$\operatorname{diag}(1,U^{\mathsf T},1)$の右上成分に$-F$を加えた行列である。
+$F=0$のときだけこれが自己同型となり、そのとき$P(u)$と可換である。
+これで第三・第四族の全同型と全自己同型を得る。
+
+最後に$B=C=D=0$とする。(L3)より$G\ne0$である。
+$d$への$b,c$の加算で$R$の二つの二元成分を一意に除き、$a$倍率で$G=1$とする。
+第五族となり、残る全条件は
+\[
+ t^2=\epsilon_P,\qquad A'=\epsilon_PtA,
+ \qquad d\mapsto d+va\text{ は任意}
+\tag{L9}
+\]
+である。従って$A$の全同型は$\mu_4$の作用だけとなる。
+$A\ne0$では$\epsilon_P=t=1$が必要で、三巡回と加法群が可換に残る。
+$A=0$では位数12の$\widetilde\Gamma$全体が残り、$d\mapsto d+va$への共役作用は$v\mapsto tv$である。
+各行列の最後の対角成分は1なので共通スカラーは独立に分裂し、表示した全群となる。
+
+分岐に用いた$D=0$、$\ell=0$、$K=0$、および(L8)の$G=0$は全残余作用で保たれる。
+各消去は表示した自由度を全て保持しており、逆変換も可逆である。
+従って五族は互いに混ざらず、全対象・全同型を尽くす。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-alpha-reduced-leading-complete}
+alpha十九係数族のうち、非零の先頭三次式が被約である全範囲を有限分類した。
+\end{corollary}
+\begin{proof}
+既約の場合は系\ref{cor:cy-alpha-irreducible-complete}で覆われる。
+可約かつ被約なら、滑らかな二次曲線と直線の和、または相異なる三直線である。
+前者は二交点か接線かで定理\ref{thm:cy-alpha-secant-conic}, \ref{thm:cy-alpha-tangent-conic}に分かれ、
+後者は三角形か共点かで定理\ref{thm:cy-alpha-triangle-cubic}と本定理に分かれる。
+これらの曲線型は線形変換で区別されるため、型の間に同型はない。
+\end{proof}
+
+\texttt{verify\_cy\_alpha\_concurrent\_lines.py}は、全有限作用、補空間射影、残余shear不変量、
+五族の実際の同型行列、全特殊値と位数12の持ち上げ群を厳密に検証する。
+各先頭式の分類を合わせた結果は系\ref{cor:cy-alpha-complete-finite-classification}に示す。

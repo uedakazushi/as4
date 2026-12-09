@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6101_combine_kplusone_originalL_certificates.py", line 14, in <module>
+    D=D//content;N=[p//content for p in N];allp=[D]+N;clear=math.lcm(*(int(c.denominator)for p in allp for c in p.to_dict().values()));cg=math.gcd(*(abs(int(c*clear))for p in allp for c in p.to_dict().values()));D*=clear/cg;N=[p*clear/cg for p in N];assert all(c.denominator==1 for p in[D]+N for c in p.to_dict().values())
+                                                                                                                                                                                                                    ^^^^^^^^^^^
+TypeError: unsupported operand type(s) for *=: 'flint.types.fmpq_mpoly.fmpq_mpoly' and 'float'

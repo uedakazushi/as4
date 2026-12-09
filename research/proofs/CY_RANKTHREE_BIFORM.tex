@@ -1,0 +1,144 @@
+\clearpage
+\section{外積階数三：二重斉次式への帰着と部分代数の障害}\label{sec:cy-rankthree-biform}
+零volumeの最後の非等方型である、外積階数三の候補を扱う。
+本節では構造と手法上の障害を証明するが、正則性の一般判定はまだ得ていない。
+
+\begin{proposition}\label{prop:cy-rankthree-biform}
+この型では基底を選んで
+\[
+ W=\Span(a\wedge b,c\wedge d,a\wedge d-b\wedge c)
+\]
+とできる。$X=(a,b)^{\mathsf T},Y=(c,d)^{\mathsf T}$とし、
+任意の対称$2\times2$行列$M_0,\ldots,M_4$を取る。
+全巡回トップの十五係数は、対称テンソルとして持ち上げた
+\begin{align*}
+ q_1&=X^{\mathsf T}M_0X+2X^{\mathsf T}M_1Y+Y^{\mathsf T}M_2Y,\\
+ q_3&=X^{\mathsf T}M_1X+2X^{\mathsf T}M_2Y+Y^{\mathsf T}M_3Y,\\
+ q_2&=X^{\mathsf T}M_2X+2X^{\mathsf T}M_3Y+Y^{\mathsf T}M_4Y
+\end{align*}
+により与えられる。対象の候補では$q_1,q_2,q_3$の独立性を課す。
+対応するデータは、二重次数$(4,2)$の式
+\[
+ \Phi(s,t;\xi,\eta)=
+ \sum_{i=0}^4\binom4i s^{4-i}t^i
+  (\xi,\eta)M_i(\xi,\eta)^{\mathsf T}
+\]
+として表せる。
+
+$W$の全線型安定化群は$\operatorname{GL}_2\times\operatorname{GL}_2$の
+$V=k^2\otimes k^2$へのテンソル積作用の像である。
+行側では二変数四次式の変数変換、列側では
+$M_i\mapsto\det(L)LM_iL^{\mathsf T}$が作用する。
+従って正則な対象同士の全同型は、$\Phi$の共通倍率と
+二つの$\operatorname{PGL}_2$作用による軌道で判定される。
+ここではその全軌道正規形や正則性の十分条件は主張しない。
+\end{proposition}
+\begin{proof}
+表示した$W$の外積対は非退化なので、命題\ref{prop:cy-three-five-planes}からこの代表を使える。
+混合トップの三十係数に全巡回条件を課す定数行列は階数十五であり、
+表示した五つの対称行列がその全核を与える。
+
+$z_0a\wedge b+z_2c\wedge d+z_1(a\wedge d-b\wedge c)$の分解可能条件は
+$z_0z_2-z_1^2=0$である。その滑らかな円錐曲線は、可換二平面
+\[
+ L_\rho=\Span(a+\rho c,b+\rho d),\qquad\rho\in\mathbb P^1
+\]
+の族を表す。実際、全ての$\rho$について$[a+\rho c,b+\rho d]=0$となる。
+この二平面族を保つ全線型写像がテンソル積作用であることは、次のように直接分かる。
+二つの異なる平面を$e_0\otimes k^2,e_1\otimes k^2$と取る。
+各平面上の写像を$L_0,L_1$とすると、第三の平面
+$(e_0+e_1)\otimes k^2$の像が同じ族に属する条件から、$L_0,L_1$は比例する。
+従って写像は行側と列側のテンソル積である。
+
+行の加算$Y\mapsto Y+\rho X$では
+\[
+ M_i\longmapsto\sum_{j=0}^{4-i}\binom{4-i}{j}\rho^jM_{i+j},
+\]
+行の対角変換では$M_i\mapsto r^{4-i}s^iM_i$、行交換では$M_i\mapsto M_{4-i}$となる。
+これが四次式の標準変数変換である。列変換の式も対称二次式と外積の変換から従う。
+全恒等式を厳密検証した。
+正則対象ではトップ空間が一次元なので、全関係空間を保つ同型はトップを共通倍率まで保つ。
+逆にそのようなトップ変換は関係空間を一致させる。
+\end{proof}
+
+\begin{proposition}\label{prop:cy-rankthree-dual-segre}
+この型の二次双対は、次の四関係を持つ代数の商である。
+\[
+ ac=ca,\qquad bd=db,\qquad ad=cb,\qquad da=bc.
+\]
+この四関係の代数はSegre積
+\[
+ k[u,v]\mathbin{\#}k\langle s,t\rangle
+   =\bigoplus_{n\ge0} k[u,v]_n\otimes k\langle s,t\rangle_n
+\]
+に同型であり、その次数$n$の次元は$(n+1)2^n$である。
+候補の二次双対を得るためには、さらに六つの独立な二次関係を課す。
+\end{proposition}
+\begin{proof}
+対称関係$q_i$では$ad$と$bc$の係数が等しい。
+これと$W$の直交補を合わせると、双対側に表示した四関係が入ることを直接確認できる。
+$a=u\otimes s,b=u\otimes t,c=v\otimes s,d=v\otimes t$と置く。
+四つの書換え
+\[
+ ca\to ac,\quad cb\to ad,\quad da\to bc,\quad db\to bd
+\]
+は列の文字列を保ったまま、行の文字$v,u$を$u,v$へ並べ替える。
+三文字の重なりは存在せず、行の転倒数が減少するので、正規語は一意である。
+各次数で行の$v$の個数が$n+1$通り、列の文字列が$2^n$通りあり、
+これらの像はSegre積の基底そのものである。
+元の六関係が独立なら双対の二次関係は十次元なので、残る六関係の主張も従う。
+この商表示だけからKoszul性は結論しない。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-rankthree-no-as3-subalgebra}
+十五係数候補の非空なZariski開部分では、
+次数一の三次元部分空間で生成される三生成元二次AS正則部分代数は存在しない。
+従って前節の三生成元正則代数の融合構成を、そのままこの一般部分へ適用することはできない。
+これは階数三のAS正則性自体を否定する主張ではない。
+\end{theorem}
+\begin{proof}
+$Q_i$を$q_i$の対称行列とし、判別式曲線
+\[
+ f(x,y,z)=\det(xQ_1+yQ_2+zQ_3)=0\quad\subset\mathbb P^2
+\]
+が滑らかである開条件を考える。
+この条件は非空である。具体的には、行列を
+\[
+\begin{array}{lll}
+M_0=\left(\begin{smallmatrix}h_0&h_1\\h_1&h_2\end{smallmatrix}\right),&
+M_1=\left(\begin{smallmatrix}h_6&h_7\\h_7&h_9\end{smallmatrix}\right),&
+M_2=\left(\begin{smallmatrix}h_8&h_{10}\\h_{10}&h_{11}\end{smallmatrix}\right),\\
+M_3=\left(\begin{smallmatrix}h_{12}&h_{13}\\h_{13}&h_{14}\end{smallmatrix}\right),&
+M_4=\left(\begin{smallmatrix}h_3&h_4\\h_4&h_5\end{smallmatrix}\right)
+\end{array}
+\]
+と書き、$h_i=(-1)^i(i+1)$とすればよい。
+厳密証明書は、この点の整数係数四次式$f$と、
+$f_x,f_y,f_z$に全四次単項式を掛ける$36\times45$行列を記録する。
+その三十六次小行列式は法101で非零であるため、整数としても非零である。
+従って標数零でJacobianイデアルが全七次式を含み、
+三つの偏微分は射影空間で共通零点を持たない。
+ここでの有限体計算は整数小行列式の非消滅証明であり、
+有限体上のHilbert一致を正則性へ置き換えるものではない。
+同じ小行列式の非零条件は、十五係数上の非空な開集合を与える。
+
+滑らかな平面四次曲線は幾何学的に既約である。
+実際、二つの正次数成分があれば射影平面で交わり、その交点は特異点となる。
+任意の三平面$T\subset V$について、もし
+$U\cap\operatorname{Sym}^2T$が二次元以上なら、
+対応する二次形式の束は共通の核直線を持つ。
+その束の全行列式が零なので、$f$は直線を因子に持ち、既約性に反する。
+従って$\dim(U\cap\operatorname{Sym}^2T)\le1$である。
+また$\bigwedge^2T$は外積対について全等方的であり、
+非退化な三次元二次空間$W$の全等方部分空間は高々一次元なので、
+$\dim(W\cap\bigwedge^2T)\le1$である。
+$R=U\oplus W$と対称・交代分解から
+\[
+ \dim\bigl(R\cap(T\otimes T)\bigr)\le2
+\]
+となる。一方、三生成元二次AS正則代数なら、この二次関係空間は三次元でなければならない。
+これが所望の障害である。
+\end{proof}
+
+上の明示候補についても、AS正則性は本節では証明していない。
+次の課題は、二重斉次式や双対Segre商の構造からKoszul性と全退化条件を判定することである。

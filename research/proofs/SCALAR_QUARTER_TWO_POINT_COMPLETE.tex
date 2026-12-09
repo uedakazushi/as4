@@ -1,0 +1,124 @@
+\clearpage
+\section{スカラー中山一交換子層の有限二点支持の完全分類}
+\label{sec:scalar-quarter-two-point-complete}
+\begin{theorem}\label{thm:scalar-quarter-two-point-complete}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が正確に二点である対象は、
+正確に定理\ref{thm:scalar-quarter-two-point-third-net-ore-model-complete}の
+\[
+ O^{(2)}_{P,Q}\ (PQ\ne1),\qquad O^{(1)}_h\ (h\ne0),\qquad O^{(0)}
+ \tag{Q2FC1}
+\]
+とその係数共役である。平面制限の次元や平方旗の有無を追加仮定しない。
+通常同型の必要十分条件はそれぞれ
+$\{P,Q\}=\{P',Q'\}$、$h=h'$、一同型類であり、異なる型・異なる中山符号の間に同型はない。
+全次数付き自己同型群も同じ Ore 模型の定理のとおりである。
+\end{theorem}
+\begin{proof}[残余と二元四次式の全型]
+定理\ref{thm:scalar-quarter-two-point-plane-net-stratum-complete}により、残るのは全支持平面で制限次元が四となる場合だけである。
+定理\ref{thm:scalar-quarter-two-point-all-plane-four-structure}の五係数表示を用いる。
+補題\ref{lem:scalar-quarter-all-plane-four-two-syzygies}と
+命題\ref{prop:scalar-quarter-all-plane-four-contraction-two}により、収縮支持は $S=\langle a,d\rangle$、
+$\operatorname{im}(w_{SS})=U_0$、唯一の交換子は $ad-da$ の非零倍数となる。
+
+五係数に二元四次式
+\[
+ F(X,Y)=r_0X^4+4r_1X^3Y+6r_2X^2Y^2+4r_3XY^3+r_4Y^4
+ \tag{Q2FC2}
+\]
+を対応させる。$a\mapsto a+hd,d\mapsto d$ に対し、核の三次式の係数基底を戻す変換は
+\[
+ P_h=\begin{pmatrix}
+ 1&-3h&3h^2&-h^3\\0&1&-2h&h^2\\0&0&1&-h\\0&0&0&1
+ \end{pmatrix}.
+ \tag{Q2FC3}
+\]
+新しい $a,d$ の座標を $P_h^{-1}$ で計算すると、正確に $F(X,Y+hX)$ の五係数となる。
+$a\mapsto Aa,d\mapsto Dd$ では、核の係数基底を
+$\operatorname{diag}(D^3,AD^2,A^2D,A^3)$ で変えると
+$F(AX,DY)/(A^3D^3)$ となる。
+$a,d$ の交換は全体の符号を除いて $F(Y,X)$ に対応する。
+これらは $GL_2$ を生成するので、四次式の射影変換を全て許せる。
+五係数の共通非零倍は $S$ と $U_0$ を変えない。
+
+(Q2RF1) の二行が従属となるのは、$F=0$ または $F$ が一次式の四乗である場合に限る。
+実際、両行が非零で従属なら連続係数は等比列となり、端の一行が零の場合も四乗となる。
+従って四重根は現在の表示から除かれる。
+残る根の重複分布は $1+1+1+1,2+2,3+1,2+1+1$ である。
+四つの相異なる点では二組を交換する射影的対合を取り、その固定点を零と無限遠に移すと根は
+$\{u,-u,v,-v\}$、$uv\ne0$ となる。
+変数と全体の倍率により先頭・末尾係数をともに一にできる。
+$2+2$ も同じ偶四次式の形にできる。
+$3+1$ と $2+1+1$ は三点以下の射影正規化で処理できる。
+よって全体は
+\[
+ F=X^4+6\lambda X^2Y^2+Y^4,\qquad F=4X^3Y,\qquad F=X^4+6X^2Y^2
+ \tag{Q2FC4}
+\]
+で覆われる。これは被覆のための表示で、$\lambda$ の重複を除いた分類は必要としない。
+\end{proof}
+
+\begin{proof}[三族の全トップを線形に解く]
+各場合に $V$ の基底を取り直すと、$U_0$ とその対称二次式空間内の補空間基底 $Q$ は
+\[
+\begin{array}{c|l|l}
+ \text{型}&U_0\text{ の基底}&Q\text{ の基底}\\\hline
+ \lambda&ab-cd,\ ad-\lambda ab,\ a^2-bd-\lambda ac,\ d^2-\lambda bd-ac
+ &b^2,bc,c^2,ab,ac,bd\\
+ 3+1&ac,\ d^2,\ a^2-bd,\ ab-cd&b^2,bc,c^2,a^2,ab,ad\\
+ 2+1+1&ac,\ ad-bd,\ ab-cd,\ a^2-ab-d^2&b^2,bc,c^2,ab,ad,d^2
+\end{array}\tag{Q2FC5}
+\]
+となる。$q$ を $Q$ の任意の線形結合として $U=U_0+\Bbbk q$ と書く。
+トップの対称・対称部分は $\bigwedge^2U_0$ に入る。
+$q$ に対応する混合部分は非零の $q\wedge(ad-da)$ であり、その係数を $q$ に吸収する。
+残る部分は $U_0\wedge K$ と $\bigwedge^2K$ である。
+従って全トップは
+\[
+ \bigwedge^2U_0\ +\ U_0\wedge K\ +\ \bigwedge^2K\ +\ Q\wedge(ad-da)
+ \tag{Q2FC6}
+\]
+という $6+24+15+6=51$ 次元空間の巡回核に含まれる。
+これにより、未知の $q$ の六係数も巡回制約の線形未知数として扱える。
+
+三族の完全核はいずれも六次元である。核係数を $z_0,\ldots,z_5$ とすると
+\[
+\begin{array}{c|l|l|l}
+ \text{型}&\det N_*&\det M_*&q\text{ の }Q\text{ 係数}\\\hline
+ \lambda&4096&-128i(\lambda^2-1)&4(z_0,z_1,z_2,z_3,z_4,z_5)\\
+ 3+1&512&256i&(4z_0,4z_1,4z_2,2z_3,2z_4,2z_5)\\
+ 2+1+1&4096&-128(1+i)&4(z_0,z_1,z_2,z_3,z_4,z_5)
+\end{array}\tag{Q2FC7}
+\]
+である。全て $MN^{\mathsf T}=0$ を厳密に検証する。
+第一族の $\lambda=1,-1$ では、それぞれ別の制約小行列式が $128$ となる。
+核小行列式 $4096$ は全 $\lambda$ で非零なので、同じ多項式核が両例外にもそのまま完全核を与える。
+従って全パラメータが含まれる。
+\end{proof}
+
+\begin{proof}[九つの恒等式による残余の全排除]
+係数行列の基底を $U_0$ の四元、$q$、六交換子の順に取る。
+位相補正と非零定数倍により $q$ と $ad-da$ の成分を一とし、それ以外の $q$ 行成分は零となる。
+この交代行列を $C$、対称四次ブロックの Pfaffian の有理内容を除いたものを $H$ とする。
+必要な対称階数四条件は $H\ne0$ である。
+交換子の順序を $ab,ac,ad,bc,bd,cd$ とし、
+$(j,k)$ を $\{5,6,8,9,10\}$ の辞書式順の十対とする。
+$C$ の添字 $0,1,2,3,j,k$ の六次 Pfaffian から有理内容を除いたものを $P_0,\ldots,P_9$ とすると、
+全三族で同じ恒等式
+\[
+ P_2=-z_0H,\qquad P_3+P_5=-z_1H,\qquad P_6=-z_2H
+ \tag{Q2FC8}
+\]
+が成り立つ。
+各六次 Pfaffian は、$q$ と $ad-da$ の二添字を加えた八次 Pfaffian に符号を除いて等しい。
+従って全トップの必要な階数六条件は全 $P_j=0$ を強制する。
+$H\ne0$ と (Q2FC8) より $z_0=z_1=z_2=0$ となる。
+しかし (Q2FC5),(Q2FC7) より、このとき $q$ の支持直線への制限は零である。
+すると $U\subset SV$ となり直線全体が基点になるため、有限基点の仮定に反する。
+これで全平面四次元の残余は全排除される。
+既に完了した平面三次元層と合わせて正符号の完全分類を得て、係数共役により負符号も従う。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_complete.py}。\par
+四次式の全基本変換、三完全核と両例外、九つの Pfaffian 恒等式を厳密に確認する。
+独立監査と新規性調査は未完了である。一点支持、零交換子層、他の大域層と全体分類も残る。

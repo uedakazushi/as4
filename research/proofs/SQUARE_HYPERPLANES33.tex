@@ -1,0 +1,156 @@
+\section{両側平方超平面の網羅性}\label{sec:square-hyperplanes33}
+前節までと同じく$a^4=-1$、$\nu=\operatorname{diag}(a,a,-a,-a)$とする。
+$U=\langle X,Y\rangle$、$V=\langle S,Z\rangle$と書く。
+\begin{theorem}\label{thm:square-hyperplanes33}
+偶関係の両射影が階数三で、その直交補が両方とも平方の直線である対象は、
+既存の$\mathcal E_b$、$b^4=-1$で尽くされる。
+従ってこの部分の同型類は四点であり、各次数付き自己同型群は
+$(\Gm)^2\times C_2$である。
+\end{theorem}
+\begin{proof}
+直交補を$(X^*)^2,(S^*)^2$とする。
+三次交差の基底は$XYX,XYY,YXY,YYX,YYY$と、その$S,Z$版である。
+二つの$U$三次係数を$c_0,\ldots,c_4$と$c_5,\ldots,c_9$、
+二つの$V$三次係数を$b_0,\ldots,b_4$と$b_5,\ldots,b_9$とする。
+既存の巡回テンソルの係数順序では
+\[
+ A_1=(0,0,c_0,c_1,0,c_2,c_3,c_4),\quad
+ A_2=(0,0,c_5,c_6,0,c_7,c_8,c_9),
+\]
+$B$の許される十位置は$2,3,5,6,7,10,11,13,14,15$である。
+
+\textbf{可逆行列の十二領域。}
+混合flatteningの上三行を$T$、下三行を$B$とし、順序を
+$(XY,YX,YY)$、$(SZ,ZS,ZZ)$とする。
+階数三の両射影の仮定により、ただ一つの$H\in\mathrm{GL}_3$があって$B=HT$となる。
+平方直線を保つ生成元変換が三次元射影に誘導する行列は
+\[
+ D(r,s,t)=\begin{pmatrix}r&0&0\\0&r&0\\s&s&t\end{pmatrix},\qquad rt\ne0.
+\]
+実際、$X\mapsto\alpha X+\beta Y$, $Y\mapsto\delta Y$では
+$r=\alpha\delta,s=\beta\delta,t=\delta^2$である。代数閉性により任意の$r,s,t$を実現できる。
+従って$H\mapsto D_VHD_U^{-1}$を用いてよい。
+以下の各行では常に$\det H\ne0$を要求する。
+\[
+\begin{array}{c|c|c}
+ &H&\text{追加条件}\\\hline
+ I_1&\left(\begin{smallmatrix}0&1&1\\x&y&z\\1&v&0\end{smallmatrix}\right)&z+1\ne0\\[5pt]
+ I_2&\left(\begin{smallmatrix}0&1&1\\x&y&z\\0&1&0\end{smallmatrix}\right)&z+1\ne0\\[5pt]
+ I_3&\left(\begin{smallmatrix}0&0&1\\1&y&z\\1&v&0\end{smallmatrix}\right)&z+1\ne0\\[5pt]
+ I_4&\left(\begin{smallmatrix}0&0&1\\0&1&z\\1&v&0\end{smallmatrix}\right)&z+1\ne0\\[5pt]
+ I_5&\left(\begin{smallmatrix}0&0&1\\1&y&z\\0&1&0\end{smallmatrix}\right)&z+1\ne0\\[5pt]
+ II_1&\left(\begin{smallmatrix}0&x&1\\1&y&-1\\0&1&z\end{smallmatrix}\right)&1\\[5pt]
+ II_2&\left(\begin{smallmatrix}0&x&1\\1&y&-1\\0&0&1\end{smallmatrix}\right)&1\\[5pt]
+ II_3&\left(\begin{smallmatrix}0&x&1\\0&1-x&-1\\1&0&z\end{smallmatrix}\right)&1\\[5pt]
+ III_1&\left(\begin{smallmatrix}1&x&0\\y&z&0\\0&0&1\end{smallmatrix}\right)&x+z-1-y\ne0\\[5pt]
+ III_2&\left(\begin{smallmatrix}0&1&0\\x&y&0\\0&0&1\end{smallmatrix}\right)&1+y-x\ne0\\[5pt]
+ III_3&\left(\begin{smallmatrix}x&y&0\\1-x&1-y&0\\0&0&1\end{smallmatrix}\right)&1\\[5pt]
+ III_4&\left(\begin{smallmatrix}x&y&0\\1-x&1-y&0\\0&1&1\end{smallmatrix}\right)&1
+\end{array}
+\]
+この表の網羅性を説明する。右上二成分が非零なら、その第一成分を非零にできる。
+第二成分だけが非零の場合は反対代数を取り、最初の二行・二列を同時交換する。
+反対代数も対象の条件を保ち、中山固有値は逆になるので$a^4=-1$の範囲に留まる。
+右側の非対角変換で$h_{00}=0$、倍率で$h_{02}=1$とする。
+$h_{12}=z\ne-1$なら左側の非対角変換で$h_{22}=0$とできる。
+$h_{01},h_{20}$の零・非零、および残る左下二成分の非零性に従って、
+独立な二つの倍率で$I_1,\ldots,I_5$を得る。
+$z=-1$なら、$h_{10}\ne0$の場合に$h_{20}=0,h_{10}=1$とし、
+$h_{21}$が非零なら$II_1$、零なら$h_{22}\ne0$を正規化して$II_2$となる。
+$h_{10}=0$なら可逆性から$h_{20}\ne0$かつ$h_{01}+h_{11}\ne0$で、
+$h_{21}=0,h_{20}=1,h_{01}+h_{11}=1$として$II_3$を得る。
+
+右上二成分が零なら$h_{22}\ne0$である。
+左上$2\times2$ブロックの二列の和の差を$\Delta$とする。
+$\Delta\ne0$なら二つの非対角変換で左下二成分を消し、$h_{22}=1$とする。
+左上の第一成分が零か否かに応じて$III_1,III_2$となる。
+$\Delta=0$なら共通の列和は可逆性から非零であり、これを一に正規化する。
+$h_{20}=0,h_{22}=1$とした後の$h_{21}$を零または一にして$III_3,III_4$を得る。
+この最後の場合分けには反対代数を用いていない。
+
+\textbf{自由代数商を除いた有限消去。}
+$B$係数からその$24$成分への写像は単射であり、余核は十四次元である。
+従って$B=HT$の適合条件は$L(H)c=0$という$14\times10$線形系になる。
+$\mathbb Q[a]/(a^4+1)$の定数単元のみで消去し、$c=C(H)r$, $M(H)r=0$を得る。
+十二領域の残る未知数の個数は順に
+\[
+4,1,1,0,0,4,4,2,4,4,5,4.
+\]
+$r$の最初の非零成分を一にする三十三射影領域が全てを覆う。
+
+ここで
+\[
+ c_0=c_1=c_3=b_0=b_1=b_3=0
+\]
+なら、全二次関係は$Y=Z=0$で零になる。
+よって自由代数$k\langle X,S\rangle$が商として残り、多項式的成長に反する。
+この六係数を$V_1,\ldots,V_6$とし、少なくとも一つが非零の場合だけを扱う。
+
+各射影領域で、$M(H)r=0$と
+$1-q\det(H)\cdot(\text{追加条件の多項式})=0$を生成元とするイデアルを$I$とする。
+二つの領域を除き、付属証明書は必要条件$f$ごと、非零多項式$V_j$ごとに
+\[
+ V_j^{n_j}f=\sum_\ell C_{\ell j}I_\ell
+ \quad\text{in }\mathbb Q[a,\text{領域変数},q]/(a^4+1)
+\]
+という恒等式を与える。$V_j\ne0$の各点で$f=0$が従う。
+定数単元消去、元の生成元、六係数、全恒等式をPython検証器が再構成して検算する。
+発見に用いた消去ソフトの実行結果を、所属の証明なしに採用してはいない。
+必要条件の結果は次の通りである。$j$は$r_j$を最初の非零成分とする添字である。
+\[
+\begin{array}{c|c|l}
+\text{領域}&j&\text{残る必要条件}\\\hline
+ I_1&0&\begin{gathered}x=z,\ y=z+1,\ v=-1,\ r_1=0,\\r_2=a^2(1-z),\ r_3=1-(1+a^2)z,\ z^2=-a^2\end{gathered}\\
+ I_1&1&x=a^2,\ y=0,\ v=-a^2,\ r_2=r_3=0\\
+ II_2&0&x=-a^2,\ y=0,\ r_1=r_2=r_3=0\\
+ III_2&0&x=a^2,\ y=0,\ r_1=r_2=r_3=0\\
+ III_2&1&x^2=-a^2,\ y=0,\ r_2=r_3=0
+\end{array}
+\]
+他の領域では必要条件$1=0$を得るか、六係数が恒等的に零である。
+
+表の最初の二行だけは、巨大な所属証明書を避けるため次の短い計算で処理する。
+$I_1,j=0$では元の適合条件の下で六係数が全て$r_1+r_2$の倍数で、定数単元倍も含む。
+従って$S=r_1+r_2\ne0$である。元の三つの式から
+\[
+ x=z,\qquad y=z+a^2z^2,\qquad r_1(v+a^2)=0
+\]
+を得る。$r_1=0$と$v=-a^2$に分け、これらを元の全八式へ代入する。
+前者は$\det H(z+1)S\ne0$を加えた多項式イデアルから表の第一行を与え、
+後者の同じ局所化イデアルは単位イデアルとなる。
+二つの小さなGr\"obner計算は$\mathbb Q[a]/(a^4+1)$上で検証器が毎回行う。
+$I_1,j=1$では$S=1+r_2\ne0$であり、元の式が
+\[
+ v=-a^2,\quad y=z+a^2xz,\quad x(a^2x+1)=0
+\]
+を与える。行列式は$-a^2x(1+z)$なので$x\ne0$、従って$x=a^2,y=0$である。
+残る式を$z+1\ne0$で局所化すると$r_2=r_3=0$を得る。
+
+\textbf{候補の排除と同定。}
+表の第二、三、四行では、係数を復元すると$T$の第三行が零である。
+これは射影階数三に反する。
+第一行には$z=\pm a^3$の二候補があり、全三十二係数を復元した関係空間について
+\[
+ (\dim A_0,\ldots,\dim A_4)=(1,4,10,20,36)
+\]
+となる。最後の数は必要な$35$と異なる。この計算は$a^4+1$の数体上の厳密階数である。
+
+最後の行では$x=\epsilon a^3$, $\epsilon=\pm1$であり、復元した六関係は
+\begin{align*}
+ XY+\epsilon a^3ZS&=0,&XS+\epsilon a^2SX&=0,&XZ+\epsilon aYS&=0,\\
+ YX+SZ&=0,&Y^2+Z^2&=0,&SY-a^2ZX&=0.
+\end{align*}
+全flattening列がこの六関係に含まれ、六本は異なる主成分を持つため独立である。
+固定した$i^2=-1$を$i=\sigma a^2$, $\sigma=\pm1$と書くと、
+この表示は$\mathcal E_{\epsilon\sigma a}$と同型である。
+固有基底の置換と非零対角倍率による関係空間の一致を検証器で全四符号について確認する。
+従って正則性、族内同型の必要十分条件、自己同型群は
+定理\ref{thm:fe-all-values}から従う。
+反対代数を必要とした$I,II$の領域は全て排除されたため、
+反対代数同値を代数同型と取り違えることもない。
+\end{proof}
+
+\begin{remark}
+この定理の範囲は両側平方型だけである。残る一般量子比、他の中山スペクトル、
+全体の網羅性、および新証明の独立監査は未完了である。
+\end{remark}

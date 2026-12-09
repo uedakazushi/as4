@@ -1,0 +1,13 @@
+{
+  "status": "CURRENT_MASS_DIAGNOSTIC_COMBINE_ZEROING_WITH_UNIT_SYZYGY_BEFORE_NEXT_G",
+  "input_raw_sha256": "ddb2c3c396baa12c6a9c6714e03e338d636135579c10cd1c42b3183409b88afc",
+  "potential_zeroable_sources": 53,
+  "predicted_NN_saving": 56426,
+  "input_NN": 46575420,
+  "predicted_fraction": 0.001211497394977866,
+  "actual_failed_G_partial_RAW_bytes": 2147484860,
+  "full_actual_candidate_equality_verification_still_required": true,
+  "decision": "Current NN saving is 56,426 (0.12%); this alone does not bound future Gaussian fill-in. Zeroing redundant columns also prevents their future Gaussian fill-in. Combine the 53 candidate zeroings with a lower-degree three-source unit-vector replacement, and require actual whole-output and all-column checks before accepting either.",
+  "mathematical_module_operation_applied": false,
+  "current_NN_fraction_is_not_a_proof_of_post_G_capacity": true
+}

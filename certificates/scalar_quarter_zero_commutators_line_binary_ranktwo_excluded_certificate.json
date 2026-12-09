@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Entire c0 scalar +/-i projection U=<a^2,b^2,ac,ad,bc,bd> has no rank-six top with invertible SS block.",
+  "full_kernel_dimension": 17,
+  "primitive_quartic_count": 479,
+  "exact_QQ_unit_replay": {
+    "case": "all_primitive_Pfaffians",
+    "singular_version": "4.4.1",
+    "script_sha256": "2708d60a2c80790426e5ec718097f2845695b4b9d469b8c7ec560ea8f4707f67",
+    "script": "certificates/scalar_quarter_zero_commutators_line_binary_ranktwo_excluded/all_primitive_Pfaffians.sing"
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Other four line projections are not excluded by this result.",
+    "Global AS4 classification remains incomplete."
+  ]
+}

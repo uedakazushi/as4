@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-12",
+  "version": "v2",
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "period2": {
+    "primal_critical_pairs": 8,
+    "dual_critical_pairs": 40,
+    "frobenius_pairings": 10,
+    "associativity_checks": 8192,
+    "status": "PASS"
+  },
+  "period4": {
+    "primal_critical_pairs": 16,
+    "dual_critical_pairs": 80,
+    "frobenius_pairings": 20,
+    "associativity_checks": 3176,
+    "P0_zero_minors": 0,
+    "P2_zero_minors": 3,
+    "printed_minor_table": "PASS",
+    "status": "PASS"
+  },
+  "proof_review": "Homological argument, Ore interpretation, point-locus exhaustion, Galois/projective obstruction and general four-periodicity checked in manuscript; not a third-party audit or formal proof.",
+  "novelty": "Not verified. Main inputs recovered from user Library manuscripts dated 2026-10-28.",
+  "typesetting": {
+    "engine": "LuaLaTeX / latexmk",
+    "paper_pages": 11,
+    "plan_pages": 3,
+    "notes_pages": 2,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "missing_glyphs": false
+  },
+  "code_sha256": {
+    "nc_rewrite.py": "5d87b4678d1d928a02cd6a848a8641ae840a7f28736332b6b0fa5271c476e19d",
+    "verify_period4.py": "f5ced5fa779f29df8f535c0e1dbdf1aa82e2c0a3332cb14f957d9caab1313ca8",
+    "verify_periodicity.py": "6ce7b9fc30702888bfb79d72f68327f27eb398749940a281e736e19fe959b0e8"
+  }
+}

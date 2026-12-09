@@ -1,0 +1,54 @@
+\section{次の四次実分母G7との全閉交点}
+\label{sec:first-I-G7-intersection}
+
+$G_7(k,\tau)$を、固定した百七十三scalarの因数表にある唯一の双次数$(7,4)$既約因子とする。
+全係数は\path{research_inputs/first_I_A0_scalar_factors.json}と
+\path{research_inputs/first_I_G7_scalar_pole_intersections.json}に固定する。
+
+\begin{proposition}\label{prop:first-I-G7-intersection}
+$S_{21}$内で
+\[
+ F_d(\kappa,\tau)=G_7(\kappa^{-1},\tau)=0,
+ \qquad d=15,38
+\]
+を満たす係数対は、それぞれ次数$61$、$154$の単一既約数体の全埋込みで尽くされる。
+両者は相異なる全$215$係数対である。本命題はそのAS排除を主張しない。
+\end{proposition}
+
+\begin{proof}
+$k=\kappa^{-1}$とし、$\widehat F_d(k,\tau)=k^d F_d(k^{-1},\tau)$と置く。
+$\tau$についてのresultantを整数多項式として完全因数分解すると、非零整数定数倍を除き
+\[
+\begin{array}{c|l}
+d&\operatorname{Res}_{\tau}(\widehat F_d,G_7)\\\hline
+15&k^{13}(k+1)^6(k-1)^{26}h_{61}(k)\\
+38&k^{28}(k+1)^{14}(k-1)^{51}h_{154}(k)
+\end{array}                                                  \tag{G71}
+\]
+となる。各$h_e$は原始既約平方自由である。除いた$k=0,\pm1$は元の許容域にない。
+
+同じ二多項式の線型subresultantを原始化し、$B(k)\tau-A(k)$と書く。
+$\gcd(h_e,B)=1$であり、両元多項式の$\tau$先頭係数も$h_e$と互いに素である。
+従ってresultantの主因子上では有限共通根が存在し、線型subresultantから
+\[
+ \tau=A(k)/B(k),\qquad K_e=\mathbb Q[k]/(h_e)             \tag{G72}
+\]
+が一意に定まる。先頭係数零に由来する偽の主因子を除いたのではなく、
+主数体上で両先頭係数と$B$の単元性を正確に確認している。
+逆に式(G72)を元の$\widehat F_d,G_7$へ代入し、全体で$B^{\deg_\tau}$を払った
+整数多項式が$h_e$で整除されることを直接再乗算する。
+よって両数体の全埋込みが実際の交点を与える。
+
+$p=1009$の反射点$(295,291)$、$(542,257)$はそれぞれの主数体上の点であり、
+元の点は$(773,291)$、$(296,257)$である。
+両側の全$S_{21}$因子がこれらの点で非零である。
+既約性とGaussの補題から、各因子は対応する数体の単元であり、全埋込みが許容域にある。
+次数$61$と$154$が異なる既約多項式は共通の$k$を持たないので、全$215$係数対は相異なる。
+\end{proof}
+
+\paragraph{検証と次の義務。}
+\path{code/first_I_G7_scalar_intersections.py}が全resultant、完全因数分解、線型subresultant、
+元の二式への整数分母払代入と両$S_{21}$を再検査する。
+二証拠点での単一$A_0$以降のpencilのSylvester値は$580$、$276$だが、
+本節の列挙だけから元$A_0$必要性やAS排除は結論しない。
+これら全215対のAS排除は、後の第\ref{sec:first-I-regular-quartic-frame}節で正則枠を使って証明する。

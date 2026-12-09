@@ -1,0 +1,131 @@
+\clearpage
+\section{二重分裂追加型の一交差成分}
+\label{sec:cy-one-commutator-double-split-cross-single}
+射影$U=\langle ac,ad,bc,bd,ab+cd\rangle$で、唯一の実交換子の交差成分が
+ちょうど一つ非零の場合を扱う。モノミアル群により
+$b=s[a,b]+[a,c]+t[c,d]$へ規格化できる。
+
+\begin{theorem}\label{thm:cy-double-split-cross-single-complete}
+本節の全AS正則代数は、次の一つの孤立同型類である。
+\[
+ ca=-i ac,\quad ba=4ac-cd,\quad da=-\tfrac14 cb,\quad
+ bc=4ad,\quad dc=-ab+4i ac,\quad db=i bd,
+ \qquad i^2=-1.
+\tag{DC1}
+\]
+これはPBW、四次元AS正則、CYである。
+全次数付き自己同型は
+\[
+ \operatorname{diag}(\varepsilon u,u,u,\varepsilon u),\qquad
+ u\ne0,\quad\varepsilon=\pm1,
+\]
+すなわち$\mathbb G_m\times C_2$である。
+\end{theorem}
+
+\begin{proof}
+全混合行列(DE1)で$x_9=s,x_{10}=1,x_{11}=x_{12}=x_{13}=0,x_{14}=t$とする。
+$D=C_0+\gamma J_6-B_0^{\mathsf T}A_0^{-1}B_0$と置くと、全階数条件は
+\[
+ Q=D-b^{\mathsf T}D_{1,*}-D_{*,1}b+D_{11}b^{\mathsf T}b=0
+\tag{DC2}
+\]
+である。添字は$0$始まりで、第1座標が$ac$である。
+$\mathbb Q[x_0,\ldots,x_8,s,t,\gamma]$の次数逆辞書式Gr\"obner基底は85本となり、
+次の多項式を全て含意する。
+\[
+ x_6^2=x_7^2=x_8^2=0,\qquad
+ \gamma st=0,\qquad(s+t)^2=4\gamma^2,\qquad
+ \gamma/2=2st+(s-t)x_5.
+\tag{DC3}
+\]
+基礎体上の点を分類するので、最初の三式から$x_6=x_7=x_8=0$となる。
+以下の全分岐は(DC2)そのものから計算し、必要条件だけで候補を増やさない。
+
+$\gamma=0$では$t=-s$である。$s\ne0$なら補助変数$\ell$と$\ell s=1$を加えた
+正確な飽和計算は
+\[
+ \ell^2+16=0,\quad x_0=\ell,\quad x_1=x_3=0,\quad
+ x_5=s=-\ell/16,\quad x_2x_4=1/16
+\tag{DC4}
+\]
+を与え、逆にこれらは全Schur式に十分である。
+残余対角群$G=\operatorname{diag}(\lambda,1,1,\lambda)$は、
+\[
+ (x_1,x_2,x_3,x_4,x_6,x_7)\mapsto
+ (\lambda x_1,\lambda^2x_2,\lambda^{-1}x_3,\lambda^{-2}x_4,
+ \lambda x_6,\lambda^{-1}x_7)
+\tag{DC5}
+\]
+と作用し、$x_0,x_5,x_8,s,t$を保つ。
+従って$x_2=1,x_4=1/16$へ規格化できる。
+$s=\pm i/4$の二符号は、ブロック交換$S$を使った
+$\operatorname{diag}(4i,-1,1,-4i)S$で互いに移る。
+よってこの枝には一つの代表しかない。
+
+$\gamma=s=t=0$では、全Schur条件は正確に
+\[
+ x_5(x_5^2-1/16)=0,\quad x_2x_4+x_5^2=1/16,\quad
+ x_2x_5=x_4x_5=0
+\tag{DC6}
+\]
+となり、$x_0,x_1,x_3$は自由である。
+$x_5=0$なら$x_2x_4=1/16$を(DC5)で$(1,1/16)$へ移す。
+$x_5=\pm1/4$なら$x_2=x_4=0$である。
+三枝それぞれについて$\mathbb Q(x_0,x_1,x_3)$上の三次全関係行列は階数42となる。
+元の行列は三係数の多項式なので、全特殊値でも$\dim A_3\ge22$であり、全て除外される。
+
+$\gamma\ne0$では(DC3)により$s,t$の一方だけが非零である。
+$\operatorname{diag}(1,-1,1,-1)S$は$ac$の規格化を保って$s,t$を交換するので、$t=0$としてよい。
+このとき$s=2\epsilon\gamma$, $x_5=\epsilon/4$, $\epsilon=\pm1$となる。
+$\ell\gamma=1$を加えた全式の飽和計算は
+\[
+ x_2=0,\quad (\gamma-1/8)x_3=(\gamma-1/8)x_4=0,\quad
+ 2\epsilon\gamma x_0=x_1x_3+1
+\tag{DC7}
+\]
+を与える。$\gamma\ne1/8$なら$x_3=x_4=0$、$x_0=1/s$で$x_1$が自由である。
+この二枝は$\mathbb Q(s,x_1)$上で三次全関係行列の階数43となる。
+分母は許された$s$の冪だけなので、全点で$\dim A_3\ge21$となり、除外される。
+
+例外値$\gamma=1/8$は別に解く必要がある。
+全式は二つの自由係数$u,v$により
+\[
+ s=\epsilon/4,\quad x_0=4\epsilon+16u^2v,\quad
+ x_1=u,\quad x_3=4\epsilon uv,\quad x_4=v,\quad x_5=\epsilon/4
+\tag{DC8}
+\]
+と正確に表される。他の$x_0,\ldots,x_8$は零である。
+両符号について$\mathbb Q(u,v)$上の次数$0$から$4$の次元は$(1,4,10,20,37)$である。
+全四次関係行列の階数は219で、行列は$u,v$の多項式なので、
+$v=0$等の特殊値も含めて$\dim A_4\ge37$となる。
+従ってこの例外曲面も全て除外される。
+
+唯一残る(DC4)の代表を$s=i/4$に選ぶと
+\[
+ x_0=-4i,\quad x_2=1,\quad x_4=1/16,\quad
+ x_5=x_9=i/4,\quad x_{10}=1,\quad x_{14}=-i/4,\quad\gamma=0
+\tag{DC9}
+\]
+で、他の係数は零である。
+一般の(DC2)の下で六関係空間は
+\[
+ [\,U_0+KB_0^{\mathsf T}A_0^{-1},\ Kb^{\mathsf T},\ ab+cd+KD_{*,1}\,]
+\]
+と書ける。代表ではこれが(DC1)となる。
+順序$a<c<b<d$の六逆順積を書き換えると、四つの三次重なりが全て解消する。
+従ってPBWかつ所要Hilbert級数を持ち、Koszulである。
+二次双対の次元は$(1,4,6,4,1,0)$で、次数$1$対$3$、$2$対$2$、$3$対$1$の
+積対の行列式は$-i,-1,-i$となる。
+双対Frobenius性からAS正則性が従い、全トップの符号付き巡回性からCYである。
+
+全同型は内在的な標識付き射影と実交換子を保つ必要がある。
+$ac$を非零とする支持位置に固定したブロック保存変換では、両ブロックが対角に限られ、
+$x_{10}=1$の保存により$P=\operatorname{diag}(p,b)$、$Q=\operatorname{diag}(b,p)$となる。
+$x_2=1$の保存は$(p/b)^2=1$であり、これが定理の全自己同型を与える。
+ブロック交換を含む成分は$s,t$を交換するが、代表では$t=-s\ne s$なので自己同型にはならない。
+全ての規格化と全自己同型の保存性はトップ上の恒等式でも確認した。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_cross\_single.py}は、
+全Schur基底、三飽和計算、例外曲面の全式、全候補の一様成長障害、
+唯一のPBW類と双対Frobenius性、全同型・自己同型行列を厳密検証する。

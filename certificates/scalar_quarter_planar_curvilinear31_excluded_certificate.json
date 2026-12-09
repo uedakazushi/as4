@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "scope": "Every scalar +/-iI,c0 algebra with planar curvilinear3+1 base excluded.",
+  "primitive_kernel_dimension": 18,
+  "distinct_nonzero_pfaffian_generators": 454,
+  "exact_cas_replays": [
+    {
+      "case": "v0one",
+      "singular_version": "4.4.1",
+      "script_sha256": "e6dfb866948abb245fb141ee524492367dd27331ff6b1dca3d8cb8c9499847c0",
+      "script": "certificates/planar_curvilinear31_elimination/v0one.sing",
+      "substitutions": {
+        "0": "1",
+        "1": "0",
+        "3": "0",
+        "8": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v0zero_v1one",
+      "singular_version": "4.4.1",
+      "script_sha256": "222490c8e8a40e799aed758d0438cc8492d4d62e10d5444dfde3847395148336",
+      "script": "certificates/planar_curvilinear31_elimination/v0zero_v1one.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "1",
+        "3": "0",
+        "14": "0"
+      },
+      "unit": true,
+      "targets": []
+    },
+    {
+      "case": "v0v1zero",
+      "singular_version": "4.4.1",
+      "script_sha256": "f6a5eb53a275c42e8f7a078d0f6d252423652ed62c1b1301200a9a04ca9e6cc6",
+      "script": "certificates/planar_curvilinear31_elimination/v0v1zero.sing",
+      "substitutions": {
+        "0": "0",
+        "1": "0"
+      },
+      "unit": false,
+      "targets": [
+        "v11",
+        "v4**2",
+        "4*v12**2 - 4*v12*v8 + v8**2"
+      ]
+    }
+  ],
+  "growth_obstruction": "The last flag has KabSSzero;quotient k<a,b>/(b\u00b2) grows exponentially.",
+  "limitations": [
+    "Exact elimination depends on Singular4.4.1 replay,not expanded multipliers.",
+    "Other planarfinite,empty,andpositivebase geometries,independent audit,novelty search,andglobal classification remain open."
+  ]
+}

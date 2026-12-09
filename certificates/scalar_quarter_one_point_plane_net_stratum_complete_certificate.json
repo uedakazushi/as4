@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Every finite one-point support plane restriction of dimension3, including nonreduced base schemes.",
+  "conclusion": "All six plane net lifts are excluded; hence every supporting plane restriction has dimension at least4.",
+  "dependencies": [
+    "scalar_quarter_one_point_plane_nets",
+    "scalar_quarter_one_point_plane_pencil_excluded",
+    "scalar_quarter_one_point_fat_net_complete",
+    "scalar_quarter_one_point_curvilinear_net_complete",
+    "scalar_quarter_one_point_double_axis_net_complete",
+    "scalar_quarter_one_point_mixed_axis_net_complete",
+    "scalar_quarter_one_point_ramified_net_complete",
+    "scalar_quarter_one_point_cubic_net_complete"
+  ],
+  "limitations": [
+    "All-plane restriction dimensions4,5, independent audit,novelty and global classification remain incomplete."
+  ]
+}

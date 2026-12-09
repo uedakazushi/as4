@@ -1,0 +1,154 @@
+\section{主Pfaffian零境界を既分類の交換子層へ接続する}
+\label{sec:first-I-Pzero-intrinsic-bridge}
+
+この節では元の十二次交代行列を用い、$P$可逆用の十五必要式や構成三一次式を
+$P=0$へ移さない。主Pfaffianの零境界には実際にAS正則代数がある。
+従って境界全体の排除を目指すのでなく、その内在的な位置を決める。
+
+\begin{theorem}\label{thm:first-I-Pzero-intrinsic-bridge}
+第一形式の元の対称六形式を
+\[
+\begin{aligned}
+ s_0&=(ab+ba)/2,&s_1&=(ad+da)/2,\\
+ s_2&=(bd+db)/2-a^2,&s_3&=(cd+dc)/2,\\
+ s_4&=d^2-(ac+ca)/2,\\
+ s_5&=b^2+c^2+xa^2+y(ac+ca)/2+t(bc+cb)/2
+\end{aligned}
+\]
+とし、後ろに六つの$i$倍交換子を並べた元フレームを使う。
+元の巡回行列$\Phi$が階数六である閉候補について、その平坦化の像を$R$とする。
+$U=\Phi_{[0,\ldots,5]}$、$P=\operatorname{Pf}U$、
+$c=\dim(R\cap\bigwedge^2 V)$と置くと、全係数値で
+\[
+ c=6-\operatorname{rank}\Phi_{[0,\ldots,5],*},\qquad
+ P\ne0\ \Longleftrightarrow\ c=0.                 \tag{PI1}
+\]
+特に$P=0$である対象AS代数は、既存の一・二・三交換子完全分類のいずれかに入る。
+この境界から未分類の通常同型類は追加されない。
+これは標識付き埋込みの一覧が新たに一意化されたという主張ではない。
+
+第\ref{sec:first-I-selected-double-chart-complete}節の選択二重根・$S_{21}$範囲では、
+$P$可逆という条件を外しても、零交換子次元の対象AS代数は存在しない。
+$P=0$側を全て非ASとする結論は成り立たない。
+\end{theorem}
+
+\begin{proof}
+元フレームの埋込みを$F:k^{12}\longrightarrow V^{\otimes2}$とする。
+可換化した対称六形式の、単項式$ab,ad,bd,cd,d^2,b^2$に関する六行六列minorは単位行列である。
+後ろの六形式は$\bigwedge^2 V$の$i$倍の基底である。
+対称化と交代化を分けると、$F$には係数に依らない左逆がある。
+よって任意の$x,y,t$で単射であり、$F^{\mathsf T}$は全射である。
+平坦化は$F\Phi F^{\mathsf T}$なので
+\[
+ R=F(\operatorname{im}\Phi),\qquad
+ \dim\pi_S(R)=\operatorname{rank}\Phi_{[0,\ldots,5],*}.
+\]
+階数六から最初の式を得る。ここでAS候補の関係空間が最高テンソルの二対二平坦化の像であることは、
+既存の目標解消とスカラートップの帰着を用いる。任意の低次数Hilbert一致からの推論ではない。
+
+階数六の交代行列の像の基底を選ぶと、ある列独立な$12\times6$行列$H$と
+非退化交代行列$J$によって$\Phi=HJH^{\mathsf T}$と書ける。
+その上六行を$H_S$とすると
+\[
+ U=H_SJH_S^{\mathsf T},\qquad
+ P=\det(H_S)\operatorname{Pf}(J),\qquad
+ \operatorname{rank}\Phi_{[0,\ldots,5],*}=\operatorname{rank}H_S.
+\]
+$\operatorname{Pf}(J)\ne0$なので、これで(PI1)を得る。
+検証器は$J$を標準シンプレクティック行列に選んだ普遍六行六列の場合に、
+このPfaffian恒等式と行列式の全$720$項を正確に比較する。
+一般の閉係数体でもシンプレクティック基底が取れるため、標本検査ではない。
+
+対象AS代数で$P=0$なら$c\ge1$であり、
+既存の四交換子排除定理と五交換子以上の排除から$c\le3$である。
+従って$c=1,2,3$に応じて、一・二・三交換子完全分類定理をそのまま適用できる。
+証明は\path{research/proofs/}内の
+\path{SCALAR_QUARTER_ONE_COMMUTATOR_COMPLETE.tex}、
+\path{SCALAR_QUARTER_TWO_COMMUTATORS_COMPLETE.tex}、
+\path{SCALAR_QUARTER_THREE_COMMUTATORS_COMPLETE.tex}、
+四交換子排除は\path{SCALAR_QUARTER_FOUR_COMMUTATORS_EXCLUDED.tex}にある。
+各定理は両中山符号、全特殊値、通常同型条件と全次数付き自己同型群を含み、
+全対象にdomain、noetherian、PBWを追加仮定していない。
+本節はその仮定への接続であり、これら全証明の新たな独立再監査ではない。
+単冪持上げが必要なら、既存の有限単冪atlasを当該分類済み基底へ適用する。
+
+最後に第73版の選択二重根範囲で$c=0$のAS対象を仮定すると、(PI1)により$P\ne0$となり、
+同版の全閉排除定理に反する。
+元の必要式から補助二重根行列の階数零・二を分ける際にも、
+$S_{21}$は$\kappa,\kappa-1,\kappa+2,2\kappa+1,\tau-4$を反転しているため、
+定理\ref{thm:rz-selected-P-exclusion}の係数環の条件を満たす。
+この零階数排除を$P=0$側へ適用する必要はない。
+他の係数開集合や、未処理の射影形式までここで被覆したとはしない。
+\end{proof}
+
+\subsection{零境界の非空性と既知固定代数の認識}
+元の大域核の座標$v_2=1$、他の$v_j=0$を取る。
+その非零上三角成分は
+\[
+ \Phi_{03}=1,\quad\Phi_{18}=\Phi_{19}=\Phi_{24}=-1/2,\quad
+ \Phi_{27}=-1/4,\quad\Phi_{4,10}=1/4,\quad\Phi_{7,10}=1/8.
+\]
+第五行・列が零なので、$x,y,t$を含む$s_5$は使われず、最高テンソル全体がこれらの係数に依存しない。
+直接復元される関係は
+\[
+\begin{gathered}
+ a^2=\tfrac{1+i}{2}bd+\tfrac{1-i}{2}db,\quad ab+ba=0,\quad ad+da=0,\\
+ ac+i ca-(1+i)d^2=0,\quad bc-cb-2da=0,\quad cd+dc=0.
+\end{gathered}                                                     \tag{PI2}
+\]
+この表示への既知固定AS代数$T$、式(QLN4)、からの生成元写像は
+\[
+ a_T\mapsto ia,\quad b_T\mapsto d,\quad c_T\mapsto ic,\quad d_T\mapsto b.
+                                                               \tag{PI3}
+\]
+その行列式は一であり、全六関係の像は(PI2)で零となる。
+両関係空間は六次元だから一致し、次数付き代数同型である。
+$T$の既証AS正則性を適用できる。
+別途、順序$d<c<a<b$の全四三次重なりを厳密に解消し、
+元テンソルの一対三・二対二・三対一平坦化の階数$4,6,4$と右巡回固有値$i$を確認した。
+本稿の規約で中山は$-i^{-1}I=iI$である。
+さらに$P=0$、$\operatorname{rank}U=4$、対称射影の次元五、
+$\operatorname{Pf}\Phi_{[0,2,3,4]}=1/2$、
+$\operatorname{Pf}\Phi_{[0,1,2,3,4,8]}=1/4$を元の行列で確認する。
+従って$P=0$は平坦化階数六の破綻を意味せず、実際に$c=1$の既分類対象を含む。
+
+$T$の全自己同型定理を(PI3)で移すと、(PI2)の全次数付き自己同型群は
+\[
+ \{\operatorname{diag}(A,A^2/B,B^2/A,B):AB\ne0\}\rtimes\langle\sigma\rangle,
+\quad
+ \sigma(a,b,c,d)=(-id,ic,-ib,ia).
+\]
+対角成分の単冪元は恒等元だけである。
+他の成分の全行列はtraceが零であり、標数零の四次元単冪行列のtrace四とは一致しない。
+従って非自明な単冪持上げはなく、恒等元の中央化群は上の群全体である。
+負中山符号の場合は係数共役する。
+
+\subsection{元のSchur境界計算と検証範囲}
+独立に構成した$\operatorname{rank}U=4$の構造表示も保存する。
+$q=\operatorname{Pf}\Phi_{[0,1,2,3]}$可逆、$A=\Phi_{[0,1,2,3]}$、$D=qA^{-1}$とすると、
+残り八添字上で
+\[
+ Z_{ij}=q\Phi_{ij}+b_i^{\mathsf T}Db_j,\quad
+ P=Z_{45},\quad
+ \operatorname{Pf}(Z_I)=q\operatorname{Pf}(\Phi_{[0,1,2,3]\cup I})\quad(|I|=4).
+\]
+合同変換により$\Phi\sim A\oplus(Z/q)$だから、$q$可逆上では
+\[
+ (P,\operatorname{Pf}_8\Phi)=(Z_{45},\operatorname{Pf}_4 Z),\qquad
+ \operatorname{rank}\Phi=6\ \Longleftrightarrow\ \operatorname{rank}Z=2.
+\]
+これは任意の基底変更で有効な局所イデアル一致である。
+四添字の選択十五通りが$\operatorname{rank}U=4$を覆うが、
+これらを元生成元の自己同型と同一視しない。
+元の全$66$成分との一致、$AD=qI$の全$16$成分、Pfaffianの普遍恒等式、
+実際の誤符号の拒否を検査した。
+全$70$本の巨大な六次多項式を別々に展開したという主張ではない。
+上の内在的接続により、未分類のAS同型類の被覆のために、
+この境界の全marked小チャートを改めて分類する必要はない。
+
+新検証器は\path{code/verify_first_I_Pzero_intrinsic_commutator_bridge.py}、
+\path{code/verify_first_I_Pzero_v2_T_recognition.py}、
+\path{code/verify_first_I_Pzero_rank4_chart.py}である。
+生成・固定再検証を行い、元の入力と適用する既存定理のSHA--256を固定する。
+低階数四では$c=0$かつ$P=0$となる反例も確認し、階数六の仮定を落としていない。
+全AS4、他の係数境界と未被覆射影形式の分類はなお未完である。

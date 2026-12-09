@@ -1,0 +1,29 @@
+START u_minusone PFCOUNT 435
+START u_zero PFCOUNT 447
+Q10_FRONT_CHART_PASS u_minusone
+SUCCESS u_minusone SEC 0.08524690801277757 DIMENSION
+-1
+BASIS
+G[1]=1
+Q10_FRONT_CHART_PASS
+
+Q10_FRONT_CHART_PASS u_zero
+SUCCESS u_zero SEC 0.08986412698868662 DIMENSION
+5
+BASIS
+G[1]=v19
+G[2]=2*v16-v17+2
+G[3]=v13
+G[4]=2*v6+v9
+G[5]=2*v5+v8
+G[6]=v17^2-v14*v18
+G[7]=v9*v17-v8*v18-v4-v9
+G[8]=v4*v17-v3*v18+v4+v9
+G[9]=v9*v14-v8*v17-v3-v8
+G[10]=v4*v14-v3*v17+v3+v8
+G[11]=v4*v8*h-v3*v9*h+1
+G[12]=v4^2*h+2*v4*v9*h+v9^2*h-v18
+G[13]=v3*v4*h+2*v3*v9*h+v8*v9*h-v17-1
+G[14]=v3^2*h+2*v3*v8*h+v8^2*h-v14
+G[15]=v4*v8*v18-v3*v9*v18+v4^2+2*v4*v9+v9^2
+Q10_FRONT_CHART_PASS

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,finite one-point base,syzygy support m=2.",
+  "filtered_core_count": 4,
+  "filtered_kernel_dimensions": [
+    12,
+    12,
+    12,
+    13
+  ],
+  "constraint_shape": [
+    176,
+    26
+  ],
+  "universal_identity": "2i E_ac,ad = Pf(A4)*mu, while rank6 forces E_ac,ad=0 and target requires Pf(A4)*mu nonzero.",
+  "conclusion": "The entire m=2 branch is excluded; any residual one-point target has syzygy support dimension at least3.",
+  "limitations": [
+    "Syzygy support dimensions3,4 for length1/2 remain; independent audit,novelty and global classification incomplete."
+  ]
+}

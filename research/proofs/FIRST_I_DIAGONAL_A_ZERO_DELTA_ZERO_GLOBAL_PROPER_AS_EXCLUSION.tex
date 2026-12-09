@@ -1,0 +1,109 @@
+\subsection{元 $\kappa$ 四次枠による $\Delta=0,Z=0$ の排除と全 proper 単元}
+\label{sec:first-I-A0-Delta-global-proper-empty}
+
+\begin{theorem}
+\label{thm:first-I-A0-Delta-global-proper-AS-empty}
+第一形式の元の主 Pfaffian 単元 AS 候補の proper $A_0D_1$ 部分には、
+全閉係数で $\Delta=0$ となるものはない。
+従って $\Delta$ は全 proper 元 AS 候補上の単元である。
+両 $u$ 根と負の中山符号を含む。
+$C=u$ の端点での $\Delta$ 単元性や、全 proper AS 候補の排除を主張するものではない。
+\end{theorem}
+
+\begin{proof}
+定理\ref{thm:first-I-A0-Delta-openZ-global-AS-empty}により、
+$\Delta=0,Z\ne0$ は既に全閉 AS 排除されている。
+そこで $\Delta=0,Z=0$ と仮定する。
+従来通り
+\[
+ t=\kappa^2+1,\quad C=t^2-4,\quad R=t^2+2t-4
+       =\kappa^4+4\kappa^2-1,\qquad p=rc
+\]
+とする。$\Delta=0$ から $Cr-R=0$ であり、$p=rc$ を使うと
+$Cp-Rc=0$ である。
+元の $Z$ は
+\[
+ Z=2p^2\kappa^2+2pc+(p-1)t
+\]
+なので、実際の三変数多項式恒等式
+\[
+ 2p(Cp-Rc)+RZ=tQ,\qquad
+ Q=(2p-1)(p+1)R-4p^2
+\]
+が成立する。従って $t$ 単元性から $Q=0$ が必要である。
+
+第214版の全 $Z=0$ の物理単元ゲートを保持すると、
+$p,p+1,2p-1$ は全て非零である。
+$d=(2p-1)(p+1)$ と書けば、$Q/d$ は元の $\kappa$ に関するモニック四次式
+\[
+ q_4=\kappa^4+4\kappa^2-1-\frac{4p^2}{d}
+\]
+となる。係数環
+$\mathbb Q[p,(p(p+1)(2p-1))^{-1}]$ 上では、その商は
+$1,\kappa,\kappa^2,\kappa^3$ で自由階数四である。
+この主張は追加の物理単元フィルターを全て逆にした環の階数を主張するものではない。
+$Q$ の定数係数や $R-2$ を単元とは仮定しない。
+
+次に、この閉部分で用いる純 $\kappa$ 単元に $Z\ne0$ の仮定が含まれないことを確認する。
+恒等式 $tR-(t+2)C=8$ から $C\ne0$ であり、$r=R/C$ と $r$ 単元性から $R\ne0$ である。
+さらに既証の $r+1$ 単元性から $t^2+t-4$ は単元となる。
+元の全 proper 単元 $K_0=(r-1)\kappa-t$ には
+\[
+ CK_0-\kappa(Cr-R)=t(2\kappa-C)
+\]
+が成り立つので、$C-2\kappa$ も単元である。
+全親の $V$ 単元性と
+\[
+ A_\kappa R-B_\kappa C=-t(t-2)P_3,
+ \qquad P_3=t^3+4t^2+2t-8
+\]
+から $P_3$ も単元となる。
+また $C=(\kappa-1)(\kappa+1)(\kappa^2+3)$ なので $t+2=\kappa^2+3$ も単元である。
+従って
+\begin{align*}
+ \mathcal K={}&\kappa(\kappa-1)(\kappa+1)t(t+2)R(t^2+t-4)\\
+ &\cdot(\kappa^2-2\kappa-1)(\kappa^2+2\kappa-1)
+ (\kappa^3-\kappa^2+3\kappa-1)P_3(C-2\kappa)
+\end{align*}
+は既証の物理単元12個の実際の積である。
+これらの単元性には全 $Z=0$ で使えない仮定を加えていない。
+元の $\kappa$ 次数は $\mathcal K$ で32、$\mathcal K^3$ で96である。
+
+第214版を全実行して、元の scalar 必要式 $F,G$ と
+五つの実 $\ell$ 一次源の小行列式を再生成する。
+七つの実パラメータ必要式を $q_4$ で正に除算し、
+分母が既証の $p,p+1,2p-1$ の積であることを各段で確認する。
+得た余式分子から既証の AS 単元内容だけを除き、
+さらに真の $\kappa$ 作用の四冪を正に戻す。
+こうして得る28個の必要式を $S_i(p,\kappa)$ とする。
+全ての $\kappa$ 次数は三以下、$p$ 次数は33以下である。
+単元内容の除去は元 AS 候補への必要性を保つ操作であり、
+未知の係数を逆にした多項式イデアルの等号を主張していない。
+
+同じモニック四次式で $\mathcal K^3$ を正に除算し、
+既証の単元内容と分母だけを除いた原始分子を $T(p,\kappa)$ とする。
+その双次数は $(40,3)$、項数は164である。
+$\mathcal K^3$ が非零である以上、AS 候補では $T$ も非零である。
+固定された一変数有理多項式重み $W_i\in\mathbb Q[p]$ は
+\[
+ \sum_{i=1}^{28}W_i(p)S_i(p,\kappa)=T(p,\kappa)
+\]
+を満たす。非零の重みは八個であり、全係数を元の多項式のまま再乗算する。
+AS 候補では全ての $S_i$ が零なので $T=0$ となり、単元性と矛盾する。
+
+従って $\Delta=0,Z=0$ も全閉 AS 排除される。
+第218版の相補的な $Z\ne0$ 排除と合わせて、全 proper $\Delta=0$ が空である。
+両 $u$ 根と負の中山符号は、元の第214版・第218版の物理下降と同じ被覆で含まれる。
+$\kappa$ を別名にして次数を隠す操作はなく、
+実際に96次までの元 $\kappa$ 単元積と全ての正除算を確認している。
+\end{proof}
+
+固定重みは
+\path{research_inputs/first_I_diagonal_A_zero_Delta_zero_Z_zero_kappa4_positive_original_unit_weights.json.gz}、
+独立全係数再生は
+\path{code/verify_first_I_diagonal_A_zero_Delta_zero_global_proper_AS_exclusion.py}
+に置く。第214版と第218版をそれぞれ全実行して固定出力と比較した後、
+新しい物理恒等式、全四次還元、実単元標的、固定正恒等式を再生する。
+有限体上の発見行列の階数だけを証明とはしない。
+全 $Z=0$ の別の部分、$C=u$ の有限端点、全 proper の残る開部分、
+AS 正則性の十分性・同型分類・全 AS4 は引き続き未完である。

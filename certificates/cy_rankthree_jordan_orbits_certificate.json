@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "scope": "Full regularity,isomorphism and automorphism classification for all nonsemisimple constant-conic original algebras.",
+  "Jordan3": {
+    "B": "I+E12",
+    "classes": "P6 minus{detH4=0}, with no further identification.",
+    "automorphisms": "Gm"
+  },
+  "Jordan21_equal": {
+    "B": "I+E13",
+    "action": "Psi(1,x) -> c*Psi(1,epsilon*x+tau), epsilon=+/-1.",
+    "normal_forms": [
+      {
+        "degree": 3,
+        "polynomial": "a0 + a1*x + x**3",
+        "Hankel_determinant": "1/160000",
+        "sign_action": {
+          "a0": "-a0",
+          "a1": "a1"
+        },
+        "extra_involution_conditions": [
+          "a0=0"
+        ]
+      },
+      {
+        "degree": 4,
+        "polynomial": "a0 + a1*x + a2*x**2 + x**4",
+        "Hankel_determinant": "-(15*a0 - a2**2)/50625",
+        "sign_action": {
+          "a0": "a0",
+          "a1": "-a1",
+          "a2": "a2"
+        },
+        "extra_involution_conditions": [
+          "a1=0"
+        ]
+      },
+      {
+        "degree": 5,
+        "polynomial": "a0 + a1*x + a2*x**2 + a3*x**3 + x**5",
+        "Hankel_determinant": "-(24000*a0*a2 - 10000*a1**2 + 1800*a1*a3**2 - 960*a2**2*a3 - 81*a3**4)/12960000",
+        "sign_action": {
+          "a0": "-a0",
+          "a1": "a1",
+          "a2": "-a2",
+          "a3": "a3"
+        },
+        "extra_involution_conditions": [
+          "a0=0",
+          "a2=0"
+        ]
+      },
+      {
+        "degree": 6,
+        "polynomial": "a0 + a1*x + a2*x**2 + a3*x**3 + a4*x**4 + x**6",
+        "Hankel_determinant": "(57600*a0*a2*a4 - 32400*a0*a3**2 - 3840*a0*a4**3 - 24000*a1**2*a4 + 14400*a1*a2*a3 + 960*a1*a3*a4**2 - 3840*a2**3 + 256*a2**2*a4**2 - 432*a2*a3**2*a4 + 81*a3**4)/12960000",
+        "sign_action": {
+          "a0": "a0",
+          "a1": "-a1",
+          "a2": "a2",
+          "a3": "-a3",
+          "a4": "a4"
+        },
+        "extra_involution_conditions": [
+          "a1=0",
+          "a3=0"
+        ]
+      }
+    ],
+    "automorphisms": "Gm except the displayed parity fixed loci, whereGm x C2."
+  },
+  "Jordan21_distinct": {
+    "B": "[[1,0,1],[0,k,0],[0,0,1]]",
+    "invariant": "r=k^-2 in k* minus{1}; k and-k are identified by column sign.",
+    "classes": "P6 minus{detH4=0}, modulo[b_i] ->[(-1)^i*b_i], independently for eachr.",
+    "automorphisms": "Gm x C2 if all nonzero coefficients have one parity, otherwiseGm."
+  },
+  "universal_regularity": "detH4!=0",
+  "cross_type_isomorphisms": "None: the intrinsic dual central quotient has different conic Jordan data.",
+  "limitations": [
+    "Three distinct conic eigenvalues remain unresolved for full Koszulity.",
+    "Rank-dropping pencils and the global classification remain.",
+    "Independent audit and novelty search pending."
+  ]
+}

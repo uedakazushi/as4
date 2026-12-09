@@ -1,0 +1,34 @@
+{
+  "status": "PASS_NONCONSTANT_QQ_SF_COVECTORS_NEGATIVE_EXPONENTS_EXTRA_UNUSED_ROWS_MIXED_COUNTERS_ZERO_TARGET_AND_STRICT_TRAILER_CONTROLS",
+  "fixtures": [
+    {
+      "fixture": "complex_valid",
+      "valid": 2,
+      "counter_role": null,
+      "all_old_new_per_relation_counters_equal": true,
+      "independent_Sympy_global_zero_identities_checked": true
+    },
+    {
+      "fixture": "complex_mixed",
+      "valid": 2,
+      "counter_role": "source",
+      "all_old_new_per_relation_counters_equal": true,
+      "independent_Sympy_global_zero_identities_checked": true
+    },
+    {
+      "fixture": "complex_target_counter",
+      "valid": 0,
+      "counter_role": "target",
+      "all_old_new_per_relation_counters_equal": true,
+      "independent_Sympy_global_zero_identities_checked": false
+    },
+    {
+      "fixture": "complex_zero_target",
+      "valid": 2,
+      "counter_role": null,
+      "all_old_new_per_relation_counters_equal": true,
+      "independent_Sympy_global_zero_identities_checked": true
+    }
+  ],
+  "scope": "Independent symbolic fixtures and differential old/new arithmetic only. No full actual634source verification by the new engine yet."
+}

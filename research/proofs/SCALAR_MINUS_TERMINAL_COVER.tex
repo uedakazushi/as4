@@ -1,0 +1,36 @@
+\section{中山が負恒等となる全基底の有限分類表}
+\begin{theorem}\label{thm:scalar-minus-terminal-cover}
+指定した標数零の代数閉体上、中山が $-I$ の全基底には、以下の有限個の終端表の合併が全閉係数での許容条件を与える。各許容表示は所定の Hilbert 級数を持つ四次元二次 Koszul AS 正則代数である。
+\end{theorem}
+\begin{proof}
+$c=\dim(R\cap\bigwedge^2V)$ とし、四次トップの反転奇成分から定まる作用素をスカラー加法を除いて $T$ と書く。$m$ を $K\mapsto TK-KT^{\mathsf T}$ の交代行列上の階数とする（第\ref{sec:scalar-minus-four-commutators}節）。対称側の射影の次元は $6-c$ なので $m\le6-c$ である。
+
+固有値 $\lambda$ の Jordan ブロックの大きさを $l_{\lambda,a}$ とすると
+\[
+ m=6-\sum_\lambda\sum_{a<b}\min(l_{\lambda,a},l_{\lambda,b}).
+\]
+実際 $TK=KT^{\mathsf T}$ の異なる固有値の間の成分は、非零の固有値差と冪零作用の和で消えるため零である。同じ固有値の二ブロック間では、反対角の入れ替えで $k[X]$ 加群間の準同型となり、許される独立な値は小さい方の長さだけある。転置と負号で反対向きのブロックが決まる。単一ブロックでは同じ反対角上で値が一定であり、全解が対称なので交代解は零である。
+同一固有値のブロックを括弧でまとめ、異なる固有値を縦線で区切ると全場合は
+\[
+\begin{array}{c|l}
+m&\text{Jordan ブロックの大きさ}\\\hline
+0&(1111)\\
+3&(111)|(1),\ (211)\\
+4&(11)|(11),\ (22)\\
+5&(11)|(1)|(1),\ (11)|(2),\ (21)|(1),\ (31)\\
+6&(1)|(1)|(1)|(1),\ (2)|(1)|(1),\ (2)|(2),\ (3)|(1),\ (4).
+\end{array}
+\]
+以下の表示を採用する。各引用先の必要十分な許容式と六関係を一緒に採用し、排除定理に該当する枝からは表示を取らない。
+\begin{enumerate}
+\item $c\ge5$ は定理\ref{thm:scalar-large-commutators}により空である。$c=4,3$ はそれぞれ定理\ref{thm:scalar-minus-four-commutators}と\ref{thm:scalar-minus-three-complete}による。
+\item $c=2$ かつ $m>0$ は定理\ref{thm:scalar-minus-two-mixed-complete}、$m=0$ は Klein 二次曲面に対する直線の含有・接線・割線に分け、第\ref{subsec:scalar-minus-two-even-contained-klein-complete}節、第\ref{subsec:scalar-minus-two-even-tangent-high-complete}節とその低階数の枝、第\ref{subsec:scalar-minus-two-even-secant-full-mixed-empty}節の全割線表を用いる。
+\item $c=1$ では $m=0$ は第\ref{subsec:scalar-minus-one-even-complete}節、$m=3$ は系\ref{cor:minus-one-rank-three-coverage}である。$m=4$ の二型は第\ref{subsec:scalar-minus-one-odd-rank-four-semisimple}節と第\ref{subsec:scalar-minus-one-odd-rank-four-nil}節、$m=5$ の四型は第\ref{subsec:scalar-minus-one-odd-three-eigenvalues}節、第\ref{subsec:scalar-minus-one-odd-complementary-jordan}節、第\ref{subsec:scalar-minus-one-odd-remaining-rank-five}節の二つの排除を合わせる。
+\item $c=0$ で $m=0$ なら反転偶のブロックは対角に分かれ、交代ブロックの像は純交換子となるので零である。従って六関係はすべて対称であり、定理\ref{thm:scalar-clifford-finite}が全許容条件を与える。
+$m=3$ で双対中心一次線の平方が零なら第\ref{subsec:scalar-minus-zero-rank-three-central-square-zero}節。平方非零で冪零型なら第\ref{subsec:scalar-minus-zero-rank-three-nilpotent-complete}節、半単純型なら第\ref{subsec:scalar-minus-zero-rank-three-quaternion-center}節と第\ref{subsec:scalar-minus-zero-rank-three-semisimple-ternary-core}節の三元核に系\ref{cor:minus-ternary-chief-coverage}を適用する。水平平方の方向数 $0,1,2,3$ をすべて含む。
+$m=4,5$ は系\ref{cor:scalar-minus-zero-four-full}と\ref{cor:minus-zero-rank-five-all}。
+\item $c=0,m=6$ で重根があれば定理\ref{thm:scalar-minus-zero-two-jordan-blocks}、命題\ref{prop:scalar-minus-zero-single-jordan-block}、一重二本と二重一本の表（第\ref{subsec:scalar-minus-zero-three-eigenvalues}節）による。
+四単根では符号不変部分（定理\ref{thm:scalar-minus-zero-simple-parity}）、零辺の追加二類（定理\ref{thm:scalar-minus-zero-simple-three-binary-complete}）、中心対称四辺の二周期二類（定理\ref{thm:scalar-minus-zero-simple-four-binary-projection}）を採用する。少なくとも一つの三文字係数が非零の他の表示について、中心対称は定理\ref{thm:scalar-minus-zero-simple-centered-complete}、非中心対称の五辺は定理\ref{thm:scalar-minus-zero-simple-five-binary-complete}、六辺は定理\ref{thm:scalar-minus-zero-simple-ten-complete}、\ref{thm:scalar-minus-zero-simple-eleven-complete}、\ref{thm:scalar-minus-zero-simple-twelve-complete}が先行する支持列挙と合わせて排除する。
+\end{enumerate}
+$c,m$ と上表により全対象がいずれかの行に入る。逆方向は各行の正則族の十分性から従う。全ての六関係からの通常次数付き同型・全自己同型は定理\ref{thm:finite-unipotent-atlas}の関係保存式により判定できる。この手順は、表の間で同じ表示が再び出る場合にも適用できる。
+\end{proof}

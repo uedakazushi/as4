@@ -1,0 +1,24 @@
+{
+  "status": "PASS_ALL828_FRESH_QQ_PREFIX_EQUALS_STAGED_PREFIX_LITERAL_ALL_COLUMNS",
+  "source_columns": 837,
+  "target_columns": 2,
+  "pivots": 828,
+  "target_rows": [
+    477,
+    485
+  ],
+  "limitations": "Prefix only, targets not zero; no original membership proof.",
+  "states": [
+    {
+      "path": "work/4176_global_invariant_QQ_third_state.bin",
+      "bytes": 285423058,
+      "sha256": "1105b9f1bef64aff3f13a0a40401b83472efc0ced3848c9c363b9ed4581a314f"
+    },
+    {
+      "path": "work/4186_fresh_all828_QQ_state.bin",
+      "bytes": 285423058,
+      "sha256": "6bb1d42fdf3c1dfe72dfd04935c5a43ad3138542d98aa9c3c4c638618db14cf8"
+    }
+  ],
+  "seconds": 32.14765256398823
+}

@@ -1,0 +1,87 @@
+\subsection{平方射影直線の全排除}
+\label{subsec:minus-one-square-square-line}
+\begin{theorem}\label{thm:minus-one-square-square-line}
+(SR3-1) の真正な一平方方向の対象では $\dim N=2$ である。
+従って定理\ref{thm:minus-one-square-projected-pencil}の五つの二次元射影型だけが残る。
+\end{theorem}
+\begin{proof}
+前節までに $N=k y^2$ だけが直線の場合に残った。その持ち上げを
+$s=y^2+$ $W$ の文字数が一以下の項、他の核関係を $r=xh+k_0 x+c_0p$ とする。
+$W=ky+kz$, $D=[y,z]$, $\delta x=aD+[x,l]$ と書く。
+$a=0$ なら $x=0$ で $\delta r$ は零、$\delta s$ は $[D,y]$ の倍数となる。
+従って (SR3-1) から $A_0/(x)=T(y,z)/(y^2,e_0 yzy)$ ($e_0\in k$) で指数増大する。
+よって $a\ne0$。また $px=0$ なら $p\delta x=0$ なので $C=A_0/\operatorname{Ann}(p)$ では
+$x=0,D=0,y^2=0$ である。$pA_0$ が右 $k[z]$ 上有限となりイデアル補題に反する。
+
+\paragraph{行列式が負一の対合の排除}
+前節の (PI) を満たす $W$ の対合 $T$ が $\det T=-1$ であると仮定する。
+$C$ で $xw=T(w)x$ であるから $xD=-Dx$ である。
+$[\delta x,x]=0$ は $C$ で
+\[
+                    aDx+p(T(l)-l)=0
+\]
+を与える。$p^2=0$ なら $p$ の $C$ での像は零である。
+そこで $g=px\ne0$ は (PI) により $gA_0=A_0g$ を満たし、$gx=0$, $gD=0$ となる。
+実際 $Dx=0$ を $C$ で使い $xD=-Dx$ とすればよい。
+よって $gA_0$ 上の右作用は $T(y,z)/(D,y^2)$ を経由し、
+この非零左イデアルは右 $k[z]$ 上有限で矛盾する
+（$gA_0=A_0g$ により $g$ を消す関係はイデアル全体を右から消す）。
+$p^2\ne0$ の場合、上式に右から $x$ を掛けると
+$C_2=A_0/\operatorname{Ann}(p^2)$ で $aD+(T(l)-l)x=0$ となる。
+$C_2/(p)$ の $W$ 文字数ろ過の随伴次数環では $D=0$, $y^2=0$, $x^2=0$ で
+$x$ は右へも左へも移せる。従って左 $k[z]$ 上有限であり、
+ろ過次数、次に内部次数の帰納で $p^2A_0$ は左 $k[p,z]$ 上有限で矛盾する。
+
+核の二方向 $h,k_0$ が独立なら前節と同じ交換対合が (PI) を満たすので排除される。
+従属核で $xy=\lambda yx+c_0 p$ とした前節の議論は、ここでは $y$ をその核方向の文字と読み、
+横断一次零化元の補題と $px\ne0$ を使えば同じく反交換型だけを残す。
+
+\paragraph{核の反交換方向が射影平方の方向と異なる場合}
+平方方向を再び $y\bmod x$ とし、核は $r=xz+zx$ に取れる。
+$y$ に $x$ の倍数を足し、$r$ の倍数を引けば
+\[
+                  s=y^2+b[x,y]+c xz+d p
+\]
+となる。$b=c=0$ なら $y^2$ が $p$ の倍数となり、零倍なら平方零、非零倍なら第二の平方方向である。
+以下 $(b,c)\ne(0,0)$ とする。
+$F/(r,s)$ の三文字で $xz\mapsto-zx$ と $yy\mapsto -b[x,y]+c zx-dp$ を使う。
+$W$ の文字数優先、次いで $x>z$ の辞書順で減少する。長さ三で唯一の重なりは $yyy$。
+両簡約の差は $[s,y]$ の簡約（符号を除く）で、最高の二文字 $W$ 成分は
+\[
+                    -2b\,yxy+c(-zxy+yzx) .
+\]
+これは非零である。従って既約三文字語の間の関係はこの一行だけである
+（各可約語を消去し、二箇所で簡約可能な語の差だけを残す）。
+$[p,y]$ は非零で、$[\delta x,x]$ の $W$ 二文字成分は
+$a(yzx-zyx-xyz-zxy)$。$zyx,xyz$ の係数から後者は消えない。
+さらに $\delta r$ の $W$ 三文字成分 $a[D,z]$ は $T(y,z)/(y^2)$ で非零である。
+従って (OS) の階数二に反する。
+
+\paragraph{核と射影平方が同じ方向の場合}
+今度は $r=xy+yx$, $s=y^2+Lxy+M_1xz+N_1zx+dp$ とする。
+$[x,y^2]=0$ と $p$ の中心性により
+\[
+                 (M_1-N_1)(pz-xzx)+2Lpy=0 .
+\]
+$M_1\ne N_1$ なら $xzx=p(z+t y)$、従って $p xz=p(z+t y)x$ となる。
+$T(y)=-y,T(z)=z+t y$ が行列式負一の (PI) を満たすので排除される。
+$M_1=N_1$ なら補題\ref{lem:minus-square-linear-annihilator}から $L=0$ である。
+$M_1=0$ では再び平方零または第二の平方方向を得る。残る $M_1\ne0$ では $z$ の拡大縮小と
+$x$ の倍数の添加で $s=y^2+xz+zx$ とできる。この変更後も $\delta x=a[y,z]+[x,l]$ の $a$ は非零である。
+
+$F/(r,s)$ で $yx\mapsto-xy$, $zx\mapsto-xz-y^2$ は正規基底を与える。
+実際、まず $z$ の個数、次に $x$ を左へ移す逆転数で停止し、重なりは無い。
+$\delta x,\delta y,\delta z$ の交換子基底 $[y,z],[z,x],[x,y]$ での係数行列を
+$\left(\begin{smallmatrix}a&m&n\\m&b&e\\n&e&c\end{smallmatrix}\right)$ とする。
+三次行の次の三成分で十分である。
+\[
+ \begin{array}{c|ccc}
+ &\delta p&\delta r&\delta s\\\hline
+ yyy&-2a&-2m&0\\
+ yzy&0&2a&2m\\
+ yzz&0&0&a
+ \end{array}
+\]
+各列は $\delta(ij)=(\delta i)j-i(\delta j)$ に上の二簡約を施した係数である。
+この小行列式は $-4a^3\ne0$ で (OS) と矛盾する。よって平方直線の場合も存在しない。
+\end{proof}

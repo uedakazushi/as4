@@ -1,0 +1,111 @@
+\clearpage
+\section{第三平面型の最後の混合旗 $\langle a(b-c),ad\rangle$ の全排除}
+\label{sec:scalar-quarter-two-point-third-net-mixed-bcdiff-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-mixed-bcdiff-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が正確に二点、
+平面 $a=0$ への制限が $N_3=\langle bc,cd,d^2\rangle$、
+かつ $U\cap aV=\langle a(b-c),ad\rangle$ となる対象は存在しない。
+全グラフ係数と全特殊値を含む。
+\end{theorem}
+\begin{proof}[全グラフと正規化]
+全グラフは
+\[
+ V(t,u,v,w,x,y)=\langle a(b-c),ad,bc+ta^2+uab,cd+va^2+wab,d^2+xa^2+yab\rangle.
+ \tag{Q3MD1}
+\]
+$b\mapsto b+Xd+La,c\mapsto c+La$ は
+\[
+ (t,u,v,w,x,y)\mapsto
+ (t+uL+L^2-X(v+wL),u+2L-Xw,v+wL,w,x+yL,y)
+ \tag{Q3MD2}
+\]
+と作用する。関係基底変換の行列式は一である。
+$a\mapsto\alpha a,b\mapsto\beta b,c\mapsto\beta c$ は
+\[
+ (t,u,v,w,x,y)\mapsto
+ (\alpha^2t/\beta^2,\alpha u/\beta,\alpha^2v/\beta,\alpha w,\alpha^2x,\alpha\beta y)
+ \tag{Q3MD3}
+\]
+と作用する。平面外の追加点は $a=1,b=c,d=0$ であり、その存在条件は
+\[
+ b^2+t+ub=v+wb=x+yb=0\quad\text{となる }b\in k\text{ の存在}
+ \tag{Q3MD4}
+\]
+である。
+
+$w\ne0$ では $L=-v/w,X=(u+2L)/w$ により $u=v=0$ とし、$\alpha=1/w$ で $w=1$ にする。
+この後は (Q3MD4) より $(t,x)\ne(0,0)$ である。
+$y\ne0$ は $\beta=1/y$ で $y=1$ とできる。
+$y=0$ は $\beta$ を選んで $t=0,1$ にできる。
+従って三族
+\[
+ A_{t,x}=V(t,0,0,1,x,1),\quad
+ B_x=V(1,0,0,1,x,0),\quad C_x=V(0,0,0,1,x,0)
+ \tag{Q3MD5}
+\]
+を得る。ただし $A$ では $(t,x)\ne(0,0)$、$C$ では $x\ne0$ である。
+
+$w=0,y\ne0$ では $L=-x/y$ で $x=0$ にする。
+$v\ne0$ は $X$ で $t=0$ にでき、$\alpha^3vy=1,\beta=\alpha^2v$ で $v=y=1$ とできる。
+$v=0$ では (Q3MD4) より $t\ne0$ であり、
+$\alpha^4y^2t=1,\beta=1/(\alpha y)$ で $t=y=1$ にできる。
+従って二族
+\[
+ D_u=V(0,u,1,0,0,1),\qquad E_u=V(1,u,0,0,0,1)
+ \tag{Q3MD6}
+\]
+を得る。ここで $u$ は全ての値を取る。
+
+$w=y=0,v\ne0$ は $L=-u/2,X=(t-u^2/4)/v$ で $t=u=0$ にし、
+$v=1,x=0,1$ とする。
+$w=y=v=0$ は $L=-u/2$ で $u=0$ にできる。
+このとき $x=0$ なら $b^2+t$ の根が追加点になるので $x\ne0$ である。
+従って $x=1,t=0,1$ とできる。
+残る四模型は
+\[
+ F_\epsilon=V(0,0,1,0,\epsilon,0),\qquad
+ G_\epsilon=V(\epsilon,0,0,0,1,0),\qquad \epsilon=0,1.
+ \tag{Q3MD7}
+\]
+全変換は可逆であり、二乗根・三乗根・四乗根は代数閉体に存在する。
+以上で全グラフを九族に帰着した。
+\end{proof}
+
+\begin{proof}[全特殊値と十四完全核]
+$A$ について $J=t+x^2-x$ とおく。
+$xJ\ne0$ の一般部分、$x=0,t\ne0$ の境界、$J=0,x\ne0$ の境界が
+許される全 $(t,x)$ を覆う。後者では $t=x-x^2$ と書く。
+$B$ は $x\ne0,1$ と $x=0,1$ に分け、$C$ は $x\ne0,1$ と $x=1$ に分ける。
+全十一方向の巡回制約 $M$ と完全核 $N$ について次の表を得る。
+\[
+\begin{array}{c|r|l|l|c}
+ \text{族}&\dim\ker M&\det N_*&\det M_*&\text{排除恒等式}\\\hline
+ A_{t,x}\ (xJ\ne0)&4&-2x^2J^3&4ix^2J&H_j^2\in I\\
+ A_{t,0}\ (t\ne0)&4&2&4it^3&H_j^2\in I\\
+ A_{x-x^2,x}\ (x\ne0)&4&-4&8ix^3&H_j^2\in I\\
+ B_x\ (x\ne0,1)&4&x^2(x-1)^2&4ix^3(x-1)&H_j^2\in I\\
+ B_0&5&1&2-2i&H=0\\
+ B_1&4&1&8&H_j^2\in I\\
+ C_x\ (x\ne0,1)&4&x-1&4ix^3(x-1)&H_j^2\in I\\
+ C_1&4&1&8&H_j^2\in I\\
+ D_u&4&-4&-8i&H_j^2\in I\\
+ E_u&5&1&(1-i)/4&H=0\\
+ F_0&5&9&-6-6i&H=0\\
+ F_1&4&2&4i&H_j^2\in I\\
+ G_0,G_1&5&1&(1-i)/4&H=0
+\end{array}\tag{Q3MD8}
+\]
+$MN^{\mathsf T}=0$ と表示した小行列式を厳密に検証するので、各行はその全領域で完全核を与える。
+特に $D_u,E_u$ は全ての $u$ に有効であり、追加の除外因子はない。
+五模型では必要な非退化三次式 $H_j$ が全て恒等的に零となる。
+残る九族では、模型パラメータと全核係数を変数とする有理係数多項式環で、
+全八次 Pfaffian のイデアル $I$ への $H_j^2$ の所属を全て検証する。
+合計五十四本の明示的な恒等式により、必要な Pfaffian の消滅と $H\ne0$ が両立しない。
+従って全対象が排除され、係数共役で両符号を扱える。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_}\\
+\texttt{mixed\_bcdiff\_flag\_excluded.py}。\par
+十四完全核、五十四所属恒等式、全グラフ作用と全特殊値の被覆を確認する。
+独立監査、新規性調査、平面制限四次元の場合と全体分類は未完了である。

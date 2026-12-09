@@ -1,0 +1,12 @@
+LIB "elim.lib";LIB "primdec.lib";
+< "work/286_edge_data.sing";
+ideal J=sat(I,ideal(H[1]));
+ring r1=(0,ii),(u0,u1,u2,u3,u4,u5,u6,u7,u8,u9,u10,u11),dp;
+minpoly=ii^2+1;short=0;
+ideal JJ=imap(r,J);
+print("START_EDGE_H0_MINASS");
+list L=minAssGTZ(JJ);
+print("EDGE_H0_COMPONENTS");print(size(L));
+int k;int j;ideal P;string fn;string ss;
+for(k=1;k<=size(L);k++){P=L[k];print(k);print(size(P));print(dim(std(P)));fn="work/289_edge_component"+string(k)+".txt";for(j=1;j<=size(P);j++){ss=string(j)+"|"+string(P[j]);write(fn,ss);}}
+quit;

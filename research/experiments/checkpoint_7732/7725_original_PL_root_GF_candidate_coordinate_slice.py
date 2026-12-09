@@ -1,0 +1,15 @@
+from pathlib import Path
+import json,struct,gzip,hashlib,runpy,time,subprocess
+from flint import nmod_poly,nmod_mat
+start=time.monotonic();read=runpy.run_path('work/7664_fixed_GF_matrix_codec.py')['decode_fixed_GF_matrix'];A=read('/tmp/as4-research/7722_actual_original_PL_root_fixed5_GF_matrix.bin.gz');p=A['prime'];rows=[[int(nmod_poly(F,p)(7))for F in C['polynomial_coefficients']]for C in A['columns']];R,rank=nmod_mat(rows[:A['sources']],p).rref();pivots=[next(j for j in range(A['rows'])if R[i,j])for i in range(rank)];aug=nmod_mat(rows,p).rank();print("ORIGINAL_PL_POINT_RANKS",rank,aug,flush=True);assert rank==aug and rank>0;words=[A['word_rows'][i]for i in pivots];raw=bytearray(struct.pack('<IIQqIII',0x41533455,2,p,5,rank,A['sources'],A['targets']))
+for w in words:raw+=struct.pack('<Q',w)
+for f in A['known_linear_factors']:raw+=struct.pack('<QQ',*f)
+for c in A['columns']:
+ raw+=struct.pack('<I6q',c['key'],*c['known_unit_scale_exponents'])
+ for i in pivots:
+  F=c['polynomial_coefficients'][i];raw+=struct.pack('<I',len(F))
+  for v in F:raw+=struct.pack('<Q',v)
+prefix='/tmp/as4-research/7725_original_PL_root_candidate_slice';matrix=prefix+'_matrix.bin.gz';Path(matrix).write_bytes(gzip.compress(raw,mtime=0));sha=hashlib.sha256(raw).hexdigest();Path('work/7725_original_PL_candidate_words.txt').write_text(str(rank)+'\n'+'\n'.join(map(str,words))+'\n');report=dict(status='GF_POINT_SOURCE_RANK_CANDIDATE_CANDIDATE_COORDINATE_SLICE_ONLY',prime=p,tau=7,source_rank=rank,augmented_rank=rank,full_GF_matrix_raw_sha256=A['raw_sha256'],slice_GF_matrix_raw_sha256=sha,retained_coordinate_indices=pivots,retained_words=words,scales_preserved_without_refactoring=True,scope='Computational coordinate choice only; no QQ/domain row equivalence is asserted. Every positive witness must be independently checked on all516 original coordinates.');Path('work/7725_original_PL_candidate_slice_binding.json').write_text(json.dumps(report,indent=2)+'\n');print('ORIGINAL_PL_GF_CANDIDATE_SLICE358',time.monotonic()-start,flush=True)
+with open('work/7725_original_PL_GF_source_image.txt','w')as f:
+ subprocess.run(['work/7667_fixed_GF_source_image_weak_popov',matrix,prefix+'_module',sha],stdout=f,stderr=subprocess.STDOUT,check=True);M=json.load(open(prefix+'_module_report.json'));Path('work/7725_original_PL_candidate_slice_GF_module_report.json').write_text(json.dumps(M,indent=2)+'\n');assert all(M['target_membership_over_localized_finite_field']);subprocess.run(['work/7672_extract_fixed_GF_known_unit_witness',prefix+'_module_trace.bin.gz',prefix+'_extraction',M['trace_raw_sha256'],sha],stdout=f,stderr=subprocess.STDOUT,check=True);E=json.load(open(prefix+'_extraction_report.json'));Path('work/7725_original_PL_candidate_slice_GF_extraction_report.json').write_text(json.dumps(E,indent=2)+'\n')
+verify=runpy.run_path('work/7673_check_fixed_GF_source_witnesses.py')['verify'];V=verify(matrix,prefix+'_extraction_witness.bin.gz');Path('work/7725_original_PL_candidate_slice_GF_witness_identity.json').write_text(json.dumps(V,indent=2)+'\n');print('ORIGINAL_PL_CANDIDATE_GF_WITNESS',E['maximum_numerator_degree'],V['details'],time.monotonic()-start,flush=True)

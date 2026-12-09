@@ -1,0 +1,10 @@
+ACTUAL_P -(r - 2)**4*(3*r**3 + 8)*(r**2 + 2*r + 4)**4/(32*r**9)
+ACTUAL_ORIGINAL_FAMILY_ALL15PF_RANK6_256CYCLIC_PASS 4.22634528799972
+EXACT_QUADRATIC_FOUR_CYCLE_EDGE 0 [1, 627, 989, 549] 0.07984425800532335
+EXACT_QUADRATIC_FOUR_CYCLE_EDGE 1 [1, 261, 552, 961] 0.09175976300321054
+EXACT_QUADRATIC_FOUR_CYCLE_EDGE 2 [1, 302, 653, 549] 0.10389516800205456
+Traceback (most recent call last):
+  File "/workspace/as4/work/2663_generic_four_cycle_filtration.py", line 47, in <module>
+    gf=json.loads(Path('work/2657_rminusone_GF_cycle_filtration_0.json').read_text());assert [[sample(c)for c in p]for p in points]==[[int(c)for c in row]for row in gf['symbolic_initial_points']]
+                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

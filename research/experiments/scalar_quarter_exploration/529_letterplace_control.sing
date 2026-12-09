@@ -1,0 +1,7 @@
+LIB "freealgebra.so";
+ring r=0,(a,b),dp;
+def L=freeAlgebra(r,8);
+setring L;
+ideal I=a*b-b*a;
+print(twostd(I));
+quit;

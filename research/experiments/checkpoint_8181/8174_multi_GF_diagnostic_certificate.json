@@ -1,0 +1,23 @@
+{
+  "status": "PASS_ORIGINAL_INTEGER_MULTI_GF_DIAGNOSTIC_ALL_RANKS_INDEPENDENT_ROW_GAUSSIAN_AND_NEGATIVE_CONTROLS",
+  "cases": [
+    {
+      "case": "full_source_rank",
+      "points": 2,
+      "independent_plain_integer_row_Gaussian_ranks_match": true
+    },
+    {
+      "case": "proper_image",
+      "points": 2,
+      "independent_plain_integer_row_Gaussian_ranks_match": true
+    }
+  ],
+  "negative_controls": [
+    "whole_input_SHA",
+    "fresh_SHA_duplicate_words",
+    "S21_unit_zero",
+    "composite_modulus",
+    "duplicate_points"
+  ],
+  "char0_rank_or_membership_not_claimed": true
+}

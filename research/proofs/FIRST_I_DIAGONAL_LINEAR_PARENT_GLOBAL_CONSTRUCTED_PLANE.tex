@@ -1,0 +1,115 @@
+\subsection{一般一次親の元ASから構成h一頂平面への全閉認識}
+\label{subsec:first-I-diagonal-linear-global-plane}
+
+\begin{theorem}\label{thm:first-I-diagonal-linear-global-plane}
+元対角第一形式の主Pfaffian非零ASを取り、$n\ne-1,0,3$、
+$t=u+u^{-1}$、$u(u^2-1)(u^2+1)\ne0$とする。
+スカラー中山と内在親比率が共に正$i$であり、親位置が
+$(A,C)=(1/u,(1-n)/u)$であるとき、元頂テンソルは構成$h=1$三平面に属する。
+これは$n=1$を含む全閉値の結論である。
+平面内二conicの必要性はこの定理とは別の命題である。
+\end{theorem}
+
+\begin{proof}
+元三一次式の全閉必要性と
+定理\ref{thm:first-I-diagonal-linear-after-threeL-split-five}の実物理$n,u$五源を使う。
+位相を$(S,F,W,\ell,m)$とし、最初の三成分は元の$S,F,W$の記録済み単元列倍である。
+元十五二次式を実際の元十二頂写像へ直接代入する。
+新しい平方根成分を別々に零とする操作は行わない。
+単元内容を記録して除いた十五式を$Q_i$とする。
+全225位相二次係数を元式へ掛け戻している。
+同じ物理$C$から主六Pfaffianの単元倍$P$と、添字$0,\ldots,5,a,b$の
+十五八Pfaffianの単元倍$T_i$を生成する。
+元ASでは$P\ne0$かつ$Q_i=T_i=0$である。
+
+まず$n\ne1$とする。この開補を使う理由は後述の既証$n=1$分類にある。
+基底単元と$n-1$だけを許す行操作で、十五式から六本のmonic枠を得る。
+全正表示と全225逆係数を標数零で再生した。
+最後のpivotを$Sm$へ取り直すと、一つの式は正確に
+\[
+ E=\ell^2-2(n-1)(u^4+1)\ell m
+     +4(n^2u^4-2nu^4+u^8-u^4+1)m^2
+ \tag{RP1}
+\]
+となる。他の二式は$Sm,Wm$についてmonicである。
+
+補助有限エタール二次被覆
+\[
+ h^2-(n-1)h+1=0,\qquad n=h+h^{-1}+1
+ \tag{RP2}
+\]
+へ引き戻す。これは親位置を二次親へ変える操作ではなく、
+一次親の係数域を被覆するだけである。
+$n\ne-1,0,1,3$上の全閉点を被覆し、作業単元は
+\[
+ h,\ h-1,\ h+1,\ h^2+h+1,\ h^2+1,\
+ u,\ u-1,\ u+1,\ u^2+1
+\]
+である。追加した$h^2+1$は正確に既分類$n=1$の補集合を表す。
+この環で(RP1)は
+\begin{align*}
+ E&=(\ell-k_+m)(\ell-k_-m),\\
+ k_+&=2(hu^4+h^{-1}),\qquad k_-=2(h+h^{-1}u^4)
+\end{align*}
+と分解し、差$2(h-h^{-1})(u^4-1)$は単元である。
+$m=0$なら$E=0$から$\ell=0$となる。
+従って平面外の閉点では$m\ne0$であり、いずれかの符号で$\ell=k_\pm m$となる。
+monicな$Sm,Wm$の二式から$S,W$を$F,m$の一次式として解く。
+両分枝の実際の五位相への写像を固定証明書に記録し、
+六二次式が全係数で零になることを直接確認した。
+
+この実代入後の$P,T_i$を$P_\pm,T_{i,\pm}$とする。
+各分枝で以下の正恒等式が成り立つ：
+\[
+ P_\pm^2=\sum_{i=1}^{15}A_{i,\pm}(F,m)T_{i,\pm},
+ \qquad \deg_{F,m}A_{i,\pm}=2.
+ \tag{RP3}
+\]
+最終重みの分母は上記の作業単元だけである。
+q0、H、Lのいずれの因子も逆にする必要はない。
+位相六次の全七係数を、元の主Pfaffianと十五本の実八Pfaffianに対して再乗算した。
+
+この小さい正表示の構成は次の通りである。
+\begin{align*}
+ L_+&=F+{4(2h+1)(u^2+1)\over h-1}m,&a_+&=hu^2-1,\\
+ L_-&=F-{4(h+2)(u^2+1)\over h-1}m,&a_-&=h-u^2.
+\end{align*}
+文字通りの係数除算で
+\[
+ P_\pm=a_\pm^3L_\pm^2N_\pm,\qquad
+ T_{i,\pm}=a_\pm^3L_\pm^2c_{i,\pm}q_{i,\pm}
+\]
+を得る。$N_\pm$は一次式、$q_{i,\pm}$は二次式、$c_{i,\pm}$は作業単元である。
+$a_\pm$や$L_\pm$の非零はここで仮定していない。
+両方とも三つの単元pivotにより
+$L_\pm^2=\sum_iw_{i,\pm}q_{i,\pm}$が得られる。
+$A_{i,\pm}=a_\pm^3N_\pm^2w_{i,\pm}/c_{i,\pm}$とすれば(RP3)となる。
+従って元ASの$T_i=0$から$P_\pm^2=0$となり、主Pfaffian非零と矛盾する。
+これで$n\ne1$の全閉値で$\ell=m=0$が必要となった。
+
+$n=1$を接合する。
+定理\ref{thm:first-I-xy-one-all-closed-original-exhaustion}により、
+$t^2\ne2$では元ASは構成標識$1,i,-i$の個別主Pfaffian非零点に尽きる。
+元ASの冪零対合$B_v$は階数二なので、その二次元核が親平面そのものである。
+従って固定した$v$に対し、$D=1$の正規化親$(A,C)$は一意である。
+構成標識$i,-i$の親は、第171版の全閉認識で用いた
+\[
+ (i/u,-(i+1)/u),\qquad (-i/u,-(1-i)/u)
+\]
+であり、一次親$(1/u,0)$と異なる。
+構成$h=1$平面の一次親への包含は第172版で元係数のまま確認済みである。
+従って本定理の$n=1$の点は構成$h=1$平面に属する。
+$t^2=2$では、定理\ref{thm:first-I-diagonal-n1-rational-parent-original-threeL}が
+この一次親の元ASを既に排除している。
+これで$n=1$も含め、全閉値の頂平面認識が従う。
+\end{proof}
+
+固定証明書は
+\path{certificates/first_I_diagonal_linear_parent_global_original_AS_constructed_h1_plane_all_closed.json.gz}、
+検証器は
+\path{code/verify_first_I_diagonal_linear_parent_global_constructed_plane_all_closed.py}
+である。第172版の元全閉五源から実十五Q、実主Pfと十五八Pf、
+六枠、補助被覆上の二分枝、全二つの主Pf二乗正表示まで新しく再生する。
+$n=1$の既存全分類と特殊値AS排除は証明・固定証明書hashを保持して接合し、
+旧全計算を今回再実行したとはしない。
+平面内の二conic必要性、一般一次親のK4への全認識、他比率・他形式・全AS4は別の未完義務である。

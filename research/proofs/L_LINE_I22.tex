@@ -1,0 +1,125 @@
+\section{従属型のSmith退化点$t=i$と微分付きOre拡大}\label{sec:l-line-i22}
+ここでも$i=a^2$、$a^4=-1$とする。$\mathcal M$は本稿内の構成名であり、文献上の同定・新規性は未確認である。
+
+\begin{theorem}\label{thm:l-line-i22}
+従属型$(A_1,A_2)=(f_i,0)$の全対象は、既知の$\mathcal F$族または次の八対象である。
+$\epsilon=\pm1$に対し、$\mathcal M_a^\epsilon$を生成元$X,Y,S,Z$と関係
+\begin{align*}
+ X^2+a^3Z^2&=0,&YX-a^2XY-a^3S^2&=0,&SZ+\epsilon a^3ZS&=0,\\
+ SX-a^3XS&=0,&YS-a^3SY&=0,&YZ-\epsilon a^2ZY&=0
+\end{align*}
+で定義する。これらは目標のAS正則代数で、中山行列は$\operatorname{diag}(a,a,-a,-a)$である。
+\[
+ \mathcal M_a^\epsilon\simeq\mathcal M_{a'}^{\epsilon'}
+ \quad\Longleftrightarrow\quad a=a',\ \epsilon=\epsilon',
+ \qquad \Aut_{\rm gr}(\mathcal M_a^\epsilon)\simeq(\Gm)^2\times C_2.
+\]
+これらは既出の$\mathcal F,\mathcal E,\mathcal G,\mathcal H,\mathcal J,\mathcal K,Q,V$と同型でない。
+\end{theorem}
+\begin{proof}
+\textbf{退化点での全係数。}
+係数写像$N(i)$の階数は15で、核は$B_1=S^3,B_2=0$で張られる。
+既出の八余核式に
+\[
+ iq_0z_0=0
+\]
+を加えると、係数行列の階数は9となり、これが全余核である。
+ここで$Q=q_0S^2+q_1SZ+q_2ZS+q_3Z^2$、残差は$Q\mathbf z^{\mathsf T}$である。
+$q_3\ne0$では八式だけでも$q_1=q_2$が従い、平方を除き、$S$方向を保つ変換で$Q=S^2+Z^2$へ移せる。
+この場合の全復元は
+\[
+ B_1=hS^3+r(SSZ+SZS+ZSS+Z^3),\qquad B_2=0
+\]
+なので、実際の$M$の$YS$列から$X^2\in R$を得て排除する。
+$q_3=0$では平方と二単項$SZ,ZS$を除き、$Q=cS^2+SZ+qZS$である。
+$q\ne-1$なら$Z\mapsto Z+dS$で$c=0$にできる。
+$q=-1,c\ne0$は$c=1$に正規化できるが、このJordan型、および二単項型では、
+全拡大核は$B_1=hS^3,B_2=0,\mathbf z=0$のみである。
+従って必要な残差階数1を満たさない。
+
+$Q=SZ+qZS$の残る場合では、四支持の表を$t=i$へ代入し、失われる核係数を必ず加える。
+$g_q=SZZ+qZSZ+q^2ZZS$として全係数は
+\[
+\begin{array}{c|c|c}
+ q&B_1&B_2\\\hline
+ -1&hS^3+rSZS+s g_{-1}&0\\
+ 1&hS^3+r g_1&0\\
+ i&hS^3&rSZS\\
+ \epsilon a^3&hS^3&r g_{\epsilon a^3}
+\end{array}
+\]
+となる。全24行22列の拡大行列の階数と、表示した独立核ベクトルを厳密に確認している。
+最初の二行は平方で排除される。第三行は$r=0$なら残差階数が不足し、$r\ne0$なら
+実際の$M$の二行が$SY,YS$を与えるので閉路で排除される。
+最後の行は$r\ne0$が必要で、$h=0$なら既知の$D$支持、従って$\mathcal F$である。
+$h,r\ne0$の場合、対角変換の相対重みは
+\[
+ h\mapsto h\frac{\gamma^2}{\alpha\beta},\qquad
+ r\mapsto r\frac{\delta^2}{\alpha^2}
+\]
+なので、代数閉性により$h=r=1$へ正規化できる。その六関係が$\mathcal M_a^\epsilon$である。
+
+\textbf{全次数の正則性。}
+二生成代数$C=\Bbbk\langle X,Z\rangle/(X^2+a^3Z^2)$を取る。
+$b^2=-a^3$を選び$u=X+bZ,v=X-bZ$とすると、その関係は$uv+vu=0$となる。
+従って$C$は反交換量子平面であり、KoszulでHilbert級数$(1-t_0)^{-2}$を持つ。
+自己同型
+\[
+ \rho(X)=a^3X,\qquad \rho(Z)=-\epsilon a^3Z
+\]
+によるskew polynomial拡大$B=C[S;\rho]$はKoszulで、Hilbert級数$(1-t_0)^{-3}$である。
+$B$上に
+\[
+ \sigma(X)=a^2X,\quad\sigma(Z)=\epsilon a^2Z,\quad\sigma(S)=a^3S,
+ \qquad\delta(X)=a^3S^2,\quad\delta(Z)=\delta(S)=0
+\]
+を定める。$\sigma$は三関係を保つ可逆な次数付き自己同型である。
+$\delta$は$\sigma$微分、すなわち$\delta(bc)=\sigma(b)\delta(c)+\delta(b)c$として自由代数上へ延長する。
+$S^2X=a^6XS^2$を使うと
+\[
+ \delta(X^2+a^3Z^2)=(a^5+a^9)XS^2=0,
+ \qquad\delta(SX-a^3XS)=0,
+ \qquad\delta(SZ+\epsilon a^3ZS)=0.
+\]
+従って$\delta$は$B$上へ降りる。六関係はちょうど$B[Y;\sigma,\delta]$である。
+Ore拡大は左$B$加群として$1,Y,Y^2,\ldots$を基底に持つので、Hilbert級数は$(1-t_0)^{-4}$である。
+
+Koszul性も低次数の一致からは推論しない。$Y$の重みを1、$B$の重みを0としてフィルトレーションを入れると、
+随伴次数付き代数はKoszul代数$B[Y;\sigma]$となる。
+bar複体のフィルトレーションのスペクトル系列は、内部次数ごとには有限で収束する。
+その最初のTor頁はホモロジー次数と内部次数が等しい場所にしかない。
+従って元の代数のTorも対角上に限られ、$\mathcal M$はKoszulである。
+Hilbert級数の双対公式により二次双対の次数別次元は$1,4,6,4,1$で、それ以降は零である。
+
+候補トップテンソルの係数は
+\[
+ (A_1,A_2)=(f_i,0),\qquad
+ B_1=(1,0,0,0,0,0,0,0),\quad B_2=(0,0,0,1,0,\epsilon a^3,-a^2,0).
+\]
+全三箇所の関係所属とflattening階数$4,6,4$を、$a^4+1$を法とする単元小行列式で検証する。
+これは実際の一次元トップ空間を張り、全積対合が完全であることを示す。
+従って二次双対はFrobeniusであり、Koszul双対性から大域次元4のAS正則性を得る。
+巡回式から中山行列も定理の値になる。
+
+\pagebreak
+\textbf{全同型。}
+偶関係の二射影の階数は$(2,3)$で、階数2側は$L_i$である。
+従って同型は二固有空間を交換できず、$a'=a$である。
+$L_i$の唯一の平方方向が$X$を定め、内在的な三次直線$\Span(f_i)$が$Y$への$X$の加算を禁じる。
+実際、加算時の$X^3$係数は$1+i+i^2=i\ne0$を因子に持つ。
+さらに$U^3V$テンソルの像が$S$直線を定める。
+純粋な$V$関係$SZ+\epsilon a^3ZS$と$1+\epsilon a^3\ne0$により、$Z$への$S$の加算も消える。
+残る変換は対角で、その純粋関係の比から$\epsilon'=\epsilon$を得る。
+像を$(\alpha X,\beta Y,\gamma S,\delta Z)$とすれば、全六関係を保つ条件は
+\[
+ \delta^2=\alpha^2,\qquad\gamma^2=\alpha\beta.
+\]
+逆にこの条件で全関係を保つので、自己同型は
+$\operatorname{diag}(\alpha,\gamma^2/\alpha,\gamma,\pm\alpha)$で尽くされる。
+
+$\mathcal F,\mathcal G,\mathcal J,\mathcal K$とは射影階数$(2,2)$との違いで、$\mathcal E$とは$(3,3)$との違いで分離される。
+$\mathcal H$の階数2平面は$X$型なので異なる。
+$Q,V$の重複スペクトル点の階数2平面は前節の$t^8=-1$の$L_t$型である。
+唯一の平方方向を用いた交差係数比$t$は基底変換不変であり、$i^8=1$だから$L_i$とは異なる。
+これで全同型条件と既出族からの分離を得る。
+\end{proof}

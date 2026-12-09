@@ -1,0 +1,114 @@
+\subsection{非一様束の第二平面ネットに現れる正規二次元の一パラメータ族}
+\label{subsec:scalar-quarter-nonuniform-second-net-normal-family}
+
+\begin{theorem}\label{thm:scalar-quarter-nonuniform-second-net-normal-family}
+スカラー中山 $iI$、実交換子零、二つの被約基点を持つ対象で、対称射影が
+\[
+ U_\eta=\langle a^2,ab,ac,bc+\eta ad,d(b-c),d^2\rangle
+\]
+に同値であるものを考える。$\eta\ne0$ では全排除される。
+$\eta=0$ の全 AS 対象は $L\in k^\times$ に対する次の $A_L$ に尽くされる。
+\[
+ \begin{gathered}
+ ax=i xa,\qquad ay=-i ya,\qquad dx=-i xd,\\
+ [x,y]=-4i a^2,\qquad [a,d]=-\tfrac i4(x^2-y^2),\qquad d^2=L a^2 .
+ \end{gathered}
+\]
+各 $L$ で Koszul AS 正則四次元である。同じ符号内で $A_L\simeq A_{L'}$ は
+$L=L'$ と同値であり、全次数付き自己同型群は
+$\mathbb G_m\times\mu_4$ である。負符号は係数共役で与えられる。
+従ってこれらの半単純型からの単冪持ち上げは自明である。
+\end{theorem}
+
+\begin{proof}[元の六次元関係からの必要十分な候補]
+$N_2=\langle bc,d(b-c),d^2\rangle$ で $H/ka=\langle b,c\rangle$ の場合、
+$p=(0:0:1)$ における Jacobian の像により、グラフ補正は第一式への $\eta ad$ だけである。
+$a$ の倍率で $\eta=0,1$ とできる。両射影の基点は $a=d=bc=0$ の二点であり、
+各点で $ab,ac$ の一方、$d(b-c)$、$bc+\eta ad$ の一次部は独立なので共に単純である。
+
+\path{code/verify_scalar_quarter_nonuniform_second_net_normal_family.py} は、
+各射影の十二次元巡回線形核を元の $256$ 条件から復元し、六対称・六交代の
+十二行列 $C$ を作る。対称ブロックの Pfaffian $P$ を単元とし、十五個の本来の
+八次境界 Pfaffian のイデアルを用いる。$C_{SS}^{-1}C_{SA}$ の第 $j$ 行は、
+対称基底 $j$ の実関係への持ち上げの交代成分である。これに $P$ を掛けた
+六成分は四次 Pfaffian 余因子で計算できる。
+$\eta=1$ では $j=0$ の六成分の平方が全て元イデアルに含まれるので、
+実関係に $a\otimes a$ が入る。補題\ref{lem:no-relation-path} により排除される。
+
+$\eta=0$ の核座標を $v_0,\ldots,v_{11}$ とする。元イデアルは
+\[
+ v_7,v_8,v_9,\quad
+ v_3(v_6+v_{10}),\quad v_3v_2,\quad v_3(2v_4+v_5),\quad
+ v_3\{v_5^2-2(v_0-v_1)v_{10}\}
+\]
+を含む。$v_3=0$ なら初めの三式を代入すると $j=5$ の六余因子が消え、
+$d\otimes d$ が実関係になって矛盾する。残る式によって $P=(v_0+v_1)v_{10}v_{11}$、
+特に $v_{10}\ne0$ となる。トップを倍して $v_{10}=1$ とすれば座標全体は
+\[
+ (u+s^2/4,u-s^2/4,0,v,-s/2,s,-1,0,0,0,1,h),\qquad uvh\ne0 .
+\]
+ここで $P=2uh$ で、十五式は全て消える。
+$x=b-c,\ y=b+c-sa$ とし、元の行空間を六対称基底に射影して比較すると、
+六関係は定理表示の最初の三本と
+\[
+ [x,y]=-4iu a^2,\qquad [a,d]=-\frac{i}{4v}(x^2-y^2),\qquad d^2=(v/h)a^2
+\]
+である。$a'=p a,d'=q d,x'=c x,y'=c y$、
+$c^2=p^2/u,\ q=vp/u$ とすれば、表示した $A_L$ で $L=v^3/(hu^2)$ を得る。
+どの非零 $L$ も $u=v=1,h=1/L,s=0$ で実現する。
+\end{proof}
+
+\begin{proof}[全係数での正則性]
+$z=dy-i yd$ と置く。関係から $d a^2=a^2d$、$[y,x^2]=0$ であり、
+$[d^2,a]=0$ に $[a,d]$ の式を入れると $dy^2=-y^2d$ を得る。
+これらを用いて積を二通りに展開すれば
+\[
+ zx=-i xz,\quad zy=-i yz,\quad za=i az,\quad dz=-i zd
+\]
+となる。新文字 $z$ とその定義を加え、生成順を $x<y<a<z<d$、
+補助重みを $(2,2,1,5,4)$ とする。重みを第一、同重みでは辞書式を第二に取る。
+全ての逆順対および $dd$ を書き換える。検証器は全重なり三文字につき
+二通りの還元が $\mathbb Q(i)[L]$ 上で一致することを確認する。
+従って基底は
+$x^j y^k a^m z^n d^\epsilon$、$\epsilon=0,1$ であり、
+$\deg z=2$ なので $H_A(q)=(1-q)^{-4}$ である。
+$z$ の正規化は可逆で、基底上で $z$ の乗法は非零定数倍を除いて指数を一つ増やす。
+よって正規正則元である。$B=A/(z)$ についても $z$ とその逆順規則を消し
+$dy=i yd$ とすれば全重なりが解ける。$B$ は二次 PBW なので Koszul であり、
+$H_B(q)=(1-q^2)/(1-q)^4$ である。
+
+$W_j=(A^!_j)^*$ と書く。上の Hilbert 級数から $\dim W_3=4$ である。
+元の $u=v=1,h=1/L,s=0$ の巡回トップ $w$ の一対三平坦化は階数四で、
+左右の四収縮はそれぞれ $W_3$ の基底を与える。$V\otimes W_3$ と
+$W_3\otimes V$ の各十六係数の比較行列は階数三十一である。検証器は両計算に
+$\mathbb Q(i)[L^{\pm1}]$ の単元だけをピボットに使い、残行を零と確認する。
+従って $W_4=kw$ である。さらに $V\otimes w$ と $w\otimes V$ に共通非零元が
+あるなら $w$ の外側平坦化は階数一となるので $W_5=0$ である。
+$w$ の中間階数六と外側階数四により $A^!$ の全相補対合は完全である。
+
+補題\ref{lem:dual-normal-quadric} から $B^!\to A^!$ の核は一つの正規二次元で生成される。
+$H_{B^!}(q)=1/H_B(-q)=(1+q)^4/(1-q^2)$、$H_{A^!}(q)=(1+q)^4$ なので
+この双対正規元の零化加群の Hilbert 級数は零、従って正則である。
+既証の正規正則二次商による Koszul 降下を Koszul 代数 $B^!$ に適用し、
+$A^!$ とその双対 $A$ が Koszul となる。四次 Frobenius 双対と巡回符号により
+所定の大域次元、AS 正則性、中山符号を得る。
+\end{proof}
+
+\begin{proof}[同型と自己同型]
+二基点の消滅空間は $S=\langle a,d\rangle$、$S$ 内で平方を射影が含む方向は
+$[a],[d]$ の二つである。$\mu_{sa+td}$ を $SV/(U\cap SV)=\langle ad,dy\rangle$
+にとると、$a,d$ はそれぞれ $tad,sad$ に、$x,y$ はそれぞれ $0,tdy$ に写る。
+従って $a$ は唯一の階数低下方向であり、$d$ も固定される。
+$H_a\cap H_d=\langle x\rangle$、二基点の順序なしの保存、
+$y\in H_a$ を合わせ、全ての射影保存変換は
+\[
+ a\mapsto p a,\qquad d\mapsto q d,\qquad x\mapsto\epsilon c x,\qquad
+ y\mapsto c y+e a,\quad \epsilon=\pm1
+\]
+の形に限られる。第一交換子 $[x,y]=-4i a^2$ から
+$e=0,\ p^2=\epsilon c^2$ である。実際 $[x,a]=(1-i)xa$ と $a^2$ は
+上の基底で独立である。第二交換子が $pq=c^2$ を要求し、$q=\epsilon p$ となる。
+$d^2=L a^2$ の比較は $L=L'$ を与える。逆にこれらは全関係を保存する。
+$c$ で割った後、$p/c\in\mu_4,\ \epsilon=(p/c)^2,\ q/c=(p/c)^3$ なので
+自己同型群は主張通りである。
+\end{proof}

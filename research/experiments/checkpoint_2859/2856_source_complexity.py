@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,sympy as s,time,sys,itertools
+from flint import nmod_mat
+sys.path.insert(0,'code')
+from scalar_quarter_native_pfaffians import native_pfaffians
+start=time.monotonic();xi,eta=s.symbols('xi eta',real=True);data=json.loads(Path('work/2840_canonical_full_kernel.json').read_text());N=s.Matrix([[s.sympify(c,locals={'xi':xi,'eta':eta})for c in row[:11]]for row in data['canonical_kernel']]);nn=native_pfaffians(N,(xi,eta),(eta,));ctx=nn['context'];g=ctx.gens();P=nn['SS'];L=[g[0]+g[-2]*g[8]-g[-2]*g[10],g[1]-g[8]-2*g[9]+2*g[10],g[2]-g[8]-g[9]+g[10],g[3]+g[8]+g[9]-g[10],2*g[4]-g[8],g[5]-(g[-2]-1)*(g[8]+g[9])-g[10],g[6]-g[8]-g[9]-(g[-2]-1)*g[10],g[7]-g[8]-2*g[9]];sizes=[len(p)for ix,p in nn['sources']];indices=json.loads(Path('work/2854_independent_source_indices.json').read_text())['source_indices'];print('PF_TERM_DISTRIBUTION',sorted(sizes)[::50],max(sizes));print('CURRENT_SELECTED_TOTAL_PARAMETER_TERMS',sum(sizes[j//11]for j in indices));print('LOWEST2229_PF_SOURCE_TERMS',sum(sorted([size for size in sizes for k in range(11)])[:2229]));Path('work/2856_source_complexity.json').write_text(json.dumps({'pf_term_counts':sizes,'old_selected_total_terms':sum(sizes[j//11]for j in indices),'lowest2229_source_term_sum':sum(sorted([size for size in sizes for k in range(11)])[:2229])},indent=2)+'\n')

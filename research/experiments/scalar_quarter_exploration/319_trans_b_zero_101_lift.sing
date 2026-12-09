@@ -1,0 +1,1 @@
+< "work/319_trans_b_zero_101_data.sing";ideal T=H[1]^2,H[2]^2,H[3]^2,H[4]^2,H[5]^2,H[6]^2;matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){if(W[aa,bb]!=0){write("work/319_trans_b_zero_101_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}}quit;

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6094_test_specialized_parent_numerator_cancellation.py", line 4, in <module>
+    start=time.monotonic();old=fmpq_mpoly_ctx.get(('k','tau'));hom=fmpq_mpoly_ctx.get(('k','v','d'));new=fmpq_mpoly_ctx.get(('k',));K=new.gen(0);inventory=json.load(open('work/6092_kplusone_closed_exception_factor_inventory.json'));R=fmpq_mpoly(next(f for f,e in inventory['records'][0]['factors']if fmpq_mpoly(f,new).degree(0)==67),new);report=[]
+                                                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/6094_test_specialized_parent_numerator_cancellation.py", line 4, in <genexpr>
+    start=time.monotonic();old=fmpq_mpoly_ctx.get(('k','tau'));hom=fmpq_mpoly_ctx.get(('k','v','d'));new=fmpq_mpoly_ctx.get(('k',));K=new.gen(0);inventory=json.load(open('work/6092_kplusone_closed_exception_factor_inventory.json'));R=fmpq_mpoly(next(f for f,e in inventory['records'][0]['factors']if fmpq_mpoly(f,new).degree(0)==67),new);report=[]
+                                                                                                                                                                                                                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'flint.types.fmpq_mpoly.fmpq_mpoly' object has no attribute 'degree'. Did you mean: 'degrees'?

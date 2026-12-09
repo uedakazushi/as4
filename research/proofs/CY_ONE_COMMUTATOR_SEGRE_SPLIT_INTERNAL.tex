@@ -1,0 +1,115 @@
+\clearpage
+\section{二直線追加Segre型の内部交換子枝}\label{sec:cy-one-commutator-segre-split-internal}
+次に$U_0=\langle ac,ad,bc,bd\rangle$, $U=U_0+kab$を扱う。
+本節は、実交換子の$\Lambda^2L_2$成分が零の枝を完全に分類する。
+$H_s(h),H_1,H_L,H_R$は前節の行列とする。
+\begin{theorem}\label{thm:cy-segre-split-internal-complete}
+この枝の正則代数は、次の五つの連続族と六つの孤立型に尽きる。
+表の$f$は非退化な二変数二次式である。
+\[
+\begin{array}{c|c|c|l}
+ \text{型}&H&f&\text{パラメータ条件}\\\hline
+ S_F&H_s(h)&a^2+zab+b^2&h\ne0,\pm1/4,\ z^2\ne4\\
+ S_E&H_s(h)&a^2+ab&h\ne0,\pm1/4\\
+ S_M&H_s(h)&ab&h\ne0,\pm1/4\\\hline
+ Z&0&ab&\text{孤立型}\\
+ R_{1M}&H_1&ab&\text{孤立型}\\
+ R_{1F}&H_1&a^2+b^2&\text{孤立型}\\
+ L_M&H_L&ab&\text{孤立型}\\
+ L_F&H_L&\lambda a^2+b^2&\lambda\ne0\\
+ R_F&H_R&a^2+zab+b^2&z^2\ne4\\
+ R_E&H_R&a^2+ab&\text{孤立型}\\
+ R_M&H_R&ab&\text{孤立型}
+\end{array}
+\]
+関係式は前節の(I1)で$\ell^2$を$f$に置き換えたものである。
+全型がPBW、AS正則かつCYである。
+同じ行内での同型は$h\sim-h$、$z\sim-z$だけで、両者は独立である。
+$\lambda$は同型不変量そのものである。
+異なる行間には同型はなく、$h=0$の半単純族の境界は全て$Z$となる。
+\end{theorem}
+
+\begin{proof}
+全巡回混合係数は
+\[
+ B=\begin{pmatrix}
+ x_{10}&x_0&x_1&x_3&x_{14}+x_5&0\\
+ x_{11}&x_1&x_2&x_5&x_6&0\\
+ -x_{12}&x_3&x_{14}+x_5&x_4&x_7&0\\
+ -x_{13}&x_5&x_6&x_7&x_8&0\\
+ x_9&x_{10}&x_{11}&x_{12}&x_{13}&x_{14}
+ \end{pmatrix}.
+\]
+$x_{14}=0$の枝では、前節と同じく$\gamma=0$は$c,d$への自由商で除外される。
+$\gamma\ne0$なら$D_{cd,*}=\gamma e_{ab}^{\mathsf T}$により、実交換子は$[a,b]$となる。
+$x_9=1$、$x_{10}=\cdots=x_{14}=0$と規格化でき、残る方程式は(I2)そのものである。
+今度は追加二次式が階数2なので、標準化した$H$に対して非退化二次式$f\in\operatorname{Sym}^2L_1$を記録する。
+
+$H_s(h)$と$H_R$の中央化群は、$L_1$上で対角トーラスの正規化群として作用する。
+$f=Aa^2+Bab+Cb^2$に対し、$AC\ne0$なら
+$f=a^2+zab+b^2$へ移り、$z\sim-z$だけが残る。
+$A,C$の一方だけが非零なら$f=a^2+ab$、両方零なら$f=ab$となる。
+非退化条件は順に$z^2\ne4$、および表示の非零交差係数である。
+$H=0$では全$\operatorname{GL}_2$が作用するので、階数2の形式は全て$ab$に同値となる。
+
+$H_1$の中央化群の$L_1$上の作用は上三角群である。
+$C=0$では、非退化性から$B\ne0$であり、$ab$へ移る。
+$C\ne0$では平方完成と対角拡大により$a^2+b^2$へ移る。
+この二場合は固定直線との因子の共有の有無で区別される。
+
+$H_L$では、全体スカラーを除く$L_1$作用は
+$a\mapsto\varepsilon a$, $b\mapsto b+ua$、$\varepsilon=\pm1$である。
+$C=0$では$ab$へ移る。
+$C\ne0$では交差項を消去して$\lambda a^2+b^2$となり、
+\[
+ \lambda=\frac{AC-B^2/4}{C^2}\ne0
+\]
+が不変である。
+したがって$\lambda$の異なる値は同型でない。
+これらの分類には全零・非零場合が含まれており、表を尽くす。
+$H$の行列型と二次式の軌道不変量により、表中の重複も排除される。
+
+全関係式について、$a<b<c<d$の四つの重なりは恒等的に解消する。
+$h$を含む場合の分母は$1\pm4h$だけである。
+全トップは符号付き巡回で、中間階数は6、最初の平坦化の指定小行列式は$\gamma^4$となる。
+従って全許容パラメータで双対Frobenius性とAS正則性が従い、中山自己同型は恒等写像である。
+\end{proof}
+
+\paragraph{全自己同型群と特殊値}
+全自己同型は$\operatorname{diag}(P,Q)$であり、必要十分条件は
+\[
+ (P\otimes Q)HJ_4=HJ_4(P\otimes Q),\qquad
+ (\operatorname{Sym}^2P)f=(\det Q)f
+\tag{I4}
+\]
+である。
+これは以下の具体表示に全て解ける。
+$D,O,V$は前節の記号を使い、$r,t,w,q$は非零、$v$は任意とする。
+「対応型」とは$P$が対角なら$Q$も対角、$P$が反対角なら$Q$も反対角を意味する。
+$F$型の$\varepsilon$は$z\ne0$で$1$、$z=0$で$\pm1$である。
+\[
+\begin{array}{c|l}
+ \text{型}&(P,Q)\text{ の全条件}\\\hline
+ S_F&P=rD(1,\varepsilon)\text{ または }rO(1,\varepsilon),\quad Q\text{ は対応型},\ \det Q=r^2\\
+ S_E&P=rI,\quad Q\text{ は対角},\ \det Q=r^2\\
+ S_M&P=D(r,t)\text{ または }O(r,t),\quad Q\text{ は対応型},\ \det Q=rt\\
+ Z&P=D(r,t)\text{ または }O(r,t),\quad Q\in\operatorname{GL}_2,\ \det Q=rt\\
+ R_{1M}&P=D(r,t),\quad Q=V(\varepsilon t,v,\varepsilon r),\quad\varepsilon=\pm1\\
+ R_{1F}&P=D(\varepsilon t,t),\quad Q=V(\zeta t,v,\varepsilon\zeta t),\quad\zeta^2=\varepsilon=\pm1\\
+ L_M&P=D(\varepsilon r,r),\quad Q\text{ は符号対応型},\ \det Q=\varepsilon r^2\\
+ L_F&P=D(\varepsilon r,r),\quad Q\text{ は符号対応型},\ \det Q=r^2\\
+ R_F&(rD(1,\varepsilon),V(w,v,w)),\ w^2=r^2;\quad
+       (rO(1,\varepsilon),V(-w,v,w)),\ w^2=-r^2\\
+ R_E&P=rI,\quad Q=V(w,v,w),\quad w^2=r^2\\
+ R_M&(D(r,t),V(w,v,w)),\ w^2=rt;\quad
+       (O(r,t),V(-w,v,w)),\ w^2=-rt
+\end{array}
+\]
+$L$型では$\varepsilon=\pm1$とし、「符号対応型」は$\varepsilon=1$で対角、$-1$で反対角とする。
+特に$S_F,R_F$の$z=0$では成分が増える。その全成分も表に含まれている。
+この表は中央化群と三つの二次式係数を照合して得られ、各成分の保存性は全トップ上で検証した。
+
+\texttt{verify\_cy\_one\_commutator\_segre\_split\_internal.py}は、
+全巡回係数からの帰着、十一の標準表示、全PBW重なり、小行列式、全自己同型成分と特殊値を検証する。
+同射影の$cd$成分非零枝は未完了であり、本節だけで射影全体の分類完了とはしない。
+独立監査、新規性調査、全体分類も引き続き残る。

@@ -1,0 +1,395 @@
+{
+  "status": "PASS",
+  "scope": "Complete existence,regularity,all graded isomorphisms and automorphisms for original algebras on the three-distinct-conic-eigenvalue stratum.",
+  "domain": "lambda*mu*(lambda-1)*(mu-1)*(lambda-mu)!=0",
+  "seven_projective_parameters": [
+    "f0",
+    "h4",
+    "g0",
+    "g1",
+    "g2",
+    "g3",
+    "g4"
+  ],
+  "recurrence": [
+    "h_j=((mu-1)h_(j+1)-(lambda-1)g_j)/(mu-lambda)",
+    "f_(j+1)=(lambda*(mu-1)h_j-(mu-lambda)h_(j+1))/(mu*(lambda-1))",
+    "Apply j=3,2,1,0."
+  ],
+  "linear_fiber_pivot_minor": "mu**4*(lambda - 1)**4*(lambda - mu)**4",
+  "regularity": "detT[rows0,3,4,5]!=0",
+  "full_isomorphism_test": "Enumerate24 simultaneous basepoint permutations; construct the two unique triple maps; retain fourth-point matches; compare original relation spaces under(G tensor H) tensor².",
+  "full_automorphism_group": "Gm x H, whereH is exactly the retained relation-preserving subgroup ofV4, orA4 in the equianharmonic exceptional case.",
+  "sample": {
+    "lambda": 2,
+    "mu": 3,
+    "parameters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "regularity_determinant": "340",
+    "automorphism_tests": [
+      {
+        "permutation": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "union_rank": 6
+      },
+      {
+        "permutation": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "union_rank": 8
+      },
+      {
+        "permutation": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "union_rank": 8
+      },
+      {
+        "permutation": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "union_rank": 8
+      }
+    ]
+  },
+  "six_cross_ratio_moves": [
+    {
+      "move": "q",
+      "target": [
+        "2",
+        "3"
+      ],
+      "paired_permutations": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "move": "1/q",
+      "target": [
+        "1/2",
+        "1/3"
+      ],
+      "paired_permutations": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "move": "1 - q",
+      "target": [
+        "-1",
+        "-2"
+      ],
+      "paired_permutations": [
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "move": "1/(1 - q)",
+      "target": [
+        "-1",
+        "-1/2"
+      ],
+      "paired_permutations": [
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "move": "q/(q - 1)",
+      "target": [
+        "2",
+        "3/2"
+      ],
+      "paired_permutations": [
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "move": "(q - 1)/q",
+      "target": [
+        "1/2",
+        "2/3"
+      ],
+      "paired_permutations": [
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  "exceptional_paired_permutations": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      2,
+      3,
+      1
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      1,
+      3,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      3
+    ],
+    [
+      2,
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "nontrivial_coordinate_change": {
+    "target": [
+      -1,
+      -2
+    ],
+    "source_point_map": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "recovered_coefficient_line": [
+      "3/337",
+      "169/337",
+      "256/337",
+      "298/337",
+      "319/337",
+      "144/337",
+      "244/337",
+      "292/337",
+      "316/337",
+      "328/337",
+      "294/337",
+      "316/337",
+      "328/337",
+      "334/337",
+      "1"
+    ],
+    "matching_permutations": [
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  "consequence": "Together with104,106,108, all six constant-rank conic types now have complete original-algebra classifications.",
+  "limitations": [
+    "Rank-dropping pencils and the global classification remain.",
+    "Independent audit and novelty search pending."
+  ]
+}

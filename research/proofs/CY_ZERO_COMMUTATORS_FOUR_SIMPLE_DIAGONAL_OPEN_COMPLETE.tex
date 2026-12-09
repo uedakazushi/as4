@@ -1,0 +1,196 @@
+\clearpage
+\section{四つの単純基点型の対角混合非零層}
+\label{sec:cy-zero-commutators-four-simple-diagonal-open-complete}
+この節は四つの単純基点型全体を分類するものではない。
+対角混合係数が全て非零で、共有頂点を持つ混合係数が零である不変層を分類する。
+\[
+ U=(ab,ac,ad,bc,bd,cd),\qquad
+ Q=z_0z_5+\lambda z_1z_4-(1+\lambda)z_2z_3,\quad
+ A=\tfrac12\operatorname{Hess}(Q),\quad \lambda\ne0,-1.
+ \tag{FS1}
+\]
+全混合係数の表示は
+\[
+ B=\begin{pmatrix}
+ x_0&x_1&x_3&-x_6&-x_{10}&-x_{11}+x_8\\
+ x_1&x_2&x_4&x_7&-x_{15}+x_8&-x_{16}\\
+ x_3&x_4&x_5&x_{11}-x_{15}&x_{12}&x_{17}\\
+ x_6&x_7&x_8&x_9&x_{13}&-x_{18}\\
+ x_{10}&x_{11}&x_{12}&x_{13}&x_{14}&x_{19}\\
+ x_{15}&x_{16}&x_{17}&x_{18}&x_{19}&x_{20}
+ \end{pmatrix},\qquad R=U+KB^{\mathsf T}A^{-1}.
+ \tag{FS2}
+\]
+$C_{14}=(\lambda+1)/8,\ C_{23}=-\lambda/8$とその対称成分、
+$J_{05}=1,J_{14}=-1,J_{23}=1$とその対称成分を用い、
+全残余式は$D=C+gJ-B^{\mathsf T}A^{-1}B=0$である。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-diagonal-open-complete}
+(FS2)で
+\[
+ \begin{gathered}
+ x_1=x_3=x_4=x_6=x_7=x_{10}=x_{12}=x_{13}
+       =x_{16}=x_{17}=x_{18}=x_{19}=0,\\
+ x_0x_2x_5x_9x_{14}x_{20}\ne0
+ \end{gathered}
+ \tag{FS3}
+\]
+を満たす零交換子CY型の全対象は、次の二パラメータ族
+$\mathcal S_{\lambda,t}$に同型である。
+\[
+ \begin{gathered}
+ \Omega=\{(\lambda,t):\lambda(\lambda+1)t(t-\lambda)(t-\lambda-1)\ne0\},\\
+ B_{\lambda,t}=
+ \operatorname{diag}\left(
+ 1,1,1,\frac{(\lambda+1)(\lambda-t)}{16},
+ \frac{\lambda(\lambda+1-t)}{16},\frac t{16}\right),
+ \qquad g=t/8.
+ \end{gathered}
+ \tag{FS4}
+\]
+全許容値で四次元CY型AS正則かつKoszul、Hilbert級数$(1-z)^{-4}$である。
+同型の必要十分条件は、次の二変換が生成する六元群の軌道の一致である。
+\[
+ a:(\lambda,t)\longmapsto(-\lambda-1,-t),\qquad
+ b:(\lambda,t)\longmapsto
+ \left(\frac1\lambda,\frac{\lambda+1-t}{\lambda}\right).
+ \tag{FS5}
+\]
+全次数付き自己同型群の単位連結成分は共通スカラー$\mathbb G_m$であり、
+連結成分数は通常16、
+\[
+ \lambda^2+\lambda+1=0,\qquad 3t=2\lambda+1
+ \tag{FS6}
+\]
+の二点では48である。全自己同型の具体的な行列は(FS12)で与えられる。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全係数と全射影安定化群}
+四つの基点は座標点であり、その全切断空間が$V$である。
+従って$U$の全線形安定化群は対角行列と全24個の座標置換からなるmonomial群である。
+この群は(FS3)を保存する。
+$C$を巡回条件から解き、混合条件の核を計算すると21次元であり、
+(FS2)が全表示となる。
+
+(FS3)の12係数を零にすると
+\[
+ D_{00}=-4x_0x_{15},\quad
+ D_{11}=-4x_2x_{11}/\lambda,\quad
+ D_{22}=4x_5x_8/(\lambda+1).
+\]
+非零条件によって$x_{15}=x_{11}=x_8=0$となるため、$B$は対角である。
+全残余式はちょうど
+\[
+ g=2x_0x_{20},\quad
+ \frac{\lambda+1}{8}-g=\frac{2x_2x_{14}}{\lambda},\quad
+ -\frac{\lambda}{8}+g=-\frac{2x_5x_9}{\lambda+1}
+ \tag{FS7}
+\]
+となる。対角生成元変換により$x_0=x_2=x_5=1$とでき、
+$t=8g$を置けば(FS4)を得る。
+この規格化は代数閉性を用いて平方根を選ぶだけであり、全許容値を覆う。
+
+\paragraph{既知の正則性定理への厳密な帰着}
+$[u,v]=uv-vu,\ \{u,v\}=uv+vu$とする。
+$(j,k,l)=(1,2,3),(2,3,1),(3,1,2)$に対して、
+(FS4)の六関係は
+\[
+ [z_0,z_j]=u_j\{z_k,z_l\},\qquad
+ \{z_0,z_j\}=v_j[z_k,z_l],
+ \tag{FS8}
+\]
+ここで
+\[
+ (u_1,u_2,u_3)=\frac14(-1,-\lambda,\lambda+1),\qquad
+ (v_1,v_2,v_3)=\frac14(-t,\lambda+1-t,\lambda-t)
+ \tag{FS9}
+\]
+である。この六関係と元の$R$との基底変換は可逆であることも直接検算した。
+全ての$u_j,v_j$は$\Omega$上で非零である。
+$c_0=1,c_1^2=v_2v_3,c_2^2=v_1v_3,c_3=v_1c_1/c_2$とすると、
+生成元$y_j=c_jz_j$で(FS8)の第二係数は全て1になる。
+従ってSklyaninの標準三パラメータは
+\[
+ \alpha=\frac1t,\qquad
+ \beta=\frac{\lambda}{t-\lambda-1},\qquad
+ \gamma=-\frac{\lambda+1}{t-\lambda},
+ \qquad \alpha+\beta+\gamma+\alpha\beta\gamma=0.
+ \tag{FS10}
+\]
+
+Smith--Staffordの原論文\cite[260頁、(0.2.1)--(0.2.2)、定理0.3]{SS92}では、
+除外されるのは
+$(\alpha,\beta)=(-1,1)$、
+$(\beta,\gamma)=(-1,1)$、
+$(\alpha,\gamma)=(1,-1)$の三集合である。
+第一の場合$t=-1=2\lambda+1$から$\lambda=-1$、
+第二の場合$t=1=-1$、
+第三の場合$t=1=2\lambda+1$から$\lambda=0$となり、
+いずれも$\Omega$上で不可能である。
+この点では$\alpha,\beta,\gamma$がそれぞれ$\pm1$でないという
+不要な仮定は課していない。
+従って同定理から全域で大域次元4のAS正則性、Noether性および
+Hilbert級数 $(1-z)^{-4}$ が従う。Noether性により自明加群は各段で有限生成の
+最小解消を持つから、補題\ref{lem:resolution}で全域のKoszul性も従う。
+この導出は、同論文\S5.4のKoszul複体と\S4.13の特殊パラメータを一様に扱う。
+元のテンソルは全CY巡回条件を満たすのでCY性を得る。
+これは既知の正則性定理の適用であり、新しい正則性定理の先行性を主張しない。
+
+\paragraph{全同型と全自己同型}
+$\sigma\in S_4$の置換行列を$P_\sigma$とし、
+$\operatorname{Sym}^2P_\sigma$の$U$上の行列を$S_\sigma$、
+$\bigwedge^2P_\sigma$の$K$上の行列を$K_\sigma$とする。
+\[
+ q_\sigma=2(S_\sigma AS_\sigma^{\mathsf T})_{05},\qquad
+ B^\sigma=q_\sigma^{-1}S_\sigma B_{\lambda,t}K_\sigma^{\mathsf T}
+       =\operatorname{diag}(b_0,\ldots,b_5)
+ \tag{FS11}
+\]
+と置く。
+$A$と$C+tJ/8$の同時変換から新しい$(\lambda',t')$が一意に定まり、
+全24置換の検算では(FS5)の六作用が各4回ずつ現れる。
+具体的に$(a,b)$交換と$(c,d)$交換は(FS5)の$a$、
+$(b,c)$交換は$b$を与える。対角生成元変換は$(\lambda,t)$を変えない。
+
+$\sigma$で得た対角係数の相補積は
+\[
+ b_0b_5=t'/16,\quad
+ b_1b_4=\lambda'(\lambda'+1-t')/16,\quad
+ b_2b_3=(\lambda'+1)(\lambda'-t')/16.
+\]
+$d_2^2=b_0b_2,d_3^2=b_0b_1,d_1=d_2d_3/b_0$とすると、
+$\operatorname{diag}(1,d_1,d_2,d_3)$が最初の三係数を1へ規格化する。
+これは正確に四通りであり、残り三係数も相補積によって(FS4)に一致する。
+従って全同型の存在条件は(FS5)に尽きる。
+
+特に全自己同型は、$(\lambda',t')=(\lambda,t)$となる全ての$\sigma$について
+\[
+ \boxed{\quad
+ c\,\operatorname{diag}(1,d_2d_3/b_0,d_2,d_3)P_\sigma,\qquad
+ c\ne0,\quad d_2^2=b_0b_2,\quad d_3^2=b_0b_1
+ \quad}
+ \tag{FS12}
+\]
+で尽くされる。必要性は全射影安定化群の決定から、
+十分性は元の関係空間の一致から従う。
+これは成分数だけでなく群の全行列を指定している。
+
+六元群は$S_3$である。その三つの位数2元には$\Omega$内の不動点がない。
+例えば$a$の不動点には$t=0$が必要であり、
+$b$の不動点には$\lambda=1,t=1$が必要で、
+いずれも$\Omega$の外である。他の位数2元は共役である。
+二つの位数3元の不動点条件はどちらも(FS6)であり、
+この二点は$\Omega$に属する。
+$S_4$からこの六元群への核は四元群であり、
+さらに各置換には四つの対角規格化がある。
+従って共通スカラーを除く自己同型の個数は通常$4\cdot4=16$、
+(FS6)では$4\cdot4\cdot3=48$となる。
+異なる置換または規格化は共通スカラーを除いて異なる行列を与えるので、
+これが連結成分の正確な個数である。
+\end{proof}
+
+本節の全係数変換、全24置換、Sklyanin関係空間との一致、
+除外集合との非交差、自己同型の全不動点条件は厳密検算済みである。
+相補積が零となる境界は定理\ref{thm:cy-zero-commutators-four-simple-shared-zero-complete}、
+他の支持との同型は定理\ref{thm:cy-zero-commutators-ci22-complete}で扱う。

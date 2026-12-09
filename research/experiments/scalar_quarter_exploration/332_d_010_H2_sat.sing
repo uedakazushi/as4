@@ -1,0 +1,1 @@
+< "work/327_N3_d_010_data.sing";ideal J=sat(I,ideal(H[2]));print("SAT_SIZE "+string(size(J)));J;write("work/332_d_010_H2_sat.txt",J);quit;

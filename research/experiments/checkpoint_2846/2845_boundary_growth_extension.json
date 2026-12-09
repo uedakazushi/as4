@@ -1,0 +1,40 @@
+{
+  "status": "EXACT_REGULAR_BOUNDARY_EXTENSION_OF_PROVED_GENERIC_H6",
+  "eta_chart": "(4*v*xi - 4)/(v**2 + 1)**2",
+  "chart_P": "-v**5/2 + 3*v**4/2 - v**3 - v**2 + 3*v/2 - 1/2",
+  "chart_coordinates": [
+    "xi*(v**2/2 + 3/2)",
+    "v**2/2 - v - 1/2",
+    "-1",
+    "1",
+    "-v**2/4 + v/2 - 3/4",
+    "v + (v - 1)*(xi - 1)",
+    "v*(xi - 1) + v - 1",
+    "v**2/2 + v - 1/2",
+    "-v**2/2 + v - 3/2",
+    "v**2/2 + 1/2",
+    "v",
+    "0"
+  ],
+  "boundary_eta": -4,
+  "boundary_u10": 0,
+  "boundary_normalized_q1_coordinates": [
+    "3*xi",
+    "-1",
+    "-2",
+    "2",
+    "-3/2",
+    "-2*(xi - 1)",
+    "-2",
+    "-1",
+    "-3",
+    "1",
+    "0",
+    "0"
+  ],
+  "boundary_P_normalized_q1": "-4",
+  "denominator_audits": 242,
+  "all_closed_boundary_A6_lower_bound": 88,
+  "growth_dependency": "608 exact generic H6=88; birational parameter substitution and regular raw matrix at v=0",
+  "seconds": 3.4550392780001857
+}

@@ -1,0 +1,146 @@
+\section{非零座標候補の主Pfaffian条件とAS部分の完全同型不変量}
+\label{sec:quarter-balanced-formI-tzero-global-orbit-surface}
+\begin{theorem}
+前節の係数開集合 $\mathcal U$ の $S\ne0$ の表示を $S=1$ と規格化し、
+\[
+ u=H^3,\qquad v=H^2y,\qquad z=f^2/H^2,\qquad c=C/H
+ \tag{QBGIOS1}\label{QBGIOS1}
+\]
+と置く。次の多項式を使う。
+\[
+ \begin{gathered}
+ \alpha=-4u+3v-1,\quad
+ b=12u^2-16uv+3v^2+24u-10v-1,\\
+ T=8u^2-8uv+v^2+40u-6v+1,\\
+ N=16u^2-10uv+v^2+6u-1,\quad
+ B=8u^2-10uv+3v^2+6u-4v+1.
+ \end{gathered}
+ \tag{QBGIOS2}\label{QBGIOS2}
+\]
+非零座標模型の主Pfaffianは、模型上で
+\[
+                              P\ne0\quad\Longleftrightarrow\quad\alpha\ne0
+ \tag{QBGIOS3}\label{QBGIOS3}
+\]
+を満たす。元の $S\ne0$ の全 $P$ 単元幾何候補の、実際の六次根変換 $D(q)$ による軌道は、
+\[
+ F(u,v,z)=\alpha^2z^2+2bz+T=0,\qquad
+ c=-\frac{N+Bz}{8u(u-1)},\qquad \alpha\ne0
+ \tag{QBGIOS4}\label{QBGIOS4}
+\]
+の点で必要十分に表せる。ここでは $u\ne0$ と係数開条件
+\[
+ \begin{gathered}
+ m=\frac{v(1+v-u)}u\ne1,\quad
+ u(1+v-u)^3-v^3\ne0,\\
+ \frac{((u-v)^2-4u)(2u-v+1)^2}{u^2}\ne0
+ \end{gathered}
+ \tag{QBGIOS5}\label{QBGIOS5}
+\]
+も課す。この条件は $u\ne1$ も含意する。
+
+この模型の二点が\emph{共にAS正則}で、同じ中山符号を持つ場合、
+全次数付き代数同型の必要十分条件は、三座標が同一、または
+\[
+               (u',v',z')=(u^{-1},(1+v-u)/u,z)
+ \tag{QBGIOS6}\label{QBGIOS6}
+\]
+となることである。従ってAS部分における四つの完全不変量は
+\[
+ u+u^{-1},\qquad v+\frac{1+v-u}{u},\qquad
+ \frac{v(1+v-u)}u,\qquad z
+ \tag{QBGIOS7}\label{QBGIOS7}
+\]
+である。全次数付き自己同型群は $z\ne0$ なら $\Gm$、$z=0$ なら $\Gm\times\mu_2$ である。
+$S\ne0$ のAS代数と前節の $S=0$ のAS代数の間に同型はなく、中山符号の異なる二族間にも同型はない。
+曲面の全閉点のAS十分性と全AS四次元分類は、なお主張しない。
+\end{theorem}
+\begin{proof}
+前節の線形式 $\mathcal R=0$ を $C$ について解き、四次式 $J$ を $H^4$ で割ると
+式\eqref{QBGIOS4}を得る。式\eqref{QBGIOS5}は $xy\ne1,x^3\ne y^3,\Delta\ne0$ の引戻しである。
+これらの等式を元の座標表示へ戻して全係数確認する。
+
+主Pfaffianの判定を先に示す。元の $P$ を実際に計算すると、$f$ の指数は偶数であり、
+$C=Hc,f^2=H^2z,y=v/H^2$ を代入して $u=H^3$ で整理できる。
+このLaurent式を $\mathcal P(c,u,v,z)$ と書く。
+$c$ に式\eqref{QBGIOS4}を代入すると、正確に
+\[
+ \mathcal P=\frac{\Pi(u,v,z)}{u^2(u-1)^2},\qquad \deg_z\Pi\le2
+ \tag{QBGIOS8}\label{QBGIOS8}
+\]
+となる。$\mathcal P$ と $\Pi$ は元の大域核から新規生成し、元座標への逆代入による一致も確認する。
+二つの $z$ 二次式 $\Pi,F$ の四行四列のSylvester行列式は
+\[
+ \operatorname{Res}_z(\Pi,F)
+ =16u^2\alpha^2(v+1)^4(u-1)^4(2u-v+1)^4
+ \tag{QBGIOS9}\label{QBGIOS9}
+\]
+である。この有限な行列式と右辺の全係数を比較する。
+$u,u-1$ は単元であり、$m-1=(v-u)(v+1)/u$ から $v+1$ も単元である。
+最後の因子は $D_H=2u-v+1$ で、判別式条件により単元である。
+従って $\alpha\ne0$ なら結果式は単元であり、$F$ の全根で $P\ne0$ となる。
+
+逆に $\alpha=0$ なら $v=(4u+1)/3$、$b=-4(u-1)^2$ である。
+$S=1$ の模型では
+\[
+ c=-N/[8u(u-1)],\qquad z=T/[8(u-1)^2],
+ \qquad \mathcal P=0
+ \tag{QBGIOS10}\label{QBGIOS10}
+\]
+となる。最後の等式は単元 $u,u-1$ の冪を払った多項式として恒等零であることを確認する。
+従ってこの有限非零座標部分は全て $P=0$ であり、式\eqref{QBGIOS3}を得る。
+前節の長さ十二模型の全点が主Pfaffian単元という主張ではない。
+$\alpha=0$ の同じファイバーの二つの無限遠点は、既証の零座標AS族である。
+
+次に実際の生成元変換を確認する。全射影正規化群 (QBN8) の
+$D(q)=\operatorname{diag}(1,q^{-1},q^2,q)$、$q^6=1$ と $J=(a,d)(b,c)$ を使う。
+元の反射核行列を式\eqref{QBGIPCI5}の全十二座標に作用させると
+\[
+ S_J=HS,\quad f_J=-f/H,\quad
+ C_J=-2SH^3+SH^2y-S-CH^2
+ \tag{QBGIOS11}\label{QBGIOS11}
+\]
+である。この三座標と $H_J=H^{-1},y_J=x$ を元の表示へ戻すと、全十二座標が反射した座標に一致する。
+元のGaussianフレームと交代行列から四次テンソル $W$ の全二百五十六成分を新規生成し、
+実部・虚部を別々に比較して、$S=1$ の規格化で
+\[
+ \begin{aligned}
+ D(q)^{\otimes4}W(H,y,C,f)&=q^3W(q^4H,q^4y,q^4C,qf),\\
+ J^{\otimes4}W(H,y,C,f)&=H\,W(H^{-1},x,C^\#,f^\#),\\
+ C^\#&=-HC+Hy-2H^2-H^{-1},\quad f^\#=-f/H^2
+ \end{aligned}
+ \tag{QBGIOS12}\label{QBGIOS12}
+\]
+を確認する。比例因子は全許容値で単元である。関係空間は同じ階数六なので、これらは実際の代数同型となる。
+Gaussian共役にも同じ実部・虚部の恒等式が成立する。
+また未規格化の反射により $\mathcal Q_h$ は $H^{-4}$ 倍、$\mathcal R_h$ は $H^{-8}$ 倍となり、模型全体が保たれる。
+
+$D(q)$ は $(u,v,z)$ を保つ。逆にこれらが一致すれば、$H$ の三乗根の選択と $f$ の符号は
+六次根 $q$ の選択により全て結ばれる。$f=0$ の場合も同様であり、$c$ は式\eqref{QBGIOS4}から一意である。
+従って三座標は正確に $D(q)$ 軌道を記述する。
+式\eqref{QBGIOS11}を規格化すると、反射は式\eqref{QBGIOS6}となる。
+新しい $c$ も元の $\mathcal R=0$ の式と一致すること、$F$ が $u^{-2}$ 倍に変換されることを全係数確認する。
+AS代数の同型では固有な頂テンソルと対称射影が保存され、完全正規化群の定理により、
+スカラーを除き $D(q)$ または $D(q)J$ のみである。これで全同型の必要十分性が得られる。
+
+四不変量の完全性は分母 $u+1$ を使わず示せる。
+$\widetilde v=(1+v-u)/u$ と置き、
+\[
+              (T_0+uT_1+vT_2)(T_0+u^{-1}T_1+\widetilde vT_2)
+ \tag{QBGIOS13}\label{QBGIOS13}
+\]
+を考える。その係数は、式\eqref{QBGIOS7}の最初の三つを $A,B,M$ とすれば、
+順に $1,A,B,1,B+2-A,M$ である。
+従って四不変量の一致はこの多項式と $z$ の一致を与える。
+$T_0$ の係数を一とする一次因子の一意分解から、二つの $(u,v)$ は同一または反射で結ばれる。
+$u=-1$ でもこの議論は有効なので、追加の閉例外はない。
+
+最後に自己同型を数える。$D(q)$ が同じ元候補を固定するには、$H\ne0$ と元座標からの復元により $q^4=1$、
+従って $q=\pm1$ が必要である。$q=-1$ が固定するのは正確に $f=0$ の場合であり、
+この元は実際の位数二行列なので、スカラー群との直積を与える。
+$D(q)J$ が固定するなら三座標の反射軌道も固定され、$u^2=1$ が必要である。
+$u=1$ は除かれており、$u=-1$ の固定条件は $v=-1$、従って $m=1$ となり、これも除かれる。
+よって表示した全自己同型群となる。
+両正規化群の生成元は $S$ の零・非零を保つので、零座標族との同型もない。
+スカラー中山固有値の不変性により異符号間の非同型も従う。
+\end{proof}

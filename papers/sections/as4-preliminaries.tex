@@ -1,0 +1,99 @@
+% !TeX root = ../as4.tex
+\section{基本設定と中山規約}\label{sec:as4-conventions}
+\subsection{解消とKoszul双対}
+$A=\bigoplus_{n\geq0}A_n$, $A_0=k$を、次数一で有限生成された局所有限なAS正則代数とし、$\gldim A=4$, $H_A(t)=(1-t)^{-4}$とする。
+AS 正則性から、自明加群は有限生成自由加群による有限自由解消を持つ\cite[Proposition~2.1]{MS}。
+従って最小解消の各項も有限階数であり、これを追加仮定とはしない。
+AS-Gorenstein条件は、ある整数$\ell$について左右とも
+\[
+\Ext_A^i(k,A)=0\quad(i\ne4),\qquad \Ext_A^4(k,A)\simeq k(\ell)
+\]
+となることである。成長条件は指定されたHilbert級数から従う。
+
+この解消型そのものは Lu--Palmieri--Wu--Zhang\cite[Proposition 1.4(c)]{LPWZ4}に現れる。
+同命題は整域または GK 次元が三以上と仮定する。本稿では指定した級数から
+$\sum_{j=0}^n\dim A_j=\binom{n+4}{4}$ であり、後者の仮定を満たす。
+以下には後続の議論で使う左右の次数を明示して証明を記す。
+
+\begin{lemma}\label{lem:resolution}
+$A$の自明加群の最小解消は
+\begin{equation}\label{eq:14641}
+0\longrightarrow A(-4)\longrightarrow A(-3)^4
+\longrightarrow A(-2)^6\longrightarrow A(-1)^4
+\longrightarrow A\longrightarrow k\longrightarrow0
+\end{equation}
+である。特に$A$は二次的かつKoszulである。
+\end{lemma}
+\begin{proof}
+既知の自動有限性\cite[Proposition~2.1]{MS}を用い、$P_\bullet\to {}_A k$ を各項有限階数の左の最小自由解消とする。$P_0=A$ であり、
+$A_+/A_+^2=A_1$ と $[t]H_A=4$ から $P_1=A(-1)^4$ である。
+$P_i=\bigoplus_j A(-d_{ij})$ と書く。各項が有限階数なので、
+$Q_i=\underline{\operatorname{Hom}}_A(P_{4-i},A)(-\ell)$ は
+シフト $\ell-d_{4-i,j}$ を持つ右自由加群である。
+AS-Gorenstein 条件により $Q_\bullet$ は右の $k$ の解消で、
+転置した微分の成分も $A_+$ に入るので最小である。
+左右の解消で計算した $\operatorname{Tor}^A_i(k,k)$ は内部次数ごとに一致する。
+従って $P_i$ と $Q_i$ の生成次数の多重集合が一致し、Euler 多項式は
+\[
+ p(t)=\sum_{i,j}(-1)^i t^{d_{ij}}=t^\ell p(t^{-1})
+      =H_A(t)^{-1}=(1-t)^4 .
+\]
+両端の次数を比較して $\ell=4$ を得る。左右とも第二項の生成次数は少なくとも二である。
+実際、第一次微分の次数一成分は $A_1$ への同型で、核の次数一成分は零である。
+双対側の第二項でも $4-d_{2j}\ge2$ だから $d_{2j}=2$ である。
+双対性から第三・第四項が決まり、$[t^2]p=6$ が第二項の階数を与える。
+
+$T=T(A_1)$、$J=\ker(T\to A)$ とする。語の最後の一文字を分けると、
+$P_1=A\otimes A_1\to A$ の核は $J/(J A_1)$ に対応する。
+この核をさらに $A_+$ 倍で割った空間は $J/(T_+J+JT_+)$ であり、
+その最小生成元は第二項で求めた次数二の六個である。
+次数についての帰納法によりそれらの持ち上げが $J$ を両側イデアルとして生成する。
+また解消の第 $i$ 項は次数 $i$ に生成されるので、定義より $A$ は Koszul である。
+\end{proof}
+
+$V=A_1$と書く。すると$A=T(V)/(R)$であり、$\dim V=4$, $\dim R=6$である。
+二次双対を$E=A^!=T(V^*)/(R^\perp)$とする。
+線型解消から $E$ は Yoneda 代数と同定される（左右の規約を替えると反対代数）。
+上の階数より $H_E(t)=(1+t)^4$ であり、AS 正則性に
+Lu--Palmieri--Wu--Zhang\cite[Corollary D]{LPWZ}を適用すると相補次数の積が完全対合となる。
+\[
+W_0=k,\quad W_1=V,\quad
+W_n=\bigcap_{a+b=n-2}V^{\otimes a}\otimes R\otimes V^{\otimes b}
+\]
+とおくと、$W_n=E_n^*$であり、$W_4$は一次元である。
+$0\ne w\in W_4$を選ぶ。
+
+\subsection{巡回作用の符号}
+右巡回を
+\[
+\tau(v_1v_2v_3v_4)=v_4v_1v_2v_3
+\]
+と定める。テンソル積記号は適宜省略する。
+本稿の中山自己同型$\nu$はMori--Smithの規約に従い、
+\begin{equation}\label{eq:cyclic}
+(\nu\otimes\id^{\otimes3})\tau(w)=-w
+\end{equation}
+を満たす唯一の線型自己同型である\cite[Theorem 4.4]{MS}。
+さらに
+\begin{equation}\label{eq:fixed}
+\nu^{\otimes4}(w)=w,\qquad R=\partial^2w
+\end{equation}
+である。
+第二式の右辺は、最初の二つの因子に線型汎関数を作用させて得る全テンソルの線型包である。
+第一式は\eqref{eq:cyclic}を四回適用しても得られる。
+
+\begin{remark}
+四次元Calabi--Yauの場合は$\nu=\id$なので、$\tau(w)=-w$となる。
+通常の符号なし巡回不変性とは異なる。
+また、$\nu$とその逆を中山自己同型と呼ぶ二つの規約が使われることがある。
+本稿の行列はすべて\eqref{eq:cyclic}で固定し、行列の第$j$列を$x_j$の像の係数とする。
+\end{remark}
+
+\begin{lemma}\label{lem:naturality}
+次数付き同型$f:A\to B$は$f_1\nu_A=\nu_Bf_1$を満たす。
+\end{lemma}
+\begin{proof}
+$f_1^{\otimes2}$は関係空間を、$f_1^{\otimes4}$は標準的な直線$W_4(A)$を$W_4(B)$に移す。
+したがって\eqref{eq:cyclic}を輸送し、その一意性を用いればよい。
+一意性は$w$の$1|3$ flatteningの階数が4であることからも直接従う。
+\end{proof}

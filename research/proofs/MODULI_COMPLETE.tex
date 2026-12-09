@@ -1,0 +1,47 @@
+\begin{theorem}[通常関係空間の全既約成分]\label{thm:moduli-complete}
+標数零の代数閉体 $k$ 上で $V=k^4$ とし、標準 $14641$ 型の四次元二次 AS 正則代数
+$T(V)/(R)$ の全関係点を $\UU\subset\Gr(6,V^{\otimes2})$ とする。
+その被約閉包の既約成分は、第\ref{sec:moduli-remaining}節の表の
+一般族の $\GL(V)$ 飽和閉包 $Z_j$ により
+\[
+                  (\overline{\UU})_{\mathrm{red}}=\bigcup_{j=1}^{277} Z_j
+\]
+と重複なく与えられる。関係空間次元ごとの全成分数は次の通りである。
+\[
+\begin{array}{c|rrrrrrrrrr|r}
+\dim Z_j&24&23&22&21&20&19&18&17&16&15&\text{合計}\\\hline
+\text{成分数}&2&2&1&2&1&7&18&27&69&148&277
+\end{array}
+\]
+各族の一般全次数付き自己同型群 $G_j$ はその表示に関する群の計算で与えられる。
+$D=\dim Z_j$, $a=\dim G_j$ として通常の次数付き同型の有理商の次元は
+$D-16+a$、$\GL(V)$ 商スタックの次元は $D-16$ である。
+\end{theorem}
+\begin{proof}
+各 $Z_j$ の既約性、全関係閉包での成分性、同次元の行の分離は
+第\ref{sec:moduli-remaining}節の各族の認定を使う。被覆は一般射影自己同型群で二分する。
+正次元の場合、トーラスを含む六重みの被覆は重複を除いて六十三成分であり
+（系\ref{cor:moduli-torus-total}）、残る単冪型は七成分で尽きる
+（定理\ref{thm:moduli-all-unipotent-components}）。
+有限の場合は真の中山の非スカラー四十五スペクトルが百五十九成分、
+スカラー $I,-I$ が十四、二十成分を与える
+（系\ref{cor:moduli-residual-count}、定理\ref{thm:moduli-cy-finite-complete}、
+系\ref{cor:moduli-minus-finite-complete}）。
+
+残る真の中山 $\eta I$（$\eta=\pm i$）では、各符号に巡回縮約 H、第一形式 I、
+対称二項形式 C、二重点から分裂する W、六辺、平面四点、二重根鉛筆の零補正の
+七成分がある。これら以外に全点を覆うため考慮すべき閉集合は、
+定理\ref{thm:moduli-two-remaining-families}の二つの通常飽和閉包
+$L_{\eta,21},L_{\eta,111}$ だけである。命題\ref{prop:moduli-quarter-u21-collision}、
+\ref{prop:moduli-quarter-intersecting-parents}により
+\[
+ L_{\eta,21}\ \subset\ L_{\eta,111}\ \subset\ Z_{\eta,\mathrm I}.
+\]
+第一の包含は正規化した四次テンソルの全係数の特殊化で、第二は
+五座標のグラフから得る厳密な有理曲線と十八次元正則点の一意性で従う。
+従って二符号の寄与は七ずつであり、
+$63+7+159+14+20+2\cdot7=277$。
+特殊な自己同型からの twist も、その結果の代数の真の中山と全自己同型群による
+同じ被覆に入る。全関係点をこれらの既約閉集合で覆い、その和は閉であるから、他の成分はない。
+有理商と商スタックの次元は群の次元十六と一般軌道の次元 $16-a$ から従う。
+\end{proof}

@@ -1,0 +1,218 @@
+\section{Jordan22交代先頭型の全軌道と四重Jordan22の完結}\label{sec:quadruple22-alternating-orbits}
+残る$\lambda=1$、最高重みが通常の四次体積テンソルとなる部分を扱う。
+この節の二変数$x,y$は係数を整理するための可換変数である。
+\[
+ F=\sum_{j=0}^4\binom4j f_jx^{4-j}y^j,\qquad
+ G=g_0x^2+2g_1xy+g_2y^2,\qquad H=h_0x^2+h_1xy+h_2y^2
+\]
+および$T\in k$を用いる。元の26係数への復元は
+\begin{align*}
+ &c_{13}=-1,\quad c_{16}=1,\quad
+ c_3=c_5=c_9=c_{11}=c_{20}=c_{21}=c_{23}=c_{25}=0,\\
+ &c_0=f_0,\quad c_6=f_1,\quad c_{22}=f_3,\quad c_{24}=f_4,\\
+ &c_{15}=f_2+T/3,\quad c_8=f_2-T/6+g_1,\quad
+ c_{12}=f_2-T/6-g_1,\\
+ &c_2=f_1+g_0,\quad c_{19}=-f_3-g_2,\quad
+ c_1=h_0,\quad c_{14}=h_1,\quad c_{17}=h_2,\\
+ &c_{10}=-c_8,\quad c_{18}=c_{22},\quad c_4=-c_6,\\
+ &c_7=-c_0c_{24}-c_{12}c_8+c_{19}c_2+2c_2c_{22}+c_{22}c_6
+\end{align*}
+で定義する。
+
+\begin{theorem}\label{thm:quadruple22-alternating-orbits}
+交代先頭型の全同型類は以下の一覧で尽くされる。
+各場合は互いに素であり、記載した有限の同一視だけが残る。
+$\varepsilon\in\{0,1\}$とし、指定のないパラメータは$k$の任意の元である。
+
+\textup{(A)} $F=A x^2(y^2-x^2)$、$A\ne0$の場合は
+\[
+ G=-\frac A2xy,\quad T=-\frac A2,\quad H=dxy+ey^2,
+ \qquad e\sim-e.
+\]
+
+\textup{(B)} $F=A x^2y^2$、$A\ne0$の場合は$G=2Bxy,T=-A/2$とし、
+\[
+ \begin{array}{c|c|c}
+ \text{条件}&H&\text{同一視}\\\hline
+ B\ne\pm A/4&dxy&(B,d)\sim(-B,-d)\\
+ B=-A/4&\varepsilon x^2+dxy&\text{なし}
+ \end{array}
+\]
+とする。
+
+\textup{(C)} $F=x^3y$の場合は$G=-x^2/4+(2t/3)xy,T=t$とし、
+\[
+ \begin{array}{c|c}
+ t\ne0&H=ex^2\\
+ t=0&H=ex^2+dy^2
+ \end{array}
+\]
+である。パラメータの同一視はない。
+
+\textup{(D)} $F=x^4$の場合は次の四場合である。
+\[
+ \begin{array}{c|c|c|c|c}
+ &G&T&H&\text{同一視}\\\hline
+ t\ne0&(t/3)xy&t&0&\text{なし}\\
+ B\ne0&Bx^2&0&ey^2&(B,e)\sim(-B,-e)\\
+ e\ne0&0&0&ey^2&e\sim-e\\
+ &0&0&dxy&\text{なし}
+ \end{array}
+\]
+
+\textup{(E)} $F=0$の場合は次の九行である。
+\[
+\begin{array}{c|c|c|c}
+ G&T&H&\text{条件と同一視}\\\hline
+ 2Bxy&t&0&B\ne0,\ t\notin\{0,3B,-3B\};\ B\sim-B\\
+ 2Bxy&0&dxy&B\ne0;\ (B,d)\sim(-B,-d)\\
+ 2Bxy&3B&\varepsilon x^2&B\ne0;\ \text{同一視なし}\\
+ x^2&t&0&t\ne0\\
+ x^2&0&ey^2&\text{同一視なし}\\
+ 0&t&0&t\ne0\\
+ 0&0&2Bxy&B\ne0;\ B\sim-B\\
+ 0&0&x^2&\text{一点}\\
+ 0&0&0&\text{一点}
+\end{array}
+\]
+全ての表示は実際に所定の正則代数を与える。
+前二節と合わせ、四重固有値・Jordan型$(2,2)$の全四固有値について、全同型類が得られる。
+\end{theorem}
+
+全自己同型群も一つの具体的な行列条件で記述できる。
+$P\in\operatorname{GL}_2$の作用を
+\[
+ P\cdot F=(\det P)^{-2}F(P^{\mathsf T}(x,y)),\qquad
+ P\cdot G=(\det P)^{-1}G(P^{\mathsf T}(x,y)),\qquad
+ P\cdot H=(\det P)^{-1}H(P^{\mathsf T}(x,y))
+\]
+とする。行列
+\[
+ L=\begin{pmatrix}
+ -f_2+2T/3-2g_1&f_0&f_1+g_0\\
+ -2f_3-2g_2&2f_1-2g_0&2f_2+2T/3\\
+ -f_4&f_2-2T/3-2g_1&f_3-g_2
+ \end{pmatrix}
+\]
+の積$L(q,z,h-p)^{\mathsf T}$を、係数$(x^2,xy,y^2)$を持つ二次式$L[q,z,h-p]$と読む。
+
+\begin{proposition}\label{prop:quadruple22-alternating-aut}
+各正規形の全次数付き自己同型群は、$K=\left(\begin{smallmatrix}p&q\\z&h\end{smallmatrix}\right)$について
+\[
+ \left\{\begin{pmatrix}P&PK\\0&P\end{pmatrix}:
+ P\cdot F=F,\quad P\cdot G=G,\quad
+ P\cdot\bigl(H+L[q,z,h-p]\bigr)=H\right\}
+\]
+である。基底は$U,W$の順であり、群演算は行列積である。
+最初の二条件に使う$P$の全候補は、非零スカラー倍を含めて次の通りである。
+\[
+\begin{array}{c|c}
+\text{正規形}&P/\rho\quad(\rho\in k^*)\\\hline
+ A&\operatorname{diag}(1,\eta),\quad\eta=\pm1\\
+ B&\operatorname{diag}(1,r),\ r\ne0;\ B=0\text{のとき反対角も可}\\
+ C&I\\
+ D\text{第1行}&\operatorname{diag}(1,\eta),\quad\eta=\pm1\\
+ D\text{第2行}&\left(\begin{smallmatrix}1&r\\0&1\end{smallmatrix}\right)\\
+ D\text{第3,4行}&\left(\begin{smallmatrix}1&r\\0&\eta\end{smallmatrix}\right),\quad\eta=\pm1\\
+ E,\ G=2Bxy\ne0&\operatorname{diag}(1,r),\quad r\ne0\\
+ E,\ G=x^2&\left(\begin{smallmatrix}1&r\\0&1\end{smallmatrix}\right)\\
+ E,\ G=0&\text{全}\operatorname{GL}_2
+\end{array}
+\]
+反対角候補は$\operatorname{diag}(1,r)\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$を意味する。
+最後の$H$条件は$p,q,z,h$に関する明示的な三本の一次方程式なので、
+この表示は全特殊値と離散成分を保持した全自己同型行列群を与える。
+\end{proposition}
+
+\begin{proof}[定理と命題の証明]
+固定六次minorは$-1$であり、Schur補行列の消去により、上の$c_j$の復元式と五本の二次条件を得る。
+$F(1,z)=f(z),G(1,z)=g(z)$と置くと、この五条件は一つの多項式恒等式
+\begin{equation}\label{eq:quadruple22-binary-identity}
+ \frac16ff''-\frac18(f')^2+g'f-\frac12gf'-\frac T3f=0
+\end{equation}
+の五係数に同値である。左辺の次数は4以下である。
+$H$には条件がない。
+
+全中心化群を
+\[
+ C(P,PK)=C(P,0)C(I,K)
+\]
+と分解する。$P$の作用は上に記した二変数形式の作用で、$T$は不変である。
+$C(I,K)$は$F,G,T$を固定し、$H$を$H+L[q,z,h-p]$へ移す。
+これらは四つの$\operatorname{GL}_2$生成変換および全四成分の$K$に対し、全トップ係数で直接確認した恒等式である。
+従って同型問題は、$F,G,T$の軌道と$H/\operatorname{im}L$の残る作用へ正確に帰着する。
+
+まず$F$が四つの相異なる根を持つことはない。
+もし持つなら座標を変えて四根を有限点に置き、$\deg f=4$とできる。
+各根$z_0$で式\eqref{eq:quadruple22-binary-identity}は
+\[
+ f'(z_0)\bigl(f'(z_0)+4g(z_0)\bigr)=0
+\]
+となる。単根なので$f'(z_0)\ne0$であり、三次以下の$f'+4g$が四つの異なる零点を持つ。
+よって$f'+4g=0$となるが、$f$の四次係数が非零であることに反する。
+
+非零四次式の残る根の重複型は$(2,1,1),(2,2),(3,1),(4)$である。
+三つ以下の異なる点を射影変換で標準位置へ移し、重み$(\det P)^{-2}$も含めて係数を正規化すると、
+それぞれ$A x^2(y^2-x^2),A x^2y^2,x^3y,x^4$を得る。
+前二つでは$A\ne0$が不変として残り、後二つでは非零係数を1へ移せる。
+各形を式\eqref{eq:quadruple22-binary-identity}へ代入すると、$G,T$に関する線形方程式となり、全解は
+\[
+\begin{array}{c|c|c}
+ F&(g_0,g_1,g_2)&T\\\hline
+ A x^2(y^2-x^2)&(0,-A/4,0)&-A/2\\
+ A x^2y^2&(0,B,0)&-A/2\\
+ x^3y&(-1/4,t/3,0)&t\\
+ x^4&(B,t/6,0)&t\\
+ 0&\text{任意}&\text{任意}
+\end{array}
+\]
+となる。これらの線形消去で除いた量は、最初の二行の$A$と非零定数だけである。
+
+場合Aでは$\operatorname{im}L$は係数ベクトル$(-A,0,A)$の直線である。
+$h_0=0$にでき、残る$H=dxy+ey^2$に対する根の交換は$e\mapsto-e$だけである。
+場合Bでは、$L$の非零候補は第一行の$-A/2-2B$と第三行の$A/2-2B$である。
+両者が非零なら$h_0=h_2=0$にでき、根の交換は$(B,d)\mapsto(-B,-d)$となる。
+一方が零なら交換により$B=-A/4$を選び、$h_2=0$、$h_0=0$または1とする。
+対角作用は$h_0\mapsto h_0/r$なので、これ以上の同一視はない。
+
+場合Cでは$L$の像は
+\[
+ (0,1,-4t/3),\qquad(0,2t/3,0)
+\]
+が張る。$t\ne0$なら$h_1,h_2$を消し、$t=0$なら$h_1$だけを消す。
+$F=x^3y$を保つ射影変換は恒等変換だけなので、残るパラメータは全て不変である。
+
+場合Dで$F=x^4$を保つ全射影変換は
+$P=\left(\begin{smallmatrix}1&r\\0&\eta\end{smallmatrix}\right)$、$\eta=\pm1$である。
+$\eta=1$の上三角変換は$B\mapsto B+tr/3$を与える。
+$t\ne0$なら$B=0$にでき、$L$は可逆なので$H=0$となる。
+$t=0,B\ne0$なら$L$の像は$h_0,h_1$方向の全体で、$H=ey^2$が残る。
+$\eta=-1$は$(B,e)\mapsto(-B,-e)$を与える。
+$t=B=0$では$h_0$だけを消せるが、上三角変換は
+\[
+ dxy+ey^2\longmapsto(d+2er)xy+ey^2\pmod{x^2}
+\]
+なので、$e\ne0$なら$d=0$にでき、$e=0$なら$d$が残る。
+これがDの全四場合である。
+
+最後に$F=0$では、$G$の作用は二次形式に$(\det P)^{-1}$を掛ける作用であり、
+非零半単純形$2Bxy$、非零冪零形$x^2$、零の三つに分かれる。
+半単純形では$B\sim-B$だけが残る。
+このとき$L$は三方向に係数
+\[
+ 2T/3-2B,\qquad 2T/3,\qquad -2T/3-2B
+\]
+を持つ。三つが全て非零、$T=0$、$T=\pm3B$の各場合がEの最初の三行となる。
+共鳴の場合は交換で$T=3B$を選び、残る$x^2$係数を対角作用で$\varepsilon$へ正規化する。
+
+$G=x^2$では$L$は$T\ne0$で可逆、$T=0$で$h_0,h_1$方向を張る。
+安定化群の上三角変換は残る$y^2$係数を変えないので、Eの第四、第五行を得る。
+$G=0,T\ne0$でも$L$は可逆である。
+$G=T=0$では$L=0$で、残る$H$自身を同じ二次形式の作用で分類すれば最後の三行となる。
+
+以上では全非零条件の補集合も個別に保持した。
+各場合で残る線形作用を使い尽くしたので、一覧の有限同一視は必要十分である。
+同じ群作用の固定条件が命題の全自己同型群を与える。
+表の$P$候補は各$F,G$の根と重みを固定する全行列であり、最後の三本の一次方程式が$H$の固定を正確に表す。
+全表示はSchur条件を満たすので定理\ref{thm:quadruple22-regularity}により正則であり、標準的な単冪ねじりを戻して元の対象の分類を得る。
+\end{proof}

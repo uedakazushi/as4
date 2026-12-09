@@ -1,0 +1,44 @@
+{
+  "status": "PASS_ALL_ACTUAL_RETAINED_ENTRY_BYTES_IDENTICAL_EXACTLY_SEVEN_CERTIFIED_ROWS_REMOVED",
+  "input": "work/6813_actual_exact_row_reduction_factorized.bin.gz",
+  "input_compressed_sha256": "2391ec675a212d0ebec7af3e5df1b17a1147147fb482eb3253214bec0b921456",
+  "input_uncompressed_sha256": "fa417da929c6a723363d384002b7b610ce2fa7c12b62feea292441c2f605adc6",
+  "output": "work/6818_actual_exact_three_row_reduction_factorized.bin.gz",
+  "output_compressed_sha256": "a75731d9f6aacd2d8e1d4a7cd5483bd5d837e44e9e373a23329ebb35191b3e28",
+  "output_uncompressed_sha256": "5b4d47da035ac4390cbd25023aa49728c198488387aaee69fac907652ee80438",
+  "all_columns_checked": 679,
+  "retained_actual_entry_records_all_bytes_compared": 224613,
+  "removed_actual_entry_records": 4504,
+  "removed_rows": [
+    536870944,
+    4294971394,
+    4831838224,
+    4848615424,
+    9126805504,
+    73047998464,
+    73551314944
+  ],
+  "target_final_statistics": [
+    {
+      "key": 6000,
+      "rows": 336,
+      "unknown_numerator_terms": 38121,
+      "unknown_total_degree": 27
+    },
+    {
+      "key": 6001,
+      "rows": 336,
+      "unknown_numerator_terms": 41659,
+      "unknown_total_degree": 28
+    },
+    {
+      "key": 6002,
+      "rows": 336,
+      "unknown_numerator_terms": 32549,
+      "unknown_total_degree": 26
+    }
+  ],
+  "all_remaining_values_unscaled_and_unchanged": true,
+  "seconds": 15.010966065019602,
+  "scope": "Serialized row-projection identity plus separately verified exact row reconstruction. No target-zero or classification claim."
+}

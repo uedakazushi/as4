@@ -1,0 +1,10 @@
+{
+  "status": "PASS_EXACT_GZIP_AND_REMOTE_CHUNK_BACKUPS_VERIFIED_BEFORE_RECLAIM",
+  "original": "work/8340_quadratic_row_division_independent_certificate.json",
+  "bytes": 47650617,
+  "sha256": "68d845ebf6052e8c5309cc3f72ee91d0ea1dd87a23b721fc33bd939878567bbf",
+  "backup": "work/8340_quadratic_row_division_independent_certificate.json.gz",
+  "backup_sha256": "c4976c9b9bd7064dda7e71850ae9614778bdb18ea0217ae363396cc10364385b",
+  "remote_chunk_manifest": "research/experiments/checkpoint_8349/8340_quadratic_row_division_independent_certificate.json.gz.parts/manifest.json",
+  "restore_python": "import gzip,shutil; shutil.copyfileobj(gzip.open('work/8340_quadratic_row_division_independent_certificate.json.gz','rb'),open('work/8340_quadratic_row_division_independent_certificate.json','wb'))"
+}

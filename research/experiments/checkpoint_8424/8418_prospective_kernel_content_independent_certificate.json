@@ -1,0 +1,31 @@
+{
+  "status": "PASS_PROSPECTIVE_KERNEL_ROW_CONTENT_GCD_ALL_SOURCE_TARGET_QUOTIENTS_AND_CANONICAL_COST_DELTAS_INDEPENDENT_SYMPY",
+  "cases": [
+    {
+      "case": "primitive_content_one",
+      "all_source_target_Gamma_Q_Sympy_checked": true,
+      "unknown_common_factor_not_inverted_in_source_coefficients": true,
+      "exact_content": "1",
+      "all_canonical_NN_and_RAW_cost_deltas_checked": true,
+      "known_unit_source20_after_content": true
+    },
+    {
+      "case": "nonunit_bivariate_content",
+      "all_source_target_Gamma_Q_Sympy_checked": true,
+      "unknown_common_factor_not_inverted_in_source_coefficients": true,
+      "exact_content": "(k + 7)*(tau + 7)",
+      "all_canonical_NN_and_RAW_cost_deltas_checked": true,
+      "known_unit_source20_after_content": true
+    }
+  ],
+  "negative_controls": [
+    "primitive_content_one_hash_field5",
+    "primitive_content_one_hash_field6",
+    "primitive_content_one_actual_source_witness_bind",
+    "nonunit_bivariate_content_hash_field5",
+    "nonunit_bivariate_content_hash_field6",
+    "nonunit_bivariate_content_actual_source_witness_bind"
+  ],
+  "actual_large_matrix_operation_applied": false,
+  "positive_common_factor_division_is_only_a_prospective_cost_not_actual_module_proof": true
+}

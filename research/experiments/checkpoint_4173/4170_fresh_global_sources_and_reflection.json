@@ -1,0 +1,10 @@
+{
+  "status": "PASS_FRESH_GLOBAL_N_Q15_ALL1665_M4_SOURCES_THREE_TARGETS_AND_REFLECTION",
+  "source_columns": 1665,
+  "target_columns": 3,
+  "reflection_principal_Pf_invariant": true,
+  "reflection_L2": "L2(y,x,t,Jv)=L0(x,y,t,v)/2",
+  "anti_reflection_middle": "M=3L1+xL0; M(y,x,t,Jv)=-M(x,y,t,v)",
+  "middle_simplified": "-v0*x*t^2 + 4*v0*x + 1/2*v1*t^3 - 3*v1*t + 2*v2 - v3*y*t - v4*x*t^3 + 4*v4*x*t + v4*y^2*t - 4*v5*y + 2*v6*y*t - 2*v7*x*t^2 + 8*v7*x - v8*t^3 + 6*v8*t + 2*v9*t^2 - 12*v9",
+  "seconds": 3.331371067004511
+}

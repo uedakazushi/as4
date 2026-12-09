@@ -1,0 +1,27 @@
+{
+  "status": "PASS_CHAR0_ALL_COLUMNS_ALL_COEFFICIENTS_EXPANDED_AND_FACTORIZED_NINE_PIVOT_GAUSSIAN_REPLAYS_IDENTICAL_UP_TO_CANONICAL_COLUMN_SIGNS",
+  "old_raw_sha256": "343386558e40111fc462ab15e1439cc8157aa267557619f70a9a33a2b20a94db",
+  "new_raw_sha256": "a1a818feb2e6b9e4dd5cee56f20a82ee25bbc99d3e58e90a3bdf60d4a09e794a",
+  "all_source_and_target_columns_compared": 806,
+  "sources": 803,
+  "targets": 3,
+  "all_canonical_column_bytes_compared_directly_not_only_hashes": true,
+  "all_three_target_unit_multipliers_exact": true,
+  "unit_pivots": 9,
+  "actual_target_coefficient_negative": {
+    "key": 6000,
+    "word_row": 34,
+    "packed_parameter_exponent": 1291,
+    "all_source_bytes_unchanged": true,
+    "all_other_target_terms_unchanged": true,
+    "same_canonical_checker_rejects_changed_target_column": true
+  },
+  "old_runtime_seconds": 33.2218,
+  "new_runtime_seconds": 49.36,
+  "new_load_seconds": 8.56315,
+  "new_arithmetic_seconds": 36.1865,
+  "compact_bytes": 241530429,
+  "expanded_bytes": 290238839,
+  "seconds": 50.39235405001091,
+  "scope": "Two exact source/target elimination implementations agree on all coefficients. No target vanishing or global necessity claimed."
+}

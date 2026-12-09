@@ -1,0 +1,74 @@
+\subsection{位数六・四単根の有限射影群開部}
+\begin{theorem}\label{thm:moduli-six-simple-spectra}
+位数六で真の中山が四単根を持つ有限射影自己同型群開部は、次の六つの通常軌道で尽きる。
+$\zeta$ を原始六乗根、$\omega=\zeta^2$ とする。
+\[
+\begin{array}{c|c|c|c}
+ \text{中山の }\zeta\text{ 指数}& \epsilon &\text{基底の (FH1) 行}&\text{軌道数}\\\hline
+ (0,2,3,4)& +1 & h=1,-1 &4\\
+ (0,1,3,5)& -1 & h=-1 &2
+\end{array}
+\]
+各軌道閉包は十五次元の全 AS 成分で、全自己同型群は $\mathbb G_m\times\mu_3\times\mu_2$、
+有理同型商次元は零、$\GL_4$ 商スタック次元は負一である。
+\end{theorem}
+\begin{proof}
+系\ref{cor:moduli-finite-projective-spectra}より候補は表の二スペクトルである。
+各対象の中山を $\nu$ とし、$A$ を $\nu^2$ で右 twist する。
+$\nu$ は四次トップを固定するので、新しい真の中山は $\nu^9=\nu^3=\epsilon I_3\oplus(-\epsilon)$ である。
+逆 twist の標識 $g=\nu^{-2}$ は位数三で、トップを固定し、単純固有線 $kt$ 上で恒等、
+三重空間 $U$ 上で $1,\omega,\omega^2$ の相異なる固有値を持つ。
+逆にこの標識で右 twist すると真の中山は $g^4(\epsilon I_3\oplus(-\epsilon))$ で、表示したスペクトルを得る。
+その $-2$ 乗から $g$ が復元されるため、同型と自己同型は基底上で標識を運ぶものに一致する。
+
+三重正負の全表 \texttt{thm:direct337-negative-hyperplane-complete},
+\texttt{thm:direct338-positive-hyperplane-complete} を使う。
+CN, PH, QH 各行の全射影群は二群である。CH 行で (CH3) の $kt$ 倍率およびトップ指標は一で、
+$z$ 倍率 $\lambda$ は $\lambda^3=1$ である。従って $W=\langle x,y\rangle$ 上の行列 $P$ は $x$ を固定し
+$P^{\otimes2}q=q$ を満たす。交代 $q$ では $\det P=1$、対称 $q$ でも位数が奇数なので
+二つの等方直線をそれぞれ保ち $\det P=1$ である。従って $P=I$ となり $U$ の三固有値が相異なることに反する。
+
+残る FH の全係数には \texttt{thm:direct333-filtered-binary-hyperplanes} を適用する。
+$z^2=t^2$ の最高部分により位数三標識は $z$ の補直線にも恒等に作用する。
+孤立行の $W$ 上の作用はスカラーなので除かれる。対角行の標識は従って
+\[
+ g=\operatorname{diag}(\omega^j,\omega^{-j},1,1),\qquad j=1,2
+\]
+である。表 (FH1) の座標を文字 $A^p B^q$ で呼ぶとき、固定される座標は $3\mid p-q$ に限る。
+この表の全群は可換で、次数倍率を除く単位トーラスの二倍率が $A,B$ である。
+従って有限射影群には、非零の固定座標の文字が階数二を張ることが必要十分である。
+全行でこれが可能なのは次の三組だけである。
+\[
+ (+1,1): (A^2/B,AB),\qquad (+1,-1):(B^2/A,AB),\qquad
+ (-1,-1):(A^2/B,B^2/A).
+\]
+選んだ $g$ の最高トップ倍率は $ab\lambda^2=1$ であり、補正座標の固定と併せて四次トップ全体を固定する。
+各組の両係数を一、他を零とした (FH1) の正規化が所望の基底を与える。
+実際、各二文字の指数行列の行列式は $\pm3$ であり、代数閉体上で両係数が非零の全点はこの一軌道に入る。
+核は $\mu_3$ であり、付加の $t$ の符号と次数倍率から主張の全群を得る。
+各基底と二つの標識は同型でない。異なる $h$ は基底分類で区別され、可換群の中で $g$ と $g^{-1}$ は共役でない。
+全点の AS 正則性は (FH2) の全係数 PBW 証明と自己同型 twist による。
+有限射影群開部でスペクトルは局所定数であり、各ファイバーの開部は上の相異なる
+同次元軌道の有限和だから、補題\ref{lem:moduli-finite-aut-spectrum}によって各閉包は全 AS 成分になる。
+\path{code/verify_moduli_six_simple_spectra.py} は指標、固定座標、指数格子を検算する。
+\end{proof}
+
+
+\begin{corollary}\label{cor:moduli-six-repeated-clifford}
+位数六の有限射影群開部で残る三スペクトル（重複度 $(2,1,1)$）は、
+負恒等中山基底における位数三のトップ固定標識に帰着する。
+この基底が通常 Clifford である全対象の閉包は $Z_{\mathrm{Cl},3}$ に一致し、
+重複固有値は必ず $-1$ である。
+\end{corollary}
+\begin{proof}
+三スペクトルとも $\nu^3=-I$ で、$\nu^2$ による右 twist と
+$g=\nu^{-2}$ による逆 twist は前定理の通りである。
+Clifford 基底では $g$ の双対文字上の倍率を共通の三乗根倍で規格化して $1,1,\omega,\omega^2$ と書く。
+この行列を $D$、その保存する正則列の四二次式空間を $W$ とする。
+$W$ の重み零部分は二重固有平面上で共通射影零点を持てないので少なくとも二次元である。
+他の二つの固有軸の各々でも四式の一つは零でないため、残る二重みの部分は各々少なくとも一次元である。
+ゆえに $W$ の固有値も $1,1,\omega,\omega^2$ となり、$D$ の一次および二次式空間上の行列式はともに一である。
+従って双対完全交叉の socle 指標は一であり、定理\ref{thm:moduli-clifford-three-five-twists}の
+$n=3$ の全パラメータを得る。射影作用のスカラー選択で twist 関係は変わらない。
+同定理の一般射影群は $C_3$ なので有限群開部を取ってもこの閉包は変わらない。
+\end{proof}

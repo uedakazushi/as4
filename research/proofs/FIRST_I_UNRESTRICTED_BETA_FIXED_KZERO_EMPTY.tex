@@ -1,0 +1,37 @@
+\subsection{固定境界因子 $L=0$ の可換比率 $k=0$ の全排除}
+\label{subsec:first-i-unrestricted-beta-fixed-kzero-empty}
+
+節\ref{subsec:first-i-unrestricted-beta-fixed-infinity-finite}は $L=0,k=0$ の位相長を
+高々五とした。この閉部分ではさらに、元主 $P$ 可逆の必要位相は全親で空である。
+
+$b=1$ とし、前節の $d=(d_0,d_1,d_2,0)$ と
+$(p,q)$ に使った分子・分母を次のように取る。
+\[
+\begin{aligned}
+ N_0&=-(2s+r+1), &D_0&=2(s^2-1),\\
+ N_2&=3ns^2-3nsr+ns-2nr^2+nr-2s^2r+s^2+4sr^2+2sr-3r^2-2,
+ &D_2&=4(s^2-1)(s-r).
+\end{aligned}
+\]
+$d_1,D_0,D_2$ は単元なので、次の代入は全アフィン位相の座標変換である。
+\[
+       x_0=d_0t+\frac{x+N_0}{D_0},\qquad
+       x_1=d_1t,\qquad
+       x_2=d_2t+\frac{w+N_2}{D_2}.
+\]
+元第230版の $\gamma$ の四つの真の係数を $h=-1-r,\ k=0$ とこれらの位相に
+代入する。共通の単元尺度によって原始化した $\gamma$ を $y$ とすると、
+$\partial y/\partial w=r/3$ および $\partial y/\partial t=0$ が成り立つ。
+従って $(x,w,t)$ から $(x,y,t)$ への変換も全域可逆である。
+$y$ の単元性は元主Pfaffianと $b=1$ から従う。
+
+元十五式は $w$ に一次以下なので、$y$ による一次表示を用いて全十五式を移す。
+得られた式から、\path{certificates/first_I_unrestricted_beta_fixed_kzero_empty.json.gz}
+に記録した有理数上の演算列は $-1$ を与える。
+十五の元式を出発点に、変数乗算372回、整数線形結合569回、既知単元による
+整除433回を用いる。行の有理数内容を除く操作は非零スカラーの変更に限る。
+$k=0$ の親では $s-r$ および $nr-r^2-r-1$ が単元であることは前節で示した。
+ほかに整除に使う親因子は $n,n-3,s,s-1,s+1,r$ であり、位相で使う因子は $y$ である。
+\path{code/verify_first_I_unrestricted_beta_fixed_kzero_empty.py} は元十五式と四つの
+Pfaffian係数から再構成し、上記1389段の全商の余りが零であることと終値 $-1$ を
+厳密に確認する。従ってこの部分には元 AS 点がない。

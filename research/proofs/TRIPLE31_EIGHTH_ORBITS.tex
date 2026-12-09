@@ -1,0 +1,144 @@
+\section{半単純三重八乗根境界の非零追加項の全軌道}\label{sec:triple31-eighth-orbits}
+この節では$a^4=-1$を固定し、$\kappa=-a^2$と置く。
+前節までの拡大を$A_a(B,g)$と略す。$B$のトップ$f$は非零倍を除いて一意であり、
+その倍の選択は$t$の拡大縮小で吸収されるので、この記号は同型類として定まる。
+$g=0$の部分は全三次元AS正則代数の既知分類に一致する。ここでは$g\ne0$を尽くす。
+
+次の三生成元代数を使う。表示した三関係が全定義関係である。
+\begin{align*}
+ Q(p,q,r):\quad&xy=p yx,\quad xz=q zx,\quad yz=r zy,\qquad pqr\ne0;\\
+ D(b):\quad&xy=b a^2yx+z^2,\quad zx=b xz,\quad yz=b zy;\\
+ J(u,b):\quad&yx=b xy+(1-2ub)xz,\quad zx=b xz,\quad yz=zy+u z^2;\\
+ S(b):\quad&yx=b xy+2b xz,\quad zx=b xz,\quad yz=zy-z^2;\\
+ H(b):\quad&xz=-b zx,\quad yz=b zy,\quad x^2+y^2=0;\\
+ X_a:\quad&x^2+y^2=0,\quad xy-yx+z^2=0,\quad zy+a^2yz=0.
+\end{align*}
+ここで$b\ne0$である。$J$には$u\in k$も現れる。
+これらは\cite[Theorem 1.7]{ISpotential}の該当する既知の三次元代数を、
+本稿の巡回規約で使用したものである。
+
+\begin{theorem}\label{thm:triple31-eighth-orbits}
+固定した$a$の半単純境界で$g\ne0$の全対象は、次の表で尽くされる。
+異なる行の対象は非同型である。表に記したもの以外にパラメータの同一視はない。
+\[
+\begin{array}{c|c|c|c}
+ B&g&\text{パラメータ・同一視}&\Aut_{\mathrm{gr}}A_a(B,g)\\\hline
+ Q(p,a^2/p,r)&x&(p,r)\sim(a^2/p,r^{-1})&\text{下記}\\
+ Q(p,a^2/p,a^2p)&x+y&p\ne1,\quad p\sim p^{-1}&
+   \mathbb G_m^2\ (p\ne-1),\ \mathbb G_m^2\times C_2\ (p=-1)\\
+ D(b)&x&b\in k^\times&\mathbb G_m^2\\
+ J(u,a^2)&z&u\in k&\mathbb G_m^2\times\mathbb G_a\\
+ J(u,a^3),\ J(u,-a^3)&x&\text{各々 }u\in k&\mathbb G_m^2\times\mathbb G_a\times C_2\\
+ S(a^2)&z&\text{一点}&\mathbb G_m^2\times\mathbb G_a\\
+ S(a^2)&y&\text{一点}&\mathbb G_m^2\\
+ S(a^3),\ S(-a^3)&x&\text{各々一点}&\mathbb G_m^2\times\mathbb G_a\times C_2\\
+ H(a^2)&x&\text{一点}&\mathbb G_m^2\times C_2\\
+ H(a^3)&z&\text{一点}&\mathbb G_m^2\times C_2^2\\
+ X_a&z&\text{一点}&\mathbb G_m\times C_8
+\end{array}
+\]
+第一行では$p,r\ne0$であり、自己同型群は次の互いに排他的な場合で与えられる。
+\[
+\begin{array}{c|c}
+ \text{条件}&\Aut_{\mathrm{gr}}A_a(B,x)\\\hline
+ (p,r)=(1,a^2)\text{ または }(a^2,-a^2)&\mathbb G_m^3\ltimes\mathbb G_a\\
+ p^2=a^2,\ r=1&\mathbb G_m^2\times\mathrm{SL}_2\\
+ p^2=a^2,\ r=-1&\mathbb G_m^3\rtimes C_2\\
+ \text{その他}&\mathbb G_m^3
+\end{array}
+\]
+最初の半直積では、第一の座標表示において乗法変数$(u,w,c)$が加法変数を$u/w$倍する。
+第三の場合の$C_2$は乗法座標$(u,v,c)$を$(u,c^2/v,c)$に移す。
+従ってこの非零追加項部分の同型類集合は
+\[
+ \bigl((k^\times)^2/\langle(p,r)\mapsto(a^2/p,r^{-1})\rangle\bigr)
+ \ \sqcup\ \bigl((k^\times\setminus\{1\})/\langle p\mapsto p^{-1}\rangle\bigr)
+ \ \sqcup\ k^\times\ \sqcup\ 3k\ \sqcup\ 7\text{点}
+\]
+である。
+\end{theorem}
+
+\begin{proof}
+本稿の$\theta$は\cite{ISpotential}の式(1.3)の行列の逆である。
+同文献の全分類と各ねじり、または関係から直接求めた三次テンソルを使うと、
+固有値$\kappa$が可能な基底は$Q,D,J,S,H,X_a$だけである。
+そのねじりは、この節の基底で
+\begin{align*}
+ \theta_Q&=\operatorname{diag}((pq)^{-1},p/r,qr),&
+ \theta_D&=\operatorname{diag}(\kappa,-\kappa,1),\\
+ \theta_J&=\begin{pmatrix}b^2&0&0\\0&b^{-1}&0\\0&-b^{-2}&b^{-1}\end{pmatrix},&
+ \theta_S&=\operatorname{diag}(b^2,b^{-1},b^{-1}),\\
+ \theta_H&=\operatorname{diag}(b^{-1},-b^{-1},b^2),&
+ \theta_{X_a}&=\operatorname{diag}(1,-1,\kappa).
+\end{align*}
+原典の表の T12 と T13 は $zy\pm i yz=0$ の符号で分かれ、$a^2$ に合う方が $X_a$ を与える。
+T1, T2, T5, T9, T11 とこの二行を除く正則な型の固有値は $1,-1$ または位数九の根である。
+T8 は原典の補題 7.2 の固有値列挙から抜けているので、定理 1.7 の三次テンソルそのものを用いる。
+$R_{ij,k}=f_{ijk}$、$L_{ij,k}=f_{kij}$ と置くと $L=R\theta^{\mathsf T}$ は
+$\theta(x)=x-y,\ \theta(y)=y,\ \theta(z)=z$ で T8 の全係数に成立する。
+従ってこの型も $\kappa$ 固有空間を持たない。
+固有値が可能な条件を解くと、$J$では$b=a^2,\pm a^3$、
+$S$では同じ三値、$H$では$b=\pm a^2,\pm a^3$となる。
+$H(b)\cong H(-b)$は$x,y$の交換であり、表の二代表にまとめられる。
+$D$は元の二パラメータ族で二つの非自明固有直線の交換を用いて表示した。
+この表示の$\kappa$固有直線は$x$だけなので$b$は剛性を持つ。
+
+まず量子基底を扱う。量子三空間の次数一正規元$h=\sum h_i x_i$は、
+その非零係数の支持にある生成元が互いに可換で、支持の外の各生成元に対する可換比が同じ場合に限る。
+実際、$h x_j=\phi(x_j)h$の平方係数を比較すると、支持内の$\phi(x_j)$の係数が固定される。
+支持の二文字が現れる係数を次に比較すれば互いの可換性を、残る文字との係数から共通の可換比を得る。
+逆は表示から直ちに従う。
+従って全次数一正規元は、同じ可換比を持つ可換生成元の組が張る線型空間の和集合である。
+同型はこれらの極大線型空間を置換する。各空間内の任意の基底変換は自己同型であり、
+残る同型条件は量子比行列の添字置換だけとなる。
+
+$g$自身が$B$で正規なら、この基底変換で$g=x$とできる。
+$\theta_Qx=\kappa x$は$pq=a^2$に一致する。
+印を付けた直線$kx$を保つ同型は、上の空間内の基底変換を除けば$y,z$の交換だけなので、
+同一視は$(p,r)\mapsto(a^2/p,r^{-1})$で尽くされる。
+この交換はトップの倍率$-r$を与え、$c^2=-r$を選べば拡大の同型になる。
+
+$g$が正規でなければ、その$\kappa$固有空間は二次元である。
+生成元を並べ替えてこれを$kx+ky$とすると$q=a^2/p,r=a^2p$である。
+$p=1$ならこの平面の全元が正規なので、$p\ne1$でなければならない。
+対角拡大縮小で$g=x+y$とでき、正規直線の保存から残る基底変換は$x,y$の交換だけである。
+その作用は$p\mapsto p^{-1}$、トップの倍率は$-p$なので$c^2=-p$で同型となる。
+正規性は同型不変だから、量子の二行は交わらない。
+
+量子第一行の自己同型を調べる。
+一般には$P=\operatorname{diag}(u,v,h)$、トップ倍率は$uvh$で、追加条件は$c^2=vh$となる。
+$x,y$が同じ可換比を持つ場合は$(p,r)=(1,a^2)$であり、
+$x\mapsto ux,y\mapsto sx+wy,z\mapsto hz$が許され、条件は$c^2=wh$である。
+$s/w$を加法変数にすれば表の半直積作用を得る。$x,z$の場合は第一行の添字交換で移る。
+$y,z$が同じ可換比を持つ場合は$p^2=a^2,r=1$であり、
+$P=u\oplus M$、$M\in\GL_2$、条件$\det M=c^2$を得る。
+$M=cS$、$S\in\mathrm{SL}_2$と書けば$\mathbb G_m^2\times\mathrm{SL}_2$となる。
+可換空間を増やさずに$y,z$を交換できるのは$p^2=a^2,r=-1$だけで、表の$C_2$作用を得る。
+量子第二行では$P=\operatorname{diag}(u,u,h)$、$c^2=uh$となり、
+$p=-1$のときだけ$x,y$交換が追加される。
+
+残る基底では$\theta$の中心化群と三関係を比較すれば、
+$D$の全自己同型は$P=\operatorname{diag}(u,v,h)$、$uv=h^2$、トップ倍率$h^3$である。
+従って$g=x$の条件$c^2u=h^3$から$\mathbb G_m^2$を得る。
+$J$と$S$では全自己同型は
+\[
+ x\mapsto r x,\qquad y\mapsto s y+v z,\qquad z\mapsto s z,
+ \qquad rs\ne0
+\]
+で、トップ倍率は$rs^2$である。
+$J$の該当固有空間は直線だけであり、$S(a^2)$の平面$ky+kz$の射影軌道は$[z]$と$[y]$の二つである。
+追加条件は$g=x$で$c^2=s^2$、$g=z$で$c^2=rs$、$g=y$ではさらに$v=0$である。
+これが表の群を与える。
+$H$では$P=\operatorname{diag}(r,\epsilon r,h)$、$\epsilon^2=1$、トップ倍率$r^2h$となる。
+$g=x$では$c^2=rh$、$g=z$では$c^2=r^2$で、表の二群を得る。
+最後に$X_a$では、$P=\operatorname{diag}(r,s,h)$に対して
+$r^3=rs^2=sh^2$が必要十分である。$g=z$の条件$c^2h=r^3$も加えると
+\[
+ (r,s,h,c)=(r,\omega^{-4}r,\omega^{-2}r,\omega r),\qquad \omega^8=1,
+\]
+となり、$\mathbb G_m\times C_8$を得る。
+
+全存在は定理\ref{thm:triple31-eighth-extension}から従う。
+異なる基底族の非同型、$J$と$S$のパラメータ剛性は既知の三次元分類による。
+同じ基底上では上で全射影軌道を計算したので、一覧の網羅性と全同型条件が従う。
+\end{proof}

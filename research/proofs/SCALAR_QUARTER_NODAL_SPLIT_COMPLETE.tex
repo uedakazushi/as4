@@ -1,0 +1,124 @@
+\clearpage
+\section{節点勾配ネットを持つ分裂二点射影の完全分類}
+\label{sec:scalar-quarter-nodal-split-complete}
+\begin{theorem}\label{thm:scalar-quarter-nodal-split-complete}
+スカラー中山 $\pm iI$、実交換子零で、対称射影が
+\[
+ U_N=\langle ab,ac,ad,b^2+cd,c^2+bd,bc\rangle
+ \tag{QNOD1}
+\]
+と射影同値である全対象を考える。この射影の基点スキームは
+$[1:0:0:0]$ と $[0:0:0:1]$ の二つの被約点である。
+中山符号が $+i$ の全正則代数は、次の $N_p$ に尽くされる。
+\[
+\begin{gathered}
+ ba=-iab,\quad ca=-iac,\quad da=-iad,\\
+ b^2+p\,cd+(1-p)dc=0,\quad
+ c^2+p\,db+(1-p)bd=0,\quad
+ p\,bc+(1-p)cb=0,\qquad p\notin\{0,1\}.
+\end{gathered}\tag{QNOD2}
+\]
+全ての許容値でKoszul、AS正則、大域次元四、Hilbert級数 $(1-t)^{-4}$ である。
+通常同型の存在条件は正確に $p'=p$ または $p'=1-p$ であり、
+全次数付き自己同型群は
+\[
+ \operatorname{Aut}_{\rm gr}(N_p)=
+ \begin{cases}
+ \mathbb G_m^2\times C_3,&p\ne\tfrac12,\\
+ \mathbb G_m^2\times S_3,&p=\tfrac12.
+ \end{cases}\tag{QNOD3}
+\]
+連結成分数はそれぞれ三、六である。
+負符号は係数共役で得られ、異なる中山符号間に同型はない。
+本定理は(QNOD1)の射影軌道全体の分類であり、任意の長さ二射影をこの型と仮定しない。
+\end{theorem}
+\begin{proof}[全候補の必要性と全パラメータ]
+元の全巡回式から完全核を再構成すると十三次元である。
+その自由座標を $v_0,\ldots,v_{12}$ とする。
+全八次Pfaffianと $hP-1$ の原始有理数計算により、全候補で
+\[
+ v_0=v_1=v_3=v_4=v_5=v_6=v_8=v_{10}=v_{12}=0,
+ \qquad v_9=v_2,\quad v_{11}=-v_7
+ \tag{QNOD4}
+\]
+が成り立つ。全三百十八個の非零原始四次式を用い、
+各必要条件と元の全式の還元を全スカラー列で検査した。
+$u=v_2=v_9$、$t=v_7=-v_{11}$ と置くと、対称Pfaffianは厳密に $P=-u^3$ である。
+従って $u\ne0$ であり、ポテンシャルの非零倍を除く全候補は
+\[
+ p=\frac12+i\frac tu
+\]
+により(QNOD2)へ移る。この対応は元の六十六係数全てで確認した。
+逆に、この表示の全 $p$ で交代中間行列の階数は六であり、対称ブロック行列式は $8i$ である。
+関係空間の可換像も(QNOD1)と一致する。
+
+$p=0,1$ の両値では、元の自由語の関係行列から次数四までの次元列が
+$1,4,10,20,37$ と求まる。所要の四次元数は三十五なので両値は排除される。
+三次までの一致だけで正則と扱っていない。
+\end{proof}
+\begin{proof}[全許容値のKoszul性とAS正則性]
+$q=1-p$ と置く。$a<b<c<d$ の次数辞書式順序で、六規則は
+\[
+\begin{gathered}
+ ba\mapsto-iab,\quad ca\mapsto-iac,\quad da\mapsto-iad,\\
+ cb\mapsto-\frac pqbc,\quad
+ db\mapsto-\frac qpbd-\frac1pc^2,\quad
+ dc\mapsto-\frac pqcd-\frac1qb^2.
+\end{gathered}\tag{QNOD5}
+\]
+全右辺は先頭語より小さい。
+唯一の非自明な三変数部分の重なりは $dcb$ であり、両経路は同じ標準形になる。
+$a$ を含む三つの重なり $cba,dba,dca$ も、他の関係が二次斉次なので全て解消する。
+これら四個の全重なりを有理関数の恒等式として検証し、
+分母は既知の非零 $p,q$ の冪だけである。
+従って全許容値で二次PBW基底 $a^rb^sc^td^u$ を持ち、Koszul性と所要Hilbert級数が従う。
+
+三次巡回式
+\[
+ F=b^3+c^3+p(bcd+cdb+dbc)+q(bdc+dcb+cbd)
+\]
+から $aF$ の四次ねじれ巡回和 $w$ を作る。
+元の全二百五十六係数で本稿の中山規約を確認した。
+その関係空間は厳密に(QNOD2)であり、対称ブロック行列式は $8i$、
+外側flatteningのある四次小行列式は $ip$ である。
+Koszul性とHilbert級数から双対の次元列は $1,4,6,4,1$ で、五次以上の次元は零である。
+$w$ が定める二次同士の積対は階数六、一次と三次の積対は階数四であり、
+巡回性により逆順の積対も非退化である。
+従って双対は有限次元Frobenius代数であり、AS Gorenstein性と大域次元四が従う。
+中山自己同型は確認した $w$ の巡回式から $iI$ となる。
+全体のdomainやnoetherian性を追加仮定していない。
+\end{proof}
+\begin{proof}[全同型と全自己同型]
+四つのアフィンチャートの二次イデアルを計算すると、基点スキームは記載した二つの単純点である。
+従って全ての射影正規化変換は両点を各々固定するか、交換する。
+点を固定する場合、生成元の像は
+\[
+ a'=Aa+lb+mc,\quad d'=Dd+nb+oc,\quad
+ b'=rb+sc,\quad c'=tb+uc
+\]
+というブロック形を持ち、$AD(ru-st)\ne0$ である。
+商 $\operatorname{Sym}^2V/U_N$ の基底を $a^2,b^2,c^2,d^2$ とすると、
+$a'b',a'c'$ の $b^2,c^2$ 成分は
+\[
+ \operatorname{diag}(l,m)\begin{pmatrix}r&t\\s&u\end{pmatrix}
+\]
+である。従って $l=m=0$ となる。
+$b'c'$ の成分から $rt=su=0$ となり、可逆性により $b,c$ の変換は対角または反対角である。
+対角の場合は $n=o=0$ と $r^2=uD,u^2=rD$、従って $(r/u)^3=1$ を得る。
+反対角の場合も $b,c$ の交換後に同じ条件となる。
+二点を交換する場合、同じ二つの積の成分は
+\[
+ \begin{pmatrix}l&-A\\-A&m\end{pmatrix}
+ \begin{pmatrix}r&t\\s&u\end{pmatrix}
+\]
+である。零となるには $A=0$ が必要で、可逆性に矛盾する。
+よって点交換による隠れた追加同型はない。
+
+全正規化群は、$a$ と三変数部分の独立な非零倍率、
+$\operatorname{diag}(\xi,\xi^{-1},1)$ と $b,c$ の交換で生成される。
+ここで $\xi^3=1$ は原始根であり、後二者は $S_3$ をなす。
+三次の対角変換は全 $p$ を固定し、交換は正確に $p\mapsto1-p$ を与える。
+各生成元について元の全関係空間の一致を照合した。
+従って同型条件と(QNOD3)が必要十分であり、$p=1/2$ の特殊自己同型も尽くされる。
+通常同型の存在から次数付き同型の存在への帰着を用い、全同型写像が次数を保つとは仮定しない。
+\end{proof}

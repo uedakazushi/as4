@@ -1,0 +1,90 @@
+\subsection{平方結合の非退化第二形式と二つの平面位置}
+\label{subsec:minus-star-graph-square-smooth}
+定理\ref{thm:minus-star-graph-square-singular}と同じ記号で、直交化した第二水平形式 $S$ が階数三の場合を調べる。
+$U=\langle x,b\rangle\subset L$ とし、$S$ を $L^*\to L$ とみなす。
+\begin{theorem}\label{thm:minus-star-graph-square-smooth}
+$S(\operatorname{Ann} U)\subset U$ の場合に AS 正則な対象はない。
+残りの全候補は $p\ne0$, $K\ne-1$, $p^2 K\ne1$ と次の六関係で尽くされる。
+\[
+\begin{aligned}
+ [Y,Z]&=-\{T,X\},& [Z,X]&=-\{T,Y\},&
+ [X,Y]&=-pK[X,T],\\
+ \{T,Z\}&=-p[X,T],&
+ \{T,Y\}&=-pX^2+(1/p-pK)T^2,&
+ X^2+Y^2+Z^2+KT^2&=0 .
+\end{aligned}                                                     \tag{GQ}
+\]
+正則な候補同士が次数付き同型である必要十分条件は $K'=K$ かつ $p'^2=p^2$。
+その全自己同型群は $k^\times\times\mu_2$、単冪元は恒等のみである。
+この定理で (GQ) の正則域はまだ指定しない。
+\end{theorem}
+\begin{proof}
+$Q=xx^{\mathsf T}$, $a=b\times x$ と置く。前節の平坦化で非零の垂直交代方向は一方向である。
+$H=-o\operatorname{adj}S$, $F=ax^{\mathsf T}$, $G=\gamma Q$,
+$A_0=(\gamma+\mu j)Q+okS$ で、$k$ は第二形式に付随する $t^2$ の係数とする。
+水平交代三列と第二束列を消す。$h=ok+1/(o\det S)$,
+$c=H^{-1}a=-Sa/(o\det S)$, $d=\gamma-a^{\mathsf T}H^{-1}a$ と置くと残余は
+\[
+ N=\begin{pmatrix}h S+(\mu j+\gamma)Q&b&c\\ b^{\mathsf T}&\mu&0\\
+ c^{\mathsf T}&0&d\end{pmatrix},\qquad \operatorname{rank}N=2.
+\]
+ここで $a$ は $\operatorname{Ann}U$ を張る。$b,c$ が独立なら最後の二列も独立で、
+階数二の対称行列の非退化な二次元商で対応する二つのベクトルは基底になる。
+従ってその Gram 行列 $\operatorname{diag}(\mu,d)$ は可逆で
+\[
+ hS+(\mu j+\gamma)Q=bb^{\mathsf T}/\mu+cc^{\mathsf T}/d.              \tag{1}
+\]
+$c\in U$ かつ $b,c$ 独立なら右辺は支持 $U$ の階数二。$h\ne0$ では
+左辺が $U$ に入るためには $S$ の像まで $U$ に入り、$h=0$ では左辺が階数一以下。ともに不可能である。
+
+\paragraph{$c$ が $b$ に平行な場合}
+$b=v y$ とし、$Sa$ が $y$ の非零倍だから $S_{xz}=S_{zz}=0$, $S_{yz}\ne0$。
+$z$ を $x,y$ の倍数だけ移してから再尺度化すると $S=A x^2+yz+zy$, $A\ne0$。
+この座標の $h=ok-1/(o A)$, $c=-v y/(oA)$, $d=\gamma$ を使う。
+$N$ は成分 $hA+\mu j+\gamma$ と
+\[
+ \begin{pmatrix}0&h&v&-v/(oA)\\ h&0&0&0\\ v&0&\mu&0\\ -v/(oA)&0&0&\gamma\end{pmatrix}
+\]
+の直和。$h\ne0$ なら左上二次ブロックを消して $\mu=\gamma=0$ かつ $h A=0$ となる。
+$h=0$ では $y$ 行と $v$ の結合による階数が既に二で、残る三次小行列式と $x$ 成分は
+$\gamma=-\mu/(o A)^2$, $\mu(j-1/(o A)^2)=0$ を与える。
+$X=x,T=t/(o A),Y=v y/A,Z=z/v$, $u=-\mu/(o A^2)$, $\lambda=j(o A)^2$ と置くと全関係は
+\[
+\begin{gathered}
+ [X,T]=X^2+\lambda T^2,\quad [X,Y]=\{T,Y\}=u[X,T],\quad [Y,Z]=\{T,X\},\\
+ [Z,X]=\{T,Z\}+[X,T],\quad \{Y,Z\}=-X^2-T^2,\qquad u(\lambda-1)=0.
+\end{gathered}
+\]
+枝 $u=0$ の関数体上では次数四の商次元が $36$、枝 $\lambda=1$ の関数体上では次数五の商次元が $59$ となる。
+計算は各枝の六関係の両側に全ての語を掛けた関係空間の階数による。
+この空間は各固定次数で多項式行列の像なので、特殊化で商次元は減らない。
+従ってそれぞれ必要値 $35,56$ を超え、両枝の交点も含め排除される。
+
+\paragraph{$c$ が $U$ の外にある場合}
+$z$ を $c$ の方向にとり $b=v y$ とする。$S$ は $z$ への交差項を持たず、$z^2$ 係数を一にできる。
+(1) の $zz$ 係数より $h\ne0$、$xy$ 係数より $S_{xy}=0$。従って $S=A x^2+y^2+z^2$ にとれ $A\ne0$。
+$c=v z/(o A)$, $d=\gamma+v^2/(o A)$ となり、(1) の $yy,zz,xx$ 成分は順に
+\[
+ h=ok+1/(o A),\quad \mu=v^2/h,\qquad
+ \gamma=-v^2 k/(A h),\qquad j=k/A-Ah^2/v^2 .
+\]
+逆にもこれらで残余は階数二である。$r^2=A$ として $X=r x,Y=y,Z=z,T=t/(or)$,
+$K=k o^2 A$, $p=v/(o r^3 h)$ とすれば元の六関係は (GQ) となる。
+逆に $A=o=1$, $k=K,v=p(K+1)$ と取れ、二つの束の垂直係数 $K-1/p^2,K$ は同時に零にならない。
+さらに $p^2K=1$ の曲線では $k(p)$ 上で次数零から五の商次元が $1,4,10,20,35,59$ となる。$p$ は可逆なので前段と同じ特殊化の議論が全点に及ぶ。よってこの曲線を除く。
+以上の各基底変換の六関係との一致は
+\path{code/verify_scalar_minus_one_odd_star_graph_square_smooth.py} でも元の平坦化の全列で検算する。
+
+\paragraph{正則な候補の同型}
+奇トップが与える水平空間と単根線 $kT$、水平鉛筆における唯一の階数一の $X^2$、
+唯一の階数二の $Y^2+Z^2$ は内在的である。従って $kX$ と $\langle Y,Z\rangle$ を保つ。
+唯一の純交換子が定める平面 $\langle X,Y+pK T\rangle$ の水平射影を使うと $kY$ も保つ。
+階数二形式の保存から $kZ$ も保つ。同型の四倍率を $a,b,c_0,e$ とすると、
+最初の二関係より $bc_0=ea$, $c_0 a=eb$。実際 $\{T,X\}$ と $\{T,Y\}$ はともに次数二で非零である。
+六関係のうち四つの平方だけからなる関係は最後の直線に限られ、従って
+$a^2=b^2=c_0^2$, $K e^2=c_0^2K'$。よって $e^2=c_0^2$, $K'=K$。
+さらに $\{T,Z\}$ の関係と $[X,T]\ne0$ より $c_0 p'=a p$。
+逆に $p'=p$ なら恒等、$p'=-p$ なら $(X,Y,Z,T)\mapsto(X,Y,-Z,-T)$ が同型を与える。
+同一係数では $c_0=a$, $e=b=\pm a$ であり、この全てが関係を保つ。
+従って恒等単冪の中央化群も上記の全群である。
+\end{proof}

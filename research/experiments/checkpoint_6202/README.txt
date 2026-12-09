@@ -1,0 +1,1 @@
+Formal777 proposed exact proof inputs. All integer witnesses and selection/combination arrays UNTRUSTED until fresh original source+all1360native rows. No finite rank/PASSstate imported. Source combination arrays only constant integer combinations of original vanishing quartics. Fullclosed cover and Pzero checked after positives. Othercharts/fullAS4 stillopen.

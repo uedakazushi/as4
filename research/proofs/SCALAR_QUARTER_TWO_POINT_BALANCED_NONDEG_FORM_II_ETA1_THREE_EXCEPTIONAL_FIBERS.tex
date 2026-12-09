@@ -1,0 +1,76 @@
+\section{元の三つの特殊射影繊維の完全AS分類}
+\label{sec:quarter-balanced-form-II-eta1-three-exceptional-fibers}
+\begin{theorem}
+第二形式の元の固定射影
+$Q=b^2+bc+xa^2+yac$、$P\ne0$ の候補を考える。
+$y=1$ 上の次の三繊維について、AS正則対象の同型類数は
+\[
+ \begin{array}{c|ccc}
+ x&2&-2&-5/2\\\hline
+ \text{AS同型類数}&0&0&1
+ \end{array}
+ \tag{QBGd139}
+\]
+となる。$x=\pm2$ では $\sigma=u_{11}\ne0$ の元候補自体が存在しない。
+$x=-5/2$ では $\sigma\ne0$ の元候補は射影的にただ一つであり、既証の
+\[
+ \mathcal B_{(-5/2,-3/2)},\qquad
+ (\alpha,\beta)=(5/3,-27/8),\qquad
+ \operatorname{Aut}_{\rm gr}=\mathbf G_m
+ \tag{QBGd140}
+\]
+に一致する。三点とも $x\ne0$ なので、$\sigma=0$ のAS候補は既証の全域零chart分類によって存在しない。
+この定理では $D,L,C$ を反転しない。
+\end{theorem}
+
+\begin{proof}
+$y=1$ では $\xi=x,\eta=1$ である。元の核から全四百九十五Pfaffianと、
+$\xi\eta\ne0$ 全域で必要な既証の十七三次式 $F_j$ を再構成する。
+以下では $DLC\ne0$ 上だけの四十九式を用いない。
+現在の必要線形部分空間に元の式を制限し、その座標を $z_1,\ldots,z_n$ とする。
+有理数係数の恒等式
+\[
+ P\ell=\sum_I a_Ip_I+\sum_{j,k}b_{jk}z_kF_j,
+ \qquad a_I,b_{jk}\in\mathbf Q
+ \tag{QBGd141}
+\]
+を全係数で検証すれば、$P\ne0$ の元候補には $\ell=0$ が必要となる。
+各段階の線形条件は対角係数一の行簡約形で与え、その共通零空間の全域座標を代入して反復する。
+全ての係数は有理数であり、特殊値で消え得るパラメータを割らない。
+
+$x=2$ では第一段階に七本の必要一次式を得て、十二座標から五座標へ制限する。
+第二段階に五本を得て、その一つは $\sigma=0$ そのものである。
+$x=-2$ では六本で六座標へ制限した後、さらに五本で $\sigma$ 一本だけが残る。
+その直線上で元の $P$ は恒等的に零となる。従って両点とも $P\sigma\ne0$ に矛盾する。
+反復の全恒等式数はそれぞれ十二、十一である。
+
+$x=-5/2$ では三本で九座標へ制限し、次の八本により
+\[
+ (Z_0,\ldots,Z_{11})=\sigma e,\qquad e_{11}=1
+ \tag{QBGd142}
+\]
+という一本の直線を得る。この直線上で元の全Pfaffianと十七式は零、$P$ は非零の
+定数倍の $\sigma^3$ であることを確認する。従って射影候補はちょうど一つである。
+さらに元の座標変換 $\mathbf u=T(-5/2)\mathbf Z$ により、$T(-5/2)e$ が
+既構成族の $x=-5/2,r=-3/2$ の十二係数と厳密に一致することを確認する。
+このとき
+\[
+ (x^2-r^2)/4=1,\qquad
+ r(x^2-r^2)\bigl((x+3r)(x^2-r^2)-8\bigr)
+ \bigl((x+r)(x-r)^2-8\bigr)=-2592\ne0
+ \tag{QBGd143}
+\]
+なので、既証の全閉値正則性と同型分類によりKoszul AS4であり、表示した完全不変量と自己同型群を持つ。
+最後に、元の $\sigma=0$ chartの全域分類ではAS対象は $x=0$ の族だけである。
+これを三つの非零 $x$ に適用すれば、全AS候補について表の分類が従う。
+\end{proof}
+
+永久検証器は \texttt{code/} の次のファイルである。
+\begin{quote}\small\ttfamily
+verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_\par
+form\_II\_eta1\_three\_exceptional\_fibers.py
+\end{quote}
+元の核と十七式の証明を再生し、全三十四の有理数所属恒等式、全線形代入、残余の消滅と非消滅、
+既構成族との全係数一致を確認する。検証時に有限体標本、線形方程式の新たな解法、外部CASを用いない。
+三つの繊維の完了は $\eta=1$ 全直線、三つの特殊曲線全体、元の一般非零chartの被覆や全体分類の完了を意味しない。
+\smallskip

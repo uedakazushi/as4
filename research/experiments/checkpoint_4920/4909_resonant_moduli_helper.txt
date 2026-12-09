@@ -1,0 +1,13 @@
+PASS_FULL_NIL_RANK4_ORIGINAL_CANDIDATE_MODEL 0 geom 3 double 1 3.4525737809599377
+PASS_FULL_NIL_RANK4_ORIGINAL_CANDIDATE_MODEL 1 geom 3 double 1 7.4197206199751236
+PASS_FULL_NIL_RANK4_ORIGINAL_CANDIDATE_MODEL 2 geom 4 double 0 12.215594331966713
+PASS_FRESH_FULL_MODEL_REFLECTION 0 12.356065272993874
+PASS_FRESH_FULL_MODEL_REFLECTION 1 12.506098886951804
+PASS_ACTUAL_THIRD_REFLECTION_SIGN -1
+PASS_FRESH_FULL_MODEL_REFLECTION 2 12.670704144984484
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/workspace/as4/code/first_I_resonant_moduli_quotient.py", line 64, in verify_moduli_quotient
+    pairs=list(itertools.combinations(range(12),2));fw=[5,1,0,3,2,4,5,2,1,1,0,3];vc=[(fw[pairs[i][0]]+fw[pairs[i][1]])%6 for i in family['compact_free_rows']]
+               ^^^^^^^^^
+NameError: name 'itertools' is not defined. Did you forget to import 'itertools'?

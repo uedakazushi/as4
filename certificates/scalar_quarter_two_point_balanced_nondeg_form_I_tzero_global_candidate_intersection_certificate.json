@@ -1,0 +1,116 @@
+{
+  "status": "PASS_GLOBAL_ORIGINAL_GEOMETRIC_CANDIDATE_TWO_CONIC_MODEL_AND_K_BOUNDARY",
+  "fresh_original_global_3L_N_Q15_Phi15_and_P": true,
+  "affine_sources_match_pinned_original_Sunit_constructor": true,
+  "all15_homogeneous_Q_are_scalar_multiples_of_Qh": true,
+  "all15_original_homogeneous_Phi_explicit_membership_in_Qh_Rh": [
+    {
+      "Phi": 0,
+      "H_power": 3,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 1,
+      "H_power": 5,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 2,
+      "H_power": 4,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 3,
+      "H_power": 2,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 4,
+      "H_power": 3,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 5,
+      "H_power": 4,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 6,
+      "H_power": 3,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 7,
+      "H_power": 0,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 8,
+      "H_power": 2,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 9,
+      "H_power": 3,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 10,
+      "H_power": 3,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 11,
+      "H_power": 4,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 12,
+      "H_power": 2,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 13,
+      "H_power": 3,
+      "exact_homogeneous_membership_identity": true
+    },
+    {
+      "Phi": 14,
+      "H_power": 1,
+      "exact_homogeneous_membership_identity": true
+    }
+  ],
+  "fzero_R_necessity_uses_fixed_locus_Gamma_parent_and_replayed_1095_term_identity": {
+    "status": "PASS_ORIGINAL_SUNIT_PUNIT_LAURENT_R_NECESSITY_AND_PRIMITIVE_QUARTIC_FLAT_MODEL",
+    "fresh_Q1_and_Phi17_factor_identity": true,
+    "fzero_19_source_QQ_vector_identity_source_bound_to_original_all15Phi": true,
+    "fzero_coefficient_monomial_count": 1095,
+    "Punit_implies_R_zero_also_at_fzero": true,
+    "Gamma_H_exact_factorization": true,
+    "eliminant_D2Q_equals_4H4B0square_J": true,
+    "a_zero_implies_b_minus4_H3_minus1_square": true,
+    "quartic_J_primitive_at_all_Hunit_H3not1_geometric_base_points": true,
+    "geometric_exhaustion_requires_written_flatness_generic_identification_and_proper_closure": true,
+    "seconds": 0.04862785099976463
+  },
+  "global_quartic_eliminant_exact": true,
+  "leading_quartic_Azero_implies_b_nonzero": true,
+  "boundary_exact_original_Kfamily_all30equations_and_P": true,
+  "boundary_P": "-96*u*(u-1)/(u+1)",
+  "H_recovers_from_two_original_coordinate_charts": true,
+  "finite_flat_degree_12_model_uses_written_two_conic_fiber_argument": true,
+  "original_candidate_scheme_equality_claimed": false,
+  "all_closed_AS_sufficiency_claimed": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "full_AS4_complete": false,
+  "seconds": 0.1746026780019747,
+  "scope": "FirstI t0 coefficient open xy!=1,x³!=y³,Delta!=0: homogeneous two-conic model finite flat4 over marked cubic root cover, hence finite flat12 over coefficient base. Its Punit geometric points biject ALL original rank6 candidates; no original candidate-scheme equality. Boundary S0 exactly two known Koszul AS K-family points. No allclosed Sunit AS sufficiency/full AS4 classification.",
+  "input_sha256": "42a8e14cd7a118af6d9239b5e25c6f90d36271bc81c8297296cb3ae606e16a6d",
+  "pinned_files": 258,
+  "limitations": [
+    "Finite-flat length12 is the constructed projective model, not an asserted equality with the original candidate scheme.",
+    "Geometric Punit candidate bijection only; original nilpotent structure/moduli scheme not classified.",
+    "Allclosed Sunit Koszul/AS sufficiency and full AS4/audit/novelty remain open."
+  ]
+}

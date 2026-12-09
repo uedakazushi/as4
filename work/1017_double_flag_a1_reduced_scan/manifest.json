@@ -1,0 +1,21 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 1,
+  "completed": 1,
+  "reports": [
+    {
+      "model": "double3_flag_a_eps1",
+      "case": "reduced",
+      "source": "/workspace/as4/work/1017_double_flag_a1_reduced_scan/double3_flag_a_eps1_reduced.sing",
+      "substitutions": {
+        "0": "0",
+        "8": "0",
+        "1": "-v2/2 - v4 - v5 + 1"
+      },
+      "script_sha256": "06d9f2662ae3881ca481e3715faf30882f1f36868e0ceabb619f59f7c2a8ca44",
+      "status": "TIMEOUT",
+      "seconds": 55.03,
+      "returncode": 124
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "GLOBAL_UNIT_BEZOUT_SEARCH_STOPPED_AFTER_TARGET_REFLECTED_RANK_OBTAINED_BY_EXACT_RESULTANTS",
+  "attempts": [
+    {
+      "minor_count": 12,
+      "status": "timeout120s"
+    },
+    {
+      "minor_count": 24,
+      "status": "timeout120s"
+    },
+    {
+      "minor_count": 64,
+      "status": "timeout120s"
+    },
+    {
+      "minor_count": 494,
+      "status": "cancelled_due_to_successful_alternative_not_timeout"
+    }
+  ],
+  "no_unit_certificate_adopted": true,
+  "replacement": "work/first_I_Q2_rank_component_resultants/report.json;only k0/1 remain on both reflected curves;source adoption pending"
+}

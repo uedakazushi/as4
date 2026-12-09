@@ -1,0 +1,85 @@
+{
+  "status": "PASS_ORIGINAL_QQ_PARAMETER_POLYNOMIAL_NECESSARY_QUADRIC_IDENTITIES",
+  "weight": 3,
+  "identity_count": 1,
+  "records": [
+    {
+      "quadric": "v0^2 + v0*v4*t - 2*v0*v5*x + 6*v0*v7 - 2*v1*v3 - v1*v4*y - 2*v1*v5*t + 6*v1*v6 - v2*v5 + 2*v3*v4*x - 2*v3*v8 - 4*v4*v6*x + 2*v4*v7*t + 2*v4*v11 + 2*v5^2*y - 4*v5*v7*x - 4*v5*v8*t - 2*v5*v9 + 8*v6*v8 + 8*v7^2",
+      "source_weights": [
+        {
+          "raw_source_key": 1,
+          "parameter_shift": 0,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 8,
+          "parameter_shift": 0,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 12,
+          "parameter_shift": 0,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 19,
+          "parameter_shift": 0,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 24,
+          "parameter_shift": 0,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 31,
+          "parameter_shift": 0,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 39,
+          "parameter_shift": 0,
+          "coefficient": "-2"
+        },
+        {
+          "raw_source_key": 40,
+          "parameter_shift": 2,
+          "coefficient": "2"
+        },
+        {
+          "raw_source_key": 42,
+          "parameter_shift": 0,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 64,
+          "parameter_shift": 0,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 89,
+          "parameter_shift": 0,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 113,
+          "parameter_shift": 0,
+          "coefficient": "4"
+        },
+        {
+          "raw_source_key": 145,
+          "parameter_shift": 0,
+          "coefficient": "-4"
+        },
+        {
+          "raw_source_key": 148,
+          "parameter_shift": 1,
+          "coefficient": "4"
+        }
+      ]
+    }
+  ],
+  "source_definition": "raw_source_key=12*lex8Pf_index+variable_index; parameter_shift0,1,2,3 means1,x,y,t. Identity P*quadric+sum(coeff*shift*rawPf*v)=0.",
+  "scope": "Necessary for every rawrank6candidate with P nonzero. Noambientexhaustion yet.",
+  "seconds": 0.0309103729960043
+}

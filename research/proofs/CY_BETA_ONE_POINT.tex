@@ -1,0 +1,109 @@
+\clearpage
+\section{一点支持の特異スキームを持つ三交換子Ore族}\label{sec:cy-beta-one-point}
+本節では$Z_q$が零次元で、その台が一点だけである場合を完結する。
+葉層の網羅性にはCerveau--D\'eserti--Garba Belko--Mezianiの既知分類
+\cite[Th\'eor\`eme 1]{CDGM2010}を用いる。
+この既知分類自体に新規性を主張しない。
+発散零代表の選択、成分独立性、代数の全自己同型は以下で明示的に検証する。
+
+\begin{theorem}\label{thm:cy-beta-one-point}
+零次元の特異スキームが一点に支持される三交換子beta Ore代数は、
+ちょうど次の三つの同型類を持つ。
+\[
+\begin{aligned}
+ q_2&=(x^2,\ xy-4x^2,\ -3xz-4y^2)^{\mathsf T},\\
+ q_3&=(x^2,\ -3xy,\ xz-4x^2-4y^2)^{\mathsf T},\\
+ q_4&=(3xz+4y^2,\ -4x^2-yz,\ 4xy-z^2)^{\mathsf T}.
+\end{aligned}
+\]
+全自己同型群は$\mathbb G_m\times(\mathbb G_a^3\rtimes H_i)$であり、
+実際の三生成元行列によって
+\[
+\begin{aligned}
+ H_2&=\left\{
+ \begin{pmatrix}1&\alpha&-\alpha(\alpha+2)\\0&1&-2\alpha\\0&0&1\end{pmatrix}:
+ \alpha\in k\right\}\simeq\mathbb G_a,\\
+ H_3&=\left\{
+ \begin{pmatrix}1&0&\alpha\\0&\epsilon&0\\0&0&1\end{pmatrix}:
+ \alpha\in k,\ \epsilon^2=1\right\}\simeq\mathbb G_a\times C_2,\\
+ H_4&=\{\operatorname{diag}(\zeta,\zeta^2,1):\zeta^3=1\}\simeq C_3
+\end{aligned}
+\]
+と指定される。三つとも特異スキームの長さは7であり、台は$[0:0:1]$である。
+\end{theorem}
+\begin{proof}
+複素数上の既知分類\cite[Th\'eor\`eme 1]{CDGM2010}によれば、
+一点だけを特異点とする二次葉層は、アフィン座標で次の四式に尽くされる。
+\[
+\begin{aligned}
+ \omega_1&=(x^2-y^3)\,dx+xy^2\,dy,\\
+ \omega_2&=(x^2-xy-y^3)\,dx+(x^2+xy^2)\,dy,\\
+ \omega_3&=(xy-x^2y-y^3)\,dx+(x^3+xy^2)\,dy,\\
+ \omega_4&=(x^2+xy^2)\,dx+(x+y^2-x^2y)\,dy.
+\end{aligned}
+\]
+$\omega=A\,dx+B\,dy$から
+\[
+ C_1=z^3A(x/z,y/z),\quad C_2=z^3B(x/z,y/z),\quad
+ C_3=-\frac{xC_1+yC_2}{z}
+\]
+を作ると、全て多項式で$X\cdot C=0$である。
+$q=-\operatorname{curl}C$は発散零であり、$X\times q=4C$となる。
+第一型は$q_1=(0,-4x^2,-4y^2)^{\mathsf T}$で成分階数2なので、今回の三交換子範囲には入らない。
+他の三型は表示した$q_2,q_3,q_4$で、成分階数は3である。
+同じ葉層の発散零二次代表は定数倍まで一意なので、
+第一型に別の発散零代表を選んで成分階数を3にすることはできない。
+
+この複素数上の分類は、ここで用いる代数閉標数零体$k$にも移せる。
+与えた$q$とその唯一の特異点の座標を含む有限生成$\mathbb Q$部分体$K\subset k$を取る。
+特異スキームの有限性・長さ・幾何学的な台が一点という性質、および成分階数は、
+代数閉体への拡大で変わらない。
+$K$を$\mathbb C$へ埋め込むと既知分類を適用できる。
+いずれかの有理数係数モデル$q_i$との共役は、行列$M$、倍率$s$、
+および$\det(M)s$の逆数についての有限個の多項式方程式
+$q(MX)=sMq_i(X)$で表される。
+この$K$上の有限型スキームが複素点を持つので、零点定理により$\overline K$上でも点を持ち、
+従って$k$上に必要な同型が存在する。
+逆に$k$上の同型があれば、その有限個の係数を含む有限生成体を$\mathbb C$へ埋め込める。
+これにより複素数上の軌道の相違も保たれる。
+
+三型の存在と相違は直接にも確認できる。
+$z=1$での特異イデアルの辞書式Gr\"obner基底は、それぞれ
+\[
+\begin{array}{c|l}
+2&x^2+y^5-y^4,\quad xy+y^5-y^4+y^3,\quad y^6\\
+3&x^3+y^4,\quad xy-y^3,\quad y^5\\
+4&x-y^5+y^2,\quad y^7
+\end{array}
+\]
+であり、いずれも台は原点で、標準単項式は七つである。
+$z=0$の射影点では同時零点を持たないことも直接確認できる。
+第四型の局所イデアルには非零一次項があるが、第二・第三型にはない。
+後二型の最低二次項の張る空間の次元はそれぞれ2、1であるため、両者も非同型である。
+各$q_i$は発散零で三成分独立なので、定理\ref{thm:cy-three-beta}から対象のAS正則性を得る。
+
+全自己同型は唯一の特異点を固定する。
+従って射影代表を
+\[
+ M=\begin{pmatrix}a&b&0\\c&d&0\\e&f&1\end{pmatrix},\qquad ad-bc\ne0
+\]
+として$q_i(MX)=sMq_i(X)$を解けばよい。
+第二型では第一成分の$y^2,x^2$係数から$b=0,s=a$を得る。
+第二成分から$d=a$、第三成分の$y^2,xy,x^2$係数から順に
+$a=1,f=-2c,e=-c(c+2)$となる。
+第三型では同様に$b=0,s=a,c=0$を得て、第三成分から
+$a=1,f=0,d^2=1$を得る。$e$は任意である。
+第四型では第三成分の$z^2$係数から$s=1$となり、
+第一成分の$yz$係数と第二成分の$xz$係数から$b=c=0$となる。
+続いて$e=f=0,a=d^2,d=a^2$を得るので、$a^3=1,d=a^2$である。
+全て$s=1$であり、命題\ref{prop:cy-beta-aut-splitting}の実際の行列は$N=M^{\mathsf T}$となる。
+これが表示した$H_i$であり、既知の射影等方群\cite[Proposition 2.1]{CDGM2010}とも一致する。
+\end{proof}
+
+\paragraph{厳密検証と残る範囲}
+検証器は一次資料の四式からの斉次化とcurl、成分階数、七次局所代数、
+無限遠の非存在、局所的な相違を確認する。
+さらに全自己同型方程式へ$(ad-bc)s$の逆数変数を加え、
+そのGr\"obner基底から上の三つの全解を厳密に検証する。
+二点以上に支持される非被約特異スキームの全軌道はまだ残る。
+独立監査と、この代数への適用部分の新規性確認は未了である。

@@ -1,0 +1,205 @@
+\clearpage
+\section{四単純基点型の第五係数零・行列式零境界}
+\label{sec:cy-zero-commutators-four-simple-zero-fifth-boundary-complete}
+本節では残る境界
+\[
+ x_0=x_1=x_2=1,\qquad x_3=x_4=x_5=0
+ \tag{FB1}
+\]
+と、その全monomial軌道を扱う。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-zero-fifth-boundary-complete}
+(FB1)の全AS正則対象は、次の一対象$C$と、既出の$R^+_1,R^-_1,N$の
+四つの相異なる同型類で尽くされる。
+$C$は
+\[
+\begin{gathered}
+ \lambda=1,\quad g=1/8,\quad x_0=x_1=x_2=1,\\
+ x_{10}=x_{16}=i/8,\quad x_{11}=x_{15}=-i/8,
+ \quad x_{14}=x_{19}=x_{20}=1/64
+\end{gathered}
+\tag{FB2}
+\]
+で定義し、他の$x_j$は零とする。
+これはKoszulな四次元CY型AS正則代数であり、Hilbert級数は$(1-z)^{-4}$である。
+$i$の符号を全て反転した表示も同じ通常同型類を与える。
+全次数付き自己同型群の単位連結成分は$\mathbb G_m^2$で、成分数は四である。
+従って前節と合わせて、$x_0=x_1=1$, $x_3=x_4=x_5=0$の全範囲が処理された。
+\end{theorem}
+
+\begin{proof}
+\paragraph{零でない枝の排除と二分岐}
+(FB1)を保つ対角変換$\operatorname{diag}(1,z,z,1)$により、
+$x_{17}\ne0$なら$x_{17}=1$に規格化できる。
+全$D=0$を$\lambda,\lambda+1$だけを割って線型消去すると、
+最後に$-\lambda/(64(\lambda+1))=0$が残る。これは許容域で矛盾する。
+従って$x_{17}=0$であり、消去式$x_{12}=-\lambda x_{17}$により$x_{12}=0$も従う。
+
+$x_{17}=0$側では
+\[
+ q=x_{10},\quad b=x_{11},\quad c=x_8,\quad k=x_{14}
+\]
+と、四つの結合係数$x_6,x_7,x_{13},x_9$が残る。
+結合係数を含まない残余式の一つが
+\[
+ (k+q^2)(\lambda q+\lambda c+q)=0
+\]
+を単元倍として与える。
+よって$A:k=-q^2$と$B:c=-(\lambda+1)q/\lambda$に分かれる。
+$A$側の局所化イデアルには
+\[
+\begin{aligned}
+ &q(-2\lambda+192q^2+5)
+   \{4(\lambda-1)q-\lambda\}\{4(\lambda-1)q+\lambda\},\\
+ &q(\lambda-1)(2\lambda-1)
+   \{4(\lambda-1)q-\lambda\}\{4(\lambda-1)q+\lambda\}
+\end{aligned}
+\tag{FB3}
+\]
+が含まれる。
+$B$側には
+\[
+ (16q^2-\lambda^2)(\lambda-2),\qquad
+ (16q^2-\lambda^2)(3\lambda^2+48q^2-8)
+ \tag{FB4}
+\]
+が含まれる。
+これらの所属は、補助変数$s$と$s\lambda(\lambda+1)-1$を加えた
+多項式環の辞書式Groebner基底で確認した。
+
+(FB3)--(FB4)を分岐し、残る基底係数のイデアルを各局所化で比較すると、
+次の表を得る。$\sigma=\pm1$, $\zeta^2=-3$とし、全行で$\lambda\ne0,-1$とする。
+\[
+\begin{array}{c|c|c|c|c|c}
+ &\lambda&q&b&c&k\\ \hline
+ A_z&任意&0&\sigma\lambda/4&\sigma(\lambda+1)/4&0\\
+ A_+&\lambda\ne1&\dfrac{\sigma\lambda}{4(\lambda-1)}&
+ \dfrac{\sigma\lambda^2}{4(\lambda-1)}&\dfrac{\sigma(\lambda+1)}4&-q^2\\
+ A_-&\lambda\ne1&\dfrac{\sigma\lambda}{4(\lambda-1)}&
+ -\dfrac{\sigma\lambda^2}{4(\lambda-1)}&-\dfrac{\sigma(\lambda^2+1)}{4(\lambda-1)}&-q^2\\
+ A_1&1&\sigma i/8&-\sigma i/8&0&1/64\\
+ A_h&1/2&\sigma\zeta/12&-\sigma\zeta/24&-\sigma\zeta/8&1/48\\
+ B_0&任意&\sigma\lambda/4&0&-\sigma(\lambda+1)/4&0\\
+ B_h&2&\sigma\zeta/6&-\sigma\zeta/3&-\sigma\zeta/4&-1/6
+\end{array}
+\tag{FB5}
+\]
+例えば$A$で$q\ne0$かつ二つの波括弧因子が非零なら、(FB3)から
+$\lambda=1$または$1/2$となり、それぞれ$q^2=-1/64,-1/48$を得る。
+波括弧因子が零なら$\lambda\ne1$であり、$A_+,A_-$の二行となる。
+この部分の基底係数のイデアルは
+\[
+ 4(\lambda-1)(c-b)+\sigma=0,\qquad
+ 16(\lambda-1)^2b^2-\lambda^4=0
+\]
+のイデアルと、$\lambda(\lambda+1)(\lambda-1)$の局所化で完全に一致する。
+$q=0$側と$B_0$側でも同様に、追加のパラメータ因子を割らずにイデアルの一致を確認した。
+従って(FB5)は一般点だけの一覧ではない。
+
+\paragraph{結合係数と全例外の処理}
+以下では$x_6,x_7,x_{13}$に関する線型式を先に調べ、最後に$x_9$を求める。
+$A_-$では全許容値で
+\[
+ x_7=u,\quad x_6=-u/\lambda,\quad x_{13}=v,\quad
+ x_9=-\frac{4\sigma uv(\lambda-1)}{\lambda^2}
+ \tag{FB6}
+\]
+となり、$u,v$は任意である。
+この全族を有理関数体$\mathbb Q(\lambda,u,v)$上で厳密計算すると、
+両符号について四次成分の次元は37である。
+元の全語関係行列の階数は特殊化で増えないため、全許容特殊値でも四次次元は37以上となり、
+目標値35を超える。従ってこの行は全て除外される。
+
+$A_+,A_z,B_0$の三行では、三つの線型式の係数行列の行列式が、許容単元を除いて
+\[
+ \lambda^4+1,\qquad(2\lambda+1)^2,\qquad(\lambda+2)^2
+ \tag{FB7}
+\]
+となる。これらが非零なら$x_6=x_7=x_{13}=0$である。
+その後の$x_9$の係数は、$A_+$では$\lambda^2+1$の単元倍、他二行では単元である。
+従って一般の場合は$x_9=0$となる。
+$A_+$のこの零結合係数族は四次次元37、$A_z,B_0$は三次次元21なので、
+全特殊化も含めて同じ族の全点を除外できる。
+
+(FB7)と$\lambda^2+1$が零になるときに新たに現れる結合係数を省略しない。
+全例外は次の表である。
+\[
+\begin{array}{c|c|c|c|c|c}
+ &条件&x_6&x_7&x_{13}&x_9\\ \hline
+ A_+&\lambda^4+1=0&u&\lambda^2u&-\dfrac{\sigma\lambda u}{4(\lambda-1)}&-u^2\\
+ A_+&\lambda^2+1=0&0&0&0&r\\
+ A_z&\lambda=-1/2&u&0&0&-u^2\\
+ B_0&\lambda=-2&0&u&\sigma u/2&u^2
+\end{array}
+\tag{FB8}
+\]
+線型行列の階数と核、および$x_9$の残余式を厳密に確認している。
+$u=0$または$r=0$の点は先ほどの零結合係数族に含まれる。
+非零の$u$または$r$は残余対角変換で1へ規格化できる。
+その全語商の厳密計算は、両符号で順に
+\[
+\begin{array}{c|c|c}
+ 条件&検査次数&その次元\\ \hline
+ \lambda^4+1=0, u=1&5&59\\
+ \lambda^2+1=0, r=1&5&58\\
+ \lambda=-1/2, u=1&3&21\\
+ \lambda=-2, u=1&3&21
+\end{array}
+\tag{FB9}
+\]
+を与える。いずれも目標値56または20を超えるため除外する。
+四乗式と二乗式の場合は対応する代数体上で計算しており、
+全ての代数的共役を含む。浮動小数点の標本ではない。
+
+残る$A_1,A_h,B_h$では線型行列の階数は三であり、
+$x_6=x_7=x_{13}=0$となる。
+$A_h,B_h$ではさらに$x_9=0$となり、その四候補は前節の$N$の全monomial作用の行と一致する。
+$A_1$では$x_9=r$が自由であり、(FB2)の符号付き表示で$x_9$だけを$r$へ置き換えた族
+$T^\sigma_r$を得る。
+
+\paragraph{残存族の正則性と同型}
+$r\ne0$は$r=1$に規格化できる。
+定理\ref{thm:cy-zero-commutators-four-simple-general-boundary-complete}の$R^+_1$に
+\[
+ P=\operatorname{diag}(1,1/8,i,i/8)P_{(ab)(cd)}
+\]
+を施すと、混合行列全体が$T^+_1$に一致する。
+複素共役した恒等式は$R^-_1\simeq T^-_1$を与える。
+従って非零$r$の両符号は既出の正則対象であり、互いに非同型である。
+
+$r=0$の正符号が(FB2)の$C$である。
+その有限双対は$\mathbb Q(i)$上で次数別次元$1,4,6,4,1,0$を持ち、
+\[
+ 0,(b),(b,c),(a,b,c),E_+
+\]
+がKoszul flagとなる。四つのcolonは順に新しいイデアル自身である。
+三つのFrobenius対合の行列式は
+\[
+ 256i,\qquad-65536,\qquad256i
+\]
+である。従って有限双対判定から$C$はKoszulかつAS正則で、所要Hilbert級数を持つ。
+CY性は元の反巡回テンソルによる。
+
+全24置換と対角規格化を調べると、$C$の符号を保つ置換は
+$1,(bc),(ad),(ad)(bc)$の四つであり、符号を反転する置換も四つある。
+後者により$T^-_0\simeq C$となる。
+前者について、置換後の係数を用いて$\beta=x_1^\sigma,b_0=x_0^\sigma$と置くと、
+全自己同型は
+\[
+ u\operatorname{diag}(1,z\beta/b_0,z,\beta)P_\sigma,
+ \qquad u,z\ne0,\qquad \sigma\in\{1,(bc),(ad),(ad)(bc)\}
+ \tag{FB10}
+\]
+である。四置換それぞれに一つの二次元トーラスがあり、これが四つの連結成分を与える。
+
+$C$の非零対角係数は四つ、$R^\pm_1$では五つであり、この個数はmonomial作用で不変なので、
+$C$は両者と同型でない。
+$C$の射影パラメータ$\lambda=1$の六通りの軌道は$\{1,-2,-1/2\}$で、
+$N$の$\lambda=2$の軌道と交わらない。
+他の既出chartとの分離は共有係数の非零支持数による。
+これで四同型類の存在、網羅性、全重複判定を得る。
+\end{proof}
+
+有限計算は対応するPython検証器とJSON証明書に保存した。
+これで $x_1\ne0$, $x_3=x_4=0$ の全範囲が閉じる。
+他の出次数を持つ支持との網羅性と同型判定は定理\ref{thm:cy-zero-commutators-ci22-complete}にまとめる。

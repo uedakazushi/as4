@@ -1,0 +1,91 @@
+{
+  "status": "PASS_K_DEFORMATION_Z4_ALL_CLOSED_KOSZUL_AS_WITH_ADAPTIVE_EDGES_AND_COMPLETE_CLASSES",
+  "generic_norms": 189,
+  "generic_rank_checks": 150,
+  "localization_degree": 125,
+  "localization_factors": 13,
+  "reciprocal_residual_degrees": [
+    4,
+    4
+  ],
+  "local_units": [
+    {
+      "q_coefficients": [
+        "1",
+        "0",
+        "6",
+        "0",
+        "1"
+      ],
+      "prime": 193,
+      "u": 146,
+      "all_four_embeddings": [
+        [
+          81,
+          52
+        ],
+        [
+          81,
+          141
+        ],
+        [
+          112,
+          52
+        ],
+        [
+          112,
+          141
+        ]
+      ],
+      "all189_complete_norms_positive": true,
+      "all150_generic_rank_bounds_matched": true,
+      "edge_weights_lifted_to_char0_and_all_quotient_ranks_verified": true
+    },
+    {
+      "q_coefficients": [
+        "1",
+        "-4",
+        "8",
+        "-4",
+        "1"
+      ],
+      "prime": 193,
+      "u": 156,
+      "all_four_embeddings": [
+        [
+          81,
+          52
+        ],
+        [
+          81,
+          141
+        ],
+        [
+          112,
+          52
+        ],
+        [
+          112,
+          141
+        ]
+      ],
+      "all189_complete_norms_positive": true,
+      "all150_generic_rank_bounds_matched": true,
+      "edge_weights_lifted_to_char0_and_all_quotient_ranks_verified": true
+    }
+  ],
+  "all_closed_AS_on_h_unit_u_not_plus_minus_one": true,
+  "complete_isomorphism": "u prime equals u or 1/u",
+  "complete_classes": "u+1/u in A1 minus {-2,2}",
+  "automorphisms": "Gm",
+  "nonisomorphic_to_Z2_family": true,
+  "full_AS4_complete": false,
+  "seconds": 11.026016690004326,
+  "scope": "Allclosed allowed K-deformation Z=4 members KoszulAS, complete two-punctured-line classes/AutGm and nonisomorphic to Z2; finite flat flag certificate plus adaptive edge generators at both residual quartics. Not fullAS4.",
+  "input_sha256": "d3bbe208de17de48cec61978bb9766f3d54b574db915f654f44ef3630becdd18",
+  "pinned_files": 305,
+  "limitations": [
+    "Only Z=4 K-deformation subfamily; other Z closed sufficiency and fullfirstI exhaustion remain open.",
+    "Independent audit, novelty and formalization remain pending."
+  ]
+}

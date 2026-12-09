@@ -1,0 +1,14 @@
+ORIGINAL_LAURENT_ZERO_MODULE_BASIS_PASS 0 2.543877516989596
+ORIGINAL_LAURENT_ZERO_MODULE_BASIS_PASS 100 2.9408926379983313
+ORIGINAL_LAURENT_ZERO_MODULE_BASIS_PASS 200 5.316904168998008
+ORIGINAL_LAURENT_ZERO_MODULE_BASIS_PASS 300 11.239064059001976
+ORIGINAL_LAURENT_ZERO_MODULE_BASIS_PASS 400 24.12858516498818
+ALL495_ORIGINAL_ZERO_MODULE_SOURCES_COVERED 44.32720725800027
+Traceback (most recent call last):
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_II_global_Pfaffian_modules.py", line 76, in <module>
+    for part in node['pending_source_combinations']:r=r+scalar(part['coefficient'])*cubic_source_remainder(part['source'],part['source_reductions'])
+                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/verify_scalar_quarter_two_point_balanced_nondeg_form_II_global_Pfaffian_modules.py", line 71, in cubic_source_remainder
+    for j,record in reductions:q=scalar(record);r=r-q*B[j]
+                                                      ~^^^
+IndexError: list index out of range

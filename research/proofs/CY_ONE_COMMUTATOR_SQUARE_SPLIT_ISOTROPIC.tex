@@ -1,0 +1,152 @@
+\clearpage
+\section{平方・分裂二次式追加型の等方外側枝}
+\label{sec:cy-one-commutator-square-split-isotropic}
+実交換子$s[a,b]$, $s\ne0$について、残る$\gamma=1/8$、すなわち$\delta=0$の場合を扱う。
+前節の可逆性による線形化をこの場合へ延長せず、像の等方平面から直接分類する。
+
+\begin{theorem}\label{thm:cy-square-split-isotropic-complete}
+本節の全AS正則代数は次の九族に分類される。
+\[
+ H_a(A,B,C)=\begin{pmatrix}
+ A&B&0&-s\\ B&C&-s&0\\0&0&0&0\\0&0&0&0
+ \end{pmatrix},\qquad
+ H_b(A,B,C)=\begin{pmatrix}
+ 0&0&0&0\\0&0&0&0\\0&s&A&B\\s&0&B&C
+ \end{pmatrix}
+\]
+と置く。関係は前節の(SN2)で、$B_0=(0,H_a,0)$または$(0,H_b,0)$、$\gamma=1/8$とする。
+\[
+\begin{array}{c|c|c|l}
+ \text{型}&H& (A,B,C)&\text{全同型条件}\\\hline
+ a_0&H_a&(0,0,0)&s\sim-s\\
+ a_1&H_a&(1,0,0)&s\text{ の厳密な一致}\\
+ a_2&H_a&(1,0,1)&s\sim-s\\
+ b_0&H_b&(0,0,0)&s\sim-s\\
+ b_1&H_b&(1,0,0)&s\text{ の厳密な一致}\\
+ b_2&H_b&(1,0,1)&s\sim-s\\
+ b_3&H_b&(0,1,0)&s\sim-s\\
+ b_4&H_b&(1,1,0)&s\text{ の厳密な一致}\\
+ b_5&H_b&(1,1,\theta)&(s,\theta)\sim(-s,\theta),\quad\theta\ne0
+\end{array}
+\]
+全ての行で$s\ne0,1/4,-1/4$を課す。
+全許容値でPBW、AS正則かつCYであり、異なる行間に同型はない。
+共鳴値$s=\pm1/4$の全候補は、三次・四次または五次の成長によって排除される。
+\end{theorem}
+
+\paragraph{等方像の二位置}
+$T=HJ_4$、$K=T-T^*=\operatorname{diag}(-s,s,-s,s)$とする。
+条件$T^*T=0$より$E=\operatorname{im}T$は全等方で、$\operatorname{rank}T\le2$となる。
+一方、$K$は可逆であり
+$4=\operatorname{rank}K\le\operatorname{rank}T+\operatorname{rank}T^*=2\operatorname{rank}T$
+なので、$E$は二次元の最大等方平面である。
+$T^*E=0$より$T|_E=K|_E$となる。従って$E$は$K$不変である。
+$T$は商空間$U_0/E$上で零なので、$0=\operatorname{tr}T=\operatorname{tr}(K|_E)$となる。
+
+$K$の二固有空間は$L_1c$と$L_1d$で、それぞれ固有値$-s,s$を持つ。
+トレース条件は$E$の各固有空間との交わりが一次元であることを強制する。
+従って$E=\ell_c c\oplus\ell_d d$と書ける。
+$J_4$の等方条件は$\ell_c,\ell_d$を表す二ベクトルの行列式が零であることと同値なので、
+両直線は同じ$k\ell\subset L_1$となる。
+よって$E=\ell L_2$である。
+第一ブロックの上三角群は$ka$を指定するので、$\ell=a$または$b$の二位置へ帰着する。
+全$H$の係数式へ代入すると、定理の$H_a,H_b$を得る。
+逆に両行列は任意の$A,B,C$で全Schur条件を満たす。
+
+\paragraph{全係数作用と九族}
+前節の(SN4)を使い、$P=\left(\begin{smallmatrix}u&v\\0&w\end{smallmatrix}\right)$、
+$Q_+=\operatorname{diag}(z,u^2/z)$、$Q_-=\left(\begin{smallmatrix}0&z\\u^2/z&0\end{smallmatrix}\right)$と書く。
+$H_a$に対する$Q_+$成分の作用は
+\[
+ A'=\frac{z^2}{uw}A,\quad
+ B'=\frac{uB-sv}{w},\quad
+ C'=\frac{u^3}{wz^2}C,\qquad s'=s.
+\tag{SI1}
+\]
+$Q_-$成分では、右辺の$A,C$を交換して三係数全体の符号を反転し、$s'=-s$となる。
+$s\ne0$より$B=0$とできる。残る二つの独立な拡大で、
+$(A,C)$は$(0,0),(1,0),(1,1)$となり、$a_0,a_1,a_2$を得る。
+一方だけ非零の場合に非零側を$A$へ固定すると、代表間の変換は$Q_+$に限られるため、
+$a_1$では$s$の符号を同一視しない。
+
+$H_b$の像を保つ$P$は対角である。作用は
+\[
+ A'=\frac{wz^2}{u^3}A,\quad B'=\frac wu B,\quad
+ C'=\frac{uw}{z^2}C,\qquad s'=s
+\tag{SI2}
+\]
+であり、$Q_-$成分は再び$A,C$の交換、全係数の符号反転、$s$の符号反転を与える。
+$B=0$のときは$(A,C)$の三位置から$b_0,b_1,b_2$を得る。
+$B\ne0$では$B=1$とでき、$(A,C)$の三位置から$b_3,b_4,b_5$を得る。
+最後の場合には$\theta=AC/B^2\ne0$が不変となる。
+一方だけ非零の$b_1,b_4$では$s$は厳密な不変量であり、他の四型では$s\sim-s$となる。
+像の位置とこれらの係数条件により、九行は互いに重複せず、全同型条件も尽くされる。
+
+\paragraph{全自己同型群}
+全自己同型は$\operatorname{diag}(P,Q)$で、$Q=\operatorname{diag}(z,u^2/z)$とする次のものに尽きる。
+$u,w,z\ne0$である。
+\[
+\begin{array}{c|c|l}
+ \text{型}&P&\text{追加条件}\\\hline
+ a_0,b_0&\operatorname{diag}(u,w)&\text{なし}\\
+ a_1&\operatorname{diag}(u,z^2/u)&\text{なし}\\
+ b_1&\operatorname{diag}(u,u^3/z^2)&\text{なし}\\
+ a_2,b_2&\operatorname{diag}(u,\varepsilon u)&\varepsilon=\pm1,\quad z^2=\varepsilon u^2\\
+ b_3&uI&\text{なし}\\
+ b_4,b_5&uI&z=\pm u
+\end{array}
+\]
+$s\ne0$なので反対角$Q$は自己同型にならない。
+$a$型でも$B=0$の安定化条件が$v=0$を強制するため、表にない上三角成分は残らない。
+$a_2,b_2$の群は$z/u$の四つの四乗根成分を全て含む。
+全行列の保存性をトップ上で検証した。
+
+\paragraph{非共鳴域の一様なPBW証明}
+$H_a,H_b$の任意の$A,B,C$について、$s\ne0,\pm1/4$なら$a<b<c<d$で六つの逆順積を解ける。
+その四つの重なりは、$A,B,C,s$を変数としたまま恒等的に解消する。
+分母は$s$と$4s\pm1$だけであり、係数の零・非零や$\theta$の特殊値に追加の制約はない。
+全トップは中間階数6を持ち、最初の平坦化の列$0,1,6,7$の小行列式は
+\[
+ \frac{s^2(1-16s^2)}{64}
+\]
+となる。従ってPBW、所要のHilbert級数、Koszul双対のFrobenius性、AS正則性、CY性が全許容値で従う。
+
+\paragraph{五次までを必要とする共鳴障害}
+九標準表示の全$s=\pm1/4$を調べる。
+符号を同一視する行では$s=1/4$だけでよく、$a_1,b_1,b_4$では両符号を個別に検証する。
+$a_0,b_0,b_3$は$\dim A_3=21$となる。
+$a_1,b_1,b_4$は両符号で$\dim A_4=37$となる。
+残る三型では四次まで所要の次元が一致するが、次の厳密計算を得る。
+\[
+\begin{array}{c|c|c}
+ \text{型}&\text{係数体}&(\dim A_0,\ldots,\dim A_5)\\\hline
+ a_2&\mathbb Q&(1,4,10,20,35,61)\\
+ b_2&\mathbb Q&(1,4,10,20,35,57)\\
+ b_5&\mathbb Q(\theta)&(1,4,10,20,35,57)
+\end{array}
+\]
+計算は各次数の商基底を作り、次の次数の全関係を縮約する厳密な増分行簡約である。
+五次の最終段は$120\times140$行列で、階数は$a_2$で79、$b_2,b_5$で83となる。
+全五次関係行列は$1536\times1024$で、その階数はそれぞれ963、967である。
+$b_5$の全行列は$\theta$の多項式なので、全968次小行列式が恒等的に零となる。
+従って特殊値も含めて$\dim A_5\ge57$であり、有限個の標本の結論ではない。
+所要の五次元数は56であるため、三型とも全排除される。
+これで共鳴値を漏れなく排除した。
+
+\begin{corollary}\label{cor:cy-square-split-external-complete}
+射影$U=U_0+k(a^2+cd)$において、唯一の実交換子が
+$\Lambda^2L_1\oplus\Lambda^2L_2$に属する全範囲は、十九の連続族と一つの孤立型に分類される。
+それらは定理\ref{thm:cy-square-split-transverse-complete}の六族と一孤立型、
+定理\ref{thm:cy-square-split-nonisotropic-complete}の四族、および本節の九族である。
+全存在条件、特殊値、全同型条件、全自己同型群は各定理の記載で尽くされる。
+\end{corollary}
+\begin{proof}
+$t\ne0$の外側交換子は最初の定理で全て処理した。
+$t=0$では$s\ne0$であり、$\delta\ne0$と$\delta=0$が後二定理に対応する。
+第一の範囲は実交換子のブロック位置で、後二範囲は不変量$\gamma$で区別される。
+従って三範囲間にも重複はない。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_square\_split\_isotropic.py}は、
+全像位置、群作用、一般係数PBW、全安定化群、共鳴値の三次から五次までの厳密階数を検証する。
+交差交換子を含む分類は系\ref{cor:cy-square-split-full-projection-complete}に従う。

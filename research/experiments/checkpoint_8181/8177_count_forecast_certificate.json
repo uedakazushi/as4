@@ -1,0 +1,22 @@
+{
+  "status": "PASS_SMALL_POOL_CANONICAL_COUNT_ONLY_FORECAST_IDENTICAL_ACTUAL_RAW_TRACE_NN_AND_BYTES",
+  "cases": [
+    {
+      "requested_steps": 1,
+      "completed_steps": 1,
+      "all_actual_RAW_and_trace_hashes_counts_identical": true,
+      "count_matrix_FD_bytes": 0,
+      "nonempty_output_FD_rejected": true
+    },
+    {
+      "requested_steps": 2,
+      "completed_steps": 2,
+      "all_actual_RAW_and_trace_hashes_counts_identical": true,
+      "count_matrix_FD_bytes": 0,
+      "nonempty_output_FD_rejected": true
+    }
+  ],
+  "mathematical_pivot_selection_and_elimination_source_unchanged": true,
+  "only_counter_writer_and_report_labels_differ": true,
+  "large_output_or_membership_proof_not_claimed": true
+}

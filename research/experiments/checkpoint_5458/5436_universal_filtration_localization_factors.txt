@@ -1,0 +1,29 @@
+ALL_SOURCE_POLYS_READY 77 28.695911770002567
+FACTOR_PROGRESS 0 distinct 2 28.696478455000033
+FACTOR_PROGRESS 20 distinct 11 28.706717303000914
+FACTOR_PROGRESS 40 distinct 15 28.709080786000413
+FACTOR_PROGRESS 60 distinct 24 28.76049829999829
+Traceback (most recent call last):
+  File "/workspace/as4/work/5436_universal_filtration_localization_factors.py", line 30, in <module>
+    keys=sorted(factors,key=lambda k:(sum(factors[k].degrees()),factors[k].degrees(),len(k),k));out={'status':'PASS_EXACT_GENERIC_FILTRATION_LOCALIZATION_FACTORIZATION','count':len(keys),'polynomial_count':len(polys),'factors':keys,'degrees':[list(factors[k].degrees())for k in keys],'all_closed_cover_claimed':False,'seconds':time.monotonic()-st};Path('work/5436_universal_filtration_localization_factors.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2),flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

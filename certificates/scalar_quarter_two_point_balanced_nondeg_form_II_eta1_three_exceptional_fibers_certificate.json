@@ -1,0 +1,61 @@
+{
+  "status": "PASS_COMPLETE_THREE_ORIGINAL_ETA1_EXCEPTIONAL_AS_FIBERS",
+  "scope": "Original second-form P-unit fixed projection y=1 at x=2,-2,-5/2. First two have no S-nonzero candidate; third has exactly one projective candidate, the proved AS family B(-5/2,-3/2). Existing zero-chart theorem excludes all S-zero AS candidates at these nonzero x. Complete AS counts0,0,1 with unique Aut Gm. Other base points/global classification remain open.",
+  "input_sha256": "a8f03a4db4edb0786b3c534de4a39ac986fd022683a66a611ddbf0bacea818c6",
+  "original_kernel_descent_identities": 792,
+  "original_Pfaffians_rebuilt": 495,
+  "globally_valid_cubics_used": 17,
+  "DLC_units_not_assumed": true,
+  "points": [
+    {
+      "x": "2",
+      "y": "1",
+      "necessary_plane_stages": [
+        7,
+        5
+      ],
+      "exact_QQ_membership_identities": 12,
+      "conclusion": "NO_ORIGINAL_P_S_UNIT_CANDIDATE",
+      "AS_isomorphism_classes": 0,
+      "Aut_gr": null
+    },
+    {
+      "x": "-2",
+      "y": "1",
+      "necessary_plane_stages": [
+        6,
+        5
+      ],
+      "exact_QQ_membership_identities": 11,
+      "conclusion": "NO_ORIGINAL_P_S_UNIT_CANDIDATE",
+      "AS_isomorphism_classes": 0,
+      "Aut_gr": null
+    },
+    {
+      "x": "-5/2",
+      "y": "1",
+      "necessary_plane_stages": [
+        3,
+        8
+      ],
+      "exact_QQ_membership_identities": 11,
+      "conclusion": "UNIQUE_ORIGINAL_PROJECTIVE_CANDIDATE_IS_PROVED_B_MINUS5OVER2_MINUS3OVER2",
+      "AS_isomorphism_classes": 1,
+      "Aut_gr": "Gm"
+    }
+  ],
+  "unique_family_canonical_invariants": [
+    "5/3",
+    "-27/8"
+  ],
+  "nonzero_family_delta": "-2592",
+  "zero_chart_AS_excluded_by": "proved global u11zero theorem, since x is nonzero at all three points",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "These are exactly three original projection fibers, not the full eta=1 line or the three entire boundary curves.",
+    "Original general nonzero-chart coverage, independent audit, novelty research and global AS4 classification remain open."
+  ],
+  "seconds": 54.42251910099003
+}

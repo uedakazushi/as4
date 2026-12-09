@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8333_run_verified_compressed_zero_aux_direct_G27.py", line 9, in <module>
+    assert shutil.disk_usage(str(parent_physical.parent)).free+parent_physical.stat().st_size>=cache.PHYSICAL_LIMIT+64*1024**2,'reserve worst compressed child plus snapshot margin'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: reserve worst compressed child plus snapshot margin

@@ -1,0 +1,13 @@
+{
+  "status": "PASS_STRICT_UNIT_ROW_PROJECTION_FULL_PARENT_RAW_BYTE_INVERSE_AND_REAL_SEVEN_LITERAL_ZERO_TARGET_NEGATIVES",
+  "all_nonzero_control_parent_raw_bytes_restored": true,
+  "real_seven_literal_actual_zero_target_plus_one_rejections": 21,
+  "negative_controls": [
+    "forward_missing_trailer_1",
+    "inverse_missing_trailer_1",
+    "forward_missing_trailer_8",
+    "inverse_missing_trailer_8",
+    "inverse_wrong_child_SHA"
+  ],
+  "scope": "Small independent runtime and full RAW byte controls. Actual global row identities and full actual parent RAW/gzip inverse are separate."
+}

@@ -1,0 +1,69 @@
+\section{共通点・共通直線による内在的な三次上界}
+\label{sec:first-I-intrinsic-cubic-point-line}
+
+本節の$Q_0,\ldots,Q_{14}$と$P$は、$A_0=0$後の八座標
+$(m_0,m_1,s_0,\ldots,s_5)$における元必要式と選択三次式である。
+AS代数の点加群やHilbert級数ではなく、候補係数の可換多項式環を扱う。
+
+\begin{theorem}\label{thm:first-I-intrinsic-cubic-bound}
+定理\ref{thm:first-I-projective-uniform-kernel-ranks}の開集合で、
+三既知根の内在的な核に任意の線型座標を入れる。
+全ての$Q_j$と核座標との積の三次係数行列を$C_i$とすると、全閉値で
+\[
+ \operatorname{rank}[C_i\mid P\mid m_1^3]\leq r_i,
+ \qquad (r_1,r_2,r_3)=(9,9,16).                              \tag{IP1}
+\]
+従って$\operatorname{rank}C_i=r_i$なら、その核で$P,m_1^3$は元二次式の生成する
+イデアルに属する。特に、その核に選択$P$可逆の元候補はない。
+これは選択した多項式核表示の正則性を仮定しない。
+\end{theorem}
+
+\begin{proof}
+元の八座標において、次の二列と一点を固定する。
+\[
+\begin{split}
+ Y&=(0,0,4,0,2k,k,k,0)^t,\\
+ Z&=(0,0,0,k,0,0,0,k+1)^t,\\
+ X&=Z-kY=(0,0,-4k,k,-2k^2,-k^2,-k^2,k+1)^t.
+\end{split}                                                       \tag{IP2}
+\]
+全十五の元二次式と$P$について
+\[
+ Q_j(aY+bZ)=0,\qquad P(aY+bZ)=0                            \tag{IP3}
+\]
+を$\mathbb Q[k,\tau,a,b]$の全係数で照合する。
+両標識もこの直線上で零である。
+$Y,Z$の第$3,4$成分によるminorは$4k$なので、$S_{21}$上では常に独立であり、
+$X$の第$4$成分$k$も非零である。
+
+pencilについても、元の全成分から
+\[
+ E(u)Z=kE(u)Y,\qquad E(u)Y=f_3(u)V(k,\tau)                 \tag{IP4}
+\]
+を正確に確認する。従って$X$は全比率の核に入り、$f_3$の根では直線
+$\langle Y,Z\rangle$全体が核に入る。この恒等式は斉次化後も有効である。
+
+三核の次元は全閉値で$3,3,4$である。
+最初の二核内の三次斉次式は、それぞれ非零点$X$への評価により一次元の像を持つ。
+第三核の三次斉次式を二次元線型部分空間$\langle Y,Z\rangle$へ制限した像は四次元である。
+線型部分空間への多項式制限は全射なので、消える三次式の空間次元は
+\[
+ \binom{5}{3}-1=9,\quad \binom{5}{3}-1=9,
+ \quad \binom{6}{3}-\binom{4}{3}=16.
+\]
+元二次式の一次倍、$P$、$m_1^3$は全て当該点または直線上で消えるため、式(IP1)を得る。
+元の三次積がこの上界に達すれば、追加した二列もそのspanに属する。
+従って全二次式の共通零では$P=0$となり、選択$P$可逆条件と矛盾する。
+\end{proof}
+
+\paragraph{閉係数体での検査方法。}
+一つの既約係数体$K=\mathbb Q[\alpha]/(g)$で、$\tau=A(\alpha)/B(\alpha)$とする。
+実際のpencil minorを一つ選び、Cramer公式で核座標を定義する。
+その分母と三次の$r_i$次minorが$K$で非零なら、全ての埋込みで上述の結論が成り立つ。
+非零性の証拠には、$g$の最高次係数と全実分母が可逆な素数還元における非零行列式を使える。
+もしその体の元が標数零で零なら、同じ局所化の還元も零になるからである。
+有限体から階数上界や零恒等式を推測しているわけではない。
+
+検証器\path{code/verify_first_I_intrinsic_cubic_bound.py}は式(IP3)、(IP4)を
+全係数で再乗算する。固定証明書は\path{certificates/first_I_intrinsic_cubic_bound.json.gz}。
+全閉下界は別の義務であり、本節だけで反射二曲線全体や全AS4を分類したとはしない。

@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Any five independent quadrics of height4 in four variables have at most two linear syzygies; scalar +/-i c1 symmetric projections therefore have height2 or3.",
+  "universal_rank_one_pairing_identity": {
+    "generic_quadrics": [
+      "c0*x0**2 + c1*x0*x1 + c2*x0*x2 + c3*x0*x3 + c4*x1**2 + c5*x1*x2 + c6*x1*x3 + c7*x2**2 + c8*x2*x3 + c9*x3**2",
+      "c10*x0**2 + c11*x0*x1 + c12*x0*x2 + c13*x0*x3 + c14*x1**2 + c15*x1*x2 + c16*x1*x3 + c17*x2**2 + c18*x2*x3 + c19*x3**2",
+      "c20*x0**2 + c21*x0*x1 + c22*x0*x2 + c23*x0*x3 + c24*x1**2 + c25*x1*x2 + c26*x1*x3 + c27*x2**2 + c28*x2*x3 + c29*x3**2",
+      "c30*x0**2 + c31*x0*x1 + c32*x0*x2 + c33*x0*x3 + c34*x1**2 + c35*x1*x2 + c36*x1*x3 + c37*x2**2 + c38*x2*x3 + c39*x3**2"
+    ],
+    "contracted_values": [
+      "c0*z0**2 + c1*z0*z1 + c2*z0*z2 + c3*z0*z3 + c4*z1**2 + c5*z1*z2 + c6*z1*z3 + c7*z2**2 + c8*z2*z3 + c9*z3**2",
+      "c10*z0**2 + c11*z0*z1 + c12*z0*z2 + c13*z0*z3 + c14*z1**2 + c15*z1*z2 + c16*z1*z3 + c17*z2**2 + c18*z2*z3 + c19*z3**2",
+      "c20*z0**2 + c21*z0*z1 + c22*z0*z2 + c23*z0*z3 + c24*z1**2 + c25*z1*z2 + c26*z1*z3 + c27*z2**2 + c28*z2*z3 + c29*z3**2",
+      "c30*z0**2 + c31*z0*z1 + c32*z0*z2 + c33*z0*z3 + c34*z1**2 + c35*z1*z2 + c36*z1*z3 + c37*z2**2 + c38*z2*z3 + c39*z3**2"
+    ],
+    "all_rank_one2minors_zero": true
+  },
+  "Artin_quadratic_CI_hilbert": [
+    1,
+    4,
+    6,
+    4,
+    1
+  ],
+  "all_dimension_cases": [
+    {
+      "SS_rank": 2,
+      "remaining_m_under_height4": [],
+      "contradiction": "radical dimension3 forces m>=3, contradicting syzygy dimension<=2"
+    },
+    {
+      "SS_rank": 4,
+      "remaining_m_under_height4": [
+        2
+      ],
+      "contradiction": "rank4 image lies in W*V with dimW2; one extra quadric gives ideal height<=3"
+    }
+  ],
+  "limitations": [
+    "The Artin complete-intersection perfect-pairing and syzygy-identification arguments are proved in the manuscript; this finite identity check is not an independent proof audit.",
+    "Height3 is not excluded: a finite projective base scheme remains possible. Height2 and height3 coefficient classifications, c0, other global strata and novelty remain open."
+  ]
+}

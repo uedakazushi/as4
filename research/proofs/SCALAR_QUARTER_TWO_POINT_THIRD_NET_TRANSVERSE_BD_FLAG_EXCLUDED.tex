@@ -1,0 +1,233 @@
+\clearpage
+\section{第三平面型の $\langle ab,ad\rangle$ 横断旗の全排除}
+\label{sec:scalar-quarter-two-point-third-net-transverse-bd-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-transverse-bd-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が正確に二点、
+平面 $a=0$ への制限が $N_3=\langle bc,cd,d^2\rangle$、
+かつ $U\cap aV=\langle ab,ad\rangle$ となる対象は存在しない。
+全グラフ係数と全退化境界を含む。
+\end{theorem}
+\begin{proof}[全グラフの十三族への帰着]
+全グラフは
+\[
+ V_b(t,u,v,w,x,y)=\langle ab,ad,bc+ta^2+uac,cd+va^2+wac,d^2+xa^2+yac\rangle.
+ \tag{Q3BD1}
+\]
+平面外では $a=1,b=d=0$ なので、追加点の存在は
+$t+uc=v+wc=x+yc=0$ となる $c$ の存在と同値である。
+これを有限二点支持の仮定で除く。
+$b\mapsto b+Xd,c\mapsto c+La$ は
+\[
+ (t,u,v,w,x,y)\mapsto(t+uL-Xv-XwL,u-Xw,v+wL,w,x+yL,y)
+ \tag{Q3BD2}
+\]
+と作用する。関係基底変換の行列式は一である。
+$a\mapsto\alpha a,b\mapsto\beta b,c\mapsto\gamma c$ は
+\[
+ (t,u,v,w,x,y)\mapsto
+ \left(\frac{\alpha^2t}{\beta\gamma},\frac{\alpha u}{\beta},
+ \frac{\alpha^2v}{\gamma},\alpha w,\alpha^2x,\alpha\gamma y\right).
+ \tag{Q3BD3}
+\]
+
+$w\ne0$ なら $X=u/w,L=-v/w$ で $u=v=0$ とし、$\alpha=1/w$ により $w=1$ とする。
+残る $\beta,\gamma$ で $t,y$ の各非零値を一にできる。
+従って
+\[
+\begin{array}{ll}
+ A_x=V_b(1,0,0,1,x,1),&B_x=V_b(1,0,0,1,x,0),\\
+ C_x=V_b(0,0,0,1,x,1),&D_x=V_b(0,0,0,1,x,0)
+\end{array}\tag{Q3BD4}
+\]
+で覆われる。$C_x,D_x$ では二点支持より $x\ne0$ が必要である。
+$B_1,D_1$ は後述の平面変更で排除する。
+
+$w=0,y\ne0$ では $L$ で $x=0$ とできる。
+$v\ne0$ なら $X$ で $t=0$ とし、$\alpha^3vy=1,\gamma=\alpha^2v$ により $v=y=1$ とする。
+$\beta$ により $u$ の非零値を一にできる。
+$v=0$ なら二点支持より $t\ne0$ である。
+$u=0$ は $\alpha=1,\gamma=1/y,\beta=ty$ とし、
+$u\ne0$ は $\alpha^2=u/(yt),\beta=\alpha u,\gamma=1/(\alpha y)$ とする。
+従って
+\[
+ E_j=V_b(0,j,1,0,0,1),\qquad F_j=V_b(1,j,0,0,0,1),\qquad j=0,1
+ \tag{Q3BD5}
+\]
+に帰着する。
+
+$w=y=0,x=0$ は後述の平面変更で排除する。
+$x\ne0$ では $\alpha^2x=1$ とする。
+$u\ne0$ なら $L=-t/u$ として $t=0$ にし、$\beta=\alpha u$ で $u=1$ とする。
+$\gamma$ により $v$ の非零値を一にできる。
+$u=0,v\ne0$ なら $X=t/v$ として $t=0$ にし、$v=1$ とできる。
+$u=v=0$ なら残る倍率で $t$ の非零値を一にできる。
+従って残る五模型は
+\[
+ \begin{aligned}
+ G_j&=V_b(0,1,j,0,1,0)\quad(j=0,1),\\
+ J&=V_b(0,0,1,0,1,0),\quad K=V_b(0,0,0,0,1,0),\quad
+ L_0=V_b(1,0,0,0,1,0).
+ \end{aligned}\tag{Q3BD6}
+\]
+全倍率は非零であり、必要な根は代数閉体に存在する。
+\end{proof}
+
+\begin{proof}[全核と簡単な八族]
+全十一方向の巡回制約 $M$ と完全核 $N$ について
+\[
+\begin{array}{c|r|l|l|r}
+ \text{族}&\dim\ker M&\det N_*&\det M_*&\text{非零八次 Pfaffian 数}\\\hline
+ A_x&4&-2&-4i&62\\
+ B_x\ (x\ne1)&7&-32(x-1)^4&-(x-1)^2/4&161\\
+ C_x\ (x\ne0)&5&2&(1+i)x^3/2&\text{不要}\\
+ D_x\ (x(x-1)\ne0)&7&-4(x-1)&ix^3(x-1)/16&160\\
+ E_0&5&2&-(1+i)/2&\text{不要}\\
+ E_1&4&4&8i&51\\
+ F_0,F_1&5&2&(-1+i)/2&\text{不要}\\
+ G_0&7&4&1/8&152\\
+ G_1&7&4&-1/8&159\\
+ J&7&2&i/16&148\\
+ K&7&1&i/16&\text{不要}\\
+ L_0&7&4&i/8&148
+\end{array}\tag{Q3BD7}
+\]
+を検証する。全て $MN^{\mathsf T}=0$ を満たし、表示した範囲で両小行列式は非零である。
+$C_x,E_0,F_0,F_1,K$ では必要な六三次式 $H_j$ が恒等的に零となる。
+$A_x,E_1,G_1$ では全ての $H_j^2$ が八次 Pfaffian イデアル $I$ に属する。
+これで八族が排除される。
+他の五族では定数可逆な係数変換で実係数の位相補正済み核係数
+$\xi_0,\ldots,\xi_6$ を取り、以降の添字を零始まりとする。
+\end{proof}
+
+\begin{proof}[五族を覆う所属恒等式]
+各族で次の集合 $\mathcal J$ 以外の $H_j$ は二乗が $I$ に属する。
+さらに、表示した全ての $g$ と $j\in\mathcal J$ に対して $(\Delta gH_j)^2\in I$ を検証する。
+\[
+\begin{array}{c|c|c}
+ \text{族}&\mathcal J&\Delta\\\hline
+ B_x&\{2,3\}&x-1\\
+ D_x&\{0,1,3,5\}&x(x-1)\\
+ G_0&\{2,5\}&1\\
+ J&\{0,2\}&1\\
+ L_0&\{0,2,5\}&1
+\end{array}\tag{Q3BD8}
+\]
+各族の $g$ の集合は以下である。
+\[
+\begin{aligned}
+ B_x:;&x+1,\ \xi_0+\xi_6,\ \xi_1,\xi_2,\xi_3,\xi_4,\xi_5;\\
+ D_x:;&\xi_3,\ \xi_2+\xi_6,\ \xi_0\xi_6,\ \xi_4\xi_6,
+ \ (x+1)\xi_6,\ (x-1)\xi_1\xi_4+\xi_0\xi_5;\\
+ G_0:;&\xi_6,\ \xi_2,\ \xi_1+\xi_3,\ \xi_3^2+\xi_0\xi_5;\\
+ J:;&\xi_6,\ \xi_4,\ \xi_2,\ \xi_3^2+\xi_1\xi_5;\\
+ L_0:;&\xi_2,\ \xi_4\xi_6,\ \xi_1^2+\xi_3^2-\xi_4\xi_5+2\xi_0\xi_6.
+\end{aligned}\tag{Q3BD9}
+\]
+$\Delta\ne0$ は全核の範囲に含まれている。
+従って必要な $H\ne0$ は、該当する行の全ての $g=0$ を強制する。
+この被覆は素成分分解を前提にしない。
+検証器では一部にさらに強い一次冪の所属を用い、全体で98個の恒等式を確認する。
+\end{proof}
+
+\begin{proof}[$B_x,D_x$ の成長障害]
+$B_x$ では (Q3BD9) により $x=-1$、$\xi_1=\cdots=\xi_5=0$、$\xi_0=-\xi_6$ となる。
+このとき $H_2=H_3=4\xi_6^3$ なので $\xi_6=1$ と正規化できる。
+唯一の候補の Hilbert 関数は $1,4,10,22$ であり、$A_3$ の必要次元20に反する。
+
+$D_x$ ではまず $\xi_6=0$ とする。
+この場合 $\xi_2=\xi_3=0$ であり、
+\[
+ H=(4\xi_0\xi_1\xi_4,-\xi_0\xi_4\xi_5,0,0,0,4\xi_0\xi_4\xi_5).
+ \tag{Q3BD10}
+\]
+従って $\xi_0\ne0$ なので $\xi_0=1$ とでき、
+$\xi_5=-(x-1)\xi_1\xi_4$ が従う。
+自由係数 $(x,\xi_1,\xi_4)$ を持つ全多項式関係族の一般 Hilbert 関数は
+$1,4,10,20,35,58$ である。全特殊値で $\dim A_5\ge58>56$ となる。
+$\xi_6\ne0$ なら (Q3BD9) から $x=-1,\xi_0=\xi_3=\xi_4=0,\xi_2=-\xi_6$ となる。
+$H_3=4\xi_6^3$ なので $\xi_6=1$ とし、自由係数 $(\xi_1,\xi_5)$ の全関係族を得る。
+その一般 Hilbert 関数は $1,4,10,22$ であり、全特殊値で $\dim A_3\ge22>20$ となる。
+\end{proof}
+
+\begin{proof}[$G_0,J$ の成長障害]
+$G_0$ では $\xi_6=\xi_2=0,\xi_1=-\xi_3$ であり、
+\[
+ H=(0,0,-4\xi_0\xi_3^2,0,0,-4\xi_0\xi_3\xi_5).
+ \tag{Q3BD11}
+\]
+従って $\xi_0\ne0$ とし $\xi_0=1$ に正規化できる。
+残る二次条件は $\xi_5=-\xi_3^2$ である。
+自由係数 $(\xi_3,\xi_4)$ の全多項式関係族の一般 Hilbert 関数は
+$1,4,10,21$ なので、全特殊値で $\dim A_3\ge21>20$ となる。
+
+$J$ では $\xi_6=\xi_4=\xi_2=0$ であり、
+\[
+ H=(-4\xi_1\xi_3\xi_5,0,4\xi_3^2\xi_5,0,0,0),\qquad
+ \xi_3^2+\xi_1\xi_5=0.
+ \tag{Q3BD12}
+\]
+$\xi_1=0$ なら二次条件から $\xi_3=0$ となり $H=0$ なので、$\xi_1=1$ と正規化できる。
+$\xi_5=-\xi_3^2$ を代入した自由係数 $(\xi_0,\xi_3)$ の族も一般 Hilbert 関数が
+$1,4,10,21$ であり、全特殊値で排除される。
+\end{proof}
+
+\begin{proof}[$L_0$ の二つの二次錐]
+(Q3BD9) より $\xi_2=0,\xi_4\xi_6=0$ であり、残る二次条件は
+\[
+ \xi_1^2+\xi_3^2-\xi_4\xi_5+2\xi_0\xi_6=0.
+ \tag{Q3BD13}
+\]
+従って全候補は二つの錐
+\[
+ \begin{array}{ll}
+ \mathcal C_A:&\xi_2=\xi_6=0,\quad \xi_1^2+\xi_3^2-\xi_4\xi_5=0,\\
+ \mathcal C_B:&\xi_2=\xi_4=0,\quad \xi_1^2+\xi_3^2+2\xi_0\xi_6=0
+ \end{array}\tag{Q3BD14}
+\]
+に含まれる。両二次形式の階数は四であり、標数零では既約である。
+実際、二つの一次式の積なら対応する対称行列の階数は高々二である。
+従って $\xi_4\ne0$ は $\mathcal C_A$ の稠密開部分、$\xi_0\ne0$ は $\mathcal C_B$ の稠密開部分を与える。
+
+全核係数の同時定数倍は実関係行列を同じ倍にするだけなので、前者は $\xi_4=1$、後者は $\xi_0=1$ と正規化できる。
+それぞれ
+\[
+ \xi_5=\xi_1^2+\xi_3^2,\qquad
+ \xi_6=-(\xi_1^2+\xi_3^2)/2
+ \tag{Q3BD15}
+\]
+と消去した三係数の多項式族について、一般 Hilbert 関数はともに
+$1,4,10,20,42$ である。
+従って稠密開部分で次数四の関係行列の階数には対応する上界がある。
+この階数上界は小行列式の消滅で定まる閉条件なので、錐全体へ延長する。
+両方の全点で $\dim A_4\ge42>35$ であり、$L_0$ も排除される。
+全て元の全十一多項式関係列を用い、分母を持つ簡約基底の特殊化はしていない。
+\end{proof}
+
+\begin{proof}[残る核境界の平面変更]
+$B_1,D_1$ は同時に $V_b(t,0,0,1,1,0)$ と書ける。
+$a_{\mathrm{old}}=(a+d)/2,d_{\mathrm{old}}=(a-d)/2,b_{\mathrm{old}}=c,c_{\mathrm{old}}=b$ により
+\[
+ U=\langle a^2,ab,bc+(t/2)ad,cd+ac,d^2\rangle
+ \tag{Q3BD16}
+\]
+となり、定理\ref{thm:scalar-quarter-two-point-third-net-ab-square-flag-excluded}で全排除される。
+
+$w=y=x=0$ では $a_{\mathrm{old}}=d,d_{\mathrm{old}}=a,
+ b_{\mathrm{old}}=c-ud,c_{\mathrm{old}}=b$ により
+\[
+ U=\langle cd-ud^2,ad,bc+td^2,ab+vd^2,a^2\rangle.
+ \tag{Q3BD17}
+\]
+$v\ne0$ では新平面への制限は $N_3$、交差は $\langle a^2,ad\rangle$ なので
+定理\ref{thm:scalar-quarter-two-point-third-net-ad-square-flag-excluded}で排除される。
+$v=0$ では平面制限が二次元、交差が三次元となり、
+定理\ref{thm:scalar-quarter-two-point-plane-pencil-excluded}を適用する。
+これで全境界を覆った。係数共役で $-iI$ も同様である。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_}\\
+\texttt{transverse\_bd\_flag\_excluded.py}。\par
+十三完全核、98所属恒等式、二次錐の既約性と七つの Hilbert 下界、
+全正規化と平面変更を確認する。係数証明書は gzip 圧縮した JSON として保存し、解凍後に厳密演算で検証する。
+独立監査、新規性調査、残る三平方非包含旗と全体分類は未完了である。

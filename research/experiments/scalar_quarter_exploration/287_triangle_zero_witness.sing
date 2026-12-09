@@ -1,0 +1,8 @@
+< "work/286_triangle_data.sing";
+option(redSB);option(redTail);
+ideal T=H[6]^2;
+matrix W=lift(I,T);
+int aa;string ss;
+for(aa=1;aa<=nrows(W);aa++){ss=string(aa)+"|"+string(W[aa,1]);write("work/287_triangle_zero_witness_rows.txt",ss);}
+print(matrix(I)*W-matrix(T));
+quit;

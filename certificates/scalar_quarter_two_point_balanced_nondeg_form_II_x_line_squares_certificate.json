@@ -1,0 +1,37 @@
+{
+  "status": "PASS_ALL_CLOSED_FORM_II_X_LINE_TWO_SQUARE_NECESSITIES",
+  "scope": "Q=b\u00b2+bc+za\u00b2 for EVERY closed z. On the original P-unit rank6 cyclic locus, original compact coordinates u6=u11=0. No complete x-line or AS classification.",
+  "input_sha256": "bfb6c4b71496234bc085321d20592d384950e52bb8ddab9cedc4db5ce503583c",
+  "uniform_full_constraint_rank": 54,
+  "uniform_kernel_dimension": 12,
+  "polynomial_change_determinant": "1",
+  "original_compact_coordinates_unchanged": [
+    6,
+    11
+  ],
+  "identities": [
+    "P*v6\u00b2 = sum QQconstant*originalPf8*v_j*z^k",
+    "P*v11\u00b2 = sum QQconstant*originalPf8*v_j*z^k"
+  ],
+  "source_parameter_powers": [
+    0,
+    1,
+    2
+  ],
+  "nonzero_witness_terms": [
+    2214,
+    1513
+  ],
+  "inverted_parameters": [],
+  "CAS_required_for_this_replay": false,
+  "finite_field_arithmetic_required_for_this_replay": false,
+  "opposite_scalar_Nakayama_sign": "Gaussian conjugation of the full rational identities",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Only two necessary equations; remaining ten coordinates unresolved.",
+    "Global classification and independent mathematical audit remain open."
+  ],
+  "elapsed_seconds": 3.7452930050000077
+}

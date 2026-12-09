@@ -1,0 +1,19 @@
+{
+  "status": "PASS_OLD_AND_TWO_SIDED_INTEGER_CLEARED_ALL22_RELATIONS_ACTUAL_EIGHT_SOURCE_FRAME_IDENTICAL176_ZZ_STRICT_PARENT_RAW",
+  "runs": [
+    {
+      "method": "old",
+      "seconds": 12.769571115000872,
+      "all_actual_ZZ": 176,
+      "full_source_frame_raw_sha256": "9cacfb1292c717a47170ebaf052807df2714f47137469976f2d32c66ff3c0dea"
+    },
+    {
+      "method": "two_sided",
+      "seconds": 10.26578145599342,
+      "all_actual_ZZ": 176,
+      "full_source_frame_raw_sha256": "9cacfb1292c717a47170ebaf052807df2714f47137469976f2d32c66ff3c0dea"
+    }
+  ],
+  "new_over_old_seconds": 0.8039253130384183,
+  "scope": "Complete actual eight-source subset only. The new engine has not been run on all634source+3target values. The old full global22 verification continues independently."
+}

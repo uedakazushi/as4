@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6213_tau2_fixed_six_candidate_RUR.py", line 64, in <module>
+    IG,irec,idiv,imons=gb([project(q,0)for q in Q],'infinity')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/6213_tau2_fixed_six_candidate_RUR.py", line 61, in gb
+    assert len(basis)<80,('QUOTIENT_NOT_FINITE',label)
+           ^^^^^^^^^^^^^
+AssertionError: ('QUOTIENT_NOT_FINITE', 'infinity')

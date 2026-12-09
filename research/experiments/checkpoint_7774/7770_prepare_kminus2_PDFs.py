@@ -1,0 +1,8 @@
+from pathlib import Path
+old='research/proofs/SCALAR_QUARTER_TWO_POINT_BALANCED_NONDEG_FORM_I_DOUBLE_CUBIC_KFIVE_ALL_CLOSED_AS_EXCLUSION';new=old.replace('KFIVE','KMINUS2');s=Path(old+'.tex').read_text();s=s.replace('\\kappa=5,1/5','\\kappa=-2,-1/2').replace('\\{5,1/5\\}','\\{-2,-1/2\\}').replace('double-kfive','double-kminus2').replace('QBDK5','QBDKM2').replace('$\\kappa-5$ と $5\\kappa-1$','$\\kappa+2$ と $2\\kappa+1$').replace('$\\kappa=5$','$\\kappa=-2$').replace('$\\kappa=1/5$','$\\kappa=-1/2$').replace('2307、2306、2301','2048、2041、2045').replace('定数4000','定数$-256$').replace('$5w_i$','$-2w_i$').replace('903、904、902','491、491、491').replace('11393952','8070708').replace('$(60,60,120)$','$(-24,-24,-48)$').replace('$5v_i$','$-2v_i$')
+s=s.replace('三条件 $L=0$、追加三条件 $B=0$、固定六表示への包含は仮定しない。','三条件 $L=0$、追加三条件 $B=0$、固定六表示への包含は仮定しない。\n$x=0$ または $y=0$ を含み、$x,y,\\kappa+2,2\\kappa+1$ を割らず扱う。')
+s=s.replace('未知の因子で割らず、有限体での行削除の正当性を仮定しない。','発見用計算では列の共通因子から計203冪の既知因子 $\\tau$ を除いたが、\nその尺度を全て戻してから元の整数源を直接検査する。\n未知の因子で割らず、有限体での行削除の正当性を仮定しない。')
+Path(new+'.tex').write_text(s)
+s=Path('work/7753_fixed_kappa5_original_AS_exclusion.tex').read_text().replace('係数行射影と固定二重根係数の全閉排除','係数行射影と固定二重根係数の例外値排除').replace('末尾の定理で元の第一形式の固定係数 $\\kappa=5,1/5$ の選択チャートを排除する。','末尾の二定理で元の第一形式の固定係数 $\\kappa=5,1/5,-2,-1/2$ の選択チャートを排除する。');s=s.replace('\\end{document}','\\clearpage\n\\input{'+new+'}\n\\end{document}');Path('work/7770_fixed_kappa_minus2_original_AS_exclusion.tex').write_text(s)
+p=Path('as4_plan_ja_20261024_v1.tex');s=p.read_text().replace('\\end{document}','\\clearpage\n\\input{'+new+'}\n\\end{document}');p.write_text(s)
+print('KMINUS2_PROOF_AND_PDF_SOURCES_PREPARED')

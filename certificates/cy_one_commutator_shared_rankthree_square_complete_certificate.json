@@ -1,0 +1,459 @@
+{
+  "status": "PASS",
+  "scope": "Complete S3_d2_b2_c2: three continuous regular families, no isolated components.",
+  "projection": [
+    "a^2",
+    "a*b",
+    "a*c",
+    "b*c",
+    "d^2+b^2+c^2"
+  ],
+  "mixed_matrix": "Matrix([[x0, x1, x2, x4/2 - x6/2, x5/2, x8/2], [x3, x4, x5, -x9, 2*x13, x11], [x6, x7, x8, x10, x11, 2*x13], [x9, x10, x11, x12, 2*x15, 2*x14], [0, 0, x13, 0, x14, x15]])",
+  "candidate_audits": [
+    {
+      "chart": "kappa nonzero and kappa^2!=1",
+      "fixed_pivot_schur": "Matrix([[-4*x0*x9 + 4*x3*x6, -2*x0*x10 - 2*x1*x9 + 2*x3*x7 + 2*x4*x6 + 1/8, -2*x2*x9 + 2*x3*x8 + 2*x5*x6, -2*x0*x12 + 2*x10*x3 - x4*x9 - x6*x9, -g*kappa + 4*kappa**2*x0 + kappa*x8*x9 - 4*x0 - x5*x9], [-2*x0*x10 - 2*x1*x9 + 2*x3*x7 + 2*x4*x6 + 1/8, -4*x1*x10 + 4*x4*x7, -2*x10*x2 + 2*x4*x8 + 2*x5*x7, -2*x1*x12 + x10*x4 + x10*x6 - 2*x7*x9, -g + 4*kappa**2*x1 + kappa*x10*x8 - 4*x1 - x10*x5], [-2*x2*x9 + 2*x3*x8 + 2*x5*x6, -2*x10*x2 + 2*x4*x8 + 2*x5*x7, 4*x5*x8, g + 2*x10*x5 - 2*x12*x2 - 2*x8*x9, 4*kappa**2*x2 - 4*x2], [-2*x0*x12 + 2*x10*x3 - x4*x9 - x6*x9, -2*x1*x12 + x10*x4 + x10*x6 - 2*x7*x9, g + 2*x10*x5 - 2*x12*x2 - 2*x8*x9, -4*x10*x9 - 2*x12*x4 + 2*x12*x6, 2*kappa**2*x4 - 2*kappa**2*x6 + kappa*x12*x8 - x12*x5 - 2*x4 + 2*x6], [-g*kappa + 4*kappa**2*x0 + kappa*x8*x9 - 4*x0 - x5*x9, -g + 4*kappa**2*x1 + kappa*x10*x8 - 4*x1 - x10*x5, 4*kappa**2*x2 - 4*x2, 2*kappa**2*x4 - 2*kappa**2*x6 + kappa*x12*x8 - x12*x5 - 2*x4 + 2*x6, -4*kappa**3*x8 + 4*kappa**2*x5 + 4*kappa*x8 - 4*x5]])",
+      "elementary_reduction": "x2=0; x5=kappa*x8; x5*x8=0 imply x5=x8=0; then gamma=x0=x1=0,x4=x6=h. The nonzero constant equation forces x9=x10=0 in both h=0 and h!=0 branches. No other parameter is divided."
+    }
+  ],
+  "exceptional_ratios": {
+    "ad": "No candidate: 8*x11=0 and 2*x11^2+8=0.",
+    "kappa=+/-1": "All nonregular: actual commutator of d and b+/-c together with d^2+(b+/-c)^2 yields a rank-one two-cycle."
+  },
+  "discarded_nonzero_volume": {
+    "name": "zero_ratio_nonzero_volume",
+    "values": {
+      "x0": "0",
+      "x1": "-g/4",
+      "x2": "0",
+      "x3": "0",
+      "x4": "0",
+      "x5": "0",
+      "x6": "0",
+      "x7": "-g**2*z",
+      "x8": "-2*g**2",
+      "x9": "-1/(4*g)",
+      "x10": "0",
+      "x11": "0",
+      "x12": "z",
+      "x13": "0",
+      "x14": "0",
+      "x15": "1"
+    },
+    "field_variables": [
+      "g",
+      "z"
+    ],
+    "dimensions": [
+      1,
+      4,
+      10,
+      21
+    ],
+    "steps": [
+      {
+        "degree": 2,
+        "shape": [
+          6,
+          16
+        ],
+        "rank": 6,
+        "dimension": 10,
+        "free_columns": [
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "degree": 3,
+        "shape": [
+          24,
+          40
+        ],
+        "rank": 19,
+        "dimension": 21,
+        "free_columns": [
+          6,
+          7,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          17,
+          19,
+          21,
+          28,
+          29,
+          30,
+          31,
+          33,
+          34,
+          36,
+          37,
+          38,
+          39
+        ]
+      }
+    ],
+    "uniformity": "All larger minors of the original degree relation matrix vanish identically, so every allowed specialization has dimension at least the displayed final value."
+  },
+  "regular_normal_form": {
+    "x0": "0",
+    "x1": "0",
+    "x2": "0",
+    "x3": "L",
+    "x4": "h",
+    "x5": "0",
+    "x6": "h",
+    "x7": "V",
+    "x8": "0",
+    "x9": "0",
+    "x10": "0",
+    "x11": "0",
+    "x12": "z",
+    "x13": "0",
+    "x14": "kappa",
+    "x15": "1",
+    "g": "0"
+  },
+  "parameter_conditions": "kappa!=+/-1; h*L=h*V=0; L*V+h^2=-1/16; z arbitrary.",
+  "regularity_certificates": [
+    {
+      "kappa": "arbitrary except +/-1",
+      "case": "hyperbolic",
+      "rank_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "unit_minor": "1/2"
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "unit_minor": "1/2"
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3
+          ],
+          "columns": [
+            0,
+            4,
+            5
+          ],
+          "unit_minor": "-4*(kappa - 1)*(kappa + 1)"
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3
+          ],
+          "columns": [
+            0,
+            4,
+            5
+          ],
+          "unit_minor": "-4*(kappa - 1)*(kappa + 1)"
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "unit_minor": "-1/2"
+        }
+      ],
+      "Frobenius_middle_determinant": "-1/16",
+      "degree1_flattening_minor": "-1/64",
+      "filtration": "0,aE,dE,(a,d)E,all hyperplanes containing(a,d),E+",
+      "principal_annihilators": "ann_right(a)=dE, ann_right(d)=aE",
+      "plane_colon": "(dE:a)=(a,d)E",
+      "missing_relation": "(bc+cb)/2; both radicals are(a,d)",
+      "higher_ranks": "Frobenius duality and degreewise dimension comparison certify every colon equality before quadraticity is assumed."
+    },
+    {
+      "kappa": "arbitrary except +/-1",
+      "case": "1",
+      "rank_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "unit_minor": "-I/2"
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "unit_minor": "I/2"
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3
+          ],
+          "columns": [
+            0,
+            4,
+            5
+          ],
+          "unit_minor": "-4*(kappa - 1)*(kappa + 1)"
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3
+          ],
+          "columns": [
+            0,
+            4,
+            5
+          ],
+          "unit_minor": "-4*(kappa - 1)*(kappa + 1)"
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "unit_minor": "I/2"
+        }
+      ],
+      "Frobenius_middle_determinant": "-1/16",
+      "degree1_flattening_minor": "-1/64",
+      "filtration": "0,aE,dE,(a,d)E,all hyperplanes containing(a,d),E+",
+      "principal_annihilators": "ann_right(a)=dE, ann_right(d)=aE",
+      "plane_colon": "(dE:a)=(a,d)E",
+      "missing_relation": "(bc+cb)/2; both radicals are(a,d)",
+      "higher_ranks": "Frobenius duality and degreewise dimension comparison certify every colon equality before quadraticity is assumed."
+    },
+    {
+      "kappa": "arbitrary except +/-1",
+      "case": "-1",
+      "rank_minors": [
+        {
+          "rows": [
+            0,
+            1,
+            2
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "unit_minor": "I/2"
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2
+          ],
+          "columns": [
+            0,
+            1,
+            2
+          ],
+          "unit_minor": "-I/2"
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3
+          ],
+          "columns": [
+            0,
+            4,
+            5
+          ],
+          "unit_minor": "-4*(kappa - 1)*(kappa + 1)"
+        },
+        {
+          "rows": [
+            1,
+            2,
+            3
+          ],
+          "columns": [
+            0,
+            4,
+            5
+          ],
+          "unit_minor": "-4*(kappa - 1)*(kappa + 1)"
+        },
+        {
+          "rows": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "columns": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "unit_minor": "-I/2"
+        }
+      ],
+      "Frobenius_middle_determinant": "-1/16",
+      "degree1_flattening_minor": "-1/64",
+      "filtration": "0,aE,dE,(a,d)E,all hyperplanes containing(a,d),E+",
+      "principal_annihilators": "ann_right(a)=dE, ann_right(d)=aE",
+      "plane_colon": "(dE:a)=(a,d)E",
+      "missing_relation": "(bc+cb)/2; both radicals are(a,d)",
+      "higher_ranks": "Frobenius duality and degreewise dimension comparison certify every colon equality before quadraticity is assumed."
+    }
+  ],
+  "full_residual_actions": [
+    {
+      "type": "diagonal",
+      "zeta": "1",
+      "epsilon": 1,
+      "matrix": "Matrix([[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]])",
+      "top_multiplier": "1"
+    },
+    {
+      "type": "diagonal",
+      "zeta": "-1",
+      "epsilon": 1,
+      "matrix": "Matrix([[-1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]])",
+      "top_multiplier": "1"
+    },
+    {
+      "type": "diagonal",
+      "zeta": "I",
+      "epsilon": 1,
+      "matrix": "Matrix([[I, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, -1]])",
+      "top_multiplier": "-1"
+    },
+    {
+      "type": "diagonal",
+      "zeta": "-I",
+      "epsilon": 1,
+      "matrix": "Matrix([[-I, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, -1]])",
+      "top_multiplier": "-1"
+    },
+    {
+      "type": "diagonal",
+      "zeta": "1",
+      "epsilon": -1,
+      "matrix": "Matrix([[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, -1, 0], [0, 0, 0, 1]])",
+      "top_multiplier": "-1"
+    },
+    {
+      "type": "diagonal",
+      "zeta": "-1",
+      "epsilon": -1,
+      "matrix": "Matrix([[-1, 0, 0, 0], [0, 1, 0, 0], [0, 0, -1, 0], [0, 0, 0, 1]])",
+      "top_multiplier": "-1"
+    },
+    {
+      "type": "diagonal",
+      "zeta": "I",
+      "epsilon": -1,
+      "matrix": "Matrix([[I, 0, 0, 0], [0, 1, 0, 0], [0, 0, -1, 0], [0, 0, 0, -1]])",
+      "top_multiplier": "1"
+    },
+    {
+      "type": "diagonal",
+      "zeta": "-I",
+      "epsilon": -1,
+      "matrix": "Matrix([[-I, 0, 0, 0], [0, 1, 0, 0], [0, 0, -1, 0], [0, 0, 0, -1]])",
+      "top_multiplier": "1"
+    },
+    {
+      "type": "interchange",
+      "domain": "kappa=w^2!=0",
+      "matrix": "Matrix([[w, 0, 0, 0], [0, 0, 1, 0], [0, 1, 0, 0], [0, 0, 0, 1]])",
+      "action": "(kappa,L,V,h,z)->(1/kappa,V,L,h,-z/kappa)",
+      "top_multiplier": "kappa"
+    }
+  ],
+  "orbit_completeness": "Every full marked stabilizer is diagonal-with-a-shears or its b/c interchange. After commutator normalization, x11=0 and kappa^2!=1 force both shears to vanish. The listed eight diagonal actions and, when kappa!=0, their composites with interchange exhaust all ordinary isomorphisms.",
+  "families": [
+    "h=0,L!=0,V=-1/(16L)",
+    "h=i/4,L=V=0",
+    "h=-i/4,L=V=0"
+  ],
+  "automorphisms": {
+    "default": "Gm x C2 if z!=0; Gm x C4 if z=0",
+    "kappa0_h_nonzero": "Gm x C4 if z!=0; Gm x C4 x C2 if z=0",
+    "kappa_squared_minus1_z0_L_equals_minusV": "Gm x C8; this means h!=0 or h=0,L^2=1/16"
+  },
+  "completed_marked_rankfour_projections": "9 of16",
+  "elapsed_seconds": 2.44819291998283,
+  "limitations": [
+    "Seven other shared-Segre rank-four projections, other global strata, independent audit and novelty search remain incomplete."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "scope": "Complete scalar +/-iI,c0 exclusion for U=<b\u00b2,bc-ad,ac,bd,cd,d\u00b2> andU=<b\u00b2-cd,bc,ac,ad,bd,d\u00b2>.",
+  "models": [
+    {
+      "model": "double3_flag_a_eps0",
+      "complete_nonzero_front_forms": [
+        "v0",
+        "v2 + 2*v4 + 2*v5",
+        "v8"
+      ],
+      "exact_replays": [
+        {
+          "case": "double3_flag_a_eps0_front0",
+          "singular_version": "4.4.1",
+          "script_sha256": "1b4d0bc149386f0eb2cd373b3d98406ab0f64304c5c132fb1c9651aabd5b9dc4",
+          "script": "certificates/finite_three_double_square_flags_elimination/double3_flag_a_eps0_front0.sing",
+          "unit": true,
+          "substitutions": {
+            "0": "1"
+          }
+        },
+        {
+          "case": "double3_flag_a_eps0_front1",
+          "singular_version": "4.4.1",
+          "script_sha256": "3af362df0202e09a92f90c859ecef9cfe0c242c2c08730f34f74357f0ff5e6b5",
+          "script": "certificates/finite_three_double_square_flags_elimination/double3_flag_a_eps0_front1.sing",
+          "unit": false,
+          "substitutions": {
+            "0": "0",
+            "2": "-2*v4 - 2*v5 + 1"
+          }
+        },
+        {
+          "case": "double3_flag_a_eps0_front2",
+          "singular_version": "4.4.1",
+          "script_sha256": "3d4e859084fb4a5b8469f4572c31743f9a553ce04d75dcc6b08a8784e8069d6f",
+          "script": "certificates/finite_three_double_square_flags_elimination/double3_flag_a_eps0_front2.sing",
+          "unit": true,
+          "substitutions": {
+            "0": "0",
+            "2": "-2*v4 - 2*v5",
+            "8": "1"
+          }
+        }
+      ],
+      "proper_front_actual_square": "CSSQ=PI andKSQe5=0 imply actuald\u00b2relation",
+      "zero_front": "Exponential square quotient"
+    },
+    {
+      "model": "double3_flag_c",
+      "complete_nonzero_front_forms": [
+        "v0",
+        "v7 + v9/2",
+        "v11 - 2*v13"
+      ],
+      "exact_replays": [
+        {
+          "case": "double3_flag_c_front0",
+          "singular_version": "4.4.1",
+          "script_sha256": "ae4625ecafcc4eba57f81c224c93b8ec79e7d72eecb809cecc89eb78ea3c0cbb",
+          "script": "certificates/finite_three_double_square_flags_elimination/double3_flag_c_front0.sing",
+          "unit": true,
+          "substitutions": {
+            "0": "1"
+          }
+        },
+        {
+          "case": "double3_flag_c_front1",
+          "singular_version": "4.4.1",
+          "script_sha256": "37dfff23d23c0a84fdba3732b269bbac2de4c474035ba224b02d4f57feaa3953",
+          "script": "certificates/finite_three_double_square_flags_elimination/double3_flag_c_front1.sing",
+          "unit": true,
+          "substitutions": {
+            "0": "0",
+            "7": "1 - v9/2"
+          }
+        },
+        {
+          "case": "double3_flag_c_front2",
+          "singular_version": "4.4.1",
+          "script_sha256": "c2a9950d74fccac4400090594547ca1dd99162488b334c4c827b73f339fa585a",
+          "script": "certificates/finite_three_double_square_flags_elimination/double3_flag_c_front2.sing",
+          "unit": false,
+          "substitutions": {
+            "0": "0",
+            "7": "-v9/2",
+            "11": "2*v13 + 1"
+          }
+        }
+      ],
+      "proper_front_actual_square": "CSSQ=PI andKSQe5=0 imply actuald\u00b2relation",
+      "zero_front": "Exponential square quotient"
+    }
+  ],
+  "actual_square_obstruction": "Finite quadraticdual cannot surject tok[D].",
+  "limitations": [
+    "Other double+simple projections,independent audit,andglobal classification remain open."
+  ]
+}

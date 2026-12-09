@@ -1,0 +1,127 @@
+\clearpage
+\section{二重分裂追加型の非等方片外側枝}
+\label{sec:cy-one-commutator-double-split-nonisotropic}
+射影$U=\langle ac,ad,bc,bd,ab+cd\rangle$で、唯一の実交換子が$s[a,b]$、
+$s\ne0$の場合を考える。外側片成分のもう一方はブロック交換でこの位置に移せる。
+本節では$\delta=1/16-\gamma/2\ne0$を仮定する。
+
+\begin{theorem}\label{thm:cy-double-split-nonisotropic-complete}
+本節の全AS正則代数は次の三族である。
+\[
+\begin{array}{c|c|c|c|l}
+\text{型}&p&q&r&\text{全同型条件}\\\hline
+ C(s,h,d)&1&h+s/2&d&(s,h,d)\sim(\epsilon s,\eta h,d),\quad d\ne0\\
+ N(s,h)&1&h+s/2&0&(s,h)\sim(-s,-h)\\
+ Z(s,h)&0&h+s/2&0&(s,h)\sim(\epsilon s,\eta h)
+\end{array}
+\]
+ここで$\epsilon,\eta=\pm1$は独立である。共通条件は
+\[
+ s\ne0,\qquad\delta=h^2-s^2/4-pr\ne0,\qquad
+ \kappa=s^2+4(pr-h^2)+1/4,\qquad\kappa^2\ne s^2.
+\tag{DN1}
+\]
+関係空間は
+\[
+ [a,b]=0,\quad ab+cd+\frac\gamma s[c,d]=0,\quad
+ U_0+KB_0^{\mathsf T}A_0^{-1}=0,\qquad\gamma=\kappa/2,
+\tag{DN2}
+\]
+\[
+ B_0=(0,H,0),\qquad
+ H=\begin{pmatrix}
+ 0&p&0&q-s\\p&0&q-s&0\\0&q&0&r\\q&0&r&0
+ \end{pmatrix}
+\]
+で与えられる。全許容値でPBW、四次元AS正則、CYであり、異なる行間の同型はない。
+$\kappa^2=s^2$の全候補は$\dim A_3\ge21$となるため除外される。
+\end{theorem}
+
+\begin{proof}
+全混合行列(DE1)で$x_9=s$, $x_{10}=\cdots=x_{14}=0$とする。
+定理\ref{thm:cy-square-split-nonisotropic-complete}と同じ交差行列式が生じ、
+$T=HJ_4$について
+\[
+ T^*T=\delta I,\qquad T-T^*=\operatorname{diag}(-s,s,-s,s).
+\]
+可逆性から両者は可換となり、$s\ne0$の下で
+$x_0=x_2=x_3=x_4=x_6=x_8=0$を得る。
+残る$p=x_1,q=x_5,r=x_7$に対する全条件は
+$pr=q(q-s)-\delta$だけであり、$D$の非零成分は$D_{05}=D_{50}=\gamma$となる。
+これが(DN2)を与え、$h=q-s/2$と置けば(DN1)の式を得る。
+
+実交換子の台が第一ブロックなので、この位置に固定した代表間でブロック交換は使えない。
+全群は(DE4)の四成分である。$P$の対角または反対角を$\epsilon_P$、
+$Q$のそれを$\epsilon_Q$で表し、
+$S_0=\left(\begin{smallmatrix}p&h\\h&r\end{smallmatrix}\right)$と置くと、作用は
+\[
+ s'=\epsilon_Qs,\qquad
+ S_0'=\epsilon_Q\frac{PS_0P^{\mathsf T}}{\det P}.
+\tag{DN3}
+\]
+これは全トップ上の恒等式で確認できる。
+$P=\operatorname{diag}(u,v)$では$(p,h,r)\mapsto(up/v,h,vr/u)$であり、
+反対角$P$では$(p,h,r)\mapsto(-ur/v,-h,-vp/u)$となる。
+$Q$の反対角成分はこれら三係数と$s$を同時に反転する。
+
+$pr\ne0$では$p=1$, $r=d=pr\ne0$へ規格化でき、$P$の交換と$Q$の交換により
+$h$と$s$の符号を独立に変えられる。これが$C$である。
+$p,r$の一方だけが非零なら、その側を$p=1$へ固定して$N$を得る。
+この代表の像位置を保つ$P$は対角に限られるため、$(s,h)$の同時反転だけが残る。
+両方零なら$Z$となり、二つの符号反転が独立に残る。
+非零成分数と(DN3)から、三行の非重複と全同型条件が従う。
+
+全自己同型も(DN3)から求まる。以下$u,v,z\ne0$で、行列は$\operatorname{diag}(P,Q)$である。
+\[
+\begin{array}{c|c|c}
+\text{型}&P&Q\\\hline
+ C,N&uI&\operatorname{diag}(z,u^2/z)\\
+ C,\ h=0\text{ の追加成分}&
+ \left(\begin{smallmatrix}0&u\\-ud&0\end{smallmatrix}\right)&
+ \operatorname{diag}(z,-u^2d/z)\\
+ Z&\operatorname{diag}(u,v)&\operatorname{diag}(z,uv/z)\\
+ Z,\ h=0\text{ の追加成分}&
+ \left(\begin{smallmatrix}0&u\\v&0\end{smallmatrix}\right)&
+ \operatorname{diag}(z,uv/z)
+\end{array}
+\tag{DN4}
+\]
+$s\ne0$のため反対角$Q$は自己同型にはならない。
+表は係数安定化条件を全て解いたもので、各成分の保存性を全トップ上でも検証した。
+
+正則性は全係数のまま示せる。$X=(a,b)^{\mathsf T}$と置くと、
+$\kappa\ne\pm s$において(DN2)は
+\[
+ [a,b]=0,\quad cX=MXc,\quad dX=M^{-1}Xd,\quad
+ dc=\frac{\kappa+s}{\kappa-s}cd+\frac{2s}{\kappa-s}ab,
+\]
+\[
+ M=\frac1{\kappa-s}
+ \begin{pmatrix}\kappa-2q+s-1/2&-2r\\2p&\kappa+2q-s-1/2\end{pmatrix},
+ \qquad\det M=\frac{\kappa+s}{\kappa-s}
+\tag{DN5}
+\]
+となる。これは可換多項式環$k[a,b]$の二段の次数付きOre拡大である。
+二段目は$X\mapsto M^{-1}X$, $c\mapsto\det(M)c$と
+$\partial(X)=0$, $\partial(c)=2sab/(\kappa-s)$で与えられる。
+適合性は逆行列の恒等式と$k[a,b]$の可換性から従う。
+検証器は$a<b<c<d$の四重なりも一般係数で直接解消する。
+よって全許容値でPBW、Hilbert級数$(1-t)^{-4}$、Koszulである。
+六逆順積の係数行列式は$(\kappa-s)^2(\kappa+s)/(2s)$、
+トップの最初の平坦化の列$4,6,7,17$の小行列式は
+$s^2(\kappa^2-s^2)/4$となる。
+中間階数6および符号付き巡回性と合わせ、双対Frobenius性、AS正則性、CY性が従う。
+
+最後に$\kappa=s$では、$C$の全候補は
+$d=h^2-(s-1/2)^2/4$、$N,Z$では$h=\pm(s-1/2)/2$である。
+それぞれ$\mathbb Q(s,h)$または$\mathbb Q(s)$上で、三次の全関係行列の階数は43となる。
+各行列は残るパラメータの多項式であるため、全44次小行列式が恒等的に零となり、
+全特殊値で$\dim A_3\ge64-43=21$である。
+$\kappa=-s$は(DN3)の$Q$交換でこの範囲に移る。
+従って共鳴値は全て排除され、必要十分性が証明された。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_nonisotropic.py}は、
+全Schur条件、四群成分、三族の全安定化群、一般係数PBWと小行列式、
+全共鳴枝の一様階数を厳密検証する。
+等方枝を含む外側の分類は系\ref{cor:cy-double-split-external-complete}に従う。

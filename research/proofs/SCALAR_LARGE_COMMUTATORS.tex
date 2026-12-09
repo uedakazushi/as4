@@ -1,0 +1,147 @@
+\clearpage
+\section{五次元以上の交換子関係を持つスカラー中山層の全分類}\label{sec:scalar-large-commutators}
+本節では量子多項式表示を仮定せず、関係空間に含まれる実際の交換子を用いる。
+$S=\operatorname{Sym}^2V$, $K=\bigwedge^2V$と書き、$V^{\otimes2}=S\oplus K$を使う。
+
+\begin{theorem}\label{thm:scalar-large-commutators}
+対象$A=T(V)/(R)$の中山自己同型がスカラーであり、
+\[
+ \dim(R\cap\bigwedge^2V)\ge5
+\]
+であるとする。このとき$\nu=I$であり、全同型類は次の三つに尽きる。
+\[
+ A_Q=k\langle b,c,u,v\rangle/
+ \bigl(b,c\text{ は中心的},\ [u,v]=Q(b,c)\bigr),
+ \qquad Q=0,\ b^2,\ bc.
+\]
+三つは互いに非同型で、全て本研究の対象である。
+$Q=0$では$\operatorname{Aut}_{\mathrm{gr}}=\operatorname{GL}_4$である。
+$Q\ne0$では、基底$(b,c,u,v)$に関する全自己同型は
+\[
+ P=\begin{pmatrix}L&H\\0&M\end{pmatrix},\qquad
+ L,M\in\operatorname{GL}_2,\quad H\in\operatorname{Mat}_2,
+ \qquad Q(L^{\mathsf T}z)=\det(M)Q(z),\quad z=(b,c)^{\mathsf T}
+\]
+で与えられる。特に次の完全な行列条件を持つ。
+\[
+\begin{array}{c|c|c}
+ Q&L&\det M\\\hline
+ b^2&\begin{pmatrix}r&h\\0&s\end{pmatrix},\ rs\ne0&r^2\\[3pt]
+ bc&\operatorname{diag}(r,s)\ \text{または}\
+      \begin{pmatrix}0&r\\s&0\end{pmatrix},\ rs\ne0&rs
+\end{array}
+\]
+$H$は両行で任意である。二群の次元はそれぞれ10と9である。
+\end{theorem}
+
+\begin{proof}
+\textbf{二対二分解と階数一の対称射影。}
+トップを$w$、二重flatteningを$F$とする。
+既述の必要条件により$\nu=\lambda I$, $\lambda^4=1$であり、
+$\operatorname{im}F=R$, $\operatorname{rank}F=6$である。
+仮定は$S$への射影$\pi_S(R)$が高々一次元であることと同値になる。
+もしこの射影が零なら、$w$の各隣接二位置は交代的である。
+従って$w$は完全交代的で、非零の四次volumeの倍率となる。
+この場合は$\lambda=1$かつ可換多項式環である。
+以下では$\pi_S(R)=kq$, $q\ne0$とする。
+
+巡回式から$F^{\mathsf T}=\lambda^2F$である。
+$\lambda=\pm1$なら、ある$\alpha\in k$, $\omega\in K$, $C\in\operatorname{Sym}^2K$により
+\begin{equation}\label{eq:large-commutator-symmetric}
+ w=\alpha q\otimes q+q\otimes\omega+\omega\otimes q+C
+\end{equation}
+と書ける。$\lambda=\pm i$なら対称側の一次元上の交代形式は零なので、
+\begin{equation}\label{eq:large-commutator-skew}
+ w=q\otimes\omega-\omega\otimes q+C,\qquad C\in\bigwedge^2K
+\end{equation}
+となる。これらの式では全ての係数を保持している。
+
+\textbf{有限線型帰着。}
+$e_{ij}=x_i\otimes x_j-x_j\otimes x_i$とし、
+\[
+ \Omega=e_{01}\otimes e_{23}+e_{23}\otimes e_{01}
+       -e_{02}\otimes e_{13}-e_{13}\otimes e_{02}
+       +e_{03}\otimes e_{12}+e_{12}\otimes e_{03}
+\]
+を標準volumeとする。非零交代二次テンソルの全合同型は
+$\omega=e_{01}$と$\omega=e_{01}+e_{23}$である。
+$\alpha=0$の場合に、$q$の十係数と$C$の全二十一係数（交代の場合は十五係数）へ
+巡回式を課すと、次の\emph{全核}を得る。
+\[
+\begin{array}{c|c|c}
+ \lambda&\operatorname{rank}\omega=2&\operatorname{rank}\omega=4\\\hline
+ 1&q\in\operatorname{Sym}^2\Span(x_0,x_1),\ C\in k\Omega&q=0,\ C\in k\Omega\\
+ -1&0&0\\
+ i,-i&0&0
+\end{array}
+\]
+これは一般係数の推測ではなく、定数行列の厳密な線型計算である。
+具体的には、$\lambda=1$の二行列は$256\times31$で階数27、30、
+$\lambda=-1$ではどちらも階数31、$\lambda=\pm i$では$256\times25$で階数25である。
+検証器は全256巡回係数、全核ベクトル、非零の最大階数小行列式を保存する。
+例えば$e_{01}$の場合の最初の三核ベクトルは
+$q=x_0^2,x_0x_1+x_1x_0,x_1^2$、第四は$\Omega$である。
+$\omega=0$の場合も、純粋な$K\otimes K$の巡回テンソルは
+前段と同じ隣接交代性から$\lambda=1$のvolumeだけである。
+
+\textbf{固有値1。}
+$\lambda=1$なら$\tau w=-w$であり、完全対称化は零になる。
+式\eqref{eq:large-commutator-symmetric}の完全対称化は$\alpha q^2$だけである。
+多項式環はdomainで$q\ne0$なので$\alpha=0$である。
+前表より$\omega$は階数2で、座標変換後
+\[
+ w=\gamma\Omega+q\otimes e_{01}+e_{01}\otimes q,
+ \qquad q\in\operatorname{Sym}^2\Span(x_0,x_1).
+\]
+$\gamma=0$なら$w$は二次元部分空間の四乗に属し、第一flatteningの階数4に反する。
+従って$\gamma\ne0$で、トップの倍率で$\gamma=1$とできる。
+$b=x_0,c=x_1,u=x_2,v=x_3$と書き、$Q=-q$の可換多項式像とすると、
+実際の二重縮約の像は
+\[
+ R=\Span\{[b,c],[b,u],[b,v],[c,u],[c,v],[u,v]-Q(b,c)\}
+\]
+である。最後の$Q$のテンソル持ち上げには対称化を使う。
+この全列空間の一致は任意の二次式$Q$について検証する。
+
+\textbf{他の三固有値の排除。}
+$\lambda=\pm i$は式\eqref{eq:large-commutator-skew}と前表から不可能である。
+$\lambda=-1,\alpha=0$も同じである。
+$\lambda=-1,\alpha\ne0$では、$\alpha$を$q$に吸収した後、
+対称二次形式の全合同型$q=x_0^2+\cdots+x_{r-1}^2$, $1\le r\le4$を使う。
+式\eqref{eq:large-commutator-symmetric}の巡回式の全解は
+\[
+ \omega=0,\qquad
+ w=q\otimes q-\sum_{0\le i<j<r}e_{ij}\otimes e_{ij}
+\]
+だけである。各$r$について二十七未知係数の線型系が全列階数27を持つことと、
+表示した解が全式を満たすことを厳密に確認する。
+対称部分と交代部分は直和なので、二重flatteningの階数は
+\[
+ 1+\binom r2=1,2,4,7
+\]
+となり、必要値6は一度も現れない。これで四固有値を全て処理した。
+
+\textbf{存在、同型、自己同型。}
+$A_Q=k[b,c,u][v;\delta]$, $\delta(b)=\delta(c)=0$, $\delta(u)=-Q(b,c)$
+という実際のOre表示から整列単項式PBW基底を得る。
+従ってKoszulでHilbert級数$(1-t)^{-4}$である。
+上の$w$は全Koszul交差に属し、第二flatteningの固定六次小行列式は$\pm1$である。
+第一・第三flatteningでもvolumeの四つの相補三文字列が非零定数小行列式を与える。
+双対のHilbert級数$(1+t)^4$とこれらの完全対により、AS正則性と$\nu=I$を得る。
+
+$Q\ne0$では、$[\alpha b+\beta c+\gamma u+\delta v,u]=-\delta Q$、
+$[\alpha b+\beta c+\gamma u+\delta v,v]=\gamma Q$である。
+PBW基底で$Q\ne0$だから、次数一の中心はちょうど$Z=\Span(b,c)$となる。
+従って同型は$Z$を保存し、全行列は表示したブロック上三角形になる。
+関係を写す条件は
+\[
+ Q(L^{\mathsf T}z)=\det(M)Q'(z)
+\]
+であり、$H$への条件はない。関係空間への包含と次元6・可逆性から十分性も従う。
+任意の非零倍率は$\det M$で実現できるので、二次式の階数1と2がそれぞれ一同型類を与える。
+階数は不変であるため二つは同型でなく、可換な$Q=0$とも区別される。
+二つの二次形式の全相似行列$L$を書けば定理の表となり、全自己同型を得る。
+\end{proof}
+
+この結果は$\dim(R\cap\bigwedge^2V)\ge5$という内在的な条件の下での全分類である。
+四次元以下の交換子部分を持つ一般スカラー中山層は依然として残る。

@@ -1,0 +1,31 @@
+\subsection{四次体上の単元恒等式による加法対応の全排除}
+\label{subsec:first-i-diagonal-direct305-shift-quartic-empty}
+第一形式の非例外対角域には、二つの内在比率 $ik,ij$ が
+$j=2-k$ を満たす元 AS は存在しない。
+
+\begin{proof}
+節\ref{subsec:first-i-ex304-shifted-ratio-product}により
+$f(k)=(k^2-2k)^2+1=0$ である。$f$ は $\mathbb Q$ 上既約であり、
+$K=\mathbb Q[t]/(f(t))$ の四つの複素埋め込みが全候補を与える。
+相反親は節\ref{subsec:first-i-diagonal-shifted-reciprocal-parents-empty}により
+排除されている。端点の和と積を $A',B'$ とし、
+前節と同じ二つの照合式および元の $Q_1,Q_0,Q_2$ を出発点にする。
+$Q_{10}$ で最後の位相を消去し、実反転に関する対称部・交代部と
+冪零元の交換を取った二十式は、四次体上でもすべて元 AS の点で零になる。
+
+これらを $K[A',B',V,X]$ で扱う。五十八回の $K$ 係数の一次結合、
+三十二回の変数乗算、五十八回の既証単元による整除で $1$ を得る。
+実際に除く九因子は
+\[
+ B',\quad V,\quad X,\quad (A')^2-4B',\quad X^2+A'X+B',\quad
+ X+1,\quad X+B',\quad V^2-B',\quad (t^2-1)(X+1)-2t .
+\]
+この九因子の単元性は節\ref{subsec:first-i-ex304-shifted-ratio-product}で示した。
+固定検証器は各節点の係数を $1,t,t^2,t^3$ で表し、
+$f$ による剰余と有理数の算術だけで演算を再生する。
+各整除において商に指定因子を掛けて親の式と一致することを検査する。
+先頭係数を一にする際の逆元は $f$ との拡張 Euclid 法で求める。
+最後が一なので四つの埋め込みのいずれにも解はない。
+固定検算は \path{code/verify_first_I_diagonal_direct305_shift_quartic_empty.py}、
+係数証明書は \path{certificates/first_I_diagonal_direct305_shift_quartic_empty.json.gz} である。
+\end{proof}

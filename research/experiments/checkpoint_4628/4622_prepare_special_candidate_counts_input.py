@@ -1,0 +1,8 @@
+from pathlib import Path
+import json,hashlib,gzip,shutil
+slug='scalar_quarter_two_point_balanced_nondeg_form_I_diagonal_special_candidate_counts';pre='scalar_quarter_two_point_balanced_nondeg_form_I_';inp={'scope':'Five CLOSED diagonal projections n0,2,−2,5/3,7: full original Punit candidate scheme lengths/geometric counts/local lengths, both Nak signs; no new AS sufficiency or isomorphism assertion','source_helper':'code/diagonal_original_sources.py','family_input':'research_inputs/'+pre+'generic_three_parameter_AS_family.json','quadric_input':'research_inputs/'+pre+'fifteen_necessary_quadrics.json','compactification_certificate':'certificates/'+pre+'diagonal_all_closed_candidate_compactification_certificate.json','compactification_proof':'research/proofs/'+(pre+'diagonal_all_closed_candidate_compactification').upper()+'.tex','proof':'research/proofs/'+slug.upper()+'.tex'}
+for value,key in [('0','zero'),('2','two'),('5/3','five_thirds'),('7','seven'),('-2','minus_two')]:
+ inp['literal_'+key]='research_inputs/'+slug+'_'+key+'_literal.json.gz';shutil.copy2('work/4617_closed_n'+value.replace('/','_')+'/finite_algebra_literal.json.gz',inp['literal_'+key])
+inp['separating_elements']='research_inputs/'+slug+'_separating_elements.json';shutil.copy2('work/4618_closed_point_multiplicities.json',inp['separating_elements']);inp['pinned_paths']=[k for k in inp if k!='scope']
+for k in inp['pinned_paths']:inp[k+'_sha256']=hashlib.sha256(Path(inp[k]).read_bytes()).hexdigest()
+Path('research_inputs/'+slug+'.json').write_text(json.dumps(inp,indent=2)+'\n');print('SPECIAL_CANDIDATE_COUNTS_LITERAL_INPUTS_PINNED')

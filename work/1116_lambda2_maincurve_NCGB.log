@@ -1,0 +1,87 @@
+NEW 0 DEGREE 2 TERMS 9 ELAPSED 0.02
+NEW 1 DEGREE 2 TERMS 10 ELAPSED 0.03
+NEW 2 DEGREE 2 TERMS 11 ELAPSED 0.05
+NEW 3 DEGREE 2 TERMS 10 ELAPSED 0.07
+NEW 4 DEGREE 2 TERMS 8 ELAPSED 0.08
+NEW 5 DEGREE 2 TERMS 7 ELAPSED 0.11
+NEW 6 DEGREE 3 TERMS 22 ELAPSED 0.13
+PAIR 3 0 0 1 QUEUE 10
+NEW 7 DEGREE 3 TERMS 21 ELAPSED 0.16
+PAIR 3 0 1 1 QUEUE 15
+NEW 8 DEGREE 3 TERMS 21 ELAPSED 0.19
+PAIR 3 0 2 1 QUEUE 21
+NEW 9 DEGREE 3 TERMS 20 ELAPSED 0.22
+PAIR 3 0 3 1 QUEUE 23
+NEW 10 DEGREE 3 TERMS 19 ELAPSED 0.25
+PAIR 3 1 4 1 QUEUE 25
+NEW 11 DEGREE 3 TERMS 18 ELAPSED 0.28
+PAIR 3 1 5 1 QUEUE 35
+NEW 12 DEGREE 4 TERMS 36 ELAPSED 0.42
+PAIR 4 1 6 1 QUEUE 37
+NEW 13 DEGREE 4 TERMS 35 ELAPSED 0.54
+PAIR 4 1 7 1 QUEUE 43
+NEW 14 DEGREE 4 TERMS 34 ELAPSED 0.66
+PAIR 4 1 8 1 QUEUE 54
+NEW 15 DEGREE 4 TERMS 33 ELAPSED 0.78
+PAIR 4 1 9 1 QUEUE 56
+NEW 16 DEGREE 4 TERMS 32 ELAPSED 0.92
+PAIR 4 1 10 1 QUEUE 63
+NEW 17 DEGREE 5 TERMS 63 ELAPSED 1.57
+PAIR 5 2 12 1 QUEUE 59
+NEW 18 DEGREE 5 TERMS 62 ELAPSED 2.12
+PAIR 5 2 13 1 QUEUE 66
+NEW 19 DEGREE 5 TERMS 61 ELAPSED 2.74
+PAIR 5 2 14 1 QUEUE 73
+NEW 20 DEGREE 5 TERMS 60 ELAPSED 3.37
+PAIR 5 2 15 1 QUEUE 84
+NEW 21 DEGREE 5 TERMS 59 ELAPSED 3.94
+PAIR 5 2 16 1 QUEUE 108
+NEW 22 DEGREE 5 TERMS 58 ELAPSED 4.38
+PAIR 5 5 12 1 QUEUE 113
+NEW 23 DEGREE 5 TERMS 57 ELAPSED 4.86
+PAIR 5 5 13 1 QUEUE 122
+NEW 24 DEGREE 5 TERMS 56 ELAPSED 5.38
+PAIR 5 5 14 1 QUEUE 134
+NEW 25 DEGREE 5 TERMS 55 ELAPSED 5.92
+PAIR 5 5 15 1 QUEUE 154
+NEW 26 DEGREE 5 TERMS 54 ELAPSED 6.43
+PAIR 5 5 16 1 QUEUE 160
+NEW 27 DEGREE 5 TERMS 52 ELAPSED 6.97
+PAIR 5 8 6 1 QUEUE 175
+NEW 28 DEGREE 6 TERMS 86 ELAPSED 17.78
+PAIR 6 2 17 1 QUEUE 190
+Traceback (most recent call last):
+  File "/workspace/as4/work/1116_lambda2_maincurve_NCGB.py", line 44, in <module>
+    if p:addpoly(p,{'overlap':[a,b,ov]},steps)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/1116_lambda2_maincurve_NCGB.py", line 30, in addpoly
+    lm=max(p);lc=p[lm];p={w:c/lc for w,c in p.items()};idx=len(G);G.append((p,lm));trace.append({'source':source,'reductions':[(j,l,r,str(c))for j,l,r,c in steps],'normalizing_coefficient':str(lc),'polynomial':[(w,str(c))for w,c in p.items()]});print('NEW',idx,'DEGREE',len(lm),'TERMS',len(p),'ELAPSED',round(time.monotonic()-start,2),flush=True)
+                                                                                                                                                                                             ^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/polys/domains/gaussiandomains.py", line 63, in __str__
+    return str(self._parent.to_sympy(self))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/core/_print_helpers.py", line 29, in __str__
+    return sstr(self, order=None)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/printing/printer.py", line 408, in __call__
+    return self.__wrapped__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/printing/str.py", line 993, in sstr
+    s = p.doprint(expr)
+        ^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/printing/printer.py", line 293, in doprint
+    return self._str(self._print(expr))
+                     ^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/printing/printer.py", line 332, in _print
+    return printmethod(expr, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/printing/str.py", line 58, in _print_Add
+    t = self._print(term)
+        ^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/printing/printer.py", line 332, in _print
+    return printmethod(expr, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/.venv/lib/python3.12/site-packages/sympy/printing/str.py", line 718, in _print_Rational
+    return "%s/%s" % (expr.p, expr.q)
+                      ^^^^^^
+ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit

@@ -1,0 +1,78 @@
+\section{固定係数 $\kappa=2$ の反射と $\kappa=1/2$ の全閉排除}
+\label{sec:double-ktwo-reflection-transport}
+
+\begin{corollary}
+第一形式の元の大域核・選択 $P$ 可逆・階数六 chart において、
+\[
+ x=\frac{\kappa+2}{r},\qquad
+ y=\frac{2\kappa+1}{r^2},\qquad r^3=\kappa=\frac12,
+ \qquad t=T
+ \tag{QBDKR1}\label{eq:QBDKR1}
+\]
+を満たす候補は、$T=0$ を含む全閉係数 $T$ で対象AS代数ではない。
+全ての $r,T$ の根と両中山符号を含み、元の三一次式や固定六表示への包含は仮定しない。
+従って、二重根係数面のこの元 chart に対象AS代数があると仮定する議論では、
+$\kappa-2$ と $2\kappa-1$ は共に非零である。
+\end{corollary}
+\begin{proof}
+第\ref{sec:double-ktwo-all-closed-exclusion}節で、$\kappa=2$ の元候補は
+$T=0$ も含む全閉係数で排除済みである。
+第\ref{sec:double-H-all-closed-exclusion}節で確認した実生成元置換
+\[
+ (a,b,c,d)\longmapsto(d,c,b,a)
+ \tag{QBDKR2}\label{eq:QBDKR2}
+\]
+は、係数 $(x,y,t)$ を $(y,x,t)$ へ移す。
+この輸送の恒等式は $H=0$ への制限前の多項式恒等式である。
+元の関係枠を $\mathcal F$、巡回核の交代行列を $C$、十二座標の変換を $J$ とすると、
+\[
+ \begin{gathered}
+ J(y,x,t)J(x,y,t)=I_{12},\\
+ D(x,y,t)\,C(y,x,t,J(x,y,t)v)\,D(x,y,t)^{\mathsf T}
+       =C(x,y,t,v),\\
+ \det D=1,\qquad \det D_{\{1,\ldots,6\},\{1,\ldots,6\}}=1
+ \end{gathered}
+ \tag{QBDKR3}\label{eq:QBDKR3}
+\]
+が全係数で成り立つ。最初の六行は後半の六列に成分を持たず、
+選んだ六次主Pfaffian $P$ は直接計算でも不変である。
+従って階数六と、この同じ $P$ の可逆性が保たれる。
+実生成元の枠の全百九十二成分も一致するので、これは対象代数の次数付き同型であり、
+AS性を保つ。スカラー中山自己同型の両符号も保つ。
+今回の検証では、全百四十四成分の $J$ の逆変換と合同式、主Pfaffian、実枠を
+独立作業領域で再計算した。選択した六行の外にある実成分 $C_{7,8}$（コードの零始まり添字では $(6,7)$）だけを $1$ 変え、
+他の全入力を保持すると同じ検査で拒否されることも確認した。
+
+係数の反射は $r\mapsto r^{-1}$ で与えられる。実際、$\kappa=r^3\ne0$ より
+\[
+ \begin{aligned}
+ \frac{\kappa^{-1}+2}{r^{-1}}
+   &=\frac{2\kappa+1}{r^2}=y,\\
+ \frac{2\kappa^{-1}+1}{r^{-2}}
+   &=\frac{\kappa+2}{r}=x,
+ \qquad \tau=T^2\longmapsto\tau .
+ \end{aligned}
+ \tag{QBDKR4}\label{eq:QBDKR4}
+\]
+$r^3=1/2$ の任意の根の逆数は三乗が $2$ の根であり、その全てを覆う。
+元の $\kappa=1/2$ 候補がASなら、この同型により $\kappa=2$ の同じ元 chart に
+AS候補を得て、既証の全閉排除に反する。反射の恒等式は $T$ の逆数を含まないので、
+$T=0$ にも適用できる。
+
+最後に係数多項式の変換は
+\[
+ \kappa(\kappa^{-1}-2)=1-2\kappa
+       =-(2\kappa-1),\qquad
+ \kappa(2\kappa^{-1}-1)=2-\kappa
+ \tag{QBDKR5}\label{eq:QBDKR5}
+\]
+であり、二つの係数曲線が互いに交換される。
+既証の $\kappa=2$ と本系の $\kappa=1/2$ を合わせれば、
+対象AS候補のもとで両因子を非零として局所化できる。
+これはこれらの曲線を消去の仮定から外す根拠であり、係数面の残部の排除ではない。
+\end{proof}
+
+親の $\kappa=2$ の証明書と全入力ハッシュは固定し、再実行や上書きを行わない。
+新しい八百二十一入力の検証は、その固定された全閉証明と、元の生成元輸送の
+独立再実行を結び付ける。
+他の係数、非零 $T$ での他の $P=0$ chart、全AS四次元分類、独立監査、新規性は未完である。

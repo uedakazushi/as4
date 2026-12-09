@@ -1,0 +1,54 @@
+\subsection{閉親 \texorpdfstring{$C=u$}{C=u} の閉係数式 \texorpdfstring{$k^2-2k-1=0$}{k2-2k-1=0}}
+\begin{theorem}\label{thm:first-I-Cu-k2minus2kminus1-allclosed}
+第184版の第1形式・実主 Pfaffian 単元の領域において、
+$C=u$ かつ $k^2-2k-1=0$ となる元の AS 対象は存在しない。
+両共役、全正則 $u$、既証の閉ゲートを含む全閉排除である。
+\end{theorem}
+
+\begin{proof}
+第185版により $M=0$ は既に全閉排除されている。
+他の既証閉ゲートを除くと、第184版の実二次位相代数を使える。
+小さい実一次必要式を $a+bz$ とし、実主 Pfaffian の単元倍を
+$P_0+P_1z$ と表す。実係数について
+\[
+ b=-rM/2
+\]
+を新規に確認したので、元の AS 領域では $b$ は単元である。
+第184版のパラメータ消去標的 $T$ の単元正規化を $s$ と書くと
+\[
+ T=s(bP_0-aP_1),\qquad
+ T\equiv sb(P_0+P_1z)\pmod{a+bz}
+\]
+である。$s$ の分子・分母を既定単元と照合し、両係数等式を厳密に再生した。
+従って元の AS 対象では $T$ は単元である。
+
+小さい実一次式のノルムと十六小行列式から得られる
+17個のパラメータ必要式を新規再生する。
+$q=k^2-2k-1$ と置き、これらと $T$ の各係数を $q$ で除算し、
+全商・剰余を再乗算して閉係数像 $I_0,\ldots,I_{16},\overline T$ を求める。
+$q$ は既約かつ可分な二次式であるから、両共役を同時に保持する。
+
+固定した17重み $W_j$ について
+\[
+ \overline T=\sum_{j=0}^{16}W_jI_j\pmod q
+\]
+を全 $n,r,k$ 係数で新規確認した。
+非零重みは六つで、各 $W_j$ の $k$ 次数は一以下、係数分母は数値有理数のみである。
+各積の $q$ 除算も商を保存して再乗算したため、未処理の係数極はない。
+元の AS 必要条件なら各 $I_j=0$、従って $T=0$ となり、上の単元性と矛盾する。
+第185版の $M=0$ 排除、および他の既証ゲートと接合して全閉値を得る。
+負の中山符号には Gaussian 共役を適用する。
+\end{proof}
+
+検証器は
+\path{code/verify_first_I_diagonal_C_equals_u_k_square_minus_two_k_minus_one_zero_all_closed_AS_exclusion.py}、
+固定証明書は
+\path{certificates/first_I_diagonal_C_equals_u_k_square_minus_two_k_minus_one_zero_original_AS_exclusion_all_closed.json.gz}
+である。第184版の実位相・主 Pfaffian 源と第185版の $M=0$ 排除を、
+証明書・全ハッシュで保持する。
+今回は元ノルムと十六小行列式を222積、実 $b$・主 Pfaffian 消去橋・閉係数像・正表示を68積で新規再生した。
+後者の最高 $(n,r,k)$ 次数は $(11,29,22)$、最大7033bitであり、
+各段120秒・全600秒・二GiB・各段百万積・次数百・40000bit・十万項を守る。
+閉最高次曲線 $V=0$ における別の展開済み一般重みは次数百の上限により不採用であり、
+この証明には使用しない。
+残る $C=u$ の開支持、および他の親・他形式・全 AS4 分類は引き続き未証明である。

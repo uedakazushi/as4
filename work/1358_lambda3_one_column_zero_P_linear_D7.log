@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/1358_lambda3_one_column_zero_P_linear_search.py", line 17, in <module>
+    Q=[sub(RX.from_expr(s.sympify(p,locals=lx)))for p in data['Schur_constraints']+data['reduced_Q5']];P=sub(RX.from_expr(s.sympify(old['Pfaffian_numerator'],locals=lx)));degree=int(sys.argv[1])if len(sys.argv)>1 else 7;linear=[q*R.prod([rv[j]for j in ll])for q in rv[3:]for ll in combinations_with_replacement(range(3),degree-7)];targets=[P*q for q in linear];sources=[];labels=[];start=time.monotonic()
+                                                                                                                                                                                                                                      ^^^^^^
+AttributeError: 'PolyRing' object has no attribute 'prod'

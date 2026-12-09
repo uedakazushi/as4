@@ -1,0 +1,4 @@
+  File "/workspace/as4/work/6097_curve_univariate_input_controls.py", line 37
+    assert negative_at;bad=bytearray(data);at=negative_at['byte_offset'];digit=bad[at]-48;assert 0<=digit<=9;newdigit=digit+1 if digit<9 else8;bad[at]=48+newdigit;path=Path('work/6097_kplusone_univariate_corrupted_unselected_target.bin');path.write_bytes(bad);negative_at.update(old_digit=digit,new_digit=newdigit,negative_path=str(path),negative_sha256=hashlib.sha256(bad).hexdigest())
+                                                                                                                      ^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression

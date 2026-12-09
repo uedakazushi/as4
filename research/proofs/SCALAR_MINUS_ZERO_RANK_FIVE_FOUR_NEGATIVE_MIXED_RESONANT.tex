@@ -1,0 +1,39 @@
+\subsection{内部係数が固有値比または逆比と符号を除いて一致する場合}
+\label{subsec:minus-zero-rank-five-four-negative-mixed-resonant}
+\begin{theorem}\label{thm:minus-zero-rank-five-four-negative-mixed-resonant}
+自己対合非零・交差対合零・混合比 $k=-1$ とし、内部係数を $\lambda$ とする。
+$\lambda^4\ne1$ のもとで
+\[
+   (\lambda^2-R^2)(\lambda^2R^2-1)=0
+\]
+ならば、指定された四次元 AS 正則代数は存在しない。
+\end{theorem}
+\begin{proof}
+列交換は $R\mapsto1/R$ として作用し、定理\ref{thm:minus-zero-rank-five-four-negative-mixed-critical}
+の計算により $\gamma=R^2\beta$ のとき $\lambda$ を保つ。
+従って $\lambda=\varepsilon R$, $\varepsilon=\pm1$ としてよい。
+$R(R^4-1)\ne0$ であり、二符号のそれぞれで
+\[
+ u=2\varepsilon/(R-1),\qquad \beta=(R-1)^2/2,\qquad \gamma=R^2\beta .
+\]
+ここでは九文字を元の係数とする。$R$ ごとの全平坦化候補は、$d\in k_0$ を座標に持つ
+次の放物線である。
+\begin{align*}
+ a=c=l&=\varepsilon(R-1)/2,&
+ m&=\varepsilon R-d,& b&=-\varepsilon R-d,\\
+ i&=\varepsilon\big((R+1)d^2+(R-1)(3R^2-1)/4\big),\\
+ g&=\varepsilon R^2(R-1)-2Rd-i,& p&=\varepsilon R^2(R-1)+2Rd-i .
+\end{align*}
+これらの代入で旗の残差の二十五成分は零になる。逆に
+$\mathbb Q[a,b,c,g,i,l,m,p,d,R]$ で残差の分子の生成イデアルを
+$R(R^4-1)$ で飽和し、その標準基底で表示八式の差の四倍を簡約すると全て零である。
+分母の因子は元のチャートで可逆であり、係数 $d$ は反転していない。従って二符号とも
+全ての許された $R,d$ を覆う。
+
+この二表示のそれぞれで、$\mathbb Q(R,d)$ 上、元の六対称評価列の張る関係を用いた
+商の次数二、三、四の次元は順に $10,20,37$ である。検証器は一文字右積の座標写像に
+全ての接頭語と二次関係の積を課し、各段で消去後の関係が全て零になることも検査する。
+次数四の自由語を基底とする全関係行列は、$R(R^4-1)\ne0$ の全点で特殊化できる。
+全関係は六列から生成され、その階数は一般点の階数を超えない。
+従って次数四の商次元は全点で $37$ 以上であり、必要な $35$ に一致しない。
+\end{proof}

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "bc",
+    "kernel_dimension": 12,
+    "Pzero": false,
+    "QQ_unit": {
+      "case": "bc",
+      "singular_version": "4.4.1",
+      "script_sha256": "38f52861499e39e9d124eb5c8889ca39e8c075ec210be6692cca9cc2c2cd4fb8",
+      "script": "certificates/scalar_quarter_Kronecker_samples_discovery/bc.sing",
+      "primitive_quartic_count": 431,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": []
+    }
+  },
+  {
+    "name": "square_sum",
+    "kernel_dimension": 12,
+    "Pzero": false,
+    "QQ_unit": {
+      "case": "square_sum",
+      "singular_version": "4.4.1",
+      "script_sha256": "1f8f54c459f4fdf172125fcc0dd5c76a51a94a5e615eba06e78f11514bccd588",
+      "script": "certificates/scalar_quarter_Kronecker_samples_discovery/square_sum.sing",
+      "primitive_quartic_count": 471,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": []
+    }
+  }
+]

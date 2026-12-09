@@ -1,0 +1,35 @@
+\subsection{三成分二次曲線の二つの除外条件}
+\label{subsec:minus-zero-rank-five-complement-three-conic-boundary}
+\begin{proposition}\label{prop:minus-zero-rank-five-complement-three-conic-boundary}
+命題\ref{prop:minus-zero-rank-five-complement-three-entry}で $H=R^2+1\ne0$ とする。
+AS 正則なら必ず $(R-1)^2u^2\ne1$ である。
+さらに $R=-1$ の直線上では $g\ne0$ が必要である。
+\end{proposition}
+\begin{proof}
+$L=(R-1)^2u^2-1=0$ とすると、二符号 $u=\epsilon/(R-1)$ ごとに
+\[
+ g=-\bigl[u(R^2-1)b^2+Hb\bigr]/2
+\]
+が全候補である。内部係数は
+$\beta=2(R^2+(R-1)^2u^2)/(Hu^2),\ \gamma=H/(2u^2)$。
+先の命題の $S$ を復元し、十六列の作る元の二次関係を用いる。
+以下は各表示に対する商次元と、各次数を計算した係数体である。
+\[
+\begin{array}{c|c|c}
+\text{係数条件}&\text{体}&(\dim A_2,\dim A_3,\ldots)\\ \hline
+ u=1/(R-1)&\mathbb Q(R,b)&10,20,37\\
+ u=-1/(R-1)&\mathbb Q(R,b)&10,20,37\\
+ R=-1,\ b=g=0&\mathbb Q(u)&10,20,35,60
+\end{array}
+\]
+再現計算では各体上で十六列から独立な六列を取り、各段で $A_{n-1}\otimes V$ のなかの
+$A_{n-2}\otimes\mathcal R$ の像を消去する。自由列上で恒等となる座標写像が
+全ての行を消すことを照合する。ここで $\mathcal R$ は六関係空間である。
+全ての閉係数に戻すには、元の十六列を全て使い、
+各 $j=0,\ldots,n-2$ に対する
+$V^{\otimes j}\otimes\mathcal R\otimes V^{\otimes(n-2-j)}$ の生成列を並べる。
+その成分は各表示の定義域で正則であり、特殊化で階数は上がらない。
+従って上表の最終次元は全閉係数での下界である。
+次数四では必要次元 $35$、次数五では必要次元 $56$ をそれぞれ超える。
+第三行は命題\ref{prop:minus-zero-rank-five-complement-three-minus-one}の $b+g=0$ を使った。
+\end{proof}

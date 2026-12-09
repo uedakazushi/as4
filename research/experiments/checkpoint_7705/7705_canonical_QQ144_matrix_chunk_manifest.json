@@ -1,0 +1,36 @@
+{
+  "status": "PASS_CANONICAL_EXACT_QQ_C0_144_MATRIX_LITERAL_GZIP_CHUNKS_BYTE_REASSEMBLY",
+  "parts": [
+    {
+      "file": "7705_exact_QQ_C0_144_matrix_part_000.gzpart",
+      "bytes": 18000000,
+      "sha256": "85f77e384dec0f5e21ddc58693cffe33398c5475b37d7e0848935ef13e0fb97c"
+    },
+    {
+      "file": "7705_exact_QQ_C0_144_matrix_part_001.gzpart",
+      "bytes": 18000000,
+      "sha256": "995630b1a45fd570c7419dc2e9aac082253f4ad7e648c5571e66c44e809d1021"
+    },
+    {
+      "file": "7705_exact_QQ_C0_144_matrix_part_002.gzpart",
+      "bytes": 18000000,
+      "sha256": "21572e7a95e84c32000f3302c543a6400bfa0c0abf96d63c1c28cd638258ffa0"
+    },
+    {
+      "file": "7705_exact_QQ_C0_144_matrix_part_003.gzpart",
+      "bytes": 18000000,
+      "sha256": "3e6871f52340bb10a6e6688855ebe354ec250a490d9c0d612502b872e86888ef"
+    },
+    {
+      "file": "7705_exact_QQ_C0_144_matrix_part_004.gzpart",
+      "bytes": 8477003,
+      "sha256": "d0d8cb2b6949e7f2a136cc051143ef5814f00a90ddcf1773d0e5fe1e3f38c8a4"
+    }
+  ],
+  "whole_gzip_sha256": "c4bf529befabda72a3fc43aa5c3922fae24dbd45272c4b168a97f581f1652dcf",
+  "whole_gzip_bytes": 80477003,
+  "whole_raw_sha256": "866a1caad9092b70ec7ae3895b3b8c2edb2834891709f85a95c442d77fd2ff73",
+  "whole_raw_bytes": 163794095,
+  "source_manifest": "work/7702_fixed_C0_unprojected144_exact_QQ_alternative_manifest.json",
+  "reassembly": "Concatenate the listed .gzpart files in this exact order into one .bin.gz. Check the whole gzip SHA256 and byte count; decompression gives the pinned AS4U version5 exact QQ matrix. Parts are literal byte fragments, not individual gzip streams."
+}

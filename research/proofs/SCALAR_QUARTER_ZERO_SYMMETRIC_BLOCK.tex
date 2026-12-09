@@ -1,0 +1,131 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の対称対称成分零の分類}
+\label{sec:scalar-quarter-zero-symmetric-block}
+$S=\operatorname{Sym}^2V$、$K=\bigwedge^2V$ とする。
+トップテンソルの二対二表示における $S\otimes S$ 成分の零性は、生成元の基底によらない。
+CY層を離れ、まずこの条件を持つスカラー中山 $\pm iI$ を扱う。
+
+\begin{theorem}\label{thm:scalar-quarter-zero-symmetric-block}
+中山自己同型が $\nu=\varepsilon iI$、$\varepsilon=\pm1$ で、
+トップテンソルの $S\otimes S$ 成分が零である対象は、各符号につき次の一同型類だけである。
+\[
+ ab=ba,\quad ac=ca,\quad bc=cb,\qquad
+ da=\varepsilon i\,ad,\quad db=\varepsilon i\,bd,\quad dc=\varepsilon i\,cd.
+ \tag{QS1}
+\]
+両者ともKoszulな四次元AS正則代数で、Hilbert級数は $(1-t)^{-4}$ である。
+二符号の対象は通常同型でない。
+全次数付き自己同型群は
+\[
+ \left\{\begin{pmatrix}G&0\\0&s\end{pmatrix}:G\in GL_3(k),\ s\in k^*\right\}
+ \cong GL_3(k)\times\mathbb G_m.
+ \tag{QS2}
+\]
+特にこの部分には、量子多項式型以外の対象はない。
+この定理は $S\otimes S$ 成分が非零の場合を含まない。
+\end{theorem}
+
+\begin{proof}
+$\varepsilon=1$ とする。規約 $\nu\tau(w)=-w$ は $\tau(w)=iw$ を意味する。
+従って $\tau^2(w)=-w$ であり、二対二平坦化 $F$ は反対称行列である。
+$S\otimes S$ 成分が零なら、候補空間は
+\[
+ (S\wedge K)\oplus\bigwedge^2K
+ \tag{QS3}
+\]
+の七十五次元空間内の巡回核である。
+ここで $q\wedge k$ は $q\otimes k-k\otimes q$ を意味する。
+
+標準体積テンソルを $\Omega$ とし、$T\in\operatorname{End}(V)$ に対して
+\[
+ w_T=(T_1+iT_2-T_3-iT_4)\Omega
+ \tag{QS4}
+\]
+と置く。$T_j$ は第 $j$ 位置に $T$ を作用させる演算子である。
+$\tau\Omega=-\Omega$ から $\tau w_T=iw_T$ が従う。
+また各項は一位置だけの作用であるため、両方の対を同時に対称化すると零になる。
+従って $w_T$ は(QS3)に属する。
+スカラー $T$ は零に写る。
+
+これで全候補を尽くすことも、固定係数の線型代数で確認できる。
+(QS3)の六十混合基底と十五交代基底に全二百五十六巡回式を課した行列の階数は六十である。
+一方、十六個の行列単位の(QS4)による像は階数十五である。
+よって
+\[
+ \operatorname{End}(V)/kI\ \xrightarrow{\ \sim\ }\ \{w:\tau w=iw,\ w_{SS}=0\}
+ \tag{QS5}
+\]
+となる。検証器は全成分、両階数、スカラー核を厳密演算で確認する。
+
+全線型変換との関係は
+\[
+ G^{\otimes4}w_T=(\det G)w_{GTG^{-1}}
+ \tag{QS6}
+\]
+である。従ってトップの非零倍率を除く全同型は、
+$T$ の共役と $T\mapsto aT+bI$、$a\ne0$ の作用で判定できる。
+以下ではこの作用で全Jordan型を調べる。
+
+\paragraph{半単純部分の全固有値型}
+$T=\operatorname{diag}(t_0,t_1,t_2,t_3)$ の場合、$w_T$ は四文字全てを一度ずつ使う語だけに支持される。
+平坦化は、相補的な生成元対 $\{i,j\},\{k,l\}$ の三組に対応する三つの反対称ブロックに分かれる。
+各ブロックは二行二列の行列 $M_{ij|kl}$ を用いて
+$\left(\begin{smallmatrix}0&M\\-M^{\mathsf T}&0\end{smallmatrix}\right)$ と書ける。
+厳密計算により
+\[
+ \det M_{ij|kl}=c_{ij|kl}(t_i-t_j)(t_k-t_l),\qquad c_{ij|kl}\in k^*
+ \tag{QS7}
+\]
+である。三単純以上の固有値型 $1111,211$、または二重二組の型 $22$ では、
+少なくとも二つのブロックが可逆なので $\operatorname{rank}F\ge8$ となる。
+従って必要な階数六を満たさない。
+残る半単純部分は $31$ 型またはスカラーである。
+
+この議論は非半単純行列も制限する。
+Jordan分解を $T=T_s+N$ と書くと、Jordan鎖上の対角共役によって
+$T_s+tN$ は $t\ne0$ で全て $T$ と共役である。
+$t=0$ への特殊化で行列階数は上がらないため
+$\operatorname{rank}F(w_T)\ge\operatorname{rank}F(w_{T_s})$ である。
+従って上で排除した半単純固有値型の全Jordan型も排除される。
+
+$31$ 型ではアフィン作用で二固有値を零と一にし、三次元側のJordan型を調べる。
+スカラー半単純部分ではそれを引いて冪零行列にできる。
+全残存型の厳密階数は次の通りである。
+\[
+\begin{array}{c|c|c}
+ T\text{ の型}&\operatorname{rank}F_{2,2}(w_T)&\operatorname{rank}F_{1,3}(w_T)\\\hline
+ \operatorname{diag}(0,0,0,1)&6&4\\
+ J_2(0)\oplus(0)\oplus(1)&10&4\\
+ J_3(0)\oplus(1)&12&4\\\hline
+ J_4(0)&12&4\\
+ J_3(0)\oplus(0)&10&4\\
+ J_2(0)\oplus J_2(0)&8&4\\
+ J_2(0)\oplus(0)\oplus(0)&6&3
+\end{array}\tag{QS8}
+\]
+零行列はトップ自体が零なので対象でない。
+表の最後の行は一対三階数が三であり、対象AS4の非退化トップ条件に反する。
+従って残るのは最初の一行だけである。
+Jordan鎖の非零係数は共役で一へ規格化できるため、表は特殊な標本ではなく全残存共役型を表す。
+
+\paragraph{存在と全自己同型}
+$T=\operatorname{diag}(0,0,0,1)$ の平坦化像を取ると、六関係は正確に(QS1)の正符号である。
+検証器はその六列の独立性と平坦化像との一致を確認する。
+これは可換多項式環 $k[a,b,c]$ に、$a,b,c$ を一斉に $i$ 倍する自己同型によるOre生成元 $d$ を加えた環である。
+全交換係数が非零の量子多項式環なので、PBW、Koszul性、所要Hilbert級数、AS正則性が従う。
+本稿の量子関係規約では $q_{jd}=-i$ ($j=a,b,c$) であり、
+列積 $\prod_kq_{kj}$ は四生成元全てで $i$ となる。
+従って中山は確かに $iI$ である。
+
+自己同型の行列 $G$ は(QS5)--(QS6)から
+$GTG^{-1}=aT+bI$ を満たす。
+固有値零の重複度三と、一の重複度一は交換できないので $b=0,a=1$ である。
+従って $G$ は $T$ の中心化群、すなわち(QS2)に限られる。
+逆にその全行列は六関係を保つので、これが全自己同型群である。
+負符号は $i\mapsto-i$ の係数共役で得られる。
+中山自己同型の自然性から、異なる二つのスカラー $iI,-iI$ の対象間に同型はない。
+通常同型の存在に関しても、本稿の次数一生成の同型帰着により同じ結論となる。
+\end{proof}
+
+(QS1)は既存のスカラー量子族の一部分であり、新しい量子代数の発見を主張するものではない。
+本節の追加内容は、対称対称成分零という内在的条件の全対象がこの一類だけであるという被覆である。

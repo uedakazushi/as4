@@ -1,0 +1,19 @@
+329進行中（未正式検証）: c000=(a²,ac,bc,cd,d²)に正のOre族が見つかった。次の優先課題はこの固定U模型の完全分類。c101のminAssGTZは90秒でtimeout、同じ再試行はしない。他模型は後回し可。
+c000探索のgood component5: xi2=xi4=xi5=xi8=xi9=0、xi6!=0。xi6=1に正規化、p=xi0,q=xi1,r=xi3,s=xi7,K=pq-rs!=0。全関係は
+ba=ab+i r a²-i q d²,
+bd=db-i p a²+i s d²,
+ac=-i ca, ad=da, cd=i dc,
+bc=-i cb-2i(r a+s d)c.
+基底B=k[a,d][c;tau],tau(a)=ia,tau(d)=idは量子多項式AS3。B上sigma(a)=a,sigma(d)=d,sigma(c)=-ic；delta(a)=i(r a²-q d²),delta(d)=i(-p a²+s d²),delta(c)=-2i(r a+s d)c。deltaがsigma微分であることは量子可換則から手計算で成立、これを正式検証する。A=B[b;sigma,delta]でAS4/(1-t)^4。sourceCは全Pf0、H2=K、他H0。トップ巡回からnu=iI。K!=0で対称射影U全5、c1。K0境界をこの層に含めない。
+全PGL安定化群案: Uの平方l²はa²,d²だけ（b²,c²,ad係数から）。よってa,dを各々スケールまたは交換。ac,cdの像からc→C c。bcの像からb→B b+u a+v d（c加算不可）。従って交換なしの全群a→A a,d→D d,b→B b+u a+v d,c→C c、ABCD!=0。p,q,r,s作用はl=A/B,m=D/Bとして(p,q,r,s)→(l²p/m,m²q/l,l r,m s)。a,d交換は(p,q,r,s)→(q,p,s,r)。b加算は全族の自己同型、c倍率も自由。関係空間一致/逆向き必要性を正式検証する。
+普通同型の正規形案（各nu別、Bell-Zhangの存在同値を適用）:
+(1) r s!=0: r=s=1、p=P,q=Q、PQ!=1。T(P,Q)≅T(P',Q') iff unordered{P,Q}={P',Q'}。
+(2) r s=0,(r,s)!=0:必要ならa,d交換してr!=0,s0；r=p=1,q=h!=0に正規化。V_h≅V_h' iff h=h'。元h=p²q/r³。
+(3) r=s0: p=q1に正規化、一つのW類。p,q非零(K条件)なのでcube rootsで可能。
+異なる3strata間の同型なし。Aut_gr案: T(P,Q),P!=QとV_hはGa²×Gm²。T(P,P)はこれにa,d交換C2（Ga²の2座標を交換）が加わる。Wは(Ga²⋊S3)×Gm²、S3はa→omega a,d→omega²d（b,c固定）、a,d交換で生成。共通(a,d,b)倍率とc倍率のGm²は中心。これらは未正式検証だが手計算済。
+c000全候補被覆に使う計算: 329_c000_xi2_data.singはxi2=1を代入（他全変数保持）。g=xi4,xi6,xi8,xi9の各々についてg H_j∈I2（4×6全てpower1）がinspectで確認。あるH非零なら全g0、Fcol2=2a²になり排除。a,d交換でxi9!=0も排除できるはず、係数作用の再確認必要。
+残るxi2=xi9=0でxi6!=0を1に正規化。329_c000_xi6_data.singでg=xi4,xi5,xi8に対しg H_j∈I6（3×6全てpower1）を確認。Hnonzeroなら全g0、上の正のOre族へ帰着。これら42slotsの明示lift証明書はまだ作っていない。
+閉じたxi2=xi6=xi9=0: 329_c000_block_cert.json（328の方法を流用）でB=C[rows1,3,6,10;cols0,2,4,7,8]。H_IN_MIN3 rank18=18なので全Hは3minorの定数線形結合。各cofactor nのn0n3+n1n2は10個全て恒等零。4minorは[-32K*(xi3xi8-xi4xi7),0,32(xi0xi8-xi3xi4)*(xi3xi8-xi4xi7),0,-32(xi1xi4-xi7xi8)*(xi3xi8-xi4xi7)]、I0に属するはず、liftとHminor係数を保存する必要あり。328の共通vc/cv閉路の論証をそのまま使える。
+他のc旗模型探索: c001はH2以外nil、good成分xi1,3,4,5,6,8,9=0、H2=-xi7³、Fcol2=xi7 a²で排除可能。c010のgood成分2個は(a)xi4,5,6zero、H0/H2非零⇒xi2!=0,Fcol2=2xi2 a²、(b)xi2,3,5,6zero、H1=xi0xi1xi4、Fcol3=2xi1d²。c010はa,d交換でcd000に同値。
+c011はgood成分2個:(a)xi1,3,4,5zero、H2=-xi6³,Fcol2=xi6a²；(b)xi5=0,xi1=xi3=xi6/2,xi2=3xi4、H1=2xi4xi6²,H2=-4xi6³、generic Hilbert[1,4,10,20,42,84]、次数4で排除可能。これらも成分被覆の明示恒等式化はまだ。
+328はformal PASS、PDF全3本再構築、paper714–715視覚確認済。新328と327のF長式overflowをdisplay化して除去（古い他3overflowのみ残存）。329は証明/正式検証が未完成なので成果状態を区別する。

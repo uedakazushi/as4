@@ -1,0 +1,32 @@
+{
+  "status": "PASS_THREE_COMPLETE_MODULAR_KERNEL_JSON_ARCHIVES_DECOMPRESSED_SHA_IDENTICAL",
+  "records": [
+    {
+      "original": "work/7344_degree2_raw.json",
+      "canonical_compressed": "work/7352_modular_kernel_0.json.gz",
+      "raw_sha256": "334c2c936813b060651814b1a921cad01857d71de8826ba024e928971655d776",
+      "raw_bytes": 23583719,
+      "compressed_sha256": "fa730a6d0189b75be84fccebd8f46709be2ec64902cdd0fbcd04db21dbdb4874",
+      "compressed_bytes": 4146564,
+      "restore": "gzip decompress canonical_compressed to original; bytes verified"
+    },
+    {
+      "original": "work/7350_degree2_raw_p1000000009.json",
+      "canonical_compressed": "work/7352_modular_kernel_1.json.gz",
+      "raw_sha256": "1b30666b5a9e30bb9d93577a513186376d96cfdfcc9d0c1d66057983145948f7",
+      "raw_bytes": 23583818,
+      "compressed_sha256": "4f5673352cd16446ebaa400a0e7d92472785fdecf7b7bb6716d4a64e2e90d478",
+      "compressed_bytes": 4146433,
+      "restore": "gzip decompress canonical_compressed to original; bytes verified"
+    },
+    {
+      "original": "work/7350_degree2_raw_p998244353.json",
+      "canonical_compressed": "work/7352_modular_kernel_2.json.gz",
+      "raw_sha256": "d01e37d5a49d15588bd00951c398d9818420a211bc63fc04edaf6d9ad6caca60",
+      "raw_bytes": 23583603,
+      "compressed_sha256": "0d30e091772b2e9b7a2c26d5fa852c8f95dbd984fc106251dab4ab44a3e510f9",
+      "compressed_bytes": 4146175,
+      "restore": "gzip decompress canonical_compressed to original; bytes verified"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "FAILED_UNVERIFIED_MATERIALIZED_FORWARD_TMP_CAPACITY_EXHAUSTED_BEFORE_MANUAL_TERMINATION",
+  "time_utc": "2026-11-06T06:29:48.375131+00:00",
+  "pids": [],
+  "partial_compressed_bytes_before_stop": 5137416192,
+  "progress": "REDUNDANT_SOURCE_COLUMNS 40 ZZ 8352\nREDUNDANT_SOURCE_COLUMNS 80 ZZ 17487\nREDUNDANT_SOURCE_COLUMNS 120 ZZ 26622\nREDUNDANT_SOURCE_COLUMNS 160 ZZ 34974\nREDUNDANT_SOURCE_COLUMNS 200 ZZ 44892\nREDUNDANT_SOURCE_COLUMNS 240 ZZ 53766\nREDUNDANT_SOURCE_COLUMNS 280 ZZ 64206\nERROR output/hash\n",
+  "reason": "Producer had already stopped with ERROR output/hash, /tmp 100% full. No adopted matrix and no final forward report. The manual termination query found no live process.",
+  "next": "Record partial SHA/integrity then remove only this reproducible partial cache. Precompute all pivot multipliers in one strict parent pass, then stream forward child through inverse using complete operator file and full parent byte hashes; retain physical parent as virtual-view base.",
+  "partial_compressed_sha256": "c09fd96117b41f5c992fe87109e2a49bd9394296ad82d7e2dd72dcac17dfd55c",
+  "partial_compressed_bytes": 5137416192,
+  "final_native_log": "REDUNDANT_SOURCE_COLUMNS 40 ZZ 8352\nREDUNDANT_SOURCE_COLUMNS 80 ZZ 17487\nREDUNDANT_SOURCE_COLUMNS 120 ZZ 26622\nREDUNDANT_SOURCE_COLUMNS 160 ZZ 34974\nREDUNDANT_SOURCE_COLUMNS 200 ZZ 44892\nREDUNDANT_SOURCE_COLUMNS 240 ZZ 53766\nREDUNDANT_SOURCE_COLUMNS 280 ZZ 64206\nERROR output/hash\n",
+  "final_report_absent": true,
+  "time_recorded_utc": "2026-11-06T06:30:53.798750+00:00",
+  "partial_physical_cache_removed": true,
+  "removed_dangling_work_links": [
+    "work/7455_actual_delta_squared_redundant_projection_factorized.bin.gz.incomplete",
+    "work/7455_actual_delta_squared_redundant_projection_factorized.bin.gz"
+  ],
+  "verified_primary_compressed_SHA_freshly_matches": true,
+  "tmp_free_bytes_after_release": 5137416192,
+  "gzip_integrity_test_not_run": "Sandbox could not start while/tmpwasfull; recorded compressedSHA and producerfailure/reportabsence suffice to discard an unverified new output.",
+  "cleanup_time_utc": "2026-11-06T06:34:26.564083+00:00"
+}

@@ -1,0 +1,36 @@
+\clearpage
+\section{三活性混合係数と二方向以下の補正の全域排除}
+\label{sec:scalar-quarter-three-mixed-two-active-excluded}
+\begin{theorem}\label{thm:scalar-quarter-three-mixed-two-active-excluded}
+平方ネットの六係数表示で $ABC\ne0$ かつ $DEF=0$ の全対象は非正則である。
+従って残る未排除部分は六係数全てが非零の部分だけである。
+\end{theorem}
+\begin{proof}
+$A=B=C=1$ と規格化し、$D=E=F=0$ は既証のブロック排除を適用する。
+他の部分は符号付き置換と必要な対角規格化により
+\[
+ U_{x,y}=\langle ab+cd,ac+bd+xcd,ad+bc+ybd,b^2,c^2,d^2\rangle,
+ \qquad x\in k,\quad y\ne0
+\]
+に尽くされる。元の完全巡回行列の単位ピボット計算と全値核の特殊化を独立に行い、
+九次元完全核の一致を確認した。使用する分母は $y$ の冪だけであり、$x=0$ を含む。
+
+対応する交代行列を $C$ とし、$C'=yC$ と置く。
+全係数は $\mathbb Q[x,y]$ の多項式になり、$y\ne0$ 上で階数と対称ブロックの可逆性は変わらない。
+$P=\operatorname{Pf}(C'_{SS})$、$Q_\alpha=\operatorname{Pf}(C'_\alpha)$ とする。
+全九恒等式
+\[
+ yPv_j=\sum_{\alpha,\,r+s\le2}c_{j,\alpha,r,s}x^ry^sQ_\alpha,
+ \quad c_{j,\alpha,r,s}\in\mathbb Q,\quad 0\le j\le8
+ \tag{QAT1}
+\]
+を元の有理数多項式環で厳密照合した。
+有限体は行選択と係数候補の生成に用いるだけで、
+採用した証明書の九恒等式は全係数一致を確認し、再生時にも直接検証する。
+任意のパラメータ多項式を分母に加えていない。
+
+階数六かつ対称ブロック可逆の候補では $Q_\alpha=0$、$P\ne0$ が必要である。
+既知の $y\ne0$ と(QAT1)より全 $v_j=0$ となり、三次斉次式 $P$ の非零性に矛盾する。
+従って $x$ の零値・全特殊値を含む表示領域全体が排除される。
+零補正ブロックと符号付き置換を合わせて主張を得る。
+\end{proof}

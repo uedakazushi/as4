@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "scope": "Four-quadratic quotient is the Koszul dual of a nondegenerate four-dimensional Sklyanin algebra.",
+  "parameter_domain": "a4=-1; lambda=r²; lambda(lambda-1)(lambda+1)(lambda²-6lambda+1)!=0",
+  "quotient_quadrics": [
+    "Matrix([[0], [0], [0], [0], [2*r**2], [0], [0], [0], [0], [0], [-a**2*r**2*(r**2 - 1)], [0], [0], [0], [0], [a**2*(r**2 - 1)]])",
+    "Matrix([[0], [0], [0], [0], [0], [0], [r**2 + 1], [0], [0], [a*(r**2 - 1)], [0], [0], [2*a**3], [0], [0], [0]])",
+    "Matrix([[0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [1], [0], [0], [1], [0]])",
+    "Matrix([[0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [r**2], [0], [0], [0], [0], [-a**2]])"
+  ],
+  "basis_change": "Matrix([[1, 1, 0, 0], [a**3, -a**3, 0, 0], [0, 0, 1, 1], [0, 0, a**3/r, -a**3/r]])",
+  "rank_ten_minor": {
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11
+    ],
+    "columns": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      16,
+      17,
+      18,
+      19
+    ],
+    "determinant": "-2*r**4*(r**2 + 1)**3"
+  },
+  "sklyanin_coefficients": [
+    [
+      "-a*(a**2 + 1)/((r - 1)*(r + 1))",
+      "a*(a**2 + 1)/(2*r)"
+    ],
+    [
+      "a*(a**2*r**2 + a**2 - a*r**2 + 2*a*r + a + r**2 + 1)/(r**2 + 2*r - 1)",
+      "a*(a**2*r**2 + a**2 + a*r**2 - 2*a*r - a + r**2 + 1)/(r**2 + 2*r - 1)"
+    ],
+    [
+      "a*(a**2*r**2 + a**2 - a*r**2 - 2*a*r + a + r**2 + 1)/(r**2 - 2*r - 1)",
+      "-a*(a**2*r**2 + a**2 + a*r**2 + 2*a*r - a + r**2 + 1)/(r**2 - 2*r - 1)"
+    ]
+  ],
+  "sklyanin_parameters": [
+    "-2*r/((r - 1)*(r + 1))",
+    "(2*a**3*r**4 - 4*a**3*r**3 - 4*a**3*r - 2*a**3 - 2*a*r**4 + 4*a*r**3 + 4*a*r + 2*a + 3*r**4 - 4*r**3 + 6*r**2 + 4*r + 3)/(r**2 + 2*r - 1)**2",
+    "-(2*a**3*r**4 + 4*a**3*r**3 + 4*a**3*r - 2*a**3 - 2*a*r**4 - 4*a*r**3 - 4*a*r + 2*a + 3*r**4 + 4*r**3 + 6*r**2 - 4*r + 3)/(r**2 - 2*r - 1)**2"
+  ],
+  "parameter_equation_residual": "zero",
+  "excluded_values_test": "Every zero/pole and each alpha_i=0,+1,-1 is supported on the stated finite excluded set.",
+  "normalization": "Choose c1²=v2 v3,c2²=v1 v3,c0=1,c3=v1 c1/c2, so ci/(cj ck)=1/vi.",
+  "reference": "Smith–Stafford, Compositio Math.83(1992), Theorem0.3, equations(0.2.1)-(0.2.2), and the Koszul complex proof in Section5.4.",
+  "consequence": "The quotient B is Koszul and Frobenius, with H_B=(1+t)^4.",
+  "remaining": "Lift from B to the original candidate: certify normality/regularity of the four quadrics and the applicable Koszul transfer; all excluded parameters and infinity remain separate."
+}

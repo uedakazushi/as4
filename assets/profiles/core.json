@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "description": "研究文書・context・通常checkの入口。外部データ0件。数学検証や既存データの移行完了を意味しない。",
+  "assets": [],
+  "commands": [
+    "python3 scripts/research_context.py",
+    "python3 scripts/check_project.py"
+  ]
+}

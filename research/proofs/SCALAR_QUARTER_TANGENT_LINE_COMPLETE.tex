@@ -1,0 +1,153 @@
+\clearpage
+\section{スカラー中山 $\pm iI$ の接する二次式鉛筆部分の完全分類}
+\label{sec:scalar-quarter-tangent-line-complete}
+\begin{theorem}\label{thm:scalar-quarter-tangent-line-complete}
+中山自己同型が $\sigma I$、$\sigma=\pm i$、実交換子次元が二であるとする。
+対称射影 $U$ の共通直線を定義する二次元一次式空間 $L$ があり、
+$U\cap\operatorname{Sym}^2L$ が平方の円錐曲線に接する鉛筆である部分は、
+各符号で次の互いに非同型な二対象だけである。
+\[
+\begin{array}{c|llllll}
+ &ba&ca&cb&da&db&dc\\\hline
+ P&\sigma ab&ac&-\sigma bc&ad&-\sigma bd&cd+a^2\\
+ J&\sigma ab&ac&-\sigma bc&ad+\sigma a^2&-\sigma bd-2\sigma ab&cd
+\end{array}
+\tag{QT1}
+\]
+各列の上段の語を下段の式に等置する。
+両者の対称射影は $U=\langle a^2,ab,bc,bd\rangle$ である。
+$P$ の全次数付き自己同型は
+\[
+\begin{aligned}
+ a&\mapsto Aa,&b&\mapsto Bb,\\
+ c&\mapsto Cc+Ed+ua,&d&\mapsto Dc+Fd+va,
+ \qquad AB\ne0,\quad CF-DE=A^2.
+\end{aligned}
+\tag{QT2}
+\]
+$J$ の全次数付き自己同型は
+\[
+ a\mapsto Aa,\quad b\mapsto Bb,\quad c\mapsto Cc,\quad
+ d\mapsto Ad+Dc+va,
+ \qquad ABC\ne0.
+ \tag{QT3}
+\]
+\end{theorem}
+\begin{proof}
+正符号で証明し、負符号は係数共役とする。
+$L=\langle a,b\rangle$、$M=\langle c,d\rangle$、
+$K_0=U\cap\operatorname{Sym}^2L=\langle a^2,ab\rangle$ とできる。
+$U\subset LV$ なので、その $L\otimes M$ への像 $P_0$ は二次元である。
+$U$ は $K_0$ と、$P_0$ の各元に $b^2$ の倍数を加えた二つの持上げで記述できる。
+$P_0\to bM$ の階数 $r$ を用いて、全射影を次の八型に帰着する。
+\[
+\begin{array}{c|l}
+ r& a^2,ab\text{ に加える二次式}\\\hline
+2&bc,bd;\qquad bc,(a+b)d;\qquad bc,ac+bd\\
+1&bc+ad,ac+\epsilon b^2;\qquad bc,ad+\epsilon b^2\quad(\epsilon=0,1)\\
+0&ac+b^2,ad
+\end{array}
+\tag{QT4}
+\]
+その網羅性を説明する。$r=2$ では $bM$ 射影を恒等写像にし、
+$aM$ 射影を二次行列 $T$ で表す。
+$c,d$ に $b$ の倍数を加えることで二つの $b^2$ 持上げを消せる。
+残る $T$ への作用は共役と $T\mapsto\alpha T+\beta I$、$\alpha\ne0$ である。
+従ってスカラー、相異なる固有値、非自明 Jordan の三型を得る。
+
+$r=1$ では、基底を選んで $P_0=\langle bc+a\ell_1,a\ell_2\rangle$ とする。
+$\ell_2$ が $c$ に比例する場合は、第二生成元を引いて
+$\ell_1$ の $c$ 成分を消し、四変数簡約性から残る $d$ 係数が非零である。
+よって $P_0=\langle bc+ad,ac\rangle$ となる。
+$\ell_2,c$ が独立なら $\ell_2=d$ とし、第二生成元を引き、$b$ に $a$ の倍数を加えて
+$P_0=\langle bc,ad\rangle$ にできる。
+どちらも第一持上げの $b^2$ 係数は $c$ の変更で消える。
+第二持上げの係数は、$a,b,c,d$ の非零対角変換で零または一にできる。
+$r=0$ では $P_0=aM$ であり、持上げ係数ベクトルが非零なら $(1,0)$ に移せる。
+零なら $U=aV$ で、既に共通因子部分の分類から排除済みである。
+これで全持上げとその零境界を含めて(QT4)を得た。
+
+各型の全四十五巡回係数系を解く。
+表の順に核次元は $7,5,5,7,5,7,5,7$ となる。
+各基底の第一元を $a^2$ とし、係数交代行列を $B$ とする。
+$B$ の第一行・列を除いた九次行列の階数が四以下なら、
+$\operatorname{rank}B=6$ のとき $a^2\in\operatorname{im}B$ である。
+実際、そうでなければ $\ker B$ に第一座標が非零の元があり、
+それを第一基底へ選び直すと $B$ の階数は残る九次行列と同じになるため矛盾する。
+従ってこの条件は平方関係障害による排除を与える。
+
+$bc,bd$ 型と $bc,ad$ 型を除く六型では、
+九次行列の全八十四個の六次主 Pfaffian の平方が、
+$B$ の八次主 Pfaffian イデアルに属する。
+全係数・非局所化の厳密イデアル所属として確認し、六型を全て排除する。
+これは一般階数だけを使う議論ではない。
+
+$bc,ad$ 型の七係数を $t_0,\ldots,t_6$ とする。
+$t_6=0$ では先の九次行列の全六次 Pfaffian が零となる。
+$t_6\ne0$ で全八次 Pfaffian を零とすると
+\[
+ t_1=0,\qquad t_2=2it_4,\qquad t_0t_6=-it_3t_4
+ \tag{QT5}
+\]
+が必要となる。これを代入した対称射影四行の全二百十個の四次小行列式は恒等的に零である。
+従って実対称射影の次元が三以下になり、この型も全て排除される。
+
+残る $U=\langle a^2,ab,bc,bd\rangle$ の全核は七次元である。
+まずその全安定化群を求める。
+$U$ 内の平方は $a^2$ の倍数だけなので $a\mapsto Aa$ である。
+また $aV\cap U=\langle a^2,ab\rangle$ より $b\mapsto Bb+\gamma a$ となる。
+$c,d$ の像の $M$ 成分は独立であるから、$bc,bd$ の像に $ac,ad$ 成分が出ない条件は $\gamma=0$ を強制する。
+$b^2$ 成分が出ない条件も合わせると、全群は
+\[
+ G=\begin{pmatrix}A&0&u&v\\0&B&0&0\\0&0&C&D\\0&0&E&F\end{pmatrix},
+ \qquad AB(CF-DE)\ne0
+ \tag{QT6}
+\]
+である。従って指定直線の保存群だけでなく、全代数同型を検出できる。
+
+$\Delta=CF-DE$ とすると七係数への作用は
+\[
+\begin{aligned}
+t'_0&=A^2B(At_0-it_1u-it_2v),\\
+(t'_1,t'_2)&=A^2B(Ct_1+Dt_2,Et_1+Ft_2),\\
+t'_3&=B^2(ACt_3+ADt_4+Ct_6v-Dt_6u),\\
+t'_4&=B^2(AEt_3+AFt_4+Et_6v-Ft_6u),\\
+t'_5&=AB\Delta t_5,\qquad t'_6=B^2\Delta t_6.
+\end{aligned}
+\tag{QT7}
+\]
+これを全係数行列上で直接確認する。
+$t_5\ne0$ なら八次 Pfaffian 条件は $t_3=t_4=t_6=0$ を強制する。
+このとき $(t_1,t_2)=0$ かつ $t_0=0$ なら $a^2$ の射影行が零なので対象ではない。
+$(t_1,t_2)=0,t_0\ne0$ は $t_0=t_5=1$ へ移り、
+$(t_1,t_2)\ne0$ は $t_1=t_5=1$、他を零へ移る。
+実際、後者では二次可逆行列でベクトルを整え、$u,v$ で $t_0$ を消し、
+残る対角係数と射影倍率で二つの非零値を正規化する。
+前者でも $A^2/\Delta$ と射影倍率を独立に選べる。
+これらはそれぞれ(QT1)の $P,J$ を与える。
+
+$t_5=0$ の全八次 Pfaffian イデアルは
+\[
+ (t_1t_6E_0,t_2t_6E_0),\qquad E_0=t_0t_6-it_1t_4+it_2t_3
+ \tag{QT8}
+\]
+である。$t_6=0$、または $(t_1,t_2)=0$ なら平方障害が生じる。
+それ以外は $E_0=0$ であり、(QT7)で $A=B=C=F=1,D=E=0$、
+$u=t_4/t_6,v=-t_3/t_6$ とすれば $t'_0=t'_3=t'_4=0$ となる。
+二次可逆行列、$A,B$、射影倍率により残る全対象は
+\[
+ (t_0,t_1,t_2,t_3,t_4,t_5,t_6)=(0,1,0,0,0,0,1)
+ \tag{QT9}
+\]
+へ移る。この代表の三次元数は厳密に $\dim A_3=22$ なので排除される。
+以上で全七係数と全零境界を処理した。
+
+$P,J$ はともに順序 $a<b<c<d$ で四つの重なりが解消する。
+従って PBW、Koszul、所定の Hilbert 級数を持つ。
+巡回テンソルの一次・中間平坦化階数はそれぞれ四・六であり、
+有限 Koszul 双対の完全対から Frobenius 性、AS 正則性と指定した中山を得る。
+$t_1,t_2$ が同時に零かどうかは(QT7)で不変なので二対象は非同型である。
+$P$ の射影安定化条件は $\Delta=A^2$ だけで(QT2)を得る。
+$J$ では $u=E=0,F=A$ となり(QT3)を得る。
+異符号の区別と非次数付き同型の存在の扱いは既述の通りである。
+\end{proof}

@@ -1,0 +1,46 @@
+REDUCED_INPUT twozero NVAR 9 TERMS [27, 113, 34, 111, 219, 129, 55, 191, 192, 188, 550, 554, 160, 193, 493, 49]
+twozero RETURN 0 SECONDS 0.23 BYTES 432  0.12 sec  56.4%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                     9
+#terms in basis                  16
+#pairs reduced                  743
+#GM criterion                 59635
+#redundant elements             339
+#rows reduced                  1982
+#zero reductions                546
+max. matrix data               2501 x 2427 (2.537%)
+max. symbolic hash table size  2^13
+max. basis hash table size     2^16
+-----------------------------------------
+
+
+
+------------------------------------------------------------------------------------
+msolve overall time           0.22 sec (elapsed) /  0.22 sec (cpu)
+------------------------------------------------------------------------------------
+
+REDUCED_INPUT onezero NVAR 10 TERMS [262, 873, 577, 1082, 1462, 873, 577, 1462, 1082, 1324, 2945, 2945, 1139, 1139, 2600, 376]
+onezero RETURN -11 SECONDS 1.81 BYTES 0                                                     0 new kernel elements      0.83 | 0.83
+  9      26      26     157 x 18635       7.75%       26 new       0 zero
+STDERR
+
+--------------- INPUT DATA ---------------
+#variables                      10
+#equations                      15
+#invalid equations               0
+field characteristic    1000000007
+homogeneous input?               0
+signature-based computation      0
+monomial order                 DRL
+basis hash table resetting     OFF
+linear algebra option            2
+initial hash table size     131072 (2^17)
+max pair selection             ALL
+reduce gb                        1
+#threads                         1
+info level                       2
+generate pbm files               0
+------------------------------------------

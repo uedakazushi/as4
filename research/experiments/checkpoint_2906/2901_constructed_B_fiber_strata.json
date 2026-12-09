@@ -1,0 +1,18 @@
+{
+  "status": "EXACT_FIBER_COUNTS_WITHIN_CONSTRUCTED_B_FAMILY_NOT_ORIGINAL_COVERAGE",
+  "parameter_quadric": "eta + t**2 + t*xi",
+  "P": "-(t + 1)**4*(2*t + xi)**2*(3*t + 2*xi - 1)/(2*t)",
+  "base_open": "eta nonzero",
+  "boundary_curves": {
+    "discriminant": "-4*eta + xi**2",
+    "forbidden_t_minus1": "eta - xi + 1",
+    "forbidden_other_root": "9*eta - 2*xi**2 - xi + 1"
+  },
+  "B_class_counts": "0 on discriminant; 1 on line or conic away from discriminant; 2 elsewhere, within the constructed B family only.",
+  "common_tangency_point": [
+    2,
+    1
+  ],
+  "known_Ay_addition": "At xi=0, one additional proved Ay class; generic eta gives total3 among known families, eta=-1 or -1/9 gives2. Full original nonzero candidate coverage still unproved.",
+  "scope": "Algebraic fiber calculation for already proved constructed family and its exact isomorphism invariants; no upper bound for all original AS candidates is asserted."
+}

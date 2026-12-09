@@ -1,0 +1,69 @@
+\begin{proposition}\label{prop:moduli-regular-unipotent-ore}
+表 (UJ) の第四行の全通常逆 twist 像は単一平方成分 $Y_{953}$ と単一積成分 $Y_{956}$ の双方に含まれる。
+従って正則単冪標識全体の四つの相対成分のうち、全 AS 成分となるものは
+$Z_{J,\mathrm{II}}$ だけである。
+\end{proposition}
+\begin{proof}
+$x,y,z,t=e_0,e_1,e_2,e_3$ と書く。第四行の交代六列を逆順語で簡約すると、
+元の CY 代数は $P[t;\delta]$, $P=k[x,y,z]$ となり
+\[
+ \delta(x)=b x^2,\quad \delta(y)=bxy-u x^2,\quad
+ \delta(z)=2b y^2-3b xz-u xy-lx^2 .                                      \tag{UD}
+\]
+ここで $J|_P$ は $x,y,z$ を $0,x,y$ に送る。
+$k[[s]]$ 上で $D_s=J+s\operatorname{diag}(0,1,2,0)$ を取る。
+$P$ 上の二次導分 $\delta_s$ に $[D_s|_P,\delta_s]=0$ および
+$\operatorname{div}\delta_s=0$ を課す。これらは係数の線形方程式である。
+特殊ファイバーの解はちょうど (UD) の三次元空間である。
+一般ファイバーでは $P_1$ の固有基底 $X,Y,Z$ を固有値 $0,s,2s$ の順に選ぶと解は
+\[
+ \delta_s(X)=A X^2,\qquad \delta_s(Y)=B XY,\qquad
+ \delta_s(Z)=C XZ+K Y^2,\qquad 2A+B+C=0.
+\]
+従って階数は一定で、単元小行列で解くことにより特殊ファイバーの全点が持ち上がる。
+一般係数の持上げでは $K\ne0$ とし、$A$ も一般に選べる
+（核は自由加群であり、持上げにその $s$ 倍を加えられる）。
+両ファイバーの線形計算と (UD) は \path{code/verify_moduli_regular_unipotent_ore.py} で検証する。
+全係数で微分 Ore 拡大なので AS 性は全次数で成り立つ。
+
+$D_s(t)=z$ かつ $P$ は可換なので、$D_s$ は $P[t;\delta_s]$ の次数零導分に延びる。
+各次数で $D_s$ は $s$ を法として冪零であり、完備環上で $H_s=\exp(D_s/4)$ が収束して自己同型を与える。
+$H_s$ による右 twist の六関係は自由な関係空間から可逆な $I\otimes H_s^{-1}$ で移したものであり、
+$s=0$ では (UJ) の所望の逆 twist が得られる。一般ファイバーで $t$ から
+$P_1$ の元を引き $T$ として $D_s(T)=\rho X$ とできる。$X,T$ は重み零、$Y,Z$ は重み一、二となり、
+この重みは $D_s$ の半単純部と可換な $H_s$ による twist 後も残る。
+$H_s$ は $X,T,Y,Z$ をそれぞれ $X,T+\rho X/4,vY,v^2 Z$, $v=\exp(s/4)$ に送る。
+従って積 $a*b=aH_s(b)$ では
+\[
+ T*X-X*T=(A-\rho/4)X^2 .
+\]
+一般には $A\ne\rho/4$ で、重み零の基礎面は Jordan 面となる。
+$Z*X$ の交換には平方補正がなく、$Z*T$ の交換にのみ $Y*Y$ の非零倍が現れる
+（$K\ne0$ と $v\ne0$ による）。従って定理\ref{thm:moduli-torus-0012}の Jordan 面で
+$\ell(X)=0$ の場合、すなわち同証明の一支持の量子変形に当たる。
+これは $Y_{953}$ に入る。その閉性により元の全特殊ファイバーも含まれる。
+
+第四の対角重みを一に変えると、別の包含先も決まる。
+今度は $D_s(t)=z+st$ であり、持ち上げる線形条件は
+$[D_s|_P,\delta_s]=s\delta_s$, $\operatorname{div}\delta_s=0$ となる。
+一般解は
+\[
+ \delta_s(X)=AXY,\qquad \delta_s(Y)=BXZ+CY^2,\qquad
+ \delta_s(Z)=DYZ,\qquad A+2C+D=0
+\]
+で、再び両ファイバーの次元は三である。$B\ne0$ とできる。
+$T$ を取り直すと $H_s(T)=v(T+\rho Y/4)$ となる。
+重み一の二面は $\langle T,Y\rangle$ であり、二端点の積は
+\[
+ X*Z=(v/B)\bigl(T*Y-Y*T-(C-\rho/4)Y*Y\bigr),\qquad Z*X=v^{-2}X*Z .
+\]
+従って二つの端点積は比例し、非退化な交代形または Jordan 形である。
+定理\ref{thm:moduli-torus-0112-complete}の比例積の変形により一般ファイバーは
+$Y_{956}$ に入る。ゆえに第四行の全係数が相異なる二成分の交叉に属する。
+
+第一行は定理\ref{thm:moduli-regular-unipotent-1983}で $Y_{1983}$ に、
+第三行は命題\ref{prop:moduli-regular-unipotent-third-quantum}で $Z_{\rm q}$ に含まれる。
+これら三つの包含先はいずれも相対成分の次元十五より大きい。
+命題\ref{prop:moduli-unipotent-regular-sources}と定理\ref{thm:moduli-regular-unipotent-cy-component}
+を合わせれば最後の主張が従う。
+\end{proof}

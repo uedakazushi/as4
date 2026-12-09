@@ -1,0 +1,66 @@
+{
+  "purpose": "Workspace-local FFLAS-FFPACK/Givaro/OpenBLAS finite-field rank computation; no global install/configuration/auth changes",
+  "packages": [
+    {
+      "url": "https://deb.debian.org/debian/pool/main/f/fflas-ffpack/fflas-ffpack_2.5.0-2_amd64.deb",
+      "file": "fflas-ffpack_2.5.0-2_amd64.deb",
+      "bytes": 15844,
+      "sha256": "94ec2a1d1ddbde74cc99bd51d8079c082292eddd508bcfcbfb4a4e8b7ff50b94"
+    },
+    {
+      "url": "https://deb.debian.org/debian/pool/main/f/fflas-ffpack/fflas-ffpack-common_2.5.0-2_all.deb",
+      "file": "fflas-ffpack-common_2.5.0-2_all.deb",
+      "bytes": 229728,
+      "sha256": "8571c163e8883a22144f5e5a7463805572770df502ecbc8cfdb06511951f3d47"
+    },
+    {
+      "url": "https://deb.debian.org/debian/pool/main/g/givaro/libgivaro-dev_4.2.0-3_amd64.deb",
+      "file": "libgivaro-dev_4.2.0-3_amd64.deb",
+      "bytes": 286120,
+      "sha256": "03c248d62f5d3aa2cdc7c63acd0542a4008cb0eb9589fc45a4fea892e24e840e"
+    },
+    {
+      "url": "https://deb.debian.org/debian/pool/main/g/givaro/libgivaro9_4.2.0-3_amd64.deb",
+      "file": "libgivaro9_4.2.0-3_amd64.deb",
+      "bytes": 76140,
+      "sha256": "6bab61165fc49119767148b064a116a1c85beb7b6e812051e1659e62d3fb9d2c"
+    },
+    {
+      "url": "https://deb.debian.org/debian/pool/main/o/openblas/libopenblas0-pthread_0.3.21+ds-4_amd64.deb",
+      "file": "libopenblas0-pthread_0.3.21+ds-4_amd64.deb",
+      "bytes": 6709044,
+      "sha256": "4f7e4561dbfa9286c671c91350204fbda7afad675500e59cd4a56f84604844f8"
+    },
+    {
+      "url": "https://deb.debian.org/debian/pool/main/o/openblas/libopenblas-pthread-dev_0.3.21+ds-4_amd64.deb",
+      "file": "libopenblas-pthread-dev_0.3.21+ds-4_amd64.deb",
+      "bytes": 4971360,
+      "sha256": "71325c822115f962bfe85c529f3b839e67f0fb6127f0918ebc2bd6ea3d527950"
+    },
+    {
+      "url": "https://deb.debian.org/debian/pool/main/f/fflas-ffpack/fflas-ffpack_2.5.0-3_amd64.deb",
+      "file": "fflas-ffpack_2.5.0-3_amd64.deb",
+      "bytes": 15948,
+      "sha256": "cf7e1fb89f3ac430e2dd12e2898c6207c9523a99b377f73dba9ebc3ca400fe2f"
+    },
+    {
+      "url": "https://deb.debian.org/debian/pool/main/f/fflas-ffpack/fflas-ffpack-common_2.5.0-3_all.deb",
+      "file": "fflas-ffpack-common_2.5.0-3_all.deb",
+      "bytes": 229776,
+      "sha256": "7232d171c44fe72659a30c25dc50e6807990f67b1d2f916c5da475c18b5445b2"
+    },
+    {
+      "url": "https://deb.debian.org/debian/pool/main/g/givaro/libgivaro-dev_4.2.1-1_amd64.deb",
+      "file": "libgivaro-dev_4.2.1-1_amd64.deb",
+      "bytes": 288832,
+      "sha256": "c8c40d20da1f4954a7977452131a2e0cfd6f9af08faac4e7a9eaa45111a09f8e"
+    },
+    {
+      "url": "https://deb.debian.org/debian/pool/main/g/givaro/libgivaro9_4.2.1-1_amd64.deb",
+      "file": "libgivaro9_4.2.1-1_amd64.deb",
+      "bytes": 77688,
+      "sha256": "6a7528d298515decfb403e6e455403c843466fff8a3cbaed199c92bd61b52b41"
+    }
+  ],
+  "compatibility_note": "Old4.2.0headersfailedGCC14RandomIntegerIteratorassignment; use4.2.1andFFLAS2.5.0-3. OpenBLASremains0.3.21+ds-4. No computations adopted from failed compile."
+}

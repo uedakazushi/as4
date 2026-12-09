@@ -1,0 +1,45 @@
+{
+  "status": "PASS_INDEPENDENT_PURE_PYTHON_FRACTION_AND_INTEGER_FULL_COEFFICIENT_QUADRATIC_CARRIER_UNITS",
+  "input_raw_sha256": "bef8fe73efc164b921ada637e7bc0cad117b4dc12e38334794177f984d3a1822",
+  "unit_identity_file": "work/8313_quadratic_carrier_units.json",
+  "unit_identity_file_sha256": "ca5c87576b92a226425e2021c53c5e1a6131a6e114ace5482bb1fb002214c33e",
+  "results": [
+    {
+      "word": 17592186175744,
+      "source_keys": [
+        1419,
+        216,
+        178
+      ],
+      "independent_full_ZZ_coefficient_identity": true,
+      "common_denominator_bits": 810,
+      "tampered_constant_rejected": true
+    },
+    {
+      "word": 8590000129,
+      "source_keys": [
+        1419,
+        216,
+        178
+      ],
+      "independent_full_ZZ_coefficient_identity": true,
+      "common_denominator_bits": 2743,
+      "tampered_constant_rejected": true
+    },
+    {
+      "word": 8858435584,
+      "source_keys": [
+        1419,
+        216,
+        178
+      ],
+      "independent_full_ZZ_coefficient_identity": true,
+      "common_denominator_bits": 3054,
+      "tampered_constant_rejected": true
+    }
+  ],
+  "all_actual_q_e_N_records_matched": true,
+  "unknown_parameter_inverse_used": false,
+  "matrix_operation_applied": false,
+  "seconds": 0.16781885299133137
+}

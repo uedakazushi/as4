@@ -1,0 +1,64 @@
+\subsection{対角分岐の非自明な符号自己同型を持つ全対象}
+\label{subsec:minus-star-graph-invertible-fixed}
+\begin{theorem}\label{thm:minus-star-graph-invertible-fixed}
+定理\ref{thm:minus-star-graph-invertible-orbits}の対角表 (ID) で $B=D=0$ とする。
+非水平候補は $g\ne0$ のとき、かつそのときに限り、所定の四次元 Koszul AS 正則代数を与える。
+$A=0$ の直線以外では $AC(C-1)(A-C)\ne0$ で、
+\[
+ j=(C-1)/(AC),\qquad k=0,\qquad s=1/(C(A-C)),\qquad
+ g=-s-j=-\frac{A-C+1}{A(A-C)}.
+\]
+従ってこの部分の正則域は $A\ne C-1$ である。$(A,C)$ の違う正則点は非同型であり、
+例外直線の正則点とも交わらない。全群と単冪中央化群は同定理の通りである。
+\end{theorem}
+\begin{proof}
+$A=0$ は定理\ref{thm:minus-star-graph-invertible-line}による。
+$A\ne0$ なら $\eta=-C^2$, $H=C(A-C)$、非水平条件 $j\ne0$ から表示の制限を得る。
+元の平坦化の像は六関係
+\[
+\begin{aligned}
+ xy&=-szt,& yx&=s tz,&[x,z]&=-g[z,t],\\
+ \{x,t\}&=-C[y,z],& \{y,t\}&=Cs[z,t],&
+ Ax^2+Cy^2-C[y,z]+z^2+jt^2&=0
+\end{aligned}
+\]
+である。六式は語 $xy,yx,xz,xt,yt,xx$ で行列式 $A$ を持ち、
+\path{code/verify_scalar_minus_one_odd_star_graph_invertible_fixed.py} は
+巡回トップの全列のこの基底展開を検算する。$A=C-1$ の関数体 $\mathbb Q(C)$ での四次元数は $36$。
+四次の関係行列は $C(C-1)\ne0$ 上で定義されるため、商次元の上半連続性から全点を排除できる。
+
+以下 $A-C+1\ne0$。二元形式の等方線と双対代数の一次零化線を使い
+$u^2=-A$, $v^2=C/j$ と取る。双対生成元の線を
+$L_\pm=k(x\pm uz)$, $N_\pm=k(y\pm vt)$ とする。
+前定理の四平面と二超平面を次で置き換える。
+\[
+\begin{array}{ll}
+ P_0=\langle x+uz,z\rangle,&
+ P_1=\langle x-uz,x/u^2-y/(Cu)+t\rangle,\\
+ P_2=\langle y+vt,t\rangle,&
+ P_3=\langle y+vt,Cx/v+y+z\rangle,\\
+ H=P_0+ky,&K=P_2+kz .
+\end{array}
+\]
+二つの $L$ の一次右零化線は各々自身、二つの $N$ のそれは互いである。
+各平面で表示の第一生成線から第二生成元を加えた colon の生成空間は
+$P_0\to P_1\to P_2\to P_3\to P_0$ の次の平面である。
+$P_0\subset H$ と $P_2\subset K$ の colon はそれぞれ $K,H$、
+$H\subset E_1$ で $t$ を加える colon は $E_1$ となる。
+
+全係数での検算は二つの平方根を独立に扱う。
+$P_0,P_1$ の出発時は $A=-h^2$, $h=u$、$P_2,P_3$ では $A=h^2(C-1)/C^2$, $h=v$ とする。
+各々 $hC(C-1)(A-C)(A-C+1)$ の分子の既約因子を逆元にした環で計算する。
+このとき $j,s$ と表示の全生成元は同じ環にある。前の場合 $P_1$ の次は
+$\langle y,t\rangle$、後の場合 $P_3$ の次は $\langle x,z\rangle$ と書けて、他方の平方根は不要である。
+六関係の係数行列 $R_i$ から $b^{\mathsf T}R_i$ を並べる一次積行列を使う。
+左右の線の階数三、各平面の積の階数五と共通左一次零化空間の消滅、両超平面の積の階数六を
+上記コードで検算する。各一次 colon の候補を掛けて小さいイデアルの列に加えた行列は
+追加前と同じ階数を持つ。消去の各段で逆元にした因子のみを分子に持つピボットを選び、
+予定した階数に達すると残余行列の全成分が恒等的に零となる。これで各係数での階数が決まる。
+
+巡回トップの平坦化階数は既に (ID) で確定しており、apolar 代数は
+$(1,4,6,4,1)$ 型の Frobenius 代数である。
+定理\ref{thm:minus-star-graph-invertible-line}の次数別次元の論法でこれらはイデアル全体の colon に等しい。
+従って Koszul filtration を得て、二次双対が所定の四次元 Koszul AS 正則代数となる。
+\end{proof}

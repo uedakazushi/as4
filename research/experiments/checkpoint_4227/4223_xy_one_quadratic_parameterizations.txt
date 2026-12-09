@@ -1,0 +1,7 @@
+rational_h_equals_y S_ELIM hh**6*v4**2 + 10*hh**3*v4**2 - 2*hh**3*v4 + 9*v4**2 + 6*v4 + 1
+ROOTS [(hh**3 - 4*sqrt(-hh**3) - 3)/((hh + 1)*(hh**3 + 9)*(hh**2 - hh + 1)), (hh**3 + 4*sqrt(-hh**3) - 3)/((hh + 1)*(hh**3 + 9)*(hh**2 - hh + 1))]
+quadratic_x_equals_minus_h_squared S_ELIM (hh**3*v4 + 5*v4 + 1)*(2*hh**6*v4 + 3*hh**3*v4 + hh**3 + v4)
+ROOTS [-hh**3/((hh + 1)*(2*hh**3 + 1)*(hh**2 - hh + 1)), -1/(hh**3 + 5)]
+{'branch': 'rational', 'h': '-n**2', 's': '-1/((n + 1)*(n**3 + 3)*(n**2 - n + 1))', 'f_square': 'n**4*(n**6 + 6*n**3 + 1)/((n - 1)**2*(n + 1)**2*(n**3 + 3)**2*(n**2 - n + 1)**2*(n**2 + n + 1)**2)'}
+{'branch': 'quadratic', 'h': 'hh', 's': '-hh**3/((hh + 1)*(2*hh**3 + 1)*(hh**2 - hh + 1))', 'f_square': '-hh**8/((hh + 1)**2*(2*hh**3 + 1)**2*(hh**2 - hh + 1)**2)'}
+{'branch': 'quadratic', 'h': 'hh', 's': '-1/(hh**3 + 5)', 'f_square': '-hh**2*(hh**6 + 6*hh**3 + 1)/(2*(hh + 1)**2*(hh**3 + 5)**2*(hh**2 - hh + 1)**2)'}

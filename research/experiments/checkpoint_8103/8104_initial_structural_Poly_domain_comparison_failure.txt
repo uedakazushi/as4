@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8104_prepare_unit_anchor_compound_candidates.py", line 16, in <module>
+    U=S.Poly.from_dict({(a,b):S.Rational(q)for a,b,q in C['target_unit_N']},(k,t),domain='QQ');assert S.Poly(S.expand(total),k,t)==U
+                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

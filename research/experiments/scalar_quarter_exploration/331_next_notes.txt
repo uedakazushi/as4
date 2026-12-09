@@ -1,0 +1,4 @@
+331: N3のell=c+d平方旗を全排除。四完全核、25恒等式、二つの3変数族の全特殊値A3>=22。formal PASS。331のlift生成時にxi2+xi4の括弧欠落でSingular lift失敗したが、(xi2+xi4)*Hへの修正で全19targetを厳密検証した。探索の失敗と修正済みscript/logを保存。
+次は332としてell=bまたはd。既存327_N3_b_***および327_N3_d_***の完全核/Pfデータはworkとresearch/experiments/scalar_quarter_exploration。bの全graphはG_b(p,s,u)=(a²,ab,bc+pad,cd+sac,d²+uac)、8bit定数。b000,b010,b100の3模型が主な残り。b001,b011はHall0、b110は全H²nil、b101,b111は実a²。
+dの全graphはG_d(p,q,s)=(a²,ad,bc,cd+pab,d²+qab+sac)、8bit定数。d000(N10),d010(N10)が主な残り。d001,d011は全H冪nil。d100,d101,d111はHall0。d110はxi5^4∈Iからxi5=0、Hnonzeroならxi2!=0、Fcol2=-2xi2a²。全graph正規化とトーラス被覆は正式検証待ち。
+平方旗五軌道b,b+c,c,c+d,dの全安定化群/軌道証明も統合時に必要。b+c排除327、c分類330、c+d排除331。平方非包含旗は全未処理。N1とN2は全旗排除済み。全体分類/独立監査/新規性確認は未完了。

@@ -1,0 +1,49 @@
+{
+  "scope": "Exploratory ordered square-quotient front scans;no model excluded unless every front is strictly certified unit.",
+  "total": 3,
+  "completed": 3,
+  "reports": [
+    {
+      "model": "double3_lambda110",
+      "case": "off3",
+      "source": "/workspace/as4/work/1013_double110_bordered_scan/double3_lambda110_off3.sing",
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "3": "1"
+      },
+      "script_sha256": "1185b01ae3ea90fc29da0855140357b467bdd59550563cccb5223f23b40f6d2a",
+      "status": "TIMEOUT",
+      "seconds": 55.08,
+      "returncode": 124
+    },
+    {
+      "model": "double3_lambda110",
+      "case": "off4",
+      "source": "/workspace/as4/work/1013_double110_bordered_scan/double3_lambda110_off4.sing",
+      "substitutions": {
+        "1": "1",
+        "0": "0",
+        "3": "0",
+        "4": "1"
+      },
+      "script_sha256": "a9ab01d18107977346871c6cd00af32ae8d6f435998c949cbf8a06319a8e690a",
+      "status": "TIMEOUT",
+      "seconds": 55.09,
+      "returncode": 124
+    },
+    {
+      "model": "double3_lambda110",
+      "case": "off0",
+      "source": "/workspace/as4/work/1013_double110_bordered_scan/double3_lambda110_off0.sing",
+      "substitutions": {
+        "1": "1",
+        "0": "1"
+      },
+      "script_sha256": "ba9f0f7eb51cb8219dfc8a541b81deeea77ba17b3f6d0d8f7d62d43e862f397a",
+      "status": "TIMEOUT",
+      "seconds": 55.09,
+      "returncode": 124
+    }
+  ]
+}

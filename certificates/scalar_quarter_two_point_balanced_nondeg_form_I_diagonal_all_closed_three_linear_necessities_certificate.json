@@ -1,0 +1,142 @@
+{
+  "status": "PASS_ALLCLOSED_DIAGONAL_AND_XCUBE_YCUBE_ORIGINAL_PUNIT_THREE_LINEAR_NECESSITIES",
+  "scope": "ALL CLOSED t=0,x^3=y^3 original Punit rank6 candidates satisfy threeL, both scalarNak\u00b1i; no candidate exhaustion/AS sufficiency assertion",
+  "input_sha256": "0de9082ba2639aaf53e8993897bb9087b2fb5137ea106b24faf9e0286fb8c8ff",
+  "fresh_original_source_count": 826,
+  "allclosed_QQ_unit_prefix": 482,
+  "literal_polynomial_identities_and_Bezout": [
+    {
+      "target_key": 1665,
+      "old_denominator_degree": 75,
+      "new_denominator_degree": 66,
+      "old_rows": 167,
+      "new_rows": 167,
+      "gcd_coefficients": [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "1"
+      ],
+      "literal_Bezout_identity_all_QQ_coefficients": true
+    },
+    {
+      "target_key": 1666,
+      "old_denominator_degree": 75,
+      "new_denominator_degree": 67,
+      "old_rows": 167,
+      "new_rows": 167,
+      "gcd_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "1"
+      ],
+      "literal_Bezout_identity_all_QQ_coefficients": true
+    },
+    {
+      "target_key": 1667,
+      "old_denominator_degree": 75,
+      "new_denominator_degree": 67,
+      "old_rows": 167,
+      "new_rows": 167,
+      "gcd_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "1"
+      ],
+      "literal_Bezout_identity_all_QQ_coefficients": true
+    }
+  ],
+  "fixed_QQ_identities": [
+    {
+      "n": "0",
+      "source_count": 78,
+      "all_three_original_PL_literal_QQ_identities": true
+    },
+    {
+      "n": "1",
+      "source_count": 73,
+      "all_three_original_PL_literal_QQ_identities": true
+    },
+    {
+      "n": "-1",
+      "source_count": 68,
+      "all_three_original_PL_literal_QQ_identities": true
+    },
+    {
+      "n": "3",
+      "source_count": 73,
+      "all_three_original_PL_literal_QQ_identities": true
+    }
+  ],
+  "full_closed_cyclic_kernel_dimension": 12,
+  "original_C_mu3_coefficient_terms": 174,
+  "V_weights": [
+    0,
+    1,
+    1,
+    2,
+    0,
+    2,
+    2,
+    0,
+    1,
+    1,
+    2,
+    0
+  ],
+  "Gaussian_frame_weights": [
+    1,
+    2,
+    0,
+    0,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    0,
+    0
+  ],
+  "three_linear_weights": [
+    0,
+    1,
+    2
+  ],
+  "fifteen_original_quadric_weights": [
+    0,
+    0,
+    2,
+    1,
+    1,
+    2,
+    0,
+    2,
+    2,
+    2,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "main_Pfaffian_mu3_invariant": true,
+  "allclosed_x_cubed_equals_y_cubed_covered": true,
+  "both_scalar_Nakayama_signs": true,
+  "allclosed_candidate_exhaustion_asserted": false,
+  "AS_counts_or_sufficiency_asserted": false,
+  "full_AS4_classification": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 58.96198193600867
+}

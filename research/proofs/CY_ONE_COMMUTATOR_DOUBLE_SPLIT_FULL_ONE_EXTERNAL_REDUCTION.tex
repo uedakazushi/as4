@@ -1,0 +1,88 @@
+\clearpage
+\section{四交差支持の片側外側非零を八分の一へ帰着する}
+\label{sec:cy-one-commutator-double-split-full-one-external-reduction}
+外側の一方だけが非零の場合、ブロック交換により$s=0$, $t\ne0$としてよい。
+交差係数は$(1,1,h,k)$であり、全Schur式の$Q_{00}$から$h=k\ne0$となる。
+
+\begin{proposition}\label{prop:cy-double-split-full-one-external-reduction}
+この場合の正則代数では必ず$\gamma=1/8$である。
+$h=1/64-t^2/4$とし、$t(4t-1)(4t+1)\ne0$を仮定する。
+残る全Schur候補は、二つの自由な混合パラメータ$\sigma,q$により
+\[
+ \begin{aligned}
+ C&=1/t+32q+256t^2\sigma q^2,&\Delta&=16t\sigma q,\\
+ B&=C+\Delta,&A&=C+2\Delta+\sigma,\\
+ V&=q-hC+2h/t
+ \end{aligned}\tag{FO1}
+\]
+および
+\[
+ \begin{aligned}
+ x_0&=A,&x_1&=B,&x_2&=C,\\
+ x_3&=V+t-h(A-C),&x_4&=h^2A,&x_5&=V-h(B-C),\\
+ x_6&=V,&x_7&=h^2B,&x_8&=h^2C
+ \end{aligned}\tag{FO2}
+\]
+で一意に表示される。$\sigma=0$は全て非正則である。
+\end{proposition}
+
+\begin{proof}
+$s=0$, $k=h$を全十五式へ代入し、
+$\mathbb Q[x_0,\ldots,x_8,t,\gamma,h]$上の次数逆辞書式基底94本を計算する。
+その帰結には
+\[
+ \begin{gathered}
+ -4\gamma^2+4h+t^2=0,\qquad
+ t(h^2x_2-x_8)=0,\qquad h^2(x_1-x_2)-x_7+x_8=0,\\
+ (8\gamma-1)(x_0-2x_1+x_2)=0,\qquad
+ (8\gamma-1)(x_4-2x_7+x_8)=0,\\
+ h(x_0-2x_1+x_2)-t+x_3-2x_5+x_6=0,\\
+ h(x_3-2x_5+x_6-t)+x_4-2x_7+x_8=0,\\
+ 8\gamma^2-\gamma+2ht(x_1-x_2)+2t(x_5-x_6)=0
+ \end{gathered}\tag{FO3}
+\]
+が含まれる。
+
+$\gamma\ne1/8$とする。$a=x_1$, $b=x_2$, $d=x_6$と置くと、
+(FO3)で他の全係数を消去できる。
+残る全式の基底6本から
+\[
+ t^2\{4(a-b)\gamma t+8\gamma-1\}=0,\qquad
+ t(4b\gamma^2+bt^2-4d-2t)=0
+ \tag{FO4}
+\]
+を得る。$t\ne0$より$\gamma\ne0$である。
+$\varepsilon=(1-8\gamma)/(4\gamma t)$, $J=\gamma^2+t^2/4$と書くと、
+全候補は$b$自由の族
+\[
+ \begin{aligned}
+ (x_0,x_1,x_2)&=(b+2\varepsilon,b+\varepsilon,b),\\
+ (x_3,x_5,x_6)&=((b+2\varepsilon)J+t/2,
+ (b+\varepsilon)J-t/2,bJ-t/2),\\
+ (x_4,x_7,x_8)&=h^2(b+2\varepsilon,b+\varepsilon,b),\qquad
+ h=\gamma^2-t^2/4
+ \end{aligned}\tag{FO5}
+\]
+へ移る。逆にこの表示は全式を満たす。$\mathbb Q(\gamma,t,b)$上で$\dim A_3=21$となり、
+元の関係行列の階数の特殊化から全域で$\dim A_3\ge21$である。
+既に$t\gamma\ne0$なので、$\gamma\ne1/8$に正則代数はない。
+
+$\gamma=1/8$では、(FO3)と$t\ne0$から(FO2)を得る。
+$\sigma=A-2B+C$, $\Delta=B-C$, $q=V+hC-2h/t$と置くと、残る全式は
+\[
+ \sigma q-\frac{\Delta}{16t}=0,\qquad
+ C-\frac1t-16(t\Delta+2)q=0
+ \tag{FO6}
+\]
+と同値である。
+各元の式はこの二式の線型結合で、係数小行列式に$-t^2/2$が現れるため、
+$t\ne0$全域で同値である。
+(FO6)から$\Delta=16t\sigma q$、次いで(FO1)が従う。
+逆写像は$\sigma=x_0-2x_1+x_2$, $q=x_6+hx_2-2h/t$であり、
+表示の一意性と全候補の網羅性が従う。
+
+$\sigma=0$では、(FO1)--(FO2)は(FO5)の$\gamma=1/8$への特殊化に一致する。
+上記の全域下界はこの値にも適用できるので、ここも$\dim A_3\ge21$で非正則である。
+\end{proof}
+
+$\sigma\ne0$ での全正則域と同型条件は定理\ref{thm:cy-double-split-full-one-external-complete}に従う。

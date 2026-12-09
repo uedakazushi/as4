@@ -1,0 +1,513 @@
+{
+  "status": "PASS",
+  "scope": "All scalar-Nakayama quantum polynomial algebras; not every scalar-Nakayama algebra.",
+  "convention": "x_i x_j=q_ij x_j x_i; all row products rho, Nakayama rho^(-1) I.",
+  "parameter_matrix": "Matrix([[1, a, b, rho/(a*b)], [1/a, 1, c, a*rho/c], [1/b, 1/c, 1, b*c*rho], [a*b/rho, c/(a*rho), 1/(b*c*rho), 1]])",
+  "all_twenty_four_permutations": [
+    {
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "parameters": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "parameters": [
+        "a",
+        "rho/(a*b)",
+        "a*rho/c"
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "parameters": [
+        "b",
+        "a",
+        "1/c"
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "parameters": [
+        "b",
+        "rho/(a*b)",
+        "b*c*rho"
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "parameters": [
+        "rho/(a*b)",
+        "a",
+        "c/(a*rho)"
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "parameters": [
+        "rho/(a*b)",
+        "b",
+        "1/(b*c*rho)"
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "parameters": [
+        "1/a",
+        "c",
+        "b"
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "parameters": [
+        "1/a",
+        "a*rho/c",
+        "rho/(a*b)"
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "parameters": [
+        "c",
+        "1/a",
+        "1/b"
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "parameters": [
+        "c",
+        "a*rho/c",
+        "b*c*rho"
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "parameters": [
+        "a*rho/c",
+        "1/a",
+        "a*b/rho"
+      ]
+    },
+    {
+      "permutation": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "parameters": [
+        "a*rho/c",
+        "c",
+        "1/(b*c*rho)"
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "parameters": [
+        "1/b",
+        "1/c",
+        "a"
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "parameters": [
+        "1/b",
+        "b*c*rho",
+        "rho/(a*b)"
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "parameters": [
+        "1/c",
+        "1/b",
+        "1/a"
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "parameters": [
+        "1/c",
+        "b*c*rho",
+        "a*rho/c"
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "parameters": [
+        "b*c*rho",
+        "1/b",
+        "a*b/rho"
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "parameters": [
+        "b*c*rho",
+        "1/c",
+        "c/(a*rho)"
+      ]
+    },
+    {
+      "permutation": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "parameters": [
+        "a*b/rho",
+        "c/(a*rho)",
+        "a"
+      ]
+    },
+    {
+      "permutation": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "parameters": [
+        "a*b/rho",
+        "1/(b*c*rho)",
+        "b"
+      ]
+    },
+    {
+      "permutation": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "parameters": [
+        "c/(a*rho)",
+        "a*b/rho",
+        "1/a"
+      ]
+    },
+    {
+      "permutation": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "parameters": [
+        "c/(a*rho)",
+        "1/(b*c*rho)",
+        "c"
+      ]
+    },
+    {
+      "permutation": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "parameters": [
+        "1/(b*c*rho)",
+        "a*b/rho",
+        "1/b"
+      ]
+    },
+    {
+      "permutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "parameters": [
+        "1/(b*c*rho)",
+        "c/(a*rho)",
+        "1/c"
+      ]
+    }
+  ],
+  "top_tensor": "signed product of q over inversions; scalar cyclic identity checked in Q(a,b,c)[rho]/(rho^4-1)",
+  "rank_six_minor": "-a**2*b**2*c**2*rho**6",
+  "row_coincidence_loci": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "substitution": "{a: 1, c: b}"
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "substitution": "{b: 1, c: 1/a}"
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "substitution": "{b: rho/a, c: a**2*rho}"
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "substitution": "{c: 1, b: a}"
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "substitution": "{b: rho/a**2, c: a*rho}"
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "substitution": "{a: rho/b**2, c: 1/(b*rho)}"
+    }
+  ],
+  "symbolic_block_relation_checks": [
+    "GL4",
+    "GL3 x Gm",
+    "GL2 x Gm^2",
+    "GL2 x GL2 at both allowed rho"
+  ],
+  "exceptional_group_checks": [
+    {
+      "rho": "1",
+      "cross": "1",
+      "type": "four",
+      "blocks": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "effective_permutation_order": 1
+    },
+    {
+      "rho": "-1",
+      "cross": "1",
+      "type": "three_one",
+      "blocks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_permutation_order": 1
+    },
+    {
+      "rho": "I",
+      "cross": "1",
+      "type": "three_one",
+      "blocks": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_permutation_order": 1
+    },
+    {
+      "rho": "1",
+      "cross": "-1",
+      "type": "two_two",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "effective_permutation_order": 2
+    },
+    {
+      "rho": "-1",
+      "cross": "I",
+      "type": "two_two",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "effective_permutation_order": 1
+    },
+    {
+      "rho": "1",
+      "cross": "2",
+      "type": "two_one_one",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_permutation_order": 1
+    },
+    {
+      "rho": "I",
+      "cross": "2",
+      "type": "two_one_one",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_permutation_order": 1
+    },
+    {
+      "rho": "I",
+      "cross": "sqrt(2)*(1 + I)/2",
+      "type": "two_one_one_extra_C2",
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_permutation_order": 2
+    }
+  ],
+  "all_minus_permutation_order": 24,
+  "Clifford_intersection": "Exactly all q_ij=-1 for i<j, hence rho=-1 and a=b=c=-1.",
+  "limitations": [
+    "Normal-linear-element exhaustivity is the written proof, not sampling.",
+    "The general isomorphism and automorphism principles are known (Gaddis, Jin).",
+    "Independent audit pending; nonquantum scalar strata and global classification remain."
+  ]
+}

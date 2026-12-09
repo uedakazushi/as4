@@ -1,0 +1,31 @@
+{
+  "status": "PASS_COMPLETE_ORIGINAL_SECOND_FORM_ALL_PARAMETERS_AS_CLASSIFICATION",
+  "scope": "Fix scalar Nakayama sign. Whole original second form Q=b^2+bc+x*a^2+y*a*c, all x,y over an algebraically closed field of characteristic zero, no PBW/domain/noetherian extra hypothesis. Exhaustive A_y plus B(x,r), all existence/graded isomorphism/graded automorphism conditions; global AS4 remains open.",
+  "input_sha256": "84605f5e0537d6c9c3c22e20dd550db5e05aac370b8b364bc2969e6e9540147d",
+  "proved_dependencies_pinned": 8,
+  "dependency_verifiers_freshly_replayed_here": false,
+  "exact_polynomial_gluing_recomputed": true,
+  "generic_R_all_closed_dependency": true,
+  "all_axes_and_D_L_C_boundaries_covered": true,
+  "L_C_overlap_on_D_zero_verified": true,
+  "models": "A_y, all y; B(x,r), delta=r(x^2-r^2)H1H2 nonzero, projection y=(x^2-r^2)/4",
+  "all_models_Koszul_AS_dimension4_Hilbert": "1/(1-t)^4",
+  "A_family_isomorphism": "yprime^3=y^3",
+  "B_family_isomorphism": "(xprime,rprime)=(zeta^2*x,zeta^2*r), zeta^3=1",
+  "families_pairwise_disjoint": true,
+  "B_canonical_invariants": [
+    "alpha=x/r",
+    "beta=r^3"
+  ],
+  "B_canonical_domain": "beta*(alpha^2-1)*K1*K2 nonzero",
+  "A_canonical_invariant": "gamma=y^3, arbitrary",
+  "fixed_projection_count_formula": "indicator(x=0) + number of r with r^2=x^2-4y and delta(x,r) nonzero",
+  "graded_automorphism_groups": "A_0: Gm x mu3; every other model: Gm",
+  "fixed_scalar_Nakayama_sign": true,
+  "all_original_second_form_parameter_values_classified": true,
+  "global_AS4_classification_complete": false,
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 0.2006356570054777
+}

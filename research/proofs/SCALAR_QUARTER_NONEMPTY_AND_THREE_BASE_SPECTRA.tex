@@ -1,0 +1,49 @@
+\section{スカラー四乗根の非空基点全体と三基準スペクトルへの帰着}
+\label{sec:scalar-quarter-nonempty-and-three-base-spectra}
+\begin{corollary}\label{cor:scalar-quarter-nonempty-complete}
+スカラー原始四乗根の半単純基底の分類には、以下に引用する各層の分類と、
+純交換子数零で対称六関係の基点スキームが空である層の分類を用いれば十分である。
+\end{corollary}
+\begin{proof}
+純交換子数が一、二、三の場合はそれぞれ定理\ref{thm:scalar-quarter-one-commutator-complete}、
+\ref{thm:scalar-quarter-two-commutators-complete}、\ref{thm:scalar-quarter-three-commutators-complete}。
+四以上の排除は第\ref{sec:scalar-quarter-four-commutators-excluded}節による。
+純交換子数零で基点が正次元なら定理\ref{thm:scalar-quarter-zero-commutators-positive-base-complete}、
+非空かつ有限なら補題\ref{lem:quadrics-finite-length-general-bound}で全長は四以下である。
+全長四は系\ref{cor:scalar-quarter-finite-length4-complete}で完結している。
+全長三は定理\ref{thm:scalar-quarter-finite-three-projection-geometry}の三十一射影全てについて、
+定理\ref{thm:scalar-quarter-finite-three-simple-lambda3-complete}に続く集計で二十空・十一非空と判定した。
+全長二の二つの分割には定理\ref{thm:scalar-quarter-two-reduced-points-complete}と
+定理\ref{thm:scalar-quarter-double-point-complete}を用いる。
+全長一では、唯一の被約点を $a^*$ とし、$T=\ker a^*$、$W=U\cap\operatorname{Sym}^2 T$ とする。
+四次トップで $a$ を二つ含む成分 $K$ が非零なら、根基三次の非零を
+第\ref{subsec:scalar-quarter-onepoint-ex331-radical-nonzero-empty}節が排除する。
+残る有限比の全閉点では第\ref{subsec:scalar-quarter-onepoint-ex334-all-nonzero-two-a-empty}節が第二基点を与え、
+無限比は語順反転で有限比零に戻る。従って $K=0$ である。
+$W$ が平面上で基点を持たないときは、定理\ref{thm:scalar-quarter-onepoint-ci-complete}により
+分裂 Hesse 族と $pq(p^2+q^2)=p+q$ 上の非分裂 Ore 拡大が尽くす。
+$W$ が基点を持つときは、第\ref{subsec:scalar-quarter-onepoint-ex329-all-zero-two-a}節が節点型・割線型・三角形型に帰着する。
+同符号での節点型の同型類は $\mathbb A^2/\mu_3$、割線型は $\mathbb A^1$、三角形型は一点であり、
+作用と例外安定化群は第\ref{subsec:scalar-quarter-onepoint-ex323-nodal-ore}節、
+第\ref{subsec:scalar-quarter-onepoint-ex324-cyclic-basepointed}節に明示されている。
+以上は各場合の巡回位相、存在、通常同型と自己同型群を含む。
+\end{proof}
+
+\begin{corollary}\label{cor:semisimple-three-base-spectra}
+四次元半単純中山基底の分類には、反対代数による対応のもとで、
+以下に引用する各層の分類と次の三参照スペクトルの分類を用いれば十分である。
+\[
+        (-1,-1,-1,-1),\qquad (i,i,i,i),\qquad (1,1,-1,-1).
+\]
+\end{corollary}
+\begin{proof}
+系\ref{cor:semisimple-four-base-spectra}の四番目の $(i,i,-i,-i)$ は
+定理\ref{thm:semisimple-fourth-root-two-planes-complete}で全閉係数・全群を決定した。
+三つの各参照ではそれぞれの層の分類を用い、
+特にスカラー四乗根では直前の系により空基点層の分類へ帰着する。
+この三つを互いの通常同型として同一視することはない。
+\end{proof}
+
+空基点層を含むスカラー四乗根の全係数分類は
+定理\ref{thm:scalar-quarter-all-bases-complete}で与える。
+これを併用した二参照への帰着が系\ref{cor:semisimple-two-base-spectra}である。

@@ -1,0 +1,16 @@
+from pathlib import Path
+import json,gzip,struct,hashlib,subprocess,sympy as S
+h=Path('work/7347_exact_closed_point_independent_control.py').read_text();exec(h[:h.index('cols=[')])
+fwd='work/7382_strict_unit_row_projection';inv='work/7382_strict_inverse_unit_row_projection'
+raw=encode([(10,{16:k+1,256:2*(k+1),4096:k+t}),(6000,{16:k*t+3,256:2*(k*t+3),4096:k+7})],1);Path('work/7383_control_input.bin').write_bytes(raw);z=' '.join(['0']*15);Path('work/7383_unit_relation.txt').write_text(f'1\n2 16\n16 -2 1 {z}\n256 1 1 {z}\n');prefix='work/7383_control'
+def run(args,log,good=True):
+ with open(log,'w')as f:r=subprocess.run(args,stdout=f,stderr=subprocess.STDOUT)
+ assert (r.returncode==0)==good,(log,r.returncode)
+run([fwd,'work/7383_control_input.bin','work/7383_unit_relation.txt',prefix,hashlib.sha256(raw).hexdigest()],prefix+'.txt');native=json.load(open(prefix+'_report.json'));run([inv,prefix+'_factorized.bin.gz','work/7383_unit_relation.txt',prefix+'_restored.bin.gz',prefix+'_inverse.json',native['output_raw_sha256']],prefix+'_inverse.txt');assert gzip.open(prefix+'_restored.bin.gz','rb').read()==raw
+zero=struct.pack('<4I',0x41533456,15,1,3)+b''.join(struct.pack('<II',key,0)for key in [10,6000,6001,6002]);Path('work/7383_zero_three_targets.bin').write_bytes(zero);run([fwd,'work/7383_zero_three_targets.bin','work/7381_independent_literal_unit_row_relations.txt','work/7383_seven_literals',hashlib.sha256(zero).hexdigest()],'work/7383_seven_literals.txt');a=json.load(open('work/7383_seven_literals_report.json'));assert a['actual_target_plus_one_rejections']==21 and a['all_actual_augmented_row_ZZ_identities']==28
+negative=[]
+for n in [1,8]:
+ p='work/7383_truncated_'+str(n)+'.bin.gz';Path(p).write_bytes(gzip.compress(raw,mtime=0)[:-n]);run([fwd,p,'work/7383_unit_relation.txt','work/7383_reject_forward_'+str(n),hashlib.sha256(raw).hexdigest()],'work/7383_reject_forward_'+str(n)+'.txt',False);assert not Path('work/7383_reject_forward_'+str(n)+'_report.json').exists();negative.append('forward_missing_trailer_'+str(n))
+ child=Path(prefix+'_factorized.bin.gz').read_bytes();p='work/7383_child_truncated_'+str(n)+'.bin.gz';Path(p).write_bytes(child[:-n]);run([inv,p,'work/7383_unit_relation.txt','work/7383_reject_inverse_'+str(n)+'.bin.gz','work/7383_reject_inverse_'+str(n)+'.json',native['output_raw_sha256']],'work/7383_reject_inverse_'+str(n)+'.txt',False);assert not Path('work/7383_reject_inverse_'+str(n)+'.json').exists();negative.append('inverse_missing_trailer_'+str(n))
+run([inv,prefix+'_factorized.bin.gz','work/7383_unit_relation.txt','work/7383_wrong_sha_inverse.bin.gz','work/7383_wrong_sha_inverse.json','0'*64],'work/7383_wrong_sha_inverse.txt',False);assert not Path('work/7383_wrong_sha_inverse.json').exists();negative.append('inverse_wrong_child_SHA')
+r=dict(status='PASS_STRICT_UNIT_ROW_PROJECTION_FULL_PARENT_RAW_BYTE_INVERSE_AND_REAL_SEVEN_LITERAL_ZERO_TARGET_NEGATIVES',all_nonzero_control_parent_raw_bytes_restored=True,real_seven_literal_actual_zero_target_plus_one_rejections=21,negative_controls=negative,scope='Small independent runtime and full RAW byte controls. Actual global row identities and full actual parent RAW/gzip inverse are separate.');Path('work/7383_strict_projection_inverse_controls.json').write_text(json.dumps(r,indent=2)+'\n');print(r['status'],flush=True)

@@ -1,0 +1,264 @@
+\clearpage
+\section{長さ3と1の基点を持つ零交換子CY型の完全分類}
+\label{sec:cy-zero-commutators-curvilinear-three-one-complete}
+
+\begin{theorem}\label{thm:cy-zero-commutators-curvilinear-three-one-complete}
+対称射影が
+\[
+ U=\langle ac-b^2,bc,c^2,ad,bd,cd\rangle \tag{CT1}
+\]
+と同値な零交換子CY型AS正則対象は、次の一同型類で尽くされる。
+$\langle x,y\rangle=(xy+yx)/2$とすると、その六関係は
+\[
+\begin{aligned}
+0&=\langle a,c\rangle-b^2-2[a,d],&
+0&=\langle b,c\rangle-2[b,d],\\
+0&=c^2+2[c,d],&
+0&=\langle a,d\rangle+2[a,b]-\tfrac18[a,c],\\
+0&=\langle b,d\rangle-2[a,c]+\tfrac18[b,c],&
+0&=\langle c,d\rangle+2[b,c].
+\end{aligned}\tag{CT2}
+\]
+この代数$\mathcal C_{31}$は四次元CY型AS正則で、
+Hilbert級数は$(1-t)^{-4}$、全次数付き自己同型群は共通スカラー倍
+$\operatorname{Aut}_{\mathrm{gr}}(\mathcal C_{31})=\mathbb G_m$である。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全印付き安定化群}
+基点環は$k[t]/(t^3)\times k$、全座標切断は$(e_0,t,t^2,e_1)$である。
+長さの異なる成分は交換できない。
+局所環の自己同型と可逆元による乗算から全線型安定化群は
+\[
+ P=\begin{pmatrix}
+ u_0&0&0&0\\u_1&u_0\alpha&0&0\\
+ u_2&u_0\beta+u_1\alpha&u_0\alpha^2&0\\0&0&0&v_0
+ \end{pmatrix},\qquad u_0v_0\alpha\ne0. \tag{CT3}
+\]
+$Q=-z_0z_5-z_1z_4+z_2z_3$、$P_4=-z_1z_5+z_2z_4$について
+\[
+ Q\longmapsto u_0^3v_0(\alpha^4Q-\alpha^3\beta P_4),\qquad
+ P_4\longmapsto u_0^3v_0\alpha^5P_4. \tag{CT4}
+\]
+従って階数6の印付けは一軌道で、$Q$を固定した後は$\beta=0$。
+共通スカラーを除く群は
+\[
+ N(p,q)=\begin{pmatrix}1&0&0&0\\p&1&0&0\\q&p&1&0\\0&0&0&1\end{pmatrix},
+ \qquad T(\alpha,v)=\operatorname{diag}(1,\alpha,\alpha^2,v) \tag{CT5}
+\]
+で生成される。
+
+\paragraph{全混合係数}
+$A$を$Q$の対称行列とする。巡回条件の混合核は21次元で、全表示は
+\[
+B=\begin{pmatrix}
+0&-x_0/2&-x_{10}/2&x_1-2x_3&x_{11}-x_{15}&-x_{16}+2x_5\\
+x_0&x_1&x_{11}&x_2&x_{13}+2x_{16}-4x_5&-x_{18}+2x_7\\
+x_3&x_4&x_5&x_6&x_7&x_8\\
+0&-x_{10}/2&x_9&x_{11}-x_{15}&x_{12}&x_{17}\\
+x_{10}&x_{11}&x_{12}&x_{13}&x_{14}&x_{19}\\
+x_{15}&x_{16}&x_{17}&x_{18}&x_{19}&x_{20}
+\end{pmatrix}. \tag{CT6}
+\]
+歪対称対の順は$ab,ac,ad,bc,bd,cd$とする。
+$C$の非零成分を$C_{15}=-1/8,C_{34}=1/8$とその対称成分、
+$J$の非零成分を$J_{05}=1,J_{14}=-1,J_{23}=1$とその対称成分とすれば、
+残る全条件と実関係は
+\[
+ D=C+gJ-B^{\mathsf T}A^{-1}B=0,\qquad
+ R=U+K B^{\mathsf T}A^{-1}. \tag{CT7}
+\]
+$N$は$C,J$を固定する。$T$の作用で
+\[
+\begin{array}{c|rrrrrrr}
+ &x_0&x_{10}&x_9&x_{12}&x_{17}&x_1&x_{14}\\ \hline
+ &v^{-1}&\alpha^{-2}&v\alpha^{-4}&v\alpha^{-3}
+ &v\alpha^{-2}&\alpha v^{-1}&v\alpha^{-2}
+\end{array} \tag{CT8}
+\]
+という重みを持つ。
+
+$D_{00}=4x_0x_{10}$である。
+$x_0\ne0$なら$x_0=1,x_{10}=0$とし、$p,q$で$x_3=x_2=0$とできる。
+$x_{10}\ne0$なら$x_0=0,x_{10}=1$とし、$p,q$で$x_{15}=x_{13}=0$とできる。
+両場合とも二つの規格化の主係数は$(1,-1)$である。
+(CT7)から非零有理定数を係数とする一次式だけを逐次消去すると、
+残余イデアルはいずれも有理数上でGr\"obner基底$\{1\}$を持つ。
+検証器は消去した全式と残余式を記録する。
+従って以後$x_0=x_{10}=0$である。
+
+\paragraph{$x_9\ne0$の全排除}
+$x_9=1$とし、$p,q$で$x_{12}=x_{17}=0$とする。
+両変換の主係数は1である。有理定数だけによる消去で
+\[
+\begin{gathered}
+x_3=x_5=0,\quad x_4=x_{11}^2,\quad g=2x_{15}x_{16},\\
+x_6=x_{11}x_{13}+x_{15}x_{16},\quad
+x_7=x_{11}x_{14},\quad x_8=x_{11}x_{19}
+\end{gathered} \tag{CT9}
+\]
+を得る。残余Gr\"obner基底から次の必要条件が従う。
+\[
+\begin{gathered}
+x_1=x_{14}=0,\quad x_2=x_{11}^2-x_{15}^2,\quad
+x_{15}(x_{11}-x_{15})=0,\\
+x_2x_{13}=x_2x_{15}=x_2x_{16}=x_2x_{19}=x_2x_{20}=0,\\
+x_{11}x_{13}+3x_{11}x_{16}-2x_{15}x_{16}=0,\\
+x_{11}x_{18}+x_{16}^2+1/16=0,\\
+x_{11}x_{18}+x_{13}^2+2x_{13}x_{16}-x_{15}x_{18}+1/16=0,\\
+x_{15}^2(x_{15}x_{18}+1/8)=0,\quad
+x_{15}x_{16}x_{20}=x_{19}/8,\quad x_{16}x_{20}+x_{18}x_{19}=0,\\
+x_{11}x_{18}^2-x_{15}x_{18}^2/2+x_{18}/16=0.
+\end{gathered} \tag{CT10}
+\]
+検証器は各式の剰余零を確認する。
+$x_{15}=0,x_{11}\ne0$なら$x_2\ne0$から
+$x_{13}=x_{16}=x_{19}=x_{20}=0$、
+$x_{18}=-1/(16x_{11})$となり、残るトーラスで$x_{11}=1$とできる。
+$x_{15}\ne0$なら$x_{11}=x_{15}$、
+$x_{18}=-1/(8x_{15})$、$x_{13}=-x_{16}$、
+$x_{16}=\varepsilon/4$で、$x_{15}=1$に規格化する。
+最後に$x_{11}=x_{15}=0$なら$x_{18}=x_{19}=x_{20}=0$、
+$x_{16}=\varepsilon i/4$、
+$x_{13}=-\varepsilon i/4+\eta i\sqrt2/4$である。
+ここで$\varepsilon,\eta=\pm1$。
+従って全代表は次表となる。表にない係数は零、全行で$x_9=1$とする。
+\[
+\begin{array}{c|l|c}
+ &\text{非零係数}&\dim A_4\\ \hline
+\mathrm a&x_{11}=x_2=x_4=1,\ x_{18}=-1/16&37\\
+\mathrm b_\varepsilon
+ &x_{11}=x_{15}=x_4=1,\ x_{16}=-x_{13}=\varepsilon/4,\ x_{18}=-1/8&37\\
+ &x_{20}=h,\ x_{19}=x_8=2\varepsilon h,\ g=\varepsilon/2&\\
+\mathrm c_{\varepsilon,\eta}
+ &x_{16}=\varepsilon i/4,\ x_{13}=-\varepsilon i/4+\eta i\sqrt2/4&36
+\end{array} \tag{CT11}
+\]
+各代表を(CT7)へ戻して十分性も確認する。
+連続族の値は$k(h)$上での一般次元である。
+次数4の全単語関係行列の階数は特殊化で増えないので、
+全特殊値で商の次元はこの値以上である。
+必要値35を超えるため全排除される。
+
+\paragraph{$x_9=0$から$x_{12}\ne0$まで}
+$x_9=0$では$D_{11}/4=x_1x_{11}$、
+$D_{12}/2=x_1x_{12}+x_{11}^2$だから
+\[
+ x_{11}D_{12}/2-x_{12}D_{11}/4=x_{11}^3
+\]
+より$x_{11}=0$。さらに
+\[
+ x_{12}D_{03}/2-x_{15}D_{12}/2-x_{15}D_{04}/2=x_{15}^3
+\]
+から$x_{15}=0$である。
+$x_{12}\ne0$なら$D_{12}=D_{04}=0$から$x_1=x_3=0$となる。
+$x_{12}=1$とし、$p,q$で$x_{17}=x_{19}=0$とすると、残る全式は
+\[
+\begin{gathered}
+g=x_2=x_4=x_8=0,\quad x_{13}=-2x_{16}+5x_5,\\
+x_6=-2x_{16}x_5+5x_5^2+1/16,\quad
+x_7=x_{14}x_5,\quad x_{18}=2x_{14}x_5,\\
+x_{16}^2-2x_{16}x_5+1/16=0,\quad x_{14}x_5=0,\quad x_{20}=0.
+\end{gathered} \tag{CT12}
+\]
+最後の三式は残余イデアルの完全なGr\"obner基底である。
+特に$x_{16}\ne0$である。
+$x_{14}=0$なら$x_{16}=h\ne0$、
+$x_5=(h^2+1/16)/(2h)$と表せ、一般に$\dim A_4=37$。
+$x_5=0$なら$x_{16}=\varepsilon i/4$、$x_{14}$は任意で、
+一般Hilbert次元は$(1,4,10,20,35,62)$。
+後者では5次の必要値56を超える。
+全単語関係行列の特殊化により両族の全特殊値を排除できる。
+
+\paragraph{最後の枝と全規格化}
+今や$x_0=x_{10}=x_9=x_{11}=x_{15}=x_{12}=0$である。
+実関係の第三列は$c^2+2x_{17}[c,d]$なので、
+$x_{17}=0$は実平方関係の補題で除外される。
+$x_{17}=1$とし、$q$で$x_{20}=0$とする。
+略記$r=x_{13},s=x_5,m=x_{14},t=x_{18},w=x_7,y=x_{19},z=x_2$を用いる。
+消去した係数は
+\[
+\begin{gathered}
+g=2x_1m,\quad x_3=x_1m,\quad x_4=x_1y+s^2-1/16,\quad x_{16}=s,\\
+x_6=-rt+2rw+ts+yz,\qquad x_8=-ty+2yw.
+\end{gathered} \tag{CT13}
+\]
+残る全条件は次の六式である。
+\[
+\begin{aligned}
+0&=x_1(-r+2ms-s),&0&=x_1(m-1),\\
+0&=2x_1mt-x_1t-rz,&
+0&=2x_1my-x_1y-r^2+2rs-mz-1/16,\\
+0&=m(-r+2s),&
+0&=-ry+mt-2mw+ys+w.
+\end{aligned} \tag{CT14}
+\]
+$x_1\ne0$なら順に$m=1,r=s=0,t=w=0,z=x_1y-1/16$。
+$p$による$y$の変化は$y\mapsto y+p(m+1)$だから$y=0$とでき、
+その後$q$で再び$x_{20}=0$とできる。
+$x_{17}=1$を保つトーラス$v=\alpha^2$で$x_1=1$とすれば、非零係数はちょうど
+\[
+ x_1=x_3=x_{14}=x_{17}=1,\qquad
+ x_2=x_4=-1/16,\qquad g=2. \tag{CT15}
+\]
+この実関係が(CT2)である。
+
+$x_1=0$の場合の全条件は
+\[
+ rz=0,\quad r^2-2rs+mz+1/16=0,\quad
+ m(-r+2s)=0,\quad -ry+mt-2mw+ys+w=0. \tag{CT16}
+\]
+$m\ne0$なら$r=s=0,z=-1/(16m),t=(2-1/m)w$。
+$m\ne-1$では$p$で$y=0$とできる。
+$m=-1$ではこの操作が退化するので$y$を自由な係数として残す。
+$m=0$なら$r\ne0,z=0,s=(r^2+1/16)/(2r)$。
+$p$で$y=0$とすれば$w=0$となり、$t$は任意である。
+従って全枝の一般4次元数は
+\[
+\begin{array}{c|c|c}
+\text{枝}&\text{自由係数}&\dim A_4\\ \hline
+m\ne0,-1&m,w&39\\
+m=-1&w,y&39\\
+m=0&r\ne0,t&42
+\end{array} \tag{CT17}
+\]
+となる。分母として明示した非零係数だけを反転した環上で全単語関係行列を考えれば、
+全特殊値で商の次元は一般値以上である。
+従って全て非正則であり、(CT15)だけが残る。
+
+\paragraph{正則性と全自己同型}
+(CT15)で$D=0$、$R$の階数は6、$F=RAR^{\mathsf T}$は反巡回である。
+二次双対$E$の全Hilbert次元は$(1,4,6,4,1,0)$。
+次数2、3、4の基底はそれぞれ
+\[
+ (bb,cb,cd,da,db,dc),\qquad(cda,dbb,dcb,dcd),\qquad(dcda).
+\]
+次数$(1,3),(2,2),(3,1)$の積対の行列式は
+$1/16,-1/256,1/16$であり、$E$はFrobeniusである。
+右イデアル$I_S=\sum_{x\in S}xE$について
+\[
+\begin{gathered}
+\{0,I_a,I_{ab},I_{abd},E_+\},\\
+(0:a)=I_a,\quad(I_a:b)=I_{ab},\quad
+(I_{ab}:d)=I_{abd},\quad(I_{abd}:c)=E_+
+\end{gathered} \tag{CT18}
+\]
+がKoszul filtrationを与える。
+各包含と全次数の次元を有理数上で検証するので、Koszul性が従う。
+Frobenius性と合わせて元の代数は大域次元4のAS正則であり、
+反巡回テンソルからCY型となる。
+
+AS正則対象の最高次テンソルの一意性により、
+任意の次数付き自己同型は(CT3)の印付き安定化群に属する。
+$x_1=x_{17}=1$を保つ条件は$\alpha/v=v/\alpha^2=1$なので$\alpha=v=1$。
+残る$N(p,q)$では$x_{19}'=2p$、
+$p=0$の下で$x_{20}'=2q$だから$p=q=0$。
+共通スカラー以外の成分は残らない。
+\end{proof}
+
+\paragraph{検証範囲}
+検証器
+\texttt{verify\_cy\_zero\_commutators\_curvilinear\_three\_one\_complete.py}
+は全混合核、全安定化群の共変式、規格化の主係数、全残余イデアル、
+全除外族の厳密次元、正則代表のKoszul filtrationとFrobenius性を再現する。
+他の基点型の許容条件は定理\ref{thm:cy-zero-commutators-ci22-complete}に示す。

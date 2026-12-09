@@ -1,0 +1,133 @@
+\clearpage
+\section{外側両非零・四交差支持の全同型と自己同型}
+\label{sec:cy-double-split-full-both-orbits}
+本節は分解可能性や体積の値を仮定しない。
+$b=(s,1,1,h,k,t)$, $sthk\ne0$と規格化された候補のうち、
+AS正則である点の間の全同型を決定する。
+正則な点の集合自体を決定する主張とは区別する。
+
+\begin{proposition}\label{prop:cy-double-split-full-both-orbits}
+外側係数と混合係数への三作用を次で定める。いずれも$\gamma$を固定する。
+\[
+\begin{array}{c|c}
+ & (s,t,h,k)\text{ の像}\\\hline
+ P&(s,-t,k,h)\\
+ Q&(-s,t,k,h)\\
+ S&(t,s,h,k)
+\end{array}\tag{FBO1}
+\]
+\[
+\begin{aligned}
+ P(x)_0,\ldots,P(x)_8={}&
+ \bigl(-x_4/h^2,-x_7/(hk),-x_8/k^2,-kx_3/h,-k^2x_0,\\
+ &\hspace{12mm}s-x_5,-hx_6/k,-hkx_1,-h^2x_2\bigr),\\
+ Q(x)_0,\ldots,Q(x)_8={}&
+ (-x_2,-x_1,-x_0,-x_6,-x_8,-t-x_5,-x_3,-x_7,-x_4),\\
+ S(x)_0,\ldots,S(x)_8={}&
+ \bigl(-x_0,-x_3/h,-x_4/h^2,-hx_1,-h^2x_2,\\
+ &\hspace{12mm}-x_5,-x_7/h,-hx_6,-x_8\bigr).
+\end{aligned}\tag{FBO2}
+\]
+これらは$P^2=Q^2=S^2=1$, $PQ=QP$, $SPS=Q$を満たす。
+二つの正則な規格化点が次数付き同型であるための必要十分条件は、
+$P^aQ^bS^c$, $a,b,c\in\{0,1\}$の八作用のいずれかで移ることである。
+
+全点を$p=s+t\ne0$のチャートへ移せる。このチャートでは全次数付き自己同型群は通常$\mathbb G_m$であり、
+\[
+ s=t,\quad x_0=x_5=x_8=0,\quad
+ x_3=-hx_1,\quad x_4=-h^2x_2,\quad x_7=-hx_6
+ \tag{FBO3}
+\]
+のときだけ$\mathbb G_m\times C_2$となる。
+
+外側データと体積に限れば、その軌道は
+\[
+ u=s^2+t^2,\quad v=(st)^2,\quad w=h+k,\quad
+ r=\frac{h-k}{st},\quad\gamma,
+ \qquad v\ne0,\quad w^2-r^2v\ne0
+ \tag{FBO4}
+\]
+で分離される。混合係数を含む全代数を(FBO4)だけで分離するとは主張しない。
+\end{proposition}
+
+\begin{proof}
+$a,b$の交換を$P_0$、$c,d$の交換を$Q_0$、
+$a\leftrightarrow c$, $b\leftrightarrow d$の交換を$S_0$と置く。
+実際の生成元変換は
+\[
+ N_P=\operatorname{diag}(1,hk,-k,-h)P_0,\quad
+ N_Q=\operatorname{diag}(-1,-1,1,1)Q_0,\quad
+ N_S=\operatorname{diag}(1,h,-h,-1)S_0.
+ \tag{FBO5}
+\]
+その行列式は順に$-h^2k^2,-1,h^2$で、すべて非零である。
+トップの中央平坦化を$F$とすると、三つとも
+\[
+ (N\otimes N)F(N\otimes N)^{\mathsf T}
+ =\det(N)\,F\bigl(\text{(FBO1)--(FBO2)の像}\bigr)
+ \tag{FBO6}
+\]
+を恒等的に満たす。この計算にSchur条件や$\gamma=1/8$は用いない。
+可逆な変換なので中央像の関係空間も一致し、表示した作用は実際の代数同型を与える。
+全変数への代入を合成すると、命題の群関係と八個の異なる作用を得る。
+
+逆に、正則な代数のトップ直線および対称射影の標識対は同型で保存される。
+その全安定化群は(DE4)の二つのモノミアルブロックとブロック交換である。
+従ってその成分は$P_0,Q_0,S_0$により尽くされる。
+同じ成分の二変換の比は
+\[
+ \operatorname{diag}(a,\rho/a,c,\rho/c)
+\]
+である。規格化された交差二成分$u_{ac}=u_{ad}=1$への倍率は
+$ac/\rho,a/c$なので、両方を固定するには$a=c$かつ$\rho=a^2$を要する。
+従って残る変換は共通スカラーだけである。
+これにより八作用の完全性が従い、反対代数やZhang twistを同一視していない。
+
+$p=0$なら$P$により$p'=s-t=2s\ne0$となる。
+$st\ne0$かつ$p\ne0$で外側係数を固定し得る非自明な群要素は、
+$s=t$のときの$S$だけである。
+実際、$P,Q,PQ$は少なくとも一方の非零外側係数の符号を反転し、
+$PS,QS$の固定には$s=t=0$を要し、$PQS$の固定には$s=-t$を要する。
+$S$の混合係数固定条件を解くと正確に(FBO3)となる。
+$N_S^2=-hI$なので、代数閉体上で$N_S$をスカラー倍して位数2にできる。
+この成分と中心のスカラー群から、主張した全自己同型群を得る。
+
+最後に(FBO4)の各式は三生成作用で不変である。
+$u,v$は無順序の組$\{s^2,t^2\}$を定める。
+その順序と二つの平方根の符号を選べば、
+$h+k=w$, $h-k=rst$により$h,k$も一意に復元される。
+これらの選択はちょうど(FBO1)の八作用により移り合う。
+$w^2-r^2v=4hk$なので表示した非消失条件も正確である。
+\end{proof}
+
+\begin{corollary}\label{cor:cy-double-split-decomposable-fixed-candidates}
+分解可能成分の$p\ne0$チャートにおいて、(FBO3)を満たす全候補は
+\[
+ m=0,\quad s=t=p/2,\quad h=1/64-p^2/4,\quad k=1/64,
+ \qquad p h\ne0
+\]
+および次の表示で尽くされる。
+\[
+\begin{aligned}
+ (x_0,\ldots,x_8)&=
+ \left(0,\frac z k,\frac{s z^2}{k^2},-\frac{hz}{k},
+ -\frac{h^2s z^2}{k^2},0,z,-hz,0\right),\\
+ -hz^2+\frac{4kh}{p}z+k^2&=0.
+\end{aligned}\tag{FBO7}
+\]
+各許容$p$に異なる二候補がある。これらの正則性は本系では主張しない。
+\end{corollary}
+\begin{proof}
+(FD2)--(FD3)および(FBO3)から$m=v=0$、
+$x_1=z/k,x_3=-hz/k,x_0=x_5=0,x_7=-hz$を得る。
+(FD11)の第一式から$x_2=sz^2/k^2$であり、$x_4=-h^2x_2$が従う。
+これを全Schur行列に代入すると、各成分は(FBO7)の二次式の倍であり、
+その商は$\mathbb Q[p,p^{-1},z]$に属する。一つの商は$4096p^2$なので逆も成り立つ。
+二次式の判別式は$k^2h/(4p^2)\ne0$であり、二根は異なる。
+また$d=kpz-2k^2=0$となる値$z=2k/p$を二次式へ代入すると
+$k^2/(16p^2)\ne0$となる。従って両候補とも(FD5)の有理チャートに含まれる。
+\end{proof}
+
+本節の検証器は三つの全トップ恒等式、群関係、八作用、外側不変量、
+固定点条件と分解可能固定候補のSchur同値を厳密に確認する。
+正則な点での適用は命題\ref{prop:cy-double-split-full-decomposable-complete}と定理\ref{thm:cy-double-split-full-nondecomposable-regular}に従う。

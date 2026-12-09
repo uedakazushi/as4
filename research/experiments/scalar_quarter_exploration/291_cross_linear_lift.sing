@@ -1,0 +1,9 @@
+LIB "primdec.lib";
+< "work/286_edge_data.sing";
+option(redSB);option(redTail);
+ideal J=I,H[1];ideal G=std(J);ideal F=u2-2*u11,u4-2*u10;ideal T;
+int a;int b;int e;poly p;string ss;
+for(a=1;a<=size(F);a++){for(e=1;e<=5;e++){p=F[a]*H[2]^e;if(reduce(p,G)==0){break;}};print("POWER "+string(a)+" "+string(e));T[a]=p;ss=string(a)+"|"+string(e);write("work/291_cross_linear_powers.txt",ss);}
+matrix W=lift(J,T);print(matrix(J)*W-matrix(T));
+for(a=1;a<=nrows(W);a++){for(b=1;b<=ncols(W);b++){ss=string(a)+"|"+string(b)+"|"+string(W[a,b]);write("work/291_cross_linear_witness.txt",ss);}}
+quit;

@@ -1,0 +1,9 @@
+ring r=(0,i),(z4,z5,z8,z10,z11,z14,h),dp;
+minpoly=i^2+1;
+ideal J=-2*z10*z11 - 4*z10*z14 - 2*z10*z4 + 4*z10*z5 + z11^2 + z11*z4 - 2*z11*z5 + z11*z8 - 4*z14^2 - 2*z14*z4 + 4*z14*z5 + 2*z14*z8 - z4*z8 - 2*z5*z8 - 2,-4*z10^2 + 2*z10*z11 - 4*z10*z14 - 4*z10*z4 + z11*z8 - 2*z14*z8 + z8^2 - 2,-2*z10*z4*z8 + 4*z10*z5*z8 + 4*z10 + z11*z4*z8 - 2*z11*z5*z8 - 2*z11 + 2*z14*z4*z8 + 4*z14*z5*z8 - z4*z8^2 + 2*z4 - 2*z5*z8^2 + 4*z5,-2*z10*z11*z4 - 4*z10*z14*z4 - 2*z10*z4^2 + 4*z10*z4*z5 + 4*z10 + z11*z4*z8 - 2*z11 - 2*z14*z4*z8 - z4^2*z8 - 2*z4*z5*z8 + 4*z5 + 2*z8,z11*z4 + 2*z11*z5 + 2*z14*z4 + 4*z14*z5 + z4^2 - 4*z5^2 - 4*z5*z8 - 2,-2*z10*z11*z4*z8 + 2*z10*z11 - 4*z10*z14*z4*z8 + 4*z10*z14 - z11*z4^2*z8 + 2*z11*z4*z5*z8 + z11*z4*z8^2 + z11*z4 - 2*z11*z5 - z11*z8 - 2*z14*z4^2*z8 - 4*z14*z4*z5*z8 - 2*z14*z4*z8^2 + 2*z14*z4 + 4*z14*z5 + 2*z14*z8,h*(z11*z4*z8 - z11) - 1;
+ideal T=z14,z8,z4,-z11 + 4*z5,4*z10 - z11,z11^2 - 8;
+ideal G=std(J);
+print("REDUCED");print(reduce(T,G));
+matrix LL=lift(J,T);
+for(int aa=1;aa<=nrows(LL);aa++){for(int bb=1;bb<=ncols(LL);bb++){print("COEFF "+string(aa)+" "+string(bb));print(string(LL[aa,bb]));}}
+quit;

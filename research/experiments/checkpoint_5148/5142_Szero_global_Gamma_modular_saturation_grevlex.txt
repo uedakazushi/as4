@@ -1,0 +1,56 @@
+REUSING32_EXPANDED_INPUT_CHECKED
+MODULAR_SATURATION_EXIT 0 0.8676473750001605       17 zero         0.00 | 0.00         
+  3     166     307     334 x 191         3.73%        0 new     167 zero         0.00 | 0.00         
+  4     141     141     477 x 360         1.91%        0 new     141 zero         0.00 | 0.00         
+testing if system is already saturated: yes.                                    0.02 sec
+------------------------------------------------------------------------------------------------------
+reduce final basis       66 x 90          5.07%                                   0.00 | 0.00         
+------------------------------------------------------------------------------------------------------
+
+---------------- TIMINGS ----------------
+overall(elapsed)        0.85 sec
+overall(cpu)            0.85 sec
+select                  0.03 sec   3.0%
+symbolic prep.          0.09 sec  10.6%
+update                  0.43 sec  50.3%
+convert                 0.04 sec   4.3%
+linear algebra          0.21 sec  25.2%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                    34
+#terms in basis                 138
+#pairs reduced                 7541
+#GM criterion                937052
+#redundant elements            1380
+#rows reduced                 17514
+#zero reductions               6279
+max. matrix data               5639 x 6088 (0.470%)
+max. symbolic hash table size  2^16
+max. basis hash table size     2^17
+-----------------------------------------
+
+  0.21 sec  25.1%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                    34
+#terms in basis                 138
+#pairs reduced                 7541
+#GM criterion                937052
+#redundant elements            1380
+#rows reduced                 17514
+#zero reductions               6279
+max. matrix data               5639 x 6088 (0.470%)
+max. symbolic hash table size  2^16
+max. basis hash table size     2^17
+-----------------------------------------
+
+
+
+------------------------------------------------------------------------------------
+msolve overall time           0.85 sec (elapsed) /  0.85 sec (cpu)
+------------------------------------------------------------------------------------
+

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i c1 finite base loci containing four distinct coplanar points.",
+  "classification": "Only the already classified triangle family T_theta remains; its base consists of four plane points and one outside point.",
+  "generic_charts": [
+    "h(a^2)!=0: nonzero graph normalized to one parameter z; full kernel7, all H=0, special z=0,1 checked independently",
+    "h(a^2)=0: two-parameter tangent-direction chart, full kernel7 on covered open locus; all H=0"
+  ],
+  "constant_strata": "Five seven-dimensional kernels have H identically zero. The enlarged ten-dimensional kernel at a base point has six identities H_j^2 in the full Pfaffian ideal.",
+  "generic_rank_certificates": "Explicit constraint minors48 and kernel minors7, with all zero-factor loci covered by separate strata or finite signed permutations.",
+  "consequence": "Every c1 finite base with at least four distinct reduced points has four independent reduced points and is already classified. Remaining finite bases have at most three reduced support points.",
+  "limitations": [
+    "Finite bases with at most three support points, c0 and other global strata remain open.",
+    "Independent audit and novelty search remain pending."
+  ]
+}

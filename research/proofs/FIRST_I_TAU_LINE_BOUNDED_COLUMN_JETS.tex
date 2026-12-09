@@ -1,0 +1,96 @@
+\section{有限列jetによる次数の確定と百十二次例外多項式}
+\label{sec:first-I-tau-line-bounded-column-jets}
+同じ元行列式$\Delta$の重複度を、定数係数の核と有限個のjetだけでさらに調べる。
+六段上限で止まった零点の計算については、その正の証拠から得る下界だけを用いる。
+
+\begin{lemma}\label{lem:first-I-finite-column-jet}
+$F$を体、$M(s)\in\operatorname{Mat}_n(F[[s]])$とする。
+$R\in\operatorname{Mat}_{n\times k}(F)$が$M(0)R=0$を満たし、
+ある$k$行$J$について$R_J$が可逆なら、定数可逆行列$T$を用いて
+\[
+ MT=(\,M E,\ M R\,),\qquad
+ M'=(\,M E,\ s^{-1}M R\,),\qquad
+ \operatorname{ord}_s\det M=k+\operatorname{ord}_s\det M'       \tag{TJ1}
+\]
+と書ける。ここで$E$は$J$以外の標準基底列を並べた行列である。
+従ってこの操作を有限回繰り返すと、核次元の和が行列式の位数下界となる。
+最後の定数行列が可逆なら、その和は正確な位数である。
+最後に正の核が残る場合も、その次元を下界に加えられる。
+\end{lemma}
+\begin{proof}
+$T=(E,R)$は、$J$行の$R$小行列の可逆性から可逆である。
+$MR$の定数項が零なので、$s^{-1}MR$は形式冪級数係数の行列である。
+行列式の最後の$k$列から$s$を抜けば
+$\det M\det T=s^k\det M'$を得る。
+非零の定数列倍率は位数を変えない。
+同じ等式を順次適用し、最後の行列式が冪級数であることから下界を得る。
+可逆な定数項なら最後の行列式の位数は零である。
+核が残る場合は、次の行列を計算しなくても同じ一段の可除性からその次元を下界に加えられる。
+\end{proof}
+
+\begin{theorem}\label{thm:first-I-tau-line-bounded-column-jets}
+元の指定行列式$\Delta$は
+\[
+ \deg\Delta=572,\qquad
+ \operatorname{ord}_{2}\Delta=16,\qquad
+ \operatorname{ord}_{4}\Delta=52,\qquad
+ \operatorname{ord}_{0}\Delta\ge392.                         \tag{TJ2}
+\]
+従って
+\[
+ H(\tau)=\frac{\Delta(\tau)}
+ {\tau^{392}(\tau-2)^{16}(\tau-4)^{52}}\in\mathbb Z[\tau],
+ \qquad\deg H=112,\qquad H(3)\ne0                           \tag{TJ3}
+\]
+は明示有限添字で定義された非零多項式である。
+単根直線$x=y=1$、$\tau\ne0,4$で三一次AS必要条件がまだ未処理の係数値は、
+既処理の$\tau=2$を除き$V(H)$に含まれ、高々$112$個である。
+全$\tau$のAS十分性、全同型、全AS4の完了は含まない。
+\end{theorem}
+\begin{proof}
+前節の二つの整数双対証拠を用い、(TB5)、(TB6)の重み付き行列を再び作る。
+零では$M(s)=A_0(s)$、無限遠では$M(s)=A_\infty(s)$、
+二と四ではそれぞれ$M(s)=A(2+s),A(4+s)$とする。
+元の全係数から$s^0,\ldots,s^6$の七係数を再生成する。
+一段の(TJ1)は既知係数を一つ使うだけなので、六段以内の全核と全列変換をこの有限入力で厳密に検証できる。
+列分母を払って原始化するときも、非零有理定数だけを使う。
+パラメータの多項式を単元とみなす操作ではない。
+
+各定数核に対して、全成分の$M(0)R=0$と$R_J$の可逆性を直接確認する。
+得られた順次の核次元は
+\[
+\begin{array}{c|c|c|c}
+ \text{係数位置}&\text{順次の定数核次元}&\text{和}&\text{終端}\\\hline
+ 0&15,11,3,1,1,1,1&33&\text{核一次元、下界のみ}\\
+ \infty&64,22,11,6,4,2,0&109&\text{定数項可逆}\\
+ 2&12,2,2,0&16&\text{定数項可逆}\\
+ 4&34,12,3,1,1,1,0&52&\text{定数項可逆}
+\end{array}                                                     \tag{TJ4}
+\]
+零の六段prefixは、以前に位数の完全確定を目指して六段上限で停止した入力そのものである。
+今回は保存済みの七つの核だけを独立に掛け戻し、追加の列shiftや核探索を実行しない。
+最後の一次元核は、補題の最後の主張によって可除性下界へ加える。
+零の正確な位数を確定したとは主張しない。
+残る三位置では、終端の有理数行列の階数$1132$を全整数消去でも再検証する。
+
+(TB5)の既知の$359$冪を戻すと$\operatorname{ord}_0\Delta\ge359+33=392$である。
+(TB6)では
+$\operatorname{ord}_s\det A_\infty=681-\deg\Delta$なので、
+正確な終端位数$109$から$\deg\Delta=681-109=572$となる。
+二と四の終端は同じ補題から位数$16,52$を確定する。
+三因子は標数零で互いに素、かつmonicなので、(TJ3)の商は整数係数多項式となる。
+その次数は$572-392-16-52=112$である。
+前節までの$\Delta(3)\ne0$から$H(3)\ne0$も得る。
+対象域で$\tau\ne2$なら、$H$非零は$\Delta$非零と同値である。
+三一次必要条件の既証の開集合定理と、$\tau=2$の完全AS分類を合わせれば結論となる。
+\end{proof}
+
+\paragraph{有限証拠と残余。}
+\path{code/verify_first_I_tau_line_bounded_column_jet_bounds.py}と
+\path{certificates/first_I_tau_line_bounded_column_jet_bounds.json.gz}が全元係数、
+全核積、核の独立性、非零定数列倍率、完成した終端の完全階数を再検証する。
+元行列の実非零成分に対応して核係数を壊す負例も拒否する。
+停止済みの零入力は\path{research_inputs/first_I_tau_line_finite_jets_WIP.json.gz}に保存した正の核から読む。
+六段・各native百二十秒・全体六百秒・二GiB等の上限を増やしていない。
+有限体行列式の因数観察を標数零の証明に持ち上げる推測は用いない。
+$H$の展開、残る根での必要条件、全閉値のAS十分性はまだ別の証明義務である。

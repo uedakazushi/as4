@@ -1,0 +1,156 @@
+\clearpage
+\section{三次T31部分代数による九・十反復族の正則性}
+\begin{lemma}\label{lem:cubic-node-koszul}
+$A$ を連結二次代数、$B\subset A$ を次数一生成部分代数とする。
+$A$ は右 $B$ 加群として平坦で、$AB_+=B_+A$、
+$N=A/AB_+\cong k\langle c,d\rangle/(cd,dc)$ と仮定する。
+さらに $B$ 上の $k$ の最小自由解消が
+\[
+0\longrightarrow B(-4)\longrightarrow B(-3)^2
+\longrightarrow B(-1)^2\longrightarrow B\longrightarrow k\longrightarrow0
+\]
+であり、$A^!$ が有限次元ならば、$A$ はKoszulである。
+\end{lemma}
+\begin{proof}
+内部次数はExtに現れる生成次数を正の数で表す。
+環準同型 $A\to N$ のchange-of-ringsスペクトル系列は
+\[
+E_2^{p,q}=\operatorname{Ext}_N^p
+ (k,\operatorname{Ext}_A^q(N,k))
+\Longrightarrow\operatorname{Ext}_A^{p+q}(k,k)
+\]
+である。右平坦性から $A\otimes_B-$ は上の解消を $N$ の自由解消へ移す。
+従って係数 $\operatorname{Ext}_A^q(N,k)$ の内部次数は、順に
+$0,1,3,4$ のみで、次元は $1,2,2,1$ である。
+各 $q$ で内部次数が一つなので $N_+$ の作用は零である。
+従って $E_2$ はベクトル空間として
+$\operatorname{Ext}_N(k,k)\otimes\operatorname{Ext}_B(k,k)$ となる。
+
+この系列には $\operatorname{Ext}_N(k,k)$ の自然な作用がある。
+具体的には、$k$ の $A$ 入射解消 $I$ と $N$ 射影解消 $P$ を選び、
+$\operatorname{Hom}_N(P,\operatorname{Hom}_A(N,I))$ の二重複体を用いる。
+$P$ のYoneda鎖写像を前合成することで作用を与える。
+この作用は全ページと可換で、極限では $A\to N$ による
+inflationとYoneda積で与えられる。
+$\operatorname{Hom}_A(N,I)$ の各項は $N$ 入射的であるから、
+他方の濾過は上記の収束先を与える。第一象限で $q\le3$ なので収束に問題はない。
+
+$N$ は二次単項式代数なのでKoszulであり、
+\[
+\operatorname{Ext}_N(k,k)=k\langle C,D\rangle/(C^2,D^2).
+\]
+$z=CD+DC$ は中心元で、後者は $k[z]$ 上、
+$1,C,D,CD$ を基底とする自由加群である。
+全コホモロジー次数を $n=p+q$、内部次数を $j$ とすると、
+$E_2$ に現れる差 $j-n$ は $0,1$ のみである。
+全ての微分は $n$ を一つ増やし $j$ を保つ。
+従って差一の部分には入る微分がなく、各ページは前ページの核である。
+その極限も $E_2$ の差一部分の $k[z]$ 部分加群となる。
+特に $z$ の乗法はこの極限で単射である。
+
+他方、任意の二次代数で対角Yoneda代数
+$\bigoplus_n\operatorname{Ext}_A^{n,n}(k,k)$ は $A^!$ である。
+$z$ のinflation像を $\eta\in\operatorname{Ext}_A^{2,2}(k,k)$ とすると、
+$A^!$ の有限性から $\eta$ は冪零である。
+従って極限上の $z$ の作用も冪零となる。
+単射性と両立するには差一の部分が零でなければならない。
+差零以外のExtは全て消え、$A$ はKoszulである。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-nine-ten-regular}
+十反復曲線の二次代数 $A_s$ は、$s(1+4s^4)\ne0$ の全域で
+Hilbert級数 $(1-t)^{-4}$、大域次元四のAS正則代数である。
+九反復境界 $1+8s^4=0$ も含む。中山自己同型は本稿の規約で $iI$ である。
+\end{theorem}
+\begin{proof}
+まず $\mathcal S=\mathbb Q(i)[s,1/(s(1+4s^4))]$ 上で計算する。
+元の生成元を $a,b,c,d$ とし、
+\[
+x=ia/s+(i-1)b,\qquad y=a/s+(1-i)b
+\]
+と置く。変換の行列式は $2/s$ である。
+$d>c>x>y$ の次数辞書式順序で、関係イデアルは十三本のモニックな
+Gr\"obner基底を持つ。先頭語は
+\[
+dc,dx,dy,cx,cy,cd,
+\quad x^3,x^2y,xyx^2,xy^2x^2,xy^4,xyxy^2,xy^2xy^2.
+\]
+最高次数は六である。各基底元の元の六関係からの導出、
+全包含・全重なりの零剰余を自由語で展開して検証する。
+次数打切りを設けず全重なりを検査し、全割算は $\mathcal S$ の単元である。
+従ってこの基底は全許容特殊値で有効である。
+
+七本の三次以上の関係は全て $x,y$ のみを含む。
+その最初の二本の張る空間は、可逆な二行二列変換により
+\[
+x^3+x^2y+xy^2+y^3,\qquad
+-ix^3-yx^2+iy^2x+y^3
+\]
+の空間に等しい。従って $B=\mathcal S\langle a,b\rangle\subset A_s$ は
+\cite[Theorem~1.9, T31; Lemma~6.2]{ISpotential} の三次代数そのものである。
+同補題のexactなpotential複体は、各体上で前補題の最小解消を与える。
+文献の複体は右加群の表示であるが、後述の普遍反転共役を $s=1$ の
+部分代数へ制限すると左加群の完全解消も得られる。
+全 $s\ne0$ の部分代数は $a/s,b$ によってこの固定模型に同型なので、
+左解消も全特殊値で同じ次数シフトを持つ。
+ここでは文献のtwistを本稿の中山行列と同一視していない。
+
+先頭語から、$A_s$ の標準語は $B$ の標準語の右に
+$1,c^m,d^m$ ($m\ge1$) のいずれかを付けたものに尽きる。
+従って $A_s$ はこの基底を持つ自由左 $B$ 加群である。
+元の関係 $S+\Theta K$ は、$i\mapsto-i$ と語の逆転を同時に施して不変である。
+この半線形反自己同型は $a,b,c,d$ を固定し、$B$ を保つ。
+従って普遍環 $\mathcal S$ 上で右自由性も従う。
+この加群同型を特殊化するので、各パラメータの体上で半線形反自己同型が
+存在すると仮定する必要はない。
+
+六本の二次規則の右辺を完全に簡約すると、全ての語が $a,b$ の文字で始まる。
+特に $AB_+\subset B_+A$ で、普遍反自己同型を用いれば逆包含も従う。
+基底から商は厳密に $k\langle c,d\rangle/(cd,dc)$ である。
+標準語の有限状態計数は
+\[
+H_B(t)=\frac1{(1-t)^2(1-t^2)},\qquad
+H_A(t)=H_B(t)\frac{1+t}{1-t}=\frac1{(1-t)^4}
+\]
+を与える。これらは低次数一致からの推測ではない。
+
+全パラメータFrobenius定理により $A_s^!$ は次元列 $1,4,6,4,1$ の
+二次Frobenius代数である。前補題でKoszul性が従う。
+Koszul双対のFrobenius性からAS Gorenstein性と大域次元四が従い、
+上のHilbert級数と合わせてAS正則である。
+既に確認したトップテンソルの右巡回恒等式が中山行列 $iI$ を与える。
+\end{proof}
+
+この証明は通常の次数一Ore拡大や二重Ore拡大を仮定しない。
+十二反復層の排除は後節で証明する。他の零交換子幾何と独立監査がなお残る。
+
+\begin{proposition}\label{prop:scalar-quarter-quantum-plane-embeddings}
+$s(1+4s^4)\ne0$ の全域で、両符号について
+\[
+X_\pm=a+s(1\pm i)b,\qquad Y_\pm=\frac{1\mp i}{2s}c+d
+\]
+は $X_\pm Y_\pm=iY_\pm X_\pm$ を満たし、
+$k\langle X,Y\rangle/(XY-iYX)\longrightarrow A_s$ は単射である。
+従って九反復の境界にもこれら二つの量子平面部分代数が存在する。
+境界でこれらが全量子平面を尽くすとは主張しない。
+\end{proposition}
+\begin{proof}
+関係式の恒等式は上記の完全な標準形で有理係数のまま検査できる。
+分母は $s(1+4s^4)$ の因子だけなので全特殊化で有効である。
+三次部分代数 $B$ の二つの定義関係は $b=0$ とすると零になるため、
+$a\mapsto T,b\mapsto0$ は $B\to k[T]$ を定める。
+特に $X_\pm^m$ の像は $T^m$ であり、どの $m$ でも非零である。
+
+語の中の $c,d$ の個数で $A_s$ をフィルターする。
+完全な十三規則はこの個数を増やさない。
+二次規則 $cd,dc$ の右辺では個数が二から高々一に下がる。
+従って $\alpha=(1\mp i)/(2s)$ とすると、随伴次数 $n$ において
+$Y_\pm^n$ の像は厳密に $\alpha^n c^n+d^n$ である。
+左 $B$ 自由基底 $1,c^m,d^m$ はこのフィルターとも両立する。
+量子平面の非零斉次元を $\sum_n\lambda_n X^{D-n}Y^n$ と書き、
+$\lambda_n\ne0$ となる最大の $n$ を取る。
+像の随伴次数 $n$ の $d^n$ 係数は
+$\lambda_n X_\pm^{D-n}\ne0$ であり、他の項では消えない。
+$n=0$ の場合も上記の準同型が非零性を示す。
+写像は次数付きなので、斉次部分ごとの単射性から全体の単射性が従う。
+\end{proof}

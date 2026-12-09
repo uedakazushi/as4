@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/3776_hcube4_point_curve.py", line 7, in <module>
+    assert needle in s;s=s.replace(needle,needle+extra);exec(compile(s,'h4_point_factor','exec'))
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h4_point_factor", line 2
+    s=Path('work/3773_hcube4_closed_filtration.py').read_text();s=s.replace("exec(compile(s,'h4_point_filtration_functions','exec'))", "s=s.replace('CM=[[NativeQuadraticFraction(F,c.a,-c.b)for c in row]for row in C]','CM=Cminus')
+                                                                                                                                       ^
+SyntaxError: unterminated string literal (detected at line 2)

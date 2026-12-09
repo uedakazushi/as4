@@ -1,0 +1,210 @@
+\clearpage
+\section{共有Segre型の階数三平方追加射影の完全分類}
+\label{sec:cy-one-commutator-shared-rankthree-square-complete}
+$U_0=\langle a^2,ab,ac,bc\rangle$に対し、本節では
+$U=U_0+k(d^2+b^2+c^2)$、すなわち$S3\_d2\_b2\_c2$を分類する。
+
+\begin{theorem}\label{thm:cy-one-commutator-shared-rankthree-square-complete}
+この射影の全AS正則対象は、次の六関係を持つ代数で尽くされる。
+\[
+\begin{aligned}
+ &a^2+2z[b,c]+4[b,d]+4\kappa[c,d]=0,\\
+ &ab+ba-4h[a,b]-4m[a,c]=0,\\
+ &ac+ca-4\ell[a,b]-4h[a,c]=0,\\
+ &bc+cb=0,\qquad\kappa[b,d]+[c,d]=0,\qquad d^2+b^2+c^2=0.
+\end{aligned}\tag{SRQ1}
+\]
+パラメータの必要十分条件は
+\[
+ \kappa\ne1,-1,\qquad h\ell=hm=0,\qquad
+ \ell m+h^2=-1/16,\qquad z\in k.
+ \tag{SRQ2}
+\]
+全ての表示点はKoszul、四次元AS正則かつCYで、Hilbert級数は$(1-t)^{-4}$である。
+全同型は、次の有限作用で生成される同値関係と一致する。
+\[
+\begin{split}
+ D_{\zeta,\epsilon}:&\quad
+ (\kappa,\ell,m,h,z)\longmapsto
+ (\epsilon\kappa,\epsilon\ell,\epsilon m,h,\epsilon\zeta^2z),
+ \qquad\zeta^4=1,\quad\epsilon=\pm1;\\
+ S:&\quad (\kappa,\ell,m,h,z)\longmapsto
+ (\kappa^{-1},m,\ell,h,-z/\kappa),\qquad\kappa\ne0.
+\end{split}\tag{SRQ3}
+\]
+$D$の行列は$\operatorname{diag}(\zeta,1,\epsilon,\zeta^2)$である。
+$P$を$b,c$交換行列とすると、$S$の行列は
+$\operatorname{diag}(w,1,1,1)P$、ただし$w^2=\kappa$である。
+共通の非零スカラー倍を除く全同型行列は、この$D$、または$D$と$S$の合成である。
+従って互いに同型を持たない三つの連続族
+\[
+ h=0,\ \ell\ne0,\ m=-1/(16\ell);\qquad
+ h=i/4,\ \ell=m=0;\qquad h=-i/4,\ \ell=m=0
+ \tag{SRQ4}
+\]
+を、各々(SRQ3)で割ると完全な一覧になる。
+\end{theorem}
+
+\paragraph{自己同型群の全特殊値}
+通常は$z\ne0$で$\mathbb G_m\times C_2$、$z=0$で$\mathbb G_m\times C_4$である。
+例外は次の二種類だけである。
+\[
+\begin{array}{c|c}
+\text{条件}&\operatorname{Aut}_{\rm gr}A\\\hline
+ \kappa=0,\ h\ne0,\ z\ne0&\mathbb G_m\times C_4\\
+ \kappa=0,\ h\ne0,\ z=0&\mathbb G_m\times C_4\times C_2\\
+ \kappa^2=-1,\ z=0,\ \ell=-m&\mathbb G_m\times C_8
+\end{array}\tag{SRQ5}
+\]
+最後の行の$\ell=-m$は、$h\ne0$、または$h=0$かつ$\ell^2=1/16$と同値である。
+これらは三族の内部の特殊点であり、別の孤立成分ではない。
+
+\begin{proof}
+混合核は(SSE1)の行列の四成分を
+\[
+ B_{1,4}=B_{2,5}=2x_{13},\qquad
+ B_{3,4}=2x_{15},\qquad B_{3,5}=2x_{14}
+ \tag{SRQ6}
+\]
+と変更したものである。$C_0$と最終行
+$\beta_B=(0,0,x_{13},0,x_{14},x_{15})$は同じである。
+152の全核計算との係数比較により、これが全候補であることを確認する。
+
+標識付き射影の安定化群は
+\[
+ a\mapsto ra,\quad b\mapsto pa+sb,\quad c\mapsto qa+tc,\quad
+ d\mapsto\delta d,\qquad r\ne0,\quad s^2=t^2=\delta^2\ne0
+ \tag{SRQ7}
+\]
+と、その$b,c$交換との合成からなる。
+$d$を他方向へ動かすと禁止された$d$一次項が生じる。
+また$b^2,c^2,d^2$の三係数の一致が平方の条件を与える。
+最終行の非零条件と$p,q$の平行移動により、実交換子は
+$[a,d]$、または$\kappa[b,d]+[c,d]$へ移せる。
+$[b,d]$だけの場合も、$b,c$交換によって$\kappa=0$に含まれる。
+
+\paragraph{全候補の帰着と例外比}
+$[a,d]$ではSchur行列に$8x_{11}$と$2x_{11}^2+8$が現れるので、候補自体が存在しない。
+$\kappa=1$ではSchur式が207の$[b,d]+[c,d]$の場合と完全に同じであり、
+その全排除計算から$x_{11}=x_5=x_8=\gamma=0$を得る。
+実関係行列の列を零始まりで$R_0,\ldots,R_5$と書けば、このとき
+\[
+ R_4=[b+c,d],\qquad R_5+2R_3=d^2+(b+c)^2.
+ \tag{SRQ8}
+\]
+従って$d+i(b+c)$と$d-i(b+c)$の両順序の積が実関係である。
+補題\ref{lem:no-relation-path}の二周期障害により全点が非正則となる。
+$\kappa=-1$は$\operatorname{diag}(1,1,-1,1)$、対称規格化倍率$-1$によって
+$\kappa=1$へ移る。直接の全トップ計算でも
+$x_{11}'=x_{11}$、$x_5'=-x_5$、$x_8'=x_8$、$\gamma'=\gamma$を確認する。
+従ってこの比も全排除される。
+
+残る$\kappa^2\ne1$で、実変換
+\[
+ b\mapsto b+va,\qquad c\mapsto c-\kappa va
+ \quad\Longrightarrow\quad x_{11}\mapsto x_{11}+2(1-\kappa^2)v
+ \tag{SRQ9}
+\]
+は射影と規格化された交換子を保つ。
+この恒等式はSchur条件を課す前の全巡回係数で検証できるため、
+全点を$x_{11}=0$に正規化できる。
+
+まず$\kappa\ne0$とする。最終行の成分5を固定pivotとして取り、
+$T=(e_0,e_1,e_2,e_3,e_4-\kappa e_5)$、$Q=T^TDT$と置く。
+この選択は$\kappa$で除算しない。
+\[
+ Q_{24}=4x_2(\kappa^2-1),\quad Q_{44}=4(\kappa^2-1)(x_5-\kappa x_8),
+ \quad Q_{22}=4x_5x_8
+\]
+から$x_2=x_5=x_8=0$となる。続いて
+\[
+ Q_{23}=\gamma,\quad Q_{04}=4(\kappa^2-1)x_0,\quad
+ Q_{14}=4(\kappa^2-1)x_1,\quad Q_{34}=2(\kappa^2-1)(x_4-x_6)
+\]
+から$\gamma=x_0=x_1=0$, $x_4=x_6=h$となる。
+$\ell=x_3$, $m=x_7$とすれば、残る式は
+\[
+ h\ell=hm=0,\quad \ell m+h^2=-1/16,\quad
+ \ell x_{10}-h x_9=0,\quad h x_{10}-m x_9=0.
+ \tag{SRQ10}
+\]
+$h=0$では$\ell,m$が共に非零、$h\ne0$では$\ell=m=0$なので、
+どちらの場合も$x_9=x_{10}=0$となる。$z=x_{12}$は自由である。
+この帰着は全て表示した式から行われ、係数体の一般Gr\"obner基底から特殊値を推測していない。
+
+$\kappa=0$では、正規化後のSchur式が208の$[c,d]$の場合と完全に一致する。
+$\gamma=0$では同じ(SRQ10)に至る。
+$\gamma\ne0$では全候補が(SRT13)であり、変更された実関係行列を
+$\mathbb Q(\gamma,z)$上で計算し直すと$\dim A_3=21$となる。
+元の三次関係行列のより大きな小行列式が恒等的に零なので、
+全$\gamma\ne0$、全$z$で$\dim A_3\ge21$となり、全排除される。
+
+従って正則であり得る全候補は
+\[
+ x_3=\ell,\quad x_4=x_6=h,\quad x_7=m,\quad x_{12}=z,\quad
+ x_{14}=\kappa,\quad x_{15}=1,
+ \qquad\text{他の }x_j,\gamma\text{ は零}
+ \tag{SRQ11}
+\]
+で尽くされる。全Schur成分への逆代入は(SRQ2)の三式だけを残すので、十分性も成立する。
+実関係行列はちょうど(SRQ1)を与える。
+
+\paragraph{全パラメータの正則性}
+$a$ と $b,c$ の三文字は (SRT1) と同じ Ore 拡大を与える。
+系\ref{cor:as4-shared-square-amalgam}において
+\[
+ u=4(b+\kappa c),\quad w=\kappa b+c,\quad q=b^2+c^2,\quad f=2z[b,c]
+\]
+と取る。これで (SRQ1) の六関係に一致する。$u,w$ の行列式は $4(1-\kappa^2)$、
+$q,w^2$ の $b^2,c^2$ に関する行列式は $1-\kappa^2$ である。
+従って (SRQ8) で除いた二比の補集合全体で十分性が従う。
+$\kappa=0$, $\kappa^2=-1$, $z=0$ も含む。(SRQ11) の非零反巡回トップが
+$W_4$ を張るから中山は恒等である。
+
+\paragraph{全同型と自己同型群}
+全点の正則性からトップの一意性を適用し、(SRQ7)だけを調べればよい。
+交換を含まない場合、規格化された$[c,d]$係数を保つことは
+$q=-\kappa p$と$r^2=\delta^3/s$を与える。
+$s^2=t^2=\delta^2$より、共通スカラー$s$を除いて
+$r=\zeta$, $\delta=\zeta^2$, $t=\epsilon$、$\zeta^4=1$、$\epsilon=\pm1$となる。
+残るshearは(SRQ9)であり、始点・終点とも$x_{11}=0$、$\kappa^2\ne1$なので$p=q=0$となる。
+全トップへの代入は
+\[
+ (D\otimes D)F(\kappa,\ell,m,h,z)(D\otimes D)^T
+ =\epsilon\zeta^2 F(\epsilon\kappa,\epsilon\ell,\epsilon m,h,\epsilon\zeta^2z)
+\]
+を与える。交換を含む場合、$\kappa=0$では交換子が$[b,d]$へ移るので
+この有限比の表示には戻れない。$\kappa\ne0$では$w^2=\kappa$を選び、
+$N=\operatorname{diag}(w,1,1,1)P$とすれば
+\[
+ (N\otimes N)F(\kappa,\ell,m,h,z)(N\otimes N)^T
+ =\kappa F(\kappa^{-1},m,\ell,h,-z/\kappa)
+ \tag{SRQ13}
+\]
+となる。これらは可逆行列によるトップ空間の等式なので、関係空間も等しく、同型として十分である。
+任意の交換型の同型からこの$S$を除けば既述の対角型となり、必要性も従う。
+$h$は両作用で不変なので三族間の同型はない。
+
+自己同型の対角部分では
+$\epsilon\kappa=\kappa$, $\epsilon\ell=\ell$, $\epsilon m=m$、
+$\epsilon\zeta^2z=z$が必要十分である。
+通常$\epsilon=1$であり、$z\ne0$なら$\zeta^2=1$、$z=0$なら$\zeta$は自由である。
+$\kappa=0$, $h\ne0$だけは$\epsilon$も自由となり、
+$z\ne0$では$\epsilon=\zeta^2$、$z=0$では独立となる。これが(SRQ5)の最初の二行を与える。
+
+交換型の自己同型では$\epsilon/\kappa=\kappa$である。
+$\kappa^2=1$は既に除外したので、$\kappa^2=-1$, $\epsilon=-1$に限られる。
+さらに$\ell=-m$、$z=\zeta^2z/\kappa$であり、後者は$z=0$を強制する。
+これが最後の特殊域である。$w^2=\kappa$として
+\[
+ G=i\operatorname{diag}(w,1,-1,1)P,\quad
+ G^2=\operatorname{diag}(-\kappa,1,1,-1),\quad
+ G^4=\operatorname{diag}(-1,1,1,1),\quad G^8=I
+ \tag{SRQ14}
+\]
+とすれば、$G$は位数8で、その平方が対角安定化群$C_4$を生成する。
+従って有限部分は$C_8$である。いずれの表示でも有限部分と共通スカラー群の交わりは自明で、
+スカラー群は中心的であるため、(SRQ5)の直積表示が従う。
+\end{proof}
+
+全十六射影との対応は系\ref{cor:cy-one-commutator-rankfour-complete}の表に示す。

@@ -1,0 +1,57 @@
+\subsection{被約一点の完全交差ネットにおける非零二次対合の比は有限個である}
+\label{subsec:scalar-quarter-onepoint-finite-radical-ratios}
+
+定理\ref{thm:scalar-quarter-onepoint-radical-cubic} の記法と仮定を用いる。
+正の中山符号で $t=A/B$ とする。$t=\infty$ も含めて、この比は高々十八通りである。
+有限の場合、$t^2+1\ne0$ で、次の多項式の零点に限られる。
+\[
+\begin{split}
+ 0={}& t(t^2-1)(t^2-i)(2t^2-3t+2)(2t^4-4t^3+5t^2-4t+2)\\
+ &\quad\cdot\prod_{\epsilon=\pm1}
+ \bigl(2t^3+(-1+\epsilon i)t^2+(-1-\epsilon i)t+2\bigr).
+\end{split}
+\]
+これは $W$ の同型型や残りのグラフ係数を一般値に限定しない結論である。
+
+\begin{proof}
+前定理により $G_{ddd}=0$、かつ $G_{xdd}$ の二成分がともには零でない。
+$T$ と二つの倍率を選び直し $K_{bc}=G_{bdd}=1,G_{cdd}=0$ とできる。
+このチャートでは $L_d=tR_d$、$J=R_d$ で $J_{bd}=1$ である。
+$Z=L_b\wedge L_c+iR_b\wedge R_c+J\wedge H$ とし、$H_{bd}=0$ で規格化する。
+$a$ の平行移動で $G_{bbc}=G_{bcc}=G_{bdc}=0$ とする。
+$M=(G_{xyd})_{x,y=b,c}$、$\beta=M_{cc}$、$\gamma=G_{cdc}$ と書く。
+
+$\beta=0$ の場合、巡回式 $cddd$ は $(1-t^2)\gamma=0$ を与える。
+さらに $\gamma=0$ のとき $ccdd$ は $(i-t^2)G_{ccc}=0$ となる。
+$\beta=\gamma=G_{ccc}=0$ なら、三つの $W$ 基底のうち第二と第三が直線 $b=0$
+で恒等的に消える。第一の同直線への制限は二次式であり、共通点があるので
+$W$ の基点なしに反する。従ってこの場合は $t^2=1$ または $t^2=i$ である。
+
+以下 $\beta\ne0$ かつ表示多項式の零点の外とする。
+$d\mapsto d+u b+v c$ により $M_{bb}$ は $(t+1)u$ 増え、
+$M_{bc},M_{cb}$ は $v,tv$ 増える。
+$c\mapsto c+z b$ とこれらの補正を組み合わせると、$M_{cb}-tM_{bc}$ を
+$(1-t)\beta z$ だけ増やせる。従って最初の三成分を零にでき、
+対角倍率で $M_{cc}=1$ とする。例えば $b,c,d$ の三倍率を $B,C,D$ としたとき、
+$K_{bc}=G_{bdd}=1$ を再規格化した後の $\beta$ は $C^2\beta/(BD)$ である。
+$a$ の平行移動による三つの零条件は最後に取り直す。さらに
+$(a,b,c,d)\mapsto(v^2a,v^{-1}b,c,vd)$ とトップの $v^{-3}$ 倍により
+$G_{cdb}$ は $v^{-1}$ 倍となるので、$G_{cdb}=0,1$ の二チャートで尽くす。
+
+各チャートで $Z_{yzwx}-iZ_{xyzw}$ の全式を用いる。
+\path{code/scalar_quarter_onepoint_radical_chart.py} は元の四テンソル表示から
+これらを作る。\path{code/verify_scalar_quarter_onepoint_finite_ratios.py} は
+十五行を順に解いて $z=G_{cbc}$ 一変数にする。$bcbd$ に対応する残りの
+二次式を $F(t,z)$ と書く。各ピボットの分子と $F$ の最高次係数の分子の積の
+平方自由部分を計算すると、単元倍を除き、上記の表示多項式に $t^2+1$ を
+掛けた式である。計算は $\mathbb Q(i)(t)$ 上で、すべての分母は
+この消去のピボットによるものに尽きる。
+
+$W$ の第三基底は $c^2+(1+t)bd$ となる。この滑らかな二次曲線を
+$(b,c,d)=(X^2,(1+t)XY,-(1+t)Y^2)$ と書き、先の二基底をその上に制限して
+二元四次式を得る。二つの四次式の八次 Sylvester 行列式は $F$ の倍である。
+検算は各四次式の係数分母を共通化して $\mathbb Q[t,z,i]/(i^2+1)$ の行列式を
+小行列展開し、$F$ による $z$ の擬除算で余り零を比較する。
+従って許容比の外にある全ての解で三二次式は共通射影零点を持つ。
+$W$ の完全交差仮定に反する。
+\end{proof}

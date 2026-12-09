@@ -1,0 +1,11 @@
+## 03:40UTC WIP checkpoint: global six-coordinate replay PASS; rational rank-six family found
+
+Previous push e90b545c6d010a69307c139ca76fb854ba80a2b3 ACK2026-10-30 03:11:15UTC. Continuous run2026-10-28T10:38:22Z. Push this checkpoint immediately, then CONTINUE; no final answer, no agents, keep26 unrelated cy timing edits unstaged. Global complete classification OPEN. No TeX/PDF edits this checkpoint; formal claim integration pending.
+
+Permanent verify_scalar_quarter_two_point_unbalanced_double_curve_linear_reduction.py PASSED reconstructing original12kernel with constant pivots/minor32768, all five originalQQ polynomial-span identities, lastlinear fresh strict globalQQ replay on15SSborders/h*t*P, and resulting6coordinate kernel with denominator ONLY t/minor1/8. Witness and fresh CAS bundled. No extra nonzero-t fibers excluded. TeX/CLAIMS not yet integrated; do this next before marking theorem finished.
+
+2198 plus branch B=2p-3A/2: p0 globalQQGB completes proper, p1 union45secTIMEOUT. p0 forces t²=1/8 and has exact rank6candidate q=±A/2,r=±3tA/4,C=7tA/4,D=-tA/3;2199 originalH1..4=1,4,10,20,35 and E0..5=1,4,6,4,1,0, NOT Koszulproof. Need no punit assumption.
+
+2200 new RATIONAL FAMILY: t=z-z³, N7values(p,q,r,A,B,C,D)=(1-2z²,1,z(z²+1)/2,2,-1-4z²,z(5-3z²)/2,1/(3z)-3z+5z³-2z⁵). Multiply entire kernelcolumn by3z. All495 ORIGINAL Pf8 identically ZERO overQQ[z]. ScaledSSPf P=18 z²(3z²-1)^4, so rank6 on z*(3z²-1)!=0. Nonzero-t subproblem additionally z²!=1; z=±1 matches knownregular t0. p0 at z²=1/2 INCLUDED. No uniformAS/Koszulproof or full candidatecoverage/fulliso yet. This is candidate family, not complete classification.
+
+NEXT: (1)write/integrate6coordinate proof, register and rebuildthreePDFs. (2)Split plus branch equation into q=A/2 or q=3p-A/2 BEFORE CAS. qfirst yields cubic8A³t²=(A-2)(A+2)² onp1, rationalized byz; second branch NOT analyzed. Derivation exceptionalA=0,-2,6 must be handled. p0 alreadyfamilycandidate, not regularityproved. (3)Uniform nativeapolar Koszulfiltration + independent original quadraticgeneration ranks degree3/4/5:40x24 rank20,60x16 rank15,40x4 rank4. Known localization z*(z²-1)*(3z²-1), track all extra factors/exceptions. No finite-H-only AS inference. (4)continue other configurations/globalgoal.

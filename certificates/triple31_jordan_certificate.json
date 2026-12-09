@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Nakayama semisimple part diag(a,a,a,a^-3), a^8 != 1; all Jordan types",
+  "unipotent_matrix": "[[1,h,j],[0,1,k],[0,0,1]]",
+  "tensor_variables": 27,
+  "retained_equations": "G^tensor3 f-f, all 27 coordinates",
+  "cyclic_identity": "(1+T)w = -t tensor (G^tensor3 f-f)",
+  "flattening_identity": "F=target+explicit linear combinations of all retained equations",
+  "ore_map": "a G theta_B^-1",
+  "commutative_base_outer_minors": [
+    "a**9",
+    "a**3"
+  ],
+  "nontrivial_Jordan_examples": [
+    "(2,1)",
+    "(3)"
+  ],
+  "limitations": "Growth, homological descent and conjugacy statements are proved in TRIPLE31_JORDAN.tex; independent audit pending."
+}

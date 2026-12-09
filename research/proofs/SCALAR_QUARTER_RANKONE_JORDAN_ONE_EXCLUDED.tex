@@ -1,0 +1,40 @@
+\section{平方補正Jordan型の全排除}
+\label{sec:quarter-rankone-jordan-one-excluded}
+\begin{proposition}
+スカラー中山 $\pm i$、零交換子層において、$\mathrm J_1$ の全射影軌道に
+AS四次元正則代数は存在しない。
+\end{proposition}
+\begin{proof}
+疎二項式座標の $\tau=0,\chi=1$、すなわち
+\[
+ U=\langle a^2,b^2,ac-ad,ac-bc,-bd,cd+ab\rangle
+ \tag{QJO1}
+\]
+を用いる。元の完全巡回核は十二次元で、独立な左巡回式も検査済みである。
+交代上三角を辞書式に並べた自由行は
+\[
+ 0,1,2,3,4,8,10,11,13,14,17,20
+\]
+であり、対応する座標を $v_0,\ldots,v_{11}$、対称ブロックのPfaffianを $P$ とする。
+元の全四次Pfaffianを $f_I$ とすると、厳密な有理多項式恒等式として
+\[
+ Pv_j^2\in(f_I),\qquad j=0,4,6,9,11
+ \tag{QJO2}
+\]
+が成立する。各恒等式の右辺は $v_\ell f_I$ の有理係数線形結合であり、
+全五千九百四十個の元の生成式について係数を再構成し、元の全係数の等式を検査した。
+有限体計算は所属証明の探索にだけ使い、結論には有理数上の恒等式そのものを用いる。
+
+階数六に必要な $P\ne0$ より $v_0=v_4=v_6=v_9=v_{11}=0$。
+これらを元の全Pfaffianに代入した残り七座標のイデアルと $hP-1$ は、
+厳密有理係数Gr\"obner計算で単位イデアルとなる。
+元の全式の剰余を全スカラー列で検査したので、階数六候補自体が存在しない。
+座標変換の全可逆性から全GL四次元軌道に同じ排除が成立する。
+domain、noetherian、PBWなどの追加仮定は用いない。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_rankone\_jordan\_one\_excluded.py}。
+\par\noindent
+五つの元の有理恒等式の証人は \texttt{research\_inputs/} に保存した。
+これで階数一配置のJordan二型は、前節の全二変数族と本節の全排除により閉じられる。
+対角連続二型 $\mathrm D_0,\mathrm D_1$ と、他配置・全体分類・独立監査は残る。

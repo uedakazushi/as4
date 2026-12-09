@@ -1,0 +1,138 @@
+\clearpage
+\section{片側外側非零の四交差支持の正則性と全同型}
+\label{sec:cy-one-commutator-double-split-full-one-external}
+前節のアフィン候補表示(FO1)--(FO2)について、正則域と全同型を確定する。
+
+\begin{theorem}\label{thm:cy-double-split-full-one-external-complete}
+(FO1)--(FO2)の正則性の必要十分条件は
+\[
+ t(4t-1)(4t+1)\sigma q(16tq+1)\ne0 .\tag{FR1}
+\]
+全同型関係は、可換な二つの対合
+\[
+ \begin{aligned}
+ P:(t,\sigma,q)&\longmapsto(-t,-\sigma,-q),\\
+ Q:(t,\sigma,q)&\longmapsto(t,-\sigma,-q-1/(16t))
+ \end{aligned}\tag{FR2}
+\]
+の四元軌道である。全次数付き自己同型群は各点で$\mathbb G_m$である。
+同型類を分離する座標は
+\[
+ \tau=t^2,\qquad \kappa=(t\sigma)^2,\qquad
+ \zeta=\frac{16tq+1/2}{t\sigma},
+ \quad \tau\notin\{0,1/16\},\quad
+ \kappa\ne0,\quad4\kappa\zeta^2\ne1
+ \tag{FR3}
+\]
+であり、この表示には更なる有限同一視はない。
+\end{theorem}
+
+\begin{proof}
+$\sigma=0$の排除は前節で証明した。
+$q=0$に対しては、行列
+\[
+ M=\begin{pmatrix}
+ 1&0&0&0\\-h&1&0&0\\-t/2&0&1/2&-1/2\\0&0&1/2&1/2
+ \end{pmatrix},\qquad \det M=1/2
+ \tag{FR4}
+\]
+で生成元を変え、六関係を分数体$\mathbb Q(t,\sigma)$で行簡約する。
+元の二次関係から次数別の商を直接構成すると
+\[
+ (\dim A_0,\ldots,\dim A_7)=(1,4,10,20,35,56,84,121)
+ \tag{FR5}
+\]
+となる。全段階で関係行列と商座標写像の積が零、自由座標が単位行列であることを検証する。
+変換前の多項式関係行列の階数を特殊化すると、$q=0$の全域で$\dim A_7\ge121$である。
+後述の実同型$Q$は$q=0$と$q=-1/(16t)$を交換するため、後者も排除される。
+
+十分性は、双対代数$E$のKoszul filtrationで示す。
+$r=t\sigma$, $v=16tq$, $\alpha=4t-1$, $\beta=4t+1$とし、
+生成元変換$\operatorname{diag}(1,64,8,8)$を行う。
+$E_2$の商座標には、変換後の元の六関係行列そのものを採用する。
+対称積五つと交代積一つの線型結合で得る六次小行列式は$-2^{34}$であり、
+この座標の代表元は全パラメータで取れる。
+高次の商でも可逆な列操作後の代表元を保持し、各代表元が座標単位ベクトルへ評価されることを確認する。
+結果は
+\[
+ \dim E_\bullet=(1,4,6,4,1,0),\qquad
+ \det\langle E_j,E_{4-j}\rangle=
+ -\frac{2^{19}t^3}{r^3v^3\alpha^4\beta^4},\quad
+ -\frac{2^{14}t^6}{r^6v^6\alpha^{12}\beta^{12}},\quad
+ -\frac{2^{19}t^3}{r^3v^3\alpha^4\beta^4}
+ \tag{FR6}
+\]
+であり、(FR1)上でFrobeniusである。
+計算で逆にする因子は$t,\alpha,\beta,r,v,v+1$だけである。
+
+変換後の双対生成元を再び$a,b,c,d$と書く。
+四つの軸理想と
+\[
+ J_0=(a,b)E,\quad J_1=(b,\beta a-c+d)E,\quad
+ J_2=(c,d)E,\quad J_3=(d,\alpha^2a-b-\alpha c)E
+ \tag{FR7}
+\]
+を取る。軸理想は$(0,1,3,3,1,0)$、各$J_i$は$(0,2,5,4,1,0)$をHilbertベクトルに持つ。
+軸理想の右零化理想は自身であり、
+\[
+ ((a)E:b)=J_1,\quad ((b)E:\beta a-c+d)=J_2,\quad
+ ((c)E:d)=J_3,\quad ((d)E:\alpha^2a-b-\alpha c)=J_0
+ \tag{FR8}
+\]
+を次数二の包含と全次数の次元で確認する。
+$J_3$の次数二には行列式$-2^{26}rv^2\alpha^2$の五次小行列を直接使用でき、
+その逆行列から得る核を元の全行列で確認する。
+次数三ではFrobenius双対性と$\dim dE_2=3$から、$d$の次数一の左零化空間は$kd$となる。
+右零化空間も$kd$である。
+$\ell=\alpha^2a-b-\alpha c$は$d$と独立なので$d\ell\ne0$であり、
+$d,\ell$の共通左零化空間は零である。
+完全な積対$E_1\times E_3$から$J_3$の次数三は$E_3$全体となる。
+従って、途中の単一ピボットの消失を追加の例外条件としていない。
+
+$f_\lambda(w)=\sigma\lambda w+8$と置く。
+$J_0,J_2$で欠ける次数二の関係の反対側ブロックは
+\[
+ M_0=\begin{pmatrix}
+ f_\alpha(v+1)&\alpha^2f_\beta(v+1)\\
+ f_\alpha(v)&\alpha^2f_\beta(v)
+ \end{pmatrix},\qquad
+ M_2=\begin{pmatrix}
+ f_\beta(v+1)&f_\beta(v)\\
+ \beta^2f_\alpha(v+1)&\beta^2f_\alpha(v)
+ \end{pmatrix}.
+ \tag{FR9}
+\]
+これら二行二列の行列式は $-16\sigma\alpha^2$, $16\sigma\beta^2$ であり、両ブロックは可逆である。零ブロックを戻した元の四行四列の形式の
+右核はそれぞれ$(c,d)$と$(a,b)$である。
+従って、これら二平面を含む全三平面の右理想を加えると、
+定理~\ref{thm:cy-double-split-full-zero-external-complete}と同じコロンと全次数の次元比較を適用できる。
+実際、$(a,b)$を含む三平面$H$の追加生成元を$x$とすると、$M_0$の可逆ブロックにより
+$H E$のHilbertベクトルは$(0,3,6,4,1,0)$となる。
+$(J_0:x)$は$x^T M_0$の核から生成される三平面理想であり、$(c,d)$を含む。
+反対側も$M_2$で同じ結論となる。包含とこのHilbertベクトルが全次数で等号を与える。
+最後に$E_+$を加えれば、補題~\ref{lem:finite-right-koszul-filtration}のKoszul filtrationを得る。
+(FR6)のFrobenius性から所要のAS正則性が従う。
+
+最後に同型を求める。第一ブロックの軸交換行列を$P_0$、第二のものを$Q_0$とする。
+(FR2)を実現する行列は
+\[
+ N_P=\operatorname{diag}(-1/h,-h,1,1)P_0,\qquad
+ N_Q=\operatorname{diag}(-1,-1,1,1)Q_0
+ \tag{FR10}
+\]
+であり、両者のトップ規格化は$-1$、二乗は$I$、両者は可換である。
+全トップ恒等式を確認するので、関係空間も一致する。
+規格化した$s=0$, $t\ne0$を保つ標識付き群の成分はこの四つに限られ、
+対角成分で交差係数を保つものは共通スカラーだけである。
+ブロック交換は外側の零位置を変えるため、族内の追加同型ではない。
+$P,PQ$は$t$の符号を、$Q$は非零の$\sigma$の符号を変えるので、
+非自明成分に自己同型はない。
+
+(FR3)は二対合で不変である。
+逆に$\tau$から$t$の二符号、$\kappa$から$r=t\sigma$の二符号を選べば、
+$\zeta$が$q$を一意に決める。
+この四選択はちょうど(FR2)の軌道であり、
+$4\kappa\zeta^2-1=64tq(16tq+1)$から表示した領域も従う。
+\end{proof}
+
+両外側を含む射影全体は系\ref{cor:cy-double-split-projection-complete}にまとめる。

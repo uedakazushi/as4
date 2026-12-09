@@ -1,0 +1,48 @@
+{
+  "status": "PASS_CONSTRUCTED_B_FAMILY_ALL_BASE_FIBER_GEOMETRY",
+  "scope": "Exact fiber geometry of the already proved constructed B family. No completeness assertion for original nonzero candidates at general xi.",
+  "input_sha256": "b688496551e7d90c25e1161115a5eef0b87f84bfe787dc43e26f63b962346d5d",
+  "inverse_coordinate_maps_verified": true,
+  "candidate_open_equivalence": "canonical delta = -256*(xi+2t)*(2xi+3t-1)*(t+1); t*(t+xi) units from eta !=0",
+  "resultants": {
+    "rho": "4*eta - xi**2",
+    "tplus1": "eta - xi + 1",
+    "other_forbidden": "9*eta - 2*xi**2 - xi + 1"
+  },
+  "B_family_fiber_counts": {
+    "D=0": 0,
+    "D!=0 and L*C=0": 1,
+    "D*L*C!=0": 2
+  },
+  "base_image": "eta*D != 0",
+  "map": "quasi-finite etale; generically degree two; degree one on (L union C) minus D",
+  "boundary_intersection": [
+    2,
+    1
+  ],
+  "common_tangent_gradients": [
+    [
+      "4",
+      "-4"
+    ],
+    [
+      "-1",
+      "1"
+    ],
+    [
+      "-9",
+      "9"
+    ]
+  ],
+  "xi_zero_crosscheck": "Existing complete y-line theorem: total 3 if eta not in {-1,-1/9}; total 2 at eta=-1 or -1/9. This is an already established theorem, not new general nonzero-chart coverage.",
+  "full_isomorphisms": "B(xi,t) ~ B(xi_prime,t_prime) iff xi=xi_prime,t=t_prime, inherited from the exact canonical(alpha,beta) classification through the inverse maps",
+  "Aut_gr": "Gm",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Counts concern the proved B family only at general xi. No upper bound for all original candidates is asserted.",
+    "Full original nonzero-chart coverage and global AS4 classification remain open."
+  ],
+  "elapsed_seconds": 0.35845735399925616
+}

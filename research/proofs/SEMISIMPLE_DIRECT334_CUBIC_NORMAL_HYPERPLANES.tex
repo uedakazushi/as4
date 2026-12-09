@@ -1,0 +1,122 @@
+\section{三重符号固有空間の補方向三次と正規一次元を持つ全対象}
+\label{sec:direct334-cubic-normal-hyperplanes}
+
+\begin{theorem}\label{thm:direct334-cubic-normal-hyperplanes}
+命題\ref{prop:direct328-binary-hyperplane}の記号を使う。$[t^4]w=0$で、純$U$トップの$U/W$方向の次数がちょうど三であるとする。
+$[x_i zzz]w$で定まる非零直線を$k\ell\subset W$とする。真正な対象では、内在する二文字行列$q=([x_i x_j tt]w)$が交代または対称となる。
+従って$H$はスカラーまたは跡零で、$\det H=\epsilon$である。
+
+$k\ell$が$H$の固有線である全域は次の表示で分類される。$x=\ell$とし$W=\langle x,y\rangle$とする。
+$\delta=1$は交代$q$、$\delta=-1$は対称$q$に対応する。
+$h^2=\eta=\epsilon\delta$、$H=\operatorname{diag}(\delta h,h)$、
+$q=xy-\delta yx$とし、
+\[
+ a,b,c\in k,\quad c\ne0,\quad (1-\delta)b=0,\qquad
+ D\in
+ \begin{cases}
+ \operatorname{Sym}^2W &(\epsilon,\delta)=(1,1),\\
+ 0 & (\epsilon,\delta)=(-1,1),\\
+ \bigwedge^2W &(\epsilon,\delta)=(1,-1),\\
+ kx^2\oplus ky^2 &(\epsilon,\delta)=(-1,-1).
+ \end{cases}                                                    \tag{CH1}
+\]
+六関係は
+\[
+\begin{gathered}
+ q=0,\qquad xz=\epsilon zx,\qquad z^2+a x^2+bxy+c y^2=0,\\
+ tx=\delta hxt,\qquad ty=hyt,\qquad
+ t^2+D+c yz+\epsilon bzx+\eta c zy=0 .                          \tag{CH2}
+\end{gathered}
+\]
+全係数で$x$は両側正則正規元で、代数はAS正則である。
+通常同型と全次数付き自己同型群は次の有限係数比較で決まる。
+$\epsilon,\delta,h$を固定し、$P\in\GL(W)$、$\lambda,\beta,\chi\in k^\times$について
+\[
+ PH=HP,\quad \lambda^3 P x=\chi x,\quad
+ \beta^2 P^{\otimes2} q=\chi q,\quad
+ \lambda P^{\otimes3} C=\chi C',\quad
+ P^{\otimes4}(q\otimes D+D\otimes q)=\chi(q\otimes D'+D'\otimes q),                \tag{CH3}
+\]
+ただし
+$C=a x^3+bxyx+c(xyy-\delta yxy+yyx)$である。
+このとき同型は$(P,z\mapsto\lambda z,t\mapsto\beta t)$であり、同一点の場合が全安定化群である。
+固有線条件の外には、対称$q$で$k\ell$が$H$の二固有線のいずれでもない場合だけが残る。
+\end{theorem}
+
+\begin{proof}
+$q$は可逆で$Hq$が交代である。$U=W\oplus kz$とし$B=(\ell,-\epsilon\ell)$を$(Wz,zW)$順で書く。
+偶二次行列を$W^2,(Wz,zW),z^2,t^2$に分けると、$t^2$列は最上部の$q$だけを持ち、
+$z^2$列は最上部の$Q_z$と第二ブロックの$B$だけを持つ。$[z^4]w=0$である。
+$q$と$t^2$により一つの双曲平面を分離すると、残余階数は二である。その$(Wz,zW,z^2)$主ブロックは
+$\left(\begin{smallmatrix}F_z&B\\B^{\mathsf T}&0\end{smallmatrix}\right)$なので、
+$F_z=Bd^{\mathsf T}+dB^{\mathsf T}$である。
+一方その対角二ブロックは$K_z,-\epsilon K_z$であるから、$d=(m,m)$である。
+非零の$\ell$に対して$m\mapsto\ell m^{\mathsf T}+m\ell^{\mathsf T}$が単射であることを使った。
+$z\mapsto z+v$で三次最高成分から$(m,m)$に$(v,v)$が加わるので、補直線を一意に取り直して$F_z=0$にできる。
+その交差ブロックも$-\epsilon Q_z^{\mathsf T}$であるため、$Q_z=0$となる。
+
+この表示で$T_{ij,k}=C_{ijk}=[x_i x_j x_k z]w$、$V_{ij,k}=C_{kij}$と書く。
+残る二組の双曲対は$q$と$t^2$、$B$と$z^2$である。従って必要十分な偶階数条件は、二次テンソル$E,D$と一次ベクトル$u,v$により
+\[
+ T=E\ell^{\mathsf T}+qu^{\mathsf T},\qquad
+ V=E\ell^{\mathsf T}+qv^{\mathsf T},\qquad
+ F_0=q\otimes D+D\otimes q                                      \tag{CH4}
+\]
+と書けることである。ここで$F_0$は純$W^4$テンソルで、本式の$q,E$は列ベクトル化している。
+二差を巡回加算すれば$\sum_{\rm cyc}q_{ij}(u_k-v_k)=0$である。従って$q$が交代でなければ$u=v$である。
+実際、同一共変数を三回代入して得る可換積は$q_{\mathrm{sym}}(X,X)(u-v)(X)=0$である。
+従って$C$は巡回対称で、二変数三次の場合は完全対称である。
+さらに$q$が対称でもなければ、$\ell$を消す一次汎関数による$C$の収縮が対称でありかつ$q$に比例するため零である。
+よって$C$は$\ell^3$の倍数となり、実関係に$\ell z-\epsilon z\ell, z^2+A\ell^2$が入る（$q$は実関係である）。
+$A=0$なら平方関係である。$A\ne0$なら$\epsilon=-1$では一次結合の平方が関係となり、
+$\epsilon=1$では$z^2+A\ell^2$の二つの線型因子が両順で積零となり、その交代四文字純テンソルが四次Koszul空間に入る。
+いずれも非退化な四次トップと両立しない。従って$q$は交代または対称である。
+$Hq$が交代なので二次元行列の計算から前者で$H$はスカラー、後者で跡零である。
+
+\paragraph{固有線での全係数}
+交代形では$H$はスカラーである。対称形で$\ell$が固有線なら、$H$の二固有線では$q$が非退化な交差項だけを持つ。
+そこで$W$と$t$の基底倍率、全トップの倍率から$[xzzz]w=1$、$q=xy-\delta yx$、$H=\operatorname{diag}(\delta h,h)$とできる。
+$\det H=\epsilon$から$h^2=\eta$を得る。(CH4)を二変数で解くと
+$C=a x^3+bxyx+c(xyy-\delta yxy+yyx)$、$(1-\delta)b=0$である。
+具体的に$E=a x^2+bxy+c y^2$、$u=cy$、$v=-bx-\delta cy$と取れる。
+$F_0$の純巡回条件は定理\ref{thm:direct331-one-pure-involution22}の線形計算で、(CH1)の$D$となる。
+偶像は$q,B,z^2+E,t^2+D+uz-\epsilon zv$であり、(CH2)を得る。
+
+\paragraph{正規元、三次元商、正則性の両方向}
+関係から$x$は正規で、その規則$xv=\alpha(v)x$の倍率は$(x,y,z,t)$に対して$(1,\delta,\epsilon,(\delta h)^{-1})$である。
+(CH1)を使うと全関係がこの対角自己同型を保つ。
+$B_0=A/(x)$の二次表示は、$d$を$D$の$y^2$係数として
+\[
+ z^2=-c y^2,\qquad ty=hyt,\qquad t^2=-d y^2-c(yz+\eta zy).
+                                                                    \tag{CH5}
+\]
+$\eta=-1$なら$d=0$である。
+元トップを$x^*$で先頭収縮し$x=0$に写した三次テンソルを$f$とする。
+$xzzz$係数が一で、$xytt$係数も一なので、$f$の左右収縮は(CH5)の三関係を全て張る。
+直接には$z^3$が$z^2$、$ytt$が$t^2$、$tty$の非零係数が$ty,y t$を含む独立な三収縮を与える。
+$tty$の係数は$[xtty]w=[yx tt]w$の非零倍である。両端とも同様である。
+従って真正な場合、商の多項式増大と補題\ref{lem:cubic-polynomial-growth}から$B_0$は三次元AS正則である。
+もし$c=0$なら商に$z^2=0$があり、その全テンソル冪がKoszul空間に入るので矛盾する。
+
+逆に$c\ne0$なら$B_0$は常に多項式増大する。実際$y^2$は$z^2$に比例するので$y,z$と可換で、$t$と倍率$\eta$で交換する。
+$g=yz+\eta zy$は$y,z$と倍率$\eta$で交換し、(CH5)と$d=0$または$\eta=1$から$t$と可換である。
+同じことから$t^2$も$y,z$と倍率$\eta$で交換する。
+さらに$r=tz-h^{-1}zt$について直接展開により
+\[
+ t r=-h^{-1}r t,\qquad r z=-h^{-1}z r,\qquad y r=-h r y.
+\]
+最後の等式では$yz=g-\eta zy$と$tg=gt$を使う。
+よって$y^2,t^2,r$は全て斉次正規元であり、その三つで割った商では三文字の平方は零、各異なる二文字は非零倍率で交換する。
+商の次元は高々八であり、正規元を順に戻すと$B_0$は多項式増大する。正規元の正則性をこの増大上界には要しない。
+再び三次元補題を適用すれば商はAS正則かつKoszulである。
+
+(CH5)の三つの二次射影が独立で、$x$を動かす他の三関係は可逆な倍率交換だから、$x$の左右乗法は次数一まで単射である。
+また$f\ne0$は$W_3(A)$から$W_3(B_0)=kf$に写った。従って定理\ref{thm:triple31-eighth-extension}と同じ
+\cite[Theorem 2.6 and Corollary 2.7]{LBSV96}による正規一次拡大を適用できる。
+$x$は全次数で正則であり、$A$はKoszul、四次元AS正則で所要のHilbert級数を持つ。
+構成した非退化トップが指定中山を与える。
+
+最後に$W$と$k\ell$は内在的で、二つの$z$を含む純$U$成分を消す補直線も一意である。
+固有線により$h$は固定され、基底変換で比較すべき係数は$xzzz,WWtt,WWWz,WWWW$だけである。
+中山作用と$H$を保つと$WtWt$は$WWtt$から定まる。これらの係数比較が(CH3)であり、その逆も全四次テンソルを写す。
+\end{proof}

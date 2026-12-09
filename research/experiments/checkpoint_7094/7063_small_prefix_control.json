@@ -1,0 +1,44 @@
+{
+  "status": "PASS_INDEPENDENT_EXACT_QQ_UNIVARIATE_ALL_SOURCE_AND_TARGET_FIVE_PIVOT_REPLAY_USING_DIFFERENT_UPDATES_AND_NORMALIZATION",
+  "input_raw_sha256": "313f7838cd7682474be779064f00455f4c5f397958a797f950864df44aa56433",
+  "output_raw_sha256": "4d1a8d6bf8d009a3673df6b68f6c493861a2a00e394823f747cd1ea9c4e29486",
+  "pivots": 1,
+  "all_source_keys": 1,
+  "targets": 1,
+  "all_nonzero_output_coordinates_checked": 4,
+  "fraction_free_update_coordinates": 3,
+  "only_six_declared_factors_and_QQ_constants_removed": true,
+  "every_source_comparison_ratio_is_a_declared_unit": true,
+  "targets_compared_with_exact_accumulated_unit_scales": true,
+  "actual_output_target_plus_one_rejected": true,
+  "target_scale_comparison": [
+    {
+      "key": 6000,
+      "independent_target_scale": {
+        "QQscalar": "1/2",
+        "factor_powers": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "native_target_scale": {
+        "key": 6000,
+        "QQscalar": "1/2",
+        "factor_powers": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "uses_native_p_over_gcd_update_or_primitive_algorithm": false,
+  "seconds": 0.0010497980110812932
+}

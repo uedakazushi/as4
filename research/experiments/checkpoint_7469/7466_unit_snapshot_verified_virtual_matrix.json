@@ -1,0 +1,33 @@
+{
+  "schema": "as4-factorized-virtual-matrix-v1",
+  "kind": "redundant_known_unit_source_projection",
+  "sources_stored": 3,
+  "nonzero_sources": 3,
+  "targets": 2,
+  "logical_rows": 2,
+  "target_rows": [
+    2,
+    0
+  ],
+  "all_targets_zero": false,
+  "logical_raw_sha256": "11b7861828729bace0ee93f4982670d105137b1e55b3554e71876db34a2d1208",
+  "logical_raw_bytes": 1677,
+  "logical_gzip1_sha256": "cda1dcb8f0583deab9d75432a3e5a800ea0fdc613521b441f429d09870074588",
+  "logical_gzip1_bytes": 368,
+  "physical_child_cache_present": false,
+  "physical_base_file_required": "work/7466_unit_snapshot_parent.bin.gz",
+  "physical_base_raw_sha256": "125c46c8969b243ae90e29b9f2a01a040d1009033ccadddda595a89191d03df1",
+  "physical_base_compressed_sha256": "e0f6d0b08b17fc604fd80e9b635a13c67e6529756c160c38e29a4113887549cf",
+  "physical_base_compressed_bytes": 341,
+  "virtual_source_file": "work/7446_control_virtual_source.bin.gz",
+  "virtual_source_raw_sha256": "6745ed80ea8313b033bd3b2ede257282c96e8c387383effefc0ea1760d04d3ff",
+  "multipliers_file": "work/7466_unit_snapshot_prepass_multipliers.bin.gz",
+  "multipliers_raw_sha256": "91454ff7727ed15fcefd56c5bea32646a1551392eae985095774372ec1de159a",
+  "pivot_row": 16,
+  "all_original_source_keys_retained": true,
+  "all_values_unscaled": true,
+  "full_stream_inverse_binding": "work/7466_unit_snapshot_pipeline_binding.json",
+  "source_membership_certificates": [],
+  "physical_base_must_not_be_deleted": true,
+  "scope": "Verified virtual matrix, not a materialized .bin.gz. Selected rows/columns or finite points must be computed by applying the saved exact operator to the physical base. No full classification claim."
+}

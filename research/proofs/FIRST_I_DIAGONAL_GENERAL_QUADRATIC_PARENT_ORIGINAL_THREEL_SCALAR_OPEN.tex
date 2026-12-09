@@ -1,0 +1,149 @@
+\section{一般二次親における元三一次式の明示スカラー開上の必要性}
+\label{sec:first-I-diagonal-quadratic-parent-threeL-scalar-open}
+
+\begin{theorem}\label{thm:first-I-diagonal-quadratic-parent-threeL-Q125-open}
+元の主Pfaffian可逆な対角第一形式の対象AS代数を取り、
+$n\notin\{-1,0,3\}$、$u(u^2-1)(u^2+1)\ne0$とする。
+中山符号と内在親比率が正$i$で、親が
+$h^2-(n-1)h+1=0$、$(A,C)=(h/u,-(h+1)/u)$にあるとする。
+前節の相反商座標$r,s$において、固定証明書で与える次数百三の非零多項式$R_{103}(s)$に対し
+\[
+                     (s^2+6s+1)R_{103}(s)\ne0
+ \tag{QP1}
+\]
+ならば、元の三一次式$L_0=L_1=L_2=0$が必要である。
+この開集合の全閉係数を含み、三一次式や構成族への所属は仮定しない。
+\end{theorem}
+
+\subsection{元Pfaffianからの二つの正表示}
+前節の全七源における元の必要八次Pfaffianを、記録した基底単元で正規化して$F_i$とする。
+同じ源で$P E_*,P M_*$を正規化した多項式を$T_E,T_M$と書く。
+計算はまず$n\ne1$で行い、除く内容の全因子は
+$r,s,s-1,s+1,r^2s-1,r^2s+1,r^2s+3$だけである。
+$n=1$は第158版の全親の定理から最後に接合する。
+
+元の全係数を保った$\mathbb Q[r,s]$上で、次の二つの恒等式を得た。
+\[
+ Q(s)T_E=\sum_i W_{Ei}(r,s)F_i,\qquad
+ Q(s)T_M=\sum_i W_{Mi}(r,s)F_i.
+ \tag{QP2}
+\]
+全ての重み$W_{hi}$は有理数係数の多項式である。
+$Q$の実際の係数と全ての重みは
+\path{research_inputs/first_I_diagonal_general_quadratic_parent_rs_positive_E_M_integer_Kronecker_weights.json.gz}
+に保存した。
+次数百二十五の$Q$は、厳密な多項式除算により
+\[
+             Q=s^4(s-1)^9(s+1)^7(s^2+6s+1)R_{103}(s)
+ \tag{QP3}
+\]
+となる。$R_{103}$はこの等式で定義され、非零の数値係数も含む。
+既知の四因子と$R_{103}$とのgcdは一である。
+百三次の残余の根を処理済みとはしない。
+
+元ASでは$F_i=0$で、元主Pfaffian$P$は非零である。
+指定域では$s,s-1,s+1$が単元なので、(QP1)から$Q\ne0$となる。
+(QP2)と記録した単元因子を戻すと$E_*=M_*=0$である。
+前節の全閉同値
+\[
+ L_0=\left(1-\frac{y}{rs}\right)E,\quad
+ 3L_1+nL_0=yM_y,\quad
+ \operatorname{Norm}\left(1-\frac{y}{rs}\right)
+          =\frac{r^2s-1}{r^2s}
+ \tag{QP4}
+\]
+から、元の三一次式は全て零となる。
+作業で除いた$n=1$は既証であるため、定理の対象域全体で結論を得る。
+
+\subsection{有限点の発見と全係数の証明を分ける}
+有限体で$r$の全係数を保持した線形系から索引を選び、
+定数有理数の$791$次系を整数$s$で解いた。
+さらに有限体で分母次数$125$・分子次数$133$の有理関数候補を得て、
+大きな整数$s$での厳密な有理数解から係数候補を復元した。
+行列は$791^2=625681$成分である。
+一つの整数点での入力は$6181$bit、出力は最大$33929$bitで、既存の四万bit上限内にある。
+これらは重みの\emph{発見}であり、それ自体では(QP2)を証明しない。
+
+(QP2)の証拠は、元の全位相・$r$・$s$係数の厳密再乗算である。
+有理数という数値係数の分母だけを払い、形式的一変数$T$への写像
+\[
+                    r^a s^b\longmapsto T^{256a+b}
+ \tag{QP5}
+\]
+を使った。
+全ての入力積について、$r$次数は十四以下、$s$次数は百五十七以下と直接確認した。
+従って$s$次数は$256$より小さく、(QP5)は残差全体の支持上で単射である。
+これは数値点への代入ではない。
+一変数整数多項式の全係数が一致すれば、元の二変数係数も全て一致する。
+
+元の各Pfaffianに由来する寄与を順に加算し、二つの標的の全$210$位相係数を確認した。
+整数多項式積は$205125$回、実際の最高一変数次数は$3725$、最大係数は$350$bitである。
+初回の完全再乗算は約$210.04$秒で完了した。
+元源は第160版で独立検証済みであり、ここでは固定された各行のhashを照合して使用する。
+全四百九十五行の自己完結した入力は、分割証明書
+\path{research_inputs/first_I_diagonal_general_quadratic_parent_rs_verified495_Pf_rows.json.gz.parts.json}
+から復元できる。
+
+通常の二変数有理多項式演算による百二十秒停止は別のWIPとして保存し、成功とはしない。
+形式的Kronecker符号化では、既存の整数次数$24000$、四万bit、十万項、百万積、
+各意味あるPfaffian寄与段百二十秒・全六百秒・二GiBの上限を保った。
+候補発見時の行列backend内部積数は未計測であり、全履歴の積数合計が百万以内とは主張しない。
+
+\subsection{検証器と残余}
+固定検証器は\path{code/verify_first_I_diagonal_general_quadratic_parent_positive_E_M_Q.py}、
+証明書は\path{certificates/first_I_diagonal_general_quadratic_parent_original_threeL_necessary_on_explicit_Q125_open.json.gz}である。
+完成したのは(QP1)の開集合上の元三一次式必要性である。
+$s^2+6s+1=0$と$R_{103}=0$の根はこの恒等式だけでは処理しない。
+別の正表示とのgcdによる被覆、および元ASで単元の実対合を使う閉値の含意が次の課題である。
+他比率、構成族への全認識、構成外$P=0$、他形式、全AS4の分類も未完である。
+
+\subsection{第二の正表示により百三次の余分な極を除く}
+\begin{theorem}\label{thm:first-I-diagonal-quadratic-parent-threeL-away-two-fields}
+前定理の元ASと親に対し、
+\[
+                            t^2\ne2,\qquad 6t^2\ne25
+ \tag{QP6}
+\]
+ならば、元三一次式が全閉係数で必要である。
+従って$R_{103}$の根を除外条件に残す必要はない。
+$n=1$については既証の全閉定理が適用され、(QP6)も不要である。
+\end{theorem}
+
+第二の有限索引選択では、別の整数$s$とPfaffianの優先順を用いた。
+その候補重みを元の全係数で独立に再乗算し、次数百八の$Q_2(s)$について
+\[
+ Q_2T_E=\sum_i V_{Ei}(r,s)F_i,\qquad
+ Q_2T_M=\sum_i V_{Mi}(r,s)F_i
+ \tag{QP7}
+\]
+を得た。重みは
+\path{research_inputs/first_I_diagonal_general_quadratic_parent_rs_positive_E_M_second_integer_Kronecker_weights.json.gz}
+に保存した。
+完全再乗算は$206675$整数多項式積、実際の最高一変数次数$3708$、最大$316$bitで、
+初回約$191.91$秒である。
+この表示も全ての位相・$r$・$s$係数を含む。
+
+有理数係数の一変数多項式環で、実際にBezout係数$A(s),B(s)$を生成して
+\[
+ \gcd(Q,Q_2)=AQ+BQ_2
+  =s^4(s-1)^9(s+1)^7(s^2+6s+1)(s^2-98s+1)
+ \tag{QP8}
+\]
+を全係数で確認した。gcdはmonicに正規化する。
+$P\ne0$、$F_i=0$の点では、(QP2)、(QP7)から
+gcdを掛けた$T_E,T_M$も零である。
+最初の三因子は基底単元であり、残る二因子は
+\[
+ t^2-2=\frac{2(s^2+6s+1)}{(1-s)^2},\qquad
+ 6t^2-25=-\frac{s^2-98s+1}{(1-s)^2}
+ \tag{QP9}
+\]
+で元の係数へ戻る。
+従って(QP6)の全閉点で$E_*=M_*=0$となり、元三一次式必要性を得る。
+これは二つの恒等式の開集合被覆であり、百三次の根を一つずつ有限点で検査した議論ではない。
+
+固定検証器は\path{code/verify_first_I_diagonal_general_quadratic_parent_threeL_away_two_scalar_fields.py}、
+証明書は\path{certificates/first_I_diagonal_general_quadratic_parent_original_threeL_away_two_scalar_fields.json.gz}である。
+残るのは、一般二次親の$t^2=2$と$6t^2=25$の閉値である。
+有限体では前者で実対合を掛けた五次標的、後者で元四次標的の所属が見えるが、
+これを標数零の全係数証明と同一視しない。

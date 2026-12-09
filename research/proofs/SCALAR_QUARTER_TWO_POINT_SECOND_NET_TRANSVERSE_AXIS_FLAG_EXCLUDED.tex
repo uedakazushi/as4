@@ -1,0 +1,81 @@
+\clearpage
+\section{第二平面型の横断軸旗の全排除}
+\label{sec:scalar-quarter-two-point-second-net-transverse-axis-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-second-net-transverse-axis-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が二点であり、
+平面 $a=0$ への制限が $N_2=\langle bc,d(b-c),d^2\rangle$ であるとする。
+$U\cap aV=\langle ab,ac\rangle$ となる対象は存在しない。
+\end{theorem}
+\begin{proof}[全グラフと有限支持条件]
+全グラフは
+\[
+ bc+ta^2+uad,\quad d(b-c)+va^2+wad,\quad d^2+xa^2+yad
+ \tag{Q2AX1}
+\]
+である。$d\mapsto d+za$ は $(t,v,x,y)$ を
+$(t+uz,v+wz,x+yz+z^2,y+2z)$ と移す。
+$z=-y/2$ により全対象は
+\[
+ G(t,u,v,w,x)=\langle ab,ac,bc+ta^2+uad,d(b-c)+va^2+wad,d^2+xa^2\rangle
+ \tag{Q2AX2}
+\]
+に帰着する。平面外の基点条件は $a=1,b=c=0,d=s$ として
+\[
+ t+us=v+ws=s^2+x=0.
+ \tag{Q2AX3}
+\]
+$K=v^2+w^2x,\Delta=tw-uv$ と置く。
+$w\ne0$ なら追加基点がある条件は $K=\Delta=0$ である。
+$w=0,v\ne0$ なら追加基点はない。
+$v=w=0$ では $u\ne0$ の場合は $t^2+u^2x\ne0$、$u=0$ の場合は $t\ne0$ が有限二点支持条件となる。
+
+独立な相対倍率 $a\mapsto\alpha a,d\mapsto\delta d$ は
+\[
+ (t,u,v,w,x)\mapsto(\alpha^2t,\alpha\delta u,\alpha^2v/\delta,
+ \alpha w,\alpha^2x/\delta^2)
+ \tag{Q2AX4}
+\]
+と作用する。従って以下の七範囲が全有限対象を覆う。
+\[
+\begin{array}{c|c|l}
+ &(t,u,v,w,x)&\text{条件}\\\hline
+ A&(t,u,v,w,x)&K\Delta\ne0\\
+ B&(t,u,v,1,-v^2)&t-uv\ne0\\
+ C&(uv,u,v,1,x)&v^2+x\ne0\\
+ D&(t,0,1,0,x)&t,x\in\Bbbk\\
+ E&(t,1,0,0,x)&x(t^2+x)\ne0\\
+ E_0&(t,1,0,0,0)&t\ne0\\
+ F&(1,0,0,0,x)&x\in\Bbbk
+\end{array}\tag{Q2AX5}
+\]
+実際、$K=0,\Delta\ne0$ は $w\ne0$ なので $B$ に入る。
+$\Delta=0,K\ne0$ は $w\ne0$ なら $C$、$w=0$ なら $D$ となる。
+$K=\Delta=0$ の有限対象では $v=w=0$ が必要であり、$u\ne0$ は $E,E_0$、$u=0$ は $F$ で覆われる。
+\end{proof}
+
+\begin{proof}[全七核の完全性]
+全十一方向・五十五交代係数の巡回制約行列を $M$ とする。
+各範囲の多項式核行列 $N$ について $MN^{\mathsf T}=0$ と、次の小行列式を厳密に検証する。
+\[
+\begin{array}{c|r|l|l}
+ &\dim\ker M&\det N_*&\det M_*\\\hline
+ A&1&1&-256K\Delta^2\\
+ B&2&1&(-64-64i)(t-uv)^3\\
+ C&3&1&-16(v^2+x)^3\\
+ D&3&1&-16\\
+ E&5&(2x)^5&4ix(t^2+x)^3\\
+ E_0&5&32&4t^6\\
+ F&5&32&4
+\end{array}\tag{Q2AX6}
+\]
+各行の仮定の下で両小行列式は非零であるため、保存した核は全核である。
+特に $E$ の基底に生じる $x=0$ の分母は、別の $E_0$ の全核により完全に処理されている。
+全七核で、対称射影次元五に必要な六三次式 $H_j$ は恒等的に零となる。
+従って各範囲に対象はなく、全係数の被覆から結論を得る。
+$-iI$ の場合は係数共役による。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_second\_net\_transverse\_axis\_flag\_excluded.py}である。
+全六グラフの変換、二つの独立な倍率、有限支持恒等式と全七核を再計算する。
+独立監査と新規性調査は未了である。
+第二平面型の釣り合い旗およびパラメータを持つ残る旗、第三平面型、平面交差次元一、一点支持と他の大域層は未完了である。

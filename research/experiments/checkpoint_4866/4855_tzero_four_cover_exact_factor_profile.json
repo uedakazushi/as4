@@ -1,0 +1,440 @@
+{
+  "status": "PASS_EXACT_FACTOR_PROFILE_OF_EXISTING_CONSTRUCTED_FOUR_COVER_TZERO_NOT_CLOSED_AS_PROOF",
+  "records": {
+    "q1_s2": {
+      "polynomial": "h^8 - 3/2*h^7*y + 3/2*h^6*y^2 - 1/2*h^5*y^3 + 11/2*h^5 - 3/2*h^4*y + 3/2*h^3*y^2 - 1/2*h^2*y^3 + 9/2*h^2",
+      "factorization": {
+        "content": "1/2",
+        "factors": [
+          {
+            "polynomial": "h + 1",
+            "multiplicity": 1,
+            "degrees": [
+              1,
+              0
+            ]
+          },
+          {
+            "polynomial": "h^2 - h + 1",
+            "multiplicity": 1,
+            "degrees": [
+              2,
+              0
+            ]
+          },
+          {
+            "polynomial": "2*h^3 - 3*h^2*y + 3*h*y^2 - y^3 + 9",
+            "multiplicity": 1,
+            "degrees": [
+              3,
+              3
+            ]
+          },
+          {
+            "polynomial": "h",
+            "multiplicity": 2,
+            "degrees": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "q1_s": {
+      "polynomial": "h^5 - 2*h^4*y + 3*h^2",
+      "factorization": {
+        "content": "1",
+        "factors": [
+          {
+            "polynomial": "h^3 - 2*h^2*y + 3",
+            "multiplicity": 1,
+            "degrees": [
+              3,
+              1
+            ]
+          },
+          {
+            "polynomial": "h",
+            "multiplicity": 2,
+            "degrees": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "q1_f2": {
+      "polynomial": "h^6 + 1/2*h^5*y - 3/2*h^4*y^2 - 1/2*h^3*y^3 + 1/2*h^3 + 1/2*h^2*y^4 + 1/2*h^2*y - 1/2*h*y^2 - 1/2*y^3",
+      "factorization": {
+        "content": "1/2",
+        "factors": [
+          {
+            "polynomial": "h - y",
+            "multiplicity": 1,
+            "degrees": [
+              1,
+              1
+            ]
+          },
+          {
+            "polynomial": "2*h^3 - h^2*y + 1",
+            "multiplicity": 1,
+            "degrees": [
+              3,
+              1
+            ]
+          },
+          {
+            "polynomial": "h + y",
+            "multiplicity": 2,
+            "degrees": [
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "q1_constant": {
+      "polynomial": "1/2*h^2",
+      "factorization": {
+        "content": "1/2",
+        "factors": [
+          {
+            "polynomial": "h",
+            "multiplicity": 2,
+            "degrees": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "q2_s2": {
+      "polynomial": "6*h^8*y - 5*h^7*y^2 + h^6*y^3 + 10*h^6 + 6*h^5*y - 4*h^4*y^2 + 11*h^3 - h^2*y",
+      "factorization": {
+        "content": "1",
+        "factors": [
+          {
+            "polynomial": "6*h^6*y - 5*h^5*y^2 + h^4*y^3 + 10*h^4 + 6*h^3*y - 4*h^2*y^2 + 11*h - y",
+            "multiplicity": 1,
+            "degrees": [
+              6,
+              3
+            ]
+          },
+          {
+            "polynomial": "h",
+            "multiplicity": 2,
+            "degrees": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "q2_s": {
+      "polynomial": "-4*h^6 + 4*h^3",
+      "factorization": {
+        "content": "-4",
+        "factors": [
+          {
+            "polynomial": "h - 1",
+            "multiplicity": 1,
+            "degrees": [
+              1,
+              0
+            ]
+          },
+          {
+            "polynomial": "h^2 + h + 1",
+            "multiplicity": 1,
+            "degrees": [
+              2,
+              0
+            ]
+          },
+          {
+            "polynomial": "h",
+            "multiplicity": 3,
+            "degrees": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "q2_f2": {
+      "polynomial": "8*h^7 - 2*h^6*y - 7*h^5*y^2 + 3*h^4*y^3 + 6*h^4 + 2*h^3*y - 4*h^2*y^2 + h + y",
+      "factorization": {
+        "content": "1",
+        "factors": [
+          {
+            "polynomial": "h + y",
+            "multiplicity": 1,
+            "degrees": [
+              1,
+              1
+            ]
+          },
+          {
+            "polynomial": "2*h^3 - h^2*y + 1",
+            "multiplicity": 1,
+            "degrees": [
+              3,
+              1
+            ]
+          },
+          {
+            "polynomial": "4*h^3 - 3*h^2*y + 1",
+            "multiplicity": 1,
+            "degrees": [
+              3,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "eliminated_s2": {
+      "polynomial": "8*h^15 - 20*h^14*y + 10*h^13*y^2 + 17*h^12*y^3 + 40*h^12 - 19*h^11*y^4 - 44*h^11*y + 4*h^10*y^5 - 6*h^10*y^2 + 3/2*h^9*y^6 + 47*h^9*y^3 + 54*h^9 - 1/2*h^8*y^7 - 29*h^8*y^4 - 20*h^8*y + 3*h^7*y^5 - 53/2*h^7*y^2 + h^6*y^6 + 69/2*h^6*y^3 + 27*h^6 - 25/2*h^5*y^4 + 8*h^5*y + 1/2*h^4*y^5 - 12*h^4*y^2 + 6*h^3*y^3 + 9/2*h^3 - h^2*y^4 + 9/2*h^2*y",
+      "factorization": {
+        "content": "1/2",
+        "factors": [
+          {
+            "polynomial": "h + y",
+            "multiplicity": 1,
+            "degrees": [
+              1,
+              1
+            ]
+          },
+          {
+            "polynomial": "2*h^3 - h^2*y + 1",
+            "multiplicity": 1,
+            "degrees": [
+              3,
+              1
+            ]
+          },
+          {
+            "polynomial": "8*h^9 - 24*h^8*y + 26*h^7*y^2 - 8*h^6*y^3 + 36*h^6 - 2*h^5*y^4 - 54*h^5*y + h^4*y^5 + 38*h^4*y^2 - 8*h^3*y^3 + 36*h^3 - h^2*y^4 - 29*h^2*y + 14*h*y^2 - 2*y^3 + 9",
+            "multiplicity": 1,
+            "degrees": [
+              9,
+              5
+            ]
+          },
+          {
+            "polynomial": "h",
+            "multiplicity": 2,
+            "degrees": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "eliminated_s": {
+      "polynomial": "12*h^12 - 16*h^11*y - 9*h^10*y^2 + 15*h^9*y^3 + 28*h^9 - 4*h^8*y^4 - 16*h^8*y - 25*h^7*y^2 + 17*h^6*y^3 + 17*h^6 - 2*h^5*y^4 + 3*h^5*y - 12*h^4*y^2 + 2*h^3*y^3 + 3*h^3 + 3*h^2*y",
+      "factorization": {
+        "content": "1",
+        "factors": [
+          {
+            "polynomial": "h + y",
+            "multiplicity": 1,
+            "degrees": [
+              1,
+              1
+            ]
+          },
+          {
+            "polynomial": "2*h^3 - h^2*y + 1",
+            "multiplicity": 1,
+            "degrees": [
+              3,
+              1
+            ]
+          },
+          {
+            "polynomial": "6*h^6 - 11*h^5*y + 4*h^4*y^2 + 11*h^3 - 11*h^2*y + 2*h*y^2 + 3",
+            "multiplicity": 1,
+            "degrees": [
+              6,
+              2
+            ]
+          },
+          {
+            "polynomial": "h",
+            "multiplicity": 2,
+            "degrees": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "eliminated_constant": {
+      "polynomial": "4*h^9 - h^8*y - 7/2*h^7*y^2 + 3/2*h^6*y^3 + 3*h^6 + h^5*y - 2*h^4*y^2 + 1/2*h^3 + 1/2*h^2*y",
+      "factorization": {
+        "content": "1/2",
+        "factors": [
+          {
+            "polynomial": "h + y",
+            "multiplicity": 1,
+            "degrees": [
+              1,
+              1
+            ]
+          },
+          {
+            "polynomial": "2*h^3 - h^2*y + 1",
+            "multiplicity": 1,
+            "degrees": [
+              3,
+              1
+            ]
+          },
+          {
+            "polynomial": "4*h^3 - 3*h^2*y + 1",
+            "multiplicity": 1,
+            "degrees": [
+              3,
+              1
+            ]
+          },
+          {
+            "polynomial": "h",
+            "multiplicity": 2,
+            "degrees": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "s_quadratic_discriminant": {
+      "polynomial": "16*h^24 - 32*h^23*y - 88*h^22*y^2 + 88*h^21*y^3 - 64*h^21 + 137*h^20*y^4 - 208*h^20*y - 104*h^19*y^5 - 88*h^19*y^2 - 79*h^18*y^6 + 300*h^18*y^3 - 168*h^18 + 64*h^17*y^7 + 226*h^17*y^4 - 440*h^17*y + 11*h^16*y^8 - 170*h^16*y^5 - 146*h^16*y^2 - 16*h^15*y^9 - 132*h^15*y^6 + 432*h^15*y^3 - 136*h^15 + 3*h^14*y^10 + 56*h^14*y^7 + 278*h^14*y^4 - 388*h^14*y + 26*h^13*y^8 - 136*h^13*y^5 - 236*h^13*y^2 - 10*h^12*y^9 - 102*h^12*y^6 + 216*h^12*y^3 - 47*h^12 + 16*h^11*y^7 + 224*h^11*y^4 - 152*h^11*y + 10*h^10*y^8 - 20*h^10*y^5 - 143*h^10*y^2 - 44*h^9*y^6 + 8*h^9*y^3 - 6*h^9 + 67*h^8*y^4 - 22*h^8*y + 16*h^7*y^5 - 28*h^7*y^2 - 5*h^6*y^6 - 12*h^6*y^3 + 2*h^5*y^4 + 2*h^4*y^5",
+      "factorization": {
+        "content": "1",
+        "factors": [
+          {
+            "polynomial": "h^4 - 4*h^3*y + 3*h^2*y^2 - 6*h + 2*y",
+            "multiplicity": 1,
+            "degrees": [
+              4,
+              2
+            ]
+          },
+          {
+            "polynomial": "h",
+            "multiplicity": 4,
+            "degrees": [
+              1,
+              0
+            ]
+          },
+          {
+            "polynomial": "h + y",
+            "multiplicity": 4,
+            "degrees": [
+              1,
+              1
+            ]
+          },
+          {
+            "polynomial": "2*h^3 - h^2*y + 1",
+            "multiplicity": 4,
+            "degrees": [
+              3,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "f_zero_resultant": {
+      "polynomial": "8*h^34 + 8*h^33*y - 35*h^32*y^2 - 30*h^31*y^3 + 56*h^31 + 66*h^30*y^4 + 98*h^30*y + 43*h^29*y^5 - 170*h^29*y^2 - 1119/16*h^28*y^6 - 334*h^28*y^3 + 93*h^28 - 111/4*h^27*y^7 + 209*h^27*y^4 + 214*h^27*y + 177/4*h^26*y^8 + 3579/8*h^26*y^5 - 164*h^26*y^2 + 23/4*h^25*y^9 - 309/2*h^25*y^6 - 644*h^25*y^3 + 66*h^25 - 125/8*h^24*y^10 - 597/2*h^24*y^7 - 129/16*h^24*y^4 + 186*h^24*y + 7/4*h^23*y^11 + 177/2*h^23*y^8 + 2943/4*h^23*y^5 - 20*h^23*y^2 + 9/4*h^22*y^12 + 401/4*h^22*y^9 + 591/4*h^22*y^6 - 1867/4*h^22*y^3 + 22*h^22 - 3/4*h^21*y^13 - 71/2*h^21*y^10 - 1647/4*h^21*y^7 - 247*h^21*y^4 + 73*h^21*y + 1/16*h^20*y^14 - 25/2*h^20*y^11 - 627/8*h^20*y^8 + 393*h^20*y^5 + 479/16*h^20*y^2 + 13/2*h^19*y^12 + 489/4*h^19*y^9 + 307*h^19*y^6 - 561/4*h^19*y^3 + 3*h^19 - 5/8*h^18*y^13 + 31/4*h^18*y^10 - 265/2*h^18*y^7 - 609/4*h^18*y^4 + 91/8*h^18*y - 65/4*h^17*y^11 - 123*h^17*y^8 + 217/4*h^17*y^5 + 19/2*h^17*y^2 + 31/16*h^16*y^12 + 23*h^16*y^9 + 1029/8*h^16*y^6 - 29/2*h^16*y^3 + 1/16*h^16 + 17*h^15*y^10 + 81/4*h^15*y^7 - 55/2*h^15*y^4 + 1/4*h^15*y - 11/4*h^14*y^11 - 121/4*h^14*y^8 - 23/4*h^14*y^5 + 1/4*h^14*y^2 - 29/4*h^13*y^9 + 29/2*h^13*y^6 - 1/4*h^13*y^3 + 31/16*h^12*y^10 + 19/2*h^12*y^7 - 5/8*h^12*y^4 + 1/2*h^11*y^8 - 1/4*h^11*y^5 - 5/8*h^10*y^9 + 1/4*h^10*y^6 + 1/4*h^9*y^7 + 1/16*h^8*y^8",
+      "factorization": {
+        "content": "1/16",
+        "factors": [
+          {
+            "polynomial": "8*h^6 - 8*h^5*y + h^4*y^2 + 40*h^3 - 6*h^2*y + 1",
+            "multiplicity": 1,
+            "degrees": [
+              6,
+              2
+            ]
+          },
+          {
+            "polynomial": "h - y",
+            "multiplicity": 2,
+            "degrees": [
+              1,
+              1
+            ]
+          },
+          {
+            "polynomial": "2*h^3 - h^2*y + 1",
+            "multiplicity": 4,
+            "degrees": [
+              3,
+              1
+            ]
+          },
+          {
+            "polynomial": "h + y",
+            "multiplicity": 6,
+            "degrees": [
+              1,
+              1
+            ]
+          },
+          {
+            "polynomial": "h",
+            "multiplicity": 8,
+            "degrees": [
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "cleared_cubic_discriminant": {
+      "polynomial": "4*h^9 - 12*h^8*y + 13*h^7*y^2 - 6*h^6*y^3 - 12*h^6 + h^5*y^4 + 6*h^5*y + 4*h^4*y^2 - 2*h^3*y^3 - 15*h^3 + 6*h^2*y + h*y^2 - 4",
+      "factorization": {
+        "content": "1",
+        "factors": [
+          {
+            "polynomial": "h^3 - 2*h^2*y + h*y^2 - 4",
+            "multiplicity": 1,
+            "degrees": [
+              3,
+              2
+            ]
+          },
+          {
+            "polynomial": "2*h^3 - h^2*y + 1",
+            "multiplicity": 2,
+            "degrees": [
+              3,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "closed_AS_sufficiency_proved": false,
+  "closed_candidate_exhaustion_proved": false,
+  "seconds": 0.024368915997911245
+}

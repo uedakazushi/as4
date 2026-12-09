@@ -1,0 +1,26 @@
+{
+  "status": "PASS_EXACT_DESCENT_QUADRATIC_TOWER_TO_NORMALIZER_MU3_INVARIANTS_NOT_CLOSED_AS_PROOF",
+  "invariants": {
+    "u": "h^3",
+    "v": "h^2*y",
+    "s_xy": "v*(1+v-u)/u",
+    "q_x3": "(1+v-u)^3/u"
+  },
+  "first_radicand_R": "u^2 - 4*u*v - 6*u + 3*v^2 + 2*v",
+  "second_norm_factor_F": "8*u^2 - 8*u*v + 40*u + v^2 - 6*v + 1",
+  "P6": "24*u^6 - 80*u^5*v + 160*u^5 + 94*u^4*v^2 - 392*u^4*v + 238*u^4 - 54*u^3*v^3 + 248*u^3*v^2 - 478*u^3*v + 84*u^3 + 20*u^2*v^4 - 50*u^2*v^3 + 175*u^2*v^2 - 164*u^2*v - 9*u^2 - 6*u*v^5 + 10*u*v^4 + 6*u*v^3 + 38*u*v^2 + v^6 - 4*v^5 - 3*v^4 - 2*v^3",
+  "P5": "4*u^5 + 28*u^4 - 11*u^3*v^2 + 4*u^3*v + 37*u^3 + 9*u^2*v^3 - 31*u^2*v^2 + u^2*v + 15*u^2 - 2*u*v^4 + 11*u*v^3 - 16*u*v^2 - 3*u*v + 2*v^3",
+  "E5": "8*u^5 - 24*u^4*v + 36*u^4 + 26*u^3*v^2 - 54*u^3*v + 36*u^3 - 8*u^2*v^3 + 38*u^2*v^2 - 29*u^2*v + 9*u^2 - 2*u*v^4 - 8*u*v^3 + 14*u*v^2 + v^5 - v^4 - 2*v^3",
+  "polynomial_identity": "P6^2-4*P5^2*R=E5^2*F",
+  "monic_rank4_model": "eta^2=R; W^2=-P6+2*P5*eta",
+  "generic_quartic_polynomial": "W^4+2*P6*W^2+E5^2*F",
+  "trace_discriminant": "256*R^2*E5^2*F",
+  "R_and_F_coprime": true,
+  "R_and_F_coprime_to_E5": true,
+  "ramification_curve_before_mu3_quotient": "Y^2=h^6+14*h^3+1; squarefree degree6, smooth completion genus2",
+  "ramification_curve_quotient": "Y^2=u^2+14*u+1, a rational conic",
+  "F_geometric_factorization": "(v-4*u-3-2*sqrt(2)*(u-1))*(v-4*u-3+2*sqrt(2)*(u-1))",
+  "generic_D4_monodromy_mathematical_argument": "R is geometrically irreducible: quadratic in v with discriminant4*(u^2+14u+1), nonsquare. F has two distinct geometric linear factors, coprime to R, so R,F squareclasses independent. Norm(-P6+2P5*eta)=E5^2*F nonsquare => degree4 field. Conjugate squareclasses independent over KsqrtR since F remains nonsquare; Galoisclosuredegree8 with involution exchanging two square roots gives D4. Requires full written proof before registration.",
+  "closed_AS_sufficiency_or_candidate_exhaustion_proved": false,
+  "seconds": 0.007689272984862328
+}

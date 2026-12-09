@@ -1,0 +1,85 @@
+[
+  {
+    "name": "boundary00",
+    "extra": "c*d",
+    "kernel_dimension": 13,
+    "Pzero": false,
+    "unit": {
+      "case": "boundary00",
+      "singular_version": "4.4.1",
+      "script_sha256": "864cb52ed893dcbd869e4c42b96e633d151f3c4c29eacfa75225de68bf2ffa12",
+      "script": "certificates/scalar_quarter_Kronecker_samples_discovery/boundary00.sing",
+      "primitive_quartic_count": 318,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": []
+    }
+  },
+  {
+    "name": "boundary01",
+    "extra": "a*c + c*d",
+    "kernel_dimension": 12,
+    "Pzero": false,
+    "unit": {
+      "case": "boundary01",
+      "singular_version": "4.4.1",
+      "script_sha256": "50e45e9b756060c0f0e22184a42ccb79bd2b463ecbbf4c5d1f907a59744dc76c",
+      "script": "certificates/scalar_quarter_Kronecker_samples_discovery/boundary01.sing",
+      "primitive_quartic_count": 477,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": []
+    }
+  },
+  {
+    "name": "boundary10",
+    "extra": "a*b + c*d",
+    "kernel_dimension": 12,
+    "Pzero": false,
+    "unit": {
+      "case": "boundary10",
+      "singular_version": "4.4.1",
+      "script_sha256": "ee0b3b8d05e0f6fe76f04016dbe102ae89894a22712a666d52f71951ee2a3cc2",
+      "script": "certificates/scalar_quarter_Kronecker_samples_discovery/boundary10.sing",
+      "primitive_quartic_count": 461,
+      "unit": true,
+      "substitutions": {},
+      "necessary_targets": []
+    }
+  },
+  {
+    "name": "boundary11",
+    "extra": "a*b + a*c + c*d",
+    "kernel_dimension": 12,
+    "Pzero": false,
+    "unresolved": "TimeoutExpired:Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-bioz7piz/input.sing']' timed out after 20 seconds"
+  },
+  {
+    "name": "main00",
+    "extra": "c**2 + d**2",
+    "kernel_dimension": 12,
+    "Pzero": false,
+    "unresolved": "AssertionError:main00\n   ? Unit control\nUNBALANCED_DOUBLE_DISCOVERY_QQ_UNIT_PASS\n"
+  },
+  {
+    "name": "main10",
+    "extra": "a*b + c**2 + d**2",
+    "kernel_dimension": 12,
+    "Pzero": false,
+    "unresolved": "AssertionError:main10\n   ? Unit control\nUNBALANCED_DOUBLE_DISCOVERY_QQ_UNIT_PASS\n"
+  },
+  {
+    "name": "main01",
+    "extra": "a*c + c**2 + d**2",
+    "kernel_dimension": 12,
+    "Pzero": false,
+    "unresolved": "AssertionError:main01\n   ? Unit control\nUNBALANCED_DOUBLE_DISCOVERY_QQ_UNIT_PASS\n"
+  },
+  {
+    "name": "main11",
+    "extra": "a*b + a*c + c**2 + d**2",
+    "kernel_dimension": 12,
+    "Pzero": false,
+    "unresolved": "TimeoutExpired:Command '['/workspace/as4-cas/root/usr/bin/Singular', '-q', '/tmp/as4-nonreduced211-4qkj16rb/input.sing']' timed out after 20 seconds"
+  }
+]

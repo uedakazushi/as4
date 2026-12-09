@@ -1,0 +1,195 @@
+{
+  "status": "PASS_INDEPENDENT_PLAIN_INTEGER_QUADRATIC_RESIDUE_FIELD_COMMON_POINT_ALL21_UNITS_JACOBIAN_AND_FOUR_EXACT_HENSEL_LIFTS",
+  "prime": 1009,
+  "irreducible_polynomial": [
+    1,
+    138,
+    1
+  ],
+  "quadratic_irreducibility_proved_by_Euler_criterion": true,
+  "initial_k": [
+    0,
+    1
+  ],
+  "initial_tau": [
+    43,
+    0
+  ],
+  "all21_unit_values": [
+    [
+      0,
+      1
+    ],
+    [
+      43,
+      0
+    ],
+    [
+      41,
+      0
+    ],
+    [
+      39,
+      0
+    ],
+    [
+      0,
+      830
+    ],
+    [
+      1008,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      221,
+      37
+    ],
+    [
+      37,
+      221
+    ],
+    [
+      1007,
+      1
+    ],
+    [
+      1008,
+      2
+    ],
+    [
+      1001,
+      1
+    ],
+    [
+      1008,
+      8
+    ],
+    [
+      1006,
+      1
+    ],
+    [
+      1008,
+      3
+    ],
+    [
+      1004,
+      1
+    ],
+    [
+      1008,
+      5
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "jacobian": [
+    [
+      [
+        979,
+        179
+      ],
+      [
+        246,
+        432
+      ]
+    ],
+    [
+      [
+        973,
+        805
+      ],
+      [
+        634,
+        968
+      ]
+    ]
+  ],
+  "jacobian_determinant": [
+    866,
+    409
+  ],
+  "jacobian_inverse_determinant": [
+    480,
+    32
+  ],
+  "integer_polynomials_independently_parsed_by_Sympy": true,
+  "field_arithmetic": "Plain Python integer pairs; no finite-field library in verification",
+  "literal_D_constant_tamper_rejected": true,
+  "exact_lifts": [
+    {
+      "modulus": 1018081,
+      "k_coordinates": [
+        908100,
+        555960
+      ],
+      "tau_coordinates": [
+        9124,
+        0
+      ],
+      "both_integer_polynomial_values_zero": true
+    },
+    {
+      "modulus": 1027243729,
+      "k_coordinates": [
+        801119766,
+        380300173
+      ],
+      "tau_coordinates": [
+        253511293,
+        0
+      ],
+      "both_integer_polynomial_values_zero": true
+    },
+    {
+      "modulus": 1036488922561,
+      "k_coordinates": [
+        1003390999270,
+        679388405042
+      ],
+      "tau_coordinates": [
+        555992368682,
+        0
+      ],
+      "both_integer_polynomial_values_zero": true
+    },
+    {
+      "modulus": 1045817322864049,
+      "k_coordinates": [
+        262198599484642,
+        307480109483098
+      ],
+      "tau_coordinates": [
+        753046950147968,
+        0
+      ],
+      "both_integer_polynomial_values_zero": true
+    }
+  ],
+  "Hensel_general_induction_argument": "work/8060_reflected_denominator_Hensel_obstruction.tex",
+  "char0_conclusion_with_argument": "The ideal (D(k,tau),k^39*D(1/k,tau)) in S21^-1 QQ[k,tau] is proper.",
+  "original_AS_counterexample_or_target_nonmembership_claim": false,
+  "input_sha256": {
+    "work/7818_frozen_generic_L_denominator_S21_division.json": "3d205f151d8cd5c72a792026024dd270b5a2e3c8c931ee5d1f749aa9d1703aaa",
+    "work/8058_extension_common_denominator_point.json": "d9fdaab186cfec1d619823df355edc6df28a1ace51d8fa48d042613a82114dfd"
+  },
+  "seconds": 14.897058269008994
+}

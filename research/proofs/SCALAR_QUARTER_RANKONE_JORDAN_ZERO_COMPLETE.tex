@@ -1,0 +1,102 @@
+\section{零残余Jordan型の二変数完全分類}
+\label{sec:quarter-rankone-jordan-zero}
+\begin{theorem}
+スカラー中山 $+i$、零交換子層で $\mathrm J_0$ の全射影軌道に属する正則代数は、
+$L=p+q+pq$ として $pqL\ne0$ を満たす次の $\mathcal J_{p,q}$ に尽くされる：
+\[
+ \begin{gathered}
+ a^2+\frac{ip}{2L}(cd-dc)=0,\qquad
+ b^2-\frac{ip}{2qL}(cd-dc)=0,\\
+ bd+\frac{ip}{q}(ca-cb)=0,\qquad
+ db-\frac{ip}{q}(ac-bc)=0,\\
+ ad+i da-(p+1)(ac+i ca)+p(bc+i cb)=0,\\
+ cd+dc+2iq(ab-ba)=0.
+ \end{gathered}\tag{QJZ1}
+\]
+全許容値でKoszul AS四次元正則、Hilbert級数 $(1-t)^{-4}$ であり、追加の例外値はない。
+全通常同型の存在条件は正確に $(p',q')=(p,q)$。
+全次数付き自己同型群は
+\[
+ \{s\operatorname{diag}(1,1,\epsilon,\epsilon):s\in k^*,\ \epsilon=\pm1\}
+ \simeq\mathbb G_m\times C_2
+ \tag{QJZ2}
+\]
+であり、全値で二連結成分を持つ。
+中山 $-i$ は係数の $i$ を $-i$ に置き換えて得られ、異符号間の同型はない。
+\end{theorem}
+\begin{proof}[全必要条件と境界を含む標準化]
+前節の $\tau=0,\chi=0$ を用い、対称射影の順序を
+$a^2,b^2,ac-ad,ac-bc,-bd,cd$ とする。
+完全核十二次元の自由行は、交代上三角の辞書式零始まりの番号で
+\[
+ 1,2,3,4,10,11,13,14,20,30,31,38.
+\]
+座標を $v_0,\ldots,v_{11}$ とすると、元の全四次Pfaffianと対称Pfaffian $P$ の可逆化から、
+厳密有理係数計算で
+\[
+ \begin{gathered}
+ v_2=v_3=v_4=v_7=v_8=v_9=0,\qquad v_5v_{10}=v_1v_{11},\\
+ v_0v_1v_6=v_5(v_0v_1+v_0v_5+v_1v_5),\qquad
+ P=2v_{11}(v_0v_1+v_0v_5+v_1v_5)
+ \end{gathered}\tag{QJZ3}
+\]
+を得る。$A=v_0,B=v_1,C=v_5,F=v_{11}$、$L_0=AB+AC+BC$ と置く。
+$P\ne0$ より $F,L_0\ne0$。
+$C=0$ なら最初の積等式から $B=0$ となり $L_0=0$ に反する。
+第二の積等式は $ABv_6=CL_0\ne0$ なので $A,B,v_6\ne0$ である。
+従って全候補は
+\[
+ A,B,C,F,L_0\ne0,\quad v_6=CL_0/(AB),\quad v_{10}=BF/C
+ \tag{QJZ4}
+\]
+で記述され、零係数の枝を落としていない。
+射影の全正規化群は後述の $\operatorname{diag}(x,x,y,y)$。
+$A,B,C,v_6$ は文字 $x^3y$、$v_{10},F$ は文字 $xy^3$ を持つ。
+トップの共通倍率と $(y/x)^2=A/F$ により $A=F=1$ とでき、
+$p=B/A,q=C/A$ が完全不変量となる。
+標準座標は
+\[
+ v_0=v_{11}=1,\quad v_1=p,\quad v_5=q,\quad
+ v_6=qL/p,\quad v_{10}=p/q,\quad P=2L.
+ \tag{QJZ5}
+\]
+元の関係行列から(QJZ1)への基底変更は全許容値で可逆である。
+\end{proof}
+\begin{proof}[全値での十分性]
+(QJZ5)を完全巡回核へ戻したトップについて、元の全巡回式と中間行列の階数六の因子分解を確認する。
+有限アポーラル代数の全平坦化階数は $1,4,6,4,1$ であり、
+ビット $a,b,c,d$ による次の七イデアルがKoszul filtrationを与える：
+\[
+ \begin{array}{c|c|c|c}
+ \text{マスク}&\text{小さいマスク}&\text{加える元}&\text{colonマスク}\\\hline
+ 4&0&c&4\\8&0&d&8\\9&8&a&12\\12&4&d&9\\
+ 13&12&a&14\\14&12&b&13\\15&14&a&15
+ \end{array}\tag{QJZ6}
+\]
+元の全積行列と全次数のcolonの包含・次元を検査した。
+百二十三個の逆行列・階数小行列式のノルムの非定数因子は正確に $p,q,L$ だけである。
+従って検査は $\mathbb Q(i)[p,q,(pqL)^{-1}]$ の全点に有効であり、標本の計算ではない。
+有限Frobenius双対のKoszul filtration判定により、二次双対(QJZ1)の所要のAS正則性が従う。
+全体へのdomain、noetherian、PBWの仮定は使わない。
+\end{proof}
+\begin{proof}[全正規化群、全同型と全自己同型]
+二被約基点は $P_c,P_d$ である。
+内在的な $S=\langle a,b\rangle$ 上の平方方向は $a^2,b^2$ の二つだけである。
+可逆混合対 $K_0$ の唯一の零成分の位置は、$S$ の二軸と二基点を各々固定する。
+従って全変換は
+\[
+ a'=xa,\quad b'=yb,\quad
+ c'=zc+\ell a+mb,\quad d'=td+na+ob
+\]
+と書ける。$ac-ad,ac-bc,bd$ の像から $z=t,x=y,m=o,m=\ell,n=0$。
+$cd$ の像の混合残余は $2z\ell ac$ なので $\ell=0$、全shearが消える。
+従って正規化群は正確に二次元トーラスである。
+(QJZ5)の $p,q$ は全正規化群に不変であるから全同型を分離する。
+固定トップを非零倍で保存する条件は $x^3y=xy^3$、すなわち $y=\pm x$。
+これが(QJZ2)であり、許された特殊値にも拡大はない。
+\end{proof}
+再現コードは \texttt{code/} 内の次のファイルである：\\
+\texttt{verify\_scalar\_quarter\_rankone\_jordan\_zero\_complete.py}。
+\par\noindent
+次節の排除と合わせ、階数一配置のAS分類の残余は $\mathrm D_0,\mathrm D_1$ の二型である。
+他配置と全体分類、独立監査・新規性調査は未完了である。

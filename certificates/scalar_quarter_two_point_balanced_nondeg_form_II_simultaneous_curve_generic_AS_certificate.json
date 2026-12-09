@@ -1,0 +1,37 @@
+{
+  "status": "PASS_ORIGINAL_SIMULTANEOUS_CURVE_GENERIC_AS_FINITE_PREMISES",
+  "scope": "Actual rational family on Q=b\u00b2+bc+x a\u00b2+(x\u00b2-1)ac/4, all declared P-unit candidate values; geometric-generic Koszul AS4 by written finite-flat-dual/bar-complex proof from x0=B_-1. No all-closed AS or simultaneous-parameter coverage claim.",
+  "input_sha256": "b66e734a1aa3a368cdad244133f6d712ce7011b00b5b696fa483d54b2243b7ea",
+  "projection": "Q=b\u00b2+bc+x a\u00b2+(x\u00b2-1)ac/4",
+  "compact_u": [
+    "(3*x**12 + 4*x**11 - 18*x**10 + 20*x**9 + 85*x**8 - 248*x**7 - 732*x**6 + 328*x**5 + 1565*x**4 + 1012*x**3 - 2226*x**2 - 1116*x - 2773)/(32*x**9 + 32*x**8 - 128*x**7 - 128*x**6 + 192*x**5 + 192*x**4 - 128*x**3 - 128*x**2 + 32*x + 32)",
+    "(-3*x**6 + 2*x**5 + 11*x**4 - 4*x**3 + 19*x**2 + 2*x - 91)/(8*x**4 - 16*x**2 + 8)",
+    "(-3*x**7 - x**6 + 13*x**5 + 7*x**4 - 17*x**3 - 11*x**2 - 57*x + 197)/(16*x**4 - 32*x**2 + 16)",
+    "(-3*x**6 - 6*x**5 + 3*x**4 + 28*x**3 + 19*x**2 - 22*x - 83)/(4*x**5 + 4*x**4 - 8*x**3 - 8*x**2 + 4*x + 4)",
+    "(x**6 + 2*x**5 - x**4 + 28*x**3 - x**2 - 30*x - 63)/(16*x**4 - 32*x**2 + 16)",
+    "(-3*x**6 + 5*x**4 + 24*x**3 - 41*x**2 + 8*x - 57)/(8*x**3 - 8*x**2 - 8*x + 8)",
+    "(-3*x**6 - 6*x**5 + 3*x**4 + 28*x**3 - 13*x**2 - 22*x - 51)/(16*x**3 + 16*x**2 - 16*x - 16)",
+    "(-3*x**6 - 2*x**5 + 7*x**4 + 20*x**3 - 53*x**2 - 18*x - 15)/(32*x**2 - 32)",
+    "(-3*x**6 - 6*x**5 + 3*x**4 + 44*x**3 + 3*x**2 - 38*x - 67)/(8*x**4 - 16*x**2 + 8)",
+    "x**3/16 + x**2/16 + 3*x/16 - 21/16",
+    "(x**4 - 2*x**2 - 15)/(4*x**2 - 4)",
+    "1"
+  ],
+  "original_P": "(x**3 - 3*x**2 - x - 5)*(x**3 + x**2 - x - 9)**4/(32*(x - 1)**5*(x + 1)**6)",
+  "original_border_Pfaffians_verified": 15,
+  "original_cyclic_coefficients_verified": 256,
+  "all_closed_candidate_open": "(x\u00b2-1)*(x\u00b3-3x\u00b2-x-5)*(x\u00b3+x\u00b2-x-9)!=0",
+  "actual_relation_basis_regular_on_declared_open": true,
+  "proved_AS_closed_alignment": "All12 original compact coordinates at x0 exactly B_r=-1; same projection and original frame imply same C/R/W. The pinned uniform-AS family theorem supplies Koszul AS4 and finite actual dual146410.",
+  "geometric_generic_AS_reason": "Written finite-flat-dual open through the known AS fiber; each internally graded finite bar complex has generic ranks at least the exact special ranks, hence all off-diagonal generic homology vanishes.",
+  "conditional_AS_member_isomorphisms": "F_x~F_xprime iff xprime=x; Aut_gr=Gm. For x!=0 such AS members are disjoint from the previously classified single-correction axes by projection orbits.",
+  "normalizer_curve_identity": "4*(y(zeta\u00b2x)-zeta*y(x)) modulo zeta\u00b3-1 equals zeta-1, so any projection orbit meeting this curve twice has zeta=1.",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "All closed AS regularity away from the proved x0 fiber is unresolved by this verifier.",
+    "No full simultaneous-parameter candidate coverage or global classification."
+  ],
+  "elapsed_seconds": 17.084888541998225
+}

@@ -1,0 +1,8 @@
+ORIGINAL_FZERO_MODEL_READY 0.2641419519786723
+POINT_QUADRATIC_READY collapsed True 2.200671749014873
+CYCLE_EXACT_DISTINCT 4 SAMPLED [[0, 1, 469, 0], [0, 1, 540, 0], [1, 880, 471, 790], [1, 129, 471, 219], [1, 880, 471, 790], [1, 129, 471, 219]]
+Traceback (most recent call last):
+  File "/workspace/as4/work/4915_resonant_fzero_finite_Koszul.py", line 42, in <module>
+    assert v==first;print('CYCLE_EXACT_DISTINCT',sum(not any(point==old for old in points[:j])for j,point in enumerate(points)),'SAMPLED',[list(map(sample,point))for point in points],flush=True);assert len({tuple(sample(c)for c in point)for point in points})==6
+                                                                                                                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

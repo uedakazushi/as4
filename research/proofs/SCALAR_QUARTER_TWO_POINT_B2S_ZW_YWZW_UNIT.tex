@@ -1,0 +1,35 @@
+\subsection{$\mathrm B_{2s}$ の $zw$ 表示の全 AS 親に共通の四次語単元}
+\label{subsec:quarter-two-point-b2s-zw-ywzw-unit}
+
+前節と同じ自由語の順で $v_3=\Phi(ywzw)\ne0$ が全 AS 親に必要である。
+実際 $v_3=0$ なら前節の定理より $v_1=\Phi(xwzw)\ne0$ なので $v_1=1$ とする。
+さらに親作用で $B=b\in\{0,1\}$ としてよい。
+$wE_1$ 上の交代形は階数二で、その $E_1/kw$ 上の根は $K=y+z$ である。
+これは $\Phi(wa,wb)$ の三成分を元語で評価すれば得られる。
+第\ref{subsec:quarter-two-point-b2s-marked-reduction}節より $wK,Kw$ は比例し、
+$wK+Kw\ne0$ なので、ある $r$ で $(1-r)wK=(1+r)Kw$ と一意に書ける。
+両辺の差の $yz,zy$ に対する評価は順に
+\[
+ r v_9-ir+v_9+i,\qquad i(r v_9-ir-v_9-i).
+\]
+両者の零から $v_9=-i$, $r=0$ が従う。次いで $xz,xy,xx$ に対する三式は順に
+$v_8,v_6,v_7$ を非零定数係数で消去する。
+
+四語 $C=(wz,wx,zw,xw)$ 上の対合の行列は
+$\left(\begin{smallmatrix}0&i\\-i&0\end{smallmatrix}\right)
+\oplus\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$
+となる。$wK$ は $C$ と直交し、$yy$ との対合は $1-i$ である。
+従って $C,wK,yy$ の六方向には既に非退化対合がある。
+横九語 $(xx,xy,xz,yx,yy,yz,zx,zy,zz)$ の対合を $C$ で Schur 補に取った行列を $T$、
+$wK$ との対応を $u_j$ とする。残る二次元シンプレクティック空間で、
+任意の横語の三つ組につき
+\[
+        u_a T_{bc}-u_b T_{ac}+u_c T_{ab}=0
+\]
+が成り立つ。中央語 $yy$ を一つ固定したこれらの式には非零のものが十九個ある。
+一方、対称六評価と上記六方向との対合行列式 $d$ は、
+真のグラフでは二次関係の対称射影の可逆性により非零である。
+$p=v_0-bv_2$ とおくと残る変数は $v_{10},v_{11},A,v_4,v_5,p,v_2$ となる。
+両方の $b$ で十九式に $hd-1$ を加えたイデアルは $\mathbb Q(i)$ 上の単位イデアルである。
+元の巡回語からの剰余計算は
+\path{code/verify_scalar_quarter_two_point_b2s_zw_ywzw_unit.py} が検証する。

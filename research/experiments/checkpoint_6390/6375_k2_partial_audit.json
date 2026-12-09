@@ -1,0 +1,36 @@
+{
+  "status": "PASS_EXACT_ALL_TARGET_POLYNOMIALS_UNCHANGED_AND_TWO_INDEPENDENT_FINITE_SOURCE_SPAN_EQUALITIES",
+  "input": "work/6326_k2_primitive_univariate_source.bin",
+  "snapshot": "work/6362_k2_exact_tau_weak_popov_module.bin",
+  "target_canonical_sha256": "c9abe707328f06bf77109ee2ae74f52d6b04f772ace03b2f1dbc10f67df93efe",
+  "reports": [
+    {
+      "k": 17,
+      "tau": 5,
+      "all_word_rows": 516,
+      "input_sources": 848,
+      "snapshot_sources": 826,
+      "input_rank": 311,
+      "snapshot_rank": 311,
+      "concatenated_rank": 311,
+      "all_target_polynomials_exactly_unchanged": true,
+      "seconds_total": 8.628374085994437
+    },
+    {
+      "k": 19,
+      "tau": 7,
+      "all_word_rows": 516,
+      "input_sources": 848,
+      "snapshot_sources": 826,
+      "input_rank": 311,
+      "snapshot_rank": 311,
+      "concatenated_rank": 311,
+      "all_target_polynomials_exactly_unchanged": true,
+      "seconds_total": 16.944013219006592
+    }
+  ],
+  "scope": "Exact target transport plus finite-point diagnostic for EVERY source column. Not a characteristic-zero membership, source-rank upper bound, or all-closed coefficient proof. Native exact polynomial column operations remain the characteristic-zero construction.",
+  "seconds": 16.944077002990525,
+  "original_parameter_k_specialization": 2,
+  "note": "The serialized module is already specialized at original k=2 and has no k powers. The two displayed module k evaluation values17/19 are auxiliary and do not change the original coefficient k."
+}

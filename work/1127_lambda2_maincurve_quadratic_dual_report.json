@@ -1,0 +1,77 @@
+{
+  "dims": [
+    1,
+    4,
+    6,
+    4,
+    1,
+    0,
+    0
+  ],
+  "stages": [
+    {
+      "degree": 2,
+      "shape": [
+        10,
+        16
+      ],
+      "rank": 10,
+      "dimension": 6,
+      "free_columns": [
+        9,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "degree": 3,
+      "shape": [
+        40,
+        24
+      ],
+      "rank": 20,
+      "dimension": 4,
+      "free_columns": [
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "degree": 4,
+      "shape": [
+        60,
+        16
+      ],
+      "rank": 15,
+      "dimension": 1,
+      "free_columns": [
+        14
+      ]
+    },
+    {
+      "degree": 5,
+      "shape": [
+        40,
+        4
+      ],
+      "rank": 4,
+      "dimension": 0,
+      "free_columns": []
+    },
+    {
+      "degree": 6,
+      "shape": [
+        10,
+        0
+      ],
+      "rank": 0,
+      "dimension": 0,
+      "free_columns": []
+    }
+  ]
+}

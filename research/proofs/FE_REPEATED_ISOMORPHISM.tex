@@ -1,0 +1,118 @@
+\section{既存四族の重複境界での同型}\label{sec:fe-repeated-iso}
+ここでは\S\ref{sec:detminus1}の$\mathcal F_{a,d},\mathcal E_a$を$a^4=-1$へ延長する。
+この節の族の一覧が、同じスペクトルの全対象を尽くすとは仮定しない。
+
+\begin{theorem}\label{thm:fe-all-values}
+$\mathcal F_{a,d}$と$\mathcal E_a$は全ての非零パラメータでAS正則である。
+全非零パラメータにおいて
+\[
+\mathcal F_{a,d}\simeq\mathcal F_{a',d'}\ \Longleftrightarrow\ (a,d)=(a',d'),
+\qquad
+\mathcal E_a\simeq\mathcal E_{a'}\ \Longleftrightarrow\ a=a'.
+\]
+$\mathcal F,\mathcal E,Q,V$の異なる族同士には、特殊値を含めて同型がない。
+次数付き自己同型群は$\mathcal F$で$(\Gm)^3\times C_2$、$\mathcal E$で$(\Gm)^2\times C_2$である。
+\end{theorem}
+
+\begin{proof}
+一般値$a^4\ne\pm1$は定理\ref{thm:detminus1}、$a^4=1$は定理\ref{thm:order4}で処理した。
+異なる種類のスペクトル境界間に同型はない。
+正則性のPBW重なり・三つのテンソル包含・非零小行列式の恒等式は、
+$a,d$のLaurent式であり、$a^4\pm1$を分母としていないので、$a^4=-1$でも成立する。
+従って残るのはこの重複境界の同型である。
+
+以下$U$を固有値$a$、$V$を固有値$-a$の固有空間とする。
+$a^2=i$では$(u_1,u_2,v_1,v_2)=(x_1,x_3,x_2,x_4)$、
+$a^2=-i$では$(x_1,x_4,x_2,x_3)$と置く。
+中山自己同型の自然性により、同型は$U,V$を保つか交換する。
+同じ順序なしスペクトルを持つ族パラメータは$a'=a$または$a'=-a$だけである。
+二次関係空間の偶部分を$R_E\subset U^{\otimes2}\oplus V^{\otimes2}$とする。
+
+\textbf{$\mathcal F$の標準形と不変な直線。}
+両符号$a^2=\pm i$で、$\mathcal F_{a,d}$の表示は共通して
+\begin{align*}
+u_2u_1&=k u_1u_2,&v_2v_1&=l v_1v_2,&u_2^2+v_2^2&=0,\\
+u_1v_1&=-ad^2v_1u_1,&u_2v_1&=-d^{-1}v_1u_2,&v_2u_1&=-k u_1v_2,
+\end{align*}
+ただし$k=d/a$, $l=-1/d$である。
+$R_E$の$U^{\otimes2}$への射影は
+$\Span(u_2u_1-ku_1u_2,u_2^2)$で、純粋な$U$関係は第一の直線だけである。
+$V$でも同様である。
+
+一般に、二つの組
+\[
+\bigl(\Span(yx-kxy),\Span(yx-kxy,y^2)\bigr)
+\]
+の間の基底変換$P$は、$P(y)^2$の$x^2$係数を比較すると$P(y)=\delta y$を満たす。
+従って$P(x)=\alpha x+\beta y$、$\alpha\delta\ne0$であり、
+純粋関係の$yx,xy,y^2$係数を比較すれば
+\[
+k'=k,\qquad \beta(1-k)=0
+\]
+を得る。この議論は$k=1,-1$も含む。
+$U,V$を保つ同型では$k'=k,l'=l$、従って$d'=d$である。
+$U,V$を交換する場合には$a'=-a$であり、$k'=l,l'=k$を要求するが、
+第一式は$d'=a/d$、第二式は$d'=-a/d$となって矛盾する。
+
+自己同型で残る二つのshearを
+$u_1\mapsto\alpha u_1+\beta u_2$、$v_1\mapsto\gamma v_1+\eta v_2$とする。
+上の純粋関係と混合関係$u_1v_1+ad^2v_1u_1$から
+\[
+\beta(a-d)=\beta(ad^3-1)=0,\qquad
+\eta(d+1)=\eta(1-d^3)=0
+\]
+を得る。可逆な対角係数$a,d,\alpha,\gamma$はここで除いてよい。
+恒等式
+\[
+ad^3-1=(d-a)a(d^2+ad+a^2)-2,\qquad
+1-d^3=-(d+1)(d^2-d+1)+2
+\]
+（第一式では$a^4=-1$を使用）により、$\beta=\eta=0$である。
+残る対角自己同型の条件は、$u_2,v_2$の倍率を$\delta,\epsilon$として
+$\delta^2=\epsilon^2$だけであり、群は$(\Gm)^3\times C_2$となる。
+
+\textbf{$\mathcal E$の二つの旗と積不変量。}
+この族の偶関係は
+\[
+u_2u_1=bv_1v_2,\qquad v_2v_1=c u_1u_2,\qquad u_2^2+v_2^2=0,
+\]
+ただし
+\[
+(b,c)=\begin{cases}(-1,a)&a^2=i,\\(-i,ia)&a^2=-i,\end{cases}
+\qquad \rho=bc=ia^3.
+\]
+射影は$U$側で$\Span(u_1u_2,u_2u_1,u_2^2)$、$V$側でも同じ形である。
+その消滅空間はそれぞれ$(u_1^*)^2$、$(v_1^*)^2$の直線なので、
+任意の同型は、固有空間を保つ場合には
+\[
+u_1\mapsto\alpha u_1+\beta u_2,\quad u_2\mapsto\delta u_2,
+\quad v_1\mapsto\gamma v_1+\eta v_2,\quad v_2\mapsto\epsilon v_2
+\]
+という形である。偶関係の$u_2u_1,v_1v_2,v_2v_1,u_1u_2$係数を比較すれば
+$b'c'=bc$となる。固有空間を交換してもこの積は変わらない。
+一方、$a'=-a$では$ia'^3=-ia^3$なので同型はない。
+
+自己同型の場合は、偶関係から
+\[
+\alpha\delta=\gamma\epsilon,\quad\delta^2=\epsilon^2,
+\quad\delta\beta+b\epsilon\eta=0,\quad
+\epsilon\eta+c\delta\beta=0
+\]
+を得る。$\rho^4=-1$なので$\rho\ne1$、従って$\beta=\eta=0$である。
+上の対角条件は三つの混合関係も保存する。
+これは$(\Gm)^2\times C_2$を与える。
+
+\textbf{四族の分離。}
+$R_E$の$U^{\otimes2},V^{\otimes2}$への射影階数を順序なしの対として記録すると、
+\[
+\mathcal F:\{2,2\},\qquad \mathcal E:\{3,3\},\qquad Q,V:\{2,3\}
+\]
+となる。全ての非零係数と$a^4=-1$の両符号でこの階数は一定である。
+従って$\mathcal F,\mathcal E$と他族の間の同型はない。
+$Q,V$同士の分離および各族内の重複値の同型は、既出の全パラメータ定理で処理済みである。
+\end{proof}
+
+\begin{remark}
+この結果は四つの構成族の全特殊値での同型を確定するものである。
+$a^4=-1$で新しい半単純な族が存在しない、という網羅性の主張は含まない。
+\end{remark}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8116_sparse_pool_full_R_circuit_independent_controls.py", line 13, in <module>
+    run(['work/7997_raw_unit_producer',base+'_pool_root.gz',prefix,poolsha,'2','32','120',f'/proc/self/fd/{fd}'],[fd]);R=json.load(open(prefix+'_report.json'));assert R['completed_steps']==2 and R['all_targets_zero'];raw=os.pread(fd,os.fstat(fd).st_size,0);assert hashlib.sha256(raw).hexdigest()==R['output_raw_sha256']
+                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

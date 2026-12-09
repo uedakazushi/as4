@@ -1,0 +1,253 @@
+\clearpage
+\section{四単純基点型の共有頂点混合係数零層の全分類}
+\label{sec:cy-zero-commutators-four-simple-shared-zero-complete}
+(FS1)--(FS2)を用い、共有頂点の12係数
+\[
+ x_1,x_3,x_4,x_6,x_7,x_{10},x_{12},x_{13},x_{16},x_{17},x_{18},x_{19}
+ \tag{FZ1}
+\]
+が零となる層全体を扱う。対角係数の零・非零を仮定しない。
+この層は全monomial安定化群で不変である。
+以下の$A,B,C$はパラメータであり、行列$A$とは文脈で区別する。
+
+\begin{lemma}\label{lem:pair-binomial-zero-boundary}
+四生成元について、各非順序対$\{i,j\}$に一つずつ
+$a_{ij}z_iz_j+b_{ij}z_jz_i$を関係とし、二係数が同時に零でないとする。
+本研究のAS正則対象となるには、全ての$a_{ij}b_{ij}$が非零であることが必要である。
+\end{lemma}
+\begin{proof}
+一係数が零の場合の実際の単語関係を有向辺とみなす。
+有向閉路があれば、それを繰り返して長さ5の関係pathを作れるため、
+補題\ref{lem:no-relation-path}で除外される。
+閉路がなければ頂点を順序付け、全関係を
+\[
+ z_jz_i\longrightarrow p_{ij}z_iz_j\qquad(i<j)
+\]
+と書ける。ここでは$p_{ij}=0$も許す。
+四つの三次重なりは両経路とも同じ三係数の積を与えるので解消し、PBW性とKoszul性が従う。
+双対は$y_i^2=0,\ y_iy_j=-p_{ij}y_jy_i\ (i<j)$であり、
+降順の平方自由語を基底とする。
+$E_3$の基底を各$i$を除いた降順語とすると、
+$E_1\times E_3\to E_4$の対合行列は対角で、行列式は
+$\prod_{i<j}p_{ij}$である。
+零係数が一つでもあれば非退化でないため、Koszul双対はFrobeniusでなく、AS正則性に矛盾する。
+この議論はdomainを仮定しない。
+検証器は各対の三状態からなる全$3^6=729$パターンを調べ、
+非退化1、非空の非巡回542、巡回186に分類し、各巡回の場合の実際の関係pathも保存する。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-shared-zero-complete}
+(FZ1)が零の全対象は、前節の$\mathcal S_{\lambda,t}$に加え、
+以下の$\mathcal Q,\mathcal O,\mathcal H^0,\mathcal H^1$で尽くされる。
+全てで$\lambda\ne0,-1$、記載のない$x_i$は零である。
+
+\begin{enumerate}
+\item 量子型$\mathcal Q_{\lambda,A,B,C}$：
+\[
+ \begin{gathered}
+ x_8=A,\ x_{11}=B,\ x_{15}=C,\quad g=2C(A-B),\\
+ F=AB+\lambda AC-(\lambda+1)BC-\lambda(\lambda+1)/16=0,\\
+ \Theta=(1-16C^2)(\lambda^2-16B^2)
+ ((\lambda+1)^2-16A^2)
+ ((\lambda+1)^2-16(B-C)^2)\\
+ {}\hspace{12mm}\cdot(\lambda^2-16(A-C)^2)(1-16(A-B)^2)\ne0.
+ \end{gathered}
+ \tag{FZ2}
+\]
+全同型条件は次の三作用が生成する全$S_4$軌道の一致である。
+\[
+ \begin{aligned}
+ (\lambda,A,B,C)&\mapsto(-\lambda-1,A-C,B-C,-C),\\
+ &\mapsto(1/\lambda,A/\lambda,C/\lambda,B/\lambda),\\
+ &\mapsto(-\lambda-1,B,A,C).
+ \end{aligned}
+ \tag{FZ3}
+\]
+\item 一補正項型$\mathcal O_{\lambda,A}$：
+\[
+ x_0=1,\quad x_8=A,\quad x_{11}=B=\frac{\lambda(\lambda+1)}{16A},
+ \quad g=0,\qquad
+ A(16A^2-\lambda^2)(16A^2-(\lambda+1)^2)\ne0.
+ \tag{FZ4}
+\]
+全同型条件は$\lambda\mapsto-\lambda-1$と$A\mapsto B$の
+独立な二反転が生成する四作用の軌道の一致である。
+\item 二つの境界族$\mathcal H^\varepsilon_\lambda$、$\varepsilon=0,1$：
+\[
+ x_2=x_5=1,\quad
+ x_9=x_{14}=\lambda(\lambda+1)/16,\quad x_{20}=\varepsilon,\quad g=0.
+ \tag{FZ5}
+\]
+同じ$\varepsilon$内では$\lambda'=\lambda$または$-\lambda-1$が
+同型の必要十分条件である。
+\end{enumerate}
+全許容値でKoszulかつ四次元CY型AS正則、Hilbert級数$(1-z)^{-4}$である。
+異なる名前の族間に同型はない。
+
+全次数付き自己同型群の単位連結成分と連結成分数は
+\[
+ \begin{array}{c|c|c}
+ \text{族}&\text{単位連結成分}&\text{連結成分数}\\ \hline
+ \mathcal Q&\mathbb G_m^4&|\Gamma_{\lambda,A,B,C}|\\
+ \mathcal O&\mathbb G_m^3&
+  1,\ 2,\ 4\quad\text{（下記）}\\
+ \mathcal H^0&\mathbb G_m^2&8\ (\lambda\ne-1/2),\ 16\ (\lambda=-1/2)\\
+ \mathcal H^1&\mathbb G_m&8\ (\lambda\ne-1/2),\ 16\ (\lambda=-1/2)
+ \end{array}
+ \tag{FZ6}
+\]
+である。$\Gamma$は(FZ3)の全24作用のうち当該点を固定する置換群であり、
+$\operatorname{Aut}_{\mathrm{gr}}\mathcal Q=\mathbb G_m^4\rtimes\Gamma$である。
+$\mathcal O$の成分数は、
+$\lambda=-1/2$と$A=B$のうち成立する条件が零個、一個、二個の場合に
+それぞれ1、2、4となる。
+全群の行列表示は(FZ13)--(FZ14)で与える。
+\end{theorem}
+
+\begin{proof}
+\paragraph{全分岐の被覆}
+$A=x_8,B=x_{11},C=x_{15}$と書く。
+$D$の対角成分は、可逆な定数因子を除いて
+\[
+ x_0C=x_2B=x_5A=x_9(B-C)=x_{14}(A-C)=x_{20}(A-B)=0.
+ \tag{FZ7}
+\]
+残る三式は
+\[
+ \begin{aligned}
+ g&=2x_0x_{20}+2C(A-B),\\
+ (\lambda+1)/8-g&=2\{x_2x_{14}+B(A-C)\}/\lambda,\\
+ -\lambda/8+g&=-2\{x_5x_9+A(B-C)\}/(\lambda+1).
+ \end{aligned}
+ \tag{FZ8}
+\]
+これらは全残余行列の直接計算であり、その一次結合から
+\[
+ x_0x_{20}-x_2x_{14}+x_5x_9=0
+ \tag{FZ9}
+\]
+を得る。
+
+$A=B=C=0$なら(FS7)の対角条件に戻る。
+三相補積が全て非零の場合は前節で完了している。
+いずれかが零なら、$\lambda\ne0,-1$により残り二つは非零である。
+全置換によって$x_0x_{20}=0$の枝へ移し、$g=0$とする。
+$x_0,x_{20}$の一方だけが非零の場合はさらに交換して$x_0=0$とできる。
+対角規格化により、残りはちょうど(FZ5)の二族となる。
+
+$(A,B,C)\ne(0,0,0)$とする。
+(FZ7)から、相補積$x_0x_{20}$が非零なら$C=0,A=B$、
+$x_2x_{14}$が非零なら$B=0,A=C$、
+$x_5x_9$が非零なら$A=0,B=C$である。
+二つが同時に非零なら$A=B=C=0$となるため、
+現在の枝では高々一つしか非零にならない。(FZ9)により結局三つとも零である。
+従って$g=2C(A-B)$、$F=0$を得る。
+六つの対角係数が全て零なら(FZ2)の量子型となる。
+
+一つでも非零なら、置換によって$x_0\ne0$とできる。
+すると$C=0,\ AB=\lambda(\lambda+1)/16$なので$A,B\ne0$であり、
+(FZ7)と(FZ9)から
+$x_2=x_5=x_9=x_{14}=x_{20}=0$が従う。
+対角作用で$x_0=1$とすれば(FZ4)である。
+これで、共有頂点係数を零とした全21係数の全分岐を覆った。
+
+\paragraph{存在条件と全特殊値}
+量子型の六関係は、それぞれ二つの順序語だけを持つ。
+全係数が非零である条件はちょうど$\Theta\ne0$であり、
+$\Theta=0$の場合は補題\ref{lem:pair-binomial-zero-boundary}で除外される。
+非零の場合は量子多項式環であり、定理\ref{thm:scalar-quantum}によりKoszulかつAS正則である。
+$F=0$から全量子係数行列の各行の積が1となることを直接検算しており、CY性を持つ。
+量子係数$q_{ij}=1$は、元の関係の対称部分が非零であることに反するため現れない。
+従って同一行による追加の一般線形自己同型も生じない。
+
+$\mathcal O$の除外集合は四つの曲線
+\[
+ A=\pm\lambda/4,\qquad A=\pm(\lambda+1)/4.
+ \tag{FZ10}
+\]
+各曲線の有理関数体$\mathbb Q(\lambda)$上で$\dim A_3=21$となる。
+元の全語関係行列の階数半連続性により、$\lambda\ne0,-1$の全特殊値も除外される。
+特に曲線同士が交わる$\lambda=-1/2$も別の例外を生まない。
+
+残る$\mathcal O$と$\mathcal H^\varepsilon$の双対代数の次数別次元は、
+全許容値で$(1,4,6,4,1,0)$である。
+$\mathcal O$には
+\[
+ 0,\ (a),\ (a,c),\ (a,b,c),\ E_+,
+\]
+$\mathcal H^\varepsilon$には
+\[
+ 0,\ (a),\ (a,b),\ (a,b,c),\ E_+
+ \tag{FZ11}
+\]
+という右Koszul filtrationがある。
+各段階でcolonは新しいイデアル自身に一致する。
+検証では、境界族では$\lambda,\lambda+1$だけ、
+$\mathcal O$ではさらに$A,4A\pm\lambda,4A\pm(\lambda+1)$だけを可逆にしている。
+これ以外の特殊値を除外していない。
+
+$P=(4A-\lambda)(4A+\lambda)(4A-\lambda-1)(4A+\lambda+1)$とすると、
+選んだ基底でFrobenius対合の三行列式は
+\[
+ \begin{array}{c|ccc}
+ &(1,3)&(2,2)&(3,1)\\ \hline
+ \mathcal H^0&1&-64&1\\
+ \mathcal H^1&1/512&-1/4096&1/512\\
+ \mathcal O&P/(1024A^2)&-P^2/(1048576A^4)&P/(1024A^2)
+ \end{array}
+ \tag{FZ12}
+\]
+である。
+全て許容した局所化環の単元なので、
+補題\ref{lem:finite-right-koszul-filtration}とKoszul双対性から全正則性が従う。
+元のテンソルの巡回条件と合わせてCY性を得る。
+
+\paragraph{全同型と全群}
+全射影安定化群は前節の全monomial群であり、
+(FZ1)の零条件を保存する。
+量子型のパラメータは対角作用で変わらず、三隣接交換が(FZ3)を与える。
+従って(FZ3)が全同型条件であり、その固定置換群が量子型の全有限自己同型を与える。
+
+$\mathcal O$では非零対角係数の位置が一意なので、
+同じ代表間の置換は$\{a,b\}$と$\{c,d\}$をそれぞれ保存する四個だけである。
+$(a,b)$交換は$\lambda\mapsto-\lambda-1$を、
+$(a,b)(c,d)$交換は$A,B$交換を与える。
+$x_0$に生じる符号は対角変換で修復できる。
+これで(FZ4)の全四作用と、(FZ6)の全特殊成分数を得る。
+
+より具体的には、(FS11)と同様に各置換後の混合行列を$B^\sigma$とし、
+その対角成分を$\beta_0,\ldots,\beta_5$と書く。
+$\mathcal O$の全自己同型は、上記四個のうちパラメータを固定する全$\sigma$について
+\[
+ c\,\operatorname{diag}(1,d_2d_3/\beta_0,d_2,d_3)P_\sigma,
+ \qquad c,d_2,d_3\ne0
+ \tag{FZ13}
+\]
+である。
+
+$\mathcal H^0$では零対角位置集合$\{0,5\}$を保つ八置換、
+$\mathcal H^1$では零対角位置$\{0\}$を保つ四置換だけを調べればよい。
+いずれも$\lambda$への作用は恒等または$-\lambda-1$である。
+パラメータを固定する全$\sigma$に対し、全自己同型は
+\[
+ c\,\operatorname{diag}(1,d_1,d_1d_3/\beta_1,d_3)P_\sigma,
+ \qquad d_1^2=\beta_1\beta_2,\quad c\ne0,
+ \tag{FZ14}
+\]
+であり、$\mathcal H^0$では$d_3\ne0$が任意、
+$\mathcal H^1$では$d_3^2=\beta_1/\beta_5$である。
+全24置換に対して関係空間の一致と逆方向を検算している。
+$\lambda\ne-1/2$では固定置換はそれぞれ四個・二個、
+$\lambda=-1/2$では八個・四個である。
+規格化の成分数がそれぞれ二個・四個なので、(FZ6)の8と16を得る。
+連続な対角パラメータも(FZ13)--(FZ14)から表の通りである。
+
+最後に、非零対角混合係数の個数は
+$\mathcal Q,\mathcal O,\mathcal H^0,\mathcal H^1,\mathcal S$
+でそれぞれ0、1、4、5、6である。
+この数は全monomial作用で不変なので、異なる族の間に同型はない。
+\end{proof}
+
+本節は共有頂点混合係数が零という不変層の全分類である。
+共有頂点係数が非零となる他の層との位置関係と全族間の同型判定は
+定理\ref{thm:cy-zero-commutators-ci22-complete}にまとめる。

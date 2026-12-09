@@ -1,0 +1,92 @@
+{
+  "status": "EXACT_FLAT_SIX_DEFINING_B_ROWS_AND_ORIGINAL_NINE_PB_INPUT_ONLY_NOT_NECESSITY",
+  "B_rows": [
+    [
+      "-14*k^3 - 6*k^2 - 10*k",
+      "7*k^2*tau - 12*k^2 + 4*k*tau - 6*k - 6",
+      "12*k",
+      "-14*k^3*tau - 36*k^2*tau + 20*k^2 - 16*k*tau - 8*k + 8",
+      "0",
+      "0",
+      "-14*k^2*tau + 32*k^2 - 8*k*tau - 20*k - 4",
+      "28*k^2 + 16*k",
+      "4*k^2 + 4*k"
+    ],
+    [
+      "-2*k^3 - 5*k^2 - 5*k",
+      "k^2*tau + 2*k*tau + 3*k - 3",
+      "0",
+      "-2*k^3*tau - 8*k^2*tau + 2*k^2 - 8*k*tau - 6*k + 4",
+      "12*k",
+      "0",
+      "-2*k^2*tau + 8*k^2 - 4*k*tau - 6*k - 2",
+      "4*k^2 + 8*k",
+      "-2*k^2 + 2*k"
+    ],
+    [
+      "-10*k^3 - 10*k^2 - 10*k",
+      "5*k^2*tau + 4*k*tau + 6*k - 6",
+      "0",
+      "-10*k^3*tau - 28*k^2*tau + 4*k^2 - 16*k*tau - 12*k + 8",
+      "0",
+      "24*k",
+      "-10*k^2*tau + 40*k^2 - 8*k*tau - 12*k - 4",
+      "20*k^2 + 16*k",
+      "-4*k^2 + 4*k"
+    ]
+  ],
+  "pivot_columns": [
+    2,
+    4,
+    5
+  ],
+  "free_columns": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    8
+  ],
+  "pivot_coefficients": [
+    "12*k",
+    "12*k",
+    "24*k"
+  ],
+  "B_G6_zero_all18components": true,
+  "full_flat_six_kernel_all_k_unit_by_unit_pivots": true,
+  "all708_sources_byte_unchanged": true,
+  "raw_Pw_input_sha256": "3881e13c619cae4186dcb86d8aab082e1983289668050da83959e22348325232",
+  "output_sha256": "9f60be41eb4d633281a7e639f5a944652e2471d48119e0d702315dfbf97d8031",
+  "finite_trials_only": [
+    {
+      "label": "generic",
+      "prime": 1000000007,
+      "k": 8,
+      "tau": 9,
+      "source_rank": 466,
+      "augmented_rank": 466,
+      "all_three_targets_membership_diagnostic": true
+    },
+    {
+      "label": "pilot_rankdrop_k2",
+      "prime": 1000000007,
+      "k": 2,
+      "tau": 857142864,
+      "source_rank": 466,
+      "augmented_rank": 466,
+      "all_three_targets_membership_diagnostic": true
+    },
+    {
+      "label": "pilot_rankdrop_k3",
+      "prime": 1000000009,
+      "k": 3,
+      "tau": 500000006,
+      "source_rank": 466,
+      "augmented_rank": 466,
+      "all_three_targets_membership_diagnostic": true
+    }
+  ],
+  "scope": "Original construction L3 remains an assumption; no original B necessity or AS exclusion claimed by these diagnostics. No pilot H division is used.",
+  "seconds": 3.030443916009972
+}

@@ -1,0 +1,1 @@
+< "work/328_c100_xi2_data.sing";ideal J=I,xi8;ideal T=xi4*H[1],xi4*H[2],xi4*H[3],xi4*H[4],xi4*H[5],xi4*H[6];matrix W=lift(J,T);print(matrix(J)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){if(W[aa,bb]!=0){write("work/328_c100_closed_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}}quit;

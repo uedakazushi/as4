@@ -1,0 +1,24 @@
+{
+  "status": "PASS_ACTUAL_FOUR_INITIAL_ROW_PROJECTIONS_REGENERATE_ALL_ORIGINAL6912_RAW_AND_COMPRESSED_BYTES",
+  "result": "work/6981_actual_four_row_projection_restore_factorized.bin.gz",
+  "compressed_sha256": "20f2ec6263af912895386aeadcbf238a1b6e135481a1b9699c6cc58221146b75",
+  "uncompressed_sha256": "c091a5982091b1d93db654d234c4fb1412344f08c01da76368633128cd673e15",
+  "uncompressed_bytes": 1405189043,
+  "all_rows_after": 305,
+  "all_sources_after": 646,
+  "applied_initial_row_projections": 4,
+  "reference": "work/6915_exact_row_projection_byte_audit.json",
+  "native_seconds": 51.7897,
+  "exact_root_replay_binding": "work/6979_actual_root_literal_replay_full_bytes_binding.json",
+  "regenerable_root_copy_removed": {
+    "path": "work/6977_actual_root_literal_replay_factorized.bin.gz",
+    "bytes": 695500918,
+    "sha256": "0d5c95065313b53048339099abf79b094dd8382ce0235ac6758d7bd2fe0444c1",
+    "original_retained_input": "work/6886_latest_transported_row_reduction_factorized.bin.gz",
+    "literal_events": "work/6977_root_seven_pivot_literal_events.txt",
+    "literal_pivots": "work/6902_after_row_replay_unit_prefix_pivots.txt"
+  },
+  "seconds_for_integrity_and_SHA": 9.345889832999092,
+  "time_utc": "2026-11-05T19:53:22.809460+00:00",
+  "scope": "Fresh actual char0 initial row projection and full original compact payload byte identity. Source and current6954 unaffected; retained6981 permits immediate unknown-divisor regeneration."
+}

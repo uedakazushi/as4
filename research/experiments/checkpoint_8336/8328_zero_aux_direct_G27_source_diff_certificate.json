@@ -1,0 +1,58 @@
+{
+  "status": "PASS_EXACT_SIX_SOURCE_DIFFS_ONLY_NONESSENTIAL_OLD_PIVOT_ENTRY_PRECONDITION_REMOVED",
+  "records": [
+    {
+      "original": "work/8005_multi_source_unit_RAW_output.cpp",
+      "new": "work/8328_plain_zero_aux_compound.cpp",
+      "original_sha256": "a1ac51ed09ac74aefea422c28473787a407afc889dbab2ae8106257f1d21b5c1",
+      "new_sha256": "fad105e88e09b8513e579e91e05c1b69c16448da42f93b46da071b5a03319cd8",
+      "only_change": "Removed precondition that the existing actual source A already has a nonzero pivot row; all mathematical and resource checks unchanged",
+      "seconds": 3.6299022280145437
+    },
+    {
+      "original": "work/8111_bounded_compressed_compound_Gauss_logical4.cpp",
+      "new": "work/8328_compressed_zero_aux_compound.cpp",
+      "original_sha256": "e307b65a8da8d944061b7cd6bfd837678d3cf765f2da4c911a5029cacce941a2",
+      "new_sha256": "befa74a45567eb478b16c0116b7268503f556196fa9e146271fbb268e1b54730",
+      "only_change": "Removed precondition that the existing actual source A already has a nonzero pivot row; all mathematical and resource checks unchanged",
+      "seconds": 3.5763951409608126
+    },
+    {
+      "original": "work/7958_codec_replay_restore_S21_multi_source_AXPY_unit_Gauss.cpp",
+      "new": "work/8328_zero_aux_trace27_replay.cpp",
+      "original_sha256": "66a77864e51f3d5ca701ddf57911fa9159c80d102a69ff31ca518506f5e06e36",
+      "new_sha256": "92f383d1e287c0f0b2fb406d480e052beb09ee76bf53268be022adb8b0850ec6",
+      "only_change": "Removed precondition that the existing actual source A already has a nonzero pivot row; all mathematical and resource checks unchanged",
+      "seconds": 3.3744915070128627
+    },
+    {
+      "original": "work/8006_multi_source_trace27_RAW_restore.cpp",
+      "new": "work/8328_zero_aux_trace27_RAW_restore.cpp",
+      "original_sha256": "3f4c179648e175902e08b910710d2ce48f2312719c3d318bac800b6adfa1dc8d",
+      "new_sha256": "a86ec945d8b4fa4b7d94a74816647de9c6d174652ae69171c40771fce76a9454",
+      "only_change": "Removed precondition that the existing actual source A already has a nonzero pivot row; all mathematical and resource checks unchanged",
+      "seconds": 3.3246243899920955
+    },
+    {
+      "original": "work/8111_materialize_trace27_compressed_logical4.cpp",
+      "new": "work/8328_zero_aux_trace27_compressed_restore.cpp",
+      "original_sha256": "826d40e9c02248ae835531a18cd64ebe4d35043d4c48ebd24704c16ea7644401",
+      "new_sha256": "359995841c9e103310dcbc603a18cfd2a312b28acff8b74d328c258e32f0882a",
+      "only_change": "Removed precondition that the existing actual source A already has a nonzero pivot row; all mathematical and resource checks unchanged",
+      "seconds": 3.4749151410069317
+    },
+    {
+      "original": "work/8105_count_only_compound_Gauss_forecast.cpp",
+      "new": "work/8328_zero_aux_compound_count.cpp",
+      "original_sha256": "9ad204cea81663479a2f35643782cfebfa77e49ca01b248923e60a4dad61da4d",
+      "new_sha256": "a48b20627ae06e4d39a7f3adb8414f10f17ec96ffb970337db24fe87f23b14b8",
+      "only_change": "Removed precondition that the existing actual source A already has a nonzero pivot row; all mathematical and resource checks unchanged",
+      "seconds": 3.3771809460013174
+    }
+  ],
+  "frozen_headers_changed": false,
+  "resource_limits_changed": false,
+  "actual_controls_pending": false,
+  "actual_control_certificate": "work/8329_zero_aux_direct_G27_control_certificate.json",
+  "complete_image_loader_control": "work/8334_zero_aux_loader_certificate.json"
+}

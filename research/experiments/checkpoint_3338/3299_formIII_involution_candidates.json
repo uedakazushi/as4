@@ -1,0 +1,117 @@
+{
+  "status": "EXACT_QQ_LAMBDA_INVOLUTION_AND_TWO_ORIGINAL_CANDIDATES_PASS_NOT_EXHAUSTION",
+  "lambda": "ell",
+  "generator_matrix": [
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "0",
+      "0",
+      "1/ell",
+      "0"
+    ],
+    [
+      "0",
+      "ell**2",
+      "0",
+      "0"
+    ],
+    [
+      "ell",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "frame_action_determinant_SS": "ell**6",
+  "raw_top_v10_scale": "-ell**2",
+  "second_top_v11": "-ell",
+  "first_candidate": [
+    "(3*ell**2 + 1)/(2*ell**2)",
+    "(-ell**2 - 2*ell + 1)/(2*ell)",
+    "-1",
+    "1/ell",
+    "(-3*ell**2 + 2*ell - 1)/(4*ell)",
+    "2 - ell",
+    "(ell**2 + 1)**2/(4*ell)",
+    "-ell**2/2 + ell + 1/2",
+    "(-3*ell**2 + 2*ell - 1)/(2*ell)",
+    "ell**2/2 + 1/2",
+    "1",
+    "0"
+  ],
+  "second_candidate": [
+    "(ell**4 + 2*ell**2 + 1)/(4*ell**3)",
+    "(-ell**2 - 2*ell + 1)/(2*ell)",
+    "(-ell**2 - 1)/(2*ell)",
+    "0",
+    "(-ell**2 - 2*ell + 1)/(4*ell)",
+    "(ell**2 + 1)/ell",
+    "3*ell**2/2 + 1/2",
+    "ell**2/2 + ell + 1/2",
+    "(3*ell**2 - 2*ell + 1)/(2*ell)",
+    "-ell**2/2 + ell",
+    "1",
+    "-ell"
+  ],
+  "ten_linear_conditions_on_both_candidates": [
+    {
+      "coordinate": 0,
+      "intercept_v10": "(3*ell**2 + 1)/(2*ell**2)",
+      "slope_v11": "(-ell**4 + 6*ell**3 - 2*ell**2 + 2*ell - 1)/(4*ell**4)"
+    },
+    {
+      "coordinate": 1,
+      "intercept_v10": "(-ell**2 - 2*ell + 1)/(2*ell)",
+      "slope_v11": "0"
+    },
+    {
+      "coordinate": 2,
+      "intercept_v10": "-1",
+      "slope_v11": "(ell**2 - 2*ell + 1)/(2*ell**2)"
+    },
+    {
+      "coordinate": 3,
+      "intercept_v10": "1/ell",
+      "slope_v11": "ell**(-2)"
+    },
+    {
+      "coordinate": 4,
+      "intercept_v10": "(-3*ell**2 + 2*ell - 1)/(4*ell)",
+      "slope_v11": "(-ell**2 + 2*ell - 1)/(2*ell**2)"
+    },
+    {
+      "coordinate": 5,
+      "intercept_v10": "2 - ell",
+      "slope_v11": "(-2*ell**2 + 2*ell - 1)/ell**2"
+    },
+    {
+      "coordinate": 6,
+      "intercept_v10": "(ell**2 + 1)**2/(4*ell)",
+      "slope_v11": "(ell**4 - 6*ell**3 + 2*ell**2 - 2*ell + 1)/(4*ell**2)"
+    },
+    {
+      "coordinate": 7,
+      "intercept_v10": "-ell**2/2 + ell + 1/2",
+      "slope_v11": "-ell"
+    },
+    {
+      "coordinate": 8,
+      "intercept_v10": "(-3*ell**2 + 2*ell - 1)/(2*ell)",
+      "slope_v11": "(-3*ell**2 + 2*ell - 1)/ell**2"
+    },
+    {
+      "coordinate": 9,
+      "intercept_v10": "ell**2/2 + 1/2",
+      "slope_v11": "(2*ell**2 - 2*ell + 1)/(2*ell)"
+    }
+  ],
+  "v11_quadratic": "v11*(v11-(-ell)*v10)",
+  "original_kernel_coordinate_action_verified_all66": true,
+  "candidate_exhaustion_proved": false,
+  "seconds": 4.13928249500168
+}

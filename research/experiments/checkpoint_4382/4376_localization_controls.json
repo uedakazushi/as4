@@ -1,0 +1,38 @@
+{
+  "status": "PASS_ALLOWED_DIVISOR_FORBIDDEN_DIVISOR_AND_NEW_ROW_CONTROLS",
+  "records": [
+    {
+      "name": "allowed_q_plus1",
+      "report": {
+        "status": "ALL_TARGETS_ZERO_EXACT_QQ_D_LOCALIZED_MEMBERSHIP",
+        "exact_QQ_pivots": 1,
+        "seconds": 0.00553975,
+        "target_rows": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "forbidden_q_plus2",
+      "report": {
+        "status": "NO_D_UNIT_PIVOT_OR_UNIT_ROW_GCD_TARGETS_REMAIN_UNPROVED",
+        "exact_QQ_pivots": 0,
+        "seconds": 0.00131734,
+        "target_rows": [
+          1
+        ]
+      }
+    },
+    {
+      "name": "new_row_negative",
+      "report": {
+        "status": "REPLAY_PREFIX_COMPLETE_NOT_NECESSITY",
+        "exact_QQ_pivots": 1,
+        "seconds": 0.000660545,
+        "target_rows": [
+          1
+        ]
+      }
+    }
+  ]
+}

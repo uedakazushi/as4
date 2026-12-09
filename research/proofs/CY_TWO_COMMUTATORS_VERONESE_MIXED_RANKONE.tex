@@ -1,0 +1,127 @@
+\clearpage
+\section{混合階数一Veronese対称射影の一意な正則型}\label{sec:cy-two-commutators-veronese-mixed-one}
+外側の二次形式が零である二つの候補のうち、本節では
+$U=\operatorname{Span}(a^2,ab,b^2,ac)$を解く。
+
+\begin{theorem}\label{thm:cy-veronese-mixed-rankone-complete}
+実交換子次元2のCalabi--Yau対象で、対称射影が上記$U$であるものは、次の一つの同型類に尽きる。
+\[
+ [a,b]=0,\quad[c,a]=2ab,\quad[c,b]=-b^2,\quad
+ [d,a]=-2a^2,\quad[d,b]=ab,\quad[d,c]=3ac.
+\tag{VM1}
+\]
+この代数は二次PBW、Koszul、大域次元4のAS正則Calabi--Yauであり、
+全次数付き自己同型群は$\mathbb G_m^2\times\mathbb G_a$である。
+全ての自己同型は、$r,s\ne0$, $z\in k$により
+\[
+ a\mapsto ra,\quad b\mapsto sb,\quad
+ c\mapsto s(c+zb),\quad d\mapsto r(d-za)
+\]
+と一意に書ける。
+\end{theorem}
+\begin{proof}
+記号$A,C_0,D$は前節と同じとする。
+全巡回混合ブロックは
+\[
+ B=\begin{pmatrix}
+ x_0&x_1&x_2&(x_4-x_{11})/2&x_5/2&x_{13}/2\\
+ x_3&x_4&x_5&2x_7&2x_8&0\\
+ x_6&x_7&x_8&x_9&x_{10}&0\\
+ x_{11}&x_{12}&x_{13}&0&0&0
+ \end{pmatrix}.
+\]
+最終行は非零である。
+$U$からは、Veronese平面$L=\operatorname{Span}(a,b)$、その中の直線$ka$、
+および$V/L$内の直線$k\bar c$が内在的に復元される。
+従って$U$の全安定化群は
+\[
+ a\mapsto ra,\quad b\mapsto pa+sb,\quad
+ c\mapsto ua+vb+tc,\quad d\mapsto wa+hb+jc+\ell d,
+ \qquad rst\ell\ne0
+\tag{VF}
+\]
+である。
+この実変換を用い、最終行の交換子を$ad$, $ac$, $ab$の三場合へ分けられる。
+
+最終行が$k\omega_{ad}$、$k\ne0$の場合、$x_{11}=x_{12}=0$とする。
+前節と同じSchur階数一条件の最後の行は、順序$(ab,ac,bc,bd,cd)$で
+\[
+ (\gamma-kx_6,-kx_7,-kx_9,-kx_{10},0)
+\]
+である。
+零対角からこの行全体が零となる。
+さらに$bc$の零対角は$x_4x_6=0$を与え、$ac,bd$の二次小行列式は
+$kx_6(4x_4x_8-kx_6)$となる。
+従って$x_6=0$である。
+実関係$a^2+2x_8\omega_{ad}$から$a^2$を取り出せるため、除外される。
+
+最終行が$k\omega_{ac}$の場合、$x_{11}=x_{13}=0$とする。
+$cd$の零対角行の$ab$成分が$\gamma$なので$\gamma=0$である。
+$a,b$を零にすると全関係が消え、自由代数$k\langle c,d\rangle$への全射となる。
+この場合も成長条件に反する。
+
+残る最終行$k\omega_{ab}$では、$k=x_{11}\ne0$, $x_{12}=x_{13}=0$とする。
+$\gamma=0$は同じ自由商で除外されるので、$\gamma\ne0$である。
+削除後の四つの混合座標について
+\[
+ Y=\begin{pmatrix}
+ x_1&x_2&(x_4-k)/2&x_5/2\\
+ x_4&x_5&2x_7&2x_8\\
+ x_7&x_8&x_9&x_{10}
+ \end{pmatrix}
+\]
+と置く。
+階数一条件と$\gamma\ne0$から、補題\ref{lem:binary-cubic-Gram-rankone}の証明と同じ線形代数により
+$YJ_cY^{\mathsf T}=\gamma A$を得る。
+その下側の三成分は
+\[
+ x_8x_9=x_{10}x_7,\qquad x_5x_9=x_{10}x_4,\qquad
+ \gamma=4(x_4x_8-x_5x_7).
+\]
+$x_{10}\ne0$なら、$x_9=0$の場合も$x_9\ne0$の場合も最後の右辺が零となるので矛盾する。
+従って$x_{10}=0$であり、同じ式から$x_9=0$となる。
+次に$(0,2)$成分と$(1,1)$成分を合わせると
+\[
+ kx_8=-3\gamma/4\ne0
+\]
+となる。
+
+(VF)の単冪部分で$b\mapsto b+pa$, $d\mapsto d+jc$を使うと
+$x'_5=x_5+4px_8$, $x'_7=x_7+jx_8$である。
+よって$x_5=x_7=0$へ移せる。
+残るGram式は
+\[
+ x_4=-k/3,\qquad x_1=x_2=0
+\]
+を与える。
+対角変換では、$k\mapsto kt/s$, $\gamma\mapsto\gamma t\ell/(rs)$となる。
+従って$k=1$, $\gamma=4/3$, $x_4=-1/3$, $x_8=-1$と規格化できる。
+残る係数は$x_0,x_3,x_6$だけである。
+$p=j=0$とした単冪変換は
+\[
+ x'_0=x_0+5u/3,\qquad x'_3=x_3+2v/3+2w,\qquad x'_6=x_6-h
+\]
+と作用するので、これらも全て零へ移せる。
+従って同型類は高々一つである。
+
+この規格化トップの関係空間を取り、生成元を
+$C=4c/3$, $D=4d+3a/2$へ変えると(VM1)となる。
+順序$a<b<c<d$について、下降する六隣接対の書換えは(VM1)そのものである。
+四つの三次重なりは全て解消し、全ての順序単項式が基底となる。
+双対の次数0から5の次元は$1,4,6,4,1,0$、次数4への三つの積対合の行列式は非零である。
+従って二次PBW性とFrobenius双対性により、対象の全正則性条件を満たす。
+巡回トップからNakayamaは恒等となる。
+
+最後に全自己同型を求める。
+全ての実変換は(VF)に含まれ、規格化した$k,\gamma$を保つ対角部分は$t=s$, $\ell=r$である。
+単冪部分では$x_5,x_7$を保つことから$p=j=0$となり、
+$x_6,x_0,x_3$を保つことから$h=u=0$, $w=-v/3$となる。
+上の生成元変更後、これは$c\mapsto c+zb$, $d\mapsto d-za$である。
+この加法群は$\operatorname{diag}(r,s,s,r)$と可換するので、群は直積$\mathbb G_m^2\times\mathbb G_a$となる。
+これで存在、網羅性、全同型、全自己同型を解決した。
+\end{proof}
+
+\texttt{verify\_cy\_two\_commutators\_veronese\_mixed\_rankone.py}は、除外する枝、
+全単冪作用のテンソル恒等式、対角作用、係数の正規化、(VM1)への実生成元変更、
+PBW重なり、双対Frobenius対合、全自己同型行列を検証する。
+非退化な混合項 $q=ac+bd$ の場合は定理\ref{thm:cy-veronese-mixed-ranktwo-complete}に示す。

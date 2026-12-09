@@ -1,0 +1,1 @@
+Formal658 COMPLETE native16.058sec PDFs38/1193/1191 refs0 authorsblank baselinehboxes0/3/3 actualnotes1110proofvisualPASS. Genericfinitealgebra3866–3872newunregistereddiscovery: exactsourcekernel1170 andPoperatorrank12; no candidatecountclaimeduntiltheoryandranklowercertificatecomplete.

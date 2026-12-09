@@ -1,0 +1,134 @@
+\section{二重根曲面の追加三一次条件下で元候補を四点へ戻す}
+\label{sec:double-conditional-marker-exclusion}
+
+\begin{theorem}
+$r,T$ を代数的独立とし、第一形式の係数を
+$x=r^2+2/r,y=2r+r^{-2},t=T$ とする。
+$\kappa=r^3,\tau=T^2$ と置き、式 \eqref{eq:QBDSP2} の十二重み座標を使う。
+幾何学的一般係数で元の三構成一次条件が必要であることは、
+第\ref{sec:double-generic-three-linear-necessity}節の結果を使う。
+その九自由座標を
+\begin{equation}
+ U=(Z_0+2Z_7,Z_1,Z_3,Z_4,Z_5,Z_6,Z_8,Z_9,Z_{11})
+ \tag{QBDCM1}\label{eq:QBDCM1}
+\end{equation}
+とする。以下に定める追加三一次式 $A_0,A_1,A_2$ を仮定する。
+この仮定下の全 $P$ 可逆・階数六の元候補は、集合として正確に四幾何学的点であり、
+全て対象 AS 代数ではない。両中山符号で成立する。
+追加三式が全元候補に必要であること、候補スキームの被約性、
+全閉係数での結論は本定理では主張しない。
+\end{theorem}
+
+$H=(\kappa+5)\tau-6\kappa+6$ と置く。仮定する式を省略せず記す：
+\begin{equation}
+\begin{aligned}
+ A_0={}&\kappa^2H U_0-8\kappa\tau(\kappa^2-1)U_3\\
+ &-4(5\kappa^2\tau+4\kappa\tau+6\kappa-6)U_4\\
+ &+8(\kappa^2\tau+2\kappa\tau+3\kappa-3)U_5\\
+ &+8\kappa(2\kappa\tau+3\kappa+\tau-3)U_6\\
+ &+12\kappa(\kappa-1)U_7+2\kappa^2\tau(\kappa-1)U_8,\\[2pt]
+ A_1={}&\kappa H U_1\\
+ &-2\kappa(\kappa^2\tau+2\kappa^2+7\kappa\tau-6\kappa+10\tau+4)U_3\\
+ &-40(\kappa^2+\kappa+1)U_4+8(2\kappa^2+5\kappa+5)U_5\\
+ &-2\kappa(\kappa\tau-26\kappa+5\tau-22)U_6\\
+ &+4\kappa(\kappa+5)U_7+4\kappa^2(\kappa-1)U_8,\\[2pt]
+ A_2={}&\kappa H U_2\\
+ &-\kappa(2\kappa^3\tau+4\kappa^3+12\kappa^2\tau+27\kappa\tau)U_3\\
+ &+\kappa(10\kappa-21\tau-6)U_3\\
+ &+4(-10\kappa^3+2\kappa^2\tau-22\kappa^2+3\kappa\tau
+                 -16\kappa-12)U_4\\
+ &+2(8\kappa^3-3\kappa^2\tau+38\kappa^2-11\kappa\tau
+                 +26\kappa+24)U_5\\
+ &-4\kappa(\kappa^2\tau-16\kappa^2+7\kappa\tau-20\kappa+4\tau-12)U_6\\
+ &+4\kappa(\kappa+2)(\kappa+3)U_7
+        +4\kappa^2(\kappa^2-\kappa+\tau)U_8.
+\end{aligned}
+\tag{QBDCM2}\label{eq:QBDCM2}
+\end{equation}
+
+\begin{proof}
+全て $K=\mathbb Q(\kappa,\tau)$ 上で計算する。
+元の大域巡回核 $N$、交代行列 $C$、十五二次必要式、主 Pfaffian と
+必要な境界 Pfaffian を作り直す。
+三構成一次条件と式 \eqref{eq:QBDCM2} を線形消去すると六自由座標を得る。
+その行列と三式の全係数は入力表に固定し、元の式から毎回再構成する。
+ここでは $A_j$ の必要性を計算の出力と取り違えない。
+
+単純根の回復一次式
+\[
+ \kappa U_6+U_5-U_4,\quad
+ \kappa U_1-(4\kappa-2)U_3+2U_5,\quad
+ U_2-(2\kappa-1)U_3-2U_5+2U_4
+\]
+を六空間へ引き戻し、入力表の通りパラメータ内容を除いたものを $M_0,M_1,M_2$ とする。
+十五二次式の次数二の空間は階数十である。
+その商で $M_i$ と六一次座標の積を表す三つの $11\times6$ 行列を作る。
+五個の選択した二次小行列式の核から、階数一になる組合せ
+\begin{equation}
+ K_0=M_0+\frac{M_1-2M_2}{3\kappa^2}
+ \tag{QBDCM3}\label{eq:QBDCM3}
+\end{equation}
+を得る。有限体の小行列式は選択にだけ使い、階数一であることは全係数で確認する。
+この階数一行列の右核には五個の独立一次式 $\ell_j$ があり、
+$K_0\ell_j$ が十個の選択二次式の空間に入ることを全二十一単項式行で確認する。
+五一次式の共通点 $q$ では元の三次式 $P(q)=0$ も確認する。
+従って $P\in(\ell_1,\ldots,\ell_5)$、$PK_0\in(Q)$ であり、
+$P$ 可逆候補では $K_0=0$ が必要である。
+
+五空間へ移り、独立な残り二標識式を $m_0,m_1$、他の三座標を $s,f,w$ に取る。
+選んだ五二次式のうち一つを $Q_* $ とし、他の四式からその倍を引くと
+標識平面上で恒等的に零の四式が得られる。それらを
+$Q_i=m_0B_i+m_1D_i$ と書く。
+$m_1\ne0$ では $u=m_0/m_1$ として、四つの線形方程式
+$uB_i+D_i=0$ と $m_0-u m_1=0$ の $5\times5$ 行列 $E(u)$ を使う。
+その四次余因子ベクトルの共通因子を除くと、$u$ に関して一次の
+ベクトル $X(u)$ を得る。全係数で
+\begin{equation}
+ E(u)X(u)=0,\qquad P(X(u))=0
+ \tag{QBDCM4}\label{eq:QBDCM4}
+\end{equation}
+を確認する。$m_1$ 成分は非零定数である。
+全二十五個の四次小行列式の最大公約数は、$K$ の非零元倍を除いて
+\begin{equation}
+ R(u)=9\kappa^2\bigl(\kappa(\kappa-2)\tau+4\bigr)u^2
+          +6\kappa(\kappa-1)\tau u+\tau,
+ \quad \operatorname{disc}_uR=36\kappa^2\tau(\tau-4)
+ \tag{QBDCM5}\label{eq:QBDCM5}
+\end{equation}
+である。$R(u)\ne0$ では階数四の核は $X(u)$ だけなので、$P$ 可逆点はない。
+$u=\infty$ でも先頭係数行列の四次小行列式が非零であり、核は同じ
+$P$ 零直線の無限遠点なので排除される。
+
+例外二根には支配的な有理被覆
+\begin{equation}
+ \tau=\frac{(v^2+1)^2}{v^2},\qquad
+ u_\pm=-\frac{v^2+1}
+ {3\kappa((\kappa-1)(v^2+1)\pm(v^2-1))}
+ \tag{QBDCM6}\label{eq:QBDCM6}
+\end{equation}
+を使う。二根が相異なること、両者で $R=0$ となることを確認する。
+両 $E(u_\pm)$ は厳密に階数三であり、核は二次元となる。
+この射影直線上では $Q_*$ も恒等的に零である。
+元の $P,\Phi_0,\Phi_2$ を二直線上で作り直す。
+同次二変数の四次式 $\Phi_0,\Phi_2$ の最大公約数を求めると、
+非同次化した両枝で次数二の多項式 $g$ を得て、全係数で
+\begin{equation}
+ g\mid P^4
+ \tag{QBDCM7}\label{eq:QBDCM7}
+\end{equation}
+となる。Euclid 除法を厳密演算で行い、共通根は $P=0$ に含まれる。
+二変数の無限遠点も、両四次式が零なら $P=0$ と確認する。
+従って例外二直線にも $P$ 可逆候補はない。
+
+以上から全候補で $M_0=M_1=M_2=0$ となる。
+元の単純根標識平面を改めて作ると、三つの $A_j$ と三標識式は全平面で零になる。
+六空間内で平面の行列と三標識式はともに階数三であり、両核は等しい。
+従って全候補が第\ref{sec:double-simple-plane-all-closed}節の平面に入り、
+同節の全閉排除が適用される。
+同節の補助二次完全交差は長さ四であり、既存の四構成候補も実際に存在するため、
+集合としての点数は正確に四である。両中山符号は既存の共役作用で移る。
+$g\mid P^4$ は根の排除に使ったものであり、候補スキームの被約性へは進めない。
+\end{proof}
+
+追加三式の元候補に対する必要性、二重根曲面の全閉係数、残る第一形式、
+他の射影形式、独立監査、新規性確認と全 AS 四次元分類は引き続き未完了である。

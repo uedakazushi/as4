@@ -1,0 +1,58 @@
+\clearpage
+\section{一点ネット $R_1$ の全平方包含旗の排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-cubic-net-square-flags-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$ の目標 AS 正則代数で、
+ある支持平面 $a=0$ の制限が $R_1=\langle cd,bc+d^2,bd+c^2\rangle$ となり、
+$a^2\in U$ であるものは存在しない。
+\end{theorem}
+\begin{proof}
+$U\cap aV=\langle a^2,a\ell\rangle$ とする。
+$b$ 係数が非零なら $\ell=b+rc+hd$ と書ける。
+$b,c,d$ に $a$ の倍数を加える変換によって全六グラフ係数のうち三つを消去すると
+\[
+ B(r,h;p,q,t)=\langle a^2,a(b+rc+hd),cd,
+ bc+d^2+pad,bd+c^2+qac+tad\rangle
+\]
+となる。実際、$\ell$ を法とする補空間 $\langle c,d\rangle$ で
+三つの二次式の係数を順に $(ac,ad)$ で表し、最初の二係数と第二式の $ac$ 係数を消す。
+この shear の小行列式は定数 $\pm1$ であり、全 $r,h$ で可逆である。
+$b$ 係数零では、$c,d$ を交換すれば $\ell=c+kd$ となる。
+補空間 $\langle b,d\rangle$ における第二式の $ab$、第三式の $ab,ad$ 係数を消すと
+\[
+ C(k;p,q,t)=\langle a^2,a(c+kd),cd+tab+qad,
+ bc+d^2+pad,bd+c^2\rangle
+\]
+となる。ここも小行列式は $\pm1$、変換後の五次元空間の基底行列式は一である。
+従って両形の全係数を処理すれば全平方旗を覆う。
+
+各完全巡回核に対する検証結果は以下である。
+\[
+\begin{array}{c|r|c|c}
+\text{模型}&\dim\ker M&N\text{ の小行列式}&R\text{ の小行列式}\\\hline
+B(r,h)&1&2&(hr-1)^2/16384\\
+C(k)&3&64k^3&-k/16384\\
+B_{\rm curve}(r)&3&64(r^3+1)^3&-(r^3+1)^4/32768\\
+C(0)&3&1&-1/65536\\
+B_{\rm curve}(-1)&3&4&-1/65536
+\end{array}
+\]
+ここで曲線模型は $hr=1$ に対して $r\ne0$ とし、旗の基底を $r$ 倍した
+\[
+ B_{\rm curve}(r)=\langle a^2,a(rb+r^2c+d),cd,
+ bc+d^2+pad,bd+c^2+qac+tad\rangle
+\]
+である。残る $r^3=-1$ は、命題~\ref{prop:scalar-quarter-one-point-remaining-net-stabilizers} の
+三乗根作用により $r=-1$ に帰着する。具体的に
+$\ell(r)=rb+r^2c+d$ とおくと
+$R\ell(r)=\zeta^2\ell(\zeta r)$ であり、三根は一軌道である。
+作用後も全六係数のグラフであり、既に全域で確認した shear 正規化により表の最後の模型に戻せる。
+従って境界を含む全旗が表の非零小行列式の領域で覆われる。
+
+各 $N$ は明示的な多項式行列で、$MN^{\mathsf T}=0$ と二つの小行列式により完全な核基底を与える。
+五つの一般トップ交代行列で、対称ブロックの余因子 Pfaffian ベクトルと混合ブロックの積
+$H$ は全係数で恒等零となる。これは $c=1$ に必要な $H\ne0$ と矛盾する。
+$-\mathrm i$ は係数共役により同様である。
+\end{proof}
+全五核、全正規化、曲線と三乗根作用の検証は
+\path{code/verify_scalar_quarter_one_point_cubic_net_square_flags_excluded.py}
+による。平方なし $R_1$ 旗および独立監査と全体分類は未完了である。

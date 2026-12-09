@@ -1,0 +1,1 @@
+ring T=0,(v8,v13,z),dp;short=0;ideal J=2*v13*v8^2 + 2*v13*v8 - v8^3 - v8^2,-2*v13*v8^2 - 2*v13*v8 - v8^2 - v8,v13*v8^2 + v13*v8,-2*v13 + v8,v13*v8 + v13,4*v13^2 - 3*v13*v8 - v13,z*(-v8^2 - v8)-1;option(redSB);option(redTail);ideal G=std(J);print("ALLZERO_NORMALIZED_GB");dim(G);ncols(G);G;quit;

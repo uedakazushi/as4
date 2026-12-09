@@ -1,0 +1,1 @@
+< "work/330_c011_zero_data.sing";ideal G=std(I);int j,e;for(j=1;j<=size(T);j++){for(e=1;e<=4;e++){if(reduce(T[j]^e,G)==0){print("POWER "+string(j)+" "+string(e));break;}}}quit;

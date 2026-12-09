@@ -1,0 +1,1 @@
+< "work/313_delta0_k1_data.sing";ideal T;int j;T=H[1]^2,H[2]^2,H[3]^2;T=simplify(T,2);print("COUNT "+string(size(T)));matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){write("work/313_delta0_k1_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}quit;

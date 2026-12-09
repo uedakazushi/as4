@@ -1,0 +1,60 @@
+{
+  "status": "PASS_FIVE_NEW_FULL_ACTUAL_EXACT_QQ_POINT_CACHES_STRICT_PHYSICAL261_PARENT_RAW_OUTPUT_RAW_HASHES_ALL15_SOURCE_ANCHOR_VALUES_AND_ACTUAL_PLUSONE_NEGATIVES",
+  "input_physical_raw_sha256": "68ca96e40e70b5bc8e5f582a52ef373ffb99791fad49f3802f516f7f716131c1",
+  "rows": 261,
+  "sources": 634,
+  "targets": 3,
+  "points": [
+    {
+      "kappa": 13,
+      "tau": 7,
+      "cache": "/tmp/as4-research/7513_five_new_physical261_exact_points_k13_t7.bin.gz",
+      "raw_sha256": "a0ca0f0f7f4aeae5f57f313004ba118944f1e574422783c1c5b509b0f1491c96",
+      "compressed_sha256": "387e18be33c7daba2321dc1f0c2ca3a476f9e889f4d7e92f3b7e70b2632c7853",
+      "all15_anchor_QQ_cells_checked": 3915
+    },
+    {
+      "kappa": 17,
+      "tau": 11,
+      "cache": "/tmp/as4-research/7513_five_new_physical261_exact_points_k17_t11.bin.gz",
+      "raw_sha256": "08d81117c9d62e985b9d4c7195e89756161a6a4fd2ad10ed06a1c3069d54b43e",
+      "compressed_sha256": "19739777325d22a4d9aa7ba9134d64b4d12f8db2b7ff74629995904d9b8bd3c9",
+      "all15_anchor_QQ_cells_checked": 3915
+    },
+    {
+      "kappa": 19,
+      "tau": 13,
+      "cache": "/tmp/as4-research/7513_five_new_physical261_exact_points_k19_t13.bin.gz",
+      "raw_sha256": "6c18605bbcf6c6cdff4dc7339ddf86263b7bfcd262909575dc7e1bfa5068a9ef",
+      "compressed_sha256": "f4ae687ddb4e6564d8d35bea14d06d3cb80ba249e58db98ccd25bf9776293aa0",
+      "all15_anchor_QQ_cells_checked": 3915
+    },
+    {
+      "kappa": 23,
+      "tau": 17,
+      "cache": "/tmp/as4-research/7513_five_new_physical261_exact_points_k23_t17.bin.gz",
+      "raw_sha256": "45b0e8111b8f285243dceaa7807dc3b60ef697da81fae0e150fda17907d9d757",
+      "compressed_sha256": "27196edb8b691fe662eac630f5c10da34ae0f37be5d44627a4f05cae86b3c624",
+      "all15_anchor_QQ_cells_checked": 3915
+    },
+    {
+      "kappa": 29,
+      "tau": 19,
+      "cache": "/tmp/as4-research/7513_five_new_physical261_exact_points_k29_t19.bin.gz",
+      "raw_sha256": "91672f84e6190444a8c9ca6553d03bb489f2f9a0d41c3537399ce6bd3a833b1e",
+      "compressed_sha256": "be22039801ba9da9568faee7be2b8657644814dfecaa0bc6991c785bffb68a5d",
+      "all15_anchor_QQ_cells_checked": 3915
+    }
+  ],
+  "all_independent_source_anchor_QQ_checks": 19575,
+  "actual_source_numerator_plusone_rejections": 5,
+  "full_row_deletion_inverse_ancestry": [
+    "work/7328_full_actual_three_unit_projection_inverse_binding.json",
+    "work/7388_full_actual_seven_unit_projection_inverse_binding.json",
+    "work/7409_full_actual_one_degree3_unit_projection_inverse_binding.json",
+    "work/7423_full_actual_seven_cubic_projection_inverse_binding.json",
+    "work/7438_full_actual_nonunit_domain_projection_inverse_binding.json"
+  ],
+  "seconds": 11.27831202201196,
+  "scope": "Full actual QQ point data and independent15anchor controls. Finite points impose necessary row-covector constraints; no global positive identity or AS classification claim."
+}

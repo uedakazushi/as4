@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,hashlib
+slug='scalar_quarter_two_point_balanced_nondeg_form_II_discriminant_model_plane_obstruction';p=Path('research_inputs')/(slug+'.json');w=json.loads(Path('work/3051_D0_conditional_identity_provenance.json').read_text());d={'scope':'Original P,S units, xi nonzero and eta=xi²/4. CONDITIONAL on six explicitly stated modelplanes: then xi=2, which prior617excludes. Necessity of the sixplanes is NOT claimed; no entireD0curve coverage.','strict_cubic_verifier':'code/verify_scalar_quarter_two_point_balanced_nondeg_form_II_strict_second_saturation.py','strict_cubic_input':'research_inputs/scalar_quarter_two_point_balanced_nondeg_form_II_strict_second_saturation.json','quartic_input':'research_inputs/scalar_quarter_two_point_balanced_nondeg_form_II_second_saturation_49.json','exceptional_dependency':'certificates/scalar_quarter_two_point_balanced_nondeg_form_II_eta1_three_exceptional_fibers_certificate.json','identity_parts':w['parts']}
+q=json.loads(Path(d['quartic_input']).read_text());d['quartic_bundle']=q['witness_bundle'];d['quartic_bundle_sha256']=q['witness_bundle_sha256']
+for key in ['strict_cubic_verifier','strict_cubic_input','quartic_input','exceptional_dependency']:d[key+'_sha256']=hashlib.sha256(Path(d[key]).read_bytes()).hexdigest()
+p.write_text(json.dumps(d,indent=2)+'\n')

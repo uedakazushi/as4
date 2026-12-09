@@ -1,0 +1,130 @@
+\section{半単純な二組重複境界の二次射影による帰着}\label{sec:semisimple22-reduction}
+$a^4=-1$、$\nu=\operatorname{diag}(a,a,-a,-a)$とし、$U,V$を各二次元固有空間とする。
+全候補の$U^3V$部分は二つの三次テンソル$A_1,A_2\in U^{\otimes3}$で、
+$UV^3$部分は二つの$B_1,B_2\in V^{\otimes3}$で決まる。
+巡回代表は前節までと同じく$VUUU$と$UVVV$に取る。
+
+\begin{proposition}\label{prop:semisimple22-projection-ranks}
+二次関係の偶部分$R_E\subset U^{\otimes2}\oplus V^{\otimes2}$は三次元である。
+その二つの射影階数$p,q$は、いずれも2または3である。
+$p=2$の場合、$K=\operatorname{pr}_{U^{\otimes2}}R_E$に対して
+\[
+A_1,A_2\in I(K):=(K\otimes U)\cap(U\otimes K)
+\]
+であり、その両端収縮の全体が$K$を張る。
+$q=2$の場合も$U,V$を交換して同じ結論が成り立つ。
+\end{proposition}
+
+\begin{proof}
+相互flattening $M$の階数は3であり、$R_E$はその列空間である。
+$U^{\otimes2}$に対応する四行は、$A_1,A_2$の左端・右端収縮を、
+非零係数$-a^3,a^2$を掛けて並べたものである。従って最後の主張を得る。
+$p=0$なら$V=0$の商が自由二生成代数であり不可能。
+$p=1$で$K=\Bbbk Q$とすると、非零な三次テンソルが$Q\otimes u=v\otimes Q$と書ける。
+最初の一文字でのflattening階数を比較すると$Q$の階数は1である。
+$Q=r\otimes s$と書いて三つの因子を比較すれば$r,s$は比例し、$Q$は平方となる。
+従って$V=0$の商には高々一つの平方関係しか残らず指数増大する。
+同じ議論を$q$にも適用すればよい。
+\end{proof}
+
+\begin{lemma}\label{lem:binary-quadratic-planes}
+二次元空間$U$の二次元部分空間$K\subset U^{\otimes2}$について、
+$I(K)$の両端収縮が$K$を張るとする。
+適当な基底$x,y$により、$K$と$I(K)$は次のいずれかである。
+\[
+\begin{array}{c|c|c}
+\text{型}&K&I(K)\ \text{の基底}\\\hline
+D&\Span(x^2,y^2)&x^3,\ y^3\\
+X&\Span(xy,yx)&xyx,\ yxy\\
+L_t\ (t\in\Bbbk)&\Span(x^2,xy+t yx)&x^3,\ f_t:=x^2y+txyx+t^2yx^2\\
+L_\infty&\Span(x^2,yx)&x^3,\ f_\infty:=yx^2\\
+P&\Span(xy,yx+y^2)&xyx+xy^2
+\end{array}
+\]
+特に$\dim I(K)\le2$である。この表は帰着のための網羅的な一覧であり、
+最終的な代数の同型類の一覧ではない。
+\end{lemma}
+
+\begin{proof}
+$K$の射影直線上で二行二列行列式を考える。
+恒等的に零なら、階数1行列の二つの独立な元の和も階数1なので、
+両者は左因子または右因子を共有する。これが$L_0,L_\infty$である。
+
+行列式が二つの異なる零点を持つなら
+$K=\Span(u\otimes v,s\otimes t)$と書け、$u,s$も$v,t$も独立である。
+三次テンソルの最初の因子を$u,s$で分けると、
+$I(K)$は、この二つの有向辺$u\to v$、$s\to t$を二本続けてできる長さ二の道のテンソルで張られる。
+ここで道が続くとは、中央の射影直線が一致することである。
+実際、例えば$u\otimes v\otimes z$の右二因子が$K$に属するには、
+階数1元である$v\otimes z$が上の二つの階数1直線のいずれかに属さなければならない。
+両端収縮が二辺とも張るという条件から、可能性は二つのループ、二辺の往復、
+三つの異なる点を通る一本の道だけである。
+これらを基底変換で正規化すると、それぞれ$D,X,P$となる。
+
+行列式の零点が重なる場合、その唯一の階数1元を$u\otimes v$とする。
+$u,v$が比例すれば、その元を$x^2$とし、他の元から$x^2$成分を引ける。
+接線条件から$y^2$係数が零となり、残る二つの交差係数は非零なので$L_t$（$t\ne0$）を得る。
+$u,v$が独立なら唯一の階数1元を$xy$とでき、もう一つの元は
+$x^2+c y^2$（$c\ne0$）に正規化できる。
+しかし$K=\Span(xy,x^2+c y^2)$では、三文字の八係数を比較すると$I(K)=0$となり、仮定に反する。
+最後に各残存型の三文字係数を比較すれば、表に示した基底と次元が得られる。
+この比較は$t=0$と$L_\infty$も含む。
+\end{proof}
+
+\begin{proposition}\label{prop:rank-two-cubic-normalization}
+前の命題で$p=2$とする。$U,V$の基底変換により、順序対$(A_1,A_2)$は次の表のいずれかにできる。
+\[
+\begin{array}{c|c|c}
+K\text{の型}&\dim\Span(A_1,A_2)=2&\dim\Span(A_1,A_2)=1\\\hline
+D&(x^3,y^3)&(x^3+y^3,0)\\
+X&(xyx,yxy)&(xyx+yxy,0)\ \text{または}\ (xyx,0)\\
+L_t&(x^3,f_t)&(f_t,0)\\
+L_t,\ t^2+t+1=0&\text{上と同じ}&(f_t+x^3,0)\ \text{も加える}\\
+L_\infty&(x^3,f_\infty)&(f_\infty,0)\\
+P&\text{なし}&(xyx+xy^2,0)
+\end{array}
+\]
+同じ行に重複して書かれた$L_t$の意味は、三乗根の二値でだけ追加の一型があるということである。
+この帰着では$B_1,B_2$をまだ制限していない。
+特に$(p,q)=(3,3)$はこの表の対象外である。
+\end{proposition}
+
+\begin{proof}
+階数2の場合は$A_1,A_2$が$I(K)$の基底を成すので、$V$の基底変換で表の基底へ移せる。
+階数1の場合は$V$の一方向だけを残し、非零三次テンソル$f\in I(K)$を分類する。
+$D$では$p=2$のため二つの立方係数が共に非零であり、$x,y$の倍率と代数閉性で正規化できる。
+$X$では二係数が共に非零か、一つだけが非零かで場合分けし、対角変換と$x,y$交換を使う。
+$L_t$では$f_t$の係数が非零でなければ$p=1$になるので、$f=f_t+h x^3$とできる。
+$K$を保つ変換$x\mapsto\alpha x$, $y\mapsto\beta x+\delta y$により
+\[
+f_t\longmapsto\alpha^2\delta f_t+
+\alpha^2\beta(1+t+t^2)x^3.
+\]
+$1+t+t^2\ne0$なら$h$を消せる。それが零なら$h$は零または非零で、
+非零の場合は$\alpha/\delta$の選択により1へ正規化できる。
+$L_\infty$では同じ式の加算係数が1なので常に$h$を消せる。
+$P$の$I(K)$は一次元である。
+\end{proof}
+
+\begin{corollary}\label{cor:semisimple22-rank-one-residual}
+上の各標準形で、$B_1,B_2$の全16係数を残したまま、
+必要な条件$\operatorname{rank}M=3$を、四行六列行列$L$の階数1に帰着できる。
+各成分は$B_1,B_2$の係数について一次式である。
+\end{corollary}
+\begin{proof}
+$M$の上四行から独立な二行$T$を取り、その可逆な二列部分を$T_J$とする。
+下四行を$B$と書けば、通常の行消去により
+\[
+\operatorname{rank}M=2+\operatorname{rank}
+\bigl(B_{J^c}-B_JT_J^{-1}T_{J^c}\bigr)
+\]
+である。全11表示に対して、$T_J$の行列式を$a$の非零定数倍の整数冪として選べる。
+従って$t$や$B$の係数の非零条件を追加せずに使える。
+有限証明書に全ての選択と残差行列を記録した。
+\end{proof}
+
+\begin{remark}
+この帰着は、32係数の候補から射影階数2を持つ部分を少数の三次テンソル型に減らす。
+各型で残る$B_1,B_2$の条件、正則性、同型軌道は引き続き解く必要がある。
+最大三次元射影を二つ持つ部分も別途残るので、この表を完全分類と呼ばない。
+\end{remark}

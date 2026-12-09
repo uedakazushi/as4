@@ -1,0 +1,11 @@
+from pathlib import Path
+import json,gzip,shutil
+out=Path('research/experiments/checkpoint_4055');out.mkdir(exist_ok=True)
+for pat in ['4037_*.py','4037_*.json','4037_*.txt','4038_*.py','4038_*.json','4038_*.txt','4039_*.py','4040_*.py','4040_*.json','4040_*.txt','4041_*.py','4041_*.txt','4042_*.py','4042_*.json','4042_*.txt','4043_*.py','4043_*.txt','4044_*.py','4044_*.json','4044_*.txt','4045_*.py','4045_*.json','4045_*.txt','4046_*.py','4046_*.txt','4047_*.py','4047_*.json','4048_*.py','4048_*.txt','4049_*.py','4049_*.txt','4050_*.txt','4051_*.py','4051_*.txt','4051_*.json','4052_*.py','4053_*.py','4053_*.txt','4053_*.json','4054_*.py','4054_*.json','4054_*.txt']:
+ for f in Path('work').glob(pat):
+  if f.is_file():shutil.copyfile(f,out/f.name)
+for name in ['4041_t_axis_exact_filtration.json','4046_t_axis_exact_filtration_reverse.json']:
+ f=Path('work',name)
+ if f.exists():(out/(name+'.gz')).write_bytes(gzip.compress(f.read_bytes(),mtime=0))
+nextact='CONTINUE after666push: WIP4051/4053 t²1 complete theorem likely ready: exactclosedPunit h1 k=1/2,e²=-3/2 finite11ideal/197normsPASS29.64sec; freshQQ original all3L+Q15+15borderPf+P1 strictslimgb dimension0length18 (0.15sec), sixconstructedASprojectivepoints each3scalarreps fill18. 664alloriginalPunit3Latt1; normalizer666givesoneclass/AutgrGm; tflip covers-1. Write/register667 standalone/proof/all3PDF/push thencontinueu7/4 andu4±3i or fullclosedcoverage. Reversegenericpivot4046 exactPASS904sec,4054norminventory forchart-artifactgcd reduction. Global3L GF4044 rank1132 source andaugmented at(2,3,7), noQQidentity yet.'
+p=Path('research/HANDOFF.md');p.write_text('## WIP4055 next closed exception t²=1: exact AS and candidate length18\n\n'+nextact+'\n\n'+p.read_text());p=Path('research/STATE.json');d=json.loads(p.read_text());d['last_checkpoint']['next_action']=nextact;d['last_checkpoint']['verification'].append('WIP4051 exactclosedt1 finiteKoszul197normsPASS29.6398sec;4053 strictQQP1 alloriginalcandidate dimension0length18. Notregistered yet. Reverse4046genericfiltrationPASS904sec.');p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n');(out/'README.txt').write_text('Formal666 source/nativePASS197.804sec; all3PDFbuild4050 ongoing when archive prepared. No claimed allclosed AS classification.\n\n'+nextact+'\n')

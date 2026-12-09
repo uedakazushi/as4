@@ -1,0 +1,1 @@
+Initial control compared native polynomial pretty text to Python str literally and failed on formatting. Corrected to compare exact FLINT polynomials, with exact QQ and exponent comparisons. Main child/parent stream hashes had already agreed.

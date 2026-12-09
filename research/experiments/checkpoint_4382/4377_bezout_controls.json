@@ -1,0 +1,49 @@
+{
+  "status": "PASS_BEZOUT_RATIONAL_DENOM_NONPRIMITIVE_AND_FORBIDDEN_FACTOR_CONTROLS",
+  "records": [
+    {
+      "name": "linear_coprime",
+      "report": {
+        "status": "ALL_TARGETS_ZERO_EXACT_QQ_D_LOCALIZED_MEMBERSHIP",
+        "exact_QQ_pivots": 1,
+        "seconds": 0.00311938,
+        "target_rows": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "rational_bezout",
+      "report": {
+        "status": "ALL_TARGETS_ZERO_EXACT_QQ_D_LOCALIZED_MEMBERSHIP",
+        "exact_QQ_pivots": 1,
+        "seconds": 0.00103229,
+        "target_rows": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "nonprimitive_coefficients",
+      "report": {
+        "status": "ALL_TARGETS_ZERO_EXACT_QQ_D_LOCALIZED_MEMBERSHIP",
+        "exact_QQ_pivots": 1,
+        "seconds": 0.00132161,
+        "target_rows": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "forbidden_common_factor",
+      "report": {
+        "status": "NO_D_UNIT_PIVOT_OR_UNIT_ROW_GCD_TARGETS_REMAIN_UNPROVED",
+        "exact_QQ_pivots": 0,
+        "seconds": 0.0258266,
+        "target_rows": [
+          1
+        ]
+      }
+    }
+  ]
+}

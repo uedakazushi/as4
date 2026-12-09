@@ -1,0 +1,132 @@
+{
+  "status": "PASS_FIXED_FLAT_SIX_POLYNOMIAL_KTILDE_NECESSARY_ALL_CLOSED_BASE_GENERIC21_AND_BOTH_CURVES126",
+  "generic_actual_D": "7962624*k^11*tau^2 - 31850496*k^11*tau - 15925248*k^10*tau^3 + 55738368*k^10*tau^2 + 31850496*k^10*tau + 7962624*k^9*tau^4 - 15925248*k^9*tau^3 - 143327232*k^9*tau^2 + 318504960*k^9*tau - 7962624*k^8*tau^4 + 79626240*k^8*tau^3 + 15925248*k^8*tau^2 - 828112896*k^8*tau - 47775744*k^7*tau^3 + 63700992*k^7*tau^2 + 509607936*k^7*tau - 47775744*k^6*tau^3 + 63700992*k^6*tau^2 + 509607936*k^6*tau - 7962624*k^5*tau^4 + 79626240*k^5*tau^3 + 15925248*k^5*tau^2 - 828112896*k^5*tau + 7962624*k^4*tau^4 - 15925248*k^4*tau^3 - 143327232*k^4*tau^2 + 318504960*k^4*tau - 15925248*k^3*tau^3 + 55738368*k^3*tau^2 + 31850496*k^3*tau + 7962624*k^2*tau^2 - 31850496*k^2*tau",
+  "generic_actual_D_allowed_factors": [
+    {
+      "factor": "k",
+      "power": 2
+    },
+    {
+      "factor": "tau",
+      "power": 1
+    },
+    {
+      "factor": "k - 1",
+      "power": 2
+    },
+    {
+      "factor": "k + 1",
+      "power": 1
+    },
+    {
+      "factor": "tau - 4",
+      "power": 1
+    },
+    {
+      "factor": "k^2 - k*tau - 2*k + 1",
+      "power": 1
+    },
+    {
+      "factor": "k^4 - k^3*tau + 2*k^3 - 6*k^2 - k*tau + 2*k + 1",
+      "power": 1
+    }
+  ],
+  "generic_remaining_factor_constant": "7962624",
+  "generic_qhat0_nonzero_unit": "k^2*tau",
+  "generic_P_qhat_zero": true,
+  "curves": [
+    {
+      "curve": "F1",
+      "A_coefficients": [
+        "0",
+        "1"
+      ],
+      "B_coefficients": [
+        "1",
+        "-2",
+        "1"
+      ],
+      "A_B_coprime_exactly": true,
+      "actual_three_D_degrees": [
+        84,
+        84,
+        170
+      ],
+      "actual_D_gcd_coefficients": [
+        "1",
+        "-2",
+        "1"
+      ],
+      "remaining_bad_degree": 0,
+      "base_unit_stripping_rounds": 1,
+      "source_normalizer_checks": [
+        {
+          "builder": "6554",
+          "all_source_and_target_QQ_k_A_normalizations_recorded": true,
+          "matrix_sha256": "24ec1310ae6ff0503fc411ce2873d28c076f15e8751c9b05604f1c51da1c5ad3"
+        },
+        {
+          "builder": "6561",
+          "all_source_and_target_QQ_k_A_normalizations_recorded": true,
+          "matrix_sha256": "08d65bd8ee1ed30ed30498506b626dcbe0b275a4ec50120f291117513d54b213"
+        },
+        {
+          "builder": "6570",
+          "all_source_and_target_QQ_k_A_normalizations_recorded": true,
+          "matrix_sha256": "f4edd76395ea13d1d8d62da670a81682187752546c0bfdaf6f19f12f88bb78ab"
+        }
+      ]
+    },
+    {
+      "curve": "F2",
+      "A_coefficients": [
+        "0",
+        "1",
+        "0",
+        "1"
+      ],
+      "B_coefficients": [
+        "1",
+        "2",
+        "-6",
+        "2",
+        "1"
+      ],
+      "A_B_coprime_exactly": true,
+      "actual_three_D_degrees": [
+        149,
+        149,
+        258
+      ],
+      "actual_D_gcd_coefficients": [
+        "1",
+        "1",
+        "-2",
+        "-2",
+        "1",
+        "1"
+      ],
+      "remaining_bad_degree": 0,
+      "base_unit_stripping_rounds": 1,
+      "source_normalizer_checks": [
+        {
+          "builder": "6554",
+          "all_source_and_target_QQ_k_A_normalizations_recorded": true,
+          "matrix_sha256": "7478bb96cebf1430ea4d8ed384723e415b72c36bbcee7e598171bfa46ebe0b3d"
+        },
+        {
+          "builder": "6561",
+          "all_source_and_target_QQ_k_A_normalizations_recorded": true,
+          "matrix_sha256": "cf37e57f8837db8c53bfe9638693e4af727356b4bd2d6b723c7519db855c4ec3"
+        },
+        {
+          "builder": "6570",
+          "all_source_and_target_QQ_k_A_normalizations_recorded": true,
+          "matrix_sha256": "84e98df30a25a1c4e87e4e25c4c08a0f134d7c04c8b3964a33b779438a60b0ca"
+        }
+      ]
+    }
+  ],
+  "scope": "Polynomial Ktilde necessity in the fixed explicit flat-six image with k*tau*(k^2-1)*(tau-4)unit, including k=-1/2. Original candidate flat-six containment is a separate assumption. Fresh all-source binding and real negatives are separate verified stages.",
+  "seconds": 0.05978487301035784
+}

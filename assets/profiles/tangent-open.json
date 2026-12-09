@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "description": "接線開曲線のfiltration障害とb=2の低次数Hilbert必要条件の小検算。外部データ0件。開曲線のAS正則性を証明するprofileではない。",
+  "assets": [],
+  "commands": [
+    "python3 code/verify_semisimple_direct345_tangent_filtration_obstruction.py",
+    "python3 code/probe_semisimple_direct345_tangent_hilbert.py --point 2 --degrees 3 4 5"
+  ]
+}

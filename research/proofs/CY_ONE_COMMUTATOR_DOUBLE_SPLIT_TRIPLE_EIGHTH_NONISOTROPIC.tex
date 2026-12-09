@@ -1,0 +1,78 @@
+\clearpage
+\section{三交差支持の非分解八分の一体積における全分類}
+\label{sec:cy-one-commutator-double-split-triple-eighth-nonisotropic}
+三交差支持の$\gamma=1/8$では、一般の外側比は分解交換子を強制する。
+非分解の場合は一つの例外比に集中するが、その枝はPBWで全て正則となる。
+
+\begin{theorem}\label{thm:cy-double-split-triple-eighth-nonisotropic-complete}
+(TC1)の$\gamma=1/8$、$st+h\ne0$における全AS正則代数は、
+次の一パラメータ族である。$\sigma=i/8$とし、$v\in\Bbbk$の全域で
+\[
+\begin{gathered}
+ \gamma=1/8,\quad x_9=\sigma,\quad x_{10}=x_{11}=1,
+ \quad x_{12}=1/64,\quad x_{13}=0,\quad x_{14}=-\sigma,\\
+ x_0=v,\quad x_1=x_2=-64\sigma,\quad x_3=-\sigma,\quad
+ x_4=-\sigma/64,\quad x_5=x_6=x_7=x_8=0.
+\end{gathered}
+\tag{TN1}
+\]
+全てKoszul、四次元AS正則、CYであり、所要のHilbert級数を持つ。
+族内の同型条件は$v'=v$であり、全次数付き自己同型群は$\mathbb G_m$である。
+\end{theorem}
+
+\begin{proof}
+前命題から$s,t,s-t$は非零なので、$r=t/s$は$0,1$と異なる。
+(TC2)により
+\[
+ h=-\frac{r}{16(1-r)^2}
+ \tag{TN2}
+\]
+である。まず$r\ne-1$とする。
+(TN2)と$t=rs$, $\gamma=1/8$を全十五式へ代入する。
+$\mathbb Q(r)[x_0,\ldots,x_8,s]$の次数逆辞書式で得られる基底は11本であり、
+\[
+ s^2=\frac1{16(r-1)^2}
+ \tag{TN3}
+\]
+を含む。全Buchberger除算の先頭係数と初期式の分母を監査すると、逆元を取る因子は$r,r-1,r+1$だけである。
+従って基底の構成は$\mathbb Q[r,r^{-1},(r-1)^{-1},(r+1)^{-1}][x_0,\ldots,x_8,s]$上で有効である。
+全入力の基底による剰余も零であり、両イデアルの一致をこの局所環上で確認した。
+よって(TN3)は$r\ne0,1,-1$の全てに成立する。
+(TN2)、(TN3)から$h+st=0$となるので、非分解の場合は$r=-1$に限られる。
+
+$r=-1$では$t=-s$であり、(TC2)は$h=\gamma/8$を与える。
+この代入で全体積を残したGr\"obner基底は18本で、
+\[
+ \gamma=1/8,\qquad
+ (s^2-1/64)(s^2+1/64)^2=0
+ \tag{TN4}
+\]
+を含意する。
+非分解条件は$st+h=1/64-s^2\ne0$なので、$s^2=-1/64$となる。
+これを全式へ加えて消去すると
+\[
+ x_1=x_2=-64s,\quad x_3=-s,\quad x_4=-s/64,
+ \quad x_5=x_6=x_7=x_8=0
+ \tag{TN5}
+\]
+であり、$x_0$は自由である。逆に$s=\pm i/8$と(TN5)は任意の$x_0$で全Schur式を満たす。
+
+$G=\operatorname{diag}(1,-1,1,-1)S$、$N=T_{-64}G$と置くと、
+全トップの等式
+\[
+ (N\otimes N)F(s,v)(N\otimes N)^{\mathsf T}=4096F(-s,-v)
+ \tag{TN6}
+\]
+が成立する。これにより$s=\sigma$へ移して(TN1)を得る。
+固定した$s=\sigma$では、前命題の群成分のうち対角成分しか代表を保たず、
+それは共通スカラーである。従って$v$は厳密な同型不変量であり、自己同型群も記載の通りである。
+
+正則性は全$v$で一様である。順序$a<c<b<d$の六つの二次規則は先頭係数が非零定数で、
+四つの重なりが全て$\mathbb Q(i)[v]$上で解消する。
+同環で双対の次元列は$(1,4,6,4,1,0)$、相補次数の積対の行列式は$2i,-4,2i$である。
+よって全$v$でPBWかつ双対Frobeniusであり、トップの巡回性と合わせて所要のAS正則CY性を得る。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_double\_split\_triple\_eighth\_nonisotropic.py}は、
+一般比での全除算の単元監査、例外比の全基底、二符号の実同型、全パラメータPBWとFrobenius性を検証する。
+三交差の分解可能層は定理\ref{thm:cy-double-split-triple-decomposable-complete}で扱う。

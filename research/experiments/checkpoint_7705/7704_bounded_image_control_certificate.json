@@ -1,0 +1,24 @@
+{
+  "status": "PASS_BOUNDED_SOURCE_COEFFICIENT_MAP_INDEPENDENT_EXACT_TOY",
+  "prime": 1009,
+  "total_output_degree_bound": 3,
+  "variables": 9,
+  "equations": 8,
+  "coefficient_map_rank": 7,
+  "cokernel_dimension": 1,
+  "matrix_raw_sha256": "c610b7ebe073138c46342eeb18a3a82548e39a77d5b1de82c392d96a1f69d841",
+  "target_membership_in_bounded_polynomial_source_span": [
+    true,
+    true,
+    false
+  ],
+  "target6001_multiplied_by_tau_minus2": true,
+  "seconds": 0.000640979,
+  "scope": "Finite-field coefficient-map ranks only. Source coefficient j degree is at most D-degree(Pj). No characteristic-zero membership follows from modular consistency. Exact complete left-kernel identities or exact source witnesses would still be needed.",
+  "negative_controls": [
+    "trailer1",
+    "trailer8",
+    "wrongRAWsha"
+  ],
+  "exact_toy_reason": "First coordinate arbitrary through degree3; second coordinate divisible by x-1, giving rank4+3=7. Targets e1 and (x-2)*(0,x-1) belong. Target e2 fails at x=1."
+}

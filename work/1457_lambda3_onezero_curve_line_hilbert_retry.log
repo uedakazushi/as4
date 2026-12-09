@@ -1,0 +1,9 @@
+CURVE_ODD_SCALE line Z2 -(u**2 + 1)**3/(2*u**3*(u - 1)**4*(u + 1)**2) COEFFS ['u**2*(u - 1)**2*(3*u**2 + 2*u + 1)/(u**2 + 1)**2', 'u**3*(u - 1)**2/(u**2 + 1)', '-u**2*(u - 1)**2*(u**2 - 2*u - 1)/(2*(u**2 + 1)**2)', 'u**2*(u - 1)**3*(u + 1)/(u**2 + 1)**2']
+CURVE_ALL_NECESSARY_EQ_AND_P_INVERSE_PASS line
+NATIVE DEGREE 2 dimension 10 elapsed 0.10593990600318648
+NATIVE DEGREE 3 dimension 20 elapsed 3.035290829007863
+ONEZERO_CURVE_H_A3 line [1, 4, 10, 20]
+NATIVE DEGREE 2 dimension 10 elapsed 0.1058395330037456
+NATIVE DEGREE 3 dimension 20 elapsed 2.9651065680081956
+NATIVE DEGREE 4 dimension 37 elapsed 30.657292852003593
+ONEZERO_CURVE_H_A4 line [1, 4, 10, 20, 37]

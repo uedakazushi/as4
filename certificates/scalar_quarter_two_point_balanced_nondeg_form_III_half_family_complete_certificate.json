@@ -1,0 +1,232 @@
+{
+  "status": "PASS_COMPLETE_EXPLICIT_HALF_FAMILY_ALL_RHO_P_UNIT_KOSZUL_AS4_ISO_AUT",
+  "input_sha256": "399b19eaa5eadcb2955ce82bc1cf345daa8b5f5bb2a8ba0485f31a6fac42f965",
+  "scope": "All rho!=1/4 in the explicit half-family are Koszul AS4; full within-family isomorphism and automorphism classification. Not ambient FormIII exhaustion.",
+  "rho_domain": "4rho-1 !=0",
+  "all_closed_AS_cover": "H(rho)!=0 or H(1/2-rho)!=0, unless Q=0. Exact Bezout gcd DQ/32; remaining rho=(1+-i)/4 covered by constant Qi filtration and reflection.",
+  "fresh_open_original_Pfaffians": 495,
+  "fresh_open_original_cyclic_components": 256,
+  "fresh_open_unit_norms": 202,
+  "special_constant_Qi_unit_norms": 202,
+  "special_filtration": {
+    "dimensions": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "colon_table": {
+      "1": [
+        0,
+        0,
+        2
+      ],
+      "2": [
+        0,
+        1,
+        8
+      ],
+      "35": [
+        31,
+        3,
+        22
+      ],
+      "4": [
+        0,
+        2,
+        1
+      ],
+      "8": [
+        0,
+        3,
+        4
+      ],
+      "15": [
+        21,
+        1,
+        15
+      ],
+      "17": [
+        1,
+        4,
+        17
+      ],
+      "21": [
+        17,
+        2,
+        24
+      ],
+      "22": [
+        29,
+        2,
+        21
+      ],
+      "24": [
+        17,
+        3,
+        35
+      ],
+      "29": [
+        2,
+        5,
+        29
+      ],
+      "31": [
+        4,
+        5,
+        31
+      ]
+    },
+    "ideal_dimensions": {
+      "0": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "2": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "35": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "4": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "8": [
+        0,
+        1,
+        3,
+        3,
+        1
+      ],
+      "15": [
+        0,
+        4,
+        6,
+        4,
+        1
+      ],
+      "17": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "21": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "22": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "24": [
+        0,
+        3,
+        6,
+        4,
+        1
+      ],
+      "29": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ],
+      "31": [
+        0,
+        2,
+        5,
+        4,
+        1
+      ]
+    },
+    "basis_words": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "3": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "4": [
+        2
+      ]
+    },
+    "uniformity": "Allrecordedpivotnormswerecheckedbythecallersunitcriterion"
+  },
+  "actual_generator_relation_identity": "G^tensor2 R(rho)=R(1/2-rho)*MSS,detMSS=1/64; G²=I/2",
+  "full_iso_condition": "rho_prime=rho or rho_prime=1/2-rho (per fixed scalar Nakayama sign)",
+  "complete_invariant": "gamma=(4rho-1)^2 in k*",
+  "graded_automorphism_group": "Gm for every member; reflection has no fixed rho in the domain",
+  "ungraded_isomorphism_existence": "Same criterion by Bell-Zhang, not every map is asserted graded.",
+  "rho0_actual_AS_eight_plane_counterexample": {
+    "P": "-1",
+    "H": "-17",
+    "nonzero_eight_Psi_values": [
+      "-7/4",
+      "-5/4",
+      "-6",
+      "5/8",
+      "1/2",
+      "-1/8",
+      "9/4",
+      "-1/8"
+    ]
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Classification is complete within the displayed rho-family, not the whole half-projection candidate locus.",
+    "No full FormIII or global AS4 exhaustion; generic char0 plane necessity remains open.",
+    "Independent audit and novelty research remain open."
+  ],
+  "seconds": 10.212083644000813
+}

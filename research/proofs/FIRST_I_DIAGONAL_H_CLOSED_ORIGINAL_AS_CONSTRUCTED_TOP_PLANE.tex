@@ -1,0 +1,120 @@
+\section{$6t^2=25$における元ASの構成頂平面への全閉認識}
+\label{sec:first-I-diagonal-H-closed-constructed-top-plane}
+
+\begin{theorem}\label{thm:first-I-diagonal-H-closed-constructed-top-plane}
+標数零の代数閉体上の元の対角第一形式の対象AS代数を取り、主Pfaffianは非零とする。
+$n\notin\{-1,0,3\}$、$u(u^2-1)(u^2+1)\ne0$とし、
+中山符号と内在親比率はともに正$i$、親は二次位置とする。
+$6t^2=25$ならば、元頂テンソルは物理的標識$h$の極を除いた構成頂平面に属する。
+全閉$n,u,h$を含み、$n=1$も除外しない。
+元三一次式も構成族への所属も仮定しない。
+\end{theorem}
+
+前節までの元三一次式の全閉必要性により、元ASは実際の五源へ入る。
+定数行列式$48$の適応位相を$\xi_0,\ldots,\xi_4$とし、最後の二位相を$a,b$と書く。
+前節の$\ell,m$と$a,b$の間には基底単元による列スケールだけがある。
+従って定理の結論は$a=b=0$に等しい。
+
+\subsection{元の必要式を保持した小さい源}
+元の十五個の必要二次式$Q_i$を、十二頂位相への実際の変換から新しく生成した。
+$\mathbb Q(r,s)[y]/(y^2-s)$の両係数を保ち、
+元式から基底単元と、ノルムが基底単元の$ry\pm1$等の共通因子だけを正確に除いた。
+この操作の前後の全係数を再乗算したので、元ASで各$Q_i(y)$は零である。
+一般の閉点でその二成分を無条件に別々に零とする操作は用いない。
+
+同じ五源の実際の行列$C$から、十五本のSchur八次Pfaffian$F_j$と主Pfaffian$P$を新しく生成した。
+対角合同の行因子、位相の列因子、数値係数の分母の全てを記録した。
+除いたパラメータ因子は基底単元だけであり、$F_j=0$と$P\ne0$は元ASで保たれる。
+元必要二次式の生成は$112181$native積、
+共通被覆単元の正確な除算は$3405$積である。
+Pfaffian生成は、パラメータ支持上で単射な形式的整数符号化により$57278$積で完了し、
+係数は最大$67$bitであった。
+固定入力
+\path{research_inputs/first_I_diagonal_after_threeL_original_Q_cover_and_adapted_Pf15_integer_source.json.gz}
+は、これらの最終多項式係数を保持する。
+検証時には元の式から再生成し、固定入力の全係数と照合する。
+
+\subsection{二つの数体成分と正恒等式}
+\[
+ K=\mathbb Q[s]/(s^2-98s+1),\qquad
+             y=\epsilon\frac{s+1}{10},\quad\epsilon=1,-1
+ \tag{HR1}
+\]
+とする。$y^2=s$であり、両$\epsilon$と$K$の両埋込みで、
+$6t^2=25$にある全ての閉被覆点を覆う。
+元二次式に位相二次単項式を掛けた二百二十五源と、十五本の$F_j$を合わせ、
+五位相四次の全七十単項式を係数行に取る。
+
+各$\epsilon$で、異なる二つの源選択から
+\[
+ \begin{split}
+ q_k(r)P a&=\sum_{i,\,|\mu|=2}A_{ki\mu}(r)\xi^\mu Q_i(y)
+                       +\sum_j B_{kj}(r)F_j,\\
+ q_k(r)P b&=\sum_{i,\,|\mu|=2}C_{ki\mu}(r)\xi^\mu Q_i(y)
+                       +\sum_j D_{kj}(r)F_j,\qquad k=1,2
+ \end{split}
+ \tag{HR2}
+\]
+を得た。全重みは$K[r]$上の多項式であり、$\deg q_1=106$、$\deg q_2=196$である。
+発見には有限体の二つの埋込みと有理補間を用いたが、
+証拠は数値有理数の分母だけを払った整数多項式の完全再乗算である。
+全七十位相・全$r$係数・$K$の\emph{両係数}を二標的とも確認した。
+積数は各符号で$12350,12742$、最高$r$次数は$120,210$であり、
+四つの表示の最大係数は$775,1043,782,1053$bitである。
+重みは固定入力の接頭辞
+\path{research_inputs/first_I_diagonal_after_threeL_H_recognition_}
+に続く\path{eps1_forward_integer_weights.json.gz}、
+\path{eps1_reverse_integer_weights.json.gz}、および\path{eps-1}の対応する二ファイルに保存する。
+
+$q_1,q_2$から、実際の基底単元$r,r^2s-1,r^2s+3$の約数だけを正確に除く。
+各除数が元の単元を割ることも全係数で確認する。
+残余の共通因子は正確に
+\[
+          G=(r-1)(r+s-98)=(r-1)(r-s^{-1})
+ \tag{HR3}
+\]
+である。両残余の$G$による除算と商の再乗算を厳密に行い、
+次数を保つ良い有限体還元で、その商二本の実際のBezout係数の全積和が一となることを確認した。
+従って標数零のresultantは非零であり、商二本に他の共通根はない。
+(HR2)により、$r=1,s^{-1}$以外の全閉$r$で$a=b=0$が従う。
+$r^2s+1$はこの認識の証明では単元として除いていない。
+その零点$n=1$も(HR2)--(HR3)で覆われる。
+
+\subsection{残る二点と実際の非零対合}
+定数$48$座標変換を$\xi=Hw$と書く。
+Pfaffian計算の位相列内容$s$を戻すと、元の非零対合の位相$z_6$は
+\[
+ z_6=\frac{r^2s-1}{s}\sum_{j=0}^4(H^{-1})_{4j}\xi_j
+             =\frac{r^2s-1}{s}\,\beta_*.
+ \tag{HR4}
+\]
+従って元ASで$\beta_*\ne0$である。
+$\beta_*$は記録した逆行列の第四添字の行による一次式である。
+
+$r=1$と$r=s^{-1}$に元必要式と(HR4)を直接戻した。
+各符号と各点で、位相三次倍の$Q_i$と位相一次倍の$F_j$から
+\[
+ \beta_*Pa=\sum U_{i\mu}\xi^\mu Q_i(y)+\sum V_{j\nu}\xi^\nu F_j,
+ \qquad
+ \beta_*Pb=\sum U'_{i\mu}\xi^\mu Q_i(y)+\sum V'_{j\nu}\xi^\nu F_j
+ \tag{HR5}
+\]
+を得た。ここで$|\mu|=3,|\nu|=1$、重みは$K$の定数である。
+実際の$228$次有理数係数系から重みを求めた後、
+五位相五次の全$126$単項式と両体係数で(HR5)を再乗算した。
+各ケースの体スカラー三積計数は$124938$、最大係数は順に$778,767,742,772$bitである。
+$P\beta_*\ne0$から、これらの点でも$a=b=0$となる。
+(HR1)の両符号・両埋込みを独立に確認したので、定理の全閉結論を得る。
+
+\subsection{固定検証と次の認識命題}
+固定検証器は
+\path{code/verify_first_I_diagonal_H_closed_original_AS_constructed_plane_recognition.py}、
+証明書は
+\path{certificates/first_I_diagonal_H_closed_original_AS_constructed_top_plane_recognition.json.gz}である。
+各行列二百万成分、各native段百万積・四万bit・十万項、
+各段百二十秒・全六百秒・二GiBを保った。
+大きい二変数所属と数体多項式所属の百二十秒停止はWIPに保持し、成功とはしない。
+
+次に必要なのは、この頂平面内で元ASが極を除いた二つの構成conicも満たすことの証明である。
+これは本定理の結論には含めない。
+他のスカラー係数における頂平面認識、一次親、他比率、構成外$P=0$、他形式と全AS4も未完である。

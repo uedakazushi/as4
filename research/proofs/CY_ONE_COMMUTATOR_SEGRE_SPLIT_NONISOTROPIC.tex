@@ -1,0 +1,187 @@
+\clearpage
+\section{二直線追加Segre型の非全等方枝}\label{sec:cy-one-commutator-segre-split-nonisotropic}
+残る$k\ne0$, $\gamma\ne1/8$の枝を分類する。
+\begin{theorem}\label{thm:cy-segre-split-nonisotropic-complete}
+この枝の全正則代数は、次の量子部分族、二つの族$C_r,D_\rho$、一つの孤立型$E$で尽くされる。
+それぞれの区分の間に同型はない。
+
+量子部分族$Q_{p,q}$では
+\[
+ pq\ne0,\quad p\ne q,\quad p,q\ne\pm1/4,\qquad
+ k=p-q,\quad \gamma=1/8-2pq
+\]
+とし、関係を
+\begin{align*}
+ ba&=-\frac{k+2\gamma}{k-2\gamma}ab,&
+ ca&=-\frac{1+4q}{1-4q}ac,&
+ da&=-\frac{1-4p}{1+4p}ad,\\
+ cb&=-\frac{1-4q}{1+4q}bc,&
+ db&=-\frac{1+4p}{1-4p}bd,& dc&=cd
+\end{align*}
+で与える。同型条件は
+\[
+ (p,q)\sim(q,p)\sim(-p,-q)\sim(-q,-p)
+\]
+である。この表示は既存の量子族の一部分であり、別の同型類として重複計上しない。
+
+$C_r$は$r\in k^*\setminus\{1,-1\}$について
+\[
+ ba=-ab,\quad ca=rac,\quad cb=r^{-1}bc,\quad
+ da=-r^{-1}ad,\quad db=-rbd,\quad dc=cd+ab
+\]
+とする。全同型条件は$r'\in\{r,-r,r^{-1},-r^{-1}\}$である。
+
+$D_\rho$は$\rho\in k^*\setminus\{1,-1\}$について
+\[
+ ba=\rho^{-2}ab,\quad ca=\rho ac,\quad cb=\rho^{-1}bc,\quad
+ da=\rho ad+ac,\quad db=\rho^{-1}bd-\rho^{-2}bc,\quad dc=cd
+\]
+とする。全同型条件は$\rho'=\rho$または$\rho^{-1}$である。
+
+$E$は$D_i$の最後の関係だけを$dc=cd+ab$へ置き換えたものである。
+$i^2=-1$の二つの選択は同型を与える。
+全表示がPBW、AS正則かつCYである。
+\end{theorem}
+
+\paragraph{行列方程式の全解}
+$\delta=(1/8-\gamma)/2\ne0$とする。
+(T4)から$H$は可逆で、$HJ_4H^{\mathsf T}=\delta J_4$も成立する。
+二つの式の差は
+\[
+ 2k\operatorname{diag}\left(
+ \begin{pmatrix}x_0&x_1\\x_1&x_2\end{pmatrix},
+ -\begin{pmatrix}x_4&x_7\\x_7&x_8\end{pmatrix}\right)=0
+\]
+となる。従って
+\[
+ H=\begin{pmatrix}0&M\\M&0\end{pmatrix},\qquad
+ M=\begin{pmatrix}x_3&x_5+k\\x_5&x_6\end{pmatrix},\qquad
+ \det M=-\delta
+\]
+である。
+$M=S+(k/2)J_2$、$S$対称、$J_2=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$と書く。
+第二ブロックの作用は$M\mapsto QMQ^{\mathsf T}/\det Q$である。
+第一ブロックの交換は$M$全体の符号を変える。
+従って対称二次形式$S$の全合同型から
+\[
+ M=\begin{pmatrix}0&p\\q&0\end{pmatrix},\quad
+ p=h+k/2,\ q=h-k/2,
+ \qquad\text{または}\qquad
+ M=\begin{pmatrix}1&k/2\\-k/2&0\end{pmatrix}
+\tag{N1}
+\]
+に尽きる。最初の型は$S=0$も含み、後者は$S$が非零階数1の型である。
+最初の型では$\gamma=1/8-2pq$、後者では$\gamma=1/8+k^2/2$となる。
+
+最初の型の全残余式は
+\begin{align*}
+ (16q^2-1)x_{10}&=(16q^2-1)x_{12}=0,\\
+ (16p^2-1)x_{11}&=(16p^2-1)x_{13}=0,\\
+ 4(x_{10}x_{13}-x_{11}x_{12})&=2\gamma x_9/k.
+\end{align*}
+従って非共鳴$p,q\ne\pm1/4$では交差四係数が零で、$\gamma x_9=0$となる。
+後者の型では、交差四係数に関する線形残余行列の行列式が
+\[
+ \frac{(2k-1)^4(2k+1)^4}{4096k^4}
+\]
+となる。よって$k\ne\pm1/2$では、やはり交差四係数が零で$\gamma x_9=0$となる。
+
+\paragraph{全共鳴境界の排除}
+最初の型のパラメータ交換と同時符号反転により、単一共鳴は$p=1/4$, $q\ne\pm1/4$へ移せる。
+このとき$x_{10}=x_{12}=x_9=0$であり、実際の関係空間は
+\[
+ ab,\qquad bd,\qquad da
+\]
+を含む。補題\ref{lem:actual-relation-directed-cycle}により大域次元は無限となる。
+
+二重共鳴は$p=1/4,q=-1/4$に帰着する。
+四つの交差係数を全て自由に残すと
+\[
+ x_9=4(x_{10}x_{13}-x_{11}x_{12})
+\]
+である。
+後者の型の共鳴は$k=1/2$へ帰着し、残余式は
+$x_{11}=x_{13}=x_9=0$で、$x_{10},x_{12}$が自由である。
+(T6)の一様な関係基底を使い、次数3の$48\times64$行列をそれぞれ
+\[
+ \mathbb Q(x_{10},x_{11},x_{12},x_{13}),\qquad
+ \mathbb Q(x_{10},x_{12})
+\]
+上で厳密行簡約すると、どちらも階数42となる。
+行列の成分は自由係数の多項式なので、全特殊化で$\dim A_3\ge22>20$である。
+従って両共鳴も全係数で排除される。全ピボットと使用体を証明書に保存した。
+
+\paragraph{非共鳴枝の標準化と全同型}
+(N1)の最初の型で$x_9=0$なら量子表示$Q_{p,q}$となる。
+第二ブロック交換と第一ブロック交換は、それぞれ
+$(p,q)\mapsto(-q,-p)$、$(p,q)\mapsto(-p,-q)$を与える。
+これらが全パラメータ同型である。
+
+$\gamma=0$, $x_9\ne0$なら、残るスカラー作用で$x_9=1$とできる。
+最初の型では
+\[
+ p=\frac{r-1}{4(r+1)},\qquad q=\frac{r+1}{4(r-1)},\qquad
+ k=\frac r{1-r^2}
+\]
+とし、$a$を$2/k$倍すると$C_r$となる。
+上記の全パラメータ作用は$r\mapsto-r$と$r\mapsto r^{-1}$を生成する。
+
+(N1)の後者で$x_9=0$なら
+\[
+ \rho=\frac{2k-1}{2k+1},\qquad
+ c_{\rm new}=\frac8{(1+2k)^2}c
+\]
+により$D_\rho$を得る。
+$k\mapsto-k$だけが残り、これは$\rho\mapsto\rho^{-1}$となる。
+$\gamma=0$, $x_9\ne0$では$k=\pm i/2$であり、符号を同一視して$k=i/2$, $x_9=1$とできる。
+生成元を$(a,b,c,d)\mapsto(-16a,b,-4ic,d)$へ変えると$E$となる。
+
+行列$S$の階数・半単純型と、$x_9$の零・非零は内在的である。
+従って記載した区分の間に同型はない。
+$C_r$のパラメータ対称性は、生成元の$a,b$交換と$d$の符号反転、
+および$c,d$交換と$b$の符号反転でも直接確認できる。
+$D_\rho\cong D_{\rho^{-1}}$は、$a,b$交換と$c\mapsto-\rho^{-2}c$で実現する。
+これらの変換は全関係空間の一致として検証した。
+
+\paragraph{全正則値と全自己同型}
+全表示で$a<b<c<d$の四つの重なりが恒等的に解消する。
+元のトップの最初の平坦化の小行列式は、最初の型では
+\[
+ \frac{(4p-1)(4p+1)^3(4q-1)^3(4q+1)}{4096},
+\]
+後者では$(2k-1)^2(2k+1)^6/4096$である。
+これらは全許容値で非零で、$x_9$に依存しない。
+中間階数6と合わせて双対Frobenius性が従い、全型がAS正則かつCYとなる。
+
+以下の行列は、定理に記した生成元での全自己同型を与える。
+$u,v,t,w$は必要な対角成分が非零となる範囲で取り、上三角の非対角成分は任意とする。
+\[
+\begin{array}{c|l}
+ Q_{p,q},\ p+q\ne0&\text{任意の可逆対角行列}\\
+ Q_{p,q},\ p+q=0&\operatorname{diag}(u,v,Q),\quad Q\in\operatorname{GL}_2\\
+ C_r,\ r^2\ne-1&\operatorname{diag}(u,v,t,w),\quad uv=tw\\
+ C_r,\ r^2=-1&\operatorname{diag}(u,v,Q),\quad \det Q=uv\\
+ D_\rho&\operatorname{diag}\left(u,v,\begin{pmatrix}t&w\\0&t\end{pmatrix}\right)\\
+ E&\operatorname{diag}\left(u,t^2/u,\begin{pmatrix}t&w\\0&t\end{pmatrix}\right)
+\end{array}
+\]
+実際、$k\ne0$は第一ブロック交換を禁止する。
+最初の型の非零半単純$S$では$Q$が対角、$S=0$では任意の$Q$となる。
+後者の型では$Q$は対角成分が等しい上三角行列である。
+$x_9\ne0$の場合だけ、追加係数保存により行列式の等式が課される。
+これで全安定化群を尽くす。特に$C_r$の$r^2=-1$での増大も含まれる。
+
+\begin{corollary}\label{cor:cy-segre-split-full-projection-complete}
+$U_0=\langle ac,ad,bc,bd\rangle$, $U=U_0+kab$の全正則対象は、
+定理\ref{thm:cy-segre-split-internal-complete}、
+定理\ref{thm:cy-segre-split-isotropic-complete}、本節により、全特殊値・全同型・全自己同型を含めて分類された。
+十六の階数4射影候補のうち、未解決は十三候補となる。
+\end{corollary}
+\begin{proof}
+実交換子の$cd$成分の零・非零、続いて$\gamma=1/8$の零・非零を全て尽くした。
+これらの区分は追加二直線を保つ全同型で保存され、各節の表示の重複はない。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_segre\_split\_nonisotropic.py}は、
+行列帰着、全残余、全境界、全生成元変換、全PBW重なり、非零小行列式、全自己同型と増大点を検証する。
+他の射影、階数5の層、独立監査、新規性調査、全体分類は未完了である。

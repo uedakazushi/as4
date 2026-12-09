@@ -1,0 +1,168 @@
+\section{曲率零Jordan211の平方型と一次型}\label{sec:quadruple211-cy-rankone}
+前節の$q=b^2+\kappa a^2$と$q=ab$を全て分類する。
+共通のHamiltonian座標を
+\[
+\begin{split}
+ H={}&a^2(D_1b+D_2c)+a\left(\tfrac U2b^2+Bbc+\tfrac V2c^2\right)\\
+    &+\tfrac C3b^3+Eb^2c+Fbc^2+\tfrac T3c^3
+\end{split}
+\]
+とする。$a^3$係数は不要である。
+ベクトル空間$W$に対して$\Pi(W)=\{0\}\sqcup\mathbb P(W)$と書く。
+これは$W$のベクトルを非零スカラー倍で同一視した集合であり、零ベクトルも別に保持する。
+
+\begin{theorem}\label{thm:quadruple211-cy-square-orbits}
+$q=b^2+\kappa a^2$の全導分は
+\[
+ \delta=(q,-\kappa ab,-\kappa ac)+(0,\partial_cH,-\partial_bH)
+\]
+である。全正規形は次の互いに素な場合で尽くされ、$\kappa$は常に不変である。
+
+\textup{(S3)} $T=1,F=V=0$とし、$D_1,D_2,U,B,C,E$を自由とする。
+全同一視は$t^4=1$による
+\[
+ (D_1,C)\mapsto t^{-1}(D_1,C),\quad
+ (D_2,E)\mapsto t^{-2}(D_2,E),\quad U\mapsto t^{-3}U,\quad B\mapsto B
+\]
+である。
+
+\textup{(S2b)} $T=0,F=1,E=B=0$とし、$V,D_2,D_1,U,C$を自由とする。
+全同一視は$(V,D_2,U)$の同時符号反転だけである。
+
+\textup{(S2a)} $T=F=0,V=1,B=D_2=0$とし、$D_1,U,C,E$を自由とする。
+全同一視は$(D_1,C,E)$の同時符号反転だけである。
+
+\textup{(S1)} $T=F=V=0$とする。
+$d=D_2$、$W=(D_1,U,C)^{\mathsf T}$と置き、
+\[
+ M_\kappa(d,B,E)=\begin{pmatrix}d&B+2\kappa\\2B&2E\\3E&1\end{pmatrix}
+\]
+を定める。各$(\kappa,d,B,E)$の上の全同型類は
+\[
+ \Pi\bigl(k^3/\operatorname{im}M_\kappa(d,B,E)\bigr)
+\]
+であり、$W$の像を用いる。
+これら全体に課す追加の同一視は
+\[
+ (d,B,E,[W])\longmapsto(-d,B,-E,[\operatorname{diag}(1,-1,1)W])
+\]
+だけである。
+$M_\kappa$のrankは、
+\[
+ B=3E^2,\qquad d=3E(B+2\kappa)
+\]
+の場合に1、それ以外は2である。
+従って各fiberは、それぞれ一点と$\mathbb P^1$の非交和、または二点である。
+この表示には未分類の群軌道は残っていない。
+
+全自己同型は前節の一般行列で
+\[
+ b\mapsto\eta b,\quad c\mapsto ya+hb+tc,\qquad\eta^2=1,\quad t\ne0
+\]
+とし、
+\[
+ H'=\frac{H(a,\eta b,ya+hb+tc)+\eta y(2\kappa a^2b+b^3/3)}{\eta t}
+ \equiv H\pmod{k a^3}
+\]
+を満たすもの全てである。$\rho,p,v_1,v_2$は自由である。
+\end{theorem}
+
+\begin{theorem}\label{thm:quadruple211-cy-linear-orbits}
+$q=ab$の全導分は
+\[
+ \delta=(ab,-b^2/2,0)+(0,\partial_cH,-\partial_bH)
+\]
+である。全正規形は次の通りである。
+
+\textup{(L3)} $T=1,F=V=0$、$D_1,D_2,U,B,C,E$自由。
+全同一視は$(D_1,U,C)$の同時符号反転だけである。
+
+\textup{(L2b)} $T=0,F=1,E=B=0$、$V,D_2,D_1,U,C$自由。追加の同一視はない。
+
+\textup{(L2a)} $T=F=0,V=1,B=D_2=0$、$D_1,U,C,E$自由。追加の同一視はない。
+
+\textup{(L1)} $T=F=V=0$とし、$d=D_2,W=(D_1,U,C)^{\mathsf T}$と置く。
+各$(d,B,E)$の上の全同型類は
+\[
+ \Pi\bigl(k^3/\operatorname{im}N(d,B,E)\bigr),\qquad
+ N(d,B,E)=\begin{pmatrix}d&B\\2B&2E+1\\3E-1/2&0\end{pmatrix}
+\]
+であり、追加の同一視はない。
+$N$のrankは
+\[
+ E=1/6,\ d=3B^2/2,\qquad\text{または}\qquad E=-1/2,\ B=0
+\]
+の場合に1、それ以外は2である。
+従ってfiberは一点と$\mathbb P^1$の非交和、または二点である。
+
+全自己同型は前節の一般行列で
+\[
+ b\mapsto b,\quad c\mapsto ya+hb+tc,\quad t\ne0
+\]
+とし、
+\[
+ H'=\frac{H(a,b,ya+hb+tc)+yab^2/2-hb^3/6}{t}
+ \equiv H\pmod{k a^3}
+\]
+を満たすもの全てである。$\rho,p,v_1,v_2$は自由である。
+\end{theorem}
+
+\begin{proof}[二定理の証明]
+各基準導分の発散は零である。
+任意の導分からこれを引くと$a$方向成分が零であり、$(b,c)$方向で発散零なので、一意な$H$を持つ。
+$q$の全affine安定化群を解くと、各定理で表示した$b,c$の変換を得る。
+前節の導分共役式に代入して積分すると、各定理の$H'$の式となる。
+この式は全係数で厳密に検証した。
+$a^3$項は導分に作用しないため、全自己同型の条件も表示した通りである。
+
+まず$T\ne0$を扱う。$\eta=1$として
+$h=-F/T,y=-V/(2T)$を選ぶと、$F'=V'=0$となる。
+$t^2T=1$により$T'=1$とできる。
+平方型では残余条件は$h=y=0,t^2=\eta$なので$t^4=1$となり、表示した四乗根作用を得る。
+一次型では$\eta=1$だけが許されるので$t=\pm1$となり、三係数の同時符号反転だけが残る。
+これでS3,L3を得る。
+
+次に$T=0,F\ne0$なら$t$で$F=1$へ移せる。
+この切断上で$h=-E/2,y=-B/2+VE/4$を選ぶと$E'=B'=0$となる。
+平方型では残る$\eta=-1$が$V,D_2,U$を符号反転し、一次型では恒等変換だけが残る。
+これでS2b,L2bを得る。
+$T=F=0,V\ne0$なら$t$で$V=1$へ移し、$h=-B,y=-D_2$で$B=D_2=0$へ移せる。
+平方型では残余条件$t=\eta$から$D_1,C,E$の同時符号反転を得る。
+一次型では再び恒等変換だけが残る。
+これでS2a,L2aを得る。
+
+最後に$T=F=V=0$とする。
+平方型の$\eta=1$の全作用は
+\[
+ (d,B,E)'=(d,B,E),\qquad
+ W'=\frac{W+M_\kappa(d,B,E)(h,y)^{\mathsf T}}t
+\]
+である。従ってまず行列の像による平行移動で商を取り、その後に共通スカラー倍で商を取ればよい。
+これが$\Pi(k^3/\operatorname{im}M_\kappa)$である。
+零ベクトルを射影空間へ吸収せず、別の一点として保持する。
+残る$\eta=-1$の作用は定理の符号変換となり、
+\[
+ M_\kappa(-d,B,-E)=
+ \operatorname{diag}(1,-1,1)M_\kappa(d,B,E)\operatorname{diag}(-1,1)
+\]
+なので商空間の間に正しく作用する。
+行列の最後の成分が1なのでrankは0にはならない。
+下二行のminorと第一・第三行のminorから、rank1の必要条件は
+$B=3E^2,d=3E(B+2\kappa)$である。
+これらを残るminorへ代入すると零となるため、条件は十分でもある。
+
+一次型でも全作用は
+\[
+ (d,B,E)'=(d,B,E),\qquad W'=\frac{W+N(d,B,E)(h,y)^{\mathsf T}}t
+\]
+となる。従って同じ線形商と射影化を得るが、追加の符号作用はない。
+下二行のminorは$-(2E+1)(3E-1/2)$である。
+$E=1/6$では残るminorが$d=3B^2/2$を与え、
+$E=-1/2$では$B=0$を与える。
+両条件を同時に零にする$E$はないのでrankは常に1以上であり、全rank下降を使い尽くした。
+
+各$\Pi$の元は、表示した$3\times2$行列の通常の行消去で具体的な代表を取れる。
+同じbaseパラメータでの同型判定は、二つの$W$が商ベクトル空間で同じ零元または同じ一次元部分空間を表すかどうかだけである。
+従って線形代数と有限同一視で全同型条件が決まり、未解決の軌道問題を別名で残していない。
+全最高次境界を尽くし、各型の全安定化群を使用したので、表示した分類は必要十分である。
+\end{proof}

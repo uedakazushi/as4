@@ -1,0 +1,591 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; regularity invokes established Smith-Stafford theorem; novelty unsearched",
+  "scope": "Only the invariant stratum with all twelve shared-vertex mixed coefficients zero and all six diagonal mixed coefficients nonzero. This does not cover the whole1111 projection.",
+  "parameter_domain": "lam*t*(-lam + t)*(lam + 1)*(-lam + t - 1) != 0",
+  "normal_coefficients": {
+    "x1": "0",
+    "x3": "0",
+    "x4": "0",
+    "x6": "0",
+    "x7": "0",
+    "x10": "0",
+    "x12": "0",
+    "x13": "0",
+    "x16": "0",
+    "x17": "0",
+    "x18": "0",
+    "x19": "0",
+    "x8": "0",
+    "x11": "0",
+    "x15": "0",
+    "x0": "1",
+    "x2": "1",
+    "x5": "1",
+    "x20": "t/16",
+    "x14": "lam*(lam - t + 1)/16",
+    "x9": "(lam + 1)*(lam - t)/16",
+    "g": "t/8"
+  },
+  "Sklyanin": {
+    "u": [
+      "-1/4",
+      "-lam/4",
+      "lam/4 + 1/4"
+    ],
+    "v": [
+      "-t/4",
+      "lam/4 - t/4 + 1/4",
+      "lam/4 - t/4"
+    ],
+    "parameters": [
+      "1/t",
+      "lam/(-lam + t - 1)",
+      "(-lam - 1)/(-lam + t)"
+    ],
+    "relation_space_change_determinant": "lam*(lam + 1)",
+    "bad_loci_excluded_by_saturation": [
+      [
+        "1 + 1/t",
+        "lam/(-lam + t - 1) - 1"
+      ],
+      [
+        "lam/(-lam + t - 1) + 1",
+        "(-lam - 1)/(-lam + t) - 1"
+      ],
+      [
+        "-1 + 1/t",
+        "(-lam - 1)/(-lam + t) + 1"
+      ]
+    ],
+    "source": "Smith-Stafford1992, Theorem0.3, equations(0.2.1)-(0.2.2), and section5.4; original page260 inspected."
+  },
+  "full_isomorphisms": [
+    {
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scale": "1",
+      "lambda_prime": "lam",
+      "t_prime": "t",
+      "permuted_diagonal": [
+        "1",
+        "1",
+        "1",
+        "lam**2/16 - lam*t/16 + lam/16 - t/16",
+        "lam**2/16 - lam*t/16 + lam/16",
+        "t/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scale": "1",
+      "lambda_prime": "-lam - 1",
+      "t_prime": "-t",
+      "permuted_diagonal": [
+        "1",
+        "1",
+        "1",
+        "lam**2/16 - lam*t/16 + lam/16",
+        "lam**2/16 - lam*t/16 + lam/16 - t/16",
+        "-t/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scale": "lam",
+      "lambda_prime": "1/lam",
+      "t_prime": "(lam - t + 1)/lam",
+      "permuted_diagonal": [
+        "1/lam",
+        "1/lam",
+        "1/lam",
+        "(-lam**2 + lam*t - lam + t)/(16*lam)",
+        "t/(16*lam)",
+        "lam/16 - t/16 + 1/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scale": "-lam - 1",
+      "lambda_prime": "-1/(lam + 1)",
+      "t_prime": "(lam - t)/(lam + 1)",
+      "permuted_diagonal": [
+        "-1/(lam + 1)",
+        "-1/(lam + 1)",
+        "-1/(lam + 1)",
+        "(lam**2 - lam*t + lam)/(16*lam + 16)",
+        "t/(16*lam + 16)",
+        "-lam/16 + t/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scale": "lam",
+      "lambda_prime": "(-lam - 1)/lam",
+      "t_prime": "(-lam + t - 1)/lam",
+      "permuted_diagonal": [
+        "1/lam",
+        "1/lam",
+        "1/lam",
+        "t/(16*lam)",
+        "(-lam**2 + lam*t - lam + t)/(16*lam)",
+        "-lam/16 + t/16 - 1/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scale": "-lam - 1",
+      "lambda_prime": "-lam/(lam + 1)",
+      "t_prime": "(-lam + t)/(lam + 1)",
+      "permuted_diagonal": [
+        "-1/(lam + 1)",
+        "-1/(lam + 1)",
+        "-1/(lam + 1)",
+        "t/(16*lam + 16)",
+        "(lam**2 - lam*t + lam)/(16*lam + 16)",
+        "lam/16 - t/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "scale": "1",
+      "lambda_prime": "-lam - 1",
+      "t_prime": "-t",
+      "permuted_diagonal": [
+        "-1",
+        "lam**2/16 - lam*t/16 + lam/16 - t/16",
+        "lam**2/16 - lam*t/16 + lam/16",
+        "1",
+        "1",
+        "t/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "scale": "1",
+      "lambda_prime": "lam",
+      "t_prime": "t",
+      "permuted_diagonal": [
+        "-1",
+        "lam**2/16 - lam*t/16 + lam/16",
+        "lam**2/16 - lam*t/16 + lam/16 - t/16",
+        "1",
+        "1",
+        "-t/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "scale": "lam",
+      "lambda_prime": "(-lam - 1)/lam",
+      "t_prime": "(-lam + t - 1)/lam",
+      "permuted_diagonal": [
+        "-1/lam",
+        "(-lam**2 + lam*t - lam + t)/(16*lam)",
+        "t/(16*lam)",
+        "1/lam",
+        "1/lam",
+        "lam/16 - t/16 + 1/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "scale": "-lam - 1",
+      "lambda_prime": "-lam/(lam + 1)",
+      "t_prime": "(-lam + t)/(lam + 1)",
+      "permuted_diagonal": [
+        "1/(lam + 1)",
+        "(lam**2 - lam*t + lam)/(16*lam + 16)",
+        "t/(16*lam + 16)",
+        "-1/(lam + 1)",
+        "-1/(lam + 1)",
+        "-lam/16 + t/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "scale": "lam",
+      "lambda_prime": "1/lam",
+      "t_prime": "(lam - t + 1)/lam",
+      "permuted_diagonal": [
+        "-1/lam",
+        "t/(16*lam)",
+        "(-lam**2 + lam*t - lam + t)/(16*lam)",
+        "1/lam",
+        "1/lam",
+        "-lam/16 + t/16 - 1/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "scale": "-lam - 1",
+      "lambda_prime": "-1/(lam + 1)",
+      "t_prime": "(lam - t)/(lam + 1)",
+      "permuted_diagonal": [
+        "1/(lam + 1)",
+        "t/(16*lam + 16)",
+        "(lam**2 - lam*t + lam)/(16*lam + 16)",
+        "-1/(lam + 1)",
+        "-1/(lam + 1)",
+        "lam/16 - t/16"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "scale": "-lam - 1",
+      "lambda_prime": "-1/(lam + 1)",
+      "t_prime": "(lam - t)/(lam + 1)",
+      "permuted_diagonal": [
+        "-lam/16 + t/16",
+        "1/(lam + 1)",
+        "(-lam**2 + lam*t - lam)/(16*lam + 16)",
+        "1/(lam + 1)",
+        "-t/(16*lam + 16)",
+        "-1/(lam + 1)"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "scale": "lam",
+      "lambda_prime": "1/lam",
+      "t_prime": "(lam - t + 1)/lam",
+      "permuted_diagonal": [
+        "lam/16 - t/16 + 1/16",
+        "-1/lam",
+        "(lam**2 - lam*t + lam - t)/(16*lam)",
+        "-1/lam",
+        "-t/(16*lam)",
+        "1/lam"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "scale": "-lam - 1",
+      "lambda_prime": "-lam/(lam + 1)",
+      "t_prime": "(-lam + t)/(lam + 1)",
+      "permuted_diagonal": [
+        "lam/16 - t/16",
+        "1/(lam + 1)",
+        "-t/(16*lam + 16)",
+        "1/(lam + 1)",
+        "(-lam**2 + lam*t - lam)/(16*lam + 16)",
+        "-1/(lam + 1)"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "scale": "lam",
+      "lambda_prime": "(-lam - 1)/lam",
+      "t_prime": "(-lam + t - 1)/lam",
+      "permuted_diagonal": [
+        "-lam/16 + t/16 - 1/16",
+        "-1/lam",
+        "-t/(16*lam)",
+        "-1/lam",
+        "(lam**2 - lam*t + lam - t)/(16*lam)",
+        "1/lam"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "scale": "1",
+      "lambda_prime": "lam",
+      "t_prime": "t",
+      "permuted_diagonal": [
+        "t/16",
+        "-1",
+        "-lam**2/16 + lam*t/16 - lam/16 + t/16",
+        "-1",
+        "-lam**2/16 + lam*t/16 - lam/16",
+        "1"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "scale": "1",
+      "lambda_prime": "-lam - 1",
+      "t_prime": "-t",
+      "permuted_diagonal": [
+        "-t/16",
+        "-1",
+        "-lam**2/16 + lam*t/16 - lam/16",
+        "-1",
+        "-lam**2/16 + lam*t/16 - lam/16 + t/16",
+        "1"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scale": "-lam - 1",
+      "lambda_prime": "-lam/(lam + 1)",
+      "t_prime": "(-lam + t)/(lam + 1)",
+      "permuted_diagonal": [
+        "-lam/16 + t/16",
+        "(-lam**2 + lam*t - lam)/(16*lam + 16)",
+        "1/(lam + 1)",
+        "-t/(16*lam + 16)",
+        "1/(lam + 1)",
+        "1/(lam + 1)"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "scale": "lam",
+      "lambda_prime": "(-lam - 1)/lam",
+      "t_prime": "(-lam + t - 1)/lam",
+      "permuted_diagonal": [
+        "lam/16 - t/16 + 1/16",
+        "(lam**2 - lam*t + lam - t)/(16*lam)",
+        "-1/lam",
+        "-t/(16*lam)",
+        "-1/lam",
+        "-1/lam"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "scale": "-lam - 1",
+      "lambda_prime": "-1/(lam + 1)",
+      "t_prime": "(lam - t)/(lam + 1)",
+      "permuted_diagonal": [
+        "lam/16 - t/16",
+        "-t/(16*lam + 16)",
+        "1/(lam + 1)",
+        "(-lam**2 + lam*t - lam)/(16*lam + 16)",
+        "1/(lam + 1)",
+        "1/(lam + 1)"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "scale": "lam",
+      "lambda_prime": "1/lam",
+      "t_prime": "(lam - t + 1)/lam",
+      "permuted_diagonal": [
+        "-lam/16 + t/16 - 1/16",
+        "-t/(16*lam)",
+        "-1/lam",
+        "(lam**2 - lam*t + lam - t)/(16*lam)",
+        "-1/lam",
+        "-1/lam"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "scale": "1",
+      "lambda_prime": "-lam - 1",
+      "t_prime": "-t",
+      "permuted_diagonal": [
+        "t/16",
+        "-lam**2/16 + lam*t/16 - lam/16 + t/16",
+        "-1",
+        "-lam**2/16 + lam*t/16 - lam/16",
+        "-1",
+        "-1"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    },
+    {
+      "permutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "scale": "1",
+      "lambda_prime": "lam",
+      "t_prime": "t",
+      "permuted_diagonal": [
+        "-t/16",
+        "-lam**2/16 + lam*t/16 - lam/16",
+        "-1",
+        "-lam**2/16 + lam*t/16 - lam/16 + t/16",
+        "-1",
+        "-1"
+      ],
+      "normalizing_diagonal": "diag(1,d2*d3/b0,d2,d3), d2^2=b0*b2,d3^2=b0*b1; exactly four choices"
+    }
+  ],
+  "parameter_orbits": [
+    {
+      "lambda_prime": "lam",
+      "t_prime": "t",
+      "number_of_source_permutations": 4
+    },
+    {
+      "lambda_prime": "-lam - 1",
+      "t_prime": "-t",
+      "number_of_source_permutations": 4
+    },
+    {
+      "lambda_prime": "1/lam",
+      "t_prime": "(lam - t + 1)/lam",
+      "number_of_source_permutations": 4
+    },
+    {
+      "lambda_prime": "-1/(lam + 1)",
+      "t_prime": "(lam - t)/(lam + 1)",
+      "number_of_source_permutations": 4
+    },
+    {
+      "lambda_prime": "(-lam - 1)/lam",
+      "t_prime": "(-lam + t - 1)/lam",
+      "number_of_source_permutations": 4
+    },
+    {
+      "lambda_prime": "-lam/(lam + 1)",
+      "t_prime": "(-lam + t)/(lam + 1)",
+      "number_of_source_permutations": 4
+    }
+  ],
+  "automorphisms": {
+    "full_matrix_description": "lambda*diag(1,d2*d3/b0,d2,d3)*P_sigma, for all sigma fixing(lambda,t), with d2^2=b0*b2,d3^2=b0*b1; lambda nonzero",
+    "generic_components": 16,
+    "exceptional_components": 48,
+    "exceptional_equations": [
+      "lambda^2+lambda+1=0",
+      "3*t=2*lambda+1"
+    ],
+    "identity_component": "Gm"
+  },
+  "limitations": [
+    "Other mixed coefficients and zero diagonal entries in1111 remain open.",
+    "CI(2,3),CI(2,4), independent audit, novelty search and global classification remain incomplete."
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "status": "PASS_DISCRIMINANT_PAIR_ORIGINAL_LENGTH8_SIX_KOSZUL_AS_POINTS_FOUR_CLASSES",
+  "scope": "Allclosed t0,xy1,q=x³, q²+34q+1=0: original candidate scheme length8 with6geometricKoszulASpoints (two length2 points andfour simple points); fourclasses/Nak, twoAutGm×C2 andtwoAutGm.",
+  "input_sha256": "4aec5a7b685be1f373b7c9f97fc6139d5e18d705138aecce423bba2f04fb0f4f",
+  "exact_mu3_congruence_and_all_Q_characters": true,
+  "coefficient_field": "QQ[q]/(q²+34q+1)",
+  "original_saturated_affine_candidate_length": 8,
+  "v11_zero_Punit_boundary_empty": true,
+  "independent_QQ_quadratic_field_S_pairs": 276,
+  "independent_original_input_remainders_zero": 32,
+  "standard_monomials": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "unit_negative_control_rejected": true,
+  "old_inventory_specialization": [
+    {
+      "branch": "rational",
+      "only_nonunit_inventory_factor": "n^6 + 6*n^3 + 1",
+      "only_reason": "P_and_coordinates_unit",
+      "all_actual_source_point_and_inverse_norm_factors_unit": true
+    },
+    {
+      "branch": "quadratic",
+      "only_nonunit_inventory_factor": "n^6 + 6*n^3 + 1",
+      "only_reason": "P_and_coordinates_unit",
+      "all_actual_source_point_and_inverse_norm_factors_unit": true
+    }
+  ],
+  "fresh_P_norm_unit_checks": [
+    {
+      "branch": "rational",
+      "original_P_absolute_norm": "(256*n**48 + 4096*n**45 + 30720*n**42 + 143360*n**39 + 465920*n**36 + 1118208*n**33 + 2050048*n**30 + 2928640*n**27 + 3294720*n**24 + 2928640*n**21 + 2050048*n**18 + 1118208*n**15 + 465920*n**12 + 143360*n**9 + 30720*n**6 + 4096*n**3 + 256)/(n**72 + 32*n**69 + 456*n**66 + 3776*n**63 + 19756*n**60 + 65376*n**57 + 121176*n**54 + 38016*n**51 - 368874*n**48 - 769824*n**45 - 192456*n**42 + 1259712*n**39 + 1338444*n**36 - 629856*n**33 - 1417176*n**30 + 531441*n**24)",
+      "unit_on_all_G_roots": true
+    },
+    {
+      "branch": "quadratic",
+      "original_P_absolute_norm": "(256*n**48 - 4096*n**45 + 30720*n**42 - 143360*n**39 + 465920*n**36 - 1118208*n**33 + 2050048*n**30 - 2928640*n**27 + 3294720*n**24 - 2928640*n**21 + 2050048*n**18 - 1118208*n**15 + 465920*n**12 - 143360*n**9 + 30720*n**6 - 4096*n**3 + 256)/(n**60 + 64*n**57 + 1896*n**54 + 34464*n**51 + 429516*n**48 + 3884160*n**45 + 26305400*n**42 + 135740000*n**39 + 537693750*n**36 + 1634600000*n**33 + 3785375000*n**30 + 6577500000*n**27 + 8367187500*n**24 + 7500000000*n**21 + 4453125000*n**18 + 1562500000*n**15 + 244140625*n**12)",
+      "unit_on_all_G_roots": true
+    }
+  ],
+  "four_s_coordinates_pairwise_distinct": true,
+  "geometric_points": 6,
+  "local_lengths": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "finite_free_parent_Koszul_identities_specialize_even_at_F_square_zero": true,
+  "original_full_candidate_exhaustion": true,
+  "classes_per_Nak_sign": 4,
+  "class_automorphism_groups": [
+    "Gm x C2",
+    "Gm x C2",
+    "Gm",
+    "Gm"
+  ],
+  "scheme_reduced": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "full_AS4_classification": false,
+  "seconds": 53.52149483101675
+}

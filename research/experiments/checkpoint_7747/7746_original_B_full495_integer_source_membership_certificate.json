@@ -1,0 +1,31 @@
+{
+  "status": "PASS_FULL_ORIGINAL_B_ROOT_FIXED5_INTEGER_SOURCE_WITNESS_IDENTITIES",
+  "specialization_kappa": 5,
+  "rows": 495,
+  "sources": 1170,
+  "targets": 3,
+  "integer_polynomial_identities": 1485,
+  "actual_target_numerator_plusone_rejections": 3,
+  "actual_input_cells": 225267,
+  "selected_input_cells": 45040,
+  "actual_input_monomials": 605752,
+  "source_products": 130938,
+  "original_root_raw_sha256": "d80e80030ab6e654a71682023eac35ad6f755faee6757e206d8a03461904c543",
+  "original_root_raw_bytes": 11393952,
+  "all_original_input_bytes_hashed_EOF_verified": true,
+  "source_witness_raw_sha256": "ce901cd91c909a831a690856b6618966cafa3d4800588877723f1b025f23789c",
+  "QQ_constant_denominator_LCM_bits": [
+    903,
+    904,
+    902
+  ],
+  "seconds": 0.167661,
+  "scope": "Exact three fresh original PB source memberships at kappa5, conditional only on the already necessary original L frame for interpreting the nine coordinates. Source generation does not assume B. AS exclusion still needs the explicit logical binding to P invertibility and the frozen closed flat-six theorem.",
+  "original_source_binding": "work/7735_fixed_kappa5_original_nine_B_source_binding.json",
+  "independent_QQ_check": "work/7746_original_B_full495_QQ_identity_certificate.json",
+  "independent_integer_controls": "work/7745_B_tau_tau4_integer_control_certificate.json",
+  "target_unit_transport": "work/7746_original_B_full495_witness_transport.json",
+  "source_membership_ring": "QQ[tau,tau^-1,(tau-4)^-1]",
+  "all_full495_coordinates_checked": true,
+  "wall_seconds": 3.352549490024103
+}

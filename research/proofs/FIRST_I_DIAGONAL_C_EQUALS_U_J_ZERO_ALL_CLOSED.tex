@@ -1,0 +1,56 @@
+\subsection{閉親 $C=u$ の閉退化 $u^2-2k-1=0$ の全閉AS排除}
+\label{sec:first-I-Cu-J0-allclosed}
+
+\begin{theorem}\label{thm:first-I-Cu-J0-allclosed}
+第一形式の元の主Pfaffian非零AS候補について、
+$n\ne-1,0,3$、既定の正則な $u$、中山符号 $+i$、
+$\kappa=ik$、$k^2\ne1$、$A=0,D=1,C=u$ とする。
+$J=u^2-2k-1=0$ を満たす元のAS候補は存在しない。
+負の中山符号では $\kappa=-ik$ として同じ結論となる。
+\end{theorem}
+
+\begin{proof}
+$n=1$ は定理\ref{thm:first-I-diagonal-n1-all-intrinsic-ratios} に接合する。
+$J=0$ では $u^2=2k+1$ であり、正則な $u$ から
+$k,2k+1,k+1$ は非零である。また
+\[
+ K=u^2k-k^2-k-1=k^2-1\ne0.
+\]
+従ってここは定理\ref{thm:first-I-Cu-K0-allclosed} の閉 $K$ 排除とは異なる、
+未処理であった $K$ 非零の閉部分である。
+
+同定理で証明した全非零比率の元の親四核と、元十五式への $SF,SG,Sb$ の三単元正表示を使う。
+これらは $K$ の値を制限せず、対合座標 $b$ を自由な最終位相として保つ。
+ASでは実際の対合が非零なので、斉次性から
+$(S,F,G,b)=(s,uf,g,u)$ と正規化できる。
+各行の元の単元分母を払い、$u$ 指数の一様な偶奇を単元で除く。
+$r=u^2$ をまず独立変数として保持し、元の18正二次式を
+$\mathbb Q[n,r,s,f,g,k]$ に新しく引き戻す。
+その後、Horner 形式で $r=2k+1$ を代入する。
+これは $u$ の平方根を選ばず、両根を覆う係数準同型である。
+一行が恒等的に零となり、残る17必要式を $I_j$ とする。
+全変換で除去する内容は基底単元と $k,k\pm1,2k+1$ のみであり、
+特に $k^2+1$ を単元としない。
+
+固定された正表示係数により、$\mathbb Q(k)[n,s,f,g]$ 上で
+\[
+ \sum_{j=1}^{17}a_jI_j=1
+\]
+が成立する。全係数をネイティブ有理多項式積で検証した。
+共通分母の既定単元以外の因子は、厳密に $3k+7$ と41次多項式 $F_{41}(k)$ だけである。
+両因子の全係数と正表示は固定入力
+\path{research_inputs/first_I_diagonal_C_equals_u_J_zero_allclosed_positive_weights.json.gz}
+に明示する。
+$\mathbb Q[\alpha]/(3\alpha+7)$ と
+$\mathbb Q[\alpha]/(F_{41}(\alpha))$ 上で、元の同じ17式から作った別の正表示の標的も一となる。
+その全 $n,s,f,g,\alpha$ 係数を新しく掛け戻して確認する。
+係数代数での恒等式なので全42根・全埋込みを覆い、有限点の観察を証拠としない。
+一般値と分母の全閉値で必要式の同時消滅は不可能となる。
+$n=1$ と共役を接合して結論を得る。
+\end{proof}
+
+検証器は
+\path{code/verify_first_I_diagonal_C_equals_u_J_zero_all_closed_AS_exclusion.py}
+である。元の全比率四核・十五式・三単元枠は直前の固定証明書と全hashを保持する証明済み依存とし、
+独立変数 $r$ の18式、閉 $J$ の17式、三つの単位正表示を新しく再生する。
+$C=u$ に残るAS候補は $KJ\ne0$ の部分だけとなるが、その排除と全AS4はまだ主張しない。

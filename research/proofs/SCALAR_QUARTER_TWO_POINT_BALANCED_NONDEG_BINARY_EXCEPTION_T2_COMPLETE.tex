@@ -1,0 +1,138 @@
+\section{余分な非正則候補が現れる閉値 $t^2=2$ の完全分類}
+\label{sec:quarter-balanced-binary-exception-T2-complete}
+一般値の必要二次式に現れた因子 $T-2$ は、単にその証明の分母として消去できない。
+この閉値では、実際に余分な非退化巡回候補が二つ現れる。
+\begin{theorem}
+$Q=b^2+c^2+tbc$、$t^2=2$ の固定した非退化二進射影について、
+各スカラー中山符号の下で $D=3v_1+2v_8=1$ と規格化した階数六の候補は十四点ある。
+そのうち十二点は四次元AS正則かつHilbert級数 $(1-u)^{-4}$ であり、
+残る二点は四次元成分の次元が $37$ なのでこの分類対象に属さない。
+AS正則な全同型類は二つで、不変量は $(T,Y)=(2,2i)$ と $(2,-2i)$、
+各々の全次数付き自己同型群は $\mathbf G_m$ である。
+\end{theorem}
+\begin{proof}
+$t=\sqrt2$ とする。$\mathcal A=(v_0,v_4,v_7,v_{11})$、
+$\mathcal D=(v_3,v_5,v_6,v_{10})$ と書き、残る四座標について
+\[
+ D=3v_1+2v_8,\qquad e=-v_1+2v_8,\qquad
+ \lambda=v_2,\qquad\mu=v_9
+\]
+と置く。以下では主Pfaffian $P\ne0$ の開集合を扱う。
+
+\subsection*{この閉値専用の必要二次式と全ての枝}
+元のPfaffianを用いる四本の恒等式 $Pq_j=\sum h_{j,I}\operatorname{Pf}_I$
+を環 $\mathbf Q[t,v_0,\ldots,v_{11}]/(t^2-2)$ で直接検証する。
+係数 $h_{j,I}$ は $v_k$ と $tv_k$ の有理係数線形結合であり、
+$T-2$ を掛けていない。
+四本を可逆な定数線形変換で書き直すと
+\[
+\begin{aligned}
+ R&=25D^2+75e^2+34\lambda^2+64\lambda\mu+760\mu^2,\\
+ F&=25D^2-8\lambda^2+82\lambda\mu-20\mu^2,\\
+ G&=25tD\lambda-22\lambda^2+88\lambda\mu+120\mu^2,\\
+ H&=50tD\mu-\lambda^2-46\lambda\mu+160\mu^2
+\end{aligned}
+\tag{QBGx1}
+\]
+が全て零となる。$D=0$ なら
+$F-8H=50\mu(9\lambda-26\mu)$、
+$G-22H=100\mu(11\lambda-34\mu)$ である。
+二つの係数行列式は $-20\ne0$ なので、$\mu\ne0$ は不可能である。
+従って $\mu=0$、続いて $H=0$ から $\lambda=0$、$R=0$ から $e=0$ となる。
+これは既証の全パラメータ $B$ 零境界排除に反する。よって $D=1$ としてよい。
+
+$f'=(F-8H)/25$、$g'=(G-22H)/25$ と置くと
+\[
+ g'-2f'=(\lambda-4\mu-tD)(tD+8\mu).
+ \tag{QBGx2}
+\]
+第一の枝 $\lambda=4\mu+t$ では
+\[
+ 20\mu^2+2t\mu+1=0,\qquad 5e^2+1+12t\mu=0.
+ \tag{QBGx3}
+\]
+実際、前者は $f'=0$、後者は $R-78(20\mu^2+2t\mu+1)=0$ から従う。
+$\eta=\pm it$ と書けば
+\[
+ \mu=-\frac{t+3\eta}{20},\qquad
+ e=r,\quad r^2=\frac{1+9t\eta}{25}=\frac{1\pm18i}{25}
+ \tag{QBGx4}
+\]
+となり、$B$ 座標は相異なる四点である。
+第二の枝 $t+8\mu=0$ では $f'=0$ と $R=0$ により
+\[
+ \mu=-t/8,\qquad\lambda=3t/4,\qquad e^2=-1
+ \tag{QBGx5}
+\]
+となり、相異なる二点を得る。両枝は交わらない。
+
+\subsection*{追加二点の持ち上げは非AS候補二つのみ}
+(QBGx5) の $e=i$ の下で、残る八座標を全て未知数として元のPfaffianを再構成する。
+数体 $K=\mathbf Q(i,\sqrt2)$ 上で、各 $j\in\mathcal A\cup\mathcal D$ に対して
+\[
+ P v_j=\sum_I c_{j,I}\operatorname{Pf}_I,\qquad c_{j,I}\in K
+ \tag{QBGx6}
+\]
+を全単項式の係数比較で検証する。従って全ての八座標は零である。
+$i\mapsto-i$ の共役で他方にも同じ結論を得る。
+よって追加候補は、$r=\pm i$ として
+\[
+ (v_1,v_2,v_8,v_9)=\left(\frac{1-r}{4},\frac{3t}{4},
+ \frac{1+3r}{8},-\frac{t}{8}\right),\qquad
+ \mathcal A=\mathcal D=0
+ \tag{QBGx7}
+\]
+の二点のみである。
+各点で元の十五境界Pfaffianの消滅、$P\ne0$、
+全二百五十六係数のスカラー巡回恒等式を確認する。
+元の二次関係空間の像から直接Macaulay行列を作り、
+$K$ の四次元正則表現で有理数行列に展開して階数を厳密に計算すると
+\[
+ (\dim A_0,\ldots,\dim A_4)=(1,4,10,20,37).
+ \tag{QBGx8}
+\]
+従って両候補は必要なHilbert級数を持たず排除される。
+
+\subsection*{従来の四点の上の十二候補は全てAS正則}
+(QBGx4) の各 $\eta$ について、$K[r]/(r^2-(1\pm18i)/25)$ を用いる。
+この二次式は $K$ 上既約である。
+実際、$\mathbf Q(i)$ における $(1\pm18i)/25$ とその半分のノルムは
+それぞれ $13/25$ と $13/100$ で、有理数の平方ではない。
+一般係数表から $F_j,G_j,f$ をこの数体へ代入する。
+元の七十二Pfaffian組合せと三つの必要 $\mathcal A$ 恒等式は、
+\[
+ (T-4)K_0=-8546\ne0
+ \tag{QBGx9}
+\]
+を乗数としてこの閉値でも成立する。
+$1,\eta,r,\eta r$ の全四成分を保って検証し、
+全 $J$ 作用から $\mathcal D$ 線形式も得る。
+二変数の厳密汎関数と固定行列の階数九により、残りは
+$ZW=1$、$Z^3=f\ne0$ で尽くされる。
+各 $\eta$ に二つの $r$ と三つの $Z$、計六点、全体で十二点である。
+
+補助消滅点の係数も全てこの数体に特殊化し、さらに補助二次代数を添える。
+元の点行列で四つの消滅関係と階数三を検証し、
+収縮階数 $(1,4,6,4,1)$、十一行の全イデアル・全colon写像を厳密に再構成する。
+各 $\eta$ につき百九十七個のピボットノルムについて、
+補助二次拡大、$r$ の二次拡大の順にノルムを取り、全て非零であることを確認する。
+従って各共役成分で有限Koszul旗が成立する。
+また三次代数 $Z^3=f$ の中で元の十二座標を構成し、
+元の十五境界Pfaffian、三次代数での $P$ の可逆性と、
+$\widetilde W=Z^2G(1/Z)^{\otimes4}W(v)$ の全二百五十六係数を検証する。
+これにより各 $Z$ の根も含めた実際の候補に旗が対応する。
+補題\ref{lem:scalar-cyclic-apolar-koszul-recognition}から十二点全てがAS正則である。
+
+非零 $t$ の全正規化群をスカラーで割った $S_3$ は、各 $\mu$ の六点に自由かつ推移的に作用する。
+二つの $\mu$ は不変で異なるので、AS同型類は二つである。
+二次双対の四次直線からテンソル直線を復元すると、
+全次数付き自己同型群は $\mathbf G_m$ となる。
+$t$ の符号反転は $Y=t\eta$ を保ち、二つの値は $\pm2i$ である。
+通常の同型の存在には既述のBell--Zhangを用いる。
+\end{proof}
+
+再現コードは \texttt{code/} 内の\par\noindent
+{\small\texttt{verify\_scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_exception\_T2\_complete.py}}、\par\noindent
+元の全恒等式の係数は \texttt{research\_inputs/} 内の\par\noindent
+{\small\texttt{scalar\_quarter\_two\_point\_balanced\_nondeg\_binary\_exception\_T2\_witnesses.json.gz}} に保存する。
+他の閉例外値、一般の $xa^2+yac$ 補正、他の層と全体の網羅性、独立監査は未完了である。

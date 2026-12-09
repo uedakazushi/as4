@@ -1,0 +1,54 @@
+{
+  "full_action": [
+    "A**2*(B*C*t0 + B*t1*v - C*t3*u)",
+    "A**2*B*D*t1",
+    "A*B*C*(B*t2 - t5*u - t6*u)",
+    "A**2*C*D*t3",
+    "A*B*C*(C*t4 + t5*v + t6*v)",
+    "A*B*C*D*t5",
+    "A*B*C*D*t6"
+  ],
+  "swap": [
+    "-t0",
+    "t3",
+    "-t4",
+    "t1",
+    "-t2",
+    "t5 + 2*t6",
+    "-t6"
+  ],
+  "charts": [
+    {
+      "case": "radical_nonzero",
+      "substitution": "{t2: 0, t4: 0, t6: 1 - t5}",
+      "pf8": [
+        "t0*t1",
+        "t0*t3",
+        "t0*t5**2 - 2*t0*t5 + 2*t0",
+        "t1*t3",
+        "t1*t5 - 2*t1",
+        "t3*t5"
+      ]
+    },
+    {
+      "case": "both",
+      "substitution": "{t2: -1, t4: 1, t6: -t5}",
+      "pf8": [
+        "t0*t5**2",
+        "t1**2 - t3**2",
+        "t1*t5 + t3*t5",
+        "t3*t5**2"
+      ]
+    },
+    {
+      "case": "one",
+      "substitution": "{t2: -1, t4: 0, t6: -t5}",
+      "pf8": [
+        "t0*t5**2",
+        "t1*t5**2",
+        "t3**2",
+        "t3*t5"
+      ]
+    }
+  ]
+}

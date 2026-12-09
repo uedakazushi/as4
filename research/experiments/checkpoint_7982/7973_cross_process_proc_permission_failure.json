@@ -1,0 +1,5 @@
+{
+  "status": "DIRECT_OTHER_PROCESS_PROC_FD_READ_PERMISSION_DENIED_NO_DATA_LOST",
+  "old_pid": 137426,
+  "remedy": "Use ordinary SCM_RIGHTS IPC to inherit the intentionally shared immutable cache FD; no ptrace or security setting changes."
+}

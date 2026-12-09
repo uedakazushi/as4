@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "ALL scalar +/-i,c0 split projections U=aT directsumW,dimT=dimW=3,whose projectivebase consists of exactly two reducedpoints.",
+  "conclusion": "Every regular algebra is in the already complete nodal familyN_p,p!=0,1. Fullisomorphismspprime=p or1-p andAutGm\u00b2xC3/S3atp1/2 applywithoutfixednodalnetassumption.",
+  "no_linear_syzygy_lemma": "ForWwithone reducedplanebasepoint,a linearsyzygy hascoefficientspanrank1/2/3. Rank1contradictsindependentquadrics;rank2givesq1=l2L,q2=-l1L,sobasecontainsCI(L,q3)length2orline;rank3allq=l cross M*l. Atleasttwo eigenlinesgives>=2pointsorpositivebase;onlyone eigenlineforcesJ3whoseeigenschemeisk[c]/c\u00b3,length3. Thusallcasesimpossible.",
+  "rank_three_syzygy_map_rank": 8,
+  "degree_three_multiplication_rank": 10,
+  "Jordan_three_local_basis_length": 3,
+  "rank_six_argument": "Earlier split proof uses ONLY injectivityTtensorW->Sym\u00b3T untilsmoothHesseform. It forcespureTquartictop0,rectangularrank3,cyclicFwithcommutativegradientbasisW,andK0. No emptybaseassumptionusedinthispart.",
+  "cubic_normal_form_argument": "One reducedgradientbasepointP impliesF=dQ2(b,c)+F3 withnonsingularbinaryQ2. PutQ2=3bc,translate d toremovemixedbinarycubics. Remainingalpha b\u00b3+beta c\u00b3+3bcd hasalpha beta nonzeroelseextra singularpoint. Nonzerocuberootscalinggivesnodeb\u00b3+c\u00b3+3bcd,soUisnodalprojection.",
+  "certificate_dependencies": {
+    "certificates/scalar_quarter_onepoint_split_complete_certificate.json": "53d0843159998276d5b22ca02d374c427f1c8f04aaf5b0ec6b681b39983e5e74",
+    "certificates/scalar_quarter_nodal_split_complete_certificate.json": "ba42a8a495096fccb9e1b566337ce0ae3af2c8d47302aaeb8641f2f9e9519cc1"
+  },
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Splitting of an arbitrary two-reduced-point projection remains unproved;non-split two-point,one-point/fatdouble/empty/globalclassificationandindependentauditremainopen."
+  ]
+}

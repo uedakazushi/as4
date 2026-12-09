@@ -1,0 +1,46 @@
+\subsection{一般 $(s,r)$ 上の二つの境界二重点}
+\label{subsec:firstI-general-qplus-parent-two-sites-jets}
+$F=K(s,r)$ とし、第234版の元十五行九列行列を
+$M\in\operatorname{Mat}_{15,9}(F[n,\ell])$ とする。
+その任意の九行小行列式 $D$ の多項式商
+$Q=D/(\ell^2J^2)$ は既証である。
+
+\begin{lemma}
+平面 $\mathbb A^2_F$ の二点
+\[
+ A=\big((r^2+r+1)/r,0\big),\qquad
+ B=\big((s^2+sr+r^2)/(sr),-(s-r)(s-r^2)/(sr)\big)
+\]
+において、すべての $Q$ はそれぞれの極大イデアルの二乗に属する。
+\end{lemma}
+\begin{proof}
+固定器は元の全係数を読み、\(K\) の関係式で還元しながら
+$F$ 上の行消去を行う。各行を点の共通分母の冪で一様に払う。
+$M(A)$ の階数は三である。核の六元を基底に延長して列を取り替えると、
+各小行列式において六列は極大イデアル $\mathfrak m_A$ に成分をもつので
+$D\in\mathfrak m_A^6$ である。$J(A)=0$、$\partial_\ell J(A)\ne0$ なので、
+$\ell^2J^2$ の位数は四である。
+
+$B$ では $d=s(r+1),\ v=r(1-s^2)$ とおく。列番号を零から数えると、
+固定器は
+\[
+ V_1=(0,0,0,v,0,0,d,0,0)^t,\qquad
+ V_2=(0,0,0,0,v^2,0,0,vd,d^2)^t
+\]
+について $M(B)V_i=0$ を全行で確認する。列 $0,1,2,3,4,5,7$ の階数は七であり、
+この七列に四列 $(\partial_jM)(B)V_i$、$j\in\{n,\ell\}$、$i\in\{1,2\}$ を加えても
+階数は七である。従って $M(B)W_{ij}=-(\partial_j M)(B)V_i$ をみたす
+定数列 $W_{ij}\in F^9$ がある。
+$\delta_j=j-j(B)$ と書き、
+$V_i+\delta_nW_{in}+\delta_\ell W_{i\ell}$ を残り二列の新基底とする。
+点 $B$ で元の七つの標準基底列との行列式は符号を除いて $d^3\ne0$ なので、
+これは局所環上の列変換である。この二列の $M$ による像は
+$\mathfrak m_B^2$ に成分をもつから、どの $D$ も
+$\mathfrak m_B^4$ に属する。ここでは $\ell(B)\ne0$、$J(B)=0$、
+$\partial_\ell J(B)\ne0$ であるため $\ell^2J^2$ の位数は二である。
+
+両点とも二変数正則局所環の随伴次数環が整域であるから、積の位数は加法的である。
+二点でそれぞれ上の境界因子を引くと、商の位数は二以上である。
+\end{proof}
+固定器は \path{code/verify_first_I_qplus_parent_two_sites_jets.py}、
+証明書は \path{certificates/first_I_qplus_parent_two_sites_jets.json.gz} である。

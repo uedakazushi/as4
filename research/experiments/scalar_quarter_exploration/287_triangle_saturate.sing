@@ -1,0 +1,9 @@
+LIB "elim.lib";
+< "work/286_triangle_data.sing";
+print("START_TRIANGLE_H0_SAT");
+list L=sat(I,ideal(H[1]));
+ideal J=L[1];
+print("TRIANGLE_H0_SAT_DONE");print(size(J));print(dim(J));print(L[2]);
+write("work/287_triangle_saturated.txt",J);
+print(J);
+quit;

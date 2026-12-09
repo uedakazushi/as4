@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/6467_k2_closed_K_quadric_identities.py", line 59, in <module>
+    A=fmpq_mat([[co(p,r)for p in ps[:rank]]for r in ms]);B=fmpq_mat([[co(p,r)for p in ps[rank:]]for r in ms]);X=A.solve(B);assert fmpq_mat([[co(p,r)for p in ps[:rank]]for r in rs])*X==fmpq_mat([[co(p,r)for p in ps[rank:]]for r in rs])
+                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

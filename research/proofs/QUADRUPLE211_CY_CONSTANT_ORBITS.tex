@@ -1,0 +1,178 @@
+\section{最後の定数二次式型と四重非半単純層の完結}\label{sec:quadruple211-cy-constant}
+最後に$q=\delta(a)=\kappa a^2$を全て分類する。
+以下で$X=(b,c)^{\mathsf T}$とし、
+\[
+ G=Cb^3+3Eb^2c+3Fbc^2+Tc^3,\qquad
+ Q=\begin{pmatrix}U&B\\B&V\end{pmatrix},\qquad D=\binom{D_1}{D_2}
+\]
+を用いる。Hamiltonianと導分は
+\[
+ H=\tfrac13G+\tfrac a2X^{\mathsf T}QX+a^2D^{\mathsf T}X,\qquad
+ \delta=(\kappa a^2,-\kappa ab,-\kappa ac)+(0,\partial_cH,-\partial_bH)
+\]
+である。二次形式を表す際には$X^{\mathsf T}QX$も$Q$と略記する。
+
+\begin{theorem}\label{thm:quadruple211-cy-constant}
+$q=\kappa a^2$の全同型類は次の互いに素な正規形で尽くされる。
+$\kappa$は全ての場合で不変である。
+
+\textup{(A)} $G=b^3+c^3,Q=2Bbc$とし、$(B,D_1,D_2)\in k^3$を自由とする。
+全同一視は次の六元群$S_3$の作用である。
+\[
+ (B,D_1,D_2)\mapsto(B,\omega D_1,\omega^2D_2),\quad\omega^3=1;
+ \qquad(B,D_1,D_2)\mapsto(-B,D_2,D_1).
+\]
+
+\textup{(B)} $G=3b^2c,Q=Vc^2$とする。
+全正規形は
+\[
+ (V,D_1)=(1,P),\ P\in k;\qquad (V,D_1)=(0,1);\qquad (V,D_1)=(0,0)
+\]
+であり、$D_2$は常に自由である。追加の同一視はない。
+
+\textup{(C)} $G=b^3$とする。
+まず$Q=c^2,D=(d,0)^{\mathsf T},d\in k$が一つの部分を与える。
+残りは$Q=2Bbc$であり、
+\[
+ \alpha=B+2\kappa,\qquad\beta=B(B-2\kappa)
+\]
+と置くと、全正規形は
+\[
+\begin{array}{c|c}
+ \text{条件}&D\\\hline
+ \alpha\ne0,\ \beta\ne0&(0,0)^{\mathsf T}\\
+ \alpha\ne0,\ \beta=0&(0,\varepsilon)^{\mathsf T}\\
+ \alpha=0,\ \kappa\ne0&(\varepsilon,0)^{\mathsf T}\\
+ \kappa=B=0&(0,1)^{\mathsf T}\text{ または }(\varepsilon,0)^{\mathsf T}
+\end{array}
+\]
+である。ここで$\varepsilon\in\{0,1\}$であり、$B$は各行の条件の下で不変となる。
+この部分にも追加の同一視はない。
+
+\textup{(D)} $G=0$とする。全正規形は
+\[
+\begin{array}{c|c|c}
+ \text{条件}&Q&D\\\hline
+ B\ne0,\ B^2\ne4\kappa^2&2Bbc&0\quad(B\sim-B)\\
+ \kappa\ne0&4\kappa bc&(0,\varepsilon)^{\mathsf T}\\
+ \kappa\ne0&b^2&0\\
+ \kappa=0&b^2&(0,\varepsilon)^{\mathsf T}\\
+ \kappa\ne0&0&0\\
+ \kappa=0&0&0\text{ または }(1,0)^{\mathsf T}
+\end{array}
+\]
+である。第一行の符号以外に同一視はない。
+全代表は存在する。
+
+全自己同型を全境界で同時に記述するには、$L\in\mathrm{GL}_2,w=(x,y)^{\mathsf T}$、
+$J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$を用いる。
+前々節の一般行列のうち
+\begin{align*}
+ G(X)&=G(L^{\mathsf T}X)/\det L,\\
+ Q&=L\left(Q+\tfrac13\operatorname{Hess}G(w)\right)L^{\mathsf T}/\det L,\\
+ D&=L\left(D+Qw+\tfrac13\nabla G(w)+2\kappa Jw\right)/\det L
+\end{align*}
+を満たすもの全てが全自己同型群である。
+$\rho\ne0,p,v_1,v_2$は自由である。
+\end{theorem}
+
+\begin{proof}
+基準導分を引けば、$(b,c)$方向の発散零ベクトル場となるので、全導分が表示した$H$で尽くされる。
+$q=\kappa a^2$は$a$を固定する全affine群で保たれる。
+導分共役式を代入すると、$(G,Q,D)$の全作用は定理の三式の右辺となる。
+特に$D$への$2\kappa Jw$という追加項を保持する必要がある。
+この三式を全affine生成変換で厳密に検証した。
+全自己同型は同じ作用の固定条件となる。
+
+最高次の$G$は、行列式でねじった二変数三次式の作用で動く。
+三単根、二重根と単根、三重根、零の全場合を
+\[
+ b^3+c^3,\qquad3b^2c,\qquad b^3,\qquad0
+\]
+へ移せる。射影根を移した後、スカラー行列$rI$は$G$を$r$倍するので係数も規格化できる。
+
+$G=b^3+c^3$では$w$で$Q$の二つの平方項を消し、$Q=2Bbc$へ移す。
+三次式の混合係数の消滅と$\det L\ne0$から、$L$は対角または反対角に限られる。
+対角では$L=\operatorname{diag}(\omega,\omega^2),\omega^3=1$、
+反対角ではそれと$\left(\begin{smallmatrix}0&-1\\-1&0\end{smallmatrix}\right)$の積である。
+これらが全六元群を与える。
+平方項を零に保つ$w$は零なので、残る$B,D_1,D_2$への作用はAの通りである。
+
+$G=3b^2c$では$w$で$U=B=0$へ移せる。
+全最高次安定化群は$L=\operatorname{diag}(1,t)$であり、この切断上で$w=0$となる。
+従って$(V,D_1,D_2)\mapsto(tV,D_1/t,D_2)$だけが残る。
+$V\ne0$、$V=0,D_1\ne0$、両者零に分けるとBを得る。
+
+$G=b^3$ではまず$U=0$へ移せる。
+全最高次安定化群は
+\[
+ L=\begin{pmatrix}r&rj\\0&r^2\end{pmatrix},\qquad r\ne0
+\]
+である。$U=0$を保つには$x=-jB-j^2V/2$が必要十分であり、
+\[
+ V'=rV,\qquad B'=B+jV
+\]
+となる。
+$V\ne0$なら$r=1/V,j=-B/V$で$V=1,B=0$へ移せる。
+この切断を保つ残余変換は$r=1,j=x=0$で、
+\[
+ (D_1,D_2)\mapsto(D_1+2\kappa y,D_2+y)
+\]
+となる。$D_2=0$へ移した後の$D_1$は自由かつ不変である。
+これがCの最初の部分である。
+
+$V=0$では$B$は不変であり、$x=-jB$となる。
+全下位作用は
+\[
+ D_2'=\frac{D_2-\beta j}{r},\qquad
+ D_1'=\frac{D_1+\alpha y+jD_2+2\kappa Bj^2}{r^2}
+\]
+である。
+$\alpha\beta\ne0$なら$j$で$D_2$、$y$で$D_1$を消せる。
+$\alpha\ne0,\beta=0$なら$y$で$D_1$を消し、$r$で$D_2=0$または1へ移せる。
+$\alpha=0,\kappa\ne0$なら$B=-2\kappa,\beta=8\kappa^2$であり、
+$j=D_2/\beta$により$D_2'=0$、
+\[
+ D_1'=\bigl(D_1+D_2^2/(2\beta)\bigr)/r^2
+\]
+となる。従って$D_1=0$または1へ移せる。
+最後に$\kappa=B=0$なら$D_2'=D_2/r,D_1'=(D_1+jD_2)/r^2$である。
+$D_2\ne0$なら$(D_1,D_2)=(0,1)$へ移せ、$D_2=0$なら$D_1=0$または1へ移せる。
+これでCの全境界を尽くした。
+
+$G=0$では$Q$は行列式でねじった二次形式の合同で動き、
+\[
+ D'=L(D+Mw)/\det L,\qquad M=Q+2\kappa J
+\]
+となる。
+$Q=2Bbc,B\ne0$では
+\[
+ M=\begin{pmatrix}0&B+2\kappa\\B-2\kappa&0\end{pmatrix}.
+\]
+$B^2\ne4\kappa^2$なら$M$は可逆なので$D=0$へ移せ、残る同一視は$B\sim-B$だけである。
+$B^2=4\kappa^2$なら$\kappa\ne0$であり、交換により$B=2\kappa$を選べる。
+$M$の像は第一座標軸なので、$D_1$を消せる。
+残る対角群は$D_2$を任意の非零スカラー倍で動かすため、$D_2=0$または1となる。
+
+$Q=b^2$では$\det M=4\kappa^2$である。
+$\kappa\ne0$なら$D=0$へ移せ、$\kappa=0$なら再び$D=(0,\varepsilon)^{\mathsf T}$を得る。
+$Q=0$では$\kappa\ne0$なら$M$が可逆であり、$\kappa=0$なら$D$は全$\mathrm{GL}_2$の作用で零または$(1,0)^{\mathsf T}$へ移せる。
+これでDの全場合を得る。
+
+全ての正規化で全安定化群を使用し、その残余作用を保持したので、表以外の同一視はない。
+前の正則性判定が全代表の存在を保証する。
+\end{proof}
+
+\begin{corollary}\label{cor:quadruple-nonsemisimple-complete}
+四重固有値を持つ非半単純中山自己同型の全対象について、存在条件、全同型条件、全自己同型群の分類が得られる。
+すなわちJordan型$(4),(3,1),(2,2),(2,1,1)$の全四乗根固有値を尽くす。
+\end{corollary}
+
+\begin{proof}
+単一固有値は四乗根に限られる。
+型$(4),(3,1),(2,2)$は既述の分類で全て処理した。
+型$(2,1,1)$の固有値$\pm i$と$-1$はそれぞれ前の全軌道定理で処理した。
+固有値1は外側軌道、曲率非零交代層、曲率零交代層に分かれる。
+最後の層の五二次式型は、直前の三節と本節で全て処理した。
+異なるJordan型・固有値は中山自己同型の共役不変量により分離されるため、全範囲が尽くされる。
+\end{proof}

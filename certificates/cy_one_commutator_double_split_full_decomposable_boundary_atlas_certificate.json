@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "scope": "All e=0 candidates and all e*d=0 candidates modulo the actual block swap, in the p!=0 decomposable both-external four-cross stratum.",
+  "minus_branch": {
+    "x2": "X arbitrary",
+    "x6": "-k/s",
+    "x7": "-h*k/s",
+    "x8": "-k^2/s",
+    "x4": "-h^2/s",
+    "others": "FD3",
+    "all_Schur_entries_zero": true,
+    "d": "-2*p*k^2/s"
+  },
+  "plus_branch": {
+    "x2": "X",
+    "x6": "k/s",
+    "x7": "Y",
+    "x8": "-k^2/s",
+    "x4": "-(s*t*Y^2+h^2*k^2)/(k^2*p)",
+    "others": "FD3",
+    "equation": "(s*p*X-p-2*m)*(Y+h*k/s)+k/8=0",
+    "coordinate": "delta=Y+h*k/s!=0",
+    "X": "(p+2*m)/(s*p)-k/(8*s*p*delta)"
+  },
+  "plus_equivalence": {
+    "all_Schur_divisible_by_equation_with_only_base_denominators": true,
+    "at_delta_zero_Q44": "-t*m^2*h^2/(s*p^4)",
+    "at_delta_and_m_zero_Q02": "-1/(4*p)",
+    "after_block_swap": "eprime=k^2*p/(s*t), dprime=-k*p*delta/h, fprime=0",
+    "residual_x4": "-h^2*boundary_equation/(s*p*delta)"
+  },
+  "remaining_boundary_reduction": {
+    "identity": "N=d*(h*k/t+m*h*f/(p*k))-s*t*e*f/(16*p*k)",
+    "consequence": "d=0,e!=0 and FD11 imply f=0; S has eprime=-f, so it sends every such candidate into the e=0 branches."
+  },
+  "complete_candidate_coverage": "Every decomposable p!=0 candidate is carried by 1 or S into either the complete e*d chart199 or the minus boundary above. The plus boundary is already an S-image of main-chart points.",
+  "minus_to_axis_comparison": {
+    "transformation": "P from196",
+    "pprime": "m",
+    "mprime": "p",
+    "zprime": "h/s",
+    "vprime": "-h^2*X",
+    "eprime": "h^2*(1/s-X)",
+    "dprime": "-p*eprime",
+    "Aprime": 0,
+    "dense_open_conditions": "m*(X-1/s)!=0"
+  },
+  "limitations": [
+    "Regularity of the minus branch and the main A/C zero divisors is not decided here.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

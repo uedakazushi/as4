@@ -1,0 +1,90 @@
+\clearpage
+\section{平面内の二重点と二単純点の二同型類}
+\begin{theorem}\label{thm:scalar-quarter-planar-double211-complete}
+$\beta\in k$ に対し、$\mathcal P^{211}_\beta$ を
+\[
+\begin{aligned}
+ab&=ca+2\beta bc+2id^2,& ac&=ba+2\beta bc+2id^2,\\
+ad&=-ida,&bd&=idc,\\
+cb&=-bc,&cd&=idb
+\end{aligned}
+\]
+で定める。全値でこれは中山 $iI$、大域次元四、$H=(1-t)^{-4}$ のAS正則代数である。
+中山 $iI$、実交換子次元零で、対称射影の基点が平面内に張る二重点と二単純点となる対象は、
+$\mathcal P^{211}_0,\mathcal P^{211}_1$ の二同型類で尽くされる。
+全非零 $\beta$ は $1$ と同型で、$0$ の類とは交わらない。
+次数付き自己同型群は
+\[
+\operatorname{Aut}_{\rm gr}(\mathcal P^{211}_0)=\mathbb G_m^2\times C_2,
+\qquad
+\operatorname{Aut}_{\rm gr}(\mathcal P^{211}_1)=\mathbb G_m\times C_4.
+\]
+前者のトーラスは
+$(a,b,c,d)\mapsto(\delta^2a/\eta,\eta b,\eta c,\delta d)$、
+$C_2$ は $b,c$ の交換である。
+後者のトーラスは共通スカラー、$C_4$ の生成元は
+$a\mapsto-a,b\mapsto c,c\mapsto b,d\mapsto id$ である。
+中山 $-iI$ の一覧は普遍係数の共役で得られる。
+\end{theorem}
+\begin{proof}[全値の正則性]
+$U$ を $a(b-c),bc,ad,bd,cd,d^2$ の順に取り、平面六模型の十八核座標を使う。
+\[
+v_1=-1/2,\quad v_2=1/2,\quad v_4=1,\quad
+v_5=-\beta,\quad v_6=\beta,\quad v_{15}=v_{17}=1
+\]
+他を零とすると、全Schur条件が恒等零、$\det C_{SS}=1$ となる。
+その関係空間を $d<b<c<a$ の順序で正規化すると、表示した六規則に一致する。
+先頭係数行列の行列式は定数 $i(1-i)/32$ で、全四重なりが恒等的に解消する。
+従って全値でPBW、Koszul、$H=(1-t)^{-4}$ である。
+トップの左四次小行列式は、列 $abc,abd,acd,bcd$ で定数 $-i/64$ となる。
+中間階数六と巡回性による右階数四を合わせると二次双対がFrobeniusであり、AS正則性と中山行列 $iI$ が従う。
+\end{proof}
+\begin{proof}[全係数の被覆]
+相異なる非零八次主Pfaffianは四百五十八本で、$hP=1$ を付加する。
+$L=v_1+v_2+v_{11},\rho=-v_{12}-v_{13}+(v_8+v_9)/2$ と置く。
+$K_{ab}+K_{ac}$ に対応する $KS$ 行は
+\[
+(0,0,0,L-v_4/2,-L-v_4/2,\rho)
+\]
+である。$v_4=L=\rho=0$ なら、$b=c,d=0$ とした商が二生成元平方商となり指数増大する。
+$d$ 方向の三せん断 $a\mapsto a+Dd,b\mapsto b+Fd,c\mapsto c+Hd$ は
+\[
+\rho' =\rho+F(L-v_4/2)-H(L+v_4/2)
+\]
+を与え、$v_4,L$ を保つ。
+$v_4\ne0$ なら対角作用で一とし、両係数が同時に零でないことから $\rho=0$ とできる。
+さらに $D$ により $v_7=0$ とする。
+$v_4=0,L\ne0$ では $L=1,\rho=0$ とし、$v_4=L=0,\rho\ne0$ では $\rho=1$ とする。
+後二chartの有理Pfaffianイデアルは単位である。
+
+最初のchartは、$A=v_{12},B=v_6,C=v_{17}$ として必要座標
+\[
+\begin{gathered}
+v_1=-1/2,\quad v_2=1/2,\quad v_3=-2A,\quad v_4=1,\quad
+v_5=-B,\quad v_6=B,\\
+v_{10}=-4A^2,\quad v_{12}=A,\quad v_{13}=-A,\quad
+v_{15}=C-8BA^2,\quad v_{17}=C
+\end{gathered}
+\]
+他は零、および $(v_{15}+v_{17})h+2=0$ を与える。
+残余せん断 $F=-2A,H=2A,D=-4BA$ は $A$ を零にし、$C$ を $C'=C-4BA^2$ に移す。
+$P=-C'\ne0$ なので、対角作用で $v_4=C'=1$ とできる。
+さらに $B\ne0$ なら $B=1$ にできる。使用する三指標は独立であり、全成分の変換を厳密に比較する。
+全候補が冒頭の二正則点に帰着するので、存在と網羅性が揃う。
+\end{proof}
+\begin{proof}[通常同型と全自己同型]
+平面内の三支持点と二重点の接線から、全線形安定化群は
+$a,b,c$ 上の $\operatorname{diag}(\alpha,\eta,\eta)$、$b,c$ 交換、$d$ スカラーと $d$ 方向三せん断である。
+正規トップ直線のパラメータ $(B,C')$ に対する作用は
+\[
+(B,C')\mapsto\left(\frac\eta\alpha B,\frac{\delta^2}{\alpha\eta}C'\right),
+\qquad (B,C')\mapsto(-B,C')
+\]
+である。残余せん断は $A$ を $A+F/2$ に移すので、正規形間では三せん断は零となる。
+従って $B=0$ と $B\ne0$ は混同されない。
+$B\ne0$ では $a\mapsto Ba,d\mapsto\sqrt B\,d$ が $\mathcal P^{211}_B\cong\mathcal P^{211}_1$ を与える。
+$B=0$ の自己同型条件は $\delta^2=\alpha\eta$、$B=1$ では交換なしで
+$\alpha=\eta,\delta=\pm\eta$、交換を伴う場合は $\alpha=-\eta,\delta=\pm i\eta$ である。
+これらは表示した二群に正確に一致する。
+\end{proof}
+三chartの必要条件と単位性は原始核からの厳密Singular~4.4.1再実行で認証する。

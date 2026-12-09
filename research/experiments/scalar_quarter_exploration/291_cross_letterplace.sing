@@ -1,0 +1,8 @@
+LIB "/workspace/as4-tools/singular/usr/lib/x86_64-linux-gnu/singular/MOD/freealgebra.so";
+LIB "freegb.lib";
+LIB "fpadim.lib";
+ring r=(0,ii),(a,b,c,d),dp;minpoly=ii^2+1;
+def R=freeAlgebra(r,10);setring R;
+ideal J=a*c+ii*d*b,a*d+ii*b*c+ii*d*c,b*d+d*b,c*a+ii*d*b,c*b+ii*d*a+ii*d*c,c*d-ii*d*c;
+ideal G=twostd(J);print(size(G));print(G);print(lpHilbert(G));
+quit;

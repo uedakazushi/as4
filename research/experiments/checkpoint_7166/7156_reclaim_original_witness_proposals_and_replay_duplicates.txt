@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/7156_reclaim_original_witness_proposals_and_replay_duplicates.py", line 23, in <module>
+    p=Path('work/7128_fresh_original_full_B/work/6602_original_nine_all495_Pf_flat_B_source.bin');keep=Path('work/6602_original_nine_all495_Pf_flat_B_source.bin');safe(p);h=sha(p);assert h==sha(keep)==json.load(open('work/7128_fresh_original_full_B_source_binding.json'))['source_root_sha256'];removed.append({'path':str(p),'bytes':p.stat().st_size,'sha256':h,'byte_identical_retained':str(keep),'regenerate':'RunNEWisolated7128fullN/C/source/Lphase builder. Allsourcecodemetadataandlogsretained.'});p.unlink()
+                                                                                                                                                                   ^^^^^^^
+  File "/workspace/as4/work/7156_reclaim_original_witness_proposals_and_replay_duplicates.py", line 7, in safe
+    for root in ['code','research_inputs']:assert subprocess.run(['rg','-l','-F',p.name,root],capture_output=True).returncode==1
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

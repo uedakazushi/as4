@@ -1,0 +1,89 @@
+{
+  "status": "PASS_ENTIRE_LAMBDA2_AS_LOCUS_EMPTY",
+  "scope": "ENTIRE fixed canonical formIII projection Q=bc+a\u00b2+2ac. Exactly2 normalized P-unit scalarcyclic rank6 geometric candidates per sign, both nonAS (H6=88); therefore NO AS4 algebra for either scalar Nakayama sign. Global classification remains open.",
+  "input_sha256": "9ea9ff91ab4f71e1b6cc912409ab8841ab64faee3a10d56b30bfb3b512201a48",
+  "original_QQ_quadratic_necessities": 66,
+  "original_degree_five_sources": 5940,
+  "full_QQ_cover_ideal_identities": 13,
+  "cover_polynomial_coefficient_entries": 496,
+  "CAS_required_for_this_replay": false,
+  "original_full_cyclic_constraint_rank": 54,
+  "normalized_geometric_candidates": 2,
+  "actual_candidates": [
+    {
+      "v11": 0,
+      "v": [
+        "13/8",
+        "-7/4",
+        "-1",
+        "1/2",
+        "-9/8",
+        "0",
+        "25/8",
+        "1/2",
+        "-9/4",
+        "5/2",
+        "1",
+        "0"
+      ],
+      "original_P": "-3/8",
+      "original_rank": 6,
+      "H_through6": [
+        1,
+        4,
+        10,
+        20,
+        35,
+        56,
+        88
+      ],
+      "AS": false
+    },
+    {
+      "v11": -2,
+      "v": [
+        "25/32",
+        "-7/4",
+        "-5/4",
+        "0",
+        "-7/8",
+        "5/2",
+        "13/2",
+        "9/2",
+        "9/4",
+        "0",
+        "1",
+        "-2"
+      ],
+      "original_P": "3/8",
+      "original_rank": 6,
+      "H_through6": [
+        1,
+        4,
+        10,
+        20,
+        35,
+        56,
+        88
+      ],
+      "AS": false
+    }
+  ],
+  "full_projection_involution_variable_images": [
+    "2d",
+    "4c",
+    "b/2",
+    "a"
+  ],
+  "actual_involution_swaps_relation_spaces": true,
+  "AS_classes_per_sign": 0,
+  "opposite_scalar_Nakayama_sign": "Entire necessity/coverage/growth by Gaussian conjugation",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "No complete formIII parameter classification.",
+    "Other canonical forms/strata, global coverage and independent audits remain open."
+  ],
+  "elapsed_seconds": 96.49557181901764
+}

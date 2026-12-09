@@ -1,0 +1,17 @@
+{
+  "status": "QQ_KNOWN_UNIT_COLUMN_SCALES_TRANSPORTED_PENDING_FULL_PHYSICAL_IDENTITIES",
+  "specialization_kappa": 5,
+  "rows": 516,
+  "sources": 848,
+  "targets": 3,
+  "physical_parent_raw_sha256": "c9c9873e392edc0e4b7f754383d4db4bf966fa13582ad702514aefb2e660db53",
+  "scaled_input_witness_raw_sha256": "21a4747b6a317ed939b98ce0b3951ed17ea635e19b419181b2ba4b62a836c273",
+  "GF_scale_metadata_raw_sha256": "96d010a68b04ba379d8d3d29c411212b894425af59f9c4f2b327e2fb23489240",
+  "physical_witness_raw_sha256": "11741761429f94264bac5c8d3ec6d83a03caa66cadfe5b9b88568444bc723b06",
+  "physical_witness_raw_bytes": 3249698,
+  "formula": "g_tj = h_tj * U_j/U_t. Original SF_i=l_i*F_i with monic F_i, so exponent e_g=e_h+u_j-u_t and polynomial scalar multiplies by product l_i^(u_j-u_t). Only nonzero QQ constants and six known SF factors are inverted.",
+  "scope": "Exact known-unit target-scale reversal from candidate311-coordinate proof. Full516 identities are checked separately; no coordinate restriction equivalence is assumed.",
+  "full_QQ_witness_raw_sha256": "6bb050bee32b6d9629b01ea3b2cc539a24202a909c873afa1f2c0f68e497c6aa",
+  "full_QQ_parent_raw_sha256": "569d71c4165dd29144006988a14f83afad952e3266286c8664a71696b9764747",
+  "only_tau_and_tau_minus2_denominators": true
+}

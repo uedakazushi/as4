@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8334_zero_aux_descriptor_loader_controls.py", line 9, in <module>
+    f=comp.materialize(path,P['output_raw_sha256'],n,'work/8334_case'+str(index)+'_compressed');seal=comp.seal_and_check(f,P['output_raw_sha256'],n,'work/8334_case'+str(index)+'_seal');os.close(f)
+                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/as4/work/8334_zero_aux_aware_nested_compressed_loader.py", line 33, in seal_and_check
+    fcntl.fcntl(fd,1033,15);assert fcntl.fcntl(fd,1034)==15
+    ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted

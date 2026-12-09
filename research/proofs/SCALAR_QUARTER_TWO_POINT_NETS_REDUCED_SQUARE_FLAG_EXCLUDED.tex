@@ -1,0 +1,143 @@
+\clearpage
+\section{二点支持の平面三次元二次式空間と第一型の平方旗}
+\label{sec:scalar-quarter-two-point-nets-reduced-square-flag-excluded}
+\begin{proposition}\label{prop:scalar-quarter-two-point-three-nets}
+平面上の二次式の三次元空間 $P$ の基点スキームが有限で、被約支持がちょうど二点であるとする。
+射影変換による同値類は、次の三つに尽くされる。
+\[
+ N_1=\langle bd,cd,bc+d^2\rangle,\quad
+ N_2=\langle bc,d(b-c),d^2\rangle,\quad
+ N_3=\langle bc,cd,d^2\rangle.
+ \tag{Q2N1}
+\]
+$N_1,N_2$ の基点は二つの単純点、$N_3$ の基点は二重点と単純点である。
+\end{proposition}
+\begin{proof}
+二点を $b,c$ の座標点に取ると、$P$ は
+$E=\langle bc,bd,cd,d^2\rangle$ の超平面である。
+その消滅汎関数を $h=(R,S,T,U)$ とする。
+二点を個別に保つ全変換は
+\[
+ b\mapsto Bb+Xd,\qquad c\mapsto Cc+Yd,\qquad d\mapsto Dd,
+ \qquad BCD\ne0
+ \tag{Q2N2}
+\]
+である。二点の交換も許される。
+特に $B=C=D=1$ の加算により、汎関数は
+\[
+ (R,S,T,U)\longmapsto
+ (R-YS-XT+XYU,\ S-XU,\ T-YU,\ U)
+ \tag{Q2N3}
+\]
+と変換する。
+$U\ne0$ なら $X=S/U,Y=T/U$ によって $(R-ST/U,0,0,U)$ となる。
+第一成分が零なら $P=\langle bc,bd,cd\rangle$ は三点の支持を持つので除外される。
+第一成分も非零なら対角倍率によって $(-1,0,0,1)$ となり、$N_1$ を得る。
+
+$U=0$ で $S,T$ がともに非零なら、加算で $R$ を消し、対角倍率で
+$(0,1,1,0)$ にできる。これが $N_2$ である。
+$S,T$ の一方だけが非零なら、交換と加算・倍率により $(0,1,0,0)$ となり、$N_3$ を得る。
+$S=T=U=0$ なら $P=d\langle b,c,d\rangle$ であり、直線を基点に持つため除外される。
+これで全対象が三つの表示に帰着した。
+
+各表示の二点で局所式を取ると、前二つはともに長さ一、最後は長さ二と一である。
+$d\ne0$ の共通零点はどの表示にもない。
+前二つは、平方二次式を含むかどうかで区別される。
+二支持点で消える一次式は $d$ の倍数だけであり、$d^2\notin N_1$、$d^2\in N_2$ である。
+従って三つは互いに同値でない。
+\end{proof}
+
+\begin{theorem}\label{thm:scalar-quarter-two-point-nets-reduced-square-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一で、有限基点の被約支持が二点である対象を考える。
+二点を含む平面を $a=0$ とし、$\dim(U\cap aV)=2$ とする。
+平面制限が $N_1$ で、
+\[
+ U\cap aV=\langle a^2,a\ell\rangle
+ \tag{Q2N4}
+\]
+の $\ell$ が両支持点で非零となる対象は存在しない。
+\end{theorem}
+\begin{proof}[全四係数の標準形]
+$N_1$ の全安定化群は、$b,c$ の交換と
+\[
+ b\mapsto Bb,\quad c\mapsto Cc,\quad d\mapsto Dd,
+ \qquad BC=D^2
+ \tag{Q2N5}
+\]
+からなる。
+実際、(Q2N2)とその汎関数変換を $(-1,0,0,1)$ に適用すると、保存条件から
+$X=Y=0,BC=D^2$ が必要十分となる。
+$\ell$ の $b,c$ 係数はともに非零なので、(Q2N5)と $\ell$ の倍率を使って
+\[
+ \ell=b+c+rd\qquad(r\in\Bbbk)
+ \tag{Q2N6}
+\]
+とできる。
+
+全グラフは、$a^2,a\ell$ に加えて
+\[
+ bd+p_0ac+q_0ad,\quad cd+s_0ac+t_0ad,\quad
+ bc+d^2+v_0ac+w_0ad
+ \tag{Q2N7}
+\]
+を取ることで得られる。
+$b,c,d$ への $a$ 方向加算 $(v_b,v_c,v_d)$ は、この六係数を
+\[
+\begin{split}
+ &(p_0-v_d,\ q_0+v_b-rv_d),\\
+ &(s_0+v_d,\ t_0+v_c),\\
+ &(v_0+v_b-v_c,\ w_0+2v_d-rv_c)
+\end{split}\tag{Q2N8}
+\]
+へ移す。
+$v_d=p_0,v_b=-q_0+rp_0,v_c=-t_0$ を選ぶと、全対象は
+\[
+ U_{r,p,q,t}=\langle a^2,a(b+c+rd),bd,cd+pac,bc+d^2+qac+tad\rangle
+ \tag{Q2N9}
+\]
+に帰着する。四係数 $r,p,q,t$ は任意であり、正規化に係数による除算は使わない。
+検証器は(Q2N8)を全五列の可逆変換として確認する。
+\end{proof}
+
+\begin{proof}[全境界を覆う四つの巡回核]
+(Q2N9)の全十一方向・五十五交代係数の巡回制約を $M$ とする。
+以下の四範囲に対し、それぞれ多項式核行列 $N$ を構成する。
+\[
+\begin{array}{c|c|c|l}
+ \text{範囲}&\dim\ker M&\det N_*&\text{制約小行列式}\\\hline
+ rp\ne0&1&r&-512ipr^4\\
+ p=0,\ r\ne0&2&r^2&(-64-64i)r^4\\
+ r=0,\ p\ne0&3&1&m_1,m_2\text{（下記）}\\
+ r=p=0&5&32&-2-2i
+\end{array}\tag{Q2N10}
+\]
+第一行から順に、制約小行列式の次数は五十四、五十三、五十二、五十である。
+第三行で使用する二つの小行列式は
+\[
+ m_1=-32p^3(p+t),\qquad m_2=(32-32i)p^3t,
+ \qquad -\frac{m_1}{32}-\frac{m_2}{32-32i}=p^4.
+ \tag{Q2N11}
+\]
+従って $p\ne0$ の全範囲で少なくとも一方が非零であり、$t=0,-p$ も含めて核は正確に三次元である。
+第四行は定数小行列式を持つので、$q=0,t=0$ などの境界も一括して覆う。
+第二行も全 $q,t$ に有効であり、人工的な追加非零条件は残さない。
+
+各小行列式は、非零の値を持つ定数基準行列の逆を左から掛け、
+強連結成分による三角ブロック分解を使って多項式環上で計算する。
+核の等式 $MN^{\mathsf T}=0$ と表示の核小行列式も厳密に検証する。
+従って一般点だけでなく、表示の範囲全体の全巡回核を得ている。
+
+四つの全核の上で、対称射影次元五に必要な六三次式は全て恒等的に零となる。
+すなわち
+\[
+ H_0=H_1=\cdots=H_5=0
+ \tag{Q2N12}
+\]
+であり、必要条件を満たすトップは存在しない。
+四範囲は全四係数を覆うので、(Q2N9)を全て排除した。
+中山 $-iI$ は係数共役により従う。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_nets\_reduced\_square\_flag\_excluded.py}である。
+独立監査と新規性調査は未了である。
+他の平方包含旗型、平方非包含旗型、平面交差次元一、一点支持および他の大域層は未完了である。

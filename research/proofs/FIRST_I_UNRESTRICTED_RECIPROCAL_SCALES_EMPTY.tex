@@ -1,0 +1,56 @@
+\subsection{相反親における二つの対合尺度の全比率排除}
+\label{subsec:first-i-unrestricted-reciprocal-scales-empty}
+非例外対角域で $Aa=1$ とし、$D=(D_z/D_v)/r$ と置く。
+全ての元 AS で $D^2\ne1$ である。
+
+\begin{proof}
+$r_z=1/r$, $r_z\ne r$ から $r^2-1$ は単元である。
+節\ref{subsec:first-i-diagonal-direct294-two-ratio-curves}の
+$\eta=(s-r^2)/(r(s-1))$ は
+\[
+ \eta A_0=B_0,\quad A_0=j(k^2-1)D^3+k(j^2-1),\quad
+ B_0=k(j^2-2j-1)D+j(k^2-2k-1)D^2
+\]
+を満たし、$s=r(\eta-r)/(r\eta-1)$ である。$d=D_z/D_v=rD,Z=D$ とすると
+位相グラフの座標は $X=-D\eta$, $B=D(1/r-\eta)$ となる。
+\[
+ m=n-1-r-1/r,\quad \beta_k=2k/(k^2-1),\quad
+ f(k,D)=-1-\frac{\beta_k\eta}{D\eta+\beta_k-1}.
+\]
+節\ref{subsec:first-i-diagonal-direct290-global-phase-graph}の恒等式に $X,B$ および
+$M=rm$, $E=(s-r)M+r(s-1)\ell$ を入れると
+$\ell=r m f(k,D)/(r+1)$ を得る。分母 $D\eta+\beta_k-1$ は
+$-(X+\alpha)$ で、$M$ の非零性から単元である。
+親交換で $r\mapsto1/r$, $s\mapsto1/s$, $D\mapsto1/D$ となるので $\eta,m$ は変わらない。
+$g=f(j,1/D)$ とすると $\ell_z=mg/(r+1)$ である。
+従って $Ac-uC=r\ell_z-\ell=rm(g-f)/(r+1)$ より
+節\ref{subsec:first-i-diagonal-reflected-flags-ratios}によって $g-f$ が単元である。
+
+$D=-1$ とする。$j=2-k$ なら
+$A_0=2(k-1)(k^2-2k-1)$, $B_0=-A_0$ である。
+$A_0\ne0$ なら $\eta=-1$ から $X=-1$ となり
+節\ref{subsec:first-i-unrestricted-distinct-nil-coordinates}に反する。
+$A_0=0$ なら $\beta_k=\beta_j=1$ から $f=g$ となる。
+$j=(k+1)/(k-1)$ の場合も $B_0=-A_0$ となり、
+$A_0=-(k^2-2k-1)(k^2+2k-1)/(k-1)^2$ は単元である。
+実際、第一の分子因子が消えれば $j=k$ であり、第二の因子は既証単元である。
+これで負の尺度は除かれた。
+
+$D=1$ の場合、$j=2-k$ では $A_0=-2(k-1)^2$ が単元である。
+$j=(k+1)/(k-1)$ では $A_0=(k^2+1)^2/(k-1)^2$ で、
+その零点では $B_0=(k^2-2k-1)^2/(k-1)^2\ne0$ となる。
+従って両方とも $\eta=B_0/A_0$ と復元でき、$f,g$ は $k$ の有理式である。
+$t=(Ac-uC)/(r+1)$ により
+\[
+    n=1+r+1/r+\frac{(r+1)^2t}{r(g-f)},\qquad
+    \ell=\frac{(r+1)t f}{g-f}.
+\]
+この式と $d=r,Z=1$ を元第十行に入れ、単元係数を用いて $Y$ を消去する。
+元の最初の六行は $t$ の一次以下となる。従ってそれらの定数・一次係数の
+二次小行列式は全て零となる。$r$ を消去する結果式の $k$ に関する
+共通因子は、上記の分母と元非零条件の因子を除けば、両比率対応とも定数である。
+ここでは個々の $t$ 係数や $r$ の最高係数での除算を要しない。
+\path{code/verify_first_I_unrestricted_reciprocal_scales_empty.py} は元十五行から
+第十行の単元係数、残る六行の次数、全ての使用因子と結果式の共通因子を
+有理係数で検査する。二比率対応の被覆により主張が従う。
+\end{proof}

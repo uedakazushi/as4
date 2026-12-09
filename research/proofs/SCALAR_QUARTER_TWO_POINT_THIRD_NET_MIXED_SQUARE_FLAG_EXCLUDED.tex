@@ -1,0 +1,111 @@
+\clearpage
+\section{第三二点平面型の混合平方旗の排除}
+\label{sec:scalar-quarter-two-point-third-net-mixed-square-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-mixed-square-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、有限基点の被約支持が二点であるとする。
+平面 $a=0$ への制限が $N_3=\langle bc,cd,d^2\rangle$ であり、
+$U\cap aV=\langle a^2,a(b+c)\rangle$ となる対象は存在しない。
+全グラフ係数と全退化境界を含む。
+\end{theorem}
+\begin{proof}[全グラフの正規化]
+$U\cap aV$ を用いて各リフトから $a^2,ab$ を除くと、全グラフは
+\[
+ \langle a^2,a(b+c),bc+Pac+Vad,cd+Sac+Tad,d^2+U_cac+Z_cad\rangle
+ \tag{Q3MS1}
+\]
+となる。可逆な変換
+$b\mapsto b-(P+T)a,c\mapsto c-Ta,d\mapsto d-Z_ca/2$ により
+\[
+ B(p,s,u)=\langle a^2,a(b+c),bc+pad,cd+sac,d^2+uac\rangle,
+ \quad(p,s,u)=(V,S-Z_c/2,U_c)
+ \tag{Q3MS2}
+\]
+に帰着する。関係基底の変換行列式は一である。
+$a\mapsto\alpha a,b\mapsto\beta b,c\mapsto\beta c,d\mapsto d$ は
+\[
+ (p,s,u)\mapsto(\alpha p/\beta^2,\alpha s,\alpha\beta u)
+ \tag{Q3MS3}
+\]
+を与える。従って $s\ne0$ は $s=1$ に正規化できる。
+$s=0$ では $p,u$ の二つの重みの行列式が三であり、
+代数閉体上で各非零係数を一にできる。
+実際、$pu\ne0$ なら $\beta^3=p/u,\alpha=1/(\beta u)$ と取ればよく、
+片方だけが非零の場合も (Q3MS3) から従う。
+従って四つの $B(p,0,u)$、$p,u\in\{0,1\}$ が残る。
+\end{proof}
+
+\begin{proof}[五つの全核と一般部分]
+全十一方向に対する巡回制約行列を $M$ とする。
+保存した核 $N$ と小行列式は次の通りである。
+\[
+\begin{array}{c|r|r|r|r}
+\text{範囲}&\dim\ker M&\det N_*&\det M_*&\text{非零八次 Pfaffian 数}\\\hline
+B(p,1,u)&4&16&-16&116\\
+B(0,0,0)&4&1&16i&3\\
+B(0,0,1)&4&16&-16&44\\
+B(1,0,0)&4&1&16i&22\\
+B(1,0,1)&4&16&-16&109
+\end{array}\tag{Q3MS4}
+\]
+全て $MN^{\mathsf T}=0$ を満たし、両小行列式が非零なので、
+表示は全パラメータ上の完全核である。
+各核の係数に定数可逆変換を施し、位相補正済みの交代行列 $C$ を実係数にする。
+その八次 Pfaffian イデアルを $I$、必要な六三次式を $H_j$ と書く。
+$\operatorname{rank}C\le6$ なら $I=0$ であり、
+対称射影が五次元となるには少なくとも一つの $H_j$ が非零でなければならない。
+
+$B(p,1,u)$ の実係数座標を $\xi_0,\ldots,\xi_3$ とし、
+$L=p\xi_2+\xi_0-\xi_1$ と置く。各式の非零定数倍を除くと
+\[
+\begin{aligned}
+H_0&=-\xi_3L(3pu\xi_2-u\xi_1+\xi_3),&
+H_1&=-\xi_2(p\xi_2-\xi_1)L,\\
+H_2&=L(9p^2u\xi_2^2-6pu\xi_1\xi_2+4p\xi_2\xi_3+u\xi_1^2-2\xi_1\xi_3),\\
+H_3&=\xi_2\xi_3L,&H_4&=-\xi_3^2L,&
+H_5&=\xi_2(3p\xi_2-\xi_1)L.
+\end{aligned}\tag{Q3MS5}
+\]
+保存した明示的係数によって、次の三つの多項式包含を検証する。
+最後の式だけは $\xi_3$ を生成元に加えている。
+\[
+ H_4^2\in I,\qquad pL\xi_2^3\in I,\qquad
+ uL\xi_1^3\in(I,\xi_3).
+ \tag{Q3MS6}
+\]
+ある $H_j\ne0$ なら $L\ne0$ である。
+第一式から $\xi_3=0$、残る二式から $p\xi_2=u\xi_1=0$ が従う。
+この条件下で (Q3MS5) は
+\[
+ (H_0,\ldots,H_5)=(0,\xi_1\xi_2L,0,0,0,-\xi_1\xi_2L)
+ \tag{Q3MS7}
+\]
+となる。従って $\xi_1\xi_2\ne0$、ゆえに $p=u=0$ である。
+全十一列の実関係行列を
+\[ F=ZDC,\qquad D=\operatorname{diag}(1,1,1,1,1,i,i,i,i,i,i) \]
+と書く。その列番号一は、この条件下で
+\[
+ F_{[:,1]}=-2(\xi_0-\xi_1)a^2=-2La^2\ne0
+ \tag{Q3MS8}
+\]
+となる。従って $a^2$ は実際の関係空間に属する。
+非零テンソル $a^{\otimes5}$ が二次双対の次数五の双対に入るため、
+補題\ref{lem:no-relation-path}に矛盾する。
+これは domain 性を仮定しない障害である。
+\end{proof}
+
+\begin{proof}[四つの退化境界]
+$B(0,0,1)$ では $H_1=0$ であり、残る五つ全てについて $H_j^2\in I$ を検証する。
+$B(1,0,1)$ では六つ全てについて $H_j^2\in I$ を検証する。
+従ってこれらは必要な対称射影次元を満たさない。
+
+残る $B(p,0,0)$、$p=0,1$ では全 $H_j$ が $\xi_0$ で割り切れ、
+全実関係行列の列番号一が正確に $-2\xi_0a^2$ となる。
+ある $H_j\ne0$ なら $\xi_0\ne0$ なので、再び実平方関係の障害を得る。
+これで全グラフが排除された。
+中山 $-iI$ の場合は係数共役で従う。
+\end{proof}
+
+検証器は\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_mixed\_square\_flag\_excluded.py}である。
+五つの全核、十四個の多項式恒等式、全グラフ変換と実関係列を厳密に再計算する。
+独立監査と新規性調査は未了である。
+第三平面型の他の旗を排除したとは主張しない。

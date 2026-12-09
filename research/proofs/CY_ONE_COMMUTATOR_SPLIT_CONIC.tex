@@ -1,0 +1,139 @@
+\clearpage
+\section{一交換子層の二直線型射影の二つの正則型}\label{sec:cy-one-commutator-split-conic}
+本節では$U=dV+k\,ab$を完全に解く。系\ref{cor:cy-one-commutator-rankfour-complete}の表の共有型 $q=ad$ は $aV+k\,bc$ であり、表の $(b,c,d,a)$ をこの順に本節の $(a,b,c,d)$ と呼んだものである。
+この射影の共通零点は、平面$d=0$の中の二直線$ab=0$である。
+
+\begin{theorem}\label{thm:cy-one-commutator-split-conic-complete}
+実交換子次元1のCalabi--Yau対象で対称射影が$U=dV+k\,ab$に同値であるものは、次の二つの非同型な代数に尽きる。
+\[
+ [a,d]=0,\quad[b,a]=ad,\quad[b,d]=-d^2,\quad
+ [c,a]=ab,\quad[c,d]=-bd,\quad[c,b]=-dc-\epsilon ad,
+ \qquad\epsilon=0,1.
+\tag{SC}
+\]
+両方が二次PBW、Koszul、四次元AS正則Calabi--Yauである。
+全次数付き自己同型は、対角変換$\operatorname{diag}(r,s,s,s)$と
+\[
+ a\mapsto a,\quad d\mapsto d,\quad b\mapsto b+zd,\quad
+ c\mapsto c+ua+zb+\frac{z(z-1)}2d
+\tag{SA}
+\]
+の積により尽くされる。
+$\epsilon=0$では$r,s\ne0$が自由で、対角群は$u$方向へ重み$r/s$、$z$方向へ自明に作用する。
+$\epsilon=1$では$r=s$が必要十分で、群は$\mathbb G_m\times\mathbb G_a^2$である。
+\end{theorem}
+
+\begin{proof}
+$U$の順序付き基底を$(d^2,da,db,ab,dc)$とする。
+積写像の核は一次元で、その関係は$q_0q_3-q_1q_2$である。
+従って$SS$を、その最初の四行四列に階数4の行列$A_0$を持つ$A=\operatorname{diag}(A_0,0)$へ規格化する。
+全巡回解は、交換子順序$(ab,ac,ad,bc,bd,cd)$について
+\[
+ C_0=(E_{24}+E_{42})/8,\qquad
+ B=\begin{pmatrix}
+ (x_6-x_4)/2&(x_{13}-x_5)/2&x_0&(x_{14}-x_8)/2&x_1&x_2\\
+ x_{10}&0&x_3&-x_{12}&x_4&x_5\\
+ -x_{11}&-x_{12}&x_6&0&x_7&x_8\\
+ x_9&0&x_{10}&0&x_{11}&x_{12}\\
+ 0&0&x_{13}&0&x_{14}&x_{15}
+ \end{pmatrix}
+\]
+となる。
+最終行$b$は非零である。
+$A_0$を消去し、$D=C_0+\gamma J_6-B_0^{\mathsf T}A_0^{-1}B_0$と置くと、
+全階数6は$D$の$\ker b$への制限が零であることと同値である。
+最終行は実交換子関係$d\wedge(x_{13}a+x_{14}b+x_{15}c)$を与える。
+
+$U$からは共有直線$kd$と、$V/kd$の中の二つの直線$k\bar a,k\bar b$が、順序を除いて復元される。
+従って実変換により、交換子を$cd$, $ad+bd$, $ad$の三場合へ正規化できる。
+各々の非零係数を1とする。
+以下の式は$D|_{\ker b}=0$の成分から得られる。
+
+\paragraph{交換子が$cd$の場合}
+$x_{13}=x_{14}=0$, $x_{15}=1$である。
+まず$x_{12}^2=0$、続いて
+\[
+ \gamma=x_{11}x_5=-x_{10}x_8,\qquad x_{10}x_5=x_{11}x_8=0
+\]
+となるので、$\gamma^2=0$、従って$\gamma=0$である。
+$x_5=0$なら$b,d$を零にして自由代数$k\langle a,c\rangle$への全射を得る。
+$x_8=0$なら$a,d$を零にして$k\langle b,c\rangle$への全射を得る。
+どちらも成長条件に反する。
+残る$x_5x_8\ne0$の場合には$x_{10}=x_{11}=0$となり、さらに$x_5x_9=x_8x_9=0$から$x_9=0$となる。
+このとき$B_0$の第四行が零なので、実関係のグラフの第一列は正確に$d^2$である。
+従ってこの場合も除外される。
+
+\paragraph{交換子が$ad+bd$の場合}
+$x_{13}=x_{14}=1$, $x_{15}=0$である。
+$x_{12}=0$、$x_5x_8=0$、$x_9(x_5-1)=x_9(x_8-1)=0$より$x_9=0$となる。
+$\Delta=x_{11}-x_{10}$と置くと、残る必要条件は
+\[
+ x_{10}x_{11}=0,\quad
+ \gamma=\Delta(x_5-1)=\Delta(x_8-1),\quad
+ \gamma+2x_{10}x_8-2x_{11}x_5=0
+\]
+を含む。
+$\Delta\ne0$なら$x_5=x_8=0$となり、$\gamma=-\Delta$と$\gamma=0$が矛盾する。
+従って$\Delta=0$であり、$x_{10}=x_{11}=0$となる。
+再び$B_0$の第四行が零なので、実$d^2$関係で除外される。
+
+\paragraph{交換子が$ad$の場合}
+$x_{13}=1$, $x_{14}=x_{15}=0$である。
+最初に$x_{12}=0$と
+\[
+ x_5x_8=x_8x_9=x_8x_{11}=0,\qquad
+ \gamma=x_{11}(x_5-1)
+\]
+を得る。
+$x_8\ne0$なら$x_5=x_9=x_{11}=\gamma=0$となり、次の成分から$x_{10}=0$も得る。
+この場合も実$d^2$関係が生じる。
+従って$x_8=0$としてよい。
+ここで$\gamma=0$なら、$a,d$を零にした商は自由代数$k\langle b,c\rangle$へ全射する。
+
+残る$\gamma\ne0$の場合は$x_{11}\ne0$, $x_5\ne1$である。
+$x_9(x_5-1)=0$より$x_9=0$となり、他の成分を順に解くと
+\[
+\begin{gathered}
+ x_5=-1,\quad \gamma=-2x_{11},\quad
+ x_8=x_9=x_{10}=x_{12}=0,\\
+ x_6=-x_4,\quad x_7=-x_{11}x_2,\quad x_1=-x_4x_2.
+\end{gathered}
+\tag{SN}
+\]
+逆にこれらは全てのSchur成分を零にするので、他の係数条件はない。
+
+対角変換$a\mapsto ra$, $b\mapsto sb$, $c\mapsto wc$, $d\mapsto td$は
+$x_{13}\mapsto x_{13}w/s$, $\gamma\mapsto\gamma w/t$と作用する。
+従って$x_{13}=1$を保ちながら$x_{11}=1$, $\gamma=-2$とできる。
+残る単冪変換を
+\[
+ a\mapsto a+pd,\quad b\mapsto b+qd,\quad
+ c\mapsto c+ua+vb+zd,\quad d\mapsto d
+\]
+と書くと、(SN)の自由係数への作用は
+\[
+\begin{aligned}
+ x'_2&=x_2-2p,&x'_4&=x_4+q-v,&x'_3&=x_3,\\
+ x'_0&=x_0-2pu+px_3-q^2-2qx_4+ux_2+2z.
+\end{aligned}
+\]
+従って$x_2,x_4,x_0$を全て零にできる。
+残る対角作用は$x_3\mapsto(r/s)x_3$なので、$x_3=0,1$の二軌道となる。
+この零・非零は内在的な残余不変量であり、二軌道の間に同型はない。
+
+規格化した関係に対し、新しい生成元を$4a,2b,4c-b,d$とすると(SC)を得る。
+順序$a<d<b<c$で四つの三次重なりが全て解消する。
+両方の双対は次数0から5で次元$1,4,6,4,1,0$を持ち、次数4への三積対合は全て非退化である。
+従って二次PBW性とFrobenius双対性により、両方が対象となる。
+
+全自己同型も同じ計算から得られる。
+実交換子$ad$を固定するので、二直線$a,b$を交換する成分は残らない。
+対角部分は$w=t=s$、単冪部分は$p=0$, $v=q$, $z=q^2/2$である。
+$x_3=1$を保つ場合はさらに$r=s$となる。
+上の生成元変更と加法パラメータの取り直しにより(SA)となり、その二加法パラメータは可換する。
+これで全同型と全自己同型を尽くした。
+\end{proof}
+
+\texttt{verify\_cy\_one\_commutator\_split\_conic.py}は、全巡回核、
+三つの交換子位置の全Schur式、除外枝の自由商・実平方、残る全係数作用、
+生成元変更、二型のPBW・Frobenius性、および全自己同型行列を検証する。

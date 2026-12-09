@@ -1,0 +1,24 @@
+FIELD_TOWER_READY 0.009035426999616902
+SCALED_ORIGINAL_6_RELATIONS_READY 0.051311642997461604
+SCALED_ORIGINAL_256_TENSOR_READY 0.1694521059980616
+Traceback (most recent call last):
+  File "/workspace/as4/work/5428_universal_Sunit_generic_point.py", line 56, in <module>
+    Q,psi,up,um=point(F,R,chart);print('GENERIC_POINT_CHART_PASS',chart,'extra_extension',Q is not F,time.monotonic()-st,flush=True);break
+                ^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/first_I_resonant_fzero_uniform_Koszul.py", line 36, in point_quadratic
+    left=null(list(map(list,zip(*mu))),6,F);assert len(left)==3
+                                                   ^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "/workspace/as4/work/5428_universal_Sunit_generic_point.py", line 56, in <module>
+    Q,psi,up,um=point(F,R,chart);print('GENERIC_POINT_CHART_PASS',chart,'extra_extension',Q is not F,time.monotonic()-st,flush=True);break
+                ^^^^^^^^^^^^^^^^
+  File "/workspace/as4/code/first_I_resonant_fzero_uniform_Koszul.py", line 36, in point_quadratic
+    left=null(list(map(list,zip(*mu))),6,F);assert len(left)==3
+                                                   ^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "/workspace/as4/work/5428_universal_Sunit_generic_point.py", line 59, in <module>
+    else:raise AssertionError('NO_POINT_CHART')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: NO_POINT_CHART

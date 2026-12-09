@@ -1,0 +1,216 @@
+\clearpage
+\section{十二共有係数非零・可逆主ブロックの候補分類}
+\label{sec:cy-zero-commutators-four-simple-full-shared-invertible-reduction}
+前節により残った十二共有係数非零の部分で、
+$x_1=x_3=x_4=1$と規格化する。
+今回は$B$の左上主ブロック
+\[
+ M=\begin{pmatrix}p&1&1\\1&q&1\\1&1&r\end{pmatrix},\qquad
+ \Delta=pqr-p-q-r+2\ne0
+ \tag{FT1}
+\]
+と、その全monomial軌道を扱う。以下の正則性の主張は有理関数体上の一般点についてである。
+
+\begin{theorem}\label{thm:cy-zero-commutators-four-simple-full-shared-invertible-reduction}
+この部分の全$D=0$解は、通常の線型変換を除いて、次の二符号の二パラメータ族
+$\mathcal P^\eta_{\lambda,r}$で尽くされる。
+\[
+\begin{gathered}
+ a=2\lambda^2+2\lambda+1,\quad b=2\lambda+1,\quad d=a-br,\\
+ e=(\lambda+1)r-a,\quad f=ar-2\lambda a-1,\qquad
+ \lambda(\lambda+1)(r-1)adef\ne0,\quad \eta=\pm1.
+\end{gathered}\tag{FT2}
+\]
+全係数は
+\[
+\begin{gathered}
+ g=0,\quad x_0=x_1=x_3=x_4=1,\quad x_2=(ar-b)/d,\quad x_5=r,\\
+ x_6=x_8=\frac{\eta i(\lambda+1)}{8\lambda},\quad
+ x_{10}=x_{11}=-\frac{\eta i\lambda}{8(\lambda+1)},\\
+ x_7=\frac{\eta i(\lambda+1)f}{8\lambda d},\quad
+ x_{12}=\frac{\eta ie}{8(\lambda+1)},\quad
+ x_{15}=\frac{\eta ib}{8\lambda(\lambda+1)},\quad
+ x_{17}=-x_{16}=\frac{\eta ia}{8\lambda(\lambda+1)},\\
+ x_{13}=-\frac1{64},\quad x_{18}=\frac a{64\lambda^2},\quad
+ x_{19}=\frac a{64(\lambda+1)^2},\quad
+ x_{20}=-\frac{ab}{64\lambda^2(\lambda+1)^2},\\
+ x_{14}=-\frac{(\lambda+1)^2r-a}{64(\lambda+1)^2},\qquad
+ x_9=-\frac{(\lambda+1)^2(ar-4\lambda^2-2\lambda-1)}{64\lambda^2d}
+\end{gathered}\tag{FT3}
+\]
+である。この族は$\mathbb Q(i)(\lambda,r)$上でKoszulな四次元CY型AS正則代数であり、
+Hilbert級数$(1-t)^{-4}$を持つ。
+従って、標数零の代数閉体で$\lambda,r$が$\mathbb Q$上代数的独立なら対象となる。
+
+全通常同型の必要十分条件は、パラメータが次の四変換の同じ軌道にあることである。
+\[
+\begin{array}{c|ccc}
+ &\lambda'&r'&\eta'\\\hline
+ 1&\lambda&r&\eta\\
+ (cd)&-\lambda-1&(ar-b)/d&-\eta\\
+ (ab)&-\lambda-1&\{a-(\lambda+1)^2r\}/\lambda^2&\eta\\
+ (ab)(cd)&\lambda&\{4\lambda^2+2\lambda+1-ar\}/d&-\eta
+\end{array}\tag{FT4}
+\]
+全許容値で次数付き自己同型群はスカラー$\mathbb G_m$である。
+共有支持の本数により、この族は前節までの十二辺未満の族から分離される。
+全ての特殊化での正則性は後の定理\ref{thm:cy-zero-commutators-four-simple-full-shared-all-regular}で解決する。全頂点で主ブロックが特異になる部分は後の定理\ref{thm:cy-zero-commutators-four-simple-singular-rank-two-excluded}までで排除する。
+\end{theorem}
+
+\begin{proof}
+\paragraph{ブロックによる全候補の被覆}
+$H=A_{\{0,1,2\},\{3,4,5\}}$とし、
+\[
+ B=\begin{pmatrix}M&L\\N&Q\end{pmatrix},\qquad
+ A=\begin{pmatrix}0&H\\H^t&0\end{pmatrix}
+\]
+と分ける。$D$の左上が零であることは
+$MH^{-t}N+N^tH^{-1}M=0$と同値である。
+$\Delta\ne0$なので、その全解は
+\[
+ N=H^t\operatorname{adj}(M)Z,\qquad
+ Z=\begin{pmatrix}0&h_1&h_2\\-h_1&0&h_3\\-h_2&-h_3&0\end{pmatrix}
+ \tag{FT5}
+\]
+となる。$L$は元のCY係数条件により$N$から線型に定まる。
+交差ブロックを零とする$Q$は一意に
+\[
+ Q=\frac1\Delta H^t\operatorname{adj}(M)
+ \{(C+gJ)_{\{0,1,2\},\{3,4,5\}}-N^tH^{-1}L\}
+ \tag{FT6}
+\]
+である。元の$B$の形へ戻るための条件は
+$Q_{01}=Q_{10},Q_{02}=-Q_{20},Q_{12}=Q_{21}$の三式である。
+さらに$D$の右下に対応する
+$L^tH^{-t}Q+Q^tH^{-1}L$の六式を課す。
+この六式では三次項が恒等的に相殺され、$h_1,h_2,h_3$の一次式になる。
+分母$16\Delta$を払った係数行列を$\Lambda$とすると、三つの対角成分に対応する行の小行列式は
+\[
+ -256\lambda(\lambda+1)\Delta^2
+ g(8g-\lambda)(8g-\lambda-1)(p-1)(q-1)(r-1)
+ \tag{FT7}
+\]
+である。全共有係数非零では$N\ne0$なので、$\Lambda$の階数は高々2である。
+
+$a$を固定する残り三生成元の置換と対角再規格化は、$p,q,r$を置換する。
+同時に三つの値$g=0,\lambda/8,(\lambda+1)/8$を互いに移す。
+全六作用の全$A,C+gJ$ブロックと$B$の主ブロックを検算している。
+従って、三つの根に属さない$g$では$p=1$に、根に属する場合は$g=0$に移してよい。
+
+前者では$\Delta=(q-1)(r-1)$である。
+三対角式を非零因子$g,8g-\lambda,8g-\lambda-1$で割り、
+$\lambda,\lambda+1,q-1,r-1$のみを単元とする消去を行うと
+\[
+ (h_1,h_2,h_3)=s\left(
+ \frac{\lambda(q-1)}{(\lambda+1)(r-1)},\ 1, -\frac{\lambda(qr-1)}{r-1}\right).
+ \tag{FT8}
+\]
+$s=0$は$N=0$なので不可能である。
+残りの三一次式を$s$で割り、
+$\lambda(\lambda+1)(q-1)(r-1)g(8g-\lambda)(8g-\lambda-1)$で飽和したイデアルは$qr-1$を含む。
+一方(FT5),(FT8)から
+\[
+ x_{16}=-\frac{\lambda^2s(q-1)(qr-1)}{2(\lambda+1)(r-1)},\qquad
+ x_{17}=\frac{s(\lambda+1)(qr-1)}2
+\]
+であり、全共有係数非零に矛盾する。
+
+次に$g=0$とする。$\Lambda$の全三次小行列式を$\lambda(\lambda+1)\Delta$で飽和したイデアルは
+\[
+ (p-1)(pr-1),\qquad(p-1)(q-r)
+ \tag{FT9}
+\]
+を含む。$p\ne1$では$p=1/r,q=r$となり、$r\ne0,1$である。
+全$\Lambda$の核を$\lambda,\lambda+1,r,r-1$の単元だけで計算すると$(0,0,s)$に限られる。
+このとき$N$の第一列が零、特に$x_6=x_{10}=0$となり不可能である。
+
+残る$p=1$では、同じ小行列式の飽和イデアルから
+\[
+ 2\lambda^2(q-r)-(2\lambda+1)(q+1)(r-1)=0
+ \tag{FT10}
+\]
+を得る。これは$q d=ar-b$である。
+\[
+ b(ar-b)+ad=a^2-b^2=4\lambda^2(\lambda+1)^2
+\]
+なので$d=0$は不可能であり、$q=(ar-b)/d$と解ける。
+このとき$\Delta=2(\lambda+1)^2(r-1)^2/d$なので$r\ne1$である。
+全$\Lambda$の核は
+\[
+ (h_1,h_2,h_3)=s\left(
+ \frac{2\lambda(\lambda+1)}d,\ 1,\frac{a(r-b)}d\right).
+ \tag{FT11}
+\]
+ここでも全pivotは$\lambda,\lambda+1,r-1,d$の単元である。
+(FT6)の三つの対称条件は、非零な単元倍を除いて一つの式
+\[
+ 64\lambda^2(\lambda+1)^4(r-1)^2s^2+d^2=0
+ \tag{FT12}
+\]
+に一致する。従って$s=\eta id/(8\lambda(\lambda+1)^2(r-1))$である。
+全係数を復元すると(FT3)となり、逆に全$D$へ代入すれば零となる。
+共有係数が全て非零である条件を読むと、正確に(FT2)を得る。
+この被覆では、一般点でだけ可逆なpivotを用いて特殊値を捨てていない。
+
+\paragraph{有限apolar代数の変形による一般点の正則性}
+$\mathbb F=\mathbb Q(i)(\lambda)$、$r_0=a/(\lambda+1)$、
+$\mathcal D=\mathbb F[r]_{(r-r_0)}$とし、まず$\eta=1$を扱う。
+(FT3)は$r=r_0$でも定義される。
+トップテンソルの二対二平坦化を
+\[
+ W=UAU^t+UBK^t+KB^tU^t+KCK^t=RAR^t
+ \tag{FT13}
+\]
+と書く。ここで$K$は反対称テンソルの基底行列である。
+$\ell_U R=I_6$となる定数左逆行列$\ell_U$があり、
+$\det A=-\lambda^2(\lambda+1)^2/64$は係数体の単元である。
+従って二対二平坦化の像は$\mathcal D$上自由階数6で、核と商は特殊化と両立する。
+一対三と三対一平坦化には、それぞれ$r=r_0$で
+\[
+ \frac{(\lambda+1)^2(2\lambda+1)}{4a}
+ \tag{FT14}
+\]
+となる四次小行列式がある。四対零には値1の成分がある。
+よって全平坦化像は$\mathcal D$上で自由階数$1,4,6,4,1$を持つ。
+ここで$2\lambda+1$や$a$は$\mathbb F$の非零元であり、この議論は$\lambda$の全特殊化についてではない。
+
+$W$による右収縮の核を各次数のイデアルとし、五次以上を全て零とする有限apolar代数を作る。
+巡回恒等式によりこれは両側イデアルであり、上の単元小行列式により、
+得た代数は全次数で有限自由、特殊化と両立する。
+この段階で二次生成やKoszul性を仮定しない。
+
+$r=r_0$では$x_{12}=0$となる。
+列置換$(3,1,2,0)$の後、置換後の$x_0,x_1,x_4$を$b_0,b_1,b_4$と書いて
+\[
+ \operatorname{diag}(1,b_4,b_0b_4/b_1,b_1)
+ \tag{FT15}
+\]
+を施すと、トップテンソル全256係数が、非零な全体係数を除いて
+$T^+_{1/\lambda}$のトップテンソルと一致する。
+従って特殊ファイバーは前節までに一般点のKoszul性を証明した$T$の有限双対である。
+補題\ref{lem:generic-koszul-flat-fiber}から、有限apolar代数の一般ファイバーはKoszul、従って二次生成である。
+二次成分は元の関係空間の直交補空間なので、その二次双対は(FT3)の代数に一致する。
+収縮の定義によるFrobenius性と合わせて、一般点の四次元AS正則性を得る。
+負符号は係数の共役による。
+全代数的特殊値や一つのZariski開集合全体についての正則性は、この議論からは主張しない。
+
+\paragraph{全通常同型}
+対称関係空間の安定化群はmonomial群である。
+非零の共有係数があるため、$\lambda$も関係グラフから復元される。
+実際$Z=B^tA^{-1}$なら$Z_{1,5}/Z_{0,4}=\lambda$であり、ここでは$x_1=1$により分母が非零である。
+従って全24置換と対角再規格化を調べれば、通常同型の必要条件を失わない。
+$g=0$を保つ置換は八つだけである。
+$x_1=x_3=x_4=1$の再規格化は、スカラーを除いて
+$\operatorname{diag}(1,b_4,b_3,b_1)$に一意に定まる。
+八つのうち四つでは、規格化後の$x_0-1$が(FT2)の単元となり、$x_0=1$に戻らない。
+残る四つについて全係数を照合すると、正確に(FT4)となる。
+その変換は許容域を保ち、十分性も与える。
+
+符号を反転する二変換には固定点がない。
+符号を保つ非恒等変換$(ab)$が固定するには$\lambda=-1/2$が必要で、この値では$r'=2-r$となる。
+固定点$r=1$は許容域から除かれている。
+従って全自己同型はスカラーである。
+非次数付き同型の存在はBell--Zhangによる次数付き同型への帰着を用いる。
+\end{proof}
+
+四つの主ブロックが全て特異な場合は 定理\ref{thm:cy-zero-commutators-four-simple-singular-rank-one-excluded} と 定理\ref{thm:cy-zero-commutators-four-simple-singular-rank-two-excluded} で排除する。可逆な場合の $P$ 族の全許容値での正則性は 定理\ref{thm:cy-zero-commutators-four-simple-full-shared-all-regular} に従う。

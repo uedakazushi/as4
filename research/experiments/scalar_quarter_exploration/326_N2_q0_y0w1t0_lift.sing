@@ -1,0 +1,1 @@
+< "work/326_N2_q0_y0w1t0_data.sing";ideal T=H[5]^2;matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){if(W[aa,bb]!=0){write("work/326_N2_q0_y0w1t0_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}}quit;

@@ -1,0 +1,159 @@
+\subsection{半単純星型の一交換子における全水平二次束の完了}
+\label{subsec:scalar-minus-one-odd-star-horizontal-complete}
+
+単根 $t$ の平方係数を持たない水平束
+$\pi_S R=t\mathbin{\odot}L+D$, $D\subset\operatorname{Sym}^2 L$、
+$\dim D=2$ の全対象を記す。前節の四単点の族に、次の二族を加えれば尽きる。
+\begin{enumerate}
+\item $U=\langle x,y\rangle$ 上の独立二次形式 $Q_1=A x^2+B\{x,y\}+C y^2$,
+$Q_2=D_0x^2+E\{x,y\}+F y^2$ に対し
+\[
+ [x,y]=0,\quad [y,z]=Q_1,\quad[z,x]=Q_2,\quad
+ \{x,t\}=\{y,t\}=0,\quad \{z,t\}=(B-D_0)[x,t]+(C-E)[y,t].
+\]
+\item 一つの二重点と二つの単点を持つ水平束の族は $v,m\in k$ に対し
+\begin{align*}
+ &xy=zt,\qquad yx=-tz,\qquad [x,z]+v[y,z]+[z,t]=0,\\
+ &\{x,t\}+m[y,z]-v[z,t]=0,\qquad y^2+z^2=[y,z],\qquad
+ \{y,t\}+[z,t]=0 .
+\end{align*}
+同型は $(v,m)\sim(\lambda v,\lambda^2m)$ のみである。
+\end{enumerate}
+両族の全許容値が Koszul AS 正則である。
+
+\paragraph{水平方向の同時正規化.}
+水平二形式を $Q_1,Q_2$ とし、
+対称側を $t\mathbin{\odot}L,D$、交代側を $\bigwedge^2L,L\wedge t$ に分ける。
+第\ref{subsec:scalar-minus-one-odd-star-four-horizontal-points}節の
+$A,V,C,D_0,F$ と同じブロック記法をこの段落で用いる。
+$t^2$ が出ないので曲率の最後の三次は常に $A$ である。
+最後の三列が純交代で階数高々一、
+$A=0$ のとき初めの六方向は可逆、$A\ne0$ のとき
+$A=\delta ww^{\mathsf T}$、$F=r w^{\mathsf T}$ と書いて一方向を消去した
+六次主ブロックが既に階数五以上である、という前節の証明は
+水平束の特異性を問わず成立する。従って $V$ は階数二である。
+その二列を $x,y$ に取る。一般の水平二形式を
+\[
+ Q_1=\begin{pmatrix}a&b&X\\b&c&Y\\X&Y&Z\end{pmatrix},\qquad
+ Q_2=\begin{pmatrix}d&e&U_0\\e&f&V_0\\ U_0&V_0&W\end{pmatrix}
+\]
+とすると
+\[
+ F=\begin{pmatrix}U_0&V_0&W\\-X&-Y&-Z\\b-d&c-e&Y-U_0\end{pmatrix}.
+\]
+$A=0$ なら主六次ブロックの Schur 条件は
+$V^{\mathsf T}F=0$, $C=-V^{\mathsf T}D_0 V$ である。
+従って二形式はともに $x,y$ 上にあり、$D_0$ の初めの二行二列が零なので $C=0$。
+逆に独立な任意の二元形式でこの二条件が成立する。
+平坦化の六列が第一族の表示を与える。
+内側の $x,y,t$ を整列し、$z$ を右端へ動かす三規則の補正は全てこの三文字だけである。
+四つの三次縮約により二十個の三次整列語が独立となり、
+二次 PBW、Koszul 性、Frobenius 双対から主張が従う。
+
+$A\ne0$ なら前節の消去後の曲率を $D'=D_0-rr^{\mathsf T}/\delta$ と書く。
+六次主ブロックが階数五なので
+$\delta w^{\mathsf T}D'w=1$、その核に対応する拡大列の条件は
+$V^{\mathsf T}D'w=0$ である。ゆえに $w\notin\langle x,y\rangle$。
+この線を第三軸 $z$ とし、$t$ のスカラーで $A=zz^{\mathsf T}$ にできる。
+$F$ の初めの二列は零となるので、
+二つの水平形式は $z^2$ の項と二元形式の和で、
+$X=Y=U_0=V_0=0$, $d=b$, $e=c$ である。
+$(Z,W)$ がともに零なら $D'$ の左上二次は零で $C=0$、
+すると $D'_{33}=0$ で矛盾する。$z^2$ 係数ベクトルを
+$\langle x,y\rangle$ の基底変更と束の双対基底変更で $(1,0)$ に正規化する。
+この変更後にも二混合列は $x,y$ 自身であり、必要なら $t$ のスカラーで $A$ を再正規化できる。
+
+$C=\left(\begin{smallmatrix}m&n\\n&o\end{smallmatrix}\right)$ として
+残余の三条件は
+$(1-c)m=fn$, $bm=-(c+1)n$, $o=1+am+bn$ となる。
+残る $D'_{33}=1$ にこの $o$ を代入した式と最初の二式を $(m,n,1)$ の
+三元線型式と見ると、係数行列式が $-(bf-c^2+1)^2$ である。
+従って純二元の第二形式 $\left(\begin{smallmatrix}b&c\\c&f\end{smallmatrix}\right)$ は非退化である。
+その二因子を座標 $x,y$ に取り直し、束の基底を
+$Q_1=A_1 x^2+C_1y^2+z^2$, $Q_2=\{x,y\}$ とする。
+このとき対応する二混合ベクトルは
+$(u,v,0)$ と $(A_1v,C_1u,0)$ である。
+これは $F$ の最初の二列が零であること、すなわち二元部分の
+$V_1\otimes Q_{1,U}+V_2\otimes Q_{2,U}$ が完全対称であることから従う。
+従って $A_1=C_1=0$ は不可能である。両者が非零なら $Q_2=0$ の
+二直線で $Q_1=0$ がそれぞれ二単点を与え、前節で尽くされる。
+
+\paragraph{二重点の正則性.}
+残る形を $A_1=0,C_1=1$ に取れる。二混合列の独立から $u\ne0$。
+$F$ の第三列の初めの二成分は $(v,-u)$ となる。
+$D'_{33}=1$ と残りの三条件は
+\[
+ o=1,\qquad (1-u^2)m+2nuv=0,\qquad (u^2+1)n=0,\qquad o=u^4.
+\]
+$z$ と $t$ の符号を同時に変えることで $u$ の二符号は同じになる。
+$u=i$ なら $m=-nuv$。$v\ne0$ では、$x,y,z,t$ のスカラーで $v=1$ とできる。
+このとき元の六列について $\mathbb Q(i)(n)$ 上の商次元は
+$1,4,10,20,37$ である。$v\ne0$ の開部分全体で四次元数は少なくとも三十七なので、
+元の関係行列の階数の特殊化により $v=0$ を含む全平面で同じ下界が成立する。
+$u=1$ では $n=0$、$v,m$ は任意で、元行列は第二族の表示になる。
+内側の $y,z$ の二元関係の係数行列は
+$\left(\begin{smallmatrix}1&-1\\1&1\end{smallmatrix}\right)$ で非退化である。
+適当な二元基底で一つの逆順対を整列する二次 PBW 規則にできる。
+また $xy=zt$, $tz=-yx$ と第五式以外の関係により
+$ty\mapsto-yx-(y+z)t$、
+$xz\mapsto zx-zt-yx-v[y,z]$ となり、
+全ての外側文字 $x,t$ を内側 $y,z$ の右へ動かせる。
+外側の $tx$ は $-xt$ と外側一文字以下の補正に変わる。
+内側を基底変更しても混合四方向の規則はグラフのままである。
+総次数内で外側の個数、外内の逆順対数、最後に内外それぞれの辞書式順序を用いて降下し、
+四つの三次縮約から二次 PBW と AS 正則性が従う。
+\path{code/verify_scalar_minus_one_odd_star_horizontal_complete.py}
+は曲率、二乗の行列式、二重点上の六列と有理関数体上の三十七次元を再現する。
+
+\paragraph{第二族の群.}
+$U=\langle x,y\rangle$ と $kz$ は二混合列の像と $A$ の像として内在的である。
+$Q_2$ は唯一の純二元方向で、その因子線は $x,y$ である。
+$Q_1$ の二元部を $Q_2$ で割った類により $y$ も区別され、全写像は対角になる。
+$A_{zz}=1$ の正規化により、$x,y,z,t$ 上は順に
+$\alpha,\beta,\epsilon\beta,\epsilon\alpha$ ($\epsilon^2=1$)。
+$u\mapsto\epsilon u$, $v\mapsto\epsilon(\beta/\alpha)v$,
+$m\mapsto(\beta/\alpha)^2m$, $n\mapsto(\beta/\alpha)n$ である。
+$u=1$ を保つ場合は $\epsilon=1$ であるから冒頭の同型条件を得る。
+全自己同型群は $\lambda v=v,\lambda^2 m=m$ を満たす比
+$\lambda=\beta/\alpha$ の全対角写像で、全ての値で単冪元は恒等だけである。
+
+\paragraph{第一族の群と二元形式の軌道.}
+二元テンソル $P=x\otimes Q_1+y\otimes Q_2$ に対し、完全対称化の二元三次形式を $f_3$、
+初めの二添字の交代化から得る $U\otimes\det U$ の元を $b_1$ とする。
+これらは $U\otimes\operatorname{Sym}^2 U=\operatorname{Sym}^3 U\oplus(U\otimes\det U)$
+によって $P$ を決める。$U$ は混合列の像であり、
+$L=U\oplus kz$ 上の変換は
+$\left(\begin{smallmatrix}S&w\\0&d\end{smallmatrix}\right)$、
+$t\mapsto st$ と書ける。奇トップ正規化により
+\[
+      P'=(S\otimes\operatorname{Sym}^2 S)P/(d\det S) .
+\]
+したがって同型は二元テンソルの射影軌道に等しい。
+非零な $f_3,b_1$ の射影因子を列挙し、種類と重複度を保つ
+因子対応を試す。三点以上なら各対応で一意の二元射影変換が定まり、
+二点なら対応後の対角 $\operatorname{diag}(1,c)$ と必要なら二軸交換、
+一点ならその線を保つ三角変換に絞られる。最後に両元を\emph{共通の}
+スカラーで送るかを上式で検査する。二点なら各対角指標の一変数二項式、
+一点なら $b_1\ne0$ で $f_3=0$ または同じ線の三乗なので対角成分の一式である。
+$b_1=0$ の単一三重因子は二混合列が独立でないため除かれる。
+
+$H$ を $P$ の射影安定化群の $\operatorname{GL}_2$ 逆像とし、
+$SP=\chi(S)P$ と書く。全自己同型は上記の $S\in H$,
+$d=\chi(S)/\det S$, $w\in U$, $s\ne0$ の全てである。
+射影因子が二つ以上なら $H$ の単冪元は恒等に限る。
+従って単冪共役は平行移動 $w$ を作用 $w\mapsto (S/d)w$ で割ったものとなる。
+三因子以上では有限、二因子では対角指標と可能な軸交換による上の明示的な軌道判定となる。
+その中央化群は $(S/d)w=w$ を課し、変換自身の平行移動と $s$ は任意である。
+
+一点の場合はその因子を $x$ とする。$f_3\ne0$ なら射影安定化群は
+$y\mapsto y+cx$ の加法群である。実際、$x^3$ と $x\det U$ の
+倍率が同じため二対角のスカラーが等しい。$f_3=0$ なら全 Borel 群である。
+いずれも単冪元は $L$ 上で
+$N(c,p,q)=I+cE_{12}+pE_{13}+qE_{23}$、$t$ 上で恒等である。
+$N$ 同士の共役は $c,q$ を保ち、$(c,q)\ne(0,0)$ なら $p$ を自由に動かし、
+$(c,q)=(0,0)$ なら $p$ も保つ。$f_3=0$ のときだけ
+$(c,q)\mapsto(c/r,rq)$ ($r\ne0$) をさらに許す。従って両軸の零非零と、
+両方非零なら積 $cq$ がこの追加作用の完全不変量となる。
+中央化群は全群の上三角 $L$ 行列と $N(c,p,q)$ の可換条件であり、
+行列を $\left(\begin{smallmatrix}a&b&p'\\0&d_2&q'\\0&0&a\end{smallmatrix}\right)$ と書けば
+$(a-d_2)c=(d_2-a)q=0$, $bq=cq'$ である。$t$ のスカラーは常に自由である。

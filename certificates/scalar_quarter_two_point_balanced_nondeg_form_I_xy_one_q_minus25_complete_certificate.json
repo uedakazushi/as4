@@ -1,0 +1,155 @@
+{
+  "status": "PASS_Q_MINUS25_ORIGINAL_EIGHT_REDUCED_KOSZUL_AS_COMPLETE",
+  "scope": "Allclosed t0,xy1,x³=-25: original Punit/rank6 candidate scheme8reducedKoszulASpoints, finite6 andinfinity2; fourclasses/Nak,AutGm.",
+  "input_sha256": "19edc9293a83f89591767a5384bb56903a59048524dbd01da9a841768a495714",
+  "charts": [
+    {
+      "q": "-25",
+      "chart": "finite",
+      "quotient_length": 6,
+      "QQ_basis_size": 15,
+      "independent_S_pairs": 105,
+      "independent_original_inputs": 32,
+      "standard_monomials": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "q": "-25",
+      "chart": "boundary_one",
+      "quotient_length": 2,
+      "QQ_basis_size": 10,
+      "independent_S_pairs": 45,
+      "independent_original_inputs": 33,
+      "standard_monomials": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "q": "-25",
+      "chart": "boundary_zero",
+      "quotient_length": 0,
+      "QQ_basis_size": 1,
+      "independent_S_pairs": 0,
+      "independent_original_inputs": 33,
+      "standard_monomials": []
+    }
+  ],
+  "finite_old_certificate_unit_checks": [
+    {
+      "branch": "rational",
+      "target": "25*n^6-1",
+      "all_old_source_point_and_inverse_norm_factors_unit": true
+    },
+    {
+      "branch": "quadratic",
+      "target": "n^3-5",
+      "all_old_source_point_and_inverse_norm_factors_unit": true
+    }
+  ],
+  "finite_AS_points": 6,
+  "infinity_AS_points": 2,
+  "original_candidate_scheme_length": 8,
+  "scheme_reduced": true,
+  "all_original_candidates_are_Koszul_AS": true,
+  "classes_per_Nak_sign": 4,
+  "graded_automorphism_group_each": "Gm",
+  "full_AS4_classification": false,
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "seconds": 7.022747917013476
+}

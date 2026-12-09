@@ -1,0 +1,6 @@
+from pathlib import Path
+s=Path('work/7235_fifteen_QQ_known_unit_row_span.hpp').read_text();s=s[s.index('inline RowMonomialWitness exact_row_monomial_span('):s.index('inline std::string row_witness_json(')];s=s.replace('exact_row_monomial_span','exact_polynomial_virtual_source_span')
+s=s.replace('for(size_t factor=2;factor<SF.size();factor++){','std::vector<Pol>targets;for(size_t a=2;a<SF.size();a++){targets.push_back(SF[a]);for(size_t b=a;b<SF.size();b++){Pol p;fmpz_mpoly_mul(p.p,SF[a].p,SF[b].p,CTX);targets.push_back(std::move(p));}}\n  for(size_t factor=0;factor<targets.size();factor++){')
+s=s.replace('SF[factor]','targets[factor]').replace('w.factor_index=shift?-3:int(factor);','w.factor_index=-3;').replace('if(shift){RatUnit raw;raw.n=P;w.target_unit_polynomial=numerator_string(raw);}','{RatUnit raw;raw.n=P;w.target_unit_polynomial=numerator_string(raw);}')
+p=Path('work/7278_polynomial_source_shift_completion.hpp');text=p.read_text();text=text.replace('// Virtual monomial multiples',s+'\n// Virtual monomial multiples').replace('auto w=exact_row_monomial_span(v);','auto w=exact_polynomial_virtual_source_span(v);');p.write_text(text)
+print('EXTENDED_EXACT_VIRTUAL_TARGET_SEARCH_TO_KNOWN_FACTOR_PAIRS')

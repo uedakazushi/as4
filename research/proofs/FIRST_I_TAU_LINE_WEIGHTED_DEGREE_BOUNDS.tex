@@ -1,0 +1,90 @@
+\section{疎割当と重み付き先頭階数による有限例外の縮小}
+\label{sec:first-I-tau-line-weighted-degree-bounds}
+前節で定義した\emph{同じ}整数多項式$\Delta$を使う。
+別の有限体行列式へ取り替えることなく、元行列の全非零成分の次数と整数先頭係数から上界を改善する。
+
+\begin{theorem}\label{thm:first-I-tau-line-weighted-degree-bounds}
+(TL3)の指定行列式は
+\[
+ \deg\Delta\le617,\qquad
+ \tau^{374}(\tau-2)^{12}(\tau-4)^{34}\mid\Delta,
+ \qquad\Delta(3)\ne0.                                  \tag{TB1}
+\]
+従って$x=y=1$、$\tau\ne0,4$における三構成一次式のAS必要性について、
+既処理の$\tau=2$以外にまだ処理を要する係数値は高々
+\[
+ 617-374-12-34=197                                    \tag{TB2}
+\]
+個である。これは全$\tau$のAS十分性や、全AS4の未処理集合の上界ではない。
+\end{theorem}
+\begin{proof}
+$A=S_{\Gamma,C}$、$n=1132$とし、非零成分を$A_{ij}$と書く。
+元係数を新しく再生成し、全$121542$非零成分について
+\[
+ \ell_{ij}=\operatorname{ord}_{0}A_{ij},\qquad
+ h_{ij}=\deg A_{ij},\qquad d_j=\max_i h_{ij}
+                                                               \tag{TB3}
+\]
+を得る。$\sum_jd_j=1804$である。
+各非零成分を行頂点と列頂点を結ぶ辺とみなす。
+二つの整数割当問題で、全辺を満たす双対整数と完全matchingを保存する：
+\[
+ \begin{array}{c|c|c}
+ \text{辺cost}&\text{全辺の双対不等式}&\text{matching costと双対和}\\\hline
+ \ell_{ij}&u_i+v_j\le\ell_{ij}&359\\
+ d_j-h_{ij}&u'_i+v'_j\le d_j-h_{ij}&1123
+ \end{array}                                                    \tag{TB4}
+\]
+検証には最適化手続の正しさを仮定せず、全辺の不等式、matchingの全単射性、
+matching costと双対和の一致だけを厳密に確認する。
+任意の行列式項は完全matchingを与えるので、これだけで
+$\operatorname{ord}_0\Delta\ge359$、$\deg\Delta\le1804-1123=681$を得る。
+
+さらに二つの先頭行列を整数上で作る。
+まず全成分が多項式となる行列
+\[
+ A_0(\tau)_{ij}=\tau^{-u_i-v_j}A_{ij}(\tau)
+ \quad\Longrightarrow\quad
+ \det A_0(\tau)=\tau^{-359}\Delta(\tau)                 \tag{TB5}
+\]
+を考える。重みが負でも、(TB4)により非零成分の全指数は非負である。
+次に$\sigma$を新変数とし、$a_i=-u'_i$、$b_j=d_j-v'_j$と置くと
+\[
+ A_\infty(\sigma)_{ij}
+       =\sigma^{a_i+b_j}A_{ij}(\sigma^{-1}),\qquad
+ \det A_\infty(\sigma)=\sigma^{681}\Delta(\sigma^{-1})   \tag{TB6}
+\]
+も多項式行列となる。
+二つの定数先頭行列と元行列の$\tau=4$評価の完全階数は
+\[
+ \operatorname{rank}_{\mathbb Q}A_0(0)=1117,\qquad
+ \operatorname{rank}_{\mathbb Q}A_\infty(0)=1068,\qquad
+ \operatorname{rank}_{\mathbb Q}A(4)=1098.               \tag{TB7}
+\]
+これは有限体での階数下界ではなく、有理数上で全残余列が零になるまで行った整数消去による等式である。
+非零整数ピボットで分数を払って列を更新し、列内容の非零整数だけで割るので、各段階は有理数上可逆である。
+最後の非零列が全てなくなることも検査する。
+
+前節の行列式の階数欠損補題を(TB5)--(TB7)へ適用すると
+\[
+ \begin{split}
+ \operatorname{ord}_0\Delta&\ge359+(1132-1117)=374,\\
+ \deg\Delta&\le681-(1132-1068)=617,\\
+ \operatorname{ord}_4\Delta&\ge1132-1098=34.
+ \end{split}                                                    \tag{TB8}
+\]
+前節の$\operatorname{ord}_2\Delta\ge12$を加える。
+標数零では三つの一次因子は互いに素なので、それらの積が$\Delta$を割る。
+$\Delta(3)\ne0$は前節の独立整数証拠で保持される。
+残る根の数は次数から上記三重複度を引いた値以下である。
+$0,4$は対象外、$2$のAS必要条件は既処理なので、(TB2)を得る。
+\end{proof}
+
+\paragraph{再検証と残る命題。}
+\path{code/verify_first_I_tau_line_degree_bounds.py}が、元$1665$源の全係数を再生成し、
+全$121542$辺、二つの整数双対証拠、三つの完全有理数階数、
+実際の辺不等式を壊す負例を検証する。
+証明書は\path{certificates/first_I_tau_line_degree_bounds.json.gz}である。
+疎消去は各行列$120$秒、二GiB、百万更新、二百万格納成分、係数四万bitの有限上限を持つ。
+行列式の展開も、旧停滞RF求解の再実行も必要としない。
+残る高々$197$係数値の必要条件と、全閉値のAS十分性・全同型を引き続き扱う。

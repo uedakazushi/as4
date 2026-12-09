@@ -1,0 +1,79 @@
+\clearpage
+\section{一点混合軸ネットの平方なし横断旗}
+\begin{theorem}\label{thm:scalar-quarter-one-point-mixed-axis-net-transverse-cd-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持、
+平面制限 $D_1=\langle c^2,d^2,b(c+d)\rangle$ とする。
+$U\cap aV=\langle ac,ad\rangle$ の全持ち上げは目標 AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+全グラフは
+\[
+ V(t,u,v,w,x,y)=\langle ac,ad,c^2+ta^2+uab,d^2+va^2+wab,b(c+d)+xa^2+yab\rangle
+                                                               \tag{Q1MC-1}
+\]
+である。$a=1$ の平面外基点方程式は $c=d=0$、$T+bB=0$、
+$T=(t,v,x),B=(u,w,y)$ である。従って一点支持は $B=0,T\ne0$ または $\operatorname{rank}(T,B)=2$ と同値である。
+次の作用は旗を保存する。
+\[
+\begin{aligned}
+ b\mapsto b+X(c-d):\quad &(x,y)\mapsto(x+X(v-t),y+X(w-u)),\\
+ b\mapsto b+La:\quad &(t,v,x)\mapsto(t+Lu,v+Lw,x+Ly).
+\end{aligned}                                                    \tag{Q1MC-2}
+\]
+$r=A/C,s=B/C$ とおくと対角作用の重みは
+$(t,v)\mapsto r^2(t,v)$、$(u,w)\mapsto rs(u,w)$、$x\mapsto r^2x/s$、$y\mapsto ry$ である。
+
+$\delta=v-t,\epsilon=w-u$ とおく。
+$\epsilon\ne0$ では $X=-y/\epsilon,L=-\delta/\epsilon$ の順に作用させると
+\[
+ t'=v'=t-\delta u/\epsilon,\qquad x'=x-y\delta/\epsilon,\qquad y'=0.
+\]
+一点支持より $(t',x')\ne(0,0)$ である。
+$t'\ne0$ では $\epsilon=t'=1$、$t'=0$ では $\epsilon=x'=1$ にして下表の $A,B$ を得る。
+$\epsilon=0,\delta\ne0,u\ne0$ では $L=-t/u$ で $t=0$ とし、$X$ で $x=0$ とした後に $u=\delta=1$ として $C$ を得る。
+$\epsilon=0,\delta\ne0,u=0$ では $X$ で $x=0$、対角作用で $\delta=1$ として $D$ を得る。
+$\delta=\epsilon=0,u\ne0$ では $L=-t/u$ とし、一点支持より $x-ty/u\ne0$ なので $u=x'=1$ として $E$ を得る。
+$\delta=\epsilon=u=0,y\ne0$ では $L=-x/y$ として $x=0$、一点支持より $t\ne0$ なので $t=1$ として $F$ を得る。
+最後に $B=0$ では $T\ne0$ であり、$t\ne0$ と $t=0$ を分けて $G_0,G_1,H$ を得る。
+使う二重みは各場合で独立なので、代数閉体上でこれらの非零係数の正規化が全て可能である。
+\[
+\begin{array}{c|rrrrrr}
+ &t&u&v&w&x&y\\\hline
+ A_{p,q}&1&p&1&p+1&q&0\\
+ B_p&0&p&0&p+1&1&0\\
+ C_q&0&1&1&1&0&q\\
+ D_{p,q}&p&0&p+1&0&0&q\\
+ E_q&0&1&0&1&1&q\\
+ F_q&1&0&1&0&0&q\\
+ G_0&1&0&1&0&0&0\\
+ G_1&1&0&1&0&1&0\\
+ H&0&0&0&0&1&0
+\end{array}                                                       \tag{Q1MC-3}
+\]
+$F_q$ では $q\ne0$ とすればよく、$q=0$ は $G_0$ でもある。
+
+$A$ は全 $p,q$ で三次元の完全巡回核を持ち、核小行列式は $1$、有理制約小行列式は $1/8192$ である。
+最初に得た核の小行列式には $pq$ が現れたが、有理制約の非零定数小行列式の自由三座標に基底を取り直した。
+新核の成分は $p,q$ の有理係数多項式であり、従って $p=0,q=0$ に新しい例外を残さない。
+$B_p$ は $p\ne0,-1$ で三次元核、小行列式
+$(p(p+1),-p(p+1)/8192)$ を持つ。
+$p=0,-1$ はそれぞれ別の三次元完全核、小行列式 $(1,1/32768),(1,1/131072)$ を持つ。
+以上四完全核で六成分 $H$ は恒等零となり、$A,B$ 全体が排除される。
+
+残りは平面変更だけで排除する。
+$C_q,D_{p,q},E_q,F_q$ には支持点を含む平面 $c+d+qa=0$ を使う。
+$C_q$ の制限は $\langle a^2,ac,c^2+ab\rangle$、$D_{p,q}$ は $\langle a^2,ac,c^2\rangle$ である。
+いずれも制限係数行列の二つの小行列式が $q,q^2+1$ で、
+$(q^2+1)-q\cdot q=1$ により全 $q$ で三次元空間として一致する。
+$E_q$ は同じ曲線状ネット $\langle a^2,ac,c^2+ab\rangle$ へ、非零定数小行列式によって還元される。
+$F_q$ の $q\ne0$ は二次肥厚ネット $\langle a^2,ac,c^2\rangle$ へ、小行列式 $q$ によって還元される。
+$G_0$ は $c+d=0$ で二次元束 $\langle ac,c^2+a^2\rangle$ へ還元される。
+$G_1,H$ は同じ平面で $\langle a^2,ac,c^2\rangle$ へ、非零定数小行列式によって還元される。
+曲線状ネット、二次肥厚ネット、平面二次式束はいずれも全持ち上げが既に排除されている。
+各平面は支持点を含み、これらの空間等号と全特殊値の被覆を厳密検証したので、全九模型が排除される。
+\end{proof}
+検証器は四完全核、全座標作用と九模型の正規化、七幾何的還元とその小行列式被覆を再計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_mixed\_axis\_net\_}
+\newline\texttt{transverse\_cd\_excluded.py}
+\par
+他の平方なし旗、独立監査、新規性と全体分類は未完了である。

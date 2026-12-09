@@ -1,0 +1,33 @@
+{
+  "status": "PASS_EXACT_PZERO_MINUSDELTA_SECOND_FLATTENING_RANK4",
+  "all_both_z_branches_and_all_r_i_conjugates": true,
+  "reports": [
+    {
+      "sign": 1,
+      "exact_second_flattening_rank": 4,
+      "exact_first_flattening_rank": 3,
+      "nonzero_top": true,
+      "second_flattening_pivot_columns": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "all_256_source_coefficients_exactly_specialized": true
+    },
+    {
+      "sign": -1,
+      "exact_second_flattening_rank": 4,
+      "exact_first_flattening_rank": 3,
+      "nonzero_top": true,
+      "second_flattening_pivot_columns": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "all_256_source_coefficients_exactly_specialized": true
+    }
+  ],
+  "seconds": 3.776105088996701
+}

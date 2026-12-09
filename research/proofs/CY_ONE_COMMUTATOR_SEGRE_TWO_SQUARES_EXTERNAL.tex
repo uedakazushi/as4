@@ -1,0 +1,164 @@
+\clearpage
+\section{二平方追加Segre型の外側交換子}\label{sec:cy-one-commutator-segre-two-squares-external}
+ここから$U_0=\langle ac,ad,bc,bd\rangle$, $U=U_0+k(a^2+c^2)$を扱う。
+本節の範囲は、唯一の実交換子が
+$\Lambda^2L_1\oplus\Lambda^2L_2$に属する場合である。
+$L_1\otimes L_2$方向の成分を持つ場合は含めない。
+
+\begin{lemma}\label{lem:tracezero-orthogonal-nilpotent-skew}
+四次元の非退化対称形式に関し、$T^*T=\delta I$, $\delta\ne0$、
+$\operatorname{tr}T=0$とする。
+$T-T^*$が冪零なら、$T-T^*=0$である。
+\end{lemma}
+\begin{proof}
+$T^*=\delta T^{-1}$なので、冪零条件から$T$の固有値は$\pm\sqrt\delta$だけである。
+零トレースより、それぞれの代数的重複度は2となる。
+二つの一般固有空間は互いに直交し、各々の制限形式は非退化である。
+実際、等長性を用いて二つの空間間の積を反復すると、固有値の積が$-\delta$であるため、その積は零となる。
+各二次元空間上で$T/(\pm\sqrt\delta)$は直交群の冪単元となる。
+代数閉体上の二次元直交群は、等方基底で対角行列と反対角行列からなり、非自明な冪単元を持たない。
+従って$T$は各一般固有空間上でスカラーであり、$T^2=\delta I$となる。
+よって$T=T^*$である。
+\end{proof}
+
+\begin{theorem}\label{thm:cy-segre-two-squares-external-complete}
+本節の範囲の全正則代数は、三つの連続族と六つの孤立型に分類される。
+二ブロックの交換と拡大により、実交換子を$[c,d]$、$\gamma=1/8$とできる。
+次の行列を使う。
+\[
+ H(x)=\begin{pmatrix}
+ x_0&x_1+2&x_3&x_5\\
+ x_1&x_2&x_5&x_6\\
+ x_3&x_5&x_4&x_7\\
+ x_5&x_6&x_7&x_8
+ \end{pmatrix}.
+\]
+表に記さない$x_i$は全て零とする。
+\[
+\begin{array}{c|l|l}
+ \text{型}&\text{係数}&\text{範囲}\\\hline
+ A_h&x_1=h-1&h\ne0\\
+ A_\delta&x_0=1,\ x_1=-1,\ x_2=\delta&\delta\ne0\\
+ A_0&x_1=-1&\text{孤立型}\\
+ A_c&x_0=1,\ x_1=-1&\text{孤立型}\\
+ A_d&x_1=-1,\ x_2=1&\text{孤立型}\\
+ B_{c1}&x_3=1&\text{孤立型}\\
+ B_{c2}&x_4=1&\text{孤立型}\\
+ B_{d\theta}&x_1=-2,\ x_2=\theta,\ x_8=1&\theta\in k\\
+ B_{d1}&x_1=-2,\ x_6=1&\text{孤立型}
+\end{array}
+\]
+各行の関係式は、$q=a^2+c^2$, $B_0=(0,H,0)$として
+\[
+ [c,d]=0,\qquad q+\frac18[a,b]=0,\qquad
+ U_0+KB_0^{\mathsf T}A_0^{-1}=0
+\tag{E1}
+\]
+で与える。全ての許容値でPBW、AS正則かつCYである。
+同じ行内ではパラメータの厳密な一致が同型の必要十分条件であり、異なる行間に同型はない。
+\end{theorem}
+
+\paragraph{二つの外側成分の帰着}
+実交換子を$s[a,b]+t[c,d]$、$(s,t)\ne(0,0)$とする。
+この範囲では$B_0$の$ab,cd$列は零で、交差部分は
+\[
+ H=\begin{pmatrix}
+ x_0&x_1+2t&x_3-2s&x_5\\
+ x_1&x_2&x_5&x_6\\
+ x_3&x_5&x_4&x_7\\
+ x_5&x_6&x_7&x_8
+ \end{pmatrix}.
+\]
+Schur条件の外側二座標により$\gamma st=0$となる。
+もし$\gamma=0$なら$H^{\mathsf T}J_4H=J_4/16$なので$H$は可逆である。
+$T=HJ_4$と置くと$T^*T=I/16$、$\operatorname{tr}T=0$となる。
+一方、直接計算で
+\[
+ (T-T^*)^3=0,\qquad
+ (T-T^*)^2=-8stE_{03},\qquad T-T^*\ne0
+\]
+である。最後の非零性は$(s,t)\ne(0,0)$から従う。
+これは補題\ref{lem:tracezero-orthogonal-nilpotent-skew}に反する。
+従って$\gamma\ne0$であり、$s,t$の一方だけが非零となる。
+ブロック交換で$s=0$とし、$b$の拡大で$t=1$に規格化する。
+交差階数方程式は定理\ref{thm:cy-segre-square-transverse-complete}と同じで、
+$\gamma=1/8$と$\operatorname{im}H$の全等方性を強制する。
+
+その像は$aL_2$に含まれるか、$L_1\ell$となる。
+今回は追加平方$c^2$が第二ブロックの直線$kc$を指定するため、
+後者を$\ell=c$と$\ell\ne c$に分ける必要がある。
+後者の第二の場合は、$kc$を保つ変換で$\ell=d$とできる。
+
+\paragraph{三つの像位置の全軌道}
+規格化後の全ブロック変換は
+\[
+ P=rN(u),\qquad Q=\begin{pmatrix}\varepsilon r&v\\0&w\end{pmatrix},
+ \qquad N(u)=\begin{pmatrix}1&u\\0&1\end{pmatrix},
+ \quad rw\ne0,\quad\varepsilon=\pm1
+\tag{E2}
+\]
+である。
+追加二平方の係数の一致から$Q$の左上成分の平方が$r^2$となり、
+実交換子の規格化から$P$の二対角成分が一致する。
+$H$への作用は$(P\otimes Q)H(P\otimes Q)^{\mathsf T}/(\det P\det Q)$である。
+
+像が$aL_2$に含まれる場合、左上二次ブロックを$S+J_2$と書く。
+$S=\left(\begin{smallmatrix}A&B\\B&C\end{smallmatrix}\right)$は対称で、
+$S\mapsto QSQ^{\mathsf T}/\det Q$となる。
+$C=0,B\ne0$なら$A$を消し、$B=h$そのものが不変となる。
+$C\ne0$, $\det S\ne0$なら交差項を消し、$S=\operatorname{diag}(1,\delta)$、$\delta=\det S$へ移る。
+残る退化の場合は$S=0,E_{00},E_{11}$である。
+これが$A_h,A_\delta,A_0,A_c,A_d$の五型で、パラメータの符号を同一視する余分な変換はない。
+
+像が$L_1c$の場合、残る係数は$x_0,x_3,x_4$である。
+$Q$の左上成分を$q=\varepsilon r$と書くと作用は
+\[
+ x_4'=\frac qw x_4,\quad
+ x_3'=\frac qw(x_3+ux_4),\quad
+ x_0'=\frac qw(x_0+2ux_3+u^2x_4)+\frac{2v}{w}.
+\]
+像が$aL_2$に含まれる場合を除くと$(x_3,x_4)\ne(0,0)$であり、
+$x_4\ne0$では$B_{c2}$、$x_4=0$では$B_{c1}$となる。
+
+像が$L_1d$の場合、$Q$は両直線を保つので対角である。
+残る係数は$x_2,x_6,x_8$で、作用は
+\[
+ x_8'=\frac wq x_8,\quad
+ x_6'=\frac wq(x_6+ux_8),\quad
+ x_2'=\frac wq(x_2+2ux_6+u^2x_8).
+\]
+$x_8\ne0$では$x_8=1,x_6=0$とでき、
+$\theta=(x_2x_8-x_6^2)/x_8^2$が任意の不変量として残る。
+$x_8=0$では$x_6\ne0$なので$x_6=1,x_2=0$となる。
+これが$B_{d\theta},B_{d1}$である。
+像の位置と以上の係数不変量が、全同型条件と全非重複を保証する。
+
+\paragraph{重み付きPBWと全自己同型}
+$A$型と$B_c$型は$c<a<b<d$の順序で四つの重なりが解消する。
+$B_d$型では、まず全次数、次に$d$以外の文字数、最後に$d<c<a<b$の辞書式順序で比較する。
+この順序は積と両立する整列順序であり、各関係の全項は同じ全次数を持つ。
+例えば$ac$に現れる$bd$補正は、二番目の重みによって小さくなる。
+六つの逆順積の書換えと四つの重なりは、$\theta$を変数のまま解消する。
+従って全型が二次Groebner基底を持ち、Hilbert級数は$(1-t)^{-4}$、かつKoszulである。
+全トップは巡回で、中間階数は6、最初の平坦化の列$2,3,11,27$の小行列式は一様に$1/64$となる。
+よって全許容値で双対はFrobenius、元の代数はAS正則かつCYである。
+
+全自己同型は次の$\operatorname{diag}(P,Q)$で尽くされる。
+$\varepsilon=\pm1$、$r,w\ne0$、$u,v$は任意とする。
+\[
+\begin{array}{c|c|c}
+ \text{型}&P&Q\\\hline
+ A_h&rN(u)&\operatorname{diag}(\varepsilon r,w)\\
+ A_\delta,A_d&rN(u)&\varepsilon rI\\
+ A_0&rN(u)&\begin{pmatrix}\varepsilon r&v\\0&w\end{pmatrix}\\
+ A_c&rN(u)&\begin{pmatrix}\varepsilon r&v\\0&\varepsilon r\end{pmatrix}\\
+ B_{c1}&rN(u)&\varepsilon rN(-u)\\
+ B_{c2},B_{d\theta},B_{d1}&rI&\varepsilon rI
+\end{array}
+\]
+これらは(E2)の全係数安定化条件を解いたもので、両符号成分を全トップ上で検証した。
+ブロック交換は実交換子$[c,d]$を$[a,b]$へ移すので、この代表の自己同型を追加しない。
+
+\texttt{verify\_cy\_one\_commutator\_segre\_two\_squares\_external.py}は、
+外側階数式、冪零性、九標準表示、全群作用、重み付きの場合を含む全PBW重なり、定数小行列式を検証する。
+交差成分を持つ場合を含めた分類は系\ref{cor:cy-two-squares-full-projection-complete}に従う。

@@ -1,0 +1,7 @@
+import os,subprocess,json
+from pathlib import Path
+prefix=Path('work/617_affine_proper_mod.sing').read_text().split('ideal J=')[0]
+env=os.environ.copy();env['SINGULAR_PROCS_DIR']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu/singular/MOD';env['LD_LIBRARY_PATH']='/workspace/as4-cas/root/usr/lib/x86_64-linux-gnu'
+for prime,source in [(1009,'617_affine_proper_mod'),(2147483647,'622_large_prime_proper')]:
+ basis=Path('work/'+source+'_basis.txt').read_text().strip();text=prefix.replace('ring r=1009,','ring r='+str(prime)+',')+'option(redSB);\nideal GP='+basis+';\nideal G=interred(GP);\nprint("SIZE");size(G);\nwrite("work/624_reduced_'+str(prime)+'_basis.txt",string(G));\nquit;\n';path=Path('work/624_'+str(prime)+'.sing');path.write_text(text);r=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',str(path)],capture_output=True,text=True,env=env,timeout=10);print(prime,r.returncode,r.stdout,r.stderr,flush=True)
+text=Path('work/601_proper_pfaffians.sing').read_text().split('ideal G=')[0];basis=Path('work/624_reduced_2147483647_basis.txt').read_text().strip();text+='ideal GP='+basis+';\nideal G=farey(GP,2147483647);\nprint("VERIFY_GB");system("verifyGB",G);\nprint("INPUT_REMAINDER_SIZE");size(reduce(J,G));\nwrite("work/624_reduced_rational_candidate.txt",string(G));\nprint("COMPLETED");quit;\n';path=Path('work/624_reduced_rational.sing');path.write_text(text);r=subprocess.run(['/workspace/as4-cas/root/usr/bin/Singular','-q',str(path)],capture_output=True,text=True,env=env,timeout=10);print(r.returncode,r.stdout,r.stderr,flush=True)

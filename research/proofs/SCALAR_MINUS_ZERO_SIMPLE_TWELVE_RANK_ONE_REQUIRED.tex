@@ -1,0 +1,55 @@
+\subsection{十二矢の平坦点に階数一の星が必要なこと}
+\begin{theorem}\label{thm:scalar-minus-zero-simple-twelve-rank-one-required}
+負恒等・零交換子・混合階数六の非中心対称四単根で六辺十二矢をすべて非零とする。どの平坦点にも階数一の星が一つまたは二つある。
+\end{theorem}
+\begin{proof}
+\paragraph{一つの星の行列式。}
+星を $S$ とし、その各辺の対辺の順に $T$ を並べる。$J$ を端点の符号行列、$Y=\operatorname{diag}(1/O_{T_iS_i})$、$P=\operatorname{diag}(1/O_{S_iT_i})$ とする。
+$G=g$ に $\operatorname{diag}(I,YJ)$ で合同変換を施すと、平坦点における変換後の行列と逆行列は
+\[
+ \widetilde G=\begin{pmatrix} A&L\\ L^{\mathsf T}&*\end{pmatrix},\qquad
+ \widetilde G^{-1}=\begin{pmatrix} *&R\\ R^{\mathsf T}& A\end{pmatrix},\qquad
+ L=g_{ST}YJ,\quad R=P C_{TS}J .
+\]
+これは $G^{-1}=O^{-\mathsf T} C O^{-1}$ と $C_{SS}=JAJ$ から従う。従って $AR+LA=0$ である。
+$A$ の階数が二なら、核上の $L^{\mathsf T},R$ の固有値を $\alpha,\beta$ とする。積の右下ブロックから $\alpha\beta=1$ である。
+\[
+      \operatorname{tr}(L+R)=\alpha+\beta,\qquad
+      \det\widetilde G=-\alpha^2 .
+\]
+実際、$\operatorname{diag}(S_1,S_1^{-\mathsf T})$ による合同は、二箇所の $A$ をともに $S_1^{\mathsf T} A S_1=\operatorname{diag}(A_2,0)$ にできる。$A_2$ は可逆で、この合同は行列式を保つ。$L$ の最終行は $(0,0,\alpha)$、$R$ の最終列は $(0,0,\beta)^{\mathsf T}$ であり、残る二次対角ブロックは符号を変えて相似である。これでトレース式を得る。
+$A_2$ の Schur 補元はブロックの大きさ $1,2,1$ で
+$\left(\begin{smallmatrix}0&0&\alpha\\0&B_2&b\\\alpha&b^{\mathsf T}&c\end{smallmatrix}\right)$
+と書け、可逆性より $B_2$ も可逆である。この逆行列の中央ブロックは $B_2^{-1}=A_2$ であるから、$\det\widetilde G=-\alpha^2\det A_2\det B_2=-\alpha^2$ となる。
+
+\paragraph{四頂点の符号。}
+$f(X)=\prod_i(X-\lambda_i)$、$d_i=f'(\lambda_i)$ とし、$k^2=-\det G/\operatorname{disc}(f)$ を選ぶ。
+上の行列式と $\det(Y)^{-2}=\operatorname{disc}(f)/d_i^2$ から、階数二の星では $\alpha_i=\epsilon_i k d_i$, $\beta_i=\epsilon_i/(k d_i)$, $\epsilon_i=\pm1$ である。可逆な星でも $AR+LA=0$ よりトレースは零で、相補主小行列式公式から $k^2 d_i^2=-1$ である。従っていずれの符号でも同じトレース式が成立する。
+
+すべての星が階数二以上と仮定する。前定理により少なくとも三つは階数二なので、それらを頂点 $0,1,2$ として $(\lambda_0,\lambda_1,\lambda_2,\lambda_3)=(0,1,z,w)$ に規格化する。$k$ の選択で $\epsilon_0=1$ とする。生のブロックから $\operatorname{tr}(L_i+R_i)=M_i q$ となる三成分の行 $M_i$ を得る。$q$ は対辺三組の係数であり、頂点ごとに形を規格化する対角合同で値が変わらない。
+$\Delta=zw(z-1)(w-1)(z-w)$ とする。四行の和は零であり、最初の三行の $\Delta M_i$ の行列式は符号を除いて $2\Delta^2(z-w-1)(z-w+1)(z+w-1)$ である。いずれも検証器が生のブロックから計算する。
+
+$h_i=\Delta/d_i$、$a=\sum_i\epsilon_i d_i$、$b=\sum_i\epsilon_i h_i$ とおく。四行の和から $k^2\Delta a+b=0$ を得る。全符号が正なら $\sum h_i=0$ で、$\sum d_i$ は非中心対称の開条件で非零となり矛盾する。他の七通りでは $b\ne0$ である。実際、符号の異なる側が一頂点なら $b=\pm2h_i$、二頂点なら $b=\pm2(h_i+h_j)$ であり $d_i+d_j\ne0$ である。従って $a\ne0$ も必要で、$1/k^2=-\Delta a/b$ である。これで
+\[
+   M_i(q/k)=\epsilon_i(d_i-h_i a/b)
+\]
+の最初の三行から $q/k$ が一意に決まる。
+
+\paragraph{三つの階数二の星の照合。}
+各 $i=0,1,2$ で星の核を $n=\mathbf1$ とし、稠密な形 (c) を使う。内側の係数を $k$ で割り、$L_i^{\mathsf T}n/k=\epsilon_i d_i n$, $R_i n/k=-\epsilon_i h_i a n/b$ によって $g_{ST}/k$ を復元する。具体的には各列の非対角二成分の和と差が決まり、定理\ref{thm:scalar-minus-zero-simple-ten-complete}と同じ二元一次式で解ける。$A_iR_i+L_iA_i=0$ の左上四成分は、この頂点の未知の形 $(1,s_i,t_i)$ に関する四行三列となる。従ってその三次小行列式が全て消える。
+
+この四個の小行列式から、スペクトル開条件、四つの重心除外条件、$ab$ の因子のみを除き、その積で飽和する。各 $i$ で得るイデアルは主イデアルである。三つの生成元を合わせて同じ開条件で飽和した結果を示す。
+\[
+\begin{array}{c|c|c}
+(\epsilon_1,\epsilon_2,\epsilon_3)&\text{三生成元の全次数}&\text{飽和イデアル}\\\hline
+(+,+,-)&7,7,7&(1)\\
+(+,-,+)&7,7,9&(1)\\
+(+,-,-)&10,10,10&(1)\\
+(-,+,+)&7,9,7&(1)\\
+(-,+,-)&10,10,10&(1)\\
+(-,-,+)&10,10,10&(1)\\
+(-,-,-)&9,7,7&(1)
+\end{array}
+\]
+検証は $\mathbb Q[z,w]$ で各頂点の四行を別々に生の辺と端点符号から作り、各イデアルの標準基底を計算する。従って標数零の全特殊値を含め、階数一の星が必要である。三つ以上は定理\ref{thm:scalar-minus-zero-simple-twelve-rank-two-cover}により排除されている。
+\end{proof}

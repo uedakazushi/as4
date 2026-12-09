@@ -1,0 +1,41 @@
+\clearpage
+\section{スカラー中山四分の一巡回型の一交換子層の全分類}
+\begin{theorem}\label{thm:scalar-quarter-one-commutator-complete}
+中山自己同型が $iI$、実交換子次元が一である目標 AS 正則代数の全体は、
+正次元基点の場合の定理~\ref{thm:scalar-quarter-positive-dimensional-base-complete} の全一覧と、
+次の有限基点の一覧に尽くされる。
+\[
+\begin{array}{c|l|l}
+ \text{被約支持点数}&\text{代表}&\text{分類定理}\\\hline
+5&T_\theta\quad(\theta\in k)&\ref{thm:scalar-quarter-four-independent-points-complete}\\
+4&J_0,J_1,C_u,P_{\rm exc},A_v\quad(u\in k,\ v\ne2)&\ref{thm:scalar-quarter-four-independent-points-complete}\\
+3&Q_0,Q_1&\ref{cor:scalar-quarter-finite-three-point-complete}\\
+2&O^{(2)}_{P,Q}\ (PQ\ne1),\ O^{(1)}_h\ (h\ne0),\ O^{(0)}&\ref{thm:scalar-quarter-two-point-complete}\\
+1&\text{存在しない}&\ref{thm:scalar-quarter-one-point-complete}
+\end{array}
+\]
+各欄の全パラメータ、全特殊値、通常同型の必要十分条件、全次数付き自己同型群は、
+指定した定理の通りである。正次元一覧と有限一覧の間、および有限一覧の異なる行の間に通常同型はない。
+中山 $-iI$ の全一覧は係数共役で得られ、異なる中山符号の一覧同士も通常同型ではない。
+これは基点の被約性、domain、noetherian、PBW を全体の追加仮定としない一交換子層の分類である。
+\end{theorem}
+\begin{proof}
+一交換子層の高さ定理~\ref{thm:scalar-quarter-one-commutator-height} により、
+対称射影の基点は非空であり、正次元または有限である。
+正次元ならその全分類定理を適用する。
+有限なら被約支持の点数で場合を分ける。
+四点以上の場合、四独立点を持つか、四つの平面点を持つ。
+後者は定理~\ref{thm:scalar-quarter-plane-four-points-complete} により
+三角形族となって平面外の追加点を持つので、結局四独立点の場合の分類に入る。
+四独立点の全分類一覧のうち、一辺の二型は正次元基点であり既に正次元一覧に含まれる。
+残る行の基点集合は、三角形族で五点、それ以外で四点であることが同定理で確認済みである。
+従って有限一覧の最初の二行を得る。
+
+三点と二点は各全分類定理を適用し、一点は前節の全排除定理によって空である。
+これで被約支持の全ての可能性を尽くし、非被約成分も各全分類の仮定に含まれる。
+同一欄内のパラメータ重複と自己同型群は引用した定理で全て処理されている。
+基点集合の次元と被約支持点数は通常同型の存在を次数付き同型へ帰着した後の内在的不変量であり、
+異なる行と正次元一覧との重複はない。
+符号間非同型はスカラー中山の共役不変性による。
+\end{proof}
+純交換子を持たない場合の基点の存在は定理\ref{thm:scalar-quarter-all-bases-complete}で示す。

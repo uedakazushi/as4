@@ -1,0 +1,128 @@
+{
+  "status": "EXACT_H_PB_ACTUAL_ALL_TARGET_DENOMINATOR_GCD_NOT_ORIGINAL_UNCONDITIONAL_H_CLASSIFICATION",
+  "records": [
+    {
+      "prefix": "work/6623_H_original_PB_integer_rows",
+      "target_D_degrees": [
+        152,
+        153,
+        153
+      ],
+      "joint_D_degree": 153,
+      "actual_integer_literal_sha256": [
+        "2640e5f7944a2d4346a3ef2bb1e859fafcf8d7304fb1a72374547c1cac6e5ad0",
+        "edbcc6ebee8569a6a0e0317aac7bb1ea70a01370d6ff0a6403bfd9fece23a03b",
+        "17188470b5426ca6fee902f7a6f0ccac9343dc41fe3dea26fd00b6d9f74f9315"
+      ]
+    },
+    {
+      "prefix": "work/6629_alternative_H_original_PB_integer_rows",
+      "target_D_degrees": [
+        160,
+        161,
+        161
+      ],
+      "joint_D_degree": 161,
+      "actual_integer_literal_sha256": [
+        "41b14bc3821d76af06fe3148693f3825063ca923155f031e16991312b79b8b37",
+        "300ad54af2a3f21955614061ffb713348335ded8a3fc067dedcaa09641c4786f",
+        "858ecd7480cf75d5411b909b45d9f630a5c0fb89ba3ff8f8da51803f06bb444c"
+      ]
+    },
+    {
+      "prefix": "work/6655_H_bad_factor_PB_integer_rows",
+      "target_D_degrees": [
+        122,
+        123,
+        122
+      ],
+      "joint_D_degree": 123,
+      "actual_integer_literal_sha256": [
+        "03785e3ad4f2d40f46372937aef6ec7476914df620de646839965889dd8b535c",
+        "96f9ded6580cc1d5ead5a73282571e1c6db651ba1545e0ac779e0fe42b9a3dbe",
+        "345b69fcb488601a9b9c55154f90b06fd36549633e3f58faccdd2fe924262f18"
+      ]
+    }
+  ],
+  "actual_gcd_degree": 30,
+  "actual_gcd_coefficients": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "214921525/4",
+    "4713542665/8",
+    "2302336855",
+    "110356255919/40",
+    "-55434871133/10",
+    "-741020858737/40",
+    "-76319999861/10",
+    "1227089832233/40",
+    "739085362037/20",
+    "-266324809969/20",
+    "-221021568563/5",
+    "-250915142341/20",
+    "102469297243/5",
+    "284051740991/20",
+    "-6531826883/5",
+    "-75072818071/20",
+    "-22545217253/20",
+    "-3811765223/40",
+    "38309807/5",
+    "350445803/40",
+    "16098511/10",
+    "-9750013/40",
+    "-397421/10",
+    "186869/40",
+    "3863/20",
+    "-349/10",
+    "1"
+  ],
+  "known_H_units": [
+    "x",
+    "x + (-1)",
+    "x + 1",
+    "x + 5",
+    "x + (-4)",
+    "x + (-13)",
+    "x^3 + x^2 + 17*x + 5"
+  ],
+  "removed_known_unit_powers": [
+    4,
+    5,
+    6,
+    2,
+    0,
+    4,
+    1
+  ],
+  "remaining_bad_degree": 6,
+  "remaining_bad_coefficients": [
+    "-301/20",
+    "-3897/40",
+    "-2229/10",
+    "-8123/40",
+    "-1017/20",
+    "51/10",
+    "1"
+  ],
+  "remaining_factor_degrees": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "seconds": 0.11463997801183723
+}

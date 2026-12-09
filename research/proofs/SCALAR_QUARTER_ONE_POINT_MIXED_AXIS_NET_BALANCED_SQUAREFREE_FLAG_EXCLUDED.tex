@@ -1,0 +1,80 @@
+\clearpage
+\section{一点混合軸ネットの釣り合い平方なし旗}
+\begin{theorem}\label{thm:scalar-quarter-one-point-mixed-axis-net-balanced-squarefree-flag-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$、有限一点支持、平面制限 $D_1=\langle c^2,d^2,b(c+d)\rangle$ とする。
+$U\cap aV=\langle a(c-d),a(b+c+d)\rangle$ の全持ち上げは目標 AS 正則代数を与えない。
+\end{theorem}
+\begin{proof}
+全グラフを
+\[
+ \langle a(c-d),a(b+c+d),c^2+ta^2+uac,d^2+va^2+wac,b(c+d)+xa^2+yac\rangle
+\]
+と書く。$c\mapsto c-ua/2,d\mapsto d-ua/2,b\mapsto b+ua$ は二つの旗因子を保存し、
+\[
+ (t,v,w,x,y)\mapsto(t-u^2/4,v+u^2/4-wu/2,w-u,x-u^2-yu/2,y+4u)
+\]
+として
+\[
+ W(t,v,w,x,y)=\langle a(c-d),a(b+c+d),c^2+ta^2,d^2+va^2+wac,b(c+d)+xa^2+yac\rangle
+                                                               \tag{Q1MB-1}
+\]
+を得る。$b\mapsto b+X(c-d)$ は $(x,y)\mapsto(x+X(v-t),y+Xw)$ と作用する。
+対角変換 $(a,b,c,d)\mapsto(Aa,Cb,Cc,Cd)$ は $t,v,x$ に重み $(A/C)^2$、$w,y$ に重み $A/C$ を与える。
+平面外では $a=1,d=c,b=-2c$ なので基点方程式は
+\[
+ c^2+t=0,\quad v-t+wc=0,\quad x+4t+yc=0.                 \tag{Q1MB-2}
+\]
+$w\ne0$ なら $X=-y/w$ で $y=0$ とし、対角作用で $w=1$ とする。
+$w=0,v\ne t$ なら $X$ で $x=-4t$、対角作用で $v-t=1$ とする。
+$w=0,v=t,y\ne0$ なら $y=1$ とする。
+$w=0,v=t,y=0$ なら一点支持より $x+4t\ne0$ であり、この係数を一にする。
+従って全係数は次の四模型で覆われる。
+\[
+\begin{array}{c|rrrrr}
+ &t&v&w&x&y\\\hline
+ A_{p,q,r}&p&q&1&r&0\\
+ B_{p,q}&p&p+1&0&-4p&q\\
+ C_{p,q}&p&p&0&q&1\\
+ D_p&p&p&0&1-4p&0
+\end{array}                                                       \tag{Q1MB-3}
+\]
+$B,C,D$ はそれぞれ一般核次元一、五、五であり、$B$ の制約小行列式は $q^2/4096$ である。
+$q=0$ は別の三次元完全核で小行列式 $(8,-1/2048)$ を持つ。
+$C,D$ の小行列式はそれぞれ $(32,1/65536),(8,-1/16384)$ で全係数に非零である。
+以上四核で六成分 $H$ は恒等零である。
+
+$A$ に対して $J=(p-q)^2+p$、$Z=4p+r$、$F=4(p-q)^2-r$ とおく。
+(Q1MB-2) より一点支持は $Z=J=0$ が同時には起こらないことと同値である。
+一般核は次元一、小行列式 $(2,Z^2F/16384)$ である。
+$Z=0$ の完全核は次元三、小行列式 $(8,J/16384)$ を持ち、全許容係数を覆う。
+$F=0$ の完全核は次元二、小行列式
+\[
+ (4,(4p-4q-1)J^2/1024)                                    \tag{Q1MB-4}
+\]
+を持つ。$Z+F=4J$ なので $Z=F=0$ の交わりは一点支持でなく、処理から除外できる。
+
+最後の小行列式の因子 $4p-4q-1$ の零点は次の可逆座標変換で覆う。
+\[
+ a\mapsto-a,\quad b\mapsto b+4(c-d)-a,\quad
+ c\mapsto d+a/2,\quad d\mapsto c+a/2.                      \tag{Q1MB-5}
+\]
+これは $A_{p,q,r}$ を
+\[
+ A_{q-1/4,\ p+1/4,\ r+4(p-q)+1}
+\]
+へ、基底変換の行列式一で送る。
+$\Delta=p-q$ は $\Delta'=-\Delta-1/2$ となり、$J'=J$、$F=0$ の曲面は保たれる。
+二つの因子の和は
+\[
+ (4\Delta-1)+(4\Delta'-1)=-4
+\]
+なので、必ず片方の座標で (Q1MB-4) の小行列式が非零となる。
+以上で一般核と二つの境界核の三完全核が $A$ の全許容係数を覆う。
+それら三核も $H$ 恒等零であり、必要条件 $H\ne0$ に矛盾する。
+よって全七完全核と反射座標によって全グラフが排除される。
+\end{proof}
+検証器は七完全核、全グラフ正規化、支持条件と全境界の被覆恒等式、反射による空間等号を再計算する。
+\par\noindent\texttt{verify\_scalar\_quarter\_one\_point\_mixed\_axis\_net\_}
+\newline\texttt{balanced\_squarefree\_flag\_excluded.py}
+\par
+残る平方なし方向族 $\langle ab,a(c+kd)\rangle$、独立監査、新規性と全体分類は未完了である。

@@ -1,0 +1,89 @@
+\clearpage
+\section{二つの残余点と量子比$a^2$の部分の完全分類}\label{sec:quantum-i33-complete}
+\begin{theorem}\label{thm:quantum-i33-last-two}
+$a^4=-1$とする。二つの残余候補$A_{a,-1}$と$A_{a,\infty}$はいずれも
+KoszulなAS正則代数で、大域次元4、Hilbert級数$(1-t)^{-4}$を持つ。
+\end{theorem}
+\begin{proof}
+それぞれのトップテンソル$w$から、補題\ref{lem:finite-koszul-filtration}で用いた有限apolar代数$E$を先に作る。
+全flattening階数は$1,4,6,4,1$であり、巡回恒等式からFrobeniusである。
+以下の有限filtrationでKoszul性を証明するので、二次生成も結論として得られる。
+従って$E^!$が当該候補に一致し、Koszul--Frobenius双対から主張が従う。
+
+\textbf{$\lambda=-1$。}
+$E_1$の基底$x,y,s,z$を
+\[
+ u_0=x+a^3y,\quad u_1=x-a^3y,\quad
+ u_2=s+az,\quad u_3=s-az
+\]
+に変える。列がこの四元である行列$P$の行列式は$-4$で、全四根で可逆である。
+トップの係数は$(P^{\mathsf T})^{\otimes4}w$となる。
+非負整数$m$の二進表示の$j$番目の桁が1である$u_j$で生成される左イデアルを$I_m$と書く。
+次の表の各行は$I_m=I_b+Eu_j$、$\dim(I_m)_1=\dim(I_b)_1+1$、$(I_b:u_j)=I_c$を表す。
+\[
+\begin{array}{c|c|c|c}
+ m&b&j&c\\\hline
+1&0&0&4\\2&0&1&8\\4&0&2&2\\6&2&2&6\\
+7&6&0&7\\8&0&3&1\\15&7&3&15
+\end{array}
+\]
+$I_{15}=E_+$なので、$0$と表の七イデアルは必要なfiltrationを与える。
+検証器\path{verify_quantum_i33_minus_one.py}は全次数のcolon等式を$\mathbb Q[a]/(a^4+1)$で確認する。
+
+\textbf{無限遠。}
+今度は一つの基底の部分集合だけを使わず、以下の八つの線型式を使う。
+各行を$\ell_j$の$x,y,s,z$係数とする。
+\[
+\begin{array}{c|rrrr}
+ j&x&y&s&z\\\hline
+0&1&a&(1-a^2)/2&a^3+a\\
+1&1&a&(a^2-1)/2&-a^3-a\\
+2&1&a^3&(a^3-a)/2&0\\
+3&1&a^3&(a-a^3)/2&0\\
+4&1&-a^3&(a^3+a)/2&0\\
+5&1&-a^3&(-a^3-a)/2&0\\
+6&1&-a&(-a^2-1)/2&a^3-a\\
+7&1&-a&(a^2+1)/2&a-a^3
+\end{array}
+\]
+$I_m$は二進表示で指定した$\ell_j$による左イデアルとする。
+同じ意味のcolon表は次の通りである。
+\[
+\begin{array}{c|c|c|c@{\qquad}c|c|c|c}
+ m&b&j&c&m&b&j&c\\\hline
+1&0&0&16&2&0&1&32\\
+4&0&2&1&8&0&3&2\\
+16&0&4&64&32&0&5&128\\
+64&0&6&8&128&0&7&4\\
+5&1&2&5&10&8&1&96\\
+96&32&6&10&104&96&3&7\\
+7&5&1&104&15&7&3&15
+\end{array}
+\]
+最初の四線型式は一次独立であり、$I_{15}=E_+$である。
+表の各段階の一次元増加を、二進表示だけから推測せず、厳密な線型階数で検証する。
+$E$の全語座標から$I_m$の各次数成分を作り、右から$\ell_j$を掛ける写像を$I_b$で割った核と$I_c$を比較する。
+次数0から3では包含と次元を確認し、次数4では両者が$E_4$である。
+五次以降は有限apolar代数の定義で零である。
+検証器\texttt{verify\_quantum\_i33\_infinity.py}と
+補助\texttt{apolar\_linear\_filtration.py}はこの十四等式を全て厳密に確認する。
+これで$0$と十四イデアルからなるfiltrationが得られ、補題を適用できる。
+\end{proof}
+
+\begin{corollary}\label{cor:quantum-i33-complete}
+中山スペクトル$(a,a,-a,-a)$、$a^4=-1$、射影階数$(3,3)$で、
+一方の超平面の直交補が$xy-a^2yx$と合同な目標代数の同型類は、
+\[
+ \coprod_{a^4=-1}
+ \left(\mathbb P^1(k)\setminus\{1,3+2\sqrt2,3-2\sqrt2\}\right)
+\]
+により全て、重複なく与えられる。表示は定理\ref{thm:quantum-i33}の$A_{a,\lambda}$である。
+これは当該部分の同型類集合としての完全分類であり、全スペクトルの分類やモジュライ成分の主張ではない。
+\end{corollary}
+\begin{proof}
+全候補の網羅性と同型の必要十分条件は定理\ref{thm:quantum-i33}による。
+通常域の存在は定理\ref{thm:quantum-i33-open-regular}、二特殊値の排除は命題\ref{prop:quantum-i33-two-exceptions}、
+残る二点の存在は定理\ref{thm:quantum-i33-last-two}である。
+$\lambda=1$は元の階数$(3,3)$条件から外れる。
+従って表示した集合がちょうど全同型類を与える。
+\end{proof}

@@ -1,0 +1,90 @@
+\subsection{重複固有面と補面を持つ二型の対称六平面と、補面内の五表の全分類}
+\label{subsec:minus-zero-rank-five-complement-pure}
+$V=U\oplus P$, $U=\langle x,y\rangle$, $P=\langle p,q\rangle$ とする。
+奇作用素を $T|_U=0$ と正規化し、$T|_P=\operatorname{diag}(1,r)$
+（$r\ne0,1$）または $T|_P=I+E_{12}$ とする。
+\begin{proposition}\label{prop:minus-zero-rank-five-complement-lifts}
+順序付き補固有線を用いる半単純補面の場合、対称射影は
+$U\odot P+kQ_{pq}$ と第六形式 $A+B$ で張られる。
+$A=0,x^2,Q_{xy}$、$B=0,p^2,q^2,p^2+q^2$ であり、同時零を除く十一表となる。
+補面が Jordan の場合は $Q_{pq}$ を $p^2$ に置き換え、
+$A$ は同じ三通り、$B=0,Q_{pq},q^2$ として八表となる。
+半単純補面では固有線を交換すると $r\mapsto1/r$ と $p^2,q^2$ の交換を伴う。
+\end{proposition}
+\begin{proof}
+五次元の奇混合像は第\ref{subsec:scalar-minus-one-odd-three-eigenvalues}節と
+第\ref{subsec:scalar-minus-one-odd-complementary-jordan}節の計算による。
+その像を法とすると、第六方向は $\operatorname{Sym}^2 U$ と
+$\operatorname{Sym}^2P/kz$ の和に入り、$z=Q_{pq}$ または $p^2$ である。
+$\mathrm{GL}(U)$ により前者の二次形式は階数で決まる。
+後者は対角倍率で平方の支持を揃えられる。Jordan のとき $p\mapsto cp$,
+$q\mapsto cp\,v+cq$ により $q^2$ 係数が非零なら $Q_{pq}$ 係数を消せる。
+両平面の中心倍率は独立であり、これで全ての残存係数を表の値にできる。
+\end{proof}
+
+\begin{theorem}\label{thm:minus-zero-rank-five-complement-pure}
+命題の $A=0$ に当たる五表のうち、Jordan 補面の二表は空である。
+半単純補面の三表の全対象は $(\alpha,\beta)\ne(0,0)$ と
+$X,Y,Z\in\mathfrak{sl}(U)$ による次の六関係で尽きる。
+二つの内部関係は
+\[
+ Q_{pq}=0,\qquad F_{xy}+\alpha p^2+\beta q^2=0.
+\]
+四つの混合関係は $(Q_{UP},F_{UP})$ の順序で
+$\binom{KJ}{JM}$ の列である。ここで
+$J=\epsilon_U\otimes\epsilon_P$, $K=I_U\otimes\operatorname{diag}(1,r)$ とし、
+$P$ の添字をブロック番号とすると $M=\left(\begin{smallmatrix}X&Y\\Z&-X\end{smallmatrix}\right)$。
+$r\ne-1$ のとき $X^2=rI$, $Y=Z=0$。
+$r=-1$ のとき $YZ=ZY$, $XY+YX=XZ+ZX=0$, $X^2-YZ=-I$。
+全許容値で四次元 Koszul AS 正則であり、各支持が上の三表を与える。
+
+次数付き同型は次の二操作で移り合うことと同値である。
+$G_0\in\mathrm{GL}(U)$, $S=G_0^{-\mathsf T}$, $c,f\ne0$ として
+\begin{align*}
+ (X,Y,Z)&\longmapsto(SXS^{-1},(f/c)SYS^{-1},(c/f)SZS^{-1}),\\
+ (\alpha,\beta)&\longmapsto(\alpha c^2/\det G_0,\beta f^2/\det G_0).
+\end{align*}
+もう一つは $(r,X,Y,Z,\alpha,\beta)\mapsto(1/r,-X/r,Z/r,Y/r,\beta,\alpha)$ である。
+元の値を保つ変換全体が自己同型群であり、単冪共役類は恒等元一つ、その中央化群は全群である。
+\end{theorem}
+\begin{proof}
+$A=0$ では偶トップの対称ブロックは $(U\odot P)\oplus\operatorname{Sym}^2P$ 上にあり、
+まず第六形式について全 $\operatorname{Sym}^2P$ を許して計算する。
+$F_{pq}$ の混合列は零である。零交換子なので対応する全列が零であり、
+$(F_{xy},F_{pq})$ の成分 $-2h$ から $h=0$。
+$F_{xy}$ の非零列は補面の $z$ だけに支持され、その係数は $1-r$ または $-2$ である。
+この二方向を消すと、$(Q_{UP},F_{UP})$ 上の八次行列 $N$ は残る主小行列である。
+その混合ブロック $KJ$ が可逆なので $\operatorname{rank}N\ge4$、全階数六より等号となる。
+$N$ は既出の一交換子の二節での $h=0$ の行列そのものである。
+実際 $(U\odot P)^2$ の対称成分が決める曲率に
+$\operatorname{Sym}^2U$ と $\operatorname{Sym}^2P$ の対合からの加数はない。
+Jordan 補面では第\ref{subsec:scalar-minus-one-odd-complementary-jordan}節の四式より
+$X^2=-I$, $Y^2=0$, $[X,Y]=0$ を得る。従って $Y=0$ だが別の式は $X^2=I$ を要し矛盾する。
+
+半単純補面では $\operatorname{rank}N=4$ は第\ref{subsec:scalar-minus-one-odd-three-eigenvalues}節の
+$h=0$ の条件、すなわち記載の $X,Y,Z$ の条件である。
+偶対称行列の $(Q_{UP},\operatorname{Sym}^2P)$ ブロックを $B$、
+$\operatorname{Sym}^2P$ 自身のブロックを $D$ とし、この三方向を $p^2,z,q^2$ と並べる。
+$F_{xy}$ と $z$ のピボットで、他の列同士の成分は変わらない。
+$p^2,q^2$ の混合八方向への各列は $\binom{B_*}{0}$ であり、
+残余全階数四より $\operatorname{im}N$ に入る。
+$N$ の下半分が階数四だから、この形のベクトルは零である。
+従って $B$ の第一・三列は零となる。$v=x,y$ ごとに $F_{pq}$ 列の
+$F_{vp},F_{vq}$ 成分は
+$B_{vq,p^2}-B_{vp,z}$, $B_{vq,z}-B_{vp,q^2}$ なので第二列も零となる。
+残余階数より $D_{11}=D_{13}=D_{33}=0$、曲率 $D_{22}-D_{13}=0$ より $D_{22}=0$。
+残った $D_{12},D_{23}$ は自由で、順に $(1-r)\alpha,(1-r)\beta$ と書けばよい。
+逆にこれらは $p^3q,pq^3$ の巡回和で与えられる。内部ブロックの像は
+$z,F_{xy}+\alpha p^2+\beta q^2$ であり、$N$ の対称射影は四次元なので、
+$(\alpha,\beta)\ne(0,0)$ が零交換子の正確な条件である。
+
+$2h=0\ne\pm(1-r)$ により前掲の三固有値節と同じく四つの $PU$ を $UP$ に整列できる。
+内部規則は $qp\mapsto-pq$, $yx\mapsto xy+\alpha p^2+\beta q^2$。
+四つの独立なトップの一因子縮約により三次整列語二十個は独立であり、
+同節の重なりと二次双対 Frobenius の議論が全係数にそのまま適用される。
+同型は内在的な奇作用素より $U$ と補固有線の組を保つ。
+既出の $M$ の変換則に、内部関係の係数変換を加えると表示の二操作になる。
+単冪元は交換を伴わず $c=f=1$ であり、$S$ は三行列を全て中央化する。
+二次の非自明単冪の無跡中央化空間は一つの冪零線なので、その場合
+$X^2=YZ=0$ となり、どちらの $r$ の方程式にも反する。
+\end{proof}

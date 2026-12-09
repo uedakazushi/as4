@@ -1,0 +1,67 @@
+\clearpage
+\section{残余一点スキームの単純点・二重点への帰着}
+\begin{theorem}\label{thm:scalar-quarter-one-point-local-length-reduction}
+中山自己同型が $\pm\mathrm iI$、実交換子次元が一、対称射影 $U$ の基点スキーム $Z$ が
+有限かつ被約支持が一点である目標 AS 正則代数を考える。
+このとき $Z$ は単純点、または局所環 $k[z]/(z^2)$ を持つ長さ二の点である。
+この必要条件は、これら二場合の持ち上げの存在や分類を主張しない。
+\end{theorem}
+\begin{proof}
+支持点を $[a:b:c:d]=[0:1:0:0]$ とし、$T=\langle a,c,d\rangle$ と置く。
+点での勾配写像は、二次式を $b\ell+q$、$\ell\in T,q\in\operatorname{Sym}^2T$ と書いた際の
+$\ell$ を取る写像である。その階数を $r$ とする。
+$r=0$ なら $U\subset\operatorname{Sym}^2T$ となり、全変数支持の
+定理~\ref{thm:scalar-quarter-full-variable-support} に反する。
+$r=1$ なら座標を選び直して $\ell$ の像を $ka$ とでき、
+\[
+ U\subset\operatorname{Sym}^2T+k(ba+q).
+\]
+平面 $a=0$ に制限すれば右辺の像は $\operatorname{Sym}^2\langle c,d\rangle$ に含まれ、次元三以下である。
+これは定理~\ref{thm:scalar-quarter-one-point-plane-net-stratum-complete} に反する。
+従って $r\ge2$、$Z$ の局所埋込次元は $3-r\le1$ である。
+
+埋込次元零なら局所環は $k$ であり単純点である。
+埋込次元一の有限局所環は $A=k[z]/(z^m)$、$m\ge2$ に同型である。
+実際、極大イデアルの生成元を一つ選び、Nakayama の補題で代数を生成させると、
+一変数の冪零関係のイデアルは $(z^m)$ となる。
+補題~\ref{lem:five-quadrics-finite-length-bound} により $m\le5$ である。
+以下では $3\le m\le5$ を排除する。
+
+$b=1$ として一次座標の像が張る部分空間を $L\subset A$ とする。
+$1\in L$、$\dim L\le4$ であり、$L$ は $A$ を代数として生成する。
+従ってある $z\in L$ は極大イデアルを生成し、$1,z,z^2$ は $m\ge3$ のとき独立である。
+二次式評価の像は $L^2$ なので、その次元は三以上である。
+$I(Z)_2$ の次元は従って七以下である。
+
+$\dim L\le3$ なら、$Z$ 上で零となる非零一次式 $\ell$ がある。
+$\ell V\subset I(Z)_2$、$U\subset I(Z)_2$ より
+\[
+ \dim(U\cap\ell V)\ge5+4-\dim I(Z)_2\ge2.
+\]
+$\ell$ の平面は支持点を含むので、これは定理~\ref{thm:scalar-quarter-one-point-plane-net-stratum-complete} に反する。
+従って $\dim L=4$ であり、$m=4$ または五だけを考えればよい。
+
+$m=4$ なら $L=A$ であり、二次評価も全射なので $\dim I(Z)_2=6$ である。
+$L$ 内の socle 元 $z^3$ に対応する非零一次式を $\ell$ とする。
+$\ell L$ は一次元なので、$\dim(\ell V\cap I(Z)_2)=3$ である。
+従って
+\[
+ \dim(U\cap\ell V)\ge5+3-6=2
+\]
+となり、同じ定理に反する。
+
+$m=5$ なら $L$ は $A$ の四次元部分空間である。
+$L^2$ は $L$ を含み、もし $L^2=L$ なら $L$ は生成元 $z$ を含む部分代数となり
+$L=A$ となるため矛盾する。従って $L^2=A$、$\dim I(Z)_2=5$、すなわち $U=I(Z)_2$ である。
+一方、$\dim L+\dim z^3A=4+2>5$ より、
+$L\cap z^3A$ に非零元がある。対応する非零一次式を $\ell$ とする。
+$\ell L\subset z^3A$ は二次元以下なので、
+\[
+ \dim(U\cap\ell V)=\dim(I(Z)_2\cap\ell V)\ge4-2=2
+\]
+となり、やはり矛盾する。
+全ての $m\ge3$ が排除され、$m=2$ だけが残る。
+\end{proof}
+これにより、残る全平面制限次元四・五の一点支持層は、
+被約点または二重点を基点スキームとして持つ場合だけに絞られた。
+これらの全持ち上げ、独立監査、新規性と全体分類は未完了である。

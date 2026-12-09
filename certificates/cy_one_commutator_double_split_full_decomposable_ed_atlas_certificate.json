@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "scope": "All decomposable four-cross both-external candidates with p=s+t!=0 and e*d!=0, including f=0.",
+  "complete_atlas": "The polynomially extended family197 gives every candidate uniquely; no vertical candidate components at f=0 are missed on e*d!=0.",
+  "f_zero_uniqueness": {
+    "remaining_variable": "xi=x4-x4_extended",
+    "every_Schur_entry_linear_in_xi": true,
+    "Q44_over_xi": "unit*m^2*(z+k/t)",
+    "unit_ratio": "(4*pp^4*zz + 2*pp^3*mm^2 - 1/8*pp^3 + 2*pp^2*mm^3 - 4*pp^2*mm^2*zz - 1/8*pp^2*mm - 1/4*pp^2*zz - 1/8*pp*mm^2 + 1/128*pp - 1/8*mm^3 + 1/4*mm^2*zz + 1/128*mm)/(pp^3*mm^4 - 1/8*pp^3*mm^2 + 1/256*pp^3)",
+    "m_zero_identity": "Q03/xi=-4096*d",
+    "z_minus_k_over_t_identity": "Q45/xi=-4*m/p",
+    "coverage": "m=0; m!=0,z+k/t!=0; m!=0,z=-k/t."
+  },
+  "affine_coordinates": {
+    "A": "s*z-k",
+    "C": "32*(p*v-m*h*z)+k*(1-16*p*m)",
+    "J": "-C/32",
+    "e": "(s*C+32*m*h*A)/(32*p*s)",
+    "d": "(2*t*A-m*C)/(32*p)",
+    "A_inverse": "s*(d+m*e)/(p*k)",
+    "C_inverse": "2*(s*t*e-16*m*h*d)/(p*k)",
+    "z_inverse": "(A+k)/s",
+    "v_inverse": "e-k^2/s"
+  },
+  "simple_mixed_coefficients": {
+    "x2": "1/s+A*(A+2*k)/(s^2*e)",
+    "x7": "-h*k/t+f*C/(32*d)",
+    "x4": "-h^2/t-h*k*C/(16*t*d)+f*C^2/(1024*d^2)"
+  },
+  "fiber": "Over every admissible p,m, the e*d candidate chart is exactly (Gm)^2 with coordinates e,d.",
+  "block_swap_transition": {
+    "p": "p",
+    "m": "-m",
+    "z": "-x7/h",
+    "v": "-v",
+    "e": "-f",
+    "d": "-s*t*e*f/(16*h*d)",
+    "A": "-t*f*C/(32*h*d)",
+    "C": "-2*t*f*A/d",
+    "domain": "The block-swap image stays in e*d!=0 iff f!=0."
+  },
+  "axis_boundaries": "A=0 means d=-m*e; C=0 means s*t*e=16*m*h*d. Hence neither occurs at m=0 in this chart.",
+  "limitations": [
+    "The e=0 or d=0 candidates remain outside this atlas.",
+    "AS regularity at A*C=0 remains unproved by this verifier.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

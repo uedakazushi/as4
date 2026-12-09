@@ -1,0 +1,153 @@
+\subsection{反転偶の Klein 接線、可換平面の対称積階数三の全閉分類}
+\label{subsec:scalar-minus-two-even-tangent-high-complete}
+第\ref{subsec:scalar-minus-two-even-tangent-low-plane}節の内在平面 $V$ で
+$\operatorname{Sym}^2V\to D$ が単射の場合を扱う。
+\begin{theorem}
+この全対象は、$p$ を任意の四次モニック、$B=k[T]/p$ とし、単元行列式を持つ
+二元対称行列 $G\in\operatorname{Mat}_2(B)$ の三成分の線形包 $Z$ が
+$\dim Z=3$, $Z+TZ=B$ を満たすデータで与えられる。
+許容条件は第\ref{subsec:scalar-minus-two-even-secant-cyclic-complete}節の
+汎関数の零化イデアルの三通りの判定と同じで、固有値零も許す。
+対称四関係は $\psi\left(\left(\begin{smallmatrix}T^2&T\\T&1\end{smallmatrix}\right)
+\otimes G\right)$ $(\psi\in B^*)$ である。交代二関係は
+$u_0^*\wedge u_1^*$ と $u_0^*\wedge v_1^*+v_0^*\wedge u_1^*$ である。
+通常同型は $T$ のアフィン基底変換、共通二元基底変換と $G$ の $B^\times$ 倍に尽きる。
+この節と低階数節で Klein 接線の全体が分類される。
+\end{theorem}
+\paragraph{対称な混合添字を取るための必要条件}
+$V=\langle v_0,v_1\rangle$ とし、補平面の二元基底を $u_0,u_1$ とする。
+$\epsilon_{01}=1=-\epsilon_{10}$ の交代行列を用いて
+$[u_i,u_j]/2=\epsilon_{ij}\alpha$, $[u_i,v_j]/2=\epsilon_{ij}\beta$,
+$[v_i,v_j]=0$ となるように取る。先の接線の証明により
+$\operatorname{tr}(\beta^2)=0$, $\operatorname{tr}(\alpha\beta)=\kappa\ne0$。
+$s(x,y)=(xy+yx)/2$, $c(x,y)=[x,y]/2$ とする。巡回・反転から
+\[
+  \langle s(x,y),s(z,w)\rangle-\langle s(x,z),s(y,w)\rangle
+                         =\langle c(y,z),c(w,x)\rangle .                 \tag{1}
+\]
+まず $s(u_0,v_1)-s(u_1,v_0)\in V^2$ を示す。
+これに反するとして形式変数 $t$ を取り $P_i=v_i+t u_i$, $Q_i=v_i-t u_i$ と置く。
+$z_{ij}(t)=s(P_i,Q_j)$ は $k((t))$ 上で $D$ の基底である。
+実際、$z_{00},(z_{01}+z_{10})/2,z_{11},(z_{01}-z_{10})/(2t)$ は
+$t=0$ ですでに基底である。三組 $s(P_i,P_j)$ を $z$ の順序 $00,01,10,11$ の列係数
+$X(t)$ で表す。各 $s(P_i,P_j)$ の定数項は $V^2$ に入るので $X(t)$ は $t=0$ で正則、
+定数項は若干の $a,b,c$ に対し
+\[
+ X_0=\begin{pmatrix}1&0&0\\ a&1/2+b&c\\-a&1/2-b&-c\\0&0&1\end{pmatrix}.
+\]
+
+第\ref{subsec:scalar-minus-two-even-secant-full-mixed-empty}節の普遍恒等式をこの基底に使う。
+$Y_{2i+j,m}$ を $z_{ij}$ と $Q$ の三対称積 $(m=0,1,2)$ の対合とし、
+$F=X^tY$ とする。$H(F)_{2i+j,2k+l}=F_{i+k,j+l}$ と書けば、真の $z$ の Gram 行列は
+$H(F)+O(t^4)$ である。(1) の差が $c(P,Q)$ 同士の対合だからである。
+交代二元積は係数 $\epsilon_{ij}$ を除いてそれぞれ
+\[
+            c(P,P)=t^2\alpha+2t\beta,\quad
+            c(Q,Q)=t^2\alpha-2t\beta,\quad c(P,Q)=-t^2\alpha .
+\]
+$Y^0$ を Hankel 化して、$i$ ごとに $j=0$ の三成分と $(j,m)=(1,2)$ の端成分を保つ。
+(1) より $Y_{2i+1,m}-Y_{2i,m+1}=\langle c(Q_1,Q_0),c(Q_m,P_i)\rangle$
+$(m=0,1)$ である。従って $Y-Y^0=t^3\kappa N+O(t^4)$ で
+\[
+ N=\begin{pmatrix}0&0&0\\0&2&0\\0&0&0\\-2&0&0\end{pmatrix}.
+\]
+一方、真の $A=\operatorname{Gram}(z)X$ の差 $r_{ij}(A)=A_{j,i+1}-A_{2+j,i}$
+は (1) により $\langle c(P_0,P_1),c(P_i,Q_j)\rangle$、
+その $t^3\kappa$ 係数は $-2\epsilon_{ij}$ である。
+よって $M=H(X_0^t N)X_0$ と置くと、Hankel 表 $Y^0$ に普遍恒等式を適用した右辺の
+$t^3\kappa$ 係数は、$R_{ij}=-2\epsilon_{ij}-r_{ij}(M)$ に対し
+\[
+        \sum_{j=0}^1\bigl(-(X_{0;j,1}+X_{0;2+j,2})R_{0j}
+                           +(X_{0;j,0}+X_{0;2+j,1})R_{1j}\bigr)
+\]
+となる。真の表に戻す左辺の補正は $(X_0^t M)_{02}-(X_0^t M)_{11}$ である。
+この二つを上記 $X_0,N$ で足すと、$a,b,c$ の全係数が消え $4$ となる。
+固定検算は \texttt{verify\_scalar\_minus\_two\_even\_tangent\_confluence.py} である。
+ところが真の左辺は $-\operatorname{tr}(c(P_0,P_1)^2)$ で、その係数は $-4$ である。
+従って $8\kappa=0$ となり矛盾する。
+
+\paragraph{巡回作用素}
+今示した差を $V^2$ の三基底で展開する。$u_i$ への $v_j$ の追加で
+この差を任意に動かせるため、$A_{ij}=s(u_i,v_j)=A_{ji}$ と正規化する。
+この後で同時に追加できるのは $u_i\mapsto u_i+e v_i$ のみである。
+$Z_{ij}=v_i v_j$, $C_{ij}=s(u_i,u_j)$ とする。外積代数商 $E/(V)$ より
+$D=\langle Z_{ij},A_{ij}\rangle$ である。対称二添字を $p,q$ として
+\[
+ \langle A_p,Z_q\rangle=\langle Z_p,A_q\rangle,\qquad
+ \langle A_p,A_q\rangle=\langle Z_p,C_q\rangle,\qquad
+ \langle C_p,A_q\rangle=\langle A_p,C_q\rangle .
+\]
+前二式は (1)、$A_{ij}=A_{ji}$、$c(V,V)=0$ と $\operatorname{tr}(\beta^2)=0$ による。
+最後について $K_{ij,kl}=\langle C_{ij},A_{kl}\rangle$ は各対内で対称で、
+$K_{ij,kl}-K_{ik,jl}=\kappa\epsilon_{jk}\epsilon_{li}$ である。
+四添字のうち一または三個が $1$ なら対交換の差は零で、二個の場合も
+$K_{00,11}=K_{11,00}=K_{01,01}-\kappa$ となる。
+よって $T Z_p=A_p$, $T A_p=C_p$ が $D$ 上の自己随伴写像を定める。
+実際、元の組合せが零なら像は三式により全 $Z,A$ に直交する。
+\[
+        d_j=\langle Z_{00},T^j Z_{11}\rangle-
+                       \langle Z_{01},T^j Z_{01}\rangle
+\]
+とすると $d_0=d_1=d_2=0$, $d_3=-\kappa\ne0$ である。
+従って最小多項式は四次で $T$ は巡回的である。
+$D\cong B=k[T]/p$ と書けば対合は $\lambda(fg)$ であり、
+$G=(Z_{ij})$ の行列式は単元である。実際、各局所剰余で $G$ が階数一なら
+その固有値 $t$ で元の対称積を $(v_i,u_i)=(l_i,t l_i)$ による非零可換評価で実現できる。
+これは有限次元二次双対に反する。階数零なら局所ソクルの固有ベクトルが
+$Z+TZ=D$ に直交してしまう。これで全必要表示を得た。
+
+\paragraph{十分性と例外の判定}
+逆に $G,B$ のデータで $\delta=\det G$, $\lambda(x)=[T^3](x/\delta\bmod p)$、
+$Q=\left(\begin{smallmatrix}T^2&T\\T&1\end{smallmatrix}\right)\otimes G$ と置く。
+$\omega_{abcd}=\lambda(Q_{ab}Q_{cd}+Q_{ad}Q_{bc}-Q_{ac}Q_{bd})$ は巡回反転不変である。
+$\lambda(T^j\delta)$ は $j=0,1,2$ で零、$j=3$ で一であるため、
+交代部分は $u_0^*\wedge u_1^*$ および
+$u_0^*\wedge v_1^*+v_0^*\wedge u_1^*$ の張る接線上の非退化二元対合となる。
+対称部分は $Z+TZ=B$ により階数四で、交代二形式の一つが四次元非退化なので
+一次収縮は単射である。従ってアポーラ代数は Hilbert 列 $(1,4,6,4,1)$ を持つ。
+
+汎関数の零化長が零、または長さ一で二つの束がともに基点を持たない場合、
+第\ref{subsec:scalar-minus-two-even-secant-factor-curve}節および
+第\ref{subsec:scalar-minus-two-even-secant-cyclic-complete}節の同じ順序付き因子曲線を取る。
+ねじれ斉次座標環、対称二次元の核と Koszul filtration はそのまま適用できる。
+反不変二次空間 $d\langle x^2,xy,y^2\rangle$ で今回は $y^2d$ を消し、
+$x^2d,xy d$ を残す。その相手となる中央二次元の零因子では $p$ がモニックで
+固有値は全て有限、$G$ の剰余も非退化である。従って $y^2d$ はこの零因子全体で
+消えず、同じ正規正則列の商は Koszul かつ上記 Hilbert 列となる。
+元の積表と同じ二次核なのでアポーラ代数に等しく、二次双対が所要の AS 正則代数となる。
+
+零化長二の場合は先の定値ファイバーの二根 $l_0,l_1$ に対する $G(l_i,l_i)$ の
+イデアル長がともに二であることが必要である。長さ一以下なら、
+$(l,-\rho l)$ が $\langle(l,0),(0,l)\rangle$ を両向きに零化し指数成長となる。
+十分性は第\ref{subsec:scalar-minus-two-even-secant-finite-binary-pencil}節の二平面
+$P=\langle x_0(\rho),x_1(\rho)\rangle$, $N=\langle(l_1,0),(0,l_1)\rangle$,
+$x_i(t)=(l_i,-t l_i)$ のコロンによる。接線の交代座標について必要な確認を明記する。
+$x_i(\rho)$ が元を消すとき、純 $u$ 交代と混合交代を順に見ると相手は
+$(a l_i,b l_i)$ に限られ、その対は同じ二次零化多項式のもう一つの根で決まる。
+$P$ を左で消す関係の交代係数は、右 $v$ 列ついで右 $u$ 列を見るとともに零となり、
+$\psi((T-\rho)(Z+TZ))=0$ だけが残る。$N$ の場合は、$f=G(l_1,l_1)$ として
+$\psi(f)=\psi(Tf)=\psi(T^2f)=0$ に加え $\psi(G(l_0,l_1))=0$ が残る。
+$G(l_0,l_1)$ は $B/fB$ 上単元であるから、いずれの平面も二次像の次元は五である。
+$(0,l_1)x_0(\rho)=x_1(\rho)(0,l_0)$ は対称混合添字と
+$[v_1,u_0]=[u_1,v_0]$ による。従って同じ点と平面の全コロン、第一平面商の
+非退化二元積、超平面の拡張が成り立つ。これをアポーラ代数に適用して
+Koszul 性を得るので、二次性も従う。ここでは $\rho=0$ も許される。
+
+零化長一で第一の束に基点があれば前記の指数成長判定、第二の束に基点があれば
+先の有理正規三次曲線商がそのまま除外する。後者の曲線関係の交代部分には
+三成分 $t^2,t,1$ の全二元交代方向が入り、今回はそのうち $t^2,t$ の二方向を使う。
+従って九次元数の下界 $233$ は変わらない。
+
+最後に接線は $V$ と二つの二元射影空間の同一視を決める。
+正規化した混合対称添字を保つ変換は、共通二元基底 $A$ に対して
+$v\mapsto a A v$, $u\mapsto b A u+c A v$ $(ab\ne0)$ の形に限られる。
+これは $T\mapsto(bT+c)/a$ を与える。巡回加群を $B$ と同一視する自由度は
+$B^\times$ の乗法で、逆に各変換は指定の関係空間を移す。
+従って上述の作用の軌道が通常同型類、その全持上げ安定化群が次数付き自己同型群である。
+\medskip
+
+以上により、中山 $-I$ で純交換子がちょうど二つの場合はすべて分類される。
+反転奇成分がある場合の五型、反転偶での Klein 包含直線、割線の全三型、
+接線での対称積階数二の二型および本節の階数三が全体を覆う。
+反転偶の全型で非自明な単冪元がないことは
+第\ref{subsec:scalar-minus-two-even-no-unipotent}節による。

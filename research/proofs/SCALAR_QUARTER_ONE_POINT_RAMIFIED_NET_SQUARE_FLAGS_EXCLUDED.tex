@@ -1,0 +1,51 @@
+\clearpage
+\section{一点ネット $R_0$ の全平方包含旗の排除}
+\begin{theorem}\label{thm:scalar-quarter-one-point-ramified-net-square-flags-excluded}
+スカラー Nakayama $\nu=\pm\mathrm iI$、実交換子次元 $c=1$ の目標 AS 正則代数で、
+ある支持平面の制限が $R_0=\langle c^2,bd,bc+d^2\rangle$ となり $a^2\in U$ であるものは存在しない。
+\end{theorem}
+\begin{proof}
+$U\cap aV=\langle a^2,a\ell\rangle$ と書く。
+命題~\ref{prop:scalar-quarter-one-point-remaining-net-stabilizers} により
+$\ell=b,d,b+d,c+d,c,b+c+kd$ で全旗を覆う。
+$c$ は定理~\ref{thm:scalar-quarter-one-point-ramified-net-c-square-flag-excluded} により排除済みである。
+残る五族の全持ち上げは、$b,c,d$ に $a$ の倍数を加え、旗の倍数を引くことで次の形になる。
+\[
+\begin{array}{c|lll}
+\ell&Q_1&Q_2&Q_3\\\hline
+b&c^2+pad&bd+qac&bc+d^2+rac\\
+d&c^2+pab&bd+qac&bc+d^2+rab\\
+b+d&c^2+pac+qad&bd+rac&bc+d^2\\
+c+d&c^2+pab&bd+qad&bc+d^2+rab\\
+b+c+kd&c^2+pac+qad&bd&bc+d^2+rad
+\end{array}
+\]
+ここで $U=\langle a^2,a\ell,Q_1,Q_2,Q_3\rangle$ であり、全係数 $p,q,r$ を許す。
+具体的には $\ell$ を法とする二つの一次式を補空間として、全六係数への shear の線形写像を取る。
+三つの消去係数に関する小行列式は表の順に $-4,2,1,2,1$ である。
+従って全 $k$ で三係数を消去でき、添付検証器は変換後の五次元空間等式と基底行列式一を確認する。
+
+各族の完全巡回核と非零小行列式は次の通りである。
+$N$ は核基底、$R$ は普遍有理係数化した制約行列を表す。
+\[
+\begin{array}{c|r|c|c}
+\ell&\dim\ker M&N\text{ の小行列式}&R\text{ の小行列式}\\\hline
+b&3&1&1/4096\\
+d&3&1&1/32768\\
+b+d&1&1&-1/16384\\
+c+d&3&-8&-1/65536\\
+b+c+kd&1&k&k(k^2+1)^2/16384\\
+b+c&1&1&-1/16384\\
+b+c+\mathrm i d&3&4&\mathrm i/65536\\
+b+c-\mathrm i d&3&4&-\mathrm i/65536
+\end{array}
+\]
+一般方向の小行列式が消える $k=0,\pm\mathrm i$ は最後の三行で全て処理されている。
+複素方向では、形式変数 $k$ の段階で有理係数化の恒等式を作ってから $k=\pm\mathrm i$ を代入する。
+幾何的係数を共役して異なる制約系に移す操作は用いない。
+全八核で、対称ブロックの余因子 Pfaffian ベクトルと混合ブロックの積 $H$ は恒等零である。
+従って $c=1$ に必要な $H\ne0$ と矛盾し、全旗を排除する。
+\end{proof}
+全核、全特殊値、全係数正規化の厳密検証は
+\path{code/verify_scalar_quarter_one_point_ramified_net_square_flags_excluded.py}
+による。平方を含まない旗は本定理の範囲外である。

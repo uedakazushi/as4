@@ -1,0 +1,782 @@
+[
+  {
+    "file": "work/8035_unit7_candidate0_scalars.bin.gz",
+    "raw_sha256": "a19ab3f9f788f5fae237f276c5979c2240972567eb073fd84513a27f45b6930e",
+    "input_raw_sha256": "b870d483367d490d780a52e9564f27ab23c28a0286445210604cf5939f9d651d",
+    "source_a": 1495,
+    "pivot_word": 8589934609,
+    "donors": [
+      165,
+      216
+    ],
+    "donor_literals": [
+      {
+        "source": 165,
+        "q": "-1008/3397",
+        "e": [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "108"
+          ],
+          [
+            0,
+            1,
+            "225"
+          ],
+          [
+            0,
+            0,
+            "28396"
+          ]
+        ]
+      },
+      {
+        "source": 216,
+        "q": "-21/3397",
+        "e": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "-108"
+          ],
+          [
+            0,
+            1,
+            "2355"
+          ],
+          [
+            0,
+            0,
+            "-170081"
+          ]
+        ]
+      }
+    ],
+    "source_AXPY_operations": 2,
+    "matrix_operation_applied": false,
+    "coefficient_mode": "polynomial_weights_with_known_unit_anchor",
+    "independent_certificate": "work/8035_polynomial_weight_independent_certificate.json"
+  },
+  {
+    "file": "work/8035_unit7_candidate1_scalars.bin.gz",
+    "raw_sha256": "a19ab3f9f788f5fae237f276c5979c2240972567eb073fd84513a27f45b6930e",
+    "input_raw_sha256": "b870d483367d490d780a52e9564f27ab23c28a0286445210604cf5939f9d651d",
+    "source_a": 1495,
+    "pivot_word": 8858370064,
+    "donors": [
+      165,
+      216
+    ],
+    "donor_literals": [
+      {
+        "source": 165,
+        "q": "-1008/3397",
+        "e": [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "108"
+          ],
+          [
+            0,
+            1,
+            "225"
+          ],
+          [
+            0,
+            0,
+            "28396"
+          ]
+        ]
+      },
+      {
+        "source": 216,
+        "q": "-21/3397",
+        "e": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "-108"
+          ],
+          [
+            0,
+            1,
+            "2355"
+          ],
+          [
+            0,
+            0,
+            "-170081"
+          ]
+        ]
+      }
+    ],
+    "source_AXPY_operations": 2,
+    "matrix_operation_applied": false,
+    "coefficient_mode": "polynomial_weights_with_known_unit_anchor",
+    "independent_certificate": "work/8035_polynomial_weight_independent_certificate.json"
+  },
+  {
+    "file": "work/8035_unit7_candidate2_scalars.bin.gz",
+    "raw_sha256": "a19ab3f9f788f5fae237f276c5979c2240972567eb073fd84513a27f45b6930e",
+    "input_raw_sha256": "b870d483367d490d780a52e9564f27ab23c28a0286445210604cf5939f9d651d",
+    "source_a": 1495,
+    "pivot_word": 73014444049,
+    "donors": [
+      165,
+      216
+    ],
+    "donor_literals": [
+      {
+        "source": 165,
+        "q": "-1008/3397",
+        "e": [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "108"
+          ],
+          [
+            0,
+            1,
+            "225"
+          ],
+          [
+            0,
+            0,
+            "28396"
+          ]
+        ]
+      },
+      {
+        "source": 216,
+        "q": "-21/3397",
+        "e": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "-108"
+          ],
+          [
+            0,
+            1,
+            "2355"
+          ],
+          [
+            0,
+            0,
+            "-170081"
+          ]
+        ]
+      }
+    ],
+    "source_AXPY_operations": 2,
+    "matrix_operation_applied": false,
+    "coefficient_mode": "polynomial_weights_with_known_unit_anchor",
+    "independent_certificate": "work/8035_polynomial_weight_independent_certificate.json"
+  },
+  {
+    "file": "work/8035_unit7_candidate3_scalars.bin.gz",
+    "raw_sha256": "a19ab3f9f788f5fae237f276c5979c2240972567eb073fd84513a27f45b6930e",
+    "input_raw_sha256": "b870d483367d490d780a52e9564f27ab23c28a0286445210604cf5939f9d651d",
+    "source_a": 1495,
+    "pivot_word": 73282879504,
+    "donors": [
+      165,
+      216
+    ],
+    "donor_literals": [
+      {
+        "source": 165,
+        "q": "-1008/3397",
+        "e": [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "108"
+          ],
+          [
+            0,
+            1,
+            "225"
+          ],
+          [
+            0,
+            0,
+            "28396"
+          ]
+        ]
+      },
+      {
+        "source": 216,
+        "q": "-21/3397",
+        "e": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "-108"
+          ],
+          [
+            0,
+            1,
+            "2355"
+          ],
+          [
+            0,
+            0,
+            "-170081"
+          ]
+        ]
+      }
+    ],
+    "source_AXPY_operations": 2,
+    "matrix_operation_applied": false,
+    "coefficient_mode": "polynomial_weights_with_known_unit_anchor",
+    "independent_certificate": "work/8035_polynomial_weight_independent_certificate.json"
+  },
+  {
+    "file": "work/8035_unit7_candidate4_scalars.bin.gz",
+    "raw_sha256": "2c7300fee260bfb59d7a4344245cb54fd38462477de80162fac83f8dbcc6c629",
+    "input_raw_sha256": "b870d483367d490d780a52e9564f27ab23c28a0286445210604cf5939f9d651d",
+    "source_a": 1495,
+    "pivot_word": 4294967329,
+    "donors": [
+      165,
+      216
+    ],
+    "donor_literals": [
+      {
+        "source": 165,
+        "q": "2016/3827",
+        "e": [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "108"
+          ],
+          [
+            0,
+            1,
+            "-2895"
+          ],
+          [
+            0,
+            0,
+            "-6314"
+          ]
+        ]
+      },
+      {
+        "source": 216,
+        "q": "42/3827",
+        "e": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "-108"
+          ],
+          [
+            0,
+            1,
+            "5475"
+          ],
+          [
+            0,
+            0,
+            "37919"
+          ]
+        ]
+      }
+    ],
+    "source_AXPY_operations": 2,
+    "matrix_operation_applied": false,
+    "coefficient_mode": "polynomial_weights_with_known_unit_anchor",
+    "independent_certificate": "work/8035_polynomial_weight_independent_certificate.json"
+  },
+  {
+    "file": "work/8035_unit7_candidate5_scalars.bin.gz",
+    "raw_sha256": "2c7300fee260bfb59d7a4344245cb54fd38462477de80162fac83f8dbcc6c629",
+    "input_raw_sha256": "b870d483367d490d780a52e9564f27ab23c28a0286445210604cf5939f9d651d",
+    "source_a": 1495,
+    "pivot_word": 4563402784,
+    "donors": [
+      165,
+      216
+    ],
+    "donor_literals": [
+      {
+        "source": 165,
+        "q": "2016/3827",
+        "e": [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "108"
+          ],
+          [
+            0,
+            1,
+            "-2895"
+          ],
+          [
+            0,
+            0,
+            "-6314"
+          ]
+        ]
+      },
+      {
+        "source": 216,
+        "q": "42/3827",
+        "e": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "-108"
+          ],
+          [
+            0,
+            1,
+            "5475"
+          ],
+          [
+            0,
+            0,
+            "37919"
+          ]
+        ]
+      }
+    ],
+    "source_AXPY_operations": 2,
+    "matrix_operation_applied": false,
+    "coefficient_mode": "polynomial_weights_with_known_unit_anchor",
+    "independent_certificate": "work/8035_polynomial_weight_independent_certificate.json"
+  },
+  {
+    "file": "work/8035_unit7_candidate6_scalars.bin.gz",
+    "raw_sha256": "0beaf14a53581dad1bb05da2cea52bcebe07c3e90b5281cb5c9544000948118d",
+    "input_raw_sha256": "b870d483367d490d780a52e9564f27ab23c28a0286445210604cf5939f9d651d",
+    "source_a": 1376,
+    "pivot_word": 73014509584,
+    "donors": [
+      165,
+      216,
+      1495
+    ],
+    "donor_literals": [
+      {
+        "source": 165,
+        "q": "-1/211474",
+        "e": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "-38629662"
+          ],
+          [
+            0,
+            1,
+            "602697323"
+          ],
+          [
+            0,
+            0,
+            "280186010"
+          ]
+        ]
+      },
+      {
+        "source": 216,
+        "q": "-3/845896",
+        "e": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "4802687"
+          ],
+          [
+            0,
+            1,
+            "-34333173"
+          ],
+          [
+            0,
+            0,
+            "-39562250"
+          ]
+        ]
+      },
+      {
+        "source": 1495,
+        "q": "-1/2203264",
+        "e": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "N": [
+          [
+            0,
+            2,
+            "-29738"
+          ],
+          [
+            0,
+            1,
+            "97607"
+          ],
+          [
+            0,
+            0,
+            "2300722"
+          ]
+        ]
+      }
+    ],
+    "source_AXPY_operations": 3,
+    "matrix_operation_applied": false,
+    "coefficient_mode": "polynomial_weights_with_known_unit_anchor",
+    "independent_certificate": "work/8035_polynomial_weight_independent_certificate.json"
+  }
+]

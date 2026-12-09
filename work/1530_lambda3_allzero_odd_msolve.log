@@ -1,0 +1,38 @@
+ALLZERO_ODD_MSOLVE -11 SECONDS 21.16687928600004  sec
+overall(cpu)           10.88 sec
+select                  0.36 sec   3.3%
+symbolic prep.          3.55 sec  32.6%
+update                  0.14 sec   1.3%
+convert                 0.25 sec   2.3%
+linear algebra          6.53 sec  60.0%
+reduce gb               0.00 sec   0.0%
+-----------------------------------------
+
+---------- COMPUTATIONAL DATA -----------
+size of basis                   373
+#terms in basis              716928
+#pairs reduced                 4657
+#GM criterion                309371
+#redundant elements             421
+#rows reduced                  9691
+#zero reductions               3879
+max. matrix data              67319 x 85983 (0.368%)
+max. symbolic hash table size  2^17
+max. basis hash table size     2^18
+-----------------------------------------
+
+
+---------- COMPUTATIONAL DATA -----------
+[3][10][39][98][44][93][54][20][7][3][2]
+#polynomials to lift            373
+-----------------------------------------
+
+---------------- TIMINGS ----------------
+multi-mod overall(elapsed)      2.60 sec
+learning phase                  0.00 Gops/sec
+application phase               0.00 Gops/sec
+-----------------------------------------
+
+multi-modular steps
+------------------------------------------------------------------------------------------------------
+{1}{2}<4.02%>

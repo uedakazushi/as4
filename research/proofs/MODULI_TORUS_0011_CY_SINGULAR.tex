@@ -1,0 +1,120 @@
+\subsection{二面 Calabi--Yau 型の純関係の非退化性}
+\begin{proposition}\label{prop:moduli-torus-0011-cy-singular}
+$0011$ の二面 $U,V$ を持ち、真の中山が恒等である AS 点では両純関係が非退化である。
+したがって両方向の trimmed double extension である。この非退化性は、
+二面を保つ自己同型による逆 twist 後にも成り立つ。
+\end{proposition}
+\begin{proof}
+純関係 $Q,P$ と混合関係 $R_m$ の次元は $1,1,4$ である。
+命題\ref{prop:moduli-torus-0011-reduction}により平方関係は無い。
+まず $R_m$ の $UV,VU$ への片方の射影が同型なら、$Q,P$ は非退化である。
+実際、二次双対 $C$ でも逆方向の射影が同型なので、その順序に二面を整列した語が $C$ を張る。
+各面だけの双対代数の Hilbert 級数は、非退化でも独立二文字の積でも $(1+t)^2$ である。
+前者は二次元正則平面の双対性、後者は唯一の残る二文字語が自身と重ならないことによる。
+二重 Hilbert 級数から二つの双対平面の積は各次数で同型になる。先頭の面の純関係が
+階数一なら、その双対平面の一次に同じ面の一次を全て右から掛けて消える非零元がある。
+この元は整列した相補次数 $(1,2)$ または $(2,1)$ 全体を右から掛けて消え、
+$C$ の Frobenius 性に反する。末尾の面にも左から同様に適用する。
+
+$Q\otimes P=w_{UU\mid VV}$ とし、$u_i v_j,v_j u_i$ をともに $(i,j)$ の辞書式順序で読む。
+$J=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$,
+$K=J\otimes J=K^{-1}$ とする。反巡回により混合関係を列空間とする対称行列は
+\[
+ \Omega=\begin{pmatrix}A&B\\B^{\mathsf T}&D\end{pmatrix},\quad
+ B=-Q^{\mathsf T}\otimes P,\quad A=A^{\mathsf T},\quad D=-A+\lambda K,
+ \quad\lambda=A_{03}-A_{12}=\tfrac12\operatorname{tr}(AK).
+\]
+実際 $D_{ij,kl}=-A_{il,kj}$ を展開すればよい。
+以下 $\operatorname{rank}\Omega=4$ かつ両射影階数が三以下になる場合を尽くす。
+
+\paragraph{どちらも階数一の場合}
+$Q=P=e_0e_1$ と規格化すると $B=-bc^{\mathsf T}$、
+$b=(0,0,1,0)^{\mathsf T}, c=(0,1,0,0)^{\mathsf T}$ である。
+$b,c$ は $K$ に関して等方的で $b^{\mathsf T}Kc=-1$ である。
+$r=\operatorname{rank}A,s=\operatorname{rank}D$ とすると $r+s\le5$ で、
+等号なら $b\in\operatorname{im}A,c\in\operatorname{im}D$ がともに必要、
+$r+s=4$ でも少なくとも片方が必要である。
+実際 $b$ が像に入るとき $A$ で消去すると $D-hcc^{\mathsf T}$ が残る。
+ここで $Az=b$ に対して $h=b^{\mathsf T}z$ である。$c$ が像の外ならこの更新で階数は下がらない。
+双方が像の外なら各ブロックの根基方向の一対を双曲平面として消去して階数 $r+s+2$ を得る。
+面を交換すると二つの条件は交換される。
+
+$\lambda=0$ なら $D=-A$ より $r=s\le2$ である。$r=0$ は不可能で、
+$r=1$ なら $A=hzz^{\mathsf T}$ で、$\lambda=0$ は $z$ が Segre 円錐上にあることと同値である。
+$r=2$ では $b\in\operatorname{im}A$ としてよい。$c$ も像に入れば
+全ての混合関係は座標 $0,3$ を欠く。$u_1,v_1$ を零とした商が二文字の自由代数となる。
+$c$ が像の外なら上の更新で $h=0$ が必要となり、
+$A=bz^{\mathsf T}+zb^{\mathsf T}$ である。$\lambda=0$ は $z_1=0$ を与える。
+
+$\lambda\ne0$ なら $M=AK$ は $K$ 自己共役で、$M,\lambda I-M$ の核は交わらない。
+従って $4\le r+s\le5$ である。和が四なら $M$ は二固有値 $0,\lambda$ で半単純、
+$\operatorname{tr}M=2\lambda$ より両固有空間次元は二である。
+$L=\operatorname{im}M$ は非退化で、$b\in L$ としてよい。
+そのもう一方の等方軸 $z$ を $z_1=1$ と規格化すると
+$\kappa=b^{\mathsf T}Kz=-1$ であり、
+$A=\lambda(bz^{\mathsf T}+zb^{\mathsf T})/\kappa$ となる。
+
+和が五なら $(r,s)=(2,3)$ としてよい。固有値 $0,\lambda$ の幾何重複度は二、一である。
+跡 $2\lambda$ から、残り一つの根は $\lambda$ となり、
+その一般固有平面 $L$ に一つの Jordan ブロックを持つ。
+$L$ での冪零部は、ある等方線 $kz$ と $h\ne0$ により $hzz^{\mathsf T}K$ と書ける。
+$b\in L$, $c\in L^\perp+kz$ で $b^{\mathsf T}Kc\ne0$ だから $b,z$ は異なる等方線である。
+$z_1=1$ と取ると $z_2=0$ および $z_0z_3=0$ であり、
+$A=\lambda(bz^{\mathsf T}+zb^{\mathsf T})/\kappa+hzz^{\mathsf T}$ を得る。
+$b$ の $A$ 上の逆二次値は $-h\kappa^2/\lambda^2$ である。
+$c=z+(c-z)$ は $L,L^\perp$ 直交分解で、$c-z$ は等方的なので
+$c$ の $D$ 上の逆二次値は $-1/h$ である。
+Schur 補の階数が一つ減るには両者の積が一、すなわち $\lambda=\pm1$ が必要となる。
+
+以上の係数源で三次挿入 $V_1R+RV_1$（$V_1=U\oplus V$）の一般階数を順に示す。
+$W=bz^{\mathsf T}+zb^{\mathsf T}$ とした。
+\[
+\begin{array}{c|c|c}
+ A&z^{\mathsf T}&\text{挿入階数}\\\hline
+ hzz^{\mathsf T}&(1,u,v,uv)&42\\
+ W&(u,0,h,v)&42\\
+ -\lambda W&(u,1,uv,v)&42\\
+ \mp W+hzz^{\mathsf T}&(u,1,0,0)\ \text{または}\ (0,1,0,u)&43
+\end{array}
+\]
+第一行は Segre 円錐の稠密座標である。各源は既約で、その $\Omega$ 階数四の開部で
+列空間の Grassmann 射が定義される。挿入階数は特殊化で増えないので必要階数 $44$ に達しない。
+
+\paragraph{片方だけ階数一の場合}
+$Q=e_0e_1$, $P=\left(\begin{smallmatrix}i&j\\k&n\end{smallmatrix}\right)$,
+$\Delta=in-jk\ne0$ とおく。$A$ の二行二列ブロックを
+$\left(\begin{smallmatrix}E&H\\H^{\mathsf T}&G\end{smallmatrix}\right)$ と書くと
+$-D=\left(\begin{smallmatrix}E&H^{\mathsf T}\\H&G\end{smallmatrix}\right)$ である。
+$B$ の唯一の非零ブロックは左下の $-P$ なので射影条件は
+$\operatorname{rank}[E\ H],\operatorname{rank}[H\ G]\le1$。
+$H=0$ の場合は $\operatorname{rank}\Omega=\operatorname{rank}E+\operatorname{rank}G+
+\operatorname{rank}\left(\begin{smallmatrix}G&-P\\-P^{\mathsf T}&-E\end{smallmatrix}\right)$。
+内部行列は $E,G$ のどちらかが零なら可逆、両者階数一なら階数三以上である
+（階数二なら二つの可逆な交差ブロックから両対角ブロックも可逆となる）。
+よって $E=G=0$ のみである。
+
+$H\ne0$ の場合、$V$ の基底 $x,y$ で $E=axx^{\mathsf T},G=dxx^{\mathsf T}$ と取れ、
+$H=xx^{\mathsf T}$ または $xy^{\mathsf T}$ である。前者の五次小行列式から
+$n\Delta=aj\Delta=dk\Delta=0$、よって $n=a=d=0$。
+後者の五次小行列式は次の必要式を含む。
+\[
+\begin{gathered}
+ ad(j^2-1)=ad(k^2-1)=i^2,\qquad ad n+i\Delta=ad n\Delta+i=0,\\
+ a(k\Delta+j)=d(j\Delta+k)=0,\qquad
+ a(ad n^2-k^2+1)=d(ad n^2-j^2+1)=0 .
+\end{gathered}
+\]
+$ad=0$ なら $i=0$ であり、$a\ne0$ なら $k^2=1$, $d\ne0$ なら $j^2=1$。
+$ad\ne0$ なら $i\ne0$ または $j,k\ne0$ なので、式から
+$\Delta=\epsilon=\pm1$, $j=-\epsilon k$, $i=-\epsilon ad n$, $k^2=1+ad n^2$。
+この源は $n\ne0$ 上で $a,k,n$ の有理座標を持つ。
+$n=0$ の各点へは $a,d$ を固定し $k=\pm\sqrt{1+ad n^2}$ を用いて特殊化できる。
+
+列空間から得た一般階数は $H=0$ で $40$、$H=xx^{\mathsf T}$ で $42$。
+$H=xy^{\mathsf T}$ で $a,d$ がともに零なら $42$、一方のみが零なら符号ごとに $43$ である。
+両方非零の二源だけは三次挿入階数 $44$ であるが、二重次数 $(3,1)$ の
+$64$ 語の空間での全二次関係の三箇所への挿入階数は $54$ に過ぎない。
+商次元は $10$ 以上となり、AS の必要値 $8$ に反する。
+これらも有理関数体での階数であり、列空間が定義される全特殊点に同じ上界が及ぶ。
+以上で退化関係は尽くされた。面を保つ twist で純二次形式に施す変換は可逆なので結論も保たれる。
+\end{proof}

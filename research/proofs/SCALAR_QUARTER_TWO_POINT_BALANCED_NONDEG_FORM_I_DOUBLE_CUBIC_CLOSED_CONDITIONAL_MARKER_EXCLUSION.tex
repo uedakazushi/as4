@@ -1,0 +1,141 @@
+\section{固定六表示と一本の標識条件下での二重根係数面の全閉排除}
+\label{sec:double-closed-conditional-marker-exclusion}
+
+\begin{theorem}
+第一形式の二重根係数 $x=r^2+2/r$, $y=2r+r^{-2}$, $t=T$ に対し、
+$\kappa=r^3$, $\tau=T^2$ と置く。以下の全ての閉係数を考える：
+\[
+ \kappa\tau(\kappa^2-1)(\tau-4)(2\kappa+1)\ne0.
+ \tag{QBDCC1}\label{eq:QBDCC1}
+\]
+元の大域核・選択 $P$ 可逆・階数六 chart の候補について、
+第\ref{sec:double-conditional-marker-exclusion}節の\emph{固定した六表示}の像に入り、
+その六座標 $v$ が次の式 $K=0$ を満たすと仮定する：
+\[
+\begin{aligned}
+ K={}&v_0+\frac{-\kappa\tau/2-3/2}{\kappa^2+\kappa/2}v_1
+ +\frac{\kappa^2\tau+2\kappa\tau-\kappa+2}{\kappa^2+\kappa/2}v_2\\
+ &+\frac{\kappa\tau-4\kappa-1}{\kappa^2+\kappa/2}v_3
+ -\frac2{\kappa+1/2}v_4+\frac1{\kappa+1/2}v_5.
+\end{aligned}
+\tag{QBDCC2}\label{eq:QBDCC2}
+\]
+この候補は元の単純根標識平面に入り、対象 AS 代数ではない。
+全ての根の選択と両中山符号について成り立つ。
+六表示への包含と $K=0$ は本定理の仮定であり、
+元三構成式・追加三式・$K$ の全閉係数での必要性はここでは主張しない。
+特に、追加三行の階数落ちに一般係数の核の表示を延長してはいない。
+\end{theorem}
+
+\begin{proof}
+前記六表示を $U=G_6v$、元十二座標への九表示を $Z=G_9U$ と書く。
+どちらの自由座標部分も $\kappa$ 倍の単位行列である。
+座標の共通な非零スカラー倍は射影候補を変えない。
+三標識 $M_0,M_1,M_2$ は、同節の単純根回復一次式を六空間へ引き戻し、
+指定した内容を除いたものである。その全係数を元の式から再生成すると、
+\[
+ K=\frac{3}{4(2\kappa+1)}
+ \left(M_0+\frac{M_1-2M_2}{3\kappa^2}\right).
+ \tag{QBDCC3}\label{eq:QBDCC3}
+\]
+$K$ の $v_0$ 係数は一である。
+その核の固定した五表示 $v=G_5w$ は、自由座標部分が
+$(\kappa^2+\kappa/2)I_5$ であり、式 \eqref{eq:QBDCC1} では核全体を表す。
+元九空間、追加十八 Pfaffian、六空間、五空間および三標識で除いた
+全ての非零パラメータ内容は、有理数定数と $\kappa,\tau$ の冪の積である。
+このことを各多項式の係数から厳密に検査する。
+従って元の必要式の消滅と主 Pfaffian の可逆性は、全閉係数で保たれる。
+
+五空間の十五二次式を $Q_\alpha$、三十三 Pfaffian を $\Phi_b$、主三次式を $P_5$、
+引き戻した二標識を $\widetilde M_0,\widetilde M_1$ とする。
+四次源は $Q_\alpha$ と五変数の全十五二次単項式との積、および $\Phi_b$ の計二百五十八本である。
+各源と二標的 $P_5\widetilde M_\ell$ の正規化では、有理数と $\kappa,\tau$ の単項式だけを除く。
+これらから異なる八組の五十九実源を選び、正規化標的を $R_\ell$ として
+\[
+ D_{a\ell}R_\ell=\sum_{j=1}^{59}N_{a\ell j}F_{aj},
+ \quad D_{a\ell},N_{a\ell j}\in\mathbb Z[\kappa,\tau],
+ \quad 1\le a\le8,\quad \ell=0,1
+ \tag{QBDCC4}\label{eq:QBDCC4}
+\]
+を各組・各標的の\emph{全七十四次単項式行}で整数再乗算する。
+選択した小行列の行だけを確認する検査ではない。
+各組の実際の非選択標的行へ $1$ を加えた八つの負例も、
+全源と同じ証明係数を変えずに拒否されることを確認する。
+有限体と有理関数復元は源の選択と証明係数の発見にだけ使い、
+検証では固定した整数係数から全てを再生成する。
+
+実際の整数検査から出た分母を
+$D_a=\operatorname{lcm}_{\ell=0,1}D_{a\ell}$ とする。
+これらの非消滅領域が、次の全閉基底を覆うことを示す：
+\[
+ S=\kappa\tau(\kappa^2-1)(\tau-4)\ne0.
+ \tag{QBDCC5}\label{eq:QBDCC5}
+\]
+二変数の最大公約数が一であることから被覆を結論する方法は使わない。
+第一の実際の $D_1$ の因子のうち、$S$ の単元でないものは
+\[
+\begin{aligned}
+ &\kappa-2,\qquad q=2\kappa^2+\kappa+2,\\
+ f={}&5\kappa^3-6\kappa^2\tau+6\kappa^2+7\kappa\tau-8\kappa-7,\\
+ g={}&4\kappa^5-\kappa^4\tau+4\kappa^4-3\kappa^3\tau+7\kappa^3
+       -3\kappa^2\tau+6\kappa^2-\kappa\tau+4\kappa-1,\\
+ h={}&3\kappa^5\tau-4\kappa^5-10\kappa^4\tau+8\kappa^4
+       +15\kappa^3\tau-12\kappa^3-10\kappa^2\tau
+       +4\kappa^2+4\kappa\tau-4
+\end{aligned}
+\tag{QBDCC6}\label{eq:QBDCC6}
+\]
+だけである。因子分解の積が実際の $D_1$ に戻ることも確認する。
+従って、この五曲線の全ての点で少なくとも一つの $D_a$ が非零であることを示せばよい。
+
+$f,g,h$ は各々 $A(\kappa)\tau+B(\kappa)$ であり、
+$\gcd(A,B)=1$ を有理数係数で確認する。
+従って、それぞれの曲線のどの閉点でも $A\ne0$ であり、
+$\tau=-B/A$ は全点を覆う。
+各 $D_a$ にこの式を代入し、$A^{\deg_\tau D_a}$ を掛けて一変数多項式を得る。
+八本の最大公約数の次数は順に $21,25,27$ である。
+各最大公約数から、同じ代入をした $S$ との最大公約数を繰り返し厳密に除くと、
+全て非零定数が残る。従って、$S\ne0$ で共通の零点はない。
+この計算は各曲線の交点も含む。
+
+$\kappa=2$ では、実際の八分母を $\mathbb Q[\tau]$ に特殊化する。
+最大公約数は次数三で、$\tau,\tau-4$ の因子を除くと非零定数となる。
+$q=0$ では、判別式が $-15$ なので $q$ は $\mathbb Q$ 上既約である。
+体 $E=\mathbb Q[u]/(2u^2+u+2)$ 上で、八分母を $E[\tau]$ の多項式として扱う。
+$u^2=-u/2-1$ と、$a+bu$ のノルム $a^2-ab/2+b^2$ を用いた厳密演算により、
+最大公約数は次数三となる。
+ここでも $\tau,\tau-4$ の因子を除くと非零定数が残る。
+これは両共役根上の全ての $\tau$ を一度に処理する。
+以上で式 \eqref{eq:QBDCC5} の全閉被覆が得られた。
+
+従って、元候補で $P_5$ が可逆なら
+$M_0=M_1=0$ である。仮定 $K=0$ と式 \eqref{eq:QBDCC3} から $M_2=0$ も従う。
+三標識の六座標係数行列を $M$ とすると、その列 $0,4,5$ の小行列式は
+\[
+ \det M_{\{0,4,5\}}=-192\kappa^3.
+ \tag{QBDCC7}\label{eq:QBDCC7}
+\]
+従って三行は全閉基底で階数三である。
+第\ref{sec:double-simple-plane-all-closed}節の元十二行三列の平面表示を $\Pi$ とする。
+$Z_4,Z_5,Z_{11}$ 行は単位行列であり、分母は全て
+$\kappa,\kappa\pm1,\tau,\tau-4$ の単元からなる。
+九座標へ移した $\Pi_9$ も行 $3,4,8$ が単位行列である。
+六座標へ移した $\Pi_6$ について
+\[
+ G_9\Pi_9=\kappa\Pi,\qquad
+ G_6\Pi_6=\kappa\Pi_9,\qquad M\Pi_6=0
+ \tag{QBDCC8}\label{eq:QBDCC8}
+\]
+を全三十六・全二十七・全九成分で厳密に検査する。
+第二の等式と $\operatorname{rank}\Pi_9=3$ から $\operatorname{rank}\Pi_6=3$ である。
+よって三標識の核全体が $\Pi_6$ の像であり、元の候補は元の平面 $\Pi$ に入る。
+同節の全閉 AS 排除定理を適用して結論を得る。
+
+全ての源と座標変換を元の大域核から独立作業領域で作り直す。
+検証時に外部消去計算や有理関数復元器を呼ぶ必要はない。
+根号の位相は単元だけで移しており、全根の選択と両中山符号を含む。
+\end{proof}
+
+本節では、固定六表示への包含および $K=0$ の仮定下の残余幾何を全閉係数へ延ばした。
+これらの仮定を元候補から全閉係数で導くこと、除外した係数、別 chart、
+全 AS 四次元分類、独立監査と新規性確認は引き続き未完である。

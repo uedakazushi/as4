@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/as4/work/8253_run_verified_pool_compound_compressed.py", line 19, in <module>
+    Path('work/'+name+'_failed_candidate.json').write_text(json.dumps(dict(status='FAILED_UNVERIFIED_COMPRESSED_COMPOUND_CANDIDATE_PARENT_AND_LEDGER_UNCHANGED',input_raw_sha256=expected,returncode=q.returncode,partial_compressed_bytes=os.fstat(childfd).st_size),indent=2)+'\n');os.close(childfd);os.close(fd);raise RuntimeError('compound producer failed; inspect exact log, no promotion')
+                                                                                                                                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: compound producer failed; inspect exact log, no promotion

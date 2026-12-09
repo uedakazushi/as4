@@ -1,0 +1,8 @@
+from pathlib import Path
+import json,sys,time,os,subprocess,resource
+from flint import fmpq_mpoly_ctx
+sys.path.insert(0,'code')
+from first_I_tzero_Szero_Hunit_exclusion import fresh_Szero_sources
+st=time.monotonic();old,Q,Phi,P=fresh_Szero_sources('.');ctx=fmpq_mpoly_ctx.get(('z','D','f','x'));z,D,f,x=ctx.gens();zero=ctx.constant(0);one=ctx.constant(1);im=[-2*D,zero,-one,D,f,zero,zero,zero,x,zero];II=[q.compose(*im)for q in Q+Phi];II=[q for q in II if q];PP=P.compose(*im);II+=[z*PP-1];base=Path('work/5336_Hzero_Cunit_j0_QQ');base.with_suffix('.json').write_text(json.dumps({'variables':ctx.names(),'sources':[str(q)for q in II],'P':str(PP)},indent=2)+'\n')
+script='ring r=0,('+','.join(ctx.names())+'),dp;short=0;\nideal II='+',\n'.join(str(q)for q in II)+';\nmatrix TT=lift(II,ideal(1));poly ck=0;for(int a=1;a<=ncols(II);a++){ck=ck+II[a]*TT[a,1];}if(ck==1){print("PASS_QQ_SZERO_H0_CUNIT_JZERO_EMPTY");for(int a=1;a<=nrows(TT);a++){if(TT[a,1]!=0){print("COEF "+string(a)+" "+string(TT[a,1]));}}}else{print("JZERO_FAILED");}\nquit;\n';base.with_suffix('.sing').write_text(script);env=dict(os.environ,LD_LIBRARY_PATH='/workspace/as4/work/singular_runtime/root/usr/lib/x86_64-linux-gnu:/workspace/as4/work/msolve_runtime/root/usr/lib/x86_64-linux-gnu',SINGULAR_PROCS_DIR='/workspace/as4/work/singular_runtime/root/usr/lib/x86_64-linux-gnu/singular/MOD',SINGULARPATH='/workspace/as4/work/singular_runtime/root/usr/share/singular/LIB')
+r=subprocess.run(['work/singular_runtime/root/usr/bin/Singular','-q',str(base.with_suffix('.sing'))],env=env,capture_output=True,text=True,timeout=25);base.with_suffix('.stdout').write_text(r.stdout);base.with_suffix('.stderr').write_text(r.stderr);print('JZERO_UNIT_EXIT',r.returncode,time.monotonic()-st,r.stdout[:300],flush=True)

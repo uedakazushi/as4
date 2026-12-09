@@ -1,0 +1,6 @@
+REAL_COORD_MINOR -(-t*y + u*x)*(-v*y + w*x)
+PF N3_sf_cd 54 H_NONZERO [1, 2]
+REAL_COORD_MINOR -2*(t*w - u*v)*(-t*y + u*x)
+PF N3_sf_bd 63 H_NONZERO [0, 2]
+REAL_COORD_MINOR 2*(t*w - u*v)**2*(2*t*v - t*w*y - u*v*y + 2*u*w*x)**3
+PF N3_sf_bc 146 H_NONZERO [0, 1, 2, 3, 4, 5]

@@ -1,0 +1,296 @@
+{
+  "status": "PASS",
+  "scope": "All marked pairs(S,U0) withdimS=2,U0subsetS*V,dimU0=5, and multiplication mu_l:V->S*V/U0 rank2 for EVERY nonzero l inS; dimV=4, characteristic0 algebraicallyclosed.",
+  "conclusion": "ExactlysixGL4orbits:three balanced andthree unbalanced marked embeddings. These are a complete uniform-pencil cover, not merely samples. Rank-dropping pencils and extra-quadric AS classification are separate obligations.",
+  "elementary_pencil_cover": "Commonkernel dimension0 gives balanced by invertible stackedmap V->Q+Q. Dimension1 gives controllable(A,b), explicitfeedback above putsit inL2+zero. Dimension>=2 impossible because a2x2homogeneousdet has a projective root.",
+  "full_stabilizers": [
+    {
+      "pencil": "balanced",
+      "pointwise_stabilizer_dimension": 4,
+      "all_linear_equations_rank": 16,
+      "complete_form": "Matrix([[P, 0, Q, 0], [0, P, 0, Q], [R, 0, S, 0], [0, R, 0, S]])"
+    },
+    {
+      "pencil": "unbalanced",
+      "pointwise_stabilizer_dimension": 5,
+      "all_linear_equations_rank": 15,
+      "complete_form": "Matrix([[P, 0, 0, 0], [0, P, 0, 0], [0, 0, P, 0], [ell0, ell1, ell2, kk]])"
+    }
+  ],
+  "balanced_embedding_cover": "W-valuedbinaryquadraticrank1(nonzero scalar quadratic necessarily nondegenerate by S-independence),orrank2 withkernelbinaryquadraticrank2/rank1. Full GLW and GL2congruence,threeorbits.",
+  "unbalanced_embedding_cover": "Binarycubic nonzero;three distinct/double/tripleroot patterns. Arbitrarykernel-shears removeKcoordinateswhentwochainvectorsindependent. Purecube haschainrank1 andnonzeroKsecondcoordinate,uniquelynormalized. ZerocubiccontradictsS-independence.",
+  "six_representatives": [
+    {
+      "name": "balanced_rank1",
+      "S": [
+        "a",
+        "b"
+      ],
+      "Mb": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "Mc": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "U0": [
+        "a*b",
+        "a*d",
+        "-a**2 + b**2",
+        "b*c",
+        "-a*c + b*d"
+      ],
+      "common_kernel_dimension": 0,
+      "all_projective_pencil_rank": 2
+    },
+    {
+      "name": "balanced_rank2_nondeg",
+      "S": [
+        "a",
+        "d"
+      ],
+      "Mb": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "Mc": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "U0": [
+        "a*b",
+        "a*d",
+        "-a**2 + b*d",
+        "c*d",
+        "-a*c + d**2"
+      ],
+      "common_kernel_dimension": 0,
+      "all_projective_pencil_rank": 2
+    },
+    {
+      "name": "balanced_rank2_square",
+      "S": [
+        "b",
+        "a + d"
+      ],
+      "Mb": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "Mc": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "U0": [
+        "b**2",
+        "b*d",
+        "a**2 + a*d",
+        "a*c + c*d",
+        "a*d - b*c + d**2"
+      ],
+      "common_kernel_dimension": 0,
+      "all_projective_pencil_rank": 2
+    },
+    {
+      "name": "unbalanced_distinct",
+      "S": [
+        "a",
+        "c"
+      ],
+      "Mb": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "Mc": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "U0": [
+        "a*c",
+        "a*d",
+        "-a**2 + b*c",
+        "-a*b + c**2",
+        "c*d"
+      ],
+      "common_kernel_dimension": 1,
+      "all_projective_pencil_rank": 2
+    },
+    {
+      "name": "unbalanced_double",
+      "S": [
+        "b",
+        "a"
+      ],
+      "Mb": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "Mc": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "U0": [
+        "b*c",
+        "b*d",
+        "a**2",
+        "a*c - b**2",
+        "a*d"
+      ],
+      "common_kernel_dimension": 1,
+      "all_projective_pencil_rank": 2
+    },
+    {
+      "name": "unbalanced_triple",
+      "S": [
+        "a",
+        "d"
+      ],
+      "Mb": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "Mc": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "U0": [
+        "a*c",
+        "a*d",
+        "-a**2 + b*d",
+        "-a*b + c*d",
+        "d**2"
+      ],
+      "common_kernel_dimension": 1,
+      "all_projective_pencil_rank": 2
+    }
+  ],
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Uniform-rank hypothesis is not yet proved for all AS4 targets.",
+    "All extra quadrics over five other configurations remain unclassified; balancedrank2nondeg fixedQonly is completed.",
+    "General onepoint/fatdouble/empty/globalclassification/independent auditsremainopen."
+  ]
+}

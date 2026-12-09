@@ -1,0 +1,10 @@
+uedakazushi/as4 の実際のチェックアウトを特定し、そのルートで作業する。
+.venv/bin/python scripts/cloud_codex_check.py doctor --timeout 120
+.venv/bin/python scripts/cloud_codex_check.py workflow --timeout 120
+を実行して、依存関係と現行の課題選択が読めることを確認する。
+失敗時は不足する依存・入力・権限を区別し、既存データを保持して修復する。
+Pythonは以降も .venv/bin/python を明示する。
+起動時に研究ドライバ、Codex CLI、全件検証、全原稿の組版を自動実行しない。
+その後はユーザーのタスク指示に従う。分類研究では、research/plan_ja.tex、AGENTS.md、
+research/STATE.json、research/HANDOFF.md と選択されたpromptを最初に読む。
+このテキストは環境設定の Start skill 欄用で、常駐プロセスや無期限実行を設定するものではない。

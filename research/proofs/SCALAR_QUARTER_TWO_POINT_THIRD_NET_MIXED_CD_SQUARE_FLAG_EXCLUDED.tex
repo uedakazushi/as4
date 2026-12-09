@@ -1,0 +1,110 @@
+\clearpage
+\section{第三平面型の $a(c+d)$ 平方旗の全排除}
+\label{sec:scalar-quarter-two-point-third-net-mixed-cd-square-flag-excluded}
+\begin{theorem}\label{thm:scalar-quarter-two-point-third-net-mixed-cd-square-flag-excluded}
+中山自己同型が $\pm iI$、実交換子次元が一、平面 $a=0$ への制限が
+$N_3=\langle bc,cd,d^2\rangle$、かつ
+$U\cap aV=\langle a^2,a(c+d)\rangle$ となる対象は存在しない。
+全グラフ係数と全退化境界を含む。
+\end{theorem}
+\begin{proof}[全係数の正規化]
+旗を使って全リフトから $a^2,a(c+d)$ を除けば
+\[
+ \langle a^2,a(c+d),bc+Pab+Vad,cd+Sab+Tad,d^2+U_cab+Z_cad\rangle
+ \tag{Q3CD1}
+\]
+となる。可逆変換 $c\mapsto c-Pa,b\mapsto b+Va,d\mapsto d-Z_ca/2$ によって
+\[
+ G_{cd}(s,t,u)=\langle a^2,a(c+d),bc,cd+sab+tad,d^2+uab\rangle,
+ \quad(s,t,u)=(S,T-P+Z_c/2,U_c)
+ \tag{Q3CD2}
+\]
+となる。さらに
+\[
+ b\mapsto b+Xd-X(t+sX+uX/2)a,\quad
+ c\mapsto c+sXa,\quad d\mapsto d-uXa/2
+ \tag{Q3CD3}
+\]
+は $(s,t,u)\mapsto(s,t+(4s+u)X/2,u)$ を与える。
+いずれも生成元変換と関係基底変換の行列式は一である。
+$a\mapsto\alpha a,b\mapsto\beta b$ は
+$(s,t,u)\mapsto(\alpha\beta s,\alpha t,\alpha\beta u)$ と作用する。
+
+$s(s+u)\ne0$ は次の全核で直接排除する。
+境界 $s(s+u)=0$ で $(s,u)\ne(0,0)$ なら $4s+u\ne0$ なので、
+$X=-2t/(4s+u)$ により $t=0$ とできる。
+残る非零係数を一にすれば、境界全体は
+\[
+ (s,t,u)=(0,0,1),(1,0,-1),(0,0,0),(0,1,0)
+ \tag{Q3CD4}
+\]
+で覆われる。
+\end{proof}
+\begin{proof}[全巡回核と初めの三境界]
+全十一方向の巡回制約 $M$ の完全核 $N$ について
+\[
+\begin{array}{c|r|r|l|r}
+ \text{範囲}&\dim\ker M&\det N_*&\det M_*&\text{非零八次 Pfaffian 数}\\\hline
+ s(s+u)\ne0&4&1&16s^3(s+u)&\text{不要}\\
+ (1,0,-1)&5&32&4+4i&\text{不要}\\
+ (0,0,1)&7&128&(1-i)/4&164\\
+ (0,1,0)&7&1&(1-i)/2&122
+\end{array}\tag{Q3CD5}
+\]
+を厳密に検証する。全て $MN^{\mathsf T}=0$ を満たす。
+一般部分の核係数を $z_0,\ldots,z_3$ とすると、必要な六三次式は
+\[
+ H=(0,-16z_2(s+u)(z_2-z_3)^2,
+ -8(s+u)(z_2-z_3)^2(3z_2-z_3),0,0,0).
+ \tag{Q3CD6}
+\]
+全実関係行列 $F$ の第二列（零始まり）は
+$F_{[:,2]}=2(s+u)(z_2-z_3)a^2$ である。
+ある $H_j\ne0$ ならこの係数は非零なので、実平方関係の障害で排除される。
+$(1,0,-1)$ では六つの $H_j$ が恒等的に零となる。
+$(0,0,1)$ では全ての $H_j^2$ が八次 Pfaffian イデアル $I$ に属するので、
+やはり必要な非零条件を満たせない。
+$(0,0,0)$ は $a,d$ の交換で
+$\langle a^2,ac,bc,cd+ad,d^2\rangle$ となる。
+これは前定理の $E_{010}$ であり、全排除済みである。
+\end{proof}
+\begin{proof}[最後の境界の全特殊値]
+$(s,t,u)=(0,1,0)$ の七次元完全核を、定数可逆な係数変換で
+実係数の位相補正済み交代行列へ直し、その係数を $\xi_0,\ldots,\xi_6$ とする。
+添字を零始まりに固定して、全 $j$ に対する恒等式
+\[
+ (gH_j)^2\in I\quad(g=\xi_6,\xi_3,\xi_2+\xi_4),\qquad H_2^2\in I
+ \tag{Q3CD7}
+\]
+を検証する。従ってある $H_j\ne0$ なら
+$\xi_6=\xi_3=0,\xi_2=-\xi_4$ となる。このとき
+\[
+ H=(0,A,-2\xi_0(\xi_1+\xi_4)\xi_5,0,0,A),\quad
+ A=-\xi_5(\xi_0\xi_1+\xi_1\xi_4+\xi_4^2).
+ \tag{Q3CD8}
+\]
+$H_2=0$ と必要な非零条件から $A\ne0$、特に $\xi_5\ne0$ である。
+よって $\xi_0(\xi_1+\xi_4)=0$ となり、全候補は次の二族に含まれる。
+\[
+ \begin{array}{c|c|c}
+ &\text{追加条件}&\text{自由係数}\\\hline
+ A&\xi_0=0&\xi_1,\xi_4,\xi_5\\
+ B&\xi_1=-\xi_4&\xi_0,\xi_4,\xi_5
+ \end{array}\tag{Q3CD9}
+\]
+両族で元の全十一多項式関係列を使った有理関数体上の厳密な商計算は、
+次数三までの Hilbert 関数 $1,4,10,22$ を与える。
+固定次数の関係行列の階数は特殊化で増えないので、両方の全特殊値で
+$\dim A_3\ge22>20$ である。
+従って最後の境界も全排除される。
+この議論は分母を持つ簡約関係基底の特殊化に依存しない。
+係数共役により $-iI$ も同様である。
+\end{proof}
+
+検証器のファイル名は次のとおりである。
+\par\noindent\texttt{verify\_scalar\_quarter\_two\_point\_third\_net\_}\\
+\texttt{mixed\_cd\_square\_flag\_excluded.py}。\par
+
+四完全核、25 個の多項式所属恒等式、二族の全特殊値に有効な Hilbert 下界、
+全グラフ変換と零境界の既分類模型への同値を確認する。
+独立監査と新規性調査、第三平面型の残る旗と全体分類は未完了である。

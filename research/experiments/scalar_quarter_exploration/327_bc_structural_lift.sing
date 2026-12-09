@@ -1,0 +1,4 @@
+< "work/327_N3_square_bc_data.sing";
+poly ell=p0*xi2+xi0-xi1;
+ideal T=H[5]^2,p0*ell*xi2^3;matrix W=lift(I,T);print(matrix(I)*W-matrix(T));int aa,bb;for(aa=1;aa<=nrows(W);aa++){for(bb=1;bb<=ncols(W);bb++){if(W[aa,bb]!=0){write("work/327_bc_structural_witness.txt",string(aa)+"|"+string(bb)+"|"+string(W[aa,bb]));}}}
+ideal J=I,xi3;ideal Q=u0*ell*xi1^3;matrix V=lift(J,Q);print(matrix(J)*V-matrix(Q));for(aa=1;aa<=nrows(V);aa++){if(V[aa,1]!=0){write("work/327_bc_conditional_witness.txt",string(aa)+"|1|"+string(V[aa,1]));}}quit;

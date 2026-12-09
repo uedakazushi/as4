@@ -1,0 +1,49 @@
+{
+  "status": "CANDIDATE_SPARSE_SOURCE_POOL_TO_FULL_ORIGINAL_R_CIRCUIT_FULL_TARGET_CHECK_REQUIRED",
+  "full_original_input_raw_sha256": "710289842cfc0ff94e0af4bfa12af3b6a8ed7b975b5ac34327c0f4e5fa31ac0f",
+  "verified_complete_source_parent_raw_sha256": "710289842cfc0ff94e0af4bfa12af3b6a8ed7b975b5ac34327c0f4e5fa31ac0f",
+  "pool_root_sources": 3,
+  "pool_retired_pivots_retained_as_global_sources": [
+    20,
+    30
+  ],
+  "pool_source_update_coefficients_deferred": 2,
+  "pooled_multi_pivot_source_flushes": 1,
+  "pool_source_and_target_R_operations": 7,
+  "full_prefix_R_operations": 0,
+  "final_pruned_R_operations": 7,
+  "final_needed_original_source_keys": [
+    20,
+    30
+  ],
+  "circuit_raw_sha256": "11ba4f22907e89750cadb897f225342e4169b37e449d128e4b2a318675d7a921",
+  "circuit_file": "work/8145_subset_controls_1794023609892799795_full_R_circuit.gz",
+  "all_full_actual_targets_zero_not_yet_checked": true,
+  "full_prefix_trace_bindings": [],
+  "pool_trace_bindings": [
+    {
+      "trace": "work/8145_subset_controls_1794023609892799795_G1_trace.bin.gz",
+      "raw_sha256": "798ae661dc4bb53a19084b834e0e99ebf5e3b3afc3ca3b9ede569524f7925f15",
+      "version": 24,
+      "steps": 1,
+      "stop": "max_steps"
+    },
+    {
+      "trace": "work/8145_subset_controls_1794023609892799795_middle_sources.bin",
+      "raw_sha256": "8edc5ddd774642551fdf7cc79da0321c9e9fc0bfdf12eb3bc5376b18bd465553",
+      "version": 35,
+      "steps": 0,
+      "retained_sources": 1,
+      "source_subset_only": true
+    },
+    {
+      "trace": "work/8145_subset_controls_1794023609892799795_G2_trace.bin.gz",
+      "raw_sha256": "a48e56ed5caee9615c5c6a2b213caeb883f43ecd1c6dfd1e1e99fccdcd7dce3c",
+      "version": 24,
+      "steps": 1,
+      "stop": "max_steps"
+    }
+  ],
+  "source_subset_not_claimed_to_equal_full_source_module": true,
+  "intermediate_source_subsets": 1
+}

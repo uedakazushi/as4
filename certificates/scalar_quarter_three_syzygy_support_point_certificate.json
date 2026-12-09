@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "claim_status": "proof_written; independent audit pending; novelty unsearched",
+  "scope": "Scalar Nakayama +/-i,c1,three-dimensional syzygy support W; no assumption of one-point support needed.",
+  "filtered_core_count": 6,
+  "filtered_kernel_dimensions": [
+    28,
+    30,
+    29,
+    30,
+    30,
+    30
+  ],
+  "constraint_shape": [
+    67,
+    34
+  ],
+  "conclusion": "The point annihilated by W is a base point. At this point the gradient image of im(SS) has rank at most2.",
+  "limitations": [
+    "The gradient isotropy dimension bound is a written structural proof; finite cores prove the off-base Schur obstruction.",
+    "Residual support dimensions3,4 and global classification remain incomplete."
+  ]
+}

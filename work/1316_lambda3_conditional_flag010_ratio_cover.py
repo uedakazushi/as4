@@ -1,0 +1,7 @@
+import sympy as s,json
+from pathlib import Path
+r,t=s.symbols('r s');u,z=s.symbols('u z');a,b,c=s.symbols('a b c');loc={str(q):q for q in(r,t,a,b,c)};rec=json.loads(Path('work/1270_lambda3_conditional_flag010_report.json').read_text());mons=[a*a,a*b,a*c,b*b,b*c,c*c,1];Q=[s.cancel(sum(s.sympify(co,locals=loc)*m for co,m in zip(row,mons)))for row in rec['rref']];A=s.Symbol('A');polys=[s.Poly(s.expand(p).subs({b:a*u,c:a*z},simultaneous=True),a,domain=s.QQ.frac_field(r,t,u,z))for p in Q];gg=[s.cancel(p.coeff_monomial(a*a))for p in polys];cc=[s.cancel(p.coeff_monomial(1))for p in polys];assert all(p.degree()==2 for p in polys);j=next(k for k,co in enumerate(cc)if co!=0);conics=[s.cancel(cc[j]*g-co*gg[j])for g,co in zip(gg,cc)];conics=[p for p in conics if p!=0];print('RATIO_CONICS',len(conics),flush=True);G=s.groebner(conics,u,z,order='lex',domain=s.QQ_I.frac_field(r,t));basis=[str(s.factor(p.as_expr(),extension=s.I))for p in G.polys];print('RATIO_GB',basis,flush=True);report={'scope':'ConditionalAaxisnonzero/flag010/genericlowonly;allpivotandc0boundariesopen.','basis':basis,'A_squared_formula':str(s.factor(-cc[j]/gg[j]))}
+for p in G.polys:
+ if not p.as_expr().has(u):
+  D=s.factor(s.discriminant(p.as_expr(),z),extension=s.I);report['ratio_discriminant']=str(D);print('RATIO_DISCRIMINANT',D,flush=True)
+Path('work/1316_lambda3_conditional_flag010_ratio_cover_report.json').write_text(json.dumps(report,indent=2)+'\n')

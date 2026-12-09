@@ -1,0 +1,8 @@
+CERT_KEYS dict_keys(['status', 'input_sha256', 'scope', 'fresh_original_rationalized_candidate_finite_filtration_and_localization', 'all_closed_D_nonzero_Koszul_AS', 'D_squarefree_degree', 'both_sqrt2_choices_and_both_scalar_Nakayama_signs', 'auxiliary_elliptic_curve_j', 'excluded_roots_classified', 'all_closed_original_candidate_exhaustion', 'full_AS4_classification', 'proof_status', 'audit_status', 'novelty_status', 'limitations', 'seconds'])
+DISTINCT_BOUNDARY_POINTS 5
+PZERO_BOUNDARY_DEGREE2_RANK 4 BASIS [0, 1, 2, 4]
+Traceback (most recent call last):
+  File "/workspace/as4/work/4992_other_s_Pzero_minusdelta_collapsed_cover.py", line 58, in <module>
+    print('PZERO_BOUNDARY_DEGREE2_RANK',pivot2,'BASIS',pp2,flush=True);assert pivot2==6
+                                                                              ^^^^^^^^^
+AssertionError

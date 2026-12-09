@@ -1,0 +1,133 @@
+\clearpage
+\section{双対中心商のClifford表示と全Hilbert級数}\label{sec:cy-rankthree-dual-clifford}
+前節の二式を
+\[
+ F_i=\alpha_i(u,v)s^2+\beta_i(u,v)\frac{st+ts}{2}+\gamma_i(u,v)t^2
+ \qquad(i=1,2)
+\]
+と書く。係数はいずれも行変数の一次式であり、二行は$k(u,v)$上独立とする。
+この仮定は前節の列係数階数三の状況で成立する。
+次の$4\times2$一次式行列を用いる。
+\[
+ \mathcal C(u,v)=
+ \begin{pmatrix}
+ \beta_1/2&-\gamma_1\\-\alpha_1&\beta_1/2\\
+ \beta_2/2&-\gamma_2\\-\alpha_2&\beta_2/2
+ \end{pmatrix}.
+\]
+六つの最大小行列式を$q_1,\ldots,q_6$とし、二変数三次式への乗法行列
+\[
+ \mathcal N_3:k^{12}\longrightarrow k[u,v]_3,
+ \qquad e_{i,0}\longmapsto uq_i,\quad e_{i,1}\longmapsto vq_i
+\]
+を定める。これは$4\times12$の定数係数行列である。
+
+\begin{theorem}\label{thm:cy-rankthree-dual-clifford}
+$\operatorname{rank}\mathcal N_3=4$とする。このとき前節の代数$D$には
+\[
+ H_D(t)=\frac{(1+t)^2}{(1-t)^2},\qquad \dim D_n=4n\quad(n\ge1)
+\]
+が全次数で成立する。さらに、$D$の全ての対称二次積は中心に入り、
+その張る部分空間の次元は五である。
+
+より具体的には、可換環
+\[
+ S=\frac{k[u,v,z_0,z_1,z_2]}
+ {(\alpha_1z_0+\beta_1z_1+\gamma_1z_2,
+    \alpha_2z_0+\beta_2z_1+\gamma_2z_2)}
+\]
+とその上のClifford代数
+\[
+ \operatorname{Cl}_S=
+ \frac{S\langle s,t\rangle}{(s^2-z_0,\ st+ts-2z_1,\ t^2-z_2)}
+\]
+を用いて$D\cong\bigoplus_n(\operatorname{Cl}_S)_{(n,n)}$となる。
+次数は$\deg u=\deg v=(1,0)$、$\deg s=\deg t=(0,1)$、$\deg z_j=(0,2)$である。
+この定理は$D$のKoszul性を主張しない。
+\end{theorem}
+\begin{proof}
+まず有限条件の意味を確認する。$\operatorname{rank}\mathcal N_3=4$は、
+六つの二次式$q_i$が$\mathbb P^1$に共通零点を持たないことと同値である。
+一方は評価から明らかである。逆に共通零点がなければ、$q_i$の線型結合から
+互いに素な二つの二次式を選べる。その完全交差商のHilbert級数は$(1+t)^2$であり、
+三次成分は零なので$k[u,v]_3\subset(q_1,\ldots,q_6)$となる。
+従ってこの条件は、全ての行点で$\mathcal C$が階数二であることと同値である。
+
+$\widetilde D=(k[u,v]\otimes k\langle s,t\rangle)/(F_1,F_2)$とし、
+\[
+ C=[s^2,t],\qquad G=[t^2,s]
+\]
+と置く。直接展開すると
+\[
+ [s,F_i]=\tfrac12\beta_i C-\gamma_iG,
+ \qquad [t,F_i]=-\alpha_iC+\tfrac12\beta_iG
+\]
+である。従って$\mathcal C(C,G)^{\mathsf T}=0$となる。
+任意の二行に随伴行列を掛けると、その小行列式$q_i$は$C,G$の双方を消す。
+有限条件により、全ての行三次式も双方を消す。
+
+$C=G=0$をさらに課すと、$s^2,(st+ts)/2,t^2$が全て中心になるため、
+得られる商は上の$\operatorname{Cl}_S$そのものである。
+この追加理想の二重次数$(n,n)$の元は、行次数$n$の単項式と、
+列語の間に挟まれた$C$または$G$との積の和である。
+存在するのは$n\ge3$の場合だけであり、行単項式は三次式の倍数なので各項は既に零である。
+ゆえに追加理想は対角部分と零で交わり、求める全次数の同型を得る。
+
+二つの$S$の関係は正則列である。
+実際、分数体上で二行が独立なので、両式の共通因子は行変数だけに依存しなければならない。
+そのような非定数共通因子は六つの行一次式を全て割るため、
+ある射影行点で$\mathcal C=0$を与え、仮定に反する。
+多項式環内で互いに素な二元なので正則列となる。
+
+任意の可換係数環$S$上で、Clifford代数は$1,s,t,st$を基底とする自由$S$加群である。
+これは$s^2\to z_0$、$ts\to2z_1-st$、$t^2\to z_2$の
+四つの重なり$sss,tss,tts,ttt$を解消して直接確認できる。
+従って二重Hilbert級数は
+\[
+ H_{\operatorname{Cl}_S}(x,y)=
+ \frac{(1-xy^2)^2(1+y)^2}{(1-x)^2(1-y^2)^3}
+\]
+となる。$x^ny^n$の係数を取り出せば、零次は1、それ以外は$4n$となる。
+例えば奇数$n=2r+1$の係数は
+\[
+ 2\left\{(2r+2)\binom{r+2}{2}
+       -2(2r+1)\binom{r+1}{2}+2r\binom r2\right\}=4(2r+1),
+\]
+偶数の場合も同じ展開で$8r$を得る。
+
+最後に$a=us,b=ut,c=vs,d=vt$の反交換子は、
+行二次式と中心元$z_0,z_1,z_2$の積である。
+従って全て中心に入る。対称二次テンソルの十次元空間のうち関係部分は五次元なので、
+その像の次元は五である。
+\end{proof}
+
+\begin{remark}\label{rem:cy-rankthree-clifford-condition}
+ある行点で二式の張る二次式空間が二次元なら、$\mathcal C$の階数は必ず二である。
+一次元なら、その非零二次式が二つの異なる一次因子を持つ場合に限り階数二となる。
+零次元では条件を満たさない。
+実際、$\mathcal C$に非零核ベクトルがあれば、その点での全二次式は
+同じ一次式の平方の倍数になる。逆も直接確認できる。
+従って$2\times3$の元の一次式行列が全射影行点で階数二なら、定理の条件を満たす。
+階数低下がある場合でも、残る二次式が平方でなければ許される。
+\end{remark}
+
+\begin{corollary}\label{cor:cy-rankthree-late-full-dual-hilbert}
+命題\ref{prop:cy-rankthree-first-jump-nine}の非Koszul例に対応する$D$は、
+全Hilbert級数が$(1+t)^2/(1-t)^2$であり、全対称二次積が中心であるが、Koszulではない。
+\end{corollary}
+\begin{proof}
+この例の二行は
+\[
+ (v,0,0),\qquad (0,-u-3v/2,3u/2+v)
+\]
+である。階数が下がるのは$v=0$だけであり、残る二次式は
+$-\tfrac12(st+ts)+\tfrac32t^2$である。
+可換二次式として$t(-s+3t/2)$に分解し、二因子は異なる。
+従って定理を適用できる。非Koszul性は前節の五次Hilbert積の不一致で既に証明した。
+\end{proof}
+
+\paragraph{検証範囲.}
+検証器100は交換子恒等式、Clifford表示の四重なり、全次数の対角係数公式を記号計算で確認する。
+四つの既存標本について$\mathcal N_3$を厳密計算し、条件を満たす三標本では
+非零小行列式とその逆行列を証明書に記録する。
+例94は条件を満たさず、例98は満たす。独立監査と新規性調査は未了である。

@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "scope": "Full rank6candidate coverforU=<ab,ad,b\u00b2-a\u00b2,bc,bd-ac,c\u00b2+t d\u00b2+a\u00b2>,all t!=0,-1,scalar+/-i,c0.",
+  "conclusion": "Everycandidatehasv5=v8=0andv1!=0;potentialscalarnormalizationgivesv1=1. Thisisonecompleteprojectiveopenchart,noASexistence/exclusionclaimedonit.",
+  "boundary_cover": "v1=0:ifv4!=0 normalizev4=1;ifv4=0/v10!=0normalizev10=1;otherwiseallv1,v4,v10zero. AllthreewholeparameterchartsarestrictQQunits.",
+  "strict_QQ_boundary_units": [
+    {
+      "case": "all_epsilon_zero_full",
+      "singular_version": "4.4.1",
+      "script_sha256": "28a964e0ff62ee40ef42c063c65744fe20c314ab8abf863f71c749ecb0176a1e",
+      "script": "certificates/scalar_quarter_rankone_traceful_squared_open_reduction/all_epsilon_zero_full.sing",
+      "coordinate_substitutions": {
+        "5": 0,
+        "8": 0,
+        "1": 0,
+        "4": 0,
+        "10": 0
+      },
+      "parameter_units": [
+        "t"
+      ],
+      "raw_border_count": 15,
+      "full_8_pfaffians_specialized": 495
+    },
+    {
+      "case": "epsilon_second",
+      "singular_version": "4.4.1",
+      "script_sha256": "d164004e695d15ec60e806c6fbbcab7e67396b030dc0d88d14911ad343939a83",
+      "script": "certificates/scalar_quarter_rankone_traceful_squared_open_reduction/epsilon_second.sing",
+      "coordinate_substitutions": {
+        "5": 0,
+        "8": 0,
+        "1": 0,
+        "4": 1
+      },
+      "parameter_units": [
+        "t"
+      ],
+      "raw_border_count": 15
+    },
+    {
+      "case": "epsilon_third",
+      "singular_version": "4.4.1",
+      "script_sha256": "899bf6ab796eff135f02ff8dca037f9fe6d1189d7f71d812c9c1d6ef8d49b6a9",
+      "script": "certificates/scalar_quarter_rankone_traceful_squared_open_reduction/epsilon_third.sing",
+      "coordinate_substitutions": {
+        "5": 0,
+        "8": 0,
+        "1": 0,
+        "4": 0,
+        "10": 1
+      },
+      "parameter_units": [
+        "t"
+      ],
+      "raw_border_count": 15
+    }
+  ],
+  "parameter_units": "t*(t+1),theextra(t+1)multipliedONLYintothesaturationfactor,notPfaffians.",
+  "open_chart": "v1=1,v5=v8=0;variablesv0,v2,v3,v4,v6,v7,v9,v10,v11andt;P_SS!=0,t*(t+1)!=0. Known2Pf C02=1.",
+  "parent_certificate": "certificates/scalar_quarter_rankone_traceful_squared_reduction_certificate.json",
+  "parent_sha256": "b147994f3d39e0ed938d751aa3f0b11da8c12b3bf4c40194dd6a9196365a6bbb",
+  "proof_status": "proof_written",
+  "audit_status": "pending",
+  "novelty_status": "unsearched",
+  "limitations": [
+    "Theoneopenchartitselfandregularity/fullisoareUNRESOLVED;generalrankoneAS/otherpencils/globalclassificationremainopen."
+  ]
+}

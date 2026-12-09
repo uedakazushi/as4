@@ -1,0 +1,243 @@
+\clearpage
+\section{三点基点の二座標一次式旗型の完全分類}
+\label{sec:scalar-quarter-three-point-two-coordinate-flag-complete}
+\begin{theorem}\label{thm:scalar-quarter-three-point-two-coordinate-flag-complete}
+中山自己同型が $iI$、実交換子次元が一で、有限基点の被約支持が平面 $a=0$ の
+$b,c,d$ の三座標点であり、$U\cap aV=\langle a^2,a(b+c)\rangle$ となる対象は、
+次の二つの通常同型類 $Q_0,Q_1$ に尽くされる。
+$Q_h$、$h=0,1$ の関係は
+\[
+\begin{gathered}
+ bc+cb=0,\qquad a^2+ibc=0,\qquad a(b+c)=i(b+c)a,\\
+ da=ad,\qquad db=-icd+hi ca,\qquad dc=-ibd+hac.
+\end{gathered}\tag{QTF1}
+\]
+両者は四次元 AS 正則で、Hilbert 級数 $(1-t)^{-4}$ を持つ。
+互いに通常同型ではない。
+全次数付き自己同型群は
+\[
+ \operatorname{Aut}_{\mathrm{gr}}Q_0\cong\mathbb G_m^2\times C_4,
+ \qquad
+ \operatorname{Aut}_{\mathrm{gr}}Q_1\cong\mathbb G_m\times C_4.
+ \tag{QTF2}
+\]
+第一群の恒等成分は $\operatorname{diag}(B,B,B,D)$、位数四の生成元は
+\[
+ a\mapsto ia,\quad b\mapsto c,\quad c\mapsto b,\quad d\mapsto d.
+ \tag{QTF3}
+\]
+第二群の恒等成分はスカラー行列で、位数四の生成元は
+\[
+ a\mapsto ia,\quad b\mapsto c,\quad c\mapsto b,\quad d\mapsto i(a-d).
+ \tag{QTF4}
+\]
+中山 $-iI$ の分類は係数共役で得る。
+\end{theorem}
+
+\begin{proof}[全射影の一変数部分と六境界]
+平面への射影は全 $\langle bc,bd,cd\rangle$ である。
+$a^2,a(b+c)$ の成分を引くと、残る三基底元は
+\[
+ bc+\alpha ab+\beta ad,\quad bd+\gamma ab+\delta ad,
+ \quad cd+\epsilon ab+\zeta ad
+ \tag{QTF5}
+\]
+と書ける。
+$b\mapsto b+ua,c\mapsto c+va,d\mapsto d+wa$ は
+\[
+ (\alpha,\gamma,\delta,\epsilon,\zeta)\mapsto
+ (\alpha+v-u,\gamma+w,\delta+u,\epsilon-w,\zeta+v)
+ \tag{QTF6}
+\]
+と作用し、$\beta$ を固定する。
+$u=-\delta,v=-\delta-\alpha,w=-\gamma$ とすることで、全射影を
+\[
+ U_{\beta,P,Q}=\langle a^2,a(b+c),bc+\beta ad,bd,cd+Pab+Qad\rangle
+ \tag{QTF7}
+\]
+にできる。
+対角変換 $\operatorname{diag}(A,B,B,D)$ の作用は
+\[
+ (\beta,P,Q)\mapsto\left(\frac{AD}{B^2}\beta,\frac AD P,\frac AB Q\right).
+ \tag{QTF8}
+\]
+従って $\beta P\ne0$ では $\beta=P=1,Q=r$ とできる。
+残る全境界は次の六つで被覆される。
+\[
+\begin{array}{c|c|c}
+ \text{型}&(\beta,P,Q)&\text{全巡回核次元}\\\hline
+ Z_0&(0,0,0)&7\\ Z_1&(0,0,1)&7\\
+ E_0&(1,0,0)&5\\ E_1&(1,0,1)&5\\
+ P_0&(0,1,0)&7\\ P_1&(0,1,1)&7
+\end{array}\tag{QTF9}
+\]
+グラフの正規化は元の全五列で検証する。
+
+$U_{1,1,r}$ の全巡回核は全 $r$ で四次元である。
+全五十五係数への制約行列の五十一次小行列式は定数 $8-8i$、
+構成した核基底の四次小行列式は定数六十四であり、核の完全性は全値で保証される。
+定数可逆な座標変換で係数を $v_0,\ldots,v_3$ とすると、
+全八次 Pfaffian の中に $v_1^4$ があり、六三次式は
+\[
+ (H_0,\ldots,H_5)=(v_1^3-2v_1^2v_3,-v_1^3-2v_1^2v_3,0,0,0,0).
+ \tag{QTF10}
+\]
+従って階数六条件では $v_1=0$、全 $H_j=0$ となり、この一変数部分は全て排除される。
+$E_0,E_1$ も全核上で全 $H_j=0$ となる。
+\end{proof}
+
+\begin{proof}[六境界の全係数条件]
+各境界の全独立巡回係数を $u_j$ とし、その正確な選択は入力証明書に保存する。
+$J$ は常に元の全八次 Pfaffian のイデアルである。
+$P_1$ は六本の $H_j^2\in J$ によって排除される。
+残る三型の全非零三次式 chart について、次の $L$ が零になる。
+\[
+\begin{array}{c|c|l}
+ \text{型}&\text{非零な }H_k&L\\\hline
+ Z_0&k=2&(u_6,u_4+u_5,u_3,u_2,u_0)\\
+ Z_0&k=3,4,5&(u_1,u_2,u_3)\\
+ Z_1&k=2,5&(u_4,u_3,u_2-u_5,u_1)\\
+ Z_1&k=4&(u_5,u_3,u_2,u_1)\\
+ P_0&k=2&(u_5,u_4+u_6,u_3,u_1,u_0+u_2)\\
+ P_0&k=3&(u_1,u_2,u_3,u_5)
+\end{array}\tag{QTF11}
+\]
+各成分について $L_jH_k^{e_j}\in J$ を明示的に検証する。
+指数は第一行と第五行が $(1,1,1,1,2)$、
+第二行は $k=3$ で $(1,1,1)$、$k=4,5$ で $(1,2,2)$、
+第三・第四行は $(1,2,2,2)$、第六行は全て一である。
+さらに、表にない $H_k$ の平方が $J$ に属する。
+$Z_0$ では $k=0,1$、$Z_1$ では $k=0,1,3$、$P_0$ では $k=0,1,4,5$ である。
+$P_1$ の六本と合わせて、所属恒等式は合計五十本になる。
+
+$Z_0$ の $k=3,4,5$ と $P_0$ の $k=3$ では、元の全関係列を $b=c=0$ に射影した像が
+$\Bbbk a^2$ に含まれる。
+従って $\Bbbk\langle a,d\rangle/(a^2)$ への全射があり、十三次成分の次元六百十が目標値五百六十を超えるため排除される。
+
+$Z_1$ の $k=2,5$ の必要条件を代入すると、残る全係数は $u_0,u_5,u_6$ の三つである。
+$k=4$ では $u_0,u_4,u_6$ の三つになる。
+それぞれ元の全十一関係列から作る三次関係行列の階数は、各有理関数体上で四十二である。
+従って全四十三次小行列式が恒等零であり、全特殊値でも $\dim A_3\ge22$ となる。
+この二つの全多項式族は共に排除される。
+
+残る $Z_0$ の $k=2$ は
+\[
+ u_0=u_2=u_3=u_6=0,\quad u_4=-u_5,\qquad
+ H_2=-2u_1^2u_5\ne0.
+ \tag{QTF12}
+\]
+トップ倍率で $u_1=1$ とし、$\kappa=u_5\ne0$ と置く。
+$P_0$ の $k=2$ は
+\[
+ u_1=u_3=u_5=0,\quad u_0=-u_2,\quad u_4=-u_6,\qquad
+ H_2=8u_2^2u_6\ne0.
+ \tag{QTF13}
+\]
+ここでは $u_2=1$、$\kappa=-u_6\ne0$ と置く。
+元の全関係空間は、それぞれ $h=0,1$ として
+\[
+\begin{gathered}
+ bc+cb=0,\quad a^2+i\kappa bc=0,\quad a(b+c)=i(b+c)a,\\
+ da=ad,\quad db=-icd+hi ca,\quad dc=-ibd+hac
+\end{gathered}\tag{QTF14}
+\]
+に一致する。六関係への変換には定数一の小行列式を使い、全 $\kappa\ne0$ で一致を検証する。
+全八次 Pfaffian は零で、非零な $H_2$ が関係階数六と正確な対称次元五を保証する。
+\end{proof}
+
+\begin{proof}[三生成元部分の完全交差双対と正則性]
+(QTF14)の最初の三関係で定まる三生成元代数を $B_\kappa$ とする。
+$x=b+c,y=b-c$ に変数を取り直すと、その関係は
+\[
+ x^2-y^2=0,\qquad ax=ixa,\qquad
+ yx-xy=\frac{4i}{\kappa}a^2.
+ \tag{QTF15}
+\]
+$\rho(a)=-ia,\rho(x)=x,\rho(y)=-y$ は次数付き自己同型である。
+積を $u*v=u\rho(v)$ とする Zhang twist $B_\kappa^\rho$ の関係は全て対称となり、
+\[
+ x^2+y^2=0,\qquad ax+xa=0,\qquad
+ xy+yx+\frac4\kappa a^2=0.
+ \tag{QTF16}
+\]
+その二次双対は可換環
+\[
+ E=\Bbbk[\alpha,\xi,\upsilon]/
+ \left(\alpha\upsilon,\ \xi^2-\upsilon^2,\
+ \alpha^2-\frac4\kappa\xi\upsilon\right).
+ \tag{QTF17}
+\]
+この同定は元のテンソル対合で確認する。
+三二次式の共通射影零点はない。
+実際、$\upsilon=0$ なら順に $\xi=\alpha=0$ となる。
+$\alpha=0$ なら $\kappa\ne0$ より $\xi\upsilon=0$ となり、第二式からやはり全て零になる。
+従って三二次式は正則列で、$E$ は二次完全交差である。
+
+二次完全交差の Koszul 性と Gorenstein 性により、$E$ は
+Hilbert 級数 $(1+t)^3$ を持つ有限 Koszul Frobenius 代数である。
+既用の Koszul--Frobenius 双対性から、その二次双対 $B_\kappa^\rho$ は三次元 AS 正則である。
+Zhang twist による保存から $B_\kappa$ 自身も AS 正則で、Hilbert 級数は $(1-t)^{-3}$ となる。
+検証器は(QTF15)--(QTF17)の全係数変換、双対の直交性、次数列 $(1,3,3,1)$ も確認する。
+低次数の Hilbert 一致だけに正則性を依存させてはいない。
+\end{proof}
+
+\begin{proof}[第四生成元の Ore 拡大]
+$B_\kappa$ 上で
+\[
+\begin{gathered}
+ \sigma(a)=a,\quad\sigma(b)=-ic,\quad\sigma(c)=-ib,\\
+ \delta(a)=0,\quad\delta(b)=hi ca,\quad\delta(c)=hac
+\end{gathered}\tag{QTF18}
+\]
+と置く。$\sigma$ は可逆な次数付き自己同型である。
+$R_1=bc+cb,R_2=a^2+i\kappa bc,R_3=a(b+c)-i(b+c)a$ と書くと、自由代数上で
+\[
+\begin{aligned}
+ \sigma(R_1)&=-R_1,&\sigma(R_2)&=R_2-i\kappa R_1,&\sigma(R_3)&=-iR_3,\\
+ \delta(R_1)&=\frac h{i\kappa}(R_2a-aR_2)+haR_1,\qquad &\delta(R_2)&=0,\\
+ \delta(R_3)&=h(R_2c+cR_2-i\kappa R_1c)
+\end{aligned}\tag{QTF19}
+\]
+が成立する。
+従って $\delta$ は商上で定義される次数一の $\sigma$ 微分である。
+(QTF14)は $B_\kappa[d;\sigma,\delta]$ そのものなので、全 $\kappa\ne0$、全 $h$ で
+四次元 AS 正則、Hilbert 級数 $(1-t)^{-4}$ となる。
+元の非零巡回トップから、対象の中山自己同型は $iI$ である。
+これで(QTF12),(QTF13)の全候補の存在と正則性を得た。
+\end{proof}
+
+\begin{proof}[通常同型と全自己同型]
+$Z_0$ と $P_0$ の基点スキームは、$b,c$ の二単純点と、$d$ の点にある長さ二の成分からなる。
+$d=1$ の chart では両方とも局所イデアルは $(a^2,b,c)$ である。
+従ってどの線形同型も平面 $a=0$ と $d$ の点を保ち、$b,c$ の点を保つか交換する。
+交換をしない場合の全候補は
+\[
+ a\mapsto Aa,\quad b\mapsto Bb+Xa,\quad
+ c\mapsto Cc+Ya,\quad d\mapsto Dd+Za.
+ \tag{QTF20}
+\]
+$U\cap aV$ から $B=C$、$bc$ の像から $X=Y$、$bd$ の $ad$ 成分から $X=Y=0$ を得る。
+さらに $Z_0$ を保つ場合は $Z=0$、$P_0$ を保つ場合は $Z=0,D=A$ が必要十分である。
+$b,c$ を交換する場合は、$Z_0$ ではやはり $Z=0$ で $D$ は自由、
+$P_0$ では $D=-A,Z=A$ が必要十分である。
+これらは射影空間全体の安定化条件であり、単に既知の部分群を列挙したものではない。
+
+両型内で $\kappa$ は $\kappa\mapsto\kappa B^2/A^2$ と変わる。
+代数閉体上で全非零値を一にでき、$P_0$ では $D=A$ と取れば $h=1$ も保たれる。
+従って各型が一つの通常同型類を与える。
+
+型をまたぐ同型も存在しない。
+$Z_0$ から $P_0$ への変換を考えると、非交換の場合は $bd$ の像から $Z=0$ となるが、
+そのとき $cd$ の像に必要な $ab$ 成分を生じさせられない。
+交換の場合は $bd$ の像から $Z=-D$、$cd$ の像から $Z=0$ が必要となり、可逆性に反する。
+従って二つの射影は同値でなく、代数も非同型である。
+
+$\kappa=1$ を固定するには、非交換成分で $A^2=B^2$、交換成分で $A^2=-B^2$ が必要十分である。
+よって全群は(QTF2)--(QTF4)となる。
+検証器は恒等成分と表示した位数四生成元について、元の全トップの合同等式を確認する。
+必要条件を満たす全行列はこれらで生成されるので、十分性も全群で確認された。
+通常同型の存在から次数付き同型の存在への帰着を用いれば、以上は通常同型の完全判定でもある。
+\end{proof}
+
+検証器は \texttt{verify\_scalar\_quarter\_three\_point\_two\_coordinate\_flag\_complete.py} である。
+残る四交差型と二点・一点支持、他の大域的な層、独立監査・新規性調査は未完である。

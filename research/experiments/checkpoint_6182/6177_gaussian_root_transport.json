@@ -1,0 +1,31 @@
+{
+  "status": "PASS_ALL_CUBE_ROOT_CHOICES_AND_T_SIGNS_TRANSPORT_BY_EXACT_DIAGONAL_GENERATOR_CHANGES",
+  "cube_root_diagonal_exponents": [
+    0,
+    2,
+    2,
+    1
+  ],
+  "symmetric_frame_identity_entries": 96,
+  "alternating_frame_identity_entries": 96,
+  "symmetric_frame_diagonal_factors": [
+    "zeta^2",
+    "zeta",
+    "1",
+    "1",
+    "zeta^2",
+    "zeta"
+  ],
+  "selected_P_six_frame_scale_product": "1",
+  "coefficient_transport": "r->zeta*r, x->zeta\u00b2*x,y->zeta*y,t->t,k=r\u00b3 unchanged,zeta\u00b2+zeta+1=0",
+  "rank_and_selected_Punit_preserved_by_diagonal_congruence": true,
+  "t_sign_diagonal": [
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "both_scalar_Nakayama_signs_commute_with_diagonal": true,
+  "scope": "FullglobalN kernel chart completeness is a frozen parent input; natural tensor change transports it because displayed symmetric/alternating frames transform diagonally. All r\u00b3=k roots from r=-k whenk\u00b2=-1, and both t roots covered.",
+  "seconds": 0.001240291996509768
+}

@@ -1,0 +1,16 @@
+Conditional certificate design over K=QQ(k,tau), not a completed AS theorem.
+M has 495 monomial rows and 708 original necessary source columns.
+A selected 466x466 minor is nonzero at (k,tau)=(8,9) modulo1009, hence rank_K M>=466.
+Pick its 466 pivot monomial rows P and remaining29 rows F.
+The transposed BlackBox solves M[P,basis]^T W=M[F,basis]^T, 29 RHS.
+Define L_q=e_{Fq}^T-sum_j W[j,q] e_{Pj}^T. The F-block is I29, so rank L=29.
+If native characteristic-zero ALL-COEFFICIENT checks establish LM=0 for ALL708 columns,
+then im M is contained in ker L, which has dimension466. The positive minor gives equality.
+If the same native checks give L(P*A0)=0, then P*A0 lies in im M. On original rank6/Punit
+candidates every Q*quadratic and Pf8 source vanishes, so A0=0 follows.
+Combine frozen770: generic original double candidate point set is exactly four NONAS points.
+No source-Y membership witness or a false reverse-containment inference is needed.
+The finite positive minor supplies only rank>=466; ALL708 annihilation supplies rank<=466.
+The proposed W coefficients are NOT a proof until both complete char0 products are checked.
+Do not infer generic/all-closed classification from fixed-point snapshots or reconstructed pilots.
+QQ point snapshot5993 verified all708 columns only at8,9; controls verified15 sampled outputs.

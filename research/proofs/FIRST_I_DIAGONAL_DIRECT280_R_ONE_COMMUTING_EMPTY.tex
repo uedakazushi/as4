@@ -1,0 +1,47 @@
+\subsection{内在比率が可換で $uA=1$ となる対角親の全排除}
+\label{subsec:first-i-diagonal-direct280-r-one-commuting-empty}
+
+節\ref{thm:first-I-global-beta-unit-Q-P-affine-three-phase}の
+第一形式対角・主 $P$ 単元の非例外親を取る。
+$n\notin\{-1,0,1,3\}$、$u(u^2-1)(u^2+1)\ne0$ とし、
+$e=(A,0,C,1)$ と書く。$uA=1$ かつ $ve=ev$ を満たす元 AS 対象は存在しない。
+内在比率 $\kappa=ik$ と対称積 $ve+ev\ne0$ により、可換条件は $k=0$ に等しい。
+
+\paragraph{親座標と主 Pfaffian.}
+元の十五二次式と主 Pfaffian の一次因子 $\gamma$ に、
+$k=0$ と
+\[
+ s=u^2,\qquad A=u^{-1},\qquad \ell=2+uC
+\]
+を代入する。各行の全係数を同じ $u$ の冪で通分すると
+残った $u$ の冪はすべて偶数で、$\mathbb Q[n,s,\ell]$ 上の係数が得られる。
+$\gamma$ の四係数はいずれも $(n+\ell-3)^2$ で割り切れる。
+元 AS 上では $\gamma$ が単元なので $n+\ell-3$ も単元である。そこで
+\[
+  m=s(n+\ell-3),\quad h=(s-1)^2+s\ell,\quad
+  N=m-h+s^2+s+1
+\]
+とする。この座標の逆は $n=N/s$, $\ell=(h-(s-1)^2)/s$ である。
+従って $s,s-1,s+1,m,N,N-s,N+s,N-3s$ はすべて単元である。
+$h$ や $\ell$ の値に制限を加えない。
+
+$\gamma$ の全係数を一つの既知単元で割って得た一次形式を
+$g=\gamma_0 x_0+\gamma_1 x_1+\gamma_2 x_2+\gamma_3 b$ とする。
+$\gamma_2$ は上記の単元だけの積と非零有理数の積である。
+各元式を $\gamma_2$ 倍し、
+$\gamma_2 x_2=g-\gamma_0x_0-\gamma_1x_1-\gamma_3 b$ を戻す。
+各式は $x_2$ に一次以下で、$b=1$ の物理正規化と合わせて
+$\mathbb Q[m,s,h,x_0,x_1,g]$ の十五必要式が得られる。$g$ も単元である。
+
+\paragraph{有理係数の単位恒等式.}
+上の九個の単元で局所化した環で、十五式の生成するイデアルを $I$ とする。
+固定証明書
+\path{certificates/first_I_diagonal_direct280_r_one_commuting_empty.json.gz} は
+十五入力、座標による乗算二百十四回、整数係数の線形結合三百三回、
+既知単元による整除二百三十四回を記録する。
+各段で全係数を同じ非零有理数で原始化する。
+\path{code/verify_first_I_diagonal_direct280_r_one_commuting_empty.py} は
+固定した第230版の元十五行と実主 Pfaffian から親と位相の変換を行い、
+全七百六十六段の有理多項式の演算と各整除の余りの消滅を検証する。
+最後の多項式は $1$ であるから $I=(1)$ である。
+計算は $s=u^2$ の両方の根を含み、負の中山符号には既証の Gaussian 共役が適用できる。

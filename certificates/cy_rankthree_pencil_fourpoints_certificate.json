@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "scope": "All graded isomorphisms and automorphisms of D on the four-reduced-basepoint stratum with both projections injective; no full Koszulity claim.",
+  "parameter_domain": "lambda,mu notin{0,1}, lambda!=mu",
+  "normal_form": [
+    "s*(-lambda*t*u*(mu - 1) + mu*s*v*(lambda - 1) + t*v*(-lambda + mu))",
+    "t*(s*u*(-lambda + mu) + s*v*(1 - mu) + t*u*(lambda - 1))"
+  ],
+  "evaluation_minor": "-mu*(lambda - 1)",
+  "pencil_minor_coefficient_determinant": "-lambda*mu**2*(lambda - 1)**4*(mu - 1)**2",
+  "cross_ratio_orbit": {
+    "q": 4,
+    "1/q": 4,
+    "1 - q": 4,
+    "-1/(q - 1)": 4,
+    "(q - 1)/q": 4,
+    "q/(q - 1)": 4
+  },
+  "fixed_polynomials": [
+    "-(q - 1)*(q + 1)",
+    "1 - 2*q",
+    "q**2 - q + 1",
+    "-q*(q - 2)",
+    "-q**2 + q - 1"
+  ],
+  "full_isomorphisms": "simultaneous six anharmonic transformations of(lambda,mu)",
+  "automorphisms": "Gm x V4 except the one orbit with lambda,mu the two distinct roots ofq²-q+1, where Gm x A4.",
+  "Klein_lifts": {
+    "P1": "Matrix([[0, 0, 0, lambda*mu], [0, 0, lambda, 0], [0, mu, 0, 0], [1, 0, 0, 0]])",
+    "P2": "Matrix([[1, mu, lambda, lambda*mu], [-1, -1, -lambda, -lambda], [-1, -mu, -1, -mu], [1, 1, 1, 1]])",
+    "squares": [
+      "lambda*mu",
+      "(1-lambda)*(1-mu)"
+    ],
+    "commute": true,
+    "pencil_covariance": [
+      [
+        [
+          "0",
+          "lambda*mu"
+        ],
+        [
+          "mu",
+          "0"
+        ]
+      ],
+      [
+        [
+          "1 - mu",
+          "-lambda*(mu - 1)"
+        ],
+        [
+          "mu - 1",
+          "mu - 1"
+        ]
+      ]
+    ]
+  },
+  "exceptional_A4_lifts": {
+    "Q1": "Matrix([[0, 0, 0, 1], [0, 0, lambda, 0], [0, 1 - lambda, 0, 0], [1, 0, 0, 0]])",
+    "Q2": "Matrix([[1, 1 - lambda, lambda, 1], [-1, -1, -lambda, -lambda], [-1, lambda - 1, -1, lambda - 1], [1, 1, 1, 1]])",
+    "Q3": "Matrix([[1, 1, 1, 1], [-lambda, -1, -lambda, -1], [lambda - 1, lambda - 1, -1, -1], [1, 1 - lambda, lambda, 1]])",
+    "order3": "Matrix([[1, 1, 1, 1], [-1, 0, -1, 0], [-1, -1, 0, 0], [1, 0, 0, 0]])"
+  },
+  "full_column_rank_three_witness": {
+    "lambda": 2,
+    "mu": 3,
+    "quartic_coefficients": [
+      [
+        "1",
+        "-166/3",
+        "-79/3",
+        "-34/3",
+        "-10/3"
+      ],
+      [
+        "-47",
+        "-22",
+        "-9",
+        "-2",
+        "2"
+      ],
+      [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    ],
+    "T_rank": 4
+  },
+  "limitations": [
+    "Boundary pencils with repeated basepoints, non-injective projections or common components are not classified here.",
+    "These are isomorphisms of the dual central quotient D, not yet of all original A.",
+    "Koszulity is not inferred from the full Hilbert series.",
+    "Independent audit and novelty search pending."
+  ]
+}

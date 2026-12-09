@@ -1,0 +1,250 @@
+{
+  "status": "PASS",
+  "scope": "Complete disjoint-Segre symmetric projection at exactly two CY commutators.",
+  "Schur_equation": "gamma!=0 and (H J)^2=(1/16-gamma/2) I4",
+  "excluded_boundary": "gamma=0: quotient onto a free algebra on two generators, incompatible with H=(1-t)^-4.",
+  "block_covariance": "T -> (P tensor Q) T (P tensor Q)^-1; gamma fixed",
+  "interchange_covariance": "T -> -Z T Z",
+  "normal_forms": [
+    {
+      "name": "quantum",
+      "H": [
+        [
+          "0",
+          "0",
+          "0",
+          "h"
+        ],
+        [
+          "0",
+          "0",
+          "h",
+          "0"
+        ],
+        [
+          "0",
+          "h",
+          "0",
+          "0"
+        ],
+        [
+          "h",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "T_rank": 4,
+      "gamma": "1/8 - 2*h**2",
+      "PBW": {
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": {
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(2, 0)": {
+            "(0, 2)": "-(-4*h - 1)/(4*h - 1)"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-(1 - 4*h)/(4*h + 1)"
+          },
+          "(2, 1)": {
+            "(1, 2)": "-(1 - 4*h)/(4*h + 1)"
+          },
+          "(3, 1)": {
+            "(1, 3)": "-(-4*h - 1)/(4*h - 1)"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(2, 1, 0)",
+          "(3, 1, 0)",
+          "(3, 2, 0)",
+          "(3, 2, 1)"
+        ]
+      },
+      "quantum_parameter": "(4*h - 1)/(4*h + 1)"
+    },
+    {
+      "name": "nilpotent_rank1",
+      "H": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "T_rank": 1,
+      "gamma": "1/8",
+      "PBW": {
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "rules": {
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(1, 2)": {
+            "(2, 1)": "-1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          },
+          "(3, 1)": {
+            "(0, 2)": "-8",
+            "(1, 3)": "-1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(1, 2, 0)",
+          "(3, 2, 0)",
+          "(3, 1, 0)",
+          "(3, 1, 2)"
+        ]
+      },
+      "dual": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1,
+          0
+        ],
+        "Frobenius_pairing_determinants": [
+          "1",
+          "-1",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "nilpotent_rank2",
+      "H": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "T_rank": 2,
+      "gamma": "1/8",
+      "PBW": {
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "rules": {
+          "(2, 0)": {
+            "(0, 2)": "-1"
+          },
+          "(3, 0)": {
+            "(0, 3)": "-1"
+          },
+          "(1, 0)": {
+            "(0, 1)": "1"
+          },
+          "(3, 2)": {
+            "(2, 3)": "1"
+          },
+          "(1, 2)": {
+            "(0, 2)": "8",
+            "(2, 1)": "-1"
+          },
+          "(1, 3)": {
+            "(0, 3)": "-8",
+            "(3, 1)": "-1"
+          }
+        },
+        "resolved_ambiguities": [
+          "(3, 2, 0)",
+          "(1, 2, 0)",
+          "(1, 3, 0)",
+          "(1, 3, 2)"
+        ]
+      },
+      "dual": {
+        "dimensions": [
+          1,
+          4,
+          6,
+          4,
+          1,
+          0
+        ],
+        "Frobenius_pairing_determinants": [
+          "1",
+          "-1",
+          "1"
+        ]
+      }
+    }
+  ],
+  "isomorphisms": "quantum q~1/q, q!=0,1; two isolated nilpotent types of ranks 1 and 2.",
+  "automorphisms": {
+    "quantum_q_not_minus1": "Gm^4 semidirect C4",
+    "quantum_q_minus1": "(GL2 x GL2) semidirect C2",
+    "rank1": "block diag(P,Q) with upper triangular P,Q and p11*q11=p22*q22; block anti-diagonal with p11*q11=-p22*q22.",
+    "rank2": "block diag(P,Q): P=[[eps*r,u],[0,r]], Q diagonal for eps=1, anti-diagonal for eps=-1."
+  },
+  "limitations": [
+    "Other six symmetric projections are not classified here.",
+    "Independent audit, novelty search and global classification remain incomplete."
+  ]
+}

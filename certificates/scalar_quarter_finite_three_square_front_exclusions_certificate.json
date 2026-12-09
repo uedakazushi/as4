@@ -1,0 +1,243 @@
+{
+  "status": "PASS",
+  "scope": "Complete exclusion of both remaining curvilinear-three complement models andboth double+simple containing-d flags at[1:0:1].",
+  "models": [
+    {
+      "model": "curv3_lambda010",
+      "complete_front_forms": [
+        "v0",
+        "v2",
+        "v3",
+        "v13"
+      ],
+      "exact_unit_replays": [
+        {
+          "case": "curv3_lambda010_front0",
+          "singular_version": "4.4.1",
+          "script_sha256": "e1713d94bd4513527754f85cacd3ca5cf5e1150e00627c4cd90b1a9f0a11dc0b",
+          "script": "certificates/finite_three_square_front_elimination/curv3_lambda010_front0.sing",
+          "normalized_form": "v0",
+          "substitutions": {
+            "0": "1"
+          }
+        },
+        {
+          "case": "curv3_lambda010_front1",
+          "singular_version": "4.4.1",
+          "script_sha256": "46a405762921704e76c3b3727167dba0a7cd4c7b6c3391a7b871e99a2ca63787",
+          "script": "certificates/finite_three_square_front_elimination/curv3_lambda010_front1.sing",
+          "normalized_form": "v2",
+          "substitutions": {
+            "0": "0",
+            "2": "1"
+          }
+        },
+        {
+          "case": "curv3_lambda010_front2",
+          "singular_version": "4.4.1",
+          "script_sha256": "b8518b85f727fc6153036fde187e6b270109044cbbe5dd4427bce76f7e884c66",
+          "script": "certificates/finite_three_square_front_elimination/curv3_lambda010_front2.sing",
+          "normalized_form": "v3",
+          "substitutions": {
+            "0": "0",
+            "2": "0",
+            "3": "1"
+          }
+        },
+        {
+          "case": "curv3_lambda010_front3",
+          "singular_version": "4.4.1",
+          "script_sha256": "83a4175b434c1bb8f8f2aa9cf2c30bc4a78d6cdb425328acd3d45d065cf586e8",
+          "script": "certificates/finite_three_square_front_elimination/curv3_lambda010_front3.sing",
+          "normalized_form": "v13",
+          "substitutions": {
+            "0": "0",
+            "2": "0",
+            "3": "0",
+            "13": "1"
+          }
+        }
+      ],
+      "zero_front_growth_quotient": "k<a,b>/(b\u00b2)"
+    },
+    {
+      "model": "curv3_lambda001",
+      "complete_front_forms": [
+        "v0",
+        "v2",
+        "-2*v13 + v3",
+        "-2*v13 + v7"
+      ],
+      "exact_unit_replays": [
+        {
+          "case": "curv3_lambda001_front0",
+          "singular_version": "4.4.1",
+          "script_sha256": "24d85a6b2329b11b483cdd25c9c1324f49e09b5da51e6f18065126bc49805d2b",
+          "script": "certificates/finite_three_square_front_elimination/curv3_lambda001_front0.sing",
+          "normalized_form": "v0",
+          "substitutions": {
+            "0": "1"
+          }
+        },
+        {
+          "case": "curv3_lambda001_front1",
+          "singular_version": "4.4.1",
+          "script_sha256": "3cb564a20d642bb0ad7d054614363955dbb80c2e34f9d8d2c2e8f395d4cd91f8",
+          "script": "certificates/finite_three_square_front_elimination/curv3_lambda001_front1.sing",
+          "normalized_form": "v2",
+          "substitutions": {
+            "0": "0",
+            "2": "1"
+          }
+        },
+        {
+          "case": "curv3_lambda001_front2",
+          "singular_version": "4.4.1",
+          "script_sha256": "11685a0140e602516095ad49d911193bd895eddc8b6f8511673c7b14b74921ba",
+          "script": "certificates/finite_three_square_front_elimination/curv3_lambda001_front2.sing",
+          "normalized_form": "-2*v13 + v3",
+          "substitutions": {
+            "0": "0",
+            "2": "0",
+            "3": "2*v13 + 1"
+          }
+        },
+        {
+          "case": "curv3_lambda001_front3",
+          "singular_version": "4.4.1",
+          "script_sha256": "f39bd06b1cf36d26bd931fb04666ff929a36596ae787bb11591323e39ee20815",
+          "script": "certificates/finite_three_square_front_elimination/curv3_lambda001_front3.sing",
+          "normalized_form": "-2*v13 + v7",
+          "substitutions": {
+            "0": "0",
+            "2": "0",
+            "3": "2*v13",
+            "7": "2*v13 + 1"
+          }
+        }
+      ],
+      "zero_front_growth_quotient": "k<a,b>/(b\u00b2)"
+    },
+    {
+      "model": "double3_flag_ac_eps0",
+      "complete_front_forms": [
+        "v1",
+        "v3",
+        "2*v10 + v8",
+        "v11 + 2*v13"
+      ],
+      "exact_unit_replays": [
+        {
+          "case": "double3_flag_ac_eps0_front0",
+          "singular_version": "4.4.1",
+          "script_sha256": "7c6413788a2745b0e4e852d42562e89059636bc99624ac349775abb3ccf14747",
+          "script": "certificates/finite_three_square_front_elimination/double3_flag_ac_eps0_front0.sing",
+          "normalized_form": "v1",
+          "substitutions": {
+            "1": "1"
+          }
+        },
+        {
+          "case": "double3_flag_ac_eps0_front1",
+          "singular_version": "4.4.1",
+          "script_sha256": "b82eeecbb64473e2ca5fa728cade2175010b2b67bb8867492339b28d71497337",
+          "script": "certificates/finite_three_square_front_elimination/double3_flag_ac_eps0_front1.sing",
+          "normalized_form": "v3",
+          "substitutions": {
+            "1": "0",
+            "3": "1"
+          }
+        },
+        {
+          "case": "double3_flag_ac_eps0_front2",
+          "singular_version": "4.4.1",
+          "script_sha256": "9d88e4cbf81fd2e72fed3a4ee1f0a87624516b0775380452007fc86340d754bc",
+          "script": "certificates/finite_three_square_front_elimination/double3_flag_ac_eps0_front2.sing",
+          "normalized_form": "2*v10 + v8",
+          "substitutions": {
+            "1": "0",
+            "3": "0",
+            "8": "1 - 2*v10"
+          }
+        },
+        {
+          "case": "double3_flag_ac_eps0_front3",
+          "singular_version": "4.4.1",
+          "script_sha256": "f840d3db3cfac4cbbceb8ef0743ca8fe08b8b3a209f6ee20f1576d27f3c4ba4b",
+          "script": "certificates/finite_three_square_front_elimination/double3_flag_ac_eps0_front3.sing",
+          "normalized_form": "v11 + 2*v13",
+          "substitutions": {
+            "1": "0",
+            "3": "0",
+            "8": "-2*v10",
+            "11": "1 - 2*v13"
+          }
+        }
+      ],
+      "zero_front_growth_quotient": "k<a,b>/(b\u00b2)"
+    },
+    {
+      "model": "double3_flag_ac_eps1",
+      "complete_front_forms": [
+        "v0 + 2*v10 + v8",
+        "v1",
+        "-v11 - 2*v13 + v2",
+        "v3"
+      ],
+      "exact_unit_replays": [
+        {
+          "case": "double3_flag_ac_eps1_front0",
+          "singular_version": "4.4.1",
+          "script_sha256": "2329eb88bf88f21286b4e929debaca1267c8fddb0378d6406b56187fb102d7ea",
+          "script": "certificates/finite_three_square_front_elimination/double3_flag_ac_eps1_front0.sing",
+          "normalized_form": "v0 + 2*v10 + v8",
+          "substitutions": {
+            "0": "-2*v10 - v8 + 1"
+          }
+        },
+        {
+          "case": "double3_flag_ac_eps1_front1",
+          "singular_version": "4.4.1",
+          "script_sha256": "526929529d0fb639938d37cef78e4ca0ce21bf3ce3ba4daefd7cdfd28671732a",
+          "script": "certificates/finite_three_square_front_elimination/double3_flag_ac_eps1_front1.sing",
+          "normalized_form": "v1",
+          "substitutions": {
+            "0": "-2*v10 - v8",
+            "1": "1"
+          }
+        },
+        {
+          "case": "double3_flag_ac_eps1_front2",
+          "singular_version": "4.4.1",
+          "script_sha256": "88b0d983027d991187111fe639399b815b6f60ee83d809f9810ecc0008e11d6a",
+          "script": "certificates/finite_three_square_front_elimination/double3_flag_ac_eps1_front2.sing",
+          "normalized_form": "-v11 - 2*v13 + v2",
+          "substitutions": {
+            "0": "-2*v10 - v8",
+            "1": "0",
+            "2": "v11 + 2*v13 + 1"
+          }
+        },
+        {
+          "case": "double3_flag_ac_eps1_front3",
+          "singular_version": "4.4.1",
+          "script_sha256": "2727a7d24a939d285a11aa8df791d49631fb0cef252a7ae8a3e64797b1ef354a",
+          "script": "certificates/finite_three_square_front_elimination/double3_flag_ac_eps1_front3.sing",
+          "normalized_form": "v3",
+          "substitutions": {
+            "0": "-2*v10 - v8",
+            "1": "0",
+            "2": "v11 + 2*v13",
+            "3": "1"
+          }
+        }
+      ],
+      "zero_front_growth_quotient": "k<a,b>/(b\u00b2)"
+    }
+  ],
+  "all_nonzero_front_cases": 16,
+  "coverage": "Exact rowspace basis ofthe fullKab row;first nonzero form normalized bytop scaling;all16unit. Zero rowforces exponential square quotient.",
+  "limitations": [
+    "Other projections,independent audit,novelty search,andglobal classification remain open."
+  ]
+}

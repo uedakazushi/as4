@@ -1,0 +1,54 @@
+{
+  "status": "COMPILED_CANDIDATE_ONLY_FULL_NATIVE_ZERO_CHECK_REQUIRED",
+  "full_parent_raw_sha256": "f396eec7ad9b6c4a153690bbc83f249337560f99a79de5a23fffc9f3372c4683",
+  "circuit_raw_sha256": "0450fd3434973ec380ac2f7eeff96e12fd1b26eb539afa90b3d099f62e0dd213",
+  "circuit": "/tmp/as4-research/8002_unit04_target_circuit.bin.gz",
+  "full_parent": "/tmp/as4-research/7800_S21_original_L_batch31_matrix.bin.gz",
+  "source_operations_before_trimming": 101,
+  "source_operations_after_trimming": 4,
+  "needed_initial_sources": [
+    55,
+    236,
+    275,
+    306,
+    334,
+    367,
+    423,
+    447,
+    579,
+    582,
+    1242,
+    1388
+  ],
+  "trace_bindings": [
+    {
+      "trace": "/tmp/as4-research/7938_discovery_S21_batch01_trace.bin.gz",
+      "raw_sha256": "d839b75ed1f97d6ffa168994062e9da4a9b20e6baa710b44904b202d825d28fb",
+      "version": 21,
+      "steps": 2,
+      "stop": "no_known_unit_source_cell"
+    },
+    {
+      "trace": "/tmp/as4-research/7963_discovery_S21_multi02_codec_trace.bin.gz",
+      "raw_sha256": "c00c8f0c319b4ee57502d3b518f6aa68ed3634af3cf5871681296bb91b7fcf2b",
+      "version": 27,
+      "steps": 1,
+      "stop": "multi_source_axpy_plus_one_known_unit_Gauss"
+    },
+    {
+      "trace": "/tmp/as4-research/7983_discovery_source_E01_trace.bin.gz",
+      "raw_sha256": "edf6408794047abb7278ed8a86c407bb9ba137a6ff5c5d60d6aa977a5ee53396",
+      "version": 28,
+      "steps": 0,
+      "source_destination_operations": 96
+    },
+    {
+      "trace": "/tmp/as4-research/7994_discovery_unit04_trace.bin.gz",
+      "raw_sha256": "342a9ea6ff3cbd76d3ab86211a9c5d6d1cf7de6c97058fe1b712b41e5d49f711",
+      "version": 24,
+      "steps": 1,
+      "stop": "max_steps"
+    }
+  ],
+  "actual_full_target_membership_proved": false
+}
