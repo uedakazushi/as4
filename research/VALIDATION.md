@@ -1,16 +1,28 @@
 # 検証の状態
 
-## 公表計画の確認範囲（2026-12-04・運用版30）
+## 文献比較と二正規形の確認範囲（2026-12-09・研究第509版）
 
-対象は研究第508版（分類本体477・モジュライ31）、基準main `1e59ee10d9828bb90f2a7efef2b96119199b022f`。研究方針にREL-001〜006の公表工程と終了条件を統合し、README・AGENTS・HANDOFF・開始指示・STATEの入口を整合させた。数学revisionと分類・モジュライの完了記録は変更しない。既存PUB工程の完了は内部候補の準備記録として保持し、外部公表可能性を別に記録する。
+対象は分類本体477・モジュライ31を保持した研究509。基準mainは `7cf5f36c05de0ce60fbc73db566e9016f26d8abc`。主稿の先行研究比較とIngalls F71/F72の局所命題、モジュライ稿の比較、現行方針・ノート・入口を更新した。分類・277成分の原稿上の完了、公表候補、人間の確認・外部査読は従来どおり別の状態とする。
 
-`CLAIMS.json` blob `e9acf5a6de376522bf40c665a51d8b96ddd79378` のidとdependenciesを使い、根 `C-GLOBAL` 自身を含む到達集合を各id一回ずつ辿った。到達748件、`audit_status=internally_reviewed` 484件、`pending` 264件、未登録依存0を独立に再集計した。これは監査記録の分布であり、証明の真偽・穴・必須再検算の件数ではない。本文と代替経路を確認して実質的な残余を確定するのがREL-001である。
+### 一次資料と帰属
 
-主稿序論、全分類の接合証明、モジュライ全体定理、方針、既存検証記録を読んだ。新しいbinomial文献の一次本文を確認し、比較ノートへ出典と未実施の対応計算を記した。今回の計画策定で全分類・277成分を独立に認証したとは扱わない。全927検証、全分類六稿・モジュライ稿の再組版、人間の数学確認、形式証明、外部査読、公表・投稿は今回実施していない。
+Ingalls arXiv:2612.06596v1のTheorems A, D、Conjecture B、Convention 2.2.2、Proposition 3.2.1、Theorem 13.1.1、§12、§14、Appendix Bを本文で照合した。付随releaseのMANIFEST・再現説明・quick verifierの範囲は読んだが、外部stage Bの全計算は再実行していない。Huang–Nguyen–Ure–Vashaw–Veerapen–Wangの2024年定理と五著者の2025/2026年拡張、Bhatoyのbinomial稿、Ait Mohamed–El-BazのOre下降、最近のGS・point/line scheme・中心計算も一次資料へ戻った。Goetz v3の入力Proposition 3.5と証明はv2と同じである。書誌・版・参照箇所・未取得文献は `research/literature/CURRENT_COMPARISONS.md` に集約し、全文調査や優先権確定と同一視しない。
 
-公表課題の読取コマンドがREL-001を返し、明示的な `--task GLOBAL-001` で旧分類を引き続き参照できることを確認した。既存6件と追加1件の計7 unit testsが通過し、JSONの整合・数学revision508の維持・分類とモジュライcompleteの維持を確認した。これは読取支援の検査であり数学的検証ではない。
+### 局所証明と厳密計算
 
-研究方針だけのLuaLaTeX組版を既存 `code/build_pdfs.py --only research/plan_ja` で試みたが、今回の実行環境に `lualatex.fmt` がなく、原稿の処理前に失敗した。`latex.ltx` と `luatexja.sty` も検索パスに見つからなかった。新しい方針PDFの生成・表示確認は未了であり、TeX環境のある作業環境で同コマンドを実行する。数学原稿の本文は変更していない。
+`research/proofs/INGALLS_F71_F72.tex` の原文十二関係、原始根、生成元の二変換、六関係の線型結合、行列式を独立に照合した。正則性の入力は `SEMISIMPLE_EIGHTH_ROOT_ISOLATED_FILTRATIONS.tex` の二表示の局所証明だけであり、全分類・成分総数を前提にしない。既存の九コロンから全次数Koszul性へ進む論理も確認した。
+
+- `python3 code/verify_ingalls_f71_f72.py`：通過。Q[rho]/(rho^8+1)上で両側と結合した関係の階数が全て6、変換行列式は1と-rho^4。原文表示から双対の次元列1,4,6,4,1,0、完全対合、全九コロンを再構成する。E5=0と次数一生成により全高次の消滅も含む。
+- `python3 code/verify_semisimple_eighth_root_isolated_filtrations.py`：独立担当が再実行して通過。既存A/B表示の局所AS入力を確認した。
+- `python3 code/verify_ore_literature_branch.py`：通過。三周期Ore族のFourier変換の全27係数、作用の対角化、係数変換の可逆性を確認した。A2のp=1枝とA1の原始三乗根枝を同定し、A1のp=1スカラー枝と混同しない。
+
+証明、AIによる独立点検、厳密な有限代数計算を区別する。二正規形のNoether整域性・全閉包の特殊点・Ingallsの残る網羅性予想はここでは結論しない。新しい主張 `C-INGALLS-F71-F72` はこの局所的な範囲で台帳へ登録した。
+
+### ソースと組版
+
+既存の全証明源を変更せず、新しい `INGALLS_F71_F72.tex` 一件を主稿へ加えた。シリーズの直接入力は1564、再帰証明源は1571で、従来から各一件増である。新規入力を含む全ソースdigestを再計算し `papers/series.json` へ反映した。`python3 code/verify_paper_series.py`は六稿・3470ラベル・65引用キー/66書誌キーについて通過し、未定義参照・引用はない。既存の全主張台帳を保持したこと、追加局所主張の依存、JSON整合、`git diff --check`を確認した。LuaLaTeX組版は進行中であり、完了後に実施結果を記録する。PDFはGit追跡しない。
+
+全927登録検証、全分類・277成分の独立監査、外部文献の全族との全係数対応、全頁目視、人間の数学確認、形式証明、外部査読、投稿はこの作業の実施範囲に含まない。REL-004は主要比較を本文へ統合した状態で、未取得本文・個別対応・優先権の残余がある。REL-001の既存監査分布748件（内部点検484・pending264）は変更せず、pendingを誤り数とはしない。
 
 ## 第508版の検証範囲
 

@@ -1,6 +1,6 @@
 # 論文の読み方と組版
 
-2026-12-03 / 研究第508版（分類本体477・モジュライ稿31）・編集運用版29。日本語 LuaLaTeX の未投稿原稿。
+2026-12-09 / 研究第509版（分類本体477・モジュライ稿31）・編集運用版31。日本語 LuaLaTeX の未投稿原稿。
 研究の目標・確実性・次の課題は [研究方針](../research/plan_ja.tex)、実際に確認した範囲は [VALIDATION](../research/VALIDATION.md) を参照する。
 
 有限射影自己同型の開部では中山の特性多項式が局所定数で、正次元部分の被覆は六トーラスと四単冪群で足りる。位数5・10の四単根型の全通常像は35・44の相対成分に分解した。
@@ -37,6 +37,8 @@ Introductionは、既知の有限位数化、三次元分類、四次元の構�
 [as4-moduli.tex](as4-moduli.tex) は通常同型に関する全277成分の独立稿である。冒頭の [全体定理](../research/proofs/MODULI_COMPLETE.tex) は分類六稿の可構成性・全係数の正則性・同型と自己同型の計算を入力とする。全関係閉包の分解・各成分の局所認定はこの独立稿で証明する。一般族と商次元の成分表は末尾にある。
 
 ## 組版する
+
+先行研究比較の入口は主稿序論の `sec:ingalls-comparison` です。Ingalls v1との規約・被覆・位数の比較と、一般Hopf cocycle同値の文献を統合しています。主稿の `prop:ingalls-f71-f72-regular` は二つの未認証正規形の同型とAS正則性を証明し、Sの局所Koszul filtrationだけを使います。モジュライ稿は同じ必要条件スキームでの91族と277成分、Q/Vの全係数分離、三周期Ore族の枝、開性定理の依存を比較します。文献の確認範囲は [CURRENT_COMPARISONS](../research/literature/CURRENT_COMPARISONS.md)、今回の計算・論理点検・組版は [VALIDATION](../research/VALIDATION.md) にあります。
 
 リポジトリ直下で実行する。LuaLaTeX、latexmk、日本語フォント、Python 3 が必要で、設定はルートの `.latexmkrc`・`.vscode/` と `common.tex` にある。
 

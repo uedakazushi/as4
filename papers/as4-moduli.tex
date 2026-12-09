@@ -10,7 +10,7 @@
 \newcommand{\VV}{\mathsf V}
 \title{四次元AS正則代数の関係空間と既約成分\\通常の次数付き同型に関する全二百七十七成分}
 \author{}
-\date{2026年12月3日\quad モジュライ稿第31版・研究第508版}
+\date{2026年12月9日\quad モジュライ稿第31版・研究第509版（文献比較改訂）}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -41,6 +41,27 @@ $\UU$ の局所閉な被約構造とその上の平坦な次数付き代数族�
 各成分の一般の商スタック次元は $G$ 不変な稠密開部で計算する。
 
 \input{research/proofs/MODULI_COMPLETE}
+
+\paragraph{中山スペクトルによる部分分類との直接比較。}
+Ingalls\cite[v1, Theorems~A, D and~11.1.1]{Ingalls26}が用いる
+$\mathcal D_3\subset\mathcal G$ は、本稿の $\mathcal X_3$ と同じ必要条件スキームである。
+実際、$\mu_R:(R\otimes V)\oplus(V\otimes R)\to V^{\otimes3}$ とすれば、
+$\dim A_{R,3}\geq20$ は $\rank\mu_R\leq44$ と同値である。
+同論文の九十一極大族は、完成した百十四層の八十三族、
+網羅性の未確認三層の七族、未完十九層の一部の一族からなる。
+一般点の正則性が認証されるのは八十九族、一般の Noether 整域性が認証されるのは八十族である。
+これは全 AS 関係閉包の成分総数ではない。
+本稿の二百七十七との差を、そのまま新成分の個数として扱わず、
+六関係の変換と通常 $G$ 飽和像の閉包を個別に照合する。
+
+また、一般点の正則性、開集合の全点での正則性、very general な閉点の正則性を区別する。
+同論文で後者の稠密性を述べる箇所には基礎体の非可算性があり、
+本稿の標数零の代数閉体という仮定へ無条件に置き換えない。
+同論文の中山 $\eta$ は本稿の $\nu$ と $\eta=-\nu$ の関係にあり、
+通常の同型、自己同型 twist、Galois 共役も別の操作である。
+同論文の未認証二例 $F_{71},F_{72}$ の正規形は、分類主稿の
+\texttt{prop:ingalls-f71-f72-regular}で既存の全次数 Koszul filtration を持つ二例に同定する。
+この局所的な正則性の認証は、全成分の被覆・相異性・極大性を代替しない。
 
 Bhatoy--Ingalls--LaRoche--Nookala\cite[\S3.1, Proposition~3.8, Tables~1--2]{BILN}
 は量子多項式族の$\HH^2_0$とKodaira--Spencer写像を記述し、Q、Vについても
@@ -80,6 +101,20 @@ $S_\infty$は\cite[式(6.1.3)]{DaviesThesis}の既知の族と明示的に同定
 巡回Sklyanin--Ore族は同表のType $A_2$の$p=1$枝と明示同定する。
 スカラーSklyanin--Ore族も同表のType $A_1$の$p=1$枝である。
 同論文Table~3の対応する変形次元と、本稿の独立な成分証明を区別する。
+ここで $p^3=1$ の枝の違いを保持する必要がある。
+Ingalls\cite[\S12, Table~6]{Ingalls26}の $A_1,A_2,A_3$ と $F_{15}$ の同定を、
+全ての $p$ の枝へ拡張しない。
+例えば $\zeta^2+\zeta+1=0$ として
+\[
+ y_1=x_1+x_2+x_3,\quad y_2=x_1+\zeta^2x_2+\zeta x_3,\quad
+ y_3=x_1+\zeta x_2+\zeta^2x_3
+\]
+と置くと、巡回作用は $\operatorname{diag}(1,\zeta,\zeta^2)$ になる。
+三元 Sklyanin 関係を $cx_j^2+ax_{j+1}x_{j+2}+bx_{j+2}x_{j+1}$ と書けば、
+係数は $(c+\zeta^2a+\zeta b,\ c+\zeta a+\zeta^2b,\ c+a+b)$ へ可逆に変換される。
+従って $A_2$ の $p=1$ 枝は $A_1$ の原始三乗根枝と対応し、
+スカラー作用を持つ $A_1$ の $p=1$ 枝と同一視されるわけではない。
+この全係数恒等式は\path{code/verify_ore_literature_branch.py}でも再生する。
 非等方CY・割線・冪零旗・Jordan型・半単純零交換子の成分についても、族自体の初出性を主張しない。
 半単純零交換子で用いる三元核の正則性には
 \cite[出版版Theorems~1.7--1.8]{IS2020}の全三元分類を入力する。
@@ -170,6 +205,15 @@ $\overline\UU$内に与えて矛盾する。逆に$\UU$はこれらの有限和�
 \end{proof}
 
 \input{research/proofs/MODULI_APOLAR_OPENNESS}
+
+\begin{remark}[開性と有限判定の先行研究上の位置]
+Ingalls\cite[\S14(4)]{Ingalls26}も正則 locus の開性と Koszul 性の有限次数判定を問う。
+上の定理\ref{thm:moduli-frobenius-koszul-open}は、Hilbert 級数 $(1+t)^4$ の
+Frobenius 代数という固定された対象で、その存在部分を扱う。
+証明の入力は、分類主稿の全許容係数被覆から得る可構成性と、bar 複体の階数条件である。
+この可構成性の全依存を外した独立定理ではなく、具体的な打切り次数 $N$ も求めていない。
+従って有限次数八までの一致を十分性の判定として採用する根拠には使えない。
+\end{remark}
 
 \begin{remark}[計算しなければならない冗長性]
 一般ファイバー次元$f_{ij}$は自己同型群の次元だけではない。
@@ -1188,6 +1232,15 @@ $(kx_2,k(2x_1-x_2))$と$(k(x_3+ix_4),k(x_3-ix_4))$だけである。
 どちらも非空な開集合を含む。Vの有限個の例外パラメータを除いても稠密性は保たれるため、
 両像は交わり、上の非同型性に矛盾する。
 \end{proof}
+
+\begin{remark}[Q と V の先行する分離結果]
+Ingalls\cite[\S12, Table~6]{Ingalls26}は、既知の Q、V をそれぞれ
+$F_{32}$、$F_{31}$ に置き、一般点での非同型性を判定する。
+従ってこの一般点の分離自体を本稿独自の結果とはしない。
+分類稿の Q/V 定理がさらに扱うのは、$h^8=-1$、$s^8=-1$ の
+固有値衝突を含む全非零パラメータでの通常同型条件と全次数付き自己同型群である。
+本稿の全係数での通常同型判定から、全特殊点での twist 非同値を結論するものではない。
+\end{remark}
 
 \section{通常のSklyanin族の成分}
 \label{sec:moduli-sklyanin}
@@ -11389,6 +11442,10 @@ Adv. Math. \textbf{29} (1978), 178--218, Theorem~1.2,
 \bibitem{BI} V. Bhatoy and C. Ingalls,
 \emph{Discrete Invariants of Koszul Artin--Schelter Regular Algebras of Dimension four},
 arXiv:2602.13178v1 (2026), \url{https://arxiv.org/html/2602.13178v1}.
+\bibitem{Ingalls26} C. Ingalls,
+\emph{A classification of four-dimensional Koszul Artin--Schelter regular algebras whose Nakayama automorphism has distinct eigenvalues},
+arXiv:2612.06596v1 (3 December 2026), \url{https://arxiv.org/html/2612.06596v1}.
+Data and certificates: \href{https://doi.org/10.5281/zenodo.24792643}{doi:10.5281/zenodo.24792643}.
 \bibitem{ZZ} J. J. Zhang and J. Zhang,
 \emph{Double extension regular algebras of type (14641)},
 J. Algebra \textbf{322} (2009), 373--409; arXiv:0712.2550v1,

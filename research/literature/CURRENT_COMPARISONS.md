@@ -1,6 +1,46 @@
 # 現在の成果と一次文献の比較
 
-資料確認日：主要比較は2026-12-01、Koszul濾過の該当本文は2026-12-02、融合積・モジュライの該当本文は2026-12-03。研究第508版・モジュライ稿第31版。一次資料の仮定・参照箇所と、現行原稿がそこから追加する内容を整理する。文献本文の確認、原稿内の証明、計算による確認、新規性の確認は別の状態であり、未確認の優先権を確定したとは扱わない。対象は標数零の代数閉体上の、連結局所有限・次数一生成・大域次元四・Hilbert 級数 $(1-t)^{-4}$ の AS 正則代数である。生成元数や Hilbert 級数の異なる四次元分類、指定された拡大構造の分類、可換点での変形分類とは範囲を区別する。
+資料確認日：Ingallsと関連する近年の文献は2026-12-09、既存の主要比較は2026-12-01〜03。研究第509版（分類本体477・モジュライ稿31）。一次資料の仮定・参照箇所と、現行原稿がそこから追加する内容を整理する。文献本文の確認、原稿内の証明、計算による確認、新規性の確認は別の状態であり、未確認の優先権を確定したとは扱わない。対象は標数零の代数閉体上の、連結局所有限・次数一生成・大域次元四・Hilbert 級数 $(1-t)^{-4}$ の AS 正則代数である。生成元数や Hilbert 級数の異なる四次元分類、指定された拡大構造の分類、可換点での変形分類とは範囲を区別する。
+
+## Ingallsの中山スペクトルによる分類との比較
+
+Colin Ingalls, *A classification of four-dimensional Koszul Artin–Schelter regular algebras whose Nakayama automorphism has distinct eigenvalues*, [arXiv:2612.06596v1](https://arxiv.org/abs/2612.06596v1), 2026-12-03, 69 pp. [一次HTML](https://arxiv.org/html/2612.06596v1)・[固定版PDF](https://arxiv.org/pdf/2612.06596v1)。12月9日の版履歴はv1のみであり、検索サイトの更新日は別版の根拠にしない。Theorems A, D、Conjecture B、Corollary C、Convention 2.2.2、Proposition 3.2.1、Theorem 13.1.1、§12、§14、Appendix Bを直接照合した。
+
+| 比較点 | Ingalls v1 | 現行as4との関係 |
+|---|---|---|
+| 被覆の仮定 | Theorem Aは四生成元のKoszul AS正則**整域**。未完十九層 $\mathcal E$ と網羅性未認証三層 $\mathcal U$ を除く。 | domain・Noether・PBWを仮定せず、スカラー・重複固有値・単冪部分を含む指定Hilbert級数の全対象を扱う。二次性・Koszul性は入口の既知定理から従う。 |
+| 相異なる固有値 | $\mathcal E\cup\mathcal U$ は全て重複固有値を持ち、Corollary Cは四固有値相異なる整域を覆う。 | 本稿の主要な追加範囲は、除外層を含む全係数被覆と正則性・全同型である。 |
+| 中山の符号 | twisted rotationを固定する作用を $\eta$ とする。 | 同じ右巡回では $\eta=-\nu$。$\eta=-I$は本稿のCY層で、射影中山は一致する。 |
+| 有限位数化 | Theorem 13.1.1は一般のKoszul AS正則代数で、位数の素因数を大域次元 $d$ の素因数に限る一自己同型twistを与える。ここにはdomain・Noether仮定を置かない。Proposition 3.2.1は標準単冪解除。 | 有限位数化自体やNoether仮定の除去だけを新規性としない。本稿の一様な射影位数四、七型・38参照、全許容係数と全同型を分けて比較する。 |
+| 通常位数と射影位数 | 完了層の一般点に対する位数は1,2,4,8。Table 9の最小通常位数八の例がある。 | $\operatorname{diag}(\zeta_8,\zeta_8^3,\zeta_8^5,\zeta_8^7)^4=-I$なので射影位数は四。本稿との矛盾ではない。一般点の数値を全特殊値へ移さない。 |
+| 必要条件スキーム | $\mathcal D_3$ は $\operatorname{Gr}(6,V^{\otimes2})$ 内の $\dim A_3\ge20$、すなわち $R\otimes V+V\otimes R$ の階数が44以下という45次小行列式スキーム。 | モジュライ稿の $\mathcal X_3$ と**同じスキーム**。周囲空間が違うことを数の違いの説明にしない。 |
+
+数値と認証段階は次の通りである。
+
+| 範囲 | 候補・極大族 | v1の正則性認証 |
+|---|---|---|
+| 完了した114層 | 387候補族（Galois共役をまとめて271）、83極大族（同61） | 81極大族の一般元が正則 |
+| 未完・未認証層も含めた全一覧 | 83に $\mathcal U$ 由来7族と部分的な $\mathcal E$ 由来 $F_{84}$ を加えて91極大族 | 89族の一般元が正則、80族の一般元がNoether整域。$F_{71},F_{72}$の正則性は未認証 |
+
+$\mathcal U$の三層では、表示された各素イデアル成分の標数零での検証と、分解が尽くすことの有限体上の検証を区別する。一般正則性のうちQGB/Oreによる63族は稠密開上で確認されるが、残る26族は非可算体上のvery general点による稠密性であり、一律に正則開集合を得たとはしない。九十一と本稿の二百七十七は対象範囲・認証が異なる。差を新成分数とはしない。本稿の277成分と全分類の全証明をこの文献調査で再監査したわけでもない。
+
+### $F_{71},F_{72}$の明示同型と正則性
+
+Appendix B、掲載p.62の十二関係を本研究の位数八孤立表示へ厳密同定した。$\rho$を原始十六乗根、$\zeta=\rho^2$とすると、$F_{71}$は $\mathrm A(\zeta^3)$ の $(a,b,c,d)\mapsto(x_3,x_2,\zeta x_1,x_4)$、$F_{72}$は $\mathrm B(\zeta^7)$ の $(a,b,c,d)\mapsto(x_1,\rho x_4,\zeta^3x_3,\rho^7x_2)$ である。関係変換行列の行列式は1と $-\rho^4$。
+
+証明の正本は主稿の [INGALLS_F71_F72.tex](../proofs/INGALLS_F71_F72.tex)、AS入力はSの [SEMISIMPLE_EIGHTH_ROOT_ISOLATED_FILTRATIONS.tex](../proofs/SEMISIMPLE_EIGHTH_ROOT_ISOLATED_FILTRATIONS.tex)にある九コロンのKoszul filtrationである。全分類・277成分を入力にしない。[独立再計算](../../code/verify_ingalls_f71_f72.py)は $\mathbb Q[\rho]/(\rho^8+1)$ 上で関係六平面を照合し、元の表示から双対次元 $1,4,6,4,1,0$、完全対合、全九コロンを再構成する。$E_5=0$により高次数が全て消えるので、このコロン検査は全次数を尽くす。
+
+本文の同型による証明・AIの独立照合・厳密計算はいずれも確認した。形式証明・人間の確認・外部査読は未実施である。結論は二正規形とその同型・自己同型twist像の正則性であり、Ingallsの一般正規形の記述と合わせてConjecture Bの二族の一般正則性部分に答える。Noether整域性、族閉包の全特殊点、$\mathcal U$の網羅性、$\mathcal E$全体、`st120_222_6`の極大性は解決していない。v1が未認証とする箇所への解答であることと、文献上の優先権が確定したことは区別する。
+
+### 既知族、開性、再現資産
+
+§12・Table 6では $Q=F_{32}$、$V=F_{31}$ として一般点での非同型性が既に示されている。本稿のQ/V分離定理が追加する範囲は、全非零係数、特に中山固有値が衝突する $h^8=s^8=-1$ を含む点である。通常同型の分離を全twist非同値へ読み替えない。
+
+三周期Oreの $A_1,A_2,A_3=F_{15}$ の対応は、$p^3=1$ の枝を保持する必要がある。本稿の可換基底の $A_2(p=1)$ はFourier変換で原始三乗根側の $A_1(p=\omega)$ に移り、スカラー作用側 $A_1(p=1)$ とは異なる。係数公式は[モジュライ稿](../../papers/as4-moduli.tex)、全27係数と巡回作用の検算は [verify_ore_literature_branch.py](../../code/verify_ore_literature_branch.py)にある。既存の二成分の相違を否定する同定ではない。
+
+§14(4)の正則開性・Koszul性の有限次数判定という質問に対して、本稿の `thm:moduli-frobenius-koszul-open` は全分類からの可構成性を使う。独立した一般原理だけによる解決ではなく、数値的打切り次数も与えない。この依存はモジュライ稿へ明記した。
+
+付随データは [ColinIngalls/ArtinSchelterRegular](https://github.com/ColinIngalls/ArtinSchelterRegular)、固定release `v1.0-dim4`、[DOI 10.5281/zenodo.24792643](https://doi.org/10.5281/zenodo.24792643)。MANIFEST、REPRODUCE、quick verifierの範囲を確認したが、外部の全stage B計算を再実行していない。確認に用いた一次本文と小さい入力式だけを採用し、外部データ一式は収録しない。文献表のIyer–Ingalls、Ingalls–Nookala、Ingalls–Pymの準備中原稿は、題名だけから結果・優先権を推測せず証明入力にしない。
 
 ## 全成分の被覆と既知族の対応
 
@@ -42,6 +82,15 @@ Artin–Tate–Van den Bergh の *Some algebras associated to automorphisms of e
 二次曲面の twisted homogeneous coordinate ring への全射を備える部分分類は、Vancliff–Van Rompay の滑らかな二次曲面と Shelton–Vancliff の階数三の場合から、Chandler–Tran–Veerapen–Wang の階数二へ続く。前二論文は出版社の書誌と要旨のみ確認し、個別定理を本稿の証明入力にしない。後者の2026年11月2日 v2 本文では、点スキームが二次曲面を真に含む場合を Theorems 3.8, 3.10 が扱う。点スキームが二次曲面と等しい場合の Theorem 4.2 は、自己同型が二つの平面をそれぞれ保つという追加条件を置き、直前の段落も全自己同型を分類していないと明記する。本稿はこのような全射を分類の仮定にしない。[Vancliff–Van Rompay](https://doi.org/10.1006/jabr.1997.7077)・[Shelton–Vancliff](https://doi.org/10.1080/00927879908826599)・[Chandler–Tran–Veerapen–Wang v2](https://arxiv.org/html/2406.12737v2)
 
 最近の具体例として Goetz–Kirkman–Moore–Vashaw, *Some Artin–Schelter regular algebras from dual reflection groups and their geometry* は、二つの位数16の群に関係する三代数 $R,S,T$ の正則性と点・直線スキームを調べる（Proposition 3.1.1、Theorem 3.2.8、§4）。2026年4月28日の J. Noncommut. Geom. オンライン刊行も確認した。これは具体的な構成と幾何の研究で、全四生成元代数の被覆定理ではない。[一次本文](https://arxiv.org/pdf/2410.08959)・[掲載版 DOI](https://doi.org/10.4171/JNCG/658)
+
+関連する計算・幾何の最近の四論文も2026-12-09に一次本文を照合した。いずれも指定された既知構成を解析するもので、全AS4の有限終端・全同型分類を与えるものではない。著者の全計算を再実行したという記録ではない。
+
+| 一次資料と確認箇所 | 内容と本稿での位置 |
+|---|---|
+| Karol Herrera, Sebastián Higuera, Andrés Rubiano, *Finite Gröbner–Shirshov bases for double extension regular algebras of type (14641)*, [arXiv:2509.05583v1](https://arxiv.org/html/2509.05583v1), 2025-09-06, §4, Tables 1–4 | Zhang–Zhangの既知二重拡大のうち十二族について指定語順で有限GS基底・PBW基底を計算する。全対象のその十二族への帰着ではない。今回composition全体を再計算していないので、既存の正則性証明を置き換える入力にはしない。 |
+| Ian C. Lim, José E. Lozano, Anthony Mastriania IV, Michaela Vancliff, *The one-dimensional nonreduced line scheme of two families of quadratic quantum $\mathbb P^3$s*, Int. Electron. J. Algebra **39** (2026), 1–20, [DOI 10.24330/ieja.1643942](https://doi.org/10.24330/ieja.1643942), [本文](https://ieja.net/files/papers/accepted-papers/4524-doi.pdf), Proposition 1.3, Theorems 1.4, 3.1, 3.5 | 二つの既知Ore族の非被約line schemeを計算する。三次元部分代数のpoint schemeからの埋込みには、四次元側のquadratic Auslander-regular・Cohen–Macaulay等の仮定を置く。本稿の全対象へその追加条件を黙って適用しない。 |
+| José E. Lozano, Michaela Vancliff, *The point scheme of quadratic algebras that are Ore extensions of a twist of the polynomial ring*, Beitr. Algebra Geom., online 2026-09-23, [DOI・本文 10.1007/s13366-026-00867-5](https://link.springer.com/article/10.1007/s13366-026-00867-5), Theorems 3.10, 4.1 | 多項式環の一自己同型twistを基底とし、次数付き自己同型と次数一斜導分によるOre拡大のpoint schemeを扱う。四変数の場合は高々三つの三次式で記述する。任意のAS4にそのOre構造があるとは結論しない。確定巻頁は未確認なので補わない。 |
+| Andrés Rubiano, *Ozone groups and fixed rings of double Ore extensions*, [arXiv:2611.17476v1](https://arxiv.org/html/2611.17476v1), 2026-11-12, Theorems 3.2, 3.6, 4.2–4.5 | 既知K族の全非零係数の中心、O族の $h_0\ne0,f\ne0,1$ の中心と、指定PI領域の中心を各点で固定する自己同型群・固定環を計算する。Oの群計算には奇数位数等の範囲がある。本稿の既知O切片の後続比較であり、一般Zhang twistによる中心やPI次数の保存を主張しない。 |
 
 ## CY 層の正則性を用いる箇所
 
@@ -92,7 +141,7 @@ Iyudu–Shkarin v2, Theorem 1.1（PDF 4頁）では、三次元 Sklyanin 代数 
 
 ### 正規二次列による Koszul 性の下降
 
-Cassidy–Shelton v1 §6, p. 20, (6.1) で正規正則元の商に対する二行のスペクトル系列と長完全列を確認した。次数2の元で割る場合、$E^{p-2}(B)(2)\to E^p(B)\to E^p(A)$ の外側は、帰納法と $A$ の Koszul 性により同じ内部次数に集中する。Goetz v2, pp. 13–14, Prop. 3.5 の仮定「1-regular」は $A_1$ における左右乗算の単射性であり、双対側の正規化は $(\phi^{-1})^*$ となる。主稿の (FG10) では初めに原側の全次数で正規正則性を証明し、双対元の正規性を得てから、双対側の全次数の正則性を Hilbert 級数で別途示す。この順序で (FG6) の全許容値に下降補題を適用できる。[Cassidy–Shelton](https://arxiv.org/pdf/0704.3752)・[Goetz](https://arxiv.org/pdf/2606.10146v2)
+Cassidy–Shelton v1 §6, p. 20, (6.1) で正規正則元の商に対する二行のスペクトル系列と長完全列を確認した。次数2の元で割る場合、$E^{p-2}(B)(2)\to E^p(B)\to E^p(A)$ の外側は、帰納法と $A$ の Koszul 性により同じ内部次数に集中する。Goetz v3, Proposition 3.5 の仮定「1-regular」は $A_1$ における左右乗算の単射性であり、双対側の正規化は $(\phi^{-1})^*$ となる。2026-12-03改訂のv3とv2を照合し、Propositions 3.4–3.6の命題・証明、Definition 3.7、Corollary 3.8が一致することを確認した。§§4–5のfull faithfulness等の強化は、この入力を変えない。主稿の (FG10) では初めに原側の全次数で正規正則性を証明し、双対元の正規性を得てから、双対側の全次数の正則性を Hilbert 級数で別途示す。この順序で (FG6) の全許容値に下降補題を適用できる。[Cassidy–Shelton](https://arxiv.org/pdf/0704.3752)・[Goetz v3](https://arxiv.org/html/2606.10146v3)
 
 負恒等二交換子の巡回割線でも Cassidy–Shelton v1, §6 (6.1) の $d=2$ を用いる。曲線上で正規元の乗法を因子への制限列と同定し、各成分上の非零性と貼合せを確認してから商の Koszul 性へ降りる。負恒等零交換子・階数三で残る三元商については、Iyudu–Shkarin v1, Theorems 1.6–1.7 の巡回・ねじれの区別、三収縮の独立性、表の級数の四次係数を照合した。零化元対や $B_4=15$ を各四元表示から導く部分は原稿で別途必要である。[Cassidy–Shelton §6](https://arxiv.org/pdf/0704.3752v1)・[Iyudu–Shkarin §1](https://arxiv.org/pdf/1806.06829v1)・[巡回割線](../proofs/SCALAR_MINUS_TWO_EVEN_SECANT_CYCLIC_COMPLETE.tex)・[三元商](../proofs/SCALAR_MINUS_ZERO_RANK_THREE_SEMISIMPLE_TERNARY_CORE.tex)
 
@@ -146,6 +195,8 @@ Mori–Smith の訂正（J. Algebra 493 (2018), 500–501）は刊行版 §2.2 �
 
 RRZ の Definition 1.1／Lemma 1.2 における連結次数付き ASregular と skew CY の同値には Noether 仮定はない。一方、同論文の twist 公式 Theorems 0.3／5.4 は Noether 仮定と左 twist の規約を持つため、現行の右 twist への適用には Mori–Smith Theorem 5.5 を直接用いる。RRZ Lemma 6.2／Proposition 7.5 のスカラー化・CY化には変数追加や多重次数 twist を用いる場合もあり、同じ四生成元を保つ本稿の帰着とは対象が異なる。[RRZ 本文](https://arxiv.org/pdf/1302.0437v2)
 
+Ingalls v1 Theorem 13.1.1は、Koszul AS正則・大域次元 $d$ の範囲でNoether仮定なしに、位数の素因数を $d$ の素因数に限る一自己同型twistを与える。四次元なら有限2冪位数となるが、一様な射影位数四や全係数終端表はこの定理だけの結論ではない。Proposition 3.2.1の単冪解除も先行結果として併記する。従ってRRZとの比較だけで「Noether仮定を除いた有限位数化」を本研究の追加成果とする記述は用いない。
+
 ## Calabi–Yau 基底と一般 twisting system の区別
 
 Dubois–Violette §7 の Propositions 12–13 と式 (51)–(55) は右 ordinary twist と可換な twist の合成を扱う。式 (55) 直後には、形式を保つ群に適切な冪根があれば巡回性を回復できること、その群が小さいため冪根が存在しない場合もあることが明記されている。従って「安定化群内の冪根による CY 化」と「その障害」という機構も既知である。[著者版 §7](https://arxiv.org/pdf/math/0604279v4)
@@ -160,6 +211,16 @@ Dubois–Violette §7 の Propositions 12–13 と式 (51)–(55) は右 ordinar
 Zhang, *Twisted graded algebras and equivalences of graded categories* は一般 twisting system と次数付き加群圏の同値の基礎文献である。出版社要旨は確認したが、本文 PDF は出版社・機関リポジトリとも403で、既存書誌にある Theorem 1.1 の番号は直接再照合していない。Itaba–Matsuno §2.2 は圏同値を Zhang Theorem 3.5 として引用する。本稿の ordinary twist に必要な正則性保存・中山公式は直接読んだ Mori–Smith Theorem 5.5 に依拠できる。[Zhang 掲載版 DOI](https://doi.org/10.1112/plms/s3-72.2.281)
 
 本稿は基底を CY に限らず、具体的な有限終端族から単一 ordinary twist で全対象を表示する。三次元の二例外から四次元の例外を推論せず、現行四次元の CY 化の障害には原稿内の個別証明を用いる。
+
+### 一般Hopf cocycleとquantum-symmetric同値
+
+Huang–Nguyen–Ure–Vashaw–Veerapen–Wang, *Twisting Manin's universal quantum groups and comodule algebras*, Adv. Math. **445** (2024), 109651, [DOI 10.1016/j.aim.2024.109651](https://doi.org/10.1016/j.aim.2024.109651)、[arXiv:2209.11621v3](https://arxiv.org/html/2209.11621v3)のTheorem H（Theorems 4.2.1, 5.1.1）が基本的な先行結果である。任意のHopf coactionのcocycle twistは $N$-Koszul AS正則性と大域次元を保存する。代数閉体上では同大域次元のKoszul AS正則代数が一つのquantum-symmetric同値類をなし、その中で同Hilbert級数とHopf cocycle twist同値が同値になる。本文pp.3–4, 23, 30–32を照合し、Hopf代数の有限次元性・対象のNoether性を追加しない。Theorem Cは任意Hopf cocycleのManin普遍量子群での実現、Theorem Dは一自己同型Zhang twistの実現である。著者はCharlotte Ureを含む六名である。
+
+Huang–Nguyen–Vashaw–Veerapen–Wang, *Quantum-symmetric equivalence is a graded Morita invariant*, Proc. Amer. Math. Soc. **153** (2025), no.4, 1389–1409, [DOI 10.1090/proc/17113](https://doi.org/10.1090/proc/17113)、[arXiv:2405.12201v2](https://arxiv.org/html/2405.12201v2)のTheorem 1.4は、$m$次斉次代数の次数付きMorita同値からquantum-symmetric同値を導く。一般Zhang twisting systemによるtwistもManin普遍量子群のHopf $2$-cocycleとして実現する。
+
+同五著者の *Quantum-symmetric equivalence for superpotential algebras*, Int. Math. Res. Not. **2026**, no.17, rnag184, [DOI 10.1093/imrn/rnag184](https://doi.org/10.1093/imrn/rnag184)、[arXiv:2507.05612v2](https://arxiv.org/html/2507.05612v2)のTheorem 3.3.6は、この2024年定理の代数閉体仮定を除く拡張であることを直前で明記する。Corollary 3.3.10は $H=(1-t)^{-m}$ の同型類を多項式環のManin普遍量子群のleft cleft Galois object、次元を保つfiber functorで記述する。AS正則性の定義には有限GK次元を含めないが、本稿の指定Hilbert級数の対象にも適用される。§4の四生成元の例は大域次元三である。基本的な同値類の結論を2026年の初出とはしない。
+
+従って本研究の全対象は、**一般Hopf cocycle twistでは多項式環と同じ一類**になる。これは上記定理の本研究への適用であり、一自己同型によるordinary Zhang twist、一意な終端、通常の $\mathrm{GL}_4$ 同型類、関係閉包の成分を同一視する結論ではない。この広い同値関係を無視して「twistを除いて分類」とだけ述べない。
 
 ## 関係空間による同型判定の範囲
 
@@ -308,15 +369,27 @@ BILN v1のC族には入力条件の記載不整合がある。**PDFの掲載p.17
 
 Q2.12 の広い文言には既存ノートの非二次 connected-sum 例が既に答える。本研究の二次・graded symmetric・標数二以外の非可換例は、可換二次なら四個の二次正則列で Koszul になる数値域での反例である。固定 Hilbert 級数の二次非可換な既知同型例は確認した検索範囲では見つかっていないが、優先権が確定したとは主張しない。
 
-## 公表計画で追加するbinomial族の比較
+## Binomial族とOre構造の比較
 
-2026-12-04に、Vishal Bhatoy, *Binomial Artin–Schelter Regular Algebras and Twisted Monoid Algebras*, arXiv:2611.03989v1（2026-11-02）の[一次HTML本文](https://arxiv.org/html/2611.03989v1)を確認した。§1は168入力から生成元のS4置換で23代表を選び、§7 Table 2は対応群のH²、§8 Examples 13–15は三つの明示cocycle twist族、Appendix Aは23代表の六関係を与える。§8末尾は既存モジュライ成分への所属比較を今後の課題とする。
+Vishal Bhatoy, *Binomial Artin–Schelter Regular Algebras and Twisted Monoid Algebras*, arXiv:2611.03989v1（2026-11-02）の[一次HTML本文](https://arxiv.org/html/2611.03989v1)・[PDF](https://arxiv.org/pdf/2611.03989v1)を2026-12-09に照合した。§1は168入力から生成元のS4置換で23代表を選び、§7 Table 2は対応群のH²、§8 Examples 13–15は三つの明示cocycle twist族、Appendix Aは23代表の六関係を与える。§8末尾は既存モジュライ成分への所属比較を今後の課題とする。
 
-23は通常の次数付き同型類数・既約成分数ではない。cocycle twistと、本研究で用いる一つの次数付き自己同型によるtwistを区別する。公表計画REL-004では、これらの六関係を外部の検算例として現行atlasへ照合し、新族と呼ぶものについて該当族との全係数対応を確認する。今回、23代表の対応計算、全277成分への所属判定、先行性の確定は実施していない。
+Proposition 2はconnected graded **domain**、忠実な群次数、各群次数成分の次元が高々一という仮定から、台モノイド $M$ とcocycleによるtwisted monoid表示を得る。Proposition 3による係数除去・AS性保存には、係数を1にした関係が $M$ を表示し、cocycleが群へ延長し、群次数が通常の次数と整合することを要する。二項表示というだけでこれらを省略しない。
+
+三つの明示族の関係から、次のOre表示を直接得る。全パラメータは非零である。
+
+| 原典 | 三生成元の基底と追加変数の作用 |
+|---|---|
+| Example 13 | 六係数の量子アフィン四空間。 |
+| Example 14 | $B=k\langle x_0,x_1,x_2\rangle/(x_0x_1-px_1x_0,x_0x_2-px_2x_0,x_1x_2-\epsilon x_2x_1)$、$\epsilon^2=1$ に対する $B[x_3;\sigma]$。$\sigma=(q^{-1}x_0,x_2,rx_1)$。$\epsilon^2=1$で三関係を保つ。 |
+| Example 15 | 三係数 $(\tau,\tau^{-1},\tau)$ の量子アフィン三空間の $B[x_3;\sigma]$、$\sigma=(x_1,x_2,sx_0)$。三関係を巡回させる。 |
+
+これは原文の六関係から導いた構成上の比較であり、全二十三代表を既存atlasへ同定した結果ではない。二十三は通常の次数付き同型類数・既約成分数ではなく、群cocycleと一自己同型のtwistも異なる。全二十三代表の全係数対応、277成分への個別所属、優先権の確定は残る。
+
+Yassine Ait Mohamed–Asmae El-Baz, *Dual reflection groups of graded Ore extensions*, [arXiv:2611.15830v1](https://arxiv.org/html/2611.15830v1), 2026-11-11のTheorems A–Cも照合した。Theorem AはNoetherな連結次数付き $R$、次数付き自己同型 $\sigma$、次数 $m\ge1$ の斜導分 $\delta$ に対し、$R[t;\sigma,\delta]$、$\deg t=m$ のAS-Gorenstein性・AS正則性を $R$ に下降する。Theorems B–Cは指定Ore構造と整合する有限群次数・余作用を扱い、基底のNoether整域性も仮定する。任意のAS4がOre構造を持つことを示す結果ではなく、本稿の入口へ下降を無条件に適用しない。
 
 ## 調査の範囲と未確認箇所
 
-探索には Rogalski, *Artin–Schelter regular algebras*（Contemp. Math. 801 (2024), 195–241）, §§4.1, 5.4, 6, 8、既存書誌、arXiv、著者公開原稿、出版社情報と上記データベースを用い、採用する定理の仮定は各一次本文へ戻って確認した。[Rogalski v2](https://arxiv.org/pdf/2307.03174v2) この範囲では、同じ Hilbert 級数の全対象を追加の拡大構造・二重次数・幾何的全射なしで閉係数まで被覆する別の完全分類は確認していない。文献の不存在、現行原稿の全証明の独立検証、優先権の確定を意味しない。
+探索には Rogalski, *Artin–Schelter regular algebras*（Contemp. Math. 801 (2024), 195–241）, §§4.1, 5.4, 6, 8、既存書誌、arXiv、著者公開原稿、出版社情報と上記データベースを用い、採用する定理の仮定は各一次本文へ戻って確認した。[Rogalski v2](https://arxiv.org/pdf/2307.03174v2) 2026-12-09にはIngallsの引用先と2025–2026年の中山・超ポテンシャル・Ore・量子対称同値・モジュライ研究を追加調査した。この範囲では、同じHilbert級数の全対象を追加の拡大構造・二重次数・幾何的全射なしで全閉許容係数まで覆う別の完全分類は確認していない。Ingallsの相異なる中山固有値の整域に対する分類と、一般Hopf cocycleによる全対象の同値は明確な先行結果として扱う。文献の不存在、現行原稿の全証明の独立検証、優先権の確定を意味しない。
 
 全文未確認なのは、上記で明示した Mori–Smith の2018年訂正、Zhang の1996年本文、Vancliff–Van Rompay／Shelton–Vancliff の個別定理、および ATV 1990 の冒頭以外である。Mori–Smith の原論文 Theorems 3.2／3.3／4.4／4.11／5.5、Corollary 4.9 は本文を直接照合しており、訂正全文の確認状態と混同しない。既知族の最終関係六平面との全係数での個別対応と、38の参照表示の最小性は継続課題である。
 

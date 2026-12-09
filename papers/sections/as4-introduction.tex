@@ -159,6 +159,11 @@ $\operatorname{hdet}(\nu)=1$ならば、単一の次数付き自己同型twist�
 その証明は自己同型群の中心と、その単位元成分における冪写像を用いる。
 この定理は一般的な存在結果であり、本稿の四生成元の問題について、
 一様な位数の上限や終端係数族の全リストを与えるものではない。
+さらに Ingalls\cite[Theorem~13.1.1]{Ingalls26}は、Koszul AS 正則代数の大域次元を $d$ とすると、
+単一の自己同型 twist によって、中山の有限位数の素因数を $d$ の素因数に限定できることを示した。
+この定理には整域性・Noether 性を追加しない。
+従って四次元での有限二冪位数化そのものと、同論文 Proposition~3.2.1 の標準単冪解除は、
+本稿に固有の成果として扱わない。
 本稿は、単冪部分の標準的な解除と半単純部分の支持の解析を通じて、
 同じ四生成元を保ったまま
 \[
@@ -182,6 +187,73 @@ Dubois--Violette\cite[\S7, equations~(51)--(55)]{DuboisViolette}は既に、
 この比較からも、一般のtwisting systemと単一の自己同型twistは区別する必要がある。
 本稿は、Calabi--Yau代数だけを基底とすることを要求せず、
 具体的な有限終端族を基底とすることで、単一の自己同型twistによる全対象の表示を得る。
+
+\subsection{中山スペクトルによる近年の分類との比較}
+\label{sec:ingalls-comparison}
+Ingalls\cite[v1, Theorem~A and Corollary~C]{Ingalls26}は、四生成元の Koszul AS 正則\emph{整域}を、
+明示された中山スペクトルの層を除いて分類した。
+未完の十九層 $\mathcal E$ と、分解の網羅性が有限体上でのみ確認された三層 $\mathcal U$ を除くと、
+全ての対象は記載された候補族の閉包にある代数から twist によって得られる。
+$\mathcal E\cup\mathcal U$ は全て重複固有値を持つので、四固有値が相異なる場合を尽くす。
+一方、スカラー中山の層は除外集合に含まれる。
+本稿の分類は整域性を仮定せず、スカラー層と重複固有値・単冪部分を含む全対象について、
+許容係数を指定した終端族を与える点で範囲が異なる。
+
+比較には中山の規約を合わせる必要がある。
+Ingalls の Convention~2.2.2 では twisted rotation が $w$ を固定する作用を $\eta$ と呼ぶ。
+本稿の $(\nu\otimes\id^{\otimes3})\tau(w)=-w$ と同じ右巡回を使えば、
+\[
+ \eta=-\nu .
+\]
+従って同論文の $\eta=-I$ は本稿の Calabi--Yau 層 $\nu=I$ に対応し、
+射影中山 $[\eta]=[\nu]$ は一致する。通常の位数と射影位数は区別する。
+例えば $\eta=\operatorname{diag}(\zeta_8,\zeta_8^3,\zeta_8^5,\zeta_8^7)$ は
+通常の位数八を持つが $\eta^4=-I$ で、射影位数は四である。
+同論文 Table~9 の最小位数八の例は、定理\ref{thm:projective-nakayama-reduction}と矛盾しない。
+また、同論文の完了層に属する族の一般点での位数 $1,2,4,8$ への簡約を、
+全特殊値での一様な結論へ拡張しない。
+
+両研究とも基底変換による通常の次数付き代数同型を扱い、twist を同型と同一視しない。
+ただし、候補族による\emph{被覆}と、その族の各点での\emph{正則性}は別の主張である。
+Ingalls の Theorems~A, D はこの二つを区別し、一般点の正則性と Noether 整域性を別に認証する。
+本稿では各終端の全許容閉点について、全次数の Koszul 性と AS 正則性を証明する。
+低次数の Hilbert 級数の一致や、閉包への所属だけから正則性を結論しない点は共通する。
+
+同論文の九十一極大族と、本研究のモジュライ稿の二百七十七成分は、
+数の差だけから新成分数を読み取れるものではない。
+同論文の必要条件スキーム $\mathcal D_3$ は、モジュライ稿の $\mathcal X_3$ と同じ
+$\dim A_3\geq20$ の関係スキームであるが、同論文は除外層を残す部分的な一覧を与える。
+一般点の正則性、閉包の一致、係数の特殊化を通じた個別対応は、モジュライ稿で比較する。
+七スペクトル型・三十八参照という本稿の分類索引も、これらの成分数とは別である。
+具体的な重なりとして、同論文で正則性が未認証の $F_{71},F_{72}$ の正規形は、
+本稿の位数八の二つの表示に明示的に同型である。
+命題\ref{prop:ingalls-f71-f72-regular}では、既存の九コロンによる Koszul filtration を用いて
+この二例の正則性を示す。これは同論文の分類全体の未完部分を解決する主張ではない。
+
+\paragraph{より広い cocycle twist との関係。}
+Huang--Nguyen--Ure--\allowbreak Vashaw--Veerapen--Wang\cite[Theorem~H;
+Theorems~4.2.1 and~5.1.1]{HNUVVW24}は、代数閉体上で、同じ大域次元の
+Koszul AS 正則代数が一つの quantum-symmetric 同値類をなし、
+その中で Hilbert 級数が等しいことと Hopf $2$-cocycle twist で結び付くことが
+同値であると証明した。
+従って本稿の対象は、この広い意味では既に多項式環と同じ twist 同値類に属する。
+同論文 Theorems~C, D は、任意の Hopf coaction に由来する cocycle 変形と、
+斉次関係を持つ代数の単一の次数付き自己同型による Zhang twist を、
+Manin の普遍量子群の $2$-cocycle twist として実現する。
+一般の Hopf $2$-cocycle twist による $N$-Koszul AS 正則性の保存には、
+Hopf 代数の有限次元性や対象代数の Noether 性を追加しない。
+
+Huang--Nguyen--\allowbreak Vashaw--Veerapen--Wang\cite[Theorem~1.4]{HNVVW25}は、
+この実現を一般の Zhang twisting system に拡張し、$m$ 次斉次代数の次数付き
+Morita 同値から quantum-symmetric 同値が従うことを示した。
+同五著者の\cite[Theorem~3.3.6 and Corollary~3.3.10]{HNVVW26}は、
+前述の Koszul AS 正則代数の結果から基礎体の代数閉性を除き、
+Hilbert 級数 $(1-t)^{-m}$ を持つ対象の同型類を、
+多項式環の Manin 普遍量子群上の左 cleft Galois object、または
+ベクトル空間の次元を保つ fiber functor により記述する。
+これらは一つの次数付き自己同型による Zhang twist より広い操作を用いる。
+従って、全対象が多項式環や Calabi--Yau 代数の一回の通常 twist で得られることや、
+通常の次数付き同型に関する成分が一つであることは導かれない。
 
 \subsection{同型判定の範囲}
 
@@ -284,6 +356,47 @@ tail を零とした次数付き拡大に対して、
 本稿の有限終端化は、最初からその構造を仮定しない対象に対して
 終端代表と twist の存在を示すという異なる役割をもつ。
 
+既知の二重 Ore 族の計算も進んでいる。
+Herrera--Higuera--Rubiano\cite[\S4, Tables~1--4]{HHR25}は、
+Zhang--Zhangの既知族の一部について有限 Gr\"obner--Shirshov 基底と PBW 基底を計算した。
+Rubiano\cite[Theorems~3.2, 3.6, 4.2--4.5]{RubianoOzone26}は、
+既知の $K,O$ 族の中心と、指定された PI 領域における中心を各点で固定する自己同型群・固定環を調べた。
+これらは与えられた構成の計算であり、全対象をその構成へ帰着する分類ではない。
+中心や PI 次数が通常の Zhang twist で保存されるという結論も用いない。
+
+Ore 拡大から係数代数へ逆に戻る方向では、Ait Mohamed--El-Baz\cite[Theorem~A]{AitMohamedElBaz26}が、
+Noether な連結次数付き $R$、次数付き自己同型 $\sigma$ と、次数を $m\geq1$ 上げる斜導分を持つ
+$R[t;\sigma,\delta]$（$\deg t=m$）から、AS Gorenstein 性・AS 正則性が $R$ に降りることを示した。
+この下降定理は Ore 構造を備えた対象についての結果であり、
+任意の四次元対象がそのような構造を持つことは結論しない。
+
+\paragraph{二項関係と群 cocycle。}
+Bhatoy\cite[\S\S1, 7--8 and Appendix~A]{BhatoyBinomial26}は、
+二項関係で与えられた既知の入力を生成元の置換で二十三代表に整理し、
+対応する群の $2$-cocycle から明示的な twisted monoid algebra の族を構成した。
+これは指定された二項入力とその cocycle 変形の研究であり、
+一般の $\GL_4$ 基底変換による全同型分類や、全四生成元正則代数の被覆ではない。
+群 cocycle twist、一般の Hopf cocycle twist、単一自己同型の Zhang twist を区別し、
+これら二十三代表と本稿の終端表示の個別対応は別の照合問題とする。
+同論文 Propositions~2--3 の twisted monoid 表示では、整域性、忠実な群次数と
+各群次数成分の次元が高々一という条件を使う。
+係数を一にした関係が台モノイドを表示すること、
+モノイド cocycle の群への延長と通常次数との整合が正則性の移送に必要である。
+二項表示だけからこれらの条件を省略することはできない。
+
+三つの明示族\cite[Examples~13--15]{BhatoyBinomial26}については関係式から構成を比較できる。
+Example~13 は量子アフィン四空間である。Example~14 は
+\[
+ B=k\langle x_0,x_1,x_2\rangle/
+ (x_0x_1-px_1x_0,\ x_0x_2-px_2x_0,\ x_1x_2-\epsilon x_2x_1),\quad \epsilon^2=1
+\]
+の $B[x_3;\sigma]$ であり、
+$\sigma(x_0)=q^{-1}x_0,\ \sigma(x_1)=x_2,\ \sigma(x_2)=r x_1$ と書ける。
+Example~15 は同じ三関係の係数を $(\tau,\tau^{-1},\tau)$ とし、
+$\sigma(x_0)=x_1,\ \sigma(x_1)=x_2,\ \sigma(x_2)=s x_0$ とした Ore 拡大である。
+全パラメータは非零で、これらの置換型写像が基底の三関係を保つことは直接確認できる。
+従ってこの三族は反復 Ore 構成に入るが、それだけで全二十三代表の同型や成分所属は決まらない。
+
 \paragraph{融合積による構成}
 Jun Zhang は二つの三次元二次 AS 正則代数に共通の
 三次元三次 AS 正則部分代数を埋め込み、
@@ -355,6 +468,12 @@ Theorem~4.2 を与えている \cite{CTVW26}。
 最近の具体例としても、Goetz--Kirkman--Moore--Vashaw は
 位数十六の群の余作用から得られる三つの四次元正則代数について、
 正則性と点・直線スキームを研究している \cite{GKMMV26}。
+
+Lim--Lozano--Mastriania--Vancliff\cite[Theorems~3.1, 3.5]{LLMV26}は、
+二つの既知 Ore 族の非被約直線スキームを計算した。
+Lozano--Vancliff\cite[Theorems~3.10, 4.1]{LV26}は、
+多項式環の通常 twist を基底とする Ore 拡大の点スキームを記述する。
+どちらも指定された族・拡大構造の幾何を扱い、本稿の全対象被覆とは別の情報を与える。
 
 既知族を横断する比較として、
 Bhatoy--Ingalls--LaRoche--Nookala は

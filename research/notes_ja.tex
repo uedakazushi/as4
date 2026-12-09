@@ -4,7 +4,7 @@
 \usepackage{needspace}
 \title{四次元AS正則代数の完全分類\\構造・判定・共鳴層に関する研究ノート}
 \author{}
-\date{2026年12月3日\quad 研究第508版・概念整理版3・編集運用版29}
+\date{2026年12月9日\quad 研究第509版・概念整理版3・編集運用版31}
 \begin{document}
 \maketitle
 
@@ -121,6 +121,40 @@ $\operatorname{ann}_r(d)=aE$、$(dE:a)=JE$、$(JE:b)=HE$、$(HE:c)=E_+$ を得�
 \item 直線に横断する射影。\ASproofsource{SCALAR_QUARTER_LINE_TRANSVERSE_PROJECTIONS}{横断四候補}、\ASproofsource{SCALAR_QUARTER_VERONESE_EXCLUDED}{Veronese の排除}、\ASproofsource{SCALAR_QUARTER_LINE_CUBIC_EXCLUDED}{三次曲線の排除}、\ASproofsource{SCALAR_QUARTER_SEGRE_COMPLETE}{Segre 型}、\ASproofsource{SCALAR_QUARTER_TANGENT_LINE_COMPLETE}{接線鉛筆}、\ASproofsource{SCALAR_QUARTER_SECANT_LINE_EXCLUDED}{割線の排除}。
 \item 直線交差次元一。\ASproofsource{SCALAR_QUARTER_LINE_ONE_PROJECTION_REDUCTION}{五射影への帰着}、\ASproofsource{SCALAR_QUARTER_LINE_ONE_SQUARES_EXCLUDED}{平方型の排除}、\ASproofsource{SCALAR_QUARTER_LINE_ONE_PRODUCTS_EXCLUDED}{積型の排除}、\ASproofsource{SCALAR_QUARTER_INTERSECTING_LINES_COMPLETE}{交差二直線}。
 \end{itemize}
+
+\paragraph{近年の分類と比較するための規約。}
+Ingallsの\href{https://arxiv.org/abs/2612.06596v1}{2026年v1}はKoszul整域の部分分類で、
+相異なる四固有値を持つ中山層を尽くすが、十九未完層と三網羅性未認証層を残す。
+同論文の中山を$\eta$とすると本稿では$\eta=-\nu$であり、射影中山は同じである。
+通常位数八でも四乗がスカラーなら射影位数は四となる。
+必要条件スキーム$\mathcal D_3=\mathcal X_3$は同じなので、
+九十一極大族と二百七十七成分の比較は、異なる周囲空間という説明で済ませず、
+除外層・一般正則性・各像の閉包を実際に対応させる必要がある。
+本文・定理番号・取得限界は\path{research/literature/CURRENT_COMPARISONS.md}を参照する。
+
+\paragraph{$F_{71},F_{72}$を認識する局所結果。}
+$\rho$を原始十六乗根、$\zeta=\rho^2$とする。Ingalls Appendix Bの生成元$(a,b,c,d)$から、
+本稿の位数八表示への写像は、$F_{71}$では
+$(x_3,x_2,\zeta x_1,x_4)$、$u=\zeta^3$であり、$F_{72}$では
+$(x_1,\rho x_4,\zeta^3x_3,\rho^7x_2)$、$u=\zeta^7$である。
+六関係空間の同定と行列式は\ASproofsource{INGALLS_F71_F72}{主稿の同定命題}に置く。
+独立なAS入力は\ASproofsource{SEMISIMPLE_EIGHTH_ROOT_ISOLATED_FILTRATIONS}{Sの九コロンの証明}であり、
+全分類や成分定理を入力にしない。
+\path{code/verify_ingalls_f71_f72.py}は元表示から二次双対を再構成し、
+次数零から五の次元$1,4,6,4,1,0$、完全対合、全九コロンを確認する。
+次数一生成と$E_5=0$によって高次数も消えるため、有限Hilbert一致だけの正則性判定ではない。
+結論は正規形と同型・twist像のAS正則性であり、閉包の全点やNoether整域性へは拡張しない。
+
+\paragraph{比較する同値関係とOre族の枝。}
+Huang--Nguyen--Ure--Vashaw--Veerapen--Wangの2024年定理の一般Hopf cocycle twistでは、
+指定Hilbert級数の全対象が多項式環と同じ類になる。
+一自己同型のZhang twist、一般twisting system、群cocycle、一般Hopf cocycleを分けることで、
+通常同型に関する有限係数被覆と成分分解の意味を保持できる。
+Bhatoyのbinomial稿の三つの明示族は反復Ore拡大に入り、二十三代表全体の同型対応は残る。
+Ingallsの三周期Ore族$F_{15}$では、$p^3=1$の枝を忘れない。
+可換基底側の$A_2(p=1)$のFourier表示は、原始三乗根側の$A_1(p=\omega)$へ移る。
+$A_1(p=1)$のスカラー作用とは異なるので、本稿の二成分の分離と矛盾しない。
+係数式はモジュライ稿、厳密な確認は\path{code/verify_ore_literature_branch.py}を参照する。
 
 \tableofcontents
 \clearpage

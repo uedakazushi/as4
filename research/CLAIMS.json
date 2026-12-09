@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_date": "2026-12-03",
+  "updated_date": "2026-12-09",
   "definitions": {
     "proof_status": [
       "open",
@@ -44394,6 +44394,39 @@
       "limitations": [
         "標数零の代数閉体、通常の次数付き同型、標準14641型の被約関係閉包に限る。独立査読と先行文献上の初出性は未確認。"
       ]
+    },
+    {
+      "id": "C-INGALLS-F71-F72",
+      "title": "Ingalls F71/F72の位数八表示との明示同型とAS正則性",
+      "statement": "標数零の代数閉体上、Ingalls arXiv:2612.06596v1 Appendix BのF71/F72の二正規形は、それぞれ既存の位数八孤立表示A(zeta^3), B(zeta^7)に次数付き同型であり、Koszul AS正則、大域次元4、Hilbert級数(1-t)^(-4)である。rhoを原始16乗根、zeta=rho^2とすると生成元写像は(a,b,c,d)をそれぞれ(x3,x2,zeta x1,x4)、(x1,rho x4,zeta^3 x3,rho^7 x2)へ送る。関係変換行列式は1と-rho^4。",
+      "proof_status": "proof_written",
+      "audit_status": "internally_reviewed",
+      "computation_status": "passed",
+      "novelty_status": "Ingalls v1 Conjecture Bで未認証とされる二族の一般正則性部分に答える。同じ結果の独立した優先権・世界初の主張はしない。",
+      "dependencies": [],
+      "evidence": [
+        {
+          "path": "research/proofs/INGALLS_F71_F72.tex",
+          "locator": "prop:ingalls-f71-f72-regular"
+        },
+        {
+          "path": "research/proofs/SEMISIMPLE_EIGHTH_ROOT_ISOLATED_FILTRATIONS.tex",
+          "locator": "subsec:semisimple-eighth-root-isolated-filtrations; 二正規形の局所九コロン証明だけを使用し、全スペクトル分類を使わない。"
+        },
+        "code/verify_ingalls_f71_f72.py",
+        "code/verify_semisimple_eighth_root_isolated_filtrations.py",
+        "research/literature/CURRENT_COMPARISONS.md",
+        {
+          "path": "research/VALIDATION.md",
+          "locator": "文献比較と二正規形の確認範囲"
+        }
+      ],
+      "limitations": [
+        "全分類・277成分を入力にせず、有限双対の全消滅、完全対合、九つの全次数コロンに依拠する。",
+        "正規形とその同型・自己同型twist像の結論であり、族閉包の全特殊点、Noether整域性、未認証三層の網羅性、残る例外族の極大性は主張しない。",
+        "原稿証明、AIの独立照合、厳密計算を確認した。形式証明、人間の数学確認、外部査読は未実施。"
+      ],
+      "issues": []
     }
   ]
 }

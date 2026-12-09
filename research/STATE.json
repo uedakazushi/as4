@@ -12,7 +12,7 @@
   "publication_status": "unsubmitted_draft",
   "publication": {
     "phase": "ready_for_coauthor_review",
-    "updated_date": "2026-12-04",
+    "updated_date": "2026-12-09",
     "plan": "research/plan_ja.tex",
     "prompt": "prompts/PUBLICATION.md",
     "next_task_id": null,
@@ -32,15 +32,15 @@
       "PUB-005": "complete",
       "PUB-006": "complete"
     },
-    "status_note": "分類六稿と独立モジュライ稿は未投稿。既存phaseとPUB-001〜006は内部候補準備の記録であり、全依存の独立確認や外部公表可能性を意味しない。現行の公表計画はrelease_planと研究方針を参照する。数学revision508・分類477・モジュライ31の完了記録は維持し、今回の計画策定で新しい数学的到達を記録しない。",
+    "status_note": "分類六稿と独立モジュライ稿は未投稿。既存phaseとPUB-001〜006は内部候補準備の記録であり、全依存の独立確認や外部公表可能性を意味しない。研究509ではF71/F72の明示同型と局所正則性を追加し、分類477・モジュライ31の結論は保持した。文献比較と局所証明の点検を全体の独立監査・人間の確認・新規性確定へ読み替えない。",
     "exit_phase": "ready_for_coauthor_review",
     "review_entry": "research/HANDOFF.md",
-    "editorial_revision": 25,
+    "editorial_revision": 26,
     "reader_guide": "papers/README.md",
     "remaining_editorial_task": "技術五稿のPDFしおりで、上付き・下付きが平坦化される見出しに数式の意味を保った明示表記を付す。本文・固定入力・数式トークンは保持する。",
     "release_plan": {
-      "status": "planned",
-      "updated_date": "2026-12-04",
+      "status": "in_progress",
+      "updated_date": "2026-12-09",
       "plan": "research/plan_ja.tex",
       "next_task_id": "REL-001",
       "task_order": [
@@ -58,7 +58,7 @@
         "moduli_revision": 31,
         "source_commit": "1e59ee10d9828bb90f2a7efef2b96119199b022f"
       },
-      "scope_note": "既存の数学的完了と内部候補準備の記録を保持し、公表に必要な独立確認を別に管理する。計画策定のみで証明状態や人間の確認を更新しない。",
+      "scope_note": "分類・モジュライの原稿上の完了と内部候補準備を保持し、公表に必要な独立確認を別に管理する。利用者の文献比較依頼によりREL-004を並行実施し、F71/F72の局所結果を追加した。主分類の監査分布と人間の確認の状態は変更していない。",
       "dependency_record_snapshot": {
         "root": "C-GLOBAL",
         "root_included": true,
@@ -107,14 +107,26 @@
         {
           "id": "REL-004",
           "title": "一次文献・既知族・新規性の照合",
-          "status": "pending",
+          "status": "in_progress",
           "role": "publication_release",
           "depends_on": [
             "REL-001"
           ],
           "prompt": "prompts/PUBLICATION.md",
-          "completion_criterion": "RRZとの境界、使用訂正、Pym/BILN/BIとの対象差、主要新成果の個別対応を確定する。",
-          "validation_commands": []
+          "completion_criterion": "RRZ・Ingallsとの有限位数化と被覆範囲、使用訂正、Hopf cocycle同値、Pym/BILN/BIとの対象差、主要成果の個別対応を確定する。",
+          "validation_commands": [
+            "python3 code/verify_ingalls_f71_f72.py",
+            "python3 code/verify_ore_literature_branch.py",
+            "python3 code/verify_paper_series.py"
+          ],
+          "progress_note": "Ingalls v1の本文・付随データの範囲、関連一次文献を照合。F71/F72の明示同型と正則性、Q/V一般値の先行性、三周期Oreの枝を本文へ統合。残る全族の全係数対応、未取得訂正本文、個別の優先権を一括完了とはしない。",
+          "evidence": [
+            "papers/sections/as4-introduction.tex",
+            "papers/as4-moduli.tex",
+            "research/proofs/INGALLS_F71_F72.tex",
+            "research/literature/CURRENT_COMPARISONS.md",
+            "research/VALIDATION.md"
+          ]
         },
         {
           "id": "REL-005",
@@ -156,9 +168,9 @@
   },
   "formalization_status": "not_started",
   "project_status": "complete",
-  "updated_date": "2026-12-04",
+  "updated_date": "2026-12-09",
   "timezone": "Asia/Tokyo",
-  "version": 508,
+  "version": 509,
   "primary_goal": "complete_classification",
   "priority_policy": {
     "mode": "classification_first",
@@ -173,11 +185,17 @@
   },
   "next_task_id": null,
   "progress": {
-    "revision": 508,
-    "id": "all-277-ordinary-components",
-    "kind": "exhaustive_ordinary_component_decomposition",
-    "summary": "標準14641型の全AS関係閉包は277既約成分で尽きる。次元24から15の順に2,2,1,2,1,7,18,27,69,148。交差する親平面をもつ二基点の残り二族を第一形式成分へ含め、特別な自己同型由来のtwistを含む全域の網羅を証明した。",
+    "revision": 509,
+    "id": "classification-moduli-and-ingalls-identifications",
+    "kind": "classification_with_explicit_literature_identifications",
+    "summary": "標準14641型の有限終端による全対象被覆と通常AS関係閉包277成分の原稿上の結論を保持。Ingalls 2612.06596v1のF71/F72を既存位数八表示に明示同定し、全分類・成分総数に依存しない九コロンのKoszul filtrationでAS正則性を証明した。原文六関係からの独立厳密再計算も通過。先行する有限位数化・Hopf cocycle同値、同じ必要条件スキームでの部分分類、全係数の比較を本文へ統合した。",
     "evidence": [
+      "research/proofs/INGALLS_F71_F72.tex",
+      "research/proofs/SEMISIMPLE_EIGHTH_ROOT_ISOLATED_FILTRATIONS.tex",
+      "code/verify_ingalls_f71_f72.py",
+      "code/verify_ore_literature_branch.py",
+      "research/literature/CURRENT_COMPARISONS.md",
+      "papers/sections/as4-introduction.tex",
       "papers/as4-moduli.tex",
       "research/MODULI.md",
       "code/verify_moduli_quantum.py",
@@ -278,14 +296,12 @@
       "research/proofs/MODULI_QUARTER_TANGENT_POINTS.tex",
       "research/proofs/MODULI_MIXED_FIVE_EVEN_WEYL.tex",
       "research/proofs/MODULI_MIXED_FIVE_NEGATIVE_CROSS.tex",
-      "research/proofs/MODULI_MIXED_FIVE_XP_TWISTS.tex",
       "code/verify_moduli_stabilizer_weights.py",
       "code/verify_moduli_five_ten_supports.py",
       "code/verify_moduli_quarter_tangent_points.py",
       "code/verify_moduli_mixed_five_even_weyl.py",
       "code/verify_moduli_mixed_five_negative_cross.py",
       "code/verify_moduli_mixed_five_zero_self.py",
-      "research/proofs/MODULI_FIVE_TEN_SUPPORTS.tex",
       "research/proofs/MODULI_FINITE_PROJECTIVE_SPECTRA.tex",
       "research/proofs/MODULI_THREE_CYCLE_AND_TWENTY.tex",
       "research/proofs/MODULI_TORUS_0124.tex",
@@ -10646,7 +10662,7 @@
     "final_task_id": "MOD-COMPLETE"
   },
   "research_priority": {
-    "updated_date": "2026-12-04",
+    "updated_date": "2026-12-09",
     "rank": 1,
     "goal": "prepare_publication_of_classification_and_moduli",
     "authority": "explicit_user_instruction",
@@ -10660,6 +10676,6 @@
     ],
     "supporting_work": "Use structural simplification to support the publication proof route; correct concrete mathematical errors first. Keep completed classification and moduli records separate from independent review and external release.",
     "legacy_classification_fields": "primary_goal, priority_policy, tasks, task_order, project_status, next_task_id retain their completed classification-queue meaning; moduli retains the completed component-claim record.",
-    "status": "planned"
+    "status": "in_progress"
   }
 }

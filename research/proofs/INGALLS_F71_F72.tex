@@ -1,0 +1,75 @@
+% !TeX root = ../../papers/as4.tex
+\section{Ingalls の二つの未認証表示との同定}
+\label{sec:ingalls-isolated-identification}
+Ingalls\cite[v1, Conjecture~B, Table~5 and Appendix~B]{Ingalls26}では、
+極大族 $F_{71}$、$F_{72}$ の一般元の正則性が未認証である。
+本節では同論文 Appendix~B の二つの正規形を、スペクトル詳論
+\S\ref{subsec:semisimple-eighth-root-isolated-filtrations}の二代数に同定する。
+この同定と正則性証明は、全分類やモジュライの成分総数を入力しない。
+
+$\rho$ を原始十六乗根、$\zeta=\rho^2$ を原始八乗根とする。
+同論文の順序で $F_{71}$ の六関係を $(r_1,\ldots,r_6)$ と書くと、
+\begin{align*}
+ r_1&=x_1^2+x_3^2-\zeta x_4x_2,&
+ r_2&=x_1x_3-\zeta x_3x_1+x_4^2,\\
+ r_3&=x_1x_4+x_3x_2,&
+ r_4&=x_2^2+(\zeta^3+\zeta)x_3x_1-\zeta^2x_4^2,\\
+ r_5&=x_2x_3+x_4x_1,&
+ r_6&=x_2x_4+(1-\zeta^2)x_3^2+\zeta^3x_4x_2.
+\end{align*}
+$F_{72}$ の六関係を $(q_1,\ldots,q_6)$ と書くと、
+\begin{align*}
+ q_1&=x_1^2-x_3^2+\zeta^2x_4x_2,&
+ q_2&=x_1x_2+x_3x_4,\\
+ q_3&=x_1x_3-\zeta^3x_3x_1+x_4^2,&
+ q_4&=x_2x_1-x_4x_3,\\
+ q_5&=x_2^2+(-\zeta^3+\zeta)x_3x_1+x_4^2,&
+ q_6&=x_2x_4+(\zeta^3+\zeta)x_3^2+\zeta x_4x_2.
+\end{align*}
+
+\begin{proposition}[二つの正規形の正則性]
+\label{prop:ingalls-f71-f72-regular}
+上記の二代数は Koszul AS 正則で、大域次元は四、Hilbert 級数は $(1-t)^{-4}$ である。
+\end{proposition}
+\begin{proof}
+スペクトル詳論の同節にある二代数を、そこに記した関係順序のまま
+$\mathrm A(u)$、$\mathrm B(u)$ と書く。
+\[
+ \begin{array}{c|c|c}
+ \text{表示}&u&(a,b,c,d)\text{ の像}\\\hline
+ \mathrm A(u)\longrightarrow F_{71}&\zeta^3&(x_3,x_2,\zeta x_1,x_4)\\
+ \mathrm B(u)\longrightarrow F_{72}&\zeta^7&(x_1,\rho x_4,\zeta^3x_3,\rho^7x_2)
+ \end{array}
+\]
+はいずれも生成空間の可逆線型変換である。
+第一の変換による $\mathrm A$ の順序付き六関係の像は
+\[
+ (-r_2,\ (1+\zeta^2)r_2+r_4,\ r_3,\ r_5,\ r_1,\ (\zeta^2-1)r_1+r_6),
+\]
+第二の変換による $\mathrm B$ の像は
+\[
+ (\rho^7q_2,\ -\rho^7q_4,\ \rho^6(q_3-q_5),\
+   \rho^2q_5,\ q_1-\rho^2q_6,\ \rho^6q_6)
+\]
+となる。これらの関係変換行列の行列式は、それぞれ $1$、$-\rho^4$ である。
+従って関係六平面が一致し、二つの次数付き代数同型を得る。
+
+$u=\zeta^3,\zeta^7$ はともに原始八乗根なので、同節の正則性証明が適用できる。
+その証明は、各二次双対 $E$ の次元列 $1,4,6,4,1,0$、
+完全な補次数対合、九つの左コロン等式による Koszul filtration を与える。
+$E_5=0$ と次数一生成性から全高次が消えるので、次数零から四までのコロン確認は
+ここでは\emph{全次数}の確認であり、有限 Hilbert 級数の一致からの推測ではない。
+Koszul 双対性と Frobenius 性から結論を得る。
+\end{proof}
+
+この命題は $F_{71},F_{72}$ の上記正規形とその同型像・自己同型 twist の正則性を与える。
+Ingalls の一般正規形の記述と合わせれば、Conjecture~B のうち
+この二極大族の一般元の正則性という部分を満たす。
+未確認三層 $\mathcal U$ の網羅性、除外層 $\mathcal E$、
+例外族 \texttt{st120\_222\_6} の極大性、族の閉包の全特殊点の正則性を結論しない。
+Noether 性・整域性も、この命題の追加の結論とはしない。
+
+\path{code/verify_ingalls_f71_f72.py}は、原文の十二関係を入力し、
+$\mathbb Q[\rho]/(\rho^8+1)$ 上で両関係変換と可逆性を再生する。
+さらに原文の六関係から直接二次双対を作り、完全対合と九コロンを検証する。
+本文の同型による証明と、この独立な元表示の再計算を区別する。
