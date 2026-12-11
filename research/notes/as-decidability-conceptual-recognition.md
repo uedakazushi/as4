@@ -1,12 +1,12 @@
 # as-decidabilityからの概念的認識の入力
 
-2026-12-12 / 外部入力版2。
+2026-12-12 / 外部入力版3。
 
 本ノートは、as4の全分類を用いずに正則性を認識するための一般原理と、指定された可換完全交叉への全持上げについての結果を参照する。一般定理とその証明の正本はas-decidability、as4の具体的な族への適用・分類・同型判定の正本は本repoとする。既存の全分類・全成分・公表工程を変更するものではない。
 
 ## 現在のas4の到達点と位置付け
 
-確認したas4/mainは [`ec79c94a7be50e77a71a87b8c09955dd6dbb59ed`](https://github.com/uedakazushi/as4/commit/ec79c94a7be50e77a71a87b8c09955dd6dbb59ed)。[研究方針](../plan_ja.tex)、[AGENTS.md](../../AGENTS.md)、[HANDOFF](../HANDOFF.md)、[CLASSIFICATION_ROUTE](CLASSIFICATION_ROUTE.md)を確認した。
+確認したas4/mainは [`1dad3c31b992505c7a7e6ea308801113e3702811`](https://github.com/uedakazushi/as4/commit/1dad3c31b992505c7a7e6ea308801113e3702811)。[研究方針](../plan_ja.tex)、[AGENTS.md](../../AGENTS.md)、[HANDOFF](../HANDOFF.md)、[CLASSIFICATION_ROUTE](CLASSIFICATION_ROUTE.md)を確認した。
 
 通常gradedの標準14641型について、[全有限atlas](../proofs/GLOBAL_CLASSIFICATION_ATLAS.tex)の `thm:global-classification-atlas`、[可構成性](../../papers/sections/as4-consequences.tex)の `cor:constructible-as-relation-locus`、[Koszul開性・有限判定](../proofs/MODULI_APOLAR_OPENNESS.tex)の `prop:moduli-apolar-open`、`cor:moduli-apolar-cutoff`、`thm:moduli-frobenius-koszul-open` は現行原稿の成果である。
 
@@ -100,6 +100,20 @@ D_{\square}=k\langle a,b,c,d\rangle/
 
 **反例と検証。** `ccir-negative` の完全対合付き非AS例では c=4, dim A₄=38 である。apolarの階数だけで第三条件を省略しない。出典の `code/verify_commutative_ci.py` で一般係数二境界の102×121行列の階数85、反例の対合と次元、各枝の例を再現した。正規列回復をすべての候補に要求しない。新規性・形式証明・人間の査読は未確認。
 
+## 5. 三交換子の中心型における七次障害の分類
+
+[as-decidability v0.38 の固定本文](https://github.com/uedakazushi/as-decidability/blob/1ccdd4e0ba67988498566c46b37008170c92aa25/papers/sections/indexed-hyperplane.tex) の `ihp-cutoff`、`ihp-quotient`、`ihp-class` と [検算](https://github.com/uedakazushi/as-decidability/blob/1ccdd4e0ba67988498566c46b37008170c92aa25/code/verify_indexed_hyperplane.py) が出典。仮定は二次双対 F の幅四までの14641完全対合、ある四超平面の積での最高形式の消滅、対応する一次元による左右乗法の幅一単射性である。超平面は四位置で同じでもよい。
+
+**CY の α 型への適用。** [三交換子の帰着](../proofs/CY_THREE_COMMUTATORS_REDUCTION.tex) の `thm:cy-three-alpha`、`eq:cy-three-alpha-relations` を用いる。a=0 への三関係の射影が独立なら、混合関係は中心関係三本だけなので dim aA₁=4。最高形式の表示では Ω も残る六項も a を含み、a の零化超平面で消える。従って一定縮約階数で apolar 商との一致を第4節の最初の二条件で確認した後は、外部の七次定理を使える。正則性だけなら商の三次形式の全非零切片が階数二以上かを検査できる。これは既存の商の四次行列の判定と両立する。元の四生成元代数の四次の次元一致とは違う条件である。
+
+**七次で初めて落ちる具体的な部分。** 変数の衝突を避けて (a,b,c,d)=(t,x,y,z)、外部の五係数を (B,C,D,E,F₀) と書く。γ=1/2 とし、
+
+H = tx²/2 + Bt²x − xyz − (y³+z³)/3 − Cty²/2 − Dt²y − Etz²/2 − F₀t²z
+
+と取る。対称化した H の三偏微分を代入すると、ちょうど yz−xt−Bt², zx+y²+Cyt+Dt², xy+z²+Ezt+F₀t² を得る。全点で三偏微分は独立。この一致は γ[y,z]−Hₓ、γ[z,x]−Hᵧ、γ[x,y]−H_z の係数を比較して確認できる。商は既知の P9 型で指数増大する。元の代数は全点で U₆∖U₇ に属し、dim A₇=124、dim Tor₆ᶠ(k,k)₇=4 となる。実際の六次までのbar検査を通るので、三交換子のこの部分で必要な一様次数は七以上である。可換化が正則列で一次元どうしに非自明な零積がないという条件を加えても同じである。
+
+この五係数族どうしでは通常graded同型も indexed 同型も同じ軌道条件であり、ζ³=1 が係数に重み (0,−1,−2,1,2) で作用する。これは負例の分類であり、既存の正則終端や公表計画には変更を加えない。他の三交換子型の上限を七と断定しない。
+
 ## as4側での限定的な適用手順
 
 1. 通常gradedの六関係空間に共通基底で対称射影を施し、その階数を求める。twistの前後は別に評価する。
@@ -111,4 +125,4 @@ D_{\square}=k\langle a,b,c,d\rangle/
 
 ## 本入力の受入確認
 
-2026-12-12に第4節の固定本文・定理ラベルと上表の出典、as4側の既存の可構成性・開性・cutoffの参照先、READMEから本ノートへの導線を確認した。今回の変更は本ノートとREADMEの外部入力リンクに限る。as4のTeX本文・計算コード・分類台帳は変更せず、as4側の組版・全登録検証は再実行していない。
+2026-12-12に第4・5節の固定本文・定理ラベルと上表の出典、as4側の既存の可構成性・開性・cutoffの参照先、READMEから本ノートへの導線を確認した。第5節は出典側で五変数多項式行列と二つの有理点の照合を行った。今回の変更は本ノートとREADMEの外部入力リンクに限る。as4のTeX本文・計算コード・分類台帳は変更せず、as4側の組版・全登録検証は再実行していない。
