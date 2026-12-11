@@ -52,7 +52,7 @@ make context PYTHON=python3
 
 分類全体の意味は、主論文の「分類を構成する四つの問題」と、[概念的な研究ノート](research/notes/CLASSIFICATION_ROUTE.md)から読めます。後者は旧分類キューを再開する文書ではなく、双対性・twist簡約・正則性・同型を結び付ける現行の見取り図です。
 
-関連研究からの入力として、[as-decidabilityの概念的認識ノート](research/notes/as-decidability-conceptual-recognition.md)を置きました（2026-12-12）。可換四直線cycleへの全通常graded持上げと、一般の可換(2,2)完全交叉で指定中心と交わる双対切断について、四次までのFrobenius対合から正則正規列を回復します。相対Noetherian性からのKoszul開性も参照し、全通常graded型に対する分類非依存の証明に残る仮定を区別します。既存の全分類・可構成性・公表工程を保持し、終端族との全係数同定は未実施です。
+[as-decidabilityの概念的認識ノート](research/notes/as-decidability-conceptual-recognition.md)（2026-12-12、外部入力版2）では、交換子関係が四次元以上の部分で、一定縮約階数のapolar族のAS開性を三つの低次階数条件から導きます。三次元正則商の一次核の自動正規性、四直線cycleの正規列、相対Noether性からの開性も参照できます。全分類・公表工程は維持し、全終端との同定は別の課題です。
 
 - **双対性。** 線型14641解消、Frobenius双対、四次トップと中山自己同型は、正則対象の同じ構造を異なる方向から表します。
 - **簡約。** 内在的な標準単冪分解 `(B,G)` と、全係数被覆のために選ぶ終端表示 `(C,H)` は役割が異なります。

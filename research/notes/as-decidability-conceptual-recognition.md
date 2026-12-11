@@ -1,12 +1,12 @@
 # as-decidabilityからの概念的認識の入力
 
-2026-12-12 / 外部入力版1。
+2026-12-12 / 外部入力版2。
 
 本ノートは、as4の全分類を用いずに正則性を認識するための一般原理と、指定された可換完全交叉への全持上げについての結果を参照する。一般定理とその証明の正本はas-decidability、as4の具体的な族への適用・分類・同型判定の正本は本repoとする。既存の全分類・全成分・公表工程を変更するものではない。
 
 ## 現在のas4の到達点と位置付け
 
-確認したas4/mainは [`f8965aec456812f369e91eef566f478e5fbd5087`](https://github.com/uedakazushi/as4/commit/f8965aec456812f369e91eef566f478e5fbd5087)。[研究方針](../plan_ja.tex)、[AGENTS.md](../../AGENTS.md)、[HANDOFF](../HANDOFF.md)、[CLASSIFICATION_ROUTE](CLASSIFICATION_ROUTE.md)を確認した。
+確認したas4/mainは [`ec79c94a7be50e77a71a87b8c09955dd6dbb59ed`](https://github.com/uedakazushi/as4/commit/ec79c94a7be50e77a71a87b8c09955dd6dbb59ed)。[研究方針](../plan_ja.tex)、[AGENTS.md](../../AGENTS.md)、[HANDOFF](../HANDOFF.md)、[CLASSIFICATION_ROUTE](CLASSIFICATION_ROUTE.md)を確認した。
 
 通常gradedの標準14641型について、[全有限atlas](../proofs/GLOBAL_CLASSIFICATION_ATLAS.tex)の `thm:global-classification-atlas`、[可構成性](../../papers/sections/as4-consequences.tex)の `cor:constructible-as-relation-locus`、[Koszul開性・有限判定](../proofs/MODULI_APOLAR_OPENNESS.tex)の `prop:moduli-apolar-open`、`cor:moduli-apolar-cutoff`、`thm:moduli-frobenius-koszul-open` は現行原稿の成果である。
 
@@ -14,7 +14,7 @@
 
 ## 固定した出典と確認状態
 
-一般理論側の固定出典は [as-decidability/main `2eb174b56f8ca7f215183735797fbdc8e178419d`](https://github.com/uedakazushi/as-decidability/commit/2eb174b56f8ca7f215183735797fbdc8e178419d)、数学版v0.35である。
+第1〜3節の固定出典は [as-decidability/main `2eb174b56f8ca7f215183735797fbdc8e178419d`](https://github.com/uedakazushi/as-decidability/commit/2eb174b56f8ca7f215183735797fbdc8e178419d)、数学版v0.35である。
 
 | 内容 | 固定ソースとラベル |
 | --- | --- |
@@ -84,19 +84,31 @@ D_{\square}=k\langle a,b,c,d\rangle/
 
 という形になる。この場合F∩Z₂=0であり、最初の切断を中心に取る方法では覆えない。例q=r=2は中心交叉の自動性を否定する。個々の量子外積代数や量子平面のtensor積は既知の構成であり、新しいAS4同型類の発見として扱わない。入力された全Fからこの構造を強制する認識命題の既出性は別途比較する。
 
-一般の可換(2,2)完全交叉で中心像が階数二となる場合、任意indexedの持上げ、全14641候補の被覆はこの定理の範囲外である。
+## 4. 四次元以上の交換子関係を持つ全域での開性
+
+[as-decidability v0.36 の固定本文](https://github.com/uedakazushi/as-decidability/blob/8e44f39f3420f3ac858567163126c5c392fb6467/papers/sections/commutative-ci-recognition.tex) の `ccir-main`、`ccir-defect`、`ccir-effective`、`ccir-hyperplane`、`ccir-four-commutators` を用いる。四生成元の六関係空間 R に対し、本研究の記号で c=dim(R∩Λ²V) とする。c≥4 では、通常graded二次双対の四次までの次元14641と全最高対合の完全性の下で、標準AS性は dim A₄=35 と同値である。失敗なら dim A₄≥36 で、二生成一平方関係の指数増大商がある。対称射影の二式が一次因子を共有するときは、三生成元多項式環への全射だけで四次対合から正則正規な一次核が回復する。真の中山の型を先に限定しない。
+
+**本研究のapolar空間での具体的な帰結。** [一定縮約階数の命題](../proofs/MODULI_APOLAR_OPENNESS.tex) `prop:moduli-apolar-open` の仮定下で c≥4 に制限する。二次双対を F=A!、apolar代数を E と区別すると、AS locus は次の三つの階数開条件の共通部分である。
+
+- dim F₃≤4
+- dim F₄≤1
+- dim A₄≤35
+
+実際、F→E は全射であり、最初の二条件で四次まで同型となる。E の完全対合を F に移せるので第三条件で外部定理を適用できる。逆は標準AS分解から従う。F の関係挿入行列の必要階数は順に60,255以上、A の四次では221以上である。したがってこの部分では全終端被覆への依存を外せる。apolar代数と二次双対の同一視を二次だけで済ませない。
+
+[四交換子のCY層](../proofs/CY_FOUR_COMMUTATORS.tex) `thm:cy-four-commutators-structure` の H 表示では、対称像は H_b,H_c の張る平面である。共通一次因子の有無で場合を分けずに上記の三条件を使える。既存のOre表示は構造・同型まで与え、四次判定だけからは得られない。c≤3 の全候補や全終端の既存計算を置き換える主張はしない。
+
+**反例と検証。** `ccir-negative` の完全対合付き非AS例では c=4, dim A₄=38 である。apolarの階数だけで第三条件を省略しない。出典の `code/verify_commutative_ci.py` で一般係数二境界の102×121行列の階数85、反例の対合と次元、各枝の例を再現した。正規列回復をすべての候補に要求しない。新規性・形式証明・人間の査読は未確認。
 
 ## as4側での限定的な適用手順
 
-現在の公表工程を保ち、既存証明の依存を減らす具体的な候補が見つかったときに次の順で使う。
-
-1. 対象の六関係空間から、指定した可換(2,2)完全交叉Sへの全射を明示し、双対F⊂S!₂を求める。中山の符号・twist・同型の規約はas4側へ合わせる。
-2. 一般CIならF∩Z₂≠0を有限rankで確認する。Sが四直線cycleなら中心像の階数にかかわらず全持上げの定理を使える。
-3. 双対の次数0〜4と全最高次数対合を厳密に検証し、その**全許容係数域**で新しい認識が既存の正則性証明を覆うことを確認する。未確認の境界や他の商へ延長しない。
+1. 通常gradedの六関係空間に共通基底で対称射影を施し、その階数を求める。twistの前後は別に評価する。
+2. 階数二以下なら第4節の判定を使う。正規列自体が必要なときは第2・3節の仮定を追加で照合する。
+3. 係数族では全許容係数を検査し、一般点の計算だけから特殊係数の正則性を推論しない。
 4. 開性の別証明では、上の切断定理とは別に、必要な係数環上の相対Noether性またはstrongly Noetherian性を証明する。個別fiberの良さや形式近傍の良さでは置き換えない。
 
-本入力だけを理由に、現行の非共有二平方有限チャートの十三イデアル・十二コロンの証明、全分類の可構成性、STATEの完了値・実行中の課題、登録検証を変更しない。既存終端との全係数同定が済むまでは、共通補題の候補と障害の参照先として利用する。
+現行の非共有二平方有限チャートの十三イデアル・十二コロンの証明、全分類の可構成性、STATEの完了値・実行中の課題、登録検証を変更しない。既存終端との全係数同定が済むまでは、共通補題の候補と障害の参照先として利用する。
 
 ## 本入力の受入確認
 
-2026-12-12に固定出典の四ソースと上表の定理ラベル、as4側の既存の可構成性・開性・cutoffの参照先、READMEから本ノートへの導線を確認した。今回の変更は本ノートとREADMEの外部入力リンクに限る。as4のTeX本文・計算コード・分類台帳は変更せず、as4側の組版・全登録検証は再実行していない。
+2026-12-12に第4節の固定本文・定理ラベルと上表の出典、as4側の既存の可構成性・開性・cutoffの参照先、READMEから本ノートへの導線を確認した。今回の変更は本ノートとREADMEの外部入力リンクに限る。as4のTeX本文・計算コード・分類台帳は変更せず、as4側の組版・全登録検証は再実行していない。
